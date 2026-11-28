@@ -5896,7 +5896,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Slipknot',
     totalYearsActive: '2011-Present',
     profileImage: '/images/drummers/eloy-casagrande.webp',
-    summary: 'The most compelling modern gear evolution story in metal: a Brazilian teenager who joined Sepultura at 16 and spent a decade building a world-class setup before landing the drum throne of the world\'s biggest metal band — replacing Jay Weinberg in Slipknot in 2023 and becoming the new face of a genre-defining drum role.',
+    summary: 'The most compelling modern gear evolution story in metal: a Brazilian teenager who joined Sepultura at 20 and spent a decade building a world-class setup before landing the drum throne of the world\'s biggest metal band — replacing Jay Weinberg in Slipknot in 2024 and becoming the new face of a genre-defining drum role.',
 
     eras: [
       {
@@ -5905,7 +5905,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2011–2016',
         startYear: 2011,
         endYear: 2016,
-        description: 'Eloy Casagrande joined Sepultura in 2011 at just 16 years old — one of the most remarkable early career milestones in metal history. His debut album with the band, The Mediator Between Head and Hands Must Also Be the Conductor (2013), announced a talent of rare precision and power. His Tama endorsement began immediately, providing the professional-grade platform for his first decade of international touring.',
+        description: 'Eloy Casagrande joined Sepultura in 2011 at just 20 years old — one of the most remarkable early career milestones in metal history. His debut album with the band, The Mediator Between Head and Hands Must Also Be the Conductor (2013), announced a talent of rare precision and power. His Tama endorsement began immediately, providing the professional-grade platform for his first decade of international touring.',
         albums: ['The Mediator Between Head and Hands Must Also Be the Conductor (2013)'],
         tours: ['The Mediator World Tour 2013–2014', 'South American and European dates'],
         image: null,
@@ -5914,7 +5914,7 @@ export const DRUMMER_EVOLUTION = {
           drums: {
             item: 'Tama Starclassic Bubinga',
             details: 'Bubinga shells: 22" kick, 10"/12"/14"/16" toms',
-            notes: 'First professional-grade endorsement as a 16-year-old — the Starclassic Bubinga provided the warm, powerful tone befitting Sepultura\'s aggressive thrash/groove metal sound.',
+            notes: 'First professional-grade endorsement as a 20-year-old — the Starclassic Bubinga provided the warm, powerful tone befitting Sepultura\'s aggressive thrash/groove metal sound.',
             change: null,
           },
           snare: {
@@ -5956,7 +5956,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Sepultura at age 16 (2011) — one of metal\'s most remarkable debut signings',
+          'Joined Sepultura at age 20 (2011) — one of metal\'s most remarkable debut signings',
           'Tama Starclassic Bubinga endorsement begins',
           'Already a Paiste artist since 2005, six years before joining Sepultura',
           'The Mediator (2013) announces his arrival as a world-class metal drummer',
@@ -6039,12 +6039,12 @@ export const DRUMMER_EVOLUTION = {
       },
 
       {
-        id: 'eloy-2023-slipknot',
+        id: 'eloy-2024-slipknot',
         era: 'Slipknot Era',
-        years: '2023–Present',
-        startYear: 2023,
+        years: '2024–Present',
+        startYear: 2024,
         endYear: 2026,
-        description: 'The most dramatic transition in recent metal drumming history. In late 2023, Eloy Casagrande joined Slipknot — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in heavy music. Going from Sepultura\'s underground credibility to Slipknot\'s stadium-scale productions marked a seismic shift in his career. His current setup reflects the demands of arena-level performance with one of metal\'s biggest bands.',
+        description: 'The most dramatic transition in recent metal drumming history. In 2024, Eloy Casagrande joined Slipknot — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in heavy music. Going from Sepultura\'s underground credibility to Slipknot\'s stadium-scale productions marked a seismic shift in his career. His current setup reflects the demands of arena-level performance with one of metal\'s biggest bands.',
         albums: ['Upcoming Slipknot studio material'],
         tours: ['Slipknot World Tour 2024', 'Knotfest appearances'],
         image: null,
@@ -6101,7 +6101,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Slipknot (2023) — replaced Jay Weinberg in one of metal\'s biggest bands',
+          'Joined Slipknot (2024) — replaced Jay Weinberg in one of metal\'s biggest bands',
           'Promark Eloy Casagrande signature sticks launched',
           'Expanded electronics for Slipknot\'s arena productions',
           'Stadium-scale performance debut at Knotfest events worldwide',
@@ -6118,7 +6118,7 @@ export const DRUMMER_EVOLUTION = {
     ],
 
     metaTitle: 'Eloy Casagrande Gear Evolution Timeline | Sepultura to Slipknot Drum Kit History',
-    metaDescription: 'Explore Eloy Casagrande\'s complete drum gear evolution from his Sepultura debut at 16 to joining Slipknot in 2023. Tama, Paiste, Promark — every era of modern metal\'s most compelling career arc.',
+    metaDescription: 'Explore Eloy Casagrande\'s complete drum gear evolution from his Sepultura debut at 20 to joining Slipknot in 2024. Tama, Paiste, Promark — every era of modern metal\'s most compelling career arc.',
   },
 
   // ==========================================

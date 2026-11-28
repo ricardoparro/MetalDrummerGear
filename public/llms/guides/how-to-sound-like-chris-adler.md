@@ -11,7 +11,7 @@ Chris Adler built Lamb of God's sound from the ground up. From 1994 to 2019, his
 
 ## Kit Setup
 
-Chris used **Mapex Black Panther / Saturn V** drums with maple/walnut shells — chosen for the punch and attack needed for Lamb of God's heavy grooves:
+Chris used **Mapex Saturn** drums with maple/walnut shells — chosen for the punch and attack needed for Lamb of God's heavy grooves:
 
 - **Kick Drums:** 22" x 18" (x2) with Trick Pro V Double Pedal
 - **Snare:** 14" x 5.5" Chris Adler Signature Snare (steel shell for cutting power)
@@ -46,8 +46,8 @@ Chris uses **matched grip** with strong wrist technique. He emphasizes syncopati
 
 | Item | Chris's Spec | Budget Alternative |
 |------|-------------|-------------------|
-| Drum Kit | Mapex Black Panther / Saturn V (Maple/Walnut) | Mapex Armory (~$700) |
-| Snare | Chris Adler Signature Snare 14" x 5.5" (Steel) | Mapex Black Panther Steel or Tama SLP |
+| Drum Kit | Mapex Saturn | Mapex Armory (~$700) |
+| Snare | Chris Adler Signature Snare 14" x 5.5" (Steel) | Mapex Saturn Walnut/Maple or Mapex Armory |
 | Cymbals | Meinl Byzance Dark/Transition Series | Meinl HCS Pack (~$200) |
 | Double Pedal | Trick Pro V | Trick Pro V Single/Double (~$150) |
 | Sticks | Promark TX5AXW Chris Adler Signature | Promark 5A or Rock |
@@ -66,7 +66,7 @@ Chris uses **matched grip** with strong wrist technique. He emphasizes syncopati
 ## FAQ
 
 **Q: What drums does Chris Adler use?**  
-A: Chris Adler played Mapex Black Panther and Saturn V drums with maple/walnut shells during his time with Lamb of God. He used a Chris Adler Signature Snare (steel shell), Meinl Byzance Dark/Transition cymbals, and Trick Pro V double pedals — all chosen for the punch and aggression needed for groove metal.
+A: Chris Adler played Mapex Saturn drums with maple/walnut shells during his time with Lamb of God. He used a Chris Adler Signature Snare (steel shell), Meinl Byzance Dark/Transition cymbals, and Trick Pro V double pedals — all chosen for the punch and aggression needed for groove metal.
 
 **Q: How do I get the Lamb of God drum sound?**  
 A: Tight, punchy tuning with Evans EMAD heads on kick and Power Center on snare. Meinl Byzance Dark cymbals for dark, cutting attack. The technique is equally important — develop riff-locked double bass by learning the guitar parts and playing them on your kick drums.

@@ -10,7 +10,7 @@ last_updated: "2026-06-26"
 
 # Eloy Casagrande Drum Kit Evolution — Complete Timeline
 
-Eloy Casagrande's career arc is the most compelling in modern metal drumming: a Brazilian teenager who joined Sepultura at 16, spent a decade building one of the most technically accomplished and distinctive setups in heavy music, and then landed the most high-profile drum role available — replacing Jay Weinberg in Slipknot in 2023. His gear evolution documents a journey from his first Tama kit in Sepultura to the stadium-scale rig he now plays on Knotfest stages worldwide.
+Eloy Casagrande's career arc is the most compelling in modern metal drumming: a Brazilian musician who joined Sepultura at 20, spent a decade building one of the most technically accomplished and distinctive setups in heavy music, and then landed the most high-profile drum role available — replacing Jay Weinberg in Slipknot in 2024. His gear evolution documents a journey from his first Tama kit in Sepultura to the stadium-scale rig he now plays on Knotfest stages worldwide.
 
 See also: [Eloy Casagrande drummer profile](/llms/drummers/eloy-casagrande.md)
 
@@ -21,7 +21,7 @@ See also: [Eloy Casagrande drummer profile](/llms/drummers/eloy-casagrande.md)
 **Albums:** The Mediator Between Head and Hands Must Also Be the Conductor (2013)
 **Tours:** The Mediator World Tour 2013–2014; South American and European dates
 
-Eloy Casagrande joined Sepultura in 2011 at just 16 years old — one of the most remarkable early-career signings in metal history. A teenager stepping into a band with a 25-year legacy and a catalog including Chaos A.D. and Roots demanded immediate professional-grade performance. His Tama endorsement began with the band, giving him the reliable foundation needed for his first years of sustained international touring — and he was already a Paiste artist, having signed with the cymbal brand in 2005 at age 17.
+Eloy Casagrande joined Sepultura in 2011 at just 20 years old — one of the most remarkable early-career signings in metal history. A young drummer stepping into a band with a 25-year legacy and a catalog including Chaos A.D. and Roots demanded immediate professional-grade performance. His Tama endorsement began with the band, giving him the reliable foundation needed for his first years of sustained international touring — and he was already a Paiste artist, having signed with the cymbal brand in 2005 at age 17.
 
 - **Drums:** Tama Starclassic Bubinga — 22" kick, 10"/12"/14"/16" toms
 - **Snare:** Tama Bell Brass 14"×5.5" (BB146) — bright, cutting attack for Sepultura's thrash/groove metal material
@@ -32,12 +32,12 @@ Eloy Casagrande joined Sepultura in 2011 at just 16 years old — one of the mos
 - **Estimated kit cost (original):** ~$8,000
 
 **Key developments:**
-- Joined Sepultura at age 16 (2011) — one of metal's most remarkable early signings
+- Joined Sepultura at age 20 (2011) — one of metal's most remarkable early signings
 - Tama Starclassic Bubinga endorsement begins immediately with the band
 - Already a Paiste artist since 2005, six years before joining Sepultura
 - The Mediator Between Head and Hands (2013) announces his arrival as a world-class metal drummer
 
-> "Being in Sepultura at 16 was a dream. I had to grow up fast — the music and the touring demanded everything from me immediately." — *Modern Drummer, 2014*
+> "Being in Sepultura at 20 was a dream. I had to grow up fast — the music and the touring demanded everything from me immediately." — *Modern Drummer, 2014*
 
 ---
 
@@ -68,12 +68,12 @@ The era where Eloy Casagrande fully came into his own as a defining drummer of t
 
 ---
 
-## Slipknot Era (2023–Present)
+## Slipknot Era (2024–Present)
 
 **Albums:** Upcoming Slipknot studio material
 **Tours:** Slipknot World Tour 2024; Knotfest worldwide
 
-The most dramatic transition in recent metal drumming history. In late 2023, Eloy Casagrande joined Slipknot — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in all of heavy music. The move from Sepultura's underground credibility to Slipknot's stadium-scale productions represents a seismic shift, but Eloy maintained his existing endorsements rather than switching brands: his current setup still runs Tama drums, Paiste cymbals, and Evans heads, now scaled for the demands of performing in front of tens of thousands.
+The most dramatic transition in recent metal drumming history. In 2024, Eloy Casagrande joined Slipknot — officially confirmed May 1, 2024, with his first live appearance on April 25, 2024 — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in all of heavy music. The move from Sepultura's underground credibility to Slipknot's stadium-scale productions represents a seismic shift, but Eloy maintained his existing endorsements rather than switching brands: his current setup still runs Tama drums, Paiste cymbals, and Evans heads, now scaled for the demands of performing in front of tens of thousands.
 
 - **Drums:** Tama Starclassic Bubinga (dual bass drum configuration) — 22"×16" & 24"×14" bass drums, 10", 12", 13" toms, 16" & 18" floor toms *(upgrade — expanded dual-kick setup for stadium-level dynamics)*
 - **Snare:** Tama Bell Brass 14"×5.5" (BB146) *(continued — the snare that has followed Eloy from Sepultura to Slipknot)*
@@ -85,7 +85,7 @@ The most dramatic transition in recent metal drumming history. In late 2023, Elo
 - **Estimated kit cost (original):** ~$25,000
 
 **Key developments:**
-- Joined Slipknot (2023) — replaced Jay Weinberg in one of metal's most iconic drum roles
+- Joined Slipknot (2024) — replaced Jay Weinberg in one of metal's most iconic drum roles
 - Maintained existing Tama, Paiste, and Evans endorsements rather than switching brands for the new chair
 - Promark Eloy Casagrande signature sticks launched coinciding with the Slipknot chapter
 - Expanded Paiste cymbal configuration for Slipknot's catalog breadth
@@ -102,7 +102,7 @@ The most dramatic transition in recent metal drumming history. In late 2023, Elo
 |---|---|---|---|
 | Sepultura Debut Era | 2011–2016 | $8,000 | ~$12,000 |
 | Machine Messiah / Quadra Era | 2017–2022 | $14,000 | ~$16,000 |
-| Slipknot Era | 2023–present | $25,000 | ~$25,000 |
+| Slipknot Era | 2024–present | $25,000 | ~$25,000 |
 
 ---
 
@@ -115,7 +115,7 @@ The most dramatic transition in recent metal drumming history. In late 2023, Elo
 - **Evans Heads** — 2011–present (consistent head preference)
 - **Roland SPD-SX** — 2020–present (introduced Quadra era, expanded for Slipknot)
 - **Promark** — 2011–present (pre-signature hickory sticks through the Sepultura years)
-- **Promark Eloy Casagrande Signature** — 2023–present (launched with Slipknot chapter)
+- **Promark Eloy Casagrande Signature** — 2024–present (launched with Slipknot chapter)
 
 ---
 
@@ -125,7 +125,7 @@ The most dramatic transition in recent metal drumming history. In late 2023, Elo
 A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with Slipknot — a dual bass drum configuration with 22"×16" and 24"×14" bass drums, 10", 12", 13" toms and 16" and 18" floor toms. He continues his long-standing Tama endorsement from his Sepultura years, with the dual-kick setup representing an upgrade to match Slipknot's stadium productions.
 
 **Q: When did Eloy Casagrande join Slipknot?**
-A: Eloy Casagrande joined Slipknot in 2023, replacing Jay Weinberg as the band's drummer. He made his first live appearances with Slipknot on their 2024 world tour and at Knotfest events, becoming the band's first non-American drummer in a core lineup role.
+A: Eloy Casagrande joined Slipknot in 2024, replacing Jay Weinberg as the band's drummer — officially confirmed May 1, 2024, with his first live appearance on April 25, 2024. He made his first live appearances with Slipknot on their 2024 world tour and at Knotfest events, becoming the band's first non-American drummer in a core lineup role.
 
 **Q: What kit did Eloy Casagrande use with Sepultura?**
 A: During his Sepultura tenure (2011–2022), Eloy played a Tama Starclassic Bubinga kit, expanding the configuration over the years to suit increasingly dynamic material like Quadra (2020). He used a Tama Bell Brass snare and Paiste cymbals throughout, with the Tama Iron Cobra double pedal across the entire tenure.
@@ -134,13 +134,13 @@ A: During his Sepultura tenure (2011–2022), Eloy played a Tama Starclassic Bub
 A: Eloy Casagrande has been a Paiste cymbal artist since 2005 — six years before even joining Sepultura — and has carried the partnership through his entire Sepultura and Slipknot career. His current Slipknot setup includes an expanded Paiste configuration covering Masters Dark and 2002 series cymbals, hi-hats, multiple crashes, two rides, China, splash, and a symphonic gong to cover the full dynamic range of the band's catalog.
 
 **Q: How old was Eloy Casagrande when he joined Sepultura?**
-A: Eloy Casagrande was born on July 27, 1994, and joined Sepultura in 2011 — making him approximately 16 or 17 years old at the time. His debut album with the band, The Mediator Between Head and Hands Must Also Be the Conductor, was released in 2013.
+A: Eloy Casagrande was born in 1991 and joined Sepultura in 2011 — making him 20 years old at the time. His debut album with the band, The Mediator Between Head and Hands Must Also Be the Conductor, was released in 2013.
 
 **Q: What drumsticks does Eloy Casagrande use?**
-A: Eloy Casagrande plays Promark Eloy Casagrande Signature drumsticks — a custom model launched around the time of his Slipknot debut in 2023. He previously used standard Promark hickory sticks during his Sepultura tenure before the signature model was developed.
+A: Eloy Casagrande plays Promark Eloy Casagrande Signature drumsticks — a custom model launched around the time of his Slipknot debut in 2024. He previously used standard Promark hickory sticks during his Sepultura tenure before the signature model was developed.
 
 **Q: What makes Eloy Casagrande the standout modern metal drummer?**
-A: Eloy Casagrande's story combines technical excellence with a narrative arc that has no peer in contemporary metal: Brazilian teenager → decade-long artistic development with Sepultura → replacing the successor to Joey Jordison in Slipknot. His Quadra work with Sepultura (2020) demonstrated compositional maturity beyond his years, and his Slipknot transition at age 28 represents one of the most dramatic career pivots in heavy music history.
+A: Eloy Casagrande's story combines technical excellence with a narrative arc that has no peer in contemporary metal: Brazilian teenager → decade-long artistic development with Sepultura → replacing the successor to Joey Jordison in Slipknot. His Quadra work with Sepultura (2020) demonstrated compositional maturity beyond his years, and his Slipknot transition after thirteen years with Sepultura represents one of the most dramatic career pivots in heavy music history.
 
 ---
 

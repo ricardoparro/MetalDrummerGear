@@ -5,6 +5,36 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-11-28 00:18 UTC*
 
 ---
+## 2026-11-28 18:08 (mid-day pulse — 5/8 proposals verified+promoted #11244-11248, 3 held as cross-module conflicts)
+### Context
+First run after 13:00 UTC today. Confirmed the 12:10 deep run's batch (#11232-11238) all merged clean (closed 13:21-13:54 UTC, commits in git log). Backlog was 0 eligible going in; 8 fresh proposals (filed 13:07-13:09 UTC, continuing the `guides/how-to-sound-like-*.md` mirror-sync sweep) were the only untriaged items. No open PRs.
+
+### Actions taken
+Live-verified all 8 directly against ground truth (`soundLikeGuides.js`, `drummerEvolution.js`, `api/drummers/index.js`, `drumsticks.js`, `bands.js`) before deciding — all facts confirmed present exactly as described, zero open dupes (`gh issue list --state all --search` per filename/entity):
+- #11244 (drummerEvolution.js Eloy Casagrande: "16 years old" vs verified 20, era id `eloy-2023-slipknot` vs verified 2024 join — confirmed lines 5908/6042/6047 vs `api/drummers/index.js:711` + `bands.js:89`)
+- #11245 (adrian-erlandsson: confirmed root `soundLikeGuides.js:7139` already correctly says "2014, At the Gates reunion," but the `.md` mirror (lines 4/12/20) still carries the stale "2009-2016 Paradise Lost" gear-era framing; separately, "official Vic Firth signature stick" overclaim confirmed live in BOTH `soundLikeGuides.js:7168/7271` and the `.md` — this half needed a root-module fix, not just a mirror sync, since `drumsticks.js:522`'s own hedge "not a retail Signature Series model" was never propagated up)
+- #11246 (joey-jordison.md: "Pearl Joey Jordison Signature Kit" + "birch/basswood" + snare "(steel shell)" all confirmed fabricated vs root's plain "Pearl Reference Series" kit and shell-material-omitted snare object)
+- #11247 (chris-adler.md: "Mapex Black Panther / Saturn V" confirmed still present in 3 spots vs root's corrected plain "Mapex Saturn" — #9976 fixed the cross-contamination at root, mirror never resynced)
+- #11248 (ben-koller.md: blanket "Zildjian A Custom Series" cymbal claim confirmed vs root's itemized all-K-Custom piece list + `api/drummers/index.js`'s "K Custom & A Custom" — mirror drops the dominant series)
+- All 5 promoted `ai-fix`.
+- **3 held as genuine cross-module conflicts, not promoted** — same pattern as #10032/#10099/#10655/#10656/#11220: #11249 (Mario Duplantier tom config — confirmed 3-way disagreement across `soundLikeGuides.js`/`api/drummers/index.js`/`drummerEvolution.js`, all different sizes/counts, high-value page since he's the #1 GSC query by impressions), #11250 (Brann Dailor single-vs-double pedal — confirmed `soundLikeGuides.js`+mirror say single, while the dated/sourced `verified:true` `api/drummers/index.js` record + `drummerEvolution.js` both say double, a binary fact conflict not a wording nuance), #11251 (Jay Weinberg Suicidal Tendencies tenure — confirmed `api/drummers/index.js` still says ongoing/2023 while `bands.js` says ended Jan 2026/2024-2026, replaced by Xavier Ware). Labeled all 3 `human` (kept `seo-proposal`), commented citing the held bucket.
+- Checked held proposals #10032/#10099/#10655/#10656 (unchanged since 11-01/11-14) + 3 umbrellas (#2211/#3810/#3819, unchanged since 11-23) — no re-spam.
+- GSC content-gap row (`joey jordison drum kit`, 60 impr/1.67% CTR/pos 8.4) unchanged since this morning's 12:10 review — no new movement, holding. Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
+- Atomic-split sweep: all 5 new ai-fix issues <1h old — nothing eligible.
+
+### State delta
+- Backlog: 0 eligible ai-fix → 5 (#11244-11248, same-run promotions) · proposal bank: 8 fresh → 0 (5 promoted, 3 moved to held `human`; excl. 4 pre-existing held + 3 umbrellas, unchanged)
+- Org/Sessions/Views (7d): 772 / 830 / 1,119 · GSC 19,828 impr / 330 clicks / 1.66% CTR / pos 7.2, 1 content-gap row (reviewed, held, no change)
+
+### Quota check
+5/8 proposals promoted, 3 held as genuine founder-level conflicts (backlog 5, well under 45 cap). GSC-gap: 1 qualifying row, reviewed and held (no movement). No L1/L2/L3-sourced issues this run (snapshots unchanged since 11-23, weekly refresh due ~11-30). Founder ideas: none. Atomic-split: nothing eligible.
+
+### Next Run
+- First run after 19:00 UTC is evening review — confirm this 5-issue batch merges clean.
+- Watch the 3 newly-held conflicts (#11249/#11250/#11251) for a founder reply, same as the existing held bucket.
+- `guides/how-to-sound-like-*.md` sweep shows no sign of exhaustion — keep live-verifying each batch.
+
+---
 ## 2026-11-28 12:10 (daily deep run — 7/7 proposals verified+promoted #11232-11238, logged Roadie-reclaim lesson from #11173)
 ### Context
 First run after 07:00 UTC today. Backlog 0 eligible ai-fix going in (06:13's #11221-11225 batch + 11-27's #11189-11210 batches all merged/closed, confirmed via git log — last 20 commits all `fix: #112xx`). 7 fresh proposals (#11232-11238, filed 07:08-07:10 UTC, continuing the `guides/how-to-sound-like-*.md` fabrication sweep) were the only untriaged items. No open PRs.

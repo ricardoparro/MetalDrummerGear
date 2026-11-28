@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-28 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-28 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 761 |
-| Sessions | 818 |
-| Page views | 1,108 |
-| Engagement rate | 47.68% |
-| Avg session (s) | 70 |
+| Active users | 772 |
+| Sessions | 830 |
+| Page views | 1,119 |
+| Engagement rate | 47.11% |
+| Avg session (s) | 69 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -24,31 +24,31 @@
 | /quiz | 13 | 5 |
 | /articles/from-mars-to-sirius-drum-setup | 12 | 11 |
 | /articles/reign-in-blood-drum-setup | 12 | 7 |
+| /articles/slipknot-self-titled-drum-setup | 12 | 9 |
 | /drummer/igor-cavalera | 12 | 8 |
-| /articles/slipknot-self-titled-drum-setup | 11 | 8 |
 | /drummer/bill-ward | 11 | 8 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 473 | 418 |
-| Direct | 339 | 339 |
+| Organic Search | 476 | 420 |
+| Direct | 348 | 348 |
 | Unassigned | 6 | 6 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 260 | 261 |
+| Singapore | 266 | 267 |
 | United States | 200 | 180 |
 | Germany | 31 | 25 |
 | Canada | 28 | 25 |
-| Brazil | 21 | 20 |
-| United Kingdom | 20 | 19 |
-| Australia | 19 | 19 |
+| Brazil | 22 | 21 |
+| United Kingdom | 21 | 20 |
+| Australia | 20 | 20 |
 | China | 14 | 13 |
 | France | 14 | 13 |
-| Poland | 12 | 9 |
+| Netherlands | 12 | 10 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

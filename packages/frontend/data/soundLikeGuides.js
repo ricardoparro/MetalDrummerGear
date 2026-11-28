@@ -7165,9 +7165,9 @@ This guide breaks down the technique, gear, and practice approach behind Erlands
       },
       sticks: {
         brand: 'Vic Firth',
-        model: 'Vic Firth Rock Nylon Tip (At the Gates Signature)',
-        specs: 'Hickory, nylon tip, signature model',
-        description: "Erlandsson's Vic Firth relationship, built up gradually across his Haunted and Cradle of Filth years, matured into an official At the Gates-branded signature stick — a step up from the standard Vic Firth/Pro-Mark sticks he used in the underground days of Slaughter of the Soul.",
+        model: 'Vic Firth American Classic Rock Nylon Tip (ROCKN)',
+        specs: 'Hickory, nylon tip, artist-endorsement',
+        description: "Erlandsson's Vic Firth relationship, built up gradually across his Haunted and Cradle of Filth years, is an artist endorsement — he receives the Rock Nylon Tip as artist-only custom-printed batches, not a retail Signature Series model — a step up from the standard Vic Firth/Pro-Mark sticks he used in the underground days of Slaughter of the Soul.",
         alternative: "Vic Firth American Classic 5B or Promark 5B for a comparable weight and feel"
       },
       heads: {
@@ -7268,7 +7268,7 @@ This guide breaks down the technique, gear, and practice approach behind Erlands
       },
       {
         question: "What drums and cymbals does Adrian Erlandsson use?",
-        answer: "Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14\" x 6.5\" bubinga snare. His cymbals are Sabian AAX and HHX — 15\" HHX Xcelerator hi-hats, a 20\" AAX Iso crash, and a 19\" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and an official Vic Firth signature stick model bearing the At the Gates name. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration."
+        answer: "Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14\" x 6.5\" bubinga snare. His cymbals are Sabian AAX and HHX — 15\" HHX Xcelerator hi-hats, a 20\" AAX Iso crash, and a 19\" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and Vic Firth American Classic Rock Nylon Tip sticks, received as artist-only custom-printed batches rather than a retail Signature Series model. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration."
       },
       {
         question: "How do I get Adrian Erlandsson's Gothenburg drum sound?",

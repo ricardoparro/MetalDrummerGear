@@ -17,15 +17,15 @@ This guide breaks down the technique, gear, and practice approach behind Erlands
 
 ## Kit Setup
 
-Erlandsson's current Tama Starclassic Bubinga setup — adopted during his 2009-2016 Paradise Lost years and carried into At the Gates' ongoing work — uses dense bubinga shells for a fuller low end than the maple/birch Starclassic he played earlier with The Haunted and Cradle of Filth. It's a significant upgrade from the budget Pearl Export or Studio Fredman house kit he used on Slaughter of the Soul (1995):
+Erlandsson's current Tama Starclassic Bubinga setup — adopted in 2014 for At the Gates' reunion album At War with Reality, the mature rig he'd developed across his years with The Haunted, Cradle of Filth, and Paradise Lost — uses dense bubinga shells for a fuller low end suited to gothic doom weight as much as melodic death metal attack. It's a significant upgrade from the budget Pearl Export or Studio Fredman house kit he used on Slaughter of the Soul (1995):
 
 - **Kick Drums:** 22" Bass Drums (x2 — double kick configuration)
 - **Snare:** 14" x 6.5" Tama Starclassic Bubinga Snare (bubinga shell)
 - **Rack Toms:** 10", 12"
 - **Floor Toms:** 14", 16"
 - **Cymbals:** Sabian AAX / HHX Series — 15" HHX Xcelerator Hi-Hats, 20" AAX Iso Crash, 19" Paragon China (replaced his Slaughter of the Soul-era Zildjian A-Series)
-- **Pedals:** Monolit Czarcie Kopyto Double Pedal (boutique Polish design, adopted during his Paradise Lost years)
-- **Sticks:** Vic Firth Rock Nylon Tip (At the Gates Signature)
+- **Pedals:** Monolit Czarcie Kopyto Double Pedal (boutique Polish design, adopted in 2014 for At War with Reality)
+- **Sticks:** Vic Firth American Classic Rock Nylon Tip (ROCKN) — artist-only custom-printed batches, not a retail Signature Series model
 - **Heads:** Evans EMAD Onyx (kick), Evans EC Reverse Dot (snare), Evans EC2 Clear (toms), Evans G1 Clear (resonant)
 
 ## Tuning & Setup
@@ -57,7 +57,7 @@ Erlandsson plays matched grip with an economical, punk-informed stroke built aro
 | Snare | Tama Starclassic Bubinga 14" x 6.5" | Tama Superstar or Pearl Export snare |
 | Cymbals | Sabian AAX / HHX Series | Zildjian A Custom or Sabian SBR Pack (~$250) |
 | Double Pedal | Monolit Czarcie Kopyto | DW 9000 or Tama Iron Cobra Double Pedal |
-| Sticks | Vic Firth Rock Nylon Tip (Signature) | Vic Firth American Classic 5B |
+| Sticks | Vic Firth American Classic Rock Nylon Tip (ROCKN) | Vic Firth American Classic 5B |
 | Kick Head | Evans EMAD Onyx | Evans EMAD |
 
 **Starter budget path (~$1,000):** Pearl Export or Tama Imperialstar + Zildjian A Custom/Sabian SBR pack + Pearl P2000C double pedal. See [/gear/drums](https://metalforge.io/gear/drums) and [/brands/tama](https://metalforge.io/brands/tama).
@@ -76,7 +76,7 @@ Erlandsson plays matched grip with an economical, punk-informed stroke built aro
 A: Erlandsson's defining trait is disciplined D-beat-and-blast-beat drumming that always serves the melody rather than overwhelming it. Rather than technical complexity, his identity is built on rhythmic consistency — the D-beat groove he laid down on At the Gates' Slaughter of the Soul (1995) became the template that hundreds of melodic death metal and metalcore bands spent the following decades emulating.
 
 **Q: What drums and cymbals does Adrian Erlandsson use?**  
-A: Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14" x 6.5" bubinga snare. His cymbals are Sabian AAX and HHX — 15" HHX Xcelerator hi-hats, a 20" AAX Iso crash, and a 19" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and an official Vic Firth signature stick model bearing the At the Gates name. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration.
+A: Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14" x 6.5" bubinga snare. His cymbals are Sabian AAX and HHX — 15" HHX Xcelerator hi-hats, a 20" AAX Iso crash, and a 19" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and Vic Firth American Classic Rock Nylon Tip sticks, received as artist-only custom-printed batches rather than a retail Signature Series model. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration.
 
 **Q: How do I get Adrian Erlandsson's Gothenburg drum sound?**  
 A: Tune the kick for punchy, defined attack, keep the snare high-tension with minimal muffling for a dry crack, and lock in the basic D-beat groove at a reduced tempo before chasing speed. Erlandsson's sound comes from rhythmic discipline at 160-200 BPM, not raw technical complexity — every D-beat and blast pattern exists to drive the melody, not compete with it.

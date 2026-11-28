@@ -11,10 +11,10 @@ Joey Jordison (1975–2021) was the driving heartbeat behind Slipknot's nine-mem
 
 ## Kit Setup
 
-Joey used a **Pearl Joey Jordison Signature Kit** with birch/basswood hybrid shells, tuned for maximum attack and projection:
+Joey used a **Pearl Reference Series** kit, tuned for maximum attack and projection:
 
 - **Kick Drums:** 22" x 18" (x2) with Pearl Demon Drive double pedal
-- **Snare:** 13" x 6.5" Pearl Joey Jordison Signature Snare (steel shell)
+- **Snare:** 13" x 6.5" Pearl Joey Jordison Signature Snare
 - **Rack Toms:** 10" x 8", 12" x 9", 14" x 12"
 - **Floor Toms:** 16" x 14", 18" x 16"
 - **Cymbals:** Paiste RUDE & 2002 Series — 14" Wild Hi-Hats, 16"/17"/18"/19" Power Crashes, 20"/22" Wild Chinas, 22" Power Ride
@@ -46,7 +46,7 @@ Joey used **matched grip** with the fulcrum about one-third up the stick. He kep
 
 | Item | Joey's Spec | Budget Alternative |
 |------|-------------|-------------------|
-| Drum Kit | Pearl Joey Jordison Signature (Birch/Basswood) | Pearl Export Series (~$700) |
+| Drum Kit | Pearl Reference Series | Pearl Export Series (~$700) |
 | Snare | Pearl Joey Jordison Signature Snare 13" x 6.5" | Pearl Sensitone Steel |
 | Cymbals | Paiste RUDE & 2002 Series | Paiste PST 5 Pack (~$200–300) |
 | Double Pedal | Pearl Demon Drive | Pearl P930 Double Pedal (~$130) |
@@ -67,7 +67,7 @@ Joey used **matched grip** with the fulcrum about one-third up the stick. He kep
 ## FAQ
 
 **Q: What drums did Joey Jordison use?**  
-A: Joey used a Pearl Joey Jordison Signature Kit with birch/basswood hybrid shells. Early Slipknot recordings featured Pearl Export and Pearl Masters kits. His signature series was designed specifically to handle his aggressive style while projecting over Slipknot's massive sound.
+A: Joey used a Pearl Reference Series kit paired with his signature Pearl snare. Early Slipknot recordings featured Pearl Export and Pearl Masters kits. His signature snare was designed specifically to handle his aggressive style while projecting over Slipknot's massive sound.
 
 **Q: How do I get the Joey Jordison drum sound?**  
 A: Tune your kit tight and punchy: high snare tension for crack, heavily muffled kicks that thump rather than boom, and toms with minimal sustain. Use bright cymbals (Paiste RUDE & 2002 Series). Technique matters more than gear — focus on a loose, rebounding matched grip and keep relaxed for speed.

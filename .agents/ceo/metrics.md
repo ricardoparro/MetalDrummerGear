@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-28 18:08 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-28 19:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 772 |
-| Sessions | 830 |
-| Page views | 1,119 |
-| Engagement rate | 47.11% |
+| Active users | 778 |
+| Sessions | 835 |
+| Page views | 1,127 |
+| Engagement rate | 47.07% |
 | Avg session (s) | 69 |
 
 ### Top pages (by page views, last 7d)
@@ -31,16 +31,16 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 476 | 420 |
-| Direct | 348 | 348 |
+| Organic Search | 477 | 421 |
+| Direct | 353 | 353 |
 | Unassigned | 6 | 6 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 266 | 267 |
-| United States | 200 | 180 |
+| Singapore | 270 | 271 |
+| United States | 201 | 181 |
 | Germany | 31 | 25 |
 | Canada | 28 | 25 |
 | Brazil | 22 | 21 |

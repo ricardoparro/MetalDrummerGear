@@ -49,7 +49,7 @@ Hellhammer joined Mayhem in 1988, replacing founding drummer Manheim and steppin
 In 1999, Hellhammer took on a second, simultaneous career — joining symphonic black metal act Dimmu Borgir while remaining Mayhem's drummer. The dual commitment demanded extraordinary versatility: Dimmu Borgir's orchestrated grandeur required a different precision than Mayhem's raw, atmospheric attack. Mayhem's "Ordo Ad Chao" (2007), recorded without a bassist, stands among his most demanding studio performances — the drums and guitars alone carrying the structural weight.
 
 - **Drums:** Sonor SQ2 Heavy Beech *(upgrade — flagship beech shells for a dual-band touring and recording schedule)*
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"×6.5" *(upgrade — consistent across both bands' production contexts)*
+- **Snare:** Sonor SQ2 Heavy Beech Snare 14"×5.5" *(upgrade — consistent across both bands' production contexts)*
 - **Cymbals:** Paiste RUDE Series (full setup) — hi-hats, crashes, ride *(upgrade — full RUDE series configuration established)*
 - **Hardware:** Axis Double Pedal *(switch — direct-drive, zero mechanical delay for precise blast beats)*
 - **Sticks:** Vic Firth American Classic 5B *(adopted alongside the Sonor SQ2 kit switch)*
@@ -74,7 +74,7 @@ In 1999, Hellhammer took on a second, simultaneous career — joining symphonic 
 Hellhammer's modern era refines rather than reinvents his platform — Sonor SQ2 Heavy Beech and the Axis Double Pedal remain his confirmed current setup. Mayhem's "Esoteric Warfare" (2014) and "Daemon" (2019) balance the band's black metal identity with surprising melodic and textural range, and his performances continue to combine extreme blast-beat velocity with dynamic subtlety. He remains famous for playing barefoot, with 35+ years as Mayhem's drummer — the longest tenure in the band's turbulent history.
 
 - **Drums:** Sonor SQ2 Heavy Beech (confirmed current configuration) — dual 22" kick setup
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"×6.5" — continued from the dual-era setup
+- **Snare:** Sonor SQ2 Heavy Beech Snare 14"×5.5" — continued from the dual-era setup
 - **Cymbals:** Paiste RUDE Series (confirmed current, full setup) — hi-hats, crashes, ride
 - **Hardware:** Axis Double Pedal — played barefoot for direct tactile feedback
 - **Sticks:** Vic Firth American Classic 5B — the one constant since 1999
@@ -113,7 +113,7 @@ A: Hellhammer plays a Sonor SQ2 Heavy Beech kit — flagship beech shells he mov
 A: Hellhammer plays without shoes because it gives him direct tactile feedback through the bass drum pedal and hi-hat stand — feedback that shoe soles absorb and distort. At blast-beat tempos exceeding 200 BPM, that physical connection is essential to maintaining tempo accuracy.
 
 **Q: Is Hellhammer still in Dimmu Borgir?**
-A: Yes. Hellhammer joined Dimmu Borgir in 1999 while remaining Mayhem's drummer, and he has maintained both roles simultaneously ever since — one of the only drummers in extreme metal to sustain dual membership in two major bands for over two decades.
+A: No. Hellhammer joined Dimmu Borgir in 1999 while remaining Mayhem's drummer, sustaining dual membership in both bands until his Dimmu Borgir tenure ended in 2013. He has remained Mayhem's drummer throughout.
 
 **Q: What album features Hellhammer's most famous drumming?**
 A: "De Mysteriis Dom Sathanas" (1994) is widely considered Hellhammer's defining performance — the benchmark black metal album and the benchmark black metal drum performance, recorded at Grieghallen Studio in Bergen and still studied by extreme metal drummers today.

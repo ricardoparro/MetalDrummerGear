@@ -26,12 +26,12 @@ What distinguishes Gavin is his "grid" approach to polyrhythms. Rather than trea
 Gavin Harrison plays a **Sonor SQ2 Series** kit, a longtime endorsement spanning his entire Porcupine Tree tenure:
 
 - **Kick Drum:** 22" x 17" (single bass drum primary setup)
-- **Snare:** Sonor Gavin Harrison Signature, 12" x 5" or 14" x 5.25" (brass shell, plus a 12" Protean option)
+- **Snare:** Sonor Gavin Harrison Signature, 12" x 5" or 14" x 5.25" (signature shell construction)
 - **Rack Toms:** 10" x 8", 12" x 9"
 - **Floor Toms:** 14" x 13", 16" x 15"
 - **Cymbals:** Zildjian K Custom Special Dry Series — complex, dry overtones with controlled decay; each cymbal has a distinct musical voice
 - **Pedals:** Sonor Perfect Balance Pedal (single primarily, double when compositionally required)
-- **Sticks:** Vic Firth Gavin Harrison Signature (since 2007) — reflects his economy-of-motion philosophy
+- **Sticks:** Vic Firth 5A or 7A — reflects his economy-of-motion philosophy
 - **Heads:** Remo Powerstroke P4 Clear (kick), Remo Ambassador Coated (snare), Remo Emperor Clear (toms)
 
 ## Tuning

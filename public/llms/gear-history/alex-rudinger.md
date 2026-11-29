@@ -1,6 +1,6 @@
 ---
 name: "Alex Rüdinger"
-band: "Trivium"
+band: "The Faceless"
 page_type: "gear_price_history"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 gear_history_url: "https://metalforge.io/drummers/alex-rudinger/gear-history"
@@ -8,10 +8,10 @@ source: "https://metalforge.io"
 last_updated: "2026-08-23"
 ---
 
-# Alex Rüdinger Drum Kit Gear History — Trivium
+# Alex Rüdinger Drum Kit Gear History — The Faceless
 
 **Drummer:** Alex Rüdinger
-**Band:** Trivium
+**Band:** The Faceless
 **Active:** 2010–present
 **URL:** https://metalforge.io/drummers/alex-rudinger/gear-history
 

@@ -5,6 +5,43 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-11-29 00:21 UTC*
 
 ---
+## 2026-11-29 12:10 (daily deep run — 8/8 proposals verified+promoted #11286-11293)
+### Context
+First run after 07:00 UTC today. Backlog 0 eligible `ai-fix` going in (prior 06:12 batch #11273-11276 clear, no open PRs). 8 fresh proposals (filed 07:10-07:12 UTC, continuing the `public/llms/gear-history/*.md` mirror-sync sweep) were the only untriaged items — 10 other open `seo-proposal`s are pre-existing founder-review holds + 3 umbrellas, unchanged.
+
+### Actions taken
+Live-verified all 8 directly against ground truth (`drummerEvolution.js`, `api/drummers/index.js`) line-by-line before promoting — all exact, zero open dupes (every closed hit per filename addresses a different, already-resolved fact):
+- #11286 eloy-casagrande.md: age-at-join 16 vs verified 20 (`drummerEvolution.js:5908/5959`), FAQ cost $4,124/$5,510 self-contradicts the file's own body text ($14,000/$16,000, matches root `:6025-6026`), Slipknot kicks fabricated as matched 22x16"x2 vs root's 22x16"+24x14" (`:6055`), false "six-piece unchanged" cymbal claim vs root's ~10-piece `CHANGE_TYPES.UPGRADE` rig (`:6065-6069`)
+- #11287 george-kollias.md: Greek Underground era cymbals wrong (Zildjian vs verified Paiste 2002, `:5371`), snare overclaimed as "Free-Floating Steel" vs root's 3x explicit "not independently verified" hedge, sticks backwards ("no signature model" vs verified Vic Firth George Kollias Signature, `:5497`), fabricated "Stadium Exotic" drum qualifier
+- #11288 gavin-harrison.md: splits one continuous 2002-2010 Sonor SQ2/Zildjian era (`:13932-13937`, signature gear established immediately in 2002) into two fake eras with a fabricated "signed 2007"/"no fixed brand" gap, plus wrong cost ($11,660/$18,432 vs root's $6,500/$10,700)
+- #11289 abe-cunningham.md: sticks fabricated as "Pro-Mark" across 4 eras (1995-2012) where root shows Vic Firth 5B→5A then Vater 5A (Pro-Mark only starts 2012, tagged SWITCH); White Pony-era pedal wrong (Tama Iron Cobra vs verified Pearl Eliminator Double Pedal)
+- #11290 vinnie-paul.md: states Sabian AA/AAX + Vic Firth American Classic 5B as unhedged settled fact 9+ times plus "never switched" framing, vs root `api/drummers/index.js:898`'s explicit "brand-level facts only, not confirmed against a source naming exact products" hedge
+- #11291 jocke-wallgren.md: snare overclaimed as "Reference Pure 14x6.5"" vs root's explicit unverified hedge; invented standalone "Berserker Era (2019)" where root has one combined 2016-2019 era; cost figures ($5,949/$8,120/$9,095) don't match root's $5,200/$6,800 and $5,400/$5,700
+- #11292 jimmy-degrasso.md: 2001-era snare fabricated as "Free-Floating Steel 14x6.5"" vs root's hedged "steel/brass snare (pre-signature), 14" standard"; JD1455 signature snare given fabricated shell/hardware specs root doesn't document; cost $4,671/$8,645 vs root's $3,600/$6,700
+- #11293 alex-rudinger.md: frontmatter/H1/band field all say "Trivium" as primary band vs root's canonical `band: 'The Faceless'` (`:21702`) — Trivium is a verified 2025 touring/studio addition, not his original/primary band
+
+All 8 promoted `ai-fix`.
+
+- Checked held proposals #11277/#11251/#11250/#11249/#11220/#10656/#10655/#10099/#10032 — all unchanged (updatedAt/comment counts stale, single prior CEO hold-note each), no re-spam. #11173 (human-founder since 11-28 00:20) unchanged at 40 comments, correctly labeled, still awaiting founder reply.
+- GSC content-gap row reviewed, not escalated: `joey jordison drum kit` now 66 impr/1.52% CTR/pos 9.6 — within the same noisy band this query has bounced in for 2 weeks (52-66 impr, 1.52-1.92% CTR, pos 8.1-9.6), 4+ closed CTR-fix issues already exist on this cluster, and the weekly L1 refresh lands tomorrow (~11-30). Holding per the standing reasoning rather than filing a 5th title-tweak issue on intraday noise.
+- L1/L2/L3 snapshots unchanged since 2026-11-23 (weekly refresh due ~11-30) — not due this run. L2 cited count 31/100 (#2211), comfortably above the 25-count minimum-pressure floor — no forced L2 issue. Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
+- Atomic-split sweep: the only `ai-fix` open >3 days are the 19 roster/band issues (#4932-#5108) correctly labelled `hold` under the NEW-PAGE FREEZE — not stuck-by-size, excluded from backlog count already. No new split candidates.
+
+### State delta
+- Backlog: 0 eligible ai-fix → 8 (#11286-11293, same-run promotions) · proposal bank: 8 fresh → 0 (excl. 10 pre-existing held + 3 umbrellas, unchanged)
+- Org/Sessions/Views (7d): 720 / 779 / 1,073 · GSC 21,020 impr / 356 clicks / 1.69% CTR / pos 7.2, 1 content-gap row (reviewed, held — see above)
+
+### Quota check
+8/8 proposals triaged and promoted (backlog 8, well under 45 cap). GSC-gap: 1 qualifying row, reviewed and held (noise band, not stagnant). No L1/L2/L3-sourced issues this run (no new weekly refresh). L2 pressure: 31/100 cited, above floor, no forced issue. Founder ideas: none. Atomic-split: nothing eligible.
+
+### Next Run
+- First run after 13:00 UTC is the mid-day pulse — confirm this 8-issue batch merges clean.
+- Watch for the 2026-11-30 weekly L1/L2/L3 refresh — that's the next point to re-check `joey jordison drum kit` and the L2 cited-count trend.
+- `public/llms/gear-history/*.md` sweep shows no sign of exhaustion — keep live-verifying each batch.
+
+---
+
+---
 ## 2026-11-29 06:12 (cheap pulse — 4/5 proposals verified+promoted #11273-11276, 1 held as cross-module conflict)
 ### Context
 Pre-07:00 cheap pulse, ~1h before the daily deep run. Confirmed the 00:21 batch (#11259-11268) all closed (8/8, visible in git log). Backlog 0 eligible going in; 5 fresh proposals (filed 01:13 UTC, continuing the `gear-history/*.md` mirror-sync sweep) were the only untriaged items — 9 other open `seo-proposal`s are pre-existing held (`human` label) or umbrella issues, unchanged.

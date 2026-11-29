@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 08:13 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 12:10 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,46 +8,46 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 710 |
-| Sessions | 766 |
-| Page views | 1,054 |
-| Engagement rate | 50.65% |
-| Avg session (s) | 80 |
+| Active users | 720 |
+| Sessions | 779 |
+| Page views | 1,073 |
+| Engagement rate | 50.45% |
+| Avg session (s) | 81 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 58 | 42 |
-| /drummer/mario-duplantier | 16 | 12 |
+| / | 59 | 43 |
+| /drummer/mario-duplantier | 19 | 14 |
 | /drummer/eloy-casagrande | 15 | 13 |
+| /drummers | 14 | 6 |
+| /songs/fastest-metal-songs | 14 | 10 |
 | /bpm | 13 | 4 |
+| /drummer/bill-ward | 13 | 8 |
 | /quiz | 13 | 5 |
-| /songs/fastest-metal-songs | 13 | 9 |
 | /articles/from-mars-to-sirius-drum-setup | 12 | 11 |
-| /drummer/bill-ward | 12 | 7 |
 | /drummer/igor-cavalera | 12 | 8 |
-| /articles/reign-in-blood-drum-setup | 11 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 473 | 418 |
-| Direct | 289 | 288 |
-| Unassigned | 8 | 8 |
+| Organic Search | 478 | 421 |
+| Direct | 296 | 295 |
+| Unassigned | 6 | 6 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 208 | 208 |
-| United States | 196 | 175 |
+| Singapore | 211 | 211 |
+| United States | 198 | 177 |
 | Canada | 31 | 28 |
 | Germany | 27 | 21 |
+| Brazil | 23 | 22 |
 | Australia | 22 | 22 |
-| Brazil | 22 | 21 |
 | United Kingdom | 18 | 16 |
+| China | 15 | 12 |
 | France | 14 | 13 |
-| China | 13 | 12 |
 | Finland | 11 | 10 |
 
 ## Search Console — Search performance

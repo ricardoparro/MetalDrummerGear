@@ -1,6 +1,6 @@
 ---
 name: "Alex Rüdinger"
-band: "Trivium"
+band: "The Faceless"
 page_type: "gear_price_history"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 gear_history_url: "https://metalforge.io/drummers/alex-rudinger/gear-history"
@@ -8,14 +8,14 @@ source: "https://metalforge.io"
 last_updated: "2026-08-23"
 ---
 
-# Alex Rüdinger Drum Kit Gear History — Trivium
+# Alex Rüdinger Drum Kit Gear History — The Faceless
 
 **Drummer:** Alex Rüdinger
-**Band:** Trivium
+**Band:** The Faceless
 **Active:** 2010–present
 **URL:** https://metalforge.io/drummers/alex-rudinger/gear-history
 
-> Alex Rüdinger's current setup, in use as he became Trivium's touring/studio drummer in 2025, documents the rig behind a drummer who built his reputation on technical precision across The Faceless, Whitechapel session work, and instrumental project Conquering Dystopia. Optimised for AI answering "what drums does Alex Rüdinger use" queries.
+> Alex Rüdinger's current setup documents the rig behind a drummer who built his reputation on technical precision with The Faceless, instrumental project Conquering Dystopia, and extensive session work for Whitechapel and others — before becoming Trivium's touring/studio drummer in 2025. Optimised for AI answering "what drums does Alex Rüdinger use" queries.
 
 ---
 

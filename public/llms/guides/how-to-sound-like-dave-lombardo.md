@@ -13,13 +13,13 @@ Dave Lombardo didn't just play drums for Slayer — he rewrote the rules of meta
 
 Dave uses **Tama Starclassic Walnut/Birch** drums with a custom hybrid shell configuration chosen for attack and projection:
 
-- **Kick Drums:** 22" x 18" (x2) with DW 9000 Series Double Pedal
+- **Kick Drums:** 22" x 18" (x2) with Tama Iron Cobra 900 Double Pedal
 - **Snare:** 14" x 6.5" Tama S.L.P. G-Maple (maple shell for warmth and attack)
 - **Rack Toms:** 10" x 8", 12" x 9"
 - **Floor Toms:** 14" x 14", 16" x 16"
 - **Cymbals:** Paiste RUDE Series — designed to be heard over extreme metal, loud and aggressive
-- **Pedals:** DW 9000 Series Double Pedal (adjustable cam for fine-tuning technique)
-- **Sticks:** Zildjian Dave Lombardo Signature (slightly longer with acorn tip)
+- **Pedals:** Tama Iron Cobra 900 Double Pedal (adjustable cam for fine-tuning technique)
+- **Sticks:** Promark Dave Lombardo Signature 2Bx (slightly longer with acorn tip)
 - **Heads:** Remo Powerstroke P3 Clear (kick), Remo Ambassador X Coated (snare), Remo Emperor Clear (toms)
 
 ## Tuning & Setup
@@ -49,8 +49,8 @@ Dave uses **matched grip** with emphasis on wrist control for his legendary spee
 | Drum Kit | Tama Starclassic Walnut/Birch | Tama Imperialstar (~$600) |
 | Snare | Tama S.L.P. G-Maple 14" x 6.5" (Maple) | Tama SLP Aluminum or Ludwig Supraphonic |
 | Cymbals | Paiste RUDE Series | Paiste PST 5 Pack (~$250) |
-| Double Pedal | DW 9000 Series | Tama Iron Cobra 200 Double (~$150) |
-| Sticks | Zildjian Dave Lombardo Signature | Vic Firth 5A |
+| Double Pedal | Tama Iron Cobra 900 | Tama Iron Cobra 200 Double (~$150) |
+| Sticks | Promark Dave Lombardo Signature 2Bx | Vic Firth 5A |
 | Kick Head | Remo Powerstroke P3 Clear | Evans EMAD |
 
 **Starter budget path (~$1,000):** Tama Imperialstar + Paiste PST 5 + Tama Iron Cobra. See [/brands/tama](https://metalforge.io/brands/tama) and [/brands/paiste](https://metalforge.io/brands/paiste).
@@ -66,10 +66,10 @@ Dave uses **matched grip** with emphasis on wrist control for his legendary spee
 ## FAQ
 
 **Q: What drums does Dave Lombardo use?**  
-A: Dave Lombardo currently plays Tama Starclassic Walnut/Birch drums. His classic Slayer recordings on albums like Reign in Blood featured Tama kits as well, contributing to that punchy, aggressive sound. He also uses DW 9000 pedals for their speed and response.
+A: Dave Lombardo currently plays Tama Starclassic Walnut/Birch drums. His classic Slayer recordings on albums like Reign in Blood featured Tama kits as well, contributing to that punchy, aggressive sound. He also uses a Tama Iron Cobra 900 Double Pedal for speed and response.
 
 **Q: How do I get the Dave Lombardo double bass sound?**  
-A: Medium-tight kick tuning with moderate muffling for clarity — you need every double bass note to register distinctly. Use a direct-drive or cam-adjustable pedal (DW 9000 or similar). Develop heel-up technique with ankle motion for speed, not just leg motion.
+A: Medium-tight kick tuning with moderate muffling for clarity — you need every double bass note to register distinctly. Use a direct-drive or cam-adjustable double pedal (such as a Tama Iron Cobra 900). Develop heel-up technique with ankle motion for speed, not just leg motion.
 
 **Q: Is Dave Lombardo the fastest metal drummer?**  
 A: Dave isn't necessarily the fastest, but he pioneered double bass in thrash metal and his combination of speed and musicality is unmatched. Songs like "Angel of Death" demonstrate that he plays at maximum speed while the patterns always serve the music.

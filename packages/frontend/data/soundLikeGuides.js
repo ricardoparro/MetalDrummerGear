@@ -2891,7 +2891,7 @@ This guide breaks down Kollias's technique, the endurance training behind his st
         finish: 'Custom Nile configurations',
         config: {
           kick: '22" x 18" Bass Drums (x2)',
-          snare: '14" x 6.5" Pearl Masterworks Series Snare',
+          snare: '14" x 6.5" Pearl snare (specific model not independently verified)',
           toms: ['10" x 8" Rack Tom', '12" x 9" Rack Tom'],
           floorToms: ['16" x 16" Floor Tom']
         },
@@ -2900,9 +2900,9 @@ This guide breaks down Kollias's technique, the endurance training behind his st
       },
       snare: {
         brand: 'Pearl',
-        model: 'Pearl Masterworks Series Snare',
+        model: 'Pearl snare (specific model not independently verified)',
         size: '14" x 6.5"',
-        description: "Kollias's Masterworks snare is tuned for maximum articulation at extreme speed. Every note needs to speak clearly at 200+ BPM — the tuning is optimized for precise, cutting attack.",
+        description: "Kollias's snare model is not independently verified, but his Pearl snare is tuned for maximum articulation at extreme speed. Every note needs to speak clearly at 200+ BPM — the tuning is optimized for precise, cutting attack.",
         alternative: "Pearl Free-Floating Steel or Ludwig Supraphonic for similar articulation"
       },
       cymbals: {
@@ -3024,7 +3024,7 @@ This guide breaks down Kollias's technique, the endurance training behind his st
         kit: "Pearl Reference Pure ($3,000+)",
         cymbals: "Meinl Byzance Custom ($1,800+)",
         pedals: "Pearl Demon XR ($600)",
-        snare: "Pearl Masterworks Series ($350)",
+        snare: "Pearl snare, specific model not independently verified ($350 est.)",
         heads: "Full Evans setup ($180)",
         notes: "Recording and touring-ready Kollias sound."
       }
@@ -3048,7 +3048,7 @@ This guide breaks down Kollias's technique, the endurance training behind his st
       },
       {
         question: "What snare does George Kollias use?",
-        answer: "Kollias plays a Pearl Masterworks Series snare tuned for extreme articulation — every note speaks cleanly at 200+ BPM, with tuning characteristics that prioritize attack definition over sustain."
+        answer: "Kollias plays a Pearl snare (specific model not independently verified) tuned for extreme articulation — every note speaks cleanly at 200+ BPM, with tuning characteristics that prioritize attack definition over sustain."
       }
     ],
     related: {

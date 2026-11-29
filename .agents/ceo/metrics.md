@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,47 +8,47 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 723 |
-| Sessions | 782 |
-| Page views | 1,080 |
-| Engagement rate | 50.51% |
-| Avg session (s) | 80 |
+| Active users | 740 |
+| Sessions | 802 |
+| Page views | 1,117 |
+| Engagement rate | 51.00% |
+| Avg session (s) | 81 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 59 | 43 |
-| /drummer/mario-duplantier | 20 | 14 |
+| / | 63 | 47 |
+| /drummer/mario-duplantier | 22 | 14 |
+| /articles/from-mars-to-sirius-drum-setup | 15 | 11 |
 | /drummer/eloy-casagrande | 15 | 13 |
-| /drummers | 14 | 6 |
+| /drummers | 15 | 6 |
 | /songs/fastest-metal-songs | 14 | 10 |
 | /bpm | 13 | 4 |
 | /drummer/bill-ward | 13 | 8 |
 | /quiz | 13 | 5 |
-| /articles/from-mars-to-sirius-drum-setup | 12 | 11 |
 | /drummer/igor-cavalera | 12 | 8 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 480 | 423 |
-| Direct | 297 | 296 |
-| Unassigned | 6 | 6 |
+| Organic Search | 495 | 434 |
+| Direct | 302 | 301 |
+| Unassigned | 8 | 7 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 211 | 211 |
-| United States | 198 | 177 |
+| Singapore | 213 | 213 |
+| United States | 199 | 178 |
 | Canada | 31 | 28 |
-| Germany | 27 | 21 |
-| Brazil | 23 | 22 |
-| Australia | 22 | 22 |
-| United Kingdom | 18 | 16 |
-| China | 15 | 12 |
+| Germany | 28 | 22 |
+| Australia | 24 | 23 |
+| Brazil | 24 | 23 |
+| United Kingdom | 20 | 18 |
+| China | 17 | 12 |
 | France | 14 | 13 |
-| Finland | 12 | 11 |
+| Finland | 13 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

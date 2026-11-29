@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 01:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 06:12 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 693 |
-| Sessions | 748 |
-| Page views | 1,027 |
-| Engagement rate | 50.40% |
+| Active users | 703 |
+| Sessions | 759 |
+| Page views | 1,041 |
+| Engagement rate | 50.33% |
 | Avg session (s) | 80 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 57 | 41 |
+| / | 58 | 42 |
 | /drummer/mario-duplantier | 16 | 12 |
 | /drummer/eloy-casagrande | 15 | 13 |
 | /bpm | 13 | 4 |
@@ -31,20 +31,20 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 459 | 405 |
-| Direct | 285 | 284 |
-| Unassigned | 7 | 7 |
+| Organic Search | 466 | 411 |
+| Direct | 289 | 288 |
+| Unassigned | 8 | 8 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 205 | 205 |
-| United States | 189 | 169 |
-| Canada | 30 | 27 |
+| Singapore | 208 | 208 |
+| United States | 192 | 171 |
+| Canada | 31 | 28 |
 | Germany | 27 | 21 |
+| Australia | 22 | 22 |
 | Brazil | 22 | 21 |
-| Australia | 20 | 20 |
 | United Kingdom | 18 | 16 |
 | France | 14 | 13 |
 | China | 13 | 12 |
@@ -53,43 +53,43 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 17,084 |
-| Clicks | 290 |
-| CTR | 1.70% |
-| Avg position | 7.3 |
+| Impressions | 21,020 |
+| Clicks | 356 |
+| CTR | 1.69% |
+| Avg position | 7.2 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| mario duplantier drum kit | 41 | 5 | 12.20% | 6.8 |
-| gavin harrison cymbal setup | 15 | 2 | 13.33% | 4.2 |
+| mario duplantier drum kit | 49 | 5 | 10.20% | 7.2 |
+| gavin harrison cymbal setup | 16 | 2 | 12.50% | 4.3 |
 | jaska raatikainen drum set | 6 | 2 | 33.33% | 8.5 |
-| shannon larkin drum kit | 10 | 2 | 20.00% | 2.5 |
-| abe cunningham drum kit | 19 | 1 | 5.26% | 8.0 |
+| shannon larkin drum kit | 11 | 2 | 18.18% | 2.4 |
+| abe cunningham drum kit | 24 | 1 | 4.17% | 8.4 |
 | best cymbals for metal | 4 | 1 | 25.00% | 7.8 |
 | best death metal drummer | 2 | 1 | 50.00% | 3.0 |
-| bill ward drum setup 1970 | 3 | 1 | 33.33% | 3.7 |
-| charlie benante drum kit | 10 | 1 | 10.00% | 5.9 |
-| death drummer | 17 | 1 | 5.88% | 7.0 |
+| bill ward black sabbath drum kit | 3 | 1 | 33.33% | 2.0 |
+| bill ward drum setup 1970 | 4 | 1 | 25.00% | 3.8 |
+| charlie benante drum kit | 14 | 1 | 7.14% | 5.9 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,283 | 93 | 1.48% | 7.4 |
-| deu | 688 | 19 | 2.76% | 5.8 |
-| can | 829 | 16 | 1.93% | 7.3 |
-| fra | 333 | 11 | 3.30% | 7.1 |
-| aus | 674 | 10 | 1.48% | 6.7 |
-| bra | 653 | 9 | 1.38% | 8.8 |
-| fin | 232 | 9 | 3.88% | 5.9 |
-| pol | 259 | 9 | 3.47% | 6.3 |
-| swe | 188 | 8 | 4.26% | 6.7 |
-| arg | 144 | 6 | 4.17% | 10.7 |
+| usa | 7,532 | 116 | 1.54% | 7.3 |
+| deu | 850 | 23 | 2.71% | 5.9 |
+| can | 1,038 | 19 | 1.83% | 7.3 |
+| fra | 391 | 14 | 3.58% | 7.2 |
+| aus | 836 | 13 | 1.56% | 7.2 |
+| bra | 818 | 12 | 1.47% | 8.5 |
+| pol | 320 | 11 | 3.44% | 6.1 |
+| fin | 271 | 9 | 3.32% | 5.9 |
+| bel | 138 | 8 | 5.80% | 5.7 |
+| gbr | 1,240 | 8 | 0.65% | 7.4 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| joey jordison drum kit | 55 | 1.82% | 8.1 | open issue to answer better |
+| joey jordison drum kit | 66 | 1.52% | 9.6 | open issue to answer better |
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

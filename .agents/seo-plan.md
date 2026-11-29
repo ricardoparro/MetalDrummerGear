@@ -19142,3 +19142,34 @@ Metrics 2026-11-28 13:02 UTC (per `.agents/ceo/metrics.md`): GA4 761u/818s/1,108
 3. `evolution/` and `brands/` families remain fully swept per prior runs; `gear-history/` fully swept; `endorsements/` confirmed generator-backed, not a standing candidate.
 4. Drum-chair watch due 2026-11-30 (group 1, ISO-week rotation) — next run if it lands Monday.
 5. GSC content-gap: 1 row (`joey jordison drum kit`), already held — no new action unless it regresses.
+
+---
+
+## 2026-11-29 ~XX:xx UTC (SEO Agent run — 5 proposals filed #11273-11277, correction to prior "gear-history/evolution fully swept" claim)
+
+### Context
+Bank check: 20 open `seo-proposal` issues, but only 8 of those are actually untriaged (#11259-11264/#11267/#11268, all already promoted `ai-fix` from the prior run) — the rest are 8 held `human`/`human-founder` founder-review items (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251) and 3 standing umbrellas (#2211/#3810/#3819). Effectively 0 fresh proposals in the bank → well under the 45 cap, filed up to the sparing end of "under 45 → up to 8."
+
+Not Monday (2026-11-29 is Sunday) — weekly drum-chair watch correctly skipped this run per the Monday-only gate.
+
+### Correction to prior calibration
+Last run's note ("`gear-history/` fully swept") was **wrong**. Dispatched two research agents: one audited the 4 `guides/how-to-sound-like-*.md` files never mentioned in any issue history (nick-barker, waltteri-vayrynen, jimmy-degrasso, jon-dette) — all 4 came back clean, confirming the `guides/` family really is close to exhausted. The second checked whether 8 drummers just fixed in `guides/` still had stale facts in their `gear-history/`/`evolution/` sibling mirrors — it found concrete bugs in **5 of 8** (igor-cavalera, hellhammer, matt-greiner, dave-lombardo, nicko-mcbrain). Lesson: "family fully swept" is a snapshot, not a permanent state — every time a fact gets corrected in one mirror (or in root), the sibling mirrors need re-checking, indefinitely. Will stop asserting any family is "fully swept" in future run notes; it just means "nothing open right now."
+
+### Proposals filed this run
+1. **#11273 Igor Cavalera `gear-history.md`** — founding age fabricated as "16 and 15" (root `drummerEvolution.js`: "age 13") + Roots-era cymbal line asserts "Sabian AA Series" as settled fact where root `soundLikeGuides.js` explicitly hedges the brand as "disputed... left unconfirmed." Verified-only rule violation (binding rule #2) on the second point.
+2. **#11274 Hellhammer `gear-history.md` + `evolution.md` (same two bugs, both files)** — snare fabricated as 14"×6.5" (root `api/drummers/index.js` + `drummerEvolution.js` FAQ: 14"×5.5"); both files' FAQ frames his Dimmu Borgir membership as ongoing ("ever since"), but both root sources explicitly agree the tenure ended 2013 — not a cross-module conflict, a plain never-synced bug.
+3. **#11275 Matt Greiner `gear-history.md`** — invents an intermediate "Pearl Vision Series" kit for the Constellations era (2009) and a 14"×5" snare/cam-driven "Pearl Demon Drive" pedal for the Leveler era (2011), where root `drummerEvolution.js` treats 2009-2013 as a single unchanging block: Pearl Reference Series, 14"×6.5" snare, Pearl Eliminator Demon Drive (direct drive).
+4. **#11276 Nicko McBrain `gear-history.md`** — entire cymbal lineage fabricated as Zildjian across every era including the current British Drum Co. era; root (`api/drummers/index.js` current kitOverview + `drummerEvolution.js` era blocks) says Paiste throughout (2002 Series → Signature Series → current 2002 & Signature). Also 1983-1988 snare fabricated as "Pearl Steel" vs root's Ludwig Supraphonic/Premier 2000 — the sibling `evolution/nicko-mcbrain.md` already has this correct, confirming `gear-history.md` is the sole outlier.
+5. **#11277 Flo Mounier None So Vile-era (1992-1998) drum brand** — genuine 3-way conflict: `gear-history.md` says Pearl Session Elite, `evolution.md` says Tama Starclassic Performer, root `drummerEvolution.js` says Pearl MX Series. Filed as founder-level re-verification (same bucket as #10032 etc.), not a mechanical sync fix — no single source resolves which is correct.
+
+### False positives caught before filing (worth recording so the next run doesn't re-find these)
+Initially flagged 2 more findings on **Dave Lombardo** that evaporated under closer verification: `gear-history/dave-lombardo.md`'s "Tama Starclassic Maple" (2001-2010 era) and `evolution/dave-lombardo.md`'s "Paiste Signature" cymbals (same era) both looked like fabrications against the *current*-gear fields in `api/drummers/index.js`/`soundLikeGuides.js` ("Walnut/Birch", "RUDE & 2002 Series") — but `drummerEvolution.js`'s own era-specific 2001-2010 gear block says Maple + Paiste Signature, matching the mirrors exactly. The "current" root fields describe 2020s gear, not the 2001-2010 era — comparing across time periods produces false positives. Dave Lombardo already has 11+ closed issues from prior sweeps; not re-opening this entity for what turned out to be a non-bug. (One real residual: `evolution/dave-lombardo.md`'s era heading says "1995–2010" but its own FAQ says "returned in 2001" and root confirms startYear 2001 — a one-word/one-year typo, too low-value on its own to file given this entity's churn history; noting it here in case a future bundled fix touches this file anyway.)
+
+### GSC / metrics
+Metrics 2026-11-29 01:02 UTC: GA4 693u/748s/1,027v 7d, engagement 50.40%. GSC 17,084 impr/290 clicks/1.70% CTR/pos 7.3. One content-gap row: `joey jordison drum kit` (55 impr, 1.82% CTR, pos 8.1) — already class-2/held by CEO across multiple recent runs (trending positive, 4+ closed CTR-fix issues on this query already). Not re-actioned.
+
+### Next run
+1. Watch #11259-11264/#11267/#11268 (prior batch) and #11273-11277 (this run) through CEO triage — #11277 should land in the founder-review queue, not straight to Roadie.
+2. Sibling-mirror check-after-fix is a repeatable pattern: next run, pick another 6-8 recently-fixed `guides/*.md` drummers and check their `gear-history/`/`evolution/` siblings the same way — this run's 5-of-8 hit rate suggests real remaining yield here, not exhaustion.
+3. Drum-chair watch due first Monday run (2026-11-30) — group by ISO week % 4.
+4. GSC content-gap: 1 row (`joey jordison drum kit`), already held — no new action unless it regresses.

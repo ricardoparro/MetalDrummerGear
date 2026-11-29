@@ -7,18 +7,18 @@
 
 ## Overview
 
-Pete Sandoval is widely recognized as the godfather of death metal drumming — the musician who defined the technical template for an entire genre. As the original drummer of Morbid Angel from 1988 through 2013, Sandoval was the rhythmic architect behind landmark albums like "Altars of Madness," "Blessed Are the Sick," and "Covenant" — recordings that established death metal's sonic identity and technical standard. What set Sandoval apart was not just his speed — though his double bass capability at 300+ BPM was genuinely unprecedented in the late 1980s — but his hyper-precision. Every note in a Sandoval blast beat has the same volume, the same timing, the same attack. He set the standard that every subsequent death metal drummer has been measured against. His Pearl Reference setup, Zildjian A series cymbals, and Tama Speed Cobra pedals are the tools behind death metal's definitive drum sound.
+Pete Sandoval is widely recognized as the godfather of death metal drumming — the musician who defined the technical template for an entire genre. As the original drummer of Morbid Angel from 1988 to 2010 — before spinal disc surgery sidelined him permanently — Sandoval was the rhythmic architect behind landmark albums like "Altars of Madness," "Blessed Are the Sick," and "Covenant" — recordings that established death metal's sonic identity and technical standard. What set Sandoval apart was not just his speed — though his double bass capability at 300+ BPM was genuinely unprecedented in the late 1980s — but his hyper-precision. Every note in a Sandoval blast beat has the same volume, the same timing, the same attack. He set the standard that every subsequent death metal drummer has been measured against. His ddrum kit and hardware (specific models not independently verified) are the tools behind death metal's definitive drum sound — his cymbal brand has never been publicly confirmed.
 
 ## Kit Setup
 
-Pete Sandoval plays **Pearl Reference / Pearl Masters** drums with a setup engineered for maximum articulation at extreme tempos:
+Pete Sandoval plays a **ddrum** kit (specific model not independently verified) with a setup engineered for maximum articulation at extreme tempos:
 
-- **Kick Drums:** 22" x 16" (x2) with Tama Speed Cobra HP910LW Double Pedal
-- **Snare:** 14" x 5" Pearl Sensitone Steel
+- **Kick Drums:** 22" x 16" (x2) with ddrum hardware double pedal (specific model not independently verified)
+- **Snare:** Brand/model not independently verified
 - **Rack Toms:** 10" x 8", 12" x 9"
 - **Floor Toms:** 14" x 14", 16" x 16"
-- **Cymbals:** Zildjian A Series — bright, cutting, articulate
-- **Pedals:** Tama Speed Cobra HP910LW Double Pedal
+- **Cymbals:** Brand/model not independently verified — no cymbal brand has ever been publicly confirmed for Sandoval
+- **Pedals:** ddrum hardware double pedal (specific model not independently verified)
 - **Sticks:** Vic Firth 5B/2B
 - **Heads:** Remo — reportedly Pinstripe or Emperor (specific per-position models not publicly confirmed)
 
@@ -27,7 +27,7 @@ Pete Sandoval plays **Pearl Reference / Pearl Masters** drums with a setup engin
 Sandoval tunes for maximum attack and definition. Death metal production demands that each drum element speaks clearly within a dense, distorted mix:
 
 - **Kick:** Medium-tight tension with heavy muffling — foam pillow on batter head, port hole in resonant head. The early Morbid Angel kick sound is defined by 'click' attack rather than low-end boom. At 260 BPM, sustain creates blur; the muffling ensures each note speaks distinctly.
-- **Snare:** High tension, minimal muffling. Steel shell at high tension = the Morbid Angel crack. Bright and cutting, designed to penetrate dense guitar distortion with frequency-specific attack. Bottom head slightly higher than top for sensitivity on ghost notes.
+- **Snare:** High tension, minimal muffling — the Morbid Angel crack. Bright and cutting, designed to penetrate dense guitar distortion with frequency-specific attack. Bottom head slightly higher than top for sensitivity on ghost notes.
 - **Toms:** Medium-high tension, one Moongel per tom. Quick attack and clean decay for fast, precise fill passages. Each tom tuned a major third to perfect fourth apart for clear pitch differentiation.
 
 ## Technique Tips
@@ -46,14 +46,14 @@ Sandoval plays **matched grip** with a technique focused on wrist-driven efficie
 
 | Item | Sandoval's Spec | Budget Alternative |
 |------|----------------|-------------------|
-| Drum Kit | Pearl Reference / Pearl Masters | Pearl Export Series (~$650) |
-| Snare | Pearl Sensitone Steel 14" x 5" | Ludwig Supraphonic 14" x 5" |
-| Cymbals | Zildjian A Series | Zildjian ZHT / Planet Z Set (~$250) |
-| Pedal | Tama Speed Cobra HP910LW | Tama Iron Cobra 200 (~$120) |
+| Drum Kit | ddrum (specific model not independently verified) | Any entry-level double-bass-ready kit (~$650) |
+| Snare | Brand/model not independently verified | Ludwig Supraphonic 14" x 5" |
+| Cymbals | Brand/model not independently verified | Any budget cymbal set (~$250) |
+| Pedal | ddrum hardware (specific model not independently verified) | Any entry-level double pedal (~$120) |
 | Sticks | Vic Firth 5B/2B | Promark 5B/2B |
 | Heads | Remo Pinstripe or Emperor (specific per-position models unconfirmed) | Evans G2 Clear |
 
-**Starter budget path (~$900):** Pearl Export + Zildjian ZHT + Tama Iron Cobra 200. See [/brands/pearl](https://metalforge.io/brands/pearl) and [/brands/zildjian](https://metalforge.io/brands/zildjian).
+**Starter budget path (~$900):** Any entry-level double-bass-ready kit + any budget cymbal set + any entry-level double pedal. Sandoval's specific drum, cymbal, and pedal models were never publicly documented, so this tier focuses on confirmed essentials rather than brand matches.
 
 ## Practice Routine
 
@@ -72,7 +72,7 @@ A: Pete Sandoval is associated with the alternating double bass blast beat style
 A: At his peak, Pete Sandoval demonstrated double bass capability at 300+ BPM in controlled settings. In live Morbid Angel performances and studio recordings, sustained blast beats typically run 240-270 BPM. His landmark work on Altars of Madness (1989) and Covenant (1993) features sustained extreme tempos that remained the technical benchmark for years.
 
 **Q: What pedals does Pete Sandoval use?**  
-A: Pete Sandoval used Tama Speed Cobra pedals during key recording and touring periods. The Speed Cobra's rolling glide footboard and lightweight aluminum construction suit his technique — the fast response and light action reduce fatigue during extended blast beat passages at 240-270 BPM.
+A: Pete Sandoval's hardware endorsement was with ddrum, the same brand as his drum kit, but his exact pedal model was never publicly documented.
 
 **Q: What makes Pete Sandoval's blast beat different from other death metal blast beats?**  
 A: Sandoval's primary blast is the alternating blast — hands alternate between snare and cymbal while both feet fire independent alternating 16th notes. This creates a denser rhythmic texture than the traditional blast, where kick follows the snare hand. The alternating approach makes the kick pattern more subdivided, producing a more complex polyrhythmic feel at extreme tempos.

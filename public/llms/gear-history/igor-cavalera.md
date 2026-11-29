@@ -20,7 +20,7 @@
 - **Sticks:** Whatever was available locally
 - **Original setup cost (1984):** ~$200 (Brazilian cruzeiros equivalent)
 - **Inflation-adjusted to 2026:** ~$630
-- **Notable:** Founded Sepultura in Belo Horizonte with his brother Max at ages 16 and 15. The family had very little money; the kit was cobbled together from available components. This is one of the most compelling "budget gear to pro" origin stories in extreme metal.
+- **Notable:** Founded Sepultura in Belo Horizonte with his brother Max at age 13. The family had very little money; the kit was cobbled together from available components. This is one of the most compelling "budget gear to pro" origin stories in extreme metal.
 
 ### Bestial Devastation / Morbid Visions / Schizophrenia Era (1985–1987)
 
@@ -73,7 +73,7 @@
 
 - **Drums:** Pearl Masters Custom 5-piece — 22"×16" kick, 10"×9" rack, 12"×10" rack, 16"×16" floor
 - **Snare:** Pearl Chrome Steel 14"×6.5", 10-lug
-- **Cymbals:** Sabian AA Series — 14" hi-hats, 16" and 18" crashes, 20" ride, 18" China
+- **Cymbals:** Brand disputed between sources for this era and left unconfirmed pending a corroborating source
 - **Pedal:** DW 5002 double pedal chain drive
 - **Sticks:** Vic Firth 5A Hickory, wood tip
 - **Heads:** Remo Emperor (toms, coated snare batter), Powerstroke P3 (kick)
@@ -99,7 +99,7 @@
 ## FAQ
 
 **Q: What drum kit did Igor Cavalera use on Roots?**  
-A: Igor used a Pearl Masters Custom 5-piece shell pack for the Roots sessions (1996), with Sabian AA cymbals and a DW 5002 double pedal. The complete setup cost approximately $4,703 in 1996 dollars, equivalent to around $9,800 adjusted for 2026 inflation.
+A: Igor used a Pearl Masters Custom 5-piece shell pack for the Roots sessions (1996), with a DW 5002 double pedal. His cymbal brand for this era is disputed between sources and left unconfirmed pending a corroborating source. The complete setup cost approximately $4,703 in 1996 dollars, equivalent to around $9,800 adjusted for 2026 inflation.
 
 **Q: What was Igor Cavalera's first drum kit?**  
 A: Igor's first kit was an unnamed Brazilian-manufactured instrument, assembled from mismatched shells, that he played when Sepultura formed in Belo Horizonte in 1984. The setup cost roughly $200 equivalent — one of the lowest-cost origins documented for a major extreme metal drummer.
@@ -108,7 +108,7 @@ A: Igor's first kit was an unnamed Brazilian-manufactured instrument, assembled 
 A: Igor secured a Pearl endorsement around the time of the Arise album (1991), moving from the Pearl Export he had used on Beneath the Remains to the Pearl Masters Custom series.
 
 **Q: What cymbals did Igor Cavalera use on Roots?**  
-A: Igor used Sabian AA Series cymbals on Roots (1996) — including 14" hi-hats, 16" and 18" crashes, a 20" ride, and an 18" China cymbal.
+A: Igor's cymbal brand for the Roots era (1996) is disputed between sources and left unconfirmed pending a corroborating source.
 
 **Q: How much did Igor Cavalera's Roots kit cost in today's money?**  
 A: Igor's 1996 Roots-era Pearl Masters Custom setup cost approximately $4,703 at the time. Adjusted for CPI inflation to 2026, that is equivalent to approximately $9,800.

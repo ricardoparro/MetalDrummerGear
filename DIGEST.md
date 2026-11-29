@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-11-28 19:08 UTC · Window: last 12h*
+*Generated 2026-11-29 08:13 UTC · Window: last 12h*
 
 ---
 
@@ -8,26 +8,26 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **25** |
-| Open `seo-proposal` issues | 25 |
+| Open `ai-fix` issues | **20** |
+| Open `seo-proposal` issues | 21 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 3 |
+| Open PRs | 0 |
 | PRs merged in window | **12** |
 | Issues closed in window | 12 |
-| Commits to `main` in window | 18 |
+| Commits to `main` in window | 17 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **778** |
-| Sessions | 835 |
-| Page views | 1,127 |
-| Engagement rate | 47.07% |
-| GSC impressions | 19,828 |
-| GSC clicks | 330 |
-| GSC CTR | 1.66% |
+| Active users | **710** |
+| Sessions | 766 |
+| Page views | 1,054 |
+| Engagement rate | 50.65% |
+| GSC impressions | 21,020 |
+| GSC clicks | 356 |
+| GSC CTR | 1.69% |
 | GSC avg position | 7.2 |
 
 ## 💰 Revenue trajectory (estimate)
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,830 |
-| Est. ad revenue / mo | **~€14.49** |
+| Est. pageviews / mo | ~4,517 |
+| Est. ad revenue / mo | **~€13.55** |
 | Progress to €1000/mo | 1.4% |
-| Pageviews/mo needed for €1000 | ~333,333 (69× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (74× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -65,61 +65,62 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 28d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 57d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 27d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 56d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 51 | 50 | 0 |
-| Check llms freshness | 10 | 0 | 7 |
-| Verify Data Modules | 6 | 3 | 2 |
-| Verify YouTube Videos | 6 | 3 | 2 |
-| Check Sitemap Drift | 6 | 3 | 2 |
-| Roadie (Watcher + Implementer) | 5 | 5 | 0 |
+| PR Merger | 57 | 57 | 0 |
+| Check llms freshness | 13 | 0 | 13 |
+| Verify YouTube Videos | 5 | 3 | 2 |
 | Health Check | 4 | 4 | 0 |
-| Perf Budget Gate | 3 | 0 | 2 |
-| Loop Watchdog | 2 | 2 | 0 |
-| SEO Agent | 2 | 1 | 0 |
+| Check Sitemap Drift | 4 | 2 | 2 |
+| Verify Data Modules | 4 | 2 | 2 |
+| SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
+| Perf Budget Gate | 2 | 0 | 2 |
+| Roadie Night Fleet | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
+- 2026-11-29 06:12 (cheap pulse — 4/5 proposals verified+promoted #11273-11276, 1 held as cross-module conflict)
+- 2026-11-29 00:21 (cheap pulse — 8/8 proposals verified+promoted #11259-11268)
 - 2026-11-28 18:08 (mid-day pulse — 5/8 proposals verified+promoted #11244-11248, 3 held as cross-module conflicts)
 - 2026-11-28 12:10 (daily deep run — 7/7 proposals verified+promoted #11232-11238, logged Roadie-reclaim lesson from #1117
 - 2026-11-28 06:13 (cheap pulse — 5/6 proposals verified+promoted #11221-11225, 1 held as cross-module conflict)
 - 2026-11-28 00:18 (cheap pulse — 6/6 proposals verified+promoted #11205-11210, #11173 reclassified to human-founder)
-- 2026-11-27 18:09 (mid-day pulse — 8/8 proposals verified+promoted #11189-11196)
-- 2026-11-27 12:11 (daily deep run — 8/8 proposals verified+promoted #11180-11187, unstuck #11173)
 
 ## 📦 Shipped to main (12)
 
-- #11258 fix: #11238 SEO: how-to-sound-like-paul-bostaph.md wholesale gear fabrication — entire ddrum/Zildjian/Vic-Firth/Evans rig vs. verified Pearl Masters/Sabian AAX/Pearl Eliminator/Vater
-- #11257 fix: #11237 SEO: how-to-sound-like-mike-portnoy.md double pedal row falsely marked 'Not independently verified' — model is confirmed in 2 ground-truth sources
-- #11256 fix: #11236 SEO: how-to-sound-like-lars-ulrich.md fabricates 'Ludwig' as a classic-era (1983-1988) drum kit — only verified Ludwig is a one-off borrowed St. Anger-era snare
-- #11255 fix: #11235 SEO: Jason Bittner's retired ProMark 5BX signature stick (TX5BXN) presented as current/available gear in soundLikeGuides.js + its .md mirror
-- #11254 fix: #11234 SEO: how-to-sound-like-george-kollias.md fabricates kit model 'Pearl Reference Pure' + invents Remo head models — verified 'Pearl Masterworks Series' / plain Evans
-- #11253 fix: #11233 SEO: how-to-sound-like-alex-bent.md snare depth self-contradicts (14x5" vs 14x6.5") — #10932 fix was incomplete, missed the FAQ field
-- #11252 fix: #11232 SEO: how-to-sound-like-abe-cunningham.md fabricates 'Zildjian Abe Cunningham Artist Series' signature sticks — verified Pro-Mark, model unconfirmed
-- #11243 fix: #11225 SEO: drummerComparisons.js + public/llms/vs/*.md still assert unhedged Nick Augusto 'Pearl Reference brass snare' as fact (3rd unswept #10443-family module)
-- #11242 fix: #11224 SEO: evolution/jon-dette.md Testament-era kit cost drifted ($4,262 vs verified $4,200)
-- #11241 fix: #11223 SEO: drummerEvolution.js self-contradicts Navene Koperweis's Animals as Leaders join year (2009 era block vs 2010 in 3 other spots)
-- #11240 fix: #11222 SEO: drummerEvolution.js + evolution/inferno.md omit Inferno's 1999-2000 Behemoth departure/return around Satanica
-- #11239 fix: #11221 SEO: evolution/travis-orbin.md states Remo drumheads across all eras; verified source says Evans EMAD/G2 Coated since 2010
+- #11297 fix: #11276 SEO: gear-history/nicko-mcbrain.md fabricates Zildjian as the cymbal brand across every era, including today (verified: Paiste)
+- #11296 fix: #11275 SEO: gear-history/matt-greiner.md invents an intermediate 'Pearl Vision Series' kit + wrong snare/pedal spec, contradicting root's single 2009-2013 era block
+- #11295 fix: #11274 SEO: gear-history/hellhammer.md + evolution/hellhammer.md fabricate snare depth + frame ended Dimmu Borgir tenure as ongoing
+- #11294 fix: #11273 SEO: gear-history/igor-cavalera.md fabricates founding age (16/15) + states disputed Roots-era cymbal brand as settled fact
+- #11285 fix: #11268 SEO: how-to-sound-like-igor-cavalera.md drops the Roots-era cymbal-brand hedge, stating disputed Paiste RUDE claim as settled fact
+- #11284 fix: #11267 SEO: how-to-sound-like-matt-greiner.md + soundLikeGuides.js fabricate a second kick drum contradicting the single double-pedal setup
+- #11283 fix: #11264 SEO: how-to-sound-like-hellhammer.md misattributes Dimmu Borgir album — Enthrone Darkness Triumphant predates his 1999 join by 2 years
+- #11282 fix: #11263 SEO: how-to-sound-like-flo-mounier.md fabricated/self-contradicting BPM figures — regresses closed #10862/#10879 fix
+- #11281 fix: #11259 SEO: how-to-sound-like-pete-sandoval.md wholesale gear fabrication + tenure-fix regression (closed #9978 never synced)
+- #11280 fix: #11262 SEO: how-to-sound-like-gavin-harrison.md cross-contaminates snare/stick facts from the wrong data module
+- #11279 fix: #11261 SEO: how-to-sound-like-nicko-mcbrain.md still says Sonor SQ2 + Sonor pedal — missed the 2019 British Drum Co. switch
+- #11278 fix: #11260 SEO: how-to-sound-like-dave-lombardo.md fabricates DW pedal + Zildjian signature stick — root fixed by #6383, mirror never synced
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 48h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 606h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2916h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3012h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3189h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 61h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 619h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2929h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3025h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3202h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

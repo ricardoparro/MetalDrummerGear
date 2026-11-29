@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 07:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 08:13 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 706 |
-| Sessions | 762 |
-| Page views | 1,045 |
-| Engagement rate | 50.39% |
+| Active users | 710 |
+| Sessions | 766 |
+| Page views | 1,054 |
+| Engagement rate | 50.65% |
 | Avg session (s) | 80 |
 
 ### Top pages (by page views, last 7d)
@@ -24,14 +24,14 @@
 | /quiz | 13 | 5 |
 | /songs/fastest-metal-songs | 13 | 9 |
 | /articles/from-mars-to-sirius-drum-setup | 12 | 11 |
+| /drummer/bill-ward | 12 | 7 |
 | /drummer/igor-cavalera | 12 | 8 |
 | /articles/reign-in-blood-drum-setup | 11 | 6 |
-| /drummers | 11 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 469 | 414 |
+| Organic Search | 473 | 418 |
 | Direct | 289 | 288 |
 | Unassigned | 8 | 8 |
 | AI Assistant | 1 | 1 |
@@ -40,7 +40,7 @@
 | Country | Sessions | Users |
 | --- | --- | --- |
 | Singapore | 208 | 208 |
-| United States | 194 | 173 |
+| United States | 196 | 175 |
 | Canada | 31 | 28 |
 | Germany | 27 | 21 |
 | Australia | 22 | 22 |

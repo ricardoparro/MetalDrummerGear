@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 12:10 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 13:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,17 +8,17 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 720 |
-| Sessions | 779 |
-| Page views | 1,073 |
-| Engagement rate | 50.45% |
-| Avg session (s) | 81 |
+| Active users | 723 |
+| Sessions | 782 |
+| Page views | 1,080 |
+| Engagement rate | 50.51% |
+| Avg session (s) | 80 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
 | / | 59 | 43 |
-| /drummer/mario-duplantier | 19 | 14 |
+| /drummer/mario-duplantier | 20 | 14 |
 | /drummer/eloy-casagrande | 15 | 13 |
 | /drummers | 14 | 6 |
 | /songs/fastest-metal-songs | 14 | 10 |
@@ -31,8 +31,8 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 478 | 421 |
-| Direct | 296 | 295 |
+| Organic Search | 480 | 423 |
+| Direct | 297 | 296 |
 | Unassigned | 6 | 6 |
 | AI Assistant | 1 | 1 |
 
@@ -48,7 +48,7 @@
 | United Kingdom | 18 | 16 |
 | China | 15 | 12 |
 | France | 14 | 13 |
-| Finland | 11 | 10 |
+| Finland | 12 | 11 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

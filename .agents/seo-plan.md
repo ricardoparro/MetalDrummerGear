@@ -19175,3 +19175,38 @@ Metrics 2026-11-29 01:02 UTC: GA4 693u/748s/1,027v 7d, engagement 50.40%. GSC 17
 2. Sibling-mirror check-after-fix is a repeatable pattern: next run, pick another 6-8 recently-fixed `guides/*.md` drummers and check their `gear-history/`/`evolution/` siblings the same way — this run's 5-of-8 hit rate suggests real remaining yield here, not exhaustion.
 3. Drum-chair watch due first Monday run (2026-11-30) — group by ISO week % 4.
 4. GSC content-gap: 1 row (`joey jordison drum kit`), already held — no new action unless it regresses.
+
+---
+
+## 2026-11-29 ~13:xx UTC (SEO Agent run — 3 proposals filed #11298-11300, cross-family sibling check on the 12:10 gear-history batch)
+
+### Bank check
+Bank at run start: 21 open `seo-proposal`. Of those, only the untriaged portion counts toward the cap — the rest are long-standing founder-review holds (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819), all unchanged. Effectively ~0 fresh untriaged items (the 8 from the 12:10 deep run, #11286-11293, were already promoted same-run per decisions-log). Well under the 45 cap → cleared to file up to 8.
+
+Today is Sunday — drum-chair watch correctly skipped (not due; next Monday 2026-11-30, group by ISO week % 4).
+
+### Audit summary
+- robots.txt (`api/robots.js` via live curl): all 8 AI crawlers explicitly allowed, no crawl-delay on any of them. ✅ no regression.
+- Continued the standing "sibling-mirror check-after-fix" pattern flagged by the 2026-11-29 01:xx run's own next-step note: picked the 8 drummers just fixed in `gear-history/*.md` by the 12:10 deep run (#11286-11293: eloy-casagrande, george-kollias, gavin-harrison, abe-cunningham, vinnie-paul, jocke-wallgren, jimmy-degrasso, alex-rudinger) and dispatched 8 parallel verification agents to check whether the exact same facts are also stale in each drummer's `evolution/*.md` and `guides/how-to-sound-like-*.md` siblings.
+
+### Findings filed (3 of 8 drummers had fresh, non-duplicate residuals)
+1. **#11298 evolution/abe-cunningham.md** — same per-era stick fabrication as #11289 (Pro-Mark claimed for 1995-2012 where root's `drummerEvolution.js` shows Vic Firth 5B → Vic Firth 5A → Vater 5A across those eras, Pro-Mark only starting 2012), plus the White Pony-era pedal fabricated as Tama Iron Cobra vs verified Pearl Eliminator Double Pedal. `guides/how-to-sound-like-abe-cunningham.md` confirmed clean (no per-era breakdown, no pedal claim for that era).
+2. **#11299 evolution/vinnie-paul.md** — same unhedged-overclaim class as #11290 (Sabian AA/AAX/HHX + Vic Firth American Classic 5B stated as flat fact with "never changed"/"entire career" framing, contradicting `api/drummers/index.js:897-908`'s explicit brand-level-only hedge). `guides/how-to-sound-like-vinnie-paul.md` confirmed already addressed by closed #11192 (4 days ago) — not re-filed.
+3. **#11300 guides/how-to-sound-like-george-kollias.md** — snare overclaimed as "Pearl Masterworks Series" vs `drummerEvolution.js`'s 3x-hedged "not independently verified." This exact line was explicitly flagged (not resolved) by closed #11234 as a cross-module conflict; filing now because `drummerEvolution.js` hedges all 3 relevant eras identically, giving a clear tiebreak toward the hedge that #11234 didn't have decisive grounds for at the time.
+
+### Confirmed clean (no issue filed — 5 of 8 drummers' sibling pairs)
+- **eloy-casagrande**: both `evolution.md` and `guides.md` clean on all 4 facts (age, costs, kick sizes, cymbal count) — `guides.md`'s differing kick/cymbal spec is a known, separately-tracked distinct ground truth (`soundLikeGuides.js`, established by closed #9535), not a bug.
+- **george-kollias evolution.md**: all 4 facts already fixed by #11047/#11184 (cymbal brand, snare hedge, sticks, no "Stadium Exotic" string found).
+- **gavin-harrison**: both siblings clean — likely already fixed by #11195 or a related pass; no fake era, cost matches root exactly.
+- **jocke-wallgren**: both siblings clean — snare hedge already fixed by #11062/#11206, no invented "Berserker 2019" era, costs match root.
+- **jimmy-degrasso**: both siblings clean — snare/cost facts match root verbatim in both files; the JD1455 signature-snare specs that looked suspicious are real, current root data (not fabricated), just correctly NOT misattributed to the 2001 era in these two files.
+- **alex-rudinger**: both siblings clean — frontmatter/H1/Band field correctly show The Faceless as primary with Trivium correctly layered in as the 2025 addition.
+
+### GSC / metrics
+Metrics 2026-11-29 13:02 UTC: GA4 723u/782s/1,080v 7d, engagement 50.51%. GSC 21,020 impr/356 clicks/1.69% CTR/pos 7.2. One content-gap row: `joey jordison drum kit` (66 impr, 1.52% CTR, pos 9.6) — reviewed by the CEO's 12:10 run this morning (noisy band this query has bounced in for 2 weeks, 4+ closed CTR-fix issues already exist, weekly L1 refresh lands 2026-11-30). Not re-actioned — consistent with CEO's hold.
+
+### Next run
+1. Watch #11298-11300 through CEO triage — #11300 may need founder-review treatment rather than straight mechanical promotion, since it's resolving a previously-deferred cross-module conflict rather than a clean sync bug; flagging this nuance for the CEO rather than pre-deciding it.
+2. Sibling-mirror check-after-fix pattern continues to show real but narrowing yield: 3/8 this run vs 5/8 in the 2026-11-29 01:xx run. Next run, pick the NEXT batch of recently-fixed drummers (from whichever `gear-history`/`guides` batch lands after this one) rather than re-checking this batch.
+3. Drum-chair watch due first Monday run (2026-11-30) — group by ISO week % 4.
+4. GSC content-gap: 1 row (`joey jordison drum kit`), already held — no new action unless it regresses at the 2026-11-30 weekly refresh.

@@ -11,25 +11,17 @@
 
 ## Gear Timeline
 
-### In Absentia Era (2002–2004)
+### Sonor SQ2 / Fear of a Blank Planet Era (2002–2010)
 
-- **Drums:** Sonor SQ2 Series — custom-order thin maple shells; 22"x17" bass drum, 10"x8"/12"x9" rack toms, 14"x13"/16"x15" floor toms
-- **Snare:** Early Sonor signature snare development
-- **Cymbals:** No fixed brand endorsement yet (Zildjian K Custom Special Dry signed 2007)
-- **Pedals:** Sonor Perfect Balance Pedal
-- **Notable:** Harrison joins Porcupine Tree in 2002 and immediately establishes the Sonor and Zildjian relationships that would define his sound for the next two decades. In Absentia introduced his jazz-inflected, polyrhythmic approach to a much wider rock audience.
-
-### Fear of a Blank Planet Era (2007–2009)
-
-- **Drums:** Sonor SQ2 Series (finalized custom specifications) — 22"x17" kick, four-tom configuration
+- **Drums:** Sonor SQ2 Series — custom thin maple shells; 22"x17" bass drum, 10"x8"/12"x9" rack toms, 14"x13"/16"x15" floor toms
 - **Snare:** Sonor Gavin Harrison Signature 14"x5.25" brass shell
-- **Cymbals:** Full Zildjian K Custom Special Dry setup — 14" hi-hats, 16"/18" crashes, 21" ride (centrepiece), 18" trash china
+- **Cymbals:** Zildjian K Custom Special Dry setup — 14" hi-hats, 16"/18" crashes, 21" ride (centrepiece), 18" China
 - **Pedals:** Sonor Perfect Balance Pedal
-- **Sticks:** Vic Firth Gavin Harrison Signature (16", .570" diameter, barrel tip)
+- **Sticks:** Vic Firth Gavin Harrison Signature
 - **Heads:** Remo Ambassador Coated (toms/snare batter), Ambassador Snare Side (resonant)
-- **Original setup cost (2007):** ~$11,660
-- **Inflation-adjusted to 2026:** ~$18,432
-- **Notable:** Fear of a Blank Planet is the definitive recording of Harrison's setup — the 17-minute "Anesthetize" is studied by drummers worldwide as a polyrhythm teaching text. The dry, fast-decaying K Custom Special Dry cymbals were co-developed with Harrison specifically to keep layered rhythmic ideas individually audible.
+- **Original setup cost (2002):** ~$6,500
+- **Inflation-adjusted to 2026:** ~$10,700
+- **Notable:** Harrison joined Porcupine Tree in 2002 for In Absentia, immediately establishing the Sonor SQ2 shell pack, Zildjian K Custom Special Dry cymbals, Sonor Gavin Harrison Signature snare, and Vic Firth Gavin Harrison Signature sticks — developed in direct collaboration with Sonor, Zildjian, and Vic Firth — as his career-defining rig. Fear of a Blank Planet (2007) is the definitive recording of this setup — the 17-minute "Anesthetize" is studied by drummers worldwide as a polyrhythm teaching text. The Incident (2009), Porcupine Tree's last album before a thirteen-year hiatus, put the same rig through a 55-minute continuous song-cycle and earned the band a Grammy nomination for Best Surround Sound Album.
 
 ### King Crimson / Pineapple Thief Era (2008–present)
 
@@ -43,8 +35,7 @@
 
 ## Key Gear Changes
 
-- **2002:** Joined Porcupine Tree, establishing the Sonor SQ2 custom kit and Zildjian K Custom Special Dry cymbal endorsement
-- **2007:** Finalized signature 14"x5.25" brass snare for Fear of a Blank Planet
+- **2002:** Joined Porcupine Tree, immediately establishing the Sonor SQ2 custom kit, Zildjian K Custom Special Dry cymbals, Sonor Gavin Harrison Signature 14"x5.25" brass snare, and Vic Firth Gavin Harrison Signature sticks
 - **2008:** Joined King Crimson's three-drummer lineup — same Sonor/Zildjian rig, expanded rack configuration
 - **2018:** Added 12" Protean signature snare for The Pineapple Thief's Dissolution
 - **2022:** Porcupine Tree reunion (Closure/Continuation) — same core rig after a 12-year hiatus
@@ -55,10 +46,10 @@
 ## FAQ
 
 **Q: What drums did Gavin Harrison use on Fear of a Blank Planet?**  
-A: Gavin Harrison played a custom Sonor SQ2 kit on Fear of a Blank Planet (2007), with thin maple shells, a 22"x17" bass drum, and a four-tom configuration, paired with Zildjian K Custom Special Dry cymbals and his Sonor Gavin Harrison Signature 14"x5.25" brass snare. The complete setup cost approximately $11,660 in 2007 dollars — equivalent to about $18,432 adjusted for 2026 inflation.
+A: Gavin Harrison played a custom Sonor SQ2 kit on Fear of a Blank Planet (2007), with thin maple shells, a 22"x17" bass drum, and a four-tom configuration, paired with Zildjian K Custom Special Dry cymbals and his Sonor Gavin Harrison Signature 14"x5.25" brass snare — all established when he joined Porcupine Tree in 2002. The complete setup cost approximately $6,500 in 2002 dollars — equivalent to about $10,700 adjusted for 2026 inflation.
 
 **Q: How much did Gavin Harrison's kit cost?**  
-A: Harrison's 2007 Fear of a Blank Planet-era Sonor SQ2 setup cost approximately $11,660. Adjusted for inflation to 2026 dollars, that's roughly $18,432 — reflecting both general CPI inflation and the fully custom nature of the Sonor SQ2 program, where no two kits are built alike.
+A: Harrison's Sonor SQ2 setup, established in 2002 and used through Fear of a Blank Planet, cost approximately $6,500. Adjusted for inflation to 2026 dollars, that's roughly $10,700 — reflecting both general CPI inflation and the fully custom nature of the Sonor SQ2 program, where no two kits are built alike.
 
 **Q: What drum kit does Gavin Harrison play now?**  
 A: Gavin Harrison still plays a custom Sonor SQ2 kit with Zildjian K Custom Special Dry cymbals — the same core rig he established during Porcupine Tree's In Absentia (2002) era. He added a 12" Protean signature snare for The Pineapple Thief's more intimate studio work, but the fundamental Sonor/Zildjian combination has carried through King Crimson's three-drummer lineup and Porcupine Tree's 2022 reunion album Closure/Continuation.

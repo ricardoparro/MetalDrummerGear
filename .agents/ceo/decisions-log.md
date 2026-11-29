@@ -5,6 +5,36 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-11-29 00:21 UTC*
 
 ---
+## 2026-11-29 06:12 (cheap pulse — 4/5 proposals verified+promoted #11273-11276, 1 held as cross-module conflict)
+### Context
+Pre-07:00 cheap pulse, ~1h before the daily deep run. Confirmed the 00:21 batch (#11259-11268) all closed (8/8, visible in git log). Backlog 0 eligible going in; 5 fresh proposals (filed 01:13 UTC, continuing the `gear-history/*.md` mirror-sync sweep) were the only untriaged items — 9 other open `seo-proposal`s are pre-existing held (`human` label) or umbrella issues, unchanged.
+
+### Actions taken
+Live-verified all 5 directly against ground truth (`api/drummers/index.js`, `drummerEvolution.js`, `soundLikeGuides.js`) before promoting:
+- #11273 Igor Cavalera: confirmed `drummerEvolution.js` origin era = "age 13" vs `.md`'s fabricated "ages 16 and 15"; confirmed `soundLikeGuides.js:5013/5139` hedges the Roots-era cymbal brand as disputed/unconfirmed vs `.md`'s confident "Sabian AA Series" spec for that era.
+- #11274 Hellhammer: confirmed root snare `api/drummers/index.js:1484` = 14x5.5" vs both `gear-history.md` and `evolution.md` stating 6.5"; confirmed root Dimmu Borgir period `1999–2013, current: false` vs both mirrors' FAQ claiming ongoing dual membership.
+- #11275 Matt Greiner: confirmed root `drummerEvolution.js:3820-3860` single 2009-2013 era block (Pearl Reference Series / 14"×6.5" snare / Pearl Eliminator Demon Drive direct-drive) vs `.md` inventing a separate "Constellations Era (2009)" sub-era with a different kit/snare/pedal spec not supported anywhere in root.
+- #11276 Nicko McBrain: confirmed root `api/drummers/index.js:2423,2433` kitOverview + gear.cymbals both say Paiste (2002 & Signature Series) vs `.md` asserting "Zildjian A Series/A Custom" across every era including present-day; sibling `evolution/nicko-mcbrain.md` already has this correct, confirming `gear-history.md` is the sole outlier.
+- All 4 are existing-page data-rot/mirror-sync fixes, compliant with the NEW-PAGE FREEZE. Promoted `ai-fix`.
+- #11277 (Flo Mounier None So Vile-era drum brand): genuine 3-way conflict — root `drummerEvolution.js:5674` says "Pearl MX Series", `gear-history.md` says "Pearl Session Elite", `evolution.md` says "Tama Starclassic Performer" — no single source to resolve against. Added `human` label, left as `seo-proposal` (same treatment as the existing held bucket #10032/#10099/#10655/#10656/#11220/#11249/#11250/#11251 — all unchanged, no re-spam).
+- GSC content-gap row reviewed, not escalated: `joey jordison drum kit` 66 impr/1.52% CTR/pos 9.6 — position/CTR dipped vs the 00:21 snapshot (55 impr/1.82%/pos 8.1) but this query already carries 4+ closed CTR-fix issues and the weekly L1 refresh lands tomorrow (~11-30); holding per the standing reasoning rather than filing a 5th title-tweak issue on intraday noise. Will re-check at the refresh.
+- L1/L2/L3 snapshots unchanged since 2026-11-23 (weekly refresh due ~11-30) — not due this run. Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
+
+### State delta
+- Backlog: 0 eligible ai-fix → 4 (#11273-11276, same-run promotions) · proposal bank: 5 fresh → 0 (excl. 10 pre-existing held incl. #11277 + 3 umbrellas, unchanged)
+- Org/Sessions/Views (7d): 703 / 759 / 1,041 · GSC 21,020 impr / 356 clicks / 1.69% CTR / pos 7.2, 1 content-gap row (reviewed, held — see above)
+
+### Quota check
+4/5 proposals promoted, 1 held (backlog 4, well under 45 cap). GSC-gap: 1 qualifying row, already-ruled class-2 trend, no new issue. No L1/L2/L3-sourced issues this run. Founder ideas: none.
+
+### Next Run
+- First run after 07:00 UTC is the daily deep run — check whether the 2026-11-30 weekly L1/L2/L3 refresh has landed early, and confirm this 4-issue batch merges clean.
+- Re-check `joey jordison drum kit` trend at the weekly refresh before deciding whether the dip is signal or noise.
+- #11277 joins the held-conflict bucket — no re-spam until a source surfaces or founder calls it.
+
+---
+
+---
 ## 2026-11-29 00:21 (cheap pulse — 8/8 proposals verified+promoted #11259-11268)
 ### Context (≤3 lines)
 Hourly pulse (not a threshold run). Metrics 00:21 UTC (690u/745s/1,024v 7d; GSC 17,084 impr/290 clicks/1.70% CTR/pos 7.3, 1 content-gap row: `joey jordison drum kit` 55impr/1.82%CTR/pos8.1, already-ruled class-2). At run start: eligible `ai-fix` backlog **0** (prior 18:08 batch #11244-11248 confirmed merged/closed per top-of-log commits), 0 open PRs, 8 fresh untriaged `seo-proposal` (#11259-11264/#11267/#11268, filed 19:06-19:07 UTC 11-28), continuing the `guides/how-to-sound-like-*.md` mirror-sync sweep.

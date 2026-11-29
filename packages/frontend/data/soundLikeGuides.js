@@ -2627,7 +2627,7 @@ His 2017 Vic Firth Matt Greiner Signature stick cemented his status among the ge
         shells: 'Maple',
         finish: 'Custom ABR configurations',
         config: {
-          kick: '22" x 18" Bass Drums (x2)',
+          kick: '22" x 18" Bass Drum',
           snare: '14" x 5.5" Mapex Black Panther Snare',
           toms: ['10" x 8" Rack Tom', '12" x 9" Rack Tom'],
           floorToms: ['16" x 16" Floor Tom']

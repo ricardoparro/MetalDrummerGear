@@ -13,7 +13,7 @@ Matt Greiner is the rhythmic architect behind August Burns Red, one of metalcore
 
 Matt plays a **Mapex Black Panther Design Lab** kit with Maple shells — chosen for warm attack and resonance that suits ABR's dynamic range:
 
-- **Kick Drums:** 22" x 18" (x2) with DW 9000 Series Double Pedal
+- **Kick Drum:** 22" x 18" with DW 9000 Series Double Pedal
 - **Snare:** 14" x 5.5" Mapex Black Panther Snare (Maple shell)
 - **Rack Toms:** 10" x 8", 12" x 9"
 - **Floor Tom:** 16" x 16"

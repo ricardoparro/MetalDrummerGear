@@ -5136,7 +5136,7 @@ This guide covers Igor's core technique across both the thrash period (Beneath t
       },
       {
         question: "What cymbals does Igor Cavalera use?",
-        answer: "Igor Cavalera is a current Zildjian artist, playing 14\" Zildjian hi-hats, 18\" and 19\" Zildjian crashes, an 18\" Zildjian China, a 20\" Zildjian ride, and a Zildjian zbell — a setup he's played since 2006. Before that, during his Sepultura years, he used Paiste RUDE series cymbals — Paiste's loudest and most aggressive line — including 14\" RUDE hi-hats, 18\" and 19\" RUDE Crash Rides, a 22\" RUDE Power Ride, and a Paiste 2002 China for accents."
+        answer: "Igor Cavalera is a current Zildjian artist, playing 14\" Zildjian hi-hats, 18\" and 19\" Zildjian crashes, an 18\" Zildjian China, a 20\" Zildjian ride, and a Zildjian zbell — a setup he's played since 2006 when he left Sepultura's Paiste-endorsed setup to form Cavalera Conspiracy. Before that, during the Roots era, his cymbal brand is disputed between sources and left unconfirmed pending a corroborating source. Later in his Sepultura tenure he used Paiste RUDE series cymbals — Paiste's loudest and most aggressive line — including 14\" RUDE hi-hats, 18\" and 19\" RUDE Crash Rides, a 22\" RUDE Power Ride, and a Paiste 2002 China for accents."
       },
       {
         question: "Does Igor Cavalera use double bass?",

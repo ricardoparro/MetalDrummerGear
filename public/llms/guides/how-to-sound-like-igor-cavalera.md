@@ -27,7 +27,7 @@ Igor Cavalera's gear has gone through a Pearl-to-Tama-to-Yamaha evolution. Durin
 
 - **Kick Drums:** 20" Bass Drums (x2) with Tama Iron Cobra Double Pedal
 - **Snare:** Yamaha Absolute Hybrid Maple 14" — warm maple crack
-- **Cymbals:** Zildjian — 14" Hi-Hats, 18" & 19" Crashes, 18" China, 20" Ride, Zbell (Zildjian artist since 2006; Paiste RUDE Series was his Sepultura-era setup)
+- **Cymbals:** Zildjian — 14" Hi-Hats, 18" & 19" Crashes, 18" China, 20" Ride, Zbell (Zildjian artist since 2006; his Roots-era cymbal brand is disputed between sources and not independently confirmed, though later in his Sepultura tenure he played Paiste RUDE Series)
 - **Sticks:** Vic Firth American Classic 5B — heavier than 5A for tribal stomp impact
 - **Heads:** Remo Powerstroke P3 Clear (kick), Remo Ambassador Coated (toms and snare)
 
@@ -65,7 +65,7 @@ A: Igor used Pearl Masters Custom maple-shell kits during the Roots (1996) recor
 A: From two sources: incorporation of Brazilian rhythmic concepts into metal drumming, and actual recording sessions with the Xavante indigenous tribe in Brazil. The key is playing mid-tempo patterns with deliberate, heavy intent — weight of each hit matters more than its velocity.
 
 **Q: What cymbals does Igor Cavalera use?**  
-A: Igor is a current Zildjian artist, a setup he's played since 2006: 14" hi-hats, 18" & 19" crashes, an 18" China, a 20" ride, and a Zbell. Before that, during his Sepultura years, he used Paiste RUDE Series — Paiste's loudest and most aggressive line — including 14" RUDE hi-hats, 18" & 19" RUDE Crash Rides, a 22" RUDE Power Ride, and a Paiste 2002 China.
+A: Igor is a current Zildjian artist, a setup he's played since 2006: 14" hi-hats, 18" & 19" crashes, an 18" China, a 20" ride, and a Zbell. Before that, during the Roots era, his cymbal brand is disputed between sources and not independently confirmed. Later in his Sepultura years he used Paiste RUDE Series — Paiste's loudest and most aggressive line — including 14" RUDE hi-hats, 18" & 19" RUDE Crash Rides, a 22" RUDE Power Ride, and a Paiste 2002 China.
 
 **Q: Does Igor Cavalera use double bass?**  
 A: Yes — Tama Iron Cobra double pedals. Unlike Nicko McBrain's single-pedal commitment, Igor uses double bass for thrash and blast-beat contexts, and also to reinforce tribal accent points in hybrid patterns.

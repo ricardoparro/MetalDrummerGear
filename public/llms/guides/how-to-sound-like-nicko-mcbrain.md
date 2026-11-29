@@ -21,17 +21,17 @@ Nicko McBrain (born 1952) was Iron Maiden's drummer from 1982 until his December
 
 ## Gear
 
-Nicko McBrain plays **Sonor SQ2** kits — Sonor's fully custom, hand-built top-of-the-line series — with a **single bass drum only** (no double pedal, ever):
+Nicko McBrain plays a **British Drum Co.** kit (current setup, since 2019) with a **single bass drum only** (no double pedal, ever):
 
-- **Kick Drum:** 22" x 14" Single Bass Drum with Sonor 600 Series Single Pedal
-- **Snare:** Sonor Nicko McBrain Signature 14" x 6.5" — medium-high tension
+- **Kick Drum:** 22" x 14" Single Bass Drum with DW 5000 Series Single Pedal
+- **Snare:** Sonor Nicko McBrain Signature 14" x 6.5" — medium-high tension (carried over into the current BDC kit)
 - **Rack Toms:** 10" x 8", 12" x 9"
 - **Floor Toms:** 16" x 14", 18" x 16"
 - **Cymbals:** Paiste 2002 & Signature Series — 14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China
 - **Sticks:** Vic Firth Nicko McBrain Signature (5B weight, slightly longer than standard)
 - **Heads:** Remo Emperor Clear (toms), Remo Coated Ambassador (snare), Remo Powerstroke 3 Clear (kick)
 
-**Historical note:** Nicko used Ludwig Vistalite (clear acrylic) kits on Piece of Mind (1983) and Premier Signia before transitioning to Sonor. His Paiste 2002 & Signature Series cymbal setup has been a constant throughout his career.
+**Historical note:** Nicko used Ludwig Vistalite (clear acrylic) kits on Piece of Mind (1983) and Premier Signia, then Sonor SQ2 from 2010-2019, before becoming a British Drum Co. artist in 2019. His Paiste 2002 & Signature Series cymbal setup has been a constant throughout his career.
 
 ## Tuning
 
@@ -64,7 +64,7 @@ Nicko tunes for warmth and power — Iron Maiden's classic albums favor full, re
 A: No. Nicko McBrain has used a single bass drum pedal his entire career — an intentional artistic commitment. He achieves remarkable speed and independence entirely through single-foot technique. This is one of the most studied aspects of his playing.
 
 **Q: Is Nicko McBrain still Iron Maiden's touring drummer?**  
-A: No. Nicko retired from touring in December 2024, following a 2023 stroke. He remains an official/studio member of Iron Maiden, with Simon Dawson now handling touring duties. His drum kit was Sonor SQ2 — Sonor's fully custom, hand-built top-of-the-line series. He used Ludwig Vistalite (Piece of Mind era, 1983) and Premier Signia before settling with Sonor.
+A: No. Nicko retired from touring in December 2024, following a 2023 stroke. He remains an official/studio member of Iron Maiden, with Simon Dawson now handling touring duties. His drum kit is British Drum Co. — he's been a BDC artist since 2019, after a decade (2010-2019) on Sonor SQ2. He used Ludwig Vistalite (Piece of Mind era, 1983) and Premier Signia before Sonor.
 
 **Q: What cymbals does Nicko McBrain use?**  
 A: Paiste 2002 & Signature Series throughout his entire career — 14" Sound Edge hi-hats, 16" & 18" Power Crashes, 22" Power Ride (essential for the gallop bell), 20" China. One of the longest brand loyalties in professional metal drumming.

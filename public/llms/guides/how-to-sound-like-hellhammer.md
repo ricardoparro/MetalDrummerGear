@@ -41,7 +41,7 @@ Hellhammer plays **matched grip** with a relaxed, rebound-driven approach optimi
 - **Hyper-Blast / Tremolo Lock (240–300 BPM, Expert):** Extreme single-stroke kick and snare locked to the guitar's tremolo rate, creating the blizzard-like wall of De Mysteriis-era Mayhem. Build the feet to automatic single strokes first, then layer the snare.
 - **Half-Time Pummel (100–140 BPM, Intermediate):** The dramatic drop from blast to heavy half-time groove that gives black metal songs their structure. Practice switching cleanly on a single downbeat.
 
-**Key songs to study:** *Freezing Moon* (De Mysteriis Dom Sathanas, 1994) · *Funeral Fog* (1994) · *From the Dark Past* (1994) · *Mourning Palace* (Enthrone Darkness Triumphant, 1997) · *Spellbound (By the Devil)* (1997)
+**Key songs to study:** *Freezing Moon* (De Mysteriis Dom Sathanas, 1994) · *Funeral Fog* (1994) · *From the Dark Past* (1994) · *The Sinister Awakening* (In Sorte Diaboli, 2007)
 
 ## Gear Shopping List
 
@@ -67,7 +67,7 @@ Hellhammer plays **matched grip** with a relaxed, rebound-driven approach optimi
 ## FAQ
 
 **Q: What albums did Hellhammer play on?**  
-A: He is best known for Mayhem's De Mysteriis Dom Sathanas (1994), the defining black metal album, and for his Dimmu Borgir work on Enthrone Darkness Triumphant. He has also recorded with Arcturus, Covenant/The Kovenant, and many others.
+A: He is best known for Mayhem's De Mysteriis Dom Sathanas (1994), the defining black metal album, and for his Dimmu Borgir studio work starting with In Sorte Diaboli (2007). He has also recorded with Arcturus, Covenant/The Kovenant, and many others.
 
 **Q: How does a black metal blast differ from a death metal blast?**  
 A: Hellhammer's blasts emphasize a bright, cymbal-riding texture and serve atmosphere, often as fast single-stroke hyper-blasts locked to tremolo guitars. Death metal blasts tend to be heavier and groove-anchored. His evenness and clarity are his defining traits.
@@ -79,7 +79,7 @@ A: He favored fast, light double pedals such as Axis longboards to sustain extre
 A: Tune the kick for click with heavy muffling, crank a maple snare medium-bright for a warm-but-cutting crack, and keep toms high for fast rebound — prioritize attack and clarity over warmth so every note reads through dense guitars.
 
 **Q: Which Hellhammer songs should I study first?**  
-A: Start with 'Freezing Moon' for the definitive blast and dynamics, then 'Funeral Fog' for sustained hyper-blast technique, and 'Mourning Palace' for his Dimmu Borgir precision.
+A: Start with 'Freezing Moon' for the definitive blast and dynamics, then 'Funeral Fog' for sustained hyper-blast technique, and 'The Sinister Awakening' (In Sorte Diaboli) for his Dimmu Borgir precision.
 
 ---
 

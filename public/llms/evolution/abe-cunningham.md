@@ -45,13 +45,13 @@ Abe Cunningham co-founded the Deftones while still in high school in Sacramento.
 **Tours:** Adrenaline Tour 1995–1996, Around the Fur Tour 1997–1999, Warped Tour appearances, Ozzfest 1998
 
 **Q: What drums did Abe Cunningham use on Adrenaline and Around the Fur?**
-A: On Adrenaline (1995), Cunningham was still playing the ddrum Dios Series kit from the Deftones' early years. He signed with Tama, Zildjian, and Pro-Mark in 1997, debuting the Tama Starclassic kit — paired with Tama Iron Cobra hardware and a Pro-Mark stick endorsement — on Around the Fur, relationships that have lasted his entire career. His Zildjian A Custom cymbals replaced the earlier A Series for a brighter, more cutting sound suited to the Ozzfest stage.
+A: On Adrenaline (1995), Cunningham was still playing the ddrum Dios Series kit from the Deftones' early years. He signed with Tama and Zildjian in 1997, debuting the Tama Starclassic kit — paired with Tama Iron Cobra hardware — on Around the Fur, relationships that have lasted his entire career. He stayed on Vic Firth 5B sticks through this era. His Zildjian A Custom cymbals replaced the earlier A Series for a brighter, more cutting sound suited to the Ozzfest stage.
 
 - **Drums:** Tama Starclassic — maple shells: 22" kick, 10"/12"/13"/16" toms *(switch from ddrum — signed with Tama in 1997, debuting the Starclassic on Around the Fur)*
 - **Snare:** Tama Starclassic 14"×6.5" *(switch — deeper maple shell for more crack and weight)*
 - **Cymbals:** Zildjian A Custom Series — 14" A Custom hi-hats, 16"/18" A Custom crashes, 21" A Custom ride *(switch — signed with Zildjian in 1997; brighter, more cutting for nu-metal production and Ozzfest stages)*
 - **Hardware:** Tama Iron Cobra 900 Rolling Glide *(switch — double kick added for Around the Fur's heavier material)*
-- **Sticks:** Pro-Mark *(switch — signed with Pro-Mark in 1997, later formalized into his signature TX916W model)*
+- **Sticks:** Vic Firth 5B *(consistent heavy hickory choice through the nu-metal years)*
 - **Heads:** Remo Emperor on toms *(upgrade — durability for constant Ozzfest and Warped Tour touring)*
 - **Estimated kit cost (original):** ~$6,000
 
@@ -71,15 +71,15 @@ A: On Adrenaline (1995), Cunningham was still playing the ddrum Dios Series kit 
 **Tours:** White Pony World Tour 2000–2002
 
 **Q: What drums did Abe Cunningham use on White Pony?**
-A: For White Pony (2000), Cunningham stayed on the Tama Starclassic kit, Tama Iron Cobra hardware, and Pro-Mark sticks he'd signed in 1997 — no gear brand change accompanied the album's atmospheric arrangements, which move between shoegaze, post-rock, and heavy metal within a single album. His cymbal palette shifted to Zildjian K Series — darker, more complex Turkish bronze that suited the album's textured, atmospheric sound.
+A: For White Pony (2000), Cunningham stayed on the Tama Starclassic kit he'd signed in 1997 — no drum brand change accompanied the album's atmospheric arrangements, which move between shoegaze, post-rock, and heavy metal within a single album. He switched to a Pearl Eliminator Double Pedal and lighter Vic Firth 5A sticks for more nuanced foot and hand control, and his cymbal palette shifted to Zildjian K Series — darker, more complex Turkish bronze that suited the album's textured, atmospheric sound.
 
 White Pony won the Grammy Award for Best Metal Performance ("Elite") and is widely considered one of the greatest alternative metal albums ever made. Cunningham's dynamic, spacious drumming was central to its success.
 
 - **Drums:** Tama Starclassic — maple shells: 22" kick, 10"/12"/14"/16" toms *(continued — same kit signed in 1997, no brand change for White Pony's atmospheric arrangements)*
 - **Snare:** Tama Starclassic Brass 14"×6.5" *(upgrade — warm brass shell for the dynamic range from quiet to crushing across White Pony)*
 - **Cymbals:** Zildjian K Series — 14" K hi-hats, 16"/18" K crashes, 20" K ride *(switch from A Custom — darker, more complex Turkish bronze for White Pony's textured sound)*
-- **Hardware:** Tama Iron Cobra 900 Rolling Glide *(continued)*
-- **Sticks:** Pro-Mark *(continued)*
+- **Hardware:** Pearl Eliminator Double Pedal *(switch — precise, responsive double pedal for White Pony's subtle foot work)*
+- **Sticks:** Vic Firth 5A *(switch — lighter hickory for more control and nuance in White Pony's quieter passages)*
 - **Heads:** Remo Emperor on toms, Coated Ambassador on snare *(upgrade — coated snare for warmer, more controlled attack)*
 - **Estimated kit cost (original):** ~$8,000
 
@@ -98,13 +98,13 @@ White Pony won the Grammy Award for Best Metal Performance ("Elite") and is wide
 **Tours:** Saturday Night Wrist Tour 2006–2007
 
 **Q: What gear did Abe Cunningham use on the self-titled album and Saturday Night Wrist?**
-A: Through the self-titled Deftones (2003) and the turbulent Saturday Night Wrist sessions (2006), Cunningham stayed on his Tama Starclassic kit and Pro-Mark sticks while upgrading his cymbal voice to Zildjian K Custom. Chi Cheng's near-fatal car accident (November 2008) cast a shadow over the band heading into what would become Diamond Eyes.
+A: Through the self-titled Deftones (2003) and the turbulent Saturday Night Wrist sessions (2006), Cunningham stayed on his Tama Starclassic kit while upgrading his cymbal voice to Zildjian K Custom and switching to Vater 5A sticks. Chi Cheng's near-fatal car accident (November 2008) cast a shadow over the band heading into what would become Diamond Eyes.
 
 - **Drums:** Tama Starclassic — maple shells: 22" kick, 10"/12"/14"/16" toms *(continued — no drum brand change since the 1997 Tama signing)*
 - **Snare:** Tama Starclassic 14"×6.5" Maple *(continued — warm, full-bodied crack for this era's denser mixes)*
 - **Cymbals:** Zildjian K Custom Series — 14" K Custom hi-hats, 16"/18" K Custom crashes, 21" K Custom ride *(upgrade — darker, more refined K Custom palette)*
 - **Hardware:** Tama Iron Cobra 900 Rolling Glide *(continued)*
-- **Sticks:** Pro-Mark *(continued)*
+- **Sticks:** Vater 5A *(switch — hickory, similar feel to Vic Firth 5A while maintaining the 5A weight class preference)*
 - **Heads:** Remo Emperor on toms, Powerstroke 3 on kick *(upgrade — Powerstroke 3 for focused kick punch)*
 - **Estimated kit cost (original):** ~$9,000
 
@@ -128,7 +128,7 @@ A: Diamond Eyes (2010) — written and recorded rapidly in the wake of Chi Cheng
 - **Snare:** Tama Starclassic 14"×6.5" Maple *(continued)*
 - **Cymbals:** Sabian HHX Series — 14" HHX hi-hats, 16"/18" HHX crashes, 21" HHX ride *(switch from Zildjian K Custom — darker, more focused voice for Diamond Eyes's groove-forward material)*
 - **Hardware:** Tama Iron Cobra 900 Rolling Glide *(continued)*
-- **Sticks:** Pro-Mark *(continued)*
+- **Sticks:** Vater 5A *(continued)*
 - **Heads:** Remo Emperor on toms, Powerstroke 3 on kick *(continued)*
 - **Estimated kit cost (original):** ~$10,000
 
@@ -145,13 +145,13 @@ A: Diamond Eyes (2010) — written and recorded rapidly in the wake of Chi Cheng
 **Tours:** Koi No Yokan Tour 2012–2013, Gore Tour 2016–2017, Ohms Tour 2021–2022
 
 **Q: What gear did Abe Cunningham use across Koi No Yokan, Gore, and Ohms?**
-A: Across this span, Cunningham settled into a Tama Starclassic Bubinga kit in the Egyptian Night Mist finish and carried his Sabian HHX cymbal setup through all three albums, with his Pro-Mark stick endorsement (since 1997) unchanged. He added a Roland SPD-SX sampling pad to reproduce the layered studio textures of Gore and Ohms in a live context.
+A: Across this span, Cunningham settled into a Tama Starclassic Bubinga kit in the Egyptian Night Mist finish and carried his Sabian HHX cymbal setup through all three albums, switching to a Pro-Mark stick endorsement for Koi No Yokan. He added a Roland SPD-SX sampling pad to reproduce the layered studio textures of Gore and Ohms in a live context.
 
 - **Drums:** Tama Starclassic Bubinga (Egyptian Night Mist) *(switch — broader tonal palette for the Deftones' increasingly cinematic sound)*
 - **Snare:** Tama Starclassic matching snare *(switch — matches the Bubinga shell; no separate model publicly documented)*
 - **Cymbals:** Sabian HHX Series — 14" HHX hi-hats, 18"/20" HHX crashes, 22" HHX ride, 19" HHX China *(continued from the Diamond Eyes era)*
 - **Hardware:** Tama Iron Cobra Power Glide Twin Pedal (HP900PTW) + Iron Cobra Lever Glide Hi-Hat (HH905) *(switch — upgraded Iron Cobra platform)*
-- **Sticks:** Pro-Mark *(continued — corroborated by DRUM! Magazine, MusicRadar, and Equipboard for this era)*
+- **Sticks:** Pro-Mark *(switch — corroborated by DRUM! Magazine, MusicRadar, and Equipboard for this era)*
 - **Heads:** Remo Powerstroke P3 / Pinstripe / Ambassador *(upgrade — confirmed by Remo's official artist page)*
 - **Electronics:** Roland SPD-SX Sampling Pad *(new — atmospheric triggers for live reproduction of studio layers)*
 - **Estimated kit cost (original):** ~$18,000
@@ -213,8 +213,9 @@ A: In the years following the Ohms touring cycle, Cunningham returned to a Zildj
 - **Sabian HHX (cymbals)** — 2010–2022 (Diamond Eyes through Ohms)
 - **Zildjian A Custom/K Custom hybrid (cymbals)** — 2022–present (Zildjian Return Era; Abe Cunningham Artist Series signature stick debuted)
 - **Tama Iron Cobra (hardware)** — 1997–present (900 Rolling Glide → Power Glide Twin Pedal from 2012)
-- **Vic Firth (sticks)** — 1988–1997 (5B during the ddrum founding era, pre-Pro-Mark signing)
-- **Pro-Mark (sticks)** — 1997–present (signed alongside Tama and Zildjian for Around the Fur; later formalized into his signature TX916W model)
+- **Vic Firth (sticks)** — 1988–2003 (5B through the founding era and Around the Fur years; switched to lighter 5A for White Pony)
+- **Vater (sticks)** — 2003–2012 (5A from the self-titled album through Diamond Eyes)
+- **Pro-Mark (sticks)** — 2012–present (switched for Koi No Yokan; later formalized into his signature TX916W model)
 - **Remo (heads)** — throughout career (Ambassador → Emperor → Powerstroke P3/Pinstripe/Ambassador)
 
 ---

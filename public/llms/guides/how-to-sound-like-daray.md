@@ -9,7 +9,7 @@
 
 Dariusz "Daray" Brzozowski stepped into one of extreme metal's most demanding drum seats in 2008, replacing Hellhammer in Norwegian symphonic black metal titans Dimmu Borgir. The job requires something rare: the raw speed and brutality of death metal — a skill he'd already proven across roughly four years with Polish death metal legends Vader (2004-2008) — combined with the split-second dynamic control needed to lock in with a live 70-piece orchestra and choir without derailing the arrangement.
 
-What makes Daray's style distinct from most extreme metal drummers is that theatrical control. Blast beats and machine-gun double-kick runs are only half the job; the other half is playing with absolute consistency against fixed orchestral parts that can't adjust to a drummer who rushes or drags. Songs like "Progenies of the Great Apocalypse" and the orchestral sections of Abrahadabra (2010) and Eonian (2018) showcase a drummer who can go from blistering aggression to controlled, orchestral-tempo precision within the same song.
+What makes Daray's style distinct from most extreme metal drummers is that theatrical control. Blast beats and machine-gun double-kick runs are only half the job; the other half is playing with absolute consistency against fixed orchestral parts that can't adjust to a drummer who rushes or drags. Songs like the orchestral sections of Abrahadabra (2010) and Eonian (2018) showcase a drummer who can go from blistering aggression to controlled, orchestral-tempo precision within the same song.
 
 ## Kit Setup
 
@@ -21,10 +21,10 @@ Daray currently plays a **Tama Starclassic Performer B/B** kit in Piano Black fi
 - **Floor Toms:** 16" x 14", 18" x 16"
 - **Cymbals:** Paiste RUDE / 2002 Series — 14" RUDE Sound Edge Hi-Hats, 17" and 18" RUDE Crashes, 22" RUDE Power Ride
 - **Pedals:** Pearl Demon Drive Double Pedal
-- **Sticks:** Promark 5B
-- **Heads:** Remo Emperor Clear (kick/toms), Remo Ambassador Coated (snare batter), Remo Ambassador Clear (resonant)
+- **Sticks:** Vic Firth American Classic Extreme 5B
+- **Heads:** Evans
 
-From 2008 to 2013, Daray played a Pearl Reference Pure kit in a custom black finish with a Pure Maple/Birch hybrid shell and a 14" x 5" Pearl Reference Brass Snare, before switching to the Tama Starclassic Performer B/B in 2014. Earlier still, in the band's Death Cult Armageddon era (2003), the drum chair used a Tama Starclassic Performer kit with Meinl Byzance cymbals for a similar orchestral-integration role.
+From 2008 to 2013, Daray played a Pearl Reference Pure kit in a custom black finish with a Pure Maple/Birch hybrid shell and a 14" x 5" Pearl Reference Brass Snare, before switching to the Tama Starclassic Performer B/B in 2014.
 
 ## Tuning & Setup
 
@@ -44,7 +44,7 @@ Daray's technique is built around a single core demand: extreme metal intensity 
 - **Dynamic Gear Shifts (Variable, Advanced):** Instant transitions from huge orchestral swells to full blast-beat extremity within the same song, with no ramp-up bar in between.
 - **Double-Kick Endurance (160–200 BPM, Advanced):** Extended double-bass patterns sustained across full sets, requiring both physical conditioning and a pedal tuned for consistent, fast rebound.
 
-**Key songs to study:** *Progenies of the Great Apocalypse* (Death Cult Armageddon, 2003) · *Gateways* (Abrahadabra, 2010) · *Council of Wolves and Snakes* (Eonian, 2018)
+**Key songs to study:** *Gateways* (Abrahadabra, 2010) · *Council of Wolves and Snakes* (Eonian, 2018)
 
 ## Gear Shopping List
 
@@ -54,7 +54,7 @@ Daray's technique is built around a single core demand: extreme metal intensity 
 | Snare | Tama S.L.P. Black Brass LBR1465 14" x 6.5" | Pearl Sensitone Brass or Ludwig Supraphonic |
 | Cymbals | Paiste RUDE / 2002 Series | Paiste PST 5 or Sabian B8X Pack (~$200-300) |
 | Pedal | Pearl Demon Drive Double Pedal | Tama Speed Cobra Double (~$150) |
-| Sticks | Promark 5B | Vic Firth American Classic 5B |
+| Sticks | Vic Firth American Classic Extreme 5B | Vic Firth American Classic 5B |
 
 **Starter budget path (~$1,000):** Pearl Export Series + Paiste PST 5 or Sabian B8X pack + Tama Speed Cobra double pedal. See [/brands/pearl](https://metalforge.io/brands/pearl) and [/brands/paiste](https://metalforge.io/brands/paiste).
 
@@ -75,7 +75,7 @@ A: Daray plays a Tama Starclassic Performer B/B kit in Piano Black finish, with 
 A: Daray relies on strict tempo discipline and dynamic control rather than following the orchestra by ear. Since a live orchestra and choir can't adjust to a drummer who rushes or drags, he practices holding blast beats and fills to a fixed tempo so his parts stay locked to the arrangement.
 
 **Q: What bands has Daray played in?**  
-A: Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008), and he continues to play with Polish black metal band Vesania.
+A: Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008).
 
 **Q: Is Daray's style good for beginners?**  
 A: Daray's blast beats and double-kick endurance are advanced techniques, but his tempo-discipline drills — practicing against a click without drifting — are valuable for drummers at any level who want tighter timing.

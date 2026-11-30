@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-11-29 19:08 UTC · Window: last 12h*
+*Generated 2026-11-30 08:16 UTC · Window: last 12h*
 
 ---
 
@@ -8,27 +8,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **23** |
-| Open `seo-proposal` issues | 16 |
+| Open `ai-fix` issues | **21** |
+| Open `seo-proposal` issues | 20 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
 | Open PRs | 0 |
-| PRs merged in window | **13** |
-| Issues closed in window | 12 |
-| Commits to `main` in window | 18 |
+| PRs merged in window | **14** |
+| Issues closed in window | 14 |
+| Commits to `main` in window | 21 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **747** |
-| Sessions | 811 |
-| Page views | 1,126 |
-| Engagement rate | 50.92% |
-| GSC impressions | 21,020 |
-| GSC clicks | 356 |
-| GSC CTR | 1.69% |
-| GSC avg position | 7.2 |
+| Active users | **724** |
+| Sessions | 790 |
+| Page views | 1,097 |
+| Engagement rate | 52.28% |
+| GSC impressions | 22,103 |
+| GSC clicks | 366 |
+| GSC CTR | 1.66% |
+| GSC avg position | 7.4 |
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,826 |
-| Est. ad revenue / mo | **~€14.48** |
+| Est. pageviews / mo | ~4,701 |
+| Est. ad revenue / mo | **~€14.10** |
 | Progress to €1000/mo | 1.4% |
-| Pageviews/mo needed for €1000 | ~333,333 (69× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (71× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -55,7 +55,7 @@
 ## 🔗 Backlink signal
 
 **Referring domains (GA4 signal, 90d, clicked links only):** 20 (±0)
-- 🆕 New this week: br.search.yahoo.com
+- 🆕 New this week: msn.com, se.search.yahoo.com
 - Top sources: aocr.org (11) · uk.search.yahoo.com (8) · cn.bing.com (4) · facebook.com (3) · noai.duckduckgo.com (3)
 _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.json`._
 
@@ -65,59 +65,65 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 27d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 56d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 26d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 55d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 64 | 63 | 1 |
-| Check llms freshness | 14 | 0 | 14 |
-| Roadie (Watcher + Implementer) | 6 | 6 | 0 |
+| PR Merger | 58 | 57 | 1 |
+| Check llms freshness | 16 | 0 | 16 |
 | Health Check | 4 | 4 | 0 |
-| Loop Watchdog | 3 | 3 | 0 |
-| Daily Digest | 2 | 1 | 0 |
-| SEO Agent | 2 | 1 | 0 |
+| SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Roadie Night Fleet | 2 | 2 | 0 |
+| Daily Digest | 1 | 0 | 0 |
+| Check GSC watched queries | 1 | 1 | 0 |
+| Check backlink signal | 1 | 1 | 0 |
+| Check LLM citations | 1 | 1 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Verify YouTube Videos | 1 | 1 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Check broken images | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
+- 2026-11-30 00:21 (cheap pulse — 8/8 proposals verified+promoted #11312-11320)
 - 2026-11-29 12:10 (daily deep run — 8/8 proposals verified+promoted #11286-11293)
 - 2026-11-29 06:12 (cheap pulse — 4/5 proposals verified+promoted #11273-11276, 1 held as cross-module conflict)
 - 2026-11-29 00:21 (cheap pulse — 8/8 proposals verified+promoted #11259-11268)
-- 2026-11-28 18:08 (mid-day pulse — 5/8 proposals verified+promoted #11244-11248, 3 held as cross-module conflicts)
-- 2026-11-28 12:10 (daily deep run — 7/7 proposals verified+promoted #11232-11238, logged Roadie-reclaim lesson from #1117
-- 2026-11-28 06:13 (cheap pulse — 5/6 proposals verified+promoted #11221-11225, 1 held as cross-module conflict)
+- 2026-11-29 18:08 (cheap pulse — 3/3 proposals verified+promoted #11298-11300)
+- 2026-11-30 06:18 (cheap pulse — 5/5 proposals promoted #11321-11325, Daray root-cause sweep filed #11334/#11335)
 
-## 📦 Shipped to main (13)
+## 📦 Shipped to main (14)
 
-- #11309 fix: #11287 SEO: gear-history/george-kollias.md fabricates cymbal brand pre-Nile + overclaims unverified snare/sticks as settled
-- #11306 fix: #11292 SEO: gear-history/jimmy-degrasso.md fabricates JD1455 snare specs for 2001 era + wrong snare model/cost
-- #11308 fix: #11293 SEO: gear-history/alex-rudinger.md header misattributes primary band as Trivium — verified primary band is The Faceless
-- #11307 fix: #11293 SEO: gear-history/alex-rudinger.md header misattributes primary band as Trivium — verified primary band is The Faceless
-- #11305 fix: #11291 SEO: gear-history/jocke-wallgren.md overclaims unverified snare, invents standalone 2019 era, and fabricates cost figures
-- #11304 fix: #11290 SEO: gear-history/vinnie-paul.md overclaims unverified cymbal/stick models as confirmed facts
-- #11303 fix: #11289 SEO: gear-history/abe-cunningham.md fabricates Pro-Mark sticks across 4 eras + wrong White Pony pedal
-- #11302 fix: #11288 SEO: gear-history/gavin-harrison.md invents a fake pre-2007 'no cymbal brand' era — root has one continuous 2002-2010 era
-- #11301 fix: #11286 SEO: gear-history/eloy-casagrande.md has age error, self-contradicting costs, wrong kick sizes, and false 'unchanged' cymbal claim
-- #11297 fix: #11276 SEO: gear-history/nicko-mcbrain.md fabricates Zildjian as the cymbal brand across every era, including today (verified: Paiste)
-- #11296 fix: #11275 SEO: gear-history/matt-greiner.md invents an intermediate 'Pearl Vision Series' kit + wrong snare/pedal spec, contradicting root's single 2009-2013 era block
-- #11295 fix: #11274 SEO: gear-history/hellhammer.md + evolution/hellhammer.md fabricate snare depth + frame ended Dimmu Borgir tenure as ongoing
-- #11294 fix: #11273 SEO: gear-history/igor-cavalera.md fabricates founding age (16/15) + states disputed Roots-era cymbal brand as settled fact
+- #11349 fix: #11335 fix(daray): public/llms mirror files repeat the same Vesania/wrong-date fabrications — split 2/2 (depends on #11334)
+- #11347 fix: #11325 SEO: evolution/mike-mangini.md silent on 2026 Godsmack touring role — ends at 2023 Dream Theater exit
+- #11346 fix: #11323 SEO: guides/how-to-sound-like-daray.md fabricates 2003 Death Cult Armageddon chair claim, ongoing Vesania membership, and wrong stick/head brands
+- #11345 fix: #11324 SEO: guides/how-to-sound-like-brann-dailor.md fabricates 3-rack-tom config — verified 5-tom (8/10/12/14/16) kit
+- #11344 fix: #11322 SEO: gear-history/paul-mazurkiewicz.md Kill-era snare depth fabricated as 14x5.5" — verified 14x6.5"
+- #11343 fix: #11321 SEO: guides/how-to-sound-like-kevin-talley.md fabricates floor tom dimensions (14x14/16x16 vs verified 16x14/18x16)
+- #11333 fix: #11320 SEO: gear-history/mike-mangini.md stale 'Active: 2010-present', missing his real 2021-2023 final Dream Theater era, and silent on his current Godsmack role
+- #11332 fix: #11317 SEO: gear-history/daray.md misattributes Pawel Jaroszewicz's Vader album/era (Welcome to the Morbid Reich, 2011) to Daray, plus an unsupported fabricated 'Vesania Era (2003)'
+- #11331 fix: #11318 SEO: evolution/brann-dailor.md fabricates 'Meinl Mb20 & Mb8 Series' cymbal model + wrong current snare model
+- #11330 fix: #11316 SEO: evolution/morgan-agren.md fabricates a continuous 'Sonor Force Series' kit since 1981 + invented Roland SPD-SX/V-Drums electronics — root says brand unconfirmed pre-2012, no electronics at all
+- #11329 fix: #11315 SEO: evolution/aquiles-priester.md fabricates a 2023 Angra reunion — contradicts root's own FAQ saying he has not rejoined
+- #11328 fix: #11312 SEO: evolution/kevin-talley.md fabricates an entry-level 1999-2010 Pearl Export/Zildjian/DW era + wrong tenure dates; gear-history.md self-contradicts current snare
+- #11327 fix: #11313 SEO: guides/how-to-sound-like-paul-mazurkiewicz.md fabricates Tama drum kit — verified Pearl Reference
+- #11326 fix: #11314 SEO: gear-history/danny-carey.md overclaims 'Sonor'/Roland specs for the 2001 Lateralus era (root: unconfirmed) + invents an undocumented 2006 '10,000 Days' era
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 72h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 630h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2940h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3036h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3213h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 85h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 644h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2953h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3049h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3226h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

@@ -20,7 +20,7 @@ The Pearl Masters Custom / Reference Series' maple shells give Talley the fast a
 - **Kick Drums:** 22" x 18" (x2)
 - **Snare:** 14" x 6.5" Pearl Steel
 - **Rack Toms:** 10" x 8", 12" x 9"
-- **Floor Toms:** 14" x 14", 16" x 16"
+- **Floor Toms:** 16" x 14", 18" x 16"
 - **Cymbals:** Sabian AAX Series — 14" AAX Stage Hi-Hats, 17" & 18" AAX X-Plosion Crash, 20" AAX Stage Ride
 - **Pedals:** Pearl Eliminator Double Pedal (lightweight, direct-drive action)
 - **Sticks:** Vic Firth American Classic 5B

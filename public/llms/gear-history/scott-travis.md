@@ -20,7 +20,7 @@
 - **Sticks:** Vic Firth 5B Hickory
 - **Heads:** Remo Emperor Coated (toms), Ambassador Snare Side (resonant), Powerstroke P3 (kick)
 - **Original setup cost (1990):** ~$4,200
-- **Inflation-adjusted to 2026:** ~$10,527
+- **Inflation-adjusted to 2026:** ~$9,700
 - **Notable:** Travis joined Judas Priest in 1989, replacing Dave Holland and becoming the first American to ever hold the band's drum seat. Within months he was tracking Painkiller (1990), and the birch Artstar II's aggressive high-frequency attack cut through the dual-guitar wall of K.K. Downing and Glenn Tipton at tempos that redefined speed-metal drumming. The title track's sustained double-kick intro — produced by two independently pedaled bass drums rather than a linked double pedal — remains metal's most iconic drum opening. He carried the same rig through Jugulator (1997) with Tim "Ripper" Owens on vocals.
 
 ### Pearl Reference Era (2000–2018)
@@ -59,7 +59,7 @@
 ## FAQ
 
 **Q: What drums did Scott Travis use on Painkiller?**  
-A: Scott Travis played a Tama Artstar II 7-piece kit on Painkiller (1990), with birch shells, double 22"x16" bass drums, Paiste Signature and 2002 series cymbals, and two independent Tama Iron Cobra HP900 pedals. The complete setup cost approximately $4,200 in 1990 dollars — equivalent to about $10,527 adjusted for 2026 inflation.
+A: Scott Travis played a Tama Artstar II 7-piece kit on Painkiller (1990), with birch shells, double 22"x16" bass drums, Paiste Signature and 2002 series cymbals, and two independent Tama Iron Cobra HP900 pedals. The complete setup cost approximately $4,200 in 1990 dollars — equivalent to about $9,700 adjusted for 2026 inflation.
 
 **Q: What drum kit does Scott Travis play now?**  
 A: Scott Travis currently plays a ddrum Dominion Series shell pack with a ddrum Scott Travis Signature 14"x6.5" snare, paired with Paiste RUDE and 2002 Series cymbals and a DW 9000 Series Double Pedal on a Gibraltar rack. He switched from Pearl's Reference Series for Firepower (2018), and has carried the same setup through Invincible Shield (2024).
@@ -71,7 +71,7 @@ A: No — Travis has always run two independently pedaled bass drums rather than
 A: Travis has played Paiste cymbals continuously since establishing the endorsement in May 1987 during his Racer X years, before he even joined Judas Priest. The Signature/2002 Series spread from the Painkiller era carried through the Pearl Reference era unchanged and continues today as the Paiste RUDE/2002 Series setup on Firepower (2018) and Invincible Shield (2024).
 
 **Q: How much would Scott Travis's Painkiller-era drum kit cost today?**  
-A: The original 1990 Tama Artstar II setup cost approximately $4,200. Adjusted for inflation to 2026 dollars, that's roughly $10,527 — reflecting both general CPI inflation and the growing collector demand for vintage Tama Artstar II shells and Paiste 2002 cymbals from the speed-metal era.
+A: The original 1990 Tama Artstar II setup cost approximately $4,200. Adjusted for inflation to 2026 dollars, that's roughly $9,700 — reflecting both general CPI inflation and the growing collector demand for vintage Tama Artstar II shells and Paiste 2002 cymbals from the speed-metal era.
 
 ---
 

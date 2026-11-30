@@ -343,7 +343,7 @@ Bill Ward's 1970 setup behind Black Sabbath's self-titled debut — the album wi
 
 ### Black Sabbath Debut Era (1968–1970)
 
-- **Kit:** Ludwig Standard / Club Date Series — 3-ply maple shells; 20" kick, 12"/13" rack toms, 16" floor tom
+- **Kit:** Ludwig Super Classic — 3-ply maple shells; 20" kick, 12"/13" rack toms, 16" floor tom
 - **Snare:** Ludwig Supraphonic 14"x5" Aluminum — bright, cutting crack
 - **Cymbals:** Super Zyn — 15" hi-hats, 18"/20" crashes, 22" ride
 - **Original setup cost (1970):** ~$906
@@ -360,7 +360,7 @@ Bill Ward's 1970 setup behind Black Sabbath's self-titled debut — the album wi
 - **Kit:** Ludwig Standard / Club Date Series
 - **Snare:** Ludwig Supraphonic 14"x6.5" LM402
 - **Cymbals:** Avedis Zildjian
-- **Notable:** Ward's modern verified setup carries forward the Ludwig/Zildjian/Pro-Mark lineup that defined his original Black Sabbath tenure — a continuity rare among drummers from heavy metal's founding generation.
+- **Notable:** Ward's modern verified setup carries forward the Ludwig/Zildjian/Ludwig 2B Hickory lineup that defined his original Black Sabbath tenure — a continuity rare among drummers from heavy metal's founding generation.
 
 **Price Evolution:**
 - 1970: $906 (Original Purchase) — Black Sabbath debut recording

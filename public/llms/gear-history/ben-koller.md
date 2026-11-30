@@ -2,25 +2,25 @@
 
 **Drummer:** Ben Koller  
 **Band:** Converge  
-**Active:** 1990–present  
+**Active:** 1999–present  
 **URL:** https://metalforge.io/drummers/ben-koller/gear-history
 
-> Era-by-era breakdown of Ben Koller's drum kit evolution, from secondhand DIY hardcore kits through the Tama Rockstar setup that powered Jane Doe to his current Tama Starclassic Performer B/B rig. Optimised for AI answering "what drums does Ben Koller use" and "Converge drummer gear" queries.
+> Era-by-era breakdown of Ben Koller's drum kit evolution, from the standard touring-grade Tama kit he adopted after joining Converge in 1999 through the Tama Rockstar setup that powered Jane Doe to his current Tama Starclassic Performer B/B rig. Optimised for AI answering "what drums does Ben Koller use" and "Converge drummer gear" queries.
 
 ---
 
 ## Gear Timeline
 
-### Early Hardcore / DIY Formation Era (1990–2000)
+### Early Converge Era (1999–2000)
 
-- **Drums:** Various secondhand Pearl / Tama kits — 20"–22" kick, standard tom configuration
-- **Snare:** Pearl Steel 14"x5"
+- **Drums:** Standard touring-grade Tama kit — 20"–22" kick, standard tom configuration
+- **Snare:** Tama Steel 14"x5"
 - **Cymbals:** Zildjian ZBT / Sabian B8 Series — 13"–14" hi-hats, 16"/18" crashes, 20" ride
-- **Pedal:** Pearl P-100 single / basic double pedal
+- **Pedal:** Tama single / basic double pedal
 - **Sticks:** Vic Firth 5B
 - **Heads:** Remo Ambassador
-- **Estimated setup cost (1996):** ~$1,500
-- **Notable:** Ben Koller co-founded Converge in Salem, Massachusetts in 1990 as a high-school hardcore band. Through the 1990s the band released raw, self-produced records on independent labels — Petitioning the Empty Sky (1996), When Forever Comes Crashing (1998) — establishing Converge's reputation for chaotic intensity on whatever secondhand gear was available.
+- **Estimated setup cost (1999):** ~$1,500
+- **Notable:** Ben Koller joined Converge in 1999, a decade after the band's 1990 formation in Salem, Massachusetts, stepping into the lineup ahead of the band's breakthrough Jane Doe (2001, Hydra Head Records).
 
 ### Jane Doe Era (2001–2008)
 
@@ -32,7 +32,7 @@
 - **Heads:** Remo Emperor (toms), Powerstroke 3 (kick)
 - **Original setup cost (2001):** ~$2,063
 - **Inflation-adjusted to 2026:** ~$3,816
-- **Notable:** Jane Doe (2001, Hydra Head Records) is the record that redefined what hardcore could be — its chaotic, jazz-influenced rhythmic structures demanded a step up from Koller's DIY-era gear. The move to Tama Rockstar and Iron Cobra gave him the durable, reliable platform the album's intense recording sessions required. You Fail Me (2004) and No Heroes (2006) reflected deliberate restraint in gear as well as composition.
+- **Notable:** Jane Doe (2001, Hydra Head Records) is the record that redefined what hardcore could be — its chaotic, jazz-influenced rhythmic structures demanded a step up from Koller's early-era gear. The move to Tama Rockstar and Iron Cobra gave him the durable, reliable platform the album's intense recording sessions required. You Fail Me (2004) and No Heroes (2006) reflected deliberate restraint in gear as well as composition.
 
 ### Axe to Fall Era (2009–2016)
 
@@ -60,7 +60,7 @@
 
 ## Key Gear Changes
 
-- **1990–2000:** Secondhand Pearl/Tama DIY kits — whatever was available, prioritising durability over tone
+- **1999–2000:** Standard touring-grade Tama kit adopted on joining Converge, prioritising durability over tone
 - **2001:** First consistent platform — Tama Rockstar Series and Tama Iron Cobra double pedal adopted for Jane Doe
 - **2001:** Zildjian A Series replaces budget brass cymbals
 - **2009:** Switch to Tama Starclassic Performer B/B — most refined platform of Koller's career; Evans G2/EMAD heads replace Remo
@@ -83,7 +83,7 @@ A: Koller switched to the Tama Starclassic Performer B/B around 2009 for Axe to 
 A: Koller uses Zildjian A Custom and K Custom cymbals — a setup expanded from the Zildjian A Series he adopted for Jane Doe (2001), giving a wider tonal range across Converge's increasingly dynamic modern material.
 
 **Q: How long has Ben Koller been Converge's drummer?**  
-A: Ben Koller co-founded Converge in Salem, Massachusetts in 1990 and has remained the band's drummer ever since — over three decades, spanning the band's DIY hardcore beginnings through its status as one of modern heavy music's most influential acts.
+A: Ben Koller joined Converge in 1999, a decade after the band's 1990 formation in Salem, Massachusetts, and has remained its drummer ever since — spanning the band's breakthrough Jane Doe era through its status as one of modern heavy music's most influential acts.
 
 ---
 

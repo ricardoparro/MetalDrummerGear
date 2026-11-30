@@ -293,16 +293,16 @@ Art Cruz's 2020 setup behind Lamb of God's self-titled album — his first studi
 
 ## Ben Koller — Converge
 
-**Active:** 1990–present | **Iconic era:** Jane Doe (2001)
+**Active:** 1999–present | **Iconic era:** Jane Doe (2001)
 
 Ben Koller's 2001 setup behind Converge's Jane Doe — the record that redefined what hardcore could be. Moving up from secondhand DIY kits to a more stable Tama Rockstar configuration, Koller's chaotic, jazz-influenced rhythmic structures found a durable platform for Kurt Ballou's dense production style.
 
-### Early Hardcore / DIY Formation Era (1990–2000)
+### Early Converge Era (1999–2000)
 
-- **Kit:** Various secondhand Pearl / Tama kits — 20"–22" kick, standard tom configuration
-- **Snare:** Pearl Steel 14"x5"
+- **Kit:** Standard touring-grade Tama kit — 20"–22" kick, standard tom configuration
+- **Snare:** Tama Steel 14"x5"
 - **Cymbals:** Zildjian ZBT / Sabian B8 Series — 13"–14" hi-hats, 16"/18" crashes, 20" ride
-- **Notable:** Ben Koller co-founded Converge in Salem, Massachusetts in 1990 as a high-school hardcore band. Through the 1990s the band released raw, self-produced records on independent labels — Petitioning the Empty Sky (1996), When Forever Comes Crashing (1998) — establishing Converge's reputation for chaotic intensity on whatever secondhand gear was available.
+- **Notable:** Ben Koller joined Converge in 1999, a decade after the band's 1990 formation in Salem, Massachusetts, stepping into the lineup ahead of the band's breakthrough Jane Doe (2001, Hydra Head Records).
 
 ### Axe to Fall Era (2009–2016)
 

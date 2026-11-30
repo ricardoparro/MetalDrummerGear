@@ -23,7 +23,7 @@
 
 - **Drums:** Pearl Reference Pure — 22"x18" bass drums (x2), 10"/12" rack toms, 16"/18" floor toms (multi-core maple/birch shell pack)
 - **Snare:** Pearl (specific model not independently verified)
-- **Cymbals:** Zildjian A Custom & K Custom — 14" A Custom hi-hats, 16"/18" A Custom crashes, 20" K Custom Dark ride, 18" A Custom China
+- **Cymbals:** Zildjian A Custom & K Custom — 14" A Custom hi-hats, 18" & 19" A Custom crashes, 21" K Custom ride
 - **Pedal:** Pearl Demon Drive Double Pedal
 - **Sticks:** Vic Firth American Classic 5B
 - **Heads:** Evans EQ3 (kick), G2 Coated (toms), Coated G1 (snare)
@@ -60,7 +60,7 @@ A: Jocke Wallgren's 2016 setup, established the year he joined Amon Amarth, cost
 A: Wallgren plays a Pearl Reference Pure kit in a multi-core maple/birch construction — double 22"x18" bass drums, 10"/12" rack toms, and 16"/18" floor toms — paired with a matching Pearl snare (the specific model has not been independently verified), chosen for the attack clarity Amon Amarth's dense arrangements require.
 
 **Q: What cymbals does Jocke Wallgren use?**
-A: Wallgren uses a Zildjian A Custom & K Custom setup — 14" A Custom hi-hats, 16"/18" A Custom crashes, a 20" K Custom Dark ride, and an 18" A Custom China. The bright A Custom projection blended with the K Custom line's darker wash reinforces Amon Amarth's melodic, epic identity.
+A: Wallgren uses a Zildjian A Custom & K Custom setup — 14" A Custom hi-hats, 18" & 19" A Custom crashes, and a 21" K Custom ride. The bright A Custom projection blended with the K Custom line's darker wash reinforces Amon Amarth's melodic, epic identity.
 
 **Q: Why is Jocke Wallgren's drumming considered notable?**
 A: Wallgren joined Amon Amarth as touring drummer in 2016, replacing longtime drummer Fredrik Andersson, and has since powered two studio albums — Berserker (2019) and The Great Heathen Army (2022) — with a groove-focused double-bass gallop technique that drives the band's anthemic, Viking-themed songwriting. Session drummer Tobias Gustafsson recorded Jomsviking (2016) before Wallgren joined.

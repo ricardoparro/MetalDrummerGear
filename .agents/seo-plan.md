@@ -19210,3 +19210,43 @@ Metrics 2026-11-29 13:02 UTC: GA4 723u/782s/1,080v 7d, engagement 50.51%. GSC 21
 2. Sibling-mirror check-after-fix pattern continues to show real but narrowing yield: 3/8 this run vs 5/8 in the 2026-11-29 01:xx run. Next run, pick the NEXT batch of recently-fixed drummers (from whichever `gear-history`/`guides` batch lands after this one) rather than re-checking this batch.
 3. Drum-chair watch due first Monday run (2026-11-30) — group by ISO week % 4.
 4. GSC content-gap: 1 row (`joey jordison drum kit`), already held — no new action unless it regresses at the 2026-11-30 weekly refresh.
+
+---
+
+## 2026-11-30 ~01:xx UTC (SEO Agent run — 5 proposals filed #11321-11325, drum-chair watch group 1, sibling-mirror check on the 00:21 batch)
+
+### Bank check
+Bank at run start: 21 open `seo-proposal`. All 21 are pre-existing founder-review holds (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819) + the 8 just promoted same-run by the CEO's 00:21 pulse (#11312-11318/#11320). Effectively 0 fresh untriaged items → well under the 45 cap, cleared to file up to 8.
+
+### Drum-chair watch (Monday, first run — due this week)
+ISO week 49, week%4=1 → rotation group 1: damageplan, death, deftones, dream-theater, entheos, fear-factory, godsmack, gojira, hate-eternal, hellyeah, iron-maiden, judas-priest. Dispatched a web-search sweep across all 12 bands (14-day window). **Clean sweep — 0 candidates, 0 cleared the 2-source bar, 0 rumors.** Godsmack/Gojira/Iron Maiden flagged as bands with recent-ish chair churn earlier in 2026 worth a closer look in future rotations, but nothing new inside the window. Nothing to dedup, nothing filed.
+
+### Audit summary
+- robots.txt (`api/robots.js`): all 8 AI crawlers (GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly allowed. ✅ no regression.
+- `/llms/*.md` endpoint counts: 32 top-level + 72 `evolution/` + 71 `gear-history/` + 354 `guides/` (includes non-`how-to-sound-like` guide families). No change expected this run (data-accuracy sweep only, no new pages — compliant with NEW-PAGE FREEZE).
+- Quick Facts box grep returned only 3 hits — likely a component-naming drift from the original #872 batch, not re-investigated this run (out of scope for a bank-capped accuracy sweep); flagging for a future audit pass rather than acting on stale info.
+
+### Sibling-mirror check on the 00:21 batch (#11312-11318/#11320)
+Continued the standing "sibling check-after-fix" pattern. Dispatched 8 parallel verification agents, one per drummer just fixed in that batch, to check whether the SAME bug class survives in each entity's other mirror file(s) (`evolution/`, `gear-history/`, `guides/how-to-sound-like-*`). Personally re-verified all 5 fileable findings against live files + root ground truth before filing (not just trusting agent reports).
+
+**Findings filed (5 of 8 drummers had fresh, non-duplicate residuals):**
+1. **#11321 guides/how-to-sound-like-kevin-talley.md** — floor tom dimensions fabricated as 14"x14"/16"x16" vs verified 16"x14"/18"x16" (`drummerEvolution.js` ~18101, `albumArticles/kevin-talley.js` lines 67-68/342-343). Residual from closed #10940 (which only fixed kit-model-name and snare spec in this file).
+2. **#11322 gear-history/paul-mazurkiewicz.md** — Kill-era snare depth fabricated as 14"×5.5" vs verified 14"×6.5" (sibling `evolution.md` lines 52/78/105, `api/drummers/index.js` ~2906). File self-contradicts its own FAQ (line 151, already correct) — body spec was never synced to match.
+3. **#11323 guides/how-to-sound-like-daray.md** — 3 bundled fabrications in one file: misattributed "Death Cult Armageddon era (2003)" chair claim (Daray joined 2008, same misattribution pattern closed elsewhere by #9376/#4191/#9505/#2440 but never swept into this guide), fabricated ongoing Vesania membership (zero root support, related-but-distinct from open #11317's gear-history.md "Vesania Era" label), and wrong stick/head brands (Promark/Remo vs verified Vic Firth American Classic Extreme 5B/Evans).
+4. **#11324 guides/how-to-sound-like-brann-dailor.md** — tom configuration fabricated as 3 rack toms (10/12/13) + 1 floor tom (16) vs verified 5-tom 8"/10"/12"/14"/16" kit (`drummerEvolution.js` ~2339, matches sibling `gear-history.md`). Explicitly scoped to exclude the already-held single-vs-double-pedal conflict (#11250) in the same file.
+5. **#11325 evolution/mike-mangini.md** — silent on the 2026-present Godsmack touring role, timeline just stops at the 2023 Dream Theater exit. Sibling `guides/how-to-sound-like-mike-mangini.md` already covers this (closed #9500); `gear-history.md` sibling was just fixed by #11320; this is the one remaining un-synced mirror.
+
+**Confirmed clean (no issue filed — 3 of 8 drummers):**
+- **aquiles-priester**: both `gear-history.md` and `guides.md` clean — Angra 2001-2008 only, no reunion claim, W.A.S.P. 2017-present correctly stated in both.
+- **morgan-agren**: both `gear-history.md` and `guides.md` clean — correctly hedge all pre-2012 gear as brand-unconfirmed, no Roland/electronics fabrication.
+- **danny-carey**: initially flagged a "Sonor endorser for decades" framing in `guides/how-to-sound-like-danny-carey.md` line 70 as a possible overclaim (Sonor appearing only from the Fear Inoculum era per the Lateralus era's "Brand unconfirmed" hedge) — **dropped before filing** on my own re-check: root `drummerEvolution.js`'s own Fear Inoculum-era description text (~line 3665) already calls Carey a "Longtime Sonor endorser," so the guide's framing is consistent with root, not a fabrication against it. This is a potential root-level loose-framing question (when exactly did the Sonor endorsement start relative to the unconfirmed Lateralus era), not a clean mirror-sync fix — noting it here rather than filing on weak grounds.
+
+### GSC / metrics
+Metrics 2026-11-30 01:03 UTC: GA4 695u/758s/1,058v 7d, engagement 51.98%. GSC 18,295 impr/321 clicks/1.75% CTR/pos 7.2. One content-gap row: `joey jordison drum kit` (61 impr, 1.64% CTR, pos 9.6) — same noise band this query has bounced in for weeks (52-66 impr, 1.52-1.92% CTR, pos 8.1-9.6), already reviewed and held by the CEO's 00:21 run this morning, 4+ closed CTR-fix issues already exist on this cluster. Not re-actioned.
+
+### Next run
+1. Watch #11321-11325 through CEO triage/Roadie.
+2. Sibling-mirror check-after-fix pattern: 5/8 fresh this round (back up from 3/8 last time) — keep going, pick the NEXT batch of recently-fixed drummers once one lands.
+3. Danny Carey "Sonor since when" framing noted above is NOT a clean fix candidate — don't re-surface it without a sharper root-level resolution (e.g. an explicit year root should state for when Sonor started, vs. the vague "longtime" + "Brand unconfirmed" straddle).
+4. Drum-chair watch: clean this week (group 1). Next due Monday 2026-12-07, group 2 (korn...opeth) per ISO week%4.
+5. GSC content-gap: 1 row (`joey jordison drum kit`), still held — re-check at the 2026-11-30 weekly L1/L2/L3 refresh if it lands later today.

@@ -706,16 +706,9 @@ Danny Carey's mid-1990s setup for Tool's defining Undertow and Aenima era — on
 
 ## Daray — Vader
 
-**Active:** 2003–present | **Iconic era:** Welcome to the Morbid Reich (2011)
+**Active:** 2004–present | **Iconic era:** Welcome to the Morbid Reich (2011)
 
 Daray's 2011 setup behind Vader's Welcome to the Morbid Reich — recorded years after his four-year tenure (2004-2008) with Poland's most internationally recognized death metal band — documents the gear behind one of extreme metal's most technically demanding drummers.
-
-### Vesania Era (2003)
-
-- **Kit:** Entry-level kit
-- **Snare:** Budget steel snare
-- **Cymbals:** Entry-level cymbal pack
-- **Notable:** Daray joined Polish black metal band Vesania, developing the extreme-speed technique that would define his later career.
 
 ### Welcome to the Morbid Reich Era (2011)
 
@@ -733,11 +726,10 @@ Daray's 2011 setup behind Vader's Welcome to the Morbid Reich — recorded years
 - **Notable:** After leaving Vader in 2008, Daray switched from Pearl to a Tama Starclassic Performer B/B kit by 2014, anchored to his appearance at the TAMA 40th Anniversary Drum Festival on July 5, 2014. That Tama rig, paired with his existing Paiste cymbals, powered his full-time Dimmu Borgir role into Eonian (2018) and years of festival headline slots requiring absolute consistency from club stages to pyrotechnic productions.
 
 **Price Evolution:**
-- 2003: $1,200 (Vesania Era) — Joined Polish black metal band Vesania on entry-level gear
-- 2006: $2,500 (Vader Era Begins) — Joined Vader, Poland's most internationally recognized death metal band
+- 2004: $2,500 (Vader Era Begins) — Joined Vader, Poland's most internationally recognized death metal band
 - 2011: $6,143 (Original Purchase) — Welcome to the Morbid Reich recorded — Pearl Reference Pure / Paiste RUDE setup reaches its definitive Vader-era configuration
 - 2014: $6,800 (Kit Switch to Tama) — Switched from Pearl Reference Pure to a Tama Starclassic Performer B/B kit in Piano Black; Paiste cymbals and Pearl Demon Drive pedal carried forward unchanged
-- 2018: $7,200 (Eonian Era (Dimmu Borgir)) — Tama Starclassic Performer B/B kit powers full-time Dimmu Borgir tenure after leaving Vader in 2016
+- 2018: $7,200 (Eonian Era (Dimmu Borgir)) — Tama Starclassic Performer B/B kit powers full-time Dimmu Borgir tenure after leaving Vader in 2008
 - 2026: $8,948 (Current adjusted) — Inflation-adjusted value of the 2011 Welcome to the Morbid Reich-era Pearl Reference Pure setup (superseded by the Tama Starclassic Performer B/B kit Daray has played since 2014)
 
 **Sources:**

@@ -14,7 +14,7 @@
 ### Joined Trivium (2010)
 
 - **Drums:** Pearl Reference Pure — developing endorsement
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series
 - **Pedal:** DW 9000 Series Double Pedal
 - **Sticks:** Pro-Mark Nylon Tip 5B
@@ -25,7 +25,7 @@
 ### In Waves Era (2011)
 
 - **Drums:** Pearl Reference Pure — double-bass 6-piece, 22"x18" kick (×2), 10"x8" rack, 12"x9" rack, 16"x16" floor, 18"x16" floor — maple/birch hybrid shells
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series — 14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China
 - **Pedal:** DW 9000 Series Double Pedal
 - **Sticks:** Pro-Mark Nylon Tip 5B
@@ -37,7 +37,7 @@
 ### Vengeance Falls Era (2013)
 
 - **Drums:** Pearl Reference Pure (same rig)
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series (same configuration)
 - **Pedal:** DW 9000 Series Double Pedal
 - **Sticks:** Pro-Mark Nylon Tip 5B

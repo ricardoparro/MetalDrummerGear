@@ -15,8 +15,7 @@ Brann uses a **Tama Starclassic Performer B/B** kit with Birch/Bubinga shells �
 
 - **Kick Drum:** 22" x 18" with Tama Speed Cobra Single Pedal
 - **Snare:** 14" x 6.5" Tama S.L.P. G-Maple (maple shell)
-- **Rack Toms:** 10" x 8", 12" x 9", 13" x 10" (three rack toms for melodic patterns)
-- **Floor Toms:** 16" x 16"
+- **Toms:** 8", 10", 12", 14", 16" (five toms for melodic patterns)
 - **Cymbals:** Meinl Byzance Series — complex overtones that respond well to his dynamic playing
 - **Pedals:** Tama Speed Cobra (Brann primarily uses a single pedal, relying on creative patterns)
 - **Sticks:** Vater 5B (standard sticks — creativity comes from technique, not equipment)
@@ -46,7 +45,7 @@ Brann uses **matched grip** with exceptional fluidity. His technique emphasizes 
 
 | Item | Brann's Spec | Budget Alternative |
 |------|-------------|-------------------|
-| Drum Kit | Tama Starclassic Performer B/B (3 rack toms) | PDP Concept Maple (~$800) |
+| Drum Kit | Tama Starclassic Performer B/B (8"/10"/12"/14"/16" toms) | PDP Concept Maple (~$800) |
 | Snare | Tama S.L.P. G-Maple 14" x 6.5" (Maple) | Tama Starclassic Performer or Ludwig Acrolite |
 | Cymbals | Meinl Byzance Traditional Series | Meinl HCS or Classics Custom (~$250) |
 | Pedal | Tama Speed Cobra | Tama Speed Cobra (entry single, ~$150) |
@@ -66,7 +65,7 @@ Brann uses **matched grip** with exceptional fluidity. His technique emphasizes 
 ## FAQ
 
 **Q: What drums does Brann Dailor use?**  
-A: Brann Dailor plays a Tama Starclassic Performer B/B kit with Birch/Bubinga shells, featuring three rack toms (10", 12", 13") and one 16" floor tom — the extra rack tom gives him more melodic options. He uses a Tama S.L.P. G-Maple snare (maple shell) and Meinl Byzance cymbals.
+A: Brann Dailor plays a Tama Starclassic Performer B/B kit with Birch/Bubinga shells, featuring five toms (8", 10", 12", 14", 16") — the wide configuration gives him more melodic options. He uses a Tama S.L.P. G-Maple snare (maple shell) and Meinl Byzance cymbals.
 
 **Q: How does Brann Dailor sing while playing such complex parts?**  
 A: Years of practice building independence between voice and hands. Brann started with simple vocals and gradually increased complexity. Eventually the drumming becomes automatic — deeply internalized — which frees his conscious attention for singing. It requires the kind of practice where patterns become truly reflexive.

@@ -3191,13 +3191,11 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
       careerHighlights: {
         title: 'Career Highlights',
         items: [
-          { year: '2003', event: 'Joined Polish black metal band Vesania' },
-          { year: '2006', event: 'Joined Vader, Poland\'s most internationally recognized death metal band' },
+          { year: '2004', event: 'Joined Vader, Poland\'s most internationally recognized death metal band' },
           { year: '2008', event: 'Joined Dimmu Borgir, replacing Hellhammer' },
           { year: '2010', event: 'Recorded "Abrahadabra" with Dimmu Borgir and full orchestra' },
           { year: '2011', event: 'Released "Welcome to the Morbid Reich" with Vader' },
           { year: '2014', event: 'Recorded "Forces of the Northern Night" live album with Dimmu Borgir' },
-          { year: '2016', event: 'Left Vader to focus exclusively on Dimmu Borgir' },
           { year: '2018', event: 'Released "Eonian" with Dimmu Borgir' },
           { year: '2023', event: 'Performed at major European festivals with Dimmu Borgir' }
         ]
@@ -3257,7 +3255,6 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
         title: 'Trivia & Notes',
         items: [
           'Real name is Dariusz Brzozowski; "Daray" is his stage name',
-          'Was simultaneously a member of both Vader and Dimmu Borgir from 2008-2016',
           'Replaced legendary drummer Hellhammer in Dimmu Borgir',
           'Performed with full symphony orchestra on Dimmu Borgir productions',
           'Is one of the most prominent Polish drummers in international metal',
@@ -3276,7 +3273,7 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
           { q: 'What sticks does Daray use?', a: 'Daray uses Vic Firth American Classic Extreme 5B drumsticks, a heavier stick variant built for extreme metal\'s demands.' },
           { q: 'What bass drum pedal does Daray use?', a: 'Daray drives his rapid-fire double bass work with a Pearl Demon Drive double pedal.' },
           { q: 'What drumheads does Daray use?', a: 'Daray uses Evans drumheads across his Tama Starclassic kit.' },
-          { q: 'What band is Daray in?', a: 'Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previously drummed for Vader (2004-2008) and Vesania (since 2003).' },
+          { q: 'What band is Daray in?', a: 'Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previously drummed for Vader (2004-2008).' },
           { q: 'Does Daray use trigger-assisted drums?', a: 'Daray uses trigger-assisted drums live to maintain consistency at the extreme tempos Dimmu Borgir\'s symphonic productions demand, and relies on in-ear monitoring to stay synchronized with orchestral arrangements during performances.' }
         ]
       },

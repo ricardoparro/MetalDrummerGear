@@ -11,29 +11,17 @@
 
 ## Gear Timeline
 
-### Founding Era (2003–2004)
+### Messengers Era (2003–2008)
 
-- **Drums:** Pearl Export — standard 5-piece; 22" kick, 12" rack, 14" floor
-- **Snare:** Pearl Steel 14"×5.5"
-- **Cymbals:** Entry-level Sabian B8 Series
-- **Pedal:** DW 5000 single pedal
-- **Sticks:** Vic Firth 5B Hickory
-- **Heads:** Remo Ambassador
-- **Original setup cost (2003):** ~$900
-- **Inflation-adjusted to 2026:** ~$1,600
-- **Notable:** August Burns Red formed in Lancaster, Pennsylvania. Greiner's early setup reflects the typical budget of an aspiring metalcore band — functional, durable, and affordable. The Pearl Export was the workhorse of the regional metalcore scene.
-
-### Messengers Era (2007)
-
-- **Drums:** Pearl Session Studio — mid-range professional; 5-piece
-- **Snare:** Pearl Steel Free-Floating 14"×5"
-- **Cymbals:** Meinl HCS or Sabian AA — transitioning to better quality
-- **Pedal:** DW 5002 double pedal (chain drive)
-- **Sticks:** Vic Firth 5B Hickory
-- **Heads:** Remo Emperor (toms), Powerstroke (kick)
-- **Original setup cost (2007):** ~$3,200
-- **Inflation-adjusted to 2026:** ~$5,000
-- **Notable:** Messengers (2007) was ABR's Metal Blade debut and the album that built their initial national reputation. The upgrade from Export to Session Studio gave Greiner the tonal consistency needed for the album's intricate arrangements and the subsequent touring cycle.
+- **Drums:** Pearl Export/Vision Series — maple/poplar hybrid shells; 22" kick, 10"/12"/14"/16" toms
+- **Snare:** Pearl Export/Vision Steel Snare 14"×5.5"
+- **Cymbals:** Meinl (developing endorsement) — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
+- **Pedal:** Pearl Eliminator Double Pedal (cam-driven)
+- **Sticks:** Vic Firth 5B
+- **Heads:** Remo Ambassador (clear on toms, coated on snare)
+- **Original setup cost (2003):** ~$4,500
+- **Inflation-adjusted to 2026:** ~$7,000
+- **Notable:** August Burns Red formed in Lancaster, Pennsylvania in 2003 on this Pearl Export/Vision kit, with a developing Meinl cymbal endorsement backing the band through their Metal Blade debut, Messengers (2007), and the national exposure of Warped Tour 2007.
 
 ### Constellations Era (2009)
 
@@ -84,8 +72,7 @@
 
 ## Key Gear Changes
 
-- **2003:** Pearl Export — standard regional metalcore band setup
-- **2007:** Pearl Session Studio — Messengers Metal Blade debut drives first major setup upgrade
+- **2003:** Pearl Export/Vision kit signed — ABR's first drum endorsement, with a developing Meinl cymbal deal, carried through the Messengers (2007) era
 - **2009:** Meinl Byzance endorsement confirmed; Pearl Reference Series adopted — Greiner's first major endorsement, with a direct-drive Pearl Eliminator Demon Drive pedal, on Constellations
 - **2011:** Leveler era represents the documented peak of Greiner's professional configuration, on the same Pearl Reference / Pearl Eliminator Demon Drive setup adopted with Constellations
 - **2015:** Byzance Extra Dry cymbals added for tonal variety across ABR's expanding catalog
@@ -112,7 +99,7 @@ A: Matt Greiner uses the DW 9000 Series Double Pedal, adopted in 2016 alongside 
 A: Matt Greiner's 2011 Leveler-era Pearl Reference setup cost approximately $8,632 at the time. Adjusted for CPI inflation to 2026, that is equivalent to approximately $12,600.
 
 **Q: What was Matt Greiner's first professional drum kit?**  
-A: When August Burns Red formed in Lancaster, Pennsylvania in 2003, Greiner played a Pearl Export 5-piece — the standard entry-level professional kit for aspiring metalcore drummers. That setup cost approximately $900 in 2003, equivalent to about $1,600 in 2026 terms.
+A: When August Burns Red formed in Lancaster, Pennsylvania in 2003, Greiner played a Pearl Export/Vision kit with a developing Meinl cymbal endorsement and a Pearl Eliminator Double Pedal — the setup that carried through the band's Messengers era (2003–2008). That setup cost approximately $4,500 in 2003, equivalent to about $7,000 in 2026 terms.
 
 ---
 

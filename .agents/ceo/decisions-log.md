@@ -941,3 +941,33 @@ All 5 promoted `ai-fix`. Confirmed prior 12:11 batch (#11148-11154) all closed/m
 
 ---
 
+
+---
+
+## 2026-11-30 06:18 (cheap pulse — 5/5 proposals promoted #11321-11325, Daray root-cause sweep filed #11334/#11335)
+### Context
+Pre-07:00 cheap pulse, one hour before today's scheduled daily deep run (L1/L2/L3 weekly refresh also due today). Backlog 0, bank 5 fresh proposals (filed 01:09 UTC, continuing the evolution/guides/gear-history mirror sweep). L1/L2/L3 snapshot files touched at 06:17 UTC (same run as metrics.md refresh) but content unchanged since 2026-11-23 commits (7bedc21b1/58280fab5) — weekly refresh has not landed yet, nothing new to action there.
+
+### Actions taken
+Live-verified all 5 fresh proposals directly against ground truth before promoting:
+- #11321 (kevin-talley guide floor toms 14x14/16x16 → verified 16x14/18x16, confirmed against `albumArticles/kevin-talley.js` lines 67-68/342-343) — exact, promoted.
+- #11324 (brann-dailor guide 3-rack-tom fabrication vs verified 5-tom 8/10/12/14/16, confirmed against `drummerEvolution.js` ~line 2339 and sibling `gear-history/brann-dailor.md`) — exact, promoted.
+- #11325 (evolution/mike-mangini.md silent on 2026 Godsmack role) — confirmed `bands.js` ~2659/2678 (Godsmack touring drummer since June 2026, real/verified) and that the sibling guide file already carries this fact (fixed by closed #9500); this evolution.md file is the one remaining un-synced mirror — promoted.
+- #11322 (paul-mazurkiewicz gear-history.md Kill-era snare 5.5"→6.5") — core fix correct (sibling `evolution/paul-mazurkiewicz.md`'s parallel "Gore Obsessed/Kill Era" block states 6.5", `api/drummers/index.js` hedges both sizes) but the issue's own "line 151 self-contradiction" citation is wrong — gear-history/paul-mazurkiewicz.md is only 100 lines, that FAQ is in the *sibling* evolution.md file. Commented the correction on the issue so Roadie doesn't get stuck hunting for a non-existent line 151, then promoted.
+- #11323 (daray guide: Death Cult Armageddon 2003 misattribution + fabricated ongoing Vesania membership + wrong stick/head brands) — while checking the issue's claim that this fabrication pattern was "already fixed elsewhere" (citing closed #9376/#4191/#9505/#2440), ran a repo-wide `grep -rn "Vesania"` instead of trusting the citation — found the **identical fabrication still live in 9 more files** nobody had swept: `extendedBios.js` (4 locations incl. wrong 2006/2016 Vader dates), `gearPriceHistory.js` (3 locations), `albumArticles/daray.js` (7 locations), `albumArticlesCatalog.js`, `soundLikeGuides.js`, plus 5 `public/llms/*.md` mirrors. Daray has had **~30 closed issues over 2.5 months** on this exact class of fabrication (Pearl→Tama kit, Vesania, wrong tenure dates, pedal cross-contamination), each fixing one file and leaving siblings untouched. Promoted #11323 as-is (correct for its one file) and filed **#11334** (root data modules, 5 files) + **#11335** (llms mirrors, 5 files, depends on #11334) as one exhaustive sweep instead of yet another single-file ticket — logged the pattern in `learned-patterns.md` so future runs grep repo-wide before trusting a "fixed elsewhere" citation on a long-tail entity.
+
+Checked held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819) — all unchanged, no re-spam. GSC-gap content-gap row (joey jordison drum kit/drum set, 71/65 impr, ~1.4-1.5% CTR) reviewed again — 4+ closed CTR-fix issues already on this cluster, weekly L1 refresh still due today, held without a new issue (consistent with yesterday's 18:08 entry). Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
+
+### State delta
+- Backlog: 0 → 7 eligible ai-fix (#11321/#11322/#11323/#11324/#11325 promoted + #11334/#11335 filed directly) · proposal bank: 5 fresh → 0 (excl. 10 held + 3 umbrellas, unchanged)
+- Org/Sessions/Views (7d): 716 / 781 / 1,086 · GSC 22,103 impr / 366 clicks / 1.66% CTR / pos 7.4, 2 content-gap rows (both joey-jordison, held)
+
+### Quota check
+5/5 proposals triaged+promoted, 2 new root-cause ai-fix filed directly (well under the 45-cap gate, backlog was 0 → promote liberally). No L1/L2/L3-sourced issues (snapshots unchanged since 11-23, weekly refresh due today). GSC-gap reviewed, held, no re-spam. Starvation check: post-triage shape (7 backlog, 0 fresh bank) trips the trigger's raw numbers but is the same recurring same-batch-triaged-in-one-run artifact noted in prior entries, not genuine starvation — NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- First run after 07:00 UTC is today's daily deep run — check whether the L1/L2/L3 weekly refresh (due today) has landed, and confirm this run's 7-issue batch (#11321-11325/#11334/#11335) merges clean.
+- Watch #11334 merge before #11335 is picked up (explicit dependency noted in #11335's body) — if Roadie/drain.sh doesn't respect issue dependencies, may need to hold #11335 manually until #11334 ships.
+- Re-grep "Vesania" + wrong Vader years repo-wide once #11334/#11335 both merge, to confirm this is actually the last occurrence before trusting any future Daray proposal's "already fixed elsewhere" claim again.
+
+---

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 01:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 06:17 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,43 +8,43 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 695 |
-| Sessions | 758 |
-| Page views | 1,058 |
-| Engagement rate | 51.98% |
-| Avg session (s) | 84 |
+| Active users | 716 |
+| Sessions | 781 |
+| Page views | 1,086 |
+| Engagement rate | 52.24% |
+| Avg session (s) | 87 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 59 | 47 |
+| / | 63 | 51 |
 | /drummer/mario-duplantier | 22 | 12 |
 | /drummers/mario-duplantier/evolution | 17 | 3 |
 | /drummers | 16 | 5 |
 | /articles/from-mars-to-sirius-drum-setup | 15 | 11 |
+| /articles/reign-in-blood-drum-setup | 13 | 7 |
 | /drummer/bill-ward | 13 | 8 |
 | /songs/fastest-metal-songs | 13 | 9 |
 | /bpm | 12 | 3 |
-| /articles/reign-in-blood-drum-setup | 11 | 6 |
-| /drummer/eloy-casagrande | 11 | 11 |
+| /articles/leviathan-drum-setup | 11 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 483 | 420 |
-| Direct | 270 | 270 |
-| Unassigned | 9 | 7 |
+| Organic Search | 499 | 434 |
+| Direct | 277 | 277 |
+| Unassigned | 14 | 12 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 195 | 174 |
-| Singapore | 183 | 183 |
-| Canada | 29 | 26 |
+| United States | 207 | 185 |
+| Singapore | 185 | 185 |
+| Canada | 31 | 28 |
 | Germany | 28 | 21 |
+| Brazil | 27 | 26 |
 | Australia | 24 | 23 |
-| Brazil | 24 | 23 |
 | China | 18 | 12 |
 | United Kingdom | 18 | 17 |
 | France | 13 | 12 |
@@ -53,43 +53,44 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 18,295 |
-| Clicks | 321 |
-| CTR | 1.75% |
-| Avg position | 7.2 |
+| Impressions | 22,103 |
+| Clicks | 366 |
+| CTR | 1.66% |
+| Avg position | 7.4 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| mario duplantier drum kit | 44 | 4 | 9.09% | 7.2 |
+| mario duplantier drum kit | 55 | 4 | 7.27% | 7.7 |
 | jaska raatikainen drum set | 6 | 2 | 33.33% | 8.5 |
 | shannon larkin drum kit | 8 | 2 | 25.00% | 1.8 |
-| abe cunningham drum kit | 23 | 1 | 4.35% | 8.5 |
+| vinnie paul drum kit | 34 | 2 | 5.88% | 8.3 |
+| abe cunningham drum kit | 28 | 1 | 3.57% | 9.0 |
 | best death metal drummer | 2 | 1 | 50.00% | 3.0 |
 | bill ward black sabbath drum kit | 3 | 1 | 33.33% | 2.0 |
 | bill ward drum setup 1970 | 3 | 1 | 33.33% | 3.7 |
-| charlie benante drum kit | 14 | 1 | 7.14% | 5.9 |
+| charlie benante drum kit | 18 | 1 | 5.56% | 5.8 |
 | death metal drum kit | 8 | 1 | 12.50% | 3.4 |
-| death metal drum set | 3 | 1 | 33.33% | 3.7 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,557 | 103 | 1.57% | 7.3 |
-| deu | 733 | 21 | 2.86% | 6.0 |
-| can | 923 | 15 | 1.63% | 7.3 |
-| aus | 715 | 13 | 1.82% | 7.3 |
-| fra | 299 | 12 | 4.01% | 7.4 |
-| bra | 721 | 11 | 1.53% | 8.3 |
-| pol | 283 | 9 | 3.18% | 6.1 |
-| bel | 118 | 8 | 6.78% | 5.7 |
-| fin | 238 | 8 | 3.36% | 6.0 |
-| gbr | 1,090 | 8 | 0.73% | 7.5 |
+| usa | 7,697 | 116 | 1.51% | 7.3 |
+| deu | 853 | 21 | 2.46% | 5.9 |
+| can | 1,123 | 19 | 1.69% | 7.7 |
+| aus | 840 | 17 | 2.02% | 7.2 |
+| fra | 367 | 14 | 3.81% | 7.5 |
+| bra | 928 | 12 | 1.29% | 8.5 |
+| gbr | 1,323 | 10 | 0.76% | 7.6 |
+| pol | 342 | 9 | 2.63% | 6.2 |
+| swe | 261 | 9 | 3.45% | 6.9 |
+| bel | 145 | 8 | 5.52% | 5.8 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| joey jordison drum kit | 61 | 1.64% | 9.6 | open issue to answer better |
+| joey jordison drum kit | 71 | 1.41% | 9.5 | open issue to answer better |
+| joey jordison drum set | 65 | 1.54% | 10.1 | open issue to answer better |
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

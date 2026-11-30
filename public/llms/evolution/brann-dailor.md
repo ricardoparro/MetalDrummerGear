@@ -47,7 +47,7 @@ The album that made Mastodon's name worldwide. Dailor signed with Meinl for cymb
 
 - **Drums:** Tama — 22" kick, 10"/12"/14"/16" toms
 - **Snare:** Tama 14"×5.5" steel
-- **Cymbals:** Meinl Mb20 & Mb8 Series — 14" hi-hats, 16"/17"/18" crashes, 21" ride, 18" China *(signed with Meinl, 2004)*
+- **Cymbals:** Meinl — 14" hi-hats, 16"/17"/18" crashes, 21" ride, 18" China *(signed with Meinl, 2004)*
 - **Hardware:** Tama hardware + double pedal (pedal brand not verified for this era)
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -68,7 +68,7 @@ Mastodon signs to Reprise/Warner. Dailor continues with the Tama / Meinl / Vater
 
 - **Drums:** Tama — 22" kick, 10"/12"/14"/16" toms (continued)
 - **Snare:** Tama 14"×5" steel (continued)
-- **Cymbals:** Meinl Mb20 & Mb8 Series (continued)
+- **Cymbals:** Meinl (continued)
 - **Hardware:** Tama hardware + double pedal (continued)
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -89,7 +89,7 @@ Widely considered Mastodon's greatest album and Dailor's finest performance. The
 
 - **Drums:** Tama — 22" kick, 8"/10"/12"/14"/16"/18" toms *(upgrade — 8" and 18" toms added)*
 - **Snare:** Tama 14"×6.5" steel *(upgrade — deeper for a fuller, cinematic sound)*
-- **Cymbals:** Meinl Mb20 & Mb8 Series — expanded setup with additional crashes *(upgrade)*
+- **Cymbals:** Meinl — expanded setup with additional crashes *(upgrade)*
 - **Hardware:** Tama hardware + double pedal (continued)
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -110,7 +110,7 @@ Mastodon's most accessible, rock-oriented album. Dailor streamlined his kit to a
 
 - **Drums:** Tama — 22" kick, 10"/12"/14"/16" toms *(streamlined — 8" and 18" removed)*
 - **Snare:** Tama 14"×5" steel *(switch — shallower for sharper, punchier attack)*
-- **Cymbals:** Meinl Mb20 & Mb8 Series — streamlined setup for rock context *(switch back)*
+- **Cymbals:** Meinl — streamlined setup for rock context *(switch back)*
 - **Hardware:** Tama hardware + double pedal (continued)
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -132,7 +132,7 @@ Mastodon returns to heavier and more progressive territory. Dailor's Tama setup 
 
 - **Drums:** Tama Starclassic Performer B/B — 22" kick, 10"/12"/14"/16" toms *(upgrade)*
 - **Snare:** Tama Starclassic Performer 14"×6" *(upgrade)*
-- **Cymbals:** Meinl Mb20 & Mb8 Series (continued)
+- **Cymbals:** Meinl (continued)
 - **Hardware:** Tama Speed Cobra double pedal *(signed with Tama hardware, 2010s)*
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -153,7 +153,7 @@ Mastodon's most personal album — written while members dealt with family membe
 
 - **Drums:** Tama Starclassic Performer B/B — 22" kick, 8"/10"/12"/14"/16" toms *(upgrade — 8" tom re-added)*
 - **Snare:** Tama Starclassic Performer 14"×6.5" *(upgrade — deeper for fuller body)*
-- **Cymbals:** Meinl Mb20 & Mb8 Series — expanded setup (continued)
+- **Cymbals:** Meinl — expanded setup (continued)
 - **Hardware:** Tama Speed Cobra double pedal (continued)
 - **Sticks:** Vater 5B (continued)
 - **Heads:** Evans G2 Clear (continued)
@@ -174,8 +174,8 @@ Mastodon's most personal album — written while members dealt with family membe
 Mastodon's most ambitious work — a double LP tribute to their late manager Nick John. Dailor's most complete and refined setup, with an IEM click track system added to his longstanding Tama / Meinl / Vater / Evans rig.
 
 - **Drums:** Tama Starclassic Performer B/B (current) — 22" kick, 8"/10"/12"/14"/16" toms
-- **Snare:** Tama Starclassic Performer 14"×6.5" (current production model)
-- **Cymbals:** Meinl Mb20 & Mb8 Series (continued)
+- **Snare:** Tama S.L.P. G-Maple 14"×6.5" (current production model)
+- **Cymbals:** Meinl Byzance series (continued)
 - **Hardware:** Tama Speed Cobra double pedal (continued)
 - **Sticks:** Vater 5B (decade-long partnership)
 - **Heads:** Evans G2 Clear (continued)
@@ -206,7 +206,7 @@ Mastodon's most ambitious work — a double LP tribute to their late manager Nic
 ## Gear Brand Partnerships Timeline
 
 - **Tama** — 2000–present (joined during the Remission era; Starclassic Performer B/B from the 2010s)
-- **Meinl** — 2004–present (signed for Mb20 & Mb8 Series cymbals)
+- **Meinl** — 2004–present (signed for cymbals; current era uses Meinl Byzance series)
 - **Vater** — throughout career (5B model)
 - **Evans** — throughout career (G2 Clear)
 - **Tama Speed Cobra** — 2010s–present (hardware)
@@ -219,7 +219,7 @@ Mastodon's most ambitious work — a double LP tribute to their late manager Nic
 A: Dailor plays a Tama Starclassic Performer B/B kit — 22" kick drum and 8", 10", 12", 14", and 16" toms. He has played Tama since joining the family during the Remission era (2000).
 
 **Q: What cymbals does Brann Dailor use?**
-A: Dailor plays Meinl Mb20 & Mb8 Series cymbals, a partnership that began in 2004.
+A: Dailor plays Meinl cymbals — currently the Meinl Byzance series — a partnership that began in 2004.
 
 **Q: When did Brann Dailor join Tama?**
 A: Dailor joined the Tama family during the Remission era, around the release of Mastodon's debut album Remission (2002).

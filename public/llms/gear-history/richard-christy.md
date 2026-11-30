@@ -16,7 +16,7 @@
 - **Drums:** Pearl Masters Custom — maple shell pack
 - **Snare:** Pearl Sensitone Heritage Steel / Masters Maple 14"x5.5"
 - **Cymbals:** Sabian AA Series
-- **Pedal:** Pearl double pedal
+- **Pedal:** Axis A Longboard Double Pedal
 - **Sticks:** Vic Firth American Classic 5A / 5B
 - **Heads:** Remo
 - **Estimated cost (1997):** ~$3,200
@@ -27,7 +27,7 @@
 - **Drums:** Pearl Masters Custom — piano black, 22"x18" kick, 10"/12" rack toms, 14"/16" floor toms
 - **Snare:** Pearl Sensitone Heritage Steel / Masters Maple 14"x5.5", alternated by song
 - **Cymbals:** Sabian AA / AAX Series — 14" AA hi-hats, 16" AAX Studio crash, 18" AA Medium Thin crash, 19" AAX X-Plosion crash, 20" AA Medium ride, 10" AA splash, 18" AAX Chinese
-- **Pedal:** Pearl P-2002C PowerShifter Eliminator double pedal
+- **Pedal:** Axis A Longboard Double Pedal
 - **Sticks:** Vic Firth American Classic 5A / 5B
 - **Heads:** Remo Powerstroke 3 (kick), Emperor (toms), Ambassador (snare)
 - **Original setup cost (1998):** ~$6,183
@@ -39,7 +39,7 @@
 - **Drums:** Pearl Masters Custom (same rig)
 - **Snare:** Pearl Sensitone / Masters Maple
 - **Cymbals:** Sabian AA / AAX (same configuration)
-- **Pedal:** Pearl P-2002C Eliminator
+- **Pedal:** Axis A Longboard Double Pedal
 - **Sticks:** Vic Firth American Classic 5A / 5B
 - **Heads:** Remo
 - **Estimated cost (1999):** ~$6,183
@@ -50,7 +50,7 @@
 - **Drums:** Pearl Masters Custom, expanded configuration
 - **Snare:** Pearl Sensitone Heritage Steel
 - **Cymbals:** Sabian AA / AAX, expanded setup
-- **Pedal:** Pearl double pedal
+- **Pedal:** Axis A Longboard Double Pedal
 - **Sticks:** Vic Firth American Classic 5A / 5B
 - **Heads:** Remo / Evans
 - **Estimated cost (2003–2007):** ~$6,800

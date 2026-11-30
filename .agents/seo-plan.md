@@ -19283,3 +19283,36 @@ All 7 live-verified by direct file read (both mirror and root), not just agent r
 2. gear-history/*.md sweep: continue with the remaining ~32 unchecked files next time (full list was split 18/21 this run, both fully covered).
 3. Drum-chair watch: clean this week (group 1, logged 01:xx UTC). Next due Monday 2026-12-07, group 2.
 4. GSC content-gap: 1 row (`joey jordison drum kit`), still held.
+
+---
+
+## 2026-11-30 ~13:xx UTC (SEO Agent run — 6 proposals filed #11352-11357, gear-history/*.md sweep continued)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start (7 fresh same-morning promotions #11336-11342 already `ai-fix`-labeled by the 07:14 batch, 10 pre-existing founder-review holds, 3 umbrellas) — effectively 0 untriaged, well under the 45 cap. Filed up to the 8-per-run ceiling. Drum-chair watch already logged clean this week (group 1, 01:xx UTC run) — correctly skipped per the once-per-Monday rule.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers allowed, no regression (spot-checked via curl pattern from prior runs).
+- No new pages — compliant with NEW-PAGE FREEZE.
+
+### Sweep: gear-history/*.md vs root data modules
+Continued the standing sweep against the remaining ~32 unchecked gear-history files flagged by the 07:14 run. Dispatched 3 parallel research agents (5 drummers each) to check: aquiles-priester, bill-ward, blake-richardson, charlie-benante, dirk-verbeuren, hannes-grossmann, joey-jordison, martin-axenrot, martin-lopez, matt-garstka, mike-portnoy, navene-koperweis, scott-travis, sean-reinert, waltteri-vayrynen (15 of the 32). Personally re-verified every candidate finding directly against live root data (`drummerEvolution.js`) before filing, and dedup-checked each filename against open+closed issue history.
+
+**6 of 15 confirmed fabrications, filed:**
+1. **#11352 bill-ward.md** — sticks fabricated as Pro-Mark (root: Ludwig 2B Hickory, career-long, `drummerEvolution.js:10182-10328`) + founding-era (1968-1970) drum model wrong (Ludwig Standard/Club Date vs root's Ludwig Super Classic for that specific era, `:10158` — Standard/Club Date only starts the next era `:10230`). Distinct from closed #10287 (which had shipped a since-redrifted "Pro-Mark" value — root's sticks field has apparently changed since; current root is unambiguous at Ludwig 2B Hickory in every era).
+2. **#11353 blake-richardson.md** — conflates Richardson's 2005 BTBAM join (replacing Jason Roe, root `:6427/6436`) with the band's actual 1999 founding, and fabricates a DW Collector's/Meinl Byzance/Vic Firth 3A starter rig for 2005-2006 where root's actual starter era (`:6441-6484`) is budget-tier Tama Rockstar/Sabian B8-AAX/Vic Firth 5A — the DW/Meinl rig only starts at the 2007 Colors era (`:6501`).
+3. **#11354 dirk-verbeuren.md** — "Notable" field frames Dystopia (2016) as "Verbeuren's studio debut," implying he recorded it; root is explicit across 3 locations (`:11722`, `:11780` Verbeuren's own quote "Though I didn't record Dystopia," `:11874` FAQ) that Chris Adler recorded it and Verbeuren toured only.
+4. **#11355 hannes-grossmann.md** — wrong Obscura founding year (2008 vs root's 2007, `:82`) and omits the entire 2020 Obscura rejoin era that root documents (`:209-268`, "rejoined Obscura in 2020 after a six-year hiatus... recording 'A Dying Wish' (2021)") — file frames Obscura as a closed 2008-2014 chapter.
+5. **#11356 navene-koperweis.md** — fabricates a continuous "Tama Birch Silverstar / Tama Speed Cobra" rig for 2003-2012 where root explicitly says "no single fixed brand documented" for drums/hardware in both eras (`:18398-18494`); also claims sticks "not independently documented" for 2009-2012 where root has `CHANGE_TYPES.NEW` Vic Firth American Classic 5B explicitly introduced that era — the .md has the hedge backwards (fabricates the documented fact as undocumented, states the undocumented fact as documented).
+6. **#11357 scott-travis.md** — inflation-adjusted Painkiller-kit cost stated 3x as $10,527 vs root's `estimatedCost.inflationAdjusted: 9700` (`:13597+`).
+
+**9 of 15 confirmed clean, not filed:** aquiles-priester, charlie-benante, joey-jordison (one soft unverified addition noted but not a hard contradiction), martin-axenrot, martin-lopez, matt-garstka, mike-portnoy, sean-reinert, waltteri-vayrynen.
+
+### GSC / metrics
+2026-11-30 13:03 UTC: GA4 739u/805s/1,113v 7d, engagement 52.17%. GSC 22,103 impr/366 clicks/1.66% CTR/pos 7.4. Content-gap: `joey jordison drum kit` (71 impr, 1.41% CTR, pos 9.5) — same noise band held for weeks, 4+ closed CTR-fix issues already exist, CEO has been holding. Not re-actioned.
+
+### Next run
+1. Watch #11352-11357 through CEO triage/Roadie.
+2. gear-history/*.md sweep: 17 of the ~32 flagged-unchecked files still remain (this run covered 15 of them) — continue next time. Full remaining list to re-derive: the 32 minus {aquiles-priester, bill-ward, blake-richardson, charlie-benante, dirk-verbeuren, hannes-grossmann, joey-jordison, martin-axenrot, martin-lopez, matt-garstka, mike-portnoy, navene-koperweis, scott-travis, sean-reinert, waltteri-vayrynen}.
+3. Drum-chair watch: clean this week (group 1, logged 01:xx UTC). Next due Monday 2026-12-07, group 2.
+4. GSC content-gap: 1 row (`joey jordison drum kit`), still held.

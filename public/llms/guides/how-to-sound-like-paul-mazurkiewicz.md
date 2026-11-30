@@ -11,7 +11,7 @@ Paul Mazurkiewicz has been the drummer and a founding member of Cannibal Corpse 
 
 ## Kit Setup
 
-Mazurkiewicz favors punchy, articulate Tama kits built for attack and projection:
+Mazurkiewicz favors punchy, articulate Pearl Reference kits built for attack and projection:
 
 - **Kick Drums:** 22" x 18" (x2) with Pearl Eliminator Double Bass Pedal
 - **Snare:** 14" x 6.5" Steel — deep, powerful, cutting
@@ -46,14 +46,14 @@ Mazurkiewicz plays **traditional grip** in the left hand — rare in death metal
 
 | Item | Mazurkiewicz's Spec | Budget Alternative |
 |------|---------------------|--------------------|
-| Drum Kit | Tama Starclassic | Tama Imperialstar (~$600) |
-| Snare | Steel 14" x 6.5" | Tama SLP Steel |
+| Drum Kit | Pearl Reference | Pearl Export (~$600) |
+| Snare | Steel 14" x 6.5" | Pearl Free-Floating Maple |
 | Cymbals | Meinl Classics Custom Dark / Byzance Dark | Meinl HCS Pack (~$250) |
 | Pedal | Pearl Eliminator Double Bass Pedal | Pearl Eliminator Redline (~$150) |
 | Sticks | Vic Firth 5B / Extreme 5B | Promark 5B |
 | Kick Head | Remo Powerstroke P3 Clear | Evans EMAD Clear |
 
-**Starter budget path (~$1,000):** Tama Imperialstar + Meinl HCS Pack + Pearl Eliminator Redline. See [/brands/tama](https://metalforge.io/brands/tama) and [/brands/meinl](https://metalforge.io/brands/meinl).
+**Starter budget path (~$1,000):** Pearl Export + Meinl HCS Pack + Pearl Eliminator Redline. See [/brands/pearl](https://metalforge.io/brands/pearl) and [/brands/meinl](https://metalforge.io/brands/meinl).
 
 ## Practice Routine
 
@@ -72,7 +72,7 @@ A: Yes. He is well known for using traditional grip even on fast blasts and sing
 A: Not as much. Mazurkiewicz relies heavily on hand-led single-stroke "skank" beats and riff-locked patterns rather than constant double-kick barrages, prioritizing groove and riff-lock.
 
 **Q: What drums and cymbals does he use?**  
-A: He has long played punchy, articulate Tama drums paired with bright Meinl cymbals that cut through downtuned guitars, plus heavier sticks for power and a solid pedal feel suited to his hand-led approach.
+A: He has long played punchy, articulate Pearl drums paired with bright Meinl cymbals that cut through downtuned guitars, plus heavier sticks for power and a solid pedal feel suited to his hand-led approach.
 
 **Q: How do I get the Cannibal Corpse drum sound?**  
 A: Tune the kick for a clicky attack with heavy muffling, use a deep steel snare for a powerful crack with body, keep toms punchy — and lock every pattern tightly to the guitar riff. The brutality comes from the drum/guitar unison.

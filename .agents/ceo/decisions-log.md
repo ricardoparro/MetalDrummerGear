@@ -971,3 +971,29 @@ Checked held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/
 - Re-grep "Vesania" + wrong Vader years repo-wide once #11334/#11335 both merge, to confirm this is actually the last occurrence before trusting any future Daray proposal's "already fixed elsewhere" claim again.
 
 ---
+
+## 2026-11-30 12:16 — daily deep run: L1/L2/L3 weekly refresh closed out, 7 proposals promoted, dead duplicate data module found and filed (#11351)
+### Context
+First run after 07:00 UTC with the weekly L1/L2/L3 refresh landed (GSC 08:16, LLM 07:40, indexation 09:30 UTC). Confirmed #11334/#11335 (yesterday's Daray root-cause sweep) both merged (commits 4f7aebb7e/fd4ceba95) — note #11335 actually merged *before* #11334 despite the stated dependency (Roadie doesn't enforce issue-body dependency ordering, as anticipated); harmless here since both issues cited the same external ground truth independently rather than depending on each other's file content.
+
+### Actions taken
+- Re-grepped "Vesania"/wrong Vader dates repo-wide per the watch item: all prior fabrication sites clean, but found **`packages/backend/src/index.js`** (a dev-only Express server, never deployed to Vercel production) still carrying the same Daray fabrications (wrong Vader tenure, fabricated kit/pedal models) — investigated why, found **58 total commits** have "fixed" this exact file over the project's life despite it being unreachable by any real user/crawler (only `localhost:3001` dev fallback). Filed **#11351**: duplicates 4 canonical domains (drummers/gear/quotes/spotlights) in violation of binding rule #1, recommends pointing its routes at canonical modules instead of a 59-entry hardcoded "Sample data" array. Logged root cause + rule in `learned-patterns.md` (exclude this file from future sweeps until #11351 resolves it).
+- Live-verified and promoted 7 fresh `seo-proposal`s (#11336-11342, gear-history mirror fact-fixes for ben-koller/alex-bent/inferno/jocke-wallgren/richard-christy/matt-greiner/nick-augusto) — all exact against `drummerEvolution.js`/`bands.js`, zero dupes.
+- L1: 9 big-losses, all sub-actionable (0-click both weeks, low volume) or already-ruled recurring entities — zero new issues. CTR-gap: 8/10 rows match already-ruled classes; 2 new shapes logged (`how tall is danny carey` extends answered-snippet-ceiling, `metal drum kit` is a watch item, no dedicated page to target). L2: 31/100 flat vs last week but diff-confirmed +5 net on comparable queries (rotation explains the flat headline) — 2nd straight week stable post the 11-02 collapse, supports the fabrication-sweep-is-the-lever theory. L3: sentinel 88.8% flat, no regression; 2 `duplicate-google-canonical` rows live-curled and reconfirmed stale-crawl artifact (correct content today, last-crawl 4.5mo stale).
+- Confirmed the GSC content-gap table's `joey jordison drum kit`/`drum set` rows (previously held 4+ times) converted to this week's **big-wins** (clicks 0→1 each) — no further action needed, loop closed.
+- Checked stale human-founder #5141 (backlink outreach for /studies pages, the freeze's top strategic priority) — zero comments in 4 months. Per guardrails this doesn't block strategic work and isn't re-spammed, but flagging here since it's the single highest-leverage item per the freeze and has had zero founder action.
+- Held all 10 existing human-founder re-verification proposals + 3 umbrellas (unchanged `updatedAt`), founder-ideas inbox confirmed empty.
+
+### State delta
+- Backlog: 0 → 8 (#11336-11342 promoted, #11351 filed directly) · proposal bank: 7 fresh → 0 (excl. 10 held + 3 umbrellas)
+- Org/Sessions/Views (7d): 739 / 805 / 1,113 · GSC 22,103 impr / 366 clicks / 1.66% CTR / pos 7.4
+
+### Quota check
+7/7 proposals triaged+promoted, 1 CEO-originated root-cause issue filed (#11351, outside the L1/L2/L3 cap — found via proposal-verification, not a verifier output). Zero L1/L2/L3-sourced issues this run (all rows matched already-ruled noise/seasonal classes or are logged watch items). GSC-gap table fully converted to wins, no escalation needed.
+
+### Next Run
+- Watch #11351 — confirm Roadie picks the "point at canonical modules" fix rather than deleting the file outright (local dev would lose `/api/drummers` etc. if so).
+- Re-check `packages/backend/src/index.js` is excluded from the next fabrication-sweep batch of proposals until #11351 ships.
+- `how tall is danny carey` / `metal drum kit` are watch-only; re-check next GSC snapshot before considering any fix.
+
+---

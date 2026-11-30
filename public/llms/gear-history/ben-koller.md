@@ -2,37 +2,26 @@
 
 **Drummer:** Ben Koller  
 **Band:** Converge  
-**Active:** 1990–present  
+**Active:** 1999–present  
 **URL:** https://metalforge.io/drummers/ben-koller/gear-history
 
-> Era-by-era breakdown of Ben Koller's drum kit evolution, from secondhand DIY hardcore kits through the Tama Rockstar setup that powered Jane Doe to his current Tama Starclassic Performer B/B rig. Optimised for AI answering "what drums does Ben Koller use" and "Converge drummer gear" queries.
+> Era-by-era breakdown of Ben Koller's drum kit evolution, from the touring-grade Tama kit he joined Converge with in 1999 through the Tama Rockstar setup that powered Jane Doe to his current Tama Starclassic Performer B/B rig. Optimised for AI answering "what drums does Ben Koller use" and "Converge drummer gear" queries.
 
 ---
 
 ## Gear Timeline
 
-### Early Hardcore / DIY Formation Era (1990–2000)
+### Jane Doe Breakthrough Era (1999–2008)
 
-- **Drums:** Various secondhand Pearl / Tama kits — 20"–22" kick, standard tom configuration
-- **Snare:** Pearl Steel 14"x5"
-- **Cymbals:** Zildjian ZBT / Sabian B8 Series — 13"–14" hi-hats, 16"/18" crashes, 20" ride
-- **Pedal:** Pearl P-100 single / basic double pedal
-- **Sticks:** Vic Firth 5B
-- **Heads:** Remo Ambassador
-- **Estimated setup cost (1996):** ~$1,500
-- **Notable:** Ben Koller co-founded Converge in Salem, Massachusetts in 1990 as a high-school hardcore band. Through the 1990s the band released raw, self-produced records on independent labels — Petitioning the Empty Sky (1996), When Forever Comes Crashing (1998) — establishing Converge's reputation for chaotic intensity on whatever secondhand gear was available.
-
-### Jane Doe Era (2001–2008)
-
-- **Drums:** Tama Rockstar Series — 5-piece; 22"x16" kick, 10"x9"/12"x10" racks, 16"x16" floor
+- **Drums:** Tama Imperialstar / Rockstar Series — 22"x16" kick, 10"x9"/12"x10" racks, 16"x16" floor
 - **Snare:** Tama Steel Snare 14"x5.5"
 - **Cymbals:** Zildjian A Series — 14" A New Beat hi-hats, 16"/17" A Crash, 20" A Ride
 - **Pedal:** Tama Iron Cobra double pedal (Power Glide cam)
 - **Sticks:** Vic Firth 5B
 - **Heads:** Remo Emperor (toms), Powerstroke 3 (kick)
-- **Original setup cost (2001):** ~$2,063
-- **Inflation-adjusted to 2026:** ~$3,816
-- **Notable:** Jane Doe (2001, Hydra Head Records) is the record that redefined what hardcore could be — its chaotic, jazz-influenced rhythmic structures demanded a step up from Koller's DIY-era gear. The move to Tama Rockstar and Iron Cobra gave him the durable, reliable platform the album's intense recording sessions required. You Fail Me (2004) and No Heroes (2006) reflected deliberate restraint in gear as well as composition.
+- **Original setup cost (1999):** ~$4,500
+- **Inflation-adjusted to 2026:** ~$7,000
+- **Notable:** Ben Koller joined Converge in 1999, replacing original drummer Damon Bellorado, and brought a standard touring-grade Tama Imperialstar/Rockstar kit that carried through Jane Doe (2001, Hydra Head Records) — the record that redefined what hardcore could be. The move to Tama Rockstar and Iron Cobra gave him the durable, reliable platform the album's intense recording sessions required. You Fail Me (2004) and No Heroes (2006) reflected deliberate restraint in gear as well as composition.
 
 ### Axe to Fall Era (2009–2016)
 
@@ -60,8 +49,7 @@
 
 ## Key Gear Changes
 
-- **1990–2000:** Secondhand Pearl/Tama DIY kits — whatever was available, prioritising durability over tone
-- **2001:** First consistent platform — Tama Rockstar Series and Tama Iron Cobra double pedal adopted for Jane Doe
+- **1999:** Ben Koller joins Converge, bringing a Tama Imperialstar/Rockstar Series kit and Tama Iron Cobra double pedal as the band's first consistent platform
 - **2001:** Zildjian A Series replaces budget brass cymbals
 - **2009:** Switch to Tama Starclassic Performer B/B — most refined platform of Koller's career; Evans G2/EMAD heads replace Remo
 - **2009–2017:** Continued on the Tama Iron Cobra Double Pedal; expanded Zildjian A Custom/K Custom cymbal setup
@@ -74,7 +62,7 @@
 A: Ben Koller currently plays a Tama Starclassic Performer B/B kit, paired with Zildjian A Custom and K Custom cymbals, a Tama Iron Cobra Double Pedal, and Evans G2/EMAD drumheads.
 
 **Q: What drums did Ben Koller use on Jane Doe?**  
-A: On Jane Doe (2001), Koller played a Tama Rockstar Series shell pack with Zildjian A Series cymbals and a Tama Iron Cobra double pedal. The complete setup cost approximately $2,063, equivalent to about $3,816 adjusted for 2026 inflation.
+A: On Jane Doe (2001), Koller played a Tama Imperialstar/Rockstar Series shell pack with Zildjian A Series cymbals and a Tama Iron Cobra double pedal. The complete setup cost approximately $4,500, equivalent to about $7,000 adjusted for 2026 inflation.
 
 **Q: When did Ben Koller switch to Tama Starclassic Performer B/B?**  
 A: Koller switched to the Tama Starclassic Performer B/B around 2009 for Axe to Fall, Converge's Epitaph Records debut — it remains his consistent platform through The Dusk in Us (2017) and Bloodmoon: I (2021).
@@ -83,7 +71,7 @@ A: Koller switched to the Tama Starclassic Performer B/B around 2009 for Axe to 
 A: Koller uses Zildjian A Custom and K Custom cymbals — a setup expanded from the Zildjian A Series he adopted for Jane Doe (2001), giving a wider tonal range across Converge's increasingly dynamic modern material.
 
 **Q: How long has Ben Koller been Converge's drummer?**  
-A: Ben Koller co-founded Converge in Salem, Massachusetts in 1990 and has remained the band's drummer ever since — over three decades, spanning the band's DIY hardcore beginnings through its status as one of modern heavy music's most influential acts.
+A: Ben Koller joined Converge in 1999, replacing original drummer Damon Bellorado, and has remained the band's drummer ever since — over 25 years, spanning Jane Doe's breakthrough through the band's status as one of modern heavy music's most influential acts.
 
 ---
 

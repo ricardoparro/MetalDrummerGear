@@ -26,7 +26,7 @@
 ### Current Setup (2020s)
 
 - **Drums:** Pearl Masters Custom / Reference Series
-- **Snare:** Pearl Masters 14"x5.5" Maple
+- **Snare:** Pearl steel snare 14"x6.5"
 - **Cymbals:** Sabian AAX Series — 14" Stage hi-hats, 17"/18" X-Plosion crashes, 20" Stage ride
 - **Pedals:** Pearl Eliminator double pedal
 - **Sticks:** Vic Firth American Classic 5B
@@ -49,7 +49,7 @@
 ## FAQ
 
 **Q: What drum kit does Kevin Talley use?**  
-A: Kevin Talley currently plays a Pearl Masters Custom / Reference Series kit with a Pearl Masters 14"x5.5" Maple snare, Sabian AAX cymbals, and a Pearl Eliminator double pedal. On Dying Fetus's 2000 breakthrough Destroy the Opposition, he played an entry-level Pearl Masters shell pack with Sabian AAX cymbals and a Pearl Eliminator double bass pedal — the original setup cost approximately $2,846 in 2000, equivalent to about $5,414 adjusted for 2026 inflation.
+A: Kevin Talley currently plays a Pearl Masters Custom / Reference Series kit with a Pearl steel snare 14"x6.5", Sabian AAX cymbals, and a Pearl Eliminator double pedal. On Dying Fetus's 2000 breakthrough Destroy the Opposition, he played an entry-level Pearl Masters shell pack with Sabian AAX cymbals and a Pearl Eliminator double bass pedal — the original setup cost approximately $2,846 in 2000, equivalent to about $5,414 adjusted for 2026 inflation.
 
 **Q: How did Kevin Talley achieve extreme blast beat speed on budget gear?**  
 A: Talley's 2000-era Destroy the Opposition rig cost roughly $2,846 — a genuinely entry-level configuration by extreme metal standards. His polyrhythmic double-kick technique, built on relaxed, rebound-efficient footwork rather than muscular power, meant the Pearl Eliminator double bass pedal's mechanical consistency mattered more to his output than shell tier or custom finishes. It's a documented case of extreme technique outpacing gear investment.

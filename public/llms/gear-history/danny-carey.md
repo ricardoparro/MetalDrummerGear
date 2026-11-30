@@ -36,21 +36,14 @@
 - **Electronics:** Roland R-8 + additional electronic pad (drum pads for sample triggering on "Pushit," "Third Eye")
 - **Notable:** Aenima is widely cited as Carey's most creative album. Tracks like "Eulogy," "H.," and "Third Eye" showcase his integration of jazz phrasing, odd-time groove, and electronic texture in ways that have not been replicated. The 5/4 groove on "The Patient" (recorded during Aenima sessions) is frequently cited in discussions of odd-time feel.
 
-### Lateralus Era (2001)
+### Lateralus Era (1999–2005)
 
-- **Drums:** Sonor — expanded configuration to match Lateralus' compositional density
-- **Snare:** Sonor steel 14"×6.5"
-- **Cymbals:** Paiste (core unchanged; added 20" china and 22" ride for expanded live setup)
-- **Electronics:** Roland V-Drum module (replaced R-8 brain for more flexible sample playback)
-- **Sticks:** Vic Firth Danny Carey Signature (developed with Vic Firth reflecting his specific grip and technique)
-- **Notable:** Lateralus (2001) is Tool's most critically acclaimed album. Carey's drumming on "Lateralus" — built around a Fibonacci sequence applied to syllable counts in the vocal melody — is one of the most discussed examples of mathematical structure in rock music. His Sonor kit provided the warmth and dynamics needed for the album's 78-minute scope.
-
-### 10,000 Days Era (2006)
-
-- **Drums:** Sonor — expanded to full large-format (10+ piece)
-- **Cymbals:** Paiste (added multiple splash cymbals and a second gong for expanded ritualistic elements)
-- **Electronics:** Roland V-Drum SPD-20 for electronic pads; additional MIDI-connected instruments
-- **Notable:** 10,000 Days saw Carey expand his electronic integration further, incorporating MIDI triggers that could activate synthesizer patches. The setup became one of the most elaborate drum configurations in mainstream rock.
+- **Drums:** Brand unconfirmed (expanded configuration) — not documented in any verified source; 7-tom configuration is one of the most ambitious in mainstream rock
+- **Snare:** Brand unconfirmed — no verified source confirms a snare brand for this era
+- **Cymbals:** Paiste Signature / 602 Series — 14" hi-hats, 16"/18"/20" crashes, 22" ride, 18"/20" Chinas, 10" splash, custom cymbals
+- **Electronics:** Roland SPD-S + Octapad (multiple pads for samples and looping)
+- **Sticks:** Vic Firth Danny Carey Signature (developed with Vic Firth reflecting his specific grip and technique; launched in 2005, within this era)
+- **Notable:** Lateralus (2001) is Tool's most critically acclaimed album. Carey's drumming on "Lateralus" — built around a Fibonacci sequence applied to syllable counts in the vocal melody — is one of the most discussed examples of mathematical structure in rock music.
 
 ### Fear Inoculum Era (2019–present)
 

@@ -26,11 +26,11 @@
 - **Heads:** Evans G2 / EMAD2, switched from Remo Ambassador
 - **Original setup cost (2016):** ~$10,048
 - **Inflation-adjusted to 2026:** ~$13,716
-- **Notable:** Verbeuren's studio debut with Megadeth, recorded in under two weeks at Dave Mustaine's private studio, Vic's Garage. "Dystopia" won the Grammy Award for Best Metal Performance at the 59th Grammy Awards (2017) — Megadeth's most successful album in nearly two decades.
+- **Notable:** Verbeuren joined Megadeth in 2016 to tour behind "Dystopia" — the studio album Chris Adler had recorded in under two weeks at Dave Mustaine's private studio, Vic's Garage — learning the band's full back catalog for the live show. "Dystopia" won the Grammy Award for Best Metal Performance at the 59th Grammy Awards (2017), though Verbeuren did not play on the record.
 
 ### The Sick, the Dying... and the Dead! Era (2022)
 
-- **Notable:** Verbeuren's first full studio album written and recorded with Megadeth, following years of touring on "Dystopia." Continued building on the precision and power established on his debut.
+- **Notable:** Verbeuren's first full studio album written and recorded with Megadeth, following years of touring on "Dystopia," the Chris Adler-recorded album he toured but did not play on. The record builds on the precision and power he established across those touring years.
 
 ### Current Era — Tama Starclassic Maple
 
@@ -46,7 +46,7 @@
 
 ## Key Gear Changes
 
-- **2016:** Joins Megadeth, records Grammy-winning "Dystopia" debut on Tama Starclassic Maple, switching from the Starclassic Performer kit he used throughout Soilwork
+- **2016:** Joins Megadeth, tours behind Grammy-winning "Dystopia" (recorded by Chris Adler) on Tama Starclassic Maple, switching from the Starclassic Performer kit he used throughout Soilwork
 - **2017:** "Dystopia" wins Best Metal Performance at the 59th Grammy Awards
 - **2022:** First full studio album written with Megadeth, "The Sick, the Dying... and the Dead!" — debuts his Tama S.L.P. Dynamic Bronze signature snare and expands to a dual-line Meinl Byzance Brilliant/Classics Custom Dark cymbal setup
 - **Current:** Tama Starclassic Maple with Tama S.L.P. Dynamic Bronze snare, Meinl Byzance cymbals, Tama O-DVM2 signature sticks, and Tama Speed Cobra pedals
@@ -57,16 +57,16 @@
 ## FAQ
 
 **Q: What is Dirk Verbeuren's drum setup worth?**  
-A: Dirk Verbeuren's original 2016 Tama Starclassic Maple and Meinl Byzance setup — the rig behind his Grammy-winning Megadeth debut "Dystopia" — cost approximately $10,048. Adjusted for 2026 inflation, that's equivalent to roughly $13,716. His current verified Tama Starclassic Maple kit with his Tama S.L.P. Dynamic Bronze signature snare and Meinl Byzance cymbals represents a comparable professional setup at today's prices.
+A: Dirk Verbeuren's original 2016 Tama Starclassic Maple and Meinl Byzance setup — the touring rig he used behind Megadeth's Grammy-winning "Dystopia" (recorded by Chris Adler) — cost approximately $10,048. Adjusted for 2026 inflation, that's equivalent to roughly $13,716. His current verified Tama Starclassic Maple kit with his Tama S.L.P. Dynamic Bronze signature snare and Meinl Byzance cymbals represents a comparable professional setup at today's prices.
 
-**Q: What drums did Dirk Verbeuren use on Dystopia?**  
-A: Dirk Verbeuren played a Tama Starclassic Maple kit — all-maple shells, 22"x18" bass drum — switched from the Tama Starclassic Performer he played throughout Soilwork, paired with Meinl Byzance Dark cymbals, recorded at Dave Mustaine's private studio, Vic's Garage. No specific snare model is documented for this era; his first confirmed signature snare arrived in 2022.
+**Q: Did Dirk Verbeuren play drums on Dystopia?**  
+A: No — Chris Adler recorded all the drum tracks on "Dystopia" at Dave Mustaine's private studio, Vic's Garage. Verbeuren joined Megadeth in 2016 and toured behind the album on a Tama Starclassic Maple kit — all-maple shells, 22"x18" bass drum — switched from the Tama Starclassic Performer he played throughout Soilwork, paired with Meinl Byzance Dark cymbals. No specific snare model is documented for this touring era; his first confirmed signature snare arrived in 2022.
 
 **Q: What drums does Dirk Verbeuren play now?**  
 A: Dirk Verbeuren's current verified kit is a Tama Starclassic Maple setup with his Tama S.L.P. Dynamic Bronze 14"x5.5" signature snare, Meinl Byzance Brilliant Heavy Hammered/Classics Custom Dark cymbals, a Tama Speed Cobra 910 double pedal, and his signature Tama O-DVM2 sticks.
 
 **Q: Did Dirk Verbeuren win a Grammy?**  
-A: Yes — "Dystopia," Dirk Verbeuren's debut album with Megadeth, won the Grammy Award for Best Metal Performance at the 59th Grammy Awards in 2017.
+A: Megadeth's "Dystopia" won the Grammy Award for Best Metal Performance at the 59th Grammy Awards in 2017. Verbeuren joined Megadeth that year and toured extensively behind the album, though Chris Adler recorded the studio drum tracks.
 
 **Q: What band was Dirk Verbeuren in before Megadeth?**  
 A: Dirk Verbeuren spent 18 years (1998–2016) as the drummer for Swedish melodic death metal band Soilwork before joining Megadeth in 2016, replacing Chris Adler.

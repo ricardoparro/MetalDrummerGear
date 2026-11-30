@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-29 19:08 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 00:21 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,88 +8,88 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 747 |
-| Sessions | 811 |
-| Page views | 1,126 |
-| Engagement rate | 50.92% |
-| Avg session (s) | 81 |
+| Active users | 692 |
+| Sessions | 753 |
+| Page views | 1,051 |
+| Engagement rate | 52.06% |
+| Avg session (s) | 85 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 63 | 47 |
-| /drummer/mario-duplantier | 22 | 14 |
+| / | 59 | 47 |
+| /drummer/mario-duplantier | 22 | 12 |
+| /drummers/mario-duplantier/evolution | 17 | 3 |
+| /drummers | 16 | 5 |
 | /articles/from-mars-to-sirius-drum-setup | 15 | 11 |
-| /drummer/eloy-casagrande | 15 | 13 |
-| /drummers | 15 | 6 |
-| /songs/fastest-metal-songs | 14 | 10 |
-| /bpm | 13 | 4 |
 | /drummer/bill-ward | 13 | 8 |
-| /quiz | 13 | 5 |
-| /drummer/igor-cavalera | 12 | 8 |
+| /songs/fastest-metal-songs | 13 | 9 |
+| /bpm | 12 | 3 |
+| /articles/reign-in-blood-drum-setup | 11 | 6 |
+| /drummer/eloy-casagrande | 11 | 11 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 503 | 441 |
-| Direct | 302 | 301 |
-| Unassigned | 8 | 7 |
+| Organic Search | 478 | 417 |
+| Direct | 270 | 270 |
+| Unassigned | 9 | 7 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 213 | 213 |
-| United States | 200 | 179 |
-| Canada | 32 | 29 |
-| Germany | 28 | 22 |
-| Australia | 24 | 23 |
+| United States | 193 | 173 |
+| Singapore | 183 | 183 |
+| Canada | 29 | 26 |
+| Germany | 27 | 21 |
 | Brazil | 24 | 23 |
-| United Kingdom | 20 | 18 |
-| China | 17 | 12 |
-| France | 14 | 13 |
-| Finland | 13 | 12 |
+| Australia | 23 | 22 |
+| China | 18 | 12 |
+| United Kingdom | 18 | 17 |
+| France | 13 | 12 |
+| Sweden | 13 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 21,020 |
-| Clicks | 356 |
-| CTR | 1.69% |
+| Impressions | 18,295 |
+| Clicks | 321 |
+| CTR | 1.75% |
 | Avg position | 7.2 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| mario duplantier drum kit | 49 | 5 | 10.20% | 7.2 |
-| gavin harrison cymbal setup | 16 | 2 | 12.50% | 4.3 |
+| mario duplantier drum kit | 44 | 4 | 9.09% | 7.2 |
 | jaska raatikainen drum set | 6 | 2 | 33.33% | 8.5 |
-| shannon larkin drum kit | 11 | 2 | 18.18% | 2.4 |
-| abe cunningham drum kit | 24 | 1 | 4.17% | 8.4 |
-| best cymbals for metal | 4 | 1 | 25.00% | 7.8 |
+| shannon larkin drum kit | 8 | 2 | 25.00% | 1.8 |
+| abe cunningham drum kit | 23 | 1 | 4.35% | 8.5 |
 | best death metal drummer | 2 | 1 | 50.00% | 3.0 |
 | bill ward black sabbath drum kit | 3 | 1 | 33.33% | 2.0 |
-| bill ward drum setup 1970 | 4 | 1 | 25.00% | 3.8 |
+| bill ward drum setup 1970 | 3 | 1 | 33.33% | 3.7 |
 | charlie benante drum kit | 14 | 1 | 7.14% | 5.9 |
+| death metal drum kit | 8 | 1 | 12.50% | 3.4 |
+| death metal drum set | 3 | 1 | 33.33% | 3.7 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 7,532 | 116 | 1.54% | 7.3 |
-| deu | 850 | 23 | 2.71% | 5.9 |
-| can | 1,038 | 19 | 1.83% | 7.3 |
-| fra | 391 | 14 | 3.58% | 7.2 |
-| aus | 836 | 13 | 1.56% | 7.2 |
-| bra | 818 | 12 | 1.47% | 8.5 |
-| pol | 320 | 11 | 3.44% | 6.1 |
-| fin | 271 | 9 | 3.32% | 5.9 |
-| bel | 138 | 8 | 5.80% | 5.7 |
-| gbr | 1,240 | 8 | 0.65% | 7.4 |
+| usa | 6,557 | 103 | 1.57% | 7.3 |
+| deu | 733 | 21 | 2.86% | 6.0 |
+| can | 923 | 15 | 1.63% | 7.3 |
+| aus | 715 | 13 | 1.82% | 7.3 |
+| fra | 299 | 12 | 4.01% | 7.4 |
+| bra | 721 | 11 | 1.53% | 8.3 |
+| pol | 283 | 9 | 3.18% | 6.1 |
+| bel | 118 | 8 | 6.78% | 5.7 |
+| fin | 238 | 8 | 3.36% | 6.0 |
+| gbr | 1,090 | 8 | 0.73% | 7.5 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| joey jordison drum kit | 66 | 1.52% | 9.6 | open issue to answer better |
+| joey jordison drum kit | 61 | 1.64% | 9.6 | open issue to answer better |
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

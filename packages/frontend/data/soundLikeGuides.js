@@ -14973,7 +14973,7 @@ This guide breaks down Daray's technique, gear, and practice approach — essent
       },
       {
         question: "What bands has Daray played in?",
-        answer: "Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008), and he continues to play with Polish black metal band Vesania."
+        answer: "Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008)."
       },
       {
         question: "Is Daray's style good for beginners?",

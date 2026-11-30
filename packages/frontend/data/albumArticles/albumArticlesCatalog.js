@@ -2262,8 +2262,7 @@ export const ALBUM_ARTICLES_META = {
     "band": "Dimmu Borgir",
     "bands": [
       "Dimmu Borgir",
-      "Vader",
-      "Vesania"
+      "Vader"
     ],
     "country": "Poland"
   },

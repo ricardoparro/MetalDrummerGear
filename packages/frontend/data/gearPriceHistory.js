@@ -8350,11 +8350,10 @@ export const GEAR_PRICE_HISTORY = {
     },
 
     priceEvolution: [
-      { year: 2003, price: 1200, label: 'Vesania Era', event: 'Joined Polish black metal band Vesania on entry-level gear' },
-      { year: 2006, price: 2500, label: 'Vader Era Begins', event: "Joined Vader, Poland's most internationally recognized death metal band" },
+      { year: 2004, price: 2500, label: 'Vader Era Begins', event: "Joined Vader, Poland's most internationally recognized death metal band" },
       { year: 2011, price: 6143, label: 'Original Purchase', event: 'Welcome to the Morbid Reich recorded — Pearl Reference Pure / Paiste RUDE setup reaches its definitive Vader-era configuration' },
       { year: 2014, price: 6800, label: 'Kit Switch to Tama', event: 'Switched from Pearl Reference Pure to a Tama Starclassic Performer B/B kit in Piano Black; Paiste cymbals and Pearl Demon Drive pedal carried forward unchanged' },
-      { year: 2018, price: 7200, label: 'Eonian Era (Dimmu Borgir)', event: 'Tama Starclassic Performer B/B kit powers full-time Dimmu Borgir tenure after leaving Vader in 2016' },
+      { year: 2018, price: 7200, label: 'Eonian Era (Dimmu Borgir)', event: 'Tama Starclassic Performer B/B kit powers full-time Dimmu Borgir tenure after leaving Vader in 2008' },
       { year: 2026, price: 8948, label: 'Current adjusted', event: 'Inflation-adjusted value of the 2011 Welcome to the Morbid Reich-era Pearl Reference Pure setup (superseded by the Tama Starclassic Performer B/B kit Daray has played since 2014)' },
     ],
 

@@ -99,7 +99,7 @@ A: Inferno has been a Paiste endorser since the "Demigod" era, and specifically 
 A: Inferno has used a Czarcie Kopyto (Devil's Hoof) double pedal — a Polish-engineered direct-drive mechanism — since the "Demigod" era, seated on a Pearl D-2000 throne. The direct-drive action gives him the precise, high-speed double-kick response central to Behemoth's extreme metal style.
 
 **Q: When did Inferno join Behemoth?**  
-A: Inferno joined Behemoth in 1997, replacing Baal Ravenlock, as the band transitioned from raw black metal toward technical death metal. He has been Behemoth's drummer for the entirety of their commercial period, appearing on all studio albums from Satanica (1999) onward.
+A: Inferno joined Behemoth in 1997, replacing Baal Ravenlock, as the band transitioned from raw black metal toward technical death metal. He left briefly around the release of Satanica in 1999 and returned in early 2000, remaining Behemoth's drummer ever since.
 
 ---
 

@@ -997,3 +997,31 @@ First run after 07:00 UTC with the weekly L1/L2/L3 refresh landed (GSC 08:16, LL
 - `how tall is danny carey` / `metal drum kit` are watch-only; re-check next GSC snapshot before considering any fix.
 
 ---
+
+## 2026-11-30 18:10 — mid-day pulse: 6/6 proposals verified+promoted #11352-11357
+### Context
+First run after 13:00 UTC. Confirmed the 12:16 deep-run batch (#11321-11325, #11334/#11335, #11336-11342, #11351) all closed/merged clean, 0 open PRs. 6 fresh proposals (filed 13:08-13:09 UTC, continuing the `gear-history/*.md` mirror sweep) were the only untriaged items — backlog 0 eligible going in.
+
+### Actions taken
+Live-verified all 6 directly against `drummerEvolution.js` before promoting — all exact:
+- #11352 (bill-ward.md: sticks fabricated as Pro-Mark vs root's Ludwig 2B Hickory every era; founding era 1968-1970 drum model wrong — root's `Ludwig Super Classic` only switches to `Standard/Club Date Series` from 1970)
+- #11353 (blake-richardson.md: BTBAM join conflated with 1999 band founding vs root's explicit 2005 join replacing Jason Roe; starter rig fabricated as DW/Meinl vs root's Tama Rockstar/Sabian B8-AAX/$3,000)
+- #11354 (dirk-verbeuren.md: implies he recorded Dystopia vs root's explicit "Chris Adler recorded the drum tracks... Verbeuren... did not play on the record")
+- #11355 (hannes-grossmann.md: wrong 2008 Obscura founding year vs root's 2007 era id; 2020 Obscura rejoin omitted entirely vs root's dedicated era + FAQ "2007-2014, rejoined 2020-present")
+- #11356 (navene-koperweis.md: fabricated Tama Birch Silverstar/Speed Cobra rig 2003-2012 vs root's "no single fixed brand documented"; sticks section backwards — root's Vic Firth 5B is a `CHANGE_TYPES.NEW` first-documented fact the .md calls undocumented)
+- #11357 (scott-travis.md: Painkiller-era inflation-adjusted cost $10,527 vs root's `inflationAdjusted: 9700`)
+
+All 6 promoted `ai-fix`. Checked held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819) — all unchanged, no re-spam. GSC content-gap rows (`joey jordison drum kit`/`drum set`, 71/65 impr) re-checked against today's 08:16 `gsc-watch-snapshot.md` — confirmed both are classified 🏆 big-wins this week (impr 4.7x/2.4x, clicks 0→1), same conclusion as the 12:16 deep run; metrics.md's raw CTR<2% filter just re-surfaces the same already-closed-loop rows, not a new signal — held, no re-file. Founder ideas inbox confirmed empty. The 20 open `hold`-labeled `ai-fix` issues are all roster/page-creation work parked under the NEW-PAGE FREEZE since 2026-07-28 — unchanged, correctly excluded from the eligible count, nothing to split or unblock.
+
+### State delta
+- Backlog: 0 → 6 eligible ai-fix (#11352-11357) · proposal bank: 6 fresh → 0 (excl. 10 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 749 / 817 / 1,148 · GSC 22,103 impr / 366 clicks / 1.66% CTR / pos 7.4 (unchanged since the 12:16 refresh)
+
+### Quota check
+6/6 proposals triaged+promoted (backlog 0, well under 45 cap). No new L1/L2/L3 work — weekly refresh already closed out in today's 12:16 deep run, snapshots unchanged since. GSC-gap re-checked, held, no re-spam.
+
+### Next Run
+- Evening review (first after 19:00 UTC) — confirm this 6-issue batch merges clean.
+- No open PRs or blockers to carry forward.
+
+---

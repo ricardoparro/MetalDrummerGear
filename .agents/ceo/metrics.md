@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 13:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 18:10 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,46 +8,46 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 739 |
-| Sessions | 805 |
-| Page views | 1,113 |
-| Engagement rate | 52.17% |
-| Avg session (s) | 101 |
+| Active users | 749 |
+| Sessions | 817 |
+| Page views | 1,148 |
+| Engagement rate | 52.26% |
+| Avg session (s) | 102 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 64 | 52 |
+| / | 68 | 54 |
 | /drummer/mario-duplantier | 22 | 12 |
+| /drummers | 18 | 6 |
 | /drummers/mario-duplantier/evolution | 17 | 3 |
-| /drummers | 16 | 5 |
+| /drummer/eloy-casagrande | 16 | 13 |
 | /articles/from-mars-to-sirius-drum-setup | 15 | 11 |
 | /articles/reign-in-blood-drum-setup | 13 | 7 |
 | /drummer/bill-ward | 13 | 8 |
+| /drummer/igor-cavalera | 13 | 9 |
 | /songs/fastest-metal-songs | 13 | 9 |
-| /bpm | 12 | 3 |
-| /articles/leviathan-drum-setup | 11 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 516 | 450 |
-| Direct | 285 | 285 |
-| Unassigned | 9 | 8 |
+| Organic Search | 523 | 456 |
+| Direct | 289 | 289 |
+| Unassigned | 10 | 9 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
 | United States | 215 | 191 |
-| Singapore | 188 | 188 |
-| Canada | 31 | 28 |
+| Singapore | 191 | 191 |
+| Canada | 32 | 29 |
 | Germany | 28 | 21 |
 | Australia | 27 | 26 |
 | Brazil | 27 | 26 |
-| United Kingdom | 19 | 18 |
-| China | 18 | 12 |
-| Finland | 14 | 13 |
+| United Kingdom | 20 | 19 |
+| China | 19 | 12 |
+| Finland | 15 | 14 |
 | France | 13 | 12 |
 
 ## Search Console — Search performance

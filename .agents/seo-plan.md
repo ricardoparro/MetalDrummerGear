@@ -19250,3 +19250,36 @@ Metrics 2026-11-30 01:03 UTC: GA4 695u/758s/1,058v 7d, engagement 51.98%. GSC 18
 3. Danny Carey "Sonor since when" framing noted above is NOT a clean fix candidate — don't re-surface it without a sharper root-level resolution (e.g. an explicit year root should state for when Sonor started, vs. the vague "longtime" + "Brand unconfirmed" straddle).
 4. Drum-chair watch: clean this week (group 1). Next due Monday 2026-12-07, group 2 (korn...opeth) per ISO week%4.
 5. GSC content-gap: 1 row (`joey jordison drum kit`), still held — re-check at the 2026-11-30 weekly L1/L2/L3 refresh if it lands later today.
+
+---
+
+## 2026-11-30 (SEO Agent run — 7 proposals filed #11336-11342, gear-history/*.md sweep continued)
+
+### Context
+Bank check: 18 open `seo-proposal` (5 fresh same-morning ai-fix promotions #11321-11325, 10 pre-existing founder-review holds, 3 umbrellas) — effectively 0 untriaged, well under the 45 floor. Filed up to the 8-per-run ceiling. Drum-chair watch already logged clean this week (group 1, 01:xx UTC run) — correctly skipped per the once-per-Monday rule.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers allowed, no regression.
+- `/llms/*.md`: 2,011 files live (32 top-level + 72 evolution/ + 71 gear-history/ + 354 guides/ + 227 vs/ + others). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Sweep: gear-history/*.md vs root data modules
+Dispatched 2 parallel research agents to scan 39 gear-history mirror files not yet referenced by any prior issue title (18 + 21 split). Personally re-verified every candidate directly against root (`drummerEvolution.js`, `bands.js`) and ran a dedup search per filename before filing — several candidates the sub-agents flagged turned out to already be covered by closed issues on the SAME file for a DIFFERENT fact, so each filed issue explicitly notes which prior closed issue it's distinct from:
+
+1. **#11336 ben-koller.md** — fabricates a 1990-1999 founding-member/pre-join era (misattributes Converge's Petitioning the Empty Sky 1996 + When Forever Comes Crashing 1998 to Koller); root (`drummerEvolution.js:7026-7043`) says he joined in 1999, ten years after the band formed. Distinct from closed #10953 (different bug: drum-model/snare misattribution).
+2. **#11337 alex-bent.md** — claims Axis A21 Longboard pedal "already established" pre-Trivium (2011-2016) / "predates Trivium by years"; root (`drummerEvolution.js:15090-15102`) explicitly dates the Axis deal to 2021, four years into the 2017 Trivium join. Distinct from closed #10210 (different bug: Pearl/Meinl Byzance kit fabrication).
+3. **#11338 inferno.md** — FAQ claims unbroken tenure "from Satanica (1999) onward"; root (`bands.js:2088`) documents a departure bracketing Satanica's release and a return in early 2000. Distinct from closed #10340 (different bug: Sonor/Pearl-Custom gear + join year).
+4. **#11339 jocke-wallgren.md** — cymbal spec fabricated (16"/18" crashes, "20\" K Custom Dark" ride, invented 18" A Custom China) vs root's 18"&19" crashes, plain 21" K Custom Ride, no China. Distinct from closed #11291 (fixed 11-29, different bug in same file: snare overclaim + invented era + cost figures — cymbal line untouched).
+5. **#11340 richard-christy.md** — fabricates named Pearl pedal models ("P-2002C PowerShifter Eliminator" etc.) across all 4 eras; root says Axis A Longboard Double Pedal since 1998 throughout. Same fabrication class purged from 10+ sibling files but missed in this specific mirror (only its join-year was fixed, by closed #11021).
+6. **#11341 matt-greiner.md** (gear-history) — splits root's single continuous 2003-2008 era into two fabricated sub-eras with an invented kit upgrade (Pearl Export → "Session Studio"), wrong cymbal brand (Sabian B8/AA vs root's Meinl throughout), and wrong pedal (DW 5000/5002 vs root's Pearl Eliminator Double Pedal). Distinct from closed #11275 (fixed 11-29, different era: 2009-2013 window).
+7. **#11342 nick-augusto.md** — states unhedged "Pearl Reference 14"x6.5" Brass" snare in 3 locations; root hedges as "Pearl snare (specific model not independently verified)." Distinct from closed #10337 (different bug: join year + pedal/sticks).
+
+All 7 live-verified by direct file read (both mirror and root), not just agent reports. Sweep shows no sign of exhaustion — 32 gear-history files remain unchecked for next run.
+
+### GSC / metrics
+2026-11-30 07:05 UTC: GA4 720u/786s/1,091v 7d, engagement 52.04%. GSC 22,103 impr/366 clicks/1.66% CTR/pos 7.4. Content-gap: `joey jordison drum kit` (71 impr, 1.41% CTR, pos 9.5) — same noise band held for weeks, 4+ closed CTR-fix issues already exist, CEO has been holding. Not re-actioned.
+
+### Next run
+1. Watch #11336-11342 through CEO triage/Roadie.
+2. gear-history/*.md sweep: continue with the remaining ~32 unchecked files next time (full list was split 18/21 this run, both fully covered).
+3. Drum-chair watch: clean this week (group 1, logged 01:xx UTC). Next due Monday 2026-12-07, group 2.
+4. GSC content-gap: 1 row (`joey jordison drum kit`), still held.

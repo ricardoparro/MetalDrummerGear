@@ -43,13 +43,11 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
 
 ## Career Highlights
 
-- **2003** — Joined Polish black metal band Vesania
-- **2006** — Joined Vader, Poland's most internationally recognized death metal band
+- **2004** — Joined Vader, Poland's most internationally recognized death metal band
 - **2008** — Joined Dimmu Borgir, replacing Hellhammer
 - **2010** — Recorded "Abrahadabra" with Dimmu Borgir and full orchestra
 - **2011** — Released "Welcome to the Morbid Reich" with Vader
 - **2014** — Recorded "Forces of the Northern Night" live album with Dimmu Borgir
-- **2016** — Left Vader to focus exclusively on Dimmu Borgir
 - **2018** — Released "Eonian" with Dimmu Borgir
 - **2023** — Performed at major European festivals with Dimmu Borgir
 
@@ -74,7 +72,6 @@ Daray's drumming style combines the extreme speed and brutality of death metal w
 
 **Albums:**
 
-- **Vesania - Distractive Killusions** (2007, Napalm) — Polish black metal
 - **Vader - XXV** (2008, Nuclear Blast) — Anniversary album
 - **Dimmu Borgir - Abrahadabra** (2010, Nuclear Blast) — Full orchestra production
 - **Vader - Welcome to the Morbid Reich** (2011, Nuclear Blast) — Thrash-influenced death metal
@@ -144,7 +141,7 @@ A: Daray uses Evans drumheads across his Tama Starclassic kit.
 
 **Q: What band is Daray in?**
 
-A: Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previously drummed for Vader (2004-2008) and Vesania (since 2003).
+A: Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previously drummed for Vader (2004-2008).
 
 **Q: Does Daray use trigger-assisted drums?**
 
@@ -153,7 +150,6 @@ A: Daray uses trigger-assisted drums live to maintain consistency at the extreme
 ## Trivia
 
 - Real name is Dariusz Brzozowski; "Daray" is his stage name
-- Was simultaneously a member of both Vader and Dimmu Borgir from 2008-2016
 - Replaced legendary drummer Hellhammer in Dimmu Borgir
 - Performed with full symphony orchestra on Dimmu Borgir productions
 - Is one of the most prominent Polish drummers in international metal

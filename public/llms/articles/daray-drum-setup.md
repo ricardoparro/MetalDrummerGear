@@ -9,11 +9,11 @@
 
 ## Overview
 
-Dariusz "Daray" Brzozowski is one of extreme metal's most technically demanding drummers — the man who replaced Hellhammer in Dimmu Borgir in 2008 and has held that seat through studio albums Abrahadabra (2010) and Eonian (2018) and years of international touring. Before joining Dimmu Borgir he spent several years with Polish death metal institution Vader (2004–2008), recording The Beast (2004) and Impressions in Blood (2006), and continues his long-running involvement with Polish black metal band Vesania (2003–present).
+Dariusz "Daray" Brzozowski is one of extreme metal's most technically demanding drummers — the man who replaced Hellhammer in Dimmu Borgir in 2008 and has held that seat through studio albums Abrahadabra (2010) and Eonian (2018) and years of international touring. Before joining Dimmu Borgir he spent several years with Polish death metal institution Vader (2004–2008), recording The Beast (2004) and Impressions in Blood (2006).
 
 The demands of the Dimmu Borgir role are unusual in extreme metal: Daray must sustain blistering blast beats and machine-gun double-kick patterns at death metal tempos while simultaneously tracking against live symphony orchestra and choir performances. A drummer who cannot control dynamics and timing to within milliseconds cannot play with a 70-piece orchestra without derailing the entire production. Daray meets that requirement through a combination of extreme physical technique and a carefully engineered kit designed to perform with absolute consistency from intimate club shows to the massive outdoor festival stages where Dimmu Borgir headline.
 
-His current setup centers on a Tama Starclassic Performer B/B kit in Piano Black — the setup he switched to in 2014 after running a Pearl kit through his 2008 arrival and the Abrahadabra (2010) sessions — paired with Paiste cymbals spanning the 2002 and RUDE series, and the Pearl Demon Drive double pedal for sustained double-kick patterns at extreme tempos. Trigger-assisted drums and in-ear monitoring complete a rig built to function equally in the controlled environment of a studio orchestral session and the pyrotechnic chaos of a Dimmu Borgir live production. Vesania and his earlier Vader work drew on the same physical toolkit applied to pure death metal contexts — demonstrating the breadth of technique that his setup must support.
+His current setup centers on a Tama Starclassic Performer B/B kit in Piano Black — the setup he switched to in 2014 after running a Pearl kit through his 2008 arrival and the Abrahadabra (2010) sessions — paired with Paiste cymbals spanning the 2002 and RUDE series, and the Pearl Demon Drive double pedal for sustained double-kick patterns at extreme tempos. Trigger-assisted drums and in-ear monitoring complete a rig built to function equally in the controlled environment of a studio orchestral session and the pyrotechnic chaos of a Dimmu Borgir live production. His earlier Vader work drew on the same physical toolkit applied to pure death metal contexts — demonstrating the breadth of technique that his setup must support.
 
 ## Gear Breakdown
 
@@ -51,7 +51,7 @@ The 2002 China completes the setup with a trash-attack accent piece for aggressi
 
 ## Daray: Orchestral Precision Meets Extreme Metal Speed
 
-Daray occupies a rare position in extreme metal drumming: a player whose technique is validated at both ends of the spectrum — pure death metal speed and brutality in Vader and Vesania, symphonic orchestral precision in Dimmu Borgir. The same physical toolkit that drove his work on Vader's Welcome to the Morbid Reich powers his performance on Dimmu Borgir's Abrahadabra alongside a full symphony orchestra and choir. That range is not accidental; it is the product of a technical foundation broad enough to handle whatever context demands.
+Daray occupies a rare position in extreme metal drumming: a player whose technique is validated at both ends of the spectrum — pure death metal speed and brutality in Vader, symphonic orchestral precision in Dimmu Borgir. The same physical toolkit that drove his work on Vader's Welcome to the Morbid Reich powers his performance on Dimmu Borgir's Abrahadabra alongside a full symphony orchestra and choir. That range is not accidental; it is the product of a technical foundation broad enough to handle whatever context demands.
 
 His current gear reflects this dual requirement at every component:
 
@@ -78,7 +78,7 @@ For deeper exploration:
 - Paiste RUDE and 2002 cymbals — built for durability and projection in high-volume symphonic contexts
 - Pearl Demon Drive Double Bass Pedal — smooth chain-drive action for sustained extreme-tempo double-kick, in use since 2010
 - Trigger-assisted kit with in-ear monitoring — precision timing for live orchestra synchronization
-- Vader tenure (2004–2008) plus ongoing Vesania work — extreme speed across multiple extreme metal contexts
+- Vader tenure (2004–2008) — extreme speed in pure death metal context
 - Tama Starclassic Performer B/B — birch/bubinga hybrid construction for consistent response at extreme tempos, Daray's kit since 2014
 - Piano Black finish — integrated into Dimmu Borgir's theatrical live production aesthetic
 - Double kick configuration for sustained extreme-tempo patterns across symphonic black metal and death metal contexts
@@ -90,7 +90,7 @@ For deeper exploration:
 
 **Q: What drum kit does Daray use?**
 
-A: Daray plays a Tama Starclassic Performer B/B drum kit in Piano Black, a setup he switched to in 2014 after running a Pearl kit from his 2008 arrival in Dimmu Borgir through the Abrahadabra (2010) sessions. The Starclassic Performer B/B is a birch/bubinga hybrid construction built for consistent resonance characteristics across all drums in the kit. His setup includes a double kick configuration for the sustained double-bass patterns required in both Dimmu Borgir's symphonic black metal and his earlier death metal work with Vader and Vesania. The kit also runs trigger-assisted drums for added precision when performing against live orchestra.
+A: Daray plays a Tama Starclassic Performer B/B drum kit in Piano Black, a setup he switched to in 2014 after running a Pearl kit from his 2008 arrival in Dimmu Borgir through the Abrahadabra (2010) sessions. The Starclassic Performer B/B is a birch/bubinga hybrid construction built for consistent resonance characteristics across all drums in the kit. His setup includes a double kick configuration for the sustained double-bass patterns required in both Dimmu Borgir's symphonic black metal and his earlier death metal work with Vader. The kit also runs trigger-assisted drums for added precision when performing against live orchestra.
 
 **Q: What cymbals does Daray play?**
 
@@ -98,7 +98,7 @@ A: Daray plays Paiste cymbals, combining the RUDE and 2002 series. His setup inc
 
 **Q: How long has Daray been Dimmu Borgir's drummer?**
 
-A: Daray joined Dimmu Borgir in 2008, replacing legendary Norwegian drummer Hellhammer. He has been the band's drummer for over 15 years as of 2024, recording studio albums Abrahadabra (2010) and Eonian (2018) and the live orchestral release Forces of the Northern Night (2017). Prior to his tenure he had served as Vader's drummer (2004–2008), recording The Beast (2004) and Impressions in Blood (2006) with the Polish death metal band, and has maintained his long-running role in Vesania throughout.
+A: Daray joined Dimmu Borgir in 2008, replacing legendary Norwegian drummer Hellhammer. He has been the band's drummer for over 15 years as of 2024, recording studio albums Abrahadabra (2010) and Eonian (2018) and the live orchestral release Forces of the Northern Night (2017). Prior to his tenure he had served as Vader's drummer (2004–2008), recording The Beast (2004) and Impressions in Blood (2006) with the Polish death metal band.
 
 ## Related Articles
 

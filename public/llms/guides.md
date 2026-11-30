@@ -3157,7 +3157,7 @@ A: Daray plays a Tama Starclassic Performer B/B kit in Piano Black finish, with 
 A: Daray relies on strict tempo discipline and dynamic control rather than following the orchestra by ear. Since a live orchestra and choir can't adjust to a drummer who rushes or drags, he practices holding blast beats and fills to a fixed tempo so his parts stay locked to the fixed orchestral arrangement.
 
 **Q: What bands has Daray played in?**
-A: Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008), and he continues to play with Polish black metal band Vesania.
+A: Daray has drummed for Norwegian symphonic black metal band Dimmu Borgir since 2008, replacing Hellhammer. Before that, he spent roughly four years with Polish death metal band Vader (2004-2008).
 
 **Q: Is Daray's style good for beginners?**
 A: Daray's blast beats and double-kick endurance are advanced techniques, but his tempo-discipline drills — practicing against a click without drifting — are valuable for drummers at any level who want tighter timing.

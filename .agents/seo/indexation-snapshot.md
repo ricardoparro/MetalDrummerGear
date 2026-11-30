@@ -2,17 +2,17 @@
 
 *Auto-written by `.github/workflows/check-indexation.yml`. CEO Agent: read this every run when deciding which pages need content expansion or internal-link boosting.*
 
-**Generated:** 2026-11-23T09:29:33.277Z
+**Generated:** 2026-11-30T09:30:37.577Z
 **Site:** https://metalforge.io/
-**Sitemap URLs total:** 3157 · **Inspected this run:** 500 (cap 500)
-**Selection:** 250 fixed sentinels (top priority, same every run — trend-comparable) + 250 rotating (full sitemap covered every ~12 runs; cursor now 1838)
-**Compared against:** 2026-11-16.json
+**Sitemap URLs total:** 3158 · **Inspected this run:** 500 (cap 500)
+**Selection:** 250 fixed sentinels (top priority, same every run — trend-comparable) + 250 rotating (full sitemap covered every ~12 runs; cursor now 2088)
+**Compared against:** 2026-11-23.json
 
-**Counts:** `indexed`=448 · `duplicate`=5 · `crawled-not-indexed`=25 · `unknown`=8 · `discovered-not-indexed`=12 · `redirect-or-canonical`=2
+**Counts:** `indexed`=379 · `duplicate`=16 · `crawled-not-indexed`=84 · `discovered-not-indexed`=11 · `redirect-or-canonical`=4 · `unknown`=4 · `duplicate-google-canonical`=2
 
-**Indexed share (this run's sample):** 448 / 500 = **89.6%**
+**Indexed share (this run's sample):** 379 / 500 = **75.8%**
 **Sentinel indexed share (week-over-week comparable):** 222 / 250 = **88.8%**
-**Full-site proxy:** 2282 of 3157 sitemap URLs earned ≥1 Google impression in the last 90d (a page with impressions is indexed by definition; the inverse is not guaranteed)
+**Full-site proxy:** 2299 of 3158 sitemap URLs earned ≥1 Google impression in the last 90d (a page with impressions is indexed by definition; the inverse is not guaranteed)
 
 ## Classification map
 
@@ -31,7 +31,7 @@
 
 ## All inspected URLs, grouped by class
 
-### `crawled-not-indexed` (25)
+### `crawled-not-indexed` (84)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
@@ -54,51 +54,127 @@
 | `https://metalforge.io/guides/best-hi-hats-for-post-metal` | Crawled - currently not indexed | 2026-08-21 |  |
 | `https://metalforge.io/guides/best-hi-hats-for-power-metal` | Crawled - currently not indexed | 2026-10-31 |  |
 | `https://metalforge.io/guides/best-hi-hats-for-thrash-metal` | Crawled - currently not indexed | 2026-11-18 |  |
-| `https://metalforge.io/news` | Crawled - currently not indexed | 2026-07-12 |  |
-| `https://metalforge.io/pedals/brands` | Crawled - currently not indexed | 2026-07-17 |  |
-| `https://metalforge.io/spotlights` | Crawled - currently not indexed | 2026-06-28 |  |
-| `https://metalforge.io/tools/compare/ben-koller-vs-hellhammer` | Crawled - currently not indexed | 2026-07-24 |  |
-| `https://metalforge.io/tools/compare/chris-adler-vs-brann-dailor` | Crawled - currently not indexed | 2026-06-28 |  |
-| `https://metalforge.io/tools/compare/hellhammer-vs-mikkey-dee` | Crawled - currently not indexed | 2026-07-24 |  |
+| `https://metalforge.io/drummers/abe-cunningham/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/arin-ilejay/evolution` | Crawled - currently not indexed | 2026-07-07 |  |
+| `https://metalforge.io/drummers/bill-ward/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/blake-richardson/evolution` | Crawled - currently not indexed | 2026-07-19 |  |
+| `https://metalforge.io/drummers/chris-adler/evolution` | Crawled - currently not indexed | 2026-07-31 |  |
+| `https://metalforge.io/drummers/derek-roddy/evolution` | Crawled - currently not indexed | 2026-07-03 |  |
+| `https://metalforge.io/drummers/isaac-lamb/evolution` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/drummers/jason-bittner/evolution` | Crawled - currently not indexed | 2026-07-16 |  |
+| `https://metalforge.io/drummers/jay-weinberg/evolution` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/drummers/matt-garstka/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/mikkey-dee/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/nicko-mcbrain/evolution` | Crawled - currently not indexed | 2026-07-03 |  |
+| `https://metalforge.io/drummers/paul-bostaph/evolution` | Crawled - currently not indexed | 2026-07-03 |  |
+| `https://metalforge.io/drummers/ryan-van-poederooyen/evolution` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/drummers/scott-travis/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/tim-yeung/evolution` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/drummers/tomas-haake/evolution` | Crawled - currently not indexed | 2026-07-27 |  |
+| `https://metalforge.io/bands/animals-as-leaders` | Crawled - currently not indexed | 2026-06-27 |  |
+| `https://metalforge.io/bands/behemoth` | Crawled - currently not indexed | 2026-06-23 |  |
+| `https://metalforge.io/bands/death` | Crawled - currently not indexed | 2026-06-29 |  |
+| `https://metalforge.io/bands/iron-maiden` | Crawled - currently not indexed | 2026-07-28 |  |
+| `https://metalforge.io/bands/korn` | Crawled - currently not indexed | 2026-07-02 |  |
+| `https://metalforge.io/bands/kublai-khan-tx` | Crawled - currently not indexed | 2026-06-29 |  |
+| `https://metalforge.io/bands/limp-bizkit` | Crawled - currently not indexed | 2026-07-03 |  |
+| `https://metalforge.io/bands/mastodon` | Crawled - currently not indexed | 2026-07-16 |  |
+| `https://metalforge.io/bands/meshuggah` | Crawled - currently not indexed | 2026-06-21 |  |
+| `https://metalforge.io/bands/morbid-angel` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/bands/periphery` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/bands/slayer` | Crawled - currently not indexed | 2026-07-06 |  |
+| `https://metalforge.io/bands/slipknot` | Crawled - currently not indexed | 2026-06-21 |  |
+| `https://metalforge.io/bands/sons-of-apollo` | Crawled - currently not indexed | 2026-07-16 |  |
+| `https://metalforge.io/bands/suicidal-tendencies` | Crawled - currently not indexed | 2026-06-30 |  |
+| `https://metalforge.io/bands/tool` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/bands/vader` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/ahead` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/axis` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/evans` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/brands/ludwig` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/meinl` | Crawled - currently not indexed | 2026-07-04 |  |
+| `https://metalforge.io/brands/pearl` | Crawled - currently not indexed | 2026-07-01 |  |
+| `https://metalforge.io/brands/vic-firth` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/wincent` | Crawled - currently not indexed | 2026-07-17 |  |
+| `https://metalforge.io/brands/zildjian` | Crawled - currently not indexed | 2026-07-01 |  |
+| `https://metalforge.io/compare/dw-vs-tama` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/compare/ludwig-vs-dw` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/compare/ludwig-vs-tama` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/compare/mapex-vs-pearl` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/compare/paiste-vs-sabian` | Crawled - currently not indexed | 2026-07-01 |  |
+| `https://metalforge.io/compare/sabian-vs-meinl` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/compare/sonor-vs-dw` | Crawled - currently not indexed | 2026-06-28 |  |
+| `https://metalforge.io/compare/tama-vs-pearl` | Crawled - currently not indexed | 2026-07-18 |  |
+| `https://metalforge.io/cymbals/brands/paiste` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/alex-bent` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/cymbals/setups/daniel-erlandsson` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/cymbals/setups/eloy-casagrande` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/frost` | Crawled - currently not indexed | 2026-07-14 |  |
+| `https://metalforge.io/cymbals/setups/hannes-grossmann` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/jason-bittner` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/cymbals/setups/jocke-wallgren` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/martin-axenrot` | Crawled - currently not indexed | 2026-07-13 |  |
+| `https://metalforge.io/cymbals/setups/morgan-agren` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/nick-menza` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/raymond-herrera` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/tim-yeung` | Crawled - currently not indexed | 2026-07-12 |  |
+| `https://metalforge.io/cymbals/setups/tomas-haake` | Crawled - currently not indexed | 2026-07-13 |  |
 
-### `duplicate` (5)
+### `duplicate` (16)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
 | `https://metalforge.io/bpm` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
 | `https://metalforge.io/guides/best-cymbals-for-progressive-metal` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
 | `https://metalforge.io/guides/best-drum-hardware-for-metal` | Duplicate without user-selected canonical | 2026-07-02 | canonical → https://metalforge.io/lists/math-metal-drummers |
-| `https://metalforge.io/gear/tama/superstar-classic/drummers-using` | Duplicate without user-selected canonical | 2026-07-02 | canonical → https://metalforge.io/lists/math-metal-drummers |
-| `https://metalforge.io/gear/yamaha/recording-custom/drummers-using` | Duplicate without user-selected canonical | 2026-07-02 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/danny-carey/evolution` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/dirk-verbeuren/evolution` | Duplicate without user-selected canonical | 2026-07-02 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/eloy-casagrande/evolution` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/flo-mounier/evolution` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/gene-hoglan/evolution` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/igor-cavalera/evolution` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/martin-axenrot/evolution` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/martin-lopez/evolution` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/matt-greiner/evolution` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/mike-mangini/evolution` | Duplicate without user-selected canonical | 2026-07-03 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/drummers/raymond-herrera/evolution` | Duplicate without user-selected canonical | 2026-07-04 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/bands/murderdolls` | Duplicate without user-selected canonical | 2026-06-13 | canonical → https://metalforge.io/lists/math-metal-drummers |
+| `https://metalforge.io/bands/sepultura` | Duplicate without user-selected canonical | 2026-07-02 | canonical → https://metalforge.io/lists/math-metal-drummers |
 
-### `discovered-not-indexed` (12)
+### `duplicate-google-canonical` (2)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
+| `https://metalforge.io/bands/between-the-buried-and-me` | Duplicate, Google chose different canonical than user | 2026-07-18 | canonical → https://metalforge.io/gear/bio |
+| `https://metalforge.io/bands/lamb-of-god` | Duplicate, Google chose different canonical than user | 2026-07-11 | canonical → https://metalforge.io/drummer/71 |
+
+### `discovered-not-indexed` (11)
+
+| URL | Coverage state | Last crawl | Notes |
+| --- | --- | --- | --- |
+| `https://metalforge.io/guides/best-china-cymbals-for-mathcore` | Discovered - currently not indexed | — |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-sludge-metal` | Discovered - currently not indexed | — |  |
 | `https://metalforge.io/guides/best-drum-hardware-for-groove-metal` | Discovered - currently not indexed | — |  |
 | `https://metalforge.io/guides/best-ride-cymbals-for-extreme-metal` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/danny-carey-vs-tomas-haake` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/hellhammer-vs-george-kollias` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/inferno-vs-flo-mounier` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/joey-jordison-vs-george-kollias` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/joey-jordison-vs-lars-ulrich` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/martin-axenrot-vs-lars-ulrich` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/mike-portnoy-vs-danny-carey` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/nick-menza-vs-dirk-verbeuren` | Discovered - currently not indexed | — |  |
-| `https://metalforge.io/tools/compare/paul-bostaph-vs-jon-dette` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/tools/compare/tomas-haake-vs-matt-halpern` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/drummers/joey-jordison/evolution` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/bands/angra` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/cymbals/setups/igor-cavalera` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/cymbals/setups/jon-dette` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/cymbals/setups/richard-christy` | Discovered - currently not indexed | — |  |
+| `https://metalforge.io/drummer/aquiles-priester` | Discovered - currently not indexed | — |  |
 
-### `indexed` (448)
+### `indexed` (379)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
-| `https://metalforge.io/` | Submitted and indexed | 2026-11-15 |  |
+| `https://metalforge.io/` | Submitted and indexed | 2026-11-24 |  |
 | `https://metalforge.io/guess-the-kit` | Submitted and indexed | 2026-08-17 |  |
 | `https://metalforge.io/guides/beginner-metal-drummer-setup` | Submitted and indexed | 2026-11-23 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-black-metal` | Submitted and indexed | 2026-11-23 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-death-metal` | Submitted and indexed | 2026-10-20 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-deathcore` | Submitted and indexed | 2026-10-26 |  |
-| `https://metalforge.io/guides/best-bass-drum-pedals-for-djent` | Submitted and indexed | 2026-10-31 |  |
+| `https://metalforge.io/guides/best-bass-drum-pedals-for-djent` | Submitted and indexed | 2026-11-25 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-doom-metal` | Submitted and indexed | 2026-10-20 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-extreme-metal` | Submitted and indexed | 2026-10-24 |  |
 | `https://metalforge.io/guides/best-bass-drum-pedals-for-groove-metal` | Submitted and indexed | 2026-10-21 |  |
@@ -134,7 +210,7 @@
 | `https://metalforge.io/guides/best-china-cymbals-for-doom-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-extreme-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-groove-metal` | Submitted and indexed | 2026-10-20 |  |
-| `https://metalforge.io/guides/best-china-cymbals-for-metal` | Submitted and indexed | 2026-11-14 |  |
+| `https://metalforge.io/guides/best-china-cymbals-for-metal` | Submitted and indexed | 2026-11-29 |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-metalcore` | Submitted and indexed | 2026-10-23 |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-nu-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-china-cymbals-for-post-metal` | Submitted and indexed | 2026-10-20 |  |
@@ -156,7 +232,7 @@
 | `https://metalforge.io/guides/best-crash-cymbals-for-nu-metal` | Submitted and indexed | 2026-10-22 |  |
 | `https://metalforge.io/guides/best-crash-cymbals-for-post-metal` | Submitted and indexed | 2026-10-20 |  |
 | `https://metalforge.io/guides/best-crash-cymbals-for-power-metal` | Submitted and indexed | 2026-09-25 |  |
-| `https://metalforge.io/guides/best-crash-cymbals-for-progressive-metal` | Submitted and indexed | 2026-10-16 |  |
+| `https://metalforge.io/guides/best-crash-cymbals-for-progressive-metal` | Submitted and indexed | 2026-11-23 |  |
 | `https://metalforge.io/guides/best-crash-cymbals-for-sludge-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-crash-cymbals-for-symphonic-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-crash-cymbals-for-technical-death-metal` | Submitted and indexed | 2026-10-20 |  |
@@ -173,7 +249,7 @@
 | `https://metalforge.io/guides/best-cymbals-for-metalcore` | Submitted and indexed | 2026-11-20 |  |
 | `https://metalforge.io/guides/best-cymbals-for-nu-metal` | Submitted and indexed | 2026-11-20 |  |
 | `https://metalforge.io/guides/best-cymbals-for-post-metal` | Submitted and indexed | 2026-10-21 |  |
-| `https://metalforge.io/guides/best-cymbals-for-power-metal` | Submitted and indexed | 2026-08-19 |  |
+| `https://metalforge.io/guides/best-cymbals-for-power-metal` | Submitted and indexed | 2026-11-27 |  |
 | `https://metalforge.io/guides/best-cymbals-for-sludge-metal` | Submitted and indexed | 2026-10-20 |  |
 | `https://metalforge.io/guides/best-cymbals-for-symphonic-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-cymbals-for-technical-death-metal` | Submitted and indexed | 2026-10-21 |  |
@@ -192,24 +268,22 @@
 | `https://metalforge.io/guides/best-drum-hardware-for-symphonic-metal` | Submitted and indexed | 2026-10-21 |  |
 | `https://metalforge.io/guides/best-drum-hardware-for-thrash-metal` | Submitted and indexed | 2026-10-20 |  |
 | `https://metalforge.io/guides/best-drum-heads-for-black-metal` | Submitted and indexed | 2026-10-22 |  |
-| _…and 348 more — see snapshot file_ | | | |
+| _…and 279 more — see snapshot file_ | | | |
 
-### `redirect-or-canonical` (2)
+### `redirect-or-canonical` (4)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
 | `https://metalforge.io/guides/best-drum-pedals-for-black-metal` | Alternate page with proper canonical tag | 2026-07-02 | canonical → https://metalforge.io/guides/best-snares-for-doom-metal |
-| `https://metalforge.io/tools/compare/matt-garstka-vs-matt-halpern` | Alternate page with proper canonical tag | 2026-06-27 | canonical → https://metalforge.io/tools/compare/hellhammer-vs-mikkey-dee |
+| `https://metalforge.io/compare/meinl-vs-zildjian` | Alternate page with proper canonical tag | 2026-07-02 | canonical → https://metalforge.io/compare |
+| `https://metalforge.io/compare/tama-slp-vs-pearl-sensitone` | Alternate page with proper canonical tag | 2026-07-01 | canonical → https://metalforge.io/compare |
+| `https://metalforge.io/compare/zildjian-vs-sabian` | Alternate page with proper canonical tag | 2026-06-27 | canonical → https://metalforge.io/compare |
 
-### `unknown` (8)
+### `unknown` (4)
 
 | URL | Coverage state | Last crawl | Notes |
 | --- | --- | --- | --- |
-| `https://metalforge.io/guides/best-china-cymbals-for-mathcore` | URL is unknown to Google | — |  |
 | `https://metalforge.io/guides/best-drum-thrones-for-metal` | URL is unknown to Google | — |  |
-| `https://metalforge.io/songs/tempo/doom` | URL is unknown to Google | — |  |
-| `https://metalforge.io/tools/compare/ben-koller-vs-dirk-verbeuren` | URL is unknown to Google | — |  |
-| `https://metalforge.io/tools/compare/bill-ward-vs-brann-dailor` | URL is unknown to Google | — |  |
-| `https://metalforge.io/tools/compare/brann-dailor-vs-mario-duplantier` | URL is unknown to Google | — |  |
-| `https://metalforge.io/tools/compare/matt-halpern-vs-alex-bent` | URL is unknown to Google | — |  |
-| `https://metalforge.io/tools/compare/mike-portnoy-vs-mike-mangini` | URL is unknown to Google | — |  |
+| `https://metalforge.io/drummers/adrian-erlandsson/evolution` | URL is unknown to Google | — |  |
+| `https://metalforge.io/drummers/morgan-agren/evolution` | URL is unknown to Google | — |  |
+| `https://metalforge.io/cymbals/setups/matt-greiner` | URL is unknown to Google | — |  |

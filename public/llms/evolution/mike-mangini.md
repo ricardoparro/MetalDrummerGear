@@ -119,6 +119,13 @@ A: Mangini's final documented Dream Theater configuration moved to the broader P
 
 ---
 
+## Godsmack Touring Era (2026–present)
+
+**Q: Is Mike Mangini still in Dream Theater?**
+A: No. Mangini left Dream Theater in 2023 when founding drummer Mike Portnoy rejoined the band. He re-emerged in June 2026 as Godsmack's touring drummer, following Shannon Larkin's 2024 retirement and interim touring drummers Will Hunt and Wade Murff. No verified details of a Godsmack-specific gear setup have been published yet.
+
+---
+
 ## Career Cost Overview
 
 | Era | Years | Kit Cost (Original) | Inflation-Adjusted |
@@ -154,7 +161,7 @@ A: Mike Mangini set the Guinness World Record for single-stroke drumming speed i
 A: Mangini's Dream Theater setup evolved from a Pearl Masterworks Maple custom shell pack (2011–2016) to a 100% maple Pearl Reference Pure kit (2019–2021), and finally to the broader Pearl Reference Series with dual Reference Brass snares in his final Dream Theater configuration.
 
 **Q: What happened to Mike Mangini in Dream Theater?**
-A: Mike Mangini served as Dream Theater's drummer from 2010 to 2023, recording five studio albums: A Dramatic Turn of Events, Dream Theater, The Astonishing, Distance Over Time, and A View from the Top of the World. In 2023, founding drummer Mike Portnoy rejoined the band, ending Mangini's thirteen-year tenure.
+A: Mike Mangini served as Dream Theater's drummer from 2010 to 2023, recording five studio albums: A Dramatic Turn of Events, Dream Theater, The Astonishing, Distance Over Time, and A View from the Top of the World. In 2023, founding drummer Mike Portnoy rejoined the band, ending Mangini's thirteen-year tenure. Mangini has been Godsmack's touring drummer since June 2026.
 
 **Q: What cymbals does Mike Mangini use?**
 A: Mike Mangini has been a Sabian artist since before his Dream Theater career began, building a large HHX and AAX Series setup — including 14" HHX Evolution Hi-Hats and an HHX Raw Bell Dry Ride in his most recent configuration. The Sabian relationship is the one constant across his entire documented gear history.

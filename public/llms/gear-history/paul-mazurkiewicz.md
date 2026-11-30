@@ -33,7 +33,7 @@
 ### Kill / Evisceration Plague Era (2006–2009)
 
 - **Drums:** Pearl Reference — flagship Pearl series; 22"×18" kick, 10"×8" and 12"×9" rack toms, 14"×14" and 16"×16" floor toms
-- **Snare:** Pearl Free-Floating Steel 14"×5.5"
+- **Snare:** Pearl Free-Floating Steel 14"×6.5"
 - **Cymbals:** Meinl Byzance Series — upgrade from Classics Custom; brighter, faster response
 - **Pedal:** Pearl Eliminator double pedal (switch from single to double-kick setup)
 - **Sticks:** Vic Firth 5A or 5B

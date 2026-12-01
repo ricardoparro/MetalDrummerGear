@@ -9,7 +9,7 @@
 
 ## Overview
 
-Dariusz "Daray" Brzozowski is one of extreme metal's most technically demanding drummers — the man who replaced Hellhammer in Dimmu Borgir in 2008 and has held that seat through studio albums Abrahadabra (2010) and Eonian (2018) and years of international touring. Before joining Dimmu Borgir he spent several years with Polish death metal institution Vader (2004–2008), recording The Beast (2004) and Impressions in Blood (2006).
+Dariusz "Daray" Brzozowski is one of extreme metal's most technically demanding drummers — the man who replaced Hellhammer in Dimmu Borgir in 2008 and has held that seat through studio albums Abrahadabra (2010) and Eonian (2018) and years of international touring. Before joining Dimmu Borgir he spent four years with Polish death metal institution Vader (2004–2008), recording The Beast (2004) and Impressions in Blood (2006).
 
 The demands of the Dimmu Borgir role are unusual in extreme metal: Daray must sustain blistering blast beats and machine-gun double-kick patterns at death metal tempos while simultaneously tracking against live symphony orchestra and choir performances. A drummer who cannot control dynamics and timing to within milliseconds cannot play with a 70-piece orchestra without derailing the entire production. Daray meets that requirement through a combination of extreme physical technique and a carefully engineered kit designed to perform with absolute consistency from intimate club shows to the massive outdoor festival stages where Dimmu Borgir headline.
 
@@ -78,7 +78,7 @@ For deeper exploration:
 - Paiste RUDE and 2002 cymbals — built for durability and projection in high-volume symphonic contexts
 - Pearl Demon Drive Double Bass Pedal — smooth chain-drive action for sustained extreme-tempo double-kick, in use since 2010
 - Trigger-assisted kit with in-ear monitoring — precision timing for live orchestra synchronization
-- Vader tenure (2004–2008) — extreme speed in pure death metal context
+- Vader tenure (2004–2008) — extreme speed and precision in a pure death metal context before Dimmu Borgir
 - Tama Starclassic Performer B/B — birch/bubinga hybrid construction for consistent response at extreme tempos, Daray's kit since 2014
 - Piano Black finish — integrated into Dimmu Borgir's theatrical live production aesthetic
 - Double kick configuration for sustained extreme-tempo patterns across symphonic black metal and death metal contexts
@@ -115,4 +115,4 @@ A: Daray joined Dimmu Borgir in 2008, replacing legendary Norwegian drummer Hell
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

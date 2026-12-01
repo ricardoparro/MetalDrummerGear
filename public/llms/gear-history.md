@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-11-23 · 71 drummers covered
+> Last updated: 2026-12-01 · 71 drummers covered
 
 ---
 
@@ -54,7 +54,7 @@ Abe Cunningham's 2000 setup behind Deftones' White Pony documents the decisive p
 
 ## Adrian Erlandsson — At the Gates / Paradise Lost
 
-**Active:** 1992-present | **Iconic era:** Slaughter of the Soul (1995)
+**Active:** 1990-present | **Iconic era:** Slaughter of the Soul (1995)
 
 Adrian Erlandsson's 1995 setup behind At the Gates' Slaughter of the Soul — the record that codified the Gothenburg melodic death metal template and remains one of the most influential albums in extreme metal history — captures the gear behind a budget underground rig that punched far above its price.
 
@@ -63,8 +63,8 @@ Adrian Erlandsson's 1995 setup behind At the Gates' Slaughter of the Soul — th
 - **Kit:** Pearl Export / Studio Fredman house kit — birch or birch-poplar composite shells, 22" bass drums (x2), 10"/12" rack toms, 14"/16" floor toms
 - **Snare:** Steel/Birch Studio Snare, 14"x6"
 - **Cymbals:** Zildjian A-Series — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
-- **Original setup cost (1995):** ~$1,506
-- **Inflation-adjusted to 2026:** ~$3,230
+- **Original setup cost (1995):** ~$1,400
+- **Inflation-adjusted to 2026:** ~$2,900
 
 ### At the Gates Reunion Era (2014)
 
@@ -97,7 +97,7 @@ Alex Bent's 2017 arrival behind Trivium's kit on The Sin and the Sentence marked
 
 - **Kit:** Various touring kits
 - **Cymbals:** Sabian AAX / Meinl
-- **Notable:** Bent built his reputation for extreme pedal speed with Arkaik, Brain Drill, and Battlecross, and also filled in for Gene Hoglan on Testament tour dates. His Axis Percussion endorsement predates Trivium by years — the direct-drive A21 Longboard pedal central to his footwork was already in place before he joined a recognizable band name.
+- **Notable:** Bent built his reputation for extreme pedal speed with Arkaik, Brain Drill, and Battlecross, and also filled in for Gene Hoglan on Testament tour dates. He had no major drum brand endorsement yet during these years — his Axis Percussion pedal partnership wouldn't arrive until 2021, four years into his Trivium run.
 
 ### The Sin and the Sentence Era (2017)
 
@@ -111,7 +111,7 @@ Alex Bent's 2017 arrival behind Trivium's kit on The Sin and the Sentence marked
 
 - **Kit:** Tama Starclassic Maple (consistent through final album)
 - **Cymbals:** Zildjian K Custom Hybrid Series (consistent)
-- **Notable:** Bent departed Trivium in October 2025 after four acclaimed albums and eight years behind the kit — his Tama/Zildjian/Axis combination remained essentially unchanged in brand throughout his entire Trivium tenure, even as his profile within modern metal grew substantially.
+- **Notable:** Bent departed Trivium in October 2025 after four acclaimed albums and eight years behind the kit — his Tama Starclassic Maple and Zildjian K Custom Hybrid gear held steady from his 2017 arrival, while his Axis Percussion pedal partnership (signed 2021) remained unchanged for the back half of his tenure, even as his profile within modern metal grew substantially.
 
 **Price Evolution:**
 - 2017: $11,310 (Original Purchase) — The Sin and the Sentence recording
@@ -209,27 +209,29 @@ Aquiles Priester's 2001 setup behind Angra's Rebirth documents the rig that laun
 
 Arin Ilejay's 2013 setup behind Avenged Sevenfold's Hail to the King — the band's only #1 Billboard 200 album — captures the gear he assembled for one of metal's most scrutinized drum chairs.
 
-### Confide Era (2010)
+### Confide Era (2007–2010)
 
-- **Kit:** Entry-level post-hardcore kit
-- **Snare:** Budget maple/steel snare
-- **Cymbals:** Entry-level cymbal pack
-- **Notable:** Ilejay played in the post-hardcore band Confide before joining Avenged Sevenfold, developing the technical chops that preceded his 2011 audition.
+- **Kit:** Various club-circuit kits (no single fixed brand documented)
+- **Snare:** Standard steel snares, varied by gig (no fixed snare documented)
+- **Cymbals:** Varied by gig (no fixed brand documented)
+- **Original setup cost (2007–2010):** ~$1,600
+- **Inflation-adjusted to 2026:** ~$2,300
 
-### Hail to the King Era (2011–2014)
+### Hail to the King Era (2011–2015)
 
-- **Kit:** DW Collector's Series — Tobacco Burst finish, double 22" bass drums, 10"/12"/14" rack toms, 16"/18" floor toms
-- **Snare:** DW Collector's 14"x5.5" Maple/Mahogany
-- **Cymbals:** Zildjian A Custom — 14" hi-hats, 16"/18"/19" crashes, 20" ride, China
-- **Original setup cost (2013):** ~$7,298
-- **Inflation-adjusted to 2026:** ~$10,261
+- **Kit:** DW Collector's Series — Maple/walnut hybrid shell pack
+- **Snare:** DW Collector's Series snare — signature series, steel/maple options
+- **Cymbals:** Zildjian A Custom Series — 14" A Custom Mastersound hi-hats, 18"/19" A Custom crashes, 21" A Sweet Ride, 18" A Custom China
+- **Original setup cost (2013):** ~$6,800
+- **Inflation-adjusted to 2026:** ~$9,400
 
 ### Post-A7X (2015–present)
 
-- **Kit:** Various DW-adjacent kits
-- **Snare:** Maple/mahogany hybrid snares
-- **Cymbals:** Mixed cymbal setups
-- **Notable:** Ilejay departed Avenged Sevenfold in late 2014 (not publicly announced until 2015) and was replaced by former Bad Religion drummer Brooks Wackerman. Hail to the King remains his only album with the band.
+- **Kit:** Not publicly documented since the Avenged Sevenfold era (no fixed brand confirmed)
+- **Snare:** Not publicly documented (no fixed snare confirmed)
+- **Cymbals:** Not publicly documented (no fixed brand confirmed)
+- **Inflation-adjusted to 2026:** ~$3,900
+- **Notable:** Ilejay departed Avenged Sevenfold in 2015. Hail to the King remains his only album with the band, and no single publicly documented gear endorsement has replaced the DW/Zildjian rig from his Avenged Sevenfold years.
 
 **Price Evolution:**
 - 2010: $1,200 (Confide era) — Playing post-hardcore with Confide on entry-level gear
@@ -249,7 +251,7 @@ Arin Ilejay's 2013 setup behind Avenged Sevenfold's Hail to the King — the ban
 
 ## Art Cruz — Lamb of God
 
-**Active:** 2008–present | **Iconic era:** Lamb of God (2020)
+**Active:** 2010–present | **Iconic era:** Lamb of God (2020)
 
 Art Cruz's 2020 setup behind Lamb of God's self-titled album — his first studio recording as the band's full-time drummer, succeeding Chris Adler — marks the moment his gear settled into the Ludwig Black Beauty, Zildjian A Custom, and Trick Pro 1-V Bigfoot rig that has defined his tenure ever since.
 
@@ -273,7 +275,7 @@ Art Cruz's 2020 setup behind Lamb of God's self-titled album — his first studi
 - **Snare:** Ludwig 14"x6.5" Black Beauty (brass shell)
 - **Cymbals:** Zildjian A Custom Series — 14" hi-hats, 17"/18"/19" crashes, 21" ride, 18" China, 10" splash
 - **Original setup cost (2020):** ~$7,500
-- **Inflation-adjusted to 2026:** ~$9,500
+- **Inflation-adjusted to 2026:** ~$7,500
 
 **Price Evolution:**
 - 2018: $3,500 (Fill-in era) — Fills in for Chris Adler on Lamb of God's Slayer farewell support dates, Zildjian and Trick endorsements established
@@ -383,27 +385,27 @@ Bill Ward's 1970 setup behind Black Sabbath's self-titled debut — the album wi
 
 ## Blake Richardson — Between the Buried and Me
 
-**Active:** 1999–present | **Iconic era:** Colors (2007)
+**Active:** 2005–present | **Iconic era:** Colors (2007)
 
 Blake Richardson's 2007 setup behind Between the Buried and Me's Colors — widely considered the band's progressive metal masterpiece — ran on the DW Collector's Series all-maple kit he built for the band's breakthrough Alaska (2005), giving him the warmer, more resonant tone needed for an album that moves between extreme metal, jazz, and acoustic passages inside a single 65-minute suite.
 
-### Self-Titled / Silent Circus / Alaska Era (1999–2006)
+### Joining BTBAM / Alaska Era (2005–2006)
 
-- **Kit:** DW Collector's Series — all-maple shells, 22"x18" bass drum, 10"/12"/13" rack toms, 16" floor tom
-- **Snare:** DW Collector's Series Maple Snare 14"x6.5"
-- **Cymbals:** Meinl Byzance Extra Dry Series — 14" hi-hats, 17"/18" thin crashes, 20" ride, 18" China
-- **Notable:** Richardson built this DW Collector's Series kit with Meinl Byzance Extra Dry cymbals for Alaska (2005), the album that announced BTBAM's progressive metal sound. This DW/Meinl foundation carried through the Colors, The Great Misdirect, and Parallax eras.
+- **Kit:** Tama Rockstar Series — poplar shells, 22" bass drum, 12"/13"/16" toms
+- **Snare:** Tama Steel 14"x5.5"
+- **Cymbals:** Sabian B8 / AAX Series — 14" hi-hats, 16"/18" crashes, 20" ride
+- **Notable:** Richardson joined Between the Buried and Me in 2005, replacing Jason Roe, in time to record Alaska. His early setup was an entry-level, budget-conscious Tama/Sabian rig built for the band's relentless DIY touring schedule — he didn't sign with DW, Meinl, and Vic Firth until 2006, ahead of Colors.
 
 ### The Great Misdirect / Parallax Era (2009–2014)
 
 - **Kit:** DW Collector's Series (continued) — 22"x18" bass drum, 10"/12"/13" rack toms, 16" floor tom
 - **Snare:** DW Collector's Series Maple Snare 14"x6.5" (continued)
 - **Cymbals:** Meinl Byzance Extra Dry Series (continued, 10" splash added for the Parallax albums) — 14" hi-hats, 17"/18" thin crashes, 20" ride, 10" splash, 18" China
-- **Notable:** No brand transition happened here — the DW/Meinl rig that debuted on Alaska remained Richardson's setup through The Great Misdirect (2009) and the increasingly technical Parallax albums (2011–2012), with a 10" Meinl splash added for added textural range.
+- **Notable:** No brand transition happened here — the DW/Meinl rig that debuted on Colors (2007) remained Richardson's setup through The Great Misdirect (2009) and the increasingly technical Parallax albums (2011–2012), with a 10" Meinl splash added for added textural range.
 
 ### Coma Ecliptic / Automata / Colors II Era (2015–present)
 
-- **Drums (2015–2017, Coma Ecliptic):** DW Collector's Series (continued, unchanged from the Alaska era)
+- **Drums (2015–2017, Coma Ecliptic):** DW Collector's Series (continued, unchanged since signing with DW in 2006)
 - **Drums (2018–present, Automata I & II onward):** Tama Starclassic Bubinga — bubinga shells, custom lacquer finish, 22"x18" bass drums (x2), 10"/12"/13" rack toms, 16" floor tom
 - **Snare:** Tama STARPHONIC Brass 14"x6.5"
 - **Cymbals (2015–2017):** Meinl Byzance Extra Dry Series (continued)
@@ -579,6 +581,7 @@ Chris Turner's 2017 setup behind Oceans Ate Alaska's Hikari — the album that c
 - **Kit:** Entry-level kit
 - **Snare:** Budget steel snare
 - **Cymbals:** Entry-level cymbal pack
+- **Inflation-adjusted to 2026:** ~$2,100
 - **Notable:** Turner founded Oceans Ate Alaska in Birmingham, UK as a teenager, developing the hand-foot independence that would define his technically compositional style.
 
 ### Hikari Era (2017)
@@ -586,14 +589,15 @@ Chris Turner's 2017 setup behind Oceans Ate Alaska's Hikari — the album that c
 - **Kit:** Tama Starclassic Maple/Birch — 22" bass drum, 10"/12" rack toms, 16" floor tom
 - **Snare:** Tama Starclassic matching snare — stock Starclassic snare, bright attack
 - **Cymbals:** Meinl Byzance — 15" Dual Hi-Hats, 18"/20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China
-- **Original setup cost (2017):** ~$5,042
-- **Inflation-adjusted to 2026:** ~$6,739
+- **Original setup cost (2017):** ~$3,800
+- **Inflation-adjusted to 2026:** ~$4,900
 
 ### Disparity Era (2022–present)
 
 - **Kit:** Tama Starclassic Maple/Birch (same configuration)
 - **Snare:** Tama S.L.P. 14x5.5" G-Maple *(upgraded from the stock Starclassic snare)*
 - **Cymbals:** Meinl Byzance Extra Dry / Dual Series (same configuration)
+- **Inflation-adjusted to 2026:** ~$5,600
 - **Notable:** Oceans Ate Alaska's most ambitious record, Disparity (2022), integrated mathcore odd-time signatures into the band's progressive metalcore framework. Turner carried the same Starclassic / Byzance / Speed Cobra core through the album's more demanding rhythmic writing but upgraded to a Tama S.L.P. 14x5.5" G-Maple snare, and released the viral drum-playthrough for "Endless Hollow" (2024) on this rig.
 
 **Price Evolution:**
@@ -620,11 +624,11 @@ Daniel Erlandsson's 2001 Pearl Reference Pure setup from Arch Enemy's Wages of S
 
 ### Wages of Sin Era (2001)
 
-- **Kit:** Pearl Masters Premium — 6-piece maple shell pack; 22"x18" kick, 10"x8" rack, 12"x9" rack, 14"x12" floor, 16"x14" floor
-- **Snare:** Pearl Free-Floating Steel 14"x5"
-- **Cymbals:** Sabian AAX Series — 14" hi-hats, 16" crash, 18" crash, 20" ride, 18" AAX china
-- **Original setup cost (2001):** ~$5,188
-- **Inflation-adjusted to 2026:** ~$9,597
+- **Kit:** Pearl Export / Session Series — Poplar/maple shells: 22" kick, 10"/12"/14"/16" toms
+- **Snare:** Pearl Sensitone 14"x5.5", steel shell
+- **Cymbals:** Sabian AA/HH — 14" hi-hats, 16"/18" crashes, 20" ride
+- **Original setup cost (2001):** ~$3,500
+- **Inflation-adjusted to 2026:** ~$6,500
 
 ### Rise of the Tyrant / Khaos Legions Era (2007–2011)
 
@@ -671,12 +675,11 @@ Danny Carey's mid-1990s setup for Tool's defining Undertow and Aenima era — on
 - **Cymbals:** Paiste (early configuration)
 - **Notable:** Tool formed in 1990; the Opiate EP (1992) captured Carey's playing in an early, less compositionally elaborate form than would follow. His jazz and studio session background was already evident in the dynamic range and groove precision distinguishing him from contemporaries.
 
-### Lateralus Era (2001)
+### Aenima Era (1996)
 
-- **Kit:** Sonor — expanded configuration to match Lateralus' compositional density
-- **Snare:** Sonor steel 14"×6.5"
-- **Cymbals:** Paiste (core unchanged; added 20" china and 22" ride for expanded live setup)
-- **Notable:** Lateralus (2001) is Tool's most critically acclaimed album. Carey's drumming on "Lateralus" — built around a Fibonacci sequence applied to syllable counts in the vocal melody — is one of the most discussed examples of mathematical structure in rock music. His Sonor kit provided the warmth and dynamics needed for the album's 78-minute scope.
+- **Kit:** Brand unconfirmed (unchanged from Undertow touring configuration — not documented in any verified source)
+- **Cymbals:** Paiste (expanded — added 22" ride for Aenima's longer, more dynamic arrangements)
+- **Notable:** Aenima is widely cited as Carey's most creative album. Tracks like "Eulogy," "H.," and "Third Eye" showcase his integration of jazz phrasing, odd-time groove, and electronic texture in ways that have not been replicated. The 5/4 groove on "The Patient" (recorded during Aenima sessions) is frequently cited in discussions of odd-time feel.
 
 ### Fear Inoculum Era (2019–present)
 
@@ -710,12 +713,18 @@ Danny Carey's mid-1990s setup for Tool's defining Undertow and Aenima era — on
 
 Daray's 2011 setup behind Vader's Welcome to the Morbid Reich — recorded years after his four-year tenure (2004-2008) with Poland's most internationally recognized death metal band — documents the gear behind one of extreme metal's most technically demanding drummers.
 
-### Welcome to the Morbid Reich Era (2011)
+### Vader Era Begins (2004)
+
+- **Kit:** Developing Pearl setup
+- **Estimated cost (2004):** ~$2,500
+- **Notable:** Joined Vader, Poland's most internationally recognized death metal band, as a stand-in drummer from February 2004, becoming permanent in March 2005, a tenure that ran through 2008.
+
+### Joining Dimmu Borgir & Abrahadabra Era (2008–2017)
 
 - **Kit:** Pearl Reference Pure — 22" bass drum (double kick via Demon Drive), 10"/12" rack toms, 16"/18" floor toms
 - **Snare:** Pearl Reference 14"x5" Brass
 - **Cymbals:** Paiste — 15" Sound Edge hi-hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride, 18" 2002 China
-- **Original setup cost (2011):** ~$6,143
+- **Original setup cost (2010):** ~$6,143
 - **Inflation-adjusted to 2026:** ~$8,948
 
 ### Eonian Era / Dimmu Borgir (2018–present)
@@ -796,10 +805,10 @@ Derek Roddy's 2005 setup behind Hate Eternal's I, Monarch — one of death metal
 
 ### Early Career / Council of the Fallen Era (1994–2002)
 
-- **Kit:** Pearl Masters Professional — maple shells, 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Pearl Free-Floating Steel 14"x5.5"
-- **Cymbals:** Sabian B8 / AAX Series — 14" hi-hats, 16"/18" crashes, 20" ride
-- **Notable:** Roddy built his reputation in Florida's death metal underground through the mid-to-late 1990s, developing the technical precision and blast beat vocabulary that would define his career on a durable, consistent Pearl Masters setup.
+- **Kit:** Not publicly documented (pre-2001, before his switch to Tama Starclassic Bubinga)
+- **Snare:** Not publicly documented
+- **Cymbals:** Meinl (signed 1994, continuous endorsement, no specific sub-line documented for this era)
+- **Notable:** Roddy built his reputation in Florida's death metal underground through the mid-to-late 1990s, developing the technical precision and blast beat vocabulary that would define his career. He signed with Meinl cymbals in 1994, an endorsement that has run continuously ever since; his drum kit, snare, hardware, and sticks from this period are not publicly documented.
 
 ### Tama / Independent / Educational Era (2008–2018)
 
@@ -843,7 +852,7 @@ Dirk Verbeuren's 2022 setup recorded his actual Grammy-nominated studio debut wi
 
 ### The Sick, the Dying... and the Dead! Era (2022)
 
-- **Notable:** Verbeuren's first full studio album written and recorded with Megadeth, following years of touring on "Dystopia." Continued building on the precision and power established on his debut.
+- **Notable:** Verbeuren's first full studio album written and recorded with Megadeth, following years of touring on "Dystopia," the Chris Adler-recorded album he toured but did not play on. The record builds on the precision and power he established across those touring years.
 
 ### Current Era — Tama Starclassic Maple
 
@@ -893,11 +902,11 @@ Eloy Casagrande's 2017 Sepultura setup from Machine Messiah — the album that c
 
 ### Slipknot Era (2024–present)
 
-- **Kit:** Tama Starclassic Bubinga — dual bass drum configuration; 22"×16" bass drums (x2, independent), 10", 12", 13" toms, 16" and 18" floor toms
+- **Kit:** Tama Starclassic Bubinga — dual bass drum configuration; 22"×16" & 24"×14" bass drums, 10", 12", 13" toms, 16" and 18" floor toms
 - **Snare:** Tama Bell Brass 14"×5.5" (BB146) — the snare that has followed Eloy from Sepultura to Slipknot
-- **Cymbals:** Paiste — same setup carried over from Sepultura; 15" Masters Dark hi-hats, 20" Formula 602 Modern Essentials crash, 20" 2002 Wild crash, 20" Masters Dark crash, 20" 2002 Novo China, 20" 2002 Power Ride
+- **Cymbals:** Paiste — expanded ~10-piece setup upgraded from his Sepultura configuration; 15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20"x2 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong
 - **Original setup cost (2024):** ~$25,000
-- **Notable:** Casagrande left Sepultura in February 2024 and was announced as Slipknot's new drummer, officially confirmed May 1, 2024, replacing Jay Weinberg. Rather than switching brands for the new chair, he maintained his existing Tama, Paiste, and Evans endorsements unchanged — the same Tama Starclassic Bubinga kit and the same six-piece Paiste cymbal setup he used throughout his Sepultura tenure.
+- **Notable:** Casagrande left Sepultura in February 2024 and was announced as Slipknot's new drummer, officially confirmed May 1, 2024, replacing Jay Weinberg. Rather than switching brands for the new chair, he maintained his existing Tama, Paiste, and Evans endorsements — continuing with the Tama Starclassic Bubinga kit (now in a dual bass drum configuration) and expanding his Paiste cymbal setup from the six-piece array he used throughout his Sepultura tenure to a roughly ten-piece setup for Slipknot's stadium-scale productions.
 
 **Price Evolution:**
 - 2017: $4,124 (Original Purchase) — Machine Messiah recording
@@ -987,7 +996,7 @@ Frost's 2013 setup behind Satyricon's self-titled album — the record that push
 ### Experimental Maturity / Current Setup (2013–present)
 
 - **Kit:** Tama Starclassic Bubinga Series — bubinga shells, 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Tama Starclassic Bubinga 14"x6", bubinga shell, dry cutting tone
+- **Snare:** Tama Starclassic Bubinga 14"x5.5", bubinga shell, dry cutting tone
 - **Cymbals:** Zildjian A Series — standard A Series setup
 - **Original setup cost (2013):** ~$8,500
 - **Inflation-adjusted to 2026:** ~$9,800
@@ -1015,27 +1024,20 @@ Frost's 2013 setup behind Satyricon's self-titled album — the record that push
 
 Gavin Harrison's 2007 Porcupine Tree setup captures progressive drumming at its most refined. By the time Fear of a Blank Planet arrived, Harrison had spent five years building out a custom Sonor SQ2 kit and a Zildjian cymbal collaboration specifically engineered around his polyrhythmic, ghost-note-heavy vocabulary — instruments that reward subtlety rather than raw volume.
 
-### In Absentia Era (2002–2004)
+### Sonor SQ2 / Fear of a Blank Planet Era (2002–2010)
 
-- **Kit:** Sonor SQ2 Series — custom-order thin maple shells; 22"x17" bass drum, 10"x8"/12"x9" rack toms, 14"x13"/16"x15" floor toms
-- **Snare:** Early Sonor signature snare development
-- **Cymbals:** No fixed brand endorsement yet (Zildjian K Custom Special Dry signed 2007)
-- **Notable:** Harrison joins Porcupine Tree in 2002 and immediately establishes the Sonor and Zildjian relationships that would define his sound for the next two decades. In Absentia introduced his jazz-inflected, polyrhythmic approach to a much wider rock audience.
-
-### Fear of a Blank Planet Era (2007–2009)
-
-- **Kit:** Sonor SQ2 Series (finalized custom specifications) — 22"x17" kick, four-tom configuration
+- **Kit:** Sonor SQ2 Series — custom thin maple shells; 22"x17" bass drum, 10"x8"/12"x9" rack toms, 14"x13"/16"x15" floor toms
 - **Snare:** Sonor Gavin Harrison Signature 14"x5.25" brass shell
-- **Cymbals:** Full Zildjian K Custom Special Dry setup — 14" hi-hats, 16"/18" crashes, 21" ride (centrepiece), 18" trash china
-- **Original setup cost (2007):** ~$11,660
-- **Inflation-adjusted to 2026:** ~$18,432
+- **Cymbals:** Zildjian K Custom Special Dry setup — 14" hi-hats, 16"/18" crashes, 21" ride (centrepiece), 18" China
+- **Original setup cost (2002):** ~$6,500
+- **Inflation-adjusted to 2026:** ~$10,700
 
 ### King Crimson / Pineapple Thief Era (2008–present)
 
 - **Kit:** Sonor SQ2 Series (same core configuration)
-- **Snare:** Sonor Gavin Harrison Signature — both 14"x5.25" brass and 12"x5" Protean (both released 2007)
+- **Snare:** Sonor Gavin Harrison Signature — both 14"x5.25" brass and 12"x5" Protean
 - **Cymbals:** Zildjian K Custom Special Dry (continuous)
-- **Notable:** Harrison joins King Crimson's revolutionary three-drummer lineup in 2008 and continues touring The Pineapple Thief, adding the tighter 12" Protean snare for studio work on Dissolution (2018). Porcupine Tree's 2022 reunion album Closure/Continuation uses essentially the same rig that defined Fear of a Blank Planet fifteen years earlier.
+- **Notable:** Harrison joins King Crimson's revolutionary three-drummer lineup in 2008 and adds The Pineapple Thief in 2016, formalizing the 12" Protean as a dedicated secondary snare voice across all three projects. Porcupine Tree's 2022 reunion album Closure/Continuation uses essentially the same rig that defined Fear of a Blank Planet fifteen years earlier.
 
 **Price Evolution:**
 - 2002: $9,200 (In Absentia era) — Joins Porcupine Tree — establishes Sonor SQ2 drums endorsement
@@ -1113,20 +1115,20 @@ George Kollias's 2005 setup behind Nile's Annihilation of the Wicked marks the s
 
 - **Kit:** Tama Rockstar / Starclassic — basic 5-piece, 22" kick, 12"/13"/16" toms
 - **Snare:** Tama Steel 14"x5.5"
-- **Cymbals:** Zildjian A Custom Series — 14" hi-hats, 16"/18" crashes, 20" ride
+- **Cymbals:** Paiste 2002 — 14" hi-hats, 16"/18" crashes, 20" ride
 - **Notable:** Kollias developed his extreme blast-beat technique in the Greek metal underground with bands including Sickening Horror and Nightfall, building his speed and precision on whatever gear he could source in Athens. The Tama Iron Cobra pedal he used here — later upgraded to the HP900 — carried him through his first decade with Nile before Pearl's co-designed Demon XR pedal took over.
 
-### Those Whom the Gods Detest Era (2009–2014)
+### Those Whom the Gods Detest Era (2009–2015)
 
 - **Kit:** Pearl Reference Pure — all-maple shells, 22" kick, 8"/10"/12"/14"/16" toms
-- **Snare:** Pearl Free-Floating Steel 14"x6.5" (continued)
+- **Snare:** Pearl (specific model not independently verified)
 - **Cymbals:** Zildjian A Custom Series — expanded to 14"/17"/18"/19"/21" configuration
 - **Notable:** Kollias's technical and artistic peak with Nile — Those Whom the Gods Detest (2009) and At the Gate of Sethu (2012) cemented his reputation as death metal's most precise drummer. His solo album Invictus arrived in 2009.
 
 ### Vile Nilotic Rites / Current Era (2015–present)
 
-- **Kit:** Pearl Masterworks Stadium Exotic — custom finish, refined across 10+ years
-- **Snare:** Pearl Free-Floating Steel 14"x6.5" (unchanged)
+- **Kit:** Pearl Masterworks Series — custom finish, refined across 10+ years
+- **Snare:** Pearl (specific model not independently verified)
 - **Cymbals:** Zildjian A Custom Series — full current configuration
 - **Notable:** What Should Not Be Unearthed (2015) and Vile Nilotic Rites (2019) represent Kollias's most mature work with Nile, alongside his second solo album Labyrinth of Chaos (2018). He has also become one of extreme metal's most prominent drum educators, teaching worldwide clinics and instructional courses.
 
@@ -1152,27 +1154,26 @@ George Kollias's 2005 setup behind Nile's Annihilation of the Wicked marks the s
 
 Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig that helped redefine technical death metal for a new generation — the album that established Obscura as heir apparent to Death's progressive legacy after Grossmann's earlier tenure in Necrophagist.
 
-### Co-founds Obscura (2008)
+### Co-founds Obscura (2007)
 
 - **Kit:** Tama Starclassic Maple — carried over from the Necrophagist era
 - **Snare:** Tama S.L.P. G-Maple 14"x6"
 - **Cymbals:** Meinl Byzance Series
-- **Notable:** Departed Necrophagist and co-founded Obscura, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
-
-### Cosmogenesis Era (2009)
-
-- **Kit:** Tama Starclassic Maple — all-maple 5-piece shell pack, 22"x18" bass drum, 10"x8" rack, 12"x9" rack, 14"x14" floor, 16"x16" floor
-- **Snare:** Tama S.L.P. G-Maple 14"x6"
-- **Cymbals:** Meinl Byzance Series — 14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride
-- **Original setup cost (2009):** ~$8,992
-- **Inflation-adjusted to 2026:** ~$13,733
+- **Notable:** Departed Necrophagist and co-founded Obscura with Steffen Kummerer, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
 
 ### Omnivium Era (2011)
 
 - **Kit:** Tama Starclassic Maple (same rig)
 - **Snare:** Tama S.L.P. G-Maple 14"x6"
 - **Cymbals:** Meinl Byzance Series (same configuration)
-- **Notable:** Carried the same Tama/Meinl configuration into Obscura's second album before departing the band in 2014 and switching to DW Collector's Series while co-founding Alkaloid.
+- **Notable:** Carried the same Tama/Meinl configuration into Obscura's second album before leaving the band in 2014 to co-found Alkaloid and switching to a DW Collector's Series kit.
+
+### Return to Obscura & Alkaloid's Numen (2020–present)
+
+- **Kit:** DW Collectors Series — unchanged configuration carried over from the Alkaloid years
+- **Snare:** DW Collectors 14"x5.5" Maple
+- **Cymbals:** Meinl Byzance Series — same configuration
+- **Notable:** Rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021) for Nuclear Blast, while continuing Alkaloid in parallel with "Numen" (2023). He now balances both bands on an unchanged DW Collectors / Meinl Byzance rig.
 
 **Price Evolution:**
 - 2008: $7,800 (Co-founds Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
@@ -1208,14 +1209,14 @@ Hellhammer's 1994 setup behind Mayhem's De Mysteriis Dom Sathanas — the benchm
 ### Ordo Ad Chao Era (2007)
 
 - **Kit:** Sonor SQ2 Heavy Beech (continued)
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x6.5" (continued)
+- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x5.5" (continued)
 - **Cymbals:** Paiste RUDE Series (continued)
 - **Notable:** Mayhem's Ordo Ad Chao (2007), recorded without a bassist, is among Hellhammer's most demanding studio performances — the drums and guitars alone carry the structural weight of the record.
 
 ### Daemon Era (2014–present)
 
 - **Kit:** Sonor SQ2 Heavy Beech (confirmed current configuration) — flagship beech shells, dual 22" kick configuration
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x6.5" (continued)
+- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x5.5" (continued)
 - **Cymbals:** Paiste RUDE hi-hats (14"), RUDE crashes (18", 19"), RUDE ride (20"), RUDE china (18")
 - **Notable:** Esoteric Warfare (2014) and Daemon (2019) balance Mayhem's black metal identity with unexpected melodic range. Hellhammer's full Paiste RUDE cymbal setup remains confirmed as his current configuration, and he remains famous for playing barefoot, citing direct tactile feedback through the pedal as essential to his tempo accuracy above 200 BPM.
 
@@ -1262,7 +1263,7 @@ Igor Cavalera's gear journey from Belo Horizonte's underground metal scene to Pe
 
 - **Kit:** Pearl Masters Custom 5-piece — 22"×16" kick, 10"×9" rack, 12"×10" rack, 16"×16" floor
 - **Snare:** Pearl Chrome Steel 14"×6.5", 10-lug
-- **Cymbals:** Sabian AA Series — 14" hi-hats, 16" and 18" crashes, 20" ride, 18" China
+- **Cymbals:** Brand disputed between sources for this era and left unconfirmed pending a corroborating source
 - **Original setup cost (1996):** ~$4,703
 - **Inflation-adjusted to 2026:** ~$9,800
 
@@ -1436,12 +1437,12 @@ Jay Weinberg's 2014 setup marked his arrival as Slipknot's drummer #1 — an SJC
 - **Cymbals:** Zildjian K Custom Series
 - **Notable:** Switched from Pearl to SJC Custom Drums and upgraded to the darker Zildjian K Custom series for We Are Not Your Kind (2019), Slipknot's first #1 album on the Billboard 200.
 
-### Current Era — Suicidal Tendencies
+### Suicidal Tendencies Era (2024–2026)
 
 - **Kit:** SJC Custom Drums (OBEY x ST Collaboration Kit)
 - **Snare:** SJC Jay Weinberg "The Crucible" 14"x6.5" 48-ply brass
 - **Cymbals:** Zildjian — 14" A New Beat Hi-Hats, 18"/19" A Custom Crashes, 21" K Custom Ride, 19" K China, 7" FX Break Bell
-- **Notable:** Weinberg's verified current setup carries the SJC Custom Drums platform he built during Slipknot's final era into his 2023 arrival at Suicidal Tendencies, touring on Metallica's M72 World Stadium Tour.
+- **Notable:** Weinberg carried the SJC Custom Drums platform he built during Slipknot's final era into his Suicidal Tendencies tenure (2024-2026), touring on Metallica's M72 World Stadium Tour.
 
 **Price Evolution:**
 - 2014: $6,260 (Original Purchase) — Joins Slipknot, .5: The Gray Chapter recording — SJC Custom Drums endorsement (held since 2009) carries into the Slipknot era
@@ -1469,10 +1470,10 @@ Jimmy DeGrasso's 2001 setup behind Megadeth's The World Needs a Hero — recorde
 ### The World Needs a Hero Era (2001)
 
 - **Kit:** Pearl Masters Maple Complete — professional maple shell pack (representative model); 22" bass drum, 10"/12" rack toms, 16" floor tom
-- **Snare:** Pearl Free-Floating Steel 14"x6.5" — free-floating lugs
+- **Snare:** Pearl steel/brass snare (pre-signature), 14" standard configuration — specific model not independently documented for this era
 - **Cymbals:** Sabian AA Series — 14" AA hi-hats, 16"/18" AA crash, 20" AA ride, 18" AA china
-- **Original setup cost (2001):** ~$4,671
-- **Inflation-adjusted to 2026:** ~$8,645
+- **Original setup cost (2001):** ~$3,600
+- **Inflation-adjusted to 2026:** ~$6,700
 
 ### JD1455 Signature Snare Era (2008–present)
 
@@ -1508,15 +1509,18 @@ Jocke Wallgren's 2016 setup from the year he joined Amon Amarth as touring drumm
 - **Cymbals:** Zildjian A Custom & K Custom (signed 2005)
 - **Notable:** Building touring experience with Swedish Viking/folk metal band Valkyria ahead of joining Amon Amarth in 2016.
 
-### Berserker Era (2019)
+### Joining Amon Amarth Era (2016–2019)
 
-- **Kit:** Pearl Reference Pure (same configuration)
-- **Cymbals:** Zildjian A Custom & K Custom (same configuration)
-- **Notable:** Wallgren continued with the Pearl Demon Drive double pedal through Berserker (2019), which demanded both extended blast-beat passages and the band's signature gallop, keeping the same Pearl / Zildjian core.
+- **Kit:** Pearl Reference Pure — 22"x18" bass drums (x2), 10"/12" rack toms, 16"/18" floor toms (multi-core maple/birch shell pack)
+- **Snare:** Pearl (specific model not independently verified)
+- **Cymbals:** Zildjian A Custom & K Custom — 14" A Custom hi-hats, 18" & 19" A Custom crashes, 21" K Custom ride
+- **Original setup cost (2016):** ~$5,200
+- **Inflation-adjusted to 2026:** ~$6,800
 
-### The Great Heathen Army Era (2022–present)
+### The Great Heathen Army Era (2020–present)
 
 - **Kit:** Pearl Reference Pure (fully evolved touring configuration)
+- **Snare:** Pearl (specific model not independently verified)
 - **Cymbals:** Zildjian A Custom & K Custom full setup
 - **Notable:** The Great Heathen Army, nominated for a 2023 Grammis Award, represents Wallgren's most refined performance — a step back toward Amon Amarth's melodic death metal origins built on the same gear foundation since 2016.
 
@@ -1591,8 +1595,8 @@ John Longstreth's setup around Origin's Chaosmos (2022) documents the rig behind
 
 - **Kit:** Pearl (shell series not independently documented) — unconfirmed, representative pricing only; shell sizes and finish not publicly documented
 - **Cymbals:** Meinl Classics Custom Dark + Generation X Trash Hat — 8" Dark Splash, 14" Dark Hi-Hats, 18" Dark China, 12"/14" Trash Hat
-- **Original setup cost (2022):** ~$4,273
-- **Inflation-adjusted to 2026:** ~$4,784
+- **Original setup cost (2022):** ~$4,100
+- **Inflation-adjusted to 2026:** ~$4,600
 - **Notable:** His Meinl Classics Custom Dark cymbal setup and Scorpion Percussion "Wee Heavy" signature drumsticks are itemized directly on each brand's own artist page, alongside ACD Unlimited bass drum pedals and FootBlaster triggers built for sustained high-speed blast-beat endurance. Longstreth is also an endorsed Pearl Drums artist, though Pearl's own artist specification page blocks automated access, so exact shell sizes are omitted rather than guessed.
 
 **Price Evolution:**
@@ -1709,7 +1713,7 @@ Kevin Talley's 2000 setup behind Dying Fetus's Destroy the Opposition shows how 
 ### Current Setup (2020s)
 
 - **Kit:** Pearl Masters Custom / Reference Series
-- **Snare:** Pearl Masters 14"x5.5" Maple
+- **Snare:** Pearl steel snare 14"x6.5"
 - **Cymbals:** Sabian AAX Series — 14" Stage hi-hats, 17"/18" X-Plosion crashes, 20" Stage ride
 - **Notable:** Talley carried the same Pearl/Sabian/Pearl Eliminator combination through Misery Index's Retaliate (2003) and Discordia (2006) and Dying Fetus's War of Attrition (2007), only upgrading construction tier — not brand category — when he settled on his current Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator rig.
 
@@ -1954,18 +1958,18 @@ Matt Garstka's 2014 debut with Animals as Leaders on The Joy of Motion introduce
 
 Matt Greiner's 2011 Leveler-era configuration represents the technical and financial apex of his documented gear evolution with August Burns Red. When ABR formed in Lancaster, Pennsylvania in 2003, Greiner was playing standard mid-range equipment — the kind of Pearl Export shell pack that serves thousands of aspiring metal drummers.
 
-### Founding Era (2003–2004)
+### Messengers Era (2003–2008)
 
-- **Kit:** Pearl Export — standard 5-piece; 22" kick, 12" rack, 14" floor
-- **Snare:** Pearl Steel 14"×5.5"
-- **Cymbals:** Entry-level Sabian B8 Series
-- **Original setup cost (2003):** ~$900
-- **Inflation-adjusted to 2026:** ~$1,600
+- **Kit:** Pearl Export/Vision Series — maple/poplar hybrid shells; 22" kick, 10"/12"/14"/16" toms
+- **Snare:** Pearl Export/Vision Steel Snare 14"×5.5"
+- **Cymbals:** Meinl (developing endorsement) — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
+- **Original setup cost (2003):** ~$4,500
+- **Inflation-adjusted to 2026:** ~$7,000
 
 ### Leveler Era (2011)
 
-- **Kit:** Pearl Reference — flagship 5-piece; 22"×18" kick, 10"×8" rack, 12"×9" rack, 16"×16" floor
-- **Snare:** Pearl Reference 14"×5" maple/birch hybrid
+- **Kit:** Pearl Reference Series — flagship 5-piece; maple/birch hybrid shells, 22" kick, 10"/12"/14"/16" toms
+- **Snare:** Pearl Reference 14"×6.5"
 - **Cymbals:** Meinl Byzance Traditional — 14" hi-hats, 16" thin crash, 18" medium crash, 20" ride, 18" China
 - **Original setup cost (2011):** ~$8,632
 - **Inflation-adjusted to 2026:** ~$12,600
@@ -2044,7 +2048,7 @@ Matt Halpern's 2016 setup behind Periphery III: Select Difficulty captures the m
 
 ## Mike Mangini — Dream Theater
 
-**Active:** 2010–present | **Iconic era:** A Dramatic Turn of Events (2011)
+**Active:** 2010–2023 (Dream Theater); 2026–present (Godsmack, touring) | **Iconic era:** A Dramatic Turn of Events (2011)
 
 Mike Mangini's 2011 setup marks one of the most consequential drum-chair transitions in progressive metal. When Mangini won the highly publicized audition to replace founding member Mike Portnoy in 2010, he inherited a fanbase that studies drum performances note-by-note — and he answered with A Dramatic Turn of Events, an album built entirely around his own technical vocabulary rather than an imitation of his predecessor.
 
@@ -2056,12 +2060,19 @@ Mike Mangini's 2011 setup marks one of the most consequential drum-chair transit
 - **Original setup cost (2011):** ~$12,356
 - **Inflation-adjusted to 2026:** ~$17,999
 
-### Distance Over Time / A View from the Top of the World Era (2019–present)
+### Distance Over Time / A View from the Top of the World Era (2017–2021)
 
-- **Kit:** Pearl Reference Pure — hybrid maple shell pack
-- **Snare:** Pearl Reference Brass Snare (14"x5" and 14"x6.5" options)
-- **Cymbals:** Sabian HHX/AAX Series — 14" HHX Evolution Hi-Hats, 17"/18"/19" Evolution Crashes, 21" HHX Raw Bell Dry Ride, 18" AAX Chinese, 10" AAX Splash
-- **Notable:** Starting with Distance Over Time (2019), Mangini switched his shells to Pearl Reference Pure; the Sabian HHX/AAX cymbals and Pearl Eliminator Redline hardware he'd used since joining the band in 2011 carried through unchanged. The same rig continued through A View from the Top of the World (2021), with a Roland SPD-SX added for hybrid acoustic/electronic work.
+- **Kit:** Pearl Reference Pure — 100% maple shell pack; single 22" bass drum, four rack toms (8"–13"), two floor toms (16"x14", 16"x16")
+- **Snare:** Pearl Reference Snare 14"x6.5" — maple shell
+- **Cymbals:** Sabian HHX/AAX Series — 14" HHX Evolution Hi-Hats, 16"–19" Evolution Crashes, 21" HHX Evolution Ride, 18" AAX Chinese, 10" AAX Splash
+- **Notable:** Starting with Distance Over Time (2019), Mangini switched his shells to 100% maple Pearl Reference Pure; the Sabian HHX/AAX cymbals and Pearl Eliminator Redline hardware he'd used since joining the band in 2011 carried through unchanged. The same rig continued through A View from the Top of the World (2021), Dream Theater's first fully self-produced album.
+
+### Final Dream Theater Era (2021–2023)
+
+- **Kit:** Pearl Reference Series — maple shells, extended configuration
+- **Snare:** Pearl Reference Brass 14"x5" & 14"x6.5" — dual brass snare setup
+- **Cymbals:** Sabian HHX/AAX Series — 14" HHX Evolution Hi-Hats, 17"/18"/19" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride
+- **Notable:** Mangini's final documented Dream Theater configuration moved to the broader Pearl Reference Series, running dual 14"x5" and 14"x6.5" Pearl Reference Brass snares for tonal variety, with his Sabian HHX/AAX arsenal refined around a 21" HHX Raw Bell Dry Ride. In 2023, Mike Portnoy rejoined Dream Theater, ending Mangini's thirteen-year run as the band's drummer. Mangini re-emerged in June 2026 as Godsmack's touring drummer, replacing Wade Murff; no verified details of a Godsmack-specific gear setup have been published yet.
 
 **Price Evolution:**
 - 2010: $10,500 (Joins Dream Theater) — Wins publicized audition to replace Mike Portnoy; assembles Pearl/Sabian/Pearl-hardware rig
@@ -2179,27 +2190,27 @@ Mikkey Dee's 1993 setup behind Motörhead's Bastards — his studio debut with t
 
 Morgan Ågren's 2012 setup behind the Devin Townsend Project's Epicloud captures the gear behind one of progressive drumming's most credentialed figures — personally selected by Frank Zappa to sit in with his band for one Stockholm concert at just 20 years old in 1988, an endorsement Zappa rarely extended lightly.
 
-### Zappa Guest Appearance / Early Mats/Morgan Era (1988–1998)
+### Self-Taught Prodigy / Umeå Underground Era (1981–1989)
 
-- **Kit:** Early professional kit (pre-2012 brand not publicly documented)
-- **Snare:** Standard maple snare
-- **Cymbals:** Paiste — developing relationship established 1988
-- **Notable:** Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981 in Umeå, Sweden, and was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 at just 20 years old — one of the most credible validation stamps available in technically demanding music. His Paiste cymbal relationship, Vic Firth stick endorsement, and Remo head setup all date to this same period.
+- **Kit:** No documented drum or cymbal brand endorsement during this self-taught period
+- **Inflation-adjusted to 2026:** ~$8,500
+- **Notable:** Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981 in Umeå, Sweden, at just 14 years old, and was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 at age 20 — one of the most credible validation stamps available in technically demanding music. No drum, snare, cymbal, or pedal brand is publicly documented for this self-taught period.
 
 ### International Recognition Era (1998–2006)
 
-- **Kit:** Pre-2012 brand not publicly documented
-- **Snare:** Standard maple snare
-- **Cymbals:** Paiste Signature / 2002 Series — 14" hi-hats, 16"/18"/19" crashes, 22" ride, 18" 2002 China
-- **Original setup cost (2001):** ~$11,448
-- **Inflation-adjusted to 2026:** ~$21,177
+- **Kit:** Pre-Sonor kit — brand not publicly documented
+- **Snare:** Pre-Sonor snare — brand not publicly documented
+- **Cymbals:** Paiste Signature Series — 13" hi-hats, 16"/18"/19" crashes, 21" ride, 18" China
+- **Inflation-adjusted to 2026:** ~$20,000
+- **Notable:** Ågren's international profile grew substantially through collaborations with John Zorn and avant-garde label recordings, including the Mats/Morgan Band's Thanks for the Swans (2001). He also joined Swedish progressive rock band Kaipa in 2002, a tenure running through 2005. The specific drum, snare, and pedal brand remains not publicly documented through this era.
 
-### Devin Townsend Project / Sonor Era (2012–present)
+### Modern Era (2015–present)
 
 - **Kit:** Sonor SQ2 Beech — 22" kick, 8"/10"/12"/14"/16" toms
-- **Snare:** Sonor Designer 14"x6.5" Maple
-- **Cymbals:** Paiste Signature / 2002 Series
-- **Notable:** Devin Townsend specifically sought Ågren for the Devin Townsend Project's Epicloud (2012), recognizing his ability to navigate odd-time signatures and metric modulations without losing feel. He settled into the Sonor SQ2 Beech custom shell configuration and Sonor Giant Step double pedal around this time, carrying his existing Paiste Signature/2002 Series cymbals, Vic Firth sticks, and Remo heads forward into "Z²" (2014) and "Transcendence" (2016), while remaining active with the Mats/Morgan Band.
+- **Snare:** Sonor SQ2 Beech 14"x5" + secondary piccolo
+- **Cymbals:** Paiste Signature / 2002 Series mix
+- **Inflation-adjusted to 2026:** ~$25,000
+- **Notable:** Ågren closed out his Devin Townsend Project tenure with Transcendence (2016), bringing that four-year run (2012–2016) to an end. He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band and taking on an increasing range of special collaborative projects, with a two-snare configuration (shallow SQ2 beech + piccolo) and a multi-implement stick/brush/mallet approach defining his current setup.
 
 **Price Evolution:**
 - 1988: $1,500 (Zappa Guest Appearance) — Selected by Frank Zappa to sit in with his band for one Stockholm concert at age 20, playing a modest professional kit
@@ -2224,24 +2235,24 @@ Navene Koperweis's 2012 setup behind Animals as Leaders' Weightless touring cycl
 
 ### Animals as Leaders Era (2009-2012)
 
-- **Kit:** Tama Birch Silverstar
+- **Kit:** Various touring/session kits (no single fixed brand documented)
 - **Snare:** Not independently documented for this era
 - **Cymbals:** Meinl Byzance (standard series; signed with Meinl in 2010 — cymbal brand before 2010 not documented)
-- **Notable:** Koperweis joined Animals as Leaders in 2009, though the band's self-titled debut (2009) had programmed drums (primarily by engineer Misha Mansoor), not performed by him. He played drums on the band's breakthrough "Weightless" (2011). No stick or drumhead brand from this era is publicly documented; his DW/Meinl Byzance Extra Dry/Vic Firth/Evans rig did not begin until 2015, after he had left the band.
+- **Notable:** Koperweis joined Animals as Leaders in 2009, though the band's self-titled debut (2009) had programmed drums (primarily by engineer Misha Mansoor), not performed by him. He played drums on the band's breakthrough "Weightless" (2011) on undocumented-brand drums and hardware. No single fixed drum or pedal brand from this era is publicly documented; his DW/Meinl Byzance Extra Dry/Evans rig did not begin until 2015, after he had left the band — but Vic Firth, Meinl, and his signature stick model trace back to this era.
 
 ### Post-Animals as Leaders / Entheos Formation (2012-2015)
 
-- **Kit:** Tama Birch Silverstar (unchanged)
+- **Kit:** No single fixed brand documented (unchanged from the Animals as Leaders era)
 - **Snare:** Not independently documented for this era
 - **Cymbals:** Meinl Byzance (unchanged)
-- **Notable:** Koperweis left Animals as Leaders in March 2012, replaced by Matt Garstka, and continued on the same Tama Birch Silverstar / Meinl Byzance rig into Entheos, the progressive metal project he formed afterward. He was still playing the Tama Birch Silverstar kit on Entheos' debut EP "Primal" (2015), shortly before switching to DW.
+- **Notable:** Koperweis left Animals as Leaders in March 2012, replaced by Matt Garstka, and continued without a fixed drum or pedal brand into Entheos, the progressive metal project he formed afterward, keeping his Meinl Byzance cymbals and Vic Firth sticks unchanged.
 
 ### DW / Meinl Byzance Extra Dry Era (2015–present)
 
-- **Kit:** DW Performance Series — signed with DW in 2015, moving on from the Tama Birch Silverstar used on Entheos' "Primal" EP (2015)
+- **Kit:** DW Performance Series — signed with DW in 2015 as his session career expanded with Entheos
 - **Snare:** DW Performance 14"x6.5" Steel
 - **Cymbals:** Meinl Byzance Extra Dry Series — switched from standard Meinl Byzance in 2015 for its fast decay and controlled sustain in Entheos' tight djent riffing
-- **Notable:** 2015 marked the full unification of Koperweis's gear under DW, Meinl, Vic Firth, and Evans as his session career expanded with Entheos, replacing the Tama/Meinl-Byzance-standard rig he'd played since his Animals as Leaders days.
+- **Notable:** 2015 marked the full unification of Koperweis's gear under DW (drums, hardware), Meinl Byzance Extra Dry (cymbals), and Evans (heads) as his session career expanded with Entheos, replacing the undocumented-brand touring rig he'd played since his Animals as Leaders days. Vic Firth sticks carried over unchanged.
 
 **Price Evolution:**
 - 2012: $5,828 (Original Purchase) — Weightless touring cycle — full Tama Birch Silverstar / Meinl Byzance rig documented
@@ -2268,14 +2279,14 @@ Nick Augusto's 2011 setup behind Trivium's In Waves marked his first full album 
 ### Joined Trivium (2010)
 
 - **Kit:** Pearl Reference Pure — developing endorsement
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series
 - **Notable:** Augusto joined Trivium as their drum technician before stepping in as a fill-in drummer after Travis Smith went on hiatus mid-tour.
 
 ### In Waves Era (2011)
 
 - **Kit:** Pearl Reference Pure — double-bass 6-piece, 22"x18" kick (×2), 10"x8" rack, 12"x9" rack, 16"x16" floor, 18"x16" floor — maple/birch hybrid shells
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series — 14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China
 - **Original setup cost (2011):** ~$9,654
 - **Inflation-adjusted to 2026:** ~$14,062
@@ -2283,7 +2294,7 @@ Nick Augusto's 2011 setup behind Trivium's In Waves marked his first full album 
 ### Vengeance Falls Era (2013)
 
 - **Kit:** Pearl Reference Pure (same rig)
-- **Snare:** Pearl Reference 14"x6.5" Brass
+- **Snare:** Pearl snare (specific model not independently verified)
 - **Cymbals:** Sabian AAX Series (same configuration)
 - **Notable:** Augusto carried the same Pearl/Sabian/Evans configuration into his second and final studio album with Trivium before departing in 2014.
 
@@ -2315,8 +2326,8 @@ Nick Barker's 2003 setup behind Dimmu Borgir's Death Cult Armageddon — his fin
 - **Kit:** Sonor — shell material, dimensions, and finish not publicly documented
 - **Snare:** Not publicly documented — no snare brand or model is itemized for Barker in this era
 - **Cymbals:** Not publicly documented — no cymbal brand endorsement is itemized for Barker in this era
-- **Original setup cost (2003):** ~$6,400
-- **Inflation-adjusted to 2026:** ~$11,395
+- **Original setup cost (2003):** ~$2,900
+- **Inflation-adjusted to 2026:** ~$6,100
 
 **Price Evolution:**
 - 1999: $3,000 (Joins Dimmu Borgir) — Departs Cradle of Filth and joins Norwegian symphonic black metal band Dimmu Borgir, continuing on Sonor
@@ -2383,14 +2394,14 @@ Nicko McBrain's brief but commercially visible association with Pearl Drums coin
 ### Pre-Maiden Career (1970s–1981)
 
 - **Kit:** Various professional kits — Ludwig and Premier during early touring years
-- **Cymbals:** Zildjian A Series
+- **Cymbals:** Not verified for this pre-endorsement period
 - **Notable:** McBrain developed his style through extensive touring with French rock act Trust and the Steve Hackett Band before joining Maiden. His jazz training — rare in the NWOBHM world — gave him a right-hand-led ride cymbal technique that became his signature.
 
 ### No Prayer for the Dying / Fear of the Dark Era (1990–1992)
 
 - **Kit:** Yamaha Recording Custom — same kit adopted in 1985
 - **Snare:** Premier 2000 14"×6.5" (continued)
-- **Cymbals:** Zildjian A Series — expanded, included additional splash cymbals
+- **Cymbals:** Paiste 2002 Series — expanded, included additional splash cymbals
 - **Original setup cost (1990):** ~$5,200
 - **Inflation-adjusted to 2026:** ~$13,100
 
@@ -2398,7 +2409,7 @@ Nicko McBrain's brief but commercially visible association with Pearl Drums coin
 
 - **Kit:** British Drum Co. — McBrain's current drum brand since 2019
 - **Snare:** Sonor Nicko McBrain Signature 14"×6.5" — retained from the Sonor era within the new British Drum Co. kit
-- **Cymbals:** Zildjian A Custom (continued)
+- **Cymbals:** Paiste 2002 & Signature Series (continued)
 - **Original setup cost (2019):** ~$11,000
 - **Inflation-adjusted to 2026:** ~$12,500
 
@@ -2432,7 +2443,7 @@ Paul Bostaph's 2015 setup behind Slayer's Repentless — the band's twelfth and 
 - **Kit:** Tama Artstar II — birch shells, double 22"x18" bass drums
 - **Snare:** Tama Artstar Steel Snare, 14"x6.5"
 - **Cymbals:** Paiste RUDE series — 14" hi-hats, 17"/19" Wild Crashes, 20" ride, 18" china
-- **Notable:** Bostaph's first Slayer studio album, debuting at #8 on the Billboard 200 — Slayer's highest chart position to that point. Reverted the band's gear from Dave Lombardo's late-era Pearl/Zildjian setup back to Tama and introduced the Paiste RUDE cymbals that would define most of Bostaph's career.
+- **Notable:** Bostaph's first Slayer studio album, debuting at #8 on the Billboard 200 — Slayer's highest chart position to that point. Reverted the band's gear from Dave Lombardo's late-era Pearl/Zildjian setup back to Tama and introduced the Paiste RUDE cymbals that would define most of Bostaph's career. Bostaph played this same Tama/Paiste setup on the Undisputed Attitude covers album (1996), his second Slayer studio credit.
 
 ### God Hates Us All Era (2001)
 
@@ -2483,7 +2494,7 @@ Paul Mazurkiewicz's 1992 Cannibal Corpse setup — the kit behind Tomb of the Mu
 ### Kill / Evisceration Plague Era (2006–2009)
 
 - **Kit:** Pearl Reference — flagship Pearl series; 22"×18" kick, 10"×8" and 12"×9" rack toms, 14"×14" and 16"×16" floor toms
-- **Snare:** Pearl Free-Floating Steel 14"×5.5"
+- **Snare:** Pearl Free-Floating Steel 14"×6.5"
 - **Cymbals:** Meinl Byzance Series — upgrade from Classics Custom; brighter, faster response
 - **Notable:** By the Kill (2006) era, Mazurkiewicz had adopted a double-kick setup and upgraded to Pearl Reference — one of Pearl's flagship shell packs. The Meinl Byzance upgrade delivered faster crash response compared to the Classics Custom series, matching the technical demands of Cannibal Corpse's increasingly precise studio productions. His Pearl Eliminator double pedal transition enabled the burst double-bass patterns that became more prominent across this period.
 
@@ -2572,17 +2583,15 @@ Ray Luzier's 2010 DW Collector's Series setup from Korn III: Remember Who You Ar
 
 ### The Path of Totality / Paradigm Shift Era (2011–2013)
 
-- **Kit:** DW Collector's Series Maple/Mahogany — same core kit, updated custom finishes for each album cycle
-- **Snare:** DW Collector's Series 14"x6.5" Aluminum
-- **Cymbals:** Paiste 2002 Series (core) + Paiste Signature series (selected pieces)
 - **Original setup cost (2013):** ~$9,800
 - **Inflation-adjusted to 2026:** ~$13,200
+- **Notable:** The Path of Totality (dubstep fusion) continued Luzier's DW Collector's/Paiste rig from Korn III. By The Paradigm Shift (2013) — a heavier return to form alongside Brian "Head" Welch's rejoining the band — Luzier had switched to a Pearl Reference Maple kit, Pearl Reference brass snare, and Sabian AAX cymbals, the pairing that has defined his sound ever since, while keeping his DW 9002D double pedal.
 
 ### Serenity of Suffering / The Nothing Era (2016–2019)
 
-- **Kit:** DW Collector's Series Maple — updated to pure maple shells from hybrid, expanded configuration
-- **Snare:** DW Collector's Series 14"x6.5" Maple
-- **Cymbals:** Paiste 2002 and Signature (mixed — larger crash coverage for arena-level projection)
+- **Kit:** Pearl Reference Maple (continued) — same core kit established on The Paradigm Shift, expanded configuration for arena touring
+- **Snare:** Pearl Reference 14"x6.5" Brass (continued)
+- **Cymbals:** Sabian AAX Series (continued) — larger crash coverage for arena-level projection
 - **Original setup cost (2016):** ~$11,000
 - **Inflation-adjusted to 2026:** ~$15,000
 
@@ -2611,13 +2620,21 @@ Ray Luzier's 2010 DW Collector's Series setup from Korn III: Remember Who You Ar
 
 Raymond Herrera's 1995 setup behind Fear Factory's Demanufacture pioneered a template that industrial and groove metal drummers still study today: a fully acoustic Tama Starclassic kit fitted end-to-end with ddrum and Roland electronic triggers.
 
-### Demanufacture Era (1994–1997, Fear Factory)
+### Soul of a New Machine Era (1990–1994, Fear Factory)
+
+- **Kit:** Pearl Export Series — maple/poplar shells; 22" kick, 12"/13"/16" toms
+- **Snare:** Pearl Custom 14"x6.5", steel shell
+- **Cymbals:** Zildjian A Custom Series — 14" hi-hats, 16"/18" crashes, 20" ride
+- **Original setup cost (1990):** ~$4,500
+- **Inflation-adjusted to 2026:** ~$9,500
+
+### Demanufacture / Obsolete Era (1995–2001, Fear Factory)
 
 - **Kit:** Tama Starclassic — maple shell pack; 22"x18" bass drum (x2, double kick, each fitted with a ddrum trigger), 10"/12" rack toms (triggered), 16"/18" floor toms (triggered)
 - **Snare:** Tama 14"x6.5" Brass, fitted with a ddrum trigger sensor
 - **Cymbals:** Zildjian Z Custom Series — 14" hi-hats, 16"/18" crashes, 20" ride, Z Custom china
-- **Original setup cost (1995):** ~$5,202
-- **Inflation-adjusted to 2026:** ~$11,182
+- **Original setup cost (1995):** ~$9,500
+- **Inflation-adjusted to 2026:** ~$18,000
 
 ### Final Setup (Archetype/Transgression era, through 2006 departure)
 
@@ -2742,7 +2759,7 @@ Scott Travis's 1990 Painkiller-era setup marks one of the most consequential gea
 - **Snare:** Tama Artstar II Steel 14"x6.5", die-cast hoops
 - **Cymbals:** Paiste Signature / 2002 Series — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
 - **Original setup cost (1990):** ~$4,200
-- **Inflation-adjusted to 2026:** ~$10,527
+- **Inflation-adjusted to 2026:** ~$9,700
 
 ### Pearl Reference Era (2000–2018)
 
@@ -2868,20 +2885,20 @@ Shannon Larkin's 2002 setup marked his arrival in Godsmack after more than a dec
 
 Tim Yeung's 2005 setup, assembled after signing with Tama and Sabian, documents one of technical death metal's fastest and most cited drum rigs — a Tama Starclassic Bubinga kit, Sabian AAX cymbals, and a Tama Speed Cobra double bass pedal assembled to sustain extreme blast-beat tempos without the technique degrading over a full set.
 
-### Tama/Sabian Signing Era (2005–2010, Hate Eternal / Divine Heresy)
+### Divine Heresy Era (2006–2010)
 
-- **Kit:** Tama Starclassic Bubinga — bubinga shell pack, established Hate Eternal configuration; 22"x18" bass drum (x2, double kick), 10"x8"/12"x9" rack toms, 16"x14"/18"x16" floor toms
-- **Snare:** Pearl steel snare 14"x6.5", bright tuning
+- **Kit:** Tama Starclassic Bubinga — bubinga shell pack, established Divine Heresy configuration; 22"x18" bass drum (x2, double kick), 10"x8"/12"x9" rack toms, 16"x14"/18"x16" floor toms
+- **Snare:** Tama Starclassic Bubinga 14"x6.5", bright tuning
 - **Cymbals:** Sabian AAX Series — 14" AAX hi-hats, 16"/18" AAX crashes, 20" HHX ride, 18" AAX china
-- **Original setup cost (2005):** ~$4,377
-- **Inflation-adjusted to 2026:** ~$7,342
+- **Original setup cost (2006):** ~$3,500
+- **Inflation-adjusted to 2026:** ~$4,800
 
 ### Current Setup (Morbid Angel era, 2011–present)
 
 - **Kit:** Tama Starclassic Bubinga
 - **Snare:** Tama S.L.P. Big Black Steel 14"x6.5"
 - **Cymbals:** Sabian AAX & HHX Series — 14" AAX Stage hi-hats, 18"/19" AAX X-Plosion crashes, 21" HHX Raw Bell Dry ride
-- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011) and returned the band to classic death metal form on Kingdoms Disdained (2017), carrying the same Tama Starclassic Bubinga/Sabian rig established in 2005 throughout.
+- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011) and returned the band to classic death metal form on Kingdoms Disdained (2017), carrying the same Tama Starclassic Bubinga/Sabian rig established in 2006 throughout.
 
 **Price Evolution:**
 - 1999: $3,200 (Conquering the Throne era) — Hate Eternal debut — Yeung's recording debut and technical death metal breakout
@@ -2999,19 +3016,19 @@ Vinnie Paul Abbott's 1990 Cowboys from Hell setup — the kit that launched Pant
 ### Cowboys from Hell / Vulgar Display of Power / Far Beyond Driven Era (1990–1996)
 
 - **Kit:** Tama — signed with Tama during Pantera's major-label breakthrough on Cowboys from Hell
-- **Cymbals:** Sabian AA / AAX Series
+- **Cymbals:** Sabian (brand per secondary sources; specific AA/AAX models unverified)
 - **Notable:** Cowboys from Hell (Atco, 1990) discarded Pantera's earlier glam image and established groove metal as a genre — Vinnie Paul's locked-in pocket drumming on tracks like "Domination," "Cemetery Gates," and "Primal Concrete Sledge" set the template that an entire decade of heavy music would follow. He continued on Tama through Vulgar Display of Power (1992) and Far Beyond Driven (1994), which debuted at #1 on the Billboard 200 — the first album this extreme-leaning to do so.
 
 ### The Great Southern Trendkill / Reinventing the Steel / Damageplan Era (1996–2008)
 
 - **Kit:** Pearl — moved to Pearl drums, spanning The Great Southern Trendkill and Reinventing the Steel
-- **Cymbals:** Sabian AA / AAX Series (unchanged)
+- **Cymbals:** Sabian (brand per secondary sources; specific AA/AAX models unverified)
 - **Notable:** Vinnie Paul recorded Pantera's final two studio albums, The Great Southern Trendkill (1996) and Reinventing the Steel (2000), on Pearl drums. After Pantera's 2003 breakup, he and his brother Dimebag Darrell formed Damageplan, releasing New Found Power (2004) on the same Pearl setup before Dimebag was murdered on stage on December 8, 2004, ending the band.
 
 ### Hellyeah Era (2008–2018)
 
 - **Kit:** ddrum Vinnie Paul Signature Series — signed with ddrum, who developed his Signature Series kit and snare for Hellyeah; his final and longest-running endorsement
-- **Cymbals:** Sabian AA / AAX Series (unchanged)
+- **Cymbals:** Sabian (brand per secondary sources; specific AA/AAX models unverified)
 - **Notable:** Vinnie Paul formed Hellyeah in 2006 and signed with ddrum in 2008, who built his Vinnie Paul Signature Series kit — his definitive and final setup. He continued with ddrum, Evans, and Sabian through Hellyeah's run until his passing on June 22, 2018.
 
 **Price Evolution:**

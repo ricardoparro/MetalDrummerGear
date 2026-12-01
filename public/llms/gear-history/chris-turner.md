@@ -19,7 +19,8 @@
 - **Pedal:** Standard single pedal
 - **Sticks:** Not publicly documented (standard hickory sticks, varied by gig)
 - **Heads:** Evans standard
-- **Estimated cost (2010):** ~$800
+- **Estimated cost (2010):** ~$1,500
+- **Inflation-adjusted to 2026:** ~$2,100
 - **Notable:** Turner founded Oceans Ate Alaska in Birmingham, UK as a teenager, developing the hand-foot independence that would define his technically compositional style.
 
 ### Hikari Era (2017)
@@ -30,8 +31,8 @@
 - **Pedal:** Standard double pedal (predates his Tama Speed Cobra 910 endorsement)
 - **Sticks:** Vic Firth American Classic 5A
 - **Heads:** Evans G2 Clear (toms), Genera HD Dry (snare), EMAD (kick)
-- **Original setup cost (2017):** ~$5,042
-- **Inflation-adjusted to 2026:** ~$6,739
+- **Original setup cost (2017):** ~$3,800
+- **Inflation-adjusted to 2026:** ~$4,900
 - **Notable:** Hikari (2017) brought Turner's technically sophisticated, compositional drumming to a global audience through viral playthrough videos of tracks like "Escapist" and "Hansha." The Starclassic Maple/Birch's hybrid shell construction and the Byzance Extra Dry cymbals' short, focused decay gave his polyrhythmic patterns and precise accent placement the clarity progressive metalcore demanded.
 
 ### Disparity Era (2022–present)
@@ -42,7 +43,8 @@
 - **Pedal:** Tama Speed Cobra 910 double pedal
 - **Sticks:** Vic Firth American Classic 5A
 - **Heads:** Evans
-- **Estimated cost (current):** ~$6,834
+- **Estimated cost (current):** ~$5,200
+- **Inflation-adjusted to 2026:** ~$5,600
 - **Notable:** Oceans Ate Alaska's most ambitious record, Disparity (2022), integrated mathcore odd-time signatures into the band's progressive metalcore framework. Turner carried the same Starclassic / Byzance / Speed Cobra core through the album's more demanding rhythmic writing but upgraded to a Tama S.L.P. 14x5.5" G-Maple snare, and released the viral drum-playthrough for "Endless Hollow" (2024) on this rig.
 
 ---
@@ -59,7 +61,7 @@
 ## FAQ
 
 **Q: How much does Chris Turner's drum kit cost?**
-A: Chris Turner's 2017 Hikari-era Tama Starclassic Maple/Birch setup cost approximately $5,042. Adjusted for 2026 inflation, that's equivalent to roughly $6,739.
+A: Chris Turner's 2017 Hikari-era Tama Starclassic Maple/Birch setup cost approximately $3,800. Adjusted for 2026 inflation, that's equivalent to roughly $4,900.
 
 **Q: What drums does Chris Turner play?**
 A: Turner plays a Tama Starclassic Maple/Birch kit — a 22" bass drum, 10"/12" rack toms, and a 16" floor tom — paired with a Tama S.L.P. G-Maple 14"x5.5" snare, chosen for the hybrid attack and warmth progressive metalcore's dynamic range requires.

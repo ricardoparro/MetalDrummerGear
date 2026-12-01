@@ -19036,8 +19036,8 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.NEW,
           },
           sticks: {
-            item: 'Vic Firth 5A',
-            details: '16" standard 5A',
+            item: 'Vic Firth American Classic 5B',
+            details: '16" standard 5B',
             notes: 'Standard weight and tip for consistent response — Orbin emphasizes technique over exotic equipment.',
             change: CHANGE_TYPES.NEW,
           },
@@ -19102,7 +19102,7 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Vic Firth 5A',
+            item: 'Vic Firth American Classic 5B',
             details: 'Unchanged',
             notes: 'No change from the previous era.',
             change: null,
@@ -19168,7 +19168,7 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Vic Firth 5A',
+            item: 'Vic Firth American Classic 5B',
             details: 'Unchanged',
             notes: 'No change from the previous era.',
             change: null,

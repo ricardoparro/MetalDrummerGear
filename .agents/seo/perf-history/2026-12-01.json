@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-01T06:04:12.626Z",
+  "byUrl": {
+    "https://metalforge.io/": {
+      "label": "Homepage",
+      "performanceScore": 73,
+      "fcp": 813.27,
+      "lcp": 910.004,
+      "tbt": 1600.5,
+      "cls": 0.01588592840406951,
+      "speedIndex": 3038.448127163654,
+      "totalBytes": 2078276,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854204
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575652
+        }
+      ]
+    },
+    "https://metalforge.io/drummer/lars-ulrich": {
+      "label": "Drummer profile (Lars Ulrich)",
+      "performanceScore": 73,
+      "fcp": 794.285,
+      "lcp": 806.785,
+      "tbt": 1805,
+      "cls": 0,
+      "speedIndex": 2133.6557284237006,
+      "totalBytes": 2380481,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854204
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575679
+        }
+      ]
+    },
+    "https://metalforge.io/drumsticks": {
+      "label": "Drumsticks hub",
+      "performanceScore": 75,
+      "fcp": 823.2860000000001,
+      "lcp": 823.2860000000001,
+      "tbt": 1287.9999999999995,
+      "cls": 0.006200827072220443,
+      "speedIndex": 1502.780814478549,
+      "totalBytes": 3403766,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854232
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575679
+        }
+      ]
+    },
+    "https://metalforge.io/cymbals": {
+      "label": "Cymbals hub",
+      "performanceScore": 74,
+      "fcp": 820.955,
+      "lcp": 835.455,
+      "tbt": 1611,
+      "cls": 0,
+      "speedIndex": 1683.8462291352841,
+      "totalBytes": 4906515,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854259
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575651
+        }
+      ]
+    },
+    "https://metalforge.io/articles/sacrament-drum-setup": {
+      "label": "Album article (Sacrament drum setup)",
+      "performanceScore": 49,
+      "fcp": 803.2470000000001,
+      "lcp": 10668.122499999998,
+      "tbt": 1409.5,
+      "cls": 0,
+      "speedIndex": 2377.7240966606814,
+      "totalBytes": 1890125,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854259
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575652
+        }
+      ]
+    },
+    "https://metalforge.io/lists/best-death-metal-drummers": {
+      "label": "Top-10 list (best death metal drummers)",
+      "performanceScore": 50,
+      "fcp": 787.8195,
+      "lcp": 11862.8195,
+      "tbt": 1285.5,
+      "cls": 0,
+      "speedIndex": 2066.687190900928,
+      "totalBytes": 2075128,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-78864c5149d0dafac449e01dbb78e831.js",
+          "transferSize": 854258
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-d14d6d00d3f842198e7c735a54b2ec8b.js",
+          "transferSize": 575652
+        }
+      ]
+    }
+  }
+}

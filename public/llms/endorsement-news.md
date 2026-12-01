@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-11-23 · 71 drummers tracked · 39 brands
+> Last updated: 2026-12-01 · 71 drummers tracked · 39 brands
 
 ---
 
@@ -856,7 +856,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Aquiles Priester (Angra / W.A.S.P.)
 
-- **1996** (Drums): Signed with Mapex — Built his early Mapex Saturn Series kit during his formative Hangar years, before joining Angra in 2000
+- **1996** (Drums): Signed with Mapex — Built his early Mapex Saturn Series kit during his formative Hangar years, before joining Angra in 2001
 - **1996** (Cymbals): Signed with Sabian — Paired his Mapex kit with Sabian HH/HHX cymbals and an Axis A double pedal prized for its light, fast action
 - **1996** (Hardware/Pedals): Signed with Axis — Axis A double pedal, prized for its light, fast action during his Angra classic era (Rebirth, Temple of Shadows)
 - **2004** (Drumsticks): Signature product: Vic Firth Aquiles Priester Signature — Developed a Vic Firth signature stick during the Angra classic era (Rebirth, Temple of Shadows), balancing power and ghost-note control at high tempos
@@ -1210,4 +1210,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

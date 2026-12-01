@@ -19,8 +19,8 @@
 - **Pedal/Hardware:** Tama / Pearl standard double bass pedal setup — two separate bass drums, independent pedals
 - **Sticks:** Vic Firth / Pro-Mark Standard Hickory
 - **Heads:** Remo Emperor Coated (toms and snare batters)
-- **Original setup cost (1995):** ~$1,506
-- **Inflation-adjusted to 2026:** ~$3,230
+- **Original setup cost (1995):** ~$1,400
+- **Inflation-adjusted to 2026:** ~$2,900
 - **Notable:** Recorded at Studio Fredman with producer Fredrik Nordström, this budget underground rig backed a record that codified the Gothenburg melodic death metal template. The true double-22" bass drum configuration (two separate kick drums, not a double pedal on one) gave tracks like "Blinded by Fear" and "Suicide Nation" their full physical impact, while the high-tension snare and Zildjian A-Series hi-hats and 18" China cut cleanly through the album's dense tremolo-guitar wall.
 
 ### At the Gates Reunion Era (2014)
@@ -45,13 +45,13 @@
 ## FAQ
 
 **Q: What drum kit did Adrian Erlandsson use on At the Gates' Slaughter of the Soul?**
-A: Adrian Erlandsson used a Pearl Export or Studio Fredman house kit — birch/birch-poplar shells with a true double 22" bass drum configuration — paired with a 14"x6" steel/birch snare and Zildjian A-Series cymbals. The setup cost approximately $1,506 in 1995, equivalent to about $3,230 adjusted for 2026 inflation.
+A: Adrian Erlandsson used a Pearl Export or Studio Fredman house kit — birch/birch-poplar shells with a true double 22" bass drum configuration — paired with a 14"x6" steel/birch snare and Zildjian A-Series cymbals. The setup cost approximately $1,400 in 1995, equivalent to about $2,900 adjusted for 2026 inflation.
 
 **Q: What drums does Adrian Erlandsson play now?**
 A: Erlandsson currently plays a Tama Starclassic Bubinga kit paired with Sabian AAX/HHX cymbals and a Monolit Czarcie Kopyto double pedal — the configuration he switched to in 2014 for At the Gates' reunion album "At War with Reality" and carries into At the Gates' reunion-era work today.
 
 **Q: How much does Adrian Erlandsson's drum kit cost?**
-A: Erlandsson's 1995 Pearl Export budget setup cost approximately $1,506 new. His current Tama Starclassic Bubinga configuration would cost around $5,870 new, including Sabian cymbals and hardware.
+A: Erlandsson's 1995 Pearl Export budget setup cost approximately $1,400 new. His current Tama Starclassic Bubinga configuration would cost around $5,870 new, including Sabian cymbals and hardware.
 
 **Q: Why was Adrian Erlandsson's Slaughter of the Soul kit so cheap?**
 A: At the Gates had no budget for premium gear in 1994, and producer Fredrik Nordström's dry, close-miked, aggressively gated production at Studio Fredman did as much sonic work as the instruments themselves — a budget rig that helped define an entire genre's rhythmic vocabulary.

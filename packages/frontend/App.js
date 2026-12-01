@@ -220,13 +220,31 @@ function getAllAlbumArticles() { return _albumArticlesCatalogModule ? Object.val
 function isAlbumArticleSlug(slug) { return !!_albumArticlesCatalogModule?.ALBUM_ARTICLES_META[slug]; }
 function getAlbumArticleMeta(slug) { return _albumArticlesCatalogModule?.ALBUM_ARTICLES_META[slug] || null; }
 
+// Tiny slug->moduleFile index + per-module dynamic-import thunks, split out
+// of the (much heavier) metadata catalog above — issue #11397 (L4 perf:
+// /articles/<slug> still chronic post-#9106/#7149 — score ~49, LCP ~10.7s).
+// loadAlbumArticleBody used to await the full catalog before it could even
+// look up which per-drummer chunk to fetch, serializing two independent
+// network fetches (the bug #10050 already fixed for /lists/<slug>, never
+// applied here). This index is small enough to resolve well before the
+// catalog, so TopListPage can kick off both fetches in parallel.
+let _albumArticlesLoadersModule = null;
+let _albumArticlesLoadersLoadPromise = null;
+const loadAlbumArticlesLoaders = () => import('./data/albumArticles/albumArticlesLoaders.js');
+function preloadAlbumArticlesLoaders() {
+  if (!_albumArticlesLoadersLoadPromise) {
+    _albumArticlesLoadersLoadPromise = loadAlbumArticlesLoaders().then(m => { _albumArticlesLoadersModule = m; return m; });
+  }
+  return _albumArticlesLoadersLoadPromise;
+}
+
 // Full body of a single album article — only the current slug's own
 // per-drummer chunk downloads, never the whole catalog of article bodies.
 async function loadAlbumArticleBody(slug) {
-  const catalog = await preloadAlbumArticles();
-  const meta = catalog.ALBUM_ARTICLES_META[slug];
-  if (!meta) return null;
-  const loader = catalog.ALBUM_ARTICLE_LOADERS[meta.moduleFile];
+  const loaders = await preloadAlbumArticlesLoaders();
+  const moduleFile = loaders.ALBUM_ARTICLE_SLUG_TO_MODULE[slug];
+  if (!moduleFile) return null;
+  const loader = loaders.ALBUM_ARTICLE_LOADERS[moduleFile];
   if (!loader) return null;
   const mod = await loader();
   return (mod.articles || mod.default || {})[slug] || null;
@@ -3176,22 +3194,39 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
       // Issue #9106: paint the header from the already-small
       // albumArticlesCatalog as soon as it resolves, before the per-drummer
       // body chunk also finishes (same progressive-paint pattern as above).
+      // Issue #11397 (still chronic post-#9106, LCP ~10.7s): the body chunk
+      // only started downloading AFTER the metadata catalog resolved,
+      // serializing two independent fetches (the #10050 bug, never fixed
+      // here). loadAlbumArticleBody now resolves its own module via the tiny
+      // albumArticlesLoaders index instead of the full catalog, so kick both
+      // off together and let them race.
       if (isArticleRoute) {
-        await preloadAlbumArticles();
+        const catalogPromise = preloadAlbumArticles();
+        const bodyPromise = loadAlbumArticleBody(listSlug);
+        await catalogPromise;
         const meta = getAlbumArticleMeta(listSlug);
         if (meta) {
           setList(meta);
           setIsAlbumArticle(true);
           setIsLoading(false);
         }
-      }
-
-      const albumArticle = await loadAlbumArticleBody(listSlug);
-      if (albumArticle) {
-        setList(albumArticle);
-        setIsAlbumArticle(true);
-        setIsLoading(false);
-        return;
+        const albumArticle = await bodyPromise;
+        if (albumArticle) {
+          setList(albumArticle);
+          setIsAlbumArticle(true);
+          setIsLoading(false);
+          return;
+        }
+      } else {
+        // /lists/:slug fallback: this slug didn't match a top10 list above,
+        // check whether it's actually an album article (Issue #5582).
+        const albumArticle = await loadAlbumArticleBody(listSlug);
+        if (albumArticle) {
+          setList(albumArticle);
+          setIsAlbumArticle(true);
+          setIsLoading(false);
+          return;
+        }
       }
 
       // Otherwise load from top10Lists

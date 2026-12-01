@@ -29,7 +29,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### DW
 
-- Jay Weinberg (Suicidal Tendencies) — Hardware/Pedals — since 2014 — /drummer/jay-weinberg
+- Jay Weinberg (ex-Suicidal Tendencies) — Hardware/Pedals — since 2014 — /drummer/jay-weinberg
 - Matt Greiner (August Burns Red) — Hardware/Pedals — since 2016 — /drummer/matt-greiner
 - Mikkey Dee (Scorpions / Motörhead) — Hardware/Pedals — /drummer/mikkey-dee
 - Scott Travis (Judas Priest) — Hardware/Pedals — since 2018 — /drummer/scott-travis
@@ -59,7 +59,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Joey Jordison (Slipknot) — Drumheads — since 2005 — /drummer/joey-jordison
 - George Kollias (Nile) — Drumheads — since 2000s — /drummer/george-kollias
 - Eloy Casagrande (Slipknot) — Drumheads — since 2010s — /drummer/eloy-casagrande
-- Jay Weinberg (Suicidal Tendencies) — Drumheads — since 2014 — /drummer/jay-weinberg
+- Jay Weinberg (ex-Suicidal Tendencies) — Drumheads — since 2014 — /drummer/jay-weinberg
 - Brann Dailor (Mastodon) — Drumheads — since 2000s — /drummer/brann-dailor
 - Chris Adler (ex-Lamb of God / Firstborne) — Drumheads — since 2000s — /drummer/chris-adler
 - Matt Halpern (Periphery) — Drumheads — since 2010s — /drummer/matt-halpern
@@ -157,7 +157,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Scott Travis (Judas Priest) — Cymbals — since 1987 — /drummer/scott-travis
 - Nicko McBrain (Iron Maiden) — Cymbals — since 1980s — /drummer/nicko-mcbrain
 - Aquiles Priester (Angra / W.A.S.P.) — Cymbals — since 2023 — /drummer/aquiles-priester
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Cymbals — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Cymbals — since 1988 — /drummer/morgan-agren
 - Daray (Dimmu Borgir) — Cymbals — since 2008 — /drummer/daray
 
 ### Pearl
@@ -254,7 +254,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Drumheads — since 2011 — /drummer/arin-ilejay
 - Daniel Erlandsson (Arch Enemy) — Drumheads — since 2001 — /drummer/daniel-erlandsson
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumheads — since 2011 — /drummer/mike-mangini
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Drumheads — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drumheads — since 1988 — /drummer/morgan-agren
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumheads — since 1990s — /drummer/paul-mazurkiewicz
 - Pete Sandoval (Morbid Angel) — Drumheads — since 1989 — /drummer/pete-sandoval
 - Raymond Herrera (Fear Factory) — Drumheads — since 1995 — /drummer/raymond-herrera
@@ -277,7 +277,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### SJC Custom Drums
 
-- Jay Weinberg (Suicidal Tendencies) — Drums — since 2014 — /drummer/jay-weinberg
+- Jay Weinberg (ex-Suicidal Tendencies) — Drums — since 2014 — /drummer/jay-weinberg
 
 ### Sabian
 
@@ -319,8 +319,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drums — since 2002 — /drummer/gavin-harrison
 - Gavin Harrison (Porcupine Tree / King Crimson) — Hardware/Pedals — since 2002 — /drummer/gavin-harrison
 - Hellhammer (Mayhem / Dimmu Borgir) — Drums — since 1999 — /drummer/hellhammer
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Drums — since 2012 — /drummer/morgan-agren
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drums — since 2012 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
 - Nick Barker (Dimmu Borgir) — Drums — since 1990s — /drummer/nick-barker
 
 ### Tama
@@ -371,7 +371,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Vater
 
-- Jay Weinberg (Suicidal Tendencies) — Drumsticks — since 2014 — /drummer/jay-weinberg
+- Jay Weinberg (ex-Suicidal Tendencies) — Drumsticks — since 2014 — /drummer/jay-weinberg
 - Brann Dailor (Mastodon) — Drumsticks — since 2000s — /drummer/brann-dailor
 - Paul Bostaph (Slayer / Testament / Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
 - Derek Roddy (Nile (ex-Hate Eternal)) — Drumsticks — since 2001 — /drummer/derek-roddy
@@ -401,7 +401,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Turner (Oceans Ate Alaska) — Drumsticks — since 2017 — /drummer/chris-turner
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Drumsticks — since 2014 — /drummer/hannes-grossmann
 - Jocke Wallgren (Amon Amarth) — Drumsticks — since 2016 — /drummer/jocke-wallgren
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Drumsticks — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drumsticks — since 1988 — /drummer/morgan-agren
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumsticks — since 2015 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumsticks — since 2000s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drumsticks — since 2013 — /drummer/ray-luzier
@@ -431,7 +431,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 - Lars Ulrich (Metallica) — Cymbals — since 1981 — /drummer/lars-ulrich
 - George Kollias (Nile) — Cymbals — since 2000s — /drummer/george-kollias
-- Jay Weinberg (Suicidal Tendencies) — Cymbals — since 2014 — /drummer/jay-weinberg
+- Jay Weinberg (ex-Suicidal Tendencies) — Cymbals — since 2014 — /drummer/jay-weinberg
 - Mario Duplantier (Gojira) — Cymbals — since 2010s — /drummer/mario-duplantier
 - Jaska Raatikainen (Children of Bodom) — Cymbals — since 2000s — /drummer/jaska-raatikainen
 - Bill Ward (Black Sabbath) — Cymbals — since 1971 — /drummer/bill-ward
@@ -564,7 +564,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2010s** (Drumheads): Signed with Evans — Signed with Evans for drumhead endorsement
 - Profile: https://metalforge.io/drummer/eloy-casagrande
 
-### Jay Weinberg (Suicidal Tendencies)
+### Jay Weinberg (ex-Suicidal Tendencies)
 
 - **2014** (Drums): Signed with SJC Custom Drums — Joined SJC when becoming Slipknot drummer
 - **2014** (Cymbals): Signed with Zildjian — Joined Zildjian when becoming Slipknot drummer
@@ -573,6 +573,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2014** (Hardware/Pedals): Signed with DW — Joined DW hardware when becoming Slipknot drummer
 - **2023** (Drums): Ended SJC endorsement — Left Slipknot in November 2023, maintained all endorsements
 - **2024** (Drums): Renewed SJC Custom Drums deal — Continued with SJC after joining Suicidal Tendencies
+- **2026** (Drums): Ended SJC endorsement — Departed Suicidal Tendencies in January 2026 citing the birth of his first child and other music projects; gear endorsements (SJC, Zildjian, Vater, Evans, DW) unaffected
 - Profile: https://metalforge.io/drummer/jay-weinberg
 
 ### Mike Portnoy (Dream Theater)
@@ -961,7 +962,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2026** (Drums): Renewed Pearl deal — Mike Portnoy's 2023 return to Dream Theater ended Mangini's thirteen-year run with the band; he re-emerged in June 2026 as Godsmack's touring drummer, continuing on his Pearl Reference Pure kit
 - Profile: https://metalforge.io/drummer/mike-mangini
 
-### Morgan Ågren (Mats/Morgan Band / Devin Townsend Project)
+### Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex))
 
 - **1988** (Cymbals): Signed with Paiste — Developing Paiste relationship in place around the time Frank Zappa personally selected the then-20-year-old Ågren to sit in with his band for one Stockholm concert
 - **1988** (Drumsticks): Signed with Vic Firth — Vic Firth American Classic 5A sticks, adopted alongside the developing Paiste relationship around the time Frank Zappa recruited the then-20-year-old Ågren

@@ -27,6 +27,9 @@ import {
   generateEvolutionSchema,
   getEvolutionShareUrl,
 } from '../data/drummerEvolution';
+// App consumes these through this lazy module, avoiding a second async data
+// entry point that would hoist the full dataset into Metro's shared bundle.
+export { getDrummerEvolution, hasEvolutionData, getEvolutionDrummerSlugs, updateEvolutionMeta };
 import { colors } from '../colors';
 import { spacing } from '../spacing';
 import { fontSize, fontWeight, lineHeight } from '../typography';

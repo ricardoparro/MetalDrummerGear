@@ -1,0 +1,43 @@
+name: Newsletter signup regression tests
+
+on:
+  pull_request:
+    paths:
+      - 'api/newsletter/**'
+      - 'lib/newsletter/**'
+      - 'migrations/**'
+      - 'scripts/newsletter/**'
+      - 'package*.json'
+      - 'tests/newsletter-system.test.mjs'
+      - 'packages/frontend/App.js'
+      - 'tests/newsletter-subscribe.test.mjs'
+      - 'tests/helpers/newsletter-store.mjs'
+      - '.github/workflows/newsletter-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'api/newsletter/**'
+      - 'lib/newsletter/**'
+      - 'migrations/**'
+      - 'scripts/newsletter/**'
+      - 'package*.json'
+      - 'tests/newsletter-system.test.mjs'
+      - 'tests/newsletter-subscribe.test.mjs'
+      - 'tests/helpers/newsletter-store.mjs'
+      - '.github/workflows/newsletter-tests.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  signup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      # Uses real local Postgres; external mail/Telegram are intercepted.
+      - run: npm ci
+      - run: node --test tests/newsletter-*.test.mjs

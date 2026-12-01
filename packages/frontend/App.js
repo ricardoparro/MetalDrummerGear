@@ -797,7 +797,7 @@ function updateLicksHubMeta(drummerName, drummerSlug, licks) {
 
 // Drummer Gear Evolution Timeline (Issue #767) - Visual History of Setup Changes
 // URL: /drummers/[slug]/evolution
-// Lazy loaded for performance optimization - 31KB component + 15KB data
+// Keep the growing dataset behind the component's single lazy entry point.
 const LazyDrummerEvolutionPage = lazy(() => import('./components/DrummerEvolutionPage').then(m => ({ default: m.DrummerEvolutionPage })));
 let _drummerEvolutionModule = null;
 let _drummerEvolutionLoadPromise = null;
@@ -805,11 +805,8 @@ const loadDrummerEvolution = () => import('./components/DrummerEvolutionPage');
 
 function preloadDrummerEvolution() {
   if (!_drummerEvolutionLoadPromise) {
-    _drummerEvolutionLoadPromise = Promise.all([
-      loadDrummerEvolution(),
-      import('./data/drummerEvolution')
-    ]).then(([component, data]) => {
-      _drummerEvolutionModule = { ...component, ...data };
+    _drummerEvolutionLoadPromise = loadDrummerEvolution().then(component => {
+      _drummerEvolutionModule = component;
       return _drummerEvolutionModule;
     });
   }
@@ -846,11 +843,8 @@ const loadGearPriceHistory = () => import('./components/GearPriceHistoryPage');
 
 function preloadGearPriceHistory() {
   if (!_gearPriceHistoryLoadPromise) {
-    _gearPriceHistoryLoadPromise = Promise.all([
-      loadGearPriceHistory(),
-      import('./data/gearPriceHistory')
-    ]).then(([component, data]) => {
-      _gearPriceHistoryModule = { ...component, ...data };
+    _gearPriceHistoryLoadPromise = loadGearPriceHistory().then(component => {
+      _gearPriceHistoryModule = component;
       return _gearPriceHistoryModule;
     });
   }
@@ -1910,7 +1904,7 @@ function updateCompareURL(drummerIds) {
 function getQuizMatchFromURL() {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return null;
   const params = new URLSearchParams(window.location.search);
-  return params.get('match') || null;
+  return params.get('match') || params.get('result') || params.get('drummer') || null;
 }
 
 // Helper to update quiz result URL
@@ -23626,8 +23620,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
   const [answers, setAnswers] = useState({});
   const [showResults, setShowResults] = useState(false);
   const [results, setResults] = useState(null);
-  const [email, setEmail] = useState('');
-  const [newsletterStatus, setNewsletterStatus] = useState('idle');
   const [sharedMatch, setSharedMatch] = useState(null);
   const [quizDataLoaded, setQuizDataLoaded] = useState(false);
   const [quizQuestions, setQuizQuestions] = useState([]);
@@ -23779,16 +23771,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
     }
   };
 
-  // Check if user just subscribed (redirected back from FormSubmit)
-  useEffect(() => {
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
-      const params = new URLSearchParams(window.location.search);
-      if (params.get('subscribed') === 'true') {
-        setNewsletterStatus('success');
-      }
-    }
-  }, []);
-
   // Results View
   if (showResults && results) {
     const topMatch = results[0];
@@ -23903,73 +23885,8 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
             </View>
           )}
 
-          {/* Newsletter CTA */}
-          <View style={[styles.quizNewsletter, { backgroundColor: theme.card, borderColor: theme.border }]}>
-            <Text style={[styles.quizNewsletterTitle, { color: theme.text }]}>
-              🥁 Want More Drummer Content?
-            </Text>
-            <Text style={[styles.quizNewsletterSubtitle, { color: theme.secondaryText }]}>
-              Get updates on new drummers, gear reviews, and exclusive content!
-            </Text>
-            
-            {newsletterStatus === 'success' ? (
-              <Text style={[styles.newsletterSuccess, { color: '#4ade80' }]}>
-                ✓ You're subscribed! Thanks for joining.
-              </Text>
-            ) : Platform.OS === 'web' ? (
-              <form
-                action="https://formsubmit.co/ricardo@boomstrategy.io"
-                method="POST"
-                style={styles.rowLayout21}
-              >
-                {/* FormSubmit.co hidden fields */}
-                <input type="hidden" name="_subject" value="MetalForge Newsletter Signup (Quiz)" />
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_template" value="table" />
-                <input type="hidden" name="_next" value="https://metalforge.io/quiz?subscribed=true" />
-                {/* Honeypot spam protection */}
-                <input type="text" name="_honey" style={styles.displayMode2} />
-                
-                <input
-                  type="email"
-                  name="email"
-                  placeholder="Enter your email"
-                  required
-                  className="newsletter-input"
-                  style={{
-                    flex: 1,
-                    minWidth: 200,
-                    padding: '12px 16px',
-                    fontSize: 16,
-                    borderRadius: 8,
-                    border: `2px solid ${colors.border.hover}`,
-                    backgroundColor: colors.bg.elevated,
-                    color: colors.text.primary,
-                    outline: 'none',
-                  }}
-                />
-                <button
-                  type="submit"
-                  style={{
-                    backgroundColor: colors.brand.primary,
-                    padding: '12px 20px',
-                    borderRadius: 8,
-                    border: 'none',
-                    cursor: 'pointer',
-                    fontSize: 14,
-                    fontWeight: 600,
-                    color: colors.text.primary,
-                  }}
-                >
-                  Subscribe
-                </button>
-              </form>
-            ) : (
-              <Text style={[styles.quizNewsletterSubtitle, { color: theme.secondaryText, marginTop: 8 }]}>
-                Visit metalforge.io to subscribe!
-              </Text>
-            )}
-          </View>
+          {/* Both entry points share consent, persistence, and error handling. */}
+          <NewsletterFooter theme={theme} source="quiz" embedded />
 
           {/* Restart Quiz */}
           <TouchableOpacity
@@ -25474,7 +25391,7 @@ function CompareYourKitView({ theme, onBack, drummer, onSelectDrummer }) {
 }
 
 // Newsletter Signup Footer Component
-function NewsletterFooter({ theme }) {
+function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVisibilityChange }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   
@@ -25509,11 +25426,12 @@ function NewsletterFooter({ theme }) {
     setIsDismissed(true);
   };
 
-  // Check localStorage for previous subscription
+  // Only trust confirmations from the durable-storage signup flow.
+  // The legacy metalforge_subscribed flag could be set after a log-only signup.
   const [isSubscribed, setIsSubscribed] = useState(() => {
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
       try {
-        return localStorage.getItem('metalforge_subscribed') === 'true';
+        return localStorage.getItem('metalforge_newsletter_saved_v1') === 'true';
       } catch {
         return false;
       }
@@ -25528,8 +25446,13 @@ function NewsletterFooter({ theme }) {
   const [error, setError] = useState('');
   const [successMessage, setSuccessMessage] = useState('');
 
+  // Keep the floating CTA from covering newsletter inputs or confirmation.
+  useEffect(() => {
+    if (!embedded) onVisibilityChange?.(!isDismissed);
+  }, [embedded, isDismissed, onVisibilityChange]);
+
   // If dismissed, don't render the component (must be after all hooks)
-  if (isDismissed) {
+  if (isDismissed && !embedded) {
     return null;
   }
 
@@ -25554,7 +25477,7 @@ function NewsletterFooter({ theme }) {
       const response = await fetch('/api/newsletter/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, gdprConsent: true }),
+        body: JSON.stringify({ email, gdprConsent: true, source }),
       });
       
       const data = await response.json();
@@ -25563,21 +25486,16 @@ function NewsletterFooter({ theme }) {
         throw new Error(data.error || 'Failed to subscribe');
       }
       
-      // If email wasn't sent (e.g., email service not configured), show different message
-      if (!data.emailSent) {
-        setSuccessMessage("✓ You're subscribed! Welcome to the community. 🤘");
-      } else {
-        setSuccessMessage(data.message);
-      }
+      setSuccessMessage(data.message || "You're on the list. Look out for Behind the Kit, our metal drumming roundup.");
       setIsSubscribed(true);
       setEmail('');
       setGdprConsent(false);
       // Signups were invisible in GA4 (only the automatic form_start existed).
-      trackEvent('newsletter_subscribe', { method: 'footer_panel' });
+      trackEvent('newsletter_subscribe', { method: source === 'quiz' ? 'quiz' : 'footer_panel' });
       
       // Save to localStorage
       try {
-        localStorage.setItem('metalforge_subscribed', 'true');
+        localStorage.setItem('metalforge_newsletter_saved_v1', 'true');
       } catch {}
       
     } catch (err) {
@@ -25592,7 +25510,7 @@ function NewsletterFooter({ theme }) {
     return (
       <View style={[styles.newsletterFooter, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
         {/* Close button */}
-        <TouchableOpacity
+        {!embedded && <TouchableOpacity
           onPress={handleDismiss}
           style={{
             position: 'absolute',
@@ -25610,21 +25528,21 @@ function NewsletterFooter({ theme }) {
           accessibilityRole="button"
         >
           <Text style={{ color: theme.secondaryText, fontSize: 16, fontWeight: '600' }}>✕</Text>
-        </TouchableOpacity>
+        </TouchableOpacity>}
         <View style={[styles.newsletterContainer, isMobile && styles.newsletterContainerMobile]}>
           <View style={styles.newsletterTextSection}>
             <Text style={[styles.newsletterTitle, { color: theme.text }]}>
-              🥁 Get Gear Updates from the Legends
+              🥁 Behind the Kit by MetalForge
             </Text>
             <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }]}>
-              Join fellow metal drummers — new gear, pro setups, and exclusive content
+              Metal drumming news, standout performances and gear. Join our first monthly edition.
             </Text>
           </View>
 
           {isSubscribed || successMessage ? (
             <View style={styles.newsletterSuccessContainer}>
-              <Text style={[styles.newsletterSuccess, { color: '#4ade80' }]}>
-                {successMessage || "✓ You're subscribed! Welcome to the community. 🤘"}
+              <Text style={[styles.newsletterSuccess, { color: theme.text }]}>
+                {successMessage || "✓ You're on the list. Look out for Behind the Kit, our metal drumming roundup."}
               </Text>
             </View>
           ) : (
@@ -25715,7 +25633,7 @@ function NewsletterFooter({ theme }) {
                 />
                 <span>
                   I agree to receive newsletter emails about gear updates and drummer content. 
-                  You can unsubscribe anytime. See our{' '}
+                  Unsubscribe using the link in any email, or contact privacy@metalforge.io. See our{' '}
                   <a 
                     href="/privacy" 
                     style={styles.textDecor2}
@@ -25769,7 +25687,7 @@ function NewsletterFooter({ theme }) {
       <View style={[styles.newsletterContainer, isMobile && styles.newsletterContainerMobile]}>
         <View style={styles.newsletterTextSection}>
           <Text style={[styles.newsletterTitle, { color: theme.text }]}>
-            🥁 Get Gear Updates from the Legends
+            🥁 Behind the Kit by MetalForge
           </Text>
           <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }]}>
             Visit metalforge.io to subscribe to our newsletter!
@@ -25782,6 +25700,7 @@ function NewsletterFooter({ theme }) {
 
 function AppContent() {
   const { theme, isDarkMode } = useTheme();
+  const [newsletterVisible, setNewsletterVisible] = useState(true);
   const [selectedDrummerId, setSelectedDrummerId] = useState(null);
   const [selectedDrummer, setSelectedDrummer] = useState(null);
   // Initialize loadingDetail to true if URL has a drummer slug (for deep linking support)
@@ -32491,15 +32410,15 @@ setShowList(false);
       {/* Spacer so fixed header doesn't overlap content */}
       <View style={{ height: HEADER_HEIGHT }} />
       {renderContent()}
-      <StickyCTA
+      {!newsletterVisible && <StickyCTA
         onNavigate={(path) => {
           if (Platform.OS === 'web' && typeof window !== 'undefined') {
             window.history.pushState({}, '', path);
             window.dispatchEvent(new PopStateEvent('popstate'));
           }
         }}
-      />
-      <NewsletterFooter theme={theme} />
+      />}
+      <NewsletterFooter theme={theme} onVisibilityChange={setNewsletterVisible} />
       <StatusBar style={isDarkMode ? "light" : "dark"} />
     </View>
   );

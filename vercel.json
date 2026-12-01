@@ -10,6 +10,10 @@
     {
       "path": "/api/cron/fetch-news",
       "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/newsletter/run",
+      "schedule": "0 * * * *"
     }
   ],
   "buildCommand": "bash scripts/build.sh",
@@ -321,11 +325,24 @@
       ]
     },
     {
-      "source": "/api/news(.*)",
+      "source": "/api/news/:path*",
       "headers": [
         {
           "key": "Cache-Control",
           "value": "public, s-maxage=300, stale-while-revalidate=600"
+        }
+      ]
+    },
+    {
+      "source": "/api/newsletter/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     },

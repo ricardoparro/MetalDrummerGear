@@ -19,8 +19,9 @@ const WIDTHS = [100, 200, 400];
 async function generateResponsiveImages() {
   console.log('🖼️  Generating responsive images for mobile LCP optimization...\n');
 
-  // Get all webp files
-  const files = fs.readdirSync(DRUMMERS_DIR).filter(f => f.endsWith('.webp'));
+  // Resize originals only: generated variants must never become new inputs.
+  const files = fs.readdirSync(DRUMMERS_DIR)
+    .filter(f => f.endsWith('.webp') && !/-\d+w\.webp$/.test(f));
   
   let generated = 0;
   let skipped = 0;

@@ -810,10 +810,10 @@ export const ENDORSEMENT_TIMELINE = {
       },
       {
         year: 2019,
-        changeType: ENDORSEMENT_CHANGE_TYPES.ENDED,
+        changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         brand: 'Mapex',
-        notes: 'Left Lamb of God due to Musician\'s Dystonia, continued with Mapex for Firstborne',
+        notes: 'Departed Lamb of God amid a contentious exit and musician\'s dystonia complications, continued the Mapex endorsement with new band Firstborne',
       },
     ],
   },

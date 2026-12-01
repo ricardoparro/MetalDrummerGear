@@ -612,7 +612,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 - **2005** (Drums): Signature product: Mapex Warbird Signature Snare — Signature snare designed for aggressive attack
 - **2008** (Drumsticks): Signature product: Promark TX5AXW Chris Adler Signature — Signature sticks with modified 5AX design
-- **2019** (Drums): Ended Mapex endorsement — Left Lamb of God due to Musician's Dystonia, continued with Mapex for Firstborne
+- **2019** (Drums): Renewed Mapex deal — Departed Lamb of God amid a contentious exit and musician's dystonia complications, continued the Mapex endorsement with new band Firstborne
 - Profile: https://metalforge.io/drummer/chris-adler
 
 ### Matt Halpern (Periphery)

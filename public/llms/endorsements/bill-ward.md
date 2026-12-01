@@ -16,9 +16,9 @@ Bill Ward endorses Ludwig for drums. They play the Ludwig Standard / Club Date S
 
 Bill Ward endorses Zildjian for cymbals. They play the Zildjian Avedis Series. This partnership began in 1971.
 
-### Drumsticks: Pro-Mark
+### Drumsticks: Ludwig
 
-Bill Ward endorses Pro-Mark for drumsticks. They play the Pro-Mark Standard 5A/5B equivalent. This partnership began in 1970.
+Bill Ward endorses Ludwig for drumsticks. They play the Ludwig 2B Hickory. This partnership began in 1968.
 
 ### Drumheads: Remo
 
@@ -32,7 +32,7 @@ Bill Ward endorses Ludwig for hardware / pedals. They play the Ludwig Speed King
 
 - **1968** (Drums): Signed with Ludwig — Played a Ludwig kit from Black Sabbath's formation in Birmingham through the "Paranoid" and "Master of Reality" sessions
 - **1968** (Cymbals): Signed with Super Zyn — Used Super Zyn cymbals from Black Sabbath's 1968 formation through the debut album and "Paranoid" (1970)
-- **1970** (Drumsticks): Signed with Pro-Mark — Played Pro-Mark sticks in a Standard 5A/5B equivalent model from around the "Paranoid" era onward
+- **1968** (Drumsticks): Signed with Ludwig — Played Ludwig 2B Hickory sticks from Black Sabbath's formation onward, maintained as a career-long preference
 - **1970** (Drumheads): Signed with Remo — Used Remo Ambassador Coated heads from around the "Paranoid" era onward
 - **1970** (Hardware / Pedals): Signed with Ludwig — Used a Ludwig Speed King Pedal from around the "Paranoid" era onward
 - **1971** (Cymbals): Signed with Zildjian — Switched to Avedis Zildjian hi-hats, ride, and crash starting with "Master of Reality", continuing through "Never Say Die!" (1978)
@@ -41,7 +41,7 @@ Bill Ward endorses Ludwig for hardware / pedals. They play the Ludwig Speed King
 ## FAQ
 
 **Q: What brands does Bill Ward endorse?**
-A: Bill Ward endorses Ludwig, Zildjian, Pro-Mark, Remo. Their primary drum endorsement is Ludwig and they play Zildjian cymbals.
+A: Bill Ward endorses Ludwig, Zildjian, Remo. Their primary drum endorsement is Ludwig and they play Zildjian cymbals.
 
 **Q: Does Bill Ward have a signature drum or cymbal?**
 A: Bill Ward is a key Ludwig endorser but does not have a dedicated signature kit model in the current lineup.
@@ -59,4 +59,4 @@ A: See the Endorsement History section above for a full timeline of Bill Ward's 
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

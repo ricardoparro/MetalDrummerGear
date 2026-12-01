@@ -38,7 +38,7 @@ Chris Adler endorses Trick for hardware / pedals. They play the Trick Pro V. Thi
 
 - **2005** (Drums): Signature product: Mapex Warbird Signature Snare — Signature snare designed for aggressive attack
 - **2008** (Drumsticks): Signature product: Promark TX5AXW Chris Adler Signature — Signature sticks with modified 5AX design
-- **2019** (Drums): Ended Mapex endorsement — Left Lamb of God due to Musician's Dystonia, continued with Mapex for Firstborne
+- **2019** (Drums): Renewed Mapex deal — Departed Lamb of God amid a contentious exit and musician's dystonia complications, continued the Mapex endorsement with new band Firstborne
 
 ## FAQ
 
@@ -61,4 +61,4 @@ A: See the Endorsement History section above for a full timeline of Chris Adler'
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

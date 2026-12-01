@@ -26,10 +26,10 @@
 ### King Crimson / Pineapple Thief Era (2008–present)
 
 - **Drums:** Sonor SQ2 Series (same core configuration)
-- **Snare:** Sonor Gavin Harrison Signature — both 14"x5.25" brass and 12"x5" Protean (both released 2007)
+- **Snare:** Sonor Gavin Harrison Signature — both 14"x5.25" brass and 12"x5" Protean
 - **Cymbals:** Zildjian K Custom Special Dry (continuous)
 - **Pedals:** Sonor Perfect Balance Pedal
-- **Notable:** Harrison joins King Crimson's revolutionary three-drummer lineup in 2008 and continues touring The Pineapple Thief, adding the tighter 12" Protean snare for studio work on Dissolution (2018). Porcupine Tree's 2022 reunion album Closure/Continuation uses essentially the same rig that defined Fear of a Blank Planet fifteen years earlier.
+- **Notable:** Harrison joins King Crimson's revolutionary three-drummer lineup in 2008 and adds The Pineapple Thief in 2016, formalizing the 12" Protean as a dedicated secondary snare voice across all three projects. Porcupine Tree's 2022 reunion album Closure/Continuation uses essentially the same rig that defined Fear of a Blank Planet fifteen years earlier.
 
 ---
 
@@ -37,7 +37,7 @@
 
 - **2002:** Joined Porcupine Tree, immediately establishing the Sonor SQ2 custom kit, Zildjian K Custom Special Dry cymbals, Sonor Gavin Harrison Signature 14"x5.25" brass snare, and Vic Firth Gavin Harrison Signature sticks
 - **2008:** Joined King Crimson's three-drummer lineup — same Sonor/Zildjian rig, expanded rack configuration
-- **2018:** Added 12" Protean signature snare for The Pineapple Thief's Dissolution
+- **2016:** Joined The Pineapple Thief; formalized the 12" Sonor Protean as a dedicated secondary snare voice
 - **2022:** Porcupine Tree reunion (Closure/Continuation) — same core rig after a 12-year hiatus
 - **Career-long constant:** Thin maple Sonor SQ2 shells and Zildjian K Custom Special Dry cymbals, both chosen for sensitivity and fast decay rather than raw volume
 

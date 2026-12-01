@@ -58,7 +58,7 @@ test('draft creation and notification are atomic and idempotent; sparse editions
   await store.saveStories(stories);
   const [a,b]=await Promise.all([prepareEdition(store,{now:new Date('2026-12-01T09:00:00Z')}),prepareEdition(store,{now:new Date('2026-12-01T09:00:00Z')})]);
   assert.equal(a.id,b.id);assert.match(a.subject,/November 2026/);
-  assert.equal((await store.query('SELECT * FROM newsletter_notifications')).length,1);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_notifications')).length,1);
 });
 test('approval is disabled until configured and freezes one recipient queue exactly once',async()=>{
   const {campaign}=await setup();delete process.env.RESEND_API_KEY;
@@ -67,16 +67,16 @@ test('approval is disabled until configured and freezes one recipient queue exac
   process.env.RESEND_API_KEY=env.RESEND_API_KEY;
   assert.ok(await approveEdition(store,campaign));assert.equal(await approveEdition(store,campaign),undefined);
   assert.equal(await store.editDraft(campaign.id,1,'Changed','Changed',[]),undefined);
-  const [delivery]=await store.query('SELECT * FROM newsletter_deliveries');
+  const [delivery]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_deliveries');
   assert.equal(delivery.payload.subject,campaign.subject);assert.equal(delivery.payload.to.length,1);
   assert.match(delivery.payload.headers['List-Unsubscribe'],/unsubscribe\?id=/);
-  assert.equal((await store.query('SELECT * FROM newsletter_deliveries')).length,1);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_deliveries')).length,1);
 });
 test('failed approval rolls back campaign status and delivery queue together',async()=>{
   const {campaign}=await setup();
   await assert.rejects(()=>store.approve(campaign.id,1,[{id:'invalid-uuid',subscriber_id:'invalid-uuid',payload:{}}]));
   assert.equal((await store.campaign(campaign.id)).status,'draft');
-  assert.equal((await store.query('SELECT * FROM newsletter_deliveries')).length,0);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_deliveries')).length,0);
 });
 test('unsubscribe GET is scanner-safe, POST suppresses queued mail, and invalid signatures fail closed',async()=>{
   const {subscriber,campaign}=await setup();await approveEdition(store,campaign);
@@ -87,15 +87,15 @@ test('unsubscribe GET is scanner-safe, POST suppresses queued mail, and invalid 
   res=response();await handler({method:'POST',query:{...query,token:'wrong'}},res);assert.equal(res.code,403);
   res=response();await handler({method:'POST',query},res);assert.equal(res.code,200);
   await sendPending(store,()=>assert.fail('unsubscribed recipient must not receive mail'),{delay:0});
-  assert.equal((await store.query('SELECT status FROM newsletter_deliveries'))[0].status,'suppressed');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_deliveries'))[0].status,'suppressed');
   assert.equal((await store.campaign(campaign.id)).status,'sent');
 });
 test('expired sending lease is suppressed after unsubscribe',async()=>{
   const {subscriber,campaign}=await setup();await approveEdition(store,campaign);await store.claimDelivery();
   await store.unsubscribe(subscriber.id);
-  await store.query("UPDATE newsletter_deliveries SET lease_until=now()-interval '1 minute'");
+  await store.query("UPDATE metalforge_newsletter.newsletter_deliveries SET lease_until=now()-interval '1 minute'");
   assert.equal(await store.claimDelivery(),undefined);
-  assert.equal((await store.query('SELECT status FROM newsletter_deliveries'))[0].status,'suppressed');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_deliveries'))[0].status,'suppressed');
 });
 test('concurrent workers cannot claim the same delivery',async()=>{
   const {campaign}=await setup();await approveEdition(store,campaign);
@@ -106,12 +106,12 @@ test('ambiguous sends retry with frozen content and identical key; old attempts 
   const {campaign}=await setup();await approveEdition(store,campaign);let first;
   await sendPending(store,async(payload,id)=>{first={payload,id};return {retry:true,error:'timeout'};},{delay:0});
   process.env.NEWSLETTER_FROM='Changed <changed@example.com>';
-  await store.query("UPDATE newsletter_deliveries SET lease_until=now()-interval '1 minute'");
+  await store.query("UPDATE metalforge_newsletter.newsletter_deliveries SET lease_until=now()-interval '1 minute'");
   await sendPending(store,async(payload,id)=>{assert.deepEqual({payload,id},first);return {providerId:'email-1'};},{delay:0});
   assert.equal((await store.campaign(campaign.id)).status,'sent');
-  await store.query("UPDATE newsletter_deliveries SET status='pending',first_attempt_at=now()-interval '25 hours',lease_until=NULL");
+  await store.query("UPDATE metalforge_newsletter.newsletter_deliveries SET status='pending',first_attempt_at=now()-interval '25 hours',lease_until=NULL");
   assert.equal(await store.claimDelivery(),undefined);
-  assert.equal((await store.query('SELECT status FROM newsletter_deliveries'))[0].status,'uncertain');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_deliveries'))[0].status,'uncertain');
 });
 test('private review GET never approves; save rotates version and explicit POST queues the saved version',async()=>{
   const {campaign}=await setup();const handler=createReviewHandler(async()=>store);const query=queryFor(campaign);
@@ -123,7 +123,7 @@ test('private review GET never approves; save rotates version and explicit POST 
   res=response();await handler({method:'POST',query,body:{action:'approve',confirm:'yes'}},res);assert.equal(res.code,409);
   res=response();await handler({method:'POST',query:queryFor(updated),body:{action:'approve'}},res);assert.equal(res.code,400);
   res=response();await handler({method:'POST',query:queryFor(updated),body:{action:'approve',confirm:'yes'}},res);assert.equal(res.code,200);
-  assert.equal((await store.query('SELECT payload FROM newsletter_deliveries'))[0].payload.subject,'Edited');
+  assert.equal((await store.query('SELECT payload FROM metalforge_newsletter.newsletter_deliveries'))[0].payload.subject,'Edited');
 });
 test('rendering escapes source headlines and editorial copy in HTML and includes plain text',async()=>{
   const {campaign}=await setup();campaign.intro='<script>alert(1)</script>';campaign.stories[0].note='<img src=x onerror=alert(1)>';
@@ -146,7 +146,7 @@ test('signed webhooks track delivery and suppress bounces exactly once; forged e
   assert.equal((await store.stats()).engagement[0].delivered,1);assert.equal((await store.stats()).engagement[0].clicked,1);
   assert.equal((await webhook(bounce)).code,200);assert.equal((await webhook(bounce)).code,200);
   assert.equal((await store.subscriber(subscriber.id)).status,'bounced');
-  assert.equal((await store.query('SELECT * FROM newsletter_webhook_events')).length,3);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_webhook_events')).length,3);
 });
 test('delivery webhooks arriving before the send response are retained and reconciled',async()=>{
   const {subscriber,campaign}=await setup();await approveEdition(store,campaign);
@@ -171,7 +171,7 @@ test('scheduled collection is idempotent and missing cron authentication always 
   process.env.NEWSLETTER_SEND_ENABLED='false';let collections=0;
   const deps={now:new Date('2026-12-01T09:00:00Z'),collect:async()=>{collections++;return {stories,failed:[]};},notify:async()=>true,sender:()=>assert.fail('sending disabled')};
   await tick(store,deps);await tick(store,deps);assert.equal(collections,1);
-  assert.equal((await store.query('SELECT * FROM newsletter_campaigns')).length,1);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_campaigns')).length,1);
 });
 test('newsletter routes cannot inherit the public news cache policy',async()=>{
   const config=JSON.parse(await readFile(new URL('../vercel.json',import.meta.url),'utf8'));

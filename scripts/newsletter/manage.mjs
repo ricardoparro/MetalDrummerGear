@@ -40,7 +40,7 @@ try{
     const missing=sendingReady().missing.filter(name=>name!=='NEWSLETTER_SEND_ENABLED=true');
     if(missing.length||!process.env.NEWSLETTER_TEST_EMAIL)throw new Error('Configure sender, webhook, signing secret and NEWSLETTER_TEST_EMAIL first');
     const campaign=await store.campaign(arg);if(!campaign)throw new Error('Edition not found');
-    const [subscriber]=await store.query('SELECT * FROM newsletter_subscribers WHERE email=$1',[process.env.NEWSLETTER_TEST_EMAIL.toLowerCase()]);
+    const [subscriber]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1',[process.env.NEWSLETTER_TEST_EMAIL.toLowerCase()]);
     if(!subscriber)throw new Error('Test address must be in the database so unsubscribe can be verified');
     const payload=deliveryPayload({...campaign,subject:`[TEST] ${campaign.subject}`},subscriber);
     const key=createHash('sha256').update(`${campaign.id}:${campaign.version}:${subscriber.id}`).digest('hex');

@@ -23,11 +23,11 @@ for(const body of [
 ])test(`rejects invalid signup ${JSON.stringify(body).slice(0,70)}`,async()=>assert.equal((await request(handler(),body)).code,400));
 for(const source of ['footer_cta','quiz'])test(`${source} persists consent and outbox before notification`,async()=>{
   const res=await request(handler(async payload=>{
-    const [row]=await store.query('SELECT * FROM newsletter_subscribers WHERE email=$1',[payload.email]);
+    const [row]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1',[payload.email]);
     assert.equal(row.source,source);assert.equal(row.status,'active');assert.ok(row.consent_at);return true;
   }),{email:' DRUMMER@example.com ',gdprConsent:true,source});
   assert.equal(res.code,200);assert.equal(res.body.notified,true);
-  assert.equal((await store.query('SELECT status FROM newsletter_notifications'))[0].status,'sent');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_notifications'))[0].status,'sent');
 });
 test('failed database write never reports success',async()=>{
   const h=createNewsletterHandler({getStore:async()=>({allowSignup:async()=>true,subscribe:async()=>{throw Error('offline');}}),notify:async()=>assert.fail()});
@@ -36,8 +36,8 @@ test('failed database write never reports success',async()=>{
 test('Telegram outage stays queued, is retried, and does not lose signup',async()=>{
   assert.equal((await request(handler(async()=>false))).code,200);
   assert.equal((await store.activeSubscribers()).length,1);
-  assert.equal((await store.query('SELECT status FROM newsletter_notifications'))[0].status,'pending');
-  await store.query('UPDATE newsletter_notifications SET lease_until=NULL');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_notifications'))[0].status,'pending');
+  await store.query('UPDATE metalforge_newsletter.newsletter_notifications SET lease_until=NULL');
   assert.equal(await flushNotifications(store,async()=>true),1);
 });
 test('duplicates preserve consent and count toward rate limit',async()=>{
@@ -45,13 +45,13 @@ test('duplicates preserve consent and count toward rate limit',async()=>{
   const [original]=await store.activeSubscribers();
   for(let i=0;i<4;i++)assert.equal((await request(h)).code,409);
   assert.equal((await request(h)).code,429);assert.equal((await store.activeSubscribers())[0].id,original.id);
-  assert.equal((await store.query('SELECT * FROM newsletter_notifications')).length,1);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_notifications')).length,1);
 });
 test('concurrent signups create one subscriber and one notification',async()=>{
   const responses=await Promise.all([request(handler()),request(handler())]);
   assert.deepEqual(responses.map(r=>r.code).sort(),[200,409]);
   assert.equal((await store.activeSubscribers()).length,1);
-  assert.equal((await store.query('SELECT * FROM newsletter_notifications')).length,1);
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_notifications')).length,1);
 });
 test('unsubscribed records are never reactivated by signup or legacy import',async()=>{
   await request(handler());const [s]=await store.activeSubscribers();await store.unsubscribe(s.id);

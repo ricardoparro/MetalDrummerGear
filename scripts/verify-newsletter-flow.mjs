@@ -64,7 +64,7 @@ try {
   store = testDatabase.store;
   await page.getByRole('button', { name: 'Subscribe to newsletter', exact: true }).click();
   await expect(page.getByText("You're on the list. Look out for Behind the Kit, our metal drumming roundup.")).toBeVisible();
-  assert.equal((await store.query('SELECT source FROM newsletter_subscribers WHERE email=$1', ['footer@example.com']))[0].source, 'footer_cta');
+  assert.equal((await store.query('SELECT source FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1', ['footer@example.com']))[0].source, 'footer_cta');
   await expect(page.getByText('🤘 Take Quiz', { exact: true })).toHaveCount(0);
   await page.screenshot({ path: '/tmp/metalforge-newsletter-audit-mobile.png', fullPage: true });
 
@@ -83,7 +83,7 @@ try {
   await page.locator('input[type=checkbox]').check();
   await page.getByRole('button', { name: 'Subscribe to newsletter', exact: true }).click();
   await expect(page.getByText("You're on the list. Look out for Behind the Kit, our metal drumming roundup.")).toBeVisible();
-  assert.equal((await store.query('SELECT source FROM newsletter_subscribers WHERE email=$1', ['quiz@example.com']))[0].source, 'quiz');
+  assert.equal((await store.query('SELECT source FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1', ['quiz@example.com']))[0].source, 'quiz');
   assert.equal((await store.activeSubscribers()).length, 2);
   const match = new URL(page.url()).searchParams.get('match');
   assert.ok(match);

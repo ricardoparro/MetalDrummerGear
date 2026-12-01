@@ -21,11 +21,11 @@ export function createWebhookHandler(storeFactory=getStore){
       const suppression={'email.bounced':'bounced','email.complained':'complained'}[event.type]||null;
       const emails=Array.isArray(event.data?.to)?event.data.to.filter(e=>typeof e==='string').map(e=>e.toLowerCase()):[];
       // Event insertion and state changes are one transaction, so replay is harmless.
-      await store.query(`WITH received AS (INSERT INTO newsletter_webhook_events(id,type,provider_id) VALUES($1,$2,$5)
+      await store.query(`WITH received AS (INSERT INTO metalforge_newsletter.newsletter_webhook_events(id,type,provider_id) VALUES($1,$2,$5)
         ON CONFLICT(id) DO NOTHING RETURNING id), suppressed AS (
-        UPDATE newsletter_subscribers SET status=$3,updated_at=now()
+        UPDATE metalforge_newsletter.newsletter_subscribers SET status=$3,updated_at=now()
         WHERE email=ANY($4::text[]) AND $3::text IS NOT NULL AND EXISTS(SELECT 1 FROM received)
-      ) UPDATE newsletter_deliveries SET
+      ) UPDATE metalforge_newsletter.newsletter_deliveries SET
         delivered_at=CASE WHEN $2='email.delivered' THEN coalesce(delivered_at,now()) ELSE delivered_at END,
         clicked_at=CASE WHEN $2='email.clicked' THEN coalesce(clicked_at,now()) ELSE clicked_at END
         WHERE provider_id=$5 AND EXISTS(SELECT 1 FROM received)`,[eventId,event.type,suppression,emails,event.data?.email_id||null]);

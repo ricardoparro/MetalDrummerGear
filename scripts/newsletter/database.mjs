@@ -16,5 +16,5 @@ export async function openStore({local=false,memory=false}={}) {
     return {store:new NewsletterStore(connection),close:()=>db.close()};
   }
   const db=await getDatabase();
-  return {store:new NewsletterStore(db),close:async()=>{}};
+  return {store:new NewsletterStore(db),close:()=>db.close()};
 }

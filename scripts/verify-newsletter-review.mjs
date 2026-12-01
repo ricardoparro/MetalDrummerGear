@@ -51,7 +51,7 @@ try {
   await page.getByLabel('I reviewed the saved edition and want to send it.').check();
   await page.getByRole('button',{name:'Approve saved edition for sending'}).click();
   await expect(page.getByText('Edition approved and queued.',{exact:false})).toBeVisible();
-  const [delivery]=await store.query('SELECT * FROM newsletter_deliveries');
+  const [delivery]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_deliveries');
   const unsubscribeUrl=delivery.payload.headers['List-Unsubscribe'].slice(1,-1);
   await page.goto(unsubscribeUrl);
   assert.equal((await store.activeSubscribers()).length,1);
@@ -59,7 +59,7 @@ try {
   await expect(page.getByRole('heading',{name:'You have left the list'})).toBeVisible();
   assert.equal((await store.activeSubscribers()).length,0);
   await sendPending(store,()=>assert.fail('Unsubscribed recipient must not receive mail'),{delay:0});
-  assert.equal((await store.query('SELECT status FROM newsletter_deliveries'))[0].status,'suppressed');
+  assert.equal((await store.query('SELECT status FROM metalforge_newsletter.newsletter_deliveries'))[0].status,'suppressed');
   assert.deepEqual(errors,[]);
   console.log('PASS: mobile private review, saved edits, explicit approval, email unsubscribe, and database suppression; no external sends.');
 } finally {

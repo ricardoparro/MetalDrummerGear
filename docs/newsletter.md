@@ -74,9 +74,16 @@ record delivery/click events and suppress bounced/complaining addresses.
 
 ## Production setup
 
-1. Create a Neon PostgreSQL database through the existing Vercel integration;
-   connect it to the MetalDrummerGear project. Set `DATABASE_URL`. Keep preview
-   deployments on a separate database with sending disabled.
+1. Reuse the owner's existing Supabase **Wyper** project (`krjrzftflrzskeqqpbiu`).
+   Tables live in the private `metalforge_newsletter` schema. Production uses
+   `metalforge_newsletter_app`, granted only usage and table CRUD in that schema.
+   Set `DATABASE_URL` to its transaction-pooler connection (port 6543), and
+   `DATABASE_CA_CERT` to Supabase's published PEM CA certificate. The `pg` driver
+   verifies TLS and uses unnamed queries with at most two connections per instance.
+   Do not expose this schema through the Supabase Data API or grant access to
+   `anon`/`authenticated`. Keep preview deployments on a separate database with
+   sending disabled. Apply migrations with an administrative connection; the
+   runtime role deliberately cannot create tables or access Wyper's public tables.
 2. Using the production database URL in the environment, run:
 
    ```bash

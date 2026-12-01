@@ -139,7 +139,7 @@ async function webhook(event,id='evt-test',valid=true){
 test('signed webhooks track delivery and suppress bounces exactly once; forged events cannot mutate subscribers',async()=>{
   const {subscriber,campaign}=await setup();await approveEdition(store,campaign);
   await sendPending(store,async()=>({providerId:'email-1'}),{delay:0});
-  const bounce={type:'email.bounced',data:{email_id:'email-1',to:[subscriber.email]}};
+  const bounce={type:'email.bounced',data:{email_id:'email-1',to:[subscriber.email],tags:{newsletter:'metalforge'}}};
   assert.equal((await webhook(bounce,'forged',false)).code,400);assert.equal((await store.subscriber(subscriber.id)).status,'active');
   assert.equal((await webhook({type:'email.delivered',data:bounce.data},'delivered')).code,200);
   assert.equal((await webhook({type:'email.clicked',data:bounce.data},'clicked')).code,200);
@@ -151,9 +151,17 @@ test('signed webhooks track delivery and suppress bounces exactly once; forged e
 test('delivery webhooks arriving before the send response are retained and reconciled',async()=>{
   const {subscriber,campaign}=await setup();await approveEdition(store,campaign);
   const delivery=await store.claimDelivery();
-  assert.equal((await webhook({type:'email.delivered',data:{email_id:'early-email',to:[subscriber.email]}},'early-event')).code,200);
+  assert.equal((await webhook({type:'email.delivered',data:{email_id:'early-email',to:[subscriber.email],tags:{newsletter:'metalforge'}}},'early-event')).code,200);
   await store.finishDelivery(delivery.id,{providerId:'early-email'});
   assert.equal((await store.stats()).engagement[0].delivered,1);
+});
+test('validly signed events from other Resend applications do not suppress newsletter subscribers',async()=>{
+  const {subscriber}=await setup();
+  for(const tags of [undefined,{newsletter:'another-app'}]){
+    const res=await webhook({type:'email.bounced',data:{email_id:'other-app-email',to:[subscriber.email],tags}},'other-app');
+    assert.equal(res.code,200);assert.equal((await store.subscriber(subscriber.id)).status,'active');
+  }
+  assert.equal((await store.query('SELECT * FROM metalforge_newsletter.newsletter_webhook_events')).length,0);
 });
 test('provider adapters inspect actual API result and keep errors free of tokens and email addresses',async()=>{
   const {subscriber}=await setup();

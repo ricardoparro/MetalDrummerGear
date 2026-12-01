@@ -16,6 +16,10 @@ export function createWebhookHandler(storeFactory=getStore){
       event=JSON.parse(raw);
       if(typeof event?.type!=='string'||!event.data)throw new Error('Invalid event');
     }catch{return res.status(400).json({error:'Invalid webhook signature'});}
+    // Resend account webhooks also receive events from the owner's other apps.
+    // Only our tagged messages may change newsletter subscribers or metrics.
+    if(event.data.tags?.newsletter!=='metalforge'||!['email.delivered','email.clicked','email.bounced','email.complained'].includes(event.type))
+      return res.status(200).json({received:true,ignored:true});
     try{
       const store=await storeFactory();
       const suppression={'email.bounced':'bounced','email.complained':'complained'}[event.type]||null;

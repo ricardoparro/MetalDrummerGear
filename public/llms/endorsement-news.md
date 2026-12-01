@@ -314,7 +314,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Sonor
 
 - Tomas Haake (Meshuggah) — Drums — since 2005 — /drummer/tomas-haake
-- Danny Carey (Tool) — Drums — since 2000s — /drummer/danny-carey
+- Danny Carey (Tool) — Drums — since 2019 — /drummer/danny-carey
 - Mikkey Dee (Scorpions / Motörhead) — Drums (signature model) — /drummer/mikkey-dee
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drums — since 2002 — /drummer/gavin-harrison
 - Gavin Harrison (Porcupine Tree / King Crimson) — Hardware/Pedals — since 2002 — /drummer/gavin-harrison
@@ -588,10 +588,10 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 ### Danny Carey (Tool)
 
 - **2000** (Cymbals): Signature product: Paiste Dry Heavy Ride - Monad — Signature ride cymbal with unique sound characteristics
-- **2000** (Drums): Signed (Sonor) — Sonor Custom drum kit endorsement
 - **2000** (Drumheads): Signed (Remo) — Remo drumhead endorsement
 - **2000** (Electronics): Signed (Mandala) — Mandala electronic drum trigger/pad endorsement
 - **2005** (Drumsticks): Signature product: Vic Firth Danny Carey Signature Sticks — Custom signature sticks designed for dynamic playing
+- **2019** (Drums): Signed (Sonor) — Sonor Custom drum kit endorsement
 - Profile: https://metalforge.io/drummer/danny-carey
 
 ### Mario Duplantier (Gojira)

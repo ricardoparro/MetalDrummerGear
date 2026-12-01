@@ -658,7 +658,7 @@ export const ENDORSEMENT_TIMELINE = {
     name: 'Danny Carey',
     band: 'Tool',
     currentEndorsements: {
-      drums: { brand: 'Sonor', model: 'Custom', since: '2000s' },
+      drums: { brand: 'Sonor', model: 'Custom', since: '2019' },
       cymbals: { brand: 'Paiste', model: 'Signature Series', since: '1990s', signature: true },
       sticks: { brand: 'Vic Firth', model: 'Danny Carey Signature', since: '2000s', signature: true },
       heads: { brand: 'Remo', since: '2000s' },
@@ -682,7 +682,7 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Custom signature sticks designed for dynamic playing',
       },
       {
-        year: 2000,
+        year: 2019,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         brand: 'Sonor',

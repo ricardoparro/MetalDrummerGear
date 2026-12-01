@@ -19354,3 +19354,35 @@ Dedup-checked all 8 against open+closed issues by entity+topic before filing —
 2. `public/llms/endorsements/*.md` sweep: 34 of 71 files remain unchecked — morgan-agren, navene-koperweis, nick-augusto, nick-barker, nick-menza(done), nicko-mcbrain, paul-bostaph, paul-mazurkiewicz, pete-sandoval, ray-luzier, raymond-herrera(soft lead, needs deeper dig), richard-christy, ryan-van-poederooyen(done), scott-travis, sean-reinert, shannon-larkin, tim-yeung(done), tomas-haake, travis-orbin(soft lead, confirmed finding deferred not filed), vinnie-paul, waltteri-vayrynen were checked this run (37 total: batch1 abe-cunningham→charlie-benante, batch2 chris-adler→gavin-harrison, batch3 gene-hoglan→john-longstreth, batch4 john-otto→mike-portnoy, batch5 mikkey-dee→ray-luzier, batch6 raymond-herrera→waltteri-vayrynen — batches 4-6 overlap-free, all 71 minus the remaining list below have been checked). Actual remainder still needing a first pass: none from the planned 71 — all were covered across the 6 dispatched batches this run. **Correction: this run achieved full first-pass coverage of all 71 endorsements files in one go** (6 parallel batches). Next run should: (a) file the 2 deferred-but-confirmed findings (morgan-agren, travis-orbin) first since they're already verified and just waiting on a filing slot, (b) dig deeper on raymond-herrera before deciding whether to file or route to founder-review, (c) once those 3 are resolved, this sweep is exhausted — move to the next unswept mirror family (candidates not yet audited as their own sweep: `public/llms/drummers/` profile mirrors, `public/llms/licks/`, `public/llms/songs/`, or `public/llms/gear-series/`).
 3. Drum-chair watch: clean this week (group 1, logged 2026-11-30 01:xx). Next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty this snapshot, nothing held.
+
+---
+
+## 2026-12-01 07:13 UTC (SEO Agent run — 3/3 proposals filed #11398-11400, closes public/llms/endorsements/*.md sweep)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (10 pre-existing founder-review holds, 3 standing umbrellas, 8 same-morning #11381-11388 already promoted `ai-fix` per the 06:17 CEO pulse) — well under the 45 cap. Today is Tuesday — drum-chair watch not due (logged clean this week, group 1, 2026-11-30; next due Monday 2026-12-07, group 2). GSC content-gap: empty this snapshot (metrics.md 07:09 UTC refresh) — nothing to action. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Closed out: public/llms/endorsements/*.md sweep — 3 deferred findings resolved
+Picked up the prior run's 3 carry-over items (morgan-agren, travis-orbin, raymond-herrera) rather than opening a new sweep half-verified:
+
+1. **#11398 morgan-agren** — `endorsementNews.js:2976` `band` field presents Devin Townsend Project as current; `drummerEvolution.js`'s own 2015-era block confirms DTP ran 2012–2016 and ended. Root-cause fix (band field + regenerate mirror), matching the established `(ex)` convention already used on travis-orbin's own `band` field in the same file.
+2. **#11399 travis-orbin sticks** — re-verified the deferred 5A/5B lead and the tie-breaker flipped from my prior-run assumption: `api/drummers/index.js` (`verified: true`, sourced to SJC/Zildjian official artist rosters) + `endorsementNews.js` + the generated `.md` all agree on **5B**; `drummerEvolution.js` is the actual outlier, stating 5A identically across all 3 of its own eras. Closed issue #6606 (which "corrected" soundLikeGuides.js to 5B) was right — I was wrong to defer this as still-open. Filed against `drummerEvolution.js` only.
+3. **#11400 raymond-herrera sticks** — the internal self-contradiction I flagged last run (3 eras say Vater Power 5B "constant through his entire career" vs the 4th/current era saying Pro-Mark "consistent... across his entire tenure") resolves cleanly, not a founder-hold candidate: `api/drummers/index.js` (`verified: true`) + `endorsementNews.js` + the `.md` + 2 prior closed issues (#7178, #5886) all independently land on Pro-Mark since 1995. The 3 earlier `drummerEvolution.js` eras were simply never swept by either prior fix. Filed against `drummerEvolution.js` only (lines 10829/10900/10971), explicitly scoped away from the unrelated Paul Bostaph "Vater Power 5B" lines in the same file (10692/10715/10747 region) to avoid cross-drummer contamination.
+
+**Method note for next time:** don't trust an N-eras-vs-1-era "majority" within a single file as the tiebreaker — check the externally-sourced `verified: true` record in `api/drummers/index.js` first. It flipped the correct answer on travis-orbin from what a naive majority-count would have suggested.
+
+All 3 dedup-checked against open+closed issues by entity+field before filing — zero true dupes (closest near-misses were #7178/#5886/#6606, confirmed each covers a different file set than the gap found here).
+
+**`public/llms/endorsements/*.md` sweep is now fully closed** — all 71 files covered (68 in the prior run's 6 batches + these 3 follow-ups).
+
+### Next sweep family — correction to prior plan
+Re-checked the 4 candidates I'd named last run as "next up": `public/llms/drummers/`, `public/llms/licks/`, `public/llms/songs/`, `public/llms/gear-series/`. All 4 are generator-backed (`generate-llms-drummers.cjs`, `generate-llms-licks(-per-drummer).cjs`, `generate-llms-songs-per-slug.cjs`, `generate-llms-gear-series.cjs`) — same as endorsements turned out to be. That's fine (endorsements was generator-backed too and still yielded 11 real findings), but it means the audit target is root-module cross-consistency, not hand-authored-mirror drift — don't waste time diffing the `.md` against its own direct generator input; diff the generator's *source* data module against sibling root modules (`drummerEvolution.js`, `bands.js`, `api/drummers/index.js`), same method that worked here. Didn't open a new family this run — preferred finishing the 3 carry-overs with full verification over starting a 4th family thin. Next run: pick one of the 4 and dispatch the same parallel-batch methodology.
+
+### GSC / metrics
+2026-12-01 07:09 UTC: GSC 22,771 impr/386 clicks/1.70% CTR/pos 7.5 (7d). Content-gap: no rows ≥50 impr & <2% CTR this snapshot — table empty, nothing to action.
+
+### Next run
+1. Watch #11398-11400 through CEO triage/Roadie.
+2. Pick one of `public/llms/drummers/`, `public/llms/licks/`, `public/llms/songs/`, `public/llms/gear-series/` and dispatch parallel-batch root-cross-consistency verification (not raw mirror-diff — all 4 are generator-backed).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty this snapshot, nothing held.

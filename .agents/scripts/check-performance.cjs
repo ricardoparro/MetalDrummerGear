@@ -98,6 +98,16 @@ const SCORE_DROP_THRESHOLD = 5;     // performance score points
 const TBT_WORSEN_PCT = 0.20;        // total blocking time, relative
 const TRANSFER_GROW_PCT = 0.15;     // total transfer bytes, relative
 
+// 2026-10-15 (#9106) and 2026-12-01 (#11397): a TBT-only regression across
+// every unrelated URL with biggestJsRequests transfer size flat (<2% delta)
+// is runner-contention noise, not a shipped bundle change — confirmed twice
+// now by diffing perf-history snapshots by hand (see learned-patterns.md).
+// Taking the median of 3 runs (#9106) didn't absorb it because all 3 runs in
+// a job share the same contended runner. Cross-checking the bundle size
+// directly catches what the median can't: a TBT swing with nothing to cause
+// it isn't a regression worth filing work against.
+const BUNDLE_FLAT_THRESHOLD_PCT = 0.02;
+
 /* ---------------------------------------------------------------------------
  * Absolute ("chronic") thresholds — flag a URL that is bad in itself, whether
  * or not it moved since last fortnight. LCP 4000ms is Google's own "poor"
@@ -216,6 +226,11 @@ function medianMetrics(runs) {
   };
 }
 
+/** Pure: sum of transferSize across a row's biggestJsRequests, 0 if none. */
+function bundleTransferTotal(row) {
+  return (row.biggestJsRequests || []).reduce((sum, r) => sum + (r.transferSize || 0), 0);
+}
+
 /* ---------------------------------------------------------------------------
  * PURE delta / regression logic (unit-tested via --self-test, no network).
  * prevByUrl may be null (first run — nothing to diff against).
@@ -237,7 +252,13 @@ function detectRegressions(prevByUrl, currByUrl) {
     if (typeof prev.tbt === 'number' && prev.tbt > 0 && typeof curr.tbt === 'number') {
       const tbtPct = (curr.tbt - prev.tbt) / prev.tbt;
       if (tbtPct > TBT_WORSEN_PCT) {
-        reasons.push(`TBT ${Math.round(prev.tbt)}ms → ${Math.round(curr.tbt)}ms (+${Math.round(tbtPct * 100)}%)`);
+        const prevBundle = bundleTransferTotal(prev);
+        const currBundle = bundleTransferTotal(curr);
+        const bundlePct = prevBundle > 0 ? Math.abs(currBundle - prevBundle) / prevBundle : null;
+        const bundleFlat = bundlePct !== null && bundlePct < BUNDLE_FLAT_THRESHOLD_PCT;
+        if (!bundleFlat) {
+          reasons.push(`TBT ${Math.round(prev.tbt)}ms → ${Math.round(curr.tbt)}ms (+${Math.round(tbtPct * 100)}%)`);
+        }
       }
     }
     if (typeof prev.totalBytes === 'number' && prev.totalBytes > 0 && typeof curr.totalBytes === 'number') {
@@ -575,6 +596,19 @@ function selfTest() {
       { u: { ...baseline, tbt: 3200 } },
     ).length, 0);
 
+  // TBT regression + flat bundle (<2% transfer delta) → runner noise, suppressed (#9106, #11397).
+  const bundledBaseline = { ...baseline, biggestJsRequests: [{ url: 'common.js', transferSize: 853750 }, { url: 'index.js', transferSize: 576009 }] };
+  check('TBT +35% but bundle flat (+0.01%) → no regression (noise)',
+    detectRegressions(
+      { u: bundledBaseline },
+      { u: { ...bundledBaseline, tbt: 3915, biggestJsRequests: [{ url: 'common.js', transferSize: 854204 }, { url: 'index.js', transferSize: 575652 }] } },
+    ).length, 0);
+  check('TBT +35% and bundle also grew >2% → still a regression',
+    detectRegressions(
+      { u: bundledBaseline },
+      { u: { ...bundledBaseline, tbt: 3915, biggestJsRequests: [{ url: 'common.js', transferSize: 950000 }, { url: 'index.js', transferSize: 576009 }] } },
+    ).length, 1);
+
   // Transfer bytes: >15% growth regresses, <=15% does not.
   check('transfer +20% → regression',
     detectRegressions(
@@ -753,5 +787,7 @@ if (require.main === module) {
 
 module.exports = {
   extractMetrics, median, medianMetrics, detectRegressions, detectChronic, chronicSignature, buildIssueBody, buildTelegramText,
+  bundleTransferTotal,
   URLS, HOMEPAGE_URL, SCORE_DROP_THRESHOLD, TBT_WORSEN_PCT, TRANSFER_GROW_PCT, SCORE_FLOOR, LCP_CEILING_MS, LIGHTHOUSE_RUNS_PER_URL,
+  BUNDLE_FLAT_THRESHOLD_PCT,
 };

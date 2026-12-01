@@ -118,7 +118,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Meinl
 
 - Brann Dailor (Mastodon) — Cymbals — since 2000s — /drummer/brann-dailor
-- Chris Adler (ex-Lamb of God / Firstborne) — Cymbals — since 2000s — /drummer/chris-adler
+- Chris Adler (ex-Lamb of God / Firstborne) — Cymbals — since 2012 — /drummer/chris-adler
 - Matt Halpern (Periphery) — Cymbals — since 2010s (signature model) — /drummer/matt-halpern
 - Dirk Verbeuren (Megadeth) — Cymbals — since 2022 — /drummer/dirk-verbeuren
 - Chris Turner (Oceans Ate Alaska) — Cymbals — since 2017 — /drummer/chris-turner

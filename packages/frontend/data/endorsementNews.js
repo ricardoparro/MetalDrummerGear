@@ -786,7 +786,7 @@ export const ENDORSEMENT_TIMELINE = {
     band: 'ex-Lamb of God / Firstborne',
     currentEndorsements: {
       drums: { brand: 'Mapex', model: 'Saturn in Satin Black Maple Burl', since: '2010s', signature: true },
-      cymbals: { brand: 'Meinl', model: 'Byzance & Pure Alloy', since: '2000s' },
+      cymbals: { brand: 'Meinl', model: 'Byzance & Pure Alloy', since: '2012' },
       sticks: { brand: 'Promark', model: 'TX5AXW Chris Adler Signature', since: '2000s', signature: true },
       heads: { brand: 'Evans', since: '2000s' },
       hardware: { brand: 'Trick', model: 'Pro V', since: '2010s' },

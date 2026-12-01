@@ -33,7 +33,7 @@
 - **Inflation-adjusted to 2026:** ~$15,100
 - **Notable:** Kollias joined Nile in 2004, replacing Tony Laureano, and his Pearl endorsement began immediately. Annihilation of the Wicked (2005) set a new technical benchmark for death metal drumming and remains one of the genre's most celebrated performances.
 
-### Those Whom the Gods Detest Era (2009–2014)
+### Those Whom the Gods Detest Era (2009–2015)
 
 - **Drums:** Pearl Reference Pure — all-maple shells, 22" kick, 8"/10"/12"/14"/16" toms
 - **Snare:** Pearl (specific model not independently verified)
@@ -73,7 +73,7 @@
 A: George Kollias's original 2005 Pearl Reference setup — the rig behind Nile's Annihilation of the Wicked — cost approximately $9,000. Adjusted for 2026 inflation, that's equivalent to roughly $15,100. His current Pearl Masterworks Series setup with Zildjian A Custom cymbals and ddrum triggers is valued at approximately $18,000 at current retail.
 
 **Q: What drums does George Kollias play?**
-A: George Kollias has played Pearl drums since joining Nile in 2004 — starting with the Reference Series on Annihilation of the Wicked (2005), upgrading to the all-maple Pearl Reference Pure shells for Those Whom the Gods Detest (2009–2014), and moving to his current Pearl Masterworks Series kit (custom finish) for the Vile Nilotic Rites era (2015–present).
+A: George Kollias has played Pearl drums since joining Nile in 2004 — starting with the Reference Series on Annihilation of the Wicked (2005), upgrading to the all-maple Pearl Reference Pure shells for Those Whom the Gods Detest (2009–2015), and moving to his current Pearl Masterworks Series kit (custom finish) for the Vile Nilotic Rites era (2015–present).
 
 **Q: How fast does George Kollias play?**
 A: George Kollias is widely regarded as one of extreme metal's fastest drummers, capable of sustaining blast beats at 240+ BPM while maintaining note-for-note clarity — a skill he built over two decades starting in the Greek metal underground and refined across Nile's technically demanding catalog.

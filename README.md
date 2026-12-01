@@ -61,23 +61,27 @@ packages/
 .roadie/        # Roadie agent configuration
 ```
 
-## Newsletter Subscription Notifications
+## Newsletter — Behind the Kit
 
-The newsletter form does not use a third-party email provider. Instead, each new
-subscription pings a **Telegram bot** with the subscriber's email so the owner
-sees who signed up in real time (the same bot the daily digest and watchdog use).
+Consent-based signup saves to PostgreSQL before notifying Telegram. A durable
+outbox retries failed notifications. The scheduled collector finds metal drumming
+stories, prepares a monthly draft (weekly configurable), and sends a private
+review link to Telegram. Approving the saved draft queues individual emails via
+Resend, with unsubscribe links and delivery/bounce tracking.
 
-Set both env vars in **Vercel → Settings → Environment Variables** (the
-serverless function runs on Vercel and can't read GitHub Actions secrets):
+**Production activation still requires database and email configuration.** Nothing
+is mailed without sender setup, `NEWSLETTER_SEND_ENABLED=true`, and explicit
+approval of an edition. The recovered subscribers currently live in the private
+local database, outside Git. See [setup, operation and recovery](docs/newsletter.md)
+and the [initial project audit](docs/audits/2026-11-27-project-newsletter-audit.md).
 
 ```bash
-TELEGRAM_BOT_TOKEN=123456789:xxxxx   # the bot token
-TELEGRAM_CHAT_ID=123456789           # the chat/owner id to notify
+node --test tests/newsletter-*.test.mjs
+npm run build
+# Requires Playwright Chromium, or PLAYWRIGHT_CHANNEL=chrome.
+node scripts/verify-newsletter-flow.mjs
+node scripts/verify-newsletter-review.mjs
 ```
-
-Without these, subscriptions still succeed and are stored/logged, but no Telegram
-ping is sent (the API logs a warning). Subscribers are persisted in Vercel KV when
-`KV_REST_API_URL`/`KV_REST_API_TOKEN` are set, otherwise logged for manual pickup.
 
 ## Documentation
 

@@ -55,7 +55,7 @@ const getShareUrl = (drummer = null, platform = 'direct') => {
   
   if (drummer) {
     const drummerSlug = drummer.name.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
-    utmParams.set('drummer', drummerSlug);
+    utmParams.set('match', drummerSlug);
   }
   return `${baseUrl}?${utmParams.toString()}`;
 };
@@ -99,7 +99,7 @@ const updateShareMeta = (drummer, matchPercentage = null) => {
   const matchText = matchPercentage ? ` - ${matchPercentage}% Match` : '';
   const title = `I Drum Like ${drummer.name}!${matchText} | MetalForge Quiz`;
   const description = `I got ${drummer.name} (${drummer.band})! Take the Metal Drummer Quiz to find out which legendary drummer's setup and style matches yours! 🤘`;
-  const shareUrl = `https://metalforge.io/quiz?result=${drummerSlug}`;
+  const shareUrl = `https://metalforge.io/quiz?match=${drummerSlug}`;
   
   // Issue #682: Use dynamic OG image with MetalForge branding
   const image = getDynamicOgImageUrl(drummer, matchPercentage);
@@ -122,7 +122,8 @@ const updateShareMeta = (drummer, matchPercentage = null) => {
   
   // Update URL without refresh for better sharing
   if (typeof window !== 'undefined' && window.history) {
-    window.history.replaceState({}, '', shareUrl);
+    const { pathname, search } = new URL(shareUrl);
+    window.history.replaceState({}, '', pathname + search);
   }
 };
 

@@ -41,3 +41,6 @@ test-results/
 
 # Claude Code local-only settings (machine-specific approvals)
 .claude/settings.local.json
+
+# Private newsletter imports, local database, and rendered drafts
+.newsletter/

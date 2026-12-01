@@ -4345,19 +4345,19 @@ export const ENDORSEMENT_TIMELINE = {
     name: 'John Longstreth',
     band: 'Origin',
     currentEndorsements: {
-      drums: { brand: 'Pearl', since: '1990s' },
+      drums: { brand: 'Pearl', since: '2006' },
       cymbals: { brand: 'Meinl', model: 'Classics Custom Dark Series', since: '2000s' },
       sticks: { brand: 'Scorpion Percussion', model: '"Wee Heavy" Signature', since: '2010s' },
       hardware: { brand: 'ACD Unlimited', model: 'Bass Drum Pedals + FootBlaster Triggers', since: '2010s' },
     },
     timeline: [
       {
-        year: 1995,
+        year: 2006,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: null,
         to: 'Pearl',
-        notes: 'Played Pearl drums from Angelcorpse\'s 1995 formation through his ongoing tenure in Origin, recording "Informis Infinitas Inhumanitas" (2002) and "Chaosmos" (2022)',
+        notes: 'Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career (reunion onward, recording "Antithesis" through "Chaosmos"); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse and early Origin years',
       },
       {
         year: 2010,

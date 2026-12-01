@@ -193,7 +193,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Nick Menza (Megadeth) — Drums — since 1997 — /drummer/nick-menza
 - Nick Menza (Megadeth) — Hardware/Pedals — since 1990 — /drummer/nick-menza
 - Jimmy DeGrasso (Megadeth) — Drums — since 2008 — /drummer/jimmy-degrasso
-- John Longstreth (Origin) — Drums — since 1990s — /drummer/john-longstreth
+- John Longstreth (Origin) — Drums — since 2006 — /drummer/john-longstreth
 - Waltteri Väyrynen (Opeth) — Drums — since 2010s — /drummer/waltteri-vayrynen
 
 ### Pro-Mark
@@ -1190,7 +1190,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### John Longstreth (Origin)
 
-- **1995** (Drums): Signed with Pearl — Played Pearl drums from Angelcorpse's 1995 formation through his ongoing tenure in Origin, recording "Informis Infinitas Inhumanitas" (2002) and "Chaosmos" (2022)
+- **2006** (Drums): Signed with Pearl — Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career (reunion onward, recording "Antithesis" through "Chaosmos"); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse and early Origin years
 - **2010** (Cymbals): Signed with Meinl — Signed with Meinl Cymbals, per the brand's own artist page — Classics Custom Dark series (8" Splash, 14" Hi-Hats, 18" China) plus a Generation X 12"/14" Trash Hat
 - **2010** (Drumsticks): Signature product: Scorpion Percussion "Wee Heavy" Signature Drumsticks — Scorpion Percussion credits him as a signature artist for its "Wee Heavy" stick model on the brand's own artist page
 - **2010** (Hardware/Pedals): Signed with ACD Unlimited — Endorses ACD Unlimited hardware, using the brand's Bass Drum Pedals and FootBlaster Triggers

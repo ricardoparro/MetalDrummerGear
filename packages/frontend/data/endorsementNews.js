@@ -2987,7 +2987,7 @@ export const ENDORSEMENT_TIMELINE = {
   'morgan-agren': {
     slug: 'morgan-agren',
     name: 'Morgan Ågren',
-    band: "Mats/Morgan Band / Devin Townsend Project",
+    band: "Mats/Morgan Band / Devin Townsend Project (ex)",
     currentEndorsements: {
       drums: { brand: 'Sonor', model: 'SQ2 Beech', since: '2012' },
       cymbals: { brand: 'Paiste', model: 'Signature / 2002 Series', since: '1988' },

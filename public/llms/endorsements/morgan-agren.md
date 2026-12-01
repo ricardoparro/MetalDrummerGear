@@ -1,7 +1,7 @@
 # Morgan Ågren — Brand Endorsements
 
 **Drummer:** Morgan Ågren
-**Band:** Mats/Morgan Band / Devin Townsend Project
+**Band:** Mats/Morgan Band / Devin Townsend Project (ex)
 **Profile:** https://metalforge.io/drummers/morgan-agren/endorsements
 
 ---
@@ -58,4 +58,4 @@ A: See the Endorsement History section above for a full timeline of Morgan Ågre
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

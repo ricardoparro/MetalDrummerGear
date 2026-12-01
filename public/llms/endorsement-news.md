@@ -74,7 +74,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Drumheads — since 2010 — /drummer/travis-orbin
 - Blake Richardson (Between the Buried and Me) — Drumheads — since 2018 — /drummer/blake-richardson
 - Chris Turner (Oceans Ate Alaska) — Drumheads — since 2017 — /drummer/chris-turner
-- Derek Roddy (Nile (ex-Hate Eternal)) — Drumheads — since 2001 — /drummer/derek-roddy
+- Derek Roddy (Hate Eternal) — Drumheads — since 2001 — /drummer/derek-roddy
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Drumheads — since 2014 — /drummer/hannes-grossmann
 - Jason Bittner (Shadows Fall / Overkill) — Drumheads — since 1997 — /drummer/jason-bittner
 - Jocke Wallgren (Amon Amarth) — Drumheads — since 2016 — /drummer/jocke-wallgren
@@ -122,7 +122,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Matt Halpern (Periphery) — Cymbals — since 2010s (signature model) — /drummer/matt-halpern
 - Dirk Verbeuren (Megadeth) — Cymbals — since 2022 — /drummer/dirk-verbeuren
 - Chris Turner (Oceans Ate Alaska) — Cymbals — since 2017 — /drummer/chris-turner
-- Derek Roddy (Nile (ex-Hate Eternal)) — Cymbals — since 1994 — /drummer/derek-roddy
+- Derek Roddy (Hate Eternal) — Cymbals — since 1994 — /drummer/derek-roddy
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Cymbals — since 2001 — /drummer/hannes-grossmann
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Cymbals — since 2010 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Cymbals — since 1990s — /drummer/paul-mazurkiewicz
@@ -353,8 +353,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Blake Richardson (Between the Buried and Me) — Hardware/Pedals — since 2018 — /drummer/blake-richardson
 - Chris Turner (Oceans Ate Alaska) — Drums — since 2017 — /drummer/chris-turner
 - Chris Turner (Oceans Ate Alaska) — Hardware/Pedals — since 2017 — /drummer/chris-turner
-- Derek Roddy (Nile (ex-Hate Eternal)) — Drums — since 2001 — /drummer/derek-roddy
-- Derek Roddy (Nile (ex-Hate Eternal)) — Hardware/Pedals — since 2000 — /drummer/derek-roddy
+- Derek Roddy (Hate Eternal) — Drums — since 2001 — /drummer/derek-roddy
+- Derek Roddy (Hate Eternal) — Hardware/Pedals — since 2000 — /drummer/derek-roddy
 - Raymond Herrera (Fear Factory) — Drums — since 1995 — /drummer/raymond-herrera
 - Tim Yeung (Morbid Angel) — Drums — since 2005 — /drummer/tim-yeung
 - Tim Yeung (Morbid Angel) — Hardware/Pedals — since 2005 — /drummer/tim-yeung
@@ -374,7 +374,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Jay Weinberg (ex-Suicidal Tendencies) — Drumsticks — since 2014 — /drummer/jay-weinberg
 - Brann Dailor (Mastodon) — Drumsticks — since 2000s — /drummer/brann-dailor
 - Paul Bostaph (Slayer / Testament / Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
-- Derek Roddy (Nile (ex-Hate Eternal)) — Drumsticks — since 2001 — /drummer/derek-roddy
+- Derek Roddy (Hate Eternal) — Drumsticks — since 2001 — /drummer/derek-roddy
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumsticks — since 2011 — /drummer/mike-mangini
 - Nick Menza (Megadeth) — Drumsticks — since 1997 (signature model) — /drummer/nick-menza
 
@@ -913,7 +913,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2014** (Cymbals): Switched from Sabian AA/HH to Sabian AAX/HHX — Refined his Sabian setup to the brighter AAX crashes and darker HHX ride heard from the War Eternal era onward
 - Profile: https://metalforge.io/drummer/daniel-erlandsson
 
-### Derek Roddy (Nile (ex-Hate Eternal))
+### Derek Roddy (Hate Eternal)
 
 - **1994** (Cymbals): Signed with Meinl — Started with Meinl cymbals during his formative underground death metal years with Aurora Borealis
 - **2000** (Hardware/Pedals): Signed with Tama — Adopted Tama Speed Cobra double pedals while touring as Nile's live drummer, drawn to the speed and stability the extreme tempos demanded

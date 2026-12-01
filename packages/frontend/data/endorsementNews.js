@@ -2691,7 +2691,7 @@ export const ENDORSEMENT_TIMELINE = {
   'derek-roddy': {
     slug: 'derek-roddy',
     name: 'Derek Roddy',
-    band: 'Nile (ex-Hate Eternal)',
+    band: 'Hate Eternal',
     currentEndorsements: {
       drums: { brand: 'Tama', model: 'Starclassic Bubinga', since: '2001' },
       cymbals: { brand: 'Meinl', model: 'Byzance / Mb20 Heavy Series', since: '1994' },

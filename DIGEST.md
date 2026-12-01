@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-01 08:18 UTC · Window: last 12h*
+*Generated 2026-12-01 19:11 UTC · Window: last 12h*
 
 ---
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **20** |
-| Open `seo-proposal` issues | 16 |
+| Open `ai-fix` issues | **25** |
+| Open `seo-proposal` issues | 24 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **18** |
-| Issues closed in window | 17 |
-| Commits to `main` in window | 23 |
+| Open PRs | 5 |
+| PRs merged in window | **14** |
+| Issues closed in window | 12 |
+| Commits to `main` in window | 19 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **738** |
-| Sessions | 800 |
-| Page views | 1,124 |
-| Engagement rate | 51.00% |
+| Active users | **791** |
+| Sessions | 853 |
+| Page views | 1,185 |
+| Engagement rate | 50.29% |
 | GSC impressions | 22,771 |
 | GSC clicks | 386 |
 | GSC CTR | 1.70% |
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,817 |
-| Est. ad revenue / mo | **~€14.45** |
-| Progress to €1000/mo | 1.4% |
-| Pageviews/mo needed for €1000 | ~333,333 (69× current) |
+| Est. pageviews / mo | ~5,079 |
+| Est. ad revenue / mo | **~€15.24** |
+| Progress to €1000/mo | 1.5% |
+| Pageviews/mo needed for €1000 | ~333,333 (66× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -72,21 +72,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Verify YouTube Videos | 19 | 10 | 9 |
-| Check Sitemap Drift | 18 | 9 | 9 |
-| Verify Data Modules | 18 | 9 | 9 |
-| PR Merger | 17 | 17 | 0 |
-| Check llms freshness | 10 | 1 | 9 |
-| Perf Budget Gate | 9 | 0 | 9 |
+| PR Merger | 16 | 15 | 0 |
+| Verify YouTube Videos | 16 | 11 | 0 |
+| Perf Budget Gate | 10 | 3 | 2 |
+| Check Sitemap Drift | 10 | 5 | 0 |
+| Check llms freshness | 10 | 5 | 0 |
+| Verify Data Modules | 10 | 5 | 0 |
+| Verify API Modules | 6 | 6 | 0 |
+| Validate Workflow Permissions | 5 | 5 | 0 |
+| Check Vercel Bot Rewrites | 5 | 5 | 0 |
+| Newsletter signup regression tests | 5 | 5 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| SEO Agent | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
+| SEO Agent | 1 | 0 | 0 |
 | Health Check | 1 | 1 | 0 |
 | CEO Agent | 1 | 1 | 0 |
 | Deploy to Production (batched) | 1 | 1 | 0 |
-| Check performance (L4) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -97,8 +99,12 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-01 00:30 (cheap pulse — 8/8 proposals verified+promoted #11372-11378/#11380)
 - 2026-12-01 06:17 (cheap pulse — 8/8 proposals verified+promoted #11381-11388)
 
-## 📦 Shipped to main (18)
+## 📦 Shipped to main (14)
 
+- #11419 Add durable newsletter signup and reviewed monthly editions
+- #11418 fix: #11400 SEO: Raymond Herrera drummerEvolution.js sticks fabricated as Vater Power 5B in 3 of 4 eras — verified Pro-Mark 5A Oak Nylon Tip
+- #11417 fix: #11399 SEO: Travis Orbin drummerEvolution.js sticks fabricated as Vic Firth 5A across all 3 eras — verified 5B
+- #11416 fix: #11398 SEO: Morgan Ågren endorsementNews.js presents ended Devin Townsend Project tenure as current band
 - #11410 fix: #11397 📉 L4 Performance Watch — 6 regressed · 2 chronically slow
 - #11409 fix: #11397 📉 L4 Performance Watch — 6 regressed · 2 chronically slow
 - #11405 fix: #11384 SEO: jay-weinberg.md endorsements — presents Suicidal Tendencies as current band, departed Jan 2026 per bands.js
@@ -109,22 +115,16 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - #11403 fix: #11383 SEO: daray.md endorsements — fabricates 'replaced Hellhammer' in Dimmu Borgir, root says Tony Laureano
 - #11402 fix: #11382 SEO: bill-ward.md endorsements — stale Pro-Mark sticks claim, contradicts #11369's Ludwig 2B Hickory fix
 - #11401 fix: #11381 SEO: aquiles-priester.md endorsements — wrong Angra join year (2000 vs verified 2001)
-- #11396 fix: #11377 SEO: gear-history/frost.md snare depth wrong — 14x6" vs verified 14x5.5" (api/drummers/index.js + snares.js)
-- #11395 fix: #11380 SEO: gear-history/george-kollias.md era end-year off by one (2014 vs root's 2015) + do-not-re-flip note on Vic Firth signature claim
-- #11394 fix: #11378 SEO: gear-history/gavin-harrison.md invents a 2018/Dissolution date for the 12" Protean snare — root says 2016, no album tie
-- #11393 fix: #11376 SEO: gear-history/derek-roddy.md fabricates brands for 2 pre-2008 eras root explicitly hedges as undocumented
-- #11392 fix: #11375 SEO: gear-history/daniel-erlandsson.md Wages of Sin-era (2001) gear block is wholesale fabricated vs root
-- _+3 more_
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 109h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 668h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2977h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3073h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3250h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 120h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 678h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2988h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3084h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3261h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-11-30 19:08 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-01 00:27 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,89 +8,89 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 752 |
-| Sessions | 821 |
-| Page views | 1,154 |
-| Engagement rate | 52.25% |
-| Avg session (s) | 101 |
+| Active users | 705 |
+| Sessions | 765 |
+| Page views | 1,083 |
+| Engagement rate | 51.37% |
+| Avg session (s) | 100 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 68 | 54 |
-| /drummer/mario-duplantier | 22 | 12 |
-| /drummers | 18 | 6 |
+| / | 66 | 51 |
+| /drummers | 22 | 6 |
+| /drummer/mario-duplantier | 21 | 11 |
 | /drummers/mario-duplantier/evolution | 17 | 3 |
-| /drummer/eloy-casagrande | 16 | 13 |
 | /articles/from-mars-to-sirius-drum-setup | 15 | 11 |
-| /articles/reign-in-blood-drum-setup | 13 | 7 |
-| /drummer/bill-ward | 13 | 8 |
+| /drummer/eloy-casagrande | 15 | 12 |
+| /drummer/bill-ward | 14 | 9 |
 | /drummer/igor-cavalera | 13 | 9 |
 | /songs/fastest-metal-songs | 13 | 9 |
+| /bpm | 12 | 3 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 526 | 458 |
-| Direct | 290 | 290 |
-| Unassigned | 10 | 9 |
+| Organic Search | 480 | 421 |
+| Direct | 281 | 281 |
+| Unassigned | 11 | 10 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 215 | 191 |
-| Singapore | 191 | 191 |
-| Canada | 32 | 29 |
-| Brazil | 28 | 27 |
+| United States | 187 | 169 |
+| Singapore | 183 | 183 |
+| Canada | 29 | 27 |
 | Germany | 28 | 21 |
-| Australia | 27 | 26 |
-| United Kingdom | 20 | 19 |
-| China | 19 | 12 |
-| Finland | 15 | 14 |
+| Brazil | 27 | 26 |
+| Australia | 26 | 25 |
+| United Kingdom | 21 | 20 |
+| China | 19 | 11 |
+| Finland | 16 | 15 |
 | Sweden | 14 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 22,103 |
-| Clicks | 366 |
-| CTR | 1.66% |
+| Impressions | 19,055 |
+| Clicks | 306 |
+| CTR | 1.61% |
 | Avg position | 7.4 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| mario duplantier drum kit | 55 | 4 | 7.27% | 7.7 |
+| mario duplantier drum kit | 54 | 4 | 7.41% | 7.7 |
 | jaska raatikainen drum set | 6 | 2 | 33.33% | 8.5 |
 | shannon larkin drum kit | 8 | 2 | 25.00% | 1.8 |
-| vinnie paul drum kit | 34 | 2 | 5.88% | 8.3 |
-| abe cunningham drum kit | 28 | 1 | 3.57% | 9.0 |
-| best death metal drummer | 2 | 1 | 50.00% | 3.0 |
+| vinnie paul drum kit | 33 | 2 | 6.06% | 8.3 |
+| abe cunningham drum kit | 26 | 1 | 3.85% | 9.0 |
+| best death metal drummer | 1 | 1 | 100.00% | 5.0 |
 | bill ward black sabbath drum kit | 3 | 1 | 33.33% | 2.0 |
-| bill ward drum setup 1970 | 3 | 1 | 33.33% | 3.7 |
-| charlie benante drum kit | 18 | 1 | 5.56% | 5.8 |
 | death metal drum kit | 8 | 1 | 12.50% | 3.4 |
+| death metal drum set | 3 | 1 | 33.33% | 3.7 |
+| eloy casagrande drumset | 5 | 1 | 20.00% | 5.2 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 7,697 | 116 | 1.51% | 7.3 |
-| deu | 853 | 21 | 2.46% | 5.9 |
-| can | 1,123 | 19 | 1.69% | 7.7 |
-| aus | 840 | 17 | 2.02% | 7.2 |
-| fra | 367 | 14 | 3.81% | 7.5 |
-| bra | 928 | 12 | 1.29% | 8.5 |
-| gbr | 1,323 | 10 | 0.76% | 7.6 |
-| pol | 342 | 9 | 2.63% | 6.2 |
-| swe | 261 | 9 | 3.45% | 6.9 |
-| bel | 145 | 8 | 5.52% | 5.8 |
+| usa | 6,572 | 89 | 1.35% | 7.4 |
+| deu | 723 | 17 | 2.35% | 6.0 |
+| can | 991 | 16 | 1.61% | 7.8 |
+| aus | 690 | 15 | 2.17% | 7.3 |
+| fra | 318 | 13 | 4.09% | 7.4 |
+| gbr | 1,117 | 10 | 0.90% | 7.6 |
+| bra | 803 | 9 | 1.12% | 8.5 |
+| swe | 229 | 9 | 3.93% | 6.9 |
+| irl | 148 | 8 | 5.41% | 6.6 |
+| bel | 127 | 7 | 5.51% | 6.0 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| joey jordison drum kit | 71 | 1.41% | 9.5 | open issue to answer better |
-| joey jordison drum set | 65 | 1.54% | 10.1 | open issue to answer better |
+| joey jordison drum kit | 61 | 1.64% | 9.3 | open issue to answer better |
+| joey jordison drum set | 56 | 1.79% | 10.4 | open issue to answer better |
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

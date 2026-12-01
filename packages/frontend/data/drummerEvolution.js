@@ -10826,9 +10826,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Vater Power 5B',
-            details: 'Heavy hickory for maximum impact',
-            notes: 'Heavier stick choice that would remain a constant through his entire career.',
+            item: 'Pro-Mark 5A Oak Nylon Tip',
+            details: 'Oak hickory with nylon tip',
+            notes: 'Early stick choice ahead of the long-running Pro-Mark endorsement he maintained for the rest of his career.',
             change: null,
           },
           heads: {
@@ -10897,9 +10897,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.NEW,
           },
           sticks: {
-            item: 'Vater Power 5B',
-            details: 'Continued heavy hickory choice',
-            notes: 'Maintained heavy sticks for power and durability.',
+            item: 'Pro-Mark 5A Oak Nylon Tip',
+            details: 'Continued Pro-Mark oak hickory choice',
+            notes: 'Maintained the Pro-Mark 5A for consistent feel and durability.',
             change: null,
           },
           heads: {
@@ -10968,9 +10968,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Vater Power 5B',
-            details: 'Continued heavy hickory choice',
-            notes: 'Maintained heavy sticks for the high-impact triggered playing this era demanded.',
+            item: 'Pro-Mark 5A Oak Nylon Tip',
+            details: 'Continued Pro-Mark oak hickory choice',
+            notes: 'Maintained the Pro-Mark 5A for the high-impact triggered playing this era demanded.',
             change: null,
           },
           heads: {

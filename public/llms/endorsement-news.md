@@ -1053,7 +1053,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Daray (Dimmu Borgir)
 
-- **2008** (Drums): Signed with Pearl — Replaced Hellhammer in Dimmu Borgir and brought his Pearl Reference Pure kit (custom black finish, double 22" kick) into the band, first tracked on studio debut "Abrahadabra" (2010)
+- **2008** (Drums): Signed with Pearl — Replaced touring drummer Tony Laureano in Dimmu Borgir and brought his Pearl Reference Pure kit (custom black finish, double 22" kick) into the band, first tracked on studio debut "Abrahadabra" (2010)
 - **2008** (Cymbals): Signed with Paiste — Built his setup around Paiste RUDE and 2002 series cymbals (15" Sound Edge Hi-Hats, 22" RUDE Power Ride) for durability and projection across Dimmu Borgir's festival-scale live shows
 - **2010** (Hardware/Pedals): Signed with Pearl — Used the Pearl Demon Drive chain-drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir
 - **2014** (Drums): Switched from Pearl to Tama — Switched to a Tama Starclassic Performer B/B kit in Piano Black, with a 14"x6.5" S.L.P. Black Brass snare (LBR1465); date is best-available, anchored to his appearance at the TAMA 40th Anniversary Drum Festival on July 5, 2014

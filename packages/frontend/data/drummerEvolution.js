@@ -10053,7 +10053,7 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           snare: {
-            item: 'Tama Starclassic Bubinga 14"x6"',
+            item: 'Tama Starclassic Bubinga 14"x5.5"',
             details: 'Bubinga shell, dry cutting tone',
             notes: 'Matching Starclassic Bubinga snare adopted alongside the 2013 kit switch.',
             change: CHANGE_TYPES.SWITCH,

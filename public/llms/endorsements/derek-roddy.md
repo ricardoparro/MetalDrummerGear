@@ -1,7 +1,7 @@
 # Derek Roddy — Brand Endorsements
 
 **Drummer:** Derek Roddy
-**Band:** Nile (ex-Hate Eternal)
+**Band:** Hate Eternal
 **Profile:** https://metalforge.io/drummers/derek-roddy/endorsements
 
 ---
@@ -57,4 +57,4 @@ A: See the Endorsement History section above for a full timeline of Derek Roddy'
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

@@ -177,8 +177,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Daniel Erlandsson (Arch Enemy) — Hardware/Pedals — since 2001 — /drummer/daniel-erlandsson
 - Jocke Wallgren (Amon Amarth) — Drums — since 2016 — /drummer/jocke-wallgren
 - Jocke Wallgren (Amon Amarth) — Hardware/Pedals — since 2005 — /drummer/jocke-wallgren
-- Mike Mangini (Dream Theater) — Drums — since 2019 — /drummer/mike-mangini
-- Mike Mangini (Dream Theater) — Hardware/Pedals — since 2011 — /drummer/mike-mangini
+- Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drums — since 2019 — /drummer/mike-mangini
+- Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Hardware/Pedals — since 2011 — /drummer/mike-mangini
 - Nick Augusto (ex-Trivium) — Drums — /drummer/nick-augusto
 - Paul Mazurkiewicz (Cannibal Corpse) — Drums — since 1990s — /drummer/paul-mazurkiewicz
 - Paul Mazurkiewicz (Cannibal Corpse) — Hardware/Pedals — since 1990s — /drummer/paul-mazurkiewicz
@@ -252,7 +252,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Aquiles Priester (Angra / W.A.S.P.) — Drumheads — since 1996 — /drummer/aquiles-priester
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Drumheads — since 2011 — /drummer/arin-ilejay
 - Daniel Erlandsson (Arch Enemy) — Drumheads — since 2001 — /drummer/daniel-erlandsson
-- Mike Mangini (Dream Theater) — Drumheads — since 2011 — /drummer/mike-mangini
+- Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumheads — since 2011 — /drummer/mike-mangini
 - Morgan Ågren (Mats/Morgan Band / Devin Townsend Project) — Drumheads — since 1988 — /drummer/morgan-agren
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumheads — since 1990s — /drummer/paul-mazurkiewicz
 - Pete Sandoval (Morbid Angel) — Drumheads — since 1989 — /drummer/pete-sandoval
@@ -289,7 +289,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Shannon Larkin (Godsmack) — Cymbals — since 2002 — /drummer/shannon-larkin
 - Blake Richardson (Between the Buried and Me) — Cymbals — since 2018 — /drummer/blake-richardson
 - Daniel Erlandsson (Arch Enemy) — Cymbals — since 2014 — /drummer/daniel-erlandsson
-- Mike Mangini (Dream Theater) — Cymbals — since 2011 — /drummer/mike-mangini
+- Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Cymbals — since 2011 — /drummer/mike-mangini
 - Nick Augusto (ex-Trivium) — Cymbals — /drummer/nick-augusto
 - Ray Luzier (Korn) — Cymbals — since 2013 — /drummer/ray-luzier
 - Richard Christy (Death) — Cymbals — since 1998 — /drummer/richard-christy
@@ -375,7 +375,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Brann Dailor (Mastodon) — Drumsticks — since 2000s — /drummer/brann-dailor
 - Paul Bostaph (Slayer / Testament / Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
 - Derek Roddy (Nile (ex-Hate Eternal)) — Drumsticks — since 2001 — /drummer/derek-roddy
-- Mike Mangini (Dream Theater) — Drumsticks — since 2011 — /drummer/mike-mangini
+- Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumsticks — since 2011 — /drummer/mike-mangini
 - Nick Menza (Megadeth) — Drumsticks — since 1997 (signature model) — /drummer/nick-menza
 
 ### Vic Firth
@@ -952,12 +952,13 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2019** (Hardware/Pedals): Renewed Pearl deal — Continued with the Pearl Demon Drive double pedal through Berserker (2019), which demanded both extended blast-beat passages and the band's signature gallop
 - Profile: https://metalforge.io/drummer/jocke-wallgren
 
-### Mike Mangini (Dream Theater)
+### Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023))
 
 - **2010** (Drums): Signed with Pearl — Signed with Pearl after winning the Dream Theater audition documented in "The Spirit Carries On," bringing his Masterworks Maple configuration to "A Dramatic Turn of Events" (2011)
 - **2011** (Cymbals): Signed with Sabian — Adopted the Sabian HHX/AAX combination for his Dream Theater debut, pairing HHX Evolution hi-hats with AAX X-Plosion crashes
 - **2011** (Drumsticks): Signed with Vater — Began playing what became his Vater Mike Mangini Wicked Piston (VHMMWP) model, designed around his biomechanical analysis of stick motion
 - **2019** (Drums): Switched from Pearl Masterworks Maple to Pearl Reference Pure — Moved to Pearl's single-species maple Reference Pure shells for "Distance Over Time" (2019), suited to the album's live-in-the-studio approach at Yonderbarn Studios
+- **2026** (Drums): Renewed Pearl deal — Mike Portnoy's 2023 return to Dream Theater ended Mangini's thirteen-year run with the band; he re-emerged in June 2026 as Godsmack's touring drummer, continuing on his Pearl Reference Pure kit
 - Profile: https://metalforge.io/drummer/mike-mangini
 
 ### Morgan Ågren (Mats/Morgan Band / Devin Townsend Project)

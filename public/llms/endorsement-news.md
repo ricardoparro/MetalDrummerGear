@@ -89,7 +89,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Evans / Remo
 
-- Ryan Van Poederooyen (Devin Townsend Project) — Drumheads — since 2002 — /drummer/ryan-van-poederooyen
+- Ryan Van Poederooyen (Devin Townsend Project) — Drumheads — since 2009 — /drummer/ryan-van-poederooyen
 
 ### Gibraltar
 
@@ -184,8 +184,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Mazurkiewicz (Cannibal Corpse) — Hardware/Pedals — since 1990s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drums — since 2013 — /drummer/ray-luzier
 - Richard Christy (Death) — Drums — since 1998 — /drummer/richard-christy
-- Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2002 — /drummer/ryan-van-poederooyen
-- Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2002 — /drummer/ryan-van-poederooyen
+- Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2009 — /drummer/ryan-van-poederooyen
+- Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2009 — /drummer/ryan-van-poederooyen
 - Daray (Dimmu Borgir) — Hardware/Pedals — since 2010 — /drummer/daray
 - Kevin Talley (Dying Fetus) — Drums — since 2000 — /drummer/kevin-talley
 - Kevin Talley (Dying Fetus) — Hardware/Pedals — since 2000 — /drummer/kevin-talley
@@ -293,7 +293,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Nick Augusto (ex-Trivium) — Cymbals — /drummer/nick-augusto
 - Ray Luzier (Korn) — Cymbals — since 2013 — /drummer/ray-luzier
 - Richard Christy (Death) — Cymbals — since 1998 — /drummer/richard-christy
-- Ryan Van Poederooyen (Devin Townsend Project) — Cymbals — since 2002 — /drummer/ryan-van-poederooyen
+- Ryan Van Poederooyen (Devin Townsend Project) — Cymbals — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Cymbals — since 2005 — /drummer/tim-yeung
 - Kevin Talley (Dying Fetus) — Cymbals — since 2000 — /drummer/kevin-talley
 - Martin Axenrot (Opeth) — Cymbals — since 2006 — /drummer/martin-axenrot
@@ -406,7 +406,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumsticks — since 2000s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drumsticks — since 2013 — /drummer/ray-luzier
 - Richard Christy (Death) — Drumsticks — since 1998 — /drummer/richard-christy
-- Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2002 — /drummer/ryan-van-poederooyen
+- Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Drumsticks — since 2005 — /drummer/tim-yeung
 - Daray (Dimmu Borgir) — Drumsticks — since 2008 — /drummer/daray
 - Kevin Talley (Dying Fetus) — Drumsticks — since 2000 — /drummer/kevin-talley
@@ -1034,10 +1034,10 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Ryan Van Poederooyen (Devin Townsend Project)
 
-- **2002** (Drums): Signed with Pearl — Anchored Devin Townsend's "Accelerated Evolution" (2003) — his recording debut with Devin Townsend Band — on a Pearl Reference Series maple/mahogany hybrid kit with dual 22" x 18" kicks, a setup he kept through the Devin Townsend Project catalogue (2002–2018)
-- **2002** (Cymbals): Signed with Sabian — Built his cymbal setup around Sabian AAX and HHX pieces (14" AAX Hi-Hats, 16" AAX Crash, 18" HHX Crash, 20" HHX Ride, 18" AAX China) starting with "Accelerated Evolution" (2003), unchanged through "Deconstruction" (2011) and "Transcendence" (2016)
-- **2002** (Drumsticks): Signed with Vic Firth — Played Vic Firth American Classic 5B sticks starting with Devin Townsend's "Accelerated Evolution" (2003), carried across the Devin Townsend Project catalogue through "Transcendence" (2016)
-- **2002** (Drumheads): Signed with Evans / Remo — Set up Evans EMAD/EC2 and Remo Powerstroke 3 heads starting with "Accelerated Evolution" (2003), unchanged through the Devin Townsend Project catalogue (2002–2018)
+- **2009** (Drums): Signed with Pearl — First documented Pearl Reference Series endorsement, established after rejoining Devin Townsend for the newly formed Devin Townsend Project in 2009; his prior 2002–2007 Devin Townsend Band years (including "Accelerated Evolution," 2003) have no single fixed gear brand documented
+- **2009** (Cymbals): Signed with Sabian — Built his cymbal setup around Sabian AAX and HHX pieces starting with "Addicted" (2009), unchanged through "Deconstruction" (2011) and "Transcendence" (2016)
+- **2009** (Drumsticks): Signed with Vic Firth — First documented Vic Firth relationship, playing American Classic 5B sticks starting with "Addicted" (2009), carried across the Devin Townsend Project catalogue through "Transcendence" (2016)
+- **2009** (Drumheads): Signed with Evans / Remo — Rounded out the Pearl/Sabian rig with Evans and Remo heads starting with "Addicted" (2009), unchanged through the Devin Townsend Project catalogue (2009–2018)
 - **2011** (Hardware/Pedals): Renewed Pearl deal — Carried the Pearl Demon Drive double bass pedal across "Deconstruction" and "Ghost" (both 2011), released the same day and recorded on the same physical kit
 - Profile: https://metalforge.io/drummer/ryan-van-poederooyen
 

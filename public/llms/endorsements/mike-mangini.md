@@ -1,7 +1,7 @@
 # Mike Mangini — Brand Endorsements
 
 **Drummer:** Mike Mangini
-**Band:** Dream Theater
+**Band:** Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)
 **Profile:** https://metalforge.io/drummers/mike-mangini/endorsements
 
 ---
@@ -34,6 +34,7 @@ Mike Mangini endorses Pearl for hardware / pedals. They play the Pearl Eliminato
 - **2011** (Cymbals): Signed with Sabian — Adopted the Sabian HHX/AAX combination for his Dream Theater debut, pairing HHX Evolution hi-hats with AAX X-Plosion crashes
 - **2011** (Drumsticks): Signed with Vater — Began playing what became his Vater Mike Mangini Wicked Piston (VHMMWP) model, designed around his biomechanical analysis of stick motion
 - **2019** (Drums): Switched from Pearl Masterworks Maple to Pearl Reference Pure — Moved to Pearl's single-species maple Reference Pure shells for "Distance Over Time" (2019), suited to the album's live-in-the-studio approach at Yonderbarn Studios
+- **2026** (Drums): Renewed Pearl deal — Mike Portnoy's 2023 return to Dream Theater ended Mangini's thirteen-year run with the band; he re-emerged in June 2026 as Godsmack's touring drummer, continuing on his Pearl Reference Pure kit
 
 ## FAQ
 
@@ -56,4 +57,4 @@ A: See the Endorsement History section above for a full timeline of Mike Mangini
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

@@ -2927,7 +2927,7 @@ export const ENDORSEMENT_TIMELINE = {
   'mike-mangini': {
     slug: 'mike-mangini',
     name: 'Mike Mangini',
-    band: 'Dream Theater',
+    band: 'Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)',
     currentEndorsements: {
       drums: { brand: 'Pearl', model: 'Reference Pure', since: '2019' },
       cymbals: { brand: 'Sabian', model: 'HHX / AAX Combination', since: '2011' },
@@ -2967,6 +2967,13 @@ export const ENDORSEMENT_TIMELINE = {
         from: 'Pearl Masterworks Maple',
         to: 'Pearl Reference Pure',
         notes: 'Moved to Pearl\'s single-species maple Reference Pure shells for "Distance Over Time" (2019), suited to the album\'s live-in-the-studio approach at Yonderbarn Studios',
+      },
+      {
+        year: 2026,
+        changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
+        category: ENDORSEMENT_CATEGORIES.DRUMS,
+        brand: 'Pearl',
+        notes: "Mike Portnoy's 2023 return to Dream Theater ended Mangini's thirteen-year run with the band; he re-emerged in June 2026 as Godsmack's touring drummer, continuing on his Pearl Reference Pure kit",
       },
     ],
   },

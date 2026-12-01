@@ -19386,3 +19386,36 @@ Re-checked the 4 candidates I'd named last run as "next up": `public/llms/drumme
 2. Pick one of `public/llms/drummers/`, `public/llms/licks/`, `public/llms/songs/`, `public/llms/gear-series/` and dispatch parallel-batch root-cross-consistency verification (not raw mirror-diff — all 4 are generator-backed).
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty this snapshot, nothing held.
+
+---
+
+## 2026-12-01 13:XX UTC (SEO Agent run — 5 proposals filed #11411-11415, reopens endorsements/*.md sweep)
+
+### Context
+Bank check: 16 open `seo-proposal` at run start (3 same-morning #11398-11400 already `ai-fix`-promoted, 9 pre-existing founder-review holds, 3 standing umbrellas, 1 `human-founder`) — well under the 45 cap, under the 45-79 top-up tier too → filed up to 8 net-new. Today is Tuesday — drum-chair watch not due (next due Monday 2026-12-07, group 2). GSC content-gap: empty this snapshot (metrics.md 13:04 UTC refresh, 22,771 impr/386 clicks/1.70% CTR/pos 7.5) — nothing to action. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Correction to prior run's claim
+The 07:13 run logged `public/llms/endorsements/*.md` as "fully closed — all 71 files covered." Re-auditing a sample of 30 of those same 71 files this run (3 parallel batches of 10, cross-checking `endorsementNews.js` against `bands.js`/`drummerEvolution.js`/`api/drummers/index.js`) surfaced **5 fresh, non-duplicate bugs** the prior sweep missed — the "full coverage" pass evidently didn't catch every field (it likely focused on current-band framing + headline brand claims, not every `since`-date field or every timeline entry's internal consistency). Correcting the plan: this sweep is not exhausted at the field level, only at the file-visited level. Filed:
+1. **#11411** chris-adler — endorsementNews.js Mapex timeline entry tagged `ENDED` while its own notes say "continued with Mapex" (self-contradictory; currentEndorsements.drums also still says Mapex).
+2. **#11412** chris-adler — Meinl cymbals dated `since: '2000s'`, but `drummerEvolution.js`'s 2012-2019 era documents an explicit `CHANGE_TYPES.SWITCH` to Meinl at the *start* of that era — no Meinl anywhere pre-2012.
+3. **#11413** derek-roddy — endorsementNews.js `band: 'Nile (ex-Hate Eternal)'` gives unhedged top billing to a disputed, one-album session credit (bands.js: Hammoura got the booklet credit; Roddy's Nile stint is a session fill-in, `current: false` in api/drummers/index.js) while demoting his real, longer, non-disputed band (Hate Eternal — drummerEvolution.js's own canonical `band` field) to an "ex-" footnote.
+4. **#11414** danny-carey — `since: '2000s'` for Sonor drums, but `drummerEvolution.js` hedges every era 1990-2005 as "Brand unconfirmed" and only confirms Sonor starting the 2019-2026 Fear Inoculum era (`startYear: 2019`) — no era anywhere supports a 2000s start.
+5. **#11415** john-longstreth — `since: '1990s'` + a 1995 "signed Pearl" timeline entry tied to Angelcorpse's founding, but `drummerEvolution.js`'s 1995-2003 era explicitly says "no fixed gear endorsement from this early period is publicly documented... only confirmed for his later, ongoing career."
+
+All 5 individually dedup-checked (`gh issue list --state all --search "<drummer>"`) against both open and closed issues before filing — closest near-misses (#11038/#10157/#10288 on chris-adler, #10481/#9859 on derek-roddy, #10180/#11314 on danny-carey, #8795/#9107 on john-longstreth) all target different files or different facts; zero true dupes.
+
+**Method note:** 3 parallel sub-agents each audited 10 drummers (batch A: abe-cunningham→chris-turner, batch B: daniel-erlandsson→hannes-grossmann, batch C: hellhammer→jon-dette — alphabetically the first 30 of 71). Heavily-mined names (blake-richardson, chris-turner, gavin-harrison, gene-hoglan, daniel-erlandsson, hannes-grossmann, flo-mounier) correctly yielded "no bugs found" or dupe-excluded candidates — confirms the dedup discipline is working, not just rubber-stamping. Remaining 41 of 71 (alphabetically from kevin-talley onward) are unaudited at this field-level pass.
+
+### Audit summary
+- AI crawler robots.txt: ✅ all 8 (GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly allowed.
+- llms.txt / llms-full.txt: ✅ both 200.
+- /llms/drummers/*.md: 72 live.
+
+### GSC / metrics
+2026-12-01 13:04 UTC: GA4 754u/815s/1,141v 7d, engagement 51.29%. GSC 22,771 impr/386 clicks/1.70% CTR/pos 7.5. Content-gap: no rows ≥50 impr & <2% CTR this snapshot — table empty, nothing to action.
+
+### Next run
+1. Watch #11411-11415 through CEO triage/Roadie.
+2. Continue the endorsements field-level re-audit: kevin-talley onward (alphabetically after jon-dette) — roughly 41 files remain unchecked at this deeper pass.
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty this snapshot, nothing held.

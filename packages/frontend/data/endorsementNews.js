@@ -1032,7 +1032,7 @@ export const ENDORSEMENT_TIMELINE = {
     currentEndorsements: {
       drums: { brand: 'Ludwig', model: 'Standard / Club Date Series', since: '1968' },
       cymbals: { brand: 'Zildjian', model: 'Avedis Series', since: '1971' },
-      sticks: { brand: 'Pro-Mark', model: 'Standard 5A/5B equivalent', since: '1970' },
+      sticks: { brand: 'Ludwig', model: '2B Hickory', since: '1968' },
       heads: { brand: 'Remo', model: 'Ambassador Coated', since: '1970' },
       hardware: { brand: 'Ludwig', model: 'Speed King Pedal', since: '1970' },
     },
@@ -1069,12 +1069,12 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Upgraded to a 22" Ludwig bass drum (from the 20" used on "Paranoid") to match Tony Iommi\'s down-tuned riffs on "Master of Reality"',
       },
       {
-        year: 1970,
+        year: 1968,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.STICKS,
         from: null,
-        to: 'Pro-Mark',
-        notes: 'Played Pro-Mark sticks in a Standard 5A/5B equivalent model from around the "Paranoid" era onward',
+        to: 'Ludwig',
+        notes: 'Played Ludwig 2B Hickory sticks from Black Sabbath\'s formation onward, maintained as a career-long preference',
       },
       {
         year: 1970,

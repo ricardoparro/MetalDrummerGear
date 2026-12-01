@@ -529,7 +529,7 @@ export const ENDORSEMENT_TIMELINE = {
   'jay-weinberg': {
     slug: 'jay-weinberg',
     name: 'Jay Weinberg',
-    band: 'Suicidal Tendencies',
+    band: 'ex-Suicidal Tendencies',
     currentEndorsements: {
       drums: { brand: 'SJC Custom Drums', since: '2014' },
       cymbals: { brand: 'Zildjian', since: '2014' },
@@ -591,6 +591,13 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         brand: 'SJC Custom Drums',
         notes: 'Continued with SJC after joining Suicidal Tendencies',
+      },
+      {
+        year: 2026,
+        changeType: ENDORSEMENT_CHANGE_TYPES.ENDED,
+        category: ENDORSEMENT_CATEGORIES.DRUMS,
+        brand: 'SJC',
+        notes: 'Departed Suicidal Tendencies in January 2026 citing the birth of his first child and other music projects; gear endorsements (SJC, Zildjian, Vater, Evans, DW) unaffected',
       },
     ],
   },

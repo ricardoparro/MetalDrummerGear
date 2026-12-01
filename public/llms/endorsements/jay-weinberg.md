@@ -1,7 +1,7 @@
 # Jay Weinberg — Brand Endorsements
 
 **Drummer:** Jay Weinberg
-**Band:** Suicidal Tendencies
+**Band:** ex-Suicidal Tendencies
 **Profile:** https://metalforge.io/drummers/jay-weinberg/endorsements
 
 ---
@@ -37,6 +37,7 @@ Jay Weinberg endorses DW for hardware / pedals. This partnership began in 2014.
 - **2014** (Hardware / Pedals): Signed with DW — Joined DW hardware when becoming Slipknot drummer
 - **2023** (Drums): Ended SJC endorsement — Left Slipknot in November 2023, maintained all endorsements
 - **2024** (Drums): Renewed SJC Custom Drums deal — Continued with SJC after joining Suicidal Tendencies
+- **2026** (Drums): Ended SJC endorsement — Departed Suicidal Tendencies in January 2026 citing the birth of his first child and other music projects; gear endorsements (SJC, Zildjian, Vater, Evans, DW) unaffected
 
 ## FAQ
 
@@ -59,4 +60,4 @@ A: See the Endorsement History section above for a full timeline of Jay Weinberg
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

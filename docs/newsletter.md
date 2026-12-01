@@ -5,27 +5,26 @@ Start **monthly**, with 3–6 links covering players, performances, gear and new
 Use an original introduction and short personal notes. Review relevance and the
 original sources before approving; the automated collector is a starting point.
 
-## Current state — 27 November 2026
+## Current state — 1 December 2026
 
-Production rollout preparation on 1 December: release branch
-`codex/newsletter-production` is based on current main (`ad4a25477`), preserving
-150 intervening commits. All 131 tests, production build and both browser checks
-pass on that base. Vercel now has the monthly cadence, canonical URL, send-disabled
-flag, permanent signing secret and cron secret configured for production. The
-database connection and Resend setup still require account sign-in, and the sender
-postal/reply addresses are pending. No production deployment has been made.
-
-- Implemented locally; not deployed and no subscriber emails sent.
-- Eight screenshot records recovered into `.newsletter/postgres`, a persistent
-  local PostgreSQL database. The private JSON import and database are ignored by
-  Git. Signup dates retain minute precision. Legacy consent timestamps are null,
-  with screenshot provenance recorded instead of inventing consent evidence.
-- Live RSS collection produced seven candidates; stricter headline filtering
-  retained five drumming stories in the first private draft.
-- Production Vercel currently has Telegram credentials but lacks newsletter
-  database and email configuration. Vercel sign-in requires owner authentication.
-- Monthly is the default. Weekly is supported by configuration. Sending remains
-  disabled until configuration, a sender test, and explicit edition approval.
+- Production storage is ready in the existing Supabase **Wyper** project,
+  private schema `metalforge_newsletter`. All eight recovered subscribers are
+  imported with their original signup dates and screenshot provenance.
+- Vercel production has the restricted database connection and verified TLS CA,
+  monthly cadence, canonical URL, send-disabled flag, permanent signing secret,
+  cron secret, and existing Telegram credentials. The unused free Neon database
+  is disconnected and empty.
+- A five-story first draft is stored in production, unapproved. No subscriber
+  emails have been sent. Resend's `news.metalforge.io` domain is awaiting DNS
+  verification; the sending key, webhook and public sender contact details
+  remain to be configured before email delivery can be enabled.
+- Release PR #11419 includes the newsletter flow and deployment-check repairs:
+  generated endorsement data refreshed, the Playwright runner pinned to Ubuntu
+  24.04, and gear-history datasets kept out of the initial shared browser bundle.
+  The initial bundle fell from 5,602.8 KiB to 4,317.6 KiB, within the existing
+  5,021.0 KiB budget. Monthly is the default; weekly is supported by configuration.
+- The private legacy recovery files remain under the original worktree's ignored
+  `.newsletter/` directory. Do not copy them into Git or a deployment artifact.
 
 ## Flow
 
@@ -70,7 +69,9 @@ approve an edition by visiting a link.
 Approval freezes content, sender configuration, unsubscribe links and recipients
 in one database statement. Each recipient gets a separate email. The worker
 checks subscription status immediately before dispatch. Signed Resend webhooks
-record delivery/click events and suppress bounced/complaining addresses.
+record delivery/click events and suppress bounced/complaining addresses. Events
+without the `newsletter=metalforge` tag are ignored, keeping other applications
+on the shared Resend account separate.
 
 ## Production setup
 

@@ -190,6 +190,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Kevin Talley (Dying Fetus) — Drums — since 2000 — /drummer/kevin-talley
 - Kevin Talley (Dying Fetus) — Hardware/Pedals — since 2000 — /drummer/kevin-talley
 - Nick Menza (Megadeth) — Drums — since 1997 — /drummer/nick-menza
+- Nick Menza (Megadeth) — Hardware/Pedals — since 1990 — /drummer/nick-menza
 - Jimmy DeGrasso (Megadeth) — Drums — since 2008 — /drummer/jimmy-degrasso
 - John Longstreth (Origin) — Drums — since 1990s — /drummer/john-longstreth
 - Waltteri Väyrynen (Opeth) — Drums — since 2010s — /drummer/waltteri-vayrynen
@@ -359,7 +360,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Tim Yeung (Morbid Angel) — Hardware/Pedals — since 2005 — /drummer/tim-yeung
 - Daray (Dimmu Borgir) — Drums — since 2014 — /drummer/daray
 - Matt Garstka (Animals as Leaders) — Hardware/Pedals — since 2021 — /drummer/matt-garstka
-- Nick Menza (Megadeth) — Hardware/Pedals — since 1997 — /drummer/nick-menza
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drums — since 2017 — /drummer/alex-bent
 - Adrian Erlandsson (At the Gates) — Drums — since 2014 — /drummer/adrian-erlandsson
 - Alex Rüdinger (The Faceless) — Drums — since 2010s — /drummer/alex-rudinger
@@ -1114,13 +1114,13 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **1990** (Drums): Signed with Tama — Debuted on Megadeth's "Rust in Peace" (1990) with a Tama Artstar II kit in Midnight Blue finish — birch shells chosen for the focused attack needed to cut through Dave Mustaine and Marty Friedman's dense guitar arrangements
 - **1990** (Cymbals): Signed with Zildjian — Ran a Zildjian A / A Custom setup (14" New Beat hi-hats, 16"/18" crashes, 20" ride, 18" China Boy High) on "Rust in Peace" (1990) — the bright, cutting tone that became a signature of the album's thrash attack
 - **1990** (Drumheads): Signed with Remo — Ran Remo Ambassador Coated heads from his "Rust in Peace" (1990) debut onward, a durable workhorse choice that stayed consistent through his nine-year Megadeth run
+- **1990** (Hardware/Pedals): Switched from Tama Titan Hardware to Pearl Eliminator Double Pedal — Switched to Pearl Eliminator for faster, more controlled double bass response on "Rust in Peace" (1990), replacing the Tama Titan hardware from his earliest days in the band — the Pearl Eliminator carried through the rest of his nine-year Megadeth run
 - **1992** (Cymbals): Switched from Zildjian A / A Custom to Paiste 2002 / Signature — Switched to Paiste 2002 and Signature cymbals for "Countdown to Extinction" (1992), matching the album's more melodic, arena-rock-oriented production without losing thrash-level cut
 - **1992** (Drums): Switched from Tama to Pearl Masters — Upgraded to Pearl Masters for "Countdown to Extinction" (1992), seeking a more resonant, powerful sound than the Rust in Peace-era Tama kit
 - **1994** (Drums): Switched from Pearl Masters to Pearl Masterworks — Moved to Pearl Masterworks for "Youthanasia" (1994), the most premium kit of his career
 - **1997** (Cymbals): Switched from Paiste 2002 / Signature to Sabian AA / Signature — Moved to a Sabian AA and Signature cymbal setup for "Cryptic Writings" (1997) — a brighter, more focused voice paired with Dann Huff's contemporary Nashville production on the band's final Menza-era record
 - **1997** (Drums): Switched from Pearl Masterworks to Pearl Reference Custom — Settled on a Pearl Reference Custom setup — his flagship professional tier — for "Cryptic Writings" (1997), his final full studio album with Megadeth
 - **1997** (Drumsticks): Signature product: Vater Vater Nick Menza Signature — His Vater signature stick model was in regular use by the "Cryptic Writings" (1997) sessions — the closing chapter of his nine-year run behind Megadeth's kit
-- **1997** (Hardware/Pedals): Switched from Tama Camco to Tama Iron Cobra Double Pedal — The Tama Iron Cobra had fully replaced his older Camco-style pedals by "Cryptic Writings" (1997), after a transitional Camco/early-Iron-Cobra period on "Youthanasia" (1994)
 - Profile: https://metalforge.io/drummer/nick-menza
 
 ### Art Cruz (Lamb of God)

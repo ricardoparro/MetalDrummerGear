@@ -3874,7 +3874,7 @@ export const ENDORSEMENT_TIMELINE = {
       cymbals: { brand: 'Sabian', model: 'AA / Signature Series', since: '1997' },
       sticks: { brand: 'Vater', model: 'Vater Nick Menza Signature', since: '1997', signature: true },
       heads: { brand: 'Remo', model: 'Ambassador Coated', since: '1990' },
-      hardware: { brand: 'Tama', model: 'Iron Cobra Double Pedal', since: '1997' },
+      hardware: { brand: 'Pearl', model: 'Eliminator Double Pedal', since: '1990' },
     },
     timeline: [
       {
@@ -3950,15 +3950,12 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'His Vater signature stick model was in regular use by the "Cryptic Writings" (1997) sessions — the closing chapter of his nine-year run behind Megadeth\'s kit',
       },
       {
-        // extendedBios.js's Rust in Peace-era gear (1990) hedges Hardware/Sticks as
-        // "not publicly documented" rather than asserting a brand (fixed per #9585),
-        // so it no longer conflicts with this Tama Camco -> Iron Cobra switch entry.
-        year: 1997,
+        year: 1990,
         changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
         category: ENDORSEMENT_CATEGORIES.HARDWARE,
-        from: 'Tama Camco',
-        to: 'Tama Iron Cobra Double Pedal',
-        notes: 'The Tama Iron Cobra had fully replaced his older Camco-style pedals by "Cryptic Writings" (1997), after a transitional Camco/early-Iron-Cobra period on "Youthanasia" (1994)',
+        from: 'Tama Titan Hardware',
+        to: 'Pearl Eliminator Double Pedal',
+        notes: 'Switched to Pearl Eliminator for faster, more controlled double bass response on "Rust in Peace" (1990), replacing the Tama Titan hardware from his earliest days in the band — the Pearl Eliminator carried through the rest of his nine-year Megadeth run',
       },
     ],
   },

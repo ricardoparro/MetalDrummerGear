@@ -3492,7 +3492,7 @@ export const ENDORSEMENT_TIMELINE = {
         changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         brand: 'Tama',
-        notes: 'Carried the Tama Starclassic Bubinga / Sabian / Tama Speed Cobra setup into his debut Morbid Angel album "Illud Divinum Insanus" (2011), maintaining it through "Kingdoms Disdained" (2017)',
+        notes: 'Carried the Tama Starclassic Bubinga / Sabian / Tama Speed Cobra setup into his debut Morbid Angel album "Illud Divinum Insanus" (2011), maintained through the remainder of his 2010-2015 tenure',
       },
       {
         year: 2005,

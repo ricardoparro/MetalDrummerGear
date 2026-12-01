@@ -30,6 +30,7 @@ import {
   CURRENT_YEAR,
   CPI_DATA,
 } from '../data/gearPriceHistory';
+export { hasPriceHistoryData, getPriceHistoryDrummerSlugs };
 import { colors } from '../colors';
 import { spacing } from '../spacing';
 

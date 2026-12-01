@@ -797,7 +797,7 @@ function updateLicksHubMeta(drummerName, drummerSlug, licks) {
 
 // Drummer Gear Evolution Timeline (Issue #767) - Visual History of Setup Changes
 // URL: /drummers/[slug]/evolution
-// Lazy loaded for performance optimization - 31KB component + 15KB data
+// Keep the growing dataset behind the component's single lazy entry point.
 const LazyDrummerEvolutionPage = lazy(() => import('./components/DrummerEvolutionPage').then(m => ({ default: m.DrummerEvolutionPage })));
 let _drummerEvolutionModule = null;
 let _drummerEvolutionLoadPromise = null;
@@ -805,11 +805,8 @@ const loadDrummerEvolution = () => import('./components/DrummerEvolutionPage');
 
 function preloadDrummerEvolution() {
   if (!_drummerEvolutionLoadPromise) {
-    _drummerEvolutionLoadPromise = Promise.all([
-      loadDrummerEvolution(),
-      import('./data/drummerEvolution')
-    ]).then(([component, data]) => {
-      _drummerEvolutionModule = { ...component, ...data };
+    _drummerEvolutionLoadPromise = loadDrummerEvolution().then(component => {
+      _drummerEvolutionModule = component;
       return _drummerEvolutionModule;
     });
   }
@@ -846,11 +843,8 @@ const loadGearPriceHistory = () => import('./components/GearPriceHistoryPage');
 
 function preloadGearPriceHistory() {
   if (!_gearPriceHistoryLoadPromise) {
-    _gearPriceHistoryLoadPromise = Promise.all([
-      loadGearPriceHistory(),
-      import('./data/gearPriceHistory')
-    ]).then(([component, data]) => {
-      _gearPriceHistoryModule = { ...component, ...data };
+    _gearPriceHistoryLoadPromise = loadGearPriceHistory().then(component => {
+      _gearPriceHistoryModule = component;
       return _gearPriceHistoryModule;
     });
   }

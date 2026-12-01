@@ -53,7 +53,7 @@ const CHUNK_NAME_RE = /\/_expo\/static\/js\/web\/([A-Za-z0-9_]+?)-[a-f0-9]{32}\.
 const IMAGE_PATH_RE = /\.(png|jpe?g|webp|gif|svg|ico)$/i;
 
 async function probeHomepage() {
-  const browser = await chromium.launch();
+  const browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL });
   try {
     const page = await browser.newPage();
     const requestedPaths = [];
@@ -62,7 +62,7 @@ async function probeHomepage() {
       if (url.origin === BASE_URL) requestedPaths.push(url.pathname);
     });
 
-    await page.goto(`${BASE_URL}/`, { waitUntil: 'networkidle' });
+    await page.goto(`${BASE_URL}/?ci_test=true`, { waitUntil: 'networkidle' });
     await page.waitForTimeout(3000);
 
     return requestedPaths;

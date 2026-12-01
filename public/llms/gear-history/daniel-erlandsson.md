@@ -13,15 +13,15 @@
 
 ### Wages of Sin Era (2001)
 
-- **Drums:** Pearl Masters Premium — 6-piece maple shell pack; 22"x18" kick, 10"x8" rack, 12"x9" rack, 14"x12" floor, 16"x14" floor
-- **Snare:** Pearl Free-Floating Steel 14"x5"
-- **Cymbals:** Sabian AAX Series — 14" hi-hats, 16" crash, 18" crash, 20" ride, 18" AAX china
-- **Pedal:** Pearl Eliminator P-2002B double pedal
-- **Sticks:** ProMark 5B Hickory
+- **Drums:** Pearl Export / Session Series — Poplar/maple shells: 22" kick, 10"/12"/14"/16" toms
+- **Snare:** Pearl Sensitone 14"x5.5", steel shell
+- **Cymbals:** Sabian AA/HH — 14" hi-hats, 16"/18" crashes, 20" ride
+- **Pedal:** Pearl P-2002C Eliminator Double Pedal
+- **Sticks:** Vic Firth 5B
 - **Heads:** Remo Ambassador (toms), Coated Ambassador (snare), Powerstroke 3 (kick)
-- **Original setup cost (2001):** ~$5,188
-- **Inflation-adjusted to 2026:** ~$9,597
-- **Notable:** Wages of Sin introduced Angela Gossow as vocalist and elevated Arch Enemy to international prominence. Erlandsson's Pearl Masters Premium provided a balanced maple tone that supported Michael Amott's melody-driven guitar leads without overwhelming the mix. His precise snare work and controlled double-kick patterns on 'Enemy Within' and 'Burning Angel' became the template for Arch Enemy's rhythmic identity.
+- **Original setup cost (2001):** ~$3,500
+- **Inflation-adjusted to 2026:** ~$6,500
+- **Notable:** Wages of Sin introduced Angela Gossow as vocalist and elevated Arch Enemy to international prominence. Erlandsson's Pearl Export / Session Series kit provided a road-ready, working-band tone that supported Michael Amott's melody-driven guitar leads without overwhelming the mix. His precise snare work and controlled double-kick patterns on 'Enemy Within' and 'Burning Angel' became the template for Arch Enemy's rhythmic identity.
 
 ### Anthems of Rebellion / Doomsday Machine Era (2003–2005)
 

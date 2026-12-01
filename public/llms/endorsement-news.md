@@ -98,6 +98,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Ludwig
 
 - Bill Ward (Black Sabbath) — Drums — since 1968 — /drummer/bill-ward
+- Bill Ward (Black Sabbath) — Drumsticks — since 1968 — /drummer/bill-ward
 - Bill Ward (Black Sabbath) — Hardware/Pedals — since 1970 — /drummer/bill-ward
 - Art Cruz (Lamb of God) — Drums — since 2019 — /drummer/art-cruz
 - Jon Dette (Slayer) — Drums — since 1996 — /drummer/jon-dette
@@ -196,7 +197,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Pro-Mark
 
-- Bill Ward (Black Sabbath) — Drumsticks — since 1970 — /drummer/bill-ward
 - Abe Cunningham (Deftones) — Drumsticks — since 1997 — /drummer/abe-cunningham
 - Nick Augusto (ex-Trivium) — Drumsticks — /drummer/nick-augusto
 - Raymond Herrera (Fear Factory) — Drumsticks — since 1995 — /drummer/raymond-herrera
@@ -654,7 +654,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 - **1968** (Drums): Signed with Ludwig — Played a Ludwig kit from Black Sabbath's formation in Birmingham through the "Paranoid" and "Master of Reality" sessions
 - **1968** (Cymbals): Signed with Super Zyn — Used Super Zyn cymbals from Black Sabbath's 1968 formation through the debut album and "Paranoid" (1970)
-- **1970** (Drumsticks): Signed with Pro-Mark — Played Pro-Mark sticks in a Standard 5A/5B equivalent model from around the "Paranoid" era onward
+- **1968** (Drumsticks): Signed with Ludwig — Played Ludwig 2B Hickory sticks from Black Sabbath's formation onward, maintained as a career-long preference
 - **1970** (Drumheads): Signed with Remo — Used Remo Ambassador Coated heads from around the "Paranoid" era onward
 - **1970** (Hardware/Pedals): Signed with Ludwig — Used a Ludwig Speed King Pedal from around the "Paranoid" era onward
 - **1971** (Cymbals): Signed with Zildjian — Switched to Avedis Zildjian hi-hats, ride, and crash starting with "Master of Reality", continuing through "Never Say Die!" (1978)
@@ -1048,7 +1048,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2005** (Drumsticks): Signed with Vic Firth — Adopted Vic Firth 5B sticks alongside his Tama/Sabian rig starting in 2005, the same pairing he carried into Divine Heresy and Morbid Angel
 - **2005** (Drumheads): Signed with Remo — Set up his Tama Starclassic Bubinga kit with Remo Powerstroke 3 heads starting in 2005, the same heads he used into Morbid Angel
 - **2005** (Hardware/Pedals): Signed with Tama — Drove his Tama Starclassic Bubinga kit with a Tama Speed Cobra 910 double pedal starting in 2005, the same pedal he carried into Morbid Angel
-- **2011** (Drums): Renewed Tama deal — Carried the Tama Starclassic Bubinga / Sabian / Tama Speed Cobra setup into his debut Morbid Angel album "Illud Divinum Insanus" (2011), maintaining it through "Kingdoms Disdained" (2017)
+- **2011** (Drums): Renewed Tama deal — Carried the Tama Starclassic Bubinga / Sabian / Tama Speed Cobra setup into his debut Morbid Angel album "Illud Divinum Insanus" (2011), maintained through the remainder of his 2010-2015 tenure
 - Profile: https://metalforge.io/drummer/tim-yeung
 
 ### Daray (Dimmu Borgir)

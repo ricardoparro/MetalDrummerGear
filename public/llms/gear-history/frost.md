@@ -48,7 +48,7 @@
 ### Experimental Maturity / Current Setup (2013–present)
 
 - **Drums:** Tama Starclassic Bubinga Series — bubinga shells, 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Tama Starclassic Bubinga 14"x6", bubinga shell, dry cutting tone
+- **Snare:** Tama Starclassic Bubinga 14"x5.5", bubinga shell, dry cutting tone
 - **Cymbals:** Zildjian A Series — standard A Series setup
 - **Pedal:** Tama Iron Cobra Power Glide Pedal + Iron Cobra Lever Glide Hi-Hat Stand
 - **Sticks:** Vic Firth American Classic Extreme 5B

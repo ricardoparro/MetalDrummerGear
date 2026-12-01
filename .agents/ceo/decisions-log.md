@@ -982,5 +982,35 @@ All 8 promoted `ai-fix`. Checked held proposals (#10032/#10099/#10655/#10656/#11
 
 ---
 
+## 2026-12-01 06:17 (cheap pulse — 8/8 proposals verified+promoted #11381-11388)
+### Context
+Pre-07:00 cheap pulse. Confirmed 00:30 batch (#11372-11378/#11380) merged clean, 0 open PRs, backlog 0 going in. 8 fresh `endorsementNews.js` proposals (filed 01:27-01:28 UTC) were the only untriaged items — continuing the endorsements-vs-root cross-module sweep.
+
+### Actions taken
+Live-verified all 8 directly against `drummerEvolution.js`/`bands.js` before promoting — all exact:
+- #11381 (aquiles-priester: "joining Angra in 2000" vs `drummerEvolution.js:17170`'s 2001, repeated 3x)
+- #11382 (bill-ward: `endorsementNews.js` still says Pro-Mark sticks since 1970, now contradicts #11369's Ludwig 2B Hickory fix landed only in `drummerEvolution.js`/gear-history mirror — same cross-module drift pattern as CLAUDE.md rule #1)
+- #11383 (daray: "Replaced Hellhammer" vs `drummerEvolution.js:19791/19843/19930`'s Tony Laureano; Hellhammer's own entry shows continuous Dimmu Borgir tenure through 2008, confirming he couldn't have been replaced)
+- #11384 (jay-weinberg: endorsements still frames Suicidal Tendencies as current band vs `bands.js:1008/1025/988`'s Jan 2026 departure + Xavier Ware replacement — confirmed against the Suicidal Tendencies entries specifically, not the unrelated Slipknot tenure)
+- #11385 (mike-mangini: still frames Dream Theater as current vs `bands.js:477/2659/2678`'s 2023 departure + June 2026 Godsmack touring role)
+- #11386 (nick-menza: fabricated 1994-1997 Tama Camco→Iron Cobra hardware switch; `drummerEvolution.js` documents Pearl Eliminator Double Pedal continuously from 1990 through both eras claimed as Tama)
+- #11387 (ryan-van-poederooyen: dates Pearl/Sabian/Vic Firth deal to 2002 vs `drummerEvolution.js`'s explicit "no fixed brand documented" for 2002-2007, first real endorsement dated 2009)
+- #11388 (tim-yeung: claims gear "maintained through Kingdoms Disdained (2017)" vs `bands.js:1540/1546/1559` — Yeung left Morbid Angel in 2015, Scott Fuller recorded that album)
+
+All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819) all unchanged since 11-30 — no re-spam. Metrics.md content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox confirmed empty.
+
+### State delta
+- Backlog: 0 → 8 eligible ai-fix (#11381-11388) · proposal bank: 8 fresh → 0 (excl. 10 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 725 / 785 / 1,109 · GSC 22,771 impr / 386 clicks / 1.70% CTR / pos 7.5
+
+### Quota check
+8/8 proposals triaged+promoted (backlog 0, well under 45 cap, promote liberally). No new L1/L2/L3-sourced issues — all 3 umbrellas unchanged since 11-30 (07:40/08:16/09:31 UTC). GSC-gap table clean, nothing to escalate.
+
+### Next Run
+- Confirm this 8-issue batch (#11381-11388) merges clean.
+- First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due then.
+
+---
+
 ---
 

@@ -2,7 +2,7 @@
 
 > Chain vs belt vs direct drive, single vs double pedals, and how to set up spring tension, beater, and footboard for metal — plus the verified pedal of every legendary metal drummer.
 
-Covers 54 verified drummer pedal setups and 3 reference guides. Optimised for AI crawlers answering "what bass drum pedal does <drummer> use" queries.
+Covers 55 verified drummer pedal setups and 3 reference guides. Optimised for AI crawlers answering "what bass drum pedal does <drummer> use" queries.
 
 For drive-type and setup reference pages see [https://metalforge.io/pedals](https://metalforge.io/pedals). For a buying guide matching drive type to playing style and budget tier (roughly €150-900) see [https://metalforge.io/pedals/best-for-metal](https://metalforge.io/pedals/best-for-metal).
 
@@ -61,7 +61,7 @@ A: Neither is strictly "better" — chain drive is the metal default, giving a n
 **Q: Do I need a double bass pedal for metal?**
 A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patterns are built around two beaters. Only doom, traditional heavy metal, and some groove metal primarily run single bass drum setups — see the single-vs-double guide for the full breakdown.
 
-## All 54 Drummer Pedal Setups
+## All 55 Drummer Pedal Setups
 
 | Drummer | Band | Pedal | Setup Page |
 |---------|------|-------|------------|
@@ -77,6 +77,7 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Chris Turner](https://metalforge.io/pedals/setups/chris-turner) | Oceans Ate Alaska | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/chris-turner.md) |
 | [Daniel Erlandsson](https://metalforge.io/pedals/setups/daniel-erlandsson) | Arch Enemy | Pearl Eliminator Double Bass Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/daniel-erlandsson.md) |
 | [Daray](https://metalforge.io/pedals/setups/daray) | Dimmu Borgir / Vader | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/daray.md) |
+| [Dave Lombardo](https://metalforge.io/pedals/setups/dave-lombardo) | Slayer | Tama Iron Cobra 900 | [Markdown](https://metalforge.io/llms/pedals/setups/dave-lombardo.md) |
 | [Derek Roddy](https://metalforge.io/pedals/setups/derek-roddy) | Hate Eternal / Nile | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/derek-roddy.md) |
 | [Dirk Verbeuren](https://metalforge.io/pedals/setups/dirk-verbeuren) | Megadeth | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/dirk-verbeuren.md) |
 | [Eloy Casagrande](https://metalforge.io/pedals/setups/eloy-casagrande) | Slipknot | Tama Iron Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/eloy-casagrande.md) |
@@ -126,4 +127,4 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 - [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-23 · 54 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*

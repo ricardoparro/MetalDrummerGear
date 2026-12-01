@@ -2323,7 +2323,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: null,
         to: 'Mapex',
-        notes: 'Built his early Mapex Saturn Series kit during his formative Hangar years, before joining Angra in 2000',
+        notes: 'Built his early Mapex Saturn Series kit during his formative Hangar years, before joining Angra in 2001',
       },
       {
         year: 1996,

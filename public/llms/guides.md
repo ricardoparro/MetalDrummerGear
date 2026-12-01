@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-11-28 · Source: https://metalforge.io
+> Last updated: 2026-12-01 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -653,7 +653,7 @@ Kollias uses matched grip with a highly refined wrist technique for both hands a
 ### Gear Setup
 
 - Drums: Pearl Pearl Masterworks Series (Maple shells)
-- Snare: Pearl Pearl Masterworks Series Snare
+- Snare: Pearl Pearl snare (specific model not independently verified)
 - Cymbals: Zildjian Zildjian A Custom Series
 - Pedals: Pearl Pearl Demon XR Pedals
 
@@ -672,7 +672,7 @@ A: George Kollias uses the Pearl Demon XR double pedal — a model he co-designe
 A: Kollias is largely self-taught but has extensively studied drumming technique and has become an educator himself through his 'Intense Metal Drumming' instructional series.
 
 **Q: What snare does George Kollias use?**
-A: Kollias plays a Pearl Masterworks Series snare tuned for extreme articulation — every note speaks cleanly at 200+ BPM, with tuning characteristics that prioritize attack definition over sustain.
+A: Kollias plays a Pearl snare (specific model not independently verified) tuned for extreme articulation — every note speaks cleanly at 200+ BPM, with tuning characteristics that prioritize attack definition over sustain.
 
 ---
 
@@ -1088,7 +1088,7 @@ A: Igor Cavalera used Pearl Masters Custom maple-shell kits during the Roots (19
 A: The tribal elements on Roots came from two sources: Igor's incorporation of Brazilian rhythmic concepts into his drumming, and Sepultura's actual recording sessions with the Xavante indigenous tribe in Brazil. Igor studied Brazilian percussion and folk rhythms and integrated those syncopation patterns and accent points into metal drumming contexts. The key is playing mid-tempo patterns with deliberate, heavy intent rather than speed — the weight of each hit matters more than its velocity.
 
 **Q: What cymbals does Igor Cavalera use?**
-A: Igor Cavalera is a current Zildjian artist, playing 14" Zildjian hi-hats, 18" and 19" Zildjian crashes, an 18" Zildjian China, a 20" Zildjian ride, and a Zildjian zbell — a setup he's played since 2006. Before that, during his Sepultura years, he used Paiste RUDE series cymbals — Paiste's loudest and most aggressive line — including 14" RUDE hi-hats, 18" and 19" RUDE Crash Rides, a 22" RUDE Power Ride, and a Paiste 2002 China for accents.
+A: Igor Cavalera is a current Zildjian artist, playing 14" Zildjian hi-hats, 18" and 19" Zildjian crashes, an 18" Zildjian China, a 20" Zildjian ride, and a Zildjian zbell — a setup he's played since 2006 when he left Sepultura's Paiste-endorsed setup to form Cavalera Conspiracy. Before that, during the Roots era, his cymbal brand is disputed between sources and left unconfirmed pending a corroborating source. Later in his Sepultura tenure he used Paiste RUDE series cymbals — Paiste's loudest and most aggressive line — including 14" RUDE hi-hats, 18" and 19" RUDE Crash Rides, a 22" RUDE Power Ride, and a Paiste 2002 China for accents.
 
 **Q: Does Igor Cavalera use double bass?**
 A: Yes. Igor Cavalera uses a double bass drum setup with Tama Iron Cobra double pedals. Unlike Nicko McBrain's single-pedal commitment, Igor uses double bass for thrash and blast-beat contexts while his tribal groove patterns often use the double bass drums to reinforce tribal accent points rather than play straight 16th-note patterns.
@@ -3051,7 +3051,7 @@ Erlandsson plays matched grip with an economical, punk-informed stroke built aro
 A: Erlandsson's defining trait is disciplined D-beat-and-blast-beat drumming that always serves the melody rather than overwhelming it. Rather than technical complexity, his identity is built on rhythmic consistency — the D-beat groove he laid down on At the Gates' Slaughter of the Soul (1995) became the template that hundreds of melodic death metal and metalcore bands spent the following decades emulating.
 
 **Q: What drums and cymbals does Adrian Erlandsson use?**
-A: Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14" x 6.5" bubinga snare. His cymbals are Sabian AAX and HHX — 15" HHX Xcelerator hi-hats, a 20" AAX Iso crash, and a 19" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and an official Vic Firth signature stick model bearing the At the Gates name. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration.
+A: Erlandsson currently plays a Tama Starclassic Bubinga kit with a matched 14" x 6.5" bubinga snare. His cymbals are Sabian AAX and HHX — 15" HHX Xcelerator hi-hats, a 20" AAX Iso crash, and a 19" Paragon China for accent work. He uses a Monolit Czarcie Kopyto double pedal and Vic Firth American Classic Rock Nylon Tip sticks, received as artist-only custom-printed batches rather than a retail Signature Series model. On Slaughter of the Soul (1995), his setup was a budget Pearl Export or Studio Fredman house kit with Zildjian A-Series cymbals and a true two-kick double bass configuration.
 
 **Q: How do I get Adrian Erlandsson's Gothenburg drum sound?**
 A: Tune the kick for punchy, defined attack, keep the snare high-tension with minimal muffling for a dry crack, and lock in the basic D-beat groove at a reduced tempo before chasing speed. Erlandsson's sound comes from rhythmic discipline at 160-200 BPM, not raw technical complexity — every D-beat and blast pattern exists to drive the melody, not compete with it.

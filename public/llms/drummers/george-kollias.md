@@ -6,7 +6,7 @@ country: "Greece"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/george-kollias"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-01"
 ---
 
 # George Kollias — Drum Kit & Gear Setup
@@ -31,7 +31,7 @@ George Kollias's drum kit and gear setup. George Kollias is a professional metal
 
 George Kollias plays a Pearl Masterworks Stadium Exotic drum kit — Piano Black with Gold Hardware — the configuration engineered for Nile's extreme technical death metal demands since 2004. As one of the fastest drummers in extreme metal, sustaining blast beats at 240+ BPM with surgical clarity, the George Kollias drum set centers on his co-designed Pearl Demon XR double pedal, which provides the linear, direct action required for rapid-fire bass drum sequences defining tracks like "Annihilation of the Wicked" and "Those Whom the Gods Detest."
 
-The cornerstone of the drum kit is a Pearl snare (the specific model has not been independently verified), delivering the cutting articulation needed to project through Nile's densely layered guitar and bass walls. Zildjian A Custom Series cymbals complete the George Kollias drum set, giving his hi-hats, crashes, and ride the bright, cutting attack that cuts through the mix. Vic Firth George Kollias Signature SGK sticks and Evans heads round out this drum set purpose-built for extreme technical death metal.
+The cornerstone of the drum kit is a Pearl snare (the specific model has not been independently verified), delivering the cutting articulation needed to project through Nile's densely layered guitar and bass walls. Zildjian A Custom Series cymbals complete the George Kollias drum set, giving his hi-hats, crashes, and ride the bright, cutting attack that cuts through the mix. Vic Firth sticks and Evans heads round out this drum set purpose-built for extreme technical death metal.
 
 ## Biography
 
@@ -229,4 +229,4 @@ Dated brand-endorsement timeline: [George Kollias's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*

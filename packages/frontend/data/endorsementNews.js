@@ -3216,7 +3216,7 @@ export const ENDORSEMENT_TIMELINE = {
   'pete-sandoval': {
     slug: 'pete-sandoval',
     name: 'Pete Sandoval',
-    band: 'Morbid Angel',
+    band: 'Terrorizer (ex-Morbid Angel)',
     currentEndorsements: {
       drums: { brand: 'ddrum', model: 'unconfirmed', since: '1989' },
       cymbals: { brand: null, model: 'not publicly documented', since: null },

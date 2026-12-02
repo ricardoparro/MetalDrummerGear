@@ -203,7 +203,7 @@ export const ENDORSEMENT_TIMELINE = {
     name: 'Lars Ulrich',
     band: 'Metallica',
     currentEndorsements: {
-      drums: { brand: 'Tama', model: 'Starclassic Maple', since: '1986', signature: 'LU1465 Snare' },
+      drums: { brand: 'Tama', model: 'Starclassic Maple', since: '1984', signature: 'LU1465 Snare' },
       cymbals: { brand: 'Zildjian', model: 'A Custom Series', since: '1981' },
       sticks: { brand: 'Ahead', model: 'Lars Ulrich Signature', since: '1996', signature: true },
       heads: { brand: 'Remo', since: '1986' },

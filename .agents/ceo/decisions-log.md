@@ -5,6 +5,36 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-02 00:23 UTC*
 
 ---
+## 2026-12-02 12:14 (cheap pulse — 6/6 proposals verified+promoted #11449-11456)
+### Context
+Pre-13:00 cheap pulse. No deep-run entry logged between 06:16 and now — the 07:xx-11:xx hourly runs correctly held/skipped per the anti-noise rule (nothing material changed; the only untriaged items were 6 proposals filed 07:11-07:21 UTC, continuing the cross-module self-contradiction sweep, sitting untouched for ~5h). Backlog 0 eligible ai-fix / 0 open PRs going in.
+
+### Actions taken
+Live-verified all 6 directly against ground truth before promoting — all exact:
+- #11449 (matt-greiner: `endorsementNews.js` sticks `since: '2017'` vs `drummerEvolution.js` `greiner-2009-constellations` era explicitly dating the same first-signature event 2009-2013 — confirmed both at lines 1257/3820-3826)
+- #11450 (dave-lombardo: `endorsementNews.js` timeline has zero entry for the Pearl→Tama drums switch despite `currentEndorsements` already asserting Tama — confirmed `drummerEvolution.js` `lombardo-2001-return` era dates it 2001, confirmed via SWITCH-flagged gear block)
+- #11453 (igor-cavalera: `api/drummers/index.js` `endorsements` array still Tama/Paiste vs the record's own verified `gear`/`kitOverview` Yamaha/Zildjian — confirmed lines 1873-1899, same bug class as closed #10674)
+- #11454 (nick-menza: same file/bug class — `endorsements` array Tama/Zildjian/Vic Firth vs verified `gear` Pearl/Sabian/Vater — confirmed lines 3470-3493)
+- #11455 (sean-reinert: root `api/drummers/index.js` Death tenure `'1989–1991'` vs `bands.js` ground truth `1991-1992` confirmed at two locations, lines 855/870 — 3 prior closed issues fixed every sibling file but missed the root)
+- #11456 (raymond-herrera: root Fear Factory tenure `'1990–2009'` vs `bands.js` verified 2006 departure (2009 is Gene Hoglan's separate stint) — confirmed `bands.js:2596` — 2 prior closed issues fixed sibling files but missed the root)
+
+All 6 promoted `ai-fix`. Held proposals (#11173 human-founder unchanged since 11-28, #3810/#3819/#2211 umbrellas unchanged since 11-30) — no re-spam. GSC content-gap table: `_no significant gaps detected_` this run — clean. Founder ideas inbox confirmed empty. L1/L2/L3 snapshots unchanged since 2026-11-30 (next weekly refresh due ~12-07) — not due this run, L2 cited count still 31/100 per #2211, above the 25-count minimum-pressure floor, no forced L2 issue. Atomic-split sweep: only the just-promoted batch (<5h old) plus the frozen roster/band `hold` issues are outside in-progress/pr-opened — nothing new eligible.
+
+### State delta
+- Backlog: 0 → 6 eligible ai-fix (#11449/#11450/#11453-11456) · proposal bank: 6 fresh → 0 (excl. 1 held human-founder + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 753 / 816 / 1,150 · GSC 23,322 impr / 376 clicks / 1.61% CTR / pos 7.7 (ticking up slightly vs prior refresh, no gap rows)
+
+### Quota check
+6/6 proposals triaged+promoted (backlog 6, well under 80 cap, promote liberally). No new L1/L2/L3-sourced issues this run (refresh not due). GSC-gap clean. L2 pressure: 31/100, above floor. Founder ideas: none. Atomic-split: nothing eligible.
+
+### Next Run
+- Confirm this 6-issue batch (#11449-11456) merges clean.
+- First run after 13:00 UTC is the mid-day pulse — check Roadie progress.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+
+---
+
+---
 ## 2026-12-02 06:16 (cheap pulse — 8/8 proposals verified+promoted #11433-11440)
 ### Context
 Pre-07:00 UTC pulse (not yet the daily deep run). 00:23 batch (#11425-11432) confirmed merged clean. Backlog 0 eligible ai-fix / 0 open PRs going in; 8 fresh proposals (filed 01:21-01:22 UTC, continuing the endorsementNews.js cross-module sweep).

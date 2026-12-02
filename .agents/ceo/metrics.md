@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 08:18 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 12:14 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 741 |
-| Sessions | 799 |
-| Page views | 1,132 |
-| Engagement rate | 50.19% |
-| Avg session (s) | 105 |
+| Active users | 753 |
+| Sessions | 816 |
+| Page views | 1,150 |
+| Engagement rate | 50.12% |
+| Avg session (s) | 107 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 71 | 56 |
+| / | 73 | 58 |
 | /drummer/mario-duplantier | 22 | 12 |
 | /drummers | 22 | 6 |
 | /drummers/mario-duplantier/evolution | 17 | 3 |
@@ -31,21 +31,21 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 498 | 440 |
-| Direct | 297 | 296 |
-| Unassigned | 18 | 17 |
+| Organic Search | 508 | 448 |
+| Direct | 303 | 302 |
+| Unassigned | 15 | 14 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 203 | 183 |
-| Singapore | 191 | 192 |
-| Brazil | 35 | 35 |
+| United States | 206 | 185 |
+| Singapore | 194 | 195 |
+| Brazil | 36 | 36 |
 | Canada | 35 | 31 |
+| Germany | 32 | 26 |
 | Australia | 30 | 29 |
-| Germany | 30 | 25 |
-| United Kingdom | 23 | 21 |
+| United Kingdom | 24 | 22 |
 | China | 13 | 5 |
 | Sweden | 13 | 11 |
 | France | 11 | 9 |

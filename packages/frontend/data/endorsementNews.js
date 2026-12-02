@@ -3458,6 +3458,14 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Rounded out the Pearl/Sabian rig with Evans and Remo heads starting with "Addicted" (2009), unchanged through the Devin Townsend Project catalogue (2009–2018)',
       },
       {
+        year: 2009,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
+        category: ENDORSEMENT_CATEGORIES.HARDWARE,
+        from: null,
+        to: 'Pearl',
+        notes: 'First documented Pearl Demon Drive double bass pedal endorsement, starting with "Addicted" (2009)',
+      },
+      {
         year: 2011,
         changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
         category: ENDORSEMENT_CATEGORIES.HARDWARE,

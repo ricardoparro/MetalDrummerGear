@@ -1581,7 +1581,7 @@ export const ENDORSEMENT_TIMELINE = {
     currentEndorsements: {
       drums: { brand: 'ddrum', model: 'Dominion Series', since: '2018' },
       cymbals: { brand: 'Paiste', model: 'RUDE / 2002 Series', since: '1987' },
-      sticks: { brand: 'Vic Firth', since: '2000s' },
+      sticks: { brand: 'Vic Firth', since: '1990' },
       heads: { brand: 'Remo', since: '1990' },
       hardware: { brand: 'DW', model: '9000 Series Double Pedal', since: '2018' },
     },
@@ -1625,6 +1625,14 @@ export const ENDORSEMENT_TIMELINE = {
         from: null,
         to: 'Remo',
         notes: 'Remo heads, established alongside his 1990 Tama Artstar II debut on "Painkiller"',
+      },
+      {
+        year: 1990,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
+        category: ENDORSEMENT_CATEGORIES.STICKS,
+        from: null,
+        to: 'Vic Firth',
+        notes: 'Vic Firth 5B established from his first Judas Priest sessions on "Painkiller"',
       },
       {
         year: 2018,

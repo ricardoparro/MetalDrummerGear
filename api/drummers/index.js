@@ -3422,7 +3422,7 @@ const drummers = [
     band: 'Death / Cynic',
     bands: [
       { name: 'Cynic', period: '1987–1994, 2006–2015', current: false },
-      { name: 'Death', period: '1989–1991', current: false }
+      { name: 'Death', period: '1991–1992', current: false }
     ],
     genre: 'Progressive Death Metal / Technical Death Metal',
     country: 'USA',

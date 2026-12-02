@@ -10,7 +10,7 @@
 
 ### Drums: Tama
 
-Lars Ulrich endorses Tama for drums. They play the Tama Starclassic Maple. This partnership began in 1986. Lars Ulrich has a signature model: the LU1465 Snare.
+Lars Ulrich endorses Tama for drums. They play the Tama Starclassic Maple. This partnership began in 1984. Lars Ulrich has a signature model: the LU1465 Snare.
 
 ### Cymbals: Zildjian
 

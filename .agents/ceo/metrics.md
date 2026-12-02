@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 01:14 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 06:16 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,44 +8,44 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 703 |
-| Sessions | 756 |
-| Page views | 1,077 |
-| Engagement rate | 50.13% |
-| Avg session (s) | 108 |
+| Active users | 735 |
+| Sessions | 793 |
+| Page views | 1,128 |
+| Engagement rate | 50.44% |
+| Avg session (s) | 106 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 67 | 52 |
+| / | 69 | 54 |
+| /drummer/mario-duplantier | 22 | 12 |
 | /drummers | 22 | 6 |
-| /drummer/mario-duplantier | 21 | 11 |
 | /drummers/mario-duplantier/evolution | 17 | 3 |
 | /articles/from-mars-to-sirius-drum-setup | 14 | 10 |
 | /drummer/bill-ward | 14 | 9 |
+| /songs/fastest-metal-songs | 14 | 9 |
 | /bpm | 12 | 3 |
-| /songs/fastest-metal-songs | 12 | 8 |
 | /articles/reign-in-blood-drum-setup | 11 | 5 |
 | /drummer/eloy-casagrande | 11 | 8 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 468 | 415 |
-| Direct | 286 | 285 |
-| Unassigned | 5 | 5 |
+| Organic Search | 497 | 439 |
+| Direct | 294 | 293 |
+| Unassigned | 15 | 14 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 189 | 172 |
-| Singapore | 187 | 188 |
-| Brazil | 33 | 33 |
+| United States | 201 | 181 |
+| Singapore | 190 | 191 |
+| Brazil | 35 | 35 |
+| Canada | 34 | 30 |
 | Australia | 30 | 29 |
-| Canada | 29 | 27 |
-| Germany | 27 | 22 |
-| United Kingdom | 21 | 19 |
+| Germany | 30 | 25 |
+| United Kingdom | 23 | 21 |
 | China | 13 | 5 |
 | Sweden | 13 | 11 |
 | France | 11 | 9 |

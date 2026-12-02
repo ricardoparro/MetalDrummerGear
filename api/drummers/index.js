@@ -1506,7 +1506,7 @@ const drummers = [
   {
     id: 21,
     name: 'Pete Sandoval',
-    band: 'Morbid Angel',
+    band: 'Terrorizer (ex-Morbid Angel)',
     bands: [
       { name: 'Morbid Angel', period: '1988–2010', current: false },
       { name: 'Terrorizer', period: '1986–1989, 2005–present', current: true }

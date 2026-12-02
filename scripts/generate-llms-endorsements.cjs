@@ -64,6 +64,15 @@ function cap(s) {
   return s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 }
 
+// A model string that already names the drummer and says "signature" (e.g.
+// "Vinnie Paul Signature Series") is itself proof of a signature product,
+// even when the data entry has no explicit `signature` flag (#11425).
+function modelImpliesSignature(name, model) {
+  if (!name || !model) return false;
+  const lowerModel = model.toLowerCase();
+  return lowerModel.includes(name.toLowerCase()) && lowerModel.includes('signature');
+}
+
 function formatCategory(cat) {
   const MAP = {
     drums: 'Drums',
@@ -125,6 +134,15 @@ function buildMarkdown(drummer) {
         const label = `${ev.brand} ${ev.product} (${ev.year})`;
         if (!sigs.some(s => s.includes(ev.product))) sigs.push(label);
       }
+    }
+  }
+  // Fallback: a model string that already names the drummer and says
+  // "signature" (e.g. "Vinnie Paul Signature Series") is itself proof of a
+  // signature product, even with no explicit `signature` flag or timeline
+  // entry (#11425). Only applied if nothing above already covered it.
+  for (const [, info] of cats) {
+    if (info.model && modelImpliesSignature(name, info.model) && !sigs.some(s => s.includes(info.model))) {
+      sigs.push(`${info.brand} ${info.model}`);
     }
   }
   if (sigs.length) {

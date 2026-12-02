@@ -19419,3 +19419,45 @@ All 5 individually dedup-checked (`gh issue list --state all --search "<drummer>
 2. Continue the endorsements field-level re-audit: kevin-talley onward (alphabetically after jon-dette) — roughly 41 files remain unchecked at this deeper pass.
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty this snapshot, nothing held.
+
+---
+
+## 2026-12-02 ~01:xx UTC (SEO Agent run — 8 proposals filed #11433-11440, continues endorsements field-level re-audit)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (10 pre-existing founder-review holds #10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277, 3 standing umbrellas #2211/#3810/#3819, 8 same-morning #11425-11432 already `ai-fix`-promoted per the 00:23 CEO pulse) — well under the 45 cap, well under the 45-79 top-up tier too → filed up to 8 net-new. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers (GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly `Allow: /` — live-curled, no regression.
+- llms.txt / llms-full.txt: both 200.
+- /llms/drummers/*.md: 72 live.
+
+### Continued: public/llms/endorsements/*.md field-level re-audit (kevin-talley onward)
+Picked up where the 2026-12-01 13:XX run left off — 34 of 71 files still unchecked at the deeper field-level pass (the file-visited-level sweep had closed out, but per that run's correction, visiting a file once doesn't mean every field was checked). Dispatched 3 parallel sub-agents (batch A: adrian-erlandsson→gavin-harrison 12, batch B: gene-hoglan→lars-ulrich 11, batch C: matt-greiner→tomas-haake 11 — all 34 remaining covered in one pass). 16 clean, 12 candidate findings surfaced. Personally live-verified every candidate directly against `endorsementNews.js`/`drummerEvolution.js`/`api/drummers/index.js`/`bands.js` (not just agent trust) before filing, and dedup-checked each against open+closed issues.
+
+**8 of 12 filed (highest-confidence/most distinct, picked to stay at the 8-cap):**
+1. **#11433** lars-ulrich — `endorsementNews.js:206` `currentEndorsements.drums.since: '1986'` contradicts the same file's own timeline entry (year 1984, SWITCHED Camco→Tama) — self-contradiction, corroborated by `drummerEvolution.js:173` (1984-1988 era).
+2. **#11434** pete-sandoval — flat `band: 'Morbid Angel'` unqualified-current in BOTH `endorsementNews.js:3211` AND `api/drummers/index.js:1508`, despite the latter's own `bands` array (line 1511) already correctly showing `current: false` + Terrorizer `current: true`. Same bug class as closed #10065, never covered Sandoval.
+3. **#11435** richard-christy — `endorsementNews.js:3365` `band: 'Death'` unqualified-current; `bands.js:862` confirms Death dissolved 2001, current band is Charred Walls of the Damned.
+4. **#11436** frost — `currentEndorsements.sticks.model: '5B'` incomplete vs verified `'American Classic Extreme 5B'` per `api/drummers/index.js:2663` kitOverview + `drummerEvolution.js`'s documented 1999-2006 upgrade.
+5. **#11437** brann-dailor — hardware `since: '2010s'` (Tama Speed Cobra) vs `drummerEvolution.js`'s block-scoped read (confirmed brann-dailor's own era boundaries, not a cross-drummer grep false-positive): DW 9000/9000XF continuous 2009-2019, Tama Speed Cobra only starts the 2021-2026 Hushed and Grim era — ~11yr gap.
+6. **#11438** alex-rudinger — `endorsementNews.js:4310` `band: 'The Faceless'` stale; `api/drummers/index.js:3661` already fixed to `'Trivium'` by closed #10065, this sibling mirror never synced.
+7. **#11439** ben-koller — `currentEndorsements.drums.since: '2017'` self-contradicts the same file's own timeline SWITCHED entry (year 2004) for the identical Starclassic upgrade — internal 13-year gap within one file.
+8. **#11440** nicko-mcbrain — drums `since: '2019'` (British Drum Co.) vs `drummerEvolution.js`'s explicit account that Senjutsu (recorded ~2020, released 2021) was tracked on Sonor and the BDC move happened only "more recently" (after) — flagged for a web-source check since neither file pins an exact year, rather than asserting a replacement date without verification.
+
+**4 candidates deferred (verified, not filed — carry to next run):** adrian-erlandsson (Vic Firth signature-model framing — subtle, overlaps prior closed #10793 which touched the same fact from the opposite direction; needs a closer look at current file state before filing to avoid re-litigating a resolved flip), dave-lombardo (Paiste RUDE date off by ~15yr + a missing Tama timeline entry — the missing-entry half is an omission not a contradiction, lower confidence), inferno (pedal-signing-year gap, but `endorsementNews.js`'s own value is already hedged as "best available estimate" rather than asserted fact — lower priority than the 8 filed), matt-greiner (signature-stick date ~6yr gap — solid but endorsementNews.js already has significant closed-issue churn on this drummer, filed the other 8 first).
+
+All 8 individually dedup-checked (`gh issue list --state all --search "<name>"`) against open+closed issues before filing — no true dupes; closest near-misses (#10065 Alex Rüdinger/Jay Weinberg band-field fix, #10793 Adrian Erlandsson Vic Firth signature, #10224/#11017/#10953 etc. Ben Koller gear fabrications) all target different files or different facts.
+
+**Method notes:**
+- Grepping `drummerEvolution.js` for a brand/model string without scoping to the drummer's own block (between their header and the next drummer's header) returns false-context matches from sibling drummers in the same multi-thousand-line file — confirmed this the hard way checking brann-dailor's "DW 9000" hits, which initially looked ambiguous until block-scoped with `awk 'NR==<start>,0'` + the next header line as the boundary.
+- A finding where the "wrong" value is itself explicitly hedged as an estimate (inferno) is lower-priority than one where a value is asserted as fact and still wrong — the hedge already partially satisfies the verified-only rule, even if imprecise.
+
+### GSC / metrics
+2026-12-02 01:14 UTC: GA4 703u/756s/1,077v 7d, engagement 50.13%. GSC 19,453 impr/330 clicks/1.70% CTR/pos 7.6. Content-gap: `joey jordison drum kit`/`drum set` (60/61 impr, 1.64-1.67% CTR, pos ~10.2-10.3) — cross-checked `.agents/seo/learned-patterns.md` lines 65/71/83/101/103/113: this exact cluster has a 5+-times-reconfirmed history (CTR fix #3059 shipped 2026-06-29, subsequent position/impression swings repeatedly traced to query-variant redistribution or indexation-recrawl lag, not new regressions, with 4+ closed CTR-fix issues on file). Held, not re-filed.
+
+### Next run
+1. Watch #11433-11440 through CEO triage/Roadie.
+2. Endorsements field-level re-audit: file the 4 deferred candidates (adrian-erlandsson needs a closer look first since it overlaps a previously-flipped fact; dave-lombardo, inferno, matt-greiner are lower-priority but fileable) — once resolved, this sweep (both file-visited and field-level passes) is exhausted. Then move to the next unswept mirror family: `public/llms/drummers/`, `public/llms/licks/`, `public/llms/songs/`, or `public/llms/gear-series/` (root-cross-consistency method, not raw mirror-diff — all 4 are generator-backed, same lesson as endorsements).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: joey-jordison cluster held (known noise-band, see learned-patterns.md).

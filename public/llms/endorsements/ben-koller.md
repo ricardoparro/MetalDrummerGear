@@ -10,7 +10,7 @@
 
 ### Drums: Tama
 
-Ben Koller endorses Tama for drums. They play the Tama Starclassic Performer B/B. This partnership began in 2017.
+Ben Koller endorses Tama for drums. They play the Tama Starclassic Performer B/B. This partnership began in 2009.
 
 ### Cymbals: Zildjian
 
@@ -33,10 +33,10 @@ Ben Koller endorses Tama for hardware / pedals. They play the Tama Iron Cobra Do
 - **1999** (Drums): Signed with Tama — Joined Converge in 1999 playing standard touring-grade Tama kits through "Jane Doe" (2001)
 - **1999** (Drumsticks): Signed with Vic Firth — Signed with Vic Firth around the same time as joining Converge, settling on American Classic 5B
 - **1999** (Drumheads): Signed with Remo — Signed with Remo drumheads around the same time as joining Converge, settling on Coated heads
-- **2004** (Drums): Switched from Tama (standard) to Tama Starclassic — Upgraded to Tama Starclassic shells and solidified the Zildjian K Custom/A Custom cymbal setup through "Axe to Fall" and "All We Love We Leave Behind"
-- **2004** (Cymbals): Signed with Zildjian — Solidified the Zildjian K Custom & A Custom Series cymbal setup alongside the Tama Starclassic upgrade
-- **2004** (Hardware / Pedals): Signed with Tama — Adopted the Tama Iron Cobra Double Pedal alongside the Starclassic shell upgrade
-- **2017** (Drums): Renewed Tama deal — Settled into the Tama Starclassic Performer B/B birch/bubinga kit still used on "The Dusk in Us" and "Bloodmoon: I"
+- **2004** (Cymbals): Signed with Zildjian — Signed with Zildjian, settling on the K Custom & A Custom Series cymbal setup
+- **2004** (Hardware / Pedals): Signed with Tama — Adopted the Tama Iron Cobra Double Pedal
+- **2009** (Drums): Switched from Tama (standard) to Tama Starclassic Performer B/B — Upgraded to Tama Starclassic Performer B/B birch/bubinga shells for "Axe to Fall," the band's most ambitious production to date — the platform refined across "All We Love We Leave Behind," "The Dusk in Us," and "Bloodmoon: I"
+- **2017** (Drums): Renewed Tama deal — Still on the Tama Starclassic Performer B/B birch/bubinga kit used on "The Dusk in Us" and "Bloodmoon: I"
 
 ## FAQ
 

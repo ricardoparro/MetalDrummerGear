@@ -4604,9 +4604,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SIGNATURE,
           },
           heads: {
-            item: 'Ahead Drumheads',
-            details: 'Ahead on batter surfaces, standard resonant heads',
-            notes: 'Switched to Ahead drumheads for durability and consistent attack response across Gojira\'s marathon festival and arena sets.',
+            item: 'Remo',
+            details: 'Remo Emperor (toms), Remo Powerstroke 3 (bass drums)',
+            notes: 'Switched to Remo for durability and consistent attack response across Gojira\'s marathon festival and arena sets.',
             change: CHANGE_TYPES.SWITCH,
           },
           electronics: {

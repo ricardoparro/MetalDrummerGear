@@ -3486,9 +3486,9 @@ const drummers = [
       '/images/drummers/nick-menza.webp'
     ],
     endorsements: [
-      { name: 'Tama Drums', url: 'https://www.tama.com' },
-      { name: 'Zildjian Cymbals', url: 'https://zildjian.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
+      { name: 'Pearl Drums', url: 'https://pearldrum.com' },
+      { name: 'Sabian Cymbals', url: 'https://sabian.com' },
+      { name: 'Vater Sticks', url: 'https://vater.com' },
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],
     videos: [

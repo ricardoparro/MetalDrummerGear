@@ -403,6 +403,14 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Still on Pearl through the Reign in Blood era',
       },
       {
+        year: 2001,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
+        category: ENDORSEMENT_CATEGORIES.DRUMS,
+        from: 'Pearl',
+        to: 'Tama',
+        notes: 'Switched to Tama Starclassic Maple upon returning to Slayer in 2001, carried through the reunion era and beyond',
+      },
+      {
         year: '2000s',
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.CYMBALS,

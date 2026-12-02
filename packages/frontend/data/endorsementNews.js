@@ -3300,7 +3300,7 @@ export const ENDORSEMENT_TIMELINE = {
   'raymond-herrera': {
     slug: 'raymond-herrera',
     name: 'Raymond Herrera',
-    band: 'Fear Factory',
+    band: 'Fear Factory (ex)',
     currentEndorsements: {
       drums: { brand: 'Tama', model: 'Starclassic (with triggering)', since: '1995' },
       cymbals: { brand: 'Zildjian', model: 'Z Custom', since: '1995' },

@@ -1892,8 +1892,8 @@ const drummers = [
       '/images/drummers/igor-cavalera.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/b/b6/20170805_Wacken_Wacken_Open_Air_Max_%26_Iggor_Cavalera_Return_To_Roots_0093.jpg
     ],
     endorsements: [
-      { name: 'Tama Drums', url: 'https://www.tama.com' },
-      { name: 'Paiste Cymbals', url: 'https://www.paiste.com' },
+      { name: 'Yamaha Drums', url: 'https://www.yamaha.com' },
+      { name: 'Zildjian Cymbals', url: 'https://zildjian.com' },
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],

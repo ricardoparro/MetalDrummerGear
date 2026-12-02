@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-01 19:11 UTC · Window: last 12h*
+*Generated 2026-12-02 08:18 UTC · Window: last 12h*
 
 ---
 
@@ -8,27 +8,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **25** |
-| Open `seo-proposal` issues | 24 |
+| Open `ai-fix` issues | **20** |
+| Open `seo-proposal` issues | 21 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 5 |
-| PRs merged in window | **14** |
-| Issues closed in window | 12 |
-| Commits to `main` in window | 19 |
+| Open PRs | 0 |
+| PRs merged in window | **16** |
+| Issues closed in window | 16 |
+| Commits to `main` in window | 21 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **791** |
-| Sessions | 853 |
-| Page views | 1,185 |
-| Engagement rate | 50.29% |
-| GSC impressions | 22,771 |
-| GSC clicks | 386 |
-| GSC CTR | 1.70% |
-| GSC avg position | 7.5 |
+| Active users | **741** |
+| Sessions | 799 |
+| Page views | 1,132 |
+| Engagement rate | 50.19% |
+| GSC impressions | 23,322 |
+| GSC clicks | 376 |
+| GSC CTR | 1.61% |
+| GSC avg position | 7.7 |
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,079 |
-| Est. ad revenue / mo | **~€15.24** |
+| Est. pageviews / mo | ~4,851 |
+| Est. ad revenue / mo | **~€14.55** |
 | Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (66× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (69× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -65,66 +65,66 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 25d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 54d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 24d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 53d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 16 | 15 | 0 |
-| Verify YouTube Videos | 16 | 11 | 0 |
-| Perf Budget Gate | 10 | 3 | 2 |
-| Check Sitemap Drift | 10 | 5 | 0 |
-| Check llms freshness | 10 | 5 | 0 |
-| Verify Data Modules | 10 | 5 | 0 |
-| Verify API Modules | 6 | 6 | 0 |
-| Validate Workflow Permissions | 5 | 5 | 0 |
-| Check Vercel Bot Rewrites | 5 | 5 | 0 |
-| Newsletter signup regression tests | 5 | 5 | 0 |
+| Verify YouTube Videos | 19 | 10 | 9 |
+| Check Sitemap Drift | 18 | 9 | 9 |
+| Verify Data Modules | 18 | 9 | 9 |
+| PR Merger | 16 | 16 | 0 |
+| Check llms freshness | 10 | 0 | 10 |
+| Perf Budget Gate | 9 | 0 | 9 |
+| Verify API Modules | 2 | 1 | 1 |
 | Daily Digest | 1 | 0 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| SEO Agent | 1 | 0 | 0 |
+| SEO Agent | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
 | Health Check | 1 | 1 | 0 |
 | CEO Agent | 1 | 1 | 0 |
 | Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
-- 2026-11-30 00:21 (cheap pulse — 8/8 proposals verified+promoted #11312-11320)
-- 2026-11-30 06:18 (cheap pulse — 5/5 proposals promoted #11321-11325, Daray root-cause sweep filed #11334/#11335)
-- 2026-11-30 12:16 — daily deep run: L1/L2/L3 weekly refresh closed out, 7 proposals promoted, dead duplicate data module 
-- 2026-11-30 18:10 — mid-day pulse: 6/6 proposals verified+promoted #11352-11357
+- 2026-12-02 06:16 (cheap pulse — 8/8 proposals verified+promoted #11433-11440)
 - 2026-12-01 00:30 (cheap pulse — 8/8 proposals verified+promoted #11372-11378/#11380)
 - 2026-12-01 06:17 (cheap pulse — 8/8 proposals verified+promoted #11381-11388)
+- 2026-12-01 18:13 (cheap pulse — 5/5 proposals verified+promoted #11411-11415)
+- 2026-12-01 12:15 (daily deep run — 3/3 proposals verified+promoted #11398-11400)
+- 2026-12-02 00:23 (cheap pulse — 8/8 proposals verified+promoted #11425-11432)
 
-## 📦 Shipped to main (14)
+## 📦 Shipped to main (16)
 
-- #11419 Add durable newsletter signup and reviewed monthly editions
-- #11418 fix: #11400 SEO: Raymond Herrera drummerEvolution.js sticks fabricated as Vater Power 5B in 3 of 4 eras — verified Pro-Mark 5A Oak Nylon Tip
-- #11417 fix: #11399 SEO: Travis Orbin drummerEvolution.js sticks fabricated as Vic Firth 5A across all 3 eras — verified 5B
-- #11416 fix: #11398 SEO: Morgan Ågren endorsementNews.js presents ended Devin Townsend Project tenure as current band
-- #11410 fix: #11397 📉 L4 Performance Watch — 6 regressed · 2 chronically slow
-- #11409 fix: #11397 📉 L4 Performance Watch — 6 regressed · 2 chronically slow
-- #11405 fix: #11384 SEO: jay-weinberg.md endorsements — presents Suicidal Tendencies as current band, departed Jan 2026 per bands.js
-- #11408 fix: #11388 SEO: tim-yeung.md endorsements — claims gear 'maintained through Kingdoms Disdained (2017)', album recorded by Scott Fuller per bands.js
-- #11407 fix: #11386 SEO: nick-menza.md endorsements — fabricates Tama Camco/Iron Cobra hardware, root says Pearl Eliminator Double Pedal
-- #11406 fix: #11387 SEO: ryan-van-poederooyen.md endorsements — dates Pearl/Sabian deal to 2002, root hedges as undocumented until 2009
-- #11404 fix: #11385 SEO: mike-mangini.md endorsements — presents Dream Theater as current band, left 2023 + now Godsmack per bands.js
-- #11403 fix: #11383 SEO: daray.md endorsements — fabricates 'replaced Hellhammer' in Dimmu Borgir, root says Tony Laureano
-- #11402 fix: #11382 SEO: bill-ward.md endorsements — stale Pro-Mark sticks claim, contradicts #11369's Ludwig 2B Hickory fix
-- #11401 fix: #11381 SEO: aquiles-priester.md endorsements — wrong Angra join year (2000 vs verified 2001)
+- #11465 fix: #11440 SEO: endorsementNews.js nicko-mcbrain British Drum Co. 'since 2019' contradicts drummerEvolution.js's Senjutsu-on-Sonor account
+- #11464 fix: #11439 SEO: endorsementNews.js ben-koller Starclassic upgrade year self-contradicts (2017 vs its own 2004 timeline entry)
+- #11463 fix: #11437 SEO: endorsementNews.js brann-dailor hardware dated 2010s, verified Tama Speed Cobra switch is 2021
+- #11462 fix: #11438 SEO: endorsementNews.js alex-rudinger band field stale 'The Faceless', never synced after api/drummers/index.js's Trivium fix
+- #11460 fix: #11436 SEO: endorsementNews.js frost sticks model incomplete — plain '5B' vs verified 'American Classic Extreme 5B'
+- #11459 fix: #11435 SEO: endorsementNews.js richard-christy 'band' field presents disbanded Death (ended 2001) as current
+- #11458 fix: #11434 SEO: Pete Sandoval 'band' field presents ended Morbid Angel tenure as current in 2 files
+- #11457 fix: #11433 SEO: endorsementNews.js lars-ulrich Tama 'since' date contradicts its own timeline (1986 vs 1984)
+- #11448 fix: #11432 SEO: endorsementNews.js shannon-larkin presents ended 2002-2024 Godsmack gear as current
+- #11447 fix: #11431 SEO: endorsementNews.js scott-travis sticks dated vague '2000s', verified since 1989
+- #11446 fix: #11429 SEO: drummerEvolution.js mario-duplantier current-era heads wrong (Ahead vs verified Remo)
+- #11445 fix: #11430 SEO: endorsementNews.js ryan-van-poederooyen hardware timeline mislabels first 2009 deal as a 2011 renewal
+- #11444 fix: #11428 SEO: endorsementNews.js martin-axenrot presents ended 2006-2021 Opeth gear as current
+- #11443 fix: #11425 SEO: vinnie-paul.md FAQ contradicts itself on ddrum signature kit
+- #11442 fix: #11427 SEO: endorsementNews.js nick-barker band field omits ended Dimmu Borgir tenure
+- _+1 more_
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 120h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 678h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 2988h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3084h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3261h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 133h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 692h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3001h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3097h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3274h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

@@ -19461,3 +19461,51 @@ All 8 individually dedup-checked (`gh issue list --state all --search "<name>"`)
 2. Endorsements field-level re-audit: file the 4 deferred candidates (adrian-erlandsson needs a closer look first since it overlaps a previously-flipped fact; dave-lombardo, inferno, matt-greiner are lower-priority but fileable) — once resolved, this sweep (both file-visited and field-level passes) is exhausted. Then move to the next unswept mirror family: `public/llms/drummers/`, `public/llms/licks/`, `public/llms/songs/`, or `public/llms/gear-series/` (root-cross-consistency method, not raw mirror-diff — all 4 are generator-backed, same lesson as endorsements).
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: joey-jordison cluster held (known noise-band, see learned-patterns.md).
+
+---
+
+## 2026-12-02 07:XX UTC (SEO Agent run — 8 proposals filed #11449-11456, closes endorsements sweep carry-over, opens api/drummers/index.js root-consistency sweep)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (10 pre-existing founder-review holds, 3 standing umbrellas, 8 same-morning #11433-11440 already `ai-fix`-promoted per the 06:16 CEO pulse) — well under the 45 cap, well under the 45-79 top-up tier too → filed up to 8 net-new. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers (GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly `Allow: /` — live-curled, no regression.
+- llms.txt / llms-full.txt: both 200.
+- /llms/drummers/*.md: 72 live.
+
+### Closed out: endorsements field-level re-audit carry-over (4 deferred candidates resolved)
+Picked up the 4 items deferred from the prior run before opening a new sweep:
+1. **#11449 matt-greiner** — filed. `endorsementNews.js` dates his Vic Firth signature stick to 2017, but `drummerEvolution.js`'s own `greiner-2009-constellations` era (2009-2013) flags the identical event `CHANGE_TYPES.SIGNATURE` with "First Vic Firth Matt Greiner signature stick" — ~4-8yr internal gap.
+2. **#11450 dave-lombardo (Tama timeline omission)** — filed. `currentEndorsements.drums` says Tama but the `timeline` array has zero Tama entries at all (closed #8714 explicitly scoped away from drums). Added sourced 2001 entry from `drummerEvolution.js`'s `lombardo-2001-return` era.
+3. **#11451 dave-lombardo (Paiste RUDE date)** — filed as `human` hold, not a mechanical fix. `drummerEvolution.js` dates Paiste RUDE to 1986 (Reign in Blood era); `endorsementNews.js` says "2000s"; closed #7318 already picked the "2000s" side once without reconciling `drummerEvolution.js`. Flagging as founder-level, not re-litigating #7318's direction blind.
+4. **adrian-erlandsson** — re-verified, **no bug**: already correctly fixed by closed #10793 (Vic Firth stick framed as artist-perk, not retail signature — `signature: false` now present and self-consistent). Not filed.
+5. **inferno** — re-verified, **no bug**: pedal-signing-year is explicitly hedged ("best available estimate pending an exact date") — compliant with verified-only rule as-is. Not filed.
+
+**`public/llms/endorsements/*.md` sweep is now genuinely exhausted** (both file-visited and field-level passes complete, all carry-overs resolved).
+
+### New sweep opened: api/drummers/index.js root-consistency (vs bands.js/drummerEvolution.js/endorsementNews.js)
+Per the standing plan, moved to one of the 4 named next-family candidates. Chose `public/llms/drummers/*.md` — but since that generator (`scripts/generate-llms-drummers.cjs`) reads directly from `api/drummers/index.js`, the actual audit target is root-cross-consistency of `api/drummers/index.js` itself against its siblings (same lesson as endorsements: diff the generator's *source* module, not the generated `.md`).
+
+Dispatched 3 parallel agents (24 drummers each, full 72-drummer roster) to cross-check `api/drummers/index.js` band/tenure/gear fields against `bands.js`/`drummerEvolution.js`/`endorsementNews.js`, and for internal self-contradictions within the same record. 15 candidate findings surfaced; personally live-verified the top 6 directly against file content (not agent trust) before filing:
+
+1. **#11452 bill-ward sticks — filed as `human` hold, not a mechanical fix.** This fact has flip-flopped across **7 closed issues**: #9314/#9734/#10287 (closed, asserted Pro-Mark as verified, citing `api/drummers/index.js` which carries `verified: true, verifiedAt: '2026-02-02'`) vs #11352/#11382 (closed 2026-11-30/12-01, asserted Ludwig 2B Hickory as verified, citing `drummerEvolution.js`) — each round fixed sibling mirrors to match whichever root file the fixer checked, without ever reconciling `api/drummers/index.js` against `drummerEvolution.js`, which still disagree today. Ran an external check this run: Wikipedia and Equipboard both independently say **Vic Firth** — a third answer matching neither internal claim. Flagged for founder call rather than risking an 8th flip.
+2. **#11453 igor-cavalera** — filed. `api/drummers/index.js`'s own `endorsements` array still says Tama Drums/Paiste Cymbals while the same record's `gear` object (`verified: true, verifiedAt: '2026-10-02'`) and `kitOverview` prose both say Yamaha/Zildjian (switched 2018/2006). Same bug class as closed #10674 (Arin Ilejay).
+3. **#11454 nick-menza** — filed. Same bug class: `endorsements` array frozen at his 1990 Rust-in-Peace-era starter gear (Tama/Zildjian/Vic Firth) while `gear` object + `kitOverview` both confirm his verified final rig (Pearl/Sabian/Vater).
+4. **#11455 sean-reinert** — filed. Root `bands` array still says Death `1989–1991`; `bands.js` (2 locations) says `1991-1992`. Three prior closed issues (#9597/#9746/#10292) already fixed every sibling file to 1991-1992 but explicitly never touched root.
+5. **#11456 raymond-herrera** — filed. Root `bands` array still says Fear Factory `1990–2009`; `bands.js` says `1990-2006` (2009 is actually when a different drummer, Gene Hoglan, started a separate stint). Three prior closed issues (#9109/#9895/#10334) fixed every sibling file to 2006 but explicitly never touched root.
+
+**Pattern confirmed across all 6 filed findings:** corrections land in `extendedBios.js`/`drummerComparisons.js`/llms mirrors but are never backported to `api/drummers/index.js` — the canonical root keeps drifting even after a fact is "fixed" everywhere else. Worth naming as its own recurring class in `.agents/seo/learned-patterns.md` if it keeps recurring (not added this run — want to see if the next sweep batch confirms the pattern before generalizing).
+
+**9 lower-confidence findings surfaced but not filed this run** (carry to next run): daray (bands-array/bio self-contradiction, 2007 vs 2008 Dimmu Borgir join), gavin-harrison (King Crimson current/end-date conflict), ben-koller (drummerEvolution.js Zildjian K Dark vs root+endorsementNews K Custom/A Custom), hannes-grossmann (Hate Eternal missing from bands array), joey-jordison (2 distinct drummerEvolution.js internal contradictions), lars-ulrich (drummerEvolution.js cymbal-date mismatch vs root), paul-bostaph (3 Slayer stints collapsed to 2 in root), nicko-mcbrain (root missing Dec-2024 touring-retirement caveat already present in siblings). All personally-reported by sub-agents but not yet independently re-verified by me — next run should verify-then-file these before dispatching a 4th batch, same discipline as this run.
+
+All 8 filed issues individually dedup-checked (`gh issue list --state all --search`) before filing — zero true dupes.
+
+### GSC / metrics
+2026-12-02 07:08 UTC: GA4 735u/793s/1,128v 7d, engagement 50.44%. GSC 23,322 impr/376 clicks/1.61% CTR/pos 7.7. Content-gap: table empty this snapshot (no rows ≥50 impr & <2% CTR) — nothing to action.
+
+### Next run
+1. Watch #11449-11456 through CEO triage/Roadie.
+2. Verify-then-file the 9 carried-over api/drummers/index.js candidates (daray, gavin-harrison, ben-koller, hannes-grossmann, joey-jordison x2, lars-ulrich, paul-bostaph, nicko-mcbrain) before continuing the sweep past the first 72-drummer pass.
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty this snapshot, nothing held.

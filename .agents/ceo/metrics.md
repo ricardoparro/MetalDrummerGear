@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 06:16 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 07:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -53,44 +53,41 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 19,453 |
-| Clicks | 330 |
-| CTR | 1.70% |
-| Avg position | 7.6 |
+| Impressions | 23,322 |
+| Clicks | 376 |
+| CTR | 1.61% |
+| Avg position | 7.7 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| mario duplantier drum kit | 56 | 5 | 8.93% | 7.8 |
+| mario duplantier drum kit | 66 | 5 | 7.58% | 8.1 |
 | mario duplantier drum set | 5 | 4 | 80.00% | 4.2 |
-| vinnie paul drum kit | 34 | 2 | 5.88% | 8.1 |
-| abe cunningham drum kit | 25 | 1 | 4.00% | 9.1 |
-| aquiles priester drum setup | 8 | 1 | 12.50% | 10.3 |
+| joey jordison drum kit | 71 | 3 | 4.23% | 10.2 |
+| brann dailor drum set | 5 | 2 | 40.00% | 5.2 |
+| vinnie paul drum kit | 39 | 2 | 5.13% | 8.0 |
+| abe cunningham drum kit | 27 | 1 | 3.70% | 9.1 |
+| abe cunningham snare drum | 1 | 1 | 100.00% | 31.0 |
+| aquiles priester drum setup | 9 | 1 | 11.11% | 11.1 |
 | best death metal drummer | 2 | 1 | 50.00% | 3.0 |
-| bill ward black sabbath drum kit | 3 | 1 | 33.33% | 2.0 |
-| brann dailor drum set | 3 | 1 | 33.33% | 6.3 |
-| death metal drum kit | 6 | 1 | 16.67% | 3.8 |
-| death metal snare | 2 | 1 | 50.00% | 5.0 |
+| best hi hats for metal | 7 | 1 | 14.29% | 3.9 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,371 | 100 | 1.57% | 7.3 |
-| aus | 715 | 18 | 2.52% | 7.2 |
-| chn | 46 | 17 | 36.96% | 3.8 |
-| deu | 736 | 17 | 2.31% | 6.1 |
-| can | 1,000 | 15 | 1.50% | 8.0 |
-| gbr | 1,129 | 13 | 1.15% | 7.9 |
-| fra | 331 | 11 | 3.32% | 7.4 |
-| nld | 294 | 10 | 3.40% | 6.7 |
-| swe | 239 | 10 | 4.18% | 6.8 |
-| bra | 894 | 9 | 1.01% | 9.2 |
+| usa | 7,609 | 115 | 1.51% | 7.3 |
+| aus | 868 | 20 | 2.30% | 7.2 |
+| deu | 875 | 19 | 2.17% | 6.1 |
+| chn | 49 | 18 | 36.73% | 3.9 |
+| can | 1,247 | 17 | 1.36% | 8.0 |
+| gbr | 1,337 | 15 | 1.12% | 7.7 |
+| bra | 1,079 | 11 | 1.02% | 9.5 |
+| fra | 386 | 11 | 2.85% | 7.5 |
+| nld | 347 | 10 | 2.88% | 6.6 |
+| swe | 297 | 10 | 3.37% | 6.9 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
-| Query | Impr | CTR | Pos | Action |
-| --- | --- | --- | --- | --- |
-| joey jordison drum kit | 60 | 1.67% | 10.3 | open issue to answer better |
-| joey jordison drum set | 61 | 1.64% | 10.2 | open issue to answer better |
+_no significant gaps detected — all queries with traction have decent CTR_
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

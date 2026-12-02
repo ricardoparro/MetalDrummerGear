@@ -2141,7 +2141,7 @@ export const ENDORSEMENT_TIMELINE = {
     currentEndorsements: {
       drums: { brand: 'Tama', model: 'Starclassic Bubinga Series', since: '2013' },
       cymbals: { brand: 'Zildjian', model: 'A Series', since: '2013' },
-      sticks: { brand: 'Vic Firth', model: '5B', since: '1996', signature: false },
+      sticks: { brand: 'Vic Firth', model: 'American Classic Extreme 5B', since: '1999', signature: false },
       heads: { brand: 'Remo', model: 'Ambassador / Controlled Sound Coated', since: '1996' },
       hardware: { brand: 'Tama', model: 'Iron Cobra Power Glide Pedal + Iron Cobra Lever Glide Hi-Hat Stand', since: '2013' },
     },
@@ -2169,6 +2169,14 @@ export const ENDORSEMENT_TIMELINE = {
         from: null,
         to: 'Vic Firth',
         notes: 'Settled on Vic Firth 5B sticks for the single-pedal blast-beat work that built his reputation on "Nemesis Divina"',
+      },
+      {
+        year: 1999,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
+        category: ENDORSEMENT_CATEGORIES.STICKS,
+        from: 'Vic Firth 5B',
+        to: 'Vic Firth American Classic Extreme 5B',
+        notes: 'Upgraded to the reinforced American Classic Extreme 5B model to survive the punishing physical demands of touring Satyricon and the newly formed 1349 simultaneously',
       },
       {
         year: 2013,

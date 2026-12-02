@@ -395,7 +395,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Drumsticks — since 1990s — /drummer/vinnie-paul
 - Shannon Larkin (Godsmack) — Drumsticks — since 2002 — /drummer/shannon-larkin
 - Igor Cavalera (Sepultura / Cavalera Conspiracy) — Drumsticks — since 1993 — /drummer/igor-cavalera
-- Frost (Satyricon) — Drumsticks — since 1996 — /drummer/frost
+- Frost (Satyricon) — Drumsticks — since 1999 — /drummer/frost
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Drumsticks — since 2010 — /drummer/travis-orbin
 - Blake Richardson (Between the Buried and Me) — Drumsticks — since 2006 — /drummer/blake-richardson
 - Chris Turner (Oceans Ate Alaska) — Drumsticks — since 2017 — /drummer/chris-turner
@@ -830,6 +830,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **1996** (Drums): Signed with Pearl — Recorded Satyricon's "Nemesis Divina" on a Pearl Export kit, the entry-level setup behind Norwegian black metal's defining blast-beat record
 - **1996** (Cymbals): Signed with Paiste — Paired his Pearl kit with Paiste 2002 series cymbals, the icy, aggressive voice of the early-1990s Norwegian black metal scene
 - **1996** (Drumsticks): Signed with Vic Firth — Settled on Vic Firth 5B sticks for the single-pedal blast-beat work that built his reputation on "Nemesis Divina"
+- **1999** (Drumsticks): Switched from Vic Firth 5B to Vic Firth American Classic Extreme 5B — Upgraded to the reinforced American Classic Extreme 5B model to survive the punishing physical demands of touring Satyricon and the newly formed 1349 simultaneously
 - **2013** (Cymbals): Switched from Paiste 2002 to Zildjian A Series — Moved to a Zildjian A series setup (A New Beat hi-hats, A Medium crashes/ride, China) as Satyricon's self-titled album pushed toward more dynamically refined production
 - **2013** (Drums): Switched from Pearl to Tama Starclassic Bubinga — Switched to a Tama Starclassic Bubinga kit as Satyricon's self-titled album pushed toward a more refined, modern production sound
 - **2013** (Hardware/Pedals): Switched from entry-level basic hardware to Tama Iron Cobra Power Glide pedal with Iron Cobra Lever Glide hi-hat stand — Upgraded from the "Nemesis Divina"-era basic single pedal to a Tama Iron Cobra Power Glide double pedal and Lever Glide hi-hat stand for Satyricon's more produced modern era

@@ -1254,7 +1254,7 @@ export const ENDORSEMENT_TIMELINE = {
     currentEndorsements: {
       drums: { brand: 'Mapex', model: 'Black Panther Design Lab', since: '2016' },
       cymbals: { brand: 'Paiste', model: 'Formula 602', since: '2016' },
-      sticks: { brand: 'Vic Firth', model: 'Matt Greiner Signature', since: '2017', signature: true },
+      sticks: { brand: 'Vic Firth', model: 'Matt Greiner Signature', since: '2009', signature: true },
       heads: { brand: 'Evans', model: 'G2 / EMAD2', since: '2016' },
       hardware: { brand: 'DW', model: '9000 Series Double Pedal', since: '2016' },
     },
@@ -1322,7 +1322,7 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Signed with DW, running the 9000 Series Double Pedal alongside the new Mapex/Paiste setup',
       },
       {
-        year: 2017,
+        year: 2009,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNATURE,
         category: ENDORSEMENT_CATEGORIES.STICKS,
         brand: 'Vic Firth',

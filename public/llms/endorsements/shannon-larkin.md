@@ -1,7 +1,7 @@
 # Shannon Larkin — Brand Endorsements
 
 **Drummer:** Shannon Larkin
-**Band:** Godsmack
+**Band:** Godsmack (ex)
 **Profile:** https://metalforge.io/drummers/shannon-larkin/endorsements
 
 ---

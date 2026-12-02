@@ -1919,7 +1919,7 @@ export const ENDORSEMENT_TIMELINE = {
   'shannon-larkin': {
     slug: 'shannon-larkin',
     name: 'Shannon Larkin',
-    band: 'Godsmack',
+    band: 'Godsmack (ex)',
     currentEndorsements: {
       drums: { brand: 'ddrum', model: 'Dios Series', since: '2002' },
       cymbals: { brand: 'Sabian', model: 'AAX Series', since: '2002' },

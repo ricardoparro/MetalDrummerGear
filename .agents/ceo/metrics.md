@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 18:12 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-02 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 765 |
-| Sessions | 829 |
-| Page views | 1,166 |
-| Engagement rate | 49.94% |
+| Active users | 767 |
+| Sessions | 832 |
+| Page views | 1,169 |
+| Engagement rate | 50.00% |
 | Avg session (s) | 106 |
 
 ### Top pages (by page views, last 7d)
@@ -26,12 +26,12 @@
 | /songs/fastest-metal-songs | 14 | 9 |
 | /bpm | 12 | 3 |
 | /articles/reign-in-blood-drum-setup | 11 | 5 |
-| /drummer/eloy-casagrande | 11 | 8 |
+| /articles/whats-in-joey-jordisons-kit | 11 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 514 | 453 |
+| Organic Search | 517 | 455 |
 | Direct | 310 | 309 |
 | Unassigned | 16 | 15 |
 | AI Assistant | 1 | 1 |
@@ -39,7 +39,7 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 208 | 187 |
+| United States | 210 | 188 |
 | Singapore | 199 | 200 |
 | Brazil | 36 | 36 |
 | Canada | 35 | 31 |

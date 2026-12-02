@@ -19548,4 +19548,36 @@ Per the standing plan (`.agents/seo/learned-patterns.md` root-never-backported l
 1. Watch #11466-11472 through CEO triage/Roadie.
 2. Open the next mirror-family sweep: `public/llms/licks/`, `public/llms/songs/`, or `public/llms/gear-series/`.
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+
+---
+
+## 2026-12-02 19:03 UTC (SEO Agent run — 6 proposals filed #11480-11487, opened licks/songs/gear-series sweep)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start, but effectively 0 fresh/untriaged (the 13:XX batch #11466-11472 already `ai-fix`-promoted by 18:14 UTC; remaining 14 are the standing founder-review holds + 3 umbrellas, all unchanged since last check) — well under the 45 cap → filed up to 8 net-new, landed 6 (quality bar left 2 candidates unfiled, see below). Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt: GPTBot/ClaudeBot/PerplexityBot spot-checked live, all `Allow: /` — no regression.
+- Opened the next sweep per last run's plan: `public/llms/licks/`, `public/llms/songs/`, `public/llms/gear-series/` — root-cross-consistency method (dispatched 3 parallel agents, personally re-verified every candidate against live file content before filing, same discipline as prior sweeps).
+
+### New sweep: licks / songs / gear-series root-consistency
+1. **#11480 Korn "Coming Undone"** — `metalSongsBpm.js:277` credits Ray Luzier; `bands.js` discography (line 675) explicitly credits David Silveria (2005, pre-dates Luzier's 2009 join by 4 years). Violates the file's own recording-window-attribution rule.
+2. **#11481 Amon Amarth "Deceiver of the Gods"** — `metalSongsBpm.js:259` credits Jocke Wallgren; `bands.js` discography (line ~2192) explicitly credits Fredrik Andersson (2013, 3 years before Wallgren joined). Bundled a smaller residual fix: `albumArticles/jocke-wallgren.js:49` still name-drops this same song in a keyPoints bullet about his own playing — a leftover from the (already-fixed-elsewhere, closed #8236) 2013-join error that #8236 didn't catch since it's a single bullet, not the join-year/debut framing #8236 targeted.
+3. **#11482 gearIndex.js regen drift (2 entries)** — ran the generator's own regen command (`node scripts/build-gear-index.cjs`) and diffed against committed state (exhaustive, not sampled): Shannon Larkin stuck in a stale "AAX & HHX" bucket with a fabricated HHX ride 6 weeks after closed #10800 fixed the root record to pure AAX; Inferno missing entirely from the "American Classic Extreme 5B" bucket despite closed #10794 adding that verified fact to root. Same drift class as closed #11119 (11 orphaned gear-series files) — 3rd occurrence, flagged to the pipeline that any PR touching `api/drummers/index.js` gear fields should re-run the generator in the same PR.
+4. **#11484 licks/chris-adler.js** — closed #7495 fixed 3 pre-2010s entries fabricating "Mapex Black Panther Kit"/"Trick Pro1-V Bigfoot Double Pedal" but explicitly left the 2012/2015 entries untouched, reasoning they're "within the verified window" — true for era, but the specific model name is still wrong (verified: Mapex Saturn / Trick Pro V, confirmed in 8+ other closed sibling-file issues). Last unswept gap in this bug class.
+5. **#11486 licks/nick-menza.js** — closed #6848 fixed drums/cymbals fabrications across all 6 entries but never touched `hardware` — all 6 still say "Yamaha Double Bass Pedal," unattested anywhere. Filed as a straight removal, NOT a brand substitution: `api/drummers/index.js` kitOverview says DW 5000 for this era, `drummerEvolution.js` says Pearl Eliminator — the two root sources disagree with each other (though both agree it isn't Yamaha). Flagged the root conflict in the issue body rather than picking a side; a follow-up founder-level issue may be warranted once this is implemented, consistent with the existing held-conflict bucket (#10032/#10099/#10655/#10656/#11220/#11249-11252/#11451/#11452).
+6. **#11487 licks/raymond-herrera.js** — not a gear bug (those were already fixed by closed #7667/#7033) but a technique-characterization contradiction: all 3 entries describe his double bass as "relentless... constant... zero perceptible variation," while `api/drummers/index.js`'s own bio explicitly credits his signature "stop-go" technique "rather than the traditional sustained blast approach." The lick file describes the opposite of what the drummer is known for.
+
+**2 lower-confidence sub-agent findings investigated and NOT filed** (ruled out on personal re-verification): a Mike Mangini "Constant Motion" (2007, pre-dates his 2010 DT join) lick-file reference — already self-hedged in the source file as "he has made the song his own in the band's live sets," not a factual attribution claim, so not a bug.
+
+All 6 filed issues individually dedup-checked (`gh issue list --state all --search` per song/drummer/file) before filing — for 2 of them (#11484, #11486) the search surfaced several *adjacent* closed issues on the same drummer/bug-class that explicitly scoped around the exact lines being filed here, giving high confidence these are genuine unswept gaps rather than near-dupes.
+
+### GSC / metrics
+2026-12-02 19:03 UTC (not yet re-fetched this run — `.agents/ceo/metrics.md` still shows 07:08 UTC's snapshot: GA4 735u/793s/1,128v 7d, GSC 23,322 impr/376 clicks/1.61% CTR/pos 7.7, content-gap table empty). No action needed; next natural refresh point is the weekly L1/L2/L3 pass (~12-07).
+
+### Next run
+1. Watch #11480-11487 through CEO triage/Roadie.
+2. Continue the licks/songs/gear-series sweep — only a small sample was covered this run (2 songs out of ~259, 2 gear-series entries out of the full generator diff, 2 of ~51 lick files); next run should expand coverage (more multi-drummer bands in metalSongsBpm.js already fully swept per the sub-agent's report — 19 bands / ~75 entries checked clean; remaining unswept surface is mostly single-drummer-band songs, lower expected yield, plus the rest of the ~51 lick files not yet sampled).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty at last snapshot (07:08 UTC), nothing held.
 4. GSC content-gap: empty this snapshot, nothing held.

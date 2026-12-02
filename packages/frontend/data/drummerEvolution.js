@@ -209,10 +209,10 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           cymbals: {
-            item: 'Zildjian Z Custom',
-            details: '14" Z Dyno Beat Hi-Hats, 18"/19" Z Customs, 22" Ride',
-            notes: 'Brighter, louder cymbals for arenas',
-            change: CHANGE_TYPES.SWITCH,
+            item: 'Zildjian A Custom',
+            details: '14" Dyno Beat Hi-Hats, 18"/19" A Custom Crashes, 22" Ride',
+            notes: 'Continued on A Custom series cymbals through the Black Album and Load eras',
+            change: null,
           },
           hardware: {
             item: 'Tama Iron Cobra HP900',
@@ -282,8 +282,8 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Zildjian A Custom',
             details: '14" A Custom Hi-Hats, various crashes, 22" Ride',
-            notes: 'Return to A Custom series',
-            change: CHANGE_TYPES.SWITCH,
+            notes: 'Continued on A Custom series cymbals',
+            change: null,
           },
           hardware: {
             item: 'Tama Iron Cobra HP900',

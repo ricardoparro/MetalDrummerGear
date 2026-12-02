@@ -3379,7 +3379,7 @@ const drummers = [
     name: 'Paul Bostaph',
     band: 'Slayer',
     bands: [
-      { name: 'Slayer', period: '1992–2001, 2013–2019', current: false },
+      { name: 'Slayer', period: '1992–1996, 1997–2001, 2013–2019', current: false },
       { name: 'Testament', period: '1999–2001, 2024–present', current: true },
       { name: 'Exodus', period: '2005–2007', current: false },
       { name: 'Forbidden', period: '1987–1989', current: false }

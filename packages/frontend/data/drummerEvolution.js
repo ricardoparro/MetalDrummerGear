@@ -701,7 +701,7 @@ export const DRUMMER_EVOLUTION = {
         
         keyChanges: [
           'Left Slipknot (2013)',
-          'Moved to SJC Drums',
+          'Continued Pearl Reference Series / Promark signature partnership',
           'Adapted playing for transverse myelitis',
           'Continued playing until his passing in 2021',
         ],

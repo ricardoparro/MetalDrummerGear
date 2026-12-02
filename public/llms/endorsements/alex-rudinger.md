@@ -1,7 +1,7 @@
 # Alex Rüdinger — Brand Endorsements
 
 **Drummer:** Alex Rüdinger
-**Band:** The Faceless
+**Band:** Trivium
 **Profile:** https://metalforge.io/drummers/alex-rudinger/endorsements
 
 ---

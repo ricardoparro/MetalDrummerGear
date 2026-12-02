@@ -4338,7 +4338,7 @@ export const ENDORSEMENT_TIMELINE = {
   'alex-rudinger': {
     slug: 'alex-rudinger',
     name: 'Alex Rüdinger',
-    band: 'The Faceless',
+    band: 'Trivium',
     currentEndorsements: {
       drums: { brand: 'Tama', model: 'Starclassic Performer B/B', since: '2010s' },
       heads: { brand: 'Evans', since: '2010s' },

@@ -1,7 +1,7 @@
 # Raymond Herrera — Brand Endorsements
 
 **Drummer:** Raymond Herrera
-**Band:** Fear Factory
+**Band:** Fear Factory (ex)
 **Profile:** https://metalforge.io/drummers/raymond-herrera/endorsements
 
 ---
@@ -58,4 +58,4 @@ A: See the Endorsement History section above for a full timeline of Raymond Herr
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*

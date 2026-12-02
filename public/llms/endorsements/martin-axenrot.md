@@ -52,4 +52,4 @@ A: See the Endorsement History section above for a full timeline of Martin Axenr
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*

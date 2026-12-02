@@ -28,6 +28,10 @@ Vinnie Paul endorses Evans for drumheads. This partnership began in 2008.
 
 Vinnie Paul endorses ddrum for hardware / pedals. This partnership began in 2008.
 
+## Signature Models
+
+- ddrum Vinnie Paul Signature Series
+
 ## Endorsement History
 
 - **1990** (Drums): Signed with Tama — Played Tama drums during Pantera's major-label breakthrough on "Cowboys from Hell"
@@ -42,7 +46,7 @@ Vinnie Paul endorses ddrum for hardware / pedals. This partnership began in 2008
 A: Vinnie Paul endorses ddrum, Sabian, Vic Firth, Evans. Their primary drum endorsement is ddrum and they play Sabian cymbals.
 
 **Q: Does Vinnie Paul have a signature drum or cymbal?**
-A: Vinnie Paul is a key ddrum endorser but does not have a dedicated signature kit model in the current lineup.
+A: Yes. Vinnie Paul has signature gear: ddrum Vinnie Paul Signature Series.
 
 **Q: What is Vinnie Paul's endorsement history?**
 A: See the Endorsement History section above for a full timeline of Vinnie Paul's brand deals.
@@ -57,4 +61,4 @@ A: See the Endorsement History section above for a full timeline of Vinnie Paul'
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*

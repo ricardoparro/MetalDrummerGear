@@ -28,6 +28,10 @@ Nicko McBrain endorses Remo for drumheads. This partnership began in 1984.
 
 Nicko McBrain endorses DW for hardware / pedals. They play the DW 5000 Series Single Pedal. This partnership began in 1984.
 
+## Signature Models
+
+- Vic Firth Nicko McBrain Signature SNM
+
 ## Endorsement History
 
 - **1984** (Drums): Signed with Pearl — Pearl DLX kit used for the "Powerslave" world tour and "Live After Death"
@@ -42,7 +46,7 @@ Nicko McBrain endorses DW for hardware / pedals. They play the DW 5000 Series Si
 A: Nicko McBrain endorses British Drum Co., Paiste, Vic Firth, Remo, DW. Their primary drum endorsement is British Drum Co. and they play Paiste cymbals.
 
 **Q: Does Nicko McBrain have a signature drum or cymbal?**
-A: Nicko McBrain is a key British Drum Co. endorser but does not have a dedicated signature kit model in the current lineup.
+A: Yes. Nicko McBrain has signature gear: Vic Firth Nicko McBrain Signature SNM.
 
 **Q: What is Nicko McBrain's endorsement history?**
 A: See the Endorsement History section above for a full timeline of Nicko McBrain's brand deals.
@@ -57,4 +61,4 @@ A: See the Endorsement History section above for a full timeline of Nicko McBrai
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*

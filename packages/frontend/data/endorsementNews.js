@@ -4282,7 +4282,7 @@ export const ENDORSEMENT_TIMELINE = {
   'nick-barker': {
     slug: 'nick-barker',
     name: 'Nick Barker',
-    band: 'Dimmu Borgir',
+    band: 'Dimmu Borgir (ex)',
     currentEndorsements: {
       drums: { brand: 'Sonor', since: '1990s' },
     },

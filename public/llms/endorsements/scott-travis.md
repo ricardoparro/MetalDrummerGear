@@ -18,7 +18,7 @@ Scott Travis endorses Paiste for cymbals. They play the Paiste RUDE / 2002 Serie
 
 ### Drumsticks: Vic Firth
 
-Scott Travis endorses Vic Firth for drumsticks. This partnership began in 2000s.
+Scott Travis endorses Vic Firth for drumsticks. This partnership began in 1990.
 
 ### Drumheads: Remo
 
@@ -33,6 +33,7 @@ Scott Travis endorses DW for hardware / pedals. They play the DW 9000 Series Dou
 - **1987** (Cymbals): Signed with Paiste — Established his Paiste endorsement during his Racer X years, before joining Judas Priest
 - **1990** (Drums): Signed with Tama — Debuted on Tama Artstar II kit for "Painkiller," one of metal's most influential drumming performances
 - **1990** (Drumheads): Signed with Remo — Remo heads, established alongside his 1990 Tama Artstar II debut on "Painkiller"
+- **1990** (Drumsticks): Signed with Vic Firth — Vic Firth 5B established from his first Judas Priest sessions on "Painkiller"
 - **2005** (Drums): Switched from Tama to Pearl — Gradual migration to Pearl's Reference Series through the 2000s
 - **2018** (Drums): Switched from Pearl to ddrum — Switched to a ddrum Dominion Series shell pack and DW 9000 Series Double Pedal for "Firepower," carrying through 2024's "Invincible Shield"
 - **2018** (Hardware / Pedals): Switched from null to DW — DW 9000 Series Double Pedal, adopted alongside the ddrum Dominion Series kit switch for "Firepower"

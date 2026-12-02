@@ -3644,7 +3644,7 @@ export const ENDORSEMENT_TIMELINE = {
   'martin-axenrot': {
     slug: 'martin-axenrot',
     name: 'Martin Axenrot',
-    band: 'Opeth',
+    band: 'Opeth (ex)',
     currentEndorsements: {
       drums: { brand: 'DW', model: 'Custom (maple/gum shells)', since: '2006' },
       cymbals: { brand: 'Sabian', model: 'HHX / AAX Series', since: '2006' },
@@ -3683,6 +3683,13 @@ export const ENDORSEMENT_TIMELINE = {
         from: null,
         to: 'Evans',
         notes: 'Evans drumhead endorsee since joining Opeth in 2006',
+      },
+      {
+        year: 2021,
+        changeType: ENDORSEMENT_CHANGE_TYPES.ENDED,
+        category: ENDORSEMENT_CATEGORIES.DRUMS,
+        brand: 'Opeth',
+        notes: 'Left Opeth in November 2021 citing conflict of interest and refusal to be vaccinated against COVID-19, replaced by Waltteri Vayrynen in 2022; gear endorsements (DW, Sabian, Pro-Mark, Evans) unaffected',
       },
     ],
   },

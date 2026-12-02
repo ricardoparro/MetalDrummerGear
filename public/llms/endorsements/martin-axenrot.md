@@ -1,7 +1,7 @@
 # Martin Axenrot — Brand Endorsements
 
 **Drummer:** Martin Axenrot
-**Band:** Opeth
+**Band:** Opeth (ex)
 **Profile:** https://metalforge.io/drummers/martin-axenrot/endorsements
 
 ---
@@ -30,6 +30,7 @@ Martin Axenrot endorses Evans for drumheads. This partnership began in 2006.
 - **2006** (Cymbals): Signed with Sabian — SABIAN artist endorsing HHX / AAX Series cymbals since joining Opeth in 2006, per SABIAN's own artist page
 - **2006** (Drumsticks): Signed with Pro-Mark — Pro-Mark endorsee since joining Opeth in 2006
 - **2006** (Drumheads): Signed with Evans — Evans drumhead endorsee since joining Opeth in 2006
+- **2021** (Drums): Ended Opeth endorsement — Left Opeth in November 2021 citing conflict of interest and refusal to be vaccinated against COVID-19, replaced by Waltteri Vayrynen in 2022; gear endorsements (DW, Sabian, Pro-Mark, Evans) unaffected
 
 ## FAQ
 

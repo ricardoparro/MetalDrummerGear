@@ -5,7 +5,7 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummer/ben-koller"
 evolution_url: "https://metalforge.io/drummers/ben-koller/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-07-11"
+last_updated: "2026-12-02"
 ---
 
 # Ben Koller Drum Kit Evolution — Complete Timeline
@@ -74,16 +74,16 @@ Jane Doe (2001, Hydra Head Records) was the record that redefined what hardcore 
 
 Axe to Fall (2009, Epitaph) marked Converge's most ambitious production to date — a record featuring guest performances from members of Neurosis, Genghis Tron, Disfear, and Nails. The musical complexity demanded a corresponding step up in Koller's setup. His current Tama configuration — refined across All We Love We Leave Behind (2012), The Dusk in Us (2017), and Bloodmoon: I (2021) — balances the raw aggression of the early years with the precision his increasing compositional sophistication requires. Ben Koller is now widely recognised as one of the most influential drummers in modern heavy music.
 
-- **Drums:** Tama Starclassic Maple — maple shells: 22" kick, 10"/12"/14"/16" toms *(upgrade — consistent modern platform; premium maple shells deliver warmth and attack for touring and studio)*
+- **Drums:** Tama Starclassic Performer B/B — birch/bubinga shells: 22" kick, 10"/12"/14"/16" toms *(upgrade — consistent modern platform; birch/bubinga shells deliver warmth and attack for touring and studio)*
 - **Snare:** Tama Lars Ulrich Signature Snare / Custom Steel 14"×6.5" *(upgrade — deeper shell for maximum punch and projection central to Converge's live sound)*
-- **Cymbals:** Zildjian A Custom / K Custom Series — 14" A Custom hi-hats, 16"/17"/18" crashes, 21" ride *(upgrade — combines A Custom brightness with K Custom warmth for a wider dynamic range)*
+- **Cymbals:** Zildjian K Custom & A Custom Series — 14" Thin hi-hats, 18"/19" Medium Thin crashes, 21" K Custom ride, 18" K China *(upgrade — combines K Custom warmth with A Custom brightness for a wider dynamic range)*
 - **Hardware:** Tama Iron Cobra Double Pedal — Power Glide cam, chain drive *(continued — consistent spring tension and response at Converge's demanding live tempos)*
 - **Sticks:** Vic Firth 5B / Custom (maintained heavier hickory preference across his career)
 - **Heads:** Evans G2 / EMAD — G2 on toms, EMAD on kick *(switch — warm attack on toms, focused punchy low-end for dense metallic hardcore mixes)*
 - **Estimated kit cost (original):** ~$12,000
 
 **Key developments:**
-- Tama Starclassic Maple adopted — most refined platform of career
+- Tama Starclassic Performer B/B adopted — most refined platform of career
 - Evans G2/EMAD heads replace Remo
 - Continued on the Tama Iron Cobra Double Pedal for consistent live performance
 - Axe to Fall (2009) — Converge's most ambitious record; Epitaph debut
@@ -108,10 +108,10 @@ Axe to Fall (2009, Epitaph) marked Converge's most ambitious production to date 
 
 - **Pearl / Tama (secondhand, drums)** — 1990–2000 (DIY-era mixed kits)
 - **Tama Rockstar (drums)** — 2001–2008 (Jane Doe breakthrough platform)
-- **Tama Starclassic Maple (drums)** — 2009–present (current premium platform)
+- **Tama Starclassic Performer B/B (drums)** — 2009–present (current premium platform)
 - **Zildjian ZBT / Sabian B8 (cymbals)** — 1990–2000 (entry-level brass)
 - **Zildjian A Series (cymbals)** — 2001–2008 (brighter, more defined response)
-- **Zildjian A Custom / K Custom (cymbals)** — 2009–present (current expanded tonal range)
+- **Zildjian K Custom & A Custom (cymbals)** — 2009–present (current expanded tonal range)
 - **Tama Iron Cobra (hardware)** — 2001–present (Power Glide cam, continued)
 - **Vic Firth 5B (sticks)** — throughout career (consistent heavier hickory)
 - **Evans G2 / EMAD (heads)** — 2009–present (replaced Remo)
@@ -124,7 +124,7 @@ Axe to Fall (2009, Epitaph) marked Converge's most ambitious production to date 
 A: Ben Koller recorded Jane Doe (2001) — widely considered one of the defining albums of metallic hardcore — with a Tama Rockstar Series kit featuring maple/poplar shells. His snare was a Tama Steel 14"×5.5", and he had recently upgraded to Zildjian A Series cymbals and a Tama Iron Cobra Power Glide double pedal.
 
 **Q: What drum kit does Ben Koller use today?**
-A: Ben Koller currently plays a Tama Starclassic Maple kit — an all-maple configuration with a 22" kick and 10"/12"/14"/16" toms. His cymbal setup combines Zildjian A Custom and K Custom series for a wider tonal range, and he uses the Tama Iron Cobra Double Pedal.
+A: Ben Koller currently plays a Tama Starclassic Performer B/B kit — a birch/bubinga configuration with a 22" kick and 10"/12"/14"/16" toms. His cymbal setup combines Zildjian K Custom and A Custom series for a wider tonal range, and he uses the Tama Iron Cobra Double Pedal.
 
 **Q: What drumsticks does Ben Koller use?**
 A: Ben Koller has played Vic Firth 5B hickory sticks (and custom variants) throughout his career — a heavier spec chosen to handle the physical demands of hardcore drumming without sacrificing control.

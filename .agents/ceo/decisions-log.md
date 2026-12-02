@@ -5,6 +5,38 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-02 00:23 UTC*
 
 ---
+## 2026-12-02 06:16 (cheap pulse — 8/8 proposals verified+promoted #11433-11440)
+### Context
+Pre-07:00 UTC pulse (not yet the daily deep run). 00:23 batch (#11425-11432) confirmed merged clean. Backlog 0 eligible ai-fix / 0 open PRs going in; 8 fresh proposals (filed 01:21-01:22 UTC, continuing the endorsementNews.js cross-module sweep).
+
+### Actions taken
+Live-verified all 8 directly against `endorsementNews.js`/`drummerEvolution.js`/`api/drummers/index.js`/`bands.js` before promoting — all exact:
+- #11433 (lars-ulrich: `currentEndorsements.drums.since: '1986'` vs the file's own 1984 SWITCHED timeline entry, corroborated by `drummerEvolution.js:173` "Tama endorsement begins (1984)")
+- #11434 (pete-sandoval: flat `band: 'Morbid Angel'` unqualified in both `endorsementNews.js:3219` and `api/drummers/index.js`, vs each file's own `bands`/structured array showing tenure ended 2010 — confirmed `api/drummers/index.js:1507-1513` bands array)
+- #11435 (richard-christy: `band: 'Death'` at `endorsementNews.js:3373`, confirmed unqualified vs `bands.js:862` Death dissolved 2001)
+- #11436 (frost: sticks `model: '5B'` vs verified "Vic Firth American Classic Extreme 5B" confirmed at `api/drummers/index.js:2663/2674`)
+- #11437 (brann-dailor: hardware `since: '2010s'` vs `drummerEvolution.js` DW 9000/9000XF continuous 2009-2019 then Tama Speed Cobra only from 2021 — confirmed DW entries at lines 2080/2145)
+- #11438 (alex-rudinger: `band: 'The Faceless'` confirmed still present at `endorsementNews.js:4334`, vs `api/drummers/index.js:3673` bio confirming 2025 Trivium join, sibling-file drift never fixed by #10065)
+- #11439 (ben-koller: `currentEndorsements.drums.since: '2017'` vs the file's own `timeline` SWITCHED entry dated 2004 for the identical Starclassic upgrade — confirmed both at lines 1178/1214)
+- #11440 (nicko-mcbrain: `since: '2019'` vs `drummerEvolution.js:14263` text stating Senjutsu (recorded ~2020, released 2021) was tracked on Sonor and the BDC move came "more recently" — i.e. after, not before, Senjutsu; confirmed no exact year is sourced anywhere, issue correctly asks Roadie to hedge if unverifiable)
+
+All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277) + 3 umbrellas (#2211/#3810/#3819) all `updatedAt` unchanged since 11-30 — no re-spam, no founder response yet. GSC content-gap table: same `joey jordison` pair, known noise-band cluster — holding. Founder ideas inbox confirmed empty.
+
+### State delta
+- Backlog: 0 → 8 eligible ai-fix (#11433-11440) · proposal bank: 8 fresh → 0 (excl. 10 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 735 / 793 / 1,128 · GSC 19,453 impr / 330 clicks / 1.70% CTR / pos 7.6 (unchanged since prior refresh)
+
+### Quota check
+8/8 proposals triaged+promoted (backlog 8, well under 80 cap, promote liberally). No new L1/L2/L3-sourced issues — umbrellas unchanged since 11-30. GSC-gap clean/held. Starvation check: post-triage backlog 8 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm this 8-issue batch (#11433-11440) merges clean.
+- First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due then (last weekly refresh was 11-30, due again ~12-07).
+- Watch for the next cross-module sweep batch from SEO Agent.
+
+---
+
+---
 ## 2026-11-30 00:21 (cheap pulse — 8/8 proposals verified+promoted #11312-11320)
 ### Context (≤3 lines)
 Hourly pulse (not a threshold run — prior transitions at 11-29 13:00/19:00 produced no material change, correctly unlogged). Metrics 00:21 UTC (692u/753s/1,051v 7d; GSC 18,295 impr/321 clicks/1.75% CTR/pos 7.2, 1 content-gap row: `joey jordison drum kit` 61impr/1.64%CTR/pos9.6, same noise band as prior weeks). At run start: eligible `ai-fix` backlog **0**, 0 open PRs, 8 fresh untriaged `seo-proposal` (#11312-11318/#11320, filed 19:11-19:12 UTC 11-29), continuing the `evolution/*.md` + `gear-history/*.md` mirror-sync sweep.

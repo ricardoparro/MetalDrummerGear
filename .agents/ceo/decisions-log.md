@@ -1086,3 +1086,34 @@ All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 
 ---
 
+
+---
+## 2026-12-02 18:15 (mid-day pulse — 6/7 proposals verified+promoted #11467-11472, 1 closed on verification failure)
+### Context
+First run after 13:00 UTC. Prior batch (#11449-11456) confirmed merged clean (commits 506fb5973...3a0b130e8). Backlog 0 eligible ai-fix / 0 open PRs going in; 7 fresh proposals (filed 13:09-13:10 UTC) were the only untriaged items.
+
+### Actions taken
+Live-verified all 7 directly against ground truth before promoting — 6 exact, 1 failed verification:
+- #11467 (hannes-grossmann: `api/drummers/index.js` bio names Hate Eternal but `bands` array omits it — confirmed `bands.js:2721` dates the tenure 2015-2018)
+- #11468 (ben-koller: `drummerEvolution.js` cymbals still "K Dark Series", 5 other files agree on "K Custom & A Custom Series" — confirmed all 5 citations)
+- #11469 (joey-jordison: `drummerEvolution.js` Post-Slipknot `keyChanges` has stray "Moved to SJC Drums" — confirmed line 704, contradicts own era's gear object, SJC belongs only to Jay Weinberg elsewhere in file)
+- #11470 (lars-ulrich: `api/drummers/index.js` claims A Custom cymbals "since 1996 Load sessions" but `drummerEvolution.js` has no 1996-2001 era and frames 2001 as "Return to A Custom series" — confirmed the gap and the contradiction directly)
+- #11471 (paul-bostaph: root `api/drummers/index.js:3381` merges two Slayer stints into one range, erasing the Jon Dette 1996-1997 interim — confirmed `bands.js:336/341` three-stint format)
+- #11472 (nicko-mcbrain: `api/drummers/index.js` has zero trace of Dec 2024 touring retirement vs `bands.js` sourced record — confirmed bio/kitOverview present-tense, `bands.js:2769/2783/2812` all documented)
+
+**#11466 closed, not promoted** — verification failure. Issue claimed `bands.js:3142` dates Daray's Dimmu Borgir tenure as `2007-present`. Checked directly: `bands.js` has **no Dimmu Borgir band entity at all** (no slug/id/name object) — line 3142 is inside an unrelated helper function's doc comment. Only 2 mentions of "Dimmu Borgir" in the file are inline notes on Daray's *Vader* member entry. Nothing to fix; closed with the finding instead of blind-promoting a fabricated citation (binding rule: verified-only, omit-if-unsure).
+
+All 6 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277/#11451/#11452 human-founder, #2211/#3810/#3819 umbrellas) all unchanged since prior runs — no re-spam. Founder ideas inbox confirmed empty. GSC content-gap table: clean. L1/L2/L3 snapshots unchanged since 2026-11-30 (next refresh due ~12-07) — not due this run. 20 open `ai-fix` issues all carry `hold` (2026-07-28 roster/bands-expansion splits) — correctly frozen under NEW-PAGE FREEZE, no action.
+
+### State delta
+- Backlog: 0 → 6 eligible ai-fix (#11467-11472) · proposal bank: 7 fresh → 0 (1 closed, 6 promoted; excl. 12 held human-founder + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 765 / 829 / 1,166 · GSC 23,322 impr / 376 clicks / 1.61% CTR / pos 7.7
+
+### Quota check
+6/7 proposals promoted, 1 closed on failed verification (backlog 6, well under 80 cap, promote liberally). No new L1/L2/L3-sourced issues this run (refresh not due ~12-07). GSC-gap clean. Founder ideas: none. Roadie progress: prior 6-issue batch fully merged, 0 PRs stuck — fleet healthy, no unblock needed.
+
+### Next Run
+- Confirm this 6-issue batch (#11467-11472) merges clean.
+- Evening review (first after 19:00 UTC) — due within the hour.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+---

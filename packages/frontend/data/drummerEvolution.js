@@ -14260,7 +14260,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2010–Present',
         startYear: 2010,
         endYear: 2026,
-        description: 'McBrain\'s post-Yamaha gear transition began with Sonor, first the SQ1 series and then the SQ2, with Kevin Shirley\'s Guillaume Tell recording sessions for Senjutsu (2021) capturing the kit with unusual naturalness. Senjutsu — Iron Maiden\'s first UK #1 album since A Matter of Life and Death, an 81-minute double album recorded when McBrain was 67 — represents the culmination of a gear evolution that ran from Pearl and Yamaha into Sonor, with his three-rack-tom configuration (expanded from the two-rack Piece of Mind-era setup) giving him the melodic fill vocabulary the album\'s long-form tracks demand. More recently, McBrain moved his drums to British Drum Co. — his current brand — while keeping the Sonor Nicko McBrain Signature snare and Paiste cymbals that have defined his sound for decades. His Paiste cymbal voice and single bass drum pedal remain the two constants across every era of his career.',
+        description: 'McBrain\'s post-Yamaha gear transition began with Sonor, first the SQ1 series and then the SQ2, with Kevin Shirley\'s Guillaume Tell recording sessions for Senjutsu (recorded early 2019, released 2021) capturing the kit with unusual naturalness. Senjutsu — Iron Maiden\'s first UK #1 album since A Matter of Life and Death, an 81-minute double album recorded when McBrain was 67 — represents the culmination of a gear evolution that ran from Pearl and Yamaha into Sonor, with his three-rack-tom configuration (expanded from the two-rack Piece of Mind-era setup) giving him the melodic fill vocabulary the album\'s long-form tracks demand. In November 2019, after those Senjutsu sessions wrapped, McBrain moved his drums to British Drum Co. — his current brand — while keeping the Sonor Nicko McBrain Signature snare and Paiste cymbals that have defined his sound for decades. His Paiste cymbal voice and single bass drum pedal remain the two constants across every era of his career.',
         albums: ['Senjutsu (2021)'],
         tours: ['Legacy of the Beast Tour 2018–2023', 'The Future Past Tour 2023–2025'],
         image: null,
@@ -14269,7 +14269,7 @@ export const DRUMMER_EVOLUTION = {
           drums: {
             item: 'British Drum Co.',
             details: 'Single bass drum, three rack toms, two floor toms in his standard touring configuration',
-            notes: 'Recorded Senjutsu (2021) on Sonor\'s SQ1/SQ2 custom program, which Kevin Shirley\'s natural recording approach captured without heavy processing; McBrain has since moved his drums to British Drum Co., his current brand, while keeping the three-rack-tom spread adopted in the 1990s.',
+            notes: 'Recorded Senjutsu (early 2019 sessions, released 2021) on Sonor\'s SQ1/SQ2 custom program, which Kevin Shirley\'s natural recording approach captured without heavy processing; McBrain moved his drums to British Drum Co. that November, his current brand, while keeping the three-rack-tom spread adopted in the 1990s.',
             change: CHANGE_TYPES.SWITCH,
           },
           snare: {
@@ -14330,7 +14330,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Nicko McBrain use?',
-        a: 'Nicko McBrain currently plays a British Drum Co. kit with a Sonor Nicko McBrain Signature 14"x6.5" snare and Paiste 2002 & Signature Series cymbals. He recorded Senjutsu (2021) on a Sonor SQ1/SQ2 kit before moving his drums to British Drum Co., and before that spent 25 years on a Yamaha Recording Custom kit (1985 through The Final Frontier in 2010), after an earlier Pearl DLX era that debuted on Powerslave in 1984.',
+        a: 'Nicko McBrain currently plays a British Drum Co. kit with a Sonor Nicko McBrain Signature 14"x6.5" snare and Paiste 2002 & Signature Series cymbals. He recorded Senjutsu (sessions in early 2019, released 2021) on a Sonor SQ1/SQ2 kit before moving his drums to British Drum Co. in November 2019, and before that spent 25 years on a Yamaha Recording Custom kit (1985 through The Final Frontier in 2010), after an earlier Pearl DLX era that debuted on Powerslave in 1984.',
       },
       {
         q: 'Does Nicko McBrain use a double bass drum pedal?',
@@ -14342,7 +14342,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Why did Nicko McBrain switch drum kits over his career?',
-        a: 'McBrain signed with Pearl in 1984 for a Pearl DLX kit (Powerslave, Live After Death), switched to Yamaha\'s Recording Custom kit in 1985 and stayed there for 25 years through Somewhere in Time, Seventh Son of a Seventh Son, and the reunion-era albums up to The Final Frontier (2010), then moved to Sonor\'s SQ1/SQ2 custom program for Senjutsu (2021), and more recently to British Drum Co., his current drum brand — each move chasing a warmer, fuller tone while keeping his single-pedal technique unchanged.',
+        a: 'McBrain signed with Pearl in 1984 for a Pearl DLX kit (Powerslave, Live After Death), switched to Yamaha\'s Recording Custom kit in 1985 and stayed there for 25 years through Somewhere in Time, Seventh Son of a Seventh Son, and the reunion-era albums up to The Final Frontier (2010), then moved to Sonor\'s SQ1/SQ2 custom program for Senjutsu (recorded early 2019, released 2021), and in November 2019 to British Drum Co., his current drum brand — each move chasing a warmer, fuller tone while keeping his single-pedal technique unchanged.',
       },
       {
         q: 'What cymbals does Nicko McBrain use?',

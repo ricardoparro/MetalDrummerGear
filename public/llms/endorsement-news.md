@@ -334,7 +334,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Mario Duplantier (Gojira) — Drums — since 2010s — /drummer/mario-duplantier
 - Mario Duplantier (Gojira) — Drumsticks (signature model) — /drummer/mario-duplantier
 - Brann Dailor (Mastodon) — Drums — since 2000s — /drummer/brann-dailor
-- Brann Dailor (Mastodon) — Hardware/Pedals — since 2010s — /drummer/brann-dailor
+- Brann Dailor (Mastodon) — Hardware/Pedals — since 2021 — /drummer/brann-dailor
 - Charlie Benante (Anthrax / Pantera (touring)) — Drums — since 1980s — /drummer/charlie-benante
 - Charlie Benante (Anthrax / Pantera (touring)) — Hardware/Pedals — since 2010s — /drummer/charlie-benante
 - Ben Koller (Converge) — Drums — since 2017 — /drummer/ben-koller
@@ -605,7 +605,8 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2004** (Cymbals): Signed with Meinl — Switched to Meinl for their dark, complex tones
 - **2000s** (Drumsticks): Signed with Vater — Signed with Vater, playing 5B model
 - **2000s** (Drumheads): Signed with Evans — Signed with Evans, using G2 Clear heads
-- **2010s** (Hardware/Pedals): Signed with Tama — Signed with Tama hardware, using Speed Cobra stands
+- **2009** (Hardware/Pedals): Signed with DW — Signed with DW hardware, using the DW 9000 double pedal starting with Crack the Skye
+- **2021** (Hardware/Pedals): Switched from DW to Tama — Switched to Tama hardware, using the Speed Cobra double pedal starting with Hushed and Grim
 - Profile: https://metalforge.io/drummer/brann-dailor
 
 ### Chris Adler (ex-Lamb of God / Firstborne)

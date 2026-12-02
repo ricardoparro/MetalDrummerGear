@@ -3098,6 +3098,7 @@ const drummers = [
     band: 'Obscura / ex-Necrophagist / Alkaloid',
     bands: [
       { name: 'Alkaloid', period: '2013–present', current: true },
+      { name: 'Hate Eternal', period: '2015–2018', current: false },
       { name: 'Obscura', period: '2008–2014', current: false },
       { name: 'Necrophagist', period: '2001–2004', current: false }
     ],

@@ -1777,7 +1777,7 @@ const drummers = [
     name: 'Raymond Herrera',
     band: 'Fear Factory / Arkaea / Brujeria',
     bands: [
-      { name: 'Fear Factory', period: '1990–2009', current: false },
+      { name: 'Fear Factory', period: '1990–2006', current: false },
       { name: 'Arkaea', period: '2007–2011', current: false },
       { name: 'Brujeria', period: '1993–present', current: true }
     ],

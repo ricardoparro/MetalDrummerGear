@@ -7131,9 +7131,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.UPGRADE,
           },
           cymbals: {
-            item: 'Zildjian K Dark Series',
+            item: 'Zildjian K Custom & A Custom Series',
             details: '14" Thin Hi-Hats, 18"&19" Medium Thin Crashes, 21" K Custom Ride, 18" K China',
-            notes: 'K Dark Series setup delivering dark, trashy, low-pitched tones — greater tonal range to serve the increasing dynamic spectrum of modern Converge compositions.',
+            notes: 'K Custom & A Custom Series setup delivering dark, trashy, low-pitched tones — greater tonal range to serve the increasing dynamic spectrum of modern Converge compositions.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -7164,7 +7164,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Tama Starclassic Performer B/B adopted — most refined platform of career',
-          'Zildjian K Dark Series cymbals for a darker, trashy tonal profile',
+          'Zildjian K Custom & A Custom Series cymbals for a darker, trashy tonal profile',
           'Continued on the Tama Iron Cobra Double Pedal for consistent live performance',
           'Axe to Fall (2009) — Converge\'s most ambitious record; Epitaph debut',
           'All We Love We Leave Behind (2012) and The Dusk in Us (2017) cement Koller\'s status as modern hardcore\'s definitive drummer',

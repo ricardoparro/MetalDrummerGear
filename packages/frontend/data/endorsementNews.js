@@ -3370,7 +3370,7 @@ export const ENDORSEMENT_TIMELINE = {
   'richard-christy': {
     slug: 'richard-christy',
     name: 'Richard Christy',
-    band: 'Death',
+    band: 'Charred Walls of the Damned (ex-Death)',
     currentEndorsements: {
       drums: { brand: 'Pearl', model: 'Masters Custom', since: '1998' },
       cymbals: { brand: 'Sabian', model: 'AA / AAX Series', since: '1998' },

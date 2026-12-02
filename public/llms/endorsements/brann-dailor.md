@@ -26,7 +26,7 @@ Brann Dailor endorses Evans for drumheads. They play the Evans G2 Clear. This pa
 
 ### Hardware / Pedals: Tama
 
-Brann Dailor endorses Tama for hardware / pedals. They play the Tama Speed Cobra. This partnership began in 2010s.
+Brann Dailor endorses Tama for hardware / pedals. They play the Tama Speed Cobra. This partnership began in 2021.
 
 ## Endorsement History
 
@@ -34,7 +34,8 @@ Brann Dailor endorses Tama for hardware / pedals. They play the Tama Speed Cobra
 - **2000s** (Drumheads): Signed with Evans — Signed with Evans, using G2 Clear heads
 - **2002** (Drums): Signed with Tama — Joined Tama family during Remission era
 - **2004** (Cymbals): Signed with Meinl — Switched to Meinl for their dark, complex tones
-- **2010s** (Hardware / Pedals): Signed with Tama — Signed with Tama hardware, using Speed Cobra stands
+- **2009** (Hardware / Pedals): Signed with DW — Signed with DW hardware, using the DW 9000 double pedal starting with Crack the Skye
+- **2021** (Hardware / Pedals): Switched from DW to Tama — Switched to Tama hardware, using the Speed Cobra double pedal starting with Hushed and Grim
 
 ## FAQ
 

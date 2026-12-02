@@ -735,7 +735,7 @@ export const ENDORSEMENT_TIMELINE = {
       cymbals: { brand: 'Meinl', model: 'Byzance Series', since: '2000s' },
       sticks: { brand: 'Vater', model: '5B', since: '2000s' },
       heads: { brand: 'Evans', model: 'G2 Clear', since: '2000s' },
-      hardware: { brand: 'Tama', model: 'Speed Cobra', since: '2010s' },
+      hardware: { brand: 'Tama', model: 'Speed Cobra', since: '2021' },
     },
     timeline: [
       {
@@ -771,12 +771,20 @@ export const ENDORSEMENT_TIMELINE = {
         notes: 'Signed with Evans, using G2 Clear heads',
       },
       {
-        year: '2010s',
+        year: 2009,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.HARDWARE,
         from: null,
+        to: 'DW',
+        notes: 'Signed with DW hardware, using the DW 9000 double pedal starting with Crack the Skye',
+      },
+      {
+        year: 2021,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
+        category: ENDORSEMENT_CATEGORIES.HARDWARE,
+        from: 'DW',
         to: 'Tama',
-        notes: 'Signed with Tama hardware, using Speed Cobra stands',
+        notes: 'Switched to Tama hardware, using the Speed Cobra double pedal starting with Hushed and Grim',
       },
     ],
   },

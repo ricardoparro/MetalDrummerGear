@@ -2798,9 +2798,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.UPGRADE,
           },
           cymbals: {
-            item: 'Sabian HH Series',
+            item: 'Sabian AAX Series',
             details: '14" hi-hats, 17"/18" crashes, 21" ride, 18" China',
-            notes: 'Sabian endorsement formalised — HH for warmth and definition',
+            notes: 'Sabian AAX Series — the endorsement signed in 1991, now carried into the Death/SYL years',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -2834,7 +2834,7 @@ export const DRUMMER_EVOLUTION = {
           'Joined Death — recorded Individual Thought Patterns and Symbolic',
           'Co-founded Strapping Young Lad',
           'Double bass kit now standard configuration',
-          'Sabian HH Series cymbal endorsement formalised',
+          'Sabian AAX Series cymbal endorsement carried into the Death/SYL era',
         ],
 
         quote: {

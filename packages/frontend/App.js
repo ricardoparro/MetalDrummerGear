@@ -22188,7 +22188,7 @@ const METAL_SONGS_DATABASE = [
   { band: 'Korn', song: 'Freak on a Leash', bpm: 122, drummer: 'David Silveria', album: 'Follow the Leader', year: 1998, genre: 'Nu Metal' },
   { band: 'Korn', song: 'Falling Away from Me', bpm: 83, drummer: 'David Silveria', album: 'Issues', year: 1999, genre: 'Nu Metal' },
   { band: 'Korn', song: 'Here to Stay', bpm: 92, drummer: 'David Silveria', album: 'Untouchables', year: 2002, genre: 'Nu Metal' },
-  { band: 'Korn', song: 'Coming Undone', bpm: 108, drummer: 'Ray Luzier', album: 'See You on the Other Side', year: 2005, genre: 'Nu Metal' },
+  { band: 'Korn', song: 'Coming Undone', bpm: 108, drummer: 'David Silveria', album: 'See You on the Other Side', year: 2005, genre: 'Nu Metal' },
   
   // System of a Down
   { band: 'System of a Down', song: 'Chop Suey!', bpm: 127, drummer: 'John Dolmayan', album: 'Toxicity', year: 2001, genre: 'Nu Metal' },

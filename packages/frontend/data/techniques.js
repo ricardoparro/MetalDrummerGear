@@ -509,7 +509,7 @@ export const techniques = {
       { name: 'Vinnie Paul', slug: 'vinnie-paul', band: 'Pantera', note: 'The godfather of groove metal' },
       { name: 'Chris Adler', slug: 'chris-adler', band: 'Lamb of God', note: 'Technical groove pioneer' },
       { name: 'Mario Duplantier', slug: 'mario-duplantier', band: 'Gojira', note: 'Heavy groove with environmental themes' },
-      { name: 'Eloy Casagrande', slug: 'eloy-casagrande', band: 'Sepultura', note: 'Modern groove metal excellence' },
+      { name: 'Eloy Casagrande', slug: 'eloy-casagrande', band: 'Slipknot', note: 'Modern groove metal excellence' },
       { name: 'Matt Halpern', slug: 'matt-halpern', band: 'Periphery', note: 'Djent-style progressive groove' },
     ],
     gearRecommendations: {

@@ -11,13 +11,13 @@
 
 Sludge metal shares doom's commitment to slow, riff-driven weight, but layers in a grittier, more aggressive edge borrowed from hardcore and Southern groove. That combination asks a bass drum pedal to deliver a thick, heavy hit that locks in with a crushing, down-tuned riff — with just enough reserve power for the occasional faster, more aggressive passage that separates sludge from pure doom.
 
-Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual 22"x18" kicks with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his warm Gretsch Signature kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
+Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual 22"x18" kicks with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his warm Gretsch Signature kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
 
 This guide breaks down drive systems, spring tension, and beater mass for sludge-metal pedals — comparing single, double, and dual independent setups across four drummers whose lineages define the genre's crushing, riff-driven foundation, with recommendations from budget to professional touring rigs.
 
 **Key Points:**
 
-- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled tonnage for Sepultura's down-tuned tribal heaviness
+- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled tonnage for Sepultura / Cavalera Conspiracy's down-tuned tribal heaviness
 - Mario Duplantier drives Gojira's dual kicks with two independent Tama Iron Cobra 900 Power Glide pedals rather than a shared double pedal
 - Brann Dailor's single DW 5000 Series pedal proves sludge's crushing weight doesn't require a double pedal
 - Shannon Larkin's Tama Iron Cobra 600 brought sludge-influenced groove weight into Godsmack's platinum-selling hard rock catalog
@@ -74,7 +74,7 @@ Sludge bands tour hard on the strength of their riffs. Reinforced hardware and s
 **Type:** Chain with Interchangeable Cams  
 **Rating:** 4.6/5
 
-Igor Cavalera's Pearl Eliminator double pedal anchors the punishing, down-tuned groove behind Sepultura's "Roots Bloody Roots" era — a crushing, tribal-influenced weight that sits at sludge metal's grittier, more aggressive end. The interchangeable cam system lets him shift between maximum power for the heaviest riffs and a touch more speed for sludge's occasional hardcore-influenced bursts.
+Igor Cavalera's Pearl Eliminator double pedal anchors the punishing, down-tuned groove behind Sepultura and Cavalera Conspiracy's "Roots Bloody Roots" era — a crushing, tribal-influenced weight that sits at sludge metal's grittier, more aggressive end. The interchangeable cam system lets him shift between maximum power for the heaviest riffs and a touch more speed for sludge's occasional hardcore-influenced bursts.
 
 For sludge drummers who need reliable, controlled response across both crushing slow sections and grittier, faster passages, the Eliminator Redline delivers Pearl's NiNjA bearing smoothness without chasing extreme-metal speed specs the genre doesn't need.
 
@@ -274,7 +274,7 @@ Kick setup splits sludge metal's leading drummers into distinct camps. Here's ho
 ## FAQ
 
 **Who are the best sludge metal drummers and what pedals do they use?**
-Igor Cavalera of Sepultura plays a Pearl Eliminator double pedal, Mario Duplantier of Gojira drives dual kicks with two independent Tama Iron Cobra 900 Power Glide pedals, Brann Dailor of Mastodon plays a single DW 5000 Series pedal, and Shannon Larkin of Godsmack plays a Tama Iron Cobra 600 double pedal.
+Igor Cavalera of Sepultura and Cavalera Conspiracy plays a Pearl Eliminator double pedal, Mario Duplantier of Gojira drives dual kicks with two independent Tama Iron Cobra 900 Power Glide pedals, Brann Dailor of Mastodon plays a single DW 5000 Series pedal, and Shannon Larkin of Godsmack plays a Tama Iron Cobra 600 double pedal.
 
 **What pedal does Igor Cavalera use?**
 Igor Cavalera of Sepultura and Cavalera Conspiracy plays a Pearl Eliminator Redline double pedal, using its interchangeable cam system to balance crushing power with occasional grittier, faster passages.
@@ -292,7 +292,7 @@ The DW 3000 Series (around €90-120) shares the same family DNA as Brann Dailor
 
 ## Build Your Sludge Metal Pedal Arsenal
 
-Sludge metal pedal choice comes down to how much thick, weighted impact your riffs demand — with just enough reserve power for the genre's grittier, hardcore-influenced bursts. Igor Cavalera's Pearl Eliminator double pedal defined the genre's most direct working analogue currently profiled at MetalForge, anchoring Sepultura's crushing early catalog. Mario Duplantier's dual independent Tama Iron Cobra 900 Power Glide pedals proved that technical precision can layer onto sludge's tonnage-first foundation without sacrificing organic feel. Brann Dailor's single DW 5000 pedal shows how a straightforward setup can still carry crushing weight, while Shannon Larkin's Tama Iron Cobra 600 demonstrates how sludge's patient, weight-over-speed philosophy scaled into platinum-selling hard rock.
+Sludge metal pedal choice comes down to how much thick, weighted impact your riffs demand — with just enough reserve power for the genre's grittier, hardcore-influenced bursts. Igor Cavalera's Pearl Eliminator double pedal defined the genre's most direct working analogue currently profiled at MetalForge, anchoring Sepultura and Cavalera Conspiracy's crushing early catalog. Mario Duplantier's dual independent Tama Iron Cobra 900 Power Glide pedals proved that technical precision can layer onto sludge's tonnage-first foundation without sacrificing organic feel. Brann Dailor's single DW 5000 pedal shows how a straightforward setup can still carry crushing weight, while Shannon Larkin's Tama Iron Cobra 600 demonstrates how sludge's patient, weight-over-speed philosophy scaled into platinum-selling hard rock.
 
 None of these approaches is more "correct" — all four represent sludge metal's founding commitment to thick, weighted tone over bright, cutting speed. Start with whichever setup matches your kick configuration, and don't be afraid to lean heavier on spring tension and beater mass than other metal subgenres would suggest.
 
@@ -310,14 +310,14 @@ Budget shouldn't stop you either. A DW 3000 Series or Pearl Demonator pedal will
 
 ## Related Drummers
 
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — DW 5000 Series — Mastodon crushing early-catalog weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Tama Iron Cobra 600 — Godsmack sludge-influenced groove weight
 
 ## Featured Drummers
 
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Pearl Eliminator double pedal — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Pearl Eliminator double pedal — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Tama Speed Cobra — Mastodon crushing early-catalog weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): DW 9000 Series Double Pedal — Godsmack sludge-influenced groove weight

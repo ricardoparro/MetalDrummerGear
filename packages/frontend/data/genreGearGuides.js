@@ -736,7 +736,7 @@ For death metal, doom, and extreme metal where you're hitting hard and tuning lo
           usedBy: [
             { name: "Brutal / extreme metal drummers", band: "Various", note: "Down-tuned, heavy-hitting applications" },
             { name: "George Kollias", band: "Nile", note: "Tested for brutal death metal endurance" },
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tribal-influenced heavy tuning" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tribal-influenced heavy tuning" }
           ],
           verdict: "Best choice for extreme metal, death metal, and doom. Excels at low tuning with heavy hands.",
           rating: 4.4,
@@ -2836,7 +2836,7 @@ The Level 360 collar also makes it easy to hunt down the exact low pitch a down-
     relatedDrummers: [
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Remo Emperor + Powerstroke 3 — Gojira\'s tectonic, crushing low end' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Evans G2 Clear — Mastodon\'s warm, crushing sludge tone' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Remo-family heads — Sepultura tribal, down-tuned resonance' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Remo-family heads — Cavalera Conspiracy tribal, down-tuned resonance' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Evans-family resonant heads — Godsmack sludge-influenced weight' }
     ],
 
@@ -10598,7 +10598,7 @@ Daray of Dimmu Borgir built his setup around Paiste 2002 Sound Edge Hi-Hats to d
           usedBy: [
             { name: "Daray", band: "Dimmu Borgir", note: "Paiste 2002 Sound Edge — festival-scale projection" },
             { name: "Nicko McBrain", band: "Iron Maiden", note: "Paiste user — classic heavy metal character" },
-            { name: "Igor Cavalera", band: "Sepultura", note: "Aggressive heavy metal attack" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Aggressive heavy metal attack" }
           ],
           verdict: "Best for classic, aggressive heavy metal. The Sound Edge chick is iconic and incomparable.",
           rating: 4.6,
@@ -11986,7 +11986,7 @@ For groove metal drummers who want the smooth, adjustable feel of a proven flags
             beater: "Iron Cobra Beater (reversible)"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tama Iron Cobra — tribal groove metal's syncopated pocket precision" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tama Iron Cobra — tribal groove metal's syncopated pocket precision" }
           ],
           verdict: "A dependable, adjustable standard for groove metal's tribal-influenced syncopated pocket.",
           rating: 4.5,
@@ -12111,7 +12111,7 @@ For groove metal drummers who want the smooth, adjustable feel of a proven flags
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Chain-drive double pedal — Pantera groove metal founding template' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Trick Pro V — Lamb of God syncopated riff-locking precision' },
       { slug: 'art-cruz', name: 'Art Cruz', reason: 'Trick Pro 1-V — current Lamb of God riff-locking precision' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Sepultura tribal groove metal precision' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Cavalera Conspiracy tribal groove metal precision' }
     ],
 
     featuredDrummers: [
@@ -18475,7 +18475,7 @@ The Titan line's memory locks hold cymbal placement precisely through long, sust
             weight: "Heavy"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tonnage-first hitting force met with maximum tip-over resistance" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tonnage-first hitting force met with maximum tip-over resistance" }
           ],
           verdict: "Built to hold large, heavy doom metal cymbals steady under full-weight hits.",
           rating: 4.6,
@@ -31572,7 +31572,7 @@ The 2002 series delivers a bright but genuinely trashy voice that cuts through a
             mounting: "Standard"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tribal, down-tuned resonance during Sepultura's 1993–1996 Paiste era" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tribal, down-tuned resonance during Sepultura's 1993–1996 Paiste era" }
           ],
           verdict: "A proven, tribal-leaning china tone for groove-heavy, down-tuned sludge riffing.",
           rating: 4.5,
@@ -31753,7 +31753,7 @@ The AAXtreme-family Chinese cymbal balances bright cut with genuine trash, givin
     relatedDrummers: [
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Zildjian Chinas — Gojira\'s tribal, down-tuned punctuation' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Extra Dry China — Mastodon\'s progressive sludge-doom warmth' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste 2002 China — Sepultura\'s tribal, down-tuned resonance' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste 2002 China — Cavalera Conspiracy\'s tribal, down-tuned resonance' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Chinese — Godsmack\'s sludge-influenced groove weight' }
     ],
     relatedComparisons: [],
@@ -33721,7 +33721,7 @@ Igor Cavalera's 18" Paiste 2002 China carried Sepultura's pioneering groove meta
             mounting: "Standard or Inverted"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Genre-pioneering china accents from groove metal's origin" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Genre-pioneering china accents from groove metal's origin" }
           ],
           verdict: "Best for drummers who want the classic, genre-pioneering groove metal china tone.",
           rating: 4.4,
@@ -33866,7 +33866,7 @@ Igor Cavalera's 18" Paiste 2002 China carried Sepultura's pioneering groove meta
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian china (brand confirmed, model unverified) — genre-defining groove metal punctuation' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Extra Dry China — Lamb of God\'s controlled trash' },
       { slug: 'art-cruz', name: 'Art Cruz', reason: 'Layered Zildjian china setup for modern groove metal' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste 2002 China — Sepultura\'s genre-pioneering sound' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste 2002 China — genre-pioneering sound from his Sepultura days (1984-2006), now in Cavalera Conspiracy' }
     ],
     relatedComparisons: [],
 
@@ -36766,7 +36766,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
             weight: "Medium-Heavy"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "22\" RUDE Ride for tribal, down-tuned tonnage-first heaviness (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "22\" RUDE Ride for tribal, down-tuned tonnage-first heaviness (1993–1996)" }
           ],
           verdict: "Best value for down-tuned, tempo-disciplined heaviness with a harsher tribal edge.",
           rating: 4.4,
@@ -37596,7 +37596,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
             weight: "Medium"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "22\" RUDE Ride for tribal, down-tuned groove metal aggression (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "22\" RUDE Ride for tribal, down-tuned groove metal aggression (1993–1996)" }
           ],
           verdict: "Best value for tribal, down-tuned groove metal that wants a harsher, raw-edged ride.",
           rating: 4.4,
@@ -37722,7 +37722,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian ride (brand confirmed, model unverified) — groove metal\'s founding, cutting ride voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: '21" Transition Ride — Lamb of God syncopated riff-locking precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Ride — Sepultura tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Ride — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
     // Featured drummers (issue template)
@@ -40068,7 +40068,7 @@ Where Dailor's Byzance Ghost Ride leans warm and dark, Cavalera's RUDE Power Rid
             weight: "Heavy"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "22\" RUDE Power Ride — tribal, down-tuned sludge-adjacent weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "22\" RUDE Power Ride — tribal, down-tuned sludge-adjacent weight" }
           ],
           verdict: "Best for a tribal, harsher take on sludge weight. Cavalera's ride reaches the same crushing destination from a different lineage.",
           rating: 4.5,
@@ -40265,7 +40265,7 @@ Duplantier's sprawling Zildjian setup is one of the most extensive cymbal rigs i
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: '21" Meinl Byzance Ghost Ride — Mastodon\'s most direct sludge analogue' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: '22" Paiste RUDE Power Ride — Sepultura tribal weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: '22" Paiste RUDE Power Ride — Cavalera Conspiracy tribal weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: '21" Sabian HHX Raw Bell Dry Ride — Godsmack patient heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: '21" Zildjian Z Custom Mega Bell Ride — Gojira tectonic body' }
     ],
@@ -40273,7 +40273,7 @@ Duplantier's sprawling Zildjian setup is one of the most extensive cymbal rigs i
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Ghost Ride for Mastodon' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Power Ride for Sepultura' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Power Ride for Cavalera Conspiracy' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian Z Custom Mega Bell Ride for Gojira' }
     ],
     relatedComparisons: [],
@@ -45619,7 +45619,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
             decay: "Slow, raw"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "18\" & 19\" RUDE Crashes for tribal, down-tuned tonnage-first heaviness (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "18\" & 19\" RUDE Crashes for tribal, down-tuned tonnage-first heaviness (1993–1996)" }
           ],
           verdict: "Best value for down-tuned, tempo-disciplined heaviness with a harsher tribal edge.",
           rating: 4.4,
@@ -46445,7 +46445,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
             decay: "Slow, raw"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "18\" & 19\" RUDE Crashes for tribal, down-tuned groove metal aggression (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "18\" & 19\" RUDE Crashes for tribal, down-tuned groove metal aggression (1993–1996)" }
           ],
           verdict: "Best value for tribal, down-tuned groove metal that wants a harsher, raw-edged crash.",
           rating: 4.4,
@@ -46571,7 +46571,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian crashes (brand confirmed, models unverified) — groove metal\'s founding, cutting crash voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Sepultura tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
     // Featured drummers (issue template)
@@ -47995,7 +47995,7 @@ Cavalera's crash choice proves that even within sludge's largely dark-toned trad
             decay: "Slow, raw"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "18\" & 19\" RUDE Crashes — tribal, down-tuned sludge-adjacent weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "18\" & 19\" RUDE Crashes — tribal, down-tuned sludge-adjacent weight" }
           ],
           verdict: "Best for a tribal, harsher take on sludge weight. Cavalera's crash reaches the same crushing destination from a different lineage.",
           rating: 4.5,
@@ -48233,7 +48233,7 @@ As sludge metal's most direct working analogue, Dailor's crash choice remains a 
       'best-crash-cymbals-for-metal'
     ],
     relatedDrummers: [
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Sepultura tribal, down-tuned sludge-adjacent weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom Crash — Gojira tectonic, sludge-adjacent precision' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal\'s most direct working analogue' }
@@ -48241,7 +48241,7 @@ As sludge metal's most direct working analogue, Dailor's crash choice remains a 
 
     // Featured drummers (issue template)
     featuredDrummers: [
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Sepultura tribal, down-tuned sludge-adjacent weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal\'s most direct working analogue' }
     ],
@@ -54858,7 +54858,7 @@ Because it's brand-agnostic, it pairs with whichever acoustic trigger a studio a
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Fully acoustic, riff-locked heaviness with Mastodon' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tribal-influenced, tonnage-first foundation with Sepultura' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Pioneered tribal, tonnage-first foundation in Sepultura (1984-2006), now in Cavalera Conspiracy' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Slow-building, riff-locked grooves with Godsmack' }
     ],
     relatedComparisons: [],
@@ -60100,7 +60100,7 @@ Maple's naturally warm character makes this a strong choice for groove metal dru
             wires: "20-strand"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Pearl Masters Custom maple (1993-1996) — tribal groove metal precision" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Pearl Masters Custom maple (1993-1996) — tribal groove metal precision" }
           ],
           verdict: "Best for groove metal with a melodic or percussive edge. Warm maple tone that still hits hard.",
           rating: 4.4
@@ -63425,7 +63425,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Starclassic Performer B/B — Mastodon progressive sludge-doom warmth' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual 22"x18" Tama Starclassic Bubinga — Gojira crushing, tectonic weight' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Sonor SQ2 Heavy Beech — Tool atmospheric patience' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Sepultura tribal, down-tuned heaviness' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Cavalera Conspiracy tribal, down-tuned heaviness' }
     ],
 
     // Featured drummers (issue template)
@@ -63433,7 +63433,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Starclassic Performer B/B — Mastodon progressive sludge-doom warmth' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual 22"x18" Tama Starclassic Bubinga — Gojira crushing, tectonic weight' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Sonor SQ2 Heavy Beech — Tool atmospheric patience' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Sepultura tribal, down-tuned heaviness' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Cavalera Conspiracy tribal, down-tuned heaviness' }
     ],
 
     // FAQ section for SEO
@@ -63727,7 +63727,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
             china: "18\" 2002 China"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Paiste RUDE Series — tribal, down-tuned tonnage-first heaviness (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Paiste RUDE Series — tribal, down-tuned tonnage-first heaviness (1993–1996)" }
           ],
           verdict: "Best value for down-tuned, tempo-disciplined heaviness. A more accessible path into doom-adjacent dark tonnage.",
           rating: 4.4,
@@ -63838,7 +63838,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Series — Mastodon progressive sludge-doom darkness' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Paiste Signature Dry Heavy Ride — Tool atmospheric weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A/Z Custom — Gojira crushing, tectonic weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Series — Sepultura tribal, down-tuned heaviness' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Series — Cavalera Conspiracy tribal, down-tuned heaviness' }
     ],
 
     // Featured drummers (issue template)
@@ -63846,7 +63846,7 @@ For doom-adjacent drummers whose material blends traditional doom weight with mo
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Series — Mastodon progressive sludge-doom darkness' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Paiste Signature Dry Heavy Ride — Tool atmospheric weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A/Z Custom — Gojira crushing, tectonic weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Series — Sepultura tribal, down-tuned heaviness' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Series — Cavalera Conspiracy tribal, down-tuned heaviness' }
     ],
 
     // FAQ section for SEO
@@ -64264,7 +64264,7 @@ For groove metal drummers who want to trace their pedal choice back to the genre
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Chain-drive double pedal — Pantera groove metal founding template' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Trick Pro V direct drive — Lamb of God syncopated riff precision' },
       { slug: 'art-cruz', name: 'Art Cruz', reason: 'Trick Pro 1-V — current Lamb of God riff-locking precision' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Sepultura tribal groove metal pocket' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Cavalera Conspiracy tribal groove metal pocket' }
     ],
 
     // Featured drummers (issue template)
@@ -64272,7 +64272,7 @@ For groove metal drummers who want to trace their pedal choice back to the genre
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Chain-drive double pedal — Pantera groove metal founding template' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Trick Pro V direct drive — Lamb of God syncopated riff precision' },
       { slug: 'art-cruz', name: 'Art Cruz', reason: 'Trick Pro 1-V — current Lamb of God riff-locking precision' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Sepultura tribal groove metal pocket' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra — Cavalera Conspiracy tribal groove metal pocket' }
     ],
 
     // FAQ section for SEO
@@ -64565,7 +64565,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
             china: "18\" Paiste 2002"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Paiste RUDE/2002 — tribal groove metal aggression and weight (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Paiste RUDE/2002 — tribal groove metal aggression and weight (1993–1996)" }
           ],
           verdict: "Best for tribal, slow-decay groove metal. Cavalera's harsh, heavyweight Paiste setup proves the genre isn't Sabian/Meinl exclusive.",
           rating: 4.5,
@@ -64677,7 +64677,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian cymbals (brand confirmed, models unverified) — groove metal\'s founding, cutting cymbal voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God syncopated riff-locking precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Sepultura tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
     // Featured drummers (issue template)
@@ -64685,7 +64685,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian cymbals (brand confirmed, models unverified) — groove metal\'s founding, cutting cymbal voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God syncopated riff-locking precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Sepultura tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
     // FAQ section for SEO
@@ -75524,7 +75524,7 @@ That rougher character suits sludge's heavier, less refined edges better than a 
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Brilliant Heavy Hammered Crash-based setup — Mastodon\'s definitive sludge metal cymbal voicing on Remission and Leviathan' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash-based setup — Sepultura\'s tribal, down-tuned sludge-adjacent weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash-based setup — Cavalera Conspiracy\'s tribal, down-tuned sludge-adjacent weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Custom Dark Crash-based setup — Gojira\'s tectonic, sludge-adjacent low-end tonnage' }
     ],
     relatedComparisons: [],
@@ -78495,7 +78495,7 @@ A 22" RUDE Power Ride provides heavyweight rhythmic definition, and the 18" 2002
             china: "18\" Paiste 2002"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Paiste RUDE & 2002 Series — tribal, down-tuned sludge-adjacent weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Paiste RUDE & 2002 Series — tribal, down-tuned sludge-adjacent weight" }
           ],
           verdict: "Best for a tribal, harsher take on sludge weight. Cavalera's setup reaches the same crushing destination from a different lineage.",
           rating: 4.5,
@@ -78682,7 +78682,7 @@ A 21" Z Custom Mega Bell Ride delivers powerful, cutting rhythmic articulation, 
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance — Mastodon sludge metal\'s most direct working analogue' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Sepultura tribal, down-tuned sludge-adjacent weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision' }
     ],
@@ -78690,7 +78690,7 @@ A 21" Z Custom Mega Bell Ride delivers powerful, cutting rhythmic articulation, 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance — Mastodon sludge metal\'s most direct working analogue' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Sepultura tribal, down-tuned sludge-adjacent weight' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision' }
     ],
@@ -79094,7 +79094,7 @@ For doom-adjacent drummers whose material rarely calls for rapid double bass, th
     ],
     relatedDrummers: [
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Sepultura tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Sonor Giant Step Twin Effect — Tool massive touring rig consistency' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon straightforward riff-locked weight' }
     ],
@@ -79102,7 +79102,7 @@ For doom-adjacent drummers whose material rarely calls for rapid double bass, th
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Sepultura tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Sonor Giant Step Twin Effect — Tool massive touring rig consistency' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon straightforward riff-locked weight' }
     ],
@@ -79510,7 +79510,7 @@ Larkin's setup proves that sludge's patient, riff-driven grooves scale just as w
       'best-cymbals-for-sludge-metal'
     ],
     relatedDrummers: [
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Sepultura tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon crushing early-catalog weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — Godsmack sludge-influenced groove weight' }
@@ -79518,7 +79518,7 @@ Larkin's setup proves that sludge's patient, riff-driven grooves scale just as w
 
     // Featured drummers (issue template)
     featuredDrummers: [
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Sepultura tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon crushing early-catalog weight' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — Godsmack sludge-influenced groove weight' }
@@ -87397,7 +87397,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
             series: "RUDE"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Paiste RUDE — tribal groove metal aggression and weight (1993–1996)" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Paiste RUDE — tribal groove metal aggression and weight (1993–1996)" }
           ],
           verdict: "Best for tribal, harsh groove metal. Cavalera's raw Paiste hi-hats prove the genre isn't Sabian/Meinl exclusive.",
           rating: 4.5,
@@ -87507,7 +87507,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian hi-hats (brand confirmed, model unverified) — groove metal\'s founding, cutting hi-hat voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God\'s dry, controlled precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage — Godsmack\'s explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE — Sepultura\'s tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE — Cavalera Conspiracy\'s tribal groove metal aggression' }
     ],
 
     // Featured drummers (issue template)
@@ -87515,7 +87515,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian hi-hats (brand confirmed, model unverified) — groove metal\'s founding, cutting voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark Hi-Hats — Lamb of God\'s dry, controlled precision' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack\'s explosive, radio-ready punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Sepultura\'s tribal groove metal aggression' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy\'s tribal groove metal aggression' },
     ],
 
     // FAQ section for SEO
@@ -89553,7 +89553,7 @@ For doom drummers who want maximum weight without paying for a signature model, 
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Vic Firth American Classic 5B — maximum weight for tonnage-first grooves" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Vic Firth American Classic 5B — maximum weight for tonnage-first grooves" }
           ],
           verdict: "The maximum-mass pick. Best for doom drummers who want raw diameter without signature pricing.",
           rating: 4.5,
@@ -89664,7 +89664,7 @@ For doom drummers who want maximum weight without paying for a signature model, 
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Vater Signature — Mastodon\'s progressive sludge-doom weight and fills' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Vic Firth Signature — Tool\'s patient, doom-adjacent complexity' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Sepultura\'s tonnage-first grooves' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Cavalera Conspiracy\'s tonnage-first grooves' }
     ],
     relatedComparisons: [],
 
@@ -90282,7 +90282,7 @@ Alongside Vinnie Paul, Cavalera's choice reinforces that a standard 5B remains g
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Vic Firth American Classic 5B — tribal, down-tuned groove weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Vic Firth American Classic 5B — tribal, down-tuned groove weight" }
           ],
           verdict: "The tribal-groove pick. Best for drummers chasing raw, down-tuned accent weight without signature pricing.",
           rating: 4.5,
@@ -90386,14 +90386,14 @@ Alongside Vinnie Paul, Cavalera's choice reinforces that a standard 5B remains g
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Vic Firth American Classic 5B — groove metal\'s founding explosive template' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Promark TX5AXW signature — Lamb of God\'s syncopated riff-locking precision' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Sepultura\'s tribal, down-tuned groove weight' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Cavalera Conspiracy\'s tribal, down-tuned groove weight' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Vic Firth American Classic 5B — Pantera\'s founding groove metal template' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Promark TX5AXW Signature — Lamb of God\'s syncopated precision' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Sepultura\'s tribal groove weight' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Cavalera Conspiracy\'s tribal groove weight' }
     ],
     relatedComparisons: [],
 
@@ -91380,7 +91380,7 @@ Cavalera's choice reinforces that a standard 5B remains one of sludge metal's mo
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Vic Firth American Classic 5B — tribal, down-tuned sludge weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Vic Firth American Classic 5B — tribal, down-tuned sludge weight" }
           ],
           verdict: "The tribal-weight pick. Best for drummers chasing raw, down-tuned accent weight without signature pricing.",
           rating: 4.5,
@@ -91484,13 +91484,13 @@ Cavalera's choice reinforces that a standard 5B remains one of sludge metal's mo
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Vater signature — Mastodon sludge metal\'s most direct working analogue' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Sepultura tribal, down-tuned free-resonance weight' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Cavalera Conspiracy tribal, down-tuned free-resonance weight' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Vater signature — Mastodon\'s progressive sludge metal fills' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Sepultura\'s tribal, down-tuned weight' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Vic Firth American Classic 5B — Cavalera Conspiracy\'s tribal, down-tuned weight' }
     ],
     relatedComparisons: [],
 
@@ -95936,7 +95936,7 @@ Cavalera's RUDE hi-hats prove doom-adjacent tonnage doesn't require a premium By
             series: "RUDE"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "14\" RUDE Hi-Hats — tribal groove metal aggression" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "14\" RUDE Hi-Hats — tribal groove metal aggression" }
           ],
           verdict: "Best budget-conscious pro pick. Harsh, trashy, and true to doom's tonnage-first foundation.",
           rating: 4.3,
@@ -96046,7 +96046,7 @@ Cavalera's RUDE hi-hats prove doom-adjacent tonnage doesn't require a premium By
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark 14" Hi-Hats — Mastodon progressive sludge-doom atmosphere' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Paiste Signature Hi-Hats — Tool slow-building, doom-adjacent dynamics' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned, tectonic weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Sepultura tribal groove metal aggression' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
     // Featured drummers (issue template)
@@ -96054,7 +96054,7 @@ Cavalera's RUDE hi-hats prove doom-adjacent tonnage doesn't require a premium By
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark Hi-Hats — Mastodon progressive sludge-doom atmosphere' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Paiste Signature Hi-Hats — Tool slow-building, doom-adjacent dynamics' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Sepultura\'s tribal groove metal aggression' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy\'s tribal groove metal aggression' },
     ],
 
     // FAQ section for SEO
@@ -103253,7 +103253,7 @@ For doom drummers whose material rarely calls for rapid double bass, a well-buil
     ],
     relatedDrummers: [
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual independent Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Sepultura tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'danny-carey', name: 'Danny Carey', reason: 'Sonor Giant Step Twin Effect — Tool massive touring rig consistency' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra single pedal — Mastodon straightforward riff-locked weight' }
     ],
@@ -106642,7 +106642,7 @@ Its chain drive and reinforced frame hold up to the sustained, heavy strokes tha
             footboard: "Standard length"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tama Iron Cobra double pedal — reliable, controlled tonnage for tribal, down-tuned heaviness" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tama Iron Cobra double pedal — reliable, controlled tonnage for tribal, down-tuned heaviness" }
           ],
           verdict: "The most balanced pedal for sludge metal's weighted grooves with reserve speed on tap.",
           rating: 4.6,
@@ -106817,7 +106817,7 @@ Its magnetic controlled-friction spring system makes it easy to dial in the heav
     ],
 
     featuredDrummers: [
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Reliable, controlled tonnage for Sepultura\'s tribal, down-tuned heaviness' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Reliable, controlled tonnage for Cavalera Conspiracy\'s tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Crushing, tectonic low end powering Gojira' }
     ],
 
@@ -107376,7 +107376,7 @@ Cavalera's RUDE hi-hats prove sludge-adjacent tonnage doesn't require a premium 
             series: "RUDE"
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "14\" RUDE Hi-Hats — tribal, down-tuned sludge-adjacent weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "14\" RUDE Hi-Hats — tribal, down-tuned sludge-adjacent weight" }
           ],
           verdict: "Best budget-conscious pro pick. Harsh, trashy, and true to sludge's tonnage-first foundation.",
           rating: 4.4,
@@ -107562,7 +107562,7 @@ The K Sweet's warmer, more complex character and the A Custom's brighter cut giv
     ],
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark 14" Hi-Hats — Mastodon crushing sludge weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Sepultura tribal groove metal aggression' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy tribal groove metal aggression' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned, tectonic weight' }
     ],
@@ -107570,7 +107570,7 @@ The K Sweet's warmer, more complex character and the A Custom's brighter cut giv
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark Hi-Hats — Mastodon crushing sludge weight' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Sepultura\'s tribal groove metal aggression' },
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy\'s tribal groove metal aggression' },
       { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned weight' },
     ],
@@ -110753,7 +110753,7 @@ Oversized tripod bases and reinforced tension bolts hold cymbal angle dead-stead
           },
           usedBy: [
             { name: "Mario Duplantier", band: "Gojira", note: "Tama hardware anchoring dual-kick, down-tuned crash impacts" },
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tama Iron Cobra Double Pedal, his hardware endorsement since 2018" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tama Iron Cobra Double Pedal, his hardware endorsement since 2018" }
           ],
           verdict: "The touring-grade standard for sludge metal's crushing, full-force cymbal impacts.",
           rating: 4.8,
@@ -113683,7 +113683,7 @@ The Emperor's construction handles floor-tom-heavy, tribal-influenced patterns l
             sizes: "6\" to 28\""
           },
           usedBy: [
-            { name: "Igor Cavalera", band: "Sepultura", note: "Tribal-influenced, floor-tom-heavy groove metal weight" }
+            { name: "Igor Cavalera", band: "Cavalera Conspiracy", note: "Tribal-influenced, floor-tom-heavy groove metal weight" }
           ],
           verdict: "A warm, traditional double-ply option for tribal-influenced and floor-tom-forward groove metal playing.",
           rating: 4.4,
@@ -113872,13 +113872,13 @@ This is the head to learn groove metal's foundational pocket feel on, not necess
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Pantera\'s founding, pocket-first groove metal drum tone' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Lamb of God\'s syncopated, riff-locking groove precision' },
       { slug: 'art-cruz', name: 'Art Cruz', reason: 'Current Lamb of God groove and pocket punch' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Sepultura\'s tribal-influenced, floor-tom-heavy groove weight' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Cavalera Conspiracy\'s tribal-influenced, floor-tom-heavy groove weight' }
     ],
 
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'The founding, deliberate-placement template for groove metal drum tone' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Lamb of God\'s syncopated riff-locking precision standard' },
-      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Sepultura\'s tribal groove metal foundation' }
+      { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tribal groove metal foundation built in Sepultura (1984-2006), carried into Cavalera Conspiracy' }
     ],
 
     // FAQ section for SEO

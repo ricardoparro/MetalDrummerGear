@@ -290,7 +290,7 @@ Start with whichever setup matches your kick configuration, and don't be afraid 
 ## Related Drummers
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual independent Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) — Tama Iron Cobra pedals — Tool massive touring rig consistency
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — DW 5000 Series single pedal — Mastodon straightforward riff-locked weight
 

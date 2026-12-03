@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a ride voice fundamentally different from thrash or death metal's bright, cutting attack. Where speed-driven subgenres need a ride that cuts through fast picking, sludge's slow, crushing grooves reward a dark, trashy wash that adds tonnage, punctuated by sudden bursts of hardcore-derived speed that still need real articulation.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue — rides a 21" Meinl Byzance Ghost Ride, its shimmering, dark overtones sitting beneath Mastodon's polyrhythmic, down-tuned guitar layers. Igor Cavalera of Sepultura brings a harsher, tribal-influenced edge on a 22" Paiste RUDE Power Ride, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack rides a 21" Sabian HHX Raw Bell Dry Ride for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira rounds out the lineup on a 21" Zildjian Z Custom Mega Bell Ride, giving crushing, down-tuned passages their tectonic body.
+Brann Dailor of Mastodon — the genre's most direct working analogue — rides a 21" Meinl Byzance Ghost Ride, its shimmering, dark overtones sitting beneath Mastodon's polyrhythmic, down-tuned guitar layers. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on a 22" Paiste RUDE Power Ride, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack rides a 21" Sabian HHX Raw Bell Dry Ride for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira rounds out the lineup on a 21" Zildjian Z Custom Mega Bell Ride, giving crushing, down-tuned passages their tectonic body.
 
 This guide breaks down what actually makes a ride work for sludge metal — dark wash, weight, and consistency across crawling and sudden hardcore-fast tempos — and recommends specific models across every budget, from a first dark-toned ride to the exact cymbals sludge metal's closest working lineage rides night after night.
 
@@ -46,7 +46,7 @@ Sludge's slow, crushing passages are punctuated by sudden bursts of hardcore-der
 
 ### ⚓ Tribal & Down-Tuned Projection
 
-Igor Cavalera's harsher Paiste RUDE Power Ride cuts through Sepultura's tribal, down-tuned heaviness — proof that a brighter, more aggressive ride voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
+Igor Cavalera's harsher Paiste RUDE Power Ride cuts through Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a brighter, more aggressive ride voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
 
 **Recommendation:** A brighter RUDE-style option for drummers who want tribal edge over pure warmth
 
@@ -102,12 +102,12 @@ Paired with Dailor's Byzance Dark Hi-Hats and Brilliant Heavy Hammered Crashes, 
 **Type:** CuSn8 Bronze, Unlathed  
 **Rating:** 4.5/5
 
-Igor Cavalera's 22" Paiste RUDE Power Ride carries Sepultura's tribal, down-tuned heaviness — proof that a harsher, brighter ride voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The heavyweight rhythmic definition drove "Refuse/Resist" and "Roots Bloody Roots."
+Igor Cavalera's 22" Paiste RUDE Power Ride carries Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a harsher, brighter ride voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The heavyweight rhythmic definition drove "Refuse/Resist" and "Roots Bloody Roots."
 
 Where Dailor's Byzance Ghost Ride leans warm and dark, Cavalera's RUDE Power Ride is harsh and cutting — a distinct alternative for drummers chasing sludge's weight from a tribal, aggressive angle.
 
 **Pros:**
-- Igor Cavalera's Sepultura setup — a tribal, down-tuned parallel to New Orleans sludge
+- Igor Cavalera's Sepultura / Cavalera Conspiracy setup — a tribal, down-tuned parallel to New Orleans sludge
 - Heavyweight rhythmic definition for down-tuned riffing
 - Slow-decay character suits sludge's tonnage-first, repetition-driven songwriting
 - Proven across Sepultura's most influential heavy recordings
@@ -118,7 +118,7 @@ Where Dailor's Byzance Ghost Ride leans warm and dark, Cavalera's RUDE Power Rid
 - Import availability varies by region
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — 22" RUDE Power Ride — tribal, down-tuned sludge-adjacent weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — 22" RUDE Power Ride — tribal, down-tuned sludge-adjacent weight
 
 **Verdict:** Best for a tribal, harsher take on sludge weight. Cavalera's ride reaches the same crushing destination from a different lineage.
 
@@ -281,7 +281,7 @@ Warm, weighted tone stays broadly consistent across sludge metal's closest worki
 ## Our Top Ride Picks for Sludge Metal
 
 - **Best Overall:** Meinl Byzance Ghost Ride — Brann Dailor's Mastodon setup — sludge metal's most direct working analogue.
-- **Best Tribal-Adjacent Alternative:** Paiste RUDE Power Ride — Igor Cavalera's Sepultura setup. A harsher, down-tuned parallel from a separate rhythmic lineage.
+- **Best Tribal-Adjacent Alternative:** Paiste RUDE Power Ride — Igor Cavalera's Sepultura / Cavalera Conspiracy setup. A harsher, down-tuned parallel from a separate rhythmic lineage.
 - **Best for Technical Sludge:** Zildjian Z Custom Mega Bell Ride — Mario Duplantier's Gojira setup — tectonic weight filtered through technical death metal precision.
 - **Best Budget:** Meinl HCS Ride — The same Meinl brand DNA at accessible pricing. A real starting point before upgrading.
 
@@ -293,7 +293,7 @@ Warm, weighted tone stays broadly consistent across sludge metal's closest worki
 Brann Dailor of Mastodon rides a 21" Meinl Byzance Ghost Ride, whose shimmering, dark overtones add rhythmic texture beneath Mastodon's polyrhythmic, down-tuned sludge riffs.
 
 **What ride cymbal do sludge metal drummers use?**
-Brann Dailor (Mastodon) rides a 21" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura) rides a 22" Paiste RUDE Power Ride, Shannon Larkin (Godsmack) rides a 21" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21" Zildjian Z Custom Mega Bell Ride.
+Brann Dailor (Mastodon) rides a 21" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura / Cavalera Conspiracy) rides a 22" Paiste RUDE Power Ride, Shannon Larkin (Godsmack) rides a 21" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21" Zildjian Z Custom Mega Bell Ride.
 
 **What size ride cymbal is best for sludge metal?**
 21"-22" is the sludge metal range. Brann Dailor, Shannon Larkin, and Mario Duplantier all ride 21", while Igor Cavalera's 22" Paiste RUDE Power Ride leans into a bit more low-end weight.
@@ -326,14 +326,14 @@ Start with a 21"-22" dark or warm-toned ride, and step up to a Mega Bell design 
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — 21" Meinl Byzance Ghost Ride — Mastodon's most direct sludge analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — 22" Paiste RUDE Power Ride — Sepultura tribal weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — 22" Paiste RUDE Power Ride — Sepultura / Cavalera Conspiracy tribal weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — 21" Sabian HHX Raw Bell Dry Ride — Godsmack patient heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — 21" Zildjian Z Custom Mega Bell Ride — Gojira tectonic body
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Byzance Ghost Ride for Mastodon
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Power Ride for Sepultura
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Power Ride for Sepultura / Cavalera Conspiracy
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Zildjian Z Custom Mega Bell Ride for Gojira
 
 ---

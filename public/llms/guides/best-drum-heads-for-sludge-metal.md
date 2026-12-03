@@ -361,7 +361,7 @@ Budget shouldn't stop you — Remo Coated Pinstripe and Evans G1 Coated both off
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Remo Emperor + Powerstroke 3 — Gojira's tectonic, crushing low end
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Remo Coated Ambassador — Mastodon's warm, crushing sludge tone
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Remo-family heads — Sepultura tribal, down-tuned resonance
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Remo-family heads — Sepultura / Cavalera Conspiracy tribal, down-tuned resonance
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Evans-family resonant heads — Godsmack sludge-influenced weight
 
 ## Featured Drummers

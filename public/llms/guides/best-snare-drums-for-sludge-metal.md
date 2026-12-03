@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a snare voice that's fundamentally different from thrash or death metal's bright, cutting crack. Where speed-driven subgenres need a snare that punches through fast picking, sludge's slow, crushing grooves reward a thick, damp, low-tuned snare that adds tonnage rather than cut, punctuated by sudden bursts of hardcore-derived speed.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge, having built the band's early catalog on "Remission" (2002) and "Leviathan" (2004) — plays a Gretsch Brann Dailor Signature 14"x6.5" maple snare whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura brings a tribal-influenced, down-tuned heaviness on a Tama S.L.P. G-Maple snare that parallels sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays a Ddrum Shannon Larkin Signature 14"x6.5" snare built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a Sonor SQ2 custom snare that gives crushing, down-tuned passages their tectonic body.
+Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge, having built the band's early catalog on "Remission" (2002) and "Leviathan" (2004) — plays a Gretsch Brann Dailor Signature 14"x6.5" maple snare whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a tribal-influenced, down-tuned heaviness on a Tama S.L.P. G-Maple snare that parallels sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays a Ddrum Shannon Larkin Signature 14"x6.5" snare built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a Sonor SQ2 custom snare that gives crushing, down-tuned passages their tectonic body.
 
 This guide breaks down shell depth, material, and tuning for sludge metal snares — comparing thick, damp tone across four drummers whose lineages share sludge's foundational commitment to weight and riff-driven aggression, with recommendations from budget to professional touring rigs.
 
@@ -103,12 +103,12 @@ As the genre's most direct working analogue currently profiled at MetalForge, Da
 **Material:** Maple (14x6.5")  
 **Rating:** 4.6/5
 
-Igor Cavalera's Tama S.L.P. G-Maple snare carries Sepultura's tribal, down-tuned heaviness — proof that a warm-toned maple snare can project clearly against heavily down-tuned, riff-locked guitar work common to sludge and its stoner-doom relatives. Cavalera's tribal-influenced drumming reaches sludge's crushing destination through a Brazilian rhythmic lineage entirely separate from the New Orleans scene.
+Igor Cavalera's Tama S.L.P. G-Maple snare carries Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a warm-toned maple snare can project clearly against heavily down-tuned, riff-locked guitar work common to sludge and its stoner-doom relatives. Cavalera's tribal-influenced drumming reaches sludge's crushing destination through a Brazilian rhythmic lineage entirely separate from the New Orleans scene.
 
 The G-Maple shell delivers a grinding, resonant low-end that suits sludge's tonnage-first, repetition-driven songwriting, whether the riff is crawling or suddenly bursting into hardcore-derived speed.
 
 **Pros:**
-- Igor Cavalera's Sepultura setup — a tribal, down-tuned parallel to New Orleans sludge
+- Igor Cavalera's Sepultura / Cavalera Conspiracy setup — a tribal, down-tuned parallel to New Orleans sludge
 - Grinding, resonant maple tone suited to heavily down-tuned riffing
 - 6.5" depth adds real body for slow, riff-locked grooves
 - Proven across Sepultura's most influential heavy recordings
@@ -120,7 +120,7 @@ The G-Maple shell delivers a grinding, resonant low-end that suits sludge's tonn
 - Import availability varies by region
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — 14x6.5" Tama S.L.P. G-Maple — tribal, down-tuned sludge-adjacent weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — 14x6.5" Tama S.L.P. G-Maple — tribal, down-tuned sludge-adjacent weight
 
 **Verdict:** Best for a tribal, grinding take on sludge weight. Cavalera's setup reaches the same crushing destination from a different lineage.
 
@@ -265,7 +265,7 @@ Shell depth stays consistent across sludge metal's closest working lineage, but 
 ## Our Top Snare Picks for Sludge Metal
 
 - **Best Overall:** Gretsch Brann Dailor Signature — Brann Dailor's Mastodon setup — sludge metal's most direct working analogue currently profiled at MetalForge.
-- **Best Tribal-Adjacent Alternative:** Tama S.L.P. G-Maple — Igor Cavalera's Sepultura setup. A grinding, down-tuned parallel from a separate rhythmic lineage.
+- **Best Tribal-Adjacent Alternative:** Tama S.L.P. G-Maple — Igor Cavalera's Sepultura / Cavalera Conspiracy setup. A grinding, down-tuned parallel from a separate rhythmic lineage.
 - **Best for Technical Sludge:** Sonor SQ2 Custom Snare — Mario Duplantier's Gojira setup — tectonic weight filtered through technical death metal precision.
 - **Best Budget:** Pearl Export Maple Snare — The warm maple DNA at accessible pricing. A real starting point before upgrading.
 
@@ -274,7 +274,7 @@ Shell depth stays consistent across sludge metal's closest working lineage, but 
 ## FAQ
 
 **Who are the best sludge metal drummers and what snares do they use?**
-Brann Dailor of Mastodon, the genre's most direct working analogue currently profiled at MetalForge, plays a Gretsch Brann Dailor Signature 14x6.5" snare. Igor Cavalera of Sepultura plays a Tama S.L.P. G-Maple 14x6.5" snare, and Mario Duplantier of Gojira plays a custom Sonor SQ2 14x6.5" snare.
+Brann Dailor of Mastodon, the genre's most direct working analogue currently profiled at MetalForge, plays a Gretsch Brann Dailor Signature 14x6.5" snare. Igor Cavalera of Sepultura and Cavalera Conspiracy plays a Tama S.L.P. G-Maple 14x6.5" snare, and Mario Duplantier of Gojira plays a custom Sonor SQ2 14x6.5" snare.
 
 **What snare drum does Brann Dailor use?**
 Brann Dailor of Mastodon plays a Gretsch Brann Dailor Signature 14x6.5" maple snare — a warm, musical shell that anchors Mastodon's crushing, down-tuned sludge riffs on albums like "Remission" (2002) and "Leviathan" (2004).
@@ -311,14 +311,14 @@ Budget shouldn't stop you either. A Pearl Export or Ludwig Acrolite will teach r
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Gretsch Signature — Mastodon sludge metal's most direct working analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama S.L.P. G-Maple — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Ddrum Signature — Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Sonor SQ2 custom — Gojira tectonic, sludge-adjacent precision
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Tama Starclassic Performer B/B — Mastodon sludge metal's most direct working analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama S.L.P. G-Maple — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Ddrum Signature — Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Tama S.L.P. G-Maple — Gojira technical death metal, down-tuned weight
 

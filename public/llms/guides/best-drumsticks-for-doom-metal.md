@@ -11,7 +11,7 @@
 
 Doom metal's tempo-crawling riffs strip away the one variable most metal drumming is built around: speed. Without blast beats or rapid alternating patterns to manage, a doom drummer's stick choice can lean fully into mass and leverage — every hit lands deliberately, and a heavier stick transfers more force into that single strike without any of the fatigue tradeoffs that would cripple a faster genre.
 
-Brann Dailor of Mastodon plays his own Vater signature stick, built around the deliberate, weighted attack his progressive sludge-doom fills demand across Mastodon's catalog. Danny Carey of Tool uses his Vic Firth signature model — a barrel-tipped, standard-diameter stick that trades some of doom's raw mass for the control Tool's patient, doom-adjacent compositions require as they build toward a climax. Mario Duplantier of Gojira runs the Vic Firth X5A, an extended 5A that favors reach and precision over sheer weight for Gojira's crushing, down-tuned tectonic riffing. Igor Cavalera of Sepultura anchors the heavier end of the spectrum on a standard Vic Firth American Classic 5B, prioritizing raw mass for tonnage-first grooves.
+Brann Dailor of Mastodon plays his own Vater signature stick, built around the deliberate, weighted attack his progressive sludge-doom fills demand across Mastodon's catalog. Danny Carey of Tool uses his Vic Firth signature model — a barrel-tipped, standard-diameter stick that trades some of doom's raw mass for the control Tool's patient, doom-adjacent compositions require as they build toward a climax. Mario Duplantier of Gojira runs the Vic Firth X5A, an extended 5A that favors reach and precision over sheer weight for Gojira's crushing, down-tuned tectonic riffing. Igor Cavalera of Sepultura and Cavalera Conspiracy anchors the heavier end of the spectrum on a standard Vic Firth American Classic 5B, prioritizing raw mass for tonnage-first grooves.
 
 This guide covers what actually makes a drumstick work for doom metal's slow, weighted dynamic, what the genre's most respected drummers actually play, and concrete recommendations from budget to pro.
 
@@ -158,7 +158,7 @@ For doom drummers who want more leverage without committing to a heavier-feeling
 **Material:** American Hickory  
 **Rating:** 4.5/5
 
-Igor Cavalera of Sepultura plays the standard Vic Firth American Classic 5B, anchoring the heaviest end of doom metal's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Roots" and its landmark tonnage-first riffing. Without any specialized geometry, the 5B's raw diameter delivers exactly the mass a slow, riff-locked genre rewards.
+Igor Cavalera of Sepultura and Cavalera Conspiracy plays the standard Vic Firth American Classic 5B, anchoring the heaviest end of doom metal's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Roots" and its landmark tonnage-first riffing. Without any specialized geometry, the 5B's raw diameter delivers exactly the mass a slow, riff-locked genre rewards.
 
 For doom drummers who want maximum weight without paying for a signature model, the 5B remains the most proven, widely available way to get there.
 
@@ -174,7 +174,7 @@ For doom drummers who want maximum weight without paying for a signature model, 
 - Heavier feel may fatigue drummers unaccustomed to extended slow-tempo sets
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Vic Firth American Classic 5B — maximum weight for tonnage-first grooves
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Vic Firth American Classic 5B — maximum weight for tonnage-first grooves
 
 **Verdict:** The maximum-mass pick. Best for doom drummers who want raw diameter without signature pricing.
 
@@ -315,7 +315,7 @@ One overlooked factor: doom's slow pace means a stick's weight matters more than
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Vater Signature — Mastodon's progressive sludge-doom weight and fills
 - [Danny Carey](https://metalforge.io/drummer/danny-carey): Vic Firth Signature — Tool's patient, doom-adjacent complexity
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Vic Firth X5A — Gojira's crushing, tectonic weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura's tonnage-first grooves
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tonnage-first grooves
 
 ---
 

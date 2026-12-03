@@ -11,14 +11,14 @@
 
 Sludge metal shares doom's commitment to slow, riff-driven weight, but layers in a grittier, more aggressive edge borrowed from hardcore and Southern groove. That combination asks a bass drum pedal to deliver a thick, heavy hit that locks in with a crushing, down-tuned riff — with heavier spring tension and a durable build that can survive both the constant weighted strokes and the occasional faster, riffier passage that separates sludge from pure doom.
 
-Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual bass drums with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
+Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual bass drums with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
 
 This guide breaks down drive systems, spring tension, and beater mass for sludge-metal bass drum pedals — comparing single and dual independent setups across four drummers whose lineages define the genre's crushing, riff-driven foundation, with recommendations from budget to professional touring rigs.
 
 **Key Points:**
 
 - Sludge metal needs heavier spring tension and beater mass than fast, technical subgenres to lock into down-tuned, crushing grooves
-- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled tonnage for Sepultura's down-tuned tribal heaviness
+- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled tonnage for Sepultura and Cavalera Conspiracy's down-tuned tribal heaviness
 - Mario Duplantier drives Gojira's dual kicks with two independent Tama Iron Cobra 900 Power Glide pedals rather than a shared double pedal
 - Durability matters more than raw speed — sludge's constant, weighted strokes destroy pedals built purely for lightweight blast beats
 
@@ -68,12 +68,12 @@ A heavier felt or wood beater adds the low-end body that sludge's crushing, riff
 **Type:** Dual Chain Drive  
 **Rating:** 4.6/5
 
-Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura's tribal, down-tuned heaviness with reliable, controlled response. The interchangeable cam system lets a drummer dial in heavier tension for maximum thump on slow, deliberate riffs, then swap toward a more accelerated cam for sludge's occasional grittier, faster passages.
+Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness with reliable, controlled response. The interchangeable cam system lets a drummer dial in heavier tension for maximum thump on slow, deliberate riffs, then swap toward a more accelerated cam for sludge's occasional grittier, faster passages.
 
 Its dual-chain drive and reinforced frame hold up to the sustained, heavy strokes that sludge's down-tuned, riff-driven style demands night after night.
 
 **Pros:**
-- Igor Cavalera's proven Sepultura setup
+- Igor Cavalera's proven Sepultura / Cavalera Conspiracy setup
 - Interchangeable cams for balancing weighted thump and reserve speed
 - Dual-chain drive built for sustained, heavy strokes
 - Reliable, controlled response at moderate tempos
@@ -84,7 +84,7 @@ Its dual-chain drive and reinforced frame hold up to the sustained, heavy stroke
 - Mid-tier price sits above true budget options
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Reliable, controlled tonnage for tribal, down-tuned heaviness
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Reliable, controlled tonnage for tribal, down-tuned heaviness
 
 **Verdict:** The most balanced pedal for sludge metal's weighted grooves with reserve speed on tap.
 
@@ -230,7 +230,7 @@ DW build quality below the Turbo's price point, with a solid Delta III linkage t
 ## FAQ
 
 **What bass drum pedal does Igor Cavalera use?**
-Igor Cavalera of Sepultura plays a Pearl Eliminator double pedal, valuing its interchangeable cam system for dialing in heavier tension and thump for down-tuned, tribal grooves while keeping reserve speed available for grittier passages.
+Igor Cavalera of Sepultura and Cavalera Conspiracy plays a Pearl Eliminator double pedal, valuing its interchangeable cam system for dialing in heavier tension and thump for down-tuned, tribal grooves while keeping reserve speed available for grittier passages.
 
 **Why does sludge metal need a different bass drum pedal than death or black metal?**
 Sludge metal's down-tuned, riff-driven grooves reward heavier spring tension and beater mass for maximum low-end thump, alongside real durability under constant weighted strokes — rather than the lighter, high-speed setups extreme metal drummers favor for blast beats.
@@ -274,7 +274,7 @@ Whatever you choose: dial in heavier tension for the down-tuned groove first, th
 
 ## Featured Drummers
 
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Reliable, controlled tonnage for Sepultura's tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Reliable, controlled tonnage for Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Crushing, tectonic low end powering Gojira
 
 ---

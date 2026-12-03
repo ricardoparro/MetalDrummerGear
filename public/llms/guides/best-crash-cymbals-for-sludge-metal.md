@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — a combination that rewards a crash voiced for tonnage over speed. Where a thrash or death metal crash needs to cut through fast picking, sludge's slow, crushing grooves need a crash that adds dark, trashy weight to every riff-locked accent, punctuated by sudden bursts of hardcore-derived speed that still need real articulation.
 
-Igor Cavalera of Sepultura brings a harsher, tribal-influenced edge on 18"-19" Paiste RUDE Crashes, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays 18"-19" Sabian AAX X-Plosion Crashes built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira layers Zildjian K Custom Hybrid and A Custom Crashes for crushing, down-tuned tectonic body, while Brann Dailor of Mastodon rounds out the lineup with 18"-19" Meinl Byzance Brilliant Heavy Hammered Crashes, whose warm, dark resonance anchors Mastodon's most crushing sludge riffs.
+Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on 18"-19" Paiste RUDE Crashes, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays 18"-19" Sabian AAX X-Plosion Crashes built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira layers Zildjian K Custom Hybrid and A Custom Crashes for crushing, down-tuned tectonic body, while Brann Dailor of Mastodon rounds out the lineup with 18"-19" Meinl Byzance Brilliant Heavy Hammered Crashes, whose warm, dark resonance anchors Mastodon's most crushing sludge riffs.
 
 This guide breaks down what actually makes a crash work for sludge metal — darkness, weight, and trashy tonnage over speed and brightness — and recommends specific models across every budget, from a first dark crash to the exact cymbals sludge metal's closest working lineage plays.
 
@@ -40,7 +40,7 @@ Mario Duplantier's layered Zildjian crashes deliver tectonic body that matches G
 
 ### ⚓ Tribal & Down-Tuned Projection
 
-Igor Cavalera's harsher Paiste RUDE Crash cuts through Sepultura's tribal, down-tuned heaviness — proof that a brighter, more aggressive crash voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
+Igor Cavalera's harsher Paiste RUDE Crash cuts through Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a brighter, more aggressive crash voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
 
 **Recommendation:** A brighter RUDE-style crash for drummers who want tribal edge over pure warmth
 
@@ -74,12 +74,12 @@ Sludge's repetition-driven songwriting and demanding touring schedules mean cras
 **Type:** CuSn8 Bronze, Unlathed  
 **Rating:** 4.5/5
 
-Igor Cavalera's 18" and 19" Paiste RUDE Crashes carry Sepultura's tribal, down-tuned heaviness — proof that a harsher, brighter crash voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The raw, unlathed surface delivers explosive, slow-decay accents that drove "Refuse/Resist" and "Roots Bloody Roots."
+Igor Cavalera's 18" and 19" Paiste RUDE Crashes carry Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a harsher, brighter crash voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The raw, unlathed surface delivers explosive, slow-decay accents that drove "Refuse/Resist" and "Roots Bloody Roots."
 
 Cavalera's crash choice proves that even within sludge's largely dark-toned tradition, a harsher, tribal-adjacent voice has a legitimate place — as a parallel lineage, not a departure from the genre's tonnage-first foundation.
 
 **Pros:**
-- Igor Cavalera's proven Sepultura setup — a tribal, down-tuned parallel to New Orleans sludge
+- Igor Cavalera's proven Sepultura / Cavalera Conspiracy setup — a tribal, down-tuned parallel to New Orleans sludge
 - Raw, unlathed CuSn8 bronze for harsh, cutting articulation
 - Slow-decay crashes suit sludge's tonnage-first, repetition-driven songwriting
 - Proven across Sepultura's most influential heavy recordings
@@ -90,7 +90,7 @@ Cavalera's crash choice proves that even within sludge's largely dark-toned trad
 - Import availability varies by region
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — 18" & 19" RUDE Crashes — tribal, down-tuned sludge-adjacent weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — 18" & 19" RUDE Crashes — tribal, down-tuned sludge-adjacent weight
 
 **Verdict:** Best for a tribal, harsher take on sludge weight. Cavalera's crash reaches the same crushing destination from a different lineage.
 
@@ -264,7 +264,7 @@ Weight over speed stays the through-line across sludge metal's crash choices, bu
 ## Our Top Picks
 
 - **Best Overall:** Meinl Byzance Brilliant Heavy Hammered Crash — Brann Dailor's Mastodon setup — the warmest, most direct working analogue for sludge metal's tonnage-first crash sound.
-- **Best for Tribal, Harsher Sludge:** Paiste RUDE Crash — Igor Cavalera's Sepultura setup — a harsher, down-tuned parallel to New Orleans sludge.
+- **Best for Tribal, Harsher Sludge:** Paiste RUDE Crash — Igor Cavalera's Sepultura / Cavalera Conspiracy setup — a harsher, down-tuned parallel to New Orleans sludge.
 - **Best for Sludge-Influenced Hard Rock:** Sabian AAX X-Plosion Crash — Shannon Larkin's Godsmack setup — patient, riff-locked weight scaled to arenas.
 - **Best Budget:** Paiste PST 8 Crash — The tribal, tonnage-first aesthetic at accessible pricing — a real starting point before upgrading.
 
@@ -273,7 +273,7 @@ Weight over speed stays the through-line across sludge metal's crash choices, bu
 ## FAQ
 
 **What crash cymbal does Igor Cavalera use?**
-Igor Cavalera of Sepultura plays 18" and 19" Paiste RUDE Crashes, a raw, unlathed CuSn8 bronze cymbal that carries Sepultura's tribal, down-tuned heaviness — a parallel to sludge metal's own tonnage-first foundation from a different regional lineage.
+Igor Cavalera of Sepultura and Cavalera Conspiracy plays 18" and 19" Paiste RUDE Crashes, a raw, unlathed CuSn8 bronze cymbal that carries Sepultura's tribal, down-tuned heaviness — a parallel to sludge metal's own tonnage-first foundation from a different regional lineage.
 
 **What crash cymbal does Shannon Larkin use?**
 Shannon Larkin of Godsmack plays 18" and 19" Sabian AAX X-Plosion Crashes, delivering the patient, weight-over-speed philosophy that defines sludge metal's rhythmic foundation across Godsmack's platinum-selling catalog.
@@ -309,14 +309,14 @@ Start with one dark, heavy crash in the 18"-19" range, and add a second voicing 
 
 ## Related Drummers
 
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Zildjian K/A Custom Crash — Gojira tectonic, sludge-adjacent precision
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal's most direct working analogue
 
 ## Featured Drummers
 
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Crash — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Crash — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal's most direct working analogue
 

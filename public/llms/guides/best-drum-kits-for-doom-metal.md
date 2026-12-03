@@ -46,7 +46,7 @@ Doom doesn't need blast-beat kick speed, but it does need consistent, weighted r
 
 ### ⚓ Down-Tuned Projection
 
-Igor Cavalera's Pearl Reference kit cuts through Sepultura's tribal, down-tuned heaviness — proof that a warm-toned kit can still project clearly against heavily down-tuned, riff-locked guitar work common to doom and its stoner/sludge relatives.
+Igor Cavalera's Pearl Reference kit cuts through Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a warm-toned kit can still project clearly against heavily down-tuned, riff-locked guitar work common to doom and its stoner/sludge relatives.
 
 **Recommendation:** A kit voiced to cut through heavily down-tuned guitar without relying on brightness alone
 
@@ -161,7 +161,7 @@ The massive tom spread is driven by a custom hardware cage built to hold the con
 **Material:** Multi-Ply Hybrid  
 **Rating:** 4.4/5
 
-Igor Cavalera's Pearl Reference kit delivers the punishing, down-tuned crack behind Sepultura's tribal groove-metal anthem "Roots Bloody Roots" — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage. The multi-ply hybrid shells combine maple's warmth with birch's attack, holding their own against heavily down-tuned riffing and layered tribal percussion arrangements.
+Igor Cavalera's Pearl Reference kit delivers the punishing, down-tuned crack behind Sepultura and Cavalera Conspiracy's tribal groove-metal anthem "Roots Bloody Roots" — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage. The multi-ply hybrid shells combine maple's warmth with birch's attack, holding their own against heavily down-tuned riffing and layered tribal percussion arrangements.
 
 For doom-adjacent drummers whose material blends traditional doom weight with more percussive or tribal elements, Cavalera's kit proves a warm, hybrid-shell setup can project clearly without relying on an exotic custom program — the same tonnage-first restraint that defines doom metal's rhythmic identity, at a more accessible price point than this guide's other three kits.
 
@@ -313,14 +313,14 @@ Budget shouldn't stop you either. A Pearl Export or Sonor AQ2 shell pack will te
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Gretsch Signature kit — Mastodon progressive sludge-doom warmth
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Sonor SQ2 Custom — Gojira crushing, tectonic weight
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) — DW Collector's Series Custom — Tool atmospheric patience
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Reference — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Reference — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Tama Starclassic Performer B/B — Mastodon progressive sludge-doom warmth
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Dual 22"x18" Tama Starclassic Bubinga — Gojira crushing, tectonic weight
 - [Danny Carey](https://metalforge.io/drummer/danny-carey): Sonor Custom — Tool atmospheric patience
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Yamaha Absolute Hybrid Maple — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Yamaha Absolute Hybrid Maple — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 
 ---
 

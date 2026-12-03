@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, but the crash still has real work to do: landing with explosive, cutting impact on accented downbeats rather than blending into a wash. Unlike thrash or death metal, where crashes are chosen to survive hundreds of rapid strokes per minute, groove metal crashes are voiced for maximum impact on fewer, more deliberate hits.
 
-Vinnie Paul built the genre's founding crash template on 18" and 19" Sabian AA and AAX crashes, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 18" and 19" Meinl Byzance Dark Crashes, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura plays 18"-19" Paiste RUDE Crashes for the harsh, slow-decay aggression behind "Roots Bloody Roots."
+Vinnie Paul built the genre's founding crash template on 18" and 19" Sabian AA and AAX crashes, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 18" and 19" Meinl Byzance Dark Crashes, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays 18"-19" Paiste RUDE Crashes for the harsh, slow-decay aggression behind "Roots Bloody Roots."
 
 This guide breaks down what actually makes a crash work for groove metal — explosive impact and cutting power over raw speed — and recommends specific models across every budget, from a first cutting crash to the exact cymbals groove metal's most influential drummers play.
 
@@ -308,7 +308,7 @@ None of these approaches is more "correct" — all four represent groove metal's
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX Crash — groove metal's founding, cutting crash voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 

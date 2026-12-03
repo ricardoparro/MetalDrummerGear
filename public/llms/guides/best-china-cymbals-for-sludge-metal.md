@@ -283,7 +283,7 @@ Size determines how much crushing weight a sludge china can deliver against a he
 - **Best Overall:** Zildjian K Custom Hybrid China — Mario Duplantier's dual-china setup covers both fast accents and maximum crushing weight.
 - **Warmest Tone:** Meinl Byzance Extra Dry China — Brann Dailor's dark, controlled trash reinforces thick, down-tuned grooves without excess shimmer.
 - **Best Budget:** Zildjian ZBT China — Genuinely trashy attack at a true beginner price.
-- **Most Tribal/Aggressive:** Paiste 2002 China — Igor Cavalera's Sepultura-forged tribal, down-tuned resonance.
+- **Most Tribal/Aggressive:** Paiste 2002 China — Igor Cavalera's Sepultura/Cavalera Conspiracy-forged tribal, down-tuned resonance.
 
 ---
 
@@ -326,7 +326,7 @@ Start with an 18" in whatever alloy fits your budget, and add a 20" once your ma
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual Zildjian Chinas — Gojira's tribal, down-tuned punctuation
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Extra Dry China — Mastodon's progressive sludge-doom warmth
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste 2002 China — Sepultura's tribal, down-tuned resonance
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste 2002 China — Sepultura/Cavalera Conspiracy's tribal, down-tuned resonance
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Chinese — Godsmack's sludge-influenced groove weight
 
 ---

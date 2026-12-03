@@ -9,7 +9,7 @@
 
 ## Why Groove Metal Needs Punch, Not Speed
 
-Groove metal was built on a single idea: mid-tempo, low-tuned riffs that hit as hard as anything thrash or death metal could throw, without needing the speed. Vinnie Paul's drumming on Pantera's "Vulgar Display of Power" and "Far Beyond Driven" defined that template — deliberate, pocket-locked hits that made every downbeat land like a hammer. Chris Adler and Art Cruz carried that same philosophy into Lamb of God's more syncopated modern groove, while Igor Cavalera's tribal-influenced patterns with Sepultura added another layer of low-end, floor-tom-heavy weight to the genre's foundation.
+Groove metal was built on a single idea: mid-tempo, low-tuned riffs that hit as hard as anything thrash or death metal could throw, without needing the speed. Vinnie Paul's drumming on Pantera's "Vulgar Display of Power" and "Far Beyond Driven" defined that template — deliberate, pocket-locked hits that made every downbeat land like a hammer. Chris Adler and Art Cruz carried that same philosophy into Lamb of God's more syncopated modern groove, while Igor Cavalera's tribal-influenced patterns with Sepultura and Cavalera Conspiracy added another layer of low-end, floor-tom-heavy weight to the genre's foundation.
 
 That pocket-first approach demands a specific kind of drum head. Groove metal doesn't want black metal's thin, ringing openness or death metal's blast-beat-ready reinforcement — it wants a punchy, controlled attack that locks into a low-tuned riff and stays there. Coated double-ply heads are the genre standard, giving enough low-end weight and durability to make a mid-tempo groove feel massive without sacrificing the articulation a syncopated accent needs.
 
@@ -52,7 +52,7 @@ Coated heads remain the genre standard, adding warmth to the low end that suits 
 
 ### 🥁 Floor Tom and Tribal-Influenced Weight
 
-Igor Cavalera's tribal-influenced Sepultura patterns lean heavily on floor tom weight and resonance. A coated 2-ply head with genuine low-end body carries that tribal, floor-tom-forward character just as well as it carries a standard groove metal riff.
+Igor Cavalera's tribal-influenced Sepultura and Cavalera Conspiracy patterns lean heavily on floor tom weight and resonance. A coated 2-ply head with genuine low-end body carries that tribal, floor-tom-forward character just as well as it carries a standard groove metal riff.
 
 **Recommendation:** Prioritize low-end body on floor toms for tribal-influenced groove patterns
 
@@ -121,7 +121,7 @@ The Emperor's construction handles floor-tom-heavy, tribal-influenced patterns l
 - Needs more frequent tuning checks on a heavy touring schedule
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Tribal-influenced, floor-tom-heavy groove metal weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Tribal-influenced, floor-tom-heavy groove metal weight
 
 **Verdict:** A warm, traditional double-ply option for tribal-influenced and floor-tom-forward groove metal playing.
 
@@ -249,7 +249,7 @@ Groove metal's two dominant head brands both offer punchy double-ply options, wi
 ## FAQ
 
 **What drum heads do groove metal drummers use?**
-Groove metal drummers generally favor coated double-ply heads for a punchy, controlled attack. Chris Adler and Art Cruz of Lamb of God both play Evans G2 Coated heads, while Igor Cavalera of Sepultura favors Remo's Coated Emperor for its warmer, floor-tom-forward tone.
+Groove metal drummers generally favor coated double-ply heads for a punchy, controlled attack. Chris Adler and Art Cruz of Lamb of God both play Evans G2 Coated heads, while Igor Cavalera of Sepultura and Cavalera Conspiracy favors Remo's Coated Emperor for its warmer, floor-tom-forward tone.
 
 **Why does groove metal use double-ply heads instead of thin single-ply heads?**
 Groove metal's low-tuned, mid-tempo riffs need matching low-end weight and punch from the drums to hit as hard as the guitars. A thin single-ply head, like the kind black metal favors for raw ring, doesn't deliver enough controlled low end for groove metal's pocket-first, downtuned character.
@@ -267,7 +267,7 @@ The Remo Ambassador Coated (€20-35) is an excellent, affordable single-ply sta
 
 ## Find Your Groove Metal Pocket Tone
 
-Groove metal's drum head choice comes down to one question: does it make a low-tuned, mid-tempo riff feel as heavy as the guitars? Vinnie Paul's foundational Pantera tone proved that pocket-first placement matters more than raw speed, and that philosophy still defines what makes a great groove metal drum head today. Evans G2 Coated carries that punch into Chris Adler's and Art Cruz's modern, syncopated Lamb of God riffing, while Remo's Coated Emperor gives Igor Cavalera's tribal-influenced patterns the warm, floor-tom-heavy weight they need.
+Groove metal's drum head choice comes down to one question: does it make a low-tuned, mid-tempo riff feel as heavy as the guitars? Vinnie Paul's foundational Pantera tone proved that pocket-first placement matters more than raw speed, and that philosophy still defines what makes a great groove metal drum head today. Evans G2 Coated carries that punch into Chris Adler's and Art Cruz's modern, syncopated Lamb of God riffing, while Remo's Coated Emperor gives Igor Cavalera's tribal-influenced Sepultura and Cavalera Conspiracy patterns the warm, floor-tom-heavy weight they need.
 
 Start with a coated single-ply head like the Remo Ambassador if you're still building pocket feel, and step up to a punchy coated 2-ply head like the Evans G2 once your downtuned riffs need matching low-end weight.
 
@@ -287,13 +287,13 @@ Start with a coated single-ply head like the Remo Ambassador if you're still bui
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Pantera's founding, pocket-first groove metal drum tone
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Lamb of God's syncopated, riff-locking groove precision
 - [Art Cruz](https://metalforge.io/drummer/art-cruz) — Current Lamb of God groove and pocket punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Sepultura's tribal-influenced, floor-tom-heavy groove weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Sepultura / Cavalera Conspiracy's tribal-influenced, floor-tom-heavy groove weight
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): The founding, deliberate-placement template for groove metal drum tone
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Lamb of God's syncopated riff-locking precision standard
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Sepultura's tribal groove metal foundation
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Sepultura / Cavalera Conspiracy's tribal groove metal foundation
 
 ---
 

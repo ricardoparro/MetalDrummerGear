@@ -76,7 +76,7 @@ For drummers who want that classic, aggressive metal hi-hat character with maxim
 
 The Sabian AAX Medium Hi-Hats deliver a bright, cutting, modern metal sound at a price below top-tier Zildjian and Meinl options. AAX cymbals use B20 bronze with a brilliant finish that emphasizes projection and clarity — an excellent choice for metal drummers who need cutting hi-hats without premium pricing.
 
-Igor Cavalera ([/drummer/igor-cavalera](https://metalforge.io/drummer/igor-cavalera)) of Sepultura has used Sabian AAX cymbals, contributing to the aggressive, powerful character that defined Sepultura's tribal-influenced heavy metal sound.
+Igor Cavalera ([/drummer/igor-cavalera](https://metalforge.io/drummer/igor-cavalera)) of Sepultura and Cavalera Conspiracy has used Sabian AAX cymbals, contributing to the aggressive, powerful character that defined Sepultura's tribal-influenced heavy metal sound.
 
 For drummers playing metalcore, modern thrash, or groove metal who want pro-level hi-hats at a more accessible investment, the AAX Medium Hi-Hats offer genuine professional performance.
 

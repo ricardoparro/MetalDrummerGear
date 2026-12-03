@@ -9,7 +9,7 @@
 
 ## Why Sludge Metal Doesn't Build a Setup Around a Splash
 
-Sludge metal is defined by crushing, down-tuned grooves played at a tempo that gives every riff room to fully register before the next one lands. That weight-first, patient approach is exactly why a splash cymbal — a bright, near-instant-decay accent typically 8" to 12" in diameter — is one of the least common voices in a sludge cymbal setup. Sludge drummers build their sound around crash and ride tonnage instead: Brann Dailor's Meinl Byzance Brilliant Heavy Hammered Crash is the definitive dark, crushing sound behind Mastodon's most sludge-heavy material on Remission (2002) and Leviathan (2004), Igor Cavalera's raw, unlathed Paiste RUDE Crash carries Sepultura's tribal, down-tuned heaviness, and Mario Duplantier's Paiste 602 Crash delivers tectonic low-end body across Gojira's crushing, down-tuned passages.
+Sludge metal is defined by crushing, down-tuned grooves played at a tempo that gives every riff room to fully register before the next one lands. That weight-first, patient approach is exactly why a splash cymbal — a bright, near-instant-decay accent typically 8" to 12" in diameter — is one of the least common voices in a sludge cymbal setup. Sludge drummers build their sound around crash and ride tonnage instead: Brann Dailor's Meinl Byzance Brilliant Heavy Hammered Crash is the definitive dark, crushing sound behind Mastodon's most sludge-heavy material on Remission (2002) and Leviathan (2004), Igor Cavalera's raw, unlathed Paiste RUDE Crash carries Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness, and Mario Duplantier's Paiste 602 Crash delivers tectonic low-end body across Gojira's crushing, down-tuned passages.
 
 That doesn't mean a splash has no place in sludge — it just means its role stays sparser and more deliberate than in faster, more arrangement-dense genres. Where a technical or progressive metal drummer might use a splash several times a song for constantly shifting accents, a sludge drummer typically reserves it for a single isolated moment — the transition out of a crushing, extended riff, or a brief accent against the space between two weighted hits — precisely because sludge's whole aesthetic depends on not cluttering that space with more high-frequency information than the down-tuned instrumentation needs.
 
@@ -99,7 +99,7 @@ This voicing pairs naturally alongside a Byzance Brilliant Heavy Hammered Crash 
 **Type:** CuSn8 Bronze, Raw/Unlathed Finish  
 **Rating:** 4.4/5
 
-The Rude line's raw, unlathed CuSn8 bronze construction delivers a harsher, less polished accent than a standard splash — a natural companion for sludge drummers already running a Paiste RUDE crash for tribal, down-tuned heaviness in the mold of Igor Cavalera's Sepultura setup.
+The Rude line's raw, unlathed CuSn8 bronze construction delivers a harsher, less polished accent than a standard splash — a natural companion for sludge drummers already running a Paiste RUDE crash for tribal, down-tuned heaviness in the mold of Igor Cavalera's Sepultura / Cavalera Conspiracy setup.
 
 That rougher character suits sludge's heavier, less refined edges better than a polished, brilliant-finish splash, without needing to add a completely different tonal family to an existing RUDE-based crash setup.
 
@@ -308,7 +308,7 @@ If you decide a splash belongs in your setup, start with a dark, 10"-12" voicing
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Brilliant Heavy Hammered Crash-based setup — Mastodon's definitive sludge metal cymbal voicing on Remission and Leviathan
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash-based setup — Sepultura's tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash-based setup — Sepultura and Cavalera Conspiracy's tribal, down-tuned sludge-adjacent weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Paiste 602 Crash-based setup — Gojira's tectonic, sludge-adjacent low-end tonnage
 
 ---

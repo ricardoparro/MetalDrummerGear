@@ -11,7 +11,7 @@
 
 Sludge metal is built on tonnage: down-tuned, riff-locked grooves that need real physical low end behind them, not just a bright, cutting attack. Where thrash or extreme metal prioritize projection and speed, sludge rewards raw shell size — bigger diameters, deeper shells, and lower tunings that let a kit resonate with the same crushing weight as the guitars underneath it.
 
-Mario Duplantier drives Gojira's tectonic, down-tuned passages on a Tama Starclassic Bubinga kit built around dual 22"x18" bass drums instead of a double pedal, maximizing raw low-end mass rather than relying on pedal speed. Brann Dailor anchors Mastodon's crushing early catalog on a Tama Starclassic Performer B/B (birch/bubinga) kit voiced for warm, resonant weight. Igor Cavalera brought Sepultura's tribal, down-tuned heaviness to a Pearl Reference Pure kit whose thin, resonant shells let low tunings ring out fully rather than choking. Shannon Larkin's ddrum Dios Series carried sludge-influenced groove weight into Godsmack's platinum-selling catalog.
+Mario Duplantier drives Gojira's tectonic, down-tuned passages on a Tama Starclassic Bubinga kit built around dual 22"x18" bass drums instead of a double pedal, maximizing raw low-end mass rather than relying on pedal speed. Brann Dailor anchors Mastodon's crushing early catalog on a Tama Starclassic Performer B/B (birch/bubinga) kit voiced for warm, resonant weight. Igor Cavalera brought Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness to a Pearl Reference Pure kit whose thin, resonant shells let low tunings ring out fully rather than choking. Shannon Larkin's ddrum Dios Series carried sludge-influenced groove weight into Godsmack's platinum-selling catalog.
 
 This guide ranks sludge metal drum kits specifically by low-end resonance — shell diameter, depth, and material — comparing four drummers whose kits prove that bigger, lower-tuned shells are what actually deliver sludge's tonnage-first sound, from budget shell packs to professional touring rigs.
 
@@ -342,7 +342,7 @@ Whichever path you choose, tune lower than other metal subgenres would suggest, 
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual 22"x18" Tama Starclassic Bubinga — Gojira tectonic, sludge-adjacent weight
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Tama Starclassic Performer B/B — Mastodon sludge metal's most direct working analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Reference Pure — Sepultura tribal, down-tuned free-resonance weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Reference Pure — Sepultura / Cavalera Conspiracy tribal, down-tuned free-resonance weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — ddrum Dios Series — Godsmack sludge-influenced hard rock weight
 
 ## Featured Drummers

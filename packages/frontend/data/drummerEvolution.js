@@ -4154,10 +4154,10 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           cymbals: {
-            item: 'Sabian HHX Series',
-            details: '14" HHX hi-hats, 16"/18" crashes, 21" ride, 18" China',
-            notes: 'Upgraded to Sabian HHX for more complex, musical cymbal tones suited to Godsmack\'s rock/metal hybrid sound.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Sabian AAX Series',
+            details: '14" AAX hi-hats, 16"/18" crashes, 21" ride, 18" China',
+            notes: 'Adopted Sabian AAX Series for the powerful, cutting attack behind Godsmack\'s breakthrough.',
+            change: CHANGE_TYPES.SWITCH,
           },
           hardware: {
             item: 'DW 9000 Series Double Pedal',
@@ -4225,10 +4225,10 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           cymbals: {
-            item: 'Sabian HHX / AAX Series Mix',
-            details: '14" HHX hi-hats, 16"/18" AAX crashes, 21" ride, 18" China',
-            notes: 'Mix of HHX and AAX series for wider tonal options across The Oracle and 1000hp.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Sabian AAX Series',
+            details: '14" AAX hi-hats, 16"/18" AAX crashes, 21" AAX ride, 18" China',
+            notes: 'Continued with the same Sabian AAX Series setup across The Oracle and 1000hp.',
+            change: null,
           },
           hardware: {
             item: 'DW 9000 Series Double Pedal',
@@ -4258,7 +4258,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'ddrum Dios Series kit continues unchanged from the Faceless era',
-          'Sabian HHX/AAX combination for wider cymbal palette',
+          'Sabian AAX cymbal setup continued unchanged',
           'Evans EMAD2 upgrade',
           'The Oracle World Tour — Godsmack\'s largest production',
         ],
@@ -4277,7 +4277,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2016–Present',
         startYear: 2016,
         endYear: 2026,
-        description: 'Larkin\'s most refined era. His ddrum Dios Series kit and Sabian AAX/HHX cymbal setup anchored the raw power and groove-centric approach behind Godsmack\'s continued arena touring.',
+        description: 'Larkin\'s most refined era. His ddrum Dios Series kit and Sabian AAX cymbal setup anchored the raw power and groove-centric approach behind Godsmack\'s continued arena touring.',
         albums: ['When Legends Rise (2018)', 'Lighting Up the Sky (2023)'],
         tours: ['When Legends Rise Tour', 'Lighting Up the Sky Tour 2023'],
         image: null,
@@ -4296,9 +4296,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           cymbals: {
-            item: 'Sabian AAX & HHX Series',
-            details: '14" AAX Stage Hi-Hats, 18"&19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese',
-            notes: 'AAX/HHX mix for consistent, musical tone across the mature When Legends Rise and Lighting Up the Sky recordings.',
+            item: 'Sabian AAX Series',
+            details: '14" AAX Stage Hi-Hats, 18"&19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese',
+            notes: 'Consistent Sabian AAX Series setup for musical tone across the mature When Legends Rise and Lighting Up the Sky recordings.',
             change: null,
           },
           hardware: {
@@ -4335,7 +4335,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Long-standing ddrum Dios Series kit continues to anchor Godsmack\'s sound',
-          'Sabian AAX & HHX cymbal configuration',
+          'Sabian AAX Series cymbal configuration',
           'DW 9000 Series double pedal',
           'Roland SPD-SX added for arena-quality live consistency',
           'Lighting Up the Sky (2023) — continued arena headliner status',

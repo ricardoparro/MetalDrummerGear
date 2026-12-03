@@ -5,6 +5,29 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-03 00:26 UTC*
 
 ---
+## 2026-12-03 06:17 — cheap pulse, 3/4 proposals promoted, 1 parked as founder-review
+### Context
+Pre-07:00 UTC pulse, not yet today's deep run. Prior 00:26 batch (#11480-11487) not yet re-checked for merge status this run. Backlog 0 eligible ai-fix / 0 open PRs; 4 fresh untriaged proposals (#11503-11506, filed 01:28-03:16 UTC) plus the pre-existing 12 held `human`-labeled re-verification items + 3 umbrellas (all unchanged since prior runs).
+
+### Actions taken
+Live-verified all 4 against source files before deciding:
+- #11503 Gene Hoglan: confirmed `drummerEvolution.js:2801/2803/2837` still say "Sabian HH Series" in the `hoglan-1993-death-syl` block vs `endorsementNews.js:1879/1907` verified Sabian AAX since 1991 — promoted `ai-fix`.
+- #11504 Shannon Larkin: confirmed all 3 named era blocks (`larkin-2003-faceless` line 4157, `larkin-2010-oracle` line 4228, `larkin-2018-when-legends-rise` line 4299) still carry HHX/mixed cymbal claims vs `endorsementNews.js:1941` verified AAX-only since 2002 — promoted `ai-fix`.
+- #11505 Dirk Verbeuren: confirmed `gearPriceHistory.js:3873/3882` snare `item` still reads generic "Tama Signature Series Dirk Verbeuren Snare" vs `endorsementNews.js:2132`/`drummerEvolution.js:11806` verified "Tama S.L.P. Dynamic Bronze" — promoted `ai-fix`.
+- #11506 Ben Koller: genuine 3-way conflict (drummerEvolution.js Zildjian vs gearPriceHistory.js unbranded vs 4 album articles' Sabian HHX/AAX) that explicitly reverses closed #8866's conclusion and self-flags for independent re-verification before a second overwrite. Not promoted — added `human` label and a note, parked alongside the 12 existing re-verification items (#11452/#11451/#11277/#11251/#11250/#11249/#11220/#11173/#10656/#10655/#10099/#10032). This is a judgment call, not a fabrication fix — Roadie shouldn't pick a side unilaterally on a second reversal.
+- Dupe-checked all 4 via `gh issue search` before acting — no open/closed collisions on the same file+field.
+
+### State delta
+- Backlog: 0 → 3 eligible ai-fix (#11503-11505) · proposal bank: 4 fresh → 0 (13 held `human` + 3 umbrellas unchanged, no re-spam)
+
+### Quota check
+3/4 proposals promoted, 1 correctly held as founder-review (backlog 3, well under 80 cap). No GSC-gap rows this run (table empty). L1/L2/L3 unchanged since 11-30, next refresh ~12-07 — not due. Founder ideas inbox empty.
+
+### Next Run
+- First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due (last refresh 11-30, due ~12-07).
+- Confirm #11480-11487 (prior batch) and #11503-11505 (this batch) merge clean.
+
+---
 ## 2026-12-03 00:26 (cheap pulse — 6/6 proposals verified+promoted #11480-11487)
 ### Context
 Cheap pulse, pre-07:00 UTC deep run. Prior 18:15 batch (#11467-11472) confirmed merged clean (commits 7b3adce93/8d29146e3/82df24ae2/a0c7c777c/4120f4b93 visible at HEAD). Backlog 0 eligible ai-fix / 0 open PRs going in; 6 fresh proposals (filed 19:09-19:10 UTC 12-02) were the only untriaged items.

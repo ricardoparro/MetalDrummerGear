@@ -3851,7 +3851,7 @@ export const GEAR_PRICE_HISTORY = {
     albumReference: 'The Sick, the Dying... and the Dead! (2022)',
     profileImage: '/images/drummers/dirk-verbeuren.webp',
 
-    summary: "Dirk Verbeuren's 2022 setup recorded his actual Grammy-nominated studio debut with Megadeth, \"The Sick, the Dying... and the Dead!\" — the first Megadeth album built around him from the ground up, six years after he joined the band's touring lineup in 2016. (Megadeth's prior album, the Grammy-winning \"Dystopia\" (2016), was recorded entirely by Chris Adler of Lamb of God, who couldn't tour it — Verbeuren joined for the touring cycle and was later confirmed as the band's permanent drummer.) After 18 years anchoring Swedish melodic death metal act Soilwork, Verbeuren finally got a Megadeth album built from day one, expanding to a double-kick Tama Starclassic Maple Custom setup and debuting his own Tama Signature snare. Paired with a two-line Meinl Byzance Brilliant Heavy Hammered / Classics Custom Dark cymbal setup and dual Tama Speed Cobra 910 single pedals, the rig delivered the heavier, more modern low end that producer Josh Wilbur's mix demanded. The original rig cost roughly $10,800 in 2022 — a serious professional investment reflecting Tama's Starclassic Custom line and Verbeuren's own signature snare model. Adjusted for 2026 inflation, that's equivalent to approximately $11,986 today. The contrast with Nick Menza's classic-era Pearl setup, already documented in this gear price index, captures how dramatically the cost of a top-tier Megadeth drum rig has shifted across the band's history.",
+    summary: "Dirk Verbeuren's 2022 setup recorded his actual Grammy-nominated studio debut with Megadeth, \"The Sick, the Dying... and the Dead!\" — the first Megadeth album built around him from the ground up, six years after he joined the band's touring lineup in 2016. (Megadeth's prior album, the Grammy-winning \"Dystopia\" (2016), was recorded entirely by Chris Adler of Lamb of God, who couldn't tour it — Verbeuren joined for the touring cycle and was later confirmed as the band's permanent drummer.) After 18 years anchoring Swedish melodic death metal act Soilwork, Verbeuren finally got a Megadeth album built from day one, expanding to a double-kick Tama Starclassic Maple Custom setup and debuting his own Tama S.L.P. Dynamic Bronze snare. Paired with a two-line Meinl Byzance Brilliant Heavy Hammered / Classics Custom Dark cymbal setup and dual Tama Speed Cobra 910 single pedals, the rig delivered the heavier, more modern low end that producer Josh Wilbur's mix demanded. The original rig cost roughly $10,800 in 2022 — a serious professional investment reflecting Tama's Starclassic Custom line and Verbeuren's own signature snare model. Adjusted for 2026 inflation, that's equivalent to approximately $11,986 today. The contrast with Nick Menza's classic-era Pearl setup, already documented in this gear price index, captures how dramatically the cost of a top-tier Megadeth drum rig has shifted across the band's history.",
 
     setup: {
       drums: {
@@ -3870,7 +3870,7 @@ export const GEAR_PRICE_HISTORY = {
         },
       },
       snare: {
-        item: 'Tama Signature Series Dirk Verbeuren Snare',
+        item: 'Tama S.L.P. Dynamic Bronze Snare',
         model: '14"x5.5" bronze shell (1.5mm)',
         specs: '14"x5.5" bronze, 1.5mm shell, medium-high tension',
         originalPrice: 480,
@@ -3879,7 +3879,7 @@ export const GEAR_PRICE_HISTORY = {
         notes: "Verbeuren's first signature drum, built to his own specifications for a faster, more focused attack.",
         vintageValue2026: 420,
         modernEquivalent: {
-          item: 'Tama Signature Series Dirk Verbeuren Snare',
+          item: 'Tama S.L.P. Dynamic Bronze Snare',
           price: 500,
           link: 'tama-signature-dirk-verbeuren-snare',
         },

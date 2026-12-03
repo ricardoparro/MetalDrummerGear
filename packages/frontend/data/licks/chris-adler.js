@@ -165,7 +165,7 @@ export const licks = {
     },
     "gearUsed": [
       {
-        "name": "Mapex Black Panther Kit",
+        "name": "Mapex Saturn Kit",
         "type": "drums",
         "link": null
       },
@@ -175,7 +175,7 @@ export const licks = {
         "link": null
       },
       {
-        "name": "Trick Pro1-V Bigfoot Double Pedal",
+        "name": "Trick Pro V Double Pedal",
         "type": "pedals",
         "link": null
       }
@@ -360,7 +360,7 @@ export const licks = {
     },
     "gearUsed": [
       {
-        "name": "Mapex Black Panther Kit",
+        "name": "Mapex Saturn Kit",
         "type": "drums",
         "link": null
       },
@@ -370,7 +370,7 @@ export const licks = {
         "link": null
       },
       {
-        "name": "Trick Pro1-V Bigfoot Double Pedal",
+        "name": "Trick Pro V Double Pedal",
         "type": "pedals",
         "link": null
       }

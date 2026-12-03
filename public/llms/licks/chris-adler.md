@@ -85,9 +85,9 @@ Chris Adler is one of Groove Metal's most influential drummers, best known for t
 
 ### Gear Used
 
-- Mapex Black Panther Kit (drums)
+- Mapex Saturn Kit (drums)
 - Meinl Cymbals (cymbals)
-- Trick Pro1-V Bigfoot Double Pedal (pedals)
+- Trick Pro V Double Pedal (pedals)
 
 **Core Techniques:** [Double Bass](https://metalforge.io/techniques/double-bass), [Groove Drumming](https://metalforge.io/techniques/groove-drumming), [Fill Techniques](https://metalforge.io/techniques/fill-techniques)
 
@@ -168,9 +168,9 @@ Chris Adler is one of Groove Metal's most influential drummers, best known for t
 
 ### Gear Used
 
-- Mapex Black Panther Kit (drums)
+- Mapex Saturn Kit (drums)
 - Meinl Cymbals (cymbals)
-- Trick Pro1-V Bigfoot Double Pedal (pedals)
+- Trick Pro V Double Pedal (pedals)
 
 **Core Techniques:** [Groove Drumming](https://metalforge.io/techniques/groove-drumming), [Double Bass](https://metalforge.io/techniques/double-bass), [Fill Techniques](https://metalforge.io/techniques/fill-techniques)
 
@@ -187,4 +187,4 @@ Chris Adler's style is defined by precision, timing, and genre-defining grooves.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-03 · Source: [MetalForge.io](https://metalforge.io)*

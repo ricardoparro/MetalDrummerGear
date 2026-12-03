@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality surrounding them — puts more cumulative stress on a stick than almost any other genre. At 200-280 BPM sustained blast beats, a stick strikes a rim, cymbal, or head thousands of times a set, night after touring night, and has to keep rebounding accurately long after a lighter or lower-quality stick would splinter or lose its snap.
 
-George Kollias of Nile plays his own Vic Firth signature stick, a teardrop-tipped model built for the speed and control needed to sustain blast beats past 240 BPM for entire songs. Pete Sandoval of Morbid Angel, who pioneered the gravity blast technique, plays the Ahead Lars Ulrich Signature — an aluminum-core, polyurethane-sleeved stick whose synthetic construction survives his uniquely punishing technique far longer than solid wood. Derek Roddy of Hate Eternal and Nile plays his own Vater signature stick, a lightweight design built for maximum speed across his one-footed blast technique. Gene Hoglan of Death and Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip for its dependable balance and consistent feel across marathon touring schedules.
+George Kollias of Nile plays his own Vic Firth signature stick, a teardrop-tipped model built for the speed and control needed to sustain blast beats past 240 BPM for entire songs. Pete Sandoval of Morbid Angel, who pioneered the gravity blast technique, plays the Ahead Lars Ulrich Signature — an aluminum-core, polyurethane-sleeved stick whose synthetic construction survives his uniquely punishing technique far longer than solid wood. Derek Roddy of Hate Eternal and Nile plays his own Vater signature stick, a lightweight design built for maximum speed across his one-footed blast technique. Gene Hoglan of ex-Death and ex-Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip for its dependable balance and consistent feel across marathon touring schedules.
 
 This guide covers what actually makes a drumstick survive extreme metal's demands, what the genre's most respected drummers actually play, and concrete recommendations from budget to pro.
 
@@ -158,7 +158,7 @@ Roddy's signature stick is proof that in extreme metal, hand speed often matters
 **Material:** American Hickory  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Without any specialized geometry, the 5B delivers the dependable, repeatable response Hoglan's precision-first playing demands.
+Gene Hoglan of ex-Death and ex-Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Without any specialized geometry, the 5B delivers the dependable, repeatable response Hoglan's precision-first playing demands.
 
 Hoglan's choice underscores that extreme metal's technical demands don't strictly require a boutique signature model — a well-chosen standard size can carry a drummer through decades of the genre's most demanding professional work.
 
@@ -174,7 +174,7 @@ Hoglan's choice underscores that extreme metal's technical demands don't strictl
 - Less rebound-tuned than a dedicated speed-oriented signature model
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — Vater 5B Wood Tip — dependable balance for metronomic precision
+- Gene Hoglan (ex-Death / ex-Testament) — Vater 5B Wood Tip — dependable balance for metronomic precision
 
 **Verdict:** The dependable technical pick. Best for extreme metal drummers who want proven reliability over specialized speed geometry.
 

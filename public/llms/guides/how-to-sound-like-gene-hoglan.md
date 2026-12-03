@@ -1,13 +1,13 @@
-# How to Sound Like Gene Hoglan — Death / Testament Drum Sound Guide
+# How to Sound Like Gene Hoglan — ex-Death / ex-Testament Drum Sound Guide
 
 **Drummer:** Gene Hoglan  
-**Band:** Death / Testament / Strapping Young Lad  
+**Band:** ex-Death / ex-Testament / Strapping Young Lad  
 **Genre:** Death Metal / Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-gene-hoglan
 
 ## Overview
 
-Gene Hoglan earned his nickname "The Atomic Clock" through decades of impossibly precise, powerful drumming. From his groundbreaking work with Death (including "Individual Thought Patterns" and "Symbolic") to his explosive performances with Strapping Young Lad, Dark Angel, and Testament, Gene defined what it means to be a professional metal drummer. What sets Gene apart is his combination of speed, power, and intelligence. He doesn't just play fast — he plays musically. His drum parts enhance songs rather than overshadow them, despite his extraordinary technical ability. At 6'3", Gene's physical presence translates to a massive drum sound. His timing is legendary — he has recorded with more than 25 bands across metal genres and never missed the pocket.
+Gene Hoglan earned his nickname "The Atomic Clock" through decades of impossibly precise, powerful drumming. From his groundbreaking work with Death (including "Individual Thought Patterns" and "Symbolic") to his explosive performances with Strapping Young Lad, Dark Angel, and ex-Testament, Gene defined what it means to be a professional metal drummer. What sets Gene apart is his combination of speed, power, and intelligence. He doesn't just play fast — he plays musically. His drum parts enhance songs rather than overshadow them, despite his extraordinary technical ability. At 6'3", Gene's physical presence translates to a massive drum sound. His timing is legendary — he has recorded with more than 25 bands across metal genres and never missed the pocket.
 
 ## Kit Setup
 

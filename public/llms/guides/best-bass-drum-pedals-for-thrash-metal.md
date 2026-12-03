@@ -11,7 +11,7 @@
 
 Thrash metal drumming demands a bass drum pedal that can handle two very different attacks in the same song: relentless, high-speed single-stroke double bass under fast picking, and tight, percussive gallop rhythms locked to palm-muted riffs. Unlike black metal's sustained blast-beat endurance or death metal's pure technical speed, thrash pedals need to balance raw speed with the precise, punchy attack that drives the genre's signature downpicked riffing — and they need to keep delivering that feel after decades of nightly touring wear.
 
-Dave Lombardo of Slayer pioneered the double bass drumming style that defined thrash metal, and today relies on Pearl Demon Drive pedals for the speed and precision that drove "Reign in Blood." Charlie Benante of Anthrax uses a Tama Speed Cobra double pedal for his extremely fast double kick technique. Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to Testament and Dark Angel on a Tama Speed Cobra 910, while Lars Ulrich of Metallica has driven the genre's most commercially successful catalog on a Tama Iron Cobra 900 Power Glide double pedal for decades without missing a beat.
+Dave Lombardo of Slayer pioneered the double bass drumming style that defined thrash metal, and today relies on Pearl Demon Drive pedals for the speed and precision that drove "Reign in Blood." Charlie Benante of Anthrax uses a Tama Speed Cobra double pedal for his extremely fast double kick technique. Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to ex-Testament and Dark Angel on a Tama Speed Cobra 910, while Lars Ulrich of Metallica has driven the genre's most commercially successful catalog on a Tama Iron Cobra 900 Power Glide double pedal for decades without missing a beat.
 
 This guide covers the specific pedal needs of thrash metal drumming — speed, gallop-rhythm precision, and the kind of touring-tested reliability that has kept these four drummers' setups largely unchanged across entire careers.
 
@@ -103,7 +103,7 @@ For thrash drummers chasing Lombardo-level speed and precision, the Demon Drive'
 **Type:** Chain Drive (Speedo-Ring)  
 **Rating:** 4.7/5
 
-Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to Testament and Dark Angel on a Tama Speed Cobra 910. Charlie Benante of Anthrax uses the same Speed Cobra platform for his extremely fast double kick technique, proving the Speedo-Ring sprocket's blend of direct-drive smoothness and chain-drive familiarity works across thrash's most demanding tempo ranges.
+Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to ex-Testament and Dark Angel on a Tama Speed Cobra 910. Charlie Benante of Anthrax uses the same Speed Cobra platform for his extremely fast double kick technique, proving the Speedo-Ring sprocket's blend of direct-drive smoothness and chain-drive familiarity works across thrash's most demanding tempo ranges.
 
 For thrash drummers who want extreme speed without giving up chain drive's more traditional feel, the Speed Cobra 910 offers a proven middle ground trusted by two of the genre's most technically demanding drummers.
 
@@ -120,7 +120,7 @@ For thrash drummers who want extreme speed without giving up chain drive's more 
 - Some drummers find the extended footboard too long
 
 **Who uses it:**
-- Gene Hoglan (Testament / Dark Angel) — Tama Speed Cobra 910 — The Atomic Clock's metronomic precision
+- Gene Hoglan (ex-Testament / Dark Angel) — Tama Speed Cobra 910 — The Atomic Clock's metronomic precision
 - Charlie Benante (Anthrax) — Tama Speed Cobra — extremely fast double kick technique
 
 **Verdict:** Best hybrid feel for thrash. Trusted by two of the genre's most technically demanding drummers.
@@ -338,7 +338,7 @@ Budget shouldn't stop you either. A Tama Iron Cobra 600 or Pearl P-930 Demonator
 ## Featured Drummers
 
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Pearl Demon Drive — pioneering thrash metal's double bass drumming style
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Pearl Demon Drive — The Atomic Clock's precision across Testament and Dark Angel since 2008
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Pearl Demon Drive — The Atomic Clock's precision across ex-Testament and Dark Angel since 2008
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Tama Speed Cobra — Anthrax's extremely fast double kick technique
 
 ---

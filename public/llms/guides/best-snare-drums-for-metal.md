@@ -26,7 +26,7 @@ Metal's most recognizable snare sounds are inseparable from the drummers who cre
 
 **Who uses it:**
 - **Lars Ulrich** ([/drummer/lars-ulrich](https://metalforge.io/drummer/lars-ulrich)) — Tama LU1465 Signature Snare across Metallica's peak recordings including "Master of Puppets" and "...And Justice for All"; the defining thrash metal snare crack
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Ludwig snares for precision metal drumming across Death, Testament, and Dark Angel
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Ludwig snares for precision metal drumming across ex-Death, ex-Testament, and Dark Angel
 
 The Tama LU1465 is Lars Ulrich's actual signature snare drum — formalized in 2000 after he switched to Tama in the mid-1980s. Its 1.2mm steel shell delivers a bright, hard-edged crack that cuts through Metallica's dense guitar arrangements, while the 6.5" depth keeps enough body for full-range playing.
 
@@ -62,7 +62,7 @@ The pure steel shell delivers cutting brightness that slices through dense mixes
 
 DW's True-Pitch tensioning system uses different thread pitches for each tension rod, ensuring perfectly balanced head tension across the entire head — critical when your reputation is built on metronomic precision. The MAG throw-off allows infinite snare tension adjustment for exact voice control.
 
-Gene Hoglan's DW endorsement extends to snares — the Collector's Steel provides the consistency and reliability his playing demands across Dark Angel, Death, Testament, and dozens of other career projects.
+Gene Hoglan's DW endorsement extends to snares — the Collector's Steel provides the consistency and reliability his playing demands across Dark Angel, ex-Death, ex-Testament, and dozens of other career projects.
 
 ---
 

@@ -12,7 +12,7 @@ Death metal drummers looking for trashy, blast-beat-ready accent cymbals that cu
 
 Death metal buries its cymbal work under downtuned guitars, blast beats, and vocals scraped from the bottom of the throat — an accent cymbal has to be genuinely trashy to register at all. A china delivers a short, dirty, explosive attack that punches through the mix for a fill-ending crash or breakdown hit, then clears out before the next blast beat run buries it again.
 
-Gene Hoglan has carried a 20" Sabian AAX China across four decades of work in Death, Testament, and Dethklok. Paul Mazurkiewicz's 18" Sabian AAXtreme China anchors Cannibal Corpse's dense attack, while George Kollias pairs an 18" Zildjian China with his K Custom Dark crashes to punctuate Nile's blast-beat-heavy material. Derek Roddy's 18" Meinl Byzance China rounds out the picture with a darker, heavier trash tone.
+Gene Hoglan has carried a 20" Sabian AAX China across four decades of work in ex-Death, ex-Testament, and Dethklok. Paul Mazurkiewicz's 18" Sabian AAXtreme China anchors Cannibal Corpse's dense attack, while George Kollias pairs an 18" Zildjian China with his K Custom Dark crashes to punctuate Nile's blast-beat-heavy material. Derek Roddy's 18" Meinl Byzance China rounds out the picture with a darker, heavier trash tone.
 
 ---
 
@@ -26,7 +26,7 @@ Gene Hoglan has carried a 20" Sabian AAX China across four decades of work in De
 - **Best for:** Versatility across death metal subgenres
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Death/Testament/Dethklok; consistent choice across 20+ bands and four decades
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — ex-Death/ex-Testament/Dethklok; consistent choice across 20+ bands and four decades
 
 Balances bright cut with real trash, punching through a wall of downtuned guitars without disappearing into the mix.
 
@@ -101,7 +101,7 @@ Yes — china cymbals are a standard part of the death metal cymbal setup for li
 A crash rings out cleanly with a longer decay. A china produces a faster, dirtier, more explosive attack, better suited to punctuating blast-beat transitions and breakdown hits without lingering into the next brutal passage.
 
 **What china cymbal does Gene Hoglan use?**
-Gene Hoglan uses a 20" Sabian AAX China across his work in Death, Testament, and Dethklok — a consistent choice across 20+ bands and four decades of extreme metal drumming.
+Gene Hoglan uses a 20" Sabian AAX China across his work in ex-Death, ex-Testament, and Dethklok — a consistent choice across 20+ bands and four decades of extreme metal drumming.
 
 **What's the best budget china cymbal for death metal?**
 The Zildjian ZBT China (€70–90) delivers a genuinely trashy B8 bronze sound at a true beginner price. The Sabian XSR Fast China (€100–130) brings B20 bronze to a mid-range price with fast blast-beat response.

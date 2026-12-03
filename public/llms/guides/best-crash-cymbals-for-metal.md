@@ -12,7 +12,7 @@ Metal drummers looking for fast, explosive accent cymbals for fills, breakdowns,
 
 Every fill lands on one, every verse-to-chorus transition needs one. The crash is the most-used accent cymbal in metal drumming — designed to explode instantly and ring out cleanly, unlike a china's darker, trashier decay.
 
-Lars Ulrich has used Zildjian A Custom Rock Crashes (16", 17", 18") throughout Metallica's catalog since the 1996 Load sessions. Joey Jordison built Slipknot's Iowa-era cymbal setup around Paiste RUDE and 2002 Power Crashes (16"-19"), and Charlie Benante (Anthrax) has run the same Paiste RUDE/2002 Power Crash lineup (18"/19") for decades. Gene Hoglan rides 18" and 20" Sabian AAX Crashes across Death, Testament, and Dethklok, and Mario Duplantier (Gojira) layers 18" K Custom Hybrid, 19" A Custom, and 20" K Sweet Crashes for a graduated set of accent weights.
+Lars Ulrich has used Zildjian A Custom Rock Crashes (16", 17", 18") throughout Metallica's catalog since the 1996 Load sessions. Joey Jordison built Slipknot's Iowa-era cymbal setup around Paiste RUDE and 2002 Power Crashes (16"-19"), and Charlie Benante (Anthrax) has run the same Paiste RUDE/2002 Power Crash lineup (18"/19") for decades. Gene Hoglan rides 18" and 20" Sabian AAX Crashes across ex-Death, ex-Testament, and Dethklok, and Mario Duplantier (Gojira) layers 18" K Custom Hybrid, 19" A Custom, and 20" K Sweet Crashes for a graduated set of accent weights.
 
 ---
 
@@ -55,7 +55,7 @@ Built for volume and explosiveness — a heavier, louder crash designed to hold 
 - **Best for:** Fast, controlled accents in dense arrangements
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Death / Testament / Dethklok; 18"/20" AAX Crashes across 20+ bands
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — ex-Death / ex-Testament / Dethklok; 18"/20" AAX Crashes across 20+ bands
 - **Flo Mounier** ([/drummer/flo-mounier](https://metalforge.io/drummer/flo-mounier)) — Cryptopsy; 17"/18" AAX X-Plosion Crashes
 
 A fast, explosive attack with a shorter, controlled decay than the standard AAX Crash — built for rapid-fire accents.

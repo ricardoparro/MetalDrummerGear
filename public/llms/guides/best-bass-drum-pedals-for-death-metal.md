@@ -11,7 +11,7 @@
 
 Death metal kick technique isn't just about raw speed — it's about the "buried beater" approach, where the beater is driven into the head and held there for a fraction of a second rather than springing straight back. That technique produces the tight, dead, cannon-like thump that defines the genre's low end, and it puts very specific demands on a bass drum pedal: low spring tension that doesn't fight the buried stroke, a hard plastic beater that cuts through a dense mix, and a drive mechanism smooth enough to repeat that motion hundreds of times a minute without fatigue.
 
-George Kollias of Nile built his reputation sustaining 240+ BPM single-stroke blast beats for minutes at a time, and his technique relies on a pedal that stays predictable whether he's burying the beater for weight or backing off the tension for pure speed. Gene Hoglan — "The Atomic Clock" — has spent decades across Death, Dark Angel, and Testament proving that technical precision matters more than brute force, favoring hardware that delivers identical response at every dynamic level, from a buried, muffled thud to a wide-open blast.
+George Kollias of Nile built his reputation sustaining 240+ BPM single-stroke blast beats for minutes at a time, and his technique relies on a pedal that stays predictable whether he's burying the beater for weight or backing off the tension for pure speed. Gene Hoglan — "The Atomic Clock" — has spent decades across ex-Death, Dark Angel, and ex-Testament proving that technical precision matters more than brute force, favoring hardware that delivers identical response at every dynamic level, from a buried, muffled thud to a wide-open blast.
 
 This guide covers exactly what makes a bass drum pedal work for death metal's buried-beater and hard-plastic-beater demands, with specific pedal recommendations across every budget — from a first double pedal to the pro-level hardware behind the genre's most extreme recordings.
 
@@ -98,7 +98,7 @@ The stock hard plastic beater cuts cleanly through a dense, downtuned death meta
 
 DW's 5000 Turbo brings the brand's signature smooth, predictable action to death metal's buried-beater demands at a more accessible price than the flagship 9000. The Turbo drive system adds a subtle acceleration through the stroke that gives buried technique extra punch on impact without requiring extreme spring tension.
 
-Gene Hoglan's decades of dynamic, technically precise drumming across Death, Dark Angel, and Testament are built on exactly this kind of consistent, dependable DW action — hardware that behaves identically whether he's laying into a buried stroke or backing off for a groove passage.
+Gene Hoglan's decades of dynamic, technically precise drumming across ex-Death, Dark Angel, and ex-Testament are built on exactly this kind of consistent, dependable DW action — hardware that behaves identically whether he's laying into a buried stroke or backing off for a groove passage.
 
 **Pros:**
 - DW's signature smooth, consistent chain drive action
@@ -112,7 +112,7 @@ Gene Hoglan's decades of dynamic, technically precise drumming across Death, Dar
 - Turbo drive feel takes some adjustment if you're used to a standard cam
 
 **Who uses it:**
-- Gene Hoglan (Death / Dark Angel / Testament) — DW hardware — The Atomic Clock's consistent, dynamic precision
+- Gene Hoglan (ex-Death / Dark Angel / ex-Testament) — DW hardware — The Atomic Clock's consistent, dynamic precision
 
 **Verdict:** The Atomic Clock's kind of pedal — consistent, dynamic, and dependable at every stroke depth.
 
@@ -290,7 +290,7 @@ Whatever you choose: dial in your tension for the buried stroke first, then buil
 ## Featured Drummers
 
 - [George Kollias](https://metalforge.io/drummer/george-kollias): Sustaining 240+ BPM buried-beater blast beats with Nile
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): The Atomic Clock's technically precise kick technique across Death and Testament
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): The Atomic Clock's technically precise kick technique across ex-Death and ex-Testament
 
 ---
 

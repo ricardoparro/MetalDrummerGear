@@ -11,7 +11,7 @@
 
 Extreme metal — the blast-beat-driven end of death and black metal — puts more sustained physical stress on a drum kit than almost any other style of drumming. A single song can demand several unbroken minutes of 220-280 BPM single-stroke or gravity-blast patterns, hammering the same shells, lugs, and mounting hardware over and over without rest. A kit built for thrash or groove metal's stop-start dynamics will loosen, detune, and eventually fail under that kind of relentless, repetitive abuse. Extreme metal needs a kit engineered first for durability and sustained projection, with tone as a secondary concern.
 
-George Kollias — widely regarded as one of the fastest drummers ever recorded — drives Nile's dense, 280 BPM death metal assault on a Pearl Masterworks kit, chosen for shells that hold their tuning and projection night after night of touring-level blast abuse. Pete Sandoval built Morbid Angel's hyper-blast foundation on Tama hardware, whose deep Starclassic shells survive the "gravity blast" technique he pioneered. Derek Roddy earned the nickname "One Take" recording Hate Eternal's "King of All Kings" on a DW Collector's Series kit that stayed in tune through take after take of extreme-speed blast beats. Gene Hoglan, "The Atomic Clock," spent years of Testament and Dethklok touring on a Sonor SQ2 Heavy Maple kit built for the deep, resonant low end his metronomic technique demands.
+George Kollias — widely regarded as one of the fastest drummers ever recorded — drives Nile's dense, 280 BPM death metal assault on a Pearl Masterworks kit, chosen for shells that hold their tuning and projection night after night of touring-level blast abuse. Pete Sandoval built Morbid Angel's hyper-blast foundation on Tama hardware, whose deep Starclassic shells survive the "gravity blast" technique he pioneered. Derek Roddy earned the nickname "One Take" recording Hate Eternal's "King of All Kings" on a DW Collector's Series kit that stayed in tune through take after take of extreme-speed blast beats. Gene Hoglan, "The Atomic Clock," spent years of ex-Testament and Dethklok touring on a Sonor SQ2 Heavy Maple kit built for the deep, resonant low end his metronomic technique demands.
 
 This guide breaks down what actually makes a drum kit survive extreme metal's punishing demands — shell depth, ply count, hardware reinforcement, and tuning stability — with specific models from the drummers who've proven it on record, from budget-friendly starter kits to the professional rigs built for nightly blast-beat abuse.
 
@@ -161,12 +161,12 @@ Hand-crafted in Oxnard, California, the Collector's Series pairs deep, resonant 
 **Material:** Heavy Maple  
 **Rating:** 4.6/5
 
-Gene Hoglan, "The Atomic Clock," spent 2007-2014 touring Testament and Dethklok on a Sonor SQ2 Heavy Maple kit (22"x18" bass, 10"x8", 12"x9", 14"x12", 16"x14" toms) — a fully custom-specified configuration built for the deep, resonant low end his metronomic technique demands. Heavy maple shells add mass and sustain compared to standard-ply maple, giving extreme metal's downtuned material more low-end weight without sacrificing precision.
+Gene Hoglan, "The Atomic Clock," spent 2007-2014 touring ex-Testament and Dethklok on a Sonor SQ2 Heavy Maple kit (22"x18" bass, 10"x8", 12"x9", 14"x12", 16"x14" toms) — a fully custom-specified configuration built for the deep, resonant low end his metronomic technique demands. Heavy maple shells add mass and sustain compared to standard-ply maple, giving extreme metal's downtuned material more low-end weight without sacrificing precision.
 
 Sonor's German engineering and reinforced hardware held up across years of demanding touring, proving heavy-shell German craftsmanship translates directly to extreme metal's durability requirements.
 
 **Pros:**
-- Gene Hoglan's Testament/Dethklok touring kit — proven across years of extreme metal roadwork
+- Gene Hoglan's ex-Testament/Dethklok touring kit — proven across years of extreme metal roadwork
 - Heavy maple shells add mass and low-end sustain
 - Fully custom SQ2 specification for shell depth and configuration
 - German-engineered hardware built for touring durability
@@ -178,7 +178,7 @@ Sonor's German engineering and reinforced hardware held up across years of deman
 - Heavy shells add transport weight
 
 **Who uses it:**
-- Gene Hoglan (Testament / Dethklok) — Sonor SQ2 Heavy Maple — The Atomic Clock's touring precision
+- Gene Hoglan (ex-Testament / Dethklok) — Sonor SQ2 Heavy Maple — The Atomic Clock's touring precision
 
 **Verdict:** The heavy-shell precision kit. Gene Hoglan's choice for deep, durable low end across years of touring.
 

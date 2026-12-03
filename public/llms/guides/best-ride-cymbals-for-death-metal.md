@@ -11,7 +11,7 @@
 
 Death metal places extreme demands on a ride cymbal that most other genres simply don't. At 220-280 BPM blast beats, a ride has to respond instantly and stay articulate against a dense, downtuned guitar wall without washing into a shapeless blur — and via its bell, cut through that same wall the instant a fill or transition needs extra punch.
 
-George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, relying on its oversized bell for the piercing accents that cut through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Flo Mounier (Cryptopsy) and other technical death metal drummers favor the 21" Sabian HHX Raw Bell Dry Ride for its dry, controlled stick definition — critical at Mounier's extreme 270 BPM tempos where clarity can't be sacrificed for wash. Gene Hoglan — "The Atomic Clock" — has ridden a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades, proving a single versatile ride can cover technical death metal, thrash, and satirical extremity alike. Pete Sandoval (Morbid Angel) built his pioneering hyper-blast technique around Zildjian's crisp, articulate ride response, favoring clarity over wash at extreme tempo.
+George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, relying on its oversized bell for the piercing accents that cut through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Flo Mounier (Cryptopsy) and other technical death metal drummers favor the 21" Sabian HHX Raw Bell Dry Ride for its dry, controlled stick definition — critical at Mounier's extreme 270 BPM tempos where clarity can't be sacrificed for wash. Gene Hoglan — "The Atomic Clock" — has ridden a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades, proving a single versatile ride can cover technical death metal, thrash, and satirical extremity alike. Pete Sandoval (Morbid Angel) built his pioneering hyper-blast technique around Zildjian's crisp, articulate ride response, favoring clarity over wash at extreme tempo.
 
 This guide breaks down what actually makes a ride work for death metal — bell size, dry control, and durability under extreme blast beat abuse — and recommends specific models across every budget, from a first upgrade off a stock cymbal pack to the exact cymbals death metal's most demanding drummers ride night after night.
 
@@ -52,7 +52,7 @@ Death metal ride hits need to speak clearly within dense, fast patterns. Short, 
 
 ### 🔁 Versatility Across Extreme Subgenres
 
-Gene Hoglan has ridden the same 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades — proof that a genuinely versatile ride can cover technical death metal, thrash, and satirical extremity without needing to specialize.
+Gene Hoglan has ridden the same 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades — proof that a genuinely versatile ride can cover technical death metal, thrash, and satirical extremity without needing to specialize.
 
 **Recommendation:** A versatile pro ride like the Sabian AAX if you don't want to commit to a genre-specialized design
 
@@ -129,7 +129,7 @@ The dry, controlled voicing stays legible through dense, fast technical death me
 **Type:** B20 Bronze, Brilliant  
 **Rating:** 4.6/5
 
-Gene Hoglan has ridden a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades — a single ride that's covered technical death metal, thrash, and satirical extremity with equal authority.
+Gene Hoglan has ridden a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades — a single ride that's covered technical death metal, thrash, and satirical extremity with equal authority.
 
 For death metal drummers who want a versatile, proven all-rounder rather than a genre-specialized cymbal, the AAX Ride balances bright cut with genuine durability across a demanding touring schedule.
 
@@ -144,7 +144,7 @@ For death metal drummers who want a versatile, proven all-rounder rather than a 
 - Bell less pronounced than the Mega Bell design
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dethklok) — 22" AAX Ride across 20+ bands and four decades
+- Gene Hoglan (ex-Death / ex-Testament / Dethklok) — 22" AAX Ride across 20+ bands and four decades
 
 **Verdict:** The versatile all-rounder for death metal drummers who don't want to specialize their ride by subgenre.
 
@@ -330,7 +330,7 @@ Start with a 21"-22" pro ride, and specialize toward a Mega Bell or Raw Bell Dry
 
 - [George Kollias](https://metalforge.io/drummer/george-kollias): Zildjian A Custom Mega Bell Ride for Nile
 - [Flo Mounier](https://metalforge.io/drummer/flo-mounier): Sabian HHX Raw Bell Dry Ride for Cryptopsy
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Sabian AAX Ride across Death, Testament, and Dethklok
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok
 
 ---
 

@@ -54,7 +54,7 @@ Lars Ulrich's switch to Ahead solved a real problem: wooden sticks degrade durin
 - **Best for:** Death metal, thrash, progressive metal
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Promark endorser; The Atomic Clock's power-precision balance for Death, Dark Angel, and Testament
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Promark endorser; The Atomic Clock's power-precision balance for ex-Death, Dark Angel, and ex-Testament
 
 Between 5B and 2B in diameter — substantial enough for Hoglan's powerful hitting style, precise enough for his metronomic approach. American hickory selected for consistency across the full stick length; no hotspots under extended intense playing.
 

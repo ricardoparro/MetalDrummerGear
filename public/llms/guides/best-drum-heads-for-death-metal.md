@@ -9,7 +9,7 @@
 
 ## Why Death Metal Needs Attack, Not Just Durability
 
-Death metal drumming lives at the intersection of speed and clarity. George Kollias sustains blast beats past 240 BPM for entire songs with Nile, Gene Hoglan brings "The Atomic Clock" precision to Death and Testament's most technical passages, and Paul Mazurkiewicz has anchored Cannibal Corpse's brutal, downtuned assault for over three decades. None of that technical work matters if the drum head can't keep every stroke distinct — a blurred, over-ringing head turns a complex blast pattern into noise the instant the guitars drop into B-standard or lower.
+Death metal drumming lives at the intersection of speed and clarity. George Kollias sustains blast beats past 240 BPM for entire songs with Nile, Gene Hoglan brings "The Atomic Clock" precision to ex-Death and ex-Testament's most technical passages, and Paul Mazurkiewicz has anchored Cannibal Corpse's brutal, downtuned assault for over three decades. None of that technical work matters if the drum head can't keep every stroke distinct — a blurred, over-ringing head turns a complex blast pattern into noise the instant the guitars drop into B-standard or lower.
 
 That's the real design brief for a death metal drum head: enough double-ply control to survive sustained blast beat abuse, but a focused, dry attack that stays legible against a wall of downtuned, palm-muted riffing. This is a different priority than pure extreme-metal durability — it's about articulation first, longevity second.
 
@@ -86,7 +86,7 @@ For a genre built on precision at extreme tempos, the G2's balance of durability
 
 **Who uses it:**
 - George Kollias (Nile) — Double-ply Evans heads for 240+ BPM blast beat clarity
-- Gene Hoglan (Death / Testament) — The Atomic Clock's precise, articulate head of choice
+- Gene Hoglan (ex-Death / ex-Testament) — The Atomic Clock's precise, articulate head of choice
 
 **Verdict:** The genre's most reliable all-around head — durable enough for blast beats, articulate enough for technical death metal.
 

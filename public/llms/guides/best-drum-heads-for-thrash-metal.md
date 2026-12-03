@@ -114,7 +114,7 @@ A strong step up from single-ply construction for drummers whose playing style p
 - Overkill for lighter-hitting classic thrash styles
 
 **Who uses it:**
-- Gene Hoglan (Testament) — Durable, articulate double-ply tone for modern thrash metal touring
+- Gene Hoglan (ex-Testament) — Durable, articulate double-ply tone for modern thrash metal touring
 
 **Verdict:** The best choice for harder-hitting, touring-focused thrash drummers who still want a bright, cutting attack.
 
@@ -322,7 +322,7 @@ Whichever you choose, remember that thrash metal doesn't need heavy muffling sys
 ## Related Drummers
 
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — Classic single-ply Remo tone behind Slayer's galloping bass drum patterns
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Durable, articulate double-ply tone across decades of Testament
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Durable, articulate double-ply tone across decades of ex-Testament
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) — Anthrax's explosive, genre-founding thrash metal energy
 
 ## Featured Drummers

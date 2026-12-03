@@ -14,7 +14,7 @@ No single piece of hardware has more impact on your kick playing than your bass 
 
 Metal places extreme demands on bass drum pedals: blast beat speeds require smooth, frictionless action with fast rebound; groove-oriented metal needs powerful, authoritative impact; recording sessions demand consistency and silence from the mechanism. These requirements push pedals to their limits.
 
-Tomas Haake of Meshuggah built his legendary polyrhythmic kick precision around the Tama Iron Cobra — arguably the most popular double bass pedal in metal history. George Kollias of Nile pushes the Pearl Demon Drive to sustain 280 BPM single-stroke patterns for minutes at a time. Gene Hoglan — "The Atomic Clock" — has used DW hardware to deliver his signature technical precision across Death, Dark Angel, and Testament.
+Tomas Haake of Meshuggah built his legendary polyrhythmic kick precision around the Tama Iron Cobra — arguably the most popular double bass pedal in metal history. George Kollias of Nile pushes the Pearl Demon Drive to sustain 280 BPM single-stroke patterns for minutes at a time. Gene Hoglan — "The Atomic Clock" — has used DW hardware to deliver his signature technical precision across ex-Death, Dark Angel, and ex-Testament.
 
 ---
 
@@ -59,7 +59,7 @@ For death metal and extreme metal contexts where raw speed and technical precisi
 
 The DW 9000 is the flagship pedal from Drum Workshop — American hardware built to exacting tolerances. The XF Extended Footboard provides additional leverage, while the magnetic controlled-friction spring system ensures consistent tension across all stroke positions.
 
-Gene Hoglan ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — "The Atomic Clock" of metal drumming — has used DW hardware throughout his career with Death, Dark Angel, Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes demand hardware that responds identically at every dynamic level. The DW 9000's consistency and American manufacturing quality make it the choice of drummers who need reliability above everything else.
+Gene Hoglan ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — "The Atomic Clock" of metal drumming — has used DW hardware throughout his career with Death, Dark Angel, ex-Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes demand hardware that responds identically at every dynamic level. The DW 9000's consistency and American manufacturing quality make it the choice of drummers who need reliability above everything else.
 
 Joey Jordison ([/drummer/joey-jordison](https://metalforge.io/drummer/joey-jordison)) of Slipknot also used DW hardware in his career, driving Slipknot's explosive combination of groove and extreme metal across massive stadium performances.
 
@@ -97,7 +97,7 @@ For metal drummers who rely heavily on heel-toe technique or who need extreme si
 
 - **Tomas Haake** ([/drummer/tomas-haake](https://metalforge.io/drummer/tomas-haake)) — Tama Iron Cobra; building the world's most precise polyrhythmic kick technique with Meshuggah
 - **George Kollias** ([/drummer/george-kollias](https://metalforge.io/drummer/george-kollias)) — Pearl Demon Drive; 280 BPM death metal extremity with Nile
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW 9000; The Atomic Clock's precision platform across Death, Testament, and Dark Angel
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW 9000; The Atomic Clock's precision platform across ex-Death, ex-Testament, and Dark Angel
 - **Joey Jordison** ([/drummer/joey-jordison](https://metalforge.io/drummer/joey-jordison)) — DW hardware; explosive nu/extreme metal kick with Slipknot
 - **Chris Adler** ([/drummer/chris-adler](https://metalforge.io/drummer/chris-adler)) — Tama Iron Cobra; groove metal authority with Lamb of God
 

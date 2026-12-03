@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality that surrounds them — places durability demands on a ride cymbal that few other genres match. At 200-280 BPM sustained blast beats, a ride gets struck thousands of times a set, night after touring night, and has to keep responding accurately and staying articulate long after ordinary cymbals would develop keyholing or lose their voice.
 
-George Kollias of Nile rides a 21" Zildjian A Custom Mega Bell Ride, relying on its oversized bell for the piercing accents that cut through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around a 22" Sabian AAX Raw Bell Dry Ride, chosen for the dry, controlled response that survives his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays a 22" Meinl Byzance Raw Bell Dark Ride, a switch from his earlier Sabian and Paiste setups that gives his one-footed blast technique a hand-hammered surface built to hold up over time. Gene Hoglan of Death and Testament rides a 22" Sabian AAX Ride, prized for the versatile, durable response it delivers under his metronomic "Atomic Clock" precision.
+George Kollias of Nile rides a 21" Zildjian A Custom Mega Bell Ride, relying on its oversized bell for the piercing accents that cut through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around a 22" Sabian AAX Raw Bell Dry Ride, chosen for the dry, controlled response that survives his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays a 22" Meinl Byzance Raw Bell Dark Ride, a switch from his earlier Sabian and Paiste setups that gives his one-footed blast technique a hand-hammered surface built to hold up over time. Gene Hoglan of ex-Death and ex-Testament rides a 22" Sabian AAX Ride, prized for the versatile, durable response it delivers under his metronomic "Atomic Clock" precision.
 
 This guide breaks down what actually makes a ride survive extreme metal's demands — durability, fast attack, and consistent response under sustained abuse — and recommends specific models across every budget, from a first touring-durable ride to the exact cymbals extreme metal's most demanding drummers ride.
 
@@ -158,12 +158,12 @@ Roddy's move to a hand-hammered B20 line at this weight shows that even a drumme
 **Type:** B20 Bronze, Brilliant  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament has ridden a 22" Sabian AAX Ride across four decades and multiple bands, a single ride that's covered technical death metal, thrash, and satirical extremity with Dethklok all at once. The AAX's explosive, immediate response matches Hoglan's metronomic "Atomic Clock" precision without demanding a slow build-up.
+Gene Hoglan of ex-Death and ex-Testament has ridden a 22" Sabian AAX Ride across four decades and multiple bands, a single ride that's covered technical death metal, thrash, and satirical extremity with Dethklok all at once. The AAX's explosive, immediate response matches Hoglan's metronomic "Atomic Clock" precision without demanding a slow build-up.
 
 Hoglan's longevity on this exact setup is itself evidence that the AAX Ride survives extreme metal's most demanding touring and recording schedules.
 
 **Pros:**
-- Gene Hoglan's proven Death/Testament setup — four decades of extreme metal touring
+- Gene Hoglan's proven ex-Death/ex-Testament setup — four decades of extreme metal touring
 - Versatile, durable B20 construction built for a demanding professional schedule
 - Immediate response suits metronomically precise technical playing
 - Strong value relative to signature-tier hand-hammered alternatives
@@ -174,7 +174,7 @@ Hoglan's longevity on this exact setup is itself evidence that the AAX Ride surv
 - Best paired with a second ride or crash for tonal variety
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — 22" AAX Ride — The Atomic Clock's precision punch across four decades
+- Gene Hoglan (ex-Death / ex-Testament) — 22" AAX Ride — The Atomic Clock's precision punch across four decades
 
 **Verdict:** Best versatile, durable ride proven across four decades of extreme metal touring.
 
@@ -279,7 +279,7 @@ Pete Sandoval of Morbid Angel plays a 22" Sabian AAX Raw Bell Dry Ride, chosen f
 Derek Roddy of Hate Eternal and Nile currently plays a 22" Meinl Byzance Raw Bell Dark Ride, a shift from his earlier Sabian and Paiste endorsements that reflects his search for maximum long-term touring durability under one-footed blast technique.
 
 **What ride cymbal does Gene Hoglan use?**
-Gene Hoglan of Death and Testament has ridden a 22" Sabian AAX Ride across four decades and multiple bands, valued for the versatile, durable response that matches his metronomic "Atomic Clock" precision.
+Gene Hoglan of ex-Death and ex-Testament has ridden a 22" Sabian AAX Ride across four decades and multiple bands, valued for the versatile, durable response that matches his metronomic "Atomic Clock" precision.
 
 **Why do extreme metal drummers need more durable ride cymbals than other metal genres?**
 Extreme metal's sustained blast beats — often at 200-280 BPM for entire songs — put far more cumulative stress on a ride than groove or thrash metal's more moderate tempos. Techniques like Pete Sandoval's gravity blast and Derek Roddy's one-footed blast concentrate enormous repeated force, causing standard-construction rides to lose their voicing or develop keyholing prematurely.

@@ -12,7 +12,7 @@ Metal drummers looking for a ride cymbal that cuts through a dense, downtuned mi
 
 The ride cymbal carries the pulse under blast beats, drives double-bass verses, and — via its bell — cuts through a wall of guitars when a fill or chorus needs extra punch. A ride that's too thin washes out under gain-drenched mixes; one that's too dark disappears entirely once the whole band kicks in.
 
-George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride for the piercing accents that cut through Nile's dense technical death metal arrangements past 240 BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects for dry, controlled stick definition, while Dave Lombardo (Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash. Gene Hoglan has played a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades.
+George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride for the piercing accents that cut through Nile's dense technical death metal arrangements past 240 BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects for dry, controlled stick definition, while Dave Lombardo (Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash. Gene Hoglan has played a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades.
 
 ---
 
@@ -83,7 +83,7 @@ A heavier, more explosive ride designed to hold up under the loudest thrash and 
 - **Best for:** Versatility across multiple metal subgenres
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Death / Testament / Dethklok; consistent choice across 20+ bands
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — ex-Death / ex-Testament / Dethklok; consistent choice across 20+ bands
 
 Balances bright cut with genuine versatility, holding up across thrash, death metal, and progressive playing.
 
@@ -106,7 +106,7 @@ Balances bright cut with genuine versatility, holding up across thrash, death me
 ## FAQ
 
 **What ride cymbal do metal drummers use?**
-George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, Mario Duplantier (Gojira) plays the darker 21" Z Custom Mega Bell Ride, and Mike Portnoy rides a 21" Sabian Raw Bell Dry Ride. Gene Hoglan has played a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades.
+George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, Mario Duplantier (Gojira) plays the darker 21" Z Custom Mega Bell Ride, and Mike Portnoy rides a 21" Sabian Raw Bell Dry Ride. Gene Hoglan has played a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades.
 
 **What size ride cymbal is best for metal?**
 21"-22" is the metal standard, balancing low-end weight and wash with enough speed for fast patterns. 20" rides respond faster but offer less body.

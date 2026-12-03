@@ -11,7 +11,7 @@
 
 Whatever subgenre you play, a metal bass drum has one non-negotiable job: deliver focused attack and real low-end weight that stays audible under loud, downtuned guitars, without turning boomy or indistinct. The tempo and tuning demands shift from thrash to doom to death metal, but the shell fundamentals - diameter, depth, material, and head selection - stay consistent across nearly the entire genre.
 
-Lars Ulrich's Tama Starclassic Birch bass drum has anchored Metallica's sound through the band's most influential records, its punchy, focused low end becoming the reference point most metal drummers measure their own kick tone against. Gene Hoglan - "The Atomic Clock" - built four decades of precision-first low end across Death, Testament, and Dethklok on DW Collector's Series shells. George Kollias drives Nile's extreme-tempo technical death metal on a touring-durable Pearl Masterworks bass drum, while Tomas Haake's Sonor SQ2 Heavy Beech setup - built around dual 24"x18" bass drums - gives Meshuggah's polyrhythmic riffing its uniquely deep, resonant foundation.
+Lars Ulrich's Tama Starclassic Birch bass drum has anchored Metallica's sound through the band's most influential records, its punchy, focused low end becoming the reference point most metal drummers measure their own kick tone against. Gene Hoglan - "The Atomic Clock" - built four decades of precision-first low end across ex-Death, ex-Testament, and Dethklok on DW Collector's Series shells. George Kollias drives Nile's extreme-tempo technical death metal on a touring-durable Pearl Masterworks bass drum, while Tomas Haake's Sonor SQ2 Heavy Beech setup - built around dual 24"x18" bass drums - gives Meshuggah's polyrhythmic riffing its uniquely deep, resonant foundation.
 
 This guide breaks down the bass drum fundamentals that apply broadly across metal - shell size, material, and head selection - and which specific shells the genre's most influential drummers actually play, from budget starters to professional touring rigs.
 
@@ -103,12 +103,12 @@ That focused punch is exactly why birch remains one of metal's most enduring she
 **Material:** Maple, 22"x18"  
 **Rating:** 4.8/5
 
-Gene Hoglan - "The Atomic Clock" - has relied on DW Collector's Series shells across four decades of work spanning Death, Testament, and Dethklok. Hand-crafted in Oxnard, California, the Collector's Series delivers precision and consistency that hold up night after night on demanding tours across radically different projects.
+Gene Hoglan - "The Atomic Clock" - has relied on DW Collector's Series shells across four decades of work spanning ex-Death, ex-Testament, and Dethklok. Hand-crafted in Oxnard, California, the Collector's Series delivers precision and consistency that hold up night after night on demanding tours across radically different projects.
 
 DW's True-Pitch tensioning keeps tuning locked in through relentless double bass work, and the maple shell's warmer projection gives Hoglan's precision-first playing a fuller low end than a pure birch shell.
 
 **Pros:**
-- Gene Hoglan's cross-project foundation - Death, Testament, Dethklok
+- Gene Hoglan's cross-project foundation - ex-Death, ex-Testament, Dethklok
 - Hand-crafted in USA with individually selected maple shells
 - True-Pitch tensioning for reliable tuning under heavy touring use
 - Warmer, fuller projection than birch
@@ -120,7 +120,7 @@ DW's True-Pitch tensioning keeps tuning locked in through relentless double bass
 - Maple warmth less cutting than a birch shell in a dense mix
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dethklok) — DW Collector's Series across four decades
+- Gene Hoglan (ex-Death / ex-Testament / Dethklok) — DW Collector's Series across four decades
 
 **Verdict:** The premium pick for drummers who want warm, precise low end across diverse metal projects.
 
@@ -240,7 +240,7 @@ Metal drummers split their bass drum choice across two proven shell philosophies
 ## FAQ
 
 **What bass drums do metal drummers use across different subgenres?**
-Lars Ulrich of Metallica plays a Tama Starclassic Birch, Gene Hoglan (Death, Testament, Dethklok) plays a DW Collector's Series, George Kollias of Nile plays a custom Pearl Masterworks, and Tomas Haake of Meshuggah runs dual Sonor SQ2 Heavy Beech shells. Most run a single 22"x18" bass drum with a double pedal.
+Lars Ulrich of Metallica plays a Tama Starclassic Birch, Gene Hoglan (ex-Death, ex-Testament, Dethklok) plays a DW Collector's Series, George Kollias of Nile plays a custom Pearl Masterworks, and Tomas Haake of Meshuggah runs dual Sonor SQ2 Heavy Beech shells. Most run a single 22"x18" bass drum with a double pedal.
 
 **What size bass drum is best for metal generally?**
 22"x18" is the cross-genre standard, balancing enough low-end weight for downtuned riffing with fast response for double bass work. Some drummers, like Tomas Haake, run dual 24" shells for maximum sub-bass presence when their material calls for it.

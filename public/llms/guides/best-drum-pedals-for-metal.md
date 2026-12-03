@@ -11,7 +11,7 @@
 
 Before you specialize in death metal blast beats, black metal endurance, or djent's syncopated kick patterns, every metal drummer needs the same foundation: a pedal with a drive system, bearing quality, and footboard feel that actually suits how you play. Get these fundamentals right and every subgenre-specific pedal decision later becomes easier.
 
-Tomas Haake of Meshuggah built his legendary polyrhythmic kick technique around the Tama Iron Cobra — the single most common pedal among MetalForge's pro roster, prized for its smooth, predictable action and fine-tunable cam angle. George Kollias of Nile uses Pearl's Demon Drive to sustain 270-280 BPM single-stroke patterns, showing what direct drive offers once you need maximum speed. Gene Hoglan, "The Atomic Clock," has trusted DW hardware across Death, Testament, and Dark Angel for its consistent, dependable feel at every dynamic level. Joey Jordison of Slipknot also relied on DW hardware, driving the band's explosive combination of groove and extreme metal.
+Tomas Haake of Meshuggah built his legendary polyrhythmic kick technique around the Tama Iron Cobra — the single most common pedal among MetalForge's pro roster, prized for its smooth, predictable action and fine-tunable cam angle. George Kollias of Nile uses Pearl's Demon Drive to sustain 270-280 BPM single-stroke patterns, showing what direct drive offers once you need maximum speed. Gene Hoglan, "The Atomic Clock," has trusted DW hardware across ex-Death, ex-Testament, and Dark Angel for its consistent, dependable feel at every dynamic level. Joey Jordison of Slipknot also relied on DW hardware, driving the band's explosive combination of groove and extreme metal.
 
 This guide breaks down the fundamentals — drive systems, bearings, and footboard feel — that apply across every metal subgenre, plus which specific pedals the pros actually use, from first-pedal budgets to professional touring rigs.
 
@@ -132,7 +132,7 @@ Once your technique has outgrown what chain drive can offer, the Demon Drive is 
 **Type:** Chain Drive (Dual Chain)  
 **Rating:** 4.6/5
 
-Gene Hoglan — "The Atomic Clock" of metal drumming — has used DW hardware throughout his career with Death, Dark Angel, Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes, from slow doom to blazing speed, demands hardware that responds identically at every dynamic level.
+Gene Hoglan — "The Atomic Clock" of metal drumming — has used DW hardware throughout his career with Death, Dark Angel, ex-Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes, from slow doom to blazing speed, demands hardware that responds identically at every dynamic level.
 
 Joey Jordison of Slipknot also relied on DW hardware, driving the band's explosive combination of groove and extreme metal — proof that the 9000's consistent feel translates across very different metal styles.
 
@@ -149,7 +149,7 @@ Joey Jordison of Slipknot also relied on DW hardware, driving the band's explosi
 - Expensive for chain drive
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dark Angel) — DW hardware — The Atomic Clock's precision instrument
+- Gene Hoglan (ex-Death / ex-Testament / Dark Angel) — DW hardware — The Atomic Clock's precision instrument
 - Joey Jordison (Slipknot) — DW hardware for explosive groove/extreme metal
 
 **Verdict:** Best for technical precision and dynamic range across metal styles. Gene Hoglan's choice is reason enough to consider it.
@@ -263,7 +263,7 @@ Not necessarily. A single pedal is enough to learn the fundamentals of drive sys
 A quality entry-level pedal like the Tama Iron Cobra 600 (€250-300) delivers real, proven performance without pricing out a developing player. It uses the same core Power Glide cam family as the professional-level Iron Cobra 900, so you're not sacrificing the fundamentals — you're just building up to the full feature set.
 
 **What pedal does Gene Hoglan use?**
-Gene Hoglan, "The Atomic Clock" of metal drumming, has used DW hardware throughout his career with Death, Dark Angel, Testament, and Strapping Young Lad. He values the DW 9000's consistent, dependable feel at every dynamic level, from slow doom tempos to blazing extreme speed.
+Gene Hoglan, "The Atomic Clock" of metal drumming, has used DW hardware throughout his career with Death, Dark Angel, ex-Testament, and Strapping Young Lad. He values the DW 9000's consistent, dependable feel at every dynamic level, from slow doom tempos to blazing extreme speed.
 
 ---
 
@@ -290,7 +290,7 @@ The Tama Iron Cobra 600 remains the smartest first serious pedal for any metal d
 
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) — Tama Iron Cobra — the world's most precise polyrhythmic kick technique with Meshuggah
 - [George Kollias](https://metalforge.io/drummer/george-kollias) — Pearl Demon Drive — sustaining 270-280 BPM single-stroke patterns with Nile
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — DW 9000 — The Atomic Clock's precision platform across Death and Testament
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — DW 9000 — The Atomic Clock's precision platform across ex-Death and ex-Testament
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) — DW hardware for Slipknot's explosive groove/extreme metal kick
 
 ## Featured Drummers

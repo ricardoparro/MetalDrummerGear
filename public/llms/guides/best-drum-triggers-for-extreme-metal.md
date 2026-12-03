@@ -11,7 +11,7 @@
 
 A drum trigger is a small piezo or optical sensor clipped or mounted directly onto an acoustic drumhead. It converts the physical vibration of a hit into an electronic signal that can drive a sample, reinforce a weak-sounding mic, or feed a click-synced monitor rig — without changing how the acoustic drum feels under the stick or beater. Extreme metal is an umbrella that spans death metal, black metal, grindcore, and everything blast-beat-driven in between, and every one of those styles shares the same physical demand: sustained, high-speed single-stroke and gravity-blast patterns that push acoustic consistency to its limit night after night.
 
-George Kollias sustains blast beats at 240+ BPM with Nile, Pete Sandoval set the technical death metal standard for relentless double bass with Morbid Angel, Derek Roddy earned the nickname "One Take" for recording entire extreme metal drum tracks in a single pass with Hate Eternal, and Gene Hoglan — "The Atomic Clock" — built his reputation on metronomic precision across Death, Testament, and Dethklok. These benchmark performances are built on raw technique first. What triggers add across the extreme metal umbrella is a safety net: a way to guarantee that every blast beat in a set or a session reads with the same weight and consistency, whether the source is a touring backline kick or a home studio drum that's been tuned and re-tuned across a long tracking day.
+George Kollias sustains blast beats at 240+ BPM with Nile, Pete Sandoval set the technical death metal standard for relentless double bass with Morbid Angel, Derek Roddy earned the nickname "One Take" for recording entire extreme metal drum tracks in a single pass with Hate Eternal, and Gene Hoglan — "The Atomic Clock" — built his reputation on metronomic precision across ex-Death, ex-Testament, and Dethklok. These benchmark performances are built on raw technique first. What triggers add across the extreme metal umbrella is a safety net: a way to guarantee that every blast beat in a set or a session reads with the same weight and consistency, whether the source is a touring backline kick or a home studio drum that's been tuned and re-tuned across a long tracking day.
 
 This guide covers what actually matters when adding trigger reinforcement across extreme metal's many subgenres — mounting type, dual-zone sensing, and crosstalk rejection at sustained blast-beat tempo — with specific recommendations across every budget, from a first single kick trigger to a full reinforcement rig built for the genre's most demanding tempos.
 
@@ -315,7 +315,7 @@ Start lean: a single kick trigger and a basic interface will reinforce your loud
 ## Related Drummers
 
 - [George Kollias](https://metalforge.io/drummer/george-kollias) — Sustains blast beats at 240+ BPM with Nile, the technical benchmark for extreme metal consistency
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Nicknamed "The Atomic Clock" for metronomic precision across Death, Testament, and Dethklok
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Nicknamed "The Atomic Clock" for metronomic precision across ex-Death, ex-Testament, and Dethklok
 - [Derek Roddy](https://metalforge.io/drummer/derek-roddy) — Earned the nickname "One Take" for recording entire extreme metal drum tracks in a single pass
 
 ---

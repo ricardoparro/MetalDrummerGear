@@ -93,7 +93,7 @@ George Kollias (Nile), Dave Lombardo, and countless death metal drummers trust t
 **Who uses it:**
 - George Kollias (Nile) — Fastest recorded feet in death metal
 - Dave Lombardo (Slayer/Dead Cross) — Thrash legend
-- Gene Hoglan (Death/Testament) — The Atomic Clock
+- Gene Hoglan (ex-Death/ex-Testament) — The Atomic Clock
 - Flo Mounier (Cryptopsy) — Technical death metal pioneer
 
 **Verdict:** The industry standard for extreme metal. If you're serious about death metal drumming, this is the pedal to beat.

@@ -11,7 +11,7 @@
 
 "Extreme metal" spans death metal, black metal, grindcore, and every hybrid built around the blast beat — and despite their different aesthetics, these subgenres share nearly identical pedal demands: sustained speeds past 200 BPM, split-second consistency, and hardware that survives thousands of repeated strokes a night without drifting out of feel.
 
-George Kollias of Nile has used Pearl pedals to sustain 270-280 BPM single-stroke kick patterns for extended periods, setting the technical benchmark that death metal, and by extension the wider extreme metal scene, measures itself against. Derek Roddy, one of the fastest drummers ever recorded, helped develop and endorses Axis pedals, choosing their purest direct-drive feel for his relentless one-footed blast technique across Hate Eternal and Nile. Pete Sandoval of Morbid Angel pioneered the gravity blast technique on Tama hardware, pushing pedal durability standards past what most manufacturers had designed for at the time. Gene Hoglan, "The Atomic Clock," has anchored decades of touring across Death, Testament, and Dark Angel on DW hardware chosen for consistent, dependable feel across every tempo extreme metal demands.
+George Kollias of Nile has used Pearl pedals to sustain 270-280 BPM single-stroke kick patterns for extended periods, setting the technical benchmark that death metal, and by extension the wider extreme metal scene, measures itself against. Derek Roddy, one of the fastest drummers ever recorded, helped develop and endorses Axis pedals, choosing their purest direct-drive feel for his relentless one-footed blast technique across Hate Eternal and Nile. Pete Sandoval of Morbid Angel pioneered the gravity blast technique on Tama hardware, pushing pedal durability standards past what most manufacturers had designed for at the time. Gene Hoglan, "The Atomic Clock," has anchored decades of touring across ex-Death, ex-Testament, and Dark Angel on DW hardware chosen for consistent, dependable feel across every tempo extreme metal demands.
 
 This guide covers what genuinely separates a durable, blast-ready extreme metal pedal from one that only survives a few songs — and which specific pedals the genre's most demanding drummers actually rely on, from budget to professional touring rigs.
 
@@ -160,7 +160,7 @@ The Iron Cobra 900's dual cam options give extreme metal drummers the flexibilit
 **Type:** Chain Drive (Dual Chain)  
 **Rating:** 4.6/5
 
-Gene Hoglan — "The Atomic Clock" of metal drumming — has used DW hardware throughout a career spanning Death, Dark Angel, Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes, from slow doom to blazing extreme-speed blasting, demands hardware that responds identically at every dynamic level.
+Gene Hoglan — "The Atomic Clock" of metal drumming — has used DW hardware throughout a career spanning Death, Dark Angel, ex-Testament, and Strapping Young Lad. Hoglan's technical precision and dynamic control across tempo extremes, from slow doom to blazing extreme-speed blasting, demands hardware that responds identically at every dynamic level.
 
 The DW 9000's consistent feel and American manufacturing quality make it the choice of drummers who want reliability and precision over any single specialized feature.
 
@@ -177,7 +177,7 @@ The DW 9000's consistent feel and American manufacturing quality make it the cho
 - Expensive for chain drive
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dark Angel) — DW hardware — The Atomic Clock's precision instrument
+- Gene Hoglan (ex-Death / ex-Testament / Dark Angel) — DW hardware — The Atomic Clock's precision instrument
 
 **Verdict:** Best for technical precision and dynamic range across extreme metal. Gene Hoglan's choice is reason enough to consider it.
 

@@ -40,7 +40,7 @@ The Pearl Reference Pure's thin 6-ply maple shells deliver exceptional sensitivi
 
 **Who uses it:**
 - **Flo Mounier** ([/drummer/flo-mounier](https://metalforge.io/drummer/flo-mounier)) — DW Collector's Series for Cryptopsy's technically demanding death metal at 270 BPM
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW precision engineering for The Atomic Clock's career work with Death and Testament
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW precision engineering for The Atomic Clock's career work with ex-Death and ex-Testament
 
 Hand-crafted in Oxnard, California with individually selected maple shells. DW's True-Pitch tensioning ensures accurate, consistent tuning under heavy use — critical when you're sustaining 270 BPM patterns for extended passages. The warmth of maple gives toms a controlled, musical character in death metal's dense arrangements.
 
@@ -127,7 +127,7 @@ George Kollias uses Pearl Reference Pure drums as his primary kit for Nile. The 
 Flo Mounier of Cryptopsy uses DW Collector's Series drums. The hand-crafted maple shells provide the precise, consistent response that Mounier's technically advanced death metal demands. DW's True-Pitch tensioning keeps the kit in tune across extended performances at extreme tempos.
 
 **What drum kit does Gene Hoglan use?**
-Gene Hoglan has used both Tama and DW drums across his career. His work with Death and Dark Angel featured Tama equipment, while later career work with Testament and others used DW. Both brands emphasize precision and reliability under punishing conditions.
+Gene Hoglan has used both Tama and DW drums across his career. His work with Death and Dark Angel featured Tama equipment, while later career work with ex-Testament and others used DW. Both brands emphasize precision and reliability under punishing conditions.
 
 **Are birch or maple drums better for death metal?**
 Most professional death metal drummers choose maple (George Kollias's Pearl Reference Pure, Flo Mounier's DW Collector's Series). Maple's warmer, more controlled tone prevents toms from becoming harsh in dense, downtuned death metal mixes. Birch offers more focused, punchy attack — better for aggressive death/thrash crossover styles. Maple is the current professional standard.

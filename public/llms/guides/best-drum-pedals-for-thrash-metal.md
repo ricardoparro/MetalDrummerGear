@@ -11,7 +11,7 @@
 
 Thrash metal drumming demands a pedal that can handle two very different attacks in the same song: relentless, high-speed single-stroke double bass under fast picking, and tight, percussive gallop rhythms locked to palm-muted riffs. Unlike black metal's sustained blast-beat endurance or death metal's pure technical speed, thrash pedals need to balance raw speed with the precise, punchy attack that drives the genre's signature downpicked riffing.
 
-Dave Lombardo of Slayer pioneered the double bass drumming style that defined thrash metal, and today relies on Pearl Demon Drive pedals for the speed and precision that drove "Reign in Blood." Charlie Benante of Anthrax, credited with popularizing the blast beat technique within thrash, uses a Tama Speed Cobra double pedal for his extremely fast double kick technique. Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to Testament and Dark Angel on a Tama Speed Cobra 910, while Lars Ulrich of Metallica has driven the genre's most commercially successful catalog on a Tama Iron Cobra 900 Power Glide double pedal.
+Dave Lombardo of Slayer pioneered the double bass drumming style that defined thrash metal, and today relies on Pearl Demon Drive pedals for the speed and precision that drove "Reign in Blood." Charlie Benante of Anthrax, credited with popularizing the blast beat technique within thrash, uses a Tama Speed Cobra double pedal for his extremely fast double kick technique. Gene Hoglan — "The Atomic Clock" — brings his legendary metronomic precision to ex-Testament and Dark Angel on a Tama Speed Cobra 910, while Lars Ulrich of Metallica has driven the genre's most commercially successful catalog on a Tama Iron Cobra 900 Power Glide double pedal.
 
 This guide covers the specific pedal needs of thrash metal drumming — speed, gallop-rhythm precision, and equipment that holds up under decades of relentless touring.
 
@@ -103,12 +103,12 @@ For thrash drummers chasing Lombardo-level speed and precision, the Demon Drive'
 **Type:** Direct Drive  
 **Rating:** 4.7/5
 
-Gene Hoglan — nicknamed "The Atomic Clock" for his metronomic precision — drives his double bass work across Testament, Dark Angel, and Dethklok on a Tama Speed Cobra 910 double pedal. The Speed Cobra's lightweight design and direct drive action give Hoglan the rapid, consistent precision that underpins his blast-beat and gallop-rhythm passages alike, across multiple thrash and extreme metal projects.
+Gene Hoglan — nicknamed "The Atomic Clock" for his metronomic precision — drives his double bass work across ex-Testament, Dark Angel, and Dethklok on a Tama Speed Cobra 910 double pedal. The Speed Cobra's lightweight design and direct drive action give Hoglan the rapid, consistent precision that underpins his blast-beat and gallop-rhythm passages alike, across multiple thrash and extreme metal projects.
 
 The Speed Cobra 910's low-mass footboard and quick-adjust features let drummers dial in extremely precise response, exactly what "The Atomic Clock" needs to maintain his reputation for playing without a click track.
 
 **Pros:**
-- Gene Hoglan's setup — proven across Testament, Dark Angel, and decades of thrash/extreme metal touring
+- Gene Hoglan's setup — proven across ex-Testament, Dark Angel, and decades of thrash/extreme metal touring
 - Lightweight, low-mass design for rapid, consistent response
 - Direct drive precision suited to Hoglan's metronomic reputation
 - Quick-adjust features for dialing in exact feel
@@ -120,7 +120,7 @@ The Speed Cobra 910's low-mass footboard and quick-adjust features let drummers 
 - Direct drive requires adjustment time for chain-drive players
 
 **Who uses it:**
-- Gene Hoglan (Testament / Dark Angel / Dethklok) — Tama Speed Cobra 910 — 'The Atomic Clock's' metronomic precision
+- Gene Hoglan (ex-Testament / Dark Angel / Dethklok) — Tama Speed Cobra 910 — 'The Atomic Clock's' metronomic precision
 
 **Verdict:** Best for metronomic precision at thrash speed. Gene Hoglan's proven choice across decades of extreme touring.
 

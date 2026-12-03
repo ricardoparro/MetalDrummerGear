@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, grindcore-adjacent brutality, and the fastest technical playing in the genre — puts a uniquely relentless kind of stress on hardware. Unlike a single hard hit, a sustained blast beat delivers thousands of smaller, rapid-fire impacts per song, and that constant high-frequency vibration works tension bolts loose and walks stands out of position in a way slower genres simply don't produce.
 
-George Kollias of Nile anchors his entire rig around hardware engineered to hold exact cymbal placement through 260+ BPM blast beat sections without a single wobble, built on reinforced tension bolts that resist the specific loosening effect of sustained vibration. Pete Sandoval of Morbid Angel, who pioneered the gravity blast technique, pushed hardware past what most manufacturers had designed for, forcing the industry to build genuinely tour-tested stands. Derek Roddy of Hate Eternal and Nile built his career on relentless one-footed blast technique that punishes bass drum hardware specifically, while Gene Hoglan of Death and Testament has anchored decades of extreme metal touring on hardware chosen for dependability under constant use rather than any single specialized feature.
+George Kollias of Nile anchors his entire rig around hardware engineered to hold exact cymbal placement through 260+ BPM blast beat sections without a single wobble, built on reinforced tension bolts that resist the specific loosening effect of sustained vibration. Pete Sandoval of Morbid Angel, who pioneered the gravity blast technique, pushed hardware past what most manufacturers had designed for, forcing the industry to build genuinely tour-tested stands. Derek Roddy of Hate Eternal and Nile built his career on relentless one-footed blast technique that punishes bass drum hardware specifically, while Gene Hoglan of ex-Death and ex-Testament has anchored decades of extreme metal touring on hardware chosen for dependability under constant use rather than any single specialized feature.
 
 This guide breaks down what separates genuinely vibration-resistant extreme metal hardware from stands that merely survive a few songs, which specific hardware the genre's most demanding players actually rely on, and where to spend versus where to save.
 
@@ -194,7 +194,7 @@ For an extreme metal drummer building a first serious touring rig, the Armory pa
 - Not rated for the same abuse tolerance as DW 9000 or Tama Titan
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — Dependable, road-tested hardware across decades of touring
+- Gene Hoglan (ex-Death / ex-Testament) — Dependable, road-tested hardware across decades of touring
 
 **Verdict:** Best budget pick for extreme metal drummers who need real touring reliability now.
 

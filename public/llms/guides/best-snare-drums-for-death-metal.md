@@ -54,7 +54,7 @@ Same Pearl free-floating resonance advantage with steel's brighter, more aggress
 - **Best for:** Precision death metal; players who want exact, repeatable tuning
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW Collector's Steel for The Atomic Clock's precision death metal approach with Death and Testament
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — DW Collector's Steel for The Atomic Clock's precision death metal approach with ex-Death and ex-Testament
 
 DW's True-Pitch tensioning allows micro-precise tuning adjustments that stay locked under heavy use — critical when metronomic precision defines your drumming identity. The MAG throw-off provides reliable snare wire tension across the full range. For death metal that demands consistent, repeatable snare response every night.
 

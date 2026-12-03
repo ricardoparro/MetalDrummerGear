@@ -9,7 +9,7 @@ Hardcore's simplicity is deceptive — playing with maximum intensity, volume, a
 | Drummer | Band | Signature Setup | Profile |
 |---|---|---|---|
 | Ben Koller | Converge / Mutoid Man / Killer Be Killed | Tama Starclassic + Zildjian | [/drummer/ben-koller](/drummer/ben-koller) |
-| Jay Weinberg | Suicidal Tendencies / ex-Slipknot | SJC Custom Drums + Zildjian | [/drummer/jay-weinberg](/drummer/jay-weinberg) |
+| Jay Weinberg | ex-Suicidal Tendencies / ex-Slipknot | SJC Custom Drums + Zildjian | [/drummer/jay-weinberg](/drummer/jay-weinberg) |
 | Kevin Talley | Dying Fetus / Misery Index / Six Feet Under | Pearl Masters/Reference + Sabian AAX | [/drummer/kevin-talley](/drummer/kevin-talley) |
 | Isaac Lamb | Kublai Khan TX | Gear not publicly documented | [/drummer/isaac-lamb](/drummer/isaac-lamb) |
 | Dave Lombardo | Slayer (crossover thrash roots) | Tama Starclassic + Paiste | [/drummer/dave-lombardo](/drummer/dave-lombardo) |
@@ -31,7 +31,7 @@ Hardcore's simplicity is deceptive — playing with maximum intensity, volume, a
 
 ## Gear Preferences by Drummer
 - **Ben Koller**: Known for a straightforward, powerful setup; Converge's demanding technical-hardcore requires endurance and precision within an aggressive framework
-- **Jay Weinberg**: SJC Custom Drums + Zildjian; crossover between hardcore roots (Suicidal Tendencies) and modern metal precision
+- **Jay Weinberg**: SJC Custom Drums + Zildjian; crossover between hardcore roots (formerly Suicidal Tendencies) and modern metal precision (formerly Slipknot)
 - **Kevin Talley**: Pearl Masters Custom/Reference Series + Sabian AAX; one of extreme metal's most versatile drummers, moving between brutal death metal, grindcore, and hardcore-influenced contexts
 - **Isaac Lamb**: kit brand not publicly documented; Kublai Khan TX's beatdown hardcore demands physical power and rhythmic precision in breakdown-centric formats
 

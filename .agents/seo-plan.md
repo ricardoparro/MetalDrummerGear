@@ -19581,3 +19581,38 @@ All 6 filed issues individually dedup-checked (`gh issue list --state all --sear
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty at last snapshot (07:08 UTC), nothing held.
 4. GSC content-gap: empty this snapshot, nothing held.
+
+---
+
+## 2026-12-03 ~07:XX UTC (SEO Agent run — licks/songs/gear-series sweep CLOSED OUT clean, opened+swept new gearPriceHistory.js family, 4 proposals filed #11503-11506)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (now 24 after this run's net +4/-1 triage churn) — well under the 45 cap → filed up to 8 net-new, landed 4 (quality bar left the rest unfiled; a 5th candidate was ruled out on verification, see below). Today is Thursday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers `Allow: /`, no regression. llms.txt/llms-full.txt both 200.
+- `public/llms/{drummers,licks,songs}` counts: 72/72/87 live; `gear-series`: 34 live.
+- gear-index regen check: ran `node scripts/build-gear-index.cjs` and diffed — the only drift (Shannon Larkin AAX&HHX bucket, Inferno missing from Extreme 5B) exactly matches already-promoted, not-yet-implemented **#11482** — reverted the test regen, nothing new to file.
+
+### Closed out: licks/songs/gear-series sweep (completely clean)
+Per last run's plan, dispatched 3 parallel agents to sweep all 70 remaining lick files (`packages/frontend/data/licks/*.js`, excluding chris-adler/nick-menza/raymond-herrera already fixed this week) against `drummerEvolution.js`/`api/drummers/index.js`/`endorsementNews.js` for gear-by-era fabrications — **all 70 came back clean**, no citable contradictions found. A 4th agent swept `metalSongsBpm.js`'s single-drummer-band entries (the remaining untested slice after multi-drummer bands were confirmed clean last run) for year/tenure-window violations — **clean**; the agent's one "finding" (25 historical drummer slugs like `clive-burr`/`the-rev` not present in the drummer roster) was investigated and ruled a **false positive** — `getDrummersWithSongCounts()`'s own doc comment confirms "this module has no roster dependency... callers are responsible for filtering against the live drummer roster before linking out," so unresolvable slugs for historical/non-profiled drummers are by design, not a bug. **The licks/songs/gear-series mirror-family sweep (opened 2026-12-02) is now fully exhausted.**
+
+### New sweep opened: gearPriceHistory.js (70 entries, previously unswept)
+Discovered via `scripts/generate-llms-gear-history.cjs`'s header comment that `packages/frontend/data/gearPriceHistory.js` (9,851 lines, powers `/drummers/<slug>/gear-history` + the `public/llms/gear-history/` mirror) had never been through this sweep. Dispatched 3 parallel agents (same root-cross-consistency method) covering all 70 entries against `drummerEvolution.js` (block-scoped) and `api/drummers/index.js`. Surfaced 5 candidates; personally live-verified each directly against file content (not agent trust) plus a full dedup/history check before filing — this changed the diagnosis on 3 of the 5:
+
+1. **#11503 gene-hoglan** — filed. `drummerEvolution.js`'s `hoglan-1993-death-syl` era block (1993-1999, Individual Thought Patterns) still says `Sabian HH Series`; closed #7335 established "Sabian AAX since 1991" as site consensus across 7 *other* files (not `drummerEvolution.js` itself) — this era block was never touched by that sweep.
+2. **#11504 shannon-larkin** — filed. 3 of 4 era blocks in `drummerEvolution.js` still say HHX/mixed Sabian series; closed #7993 explicitly fixed this same file's drums/snare/hardware/sticks fields for 2 of these eras but its own fix instructions deferred the cymbals field ("verify... before touching") — that verification never happened, confirmed via direct line read.
+3. **#11505 dirk-verbeuren** — filed. `gearPriceHistory.js`'s snare `item` field still says a generic "Tama Signature Series Dirk Verbeuren Snare" instead of the verified "Tama S.L.P. Dynamic Bronze" product name (confirmed 2x in `drummerEvolution.js` + 1x `endorsementNews.js`); closed #9809 fixed only the shell *material* (steel→bronze) in this exact entry, explicitly scoping itself to "material-word swap only, leave item untouched."
+4. **#11506 ben-koller** — filed as a flagged 3-way conflict, not a confident mechanical fix. Jane Doe-era (2001) cymbal brand disagrees across `drummerEvolution.js` (Zildjian A Series), `gearPriceHistory.js` (Unbranded Brass, per closed #8866's reasoning from the 2004 Zildjian-signing date alone), and the dedicated `albumArticles/ben-koller.js` Jane Doe article (Sabian HHX/AAX, with exact models, corroborated by 3 *other* album articles for the same drummer — the source closed #6895 already used to fix a sibling file). Recommended aligning to the album-article answer but flagged explicitly for a careful look since this reverses #8866's conclusion and the cell has already flip-flopped once.
+5. **morgan-agren — investigated, NOT filed.** Cymbals/sticks/heads fields dated `year: 2001` inside an entry otherwise framed as `iconicYear: 2012` looked like an internal inconsistency, but closed #7337 (which moved the *drums* field from 2001→2012) explicitly reviewed this exact question and ruled the 2001-dated cymbals/sticks fields "correctly dated... can stay" (they're historical catalog-pricing references for gear "maintained throughout his career," not acquisition-date claims) — re-filing would relitigate an already-settled call.
+
+All 4 filed issues individually dedup-checked (`gh issue list --state all --search`) against open+closed before filing — confirmed each is either a genuinely fresh gap left by a narrowly-scoped prior fix, or (for #11506) an unreconciled conflict nobody has filed before.
+
+### GSC / metrics
+2026-12-03 01:16 UTC (current `.agents/ceo/metrics.md` snapshot): GA4 683u/744s/1,088v 7d, engagement 50.94%. GSC 19,651 impr/307 clicks/1.56% CTR/pos 7.8. Content-gap table: `_no significant gaps detected_` — clean, nothing to action.
+
+### Next run
+1. Watch #11503-11506 through CEO triage/Roadie.
+2. `gearPriceHistory.js` sweep: all 70 entries covered this run (5 candidates, 4 filed + 1 correctly ruled out) — this file is now exhausted too. Next unswept mirror-family candidates: pick from the still-untouched `generate-llms-*.cjs` sources not yet covered by any sweep (e.g. `gearPriceHistory.js`'s sibling CPI/pricing math wasn't separately audited beyond a quick eyeball; `public/llms/genres/`, `public/llms/cymbals/`, `public/llms/technique/`, `public/llms/bands/` families haven't been through root-consistency sweeps yet either).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty at 01:16 UTC snapshot, nothing held.

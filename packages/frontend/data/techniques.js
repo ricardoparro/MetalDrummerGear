@@ -839,7 +839,7 @@ export const techniques = {
     masters: [
       { name: 'Dave Lombardo', slug: 'dave-lombardo', band: 'Slayer', note: 'Punk-rooted session catalog across Fantômas, Dead Cross, and Suicidal Tendencies keeps D-beat energy alive alongside his foundational thrash work' },
       { name: 'Charlie Benante', slug: 'charlie-benante', band: 'Anthrax', note: 'Stormtroopers of Death recordings fused D-beat-adjacent hardcore urgency with thrash-metal precision' },
-      { name: 'Igor Cavalera', slug: 'igor-cavalera', band: 'Sepultura', note: 'Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust\'s DIY intensity' },
+      { name: 'Igor Cavalera', slug: 'igor-cavalera', band: 'Cavalera Conspiracy', note: 'Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust\'s DIY intensity' },
     ],
     gearRecommendations: {
       snares: [

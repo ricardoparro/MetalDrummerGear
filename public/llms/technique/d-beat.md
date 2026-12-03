@@ -36,7 +36,7 @@ Discharge's UK anarcho-punk recordings of the early 1980s codified the pattern t
 
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (Slayer) — Punk-rooted session catalog across Fantômas, Dead Cross, and Suicidal Tendencies keeps D-beat energy alive alongside his foundational thrash work
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) (Anthrax) — Stormtroopers of Death recordings fused D-beat-adjacent hardcore urgency with thrash-metal precision
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) (Sepultura) — Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust's DIY intensity
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) (Cavalera Conspiracy) — Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust's DIY intensity
 
 See all [D-Beat drummers on MetalForge](https://metalforge.io/technique/d-beat/drummers).
 
@@ -64,7 +64,7 @@ A: Dave Lombardo (Slayer) is among the most cited d-beat drummers, alongside Cha
 A: Start by mastering the fundamentals: Start with the core pattern: bass drum on every downbeat with the snare landing on the off-beats, creating a galloping feel; Keep the hi-hat or ride steady and driving underneath - the pattern lives or dies on consistent time; Practice at a moderate 120-140 BPM first, focusing on evenness before chasing speed. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use d-beat?**
-A: Some of the most prominent practitioners include Dave Lombardo (Slayer), Charlie Benante (Anthrax), Igor Cavalera (Sepultura). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Dave Lombardo (Slayer), Charlie Benante (Anthrax), Igor Cavalera (Cavalera Conspiracy). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn d-beat?**
 A: D-Beat is rated **beginner** difficulty and typically operates at 160-220+ BPM. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Blast Beat, Groove Drumming, Double Bass. 
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-03 · Source: [MetalForge.io](https://metalforge.io)*

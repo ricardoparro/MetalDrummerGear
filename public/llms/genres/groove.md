@@ -12,7 +12,7 @@ Vinnie Paul's work on Pantera's classic albums — especially "Vulgar Display of
 | Chris Adler | Lamb of God | Mapex Saturn + Meinl Byzance | [/drummer/chris-adler](/drummer/chris-adler) |
 | Art Cruz | Lamb of God (current) | Ludwig Drums + Zildjian A Custom | [/drummer/art-cruz](/drummer/art-cruz) |
 | Mario Duplantier | Gojira | Tama Starclassic + Zildjian | [/drummer/mario-duplantier](/drummer/mario-duplantier) |
-| Igor Cavalera | Sepultura | Yamaha Absolute Hybrid Maple + Zildjian | [/drummer/igor-cavalera](/drummer/igor-cavalera) |
+| Igor Cavalera | Cavalera Conspiracy | Yamaha Absolute Hybrid Maple + Zildjian | [/drummer/igor-cavalera](/drummer/igor-cavalera) |
 | Brann Dailor | Mastodon | Tama Starclassic + Meinl Byzance | [/drummer/brann-dailor](/drummer/brann-dailor) |
 
 ## Key Technique Signatures
@@ -34,7 +34,7 @@ Vinnie Paul's work on Pantera's classic albums — especially "Vulgar Display of
 - **Chris Adler**: Mapex Saturn + Meinl Byzance; highly technical approach combining groove metal foundation with metalcore-influenced patterns
 - **Art Cruz**: Ludwig Drums + Zildjian A Custom; continued the Lamb of God tradition after Adler's departure
 - **Mario Duplantier**: Tama Starclassic + Zildjian; environmental/progressive approach to groove metal — complex patterns within heavy frameworks
-- **Igor Cavalera**: Yamaha Absolute Hybrid Maple + Zildjian A Custom; tribal Brazilian rhythms fused with groove metal heaviness on Sepultura classics
+- **Igor Cavalera**: Yamaha Absolute Hybrid Maple + Zildjian A Custom; tribal Brazilian rhythms fused with groove metal heaviness, carried from his Sepultura roots into Cavalera Conspiracy
 
 ## FAQ
 

@@ -13,7 +13,7 @@ The genre demands exceptional endurance, speed, and the ability to maintain cont
 | Charlie Benante | Anthrax | Tama Starclassic + Paiste | [/drummer/charlie-benante](/drummer/charlie-benante) |
 | Dirk Verbeuren | Megadeth | Tama Starclassic Maple + Meinl Byzance | [/drummer/dirk-verbeuren](/drummer/dirk-verbeuren) |
 | Gene Hoglan | Dark Angel / Death / Testament | Pearl Reference Pure + Sabian AAX | [/drummer/gene-hoglan](/drummer/gene-hoglan) |
-| Igor Cavalera | Sepultura | Yamaha Absolute Hybrid Maple + Zildjian | [/drummer/igor-cavalera](/drummer/igor-cavalera) |
+| Igor Cavalera | Cavalera Conspiracy | Yamaha Absolute Hybrid Maple + Zildjian | [/drummer/igor-cavalera](/drummer/igor-cavalera) |
 | Jason Bittner | Shadows Fall / Overkill | Mapex Saturn V + Zildjian | [/drummer/jason-bittner](/drummer/jason-bittner) |
 | Scott Travis | Judas Priest | ddrum Dominion Series + Paiste | [/drummer/scott-travis](/drummer/scott-travis) |
 

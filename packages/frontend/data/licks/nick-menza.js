@@ -40,8 +40,7 @@ export const licks = {
     },
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },
-      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Build tempo gradually — articulation at speed is more important than raw velocity",
@@ -100,8 +99,7 @@ export const licks = {
     },
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },
-      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Isolate the intro blast and build it from slow tempos — articulation before speed",
@@ -160,8 +158,7 @@ export const licks = {
     },
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },
-      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Practise fill sequences as isolated phrases before inserting them into the song context",
@@ -216,8 +213,7 @@ export const licks = {
     "tutorial": null,
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },
-      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Build foot evenness at slow tempo first — record yourself and verify both kicks sound identical in weight and volume",
@@ -272,8 +268,7 @@ export const licks = {
     "tutorial": null,
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },
-      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Zildjian A / A Custom Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Start the gallop pattern at 100 BPM with a click — internalize the triplet feel fully before raising tempo",
@@ -328,8 +323,7 @@ export const licks = {
     "tutorial": null,
     "gearUsed": [
       { "name": "Pearl Masters Kit", "type": "drums", "link": null },
-      { "name": "Paiste 2002 Cymbals", "type": "cymbals", "link": null },
-      { "name": "Yamaha Double Bass Pedal", "type": "hardware", "link": null }
+      { "name": "Paiste 2002 Cymbals", "type": "cymbals", "link": null }
     ],
     "learningTips": [
       "Listen to the original recording repeatedly before touching the kit — the swing ratio must live in your ear first",

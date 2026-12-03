@@ -33,7 +33,6 @@ Tornado of Souls is one of the most celebrated songs in the thrash metal canon, 
 
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Thrash Groove](https://metalforge.io/techniques/thrash-groove), [Precise Fills](https://metalforge.io/techniques/precise-fills), [High Velocity Control](https://metalforge.io/techniques/high-velocity-control)
 
@@ -62,7 +61,6 @@ Holy Wars...The Punishment Due opens Rust in Peace with one of the most celebrat
 
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Blast Beat](https://metalforge.io/techniques/blast-beat), [Thrash Groove](https://metalforge.io/techniques/thrash-groove), [Syncopated Fill](https://metalforge.io/techniques/syncopated-fill)
 
@@ -91,7 +89,6 @@ Hangar 18 from Rust in Peace (1990) is one of the most harmonically and structur
 
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Rapid Fill Sequences](https://metalforge.io/techniques/rapid-fill-sequences), [Polyrhythmic Independence](https://metalforge.io/techniques/polyrhythmic-independence), [Tempo Control](https://metalforge.io/techniques/tempo-control)
 
@@ -120,7 +117,6 @@ The double-bass roll that launches each verse section of Tornado of Souls is one
 
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Double Bass](https://metalforge.io/techniques/double-bass), [Dynamic Shaping](https://metalforge.io/techniques/dynamic-shaping), [Riff Lock](https://metalforge.io/techniques/riff-lock)
 
@@ -149,7 +145,6 @@ The gallop groove that drives the verse sections of Holy Wars...The Punishment D
 
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Gallop Groove](https://metalforge.io/techniques/gallop-groove), [Riff Lock](https://metalforge.io/techniques/riff-lock), [Thrash Groove](https://metalforge.io/techniques/thrash-groove)
 
@@ -178,7 +173,6 @@ Sweating Bullets from Megadeth's Countdown to Extinction (1992) contains the mos
 
 - Pearl Masters Kit (drums)
 - Paiste 2002 Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Core Techniques:** [Swing Groove](https://metalforge.io/techniques/swing-groove), [Hi Hat Control](https://metalforge.io/techniques/hi-hat-control), [Groove Drumming](https://metalforge.io/techniques/groove-drumming)
 
@@ -195,4 +189,4 @@ Nick Menza's style is defined by precision, timing, and genre-defining grooves. 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-03 · Source: [MetalForge.io](https://metalforge.io)*

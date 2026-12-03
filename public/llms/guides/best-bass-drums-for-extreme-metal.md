@@ -68,7 +68,7 @@ Pearl's custom Masterworks shell program allows precise tuning for fast rebound,
 - **Best for:** Drummers spanning multiple extreme metal styles
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Death / Testament / Dethklok; 22"x18" bass drum across four decades of extreme metal
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — ex-Death / ex-Testament / Dethklok; 22"x18" bass drum across four decades of extreme metal
 
 The maple/mahogany hybrid shell delivers the tonal clarity and projection Hoglan's metronomic playing demands, proven across thrash, technical death metal, and progressive metal alike.
 

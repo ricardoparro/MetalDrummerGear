@@ -12,7 +12,7 @@ Metal drummers looking for trashy, explosive accent cymbals for breakdowns, tran
 
 The china cymbal is metal's punctuation mark — a fast, dirty attack and short, aggressive decay built for controlled chaos, unlike a crash's clean ring-out. It cuts through even the densest downtuned guitar wall to accent a breakdown, kick off a fill, or punch through a blast beat transition.
 
-Lars Ulrich has used a 20" Zildjian Z Custom China throughout Metallica's thrash-defining catalog. Dave Lombardo's 18" Paiste China provides the brutal punctuation on Slayer's "Angel of Death." Joey Jordison relied on a Paiste 20" RUDE Wild China for Slipknot's most aggressive Iowa-era material, and Gene Hoglan uses a 20" Sabian AAX China across his work in Death, Testament, and Dethklok.
+Lars Ulrich has used a 20" Zildjian Z Custom China throughout Metallica's thrash-defining catalog. Dave Lombardo's 18" Paiste China provides the brutal punctuation on Slayer's "Angel of Death." Joey Jordison relied on a Paiste 20" RUDE Wild China for Slipknot's most aggressive Iowa-era material, and Gene Hoglan uses a 20" Sabian AAX China across his work in ex-Death, ex-Testament, and Dethklok.
 
 ---
 
@@ -55,7 +55,7 @@ A heavily hammered, unlathed cymbal that produces a raw, trashy explosion unlike
 - **Best for:** Versatility across multiple metal subgenres
 
 **Who uses it:**
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Death / Testament / Dethklok; consistent choice across 20+ bands
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — ex-Death / ex-Testament / Dethklok; consistent choice across 20+ bands
 
 Balances bright cut with real trash, giving it more versatility than darker, rawer china lines while still delivering the explosive attack metal demands.
 

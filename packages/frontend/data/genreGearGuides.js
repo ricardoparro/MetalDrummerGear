@@ -144,7 +144,7 @@ Countless death metal drummers trust the Demon Drive for their most demanding pe
           },
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Fastest recorded feet in death metal" },
-            { name: "Gene Hoglan", band: "Death/Testament", note: "The Atomic Clock" },
+            { name: "Gene Hoglan", band: "ex-Death/ex-Testament", note: "The Atomic Clock" },
             { name: "Flo Mounier", band: "Cryptopsy", note: "Technical death metal pioneer" }
           ],
           verdict: "The industry standard for extreme metal. If you're serious about death metal drumming, this is the pedal to beat.",
@@ -606,7 +606,7 @@ Gene Hoglan of Death and Testament relies on Evans for the focused, powerful ton
             sizes: "6\" to 26\""
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "The Atomic Clock's head of choice" },
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "The Atomic Clock's head of choice" },
             { name: "Matt Greiner", band: "August Burns Red", note: "Progressive metalcore tone" },
             { name: "Chris Adler", band: "ex-Lamb of God", note: "Groove metal precision" }
           ],
@@ -778,7 +778,7 @@ The black coating gives the Onyx a distinctive look that matches its personality
           usedBy: [
             { name: "Modern metal session drummers", band: "Various", note: "Studio go-to for controlled tone" },
             { name: "Joey Jordison", band: "Slipknot", note: "Maximum attack for nu/extreme metal" },
-            { name: "Gene Hoglan", band: "Testament", note: "Controlled, precise attack" }
+            { name: "Gene Hoglan", band: "ex-Testament", note: "Controlled, precise attack" }
           ],
           verdict: "The most controlled Evans head. Perfect for modern metal production and drummers who want zero ring.",
           rating: 4.5,
@@ -4461,7 +4461,7 @@ The G2's natural sustain control also keeps individual hits articulate at extrem
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Evans heads sustaining 240+ BPM blast beats" },
             { name: "Derek Roddy", band: "Hate Eternal / Nile", note: "Evans heads for one-footed blast technique durability" },
-            { name: "Gene Hoglan", band: "Death / Testament", note: "The Atomic Clock's precision head of choice" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "The Atomic Clock's precision head of choice" }
           ],
           verdict: "The proven foundation for extreme metal — durable, consistent, and used by three generations of the genre's fastest drummers.",
           rating: 4.8,
@@ -5899,7 +5899,7 @@ Dave Lombardo and Gene Hoglan are among the thrash drummers who've relied on a S
           },
           usedBy: [
             { name: "Dave Lombardo", band: "Slayer", note: "Various Slayer albums" },
-            { name: "Gene Hoglan", band: "Death/Testament", note: "Classic recordings" },
+            { name: "Gene Hoglan", band: "ex-Death/ex-Testament", note: "Classic recordings" },
             { name: "Countless session drummers", band: "Various", note: "The studio standard" }
           ],
           bestFor: "Classic thrash tone, studio recordings, all-around metal"
@@ -11049,7 +11049,7 @@ George Kollias of Nile — one of the fastest and most technically precise drumm
           },
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Pearl Demon XR — fastest feet in death metal" },
-            { name: "Gene Hoglan", band: "Death / Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" },
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" },
             { name: "Joey Jordison", band: "Slipknot", note: "Pearl Demon Drive — explosive groove and extreme metal precision since 2010" },
             { name: "Anton Johansson", band: "Various", note: "Extreme speed precision" }
           ],
@@ -11326,7 +11326,7 @@ For metal drummers whose technique relies heavily on the heel-toe method or who 
     featuredDrummers: [
       { slug: 'tomas-haake', name: 'Tomas Haake', reason: 'Tama Speed Cobra — the world\'s most precise polyrhythmic kick technique with Meshuggah' },
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Pearl Demon XR — sustaining 240+ BPM death metal extremity with Nile' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision platform across Death and Testament' }
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision platform across his ex-Death and ex-Testament tenures' }
     ],
 
     // FAQ section for SEO
@@ -12700,7 +12700,7 @@ For thrash drummers chasing Hoglan-level speed and precision, the Demon Drive's 
             beater: "Demon Beater (reversible)"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's metronomic precision since 2008" }
+            { name: "Gene Hoglan", band: "ex-Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's metronomic precision since 2008" }
           ],
           verdict: "The thrash speed standard. Gene Hoglan's platform since 2008 for the genre's most metronomically precise double bass work.",
           rating: 4.8,
@@ -12941,7 +12941,7 @@ For thrash drummers who need proven, road-tested speed without stepping up to a 
 
     featuredDrummers: [
       { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Tama Starclassic — pioneering thrash metal\'s double bass drumming style' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision across Testament and Dark Angel since 2008' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision across his 2011-2022 Testament stint and Dark Angel since 2008' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Tama Speed Cobra — Anthrax\'s extremely fast double kick technique' }
     ],
 
@@ -13203,7 +13203,7 @@ Tama's Star-Cast mounting system minimizes shell dampening, letting the shells r
             tomSizes: "10\", 12\" (rack) / 16\" (floor)"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Dark Angel / Testament", note: "Tama equipment for career-defining death metal recordings" }
+            { name: "Gene Hoglan", band: "ex-Death / Dark Angel / ex-Testament", note: "Tama equipment for career-defining death metal recordings" }
           ],
           verdict: "Gene Hoglan's Tama choice — birch/bubinga punch and precision for death metal at its most demanding.",
           rating: 4.7,
@@ -18074,7 +18074,7 @@ For an extreme metal drummer building a first serious touring rig, the Armory pa
             weight: "Medium-heavy"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "Dependable, road-tested hardware across decades of touring" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "Dependable, road-tested hardware across decades of touring" }
           ],
           verdict: "Best budget pick for extreme metal drummers who need real touring reliability now.",
           rating: 4.2,
@@ -20664,7 +20664,7 @@ Paired with Pearl Demon Drive double pedals, the Reference Pure gives extreme me
             configuration: "Single, double-pedal driven"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "22\"x18\" bass drum across four decades of extreme metal" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "22\"x18\" bass drum across four decades of extreme metal" }
           ],
           verdict: "The most versatile pick — proven across death, thrash, and progressive metal alike.",
           rating: 4.6,
@@ -21487,7 +21487,7 @@ Tama's Star-Cast mounting system minimizes shell dampening, letting the shell re
             configuration: "Single, double-pedal driven"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dark Angel", note: "Deep, punchy Birch/Bubinga low end" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dark Angel", note: "Deep, punchy Birch/Bubinga low end" }
           ],
           verdict: "Best for drummers who want maximum low-end punch and aggression.",
           rating: 4.7,
@@ -26962,7 +26962,7 @@ Gene Hoglan uses a 20" Sabian AAX China across his work in Death, Testament, and
             mounting: "Standard or Inverted"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death/Testament/Dethklok", note: "Consistent choice across 20+ bands" }
+            { name: "Gene Hoglan", band: "ex-Death/ex-Testament/Dethklok", note: "Consistent choice across 20+ bands" }
           ],
           verdict: "The versatile all-rounder — bright enough to cut, trashy enough to punctuate.",
           rating: 4.6,
@@ -28635,7 +28635,7 @@ Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across De
             mounting: "Inverted"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death/Testament/Dethklok", note: "Precision punch across 20+ bands and four decades" }
+            { name: "Gene Hoglan", band: "ex-Death/ex-Testament/Dethklok", note: "Precision punch across 20+ bands and four decades" }
           ],
           verdict: "The versatile, battle-proven choice for drummers spanning multiple extreme metal projects.",
           rating: 4.7,
@@ -32785,7 +32785,7 @@ Gene Hoglan uses a 20" Sabian AAX China across his work in Death, Testament, and
             mounting: "Standard or Inverted"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death/Testament/Dethklok", note: "Consistent choice across 20+ bands and four decades" }
+            { name: "Gene Hoglan", band: "ex-Death/ex-Testament/Dethklok", note: "Consistent choice across 20+ bands and four decades" }
           ],
           verdict: "The death metal benchmark — bright enough to cut, trashy enough to punctuate.",
           rating: 4.7,
@@ -35029,7 +35029,7 @@ Gene Hoglan has ridden a 22" Sabian AAX Ride across Death, Testament, and Dethkl
             weight: "Medium"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
           ],
           verdict: "The versatile all-rounder for drummers who don't want to specialize their ride by subgenre.",
           rating: 4.6,
@@ -36329,7 +36329,7 @@ For thrash drummers who want a versatile, proven all-rounder rather than a genre
             weight: "Medium"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
           ],
           verdict: "The versatile all-rounder for thrash drummers who don't want to specialize their ride by subgenre.",
           rating: 4.6,
@@ -37183,7 +37183,7 @@ Hoglan's longevity on this exact setup is itself evidence that the AAX Ride surv
             weight: "Medium"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "22\" AAX Ride — The Atomic Clock's precision punch across four decades" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "22\" AAX Ride — The Atomic Clock's precision punch across four decades" }
           ],
           verdict: "Best versatile, durable ride proven across four decades of extreme metal touring.",
           rating: 4.5,
@@ -38814,7 +38814,7 @@ For death metal drummers who want a versatile, proven all-rounder rather than a 
             weight: "Medium"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "22\" AAX Ride across 20+ bands and four decades" }
           ],
           verdict: "The versatile all-rounder for death metal drummers who don't want to specialize their ride by subgenre.",
           rating: 4.6,
@@ -39001,7 +39001,7 @@ The K Custom Dark Ride's traditional dark finish sits well under distorted guita
     featuredDrummers: [
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Zildjian A Custom Mega Bell Ride for Nile' },
       { slug: 'flo-mounier', name: 'Flo Mounier', reason: 'Sabian HHX Raw Bell Dry Ride for Cryptopsy' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Sabian AAX Ride across Death, Testament, and Dethklok' }
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok' }
     ],
     relatedComparisons: [],
 
@@ -42508,7 +42508,7 @@ Gene Hoglan rides 18" and 20" AAX Crashes across Death, Testament, and Dethklok,
             decay: "Fast, controlled"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "18\" & 20\" AAX Crashes across 20+ bands" },
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "18\" & 20\" AAX Crashes across 20+ bands" },
             { name: "Flo Mounier", band: "Cryptopsy", note: "17\" & 18\" AAX X-Plosion Crashes for technical death metal" }
           ],
           verdict: "The fast, controlled choice for technical death metal's rapid-fire accent demands.",
@@ -46032,7 +46032,7 @@ Hoglan's longevity on this exact setup — across Death, Testament, and Dethklok
             decay: "Fast, explosive"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "18\" AAX X-Plosion Crash — The Atomic Clock's precision punch" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "18\" AAX X-Plosion Crash — The Atomic Clock's precision punch" }
           ],
           verdict: "Best explosive, precision-friendly crash proven across four decades of extreme metal touring.",
           rating: 4.5,
@@ -56014,7 +56014,7 @@ Because it's not tied to any one trigger brand, the DDTI works with whatever you
     ],
     relatedDrummers: [
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Sustains blast beats at 240+ BPM with Nile, the technical benchmark for extreme metal consistency' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Nicknamed "The Atomic Clock" for metronomic precision across Death, Testament, and Dethklok' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Nicknamed "The Atomic Clock" for metronomic precision across ex-Death, ex-Testament, and Dethklok' },
       { slug: 'derek-roddy', name: 'Derek Roddy', reason: 'Earned the nickname "One Take" for recording entire extreme metal drum tracks in a single pass' }
     ],
     relatedComparisons: [],
@@ -60789,7 +60789,7 @@ For thrash drummers chasing Hoglan-level speed and precision, the Demon Drive's 
             weight: "4.5 kg (pair)"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Testament / Dark Angel / Dethklok", note: "Pearl Demon Drive — The Atomic Clock's metronomic precision since 2008" }
+            { name: "Gene Hoglan", band: "ex-Testament / Dark Angel / Dethklok", note: "Pearl Demon Drive — The Atomic Clock's metronomic precision since 2008" }
           ],
           verdict: "The thrash metal pedal for maximum speed and precision. Gene Hoglan's platform since 2008 for metronomic precision at the highest level.",
           rating: 4.8,
@@ -68264,7 +68264,7 @@ The extra 8" depth traded some of the instant crack a shallower shell offers for
             bestFor: "Thunderous power and cutting attack for groove-heavy extreme metal"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dethklok", note: "Tama Gene Hoglan Signature 14\"x8\" Steel — 2008-2018 era setup, not current" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dethklok", note: "Tama Gene Hoglan Signature 14\"x8\" Steel — 2008-2018 era setup, not current" }
           ],
           verdict: "Best for thunderous power over pure speed. Hoglan's unusually deep steel snare anchored extreme metal's groove-heavy side during his 2008-2018 Tama era.",
           rating: 4.5,
@@ -85375,7 +85375,7 @@ The X-Plosion series delivers a faster, more explosive attack than standard AAX 
             series: "AAX X-Plosion"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "14\" AAX X-Plosion Hi-Hats — Atomic Clock precision" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "14\" AAX X-Plosion Hi-Hats — Atomic Clock precision" }
           ],
           verdict: "Best for drummers who want explosive, cutting projection with metronomic reliability.",
           rating: 4.5,
@@ -88151,7 +88151,7 @@ ProMark's select hickory is chosen for consistency across the full length of the
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament / Dark Angel", note: "ProMark Classic Forward 2B — The Atomic Clock's power-precision balance" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dark Angel", note: "ProMark Classic Forward 2B — The Atomic Clock's power-precision balance" }
           ],
           verdict: "Gene Hoglan's power stick. Best for death metal drummers who want maximum impact without sacrificing rhythmic precision.",
           rating: 4.8,
@@ -89914,7 +89914,7 @@ Hoglan's choice underscores that extreme metal's technical demands don't strictl
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "ProMark Classic Forward 2B — dependable balance for metronomic precision" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "ProMark Classic Forward 2B — dependable balance for metronomic precision" }
           ],
           verdict: "The dependable technical pick. Best for extreme metal drummers who want proven reliability over specialized speed geometry.",
           rating: 4.5,
@@ -92476,7 +92476,7 @@ Hoglan's choice underscores that thrash metal's technical demands don't strictly
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", note: "ProMark Classic Forward 2B — dependable balance for metronomic precision" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "ProMark Classic Forward 2B — dependable balance for metronomic precision" }
           ],
           verdict: "The dependable technical pick. Best for thrash drummers who want proven reliability over specialized speed geometry.",
           rating: 4.5,
@@ -92632,7 +92632,7 @@ Benante's signature stick reflects decades spent refining exactly what one of th
     featuredDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Ahead signature — pioneering synthetic stick durability in metal' },
       { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'ProMark Dave Lombardo Signature 2Bx — Slayer\'s double-bass thrash foundation' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'ProMark Classic Forward 2B — Death/Testament metronomic precision' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'ProMark Classic Forward 2B — ex-Death/ex-Testament metronomic precision' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Vic Firth signature — Anthrax\'s \"Big Four\" thrash catalog' }
     ],
     relatedComparisons: [],
@@ -100985,7 +100985,7 @@ For a genre built on precision at extreme tempos, the G2's balance of durability
           },
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Double-ply Evans heads for 240+ BPM blast beat clarity" },
-            { name: "Gene Hoglan", band: "Death / Testament", note: "The Atomic Clock's precise, articulate head of choice" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", note: "The Atomic Clock's precise, articulate head of choice" }
           ],
           verdict: "The genre's most reliable all-around head — durable enough for blast beats, articulate enough for technical death metal.",
           rating: 4.8,
@@ -101458,7 +101458,7 @@ A strong step up from single-ply construction for drummers whose playing style p
             sizes: "6\" to 26\""
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Testament", note: "Durable, articulate double-ply tone for modern thrash metal touring" }
+            { name: "Gene Hoglan", band: "ex-Testament", note: "Durable, articulate double-ply tone for modern thrash metal touring" }
           ],
           verdict: "The best choice for harder-hitting, touring-focused thrash drummers who still want a bright, cutting attack.",
           rating: 4.5,
@@ -101672,7 +101672,7 @@ Works equally well as a resonant head for drummers running a coated batter but w
     ],
     relatedDrummers: [
       { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Classic single-ply Remo tone behind Slayer\'s galloping bass drum patterns' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Durable, articulate double-ply tone across decades of Testament' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Durable, articulate double-ply tone across his 1996-1997 and 2011-2022 Testament stints' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Anthrax\'s explosive, genre-founding thrash metal energy' }
     ],
 
@@ -102744,7 +102744,7 @@ It's a more demanding pedal to learn than a chain drive model, but for extreme s
             footboard: "PowerShifter adjustable"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Dark Angel / Testament", note: "Pearl Demon Drive — The Atomic Clock's consistent, dynamic precision since 2008" }
+            { name: "Gene Hoglan", band: "ex-Death / Dark Angel / ex-Testament", note: "Pearl Demon Drive — The Atomic Clock's consistent, dynamic precision since 2008" }
           ],
           verdict: "Best for drummers who've mastered buried-beater technique and want the most direct, consistent response possible — Gene Hoglan's platform since 2008.",
           rating: 4.6,
@@ -102883,7 +102883,7 @@ For death metal drummers who want the natural give of chain drive combined with 
 
     featuredDrummers: [
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Sustaining 240+ BPM buried-beater blast beats with Nile' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'The Atomic Clock\'s technically precise kick technique across Death and Testament' }
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'The Atomic Clock\'s technically precise kick technique across his ex-Death and ex-Testament tenures' }
     ],
 
     // FAQ section for SEO
@@ -103500,7 +103500,7 @@ Nearly two decades later, the Demon Drive remains an industry standard precisely
             footboard: "PowerShifter adjustable"
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Dark Angel / Testament", note: "Pearl Demon Drive — The Atomic Clock's consistent, dynamic precision since 2008" }
+            { name: "Gene Hoglan", band: "ex-Death / Dark Angel / ex-Testament", note: "Pearl Demon Drive — The Atomic Clock's consistent, dynamic precision since 2008" }
           ],
           verdict: "The thrash-to-extreme-metal bridge pedal. Direct drive speed and precision — Gene Hoglan's platform since 2008.",
           rating: 4.7,
@@ -112210,7 +112210,7 @@ The X-Plosion series delivers a faster, more explosive attack than standard AAX 
             rideRange: "22\""
           },
           usedBy: [
-            { name: "Gene Hoglan", band: "Death / Testament", reason: "AAX X-Plosion hi-hats/crash + AAX Ride — Atomic Clock precision" }
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament", reason: "AAX X-Plosion hi-hats/crash + AAX Ride — Atomic Clock precision" }
           ],
           verdict: "Best for drummers who want explosive, cutting projection with metronomic reliability.",
           rating: 4.5,
@@ -112322,7 +112322,7 @@ The X-Plosion series delivers a faster, more explosive attack than standard AAX 
     relatedDrummers: [
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Zildjian A Custom + A Custom Mega Bell — Nile\'s 240+ BPM technical precision' },
       { slug: 'derek-roddy', name: 'Derek Roddy', reason: 'Meinl Byzance Heavy & Mb20 Heavy — Hate Eternal/Nile\'s touring longevity' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Sabian AAX X-Plosion — Death/Testament\'s Atomic Clock precision' }
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Sabian AAX X-Plosion — ex-Death/ex-Testament\'s Atomic Clock precision' }
     ],
 
     // Featured drummers (issue template)
@@ -112868,7 +112868,7 @@ For death metal, black metal, grindcore, and any extreme metal context where raw
           },
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Sustains 240+ BPM single-stroke patterns — the extreme metal technical benchmark" },
-            { name: "Gene Hoglan", band: "Death / Dark Angel / Testament", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" }
+            { name: "Gene Hoglan", band: "ex-Death / Dark Angel / ex-Testament", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" }
           ],
           verdict: "The technical benchmark across extreme metal. If raw speed and consistency are your priority, this is the pedal to beat.",
           rating: 4.9,
@@ -113273,7 +113273,7 @@ Once your technique has outgrown what chain drive can offer, Pearl's direct-driv
           },
           usedBy: [
             { name: "George Kollias", band: "Nile", note: "Sustains 240+ BPM single-stroke patterns" },
-            { name: "Gene Hoglan", band: "Death / Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" },
+            { name: "Gene Hoglan", band: "ex-Death / ex-Testament / Dark Angel", note: "Pearl Demon Drive — The Atomic Clock's precision instrument since 2008" },
             { name: "Joey Jordison", band: "Slipknot", note: "Pearl Demon Drive — explosive groove and extreme metal precision since 2010" }
           ],
           verdict: "The speed upgrade. Once you know you need maximum sustained speed, this delivers it.",
@@ -113456,7 +113456,7 @@ For a first serious pedal, before you've decided which metal subgenre you'll spe
     relatedDrummers: [
       { slug: 'tomas-haake', name: 'Tomas Haake', reason: 'Tama Speed Cobra — the world\'s most precise polyrhythmic kick technique with Meshuggah' },
       { slug: 'george-kollias', name: 'George Kollias', reason: 'Pearl Demon XR — sustaining 240+ BPM single-stroke patterns with Nile' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision platform across Death and Testament since 2008' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision platform across his ex-Death and ex-Testament tenures, used since 2008' },
       { slug: 'joey-jordison', name: 'Joey Jordison', reason: 'Pearl Demon Drive for Slipknot\'s explosive groove/extreme metal kick since 2010' }
     ],
 

@@ -9,7 +9,7 @@
 
 ## What 'Extreme Metal' Actually Demands From a Bass Drum Pedal
 
-"Extreme metal" spans death, thrash, and black metal — genres with very different riffing styles that all converge on the same non-negotiable pedal requirement: sustained, blast-beat-capable speed that doesn't fall apart over a full set. Whether it's George Kollias sustaining 240+ BPM single-stroke blasts with Nile, Gene Hoglan proving decades of metronomic consistency across Death and Testament, Derek Roddy earning the nickname "One Take" recording extreme-speed material in single passes, or Dave Lombardo laying down the foundational thrash-into-extreme-metal blueprint on "Reign in Blood," the baseline demand is identical: a pedal that responds instantly and identically, blast after blast, riff after riff.
+"Extreme metal" spans death, thrash, and black metal — genres with very different riffing styles that all converge on the same non-negotiable pedal requirement: sustained, blast-beat-capable speed that doesn't fall apart over a full set. Whether it's George Kollias sustaining 240+ BPM single-stroke blasts with Nile, Gene Hoglan proving decades of metronomic consistency across ex-Death and ex-Testament, Derek Roddy earning the nickname "One Take" recording extreme-speed material in single passes, or Dave Lombardo laying down the foundational thrash-into-extreme-metal blueprint on "Reign in Blood," the baseline demand is identical: a pedal that responds instantly and identically, blast after blast, riff after riff.
 
 That baseline is what separates a genuine extreme metal pedal from a general-purpose metal pedal. Lower-tempo genres can get away with heavier springs and softer beaters; extreme metal cannot. You need low-friction bearings, a drive system that doesn't fatigue your ankle at sustained high tempo, and a beater surface that cuts cleanly through a wall of downtuned guitars at 200+ BPM.
 
@@ -96,12 +96,12 @@ The die-cast aluminum frame and stock hard plastic beater have proven themselves
 **Type:** Chain Drive  
 **Rating:** 4.6/5
 
-Gene Hoglan — "The Atomic Clock" — has spent decades across Death, Dark Angel, and Testament proving that consistency beats brute force, and his DW 5000 Turbo delivers exactly that: identical response whether he's laying into a punishing thrash riff or a technical death metal blast passage. The Turbo drive system adds a subtle acceleration through the stroke that gives extra punch without demanding extreme spring tension.
+Gene Hoglan — "The Atomic Clock" — has spent decades across ex-Death, Dark Angel, and ex-Testament proving that consistency beats brute force, and his DW 5000 Turbo delivers exactly that: identical response whether he's laying into a punishing thrash riff or a technical death metal blast passage. The Turbo drive system adds a subtle acceleration through the stroke that gives extra punch without demanding extreme spring tension.
 
 DW's signature smooth, predictable action makes this pedal a genre-agnostic choice — equally at home behind thrash's aggressive midrange and death metal's downtuned low end.
 
 **Pros:**
-- Gene Hoglan's setup — decades of metronomic precision across Death, Dark Angel, and Testament
+- Gene Hoglan's setup — decades of metronomic precision across ex-Death, Dark Angel, and ex-Testament
 - Turbo drive adds impact punch without extreme spring tension
 - American build quality at a mid-pro price point
 - Cast aluminum frame built for touring durability
@@ -112,7 +112,7 @@ DW's signature smooth, predictable action makes this pedal a genre-agnostic choi
 - Less name recognition among newer extreme metal drummers
 
 **Who uses it:**
-- Gene Hoglan (Death / Dark Angel / Testament) — DW hardware — The Atomic Clock's consistent, dynamic precision
+- Gene Hoglan (ex-Death / Dark Angel / ex-Testament) — DW hardware — The Atomic Clock's consistent, dynamic precision
 
 **Verdict:** The Atomic Clock's kind of pedal — consistent and dependable across death, thrash, and everything between.
 

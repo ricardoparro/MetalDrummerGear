@@ -11,7 +11,7 @@
 
 Extreme metal's sustained, 200-280 BPM blast beats put the same durability demands on a splash cymbal that they put on a crash — even though a splash gets struck far less often. A splash's bright, near-instant decay, typically from an 8" to 12" cymbal, can punctuate a fill or mark a tempo shift between blast sections, but only if it's built from the same durable, professional-tier construction that lets extreme metal's crashes survive a full set night after night.
 
-None of extreme metal's most demanding drummers have a widely documented signature splash rig, so this guide extends what's already established about their crash choices. George Kollias of Nile runs over-hammered Zildjian K Custom Dark Crashes for fast attack and extra-fast decay at 240+ BPM — the exact response profile a splash should match. Pete Sandoval of Morbid Angel built his gravity-blast sound around durable Sabian AAX Crashes. Derek Roddy of Hate Eternal and Nile plays hand-hammered Meinl Byzance Brilliant Heavy Hammered Crashes, chosen specifically for long-term touring durability. Gene Hoglan of Death and Testament runs an explosive Sabian AAX X-Plosion Crash that's carried "The Atomic Clock" through four decades of professional touring.
+None of extreme metal's most demanding drummers have a widely documented signature splash rig, so this guide extends what's already established about their crash choices. George Kollias of Nile runs over-hammered Zildjian K Custom Dark Crashes for fast attack and extra-fast decay at 240+ BPM — the exact response profile a splash should match. Pete Sandoval of Morbid Angel built his gravity-blast sound around durable Sabian AAX Crashes. Derek Roddy of Hate Eternal and Nile plays hand-hammered Meinl Byzance Brilliant Heavy Hammered Crashes, chosen specifically for long-term touring durability. Gene Hoglan of ex-Death and ex-Testament runs an explosive Sabian AAX X-Plosion Crash that's carried "The Atomic Clock" through four decades of professional touring.
 
 This guide covers what actually matters when adding a splash to an extreme metal setup — durability, fast attack, and fast decay — with specific recommendations across every budget.
 
@@ -101,7 +101,7 @@ Its dark, controlled voicing cuts through Nile's dense, technical arrangements t
 
 The AAX Splash carries the same durable B20 construction behind Pete Sandoval's and Gene Hoglan's Sabian AAX crash setups, chosen for their ability to survive Sandoval's uniquely punishing gravity-blast technique across decades of touring.
 
-Its bright, explosive attack matches the same immediate punch that's carried Hoglan's "Atomic Clock" precision through Death, Testament, and Dethklok.
+Its bright, explosive attack matches the same immediate punch that's carried Hoglan's "Atomic Clock" precision through ex-Death, ex-Testament, and Dethklok.
 
 **Pros:**
 - Durable B20 construction proven under extreme, repeated-force techniques
@@ -154,7 +154,7 @@ The X-Plosion Splash matches the explosive, immediate punch behind Gene Hoglan's
 Hoglan's longevity on this exact crash voicing is itself evidence the X-Plosion family survives extreme metal's most demanding touring and recording schedules.
 
 **Pros:**
-- Matches Gene Hoglan's proven, four-decade Death/Testament crash voicing
+- Matches Gene Hoglan's proven, four-decade ex-Death/ex-Testament crash voicing
 - Explosive, immediate attack suits metronomically precise technical playing
 - Durable B20 construction built for a demanding professional schedule
 - Strong value relative to signature-tier hand-hammered alternatives

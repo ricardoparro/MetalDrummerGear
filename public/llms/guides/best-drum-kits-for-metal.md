@@ -11,7 +11,7 @@
 
 Whether you play thrash, death, doom, or progressive metal, every metal drum kit has to solve the same core problem: projecting clearly and durably through loud, dense, downtuned guitar arrangements without falling apart under aggressive, high-volume playing. The specific tempo and technique demands shift subgenre to subgenre, but the underlying kit fundamentals — shell material, sizing, hardware quality, and tuning range — stay consistent across the entire genre.
 
-Lars Ulrich's Tama Starclassic Birch has been Metallica's primary kit through the band's most influential recordings, its punchy, focused attack becoming the reference point for what a "metal kit" should sound like. Gene Hoglan, "The Atomic Clock," built his four-decade career across Death, Testament, and Dethklok on DW Collector's Series drums, prized for precision and consistency. George Kollias drives Nile's extreme-tempo death metal on a Pearl Masterworks kit engineered for touring-level durability, while Tomas Haake's Sonor SQ2 Heavy Beech — built around dual 24"x18" bass drums — gives Meshuggah's polyrhythmic riffing its uniquely deep, resonant foundation.
+Lars Ulrich's Tama Starclassic Birch has been Metallica's primary kit through the band's most influential recordings, its punchy, focused attack becoming the reference point for what a "metal kit" should sound like. Gene Hoglan, "The Atomic Clock," built his four-decade career across ex-Death, ex-Testament, and Dethklok on DW Collector's Series drums, prized for precision and consistency. George Kollias drives Nile's extreme-tempo death metal on a Pearl Masterworks kit engineered for touring-level durability, while Tomas Haake's Sonor SQ2 Heavy Beech — built around dual 24"x18" bass drums — gives Meshuggah's polyrhythmic riffing its uniquely deep, resonant foundation.
 
 This guide covers the cross-genre fundamentals that make a drum kit work for metal generally: what shell material to choose, how to size your kit, what hardware actually matters, and which specific models the genre's most influential drummers rely on — from budget-friendly starter kits to the professional rigs used on metal's biggest stages.
 
@@ -103,7 +103,7 @@ Because birch's cutting attack works across nearly every metal subgenre, the Sta
 **Material:** Maple  
 **Rating:** 4.8/5
 
-Gene Hoglan, "The Atomic Clock," built four decades of precision drumming across Death, Dark Angel, Testament, and Dethklok on DW Collector's Series drums — hand-crafted in Oxnard, California with individually selected maple shells. If Lars's Tama Starclassic is metal's accessible standard, DW Collector's represents the genre's most refined, precision-focused option.
+Gene Hoglan, "The Atomic Clock," built four decades of precision drumming across Death, Dark Angel, ex-Testament, and Dethklok on DW Collector's Series drums — hand-crafted in Oxnard, California with individually selected maple shells. If Lars's Tama Starclassic is metal's accessible standard, DW Collector's represents the genre's most refined, precision-focused option.
 
 DW's True-Pitch tensioning and precision bearing edges tune accurately across metal's full range, from doom's low resonance to technical death metal's cutting attack — exactly the versatility a cross-genre metal kit needs.
 
@@ -120,7 +120,7 @@ DW's True-Pitch tensioning and precision bearing edges tune accurately across me
 - Warmer maple character needs tuning to cut like birch
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dethklok) — DW Collector's Series — precision across four decades of metal
+- Gene Hoglan (ex-Death / ex-Testament / Dethklok) — DW Collector's Series — precision across four decades of metal
 
 **Verdict:** The premium cross-genre kit. Gene Hoglan's choice for a reason — versatile enough for any metal subgenre.
 
@@ -349,7 +349,7 @@ Start with a budget kit that teaches real cross-genre fundamentals, and don't ru
 ## Featured Drummers
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich): Tama Starclassic Maple — the definitive cross-genre metal kit
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): DW Collector's Series — precision across Death, Testament, and Dethklok
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): DW Collector's Series — precision across ex-Death, ex-Testament, and Dethklok
 - [George Kollias](https://metalforge.io/drummer/george-kollias): Pearl Masterworks — Nile's extreme-tempo touring precision
 
 ---

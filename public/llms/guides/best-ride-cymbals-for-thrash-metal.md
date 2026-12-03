@@ -158,7 +158,7 @@ Benante's setup shows that thrash drumming rewards a ride with real character an
 **Type:** B20 Bronze, Brilliant  
 **Rating:** 4.6/5
 
-Gene Hoglan has ridden a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades — a single ride that's covered technical death metal, thrash, and satirical extremity with equal authority.
+Gene Hoglan has ridden a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades — a single ride that's covered technical death metal, thrash, and satirical extremity with equal authority.
 
 For thrash drummers who want a versatile, proven all-rounder rather than a genre-specialized cymbal, the AAX Ride balances bright cut with genuine durability across a demanding touring schedule.
 
@@ -174,7 +174,7 @@ For thrash drummers who want a versatile, proven all-rounder rather than a genre
 - Not as loud/explosive as the Reign Power Ride
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dethklok) — 22" AAX Ride across 20+ bands and four decades
+- Gene Hoglan (ex-Death / ex-Testament / Dethklok) — 22" AAX Ride across 20+ bands and four decades
 
 **Verdict:** The versatile all-rounder for thrash drummers who don't want to specialize their ride by subgenre.
 

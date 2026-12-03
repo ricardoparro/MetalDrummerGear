@@ -96,7 +96,7 @@ Lars Ulrich used a Supraphonic on "Master of Puppets," establishing the gold sta
 **Who uses it:**
 - Lars Ulrich (Metallica) — Master of Puppets sessions
 - Dave Lombardo (Slayer) — Various Slayer albums
-- Gene Hoglan (Death/Testament) — Classic recordings
+- Gene Hoglan (ex-Death/ex-Testament) — Classic recordings
 - Countless session drummers (Various) — The studio standard
 
 ### 2. Tama Lars Ulrich Signature LU1465 — Tama

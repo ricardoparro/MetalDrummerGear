@@ -12,7 +12,7 @@ Thrash metal drummers who want to know which drum kits deliver the punch, projec
 
 Thrash metal drumming demands a kit that combines projection, durability, and tonal clarity. The kick drum must cut through dense, down-tuned guitar at 180+ BPM. The snare must crack with authority at any volume. Toms must project clearly during complex fill sequences played at high speed.
 
-Lars Ulrich's Tama Starclassic Birch kit has been his primary Metallica setup through the band's peak years — the birch shells providing the punchy, focused attack that drives "Master of Puppets" and "...And Justice for All." Dave Lombardo's various Tama and Pearl setups gave Slayer the aggressive, precise kick drum attack that made "Reign in Blood" a benchmark. Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series for the precision that makes his playing as reliable as a metronome across his work with Death, Dark Angel, and Testament.
+Lars Ulrich's Tama Starclassic Birch kit has been his primary Metallica setup through the band's peak years — the birch shells providing the punchy, focused attack that drives "Master of Puppets" and "...And Justice for All." Dave Lombardo's various Tama and Pearl setups gave Slayer the aggressive, precise kick drum attack that made "Reign in Blood" a benchmark. Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series for the precision that makes his playing as reliable as a metronome across his work with ex-Death, Dark Angel, and ex-Testament.
 
 ---
 
@@ -141,7 +141,7 @@ See above. The poplar/birch hybrid gives it a slight tonal edge over pure poplar
 Lars Ulrich uses Tama Starclassic Birch drums as his primary Metallica setup. The 100% birch shell construction delivers the punchy, focused attack that cuts through Metallica's dense guitar arrangements. Lars's Tama endorsement made the Starclassic synonymous with professional thrash metal drumming.
 
 **What drum kit does Gene Hoglan use?**
-Gene Hoglan, "The Atomic Clock," uses DW Collector's Series maple drums. The hand-crafted DW shells provide the precision and consistency his metronomic playing demands. His work with Death, Dark Angel, Testament, and many others has been performed on DW equipment.
+Gene Hoglan, "The Atomic Clock," uses DW Collector's Series maple drums. The hand-crafted DW shells provide the precision and consistency his metronomic playing demands. His work with Death, Dark Angel, ex-Testament, and many others has been performed on DW equipment.
 
 **Are birch or maple drums better for thrash metal?**
 Birch is the traditional choice — the focused, punchy attack cuts through dense guitar more effectively than maple's warmer tone. Lars Ulrich's Tama Starclassic Birch exemplifies this. Maple (Gene Hoglan's DW choice) is warmer and more versatile but can still be made very aggressive. Either works; birch is more historically appropriate for classic thrash.

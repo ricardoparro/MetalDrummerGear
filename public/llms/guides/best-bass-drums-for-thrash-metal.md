@@ -11,7 +11,7 @@
 
 Thrash metal's bass drum has one defining job: deliver a tight, fast-decaying low end that stays punchy and articulate under rapid double-bass patterns at 180+ BPM, locking precisely with palm-muted, downpicked riffs. Unlike death metal's pursuit of maximum sub-bass weight, thrash needs a kick that decays quickly enough to keep every stroke distinct even at the fastest gallop and blast-adjacent tempos.
 
-Lars Ulrich's Tama Starclassic Birch kit has been his primary setup through Metallica's peak years — birch's naturally focused, fast-decaying attack drives "Master of Puppets" and "...And Justice for All" without ever turning boomy. Dave Lombardo pioneered the double bass drumming style that defined the genre, running his Pearl kit — his brand through Slayer's "Reign in Blood" era — for the aggressive, precise kick attack that made the record a benchmark. Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series drums for the metronomic precision that makes his playing as reliable as a machine across Testament and Dark Angel.
+Lars Ulrich's Tama Starclassic Birch kit has been his primary setup through Metallica's peak years — birch's naturally focused, fast-decaying attack drives "Master of Puppets" and "...And Justice for All" without ever turning boomy. Dave Lombardo pioneered the double bass drumming style that defined the genre, running his Pearl kit — his brand through Slayer's "Reign in Blood" era — for the aggressive, precise kick attack that made the record a benchmark. Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series drums for the metronomic precision that makes his playing as reliable as a machine across ex-Testament and Dark Angel.
 
 This guide breaks down exactly what makes a bass drum work for thrash metal — shell material, tuning, and head selection — and which specific shells these genre-defining drummers actually play.
 
@@ -103,7 +103,7 @@ That fast-decaying punch keeps every stroke distinct even at thrash's fastest te
 **Material:** Maple, 22"x18"  
 **Rating:** 4.8/5
 
-Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series drums for the metronomic precision that makes his playing as reliable as a machine across Testament and Dark Angel. Hand-crafted in Oxnard, California with individually selected maple shells, it's built to hold tuning through sustained, high-tempo double-bass abuse without drifting.
+Gene Hoglan — "The Atomic Clock" — trusts DW Collector's Series drums for the metronomic precision that makes his playing as reliable as a machine across ex-Testament and Dark Angel. Hand-crafted in Oxnard, California with individually selected maple shells, it's built to hold tuning through sustained, high-tempo double-bass abuse without drifting.
 
 DW's True-Pitch tensioning ensures precise, consistent tuning night after night — critical for a drummer whose entire reputation rests on unshakeable timing and repeatable attack.
 
@@ -120,7 +120,7 @@ DW's True-Pitch tensioning ensures precise, consistent tuning night after night 
 - Maple's warmth is less aggressive than a pure birch shell
 
 **Who uses it:**
-- Gene Hoglan (Testament / Dark Angel) — DW Collector's Series — metronomic precision at thrash tempo
+- Gene Hoglan (ex-Testament / Dark Angel) — DW Collector's Series — metronomic precision at thrash tempo
 
 **Verdict:** The premium precision pick — Gene Hoglan's choice for machine-like reliability at speed.
 
@@ -239,7 +239,7 @@ Thrash metal drummers split their bass drum choice across two proven shell philo
 ## FAQ
 
 **What bass drums do thrash metal drummers use?**
-Lars Ulrich of Metallica plays a Tama Starclassic Birch bass drum, Dave Lombardo of Slayer was on Pearl through Slayer's "Reign in Blood" era before later moving to other brands, and Gene Hoglan of Testament and Dark Angel trusts DW's Collector's Series. All three prioritize a tight, fast-decaying attack over maximum low-end weight.
+Lars Ulrich of Metallica plays a Tama Starclassic Birch bass drum, Dave Lombardo of Slayer was on Pearl through Slayer's "Reign in Blood" era before later moving to other brands, and Gene Hoglan of ex-Testament and Dark Angel trusts DW's Collector's Series. All three prioritize a tight, fast-decaying attack over maximum low-end weight.
 
 **What size bass drum is best for thrash metal?**
 22"x16"-18" is the thrash metal standard — shallower than death metal's deeper shells. Dave Lombardo's Pearl setup runs the shallower 16" depth for an even quicker response, while Lars Ulrich and Gene Hoglan both use 18" for slightly more low-end body.

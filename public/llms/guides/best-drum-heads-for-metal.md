@@ -88,7 +88,7 @@ Gene Hoglan ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) 
 ## Key Drummers Who Use These Heads
 
 - **Lars Ulrich** ([/drummer/lars-ulrich](https://metalforge.io/drummer/lars-ulrich)) — Remo endorser since the mid-1980s; defining metal head tone across Metallica's catalog
-- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Evans endorser; precision head control for Death, Testament, and beyond
+- **Gene Hoglan** ([/drummer/gene-hoglan](https://metalforge.io/drummer/gene-hoglan)) — Evans endorser; precision head control for ex-Death, ex-Testament, and beyond
 - **Tomas Haake** ([/drummer/tomas-haake](https://metalforge.io/drummer/tomas-haake)) — Evans G2 and EC2 for Meshuggah's ultra-controlled attack
 - **Nicko McBrain** ([/drummer/nicko-mcbrain](https://metalforge.io/drummer/nicko-mcbrain)) — Remo endorser; warm, musical tone across Iron Maiden's classic catalog
 - **Mike Mangini** ([/drummer/mike-mangini](https://metalforge.io/drummer/mike-mangini)) — Remo endorser; dynamic control for complex progressive metal

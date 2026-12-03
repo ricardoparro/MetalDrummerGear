@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality surrounding both — puts more sustained abuse on a full cymbal setup than almost any other style of drumming. At 200-280 BPM blast beats, hi-hats, crashes, and rides all get struck thousands of times a set, night after touring night, and have to keep responding accurately long after ordinary cymbals would develop keyholing or lose their voice entirely.
 
-George Kollias of Nile runs a full Zildjian K Custom Dark setup — 14" hi-hats and 17"/19" crashes — paired with a 21" Zildjian A Custom Mega Bell Ride, giving his technical death metal drumming a dark, controlled voicing that stays articulate past 240 BPM. Pete Sandoval of Morbid Angel built his entire cymbal sound around Sabian AAX Stage hi-hats and crashes with a 22" AAX Raw Bell Dry Ride, chosen for their durability under his uniquely punishing gravity-blast technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered hi-hats and crashes with a 22" Byzance Raw Bell Dark Ride, a switch from his earlier Sabian and Paiste setups made specifically for long-term touring durability. Gene Hoglan of Death and Testament runs Sabian AAX X-Plosion hi-hats and crash with a 22" AAX Ride, prized for the explosive, reliable punch that matches his metronomic "Atomic Clock" precision.
+George Kollias of Nile runs a full Zildjian K Custom Dark setup — 14" hi-hats and 17"/19" crashes — paired with a 21" Zildjian A Custom Mega Bell Ride, giving his technical death metal drumming a dark, controlled voicing that stays articulate past 240 BPM. Pete Sandoval of Morbid Angel built his entire cymbal sound around Sabian AAX Stage hi-hats and crashes with a 22" AAX Raw Bell Dry Ride, chosen for their durability under his uniquely punishing gravity-blast technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered hi-hats and crashes with a 22" Byzance Raw Bell Dark Ride, a switch from his earlier Sabian and Paiste setups made specifically for long-term touring durability. Gene Hoglan of ex-Death and ex-Testament runs Sabian AAX X-Plosion hi-hats and crash with a 22" AAX Ride, prized for the explosive, reliable punch that matches his metronomic "Atomic Clock" precision.
 
 This guide breaks down what actually makes a cymbal setup survive extreme metal's demands — durability, fast attack, and consistent response under sustained abuse — and recommends specific setups across every budget, from a first touring-durable pack to the exact cymbals extreme metal's most demanding drummers play.
 
@@ -158,12 +158,12 @@ The heavy-hammered surface distributes stress differently than a machine-finishe
 **Material:** B20 Bronze  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament runs a full Sabian AAX X-Plosion setup — 14" hi-hats, an 18" crash, and a 22" AAX Ride — prized for the punchy, explosive response that matches his metronomic "Atomic Clock" precision.
+Gene Hoglan of ex-Death and ex-Testament runs a full Sabian AAX X-Plosion setup — 14" hi-hats, an 18" crash, and a 22" AAX Ride — prized for the punchy, explosive response that matches his metronomic "Atomic Clock" precision.
 
-The X-Plosion series delivers a faster, more explosive attack than standard AAX Stage cymbals, suited to Hoglan's combination of raw power and machine-tight timing across Death's technical catalog and Testament's thrash-adjacent aggression.
+The X-Plosion series delivers a faster, more explosive attack than standard AAX Stage cymbals, suited to Hoglan's combination of raw power and machine-tight timing across ex-Death's technical catalog and ex-Testament's thrash-adjacent aggression.
 
 **Pros:**
-- Gene Hoglan's proven Death/Testament setup — explosive, metronomically precise response
+- Gene Hoglan's proven ex-Death/ex-Testament setup — explosive, metronomically precise response
 - Faster, more explosive attack than standard AAX Stage
 - Coherent cymbal voice across hi-hats, crash, and ride
 - Reliable B20 bronze construction at mid-pro pricing
@@ -174,7 +174,7 @@ The X-Plosion series delivers a faster, more explosive attack than standard AAX 
 - Mid-tier pricing sits between budget and ultra-premium
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament)
+- Gene Hoglan (ex-Death / ex-Testament)
 
 **Verdict:** Best for drummers who want explosive, cutting projection with metronomic reliability.
 
@@ -278,7 +278,7 @@ Pete Sandoval of Morbid Angel built his cymbal sound around Sabian AAX Stage hi-
 Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered hi-hats and crashes with a 22" Byzance Raw Bell Dark Ride, a switch made from his earlier Sabian and Paiste setups for maximum long-term touring durability.
 
 **What cymbals does Gene Hoglan use?**
-Gene Hoglan of Death and Testament runs a Sabian AAX X-Plosion setup — 14" hi-hats, an 18" crash, and a 22" AAX Ride — prized for the explosive, immediate punch that matches his metronomic 'Atomic Clock' precision.
+Gene Hoglan of ex-Death and ex-Testament runs a Sabian AAX X-Plosion setup — 14" hi-hats, an 18" crash, and a 22" AAX Ride — prized for the explosive, immediate punch that matches his metronomic 'Atomic Clock' precision.
 
 **Why do extreme metal cymbals need to be so durable?**
 Extreme metal's sustained 200-280 BPM blast beats strike a cymbal thousands of times per set. Ordinary cymbals develop keyholing or lose their voice under that abuse — extreme metal's professional standard is thick, B20 bronze construction from lines like Zildjian K Custom, Sabian AAX, or Meinl Byzance, all proven under this kind of sustained, high-velocity striking.
@@ -312,7 +312,7 @@ Don't overlook the budget tier — Zildjian A Series and Sabian AAX Stage both p
 - [George Kollias](https://metalforge.io/drummer/george-kollias) — Zildjian K Custom Dark + A Custom Mega Bell — Nile's 240+ BPM technical precision
 - [Pete Sandoval](https://metalforge.io/drummer/pete-sandoval) — Sabian AAX Stage + Raw Bell Dry Ride — Morbid Angel's gravity-blast durability
 - [Derek Roddy](https://metalforge.io/drummer/derek-roddy) — Meinl Byzance Brilliant Heavy Hammered — Hate Eternal/Nile's touring longevity
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Sabian AAX X-Plosion — Death/Testament's Atomic Clock precision
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Sabian AAX X-Plosion — ex-Death/ex-Testament's Atomic Clock precision
 
 ## Featured Drummers
 

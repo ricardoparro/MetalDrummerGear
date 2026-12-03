@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality that surrounds them — places durability demands on a crash cymbal that few other genres match. At 200-280 BPM sustained blast beats, a crash gets struck thousands of times a set, night after touring night, and has to keep responding accurately and sounding consistent long after ordinary cymbals would develop keyholing or lose their voice.
 
-George Kollias of Nile runs Zildjian K Custom Dark Crashes in the 17"-19" range, over-hammered for a quick, bright attack and extra-fast decay that keeps pace with blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around Sabian AAX Stage and Studio Crashes in the 16"-18" range, chosen for their durability under his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered Crashes, a switch from his earlier Sabian and Paiste setups that gives his one-footed blast technique a hand-hammered surface built to hold up over time. Gene Hoglan of Death and Testament runs an 18" Sabian AAX X-Plosion Crash, prized for the explosive, immediate punch it delivers under his metronomic "Atomic Clock" precision.
+George Kollias of Nile runs Zildjian K Custom Dark Crashes in the 17"-19" range, over-hammered for a quick, bright attack and extra-fast decay that keeps pace with blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around Sabian AAX Stage and Studio Crashes in the 16"-18" range, chosen for their durability under his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered Crashes, a switch from his earlier Sabian and Paiste setups that gives his one-footed blast technique a hand-hammered surface built to hold up over time. Gene Hoglan of ex-Death and ex-Testament runs an 18" Sabian AAX X-Plosion Crash, prized for the explosive, immediate punch it delivers under his metronomic "Atomic Clock" precision.
 
 This guide breaks down what actually makes a crash survive extreme metal's demands — durability, fast attack, and consistent response under sustained abuse — and recommends specific models across every budget, from a first touring-durable crash to the exact cymbals extreme metal's most demanding drummers play.
 
@@ -158,12 +158,12 @@ Roddy's move to a hand-hammered B20 line at this weight shows that even a drumme
 **Type:** B20 Bronze  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament runs an 18" Sabian AAX X-Plosion Crash within a setup that's carried "The Atomic Clock" through four decades of extreme, technical, and thrash metal at the highest professional level. The X-Plosion's explosive, immediate punch matches Hoglan's metronomic precision without demanding a slow build-up.
+Gene Hoglan of ex-Death and ex-Testament runs an 18" Sabian AAX X-Plosion Crash within a setup that's carried "The Atomic Clock" through four decades of extreme, technical, and thrash metal at the highest professional level. The X-Plosion's explosive, immediate punch matches Hoglan's metronomic precision without demanding a slow build-up.
 
-Hoglan's longevity on this exact setup — across Death, Testament, and Dethklok — is itself evidence that the X-Plosion Crash survives extreme metal's most demanding touring and recording schedules.
+Hoglan's longevity on this exact setup — across ex-Death, ex-Testament, and Dethklok — is itself evidence that the X-Plosion Crash survives extreme metal's most demanding touring and recording schedules.
 
 **Pros:**
-- Gene Hoglan's proven Death/Testament setup — four decades of extreme metal touring
+- Gene Hoglan's proven ex-Death/ex-Testament setup — four decades of extreme metal touring
 - Explosive, immediate attack suits metronomically precise technical playing
 - Durable B20 construction built for a demanding professional schedule
 - Strong value relative to signature-tier hand-hammered alternatives
@@ -174,7 +174,7 @@ Hoglan's longevity on this exact setup — across Death, Testament, and Dethklok
 - Best paired with a second crash for tonal variety
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — 18" AAX X-Plosion Crash — The Atomic Clock's precision punch
+- Gene Hoglan (ex-Death / ex-Testament) — 18" AAX X-Plosion Crash — The Atomic Clock's precision punch
 
 **Verdict:** Best explosive, precision-friendly crash proven across four decades of extreme metal touring.
 
@@ -279,7 +279,7 @@ Pete Sandoval of Morbid Angel plays Sabian AAX Stage and Studio Crashes in the 1
 Derek Roddy of Hate Eternal and Nile currently plays Meinl Byzance Brilliant Heavy Hammered Crashes, a shift from his earlier Sabian and Paiste endorsements that reflects his search for maximum long-term touring durability under one-footed blast technique.
 
 **What crash cymbal does Gene Hoglan use?**
-Gene Hoglan of Death and Testament runs an 18" Sabian AAX X-Plosion Crash, delivering the explosive, immediate punch that matches his metronomic "Atomic Clock" precision.
+Gene Hoglan of ex-Death and ex-Testament runs an 18" Sabian AAX X-Plosion Crash, delivering the explosive, immediate punch that matches his metronomic "Atomic Clock" precision.
 
 **Why do extreme metal drummers need more durable crash cymbals than other metal genres?**
 Extreme metal's sustained blast beats — often at 200-280 BPM for entire songs — put far more cumulative stress on a crash than groove or thrash metal's more moderate tempos. Techniques like Pete Sandoval's gravity blast and Derek Roddy's one-footed blast concentrate enormous repeated force, causing standard-construction crashes to lose their voicing or develop keyholing prematurely.

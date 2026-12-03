@@ -11,7 +11,7 @@
 
 Extreme metal — the blast-beat-driven world of death metal, black metal, and their most brutal offshoots — pushes a china cymbal harder than any other subgenre. At 240+ BPM, a china isn't a rare punctuation mark; it's a recurring accent hammered relentlessly, and it needs to survive that abuse night after night while still cutting through a wall of blast beats and downtuned guitars.
 
-George Kollias's Zildjian K Custom Dark setup with Nile has been battle-tested across 240+ BPM blast beat passages that would destroy a less durable cymbal, while Pete Sandoval's Sabian setup — developed as one of the pioneers of the gravity blast technique with Morbid Angel — demanded a china that could keep pace with a fundamentally new approach to extreme-speed drumming. Derek Roddy's Meinl Byzance Brilliant Heavy Hammered setup reflects his one-footed blast beat technique's unique durability demands, and Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across Death, Testament, and Dethklok for precision punch that holds up across decades of extreme playing.
+George Kollias's Zildjian K Custom Dark setup with Nile has been battle-tested across 240+ BPM blast beat passages that would destroy a less durable cymbal, while Pete Sandoval's Sabian setup — developed as one of the pioneers of the gravity blast technique with Morbid Angel — demanded a china that could keep pace with a fundamentally new approach to extreme-speed drumming. Derek Roddy's Meinl Byzance Brilliant Heavy Hammered setup reflects his one-footed blast beat technique's unique durability demands, and Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across ex-Death, ex-Testament, and Dethklok for precision punch that holds up across decades of extreme playing.
 
 This guide covers what actually matters for an extreme metal china: durability, cut, and response at extreme tempos, along with specific model recommendations across every budget.
 
@@ -104,7 +104,7 @@ George Kollias's Zildjian K Custom Dark setup with Nile has been battle-tested a
 
 The AAX X-Plosion China delivers an immediate, explosive attack tuned for maximum cut at extreme tempos, with a bright voice that punches through a wall of blast beats without getting lost in the mix.
 
-Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across Death, Testament, and Dethklok for the kind of precision punch that holds up whether he's tracking a technical death metal record or touring a stadium stage.
+Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across ex-Death, ex-Testament, and Dethklok for the kind of precision punch that holds up whether he's tracking a technical death metal record or touring a stadium stage.
 
 **Pros:**
 - Immediate, explosive attack built for extreme tempos
@@ -118,7 +118,7 @@ Gene Hoglan — "The Atomic Clock" — has relied on Sabian AAX chinas across De
 - 20" size adds weight to touring setups
 
 **Who uses it:**
-- Gene Hoglan (Death/Testament/Dethklok) — Precision punch across 20+ bands and four decades
+- Gene Hoglan (ex-Death/ex-Testament/Dethklok) — Precision punch across 20+ bands and four decades
 
 **Verdict:** The versatile, battle-proven choice for drummers spanning multiple extreme metal projects.
 

@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality surrounding them — puts more sustained abuse on a hi-hat's foot-chick mechanism than almost any other style of drumming. At 200-280 BPM blast beats, the hi-hat gets slammed shut thousands of times a set, and a pair that loses its chick definition or develops keyholing mid-song turns a tight blast pattern into an audible mess.
 
-George Kollias of Nile runs 14" Zildjian K Custom Dark Hi-Hats, chosen for their dark, controlled voicing and quick foot-chick response that keeps pace with his sustained 240+ BPM blast beats. Pete Sandoval of Morbid Angel built his hi-hat sound around Sabian AAX Stage Hi-Hats, the same durable Sabian line that anchors his crash setup, engineered to survive his uniquely punishing gravity-blast technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered Hi-Hats, matching the hand-hammered crash surface he switched to for maximum long-term touring durability under his one-footed blast technique. Gene Hoglan of Death and Testament runs Sabian AAX X-Plosion Hi-Hats, prized for the explosive, immediate chick that matches his metronomic "Atomic Clock" precision.
+George Kollias of Nile runs 14" Zildjian K Custom Dark Hi-Hats, chosen for their dark, controlled voicing and quick foot-chick response that keeps pace with his sustained 240+ BPM blast beats. Pete Sandoval of Morbid Angel built his hi-hat sound around Sabian AAX Stage Hi-Hats, the same durable Sabian line that anchors his crash setup, engineered to survive his uniquely punishing gravity-blast technique. Derek Roddy of Hate Eternal and Nile plays Meinl Byzance Brilliant Heavy Hammered Hi-Hats, matching the hand-hammered crash surface he switched to for maximum long-term touring durability under his one-footed blast technique. Gene Hoglan of ex-Death and ex-Testament runs Sabian AAX X-Plosion Hi-Hats, prized for the explosive, immediate chick that matches his metronomic "Atomic Clock" precision.
 
 This guide breaks down what actually makes a hi-hat survive extreme metal's demands — foot-chick durability, fast response, and consistent voicing under sustained abuse — and recommends specific models across every budget, from a first touring-durable pair to the exact hi-hats these four drummers play.
 
@@ -158,12 +158,12 @@ The heavy-hammered surface distributes stress differently than a machine-finishe
 **Material:** B20 Bronze  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament runs Sabian AAX X-Plosion Hi-Hats, the same explosive, immediate line as his 18" X-Plosion crash, prized for the punchy, cutting response that matches his metronomic "Atomic Clock" precision.
+Gene Hoglan of ex-Death and ex-Testament runs Sabian AAX X-Plosion Hi-Hats, the same explosive, immediate line as his 18" X-Plosion crash, prized for the punchy, cutting response that matches his metronomic "Atomic Clock" precision.
 
-The X-Plosion series delivers a faster, more explosive attack than standard AAX Stage hi-hats, suited to Hoglan's combination of raw power and machine-tight timing across Death's technical catalog and Testament's thrash-adjacent aggression.
+The X-Plosion series delivers a faster, more explosive attack than standard AAX Stage hi-hats, suited to Hoglan's combination of raw power and machine-tight timing across ex-Death's technical catalog and ex-Testament's thrash-adjacent aggression.
 
 **Pros:**
-- Gene Hoglan's proven Death/Testament setup — explosive, metronomically precise foot-chick response
+- Gene Hoglan's proven ex-Death/ex-Testament setup — explosive, metronomically precise foot-chick response
 - Faster, more explosive attack than standard AAX Stage
 - Matches his X-Plosion crash for a coherent cymbal voice
 - Reliable B20 bronze construction
@@ -174,7 +174,7 @@ The X-Plosion series delivers a faster, more explosive attack than standard AAX 
 - Mid-tier pricing sits between budget and ultra-premium
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — 14" AAX X-Plosion Hi-Hats — Atomic Clock precision
+- Gene Hoglan (ex-Death / ex-Testament) — 14" AAX X-Plosion Hi-Hats — Atomic Clock precision
 
 **Verdict:** Best for drummers who want explosive, cutting projection with metronomic reliability.
 
@@ -263,7 +263,7 @@ Extreme metal's hi-hat choices split into two proven camps, defined by the genre
 ## FAQ
 
 **What hi-hats are used in extreme metal?**
-George Kollias of Nile plays 14" Zildjian K Custom Dark Hi-Hats for controlled, low-sustain response at 240+ BPM. Pete Sandoval of Morbid Angel and Gene Hoglan of Death/Testament both play Sabian AAX (Stage and X-Plosion respectively) for durable, cutting response. Derek Roddy of Hate Eternal/Nile plays Meinl Byzance Brilliant Heavy Hammered Hi-Hats.
+George Kollias of Nile plays 14" Zildjian K Custom Dark Hi-Hats for controlled, low-sustain response at 240+ BPM. Pete Sandoval of Morbid Angel and Gene Hoglan of ex-Death/ex-Testament both play Sabian AAX (Stage and X-Plosion respectively) for durable, cutting response. Derek Roddy of Hate Eternal/Nile plays Meinl Byzance Brilliant Heavy Hammered Hi-Hats.
 
 **What hi-hats does George Kollias use?**
 George Kollias of Nile plays 14" Zildjian K Custom Dark Hi-Hats, part of his broader K Custom Dark cymbal setup, chosen for the dark, controlled voicing and fast foot-chick response his sustained 240+ BPM blast beats demand.

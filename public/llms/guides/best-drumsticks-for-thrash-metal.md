@@ -11,7 +11,7 @@
 
 Thrash metal built its sound on sustained fast tempos, relentless downpicked riffing, and double-bass patterns that don't let up for a full set — and across decades of marathon world tours, that demand has worn out more sticks than almost any other metal subgenre. Thrash rewards a stick that's durable enough to survive night after night of full-force playing at speed, with enough medium weight to drive real authority into the genre's aggressive, riff-locked accents.
 
-Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays a standard Vic Firth American Classic 5B, a dependable medium-weight stick that has carried him from Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across Death, Testament, and Dark Angel, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
+Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays a standard Vic Firth American Classic 5B, a dependable medium-weight stick that has carried him from Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across ex-Death, ex-Testament, and Dark Angel, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
 
 This guide covers what actually makes a stick work for thrash metal's speed-and-durability demands, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -130,7 +130,7 @@ Lombardo's decades-long loyalty to a standard 5B shows thrash metal's speed and 
 **Material:** American Hickory  
 **Rating:** 4.5/5
 
-Gene Hoglan of Death and Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules that span thrash, death, and progressive metal. Without any specialized geometry, the 5B delivers the dependable, repeatable response Hoglan's precision-first playing demands.
+Gene Hoglan of ex-Death and ex-Testament, nicknamed "The Atomic Clock" for his metronomic precision, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules that span thrash, death, and progressive metal. Without any specialized geometry, the 5B delivers the dependable, repeatable response Hoglan's precision-first playing demands.
 
 Hoglan's choice underscores that thrash metal's technical demands don't strictly require a boutique signature model — a well-chosen standard size can carry a drummer through decades of the genre's most demanding professional work.
 
@@ -146,7 +146,7 @@ Hoglan's choice underscores that thrash metal's technical demands don't strictly
 - Less rebound-tuned than a dedicated speed-oriented signature model
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament) — Vater 5B Wood Tip — dependable balance for metronomic precision
+- Gene Hoglan (ex-Death / ex-Testament) — Vater 5B Wood Tip — dependable balance for metronomic precision
 
 **Verdict:** The dependable technical pick. Best for thrash drummers who want proven reliability over specialized speed geometry.
 
@@ -277,7 +277,7 @@ Dave Lombardo, the original Slayer drummer, plays a standard Vic Firth American 
 A medium-weight 5B diameter with dependable, consistent rebound works best for thrash's sustained fast tempos. Dave Lombardo's and Gene Hoglan's standard 5B picks are both proven across decades of exactly this demand, while Lars Ulrich's synthetic Ahead signature adds maximum durability.
 
 **What drumsticks does Gene Hoglan use?**
-Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision, plays a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules spanning Death, Testament, and Dark Angel.
+Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision, plays a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules spanning ex-Death, ex-Testament, and Dark Angel.
 
 **Do thrash metal drummers need a more durable stick than other metal genres?**
 Often, yes, especially across marathon touring schedules. Lars Ulrich adopted Ahead's synthetic aluminum-core construction specifically because standard wood sticks broke too fast under his full-force technique — though Dave Lombardo and Gene Hoglan have both proven a standard wood 5B holds up fine for most drummers.
@@ -312,7 +312,7 @@ For most thrash metal drummers, start with a standard Vic Firth or Vater 5B to f
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich): Ahead signature — pioneering synthetic stick durability in metal
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Vic Firth American Classic 5B — Slayer's double-bass thrash foundation
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): ProMark Classic Forward 2B — Death/Testament metronomic precision
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): ProMark Classic Forward 2B — ex-Death/ex-Testament metronomic precision
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Vic Firth signature — Anthrax's "Big Four" thrash catalog
 
 ---

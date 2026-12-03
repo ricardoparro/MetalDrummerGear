@@ -11,7 +11,7 @@
 
 Extreme metal — death metal, technical death metal, and the grindcore-adjacent brutality that surrounds them — places durability and speed demands on a snare drum that few other genres match. At 200-280 BPM sustained blast beats, a snare gets struck thousands of times a set, night after touring night, and has to keep firing instantly on every stroke long after ordinary snares would lose sensitivity or crack under the repeated impact.
 
-George Kollias of Nile plays a Pearl George Kollias Signature 14"x6.5" brass snare, relying on its cutting articulation to slice through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around a ddrum Dios 14"x6.5" maple snare, chosen for the warm, controlled response that survives his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays a DW Collector's 14"x6.5" bronze snare, prized for the crack and durability that hold up across his "One Take" recording sessions and relentless touring schedule. Gene Hoglan of Death and Testament plays a Tama Gene Hoglan Signature 14"x8" steel snare, an exceptionally deep shell built for the thunderous power and cutting attack his metronomic "Atomic Clock" precision demands.
+George Kollias of Nile plays a Pearl George Kollias Signature 14"x6.5" brass snare, relying on its cutting articulation to slice through Nile's densely layered technical death metal even while sustaining blast beats past 240 BPM. Pete Sandoval of Morbid Angel built his gravity-blast sound around a ddrum Dios 14"x6.5" maple snare, chosen for the warm, controlled response that survives his uniquely punishing technique. Derek Roddy of Hate Eternal and Nile plays a DW Collector's 14"x6.5" bronze snare, prized for the crack and durability that hold up across his "One Take" recording sessions and relentless touring schedule. Gene Hoglan of ex-Death and ex-Testament plays a Tama Gene Hoglan Signature 14"x8" steel snare, an exceptionally deep shell built for the thunderous power and cutting attack his metronomic "Atomic Clock" precision demands.
 
 This guide breaks down what actually makes a snare survive extreme metal's demands — durability, fast response, and consistent crack under sustained abuse — and recommends specific models across every budget, from a first touring-durable snare to the exact drums extreme metal's most demanding drummers play.
 
@@ -132,7 +132,7 @@ Paired with Meinl Byzance cymbals and an Axis double pedal, the Collector's snar
 **Material:** Steel  
 **Rating:** 4.5/5
 
-Gene Hoglan's Tama Gene Hoglan Signature 14"x8" steel snare is an unusually deep shell built for thunderous power and cutting attack. "The Atomic Clock" needs a snare that projects with authority across Death, Testament, and Dethklok's varied extreme metal styles, from blast beats to grooving mid-tempo sections.
+Gene Hoglan's Tama Gene Hoglan Signature 14"x8" steel snare is an unusually deep shell built for thunderous power and cutting attack. "The Atomic Clock" needs a snare that projects with authority across ex-Death, ex-Testament, and Dethklok's varied extreme metal styles, from blast beats to grooving mid-tempo sections.
 
 The extra 8" depth trades some of the instant crack a shallower shell offers for low-end weight that anchors Hoglan's metronomic precision, giving his snare hits a thunderous quality distinct from the faster, shallower snares favored elsewhere in extreme metal.
 
@@ -149,7 +149,7 @@ The extra 8" depth trades some of the instant crack a shallower shell offers for
 - Signature pricing versus standard steel snares
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dethklok) — Tama Gene Hoglan Signature 14"x8" Steel — current setup
+- Gene Hoglan (ex-Death / ex-Testament / Dethklok) — Tama Gene Hoglan Signature 14"x8" Steel — current setup
 
 **Verdict:** Best for thunderous power over pure speed. Hoglan's unusually deep steel snare anchors extreme metal's groove-heavy side.
 

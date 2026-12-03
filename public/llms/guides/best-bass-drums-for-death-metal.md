@@ -11,7 +11,7 @@
 
 Death metal's bass drum has one job above all others: deliver deep, punchy low-end weight that anchors the genre's downtuned guitars without losing definition at 200+ BPM. Unlike black metal's raw, resonant approach, death metal wants a controlled, tightly muffled attack — every kick stroke needs to articulate clearly even buried inside dense, layered mixes.
 
-George Kollias — among the fastest drummers in extreme metal, sustaining blast beats at 240+ BPM — plays a Pearl Reference Pure 22"x18" bass drum, its thin 6-ply maple shell delivering exceptional sensitivity for Nile's densely layered technical death metal. Flo Mounier of Cryptopsy runs a DW Collector's Series maple bass drum, hand-crafted for the sensitivity and projection his technical patterns demand at sustained 270 BPM. Gene Hoglan — "The Atomic Clock" — built his precision-first low end on Tama's Starclassic Birch/Bubinga across his work with Death, Testament, and Dark Angel. Pete Sandoval of Morbid Angel also relied on Tama equipment at various career stages, adding to the brand's death metal pedigree.
+George Kollias — among the fastest drummers in extreme metal, sustaining blast beats at 240+ BPM — plays a Pearl Reference Pure 22"x18" bass drum, its thin 6-ply maple shell delivering exceptional sensitivity for Nile's densely layered technical death metal. Flo Mounier of Cryptopsy runs a DW Collector's Series maple bass drum, hand-crafted for the sensitivity and projection his technical patterns demand at sustained 270 BPM. Gene Hoglan — "The Atomic Clock" — built his precision-first low end on Tama's Starclassic Birch/Bubinga across his work with ex-Death, ex-Testament, and Dark Angel. Pete Sandoval of Morbid Angel also relied on Tama equipment at various career stages, adding to the brand's death metal pedigree.
 
 This guide breaks down exactly what makes a bass drum work for death metal — shell size, material, and head selection — and which specific shells the genre's most demanding drummers actually play.
 
@@ -105,13 +105,13 @@ That sensitivity matters when Kollias is firing 280 BPM patterns beneath Nile's 
 
 The DW Collector's Series is Flo Mounier's bass drum of choice for Cryptopsy's technically demanding death metal. Hand-crafted in Oxnard, California with individually selected maple shells, it represents American drum manufacturing at its pinnacle — built to handle sustained 270 BPM double bass patterns without losing tonal integrity.
 
-DW's True-Pitch tensioning ensures precise, consistent tuning under heavy use, and the shell's controlled projection lets Mounier's technical patterns cut through Cryptopsy's dense arrangements. Gene Hoglan also relied on DW gear for portions of his career with Death and Testament.
+DW's True-Pitch tensioning ensures precise, consistent tuning under heavy use, and the shell's controlled projection lets Mounier's technical patterns cut through Cryptopsy's dense arrangements. Gene Hoglan also relied on DW gear for portions of his career with ex-Death and ex-Testament.
 
 **Pros:**
 - Flo Mounier's Cryptopsy bass drum — technical death metal at 270 BPM
 - Hand-crafted in USA with individually selected maple shells
 - True-Pitch tensioning for accurate tuning under heavy use
-- Gene Hoglan also used DW gear during his Death/Testament years
+- Gene Hoglan also used DW gear during his ex-Death/ex-Testament years
 - Exceptional build quality for extreme touring conditions
 
 **Cons:**
@@ -121,7 +121,7 @@ DW's True-Pitch tensioning ensures precise, consistent tuning under heavy use, a
 
 **Who uses it:**
 - Flo Mounier (Cryptopsy) — DW Collector's Series — technical death metal at 270 BPM
-- Gene Hoglan (Death / Testament) — DW precision engineering for portions of his career
+- Gene Hoglan (ex-Death / ex-Testament) — DW precision engineering for portions of his career
 
 **Verdict:** The premium technical death metal pick — Flo Mounier's choice for Cryptopsy's most demanding work.
 
@@ -133,7 +133,7 @@ DW's True-Pitch tensioning ensures precise, consistent tuning under heavy use, a
 **Material:** Birch/Bubinga, 22"x18"  
 **Rating:** 4.7/5
 
-Gene Hoglan — "The Atomic Clock" — used Tama equipment extensively throughout his defining work with Death and subsequent career across Testament and Dark Angel. The Starclassic Birch/Bubinga bass drum combines birch's focused punch with bubinga's warmth and low-end weight, producing a deep, aggressive thud that cuts through dense death metal arrangements.
+Gene Hoglan — "The Atomic Clock" — used Tama equipment extensively throughout his defining work with Death and subsequent career across ex-Testament and Dark Angel. The Starclassic Birch/Bubinga bass drum combines birch's focused punch with bubinga's warmth and low-end weight, producing a deep, aggressive thud that cuts through dense death metal arrangements.
 
 Tama's Star-Cast mounting system minimizes shell dampening, letting the shell resonate freely for maximum low-end presence. Pete Sandoval of Morbid Angel also relied on Tama hardware at various career stages, adding to the brand's death metal pedigree.
 
@@ -150,7 +150,7 @@ Tama's Star-Cast mounting system minimizes shell dampening, letting the shell re
 - Heavy for transport
 
 **Who uses it:**
-- Gene Hoglan (Death / Testament / Dark Angel) — Deep, punchy Birch/Bubinga low end
+- Gene Hoglan (ex-Death / ex-Testament / Dark Angel) — Deep, punchy Birch/Bubinga low end
 - Pete Sandoval (Morbid Angel) — Tama hardware at various career stages
 
 **Verdict:** Best for drummers who want maximum low-end punch and aggression.

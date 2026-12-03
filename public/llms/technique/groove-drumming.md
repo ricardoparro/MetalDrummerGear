@@ -37,7 +37,7 @@ Groove metal emerged in the early 1990s as bands like Pantera, Sepultura, and la
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) (Pantera) — The godfather of groove metal
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) (Lamb of God) — Technical groove pioneer
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira) — Heavy groove with environmental themes
-- [Eloy Casagrande](https://metalforge.io/drummer/eloy-casagrande) (Sepultura) — Modern groove metal excellence
+- [Eloy Casagrande](https://metalforge.io/drummer/eloy-casagrande) (Slipknot) — Modern groove metal excellence
 - [Matt Halpern](https://metalforge.io/drummer/matt-halpern) (Periphery) — Djent-style progressive groove
 
 See all [Groove Metal Drumming drummers on MetalForge](https://metalforge.io/technique/groove-drumming/drummers).
@@ -68,7 +68,7 @@ A: Vinnie Paul (Pantera) is among the most cited groove metal drumming drummers,
 A: Start by mastering the fundamentals: Focus on the kick drum - it carries the groove; Practice playing behind the beat for heavy feel; Learn syncopated kick patterns (the "and" of beats). Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use groove metal drumming?**
-A: Some of the most prominent practitioners include Vinnie Paul (Pantera), Chris Adler (Lamb of God), Mario Duplantier (Gojira), Eloy Casagrande (Sepultura). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Vinnie Paul (Pantera), Chris Adler (Lamb of God), Mario Duplantier (Gojira), Eloy Casagrande (Slipknot). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn groove metal drumming?**
 A: Groove Metal Drumming is rated **intermediate** difficulty and typically operates at 90-150 BPM. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -95,4 +95,4 @@ A: Closely related techniques include Double Bass, Odd Time Signatures. Masterin
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-03 · Source: [MetalForge.io](https://metalforge.io)*

@@ -11,7 +11,7 @@
 
 Doom metal strips speed out of the equation entirely, but that doesn't make hardware demands any lighter — if anything, doom's oversized toms, large down-tuned cymbals, and maximum-force, deliberate hits put a different kind of strain on stands than any fast genre does. Without rapid technique to manage, doom kits tend to grow larger — bigger toms for deeper, more resonant fills, bigger cymbals for a heavier wash — and every mount on that oversized kit has to hold real weight steady through hits that land with full, unhurried force.
 
-Brann Dailor of Mastodon builds his progressive sludge-doom fills around a kit substantial enough to need genuinely reinforced tom mounts, since a shifted tom on an oversized kit is far more disruptive than on a compact setup. Danny Carey of Tool anchors his elaborate, doom-adjacent kit on hardware that holds an unusually large array of toms and cymbals in exact position through hour-plus sets. Mario Duplantier of Gojira depends on hardware that can support his crushing, down-tuned tectonic riffing without any drift, and Igor Cavalera of Sepultura has spent decades proving that heavy, deliberate hits demand the same tip-over resistance as fast ones — just applied differently.
+Brann Dailor of Mastodon builds his progressive sludge-doom fills around a kit substantial enough to need genuinely reinforced tom mounts, since a shifted tom on an oversized kit is far more disruptive than on a compact setup. Danny Carey of Tool anchors his elaborate, doom-adjacent kit on hardware that holds an unusually large array of toms and cymbals in exact position through hour-plus sets. Mario Duplantier of Gojira depends on hardware that can support his crushing, down-tuned tectonic riffing without any drift, and Igor Cavalera of Sepultura and Cavalera Conspiracy has spent decades proving that heavy, deliberate hits demand the same tip-over resistance as fast ones — just applied differently.
 
 This guide breaks down what makes hardware genuinely doom-metal-grade, which specific pieces the genre's most respected drummers rely on, and where to spend versus where to save on a large, slow-tuned kit.
 
@@ -166,7 +166,7 @@ The Titan line's memory locks hold cymbal placement precisely through long, sust
 - Bulkier than travel-focused hardware lines
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Tonnage-first hitting force met with maximum tip-over resistance
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Tonnage-first hitting force met with maximum tip-over resistance
 
 **Verdict:** Built to hold large, heavy doom metal cymbals steady under full-weight hits.
 

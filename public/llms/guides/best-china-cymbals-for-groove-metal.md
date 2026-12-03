@@ -68,7 +68,7 @@ Heavier hammering produces a darker, more textured trash with real low-end weigh
 - **Best for:** The genre-pioneering groove metal sound
 
 **Who uses it:**
-- **Igor Cavalera** ([/drummer/igor-cavalera](https://metalforge.io/drummer/igor-cavalera)) — Sepultura; genre-pioneering china accents
+- **Igor Cavalera** ([/drummer/igor-cavalera](https://metalforge.io/drummer/igor-cavalera)) — Sepultura / Cavalera Conspiracy; genre-pioneering china accents
 
 Brings Paiste's classic, slightly darker trash to groove metal's pocket-driven riffing.
 

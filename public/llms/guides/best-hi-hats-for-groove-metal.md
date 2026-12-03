@@ -20,7 +20,7 @@ This guide breaks down hi-hat choices for groove metal — comparing four drumme
 - Vinnie Paul's Sabian AA/AAX hi-hats defined groove metal's founding, cutting articulation
 - Chris Adler's Meinl Byzance Dark hi-hats deliver the drier, more controlled response Lamb of God's syncopated riffs need
 - Shannon Larkin's Sabian AAX Stage Hi-Hats give Godsmack's radio-ready groove rock crisp precision
-- Igor Cavalera's Paiste RUDE hi-hats bring harsh, cutting aggression to Sepultura's tribal groove metal attack
+- Igor Cavalera's Paiste RUDE hi-hats bring harsh, cutting aggression to Sepultura and Cavalera Conspiracy's tribal groove metal attack
 
 ---
 
@@ -40,7 +40,7 @@ Since groove metal relies on fewer, more deliberate hits rather than rapid strok
 
 ### ⚖️ Dry vs Bright Voicing
 
-Igor Cavalera's Paiste RUDE hi-hats favor harsh, cutting weight suited to Sepultura's tribal groove attack, while Chris Adler's Meinl Byzance Dark line favors dry, controlled response for Lamb of God's tighter syncopation. Both philosophies work — the choice depends on how much bite your riffs need.
+Igor Cavalera's Paiste RUDE hi-hats favor harsh, cutting weight suited to Sepultura and Cavalera Conspiracy's tribal groove attack, while Chris Adler's Meinl Byzance Dark line favors dry, controlled response for Lamb of God's tighter syncopation. Both philosophies work — the choice depends on how much bite your riffs need.
 
 **Recommendation:** Harsh, cutting RUDE-style hi-hats for tribal weight; dry Byzance Dark-style hi-hats for tight syncopation
 
@@ -232,7 +232,7 @@ Groove metal's hi-hat choices split across three proven philosophies, defined by
 
 **Paiste RUDE (Igor Cavalera's choice):**
 - Harsh, cutting, raw character
-- Best for: Tribal, down-tuned groove metal in the Sepultura tradition
+- Best for: Tribal, down-tuned groove metal in the Sepultura / Cavalera Conspiracy tradition
 
 **Groove Metal Verdict:** Start with Sabian AA/AAX if you want the classic, founding groove metal hi-hat sound. Choose Meinl Byzance Dark if your riffs demand tight, syncopated control. Choose Paiste RUDE if you want harsh, tribal weight behind down-tuned riffing.
 
@@ -258,7 +258,7 @@ Groove metal's hi-hat choices split across three proven philosophies, defined by
 ## FAQ
 
 **What hi-hats are used in groove metal?**
-Vinnie Paul of Pantera used 14" Sabian AA/AAX Hi-Hats for tight, cutting articulation. Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Meinl Byzance Dark Hi-Hats for dry, controlled precision. Shannon Larkin of Godsmack uses 14" Sabian AAX Stage Hi-Hats for crisp punch. Igor Cavalera of Sepultura uses 14" Paiste RUDE Hi-Hats for harsh, tribal aggression.
+Vinnie Paul of Pantera used 14" Sabian AA/AAX Hi-Hats for tight, cutting articulation. Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Meinl Byzance Dark Hi-Hats for dry, controlled precision. Shannon Larkin of Godsmack uses 14" Sabian AAX Stage Hi-Hats for crisp punch. Igor Cavalera of Sepultura and Cavalera Conspiracy uses 14" Paiste RUDE Hi-Hats for harsh, tribal aggression.
 
 **What hi-hats does Chris Adler use?**
 Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Dark Hi-Hats from the Meinl Byzance Series, part of his broader Byzance Dark cymbal setup. The dry, controlled voicing gave Lamb of God's syncopated riff-locking grooves a cutting edge without excess wash.
@@ -297,14 +297,14 @@ Whatever you choose, prioritize a defined, purposeful chick over flashy features
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX — groove metal's founding, cutting hi-hat voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark — Lamb of God's dry, controlled precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Stage — Godsmack's explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE — Sepultura's tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA/AAX Hi-Hats — groove metal's founding, cutting voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Meinl Byzance Dark Hi-Hats — Lamb of God's dry, controlled precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Stage Hi-Hats — Godsmack's explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura's tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ---
 

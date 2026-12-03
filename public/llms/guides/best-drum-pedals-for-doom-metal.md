@@ -11,14 +11,14 @@
 
 Doom metal inverts almost everything extreme metal usually asks of a bass drum pedal. Instead of chasing 250+ BPM blast beats, doom locks into riffs at a fraction of that tempo, and every kick hit has to land with deliberate, weighted authority rather than rapid-fire precision. That changes the pedal brief entirely: rather than the lightest, fastest-returning cam and footboard combination you can find, doom rewards a pedal that delivers consistent, heavy impact on a single, massive downbeat — with speed reserved for the rare double-kick accent rather than sustained sixteenth notes.
 
-Bill Ward, who invented doom metal's tempo-and-tonnage template with Black Sabbath, doesn't currently have a dedicated MetalForge gear profile — so this guide draws on the closest working analogues from progressive sludge, technical death, and progressive rock lineages that share doom's foundational commitment to weight over speed. Mario Duplantier drives Gojira's dual 22"x18" kicks with a pair of Tama Iron Cobra 900 Power Glide pedals rather than a single double pedal, giving each kick independent, crushing control. Igor Cavalera relies on a Pearl Eliminator double pedal to cut through Sepultura's tribal, down-tuned heaviness. Danny Carey's massive Tool rig runs Tama Iron Cobra pedals for consistent response across one of the largest touring kits in rock, and Brann Dailor pairs his warm Gretsch Signature kit with a DW 5000 Series pedal for Mastodon's more straightforward, riff-locked doom-sludge grooves.
+Bill Ward, who invented doom metal's tempo-and-tonnage template with Black Sabbath, doesn't currently have a dedicated MetalForge gear profile — so this guide draws on the closest working analogues from progressive sludge, technical death, and progressive rock lineages that share doom's foundational commitment to weight over speed. Mario Duplantier drives Gojira's dual 22"x18" kicks with a pair of Tama Iron Cobra 900 Power Glide pedals rather than a single double pedal, giving each kick independent, crushing control. Igor Cavalera relies on a Pearl Eliminator double pedal to cut through Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness. Danny Carey's massive Tool rig runs Tama Iron Cobra pedals for consistent response across one of the largest touring kits in rock, and Brann Dailor pairs his warm Gretsch Signature kit with a DW 5000 Series pedal for Mastodon's more straightforward, riff-locked doom-sludge grooves.
 
 This guide breaks down drive systems, spring tension, and footboard weight for doom-adjacent pedals — comparing single and dual-kick setups across four drummers whose lineages run closest to doom's crushing rhythmic foundation, with recommendations from budget to professional touring rigs.
 
 **Key Points:**
 
 - Mario Duplantier drives Gojira's dual 22"x18" kicks with two independent Tama Iron Cobra 900 Power Glide pedals, not a single double pedal
-- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled response for Sepultura's down-tuned tribal heaviness
+- Igor Cavalera's Pearl Eliminator double pedal delivers reliable, controlled response for Sepultura / Cavalera Conspiracy's down-tuned tribal heaviness
 - Danny Carey's Tama Iron Cobra pedals hold consistent response across Tool's massive, dual-kick touring rig
 - Doom rewards weighted, deliberate response over pure top-end speed — a heavier spring and beater setup often outperforms a lightweight speed pedal
 
@@ -103,7 +103,7 @@ The Power Glide cam trades a bit of raw speed for a smoother, more powerful stro
 **Type:** Chain with Interchangeable Cams  
 **Rating:** 4.5/5
 
-Igor Cavalera's Pearl Eliminator double pedal provides the reliable, controlled response behind Sepultura's punishing, down-tuned "Roots Bloody Roots" era — a parallel philosophy to doom metal's own tonnage-first foundation. The interchangeable cam system lets him dial in more power or more speed depending on whether a passage needs a single crushing hit or a brief tribal-influenced double-kick fill.
+Igor Cavalera's Pearl Eliminator double pedal provides the reliable, controlled response behind Sepultura and Cavalera Conspiracy's punishing, down-tuned "Roots Bloody Roots" era — a parallel philosophy to doom metal's own tonnage-first foundation. The interchangeable cam system lets him dial in more power or more speed depending on whether a passage needs a single crushing hit or a brief tribal-influenced double-kick fill.
 
 For doom-adjacent drummers who want a genuinely capable double pedal without chasing extreme-metal speed specs, the Eliminator Redline delivers Pearl's NiNjA bearing smoothness at a more accessible price than the flagship Demon Drive.
 
@@ -274,7 +274,7 @@ Kick setup splits doom metal's closest working analogues into distinct camps. He
 ## FAQ
 
 **Who are the best doom metal drummers and what pedals do they use?**
-Bill Ward, who invented doom metal's tempo-and-tonnage template with Black Sabbath, doesn't currently have a dedicated MetalForge gear profile. Mario Duplantier of Gojira is the closest working analogue, driving dual 22"x18" kicks with two independent Tama Iron Cobra 900 Power Glide pedals. Igor Cavalera of Sepultura plays a Pearl Eliminator double pedal, and Danny Carey of Tool runs Tama Iron Cobra pedals across his massive touring rig.
+Bill Ward, who invented doom metal's tempo-and-tonnage template with Black Sabbath, doesn't currently have a dedicated MetalForge gear profile. Mario Duplantier of Gojira is the closest working analogue, driving dual 22"x18" kicks with two independent Tama Iron Cobra 900 Power Glide pedals. Igor Cavalera of Sepultura and Cavalera Conspiracy plays a Pearl Eliminator double pedal, and Danny Carey of Tool runs Tama Iron Cobra pedals across his massive touring rig.
 
 **What pedal does Mario Duplantier use?**
 Mario Duplantier of Gojira doesn't use a double pedal at all — he drives the band's two separate 22"x18" bass drums with a pair of independent Tama Iron Cobra 900 Power Glide pedals, giving each kick fully independent tone and timing control for crushing, down-tuned passages on albums like "From Mars to Sirius" and "Magma".
@@ -311,14 +311,14 @@ Budget shouldn't stop you either. A Tama Iron Cobra 600 or DW 3000 Series pedal 
 ## Related Drummers
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator double pedal — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) — Tama Iron Cobra pedals — Tool massive touring rig consistency
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — DW 5000 Series — Mastodon straightforward riff-locked weight
 
 ## Featured Drummers
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Pearl Eliminator double pedal — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Pearl Eliminator double pedal — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 - [Danny Carey](https://metalforge.io/drummer/danny-carey): Sonor Giant Step Twin Effect — Tool massive touring rig consistency
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Tama Speed Cobra — Mastodon straightforward riff-locked weight
 

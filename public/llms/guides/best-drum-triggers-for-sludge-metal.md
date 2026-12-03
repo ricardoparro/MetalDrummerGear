@@ -11,7 +11,7 @@
 
 A drum trigger is a small piezo or optical sensor clipped or mounted directly onto an acoustic drumhead. It converts the physical vibration of a hit into an electronic signal that can drive a sample, reinforce a weak-sounding mic, or feed a click-synced monitor rig — without changing how the acoustic drum feels under the stick or beater. Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression, and its slow, crawling tempos rarely put the kind of speed or consistency pressure on a drummer that makes triggers a live necessity in faster subgenres.
 
-No roster drummer records under a literal "sludge-metal" tag, so this guide features the genre's closest working analogues. Brann Dailor of Mastodon, Igor Cavalera of Sepultura, Shannon Larkin of Godsmack, and Mario Duplantier of Gojira all build sludge-adjacent, riff-locked heaviness primarily on acoustic technique and tuning rather than trigger reinforcement. Where triggers do show up in sludge metal, it's almost always in the studio rather than live — a kick trigger blended in to keep low-end weight consistent against heavily down-tuned, high-gain guitars mixed at extreme volume, not a touring necessity.
+No roster drummer records under a literal "sludge-metal" tag, so this guide features the genre's closest working analogues. Brann Dailor of Mastodon, Igor Cavalera of Sepultura and Cavalera Conspiracy, Shannon Larkin of Godsmack, and Mario Duplantier of Gojira all build sludge-adjacent, riff-locked heaviness primarily on acoustic technique and tuning rather than trigger reinforcement. Where triggers do show up in sludge metal, it's almost always in the studio rather than live — a kick trigger blended in to keep low-end weight consistent against heavily down-tuned, high-gain guitars mixed at extreme volume, not a touring necessity.
 
 This guide covers what actually matters on the rare occasion a sludge metal drummer or engineer reaches for a trigger — studio consistency, preserving a crawling groove's natural weight, and low-end reinforcement — with specific recommendations across every budget.
 
@@ -261,7 +261,7 @@ If you're recording and want more consistent low-end weight against a heavily do
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Fully acoustic, riff-locked heaviness with Mastodon
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tribal-influenced, tonnage-first foundation with Sepultura
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tribal-influenced, tonnage-first foundation with Sepultura / Cavalera Conspiracy
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Slow-building, riff-locked grooves with Godsmack
 
 ---

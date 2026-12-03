@@ -169,7 +169,7 @@ Cavalera's RUDE hi-hats prove doom-adjacent tonnage doesn't require a premium By
 - Not a purpose-built doom setup — a working analogue
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — 14" RUDE Hi-Hats — tribal groove metal aggression
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — 14" RUDE Hi-Hats — tribal groove metal aggression
 
 **Verdict:** Best budget-conscious pro pick. Harsh, trashy, and true to doom's tonnage-first foundation.
 
@@ -261,7 +261,7 @@ Doom metal's hi-hat choices split into two complementary camps, defined by the g
 ## FAQ
 
 **What hi-hats are used in doom metal?**
-Brann Dailor of Mastodon plays 14" Meinl Byzance Dark Hi-Hats for a dry, closed chick with complex overtones. Danny Carey of Tool plays Paiste Signature Hi-Hats for wide dynamic range. Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and A Custom Hi-Hats for low-to-mid pitch weight. Igor Cavalera of Sepultura plays 14" Paiste RUDE Hi-Hats for a harsher, trashier voice.
+Brann Dailor of Mastodon plays 14" Meinl Byzance Dark Hi-Hats for a dry, closed chick with complex overtones. Danny Carey of Tool plays Paiste Signature Hi-Hats for wide dynamic range. Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and A Custom Hi-Hats for low-to-mid pitch weight. Igor Cavalera of Sepultura and Cavalera Conspiracy plays 14" Paiste RUDE Hi-Hats for a harsher, trashier voice.
 
 **Why do doom metal drummers prefer dark hi-hats?**
 Doom metal's slow, riff-locked tempos give every hi-hat stroke room to breathe, rewarding dark, complex overtones over the bright, cutting attack faster metal subgenres need to survive rapid-fire distortion. A bright hi-hat can sound thin against doom's tonnage-first grooves, while a dark, closed hi-hat locks into the pocket without fighting the guitars.
@@ -301,14 +301,14 @@ Whatever you choose, prioritize dark voicing and closed chick control over flash
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Dark 14" Hi-Hats — Mastodon progressive sludge-doom atmosphere
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) — Paiste Signature Hi-Hats — Tool slow-building, doom-adjacent dynamics
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned, tectonic weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Hi-Hats — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Byzance Dark Hi-Hats — Mastodon progressive sludge-doom atmosphere
 - [Danny Carey](https://metalforge.io/drummer/danny-carey): Paiste Signature Hi-Hats — Tool slow-building, doom-adjacent dynamics
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura's tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy's tribal groove metal aggression
 
 ---
 

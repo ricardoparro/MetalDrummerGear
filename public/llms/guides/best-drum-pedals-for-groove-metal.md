@@ -11,7 +11,7 @@
 
 Groove metal inverts death metal's usual pedal priorities. Instead of chasing 250+ BPM blast beats, groove metal locks into syncopated, riff-tight patterns where the bass drum has to land exactly on the pocket — a fraction of a beat early or late and the entire riff falls apart. That changes what you need from a pedal: rather than a pedal tuned purely for maximum top-end speed, groove metal rewards a tight, immediate, highly controllable response that lets you nail syncopated accents with total precision.
 
-Vinnie Paul built groove metal's founding pedal template with Pantera, driving a ddrum double pedal through the thunderous, syncopated double-kick patterns that anchored "Vulgar Display of Power" and "Far Beyond Driven." Chris Adler's Mapex Falcon double pedal gave Lamb of God's New Wave of American Heavy Metal riffs their precise, syncopated crack across "Ashes of the Wake" and "Sacrament." Art Cruz's Trick Pro 1-V double pedal, mounted on Gibraltar hardware, carries that same riff-locking precision into Lamb of God's current era on the self-titled 2020 album and "Omens" (2022). Igor Cavalera's Tama Iron Cobra double pedal drove Sepultura's tribal groove metal transformation on "Chaos A.D." and "Roots," proving that a tight, controllable pedal serves groove's syncopated pocket better than raw speed alone.
+Vinnie Paul built groove metal's founding pedal template with Pantera, driving a ddrum double pedal through the thunderous, syncopated double-kick patterns that anchored "Vulgar Display of Power" and "Far Beyond Driven." Chris Adler's Mapex Falcon double pedal gave Lamb of God's New Wave of American Heavy Metal riffs their precise, syncopated crack across "Ashes of the Wake" and "Sacrament." Art Cruz's Trick Pro 1-V double pedal, mounted on Gibraltar hardware, carries that same riff-locking precision into Lamb of God's current era on the self-titled 2020 album and "Omens" (2022). Igor Cavalera's Tama Iron Cobra double pedal drove Sepultura and Cavalera Conspiracy's tribal groove metal transformation on "Chaos A.D." and "Roots," proving that a tight, controllable pedal serves groove's syncopated pocket better than raw speed alone.
 
 This guide breaks down drive systems, footboard feel, and response tuning for groove metal pedals — comparing four drummers whose setups defined the genre's syncopated, riff-locking foundation, with recommendations from budget to professional touring rigs.
 
@@ -132,7 +132,7 @@ The rock-solid Gibraltar mounting eliminates hardware drift during Lamb of God's
 **Type:** Chain (Power Glide)  
 **Rating:** 4.5/5
 
-Igor Cavalera's Tama Iron Cobra double pedal drove Sepultura's tribal groove metal transformation on "Chaos A.D." (1993) and "Roots" (1996), proving that a tight, controllable chain-drive pedal serves groove's syncopated pocket every bit as well as direct drive. The Power Glide cam delivers a smooth, consistent power curve suited to groove metal's accented downbeats.
+Igor Cavalera's Tama Iron Cobra double pedal drove Sepultura and Cavalera Conspiracy's tribal groove metal transformation on "Chaos A.D." (1993) and "Roots" (1996), proving that a tight, controllable chain-drive pedal serves groove's syncopated pocket every bit as well as direct drive. The Power Glide cam delivers a smooth, consistent power curve suited to groove metal's accented downbeats.
 
 The Iron Cobra's proven reliability across decades of touring makes it a dependable choice for drummers who want groove metal's traditional chain-drive feel without sacrificing precision on syncopated double-kick patterns.
 
@@ -284,7 +284,7 @@ The great debate carries over into groove metal, but with different stakes than 
 
 - **Best Overall:** Mapex Falcon — Chris Adler's Lamb of God setup — unmatched precision and riff-locking response for syncopated groove metal.
 - **Best for Modern Groove Metal:** Trick Pro 1-V — Art Cruz's current Lamb of God setup. V-Cam adjustability and rock-solid Gibraltar mounting.
-- **Best Traditional Feel:** Tama Iron Cobra — Igor Cavalera's Sepultura setup — proven chain-drive reliability for the genre's tribal pocket.
+- **Best Traditional Feel:** Tama Iron Cobra — Igor Cavalera's Sepultura / Cavalera Conspiracy setup — proven chain-drive reliability for the genre's tribal pocket.
 - **Best Budget:** Pearl Eliminator Redline — Interchangeable cams and solid build at an accessible price point for developing drummers.
 
 ---
@@ -332,14 +332,14 @@ Budget shouldn't stop you either. A Pearl Eliminator Redline or entry-level Tama
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — ddrum double pedal — Pantera groove metal founding template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Mapex Falcon direct drive — Lamb of God syncopated riff precision
 - [Art Cruz](https://metalforge.io/drummer/art-cruz) — Trick Pro 1-V — current Lamb of God riff-locking precision
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama Iron Cobra — Sepultura tribal groove metal pocket
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama Iron Cobra — Sepultura / Cavalera Conspiracy tribal groove metal pocket
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): ddrum double pedal — Pantera groove metal founding template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Mapex Falcon direct drive — Lamb of God syncopated riff precision
 - [Art Cruz](https://metalforge.io/drummer/art-cruz): Trick Pro 1-V — current Lamb of God riff-locking precision
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama Iron Cobra — Sepultura tribal groove metal pocket
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama Iron Cobra — Sepultura / Cavalera Conspiracy tribal groove metal pocket
 
 ---
 

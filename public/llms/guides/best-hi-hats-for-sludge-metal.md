@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a hi-hat voice that can hold a warm, controlled chick through slow, crushing grooves while still responding cleanly when the tempo suddenly doubles into hardcore-derived speed. A hi-hat tuned for thrash or death metal's bright cut can sound thin against sludge's tonnage-first riffing, where the hi-hat needs to add weight rather than fight for space against down-tuned guitars.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge — plays 14" Meinl Byzance Dark Hi-Hats, delivering a dry, focused chick with complex, low overtones that lock into Mastodon's crushing, riff-driven grooves. Igor Cavalera of Sepultura brings a harsher, tribal-influenced edge on 14" Paiste RUDE Hi-Hats, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays 14" Sabian AAX Stage Hi-Hats built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and 14" A Custom Hi-Hats for flexible, low-to-mid pitch weight across crushing, down-tuned passages.
+Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge — plays 14" Meinl Byzance Dark Hi-Hats, delivering a dry, focused chick with complex, low overtones that lock into Mastodon's crushing, riff-driven grooves. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on 14" Paiste RUDE Hi-Hats, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays 14" Sabian AAX Stage Hi-Hats built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and 14" A Custom Hi-Hats for flexible, low-to-mid pitch weight across crushing, down-tuned passages.
 
 This guide breaks down what makes a great sludge metal hi-hat — warm voicing, controlled chick response, and tonnage-first weight — and which specific models these four influential drummers rely on, from budget starter pairs to the professional setups behind sludge metal's most crushing records.
 
@@ -113,7 +113,7 @@ Cavalera's RUDE hi-hats prove sludge-adjacent tonnage doesn't require a premium 
 - Not a purpose-built sludge setup — a working analogue
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — 14" RUDE Hi-Hats — tribal, down-tuned sludge-adjacent weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — 14" RUDE Hi-Hats — tribal, down-tuned sludge-adjacent weight
 
 **Verdict:** Best budget-conscious pro pick. Harsh, trashy, and true to sludge's tonnage-first foundation.
 
@@ -261,7 +261,7 @@ Sludge metal's hi-hat choices split into two complementary camps, defined by the
 ## FAQ
 
 **What hi-hats are used in sludge metal?**
-Brann Dailor of Mastodon plays 14" Meinl Byzance Dark Hi-Hats for a dry, closed chick with complex overtones. Igor Cavalera of Sepultura plays 14" Paiste RUDE Hi-Hats for a harsher, trashier voice. Shannon Larkin of Godsmack plays 14" Sabian AAX Stage Hi-Hats for crisp articulation. Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and A Custom Hi-Hats for low-to-mid pitch weight.
+Brann Dailor of Mastodon plays 14" Meinl Byzance Dark Hi-Hats for a dry, closed chick with complex overtones. Igor Cavalera of Sepultura and Cavalera Conspiracy plays 14" Paiste RUDE Hi-Hats for a harsher, trashier voice. Shannon Larkin of Godsmack plays 14" Sabian AAX Stage Hi-Hats for crisp articulation. Mario Duplantier of Gojira pairs 14" Zildjian K Sweet and A Custom Hi-Hats for low-to-mid pitch weight.
 
 **Why do sludge metal drummers prefer warm, dark hi-hats?**
 Sludge metal's slow, riff-locked tempos give every hi-hat stroke room to breathe, rewarding warm, complex overtones over the bright, cutting attack faster metal subgenres need to survive rapid-fire distortion. A bright hi-hat can sound thin against sludge's tonnage-first grooves, while a warm, closed hi-hat locks into the pocket without fighting the down-tuned guitars.
@@ -299,14 +299,14 @@ Whatever you choose, prioritize warm voicing and controlled chick response over 
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Dark 14" Hi-Hats — Mastodon crushing sludge weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Hi-Hats — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned, tectonic weight
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Byzance Dark Hi-Hats — Mastodon crushing sludge weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura's tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned weight
 

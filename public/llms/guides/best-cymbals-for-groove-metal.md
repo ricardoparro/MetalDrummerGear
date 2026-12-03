@@ -20,7 +20,7 @@ This guide breaks down hi-hat, crash, ride, and China choices for groove metal �
 - Vinnie Paul's Sabian AA/AAX setup, including his 18" China, defined groove metal's founding cutting, explosive cymbal voice
 - Chris Adler's Meinl Byzance Dark setup delivers the drier, more controlled response Lamb of God's syncopated riffs need
 - Shannon Larkin's Sabian AAX X-Plosion crashes give Godsmack's radio-ready groove rock its explosive punch
-- Igor Cavalera's Paiste RUDE setup brings harsh, slow-decay aggression to Sepultura's tribal groove metal attack
+- Igor Cavalera's Paiste RUDE setup brings harsh, slow-decay aggression to Sepultura and Cavalera Conspiracy's tribal groove metal attack
 
 ---
 
@@ -52,7 +52,7 @@ Nearly every groove metal cymbal setup includes a China for trashy, aggressive p
 
 ### ⚖️ Slow-Decay Weight vs. Dry Control
 
-Igor Cavalera's Paiste RUDE cymbals favor harsh, slow-decay weight suited to Sepultura's tribal groove attack, while Chris Adler's Meinl Byzance Dark line favors dry, fast-decaying control for Lamb of God's tighter syncopation. Both philosophies work — the choice depends on how much sustain your riffs can absorb.
+Igor Cavalera's Paiste RUDE cymbals favor harsh, slow-decay weight suited to Sepultura and Cavalera Conspiracy's tribal groove attack, while Chris Adler's Meinl Byzance Dark line favors dry, fast-decaying control for Lamb of God's tighter syncopation. Both philosophies work — the choice depends on how much sustain your riffs can absorb.
 
 **Recommendation:** Slow-decay RUDE-style cymbals for tribal weight; dry Byzance Dark-style cymbals for tight syncopation
 
@@ -163,13 +163,13 @@ Larkin's X-Plosion crashes are voiced for exactly the fast-attack, radio-ready p
 
 Igor Cavalera of Sepultura and Cavalera Conspiracy anchors his setup with Paiste RUDE and 2002 Series cymbals: 14" RUDE Hi-Hats for harsh, cutting articulation, 18" and 19" RUDE Crashes for explosive, slow-decay accents, a 22" RUDE Power Ride for heavyweight rhythmic definition, and an 18" 2002 China for tribal punctuation.
 
-Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepultura's transformation from thrash into tribal groove metal on "Chaos A.D." and "Roots Bloody Roots" — proof that groove metal's cymbal voice doesn't have to come from Sabian or Meinl.
+Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepultura and Cavalera Conspiracy's transformation from thrash into tribal groove metal on "Chaos A.D." and "Roots Bloody Roots" — proof that groove metal's cymbal voice doesn't have to come from Sabian or Meinl.
 
 **Pros:**
 - Igor Cavalera's Sepultura/Cavalera Conspiracy setup — harsh, tribal groove aggression
 - RUDE Crashes deliver slow-decay weight suited to down-tuned, tribal riffing
 - 22" Power Ride adds heavyweight rhythmic definition other setups lack
-- Proven across Sepultura's genre-shaping tribal groove metal evolution
+- Proven across Sepultura and Cavalera Conspiracy's genre-shaping tribal groove metal evolution
 - Genuine alternative for drummers outside groove metal's Sabian/Meinl lineage
 
 **Cons:**
@@ -314,14 +314,14 @@ Budget shouldn't stop you either. A Sabian SBR or Meinl HCS set will teach real 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX with 18" China — groove metal's founding, cutting cymbal voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark — Lamb of God syncopated riff-locking precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE/2002 — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE/2002 — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA/AAX with 18" China — groove metal's founding, cutting cymbal voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Meinl Byzance Dark — Lamb of God syncopated riff-locking precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE/2002 — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE/2002 — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ---
 

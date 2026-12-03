@@ -11,7 +11,7 @@
 
 Sludge metal doesn't punish hardware with sheer volume of hits the way blast-beat genres do — it punishes hardware with force. Down-tuned, riff-locked grooves at crushing low tempos mean every crash, every china, and every tom hit lands as a full-weight, deliberate blow rather than a rapid-fire flurry. Hardware that survives thousands of light, fast strikes can still fail outright under sludge's comparatively rare but much harder individual impacts.
 
-Mario Duplantier drives Gojira's tectonic, down-tuned passages on dual 22"x18" bass drums, and the stands anchoring his crash and china cymbals have to absorb full-force hits without the cymbal angle drifting between songs. Brann Dailor's crushing early Mastodon catalog depends on clamps and stands that hold heavy, low-tuned cymbals steady through deliberate, high-impact grooves rather than fast, light patterns. Igor Cavalera brought Sepultura's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real touring abuse, not just studio use. Shannon Larkin's sludge-influenced groove weight with Godsmack has been held together by genuinely heavy-duty stands that don't buckle under hard, deliberate hits.
+Mario Duplantier drives Gojira's tectonic, down-tuned passages on dual 22"x18" bass drums, and the stands anchoring his crash and china cymbals have to absorb full-force hits without the cymbal angle drifting between songs. Brann Dailor's crushing early Mastodon catalog depends on clamps and stands that hold heavy, low-tuned cymbals steady through deliberate, high-impact grooves rather than fast, light patterns. Igor Cavalera brought Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real touring abuse, not just studio use. Shannon Larkin's sludge-influenced groove weight with Godsmack has been held together by genuinely heavy-duty stands that don't buckle under hard, deliberate hits.
 
 This guide breaks down what actually separates hardware that survives sludge metal's crushing individual impacts from stands that merely look heavy-duty, which specific hardware the genre's most influential drummers rely on, and where to spend versus where to save.
 
@@ -125,7 +125,7 @@ For a sludge metal drummer running oversized crash and china cymbals, a rack's o
 **Material:** Double-braced steel  
 **Rating:** 4.6/5
 
-Igor Cavalera brought Sepultura's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real road abuse, and Pearl's Pro Series shares that same touring-grade design philosophy, engineered for drummers who hit hard on a low-tuned, resonant kit.
+Igor Cavalera brought Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real road abuse, and Pearl's Pro Series shares that same touring-grade design philosophy, engineered for drummers who hit hard on a low-tuned, resonant kit.
 
 The line's reinforced tension bolts and secure locks hold up through sludge metal's deliberate, hard-hitting dynamics without the cymbal angles drifting mid-set.
 
@@ -140,7 +140,7 @@ The line's reinforced tension bolts and secure locks hold up through sludge meta
 - Bulkier than travel-focused hardware lines
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Road-tested hardware surviving decades of touring abuse
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Road-tested hardware surviving decades of touring abuse
 
 **Verdict:** Durable, touring-proven hardware for sludge metal's hard-hitting, down-tuned dynamics.
 

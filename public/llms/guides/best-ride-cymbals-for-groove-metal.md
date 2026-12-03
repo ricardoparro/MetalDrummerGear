@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, but the ride still has real work to do: landing with explosive, cutting impact on accented downbeats rather than blending into a wash. Unlike thrash or death metal, where rides are chosen to survive hundreds of rapid strokes per minute, groove metal rides are voiced for maximum impact on fewer, more deliberate hits.
 
-Vinnie Paul built the genre's founding ride template on a 20" Sabian AA Ride, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with a 21" Transition Ride, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura plays a 22" Paiste RUDE Ride for the harsh, slow-decay aggression behind "Roots Bloody Roots."
+Vinnie Paul built the genre's founding ride template on a 20" Sabian AA Ride, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with a 21" Transition Ride, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays a 22" Paiste RUDE Ride for the harsh, slow-decay aggression behind "Roots Bloody Roots."
 
 This guide breaks down what actually makes a ride work for groove metal — explosive impact and cutting power over raw speed — and recommends specific models across every budget, from a first cutting ride to the exact cymbals groove metal's most influential drummers ride.
 
@@ -308,7 +308,7 @@ None of these approaches is more "correct" — all four represent groove metal's
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA Ride — groove metal's founding, cutting ride voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — 21" Transition Ride — Lamb of God syncopated riff-locking precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Ride — Sepultura tribal groove metal aggression
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Ride — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 

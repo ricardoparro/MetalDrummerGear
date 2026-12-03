@@ -161,7 +161,7 @@ For doom-adjacent drummers chasing a heavier, more technical edge, this combinat
 **Material:** CuSn8 Bronze (Raw, Unlathed)  
 **Rating:** 4.4/5
 
-Igor Cavalera's Paiste RUDE setup delivers a harsher, tribal-adjacent edge behind Sepultura's down-tuned groove metal anthems — a parallel philosophy to doom metal's tonnage-first foundation, even from outside the genre's Sabbath-descended lineage. The raw, unlathed surface still favors slow-decay darkness over bright cut.
+Igor Cavalera's Paiste RUDE setup delivers a harsher, tribal-adjacent edge behind Sepultura and Cavalera Conspiracy's down-tuned groove metal anthems — a parallel philosophy to doom metal's tonnage-first foundation, even from outside the genre's Sabbath-descended lineage. The raw, unlathed surface still favors slow-decay darkness over bright cut.
 
 For doom-adjacent drummers whose material blends traditional doom weight with more percussive or tribal elements, Cavalera's RUDE setup — 14" Hi-Hats, 18"-19" Crashes, and a 22" Power Ride — proves a harsher-edged cymbal line can still serve doom's tonnage-first restraint.
 
@@ -313,14 +313,14 @@ Budget shouldn't stop you either. A Zildjian S Family Dark or Sabian XSR Monarch
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Series — Mastodon progressive sludge-doom darkness
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) — Paiste Signature Dry Heavy Ride — Tool atmospheric weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Paiste 2002/602 — Gojira crushing, tectonic weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Series — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Series — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Mb20 & Mb8 Series — Mastodon progressive sludge-doom darkness
 - [Danny Carey](https://metalforge.io/drummer/danny-carey): Paiste Signature Dry Heavy Ride — Tool atmospheric weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Zildjian K/A/Z Custom — Gojira crushing, tectonic weight
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Series — Sepultura tribal, down-tuned heaviness
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Series — Sepultura / Cavalera Conspiracy tribal, down-tuned heaviness
 
 ---
 

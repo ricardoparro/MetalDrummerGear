@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, and the stick choices behind the genre's most influential drummers reflect that: rather than optimizing for blast-beat rebound, groove metal sticks are built to land with explosive, cutting impact on fewer, more deliberate accents. It's a different problem than thrash or death metal's rapid-fire endurance demands.
 
-Vinnie Paul built the genre's founding template on a standard Vic Firth American Classic 5B, delivering the explosive accents that anchored Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), played his own Promark signature stick — an extra-long 5A-diameter model that traded raw mass for added reach and precise control on Lamb of God's syncopated riff-locking grooves. Shannon Larkin of Godsmack plays his own Promark signature stick, built for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack records. Igor Cavalera of Sepultura runs a standard Vic Firth 5B, anchoring the heavier end of groove metal's spectrum for tribal, down-tuned riffing.
+Vinnie Paul built the genre's founding template on a standard Vic Firth American Classic 5B, delivering the explosive accents that anchored Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), played his own Promark signature stick — an extra-long 5A-diameter model that traded raw mass for added reach and precise control on Lamb of God's syncopated riff-locking grooves. Shannon Larkin of Godsmack plays his own Promark signature stick, built for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack records. Igor Cavalera of Sepultura and Cavalera Conspiracy runs a standard Vic Firth 5B, anchoring the heavier end of groove metal's spectrum for tribal, down-tuned riffing.
 
 This guide covers what actually makes a drumstick work for groove metal's deliberate, riff-locked dynamic, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -158,7 +158,7 @@ Larkin's signature stick shows that a well-tuned standard-diameter model can del
 **Material:** American Hickory  
 **Rating:** 4.5/5
 
-Igor Cavalera of Sepultura plays a standard Vic Firth American Classic 5B, anchoring the heavier end of groove metal's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Chaos A.D." and "Roots." Without any specialized geometry, the 5B's raw diameter delivers exactly the weight groove metal's deliberate, riff-locked downbeats reward.
+Igor Cavalera of Sepultura and Cavalera Conspiracy plays a standard Vic Firth American Classic 5B, anchoring the heavier end of groove metal's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Chaos A.D." and "Roots." Without any specialized geometry, the 5B's raw diameter delivers exactly the weight groove metal's deliberate, riff-locked downbeats reward.
 
 Alongside Vinnie Paul, Cavalera's choice reinforces that a standard 5B remains groove metal's most proven way to deliver maximum accent impact.
 
@@ -174,7 +174,7 @@ Alongside Vinnie Paul, Cavalera's choice reinforces that a standard 5B remains g
 - Less precise reach than Chris Adler's extended signature model
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Vic Firth American Classic 5B — tribal, down-tuned groove weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Vic Firth American Classic 5B — tribal, down-tuned groove weight
 
 **Verdict:** The tribal-groove pick. Best for drummers chasing raw, down-tuned accent weight without signature pricing.
 
@@ -308,14 +308,14 @@ One overlooked factor: groove metal's deliberate pacing means a stick's per-hit 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Vic Firth American Classic 5B — groove metal's founding explosive template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Promark TX5AXW signature — Lamb of God's syncopated riff-locking precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — Godsmack's explosive, radio-ready punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Vic Firth American Classic 5B — Sepultura's tribal, down-tuned groove weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tribal, down-tuned groove weight
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Vic Firth American Classic 5B — Pantera's founding groove metal template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Promark TX5AXW Signature — Lamb of God's syncopated precision
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark Signature — Godsmack's multi-platinum groove punch
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura's tribal groove weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tribal groove weight
 
 ---
 

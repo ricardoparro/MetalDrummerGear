@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a cymbal voice fundamentally different from thrash or death metal's bright, cutting wash. Where speed-driven subgenres need cymbals that cut through fast picking, sludge's slow, crushing grooves reward warm, weighted tone that adds tonnage, punctuated by sudden bursts of hardcore-derived speed that still need real articulation.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge — plays Meinl Byzance Series cymbals (14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, a 21" Ghost Ride, and an 18" Extra Dry China) whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura brings a harsher, tribal-influenced edge on Paiste RUDE & 2002 Series cymbals, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays Sabian AAX & HHX Series cymbals built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a sprawling Zildjian setup, giving crushing, down-tuned passages their tectonic body.
+Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge — plays Meinl Byzance Series cymbals (14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, a 21" Ghost Ride, and an 18" Extra Dry China) whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on Paiste RUDE & 2002 Series cymbals, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays Sabian AAX & HHX Series cymbals built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a sprawling Zildjian setup, giving crushing, down-tuned passages their tectonic body.
 
 This guide breaks down hi-hat, crash, ride, and china choices for sludge metal cymbals — comparing warm, weighted tone across four drummers whose lineages share sludge's foundational commitment to weight and riff-driven aggression, with recommendations from budget to professional touring rigs.
 
@@ -52,7 +52,7 @@ Sludge's slow, crushing passages are punctuated by sudden bursts of hardcore-der
 
 ### ⚓ Tribal & Down-Tuned Projection
 
-Igor Cavalera's harsher Paiste RUDE Series cuts through Sepultura's tribal, down-tuned heaviness — proof that a brighter, more aggressive cymbal voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
+Igor Cavalera's harsher Paiste RUDE Series cuts through Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a brighter, more aggressive cymbal voicing can still parallel sludge's own tonnage-first philosophy from a different lineage.
 
 **Recommendation:** A brighter RUDE-style option for drummers who want tribal edge over pure warmth
 
@@ -103,15 +103,15 @@ A 21" Ghost Ride adds shimmering rhythmic undertones beneath Mastodon's polyrhyt
 **Material:** CuSn8 Bronze  
 **Rating:** 4.5/5
 
-Igor Cavalera's Paiste RUDE & 2002 Series setup carries Sepultura's tribal, down-tuned heaviness — proof that a harsher, brighter cymbal voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The 14" RUDE Hi-Hats deliver harsh, cutting articulation, while 18" and 19" RUDE Crashes add explosive, slow-decay accents that drove "Refuse/Resist" and "Roots Bloody Roots."
+Igor Cavalera's Paiste RUDE & 2002 Series setup carries Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness — proof that a harsher, brighter cymbal voicing can still parallel sludge's own tonnage-first foundation from a Brazilian rhythmic lineage entirely separate from the New Orleans scene. The 14" RUDE Hi-Hats deliver harsh, cutting articulation, while 18" and 19" RUDE Crashes add explosive, slow-decay accents that drove "Refuse/Resist" and "Roots Bloody Roots."
 
 A 22" RUDE Power Ride provides heavyweight rhythmic definition, and the 18" 2002 China adds tribal punctuation — a setup forged across two decades with Sepultura and Cavalera Conspiracy.
 
 **Pros:**
-- Igor Cavalera's Sepultura setup — a tribal, down-tuned parallel to New Orleans sludge
+- Igor Cavalera's Sepultura / Cavalera Conspiracy setup — a tribal, down-tuned parallel to New Orleans sludge
 - RUDE Series delivers harsh, cutting articulation for down-tuned riffing
 - Slow-decay crashes suit sludge's tonnage-first, repetition-driven songwriting
-- Proven across Sepultura's most influential heavy recordings
+- Proven across Sepultura and Cavalera Conspiracy's most influential heavy recordings
 - Power Ride adds heavyweight rhythmic definition
 
 **Cons:**
@@ -120,7 +120,7 @@ A 22" RUDE Power Ride provides heavyweight rhythmic definition, and the 18" 2002
 - Import availability varies by region
 
 **Who uses it:**
-- Igor Cavalera (Sepultura) — Paiste RUDE & 2002 Series — tribal, down-tuned sludge-adjacent weight
+- Igor Cavalera (Sepultura / Cavalera Conspiracy) — Paiste RUDE & 2002 Series — tribal, down-tuned sludge-adjacent weight
 
 **Verdict:** Best for a tribal, harsher take on sludge weight. Cavalera's setup reaches the same crushing destination from a different lineage.
 
@@ -265,7 +265,7 @@ Warm, weighted tone stays broadly consistent across sludge metal's closest worki
 ## Our Top Cymbal Picks for Sludge Metal
 
 - **Best Overall:** Meinl Byzance Series — Brann Dailor's Mastodon setup — sludge metal's most direct working analogue currently profiled at MetalForge.
-- **Best Tribal-Adjacent Alternative:** Paiste RUDE & 2002 Series — Igor Cavalera's Sepultura setup. A harsher, down-tuned parallel from a separate rhythmic lineage.
+- **Best Tribal-Adjacent Alternative:** Paiste RUDE & 2002 Series — Igor Cavalera's Sepultura / Cavalera Conspiracy setup. A harsher, down-tuned parallel from a separate rhythmic lineage.
 - **Best for Technical Sludge:** Zildjian K/A Custom Series — Mario Duplantier's Gojira setup — tectonic weight filtered through technical death metal precision.
 - **Best Budget:** Meinl HCS Cymbal Set — The same Meinl brand DNA at accessible pricing. A real starting point before upgrading.
 
@@ -274,7 +274,7 @@ Warm, weighted tone stays broadly consistent across sludge metal's closest worki
 ## FAQ
 
 **Who are the best sludge metal drummers and what cymbals do they use?**
-Brann Dailor of Mastodon, the genre's most direct working analogue currently profiled at MetalForge, plays Meinl Byzance Series cymbals. Igor Cavalera of Sepultura plays Paiste RUDE & 2002 Series, Shannon Larkin of Godsmack plays Sabian AAX & HHX Series, and Mario Duplantier of Gojira plays a sprawling Zildjian K/A Custom setup.
+Brann Dailor of Mastodon, the genre's most direct working analogue currently profiled at MetalForge, plays Meinl Byzance Series cymbals. Igor Cavalera of Sepultura and Cavalera Conspiracy plays Paiste RUDE & 2002 Series, Shannon Larkin of Godsmack plays Sabian AAX & HHX Series, and Mario Duplantier of Gojira plays a sprawling Zildjian K/A Custom setup.
 
 **What cymbals does Brann Dailor use?**
 Brann Dailor of Mastodon plays Meinl Byzance Series cymbals — 14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, a 21" Ghost Ride, and an 18" Extra Dry China — a setup whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs.
@@ -311,14 +311,14 @@ Budget shouldn't stop you either. A Meinl HCS or Sabian SBR set will teach real 
 ## Related Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance — Mastodon sludge metal's most direct working analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE & 2002 — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE & 2002 — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Meinl Byzance — Mastodon sludge metal's most direct working analogue
-- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE & 2002 — Sepultura tribal, down-tuned sludge-adjacent weight
+- [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE & 2002 — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
 - [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision
 

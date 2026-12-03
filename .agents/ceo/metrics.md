@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-03 12:14 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-03 13:04 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,20 +8,20 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 726 |
-| Sessions | 793 |
-| Page views | 1,151 |
-| Engagement rate | 50.32% |
+| Active users | 731 |
+| Sessions | 798 |
+| Page views | 1,156 |
+| Engagement rate | 50.38% |
 | Avg session (s) | 114 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 75 | 57 |
+| / | 77 | 59 |
 | /drummers | 29 | 8 |
 | /drummer/mario-duplantier | 20 | 10 |
+| /drummer/bill-ward | 14 | 9 |
 | /drummers/mario-duplantier/evolution | 14 | 2 |
-| /drummer/bill-ward | 13 | 8 |
 | /articles/from-mars-to-sirius-drum-setup | 12 | 8 |
 | /articles/reign-in-blood-drum-setup | 12 | 5 |
 | /drummer/ben-koller | 12 | 10 |
@@ -31,20 +31,20 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 499 | 434 |
-| Direct | 291 | 290 |
+| Organic Search | 502 | 437 |
+| Direct | 293 | 292 |
 | Unassigned | 22 | 19 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 200 | 178 |
+| United States | 201 | 179 |
 | Singapore | 178 | 179 |
 | Canada | 42 | 35 |
 | Brazil | 36 | 36 |
 | Germany | 33 | 28 |
-| Australia | 29 | 27 |
+| Australia | 30 | 28 |
 | United Kingdom | 24 | 21 |
 | Sweden | 12 | 10 |
 | China | 11 | 3 |

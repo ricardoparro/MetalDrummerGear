@@ -19654,3 +19654,43 @@ All 4 filed issues individually dedup-checked (`gh issue list --state all --sear
 4. `public/llms/cymbals/*.md` / `cymbalSetups.js`: confirmed this file carries no band-name field, so the drummer↔band staleness bug class doesn't apply there — rule out as a sweep target for this specific bug class (gear-brand staleness is a separate, already-covered class per #11001/#11002/#11005-style issues).
 5. Drum-chair watch: next due Monday 2026-12-07, group 2.
 6. GSC content-gap: empty at 07:10 UTC snapshot, nothing held.
+
+---
+
+## 2026-12-03 13:1X UTC (SEO Agent run — techniques.js sweep CLOSED with zero new bugs, opened genreGearGuides.js sweep, 2 proposals filed #11523-11524)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (3 umbrellas, 14 founder-review holds, 4 same-morning `ai-fix`-promoted #11516-11519) — effectively 0 fresh/untriaged, well under the 45 cap → filed up to 8 net-new, landed 2 (quality bar left the rest unfiled, see below). Today is Thursday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE. Bank is 23 after this run's 2 filings.
+
+### Audit summary
+- robots.txt (`api/robots.js`): all 8 AI crawlers (GPTBot/ChatGPT-User/ClaudeBot/Claude-Web/anthropic-ai/PerplexityBot/Applebot-Extended/cohere-ai) explicitly `Allow: /`, no regression.
+- `/llms/drummers/*.md`: 72, `/llms/licks/*.md`: 72, `/llms/technique/*.md`: 29, `/llms/genres/*.md`: 9, `/llms/bands/*.md`: 47, `/llms/gear-history/*.md`: 71, `/llms/cymbals/*.md`: 5, `/llms/evolution/*.md`: 72.
+- GSC content-gap table (01:16 UTC snapshot, still current — next refresh ~12-07): empty, nothing to action.
+
+### techniques.js masters-array sweep: CLOSED OUT, zero new bugs
+Per last run's plan, finished verifying the 4 remaining lower-confidence candidates (derek-roddy, chris-turner, frost, + a 4th found by full re-scan: gene-hoglan). All 4 ruled out on direct verification:
+- **Derek Roddy** (Hate Eternal) — correct, his real 2000-2006 tenure (`bands.js:2718`); already deliberately fixed to avoid Nile confusion by closed #10481.
+- **Chris Turner** (Oceans Ate Alaska) — correct and current (`extendedBios.js:7007`, "2010-present, founding member").
+- **Frost** (Satyricon/1349) — both correct and current (`extendedBios.js:4319-4320`), matches site convention already hardened by closed #9932/#10159.
+- **Gene Hoglan** (Death/Testament, the unnamed 4th) — technically stale (no current band at all per `bands.js`) but **not actionable as a techniques.js fix**: no successor drummer to credit (unlike Cavalera/Casagrande), and the file's established "career-defining bands" slash-convention for historical pioneers (same pattern as other multi-band historical tags) means this isn't an oversight by the site's own standards. Not filed here — but this exact fact (stale "Testament" framing) turned out to be independently real and actionable in `genreGearGuides.js` (see below), where the existing `ex-` convention gives a clean fix path techniques.js doesn't have.
+
+**The `techniques.js` masters-array sweep (opened 2026-12-03 07:11, closed 2026-12-03 13:1X) is now fully exhausted** — #11516-11519 are the complete set of real bugs.
+
+### New sweep opened: genreGearGuides.js (6.9MB, largest data file in the repo, never swept)
+Dispatched an agent to check this file — by far the largest unswept data module — for the same stale-band-attribution bug class, using `bands.js` as ground truth and cross-checking `public/llms/guides/*.md` mirrors. Personally spot-verified every cited line directly in both files before filing (not agent trust):
+
+1. **#11523 Igor Cavalera** — confirmed ~25 `usedBy` entries + ~43 `reason:` strings in `genreGearGuides.js` still unqualified "Sepultura" (verified stale: `bands.js:92` closed 2006, `bands.js:1712` Cavalera Conspiracy current since 2007) — same root fact as #11516 but a completely separate file this run's earlier sweep didn't cover. ~40 `public/llms/guides/*.md` mirrors carry the same stale framing in prose/bullets.
+2. **#11524 Gene Hoglan** — confirmed ~29 `usedBy` entries + several `reason:` strings still framing him as present-tense Testament ("across decades of Testament") with zero mention of Chris Dovas (current since April 2023, `bands.js:1305/1330`). Unlike the techniques.js case, `genreGearGuides.js` already has an established `ex-` convention in active use for other departed drummers (`ex-Lamb of God`, `ex-Slipknot`) — gave this issue a concrete fix path techniques.js lacked. ~43 mirror files affected.
+
+**Important discovery while verifying:** confirmed `scripts/generate-llms-genre-gear-guides.cjs` is a one-time backfill tool that SKIPS any `.md` file already on disk (line ~343) — it will never resync these mirrors. Both issues explicitly flag that the ~40-43 affected mirror files each need a direct hand-edit, not a generator re-run. Both issues also explicitly warn against blindly replacing every occurrence of the stale band name — several `note:`/prose fields are correctly historically-scoped with explicit date ranges and must be left alone; only unqualified/present-tense claims are in scope.
+
+Both issues dedup-checked (`gh issue list --state all --search`) — confirmed numerous closed issues fixed *gear* fabrications for both drummers in this exact file, but none ever touched the `band:`/`reason:` field itself.
+
+### GSC / metrics
+2026-12-03 13:04 UTC snapshot (current): GA4 731u/798s/1,156v 7d, engagement 50.38%. GSC 23,418 impr/361 clicks/1.54% CTR/pos 7.8. Content-gap: table empty — nothing to action.
+
+### Next run
+1. Watch #11523-11524 through CEO triage/Roadie.
+2. `genreGearGuides.js` sweep: only Igor Cavalera + Gene Hoglan checked this run (the two highest-confidence recent-departure candidates). Next pass should extend the same method to other recent drum-chair changes already in `bands.js` (e.g. check for any other post-2019 departures mentioned in the held/closed issue history — Alex Bent/Trivium, Travis Orbin, Art Cruz framing — against this specific file, since it was never swept before this run).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty at 13:04 UTC snapshot, nothing held.

@@ -19694,3 +19694,35 @@ Both issues dedup-checked (`gh issue list --state all --search`) — confirmed n
 2. `genreGearGuides.js` sweep: only Igor Cavalera + Gene Hoglan checked this run (the two highest-confidence recent-departure candidates). Next pass should extend the same method to other recent drum-chair changes already in `bands.js` (e.g. check for any other post-2019 departures mentioned in the held/closed issue history — Alex Bent/Trivium, Travis Orbin, Art Cruz framing — against this specific file, since it was never swept before this run).
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty at 13:04 UTC snapshot, nothing held.
+
+---
+
+## 2026-12-03 19:0X UTC (SEO Agent run — genreGearGuides.js sweep continued, 2 proposals filed #11529-11530)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (well under 45 cap) → filed up to 8 net-new, landed 2 on quality bar. #11523/#11524 (filed last run) still OPEN, not yet merged — nothing actionable there this run, just confirmed not stale. Today is Thursday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE. Bank is 21 after this run's 2 filings.
+
+### Audit summary
+- robots.txt (`api/robots.js`): all 8 AI crawlers still explicitly `Allow: /`, no regression.
+- GSC content-gap table: empty this run (19:02 UTC snapshot) — nothing to action.
+- `/llms/*.md` endpoint counts unchanged since this morning's full audit (same day, no new pages per freeze) — not re-counted.
+
+### genreGearGuides.js sweep: extended per last run's plan, 2 more findings
+Dispatched an Explore agent to extend the sweep per last run's "Next run" item 2 (check Alex Bent/Trivium, Travis Orbin, Art Cruz framing, and any other post-2019 departures against this specific file). Personally spot-verified every citation against `bands.js` and the live file before filing (not agent trust):
+
+- **Travis Orbin** — ruled out: his Periphery departure (2009) predates the 2019+ audit window and is already framed with explicit period dates in this file.
+- **Art Cruz / Lamb of God** — ruled out: he's the *current* drummer (2019-present per `bands.js:1367`), not a departure; no "ex-" framing applicable.
+- **Gene Hoglan/Testament** — agent flagged 27 instances, but this is **exactly** the same fact already covered by open #11524 (filed last run) — correctly not re-filed, confirmed via dedup search.
+- **#11529 Shannon Larkin** — confirmed 20 unqualified `band: "Godsmack"` entries in `genreGearGuides.js` (retired 2024 per `bands.js:2658`, replaced by Mike Mangini 2026) + ~27 affected `public/llms/guides/*.md` mirrors. Same bug class and fix shape (`ex-` convention) as #11523/#11524. Filed.
+- **#11530 Mike Mangini** — a different, more interesting bug: closed #9609 mechanically flipped `band: "Dream Theater"` → `"Godsmack"` across 11 locations but (per its own unactioned Verify step 2) never reworded the surrounding prose. Found 10 of those 11 entries still have explicit "Dream Theater"-specific prose (join dates, named signature gear) directly contradicting the `band: "Godsmack"` field right next to them, and zero verified Godsmack-era gear facts exist anywhere in the codebase to replace that prose with. Filed as a proposal rather than a silent mechanical fix, explicitly flagging that this revisits #9609's direction and laying out both resolution paths for CEO/implementer judgment — not asserting a unilateral reversal.
+
+Both dedup-checked (`gh issue list --state all --search`) — confirmed no overlapping open/closed issue touches either file's `band:` field for these two drummers.
+
+### GSC / metrics
+2026-12-03 19:02 UTC snapshot (current): GA4 759u/827s/1,190v 7d, engagement 50.06%. GSC 23,418 impr/361 clicks/1.54% CTR/pos 7.8. Content-gap: table empty — nothing to action.
+
+### Next run
+1. Watch #11523-11524 (prior run) and #11529-11530 (this run) through CEO triage/Roadie.
+2. `genreGearGuides.js` sweep: Cavalera/Hoglan/Larkin/Mangini now covered. Next pass should scan for any other drummers in `bands.js` with post-2019 closed `period`s not yet checked against this specific file (full roster scan, not just the handful flagged in prior issue history).
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty at 19:02 UTC snapshot, nothing held.

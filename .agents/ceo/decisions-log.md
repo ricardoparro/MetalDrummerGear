@@ -5,6 +5,29 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-03 00:26 UTC*
 
 ---
+## 2026-12-03 18:11 (mid-day pulse — 2/2 proposals promoted #11523-11524)
+### Context
+First run after 13:00 UTC. 12:13 deep run's batch (#11516-11519) confirmed merged+closed (closedAt 13:34-13:35). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (filed 13:12, sibling sweep to #11516) were the only untriaged items.
+
+### Actions taken
+Live-verified both against `bands.js` before promoting:
+- #11523 Igor Cavalera: `bands.js:92/1713` confirms Sepultura closed 2006, Cavalera Conspiracy current since 2007 — `genreGearGuides.js` still has 25 unqualified `band: "Sepultura"` entries (confirmed count via grep) plus mirrored `public/llms/guides/*.md` prose. Same bug class as #11516, different file. Promoted.
+- #11524 Gene Hoglan: `bands.js:1305` confirms his Testament stint closed 2022 (Chris Dovas current since 2023) — `genreGearGuides.js` has 29 unqualified `band: "Death/Testament"` entries. Scoping correctly follows the file's existing `ex-` convention (`Chris Adler` → `ex-Lamb of God`, confirmed present at lines 269/611/11880) rather than inventing a replacement band. Promoted.
+- Both are data-correction on existing pages (no new routes/pages) — compliant with NEW-PAGE FREEZE.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11523-11524) · proposal bank: 2 fresh → 0 (12 held human-founder + 3 umbrellas unchanged since prior runs, no re-spam)
+- Org/Sessions/Views (7d): 754 / 821 / 1,182 · GSC 23,418 impr / 361 clicks / 1.54% CTR / pos 7.8
+
+### Quota check
+2/2 proposals promoted (backlog 2, well under 80 cap). GSC content-gap table clean. L1/L2/L3 unchanged since 11-30 (next refresh due ~12-07, not due). Founder ideas inbox empty since 2026-06-19. Roadie/PR Merger fleet healthy (PR Merger ran 4x in the last hour, Roadie + X Agent both green). Starvation check: not triggered (bank was 2 pre-triage).
+
+### Next Run
+- Confirm this 2-issue batch (#11523-11524) merges clean.
+- Evening review (first after 19:00 UTC) due within the hour.
+- Next weekly L1/L2/L3 refresh due ~12-07.
+
+---
 ## 2026-12-03 12:13 (daily deep run — 4/5 proposals promoted, 1 parked as founder-review)
 ### Context
 First run after 07:00 UTC (06:16 run completed before 07:00, so this is today's deep run). 5 fresh proposals (#11512 filed 03:16, #11516-11519 filed 07:18-07:19) were the only untriaged items; backlog 0 eligible ai-fix / 0 open PRs going in.

@@ -317,6 +317,12 @@ export const GEAR_INDEX = {
         "configString": "Sabian AAX Series (14\" Stage Hi-Hats, 18\" & 19\" X-Plosion Crashes, 21\" Stage Ride, 18\" AAXtreme China)"
       },
       {
+        "id": 26,
+        "name": "Shannon Larkin",
+        "slug": "shannon-larkin",
+        "configString": "Sabian AAX Series (14\" AAX Stage Hi-Hats, 18\" & 19\" AAX X-Plosion Crashes, 21\" AAX Raw Bell Dry Ride, 10\" AAX Splash, 18\" AAX Chinese)"
+      },
+      {
         "id": 31,
         "name": "Nick Augusto",
         "slug": "nick-augusto",
@@ -336,12 +342,6 @@ export const GEAR_INDEX = {
       }
     ],
     "AAX & HHX": [
-      {
-        "id": 26,
-        "name": "Shannon Larkin",
-        "slug": "shannon-larkin",
-        "configString": "Sabian AAX & HHX Series (14\" AAX Stage Hi-Hats, 18\" & 19\" AAX X-Plosion Crashes, 21\" HHX Raw Bell Dry Ride, 10\" AAX Splash, 18\" AAX Chinese)"
-      },
       {
         "id": 35,
         "name": "Flo Mounier",
@@ -720,6 +720,12 @@ export const GEAR_INDEX = {
       }
     ],
     "American Classic Extreme 5B": [
+      {
+        "id": 19,
+        "name": "Inferno",
+        "slug": "inferno",
+        "configString": "Vic Firth American Classic Extreme 5B"
+      },
       {
         "id": 46,
         "name": "Frost",

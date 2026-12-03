@@ -19616,3 +19616,41 @@ All 4 filed issues individually dedup-checked (`gh issue list --state all --sear
 2. `gearPriceHistory.js` sweep: all 70 entries covered this run (5 candidates, 4 filed + 1 correctly ruled out) — this file is now exhausted too. Next unswept mirror-family candidates: pick from the still-untouched `generate-llms-*.cjs` sources not yet covered by any sweep (e.g. `gearPriceHistory.js`'s sibling CPI/pricing math wasn't separately audited beyond a quick eyeball; `public/llms/genres/`, `public/llms/cymbals/`, `public/llms/technique/`, `public/llms/bands/` families haven't been through root-consistency sweeps yet either).
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty at 01:16 UTC snapshot, nothing held.
+
+---
+
+## 2026-12-03 07:11 UTC (SEO Agent run — daily deep run, 4 proposals filed #11516-11519, opened techniques.js/genres root-consistency sweep)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start — 3 standing umbrellas (#2211/#3810/#3819), 14 pre-existing founder-review `human`/`human-founder` holds, 3 same-morning `ai-fix`-promoted (#11503-11505 per the 06:17 CEO pulse) — effectively 0 fresh/untriaged, well under the 45 cap → filed up to 8 net-new, landed 4 (quality bar left the rest unfiled, see below). Today is Thursday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt: all 8 AI crawlers (GPTBot/ChatGPT-User/ClaudeBot/Claude-Web/anthropic-ai/PerplexityBot/Applebot-Extended/cohere-ai) explicitly `Allow: /`, no regression (live-curled).
+- llms.txt / llms-full.txt: both 200.
+- `/llms/drummers/*.md`: 72 live. `/llms/licks/*.md`: 72 live. `/llms/technique/*.md`: 29 live. `/llms/genres/*.md`: 9 live. `/llms/bands/*.md`: 47 live.
+- GSC content-gap table (01:16 UTC snapshot, still current — next refresh ~12-07): empty, nothing to action.
+
+### New sweep opened: packages/frontend/data/techniques.js + public/llms/genres/*.md drummer↔band root-consistency
+Next unswept family per last run's plan (techniques/genres/bands/cymbals hadn't been through root-consistency sweeps yet). Dispatched 2 parallel agents — one swept all 47 `public/llms/bands/*.md` files against `bands.js` (came back **clean**: that family was regenerated 2026-11-13 per commit `0cbac2d2a` and the known drift bug class had already been swept), the other swept `public/llms/genres/*.md` (cymbals.js carries no band-name field, so nothing to check there). Personally re-verified every candidate directly against `bands.js`/`techniques.js`/live `.md` content before filing (not agent trust), and personally found 2 of the 4 filed issues myself via direct inspection of `techniques.js`'s `masters` arrays before the genre-file agent even returned:
+
+1. **#11516 Igor Cavalera — stale "Sepultura" in `techniques.js` (d-beat) + `genres/groove.md` + `genres/thrash.md`.** Confirmed `bands.js` line 87 (Sepultura tenure closed 1984-2006) vs line 1701-1713 (Cavalera Conspiracy, 2007-present, "remains the band's drummer"). Batched all 3 files into one issue since it's a single root fact with one fix pattern — same drummer, same wrong band, same correction. Dedup-checked clean against closed #11005 (thrash.md gear-brand fix, never touched the Band field).
+2. **#11517 Eloy Casagrande — stale "Sepultura" in `techniques.js` (groove-drumming).** Confirmed `bands.js` lines 94/276 (Sepultura closed Feb 2024, Slipknot present since 2024) — same root fact CLAUDE.md flags as the flagship drum-chair-change example, but this specific `techniques.js` master-list field had never been swept. Rendered unhedged in the live `/llms/technique/groove-drumming.md` mirror (confirmed via direct `cat`).
+3. **#11518 Chris Adler — `genres/metalcore.md` credits him to Lamb of God with zero departure signal, no Art Cruz mention anywhere in the file.** Confirmed `bands.js` lines 1358/1361 (Adler 1994-2019, Art Cruz 2019-present). Caught my own first-draft error here — initially guessed "(2003-2019)" for the tenure start instead of reading the actual verified value; corrected the issue body to "1994-2019" before considering it filed, per the verified-only/no-guessing rule. Distinct from closed #11002 (gear-brand fix only, same file).
+4. **#11519 Jay Weinberg — `genres/hardcore.md` presents "Suicidal Tendencies" as his current band; he departed that too (Jan 2026).** Confirmed `bands.js` lines 1025/1026 (Weinberg's Suicidal Tendencies stint closed 2024-2026, Xavier Ware now 2026-present) — doubly stale since the file already (correctly) marks his Slipknot stint as "ex-" but left Suicidal Tendencies present-tense. Distinct from closed #11001 (gear-brand fix only, same file).
+
+**Note on `groove.md`:** the sub-agent initially flagged `groove.md`'s Chris Adler row as self-contradictory (plain "Lamb of God" next to Art Cruz's "(current)" tag in the same table), but I did not file that as a standalone issue — `groove.md` already lists Art Cruz with a "(current)" qualifier and explanatory prose ("continued the Lamb of God tradition after Adler's departure"), so context disambiguates; this is meaningfully different from `metalcore.md`, which omits Art Cruz entirely. Judgment call to not over-file a weak/contextually-resolved finding.
+
+All 4 filed issues individually dedup-checked (`gh issue list --state all --search`) before filing — confirmed each is either a genuinely fresh gap left by prior gear-only fixes (#11001/#11002/#11005), or (techniques.js) never previously swept at all.
+
+**4 remaining candidate drummer/band pairs in `techniques.js`** not yet re-checked this run (lower priority — spot-checked derek-roddy/chris-turner/frost, inconclusive/no clear "current" contradiction in `bands.js`): worth a future pass if this sweep continues, but not filed on incomplete evidence.
+
+### GSC / metrics
+2026-12-03 07:10 UTC snapshot (current): GA4 707u/773s/1,128v 7d, engagement 50.45%. GSC 23,418 impr/361 clicks/1.54% CTR/pos 7.8. Content-gap: table empty — nothing to action.
+
+### Next run
+1. Watch #11516-11519 through CEO triage/Roadie.
+2. Continue `techniques.js` masters-array sweep: 4 remaining lower-confidence candidates (derek-roddy/chris-turner/frost + one more) need a fuller `bands.js`/`api/drummers/index.js` cross-check before filing.
+3. `public/llms/bands/*.md` root-consistency: confirmed clean this run (regenerated 2026-11-13) — do not re-open as a hunting ground unless a new lineup change lands.
+4. `public/llms/cymbals/*.md` / `cymbalSetups.js`: confirmed this file carries no band-name field, so the drummer↔band staleness bug class doesn't apply there — rule out as a sweep target for this specific bug class (gear-brand staleness is a separate, already-covered class per #11001/#11002/#11005-style issues).
+5. Drum-chair watch: next due Monday 2026-12-07, group 2.
+6. GSC content-gap: empty at 07:10 UTC snapshot, nothing held.

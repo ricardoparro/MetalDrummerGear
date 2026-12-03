@@ -11,7 +11,8 @@ Metalcore's defining structural feature is the breakdown — a highly simplified
 | Matt Halpern | Periphery | Pearl Reference Pure + Meinl Byzance | [/drummer/matt-halpern](/drummer/matt-halpern) |
 | Matt Garstka | Animals as Leaders | DW Collector's Series + Meinl Byzance | [/drummer/matt-garstka](/drummer/matt-garstka) |
 | Matt Greiner | August Burns Red | Mapex Black Panther + Paiste Formula 602 | [/drummer/matt-greiner](/drummer/matt-greiner) |
-| Chris Adler | Lamb of God | Mapex Saturn + Meinl Byzance | [/drummer/chris-adler](/drummer/chris-adler) |
+| Chris Adler | Lamb of God (1994-2019) | Mapex Saturn + Meinl Byzance | [/drummer/chris-adler](/drummer/chris-adler) |
+| Art Cruz | Lamb of God (current) | Ludwig Drums + Zildjian A Custom | [/drummer/art-cruz](/drummer/art-cruz) |
 | Blake Richardson | Between the Buried and Me | Tama Starclassic Bubinga + Sabian | [/drummer/blake-richardson](/drummer/blake-richardson) |
 | Ben Koller | Converge / Mutoid Man | Tama + Zildjian | [/drummer/ben-koller](/drummer/ben-koller) |
 | Navene Koperweis | Entheos / ex-Animals as Leaders | DW + Meinl Byzance | [/drummer/navene-koperweis](/drummer/navene-koperweis) |
@@ -45,7 +46,7 @@ Metalcore's defining structural feature is the breakdown — a highly simplified
 A: Djent drumming features tight, syncopated patterns that match the staccato, palm-muted guitar riffs characteristic of the genre. The term "djent" originated as an onomatopoeia for the specific picking sound. Drumming in djent emphasizes mathematical precision, polyrhythmic independence, and near-mechanical consistency — often recorded with electronic triggers and programmed samples for studio perfection.
 
 **Q: Who are the best metalcore/djent drummers?**
-A: Top metalcore and djent drummers include Matt Halpern (Periphery), Matt Garstka (Animals as Leaders), Matt Greiner (August Burns Red), Chris Adler (Lamb of God), and Ben Koller (Converge). Each brings unique skills: Halpern for technical djent precision, Garstka for jazz-fusion complexity, Greiner for melodic metalcore, and Koller for hardcore-rooted intensity.
+A: Top metalcore and djent drummers include Matt Halpern (Periphery), Matt Garstka (Animals as Leaders), Matt Greiner (August Burns Red), Art Cruz (Lamb of God), and Ben Koller (Converge). Each brings unique skills: Halpern for technical djent precision, Garstka for jazz-fusion complexity, Greiner for melodic metalcore, and Koller for hardcore-rooted intensity. Art Cruz continues the Lamb of God tradition since 2019, succeeding founding drummer Chris Adler (1994-2019).
 
 **Q: Do metalcore drummers use triggers?**
 A: Yes, most modern metalcore and djent drummers use bass drum triggers and often snare triggers for consistent sound. Electronic samples and hybrid kits are also common in the genre. Click tracks via in-ear monitors are standard practice, enabling tight synchronization with complex guitar arrangements and electronic elements.
@@ -69,3 +70,4 @@ A: Modern metalcore and djent drumming rivals technical death metal in complexit
 - [Matt Garstka drum setup](/drummer/matt-garstka)
 - [Matt Greiner drum setup](/drummer/matt-greiner)
 - [Chris Adler drum setup](/drummer/chris-adler)
+- [Art Cruz drum setup](/drummer/art-cruz)

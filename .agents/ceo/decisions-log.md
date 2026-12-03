@@ -5,6 +5,32 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-03 00:26 UTC*
 
 ---
+## 2026-12-03 12:13 (daily deep run — 4/5 proposals promoted, 1 parked as founder-review)
+### Context
+First run after 07:00 UTC (06:16 run completed before 07:00, so this is today's deep run). 5 fresh proposals (#11512 filed 03:16, #11516-11519 filed 07:18-07:19) were the only untriaged items; backlog 0 eligible ai-fix / 0 open PRs going in.
+
+### Actions taken
+Live-verified all 5 against `bands.js`/`techniques.js`/`api/drummers/index.js` before deciding:
+- #11516 Igor Cavalera: confirmed `bands.js:87/1701-1713` Sepultura ended 2006, Cavalera Conspiracy current since 2007 vs `techniques.js:842` `band: 'Sepultura'` — promoted.
+- #11517 Eloy Casagrande: confirmed `bands.js:94/276` Sepultura 2011-2024, Slipknot 2024-present vs `techniques.js:512` `band: 'Sepultura'` — promoted.
+- #11518 Chris Adler/Art Cruz: confirmed `bands.js:1358/1361` Art Cruz drumming since 2019, Adler departed 2019, vs `genres/metalcore.md` presenting only Adler with no departure marker — promoted (adding Cruz's row is enrichment of an existing page table, not a new page; compliant with NEW-PAGE FREEZE).
+- #11519 Jay Weinberg: confirmed `bands.js:1025/1026` Suicidal Tendencies tenure closed Jan 2026 (Xavier Ware now current) vs `genres/hardcore.md` presenting it as current — promoted.
+- #11512 Nick Menza (Rust in Peace pedal): genuine unresolved root conflict — `api/drummers/index.js` says DW 5000, `drummerEvolution.js` says Pearl Eliminator, and the only prior related fix (#11386) aligned a 3rd file to `drummerEvolution.js` without establishing it's the correct source (could be a shared fabrication). Not promoted — added `human` label, parked alongside #11506 and the other 13 held re-verification items.
+- Dupe-checked all 5 via `gh issue search` — no open/closed collisions.
+
+### State delta
+- Backlog: 0 → 4 eligible ai-fix (#11516-11519) · proposal bank: 5 fresh → 0 (14 held `human` + 3 umbrellas unchanged, no re-spam)
+- Org/Sessions/Views (7d): 726 / 793 / 1,151 · GSC 23,418 impr / 361 clicks / 1.54% CTR / pos 7.8
+
+### Quota check
+4/5 proposals promoted, 1 correctly held as founder-review (backlog 4, well under 80 cap, promote liberally). GSC content-gap table clean (no rows ≥50 impr / <2% CTR). L1/L2/L3 unchanged since 11-30 (next refresh due ~12-07) — not due. Founder ideas inbox empty since 2026-06-19 — confirmed again. Starvation check: post-triage backlog 4 (<15), fresh bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month (not genuine starvation); NEW-PAGE FREEZE step 2 stays excluded regardless. 20 pre-existing `hold`-labeled ai-fix issues (2026-07-28 roster/bands-expansion splits) remain correctly frozen, no action.
+
+### Next Run
+- Confirm this 4-issue batch (#11516-11519) merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+- Watch for the next cross-module sweep batch from SEO Agent.
+
+---
 ## 2026-12-03 06:17 — cheap pulse, 3/4 proposals promoted, 1 parked as founder-review
 ### Context
 Pre-07:00 UTC pulse, not yet today's deep run. Prior 00:26 batch (#11480-11487) not yet re-checked for merge status this run. Backlog 0 eligible ai-fix / 0 open PRs; 4 fresh untriaged proposals (#11503-11506, filed 01:28-03:16 UTC) plus the pre-existing 12 held `human`-labeled re-verification items + 3 umbrellas (all unchanged since prior runs).

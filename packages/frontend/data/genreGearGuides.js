@@ -84770,7 +84770,7 @@ Whatever you choose, prioritize consistent chick response and dynamic range over
       title: "What Hi-Hats Does Lars Ulrich Use?",
       content: `Hi-hats carry thrash metal's relentless rhythm guitar work more than any other cymbal in the kit. Sixteenth-note downpicking, rapid-fire gallop rhythms, and constant tempo surges all demand a hi-hat that responds instantly and stays articulate under the genre's dense, aggressive riffing — a sluggish or washy pair simply can't keep pace with 200+ BPM thrash.
 
-Lars Ulrich of Metallica has used 14" Dyno Beat Hi-Hats from the Zildjian A Custom Series throughout the band's career, giving Metallica's dense guitar walls a tight, cutting chick sound that has defined the classic thrash metal hi-hat tone since the "Load" sessions. Dave Lombardo of Slayer plays a Paiste 15" Sound Edge pair for a bright, aggressive hi-hat character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax favors the Paiste RUDE and 2002 combination, giving his thrash riffing a powerful, full-bodied projection.
+Lars Ulrich of Metallica has used 14" Dyno Beat Hi-Hats from the Zildjian A Custom Series throughout the band's career, giving Metallica's dense guitar walls a tight, cutting chick sound that has defined the classic thrash metal hi-hat tone since the "Load" sessions. Dave Lombardo, formerly of Slayer, plays a Paiste 15" Sound Edge pair for a bright, aggressive hi-hat character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax favors the Paiste RUDE and 2002 combination, giving his thrash riffing a powerful, full-bodied projection.
 
 This guide covers exactly what makes a great thrash metal hi-hat — weight, finish, and response — and which specific models the genre's Big Four-era legends play, from budget starter pairs to the professional setups heard on classic and modern thrash records.`,
       keyPoints: [
@@ -85077,14 +85077,14 @@ While no major thrash legend is specifically associated with AAX, the series has
     ],
     relatedDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Dyno Beat — defining thrash metal hi-hat sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste 15" Sound Edge — Slayer\'s bright, aggressive hi-hat attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste 15" Sound Edge — ex-Slayer\'s bright, aggressive hi-hat attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE & 2002 — Anthrax\'s powerful thrash projection' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Dyno Beat — the definitive thrash metal hi-hat sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste 15" Sound Edge — Slayer\'s bright, aggressive hi-hat attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste 15" Sound Edge — ex-Slayer\'s bright, aggressive hi-hat attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE & 2002 — Anthrax\'s powerful thrash riffing projection' },
     ],
 
@@ -85096,7 +85096,7 @@ While no major thrash legend is specifically associated with AAX, the series has
       },
       {
         question: "What hi-hats does Dave Lombardo use?",
-        answer: "Dave Lombardo of Slayer plays a Paiste 15\" Sound Edge pair. The bright, aggressive CuSn8 bronze delivers explosive projection suited to Slayer's most violent thrash compositions."
+        answer: "Dave Lombardo, formerly of Slayer, plays a Paiste 15\" Sound Edge pair. The bright, aggressive CuSn8 bronze delivers explosive projection suited to Slayer's most violent thrash compositions."
       },
       {
         question: "What hi-hats does Charlie Benante use?",

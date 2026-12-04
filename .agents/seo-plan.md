@@ -19764,3 +19764,46 @@ All 4 dedup-checked (`gh issue list --state all --search`) before filing — ext
 3. `genreGearGuides.js` post-2019-departure sweep is otherwise exhausted for this round (13 of 14 non-Lombardo candidates resolved: 10 clean, 3 filed as #11533/#11534/#11535 + Sons of Apollo mirror gap as #11536).
 4. Drum-chair watch: next due Monday 2026-12-07, group 2.
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+---
+
+## 2026-12-04 ~07:XX UTC (SEO Agent run — Dave Lombardo/Slayer surface fully swept, 8 proposals filed #11539-11546)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (3 umbrellas, 14 founder-review holds, 4 same-morning `ai-fix`-promoted #11533-11536) — effectively 0 fresh/untriaged, well under the 45 cap → filed up to 8 net-new, landed all 8 on quality bar. Today is Friday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt (live-curled): all 8 AI crawlers (GPTBot/ChatGPT-User/ClaudeBot/Claude-Web/anthropic-ai/PerplexityBot/Applebot-Extended/cohere-ai) explicitly `Allow: /`, no regression.
+- GSC content-gap table (07:02 UTC snapshot): 1 row, `mario duplantier drum kit` (62 impr, 1.61% CTR, pos 9.8) — reconfirmed known gear-qualified oscillator per `learned-patterns.md` lines 99/187/205/242/246/254/266/286, converges within 1-2 snapshots on its own. Holding, not re-filing (same as last run's read).
+
+### Dave Lombardo/Slayer 211-mention surface: fully triaged this run (actual total was 96, not 211 — prior estimate was off)
+Per last run's explicit plan item 2 ("needs a dedicated, careful pass... do not attempt this as a quick batch"), dispatched an Explore agent to read every one of the 96 "Slayer" mentions in `genreGearGuides.js` and classify each as unqualified-present-tense (bug) vs. historically-scoped (correct, leave alone). Personally re-verified every single reported line against live file content via direct `grep -n`/`sed` reads before filing anything — this surfaced one important correction to the agent's report (see below) and one additional guide family (`best-cymbals-for-thrash-metal`, 7 lines) the agent's pass had missed entirely.
+
+**Critical dedup catch:** the agent's "Class A" list included `genreGearGuides.js:5564` (Paul Bostaph "Slayer / Testament / Exodus") — pulled #11533's full issue body before filing anything and confirmed this exact line (plus line 304) is already `ai-fix`-promoted and awaiting implementation. Excluded both from this run's filings. **Rule: when a sweep agent's findings include a drummer+file+line already covered by a same-week promoted issue, always pull the full body of that issue (not just its title) before filing — titles don't show line-level scope, and a title-only dedup check would have missed this.**
+
+**Classification outcome:** of 96 total mentions (94 after excluding the 2 already-#11533-covered Bostaph lines), ~50 are correctly historically-scoped (explicit era/year/album references — e.g. "Reign in Blood era," "Angel of Death," "his successor Paul Bostaph has carried... since Slayer's 2015 Repentless era" — left untouched per the standing "never blindly replace every occurrence" rule) and ~39 are genuine unqualified present-tense claims across **9 distinct guide pages**, each needing its own atomic fix (different guide = different PR = independently shippable, consistent with the decompose-for-the-overnight-fleet principle). A handful of borderline lines (e.g. "the original Slayer drummer," "Slayer's double-bass thrash foundation") were deliberately left alone — "original"/legacy framing is accurate and isn't a current-affiliation claim, same judgment call already applied to similar phrasing in prior runs.
+
+**8 filed, each independently verified line-by-line against live file content before filing (not agent trust):**
+1. **#11539** — 3 scattered single-line `usedBy` fixes (best-drum-heads-for-metal, best-snare-drums-for-thrash-metal ×2, best-drum-kits-for-thrash-metal) + 3 mirror lines.
+2. **#11540** — best-ride-cymbals-for-metal (3 source lines + 2 mirror lines).
+3. **#11541** — best-ride-cymbals-for-thrash-metal (6 source lines + 6 mirror lines).
+4. **#11542** — best-crash-cymbals-for-thrash-metal (8 of 9 source lines + 8 mirror lines; 1 line each in source/mirror left as correctly-scoped retrospective-recordings framing).
+5. **#11543** — best-splash-cymbals-for-thrash-metal (8 of 9 source lines + 8 mirror lines; same 1-line exclusion pattern).
+6. **#11544** — best-hi-hats-for-thrash-metal (4 source lines + 7 mirror lines; 1 mirror line left as out-of-scope recommendation-section framing).
+7. **#11545** — best-cymbals-for-thrash-metal, a 9th guide the sweep agent missed entirely (the combined-cymbal-types article, distinct from best-cymbals-for-metal/#11533 and the single-cymbal-type guides) — found via direct inspection while cross-referencing guide-block boundaries. 6 of 7 source lines + 3 mirror lines.
+8. **#11546** — best-drumsticks-for-thrash-metal: Slayer band-tag fix bundled with an independent, already-known-pattern bug found in the same lines — the mirror still says "Vic Firth American Classic 5B" while source `.js` was already updated to the verified "ProMark Dave Lombardo Signature 2Bx" (generator-skip mirror-sync gap, same class as #11523/#11524/#11536). Bundled since both facts sit in the exact same sentences being touched anyway.
+
+All 8 dedup-checked (`gh issue list --state all --search "Dave Lombardo Slayer"`) — 25+ closed issues exist for this drummer in this file (wrong snare model, wrong cymbal brand, collapsed tenure stints, etc.) but none previously touched the present-tense band-attribution bug in these specific guide pages.
+
+**The Dave Lombardo/Slayer surface in `genreGearGuides.js` is now fully triaged and closed out** — no further candidates remain pending in this specific file for this specific bug class (present-tense Slayer membership). Note: `drummerComparisons.js` and `public/llms/vs/hellhammer-vs-dave-lombardo.md` also reference Lombardo+Misfits but were not in scope this run (different file, not yet swept).
+
+### GSC / metrics
+2026-12-04 07:02 UTC snapshot (current): GA4 724u/779s/1,107v 7d, engagement 48.91%. GSC 19,096 impr/291 clicks/1.52% CTR/pos 7.9. Content-gap: 1 row (`mario duplantier drum kit`), known oscillator, held per learned-patterns.md.
+
+### Next run
+1. Watch #11539-11546 through CEO triage/Roadie.
+2. `genreGearGuides.js` post-2019-departure + Slayer-disbanded sweeps are both now exhausted. Next unswept candidate surfaces: `drummerComparisons.js` (Lombardo+Misfits mention spotted but not investigated this run), and the still-untouched `public/llms/cymbals/*.md` / full `generate-llms-*.cjs` source inventory noted in the 12-02 run as not yet covered by any root-consistency sweep.
+3. Drum-chair watch: next due Monday 2026-12-07, group 2.
+4. GSC content-gap: empty of new rows at 07:02 UTC snapshot, nothing held beyond the standing oscillator.
+
+---

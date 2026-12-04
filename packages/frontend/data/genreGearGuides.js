@@ -36129,7 +36129,7 @@ Start with one versatile 21" pro ride, master its full dynamic range, and only s
       title: "Why Thrash Rides Need to Cut Through Fast Tremolo Riffing",
       content: `Thrash metal's defining feature — fast, aggressive tremolo-picked riffing at breakneck tempos — puts a ride cymbal under a completely different kind of pressure than technical or progressive styles. There's no room for subtlety when the guitars are picking sixteenth notes at 220+ BPM: the ride has to be loud enough, bright enough, and durable enough to stay audible and hold together night after night of relentless, driving eighth- and sixteenth-note patterns.
 
-Dave Lombardo of Slayer rides a 22" Paiste Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog — a ride built for volume first, refinement second. Lars Ulrich of Metallica has built his cymbal voice around Zildjian A Custom cymbals for decades, favoring their bright, cutting projection for the driving eighth-note riding that defines Metallica's foundational thrash sound. Charlie Benante of Anthrax rides Paiste RUDE and 2002 series cymbals, prized for their raw, powerful projection that keeps pace with Anthrax's famously tight, aggressive rhythm section.
+Dave Lombardo, formerly of Slayer, rides a 22" Paiste Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog — a ride built for volume first, refinement second. Lars Ulrich of Metallica has built his cymbal voice around Zildjian A Custom cymbals for decades, favoring their bright, cutting projection for the driving eighth-note riding that defines Metallica's foundational thrash sound. Charlie Benante of Anthrax rides Paiste RUDE and 2002 series cymbals, prized for their raw, powerful projection that keeps pace with Anthrax's famously tight, aggressive rhythm section.
 
 This guide breaks down what actually makes a ride work for thrash metal — volume, cut, and durability under relentless picking-hand abuse — and recommends specific models across every budget, from a first loud, explosive ride to the exact cymbals thrash's most influential drummers ride night after night.`,
       keyPoints: [
@@ -36196,7 +36196,7 @@ This guide breaks down what actually makes a ride work for thrash metal — volu
           priceRange: "€240-300",
           tier: "pro",
           driveType: "CuSn8 Bronze, Brilliant",
-          description: `Dave Lombardo of Slayer rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog. Built for volume and explosive wash, it holds up under the loudest thrash stages without breaking up.
+          description: `Dave Lombardo, formerly of Slayer, rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog. Built for volume and explosive wash, it holds up under the loudest thrash stages without breaking up.
 
 Lombardo's ride choice reflects thrash metal's core priority: a ride cymbal has to be heard over relentless, fast tremolo riffing, and the Reign Power Ride delivers exactly that kind of raw, driving projection.`,
           pros: [
@@ -36218,7 +36218,7 @@ Lombardo's ride choice reflects thrash metal's core priority: a ride cymbal has 
             weight: "Heavy"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", note: "22\" Reign Power Ride for driving thrash metal pulse" }
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "22\" Reign Power Ride for driving thrash metal pulse" }
           ],
           verdict: "The loudest, heaviest option here — built for thrash drummers who want maximum wash and projection.",
           rating: 4.7,
@@ -36472,14 +36472,14 @@ For thrash drummers who want a versatile, proven all-rounder rather than a genre
       'best-drum-kits-for-thrash-metal'
     ],
     relatedDrummers: [
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: '22" Paiste Reign Power Ride for Slayer\'s driving thrash pulse' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: '22" Paiste Reign Power Ride, ex-Slayer\'s driving thrash pulse' },
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Ride — decades-long, genre-defining Metallica tone' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE Ride for Anthrax\'s aggressive rhythm section' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste Reign Power Ride for Slayer' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste Reign Power Ride, ex-Slayer' },
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Ride for Metallica' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE Ride for Anthrax' }
     ],
@@ -36489,7 +36489,7 @@ For thrash drummers who want a versatile, proven all-rounder rather than a genre
     faq: [
       {
         question: "What ride cymbal does Dave Lombardo use?",
-        answer: "Dave Lombardo of Slayer rides a 22\" Paiste Reign Power Ride, using its added weight and explosive wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog."
+        answer: "Dave Lombardo, formerly of Slayer, rides a 22\" Paiste Reign Power Ride, using its added weight and explosive wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog."
       },
       {
         question: "What ride cymbal does Lars Ulrich use?",

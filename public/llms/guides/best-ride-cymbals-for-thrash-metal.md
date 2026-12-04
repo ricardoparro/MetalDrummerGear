@@ -11,7 +11,7 @@
 
 Thrash metal's defining feature — fast, aggressive tremolo-picked riffing at breakneck tempos — puts a ride cymbal under a completely different kind of pressure than technical or progressive styles. There's no room for subtlety when the guitars are picking sixteenth notes at 220+ BPM: the ride has to be loud enough, bright enough, and durable enough to stay audible and hold together night after night of relentless, driving eighth- and sixteenth-note patterns.
 
-Dave Lombardo of Slayer rides a 22" Paiste Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog — a ride built for volume first, refinement second. Lars Ulrich of Metallica has built his cymbal voice around Zildjian A Custom cymbals for decades, favoring their bright, cutting projection for the driving eighth-note riding that defines Metallica's foundational thrash sound. Charlie Benante of Anthrax rides Paiste RUDE and 2002 series cymbals, prized for their raw, powerful projection that keeps pace with Anthrax's famously tight, aggressive rhythm section.
+Dave Lombardo, formerly of Slayer, rides a 22" Paiste Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog — a ride built for volume first, refinement second. Lars Ulrich of Metallica has built his cymbal voice around Zildjian A Custom cymbals for decades, favoring their bright, cutting projection for the driving eighth-note riding that defines Metallica's foundational thrash sound. Charlie Benante of Anthrax rides Paiste RUDE and 2002 series cymbals, prized for their raw, powerful projection that keeps pace with Anthrax's famously tight, aggressive rhythm section.
 
 This guide breaks down what actually makes a ride work for thrash metal — volume, cut, and durability under relentless picking-hand abuse — and recommends specific models across every budget, from a first loud, explosive ride to the exact cymbals thrash's most influential drummers ride night after night.
 
@@ -74,7 +74,7 @@ B20 bronze (Zildjian A Custom) and CuSn8 bronze (Paiste Reign Power, RUDE, 2002)
 **Type:** CuSn8 Bronze, Brilliant  
 **Rating:** 4.7/5
 
-Dave Lombardo of Slayer rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog. Built for volume and explosive wash, it holds up under the loudest thrash stages without breaking up.
+Dave Lombardo, formerly of Slayer, rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog. Built for volume and explosive wash, it holds up under the loudest thrash stages without breaking up.
 
 Lombardo's ride choice reflects thrash metal's core priority: a ride cymbal has to be heard over relentless, fast tremolo riffing, and the Reign Power Ride delivers exactly that kind of raw, driving projection.
 
@@ -90,7 +90,7 @@ Lombardo's ride choice reflects thrash metal's core priority: a ride cymbal has 
 - Premium Paiste pricing
 
 **Who uses it:**
-- Dave Lombardo (Slayer) — 22" Reign Power Ride for driving thrash metal pulse
+- Dave Lombardo (ex-Slayer) — 22" Reign Power Ride for driving thrash metal pulse
 
 **Verdict:** The loudest, heaviest option here — built for thrash drummers who want maximum wash and projection.
 
@@ -291,7 +291,7 @@ Cutting through fast tremolo riffing is the shared goal, but brand and voicing s
 ## FAQ
 
 **What ride cymbal does Dave Lombardo use?**
-Dave Lombardo of Slayer rides a 22" Paiste Reign Power Ride, using its added weight and explosive wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog.
+Dave Lombardo, formerly of Slayer, rides a 22" Paiste Reign Power Ride, using its added weight and explosive wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog.
 
 **What ride cymbal does Lars Ulrich use?**
 Lars Ulrich of Metallica has built his cymbal voice around Zildjian A Custom cymbals for decades, favoring their bright, cutting projection for the driving eighth-note riding that defines Metallica's foundational thrash sound.
@@ -325,13 +325,13 @@ Start with a 21"-22" pro ride built for durability and projection, and choose yo
 
 ## Related Drummers
 
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — 22" Paiste Reign Power Ride for Slayer's driving thrash pulse
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — 22" Paiste Reign Power Ride, ex-Slayer's driving thrash pulse
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich) — Zildjian A Custom Ride — decades-long, genre-defining Metallica tone
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) — Paiste RUDE Ride for Anthrax's aggressive rhythm section
 
 ## Featured Drummers
 
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Paiste Reign Power Ride for Slayer
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Paiste Reign Power Ride, ex-Slayer
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich): Zildjian A Custom Ride for Metallica
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Paiste RUDE Ride for Anthrax
 

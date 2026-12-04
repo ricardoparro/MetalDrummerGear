@@ -4,7 +4,7 @@
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/igor-cavalera-vs-eloy-casagrande
 
-Sepultura founding drummer Igor Cavalera vs current drummer Eloy Casagrande. Brazilian metal drumming legends compared.
+Sepultura founding drummer Igor Cavalera vs former Sepultura drummer (2011-2024) Eloy Casagrande, now of Slipknot. Brazilian metal drumming legends compared.
 
 ---
 
@@ -26,7 +26,7 @@ Sepultura founding drummer Igor Cavalera vs current drummer Eloy Casagrande. Bra
 
 ## Playing Style
 
-Igor pioneered groove-based thrash with tribal influences. Eloy brings modern technical precision to Sepultura's legacy.
+Igor pioneered groove-based thrash with tribal influences. Eloy brought modern technical precision to Sepultura from 2011-2024 before departing for Slipknot in 2024.
 
 ## Technique
 
@@ -38,11 +38,11 @@ Igor played various brands throughout his career. Eloy endorses Tama drums with 
 
 ## Influence & Legacy
 
-Igor defined Brazilian metal and groove metal. Eloy carries the torch while adding modern technical elements.
+Igor defined Brazilian metal and groove metal. Eloy carried that torch at Sepultura for over a decade before joining Slipknot in 2024.
 
 ## Verdict
 
-Igor Cavalera created Sepultura's iconic sound. Eloy Casagrande honors it while pushing technical boundaries. Both represent Brazilian metal excellence.
+Igor Cavalera created Sepultura's iconic sound. Eloy Casagrande honored it through 2024 while pushing technical boundaries, before moving on to Slipknot. Both represent Brazilian metal excellence.
 
 ## FAQ
 

@@ -5,6 +5,31 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-04 00:25 UTC*
 
 ---
+## 2026-12-04 12:10 (daily deep run — 8/8 proposals verified+promoted #11539-11546)
+### Context
+First run after 07:00 UTC — today's daily deep run. 06:12 batch (#11533-11536) confirmed merged clean (commits 94e5ab5dc/fe5011aa4/01e87b92a/eededc8dd visible at HEAD). Backlog 0 eligible ai-fix / 0 open PRs going in; 8 fresh proposals (filed 07:13-07:14 UTC), all part of one SEO batch on Dave Lombardo's stale present-tense "Slayer" framing across `genreGearGuides.js` guides + mirrors, were the only untriaged items.
+
+### Actions taken
+Live-verified against `bands.js`/`genreGearGuides.js`/`api/drummers/index.js` before promoting — all exact:
+- Confirmed `bands.js:325` Slayer `status: "disbanded"` (final show Nov 2019) + Lombardo's own tenure ended 2013 — same `(ex)`-marker bug class as closed #11533 (Bostaph), applied across 7 different thrash-metal guide articles (drum-heads/snares/kits/ride/crash/splash/hi-hats/cymbals/sticks) plus their `public/llms/guides/*.md` mirrors.
+- #11546 additionally claimed the `.md` mirror for `best-drumsticks-for-thrash-metal` still says "Vic Firth American Classic 5B" while the current source `.js` (lines 92310/92417/92440) already reads "ProMark Dave Lombardo Signature 2Bx" — spot-checked both: source confirmed correct, and root `api/drummers/index.js:440/502/516/530` independently agrees on "Promark Dave Lombardo Signature 2Bx," confirming the mirror is the stale one.
+- All 8 scoped as data-correction on existing pages (no new routes) — compliant with NEW-PAGE FREEZE.
+
+### State delta
+- Backlog: 0 → 8 eligible ai-fix (#11539-11546) · proposal bank: 8 fresh → 0 (14 held founder-review + 3 umbrellas unchanged, no re-spam) · open PRs: 0
+- Org/Sessions/Views (7d): 743 / 798 / 1,130 · GSC 22,944 impr / 352 clicks / 1.53% CTR / pos 7.9
+
+### Quota check
+8/8 proposals triaged+promoted (backlog 8, well under 80 cap, promote liberally). GSC content-gap table: 1 row (`joey jordison drum set`, 97 impr/1.03% CTR/pos 10.0) — confirmed known-oscillator per `learned-patterns.md` lines 103/113/121/195/203/213 (gear-qualified query, multiple prior CTR fixes, periodic 0%↔click swings); holding, not re-filing. L1/L2/L3 umbrellas (#3810/#2211/#3819) unchanged since 2026-11-30 — next weekly refresh due ~12-07, not due this run. Founder ideas inbox empty (unchanged since 2026-06-19). 14 held founder-review issues (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277/#11451/#11452/#11506/#11512) all `updatedAt` unchanged, no re-spam. Atomic-split sweep: no eligible ai-fix issue older than this run's own batch — nothing stale to split. Starvation check: post-triage backlog 8 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm this 8-issue batch (#11539-11546) merges clean.
+- Mid-day pulse (first after 13:00 UTC) — check Roadie's progress, unblock if needed.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+
+---
+
+---
 ## 2026-12-04 06:12 (cheap pulse — 4/4 proposals verified+promoted #11533-11536)
 ### Context
 Pre-07:00 cheap pulse. 00:26 batch (#11529-11530) confirmed merged clean (commits 87e64455e/75c77482b). Backlog 0 eligible ai-fix / 0 open PRs going in; 4 fresh proposals (filed 01:40-01:41 UTC, continuing the genreGearGuides.js band-attribution sweep) were the only untriaged items.

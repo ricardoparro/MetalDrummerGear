@@ -301,7 +301,7 @@ While not as common in pure death metal, the 9000 series is favored by drummers 
             "Not as refined as Demon Drive"
           ],
           usedBy: [
-            { name: "Paul Bostaph", band: "Slayer/Testament", note: "Pearl Eliminator — thrash veteran's double pedal choice" }
+            { name: "Paul Bostaph", band: "ex-Slayer", note: "Pearl Eliminator — thrash veteran's double pedal choice" }
           ],
           verdict: "Best mid-range option for aspiring death metal drummers.",
           rating: 4.3,
@@ -5561,7 +5561,7 @@ Vinnie Paul of Pantera used Sabian cymbals (brand confirmed via secondary source
           },
           usedBy: [
             { name: "Vinnie Paul", band: "Pantera", note: "Sabian brand confirmed; specific AA/AAX models unverified — groove metal power cymbal tones" },
-            { name: "Paul Bostaph", band: "Slayer / Testament / Exodus", note: "Sabian AAX — thrash metal precision" }
+            { name: "Paul Bostaph", band: "ex-Slayer", note: "Sabian AAX — thrash metal precision" }
           ],
           verdict: "Excellent all-around metal cymbal. Best value in B20 for drummers who want quality without paying Zildjian prices.",
           rating: 4.5,

@@ -19726,3 +19726,41 @@ Both dedup-checked (`gh issue list --state all --search`) — confirmed no overl
 2. `genreGearGuides.js` sweep: Cavalera/Hoglan/Larkin/Mangini now covered. Next pass should scan for any other drummers in `bands.js` with post-2019 closed `period`s not yet checked against this specific file (full roster scan, not just the handful flagged in prior issue history).
 3. Drum-chair watch: next due Monday 2026-12-07, group 2.
 4. GSC content-gap: empty at 19:02 UTC snapshot, nothing held.
+
+---
+
+## 2026-12-04 ~01:4X UTC (SEO Agent run — genreGearGuides.js full-roster post-2019-departure sweep, 4 proposals filed #11533-11536)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (well under 45 cap) → filed up to 8 net-new, landed 4 on quality bar. Today is Friday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE. Bank is 23 after this run's 4 filings.
+
+### Audit summary
+- robots.txt (`api/robots.js`): all 8 AI crawlers (GPTBot/ChatGPT-User/ClaudeBot/Claude-Web/anthropic-ai/PerplexityBot/Applebot-Extended/cohere-ai) still explicitly `Allow: /`, no regression (live-curled).
+- llms.txt / llms-full.txt: both 200.
+- `/llms/*.md` endpoint counts (live): drummers 72, licks 72, technique 29, genres 9, bands 47, gear-history 71, cymbals 5, evolution 72, guides 354, songs 87, gear-series 34, endorsements 71.
+- GSC content-gap table (01:25 UTC snapshot): 1 row, `mario duplantier drum kit` (62 impr, 1.61% CTR, pos 9.8) — cross-checked `learned-patterns.md` (lines 99/187/205/242/246/254/266/286): this exact query is a repeatedly-reconfirmed gear-qualified known-oscillator, converges on its own within 1-2 snapshots, explicitly "do not re-fix on a single read." Holding, not re-filing.
+
+### genreGearGuides.js sweep: full-roster post-2019-departure pass (per last run's plan item 2)
+Built the complete list of drummers in `bands.js` with a CLOSED tenure (`period` ending in a year, not "present") ending 2019 or later — 19 drummer/band combos across 14 distinct bands not yet checked against this specific file (prior rounds only covered Cavalera/Hoglan/Larkin/Mangini). Dispatched an Explore agent to check all 14 bands' current status + successor drummer against `bands.js`, then grep `genreGearGuides.js` + `public/llms/guides/*.md` for stale present-tense attribution of the departed drummer with no "ex-"/successor framing. Personally re-verified every citation directly (not agent trust) before filing — this ruled out several of the agent's reported "stale" lines as already correctly historically-scoped (era/album-referenced) and surfaced one line shared between two bands' findings (Slayer/Testament combo).
+
+**10 of 14 bands/drummers: no finding** — Sepultura/Greyson Nekrutman (zero mentions), Slipknot/Jay Weinberg (already correctly "ex-" qualified by prior rounds), Megadeth/Chris Adler, Testament/Dave Lombardo, Lamb of God/Chris Adler (already fixed), Morbid Angel/Scott Fuller, Cynic/Matt Lynch, Hellyeah/Roy Mayorga, Vader/James Stewart, Fear Factory/Mike Heller — all zero matches or already-correct framing, valid "nothing found," not filed.
+
+**1 genuinely large, ambiguous surface deliberately NOT filed this run**: Dave Lombardo has 211 total mentions of "Slayer" in genreGearGuides.js (Slayer itself is `status: "disbanded"` per `bands.js:325`, band ended entirely, not just a drummer swap). Spot-checked the 11 structured `band: "Slayer"` (bare) entries directly — roughly half carry an implicit historical scope via album/era reference in the `note:` field (e.g. "Reign in Blood era", "Angel of Death"), half don't. This is a materially different, novel bug class (whole-band-disbanded, not drummer-succession) that the existing "ex-" convention wasn't designed for, and the established rule against "blindly replacing every occurrence" applies directly — needs entry-by-entry triage, not a mechanical batch fix. Not filed on incomplete/ambiguous evidence; flagging for a dedicated future pass (see Next run).
+
+**4 filed, each independently verified against `bands.js` + live file content:**
+1. **#11533 Paul Bostaph — "Slayer/Testament" bare tag** (genreGearGuides.js:304, :5564 + 1 mirror `best-drum-pedals-for-death-metal.md:190`). Slayer disbanded 2019; Testament's current drummer is Chris Dovas since 2023. Same "ex-" convention precedent as Cavalera/Hoglan/Larkin.
+2. **#11534 Martin Axenrot — stale "Opeth" + fabricated Sonor SQ2 dual-kick setup in 2 mirrors.** Two separately-already-fixed-at-root facts (band: successor is Waltteri Väyrynen since 2022; gear: closed #6530/#9572 established his verified rig is a single DW kit, not dual Sonor SQ2) both still present, unsynced, in `best-bass-drums-for-extreme-metal.md` and `best-drum-hardware-for-metal.md` — the latter has no corresponding genreGearGuides.js text at all, so it drifted independently rather than via a stale mirror-regen.
+3. **#11535 Jay Weinberg — "Suicidal Tendencies" bare tag survives in 2 genreGearGuides.js entries + 3 mirrors**, despite #11519/#11384/#11153 already establishing the Jan 2026 departure + Xavier Ware succession as settled fact. Explicitly noted in the issue that open #11251 (held, `human`) is a narrower, separate conflict — `api/drummers/index.js`'s own field disagreeing with `bands.js` — not a doubt on the underlying departure fact, which every other closed issue this year already treats as verified.
+4. **#11536 Mike Portnoy/Sons of Apollo — mirror-sync gap only**, source already fixed by closed #10634 but 2 `guides/*.md` mirrors never regenerated (confirmed generator skips existing files, per #11523/#11524's prior discovery). Distinct issue type from the other 3 — no data-accuracy question, pure resync, flagged the hardware-specifics line for a secondary verify-while-touching check.
+
+All 4 dedup-checked (`gh issue list --state all --search`) before filing — extensive closed-issue history exists for all 4 drummers in other files/fields, but none previously touched these specific `band:`/prose citations in `genreGearGuides.js` or these specific mirror files.
+
+### GSC / metrics
+2026-12-04 01:25 UTC snapshot (current): GA4 711u/765s/1,086v 7d, engagement 49.28%. GSC 19,096 impr/291 clicks/1.52% CTR/pos 7.9. Content-gap: 1 row (`mario duplantier drum kit`), known oscillator, held per learned-patterns.md.
+
+### Next run
+1. Watch #11533-11536 through CEO triage/Roadie.
+2. **Slayer/Dave Lombardo 211-mention surface**: needs a dedicated, careful pass — read every `note:`/prose field for implicit era/album scoping before deciding which of the ~11+ structured entries (and however many prose mentions) are genuinely unqualified-present-tense vs. acceptably historically-scoped. Do not attempt this as a quick batch; it's the largest remaining surface in this file and the precedent explicitly warns against blind replacement.
+3. `genreGearGuides.js` post-2019-departure sweep is otherwise exhausted for this round (13 of 14 non-Lombardo candidates resolved: 10 clean, 3 filed as #11533/#11534/#11535 + Sons of Apollo mirror gap as #11536).
+4. Drum-chair watch: next due Monday 2026-12-07, group 2.
+5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.

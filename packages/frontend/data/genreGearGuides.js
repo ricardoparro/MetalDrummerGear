@@ -44983,7 +44983,7 @@ Start with a 16\" crash and an 18\" crash. Then practice until your blast beats 
       title: "What Crash Cymbal Does Lars Ulrich Use?",
       content: `Thrash metal's rapid-fire 16th-note riffing and galloping rhythms need a crash that cuts instantly and speaks with authority — there's no room for a crash that washes out or gets buried under a wall of downpicked guitars. Unlike doom or sludge, where crashes can sit back in the mix, thrash demands bright, aggressive, fast-attack cymbals at every tempo from mid-paced grooves to 200+ BPM runs.
 
-Lars Ulrich of Metallica has used 18" and 19" Zildjian A Custom crashes throughout the band's career — brilliant-finish B20 bronze that delivers the cutting, articulate attack driving "Master of Puppets" and "...And Justice for All" without disappearing under Metallica's wall of guitars. Dave Lombardo of Slayer relies on 18" and 19" Paiste RUDE crashes for the explosive, aggressive character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 crashes, giving his thrash riffing the same powerful, full-bodied projection.
+Lars Ulrich of Metallica has used 18" and 19" Zildjian A Custom crashes throughout the band's career — brilliant-finish B20 bronze that delivers the cutting, articulate attack driving "Master of Puppets" and "...And Justice for All" without disappearing under Metallica's wall of guitars. Dave Lombardo, formerly of Slayer, relies on 18" and 19" Paiste RUDE crashes for the explosive, aggressive character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 crashes, giving his thrash riffing the same powerful, full-bodied projection.
 
 This guide covers exactly which crashes work for thrash metal, why brand and voicing matter, and which specific models the genre's legends use — from budget-friendly starter crashes to the professional setups heard on classic thrash records.`,
       keyPoints: [
@@ -45087,11 +45087,11 @@ Lars built one of metal's most recognizable crash sounds on the A Custom's combi
           priceRange: "€250-300",
           tier: "pro",
           driveType: "CuSn8 Bronze, Unlathed Top",
-          description: `Dave Lombardo of Slayer relies on 18" and 19" Paiste RUDE Crashes for thrash metal's most explosive, aggressive crash sound. The distinctive unlathed top surface produces a raw, trashy character with massive projection — built for a drummer who needs his crashes to sound as violent as his playing.
+          description: `Dave Lombardo, formerly of Slayer, relies on 18" and 19" Paiste RUDE Crashes for thrash metal's most explosive, aggressive crash sound. The distinctive unlathed top surface produces a raw, trashy character with massive projection — built for a drummer who needs his crashes to sound as violent as his playing.
 
 Lombardo pairs his RUDE crashes with the related 2002 Series for ride and hi-hat duties, giving him a setup that ranges from controlled and articulate to completely explosive depending on the demands of the riff. For thrash drummers who want maximum aggression and stage presence, RUDE is the choice.`,
           pros: [
-            "Dave Lombardo's proven Slayer setup — explosive crash character",
+            "Dave Lombardo's proven ex-Slayer setup — explosive crash character",
             "Raw, unlathed top surface for maximum aggression",
             "Exceptional projection at extreme stage volumes",
             "Iconic thrash metal heritage"
@@ -45109,7 +45109,7 @@ Lombardo pairs his RUDE crashes with the related 2002 Series for ride and hi-hat
             decay: "Fast, explosive"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", note: "18\" & 19\" RUDE Crashes for Slayer's violent thrash assault" }
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "18\" & 19\" RUDE Crashes for Slayer's violent thrash assault" }
           ],
           verdict: "The aggressive thrash crash. Dave Lombardo trusts RUDE for maximum violence and projection.",
           rating: 4.8,
@@ -45300,7 +45300,7 @@ While no major thrash legend is specifically associated with AAX, the series has
         {
           category: "Best for Aggression",
           pedal: "Paiste RUDE Crash",
-          reason: "Dave Lombardo's Slayer setup — raw, explosive power for the most violent thrash."
+          reason: "Dave Lombardo's ex-Slayer setup — raw, explosive power for the most violent thrash."
         },
         {
           category: "Best Mid-Range",
@@ -45324,14 +45324,14 @@ While no major thrash legend is specifically associated with AAX, the series has
     ],
     relatedDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Crash — defining thrash metal crash sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE Crash — Slayer\'s explosive crash attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE Crash — ex-Slayer\'s explosive crash attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste 2002 Crash — Anthrax\'s powerful thrash projection' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom Crash — the definitive thrash metal crash sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE Crash — Slayer\'s violent, explosive attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE Crash — ex-Slayer\'s violent, explosive attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste 2002 Crash — Anthrax\'s powerful thrash riffing projection' }
     ],
     relatedComparisons: [],
@@ -45344,7 +45344,7 @@ While no major thrash legend is specifically associated with AAX, the series has
       },
       {
         question: "What crash cymbal does Dave Lombardo use?",
-        answer: "Dave Lombardo of Slayer uses 18\" and 19\" Paiste RUDE Crashes. The CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions."
+        answer: "Dave Lombardo, formerly of Slayer, uses 18\" and 19\" Paiste RUDE Crashes. The CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions."
       },
       {
         question: "What crash cymbal does Charlie Benante use?",

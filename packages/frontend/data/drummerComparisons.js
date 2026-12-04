@@ -199,16 +199,16 @@ export const drummerComparisons = {
     slug: 'igor-cavalera-vs-eloy-casagrande',
     title: 'Igor Cavalera vs Eloy Casagrande',
     metaTitle: 'Igor Cavalera vs Eloy Casagrande - Sepultura Drummers Compared | MetalForge',
-    metaDescription: 'Sepultura founding drummer Igor Cavalera vs current drummer Eloy Casagrande. Brazilian metal drumming legends compared.',
+    metaDescription: 'Sepultura founding drummer Igor Cavalera vs former Sepultura drummer (2011-2024) Eloy Casagrande, now of Slipknot. Brazilian metal drumming legends compared.',
     category: 'thrash',
     drummers: ['igor-cavalera', 'eloy-casagrande'],
     comparison: {
-      style: 'Igor pioneered groove-based thrash with tribal influences. Eloy brings modern technical precision to Sepultura\'s legacy.',
+      style: 'Igor pioneered groove-based thrash with tribal influences. Eloy brought modern technical precision to Sepultura from 2011-2024 before departing for Slipknot in 2024.',
       technique: 'Igor invented the tribal-metal fusion with signature grooves. Eloy combines death metal speed with groove mastery.',
       gear: 'Igor played various brands throughout his career. Eloy endorses Tama drums with Paiste cymbals.',
-      influence: 'Igor defined Brazilian metal and groove metal. Eloy carries the torch while adding modern technical elements.',
+      influence: 'Igor defined Brazilian metal and groove metal. Eloy carried that torch at Sepultura for over a decade before joining Slipknot in 2024.',
     },
-    verdict: 'Igor Cavalera created Sepultura\'s iconic sound. Eloy Casagrande honors it while pushing technical boundaries. Both represent Brazilian metal excellence.',
+    verdict: 'Igor Cavalera created Sepultura\'s iconic sound. Eloy Casagrande honored it through 2024 while pushing technical boundaries, before moving on to Slipknot. Both represent Brazilian metal excellence.',
   },
 
   // Classic vs Modern Thrash

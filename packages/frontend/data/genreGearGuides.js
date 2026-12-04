@@ -73152,13 +73152,13 @@ Start with a single 10" RUDE-family splash if your production leans traditional 
       title: "A Sharp Accent for Thrash Metal's Rapid-Fire Riffing",
       content: `Thrash metal's rapid-fire 16th-note riffing and galloping rhythms leave a cymbal setup little room for anything that washes out or blurs into the next riff — every cymbal, including the smallest ones, has to speak with the same cutting authority. A splash cymbal, typically 8" to 12" in diameter, gives a thrash drummer a bright, sharp accent that decays almost instantly, punctuating a single hit at the end of a fill or a gallop-pattern break without ringing over the riff that follows.
 
-Lars Ulrich of Metallica has used 18" and 19" Zildjian A Custom crashes throughout the band's career, and the same brilliant-finish B20 bronze family extends down to a splash for the same cutting, articulate character in miniature — an accent voice consistent with the crash tone driving "Master of Puppets" and "...And Justice for All." Dave Lombardo of Slayer relies on 18" and 19" Paiste RUDE crashes for their explosive, aggressive character, and a RUDE splash gives him the same untamed punctuation at accent scale for Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 crashes, and a matching splash extends that same powerful, full-bodied projection into a single isolated stab.
+Lars Ulrich of Metallica has used 18" and 19" Zildjian A Custom crashes throughout the band's career, and the same brilliant-finish B20 bronze family extends down to a splash for the same cutting, articulate character in miniature — an accent voice consistent with the crash tone driving "Master of Puppets" and "...And Justice for All." Dave Lombardo, formerly of Slayer, relies on 18" and 19" Paiste RUDE crashes for their explosive, aggressive character, and a RUDE splash gives him the same untamed punctuation at accent scale for Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 crashes, and a matching splash extends that same powerful, full-bodied projection into a single isolated stab.
 
 This guide covers exactly which splash cymbals work for thrash metal, why brand and voicing matter, and which specific models the genre's legends run alongside their crash setups — from budget-friendly starter splashes to the professional models heard on classic thrash records.`,
       keyPoints: [
         "A splash's near-instant decay gives thrash metal drummers a cutting accent that won't blur into the next rapid-fire riff",
         "Lars Ulrich's Zildjian A Custom-family splash extends the bright, articulate crash tone behind \"Master of Puppets\" down to accent scale",
-        "Dave Lombardo's Paiste RUDE splash matches the same explosive, aggressive character behind Slayer's crash sound",
+        "Dave Lombardo's Paiste RUDE splash matches the same explosive, aggressive character behind his ex-Slayer crash sound",
         "Charlie Benante's Paiste RUDE/2002 splash gives Anthrax's riffing the same powerful, full-bodied projection at accent scale"
       ]
     },
@@ -73259,7 +73259,7 @@ That bright, articulate character is exactly what a thrash drummer wants from a 
 
 That untamed, aggressive character makes it a natural fit for thrash drummers who want their accent cymbal to sound as raw and explosive as their crash setup.`,
           pros: [
-            "Same RUDE family behind Dave Lombardo's explosive Slayer crash sound",
+            "Same RUDE family behind Dave Lombardo's explosive ex-Slayer crash sound",
             "Completely unlathed CuSn8 bronze for a trashy, immediate accent",
             "Thick, durable construction built for fast, aggressive playing",
             "Fast decay ideal for isolated accent hits inside gallop riffing"
@@ -73276,9 +73276,9 @@ That untamed, aggressive character makes it a natural fit for thrash drummers wh
             weight: "Thin"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", note: "RUDE-family splash alongside 18\"/19\" RUDE crashes" }
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "RUDE-family splash alongside 18\"/19\" RUDE crashes" }
           ],
-          verdict: "The most explosive, aggressive splash here, matching Dave Lombardo's untamed Slayer crash sound.",
+          verdict: "The most explosive, aggressive splash here, matching Dave Lombardo's untamed ex-Slayer crash sound.",
           rating: 4.6,
           affiliateLink: "https://www.thomann.de/intl/paiste_rude_splash_10.htm?partner_id=metalforge"
         },
@@ -73465,7 +73465,7 @@ A solid alternative for drummers who don't want to commit to either the fully br
         {
           category: "Most Aggressive",
           pedal: "Paiste RUDE Splash",
-          reason: "The explosive, untamed accent that matches Dave Lombardo's Slayer crash sound."
+          reason: "The explosive, untamed accent that matches Dave Lombardo's ex-Slayer crash sound."
         },
         {
           category: "Best Budget",
@@ -73488,7 +73488,7 @@ A solid alternative for drummers who don't want to commit to either the fully br
     ],
     relatedDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom-family splash alongside 18"/19" A Custom crashes — Metallica\'s cutting accent voice' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE-family splash — Slayer\'s most violent, explosive passages' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE-family splash — ex-Slayer\'s most violent, explosive passages' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste 2002 splash — Anthrax\'s powerful, full-bodied crash projection' }
     ],
     relatedComparisons: [],
@@ -73497,7 +73497,7 @@ A solid alternative for drummers who don't want to commit to either the fully br
     faq: [
       {
         question: "Do thrash metal drummers use splash cymbals?",
-        answer: "Yes — Lars Ulrich (Metallica), Dave Lombardo (Slayer), and Charlie Benante (Anthrax) all run a splash within the same cymbal family as their crash setups, giving fills and gallop-pattern breaks a distinct, cutting accent voice."
+        answer: "Yes — Lars Ulrich (Metallica), Dave Lombardo (ex-Slayer), and Charlie Benante (Anthrax) all run a splash within the same cymbal family as their crash setups, giving fills and gallop-pattern breaks a distinct, cutting accent voice."
       },
       {
         question: "What splash cymbal size works best for thrash metal?",

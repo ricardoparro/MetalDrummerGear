@@ -187,7 +187,7 @@ While not as common in pure death metal, the 9000 series is favored by drummers 
 
 **Who uses it:**
 - Chris Adler (ex-Lamb of God) — Groove metal precision
-- Paul Bostaph (Slayer/Testament) — Thrash veteran
+- Paul Bostaph (ex-Slayer) — Thrash veteran
 
 **Verdict:** Premium chain drive for drummers who want feel over pure speed. Excellent for death/groove styles.
 

@@ -11,7 +11,7 @@
 
 The thrash metal snare sound is unmistakable—a sharp, cutting crack that slices through downtuned guitars and thundering bass drums. From Lars Ulrich's iconic snare on "Master of Puppets" to Dave Lombardo's machine-gun assault on "Reign in Blood," the right snare drum is essential to the thrash sound.
 
-Unlike other metal subgenres, thrash demands a snare that can be heard clearly at high tempos without getting buried. The Big Four drummers—Lars Ulrich (Metallica), Dave Lombardo (Slayer), Charlie Benante (Anthrax), and the late Nick Menza (Megadeth)—each developed distinctive snare tones that became part of thrash's DNA.
+Unlike other metal subgenres, thrash demands a snare that can be heard clearly at high tempos without getting buried. The Big Four drummers—Lars Ulrich (Metallica), Dave Lombardo (ex-Slayer), Charlie Benante (Anthrax), and the late Nick Menza (Megadeth)—each developed distinctive snare tones that became part of thrash's DNA.
 
 The secret? Metal shells (steel, brass, or bronze), medium-high tuning, and sizes that provide both crack and body. Whether you're playing crossover thrash at 200 BPM or groove-thrash patterns, your snare needs to speak with authority.
 
@@ -95,7 +95,7 @@ Lars Ulrich used a Supraphonic on "Master of Puppets," establishing the gold sta
 
 **Who uses it:**
 - Lars Ulrich (Metallica) — Master of Puppets sessions
-- Dave Lombardo (Slayer) — Various Slayer albums
+- Dave Lombardo (ex-Slayer) — Various Slayer albums
 - Gene Hoglan (ex-Death/ex-Testament) — Classic recordings
 - Countless session drummers (Various) — The studio standard
 
@@ -211,7 +211,7 @@ Dave Lombardo has used Yamaha snares at various points in his career, appreciati
 - Subtle differences from cheaper options
 
 **Who uses it:**
-- Dave Lombardo (Slayer) — Various recordings
+- Dave Lombardo (ex-Slayer) — Various recordings
 - Tommy Lee (Mötley Crüe) — Hair metal icon
 
 ### 6. Ludwig Black Magic 14x8 — Ludwig

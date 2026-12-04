@@ -692,7 +692,7 @@ Nicko McBrain of Iron Maiden has used Remo heads throughout his career, contribu
           usedBy: [
             { name: "Nicko McBrain", band: "Iron Maiden", note: "Remo endorser — warm classic tone" },
             { name: "Bill Ward", band: "Black Sabbath", note: "The original heavy metal drum tone" },
-            { name: "Dave Lombardo", band: "Slayer", note: "Used Ambassador-style heads in early career" },
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "Used Ambassador-style heads in early career" },
             { name: "Charlie Benante", band: "Anthrax", note: "Traditional thrash tone foundation" },
             { name: "Mike Mangini", band: "Godsmack", note: "Remo endorser for complex dynamics" }
           ],
@@ -5803,7 +5803,7 @@ Buy cymbals in person if possible — sound and feel matter more than specificat
       title: "The Thrash Snare Sound: Cut, Crack, and Power",
       content: `The thrash metal snare sound is unmistakable—a sharp, cutting crack that slices through downtuned guitars and thundering bass drums. From Lars Ulrich's iconic snare on "Master of Puppets" to Dave Lombardo's machine-gun assault on "Reign in Blood," the right snare drum is essential to the thrash sound.
 
-Unlike other metal subgenres, thrash demands a snare that can be heard clearly at high tempos without getting buried. The Big Four drummers—Lars Ulrich (Metallica), Dave Lombardo (Slayer), Charlie Benante (Anthrax), and the late Nick Menza (Megadeth)—each developed distinctive snare tones that became part of thrash's DNA.
+Unlike other metal subgenres, thrash demands a snare that can be heard clearly at high tempos without getting buried. The Big Four drummers—Lars Ulrich (Metallica), Dave Lombardo (ex-Slayer), Charlie Benante (Anthrax), and the late Nick Menza (Megadeth)—each developed distinctive snare tones that became part of thrash's DNA.
 
 The secret? Metal shells (steel, brass, or bronze), medium-high tuning, and sizes that provide both crack and body. Whether you're playing crossover thrash at 200 BPM or groove-thrash patterns, your snare needs to speak with authority.
 
@@ -5898,7 +5898,7 @@ Dave Lombardo and Gene Hoglan are among the thrash drummers who've relied on a S
             throwOff: "P85 snare strainer"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", note: "Various Slayer albums" },
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "Various Slayer albums" },
             { name: "Gene Hoglan", band: "ex-Death/ex-Testament", note: "Classic recordings" },
             { name: "Countless session drummers", band: "Various", note: "The studio standard" }
           ],
@@ -7367,7 +7367,7 @@ For thrash metal, the Reference Pure's thin-shell design delivers attack and sen
             tomSizes: "Various configurations"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer / Misfits", note: "Pearl endorser — relentless thrash precision" }
+            { name: "Dave Lombardo", band: "ex-Slayer / Misfits", note: "Pearl endorser — relentless thrash precision" }
           ],
           verdict: "The sensitive thrash kit. Best for technical thrash players who want feel and attack in equal measure.",
           rating: 4.6,

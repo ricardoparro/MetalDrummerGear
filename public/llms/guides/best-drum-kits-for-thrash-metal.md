@@ -53,7 +53,7 @@ Hand-crafted in Oxnard, California with individually selected maple shells. DW's
 - **Best for:** Technical thrash; players who want sensitivity and attack
 
 **Who uses it:**
-- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — Pearl endorser; relentless Slayer precision across multiple decades of thrash
+- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — Pearl endorser; relentless ex-Slayer precision across multiple decades of thrash
 
 Pearl's SST (Superior Shell Technology) construction with thin 6-ply maple delivers exceptional sensitivity. The pure shell design (no reinforcement rings) lets the maple vibrate freely for a richer fundamental note while still maintaining the punch needed for high-tempo thrash patterns. Best for technical thrash players who need both feel and attack.
 

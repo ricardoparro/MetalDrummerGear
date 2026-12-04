@@ -11,14 +11,14 @@
 
 Progressive metal kits are frequently the largest in all of metal — massive multi-tom arrays, wide multi-cymbal spreads, auxiliary percussion, and often full electronic trigger setups, all built to support compositions that shift constantly between odd meters, dynamics, and textures within a single song. Supporting that scale of instrumentation with standalone stands alone quickly becomes impossible; progressive metal is the genre where rack systems went from a convenience to an outright necessity.
 
-Mike Portnoy, Dream Theater's original drummer and now of Sons of Apollo, built his reputation on some of the largest, most elaborate kits in progressive metal history, anchored by Tama Iron Cobra Power Glide hardware and a Tama 1st Chair Ergo-Rider Throne engineered for the stamina his marathon, multi-part arrangements demand. Mike Mangini, who joined Dream Theater in 2010, runs a Pearl Demon Drive-anchored rig that integrates a Roland SPD-SX sampling pad directly into his hardware setup — a hybrid acoustic-electronic build that pushes hardware flexibility further than almost any other progressive metal rig. Danny Carey of Tool relies on Sonor Giant Step Twin Effect hardware and a Sonor Drummer Throne to anchor a kit that also carries Mandala Drum electronic pads, while Mario Duplantier of Gojira depends on Tama Iron Cobra 900 hardware and a matching Tama 1st Chair Ergo-Rider Throne to support Gojira's blend of technical precision and crushing weight.
+Mike Portnoy, Dream Theater's original drummer, built his reputation on some of the largest, most elaborate kits in progressive metal history, anchored by his Tama Iron Cobra Power Glide Twin Pedal and heavy-duty hardware engineered for the demands of his marathon, multi-part arrangements. Mike Mangini, who joined Dream Theater in 2010, runs a Pearl Demon Drive-anchored rig that integrates a Roland SPD-SX sampling pad directly into his hardware setup — a hybrid acoustic-electronic build that pushes hardware flexibility further than almost any other progressive metal rig. Danny Carey of Tool relies on Sonor Giant Step Twin Effect hardware and a Sonor Drummer Throne to anchor a kit that also carries Mandala Drum electronic pads, while Mario Duplantier of Gojira depends on Tama Iron Cobra 900 hardware and a matching Tama 1st Chair Ergo-Rider Throne to support Gojira's blend of technical precision and crushing weight.
 
 This guide breaks down what actually makes progressive metal hardware capable of supporting a genuinely large, multi-part kit, which specific hardware the genre's most demanding players actually rely on, and where to spend versus where to save.
 
 **Key Points:**
 
 - Progressive metal kits are often the largest in metal, making rack systems a necessity rather than a convenience
-- Mike Portnoy's Tama hardware and Ergo-Rider throne were built to support some of the genre's most elaborate multi-part kits
+- Mike Portnoy's Tama Iron Cobra Power Glide Twin Pedal hardware was built to support some of the genre's most elaborate multi-part kits
 - Mike Mangini's Pearl-anchored rig integrates a Roland SPD-SX directly into the hardware, a hybrid acoustic-electronic build
 - Danny Carey and Mario Duplantier both prove that heavy multi-tom, multi-cymbal demands need hardware engineered for real structural load
 

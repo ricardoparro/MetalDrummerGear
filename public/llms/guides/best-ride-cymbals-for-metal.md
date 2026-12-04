@@ -12,7 +12,7 @@ Metal drummers looking for a ride cymbal that cuts through a dense, downtuned mi
 
 The ride cymbal carries the pulse under blast beats, drives double-bass verses, and — via its bell — cuts through a wall of guitars when a fill or chorus needs extra punch. A ride that's too thin washes out under gain-drenched mixes; one that's too dark disappears entirely once the whole band kicks in.
 
-George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride for the piercing accents that cut through Nile's dense technical death metal arrangements past 240 BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects for dry, controlled stick definition, while Dave Lombardo (Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash. Gene Hoglan has played a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades.
+George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride for the piercing accents that cut through Nile's dense technical death metal arrangements past 240 BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects for dry, controlled stick definition, while Dave Lombardo (ex-Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash. Gene Hoglan has played a 22" Sabian AAX Ride across ex-Death, ex-Testament, and Dethklok for over two decades.
 
 ---
 
@@ -69,7 +69,7 @@ A dry, controlled body with an unlathed raw bell for a distinctly clear accent p
 - **Best for:** Thrash and groove metal volume
 
 **Who uses it:**
-- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — Slayer; driving thrash metal pulse
+- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — ex-Slayer; driving thrash metal pulse
 
 A heavier, more explosive ride designed to hold up under the loudest thrash and groove metal stages without breaking up.
 

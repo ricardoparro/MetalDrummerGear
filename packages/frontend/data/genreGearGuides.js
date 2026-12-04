@@ -34794,7 +34794,7 @@ Start wired and budget-friendly with something like the Shure SE215, and upgrade
       title: "Why the Ride Cymbal Matters More Than You Think in Metal",
       content: `The ride cymbal is the least glamorous piece of a metal drummer's setup and one of the most important. It's the cymbal carrying the pulse under blast beats, driving double-bass verses, and — via its bell — cutting through a wall of downtuned guitars when a fill or chorus needs extra punch. A ride that's too thin washes out under gain-drenched mixes; a ride that's too dark disappears entirely once the whole band kicks in.
 
-George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, using its oversized bell for the piercing accents that cut through Nile's dense technical death metal arrangements even at 240+ BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason — a bigger bell means a ride that still speaks clearly buried under a full mix. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects, prizing its dry, controlled stick definition for complex progressive metal passages, while Dave Lombardo (Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash suited to thrash. Gene Hoglan — "The Atomic Clock" — has played a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades.
+George Kollias (Nile) rides a 21" Zildjian A Custom Mega Bell Ride, using its oversized bell for the piercing accents that cut through Nile's dense technical death metal arrangements even at 240+ BPM. Mario Duplantier (Gojira) plays a 21" Zildjian Z Custom Mega Bell Ride for the same reason — a bigger bell means a ride that still speaks clearly buried under a full mix. Mike Portnoy runs a 21" Sabian Raw Bell Dry Ride across Dream Theater and his other projects, prizing its dry, controlled stick definition for complex progressive metal passages, while Dave Lombardo (ex-Slayer) rides a 22" Paiste Reign Power Ride for a heavier, more explosive wash suited to thrash. Gene Hoglan — "The Atomic Clock" — has played a 22" Sabian AAX Ride across Death, Testament, and Dethklok for over two decades.
 
 This guide breaks down what actually separates a great metal ride from a mediocre one — bell size, weight, and alloy — and recommends specific models across every budget, from a first upgrade off a stock cymbal pack to the exact cymbals metal's most demanding drummers ride night after night.`,
       keyPoints: [
@@ -34974,7 +34974,7 @@ Mike Portnoy rides a 21" version across Dream Theater, Liquid Tension Experiment
           driveType: "CuSn8 Bronze, Brilliant",
           description: `The Reign Power Ride is built for volume and wash — a heavier, more explosive ride designed to hold up under the loudest thrash and groove metal stages without breaking up.
 
-Dave Lombardo (Slayer) rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog.`,
+Dave Lombardo (ex-Slayer) rides a 22" Reign Power Ride, using its added weight and wash for the driving, aggressive pulse behind Slayer's thrash-defining catalog.`,
           pros: [
             "Loud, explosive wash built for the heaviest stages",
             "Dave Lombardo's proven thrash metal standard",
@@ -34993,7 +34993,7 @@ Dave Lombardo (Slayer) rides a 22" Reign Power Ride, using its added weight and 
             weight: "Heavy"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", note: "22\" Reign Power Ride for driving thrash metal pulse" }
+            { name: "Dave Lombardo", band: "ex-Slayer", note: "22\" Reign Power Ride for driving thrash metal pulse" }
           ],
           verdict: "The loudest, heaviest option — built for thrash and groove metal drummers who want maximum wash.",
           rating: 4.6,

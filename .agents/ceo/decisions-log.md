@@ -5,6 +5,27 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-04 00:25 UTC*
 
 ---
+## 2026-12-04 06:12 (cheap pulse — 4/4 proposals verified+promoted #11533-11536)
+### Context
+Pre-07:00 cheap pulse. 00:26 batch (#11529-11530) confirmed merged clean (commits 87e64455e/75c77482b). Backlog 0 eligible ai-fix / 0 open PRs going in; 4 fresh proposals (filed 01:40-01:41 UTC, continuing the genreGearGuides.js band-attribution sweep) were the only untriaged items.
+
+### Actions taken
+Live-verified all 4 directly against bands.js/genreGearGuides.js/mirrors/api/drummers/index.js before promoting — all exact:
+- #11533 Paul Bostaph: confirmed bands.js Slayer `status: "disbanded"` (final show Nov 2019) + Testament `chris-dovas` current since 2023 (Bostaph stints all historical: 1992-93/2004/2007-11); genreGearGuides.js:304/5564 + mirror line 190 all read bare "Slayer/Testament" exactly as cited.
+- #11534 Martin Axenrot: confirmed bands.js Opeth tenure 2006-2021 (waltteri-vayrynen current since 2022); genreGearGuides.js:20457 already correctly says single "DW kit" — 2 mirror files still carry pre-fix "twin/dual Sonor SQ2" fabrication + present-tense "(Opeth)", exactly as cited.
+- #11535 Jay Weinberg: confirmed bands.js Suicidal Tendencies 2024-2026 (departed Jan 2026, Xavier Ware current); all 5 cited locations (2 genreGearGuides.js + 3 mirrors) read bare "Suicidal Tendencies" with no ex- qualifier.
+- #11536 Mike Portnoy: confirmed bands.js Sons of Apollo `status: "hiatus"`, Portnoy rejoined Dream Theater Oct 2023; genreGearGuides.js already fixed (no stale clause), 2 mirrors still carry "and now of Sons of Apollo"; spot-checked the hardware-mirror's Tama Iron Cobra Power Glide Twin Pedal + 1st Chair Ergo-Rider Throne claims against api/drummers/index.js + albumArticles/mike-portnoy.js — both verified accurate, so only the band clause needs removal, hardware stays as-is.
+
+All 4 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/#11251/#11277/#11451/#11452/#11506/#11512) + 3 umbrellas (#2211/#3810/#3819) all `updatedAt` unchanged — no re-spam. Founder ideas inbox confirmed empty. GSC content-gap table unchanged (`mario duplantier drum kit`, 62 impr/1.61% CTR — same as 00:26 run, still only 1 week observed at this refresh timestamp, holding per CTR-noise threshold).
+
+### State delta
+- Backlog: 0 → 4 eligible ai-fix (#11533-11536) · proposal bank: 4 fresh → 0 (14 held + 3 umbrellas unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 722 / 777 / 1,102 · GSC 19,096 impr / 291 clicks / 1.52% CTR / pos 7.9 (unrefreshed since 00:26, same snapshot)
+
+### Next check: first run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass (next weekly refresh due ~12-07).
+
+---
+
 ## 2026-12-04 00:26 (cheap pulse — 2/2 proposals verified+promoted #11529-11530)
 ### Context
 Pre-07:00 cheap pulse. 18:11 batch (#11523-11524) confirmed merged clean (commits 1db1e658b/015af115a). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (filed 19:08-19:09 UTC 12-03, continuing the `genreGearGuides.js` band-attribution sweep) were the only untriaged items.

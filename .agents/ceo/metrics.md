@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-04 01:25 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-04 06:12 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,42 +8,42 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 711 |
-| Sessions | 765 |
-| Page views | 1,086 |
-| Engagement rate | 49.28% |
-| Avg session (s) | 109 |
+| Active users | 722 |
+| Sessions | 777 |
+| Page views | 1,102 |
+| Engagement rate | 48.78% |
+| Avg session (s) | 107 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 67 | 58 |
+| / | 68 | 59 |
 | /drummers | 31 | 8 |
 | /drummer/mario-duplantier | 20 | 10 |
 | /drummer/bill-ward | 14 | 9 |
 | /drummers/mario-duplantier/evolution | 14 | 2 |
 | /kit-builder | 12 | 5 |
 | /drummer/ben-koller | 11 | 9 |
+| /articles/from-mars-to-sirius-drum-setup | 10 | 8 |
 | /articles/slipknot-self-titled-drum-setup | 10 | 9 |
-| /articles/from-mars-to-sirius-drum-setup | 9 | 7 |
-| /drummer/eloy-casagrande | 9 | 6 |
+| /songs/fastest-metal-songs | 10 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 470 | 418 |
-| Direct | 292 | 291 |
-| Unassigned | 11 | 9 |
+| Organic Search | 481 | 428 |
+| Direct | 293 | 292 |
+| Unassigned | 17 | 15 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 191 | 170 |
+| United States | 199 | 177 |
 | Singapore | 175 | 175 |
-| Canada | 39 | 34 |
-| Brazil | 36 | 36 |
-| Germany | 31 | 29 |
+| Canada | 40 | 35 |
+| Brazil | 37 | 37 |
+| Germany | 32 | 30 |
 | Australia | 26 | 24 |
 | United Kingdom | 21 | 18 |
 | China | 10 | 4 |

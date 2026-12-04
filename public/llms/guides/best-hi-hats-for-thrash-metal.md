@@ -11,7 +11,7 @@
 
 Hi-hats carry thrash metal's relentless rhythm guitar work more than any other cymbal in the kit. Sixteenth-note downpicking, rapid-fire gallop rhythms, and constant tempo surges all demand a hi-hat that responds instantly and stays articulate under the genre's dense, aggressive riffing — a sluggish or washy pair simply can't keep pace with 200+ BPM thrash.
 
-Lars Ulrich of Metallica has used 14" Dyno Beat Hi-Hats from the Zildjian A Custom Series throughout the band's career, giving Metallica's dense guitar walls a tight, cutting chick sound that has defined the classic thrash metal hi-hat tone since the "Load" sessions. Dave Lombardo of Slayer relies on Paiste's RUDE and 2002 Series for a raw, explosive hi-hat character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors the same Paiste RUDE and 2002 combination, giving his thrash riffing the same powerful, full-bodied projection.
+Lars Ulrich of Metallica has used 14" Dyno Beat Hi-Hats from the Zildjian A Custom Series throughout the band's career, giving Metallica's dense guitar walls a tight, cutting chick sound that has defined the classic thrash metal hi-hat tone since the "Load" sessions. Dave Lombardo, formerly of Slayer, relies on Paiste's RUDE and 2002 Series for a raw, explosive hi-hat character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors the same Paiste RUDE and 2002 combination, giving his thrash riffing the same powerful, full-bodied projection.
 
 This guide covers exactly what makes a great thrash metal hi-hat — weight, finish, and response — and which specific models the genre's Big Four-era legends play, from budget starter pairs to the professional setups heard on classic and modern thrash records.
 
@@ -97,7 +97,7 @@ Lars built one of metal's most recognizable hi-hat sounds on the Dyno Beat's com
 **Material:** CuSn8 Bronze, Unlathed Top  
 **Rating:** 4.8/5
 
-Dave Lombardo of Slayer and Charlie Benante of Anthrax both rely on Paiste's RUDE Series 14" Hi-Hats for thrash metal's most explosive, aggressive hi-hat sound. The RUDE's distinctive unlathed top surface produces a raw, trashy character with massive projection — built for drummers who need their hi-hats to sound as violent as their playing.
+Dave Lombardo, formerly of Slayer, and Charlie Benante of Anthrax both rely on Paiste's RUDE Series 14" Hi-Hats for thrash metal's most explosive, aggressive hi-hat sound. The RUDE's distinctive unlathed top surface produces a raw, trashy character with massive projection — built for drummers who need their hi-hats to sound as violent as their playing.
 
 Both Lombardo and Benante pair their RUDE hi-hats with the related 2002 Series for ride and crash duties, giving them a setup that ranges from tight and articulate to completely explosive depending on the demands of the riff. For thrash drummers who want maximum aggression and stage presence, RUDE is the choice.
 
@@ -114,7 +114,7 @@ Both Lombardo and Benante pair their RUDE hi-hats with the related 2002 Series f
 - Less refined articulation than Zildjian A Custom
 
 **Who uses it:**
-- Dave Lombardo (Slayer) — RUDE Hi-Hats — explosive crash character for Slayer's violent thrash assault
+- Dave Lombardo (ex-Slayer) — RUDE Hi-Hats — explosive crash character for Slayer's violent thrash assault
 - Charlie Benante (Anthrax) — RUDE Hi-Hats — powerful, full-bodied projection for Anthrax's thrash riffing
 
 **Verdict:** The aggressive thrash hi-hat. Two genre legends trust RUDE for maximum violence and projection.
@@ -143,7 +143,7 @@ For drummers who want the powerful Paiste character without the raw, unlathed RU
 - Premium pricing
 
 **Who uses it:**
-- Dave Lombardo (Slayer) — 2002 Hi-Hats for relentless thrash precision
+- Dave Lombardo (ex-Slayer) — 2002 Hi-Hats for relentless thrash precision
 - Charlie Benante (Anthrax) — 2002 Hi-Hats for Anthrax's thrash attack
 
 **Verdict:** The power option for thrash metal. Big, full hi-hats that speak with authority.
@@ -263,7 +263,7 @@ The choice between Zildjian A Custom and Paiste RUDE/2002 is the defining decisi
 Lars Ulrich of Metallica uses 14" Dyno Beat Hi-Hats from the Zildjian A Custom Series, part of his full A Custom cymbal setup since Metallica's 1996 "Load" sessions. The brilliant finish B20 bronze delivers a tight, cutting chick that cuts through Metallica's dense wall of guitars.
 
 **What hi-hats does Dave Lombardo use?**
-Dave Lombardo of Slayer uses 14" hi-hats from Paiste's RUDE Series, paired with the related 2002 Series for tighter, more controlled hi-hat work. The raw, unlathed CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions.
+Dave Lombardo, formerly of Slayer, uses 14" hi-hats from Paiste's RUDE Series, paired with the related 2002 Series for tighter, more controlled hi-hat work. The raw, unlathed CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions.
 
 **What hi-hats does Charlie Benante use?**
 Charlie Benante of Anthrax uses the same Paiste RUDE and 2002 hi-hat setup as Dave Lombardo — 14" pairs delivering full-bodied CuSn8 bronze projection through Anthrax's thrash riffing.
@@ -297,13 +297,13 @@ Don't overlook the budget tier — Zildjian ZBT and Sabian AAX both provide genu
 ## Related Drummers
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich) — Zildjian A Custom Dyno Beat — defining thrash metal hi-hat sound
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — Paiste RUDE — Slayer's explosive hi-hat attack
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — Paiste RUDE — ex-Slayer's explosive hi-hat attack
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) — Paiste RUDE & 2002 — Anthrax's powerful thrash projection
 
 ## Featured Drummers
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich): Zildjian A Custom Dyno Beat — the definitive thrash metal hi-hat sound
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Paiste RUDE — Slayer's violent, explosive hi-hat attack
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Paiste RUDE — ex-Slayer's violent, explosive hi-hat attack
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Paiste RUDE & 2002 — Anthrax's powerful thrash riffing projection
 
 ---

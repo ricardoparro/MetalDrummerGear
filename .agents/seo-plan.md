@@ -19807,3 +19807,38 @@ All 8 dedup-checked (`gh issue list --state all --search "Dave Lombardo Slayer"`
 4. GSC content-gap: empty of new rows at 07:02 UTC snapshot, nothing held beyond the standing oscillator.
 
 ---
+
+## 2026-12-04 ~13:1X UTC (SEO Agent run — drummerComparisons.js sweep opened, 2 proposals filed #11551-11552)
+
+### Context
+Bank check: 25 open `seo-proposal` at run start (well under the 45 cap) → filed up to 8 net-new, landed 2 on quality bar. Today is Friday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE. Bank is 27 after this run's 2 filings.
+
+### Audit summary
+- robots.txt (live-curled): all 8 AI crawlers still explicitly `Allow: /`, no regression.
+- GSC content-gap table (13:02 UTC snapshot): 1 row, `joey jordison drum set` (97 impr, 1.03% CTR, pos 10.0) — reconfirmed known-oscillator per `learned-patterns.md` (4+ prior dedicated CTR fixes: #2544/#2867/#3059/#3412, oscillates 1-2%). Holding, not re-filing.
+
+### New sweep opened: drummerComparisons.js (per last run's explicit next-step)
+Per last run's plan item 2, investigated the Dave Lombardo+Misfits mention flagged but not chased last run: WebSearched and confirmed Dave Lombardo genuinely drummed for Misfits' 2016 Riot Fest reunion shows (Rolling Stone/Loudwire/Consequence/MetalSucks all corroborate) — **not a fabrication, ruled out, no issue needed.**
+
+Redirected the sweep to the same stale-band-attribution bug class already fixed in `genreGearGuides.js`/`techniques.js` this week, applied to `drummerComparisons.js`'s 227 comparison-pair entries. Dispatched an Explore agent to scan the full file against `bands.js` for the known post-2019 drum-chair changes (Cavalera, Casagrande, Adler, Weinberg, Larkin, Mangini, Hoglan, Axenrot, Bostaph/Lombardo-Slayer-disbanded); personally re-verified every citation directly against live file content + `bands.js` before filing (not agent trust) — this caught 1 miscategorization in the agent's report (it initially flagged a clean entry as stale) and surfaced the real pattern: **most Shannon Larkin comparison entries in this file already got the 2024-retirement fix (shannon-larkin-vs-vinnie-paul, -dirk-verbeuren, -mario-duplantier, mikkey-dee-vs-shannon-larkin, and the `shannon-larkin-vs-abe-cunningham` direction all correctly say "until departing in 2024" / "no longer with the band as of 2024"), but 6 specific entries were missed**, plus a second, unrelated drummer (Eloy Casagrande) still wrong in an old-format legacy entry:
+
+1. **#11551 — 6 entries still frame Shannon Larkin as Godsmack's current drummer** (`abe-cunningham-vs-shannon-larkin`, `shannon-larkin-vs-jay-weinberg`, `john-otto-vs-shannon-larkin`, `shannon-larkin-vs-bill-ward`, `eloy-casagrande-vs-shannon-larkin`, `shannon-larkin-vs-jaska-raatikainen`) — each has zero mention of his 2024 retirement anywhere in the entry (style/influence/verdict/faq), despite sibling entries in the exact same file already getting this right. All 6 corresponding `public/llms/vs/*.md` mirrors carry the identical stale prose (confirmed the mirrors' subtitle lines already correctly say "ex-Godsmack" — only the body prose is stale, meaning the subtitle tag is derived differently than the copied prose).
+2. **#11552 — `igor-cavalera-vs-eloy-casagrande` still frames Eloy Casagrande as Sepultura's current drummer** — an old-format/terse legacy entry (metaDescription literally says "current drummer"), zero mention he left for Slipknot in 2024. Distinct from closed #5650 (which fixed a wrong-band fabrication — "Metallica" → "Slipknot" — but never touched this tenure-timing framing) and from #6350/#8844 (gear-only fixes) — confirmed via direct read that the mirror's subtitle/gear-table are already correct (from those gear fixes) but the body prose sections are not.
+
+Spot-checked 2 more candidates from the same file and ruled them out as correctly historically-scoped, not filed: `vinnie-paul-vs-art-cruz` (already correctly treats Art Cruz as current, references Chris Adler only as legacy context) and `chris-adler-vs-joey-jordison` (an old-format entry framed entirely in past tense about both drummers' 2000s-era peak, no present-tense current-band claim to be stale).
+
+Both filed issues dedup-checked (`gh issue list --state all --search`) — extensive closed-issue history exists for Shannon Larkin/Eloy Casagrande gear and band-name fabrications in this exact file, but none previously addressed this specific present-tense-tenure-framing bug in these 7 entries.
+
+**`drummerComparisons.js` sweep is NOT exhausted** — only checked the known post-2019-departure drummer list plus 2 ad-hoc candidates; the file has 227 entries total and hasn't had a full root-consistency pass the way `genreGearGuides.js` got this week.
+
+### GSC / metrics
+2026-12-04 13:02 UTC snapshot (current): GA4 747u/802s/1,134v 7d, engagement 48.38%. GSC 22,944 impr/352 clicks/1.53% CTR/pos 7.9. Content-gap: 1 row (`joey jordison drum set`), known oscillator, held per learned-patterns.md.
+
+### Next run
+1. Watch #11551-11552 through CEO triage/Roadie.
+2. `drummerComparisons.js` sweep: continue past the known-departure-list check — do a fuller pass across all 227 entries for the same present-tense-tenure bug class (not yet attempted at that scale), and/or extend to other already-fixed-elsewhere drummers (Mangini/Hoglan/Bostaph appeared clean in the entries checked this run, but weren't exhaustively checked across every one of their comparison pairs).
+3. `public/llms/cymbals/*.md` / full `generate-llms-*.cjs` source inventory still not covered by any root-consistency sweep — remains a future candidate.
+4. Drum-chair watch: next due Monday 2026-12-07, group 2.
+5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+---

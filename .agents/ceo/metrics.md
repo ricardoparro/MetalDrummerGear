@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-04 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-04 18:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 747 |
-| Sessions | 802 |
-| Page views | 1,134 |
-| Engagement rate | 48.38% |
+| Active users | 769 |
+| Sessions | 827 |
+| Page views | 1,161 |
+| Engagement rate | 48.13% |
 | Avg session (s) | 106 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 68 | 59 |
+| / | 69 | 60 |
 | /drummers | 31 | 8 |
 | /drummer/mario-duplantier | 20 | 10 |
 | /drummer/bill-ward | 14 | 9 |
@@ -31,21 +31,21 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 491 | 438 |
-| Direct | 308 | 307 |
-| Unassigned | 22 | 20 |
+| Organic Search | 499 | 445 |
+| Direct | 324 | 322 |
+| Unassigned | 15 | 15 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 202 | 180 |
-| Singapore | 188 | 188 |
+| United States | 206 | 183 |
+| Singapore | 202 | 202 |
 | Canada | 40 | 35 |
 | Brazil | 37 | 37 |
-| Germany | 32 | 30 |
+| Germany | 34 | 32 |
 | Australia | 27 | 25 |
-| United Kingdom | 21 | 18 |
+| United Kingdom | 23 | 20 |
 | China | 12 | 6 |
 | Finland | 11 | 10 |
 | Netherlands | 10 | 9 |

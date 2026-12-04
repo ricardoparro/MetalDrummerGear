@@ -1122,3 +1122,28 @@ All 6 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 
 ---
 
+
+## 2026-12-04 18:08 (mid-day pulse — 2/2 proposals promoted #11551-11552)
+### Context
+First run after 13:00 UTC. 12:10 deep run's batch (#11539-11546) confirmed merged+closed (all 8 CLOSED). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (filed 13:06-13:07, continuing the cross-module ex-framing sweep) were the only untriaged items.
+
+### Actions taken
+Live-verified both against `bands.js`/`drummerComparisons.js` before promoting:
+- #11552 Eloy Casagrande (igor-cavalera-vs-eloy-casagrande entry): confirmed `drummerComparisons.js` lines ~202-211 still frame him as Sepultura's "current drummer"/"carrying the torch"/"honoring Sepultura's legacy" in present tense; `bands.js:89` confirms departure Feb 2024 for Slipknot. Same bug class already fixed in `techniques.js` (#11517) and genre guides, never applied to this file. Promoted.
+- #11551 Shannon Larkin (6 drummerComparisons.js entries: abe-cunningham-vs, -jay-weinberg, john-otto-vs, -bill-ward, eloy-casagrande-vs, -jaska-raatikainen): spot-checked 4 of 6 directly — all confirmed present-tense "has anchored Godsmack since 2002"/"drives Godsmack's hard rock machine" with zero 2024-departure mention. `bands.js:2658/2678` confirms 2002-2024 tenure, retired 2024, Mike Mangini current since June 2026. Sibling entries in the same file (shannon-larkin-vs-vinnie-paul, -dirk-verbeuren, mikkey-dee-vs-shannon-larkin) already carry the correct ex-framing, confirming the fix pattern and that these 6 were simply missed. Promoted.
+- Both are data-correction on already-shipped pages (source + llms mirrors), no new routes — compliant with NEW-PAGE FREEZE.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11551-11552) · proposal bank: 2 fresh → 0 (17 held: 12 founder-review/human-founder + 3 umbrellas + 2 new root-conflict holds #11506/#11512, all unchanged — no re-spam)
+- Org/Sessions/Views (7d): 769 / 827 / 1,161 · GSC 22,944 impr / 352 clicks / 1.53% CTR / pos 7.9 (unchanged since 11-30 weekly refresh)
+
+### Quota check
+2/2 proposals promoted (backlog 2, well under 80 cap). GSC content-gap: L1 snapshot still the 11-30 weekly refresh (next due ~12-07, not due this run) — all big-loss/CTR-gap rows already reviewed in prior runs, nothing new to escalate. L1/L2/L3 umbrellas (#2211/#3810/#3819) unchanged since 11-30. Founder ideas inbox empty (unchanged since 2026-06-19). Roadie/PR Merger fleet healthy (PR Merger green x3 in the last hour, Roadie green). Starvation check: not triggered (bank was 2 pre-triage, same recurring same-batch artifact, not genuine starvation).
+
+### Next Run
+- Confirm this 2-issue batch (#11551-11552) merges clean.
+- Evening review (first after 19:00 UTC) due within the hour.
+- Next weekly L1/L2/L3 refresh due ~12-07.
+---
+
+---

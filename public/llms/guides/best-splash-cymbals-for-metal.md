@@ -92,7 +92,7 @@ Jay Weinberg's touring cymbal setup runs a 10" splash within his broader Zildjia
 - 10" size limited to accent use, not a crash substitute
 
 **Who uses it:**
-- Jay Weinberg (Suicidal Tendencies) — 10" splash within Zildjian K Custom touring rig
+- Jay Weinberg (ex-Suicidal Tendencies) — 10" splash within Zildjian K Custom touring rig
 
 **Verdict:** The best all-around pro splash for cutting accents with real tonal complexity.
 

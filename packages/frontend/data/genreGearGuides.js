@@ -50561,7 +50561,7 @@ Because the RT-30 is Roland's platform, it pairs cleanly with any Roland module 
           },
           usedBy: [
             { name: "Charlie Benante", band: "Anthrax", note: "Roland electronic triggers for consistent live kick/snare attack" },
-            { name: "Jay Weinberg", band: "Suicidal Tendencies", note: "Roland Electronics across his touring rigs" }
+            { name: "Jay Weinberg", band: "ex-Suicidal Tendencies", note: "Roland Electronics across his touring rigs" }
           ],
           verdict: "The touring-proven standard for acoustic kick and snare reinforcement in metal.",
           rating: 4.7,
@@ -109717,7 +109717,7 @@ For a metalcore drummer building a first serious touring rig, the Armory pack de
       },
       {
         question: "What hardware does Jay Weinberg use?",
-        answer: "Jay Weinberg uses DW hardware, proven across Slipknot's famously physically demanding live show and now his touring schedule with Suicidal Tendencies."
+        answer: "Jay Weinberg uses DW hardware, proven across Slipknot's famously physically demanding live show and his subsequent touring schedule with ex-Suicidal Tendencies."
       },
       {
         question: "Is budget hardware reliable enough for metalcore touring?",

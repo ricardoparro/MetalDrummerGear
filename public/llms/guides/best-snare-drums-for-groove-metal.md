@@ -11,7 +11,7 @@
 
 Groove metal isn't chasing blast beat speed — it's built on mid-tempo, riff-locked power, which means the snare has to deliver maximum crack and body on every single backbeat rather than surviving hundreds of rapid strokes per minute. Where black or death metal snares are tuned for endurance under extreme tempo, groove metal snares are tuned for weight: every hit has to land like a sledgehammer against down-tuned, syncopated riffs.
 
-Vinnie Paul built the genre's template on a deep 14x8" ddrum Vinnie Paul Signature steel snare, engineered for maximum projection and crack to cut through Pantera's wall of distorted guitars on "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took the opposite depth approach with a shallow 14x5.5" Mapex Chris Adler Signature Walnut/Maple snare, punching through dense guitar walls with a fast, articulate crack tuned for Lamb of God's syncopated riff-locking grooves. Shannon Larkin of Godsmack splits the difference with a 14x6.5" Pearl Reference Brass snare, delivering a powerful, cutting attack across two decades of multi-platinum groove-driven hard rock. Igor Cavalera of Sepultura and Cavalera Conspiracy anchors his kit with a Tama S.L.P. 14x6.5" G-Maple snare, supplying the punishing crack behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
+Vinnie Paul built the genre's template on a deep 14x8" ddrum Vinnie Paul Signature steel snare, engineered for maximum projection and crack to cut through Pantera's wall of distorted guitars on "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took the opposite depth approach with a shallow 14x5.5" Mapex Chris Adler Signature Walnut/Maple snare, punching through dense guitar walls with a fast, articulate crack tuned for Lamb of God's syncopated riff-locking grooves. Shannon Larkin of ex-Godsmack splits the difference with a 14x6.5" Pearl Reference Brass snare, delivering a powerful, cutting attack across two decades of multi-platinum groove-driven hard rock. Igor Cavalera of Sepultura and Cavalera Conspiracy anchors his kit with a Tama S.L.P. 14x6.5" G-Maple snare, supplying the punishing crack behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
 
 This guide breaks down steel, walnut/maple, brass, and maple snare options for groove metal — comparing shell depth, material, and tuning approach across four of the genre's most influential drummers, with recommendations from budget to professional touring rigs.
 
@@ -132,12 +132,12 @@ The walnut/maple hybrid shell gives a dry, focused crack that punches through de
 **Material:** Brass (14x6.5")  
 **Rating:** 4.5/5
 
-Shannon Larkin of Godsmack has driven two decades of multi-platinum groove-driven hard rock on a Pearl Reference 14x6.5" brass snare, chosen for its powerful, cutting attack across albums like "Faceless," "IV," and "When Legends Rise." Brass sits between steel's brightness and maple's warmth, giving Larkin a snare that cuts through Godsmack's heavy, riff-driven arrangements while retaining more tonal complexity than a pure steel shell.
+Shannon Larkin of ex-Godsmack has driven two decades of multi-platinum groove-driven hard rock on a Pearl Reference 14x6.5" brass snare, chosen for its powerful, cutting attack across albums like "Faceless," "IV," and "When Legends Rise." Brass sits between steel's brightness and maple's warmth, giving Larkin a snare that cuts through ex-Godsmack's heavy, riff-driven arrangements while retaining more tonal complexity than a pure steel shell.
 
 Pearl's Reference Series SST (Superior Shell Technology) construction maximizes resonance and consistency, making it a reliable choice for drummers who need both power and dynamic range across long, heavy touring schedules.
 
 **Pros:**
-- Shannon Larkin's Godsmack setup — proven across two decades of platinum-selling groove metal/hard rock
+- Shannon Larkin's ex-Godsmack setup — proven across two decades of platinum-selling groove metal/hard rock
 - Brass shell balances brightness and warmth better than pure steel or maple
 - SST construction for consistent resonance and touring reliability
 - 6.5" depth splits the difference between Vinnie Paul's 8" and Chris Adler's 5.5"
@@ -149,7 +149,7 @@ Pearl's Reference Series SST (Superior Shell Technology) construction maximizes 
 - Brass shells are heavier than steel or wood equivalents
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 14x6.5" Pearl Reference Brass — powerful, cutting groove metal/hard rock attack
+- Shannon Larkin (ex-Godsmack) — 14x6.5" Pearl Reference Brass — powerful, cutting groove metal/hard rock attack
 
 **Verdict:** The balanced choice for groove metal. Brass warmth and cutting power in one reliable, road-tested package.
 
@@ -313,14 +313,14 @@ Budget shouldn't stop you either. A Pearl Export or Mapex Storm Series snare wil
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — ddrum Signature steel snare — foundational groove metal crack
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Mapex Signature Walnut/Maple — Lamb of God syncopated precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Pearl Reference Brass — Godsmack groove-driven power
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Pearl Reference Brass — ex-Godsmack groove-driven power
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal groove metal
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): ddrum Signature steel snare — foundational groove metal crack
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Mapex Signature Walnut/Maple — Lamb of God syncopated precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Pearl Reference Brass — Godsmack groove-driven power
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Pearl Reference Brass — ex-Godsmack groove-driven power
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal groove metal
 
 ---

@@ -11,7 +11,7 @@
 
 Groove metal is built on mid-tempo, syncopated riffs that lock tight with the bass and guitar — the whole genre depends on a drummer landing accents with precision rather than speed. A splash cymbal's sharp, near-instant decay is a natural fit for that job: a bright accent voice, typically 8" to 12" in diameter, that punctuates a single syncopated stab or the tail end of a breakdown without washing over the next bar the way a full-size crash would.
 
-Art Cruz runs a 10" splash within his broader Zildjian A Custom rig for Lamb of God, a clean, focused accent that suits groove metal's syncopated riff-locking. Shannon Larkin runs a 10" Sabian AAX Splash within his AAX and HHX touring setup for Godsmack, giving the band's groove-driven, radio-ready rhythms a quick, cutting punctuation option beyond his X-Plosion crashes.
+Art Cruz runs a 10" splash within his broader Zildjian A Custom rig for Lamb of God, a clean, focused accent that suits groove metal's syncopated riff-locking. Shannon Larkin runs a 10" Sabian AAX Splash within his AAX and HHX touring setup for ex-Godsmack, giving the band's groove-driven, radio-ready rhythms a quick, cutting punctuation option beyond his X-Plosion crashes.
 
 Despite that real-world use, a splash remains one of the most overlooked cymbals in a groove metal setup. Where a second crash or a china tends to make the shopping list early on, a splash usually only gets added once a drummer notices every syncopated accent and breakdown hit sounds tonally identical against a standard crash-and-ride rig. That's a real gap in a genre built almost entirely around landing accents with impact — a splash is one of the cheapest, smallest ways to close it. This guide covers what actually matters when choosing a splash cymbal for groove metal — size, construction, and trash treatment — with specific recommendations across every budget.
 
@@ -19,7 +19,7 @@ Despite that real-world use, a splash remains one of the most overlooked cymbals
 
 - A splash's fast decay gives groove metal's syncopated riff-locking a distinct accent voice a full-size crash can't replicate
 - Art Cruz runs a 10" splash within his Zildjian A Custom rig for a clean, focused accent in Lamb of God
-- Shannon Larkin's 10" Sabian AAX Splash punctuates Godsmack's groove-driven rhythms beyond his X-Plosion crashes
+- Shannon Larkin's 10" Sabian AAX Splash punctuates ex-Godsmack's groove-driven rhythms beyond his X-Plosion crashes
 - A splash is one of the cheapest, smallest ways to add tonal contrast to accents and breakdown hits
 
 ---
@@ -76,7 +76,7 @@ Some drummers stack a splash on top of a hi-hat or another small cymbal to creat
 
 AAX's bright, explosive voicing carries over into its splash, delivering a clean, cutting accent that punches through a dense, down-tuned mix without the grittier edge of a trash treatment.
 
-Shannon Larkin's Godsmack cymbal setup runs a 10" AAX Splash alongside his AAX X-Plosion crashes, giving the band's groove-driven, radio-ready rhythms a bright, immediate punctuation option for fills and accents.
+Shannon Larkin's ex-Godsmack cymbal setup runs a 10" AAX Splash alongside his AAX X-Plosion crashes, giving the band's groove-driven, radio-ready rhythms a bright, immediate punctuation option for fills and accents.
 
 **Pros:**
 - Bright, explosive attack consistent with AAX X-Plosion crashes
@@ -90,7 +90,7 @@ Shannon Larkin's Godsmack cymbal setup runs a 10" AAX Splash alongside his AAX X
 - Sold individually, adding to overall cymbal setup cost
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 10" AAX Splash within Sabian AAX/HHX touring rig
+- Shannon Larkin (ex-Godsmack) — 10" AAX Splash within Sabian AAX/HHX touring rig
 
 **Verdict:** The most explosive, cutting clean splash here, proven in groove-driven radio-ready material.
 
@@ -242,7 +242,7 @@ Splash cymbals for groove metal generally split into two tonal camps:
 
 ## Our Top Picks
 
-- **Best Overall:** Sabian AAX Splash — A bright, explosive accent voice proven in Shannon Larkin's Godsmack touring setup.
+- **Best Overall:** Sabian AAX Splash — A bright, explosive accent voice proven in Shannon Larkin's ex-Godsmack touring setup.
 - **Best Budget:** Zildjian Planet Z Splash — A genuinely usable, bright entry-level splash for learning accent placement and technique.
 - **Best for Bright Crash Setups:** Meinl Byzance Dark Splash — A dry, controlled decay that adds contrast without piling on more brightness.
 - **Most Versatile:** Sabian HHX Evolution Splash — A crisp, articulate splash that responds well across a wide dynamic range, for drummers who don't already run AAX or A Custom.
@@ -255,7 +255,7 @@ Splash cymbals for groove metal generally split into two tonal camps:
 Art Cruz of Lamb of God runs a 10" splash within his broader Zildjian A Custom touring rig, giving his breakdown hits and syncopated accents a clean, focused accent voice.
 
 **What splash cymbal does Shannon Larkin use?**
-Shannon Larkin of Godsmack plays a 10" Sabian AAX Splash within his AAX and HHX touring setup, delivering a bright, cutting accent voice for Godsmack's groove-driven, radio-ready rhythms.
+Shannon Larkin of ex-Godsmack plays a 10" Sabian AAX Splash within his AAX and HHX touring setup, delivering a bright, cutting accent voice for ex-Godsmack's groove-driven, radio-ready rhythms.
 
 **What's a trash splash, and is it different from a regular splash?**
 A trash splash uses rivets or an FX treatment to add a dirtier, more aggressive decay compared to a standard clean splash. It suits groove metal's syncopated, riff-locked accents better than a smoothly ringing splash for drummers wanting a grittier edge.
@@ -287,7 +287,7 @@ Start with a single 9"-10" splash in whichever voicing contrasts with (or matche
 ## Related Drummers
 
 - [Art Cruz](https://metalforge.io/drummer/art-cruz) — 10" Zildjian splash within his A Custom touring rig — Lamb of God's syncopated, riff-locked accent voice
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — 10" Sabian AAX Splash — Godsmack's groove-driven, radio-ready punctuation
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — 10" Sabian AAX Splash — ex-Godsmack's groove-driven, radio-ready punctuation
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX Crash-based setup that groove metal's founding cutting voice is built around
 
 ---

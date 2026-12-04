@@ -11,7 +11,7 @@
 
 Sludge metal shares doom's commitment to slow, riff-driven weight, but layers in a grittier, more aggressive edge borrowed from hardcore and Southern groove. That combination asks a bass drum pedal to deliver a thick, heavy hit that locks in with a crushing, down-tuned riff — with heavier spring tension and a durable build that can survive both the constant weighted strokes and the occasional faster, riffier passage that separates sludge from pure doom.
 
-Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual bass drums with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
+Igor Cavalera's Pearl Eliminator double pedal anchors Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness with reliable, controlled response. Mario Duplantier skips a double pedal entirely, driving Gojira's dual bass drums with two independent Tama Iron Cobra 900 Power Glide pedals for crushing, tectonic weight. Brann Dailor pairs his kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, and Shannon Larkin's Tama Iron Cobra 600 gives ex-Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end.
 
 This guide breaks down drive systems, spring tension, and beater mass for sludge-metal bass drum pedals — comparing single and dual independent setups across four drummers whose lineages define the genre's crushing, riff-driven foundation, with recommendations from budget to professional touring rigs.
 
@@ -152,12 +152,12 @@ DW's signature smooth, dependable action gives sludge's heavy, down-tuned groove
 **Type:** Chain (Power Glide)  
 **Rating:** 4.2/5
 
-Shannon Larkin's Tama Iron Cobra 600 gives Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end — proof that a steel-frame, budget-tier pedal can deliver genuine sludge-appropriate weight without flagship pricing.
+Shannon Larkin's Tama Iron Cobra 600 gives ex-Godsmack's platinum-selling, groove-heavy sludge influence its weighted, dependable low end — proof that a steel-frame, budget-tier pedal can deliver genuine sludge-appropriate weight without flagship pricing.
 
 Its wide tension range makes it easy to dial in the heavier spring setting sludge's down-tuned grooves reward, while the Power Glide cam keeps things consistent hit after hit.
 
 **Pros:**
-- Shannon Larkin's proven Godsmack setup
+- Shannon Larkin's proven ex-Godsmack setup
 - Wide spring tension range for heavier, weighted grooves
 - Steel frame durability at an accessible price
 - Clear upgrade path to the 900 series
@@ -167,7 +167,7 @@ Its wide tension range makes it easy to dial in the heavier spring setting sludg
 - Fewer adjustment options than the 900 series
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Weighted, dependable low end for platinum-selling groove-heavy material
+- Shannon Larkin (ex-Godsmack) — Weighted, dependable low end for platinum-selling groove-heavy material
 
 **Verdict:** Best budget entry point into sludge metal's weighted, groove-driven low end.
 
@@ -242,7 +242,7 @@ No. Mario Duplantier of Gojira drives dual bass drums with two fully independent
 Brann Dailor pairs his kit with a DW 5000 Series pedal on Mastodon's crushing early catalog, relying on the Turbo drive system's subtle acceleration for extra impact punch without needing extreme spring tension.
 
 **What's a good budget bass drum pedal for sludge metal?**
-The Tama Iron Cobra 600 (around €200-300) — the same pedal Shannon Larkin uses with Godsmack — gives you a wide spring tension range for dialing in heavier, groove-appropriate weight without flagship pricing.
+The Tama Iron Cobra 600 (around €200-300) — the same pedal Shannon Larkin uses with ex-Godsmack — gives you a wide spring tension range for dialing in heavier, groove-appropriate weight without flagship pricing.
 
 ---
 
@@ -270,7 +270,7 @@ Whatever you choose: dial in heavier tension for the down-tuned groove first, th
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Pearl Eliminator — reliable, controlled tonnage for tribal, down-tuned heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual independent Tama Iron Cobra 900 pedals for Gojira's tectonic low end
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — DW 5000 Series pedal for Mastodon's crushing early catalog
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Tama Iron Cobra 600 for Godsmack's groove-heavy sludge influence
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Tama Iron Cobra 600 for ex-Godsmack's groove-heavy sludge influence
 
 ## Featured Drummers
 

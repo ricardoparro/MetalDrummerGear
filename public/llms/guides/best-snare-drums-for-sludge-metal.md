@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a snare voice that's fundamentally different from thrash or death metal's bright, cutting crack. Where speed-driven subgenres need a snare that punches through fast picking, sludge's slow, crushing grooves reward a thick, damp, low-tuned snare that adds tonnage rather than cut, punctuated by sudden bursts of hardcore-derived speed.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge, having built the band's early catalog on "Remission" (2002) and "Leviathan" (2004) — plays a Gretsch Brann Dailor Signature 14"x6.5" maple snare whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a tribal-influenced, down-tuned heaviness on a Tama S.L.P. G-Maple snare that parallels sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack plays a Ddrum Shannon Larkin Signature 14"x6.5" snare built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a Sonor SQ2 custom snare that gives crushing, down-tuned passages their tectonic body.
+Brann Dailor of Mastodon — the genre's most direct working analogue currently profiled at MetalForge, having built the band's early catalog on "Remission" (2002) and "Leviathan" (2004) — plays a Gretsch Brann Dailor Signature 14"x6.5" maple snare whose warm, musical resonance anchors Mastodon's crushing, down-tuned sludge riffs. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a tribal-influenced, down-tuned heaviness on a Tama S.L.P. G-Maple snare that parallels sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of ex-Godsmack plays a Ddrum Shannon Larkin Signature 14"x6.5" snare built for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock. Mario Duplantier of Gojira rounds out the lineup with a Sonor SQ2 custom snare that gives crushing, down-tuned passages their tectonic body.
 
 This guide breaks down shell depth, material, and tuning for sludge metal snares — comparing thick, damp tone across four drummers whose lineages share sludge's foundational commitment to weight and riff-driven aggression, with recommendations from budget to professional touring rigs.
 
@@ -132,15 +132,15 @@ The G-Maple shell delivers a grinding, resonant low-end that suits sludge's tonn
 **Material:** Maple/Steel hybrid (14x6.5")  
 **Rating:** 4.4/5
 
-Shannon Larkin's Ddrum Signature snare gives Godsmack's slow-building, riff-locked grooves the same patient, weight-over-speed philosophy that defines sludge metal's rhythmic foundation — proof the genre's crushing template can translate into platinum-selling hard rock.
+Shannon Larkin's Ddrum Signature snare gives ex-Godsmack's slow-building, riff-locked grooves the same patient, weight-over-speed philosophy that defines sludge metal's rhythmic foundation — proof the genre's crushing template can translate into platinum-selling hard rock.
 
 Designed for durability and powerful projection, this signature snare handles the deep pocket and dynamic control Larkin's playing demands, from quiet verses to explosive, tonnage-first choruses.
 
 **Pros:**
-- Shannon Larkin's Godsmack setup — sludge's tempo-disciplined heaviness in a mainstream hard rock context
+- Shannon Larkin's ex-Godsmack setup — sludge's tempo-disciplined heaviness in a mainstream hard rock context
 - Built for durability and powerful, cutting projection
 - 6.5" depth balances weight with reliable backbeat definition
-- Proven across Godsmack's platinum-selling catalog
+- Proven across ex-Godsmack's platinum-selling catalog
 - More accessible pricing than boutique signature snares
 
 **Cons:**
@@ -149,7 +149,7 @@ Designed for durability and powerful projection, this signature snare handles th
 - Less common outside North American retailers
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 14x6.5" Ddrum Signature — sludge's patient, riff-locked weight in hard rock
+- Shannon Larkin (ex-Godsmack) — 14x6.5" Ddrum Signature — sludge's patient, riff-locked weight in hard rock
 
 **Verdict:** Best for sludge-influenced hard rock. Larkin's setup proves the genre's weight-over-speed philosophy scales to arenas.
 
@@ -312,14 +312,14 @@ Budget shouldn't stop you either. A Pearl Export or Ludwig Acrolite will teach r
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Gretsch Signature — Mastodon sludge metal's most direct working analogue
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Ddrum Signature — Godsmack sludge-influenced hard rock weight
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Ddrum Signature — ex-Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Sonor SQ2 custom — Gojira tectonic, sludge-adjacent precision
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Tama Starclassic Performer B/B — Mastodon sludge metal's most direct working analogue
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Tama S.L.P. G-Maple — Sepultura / Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Ddrum Signature — Godsmack sludge-influenced hard rock weight
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Ddrum Signature — ex-Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Tama S.L.P. G-Maple — Gojira technical death metal, down-tuned weight
 
 ---

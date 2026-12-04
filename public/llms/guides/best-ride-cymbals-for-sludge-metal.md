@@ -11,7 +11,7 @@
 
 Sludge metal grew out of the 1980s New Orleans scene by fusing doom metal's down-tuned, riff-locked weight with hardcore punk's raw aggression — and that fusion demands a ride voice fundamentally different from thrash or death metal's bright, cutting attack. Where speed-driven subgenres need a ride that cuts through fast picking, sludge's slow, crushing grooves reward a dark, trashy wash that adds tonnage, punctuated by sudden bursts of hardcore-derived speed that still need real articulation.
 
-Brann Dailor of Mastodon — the genre's most direct working analogue — rides a 21" Meinl Byzance Ghost Ride, its shimmering, dark overtones sitting beneath Mastodon's polyrhythmic, down-tuned guitar layers. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on a 22" Paiste RUDE Power Ride, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of Godsmack rides a 21" Sabian HHX Raw Bell Dry Ride for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira rounds out the lineup on a 21" Zildjian Z Custom Mega Bell Ride, giving crushing, down-tuned passages their tectonic body.
+Brann Dailor of Mastodon — the genre's most direct working analogue — rides a 21" Meinl Byzance Ghost Ride, its shimmering, dark overtones sitting beneath Mastodon's polyrhythmic, down-tuned guitar layers. Igor Cavalera of Sepultura and Cavalera Conspiracy brings a harsher, tribal-influenced edge on a 22" Paiste RUDE Power Ride, a parallel to sludge's own tonnage-first foundation from an entirely different regional lineage. Shannon Larkin of ex-Godsmack rides a 21" Sabian HHX Raw Bell Dry Ride for the slow-building, riff-locked grooves that carry sludge's patient heaviness into mainstream hard rock, while Mario Duplantier of Gojira rounds out the lineup on a 21" Zildjian Z Custom Mega Bell Ride, giving crushing, down-tuned passages their tectonic body.
 
 This guide breaks down what actually makes a ride work for sludge metal — dark wash, weight, and consistency across crawling and sudden hardcore-fast tempos — and recommends specific models across every budget, from a first dark-toned ride to the exact cymbals sludge metal's closest working lineage rides night after night.
 
@@ -130,14 +130,14 @@ Where Dailor's Byzance Ghost Ride leans warm and dark, Cavalera's RUDE Power Rid
 **Type:** B20 Bronze, Raw Bell  
 **Rating:** 4.5/5
 
-Shannon Larkin's 21" Sabian HHX Raw Bell Dry Ride gives Godsmack's slow-building, riff-locked grooves the same patient, weight-over-speed philosophy that defines sludge metal's rhythmic foundation. Its dark, focused rhythmic clarity added definition across albums like "Faceless," "IV," and "When Legends Rise."
+Shannon Larkin's 21" Sabian HHX Raw Bell Dry Ride gives ex-Godsmack's slow-building, riff-locked grooves the same patient, weight-over-speed philosophy that defines sludge metal's rhythmic foundation. Its dark, focused rhythmic clarity added definition across albums like "Faceless," "IV," and "When Legends Rise."
 
 The dry, controlled voicing keeps the ride legible through sludge's slow, riff-locked passages without ever washing into a shapeless roar — a proven setup as a longtime Sabian cymbal artist.
 
 **Pros:**
-- Shannon Larkin's Godsmack setup — sludge's tempo-disciplined heaviness in a mainstream hard rock context
+- Shannon Larkin's ex-Godsmack setup — sludge's tempo-disciplined heaviness in a mainstream hard rock context
 - Dry, focused tone adds dark rhythmic clarity beneath riff-driven verses
-- Proven across Godsmack's platinum-selling catalog
+- Proven across ex-Godsmack's platinum-selling catalog
 - Reliable Sabian build quality for heavy touring use
 
 **Cons:**
@@ -146,7 +146,7 @@ The dry, controlled voicing keeps the ride legible through sludge's slow, riff-l
 - Less common outside North American retailers
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 21" HHX Raw Bell Dry Ride — sludge's patient, riff-locked weight in hard rock
+- Shannon Larkin (ex-Godsmack) — 21" HHX Raw Bell Dry Ride — sludge's patient, riff-locked weight in hard rock
 
 **Verdict:** Best for sludge-influenced hard rock. Larkin's ride proves the genre's weight-over-speed philosophy scales to arenas.
 
@@ -293,7 +293,7 @@ Warm, weighted tone stays broadly consistent across sludge metal's closest worki
 Brann Dailor of Mastodon rides a 21" Meinl Byzance Ghost Ride, whose shimmering, dark overtones add rhythmic texture beneath Mastodon's polyrhythmic, down-tuned sludge riffs.
 
 **What ride cymbal do sludge metal drummers use?**
-Brann Dailor (Mastodon) rides a 21" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura / Cavalera Conspiracy) rides a 22" Paiste RUDE Power Ride, Shannon Larkin (Godsmack) rides a 21" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21" Zildjian Z Custom Mega Bell Ride.
+Brann Dailor (Mastodon) rides a 21" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura / Cavalera Conspiracy) rides a 22" Paiste RUDE Power Ride, Shannon Larkin (ex-Godsmack) rides a 21" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21" Zildjian Z Custom Mega Bell Ride.
 
 **What size ride cymbal is best for sludge metal?**
 21"-22" is the sludge metal range. Brann Dailor, Shannon Larkin, and Mario Duplantier all ride 21", while Igor Cavalera's 22" Paiste RUDE Power Ride leans into a bit more low-end weight.
@@ -327,7 +327,7 @@ Start with a 21"-22" dark or warm-toned ride, and step up to a Mega Bell design 
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — 21" Meinl Byzance Ghost Ride — Mastodon's most direct sludge analogue
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — 22" Paiste RUDE Power Ride — Sepultura / Cavalera Conspiracy tribal weight
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — 21" Sabian HHX Raw Bell Dry Ride — Godsmack patient heaviness
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — 21" Sabian HHX Raw Bell Dry Ride — ex-Godsmack patient heaviness
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — 21" Zildjian Z Custom Mega Bell Ride — Gojira tectonic body
 
 ## Featured Drummers

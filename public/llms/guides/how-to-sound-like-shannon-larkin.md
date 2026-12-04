@@ -1,17 +1,17 @@
-# How to Sound Like Shannon Larkin — Godsmack Drum Sound Guide
+# How to Sound Like Shannon Larkin — ex-Godsmack Drum Sound Guide
 
 **Drummer:** Shannon Larkin  
-**Band:** Godsmack  
+**Band:** ex-Godsmack  
 **Genre:** Hard Rock / Alternative Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-shannon-larkin
 
 ## Overview
 
-Shannon Larkin (born April 24, 1967, in Chicago, Illinois) joined Godsmack in 2002, stepping into a band that had already achieved mainstream success. Rather than disrupting that success, Larkin amplified it — bringing a harder, more aggressive approach to the groove-first aesthetic that defines Godsmack's sound. His debut, Faceless (2003), immediately demonstrated what he added: thunderous backbeats, driving double-bass that adds intensity without sacrificing groove, and a physical authority that fills arenas.
+Shannon Larkin (born April 24, 1967, in Chicago, Illinois) joined ex-Godsmack in 2002, stepping into a band that had already achieved mainstream success. Rather than disrupting that success, Larkin amplified it — bringing a harder, more aggressive approach to the groove-first aesthetic that defines ex-Godsmack's sound. His debut, Faceless (2003), immediately demonstrated what he added: thunderous backbeats, driving double-bass that adds intensity without sacrificing groove, and a physical authority that fills arenas.
 
-Before Godsmack, Larkin played with Ugly Kid Joe and Wrathchild America, developing a versatile style that serves both radio-accessible hard rock and more aggressive alternative metal. With Godsmack, he found the ideal context. Songs like "Straight Out of Line," "I Stand Alone," and "Cryin' Like a Bitch" are heavy enough for metal fans while remaining anthemic and hook-driven for mainstream audiences.
+Before ex-Godsmack, Larkin played with Ugly Kid Joe and Wrathchild America, developing a versatile style that serves both radio-accessible hard rock and more aggressive alternative metal. With ex-Godsmack, he found the ideal context. Songs like "Straight Out of Line," "I Stand Alone," and "Cryin' Like a Bitch" are heavy enough for metal fans while remaining anthemic and hook-driven for mainstream audiences.
 
-What distinguishes Larkin from purely metal drummers is his sense of pocket. His double-bass runs don't blast through songs as pure speed displays — they lock into the guitar riffs and serve the groove. His snare attacks are back-heavy (falling slightly behind the beat for a heavier, dragging feel), a signature of groove rock and blues-influenced drumming rather than the forward-driving precision of metal. This micro-placement is what makes Godsmack's groove feel heavy rather than technical.
+What distinguishes Larkin from purely metal drummers is his sense of pocket. His double-bass runs don't blast through songs as pure speed displays — they lock into the guitar riffs and serve the groove. His snare attacks are back-heavy (falling slightly behind the beat for a heavier, dragging feel), a signature of groove rock and blues-influenced drumming rather than the forward-driving precision of metal. This micro-placement is what makes ex-Godsmack's groove feel heavy rather than technical.
 
 ## Kit Setup
 
@@ -71,18 +71,18 @@ Larkin plays with a heavy, **matched grip** approach that prioritizes feel and a
 ## FAQ
 
 **Q: What drum kit does Shannon Larkin play?**  
-A: Shannon Larkin plays Ddrum Reflex Series drums. Ddrum's Reflex line features basswood/poplar shells with a punchy, dry attack suited to hard rock arena environments. His configuration runs double 22" bass drums and four toms (10", 12", 14", 16"). He has been a Ddrum endorser for much of his tenure with Godsmack since 2002.
+A: Shannon Larkin plays Ddrum Reflex Series drums. Ddrum's Reflex line features basswood/poplar shells with a punchy, dry attack suited to hard rock arena environments. His configuration runs double 22" bass drums and four toms (10", 12", 14", 16"). He has been a Ddrum endorser for much of his tenure with ex-Godsmack since 2002.
 
 **Q: What cymbals does Shannon Larkin use?**  
 A: Shannon Larkin uses Sabian HHX Series cymbals. His setup includes 14" HHX Evolution hi-hats, 18" and 19" HHX crashes, a 21" HHX Groove Ride, and an 18" HHX China. The HHX series' bright, cutting character projects through dense guitar arrangements at live arena volumes.
 
 **Q: What is Shannon Larkin's signature drumming technique?**  
-A: Larkin's signature is his combination of heavy groove pocket and selective double-bass deployment. Unlike metal drummers who run double-bass continuously, Larkin uses it as a groove intensifier — deploying it at key moments to add bottom-end density and lift without blasting throughout. His back-heavy snare placement (falling slightly behind the beat) creates the heavy, 'fat' groove feel characteristic of Godsmack's arena rock approach.
+A: Larkin's signature is his combination of heavy groove pocket and selective double-bass deployment. Unlike metal drummers who run double-bass continuously, Larkin uses it as a groove intensifier — deploying it at key moments to add bottom-end density and lift without blasting throughout. His back-heavy snare placement (falling slightly behind the beat) creates the heavy, 'fat' groove feel characteristic of ex-Godsmack's arena rock approach.
 
 **Q: What pedals does Shannon Larkin use?**  
 A: Shannon Larkin uses DW 9000 Series double pedals. The DW 9000's smooth chain-drive mechanism and extended footboard provide the consistent, powerful feel needed for his double-bass groove intensifier patterns. The chain-drive's slight give suits his pocket-oriented approach.
 
-**Q: What Godsmack songs should I learn to play like Shannon Larkin?**  
+**Q: What ex-Godsmack songs should I learn to play like Shannon Larkin?**  
 A: Start with 'Straight Out of Line' from Faceless (2003) — the definitive demonstration of Larkin's groove philosophy. Then learn 'I Stand Alone' for his double-bass deployment as a groove intensifier. 'Cryin' Like a Bitch' from The Oracle (2010) showcases his power crash accent technique. These three cover his core techniques in accessible form.
 
 ---

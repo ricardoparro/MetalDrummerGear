@@ -11,7 +11,7 @@
 
 Nu-metal built its identity on groove over speed — down-tuned, mid-tempo riffs that lock a drummer's pocket to the guitar rather than chasing blast-beat tempo. That priority shows up directly in stick choice: nu-metal's most influential drummers favor thicker diameters that drive explosive, radio-ready impact into every accented hit, rather than the lighter, speed-tuned sticks extreme metal depends on.
 
-Joey Jordison of Slipknot used Zildjian sticks throughout his most celebrated recordings, choosing the power and consistency his explosive, technically demanding playing required. Ray Luzier of Korn plays his own Vic Firth signature stick, built for the driving low-end power Korn's groove-locked riffing demands. Shannon Larkin of Godsmack plays his own Promark signature stick, delivering the explosive, radio-ready punch behind two decades of multi-platinum records. John Otto of Limp Bizkit anchors his groove-first playing on a standard Vic Firth American Classic 5B, prioritizing raw diameter for maximum accent impact.
+Joey Jordison of Slipknot used Zildjian sticks throughout his most celebrated recordings, choosing the power and consistency his explosive, technically demanding playing required. Ray Luzier of Korn plays his own Vic Firth signature stick, built for the driving low-end power Korn's groove-locked riffing demands. Shannon Larkin of ex-Godsmack plays his own Promark signature stick, delivering the explosive, radio-ready punch behind two decades of multi-platinum records. John Otto of Limp Bizkit anchors his groove-first playing on a standard Vic Firth American Classic 5B, prioritizing raw diameter for maximum accent impact.
 
 This guide covers what actually makes a stick work for nu-metal's groove-first, power-driven demands, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -40,7 +40,7 @@ Ray Luzier's and Shannon Larkin's signature tips are tuned for extra cutting def
 
 ### 💥 Weight for Explosive Accents
 
-Shannon Larkin's Promark signature is built specifically for the explosive, radio-ready punch behind Godsmack's records — proof that a well-tuned standard-diameter model can deliver the same impact as a heavier 5B.
+Shannon Larkin's Promark signature is built specifically for the explosive, radio-ready punch behind ex-Godsmack's records — proof that a well-tuned standard-diameter model can deliver the same impact as a heavier 5B.
 
 **Recommendation:** Medium-to-heavy diameter for explosive impact on deliberate downbeats
 
@@ -130,12 +130,12 @@ Luzier's signature stick shows how a purpose-built model can serve nu-metal's gr
 **Material:** American Hickory  
 **Rating:** 4.5/5
 
-Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, from "Faceless" through "When Legends Rise." Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's groove-oriented rhythms demand on accented downbeats.
+Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums, from "Faceless" through "When Legends Rise." Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's groove-oriented rhythms demand on accented downbeats.
 
 Larkin's signature stick shows that a well-tuned standard-diameter model can deliver explosive impact just as reliably as a heavier 5B, with a bit more cutting definition.
 
 **Pros:**
-- Shannon Larkin's own signature — proven across two decades of Godsmack's multi-platinum catalog
+- Shannon Larkin's own signature — proven across two decades of ex-Godsmack's multi-platinum catalog
 - Standard diameter with oval tip for cutting, explosive attack
 - American hickory for durability across heavy touring schedules
 - Well-defined attack cuts through dense, down-tuned mixes
@@ -146,9 +146,9 @@ Larkin's signature stick shows that a well-tuned standard-diameter model can del
 - Standard diameter offers less raw mass than a full 5B
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Promark signature — explosive, radio-ready punch
+- Shannon Larkin (ex-Godsmack) — Promark signature — explosive, radio-ready punch
 
-**Verdict:** Shannon Larkin's Godsmack weapon. Best for nu-metal drummers who want cutting, radio-ready impact.
+**Verdict:** Shannon Larkin's ex-Godsmack weapon. Best for nu-metal drummers who want cutting, radio-ready impact.
 
 ### 4. Vic Firth American Classic 5B — Vic Firth
 
@@ -260,7 +260,7 @@ Nu-metal's most influential drummers split between purpose-built signature stick
 
 - **Best Overall:** Zildjian Z5A — Joey Jordison's Slipknot weapon — proven power and cymbal projection through dense mixes.
 - **Best for Groove-Locked Power:** Vic Firth Ray Luzier Signature — Ray Luzier's Korn signature — driving, tuned power for down-tuned grooves.
-- **Best for Radio-Ready Punch:** Promark Shannon Larkin Signature — Shannon Larkin's Godsmack signature — explosive, cutting attack.
+- **Best for Radio-Ready Punch:** Promark Shannon Larkin Signature — Shannon Larkin's ex-Godsmack signature — explosive, cutting attack.
 - **Best Budget Pick:** Vic Firth American Classic 5B — Maximum standard diameter for nu-metal's groove-locked accent weight.
 
 ---
@@ -277,7 +277,7 @@ Ray Luzier of Korn plays his own Vic Firth signature stick, a 0.590" diameter mo
 A 5A-to-5B diameter range covers nu-metal's demands well. John Otto's standard Vic Firth 5B and Joey Jordison's Zildjian Z5A both sit in this range, delivering the explosive accent power the genre's groove-locked riffing rewards.
 
 **What drumsticks does Shannon Larkin use?**
-Shannon Larkin of Godsmack plays his own Promark signature stick, built at a standard diameter with an oval tip tuned for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack records.
+Shannon Larkin of ex-Godsmack plays his own Promark signature stick, built at a standard diameter with an oval tip tuned for the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack records.
 
 **Do nu-metal drummers need thicker sticks than extreme metal drummers?**
 Often, yes. Nu-metal's groove-locked, mid-tempo riffing rewards stick mass over blast-beat speed, which is why John Otto's and Joey Jordison's picks both sit at a 5A/5B diameter rather than the lighter sticks extreme metal's blast-beat drummers favor.
@@ -305,14 +305,14 @@ For most nu-metal drummers, start with a standard Vic Firth or Zildjian 5A/5B to
 
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) — Zildjian Z5A — Slipknot explosive, technically demanding playing
 - [Ray Luzier](https://metalforge.io/drummer/ray-luzier) — Vic Firth signature — Korn groove-locked driving power
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — Godsmack radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — ex-Godsmack radio-ready punch
 - [John Otto](https://metalforge.io/drummer/john-otto) — Vic Firth American Classic 5B — Limp Bizkit groove-first weight
 
 ## Featured Drummers
 
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison): Promark TX515W signature — Slipknot's explosive, technically demanding catalog
 - [Ray Luzier](https://metalforge.io/drummer/ray-luzier): Vic Firth signature — Korn's groove-locked, down-tuned power
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark signature — Godsmack's multi-platinum radio-ready catalog
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark signature — ex-Godsmack's multi-platinum radio-ready catalog
 - [John Otto](https://metalforge.io/drummer/john-otto): Vic Firth American Classic 5B — Limp Bizkit's iconic nu-metal groove
 
 ---

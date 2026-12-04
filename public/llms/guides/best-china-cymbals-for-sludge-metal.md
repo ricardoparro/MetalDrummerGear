@@ -11,7 +11,7 @@
 
 Sludge metal takes doom's tempo and detunes it further, layering hardcore punk's aggression and groove-metal's syncopation onto down-tuned, distorted riffing. A china in this context isn't there to punctuate a fast fill — it's there to add tectonic, trashy weight to a groove that's already thick with distortion, reinforcing the crush rather than cutting through it with brightness.
 
-Mario Duplantier's Gojira setup runs dual 18" and 20" Zildjian Chinas for tribal, aggressive punctuation across the band's Grammy-nominated catalog — a sound that channels sludge's tribal, down-tuned aggression even where Gojira crosses into more technical territory. Brann Dailor's 18" Meinl Byzance Extra Dry China gives Mastodon's progressive sludge-doom material a warm, crushing tone without unwanted shimmer. Igor Cavalera's Paiste RUDE and 2002 Series rig — including an 18" 2002 China — carries Sepultura's tribal, down-tuned resonance forged across decades with Sepultura and Cavalera Conspiracy. Shannon Larkin runs an 18" Sabian AAX Chinese cymbal within Godsmack's sludge-influenced, groove-heavy setup, proving the format works even outside strict sludge genre lines.
+Mario Duplantier's Gojira setup runs dual 18" and 20" Zildjian Chinas for tribal, aggressive punctuation across the band's Grammy-nominated catalog — a sound that channels sludge's tribal, down-tuned aggression even where Gojira crosses into more technical territory. Brann Dailor's 18" Meinl Byzance Extra Dry China gives Mastodon's progressive sludge-doom material a warm, crushing tone without unwanted shimmer. Igor Cavalera's Paiste RUDE and 2002 Series rig — including an 18" 2002 China — carries Sepultura's tribal, down-tuned resonance forged across decades with Sepultura and Cavalera Conspiracy. Shannon Larkin runs an 18" Sabian AAX Chinese cymbal within ex-Godsmack's sludge-influenced, groove-heavy setup, proving the format works even outside strict sludge genre lines.
 
 This guide breaks down what makes a china work for sludge's thick, groove-based riffing, and recommends specific models across every budget.
 
@@ -158,23 +158,23 @@ The 2002 series delivers a bright but genuinely trashy voice that cuts through a
 **Type:** B20 Bronze, Brilliant  
 **Rating:** 4.4/5
 
-Shannon Larkin runs an 18" Sabian AAX Chinese cymbal within Godsmack's broader Sabian AAX & HHX rig, adding sludge-influenced groove weight alongside his X-Plosion crashes and HHX ride.
+Shannon Larkin runs an 18" Sabian AAX Chinese cymbal within ex-Godsmack's broader Sabian AAX & HHX rig, adding sludge-influenced groove weight alongside his X-Plosion crashes and HHX ride.
 
 The AAXtreme-family Chinese cymbal balances bright cut with genuine trash, giving groove-oriented sludge drummers a versatile option that still delivers the explosive attack the style demands.
 
 **Pros:**
-- Shannon Larkin's documented Godsmack setup
+- Shannon Larkin's documented ex-Godsmack setup
 - Bright, cutting trash with good genre versatility
 - Reliable build quality from a major manufacturer
 - Proven across decades of professional touring
 
 **Cons:**
 - Less raw/aggressive than Paiste RUDE or Zildjian K Custom Hybrid
-- Godsmack sits genre-adjacent to sludge rather than squarely within it
+- ex-Godsmack sits genre-adjacent to sludge rather than squarely within it
 - Mid-tier pricing sits between budget and ultra-premium options
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Sludge-influenced groove weight within a broader AAX/HHX rig
+- Shannon Larkin (ex-Godsmack) — Sludge-influenced groove weight within a broader AAX/HHX rig
 
 **Verdict:** A versatile, groove-friendly china for sludge-influenced material outside strict genre lines.
 
@@ -327,7 +327,7 @@ Start with an 18" in whatever alloy fits your budget, and add a 20" once your ma
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Dual Zildjian Chinas — Gojira's tribal, down-tuned punctuation
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Meinl Byzance Extra Dry China — Mastodon's progressive sludge-doom warmth
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste 2002 China — Sepultura/Cavalera Conspiracy's tribal, down-tuned resonance
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Chinese — Godsmack's sludge-influenced groove weight
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Chinese — ex-Godsmack's sludge-influenced groove weight
 
 ---
 

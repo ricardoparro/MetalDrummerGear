@@ -2697,7 +2697,7 @@ The Level 360 collar also makes it easy to hunt down the exact low pitch a down-
             sizes: "6\" to 26\""
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Evans-family resonant heads for sludge-influenced low end" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Evans-family resonant heads for sludge-influenced low end" }
           ],
           verdict: "The standard resonant-side pairing for maximum sludge sustain and definition.",
           rating: 4.4,
@@ -2837,7 +2837,7 @@ The Level 360 collar also makes it easy to hunt down the exact low pitch a down-
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Remo Emperor + Powerstroke 3 — Gojira\'s tectonic, crushing low end' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Evans G2 Clear — Mastodon\'s warm, crushing sludge tone' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Remo-family heads — Cavalera Conspiracy tribal, down-tuned resonance' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Evans-family resonant heads — Godsmack sludge-influenced weight' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Evans-family resonant heads — ex-Godsmack sludge-influenced weight' }
     ],
 
     featuredDrummers: [
@@ -8793,7 +8793,7 @@ For sludge drummers who want real low-end presence without the premium pricing o
             tomSizes: "10\", 12\" rack / 16\" floor"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock" }
           ],
           verdict: "Best mid-tier resonance pick. Larkin's kit proves accessible pricing doesn't have to sacrifice real low-end weight.",
           rating: 4.4,
@@ -8945,7 +8945,7 @@ Tuned low and left to ring, the 22"x18" Export gets surprisingly close to sludge
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual 22"x18" Tama Starclassic Bubinga — Gojira tectonic, sludge-adjacent weight' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Starclassic Performer B/B — Mastodon sludge metal\'s most direct working analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'ddrum Hybrid Kit — Cavalera Conspiracy tribal, down-tuned focused-punch weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Series — Godsmack sludge-influenced hard rock weight' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Series — ex-Godsmack sludge-influenced hard rock weight' }
     ],
 
     // Featured drummers (issue template)
@@ -10638,7 +10638,7 @@ The AAX series is built for modern playing styles — tight, responsive, and wit
             series: "AAX"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Sabian AAX Stage Hi-Hats — radio-ready groove punch" },
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Sabian AAX Stage Hi-Hats — radio-ready groove punch" },
             { name: "Modern metalcore drummers", band: "Various", note: "Mid-price pro-level choice" }
           ],
           verdict: "Best value pro hi-hat for modern metal. Great projection and attack at a lower price point.",
@@ -11090,7 +11090,7 @@ The DW 9000's consistent feel and American manufacturing quality make it the cho
             spring: "Magnetic controlled-friction"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "DW 9000 Series Double Pedal — sludge-influenced groove weight since 2002" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "DW 9000 Series Double Pedal — sludge-influenced groove weight since 2002" }
           ],
           verdict: "Best for technical precision and dynamic range.",
           rating: 4.7,
@@ -17705,7 +17705,7 @@ For a lean, standard-footprint groove metal kit, the Armory pack delivers double
     ],
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Defined groove metal\'s minimalist, stable pocket-kit hardware philosophy' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Decades of Godsmack touring on dependable, standard hardware' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Decades of ex-Godsmack touring on dependable, standard hardware' }
     ],
 
     // Featured drummers (issue template)
@@ -23130,7 +23130,7 @@ Larkin's crossover success shows that sludge's tonal philosophy — thick, contr
             configuration: "Single, double-pedal driven"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock" }
           ],
           verdict: "Best for drummers blending sludge's thick low end into more mainstream metal production.",
           rating: 4.4,
@@ -31609,7 +31609,7 @@ The AAXtreme-family Chinese cymbal balances bright cut with genuine trash, givin
             mounting: "Standard or Inverted"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Sludge-influenced groove weight within a broader AAX/HHX rig" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Sludge-influenced groove weight within a broader AAX/HHX rig" }
           ],
           verdict: "A versatile, groove-friendly china for sludge-influenced material outside strict genre lines.",
           rating: 4.4,
@@ -31754,7 +31754,7 @@ The AAXtreme-family Chinese cymbal balances bright cut with genuine trash, givin
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Zildjian Chinas — Gojira\'s tribal, down-tuned punctuation' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Extra Dry China — Mastodon\'s progressive sludge-doom warmth' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste 2002 China — Cavalera Conspiracy\'s tribal, down-tuned resonance' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Chinese — Godsmack\'s sludge-influenced groove weight' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Chinese — ex-Godsmack\'s sludge-influenced groove weight' }
     ],
     relatedComparisons: [],
 
@@ -37559,7 +37559,7 @@ Larkin's setup shows how the genre's founding explosive template translates dire
             weight: "Medium-Heavy"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "21\" AAX Raw Bell Dry Ride for radio-ready, explosive punch" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "21\" AAX Raw Bell Dry Ride for radio-ready, explosive punch" }
           ],
           verdict: "Best for melodic, radio-ready groove metal that still demands genuine explosive impact.",
           rating: 4.6,
@@ -37701,7 +37701,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
         {
           category: "Best for Melodic Groove Metal",
           pedal: "Sabian AAX Raw Bell Dry Ride",
-          reason: "Shannon Larkin's Godsmack setup — explosive, radio-ready ride punch."
+          reason: "Shannon Larkin's ex-Godsmack setup — explosive, radio-ready ride punch."
         },
         {
           category: "Best Budget",
@@ -37721,7 +37721,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian ride (brand confirmed, model unverified) — groove metal\'s founding, cutting ride voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: '21" Transition Ride — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Raw Bell Dry Ride — ex-Godsmack explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Ride — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
@@ -37729,7 +37729,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian ride (brand confirmed, model unverified) — groove metal\'s founding, cutting ride voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: '21" Transition Ride — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Raw Bell Dry Ride — ex-Godsmack explosive, radio-ready punch' }
     ],
     relatedComparisons: [],
 
@@ -40105,7 +40105,7 @@ The dry, controlled voicing keeps the ride legible through sludge's slow, riff-l
             weight: "Medium-Heavy"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "21\" HHX Raw Bell Dry Ride — sludge's patient, riff-locked weight in hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "21\" HHX Raw Bell Dry Ride — sludge's patient, riff-locked weight in hard rock" }
           ],
           verdict: "Best for sludge-influenced hard rock. Larkin's ride proves the genre's weight-over-speed philosophy scales to arenas.",
           rating: 4.5,
@@ -40266,7 +40266,7 @@ Duplantier's sprawling Zildjian setup is one of the most extensive cymbal rigs i
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: '21" Meinl Byzance Ghost Ride — Mastodon\'s most direct sludge analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: '22" Paiste RUDE Power Ride — Cavalera Conspiracy tribal weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: '21" Sabian HHX Raw Bell Dry Ride — Godsmack patient heaviness' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: '21" Sabian HHX Raw Bell Dry Ride — ex-Godsmack patient heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: '21" Zildjian Z Custom Mega Bell Ride — Gojira tectonic body' }
     ],
 
@@ -40286,7 +40286,7 @@ Duplantier's sprawling Zildjian setup is one of the most extensive cymbal rigs i
       },
       {
         question: "What ride cymbal do sludge metal drummers use?",
-        answer: "Brann Dailor (Mastodon) rides a 21\" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura) rides a 22\" Paiste RUDE Power Ride, Shannon Larkin (Godsmack) rides a 21\" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21\" Zildjian Z Custom Mega Bell Ride."
+        answer: "Brann Dailor (Mastodon) rides a 21\" Meinl Byzance Ghost Ride, Igor Cavalera (Sepultura) rides a 22\" Paiste RUDE Power Ride, Shannon Larkin (ex-Godsmack) rode a 21\" Sabian HHX Raw Bell Dry Ride, and Mario Duplantier (Gojira) rides a 21\" Zildjian Z Custom Mega Bell Ride."
       },
       {
         question: "What size ride cymbal is best for sludge metal?",
@@ -46408,7 +46408,7 @@ Larkin's setup shows how the genre's founding explosive template translates dire
             decay: "Fast, explosive"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "18\" & 19\" AAX X-Plosion Crashes for radio-ready, explosive punch" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "18\" & 19\" AAX X-Plosion Crashes for radio-ready, explosive punch" }
           ],
           verdict: "Best for melodic, radio-ready groove metal that still demands genuine explosive impact.",
           rating: 4.6,
@@ -46550,7 +46550,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
         {
           category: "Best for Melodic Groove Metal",
           pedal: "Sabian AAX X-Plosion Crash",
-          reason: "Shannon Larkin's Godsmack setup — explosive, radio-ready crash punch."
+          reason: "Shannon Larkin's ex-Godsmack setup — explosive, radio-ready crash punch."
         },
         {
           category: "Best Budget",
@@ -46570,7 +46570,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian crashes (brand confirmed, models unverified) — groove metal\'s founding, cutting crash voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — ex-Godsmack explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
@@ -46578,7 +46578,7 @@ For groove metal drummers whose material blends traditional riff-locked grooves 
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian crashes (brand confirmed, models unverified) — groove metal\'s founding, cutting crash voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — ex-Godsmack explosive, radio-ready punch' }
     ],
     relatedComparisons: [],
 
@@ -48032,7 +48032,7 @@ Larkin's crash choice proves sludge's weight-over-speed philosophy scales direct
             decay: "Explosive, controlled"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "18\" & 19\" AAX X-Plosion Crashes — sludge's patient, riff-locked weight in hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "18\" & 19\" AAX X-Plosion Crashes — sludge's patient, riff-locked weight in hard rock" }
           ],
           verdict: "Best for sludge-influenced hard rock. Larkin's setup proves the genre's weight-over-speed philosophy scales to arenas.",
           rating: 4.5,
@@ -48214,7 +48214,7 @@ As sludge metal's most direct working analogue, Dailor's crash choice remains a 
         {
           category: "Best for Sludge-Influenced Hard Rock",
           pedal: "Sabian AAX X-Plosion Crash",
-          reason: "Shannon Larkin's Godsmack setup — patient, riff-locked weight scaled to arenas."
+          reason: "Shannon Larkin's ex-Godsmack setup — patient, riff-locked weight scaled to arenas."
         },
         {
           category: "Best Budget",
@@ -48234,7 +48234,7 @@ As sludge metal's most direct working analogue, Dailor's crash choice remains a 
     ],
     relatedDrummers: [
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom Crash — Gojira tectonic, sludge-adjacent precision' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal\'s most direct working analogue' }
     ],
@@ -48242,7 +48242,7 @@ As sludge metal's most direct working analogue, Dailor's crash choice remains a 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Crash — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion Crash — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Brilliant Heavy Hammered Crash — Mastodon sludge metal\'s most direct working analogue' }
     ],
     relatedComparisons: [],
@@ -54859,7 +54859,7 @@ Because it's brand-agnostic, it pairs with whichever acoustic trigger a studio a
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Fully acoustic, riff-locked heaviness with Mastodon' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Pioneered tribal, tonnage-first foundation in Sepultura (1984-2006), now in Cavalera Conspiracy' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Slow-building, riff-locked grooves with Godsmack' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Slow-building, riff-locked grooves with ex-Godsmack' }
     ],
     relatedComparisons: [],
 
@@ -60063,7 +60063,7 @@ ddrum's Dios Series construction is built for durability and consistency, making
             wires: "20-strand"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "14x6.5\" ddrum Dios Maple — warm, cutting groove metal/hard rock attack (since 2002)" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "14x6.5\" ddrum Dios Maple — warm, cutting groove metal/hard rock attack (since 2002)" }
           ],
           verdict: "The balanced choice for groove metal. Maple warmth and cutting power in one reliable, road-tested package.",
           rating: 4.5,
@@ -60198,14 +60198,14 @@ Maple's naturally warm character makes this a strong choice for groove metal dru
     ],
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'ddrum Signature maple snare — foundational groove metal crack' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Maple — Godsmack groove-driven power' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Maple — ex-Godsmack groove-driven power' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Pearl Masters Custom (1993-1996) — Sepultura tribal groove metal' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'ddrum Signature maple snare — foundational groove metal crack' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Maple — Godsmack groove-driven power' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'ddrum Dios Maple — ex-Godsmack groove-driven power' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Pearl Masters Custom (1993-1996) — Sepultura tribal groove metal' }
     ],
 
@@ -64526,7 +64526,7 @@ Larkin's X-Plosion crashes are voiced for exactly the fast-attack, radio-ready p
             china: "18\" Sabian AAX Chinese"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Sabian AAX X-Plosion — explosive, radio-ready groove rock punch" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Sabian AAX X-Plosion — explosive, radio-ready groove rock punch" }
           ],
           verdict: "Best for melodic, radio-ready groove metal. Larkin's explosive AAX setup delivers maximum crash impact.",
           rating: 4.6,
@@ -64656,7 +64656,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
         {
           category: "Best for Melodic Groove Metal",
           pedal: "Sabian AAX Series (X-Plosion)",
-          reason: "Shannon Larkin's Godsmack setup — explosive, radio-ready crash punch."
+          reason: "Shannon Larkin's ex-Godsmack setup — explosive, radio-ready crash punch."
         },
         {
           category: "Best Budget",
@@ -64676,7 +64676,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian cymbals (brand confirmed, models unverified) — groove metal\'s founding, cutting cymbal voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — ex-Godsmack explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
@@ -64684,7 +64684,7 @@ Cavalera's RUDE setup delivers the harsh, slow-decay aggression that drove Sepul
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian cymbals (brand confirmed, models unverified) — groove metal\'s founding, cutting cymbal voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God syncopated riff-locking precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX X-Plosion — ex-Godsmack explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE/2002 — Cavalera Conspiracy tribal groove metal aggression' }
     ],
 
@@ -65384,7 +65384,7 @@ Built for durability and powerful projection, this maple snare handles the deep 
             wires: "20-strand"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "14x6.5\" ddrum Dios Series Maple — sludge's patient, riff-locked weight in hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "14x6.5\" ddrum Dios Series Maple — sludge's patient, riff-locked weight in hard rock" }
           ],
           verdict: "Best for sludge-influenced hard rock. Larkin's setup proves the genre's weight-over-speed philosophy scales to arenas.",
           rating: 4.4
@@ -65493,7 +65493,7 @@ Built for durability and powerful projection, this maple snare handles the deep 
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Starclassic Performer B/B — Mastodon sludge metal\'s most direct working analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Ddrum Signature — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Ddrum Signature — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Tama S.L.P. G-Maple — Gojira technical death metal, down-tuned weight' }
     ],
 
@@ -65501,7 +65501,7 @@ Built for durability and powerful projection, this maple snare handles the deep 
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Starclassic Performer B/B — Mastodon sludge metal\'s most direct working analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Yamaha Absolute Hybrid Maple — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Ddrum Signature — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Ddrum Signature — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Tama S.L.P. G-Maple — Gojira technical death metal, down-tuned weight' }
     ],
 
@@ -74086,7 +74086,7 @@ Shannon Larkin's Godsmack cymbal setup runs a 10" AAX Splash alongside his AAX X
             weight: "Thin"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "10\" AAX Splash within Sabian AAX/HHX touring rig" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "10\" AAX Splash within Sabian AAX/HHX touring rig" }
           ],
           verdict: "The most explosive, cutting clean splash here, proven in groove-driven radio-ready material.",
           rating: 4.6,
@@ -74265,7 +74265,7 @@ That controlled, drier character suits groove metal setups already running brigh
         {
           category: "Best Overall",
           pedal: "Sabian AAX Splash",
-          reason: "A bright, explosive accent voice proven in Shannon Larkin's Godsmack touring setup."
+          reason: "A bright, explosive accent voice proven in Shannon Larkin's ex-Godsmack touring setup."
         },
         {
           category: "Best Budget",
@@ -74293,7 +74293,7 @@ That controlled, drier character suits groove metal setups already running brigh
     ],
     relatedDrummers: [
       { slug: 'art-cruz', name: 'Art Cruz', reason: '10" Zildjian splash within his A Custom touring rig — Lamb of God\'s syncopated, riff-locked accent voice' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: '10" Sabian AAX Splash — Godsmack\'s groove-driven, radio-ready punctuation' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: '10" Sabian AAX Splash — ex-Godsmack\'s groove-driven, radio-ready punctuation' },
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian crash-based setup (brand confirmed, models unverified) that groove metal\'s founding cutting voice is built around' }
     ],
     relatedComparisons: [],
@@ -78534,7 +78534,7 @@ A 21" HHX Raw Bell Dry Ride adds dark, focused rhythmic clarity, a 10" AAX Splas
             china: "18\" Sabian AAX Chinese"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Sabian AAX & HHX Series — sludge's patient, riff-locked weight in hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Sabian AAX & HHX Series — sludge's patient, riff-locked weight in hard rock" }
           ],
           verdict: "Best for sludge-influenced hard rock. Larkin's setup proves the genre's weight-over-speed philosophy scales to arenas.",
           rating: 4.5,
@@ -78683,7 +78683,7 @@ A 21" Z Custom Mega Bell Ride delivers powerful, cutting rhythmic articulation, 
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance — Mastodon sludge metal\'s most direct working analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision' }
     ],
 
@@ -78691,7 +78691,7 @@ A 21" Z Custom Mega Bell Ride delivers powerful, cutting rhythmic articulation, 
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance — Mastodon sludge metal\'s most direct working analogue' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE & 2002 — Cavalera Conspiracy tribal, down-tuned sludge-adjacent weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — Godsmack sludge-influenced hard rock weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX & HHX — ex-Godsmack sludge-influenced hard rock weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K/A Custom — Gojira tectonic, sludge-adjacent precision' }
     ],
 
@@ -79402,7 +79402,7 @@ Larkin's setup proves that sludge's patient, riff-driven grooves scale just as w
             spring: "Magnetic controlled-friction"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "DW 9000 Series Double Pedal — sludge-influenced groove in platinum-selling hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "DW 9000 Series Double Pedal — sludge-influenced groove in platinum-selling hard rock" }
           ],
           verdict: "Best pro-tier double pedal for sludge-influenced groove metal and hard rock crossover.",
           rating: 4.6,
@@ -79513,7 +79513,7 @@ Larkin's setup proves that sludge's patient, riff-driven grooves scale just as w
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon crushing early-catalog weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — Godsmack sludge-influenced groove weight' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — ex-Godsmack sludge-influenced groove weight' }
     ],
 
     // Featured drummers (issue template)
@@ -79521,7 +79521,7 @@ Larkin's setup proves that sludge's patient, riff-driven grooves scale just as w
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — Cavalera Conspiracy tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual Tama Iron Cobra 900 Power Glide — Gojira crushing, tectonic control' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra — Mastodon crushing early-catalog weight' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — Godsmack sludge-influenced groove weight' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal — ex-Godsmack sludge-influenced groove weight' }
     ],
 
     // FAQ section for SEO
@@ -87359,7 +87359,7 @@ The AAX Stage's balance of brightness and control gives Larkin's grooves the cla
             series: "AAX Stage"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Sabian AAX Stage — explosive, radio-ready groove rock punch" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Sabian AAX Stage — explosive, radio-ready groove rock punch" }
           ],
           verdict: "Best for melodic, radio-ready groove metal. Larkin's crisp AAX hi-hats deliver clean, punchy articulation.",
           rating: 4.6,
@@ -87487,7 +87487,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
         {
           category: "Best for Radio-Ready Groove",
           pedal: "Sabian AAX Stage Hi-Hats",
-          reason: "Shannon Larkin's Godsmack choice for crisp, explosive mid-tempo punch."
+          reason: "Shannon Larkin's ex-Godsmack choice for crisp, explosive mid-tempo punch."
         },
         {
           category: "Best for Tribal Groove",
@@ -87506,7 +87506,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
     relatedDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian hi-hats (brand confirmed, model unverified) — groove metal\'s founding, cutting hi-hat voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark — Lamb of God\'s dry, controlled precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage — Godsmack\'s explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage — ex-Godsmack\'s explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE — Cavalera Conspiracy\'s tribal groove metal aggression' }
     ],
 
@@ -87514,7 +87514,7 @@ The unlathed top surface produces a raw, trashy character that punches through S
     featuredDrummers: [
       { slug: 'vinnie-paul', name: 'Vinnie Paul', reason: 'Sabian hi-hats (brand confirmed, model unverified) — groove metal\'s founding, cutting voice' },
       { slug: 'chris-adler', name: 'Chris Adler', reason: 'Meinl Byzance Dark Hi-Hats — Lamb of God\'s dry, controlled precision' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack\'s explosive, radio-ready punch' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — ex-Godsmack\'s explosive, radio-ready punch' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy\'s tribal groove metal aggression' },
     ],
 
@@ -106749,7 +106749,7 @@ Its magnetic controlled-friction spring system makes it easy to dial in the heav
             footboard: "XF Extended"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Weighted, dependable low end for platinum-selling groove-heavy material" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Weighted, dependable low end for platinum-selling groove-heavy material" }
           ],
           verdict: "Best pro-tier double pedal for sludge metal's weighted, groove-driven low end.",
           rating: 4.6,
@@ -106813,7 +106813,7 @@ Its magnetic controlled-friction spring system makes it easy to dial in the heav
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Tama Iron Cobra double pedal — reliable, controlled tonnage for tribal, down-tuned heaviness' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Dual independent Tama Iron Cobra 900 pedals for Gojira\'s tectonic low end' },
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Tama Speed Cobra pedal for Mastodon\'s crushing early catalog' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal for Godsmack\'s groove-heavy sludge influence' }
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'DW 9000 Series Double Pedal for ex-Godsmack\'s groove-heavy sludge influence' }
     ],
 
     featuredDrummers: [
@@ -107415,7 +107415,7 @@ As a longtime Sabian cymbal artist, Larkin's setup shows how sludge's tempo-disc
             series: "AAX"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "14\" AAX Stage Hi-Hats — sludge's patient, riff-locked weight in hard rock" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "14\" AAX Stage Hi-Hats — sludge's patient, riff-locked weight in hard rock" }
           ],
           verdict: "Best for sludge-influenced hard rock. Larkin's setup proves the weight-over-speed philosophy scales to arenas.",
           rating: 4.5,
@@ -107538,7 +107538,7 @@ The K Sweet's warmer, more complex character and the A Custom's brighter cut giv
         {
           category: "Best for Hard Rock-Adjacent Sludge",
           pedal: "Sabian AAX Stage Hi-Hats",
-          reason: "Shannon Larkin's Godsmack setup. Crisp articulation across sudden tempo shifts."
+          reason: "Shannon Larkin's ex-Godsmack setup. Crisp articulation across sudden tempo shifts."
         },
         {
           category: "Best for Down-Tuned Technical Sludge",
@@ -107563,7 +107563,7 @@ The K Sweet's warmer, more complex character and the A Custom's brighter cut giv
     relatedDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark 14" Hi-Hats — Mastodon crushing sludge weight' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy tribal groove metal aggression' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — ex-Godsmack riff-locked weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned, tectonic weight' }
     ],
 
@@ -107571,7 +107571,7 @@ The K Sweet's warmer, more complex character and the A Custom's brighter cut giv
     featuredDrummers: [
       { slug: 'brann-dailor', name: 'Brann Dailor', reason: 'Meinl Byzance Dark Hi-Hats — Mastodon crushing sludge weight' },
       { slug: 'igor-cavalera', name: 'Igor Cavalera', reason: 'Paiste RUDE Hi-Hats — Cavalera Conspiracy\'s tribal groove metal aggression' },
-      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — Godsmack riff-locked weight' },
+      { slug: 'shannon-larkin', name: 'Shannon Larkin', reason: 'Sabian AAX Stage Hi-Hats — ex-Godsmack riff-locked weight' },
       { slug: 'mario-duplantier', name: 'Mario Duplantier', reason: 'Zildjian K Sweet & A Custom Hi-Hats — Gojira down-tuned weight' },
     ],
 
@@ -110868,7 +110868,7 @@ Oversized tripod bases and reinforced tension bolts absorb the full-force impact
             weight: "Heavy"
           },
           usedBy: [
-            { name: "Shannon Larkin", band: "Godsmack", note: "Genuinely heavy-duty hardware built for hard, deliberate hits" }
+            { name: "Shannon Larkin", band: "ex-Godsmack", note: "Genuinely heavy-duty hardware built for hard, deliberate hits" }
           ],
           verdict: "Premium stability for sludge metal's hardest individual crash and china impacts.",
           rating: 4.7,

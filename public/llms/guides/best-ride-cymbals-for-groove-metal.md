@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, but the ride still has real work to do: landing with explosive, cutting impact on accented downbeats rather than blending into a wash. Unlike thrash or death metal, where rides are chosen to survive hundreds of rapid strokes per minute, groove metal rides are voiced for maximum impact on fewer, more deliberate hits.
 
-Vinnie Paul built the genre's founding ride template on a 20" Sabian AA Ride, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with a 21" Transition Ride, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays a 22" Paiste RUDE Ride for the harsh, slow-decay aggression behind "Roots Bloody Roots."
+Vinnie Paul built the genre's founding ride template on a 20" Sabian AA Ride, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with a 21" Transition Ride, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of ex-Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride for the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays a 22" Paiste RUDE Ride for the harsh, slow-decay aggression behind "Roots Bloody Roots."
 
 This guide breaks down what actually makes a ride work for groove metal — explosive impact and cutting power over raw speed — and recommends specific models across every budget, from a first cutting ride to the exact cymbals groove metal's most influential drummers ride.
 
@@ -130,12 +130,12 @@ Adler's ride choice proves that groove metal's cutting template doesn't require 
 **Type:** B20 Bronze, Raw Bell  
 **Rating:** 4.6/5
 
-Shannon Larkin of Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride, delivering the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums. The Raw Bell Dry's immediate, aggressive attack suits Godsmack's melodic-yet-heavy groove metal songwriting.
+Shannon Larkin of ex-Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride, delivering the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums. The Raw Bell Dry's immediate, aggressive attack suits ex-Godsmack's melodic-yet-heavy groove metal songwriting.
 
 Larkin's setup shows how the genre's founding explosive template translates directly into modern, radio-friendly groove metal without losing any cutting power.
 
 **Pros:**
-- Shannon Larkin's proven Godsmack setup — explosive, radio-ready ride punch
+- Shannon Larkin's proven ex-Godsmack setup — explosive, radio-ready ride punch
 - Immediate, aggressive attack suited to melodic groove metal songwriting
 - Durable B20 construction for extensive touring schedules
 - Raw bell delivers a clear, cutting accent ping
@@ -146,7 +146,7 @@ Larkin's setup shows how the genre's founding explosive template translates dire
 - Bright voicing may need a darker complementary ride for tonal range
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 21" AAX Raw Bell Dry Ride for radio-ready, explosive punch
+- Shannon Larkin (ex-Godsmack) — 21" AAX Raw Bell Dry Ride for radio-ready, explosive punch
 
 **Verdict:** Best for melodic, radio-ready groove metal that still demands genuine explosive impact.
 
@@ -262,7 +262,7 @@ Cutting, explosive impact stays the goal across groove metal's founding and mode
 
 - **Best Overall:** Sabian AA Ride — Vinnie Paul's foundational Pantera setup — groove metal's founding, cutting ride voice.
 - **Best for Technical/Syncopated Groove Metal:** Meinl Byzance Transition Ride — Chris Adler's Lamb of God setup — dry, controlled precision for riff-locking grooves.
-- **Best for Melodic Groove Metal:** Sabian AAX Raw Bell Dry Ride — Shannon Larkin's Godsmack setup — explosive, radio-ready ride punch.
+- **Best for Melodic Groove Metal:** Sabian AAX Raw Bell Dry Ride — Shannon Larkin's ex-Godsmack setup — explosive, radio-ready ride punch.
 - **Best Budget:** Sabian SBR Ride — The same Sabian brand DNA at accessible pricing — a real starting point before upgrading.
 
 ---
@@ -276,7 +276,7 @@ Vinnie Paul of Pantera played a 20" Sabian AA Ride, delivering the cutting, expl
 Chris Adler, Lamb of God's former drummer (1994–2019), played a 21" Transition Ride, giving Lamb of God's syncopated riff-locking grooves a drier, more controlled cutting edge on "Ashes of the Wake" and "Sacrament."
 
 **What ride cymbal does Shannon Larkin use?**
-Shannon Larkin of Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride, delivering the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums.
+Shannon Larkin of ex-Godsmack runs a 21" Sabian AAX Raw Bell Dry Ride, delivering the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums.
 
 **Why do groove metal drummers favor explosive, cutting rides over fast, sustained wash?**
 Groove metal's mid-tempo, riff-locked patterns depend on rides landing with real impact on accented downbeats rather than blending into a constant wash. Vinnie Paul's Sabian AA and Shannon Larkin's Raw Bell Dry Ride are both voiced for that immediate, cutting burst that punctuates down-tuned, syncopated riffs.
@@ -288,7 +288,7 @@ Groove metal's mid-tempo, riff-locked patterns depend on rides landing with real
 
 ## Find Your Groove Metal Ride Voice
 
-Groove metal ride choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA ride defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark ride proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX Raw Bell Dry ride carried that explosive punch into Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE ride shows that harsh, slow-decay weight suits tribal groove metal just as well.
+Groove metal ride choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA ride defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark ride proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX Raw Bell Dry ride carried that explosive punch into ex-Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE ride shows that harsh, slow-decay weight suits tribal groove metal just as well.
 
 None of these approaches is more "correct" — all four represent groove metal's foundational commitment to cutting, riff-locked ride impact over raw speed. Start with whichever brand and voicing matches your material's tempo and weight.
 
@@ -307,14 +307,14 @@ None of these approaches is more "correct" — all four represent groove metal's
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA Ride — groove metal's founding, cutting ride voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — 21" Transition Ride — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Raw Bell Dry Ride — ex-Godsmack explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Ride — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA Ride — groove metal's founding, cutting ride voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): 21" Transition Ride — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Raw Bell Dry Ride — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Raw Bell Dry Ride — ex-Godsmack explosive, radio-ready punch
 
 ---
 

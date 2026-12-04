@@ -11,7 +11,7 @@
 
 Sludge metal doesn't punish hardware with sheer volume of hits the way blast-beat genres do — it punishes hardware with force. Down-tuned, riff-locked grooves at crushing low tempos mean every crash, every china, and every tom hit lands as a full-weight, deliberate blow rather than a rapid-fire flurry. Hardware that survives thousands of light, fast strikes can still fail outright under sludge's comparatively rare but much harder individual impacts.
 
-Mario Duplantier drives Gojira's tectonic, down-tuned passages on dual 22"x18" bass drums, and the stands anchoring his crash and china cymbals have to absorb full-force hits without the cymbal angle drifting between songs. Brann Dailor's crushing early Mastodon catalog depends on clamps and stands that hold heavy, low-tuned cymbals steady through deliberate, high-impact grooves rather than fast, light patterns. Igor Cavalera brought Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real touring abuse, not just studio use. Shannon Larkin's sludge-influenced groove weight with Godsmack has been held together by genuinely heavy-duty stands that don't buckle under hard, deliberate hits.
+Mario Duplantier drives Gojira's tectonic, down-tuned passages on dual 22"x18" bass drums, and the stands anchoring his crash and china cymbals have to absorb full-force hits without the cymbal angle drifting between songs. Brann Dailor's crushing early Mastodon catalog depends on clamps and stands that hold heavy, low-tuned cymbals steady through deliberate, high-impact grooves rather than fast, light patterns. Igor Cavalera brought Sepultura and Cavalera Conspiracy's tribal, down-tuned heaviness to stages worldwide on hardware built to survive real touring abuse, not just studio use. Shannon Larkin's sludge-influenced groove weight with ex-Godsmack has been held together by genuinely heavy-duty stands that don't buckle under hard, deliberate hits.
 
 This guide breaks down what actually separates hardware that survives sludge metal's crushing individual impacts from stands that merely look heavy-duty, which specific hardware the genre's most influential drummers rely on, and where to spend versus where to save.
 
@@ -152,7 +152,7 @@ The line's reinforced tension bolts and secure locks hold up through sludge meta
 **Material:** Double-braced heavy-gauge steel  
 **Rating:** 4.7/5
 
-Shannon Larkin's sludge-influenced groove weight with Godsmack has been held together on genuinely heavy-duty hardware that simply doesn't buckle under hard, deliberate hits, and DW's 9000 Series is built to exactly that standard.
+Shannon Larkin's sludge-influenced groove weight with ex-Godsmack has been held together on genuinely heavy-duty hardware that simply doesn't buckle under hard, deliberate hits, and DW's 9000 Series is built to exactly that standard.
 
 Oversized tripod bases and reinforced tension bolts absorb the full-force impact of large crash and china cymbals without the cymbal angle drifting through a punishing, riff-driven set.
 
@@ -169,7 +169,7 @@ Oversized tripod bases and reinforced tension bolts absorb the full-force impact
 - More hardware than a compact sludge kit needs
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Genuinely heavy-duty hardware built for hard, deliberate hits
+- Shannon Larkin (ex-Godsmack) — Genuinely heavy-duty hardware built for hard, deliberate hits
 
 **Verdict:** Premium stability for sludge metal's hardest individual crash and china impacts.
 
@@ -287,7 +287,7 @@ Whether to build a rack-based setup or stick with standalone heavy-duty stands c
 ## FAQ
 
 **What hardware do sludge metal drummers use?**
-Sludge metal drummers favor heavy-gauge, double-braced hardware built to absorb hard, deliberate hits. Mario Duplantier relies on Tama's Titan Series for his dual-kick Gojira rig, Brann Dailor's heavy cymbal array often runs on a Gibraltar Road Series rack, Igor Cavalera has toured for decades on durable Pearl hardware, and Shannon Larkin uses genuinely heavy-duty DW hardware for Godsmack's punishing sets.
+Sludge metal drummers favor heavy-gauge, double-braced hardware built to absorb hard, deliberate hits. Mario Duplantier relies on Tama's Titan Series for his dual-kick Gojira rig, Brann Dailor's heavy cymbal array often runs on a Gibraltar Road Series rack, Igor Cavalera has toured for decades on durable Pearl hardware, and Shannon Larkin uses genuinely heavy-duty DW hardware for ex-Godsmack's punishing sets.
 
 **Do I need heavier hardware for sludge metal than other genres?**
 Yes, in a specific way. Sludge metal doesn't hit hardware as often as blast-beat genres do, but each individual crash or china hit lands with much more force behind it. Heavy-gauge cymbal stands with reinforced tilters and oversized clamps hold up to that kind of full-weight impact better than standard hardware.

@@ -26,7 +26,7 @@ Godsmack's Shannon Larkin vs Black Sabbath's Bill Ward. Hard-hitting hard rock g
 
 ## Playing Style
 
-Shannon Larkin has anchored Godsmack since 2002 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket. Bill Ward co-founded Black Sabbath in 1968 and, drawing on jazz heroes Gene Krupa and Buddy Rich, built an open, swinging feel that became the rhythmic template for heavy metal itself on "Black Sabbath" (1970) and "Paranoid" (1970).
+Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket. Bill Ward co-founded Black Sabbath in 1968 and, drawing on jazz heroes Gene Krupa and Buddy Rich, built an open, swinging feel that became the rhythmic template for heavy metal itself on "Black Sabbath" (1970) and "Paranoid" (1970).
 
 ## Technique
 
@@ -38,11 +38,11 @@ Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and S
 
 ## Influence & Legacy
 
-Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades. Ward is widely credited as one of the true originators of heavy metal drumming — every metal drummer who followed, including Larkin, built on the rhythmic vocabulary he created with Sabbath.
+Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure. Ward is widely credited as one of the true originators of heavy metal drumming — every metal drummer who followed, including Larkin, built on the rhythmic vocabulary he created with Sabbath.
 
 ## Verdict
 
-Shannon Larkin and Bill Ward represent two eras of the same hard-hitting, groove-first lineage that runs from Black Sabbath through modern hard rock. Ward invented the jazz-swung, riff-driven foundation of heavy metal drumming in 1968; Larkin carried that hard-hitting, song-serving philosophy into Godsmack's platinum-selling 21st-century sound, even briefly filling in for Black Sabbath's touring lineup in 1997. Both prioritize power and groove over technical spectacle, and both remain indispensable architects of hard rock's heaviest drumming lineage.
+Shannon Larkin and Bill Ward represent two eras of the same hard-hitting, groove-first lineage that runs from Black Sabbath through modern hard rock. Ward invented the jazz-swung, riff-driven foundation of heavy metal drumming in 1968; Larkin carried that hard-hitting, song-serving philosophy into Godsmack's platinum-selling sound from 2002 until his 2024 departure, even briefly filling in for Black Sabbath's touring lineup in 1997. Both prioritize power and groove over technical spectacle, and both remain indispensable architects of hard rock's heaviest drumming lineage.
 
 ## FAQ
 

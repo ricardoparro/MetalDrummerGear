@@ -26,7 +26,7 @@ Limp Bizkit's John Otto vs Godsmack's Shannon Larkin. Nu-metal groove drumming c
 
 ## Playing Style
 
-John Otto blends jazz sophistication with hip-hop grooves and heavy metal power in Limp Bizkit's rap-rock foundation — his drumming is syncopated, funky, and rhythmically inventive in ways that set him apart from most nu-metal contemporaries. Shannon Larkin drives Godsmack's hard rock machine with thunderous groove power, combining heavy rock authority with the dynamics and feel of a seasoned veteran who cut his teeth through Wrathchild America and Ugly Kid Joe before joining the band in 2002.
+John Otto blends jazz sophistication with hip-hop grooves and heavy metal power in Limp Bizkit's rap-rock foundation — his drumming is syncopated, funky, and rhythmically inventive in ways that set him apart from most nu-metal contemporaries. Shannon Larkin drove Godsmack's hard rock machine with thunderous groove power, combining heavy rock authority with the dynamics and feel of a seasoned veteran who cut his teeth through Wrathchild America and Ugly Kid Joe before joining the band in 2002 and departing in 2024.
 
 ## Technique
 
@@ -38,16 +38,16 @@ John Otto plays an Orange County Drum and Percussion (OCDP) custom kit with Zild
 
 ## Influence & Legacy
 
-John Otto defined the rhythmic identity of one of the best-selling bands of the nu-metal era — Limp Bizkit's unique blend of rap, rock, and funk relied heavily on Otto's jazz-educated approach to pocket and groove. Shannon Larkin brought credibility and veteran hard rock authority to Godsmack after replacing Tommy Stewart, helping the band maintain their commercial momentum through multiple platinum-selling records and global touring.
+John Otto defined the rhythmic identity of one of the best-selling bands of the nu-metal era — Limp Bizkit's unique blend of rap, rock, and funk relied heavily on Otto's jazz-educated approach to pocket and groove. Shannon Larkin brought credibility and veteran hard rock authority to Godsmack after replacing Tommy Stewart, helping the band maintain their commercial momentum through multiple platinum-selling records and global touring until his 2024 departure.
 
 ## Verdict
 
-John Otto and Shannon Larkin are two of nu-metal and hard rock's most defining groove drummers. Otto's jazz education gives Limp Bizkit an unlikely sophistication beneath the rap-rock chaos. Larkin's veteran authority gives Godsmack an unshakeable rhythmic foundation. Both were active GA4 top-10 performers this week — proof their influence still drives search traffic decades after their peaks.
+John Otto and Shannon Larkin are two of nu-metal and hard rock's most defining groove drummers. Otto's jazz education gives Limp Bizkit an unlikely sophistication beneath the rap-rock chaos. Larkin's veteran authority gave Godsmack an unshakeable rhythmic foundation from 2002 until his 2024 departure. Both were active GA4 top-10 performers this week — proof their influence still drives search traffic decades after their peaks.
 
 ## FAQ
 
 **Q: What is the difference between John Otto and Shannon Larkin's playing styles?**
-A: John Otto (Limp Bizkit) blends jazz-educated syncopation and hip-hop ghost notes with heavy metal power. Shannon Larkin (Godsmack) plays straightforward hard rock groove with veteran authority and dynamic control. Otto is more rhythmically inventive; Larkin is more powerfully consistent.
+A: John Otto (Limp Bizkit) blends jazz-educated syncopation and hip-hop ghost notes with heavy metal power. Shannon Larkin (Godsmack, 2002–2024) played straightforward hard rock groove with veteran authority and dynamic control. Otto is more rhythmically inventive; Larkin was more powerfully consistent.
 
 **Q: What gear does John Otto use vs Shannon Larkin?**
 A: John Otto plays an Orange County Drum and Percussion (OCDP) custom kit with Zildjian A and A Custom cymbals. Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare, Sabian AAX Series cymbals, a DW 9000 Series double pedal, and Vic Firth American Classic 5B sticks.
@@ -56,7 +56,7 @@ A: John Otto plays an Orange County Drum and Percussion (OCDP) custom kit with Z
 A: John Otto studied at the Douglas Anderson School of the Arts in Jacksonville, Florida — the same school that produced Limp Bizkit bandmates. His jazz education is evident in his sophisticated ghost note patterns and syncopated groove work.
 
 **Q: What bands has Shannon Larkin played in?**
-A: Shannon Larkin has played with Wrathchild America, Ugly Kid Joe, Another Animal, and Godsmack. He joined Godsmack in 2002 and has been their drummer since, appearing on multiple platinum-selling albums.
+A: Shannon Larkin has played with Wrathchild America, Ugly Kid Joe, Another Animal, and Godsmack. He joined Godsmack in 2002 and remained their drummer until departing in 2024, appearing on multiple platinum-selling albums.
 
 ---
 

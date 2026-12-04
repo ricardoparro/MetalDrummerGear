@@ -26,7 +26,7 @@ Godsmack's Shannon Larkin vs Children of Bodom's Jaska Raatikainen. Hard-hitting
 
 ## Playing Style
 
-Shannon Larkin has anchored Godsmack since 2002 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket. Jaska Raatikainen co-founded Children of Bodom in 1993 and spent 26 years driving the Finnish band's signature blend of neoclassical melodies and melodic death metal, anchoring dense keyboard-and-guitar arrangements from "Something Wild" (1997) through the band's 2019 farewell.
+Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket. Jaska Raatikainen co-founded Children of Bodom in 1993 and spent 26 years driving the Finnish band's signature blend of neoclassical melodies and melodic death metal, anchoring dense keyboard-and-guitar arrangements from "Something Wild" (1997) through the band's 2019 farewell.
 
 ## Technique
 
@@ -38,16 +38,16 @@ Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and S
 
 ## Influence & Legacy
 
-Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades. Raatikainen gave Finnish melodic death metal its rhythmic identity, helping Children of Bodom become one of the genre's most globally successful acts and influencing a generation of Scandinavian metal drummers.
+Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure. Raatikainen gave Finnish melodic death metal its rhythmic identity, helping Children of Bodom become one of the genre's most globally successful acts and influencing a generation of Scandinavian metal drummers.
 
 ## Verdict
 
-Shannon Larkin and Jaska Raatikainen show two ways hard-hitting drumming can define a band's identity. Larkin's straightforward, song-serving power turned Godsmack into one of hard rock's most consistent multi-platinum acts across two decades. Raatikainen's surgical, locked-in precision gave Children of Bodom's neoclassical melodic death metal its rhythmic backbone for 26 years. Both prove that reliability and impact, not just technical flash, can build a lasting legacy in heavy music.
+Shannon Larkin and Jaska Raatikainen show two ways hard-hitting drumming can define a band's identity. Larkin's straightforward, song-serving power turned Godsmack into one of hard rock's most consistent multi-platinum acts from 2002 until his 2024 departure. Raatikainen's surgical, locked-in precision gave Children of Bodom's neoclassical melodic death metal its rhythmic backbone for 26 years. Both prove that reliability and impact, not just technical flash, can build a lasting legacy in heavy music.
 
 ## FAQ
 
 **Q: What genre do Shannon Larkin and Jaska Raatikainen play?**
-A: Shannon Larkin has drummed for Godsmack since 2002, a groove-driven hard rock and post-grunge metal band. Jaska Raatikainen co-founded Children of Bodom in 1993 and drove the band's melodic death metal, blending neoclassical melodies with extreme metal drumming, until its 2019 breakup.
+A: Shannon Larkin drummed for Godsmack from 2002 until departing in 2024, a groove-driven hard rock and post-grunge metal band. Jaska Raatikainen co-founded Children of Bodom in 1993 and drove the band's melodic death metal, blending neoclassical melodies with extreme metal drumming, until its 2019 breakup.
 
 **Q: What gear does Shannon Larkin use vs Jaska Raatikainen?**
 A: Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare, Sabian AAX Series cymbals, and a DW 9000 Series double pedal. Jaska Raatikainen played a Pearl Masters Premium Maple kit with a Pearl Masters 14x5.5" Maple snare, Zildjian A Custom & K Custom cymbals, and a Pearl Eliminator double pedal.

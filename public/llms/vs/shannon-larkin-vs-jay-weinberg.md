@@ -26,7 +26,7 @@ Godsmack's Shannon Larkin vs ex-Slipknot's Jay Weinberg. Two faces of modern are
 
 ## Playing Style
 
-Shannon Larkin drives Godsmack's hard rock machine with thunderous groove power and veteran authority — a seasoned performer who brought deep rhythmic instinct and dynamic control to one of modern hard rock's biggest bands. Jay Weinberg redefined Slipknot's percussive identity across four studio albums, channeling his predecessor Joey Jordison's ferocity while stamping precision-based explosive energy onto the band's massive live and studio work.
+Shannon Larkin drove Godsmack's hard rock machine with thunderous groove power and veteran authority from 2002 until departing in 2024 — a seasoned performer who brought deep rhythmic instinct and dynamic control to one of modern hard rock's biggest bands. Jay Weinberg redefined Slipknot's percussive identity across four studio albums, channeling his predecessor Joey Jordison's ferocity while stamping precision-based explosive energy onto the band's massive live and studio work.
 
 ## Technique
 
@@ -38,16 +38,16 @@ Shannon Larkin plays ddrum Dios Series drums with Sabian AAX Series cymbals and 
 
 ## Influence & Legacy
 
-Larkin joined Godsmack in 2002 and helped maintain their commercial momentum through multiple platinum records, becoming one of the most recognizable faces in modern hard rock drumming. Weinberg built a massive following through Slipknot's global live circuit, inspiring a generation of metal drummers who watched him carry one of the genre's most scrutinized chairs from 2014 to 2023.
+Larkin joined Godsmack in 2002 and helped maintain their commercial momentum through multiple platinum records until departing in 2024, becoming one of the most recognizable faces in modern hard rock drumming. Weinberg built a massive following through Slipknot's global live circuit, inspiring a generation of metal drummers who watched him carry one of the genre's most scrutinized chairs from 2014 to 2023.
 
 ## Verdict
 
-Shannon Larkin and Jay Weinberg are two of modern arena metal's most prominent faces — both the visible, unmasked heartbeat of their respective bands' live shows. Larkin's veteran groove authority gives Godsmack an unshakeable rhythmic foundation built over two decades. Weinberg's precision and explosive energy gave Slipknot a worthy successor to one of metal's most iconic drum chairs. The comparison is experience vs explosive youth — deep groove vs extreme intensity.
+Shannon Larkin and Jay Weinberg are two of modern arena metal's most prominent faces — both the visible, unmasked heartbeat of their respective bands' live shows. Larkin's veteran groove authority gave Godsmack an unshakeable rhythmic foundation built across more than two decades, from 2002 until his 2024 departure. Weinberg's precision and explosive energy gave Slipknot a worthy successor to one of metal's most iconic drum chairs. The comparison is experience vs explosive youth — deep groove vs extreme intensity.
 
 ## FAQ
 
 **Q: Who drums for Slipknot vs Godsmack now?**
-A: Shannon Larkin has been Godsmack's drummer since 2002. Jay Weinberg was Slipknot's drummer from 2014 until November 2023; Slipknot has since continued with a different drummer.
+A: Shannon Larkin drummed for Godsmack from 2002 until departing in 2024. Jay Weinberg was Slipknot's drummer from 2014 until November 2023; Slipknot has since continued with a different drummer.
 
 **Q: What gear does Shannon Larkin use?**
 A: Shannon Larkin plays ddrum Dios Series drums with Sabian AAX Series cymbals (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride) and a ddrum Dios 14×6.5" Maple snare.

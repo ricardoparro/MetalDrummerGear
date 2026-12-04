@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100–140 BPM), riff-locked patterns put the hi-hat at the center of the pocket. Unlike thrash or death metal, where hi-hats are chosen to survive hundreds of rapid strokes per minute, groove metal hi-hats are voiced for tight, deliberate articulation on fewer, more purposeful hits — every chick needs to land exactly on the riff.
 
-Vinnie Paul built groove metal's founding hi-hat template on 14" Sabian AA/AAX Hi-Hats, giving Pantera's grooves tight, cutting articulation across "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 14" Meinl Byzance Dark Hi-Hats, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake" and "Sacrament." Shannon Larkin of Godsmack runs 14" Sabian AAX Stage Hi-Hats for crisp articulation behind two decades of multi-platinum Godsmack albums. Igor Cavalera of Sepultura and Cavalera Conspiracy plays 14" Paiste RUDE Hi-Hats for the harsh, cutting aggression behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
+Vinnie Paul built groove metal's founding hi-hat template on 14" Sabian AA/AAX Hi-Hats, giving Pantera's grooves tight, cutting articulation across "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 14" Meinl Byzance Dark Hi-Hats, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake" and "Sacrament." Shannon Larkin of ex-Godsmack runs 14" Sabian AAX Stage Hi-Hats for crisp articulation behind two decades of multi-platinum ex-Godsmack albums. Igor Cavalera of Sepultura and Cavalera Conspiracy plays 14" Paiste RUDE Hi-Hats for the harsh, cutting aggression behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
 
 This guide breaks down hi-hat choices for groove metal — comparing four drummers whose setups define the genre's tight, riff-locked hi-hat demands, with recommendations from budget to professional touring rigs.
 
@@ -19,7 +19,7 @@ This guide breaks down hi-hat choices for groove metal — comparing four drumme
 
 - Vinnie Paul's Sabian AA/AAX hi-hats defined groove metal's founding, cutting articulation
 - Chris Adler's Meinl Byzance Dark hi-hats deliver the drier, more controlled response Lamb of God's syncopated riffs need
-- Shannon Larkin's Sabian AAX Stage Hi-Hats give Godsmack's radio-ready groove rock crisp precision
+- Shannon Larkin's Sabian AAX Stage Hi-Hats give ex-Godsmack's radio-ready groove rock crisp precision
 - Igor Cavalera's Paiste RUDE hi-hats bring harsh, cutting aggression to Sepultura and Cavalera Conspiracy's tribal groove metal attack
 
 ---
@@ -123,14 +123,14 @@ The dark voicing keeps every chick tight and defined even under Lamb of God's de
 **Material:** B20 Bronze  
 **Rating:** 4.6/5
 
-Shannon Larkin of Godsmack plays 14" Stage Hi-Hats from the Sabian AAX Series for crisp articulation. Larkin's hi-hats are voiced for exactly the fast-attack, radio-ready punch that's driven Godsmack's groove-oriented hard rock across more than two decades and six studio albums.
+Shannon Larkin of ex-Godsmack plays 14" Stage Hi-Hats from the Sabian AAX Series for crisp articulation. Larkin's hi-hats are voiced for exactly the fast-attack, radio-ready punch that's driven ex-Godsmack's groove-oriented hard rock across more than two decades and six studio albums.
 
 The AAX Stage's balance of brightness and control gives Larkin's grooves the clarity to sit clean in a dense mix without losing the tight, purposeful feel groove metal's pocket-driven riffing needs.
 
 **Pros:**
-- Shannon Larkin's Godsmack setup — explosive, radio-ready groove punch
+- Shannon Larkin's ex-Godsmack setup — explosive, radio-ready groove punch
 - Crisp articulation for accented mid-tempo grooves
-- Proven across two decades of multi-platinum Godsmack recordings
+- Proven across two decades of multi-platinum ex-Godsmack recordings
 - B20 bronze construction built for demanding studio and touring use
 
 **Cons:**
@@ -138,7 +138,7 @@ The AAX Stage's balance of brightness and control gives Larkin's grooves the cla
 - Brighter than the Byzance Dark or Paiste RUDE alternatives
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Sabian AAX Stage — explosive, radio-ready groove rock punch
+- Shannon Larkin (ex-Godsmack) — Sabian AAX Stage — explosive, radio-ready groove rock punch
 
 **Verdict:** Best for melodic, radio-ready groove metal. Larkin's crisp AAX hi-hats deliver clean, punchy articulation.
 
@@ -183,12 +183,12 @@ You don't need flagship Byzance or Sabian AAX pricing to start playing groove me
 **Material:** B20 Bronze  
 **Rating:** 4.6/5
 
-See above. A step toward Shannon Larkin's crisp, radio-ready Godsmack sound at accessible pricing versus the flagship Byzance line.
+See above. A step toward Shannon Larkin's crisp, radio-ready ex-Godsmack sound at accessible pricing versus the flagship Byzance line.
 
 **Pros:**
 - Crisp articulation
 - B20 bronze quality
-- Proven Godsmack pedigree
+- Proven ex-Godsmack pedigree
 
 **Cons:**
 - Brighter than dry/dark alternatives
@@ -250,7 +250,7 @@ Groove metal's hi-hat choices split across three proven philosophies, defined by
 
 - **Best Overall:** Sabian AA/AAX Hi-Hats — Vinnie Paul's founding groove metal sound — cutting, precise, and proven across Pantera's most influential recordings.
 - **Best for Technical Syncopation:** Meinl Byzance Dark Hi-Hats — Chris Adler's Lamb of God setup. Dry, controlled response for tightly syncopated riff-locking.
-- **Best for Radio-Ready Groove:** Sabian AAX Stage Hi-Hats — Shannon Larkin's Godsmack choice for crisp, explosive mid-tempo punch.
+- **Best for Radio-Ready Groove:** Sabian AAX Stage Hi-Hats — Shannon Larkin's ex-Godsmack choice for crisp, explosive mid-tempo punch.
 - **Best for Tribal Groove:** Paiste RUDE Hi-Hats — Igor Cavalera's harsh, raw setup — proof groove metal's hi-hat voice isn't Sabian/Meinl exclusive.
 
 ---
@@ -258,7 +258,7 @@ Groove metal's hi-hat choices split across three proven philosophies, defined by
 ## FAQ
 
 **What hi-hats are used in groove metal?**
-Vinnie Paul of Pantera used 14" Sabian AA/AAX Hi-Hats for tight, cutting articulation. Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Meinl Byzance Dark Hi-Hats for dry, controlled precision. Shannon Larkin of Godsmack uses 14" Sabian AAX Stage Hi-Hats for crisp punch. Igor Cavalera of Sepultura and Cavalera Conspiracy uses 14" Paiste RUDE Hi-Hats for harsh, tribal aggression.
+Vinnie Paul of Pantera used 14" Sabian AA/AAX Hi-Hats for tight, cutting articulation. Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Meinl Byzance Dark Hi-Hats for dry, controlled precision. Shannon Larkin of ex-Godsmack uses 14" Sabian AAX Stage Hi-Hats for crisp punch. Igor Cavalera of Sepultura and Cavalera Conspiracy uses 14" Paiste RUDE Hi-Hats for harsh, tribal aggression.
 
 **What hi-hats does Chris Adler use?**
 Chris Adler, Lamb of God's former drummer (1994–2019), used 14" Dark Hi-Hats from the Meinl Byzance Series, part of his broader Byzance Dark cymbal setup. The dry, controlled voicing gave Lamb of God's syncopated riff-locking grooves a cutting edge without excess wash.
@@ -296,14 +296,14 @@ Whatever you choose, prioritize a defined, purposeful chick over flashy features
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX — groove metal's founding, cutting hi-hat voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark — Lamb of God's dry, controlled precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Stage — Godsmack's explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX Stage — ex-Godsmack's explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA/AAX Hi-Hats — groove metal's founding, cutting voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Meinl Byzance Dark Hi-Hats — Lamb of God's dry, controlled precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Stage Hi-Hats — Godsmack's explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX Stage Hi-Hats — ex-Godsmack's explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE Hi-Hats — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ---

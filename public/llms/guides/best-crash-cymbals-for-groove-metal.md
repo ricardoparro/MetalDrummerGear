@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, but the crash still has real work to do: landing with explosive, cutting impact on accented downbeats rather than blending into a wash. Unlike thrash or death metal, where crashes are chosen to survive hundreds of rapid strokes per minute, groove metal crashes are voiced for maximum impact on fewer, more deliberate hits.
 
-Vinnie Paul built the genre's founding crash template on 18" and 19" Sabian AA and AAX crashes, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 18" and 19" Meinl Byzance Dark Crashes, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays 18"-19" Paiste RUDE Crashes for the harsh, slow-decay aggression behind "Roots Bloody Roots."
+Vinnie Paul built the genre's founding crash template on 18" and 19" Sabian AA and AAX crashes, delivering explosive accents across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with 18" and 19" Meinl Byzance Dark Crashes, giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake." Shannon Larkin of ex-Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes for the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums, while Igor Cavalera of Sepultura and Cavalera Conspiracy plays 18"-19" Paiste RUDE Crashes for the harsh, slow-decay aggression behind "Roots Bloody Roots."
 
 This guide breaks down what actually makes a crash work for groove metal — explosive impact and cutting power over raw speed — and recommends specific models across every budget, from a first cutting crash to the exact cymbals groove metal's most influential drummers play.
 
@@ -130,12 +130,12 @@ Adler's crash choice proves that groove metal's cutting template doesn't require
 **Type:** B20 Bronze  
 **Rating:** 4.6/5
 
-Shannon Larkin of Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes, delivering the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums. The X-Plosion's immediate, aggressive attack suits Godsmack's melodic-yet-heavy groove metal songwriting.
+Shannon Larkin of ex-Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes, delivering the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums. The X-Plosion's immediate, aggressive attack suits ex-Godsmack's melodic-yet-heavy groove metal songwriting.
 
 Larkin's setup shows how the genre's founding explosive template translates directly into modern, radio-friendly groove metal without losing any cutting power.
 
 **Pros:**
-- Shannon Larkin's proven Godsmack setup — explosive, radio-ready crash punch
+- Shannon Larkin's proven ex-Godsmack setup — explosive, radio-ready crash punch
 - Immediate, aggressive attack suited to melodic groove metal songwriting
 - Durable B20 construction for extensive touring schedules
 - Proven across two decades of multi-platinum recordings
@@ -146,7 +146,7 @@ Larkin's setup shows how the genre's founding explosive template translates dire
 - Bright voicing may need a darker complementary crash for tonal range
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — 18" & 19" AAX X-Plosion Crashes for radio-ready, explosive punch
+- Shannon Larkin (ex-Godsmack) — 18" & 19" AAX X-Plosion Crashes for radio-ready, explosive punch
 
 **Verdict:** Best for melodic, radio-ready groove metal that still demands genuine explosive impact.
 
@@ -262,7 +262,7 @@ Cutting, explosive impact stays the goal across groove metal's founding and mode
 
 - **Best Overall:** Sabian AA/AAX Crash — Vinnie Paul's foundational Pantera setup — groove metal's founding, cutting crash voice.
 - **Best for Technical/Syncopated Groove Metal:** Meinl Byzance Dark Crash — Chris Adler's Lamb of God setup — dry, controlled precision for riff-locking grooves.
-- **Best for Melodic Groove Metal:** Sabian AAX X-Plosion Crash — Shannon Larkin's Godsmack setup — explosive, radio-ready crash punch.
+- **Best for Melodic Groove Metal:** Sabian AAX X-Plosion Crash — Shannon Larkin's ex-Godsmack setup — explosive, radio-ready crash punch.
 - **Best Budget:** Sabian SBR Crash — The same Sabian brand DNA at accessible pricing — a real starting point before upgrading.
 
 ---
@@ -276,7 +276,7 @@ Vinnie Paul of Pantera played 18" and 19" Sabian AA and AAX Crashes, delivering 
 Chris Adler, Lamb of God's former drummer (1994–2019), played 18" and 19" Meinl Byzance Dark Crashes, giving Lamb of God's syncopated riff-locking grooves a drier, more controlled cutting edge on "Ashes of the Wake" and "Sacrament."
 
 **What crash cymbal does Shannon Larkin use?**
-Shannon Larkin of Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes, delivering the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums.
+Shannon Larkin of ex-Godsmack runs 18" and 19" Sabian AAX X-Plosion Crashes, delivering the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums.
 
 **Why do groove metal drummers favor explosive, cutting crashes over fast, sustained wash?**
 Groove metal's mid-tempo, riff-locked patterns depend on crashes landing with real impact on accented downbeats rather than blending into a constant wash. Vinnie Paul's Sabian AA/AAX and Shannon Larkin's X-Plosion crashes are both voiced for that immediate, cutting burst that punctuates down-tuned, syncopated riffs.
@@ -288,7 +288,7 @@ Groove metal's mid-tempo, riff-locked patterns depend on crashes landing with re
 
 ## Find Your Groove Metal Crash Voice
 
-Groove metal crash choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA/AAX crash defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark crash proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX X-Plosion crash carried that explosive punch into Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE crash shows that harsh, slow-decay weight suits tribal groove metal just as well.
+Groove metal crash choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA/AAX crash defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark crash proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX X-Plosion crash carried that explosive punch into ex-Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE crash shows that harsh, slow-decay weight suits tribal groove metal just as well.
 
 None of these approaches is more "correct" — all four represent groove metal's foundational commitment to cutting, riff-locked crash impact over raw speed. Start with whichever brand and voicing matches your material's tempo and weight.
 
@@ -307,14 +307,14 @@ None of these approaches is more "correct" — all four represent groove metal's
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX Crash — groove metal's founding, cutting crash voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion Crash — ex-Godsmack explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE Crash — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA/AAX Crash — groove metal's founding, cutting crash voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Meinl Byzance Dark Crash — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion Crash — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion Crash — ex-Godsmack explosive, radio-ready punch
 
 ---
 

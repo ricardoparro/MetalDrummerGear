@@ -11,7 +11,7 @@
 
 Sludge metal fuses doom's glacial tempo and low tuning with hardcore's aggression, and that combination puts unique demands on a drum head. It needs the thick, dampened low end to carry a down-tuned riff's crushing weight, but also the durability to survive genuinely hard, hardcore-influenced hitting — a lighter, more open doom-style head simply won't hold up.
 
-Mario Duplantier of Gojira runs a dual-kick setup with thicker Remo Emperor and EMAD-family heads specifically engineered for tectonic, sludge-adjacent low end. Brann Dailor of Mastodon carries a warmer, more resonant version of the same philosophy, while Igor Cavalera's tribal, down-tuned Sepultura and Cavalera Conspiracy work proved that thinner shells and heads could still deliver real sludge weight through resonance rather than mass alone. Shannon Larkin of Godsmack rounds out the picture with a ddrum setup built for sludge-influenced low end inside a platinum-selling hard rock context.
+Mario Duplantier of Gojira runs a dual-kick setup with thicker Remo Emperor and EMAD-family heads specifically engineered for tectonic, sludge-adjacent low end. Brann Dailor of Mastodon carries a warmer, more resonant version of the same philosophy, while Igor Cavalera's tribal, down-tuned Sepultura and Cavalera Conspiracy work proved that thinner shells and heads could still deliver real sludge weight through resonance rather than mass alone. Shannon Larkin of ex-Godsmack rounds out the picture with a ddrum setup built for sludge-influenced low end inside a platinum-selling hard rock context.
 
 This guide covers the drum heads that deliver sludge metal's thick, crushing, low-tuned character — why heavier double-ply and dampened constructions matter more here than in doom's more open cousin, and which specific models hold up under the genre's punishing combination of low tuning and hard hitting.
 
@@ -190,7 +190,7 @@ For drummers pushing tunings and hitting harder than a standard double-ply can c
 **Material:** 1-Ply Clear (10mil)  
 **Rating:** 4.4/5
 
-Shannon Larkin of Godsmack pairs his ddrum kit with an Evans-family resonant setup to keep sludge-influenced low end defined inside a platinum-selling hard rock mix. The G1 Clear's open, single-ply construction maximizes natural resonance on the resonant side, letting a coated Emperor or Ambassador batter's low end fully bloom.
+Shannon Larkin of ex-Godsmack pairs his ddrum kit with an Evans-family resonant setup to keep sludge-influenced low end defined inside a platinum-selling hard rock mix. The G1 Clear's open, single-ply construction maximizes natural resonance on the resonant side, letting a coated Emperor or Ambassador batter's low end fully bloom.
 
 The Level 360 collar also makes it easy to hunt down the exact low pitch a down-tuned sludge riff's key center demands.
 
@@ -207,7 +207,7 @@ The Level 360 collar also makes it easy to hunt down the exact low pitch a down-
 - Not intended as a primary batter head
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Evans-family resonant heads for sludge-influenced low end
+- Shannon Larkin (ex-Godsmack) — Evans-family resonant heads for sludge-influenced low end
 
 **Verdict:** The standard resonant-side pairing for maximum sludge sustain and definition.
 
@@ -322,7 +322,7 @@ Sludge's need for thick, crushing, durable tone plays to different strengths acr
 ## FAQ
 
 **What drum heads do sludge metal drummers use?**
-Sludge metal drummers overwhelmingly favor thick, dampened Remo heads. Mario Duplantier runs Remo Emperor on toms and Powerstroke 3 on kicks for Gojira's crushing weight, Brann Dailor uses the warmer, more open Remo Ambassador for Mastodon, and Shannon Larkin pairs Evans-family resonant heads with a ddrum kit for Godsmack.
+Sludge metal drummers overwhelmingly favor thick, dampened Remo heads. Mario Duplantier runs Remo Emperor on toms and Powerstroke 3 on kicks for Gojira's crushing weight, Brann Dailor uses the warmer, more open Remo Ambassador for Mastodon, and Shannon Larkin pairs Evans-family resonant heads with a ddrum kit for ex-Godsmack.
 
 **Why do sludge metal drummers need thicker heads than doom metal drummers?**
 Sludge combines doom's low tuning with hardcore's aggression, meaning drummers hit noticeably harder over longer, more sustained sets. Doom's classic single-ply Ambassador can go slack or wear out under that kind of hitting, so sludge drummers generally step up to double-ply constructions like Remo Emperor for the extra durability and controlled low-end weight.
@@ -362,7 +362,7 @@ Budget shouldn't stop you — Remo Coated Pinstripe and Evans G1 Coated both off
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Remo Emperor + Powerstroke 3 — Gojira's tectonic, crushing low end
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Remo Coated Ambassador — Mastodon's warm, crushing sludge tone
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Remo-family heads — Sepultura / Cavalera Conspiracy tribal, down-tuned resonance
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Evans-family resonant heads — Godsmack sludge-influenced weight
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Evans-family resonant heads — ex-Godsmack sludge-influenced weight
 
 ## Featured Drummers
 

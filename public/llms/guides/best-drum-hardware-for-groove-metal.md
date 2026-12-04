@@ -11,7 +11,7 @@
 
 Groove metal built its entire identity on the pocket — mid-tempo, riff-locked grooves that hit exactly on the beat rather than around it. That approach doesn't need the sprawling, multi-tom rack systems that define technical death metal or djent; it needs a lean, rock-solid standard kit where every stand holds its position through hard, deliberate hits without drifting.
 
-Vinnie Paul of Pantera defined the genre's hardware philosophy long before "groove metal" was a term anyone used — a compact, standard-footprint kit anchored by heavy-duty stands that never needed to be an elaborate rack system, because Pantera's grooves didn't call for one. Chris Adler, Lamb of God's former drummer (1994–2019), carried that same minimalist logic forward, building his rig around dependable, double-braced stands sized to a tight, road-ready kit rather than a sprawling technical setup. Shannon Larkin of Godsmack has spent decades proving that a well-chosen standard hardware pack, not a rack system, is what most groove metal drumming actually calls for.
+Vinnie Paul of Pantera defined the genre's hardware philosophy long before "groove metal" was a term anyone used — a compact, standard-footprint kit anchored by heavy-duty stands that never needed to be an elaborate rack system, because Pantera's grooves didn't call for one. Chris Adler, Lamb of God's former drummer (1994–2019), carried that same minimalist logic forward, building his rig around dependable, double-braced stands sized to a tight, road-ready kit rather than a sprawling technical setup. Shannon Larkin of ex-Godsmack has spent decades proving that a well-chosen standard hardware pack, not a rack system, is what most groove metal drumming actually calls for.
 
 This guide covers what makes hardware genuinely groove-metal-grade, which specific pieces the genre's most respected drummers rely on, and where a compact pocket kit should spend versus save.
 
@@ -52,7 +52,7 @@ Groove metal's mid-tempo double bass patterns rely on a bass drum that stays pla
 
 ### 🛡️ Road-Tested, Not Rack-Based
 
-Shannon Larkin's decades of Godsmack touring show that a dependable, standard hardware pack survives real road conditions just as well as a bulkier rack system, without the extra setup time or transport weight.
+Shannon Larkin's decades of ex-Godsmack touring show that a dependable, standard hardware pack survives real road conditions just as well as a bulkier rack system, without the extra setup time or transport weight.
 
 **Recommendation:** A proven, road-tested standalone hardware pack over an unnecessary rack investment
 
@@ -122,7 +122,7 @@ The DW 9000's memory-lock system lets a groove metal drummer rebuild the exact s
 **Material:** Double-braced round base  
 **Rating:** 4.6/5
 
-Shannon Larkin's decades of hard-hitting Godsmack grooves depend as much on a stable seat as on any stand. Pearl's D-3000 delivers a wide, double-braced round base and a locking height collar that stays put through the deliberate, driving hits groove metal is built around.
+Shannon Larkin's decades of hard-hitting ex-Godsmack grooves depend as much on a stable seat as on any stand. Pearl's D-3000 delivers a wide, double-braced round base and a locking height collar that stays put through the deliberate, driving hits groove metal is built around.
 
 A throne might seem like the least important piece of hardware in a pocket kit, but at groove metal's hard-hitting dynamic, any wobble under the seat translates directly into lost timing precision.
 
@@ -137,7 +137,7 @@ A throne might seem like the least important piece of hardware in a pocket kit, 
 - Round-top design less common than saddle seats for some players
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Pearl D-3000 throne for stability under hard-hitting grooves
+- Shannon Larkin (ex-Godsmack) — Pearl D-3000 throne for stability under hard-hitting grooves
 
 **Verdict:** The throne of choice for groove metal's hardest-hitting players.
 
@@ -287,7 +287,7 @@ Groove metal drummers typically favor a lean, standard hardware setup — double
 Generally, no. Groove metal's mid-tempo, riff-locked grooves are built around a standard 4-5 piece kit. Vinnie Paul, Chris Adler, and Shannon Larkin have all built careers on lean, standalone hardware setups rather than sprawling rack systems designed for technical, multi-tom playing.
 
 **What throne does Shannon Larkin use?**
-Shannon Larkin (Godsmack) relies on a wide, double-braced round-base throne in the style of Pearl's D-3000 Roadster, valued for staying stable under groove metal's hard, deliberate hitting dynamic across decades of touring.
+Shannon Larkin (ex-Godsmack) relies on a wide, double-braced round-base throne in the style of Pearl's D-3000 Roadster, valued for staying stable under groove metal's hard, deliberate hitting dynamic across decades of touring.
 
 **Is a full hardware pack or individual stands better for groove metal?**
 Either works well since groove metal's compact kit footprint never requires sizing up to a rack system. A full pack like the DW 9000 or Mapex Armory simplifies the buying decision, while building piece by piece with something like the Tama Titan line lets you prioritize spend on specific stands.
@@ -320,7 +320,7 @@ Simplicity and stability win over size in groove metal, every single time.
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Defined groove metal's minimalist, stable pocket-kit hardware philosophy
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Flagship-grade stands for a lean, road-hardened Lamb of God rig
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Decades of Godsmack touring on dependable, standard hardware
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Decades of ex-Godsmack touring on dependable, standard hardware
 
 ## Featured Drummers
 

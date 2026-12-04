@@ -11,7 +11,7 @@
 
 Sludge metal's slow-to-mid tempo, down-tuned weight, and doom-adjacent atmosphere put a different demand on a drumstick than a fast, technical genre does. Where blast-beat drumming prioritizes fast rebound above all else, sludge metal drumming prioritizes mass — every deliberate downbeat has to carry real authority, and a heavier stick delivers that weight without requiring more effort from the drummer.
 
-Brann Dailor of Mastodon plays his own Vater signature stick, built around the deliberate, weighted attack that anchors Mastodon's progressive sludge fills across albums like "Leviathan" and "Crack the Skye." Igor Cavalera of Sepultura and Cavalera Conspiracy plays a standard Vic Firth American Classic 5B, anchoring the heavier end of sludge and groove's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Chaos A.D." and "Roots." Shannon Larkin, whose work spans Godsmack's sludge-influenced hard rock weight, plays his own Promark signature stick, tuned for explosive, radio-ready punch on accented downbeats. Mario Duplantier of Gojira, whose tectonic, down-tuned riffing sits directly adjacent to sludge metal's tonal territory, plays the Vic Firth X5A, an extended-length stick that trades diameter for reach.
+Brann Dailor of Mastodon plays his own Vater signature stick, built around the deliberate, weighted attack that anchors Mastodon's progressive sludge fills across albums like "Leviathan" and "Crack the Skye." Igor Cavalera of Sepultura and Cavalera Conspiracy plays a standard Vic Firth American Classic 5B, anchoring the heavier end of sludge and groove's stick spectrum for the tribal, down-tuned grooves he helped pioneer on "Chaos A.D." and "Roots." Shannon Larkin, whose work spans ex-Godsmack's sludge-influenced hard rock weight, plays his own Promark signature stick, tuned for explosive, radio-ready punch on accented downbeats. Mario Duplantier of Gojira, whose tectonic, down-tuned riffing sits directly adjacent to sludge metal's tonal territory, plays the Vic Firth X5A, an extended-length stick that trades diameter for reach.
 
 This guide covers what actually makes a stick work for sludge metal's slow, weighted demands, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -130,7 +130,7 @@ Cavalera's choice reinforces that a standard 5B remains one of sludge metal's mo
 **Material:** American Hickory  
 **Rating:** 4.6/5
 
-Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, whose sludge-influenced hard rock weight sits close to the genre's tonal territory. Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's weighted, groove-oriented rhythms demand on accented downbeats.
+Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums, whose sludge-influenced hard rock weight sits close to the genre's tonal territory. Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's weighted, groove-oriented rhythms demand on accented downbeats.
 
 Larkin's signature stick shows that a well-tuned standard-diameter model can deliver explosive impact just as reliably as a heavier 5B, with a bit more cutting definition.
 
@@ -146,7 +146,7 @@ Larkin's signature stick shows that a well-tuned standard-diameter model can del
 - Standard diameter offers less raw mass than a full 5B
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Promark signature — explosive, radio-ready punch with sludge-adjacent weight
+- Shannon Larkin (ex-Godsmack) — Promark signature — explosive, radio-ready punch with sludge-adjacent weight
 
 **Verdict:** The radio-ready pick. Best for sludge metal drummers chasing explosive, cutting impact with dependable control.
 
@@ -261,7 +261,7 @@ Sludge metal's most recognizable drummers split between purpose-built signature 
 
 - **Best Overall:** Vater Brann Dailor Signature — The most complete sludge metal all-rounder. Weighted attack for Mastodon's progressive sludge fills.
 - **Best for Maximum Downbeat Weight:** Vic Firth American Classic 5B (Cavalera) — Igor Cavalera's proven choice for tribal, down-tuned sludge and groove authority.
-- **Best for Explosive Radio-Ready Punch:** Promark Shannon Larkin Signature — Godsmack's Shannon Larkin's stick — cutting, dependable attack on accented downbeats.
+- **Best for Explosive Radio-Ready Punch:** Promark Shannon Larkin Signature — ex-Godsmack's Shannon Larkin's stick — cutting, dependable attack on accented downbeats.
 - **Best Budget Pick:** Vic Firth American Classic 5B — Standard Vic Firth quality for sludge metal's weighted downbeats without signature pricing.
 
 ---
@@ -278,7 +278,7 @@ Igor Cavalera of Sepultura and Cavalera Conspiracy plays a standard Vic Firth Am
 A heavier standard diameter — 0.590" to 0.595" — with a full-contact barrel or oval tip works best. Brann Dailor's Vater signature and Igor Cavalera's Vic Firth 5B are both proven at this end of the spectrum, since sludge metal's deliberate pacing rewards mass over fast rebound.
 
 **What drumsticks does Shannon Larkin use?**
-Shannon Larkin plays his own Promark signature stick, a standard-diameter, oval-tip model tuned for the explosive, radio-ready punch behind two decades of Godsmack's sludge-influenced hard rock weight.
+Shannon Larkin plays his own Promark signature stick, a standard-diameter, oval-tip model tuned for the explosive, radio-ready punch behind two decades of ex-Godsmack's sludge-influenced hard rock weight.
 
 **Do sludge metal drummers need heavier sticks than other metal genres?**
 Generally, yes. Sludge metal's slow-to-mid tempo and down-tuned weight reward raw mass over fast rebound, which is why Brann Dailor's and Igor Cavalera's picks both sit at or above a standard 5B diameter rather than the lighter sticks favored by faster, more technical genres.
@@ -306,14 +306,14 @@ For most sludge metal drummers, start with a standard Vic Firth 5B to find your 
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) — Vater signature — Mastodon sludge metal's most direct working analogue
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy tribal, down-tuned free-resonance weight
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — Godsmack sludge-influenced hard rock weight
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — ex-Godsmack sludge-influenced hard rock weight
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) — Vic Firth X5A — Gojira tectonic, sludge-adjacent weight
 
 ## Featured Drummers
 
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor): Vater signature — Mastodon's progressive sludge metal fills
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tribal, down-tuned weight
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark signature — Godsmack's sludge-influenced hard rock punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark signature — ex-Godsmack's sludge-influenced hard rock punch
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier): Vic Firth X5A — Gojira's tectonic, down-tuned riffing
 
 ---

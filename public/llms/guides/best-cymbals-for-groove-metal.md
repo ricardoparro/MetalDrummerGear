@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100–140 BPM), riff-locked patterns put the snare and kick front and center, but the cymbals still have to do real work: cutting through down-tuned, syncopated guitar riffs with explosive crash accents and a ride bell that stays locked to the pocket rather than washing over it. Unlike thrash or death metal, where cymbals are chosen to survive hundreds of rapid strokes per minute, groove metal cymbals are voiced for maximum impact on fewer, more deliberate hits.
 
-Vinnie Paul built the genre's founding cymbal template on Sabian AA and AAX Series cymbals, running 14" hi-hats for tight groove articulation, 18" and 19" crashes for explosive accents, a 21" ride for rhythmic clarity, and an 18" China for aggressive punctuation across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with Meinl Byzance Series cymbals — 14" Dark Hi-Hats, 18" and 19" Dark Crashes, a 21" Transition Ride, and an 18" Extra Dry China — giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake" and "Sacrament." Shannon Larkin of Godsmack runs Sabian AAX Series cymbals built around 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Raw Bell Dry Ride, and an 18" AAX Chinese, delivering the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums. Igor Cavalera of Sepultura and Cavalera Conspiracy plays Paiste RUDE and 2002 Series cymbals — 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 22" RUDE Power Ride, and an 18" 2002 China — built for the harsh, slow-decay aggression behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
+Vinnie Paul built the genre's founding cymbal template on Sabian AA and AAX Series cymbals, running 14" hi-hats for tight groove articulation, 18" and 19" crashes for explosive accents, a 21" ride for rhythmic clarity, and an 18" China for aggressive punctuation across Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), took a drier, more controlled approach with Meinl Byzance Series cymbals — 14" Dark Hi-Hats, 18" and 19" Dark Crashes, a 21" Transition Ride, and an 18" Extra Dry China — giving Lamb of God's syncopated riff-locking grooves a cutting, low-wash voice on "Ashes of the Wake" and "Sacrament." Shannon Larkin of ex-Godsmack runs Sabian AAX Series cymbals built around 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Raw Bell Dry Ride, and an 18" AAX Chinese, delivering the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums. Igor Cavalera of Sepultura and Cavalera Conspiracy plays Paiste RUDE and 2002 Series cymbals — 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 22" RUDE Power Ride, and an 18" 2002 China — built for the harsh, slow-decay aggression behind "Roots Bloody Roots" and Sepultura's tribal groove metal evolution.
 
 This guide breaks down hi-hat, crash, ride, and China choices for groove metal — comparing four drummers whose setups define the genre's cutting, riff-locked cymbal demands, with recommendations from budget to professional touring rigs.
 
@@ -19,7 +19,7 @@ This guide breaks down hi-hat, crash, ride, and China choices for groove metal �
 
 - Vinnie Paul's Sabian AA/AAX setup, including his 18" China, defined groove metal's founding cutting, explosive cymbal voice
 - Chris Adler's Meinl Byzance Dark setup delivers the drier, more controlled response Lamb of God's syncopated riffs need
-- Shannon Larkin's Sabian AAX X-Plosion crashes give Godsmack's radio-ready groove rock its explosive punch
+- Shannon Larkin's Sabian AAX X-Plosion crashes give ex-Godsmack's radio-ready groove rock its explosive punch
 - Igor Cavalera's Paiste RUDE setup brings harsh, slow-decay aggression to Sepultura and Cavalera Conspiracy's tribal groove metal attack
 
 ---
@@ -132,15 +132,15 @@ Adler's setup mirrors his shallow, articulate snare philosophy — dry and contr
 **Material:** B20 Bronze  
 **Rating:** 4.6/5
 
-Shannon Larkin of Godsmack plays Sabian AAX Series cymbals throughout: 14" Stage Hi-Hats for crisp articulation, 18" and 19" X-Plosion Crashes for explosive dynamic accents, a 21" Raw Bell Dry Ride for focused rhythmic clarity, and an 18" AAX Chinese for aggressive punctuation.
+Shannon Larkin of ex-Godsmack plays Sabian AAX Series cymbals throughout: 14" Stage Hi-Hats for crisp articulation, 18" and 19" X-Plosion Crashes for explosive dynamic accents, a 21" Raw Bell Dry Ride for focused rhythmic clarity, and an 18" AAX Chinese for aggressive punctuation.
 
-Larkin's X-Plosion crashes are voiced for exactly the fast-attack, radio-ready punch that's driven Godsmack's groove-oriented hard rock across more than two decades and six studio albums.
+Larkin's X-Plosion crashes are voiced for exactly the fast-attack, radio-ready punch that's driven ex-Godsmack's groove-oriented hard rock across more than two decades and six studio albums.
 
 **Pros:**
-- Shannon Larkin's Godsmack setup — explosive, radio-ready groove punch
+- Shannon Larkin's ex-Godsmack setup — explosive, radio-ready groove punch
 - X-Plosion crashes deliver fast attack for accented downbeats
 - Raw Bell Dry Ride keeps rhythmic definition clear under heavy riffing
-- Proven across two decades of multi-platinum Godsmack recordings
+- Proven across two decades of multi-platinum ex-Godsmack recordings
 - B20 bronze construction built for demanding studio and touring use
 
 **Cons:**
@@ -149,7 +149,7 @@ Larkin's X-Plosion crashes are voiced for exactly the fast-attack, radio-ready p
 - Less common in budget retailers than entry-level Sabian lines
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Sabian AAX X-Plosion — explosive, radio-ready groove rock punch
+- Shannon Larkin (ex-Godsmack) — Sabian AAX X-Plosion — explosive, radio-ready groove rock punch
 
 **Verdict:** Best for melodic, radio-ready groove metal. Larkin's explosive AAX setup delivers maximum crash impact.
 
@@ -266,7 +266,7 @@ Cutting, explosive impact stays the goal across groove metal's founding and mode
 
 - **Best Overall:** Sabian AA/AAX Series — Vinnie Paul's foundational Pantera setup — groove metal's founding, cutting cymbal voice.
 - **Best for Technical/Syncopated Groove Metal:** Meinl Byzance Dark Series — Chris Adler's Lamb of God setup — dry, controlled precision for riff-locking grooves.
-- **Best for Melodic Groove Metal:** Sabian AAX Series (X-Plosion) — Shannon Larkin's Godsmack setup — explosive, radio-ready crash punch.
+- **Best for Melodic Groove Metal:** Sabian AAX Series (X-Plosion) — Shannon Larkin's ex-Godsmack setup — explosive, radio-ready crash punch.
 - **Best Budget:** Sabian SBR Cymbal Set — The same Sabian brand DNA at accessible pricing. A real starting point before upgrading.
 
 ---
@@ -280,7 +280,7 @@ Vinnie Paul of Pantera played Sabian AA and AAX Series cymbals: 14" Hi-Hats, 18"
 Chris Adler, Lamb of God's former drummer (1994–2019), played Meinl Byzance Dark Series cymbals: 14" Dark Hi-Hats, 18" and 19" Dark Crashes, a 21" Transition Ride, and an 18" Extra Dry China. The dry, controlled voicing gave Lamb of God's syncopated riff-locking grooves a cutting edge on "Ashes of the Wake" and "Sacrament."
 
 **What cymbals does Shannon Larkin use?**
-Shannon Larkin of Godsmack plays Sabian AAX Series cymbals: 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Raw Bell Dry Ride, and an 18" AAX Chinese. The X-Plosion crashes deliver the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums.
+Shannon Larkin of ex-Godsmack plays Sabian AAX Series cymbals: 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Raw Bell Dry Ride, and an 18" AAX Chinese. The X-Plosion crashes deliver the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums.
 
 **Why do groove metal drummers favor explosive crashes and a China cymbal?**
 Groove metal's mid-tempo, riff-locked patterns depend on crashes and Chinas landing with real impact on accented downbeats rather than blending into a constant wash. Vinnie Paul's Sabian China and Shannon Larkin's X-Plosion crashes are both voiced for that immediate, cutting burst that punctuates down-tuned, syncopated riffs.
@@ -292,7 +292,7 @@ No — a Sabian SBR or Meinl HCS set will teach real cutting, explosive cymbal t
 
 ## Find Your Groove Metal Cymbal Voice
 
-Groove metal cymbal choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA/AAX setup, anchored by his 18" China, defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark setup proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX X-Plosion crashes carried that explosive punch into Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE setup shows that harsh, slow-decay weight suits tribal groove metal just as well.
+Groove metal cymbal choice comes down to how explosive and controlled you need your setup to stay under mid-tempo, riff-locked power. Vinnie Paul's foundational Sabian AA/AAX setup, anchored by his 18" China, defined the genre's cutting, explosive template on Pantera's classic albums. Chris Adler's Meinl Byzance Dark setup proved that dry, controlled response serves Lamb of God's syncopated riff-locking grooves better than raw brightness. Shannon Larkin's Sabian AAX X-Plosion crashes carried that explosive punch into ex-Godsmack's radio-ready groove rock, while Igor Cavalera's Paiste RUDE setup shows that harsh, slow-decay weight suits tribal groove metal just as well.
 
 None of these approaches is more "correct" — all four represent groove metal's foundational commitment to cutting, riff-locked cymbal impact over raw speed. Start with whichever brand and voicing matches your material's tempo and weight, and don't be afraid to add a China cymbal for extra aggressive punctuation.
 
@@ -313,14 +313,14 @@ Budget shouldn't stop you either. A Sabian SBR or Meinl HCS set will teach real 
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Sabian AA/AAX with 18" China — groove metal's founding, cutting cymbal voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Meinl Byzance Dark — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Sabian AAX X-Plosion — ex-Godsmack explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Paiste RUDE/2002 — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Sabian AA/AAX with 18" China — groove metal's founding, cutting cymbal voice
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Meinl Byzance Dark — Lamb of God syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion — Godsmack explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Sabian AAX X-Plosion — ex-Godsmack explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Paiste RUDE/2002 — Sepultura / Cavalera Conspiracy tribal groove metal aggression
 
 ---

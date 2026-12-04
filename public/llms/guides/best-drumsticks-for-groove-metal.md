@@ -11,7 +11,7 @@
 
 Groove metal's mid-tempo (100-140 BPM), riff-locked patterns put the snare and kick front and center, and the stick choices behind the genre's most influential drummers reflect that: rather than optimizing for blast-beat rebound, groove metal sticks are built to land with explosive, cutting impact on fewer, more deliberate accents. It's a different problem than thrash or death metal's rapid-fire endurance demands.
 
-Vinnie Paul built the genre's founding template on a standard Vic Firth American Classic 5B, delivering the explosive accents that anchored Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), played his own Promark signature stick — an extra-long 5A-diameter model that traded raw mass for added reach and precise control on Lamb of God's syncopated riff-locking grooves. Shannon Larkin of Godsmack plays his own Promark signature stick, built for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack records. Igor Cavalera of Sepultura and Cavalera Conspiracy runs a standard Vic Firth 5B, anchoring the heavier end of groove metal's spectrum for tribal, down-tuned riffing.
+Vinnie Paul built the genre's founding template on a standard Vic Firth American Classic 5B, delivering the explosive accents that anchored Pantera's "Cowboys from Hell" and "Vulgar Display of Power." Chris Adler, Lamb of God's former drummer (1994–2019), played his own Promark signature stick — an extra-long 5A-diameter model that traded raw mass for added reach and precise control on Lamb of God's syncopated riff-locking grooves. Shannon Larkin of ex-Godsmack plays his own Promark signature stick, built for the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack records. Igor Cavalera of Sepultura and Cavalera Conspiracy runs a standard Vic Firth 5B, anchoring the heavier end of groove metal's spectrum for tribal, down-tuned riffing.
 
 This guide covers what actually makes a drumstick work for groove metal's deliberate, riff-locked dynamic, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -130,23 +130,23 @@ It's proof that groove metal's explosive template doesn't require maximum diamet
 **Material:** American Hickory  
 **Rating:** 4.6/5
 
-Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums, from "Faceless" through "When Legends Rise." Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's groove-oriented rhythms demand on accented downbeats.
+Shannon Larkin's own Promark signature stick delivers the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums, from "Faceless" through "When Legends Rise." Built at a standard, dependable diameter with an oval tip, it's tuned for the cutting attack Larkin's groove-oriented rhythms demand on accented downbeats.
 
 Larkin's signature stick shows that a well-tuned standard-diameter model can deliver explosive impact just as reliably as a heavier 5B, with a bit more cutting definition.
 
 **Pros:**
-- Shannon Larkin's own signature — proven across two decades of Godsmack's multi-platinum catalog
+- Shannon Larkin's own signature — proven across two decades of ex-Godsmack's multi-platinum catalog
 - Standard diameter with oval tip for cutting, explosive attack
 - American hickory for durability across extended touring schedules
 - Dependable, radio-ready punch on accented downbeats
 - Comparable pricing to standard American Classic models
 
 **Cons:**
-- Less documented touring pedigree outside Godsmack's specific catalog
+- Less documented touring pedigree outside ex-Godsmack's specific catalog
 - Standard diameter offers less raw mass than a full 5B
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — Promark signature — explosive, radio-ready punch
+- Shannon Larkin (ex-Godsmack) — Promark signature — explosive, radio-ready punch
 
 **Verdict:** The radio-ready pick. Best for groove metal drummers chasing explosive, cutting impact with dependable control.
 
@@ -260,7 +260,7 @@ Groove metal's most influential drummers split between the genre-founding heavie
 
 - **Best Overall:** Vic Firth American Classic 5B — Vinnie Paul's founding groove metal template — proven explosive impact across Pantera's catalog.
 - **Best for Syncopated Precision:** Promark TX5AXW Chris Adler Signature — Chris Adler's extended-reach pick — precise control for Lamb of God's riff-locking grooves.
-- **Best for Radio-Ready Punch:** Promark Shannon Larkin Signature — Shannon Larkin's cutting, explosive attack behind two decades of Godsmack records.
+- **Best for Radio-Ready Punch:** Promark Shannon Larkin Signature — Shannon Larkin's cutting, explosive attack behind two decades of ex-Godsmack records.
 - **Best Budget Pick:** Promark Classic Forward 5A — Lighter, affordable option with extra attack authority on syncopated accents.
 
 ---
@@ -277,7 +277,7 @@ Chris Adler, Lamb of God's former drummer (1994–2019), played his own Promark 
 A standard 5B like Vinnie Paul's and Igor Cavalera's choice delivers maximum explosive accent impact. For drummers who prioritize syncopated precision over raw diameter, Chris Adler's extended-length Promark signature is a proven alternative.
 
 **What drumsticks does Shannon Larkin use?**
-Shannon Larkin of Godsmack plays his own Promark signature stick, tuned for the explosive, radio-ready punch behind two decades of multi-platinum Godsmack albums.
+Shannon Larkin of ex-Godsmack plays his own Promark signature stick, tuned for the explosive, radio-ready punch behind two decades of multi-platinum ex-Godsmack albums.
 
 **Do groove metal drummers need blast-beat-speed sticks?**
 No — groove metal's mid-tempo, riff-locked patterns favor explosive impact on fewer, more deliberate hits over blast-beat-style speed. Drummers like Vinnie Paul and Igor Cavalera favor heavier, standard-diameter sticks precisely because endurance at extreme tempo isn't the priority.
@@ -307,14 +307,14 @@ One overlooked factor: groove metal's deliberate pacing means a stick's per-hit 
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) — Vic Firth American Classic 5B — groove metal's founding explosive template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) — Promark TX5AXW signature — Lamb of God's syncopated riff-locking precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — Godsmack's explosive, radio-ready punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin) — Promark signature — ex-Godsmack's explosive, radio-ready punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera) — Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tribal, down-tuned groove weight
 
 ## Featured Drummers
 
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul): Vic Firth American Classic 5B — Pantera's founding groove metal template
 - [Chris Adler](https://metalforge.io/drummer/chris-adler): Promark TX5AXW Signature — Lamb of God's syncopated precision
-- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark Signature — Godsmack's multi-platinum groove punch
+- [Shannon Larkin](https://metalforge.io/drummer/shannon-larkin): Promark Signature — ex-Godsmack's multi-platinum groove punch
 - [Igor Cavalera](https://metalforge.io/drummer/igor-cavalera): Vic Firth American Classic 5B — Sepultura / Cavalera Conspiracy's tribal groove weight
 
 ---

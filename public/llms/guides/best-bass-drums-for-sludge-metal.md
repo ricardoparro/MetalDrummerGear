@@ -11,7 +11,7 @@
 
 Sludge metal's bass drum needs to feel like it's dragging through mud — thick, heavily-muffled, and dense enough to sit underneath detuned, feedback-drenched guitars without ever sounding boomy or indistinct. Where doom lets a kick ring out and sludge's closer cousins in death metal want a tight, punchy thud, sludge sits in between: deep and dense, but choked down hard enough that every hit lands as a flat, thick smack rather than a resonant tone.
 
-Genre originators like Eyehategod and Crowbar don't currently have dedicated MetalForge gear profiles, so this guide draws on the closest working analogues from progressive sludge and groove-adjacent lineages. Mario Duplantier's dual 22"x18" Tama Starclassic Bubinga gives Gojira's crushing, down-tuned passages tectonic, heavily-controlled weight. Brann Dailor's Tama Starclassic Performer B/B is sludge metal's warmest, most direct working analogue — a kit built for Mastodon's thick, riff-driven attack. Igor Cavalera's Pearl Reference Pure carries the tribal, down-tuned heaviness that parallels sludge's own dense, muffled low end. Shannon Larkin's ddrum Dios Series brings sludge-influenced low end into platinum-selling hard rock territory with Godsmack.
+Genre originators like Eyehategod and Crowbar don't currently have dedicated MetalForge gear profiles, so this guide draws on the closest working analogues from progressive sludge and groove-adjacent lineages. Mario Duplantier's dual 22"x18" Tama Starclassic Bubinga gives Gojira's crushing, down-tuned passages tectonic, heavily-controlled weight. Brann Dailor's Tama Starclassic Performer B/B is sludge metal's warmest, most direct working analogue — a kit built for Mastodon's thick, riff-driven attack. Igor Cavalera's Pearl Reference Pure carries the tribal, down-tuned heaviness that parallels sludge's own dense, muffled low end. Shannon Larkin's ddrum Dios Series brings sludge-influenced low end into platinum-selling hard rock territory with ex-Godsmack.
 
 This guide breaks down what actually makes a bass drum work for sludge metal — shell density, muffling philosophy, and head selection — and which specific shells the genre's closest analogues play, from budget to professional touring rigs.
 
@@ -159,12 +159,12 @@ That combination of a resonant shell paired with deliberate, heavy muffling show
 **Material:** Maple, 22"x18"  
 **Rating:** 4.4/5
 
-Shannon Larkin's ddrum Dios Series bass drum brings sludge-influenced low end into platinum-selling hard rock territory with Godsmack. The all-maple shell gives a controlled, thick attack that translates sludge's dense, muffled tone for a broader hard rock audience without losing the weight underneath.
+Shannon Larkin's ddrum Dios Series bass drum brings sludge-influenced low end into platinum-selling hard rock territory with ex-Godsmack. The all-maple shell gives a controlled, thick attack that translates sludge's dense, muffled tone for a broader hard rock audience without losing the weight underneath.
 
 Larkin's crossover success shows that sludge's tonal philosophy — thick, controlled, heavily-muffled low end — extends well beyond the genre's underground roots into mainstream metal production.
 
 **Pros:**
-- Shannon Larkin's proven Godsmack platform
+- Shannon Larkin's proven ex-Godsmack platform
 - All-maple shell for a controlled, thick attack
 - More accessible pricing than premium hardwood alternatives
 - Proven across platinum-selling hard rock production
@@ -175,7 +175,7 @@ Larkin's crossover success shows that sludge's tonal philosophy — thick, contr
 - Standard maple lacks bubinga's extra density and punch
 
 **Who uses it:**
-- Shannon Larkin (Godsmack) — ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock
+- Shannon Larkin (ex-Godsmack) — ddrum Dios Series — sludge-influenced low end in platinum-selling hard rock
 
 **Verdict:** Best for drummers blending sludge's thick low end into more mainstream metal production.
 
@@ -266,7 +266,7 @@ Sludge metal drummers split their bass drum choice across two proven approaches:
 ## FAQ
 
 **What bass drums do sludge metal drummers use?**
-Genre originators like Eyehategod and Crowbar don't have dedicated MetalForge gear profiles, so this guide draws on the closest working analogues. Mario Duplantier of Gojira runs dual 22"x18" Tama Starclassic Bubinga kicks, Brann Dailor of Mastodon plays a Tama Starclassic Performer B/B, Igor Cavalera played a Pearl Reference Pure, and Shannon Larkin of Godsmack plays a ddrum Dios Series.
+Genre originators like Eyehategod and Crowbar don't have dedicated MetalForge gear profiles, so this guide draws on the closest working analogues. Mario Duplantier of Gojira runs dual 22"x18" Tama Starclassic Bubinga kicks, Brann Dailor of Mastodon plays a Tama Starclassic Performer B/B, Igor Cavalera played a Pearl Reference Pure, and Shannon Larkin of ex-Godsmack plays a ddrum Dios Series.
 
 **How should I muffle a sludge metal bass drum?**
 Heavily. Sludge wants a flat, choked thud rather than an open, resonant tone — heavy internal muffling with felt strips, a muffle ring, or a pillow against the batter head, combined with a coated, reinforced head like the Evans EMAD or Remo Powerstroke 3, delivers that thick, controlled attack.

@@ -92307,7 +92307,7 @@ For most technical death metal drummers, start with a standard Vic Firth 5A or 5
       title: "Why Thrash Metal Demands Durability as Much as Speed",
       content: `Thrash metal built its sound on sustained fast tempos, relentless downpicked riffing, and double-bass patterns that don't let up for a full set — and across decades of marathon world tours, that demand has worn out more sticks than almost any other metal subgenre. Thrash rewards a stick that's durable enough to survive night after night of full-force playing at speed, with enough medium weight to drive real authority into the genre's aggressive, riff-locked accents.
 
-Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays his own ProMark Dave Lombardo Signature 2Bx, a thicker 2B-family stick built to his powerful, low-and-loud attack that has carried him from Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across Death, Testament, and Dark Angel, runs a standard ProMark Classic Forward 2B, favoring its forward-weighted balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
+Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays his own ProMark Dave Lombardo Signature 2Bx, a thicker 2B-family stick built to his powerful, low-and-loud attack that has carried him from his 1981-2013 run in Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across Death, Testament, and Dark Angel, runs a standard ProMark Classic Forward 2B, favoring its forward-weighted balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
 
 This guide covers what actually makes a stick work for thrash metal's speed-and-durability demands, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.`,
       keyPoints: [
@@ -92414,7 +92414,7 @@ For thrash drummers whose full-force technique destroys wood sticks faster than 
           tier: "pro",
           material: "American Hickory",
 
-          description: `Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal drumming, plays his own ProMark Dave Lombardo Signature 2Bx across his diverse work with Slayer, Fantômas, Suicidal Tendencies, and Dead Cross. Built on a thicker 2B-family profile than a standard 5B, the extra girth is tuned to Lombardo's powerful, low-and-loud attack, handling thrash's relentless downpicked riffing and fast double-bass patterns without compromise.
+          description: `Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal drumming, plays his own ProMark Dave Lombardo Signature 2Bx across his diverse work with ex-Slayer, Fantômas, Suicidal Tendencies, and Dead Cross. Built on a thicker 2B-family profile than a standard 5B, the extra girth is tuned to Lombardo's powerful, low-and-loud attack, handling thrash's relentless downpicked riffing and fast double-bass patterns without compromise.
 
 Lombardo's decades-long use of his own signature model shows thrash metal's speed and driving power reward a stick built around a specific drummer's attack.`,
 
@@ -92423,7 +92423,7 @@ Lombardo's decades-long use of his own signature model shows thrash metal's spee
             "Thicker 2B-family diameter drives extra authority into riff-locked accents",
             "American hickory for durability across relentless touring schedules",
             "Tuned specifically to Lombardo's powerful, low-and-loud attack",
-            "Proven across decades of Lombardo's work with Slayer and Dead Cross"
+            "Proven across decades of Lombardo's work with ex-Slayer and Dead Cross"
           ],
           cons: [
             "Signature pricing above generic 2B options",
@@ -92437,7 +92437,7 @@ Lombardo's decades-long use of his own signature model shows thrash metal's spee
             grip: "Lacquered"
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer / Dead Cross", note: "ProMark Dave Lombardo Signature 2Bx — his own signature thrash double-bass stick" }
+            { name: "Dave Lombardo", band: "ex-Slayer / Dead Cross", note: "ProMark Dave Lombardo Signature 2Bx — his own signature thrash double-bass stick" }
           ],
           verdict: "The thrash metal foundational pick. Dave Lombardo's own signature 2Bx proves a purpose-built stick can define a genre standard.",
           rating: 4.7,
@@ -92645,7 +92645,7 @@ Benante's signature stick reflects decades spent refining exactly what one of th
       },
       {
         question: "What drumsticks does Dave Lombardo use?",
-        answer: "Dave Lombardo, the original Slayer drummer, plays his own ProMark Dave Lombardo Signature 2Bx across his work with Slayer, Fantômas, Suicidal Tendencies, and Dead Cross — a thicker 2B-family stick built around his powerful, low-and-loud attack."
+        answer: "Dave Lombardo, the original Slayer drummer, plays his own ProMark Dave Lombardo Signature 2Bx across his work with ex-Slayer, Fantômas, Suicidal Tendencies, and Dead Cross — a thicker 2B-family stick built around his powerful, low-and-loud attack."
       },
       {
         question: "What's the best drumstick for fast, sustained thrash metal tempos?",

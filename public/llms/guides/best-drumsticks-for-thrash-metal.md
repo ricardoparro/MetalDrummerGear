@@ -11,7 +11,7 @@
 
 Thrash metal built its sound on sustained fast tempos, relentless downpicked riffing, and double-bass patterns that don't let up for a full set — and across decades of marathon world tours, that demand has worn out more sticks than almost any other metal subgenre. Thrash rewards a stick that's durable enough to survive night after night of full-force playing at speed, with enough medium weight to drive real authority into the genre's aggressive, riff-locked accents.
 
-Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays a standard Vic Firth American Classic 5B, a dependable medium-weight stick that has carried him from Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across ex-Death, ex-Testament, and Dark Angel, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
+Lars Ulrich of Metallica was among the first professional metal drummers to adopt Ahead's aluminum-core, polyurethane-sleeve sticks, choosing durability that could survive his signature stick's constant breakage under Metallica's demanding stadium schedule. Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal, plays his own ProMark Dave Lombardo Signature 2Bx, a thicker 2B-family stick built to his powerful, low-and-loud attack that has carried him from his 1981-2013 run in Slayer through Fantômas, Suicidal Tendencies, and Dead Cross. Gene Hoglan, nicknamed "The Atomic Clock" for his metronomic precision across ex-Death, ex-Testament, and Dark Angel, runs a standard Vater 5B Wood Tip, favoring its balance and consistent feel across marathon clinic and touring schedules. Charlie Benante of Anthrax plays his own Vic Firth signature stick, tuned for the fast, riff-locked precision Anthrax's thrash-driven catalog demands.
 
 This guide covers what actually makes a stick work for thrash metal's speed-and-durability demands, what the genre's most influential drummers actually play, and concrete recommendations from budget to pro.
 
@@ -102,7 +102,7 @@ For thrash drummers whose full-force technique destroys wood sticks faster than 
 **Material:** American Hickory  
 **Rating:** 4.7/5
 
-Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal drumming, plays a standard Vic Firth American Classic 5B across his diverse work with Slayer, Fantômas, Suicidal Tendencies, and Dead Cross. Without any specialized geometry, the 5B's dependable medium weight and balanced feel handle thrash's relentless downpicked riffing and fast double-bass patterns without compromise.
+Dave Lombardo, the original Slayer drummer whose double bass technique reshaped extreme metal drumming, plays his own ProMark Dave Lombardo Signature 2Bx across his diverse work with ex-Slayer, Fantômas, Suicidal Tendencies, and Dead Cross. Built on a thicker 2B-family profile than a standard 5B, the extra girth is tuned to Lombardo's powerful, low-and-loud attack, handling thrash's relentless downpicked riffing and fast double-bass patterns without compromise.
 
 Lombardo's decades-long loyalty to a standard 5B shows thrash metal's speed and driving power don't strictly require a boutique signature model.
 
@@ -118,7 +118,7 @@ Lombardo's decades-long loyalty to a standard 5B shows thrash metal's speed and 
 - Standard wood construction breaks faster than Ulrich's synthetic pick under maximum-force technique
 
 **Who uses it:**
-- Dave Lombardo (Slayer / Dead Cross) — Vic Firth American Classic 5B — the original thrash double-bass standard
+- Dave Lombardo (ex-Slayer / Dead Cross) — ProMark Dave Lombardo Signature 2Bx — the original thrash double-bass standard
 
 **Verdict:** The thrash metal foundational pick. Dave Lombardo's standard 5B proves proven reliability beats specialized geometry.
 
@@ -271,7 +271,7 @@ Thrash metal's most recognizable drummers split between a durability-first synth
 Lars Ulrich of Metallica plays the Ahead Lars Ulrich Signature, a synthetic stick built with an aluminum core and polyurethane sleeve — construction he adopted specifically because it resists breakage far better than wood under his demanding, full-force stadium-touring schedule.
 
 **What drumsticks does Dave Lombardo use?**
-Dave Lombardo, the original Slayer drummer, plays a standard Vic Firth American Classic 5B across his work with Slayer, Fantômas, Suicidal Tendencies, and Dead Cross, without any specialized signature geometry.
+Dave Lombardo, the original Slayer drummer, plays his own ProMark Dave Lombardo Signature 2Bx across his work with ex-Slayer, Fantômas, Suicidal Tendencies, and Dead Cross.
 
 **What's the best drumstick for fast, sustained thrash metal tempos?**
 A medium-weight 5B diameter with dependable, consistent rebound works best for thrash's sustained fast tempos. Dave Lombardo's and Gene Hoglan's standard 5B picks are both proven across decades of exactly this demand, while Lars Ulrich's synthetic Ahead signature adds maximum durability.
@@ -304,14 +304,14 @@ For most thrash metal drummers, start with a standard Vic Firth or Vater 5B to f
 ## Related Drummers
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich) — Ahead signature — durability across Metallica's stadium-scale touring
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — Vic Firth American Classic 5B — the original Slayer thrash standard
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) — ProMark Dave Lombardo Signature 2Bx — the original Slayer thrash standard
 - [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) — Vater 5B Wood Tip — The Atomic Clock's metronomic precision
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) — Vic Firth signature — Anthrax's riff-locked thrash precision
 
 ## Featured Drummers
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich): Ahead signature — pioneering synthetic stick durability in metal
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Vic Firth American Classic 5B — Slayer's double-bass thrash foundation
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): ProMark Dave Lombardo Signature 2Bx — Slayer's double-bass thrash foundation
 - [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): ProMark Classic Forward 2B — ex-Death/ex-Testament metronomic precision
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Vic Firth signature — Anthrax's "Big Four" thrash catalog
 

@@ -26,7 +26,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Godsmack's Shannon Larkin. Modern Brazil
 
 ## Playing Style
 
-Eloy Casagrande spent 13 years driving Sepultura's thrash-death fusion before joining Slipknot in 2024, earning Modern Drummer's No. 1 Metal Drummer honor in their 2024 Readers' Poll for his explosive speed and dynamic control. Shannon Larkin has anchored Godsmack since 2002 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket.
+Eloy Casagrande spent 13 years driving Sepultura's thrash-death fusion before joining Slipknot in 2024, earning Modern Drummer's No. 1 Metal Drummer honor in their 2024 Readers' Poll for his explosive speed and dynamic control. Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock, hitting hard while keeping tracks like "I Stand Alone" and "Awake" locked into an accessible pocket.
 
 ## Technique
 
@@ -38,11 +38,11 @@ Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" s
 
 ## Influence & Legacy
 
-Casagrande's technical prowess and dual stints in two of metal's biggest bands have made him one of the most decorated modern metal drummers, voted the genre's best by Modern Drummer readers. Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades.
+Casagrande's technical prowess and dual stints in two of metal's biggest bands have made him one of the most decorated modern metal drummers, voted the genre's best by Modern Drummer readers. Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure.
 
 ## Verdict
 
-Eloy Casagrande and Shannon Larkin represent two generations of hard-hitting metal drumming built on very different foundations. Casagrande's Modern Drummer-crowned technical intensity carried Sepultura and now Slipknot through their heaviest, most demanding material. Larkin's straightforward, song-serving power turned Godsmack into one of hard rock's most consistent multi-platinum acts. Both prove that impact matters more than flash, whether it comes from dual-bass-drum virtuosity or a rock-solid, hard-hitting pocket.
+Eloy Casagrande and Shannon Larkin represent two generations of hard-hitting metal drumming built on very different foundations. Casagrande's Modern Drummer-crowned technical intensity carried Sepultura and now Slipknot through their heaviest, most demanding material. Larkin's straightforward, song-serving power turned Godsmack into one of hard rock's most consistent multi-platinum acts from 2002 until his 2024 departure. Both prove that impact matters more than flash, whether it comes from dual-bass-drum virtuosity or a rock-solid, hard-hitting pocket.
 
 ## FAQ
 

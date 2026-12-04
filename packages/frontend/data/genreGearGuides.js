@@ -14393,7 +14393,7 @@ Start where your budget allows — even a Pearl Export will get you playing real
       title: "What Cymbals Does Lars Ulrich Use?",
       content: `Thrash metal cymbals need to do two jobs at once: cut through a wall of palm-muted downpicking and double-bass-driven rhythm, and respond instantly to the genre's rapid-fire 16th-note riffing. Unlike doom or sludge, where cymbals can sit back in the mix, thrash demands cymbals that are present, articulate, and aggressive at every tempo from mid-paced grooves to 200+ BPM thrash runs.
 
-Lars Ulrich of Metallica has used Zildjian A Custom Series cymbals throughout the band's career — the brilliant-finish B20 bronze delivers the cutting, articulate attack that drives "Master of Puppets" and "...And Justice for All" without disappearing under Metallica's wall of guitars. Dave Lombardo of Slayer relies on Paiste RUDE and 2002 Series cymbals for the explosive, aggressive crash character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 cymbals, giving his thrash riffing the same powerful, full-bodied projection.
+Lars Ulrich of Metallica has used Zildjian A Custom Series cymbals throughout the band's career — the brilliant-finish B20 bronze delivers the cutting, articulate attack that drives "Master of Puppets" and "...And Justice for All" without disappearing under Metallica's wall of guitars. Dave Lombardo, formerly of Slayer, relies on Paiste RUDE and 2002 Series cymbals for the explosive, aggressive crash character that punctuates Slayer's most violent passages. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 cymbals, giving his thrash riffing the same powerful, full-bodied projection.
 
 This guide covers exactly which cymbals work for thrash metal, why brand and series matter, and which specific models the genre's legends use — from budget-friendly starter sets to the professional setups heard on classic thrash records.`,
       keyPoints: [
@@ -14502,7 +14502,7 @@ Lars built one of metal's most recognizable cymbal sounds on the A Custom's comb
           tier: "pro",
           material: "CuSn8 Bronze (Unlathed Top/Lathed Bottom)",
 
-          description: `Dave Lombardo of Slayer and Charlie Benante of Anthrax both rely on Paiste's RUDE Series for thrash metal's most explosive, aggressive cymbal sound. The RUDE's distinctive unlathed top surface produces a raw, trashy character with massive projection — built for drummers who need their cymbals to sound as violent as their playing.
+          description: `Dave Lombardo, formerly of Slayer, and Charlie Benante of Anthrax both rely on Paiste's RUDE Series for thrash metal's most explosive, aggressive cymbal sound. The RUDE's distinctive unlathed top surface produces a raw, trashy character with massive projection — built for drummers who need their cymbals to sound as violent as their playing.
 
 Benante pairs RUDE crashes with the related 2002 Series for ride and hi-hat duties, while Lombardo pairs his RUDE crashes with a 22" Paiste Reign Power Ride and 15" Sound Edge hi-hats, giving thrash drummers a range of Paiste options from controlled and articulate to completely explosive depending on the demands of the riff. For thrash drummers who want maximum aggression and stage presence, RUDE is the choice.`,
 
@@ -14527,7 +14527,7 @@ Benante pairs RUDE crashes with the related 2002 Series for ride and hi-hat duti
             rideRange: "20\" - 22\""
           },
           usedBy: [
-            { name: "Dave Lombardo", band: "Slayer", reason: "Explosive crash character for Slayer's violent thrash assault" },
+            { name: "Dave Lombardo", band: "ex-Slayer", reason: "Explosive crash character for Slayer's violent thrash assault" },
             { name: "Charlie Benante", band: "Anthrax", reason: "Powerful, full-bodied projection for Anthrax's thrash riffing" }
           ],
           verdict: "The aggressive thrash cymbal. Two genre legends trust RUDE for maximum violence and projection.",
@@ -14755,14 +14755,14 @@ For players not yet ready to invest in A Custom or RUDE pricing, ZBT provides Zi
     ],
     relatedDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom — defining thrash metal cymbal sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE & 2002 — Slayer\'s explosive cymbal attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE & 2002 — ex-Slayer\'s explosive cymbal attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE & 2002 — Anthrax\'s powerful thrash projection' }
     ],
 
     // Featured drummers (issue template)
     featuredDrummers: [
       { slug: 'lars-ulrich', name: 'Lars Ulrich', reason: 'Zildjian A Custom — the definitive thrash metal cymbal sound' },
-      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE & 2002 — Slayer\'s violent, explosive crash attack' },
+      { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Paiste RUDE & 2002 — ex-Slayer\'s violent, explosive crash attack' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Paiste RUDE & 2002 — Anthrax\'s powerful thrash riffing projection' },
     ],
 
@@ -14774,7 +14774,7 @@ For players not yet ready to invest in A Custom or RUDE pricing, ZBT provides Zi
       },
       {
         question: "What cymbals does Dave Lombardo use?",
-        answer: "Dave Lombardo of Slayer uses Paiste cymbals — a 15\" Sound Edge hi-hat pair, 18\" and 19\" RUDE crashes, a 22\" Reign Power Ride, and an 18\" RUDE China. The CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions."
+        answer: "Dave Lombardo, formerly of Slayer, uses Paiste cymbals — a 15\" Sound Edge hi-hat pair, 18\" and 19\" RUDE crashes, a 22\" Reign Power Ride, and an 18\" RUDE China. The CuSn8 bronze delivers explosive, aggressive projection suited to Slayer's most violent thrash compositions."
       },
       {
         question: "What cymbals does Charlie Benante use?",

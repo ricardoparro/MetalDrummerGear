@@ -12,7 +12,7 @@ Thrash metal drummers who want to know which cymbals cut through dense, downpick
 
 Thrash metal cymbals need to do two jobs at once: cut through a wall of palm-muted downpicking, and respond instantly to the genre's rapid-fire 16th-note riffing. Unlike doom or sludge, thrash demands cymbals that are present, articulate, and aggressive at every tempo from mid-paced grooves to 200+ BPM thrash runs.
 
-Lars Ulrich of Metallica has used Zildjian A Custom Series cymbals throughout the band's career — the brilliant-finish B20 bronze delivers the cutting, articulate attack that drives "Master of Puppets" and "...And Justice for All." Dave Lombardo of Slayer relies on Paiste RUDE and 2002 Series cymbals for explosive, aggressive crash character. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 cymbals, giving his thrash riffing the same powerful, full-bodied projection.
+Lars Ulrich of Metallica has used Zildjian A Custom Series cymbals throughout the band's career — the brilliant-finish B20 bronze delivers the cutting, articulate attack that drives "Master of Puppets" and "...And Justice for All." Dave Lombardo, formerly of Slayer, relies on Paiste RUDE and 2002 Series cymbals for explosive, aggressive crash character. Charlie Benante of Anthrax also favors Paiste RUDE and 2002 cymbals, giving his thrash riffing the same powerful, full-bodied projection.
 
 ---
 
@@ -38,7 +38,7 @@ The brilliant finish B20 bronze delivers the bright, cutting attack that has def
 - **Best for:** Maximum aggression and stage presence
 
 **Who uses it:**
-- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — Slayer; explosive crash character for Slayer's violent thrash assault
+- **Dave Lombardo** ([/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)) — ex-Slayer; explosive crash character for Slayer's violent thrash assault
 - **Charlie Benante** ([/drummer/charlie-benante](https://metalforge.io/drummer/charlie-benante)) — Anthrax; powerful, full-bodied projection for Anthrax's thrash riffing
 
 The RUDE's distinctive unlathed top surface produces a raw, trashy character with massive projection — built for drummers who need their cymbals to sound as violent as their playing.
@@ -97,7 +97,7 @@ The most accessible serious entry point into thrash metal cymbals — Zildjian's
 Lars Ulrich uses Zildjian A Custom Series cymbals — 14" hi-hats, 18" and 19" crashes, a 20" China, and a 22" ride. The brilliant-finish B20 bronze delivers cutting, articulate attack that cuts through Metallica's dense arrangements.
 
 **What cymbals does Dave Lombardo use?**
-Dave Lombardo of Slayer uses Paiste RUDE and 2002 Series cymbals — 14" hi-hats, 18" and 19" crashes, a 20" Power Ride, and an 18" China. The CuSn8 bronze delivers explosive, aggressive projection.
+Dave Lombardo, formerly of Slayer, uses Paiste RUDE and 2002 Series cymbals — 14" hi-hats, 18" and 19" crashes, a 20" Power Ride, and an 18" China. The CuSn8 bronze delivers explosive, aggressive projection.
 
 **What cymbals does Charlie Benante use?**
 Charlie Benante of Anthrax uses the same Paiste RUDE and 2002 Series setup as Dave Lombardo — 14" hi-hats, 18" and 19" crashes, a 20" Power Ride, and an 18" China.

@@ -12,7 +12,7 @@ Extreme metal drummers deciding between 22", 24", and dual bass drum setups for 
 
 In extreme metal, the bass drum isn't just another shell in the kit — it's the engine driving blast beats, sustained double bass, and the low-end weight that separates a heavy mix from a thin one. Shell size, wood, head selection, and even whether you run one kick or two all change how a bass drum responds at 200+ BPM.
 
-Mario Duplantier (Gojira) runs dual 22"x18" Tama Starclassic Bubinga bass drums — forgoing a double pedal entirely for a more organic, powerful feel. Tomas Haake (Meshuggah) goes the opposite direction with a massive single 24"x18" Sonor SQ2 bass drum for maximum low-end weight. Martin Axenrot (Opeth) also runs twin 22"x18" Sonor SQ2 bass drums, while George Kollias (Nile) drives a 22" Pearl Masterworks shell with a co-designed Pearl Demon XR double pedal to sustain blast beats past 240 BPM.
+Mario Duplantier (Gojira) runs dual 22"x18" Tama Starclassic Bubinga bass drums — forgoing a double pedal entirely for a more organic, powerful feel. Tomas Haake (Meshuggah) goes the opposite direction with a massive single 24"x18" Sonor SQ2 bass drum for maximum low-end weight, while George Kollias (Nile) drives a 22" Pearl Masterworks shell with a co-designed Pearl Demon XR double pedal to sustain blast beats past 240 BPM.
 
 ---
 
@@ -98,7 +98,7 @@ The slightly shallower 16" depth gives a faster, punchier response than the 18" 
 - Maximum low-end weight for downtuned, polyrhythmic riffing
 - Slightly slower response than 22" at the fastest tempos
 
-**Dual Bass Drums (Mario Duplantier, Martin Axenrot):**
+**Dual Bass Drums (Mario Duplantier):**
 - The most organic, independently-tunable low-end — no double pedal compromises
 - Requires significantly more floor space and heavier transport
 
@@ -109,7 +109,7 @@ The slightly shallower 16" depth gives a faster, punchier response than the 18" 
 ## FAQ
 
 **What bass drums do extreme metal drummers use?**
-22"x18" is the extreme metal standard — George Kollias plays a Pearl Masterworks, Gene Hoglan plays a Pearl Reference Pure, and Joey Jordison played a Tama Starclassic Performer, all at this size. Tomas Haake (Meshuggah) uses an oversized 24"x18" Sonor SQ2, while Mario Duplantier (Gojira) and Martin Axenrot (Opeth) both run dual 22"x18" bass drums instead of a double pedal.
+22"x18" is the extreme metal standard — George Kollias plays a Pearl Masterworks, Gene Hoglan plays a Pearl Reference Pure, and Joey Jordison played a Tama Starclassic Performer, all at this size. Tomas Haake (Meshuggah) uses an oversized 24"x18" Sonor SQ2, while Mario Duplantier (Gojira) runs dual 22"x18" bass drums instead of a double pedal.
 
 **What size bass drum is best for blast beats?**
 22"x18" offers the best balance of speed and projection for blast beats past 200 BPM — it's what George Kollias, the world's fastest recorded death metal drummer, plays.
@@ -118,7 +118,7 @@ The slightly shallower 16" depth gives a faster, punchier response than the 18" 
 22" is faster and more portable, and it's the standard among extreme metal's fastest players. 24" (Tomas Haake's Meshuggah setup) delivers significantly more low-end weight at a small cost to response speed.
 
 **Should I use a double pedal or dual bass drums?**
-A double pedal on a single 22" bass drum (George Kollias, Gene Hoglan) is more compact, portable, and the standard for most touring extreme metal drummers. Dual bass drums (Mario Duplantier, Martin Axenrot) trade portability for a more organic, independently-tunable low-end.
+A double pedal on a single 22" bass drum (George Kollias, Gene Hoglan) is more compact, portable, and the standard for most touring extreme metal drummers. Dual bass drums (Mario Duplantier) trade portability for a more organic, independently-tunable low-end.
 
 **What bass drum head is best for extreme metal?**
 Reinforced batter heads — Evans EMAD or Remo Powerstroke 3 — are the extreme metal standard, handling sustained double bass and blast beat abuse far better than standard single-ply heads.

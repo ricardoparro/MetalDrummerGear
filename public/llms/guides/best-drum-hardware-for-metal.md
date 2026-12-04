@@ -54,7 +54,7 @@ Oversized double-braced tripod bases and precise memory locks hold complex cymba
 
 **Who uses it:**
 - **Gavin Harrison** ([/drummer/gavin-harrison](https://metalforge.io/drummer/gavin-harrison)) — Porcupine Tree / King Crimson; Sonor 600 Series across a complex progressive metal cymbal setup
-- **Martin Axenrot** ([/drummer/martin-axenrot](https://metalforge.io/drummer/martin-axenrot)) — Opeth; anchors his twin-bass-drum Sonor SQ2 kit since 2006
+- **Martin Axenrot** ([/drummer/martin-axenrot](https://metalforge.io/drummer/martin-axenrot)) — ex-Opeth (2006-2021); played a custom DW kit
 
 German-engineered precision that balances weight and portability while resisting creep under blast beats.
 
@@ -107,7 +107,7 @@ A wide, double-braced round base and locking height collar keep the seat rock-so
 ## FAQ
 
 **What hardware do metal drummers use?**
-Touring metal drummers favor heavy, double-braced hardware from DW (9000 Series — Abe Cunningham, Ray Luzier), Tama (Titan Series — Lars Ulrich, Blake Richardson), and Sonor (600 Series — Gavin Harrison, Martin Axenrot). Rack systems like Gibraltar's Road Series (John Otto) are common for wide double-kick setups, and Pearl's D-Series thrones (George Kollias, Inferno) are popular for their stability at extreme tempos.
+Touring metal drummers favor heavy, double-braced hardware from DW (9000 Series — Abe Cunningham, Ray Luzier), Tama (Titan Series — Lars Ulrich, Blake Richardson), and Sonor (600 Series — Gavin Harrison). Rack systems like Gibraltar's Road Series (John Otto) are common for wide double-kick setups, and Pearl's D-Series thrones (George Kollias, Inferno) are popular for their stability at extreme tempos.
 
 **Do I need a rack for metal?**
 Not necessarily. A rack system like Gibraltar's Road Series makes sense once you're running 6+ cymbals or an elaborate double-kick, multi-tom setup. For a standard 4-5 piece metal kit, heavy-duty standalone stands from DW, Tama, or Sonor are simpler, more portable, and just as stable.

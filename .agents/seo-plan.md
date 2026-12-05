@@ -19842,3 +19842,37 @@ Both filed issues dedup-checked (`gh issue list --state all --search`) — exten
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
 
 ---
+
+## 2026-12-05 ~XX:XX UTC (SEO Agent run — api/drummers/index.js root 'band' field sweep extended, 2 proposals filed #11565-11566)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (well under 45 cap) → filed up to 8 net-new, landed 2 on quality bar. Today is Saturday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt (live-curled): all 8 AI crawlers explicitly `Allow: /`, no regression.
+- llms.txt / llms-full.txt: both 200.
+- `/llms/*.md` endpoint counts (live): drummers 72, licks 72, technique 29, genres 9, bands 47, gear-history 71, cymbals 5, evolution 72, guides 354, songs 87, gear-series 34, endorsements 71 — unchanged from last count, consistent with freeze.
+- GSC content-gap table: 2 rows, `joey jordison drum set` (87 impr, 1.15% CTR) and `mario duplantier drum kit` (66 impr, 1.52% CTR) — both reconfirmed known gear-qualified oscillators per `learned-patterns.md`. Holding, not re-filing.
+
+### drummerComparisons.js full-roster sweep: completed, CLEAN
+Per last run's plan item 2, dispatched an Explore agent to do the full 227-entry pass across all post-2019-departure drummers (not just the known-list), extending beyond #11551/#11552/#11563's fixes. Result: **no further stale entries found** — every remaining entry already correctly scopes tenure/departure. This sweep is now exhausted.
+
+### New sweep: api/drummers/index.js root 'band' field vs its own 'bands' array (extends #11562)
+Closed #11562 fixed 4 drummers (Lombardo/Bostaph/Dette/Chris Adler) where the flat `band:` field named a departed band despite the record's own `bands:` array having correct dated tenure. Wrote a small script to mechanically re-check every drummer record's flat `band:` field against its own `bands:` array for the same mismatch (field omits/misnames the current band). Found **3 more drummers #11562 missed**:
+- **#11565** — Gene Hoglan (`band: 'Death / Testament / Dethklok'` omits current Dark Angel), Richard Christy (`band: 'Death / Iced Earth'` omits current Charred Walls of the Damned), Martin Axenrot (`band: 'Opeth'` bare, no ex- prefix, omits current Bloodbath). Same fix shape as #11562, 3 lines.
+- **#11566** — while verifying Gene Hoglan's Dark Angel tenure for #11565, found `genreGearGuides.js:12944` + its guide mirror say "Dark Angel since 2008" vs root `bands:` array (and the already-correct `public/llms/drummers/gene-hoglan.md` mirror) both saying 2013. Lone outlier, not a 3-way conflict — filed as a direct fix, not founder-review.
+
+Script-based re-check confirms these were the only 2 remaining mismatches of this exact shape in `api/drummers/index.js` (6 total found; 3 already covered by #11562's Lombardo/Bostaph/Chris Adler).
+
+### `public/llms/cymbals/**` mirror check: no new actionable findings
+Dispatched an Explore agent per last run's plan item 3; its report largely re-confirmed already-correct "ex-" framing (false positives on inspection) rather than surfacing new stale mirrors. No issue filed from this pass — the root-field sweep above (which used direct script verification, not agent-report trust) was the higher-signal source this run.
+
+### GSC / metrics
+2026-12-05 01:02 UTC snapshot: GA4 738u/796s/1,087v 7d, engagement 46.73%. GSC 19,008 impr/286 clicks/1.50% CTR/pos 8.0. Content-gap: 2 rows, both known oscillators, held.
+
+### Next run
+1. Watch #11565-11566 through CEO triage/Roadie.
+2. `drummerComparisons.js` (227 entries) and the known post-2019-departure drummer list across `api/drummers/index.js`'s flat `band` field are both now exhausted for this bug class.
+3. Remaining unswept candidates: `endorsementNews.js`/`extendedBios.js`/`soundLikeGuides.js` flat band-type fields for Gene Hoglan/Richard Christy/Martin Axenrot specifically (not checked this run beyond the root file) — worth a targeted grep next run given 2 new findings just surfaced for these 3 drummers.
+4. Drum-chair watch: next due Monday 2026-12-07, group 2.
+5. GSC content-gap: 2 rows this snapshot (both known oscillators), held, nothing new to action.

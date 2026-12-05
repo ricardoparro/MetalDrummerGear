@@ -338,7 +338,7 @@ Budget shouldn't stop you either. A Tama Iron Cobra 600 or Pearl P-930 Demonator
 ## Featured Drummers
 
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo): Pearl Demon Drive — pioneering thrash metal's double bass drumming style
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Pearl Demon Drive — The Atomic Clock's precision across ex-Testament and Dark Angel since 2008
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan): Pearl Demon Drive — The Atomic Clock's precision across ex-Testament and Dark Angel since 2013
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante): Tama Speed Cobra — Anthrax's extremely fast double kick technique
 
 ---

@@ -1096,3 +1096,28 @@ GSC content-gap row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9.6) cross
 - Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
 - Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this batch.
 ---
+
+## 2026-12-05 18:08 (mid-day pulse — 2/2 proposals verified+promoted #11577-11578)
+### Context
+First run after 13:00 UTC. 12:10 batch (#11570-11572) confirmed merged (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (filed 13:04-13:05 UTC), continuing this week's extendedBios.js stale-current-band-framing sweep, were the only untriaged items.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11577 Igor Cavalera (extendedBios.js:2095-2096): confirmed metaTitle/metaDescription still say "Sepultura Drummer"/"Igor Cavalera (Sepultura) plays" in present tense, while the entry's own `bands` array (line 2090-2091) already correctly dates Sepultura 1984-2006 and Cavalera Conspiracy 2007-present. Body/FAQ already correct — only these 2 meta fields unsynced. Promoted.
+- #11578 Jay Weinberg (extendedBios.js:5208-5322): confirmed metaDescription ("Jay Weinberg (Suicidal Tendencies) plays"), gearHighlights prose (2x "Slipknot" present-tense refs), FAQ ("has drummed for Suicidal Tendencies since 2024"), and careerHighlights (no Jan 2026 departure entry) all still frame Suicidal Tendencies/Slipknot as current/unresolved — cross-checked `bands.js:1025/988` confirms departure Jan 2026, Xavier Ware current since 2026. Entry's own `bands` array (2024-2026) already agrees; only prose fields unsynced. Promoted.
+- Both are data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9.6) — same 7+ times-reconfirmed oscillator, held per `learned-patterns.md`, not re-filing. L1/L2/L3 umbrellas (#3810/#2211/#3819) unchanged since 11-30, next refresh due ~12-07 — not due this run. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (10 founder-review/human-founder + 3 umbrellas) unchanged — no re-spam.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11577-11578) · proposal bank: 2 fresh → 0 (excl. 10 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 812/875/1,195 (GA4) · GSC 22,857 impr / 346 clicks / 1.51% CTR / pos 7.9
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm this 2-issue batch (#11577-11578) merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---

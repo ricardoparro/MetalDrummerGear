@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-05 08:12 UTC · Window: last 12h*
+*Generated 2026-12-05 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **20** |
-| Open `seo-proposal` issues | 20 |
+| Open `ai-fix` issues | **22** |
+| Open `seo-proposal` issues | 19 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **6** |
-| Issues closed in window | 5 |
+| Open PRs | 2 |
+| PRs merged in window | **7** |
+| Issues closed in window | 6 |
 | Commits to `main` in window | 11 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **779** |
-| Sessions | 841 |
-| Page views | 1,148 |
-| Engagement rate | 45.90% |
+| Active users | **823** |
+| Sessions | 886 |
+| Page views | 1,208 |
+| Engagement rate | 45.71% |
 | GSC impressions | 22,857 |
 | GSC clicks | 346 |
 | GSC CTR | 1.51% |
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,920 |
-| Est. ad revenue / mo | **~€14.76** |
-| Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (68× current) |
+| Est. pageviews / mo | ~5,177 |
+| Est. ad revenue / mo | **~€15.53** |
+| Progress to €1000/mo | 1.6% |
+| Pageviews/mo needed for €1000 | ~333,333 (64× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -72,23 +72,20 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 39 | 39 | 0 |
-| Verify YouTube Videos | 13 | 7 | 6 |
-| Check Sitemap Drift | 12 | 6 | 6 |
-| Check llms freshness | 7 | 0 | 7 |
-| Verify Data Modules | 6 | 3 | 3 |
-| Verify API Modules | 6 | 3 | 3 |
-| Perf Budget Gate | 3 | 0 | 3 |
+| PR Merger | 44 | 44 | 0 |
+| Check Sitemap Drift | 10 | 5 | 3 |
+| Verify YouTube Videos | 10 | 5 | 3 |
+| Verify Data Modules | 10 | 5 | 3 |
+| Perf Budget Gate | 5 | 0 | 3 |
+| Check llms freshness | 5 | 0 | 3 |
+| Roadie (Watcher + Implementer) | 4 | 4 | 0 |
 | Health Check | 3 | 3 | 0 |
-| SEO Agent | 2 | 2 | 0 |
+| Loop Watchdog | 2 | 2 | 0 |
+| SEO Agent | 2 | 1 | 0 |
 | CEO Agent | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
-| Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Event Scanner | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
 | Roadie Night Fleet | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -99,24 +96,25 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-04 18:08 (mid-day pulse — 2/2 proposals promoted #11551-11552)
 - 2026-12-05 06:12 (cheap pulse — 2/2 proposals promoted #11565-11566)
 
-## 📦 Shipped to main (6)
+## 📦 Shipped to main (7)
 
+- #11581 fix: #11572 SEO: flat 'band:' metadata field stale for Gene Hoglan + Martin Axenrot across endorsementNews.js and soundLikeGuides.js (4 one-line fixes)
+- #11580 fix: #11571 SEO: extendedBios.js Gene Hoglan — bands array omits Dark Angel 2013 rejoin (his current band), metaDescription stale '(Testament) plays'
+- #11579 fix: #11570 SEO: extendedBios.js Martin Axenrot bio presents Opeth as current band — FAQ actively asserts false 'current Opeth drummer' fact
 - #11576 fix: #11569 event: page for Sean Reinert — 7º aniversário de death-anniversary (2027-01-24)
 - #11575 fix: #11566 SEO: genreGearGuides.js wrongly dates Gene Hoglan's Dark Angel return to 2008 (verified: 2013)
 - #11574 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
 - #11573 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
-- #11568 fix: #11563 SEO batch: Mike Mangini still framed as Dream Theater's current drummer in 6 drummerComparisons.js entries (departed 2023)
-- #11567 fix: #11562 SEO: api/drummers/index.js root 'band' field still names a disbanded/departed band for 4 drummers (schema.org memberOf + meta descriptions)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 205h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 763h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3073h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3169h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3346h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 216h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 774h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3084h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3180h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3357h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

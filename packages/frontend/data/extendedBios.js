@@ -5216,7 +5216,7 @@ Otto studied jazz drumming at the Douglas Anderson School of the Arts and played
       { slug: 'e-street-band', period: '2008-2009', role: 'Touring drummer (fill-in)' }
     ],
     metaTitle: 'Jay Weinberg Drum Kit & Gear Setup — Former Slipknot Drummer | MetalForge',
-    metaDescription: 'See what drum kit Jay Weinberg (Suicidal Tendencies) plays — SJC Custom Drums kit, his signature SJC "The Crucible" brass snare, Zildjian cymbals, and a DW 9000 double pedal. Complete gear guide.',
+    metaDescription: 'See what drum kit Jay Weinberg (ex-Suicidal Tendencies, ex-Slipknot) plays — SJC Custom Drums kit, his signature SJC "The Crucible" brass snare, Zildjian cymbals, and a DW 9000 double pedal. Complete gear guide.',
     ogImage: '/images/drummers/jay-weinberg.webp',
     sections: {
       overview: {
@@ -5239,7 +5239,8 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
           { year: '2022', event: 'Released "The End, So Far" with Slipknot' },
           { year: '2023', event: 'Parted ways with Slipknot in November; expressed being "blindsided"' },
           { year: '2024', event: 'Joined Infectious Grooves and Suicidal Tendencies' },
-          { year: '2024', event: 'Surprise appearance with E Street Band at Barcelona show' }
+          { year: '2024', event: 'Surprise appearance with E Street Band at Barcelona show' },
+          { year: '2026', event: 'Departed Suicidal Tendencies in January, citing the birth of his first child and other music projects' }
         ]
       },
       styleAndInfluences: {
@@ -5277,9 +5278,9 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
       },
       gearHighlights: {
         title: 'Gear Highlights',
-        content: `Jay Weinberg endorses SJC Custom Drums, Zildjian Cymbals, Evans Drumheads, DW Hardware, Roland electronics, and Vater drumsticks. His setup is designed for the demanding requirements of Slipknot's live show.
+        content: `Jay Weinberg endorses SJC Custom Drums, Zildjian Cymbals, Evans Drumheads, DW Hardware, Roland electronics, and Vater drumsticks. His setup was designed for the demanding requirements of extreme-metal live performance.
 
-**Current Setup:**
+**Setup (as used with Slipknot and Suicidal Tendencies):**
 - **Drums**: SJC Custom Drums
 - **Snare**: SJC Custom snares
 - **Cymbals**: Zildjian (various K and A Custom series)
@@ -5289,9 +5290,9 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
 - **Heads**: Evans
 
 **Setup Characteristics:**
-- Hybrid acoustic/electronic setup for Slipknot's samples
+- Hybrid acoustic/electronic setup for triggered samples
 - Built for durability during intense live performances
-- Custom finishes matching Slipknot's visual aesthetic`
+- Custom finishes reflecting his bands' visual aesthetics`
       },
       trivia: {
         title: 'Trivia & Notes',
@@ -5315,7 +5316,7 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
           { q: 'What cymbals does Jay Weinberg use?', a: 'Jay Weinberg uses Zildjian cymbals: 14" A New Beat Hi-Hats for sharp, articulate groove patterns, 18" and 19" A Custom Crashes for explosive accents, a 21" K Custom Ride, a 19" K China for aggressive punctuation, and a 7" FX Break Bell for textural effects.' },
           { q: 'What snare drum does Jay Weinberg play?', a: 'Jay Weinberg plays his signature SJC "The Crucible" 14"x6.5" 48-ply brass snare, delivering the explosive crack that powered Slipknot\'s arena productions on .5: The Gray Chapter, We Are Not Your Kind, and The End, So Far.' },
           { q: 'What bass drum pedals does Jay Weinberg use?', a: 'Jay Weinberg uses a DW 9000 Series double bass drum pedal, paired with a DW 9100 throne to anchor his powerful, aggressive playing.' },
-          { q: 'What band is Jay Weinberg in?', a: 'Jay Weinberg has drummed for Suicidal Tendencies since 2024, and previously played drums for Slipknot from 2014 to 2023 after replacing Joey Jordison.' },
+          { q: 'What band is Jay Weinberg in?', a: 'Jay Weinberg played drums for Suicidal Tendencies from 2024 to January 2026, and previously drummed for Slipknot from 2014 to 2023 after replacing Joey Jordison. He is not currently a member of either band.' },
           { q: 'What drumsticks does Jay Weinberg use?', a: 'Jay Weinberg uses his signature Vater Jay Weinberg 908 Signature drumsticks.' },
           { q: 'What drumheads does Jay Weinberg use?', a: 'Jay Weinberg uses Evans Black Chrome drumheads across his SJC Custom Drums kit.' },
           { q: 'What electronics does Jay Weinberg use?', a: 'Jay Weinberg integrates Roland electronic triggers and samples into his SJC Custom Drums drum kit, giving his drum set a hybrid acoustic/electronic sound built for Slipknot\'s live show.' }

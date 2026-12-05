@@ -37,11 +37,11 @@ Blake Richardson plays a Tama Starclassic Bubinga kit (Custom Finish) with a Tam
 
 ## Influence & Legacy
 
-Richardson's two-decade run with Between the Buried and Me, citing influences like Danny Carey, Sean Reinert, and Bill Bruford, has made him one of the most creative and technically proficient drummers in modern progressive metal. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities well before he ever joined Dream Theater, and his tenure has kept the band's most demanding material in world-class hands.
+Richardson's two-decade run with Between the Buried and Me, citing influences like Danny Carey, Sean Reinert, and Bill Bruford, has made him one of the most creative and technically proficient drummers in modern progressive metal. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities well before he ever joined Dream Theater, and his 2010-2023 tenure kept the band's most demanding material in world-class hands.
 
 ## Verdict
 
-Blake Richardson and Mike Mangini share a Sabian HHX Evolution cymbal foundation but arrive at progressive metal from opposite directions. Richardson is Between the Buried and Me's genre-blending compositional chameleon, treating extreme complexity as a vehicle for musicality. Mangini is Dream Theater's record-holding technician, treating drumming as a science of speed and efficiency. Both represent progressive metal's outer technical limits — one through creative unpredictability, the other through calculated precision.
+Blake Richardson and Mike Mangini share a Sabian HHX Evolution cymbal foundation but arrive at progressive metal from opposite directions. Richardson is Between the Buried and Me's genre-blending compositional chameleon, treating extreme complexity as a vehicle for musicality. Mangini was Dream Theater's record-holding technician (2010-2023), treating drumming as a science of speed and efficiency. Both represent progressive metal's outer technical limits — one through creative unpredictability, the other through calculated precision.
 
 ## FAQ
 
@@ -66,4 +66,4 @@ A: Blake Richardson's most celebrated work is on Between the Buried and Me's "Co
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

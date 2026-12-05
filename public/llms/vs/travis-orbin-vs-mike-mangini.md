@@ -37,7 +37,7 @@ Travis Orbin plays SJC Custom Drums with an SJC Custom 14x6.5" Maple snare and Z
 
 ## Influence & Legacy
 
-Orbin's polyrhythmic playthrough and session work is widely cited among technical drummers despite predating Periphery's recorded discography, and his popular playthrough videos have made his hyper-precise polyrhythmic approach influential among modern progressive metal and djent drummers. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities, and his Dream Theater tenure has kept the band's most demanding material in world-class hands since 2010.
+Orbin's polyrhythmic playthrough and session work is widely cited among technical drummers despite predating Periphery's recorded discography, and his popular playthrough videos have made his hyper-precise polyrhythmic approach influential among modern progressive metal and djent drummers. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities, and his Dream Theater tenure (2010-2023) kept the band's most demanding material in world-class hands.
 
 ## Verdict
 
@@ -66,4 +66,4 @@ A: Mike Mangini holds multiple Guinness World Records for drumming speed, a dist
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

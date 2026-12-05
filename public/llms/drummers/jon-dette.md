@@ -1,24 +1,24 @@
 ---
 name: "Jon Dette"
-band: "Slayer"
+band: "ex-Slayer"
 genre: "Thrash Metal"
 country: "USA"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/jon-dette"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-05"
 ---
 
 # Jon Dette — Drum Kit & Gear Setup
 
-Jon Dette's drum kit and gear setup. Jon Dette is a professional metal drummer best known for their work with Slayer, a defining act in thrash metal.
+Jon Dette's drum kit and gear setup. Jon Dette is a professional metal drummer best known for their work with ex-Slayer, a defining act in thrash metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Jon Dette |
-| Band | Slayer |
+| Band | ex-Slayer |
 | All bands | Slayer, Testament, Anthrax |
 | Genre | Thrash Metal |
 | Country | USA |
@@ -207,4 +207,4 @@ Dated brand-endorsement timeline: [Jon Dette's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

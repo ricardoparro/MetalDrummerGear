@@ -1,24 +1,24 @@
 ---
 name: "Dave Lombardo"
-band: "Slayer"
+band: "ex-Slayer / Dead Cross / Mr. Bungle"
 genre: "Thrash Metal"
 country: "Cuba/USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/dave-lombardo"
 source: "https://metalforge.io"
-last_updated: "2026-12-01"
+last_updated: "2026-12-05"
 ---
 
 # Dave Lombardo — Drum Kit & Gear Setup
 
-Dave Lombardo's drum kit and gear setup. Dave Lombardo is a professional metal drummer best known for their work with Slayer, a defining act in thrash metal.
+Dave Lombardo's drum kit and gear setup. Dave Lombardo is a professional metal drummer best known for their work with ex-Slayer / Dead Cross / Mr. Bungle, a defining act in thrash metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Dave Lombardo |
-| Band | Slayer |
+| Band | ex-Slayer / Dead Cross / Mr. Bungle |
 | All bands | Slayer, Suicidal Tendencies, Dead Cross, Mr. Bungle, Fantômas |
 | Genre | Thrash Metal |
 | Country | Cuba/USA |
@@ -258,4 +258,4 @@ Dated brand-endorsement timeline: [Dave Lombardo's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

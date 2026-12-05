@@ -2092,8 +2092,8 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
       { slug: 'mixhell', period: '2007-present', role: 'DJ, Producer' },
       { slug: 'soulwax', period: '2010-present', role: 'Drummer (touring)' }
     ],
-    metaTitle: 'Igor Cavalera Drum Kit & Gear Setup — Sepultura Drummer | MetalForge',
-    metaDescription: 'See what drum kit Igor Cavalera (Sepultura) plays — Yamaha Absolute Hybrid Maple kit, Zildjian A Custom cymbals, a Tama Iron Cobra double pedal, and Vic Firth American Classic 5B sticks. Complete gear guide.',
+    metaTitle: 'Igor Cavalera Drum Kit & Gear Setup — Cavalera Conspiracy Drummer | MetalForge',
+    metaDescription: 'See what drum kit Igor Cavalera (Cavalera Conspiracy, ex-Sepultura) plays — Yamaha Absolute Hybrid Maple kit, Zildjian A Custom cymbals, a Tama Iron Cobra double pedal, and Vic Firth American Classic 5B sticks. Complete gear guide.',
     ogImage: '/images/drummers/igor-cavalera.webp',
     lastUpdated: '2026-07-13',
     sections: {

@@ -397,6 +397,7 @@ export const ALBUM_ARTICLE_SLUG_TO_MODULE = {
   "whats-in-sean-reinerts-kit": "sean-reinert",
   "traced-in-air-drum-setup": "sean-reinert",
   "focus-drum-setup": "sean-reinert",
+  "sean-reinert-legacy": "sean-reinert",
   "shannon-larkin-drum-setup": "shannon-larkin",
   "faceless-drum-setup": "shannon-larkin",
   "godsmack-iv-drum-setup": "shannon-larkin",

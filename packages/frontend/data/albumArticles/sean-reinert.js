@@ -1682,6 +1682,108 @@ export const articles = {
       "title": "Focus: Where Jazz Fusion Met Extreme Metal and Neither Survived Unchanged",
       "content": "Cynic's \"Focus\" is the album where Sean Reinert proved that his innovations on \"Human\" were not a ceiling — they were a foundation. Every technique he had introduced to death metal in 1991 he took further in 1993: more sophisticated jazz vocabulary, more compositional thinking, and the addition of electronic integration that pushed the sonic possibilities of extreme metal drumming into entirely new territory.\n\n**The Gear in Perspective:**\nReinert's equipment on \"Focus\" was an evolution of what he had used on \"Human\" — Tama Artstar II shells, Zildjian A and K cymbals, DW double pedal — augmented by the electronic trigger pads that gave the album its unique textural dimension. The lesson is the same as always: extraordinary playing elevates ordinary equipment. The Artstar II and Zildjian cymbals were professional but not exotic; what made them produce extraordinary sounds was Reinert's hands.\n\n**For Drummers Today:**\nStudy \"Focus\" as a masterclass in vocabulary expansion. Reinert demonstrates what happens when you commit fully to erasing genre boundaries rather than testing them. Every passage is considered, every fill is compositional, every cymbal choice serves the music rather than the drummer's ego.\n\n**The Sean Reinert Legacy:**\nFrom \"Human\" through \"Focus\" and beyond, Sean Reinert established that extreme metal drumming could be genuinely musical — not just technically demanding, but sophisticated, dynamic, and emotionally expressive. \"Focus\" is his most complete statement. Every progressive metal drummer since has been building on what he laid down.\n\n🥁 *Sean Reinert (1971-2020) — He showed death metal what was possible when jazz met metal and neither blinked.* 🥁"
     }
+  },
+  "sean-reinert-legacy": {
+    "slug": "sean-reinert-legacy",
+    "drummer": "Sean Reinert",
+    "drummerId": 64,
+    "relatedDrummerSlug": "sean-reinert",
+    "artist": "Death / Cynic",
+    "genre": "Progressive Death Metal / Technical Death Metal",
+    "isAlbumArticle": true,
+    "articleSection": "Tribute",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": "MetalForge Editorial",
+    "title": "Sean Reinert's Legacy: 7 Years On — The Kit, The Sound, The Influence",
+    "description": "Seven years after Sean Reinert's death, the jazz-informed drumming he brought to Death's Human and Cynic's Focus still defines technical death metal. A tribute built on his verified rig, licks, and the drummers carrying his sound forward.",
+    "seoKeywords": [
+      "sean reinert legacy",
+      "sean reinert death anniversary",
+      "sean reinert tribute",
+      "how did sean reinert die",
+      "sean reinert death",
+      "sean reinert gear",
+      "sean reinert 7 years"
+    ],
+    "ogImage": "/images/drummers/sean-reinert.webp",
+    "intro": {
+      "title": "Seven Years Without Sean Reinert",
+      "content": "Sean Reinert was found unresponsive at his San Bernardino County home on Friday, January 24, 2020, and pronounced dead at age 48. He had co-founded Cynic in Miami in 1987 alongside guitarist/vocalist Paul Masvidal, then stepped away to record drums on Death's Human (1991) — the album that, at just 20 years old, he helped turn into a founding document of technical death metal. He returned to Cynic full-time for Focus (1993), rejoined the band for its 2006 reunion, and recorded Traced in Air (2008) and Kindly Bent to Free Us (2014) before leaving in 2015.\n\nSeven years on, the reason his name still moves search traffic isn't nostalgia — it's that the vocabulary he introduced to extreme metal, jazz-informed ghost notes, polyrhythmic phrasing, dynamics used as a compositional tool rather than an afterthought, is still the reference point technical death metal measures itself against. This piece is about that gear and that influence: the rig that made the sound, and where it still shows up today.",
+      "keyPoints": [
+        "Found unresponsive at his San Bernardino County home and pronounced dead on January 24, 2020, at age 48",
+        "Co-founded Cynic in Miami in 1987; drummer 1987–1994 and 2006–2015",
+        "Recorded Death's genre-defining Human (1991) at age 20",
+        "Widely credited as one of the founding architects of technical death metal drumming"
+      ]
+    },
+    "sections": [
+      {
+        "emoji": "🥁",
+        "title": "The Sound That Redefined Death Metal",
+        "content": "Reinert's recording debut was Death's Human (1991), cut at Morrisound Recording in Tampa with producer Scott Burns on a Tama Artstar II birch shell kit — a single 22\"x16\" kick, a 14\"x5.5\" birch snare, and Zildjian A Series cymbals including 14\" A New Beat Hi-Hats and A Medium Ride and Crash. Traditional grip on his left hand gave him ghost-note sensitivity and dynamic shading that simply hadn't existed in death metal before; a DW 5000 double pedal carried his fluid, fusion-informed double-bass work rather than the brute-force approach common among his peers.\n\nHe took that vocabulary further on Cynic's Focus (1993), recorded at the same studio with the same producer, adding a Zildjian K Custom Dry Ride and electronic trigger pads blended with the acoustic kit, an unprecedented hybrid at the time. When Cynic reunited in 2006, Reinert updated his rig for Traced in Air (2008) and Kindly Bent to Free Us (2014): a DW Collector's Series maple shell pack, a DW 9000 Double Pedal, and a full switch to darker, more complex Zildjian K Custom cymbals — the setup documented across MetalForge's gear pages today.",
+        "keyPoints": [
+          "Tama Artstar II birch kit and Zildjian A Series cymbals on Death's Human (1991)",
+          "Added a Zildjian K Custom Dry Ride and acoustic/electronic trigger hybrid on Cynic's Focus (1993)",
+          "Switched to a DW Collector's Series maple kit and DW 9000 Double Pedal for the 2006–2015 Cynic reunion era",
+          "Traditional-grip ghost notes and polyrhythmic phrasing throughout, borrowed directly from jazz drumming"
+        ]
+      },
+      {
+        "emoji": "🔥",
+        "title": "His Influence Today",
+        "content": "Cynic's own drum chair shows the direct line: Matt Lynch succeeded Reinert in 2015, recording Ascension Codes (2021) before his own departure in 2025 after ten years in the band. The stylistic lineage reaches further into modern technical death metal, too — our Sean Reinert vs Hannes Grossmann breakdown lays out how Reinert's jazz-informed founding vocabulary on Human and Focus gave the genre its creative possibility space, a foundation Grossmann's classically trained, open-handed precision on Necrophagist's Epitaph and Obscura's Cosmogenesis and Omnivium then pushed further.\n\nThat's the throughline seven years on: Reinert didn't just play fast and complex death metal, he proved dynamics and jazz vocabulary belonged in the genre at all, and the drummers who followed have been building on that proof ever since."
+      }
+    ],
+    "gearLegacy": {
+      "title": "The Gear Legacy",
+      "content": "Sean Reinert's verified rig across both the Human/Focus era and the Cynic reunion era is documented in detail on MetalForge, so you can study the exact gear behind the sound he pioneered.",
+      "links": [
+        { "href": "/drummer/sean-reinert", "label": "His Complete Kit & Gear Setup", "note": "Full drummer profile: drums, cymbals, hardware, and career timeline" },
+        { "href": "/cymbals/setups/sean-reinert", "label": "Cymbal Setup — Zildjian K Custom Series", "note": "The reunion-era cymbal setup carried through Traced in Air and Kindly Bent to Free Us" },
+        { "href": "/pedals/setups/sean-reinert", "label": "Pedal Setup — DW 9000 Double Pedal", "note": "The double pedal behind his fluid, fusion-informed double-bass technique" },
+        { "href": "/vs/sean-reinert-vs-hannes-grossmann", "label": "Sean Reinert vs Hannes Grossmann", "note": "Technical death metal's founding jazz-fusion pioneer versus its modern compositional master" }
+      ]
+    },
+    "relatedLicks": [
+      {
+        "drummerSlug": "sean-reinert",
+        "lickSlug": "sean-reinert-lack-of-comprehension-polyrhythm",
+        "label": "Watch Sean Reinert's 'Lack of Comprehension' polyrhythm breakdown"
+      },
+      {
+        "drummerSlug": "sean-reinert",
+        "lickSlug": "sean-reinert-flattening-of-emotions-main-beat",
+        "label": "Watch Sean Reinert's 'The Flattening of Emotions' main beat breakdown"
+      }
+    ],
+    "faq": [
+      {
+        "question": "When did Sean Reinert die?",
+        "answer": "Sean Reinert was found unresponsive at his San Bernardino County home on Friday, January 24, 2020, and pronounced dead at age 48."
+      },
+      {
+        "question": "What albums is Sean Reinert best known for?",
+        "answer": "Sean Reinert is best known for Death's Human (1991), his recording debut at age 20, and Cynic's Focus (1993), the jazz-fusion death metal album he co-founded Cynic to make. He later recorded Cynic's reunion albums Traced in Air (2008) and Kindly Bent to Free Us (2014)."
+      },
+      {
+        "question": "What drum gear did Sean Reinert use?",
+        "answer": "On Death's Human and Cynic's Focus, Reinert played a Tama Artstar II birch shell kit with Zildjian A/K Series cymbals and a DW 5000 double pedal. For Cynic's 2006–2015 reunion era, he switched to a DW Collector's Series maple kit, a DW 9000 Double Pedal, and Zildjian K Custom cymbals. Full breakdowns are linked in the gear legacy section above."
+      }
+    ],
+    "relatedAlbums": [
+      "human-drum-setup",
+      "focus-drum-setup",
+      "whats-in-sean-reinerts-kit"
+    ],
+    "relatedDrummers": [
+      56,
+      38
+    ],
+    "conclusion": {
+      "title": "The Proof That Jazz Belonged in Death Metal",
+      "content": "Seven years on, Sean Reinert's legacy isn't a museum piece — it's a Tama Artstar II kit and Zildjian cymbal blend documented down to the model number, a DW Collector's Series reunion-era rig still referenced by technical death metal drummers, and a drum chair in Cynic that's already seen one direct successor. He proved that ghost notes, polyrhythms, and dynamic shading could survive inside death metal's most extreme tempos, and the genre's modern era, from Necrophagist to Obscura, still works from the possibility space he opened on Human and Focus."
+    }
   }
 };
 export default articles;

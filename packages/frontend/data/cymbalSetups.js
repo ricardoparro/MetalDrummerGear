@@ -774,6 +774,9 @@ export const CYMBAL_SETUPS = [
     pieces: [],
     source: 'roster gear.cymbals (verified: true; sources on the drummer record)',
     retailerUrls: {},
+    relatedArticles: [
+      { slug: 'sean-reinert-legacy', label: '7 Years of Legacy' },
+    ],
   },
   {
     drummerSlug: 'nick-menza',

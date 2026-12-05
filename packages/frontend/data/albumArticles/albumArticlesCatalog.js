@@ -9398,6 +9398,26 @@ export const ALBUM_ARTICLES_META = {
     "label": "Roadrunner Records",
     "producer": "Scott Burns"
   },
+  "sean-reinert-legacy": {
+    "moduleFile": "sean-reinert",
+    "slug": "sean-reinert-legacy",
+    "artist": "Death / Cynic",
+    "drummer": "Sean Reinert",
+    "drummerId": 64,
+    "relatedDrummerSlug": "sean-reinert",
+    "relatedDrummers": [
+      56,
+      38
+    ],
+    "genre": "Progressive Death Metal / Technical Death Metal",
+    "title": "Sean Reinert's Legacy: 7 Years On — The Kit, The Sound, The Influence",
+    "description": "Seven years after Sean Reinert's death, the jazz-informed drumming he brought to Death's Human and Cynic's Focus still defines technical death metal. A tribute built on his verified rig, licks, and the drummers carrying his sound forward.",
+    "ogImage": "/images/drummers/sean-reinert.webp",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "isAlbumArticle": true,
+    "articleSection": "Tribute"
+  },
   "shannon-larkin-drum-setup": {
     "moduleFile": "shannon-larkin",
     "slug": "shannon-larkin-drum-setup",

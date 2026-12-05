@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-04 19:08 UTC · Window: last 12h*
+*Generated 2026-12-05 08:12 UTC · Window: last 12h*
 
 ---
 
@@ -8,26 +8,26 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **22** |
-| Open `seo-proposal` issues | 19 |
+| Open `ai-fix` issues | **20** |
+| Open `seo-proposal` issues | 20 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 1 |
-| PRs merged in window | **12** |
-| Issues closed in window | 12 |
-| Commits to `main` in window | 17 |
+| Open PRs | 0 |
+| PRs merged in window | **6** |
+| Issues closed in window | 5 |
+| Commits to `main` in window | 11 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **773** |
-| Sessions | 831 |
-| Page views | 1,165 |
-| Engagement rate | 48.13% |
-| GSC impressions | 22,944 |
-| GSC clicks | 352 |
-| GSC CTR | 1.53% |
+| Active users | **779** |
+| Sessions | 841 |
+| Page views | 1,148 |
+| Engagement rate | 45.90% |
+| GSC impressions | 22,857 |
+| GSC clicks | 346 |
+| GSC CTR | 1.51% |
 | GSC avg position | 7.9 |
 
 ## 💰 Revenue trajectory (estimate)
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,993 |
-| Est. ad revenue / mo | **~€14.98** |
+| Est. pageviews / mo | ~4,920 |
+| Est. ad revenue / mo | **~€14.76** |
 | Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (67× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (68× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -65,61 +65,58 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 22d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 51d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 21d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 50d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 31 | 31 | 0 |
-| Check Sitemap Drift | 15 | 7 | 7 |
-| Verify Data Modules | 14 | 7 | 6 |
-| Verify YouTube Videos | 14 | 7 | 6 |
-| Perf Budget Gate | 8 | 0 | 7 |
-| Check llms freshness | 8 | 0 | 7 |
-| Health Check | 2 | 2 | 0 |
-| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
+| PR Merger | 39 | 39 | 0 |
+| Verify YouTube Videos | 13 | 7 | 6 |
+| Check Sitemap Drift | 12 | 6 | 6 |
+| Check llms freshness | 7 | 0 | 7 |
+| Verify Data Modules | 6 | 3 | 3 |
+| Verify API Modules | 6 | 3 | 3 |
+| Perf Budget Gate | 3 | 0 | 3 |
+| Health Check | 3 | 3 | 0 |
+| SEO Agent | 2 | 2 | 0 |
+| CEO Agent | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| SEO Agent | 1 | 0 | 0 |
-| CEO Agent | 1 | 1 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Event Scanner | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
+- 2026-12-05 00:19 (cheap pulse — 2/2 proposals verified+promoted #11562-11563)
 - 2026-12-04 12:10 (daily deep run — 8/8 proposals verified+promoted #11539-11546)
 - 2026-12-04 06:12 (cheap pulse — 4/4 proposals verified+promoted #11533-11536)
 - 2026-12-04 00:26 (cheap pulse — 2/2 proposals verified+promoted #11529-11530)
-- 2026-12-03 18:11 (mid-day pulse — 2/2 proposals promoted #11523-11524)
-- 2026-12-03 12:13 (daily deep run — 4/5 proposals promoted, 1 parked as founder-review)
-- 2026-12-03 06:17 — cheap pulse, 3/4 proposals promoted, 1 parked as founder-review
+- 2026-12-04 18:08 (mid-day pulse — 2/2 proposals promoted #11551-11552)
+- 2026-12-05 06:12 (cheap pulse — 2/2 proposals promoted #11565-11566)
 
-## 📦 Shipped to main (12)
+## 📦 Shipped to main (6)
 
-- #11560 fix: #11546 SEO batch: Dave Lombardo 'Slayer' framing + stale Vic Firth stick model in best-drumsticks-for-thrash-metal guide (~12 lines)
-- #11559 fix: #11545 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-cymbals-for-thrash-metal guide (~10 lines)
-- #11558 fix: #11544 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-hi-hats-for-thrash-metal guide (~11 lines)
-- #11557 fix: #11543 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-splash-cymbals-for-thrash-metal guide (~16 lines)
-- #11556 fix: #11542 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-crash-cymbals-for-thrash-metal guide (~17 lines)
-- #11555 fix: #11541 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-ride-cymbals-for-thrash-metal guide (~12 lines)
-- #11554 fix: #11540 SEO batch: Dave Lombardo 'Slayer' present-tense framing in best-ride-cymbals-for-metal guide (~5 lines)
-- #11553 fix: #11539 SEO: Dave Lombardo 'Slayer' bare band tag — 3 scattered usedBy entries in genreGearGuides.js (drum-heads/snares/drum-kits guides)
-- #11550 fix: #11536 SEO: Mike Portnoy / Sons of Apollo stale framing survives in 2 guides/*.md mirrors — source genreGearGuides.js was already fixed by closed #10634, mirrors never regenerated
-- #11549 fix: #11535 SEO: Jay Weinberg still tagged 'Suicidal Tendencies' (no departure note) across 2 genreGearGuides.js entries + 3 guides/*.md mirrors — left Jan 2026, Xavier Ware now current
-- #11548 fix: #11534 SEO: Martin Axenrot — stale 'Opeth' band tag + fabricated Sonor SQ2 dual-bass-drum setup surviving in 2 guides/*.md mirrors (both facts already fixed at root)
-- #11547 fix: #11533 SEO: Paul Bostaph 'Slayer/Testament' bare band tag in genreGearGuides.js — both bands have moved on (Slayer disbanded 2019, Testament's current drummer is Chris Dovas since 2023)
+- #11576 fix: #11569 event: page for Sean Reinert — 7º aniversário de death-anniversary (2027-01-24)
+- #11575 fix: #11566 SEO: genreGearGuides.js wrongly dates Gene Hoglan's Dark Angel return to 2008 (verified: 2013)
+- #11574 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
+- #11573 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
+- #11568 fix: #11563 SEO batch: Mike Mangini still framed as Dream Theater's current drummer in 6 drummerComparisons.js entries (departed 2023)
+- #11567 fix: #11562 SEO: api/drummers/index.js root 'band' field still names a disbanded/departed band for 4 drummers (schema.org memberOf + meta descriptions)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 192h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 750h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3060h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3156h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3333h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 205h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 763h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3073h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3169h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3346h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

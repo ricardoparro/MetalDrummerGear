@@ -283,7 +283,7 @@ For a complete era-by-era component breakdown, see the [Joey Jordison drum setup
     drummerId: 3,
     name: 'Gene Hoglan',
     bands: [
-      { slug: 'dark-angel', period: '1984-1992', role: 'Drummer' },
+      { slug: 'dark-angel', period: '1984-1992, 2013-present', role: 'Drummer' },
       { slug: 'death', period: '1992-1995', role: 'Drummer' },
       { slug: 'strapping-young-lad', period: '1997-2007', role: 'Drummer' },
       { slug: 'testament', period: '1996-1997, 2011-2022', role: 'Drummer' },
@@ -291,7 +291,7 @@ For a complete era-by-era component breakdown, see the [Joey Jordison drum setup
       { slug: 'fear-factory', period: '2009-2012', role: 'Drummer' }
     ],
     metaTitle: 'Gene Hoglan Drum Kit & Gear Setup — "The Atomic Clock" Death Metal Drummer | MetalForge',
-    metaDescription: 'See what drum kit Gene Hoglan (Testament) plays — Pearl Reference Pure kit, Sabian AAX cymbals, Pearl Demon Drive double pedal, and ProMark Classic Forward 2B sticks. Complete gear guide.',
+    metaDescription: 'See what drum kit Gene Hoglan (Dark Angel) plays — Pearl Reference Pure kit, Sabian AAX cymbals, Pearl Demon Drive double pedal, and ProMark Classic Forward 2B sticks. Complete gear guide.',
     ogImage: '/images/drummers/gene-hoglan.webp',
     keywords: ['death metal', 'testament', 'death', 'dethklok', 'atomic clock', 'pearl drums', 'technical drumming'],
     relatedDrummers: ['dave-lombardo', 'joey-jordison', 'george-kollias', 'flo-mounier'],

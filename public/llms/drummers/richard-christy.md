@@ -1,24 +1,24 @@
 ---
 name: "Richard Christy"
-band: "Death / Iced Earth"
+band: "ex-Death / ex-Iced Earth / Charred Walls of the Damned"
 genre: "Death Metal / Thrash Metal"
 country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/richard-christy"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-05"
 ---
 
 # Richard Christy — Drum Kit & Gear Setup
 
-Richard Christy's drum kit and gear setup. Richard Christy is a professional metal drummer best known for their work with Death / Iced Earth, a defining act in death metal / thrash metal.
+Richard Christy's drum kit and gear setup. Richard Christy is a professional metal drummer best known for their work with ex-Death / ex-Iced Earth / Charred Walls of the Damned, a defining act in death metal / thrash metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Richard Christy |
-| Band | Death / Iced Earth |
+| Band | ex-Death / ex-Iced Earth / Charred Walls of the Damned |
 | All bands | Death, Iced Earth, Charred Walls of the Damned |
 | Genre | Death Metal / Thrash Metal |
 | Country | USA |
@@ -242,4 +242,4 @@ Dated brand-endorsement timeline: [Richard Christy's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

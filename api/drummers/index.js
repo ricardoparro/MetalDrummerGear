@@ -292,7 +292,7 @@ const drummers = [
   {
     id: 3,
     name: 'Gene Hoglan',
-    band: 'Death / Testament / Dethklok',
+    band: 'ex-Death / ex-Testament / ex-Dethklok / Dark Angel',
     bands: [
       { name: 'Dark Angel', period: '1984–1992, 2013–present', current: true },
       { name: 'Death', period: '1992–1995', current: false },
@@ -2794,7 +2794,7 @@ const drummers = [
   {
     id: 49,
     name: 'Richard Christy',
-    band: 'Death / Iced Earth',
+    band: 'ex-Death / ex-Iced Earth / Charred Walls of the Damned',
     bands: [
       { name: 'Death', period: '1997–2001', current: false },
       { name: 'Iced Earth', period: '2003–2007', current: false },
@@ -3334,7 +3334,7 @@ const drummers = [
   {
     id: 62,
     name: 'Martin Axenrot',
-    band: 'Opeth',
+    band: 'ex-Opeth / Bloodbath',
     bands: [
       { name: 'Opeth', period: '2006–2021', current: false },
       { name: 'Bloodbath', period: '2008–present', current: true },

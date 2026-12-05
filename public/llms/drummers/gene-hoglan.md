@@ -1,24 +1,24 @@
 ---
 name: "Gene Hoglan"
-band: "Death / Testament / Dethklok"
+band: "ex-Death / ex-Testament / ex-Dethklok / Dark Angel"
 genre: "Death Metal / Thrash Metal"
 country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/gene-hoglan"
 source: "https://metalforge.io"
-last_updated: "2026-11-13"
+last_updated: "2026-12-05"
 ---
 
 # Gene Hoglan — Drum Kit & Gear Setup
 
-Gene Hoglan's drum kit and gear setup. Gene Hoglan is a professional metal drummer best known for their work with Death / Testament / Dethklok, a defining act in death metal / thrash metal.
+Gene Hoglan's drum kit and gear setup. Gene Hoglan is a professional metal drummer best known for their work with ex-Death / ex-Testament / ex-Dethklok / Dark Angel, a defining act in death metal / thrash metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Gene Hoglan |
-| Band | Death / Testament / Dethklok |
+| Band | ex-Death / ex-Testament / ex-Dethklok / Dark Angel |
 | All bands | Dark Angel, Death, Testament, Dethklok, Fear Factory, Strapping Young Lad |
 | Genre | Death Metal / Thrash Metal |
 | Country | USA |
@@ -257,4 +257,4 @@ Dated brand-endorsement timeline: [Gene Hoglan's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

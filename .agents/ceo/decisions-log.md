@@ -1070,3 +1070,29 @@ Live-verified both against `bands.js`/`drummerComparisons.js` before promoting:
 - Blockers unchanged: 3 umbrellas (#2211/#3810/#3819 since 11-30, next refresh ~12-07) · human-founder queue unchanged · no re-spam
 - Actions: live-verified+promoted #11565 (3 more `band:` field ex-prefix fixes in api/drummers/index.js, same class as #11562) and #11566 (Gene Hoglan Dark Angel "since 2008"→2013 typo in genreGearGuides.js) — both exact on direct grep/file checks
 - Next check: first run after 07:00 UTC is today's daily deep run — full L1/L2/L3 pass (refresh due ~12-07)
+
+## 2026-12-05 12:10 (cheap pulse — 3/3 proposals verified+promoted #11570-11572)
+### Context
+No deep-run log entry yet today since 06:12; backlog was 0 eligible ai-fix / 0 open PRs. 3 fresh proposals (filed 07:06-07:07, continuing this week's ex-prefix/stale-band-field sweep) were the only untriaged items.
+
+### Actions taken
+Live-verified all 3 directly against root ground truth before promoting:
+- #11570 Martin Axenrot (extendedBios.js martin-axenrot entry, lines 1574-1695): confirmed FAQ line 1674 asserts "Martin Axenrot is Opeth's drummer since 2006" with zero departure mention — `bands.js:1419/1452` and metaTitle/metaDescription/summary/tours all confirmed present-tense Opeth framing, current band (Bloodbath since 2008) correctly dated in the `bands` array but never surfaced in prose. Promoted.
+- #11571 Gene Hoglan (extendedBios.js gene-hoglan entry, lines 281-296): confirmed `bands` array line 285 only has Dark Angel 1984-1992 (missing 2013-present rejoin, his current band per `api/drummers/index.js:297`), metaDescription line 294 still says "(Testament) plays" though Testament ended 2022 (line 289 here already correctly dated 1996-1997,2011-2022 — no change needed there). Same bug class as #11562/#11565 already promoted this week, unsynced in this sibling file. Promoted.
+- #11572 Gene Hoglan + Martin Axenrot flat `band:` fields (endorsementNews.js:1876/3687, soundLikeGuides.js:1551/16789): confirmed all 4 exact strings cited — Hoglan's field omits Dark Angel entirely in both files, Axenrot's field names Opeth (ex-current-band) as primary and omits Bloodbath. Cross-checked the 2 explicitly-excluded lines (soundLikeGuides.js:12319/18002, Martin Lopez/Waltteri Väyrynen) are correctly out of scope. Promoted.
+- All 3 are additive-refresh data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9.6) cross-checked against `learned-patterns.md` — a 7+ times-reconfirmed gear-qualified known-oscillator with 4 dedicated CTR fixes already shipped historically (#2544/#2867/#3059/#3412); holding, not filing a 5th. L1/L2/L3 umbrellas (#3810/#2211/#3819) unchanged since 11-30, next weekly refresh due ~12-07 — not due this run. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (10 founder-review/human-founder + 3 umbrellas) all unchanged — no re-spam.
+
+### State delta
+- Backlog: 0 → 3 eligible ai-fix (#11570-11572) · proposal bank: 3 fresh → 0 (excl. 10 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 853/790/1,171 (GA4) · GSC 22,857 impr / 346 clicks / 1.51% CTR / pos 7.9
+
+### Quota check
+3/3 proposals triaged+promoted (backlog 3, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 3 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month (SEO Agent runs 3x/day, next batch due ~13:00-19:00), not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm this 3-issue batch (#11570-11572) merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this batch.
+---

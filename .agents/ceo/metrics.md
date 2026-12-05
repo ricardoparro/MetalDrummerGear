@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-05 08:12 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-05 12:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,43 +8,43 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 779 |
-| Sessions | 841 |
-| Page views | 1,148 |
-| Engagement rate | 45.90% |
+| Active users | 790 |
+| Sessions | 853 |
+| Page views | 1,171 |
+| Engagement rate | 45.60% |
 | Avg session (s) | 97 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 65 | 56 |
+| / | 67 | 57 |
 | /drummers | 33 | 8 |
-| /articles/slipknot-self-titled-drum-setup | 16 | 12 |
+| /articles/slipknot-self-titled-drum-setup | 17 | 13 |
 | /drummer/mario-duplantier | 16 | 8 |
+| /drummer/bill-ward | 12 | 8 |
 | /drummers/mario-duplantier/evolution | 12 | 1 |
 | /songs/fastest-metal-songs | 12 | 8 |
+| /articles/kill-em-all-drum-setup | 11 | 9 |
 | /drummer/mikkey-dee | 11 | 7 |
 | /drummers/sean-reinert/evolution | 11 | 1 |
-| /kit-builder | 11 | 4 |
-| /articles/kill-em-all-drum-setup | 10 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 487 | 429 |
-| Direct | 350 | 349 |
-| Unassigned | 42 | 42 |
+| Organic Search | 493 | 434 |
+| Direct | 355 | 354 |
+| Unassigned | 46 | 45 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 229 | 229 |
-| United States | 205 | 183 |
+| Singapore | 234 | 234 |
+| United States | 207 | 184 |
 | Canada | 39 | 32 |
 | Brazil | 33 | 33 |
-| Germany | 31 | 30 |
+| Germany | 32 | 31 |
 | Australia | 27 | 25 |
-| United Kingdom | 22 | 18 |
+| United Kingdom | 23 | 19 |
 | China | 20 | 14 |
 | Finland | 11 | 10 |
 | Italy | 10 | 9 |

@@ -1873,7 +1873,7 @@ export const ENDORSEMENT_TIMELINE = {
   'gene-hoglan': {
     slug: 'gene-hoglan',
     name: 'Gene Hoglan',
-    band: 'Death / Testament / Dethklok',
+    band: 'Dark Angel (ex-Death / Testament / Dethklok)',
     currentEndorsements: {
       drums: { brand: 'Pearl', model: 'Reference Pure', since: '2018' },
       cymbals: { brand: 'Sabian', model: 'AAX Series', since: '1991' },
@@ -3684,7 +3684,7 @@ export const ENDORSEMENT_TIMELINE = {
   'martin-axenrot': {
     slug: 'martin-axenrot',
     name: 'Martin Axenrot',
-    band: 'Opeth (ex)',
+    band: 'Bloodbath (ex-Opeth)',
     currentEndorsements: {
       drums: { brand: 'DW', model: 'Custom (maple/gum shells)', since: '2006' },
       cymbals: { brand: 'Sabian', model: 'HHX / AAX Series', since: '2006' },

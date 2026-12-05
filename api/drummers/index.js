@@ -413,7 +413,7 @@ const drummers = [
   {
     id: 4,
     name: 'Dave Lombardo',
-    band: 'Slayer',
+    band: 'ex-Slayer / Dead Cross / Mr. Bungle',
     bands: [
       { name: 'Slayer', period: '1981–1986, 1987–1992, 2001–2013', current: false },
       { name: 'Suicidal Tendencies', period: '2016–2021', current: false },
@@ -1328,7 +1328,7 @@ const drummers = [
   {
     id: 17,
     name: 'Chris Adler',
-    band: 'Lamb of God',
+    band: 'ex-Lamb of God / Firstborne',
     bands: [
       { name: 'Lamb of God', period: '1994–2019', current: false },
       { name: 'Megadeth', period: '2015–2016', current: false },
@@ -3377,7 +3377,7 @@ const drummers = [
   {
     id: 63,
     name: 'Paul Bostaph',
-    band: 'Slayer',
+    band: 'ex-Slayer / Testament',
     bands: [
       { name: 'Slayer', period: '1992–1996, 1997–2001, 2013–2019', current: false },
       { name: 'Testament', period: '1999–2001, 2024–present', current: true },
@@ -3541,7 +3541,7 @@ const drummers = [
   {
     id: 67,
     name: 'Jon Dette',
-    band: 'Slayer',
+    band: 'ex-Slayer',
     bands: [
       { name: 'Slayer', period: '1996–1997', current: false },
       { name: 'Testament', period: '1994–1995, 1997–1998', current: false },

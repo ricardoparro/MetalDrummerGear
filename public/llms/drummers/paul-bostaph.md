@@ -1,24 +1,24 @@
 ---
 name: "Paul Bostaph"
-band: "Slayer"
+band: "ex-Slayer / Testament"
 genre: "Thrash Metal"
 country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/paul-bostaph"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-05"
 ---
 
 # Paul Bostaph — Drum Kit & Gear Setup
 
-Paul Bostaph's drum kit and gear setup. Paul Bostaph is a professional metal drummer best known for their work with Slayer, a defining act in thrash metal.
+Paul Bostaph's drum kit and gear setup. Paul Bostaph is a professional metal drummer best known for their work with ex-Slayer / Testament, a defining act in thrash metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Paul Bostaph |
-| Band | Slayer |
+| Band | ex-Slayer / Testament |
 | All bands | Slayer, Testament, Exodus, Forbidden |
 | Genre | Thrash Metal |
 | Country | USA |
@@ -91,7 +91,7 @@ Paul Bostaph's drumming style combines technical precision with relentless power
 
 ## Band History
 
-- **Slayer** — 1992–2001, 2013–2019
+- **Slayer** — 1992–1996, 1997–2001, 2013–2019
 - **Testament** — 1999–2001, 2024–present (current)
 - **Exodus** — 2005–2007
 - **Forbidden** — 1987–1989
@@ -226,4 +226,4 @@ Dated brand-endorsement timeline: [Paul Bostaph's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

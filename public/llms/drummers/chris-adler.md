@@ -1,24 +1,24 @@
 ---
 name: "Chris Adler"
-band: "Lamb of God"
+band: "ex-Lamb of God / Firstborne"
 genre: "Groove Metal"
 country: "USA"
 primary_brand: "Mapex"
 profile_url: "https://metalforge.io/drummer/chris-adler"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-05"
 ---
 
 # Chris Adler — Drum Kit & Gear Setup
 
-Chris Adler's drum kit and gear setup. Chris Adler is a professional metal drummer best known for their work with Lamb of God, a defining act in groove metal.
+Chris Adler's drum kit and gear setup. Chris Adler is a professional metal drummer best known for their work with ex-Lamb of God / Firstborne, a defining act in groove metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Chris Adler |
-| Band | Lamb of God |
+| Band | ex-Lamb of God / Firstborne |
 | All bands | Lamb of God, Megadeth, Firstborne |
 | Genre | Groove Metal |
 | Country | USA |
@@ -238,4 +238,4 @@ Dated brand-endorsement timeline: [Chris Adler's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

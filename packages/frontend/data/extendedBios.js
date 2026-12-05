@@ -1581,21 +1581,21 @@ Dette served as Slayer's touring drummer during 1996-1997, filling in when Paul 
       { slug: 'nifelheim', period: '1999-2000', role: 'Drummer' },
       { slug: 'witchery', period: '1997-2010', role: 'Drummer' }
     ],
-    metaTitle: 'Martin Axenrot Drum Kit & Gear Setup — Opeth Drummer | MetalForge',
-    metaDescription: 'Complete biography of Martin Axenrot, Opeth\'s drummer since 2006 and member of death metal supergroup Bloodbath. Explore his succession of Martin Lopez, extreme metal background, drumming style, and DW/SABIAN gear setup.',
+    metaTitle: 'Martin Axenrot Drum Kit & Gear Setup — Bloodbath & ex-Opeth Drummer | MetalForge',
+    metaDescription: 'Complete biography of Martin Axenrot, drummer for death metal supergroup Bloodbath since 2008 and Opeth\'s drummer from 2006 to 2021. Explore his succession of Martin Lopez, extreme metal background, drumming style, and DW/SABIAN gear setup.',
     ogImage: '/images/drummers/martin-axenrot.webp',
     keywords: ['opeth', 'progressive death metal', 'dw drums', 'martin axenrot drum kit', 'martin axenrot opeth gear', 'bloodbath', 'swedish drummer', 'watershed'],
     relatedDrummers: ['martin-lopez', 'tomas-haake', 'mario-duplantier', 'danny-carey'],
-    summary: 'Martin Axenrot, Opeth\'s drummer since 2006 (succeeding Martin Lopez), also drums for death metal supergroup Bloodbath, known for his custom DW kit and SABIAN cymbal setup.',
+    summary: 'Martin Axenrot, drummer for death metal supergroup Bloodbath since 2008 and Opeth\'s drummer from 2006 to 2021 (succeeding Martin Lopez), known for his custom DW kit and SABIAN cymbal setup.',
     lastUpdated: '2026-08-20',
     imageAlt: 'Martin Axenrot performing live with Opeth behind his DW drum kit',
     schemaType: 'Person',
     sections: {
       overview: {
         title: 'Overview',
-        content: `Martin Axenrot (born March 17, 1979, in Stockholm, Sweden) is a Swedish drummer best known as the drummer for progressive death metal band Opeth since 2006, when he replaced Martin Lopez mid-tour during the Ghost Reveries cycle. Axenrot brought an extreme metal pedigree to Opeth's drum chair, having spent thirteen years in Swedish death metal act Witchery (1997-2010) and black/thrash outfit Nifelheim before joining the progressive metal band that would come to define his career.
+        content: `Martin Axenrot (born March 17, 1979, in Stockholm, Sweden) is a Swedish drummer best known as the drummer for progressive death metal band Opeth from 2006 to 2021, when he replaced Martin Lopez mid-tour during the Ghost Reveries cycle, and has been a core member of death metal supergroup Bloodbath since 2008. Axenrot brought an extreme metal pedigree to Opeth's drum chair, having spent thirteen years in Swedish death metal act Witchery (1997-2010) and black/thrash outfit Nifelheim before joining the progressive metal band that would come to define a major chapter of his career.
 
-Beyond Opeth, Axenrot has been a core member of death metal supergroup Bloodbath since 2008, performing alongside members of Opeth, Katatonia, and Paradise Lost. His dual role in a technically demanding progressive band and an unapologetically brutal death metal outfit reflects the versatility that has made him one of the most respected extreme metal drummers of his generation. Axenrot made his Opeth studio debut on Watershed (2008) and has recorded every studio album since, anchoring the band's evolution from progressive death metal into the more retro-progressive-rock-influenced territory of Heritage (2011) and beyond.`
+In Bloodbath, his current band, he performs alongside members of Opeth, Katatonia, and Paradise Lost. His dual role across a technically demanding progressive band and an unapologetically brutal death metal outfit reflects the versatility that has made him one of the most respected extreme metal drummers of his generation. Axenrot made his Opeth studio debut on Watershed (2008) and has recorded every studio album since, anchoring the band's evolution from progressive death metal into the more retro-progressive-rock-influenced territory of Heritage (2011) and beyond.`
       },
       careerHighlights: {
         title: 'Career Highlights',
@@ -1635,7 +1635,7 @@ Beyond Opeth, Axenrot has been a core member of death metal supergroup Bloodbath
           { name: 'Bloodbath - The Fathomless Mastery', year: 2008, label: 'Peaceville', note: 'Axenrot\'s debut with Bloodbath' }
         ],
         tours: [
-          { name: 'Opeth World Tours', year: '2006-Present', note: 'Extensive global touring since joining' },
+          { name: 'Opeth World Tours', year: '2006-2021', note: 'Extensive global touring during his tenure' },
           { name: 'Bloodbath Festival Circuit', year: '2008-Present', note: 'Death metal festival appearances' }
         ]
       },
@@ -1671,9 +1671,9 @@ Beyond Opeth, Axenrot has been a core member of death metal supergroup Bloodbath
         title: 'Frequently Asked Questions',
         items: [
           { q: 'What drum kit does Martin Axenrot play?', a: 'Martin Axenrot plays a custom hand-made DW (Drum Workshop) drum kit with maple/gum shells, as he described in a 2016 MusicRadar interview around Opeth\'s Sorceress cycle.' },
-          { q: 'Who is the current Opeth drummer?', a: 'Martin Axenrot is Opeth\'s drummer since 2006, when he replaced Martin Lopez mid-tour on the Ghost Reveries cycle.' },
+          { q: 'Is Martin Axenrot still Opeth\'s drummer?', a: 'No — Martin Axenrot drummed for Opeth from 2006 to 2021, when he departed; Waltteri Väyrynen has been Opeth\'s drummer since September 2022. Axenrot\'s current band is death metal supergroup Bloodbath, which he has drummed for since 2008.' },
           { q: 'What cymbals does Martin Axenrot use?', a: 'Martin Axenrot is a current SABIAN artist, per SABIAN\'s own artist page, playing the HHX and AAX series — including HHX Groove Hats, an HHX Evolution O-Zone Crash, an HHX Legacy Ride, and an AAX Splash.' },
-          { q: 'What bands has Martin Axenrot played in?', a: 'Martin Axenrot drums for Opeth (since 2006) and death metal supergroup Bloodbath (since 2008), and previously played in Witchery (1997-2010) and Nifelheim.' },
+          { q: 'What bands has Martin Axenrot played in?', a: 'Martin Axenrot currently drums for death metal supergroup Bloodbath (since 2008) and previously drummed for Opeth (2006-2021) as well as Witchery (1997-2010) and Nifelheim.' },
           { q: 'When did Martin Axenrot join Opeth?', a: 'Martin Axenrot joined Opeth in 2006, replacing Martin Lopez, and made his studio debut with the band on Watershed (2008).' },
           { q: 'What drum set does Martin Axenrot use?', a: 'Martin Axenrot\'s drum set is a custom hand-made DW build with maple/gum shells, paired with SABIAN HHX/AAX cymbals.' },
           { q: 'What snare drum does Martin Axenrot use?', a: 'Martin Axenrot\'s snare is part of his custom DW kit; the specific snare model has not been independently verified.' },

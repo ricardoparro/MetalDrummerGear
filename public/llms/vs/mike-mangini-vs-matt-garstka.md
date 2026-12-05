@@ -25,7 +25,7 @@ Dream Theater's Mike Mangini vs Animals as Leaders' Matt Garstka — the two mos
 
 ## Playing Style
 
-Mike Mangini brings a record-breaking speed specialist's discipline to Dream Theater's progressive metal — his playing combines Guinness World Record tempos with complex metric modulation and the compositional demands of one of prog metal's most technically rigorous bands. Matt Garstka brings extended technique and ghost-note density to Animals as Leaders' djent-influenced progressive metal — his groove-centric framework integrates hand technique complexity into a modern, effects-driven sound.
+Mike Mangini brought a record-breaking speed specialist's discipline to Dream Theater's progressive metal (2010-2023) — his playing combined Guinness World Record tempos with complex metric modulation and the compositional demands of one of prog metal's most technically rigorous bands. Matt Garstka brings extended technique and ghost-note density to Animals as Leaders' djent-influenced progressive metal — his groove-centric framework integrates hand technique complexity into a modern, effects-driven sound.
 
 ## Technique
 
@@ -33,7 +33,7 @@ Mangini specializes in speed records and complex metric modulation within a band
 
 ## Key Differences
 
-Mangini plays Pearl Reference Pure drums with Sabian HHX / AAX cymbals — a powerful, projection-focused setup suited to Dream Theater's arena-scale progressive metal. Garstka plays DW Collector's Series drums with Meinl Byzance cymbals, a combination that balances acoustic power and tonal clarity for Animals as Leaders' modern sound. Mangini specializes in speed records and complex metric modulation within a band context, developing proprietary techniques for speed development that he teaches through his Speed and Dexterity instructional series. Garstka focuses on extended hand technique, ghost-note density, and creative integration of electronics and effects within Animals as Leaders' intricate compositional framework.
+Mangini plays Pearl Reference Pure drums with Sabian HHX / AAX cymbals — a powerful, projection-focused setup that suited Dream Theater's arena-scale progressive metal during his 2010-2023 tenure. Garstka plays DW Collector's Series drums with Meinl Byzance cymbals, a combination that balances acoustic power and tonal clarity for Animals as Leaders' modern sound. Mangini specializes in speed records and complex metric modulation within a band context, developing proprietary techniques for speed development that he teaches through his Speed and Dexterity instructional series. Garstka focuses on extended hand technique, ghost-note density, and creative integration of electronics and effects within Animals as Leaders' intricate compositional framework.
 
 ## Influence & Legacy
 
@@ -41,7 +41,7 @@ Mangini holds multiple Guinness World Records for drumming speed and stepped int
 
 ## Verdict
 
-Mike Mangini and Matt Garstka define two different expressions of modern progressive metal drumming excellence. Mangini brings historical speed records and compositional mastery to Dream Theater's demanding catalog. Garstka brings creative technique innovation and ghost-note sophistication to Animals as Leaders' groove-centric framework. Both operate at the technical frontier of what's possible behind a drum kit.
+Mike Mangini and Matt Garstka define two different expressions of modern progressive metal drumming excellence. Mangini brought historical speed records and compositional mastery to Dream Theater's demanding catalog (2010-2023). Garstka brings creative technique innovation and ghost-note sophistication to Animals as Leaders' groove-centric framework. Both operate at the technical frontier of what's possible behind a drum kit.
 
 ## FAQ
 
@@ -63,4 +63,4 @@ A: Mike Mangini holds several Guinness World Records for drumming speed; Garstka
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

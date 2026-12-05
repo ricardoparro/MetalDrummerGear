@@ -25,15 +25,15 @@ Jay Weinberg (ex-Slipknot) vs Mike Mangini (ex-Dream Theater). Two drummers who 
 
 ## Playing Style
 
-Jay Weinberg redefined Slipknot's percussive identity across four studio albums — channeling the ferocity of predecessor Joey Jordison while stamping his own precision-based approach onto the band's massive live and studio work. Mike Mangini brought a speed scientist's discipline to Dream Theater after winning the most-watched drum audition in metal history — combining Guinness World Record tempos with complex metric modulation and the compositional demands of one of prog metal's most technical bands.
+Jay Weinberg redefined Slipknot's percussive identity across three studio albums — channeling the ferocity of predecessor Joey Jordison while stamping his own precision-based approach onto the band's massive live and studio work. Mike Mangini brought a speed scientist's discipline to Dream Theater after winning the most-watched drum audition in metal history — combining Guinness World Record tempos with complex metric modulation and the compositional demands of one of prog metal's most technical bands.
 
 ## Technique
 
-Weinberg's technique is precision-meets-chaos — navigating Slipknot's multi-drummer live setup required exceptional timing, independence, and endurance night after night while delivering the chaotic energy the band demands. Mangini specializes in speed and complex metric modulation, developing proprietary techniques he documents in his *Speed and Dexterity* instructional series and applying biomechanical analysis to maximize performance efficiency within Dream Theater's demanding material.
+Weinberg's technique is precision-meets-chaos — navigating Slipknot's multi-drummer live setup required exceptional timing, independence, and endurance night after night while delivering the chaotic energy the band demands. Mangini specializes in speed and complex metric modulation, developing proprietary techniques he documents in his *Speed and Dexterity* instructional series and applying biomechanical analysis to maximize performance efficiency within Dream Theater's demanding material during his 2010-2023 tenure.
 
 ## Key Differences
 
-Jay Weinberg played SJC Custom Drums with Zildjian cymbals and DW hardware during his Slipknot tenure — a setup built for visual impact and live endurance. Mike Mangini plays a Pearl Reference Series kit with Pearl Reference snares, Sabian HHX Evolution and AAX X-Plosion cymbals, and a Pearl Eliminator Redline double pedal — a technically focused setup supporting Dream Theater's precision-first progressive metal. Weinberg's technique is precision-meets-chaos — navigating Slipknot's multi-drummer live setup required exceptional timing, independence, and endurance night after night while delivering the chaotic energy the band demands. Mangini specializes in speed and complex metric modulation, developing proprietary techniques he documents in his *Speed and Dexterity* instructional series and applying biomechanical analysis to maximize performance efficiency within Dream Theater's demanding material.
+Jay Weinberg played SJC Custom Drums with Zildjian cymbals and DW hardware during his Slipknot tenure — a setup built for visual impact and live endurance. Mike Mangini plays a Pearl Reference Series kit with Pearl Reference snares, Sabian HHX Evolution and AAX X-Plosion cymbals, and a Pearl Eliminator Redline double pedal — a technically focused setup that supported Dream Theater's precision-first progressive metal (2010-2023). Weinberg's technique is precision-meets-chaos — navigating Slipknot's multi-drummer live setup required exceptional timing, independence, and endurance night after night while delivering the chaotic energy the band demands. Mangini specializes in speed and complex metric modulation, developing proprietary techniques he documents in his *Speed and Dexterity* instructional series and applying biomechanical analysis to maximize performance efficiency within Dream Theater's demanding material during his 2010-2023 tenure.
 
 ## Influence & Legacy
 
@@ -63,4 +63,4 @@ A: Mike Mangini holds Guinness World Records for drumming speed and is considere
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

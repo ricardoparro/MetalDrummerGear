@@ -37,11 +37,11 @@ Matt Halpern plays a Pearl Reference Series kit with his own Pearl Matt Halpern 
 
 ## Influence & Legacy
 
-Halpern shaped modern djent drumming and built one of the most engaged drum education communities on YouTube, making complex polyrhythmic concepts accessible to a new generation of progressive metal drummers. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities, and his Dream Theater tenure has kept the band's most demanding material in world-class hands since 2010.
+Halpern shaped modern djent drumming and built one of the most engaged drum education communities on YouTube, making complex polyrhythmic concepts accessible to a new generation of progressive metal drummers. Mangini's world-record speed and scientific approach to drumming influenced the technical and educational drumming communities, and his Dream Theater tenure (2010-2023) kept the band's most demanding material in world-class hands.
 
 ## Verdict
 
-Matt Halpern and Mike Mangini both build their sound on a Pearl Reference Series kit, yet represent progressive metal's two dominant camps of the 2010s. Halpern is djent's polyrhythmic groove architect with Periphery, pairing his Pearl kit with Meinl Byzance cymbals and an educational following that made complex time signatures approachable. Mangini is progressive metal's record-holding technician with Dream Theater, pairing the same Pearl foundation with Sabian cymbals, a Pearl Eliminator Redline double pedal, and a scientific approach to speed. Both are elite educators as much as performers — one through YouTube-driven djent instruction, the other through Berklee-honed biomechanical rigor.
+Matt Halpern and Mike Mangini both build their sound on a Pearl Reference Series kit, yet represent progressive metal's two dominant camps of the 2010s. Halpern is djent's polyrhythmic groove architect with Periphery, pairing his Pearl kit with Meinl Byzance cymbals and an educational following that made complex time signatures approachable. Mangini was progressive metal's record-holding technician with Dream Theater (2010-2023), pairing the same Pearl foundation with Sabian cymbals, a Pearl Eliminator Redline double pedal, and a scientific approach to speed. Both are elite educators as much as performers — one through YouTube-driven djent instruction, the other through Berklee-honed biomechanical rigor.
 
 ## FAQ
 
@@ -52,7 +52,7 @@ A: Matt Halpern combines groove-focused polyrhythms and ghost notes that anchor 
 A: Matt Halpern plays a Pearl Reference Series kit with his own Pearl Matt Halpern Signature brass snare and Meinl Byzance Series cymbals. Mike Mangini plays the same Pearl Reference Series kit, but with Sabian HHX & AAX Series cymbals, a Pearl Eliminator Redline double pedal, and a Roland SPD-SX sampling pad instead.
 
 **Q: What bands are Matt Halpern and Mike Mangini known for?**
-A: Matt Halpern has drummed for Periphery since 2009, helping define the djent movement across albums like "Periphery II" and "Hail Stan." Mike Mangini has drummed for Dream Theater since 2010, following earlier work with Steve Vai, Extreme, and Annihilator.
+A: Matt Halpern has drummed for Periphery since 2009, helping define the djent movement across albums like "Periphery II" and "Hail Stan." Mike Mangini drummed for Dream Theater from 2010 to 2023, following earlier work with Steve Vai, Extreme, and Annihilator.
 
 **Q: Who is more influential as a drum educator, Matt Halpern or Mike Mangini?**
 A: Both are highly regarded drum educators. Matt Halpern built one of the most engaged drum education communities on YouTube, teaching modern djent and polyrhythmic concepts. Mike Mangini taught as a professor at Berklee College of Music before joining Dream Theater, bringing an academic, biomechanically rigorous approach to drum education.
@@ -66,4 +66,4 @@ A: Both are highly regarded drum educators. Matt Halpern built one of the most e
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*

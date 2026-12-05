@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-05 01:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-05 06:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,44 +8,44 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 738 |
-| Sessions | 796 |
-| Page views | 1,087 |
-| Engagement rate | 46.73% |
-| Avg session (s) | 101 |
+| Active users | 767 |
+| Sessions | 828 |
+| Page views | 1,134 |
+| Engagement rate | 45.89% |
+| Avg session (s) | 98 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 62 | 53 |
-| /drummers | 28 | 7 |
+| / | 65 | 56 |
+| /drummers | 33 | 8 |
 | /articles/slipknot-self-titled-drum-setup | 16 | 12 |
 | /drummer/mario-duplantier | 16 | 8 |
 | /drummers/mario-duplantier/evolution | 12 | 1 |
 | /songs/fastest-metal-songs | 12 | 8 |
+| /drummer/mikkey-dee | 11 | 7 |
+| /drummers/sean-reinert/evolution | 11 | 1 |
 | /kit-builder | 11 | 4 |
-| /drummer/ben-koller | 10 | 8 |
-| /drummer/bill-ward | 10 | 7 |
-| /drummer/mikkey-dee | 10 | 6 |
+| /articles/kill-em-all-drum-setup | 10 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 467 | 412 |
-| Direct | 326 | 325 |
-| Unassigned | 22 | 22 |
+| Organic Search | 481 | 424 |
+| Direct | 343 | 342 |
+| Unassigned | 39 | 39 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 210 | 210 |
-| United States | 197 | 175 |
-| Canada | 37 | 32 |
-| Brazil | 32 | 32 |
-| Germany | 29 | 28 |
-| Australia | 26 | 24 |
+| Singapore | 223 | 223 |
+| United States | 201 | 179 |
+| Canada | 39 | 32 |
+| Brazil | 33 | 33 |
+| Germany | 31 | 30 |
+| Australia | 27 | 25 |
 | United Kingdom | 22 | 18 |
-| China | 18 | 12 |
+| China | 20 | 14 |
 | Finland | 11 | 10 |
 | Italy | 10 | 9 |
 

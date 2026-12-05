@@ -1063,3 +1063,10 @@ Live-verified both against `bands.js`/`drummerComparisons.js` before promoting:
 
 ---
 
+
+## 2026-12-05 06:12 (cheap pulse — 2/2 proposals promoted #11565-11566)
+- Backlog: 2 ai-fix (#11565-11566, just promoted) · 0 PRs open · proposals untriaged: 0 (14 held founder-review + 3 umbrellas unchanged, bot-only comments, no re-spam)
+- Org/Sessions/Views (7d): 767/828/1,134 · GSC 19,008 impr/286 clicks/1.50% CTR/pos 8.0
+- Blockers unchanged: 3 umbrellas (#2211/#3810/#3819 since 11-30, next refresh ~12-07) · human-founder queue unchanged · no re-spam
+- Actions: live-verified+promoted #11565 (3 more `band:` field ex-prefix fixes in api/drummers/index.js, same class as #11562) and #11566 (Gene Hoglan Dark Angel "since 2008"→2013 typo in genreGearGuides.js) — both exact on direct grep/file checks
+- Next check: first run after 07:00 UTC is today's daily deep run — full L1/L2/L3 pass (refresh due ~12-07)

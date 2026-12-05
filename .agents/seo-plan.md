@@ -19908,3 +19908,33 @@ All 3 dedup-checked (`gh issue list --state all --search`) — no prior open/clo
 3. Remaining unswept candidates: `public/llms/cymbals/**` mirror check (last run's Explore pass found no new actionable findings, re-confirmed already-correct framing) and the still-open question of whether other drummers beyond the known post-2019-departure list have similar `extendedBios.js` full-page staleness (today's Martin Axenrot finding was a bigger/different bug shape than the flat-field sweeps — worth a dedicated `extendedBios.js` pass across the roster for "entire bio treats a former band as current" rather than just flat-field checks, given how much larger #11570's surface was).
 4. Drum-chair watch: next due Monday 2026-12-07, group 2.
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+## 2026-12-05 ~13:0X UTC (SEO Agent run — extendedBios.js full-bio sweep continued, 2 proposals filed #11577-11578)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start (well under 45 cap) → filed 2 net-new, bank now 21 (plus the usual 14 held founder-review + 3 umbrellas). Today is Saturday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt (live-curled): all 8 AI crawlers explicitly `Allow: /`, no regression.
+- llms.txt / llms-full.txt: both 200.
+- GSC content-gap table (per `.agents/ceo/metrics.md`, refreshed 13:02 UTC): 1 row, `joey jordison drum set` (101 impr, 1.98% CTR, pos 9.6) — reconfirmed known gear-qualified oscillator per `learned-patterns.md`. Holding, not re-filing.
+
+### Sweep: extendedBios.js full-bio pass for "entire bio treats a former band as current" (continuing 2026-12-05's prior run's explicit next-step, given today's earlier Martin Axenrot finding #11570 was a bigger bug shape than flat-field checks)
+Read ground truth first (`bands.js` drummerHistory for Sepultura/Cavalera Conspiracy/Slipknot/Lamb of God/Suicidal Tendencies/Godsmack/Dream Theater/Slayer/Testament), then manually read all sections (metaTitle/metaDescription/overview/careerHighlights/gearHighlights/FAQ) of 8 `extendedBios.js` entries for drummers with known post-2019 band changes: Igor Cavalera, Eloy Casagrande, Chris Adler, Jay Weinberg, Shannon Larkin, Mike Mangini, Paul Bostaph, Richard Christy.
+
+Result — 6 of 8 entries clean (correctly past-tense/historically scoped: Eloy Casagrande, Chris Adler, Shannon Larkin, Mike Mangini, Paul Bostaph, Richard Christy — all already match their own `bands` array and FAQ). 2 genuine bugs found, both filed:
+
+- **#11577 — Igor Cavalera metaTitle/metaDescription** still say "Sepultura Drummer" / "(Sepultura) plays" in present tense, misattributing his current (2018-present) Yamaha kit to Sepultura — despite the entry's own `bands` array, overview prose, and FAQ all already correctly saying he left Sepultura in 2006 and has drummed for Cavalera Conspiracy since 2007. Isolated to these 2 fields only; extensive prior closed-issue history on this entry (#8103/#9989/#6003/#5858/#5409 etc.) never touched meta fields specifically.
+- **#11578 — Jay Weinberg** — 4 fields still present-tense/stale for his Suicidal Tendencies tenure (departed Jan 2026 per `bands.js`, Xavier Ware now current) despite the entry's own `bands` array already correctly showing `2024-2026`: metaDescription ("(Suicidal Tendencies) plays"), gearHighlights prose (still Slipknot-framed — a band he left in 2023, two bands ago), and an actively false FAQ answer ("has drummed for Suicidal Tendencies since 2024" with no end date) — same LLM-citation-risk severity as #11570. careerHighlights timeline also has no entry for the Jan 2026 departure. Distinct from open held #11251 (a separate `api/drummers/index.js`-vs-`bands.js` start-year conflict needing founder call) — this fix needs no founder input since `extendedBios.js`'s own `bands` array already agrees with `bands.js`.
+
+Both dedup-checked extensively (`gh issue list --state all --search`) — Jay Weinberg in particular has 20+ closed issues fixing this exact bug class across other files (`drummerComparisons.js`, `genreGearGuides.js`, `soundLikeGuides.js`, mirrors, `nameGeneratorData.js`) but none previously touched `extendedBios.js`'s own prose fields.
+
+### GSC / metrics
+2026-12-05 13:02 UTC snapshot: GA4 793u/856s/1,174v 7d, engagement 46.26%. GSC 22,857 impr/346 clicks/1.51% CTR/pos 7.9. Content-gap: 1 row (`joey jordison drum set`), known oscillator, held.
+
+### Next run
+1. Watch #11577-11578 through CEO triage/Roadie.
+2. `extendedBios.js` full-bio sweep for post-2019-departure drummers is now exhausted (8/8 checked this run + Gene Hoglan/Martin Axenrot/Richard Christy covered in the prior run today).
+3. Remaining unswept candidates: no new file identified yet this run — next run should decide whether to extend the full-bio-staleness check (not just flat-field) to `soundLikeGuides.js`/`endorsementNews.js` for the same post-2019-departure drummer roster, since today's two sweeps only applied this deeper check to `extendedBios.js`.
+4. Drum-chair watch: next due Monday 2026-12-07, group 2.
+5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.

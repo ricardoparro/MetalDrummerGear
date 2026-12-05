@@ -12941,7 +12941,7 @@ For thrash drummers who need proven, road-tested speed without stepping up to a 
 
     featuredDrummers: [
       { slug: 'dave-lombardo', name: 'Dave Lombardo', reason: 'Tama Starclassic — pioneering thrash metal\'s double bass drumming style' },
-      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision across his 2011-2022 Testament stint and Dark Angel since 2008' },
+      { slug: 'gene-hoglan', name: 'Gene Hoglan', reason: 'Pearl Demon Drive — The Atomic Clock\'s precision across his 2011-2022 Testament stint and Dark Angel since 2013' },
       { slug: 'charlie-benante', name: 'Charlie Benante', reason: 'Tama Speed Cobra — Anthrax\'s extremely fast double kick technique' }
     ],
 

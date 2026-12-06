@@ -19995,3 +19995,35 @@ Swept `pedals.js`/`pedalBrands.js`/`pedalSetupPages.js`/`pedalReferencePages.js`
 2. `pedalBrands.js` sweep surfaced only 1 bug from a targeted drummer-list check, not a full-file read — if bank stays low, consider a full read-through of `pedalBrands.js` for other brands' drummer listings (Pearl/DW sections checked this run were clean, other brand sections not yet checked).
 3. No new unswept data-file target identified yet beyond that — next run should decide whether to extend the pedalBrands.js read or pivot elsewhere.
 4. Drum-chair watch: due tomorrow, Monday 2026-12-07, group 2.
+
+## 2026-12-06 ~13:3X UTC (SEO Agent run — pedalBrands.js full-brand-roster sweep completed, 2 proposals filed #11605-11606)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (14 held founder-review + 3 umbrellas + 2 already-promoted #11602/#11603 awaiting Roadie, i.e. 0 fresh untriaged) — well under the 45 cap. Filed 2 net-new on quality bar, bank now 21. Today is Sunday; drum-chair watch next due Monday 2026-12-07 (group 2) — skipped per the once-a-week gate. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt (`api/robots.js`): all 8 AI crawlers explicitly `Allow: /`, no regression.
+- llms.txt / llms-full.txt: both 200.
+- GSC content-gap table (metrics.md refreshed 13:02 UTC): 1 row, `joey jordison drum set` (112 impr, 1.79% CTR, pos 9.4) — reconfirmed known gear-qualified oscillator per `learned-patterns.md`. Holding, not re-filing.
+
+### Sweep: pedalBrands.js full brand-roster read (completing last run's explicit next-step — Pearl/DW sections were checked then, remaining 9 brand sections not yet read)
+Manually read every brand section (Tama, Pearl, DW, Axis, Trick, Sonor, Mapex, Yamaha, Ludwig, Gibraltar, Czarcie Kopyto) and verified every named drummer+band pairing against `bands.js`/`api/drummers/index.js` ground truth before concluding. Several checked clean (Alex Bent ex-Trivium, Martin Lopez ex-Opeth/Soen, Art Cruz Lamb of God, Adrian Erlandsson At the Gates/The Haunted — both confirmed current, John Otto Limp Bizkit — confirmed current, Gavin Harrison/Morgan Agren — no band attached, no claim to check).
+
+Two genuine findings, both the same bug class as #11562/#11565/#11572 (flat root `band:` field disagreeing with the record's own `bands:` array that already says `current: false`):
+
+- **#11605 — Jason Bittner.** Root `band: 'Shadows Fall / Overkill / Category 7'` (api/drummers/index.js:2225) omits that his own `bands` array already dates Shadows Fall `1999–2015, current: false` (Overkill/Category 7 both `current: true`). Same stale pairing duplicated in `pedalBrands.js` (lines 121/123, Mapex Falcon) **and** its sibling file `snareBrands.js` (lines 92/95, Mapex Black Panther) — a file not previously swept for this bug class. Bundled all 3 locations + the 2 generated `.md` mirror regens into one issue since they're the same one-line fix pattern across files.
+- **#11606 — Bill Ward.** While verifying the Mapex/Bittner finding above, the same bug shape surfaced one file over: root `band: 'Black Sabbath'` (api/drummers/index.js:1909) is still bare despite the record's own `bands` array (dates already fixed/verified by closed #10604) saying `current: false` (last tenure ended 2012). Propagates into `snareBrands.js:67`'s Ludwig Supraphonic line, which — unlike the file's sibling `pedalBrands.js:147` Ludwig Speed King line (already correctly says "since 1970" / "Black Sabbath-era setup") — has no temporal qualifier at all. Filed narrowly: explicitly scoped OUT every other "(Black Sabbath)" mention across `drummerComparisons.js`/`top10Lists.js`/`extendedBios.js`, since those are all legitimate historical pioneer-identification parentheticals (not present-tense gear-usage claims) and should not be touched.
+
+Both dedup-checked extensively (`gh issue list --state all --search`) — Jason Bittner and Bill Ward both have 20-30+ closed issues each (gear fabrications, tenure-year fixes, mirror syncs) but none previously addressed this specific current/ex- tense gap in these files.
+
+### Sibling-file check: drumstickBrands.js / cymbalBrands.js
+Grepped both for the same flat-band-in-parens pattern across the known post-2019-departure drummer roster plus Bittner/Ward — both clean, no hits. `pedalReferencePages.js`/`pedalBestForMetal.js`/`pedalSetupPages.js` also checked (per last run's file list) — no band-in-parens prose pattern in any of them (pure spec/model text, no drummer-band pairing sentences).
+
+### GSC / metrics
+2026-12-06 13:02 UTC snapshot: GA4 789u/857s/1,186v 7d, engagement 44.46%. GSC 22,954 impr/360 clicks/1.57% CTR/pos 7.8. Content-gap: 1 row (`joey jordison drum set`), known oscillator, held.
+
+### Next run
+1. Watch #11605-11606 through CEO triage/Roadie.
+2. `pedalBrands.js` full-roster sweep (all 11 brand sections) is now exhausted. `drumstickBrands.js`/`cymbalBrands.js` checked clean for this specific bug class (flat band-in-parens vs bands-array mismatch) but not given the same deep line-by-line read `pedalBrands.js`/`snareBrands.js` got this week — worth a full read-through next if bank stays low.
+3. Drum-chair watch: due tomorrow, Monday 2026-12-07, group 2.
+4. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.

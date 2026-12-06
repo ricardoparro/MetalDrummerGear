@@ -2299,11 +2299,11 @@ This guide explores Matt's groove-first approach to modern progressive metal.`,
     slug: 'how-to-sound-like-chris-adler',
     drummerId: 17,
     drummerName: 'Chris Adler',
-    band: 'Lamb of God',
+    band: 'ex-Lamb of God',
     genre: 'Groove Metal / Thrash Metal',
     priority: 10,
     title: "How to Sound Like Chris Adler: Complete Gear & Technique Guide",
-    description: "Master Chris Adler's explosive groove metal drumming. Learn his signature techniques, Mapex setup, and the power behind Lamb of God's crushing sound.",
+    description: "Master Chris Adler's explosive groove metal drumming. Learn his signature techniques, Mapex setup, and the power behind Lamb of God's classic 1994-2019 sound.",
     seoKeywords: ['chris adler drumming', 'how to sound like chris adler', 'lamb of god drums', 'chris adler gear', 'chris adler technique'],
     ogImage: '/images/guides/chris-adler-guide.webp',
     datePublished: '2026-03-10',
@@ -8096,11 +8096,11 @@ This guide covers Portnoy's core technique — odd-time navigation, orchestral d
     drummerSlug: 'shannon-larkin',
     drummerId: 26,
     drummerName: 'Shannon Larkin',
-    band: 'Godsmack',
+    band: 'ex-Godsmack',
     genre: 'Hard Rock / Alternative Metal',
     priority: 30,
     title: "How to Sound Like Shannon Larkin: Complete Gear & Technique Guide",
-    description: "Master Shannon Larkin's Godsmack drum sound. Learn his hard-hitting rock groove, aggressive double-bass, heavy backbeat approach, and the Ddrum / Sabian / DW setup behind Faceless, IV, and When Legends Rise.",
+    description: "Master Shannon Larkin's Godsmack drum sound. Learn his hard-hitting rock groove, aggressive double-bass, heavy backbeat approach, and the Ddrum / Sabian / DW setup he played during his 2002-2024 tenure on Faceless, IV, and When Legends Rise.",
     seoKeywords: ['shannon larkin drumming', 'how to sound like shannon larkin', 'godsmack drums', 'shannon larkin gear', 'shannon larkin technique', 'shannon larkin drum kit', 'godsmack drummer', 'godsmack drum sound'],
     ogImage: '/images/guides/shannon-larkin-guide.webp',
     datePublished: '2026-06-25',
@@ -8114,11 +8114,11 @@ This guide covers Portnoy's core technique — odd-time navigation, orchestral d
 
 Before Godsmack, Larkin played with Ugly Kid Joe and Wrathchild America, developing a versatile style that could serve both radio-accessible hard rock and more aggressive alternative metal. With Godsmack, he found the ideal context for this combination. Songs like "Straight Out of Line," "I Stand Alone," and "Cryin' Like a Bitch" feature grooves heavy enough for metal fans while remaining anthemic and hook-driven for mainstream audiences.
 
-What distinguishes Larkin from purely metal drummers is his sense of pocket. His double-bass runs don't blast through songs as pure speed displays — they lock into the guitar riffs and serve the groove. His snare attacks are back-heavy (he falls slightly behind the beat for a heavier, dragging feel), which is a signature of groove rock and blues-influenced drumming as opposed to the forward-driving precision of metal. This slight behind-the-beat placement is what makes Godsmack's groove feel heavy rather than technical.
+What distinguished Larkin from purely metal drummers was his sense of pocket. His double-bass runs didn't blast through songs as pure speed displays — they locked into the guitar riffs and served the groove. His snare attacks were back-heavy (falling slightly behind the beat for a heavier, dragging feel), which is a signature of groove rock and blues-influenced drumming as opposed to the forward-driving precision of metal. This slight behind-the-beat placement is what made Godsmack's groove feel heavy rather than technical.
 
-This guide covers Larkin's groove-focused technique, his physical approach to hard rock drumming, and his Ddrum / Sabian / DW setup that produces Godsmack's signature sound.`,
+Larkin retired from Godsmack in 2024 after a 22-year tenure. This guide covers his groove-focused technique, his physical approach to hard rock drumming, and his Ddrum / Sabian / DW setup that produced Godsmack's signature sound during his time with the band.`,
       keyPoints: [
-        "Joined Godsmack in 2002; recorded Faceless (2003), IV (2006), The Oracle (2010), 1000hp (2014), and When Legends Rise (2018)",
+        "Joined Godsmack in 2002, retired in 2024; recorded Faceless (2003), IV (2006), The Oracle (2010), 1000hp (2014), and When Legends Rise (2018)",
         "Bridge between hard rock pocket groove and metal aggression — his double-bass adds intensity while serving the song's groove",
         "Back-heavy snare placement creates the heavy, dragging feel characteristic of Godsmack's arena rock approach",
         "Ddrum drums, Sabian cymbals, and DW 9000 double pedals are the foundation of his live and studio setup"

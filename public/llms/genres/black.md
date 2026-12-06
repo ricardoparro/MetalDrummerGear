@@ -11,7 +11,7 @@ Modern black metal (Behemoth, Dimmu Borgir, 1349) has pushed technical limits wh
 | Hellhammer | Mayhem | Sonor SQ2 + Paiste | [/drummer/hellhammer](/drummer/hellhammer) |
 | Inferno | Behemoth | Pearl Reference Series + Paiste RUDE | [/drummer/inferno](/drummer/inferno) |
 | Frost | Satyricon / 1349 | Tama Starclassic Bubinga + Zildjian A Series | [/drummer/frost](/drummer/frost) |
-| Daray | Dimmu Borgir / Vader | Tama Starclassic + Paiste RUDE/2002 | [/drummer/daray](/drummer/daray) |
+| Daray | Dimmu Borgir / ex-Vader (2004-2008) | Tama Starclassic + Paiste RUDE/2002 | [/drummer/daray](/drummer/daray) |
 | George Kollias | Nile (death/black crossover) | Pearl Masterworks Stadium Exotic + Zildjian A Custom | [/drummer/george-kollias](/drummer/george-kollias) |
 | Derek Roddy | Hate Eternal / Nile | Tama Starclassic Bubinga + Meinl Byzance | [/drummer/derek-roddy](/drummer/derek-roddy) |
 

@@ -26,9 +26,9 @@
 | [Kevin Talley](https://metalforge.io/llms/drummers/kevin-talley.md) | Dying Fetus / Misery Index / Six Feet Under | Pearl Masters 14x6.5" Steel |
 | [Mike Mangini](https://metalforge.io/llms/drummers/mike-mangini.md) | Godsmack (2026-present); Dream Theater (2010-2023) | Pearl Reference 14x5" & 14x6.5" Brass |
 | [Nick Menza](https://metalforge.io/llms/drummers/nick-menza.md) | Megadeth | Pearl Reference Custom 14x5.5" |
-| [Paul Bostaph](https://metalforge.io/llms/drummers/paul-bostaph.md) | Slayer | Pearl Masters Steel 14x6.5" |
+| [Paul Bostaph](https://metalforge.io/llms/drummers/paul-bostaph.md) | ex-Slayer / Testament | Pearl Masters Steel 14x6.5" |
 | [Paul Mazurkiewicz](https://metalforge.io/llms/drummers/paul-mazurkiewicz.md) | Cannibal Corpse | Pearl Free-Floating Steel |
-| [Richard Christy](https://metalforge.io/llms/drummers/richard-christy.md) | Death / Iced Earth | Pearl Custom Z 14x6.5" Maple |
+| [Richard Christy](https://metalforge.io/llms/drummers/richard-christy.md) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Pearl Custom Z 14x6.5" Maple |
 
 These 10 entries are pulled directly from MetalForge's verified snares database, parsed from each drummer's roster gear record — never guessed from a photo or a forum post.
 
@@ -69,4 +69,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Pearl, see:
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

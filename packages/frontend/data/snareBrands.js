@@ -64,7 +64,7 @@ export const SNARE_BRANDS = [
       "Ludwig is the oldest American drum company, and its snare identity on the verified metal roster rests on two of the most recorded shells in drumming history: the brass Black Beauty (Art Cruz) and the aluminium/steel Supraphonic (Bill Ward).",
     notableLines: [
       { name: 'Black Beauty', description: 'A brass-shell snare prized for a crisp yet warm tone — the verified-roster model played by Art Cruz (Lamb of God).' },
-      { name: 'Supraphonic', description: 'An aluminium-shell snare (LM402) built for a bright, articulate tone — the verified-roster model played by Bill Ward (Black Sabbath).' },
+      { name: 'Supraphonic', description: 'An aluminium-shell snare (LM402) built for a bright, articulate tone — the verified-roster model played by Bill Ward (ex-Black Sabbath).' },
     ],
     source: { label: 'Ludwig Drums — About', url: 'https://www.ludwig-drums.com/en-us/ludwig/about' },
   },

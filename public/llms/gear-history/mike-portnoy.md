@@ -76,7 +76,7 @@
 
 ### Winery Dogs / Post-DT Era and Dream Theater Return (2011–present)
 
-- **Context:** Portnoy played with Adrenaline Mob, The Winery Dogs (2013–), and Sons of Apollo (2017–) before rejoining Dream Theater in 2023, recording A View from the Top of the World-era and 2025's Parasomnia
+- **Context:** Portnoy played with Adrenaline Mob, The Winery Dogs (2013–), and Sons of Apollo (2017–2023) before rejoining Dream Theater in 2023, recording A View from the Top of the World-era and 2025's Parasomnia
 - **Drums:** Tama Starclassic Maple + Starclassic Bubinga ("Dream Monster" dual kit) — longtime Tama endorser since 1985; this dual-shell kit remains his rig across Winery Dogs, Sons of Apollo, and Dream Theater
 - **Snare:** Tama Mike Portnoy Signature Melody Master 14"×5.5" — consistent across all post-DT projects
 - **Cymbals:** Sabian HHX MAX / AAX MAXX Series — 22" HHX MAX Ride, X-Plosion crashes, O-Zone crash, HHX/Paragon Chinas, AAX MAXX splashes, AA MAX chimes

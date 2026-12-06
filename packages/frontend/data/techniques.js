@@ -44,7 +44,7 @@ export const techniques = {
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Known for sustained 280+ BPM blasts' },
       { name: 'Inferno', slug: 'inferno', band: 'Behemoth', note: 'Combines technicality with raw power' },
       { name: 'Hellhammer', slug: 'hellhammer', band: 'Mayhem', note: 'Black metal blast beat icon' },
-      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death/Testament', note: 'Technical precision in blast patterns' },
+      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death', note: 'Technical precision in blast patterns' },
       { name: 'Tomas Haake', slug: 'tomas-haake', band: 'Meshuggah', note: 'Polyrhythmic blast variations' },
     ],
     gearRecommendations: {
@@ -105,7 +105,7 @@ export const techniques = {
     masters: [
       { name: 'Dave Lombardo', slug: 'dave-lombardo', band: 'Slayer', note: 'Pioneer of thrash double bass' },
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Extreme speed and endurance master' },
-      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death/Testament', note: 'Technical precision and creativity' },
+      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death', note: 'Technical precision and creativity' },
       { name: 'Joey Jordison', slug: 'joey-jordison', band: 'Slipknot', note: 'Explosive power and speed' },
       { name: 'Mario Duplantier', slug: 'mario-duplantier', band: 'Gojira', note: 'Groove-focused double bass' },
       { name: 'Tomas Haake', slug: 'tomas-haake', band: 'Meshuggah', note: 'Polyrhythmic double bass patterns' },
@@ -444,7 +444,7 @@ export const techniques = {
     ],
     masters: [
       { name: 'Tomas Haake', slug: 'tomas-haake', band: 'Meshuggah', note: 'Pioneered triggered precision in metal' },
-      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death/Testament', note: 'Uses triggers while maintaining dynamic feel' },
+      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death', note: 'Uses triggers while maintaining dynamic feel' },
       { name: 'Joey Jordison', slug: 'joey-jordison', band: 'Slipknot', note: 'Balanced triggered and acoustic' },
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Triggers essential for extreme speed clarity' },
       { name: 'Mario Duplantier', slug: 'mario-duplantier', band: 'Gojira', note: 'Triggers with groove sensibility' },
@@ -949,7 +949,7 @@ export const techniques = {
     masters: [
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Co-designed the Pearl Demon XR pedal around his heel-toe technique and sustains blast beats past 240 BPM with it' },
       { name: 'Derek Roddy', slug: 'derek-roddy', band: 'Hate Eternal', note: 'Layers heel-toe strokes into a heel-up foundation for short bursts of extra double bass speed' },
-      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death/Testament', note: 'Builds his double bass approach around heel-toe motion and consistent stroke weight' },
+      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death', note: 'Builds his double bass approach around heel-toe motion and consistent stroke weight' },
     ],
     gearRecommendations: {
       pedals: [
@@ -1574,7 +1574,7 @@ export const techniques = {
     masters: [
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Builds fill and transition vocabulary on mixed single/double roll technique to move seamlessly between blasts and fills' },
       { name: 'Pete Sandoval', slug: 'pete-sandoval', band: 'Morbid Angel', note: 'Drew on rudimental single-and-double-stroke roll technique in developing the pioneering hyper-blast' },
-      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death/Testament', note: 'Applies the six stroke roll\'s blend of singles and doubles within technically precise, groove-driven fills' },
+      { name: 'Gene Hoglan', slug: 'gene-hoglan', band: 'Death', note: 'Applies the six stroke roll\'s blend of singles and doubles within technically precise, groove-driven fills' },
     ],
     gearRecommendations: {
       sticks: [

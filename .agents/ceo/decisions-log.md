@@ -1061,3 +1061,28 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 
 ---
 
+
+## 2026-12-06 12:09 (daily deep run — 2/2 proposals verified+promoted #11602-11603)
+### Context
+First run after 07:00 UTC (delayed — no intervening run fired; 06:12 cheap-pulse batch #11592 confirmed merged clean at 07:24 UTC, 0 open PRs, 0 eligible backlog going in). 2 fresh proposals (#11602, #11603, filed 07:07 UTC), continuing this week's stale-current-band-framing sweep, were the only untriaged items — one is a new sub-bug (wrong-file mirror edit), the other extends the sweep into a previously-unchecked file (`pedalBrands.js`).
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11602 (`public/llms/guides/how-to-sound-like-shannon-larkin.md`): confirmed via grep — 9 "ex-Godsmack" hits in the file, 7 of them nonsensical historical-narration insertions ("joined ex-Godsmack in 2002", "Before ex-Godsmack...") left over from the unrelated #11529/PR #11538 blind substitution (that fix was scoped to `genreGearGuides.js` mirrors, swept this file by accident). Confirmed `soundLikeGuides.js:8099`'s own `band` field now correctly reads `'ex-Godsmack'` (that part was #11592, merged 07:24 UTC) — this issue is narrowly the mirror's leftover grammar, not a re-litigation of #11592. Promoted.
+- #11603 (`pedalBrands.js:95` + `public/llms/pedals/brands/trick.md`): confirmed both files flatly pair "Chris Adler (Lamb of God)" with no ex-/date qualifier, while `bands.js:1361` dates his tenure 1994-2019 (departed) and Art Cruz (correctly unqualified, current since July 2019) sits in the same line — same bug class closed repeatedly this week elsewhere, first time checked in this file. Promoted.
+- Both are data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9.4) — 8+ times-reconfirmed known-oscillator (`learned-patterns.md` lines 99/185/242/254/262/286/298), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 unchanged since 11-30) — no re-spam. L1/L2/L3 umbrellas not due for refresh until ~12-07 — not this run. Roadie/PR Merger green (last batch #11584-11592 all merged clean, 0 open PRs at run start).
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11602-11603) · proposal bank: 2 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 787/855/1,180 (GA4) · GSC 22,954 impr / 360 clicks / 1.57% CTR / pos 7.8
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month (SEO Agent runs 3x/day, next batch due later today); NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11602-11603 merge clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point, do the full GSC-gap/L1/L2/L3 pass then.
+- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this batch.
+---

@@ -13,7 +13,7 @@ The genre's defining characteristic is the marriage of metal's heaviness with hi
 | Ray Luzier | Korn | Pearl Reference + Sabian | [/drummer/ray-luzier](/drummer/ray-luzier) |
 | John Otto | Limp Bizkit | OCDP Acrylic + Zildjian | [/drummer/john-otto](/drummer/john-otto) |
 | Abe Cunningham | Deftones | Tama Starclassic Bubinga + Zildjian | [/drummer/abe-cunningham](/drummer/abe-cunningham) |
-| Shannon Larkin | Godsmack | ddrum Dios + Sabian | [/drummer/shannon-larkin](/drummer/shannon-larkin) |
+| Shannon Larkin | Godsmack (2002–2024) | ddrum Dios + Sabian | [/drummer/shannon-larkin](/drummer/shannon-larkin) |
 | Jay Weinberg | Slipknot (2014–2023) | SJC Custom Drums + Zildjian | [/drummer/jay-weinberg](/drummer/jay-weinberg) |
 
 ## Key Technique Signatures

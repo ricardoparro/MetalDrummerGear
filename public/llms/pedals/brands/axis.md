@@ -21,7 +21,7 @@
 | [Alex Bent](https://metalforge.io/pedals/setups/alex-bent) | ex-Trivium / Arkaik / Dragonlord | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/alex-bent.md) |
 | [Hellhammer](https://metalforge.io/pedals/setups/hellhammer) | Mayhem | Axis | [Markdown](https://metalforge.io/llms/pedals/setups/hellhammer.md) |
 | [Martin Lopez](https://metalforge.io/pedals/setups/martin-lopez) | Soen / ex-Opeth | Axis Percussion | [Markdown](https://metalforge.io/llms/pedals/setups/martin-lopez.md) |
-| [Richard Christy](https://metalforge.io/pedals/setups/richard-christy) | Death / Iced Earth | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/richard-christy.md) |
+| [Richard Christy](https://metalforge.io/pedals/setups/richard-christy) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/richard-christy.md) |
 
 Source: [Axis Percussion — About Axis](https://axispdc.com/pages/about-axis).
 
@@ -40,4 +40,4 @@ Source: [Axis Percussion — About Axis](https://axispdc.com/pages/about-axis).
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

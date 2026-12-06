@@ -38,4 +38,4 @@ A: Abe Cunningham plays a Tama Iron Cobra Power Glide Twin Pedal (HP900PTW) doub
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

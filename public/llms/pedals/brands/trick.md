@@ -14,7 +14,7 @@
 | Drummer | Band | Pedal | Setup Page |
 |---------|------|-------|------------|
 | [Art Cruz](https://metalforge.io/pedals/setups/art-cruz) | Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/art-cruz.md) |
-| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | ex-Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
+| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | ex-Lamb of God / Firstborne | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
 
 Source: [MetalForge — Pedals Guide (verified roster data)](https://metalforge.io/pedals).
 
@@ -32,4 +32,4 @@ Source: [MetalForge — Pedals Guide (verified roster data)](https://metalforge.
 
 ---
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

@@ -38,4 +38,4 @@ A: Jay Weinberg plays a DW 9000 Series double pedal (chain-drive).
 
 ---
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

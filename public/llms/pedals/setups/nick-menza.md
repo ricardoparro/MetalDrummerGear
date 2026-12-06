@@ -38,4 +38,4 @@ A: Nick Menza plays a Tama Iron Cobra Double Pedal double pedal (chain-drive).
 
 ---
 
-*Last updated: 2026-10-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

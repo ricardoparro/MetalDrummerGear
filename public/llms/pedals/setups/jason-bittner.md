@@ -1,6 +1,6 @@
 # What Pedals Does Jason Bittner Use? Full Setup
 
-**Band:** Shadows Fall / Overkill / Category 7 | **Configuration:** double | **Drive Type:** unknown
+**Band:** ex-Shadows Fall / Overkill / Category 7 | **Configuration:** double | **Drive Type:** unknown
 
 ---
 
@@ -37,4 +37,4 @@ A: Jason Bittner plays a Mapex Falcon double pedal.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

@@ -37,4 +37,4 @@ A: Nicko McBrain plays a DW 5000 Series single pedal.
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

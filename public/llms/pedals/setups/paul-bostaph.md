@@ -1,6 +1,6 @@
 # What Pedals Does Paul Bostaph Use? Full Setup
 
-**Band:** Slayer | **Configuration:** double | **Drive Type:** unknown
+**Band:** ex-Slayer / Testament | **Configuration:** double | **Drive Type:** unknown
 
 ---
 
@@ -37,4 +37,4 @@ A: Paul Bostaph plays a Pearl Eliminator double pedal.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

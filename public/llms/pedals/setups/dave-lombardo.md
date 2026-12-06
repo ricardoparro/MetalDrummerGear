@@ -1,6 +1,6 @@
 # What Pedals Does Dave Lombardo Use? Full Setup
 
-**Band:** Slayer | **Configuration:** double | **Drive Type:** chain
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle | **Configuration:** double | **Drive Type:** chain
 
 ---
 
@@ -38,4 +38,4 @@ A: Dave Lombardo plays a Tama Iron Cobra 900 double pedal (chain-drive).
 
 ---
 
-*Last updated: 2026-10-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

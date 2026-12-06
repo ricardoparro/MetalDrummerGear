@@ -71,32 +71,32 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Aquiles Priester](https://metalforge.io/pedals/setups/aquiles-priester) | Angra / W.A.S.P. | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/aquiles-priester.md) |
 | [Art Cruz](https://metalforge.io/pedals/setups/art-cruz) | Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/art-cruz.md) |
 | [Ben Koller](https://metalforge.io/pedals/setups/ben-koller) | Converge / Mutoid Man / Killer Be Killed | Tama Iron Cobra Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/ben-koller.md) |
-| [Bill Ward](https://metalforge.io/pedals/setups/bill-ward) | Black Sabbath | Ludwig Speed King | [Markdown](https://metalforge.io/llms/pedals/setups/bill-ward.md) |
+| [Bill Ward](https://metalforge.io/pedals/setups/bill-ward) | ex-Black Sabbath | Ludwig Speed King | [Markdown](https://metalforge.io/llms/pedals/setups/bill-ward.md) |
 | [Blake Richardson](https://metalforge.io/pedals/setups/blake-richardson) | Between the Buried and Me | Tama Iron Cobra Power Glide | [Markdown](https://metalforge.io/llms/pedals/setups/blake-richardson.md) |
-| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
+| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | ex-Lamb of God / Firstborne | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
 | [Chris Turner](https://metalforge.io/pedals/setups/chris-turner) | Oceans Ate Alaska | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/chris-turner.md) |
 | [Daniel Erlandsson](https://metalforge.io/pedals/setups/daniel-erlandsson) | Arch Enemy | Pearl Eliminator Double Bass Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/daniel-erlandsson.md) |
 | [Daray](https://metalforge.io/pedals/setups/daray) | Dimmu Borgir / Vader | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/daray.md) |
-| [Dave Lombardo](https://metalforge.io/pedals/setups/dave-lombardo) | Slayer | Tama Iron Cobra 900 | [Markdown](https://metalforge.io/llms/pedals/setups/dave-lombardo.md) |
+| [Dave Lombardo](https://metalforge.io/pedals/setups/dave-lombardo) | ex-Slayer / Dead Cross / Mr. Bungle | Tama Iron Cobra 900 | [Markdown](https://metalforge.io/llms/pedals/setups/dave-lombardo.md) |
 | [Derek Roddy](https://metalforge.io/pedals/setups/derek-roddy) | Hate Eternal / Nile | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/derek-roddy.md) |
 | [Dirk Verbeuren](https://metalforge.io/pedals/setups/dirk-verbeuren) | Megadeth | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/dirk-verbeuren.md) |
 | [Eloy Casagrande](https://metalforge.io/pedals/setups/eloy-casagrande) | Slipknot | Tama Iron Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/eloy-casagrande.md) |
 | [Flo Mounier](https://metalforge.io/pedals/setups/flo-mounier) | Cryptopsy | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/flo-mounier.md) |
 | [Frost](https://metalforge.io/pedals/setups/frost) | Satyricon / 1349 | Tama Iron Cobra Power Glide | [Markdown](https://metalforge.io/llms/pedals/setups/frost.md) |
 | [Gavin Harrison](https://metalforge.io/pedals/setups/gavin-harrison) | Porcupine Tree / King Crimson | Sonor Perfect Balance | [Markdown](https://metalforge.io/llms/pedals/setups/gavin-harrison.md) |
-| [Gene Hoglan](https://metalforge.io/pedals/setups/gene-hoglan) | Death / Testament / Dethklok | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/gene-hoglan.md) |
+| [Gene Hoglan](https://metalforge.io/pedals/setups/gene-hoglan) | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/gene-hoglan.md) |
 | [George Kollias](https://metalforge.io/pedals/setups/george-kollias) | Nile | Pearl Demon XR | [Markdown](https://metalforge.io/llms/pedals/setups/george-kollias.md) |
 | [Hannes Grossmann](https://metalforge.io/pedals/setups/hannes-grossmann) | Obscura / ex-Necrophagist / Alkaloid | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/hannes-grossmann.md) |
 | [Hellhammer](https://metalforge.io/pedals/setups/hellhammer) | Mayhem | Axis | [Markdown](https://metalforge.io/llms/pedals/setups/hellhammer.md) |
 | [Igor Cavalera](https://metalforge.io/pedals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Tama Iron Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/igor-cavalera.md) |
 | [Inferno](https://metalforge.io/pedals/setups/inferno) | Behemoth | Monolit Czarcie Kopyto | [Markdown](https://metalforge.io/llms/pedals/setups/inferno.md) |
 | [Jaska Raatikainen](https://metalforge.io/pedals/setups/jaska-raatikainen) | Children of Bodom | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/jaska-raatikainen.md) |
-| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | Shadows Fall / Overkill / Category 7 | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
+| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
 | [Jay Weinberg](https://metalforge.io/pedals/setups/jay-weinberg) | ex-Slipknot / Suicidal Tendencies | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/jay-weinberg.md) |
 | [Jocke Wallgren](https://metalforge.io/pedals/setups/jocke-wallgren) | Amon Amarth | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/jocke-wallgren.md) |
 | [Joey Jordison](https://metalforge.io/pedals/setups/joey-jordison) | Slipknot | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/joey-jordison.md) |
 | [John Otto](https://metalforge.io/pedals/setups/john-otto) | Limp Bizkit | Gibraltar Professional Series | [Markdown](https://metalforge.io/llms/pedals/setups/john-otto.md) |
-| [Jon Dette](https://metalforge.io/pedals/setups/jon-dette) | Slayer | DW 9000 or Tama Iron Cobra Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/jon-dette.md) |
+| [Jon Dette](https://metalforge.io/pedals/setups/jon-dette) | ex-Slayer | DW 9000 or Tama Iron Cobra Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/jon-dette.md) |
 | [Kevin Talley](https://metalforge.io/pedals/setups/kevin-talley) | Dying Fetus / Misery Index / Six Feet Under | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/kevin-talley.md) |
 | [Lars Ulrich](https://metalforge.io/pedals/setups/lars-ulrich) | Metallica | Tama Iron Cobra 900 Power Glide | [Markdown](https://metalforge.io/llms/pedals/setups/lars-ulrich.md) |
 | [Mario Duplantier](https://metalforge.io/pedals/setups/mario-duplantier) | Gojira | Tama Iron Cobra 900 Power Glide | [Markdown](https://metalforge.io/llms/pedals/setups/mario-duplantier.md) |
@@ -109,10 +109,10 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Navene Koperweis](https://metalforge.io/pedals/setups/navene-koperweis) | Entheos / ex-Animals as Leaders | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/navene-koperweis.md) |
 | [Nick Menza](https://metalforge.io/pedals/setups/nick-menza) | Megadeth | Tama Iron Cobra Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/nick-menza.md) |
 | [Nicko McBrain](https://metalforge.io/pedals/setups/nicko-mcbrain) | Iron Maiden | DW 5000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/nicko-mcbrain.md) |
-| [Paul Bostaph](https://metalforge.io/pedals/setups/paul-bostaph) | Slayer | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/paul-bostaph.md) |
+| [Paul Bostaph](https://metalforge.io/pedals/setups/paul-bostaph) | ex-Slayer / Testament | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/paul-bostaph.md) |
 | [Paul Mazurkiewicz](https://metalforge.io/pedals/setups/paul-mazurkiewicz) | Cannibal Corpse | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/paul-mazurkiewicz.md) |
 | [Raymond Herrera](https://metalforge.io/pedals/setups/raymond-herrera) | Fear Factory / Arkaea / Brujeria | DW 5000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/raymond-herrera.md) |
-| [Richard Christy](https://metalforge.io/pedals/setups/richard-christy) | Death / Iced Earth | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/richard-christy.md) |
+| [Richard Christy](https://metalforge.io/pedals/setups/richard-christy) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/richard-christy.md) |
 | [Ryan Van Poederooyen](https://metalforge.io/pedals/setups/ryan-van-poederooyen) | Devin Townsend Project | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/ryan-van-poederooyen.md) |
 | [Scott Travis](https://metalforge.io/pedals/setups/scott-travis) | Judas Priest | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/scott-travis.md) |
 | [Sean Reinert](https://metalforge.io/pedals/setups/sean-reinert) | Death / Cynic | DW 9000 Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/sean-reinert.md) |
@@ -127,4 +127,4 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 - [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-12-01 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*

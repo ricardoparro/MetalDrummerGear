@@ -30,4 +30,4 @@ Source: [Gibraltar Hardware — Wikipedia](https://en.wikipedia.org/wiki/Gibralt
 
 ---
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

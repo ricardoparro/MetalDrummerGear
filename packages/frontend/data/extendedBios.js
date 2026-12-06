@@ -959,7 +959,7 @@ Starting drums at age 7 and joining Sepultura at just 20, Casagrande represented
     bands: [
       { slug: 'dream-theater', period: '1985-2010, 2023-present', role: 'Drummer, co-founder' },
       { slug: 'winery-dogs', period: '2012-present', role: 'Drummer' },
-      { slug: 'sons-of-apollo', period: '2017-present', role: 'Drummer' }
+      { slug: 'sons-of-apollo', period: '2017-2023', role: 'Drummer' }
     ],
     metaTitle: 'Mike Portnoy Drum Set & Kit Gear — Dream Theater Drummer | MetalForge',
     metaDescription: 'Mike Portnoy drum set and drum kit breakdown: Tama Starclassic Maple + Bubinga "Dream Monster" shells, cymbals, and hardware behind the Dream Theater co-founder\'s 30+ year progressive metal career. Complete gear guide and biography.',

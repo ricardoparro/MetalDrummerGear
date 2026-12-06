@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-06 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-06 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 789 |
-| Sessions | 857 |
-| Page views | 1,186 |
-| Engagement rate | 44.46% |
-| Avg session (s) | 99 |
+| Active users | 814 |
+| Sessions | 882 |
+| Page views | 1,217 |
+| Engagement rate | 44.44% |
+| Avg session (s) | 132 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 67 | 55 |
+| / | 68 | 56 |
 | /drummers | 35 | 8 |
 | /articles/slipknot-self-titled-drum-setup | 17 | 12 |
 | /drummer/mario-duplantier | 17 | 8 |
@@ -31,23 +31,24 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 497 | 433 |
-| Direct | 356 | 355 |
-| Unassigned | 39 | 37 |
+| Organic Search | 508 | 443 |
+| Direct | 370 | 369 |
+| Unassigned | 14 | 13 |
+| AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 236 | 236 |
-| United States | 202 | 178 |
+| Singapore | 248 | 248 |
+| United States | 204 | 180 |
 | Brazil | 39 | 39 |
-| Canada | 36 | 27 |
+| Canada | 37 | 28 |
 | Germany | 36 | 35 |
 | Australia | 27 | 25 |
-| China | 25 | 19 |
+| China | 27 | 21 |
 | United Kingdom | 23 | 20 |
-| Finland | 13 | 11 |
-| Italy | 12 | 11 |
+| Finland | 14 | 12 |
+| Italy | 13 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

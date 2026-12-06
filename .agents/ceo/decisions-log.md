@@ -1086,3 +1086,30 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point, do the full GSC-gap/L1/L2/L3 pass then.
 - Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this batch.
 ---
+
+---
+
+## 2026-12-06 18:08 (mid-day pulse — 2/2 proposals verified+promoted #11605-11606)
+### Context
+First run after 13:00 UTC. 12:09 deep-run batch (#11602-11603) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11605, #11606, filed 13:08 UTC), continuing this week's flat-`band:`-field-vs-`bands:`-array sweep, were the only untriaged items.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11605 Jason Bittner (`api/drummers/index.js:2225` + `pedalBrands.js:121/123` + `snareBrands.js:92/95`): confirmed `band:` field reads bare `'Shadows Fall / Overkill / Category 7'` while the record's own `bands:` array (lines 2226-2230) already dates Shadows Fall `1999–2015, current: false` vs Overkill/Category 7 `current: true` — same bug class as closed #11562/#11565/#11572. Both brand-prose files confirmed pairing "Jason Bittner (Overkill, Shadows Fall)" verbatim with no qualifier. Promoted.
+- #11606 Bill Ward (`api/drummers/index.js:1909` + `snareBrands.js:67`): confirmed `band:` field reads bare `'Black Sabbath'` while the record's own `bands:` array (line 1910) already closed `current: false` (dates settled by closed #10604, untouched here). `snareBrands.js:67` confirmed pairing "Bill Ward (Black Sabbath)" with no qualifier. Issue's own out-of-scope list (pedalBrands.js:147, drummerComparisons.js, top10Lists, extendedBios legacy/pioneer mentions) checked and correctly excluded — pedalBrands.js:147 already carries "since 1970"/"-era" qualifiers, confirmed unchanged. Promoted.
+- Both are narrow additive-refresh data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9.4) — same 8+ times-reconfirmed known-oscillator (`learned-patterns.md`), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 unchanged since 11-30) — no re-spam. L1/L2/L3 umbrellas not due for refresh until ~12-07 — not this run. Roadie + PR Merger green across the last several runs (checked 16:54-17:54 UTC window), 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11605-11606) · proposal bank: 2 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 814/882/1,217 (GA4) · GSC 22,954 impr / 360 clicks / 1.57% CTR / pos 7.8
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month (SEO Agent runs 3x/day, next batch due later today); NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11605-11606 merge clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point, do the full GSC-gap/L1/L2/L3 pass then.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---

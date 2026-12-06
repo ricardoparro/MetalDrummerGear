@@ -19,7 +19,7 @@
 | Drummer | Band | Snare |
 |---------|------|-------|
 | [Hannes Grossmann](https://metalforge.io/llms/drummers/hannes-grossmann.md) | Obscura / ex-Necrophagist / Alkaloid | DW Collectors 14x5.5" Maple |
-| [Martin Axenrot](https://metalforge.io/llms/drummers/martin-axenrot.md) | Opeth | DW Custom maple/gum shells 14x5.75" |
+| [Martin Axenrot](https://metalforge.io/llms/drummers/martin-axenrot.md) | ex-Opeth / Bloodbath | DW Custom maple/gum shells 14x5.75" |
 | [Matt Garstka](https://metalforge.io/llms/drummers/matt-garstka.md) | Animals as Leaders | DW Collector's Series Purpleheart |
 | [Navene Koperweis](https://metalforge.io/llms/drummers/navene-koperweis.md) | Entheos / ex-Animals as Leaders | DW Performance 14x6.5" Steel |
 | [Sean Reinert](https://metalforge.io/llms/drummers/sean-reinert.md) | Death / Cynic | DW Collector's Series Maple Shell |
@@ -63,4 +63,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides DW, see:
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

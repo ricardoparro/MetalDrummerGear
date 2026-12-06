@@ -36,4 +36,4 @@ Source: [Ludwig Drums — About](https://www.ludwig-drums.com/en-us/ludwig/about
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # What Pedals Does Richard Christy Use? Full Setup
 
-**Band:** Death / Iced Earth | **Configuration:** double | **Drive Type:** direct
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned | **Configuration:** double | **Drive Type:** direct
 
 ---
 
@@ -38,4 +38,4 @@ A: Richard Christy plays an Axis A Longboard double pedal (direct-drive).
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

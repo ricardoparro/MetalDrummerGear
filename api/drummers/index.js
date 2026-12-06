@@ -2222,7 +2222,7 @@ const drummers = [
   {
     id: 37,
     name: 'Jason Bittner',
-    band: 'Shadows Fall / Overkill / Category 7',
+    band: 'ex-Shadows Fall / Overkill / Category 7',
     bands: [
       { name: 'Overkill', period: '2017–present', current: true },
       { name: 'Shadows Fall', period: '1999–2015', current: false },

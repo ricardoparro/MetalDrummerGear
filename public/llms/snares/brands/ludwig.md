@@ -60,4 +60,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Ludwig, see
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

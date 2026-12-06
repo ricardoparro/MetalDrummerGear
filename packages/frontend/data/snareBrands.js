@@ -89,10 +89,10 @@ export const SNARE_BRANDS = [
     founded: '1989, Taiwan',
     parent: 'KHS Musical Instruments',
     positioning:
-      "Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill, Shadows Fall).",
+      "Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill; ex-Shadows Fall).",
     notableLines: [
       { name: 'Chris Adler Signature', description: 'A walnut/maple hybrid-shell snare co-designed with Chris Adler (Lamb of God).' },
-      { name: 'Black Panther', description: "Mapex's brass-shell metal snare line, verified on the roster through Jason Bittner (Overkill, Shadows Fall)." },
+      { name: 'Black Panther', description: "Mapex's brass-shell metal snare line, verified on the roster through Jason Bittner (Overkill; ex-Shadows Fall)." },
     ],
     source: { label: 'Mapex — History', url: 'https://www.mapexdrums.com/history' },
   },

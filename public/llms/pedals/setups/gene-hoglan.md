@@ -1,6 +1,6 @@
 # What Pedals Does Gene Hoglan Use? Full Setup
 
-**Band:** Death / Testament / Dethklok | **Configuration:** double | **Drive Type:** direct
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel | **Configuration:** double | **Drive Type:** direct
 
 ---
 
@@ -38,4 +38,4 @@ A: Gene Hoglan plays a Pearl Demon Drive double pedal (direct-drive).
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

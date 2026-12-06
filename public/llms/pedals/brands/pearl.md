@@ -21,14 +21,14 @@
 |---------|------|-------|------------|
 | [Daniel Erlandsson](https://metalforge.io/pedals/setups/daniel-erlandsson) | Arch Enemy | Pearl Eliminator Double Bass Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/daniel-erlandsson.md) |
 | [Daray](https://metalforge.io/pedals/setups/daray) | Dimmu Borgir / Vader | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/daray.md) |
-| [Gene Hoglan](https://metalforge.io/pedals/setups/gene-hoglan) | Death / Testament / Dethklok | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/gene-hoglan.md) |
+| [Gene Hoglan](https://metalforge.io/pedals/setups/gene-hoglan) | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/gene-hoglan.md) |
 | [George Kollias](https://metalforge.io/pedals/setups/george-kollias) | Nile | Pearl Demon XR | [Markdown](https://metalforge.io/llms/pedals/setups/george-kollias.md) |
 | [Jaska Raatikainen](https://metalforge.io/pedals/setups/jaska-raatikainen) | Children of Bodom | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/jaska-raatikainen.md) |
 | [Jocke Wallgren](https://metalforge.io/pedals/setups/jocke-wallgren) | Amon Amarth | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/jocke-wallgren.md) |
 | [Joey Jordison](https://metalforge.io/pedals/setups/joey-jordison) | Slipknot | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/joey-jordison.md) |
 | [Kevin Talley](https://metalforge.io/pedals/setups/kevin-talley) | Dying Fetus / Misery Index / Six Feet Under | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/kevin-talley.md) |
 | [Mike Mangini](https://metalforge.io/pedals/setups/mike-mangini) | Godsmack (2026-present); Dream Theater (2010-2023) | Pearl Eliminator Redline | [Markdown](https://metalforge.io/llms/pedals/setups/mike-mangini.md) |
-| [Paul Bostaph](https://metalforge.io/pedals/setups/paul-bostaph) | Slayer | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/paul-bostaph.md) |
+| [Paul Bostaph](https://metalforge.io/pedals/setups/paul-bostaph) | ex-Slayer / Testament | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/paul-bostaph.md) |
 | [Paul Mazurkiewicz](https://metalforge.io/pedals/setups/paul-mazurkiewicz) | Cannibal Corpse | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/paul-mazurkiewicz.md) |
 | [Ryan Van Poederooyen](https://metalforge.io/pedals/setups/ryan-van-poederooyen) | Devin Townsend Project | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/ryan-van-poederooyen.md) |
 
@@ -49,4 +49,4 @@ Source: [Pearl Drums — Wikipedia (company history)](https://en.wikipedia.org/w
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

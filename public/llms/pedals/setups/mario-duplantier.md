@@ -38,4 +38,4 @@ A: Mario Duplantier plays Tama Iron Cobra 900 Power Glide single pedals (x2) (ch
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

@@ -338,7 +338,7 @@ export const techniques = {
       { name: 'Brann Dailor', slug: 'brann-dailor', band: 'Mastodon', note: 'Progressive odd-time fills' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Modern prog-metal odd time innovator' },
       { name: 'Tomas Haake', slug: 'tomas-haake', band: 'Meshuggah', note: 'Odd groupings over 4/4 foundation' },
-      { name: 'Chris Adler', slug: 'chris-adler', band: 'Lamb of God', note: 'Groove metal in complex meters' },
+      { name: 'Chris Adler', slug: 'chris-adler', band: 'Ex-Lamb of God', note: 'Groove metal in complex meters' },
     ],
     gearRecommendations: {
       electronics: [
@@ -507,7 +507,7 @@ export const techniques = {
     ],
     masters: [
       { name: 'Vinnie Paul', slug: 'vinnie-paul', band: 'Pantera', note: 'The godfather of groove metal' },
-      { name: 'Chris Adler', slug: 'chris-adler', band: 'Lamb of God', note: 'Technical groove pioneer' },
+      { name: 'Chris Adler', slug: 'chris-adler', band: 'Ex-Lamb of God', note: 'Technical groove pioneer' },
       { name: 'Mario Duplantier', slug: 'mario-duplantier', band: 'Gojira', note: 'Heavy groove with environmental themes' },
       { name: 'Eloy Casagrande', slug: 'eloy-casagrande', band: 'Slipknot', note: 'Modern groove metal excellence' },
       { name: 'Matt Halpern', slug: 'matt-halpern', band: 'Periphery', note: 'Djent-style progressive groove' },

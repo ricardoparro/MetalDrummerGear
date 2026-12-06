@@ -1034,3 +1034,30 @@ GSC content-gap table: 0 qualifying rows this run — `joey jordison drum kit`/`
 
 ---
 
+## 2026-12-06 06:12 (cheap pulse — 1/1 proposal verified+promoted #11592)
+### Context
+Pre-07:00 cheap pulse. 00:20 batch (#11584-11591) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 1 fresh proposal (#11592, filed 01:06 UTC), continuing this week's stale-current-band-framing sweep into `soundLikeGuides.js`, was the only untriaged item.
+
+### Actions taken
+Live-verified #11592 directly against `soundLikeGuides.js` and root `bands.js` before promoting:
+- `how-to-sound-like-shannon-larkin` (line 8099): `band: 'Godsmack'` bare, plus description (line 8103) and full intro block (lines 8112-8119) present-tense framing with zero mention of his 2024 retirement — confirmed `bands.js:2635-2656` already frames Godsmack as "two-decade run" (past). Same bug class as closed #11529/#11577 this week, unswept in this file.
+- `how-to-sound-like-chris-adler` (line 2302): `band: 'Lamb of God'` bare, description (line 2306) says "the power behind Lamb of God's crushing sound" present-tense — confirmed `bands.js:1344-1350` already frames Lamb of God as "founding drummer Chris Adler and successor Art Cruz" (past). Intro paragraph (lines 2314-2320) already correctly dated 1994-2019 — only `band` field + description need the fix, matching the issue's own scope.
+- Both are data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant. Promoted.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9.4) — cross-checked `learned-patterns.md` (lines 99/185/242/254/262/286/298), an 8+ times-reconfirmed known-oscillator with dedicated fixes already shipped; holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (13 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 unchanged since 11-30) — no re-spam. 20 `hold`-labeled ai-fix issues (roster/bands-expansion splits from the NEW-PAGE FREEZE, July-dated) unchanged — correctly parked, not counted in eligible backlog.
+
+### State delta
+- Backlog: 0 → 1 eligible ai-fix (#11592) · proposal bank: 1 fresh → 0 (excl. 13 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 766/832/1,156 (GA4) · GSC 22,954 impr / 360 clicks / 1.57% CTR / pos 7.8
+
+### Quota check
+1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month (SEO Agent runs 3x/day, next batch due later today), not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11592 merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+- First run after 07:00 UTC is today's daily deep run — full metrics review, GSC-gap analysis, L1/L2/L3 close-the-loop pass.
+---
+
+---
+

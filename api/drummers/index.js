@@ -1906,7 +1906,7 @@ const drummers = [
   {
     id: 30,
     name: 'Bill Ward',
-    band: 'Black Sabbath',
+    band: 'ex-Black Sabbath',
     bands: [
       { name: 'Black Sabbath', period: '1968-1980, 1983-1984, 1997-1998, 2011-2012', current: false }
     ],

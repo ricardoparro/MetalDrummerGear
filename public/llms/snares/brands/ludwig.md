@@ -12,14 +12,14 @@
 ## Notable Models for Metal Drummers
 
 - **Black Beauty:** A brass-shell snare prized for a crisp yet warm tone — the verified-roster model played by Art Cruz (Lamb of God).
-- **Supraphonic:** An aluminium-shell snare (LM402) built for a bright, articulate tone — the verified-roster model played by Bill Ward (Black Sabbath).
+- **Supraphonic:** An aluminium-shell snare (LM402) built for a bright, articulate tone — the verified-roster model played by Bill Ward (ex-Black Sabbath).
 
 ## Confirmed Metal Drummers (2)
 
 | Drummer | Band | Snare |
 |---------|------|-------|
 | [Art Cruz](https://metalforge.io/llms/drummers/art-cruz.md) | Lamb of God | Ludwig 14x6.5" Black Beauty |
-| [Bill Ward](https://metalforge.io/llms/drummers/bill-ward.md) | Black Sabbath | Ludwig Supraphonic 14x6.5" LM402 |
+| [Bill Ward](https://metalforge.io/llms/drummers/bill-ward.md) | ex-Black Sabbath | Ludwig Supraphonic 14x6.5" LM402 |
 
 These 2 entries are pulled directly from MetalForge's verified snares database, parsed from each drummer's roster gear record — never guessed from a photo or a forum post.
 
@@ -60,4 +60,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Ludwig, see
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

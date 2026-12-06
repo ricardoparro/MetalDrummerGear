@@ -1,6 +1,6 @@
 # What Pedals Does Chris Adler Use? Full Setup
 
-**Band:** Lamb of God | **Configuration:** double | **Drive Type:** direct
+**Band:** ex-Lamb of God / Firstborne | **Configuration:** double | **Drive Type:** direct
 
 ---
 
@@ -38,4 +38,4 @@ A: Chris Adler plays a Trick Pro 1-V double pedal (direct-drive).
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

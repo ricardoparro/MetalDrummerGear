@@ -1,6 +1,6 @@
 # What Pedals Does Jon Dette Use? Full Setup
 
-**Band:** Slayer | **Configuration:** double | **Drive Type:** unknown
+**Band:** ex-Slayer | **Configuration:** double | **Drive Type:** unknown
 
 ---
 
@@ -37,4 +37,4 @@ A: Jon Dette plays a DW 9000 or Tama Iron Cobra Double Pedal.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

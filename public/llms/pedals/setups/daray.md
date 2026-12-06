@@ -37,4 +37,4 @@ A: Daray plays a Pearl Demon Drive double pedal.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

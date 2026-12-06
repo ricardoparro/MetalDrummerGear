@@ -1,6 +1,6 @@
 # What Pedals Does Bill Ward Use? Full Setup
 
-**Band:** Black Sabbath | **Configuration:** single | **Drive Type:** unknown
+**Band:** ex-Black Sabbath | **Configuration:** single | **Drive Type:** unknown
 
 ---
 
@@ -37,4 +37,4 @@ A: Bill Ward plays a Ludwig Speed King single pedal.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*

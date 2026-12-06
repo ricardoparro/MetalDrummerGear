@@ -732,7 +732,7 @@ export const techniques = {
       { name: 'Drag (Ruff)', description: 'Two grace notes before the main stroke, adding rhythmic texture' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Drum corps background makes him the most rudiment-centric player in progressive metal' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Drum corps background makes him the most rudiment-centric player in progressive metal' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Applies rudimental sticking to displaced and polymetric grooves' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Builds linear fills and independence exercises from rudiment vocabulary' },
     ],
@@ -892,7 +892,7 @@ export const techniques = {
       { name: 'Moeller-Assisted Blast Beat', description: 'Whip motion applied to single-stroke blast patterns for endurance over raw top speed' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Refined traditional Moeller principles into a biomechanical system for sustained speed without injury' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Refined traditional Moeller principles into a biomechanical system for sustained speed without injury' },
       { name: 'Inferno', slug: 'inferno', band: 'Behemoth', note: 'Moeller-influenced single-stroke blast beats built for endurance across full live sets' },
       { name: 'Frost', slug: 'frost', band: 'Satyricon/1349', note: 'Ankle-driven, Moeller-adjacent double-kick technique sustains blast velocity without leg fatigue' },
     ],
@@ -996,7 +996,7 @@ export const techniques = {
       { name: 'Buzz Roll Fill', description: 'A short buzz roll used to fill a beat or half-beat, common in doom and sludge for tension before a riff hit' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Drum corps background gives him the multiple-bounce roll control that underlies his rudiment-centric playing' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Drum corps background gives him the multiple-bounce roll control that underlies his rudiment-centric playing' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Applies rudimental roll discipline to the dynamic control that defines his playing' },
     ],
     gearRecommendations: {
@@ -1047,7 +1047,7 @@ export const techniques = {
     ],
     masters: [
       { name: 'Martin Lopez', slug: 'martin-lopez', band: 'Opeth / Soen', note: 'Weaves flam accents through his ghost-note-dense, jazz-influenced progressive metal grooves' },
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents' },
     ],
     gearRecommendations: {
       sticks: [
@@ -1099,7 +1099,7 @@ export const techniques = {
     masters: [
       { name: 'Pete Sandoval', slug: 'pete-sandoval', band: 'Morbid Angel', note: 'Built the pioneering "hyper blast" on relentless single-stroke alternation between hands and feet' },
       { name: 'George Kollias', slug: 'george-kollias', band: 'Nile', note: 'Sustains single-stroke-based blast patterns past 280 BPM through rudimental evenness and endurance' },
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis' },
     ],
     gearRecommendations: {
       sticks: [
@@ -1150,7 +1150,7 @@ export const techniques = {
       { name: 'Linear Paradiddle', description: 'Paradiddle sticking split between hands and feet so no limb repeats consecutively' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Uses paradiddle-based sticking as a building block for intricate fills and odd-time patterns' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Uses paradiddle-based sticking as a building block for intricate fills and odd-time patterns' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Builds rudiment-derived linear patterns from paradiddle-family stickings split across hands and feet' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Applies paradiddle-based accent groupings to displaced and polymetric grooves' },
     ],
@@ -1203,7 +1203,7 @@ export const techniques = {
       { name: 'Linear Paradiddle-Diddle', description: 'The six-note sticking split between hands and feet so no limb repeats consecutively' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Uses the paradiddle-diddle\'s rolling doubles to add legato movement inside displaced, polymetric grooves' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Splits the paradiddle-diddle\'s six notes between hands and feet for jazz-influenced progressive metal fills' },
     ],
@@ -1256,7 +1256,7 @@ export const techniques = {
       { name: 'Double Stroke to Buzz Roll', description: 'Progressively adding bounce pressure to turn controlled doubles into a multiple-bounce buzz roll' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Applies rudimental roll discipline underlying the double stroke roll to dynamic, ghost-note-dense phrasing' },
     ],
     gearRecommendations: {
@@ -1307,7 +1307,7 @@ export const techniques = {
       { name: 'Accented Fill Five Stroke Roll', description: 'The roll applied across snare and toms as a compact fill that resolves back into the groove' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Uses five-stroke-roll figures as compact punctuation inside rapid, technically dense fills' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Uses five-stroke-roll figures as compact punctuation inside rapid, technically dense fills' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Applies measured-roll discipline to phrasing that resolves against displaced, polymetric grooves' },
       { name: 'Thomas Lang', slug: null, band: 'Various', note: 'Treats the five stroke roll as a foundational block for extended, high-speed roll combinations' },
     ],
@@ -1360,7 +1360,7 @@ export const techniques = {
       { name: 'Extended Fill Seven Stroke Roll', description: 'The roll spread across snare and toms as a longer fill that still resolves precisely on the downbeat' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps' },
       { name: 'Thomas Lang', slug: null, band: 'Various', note: 'Builds the seven stroke roll into extended, high-speed roll combinations as a longer counterpart to the five stroke roll' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Draws on seven-stroke measured-roll phrasing inside displaced and polymetric grooves' },
     ],
@@ -1413,7 +1413,7 @@ export const techniques = {
       { name: 'Lesson 25', description: 'A classic drum-corps exercise built almost entirely from single drag taps, used to build drag speed and consistency' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density' },
       { name: 'Gavin Harrison', slug: 'gavin-harrison', band: 'Porcupine Tree / King Crimson', note: 'Uses drag-style ornamentation to add subtle texture around dynamic, ghost-note-dense phrasing' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Draws on drag and rudiment-derived ornaments when constructing linear, jazz-influenced fills' },
     ],
@@ -1466,7 +1466,7 @@ export const techniques = {
       { name: 'Flam Tap into Flammed Paradiddle', description: 'Transitioning flam tap phrasing directly into a flammed paradiddle for extended flam-based vocabulary' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Applies flam-tap-based phrasing within drum-corps-rooted fills to add weight to specific notes' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Applies flam-tap-based phrasing within drum-corps-rooted fills to add weight to specific notes' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Draws on flam tap and flam-family rudiments when constructing linear, jazz-influenced fills' },
       { name: 'Charlie Benante', slug: 'charlie-benante', band: 'Anthrax', note: 'Carries rudimental flam-based accents from a snare drumming background into powerful thrash fills' },
     ],
@@ -1519,7 +1519,7 @@ export const techniques = {
       { name: 'Linear Double Paradiddle', description: 'The six-note sticking split between hands and feet so no limb repeats consecutively, common in progressive metal fills' },
     ],
     masters: [
-      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Dream Theater', note: 'Uses double-paradiddle-based sticking to build odd-time fills that shift against the underlying pulse' },
+      { name: 'Mike Mangini', slug: 'mike-mangini', band: 'Godsmack', note: 'Uses double-paradiddle-based sticking to build odd-time fills that shift against the underlying pulse' },
       { name: 'Matt Garstka', slug: 'matt-garstka', band: 'Animals as Leaders', note: 'Splits the double paradiddle\'s six notes between hands and feet for jazz-influenced progressive metal fills' },
       { name: 'Danny Carey', slug: 'danny-carey', band: 'Tool', note: 'Builds hypnotic polyrhythmic vocabulary from six-note rudimental cells like the double paradiddle' },
     ],

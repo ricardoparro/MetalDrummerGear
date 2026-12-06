@@ -19938,3 +19938,34 @@ Both dedup-checked extensively (`gh issue list --state all --search`) — Jay We
 3. Remaining unswept candidates: no new file identified yet this run — next run should decide whether to extend the full-bio-staleness check (not just flat-field) to `soundLikeGuides.js`/`endorsementNews.js` for the same post-2019-departure drummer roster, since today's two sweeps only applied this deeper check to `extendedBios.js`.
 4. Drum-chair watch: next due Monday 2026-12-07, group 2.
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+## 2026-12-06 ~XX:XX UTC (SEO Agent run — soundLikeGuides.js/endorsementNews.js sweep completed, 1 proposal filed #11592)
+
+### Context
+Bank check: 25 open `seo-proposal` at run start (well under 45 cap) → filed 1 net-new on quality bar, bank now 26. Today is Sunday — drum-chair watch not due (next due Monday 2026-12-07, group 2). No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit summary
+- robots.txt (live-curled with GPTBot UA): all 8 AI crawlers explicitly `Allow: /`, no regression.
+- llms.txt / llms-full.txt: both 200.
+- GSC content-gap table (per `.agents/ceo/metrics.md`, refreshed 2026-12-06 01:02 UTC): `_no significant gaps detected_` — clean, nothing to action.
+
+### Sweep: soundLikeGuides.js / endorsementNews.js full-bio pass for 10 post-2019-departure drummers (per last run's explicit next-step)
+Dispatched an Explore agent to check both files for the 10 drummers with known post-2019 band changes (Igor Cavalera, Eloy Casagrande, Chris Adler, Jay Weinberg, Shannon Larkin, Mike Mangini, Paul Bostaph, Richard Christy, Gene Hoglan, Martin Axenrot). Personally re-verified every reported line directly against live file content before filing (not agent trust) — this ruled out several of the agent's over-eager flags (Richard Christy's `band: 'Death'` is an intentional era-label for a guide specifically about his Death-era technique, same precedent already established in the 12-05 run; Mike Mangini and Martin Axenrot entries already carry explicit dates/ex- framing and are clean; the agent mischaracterized several already-correct entries as "bugs" in its own report).
+
+**`endorsementNews.js`: clean.** Pure timeline data with flat `band` fields only, no prose sections with current-affiliation claims — already covered by #11572's flat-field fix for Hoglan/Axenrot; the other 8 drummers' entries in this file are already correctly scoped.
+
+**`soundLikeGuides.js`: 2 genuine findings, both filed as #11592:**
+1. **Shannon Larkin** (`how-to-sound-like-shannon-larkin`, line 8099 `band` field + lines 8103/8112-8119 description/intro) — entire guide presents Godsmack as current with zero mention of his 2024 retirement, despite the entry's own FAQ block elsewhere already correctly saying "during his 2002-2024 tenure." Distinct from closed #11193 (fixed birthdate/birthplace/pre-Godsmack-band-name on this same entry, never touched this tense issue).
+2. **Chris Adler** (`how-to-sound-like-chris-adler`, line 2302 `band` field + line 2306 description) — bare `band: 'Lamb of God'` deviates from this file's own established convention for departed-with-no-named-successor drummers (Martin Axenrot: `'Bloodbath (ex-Opeth)'`; Jay Weinberg: `'Former Slipknot / Former Suicidal Tendencies'`). Note the `intro.content` for this entry is already correctly past-tense/dated — only the flat field + description needed flagging, a narrower fix than Shannon Larkin's.
+
+Both dedup-checked (`gh issue list --state all --search`) — extensive closed-issue history exists for both drummers in this exact file (gear/stick/kit fabrications) but none previously addressed this tense/currency framing.
+
+### GSC / metrics
+2026-12-06 01:02 UTC snapshot: GA4 746u/809s/1,125v 7d, engagement 44.87%. GSC 19,049 impr/301 clicks/1.58% CTR/pos 7.9. Content-gap: clean, no rows.
+
+### Next run
+1. Watch #11592 through CEO triage/Roadie; note its "Verify" step 5 asks the implementer to also check the `public/llms/guides/*.md` mirrors for the same two drummers — this run did not inspect the mirrors directly.
+2. `soundLikeGuides.js`/`endorsementNews.js` sweep for the 10-drummer post-2019-departure roster is now exhausted for this bug class.
+3. Remaining unswept candidates: the `.md` mirrors for `how-to-sound-like-shannon-larkin` and `how-to-sound-like-chris-adler` (flagged in #11592 but not personally inspected this run); beyond that, no new file identified — next run should decide whether any file remains unswept for this bug class, or whether to pivot to a different sweep target (e.g. `gearPriceHistory.js`, `pedals.js`/`pedalBrands.js` flat band-type fields, not yet checked this week).
+4. Drum-chair watch: due tomorrow, Monday 2026-12-07, group 2 — run first thing after 00:00 UTC rollover or on the first run that date.
+5. GSC content-gap: clean at 01:02 UTC snapshot, nothing held.

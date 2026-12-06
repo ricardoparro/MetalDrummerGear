@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-05 19:08 UTC · Window: last 12h*
+*Generated 2026-12-06 08:12 UTC · Window: last 12h*
 
 ---
 
@@ -8,27 +8,27 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **22** |
+| Open `ai-fix` issues | **20** |
 | Open `seo-proposal` issues | 19 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 2 |
-| PRs merged in window | **7** |
-| Issues closed in window | 6 |
-| Commits to `main` in window | 11 |
+| Open PRs | 0 |
+| PRs merged in window | **10** |
+| Issues closed in window | 9 |
+| Commits to `main` in window | 14 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **823** |
-| Sessions | 886 |
-| Page views | 1,208 |
-| Engagement rate | 45.71% |
-| GSC impressions | 22,857 |
-| GSC clicks | 346 |
-| GSC CTR | 1.51% |
-| GSC avg position | 7.9 |
+| Active users | **772** |
+| Sessions | 838 |
+| Page views | 1,163 |
+| Engagement rate | 44.63% |
+| GSC impressions | 22,954 |
+| GSC clicks | 360 |
+| GSC CTR | 1.57% |
+| GSC avg position | 7.8 |
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,177 |
-| Est. ad revenue / mo | **~€15.53** |
-| Progress to €1000/mo | 1.6% |
-| Pageviews/mo needed for €1000 | ~333,333 (64× current) |
+| Est. pageviews / mo | ~4,984 |
+| Est. ad revenue / mo | **~€14.95** |
+| Progress to €1000/mo | 1.5% |
+| Pageviews/mo needed for €1000 | ~333,333 (67× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -65,56 +65,60 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 21d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 50d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 20d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 49d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 44 | 44 | 0 |
-| Check Sitemap Drift | 10 | 5 | 3 |
-| Verify YouTube Videos | 10 | 5 | 3 |
-| Verify Data Modules | 10 | 5 | 3 |
-| Perf Budget Gate | 5 | 0 | 3 |
-| Check llms freshness | 5 | 0 | 3 |
-| Roadie (Watcher + Implementer) | 4 | 4 | 0 |
-| Health Check | 3 | 3 | 0 |
-| Loop Watchdog | 2 | 2 | 0 |
-| SEO Agent | 2 | 1 | 0 |
-| CEO Agent | 2 | 2 | 0 |
+| PR Merger | 30 | 26 | 4 |
+| Check Sitemap Drift | 12 | 5 | 7 |
+| Verify YouTube Videos | 12 | 6 | 6 |
+| Verify Data Modules | 12 | 5 | 7 |
+| Check llms freshness | 11 | 0 | 11 |
+| Perf Budget Gate | 7 | 0 | 7 |
+| Check Video SEO | 7 | 0 | 7 |
+| Health Check | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie Night Fleet | 1 | 1 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| SEO Agent | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| CEO Agent | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
 - 2026-12-05 00:19 (cheap pulse — 2/2 proposals verified+promoted #11562-11563)
-- 2026-12-04 12:10 (daily deep run — 8/8 proposals verified+promoted #11539-11546)
-- 2026-12-04 06:12 (cheap pulse — 4/4 proposals verified+promoted #11533-11536)
-- 2026-12-04 00:26 (cheap pulse — 2/2 proposals verified+promoted #11529-11530)
-- 2026-12-04 18:08 (mid-day pulse — 2/2 proposals promoted #11551-11552)
 - 2026-12-05 06:12 (cheap pulse — 2/2 proposals promoted #11565-11566)
+- 2026-12-05 12:10 (cheap pulse — 3/3 proposals verified+promoted #11570-11572)
+- 2026-12-05 18:08 (mid-day pulse — 2/2 proposals verified+promoted #11577-11578)
+- 2026-12-06 00:20 (cheap pulse — 8/8 proposals verified+promoted #11584-11591)
+- 2026-12-06 06:12 (cheap pulse — 1/1 proposal verified+promoted #11592)
 
-## 📦 Shipped to main (7)
+## 📦 Shipped to main (10)
 
-- #11581 fix: #11572 SEO: flat 'band:' metadata field stale for Gene Hoglan + Martin Axenrot across endorsementNews.js and soundLikeGuides.js (4 one-line fixes)
-- #11580 fix: #11571 SEO: extendedBios.js Gene Hoglan — bands array omits Dark Angel 2013 rejoin (his current band), metaDescription stale '(Testament) plays'
-- #11579 fix: #11570 SEO: extendedBios.js Martin Axenrot bio presents Opeth as current band — FAQ actively asserts false 'current Opeth drummer' fact
-- #11576 fix: #11569 event: page for Sean Reinert — 7º aniversário de death-anniversary (2027-01-24)
-- #11575 fix: #11566 SEO: genreGearGuides.js wrongly dates Gene Hoglan's Dark Angel return to 2008 (verified: 2013)
-- #11574 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
-- #11573 fix: #11565 SEO: api/drummers/index.js root 'band' field still omits current band for 3 more drummers (#11562 follow-up)
+- #11604 fix: #11592 SEO: soundLikeGuides.js — Shannon Larkin & Chris Adler guides frame departed bands as current (2 guides)
+- #11600 fix: #11590 SEO: public/llms/genres/nu-metal.md frames Shannon Larkin as Godsmack's current drummer — retired 2024
+- #11597 fix: #11587 SEO: techniques.js lists Chris Adler's band as current 'Lamb of God' at 2 locations — departed 2019, no current band documented
+- #11601 fix: #11591 SEO: public/llms/genres/black.md frames Daray as current Vader drummer — departed 2008
+- #11599 fix: #11589 SEO: public/llms/genres/progressive.md frames Mike Mangini as Dream Theater's current drummer (3 locations) — he left in 2023
+- #11598 fix: #11588 SEO: drummerComparisons.js miscounts Jay Weinberg's Slipknot tenure as 'four albums' at 2 entries — verified three
+- #11596 fix: #11586 SEO: techniques.js Gene Hoglan band field 'Death/Testament' at 5 locations self-contradicts the file's own correct 'Death' entry (Testament tenure closed 2022)
+- #11595 fix: #11586 SEO: techniques.js Gene Hoglan band field 'Death/Testament' at 5 locations self-contradicts the file's own correct 'Death' entry (Testament tenure closed 2022)
+- #11593 fix: #11585 SEO: techniques.js lists Mike Mangini's band as 'Dream Theater' at 13 locations — he left in 2023, now Godsmack's touring drummer
+- #11594 fix: #11584 SEO: extendedBios.js Mike Portnoy still frames Sons of Apollo as current band (2017-present vs closed 2017-2023)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 216h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 774h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3084h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3180h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3357h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 229h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 787h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3097h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3193h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3370h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

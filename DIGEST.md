@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-06 08:12 UTC · Window: last 12h*
+*Generated 2026-12-06 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **20** |
+| Open `ai-fix` issues | **22** |
 | Open `seo-proposal` issues | 19 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **10** |
-| Issues closed in window | 9 |
-| Commits to `main` in window | 14 |
+| Open PRs | 2 |
+| PRs merged in window | **3** |
+| Issues closed in window | 3 |
+| Commits to `main` in window | 7 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **772** |
-| Sessions | 838 |
-| Page views | 1,163 |
-| Engagement rate | 44.63% |
+| Active users | **820** |
+| Sessions | 887 |
+| Page views | 1,223 |
+| Engagement rate | 44.42% |
 | GSC impressions | 22,954 |
 | GSC clicks | 360 |
 | GSC CTR | 1.57% |
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,984 |
-| Est. ad revenue / mo | **~€14.95** |
-| Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (67× current) |
+| Est. pageviews / mo | ~5,241 |
+| Est. ad revenue / mo | **~€15.72** |
+| Progress to €1000/mo | 1.6% |
+| Pageviews/mo needed for €1000 | ~333,333 (64× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -72,21 +72,21 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 30 | 26 | 4 |
-| Check Sitemap Drift | 12 | 5 | 7 |
-| Verify YouTube Videos | 12 | 6 | 6 |
-| Verify Data Modules | 12 | 5 | 7 |
-| Check llms freshness | 11 | 0 | 11 |
-| Perf Budget Gate | 7 | 0 | 7 |
-| Check Video SEO | 7 | 0 | 7 |
-| Health Check | 2 | 2 | 0 |
-| Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
-| Loop Watchdog | 1 | 1 | 0 |
-| SEO Agent | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| CEO Agent | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| PR Merger | 51 | 51 | 0 |
+| Check Sitemap Drift | 6 | 3 | 1 |
+| Verify YouTube Videos | 6 | 3 | 1 |
+| Verify Data Modules | 6 | 3 | 1 |
+| Check llms freshness | 5 | 0 | 3 |
+| Roadie (Watcher + Implementer) | 5 | 5 | 0 |
+| Verify API Modules | 4 | 2 | 0 |
+| Health Check | 4 | 4 | 0 |
+| Perf Budget Gate | 3 | 0 | 1 |
+| Daily Digest | 2 | 1 | 0 |
+| Loop Watchdog | 2 | 2 | 0 |
+| SEO Agent | 2 | 1 | 0 |
+| CEO Agent | 2 | 2 | 0 |
+| Roadie Night Fleet | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -97,28 +97,21 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-06 00:20 (cheap pulse — 8/8 proposals verified+promoted #11584-11591)
 - 2026-12-06 06:12 (cheap pulse — 1/1 proposal verified+promoted #11592)
 
-## 📦 Shipped to main (10)
+## 📦 Shipped to main (3)
 
+- #11608 fix: #11603 SEO: pedalBrands.js + trick.md mirror pair Chris Adler with current 'Lamb of God' (departed 2019)
+- #11607 fix: #11602 SEO: how-to-sound-like-shannon-larkin.md mirror has broken grammar from a wrong-file edit (unrelated #11529 fix)
 - #11604 fix: #11592 SEO: soundLikeGuides.js — Shannon Larkin & Chris Adler guides frame departed bands as current (2 guides)
-- #11600 fix: #11590 SEO: public/llms/genres/nu-metal.md frames Shannon Larkin as Godsmack's current drummer — retired 2024
-- #11597 fix: #11587 SEO: techniques.js lists Chris Adler's band as current 'Lamb of God' at 2 locations — departed 2019, no current band documented
-- #11601 fix: #11591 SEO: public/llms/genres/black.md frames Daray as current Vader drummer — departed 2008
-- #11599 fix: #11589 SEO: public/llms/genres/progressive.md frames Mike Mangini as Dream Theater's current drummer (3 locations) — he left in 2023
-- #11598 fix: #11588 SEO: drummerComparisons.js miscounts Jay Weinberg's Slipknot tenure as 'four albums' at 2 entries — verified three
-- #11596 fix: #11586 SEO: techniques.js Gene Hoglan band field 'Death/Testament' at 5 locations self-contradicts the file's own correct 'Death' entry (Testament tenure closed 2022)
-- #11595 fix: #11586 SEO: techniques.js Gene Hoglan band field 'Death/Testament' at 5 locations self-contradicts the file's own correct 'Death' entry (Testament tenure closed 2022)
-- #11593 fix: #11585 SEO: techniques.js lists Mike Mangini's band as 'Dream Theater' at 13 locations — he left in 2023, now Godsmack's touring drummer
-- #11594 fix: #11584 SEO: extendedBios.js Mike Portnoy still frames Sons of Apollo as current band (2017-present vs closed 2017-2023)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 229h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 787h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3097h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3193h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3370h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 240h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 798h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3108h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3204h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3381h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

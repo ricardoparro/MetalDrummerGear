@@ -92,7 +92,7 @@ export const PEDAL_BRANDS = [
     positioning:
       'Trick is a boutique, CNC-machined pedal maker whose direct-drive Pro1-V and Bigfoot models are built for technically elite players who have outgrown production hardware — a smaller-run, precision-machined alternative to the chain-drive majors, verified on this roster through Art Cruz\'s and Chris Adler\'s Pro1-V.',
     notableLines: [
-      { name: 'Pro1-V', description: 'CNC-machined, direct-drive double pedal — the verified-roster model, used by Art Cruz (Lamb of God) and Chris Adler (Lamb of God).' },
+      { name: 'Pro1-V', description: 'CNC-machined, direct-drive double pedal — the verified-roster model, used by Art Cruz (Lamb of God) and Chris Adler (ex-Lamb of God).' },
       { name: 'Bigfoot', description: "Trick's direct-drive single-pedal model, built with the same CNC-machined precision as the Pro1-V." },
     ],
     source: { label: 'MetalForge — Pedals Guide (verified roster data)', url: `${BASE_URL}/pedals` },

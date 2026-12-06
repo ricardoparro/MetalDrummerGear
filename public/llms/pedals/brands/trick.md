@@ -6,7 +6,7 @@
 
 ## Metal-Relevant Models
 
-- **Pro1-V:** CNC-machined, direct-drive double pedal — the verified-roster model, used by Art Cruz (Lamb of God) and Chris Adler (Lamb of God).
+- **Pro1-V:** CNC-machined, direct-drive double pedal — the verified-roster model, used by Art Cruz (Lamb of God) and Chris Adler (ex-Lamb of God).
 - **Bigfoot:** Trick's direct-drive single-pedal model, built with the same CNC-machined precision as the Pro1-V.
 
 ## Confirmed Metal Drummers (2)
@@ -14,7 +14,7 @@
 | Drummer | Band | Pedal | Setup Page |
 |---------|------|-------|------------|
 | [Art Cruz](https://metalforge.io/pedals/setups/art-cruz) | Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/art-cruz.md) |
-| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
+| [Chris Adler](https://metalforge.io/pedals/setups/chris-adler) | ex-Lamb of God | Trick Pro 1-V | [Markdown](https://metalforge.io/llms/pedals/setups/chris-adler.md) |
 
 Source: [MetalForge — Pedals Guide (verified roster data)](https://metalforge.io/pedals).
 

@@ -1,7 +1,7 @@
-# How to Sound Like Chris Adler — Lamb of God Drum Sound Guide
+# How to Sound Like Chris Adler — ex-Lamb of God Drum Sound Guide
 
 **Drummer:** Chris Adler  
-**Band:** Lamb of God  
+**Band:** ex-Lamb of God  
 **Genre:** Groove Metal / Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-chris-adler
 

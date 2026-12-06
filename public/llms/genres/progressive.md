@@ -11,7 +11,7 @@ Founded in the mid-1980s with influences from prog rock pioneers Rush and Yes, p
 | Mike Portnoy | Dream Theater / Sons of Apollo | Tama Starclassic Maple + Bubinga + Sabian | [/drummer/mike-portnoy](/drummer/mike-portnoy) |
 | Danny Carey | Tool | Sonor SQ2 Heavy Beech + Paiste Signature | [/drummer/danny-carey](/drummer/danny-carey) |
 | Tomas Haake | Meshuggah | Sonor SQ2 + Sabian HHX/AAX | [/drummer/tomas-haake](/drummer/tomas-haake) |
-| Mike Mangini | Dream Theater | Pearl Reference Pure + Sabian | [/drummer/mike-mangini](/drummer/mike-mangini) |
+| Mike Mangini | Godsmack (ex-Dream Theater) | Pearl Reference Pure + Sabian | [/drummer/mike-mangini](/drummer/mike-mangini) |
 | Matt Garstka | Animals as Leaders | DW Collector's Series + Meinl Byzance | [/drummer/matt-garstka](/drummer/matt-garstka) |
 | Brann Dailor | Mastodon | Tama Starclassic + Meinl Byzance | [/drummer/brann-dailor](/drummer/brann-dailor) |
 | Gavin Harrison | Porcupine Tree / King Crimson | Sonor SQ2 + Zildjian K Custom Special Dry | [/drummer/gavin-harrison](/drummer/gavin-harrison) |
@@ -36,7 +36,7 @@ Founded in the mid-1980s with influences from prog rock pioneers Rush and Yes, p
 - **Mike Portnoy**: Tama Starclassic Maple + Bubinga, Sabian cymbals, enormous multi-snare setup; showmanship combined with musicality
 - **Danny Carey**: Sonor SQ2 Heavy Beech, Paiste Signature cymbals, Mandala Drum electronic pads; tribal and jazz influences inform Tool's signature rhythmic approach
 - **Tomas Haake**: Sonor SQ2 Heavy Beech, Sabian HHX/AAX; mathematical precision for Meshuggah's polyrhythmic djent — widely considered one of drumming's most demanding recorded performances
-- **Mike Mangini**: Pearl Reference Pure, Sabian HHX/AAX; holds multiple Guinness World Records for speed; clinical execution for Dream Theater's post-Portnoy era
+- **Mike Mangini**: Pearl Reference Pure, Sabian HHX/AAX; holds multiple Guinness World Records for speed; brought clinical execution to Dream Theater's 2011-2023 post-Portnoy era, now Godsmack's touring drummer
 - **Brann Dailor**: Tama Starclassic Bubinga, Meinl Byzance; melodic, jazz-influenced drumming within Mastodon's sludge/progressive framework
 
 ## FAQ
@@ -45,7 +45,7 @@ Founded in the mid-1980s with influences from prog rock pioneers Rush and Yes, p
 A: Progressive metal drummers need mastery of odd time signatures, polyrhythmic independence between all four limbs, dynamic control from pianissimo to fortissimo, and often sight-reading ability for complex written arrangements. Many have formal music education. The ability to play multiple genres fluently — jazz, funk, rock, classical — is a strong advantage.
 
 **Q: Who is the best progressive metal drummer?**
-A: This is highly subjective. Mike Portnoy (Dream Theater, Sons of Apollo) is frequently cited for his compositional drumming and showmanship. Danny Carey (Tool) brings extraordinary polyrhythmic complexity and tribal influences. Tomas Haake (Meshuggah) pioneered mathematical djent drumming. Mike Mangini holds world speed records. Each represents a different peak of progressive drumming.
+A: This is highly subjective. Mike Portnoy (Dream Theater, Sons of Apollo) is frequently cited for his compositional drumming and showmanship. Danny Carey (Tool) brings extraordinary polyrhythmic complexity and tribal influences. Tomas Haake (Meshuggah) pioneered mathematical djent drumming. Mike Mangini (Dream Theater 2011-2023, now Godsmack) holds world speed records. Each represents a different peak of progressive drumming.
 
 **Q: What drums does Mike Portnoy use?**
 A: Mike Portnoy endorses Tama drums, using a dual Tama Starclassic Maple + Bubinga "Dream Monster" kit with multiple snare drums, an extensive tom setup, and Sabian HHX MAX/AAX MAXX cymbals. He's been a Tama endorser since 1985. His kits are famous for their elaborate size — multiple rides, crashes, and stacks are standard in his setup.

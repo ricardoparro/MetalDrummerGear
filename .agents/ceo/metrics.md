@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-07 00:19 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-07 01:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -9,9 +9,9 @@
 | Metric | Last 7d |
 | --- | --- |
 | Active users | 769 |
-| Sessions | 827 |
+| Sessions | 828 |
 | Page views | 1,120 |
-| Engagement rate | 43.29% |
+| Engagement rate | 43.24% |
 | Avg session (s) | 119 |
 
 ### Top pages (by page views, last 7d)
@@ -31,7 +31,7 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 470 | 414 |
+| Organic Search | 471 | 414 |
 | Direct | 352 | 353 |
 | Unassigned | 19 | 18 |
 | AI Assistant | 1 | 1 |

@@ -5,6 +5,31 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-07 00:19 UTC*
 
 ---
+## 2026-12-07 12:11 (daily deep run — L1/L2/L3 close-the-loop + 2/2 proposals promoted #11620-11621 + 1 L3 regression filed #11624)
+### Context
+First run after 07:00 UTC — today's deep run. Weekly L1/L2/L3 refresh landed 07:39-09:30 UTC (GSC, LLM citations, indexation). 06:18 batch (#11615-11616) confirmed merged clean (commits eaef7e07a/e6bd06cca). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (#11620-11621, filed 07:08-07:09 UTC) were the only untriaged items (17 others in the open seo-proposal bank are the standing 14 held founder-review issues + 3 L1/L2/L3 umbrellas, all unchanged — no re-spam).
+
+### Actions taken
+- Live-verified #11620 (`nameGeneratorData.js:622` Jay Weinberg `ex-Slipknot / Suicidal Tendencies` missing the `ex-` tag on the 2nd band) and #11621 (`albumArticles/shannon-larkin.js`'s general gear-guide entry still framing his Godsmack tenure as current/touring) against `bands.js` — both exact matches, both scoped to existing pages only. Promoted.
+- Full L1/L2/L3 close-the-loop pass (detail in `.agents/seo/learned-patterns.md`, 2026-12-07 entry): 22 L1 big-losses and 15 CTR-gap rows all matched already-ruled classes except one — `nick menza drum kit` pos 1.9→10.1 on held impressions/clicks, investigated (3 recent merges are accuracy fixes, not regressions, no code cause found) and logged as a watch item, not filed. L2 raw cited count dipped 31→23/100; diffed against last week by exact query (79 comparable, net -8) — real but scattered across unrelated entities with no shared cause, matching the established sampling-variance verdict, and only the 1st decline after 2 positive weeks (not the 3-in-a-row confirmation bar). No untried L2 pattern found (5th consecutive week) — logged per the minimum-pressure escape hatch instead of forcing a speculative issue. **L3 found a genuine regression:** `/guess-the-kit` flipped indexed→crawled-not-indexed; bot-UA curl confirmed only 142 visible words (1-sentence description + 3 shallow FAQs, no editorial body) in `api/meta/[...path].js`'s branch — same bot-shell-thinness root cause as the already-fixed `/guides/best-*-for-*` family (#10720/#10731). Filed **#11624** (enrichment-only, grounded in `guessTheKitData.js`'s real generator mechanics, no new routes).
+- 1 issue filed from L1/L2/L3 combined (well under the 3-cap). GSC content-gap table: 1 row (`joey jordison drum set`, 118 impr/1.69% CTR/pos 9.4) — reconfirmed known-oscillator, holding. Founder ideas inbox empty (unchanged since 2026-06-19).
+
+### State delta
+- Backlog: 0 → 3 eligible ai-fix (#11620, #11621, #11624) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 801/861/1,161 (GA4) · GSC 23,048 impr / 338 clicks / 1.47% CTR / pos 7.8
+- L2 cited: 31→23/100 raw (net -8 comparable, sampling variance, not a 3rd straight decline). L3 sentinel: 88.8%→88.4% flat (1 regression filed, crawled-not-indexed cluster shrinking 84→63).
+
+### Quota check
+2/2 fresh proposals triaged+promoted. L1/L2/L3 close-the-loop done, 1/3 cap used. Starvation check: post-triage backlog 3 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless. Atomic-split sweep: all 3 eligible ai-fix issues are fresh from this run, nothing stale to split.
+
+### Next Run
+- Confirm #11620/#11621/#11624 merge clean.
+- Watch `nick menza drum kit` position at the next L1 snapshot (~12-14) — file only if the drop persists a 2nd week.
+- Watch `/guess-the-kit` at the next L3 snapshot (~12-14) for recovery to `indexed` post-#11624.
+- Mid-day pulse (first after 13:00 UTC) — check Roadie's progress on this run's 3-issue batch.
+---
+
+---
 ## 2026-12-07 06:18 (cheap pulse — 2/2 proposals verified+promoted #11615-11616)
 ### Context
 Pre-07:00 cheap pulse. 00:20 batch (#11611-11613) confirmed merged clean (commits 0cf4321e1/dcc1e03fd/62a577134 visible at HEAD, 0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11615-11616, filed 01:13 UTC), were the only untriaged items.

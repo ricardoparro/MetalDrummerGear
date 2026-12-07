@@ -515,7 +515,7 @@ export const DRUMMER_MATCHES = [
   {
     id: 'gene-hoglan',
     name: 'Gene Hoglan',
-    band: 'Death / Testament / Dethklok',
+    band: 'ex-Death / ex-Testament',
     image: '/images/drummers/gene-hoglan.webp',
     traits: ['atomic', 'technical', 'versatile'],
     matchQuote: 'The Atomic Clock chose you!'

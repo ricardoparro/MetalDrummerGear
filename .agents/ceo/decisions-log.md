@@ -5,6 +5,33 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-07 00:19 UTC*
 
 ---
+## 2026-12-07 18:09 (mid-day pulse — 2/2 proposals verified+promoted #11625-11626)
+### Context
+First run after 13:00 UTC. 12:11 deep-run batch (#11620, #11621, #11624) confirmed merged clean (closed 13:24-13:39 UTC, 0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11625-11626, filed 13:13 UTC), continuing this week's stale-current-band/unqualified-tenure sweep, were the only untriaged items.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11625 (`top10Lists.js:3213/3219/3220` + `brands.js:989/1007/1024` Vater entry, + 3 llms mirrors): confirmed all cited lines still pair bare `Jay Weinberg (Slipknot)` present-tense, while `bands.js:269/276` (Slipknot 2014-2023, parted ways Nov 2023) and `bands.js:1010/1025` (Suicidal Tendencies 2024-2026, departed Jan 2026, no current band) both confirm he has no current band — same `ex-`/past-tense convention already applied to sibling Mike Mangini in the same `brands.js` sentences. Promoted.
+- #11626 (`genres.js:395` metalcore/djent FAQ): confirmed the line still reads `"Chris Adler (Lamb of God)"` bare/present-tense in the same sentence that correctly tags Koperweis `(ex-Animals as Leaders, Entheos)` — `bands.js:1358/1387/1389` confirms Art Cruz has been Lamb of God's drummer since July 2019, Chris Adler departed 2019 (formerMembers). Confirmed `public/llms/genres/metalcore.md` already correct (fixed by #11518) — only this root source file drifted. Promoted.
+- Both are data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 118 impr/1.69% CTR/pos 9.4) — same reconfirmed known-oscillator (`learned-patterns.md`), holding, not re-filing. Founder ideas inbox confirmed empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 refreshed 12-07 deep run) unchanged — no re-spam. L1/L2/L3 close-the-loop already done this morning's deep run — not due again this run.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11625-11626) · proposal bank: 2 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 814/874/1,181 (GA4) · GSC 23,048 impr / 338 clicks / 1.47% CTR / pos 7.8
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11625-11626 merge clean.
+- Watch `nick menza drum kit` position at the next L1 snapshot (~12-14) per this morning's deep-run note.
+- Watch `/guess-the-kit` at the next L3 snapshot (~12-14) for recovery to `indexed` post-#11624.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---
+
+---
 ## 2026-12-07 12:11 (daily deep run — L1/L2/L3 close-the-loop + 2/2 proposals promoted #11620-11621 + 1 L3 regression filed #11624)
 ### Context
 First run after 07:00 UTC — today's deep run. Weekly L1/L2/L3 refresh landed 07:39-09:30 UTC (GSC, LLM citations, indexation). 06:18 batch (#11615-11616) confirmed merged clean (commits eaef7e07a/e6bd06cca). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (#11620-11621, filed 07:08-07:09 UTC) were the only untriaged items (17 others in the open seo-proposal bank are the standing 14 held founder-review issues + 3 L1/L2/L3 umbrellas, all unchanged — no re-spam).

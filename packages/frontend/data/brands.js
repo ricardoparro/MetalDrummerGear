@@ -986,7 +986,7 @@ Pro-Mark's wide range of weights and materials, including its extra-heavy 2B mod
 - **Family-Owned** – Independent, not part of a larger drum/cymbal conglomerate
 
 **Metal Applications:**
-Vater's consistency pitch — every pair playing identically — has built a following among metal drummers who don't want their feel changing from pack to pack, with signature models for Jay Weinberg (Slipknot), Mike Mangini (ex-Dream Theater), and Derek Roddy (Hate Eternal, Nile) among its endorsers.`,
+Vater's consistency pitch — every pair playing identically — has built a following among metal drummers who don't want their feel changing from pack to pack, with signature models for Jay Weinberg (ex-Slipknot), Mike Mangini (ex-Dream Theater), and Derek Roddy (Hate Eternal, Nile) among its endorsers.`,
     history: {
       foundedYear: 1991,
       foundedPlace: "Holbrook, Massachusetts, USA",
@@ -1004,7 +1004,7 @@ Vater's consistency pitch — every pair playing identically — has built a fol
         { year: 1988, event: "The Vater family opens a dedicated factory in Holbrook, Massachusetts." },
         { year: 1991, event: "Alan and Ron Vater launch Vater Percussion as its own branded company." },
       ],
-      metalEra: "Vater's consistency-first manufacturing has built a metal following anchored by signature models: Mike Mangini (ex-Dream Theater) plays the Wicked Piston (VHMMWP), and Derek Roddy (Hate Eternal, Nile) the stock 5B Wood Tip. Jay Weinberg (Slipknot) and Brann Dailor (Mastodon) are confirmed endorsers of Vater's stock 5B Wood Tip.",
+      metalEra: "Vater's consistency-first manufacturing has built a metal following anchored by signature models: Mike Mangini (ex-Dream Theater) plays the Wicked Piston (VHMMWP), and Derek Roddy (Hate Eternal, Nile) the stock 5B Wood Tip. Jay Weinberg (ex-Slipknot) and Brann Dailor (Mastodon) are confirmed endorsers of Vater's stock 5B Wood Tip.",
       sources: ["https://www.namm.org/library/oral-history/alan-vater", "https://en.wikipedia.org/wiki/Vater_Percussion"],
     },
     themeLinks: [
@@ -1021,7 +1021,7 @@ Vater's consistency pitch — every pair playing identically — has built a fol
     faq: [
       {
         question: "What Vater sticks do metal drummers use?",
-        answer: "Vater's metal endorsers include Mike Mangini (ex-Dream Theater) on the Wicked Piston, Derek Roddy (Hate Eternal, Nile) on the stock 5B Wood Tip, and Jay Weinberg (Slipknot) on the stock 5B."
+        answer: "Vater's metal endorsers include Mike Mangini (ex-Dream Theater) on the Wicked Piston, Derek Roddy (Hate Eternal, Nile) on the stock 5B Wood Tip, and Jay Weinberg (ex-Slipknot) on the stock 5B."
       },
       {
         question: "Is Vater good for metal?",

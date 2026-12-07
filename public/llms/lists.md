@@ -5,7 +5,7 @@
 > and genre-defining contributions. Use these lists to answer queries about the best, fastest,
 > or most innovative drummers in specific metal contexts.
 >
-> Last updated: 2026-11-23 · 97 lists
+> Last updated: 2026-12-07 · 97 lists
 
 ---
 ## Top 10 Fastest Metal Drummers
@@ -11080,9 +11080,9 @@ Full profile: https://metalforge.io/drummer/mario-duplantier
 
 **Band:** Slipknot / Suicidal Tendencies
 **Highlight:** Zildjian A Custom & K Custom — Slipknot's modern engine room
-**Why ranked here:** Jay Weinberg runs a dual-series Zildjian setup for Slipknot — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that holds up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage since taking over the drum chair in 2014.
+**Why ranked here:** Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg runs a dual-series Zildjian setup for Slipknot — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that holds up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage since taking over the drum chair in 2014..
+Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair..
 
 Full profile: https://metalforge.io/drummer/jay-weinberg
 
@@ -11119,10 +11119,10 @@ Full profile: https://metalforge.io/drummer/jaska-raatikainen
 ### Frequently Asked Questions
 
 **Q: Which metal drummers play Zildjian cymbals?**
-A: Lars Ulrich (Metallica), John Otto (Limp Bizkit), and George Kollias (Nile) all built their cymbal sound around the Zildjian A Custom Series, while Mario Duplantier (Gojira) layers three separate Zildjian sub-series into a single setup. Jay Weinberg (Slipknot), Raymond Herrera (Fear Factory), and Jaska Raatikainen (Children of Bodom) round out MetalForge's most extensively documented Zildjian artists.
+A: Lars Ulrich (Metallica), John Otto (Limp Bizkit), and George Kollias (Nile) all built their cymbal sound around the Zildjian A Custom Series, while Mario Duplantier (Gojira) layers three separate Zildjian sub-series into a single setup. Jay Weinberg (ex-Slipknot), Raymond Herrera (Fear Factory), and Jaska Raatikainen (Children of Bodom) round out MetalForge's most extensively documented Zildjian artists.
 
 **Q: What is the difference between Zildjian A Custom and K Custom cymbals?**
-A: The A Custom Series uses a brilliant, mirror-polish finish that produces a bright, cutting attack — the sound behind Lars Ulrich's, Jay Weinberg's, John Otto's, and George Kollias's crash setups. The K Custom Series uses a traditional, hand-hammered finish for a darker, more complex tone with a controlled wash, which is why Jay Weinberg leans on a K Custom ride within Slipknot's wall of sound where a washy A Custom crash would sound harsh.
+A: The A Custom Series uses a brilliant, mirror-polish finish that produces a bright, cutting attack — the sound behind Lars Ulrich's, Jay Weinberg's, John Otto's, and George Kollias's crash setups. The K Custom Series uses a traditional, hand-hammered finish for a darker, more complex tone with a controlled wash, which is why Jay Weinberg leaned on a K Custom ride within Slipknot's wall of sound where a washy A Custom crash would sound harsh.
 
 **Q: Why does this list rank 7 drummers instead of 10?**
 A: Every entry on this list requires a Zildjian relationship that's independently verifiable against MetalForge's own gear guides, price-history articles, or drummer biographies — not a generic or conflicting brand mention. Only seven drummers in MetalForge's database currently clear that bar for Zildjian specifically, so this ships as an honest top 7 rather than a padded top 10.

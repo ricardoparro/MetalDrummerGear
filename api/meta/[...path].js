@@ -2524,6 +2524,11 @@ export function getMetaForPath(pathname) {
   // Guess the Kit - Issue #799
   if (path === '/guess-the-kit') {
     // Issue #5535: FAQPage was missing from this hub's schema-pairing sweep (#4809-4817).
+    // Issue #11624: expanded from 3 shallow Q&As + a 1-sentence description (142-word
+    // bot-served body, flagged crawled-not-indexed in L3) with real mechanics — see the
+    // contentSections intro below. "Daily challenges" was dropped: guessTheKitData.js has
+    // no date-seeded mode, only Math.random()-shuffled regeneration on retry (verified
+    // against packages/frontend/data/guessTheKitData.js and App.js's GuessTheKitPhotoQuiz).
     const guessTheKitFaqItems = [
       {
         question: 'What is Guess the Kit?',
@@ -2534,17 +2539,33 @@ export function getMetaForPath(pathname) {
         answer: 'Yes, Guess the Kit is completely free to play. No signup required.',
       },
       {
-        question: 'Does Guess the Kit have daily challenges?',
-        answer: 'Yes — Guess the Kit offers daily challenges with shareable results so you can compare your score with other metal drummer gear fans.',
+        question: 'Can I replay Guess the Kit?',
+        answer: `Yes — tap "Play Again" after finishing a round for a fresh set of 10 questions, with a new random selection of kit photos and distractor options drawn from MetalForge's roster of ${drummers.length} documented drummers.`,
+      },
+      {
+        question: 'How many questions are in each round?',
+        answer: 'Each round has 10 questions. Every question shows one drummer\'s real kit or profile photo plus four name options: the correct drummer and three randomly chosen distractors.',
+      },
+      {
+        question: 'How is my score calculated?',
+        answer: 'Each correct answer is worth 10 points, for a maximum of 100 across a 10-question round. Your percentage of correct answers determines a result tier, from "Time to Study" at the low end up to "Legendary Kit Expert" for a near-perfect score.',
       },
     ];
     return {
       title: `Guess the Kit — Metal Drummer Trivia Game | ${SITE_NAME}`,
-      description: 'Test your metal gear knowledge! Can you identify which legendary drummer owns this kit? Daily challenges with shareable results.',
+      description: 'Test your metal gear knowledge! Can you identify which legendary drummer owns this kit? Replay anytime and share your score.',
       image: `${BASE_URL}/images/og/guess-the-kit-preview.png`,
       type: 'website',
       url: `${BASE_URL}/guess-the-kit`,
       faqDisplayItems: guessTheKitFaqItems,
+      // Issue #11624: real body copy — bot-served snapshot was a 142-word shell
+      // (description + 3 FAQs, no editorial content on how the quiz works).
+      contentSections: [
+        {
+          heading: 'How Guess the Kit Works',
+          content: `Guess the Kit turns MetalForge's own drummer database into a photo-based trivia game — every image is a real kit or profile photo pulled from a documented drummer's page, not stock photography. Each round draws 10 questions from MetalForge's roster of ${drummers.length} documented metal drummers. For every question you see one drummer's actual kit photo and pick from four name options: the correct drummer plus three randomly chosen distractors, so the lineup of options is different on every play.\n\nStuck on a photo? A hint button reveals a short clue built from that drummer's profile, most often a genre-based tag like "Thrash Metal Legend" or "Death Metal Pioneer."\n\nEach correct answer is worth 10 points, and your percentage across all 10 questions determines a result tier, from "Time to Study" at the low end up to "Legendary Kit Expert" for a near-perfect round. Once you finish, you can share your score — correct answers, total, and percentage — as a link or social post so friends can try to beat it. Tap "Play Again" and a fresh set of 10 questions, with different photos and different distractors, is generated from the full roster.`,
+        },
+      ],
       articleSchema: JSON.stringify([
         {
           '@context': 'https://schema.org',

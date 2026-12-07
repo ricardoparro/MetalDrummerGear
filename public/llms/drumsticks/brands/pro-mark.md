@@ -18,11 +18,11 @@
 | Drummer | Band | Drumstick |
 |---------|------|-----------|
 | [Aquiles Priester](https://metalforge.io/drumsticks/signature/aquiles-priester) | Angra / W.A.S.P. | ProMark TX419W (American Hickory, Autograph 419 (2B-class)) |
-| [Chris Adler](https://metalforge.io/drumsticks/signature/chris-adler) | Lamb of God | ProMark TX5AXW (American Hickory, Chris Adler Signature (slightly longer 5A)) |
-| [Dave Lombardo](https://metalforge.io/drumsticks/signature/dave-lombardo) | Slayer | ProMark TX2BXN (American Hickory, Signature 2Bx) |
+| [Chris Adler](https://metalforge.io/drumsticks/signature/chris-adler) | ex-Lamb of God / Firstborne | ProMark TX5AXW (American Hickory, Chris Adler Signature (slightly longer 5A)) |
+| [Dave Lombardo](https://metalforge.io/drumsticks/signature/dave-lombardo) | ex-Slayer / Dead Cross / Mr. Bungle | ProMark TX2BXN (American Hickory, Signature 2Bx) |
 | [Eloy Casagrande](https://metalforge.io/drumsticks/signature/eloy-casagrande) | Slipknot | ProMark TXECW (Hickory (raw, unlacquered), Eloy Casagrande Signature) |
-| [Gene Hoglan](https://metalforge.io/drumsticks/signature/gene-hoglan) | Death / Testament / Dethklok | ProMark Classic Forward 2B (TX2B family) (American Hickory, 2B) |
-| [Jason Bittner](https://metalforge.io/drumsticks/signature/jason-bittner) | Shadows Fall / Overkill / Category 7 | ProMark Jason Bittner Signature 5BX (TX5BXN) (American Hickory, 5BX (between 5B and 2B)) |
+| [Gene Hoglan](https://metalforge.io/drumsticks/signature/gene-hoglan) | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | ProMark Classic Forward 2B (TX2B family) (American Hickory, 2B) |
+| [Jason Bittner](https://metalforge.io/drumsticks/signature/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | ProMark Jason Bittner Signature 5BX (TX5BXN) (American Hickory, 5BX (between 5B and 2B)) |
 | [Joey Jordison](https://metalforge.io/drumsticks/signature/joey-jordison) | Slipknot | ProMark TX515W (Hickory, Signature 515 (5A-class)) |
 | [Matt Halpern](https://metalforge.io/drumsticks/signature/matt-halpern) | Periphery | ProMark TXMHW (Hickory, Signature (2B weight, plays like 5B)) |
 | [Mike Portnoy](https://metalforge.io/drumsticks/signature/mike-portnoy) | Dream Theater / Liquid Tension Experiment / The Winery Dogs | ProMark TXMP420XW-AG (Hickory with heat-activated ActiveGrip coating, Mike Portnoy ActiveGrip 420X (oversized 5A)) |
@@ -74,4 +74,4 @@ MetalForge tracks 10 drumstick brands relevant to metal drummers. Besides Pro-Ma
 
 ---
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

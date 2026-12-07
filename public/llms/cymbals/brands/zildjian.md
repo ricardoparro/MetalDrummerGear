@@ -23,17 +23,17 @@
 | [Alex Bent](https://metalforge.io/cymbals/setups/alex-bent) | ex-Trivium / Arkaik / Dragonlord | Zildjian (14" K Custom Hybrid Hi-Hats, 18" & 19" K Custom Hybrid Crashes, 21" K Custom Hybrid Ride, 18" A Custom China) |
 | [Art Cruz](https://metalforge.io/cymbals/setups/art-cruz) | Lamb of God | Zildjian (14" A Custom Mastersound Hi-Hats, 18" A Custom EFX, 18" A Custom Medium Crash, 19" A Custom Projection Crash, 20" A Custom Crash, 21" A Zildjian Mega Bell Ride, 19" A Ultra Hammered Chinas, 17" K China w/ EFX Holes, 10" Splash, FX Blast Bell) |
 | [Ben Koller](https://metalforge.io/cymbals/setups/ben-koller) | Converge / Mutoid Man / Killer Be Killed | Zildjian K Custom & A Custom Series (14" K Custom Thin Hi-Hats, 18" & 19" K Custom Medium Thin Crashes, 21" K Custom Ride, 18" K China) |
-| [Bill Ward](https://metalforge.io/cymbals/setups/bill-ward) | Black Sabbath | Zildjian Avedis Series (14" Hi-Hats, 16" & 18" Crashes, 20" Ride) |
+| [Bill Ward](https://metalforge.io/cymbals/setups/bill-ward) | ex-Black Sabbath | Zildjian Avedis Series (14" Hi-Hats, 16" & 18" Crashes, 20" Ride) |
 | [Frost](https://metalforge.io/cymbals/setups/frost) | Satyricon / 1349 | Zildjian A Series (14" A New Beat Hi-Hats, 16", 17", 18" A Series Crashes, 22" A Series Ride, 18" A Series China) |
 | [Gavin Harrison](https://metalforge.io/cymbals/setups/gavin-harrison) | Porcupine Tree / King Crimson | Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China) |
 | [George Kollias](https://metalforge.io/cymbals/setups/george-kollias) | Nile | Zildjian A Custom Series |
 | [Igor Cavalera](https://metalforge.io/cymbals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Zildjian A Custom Series, adopted for the Cavalera Conspiracy era starting with "Inflikted" |
 | [Jaska Raatikainen](https://metalforge.io/cymbals/setups/jaska-raatikainen) | Children of Bodom | Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 17" & 18" A Custom Crashes, 20" K Custom Ride) |
-| [Jason Bittner](https://metalforge.io/cymbals/setups/jason-bittner) | Shadows Fall / Overkill / Category 7 | Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) |
+| [Jason Bittner](https://metalforge.io/cymbals/setups/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) |
 | [Jay Weinberg](https://metalforge.io/cymbals/setups/jay-weinberg) | ex-Slipknot / Suicidal Tendencies | Zildjian (14" A New Beat Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 19" K China, 7" FX Break Bell) |
 | [Jocke Wallgren](https://metalforge.io/cymbals/setups/jocke-wallgren) | Amon Amarth | Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride) |
 | [John Otto](https://metalforge.io/cymbals/setups/john-otto) | Limp Bizkit | Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom) |
-| [Jon Dette](https://metalforge.io/cymbals/setups/jon-dette) | Slayer | Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) |
+| [Jon Dette](https://metalforge.io/cymbals/setups/jon-dette) | ex-Slayer | Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) |
 | [Lars Ulrich](https://metalforge.io/cymbals/setups/lars-ulrich) | Metallica | Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride) |
 | [Mario Duplantier](https://metalforge.io/cymbals/setups/mario-duplantier) | Gojira | Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas) |
 | [Martin Lopez](https://metalforge.io/cymbals/setups/martin-lopez) | Soen / ex-Opeth | Zildjian K Dark Series (14" K Dark Thin Hi-Hats, 18" & 20" K Dark Medium Thin Crashes, 22" K Dark Light Ride, 18" K China) |
@@ -78,4 +78,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Zildjian, 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

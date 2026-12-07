@@ -5,6 +5,34 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-07 00:19 UTC*
 
 ---
+## 2026-12-07 06:18 (cheap pulse — 2/2 proposals verified+promoted #11615-11616)
+### Context
+Pre-07:00 cheap pulse. 00:20 batch (#11611-11613) confirmed merged clean (commits 0cf4321e1/dcc1e03fd/62a577134 visible at HEAD, 0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11615-11616, filed 01:13 UTC), were the only untriaged items.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11615 (Murderdolls drum-chair: Mike Dupke, Nov 2026 reunion): confirmed `bands.js:1899-1900` murderdolls `drummerHistory` has only the Joey Jordison entry, and the FAQ at line 1913 still asserts "No. The band has been inactive since... 2011" — now factually false per 3 independent sources cited (Blabbermouth, Lambgoat, theprp.com) confirming a Nov 2026 reunion with Mike Dupke touring. Issue correctly scopes to appending a `drummerHistory` entry + fixing the FAQ answer only, explicitly declining a Mike Dupke roster/profile page (NEW-PAGE FREEZE compliant — no slug exists, none created). Promoted.
+- #11616 (drumsticks/cymbals brand llms mirror regen): confirmed root `api/drummers/index.js` already carries corrected `ex-`-prefixed `band` values for Chris Adler (L1331), Dave Lombardo (L416), Paul Bostaph (L3380), Jon Dette (L3544), while live-grepped mirrors (`pro-mark.md:21-22`, `meinl.md:22`, `paiste.md:24`, `sabian.md:27/31`, `zildjian.md:36`) all still show the stale bare band name. Generator scripts (`generate-llms-{drumsticks,cymbals}-brands.cjs`) confirmed to render `band` live from the drummer record, confirming this is pure mirror staleness, not a data conflict. Mechanical regen fix, no hand-editing of source `.js` files. Promoted.
+- Both are data-correction/refresh on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 118 impr/1.69% CTR/pos 9.4) — same reconfirmed known-oscillator (`learned-patterns.md`), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). L1/L2/L3 umbrellas (#2211/#3810/#3819) still last updated 2026-11-30 — weekly refresh overdue, watch for it at today's deep run. Held proposals (14 founder-review/human-founder + 3 umbrellas) unchanged — no re-spam.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11615-11616) · proposal bank: 2 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 789/848/1,143 (GA4) · GSC 23,048 impr / 338 clicks / 1.47% CTR / pos 7.8
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11615-11616 merge clean.
+- L1/L2/L3 umbrellas (#3810/#2211/#3819) overdue for weekly refresh (last 11-30) — check again at today's deep run.
+- First run after 07:00 UTC is today's daily deep run — full metrics review, GSC-gap analysis, L1/L2/L3 close-the-loop pass.
+---
+
+---
+
+---
 ## 2026-12-07 00:20 (cheap pulse — 3/3 proposals verified+promoted #11611-11613)
 ### Context
 No evening-review or hourly entry logged between 18:08 (12-06 mid-day pulse, #11605-11606) and now — consistent with the anti-noise hold rule (nothing material changed through the 19:00-23:00 window). 3 fresh proposals (#11611-11613, filed 19:09 UTC 12-06), continuing this week's flat-`band:`-field-vs-verified-tenure sweep into `birthdays.js`, `nameGeneratorData.js`+`gearComparisons.js`, and `beginnerGuides.js`, were the only untriaged items. Backlog 0 eligible ai-fix / 0 open PRs going in.

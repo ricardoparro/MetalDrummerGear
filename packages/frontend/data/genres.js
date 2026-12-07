@@ -392,7 +392,7 @@ Djent brought mathematical precision to metalcore. Drummers like Matt Garstka ha
       },
       {
         question: "Who are the best metalcore/djent drummers?",
-        answer: "Top metalcore/djent drummers include Matt Halpern (Periphery), Matt Garstka (Animals as Leaders), Chris Adler (Lamb of God), and Navene Koperweis (ex-Animals as Leaders, Entheos). Each brings unique technical skills to the genre."
+        answer: "Top metalcore/djent drummers include Matt Halpern (Periphery), Matt Garstka (Animals as Leaders), Art Cruz (Lamb of God, succeeding Chris Adler in 2019), and Navene Koperweis (ex-Animals as Leaders, Entheos). Each brings unique technical skills to the genre."
       },
       {
         question: "Do metalcore drummers use triggers?",

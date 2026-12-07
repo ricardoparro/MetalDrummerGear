@@ -67,4 +67,4 @@ MetalForge tracks 10 drumstick brands relevant to metal drummers. Besides Tama, 
 
 ---
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

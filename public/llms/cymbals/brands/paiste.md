@@ -21,7 +21,7 @@
 |---------|------|--------------|
 | [Aquiles Priester](https://metalforge.io/cymbals/setups/aquiles-priester) | Angra / W.A.S.P. | Paiste Custom red-coated set (18" Psychoctopus Giga Bell Ride) |
 | [Daray](https://metalforge.io/cymbals/setups/daray) | Dimmu Borgir / Vader | Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride) |
-| [Dave Lombardo](https://metalforge.io/cymbals/setups/dave-lombardo) | Slayer | Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China) |
+| [Dave Lombardo](https://metalforge.io/cymbals/setups/dave-lombardo) | ex-Slayer / Dead Cross / Mr. Bungle | Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China) |
 | [Eloy Casagrande](https://metalforge.io/cymbals/setups/eloy-casagrande) | Slipknot | Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong) |
 | [Hellhammer](https://metalforge.io/cymbals/setups/hellhammer) | Mayhem | Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China) |
 | [Inferno](https://metalforge.io/cymbals/setups/inferno) | Behemoth | Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China) |
@@ -68,4 +68,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Paiste, se
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

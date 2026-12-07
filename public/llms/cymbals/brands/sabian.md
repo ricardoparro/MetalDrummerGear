@@ -23,13 +23,13 @@
 | [Blake Richardson](https://metalforge.io/cymbals/setups/blake-richardson) | Between the Buried and Me | Sabian (14" HHX Evolution Hi-Hats, 18" HHX Evolution Crash, 17" & 21" AAX Holy Chinas, 21" HH Raw Bell Dry Ride, 10" HH Duo Splash, 9" Radia Cup Chime) |
 | [Daniel Erlandsson](https://metalforge.io/cymbals/setups/daniel-erlandsson) | Arch Enemy | Sabian AAX / HHX Series |
 | [Flo Mounier](https://metalforge.io/cymbals/setups/flo-mounier) | Cryptopsy | Sabian AAX & HHX Series (14" HHX Stage Hi-Hats, 17" & 18" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride, 18" AAXtreme China) |
-| [Gene Hoglan](https://metalforge.io/cymbals/setups/gene-hoglan) | Death / Testament / Dethklok | Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China) |
-| [Jon Dette](https://metalforge.io/cymbals/setups/jon-dette) | Slayer | Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) |
+| [Gene Hoglan](https://metalforge.io/cymbals/setups/gene-hoglan) | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China) |
+| [Jon Dette](https://metalforge.io/cymbals/setups/jon-dette) | ex-Slayer | Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) |
 | [Kevin Talley](https://metalforge.io/cymbals/setups/kevin-talley) | Dying Fetus / Misery Index / Six Feet Under | Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride) |
 | [Mike Mangini](https://metalforge.io/cymbals/setups/mike-mangini) | Godsmack (2026-present); Dream Theater (2010-2023) | Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 17", 18", 19" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride) |
 | [Nick Menza](https://metalforge.io/cymbals/setups/nick-menza) | Megadeth | Sabian AA / Signature Series (14" AA Hi-Hats, 16" AA & 18" Signature Crash, 20" AA Ride, 18" AA China) |
-| [Paul Bostaph](https://metalforge.io/cymbals/setups/paul-bostaph) | Slayer | Sabian AAX Series (14" AAX Stage Hi-Hats, 17" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China) |
-| [Richard Christy](https://metalforge.io/cymbals/setups/richard-christy) | Death / Iced Earth | Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese) |
+| [Paul Bostaph](https://metalforge.io/cymbals/setups/paul-bostaph) | ex-Slayer / Testament | Sabian AAX Series (14" AAX Stage Hi-Hats, 17" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China) |
+| [Richard Christy](https://metalforge.io/cymbals/setups/richard-christy) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese) |
 | [Ryan Van Poederooyen](https://metalforge.io/cymbals/setups/ryan-van-poederooyen) | Devin Townsend Project | Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China) |
 | [Shannon Larkin](https://metalforge.io/cymbals/setups/shannon-larkin) | ex-Godsmack / Ugly Kid Joe / Wrathchild America | Sabian AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese) |
 | [Tim Yeung](https://metalforge.io/cymbals/setups/tim-yeung) | Morbid Angel / Hate Eternal / Vital Remains | Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride) |
@@ -72,4 +72,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Sabian, se
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

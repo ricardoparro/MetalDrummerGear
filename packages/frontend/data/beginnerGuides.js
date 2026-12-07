@@ -827,7 +827,7 @@ This guide is specifically designed for beginners with a total budget around $1,
           {
             id: 'joey-jordison',
             name: 'Joey Jordison',
-            band: 'Slipknot',
+            band: 'ex-Slipknot',
             signatureGear: 'Pearl drums, Paiste cymbals',
             whyStudy: 'Speed, aggression, showmanship',
             link: '/drummer/joey-jordison'
@@ -859,7 +859,7 @@ This guide is specifically designed for beginners with a total budget around $1,
           {
             id: 'chris-adler',
             name: 'Chris Adler',
-            band: 'Lamb of God',
+            band: 'ex-Lamb of God',
             signatureGear: 'Mapex drums, Meinl cymbals',
             whyStudy: 'Modern metal groove, creative patterns',
             link: '/drummer/chris-adler'
@@ -867,7 +867,7 @@ This guide is specifically designed for beginners with a total budget around $1,
           {
             id: 'dirk-verbeuren',
             name: 'Dirk Verbeuren',
-            band: 'Megadeth / Soilwork',
+            band: 'Megadeth (ex-Soilwork)',
             signatureGear: 'Tama drums, Meinl cymbals',
             whyStudy: 'Technical thrash, precision timing',
             link: '/drummer/dirk-verbeuren'
@@ -1621,7 +1621,7 @@ This guide is the entry tier of our budget series. When you're ready to step up,
           {
             id: 'joey-jordison',
             name: 'Joey Jordison',
-            band: 'Slipknot',
+            band: 'ex-Slipknot',
             signatureGear: 'Pearl drums, Paiste cymbals',
             whyStudy: 'Speed, aggression, showmanship',
             link: '/drummer/joey-jordison'
@@ -1629,7 +1629,7 @@ This guide is the entry tier of our budget series. When you're ready to step up,
           {
             id: 'dave-lombardo',
             name: 'Dave Lombardo',
-            band: 'Slayer',
+            band: 'ex-Slayer',
             signatureGear: 'Tama drums, Paiste Rude cymbals',
             whyStudy: 'Thrash precision and double bass',
             link: '/drummer/dave-lombardo'
@@ -1637,7 +1637,7 @@ This guide is the entry tier of our budget series. When you're ready to step up,
           {
             id: 'chris-adler',
             name: 'Chris Adler',
-            band: 'Lamb of God',
+            band: 'ex-Lamb of God',
             signatureGear: 'Mapex drums, Meinl cymbals',
             whyStudy: 'Modern metal groove and creative patterns',
             link: '/drummer/chris-adler'
@@ -2335,7 +2335,7 @@ At $1000 the strategy flips from \"buy everything in one box\" to \"buy each pie
           {
             id: 'chris-adler',
             name: 'Chris Adler',
-            band: 'Lamb of God',
+            band: 'ex-Lamb of God',
             signatureGear: 'Mapex drums, Meinl cymbals',
             whyStudy: 'Modern metal groove and creative patterns',
             link: '/drummer/chris-adler'
@@ -2343,7 +2343,7 @@ At $1000 the strategy flips from \"buy everything in one box\" to \"buy each pie
           {
             id: 'dave-lombardo',
             name: 'Dave Lombardo',
-            band: 'Slayer',
+            band: 'ex-Slayer',
             signatureGear: 'Tama drums, Paiste Rude cymbals',
             whyStudy: 'Thrash precision and double bass',
             link: '/drummer/dave-lombardo'
@@ -3061,7 +3061,7 @@ The strategy at this tier is to buy each piece at near-pro quality: a maple/birc
           {
             id: 'dave-lombardo',
             name: 'Dave Lombardo',
-            band: 'Slayer',
+            band: 'ex-Slayer',
             signatureGear: 'Tama custom drums, Paiste Rude cymbals',
             whyStudy: 'Thrash precision on a pro custom rig',
             link: '/drummer/dave-lombardo'

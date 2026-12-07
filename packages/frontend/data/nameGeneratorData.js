@@ -619,7 +619,7 @@ export const DRUMMER_MATCHES = [
   {
     id: 'jay-weinberg',
     name: 'Jay Weinberg',
-    band: 'ex-Slipknot / Suicidal Tendencies',
+    band: 'ex-Slipknot / ex-Suicidal Tendencies',
     image: '/images/drummers/jay-weinberg.webp',
     traits: ['legacy', 'chaotic', 'energy'],
     matchQuote: 'You carry the torch with honor!'

@@ -35,7 +35,7 @@ export const drummerBirthdays = [
   {
     slug: 'gene-hoglan',
     name: 'Gene Hoglan',
-    band: 'Testament / Death',
+    band: 'ex-Death / ex-Testament',
     birthDate: '1967-08-31',
     birthMonth: 8,
     birthDay: 31,
@@ -49,7 +49,7 @@ export const drummerBirthdays = [
   {
     slug: 'dave-lombardo',
     name: 'Dave Lombardo',
-    band: 'Slayer',
+    band: 'ex-Slayer',
     birthDate: '1965-02-16',
     birthMonth: 2,
     birthDay: 16,
@@ -147,7 +147,7 @@ export const drummerBirthdays = [
   {
     slug: 'paul-bostaph',
     name: 'Paul Bostaph',
-    band: 'Slayer',
+    band: 'ex-Slayer',
     birthDate: '1964-03-04',
     birthMonth: 3,
     birthDay: 4,
@@ -161,7 +161,7 @@ export const drummerBirthdays = [
   {
     slug: 'jon-dette',
     name: 'Jon Dette',
-    band: 'Testament / Slayer',
+    band: 'ex-Testament / ex-Slayer',
     birthDate: '1967-08-25',
     birthMonth: 8,
     birthDay: 25,
@@ -301,7 +301,7 @@ export const drummerBirthdays = [
   {
     slug: 'martin-lopez',
     name: 'Martin Lopez',
-    band: 'Opeth / Soen',
+    band: 'Soen (ex-Opeth)',
     birthDate: '1978-05-20',
     birthMonth: 5,
     birthDay: 20,
@@ -343,7 +343,7 @@ export const drummerBirthdays = [
   {
     slug: 'shannon-larkin',
     name: 'Shannon Larkin',
-    band: 'Godsmack',
+    band: 'ex-Godsmack',
     birthDate: '1967-04-24',
     birthMonth: 4,
     birthDay: 24,
@@ -469,7 +469,7 @@ export const drummerBirthdays = [
   {
     slug: 'mike-mangini',
     name: 'Mike Mangini',
-    band: 'Dream Theater',
+    band: 'Godsmack (ex-Dream Theater)',
     birthDate: '1963-04-18',
     birthMonth: 4,
     birthDay: 18,
@@ -609,7 +609,7 @@ export const drummerBirthdays = [
   {
     slug: 'dirk-verbeuren',
     name: 'Dirk Verbeuren',
-    band: 'Soilwork / Megadeth',
+    band: 'Megadeth (ex-Soilwork)',
     birthDate: '1975-01-08',
     birthMonth: 1,
     birthDay: 8,
@@ -707,7 +707,7 @@ export const drummerBirthdays = [
   {
     slug: 'chris-adler',
     name: 'Chris Adler',
-    band: 'Lamb of God',
+    band: 'ex-Lamb of God',
     birthDate: '1972-11-23',
     birthMonth: 11,
     birthDay: 23,
@@ -791,7 +791,7 @@ export const drummerBirthdays = [
   {
     slug: 'jay-weinberg',
     name: 'Jay Weinberg',
-    band: 'Slipknot',
+    band: 'ex-Slipknot',
     birthDate: '1990-09-08',
     birthMonth: 9,
     birthDay: 8,
@@ -861,7 +861,7 @@ export const drummerBirthdays = [
   {
     slug: 'martin-axenrot',
     name: 'Martin Axenrot',
-    band: 'Opeth',
+    band: 'ex-Opeth',
     birthDate: '1979-03-17',
     birthMonth: 3,
     birthDay: 17,

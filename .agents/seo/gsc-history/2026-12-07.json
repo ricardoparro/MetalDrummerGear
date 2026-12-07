@@ -1,0 +1,7517 @@
+{
+  "generatedAt": "2026-12-07T08:15:23.934Z",
+  "site": "https://metalforge.io/",
+  "window": {
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-07",
+    "days": 7
+  },
+  "queries": {
+    "1980": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "limp bizkit drum kit": {
+      "impressions": 5,
+      "clicks": 3,
+      "position": 3.2,
+      "ctr": 0.6
+    },
+    "joey jordison drum kit": {
+      "impressions": 63,
+      "clicks": 2,
+      "position": 8.587301587301587,
+      "ctr": 0.031746031746031744
+    },
+    "joey jordison drum set": {
+      "impressions": 118,
+      "clicks": 2,
+      "position": 9.372881355932204,
+      "ctr": 0.01694915254237288
+    },
+    "john otto drumset": {
+      "impressions": 4,
+      "clicks": 2,
+      "position": 2.5,
+      "ctr": 0.5
+    },
+    "sepultura drum kit": {
+      "impressions": 3,
+      "clicks": 2,
+      "position": 2,
+      "ctr": 0.6666666666666666
+    },
+    "abe cunningham drum kit": {
+      "impressions": 21,
+      "clicks": 1,
+      "position": 9.380952380952381,
+      "ctr": 0.047619047619047616
+    },
+    "abe cunningham snare drum": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 31,
+      "ctr": 1
+    },
+    "ben koller drum setup": {
+      "impressions": 2,
+      "clicks": 1,
+      "position": 2.5,
+      "ctr": 0.5
+    },
+    "best hi hats for metal": {
+      "impressions": 6,
+      "clicks": 1,
+      "position": 4.5,
+      "ctr": 0.16666666666666666
+    },
+    "best metal drummers of all time": {
+      "impressions": 38,
+      "clicks": 1,
+      "position": 9.605263157894736,
+      "ctr": 0.02631578947368421
+    },
+    "brann dailor drum set": {
+      "impressions": 5,
+      "clicks": 1,
+      "position": 6.4,
+      "ctr": 0.2
+    },
+    "chris turner drummer": {
+      "impressions": 34,
+      "clicks": 1,
+      "position": 11.117647058823529,
+      "ctr": 0.029411764705882353
+    },
+    "danny carey drum set": {
+      "impressions": 40,
+      "clicks": 1,
+      "position": 12.125,
+      "ctr": 0.025
+    },
+    "death metal drum kit": {
+      "impressions": 9,
+      "clicks": 1,
+      "position": 5.555555555555555,
+      "ctr": 0.1111111111111111
+    },
+    "deathcore drum kit": {
+      "impressions": 5,
+      "clicks": 1,
+      "position": 7,
+      "ctr": 0.2
+    },
+    "drummer metal terbaik di dunia": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 8,
+      "ctr": 1
+    },
+    "eloy casagrande drum setup": {
+      "impressions": 4,
+      "clicks": 1,
+      "position": 9,
+      "ctr": 0.25
+    },
+    "eloy casagrande kit": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6,
+      "ctr": 1
+    },
+    "fastest metal drummer": {
+      "impressions": 6,
+      "clicks": 1,
+      "position": 5.333333333333333,
+      "ctr": 0.16666666666666666
+    },
+    "fastest metal songs": {
+      "impressions": 15,
+      "clicks": 1,
+      "position": 4.6,
+      "ctr": 0.06666666666666667
+    },
+    "flo mounier drum kit": {
+      "impressions": 4,
+      "clicks": 1,
+      "position": 3.25,
+      "ctr": 0.25
+    },
+    "hellhammer drum setup": {
+      "impressions": 2,
+      "clicks": 1,
+      "position": 3,
+      "ctr": 0.5
+    },
+    "how does he compare": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 11,
+      "ctr": 1
+    },
+    "jay weinberg drum set": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 7,
+      "ctr": 1
+    },
+    "john otto drum kit": {
+      "impressions": 12,
+      "clicks": 1,
+      "position": 5.75,
+      "ctr": 0.08333333333333333
+    },
+    "john otto drum setup": {
+      "impressions": 3,
+      "clicks": 1,
+      "position": 4.666666666666666,
+      "ctr": 0.3333333333333333
+    },
+    "john otto drums": {
+      "impressions": 6,
+      "clicks": 1,
+      "position": 9.5,
+      "ctr": 0.16666666666666666
+    },
+    "john otto snare drum": {
+      "impressions": 2,
+      "clicks": 1,
+      "position": 7.5,
+      "ctr": 0.5
+    },
+    "lars ulrich master of puppets drum kit": {
+      "impressions": 3,
+      "clicks": 1,
+      "position": 2,
+      "ctr": 0.3333333333333333
+    },
+    "lars ulrich snare": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 6,
+      "ctr": 1
+    },
+    "mario duplantier cymbals": {
+      "impressions": 3,
+      "clicks": 1,
+      "position": 5.333333333333333,
+      "ctr": 0.3333333333333333
+    },
+    "mario duplantier drum kit": {
+      "impressions": 72,
+      "clicks": 1,
+      "position": 9.875,
+      "ctr": 0.013888888888888888
+    },
+    "matt garstka drum setup": {
+      "impressions": 12,
+      "clicks": 1,
+      "position": 5.916666666666667,
+      "ctr": 0.08333333333333333
+    },
+    "matt greiner drum setup": {
+      "impressions": 5,
+      "clicks": 1,
+      "position": 7.2,
+      "ctr": 0.2
+    },
+    "matt halpern drum kit": {
+      "impressions": 5,
+      "clicks": 1,
+      "position": 9.4,
+      "ctr": 0.2
+    },
+    "metal drum setup": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 8,
+      "ctr": 1
+    },
+    "nick menza drum kit": {
+      "impressions": 22,
+      "clicks": 1,
+      "position": 10.136363636363637,
+      "ctr": 0.045454545454545456
+    },
+    "ocdp john otto": {
+      "impressions": 2,
+      "clicks": 1,
+      "position": 4,
+      "ctr": 0.5
+    },
+    "paul mazurkiewicz drum kit": {
+      "impressions": 2,
+      "clicks": 1,
+      "position": 2.5,
+      "ctr": 0.5
+    },
+    "single chain vs double chain pedal": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 17,
+      "ctr": 1
+    },
+    "slayer fastest song": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 1,
+      "ctr": 1
+    },
+    "st anger drums": {
+      "impressions": 12,
+      "clicks": 1,
+      "position": 8.916666666666668,
+      "ctr": 0.08333333333333333
+    },
+    "vinnie paul drum kit": {
+      "impressions": 37,
+      "clicks": 1,
+      "position": 8.486486486486488,
+      "ctr": 0.02702702702702703
+    },
+    "vinnie paul drum setup": {
+      "impressions": 6,
+      "clicks": 1,
+      "position": 7.5,
+      "ctr": 0.16666666666666666
+    },
+    "vinnie paul drumset": {
+      "impressions": 1,
+      "clicks": 1,
+      "position": 4,
+      "ctr": 1
+    },
+    "2000s": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "80s drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "?": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 18,
+      "ctr": 0
+    },
+    "a7x drummer name": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "abe cunnigham": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 13.5,
+      "ctr": 0
+    },
+    "abe cunningham": {
+      "impressions": 614,
+      "clicks": 0,
+      "position": 12.079804560260586,
+      "ctr": 0
+    },
+    "abe cunningham cymbal setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "abe cunningham cymbals": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.6,
+      "ctr": 0
+    },
+    "abe cunningham deftones": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 12.76923076923077,
+      "ctr": 0
+    },
+    "abe cunningham drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 10.666666666666666,
+      "ctr": 0
+    },
+    "abe cunningham drum setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "abe cunningham drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "abe cunningham kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "abe cunningham songs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "abe deftones": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 12.416666666666666,
+      "ctr": 0
+    },
+    "abr drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11.333333333333334,
+      "ctr": 0
+    },
+    "abraham cunningham": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 18.75,
+      "ctr": 0
+    },
+    "acoustic drum triggers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 19.75,
+      "ctr": 0
+    },
+    "adrian erlandsson": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 22.666666666666668,
+      "ctr": 0
+    },
+    "alex bent": {
+      "impressions": 43,
+      "clicks": 0,
+      "position": 1.4883720930232558,
+      "ctr": 0
+    },
+    "alex bent drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "alex bent trivium": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 1.3333333333333333,
+      "ctr": 0
+    },
+    "alex rudinger drum kit": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 6.25,
+      "ctr": 0
+    },
+    "alex rüdinger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "all clad drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "alwx bent": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "ambidextrous drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "and justice for all drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 5.2,
+      "ctr": 0
+    },
+    "andre hilgers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "anthrax line up": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "aquiles priester": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 8.375,
+      "ctr": 0
+    },
+    "aquiles priester drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "aquiles priester drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "aquiles priester drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "aquiles priester drum setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12.666666666666666,
+      "ctr": 0
+    },
+    "arin ilejay": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 10.285714285714286,
+      "ctr": 0
+    },
+    "arin ilejay drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "arin ilejay drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "arin ilejay drummer official website": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "arin ilejay drumming official website": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "art cruz": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "art cruz drum kit": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "art cruz drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "art cruz drum setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "august burns red drummer": {
+      "impressions": 20,
+      "clicks": 0,
+      "position": 9.55,
+      "ctr": 0
+    },
+    "austin archey": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 2.75,
+      "ctr": 0
+    },
+    "b20": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "baard kolstad": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 2.375,
+      "ctr": 0
+    },
+    "bass pedals for metal": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 11.625,
+      "ctr": 0
+    },
+    "behemoth drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "behemoth inferno": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "behemoth lineup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "ben koller": {
+      "impressions": 93,
+      "clicks": 0,
+      "position": 11.419354838709678,
+      "ctr": 0
+    },
+    "ben koller converge": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "ben koller drums": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best 80s drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best adjustable drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best advanced drum sticks": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 5.375,
+      "ctr": 0
+    },
+    "best advanced drum sticks 2024": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.666666666666667,
+      "ctr": 0
+    },
+    "best advanced drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best aluminum snare drum": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best bamboo drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best bass drum pedal": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 11.583333333333334,
+      "ctr": 0
+    },
+    "best bass drum pedal for speed": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best bass drum pedals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 24,
+      "ctr": 0
+    },
+    "best bass pedals for metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "best best drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "best black drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "best black metal drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1.5,
+      "ctr": 0
+    },
+    "best black metal drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 2.6,
+      "ctr": 0
+    },
+    "best ceramic drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "best china cymbal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "best china cymbals": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.75,
+      "ctr": 0
+    },
+    "best classic drum sticks 2024": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 5.714285714285714,
+      "ctr": 0
+    },
+    "best classic drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best comfortable drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best crash cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best crash cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "best crash cymbals for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 18,
+      "ctr": 0
+    },
+    "best cymbal set for metal": {
+      "impressions": 51,
+      "clicks": 0,
+      "position": 4.333333333333334,
+      "ctr": 0
+    },
+    "best cymbal set for rock": {
+      "impressions": 87,
+      "clicks": 0,
+      "position": 6.402298850574713,
+      "ctr": 0
+    },
+    "best cymbals for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best death metal drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best death metal drummers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "best death metal drummers of all time": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 2.571428571428571,
+      "ctr": 0
+    },
+    "best death metal pedals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best doom metal pedals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best double bass pedal for metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 14.333333333333334,
+      "ctr": 0
+    },
+    "best double pedal for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best drum bass pedal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 46.5,
+      "ctr": 0
+    },
+    "best drum heads for metal": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 9.875,
+      "ctr": 0
+    },
+    "best drum kit for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "best drum kits for metal": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "best drum pedal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 25,
+      "ctr": 0
+    },
+    "best drum set for artists": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best drum set for heavy sleepers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best drum set for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "best drum sets for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "best drum shield": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best drum sticks 2024": {
+      "impressions": 89,
+      "clicks": 0,
+      "position": 7.303370786516854,
+      "ctr": 0
+    },
+    "best drum sticks 2026": {
+      "impressions": 37,
+      "clicks": 0,
+      "position": 7.243243243243243,
+      "ctr": 0
+    },
+    "best drum sticks for artists": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 3.625,
+      "ctr": 0
+    },
+    "best drum sticks for athletes": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.6,
+      "ctr": 0
+    },
+    "best drum sticks for bodybuilders": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "best drum sticks for developers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "best drum sticks for engineers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best drum sticks for fitness enthusiasts": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best drum sticks for gamers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best drum sticks for metal": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "best drum sticks for outdoor enthusiasts": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best drum sticks for professionals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best drum sticks for runners": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best drum sticks for side sleepers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "best drum sticks for truck drivers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "best drum trigger module for acoustic drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 33,
+      "ctr": 0
+    },
+    "best drum triggers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best drumheads for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best drummer ear plugs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 59,
+      "ctr": 0
+    },
+    "best drummer metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "best drummers for odd time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "best drummers in metal": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.4,
+      "ctr": 0
+    },
+    "best drummers metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "best drummers of all time metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best drummers of the 2000s": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "best drummers of the 80s": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best drums for metal": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.8,
+      "ctr": 0
+    },
+    "best drumstick for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best drumsticks for blast beats": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.2,
+      "ctr": 0
+    },
+    "best drumsticks for metal": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 12.571428571428571,
+      "ctr": 0
+    },
+    "best durable drum sticks 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best ear plugs for drummers": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 61.666666666666664,
+      "ctr": 0
+    },
+    "best ear protection for drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 38.8,
+      "ctr": 0
+    },
+    "best earplugs for drummers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 51.75,
+      "ctr": 0
+    },
+    "best eco friendly drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "best electronic drum set for metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 13.666666666666666,
+      "ctr": 0
+    },
+    "best expensive drum machine": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.75,
+      "ctr": 0
+    },
+    "best expensive drum set": {
+      "impressions": 15,
+      "clicks": 0,
+      "position": 10.4,
+      "ctr": 0
+    },
+    "best expensive drum set 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best expensive drum sticks": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "best expensive drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best expensive drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.333333333333333,
+      "ctr": 0
+    },
+    "best extreme metal drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "best fast drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best fast drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best fastest drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best fastest drum set 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best fastest drum set 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "best fastest drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best groove drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best healthiest drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "best healthiest drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "best hearing protection for drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best heavy duty drum set 2024": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.333333333333333,
+      "ctr": 0
+    },
+    "best heavy duty drum sticks": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10.666666666666666,
+      "ctr": 0
+    },
+    "best heavy duty drum sticks 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best heavy metal drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "best heavy metal drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8.6,
+      "ctr": 0
+    },
+    "best heavy metal drummers of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best high end drum set 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best high end drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best high end drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best high end drum sticks 2026": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 2.333333333333333,
+      "ctr": 0
+    },
+    "best highest rated drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best iems for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best iems for metal music": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best in ear monitors for drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 49,
+      "ctr": 0
+    },
+    "best industrial drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best industrial drum sticks": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 6.538461538461538,
+      "ctr": 0
+    },
+    "best industrial drum sticks 2024": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 2.2,
+      "ctr": 0
+    },
+    "best industrial drum sticks 2026": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "best industrial metronome": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best jazz fusion drummers to study": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "best largest drum sticks": {
+      "impressions": 24,
+      "clicks": 0,
+      "position": 6.958333333333333,
+      "ctr": 0
+    },
+    "best largest drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best longest lasting drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best longest lasting drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best luxury drum sticks": {
+      "impressions": 16,
+      "clicks": 0,
+      "position": 6.6875,
+      "ctr": 0
+    },
+    "best luxury drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best metal drummer": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 8.4,
+      "ctr": 0
+    },
+    "best metal drummer ever": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 39,
+      "ctr": 0
+    },
+    "best metal drummer in the world": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best metal drummer of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best metal drummers": {
+      "impressions": 31,
+      "clicks": 0,
+      "position": 8.032258064516128,
+      "ctr": 0
+    },
+    "best metal drummers ever": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best metal drummers today": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best metal drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 37,
+      "ctr": 0
+    },
+    "best metal drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "best metal producers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best metal snare for country music": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 22.6,
+      "ctr": 0
+    },
+    "best metalcore drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "best mid range drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best modern drum set 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "best modern drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best modern drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best modern drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best modern metal drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best natural drum set 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best nu metal drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best nu metal drummers": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 6.2,
+      "ctr": 0
+    },
+    "best nu metal drummers of all time": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "best organic drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "best organic drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best polyrhythm drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.4,
+      "ctr": 0
+    },
+    "best popular drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best popular drum sticks 2026": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.25,
+      "ctr": 0
+    },
+    "best powerful drum sticks": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best powerful drum sticks 2024": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best powerful drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best premium drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "best premium drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "best premium drum sticks 2026": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.4,
+      "ctr": 0
+    },
+    "best professional drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best professional drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best professional drum sticks 2025": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "best professional drum sticks 2026": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.6,
+      "ctr": 0
+    },
+    "best prog metal drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best progressive metal drummers to study": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "best quiet drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "best reliable drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "best ride cymbal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 21.333333333333332,
+      "ctr": 0
+    },
+    "best ride cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 38,
+      "ctr": 0
+    },
+    "best rust proof drum machine": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best rust proof drum machine 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "best rust proof drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best rust proof drum set 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "best rust proof drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best rust proof drum sticks 2024": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "best rust proof drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best rust proof metronome": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 3.3333333333333335,
+      "ctr": 0
+    },
+    "best rust proof metronome 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best safest drum sticks": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "best safest drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best safest drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "best scratch resistant drum set 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "best scratch resistant drum sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best silicone drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best snare drum for metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.333333333333333,
+      "ctr": 0
+    },
+    "best snare for metal": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.25,
+      "ctr": 0
+    },
+    "best snare head for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best snares for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "best splash cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "best splash cymbals": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "best stainless steel drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "best stainless steel drum set 2024": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.166666666666667,
+      "ctr": 0
+    },
+    "best stainless steel drum set 2026": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 8.9,
+      "ctr": 0
+    },
+    "best stainless steel drum sticks": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.833333333333333,
+      "ctr": 0
+    },
+    "best stainless steel drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11.5,
+      "ctr": 0
+    },
+    "best stainless steel drum sticks 2025": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best stainless steel drum sticks 2026": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 2.666666666666667,
+      "ctr": 0
+    },
+    "best stainless steel metronome": {
+      "impressions": 19,
+      "clicks": 0,
+      "position": 6.894736842105263,
+      "ctr": 0
+    },
+    "best steel snare drum": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best strongest drum sticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "best strongest drum sticks 2024": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6.75,
+      "ctr": 0
+    },
+    "best strongest drum sticks 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best strongest drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best stylish drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best stylish drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "best sustainable drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best top drum sticks 2024": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 2.8,
+      "ctr": 0
+    },
+    "best top drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best trending drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best trending drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "best uk session drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best ultra light drum sticks": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best unbreakable drum machine": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best unbreakable drum machine 2024": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "best unbreakable drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best unbreakable drum set 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best unbreakable drum set 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best unbreakable drum sticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best unbreakable drum sticks 2024": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "best unbreakable drum sticks 2026": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.166666666666667,
+      "ctr": 0
+    },
+    "best value metronome 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best versatile drum sticks 2024": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "best versatile drum sticks 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best vintage drum sticks 2024": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "best vintage drum sticks 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "best vintage drum sticks 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "best waterproof drum sticks 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "big bertha ii drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "bill ward cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "bill ward drum": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 31.22222222222222,
+      "ctr": 0
+    },
+    "bill ward drum kit": {
+      "impressions": 25,
+      "clicks": 0,
+      "position": 4.359999999999999,
+      "ctr": 0
+    },
+    "bill ward drum kit 1970": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "bill ward drum set": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "bill ward drum setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "bill ward drumming style": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "bill ward drums": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "bill ward eloy casagrande": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "black drum hardware": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "black metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "black metal drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "black metal drummers": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 2.857142857142857,
+      "ctr": 0
+    },
+    "black metal drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "black sabbath drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "black sabbath drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "black sabbath iron man bpm": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "blake richardson drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "blake richardson drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12.333333333333334,
+      "ctr": 0
+    },
+    "blast beat": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "blast beats": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "bpb": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "bpm iron man black sabbath": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "brandon toews": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 2.2222222222222223,
+      "ctr": 0
+    },
+    "brann dailor": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 21.1,
+      "ctr": 0
+    },
+    "brann dailor drum kit": {
+      "impressions": 29,
+      "clicks": 0,
+      "position": 5.758620689655173,
+      "ctr": 0
+    },
+    "brann dailor drum setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "brann dailor drum sticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5,
+      "ctr": 0
+    },
+    "brann dailor drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "brann dailor kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.6,
+      "ctr": 0
+    },
+    "brann dailor snare drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "brann dailor tooth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "brann mastodon": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "camelbak drum sticks review 2026": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "cannibal corpse drummer": {
+      "impressions": 26,
+      "clicks": 0,
+      "position": 9.076923076923077,
+      "ctr": 0
+    },
+    "cannibal corpse drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "chad smith": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "chain drive vs direct drive kick pedal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "chain vs direct drive pedal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "charlie benante": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 21.857142857142858,
+      "ctr": 0
+    },
+    "charlie benante anthrax": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 32.66666666666667,
+      "ctr": 0
+    },
+    "charlie benante drum kit": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "charlie benante guitar": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 47,
+      "ctr": 0
+    },
+    "charlie benante snare": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "children of bodom drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.75,
+      "ctr": 0
+    },
+    "china brand": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "chris adler drum kit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "chris adler drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "chris adler drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 5.625,
+      "ctr": 0
+    },
+    "chris adler kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "chris adler snare": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "chris turner - drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "chris turner drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "chris turner drummer wiki": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "chris turner drums": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 8.846153846153847,
+      "ctr": 0
+    },
+    "cob?": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "cody ash": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "columbia drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "concubine converge": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 24,
+      "ctr": 0
+    },
+    "converge drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "cryptopsy drummer": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 5.75,
+      "ctr": 0
+    },
+    "cryptopsy flo mounier": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "cunningham's hardware": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 45,
+      "ctr": 0
+    },
+    "cymbal types": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 70,
+      "ctr": 0
+    },
+    "cymbal types explained": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 37,
+      "ctr": 0
+    },
+    "cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 41,
+      "ctr": 0
+    },
+    "cymbals and hi hats": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 25,
+      "ctr": 0
+    },
+    "cymbals ride crash hi hat china type": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11.5,
+      "ctr": 0
+    },
+    "další": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "daney carey": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "daniel erlandsson": {
+      "impressions": 21,
+      "clicks": 0,
+      "position": 11.952380952380953,
+      "ctr": 0
+    },
+    "daniel erlandsson drum kit": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "danny carey": {
+      "impressions": 15,
+      "clicks": 0,
+      "position": 11.6,
+      "ctr": 0
+    },
+    "danny carey 1993": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.833333333333333,
+      "ctr": 0
+    },
+    "danny carey 1996": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "danny carey cymbal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "danny carey cymbal setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "danny carey cymbals": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 6.636363636363637,
+      "ctr": 0
+    },
+    "danny carey drum kit": {
+      "impressions": 91,
+      "clicks": 0,
+      "position": 10.582417582417582,
+      "ctr": 0
+    },
+    "danny carey drum kit brand": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "danny carey drum kit setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "danny carey drum set up": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "danny carey drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 23.5,
+      "ctr": 0
+    },
+    "danny carey drumkit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "danny carey drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "danny carey drumset": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 10.428571428571429,
+      "ctr": 0
+    },
+    "danny carey hi hat": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "danny carey kit": {
+      "impressions": 18,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "danny carey lateralus suit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 72.5,
+      "ctr": 0
+    },
+    "danny carey polyrhythms": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "danny carey setup": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.833333333333333,
+      "ctr": 0
+    },
+    "danny carey signature snare": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "danny carey snare drum": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 25.333333333333332,
+      "ctr": 0
+    },
+    "danny carey sonor": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "danny carey volta": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.8,
+      "ctr": 0
+    },
+    "danny carey vs mike portnoy": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 9.285714285714286,
+      "ctr": 0
+    },
+    "danny carey's drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "danny carrey": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "danny carrey drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "danny carry drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "danny cary": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 24,
+      "ctr": 0
+    },
+    "dave lombardo drum kit": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "dave lombardo drum setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "dave lombardo slayer drum kit": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 22.25,
+      "ctr": 0
+    },
+    "dave lombardo vs joey jordison": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "dave lombardo vs lars ulrich": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "dave lombardo vs paul bostaph": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "de los 2000": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "death band drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "death drum": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "death drummer": {
+      "impressions": 25,
+      "clicks": 0,
+      "position": 7.56,
+      "ctr": 0
+    },
+    "death drummers": {
+      "impressions": 20,
+      "clicks": 0,
+      "position": 6.45,
+      "ctr": 0
+    },
+    "death drummers by album": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "death metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "death metal drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "death metal drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "death metal drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "death metal drumming": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "death metal drums": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.8,
+      "ctr": 0
+    },
+    "death metal snare": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "deathcore pedals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "deathcore snare": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "deftone drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "deftones abe": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 12.142857142857142,
+      "ctr": 0
+    },
+    "deftones abe cunningham": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "deftones drummer": {
+      "impressions": 47,
+      "clicks": 0,
+      "position": 9.829787234042554,
+      "ctr": 0
+    },
+    "deftones drummer name": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "deftones drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "deftones members": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "demanufacture": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "derek roddy": {
+      "impressions": 255,
+      "clicks": 0,
+      "position": 13.04313725490196,
+      "ctr": 0
+    },
+    "derek roddy bands": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "derek roddy drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 14.333333333333334,
+      "ctr": 0
+    },
+    "derek roddy metallum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "destroy the opposition": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "devin townsend drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "did joey jordison use triggers": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 4.25,
+      "ctr": 0
+    },
+    "die besten schlagzeuger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "different types of cymbals": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 44.666666666666664,
+      "ctr": 0
+    },
+    "digital bath bpm": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "digital bath tempo": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.666666666666667,
+      "ctr": 0
+    },
+    "direct drive vs chain drive kick pedal": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "direct drive vs chain kick pedal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "direct vs chain drive pedal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "dirk megadeth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "dirk verbeuren": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "dirk verbeuren drum kit": {
+      "impressions": 17,
+      "clicks": 0,
+      "position": 11.529411764705882,
+      "ctr": 0
+    },
+    "djent drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "djent pedal": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "djent stick": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 8.75,
+      "ctr": 0
+    },
+    "does danny carey use triggers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "does dave lombardo use triggers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "does eloy casagrande use triggers": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.875,
+      "ctr": 0
+    },
+    "does gene hoglan use triggers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 1.6666666666666665,
+      "ctr": 0
+    },
+    "does lars ulrich use a ride cymbal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "does lars ulrich use triggers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6.666666666666667,
+      "ctr": 0
+    },
+    "does mario duplantier use triggers": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 3.6363636363636362,
+      "ctr": 0
+    },
+    "does tomas haake use triggers": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 4.714285714285714,
+      "ctr": 0
+    },
+    "dominator drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "doom bass pedal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5,
+      "ctr": 0
+    },
+    "doom metal bass pedals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "double bass drum metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "double bass drum techniques": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "double bass drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "double bass drumming": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 25,
+      "ctr": 0
+    },
+    "double bass metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "double bass technique": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "double drum pedal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "double drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "double roll": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 21,
+      "ctr": 0
+    },
+    "double stroke": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 28,
+      "ctr": 0
+    },
+    "double stroke bass drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "double stroke roll": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 34.333333333333336,
+      "ctr": 0
+    },
+    "double stroke roll technique": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29,
+      "ctr": 0
+    },
+    "dr. martens drum sticks review 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "dream theater drum kit": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.125,
+      "ctr": 0
+    },
+    "dream theater drum set": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 8.785714285714285,
+      "ctr": 0
+    },
+    "dream theater drumset": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 30.333333333333332,
+      "ctr": 0
+    },
+    "drum cymbal names": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 67,
+      "ctr": 0
+    },
+    "drum cymbal types": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 66.5,
+      "ctr": 0
+    },
+    "drum cymbals types": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 68,
+      "ctr": 0
+    },
+    "drum ear plugs": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 33,
+      "ctr": 0
+    },
+    "drum ear protection": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 55,
+      "ctr": 0
+    },
+    "drum kit cymbal names": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 71,
+      "ctr": 0
+    },
+    "drum kit danny carey": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "drum kit for metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.333333333333333,
+      "ctr": 0
+    },
+    "drum kit joey jordison": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 39.8,
+      "ctr": 0
+    },
+    "drum kit metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "drum kit mike portnoy": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "drum set danny carey": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "drum set for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "drum set joey jordison": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "drum set metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "drum set mike portnoy": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13.5,
+      "ctr": 0
+    },
+    "drum set slipknot": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.75,
+      "ctr": 0
+    },
+    "drum set up": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "drum shield": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "drum sticks for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 30,
+      "ctr": 0
+    },
+    "drum trigger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 34,
+      "ctr": 0
+    },
+    "drum triggers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 31,
+      "ctr": 0
+    },
+    "drum vs pail": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 43,
+      "ctr": 0
+    },
+    "drummer august burns red": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer cannibal corpse": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "drummer composers progressive metal fusion": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "drummer deftones": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer ear protection": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 26.5,
+      "ctr": 0
+    },
+    "drummer extreme": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer for august burns red": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "drummer for cannibal corpse": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 12.6,
+      "ctr": 0
+    },
+    "drummer for judas priest": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "drummer from megadeth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer frost": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer in ear monitor": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "drummer judas priest": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 8.454545454545453,
+      "ctr": 0
+    },
+    "drummer limp bizkit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "drummer metal": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "drummer metallica": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "drummer mikkey dee": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "drummer of cannibal corpse": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "drummer of deftones": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "drummer of judas priest": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "drummer power metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "drummer slipknot": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "drummers like mike portnoy": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "drumming ear plugs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 49,
+      "ctr": 0
+    },
+    "drums joey jordison": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "drums zildjian": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "dw 9000 vs iron cobra 900": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "dying fetus drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 56,
+      "ctr": 0
+    },
+    "ear plugs for drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 21,
+      "ctr": 0
+    },
+    "ear protection drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 44,
+      "ctr": 0
+    },
+    "ear protection for drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "earplugs for drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 31.5,
+      "ctr": 0
+    },
+    "eloy casagrande": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "eloy casagrande bill ward": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "eloy casagrande cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "eloy casagrande drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "eloy casagrande drum kit": {
+      "impressions": 37,
+      "clicks": 0,
+      "position": 8.675675675675675,
+      "ctr": 0
+    },
+    "eloy casagrande drum set": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 7.142857142857143,
+      "ctr": 0
+    },
+    "eloy casagrande drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "eloy casagrande drumset": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "eloy casagrande pedals": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.75,
+      "ctr": 0
+    },
+    "eloy casagrande setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "eloy casagrande slipknot drum kit": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.25,
+      "ctr": 0
+    },
+    "eloy casagrande slipknot drum set": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.25,
+      "ctr": 0
+    },
+    "eloy casagrande slipknot kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "eloy casagrande snare": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.2,
+      "ctr": 0
+    },
+    "eloy casagrande tama": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "eloy casagrande vs igor cavalera": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "eloy casagrande vs joey jordison": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.6,
+      "ctr": 0
+    },
+    "expensive drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 35,
+      "ctr": 0
+    },
+    "extreme drum triggers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "extreme drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "extreme drumming": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 12.428571428571429,
+      "ctr": 0
+    },
+    "extreme.drumming": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 9.625,
+      "ctr": 0
+    },
+    "famous 80s drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "famous drummer niche": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "famous drummers from the 80s": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "famous left handed drummers": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "famous left-handed drummers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "famous metal drummers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "famous niche drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "famous open handed drummers": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 5.555555555555555,
+      "ctr": 0
+    },
+    "famous snare drum players": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29,
+      "ctr": 0
+    },
+    "famous tama drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "fast drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "fast drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "fast heavy metal songs": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "fast metal music": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "fast metal songs": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 5.857142857142857,
+      "ctr": 0
+    },
+    "fast paced metal songs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "faster metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 31,
+      "ctr": 0
+    },
+    "fastest blast beats": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.4,
+      "ctr": 0
+    },
+    "fastest bpm drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "fastest bpm metal song": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "fastest bpm metallica song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "fastest bpm song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "fastest death metal drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "fastest death metal song": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 3.625,
+      "ctr": 0
+    },
+    "fastest death song": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.333333333333333,
+      "ctr": 0
+    },
+    "fastest double bass": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 2.75,
+      "ctr": 0
+    },
+    "fastest double bass drummer": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 6.888888888888889,
+      "ctr": 0
+    },
+    "fastest double kick drummer": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "fastest drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "fastest drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 16.25,
+      "ctr": 0
+    },
+    "fastest drummer bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "fastest drummer ever": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "fastest drummer in metal": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "fastest drummer in the world": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 15.3,
+      "ctr": 0
+    },
+    "fastest drummers": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 9.142857142857142,
+      "ctr": 0
+    },
+    "fastest drummers ever": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "fastest drummers in the world": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "fastest drummers of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "fastest drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "fastest heavy metal song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "fastest metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "fastest metal drummer in the world": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "fastest metal drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.4,
+      "ctr": 0
+    },
+    "fastest metal song": {
+      "impressions": 29,
+      "clicks": 0,
+      "position": 5.620689655172414,
+      "ctr": 0
+    },
+    "fastest metal song bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "fastest metal song ever": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 6.875,
+      "ctr": 0
+    },
+    "fastest metallica song": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "fastest metallica song bpm": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 10.4,
+      "ctr": 0
+    },
+    "fastest nile song": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "fastest sepultura song": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.75,
+      "ctr": 0
+    },
+    "fastest slayer song": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "fastest slayer songs": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "fastest speed metal song": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "fastest thrash metal song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "fastest thrash metal songs": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "fastest thrash song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "fear factory kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "first double bass drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "flo cryptopsy": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "flo monier": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "flo mounier": {
+      "impressions": 27,
+      "clicks": 0,
+      "position": 13.185185185185185,
+      "ctr": 0
+    },
+    "flo mounier drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 13.333333333333334,
+      "ctr": 0
+    },
+    "flo mournier": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "ford drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "frost drummer": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 7.454545454545454,
+      "ctr": 0
+    },
+    "frost satyricon": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "fuck man": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "fusion influenced progressive metal drummers": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.166666666666667,
+      "ctr": 0
+    },
+    "galloping rhythm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 46,
+      "ctr": 0
+    },
+    "gavin harrison": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "gavin harrison alternatives": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.4,
+      "ctr": 0
+    },
+    "gavin harrison cymbal setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 4.875,
+      "ctr": 0
+    },
+    "gavin harrison cymbals": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.4,
+      "ctr": 0
+    },
+    "gavin harrison drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8.8,
+      "ctr": 0
+    },
+    "gavin harrison drum set": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10.333333333333334,
+      "ctr": 0
+    },
+    "gavin harrison drum setup": {
+      "impressions": 17,
+      "clicks": 0,
+      "position": 9.176470588235293,
+      "ctr": 0
+    },
+    "gavin harrison gear": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "gavin harrison kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.2,
+      "ctr": 0
+    },
+    "gavin harrison ride cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "gavin harrison setup": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "gavin harrison vs danny carey": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "gavin harrison zildjian setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "gear setups": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 20,
+      "ctr": 0
+    },
+    "gene hoglan drum kit": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 8.625,
+      "ctr": 0
+    },
+    "gene hoglan drum setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "gene hoglan drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 16.333333333333336,
+      "ctr": 0
+    },
+    "giant drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "giant drum sticks review": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "ginger baker": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "godsmack drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "gojira drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 10.4,
+      "ctr": 0
+    },
+    "gojira drums": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 15.5,
+      "ctr": 0
+    },
+    "gojira polyrhythm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "good bass drum pedals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 26,
+      "ctr": 0
+    },
+    "good crash cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 52,
+      "ctr": 0
+    },
+    "gravity blast": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 9.571428571428571,
+      "ctr": 0
+    },
+    "gravity blast drum": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 15.333333333333334,
+      "ctr": 0
+    },
+    "gravity blast drums": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 10.071428571428571,
+      "ctr": 0
+    },
+    "gravity blasts": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "greatest metal drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "greatest metal drummers of all time": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 11.625,
+      "ctr": 0
+    },
+    "groove head": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12.333333333333334,
+      "ctr": 0
+    },
+    "hail to the king drummer": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 7.769230769230769,
+      "ctr": 0
+    },
+    "hangi okulda okudu": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "hannes grossman": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 24,
+      "ctr": 0
+    },
+    "hannes grossmann": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 14.142857142857142,
+      "ctr": 0
+    },
+    "he did": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "hearing protection for drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 39.666666666666664,
+      "ctr": 0
+    },
+    "heavy metal drum kit": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 17.625,
+      "ctr": 0
+    },
+    "heavy metal drum kits": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 20,
+      "ctr": 0
+    },
+    "heavy metal drum set": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13.25,
+      "ctr": 0
+    },
+    "heavy metal drummer": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10.166666666666666,
+      "ctr": 0
+    },
+    "heavy metal drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "heavy metal quiz": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "hellhammer drum kit": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 3.7777777777777777,
+      "ctr": 0
+    },
+    "hellhammer drum set": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "hellhammer drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "hellhammer drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "hellhammer ethnicity": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "hellhammer mayhem": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "hi hat and cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 54,
+      "ctr": 0
+    },
+    "highest bpm metal song": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "how many drummers has megadeth had": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8.2,
+      "ctr": 0
+    },
+    "how many drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "how much does lars ulrich drum set cost": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "how much does mike portnoy's drum kit cost": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "how much is it worth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "how much is mike portnoy's drum set worth": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "how much would it cost all together": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "how tall is danny carey": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "how tall is danny carey from tool": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "how tall is danny carey?": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "how to double bass": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "how to tune a snare drum for metal": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "how to tune toms for metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "iggor cavalera": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "iggor cavalera drum kit": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 5.222222222222222,
+      "ctr": 0
+    },
+    "igor amadeus cavalera": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 29,
+      "ctr": 0
+    },
+    "igor cavalera": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 14.272727272727273,
+      "ctr": 0
+    },
+    "igor cavalera 1991": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "igor cavalera dj": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 49,
+      "ctr": 0
+    },
+    "igor cavalera drum kit": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 3.4285714285714284,
+      "ctr": 0
+    },
+    "igor cavalera drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "igor sepultura": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "ilejay": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "im a drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "in ear metronome for drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "in ear monitors drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 23,
+      "ctr": 0
+    },
+    "in ear monitors for drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 23,
+      "ctr": 0
+    },
+    "in guitar": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "in heavy metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "in metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "in nu metal": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "in the 80s": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "industrial metal drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "inferno behemoth": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 16.8,
+      "ctr": 0
+    },
+    "inferno behemoth drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5,
+      "ctr": 0
+    },
+    "inferno drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 2.8,
+      "ctr": 0
+    },
+    "iron butterfly drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "iron cobra 600 vs 900": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "iron man black sabbath bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "iron man black sabbath tempo": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 9.125,
+      "ctr": 0
+    },
+    "iron man bpm": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 9.153846153846153,
+      "ctr": 0
+    },
+    "iron man bpm black sabbath": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "iron man metronome": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "iron man tempo": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "ironman bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "is gavin harrison legit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "is he in hall of fame": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "jan axel blomberg ethnicity": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "jaska raatikainen": {
+      "impressions": 24,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "jason bittner": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 23.666666666666668,
+      "ctr": 0
+    },
+    "jason bittner drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "jay weinberg cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 13.5,
+      "ctr": 0
+    },
+    "jay weinberg drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "jay weinberg drum setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "jay weinberg drums": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 17.857142857142858,
+      "ctr": 0
+    },
+    "jay weinberg drumsticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "jay weinberg kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "jay weinberg signature": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 23,
+      "ctr": 0
+    },
+    "jay weinberg signature snare": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "jay weinberg snare": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 6.333333333333333,
+      "ctr": 0
+    },
+    "jay weinberg snare drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "jay weinberg vs eloy casagrande": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4.666666666666666,
+      "ctr": 0
+    },
+    "jay weinberg vs joey jordison": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "jocke wallgren": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 26.5,
+      "ctr": 0
+    },
+    "jocke wallgren drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "joey drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "joey jordison": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "joey jordison 1999": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 9.7,
+      "ctr": 0
+    },
+    "joey jordison 1999 drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "joey jordison bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "joey jordison bpm record": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10.25,
+      "ctr": 0
+    },
+    "joey jordison cause of death": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "joey jordison cymbal set": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 3.3333333333333335,
+      "ctr": 0
+    },
+    "joey jordison cymbals": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 5.777777777777778,
+      "ctr": 0
+    },
+    "joey jordison double bass pedal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "joey jordison drum kit 1999": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "joey jordison drum set 1999": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "joey jordison drum set up": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.333333333333333,
+      "ctr": 0
+    },
+    "joey jordison drum setup": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 6.888888888888889,
+      "ctr": 0
+    },
+    "joey jordison drum tuning": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "joey jordison drumkit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.6,
+      "ctr": 0
+    },
+    "joey jordison drumset": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 5.916666666666667,
+      "ctr": 0
+    },
+    "joey jordison iowa drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "joey jordison kit": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 7.230769230769231,
+      "ctr": 0
+    },
+    "joey jordison paiste cymbals": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6.25,
+      "ctr": 0
+    },
+    "joey jordison pearl drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "joey jordison pearl drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "joey jordison real drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "joey jordison self titled": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "joey jordison self titled era": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "joey jordison setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "joey jordison signature": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 7.75,
+      "ctr": 0
+    },
+    "joey jordison signature drum kit": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "joey jordison signature snare": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "joey jordison snare": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13.25,
+      "ctr": 0
+    },
+    "joey jordison snare drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "joey jordison spinning drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "joey jordison vs eloy casagrande": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.25,
+      "ctr": 0
+    },
+    "joey jordison's drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "joey jordisons drum kit": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.166666666666667,
+      "ctr": 0
+    },
+    "joey mangini": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 69,
+      "ctr": 0
+    },
+    "joey slipknot": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "joey?": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "john jordison": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "john longstreth": {
+      "impressions": 16,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "john otto": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 13.333333333333334,
+      "ctr": 0
+    },
+    "john otto drum": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "john otto drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "john otto drum sticks": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "john otto drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "john otto drumsticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "john otto ethnicity": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "john otto limp bizkit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "john otto snare": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "john otto sticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "jon dette": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "jon otto": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 35,
+      "ctr": 0
+    },
+    "judas priest drummer": {
+      "impressions": 32,
+      "clicks": 0,
+      "position": 9.6875,
+      "ctr": 0
+    },
+    "judas priest drummer scott travis": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "judas priest drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11.666666666666666,
+      "ctr": 0
+    },
+    "judas priest drummers in order": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "judas priest painkiller bpm": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 10.714285714285714,
+      "ctr": 0
+    },
+    "kelty drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "kevin dailor": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 69,
+      "ctr": 0
+    },
+    "kevin talley": {
+      "impressions": 21,
+      "clicks": 0,
+      "position": 11.857142857142858,
+      "ctr": 0
+    },
+    "kevin talley drummer": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 11.25,
+      "ctr": 0
+    },
+    "kevin talley dying fetus": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 11.6,
+      "ctr": 0
+    },
+    "kick drum trigger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "kingston drum sticks review 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "lamb of god drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "lars drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 11.4,
+      "ctr": 0
+    },
+    "lars drumset": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.8,
+      "ctr": 0
+    },
+    "lars ulrich": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "lars ulrich 1983": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "lars ulrich 1996": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "lars ulrich 2026": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "lars ulrich black album drum kit": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "lars ulrich camco kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "lars ulrich china cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "lars ulrich cymbal set up": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.2,
+      "ctr": 0
+    },
+    "lars ulrich cymbal setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "lars ulrich cymbals": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "lars ulrich cymbals setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "lars ulrich drum kit": {
+      "impressions": 40,
+      "clicks": 0,
+      "position": 8.525,
+      "ctr": 0
+    },
+    "lars ulrich drum kit 1988": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "lars ulrich drum kit setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "lars ulrich drum kits": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich drum set": {
+      "impressions": 15,
+      "clicks": 0,
+      "position": 9.6,
+      "ctr": 0
+    },
+    "lars ulrich drum set up": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich drum setup": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8.6,
+      "ctr": 0
+    },
+    "lars ulrich drumkit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich drummer ranking": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "lars ulrich drumset": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 10.666666666666666,
+      "ctr": 0
+    },
+    "lars ulrich equipment": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 47.55555555555556,
+      "ctr": 0
+    },
+    "lars ulrich first drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "lars ulrich justice drum kit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "lars ulrich kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich new drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "lars ulrich signature drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "lars ulrich snare drum st anger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "lars ulrich st anger snare": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11.5,
+      "ctr": 0
+    },
+    "lars ulrich tama": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "lars ulrich zildjian": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "left hand drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "left handed drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "left handed drummers": {
+      "impressions": 20,
+      "clicks": 0,
+      "position": 14.6,
+      "ctr": 0
+    },
+    "left handed drummers famous": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.75,
+      "ctr": 0
+    },
+    "left-handed drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "lefty drummers": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "limp bizkit drummer": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 16.166666666666664,
+      "ctr": 0
+    },
+    "limp bizkit john otto": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 13.25,
+      "ctr": 0
+    },
+    "limp bizkit style john otto": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "live setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "mandala drum triggers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "mario duplantier drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 13.5,
+      "ctr": 0
+    },
+    "mario duplantier drum setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.25,
+      "ctr": 0
+    },
+    "mario duplantier drums": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "mario duplantier kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "mario duplantier ride cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "mario duplantier snare": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "mario duplantier sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "mario duplantier vs danny carey": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 5.2,
+      "ctr": 0
+    },
+    "mark portnoy drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "martin axenrot": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 14.5,
+      "ctr": 0
+    },
+    "martin lopez": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 20,
+      "ctr": 0
+    },
+    "martin lopez amon amarth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "martin lopez baterista": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "martin lopez drummer": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 10.625,
+      "ctr": 0
+    },
+    "martin lopez opeth": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 12.8,
+      "ctr": 0
+    },
+    "martin lopez zubero": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 27,
+      "ctr": 0
+    },
+    "mastodon drum kit": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 4.230769230769231,
+      "ctr": 0
+    },
+    "mastodon drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 19.666666666666668,
+      "ctr": 0
+    },
+    "mastodon drummer brann dailor": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 20,
+      "ctr": 0
+    },
+    "mastodon drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11.5,
+      "ctr": 0
+    },
+    "matt august burns red": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "matt garstka": {
+      "impressions": 59,
+      "clicks": 0,
+      "position": 10.338983050847459,
+      "ctr": 0
+    },
+    "matt garstka age": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "matt garstka cymbal setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.75,
+      "ctr": 0
+    },
+    "matt garstka drum kit": {
+      "impressions": 15,
+      "clicks": 0,
+      "position": 8.933333333333334,
+      "ctr": 0
+    },
+    "matt garstka drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "matt garstka snare": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "matt garstka stack": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 52,
+      "ctr": 0
+    },
+    "matt gartska": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 14.5,
+      "ctr": 0
+    },
+    "matt greiner": {
+      "impressions": 15,
+      "clicks": 0,
+      "position": 11.133333333333333,
+      "ctr": 0
+    },
+    "matt greiner cymbal setup": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.8,
+      "ctr": 0
+    },
+    "matt greiner cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "matt greiner drum kit": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 1.75,
+      "ctr": 0
+    },
+    "matt greiner drums": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 17.5,
+      "ctr": 0
+    },
+    "matt halpern": {
+      "impressions": 89,
+      "clicks": 0,
+      "position": 7.797752808988764,
+      "ctr": 0
+    },
+    "matt halpern age": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 7.4,
+      "ctr": 0
+    },
+    "matt halpern cymbal setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "matt halpern drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "matt halpern periphery": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "matt halpern sticks": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "matthew greiner": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 32.33333333333333,
+      "ctr": 0
+    },
+    "mayhem hellhammer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "mega death drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "megadeath drummer": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "megadeth angry again lyrics": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "megadeth drum kit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "megadeth drummer": {
+      "impressions": 27,
+      "clicks": 0,
+      "position": 8.74074074074074,
+      "ctr": 0
+    },
+    "megadeth drummers": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.75,
+      "ctr": 0
+    },
+    "megadeth first drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "megadeth original drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "meinl": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "meinl cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "members of judas priest": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "menschlich": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "metal": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 4.25,
+      "ctr": 0
+    },
+    "metal bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 30.5,
+      "ctr": 0
+    },
+    "metal cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "metal drum kit": {
+      "impressions": 20,
+      "clicks": 0,
+      "position": 9.6,
+      "ctr": 0
+    },
+    "metal drum kits": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 22.636363636363637,
+      "ctr": 0
+    },
+    "metal drum pack": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "metal drum set": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 15.75,
+      "ctr": 0
+    },
+    "metal drum sets": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "metal drum sticks": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 25,
+      "ctr": 0
+    },
+    "metal drum tuning": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "metal drumkit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "metal drummer": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 7.846153846153846,
+      "ctr": 0
+    },
+    "metal drummers": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 13.363636363636363,
+      "ctr": 0
+    },
+    "metal drumming for beginners": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 31,
+      "ctr": 0
+    },
+    "metal drumming website": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 27,
+      "ctr": 0
+    },
+    "metal drums": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 32.69230769230769,
+      "ctr": 0
+    },
+    "metal electronic cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 56,
+      "ctr": 0
+    },
+    "metal estremo": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "metal genre": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 18,
+      "ctr": 0
+    },
+    "metal jazz fusion drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 6.2,
+      "ctr": 0
+    },
+    "metal ride": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "metal snare": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 13.666666666666666,
+      "ctr": 0
+    },
+    "metal snare drum": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "metal snare drums": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 24,
+      "ctr": 0
+    },
+    "metal songs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "metalcore": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "metalcore drum kit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "metalforge": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.6,
+      "ctr": 0
+    },
+    "metalforge band": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "metallica drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "metallica drum set": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "metallica drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "mike portnoy": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "mike portnoy 1992": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "mike portnoy cymbal setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "mike portnoy cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "mike portnoy dream theater drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "mike portnoy drum kit": {
+      "impressions": 90,
+      "clicks": 0,
+      "position": 10.733333333333333,
+      "ctr": 0
+    },
+    "mike portnoy drum set": {
+      "impressions": 63,
+      "clicks": 0,
+      "position": 11.333333333333334,
+      "ctr": 0
+    },
+    "mike portnoy drum setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.25,
+      "ctr": 0
+    },
+    "mike portnoy drumkit": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "mike portnoy drumset": {
+      "impressions": 34,
+      "clicks": 0,
+      "position": 10.323529411764707,
+      "ctr": 0
+    },
+    "mike portnoy kit": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 7.916666666666667,
+      "ctr": 0
+    },
+    "mike portnoy set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "mike portnoy setup": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 7.090909090909091,
+      "ctr": 0
+    },
+    "mike portnoy tama starclassic": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "mike portnoy vs danny carey": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "mikkey dee": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 21,
+      "ctr": 0
+    },
+    "mikkey dee drum kit": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "mikkey dee drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "mikkey dee drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "mikkey dee drums": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "more": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "morgan agren": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "most expensive drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "most expensive drum sets": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "most expensive drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "most expensive drumset": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "msi drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "músicas de metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "name": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "navene": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "navene koperweis": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "nectar drum sticks review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "new balance drum sticks review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "niche drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "nick augusto": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 16.25,
+      "ctr": 0
+    },
+    "nick mensa": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "nick menza": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 9.11111111111111,
+      "ctr": 0
+    },
+    "nick menza drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "nick menza drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "nick menza drumming official website": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "nick menza drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "nick menza megadeth": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 14.5,
+      "ctr": 0
+    },
+    "nick menza vs lars ulrich": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 2.666666666666667,
+      "ctr": 0
+    },
+    "nick menza wiki": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "nicko mcbrain cymbal setup": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 9.571428571428571,
+      "ctr": 0
+    },
+    "nicko mcbrain cymbals": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8.333333333333332,
+      "ctr": 0
+    },
+    "nicko mcbrain drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 21,
+      "ctr": 0
+    },
+    "nicko mcbrain drum kits": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "nicko mcbrain drum setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.666666666666666,
+      "ctr": 0
+    },
+    "nu metal drummers": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.6,
+      "ctr": 0
+    },
+    "nu metal snare": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "nwoahm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "nwoahm bands": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 8.666666666666668,
+      "ctr": 0
+    },
+    "nzxt drum sticks review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "oceans ate alaska chris turner": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "oceans ate alaska drummer": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 10.166666666666666,
+      "ctr": 0
+    },
+    "old school death metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "olha o meu": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "open hand drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "open handed drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "open handed drummers": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 7.625,
+      "ctr": 0
+    },
+    "opeth drummer": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 8.571428571428571,
+      "ctr": 0
+    },
+    "opeth drummer martin lopez": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "opeth martin lopez": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "painkiller bpm": {
+      "impressions": 14,
+      "clicks": 0,
+      "position": 9.785714285714286,
+      "ctr": 0
+    },
+    "painkiller judas priest bpm": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.75,
+      "ctr": 0
+    },
+    "painkiller tempo": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "paist": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "paiste": {
+      "impressions": 19,
+      "clicks": 0,
+      "position": 12.68421052631579,
+      "ctr": 0
+    },
+    "paiste artists": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "paiste cymbals": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4.333333333333334,
+      "ctr": 0
+    },
+    "paiste joey jordison": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "paiste joey jordison cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "paiste pronunciation": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "pantera drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "paolo rossi fleshgod apocalypse": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "paranoid drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "paul bostaph vs dave lombardo": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "paul mazurkiewicz": {
+      "impressions": 116,
+      "clicks": 0,
+      "position": 9.336206896551724,
+      "ctr": 0
+    },
+    "pearl drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "pearl drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "pearl joey jordison drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "pearl joey jordison drum set": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 9.6,
+      "ctr": 0
+    },
+    "pearl snares": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "pedals for doom metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "periphery drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "pete sandoval": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 13.2,
+      "ctr": 0
+    },
+    "peter sandoval": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 16,
+      "ctr": 0
+    },
+    "petzl drum sticks review 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "polyrhythm songs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "polyrhythmic bands": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 45,
+      "ctr": 0
+    },
+    "polyrhythmic metal bands": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "popular death metal bands": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "portnoy drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11.5,
+      "ctr": 0
+    },
+    "portnoy drumset": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "post hardcore drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7.333333333333333,
+      "ctr": 0
+    },
+    "post metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "powerslave bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "progressive": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "raining blood bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "raining blood tempo": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "randy castillo": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "ray luzier drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 11.2,
+      "ctr": 0
+    },
+    "ray luzier drum set": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12.333333333333334,
+      "ctr": 0
+    },
+    "ray luzier drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 8.125,
+      "ctr": 0
+    },
+    "ray luzier drumset": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "raymond herrera": {
+      "impressions": 24,
+      "clicks": 0,
+      "position": 9.833333333333334,
+      "ctr": 0
+    },
+    "raymond herrera drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6.75,
+      "ctr": 0
+    },
+    "riccardo merlini": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "richard christy drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 17,
+      "ctr": 0
+    },
+    "richard christy drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "richard christy drums": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 12.5,
+      "ctr": 0
+    },
+    "richard christy on drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 18,
+      "ctr": 0
+    },
+    "rock metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "rock/metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "rust in peace": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "rust in peace drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "sabian artist": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "sabian artists": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "sarah thawer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "scott halpern drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "scott travis drum setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 19,
+      "ctr": 0
+    },
+    "scott travis drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12,
+      "ctr": 0
+    },
+    "scott travis judas priest": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 11.571428571428571,
+      "ctr": 0
+    },
+    "seamless drum shield": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 20,
+      "ctr": 0
+    },
+    "shadows fall drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "shannon larkin": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 30,
+      "ctr": 0
+    },
+    "shannon larkin drum kit": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 3.2,
+      "ctr": 0
+    },
+    "shannon larkin drum setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5,
+      "ctr": 0
+    },
+    "sila nyatakan": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "simon gattringer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "sjc jay weinberg snare": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "slayer raining blood bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "slayers fastest song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "slipknot drum kit": {
+      "impressions": 11,
+      "clicks": 0,
+      "position": 10.636363636363637,
+      "ctr": 0
+    },
+    "slipknot drum set": {
+      "impressions": 13,
+      "clicks": 0,
+      "position": 8.384615384615385,
+      "ctr": 0
+    },
+    "slipknot drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 6.75,
+      "ctr": 0
+    },
+    "slipknot drummer drum set": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 8.6,
+      "ctr": 0
+    },
+    "slipknot drumset": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "slipknot joey jordison drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "slipknot percussion setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "slipknot spinning drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "slit your guts bpm": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "sludge drum": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 7.75,
+      "ctr": 0
+    },
+    "soen drummer": {
+      "impressions": 9,
+      "clicks": 0,
+      "position": 10.444444444444445,
+      "ctr": 0
+    },
+    "song with the highest bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "sonor": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "sound of perseverance drummer": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "speed metal songs": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "splash cymbal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "st anger": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "st anger drum": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "st anger drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "st anger snare": {
+      "impressions": 16,
+      "clicks": 0,
+      "position": 9.8125,
+      "ctr": 0
+    },
+    "st anger snare sample": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "st. anger snare": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 9.333333333333334,
+      "ctr": 0
+    },
+    "steelcase drum set review 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "stewart copeland schlagzeug": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "supermassive black hole muse bpm": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "tama artstar ii lars ulrich": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "tama charlie benante snare": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "tama drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "tama drums artists": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "tama eloy casagrande": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "tama lars ulrich": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "tama lars ulrich drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "teuerste": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "the ghost inside drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "the hardest": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "the sound of perseverance drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "thomas lang drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "thrash": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "thrash metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "thrash metal drummers": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "tilo methods of mayhem": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "tim yeung": {
+      "impressions": 89,
+      "clicks": 0,
+      "position": 12.123595505617978,
+      "ctr": 0
+    },
+    "tim yeung drummer": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 13,
+      "ctr": 0
+    },
+    "todd sucherman": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "tomas haake cymbal setup": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 11.333333333333334,
+      "ctr": 0
+    },
+    "tomas haake cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "tomas haake drum kit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 33,
+      "ctr": 0
+    },
+    "tomas haake drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "tomas haake drum setup": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "tomas haake setup": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "tool drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "tool drummer drum kit": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "tool drummer kit": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 11.583333333333334,
+      "ctr": 0
+    },
+    "tool drummer setup": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "tools drummer drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "top 1 nya apa": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "top 10 best metal drummers": {
+      "impressions": 8,
+      "clicks": 0,
+      "position": 9.375,
+      "ctr": 0
+    },
+    "top 10 fastest drummers": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.666666666666667,
+      "ctr": 0
+    },
+    "top 10 metal drummers of all time": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "top 15 list": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "top 5 minimal kick pedals": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 5.25,
+      "ctr": 0
+    },
+    "top brands for rock and metal drumming": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 14.4,
+      "ctr": 0
+    },
+    "top metal drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "top metal drummers of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 9,
+      "ctr": 0
+    },
+    "top rated snare drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "tosh peterson": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "travis scott drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "triggers for drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "trivium alex bent": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "trivium drummer alex bent": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "trivium drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "tuning drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 38,
+      "ctr": 0
+    },
+    "types cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 70,
+      "ctr": 0
+    },
+    "types of cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 30,
+      "ctr": 0
+    },
+    "types of cymbals drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 66,
+      "ctr": 0
+    },
+    "types of cymbals for drums": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 66,
+      "ctr": 0
+    },
+    "types of cymbals on a drum set": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 68,
+      "ctr": 0
+    },
+    "types of drum cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 65,
+      "ctr": 0
+    },
+    "types of drum set cymbals": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 59,
+      "ctr": 0
+    },
+    "under 500": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "valve drum set review 2026": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "vinnie paul cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 7.5,
+      "ctr": 0
+    },
+    "vinnie paul drum set": {
+      "impressions": 12,
+      "clicks": 0,
+      "position": 8.166666666666668,
+      "ctr": 0
+    },
+    "vinnie paul drumkit": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "vinnie paul drums": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 12.333333333333334,
+      "ctr": 0
+    },
+    "vinnie paul setup": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 2.5,
+      "ctr": 0
+    },
+    "vinnie paul snare bomb": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 23.5,
+      "ctr": 0
+    },
+    "volta band danny carey": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "waltteri opeth": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "waltteri vayrynen": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 10.5,
+      "ctr": 0
+    },
+    "waltteri väyrynen": {
+      "impressions": 56,
+      "clicks": 0,
+      "position": 11.982142857142858,
+      "ctr": 0
+    },
+    "waltteri väyrynen puolanka": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 14,
+      "ctr": 0
+    },
+    "wardgear": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 70,
+      "ctr": 0
+    },
+    "welche schlagzeug marke ist die beste": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "wer ist der beste schlagzeuger der welt": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "what are the best hearing protection options for musicians": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "what are the top-rated ride cymbals in 2023?": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "what bpm is iron man by black sabbath": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "what cymbals did joey jordison use": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 5.4,
+      "ctr": 0
+    },
+    "what cymbals does danny carey use": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 7.7,
+      "ctr": 0
+    },
+    "what cymbals does lars ulrich use": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 6.4,
+      "ctr": 0
+    },
+    "what drum kit did joey jordison use": {
+      "impressions": 10,
+      "clicks": 0,
+      "position": 3.9,
+      "ctr": 0
+    },
+    "what drum kit does lars ulrich use": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.666666666666667,
+      "ctr": 0
+    },
+    "what drum set did joey jordison use": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "what drums did joey jordison use": {
+      "impressions": 6,
+      "clicks": 0,
+      "position": 4.333333333333334,
+      "ctr": 0
+    },
+    "what drums does danny carey use": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 9.75,
+      "ctr": 0
+    },
+    "what drums does lars ulrich use": {
+      "impressions": 7,
+      "clicks": 0,
+      "position": 8.571428571428571,
+      "ctr": 0
+    },
+    "what is a gravity blast in drumming": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "what is slayers fastest song": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "what is the fastest metal song": {
+      "impressions": 5,
+      "clicks": 0,
+      "position": 4.4,
+      "ctr": 0
+    },
+    "what is the fastest slayer song": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 9.5,
+      "ctr": 0
+    },
+    "what is the single best": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "what other bands": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "what snare did joey jordison use": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8.5,
+      "ctr": 0
+    },
+    "what snare did lars use on st anger": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 5.666666666666667,
+      "ctr": 0
+    },
+    "what snare does danny carey use": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3.5,
+      "ctr": 0
+    },
+    "what snare does eloy casagrande use": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "what snare was used on st anger": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "what sticks does eloy casagrande use": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "whats the differnece": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "when did dirk verbeuren join megadeth": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 25,
+      "ctr": 0
+    },
+    "when did eloy casagrande join slipknot": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 11,
+      "ctr": 0
+    },
+    "when did he start drumming": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "when did scott travis join judas priest": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "which drummers blend metal technique with jazz fusion best?": {
+      "impressions": 3,
+      "clicks": 0,
+      "position": 4.666666666666666,
+      "ctr": 0
+    },
+    "who are the best progressive metal drummers to study?": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "who are top fusion-influenced drummers in progressive metal?": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 4.5,
+      "ctr": 0
+    },
+    "who drummed on hail to the king": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5.5,
+      "ctr": 0
+    },
+    "who is considered the best metal drummer of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    },
+    "who is the best drummer in metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "who is the best metal drummer": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "who is the best metal drummer of all time": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "who is the drummer for deftones": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 15,
+      "ctr": 0
+    },
+    "who is the fastest drummer in metal": {
+      "impressions": 26,
+      "clicks": 0,
+      "position": 5.038461538461538,
+      "ctr": 0
+    },
+    "who is the fastest drummer in the world": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "who is the fastest metal drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "who is the greatest metal drummer of all time": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "who played drums on hail to the king": {
+      "impressions": 4,
+      "clicks": 0,
+      "position": 6.75,
+      "ctr": 0
+    },
+    "with actual words": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "world's fastest drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 22,
+      "ctr": 0
+    },
+    "worlds fastest drummer": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 69,
+      "ctr": 0
+    },
+    "xbox drum sticks review 2025": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 5,
+      "ctr": 0
+    },
+    "y bateria": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 6,
+      "ctr": 0
+    },
+    "y de metal": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "yes": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 3,
+      "ctr": 0
+    },
+    "zildjian artists": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 8,
+      "ctr": 0
+    },
+    "zildjian cap": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "zildjian cymbals": {
+      "impressions": 2,
+      "clicks": 0,
+      "position": 6.5,
+      "ctr": 0
+    },
+    "zildjian drummers": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 2,
+      "ctr": 0
+    },
+    "джент кит": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 10,
+      "ctr": 0
+    },
+    "ก่อนหน้านั้นละ": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 4,
+      "ctr": 0
+    },
+    "テクデス": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 7,
+      "ctr": 0
+    },
+    "헤드뱅잉 초고난도": {
+      "impressions": 1,
+      "clicks": 0,
+      "position": 1,
+      "ctr": 0
+    }
+  }
+}

@@ -9,7 +9,7 @@
 
 ## Overview
 
-Shannon Larkin has been the drummer for Godsmack since 2002 — one of the most commercially successful hard rock bands in American music, with multi-platinum albums and headline slots at some of the largest rock festivals in the world. His setup blends hard rock power with heavy metal precision, a combination that has defined Godsmack's rhythmic identity across seven studio albums.
+Shannon Larkin was Godsmack's drummer from 2002 until his retirement in 2024 — one of the most commercially successful hard rock bands in American music, with multi-platinum albums and headline slots at some of the largest rock festivals in the world. His setup blends hard rock power with heavy metal precision, a combination that has defined Godsmack's rhythmic identity across seven studio albums.
 
 Born on April 24, 1967, in Chicago, Illinois, Larkin built his professional foundation with Wrathchild America (thrash metal, 1989) and Ugly Kid Joe (whose "Everything About You" became a worldwide hit in 1992), arriving in the Godsmack lineup with more than a decade of professional experience already behind him. That experience shows in his playing: disciplined, punishing where the music demands it, and always locked into the groove that makes Godsmack's brand of heavy rock so immediately identifiable.
 
@@ -84,7 +84,7 @@ Shannon Larkin arrived at Godsmack with a resume built on professional gigs acro
 
 ## Key Facts
 
-- Godsmack's drummer since 2002 — first album: Faceless (2003)
+- Godsmack's drummer 2002-2024 (retired) — first album: Faceless (2003)
 - ddrum Dios Series kit — Ddrum signature artist since the mid-2000s
 - ddrum Dios 14" x 6.5" Maple snare
 - Sabian AAX series cymbals — 14" Stage Hi-Hats, X-Plosion Crashes, AAX Stage Ride
@@ -138,4 +138,4 @@ A: Shannon Larkin uses the DW 9000 Series double bass pedal. The DW 9000 is one 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

@@ -109,7 +109,7 @@ A: On Godsmack's *Faceless* (2003), Shannon Larkin used a ddrum Dios Series kit 
 
 **Q: What cymbals does Shannon Larkin use?**
 
-A: Shannon Larkin is a Sabian endorsee. On *Faceless* (2003), he used the Sabian AAX series — a machine-hammered, bright-voiced line known for its fast-speaking, aggressive character suited to hard rock production. His Faceless-era AAX setup included 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Stage Ride, and an 18" Chinese cymbal. Larkin has kept this same Sabian AAX configuration across his entire Godsmack career and current touring, with the AAX series remaining his consistent hi-hat, crash, and ride choice. See the [Shannon Larkin drum setup](/articles/shannon-larkin-drum-setup) for his complete current cymbal configuration.
+A: Shannon Larkin is a Sabian endorsee. On *Faceless* (2003), he used the Sabian AAX series — a machine-hammered, bright-voiced line known for its fast-speaking, aggressive character suited to hard rock production. His Faceless-era AAX setup included 14" Stage Hi-Hats, 18" and 19" X-Plosion Crashes, a 21" Stage Ride, and an 18" Chinese cymbal. Larkin kept this same Sabian AAX configuration across his entire two-decade Godsmack tenure (2002-2024), with the AAX series remaining his consistent hi-hat, crash, and ride choice. See the [Shannon Larkin drum setup](/articles/shannon-larkin-drum-setup) for his complete cymbal configuration.
 
 **Q: Why did Faceless debut at #1 on the Billboard 200?**
 
@@ -117,7 +117,7 @@ A: Godsmack's *Faceless* (2003) debuted at #1 on the Billboard 200 on the streng
 
 **Q: When did Shannon Larkin join Godsmack?**
 
-A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stewart. *Faceless* (2003) was his first full studio album with the band and proved immediately that the transition had strengthened Godsmack's musical foundation. Larkin came to the band with extensive professional experience: Wrathchild America (thrash metal, late 1980s–early 1990s) and Ugly Kid Joe (whose "Everything About You" reached worldwide commercial success in 1992). He has remained Godsmack's drummer through all subsequent releases, including *IV* (2006), *The Oracle* (2010), *1000hp* (2014), *When Legends Rise* (2018), and *Lighting Up the Sky* (2023). See the [Shannon Larkin drummer profile](/drummer/shannon-larkin) for his complete career history.
+A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stewart. *Faceless* (2003) was his first full studio album with the band and proved immediately that the transition had strengthened Godsmack's musical foundation. Larkin came to the band with extensive professional experience: Wrathchild America (thrash metal, late 1980s–early 1990s) and Ugly Kid Joe (whose "Everything About You" reached worldwide commercial success in 1992). He remained Godsmack's drummer through all subsequent releases, including *IV* (2006), *The Oracle* (2010), *1000hp* (2014), *When Legends Rise* (2018), and *Lighting Up the Sky* (2023), retiring from the band in 2024. See the [Shannon Larkin drummer profile](/drummer/shannon-larkin) for his complete career history.
 
 ## Related Articles
 
@@ -136,4 +136,4 @@ A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stew
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*

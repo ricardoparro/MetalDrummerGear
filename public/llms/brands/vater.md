@@ -4,7 +4,7 @@ Vater is a family-owned Massachusetts stick maker with roots in a 1950s Boston d
 
 ## Metal Drummers Who Use Vater
 
-- Jay Weinberg (Slipknot, Suicidal Tendencies) — 908 signature model (blends 5A/5B proportions)
+- Jay Weinberg (ex-Slipknot, ex-Suicidal Tendencies) — 908 signature model (blends 5A/5B proportions)
 - Mike Mangini (ex-Dream Theater) — VHMMWP Wicked Piston signature model
 - Derek Roddy (Hate Eternal, Nile) — 5B (stock model, no signature model)
 - Brann Dailor (Mastodon) — 5B Wood Tip (confirmed endorser of the stock model, no custom signature)
@@ -18,7 +18,7 @@ Vater is a family-owned Massachusetts stick maker with roots in a 1950s Boston d
 ## FAQ
 
 Q: What drumsticks does Jay Weinberg use?
-A: Jay Weinberg (Slipknot, Suicidal Tendencies) plays the Vater 908, a signature model blending 5A and 5B proportions.
+A: Jay Weinberg (ex-Slipknot, ex-Suicidal Tendencies) plays the Vater 908, a signature model blending 5A and 5B proportions.
 
 Q: What sticks does Mike Mangini use?
 A: Mike Mangini plays the Vater Wicked Piston (VHMMWP), a hickory signature model with a long taper and wood tip.
@@ -48,7 +48,7 @@ The Vaters opened a dedicated factory in Holbrook, Massachusetts on October 22, 
 - **1988** — The Vater family opens a dedicated factory in Holbrook, Massachusetts.
 - **1991** — Alan and Ron Vater launch Vater Percussion as its own branded company.
 
-**Metal era:** Vater's consistency-first manufacturing has built a metal following anchored by signature models: Jay Weinberg (Slipknot) plays the 908, and Mike Mangini (ex-Dream Theater) the Wicked Piston. Derek Roddy (Hate Eternal, Nile) and Brann Dailor (Mastodon) are both confirmed endorsers of Vater's stock 5B Wood Tip.
+**Metal era:** Vater's consistency-first manufacturing has built a metal following anchored by signature models: Jay Weinberg (ex-Slipknot) plays the 908, and Mike Mangini (ex-Dream Theater) the Wicked Piston. Derek Roddy (Hate Eternal, Nile) and Brann Dailor (Mastodon) are both confirmed endorsers of Vater's stock 5B Wood Tip.
 
 **Source:** [NAMM Oral History — Alan Vater](https://www.namm.org/library/oral-history/alan-vater) · [Vater Percussion — Wikipedia](https://en.wikipedia.org/wiki/Vater_Percussion)
 

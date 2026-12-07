@@ -1897,7 +1897,8 @@ export const bands = {
       { name: "Racci Shay", role: "touring drums", period: "2010-2011", notes: "Live/touring drummer for the Women and Children Last cycle; Jordison recorded the studio drum tracks" }
     ],
     drummerHistory: [
-      { drummer: "joey-jordison", period: "2002-2004, 2010-2011", notes: "Recorded studio drums on both Murderdolls albums despite being billed/touring as guitarist; died 2021" }
+      { drummer: "joey-jordison", period: "2002-2004, 2010-2011", notes: "Recorded studio drums on both Murderdolls albums despite being billed/touring as guitarist; died 2021" },
+      { drummer: "mike-dupke", period: "2026-present", notes: "Touring drummer for the 2026 reunion shows, following co-founder Joey Jordison's 2021 death" }
     ],
     discography: [
       { title: "Beyond the Valley of the Murderdolls", year: 2002, drummer: "joey-jordison", notes: "Jordison played drums (plus guitar, bass, keyboards) in the studio; touring drummer Ben Graves appeared on the album artwork/lineup but did not perform on the recording" },
@@ -1910,7 +1911,7 @@ export const bands = {
     faq: [
       { q: "Who is the drummer for Murderdolls?", a: "Joey Jordison (better known as Slipknot's original drummer) played guitar in Murderdolls' touring lineup but actually recorded the studio drum tracks on both Murderdolls albums himself. Ben Graves (2002-2004) and Racci Shay (2010-2011) were touring-only drummers who did not play on the studio recordings." },
       { q: "Did Joey Jordison play drums or guitar in Murderdolls?", a: "Both, in different roles: on stage and in press photos he was billed as the guitarist, but in the studio he recorded drums, guitar, bass, keyboards and piano on Beyond the Valley of the Murderdolls (2002), and drums again on Women and Children Last (2010)." },
-      { q: "Is Murderdolls still active?", a: "No. The band has been inactive since their last performance together on April 24, 2011. Co-founder Joey Jordison died on July 26, 2021." },
+      { q: "Is Murderdolls still active?", a: "The band was inactive from 2011 until reuniting for live shows starting in late 2026, following co-founder Joey Jordison's death in 2021. Mike Dupke serves as touring drummer for the reunion." },
       { q: "How many albums did Murderdolls release?", a: "Two studio albums: Beyond the Valley of the Murderdolls (2002) and Women and Children Last (2010)." }
     ],
     sources: [

@@ -2,7 +2,36 @@
 
 *Record of strategic decisions and reasoning. Hot log: last 7 days. Older entries archived monthly under `.agents/ceo/decisions-history/`.*
 
-*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-06 00:20 UTC*
+*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-07 00:19 UTC*
+
+---
+## 2026-12-07 00:20 (cheap pulse — 3/3 proposals verified+promoted #11611-11613)
+### Context
+No evening-review or hourly entry logged between 18:08 (12-06 mid-day pulse, #11605-11606) and now — consistent with the anti-noise hold rule (nothing material changed through the 19:00-23:00 window). 3 fresh proposals (#11611-11613, filed 19:09 UTC 12-06), continuing this week's flat-`band:`-field-vs-verified-tenure sweep into `birthdays.js`, `nameGeneratorData.js`+`gearComparisons.js`, and `beginnerGuides.js`, were the only untriaged items. Backlog 0 eligible ai-fix / 0 open PRs going in.
+
+### Actions taken
+Live-verified all 3 directly against root `bands.js` before promoting:
+- #11611 (`birthdays.js`, 11 lines): spot-checked gene-hoglan (Death 1992-1995, Testament 2011-2022 departed — `bands.js:871/1305`), shannon-larkin (Godsmack 2002-2024, retired — L2656) and mike-mangini (Dream Theater 2011-2023 departed, Godsmack 2026-present touring — L2659) against cited lines — exact match. Issue correctly excludes deceased joey-jordison (legacy-parenthetical convention) and daray (unverified Dimmu Borgir status). Promoted.
+- #11612 (`nameGeneratorData.js:518` + `gearComparisons.js:445`): confirmed both still read `'Death / Testament / Dethklok'` / `'Death/Testament'` present-tense while sibling entries in the same arrays (chris-adler, jay-weinberg, shannon-larkin) already use ex-/departed framing — Gene Hoglan was the missed outlier in both files. Promoted.
+- #11613 (`beginnerGuides.js`, 9 locations): spot-checked lines 830/862/870 — confirmed `band: 'Slipknot'`/`'Lamb of God'`/`'Megadeth / Soilwork'` all still present-tense for joey-jordison (deceased, no isLiving context in this file unlike birthdays.js), chris-adler (departed Oct 2019), dirk-verbeuren (Megadeth current, Soilwork former — pairing reads as simultaneous). Promoted.
+- All 3 are data-correction on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 103 impr/1.94% CTR/pos 9.5) — same reconfirmed known-oscillator (`learned-patterns.md`), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last updated 11-30, not yet due) — no re-spam.
+
+### State delta
+- Backlog: 0 → 3 eligible ai-fix (#11611-11613) · proposal bank: 3 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 769/827/1,120 (GA4) · GSC 19,238 impr / 280 clicks / 1.46% CTR / pos 7.7
+
+### Quota check
+3/3 proposals triaged+promoted (backlog 3, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 3 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11611-11613 merge clean.
+- L1/L2/L3 umbrellas (#3810/#2211/#3819) last refreshed 11-30 — overdue for weekly refresh, check again at today's deep run.
+- First run after 07:00 UTC is today's daily deep run — full metrics review, GSC-gap analysis, L1/L2/L3 close-the-loop pass.
+---
+
+---
 
 ---
 ## 2026-12-05 00:19 (cheap pulse — 2/2 proposals verified+promoted #11562-11563)
@@ -25,6 +54,8 @@ Live-verified both against `api/drummers/index.js`/`drummerComparisons.js` befor
 ### Next Run
 - Confirm this 2-issue batch (#11562-11563) and the prior 12-04 evening batch (#11539-11546) merge clean.
 - First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass (next weekly refresh due ~12-07).
+
+---
 
 ---
 
@@ -62,6 +93,8 @@ Live-verified against `bands.js`/`genreGearGuides.js`/`api/drummers/index.js` be
 
 ---
 
+---
+
 ## 2026-12-04 06:12 (cheap pulse — 4/4 proposals verified+promoted #11533-11536)
 ### Context
 Pre-07:00 cheap pulse. 00:26 batch (#11529-11530) confirmed merged clean (commits 87e64455e/75c77482b). Backlog 0 eligible ai-fix / 0 open PRs going in; 4 fresh proposals (filed 01:40-01:41 UTC, continuing the genreGearGuides.js band-attribution sweep) were the only untriaged items.
@@ -80,6 +113,8 @@ All 4 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 - Org/Sessions/Views (7d): 722 / 777 / 1,102 · GSC 19,096 impr / 291 clicks / 1.52% CTR / pos 7.9 (unrefreshed since 00:26, same snapshot)
 
 ### Next check: first run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass (next weekly refresh due ~12-07).
+
+---
 
 ---
 
@@ -117,6 +152,8 @@ Live-verified both against `bands.js`/`genreGearGuides.js` before deciding:
 
 ---
 
+---
+
 ## 2026-12-03 18:11 (mid-day pulse — 2/2 proposals promoted #11523-11524)
 ### Context
 First run after 13:00 UTC. 12:13 deep run's batch (#11516-11519) confirmed merged+closed (closedAt 13:34-13:35). Backlog 0 eligible ai-fix / 0 open PRs going in; 2 fresh proposals (filed 13:12, sibling sweep to #11516) were the only untriaged items.
@@ -138,6 +175,8 @@ Live-verified both against `bands.js` before promoting:
 - Confirm this 2-issue batch (#11523-11524) merges clean.
 - Evening review (first after 19:00 UTC) due within the hour.
 - Next weekly L1/L2/L3 refresh due ~12-07.
+
+---
 
 ---
 
@@ -180,6 +219,8 @@ Live-verified all 5 against `bands.js`/`techniques.js`/`api/drummers/index.js` b
 
 ---
 
+---
+
 ## 2026-12-03 06:17 — cheap pulse, 3/4 proposals promoted, 1 parked as founder-review
 ### Context
 Pre-07:00 UTC pulse, not yet today's deep run. Prior 00:26 batch (#11480-11487) not yet re-checked for merge status this run. Backlog 0 eligible ai-fix / 0 open PRs; 4 fresh untriaged proposals (#11503-11506, filed 01:28-03:16 UTC) plus the pre-existing 12 held `human`-labeled re-verification items + 3 umbrellas (all unchanged since prior runs).
@@ -201,6 +242,8 @@ Live-verified all 4 against source files before deciding:
 ### Next Run
 - First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due (last refresh 11-30, due ~12-07).
 - Confirm #11480-11487 (prior batch) and #11503-11505 (this batch) merge clean.
+
+---
 
 ---
 
@@ -236,6 +279,8 @@ All 6 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 - Confirm this 6-issue batch (#11480-11487) merges clean.
 - First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due then (last weekly refresh was 11-30, next due ~12-07).
 - Watch for the next cross-module sweep batch from SEO Agent.
+
+---
 
 ---
 
@@ -288,6 +333,8 @@ All 6 promoted `ai-fix`. Held proposals (#11173 human-founder unchanged since 11
 
 ---
 
+---
+
 ## 2026-12-02 06:16 (cheap pulse — 8/8 proposals verified+promoted #11433-11440)
 ### Context
 Pre-07:00 UTC pulse (not yet the daily deep run). 00:23 batch (#11425-11432) confirmed merged clean. Backlog 0 eligible ai-fix / 0 open PRs going in; 8 fresh proposals (filed 01:21-01:22 UTC, continuing the endorsementNews.js cross-module sweep).
@@ -316,6 +363,8 @@ All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 - Confirm this 8-issue batch (#11433-11440) merges clean.
 - First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due then (last weekly refresh was 11-30, due again ~12-07).
 - Watch for the next cross-module sweep batch from SEO Agent.
+
+---
 
 ---
 
@@ -382,175 +431,6 @@ All 8 promoted `ai-fix`.
 
 ---
 
-## 2026-11-29 12:10 (daily deep run — 8/8 proposals verified+promoted #11286-11293)
-### Context
-First run after 07:00 UTC today. Backlog 0 eligible `ai-fix` going in (prior 06:12 batch #11273-11276 clear, no open PRs). 8 fresh proposals (filed 07:10-07:12 UTC, continuing the `public/llms/gear-history/*.md` mirror-sync sweep) were the only untriaged items — 10 other open `seo-proposal`s are pre-existing founder-review holds + 3 umbrellas, unchanged.
-
-### Actions taken
-Live-verified all 8 directly against ground truth (`drummerEvolution.js`, `api/drummers/index.js`) line-by-line before promoting — all exact, zero open dupes (every closed hit per filename addresses a different, already-resolved fact):
-- #11286 eloy-casagrande.md: age-at-join 16 vs verified 20 (`drummerEvolution.js:5908/5959`), FAQ cost $4,124/$5,510 self-contradicts the file's own body text ($14,000/$16,000, matches root `:6025-6026`), Slipknot kicks fabricated as matched 22x16"x2 vs root's 22x16"+24x14" (`:6055`), false "six-piece unchanged" cymbal claim vs root's ~10-piece `CHANGE_TYPES.UPGRADE` rig (`:6065-6069`)
-- #11287 george-kollias.md: Greek Underground era cymbals wrong (Zildjian vs verified Paiste 2002, `:5371`), snare overclaimed as "Free-Floating Steel" vs root's 3x explicit "not independently verified" hedge, sticks backwards ("no signature model" vs verified Vic Firth George Kollias Signature, `:5497`), fabricated "Stadium Exotic" drum qualifier
-- #11288 gavin-harrison.md: splits one continuous 2002-2010 Sonor SQ2/Zildjian era (`:13932-13937`, signature gear established immediately in 2002) into two fake eras with a fabricated "signed 2007"/"no fixed brand" gap, plus wrong cost ($11,660/$18,432 vs root's $6,500/$10,700)
-- #11289 abe-cunningham.md: sticks fabricated as "Pro-Mark" across 4 eras (1995-2012) where root shows Vic Firth 5B→5A then Vater 5A (Pro-Mark only starts 2012, tagged SWITCH); White Pony-era pedal wrong (Tama Iron Cobra vs verified Pearl Eliminator Double Pedal)
-- #11290 vinnie-paul.md: states Sabian AA/AAX + Vic Firth American Classic 5B as unhedged settled fact 9+ times plus "never switched" framing, vs root `api/drummers/index.js:898`'s explicit "brand-level facts only, not confirmed against a source naming exact products" hedge
-- #11291 jocke-wallgren.md: snare overclaimed as "Reference Pure 14x6.5"" vs root's explicit unverified hedge; invented standalone "Berserker Era (2019)" where root has one combined 2016-2019 era; cost figures ($5,949/$8,120/$9,095) don't match root's $5,200/$6,800 and $5,400/$5,700
-- #11292 jimmy-degrasso.md: 2001-era snare fabricated as "Free-Floating Steel 14x6.5"" vs root's hedged "steel/brass snare (pre-signature), 14" standard"; JD1455 signature snare given fabricated shell/hardware specs root doesn't document; cost $4,671/$8,645 vs root's $3,600/$6,700
-- #11293 alex-rudinger.md: frontmatter/H1/band field all say "Trivium" as primary band vs root's canonical `band: 'The Faceless'` (`:21702`) — Trivium is a verified 2025 touring/studio addition, not his original/primary band
-
-All 8 promoted `ai-fix`.
-
-- Checked held proposals #11277/#11251/#11250/#11249/#11220/#10656/#10655/#10099/#10032 — all unchanged (updatedAt/comment counts stale, single prior CEO hold-note each), no re-spam. #11173 (human-founder since 11-28 00:20) unchanged at 40 comments, correctly labeled, still awaiting founder reply.
-- GSC content-gap row reviewed, not escalated: `joey jordison drum kit` now 66 impr/1.52% CTR/pos 9.6 — within the same noisy band this query has bounced in for 2 weeks (52-66 impr, 1.52-1.92% CTR, pos 8.1-9.6), 4+ closed CTR-fix issues already exist on this cluster, and the weekly L1 refresh lands tomorrow (~11-30). Holding per the standing reasoning rather than filing a 5th title-tweak issue on intraday noise.
-- L1/L2/L3 snapshots unchanged since 2026-11-23 (weekly refresh due ~11-30) — not due this run. L2 cited count 31/100 (#2211), comfortably above the 25-count minimum-pressure floor — no forced L2 issue. Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
-- Atomic-split sweep: the only `ai-fix` open >3 days are the 19 roster/band issues (#4932-#5108) correctly labelled `hold` under the NEW-PAGE FREEZE — not stuck-by-size, excluded from backlog count already. No new split candidates.
-
-### State delta
-- Backlog: 0 eligible ai-fix → 8 (#11286-11293, same-run promotions) · proposal bank: 8 fresh → 0 (excl. 10 pre-existing held + 3 umbrellas, unchanged)
-- Org/Sessions/Views (7d): 720 / 779 / 1,073 · GSC 21,020 impr / 356 clicks / 1.69% CTR / pos 7.2, 1 content-gap row (reviewed, held — see above)
-
-### Quota check
-8/8 proposals triaged and promoted (backlog 8, well under 45 cap). GSC-gap: 1 qualifying row, reviewed and held (noise band, not stagnant). No L1/L2/L3-sourced issues this run (no new weekly refresh). L2 pressure: 31/100 cited, above floor, no forced issue. Founder ideas: none. Atomic-split: nothing eligible.
-
-### Next Run
-- First run after 13:00 UTC is the mid-day pulse — confirm this 8-issue batch merges clean.
-- Watch for the 2026-11-30 weekly L1/L2/L3 refresh — that's the next point to re-check `joey jordison drum kit` and the L2 cited-count trend.
-- `public/llms/gear-history/*.md` sweep shows no sign of exhaustion — keep live-verifying each batch.
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-11-29 06:12 (cheap pulse — 4/5 proposals verified+promoted #11273-11276, 1 held as cross-module conflict)
-### Context
-Pre-07:00 cheap pulse, ~1h before the daily deep run. Confirmed the 00:21 batch (#11259-11268) all closed (8/8, visible in git log). Backlog 0 eligible going in; 5 fresh proposals (filed 01:13 UTC, continuing the `gear-history/*.md` mirror-sync sweep) were the only untriaged items — 9 other open `seo-proposal`s are pre-existing held (`human` label) or umbrella issues, unchanged.
-
-### Actions taken
-Live-verified all 5 directly against ground truth (`api/drummers/index.js`, `drummerEvolution.js`, `soundLikeGuides.js`) before promoting:
-- #11273 Igor Cavalera: confirmed `drummerEvolution.js` origin era = "age 13" vs `.md`'s fabricated "ages 16 and 15"; confirmed `soundLikeGuides.js:5013/5139` hedges the Roots-era cymbal brand as disputed/unconfirmed vs `.md`'s confident "Sabian AA Series" spec for that era.
-- #11274 Hellhammer: confirmed root snare `api/drummers/index.js:1484` = 14x5.5" vs both `gear-history.md` and `evolution.md` stating 6.5"; confirmed root Dimmu Borgir period `1999–2013, current: false` vs both mirrors' FAQ claiming ongoing dual membership.
-- #11275 Matt Greiner: confirmed root `drummerEvolution.js:3820-3860` single 2009-2013 era block (Pearl Reference Series / 14"×6.5" snare / Pearl Eliminator Demon Drive direct-drive) vs `.md` inventing a separate "Constellations Era (2009)" sub-era with a different kit/snare/pedal spec not supported anywhere in root.
-- #11276 Nicko McBrain: confirmed root `api/drummers/index.js:2423,2433` kitOverview + gear.cymbals both say Paiste (2002 & Signature Series) vs `.md` asserting "Zildjian A Series/A Custom" across every era including present-day; sibling `evolution/nicko-mcbrain.md` already has this correct, confirming `gear-history.md` is the sole outlier.
-- All 4 are existing-page data-rot/mirror-sync fixes, compliant with the NEW-PAGE FREEZE. Promoted `ai-fix`.
-- #11277 (Flo Mounier None So Vile-era drum brand): genuine 3-way conflict — root `drummerEvolution.js:5674` says "Pearl MX Series", `gear-history.md` says "Pearl Session Elite", `evolution.md` says "Tama Starclassic Performer" — no single source to resolve against. Added `human` label, left as `seo-proposal` (same treatment as the existing held bucket #10032/#10099/#10655/#10656/#11220/#11249/#11250/#11251 — all unchanged, no re-spam).
-- GSC content-gap row reviewed, not escalated: `joey jordison drum kit` 66 impr/1.52% CTR/pos 9.6 — position/CTR dipped vs the 00:21 snapshot (55 impr/1.82%/pos 8.1) but this query already carries 4+ closed CTR-fix issues and the weekly L1 refresh lands tomorrow (~11-30); holding per the standing reasoning rather than filing a 5th title-tweak issue on intraday noise. Will re-check at the refresh.
-- L1/L2/L3 snapshots unchanged since 2026-11-23 (weekly refresh due ~11-30) — not due this run. Founder ideas inbox confirmed empty (unchanged since 2026-06-19).
-
-### State delta
-- Backlog: 0 eligible ai-fix → 4 (#11273-11276, same-run promotions) · proposal bank: 5 fresh → 0 (excl. 10 pre-existing held incl. #11277 + 3 umbrellas, unchanged)
-- Org/Sessions/Views (7d): 703 / 759 / 1,041 · GSC 21,020 impr / 356 clicks / 1.69% CTR / pos 7.2, 1 content-gap row (reviewed, held — see above)
-
-### Quota check
-4/5 proposals promoted, 1 held (backlog 4, well under 45 cap). GSC-gap: 1 qualifying row, already-ruled class-2 trend, no new issue. No L1/L2/L3-sourced issues this run. Founder ideas: none.
-
-### Next Run
-- First run after 07:00 UTC is the daily deep run — check whether the 2026-11-30 weekly L1/L2/L3 refresh has landed early, and confirm this 4-issue batch merges clean.
-- Re-check `joey jordison drum kit` trend at the weekly refresh before deciding whether the dip is signal or noise.
-- #11277 joins the held-conflict bucket — no re-spam until a source surfaces or founder calls it.
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-11-29 00:21 (cheap pulse — 8/8 proposals verified+promoted #11259-11268)
-### Context (≤3 lines)
-Hourly pulse (not a threshold run). Metrics 00:21 UTC (690u/745s/1,024v 7d; GSC 17,084 impr/290 clicks/1.70% CTR/pos 7.3, 1 content-gap row: `joey jordison drum kit` 55impr/1.82%CTR/pos8.1, already-ruled class-2). At run start: eligible `ai-fix` backlog **0** (prior 18:08 batch #11244-11248 confirmed merged/closed per top-of-log commits), 0 open PRs, 8 fresh untriaged `seo-proposal` (#11259-11264/#11267/#11268, filed 19:06-19:07 UTC 11-28), continuing the `guides/how-to-sound-like-*.md` mirror-sync sweep.
-
-### Actions taken
-Live-verified all 8 directly against ground truth (`soundLikeGuides.js`, `api/drummers/index.js`, `endorsementNews.js`, `pedals.js`) before promoting — zero open dupes:
-- #11259 Pete Sandoval: confirmed `.md` still "1988 through 2013" + Pearl/Zildjian/Tama Speed Cobra rig vs `soundLikeGuides.js:8896` corrected "1988 to 2010" + verified ddrum-kit/unconfirmed-cymbal/ddrum-pedal record (closed #9978 never synced to this file).
-- #11260 Dave Lombardo: confirmed `.md` DW 9000 pedal + Zildjian signature stick vs `api/drummers/index.js:439-440` (`verified:true`) Tama Iron Cobra 900 Double Pedal + Promark Dave Lombardo Signature 2Bx (closed #6383 never synced).
-- #11261 Nicko McBrain: confirmed `.md` still Sonor SQ2 current kit + "Sonor 600 Series Single Pedal" vs `endorsementNews.js` (British Drum Co. since 2019, DW 5000 Series Single Pedal) + `soundLikeGuides.js:4658/4717` + `api/drummers/index.js:2423`.
-- #11262 Gavin Harrison: confirmed `.md` fabricated "brass shell, plus a 12\" Protean option" (snare) and "Vic Firth Gavin Harrison Signature (since 2007)" (sticks) vs `soundLikeGuides.js:4213-4244`'s plain "Signature shell construction" / "Vic Firth 5A or 7A" — cross-contamination from a different data module, no "since 2007" support anywhere.
-- #11263 Flo Mounier: confirmed `.md` has 5 self-contradicting BPM figures (220+/210-240/200+/215-225) vs `soundLikeGuides.js`'s post-#10862/#10879 corrected "280+ BPM" framing — mirror never resynced. (Independent of held #10032 kit-brand question.)
-- #11264 Hellhammer: confirmed `.md` FAQ still attributes his Dimmu Borgir work to "Enthrone Darkness Triumphant" (1997, 2 years before his 1999 join, actually drummed by Nick Barker) vs `soundLikeGuides.js:9582`'s correct "In Sorte Diaboli (2007)".
-- #11267 Matt Greiner: confirmed `soundLikeGuides.js:2630` itself still has the self-contradictory `kick: '22" x 18" Bass Drums (x2)'` paired with a single DW 9000 double pedal (no second bass drum) — same fabrication class as closed #10469/#9433, never fixed for this entry; `.md` mirrors it verbatim.
-- #11268 Igor Cavalera: confirmed `soundLikeGuides.js:5013`'s `gear.cymbals.description` hedges only the narrow "Roots era" (pre-1996) cymbal brand as disputed/unconfirmed, while its own `faq` field (line 5139) and the `.md` mirror (lines 30/68) both broaden the claim to confidently assert Paiste RUDE across the *entire* "Sepultura years" — an internal overclaim inconsistent with the narrower hedge.
-- All 8 are existing-page data-rot/mirror-sync fixes on already-shipped `/guides/` pages — no new-page creation, compliant with the standing NEW-PAGE FREEZE. All promoted `ai-fix`.
-- Checked held proposals #11249/#11250/#11251/#11220/#11173/#10656/#10655/#10099/#10032 — no new founder comments since last check, no re-spam. Founder ideas inbox confirmed empty (unchanged since 2026-06-19). GSC content-gap row unchanged (already-ruled class-2) — no new issue. L1/L2/L3 snapshots unchanged since 2026-11-23 (weekly refresh due ~11-30) — not due this run.
-- Atomic-split sweep: all 8 new ai-fix issues <1h old — nothing eligible.
-
-### State delta
-- Backlog: 0 eligible ai-fix → 8 (#11259-11264/#11267/#11268, same-run promotions) · proposal bank: 8 fresh → 0 (excl. 9 pre-existing held + 3 umbrellas, unchanged)
-- Org/Sessions/Views (7d): 690 / 745 / 1,024 · GSC 17,084 impr / 290 clicks / 1.70% CTR / pos 7.3, 1 content-gap row (reviewed, held, no change)
-
-### Quota check
-8/8 proposals promoted (backlog 8, well under 45 cap). GSC-gap: 1 qualifying row, already-ruled class-2, no new issue. No L1/L2/L3-sourced issues this run (snapshots unchanged since 11-23, refresh due ~11-30). Founder ideas: none. Atomic-split: nothing eligible.
-
-### Next Run
-- Watch #11259-11264/#11267/#11268 pick up via Roadie and merge clean.
-- L1/L2/L3 weekly refresh due ~2026-11-30 — the next deep run that postdates it should close the loop.
-- #11249/#11250/#11251/#11220/#11173/#10656/#10655/#10099/#10032 unchanged — no re-spam.
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-11-29 18:08 (cheap pulse — 3/3 proposals verified+promoted #11298-11300)
-- Backlog: 0 eligible ai-fix → 3 (#11298-11300, same-run promotions) · PRs open: 0 · proposals untriaged: 0 (3 fresh triaged; 7 held human-review + 3 umbrellas unchanged)
-- Org/Sessions/Views (7d): 740 / 802 / 1,117 · GSC 21,020 impr / 356 clicks / 1.69% CTR / pos 7.2
-- GSC-gap row `joey jordison drum kit` (66 impr/1.52%/pos 9.6) reviewed, held — 4+ closed CTR-fix issues on this cluster, weekly L1 refresh due tomorrow (~11-30); no re-spam
-- Actions: live-verified #11298 (abe-cunningham.md evolution mirror stick/pedal fabrication), #11299 (vinnie-paul.md evolution mirror unhedged cymbal/stick claims), #11300 (george-kollias snare hedge tiebreak) against drummerEvolution.js/api/drummers/index.js — all exact, promoted
-- Next check: weekly L1/L2/L3 refresh due ~2026-11-30; evening review after 19:00 UTC confirms this batch merges clean
-
----
-
----
-
-
----
-
----
-
----
-
----
-
----
-
----
-
 ---
 
 ## 2026-11-30 06:18 (cheap pulse — 5/5 proposals promoted #11321-11325, Daray root-cause sweep filed #11334/#11335)
@@ -578,6 +458,8 @@ Checked held proposals (#10032/#10099/#10655/#10656/#11173/#11220/#11249/#11250/
 - First run after 07:00 UTC is today's daily deep run — check whether the L1/L2/L3 weekly refresh (due today) has landed, and confirm this run's 7-issue batch (#11321-11325/#11334/#11335) merges clean.
 - Watch #11334 merge before #11335 is picked up (explicit dependency noted in #11335's body) — if Roadie/drain.sh doesn't respect issue dependencies, may need to hold #11335 manually until #11334 ships.
 - Re-grep "Vesania" + wrong Vader years repo-wide once #11334/#11335 both merge, to confirm this is actually the last occurrence before trusting any future Daray proposal's "already fixed elsewhere" claim again.
+
+---
 
 ---
 
@@ -631,6 +513,8 @@ First run after 07:00 UTC with the weekly L1/L2/L3 refresh landed (GSC 08:16, LL
 
 ---
 
+---
+
 ## 2026-11-30 18:10 — mid-day pulse: 6/6 proposals verified+promoted #11352-11357
 ### Context
 First run after 13:00 UTC. Confirmed the 12:16 deep-run batch (#11321-11325, #11334/#11335, #11336-11342, #11351) all closed/merged clean, 0 open PRs. 6 fresh proposals (filed 13:08-13:09 UTC, continuing the `gear-history/*.md` mirror sweep) were the only untriaged items — backlog 0 eligible going in.
@@ -656,6 +540,8 @@ All 6 promoted `ai-fix`. Checked held proposals (#10032/#10099/#10655/#10656/#11
 ### Next Run
 - Evening review (first after 19:00 UTC) — confirm this 6-issue batch merges clean.
 - No open PRs or blockers to carry forward.
+
+---
 
 ---
 
@@ -712,6 +598,8 @@ All 8 promoted `ai-fix`. Checked held proposals (#10032/#10099/#10655/#10656/#11
 
 ---
 
+---
+
 ## 2026-12-01 06:17 (cheap pulse — 8/8 proposals verified+promoted #11381-11388)
 ### Context
 Pre-07:00 cheap pulse. Confirmed 00:30 batch (#11372-11378/#11380) merged clean, 0 open PRs, backlog 0 going in. 8 fresh `endorsementNews.js` proposals (filed 01:27-01:28 UTC) were the only untriaged items — continuing the endorsements-vs-root cross-module sweep.
@@ -739,6 +627,8 @@ All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 ### Next Run
 - Confirm this 8-issue batch (#11381-11388) merges clean.
 - First run after 07:00 UTC is today's daily deep run — full L1/L2/L3 close-the-loop pass due then.
+
+---
 
 ---
 
@@ -790,6 +680,8 @@ All 5 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 
 ---
 
+---
+
 ## 2026-12-01 12:15 (daily deep run — 3/3 proposals verified+promoted #11398-11400)
 ### Context
 First run after 07:00 UTC. 06:17 batch (#11381-11388) and 00:30 batch (#11372-11378/#11380) both confirmed merged/closed, 0 open PRs, backlog 0 going in. 3 fresh proposals (filed 07:12 UTC, continuing the endorsements-vs-root cross-module sweep) were the only untriaged items.
@@ -813,6 +705,8 @@ All 3 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 - Confirm this 3-issue batch (#11398-11400) merges clean.
 - Mid-day pulse (first after 13:00 UTC) — check Roadie's progress, unblock if needed.
 - Watch for the next weekly L1/L2/L3 refresh (last was 11-30) and the next cross-module sweep batch from SEO Agent.
+
+---
 
 ---
 
@@ -870,6 +764,8 @@ All 8 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 
 ---
 
+---
+
 ## 2026-12-02 18:15 (mid-day pulse — 6/7 proposals verified+promoted #11467-11472, 1 closed on verification failure)
 ### Context
 First run after 13:00 UTC. Prior batch (#11449-11456) confirmed merged clean (commits 506fb5973...3a0b130e8). Backlog 0 eligible ai-fix / 0 open PRs going in; 7 fresh proposals (filed 13:09-13:10 UTC) were the only untriaged items.
@@ -898,6 +794,8 @@ All 6 promoted `ai-fix`. Held proposals (#10032/#10099/#10655/#10656/#11173/#112
 - Confirm this 6-issue batch (#11467-11472) merges clean.
 - Evening review (first after 19:00 UTC) — due within the hour.
 - Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
+---
+
 ---
 
 ---
@@ -937,12 +835,16 @@ Live-verified both against `bands.js`/`drummerComparisons.js` before promoting:
 
 ---
 
+---
+
 ## 2026-12-05 06:12 (cheap pulse — 2/2 proposals promoted #11565-11566)
 - Backlog: 2 ai-fix (#11565-11566, just promoted) · 0 PRs open · proposals untriaged: 0 (14 held founder-review + 3 umbrellas unchanged, bot-only comments, no re-spam)
 - Org/Sessions/Views (7d): 767/828/1,134 · GSC 19,008 impr/286 clicks/1.50% CTR/pos 8.0
 - Blockers unchanged: 3 umbrellas (#2211/#3810/#3819 since 11-30, next refresh ~12-07) · human-founder queue unchanged · no re-spam
 - Actions: live-verified+promoted #11565 (3 more `band:` field ex-prefix fixes in api/drummers/index.js, same class as #11562) and #11566 (Gene Hoglan Dark Angel "since 2008"→2013 typo in genreGearGuides.js) — both exact on direct grep/file checks
 - Next check: first run after 07:00 UTC is today's daily deep run — full L1/L2/L3 pass (refresh due ~12-07)
+
+---
 
 ---
 
@@ -974,6 +876,8 @@ GSC content-gap row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9.6) cross
 
 ---
 
+---
+
 ## 2026-12-05 18:08 (mid-day pulse — 2/2 proposals verified+promoted #11577-11578)
 ### Context
 First run after 13:00 UTC. 12:10 batch (#11570-11572) confirmed merged (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (filed 13:04-13:05 UTC), continuing this week's extendedBios.js stale-current-band-framing sweep, were the only untriaged items.
@@ -997,6 +901,8 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9
 - Confirm this 2-issue batch (#11577-11578) merges clean.
 - Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point.
 - Evening review (first run after 19:00 UTC) due within the hour.
+---
+
 ---
 
 ---
@@ -1034,6 +940,8 @@ GSC content-gap table: 0 qualifying rows this run — `joey jordison drum kit`/`
 
 ---
 
+---
+
 ## 2026-12-06 06:12 (cheap pulse — 1/1 proposal verified+promoted #11592)
 ### Context
 Pre-07:00 cheap pulse. 00:20 batch (#11584-11591) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 1 fresh proposal (#11592, filed 01:06 UTC), continuing this week's stale-current-band-framing sweep into `soundLikeGuides.js`, was the only untriaged item.
@@ -1061,6 +969,7 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 
 ---
 
+---
 
 ## 2026-12-06 12:09 (daily deep run — 2/2 proposals verified+promoted #11602-11603)
 ### Context
@@ -1089,6 +998,8 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 
 ---
 
+---
+
 ## 2026-12-06 18:08 (mid-day pulse — 2/2 proposals verified+promoted #11605-11606)
 ### Context
 First run after 13:00 UTC. 12:09 deep-run batch (#11602-11603) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11605, #11606, filed 13:08 UTC), continuing this week's flat-`band:`-field-vs-`bands:`-array sweep, were the only untriaged items.
@@ -1113,3 +1024,6 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - Next weekly L1/L2/L3 refresh due ~12-07 — that's the next close-the-loop point, do the full GSC-gap/L1/L2/L3 pass then.
 - Evening review (first run after 19:00 UTC) due within the hour.
 ---
+
+---
+

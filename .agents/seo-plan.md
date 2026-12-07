@@ -20089,3 +20089,32 @@ Both filed issues dedup-checked (`gh issue list --state all --search`) — confi
 2. `gearComparisons.js`/`nameGeneratorData.js` full-file sweep for this bug class is exhausted (beyond #11612's scope). `public/llms/articles/*.md` (448 files) only spot-checked this run, not fully read — worth a deeper pass if bank stays low, focused on general/non-era-pinned article entries (same pattern as today's Shannon Larkin finding) for other drummers with known post-2019+ departures.
 3. Drum-chair watch: done for this week (group 2, Monday 2026-12-07). Next due Monday 2026-12-14, group 3 (pantera...volto per last run's pre-derived index range).
 4. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+---
+## 2026-12-07 ~14:1X UTC run (3rd run today — bank-capped audit + 2 proposals filed #11625-11626)
+
+### Bank check
+Open `seo-proposal` count at run start: 19 (well under the 45-top-up threshold, 80 cap) — filed up to a small batch rather than the full 8, per "quality over volume." Drum-chair watch already logged earlier today (group 2, Monday 2026-12-07) — skipped per the once-a-week rule.
+
+### Audit
+robots.txt (`api/robots.js`) explicitly allows all 8 AI crawlers — ✅ unchanged. `public/llms-full.txt` live (2.08MB, refreshed same run as metrics.md). ~2,012 `/llms/**/*.md` files live.
+
+### Proposals filed this run
+1. **#11625** — `top10Lists.js` (3 locations: Zildjian-list rank-4 reason + 2 FAQ answers) + `brands.js` Vater entry (3 locations) still carry bare, unqualified `Jay Weinberg (Slipknot)` / present-tense framing, propagated into 3 `public/llms/**` mirrors (`brands/vater.md`, `lists/best-metal-drummers-playing-zildjian-cymbals.md`, `lists.md`). Verified against `bands.js:269/276/1010/1025` — he has no current band (Slipknot 2014-2023, Suicidal Tendencies 2024-2026, both ended). Explicitly scoped OUT the already-tracked "908" stick-model root conflict (#11251) — band-tag fix only. Dupe-checked: no open/closed issue covers `top10Lists.js`'s Zildjian list or `brands.js`'s Vater-section band tag for this bug (closed #7071 fixed the model name in `brands.js` but its own suggested fix text left the bare "(Slipknot)" tag in place, which is why it survived).
+2. **#11626** — `genres.js:395` metalcore/djent FAQ still answers "best metalcore/djent drummers" with `"Chris Adler (Lamb of God)"` (tenure ended 2019 per `bands.js:1358/1387/1389`, Art Cruz current since). The derived mirror `public/llms/genres/metalcore.md` is already correct (fixed independently by closed #11518/#10504) — `genres.js` itself was the one un-swept surface, and nothing auto-regenerates it from `genres.js` (no `generate-llms-genre*` script references this file). Dupe-checked: no issue touches `genres.js:395` specifically.
+
+Both found via a drummer-rotation sweep (not file-rotation this time — picked specific recently-changed drummers and grepped site-wide for leftover unqualified/stale references), independent of each other and of all 15 currently-open `human`-review conflict issues (#10032-#11251) which were explicitly excluded from the search scope to avoid re-treading founder-review territory.
+
+### Metrics readout (07:05 UTC snapshot, unchanged this run)
+GA4 789u/849s/1,144v 7d. GSC 23,048 impr/338 clicks/1.47% CTR/pos 7.8. Content-gap: 1 row (`joey jordison drum set`, 118 impr/1.69% CTR/pos 9.4) — same reconfirmed known oscillator, holding, not re-filing.
+
+### Open proposals waiting on CEO triage
+- #11625, #11626 (this run, fresh)
+- #11620, #11621 (filed earlier today, per CEO's 12:11 run already promoted+merged — should be 0 untriaged from that batch by next check)
+- 15 held `human`-labeled founder-review conflicts (#10032 through #11251, unchanged)
+- 3 standing umbrellas (#2211, #3810, #3819)
+
+### Next run
+1. Watch #11625-11626 through CEO triage.
+2. The drummer-rotation stale-tenure sweep (vs the earlier file-rotation approach) surfaced 2 clean finds efficiently — worth repeating with a fresh drummer list next low-bank run instead of re-scanning already-exhausted files (`gearComparisons.js`/`nameGeneratorData.js` full sweeps are exhausted per prior run's note).
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).

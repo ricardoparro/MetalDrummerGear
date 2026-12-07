@@ -20118,3 +20118,34 @@ GA4 789u/849s/1,144v 7d. GSC 23,048 impr/338 clicks/1.47% CTR/pos 7.8. Content-g
 1. Watch #11625-11626 through CEO triage.
 2. The drummer-rotation stale-tenure sweep (vs the earlier file-rotation approach) surfaced 2 clean finds efficiently — worth repeating with a fresh drummer list next low-bank run instead of re-scanning already-exhausted files (`gearComparisons.js`/`nameGeneratorData.js` full sweeps are exhausted per prior run's note).
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+
+## 2026-12-07 ~19:0X UTC run (4th run today — bank-capped audit + 1 proposal filed #11631)
+
+### Bank check
+Open `seo-proposal` count at run start: 19 (14 held `human`/`human-founder` founder-review conflicts + 3 umbrellas + 2 already-promoted #11625-11626, i.e. 0 fresh untriaged) — well under the 45-top-up threshold, 80 cap. Filed 1 net-new on quality bar rather than forcing to 8 — single genuine finding this run. Drum-chair watch already completed earlier today (group 2, Monday 2026-12-07, logged in the ~01:xx run) — skipped per the once-a-week gate, not re-run. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit
+- robots.txt (`api/robots.js`, curled with GPTBot UA): all 8 AI crawlers explicitly `Allow: /`, no regression.
+- llms.txt / llms-full.txt: both 200.
+- `public/llms/`: 2,012 `.md` files across 26 subdirectories — unchanged, consistent with freeze.
+
+### Sweep: stale-current-band-framing bug class, continuing drummer-rotation approach (per last run's next-step) on a fresh drummer set
+Dispatched an Explore agent across 5 drummers with known-departed, no-successor-named (or currently-active-band-with-new-drummer) status not yet checked this week: Pete Sandoval, Raymond Herrera, Daray, Dirk Verbeuren, Flo Mounier. Scope explicitly excluded Travis Orbin, Mario Duplantier, Ben Koller, Nick Menza (all have open held human-review conflicts — #11220/#11249/#11506/#11512 — to avoid confusing that review queue). Personally re-verified the one reported finding against `bands.js` ground truth before filing (not agent trust).
+
+**4 of 5 clean** (Pete Sandoval, Daray, Dirk Verbeuren, Flo Mounier — all correctly past-tense or hedged, no current-band misattribution risk).
+
+**1 genuine bug, filed as #11631 — Raymond Herrera.** Confirmed `bands.js:2621`: Fear Factory is a currently active band, Pete Webber has drummed for it since 2023 — but Herrera departed in 2006 (`bands.js:2590/2622`). 3 source files (`extendedBios.js` FAQ block ~1935-1941, `albumArticles/raymond-herrera.js` general-entry FAQ ~255-271, `drummerComparisons.js` ~1482/1489) all use present-tense "plays"/"uses"/"drives" verbs for his Fear Factory-era gear, inconsistent with the same entry's own correctly-past-tense prose elsewhere (`extendedBios.js:1902` "was a Tama Drums endorser during his Fear Factory years"). Distinct bug shape from the usual "bare band-in-parens, missing ex- tag" pattern — here the band name mostly isn't even stated, but verb tense alone creates current-day misattribution risk against an *active* band with a *different* current drummer. Scoped OUT the 3 era-pinned album-article FAQ entries (Demanufacture/Obsolete/Digimortal), already correctly historically framed. Dupe-checked (`gh issue list --state all --search`) — no prior issue touches verb tense in any of these 3 files for this drummer.
+
+### GSC / metrics
+2026-12-07 19:02 UTC snapshot: GA4 818u/879s/1,186v 7d, engagement 43.57%. GSC 23,048 impr/338 clicks/1.47% CTR/pos 7.8. Content-gap: 1 row (`joey jordison drum set`, 118 impr/1.69% CTR/pos 9.4) — same reconfirmed known gear-qualified oscillator per `learned-patterns.md`, holding, not re-filing.
+
+### Open proposals waiting on CEO triage
+- #11631 (this run, fresh)
+- 15 held `human`-labeled founder-review conflicts (#10032 through #11512, unchanged)
+- 3 standing umbrellas (#2211, #3810, #3819)
+
+### Next run
+1. Watch #11631 through CEO triage.
+2. The verb-tense (rather than band-tag) bug shape found this run is narrower/rarer than the usual sweep target — worth keeping in mind as a secondary check when sweeping a drummer's entries (not just grepping for bare band names, also scan FAQ/prose verb tense against an *active* band's current roster), but not worth a dedicated file-wide sweep on its own given only 1/5 drummers hit it this run.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto per pre-derived index range).
+4. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.

@@ -1,6 +1,10 @@
 // How to Sound Like [Drummer] SEO Content Hub - Issue #685
 // 10 comprehensive guides for high-intent search traffic
 // URL pattern: /guides/how-to-sound-like-[drummer-slug]
+//
+// relatedArticles[].slug MUST match a real "slug" in data/albumArticles/*.js — it is
+// rendered as a live /articles/<slug> link (SoundLikeGuides.js) with no build-time
+// validation. Recurring 404 bug: #2602, #11636. Verify with grep before adding.
 
 export const SOUND_LIKE_GUIDES = {
   'how-to-sound-like-joey-jordison': {
@@ -2803,7 +2807,6 @@ His 2017 Vic Firth Matt Greiner Signature stick cemented his status among the ge
     },
     licksUrl: '/drummers/matt-greiner/licks',
     relatedArticles: [
-      { slug: 'matt-greiner-drum-setup', label: 'Matt Greiner Drum Setup' },
       { slug: 'matt-greiner-complete-drum-setup', label: "What's In Matt Greiner's Kit?" },
       { slug: 'constellations-drum-setup', label: 'Constellations — August Burns Red Drum Setup' }
     ]
@@ -3059,7 +3062,6 @@ This guide breaks down Kollias's technique, the endurance training behind his st
     },
     licksUrl: '/drummers/george-kollias/licks',
     relatedArticles: [
-      { slug: 'george-kollias-drum-setup', label: 'George Kollias Drum Setup' },
       { slug: 'whats-in-george-kollias-kit', label: "What's In George Kollias's Kit?" },
       { slug: 'george-kollias-nile-annihilation-drum-setup', label: 'Annihilation of the Wicked — Nile Drum Setup' }
     ]
@@ -3573,7 +3575,6 @@ This guide breaks down Mounier's blast technique, his endurance methodology, and
     },
     licksUrl: '/drummers/flo-mounier/licks',
     relatedArticles: [
-      { slug: 'flo-mounier-drum-setup', label: 'Flo Mounier Drum Setup' },
       { slug: 'whats-in-flo-mouniers-kit', label: "What's In Flo Mounier's Kit?" },
       { slug: 'none-so-vile-drum-setup', label: 'None So Vile — Cryptopsy Drum Setup' }
     ]
@@ -5706,7 +5707,6 @@ This guide covers Eloy's core technique — double-bass drive, dynamic control, 
     licksUrl: '/drummers/eloy-casagrande/licks',
     relatedArticles: [
       { slug: 'whats-in-eloy-casagrandes-kit', label: "What's In Eloy Casagrande's Kit in 2026" },
-      { slug: 'igor-cavalera-vs-eloy-casagrande', label: 'Igor Cavalera vs Eloy Casagrande — Sepultura Drum Comparison' },
       { slug: 'roots-drum-setup', label: 'Roots — Sepultura Drum Setup' }
     ]
   },
@@ -5973,8 +5973,7 @@ His signature open hi-hat thrash pattern — where the hi-hat opens on the eight
     licksUrl: '/drummers/charlie-benante/licks',
     relatedArticles: [
       { slug: 'whats-in-charlie-benantes-kit', label: "What's In Charlie Benante's Kit" },
-      { slug: 'charlie-benante-among-the-living-drum-setup', label: 'Among the Living — Anthrax Drum Setup' },
-      { slug: 'big-4-drummers-compared', label: 'Big 4 Drummers Compared — Benante vs Lombardo vs Ulrich vs Menza' }
+      { slug: 'charlie-benante-among-the-living-drum-setup', label: 'Among the Living — Anthrax Drum Setup' }
     ]
   },
   'how-to-sound-like-matt-garstka': {
@@ -6235,7 +6234,6 @@ His signature approach involves treating each limb as an independent rhythmic vo
     },
     licksUrl: '/drummers/matt-garstka/licks',
     relatedArticles: [
-      { slug: 'matt-garstka-drum-setup', label: 'Matt Garstka Drum Setup' },
       { slug: 'whats-in-matt-garstkas-kit', label: "What's In Matt Garstka's Kit?" },
       { slug: 'animals-as-leaders-drum-setup', label: 'Animals as Leaders Drum Setup' }
     ]
@@ -6501,9 +6499,8 @@ Understanding his style means abandoning the impulse toward complexity. Dee's dr
     },
     licksUrl: '/drummers/mikkey-dee/licks',
     relatedArticles: [
-      { slug: 'mikkey-dee-drum-setup', label: 'Mikkey Dee Drum Setup' },
-      { slug: 'bastards-drum-setup', label: 'Bastards — Motörhead Drum Setup' },
-      { slug: 'motörhead-drummer-history', label: 'Motörhead Drummer History — Taylor, Appice, Dee' }
+      { slug: 'whats-in-mikkey-dees-kit', label: 'Mikkey Dee Drum Setup' },
+      { slug: 'bastards-drum-setup', label: 'Bastards — Motörhead Drum Setup' }
     ]
   },
   'how-to-sound-like-sean-reinert': {
@@ -6766,9 +6763,9 @@ Focus (1993), with Cynic, pushed even further into jazz-fusion territory. Reiner
     },
     licksUrl: '/drummers/sean-reinert/licks',
     relatedArticles: [
-      { slug: 'sean-reinert-drum-setup', label: 'Sean Reinert Drum Setup' },
+      { slug: 'whats-in-sean-reinerts-kit', label: 'Sean Reinert Drum Setup' },
       { slug: 'human-drum-setup', label: 'Human — Death Drum Setup' },
-      { slug: 'cynic-focus-drum-setup', label: 'Focus — Cynic Drum Setup' }
+      { slug: 'focus-drum-setup', label: 'Focus — Cynic Drum Setup' }
     ]
   },
 
@@ -7827,7 +7824,7 @@ This guide covers Grossmann's technique in depth — classical influences, open-
     relatedArticles: [
       { slug: 'hannes-grossmann-drum-setup', label: 'Hannes Grossmann Drum Setup' },
       { slug: 'cosmogenesis-drum-setup', label: 'Cosmogenesis — Obscura Drum Setup' },
-      { slug: 'epitaph-necrophagist-drum-setup', label: 'Epitaph — Necrophagist Drum Setup' }
+      { slug: 'epitaph-drum-setup', label: 'Epitaph — Necrophagist Drum Setup' }
     ]
   },
 
@@ -8870,8 +8867,7 @@ This guide breaks down exactly how Inferno achieves his signature sound: his Pea
     licksUrl: '/drummers/inferno/licks',
     relatedArticles: [
       { slug: 'the-satanist-drum-setup', label: 'The Satanist — Behemoth Drum Setup' },
-      { slug: 'whats-in-inferno-kit', label: "What's In Inferno's Kit?" },
-      { slug: 'behemoth-drum-setup', label: 'Behemoth Drum Setup' }
+      { slug: 'whats-in-infernos-kit', label: "What's In Inferno's Kit?" }
     ]
   },
 
@@ -9103,7 +9099,7 @@ This guide breaks down the technique, gear, and practice approach that built one
     relatedArticles: [
       { slug: 'altars-of-madness-drum-setup', label: 'Altars of Madness — Morbid Angel Drum Setup' },
       { slug: 'covenant-drum-setup', label: 'Covenant — Morbid Angel Drum Setup' },
-      { slug: 'whats-in-pete-sandoval-kit', label: "What's In Pete Sandoval's Kit?" }
+      { slug: 'whats-in-pete-sandovals-kit', label: "What's In Pete Sandoval's Kit?" }
     ]
   },
 
@@ -9360,7 +9356,7 @@ Raatikainen's signature approach involves power stroke hi-hat work, guitar-synch
     relatedArticles: [
       { slug: 'follow-the-reaper-drum-setup', label: 'Follow the Reaper — Children of Bodom Drum Setup' },
       { slug: 'hate-crew-deathroll-drum-setup', label: 'Hate Crew Deathroll — Children of Bodom Drum Setup' },
-      { slug: 'whats-in-jaska-raatikainen-kit', label: "What's In Jaska Raatikainen's Kit?" }
+      { slug: 'jaska-raatikainen-drum-setup', label: "What's In Jaska Raatikainen's Kit?" }
     ]
   },
 

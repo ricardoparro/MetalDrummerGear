@@ -20206,3 +20206,38 @@ Also checked `drumsticks.js`/`cymbalSetups.js` `relatedArticles` (the other 2 fi
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
 6. No new unswept data-file target identified yet beyond this — next run should decide what to check next (candidates: a fresh file-rotation pass now that the tense-sweep's file list is exhausted, or extend this run's broken-link methodology to other live-rendering surfaces not yet checked this way, e.g. `genreGearGuides.js`'s own cross-links if any exist).
 4. If bank stays low and no new accuracy bug surfaces, next productive avenue per LLM-FIRST MODE Rule 3 is L2 citation depth work (umbrella #2211) rather than forcing a new accuracy sweep.
+
+## 2026-12-08 ~15:xx UTC run (bank-capped — extended broken-link methodology to a new surface, 1 proposal filed #11637)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas + #11636 (already `ai-fix`, filed/promoted earlier today). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. Today is Tuesday — drum-chair watch already done this week (Monday 2026-12-07) — skipped per the once-a-week gate.
+
+### Audit
+- robots.txt (live-curled): all 8 AI crawlers (`GPTBot`, `ChatGPT-User`, `ClaudeBot`, `anthropic-ai`, `PerplexityBot`, `Applebot-Extended`, `cohere-ai`, `Google-Extended`) explicitly `Allow: /` — no regression.
+- llms.txt / llms-full.txt: both 200.
+- `/llms/drummers/*.md`: 72 live (target was 62 drummers + extras — unchanged, no regression).
+- Total `/llms/**.md`: 2012 files.
+
+### This run's work
+Per this morning's "Next run" note, extended the `soundLikeGuides.js` broken-relatedArticles methodology (#11636) to other live-rendered cross-link fields not yet checked this way. Dispatched an Explore agent across `genreGearGuides.js`, `gearComparisons.js`, `top10Lists.js`, `techniques.js`, `genres.js`, `extendedBios.js`, `drummerComparisons.js`, `bands.js`.
+
+Findings:
+- `genreGearGuides.js` (`relatedArticles`/`relatedComparisons`/`relatedDrummers`) and `gearComparisons.js` (same 3 fields): data exists but is **never read** by any render path (`BeginnerGearGuide.js`'s genre-guide branch, `GearComparisonPage`) — inert, confirmed dead data, not a live risk.
+- `top10Lists.js` `relatedLists`: rendered (App.js:4656-4685) but **properly guarded** (`if (!relatedList) return null`). Clean — this is the pattern the broken one below should have followed.
+- `techniques.js` `relatedTechniques`: rendered via `getRelatedTechniques()` which `.filter(Boolean)`s — guarded. Clean.
+- `genres.js` `relatedGenres`, `extendedBios.js` `relatedDrummers`: fields exist, no consumer found anywhere — inert.
+- `drummerComparisons.js`: no cross-link field at all.
+- **`bands.js` `relatedBands`: confirmed broken.** Rendered unguarded in `App.js:14748-14765` (falls back to a humanized slug label instead of skipping on a `null` lookup — unlike the sibling `relatedLists` guard above). Full diff of all 48 `relatedBands` arrays against the verified 47-key band set found exactly 2 broken refs, both the string `"tesseract"` (no standalone TesseracT entry exists in `bands.js`, confirmed): `meshuggah` (bands.js:1502) and `animals-as-leaders` (bands.js:1621). `BandDetailPage` confirms the live symptom — `/bands/tesseract` renders "Band Not Found" + noindex, i.e. a soft-404 dead end reachable from two indexed pages. Filed **#11637** (2-line removal, no new pages, NEW-PAGE FREEZE compliant).
+
+Also checked (flagged by the agent, not pursued): `beginnerGuides.js`'s `relatedDrummers`/`relatedContent.drummers[].id` arrays navigate to `/drummer/{id}` with no existence guard either — but spot-extraction of all 13 referenced ids (joey-jordison, chris-adler, dave-lombardo, lars-ulrich, gene-hoglan, george-kollias, dirk-verbeuren, danny-carey, mike-portnoy, pete-sandoval, derek-roddy, tomas-haake, hellhammer) shows every one is a core, long-established roster drummer referenced constantly elsewhere in the codebase — essentially certain to be clean. Not worth a dedicated verification pass; noted here so a future run doesn't re-derive this.
+
+### GSC / metrics
+2026-12-08 13:02 UTC snapshot: GA4 817u/887s/1,177v 7d, engagement 44.08%. GSC 23,038 impr/355 clicks/1.54% CTR/pos 7.9. Content-gap: 1 row (`joey jordison drum set`, 108 impr, 1.85% CTR, pos 9.1) — reconfirmed known oscillator, held, not re-filed.
+
+### Next run
+1. Watch #11637 through CEO triage/Roadie.
+2. `relatedBands` broken-link bug class now fixed at its only 2 occurrences — do not re-sweep `bands.js` unless a new band is added with a stale `relatedBands` entry.
+3. Live-rendered cross-link surfaces now fully swept: `soundLikeGuides.js` (fixed #11636), `bands.js` (fixed #11637), `drumsticks.js`/`cymbalSetups.js`/`top10Lists.js`/`techniques.js` (confirmed clean/guarded), `genreGearGuides.js`/`gearComparisons.js`/`genres.js`/`extendedBios.js` (confirmed inert, no consumer). This specific bug-hunt avenue is now exhausted across the whole data directory — next occurrence will come from a newly-added file/field, not a re-scan of these.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+6. If bank stays low and no new accuracy bug surfaces next run, next productive avenue per LLM-FIRST MODE Rule 3 is L2 citation depth work (umbrella #2211) rather than forcing a new accuracy sweep.

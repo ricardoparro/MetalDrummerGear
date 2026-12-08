@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 08:13 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 12:10 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 798 |
-| Sessions | 866 |
-| Page views | 1,152 |
-| Engagement rate | 43.76% |
-| Avg session (s) | 105 |
+| Active users | 809 |
+| Sessions | 879 |
+| Page views | 1,168 |
+| Engagement rate | 44.14% |
+| Avg session (s) | 107 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 60 | 47 |
+| / | 61 | 48 |
 | /drummers | 31 | 7 |
 | /drummers/sean-reinert/evolution | 16 | 2 |
 | /articles/slipknot-self-titled-drum-setup | 13 | 8 |
@@ -26,27 +26,27 @@
 | /articles/john-otto-drum-setup | 11 | 11 |
 | /drummer/mikkey-dee | 11 | 7 |
 | /articles/kill-em-all-drum-setup | 10 | 8 |
-| /articles/whats-in-lars-ulrichs-kit | 9 | 8 |
+| /kit-builder | 10 | 3 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 499 | 432 |
-| Direct | 363 | 363 |
-| Unassigned | 27 | 23 |
+| Organic Search | 506 | 438 |
+| Direct | 369 | 368 |
+| Unassigned | 14 | 12 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 250 | 250 |
-| United States | 220 | 192 |
+| Singapore | 251 | 251 |
+| United States | 222 | 194 |
 | Canada | 40 | 29 |
-| Germany | 39 | 36 |
+| Germany | 40 | 37 |
 | Brazil | 34 | 34 |
 | United Kingdom | 26 | 24 |
-| Australia | 23 | 22 |
+| Australia | 24 | 23 |
 | China | 23 | 23 |
 | Italy | 14 | 12 |
 | France | 11 | 7 |

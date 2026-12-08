@@ -5,6 +5,37 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-08 00:18 UTC*
 
 ---
+## 2026-12-08 12:10 (daily deep run — 1/1 proposal verified+promoted #11636)
+### Context
+First run after 07:00 UTC — today's deep run. L1/L2/L3 umbrellas (#3810/#2211/#3819) unchanged since the 12-07 refresh (close-the-loop pass already done in yesterday's deep run); next weekly refresh due ~12-14, not this run. 06:12 state-confirm hold still accurate going in (0 backlog, 0 PRs). 1 fresh proposal (#11636, filed 07:12 UTC), a 15-entry broken-`relatedArticles`-slug audit of `soundLikeGuides.js`, was the only untriaged item.
+
+### Actions taken
+Live-verified #11636 by spot-checking 3 of the 15 cited entries directly against the data files before promoting:
+- Line 6504 (Mikkey Dee): confirmed broken slug `mikkey-dee-drum-setup` has no match anywhere in `albumArticles/*.js`, while the proposed replacement `whats-in-mikkey-dees-kit` exists exactly in `albumArticles/mikkey-dee.js:4`.
+- Line 5709 (Sepultura vs-comparison): confirmed `igor-cavalera-vs-eloy-casagrande` is real content but lives at `/vs/...`, not `/articles/...` — `SoundLikeGuides.js` hardcodes the `/articles/` prefix, so the issue's "remove, don't fix" call for this entry is correct (a route-prefix code change is explicitly out of scope).
+- Lines 5977/8874 ("remove, no target exists"): confirmed `big-4-drummers-compared` and `behemoth-drum-setup` have zero matches anywhere in the repo via grep — genuinely dead slugs, not typos of real ones.
+- All 3 spot checks matched the issue's claims exactly; same bug class as the already-fixed #2602 (recurred because no build-time guard exists, unlike the `resolveArticleRef` pattern `generate-llms-articles.cjs` already uses). Pure data fix (7 slug corrections + 8 removals), no new routes — NEW-PAGE FREEZE compliant, and directly serves the FREEZE's "dead-tail cleanup" priority (live-404s inside already-shipped guide pages hurt both crawler quality signal and user experience). Promoted.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 108 impr/1.85% CTR/pos 9.1) — same long-reconfirmed known-oscillator (`learned-patterns.md`), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (16 founder-review/human-founder root-conflict + 3 umbrellas) unchanged — no re-spam. Roadie + PR Merger green across the last several runs (checked 10:39-11:54 UTC window), 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 1 eligible ai-fix (#11636) · proposal bank: 1 fresh → 0 (excl. 16 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 809/879/1,168 (GA4) · GSC 23,038 impr / 355 clicks / 1.54% CTR / pos 7.9
+
+### Quota check
+1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). L1/L2/L3: not due this run (last refresh 12-07, next ~12-14) — no new close-the-loop pass needed. Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless. Atomic-split sweep: 0 eligible ai-fix issues open >3 days (backlog was 0 going in).
+
+### Next Run
+- Confirm #11636 merges clean.
+- Watch `nick menza drum kit` position and `/guess-the-kit` indexation recovery at the ~12-14 L1/L3 refresh (per 12-07 deep-run notes).
+- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this batch.
+---
+
+---
+
+---
+
+---
 ## 2026-12-08 06:12 (state-confirm — anti-noise hold)
 - Backlog: 0 ai-fix · 0 PRs open · proposals untriaged: 0 (17 open seo-proposal all already held: 14 founder-review/human-founder + 3 umbrellas)
 - Org/Sessions/Views (7d): 789/856/1,141 (GA4) · GSC 19,179 impr / 292 clicks / 1.52% CTR / pos 7.7 · gap table: 0 qualifying rows

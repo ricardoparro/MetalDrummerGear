@@ -20175,4 +20175,34 @@ Two independent agent-assisted deep sweeps, both personally scoped by me to avoi
 1. Stale-tense/band-attribution sweep (both file-rotation and drummer-rotation variants) is exhausted against the current roster — do not re-run against the same candidate set without a new trigger (a fresh drum-chair change, or a newly-added content surface).
 2. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto per pre-derived index range).
 3. GSC content-gap: 0 rows this snapshot — nothing to action; watch for the `joey jordison drum set` oscillator's return next snapshot (known pattern, do not over-react to one clean week).
+
+## 2026-12-08 ~XX:XX UTC run (bank-capped audit — pivoted off the exhausted tense sweep, 1 proposal filed #11636)
+
+### Context
+Bank check: 17 open `seo-proposal` at run start (14-15 held `human`/`human-founder` founder-review conflicts + 3 umbrellas, i.e. 0 fresh untriaged) — well under the 45-top-up threshold, 80 cap. Today is Tuesday — drum-chair watch already done this week (Monday 2026-12-07, group 2) — skipped per the once-a-week gate. GSC content-gap: 1 row (`joey jordison drum set`, 108 impr, 1.85% CTR), reconfirmed known oscillator per `learned-patterns.md` — held, not re-filed. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit
+- robots.txt (live-curled with GPTBot UA): all 8 AI crawlers explicitly `Allow: /` — no regression.
+- llms.txt / llms-full.txt: both 200.
+- `/llms/drummers/*.md`: 72 live, unchanged.
+
+### Pivot: stale-tense/band-attribution sweep is exhausted (declared so by this morning's run) — needed a fresh target
+Dispatched an Explore agent to audit a different binding-rule-3 surface not swept in weeks: broken internal links (`relatedAlbums`/`relatedArticles` cross-refs) and YouTube video ID validity (oEmbed spot-check, 33 IDs sampled — all 200, clean).
+
+The agent flagged 3 broken refs in `albumArticles/*.js`'s own `relatedArticles` field, but personal verification (reading `scripts/generate-llms-articles.cjs`'s `resolveArticleRef`, added by closed #7210) showed that field is defensively validated at generation time — unresolved slugs are logged and silently skipped, never emitted as a live broken link. Ruled out as a non-finding (inert dead metadata, not a live bug) — do not re-flag `albumArticles/*.js`'s own `relatedArticles`/`relatedAlbums` fields for this check in future runs, the generator already guards them.
+
+Pivoted to the surface that actually renders these fields as live links: `soundLikeGuides.js`'s `relatedArticles` (rendered by `SoundLikeGuides.js:843` with no such guard) — this is the exact mechanism behind the historical auto-5★ pattern (closed #2699/#2602/#2145/#2708 all fixed live 404s from this same file). Full `comm -23` diff of every `relatedArticles` slug in `soundLikeGuides.js` against the real slug set (`albumArticles/*.js` + `top10Lists.js`) found **15 broken entries across 10 guide pages** — closed #2602 fixed 7 similar ones in 2026-07, confirming this bug class recurs with no regression guard. Personally verified each of the 15 individually (not agent-assisted for this part) before filing: 7 have an unambiguous correct replacement slug (typo/naming-convention mismatches), 8 have no valid target anywhere in the repo (one — Igor Cavalera vs Eloy Casagrande — has real content but at `/vs/` not `/articles/`, a route-prefix mismatch the component can't address without a code change). Filed **#11636** as a single pure-data-correction issue (7 slug fixes + 8 removals), NEW-PAGE FREEZE compliant (no new articles created, unlike the historical precedent issues which sometimes shipped a new article to fill the gap). Dupe-checked against #2602/#2708/#2145/#2603 — no overlap, all 15 are distinct slugs.
+
+Also checked `drumsticks.js`/`cymbalSetups.js` `relatedArticles` (the other 2 files with the same live-render pattern, via `SignatureStickPage.jsx`/`CymbalSetupPage.jsx`) — both clean, all referenced slugs verified to exist.
+
+### GSC / metrics
+2026-12-08 07:03 UTC snapshot: GA4 794u/861s/1,146v 7d, engagement 43.90%. GSC 23,038 impr/355 clicks/1.54% CTR/pos 7.9. Content-gap: 1 row (`joey jordison drum set`), known oscillator, held.
+
+### Next run
+1. Watch #11636 through CEO triage/Roadie.
+2. `soundLikeGuides.js` broken-relatedArticles bug class: now fixed again, but given this is the 2nd occurrence (first was #2602), worth checking whether the optional guardrail suggestion in #11636 gets picked up — if not, flag again in ~1 month to see if a 3rd batch has accumulated.
+3. `albumArticles/*.js`'s own `relatedArticles`/`relatedAlbums` field: confirmed inert/generator-guarded, do not re-sweep.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+6. No new unswept data-file target identified yet beyond this — next run should decide what to check next (candidates: a fresh file-rotation pass now that the tense-sweep's file list is exhausted, or extend this run's broken-link methodology to other live-rendering surfaces not yet checked this way, e.g. `genreGearGuides.js`'s own cross-links if any exist).
 4. If bank stays low and no new accuracy bug surfaces, next productive avenue per LLM-FIRST MODE Rule 3 is L2 citation depth work (umbrella #2211) rather than forcing a new accuracy sweep.

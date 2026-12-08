@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 06:12 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 07:03 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 789 |
-| Sessions | 856 |
-| Page views | 1,141 |
-| Engagement rate | 43.69% |
+| Active users | 794 |
+| Sessions | 861 |
+| Page views | 1,146 |
+| Engagement rate | 43.90% |
 | Avg session (s) | 105 |
 
 ### Top pages (by page views, last 7d)
@@ -31,16 +31,17 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 495 | 429 |
-| Direct | 357 | 358 |
-| Unassigned | 26 | 22 |
+| Organic Search | 498 | 432 |
+| Direct | 358 | 359 |
+| Unassigned | 27 | 23 |
 | AI Assistant | 1 | 1 |
+| Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
 | Singapore | 248 | 248 |
-| United States | 213 | 186 |
+| United States | 218 | 191 |
 | Canada | 40 | 29 |
 | Germany | 39 | 36 |
 | Brazil | 33 | 33 |
@@ -53,41 +54,43 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 19,179 |
-| Clicks | 292 |
-| CTR | 1.52% |
-| Avg position | 7.7 |
+| Impressions | 23,038 |
+| Clicks | 355 |
+| CTR | 1.54% |
+| Avg position | 7.9 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
 | limp bizkit drum kit | 4 | 3 | 75.00% | 3.3 |
-| joey jordison drum set | 96 | 2 | 2.08% | 9.2 |
+| joey jordison drum set | 108 | 2 | 1.85% | 9.1 |
+| mario duplantier cymbals | 5 | 2 | 40.00% | 3.8 |
+| nick menza drum kit | 25 | 2 | 8.00% | 9.3 |
 | sepultura drum kit | 3 | 2 | 66.67% | 2.0 |
-| abe cunningham drum kit | 19 | 1 | 5.26% | 9.4 |
+| 80s drummers | 3 | 1 | 33.33% | 6.0 |
+| abe cunningham drum kit | 23 | 1 | 4.35% | 9.7 |
 | ben koller drum setup | 2 | 1 | 50.00% | 2.5 |
-| best metal drummers of all time | 30 | 1 | 3.33% | 9.7 |
-| chris turner drummer | 30 | 1 | 3.33% | 11.3 |
-| danny carey drum set | 34 | 1 | 2.94% | 12.1 |
-| death metal drum kit | 8 | 1 | 12.50% | 5.4 |
-| deathcore drum kit | 5 | 1 | 20.00% | 7.0 |
+| best metal drummers of all time | 32 | 1 | 3.13% | 9.8 |
+| best snare for metal | 5 | 1 | 20.00% | 3.6 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,047 | 87 | 1.44% | 7.2 |
-| deu | 618 | 26 | 4.21% | 6.7 |
-| can | 910 | 17 | 1.87% | 6.9 |
-| gbr | 1,077 | 15 | 1.39% | 8.1 |
-| aus | 624 | 12 | 1.92% | 7.4 |
-| ita | 251 | 9 | 3.59% | 6.8 |
-| bra | 973 | 8 | 0.82% | 9.4 |
-| fra | 380 | 7 | 1.84% | 7.8 |
-| nld | 314 | 6 | 1.91% | 7.2 |
-| chl | 165 | 5 | 3.03% | 7.6 |
+| usa | 7,138 | 111 | 1.56% | 7.3 |
+| deu | 725 | 29 | 4.00% | 6.8 |
+| gbr | 1,271 | 19 | 1.49% | 8.0 |
+| can | 1,082 | 18 | 1.66% | 7.1 |
+| aus | 738 | 16 | 2.17% | 7.4 |
+| ita | 300 | 10 | 3.33% | 7.9 |
+| bra | 1,177 | 9 | 0.76% | 9.8 |
+| nld | 385 | 9 | 2.34% | 7.1 |
+| fra | 453 | 8 | 1.77% | 7.8 |
+| swe | 300 | 7 | 2.33% | 7.1 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
-_no significant gaps detected — all queries with traction have decent CTR_
+| Query | Impr | CTR | Pos | Action |
+| --- | --- | --- | --- | --- |
+| joey jordison drum set | 108 | 1.85% | 9.1 | open issue to answer better |
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

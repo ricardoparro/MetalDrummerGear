@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/raymond-herrera"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-08"
 ---
 
 # Raymond Herrera — Drum Kit & Gear Setup
@@ -91,7 +91,7 @@ Raymond Herrera's drumming style revolutionized industrial metal with its combin
 
 ## Band History
 
-- **Fear Factory** — 1990–2009
+- **Fear Factory** — 1990–2006
 - **Arkaea** — 2007–2011
 - **Brujeria** — 1993–present (current)
 
@@ -121,7 +121,7 @@ Raymond Herrera's drumming style revolutionized industrial metal with its combin
 
 **Q: What drum kit does Raymond Herrera use?**
 
-A: Raymond Herrera plays a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
+A: Raymond Herrera played a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
 
 **Q: What drum set does Raymond Herrera use?**
 
@@ -129,23 +129,23 @@ A: Raymond Herrera's drum set centers on a Tama 14"x6.5" Brass snare delivering 
 
 **Q: What cymbals does Raymond Herrera play?**
 
-A: Raymond Herrera plays Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
+A: Raymond Herrera played Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
 
 **Q: What snare does Raymond Herrera use?**
 
-A: Raymond Herrera's snare is a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
+A: Raymond Herrera's snare was a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
 
 **Q: What sticks does Raymond Herrera use?**
 
-A: Raymond Herrera uses Pro-Mark 5A Oak Nylon Tip drumsticks.
+A: Raymond Herrera used Pro-Mark 5A Oak Nylon Tip drumsticks.
 
 **Q: What bass drum pedal does Raymond Herrera use?**
 
-A: Raymond Herrera drives his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
+A: Raymond Herrera drove his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
 
 **Q: What drumheads does Raymond Herrera use?**
 
-A: Raymond Herrera uses Attack Drumheads across his Tama Starclassic kit.
+A: Raymond Herrera used Attack Drumheads across his Tama Starclassic kit.
 
 **Q: What band is Raymond Herrera in?**
 
@@ -153,7 +153,7 @@ A: Raymond Herrera co-founded and drummed for Fear Factory from 1990 to 2006. He
 
 **Q: Does Raymond Herrera use electronic drum triggers?**
 
-A: Raymond Herrera uses ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
+A: Raymond Herrera used ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
 
 ## Trivia
 
@@ -230,4 +230,4 @@ Dated brand-endorsement timeline: [Raymond Herrera's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-08 · Source: [MetalForge.io](https://metalforge.io)*

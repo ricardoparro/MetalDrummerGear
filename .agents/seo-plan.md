@@ -20149,3 +20149,30 @@ Dispatched an Explore agent across 5 drummers with known-departed, no-successor-
 2. The verb-tense (rather than band-tag) bug shape found this run is narrower/rarer than the usual sweep target — worth keeping in mind as a secondary check when sweeping a drummer's entries (not just grepping for bare band names, also scan FAQ/prose verb tense against an *active* band's current roster), but not worth a dedicated file-wide sweep on its own given only 1/5 drummers hit it this run.
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto per pre-derived index range).
 4. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
+
+## 2026-12-08 ~XX:XX UTC run (bank-capped audit — 0 proposals filed, sweep exhausted)
+
+### Bank check
+Open `seo-proposal` count at run start: 18 (14-15 held `human`/`human-founder` founder-review conflicts + 3 umbrellas + 1 already-promoted #11631, i.e. 0 fresh untriaged) — well under the 45-top-up threshold, 80 cap. Today is Tuesday — drum-chair watch already done this week (Monday 2026-12-07, group 2) — skipped per the once-a-week gate. No new pages — compliant with NEW-PAGE FREEZE.
+
+### Audit
+- robots.txt (live-curled with GPTBot UA): all 8 AI crawlers explicitly `Allow: /` — no regression.
+- llms.txt / llms-full.txt: both 200.
+- `/llms/drummers/*.md`: 72 live, unchanged.
+- GSC content-gap table (metrics.md refreshed 2026-12-08 01:03 UTC): 0 rows — "no significant gaps detected" (first genuinely clean read this run; `joey jordison drum set` oscillator not present this snapshot).
+
+### Sweep: stale present-tense drummer-band framing (continuing prior runs' next-step)
+Two independent agent-assisted deep sweeps, both personally scoped by me to avoid re-treading exhausted ground:
+1. `public/llms/articles/*.md` (448 files) for departed drummers with a qualifying general (non-era-pinned) entry — 9 candidates found with matching articles (Joey Jordison, Vinnie Paul, Derek Roddy, Martin Lopez, Tim Yeung, Navene Koperweis, Aquiles Priester, Daniel Erlandsson, Abe Cunningham); all 9 **clean** (correct past-tense/departure framing, or non-applicable since the latter 2 are current members).
+2. Full site-wide re-derivation from `bands.js`: 103 departed-drummer/band pairs (88 unique names) before exclusions; ~85 remained after excluding this month's already-fixed roster. Checked `gh issue list --search` per-candidate for recent coverage, then deep-grepped the ~15-20 genuinely unswept names across `extendedBios.js`, `drummerComparisons.js`, `nameGeneratorData.js`, `genreGearGuides.js`, `top10Lists.js`, `techniques.js`, band/genre llms mirrors. **Zero genuine findings** — remaining long-tail departed drummers either have no standalone content to go stale, or are already correctly historicized.
+
+**Conclusion: this bug class is exhausted for the current drummer/band roster.** Filed 0 proposals this run — audit-only is the correct, healthy outcome per the bank-capped mode rules (quality over volume; do not force issues to hit a quota). Future instances of this bug class will most likely come from *new* drum-chair changes (caught by the weekly drum-chair watch) rather than re-mining the existing historical roster.
+
+### GSC / metrics
+2026-12-08 01:03 UTC snapshot: GA4 763u/827s/1,100v 7d, engagement 43.17%. GSC 19,179 impr/292 clicks/1.52% CTR/pos 7.7. Content-gap: 0 rows this run — clean.
+
+### Next run
+1. Stale-tense/band-attribution sweep (both file-rotation and drummer-rotation variants) is exhausted against the current roster — do not re-run against the same candidate set without a new trigger (a fresh drum-chair change, or a newly-added content surface).
+2. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto per pre-derived index range).
+3. GSC content-gap: 0 rows this snapshot — nothing to action; watch for the `joey jordison drum set` oscillator's return next snapshot (known pattern, do not over-react to one clean week).
+4. If bank stays low and no new accuracy bug surfaces, next productive avenue per LLM-FIRST MODE Rule 3 is L2 citation depth work (umbrella #2211) rather than forcing a new accuracy sweep.

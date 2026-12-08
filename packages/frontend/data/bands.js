@@ -1499,7 +1499,7 @@ export const bands = {
       { title: "Periphery IV: Hail Stan", year: 2019, drummer: "matt-halpern" },
       { title: "Periphery V: Djent Is Not a Genre", year: 2023, drummer: "matt-halpern" }
     ],
-    relatedBands: ["meshuggah", "animals-as-leaders", "tesseract"],
+    relatedBands: ["meshuggah", "animals-as-leaders"],
     sameAs: [
       "https://en.wikipedia.org/wiki/Periphery_(band)",
       "https://www.wikidata.org/wiki/Q2071101"
@@ -1618,7 +1618,7 @@ export const bands = {
       ],
       metalEra: "Matt Garstka's drumming is frequently held up as a model for modern progressive metal: he combines odd-meter independence in the Meshuggah tradition with a jazz-fusion drummer's touch on dynamics and cymbal work, allowing Animals as Leaders' dense, layered compositions to breathe rather than simply grind forward. His playing is widely studied by progressive and technical metal drummers because it treats polyrhythm as a musical tool rather than a display of raw technical difficulty.",
     },
-    relatedBands: ["periphery", "meshuggah", "tesseract"],
+    relatedBands: ["periphery", "meshuggah"],
     sameAs: [
       "https://en.wikipedia.org/wiki/Animals_as_Leaders",
       "https://www.wikidata.org/wiki/Q547666"

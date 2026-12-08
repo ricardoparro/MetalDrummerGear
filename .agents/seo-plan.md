@@ -20241,3 +20241,33 @@ Also checked (flagged by the agent, not pursued): `beginnerGuides.js`'s `related
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: 1 row this snapshot (known oscillator), held, nothing new to action.
 6. If bank stays low and no new accuracy bug surfaces next run, next productive avenue per LLM-FIRST MODE Rule 3 is L2 citation depth work (umbrella #2211) rather than forcing a new accuracy sweep.
+
+## 2026-12-08 ~19:xx UTC run (bank-capped — pivoted to L2 umbrella #2211 per last run's note, 1 proposal filed #11640)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas + #11637 (already `ai-fix`, promoted earlier today, merge not yet confirmed). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. Today is Tuesday — drum-chair watch already done this week (Monday 2026-12-07) — skipped per the once-a-week gate.
+
+### Audit
+- robots.txt (live-curled with `GPTBot` UA): all 9 listed AI/LLM user-agents (`GPTBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `anthropic-ai`, `PerplexityBot`, `Applebot-Extended`, `cohere-ai`, `Google-Extended`) explicitly `Allow: /` — no regression.
+- `llms.txt` / `llms-full.txt`: both live 200.
+- Sitemap: 3,159 URLs live (within the post-diet ~2,800–3,200 range, no bloat regression).
+
+### This run's work — followed last run's explicit next-step (L2 umbrella #2211, not a new accuracy sweep)
+Per the prior run's "Next run" item 6, spot-checked several `❌ Not cited anywhere` rows from umbrella #2211 (refreshed 2026-12-07) for genuine on-page format gaps (missing FAQ schema, no llms mirror, weak inline answer) before filing anything:
+- `who is the drummer of mastodon`: checked `bands.js` mastodon entry, live `BandDetailPage` schema emission (`App.js:14484` MusicGroup + `App.js:14520` FAQPage, conditionally rendered — both present), and `public/llms/bands/mastodon.md` — all already excellent (clean FAQ, FAQPage schema, llms mirror with inline answer). **No format gap** — this confirms `docs/seo-l2-l3-recovery.md`'s own conclusion that on-page schema/FAQ passes have hit their ceiling; the remaining L2 gap here is authority/crawl-pickup, not something an issue can fix.
+- `what is a gravity blast` / `tomas haake drum kit`: `public/llms/technique/gravity-blast.md` and 20+ `public/llms/**/tomas-haake.md` mirrors already exist and are well-formed. **No format gap.**
+- Conclusion: L2 on-page avenue is **not** fresh ground this run either — matches the recovery doc's "wrong lever" finding. Did not force an L2 issue.
+
+Pivoted to re-auditing `public/llms.txt` itself (the root AI-crawler discovery file linked from `robots.txt`) for staleness, since it's hand-maintained with no generator (unlike its sibling per-entity mirrors) and this exact bug class has recurred 8+ times historically (#4204/#4233/#4542/#4568/#4618/#4633/#4658/#4893). Direct `ls | wc -l` counts against live `public/llms/**` confirmed real drift: drummers 67→72 (stale by 5), bands 35→47 (stale by 12), plus smaller 1-off drifts in articles/comparisons/pedal-setups/songs. Filed **#11640** — pure text correction, 6 exact line edits, instructs Roadie to re-run the count commands live at implementation time rather than trust the numbers quoted in the issue (in case further content lands before it ships). NEW-PAGE-FREEZE compliant, no new routes.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 108 impr, 1.85% CTR, pos 9.1 per last snapshot) — reconfirmed known oscillator, held, not re-filed.
+
+### State delta
+- Proposal bank: 18 → 19 open (1 new: #11640, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11640 and #11637 through CEO triage/Roadie.
+2. L2 umbrella #2211 on-page avenue confirmed exhausted again this run (2nd independent spot-check batch reaching the same "already optimal" verdict) — do not keep re-sampling its rows without a fresh trigger; the doc's own prescription (citable facts + authority, not more schema) stands.
+3. `public/llms.txt` stale-count bug class: now fixed an 9th time — if it recurs a 10th time, worth proposing a lightweight generator/freshness-check script as its own issue rather than hand-fixing indefinitely.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: known oscillator only, held.

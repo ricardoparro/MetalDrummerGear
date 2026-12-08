@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 18:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 817 |
-| Sessions | 887 |
-| Page views | 1,177 |
-| Engagement rate | 44.08% |
-| Avg session (s) | 106 |
+| Active users | 825 |
+| Sessions | 895 |
+| Page views | 1,187 |
+| Engagement rate | 44.47% |
+| Avg session (s) | 105 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -31,8 +31,8 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 507 | 439 |
-| Direct | 376 | 375 |
+| Organic Search | 514 | 446 |
+| Direct | 377 | 376 |
 | Unassigned | 14 | 12 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
@@ -45,10 +45,10 @@
 | Canada | 40 | 29 |
 | Germany | 40 | 37 |
 | Brazil | 34 | 34 |
-| United Kingdom | 26 | 24 |
-| Australia | 24 | 23 |
+| United Kingdom | 27 | 25 |
+| Australia | 25 | 24 |
 | China | 24 | 24 |
-| Italy | 14 | 12 |
+| Italy | 16 | 14 |
 | France | 11 | 7 |
 
 ## Search Console — Search performance

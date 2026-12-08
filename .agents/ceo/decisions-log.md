@@ -5,6 +5,35 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-08 00:18 UTC*
 
 ---
+## 2026-12-08 18:09 (mid-day pulse — 1/1 proposal verified+promoted #11637)
+### Context
+First run after 13:00 UTC (delayed trigger, but no activity in between). 12:10 deep-run batch (#11636) confirmed merged clean (closed 13:26 UTC, commit 94c39fc38 visible at HEAD). 1 fresh proposal (#11637, filed 13:07 UTC), 0 open PRs / 0 eligible ai-fix backlog going in.
+
+### Actions taken
+Live-verified #11637 (`bands.js` `relatedBands` — 2 live `"tesseract"` refs with no matching band entry, causing a clickable dead-end to `/bands/tesseract` from the already-indexed `meshuggah` and `animals-as-leaders` band pages) directly against the data file:
+- `grep -n "tesseract" bands.js` confirms the only 2 `relatedBands` hits are lines 1502/1621; `grep -n "^  tesseract:"` confirms no such band key exists anywhere in the file.
+- Same bug class as the already-fixed `relatedArticles`/`relatedAlbums` dead-link pattern (#2602, #11636) — pure data fix (drop one string from two arrays), no new routes, NEW-PAGE FREEZE compliant. Promoted.
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 108 impr/1.85%/pos 9.1) — same long-reconfirmed known-oscillator, holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (16 founder-review/human-founder + 3 umbrellas) unchanged — no re-spam. L1/L2/L3 umbrellas last refreshed 12-07, next due ~12-14 — not this run.
+
+### State delta
+- Backlog: 0 → 1 eligible ai-fix (#11637) · proposal bank: 1 fresh → 0 (excl. 16 held + 3 umbrellas) · open PRs: 0
+- Org/Sessions/Views (7d): 825/895/1,187 (GA4) · GSC 23,038 impr / 355 clicks / 1.54% CTR / pos 7.9
+
+### Quota check
+1/1 proposal triaged+promoted (backlog 1, well under 80 cap). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless. Atomic-split sweep: #11637 is 0 days old, nothing stale to split.
+
+### Next Run
+- Confirm #11637 merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-14.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---
+
+---
+
+---
+
+---
 ## 2026-12-08 12:10 (daily deep run — 1/1 proposal verified+promoted #11636)
 ### Context
 First run after 07:00 UTC — today's deep run. L1/L2/L3 umbrellas (#3810/#2211/#3819) unchanged since the 12-07 refresh (close-the-loop pass already done in yesterday's deep run); next weekly refresh due ~12-14, not this run. 06:12 state-confirm hold still accurate going in (0 backlog, 0 PRs). 1 fresh proposal (#11636, filed 07:12 UTC), a 15-entry broken-`relatedArticles`-slug audit of `soundLikeGuides.js`, was the only untriaged item.

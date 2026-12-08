@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-07 19:09 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 00:18 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,88 +8,86 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 818 |
-| Sessions | 879 |
-| Page views | 1,186 |
-| Engagement rate | 43.57% |
-| Avg session (s) | 116 |
+| Active users | 756 |
+| Sessions | 819 |
+| Page views | 1,088 |
+| Engagement rate | 42.86% |
+| Avg session (s) | 108 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 69 | 54 |
-| /drummers | 38 | 9 |
-| /articles/slipknot-self-titled-drum-setup | 17 | 12 |
+| / | 60 | 47 |
+| /drummers | 31 | 7 |
+| /articles/slipknot-self-titled-drum-setup | 13 | 8 |
 | /drummers/sean-reinert/evolution | 13 | 1 |
 | /drummer/bill-ward | 12 | 10 |
+| /drummer/mario-duplantier | 12 | 10 |
 | /articles/john-otto-drum-setup | 11 | 11 |
-| /articles/kill-em-all-drum-setup | 11 | 9 |
-| /drummer/mario-duplantier | 11 | 9 |
 | /drummer/mikkey-dee | 11 | 7 |
+| /articles/kill-em-all-drum-setup | 9 | 7 |
 | /kit-builder | 9 | 3 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 501 | 441 |
-| Direct | 375 | 375 |
-| Unassigned | 12 | 10 |
+| Organic Search | 469 | 407 |
+| Direct | 346 | 347 |
+| Unassigned | 13 | 11 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 254 | 254 |
-| United States | 213 | 186 |
-| Canada | 40 | 30 |
-| Brazil | 39 | 39 |
-| Germany | 37 | 36 |
-| United Kingdom | 27 | 24 |
-| Australia | 25 | 24 |
-| China | 24 | 23 |
-| Finland | 13 | 11 |
-| Italy | 13 | 12 |
+| Singapore | 243 | 243 |
+| United States | 196 | 171 |
+| Canada | 38 | 27 |
+| Germany | 37 | 35 |
+| Brazil | 32 | 32 |
+| United Kingdom | 26 | 24 |
+| Australia | 23 | 22 |
+| China | 23 | 23 |
+| Italy | 13 | 11 |
+| France | 11 | 7 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 23,048 |
-| Clicks | 338 |
-| CTR | 1.47% |
-| Avg position | 7.8 |
+| Impressions | 19,179 |
+| Clicks | 292 |
+| CTR | 1.52% |
+| Avg position | 7.7 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| limp bizkit drum kit | 5 | 3 | 60.00% | 3.2 |
-| joey jordison drum kit | 63 | 2 | 3.17% | 8.6 |
-| joey jordison drum set | 118 | 2 | 1.69% | 9.4 |
-| john otto drumset | 4 | 2 | 50.00% | 2.5 |
+| limp bizkit drum kit | 4 | 3 | 75.00% | 3.3 |
+| joey jordison drum set | 96 | 2 | 2.08% | 9.2 |
 | sepultura drum kit | 3 | 2 | 66.67% | 2.0 |
-| abe cunningham drum kit | 21 | 1 | 4.76% | 9.4 |
-| abe cunningham snare drum | 1 | 1 | 100.00% | 31.0 |
+| abe cunningham drum kit | 19 | 1 | 5.26% | 9.4 |
 | ben koller drum setup | 2 | 1 | 50.00% | 2.5 |
-| best hi hats for metal | 6 | 1 | 16.67% | 4.5 |
-| best metal drummers of all time | 38 | 1 | 2.63% | 9.6 |
+| best metal drummers of all time | 30 | 1 | 3.33% | 9.7 |
+| chris turner drummer | 30 | 1 | 3.33% | 11.3 |
+| danny carey drum set | 34 | 1 | 2.94% | 12.1 |
+| death metal drum kit | 8 | 1 | 12.50% | 5.4 |
+| deathcore drum kit | 5 | 1 | 20.00% | 7.0 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 7,285 | 102 | 1.40% | 7.2 |
-| deu | 757 | 28 | 3.70% | 6.7 |
-| can | 1,157 | 19 | 1.64% | 7.2 |
-| gbr | 1,285 | 17 | 1.32% | 7.9 |
-| aus | 777 | 14 | 1.80% | 7.4 |
-| bra | 1,158 | 10 | 0.86% | 9.7 |
-| ita | 292 | 9 | 3.08% | 6.9 |
-| fra | 435 | 7 | 1.61% | 7.8 |
-| phl | 352 | 7 | 1.99% | 8.3 |
-| nld | 367 | 6 | 1.63% | 7.1 |
+| usa | 6,047 | 87 | 1.44% | 7.2 |
+| deu | 618 | 26 | 4.21% | 6.7 |
+| can | 910 | 17 | 1.87% | 6.9 |
+| gbr | 1,077 | 15 | 1.39% | 8.1 |
+| aus | 624 | 12 | 1.92% | 7.4 |
+| ita | 251 | 9 | 3.59% | 6.8 |
+| bra | 973 | 8 | 0.82% | 9.4 |
+| fra | 380 | 7 | 1.84% | 7.8 |
+| nld | 314 | 6 | 1.91% | 7.2 |
+| chl | 165 | 5 | 3.03% | 7.6 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
-| Query | Impr | CTR | Pos | Action |
-| --- | --- | --- | --- | --- |
-| joey jordison drum set | 118 | 1.69% | 9.4 | open issue to answer better |
+_no significant gaps detected — all queries with traction have decent CTR_
 
 ---
 *Re-run manually: `node .agents/scripts/fetch-metrics.cjs`*

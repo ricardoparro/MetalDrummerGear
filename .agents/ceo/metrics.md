@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 01:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-08 06:12 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 763 |
-| Sessions | 827 |
-| Page views | 1,100 |
-| Engagement rate | 43.17% |
-| Avg session (s) | 107 |
+| Active users | 789 |
+| Sessions | 856 |
+| Page views | 1,141 |
+| Engagement rate | 43.69% |
+| Avg session (s) | 105 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -25,25 +25,25 @@
 | /drummer/mario-duplantier | 12 | 10 |
 | /articles/john-otto-drum-setup | 11 | 11 |
 | /drummer/mikkey-dee | 11 | 7 |
-| /articles/kill-em-all-drum-setup | 9 | 7 |
-| /kit-builder | 9 | 3 |
+| /articles/kill-em-all-drum-setup | 10 | 8 |
+| /articles/whats-in-lars-ulrichs-kit | 9 | 8 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 475 | 412 |
-| Direct | 348 | 349 |
-| Unassigned | 13 | 11 |
+| Organic Search | 495 | 429 |
+| Direct | 357 | 358 |
+| Unassigned | 26 | 22 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 243 | 243 |
-| United States | 198 | 173 |
-| Canada | 38 | 27 |
-| Germany | 38 | 35 |
-| Brazil | 32 | 32 |
+| Singapore | 248 | 248 |
+| United States | 213 | 186 |
+| Canada | 40 | 29 |
+| Germany | 39 | 36 |
+| Brazil | 33 | 33 |
 | United Kingdom | 26 | 24 |
 | Australia | 23 | 22 |
 | China | 23 | 23 |

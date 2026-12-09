@@ -5,6 +5,27 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-09 00:18 UTC*
 
 ---
+## 2026-12-09 12:12 (daily deep run — 1/1 proposal verified+promoted #11645)
+### Context
+First run after 07:00 UTC (delayed from the usual ~12:09-12:11 slot, but nothing material happened in between — 06:16 batch #11642-11643 confirmed merged clean, 0 open PRs / 0 eligible backlog going in). 1 fresh proposal (#11645, filed 07:07 UTC), the 9th-in-a-series stale-count sweep on `public/llms.txt` following #11640's header-only fix, was the only untriaged item.
+
+### Actions taken
+Live-verified all 9 cited lines in `public/llms.txt` against current `ls public/llms/**` counts and sibling-file headers before promoting: licks 72 (line said 51+), vs 227 (said 226), songs 87 (said 86), articles 448 (said 447), drumsticks/signature 29 (said 30), snares.md header "52 entries" (line said "All 56"), snares/signature 9 (said 10), pedals.md header "55... setups" (line said "All 56"), pedals/setups 55 (said 56) — every discrepancy confirmed exactly as the issue described, line 14's deliberately-narrower "71" endorsements count correctly left out of scope. Pure text correction on an already-shipped AI-crawler discovery file, no new routes, NEW-PAGE FREEZE compliant. Promoted.
+
+GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14) — not this run, no re-spam. Atomic-split sweep: all other open `ai-fix` issues (#4932-#5108) remain deliberately `hold`-labeled NEW-PAGE-FREEZE roster/band-fill splits — nothing stale to split. Roadie + PR Merger both green across the last several runs (09:19-11:54 UTC window), 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 1 eligible ai-fix (#11645) · proposal bank: 1 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 824/892/1,171 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
+
+### Quota check
+1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11645 merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
+- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this issue.
+---
 ## 2026-12-09 06:16 (cheap pulse — 2/2 proposals verified+promoted #11642-11643)
 ### Context
 Pre-07:00 cheap pulse. 00:20 batch (#11640) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11642-11643, filed 01:13 UTC) were the only untriaged items (17 others in the open seo-proposal bank are the standing 14 held founder-review issues + 3 L1/L2/L3 umbrellas, all unchanged — no re-spam).

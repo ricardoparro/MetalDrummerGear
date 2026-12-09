@@ -363,9 +363,9 @@ const DRUMMER_META_OVERRIDES = {
       "What drum kit does Inferno use? The Behemoth drummer's Pearl Reference Series kit, Paiste RUDE cymbals, and Czarcie Kopyto double pedal — complete setup.",
   },
   'shannon-larkin': {
-    title: `Shannon Larkin Drum Set & Kit — Godsmack Gear | ${SITE_NAME}`,
+    title: `Shannon Larkin Drum Set & Kit — Ex-Godsmack Gear | ${SITE_NAME}`,
     description:
-      "See exactly what drums, cymbals, and hardware Shannon Larkin (Godsmack) plays — ddrum Dios Series drum set, Sabian AAX/HHX cymbals, DW 9000 double pedal.",
+      "See exactly what drums, cymbals, and hardware Shannon Larkin (Godsmack, 2002-2024) played — ddrum Dios Series drum set, Sabian AAX/HHX cymbals, DW 9000 double pedal.",
   },
   // Issue #4551: "mike portnoy drum set" (60 impr, 1.67% CTR, pos 11.4) — bot-facing
   // title/meta never said "drum set", only "drum kit".

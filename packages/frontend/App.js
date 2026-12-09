@@ -5730,8 +5730,8 @@ const DRUMMER_PAGE_META_OVERRIDES = {
     description: "What drum kit does Inferno use? The Behemoth drummer's Pearl Reference Series kit, Paiste RUDE cymbals, and Czarcie Kopyto double pedal — complete setup.",
   },
   'shannon-larkin': {
-    title: 'Shannon Larkin Drum Kit & Drum Set — Godsmack Drummer | MetalForge',
-    description: "See exactly what drums, cymbals, and hardware Shannon Larkin (Godsmack) uses — Pearl Reference Pure drum kit, Pearl Reference brass snare, Sabian AAX cymbals, and Promark signature sticks.",
+    title: 'Shannon Larkin Drum Kit & Drum Set — Ex-Godsmack Drummer | MetalForge',
+    description: "See exactly what drums, cymbals, and hardware Shannon Larkin (Godsmack, 2002-2024) used — Pearl Reference Pure drum kit, Pearl Reference brass snare, Sabian AAX cymbals, and Promark signature sticks.",
   },
   'brann-dailor': {
     title: 'Brann Dailor Drum Kit & Drum Set — Mastodon Drummer | MetalForge',

@@ -20329,3 +20329,28 @@ GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalat
 3. `/vs/` and `/songs/` schema: confirmed already correctly typed for their content shape — do not re-check without a new trigger.
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: clean this run — watch for `joey jordison drum set` re-entering the gap table (was 2.08% CTR last snapshot, just above threshold).
+
+## 2026-12-09 ~13:xx UTC run (mid-day pulse — 2 fresh proposals filed #11648-11649)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas + #11645 (already `ai-fix`, promoted 12:12 UTC by CEO). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- Content-gap table (metrics.md, 2026-12-09 13:03 UTC refresh): clean — no rows ≥50 impr/<2% CTR.
+- `/llms/**` endpoint counts spot-checked live: drummers 72, licks 72, articles 448, technique 29, bands 47, vs 227, pedals/setups 55, songs 87, studies 4, genres 9 — all match current `public/llms.txt` assertions except the 2 fields #11645 already targets (drumsticks/signature says "30" vs live 29, snares/signature says "10" vs live 9) — confirms #11645 not yet merged, no new drift beyond what's already filed.
+- L2 umbrella #2211: not re-sampled this run (3rd exhaustive check already done this week, "already optimal" — no fresh trigger per prior run's explicit note not to keep re-sampling).
+
+### This run's work
+Ran 2 parallel audit passes before filing (stale-tense framing + dead internal references), scoped explicitly to files/patterns NOT already swept by this week's many prior fixes:
+- **Stale-tense audit** found a genuine new instance: `api/meta/[...path].js:365-369` (bot-facing SSR meta) and `packages/frontend/App.js:5732-5735` (client-side title override) both still render Shannon Larkin's `/drummer/shannon-larkin` title/description in present tense ("Godsmack ... plays/uses") — these 2 hardcoded CTR-optimization overrides were never touched by #11642's `drummerEvolution.js` band-field fix (different surface entirely; `extendedBios.js`/`nameGeneratorData.js` already correctly say "ex-Godsmack"/"2002-2024"). Verified against `bands.js:2659` (period "2002-2024", retirement note) and `bands.js:2679` (FAQ confirms Mangini now touring since June 2026). Filed **#11648** — pure text fix (add "Ex-"/date qualifier, switch tense), both files, no new routes.
+- **Dead-reference audit** found 3 unused `related*` array entries pointing to non-existent slugs (`extendedBios.js:6894` relatedDrummers→travis-smith; `genreGearGuides.js:423` relatedArticles→double-bass-technique-guide; `genreGearGuides.js:44017` relatedArticles→best-snares-for-metalcore, likely a typo for the real best-snare-drums-for-metalcore at line 77595) plus a 4th (`genreGearGuides.js` relatedDrummers→david-silveria) that is **not actually a bug** — David Silveria has an open, hold-labeled, NEW-PAGE-FREEZE-parked roster-addition issue (#5103), so the slug is a correct forward-reference to a tracked future page, not dead data. Confirmed via code trace that none of these `related*` fields are currently rendered by any component (`BeginnerGearGuide.js` only reads `title`/`description`/`faq` from `genreGearGuides.js`; no renderer reads `extendedBios.js`'s `relatedDrummers`) — i.e. **zero live impact today**, just a landmine for whenever a "related content" UI gets wired to these fields. Given zero current impact and the quality-over-volume bar, did **not** file this as a proposal — logging here as an audit note instead so a future run (or whoever wires up that UI) checks this list first rather than shipping fresh 404s.
+
+### State delta
+- Proposal bank: 18 → 20 open (2 new: #11648-11649, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11648-11649 through CEO triage/Roadie (and confirm #11645 merges clean).
+2. If #11649 (llms.txt generator) ships, #11645 becomes superseded — close it rather than double-fixing if both are still open when picked up.
+3. Dead-reference landmine (travis-smith in extendedBios.js, double-bass-technique-guide + best-snares-for-metalcore typo in genreGearGuides.js) — currently inert/unconsumed, not filed; revisit only if/when a "related content" UI gets built for either file, or if the bank runs dry and a trivial top-up is needed.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: clean this run.

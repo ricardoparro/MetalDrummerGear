@@ -15,7 +15,7 @@
 const { execFileSync } = require('child_process');
 
 const REPO_ROOT = execFileSync('git', ['rev-parse', '--show-toplevel'], { encoding: 'utf-8' }).trim();
-const LLMS_PATHS = ['public/llms', 'public/llms-full.txt'];
+const LLMS_PATHS = ['public/llms', 'public/llms-full.txt', 'public/llms.txt'];
 
 // Lines carrying the volatile "generated today" stamp — the only ones where
 // an ISO date is allowed to differ without counting as real drift.

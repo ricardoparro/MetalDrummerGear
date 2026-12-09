@@ -32,6 +32,8 @@ function outputFiles(root) {
   walk(path.join(root, 'public/llms'));
   const full = path.join(root, 'public/llms-full.txt');
   if (fs.existsSync(full)) files.push(full);
+  const txt = path.join(root, 'public/llms.txt');
+  if (fs.existsSync(txt)) files.push(txt);
   return files.sort();
 }
 
@@ -39,8 +41,11 @@ function generatorOrder(names) {
   // Profiles discover sibling outputs on disk; articles/guides discover profile
   // mirrors; the index counts guides and discovers article mirrors. Run these
   // consumers after their producers, including when new entities are added.
+  // generate-llms-txt.cjs counts nearly every public/llms/** directory, so it
+  // runs last of all — after every producer it depends on has finished.
   const last = ['generate-llms-drummers.cjs', 'generate-llms-articles.cjs',
-    'generate-llms-genre-gear-guides.cjs', 'generate-llms-index.cjs'];
+    'generate-llms-genre-gear-guides.cjs', 'generate-llms-index.cjs',
+    'generate-llms-txt.cjs'];
   return [...names.filter(name => !last.includes(name)).sort(),
     ...last.filter(name => names.includes(name))];
 }

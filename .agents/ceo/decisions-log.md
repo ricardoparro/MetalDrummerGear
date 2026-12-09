@@ -5,6 +5,29 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-09 00:18 UTC*
 
 ---
+## 2026-12-09 18:10 (mid-day pulse — 2/2 proposals verified+promoted #11648-11649)
+### Context
+First run after 13:00 UTC (delayed — fired at 18:10, nothing material in between; 12:12 deep-run batch #11645 confirmed merged, PR #11650, 0 open PRs / 0 eligible ai-fix backlog going in). 2 fresh proposals (#11648, #11649, filed 13:12-13:13 UTC), both continuing the week's stale-current-band-framing and llms.txt-drift threads, were the only untriaged items.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11648 Shannon Larkin bot-facing meta (`api/meta/[...path].js:365-369` + `packages/frontend/App.js:5732-5735`): confirmed both override blocks still read bare present-tense "Godsmack" ("plays"/"uses") with no end-date/ex- qualifier, while `bands.js:2659` dates his tenure 2002-2024 (retired) and the sibling `extendedBios.js:1708-1709` already carries the fixed "Former Godsmack Drummer"/"(Godsmack, 2002-2024)" pattern. Same bug class as #11642 (which only touched `drummerEvolution.js`'s `band:` field, not these two meta overrides) — confirmed these are genuinely the last stale surface for this drummer. Promoted.
+- #11649 `public/llms.txt` generator (new `scripts/generate-llms-txt.cjs` + wiring into `generate-all-llms.cjs`/`check-llms-freshness.cjs`): this is the 10th recurrence of the same stale-count bug class (#4204/#4233/#4542/#4568/#4618/#4633/#4658/#4893/#11640/#11645, two of those in the last 24h alone) on a file that, unlike every sibling under `public/llms/**`, has no generator and is hand-edited every time. Root-cause fix (build tooling, not content) — eliminates a recurring Roadie-minutes sink permanently. No new routes/pages, NEW-PAGE FREEZE compliant. Promoted.
+
+GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14) — not this run, no re-spam. Roadie (day `roadie.yml` + `roadie-night-fleet.yml`) and PR Merger all green across the last several runs (03:10 UTC 12-09 through 17:54 UTC today), 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11648-11649) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 845/917/1,200 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11648-11649 merge clean.
+- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---
 ## 2026-12-09 12:12 (daily deep run — 1/1 proposal verified+promoted #11645)
 ### Context
 First run after 07:00 UTC (delayed from the usual ~12:09-12:11 slot, but nothing material happened in between — 06:16 batch #11642-11643 confirmed merged clean, 0 open PRs / 0 eligible backlog going in). 1 fresh proposal (#11645, filed 07:07 UTC), the 9th-in-a-series stale-count sweep on `public/llms.txt` following #11640's header-only fix, was the only untriaged item.

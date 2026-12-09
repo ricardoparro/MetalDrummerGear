@@ -2696,7 +2696,7 @@ export const DRUMMER_EVOLUTION = {
   'gene-hoglan': {
     slug: 'gene-hoglan',
     name: 'Gene Hoglan',
-    band: 'Dark Angel / Testament',
+    band: 'Dark Angel / ex-Testament',
     totalYearsActive: '1983-Present',
     profileImage: '/images/drummers/gene-hoglan.webp',
     summary: 'Known as "The Atomic Clock" for his metronomic precision, Gene Hoglan\'s gear evolved from Tama setups through his thrash, Death, and SYL years to a Pearl Reference Pure kit from 2018 onward, delivering extreme metal\'s most technically demanding performances across six iconic bands.',
@@ -4052,7 +4052,7 @@ export const DRUMMER_EVOLUTION = {
   'shannon-larkin': {
     slug: 'shannon-larkin',
     name: 'Shannon Larkin',
-    band: 'Godsmack',
+    band: 'Godsmack (2002-2024)',
     totalYearsActive: '1985-Present',
     profileImage: '/images/drummers/shannon-larkin.webp',
     summary: 'Shannon Larkin\'s gear evolution spans three decades and several bands — from Wrathchild America through Ugly Kid Joe to his long tenure in Godsmack, where his ddrum Dios Series setup and Sabian cymbal partnership became one of rock radio\'s most recognizable drum sounds.',
@@ -4276,7 +4276,7 @@ export const DRUMMER_EVOLUTION = {
         era: 'When Legends Rise / Modern Era',
         years: '2016–Present',
         startYear: 2016,
-        endYear: 2026,
+        endYear: 2024,
         description: 'Larkin\'s most refined era. His ddrum Dios Series kit and Sabian AAX cymbal setup anchored the raw power and groove-centric approach behind Godsmack\'s continued arena touring.',
         albums: ['When Legends Rise (2018)', 'Lighting Up the Sky (2023)'],
         tours: ['When Legends Rise Tour', 'Lighting Up the Sky Tour 2023'],
@@ -7435,7 +7435,7 @@ export const DRUMMER_EVOLUTION = {
   'mikkey-dee': {
     slug: 'mikkey-dee',
     name: 'Mikkey Dee',
-    band: 'Motörhead',
+    band: 'Motörhead / Scorpions',
     totalYearsActive: '1985-Present',
     profileImage: '/images/drummers/mikkey-dee.webp',
     summary: 'Mikkey Dee holds one of the longest unbroken tenures in metal drumming history: 23 years as Motörhead\'s drummer, from Bastards in 1993 to Lemmy Kilmister\'s death in December 2015. His evolution spans a King Diamond apprenticeship, the full arc of Motörhead\'s later career as a relentless touring and recording machine, and a post-Motörhead chapter with Scorpions that continues today. His Paiste cymbal endorsement, in place since 1987 and overlapping his King Diamond tenure, and his Sonor Drums endorsement, established in 2012, together track nearly four decades of non-stop professional metal drumming.',
@@ -10460,7 +10460,7 @@ export const DRUMMER_EVOLUTION = {
   'martin-lopez': {
     slug: 'martin-lopez',
     name: 'Martin Lopez',
-    band: 'Opeth / Soen',
+    band: 'Soen (ex-Opeth)',
     totalYearsActive: '1997-Present',
     profileImage: '/images/drummers/martin-lopez.webp',
     summary: 'Martin Lopez brought a jazz- and classically-trained sensibility into progressive death metal, becoming the rhythmic architect behind Opeth\'s most celebrated albums before health issues forced his 2006 departure — a historical inflection point in the band\'s history. He returned in 2010 to co-found Soen, carrying his dynamic, song-serving philosophy into a new progressive metal vehicle.',
@@ -11636,7 +11636,7 @@ export const DRUMMER_EVOLUTION = {
   'dirk-verbeuren': {
     slug: 'dirk-verbeuren',
     name: 'Dirk Verbeuren',
-    band: 'Megadeth / Soilwork',
+    band: 'Megadeth (ex-Soilwork)',
     totalYearsActive: '1998-Present',
     profileImage: '/images/drummers/dirk-verbeuren.webp',
     summary: 'Dirk Verbeuren spent 18 years building technical precision as Soilwork\'s drummer before stepping into one of thrash metal\'s biggest seats — Megadeth, in 2016, touring behind the Chris Adler-recorded, Grammy-winning "Dystopia." His gear evolution is a journeyman-reaches-the-top story: Tama and Meinl gear carried across the transition, refined into the rig that anchored his own studio debut, "The Sick, the Dying... and the Dead!"',
@@ -16434,7 +16434,7 @@ export const DRUMMER_EVOLUTION = {
   'paul-bostaph': {
     slug: 'paul-bostaph',
     name: 'Paul Bostaph',
-    band: 'Slayer',
+    band: 'ex-Slayer',
     totalYearsActive: '1987-Present',
     profileImage: '/images/drummers/paul-bostaph.webp',
     summary: 'Paul Bostaph is Slayer\'s longest-serving drummer by total years, filling Dave Lombardo\'s chair across two separate tenures (1992-2001, 2013-2019) and recording four studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. His gear evolution runs from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl Masters/Sabian AAX rig on Repentless that carried through Slayer\'s Final World Tour.',
@@ -16760,7 +16760,7 @@ export const DRUMMER_EVOLUTION = {
   'martin-axenrot': {
     slug: 'martin-axenrot',
     name: 'Martin Axenrot',
-    band: 'Opeth',
+    band: 'ex-Opeth',
     totalYearsActive: '1997-Present',
     profileImage: '/images/drummers/martin-axenrot.webp',
     summary: 'Martin Axenrot stepped into one of progressive metal\'s most scrutinized drum chairs in 2006, joining Opeth mid-tour on the Ghost Reveries cycle after founding drummer Martin Lopez departed due to health issues — answering the recurring question "who replaced Martin Lopez in Opeth?" His gear evolution runs from the extreme metal circuit with Witchery and Bloodbath, through his studio debut on Watershed (2008) and Opeth\'s prog-rock pivot on Heritage (2011), continuing through Pale Communion, Sorceress, and his final studio album with the band, In Cauda Venenum (2019), playing a custom hand-made DW kit with maple/gum shells and SABIAN HHX/AAX cymbals throughout his Opeth tenure, per SABIAN\'s own artist page and his 2016 MusicRadar interview.',

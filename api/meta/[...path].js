@@ -3583,6 +3583,18 @@ export function getMetaForPath(pathname) {
             : {}),
         },
       ];
+      // Issue #11643: surface longDescription editorial prose — authored content
+      // that was never wired into bot-facing JSON-LD (mirrors #4635 drummer fix).
+      if (genreData.longDescription) {
+        graph.push({
+          '@type': 'Article',
+          headline: `${genreName} Drumming — History & Characteristics`,
+          author: { '@type': 'Organization', name: 'MetalForge' },
+          about: { '@type': 'MusicGenre', name: genreName },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE_URL}/genre/${genreSlug}` },
+          articleBody: genreData.longDescription.replace(/\n+/g, ' '),
+        });
+      }
       if (faqItems.length > 0) {
         graph.push({
           '@type': 'FAQPage',

@@ -5,6 +5,30 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-09 00:18 UTC*
 
 ---
+## 2026-12-09 06:16 (cheap pulse — 2/2 proposals verified+promoted #11642-11643)
+### Context
+Pre-07:00 cheap pulse. 00:20 batch (#11640) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11642-11643, filed 01:13 UTC) were the only untriaged items (17 others in the open seo-proposal bank are the standing 14 held founder-review issues + 3 L1/L2/L3 umbrellas, all unchanged — no re-spam).
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11643 (`api/meta/[...path].js` genre handler, ~line 3577-3585): confirmed the `graph` array for `/genre/<slug>` builds a `CollectionPage` + conditional `FAQPage` but has no `Article` node, while the exact sibling pattern (`articleBody` wrapping authored long-form prose) already exists for drummer profiles (lines 4291/4345) and the brands hub (#4635). Additive-only — wires existing `genres.js longDescription` into bot-facing JSON-LD, no new routes. L2/LLM-citation surface work, freeze-compliant. Promoted.
+- #11642 (`drummerEvolution.js`, 7 stale `band:` header fields): spot-verified 3 of 7 against `bands.js`/`birthdays.js` — shannon-larkin (`band: 'Godsmack'` at line 4055, confirmed stale per `bands.js:2679` FAQ: Larkin retired 2024, Mangini since June 2026), mikkey-dee (`band: 'Motörhead'` at line 7438, confirmed stale — band dissolved 2015, entry's own Scorpions-era content already documents the correct current state), paul-bostaph (`band: 'Slayer'` at line 16437, confirmed `bands.js:325` status `disbanded`). Same recurring stale-current-band bug class closed dozens of times in sibling files; issue explicitly scoped out the 2 cases already held under open founder-review issues (#11251/#11220) and 1 flagged-risky case (jon-dette, prior bad-revert history). Pure data correction on already-shipped pages, no new routes. Promoted.
+
+GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas) last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14 — not this run, no re-spam. Atomic-split sweep: all other open `ai-fix` issues (#4932-#5108) are deliberately `hold`-labeled roster/band-fill splits parked under the NEW-PAGE FREEZE — not stale-and-unaddressed, nothing to split. Roadie/PR Merger green, 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11642-11643) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 796/861/1,133 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run. Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11642-11643 merge clean.
+- First run after 07:00 UTC is today's daily deep run — full GSC-gap/L1/L2/L3 close-the-loop pass (next weekly refresh due ~12-14, so likely still a hold on that front, but confirm).
+---
+
+---
 ## 2026-12-09 00:20 (cheap pulse — 1/1 proposal verified+promoted #11640)
 ### Context
 Pre-07:00 cheap pulse. 18:09 batch (#11637) confirmed merged clean (PR #11641, closed 19:12 UTC, 0 open PRs / 0 eligible backlog going in). 1 fresh proposal (#11640, filed 19:07 UTC 12-08) was the only untriaged item.

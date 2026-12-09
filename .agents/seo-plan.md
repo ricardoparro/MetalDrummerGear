@@ -20300,3 +20300,32 @@ GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalat
 3. L2 umbrella #2211 on-page avenue: 3rd independent check this month reaching "already optimal" — the recovery doc's authority/citable-facts prescription stands; stop re-sampling without a fresh trigger (a new L2 snapshot naming genuinely new uncited entities, not already-exhausted ones).
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: clean this run — watch for `joey jordison drum set` re-entering the gap table (currently 2.08% CTR, just above threshold).
+
+## 2026-12-09 07:04 UTC run (bank-capped — 1 fresh proposal filed #11645)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas + #11642/#11643 (already `ai-fix`, promoted ~06:16 UTC by CEO). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-14, group 3).
+
+### Audit
+- robots.txt (live-curled): all 9 AI/LLM user-agents (`GPTBot`, `ChatGPT-User`, `ClaudeBot`, `Claude-Web`, `anthropic-ai`, `PerplexityBot`, `Applebot-Extended`, `cohere-ai`, `Google-Extended`) explicitly `Allow: /` — no regression.
+- `llms.txt` / `llms-full.txt`: both live 200.
+- `/llms/**` endpoint counts: drummers 72, bands 47, articles 448, vs 227, guides 354, songs 87, licks 72, genres 9 — unchanged, matches #11640's corrected header numbers.
+- Content-gap table (metrics.md, 2026-12-09 07:04 UTC): clean — no rows ≥50 impr/<2% CTR.
+- 22 open `ai-fix`, 0 open PRs at run start — fleet healthy.
+
+### This run's work
+Per last run's note ("if bank stays low, pivot off re-sampled L2/#2211"), re-audited `public/llms.txt` itself one level deeper than #11640's fix (which only touched the line-4 header summary + line-6 blurb). Diffed every other numeric count mention in the file against its live source (`ls public/llms/<dir>/*.md | wc -l` or the target file's own header count) — found **9 secondary mentions still stale**, scattered across licks/comparisons/songs/articles/drumsticks-signature/snares(total+signature)/pedals(x2), all off-by-the-same-drift-as-#11640 (the fix's "6 exact line edits" didn't reach these duplicate restatements deeper in the file body). Confirmed line 14 (endorsements "71 drummers") is a deliberately narrower, still-correct scope — explicitly excluded from the fix. Also checked `llms-full.txt` for the same stale numbers — clean, doesn't mirror them. Dupe-checked via `gh issue list --search "llms.txt stale"` — 20 closed hits, 0 open, this exact set of 9 lines never previously filed. Filed **#11645** as one atomic text-correction issue (9 one-line edits), NEW-PAGE FREEZE compliant.
+
+Checked for a parallel Article/articleBody schema gap on `/vs/` and `/songs/` pages (same pattern as #11643's genre-page fix) — both use `ItemList`/`MusicRecording`/`Person` schema already appropriate to their comparison/data-table content shape, not long-form authored prose like genre pages had. No gap found, not forced into an issue.
+
+GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalate.
+
+### State delta
+- Proposal bank: 19 → 20 open (1 new: #11645, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11645 through CEO triage/Roadie (and confirm #11642-11643 merged clean).
+2. `public/llms.txt` stale-count bug class: now a 10th occurrence (counting #11640 + this run's #11645 as 2 fixes in the same week) — if a fresh drift surfaces again soon after, this is the point to propose a lightweight count-freshness check script instead of continuing to hand-fix indefinitely (flagged as a "watch" in the prior run's notes too).
+3. `/vs/` and `/songs/` schema: confirmed already correctly typed for their content shape — do not re-check without a new trigger.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: clean this run — watch for `joey jordison drum set` re-entering the gap table (was 2.08% CTR last snapshot, just above threshold).

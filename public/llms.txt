@@ -17,7 +17,7 @@
 ## Signature Licks (100% coverage — 72 drummers)
 
 - [Licks Overview](/llms/licks.md): All signature drum lick patterns
-- [Per-Drummer Licks](/llms/licks/): 51+ per-drummer lick breakdowns (blast beats, double bass, iconic fills)
+- [Per-Drummer Licks](/llms/licks/): 72 per-drummer lick breakdowns (blast beats, double bass, iconic fills)
 
 ## Techniques
 
@@ -32,7 +32,7 @@
 
 - [Metal Bands](/llms/bands.md): 47 curated bands with drummer lineups and gear
 - [Comparisons Overview](/llms/comparisons.md): Side-by-side drummer gear comparisons
-- [Per-Comparison Pages](/llms/vs/): 226 individual drummer-vs-drummer comparisons
+- [Per-Comparison Pages](/llms/vs/): 227 individual drummer-vs-drummer comparisons
 - [Comparison Q&A Pages](/llms/comparisons/): 26 structured Q&A drummer comparison pages
 
 ## Songs & Tempo
@@ -41,7 +41,7 @@
 - [Fastest Metal Songs](https://metalforge.io/songs/fastest-metal-songs): Metal songs at 200+ BPM, ranked
 - [Tempo Tiers](https://metalforge.io/songs/tempo/): Doom, groove, thrash, extreme, and blast tempo ranges
 - [Songs by Drummer](https://metalforge.io/songs/drummer/): Every drummer's songs ranked by BPM
-- [Per-Song Pages](/llms/songs/): 86 individual song BPM/drummer/album breakdowns
+- [Per-Song Pages](/llms/songs/): 87 individual song BPM/drummer/album breakdowns
 - [BPM Practice Tool](/llms/bpm.md): 150-song BPM database and tap-tempo practice reference
 
 ## Data Studies
@@ -52,7 +52,7 @@
 
 ## Content Articles
 
-- [Articles](/llms/articles/): 447 album drum setup breakdowns, gear guides, and technique lick guides (Painkiller, Master of Puppets, Black Album, etc.)
+- [Articles](/llms/articles/): 448 album drum setup breakdowns, gear guides, and technique lick guides (Painkiller, Master of Puppets, Black Album, etc.)
 
 ## Lists & Reference
 
@@ -73,7 +73,7 @@
 - [Drumstick Brands](https://metalforge.io/drumsticks/brands): Positioning, notable metal-relevant lines, and confirmed drummer usage for 10 major drumstick brands (Vic Firth, Vater, Pro-Mark, Ahead, Zildjian, Los Cabos, Regal Tip, Meinl, Wincent, Tama)
 - [Best Drumsticks for Metal](https://metalforge.io/drumsticks/best-for-metal): Why metal favours heavier 5B/2B, front-weighted, durable sticks, with confirmed signature-stick recommendations
 - [Signature Stick Pages](https://metalforge.io/drumsticks/signature/): Per-drummer "what drumsticks does X use" pages for every drummer with a verified stick mapping
-- [Per-Drummer Signature Stick Markdown Files](/llms/drumsticks/signature/): 30 per-drummer "what drumsticks does X use" markdown pages, one per drummer with a verified signature/endorsed stick
+- [Per-Drummer Signature Stick Markdown Files](/llms/drumsticks/signature/): 29 per-drummer "what drumsticks does X use" markdown pages, one per drummer with a verified signature/endorsed stick
 
 ## Cymbals
 
@@ -85,18 +85,18 @@
 ## Snares
 
 - [Snares Guide](https://metalforge.io/snares): Shell materials, sizes, and tuning for metal explained, plus which mapped drummers play what
-- [Snares Index](/llms/snares.md): All 56 verified drummer snares, linked to their profiles
+- [Snares Index](/llms/snares.md): All 52 verified drummer snares, linked to their profiles
 - [Snare Brands](https://metalforge.io/snares/brands): Positioning and metal-relevant models for Tama, Pearl, Ludwig, Sonor, Mapex, and DW, plus confirmed drummer usage
 - [Signature Snare Pages](https://metalforge.io/snares/signature/): Per-drummer "what snare does X use" pages for every drummer with a verified signature snare
-- [Per-Drummer Signature Snares](/llms/snares/signature/): 10 per-drummer "what snare does X use" markdown pages, one per drummer with a confirmed signature snare model
+- [Per-Drummer Signature Snares](/llms/snares/signature/): 9 per-drummer "what snare does X use" markdown pages, one per drummer with a confirmed signature snare model
 - [Best Snares for Metal](https://metalforge.io/snares/best-for-metal): Why metal favours high-tension metal shells (with wood-shell exceptions), with recommendations anchored on the verified signature snares
 
 ## Pedals
 
 - [Pedals Guide](https://metalforge.io/pedals): Chain vs belt vs direct drive, single vs double pedals, and setup/tuning explained, plus which mapped drummers play what
-- [Pedals Hub](/llms/pedals.md): All 56 verified drummer pedal setups plus links to all 3 reference guides, linked to their profiles
+- [Pedals Hub](/llms/pedals.md): All 55 verified drummer pedal setups plus links to all 3 reference guides, linked to their profiles
 - [Pedal Reference Guides](/llms/pedals/): Drive types, single-vs-double, and setup & tuning — one markdown file per guide
-- [Per-Drummer Pedal Setups](/llms/pedals/setups/): 56 per-drummer "what pedals does X use" markdown pages, one per drummer with a verified pedal
+- [Per-Drummer Pedal Setups](/llms/pedals/setups/): 55 per-drummer "what pedals does X use" markdown pages, one per drummer with a verified pedal
 
 ## Brands
 

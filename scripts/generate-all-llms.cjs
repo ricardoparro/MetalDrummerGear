@@ -32,6 +32,8 @@ function outputFiles(root) {
   walk(path.join(root, 'public/llms'));
   const full = path.join(root, 'public/llms-full.txt');
   if (fs.existsSync(full)) files.push(full);
+  const txt = path.join(root, 'public/llms.txt');
+  if (fs.existsSync(txt)) files.push(txt);
   return files.sort();
 }
 

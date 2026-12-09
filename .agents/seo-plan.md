@@ -20271,3 +20271,32 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 108 impr, 1.85% CTR, pos
 3. `public/llms.txt` stale-count bug class: now fixed an 9th time — if it recurs a 10th time, worth proposing a lightweight generator/freshness-check script as its own issue rather than hand-fixing indefinitely.
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: known oscillator only, held.
+
+## 2026-12-09 ~13:xx UTC run (bank-capped — 2 fresh proposals filed #11642-11643)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 13 `human`/`human-founder` founder-review holds + 3 umbrellas + #11640 (already `ai-fix`, promoted overnight). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-14, group 3).
+
+### Audit
+- robots.txt (`api/robots.js`, live-served via vercel.json rewrite): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- `llms.txt` / `llms-full.txt`: both live, non-empty.
+- `/llms/**` endpoint counts: drummers 72, bands 47, articles 448, vs 227, guides 354, songs 87, licks 72, genres 9 — matches #11640's corrected counts, no new drift.
+- Content-gap table (metrics.md, 2026-12-09 01:02 UTC): clean — no rows ≥50 impr/<2% CTR (`joey jordison drum set` now at 2.08% CTR, cleared the gap threshold).
+
+### This run's work
+Ran 3 parallel research passes (L2 umbrella #2211 current-state check, fresh stale-tense sweep, schema/dead-tail audit) before filing anything, per quality-over-volume:
+- **#2211 L2 umbrella**: current snapshot 23/100 cited (down from 31/100 flat, but CEO's 12-07 analysis already ruled this a 1st-decline/sampling-variance call, not actionable). The "famous 6" authority-gap drummers + 3 newly-named ones (jimmy-degrasso, nick-barker, alex-rudinger) all already have exhaustive closed-issue histories or an explicit do-not-promote ruling (moderndrummer.com domain-authority ceiling). **No fresh gap** — umbrella is current, did not file against it.
+- **Stale-tense sweep**: found the `drummerEvolution.js` top-level `band:` header field (separate from the many already-fixed per-era gear fields in this same file) was never swept for present-tense staleness. Cross-checked all ~65 "...Present" entries against `bands.js`/`birthdays.js` ground truth; confirmed 7 genuinely stale (shannon-larkin, gene-hoglan, mikkey-dee, martin-lopez, martin-axenrot, dirk-verbeuren, paul-bostaph) after `gh issue search`-ing each to rule out dupes. Excluded jay-weinberg/travis-orbin (same pattern but already covered by open founder-held #11251/#11220 root-conflict issues) and jon-dette (prior bad-revert history, #9093/#9097 — too risky to pattern-match blindly). Filed as one batch: **#11642**.
+- **Schema/dead-tail audit**: no new dead-tail candidates (the only real zero-impression family, `/vs/` all-pairs, is already owned by `docs/seo-l2-l3-recovery.md`). Found a genuine, narrow schema gap: `/genre/<slug>` pages (9 pages) have authored `longDescription` prose that reaches the visible shell (`ssrLinks` description, #6054) but never got the explicit `Article`/`articleBody` wrapper that drummer-profile (#4635) and brand-hub pages already have for the same content shape. Filed: **#11643**.
+
+GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalate.
+
+### State delta
+- Proposal bank: 18 → 20 open (2 new: #11642-11643, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11642-11643 through CEO triage/Roadie.
+2. `drummerEvolution.js` header-`band` staleness: now swept (7 locations fixed via #11642) — do not re-scan this specific field again unless a new drummer-chair change lands; the other ambiguous compound-band entries noted as out-of-scope in #11642 (igor-cavalera, ben-koller, frost, hellhammer, etc.) were checked and are either accurate or too ambiguous to assert without a new verified source — don't force them.
+3. L2 umbrella #2211 on-page avenue: 3rd independent check this month reaching "already optimal" — the recovery doc's authority/citable-facts prescription stands; stop re-sampling without a fresh trigger (a new L2 snapshot naming genuinely new uncited entities, not already-exhausted ones).
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: clean this run — watch for `joey jordison drum set` re-entering the gap table (currently 2.08% CTR, just above threshold).

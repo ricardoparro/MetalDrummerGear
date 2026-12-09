@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-09 18:10 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-09 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 845 |
-| Sessions | 917 |
-| Page views | 1,200 |
-| Engagement rate | 44.82% |
+| Active users | 853 |
+| Sessions | 925 |
+| Page views | 1,211 |
+| Engagement rate | 44.97% |
 | Avg session (s) | 102 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 58 | 47 |
+| / | 59 | 48 |
 | /drummers | 31 | 7 |
 | /drummers/sean-reinert/evolution | 17 | 2 |
 | /songs/fastest-metal-songs | 17 | 13 |
@@ -31,9 +31,9 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 536 | 463 |
-| Direct | 379 | 378 |
-| Unassigned | 19 | 19 |
+| Organic Search | 538 | 465 |
+| Direct | 385 | 384 |
+| Unassigned | 20 | 20 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
@@ -41,7 +41,7 @@
 | Country | Sessions | Users |
 | --- | --- | --- |
 | Singapore | 252 | 252 |
-| United States | 231 | 203 |
+| United States | 238 | 210 |
 | Germany | 42 | 40 |
 | Canada | 41 | 29 |
 | Brazil | 32 | 32 |

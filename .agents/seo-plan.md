@@ -20354,3 +20354,33 @@ Ran 2 parallel audit passes before filing (stale-tense framing + dead internal r
 3. Dead-reference landmine (travis-smith in extendedBios.js, double-bass-technique-guide + best-snares-for-metalcore typo in genreGearGuides.js) — currently inert/unconsumed, not filed; revisit only if/when a "related content" UI gets built for either file, or if the bank runs dry and a trivial top-up is needed.
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: clean this run.
+
+## 2026-12-09 ~19:xx UTC run (bank-capped — audit-only, 0 proposals filed)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819) + 2 `ai-fix` already promoted (#11648, #11649, promoted 18:10 UTC by CEO). 0 truly fresh/untriaged. #11645 confirmed closed/merged (public/llms.txt secondary-count fix shipped). Well under the 45 top-up threshold (cleared to file up to 8), but no genuine fresh ground surfaced this run after 3 independent checks below — filing 0 is the correct call per quality-over-volume, not a shortfall. Today is Wednesday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled): all 8 AI crawlers (`GPTBot`, `ChatGPT-User`, `ClaudeBot`, `anthropic-ai`, `PerplexityBot`, `Applebot-Extended`, `cohere-ai`, `Google-Extended`) explicitly `Allow: /` — no regression.
+- `llms.txt` / `llms-full.txt`: both live 200.
+- `/llms/**` endpoint counts: drummers 72, bands 47, articles 448, vs 227, guides 354, songs 87, licks 72, genres 9 — unchanged from last run, no new drift (consistent with #11645 already shipped + #11649's generator not yet implemented).
+- Sitemap: 3,159 URLs live — unchanged, no bloat regression.
+- Content-gap table (metrics.md, 2026-12-09 19:02 UTC refresh): clean — no rows ≥50 impr/<2% CTR. GA4 853u/925s/1,211v 7d, engagement 44.97%. GSC 23,480 impr/368 clicks/1.57% CTR/pos 8.1.
+- 22 open `ai-fix`, 0 open PRs at run start — fleet healthy, nothing stuck.
+
+### This run's work — 3 independent checks, all came back clean/saturated
+1. **Schema gap audit (songs/licks/studies page families)**: dispatched a research agent to check whether the #11643 genre-page pattern (authored long-form prose with no `Article`/`articleBody` wrapper) recurs on `/songs/<slug>`, lick pages, or `/studies/<slug>`. Result: **no gap on any of the three.** Song detail pages are data-cards (no field approaches 300 words), already correctly schema'd (`MusicRecording`+`FAQPage`+`BreadcrumbList`). Lick pages are tutorial-shaped, already correctly schema'd (`HowTo`+`VideoObject`+`MusicRecording`). Studies pages do have genuine long-form prose and already carry `Article` schema on all 4 pages (matches #4635/#11643 pattern already). This specific schema-gap avenue is now exhausted across every page family with authored prose — drummer profiles (#4635), genre pages (#11643), and now songs/licks/studies all confirmed either correctly schema'd or not prose-shaped.
+2. **Band-field staleness bug class (the dominant bug class of the last 2 weeks, ~50+ closed issues)**: before assuming fresh ground existed, mapped every data file with a `band:` field (`grep -c "band:"` across `packages/frontend/data/*.js`) against closed-issue search per file. Every file with a meaningful `band:` field already has an extensive closed-issue history this quarter: `genreGearGuides.js`, `soundLikeGuides.js`, `drummerComparisons.js`, `nameGeneratorData.js`, `endorsementNews.js`, `pedalBrands.js`, `snareBrands.js`, `techniques.js`, `genres/*.md`, `beginnerGuides.js`, `birthdays.js`, `drummerEvolution.js`, `top10Lists.js`, `brands.js`, `gearComparisons.js`, `gearPriceHistory.js`, `evolutionTimeline.js`, `drummersByKit.js` — all with 5-20+ closed fixes each. `cymbalBrands.js`/`drumstickBrands.js` confirmed to have **zero** `band:` fields (not applicable). This bug class is now saturated across the entire data directory — a fresh instance would come from a newly-verified departure event (i.e. next Monday's drum-chair watch), not from re-scanning already-swept files.
+3. **L2 umbrella #2211**: not re-sampled (4th consecutive run this week reaching "already optimal" would add nothing — holding per the explicit prior-run instruction not to keep re-sampling without a fresh trigger).
+
+### State delta
+- Proposal bank: 19 → 19 open (0 new, 0 closed this run)
+
+### Next run
+1. Watch #11648-11649 through Roadie (0 open PRs at run start — nothing claimed yet).
+2. Schema-gap-on-prose-pages avenue: now confirmed exhausted across every page family that has authored long-form content (drummer/genre/studies all correctly schema'd, songs/licks confirmed not prose-shaped) — do not re-run this audit without a new page family or content-shape change.
+3. Band-field staleness bug class: confirmed saturated across the full data directory this run (17 files, all with deep closed-issue histories) — the next fresh instance will come from a newly-verified drummer departure (next drum-chair watch Monday 2026-12-14, group 3), not from re-scanning existing files.
+4. L2 umbrella #2211: 4th consecutive "no fresh trigger" — stop checking it every run; only revisit on an explicit new L2 snapshot naming genuinely new uncited entities.
+5. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+6. GSC content-gap: clean this run.
+7. If next run also finds no fresh ground, consider whether a genuinely new audit angle (not yet tried: accessibility/Lighthouse live run, internal-linking depth count, or a fresh L3 indexation spot-check) is due — don't force another re-scan of exhausted avenues just to hit a quota; audit-only runs are a correct, healthy outcome per LLM-FIRST MODE.

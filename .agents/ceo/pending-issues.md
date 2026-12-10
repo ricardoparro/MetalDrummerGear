@@ -12,7 +12,13 @@
 
 ---
 
-## 🚨 ACTIVE (2026-08-21 01:12 UTC): entire 2026-08-20 CEO decisions-log.md audit trail lost — self-committed-but-unpushed bug, fix filed as #5954
+## ✅ RESOLVED (2026-12-10 06:15 UTC, confirmed retroactively): entire 2026-08-20 CEO decisions-log.md audit trail lost — self-committed-but-unpushed bug, fix filed as #5954
+
+#5954 merged and closed 2026-08-21 03:59 UTC. Every CEO run since (nearly 4 months of `ceo:` commits through 2026-12-10, continuous in `git log -- .agents/ceo/`) has landed its decisions-log commit — no recurrence. Marking resolved; this entry was never updated after the fix shipped.
+
+---
+
+## 🚨 ACTIVE (archived, 2026-08-21 01:12 UTC original report): entire 2026-08-20 CEO decisions-log.md audit trail lost — self-committed-but-unpushed bug, fix filed as #5954
 
 All 4 CEO Agent runs on 2026-08-20 (01:07/06:42/12:44/18:36 UTC, all `conclusion: success`) ended their turn believing they'd logged and committed a `decisions-log.md` entry — but `git log -- .agents/ceo/` shows **zero `ceo:` commits for the entire day**. Root cause: the agent self-invoked `git commit` mid-run (nothing in `PROMPT.md` instructs this) but the push never landed, and the workflow's final safety-net step only checks `git diff --staged --quiet` (uncommitted changes) — not unpushed commits — so it saw a clean tree and logged "No CEO state changes to commit," silently discarding the already-made local commit when the runner was destroyed. Confirmed directly: run 32404099727's own final message cites commit hash `3c7288f5`, which doesn't exist anywhere in the repo (`git cat-file -t` → not a valid object). Real GitHub-API-side actions from those runs (label promotions on #5854-5930) DID persist — only the local audit-trail file was lost. `seo-agent.yml` has the identical vulnerable pattern.
 

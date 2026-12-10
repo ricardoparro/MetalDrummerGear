@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-10 01:09 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-10 06:15 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 795 |
-| Sessions | 855 |
-| Page views | 1,087 |
-| Engagement rate | 44.21% |
-| Avg session (s) | 104 |
+| Active users | 817 |
+| Sessions | 880 |
+| Page views | 1,117 |
+| Engagement rate | 44.55% |
+| Avg session (s) | 106 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 51 | 42 |
+| / | 52 | 43 |
 | /drummers | 24 | 5 |
-| /songs/fastest-metal-songs | 18 | 13 |
-| /drummer/mikkey-dee | 12 | 8 |
+| /songs/fastest-metal-songs | 21 | 15 |
+| /drummer/mikkey-dee | 13 | 9 |
+| /articles/john-otto-drum-setup | 12 | 11 |
 | /drummer/bill-ward | 11 | 9 |
 | /drummers/sean-reinert/evolution | 11 | 2 |
 | /articles/slipknot-self-titled-drum-setup | 10 | 6 |
 | /drummer/mario-duplantier | 10 | 8 |
-| /articles/john-otto-drum-setup | 9 | 9 |
 | /articles/nick-menza-drum-setup | 9 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 487 | 426 |
-| Direct | 366 | 365 |
-| Unassigned | 22 | 22 |
+| Organic Search | 507 | 443 |
+| Direct | 371 | 370 |
+| Unassigned | 26 | 25 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 241 | 241 |
-| United States | 220 | 195 |
-| Germany | 38 | 36 |
-| United Kingdom | 32 | 31 |
-| Canada | 30 | 23 |
-| Brazil | 29 | 29 |
+| Singapore | 243 | 243 |
+| United States | 227 | 202 |
+| Germany | 40 | 38 |
+| Canada | 34 | 26 |
+| United Kingdom | 33 | 31 |
+| Brazil | 32 | 32 |
 | China | 28 | 28 |
-| Australia | 19 | 19 |
+| Australia | 20 | 20 |
+| France | 17 | 9 |
 | Italy | 17 | 16 |
-| France | 16 | 9 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

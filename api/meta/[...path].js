@@ -3213,51 +3213,69 @@ export function getMetaForPath(pathname) {
         ],
         articleSchema: JSON.stringify({
           '@context': 'https://schema.org',
-          '@type': 'MusicGroup',
-          name: band.name,
-          url: `${BASE_URL}/bands/${slug}`,
-          genre: band.genres || [],
-          ...(band.formed ? { foundingDate: String(band.formed) } : {}),
-          ...(band.origin ? { foundingLocation: { '@type': 'Place', name: band.origin } } : {}),
-          ...(band.summary ? { description: band.summary } : {}),
-          member: (band.members
-            ? band.members.map(m => ({
-                '@type': 'OrganizationRole',
-                member: {
-                  '@type': 'Person',
-                  name: m.name,
-                  // Issue #5276: only the current drummer (already resolved via
-                  // getCurrentDrummer() above) has a real /drummer/<slug> profile
-                  // on this site — no fabricated URLs for other members.
-                  ...(currentDrummerEntry && m.name === currentDrummerName ? {
-                    url: `${BASE_URL}/drummer/${currentDrummerEntry.drummer}`,
-                    '@id': `${BASE_URL}/drummer/${currentDrummerEntry.drummer}`,
-                  } : {}),
-                },
-                roleName: m.role,
-                ...(m.period ? {
-                  startDate: m.period.split('-')[0],
-                  ...(m.period.includes('present') ? {} : { endDate: m.period.split('-')[1] })
-                } : {}),
-              }))
-            : drummerHistory.map(h => ({
-                '@type': 'OrganizationRole',
-                member: {
-                  '@type': 'Person',
-                  name: drummerSlugToName[h.drummer] || h.drummer,
-                  ...(drummerSlugToName[h.drummer] ? {
-                    url: `${BASE_URL}/drummer/${h.drummer}`,
-                    '@id': `${BASE_URL}/drummer/${h.drummer}`,
-                  } : {}),
-                },
-                roleName: 'Drums',
-                ...(h.period ? {
-                  startDate: h.period.split('-')[0],
-                  ...(h.period.includes('present') ? {} : { endDate: h.period.split('-')[1] })
-                } : {}),
-              }))
-          ),
-          ...(band.sameAs && band.sameAs.length ? { sameAs: band.sameAs } : {}),
+          '@graph': [
+            {
+              '@type': 'MusicGroup',
+              name: band.name,
+              url: `${BASE_URL}/bands/${slug}`,
+              genre: band.genres || [],
+              ...(band.formed ? { foundingDate: String(band.formed) } : {}),
+              ...(band.origin ? { foundingLocation: { '@type': 'Place', name: band.origin } } : {}),
+              ...(band.summary ? { description: band.summary } : {}),
+              member: (band.members
+                ? band.members.map(m => ({
+                    '@type': 'OrganizationRole',
+                    member: {
+                      '@type': 'Person',
+                      name: m.name,
+                      // Issue #5276: only the current drummer (already resolved via
+                      // getCurrentDrummer() above) has a real /drummer/<slug> profile
+                      // on this site — no fabricated URLs for other members.
+                      ...(currentDrummerEntry && m.name === currentDrummerName ? {
+                        url: `${BASE_URL}/drummer/${currentDrummerEntry.drummer}`,
+                        '@id': `${BASE_URL}/drummer/${currentDrummerEntry.drummer}`,
+                      } : {}),
+                    },
+                    roleName: m.role,
+                    ...(m.period ? {
+                      startDate: m.period.split('-')[0],
+                      ...(m.period.includes('present') ? {} : { endDate: m.period.split('-')[1] })
+                    } : {}),
+                  }))
+                : drummerHistory.map(h => ({
+                    '@type': 'OrganizationRole',
+                    member: {
+                      '@type': 'Person',
+                      name: drummerSlugToName[h.drummer] || h.drummer,
+                      ...(drummerSlugToName[h.drummer] ? {
+                        url: `${BASE_URL}/drummer/${h.drummer}`,
+                        '@id': `${BASE_URL}/drummer/${h.drummer}`,
+                      } : {}),
+                    },
+                    roleName: 'Drums',
+                    ...(h.period ? {
+                      startDate: h.period.split('-')[0],
+                      ...(h.period.includes('present') ? {} : { endDate: h.period.split('-')[1] })
+                    } : {}),
+                  }))
+              ),
+              ...(band.sameAs && band.sameAs.length ? { sameAs: band.sameAs } : {}),
+            },
+            // Issue #11655: surface history.story/metalEra editorial prose —
+            // authored content reaching the visible body (#7138) but never
+            // bot-facing JSON-LD (mirrors #11643's genre-page fix).
+            ...(band.history?.story?.length || band.history?.metalEra ? [{
+              '@type': 'Article',
+              headline: `${band.name} — History & Legacy`,
+              author: { '@type': 'Organization', name: 'MetalForge' },
+              about: { '@type': 'MusicGroup', name: band.name },
+              mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE_URL}/bands/${slug}` },
+              articleBody: [band.history?.story?.join(' '), band.history?.metalEra]
+                .filter(Boolean)
+                .join(' ')
+                .replace(/\n+/g, ' '),
+            }] : []),
+          ],
         }),
         breadcrumbSchema: [
           { name: 'Home', url: BASE_URL },

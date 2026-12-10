@@ -20384,3 +20384,34 @@ Bank check: 19 open `seo-proposal` at run start — 14 `human`/`human-founder` f
 5. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 6. GSC content-gap: clean this run.
 7. If next run also finds no fresh ground, consider whether a genuinely new audit angle (not yet tried: accessibility/Lighthouse live run, internal-linking depth count, or a fresh L3 indexation spot-check) is due — don't force another re-scan of exhausted avenues just to hit a quota; audit-only runs are a correct, healthy outcome per LLM-FIRST MODE.
+
+## 2026-12-10 ~01:xx UTC run (bank-capped — audit-only, 0 proposals filed)
+
+### Context
+Bank check: 17 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819). 0 fresh/untriaged (#11648-11649 confirmed merged: #11648 at 19:14 UTC 12-09, #11649 at 19:24 UTC 12-09). Well under the 45 top-up threshold (cleared to file up to 8), but no genuine fresh ground surfaced after this run's checks — filing 0 is correct per quality-over-volume. Today is Thursday — drum-chair watch not due (next due Monday 2026-12-14, group 3).
+
+### Audit
+- robots.txt (live-curled, `GPTBot` UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3,159 URLs live — unchanged, no bloat regression.
+- `/llms/**`: 2,012 total `.md` files live; per-family spot counts (drummers 72, bands 47, articles 448, vs 227, songs 87, licks 72, genres 9, technique 29) all match current source data — no drift.
+- Content-gap table (metrics.md, 2026-12-10 01:09 UTC refresh): clean — no rows ≥50 impr/<2% CTR. GA4 795u/855s/1,087v 7d. GSC 19,632 impr/307 clicks/1.56% CTR/pos 8.1.
+- Lighthouse-style spot check (homepage + `/drummer/mikkey-dee` + `/articles/slipknot-self-titled-drum-setup`, Googlebot UA): title/canonical/H1/schema all correct on all 3 (Article/FAQPage/BreadcrumbList/SpeakableSpecification present on the article page — initial grep miss was just a quoting artifact in my own check, not a real gap). No issues found — this closes out the "Lighthouse live run" item from last run's suggested-new-angles list.
+- 20 open `ai-fix`, 0 open PRs at run start.
+
+### This run's work — verified a scare, confirmed it's not an incident
+Curled `public/llms.txt` and `/drummer/shannon-larkin` (ClaudeBot UA) directly against production and found **both serving stale pre-fix content** despite #11648 (Shannon Larkin tense fix) and #11649 (llms.txt generator) having merged to `main` ~6 hours earlier. Investigated before raising alarm: `.github/workflows/deploy-prod.yml` confirms production deploys are **intentionally batched**, not per-merge (`git.deploymentEnabled.main = false` in `vercel.json`, one deploy/day via Vercel Deploy Hook on a `0 6 * * *` cron, timed to fire after the overnight Roadie fleet drains). Last successful `deploy-prod.yml` run: 2026-12-09 06:06 UTC — predates both merges, so today's stale production content is **expected, by design**, not a regression. Next scheduled deploy (~06:00 UTC today) will pick up everything merged since. Documenting this here so a future run doesn't re-raise it as a false incident — check `deploy-prod.yml`'s last run timestamp against merge timestamps before concluding a deploy is stuck.
+
+Also spot-checked `scripts/check-llms-freshness.cjs` + its workflow: confirmed `public/llms.txt` is now in its watched path list (added by #11649) and the daily 07:30 UTC CI job will fail loudly on any future drift — the 10-times-recurring stale-count bug class is now structurally closed, not just hand-fixed again.
+
+GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalate.
+
+### State delta
+- Proposal bank: 17 → 17 open (0 new, 0 closed this run)
+
+### Next run
+1. Confirm #11648-11649 (and anything else merged since 12-09 06:06 UTC) are live in production after the ~06:00 UTC batched deploy — if `/drummer/shannon-larkin` (ClaudeBot UA) still shows present-tense "Godsmack Gear" after that deploy fires, *that* would be the real incident, not today's pre-deploy staleness.
+2. Lighthouse-style spot check (title/canonical/schema on 3 sample pages): now done, clean — don't re-run without a page-template change; this closes the last open item from the "new audit angles" list.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: clean this run.
+5. Schema gaps / band-tense staleness / L2 umbrella: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger (new drummer-chair change, new L2 snapshot naming new uncited entities, or a new page-template shipping).
+6. Internal-linking depth count remains the one untried angle from last run's list if the bank stays dry next run too.

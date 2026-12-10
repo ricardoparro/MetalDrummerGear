@@ -4194,9 +4194,14 @@ export function getMetaForPath(pathname) {
           ],
         }),
         // Issue #4699: bot-facing SSR shell had zero internal links.
+        // Issue #11654: gear.relatedDrummers was authored but never rendered into ssrLinks.
         ssrLinks: _dedupeSsrLinksByHref([
           { href: `/drummers/${drummerSlug}`, label: `${drummer.name} Profile` },
           { href: `/drummers/${drummerSlug}/evolution`, label: `${drummer.name} Gear Evolution` },
+          ...(gear.relatedDrummers || [])
+            .map(id => drummers.find(d => d.id === id))
+            .filter(Boolean)
+            .map(d => ({ href: `/drummers/${_normalizeDrummerSlug(d.name)}`, label: `${d.name} Profile` })),
         ]),
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],

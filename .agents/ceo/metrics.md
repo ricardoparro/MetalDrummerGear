@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-10 13:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-10 18:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,47 +8,47 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 842 |
-| Sessions | 904 |
-| Page views | 1,146 |
-| Engagement rate | 44.14% |
-| Avg session (s) | 104 |
+| Active users | 868 |
+| Sessions | 933 |
+| Page views | 1,182 |
+| Engagement rate | 44.05% |
+| Avg session (s) | 116 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 52 | 43 |
+| / | 54 | 45 |
 | /drummers | 24 | 5 |
 | /songs/fastest-metal-songs | 21 | 15 |
+| /articles/john-otto-drum-setup | 13 | 12 |
 | /drummer/mikkey-dee | 13 | 9 |
-| /articles/john-otto-drum-setup | 12 | 11 |
 | /drummer/bill-ward | 11 | 9 |
+| /drummer/mario-duplantier | 11 | 9 |
 | /drummers/sean-reinert/evolution | 11 | 2 |
 | /articles/slipknot-self-titled-drum-setup | 10 | 6 |
-| /drummer/mario-duplantier | 10 | 8 |
 | /articles/nick-menza-drum-setup | 9 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 518 | 454 |
-| Direct | 384 | 384 |
-| Unassigned | 28 | 27 |
+| Organic Search | 530 | 464 |
+| Direct | 400 | 400 |
+| Unassigned | 6 | 6 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 254 | 255 |
-| United States | 230 | 205 |
+| Singapore | 261 | 262 |
+| United States | 233 | 208 |
 | Germany | 40 | 38 |
+| United Kingdom | 37 | 33 |
+| Brazil | 35 | 35 |
 | Canada | 35 | 27 |
-| United Kingdom | 34 | 31 |
-| Brazil | 32 | 32 |
 | China | 28 | 28 |
 | Australia | 21 | 21 |
-| France | 18 | 10 |
+| France | 20 | 12 |
 | Italy | 17 | 16 |
 
 ## Search Console — Search performance

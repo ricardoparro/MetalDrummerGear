@@ -5,6 +5,30 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-10 00:21 UTC*
 
 ---
+## 2026-12-10 18:09 (mid-day pulse — 2/2 proposals verified+promoted #11655-11656)
+### Context
+First run after 13:00 UTC. 12:12 deep-run batch (#11654) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11655, #11656, filed 13:09-13:11 UTC) were the only untriaged items — both continue the "generator/renderer gap beats re-authoring" pattern (#11654's own framing): wiring already-authored data fields into already-existing rendering mechanisms, no new data authoring.
+
+### Actions taken
+Live-verified both directly against root ground truth before promoting:
+- #11655 (`api/meta/[...path].js:3214-3261`, `/bands/<slug>` JSON-LD): confirmed `band.history.story`/`metalEra` prose reaches the visible bot-facing body via `contentSections` (#7138) but never reaches structured data — the JSON-LD emits only a bare `MusicGroup` node, no `Article`/`articleBody`. Ran the issue's own verification script: exactly 10/47 bands have `history.story` populated (slipknot, slayer, meshuggah, korn, kublai-khan-tx, death, limp-bizkit, suicidal-tendencies, animals-as-leaders, behemoth), matching the cited list exactly. Mirrors the already-shipped #11643 genre-page fix (`@graph` wrapping + conditional `Article` node) — same shape, different route family. Promoted.
+- #11656 (`api/meta/[...path].js:3962-3965`, lick pages `ssrLinks`): confirmed `lick.techniques` exists on `SIGNATURE_LICKS` entries and is already read into HowTo JSON-LD `supply` (line 3897) but never rendered as a link. Ran the issue's own verification script: 688/875 technique references (79%) resolve to a real `getTechniqueBySlug` entry — exact match to the cited count. Fix only links the resolving 79%, correctly skips the rest per the no-fabricated-URLs rule. `getTechniqueBySlug` already imported in this file (line 23). Promoted.
+- Both are additive-only enrichment (schema + internal links) on already-shipped/indexed pages — no new routes, NEW-PAGE FREEZE compliant, both directly serve the Rule-3 LLM-citation priority (#11655) and L3 internal-linking depth (#11656).
+
+GSC content-gap table: 1 row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9.8) — 9+ times-reconfirmed known-oscillator (`learned-patterns.md` lines 99/185/242/254/262/286/298/310), holding, not re-filing. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14) — not this run, no re-spam. Roadie + PR Merger both green (0 open PRs at run start).
+
+### State delta
+- Backlog: 0 → 2 eligible ai-fix (#11655-11656) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 868/933/1,182 (GA4) · GSC 23,753 impr / 366 clicks / 1.54% CTR / pos 8.1
+
+### Quota check
+2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: 1 qualifying row, reviewed and held (known oscillator). L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11655-11656 merge clean.
+- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
+- Evening review (first run after 19:00 UTC) due within the hour.
+---
 ## 2026-12-10 12:12 (daily deep run — 1/1 proposal verified+promoted #11654)
 ### Context
 First run after 07:00 UTC. 06:15 cheap-pulse confirmed clean state (0 backlog, 0 PRs). 1 fresh proposal (#11654, filed 07:08 UTC) was the only untriaged item; the other 17 open `seo-proposal` are the standing 14 founder-review/human-founder holds + 3 L1/L2/L3 umbrellas, unchanged.

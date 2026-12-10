@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-09 19:09 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-10 00:21 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,84 +8,84 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 853 |
-| Sessions | 925 |
-| Page views | 1,211 |
-| Engagement rate | 44.97% |
-| Avg session (s) | 102 |
+| Active users | 789 |
+| Sessions | 848 |
+| Page views | 1,080 |
+| Engagement rate | 44.34% |
+| Avg session (s) | 105 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 59 | 48 |
-| /drummers | 31 | 7 |
-| /drummers/sean-reinert/evolution | 17 | 2 |
-| /songs/fastest-metal-songs | 17 | 13 |
-| /articles/slipknot-self-titled-drum-setup | 12 | 8 |
-| /drummer/bill-ward | 12 | 10 |
-| /drummer/mikkey-dee | 11 | 7 |
-| /articles/kill-em-all-drum-setup | 10 | 8 |
+| / | 51 | 42 |
+| /drummers | 24 | 5 |
+| /songs/fastest-metal-songs | 18 | 13 |
+| /drummer/mikkey-dee | 12 | 8 |
+| /drummer/bill-ward | 11 | 9 |
+| /drummers/sean-reinert/evolution | 11 | 2 |
+| /articles/slipknot-self-titled-drum-setup | 10 | 6 |
 | /drummer/mario-duplantier | 10 | 8 |
-| /kit-builder | 10 | 3 |
+| /articles/john-otto-drum-setup | 9 | 9 |
+| /articles/nick-menza-drum-setup | 9 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 538 | 465 |
-| Direct | 385 | 384 |
-| Unassigned | 20 | 20 |
+| Organic Search | 481 | 421 |
+| Direct | 365 | 364 |
+| Unassigned | 22 | 22 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 252 | 252 |
-| United States | 238 | 210 |
-| Germany | 42 | 40 |
-| Canada | 41 | 29 |
-| Brazil | 32 | 32 |
-| United Kingdom | 32 | 30 |
-| China | 27 | 27 |
-| Australia | 22 | 21 |
-| France | 17 | 11 |
+| Singapore | 241 | 241 |
+| United States | 219 | 194 |
+| Germany | 38 | 36 |
+| United Kingdom | 31 | 30 |
+| Canada | 30 | 23 |
+| Brazil | 29 | 29 |
+| China | 28 | 28 |
+| Australia | 19 | 19 |
 | Italy | 17 | 16 |
+| France | 16 | 9 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 23,480 |
-| Clicks | 368 |
-| CTR | 1.57% |
+| Impressions | 19,632 |
+| Clicks | 307 |
+| CTR | 1.56% |
 | Avg position | 8.1 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| joey jordison drum set | 111 | 3 | 2.70% | 9.5 |
 | limp bizkit drum kit | 3 | 3 | 100.00% | 3.0 |
 | abe cunningham drum kit | 20 | 2 | 10.00% | 9.9 |
-| mario duplantier cymbals | 4 | 2 | 50.00% | 2.8 |
-| nick menza drum kit | 26 | 2 | 7.69% | 8.9 |
+| joey jordison drum set | 88 | 2 | 2.27% | 9.7 |
+| nick menza drum kit | 22 | 2 | 9.09% | 10.0 |
 | sepultura drum kit | 3 | 2 | 66.67% | 2.0 |
 | 80s drummers | 1 | 1 | 100.00% | 12.0 |
-| abe cunningham cymbal setup | 4 | 1 | 25.00% | 7.0 |
-| ben koller drum setup | 1 | 1 | 100.00% | 1.0 |
-| best china cymbal | 5 | 1 | 20.00% | 14.4 |
+| abe cunningham cymbal setup | 3 | 1 | 33.33% | 7.0 |
+| best china cymbal | 4 | 1 | 25.00% | 17.0 |
+| best metal drummers of all time | 27 | 1 | 3.70% | 8.7 |
+| best snare for metal | 5 | 1 | 20.00% | 2.4 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 7,238 | 118 | 1.63% | 7.4 |
-| deu | 700 | 29 | 4.14% | 7.0 |
-| gbr | 1,250 | 21 | 1.68% | 8.0 |
-| aus | 773 | 18 | 2.33% | 7.4 |
-| can | 1,068 | 17 | 1.59% | 7.5 |
-| bra | 1,181 | 9 | 0.76% | 10.3 |
-| fra | 447 | 9 | 2.01% | 8.6 |
-| ita | 312 | 9 | 2.88% | 7.9 |
-| nld | 385 | 9 | 2.34% | 6.9 |
-| fin | 310 | 7 | 2.26% | 6.3 |
+| usa | 6,042 | 99 | 1.64% | 7.5 |
+| deu | 584 | 26 | 4.45% | 7.0 |
+| gbr | 1,025 | 20 | 1.95% | 7.8 |
+| aus | 647 | 16 | 2.47% | 7.4 |
+| can | 897 | 11 | 1.23% | 7.6 |
+| bra | 950 | 8 | 0.84% | 10.4 |
+| fin | 273 | 7 | 2.56% | 6.2 |
+| fra | 377 | 7 | 1.86% | 9.0 |
+| ita | 267 | 7 | 2.62% | 8.2 |
+| nld | 315 | 7 | 2.22% | 6.9 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 _no significant gaps detected — all queries with traction have decent CTR_

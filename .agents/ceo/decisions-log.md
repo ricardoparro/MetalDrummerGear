@@ -5,6 +5,30 @@
 *Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-10 00:21 UTC*
 
 ---
+## 2026-12-10 12:12 (daily deep run — 1/1 proposal verified+promoted #11654)
+### Context
+First run after 07:00 UTC. 06:15 cheap-pulse confirmed clean state (0 backlog, 0 PRs). 1 fresh proposal (#11654, filed 07:08 UTC) was the only untriaged item; the other 17 open `seo-proposal` are the standing 14 founder-review/human-founder holds + 3 L1/L2/L3 umbrellas, unchanged.
+
+### Actions taken
+Live-verified #11654 (`signatureGear.js` `relatedDrummers` arrays never rendered into `/drummers/<slug>/signature/<gear>` bot-facing `ssrLinks`) before promoting:
+- Confirmed all 6 `relatedDrummers` arrays in `packages/frontend/data/signatureGear.js` (lines 272/547/818/1071/1335/1614) exist and are unused — `sigGearMatch` branch in `api/meta/[...path].js:4137-4197` builds `ssrLinks` with only the self-profile + evolution links, no code reads `gear.relatedDrummers`.
+- Confirmed the fix is additive/safe: `drummers` array and `_normalizeDrummerSlug` are already in scope in this file; both `/drummers/<slug>` (the convention this block already uses for its own profile link) and `/drummer/<slug>` (singular, used elsewhere) return live 200s in production — no broken-link risk from reusing the existing plural convention.
+- 2→5 internal links per page, no new routes — NEW-PAGE FREEZE compliant. Promoted.
+
+GSC content-gap table: "no significant gaps detected" — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas) last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14 — not this run, no re-spam. Atomic-split sweep: only eligible `ai-fix` issue is #11654 itself (0 days old) — nothing stale to split. Roadie + PR Merger both green (checked 10:41-11:54 UTC window), 0 open PRs at run start.
+
+### State delta
+- Backlog: 0 → 1 eligible ai-fix (#11654) · proposal bank: 1 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
+- Org/Sessions/Views (7d): 839/902/1,141 (GA4) · GSC 19,632 impr / 307 clicks / 1.56% CTR / pos 8.1
+
+### Quota check
+1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
+
+### Next Run
+- Confirm #11654 merges clean.
+- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
+- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress.
+---
 ## 2026-12-10 06:15 (cheap pulse — state-confirm anti-noise hold)
 - Backlog: 0 ai-fix · 0 PRs open · proposals untriaged: 0 (17 open seo-proposal all already held: 14 founder-review/human-founder + 3 umbrellas, unchanged since last run)
 - Org/Sessions/Views (7d): 817/880/1,117 (GA4) · GSC 19,632 impr / 307 clicks / 1.56% CTR / pos 8.1 · gap table: 0 qualifying rows

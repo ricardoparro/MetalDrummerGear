@@ -3980,6 +3980,17 @@ export function getMetaForPath(pathname) {
         ssrLinks: [
           { href: `/drummers/${drummerSlug}/licks`, label: `${lick.drummerName}'s Signature Licks`, description: lick.description },
           ...((lick.techniqueDetails && lick.techniqueDetails.length) ? [{ href: `/drummers/${drummerSlug}`, label: `${lick.drummerName} Profile`, description: lick.techniqueDetails.join(' ') }] : []),
+          // Issue #11656: link each technique this lick demonstrates to its real
+          // /technique/<slug>/drummers page. lick.techniques already feeds the HowTo
+          // supply[] above but was never rendered as a crawlable link; only emit
+          // techniques that resolve to a real entry (rule: no fabricated URLs).
+          ...((lick.techniques || [])
+            .map(t => getTechniqueBySlug(t))
+            .filter(Boolean)
+            .map(technique => ({
+              href: `/technique/${technique.slug}/drummers`,
+              label: `${technique.title} — Who Else Plays It`,
+            }))),
         ],
       };
     }

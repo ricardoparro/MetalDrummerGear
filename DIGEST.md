@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-09 19:09 UTC · Window: last 12h*
+*Generated 2026-12-10 08:16 UTC · Window: last 12h*
 
 ---
 
@@ -8,26 +8,26 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **22** |
-| Open `seo-proposal` issues | 19 |
+| Open `ai-fix` issues | **20** |
+| Open `seo-proposal` issues | 18 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 1 |
-| PRs merged in window | **3** |
-| Issues closed in window | 3 |
-| Commits to `main` in window | 8 |
+| Open PRs | 0 |
+| PRs merged in window | **0** |
+| Issues closed in window | 0 |
+| Commits to `main` in window | 4 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **853** |
-| Sessions | 925 |
-| Page views | 1,211 |
-| Engagement rate | 44.97% |
-| GSC impressions | 23,480 |
-| GSC clicks | 368 |
-| GSC CTR | 1.57% |
+| Active users | **826** |
+| Sessions | 889 |
+| Page views | 1,126 |
+| Engagement rate | 44.43% |
+| GSC impressions | 19,632 |
+| GSC clicks | 307 |
+| GSC CTR | 1.56% |
 | GSC avg position | 8.1 |
 
 ## 💰 Revenue trajectory (estimate)
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,190 |
-| Est. ad revenue / mo | **~€15.57** |
-| Progress to €1000/mo | 1.6% |
-| Pageviews/mo needed for €1000 | ~333,333 (64× current) |
+| Est. pageviews / mo | ~4,826 |
+| Est. ad revenue / mo | **~€14.48** |
+| Progress to €1000/mo | 1.4% |
+| Pageviews/mo needed for €1000 | ~333,333 (69× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -64,56 +64,44 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 17d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 46d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 16d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 45d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 51 | 51 | 0 |
-| Verify YouTube Videos | 7 | 4 | 2 |
-| Roadie (Watcher + Implementer) | 6 | 6 | 0 |
-| Check Vercel Bot Rewrites | 4 | 2 | 1 |
-| Verify API Modules | 4 | 2 | 1 |
+| PR Merger | 41 | 41 | 0 |
 | Health Check | 4 | 4 | 0 |
-| Check Video SEO | 3 | 0 | 3 |
-| Loop Watchdog | 3 | 3 | 0 |
-| Daily Digest | 2 | 1 | 0 |
-| Perf Budget Gate | 2 | 0 | 1 |
 | SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Check llms freshness | 2 | 0 | 2 |
-| Check Sitemap Drift | 2 | 1 | 1 |
-| Verify Data Modules | 2 | 1 | 1 |
-| Newsletter signup regression tests | 1 | 0 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Roadie Night Fleet | 2 | 2 | 0 |
+| Daily Digest | 1 | 0 | 0 |
+| Check llms freshness | 1 | 0 | 1 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
+| Verify YouTube Videos | 1 | 1 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
+- 2026-12-10 06:15 (cheap pulse — state-confirm anti-noise hold)
+- 2026-12-10 00:21 (cheap pulse — state-confirm anti-noise hold)
 - 2026-12-09 18:10 (mid-day pulse — 2/2 proposals verified+promoted #11648-11649)
 - 2026-12-09 12:12 (daily deep run — 1/1 proposal verified+promoted #11645)
 - 2026-12-09 06:16 (cheap pulse — 2/2 proposals verified+promoted #11642-11643)
 - 2026-12-09 00:20 (cheap pulse — 1/1 proposal verified+promoted #11640)
-- 2026-12-08 18:09 (mid-day pulse — 1/1 proposal verified+promoted #11637)
-- 2026-12-08 12:10 (daily deep run — 1/1 proposal verified+promoted #11636)
-
-## 📦 Shipped to main (3)
-
-- #11650 fix: #11645 SEO: public/llms.txt — 9 secondary count mentions still stale after #11640's header-only fix
-- #11647 fix: #11643 SEO: /genre/<slug> pages missing explicit Article node for authored longDescription prose
-- #11646 fix: #11642 SEO batch: drummerEvolution.js — 7 header `band` fields present departed/defunct bands as current
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 312h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 870h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3180h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3276h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3453h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 325h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 884h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3193h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3289h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3466h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

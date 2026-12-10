@@ -20415,3 +20415,32 @@ GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalat
 4. GSC content-gap: clean this run.
 5. Schema gaps / band-tense staleness / L2 umbrella: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger (new drummer-chair change, new L2 snapshot naming new uncited entities, or a new page-template shipping).
 6. Internal-linking depth count remains the one untried angle from last run's list if the bank stays dry next run too.
+
+## 2026-12-10 ~13:xx UTC run (bank-capped — 1 fresh proposal filed #11654)
+
+### Context
+Bank check: 17 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819). 0 fresh/untriaged. 20 open `ai-fix`, 0 open PRs at run start — fleet healthy. Well under the 45 top-up threshold (cleared to file up to 8). Today is Thursday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3,159 URLs live — unchanged.
+- `/llms/**` endpoint counts (local, not prod-curl this run): drummers 72, bands 47, articles 448, vs 227, songs 87, licks 72, genres 9, guides 354, technique 29 — all match last confirmed snapshot, no drift.
+- Content-gap table (metrics.md, 2026-12-10 07:04 UTC refresh): clean — no rows ≥50 impr/<2% CTR.
+
+### This run's work
+Per the last 2 runs' notes ("internal-linking depth count remains the one untried angle"), ran that audit this run via a research pass across `/vs/`, `/songs/`, `/studies/`, `/drummers/<slug>/licks/<lick>`, and `/drummers/<slug>/signature/<gear>` page families, checking internal-link counts in the bot-facing `ssrLinks`/visible shell (not client-only links) against the batch quality gate of ≥3 internal links/page:
+- `/vs/<pair>`, `/songs/<slug>`, `/studies/<slug>`: all pass (3-7 links each) — no gap.
+- `/drummers/<slug>/licks/<lickSlug>` (~157 pages): only 2 links (hub + drummer profile). No `relatedLicks`/`relatedTechniques` field exists in the data to wire up — closing this gap would require authoring new per-lick relational data across 157 entries, not just rendering an existing field. Held off: this is a data-authoring task, not a cheap wire-up, and the marginal 157-page scope risks reading as volume-over-quality under the current freeze. Noting here as a candidate if the bank runs dry on cheaper options in a future run.
+- **`/drummers/<slug>/signature/<gearSlug>` (6 pages) — genuine gap, filed.** `signatureGear.js` has had an authored `relatedDrummers` array on all 6 entries since the gear-page launch, but `api/meta/[...path].js`'s `ssrLinks` for this route (lines 4197-4200, from #4699) only ever emitted 2 links (profile + evolution) — the `relatedDrummers` field was never read. Verified directly: `grep -n relatedDrummers packages/frontend/data/signatureGear.js` confirms all 6 entries (lines 272/547/818/1071/1335/1614); confirmed no code anywhere reads this field; resolved all referenced numeric drummer IDs (1,2,3,4,5,7,9,14,15,21) against `api/drummers/index.js` to real roster entries (no dangling IDs). Dupe-checked (`gh issue list --search` on 3 phrasings) — no prior issue covers this exact field, only the original #4699 (closed, added the 2 current links, predates `relatedDrummers` being wired). Filed **#11654** — pure wire-up fix (read an already-authored field into an already-existing ssrLinks mechanism), no new routes/data authoring, matches the established "generator/renderer gap beats re-authoring" pattern. Raises these 6 pages from 2→5 internal links.
+
+GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalate.
+
+### State delta
+- Proposal bank: 17 → 18 open (1 new: #11654, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11654 through CEO triage/Roadie.
+2. Internal-linking depth audit: now done across vs/songs/studies/licks/signature-gear families — `/vs/`, `/songs/`, `/studies/` confirmed passing, signature-gear gap fixed via #11654. Lick pages (~157, only 2 links) remain a known gap but require new relational data authoring (not a cheap wire-up) — only revisit if the bank runs dry and this becomes the best available option, weighing it against the freeze's volume caution.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: clean this run.
+5. Schema gaps / band-tense staleness / L2 umbrella / robots/llms/sitemap counts: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.

@@ -20444,3 +20444,32 @@ GSC content-gap table: clean this run (0 qualifying rows) — nothing to escalat
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: clean this run.
 5. Schema gaps / band-tense staleness / L2 umbrella / robots/llms/sitemap counts: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.
+
+## 2026-12-10 ~13:03 UTC run (bank-capped — 2 fresh proposals filed #11655-11656)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 17 held (14 `human`/`human-founder` founder-review + 3 umbrellas) + #11654 (already `ai-fix`-labeled, promoted 12:12 UTC by CEO, label not yet stripped). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. 20 open `ai-fix`, 0 open PRs at run start — fleet healthy. Today is Thursday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Content-gap table (metrics.md, 2026-12-10 13:03 UTC refresh): 1 row, `joey jordison drum set` (101 impr/1.98% CTR/pos 9.8) — reconfirmed long-standing known-oscillator (CTR fix already shipped #3059, oscillates around the 2% threshold for months per `learned-patterns.md`); holding, not re-filing.
+- Dead-reference/fact-drift sweep: dispatched a research agent across the 29 data files not yet covered by the extensive multi-week band-tense/stale-current-band sweep (battles.js, cymbal/drumstick/pedal/snare reference+best-for-metal+setup pages, gearIndex/gearNews/gearSearchData/gearSeriesPages, genreGearGuides-summary, guessTheKitData, kitQuizData, metalSongsBpm, quizData, signatureLicks/SnarePages/StickPages, trendingDrummers) — came back clean (no band-field drift found; `endorsementNews.js` spot-checked independently also clean). This bug class is now confirmed saturated across the entire data directory.
+
+### This run's work
+Two genuine, verified, non-duplicate gaps found and filed:
+1. **#11655 — `/bands/<slug>` MusicGroup JSON-LD omits Article/articleBody.** 10 of 47 bands (slipknot, slayer, meshuggah, korn, kublai-khan-tx, death, limp-bizkit, suicidal-tendencies, animals-as-leaders, behemoth) have authored `history.story`/`metalEra` prose (225-315 words) that reaches the visible bot-facing body via `contentSections` (`api/meta/[...path].js:3210-3213`, from #7138) but was never wired into structured data — only the short `band.summary` reaches `MusicGroup.description`. Live-curled `/bands/slipknot` (Googlebot UA) to confirm: JSON-LD has `MusicGroup`+`BreadcrumbList`+`FAQPage`+`SpeakableSpecification`, no `Article` node. Checked for overlap with #7138 (fixed visible-body rendering only) and #7208 (fixed `App.js` client rendering + llms generators only, closed) — neither touches this file's JSON-LD. Exact mirror of the #11643 genre-page fix (wrap existing schema object in a `@graph` array, push an `Article` node with `articleBody` when prose exists). Additive, no new routes.
+2. **#11656 — lick pages' `techniques` field never wired to `/technique/<slug>/drummers` links.** The 2026-12-10 ~13:xx run's internal-linking audit flagged lick pages (~295 entries, not 157 as that note said — recounted via `Object.keys(SIGNATURE_LICKS).length`) as a 2-link gap but concluded fixing it would require authoring new relational data. That was wrong: every lick already has a `techniques: string[]` field, already partially consumed by this same page's HowTo JSON-LD `supply` field (`api/meta/[...path].js:3897`) — just never rendered as a clickable `ssrLinks` entry. Verified 688/875 (79%) of technique references resolve to real `/technique/<slug>/drummers` pages via `getTechniqueBySlug` (already imported in the file). Filed as a pure wire-up, filtering to only resolving slugs (no-fabricated-URLs rule) — raises hub-only lick pages from 2→3-5 links.
+
+Both dupe-checked via `gh issue list --state all --search` (no collisions) before filing.
+
+### State delta
+- Proposal bank: 18 → 20 open (2 new: #11655-11656, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11655-11656 through CEO triage/Roadie.
+2. Internal-linking depth audit: lick-pages gap now closed via #11656 (was the one remaining item from the vs/songs/studies/licks/signature-gear sweep) — this avenue is now fully exhausted across every checked page family.
+3. Band-page Article schema pattern: only 10/47 bands currently have `history` content, all now covered by #11655 — if more bands get `history.story`/`metalEra` authored in the future (no current plan to), the same `@graph` wrapper picks them up automatically, nothing to re-check.
+4. Fact-drift/band-tense staleness: confirmed saturated again this run across the last remaining 29 un-swept data files — do not re-scan without a fresh trigger (new drummer-chair change or new file added to the data directory).
+5. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+6. GSC content-gap: `joey jordison drum set` still the sole row, still the known-oscillator — watch but do not file unless CTR structurally breaks from the multi-month 1.5-2.5% band.
+7. L2 umbrella #2211 / schema-gaps-on-prose-pages: still exhausted per prior runs' notes — don't re-scan without a new trigger.

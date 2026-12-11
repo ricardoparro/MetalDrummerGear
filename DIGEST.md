@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-11 19:10 UTC · Window: last 12h*
+*Generated 2026-12-11 22:49 UTC · Window: last 12h*
 
 ---
 
@@ -8,27 +8,39 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **21** |
-| Open `seo-proposal` issues | 20 |
+| Open `ai-fix` issues | **20** |
+| Open `seo-proposal` issues | 19 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 1 |
-| PRs merged in window | **3** |
-| Issues closed in window | 3 |
-| Commits to `main` in window | 8 |
+| Open PRs | 0 |
+| PRs merged in window | **2** |
+| Issues closed in window | 2 |
+| Commits to `main` in window | 9 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **890** |
-| Sessions | 964 |
-| Page views | 1,228 |
-| Engagement rate | 43.46% |
+| Active users | **913** |
+| Sessions | 991 |
+| Page views | 1,257 |
+| Engagement rate | 43.39% |
 | GSC impressions | 23,933 |
 | GSC clicks | 373 |
 | GSC CTR | 1.56% |
 | GSC avg position | 8.3 |
+
+## Instrument performance
+2026-12-02 – 2026-12-08 vs previous seven days. Selected paths only. — means unavailable.
+
+| Section | Views | Prior views | Users | Clicks | Prior clicks | Impressions |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Homepage | 55 | 69 | 43 | 1 | 1 | 17 |
+| Drum directory | 31 | 22 | 7 | 0 | 0 | 5 |
+| Drummer profiles | 176 | 207 | 134 | 96 | 94 | 5585 |
+| Guitar | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Homepage selections • drums 0 • guitar 0
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -36,10 +48,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,263 |
-| Est. ad revenue / mo | **~€15.79** |
+| Est. pageviews / mo | ~5,387 |
+| Est. ad revenue / mo | **~€16.16** |
 | Progress to €1000/mo | 1.6% |
-| Pageviews/mo needed for €1000 | ~333,333 (63× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (62× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -72,21 +84,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 50 | 50 | 0 |
-| Verify YouTube Videos | 7 | 3 | 3 |
-| Check Vercel Bot Rewrites | 6 | 3 | 3 |
-| Verify API Modules | 6 | 3 | 3 |
-| Roadie (Watcher + Implementer) | 5 | 5 | 0 |
-| Check Video SEO | 5 | 0 | 5 |
+| PR Merger | 49 | 49 | 0 |
+| Verify YouTube Videos | 6 | 4 | 2 |
+| Check Sitemap Drift | 4 | 3 | 1 |
+| Check Video SEO | 4 | 1 | 3 |
 | Health Check | 4 | 4 | 0 |
+| Roadie (Watcher + Implementer) | 4 | 4 | 0 |
+| Perf Budget Gate | 3 | 1 | 1 |
+| Verify Data Modules | 3 | 2 | 1 |
+| SEO Agent | 3 | 2 | 0 |
+| Verify API Modules | 3 | 2 | 1 |
+| Check Vercel Bot Rewrites | 3 | 2 | 1 |
 | Daily Digest | 2 | 1 | 0 |
-| Check llms freshness | 2 | 0 | 1 |
-| Verify Data Modules | 2 | 1 | 0 |
-| Check Sitemap Drift | 2 | 1 | 0 |
+| Deploy to Production (batched) | 2 | 2 | 0 |
 | Loop Watchdog | 2 | 2 | 0 |
-| SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Perf Budget Gate | 1 | 0 | 0 |
+| Validate Workflow Permissions | 1 | 1 | 0 |
+| Check llms freshness | 1 | 0 | 1 |
 | Roadie Night Fleet | 1 | 1 | 0 |
 | X Agent | 1 | 1 | 0 |
 
@@ -99,19 +113,18 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-11 00:22 (state-confirm — anti-noise hold)
 - 2026-12-11 06:15 — Promoted 2 depth proposals
 
-## 📦 Shipped to main (3)
+## 📦 Shipped to main (2)
 
+- #11672 fix: #11668 SEO: Chris Adler's Mapex snare materials still say "(Lamb of God)" present-tense — snareBrands.js + 2 derived mirrors contradict the file's own correct drummer table
 - #11669 fix: #11664 SEO: /drummer/<slug>/gear-history + /drummer/<slug>/endorsements singular twins emit zero ssrLinks (~142 pages)
-- #11666 fix: #11663 SEO: /drummers/<slug>/endorsements (71 pages) render single-answer FAQ shell — ENDORSEMENT_TIMELINE narrative never reaches bot-facing body
-- #11665 fix: #11662 SEO: /drummers/<slug>/evolution (72 pages) + /drummer/<slug>/evolution (singular) render FAQ-only shell — era narrative never reaches bot-facing body
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 360h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 918h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3228h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3324h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3501h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 363h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 922h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3231h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3327h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3505h)_
 
 ---
 

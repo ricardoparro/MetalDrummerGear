@@ -4218,6 +4218,21 @@ export function getMetaForPath(pathname) {
         // never the visible body (distinct string from meta.description's hero.tagline).
         heroSubtitle: gear.hero.subtitle,
         faqDisplayItems: sigGearFaqDisplayItems,
+        // Issue #11670: gear.story.content (narrative + sourced quote) and
+        // gear.specs.features (tech spec rows) were authored but never reached the
+        // bot-visible body — reuses the contentSections hook from the evolution fix
+        // (#11662) at line 4127.
+        contentSections: [
+          {
+            heading: gear.story.title,
+            content: gear.story.content,
+          },
+          {
+            heading: gear.specs.title,
+            content: null,
+            items: gear.specs.features.map(f => `${f.name}: ${f.value} — ${f.description}`),
+          },
+        ],
         articleSchema: JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [

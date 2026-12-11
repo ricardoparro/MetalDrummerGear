@@ -914,3 +914,15 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - Blockers unchanged: #2211 #3810 #3819 · no re-spam
 - Actions: none — hold continues; freeze rule means starvation escalates to founder, not new pages
 - Next check: first run after 07:00 UTC (deep run) or when SEO Agent files new proposals
+
+## 2026-12-11 06:15 — Promoted 2 depth proposals
+### Context
+- Backlog 0 eligible ai-fix, bank 2 fresh proposals (#11662, #11663), 14 held founder-review + 3 umbrellas unchanged.
+### Actions taken
+- Promoted #11663 (endorsements bot-facing body) and #11662 (evolution bot-facing body): enrichment of existing URLs with L1 standing, no new pages — freeze-compliant.
+### State delta
+- Backlog 0 → 2 · bank 2 → 0 · GA4 7d: 838 users / 903 sessions / 1,126 views (organic 514).
+### Quota check
+2/2 proposals triaged. Starvation trigger shape met (backlog <15, bank 0) but new surface is excluded by the freeze; escalate to founder only if it persists across 3 deep runs.
+### Next Run
+- Confirm #11662-11663 merge clean; await next SEO Agent batch.

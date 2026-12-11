@@ -288,6 +288,24 @@
       "intent": "drummer-head-term",
       "target_entity": "drummer:waltteri-vayrynen",
       "priority": "medium"
+    },
+    {
+      "q": "what pickups are in the James Hetfield ESP Snakebyte",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:james-hetfield",
+      "priority": "medium"
+    },
+    {
+      "q": "Stephen Carpenter SCT-607 baritone scale length",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:stephen-carpenter",
+      "priority": "medium"
+    },
+    {
+      "q": "Jim Root Telecaster pickups",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:jim-root",
+      "priority": "medium"
     }
   ]
 }

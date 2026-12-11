@@ -2,7 +2,18 @@
 
 ## Project: Metal Drummer Gear
 
-A web app for metal drummers to discover legendary drummers and their gear setups.
+A gear reference for metal drummers and guitarists.
+
+## Approved [Guitar/…] content issues
+
+Read the evidence and independently verify the exact model and manufacturer URL.
+Implement only the approved entry in `lib/guitar/catalog.js`. Match its fields, set dateModified to the revision date in YYYY-MM-DD format,
+include original technical commentary and an actionable original practice drill.
+Do not infer recording equipment or stage use from an endorsement. No invented
+specs, copied tabs or new URL families. The hub, comparison, sitemap and profile
+HTML derive from that catalog. Preserve existing slugs. If evidence fails, hold.
+Run `node --test tests/guitar.test.mjs`, `node scripts/check-sitemap-drift.mjs`
+and check the rendered page, source link and canonical before opening the PR.
 
 ## Tech Stack
 - **Frontend:** React Native Web (Expo), JavaScript/TypeScript

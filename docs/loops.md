@@ -35,12 +35,44 @@ shipped work actually moved a KPI, and that read steers the next cycle.
 
 ---
 
+## Guitar content and drum SEO checks
+
+The same SEO, CEO, Roadie and digest workflows serve both instruments. Use the existing
+GA4 property, Search Console site and GitHub credentials. No additional scheduler
+or property is needed. The sitewide reports continue to cover the full drum archive.
+
+- Each metrics refresh filters GA4 by page path and GSC by page URL **before**
+  ranking. The digest compares the homepage, drum directory, drummer profiles and
+  guitar section with the preceding seven days. These are selected groups, so
+  they do not sum to sitewide traffic. The window ends three days ago to allow
+  for GSC lag. The entrance events are `instrument_select_drums` and
+  `instrument_select_guitar`. They count homepage card clicks only.
+  The 08:00 and 19:00 UTC Telegram summaries include guitar users, views,
+  Google impressions and clicks, and homepage selections for both instruments.
+  Parentheses show changes against the prior week.
+- Each SEO run prepares a private runner file with a candidate from
+  `.agents/scripts/guitar-brief.mjs`. Low CTR on a documented profile takes
+  priority, followed by matched artist demand, high-view profiles and editorial
+  research leads. Missing data or a failed issue lookup pauses this lane.
+  An empty, successful report can seed a new profile.
+- SEO verifies the primary source before filing a `[Guitar/slug]` proposal.
+  Allow at most one per rolling week and one open at a time, including holds.
+  The CEO reviews within the normal backlog cap. A promoted issue goes through
+  the normal Roadie branch, PR, test and release path. The guitar exception
+  covers one catalog entry. All other page freezes and newsletter rules stand.
+- Profiles in `lib/guitar/catalog.js` automatically appear on the hub, comparison,
+  sitemap and their own server-rendered pages. Check source, variant, canonical
+  and `dateModified` on each edit. Run `node --test tests/guitar.test.mjs`.
+- After release, check the first full week against the prior period. Investigate
+  sustained homepage or drum losses in Search Console before editing titles.
+  A drop in homepage selections alone cannot establish a search ranking change.
+
 ## A. Production pipeline — creates & ships content
 
 | Loop | Workflow | Trigger / cadence (UTC) | Role |
 | --- | --- | --- | --- |
-| **SEO Agent** | `seo-agent.yml` | every 2h `0 */2 * * *` | Audits GSC + the data modules, files net-new **`seo-proposal`** issues (article gaps, comparisons, guides, lick pages…). **Bank-capped:** only files while the open `seo-proposal` count is under ~80, so the idea bank stays small and fresh instead of accumulating. Verifies against the DB to avoid false positives. |
-| **CEO Agent** | `ceo-agent.yml` | hourly `0 * * * *` (24/day) | Triages proposals, **promotes `seo-proposal` → `ai-fix`** but only up to a **backlog cap of 80** (so work never outruns the implementer), closes zombies/duplicates, logs decisions. |
+| **SEO Agent** | `seo-agent.yml` | four times a day `0 1,7,13,19 * * *` | Audits GSC + the data modules, files net-new **`seo-proposal`** issues (article gaps, comparisons, guides, lick pages…). **Bank-capped:** only files while the open `seo-proposal` count is under ~80, so the idea bank stays small and fresh instead of accumulating. Verifies against the DB to avoid false positives. |
+| **CEO Agent** | `ceo-agent.yml` | every six hours `0 */6 * * *` | Triages proposals, **promotes `seo-proposal` → `ai-fix`** but only up to a **backlog cap of 80** (so work never outruns the implementer), closes zombies/duplicates, logs decisions. |
 | **Roadie** (day) | `roadie.yml` | `13 7-17/2` (08:00–18:00 Lisbon) + on `issue opened/reopened`; 3 workers, 2h cap | Drains the eligible issue queue, one branch + PR each (`roadie/issue-<n>`). Implements via `claude --print` against `.roadie/AGENT.md`. |
 | **Roadie Night Fleet** | `roadie-night-fleet.yml` | `0 19,23,3` = three 4h shifts covering **20:00–08:00 Lisbon**; 8 workers | Same drain as Roadie but parallel: each matrix worker takes a different issue (via `ROADIE_WORKER_OFFSET` + the `in-progress` label + a pre-PR dup guard). |
 | **PR Merger** | `pr-merger.yml` | `7,22,37,52 * * * *` (~15 min) + on `check_suite completed` | Squash-merges CLEAN/UNSTABLE PRs oldest-first **once the CI gate is green**: `main` has no required status checks, so a PR is CLEAN seconds after opening; the merger therefore waits for the check runs named in `merge.sh` `GATE_CHECKS` (today: perf-budget.yml's *Bundle budget + homepage request graph*) on the head SHA — pending → defer to next run, failed → HOLD the PR (one comment, linked issue gets `needs-human`). Added 2026-09-07 after discovering the gate had 1 success in ~830 runs because PRs were merged before it could start. **Reaps DIRTY `roadie/*` (and legacy `ralph/*`) branches** — closes them and clears the issue labels so Roadie re-implements from fresh `main`. |

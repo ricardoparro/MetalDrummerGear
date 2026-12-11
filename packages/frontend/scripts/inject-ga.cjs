@@ -7,7 +7,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const GA_ID = 'G-HKLHH1DCC7';
+const { buildGaScript, GA_ID } = require('./ga-loader.cjs');
+const instruments = require('../instruments.cjs');
 
 // Issue #5036: live drummer-roster count for the critical-hero HTML below,
 // so it self-corrects on every future roster change instead of drifting from
@@ -50,50 +51,6 @@ const perfHints = `
     <link rel="dns-prefetch" href="https://i.ytimg.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">`;
-
-// GA4 loader with the CI/bot exclusion guard.
-//
-// `expo export` regenerates dist/index.html and drops everything custom in
-// web/index.html — including the multi-layer guard there (production-host
-// check, WebDriver detection, the protected `ci_test` URL flag from
-// AGENTS.md, bot UA patterns, CI referrers). The snippet this script used to
-// inject called gtag('config') unconditionally, so in production the guard
-// did not exist: CI runs, health checks and crawlers were all recorded as
-// visits (mostly as "Direct"). The guard body is now lifted verbatim from
-// web/index.html at build time so there is one source of truth, and the build
-// fails loudly if it can no longer be found.
-function extractGaGuard() {
-  const template = fs.readFileSync(path.join(__dirname, '../web/index.html'), 'utf-8');
-  const match = template.match(/function initGA4\(\) \{\n([\s\S]*?)\n\s*\/\/ === LOAD GA4/);
-  if (!match || !match[1].includes('urlHasCITest')) {
-    console.error('❌ Could not extract the GA4 CI/bot guard (urlHasCITest) from web/index.html');
-    process.exit(1);
-  }
-  return match[1];
-}
-
-function buildGaScript() {
-  return `
-    <!-- Google Analytics (guarded: CI/bot exclusion, see AGENTS.md) -->
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      // No-op until the guard passes, so callers that check window.gtag never
-      // send anything for CI, bots or non-production hosts.
-      window.gtag = function(){};
-      (function initGA4() {
-${extractGaGuard()}
-
-        // === LOAD GA4 (All checks passed) ===
-        window.gtag = function gtag(){dataLayer.push(arguments);};
-        window.gtag('js', new Date());
-        window.gtag('config', '${GA_ID}');
-        var script = document.createElement('script');
-        script.async = true;
-        script.src = 'https://www.googletagmanager.com/gtag/js?id=${GA_ID}';
-        document.head.appendChild(script);
-      })();
-    </script>`;
-}
 
 const gaScript = buildGaScript();
 
@@ -193,6 +150,21 @@ const criticalCSS = `
 
 // LCP Optimization (#752): Critical hero HTML that shows before React hydrates
 // This content matches the HeroSection component exactly
+// Preserve deep-link hero swaps. Paint the actual entrances only on /.
+const instrumentHero = `
+<script>
+if (location.pathname === '/') {
+  const hero = document.getElementById('critical-hero');
+  hero.style.cssText = 'background:#0a0a0a;color:white;padding-top:52px;min-height:100vh';
+  hero.innerHTML = ${JSON.stringify(instruments.html)};
+  document.title = ${JSON.stringify(instruments.title)};
+}
+document.addEventListener('click', function(event) {
+  const link = event.target.closest('a[data-instrument]');
+  if (link) window.gtag('event','instrument_select_' + link.dataset.instrument,{instrument:link.dataset.instrument, destination_page:link.pathname});
+});
+</script>`;
+
 const criticalHeroHTML = `
       <!-- LCP Optimization (#752): Critical inline HTML for fast above-fold render -->
       <div id="critical-hero" style="display:flex;flex-direction:column;min-height:100vh;background:#0a0a0a">
@@ -263,7 +235,7 @@ const homepageSchema = JSON.stringify([
     '@id': 'https://metalforge.io/#website',
     'name': 'MetalForge',
     'alternateName': 'Metal Drummer Gear',
-    'description': 'Explore the drum kits, cymbals, and gear used by legendary metal drummers including Lars Ulrich, Joey Jordison, Dave Lombardo and more.',
+    'description': 'Discover metal drummers’ kits and cymbals, guitarists’ signature gear and original practice guides.',
     'url': 'https://metalforge.io/',
     'publisher': { '@id': 'https://metalforge.io/#organization' },
     'potentialAction': {
@@ -282,7 +254,7 @@ const homepageSchema = JSON.stringify([
     'name': 'MetalForge',
     'alternateName': 'Metal Drummer Gear',
     'url': 'https://metalforge.io/',
-    'description': 'Definitive resource for metal drummer gear, signature licks and pro setups.',
+    'description': 'Metal drummer gear, signature licks, guitar rigs and practice guides.',
     'logo': {
       '@type': 'ImageObject',
       'url': 'https://metalforge.io/logo.png'
@@ -369,7 +341,7 @@ if (require.main === module) try {
     // (#10050) is inlined right after the hero markup, inside #root, so it
     // runs synchronously the instant that DOM node is parsed — no fetch, no
     // DOMContentLoaded wait.
-    html = html.replace(/<div id="root"><\/div>/g, '<div id="root">' + criticalHeroHTML + hubHeroSwapScript + '\n    </div>');
+    html = html.replace(/<div id="root"><\/div>/g, '<div id="root">' + criticalHeroHTML + instrumentHero + hubHeroSwapScript + '\n    </div>');
     if (html.includes('id="critical-hero"')) {
       console.log('✅ Injected critical hero HTML (#752)');
       injectedSomething = true;

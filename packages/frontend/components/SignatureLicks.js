@@ -2119,7 +2119,7 @@ export function LickOfTheDayWidget({ theme, onNavigate }) {
   return (
     <View style={[lickOfTheDayStyles.container, { backgroundColor: 'transparent' }]}>
       <View style={lickOfTheDayStyles.header}>
-        <Text style={[lickOfTheDayStyles.title, { color: theme.text }]} accessibilityRole="header">
+        <Text style={[lickOfTheDayStyles.title, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
           🥁 Lick of the Day
         </Text>
         <Text style={[lickOfTheDayStyles.date, { color: theme.secondaryText }]}>

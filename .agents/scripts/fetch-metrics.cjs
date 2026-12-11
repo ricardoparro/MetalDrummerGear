@@ -16,6 +16,7 @@
  */
 
 const fs = require('fs');
+const { gaSegments, gscSegments, renderSegments, windows } = require('./instrument-metrics.cjs');
 const path = require('path');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
@@ -29,6 +30,8 @@ function isoDaysAgo(n) {
   d.setUTCDate(d.getUTCDate() - n);
   return d.toISOString().split('T')[0];
 }
+
+const segmentRanges = windows(isoDaysAgo);
 
 async function fetchGA4() {
   const propertyId = process.env.GA4_PROPERTY_ID;
@@ -96,6 +99,7 @@ async function fetchGA4() {
   const num = (r, i) => parseFloat(r.metricValues[i].value || '0');
   return {
     available: true,
+    instruments: await gaSegments(client, property, segmentRanges),
     totals: totals.rows?.[0] ? {
       activeUsers: num(totals.rows[0], 0),
       sessions: num(totals.rows[0], 1),
@@ -171,6 +175,7 @@ async function fetchGSC() {
 
   return {
     available: true,
+    instruments: await gscSegments(webmasters, site, segmentRanges),
     totals: totals[0] ? {
       impressions: totals[0].impressions,
       clicks: totals[0].clicks,
@@ -301,6 +306,7 @@ function renderMarkdown(ga4, gsc) {
     }
   }
   lines.push('');
+  lines.push(renderSegments(ga4.instruments, gsc.instruments, segmentRanges));
   lines.push('---');
   lines.push(`*Re-run manually: \`node .agents/scripts/fetch-metrics.cjs\`*`);
   lines.push('');
@@ -314,5 +320,16 @@ function renderMarkdown(ga4, gsc) {
   try { gsc = await fetchGSC(); } catch (e) { gsc = { available: false, reason: `GSC error: ${e.message}` }; }
   const md = renderMarkdown(ga4, gsc);
   fs.writeFileSync(METRICS_FILE, md);
+  if (process.env.GUITAR_BRIEF_FILE) {
+    let brief;
+    try {
+      const { prepareBrief } = await import('./guitar-brief.mjs');
+      brief = prepareBrief(ga4.instruments?.Guitar, gsc.instruments?.Guitar);
+    } catch (error) {
+      console.warn('Guitar backlog lookup failed', error.code || error.name);
+      brief = 'Guitar lane paused. Could not check existing issues.';
+    }
+    fs.writeFileSync(process.env.GUITAR_BRIEF_FILE, '\n\n## Scheduled guitar brief\n' + brief + '\n');
+  }
   process.stderr.write(`Wrote ${METRICS_FILE} (GA4=${ga4.available} GSC=${gsc.available})\n`);
 })();

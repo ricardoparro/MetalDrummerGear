@@ -24,9 +24,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png",
-      "name": "MetalForge - Discover What Pro Metal Drummers Play",
+      "name": "MetalForge — Metal Drummer Gear Database & Guitar Rigs",
       "shortName": "MetalForge",
-      "description": "Explore the drum kits, cymbals, and gear used by legendary metal drummers. Discover what Lars Ulrich, Joey Jordison, Dave Lombardo and 50+ pro drummers play, compare setups, and find your perfect gear.",
+      "description": "Explore metal drummer gear, drum kits and cymbals from Lars Ulrich to Dave Lombardo. Compare metal guitarists’ signature guitars, pickups and playing techniques.",
       "themeColor": "#1a1a2e",
       "backgroundColor": "#1a1a2e"
     }

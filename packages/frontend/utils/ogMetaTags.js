@@ -126,8 +126,8 @@ export function updateOgMeta({
  */
 export function resetToHomepageMeta() {
   updateOgMeta({
-    title: 'MetalForge - Discover What Pro Metal Drummers Play',
-    description: 'Explore the drum kits, cymbals, and gear used by legendary metal drummers. Discover what Lars Ulrich, Joey Jordison, Dave Lombardo and 50+ pro drummers play, compare setups, and find your perfect gear.',
+    title: 'MetalForge — Metal Drummer Gear Database & Guitar Rigs',
+    description: 'Explore metal drummer gear, drum kits and cymbals from Lars Ulrich to Dave Lombardo. Compare metal guitarists’ signature guitars, pickups and playing techniques.',
     url: '/',
     image: DEFAULT_OG_IMAGE,
     type: 'website',

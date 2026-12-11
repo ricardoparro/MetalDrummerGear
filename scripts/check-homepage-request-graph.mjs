@@ -7,11 +7,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import initHandler from '../api/init/index.js';
+import popularHandler from '../api/gear/popular.js';
 
 const REPO_ROOT = path.resolve(import.meta.dirname, '..');
 const DIST_DIR = path.join(REPO_ROOT, 'packages/frontend/dist');
 const PORT = 4173;
-const BASE_URL = `http://localhost:${PORT}`;
+// The web app reserves localhost for the separate development backend on port 3001.
+const BASE_URL = `http://127.0.0.1:${PORT}`;
 const { forbiddenChunks } = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'perf-budgets.json'), 'utf8')).homepageRequestGraph;
 
 const MIME = {
@@ -32,6 +34,9 @@ function vercelResAdapter(res) {
 function startServer() {
   const server = http.createServer((req, res) => {
     const { pathname } = new URL(req.url, BASE_URL);
+    if (pathname === '/api/gear/popular') {
+      return popularHandler(req, vercelResAdapter(res));
+    }
     if (pathname === '/api/init') {
       return initHandler(req, vercelResAdapter(res));
     }
@@ -65,6 +70,11 @@ async function probeHomepage() {
     await page.goto(`${BASE_URL}/?ci_test=true`, { waitUntil: 'networkidle' });
     await page.waitForTimeout(3000);
 
+    for (const href of ['/drummers', '/guitar']) {
+      await page.locator('a.mf-world[href="' + href + '"]').waitFor({ timeout: 5000 });
+    }
+    await page.getByText('Explore metal drummers', { exact: true }).waitFor({ timeout: 5000 });
+    if (await page.locator('h1').count() !== 1) throw new Error('Expected one homepage H1');
     return requestedPaths;
   } finally {
     await browser.close();

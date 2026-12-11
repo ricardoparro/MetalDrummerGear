@@ -119,9 +119,8 @@ async function collectGitHubData() {
   };
 }
 
-function parseMetricsMd() {
-  if (!fs.existsSync(METRICS_FILE)) return { available: false };
-  const text = fs.readFileSync(METRICS_FILE, 'utf8');
+function parseMetricsMd(text = fs.existsSync(METRICS_FILE) ? fs.readFileSync(METRICS_FILE, 'utf8') : '') {
+  if (!text) return { available: false };
   const ga4Available = !text.includes('GA4 data unavailable');
   const gscAvailable = !text.includes('GSC data unavailable');
   const grab = (label) => {
@@ -131,6 +130,7 @@ function parseMetricsMd() {
   };
   return {
     available: true,
+    instruments: text.match(/## Instrument performance[\s\S]*?(?=### Drummer profiles)/)?.[0].trim(),
     ga4Available,
     gscAvailable,
     activeUsers: grab('Active users'),
@@ -390,6 +390,8 @@ function buildMarkdown(gh, metrics, decisions) {
   }
   lines.push('');
 
+  if (metrics.instruments) lines.push(metrics.instruments, '');
+
   // Revenue trajectory (estimate) — watch the real curve toward the monthly goal.
   const rev = estimateRevenue(metrics);
   lines.push(`## 💰 Revenue trajectory (estimate)`);
@@ -560,6 +562,24 @@ function buildTelegramText(gh, metrics, fullUrl) {
     lines.push('');
   }
 
+  // Read only numeric cells from the shared digest table. Search terms
+  // and paths must never become part of the Telegram HTML.
+  const table = metrics.instruments || '';
+  const row = table.match(/^\| Guitar \| (.+) \|$/m);
+  if (row) {
+    const [views, prior, users, clicks, priorClicks, impressions] =
+      row[1].split(' | ').map(cell => /^\d+$/.test(cell) ? Number(cell) : null);
+    const end = table.match(/ – (\d{4}-\d{2}-\d{2}) vs/)?.[1];
+    const selections = table.match(/Homepage selections • drums (\d+) • guitar (\d+)/);
+    lines.push(`<b>🎸 Guitar · 7 days${end ? ' through ' + end : ''}</b>`);
+    lines.push(views == null ? '• GA4 unavailable' :
+      `• ${users} users · ${views} views${dlt(views, prior)}`);
+    lines.push(clicks == null ? '• Search Console unavailable' :
+      `• ${impressions} Google impressions · ${clicks} clicks${dlt(clicks, priorClicks)}`);
+    if (selections) lines.push(`• Homepage picks · Guitar ${selections[2]} · Drums ${selections[1]}`);
+    lines.push('');
+  }
+
   const rev = estimateRevenue(metrics);
   if (rev.available) {
     lines.push(`<b>💰 Rev (est, not real)</b>`);
@@ -673,7 +693,9 @@ function postToTelegram(text) {
   });
 }
 
-(async () => {
+module.exports = { parseMetricsMd, buildTelegramText };
+
+if (require.main === module) (async () => {
   process.stderr.write(`Generating digest for window ${sinceIso} → ${now.toISOString()}\n`);
 
   const gh = await collectGitHubData();

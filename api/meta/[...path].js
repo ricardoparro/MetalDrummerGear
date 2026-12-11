@@ -1,3 +1,4 @@
+import { guitarists, guitarMeta } from '../../lib/guitar/catalog.js';
 /**
  * Catchall Meta Tags API Endpoint
  * Issue #769: Add Rich Social Meta Tags (Open Graph + Twitter Cards) to All Pages
@@ -714,11 +715,25 @@ export function getMetaForPath(pathname) {
   // Remove once a post-deploy bot-UA curl confirms which branch actually ran.
   let _debugLickPage = null;
 
+  // The public route serves full HTML for all UAs. Share its canonical metadata
+  // with the sitemap audit and the social-image resolver.
+  const guitarRoute = path.match(/^\/guitar(?:\/([a-z0-9-]+))?$/);
+  if (guitarRoute) {
+    const artist = guitarists.find(g => g.slug === guitarRoute[1]);
+    if (artist || !guitarRoute[1]) return guitarMeta(artist);
+  }
+
   // Homepage
   if (path === '/' || path === '') {
     return {
-      title: `${SITE_NAME} — Metal Drummer Gear Database`,
-      description: DEFAULT_DESCRIPTION,
+      title: 'MetalForge — Metal Drummer Gear Database & Guitar Rigs',
+      description: 'Explore metal drummer gear, drum kits and cymbals from Lars Ulrich to Dave Lombardo. Compare metal guitarists’ signature guitars, pickups and playing techniques.',
+      ssrLinks: [
+        { href: '/drummers', label: 'Metal drummers and drum kits' },
+        { href: '/guitar', label: 'Metal guitarists and signature guitars' },
+        { href: '/gear', label: 'Drum gear database' },
+        { href: '/tools', label: 'Drumming tools' },
+      ],
       image: DEFAULT_IMAGE,
       type: 'website',
       url: BASE_URL,
@@ -729,7 +744,7 @@ export function getMetaForPath(pathname) {
           '@id': `${BASE_URL}/#website`,
           name: 'MetalForge',
           alternateName: 'Metal Drummer Gear',
-          description: 'Explore the drum kits, cymbals, and gear used by legendary metal drummers including Lars Ulrich, Joey Jordison, Dave Lombardo and more.',
+          description: 'Discover metal drummers’ kits and cymbals, guitarists’ signature gear and original practice guides.',
           url: `${BASE_URL}/`,
           publisher: { '@id': `${BASE_URL}/#organization` },
           potentialAction: {
@@ -748,7 +763,7 @@ export function getMetaForPath(pathname) {
           name: 'MetalForge',
           alternateName: 'Metal Drummer Gear',
           url: `${BASE_URL}/`,
-          description: 'Definitive resource for metal drummer gear, signature licks and pro setups.',
+          description: 'Metal drummer gear, signature licks, guitar rigs and practice guides.',
           logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo.png` },
         },
       ]),
@@ -763,11 +778,11 @@ export function getMetaForPath(pathname) {
       faqSchema: [
         {
           question: 'What is MetalForge?',
-          answer: `MetalForge is a database of professional metal drummers and their gear setups — drum kits, cymbals, hardware, and sticks — covering ${drummers.length} documented drummers across metal's major subgenres.`,
+          answer: `MetalForge is a database of professional metal drummers and their gear setups — drum kits, cymbals, hardware, and sticks — covering ${drummers.length} documented drummers across metal's major subgenres. It also covers metal guitarists and their signature instruments.`,
         },
         {
           question: 'What can I find on MetalForge?',
-          answer: 'Complete gear breakdowns for metal drummers (drums, cymbals, sticks, hardware), technique guides, song BPM data, and data-driven studies on gear and tempo trends across the genre.',
+          answer: 'Complete gear breakdowns for metal drummers (drums, cymbals, sticks, hardware), technique guides, song BPM data, data-driven studies on gear and tempo trends, and guitar guides covering pickups, scale lengths and technique.',
         },
       ],
     };

@@ -528,6 +528,14 @@
     { "source": "/articles/hail-stan-drum-setup", "destination": "/articles/periphery-iv-drum-setup", "permanent": true }
   ],
   "rewrites": [
+    {
+      "source": "/guitar",
+      "destination": "/api/guitar?hub=1"
+    },
+    {
+      "source": "/guitar/:slug*",
+      "destination": "/api/guitar?slug=:slug*"
+    },
     { "source": "/robots.txt", "destination": "/api/robots" },
     { "source": "/video-sitemap.xml", "destination": "/api/video-sitemap" },
     { "source": "/.well-known/api-catalog", "destination": "/api/api-catalog" },

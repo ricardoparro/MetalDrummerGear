@@ -3,11 +3,12 @@
 # Last updated: 2026-12-09
 # Content: 72 drummers, 72 lick pages (100% coverage), 448 articles, 29 techniques, 47 bands, 227 comparisons, 55 pedal setups, 87 song BPM pages, 4 data studies
 
-> MetalForge is the definitive database of professional metal drummers and their gear. 72 drummers, complete gear specs, 72 signature drum lick breakdowns, performance videos, and career histories.
+> MetalForge is the definitive database of professional metal drummers, guitarists and their gear. 72 drummers, complete gear specs, 72 signature drum lick breakdowns, performance videos, and career histories.
 
 ## Core
 
 - [Drummer Database](/llms/index.md): Complete AI-readable index of all content
+- [Metal guitarists](https://metalforge.io/guitar) — signature guitars, pickups and practice guides
 - [All Drummers](/llms/drummers/): 72 per-drummer gear, bio, FAQ profiles
 - [Gear Guide](/llms/gear-guide.md): Drum brands and equipment overview
 - [Gear by Brand](/llms/gear-by-brand.md): Brand → drummer mapping

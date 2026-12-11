@@ -18,7 +18,7 @@ const HEADER_HEIGHT = 52;
 export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchChange, onSearchClear, rightSlot }) {
   const { theme } = useTheme();
   const { width } = useWindowDimensions();
-  const isMobile = width < 768;
+  const isMobile = width < 860;
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchExpanded, setSearchExpanded] = useState(false);
   const searchRef = useRef(null);
@@ -26,6 +26,10 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
   const handleNavPress = useCallback((path) => {
     setMenuOpen(false);
     setSearchExpanded(false);
+    if (path === '/guitar') {
+      window.location.assign(path);
+      return;
+    }
     if (onNavigate) onNavigate(path);
   }, [onNavigate]);
 
@@ -41,13 +45,14 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
 
   const navLinks = [
     { label: 'Drummers', path: '/drummers' },
+    ...(Platform.OS === 'web' ? [{ label: 'Guitar', path: '/guitar' }] : []),
     { label: 'Gear', path: '/gear' },
     { label: 'Tools', path: '/tools' },
   ];
 
   return (
     <View
-      style={[styles.container, { backgroundColor: theme.cardBackground || colors.bg.secondary, borderBottomColor: colors.border.default }]}
+      style={[styles.container, { backgroundColor: theme.surface, borderBottomColor: theme.border }]}
       accessibilityRole="banner"
     >
       <View style={styles.inner}>
@@ -55,12 +60,12 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
         <TouchableOpacity
           onPress={() => handleNavPress('/')}
           accessibilityRole="link"
-          accessibilityLabel="Metal Drummer Gear — Home"
+          accessibilityLabel="MetalForge — Home"
           style={styles.logoButton}
           hitSlop={{ top: 8, bottom: 8, left: 8, right: 8 }}
         >
           <Text style={[styles.logoText, { color: theme.text }]} numberOfLines={1}>
-            🥁 <Text style={{ color: colors.brand.primary }}>Metal</Text> Drummer Gear
+            METAL<Text style={{ color: '#ef403a' }}>FORGE</Text>
           </Text>
         </TouchableOpacity>
 
@@ -68,7 +73,7 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
         {!isMobile && (
           <View style={styles.desktopRight}>
             {/* Compact search */}
-            <View style={[styles.searchWrap, { backgroundColor: theme.background, borderColor: colors.border.default }]}>
+            <View style={[styles.searchWrap, { backgroundColor: theme.background, borderColor: theme.border }]}>
               <Text style={styles.searchIcon}>🔍</Text>
               <TextInput
                 ref={searchRef}
@@ -152,7 +157,7 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
       {/* Mobile dropdown nav */}
       {isMobile && menuOpen && (
         <View
-          style={[styles.mobileMenu, { backgroundColor: theme.cardBackground || colors.bg.secondary, borderTopColor: colors.border.default }]}
+          style={[styles.mobileMenu, { backgroundColor: theme.surface, borderTopColor: colors.border.default }]}
           accessibilityRole="navigation"
           aria-label="Primary navigation"
         >
@@ -209,9 +214,10 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   logoText: {
-    fontSize: fontSize.sm,
-    fontWeight: fontWeight.bold,
-    letterSpacing: 0.3,
+    fontSize: 21,
+    fontStyle: 'italic',
+    fontWeight: '900',
+    letterSpacing: -1,
   },
   desktopRight: {
     flexDirection: 'row',

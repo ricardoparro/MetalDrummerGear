@@ -305,6 +305,7 @@ import StickyGlobalHeader, { HEADER_HEIGHT } from './components/StickyGlobalHead
 import RelatedDrummersBlock from './components/RelatedDrummersBlock';
 // "Continue exploring" recently-viewed rail (Issue #1240) - client-only,
 // localStorage-backed personalisation for returning homepage visitors.
+import instruments from './instruments.cjs';
 import ContinueExploringRail from './components/ContinueExploringRail';
 import { recordRecentlyViewed } from './utils/recentlyViewed';
 // Shared-Gear Drummers internal-linking block (Issue #1006, split 2/3 of #874)
@@ -2316,7 +2317,7 @@ function MostPopularGear({ theme, onSelectDrummer }) {
       accessibilityLabel="Most Popular Gear"
     >
       <View style={styles.popularGearHeader}>
-        <Text style={[styles.popularGearTitle, { color: theme.text }]} accessibilityRole="header">
+        <Text style={[styles.popularGearTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
           🔥 Most Popular Gear
         </Text>
         <Text style={[styles.popularGearSubtitle, { color: theme.secondaryText }]}>
@@ -2489,7 +2490,7 @@ function PopularBrands({ theme }) {
       accessibilityLabel="Popular Brands"
     >
       <View style={styles.popularBrandsHeader}>
-        <Text style={[styles.popularBrandsTitle, { color: theme.text }]} accessibilityRole="header">
+        <Text style={[styles.popularBrandsTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
           🏷️ Popular Brands
         </Text>
         <Text style={[styles.popularBrandsSubtitle, { color: theme.secondaryText }]}>
@@ -2589,8 +2590,8 @@ function BrowseByGearCategory({ theme }) {
       accessibilityLabel="Browse by Gear Type"
     >
       <View style={styles.gearCategoryHeader}>
-        <Text style={[styles.gearCategoryTitle, { color: theme.text }]} accessibilityRole="header">
-          🎸 Browse by Gear Type
+        <Text style={[styles.gearCategoryTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
+          Browse by Drum Gear Type
         </Text>
         <Text style={[styles.gearCategorySubtitle, { color: theme.secondaryText }]}>
           Explore metal drumming gear by category
@@ -2670,7 +2671,7 @@ function TrendingThisWeek({ theme, drummers, onSelectDrummer, excludeDrummerId }
       accessibilityLabel="Trending This Week"
     >
       <View style={styles.trendingHeader}>
-        <Text style={[styles.trendingTitle, { color: theme.text }]} accessibilityRole="header">
+        <Text style={[styles.trendingTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
           🔥 Trending This Week
         </Text>
         <Text style={[styles.trendingSubtitle, { color: theme.secondaryText }]}>
@@ -2852,7 +2853,7 @@ function RecentlyUpdatedGear({ theme, drummers, onSelectDrummer, excludeDrummerI
       accessibilityLabel="Recently Updated Gear"
     >
       <View style={styles.recentlyUpdatedHeader}>
-        <Text style={[styles.recentlyUpdatedTitle, { color: theme.text }]} accessibilityRole="header">
+        <Text style={[styles.recentlyUpdatedTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
           🔥 Recently Updated
         </Text>
         <Text style={[styles.recentlyUpdatedSubtitle, { color: theme.secondaryText }]}>
@@ -5781,13 +5782,13 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
     ? (drummerOverride?.title || `${drummer.name} Drum Kit & Gear | Metal Drummer Gear`)
     : hasFilters
       ? filterTitle
-      : 'Metal Drummer Gear - Discover What Pro Drummers Play';
+      : instruments.title;
 
   const description = drummer
     ? (drummerOverride?.description || `${drummer.name}'s complete drum setup costs approximately ${formatPrice(kitCost?.totalEur || 0, 'EUR')}. Full gear breakdown for the ${drummer.band} drummer including drums, cymbals, and hardware.`)
     : hasFilters
       ? filterDescription
-      : 'Explore the drum kits, cymbals, and gear used by legendary metal drummers including Lars Ulrich, Joey Jordison, Dave Lombardo and more.';
+      : instruments.description;
 
   document.title = title;
 
@@ -5836,7 +5837,7 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
     setMeta('og:image', 'https://metalforge.io/og-image.png', true);
     setMeta('og:url', 'https://metalforge.io/', true);
     setMeta('twitter:image', 'https://metalforge.io/og-image.png');
-    setCanonical('https://metalforge.io/');
+    setCanonical(isDrummersPage() ? 'https://metalforge.io/drummers' : 'https://metalforge.io/');
   }
   setMeta('twitter:card', 'summary_large_image');
   setMeta('twitter:site', '@MetalDrumGear');
@@ -6002,7 +6003,7 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
         "name": "MetalForge",
         "alternateName": "Metal Drummer Gear",
         "url": "https://metalforge.io/",
-        "description": "Definitive resource for metal drummer gear, signature licks and pro setups.",
+        "description": "Metal drummer gear, signature licks, guitar rigs and practice guides.",
         "logo": {
           "@type": "ImageObject",
           "url": "https://metalforge.io/logo.png"
@@ -20384,6 +20385,10 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
 // HERO SECTION - Homepage hero with prominent search CTA (Issue #493)
 // ==========================================
 
+function InstrumentEntrances({ theme }) {
+  return <div style={{ color: theme.text }} dangerouslySetInnerHTML={{ __html: instruments.html }} />;
+}
+
 function HeroSection({
   theme,
   searchValue,
@@ -20403,33 +20408,15 @@ function HeroSection({
 
   return (
     <View ref={sectionRef} style={[styles.heroSection, { backgroundColor: theme.background }]}>
-      {/* Gradient overlay for visual depth */}
-      {Platform.OS === 'web' && (
-        <div
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            right: 0,
-            bottom: 0,
-            background: `radial-gradient(ellipse at 50% 0%, ${colors.brand.primary}15 0%, transparent 60%)`,
-            pointerEvents: 'none',
-          }}
-        />
+      {Platform.OS === 'web' ? (
+        <InstrumentEntrances theme={theme} />
+      ) : (
+        <Text style={[styles.heroHeadline, { color: theme.text }, isMobile && styles.heroHeadlineMobile]}
+          accessibilityRole="header">Discover what pro metal drummers actually use</Text>
       )}
-      
-      <View style={styles.heroContent}>
-        {/* Logo/Branding */}
-        <Text style={[styles.heroEmoji, { color: theme.text }]}>🥁</Text>
-        
-        {/* Headline */}
-        <Text 
-          style={[styles.heroHeadline, { color: theme.text }, isMobile && styles.heroHeadlineMobile]}
-          accessibilityRole="header"
-        >
-          Discover what pro metal{'\n'}drummers actually use
-        </Text>
-        
+      <View style={[styles.heroContent, { paddingHorizontal: 16, paddingTop: 24 }]}>
+        <Text style={{ color: theme.text, fontSize: 22, fontWeight: '700', marginBottom: 16 }}
+          accessibilityRole="header" aria-level={2}>Explore metal drummers</Text>
         {/* Search CTA - primary discovery action (#1231) */}
         <SearchBar
           value={searchValue}
@@ -20480,78 +20467,44 @@ function StartHereCTAs({ theme, onNavigateToQuiz, onNavigateToCompare, onNavigat
   const ctaCards = [
     {
       id: 'quiz',
-      icon: '🎯',
       title: 'Discover Your Drummer Match',
       description: 'Take the quiz and find your metal drumming soulmate',
-      buttonText: 'Take Quiz',
       onPress: () => {
         trackCTAClick('drummer_match_quiz', '/quiz');
         onNavigateToQuiz();
       },
-      color: colors.brand.primary,
-      textColor: '#fff',
     },
     {
       id: 'beginner',
-      icon: '💰',
-      title: 'Build Your First Metal Setup',
+      title: 'Build Your First Drum Kit',
       description: 'Get started under $1K with our beginner guide',
-      buttonText: 'View Guide',
       onPress: () => {
         trackCTAClick('beginner_setup_guide', '/guides/beginner-metal-drummer-setup');
         onNavigateToBeginnerGuide();
       },
-      color: '#059669', // Emerald/green for money/value
-      textColor: '#fff',
     },
     {
       id: 'compare',
-      icon: '📊',
       title: 'Compare Pro Setups',
       description: 'See how legendary kits stack up side-by-side',
-      buttonText: 'Compare Now',
       onPress: () => {
         trackCTAClick('compare_setups', '/tools/compare');
         onNavigateToCompare();
       },
-      color: '#7c3aed', // Purple for analysis/research
-      textColor: '#fff',
     },
   ];
 
   return (
-    <View ref={sectionRef} style={styles.startHereContainer}>
-      <Text style={[styles.startHereLabel, { color: theme.secondaryText }]}>
-        ✨ START HERE
-      </Text>
-      <View style={[styles.startHereGrid, isMobile && styles.startHereGridMobile]}>
-        {ctaCards.map((card) => (
-          <TouchableOpacity
-            key={card.id}
-            onPress={card.onPress}
-            style={[
-              styles.startHereCard,
-              isMobile && styles.startHereCardMobile,
-              { backgroundColor: card.color, borderColor: card.color },
-            ]}
-            accessibilityRole="button"
-            accessibilityLabel={card.title}
-          >
-            <Text style={styles.startHereIcon}>{card.icon}</Text>
-            <Text style={[styles.startHereTitle, { color: card.textColor }]}>
-              {card.title}
-            </Text>
-            <Text style={[styles.startHereDescription, { color: card.textColor, opacity: 0.9 }]}>
-              {card.description}
-            </Text>
-            <View style={[styles.startHereButton, { backgroundColor: 'rgba(255,255,255,0.2)' }]}>
-              <Text style={[styles.startHereButtonText, { color: card.textColor }]}>
-                {card.buttonText} →
-              </Text>
-            </View>
-          </TouchableOpacity>
-        ))}
-      </View>
+    <View ref={sectionRef} style={{ maxWidth: 1172, width: '100%', alignSelf: 'center',
+      paddingHorizontal: 16, flexDirection: isMobile ? 'column' : 'row', gap: 10 }}>
+      {ctaCards.map(card => (
+        <TouchableOpacity key={card.id} onPress={card.onPress} accessibilityRole="button"
+          accessibilityLabel={card.title} style={{ flexGrow: 1, flexBasis: isMobile ? 'auto' : 0, minWidth: 0, padding: 18, borderRadius: 10,
+            backgroundColor: theme.card, borderWidth: 1, borderColor: theme.border }}>
+          <Text style={{ color: theme.text, fontWeight: '700', fontSize: 16 }}>{card.title}  ↗</Text>
+          <Text style={{ color: theme.secondaryText, marginTop: 6, fontSize: 13 }}>{card.description}</Text>
+        </TouchableOpacity>
+      ))}
     </View>
   );
 }
@@ -20616,7 +20569,12 @@ function DrummersPage({
       setMeta('og:title', `${title} | MetalForge`, true);
       setMeta('og:description', description, true);
       setMeta('og:type', 'website', true);
-      setMeta('og:url', window.location.href, true);
+      const hubUrl = 'https://metalforge.io/drummers';
+      setMeta('og:url', hubUrl, true);
+      const canonical = document.querySelector('link[rel="canonical"]') || document.createElement('link');
+      canonical.rel = 'canonical';
+      canonical.href = hubUrl;
+      if (!canonical.isConnected) document.head.appendChild(canonical);
       setMeta('og:site_name', 'MetalForge', true);
       setMeta('og:image', 'https://metalforge.io/og-image.png', true);
       setMeta('twitter:card', 'summary_large_image');
@@ -20644,7 +20602,7 @@ function DrummersPage({
         '@type': 'CollectionPage',
         'name': title,
         'description': description,
-        'url': window.location.href,
+        'url': hubUrl,
         'mainEntity': {
           '@type': 'ItemList',
           'name': 'Pro Metal Drummers',
@@ -20933,6 +20891,7 @@ function FeaturedDrummersSectionHeader({ theme }) {
 
 function DrummerList({
   theme,
+  showHomeNewsletter,
   onSelectDrummer,
   drummers,
   loading,
@@ -20989,10 +20948,6 @@ function DrummerList({
   // component type on re-render, which would unmount the header and lose focus.
   const listHeader = useMemo(() => (
     <>
-      {/* "Continue exploring" recently-viewed rail (Issue #1240) - client-only,
-          renders nothing for first-time visitors/crawlers so it never displaces
-          the <h1> below or affects the crawlable DOM. */}
-      <ContinueExploringRail theme={theme} />
       {/* Hero Section with prominent search CTA (Issue #493) */}
       <HeroSection
         theme={theme}
@@ -21007,6 +20962,7 @@ function DrummerList({
         drummerCount={drummers.length}
         gearCount="500+"
       />
+      <ContinueExploringRail theme={theme} />
       {/* Start Here CTAs - Homepage Quick-Win User Pathways (Issue #817) */}
       <StartHereCTAs
         theme={theme}
@@ -21014,6 +20970,7 @@ function DrummerList({
         onNavigateToCompare={onNavigateToCompare}
         onNavigateToBeginnerGuide={onNavigateToBeginnerGuide}
       />
+      {showHomeNewsletter && <NewsletterFooter theme={theme} />}
       {/* Browse by Gear Type - 6 category hub links (Issue #1235) */}
       <BrowseByGearCategory theme={theme} />
       {/* Featured Drummers Section Header (Issue #496) — moved above FilterBar so
@@ -21058,8 +21015,7 @@ function DrummerList({
         style={styles.listContainer}
         contentContainerStyle={{ paddingBottom: 20 }}
       >
-        {/* Hero section skeleton - matches HeroSection dimensions (Issue #493) */}
-        <HeroSectionSkeleton />
+        {Platform.OS === 'web' ? <InstrumentEntrances theme={theme} /> : <HeroSectionSkeleton />}
         {/* Action buttons render without data, no skeleton needed */}
         {/* Filter bar skeleton - below action buttons, above drummer list (Issue #506) */}
         <FilterBarSkeleton />
@@ -21073,12 +21029,10 @@ function DrummerList({
 
   if (error) {
     return (
-      <View style={styles.centerContainer}>
-        <Text style={[styles.errorText, { color: theme.error }]}>Error: {error}</Text>
-        <Text style={[styles.errorHint, { color: theme.secondaryText }]}>
-          Make sure the backend is running on port 3001
-        </Text>
-      </View>
+      <ScrollView>
+        {Platform.OS === 'web' && <InstrumentEntrances theme={theme} />}
+        <Text style={[styles.errorText, { color: theme.error }]}>Drummers could not load. Please try again.</Text>
+      </ScrollView>
     );
   }
 
@@ -25508,7 +25462,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
   // For web, render the newsletter form
   if (Platform.OS === 'web') {
     return (
-      <View style={[styles.newsletterFooter, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
+      <View style={[styles.newsletterFooter, !embedded && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
         {/* Close button */}
         {!embedded && <TouchableOpacity
           onPress={handleDismiss}
@@ -25530,12 +25484,12 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
           <Text style={{ color: theme.secondaryText, fontSize: 16, fontWeight: '600' }}>✕</Text>
         </TouchableOpacity>}
         <View style={[styles.newsletterContainer, isMobile && styles.newsletterContainerMobile]}>
-          <View style={styles.newsletterTextSection}>
+          <View style={[styles.newsletterTextSection, !embedded && isMobile && { paddingRight: 26 }]}>
             <Text style={[styles.newsletterTitle, { color: theme.text }]}>
               🥁 Behind the Kit by MetalForge
             </Text>
             <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }]}>
-              Metal drumming news, standout performances and gear. Join our first monthly edition.
+              Get metal drumming news, standout performances and gear in your inbox every month.
             </Text>
           </View>
 
@@ -25663,7 +25617,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
 
   // For native platforms, keep simple UI (no form submission)
   return (
-    <View style={[styles.newsletterFooter, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
+    <View style={[styles.newsletterFooter, !embedded && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
       {/* Close button */}
       <TouchableOpacity
         onPress={handleDismiss}
@@ -25685,7 +25639,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
         <Text style={{ color: theme.secondaryText, fontSize: 16, fontWeight: '600' }}>✕</Text>
       </TouchableOpacity>
       <View style={[styles.newsletterContainer, isMobile && styles.newsletterContainerMobile]}>
-        <View style={styles.newsletterTextSection}>
+        <View style={[styles.newsletterTextSection, !embedded && isMobile && { paddingRight: 26 }]}>
           <Text style={[styles.newsletterTitle, { color: theme.text }]}>
             🥁 Behind the Kit by MetalForge
           </Text>
@@ -25700,6 +25654,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
 
 function AppContent() {
   const { theme, isDarkMode } = useTheme();
+  const home = Platform.OS === 'web' && typeof window !== 'undefined' && window.location.pathname === '/';
   const [newsletterVisible, setNewsletterVisible] = useState(true);
   const [selectedDrummerId, setSelectedDrummerId] = useState(null);
   const [selectedDrummer, setSelectedDrummer] = useState(null);
@@ -28029,75 +27984,6 @@ function AppContent() {
         setSelectedGear(null);
         // Preload the component
         preloadSignatureLicks();
-      } else if (isDrummerGearCategoryPage()) {
-        // Drummer Gear Category page (Issue #770) - /drummer/[slug]/[category]
-        const info = getDrummerGearCategoryFromURL();
-        setShowDrummerGearCategory(true);
-        setDrummerGearCategoryInfo(info);
-        setShowLicksHub(false);
-        setShowLicksIndex(false);
-        setShowLickDetail(false);
-        setLickSlug(null);
-        setLicksDrummerSlug(null);
-        setShowGearCards(false);
-        setShowToolsHub(false);
-        setShowGearComparisonTool(false);
-        setShowGearSearch(false);
-        setShowGearBrand(false);
-        setGearBrandSlug(null);
-        setShowNameGenerator(false);
-        setShowBeginnerGuide(false);
-        setShowGuidesHub(false);
-        setShowDrumsticksHub(false);
-        setShowDrumstickPage(false);
-        setDrumstickPageSlug(null);
-        setShowCymbalsHub(false);
-        setShowCymbalPage(false);
-        setCymbalPageSlug(null);
-        setShowSnaresHub(false);
-        setShowSnarePage(false);
-        setSnarePageSlug(null);
-        setShowPedalsHub(false);
-        setShowPedalPage(false);
-        setPedalPageSlug(null);
-        setShowGuide(false);
-        setGuideSlug(null);
-        setShowArticle(false);
-        setArticleSlug(null);
-        setShowList(false);
-        setListSlug(null);
-        setShowNewsPage(false);
-        setShowGearNewsPage(false);
-        setShowGearStats(false);
-        setShowTechniquesIndex(false);
-        setShowTechniqueDetail(false);
-        setTechniqueSlug(null);
-        setShowGearComparisonsIndex(false);
-        setShowGearComparison(false);
-        setGearComparisonSlug(null);
-        setShowGenresList(false);
-        setShowGenrePage(false);
-        setGenreSlug(null);
-        setShowKitBuilder(false);
-        setShowKitQuiz(false);
-        setShowBandDetail(false);
-        setBandSlug(null);
-        setShowQuotes(false);
-        setShowPrivacy(false);
-        setShowQuiz(false);
-        setShowCompare(false);
-        setShowBioPage(false);
-        setBioSlug(null);
-        setShowGearFinder(false);
-        setShowGearByBudget(false);
-        setShowBattlePage(false);
-        setBattleSlug(null);
-        setShowTimelinePage(false);
-        setShowSignatureGear(false);
-        setSignatureGearSlug(null);
-        setSelectedDrummer(null);
-        setSelectedDrummerId(null);
-        setSelectedGear(null);
       } else if (isGearBrandPage()) {
         // Gear Brand page (Issue #719) - /gear/:brand
         const slug = getGearBrandSlugFromURL();
@@ -32345,6 +32231,7 @@ setShowList(false);
       <UnknownRouteBoundary drummers={drummers} rosterLoaded={drummers.length > 0 && !loadingDrummers} theme={theme}>
       <View style={styles.mainContent} accessibilityRole="main">
         <DrummerList
+          showHomeNewsletter={home}
           theme={theme}
           onSelectDrummer={handleSelectDrummer}
           drummers={drummers}
@@ -32410,7 +32297,7 @@ setShowList(false);
       {/* Spacer so fixed header doesn't overlap content */}
       <View style={{ height: HEADER_HEIGHT }} />
       {renderContent()}
-      {!newsletterVisible && <StickyCTA
+      {!home && !newsletterVisible && <StickyCTA
         onNavigate={(path) => {
           if (Platform.OS === 'web' && typeof window !== 'undefined') {
             window.history.pushState({}, '', path);
@@ -32418,7 +32305,7 @@ setShowList(false);
           }
         }}
       />}
-      <NewsletterFooter theme={theme} onVisibilityChange={setNewsletterVisible} />
+      {!home && <NewsletterFooter theme={theme} onVisibilityChange={setNewsletterVisible} />}
       <StatusBar style={isDarkMode ? "light" : "dark"} />
     </View>
   );
@@ -32469,21 +32356,13 @@ const styles = StyleSheet.create({
   // ==========================================
   heroSection: {
     width: '100%',
-    paddingTop: spacing[12],       // 48px
-    paddingBottom: spacing[8],     // 32px
-    paddingHorizontal: spacing[5], // 20px
-    position: 'relative',
-    overflow: 'hidden',
+    paddingBottom: 12,
   },
   heroContent: {
     maxWidth: 600,
     alignSelf: 'center',
     width: '100%',
     alignItems: 'center',
-  },
-  heroEmoji: {
-    fontSize: fontSize.display.md, // 48px
-    marginBottom: spacing[4],      // 16px
   },
   heroHeadline: {
     fontSize: fontSize.xl,         // 24px
@@ -33793,75 +33672,6 @@ const styles = StyleSheet.create({
   },
   
   // ==========================================
-  // Start Here CTAs Styles (Issue #817)
-  // Homepage Quick-Win User Pathways
-  // ==========================================
-  startHereContainer: {
-    marginHorizontal: spacing[5],  // 20px
-    marginBottom: spacing[6],      // 24px
-    marginTop: spacing[2],         // 8px (slight gap after hero)
-  },
-  startHereLabel: {
-    fontSize: fontSize.xs,
-    fontWeight: fontWeight.bold,
-    letterSpacing: 1.5,
-    textTransform: 'uppercase',
-    marginBottom: spacing[3],      // 12px
-    textAlign: 'center',
-  },
-  startHereGrid: {
-    flexDirection: 'row',
-    gap: spacing[3],               // 12px
-  },
-  startHereGridMobile: {
-    flexDirection: 'column',
-  },
-  startHereCard: {
-    flex: 1,
-    padding: spacing[5],           // 20px
-    borderRadius: spacing[3],      // 12px
-    borderWidth: 1,
-    alignItems: 'center',
-    minHeight: 180,
-    justifyContent: 'space-between',
-    ...Platform.select({
-      web: {
-        boxShadow: '0 4px 12px rgba(0, 0, 0, 0.15)',
-        transition: 'transform 0.2s ease, box-shadow 0.2s ease',
-        cursor: 'pointer',
-      },
-    }),
-  },
-  startHereCardMobile: {
-    minHeight: 140,
-    paddingVertical: spacing[4],   // 16px
-  },
-  startHereIcon: {
-    fontSize: fontSize.display.md, // 48px
-    marginBottom: spacing[2],      // 8px
-  },
-  startHereTitle: {
-    fontSize: fontSize.base,       // 16px
-    fontWeight: fontWeight.bold,
-    textAlign: 'center',
-    marginBottom: spacing[2],      // 8px
-  },
-  startHereDescription: {
-    fontSize: fontSize.sm,         // 14px
-    textAlign: 'center',
-    marginBottom: spacing[3],      // 12px
-    lineHeight: lineHeight.sm,
-  },
-  startHereButton: {
-    paddingHorizontal: spacing[4], // 16px
-    paddingVertical: spacing[2],   // 8px
-    borderRadius: spacing[5],      // 20px (pill shape)
-  },
-  startHereButtonText: {
-    fontSize: fontSize.sm,
-    fontWeight: fontWeight.semibold,
-  },
-  
   // Explore Tools Strip (Issue #1232)
   exploreToolsContainer: {
     marginHorizontal: spacing[5],

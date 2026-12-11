@@ -64,8 +64,10 @@ jobs:
           git config user.name "Ricardo Parro"
           git config user.email "ricardo.parro@gmail.com"
 
-      - name: Fetch fresh GA4 + GSC metrics
+      - name: Fetch fresh GA4 + GSC metrics and prepare guitar brief
         env:
+          GUITAR_BRIEF_FILE: ${{ runner.temp }}/guitar-brief.md
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp/metrics.json
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           GSC_SITE: ${{ secrets.GSC_SITE }}
@@ -88,7 +90,7 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           GSC_SITE: ${{ secrets.GSC_SITE }}
         run: |
-          cat .agents/seo/PROMPT.md | bash .agents/scripts/run-claude.sh
+          cat .agents/seo/PROMPT.md "$RUNNER_TEMP/guitar-brief.md" | bash .agents/scripts/run-claude.sh
 
       - name: Commit state changes from this run
         if: always()

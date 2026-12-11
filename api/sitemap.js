@@ -1,3 +1,4 @@
+import { guitarists } from '../lib/guitar/catalog.js';
 // Vercel Serverless Function - sitemap.xml
 // Issue #361: Added band pages
 // Issue #339: Added gear category pages for SEO
@@ -606,10 +607,15 @@ function getGearSeriesUrls() {
 // dist/sitemap.xml at build time (no Vercel cold-start on every Googlebot
 // fetch), while the serverless handler below stays a thin fallback.
 export function buildSitemapXml() {
+  const kitUrls = new Set(Object.keys(DRUMMERS_BY_KIT)
+    .filter(key => DRUMMERS_BY_KIT[key].length > 0)
+    .map(key => `/gear/${key}/drummers-using`));
   const urls = [
-    { loc: '/', priority: '1.0', changefreq: 'weekly' },
+    { loc: '/', lastmod: '2026-12-11', priority: '1.0', changefreq: 'weekly' },
     // Issue #1053: #2 organic page (GA4) — drummer database hub, links to all 62 profiles
     { loc: '/drummers', priority: '0.9', changefreq: 'weekly' },
+    { loc: '/guitar', lastmod: guitarists.map(g => g.dateModified).sort().at(-1), priority: '0.9', changefreq: 'weekly' },
+    ...guitarists.map(({ slug, dateModified }) => ({ loc: `/guitar/${slug}`, lastmod: dateModified, priority: '0.8', changefreq: 'monthly' })),
     // Issue #1053: #3 organic page (GA4) — "Which Metal Drummer Are You?" match quiz
     { loc: '/quiz', priority: '0.9', changefreq: 'weekly' },
     { loc: '/kit-quiz', priority: '0.9', changefreq: 'weekly' },
@@ -781,11 +787,12 @@ export function buildSitemapXml() {
     // Issue #1805: per-drummer gear evolution LLM markdown files
     ...Object.keys(DRUMMER_EVOLUTION).map(slug => ({ loc: `/llms/evolution/${slug}.md`, priority: '0.5', changefreq: 'monthly' })),
     // Issue #871/#997: gear/series "drummers-using" SEO pages (≥2 drummers each)
-    ...getGearSeriesUrls().map(loc => ({ loc, priority: '0.8', changefreq: 'monthly' })),
+    // Prefer the higher-priority kit entry when a series has the same URL.
+    ...getGearSeriesUrls().filter(loc => !kitUrls.has(loc)).map(loc => ({ loc, priority: '0.8', changefreq: 'monthly' })),
     // Issue #2403: kit-level "drummers-using" pages (12 purchase-intent scaffold slugs).
     // Issue #4361: excludes kit keys with zero drummers — those serve a noindex
     // meta response (empty ItemList is a thin/duplicate-content signal risk).
-    ...Object.keys(DRUMMERS_BY_KIT).filter(key => DRUMMERS_BY_KIT[key].length > 0).map(key => ({ loc: `/gear/${key}/drummers-using`, priority: '0.85', changefreq: 'monthly' })),
+    ...[...kitUrls].map(loc => ({ loc, priority: '0.85', changefreq: 'monthly' })),
     // Issue #4137: /drumsticks pillar page + sizes/materials/tips reference pages.
     { loc: '/drumsticks', priority: '0.9', changefreq: 'weekly' },
     ...REFERENCE_PAGE_ORDER.map(slug => ({ loc: `/drumsticks/${slug}`, priority: '0.85', changefreq: 'monthly' })),

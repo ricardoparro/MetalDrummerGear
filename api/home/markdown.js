@@ -11,7 +11,7 @@ export default function handler(req, res) {
 
   const markdown = `# MetalForge
 
-> The database of professional metal drummers and their gear.
+> The database of professional metal drummers, guitarists and their gear.
 > ${today} · https://metalforge.io
 
 MetalForge catalogs the kits, cymbals, pedals, hardware, and sticks used by the
@@ -19,7 +19,8 @@ world's top metal drummers — verified and structured for both humans and agent
 
 ## Start here
 
-- **All drummers:** https://metalforge.io
+- **All drummers:** https://metalforge.io/drummers
+- **Metal guitarists:** https://metalforge.io/guitar
 - **LLM content index:** https://metalforge.io/llms/index.md
 - **Full LLM corpus:** https://metalforge.io/llms-full.txt
 - **API catalog:** https://metalforge.io/.well-known/api-catalog

@@ -1,6 +1,6 @@
 # What Snare Does Chris Adler Use? Signature Model & Specs
 
-**Band:** Lamb of God | **Brand:** Mapex | **Model:** Chris Adler Signature Walnut/Maple
+**Band:** ex-Lamb of God / Firstborne | **Brand:** Mapex | **Model:** Chris Adler Signature Walnut/Maple
 
 ---
 
@@ -38,4 +38,4 @@ A: Chris Adler plays the Mapex Chris Adler Signature Walnut/Maple — a signatur
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-11 · Source: [MetalForge.io](https://metalforge.io)*

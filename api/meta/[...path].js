@@ -81,7 +81,7 @@ import { drummerBirthdays } from '../../packages/frontend/data/birthdays.js';
 // live news pages themselves render, previously never wired into the
 // bot-facing SSR shell (CollectionPage schema with zero outbound links).
 import { GEAR_NEWS } from '../../packages/frontend/data/gearNews.js';
-import { ENDORSEMENT_NEWS, hasEndorsementTimeline } from '../../packages/frontend/data/endorsementNews.js';
+import { ENDORSEMENT_NEWS, hasEndorsementTimeline, ENDORSEMENT_TIMELINE } from '../../packages/frontend/data/endorsementNews.js';
 // Issue #4268: /guides/beginner-metal-drummer-setup + /guides/budget-metal-drum-setup-{500,1000,2000}
 // were rendering title/description-only stubs (or falling through to the generic
 // /guides/<slug> fallback) with zero HowTo/FAQPage JSON-LD in bot-facing SSR.
@@ -4132,6 +4132,7 @@ export function getMetaForPath(pathname) {
     const [, slug] = endorsementsMatch;
     const drummer = getDrummerBySlug(slug);
     if (drummer) {
+      const timeline = ENDORSEMENT_TIMELINE[slug]?.timeline;
       return {
         title: `${drummer.name} Endorsements & Gear Sponsors | ${SITE_NAME}`,
         description: `Official gear endorsements for ${drummer.name} (${drummer.band}): drum brands, cymbal sponsors, stick deals, and hardware partnerships.`,
@@ -4155,6 +4156,12 @@ export function getMetaForPath(pathname) {
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],
         faqSchema: documentedEndorsementFaqs(drummer),
+        contentSections: timeline && timeline.length > 0 ? [{
+          heading: `${drummer.name}'s Endorsement History`,
+          items: [...timeline]
+            .sort((a, b) => a.year - b.year)
+            .map(t => `${t.year}: ${t.notes}`),
+        }] : [],
         personSchema: [
           { name: drummer.name, url: `${BASE_URL}/drummers/${slug}`, band: drummer.band },
         ],
@@ -5626,6 +5633,7 @@ export function getMetaForPath(pathname) {
     const [, slug] = drummerEndorsementsMatch;
     const drummer = getDrummerBySlug(slug);
     if (drummer) {
+      const timeline = ENDORSEMENT_TIMELINE[slug]?.timeline;
       return {
         title: `${drummer.name} Endorsements & Gear Sponsors | ${SITE_NAME}`,
         description: `Official gear endorsements for ${drummer.name} (${drummer.band}): drum brands, cymbal sponsors, stick deals, and hardware partnerships.`,
@@ -5644,6 +5652,12 @@ export function getMetaForPath(pathname) {
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],
         faqSchema: documentedEndorsementFaqs(drummer),
+        contentSections: timeline && timeline.length > 0 ? [{
+          heading: `${drummer.name}'s Endorsement History`,
+          items: [...timeline]
+            .sort((a, b) => a.year - b.year)
+            .map(t => `${t.year}: ${t.notes}`),
+        }] : [],
       };
     }
   }

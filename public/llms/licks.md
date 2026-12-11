@@ -6843,7 +6843,7 @@ Profile: [https://metalforge.io/drummers/sean-reinert](https://metalforge.io/dru
 - Zildjian A Custom Cymbals (cymbals)
 - DW 5000 Double Pedal (hardware)
 
-**Tutorial:** https://www.youtube.com/watch?v=NNdg7AkI4sY
+**Tutorial:** https://www.youtube.com/watch?v=L9RPAE01pfg
 **Page:** https://metalforge.io/drummers/sean-reinert/licks/sean-reinert-flattening-of-emotions-main-beat
 
 ## Shannon Larkin (Godsmack)

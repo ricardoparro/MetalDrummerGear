@@ -18,7 +18,7 @@ Flattening of Emotions is the closing track of Death's Human (1991), and in many
 
 ## Video
 
-[Death - Flattening of Emotions (Drum Cover by Toni Merkel)](https://www.youtube.com/watch?v=NNdg7AkI4sY)
+[Death - Flattening of Emotions (Drum Rendition by Alessandro Vagnoni)](https://www.youtube.com/watch?v=L9RPAE01pfg)
 
 ## FAQ
 

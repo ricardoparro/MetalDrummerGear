@@ -153,10 +153,10 @@ export const licks = {
       "Resolve fills cleanly back into the primary groove without disrupting the tempo or feel"
     ],
     "tutorial": {
-      "youtubeId": "NNdg7AkI4sY",
+      "youtubeId": "L9RPAE01pfg",
       "startTime": 0,
-      "title": "Death - Flattening of Emotions (Drum Cover by Toni Merkel)",
-      "description": "Full-song drum cover demonstrating Sean Reinert's mid-paced technical foundation beat on Flattening of Emotions"
+      "title": "Death - Flattening of Emotions (Drum Rendition by Alessandro Vagnoni)",
+      "description": "Alessandro Vagnoni plays Sean Reinert's drum part on Flattening of Emotions"
     },
     "gearUsed": [
       { "name": "Tama Artstar II Kit", "type": "drums", "link": null },

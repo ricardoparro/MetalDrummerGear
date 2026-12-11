@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 18:10 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,30 +8,30 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 884 |
-| Sessions | 957 |
-| Page views | 1,192 |
-| Engagement rate | 43.36% |
-| Avg session (s) | 111 |
+| Active users | 887 |
+| Sessions | 961 |
+| Page views | 1,225 |
+| Engagement rate | 43.60% |
+| Avg session (s) | 113 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
 | / | 49 | 41 |
+| /bpm | 27 | 2 |
 | /drummers | 25 | 5 |
-| /songs/fastest-metal-songs | 21 | 15 |
+| /songs/fastest-metal-songs | 24 | 16 |
 | /articles/john-otto-drum-setup | 13 | 12 |
 | /drummer/bill-ward | 12 | 10 |
+| /articles/images-and-words-drum-setup | 11 | 2 |
 | /drummer/mario-duplantier | 11 | 9 |
 | /drummers/sean-reinert/evolution | 11 | 2 |
-| /articles/images-and-words-drum-setup | 10 | 2 |
 | /articles/nick-menza-drum-setup | 10 | 9 |
-| /articles/slipknot-self-titled-drum-setup | 10 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 540 | 466 |
+| Organic Search | 544 | 469 |
 | Direct | 415 | 414 |
 | Unassigned | 17 | 13 |
 | AI Assistant | 1 | 1 |
@@ -43,7 +43,7 @@
 | Singapore | 249 | 249 |
 | United States | 246 | 226 |
 | United Kingdom | 46 | 41 |
-| Germany | 40 | 37 |
+| Germany | 41 | 38 |
 | Canada | 36 | 27 |
 | Brazil | 30 | 30 |
 | China | 28 | 28 |

@@ -20555,3 +20555,33 @@ Checked and ruled out: `/studies` Dataset schema (already shipped on all 4 pages
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: `joey jordison drum set` still inside known noise band — watch but do not file unless it breaks structurally.
 5. If the bank stays dry next run too, the remaining angle worth a founder-level flag (not yet acted on) is whether the orphaned singular-twin pages (`/drummer/<slug>/gear-history`, `/endorsements`) are worth keeping as a class, given they're inbound-orphaned (per #11664's investigation) — that's a keep-or-cut call, not something to action unilaterally.
+
+## 2026-12-11 ~19:02 UTC run (bank-capped — 2 fresh proposals filed #11670-11671)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819) + 1 already `ai-fix`-labeled (#11668, promoted earlier per `decisions-log.md`, label not yet stripped). 0 truly fresh/untriaged going in. Well under the 45 top-up threshold — cleared to file up to 8. 21 open `ai-fix`, 0 open PRs at run start (fleet idle). Today is Friday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- `/llms/**` family counts (local): drummers 72, bands 47, articles 448, vs 227, songs 87, licks 72, genres 9, guides 354, technique 29, studies 4, battles 8, comparisons 26, gear-comparison 26, evolution 72, endorsements 71, gear-history 71 — all consistent, no drift. **Gap found:** `public/llms/gear/` exists but is empty except an unused `item/` subdir — not investigated further this run (low-value, not flagged by any metric).
+- Content-gap table (metrics.md, 19:02 UTC refresh): 1 row, `joey jordison drum set` (106 impr/0.94% CTR/pos 10.5) — identical figures to the 07:04 and 13:02 UTC runs today (GSC data lag, not a new signal). Same long-reconfirmed known-oscillator (`learned-patterns.md`, CTR fix already shipped #3059) — holding, not re-filing.
+
+### This run's work
+Prior run's note flagged "no further unchecked page families identified... consider a genuinely new angle." Took a fresh angle: audited the 6 `/drummers/<slug>/signature/<gearSlug>` Signature Gear Spotlight pages (#739/#1434/#3723) specifically for (a) bot-visible body depth and (b) `/llms/**` coverage — a family not touched by any of this week's evolution/endorsements/gear-history/bands/genres sweeps.
+
+Both came back as genuine, verified, non-duplicate gaps:
+1. **#11670 — `sigGearMatch` handler (`api/meta/[...path].js:4184-4258`) never wires `gear.story.content` or `gear.specs.features` into `contentSections`.** All 6 `SIGNATURE_GEAR` entries (`packages/frontend/data/signatureGear.js`) have a 200-300 word authored narrative (incl. a sourced 2004 Modern Drummer quote for Joey Jordison) and a full specs/features list — confirmed via `grep -c "story: {" / "specs: {"` = 6/6 — but the handler's returned object only surfaces one tagline sentence (`heroSubtitle`) + FAQ. No `contentSections` key present at all. Same bug class as #9343/#11662/#11663/#7138, same reusable hook, just an unswept route. Reused the exact `contentSections` shape from the #11662 evolution fix (heading/content/items). All underlying facts already passed verification via closed issues #10866/#9981/#7615/#7613/#7917 — pure visibility wire-up, no new claims.
+2. **#11671 — zero `/llms/**.md` coverage for this same 6-page family.** `find public/llms -iname "*<gearSlug>*"` returned 0 hits for all 3 spot-checked slugs; no generator script exists for `SIGNATURE_GEAR` (checked every `generate-llms-*.cjs` in `scripts/`). Filed as a new generator (`generate-llms-signature-gear.cjs`, modeled on `generate-llms-gear-history.cjs`'s extraction pattern) producing 6 files under `public/llms/signature-gear/` + 6 index.md rows. Serves Rule 3 directly (component-level gear-spec queries are the established L2-winning query shape per `docs/seo-l2-l3-recovery.md`).
+
+Filed as 2 atomic, independently-shippable issues (visible-body fix vs. AI-crawler-surface fix) rather than one bundled ticket, per the decomposition rule. Both dupe-checked (`gh issue list --state all --search`, 3 phrasings each) — no prior issue covers either gap; related closed issues on this data file are all fact-fabrication fixes on different fields (#10866, #9981, #7615, #7613, #7917), #11654 fixed `ssrLinks` only, #5540 fixed FAQ-as-body-text only — none touch `story`/`specs` depth or `/llms/` coverage.
+
+### State delta
+- Proposal bank: 18 → 20 open (2 new: #11670-11671, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11670-11671 through CEO triage/Roadie.
+2. Signature Gear Spotlight family now fully audited (links #11654, FAQ-visibility #5540, body-depth #11670, llms-coverage #11671 this run) — don't re-check without a fresh trigger (new entry added to `SIGNATURE_GEAR`).
+3. `public/llms/gear/item/` empty-directory oddity noted but not investigated — low priority, revisit only if the bank runs dry and no better candidate exists.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: `joey jordison drum set` still inside known noise band (106 impr/0.94% CTR, same as last 2 runs today) — watch but do not file unless it breaks structurally across multiple distinct days, not same-day repeats.
+6. Band-field staleness / schema-gaps-on-prose / internal-linking depth (vs/songs/studies/licks/signature-gear/evolution/endorsements/gear-history all now checked) / ImageObject / L2 umbrella #2211: all exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.

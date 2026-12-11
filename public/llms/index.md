@@ -559,6 +559,22 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 
 ---
 
+## Signature Gear Spotlight (6 total)
+
+Dedicated specs/story/FAQ pages for individual iconic signature gear pieces — a different,
+more structured content type than the Articles above.
+
+| Gear | Drummer | Markdown |
+|------|---------|----------|
+| Paiste Giant Beat Multi Gong 38" — Danny Carey's Signature Gong | Danny Carey | [Markdown](https://metalforge.io/llms/signature-gear/danny-carey-paiste-giant-beat-gongs.md) |
+| Promark Dave Lombardo Signature 2Bx Drumsticks — Dave Lombardo's Signature Drumsticks | Dave Lombardo | [Markdown](https://metalforge.io/llms/signature-gear/dave-lombardo-promark-2bx-signature.md) |
+| Pearl Reference Pure All-Maple Drum Kit — Gene Hoglan's Signature Drum Kit | Gene Hoglan | [Markdown](https://metalforge.io/llms/signature-gear/gene-hoglan-pearl-reference-kit.md) |
+| Pearl Joey Jordison Signature Snare 13x6.5" — Joey Jordison's Signature Snare Drum | Joey Jordison | [Markdown](https://metalforge.io/llms/signature-gear/joey-jordison-pearl-signature-snare.md) |
+| Tama S.L.P. G-Maple Snare 14x6.5" — Mario Duplantier's Signature Snare Drum | Mario Duplantier | [Markdown](https://metalforge.io/llms/signature-gear/mario-duplantier-tama-starphonic-bronze.md) |
+| Sonor Tomas Haake Signature Snare 14x6.5" — Tomas Haake's Signature Snare Drum | Tomas Haake | [Markdown](https://metalforge.io/llms/signature-gear/tomas-haake-sonor-signature-snare.md) |
+
+---
+
 ## Drum Kit Comparisons (per-pair)
 
 Per-pair deep-dive files (400–600 words each) with exact gear data for both drummers. Optimised for

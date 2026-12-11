@@ -73,6 +73,27 @@ or property is needed. The sitewide reports continue to cover the full drum arch
   sustained homepage or drum losses in Search Console before editing titles.
   A drop in homepage selections alone cannot establish a search ranking change.
 
+## Google Search traffic alerts
+
+`seo-alerts.yml` runs at 08:15 and 19:15 UTC. It checks final Search Console
+dates for the property, homepage, drum directory, drummer profiles and guitar
+section independently. The digest continues on its own schedule. The first
+eligible reporting date is December 12, 2026, following the December 11 rollout.
+
+- Compare seven days with the previous seven. For the first 31 reporting days,
+  also compare with the weekly average for November 13 through December 10.
+  Alert at a loss of 20% and at least five clicks, or 25% and 20 impressions.
+  A drop from at least five impressions to zero also qualifies.
+- After three post-launch dates, compare the latest three days with the same
+  weekdays a week earlier. Alert at a 40% drop with the same volume minimums.
+- Send one Telegram message for new declines. Escalate once at 50% per section
+  and metric, then re-arm after two distinct clear dates. State lives in
+  `.agents/seo/traffic-alert-state.json` and advances after successful delivery.
+- A manual run also checks the configured Telegram chat. Failed API requests,
+  incomplete property windows or data more than five days old fail the job.
+  Loop Watchdog monitors the job for failures and missed runs.
+- Run `node --test tests/seo-alerts.test.mjs` to simulate alerts without sending.
+
 ## A. Production pipeline — creates & ships content
 
 | Loop | Workflow | Trigger / cadence (UTC) | Role |

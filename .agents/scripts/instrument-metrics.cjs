@@ -52,10 +52,14 @@ async function gaSegments(client, property, ranges) {
   return result;
 }
 
+function pageRegex(path) {
+  return '^https?://(www\\.)?metalforge\\.io' + path.slice(1, -1) + '([?].*)?$';
+}
+
 async function gscSegments(client, siteUrl, ranges) {
   const result = {};
   for (const { name, path } of sections) {
-    const expression = '^https?://(www\\.)?metalforge\\.io' + path.slice(1, -1) + '([?].*)?$';
+    const expression = pageRegex(path);
     const query = async (range, dimensions) => {
       const { data } = await client.searchanalytics.query({ siteUrl, requestBody: {
         ...range, dimensions, rowLimit: 100, aggregationType: 'byPage',
@@ -103,4 +107,4 @@ function renderSegments(ga, gsc, ranges) {
   return lines.join('\n');
 }
 
-module.exports = { gaSegments, gscSegments, renderSegments, windows, sections };
+module.exports = { gaSegments, gscSegments, renderSegments, windows, sections, pageRegex };

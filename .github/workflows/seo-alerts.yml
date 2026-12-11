@@ -1,0 +1,50 @@
+name: Search traffic alerts
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 8,19 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seo-alerts
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --test tests/seo-alerts.test.mjs
+      - name: Check Search Console and notify Telegram on declines
+        env:
+          GA_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          umask 077
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/seo-watch.json"
+          trap 'rm -f "$GOOGLE_APPLICATION_CREDENTIALS"' EXIT
+          printf '%s' "$GA_JSON" > "$GOOGLE_APPLICATION_CREDENTIALS"
+          unset GA_JSON
+          node .agents/scripts/seo-alerts.cjs
+      - name: Save alert transitions
+        run: |
+          git add .agents/seo/traffic-alert-state.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "seo: record search alert state [skip ci]"
+          bash .agents/scripts/push-agent-state.sh

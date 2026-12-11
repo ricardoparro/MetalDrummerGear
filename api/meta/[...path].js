@@ -5588,6 +5588,11 @@ export function getMetaForPath(pathname) {
           { name: drummer.name, url: `${BASE_URL}/drummer/${slug}` },
           { name: 'Gear History', url: `${BASE_URL}/drummer/${slug}/gear-history` },
         ],
+        ssrLinks: [
+          { href: `/drummer/${slug}`, label: `${drummer.name} Profile` },
+          { href: `/drummer/${slug}/evolution`, label: `${drummer.name} Gear Evolution` },
+          { href: `/drummer/${slug}/endorsements`, label: `${drummer.name} Endorsements` },
+        ],
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],
         faqSchema,
@@ -5683,6 +5688,11 @@ export function getMetaForPath(pathname) {
           { name: 'Drummers', url: `${BASE_URL}/drummers` },
           { name: drummer.name, url: `${BASE_URL}/drummer/${slug}` },
           { name: 'Endorsements', url: `${BASE_URL}/drummer/${slug}/endorsements` },
+        ],
+        ssrLinks: [
+          { href: `/drummer/${slug}`, label: `${drummer.name} Profile` },
+          { href: `/drummer/${slug}/gear-history`, label: `${drummer.name} Gear History` },
+          { href: `/drummer/${slug}/evolution`, label: `${drummer.name} Gear Evolution` },
         ],
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],

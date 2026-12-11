@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 22:49 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 22:56 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 913 |
-| Sessions | 991 |
-| Page views | 1,257 |
-| Engagement rate | 43.39% |
-| Avg session (s) | 111 |
+| Active users | 914 |
+| Sessions | 992 |
+| Page views | 1,258 |
+| Engagement rate | 43.45% |
+| Avg session (s) | 110 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 51 | 43 |
+| / | 52 | 44 |
 | /bpm | 27 | 2 |
 | /drummers | 25 | 5 |
 | /songs/fastest-metal-songs | 25 | 17 |
@@ -32,7 +32,7 @@
 | Channel | Sessions | Users |
 | --- | --- | --- |
 | Organic Search | 562 | 483 |
-| Direct | 426 | 425 |
+| Direct | 427 | 426 |
 | Unassigned | 17 | 13 |
 | Referral | 2 | 2 |
 | AI Assistant | 1 | 1 |
@@ -40,7 +40,7 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 257 | 235 |
+| United States | 258 | 236 |
 | Singapore | 251 | 251 |
 | United Kingdom | 48 | 42 |
 | Germany | 44 | 41 |

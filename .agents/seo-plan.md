@@ -20585,3 +20585,26 @@ Filed as 2 atomic, independently-shippable issues (visible-body fix vs. AI-crawl
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: `joey jordison drum set` still inside known noise band (106 impr/0.94% CTR, same as last 2 runs today) — watch but do not file unless it breaks structurally across multiple distinct days, not same-day repeats.
 6. Band-field staleness / schema-gaps-on-prose / internal-linking depth (vs/songs/studies/licks/signature-gear/evolution/endorsements/gear-history all now checked) / ImageObject / L2 umbrella #2211: all exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.
+
+## 2026-12-11 guitar-lane run (scoped, 1 proposal filed #11674)
+
+### Context
+Guitar content exception (approved 2026-12-11, `.agents/seo/PROMPT.md`) is active, not paused. Scheduled guitar brief present: `[Guitar/gus-g]` — editorial seed, research Gus G. via Jackson San Dimas. GA4/GSC all zero for `/guitar` (0 views, 0 users, 0 clicks, 0 impressions) — treated strictly as launch hypothesis, not demand, per the exception's own rule. Instrument performance table in `metrics.md` shows Guitar section at 0 across the board; no Guitar discovery rows to compare against prior week.
+
+### Dedup
+`gh issue list --state all --search` across `[Guitar`, `Gus G`, `Jackson`, `San Dimas`, and plain `guitar` — zero prior coverage of this entity. 0 open `[Guitar/...]` issues (clear of the one-open-guitar-issue / rolling-7-day limit — this is the first run under the exception). Bank at 20 open `seo-proposal`, well under the 80 cap.
+
+### This run's work
+Live-fetched the primary source (`https://www.jacksonguitars.com/products/usa-signature-gus-g-san-dimas`, HTTP 200, self-matching canonical) and pulled the full spec table rather than trusting the brief's lead URL blind. Cross-checked the 6-string count against Guitar Center's listing since Jackson's own spec sheet omits a dedicated "strings" field for this body shape. Confirmed `gus-g` is not already in `lib/guitar/catalog.js` (6 existing entries, none this one). Filed **#11674** — `[Guitar/gus-g]` — with the full verified spec block, an original lesson/practice drill built from this model's actual distinguishing specs (single volume knob, no tone control, 3-way blade only, non-locking Gotoh 510 trem vs the catalog's other Floyd-equipped entries), and scoped implementation instructions limited to one new catalog entry (no bulk pages, no new URL family, no homepage change). Left promotion to the CEO and implementation to Roadie per the exception's rules.
+
+Did not touch `.agents/scripts/guitar-brief.mjs` — its static `leads` array still has 6 unconsumed candidates (synyster-gates, javier-reyes, nita-strauss, matt-heafy, misha-mansoor, tosin-abasi) for future runs, so no new lead research was needed this run.
+
+Did not run the sitewide SEO audit this session — scoped to the guitar lane only per this run's instructions.
+
+### State delta
+- Guitar catalog proposals: 0 → 1 open (#11674, untriaged going into next CEO run)
+- Proposal bank: 20 → 21 open
+
+### Next run
+1. Watch #11674 through CEO triage/Roadie; do not file another guitar proposal while it's open (one-open-guitar-issue rule) or within 7 days of this filing.
+2. Next guitar brief lead (if this one clears): whichever of the 6 remaining `guitar-brief.mjs` leads the script selects — verify independently again, same as this run, never trust the lead list's facts without a primary-source check.

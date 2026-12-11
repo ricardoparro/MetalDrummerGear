@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 07:04 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-11 08:15 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 840 |
-| Sessions | 906 |
-| Page views | 1,129 |
-| Engagement rate | 43.82% |
-| Avg session (s) | 112 |
+| Active users | 843 |
+| Sessions | 911 |
+| Page views | 1,136 |
+| Engagement rate | 43.91% |
+| Avg session (s) | 113 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 43 | 37 |
+| / | 45 | 38 |
 | /songs/fastest-metal-songs | 21 | 15 |
 | /drummers | 18 | 4 |
 | /articles/john-otto-drum-setup | 12 | 11 |
@@ -26,29 +26,29 @@
 | /drummers/sean-reinert/evolution | 11 | 2 |
 | /articles/slipknot-self-titled-drum-setup | 10 | 6 |
 | /drummers/nick-menza/evolution | 9 | 3 |
-| /articles/load-drum-setup | 8 | 6 |
+| /articles/images-and-words-drum-setup | 8 | 2 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 516 | 449 |
-| Direct | 388 | 388 |
-| Unassigned | 17 | 15 |
+| Organic Search | 518 | 449 |
+| Direct | 391 | 391 |
+| Unassigned | 19 | 16 |
 | AI Assistant | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 241 | 242 |
+| Singapore | 242 | 243 |
 | United States | 238 | 219 |
-| United Kingdom | 43 | 38 |
+| United Kingdom | 44 | 39 |
 | Germany | 37 | 34 |
 | Canada | 33 | 24 |
 | Brazil | 30 | 30 |
 | China | 27 | 27 |
-| France | 21 | 13 |
-| Australia | 20 | 20 |
+| France | 22 | 14 |
+| Australia | 21 | 20 |
 | Italy | 18 | 17 |
 
 ## Search Console — Search performance

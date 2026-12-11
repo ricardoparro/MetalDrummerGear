@@ -6101,6 +6101,15 @@ export function getMetaForPath(pathname) {
         ],
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],
+        // Issue #11673: render each compared drummer's verified bio as
+        // visible body copy — this branch had no contentSections at all,
+        // leaving the page a 169-word FAQ shell for bots.
+        contentSections: [
+          {
+            heading: battle.title || `${d1.name} vs ${d2.name}`,
+            content: [d1.bio, d2.bio].filter(Boolean).join('\n\n'),
+          },
+        ],
       };
     }
   }

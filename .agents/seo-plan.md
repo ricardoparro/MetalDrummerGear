@@ -20528,3 +20528,30 @@ Followed up on last run's "remaining unchecked page families" note: spot-checked
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: `joey jordison drum set` CTR dropped to 0.94% this run but confirmed still inside the known noise band at this impression volume — watch but do not file unless it breaks structurally (sustained <1% across multiple runs at stable/rising impressions, not a single-run dip).
 5. Band-field staleness / schema-gaps-on-prose / internal-linking depth (vs/songs/studies/licks/signature-gear/evolution/endorsements/gear-history all now checked) / L2 umbrella #2211: all exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.
+
+## 2026-12-11 ~13:02 UTC run (bank-capped — 1 fresh proposal filed #11668)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819) + 1 already `ai-fix`-labeled (#11664, promoted 12:15 UTC per `decisions-log.md`, label not yet stripped). 0 truly fresh/untriaged going in. Well under the 45 top-up threshold — cleared to file up to 8. 21 open `ai-fix`, 0 open PRs at run start. Today is Friday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- `/llms/**` endpoint counts (local, by family): drummers 72, bands 47, articles 448, vs 227, songs 87, licks 72, genres 9, guides 354, technique 29, studies 4, battles 8, comparisons 26, gear-comparison 26 — all consistent with last confirmed snapshot, no drift.
+- Content-gap table (metrics.md, 13:02 UTC refresh): 1 row, `joey jordison drum set` (106 impr/0.94% CTR/pos 10.5) — same long-reconfirmed known-oscillator per `learned-patterns.md`, holding, not re-filing.
+
+### This run's work
+Prior run's audit (07:04 UTC) had exhausted every previously-unchecked page-family/internal-linking angle and flagged "if the bank stays dry next run, consider a genuinely new angle." Dispatched a focused re-investigation (schema-depth diffing on `/studies` and `/vs`, `/llms/**` coverage-completeness diffing, and a targeted re-sweep of the stale-tenure bug class in files *not* already swept this quarter) rather than re-scanning exhausted ground.
+
+Checked and ruled out: `/studies` Dataset schema (already shipped on all 4 pages, no gap) · `/vs/<pair>` schema parity with drummer profiles (already matches, no gap) · Isaac Lamb's missing endorsements/gear-history llms mirrors (confirmed intentional per #5911/#9235/#6440/#7052, not a bug).
+
+**#11668 — Chris Adler's Mapex snare materials (`snareBrands.js`) still frame Lamb of God as current.** `packages/frontend/data/snareBrands.js:92/94` (Mapex entry `positioning` + `notableLines[0].description`) read bare present-tense "(Lamb of God)" — verified against `bands.js:1361` (departed 2019, Art Cruz current since). Same tenure-framing bug class already fixed for Jason Bittner in this identical file (#11605), just missed for Chris Adler. Propagates to `public/llms/snares/brands/mapex.md` (3 occurrences, generated from the same source) sitting directly beside the file's own *correct* drummer table (line 22: "ex-Lamb of God / Firstborne") — an internal self-contradiction in one crawler-facing document. Also caught a simpler sibling mirror-drift bug on `public/llms/snares/signature/chris-adler.md` (stale regen, generator itself already correct). Dedup-checked against 30 closed Chris Adler issues (all different bug class — fabricated gear *models*, not tenure framing) and #11605/#11611/#11613 (different drummers/files) — confirmed non-duplicate. Additive-only, no new routes, NEW-PAGE FREEZE compliant, serves Rule 3 (fixes a self-contradicting fact in an existing LLM-facing document).
+
+### State delta
+- Proposal bank: 18 → 19 open (1 new: #11668, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11668 through CEO triage/Roadie.
+2. `/studies` schema and `/vs` schema parity now both confirmed saturated — don't re-check without a fresh trigger. Isaac Lamb mirror gaps confirmed intentional, don't re-flag.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: `joey jordison drum set` still inside known noise band — watch but do not file unless it breaks structurally.
+5. If the bank stays dry next run too, the remaining angle worth a founder-level flag (not yet acted on) is whether the orphaned singular-twin pages (`/drummer/<slug>/gear-history`, `/endorsements`) are worth keeping as a class, given they're inbound-orphaned (per #11664's investigation) — that's a keep-or-cut call, not something to action unilaterally.

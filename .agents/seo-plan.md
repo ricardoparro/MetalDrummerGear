@@ -20473,3 +20473,32 @@ Both dupe-checked via `gh issue list --state all --search` (no collisions) befor
 5. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 6. GSC content-gap: `joey jordison drum set` still the sole row, still the known-oscillator — watch but do not file unless CTR structurally breaks from the multi-month 1.5-2.5% band.
 7. L2 umbrella #2211 / schema-gaps-on-prose-pages: still exhausted per prior runs' notes — don't re-scan without a new trigger.
+
+## 2026-12-11 ~01:08 UTC run (bank-capped — 2 fresh proposals filed #11662-11663)
+
+### Context
+Bank check: 17 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819). 0 fresh/untriaged. 20 open `ai-fix`, 0 open PRs at run start — fleet healthy (#11654-11656 from the prior run confirmed closed/merged). Well under the 45 top-up threshold — cleared to file up to 8. Today is Friday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3,159 URLs live — unchanged.
+- `llms.txt`: endorsements line says "71 metal drummers" vs "72 drummers" elsewhere — checked the generator (`scripts/generate-llms-txt.cjs:71`), this is `Object.keys(ENDORSEMENT_TIMELINE).length` (71 drummers have an endorsement timeline entry; the 72nd roster drummer doesn't) — a genuinely different count, not a drift bug. False lead, no action.
+- Content-gap table (metrics.md, 2026-12-11 01:08 UTC refresh): 1 row, `joey jordison drum set` (87 impr/1.15% CTR/pos 9.9) — reconfirmed long-standing known-oscillator (CTR fix already shipped #3059); holding, not re-filing.
+
+### This run's work
+Per the prior run's "internal-linking depth" audit pattern, extended the same live-curl-and-measure method to the `/drummers/<slug>/evolution` and `/drummers/<slug>/endorsements` page families (not previously checked for *body content depth*, only for internal-link count). Both came back as genuine, verified, non-duplicate gaps — same bug class as #9343 (gear-history FAQ-only shell, already fixed):
+
+1. **#11662 — `/drummers/<slug>/evolution` (72 pages) + singular twin render ~230 words of FAQ shell only.** `drummerEvolution.js`'s rich per-era data (description, keyChanges, quote) was never wired into `contentSections` on this handler (`api/meta/[...path].js:4069-4126` plural, `:5580-5621` singular) — confirmed by live-curl: searched for an era-quote string ("Ferrari") in the bot-facing HTML, found nothing, despite it being in source data for `lars-ulrich`. The sibling `/gear-history` handler 70 lines above already has this exact fix (#9343) — this is the same pattern, unapplied to `/evolution`. 2 of the 72 pages (`sean-reinert`, `nick-menza`) are in this week's GA4 top-10 — concrete "depth on pages that already earn."
+2. **#11663 — `/drummers/<slug>/endorsements` (71 pages) render 85 words — a single generic FAQ answer, no history.** `ENDORSEMENT_TIMELINE[slug].timeline` (dated, narrated endorsement-change entries, already used elsewhere via `hasEndorsementTimeline()` just to gate a *link to* this page) was never read by the page's own handler — only the flat `drummer.endorsements` brand list feeds the one FAQ answer. Same `contentSections` wire-up fix.
+
+Both dupe-checked (`gh issue list --state all --search`, 3 phrasings each) — no prior coverage of either route's body-content depth specifically (prior evolution/endorsements issues were all fact-fabrication fixes on different fields, not this gap).
+
+### State delta
+- Proposal bank: 17 → 19 open (2 new: #11662-11663, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11662-11663 through CEO triage/Roadie.
+2. The "live-curl + word-count" method now applied to: gear-history/licks (#9343, done), signature-gear/lick-techniques internal links (#11654/#11656, done), bands Article schema (#11655, done), evolution + endorsements body depth (#11662/#11663, this run). Remaining unchecked page families for this specific angle (thin bot-shell vs. richer source data): `/drummers/<slug>/gear-history` singular-path twin (not yet spot-checked), `/vs/<pair>` comparison pages (already confirmed passing the internal-link bar — body-depth not separately verified). Low-priority watch list, not urgent.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: `joey jordison drum set` still the sole row, still the known-oscillator — watch but do not file unless CTR structurally breaks from the multi-month band.
+5. Band-field staleness / schema-gaps-on-prose / internal-linking depth / L2 umbrella #2211: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.

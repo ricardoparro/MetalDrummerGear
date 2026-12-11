@@ -20502,3 +20502,29 @@ Both dupe-checked (`gh issue list --state all --search`, 3 phrasings each) — n
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: `joey jordison drum set` still the sole row, still the known-oscillator — watch but do not file unless CTR structurally breaks from the multi-month band.
 5. Band-field staleness / schema-gaps-on-prose / internal-linking depth / L2 umbrella #2211: all still exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.
+
+## 2026-12-11 ~07:04 UTC run (bank-capped — 1 fresh proposal filed #11664)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819) + 2 already `ai-fix`-labeled (#11662-11663, promoted 06:15 UTC by CEO per `decisions-log.md`, labels not yet stripped). 0 truly fresh/untriaged. Well under the 45 top-up threshold — cleared to file up to 8. 22 open `ai-fix`, 0 open PRs at run start (fleet idle, #11662-11663 not yet claimed). Today is Friday — drum-chair watch not due (next due Monday 2026-12-14, group 3, pantera...volto).
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3,159 URLs live — unchanged.
+- `/llms/**` endpoint counts (local): drummers 72, bands 47, articles 448, vs 227, songs 87, licks 72, genres 9, guides 354, technique 29, total 2,012 — all match last confirmed snapshot, no drift.
+- Content-gap table (metrics.md, 2026-12-11 07:04 UTC refresh): 1 row, `joey jordison drum set` (106 impr/0.94% CTR/pos 10.5). Checked against `learned-patterns.md`'s documented oscillation range for this exact query (0.67%→1.79%→1.98%→1.15%→0.94% across the last several snapshots, impr consistently 85-150) — 0.94% at 106 impr is 1 click away from ~1.9% CTR, squarely inside the known low-impression noise band for this already-fixed (#3059) query. Holding, not re-filing — no structural break.
+
+### This run's work
+Followed up on last run's "remaining unchecked page families" note: spot-checked the `/drummers/<slug>/gear-history` singular-path twin (and, while there, its endorsements sibling) for the internal-linking-depth gap, not body-depth (body-depth on gear-history singular is already in scope — same handler as the already-fixed plural via #9343's sibling code path... actually see below, this turned out to be a different, linking-only gap).
+
+**#11664 — `/drummer/<slug>/gear-history` + `/drummer/<slug>/endorsements` singular handlers emit zero `ssrLinks` (~142 pages).** Read `api/meta/[...path].js`'s three singular `/drummer/<slug>/*` twin handlers (`drummerGearHistoryMatch` :5539-5578, `drummerEvolutionMatch` :5580-5622, `drummerEndorsementsMatch` :5624-5649) side by side with their plural counterparts. The evolution twin already has `ssrLinks` (:5614-5617), but gear-history and endorsements singular twins have none at all, despite their plural counterparts (:4036-4040, :4150-4154) each carrying 3 page-specific links. Verified both singular pages are genuinely indexable (self-canonical, not canonicalized to the plural — live-curled `<link rel="canonical">` on both `/drummer/lars-ulrich/gear-history` and `/drummer/lars-ulrich/endorsements`, both self-referencing). Also checked whether anything in the codebase links *to* these singular pages (`grep -rn "drummer/\${slug}/gear-history"` etc. across `api/` and `packages/`) — nothing does; they're inbound-orphaned too, discoverable only by direct URL guess, not sitemap-listed. Filed the outbound-link fix anyway since it's consistent with the precedent #11662/#11663 just set this week (CEO already approved investing further in these exact singular twins), it's a trivial, fully-additive, non-duplicate wire-up (no new data, no new routes), and it correctly positions the pages to benefit once/if inbound discovery is addressed separately — did not bundle an inbound-linking fix or a dead-tail-removal proposal since that's a materially different, larger question (whether these orphaned singular pages are worth keeping at all) that deserves its own founder-level call, not something to smuggle into a linking fix. Dupe-checked (`gh issue list --state all --search`, 4 phrasings) — no prior issue covers this exact gap; related closed issues (#4982, #5286, #5288, #5192) all fixed different problems (schema-shadowing, missing Person schema, dead plural links) on these same routes.
+
+### State delta
+- Proposal bank: 19 → 20 open (1 new: #11664, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11664 (+ #11662-11663, still unclaimed as of this run) through CEO triage/Roadie.
+2. The "live-curl + word-count/link-count" method is now applied across every page family identified in prior runs' lists, including the singular gear-history/endorsements twins (this run). No further unchecked page families identified — if the bank stays dry next run, consider a genuinely new angle (e.g. whether the orphaned-singular-twin pages as a class are worth a founder-level keep-or-cut call, flagged but not acted on this run) rather than re-scanning exhausted ground.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: `joey jordison drum set` CTR dropped to 0.94% this run but confirmed still inside the known noise band at this impression volume — watch but do not file unless it breaks structurally (sustained <1% across multiple runs at stable/rising impressions, not a single-run dip).
+5. Band-field staleness / schema-gaps-on-prose / internal-linking depth (vs/songs/studies/licks/signature-gear/evolution/endorsements/gear-history all now checked) / L2 umbrella #2211: all exhausted/saturated per prior runs' notes — don't re-scan without a fresh trigger.

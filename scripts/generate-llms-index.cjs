@@ -162,6 +162,47 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
   }
 }
 
+// Signature Gear Spotlight — markdown mirrors of the /drummers/<slug>/signature/<gearSlug>
+// pages (Issue #11671). Discovered from the generated files on disk (written by
+// generate-llms-signature-gear.cjs, which runs before this generator) rather than
+// re-parsing signatureGear.js, the same way the Articles section above picks up
+// orphan files it didn't itself produce.
+const signatureGearDir = path.join(__dirname, '../public/llms/signature-gear');
+let signatureGearList = [];
+if (fs.existsSync(signatureGearDir)) {
+  signatureGearList = fs.readdirSync(signatureGearDir)
+    .filter((f) => f.endsWith('.md'))
+    .sort()
+    .map((file) => {
+      const slug = file.replace(/\.md$/, '');
+      const content = fs.readFileSync(path.join(signatureGearDir, file), 'utf-8');
+      const titleMatch = content.match(/^#\s+(.+)$/m);
+      const drummerMatch = content.match(/\*\*Drummer:\*\*\s*(.+)/);
+      return {
+        slug,
+        title: titleMatch ? titleMatch[1].trim() : titleCaseSlug(slug),
+        drummer: drummerMatch ? drummerMatch[1].trim() : '—',
+      };
+    });
+}
+
+if (signatureGearList.length > 0) {
+  output += `
+---
+
+## Signature Gear Spotlight (${signatureGearList.length} total)
+
+Dedicated specs/story/FAQ pages for individual iconic signature gear pieces — a different,
+more structured content type than the Articles above.
+
+| Gear | Drummer | Markdown |
+|------|---------|----------|
+`;
+  for (const g of signatureGearList) {
+    output += `| ${g.title} | ${g.drummer} | [Markdown](https://metalforge.io/llms/signature-gear/${g.slug}.md) |\n`;
+  }
+}
+
 // Drum Kit Comparisons (per-pair) — summary derived from drummerComparisons.js, not hand-listed (#4298)
 if (comparisonCount > 0) {
   output += `

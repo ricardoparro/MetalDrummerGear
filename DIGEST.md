@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-11 08:15 UTC · Window: last 12h*
+*Generated 2026-12-11 19:10 UTC · Window: last 12h*
 
 ---
 
@@ -8,23 +8,23 @@
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **20** |
-| Open `seo-proposal` issues | 18 |
+| Open `ai-fix` issues | **21** |
+| Open `seo-proposal` issues | 20 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **2** |
-| Issues closed in window | 2 |
-| Commits to `main` in window | 7 |
+| Open PRs | 1 |
+| PRs merged in window | **3** |
+| Issues closed in window | 3 |
+| Commits to `main` in window | 8 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **843** |
-| Sessions | 911 |
-| Page views | 1,136 |
-| Engagement rate | 43.91% |
+| Active users | **890** |
+| Sessions | 964 |
+| Page views | 1,228 |
+| Engagement rate | 43.46% |
 | GSC impressions | 23,933 |
 | GSC clicks | 373 |
 | GSC CTR | 1.56% |
@@ -36,10 +36,10 @@
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,869 |
-| Est. ad revenue / mo | **~€14.61** |
-| Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (68× current) |
+| Est. pageviews / mo | ~5,263 |
+| Est. ad revenue / mo | **~€15.79** |
+| Progress to €1000/mo | 1.6% |
+| Pageviews/mo needed for €1000 | ~333,333 (63× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -72,21 +72,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 44 | 44 | 0 |
-| Verify YouTube Videos | 7 | 4 | 3 |
+| PR Merger | 50 | 50 | 0 |
+| Verify YouTube Videos | 7 | 3 | 3 |
 | Check Vercel Bot Rewrites | 6 | 3 | 3 |
-| Check Video SEO | 6 | 0 | 6 |
 | Verify API Modules | 6 | 3 | 3 |
+| Roadie (Watcher + Implementer) | 5 | 5 | 0 |
+| Check Video SEO | 5 | 0 | 5 |
 | Health Check | 4 | 4 | 0 |
+| Daily Digest | 2 | 1 | 0 |
+| Check llms freshness | 2 | 0 | 1 |
+| Verify Data Modules | 2 | 1 | 0 |
+| Check Sitemap Drift | 2 | 1 | 0 |
+| Loop Watchdog | 2 | 2 | 0 |
 | SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Roadie Night Fleet | 2 | 2 | 0 |
-| Daily Digest | 1 | 0 | 0 |
-| Check llms freshness | 1 | 0 | 1 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
-| Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| Perf Budget Gate | 1 | 0 | 0 |
+| Roadie Night Fleet | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -97,20 +99,21 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-11 00:22 (state-confirm — anti-noise hold)
 - 2026-12-11 06:15 — Promoted 2 depth proposals
 
-## 📦 Shipped to main (2)
+## 📦 Shipped to main (3)
 
+- #11669 fix: #11664 SEO: /drummer/<slug>/gear-history + /drummer/<slug>/endorsements singular twins emit zero ssrLinks (~142 pages)
 - #11666 fix: #11663 SEO: /drummers/<slug>/endorsements (71 pages) render single-answer FAQ shell — ENDORSEMENT_TIMELINE narrative never reaches bot-facing body
 - #11665 fix: #11662 SEO: /drummers/<slug>/evolution (72 pages) + /drummer/<slug>/evolution (singular) render FAQ-only shell — era narrative never reaches bot-facing body
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 349h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 908h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3217h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3313h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3490h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 360h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 918h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3228h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3324h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3501h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

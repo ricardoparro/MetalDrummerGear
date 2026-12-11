@@ -1856,17 +1856,21 @@ function getFiltersFromURL() {
   };
 }
 
+function drummerDirectoryURL(filters) {
+  const params = new URLSearchParams();
+  for (const key of ['search', 'genre', 'brand', 'era', 'sort']) {
+    if (filters[key]) params.set(key, filters[key]);
+  }
+  if (new URLSearchParams(window.location.search).has('ci_test')) params.set('ci_test','true');
+  return params.size ? `/drummers?${params}` : '/drummers';
+}
+
 function updateFiltersURL(filters) {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return;
-  const params = new URLSearchParams();
-  if (filters.search) params.set('search', filters.search);
-  if (filters.genre) params.set('genre', filters.genre);
-  if (filters.brand) params.set('brand', filters.brand);
-  if (filters.era) params.set('era', filters.era);
-  if (filters.sort) params.set('sort', filters.sort);
-  const queryString = params.toString();
-  const newPath = queryString ? `/drummers?${queryString}` : '/';
-  window.history.pushState({}, '', newPath);
+  const url = drummerDirectoryURL(filters);
+  // A change in the directory should not add a history entry for every key.
+  if (isDrummersPage()) window.history.replaceState({}, '', url);
+  else window.history.pushState({}, '', url);
 }
 
 // Helper to get/set sort preference in localStorage
@@ -2103,7 +2107,7 @@ function QuotesSection({ quotes, drummerName, theme }) {
         accessibilityRole="button"
         accessibilityLabel={`${isExpanded ? 'Collapse' : 'Expand'} notable quotes section`}
       >
-        <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header">
+        <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header" aria-level={2}>
           Notable Quotes
         </Text>
         <Text style={[styles.quotesExpandIcon, { color: theme.secondaryText }]}>
@@ -2157,7 +2161,7 @@ function BandLinksSection({ bandLinks, bandName, theme }) {
     >
       <Text 
         style={[styles.sectionTitle, { color: theme.text }]} 
-        accessibilityRole="header"
+        accessibilityRole="header" aria-level={2}
       >
         Bands
       </Text>
@@ -6632,7 +6636,7 @@ function DrummerNewsSection({ drummer, theme }) {
   
   return (
     <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
         📰 Latest News
       </Text>
       <Text style={[styles.newsSectionDescription, { color: theme.secondaryText }]}>
@@ -6793,7 +6797,7 @@ function KitCostCalculator({ drummer, theme }) {
 
   return (
     <View style={[styles.section, styles.calculatorSection, { backgroundColor: theme.card, borderColor: theme.border }]}>
-      <Text style={[styles.sectionTitle, styles.calculatorTitle, { color: theme.text }]} accessibilityRole="header">
+      <Text style={[styles.sectionTitle, styles.calculatorTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
         Kit Cost Calculator
       </Text>
       <Text style={[styles.calculatorSubtitle, { color: theme.secondaryText }]}>
@@ -6941,7 +6945,7 @@ function AffordableAlternativesSection({ drummer, allDrummers, theme, onSelectDr
         accessibilityLabel={`${isExpanded ? 'Collapse' : 'Expand'} affordable alternatives section`}
       >
         <View>
-          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header" aria-level={2}>
             💰 Affordable Alternatives
           </Text>
           <Text style={[styles.affordableAlternativesSubtitle, { color: theme.secondaryText }]}>
@@ -7037,7 +7041,7 @@ function GearTimeline({ timeline, drummerName, theme }) {
         accessibilityState={{ expanded: isExpanded }}
       >
         <View style={styles.timelineTitleRow}>
-          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 0 }]} accessibilityRole="header" aria-level={2}>
             ⏱️ Gear Timeline
           </Text>
           <View style={[styles.timelineBadge, { backgroundColor: theme.accent || theme.primary }]}>
@@ -7371,7 +7375,7 @@ function SimilarDrummersSection({ drummer, allDrummers, theme, onSelectDrummer }
   
   return (
     <View style={[styles.section, styles.similarDrummersSection, { backgroundColor: theme.card, borderColor: theme.border }]}>
-      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
         Similar Drummers You Might Like
       </Text>
       
@@ -7566,7 +7570,7 @@ function DrummerComparisonsCTA({ drummerSlug, drummerName, allDrummers, theme })
   
   return (
     <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+      <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
         ⚔️ Drummer Showdowns
       </Text>
       <Text style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 16 }}>
@@ -7711,8 +7715,8 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
     // <420px (iPhone SE / small Android): smaller font + tighter padding, and
     // let labels wrap so a long label can't force horizontal overflow.
     const isSmall = width > 0 && width < 420;
-    const cellPad = isSmall ? '5px 6px' : isMobile ? '6px 8px' : '8px 12px';
-    const fontSize = isSmall ? 12 : isMobile ? 13 : 15;
+    const cellPad = isMobile ? '9px 4px' : '9px 12px';
+    const fontSize = isSmall ? 14 : 16;
     return (
       <div
         itemScope
@@ -7722,7 +7726,9 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
           backgroundColor: theme.card,
           border: `1px solid ${theme.border}`,
           borderRadius: 12,
-          padding: isMobile ? 12 : 16,
+          padding: 16,
+          fontFamily: '-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif',
+          lineHeight: 1.45,
           marginBottom: 16,
           overflow: 'hidden',
         }}
@@ -7732,7 +7738,8 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
         <h2
           style={{
             color: theme.text,
-            fontSize: isMobile ? 16 : 18,
+            fontSize: isMobile ? 21 : 23,
+            lineHeight: 1.25,
             fontWeight: 700,
             margin: 0,
             marginBottom: 10,
@@ -7756,15 +7763,15 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
                       color: theme.secondaryText,
                       padding: cellPad,
                       verticalAlign: 'top',
-                      width: isMobile ? '42%' : '32%',
-                      whiteSpace: isSmall ? 'normal' : 'nowrap',
+                      width: isMobile ? '36%' : '32%',
+                      overflowWrap: 'anywhere',
                     }}
                   >
                     {row.label}
                   </th>
                   <td
                     {...(row.itemProp ? { itemProp: row.itemProp } : {})}
-                    style={{ color: theme.text, padding: cellPad, verticalAlign: 'top' }}
+                    style={{ color: theme.text, padding: cellPad, verticalAlign: 'top', overflowWrap: 'anywhere' }}
                   >
                     {row.bandSlug ? (
                       <a
@@ -7792,7 +7799,7 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
   // Native fallback — no semantic <table> available, use a View-based layout
   return (
     <View style={[styles.quickFactsCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
-      <Text style={[styles.quickFactsTitle, { color: theme.text }]} accessibilityRole="header">
+      <Text style={[styles.quickFactsTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
         Quick Facts: {drummer.name}
       </Text>
       {rows.map((row) => (
@@ -7924,12 +7931,9 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
 
   return (
     <View style={styles.drummerDetailWrapper}>
-      {/* Share buttons - positioned outside scroll for proper sticky/fixed behavior */}
-      <ProfileShareButtons drummer={drummer} theme={theme} />
-      
-      <ScrollView 
-        style={[styles.detailContainer, !isMobile && styles.detailContainerWithSideRail]} 
-        contentContainerStyle={[styles.detailContent, isMobile && styles.detailContentMobile]}
+      <ScrollView
+        style={styles.detailContainer}
+        contentContainerStyle={[styles.detailContent, styles.artistPage]}
       >
         <SEOHead drummer={drummer} />
         <TouchableOpacity
@@ -7938,24 +7942,21 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
           accessibilityRole="button"
           accessibilityLabel="Go back to drummer list"
         >
-          <Text style={[styles.backButtonText, { color: theme.text }]}>Back to List</Text>
+          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to List</Text>
         </TouchableOpacity>
-
-        {/* Quick Facts box — citation-friendly structured data, first text content (Issue #872) */}
-        <DrummerQuickFacts drummer={drummer} theme={theme} isMobile={isMobile} />
 
         <View style={styles.detailHeader}>
           <ImageWithFallback
             source={{ uri: drummer.image }}
-            style={styles.detailImage}
+            style={[styles.detailImage, isMobile && { width: 96, height: 96, marginRight: 12 }]}
             accessibilityLabel={getExtendedBio(drummerSlug)?.imageAlt || `Photo of ${drummer.name}`}
             priority={true}
-            width={120}
-            height={120}
+            width={isMobile ? 96 : 120}
+            height={isMobile ? 96 : 120}
             imageContext="detail"
           />
           <View style={styles.detailHeaderText}>
-            <Text style={[styles.detailName, { color: theme.text }]} accessibilityRole="header">{drummer.name}</Text>
+            <Text style={[styles.detailName, { color: theme.text, fontSize: isMobile ? 22 : 24 }]} accessibilityRole="header" aria-level={1}>{drummer.name}</Text>
             {/* Keyworded sub-heading (Issue #1161) — carries GSC-proven "drum kit/set/setup"
                 head term on-page without disturbing the entity-anchor name H1 above. */}
             <Text style={[styles.detailTagline, { color: theme.secondaryText }]} accessibilityRole="header" aria-level={2}>
@@ -7971,19 +7972,23 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
                 }}
                 style={{ textDecoration: 'none' }}
               >
-                <Text style={[styles.detailBand, { color: theme.primary }]}>{drummer.band}</Text>
+                <Text style={[styles.detailBand, { color: theme.artistLink }]}>{drummer.band}</Text>
               </a>
             ) : (
               <Text style={[styles.detailBand, { color: theme.secondaryText }]}>{drummer.band}</Text>
             )}
-            <GenreTags genres={drummer.genres} size="large" />
+            <Text style={[styles.drummerGenre, { color: theme.artistGenre }]}>
+              {drummer.genres?.join(' / ') || drummer.genre}
+            </Text>
             <Text style={[styles.detailMeta, { color: theme.secondaryText }]}>{drummer.country}</Text>
           </View>
         </View>
 
+        <DrummerQuickFacts drummer={drummer} theme={theme} isMobile={isMobile} />
+
       <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">Biography</Text>
-        <Text style={[styles.bioText, { color: theme.secondaryText }]}>{drummer.bio}</Text>
+        <Text style={[styles.sectionTitle, { color: theme.text, fontSize: isMobile ? 21 : 23 }]} accessibilityRole="header" aria-level={2}>Biography</Text>
+        <Text style={[styles.bioText, { color: theme.secondaryText, fontSize: 16, lineHeight: 23 }]}>{drummer.bio}</Text>
         {hasBio && (
           Platform.OS === 'web' ? (
             <a
@@ -8013,6 +8018,8 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
           )
         )}
       </View>
+
+      <ProfileShareButtons drummer={drummer} theme={theme} />
 
       <QuotesSection quotes={drummer.quotes} drummerName={drummer.name} theme={theme} />
 
@@ -8182,7 +8189,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       {/* Techniques chips - Issue #4768: link to technique pages this drummer masters */}
       {drummerTechniques.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">Techniques</Text>
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>Techniques</Text>
           <View style={[styles.flexRowWrap, styles.gap2]}>
             {drummerTechniques.map((technique) => {
               const techniqueUrl = `/techniques/${technique.slug}`;
@@ -8237,7 +8244,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       {/* Kit Overview prose section — LLM head-term citation (Issue #2212) */}
       {drummer.kitOverview && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             Complete Drum Kit Overview
           </Text>
           <Text style={[styles.bioText, { color: theme.secondaryText }]}>{drummer.kitOverview}</Text>
@@ -8245,7 +8252,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       )}
 
       <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">Gear Setup</Text>
+        <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>Gear Setup</Text>
         {(() => {
           const kitCost = calculateKitCost(drummer.gear);
           return (
@@ -8555,7 +8562,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       {/* Kit Specifications — structured gear breakdown for SEO (Issue #1261) */}
       {drummer.kitSpecs && drummer.kitSpecs.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             {drummer.name} Drum Kit Specifications
           </Text>
           {drummer.kitSpecs.map((spec, idx) => (
@@ -8570,7 +8577,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       {/* Visible FAQ block — mirrors FAQPage schema for on-page SEO (Issue #1261) */}
       {drummer.faq && drummer.faq.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             Frequently Asked Questions
           </Text>
           {drummer.faq.map((item, idx) => (
@@ -8585,7 +8592,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       {/* Where to Buy gear section — targets commercial-intent queries (Issue #1327) */}
       {drummer.whereToBuy && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             {drummer.whereToBuy.heading}
           </Text>
           <Text style={[styles.gearContent, { color: theme.secondaryText, marginBottom: 16 }]}>
@@ -8621,7 +8628,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
 
       {drummer.photos && drummer.photos.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">Photo Gallery</Text>
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>Photo Gallery</Text>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.gallery}>
             {drummer.photos.map((photo, index) => (
               <LazyGalleryImage
@@ -8639,7 +8646,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
 
       {drummer.endorsements && drummer.endorsements.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.accent }]} accessibilityRole="header">Endorsements</Text>
+          <Text style={[styles.sectionTitle, { color: theme.accent }]} accessibilityRole="header" aria-level={2}>Endorsements</Text>
           <View style={styles.endorsements}>
             {drummer.endorsements.map((endorsement, index) => (
               <TouchableOpacity
@@ -8658,7 +8665,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
 
       {drummer.videos && drummer.videos.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">Drum Cam Videos</Text>
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>Drum Cam Videos</Text>
           <View style={styles.videosContainer}>
             {drummer.videos.map((video, index) => (
               <VideoCard key={index} video={video} theme={theme} />
@@ -8703,7 +8710,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       <View ref={articlesVisRef} />
       {relatedArticles.length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             Gear Deep Dives &amp; Articles
           </Text>
           {/* Issue #3829: long lists (up to 17 articles) scroll within a capped
@@ -8779,7 +8786,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
           top-ranked brand or reach list. */}
       {getDrummerStudyLinks(drummerSlug).length > 0 && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
+          <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             Featured in MetalForge Studies
           </Text>
           {getDrummerStudyLinks(drummerSlug).map((link) => (
@@ -9016,8 +9023,7 @@ function GearComparisonRow({ label, items, theme }) {
 }
 
 // Profile share buttons for drummer pages
-// Desktop: Side rail (left side, sticky)
-// Mobile: Floating bottom bar
+// Inline actions leave the kit and portrait unobstructed on small screens.
 function ProfileShareButtons({ drummer, theme }) {
   const [copied, setCopied] = useState(false);
   const [toastVisible, setToastVisible] = useState(false);
@@ -9115,80 +9121,46 @@ function ProfileShareButtons({ drummer, theme }) {
     );
   };
 
-  // Mobile: Floating bottom bar with native share support
-  if (isMobile) {
-    return (
-      <>
-        <Toast />
-        <View style={[styles.shareFloatingBar, { backgroundColor: theme.card, borderTopColor: theme.border }]}>
-          <Text style={[styles.shareFloatingLabel, { color: theme.secondaryText }]}>Share</Text>
-          <View style={styles.shareFloatingButtons}>
-            {canNativeShare ? (
-              <TouchableOpacity
-                onPress={handleNativeShare}
-                style={[styles.shareFloatingButton, styles.shareFloatingButtonNative]}
-                accessibilityLabel="Share this profile"
-              >
-                <Text style={styles.shareFloatingIcon}>📤</Text>
-              </TouchableOpacity>
-            ) : (
-              <>
-                <TouchableOpacity
-                  onPress={handleTwitterShare}
-                  style={[styles.shareFloatingButton, styles.shareFloatingButtonTwitter]}
-                  accessibilityLabel="Share on Twitter/X"
-                >
-                  <Text style={styles.shareFloatingIcon}>𝕏</Text>
-                </TouchableOpacity>
-                <TouchableOpacity
-                  onPress={handleFacebookShare}
-                  style={[styles.shareFloatingButton, styles.shareFloatingButtonFacebook]}
-                  accessibilityLabel="Share on Facebook"
-                >
-                  <Text style={styles.shareFloatingIcon}>f</Text>
-                </TouchableOpacity>
-              </>
-            )}
-            <TouchableOpacity
-              onPress={handleCopyLink}
-              style={[styles.shareFloatingButton, styles.shareFloatingButtonCopy, { borderColor: theme.border }]}
-              accessibilityLabel="Copy link to clipboard"
-            >
-              <Text style={styles.shareFloatingIcon}>{copied ? '✓' : '🔗'}</Text>
-            </TouchableOpacity>
-          </View>
-        </View>
-      </>
-    );
-  }
-
-  // Desktop: Side rail (sticky, left side of content)
   return (
     <>
       <Toast />
-      <View style={[styles.shareSideRail, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        <Text style={[styles.shareSideRailLabel, { color: theme.secondaryText }]}>Share</Text>
-        <TouchableOpacity
-          onPress={handleTwitterShare}
-          style={[styles.shareSideRailButton, styles.shareSideRailButtonTwitter]}
-          accessibilityLabel="Share on Twitter/X"
-        >
-          <Text style={styles.shareSideRailIcon}>𝕏</Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          onPress={handleFacebookShare}
-          style={[styles.shareSideRailButton, styles.shareSideRailButtonFacebook]}
-          accessibilityLabel="Share on Facebook"
-        >
-          <Text style={styles.shareSideRailIcon}>f</Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          onPress={handleCopyLink}
-          style={[styles.shareSideRailButton, styles.shareSideRailButtonCopy, { borderColor: theme.border }]}
-          accessibilityLabel="Copy link to clipboard"
-        >
-          <Text style={styles.shareSideRailIcon}>{copied ? '✓' : '🔗'}</Text>
-        </TouchableOpacity>
+      <View style={[styles.shareInlineBar, { backgroundColor: theme.card, borderColor: theme.border }]}>
+        <Text style={[styles.shareInlineLabel, { color: theme.secondaryText }]}>Share</Text>
+        <View style={styles.shareInlineButtons}>
+          {isMobile && canNativeShare ? (
+            <TouchableOpacity
+              onPress={handleNativeShare}
+              style={[styles.shareInlineButton, styles.shareInlineButtonNative]}
+              accessibilityLabel="Share this profile"
+            >
+              <Text style={styles.shareInlineIcon}>📤</Text>
+            </TouchableOpacity>
+          ) : (
+            <>
+              <TouchableOpacity
+                onPress={handleTwitterShare}
+                style={[styles.shareInlineButton, styles.shareInlineButtonTwitter]}
+                accessibilityLabel="Share on Twitter/X"
+              >
+                <Text style={styles.shareInlineIcon}>𝕏</Text>
+              </TouchableOpacity>
+              <TouchableOpacity
+                onPress={handleFacebookShare}
+                style={[styles.shareInlineButton, styles.shareInlineButtonFacebook]}
+                accessibilityLabel="Share on Facebook"
+              >
+                <Text style={styles.shareInlineIcon}>f</Text>
+              </TouchableOpacity>
+            </>
+          )}
+          <TouchableOpacity
+            onPress={handleCopyLink}
+            style={[styles.shareInlineButton, styles.shareInlineButtonCopy, { borderColor: theme.border }]}
+            accessibilityLabel="Copy link to clipboard"
+          >
+            <Text style={styles.shareInlineIcon}>{copied ? '✓' : '🔗'}</Text>
+          </TouchableOpacity>
+        </View>
       </View>
     </>
   );
@@ -20510,6 +20482,53 @@ function StartHereCTAs({ theme, onNavigateToQuiz, onNavigateToCompare, onNavigat
 }
 
 // DrummersPage - Dedicated page for browsing all drummers with filters (Issue #497)
+// Web controls mirror the guitar directory. Native keeps the existing FilterBar.
+function DrummerDirectoryFilters({ theme, isMobile, filters, onFilterChange, sortBy, onSortChange }) {
+  const [expanded, setExpanded] = useState(false);
+  const pill = {
+    background: theme.card, color: theme.text, border: `1px solid ${theme.border}`,
+    padding: '5px 11px', borderRadius: 24, minHeight: isMobile ? 34 : 30,
+    font: 'inherit', cursor: 'pointer',
+  };
+  const group = { display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 8 };
+  return (
+    <div style={{ color: theme.secondaryText, fontSize: 13, fontWeight: 500 }}>
+      {isMobile && <button aria-expanded={expanded} aria-controls="drummer-controls"
+        style={{ ...pill, padding: '8px 12px', borderRadius: 8, fontSize: 14, minHeight: 39 }}
+        onClick={() => setExpanded(!expanded)}>
+        {expanded ? 'Hide Filters ▲' : 'Show Filters ▼'}
+      </button>}
+      <div id="drummer-controls" hidden={isMobile && !expanded}
+        style={{ marginTop: isMobile ? 12 : 2 }}>
+        <div style={{ ...group, gap: 18 }}>
+          <label style={group}>Sort
+            <select value={sortBy} onChange={e => onSortChange(e.target.value)} style={pill}>
+              {FILTER_OPTIONS.sortOptions.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
+            </select>
+          </label>
+          <label style={group}>Brand
+            <select value={filters.brand} style={pill} onChange={e => onFilterChange({ ...filters, brand: e.target.value })}>
+              <option value="">All</option>
+              {FILTER_OPTIONS.brands.map(o => <option key={o.value} value={o.value}>{o.label}</option>)}
+            </select>
+          </label>
+        </div>
+        <div style={{ ...group, marginTop: 12 }} role="group" aria-label="Genre">
+          Genre
+          {FILTER_OPTIONS.genres.map(({ value, label }) => {
+            const active = filters.genre === value;
+            return <button key={value} aria-pressed={active}
+              style={{ ...pill, background: active ? '#c32121' : theme.background, color: active ? '#fff' : theme.text }}
+              onClick={() => onFilterChange({ ...filters, genre: active ? '' : value })}>
+              {label}
+            </button>;
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 function DrummersPage({
   theme,
   drummers,
@@ -20659,23 +20678,19 @@ function DrummersPage({
   }, [drummers, drummers.length, filteredDrummers, filteredDrummers.length, filters]);
 
   const handleClearAllFilters = () => {
-    onFilterChange({ search: '', genre: '', brand: '', era: '' });
+    onFilterChange({ search: '', genre: '', brand: '', era: '', sort: filters.sort });
     onSearchClear();
-    // Update URL to /drummers (no query params)
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
-      window.history.pushState({}, '', '/drummers');
-    }
   };
 
   const hasActiveFilters = filters.genre || filters.brand || searchValue;
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.artistPage]}>
         {/* Back to Home */}
         <TouchableOpacity
           onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
+          style={[styles.backButton, { marginBottom: 36, backgroundColor: theme.card, borderColor: theme.border }]}
           accessibilityRole="button"
           accessibilityLabel="Go back to home"
         >
@@ -20683,11 +20698,11 @@ function DrummersPage({
         </TouchableOpacity>
 
         {/* Page Header */}
-        <View style={styles.mb6}>
-          <Text style={[styles.quotesPageTitle, { color: theme.text }]} accessibilityRole="header">
+        <View style={{ marginBottom: 46 }}>
+          <Text style={{ fontSize: 32, fontWeight: '700', color: theme.text, lineHeight: 40 }} accessibilityRole="header" aria-level={1}>
             🥁 All Drummers
           </Text>
-          <Text style={[styles.quotesPageSubtitle, { color: theme.secondaryText }]}>
+          <Text style={{ fontSize: 16, marginTop: 10, lineHeight: 23, color: theme.secondaryText }}>
             Browse {drummers.length} legendary metal drummers. Filter by genre, brand, or search for your favorites.
           </Text>
         </View>
@@ -20698,7 +20713,8 @@ function DrummersPage({
             <Text style={[styles.searchIcon, { color: theme.secondaryText }]}>🔍</Text>
             <TextInput
               style={[styles.searchInput, { color: theme.text }]}
-              placeholder="Search drummers, bands..."
+              accessibilityLabel="Search drummers, bands or genres"
+              placeholder={width < 380 ? "Search drummers…" : "Search drummers, bands, genres…"}
               placeholderTextColor={theme.secondaryText}
               value={searchValue}
               onChangeText={onSearchChange}
@@ -20715,54 +20731,50 @@ function DrummersPage({
         </View>
 
         {/* Filter Bar */}
-        <FilterBar
-          filters={filters}
-          onFilterChange={(newFilters) => {
-            onFilterChange(newFilters);
-            // Update URL with new filters
-            if (Platform.OS === 'web' && typeof window !== 'undefined') {
-              const params = new URLSearchParams();
-              if (newFilters.genre) params.set('genre', newFilters.genre);
-              if (newFilters.brand) params.set('brand', newFilters.brand);
-              if (newFilters.search) params.set('search', newFilters.search);
-              if (newFilters.sort) params.set('sort', newFilters.sort);
-              const queryString = params.toString();
-              window.history.replaceState({}, '', queryString ? `/drummers?${queryString}` : '/drummers');
-            }
-          }}
-          totalCount={drummers.length}
-          filteredCount={filteredDrummers.length}
-          onClearAll={handleClearAllFilters}
-          theme={theme}
-          sortBy={sortBy}
-          onSortChange={onSortChange}
-        />
+        {Platform.OS === 'web' ? (
+          <DrummerDirectoryFilters {...{ theme, isMobile, filters, onFilterChange, sortBy, onSortChange }} />
+        ) : (
+          <FilterBar {...{ theme, filters, onFilterChange, sortBy, onSortChange }}
+            totalCount={drummers.length} filteredCount={filteredDrummers.length} onClearAll={handleClearAllFilters} />
+        )}
 
-        {/* Results count */}
-        <View style={styles.my4}>
-          <Text style={[styles.filterResultCount, { color: theme.secondaryText }]}>
-            {filteredDrummers.length === drummers.length 
-              ? `Showing ${drummers.length} drummers` 
-              : `Showing ${filteredDrummers.length} of ${drummers.length} drummers`}
-            {hasActiveFilters && (
-              <Text style={{ color: theme.error }}> • </Text>
-            )}
+        <View style={[styles.directoryCount, { marginTop: isMobile ? 8 : 16, marginBottom: isMobile ? 2 : 10 }]}>
+          <Text style={{ color: theme.secondaryText, fontSize: 14, lineHeight: 20 }} accessibilityLiveRegion="polite">
+            Showing {filteredDrummers.length} {filteredDrummers.length === 1 ? 'drummer' : 'drummers'}
           </Text>
+          {!!hasActiveFilters && (
+            <TouchableOpacity onPress={handleClearAllFilters} accessibilityRole="button">
+              <Text style={{ color: theme.text, textDecorationLine: 'underline' }}>Clear filters</Text>
+            </TouchableOpacity>
+          )}
+          {Platform.OS === 'web' && <a href="/tools/compare" style={{ marginLeft: 'auto', color: theme.artistLink, fontSize: 14, textDecoration: 'none' }}>
+            {width < 380 ? 'Compare →' : 'Compare drummers →'}
+          </a>}
         </View>
 
         {/* Drummer Grid */}
         {filteredDrummers.length > 0 ? (
-          <View style={[styles.gearFinderResultsGrid, isMobile && styles.gearFinderResultsGridMobile]}>
+          <View style={[styles.gearFinderResultsGrid, { rowGap: isMobile ? 28 : 24 }]}>
             {filteredDrummers.map((drummer) => (
               <TouchableOpacity
                 key={drummer.id}
-                onPress={() => onSelectDrummer(drummer.id)}
+                onPress={event => {
+                  // Real hrefs for crawlers and new tabs, preserve filters on normal navigation.
+                  if (Platform.OS === 'web') {
+                    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                    event.preventDefault();
+                  }
+                  onSelectDrummer(drummer.id);
+                }}
                 style={[
                   styles.card,
-                  isMobile ? { width: '100%' } : { width: '48%' },
+                  styles.artistCard,
+                  width < 380 && { padding: 12 },
+                  { width: isMobile ? '100%' : Platform.OS === 'web' ? 'calc(50% - 8px)' : '48%' },
                   { backgroundColor: theme.card, borderColor: theme.border }
                 ]}
-                accessibilityRole="button"
+                accessibilityRole="link"
+                href={`/drummer/${toSlug(drummer.name)}`}
                 accessibilityLabel={`View ${drummer.name}'s profile`}
               >
                 <View style={styles.cardContent}>
@@ -20778,7 +20790,7 @@ function DrummersPage({
                     <Text style={[styles.drummerName, { color: theme.text }]}>{drummer.name}</Text>
                     <Text style={[styles.drummerBand, { color: theme.secondaryText }]}>{drummer.band}</Text>
                     {drummer.genre && (
-                      <Text style={[styles.drummerGenre, { color: theme.accent }]}>{drummer.genre}</Text>
+                      <Text style={[styles.drummerGenre, { color: theme.artistGenre }]}>{drummer.genre}</Text>
                     )}
                   </View>
                 </View>
@@ -26017,6 +26029,7 @@ function AppContent() {
   // Handle sort changes - persist to localStorage and update URL
   const handleSortChange = useCallback((newSort) => {
     setSortBy(newSort);
+    setFilters(current => ({ ...current, sort: newSort }));
     saveSortPreference(newSort);
     // Update URL with sort param
     updateFiltersURL({ ...filters, sort: newSort });
@@ -26341,6 +26354,7 @@ function AppContent() {
         }
       } else if (drummerSlug && drummers.length > 0) {
         // Load drummer profile page
+        setShowDrummersPage(false);
         setShowBioPage(false);
         setBioSlug(null);
         const drummer = findDrummerBySlug(drummers, drummerSlug);
@@ -27380,6 +27394,7 @@ function AppContent() {
         setSelectedDrummerId(null);
         setSelectedGear(null);
       } else if (isGearComparisonToolPage()) {
+        setShowDrummersPage(false);
         // Gear Comparison Tool page (Issue #721) - /tools/compare
         setShowGearComparisonTool(true);
         setShowGearSearch(false);
@@ -28439,7 +28454,11 @@ function AppContent() {
         setSelectedDrummerId(null);
         setSelectedGear(null);
       } else if (isDrummersPage()) {
-        // Drummers page (Issue #497) - /drummers
+        // Restore the URL state when returning from a profile.
+        const params = getFiltersFromURL();
+        setFilters(params);
+        setSearchValue(params.search);
+        setSortBy(params.sort || getSortPreference());
         setShowDrummersPage(true);
         setShowToolsHub(false);
         setShowGearIndex(false);
@@ -28492,6 +28511,7 @@ function AppContent() {
         setSelectedGear(null);
       } else {
         // Back to home page
+        setShowDrummersPage(false);
         setShowDrumsticksHub(false);
         setShowDrumstickPage(false);
         setDrumstickPageSlug(null);
@@ -28721,12 +28741,14 @@ function AppContent() {
       }
       const data = await response.json();
       console.log('[DEBUG] Got data for:', data.name);
+      setShowDrummersPage(false);
       setSelectedDrummer(optimizeDrummerImages(data));
       setSelectedDrummerId(id);
       // Update URL to reflect the drummer profile
       if (!skipUrlUpdate && Platform.OS === 'web' && typeof window !== 'undefined') {
         const slug = toSlug(data.name);
-        window.history.pushState({}, '', `/drummer/${slug}`);
+        const testing = new URLSearchParams(window.location.search).has('ci_test');
+        window.history.pushState({}, '', `/drummer/${slug}${testing ? '?ci_test=true' : ''}`);
       }
     } catch (err) {
       console.error('[DEBUG] Error fetching drummer details:', err);
@@ -32217,7 +32239,11 @@ setShowList(false);
     }
     if (selectedDrummer) {
       console.log('[DEBUG] Rendering DrummerDetail for:', selectedDrummer.name);
-      return <DrummerDetail drummer={selectedDrummer} theme={theme} onBack={handleBack} onSelectGear={handleSelectGear} onCompareYourKit={handleCompareYourKit} allDrummers={drummers} onNavigateToBio={handleNavigateToBio} onNavigateToEvolution={(slug) => {
+      return <DrummerDetail drummer={selectedDrummer} theme={theme} onBack={() => {
+        if (Platform.OS !== 'web') return handleBack();
+        window.history.pushState({}, '', drummerDirectoryURL(filters));
+        window.dispatchEvent(new PopStateEvent('popstate'));
+      }} onSelectGear={handleSelectGear} onCompareYourKit={handleCompareYourKit} allDrummers={drummers} onNavigateToBio={handleNavigateToBio} onNavigateToEvolution={(slug) => {
         setShowDrummerEvolution(true);
         setEvolutionDrummerSlug(slug);
         setSelectedDrummer(null);
@@ -32284,7 +32310,11 @@ setShowList(false);
       {/* Sticky Global Header (Issue #1238) */}
       <StickyGlobalHeader
         searchValue={searchValue}
-        onSearchChange={handleSearchChange}
+        onSearchChange={selectedDrummer && Platform.OS === 'web' ? text => {
+          // Header searches from a profile open the directory at the typed query.
+          window.history.pushState({}, '', drummerDirectoryURL({ search: text }));
+          window.dispatchEvent(new PopStateEvent('popstate'));
+        } : handleSearchChange}
         onSearchClear={handleSearchClear}
         onNavigate={(path) => {
           if (Platform.OS === 'web' && typeof window !== 'undefined') {
@@ -32561,14 +32591,15 @@ const styles = StyleSheet.create({
     fontWeight: fontWeight.medium,
   },
   detailHeader: {
+    alignItems: 'center',
     flexDirection: 'row',
     marginBottom: spacing[5],      // 20px
   },
   detailImage: {
     width: 120,
     height: 120,
-    borderRadius: spacing[3],      // 12px
-    marginRight: spacing[5],       // 20px
+    borderRadius: 16,
+    marginRight: 16,
   },
   detailHeaderText: {
     flex: 1,
@@ -34546,87 +34577,47 @@ const styles = StyleSheet.create({
     fontWeight: fontWeight.semibold,
   },
   // Drummer detail wrapper for share button positioning
+  artistPage: {
+    width: '100%',
+    maxWidth: 1440,
+    alignSelf: 'center',
+  },
+  artistCard: {
+    marginBottom: 0,
+    borderRadius: 12,
+    minHeight: 96,
+    justifyContent: 'center',
+  },
+  directoryCount: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
   drummerDetailWrapper: {
     flex: 1,
     position: 'relative',
   },
-  detailContainerWithSideRail: {
-    marginRight: 70, // Make room for side rail on desktop (right side)
-  },
-  detailContentMobile: {
-    paddingBottom: 80, // Make room for floating bottom bar on mobile
-  },
-  // Desktop: Side rail share buttons (sticky, right side)
-  shareSideRail: {
-    position: Platform.OS === 'web' ? 'fixed' : 'absolute',
-    right: 20,
-    top: 120,
-    width: 50,
-    borderRadius: 25,
-    borderWidth: 1,
-    paddingVertical: 12,
-    paddingHorizontal: 8,
-    alignItems: 'center',
-    gap: 8,
-    zIndex: 100,
-    ...(Platform.OS === 'web' && { boxShadow: '0 2px 8px rgba(0, 0, 0, 0.15)' }),
-  },
-  shareSideRailLabel: {
-    fontSize: fontSize.xs,
-    fontWeight: fontWeight.semibold,
-    textTransform: 'uppercase',
-    letterSpacing: 0.5,
-    marginBottom: 4,
-  },
-  shareSideRailButton: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: 'transparent',
-  },
-  shareSideRailButtonTwitter: {
-    backgroundColor: '#000000',
-    borderColor: '#333333',
-  },
-  shareSideRailButtonFacebook: {
-    backgroundColor: '#1877F2',
-  },
-  shareSideRailButtonCopy: {
-    backgroundColor: 'transparent',
-  },
-  shareSideRailIcon: {
-    fontSize: fontSize.base,
-    color: '#ffffff',
-  },
-  // Mobile: Floating bottom bar share buttons
-  shareFloatingBar: {
-    position: Platform.OS === 'web' ? 'fixed' : 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
+  shareInlineBar: {
     flexDirection: 'row',
     alignItems: 'center',
-    justifyContent: 'center',
-    paddingVertical: 12,
-    paddingHorizontal: 20,
-    borderTopWidth: 1,
-    gap: 16,
-    zIndex: 100,
-    ...(Platform.OS === 'web' && { boxShadow: '0 -2px 8px rgba(0, 0, 0, 0.1)' }),
+    justifyContent: 'space-between',
+    paddingVertical: 8,
+    paddingHorizontal: 16,
+    borderWidth: 1,
+    borderRadius: 12,
+    marginBottom: 16,
   },
-  shareFloatingLabel: {
+  shareInlineLabel: {
     fontSize: fontSize.sm,
     fontWeight: fontWeight.semibold,
     marginRight: 8,
   },
-  shareFloatingButtons: {
+  shareInlineButtons: {
     flexDirection: 'row',
     gap: 12,
   },
-  shareFloatingButton: {
+  shareInlineButton: {
     width: 44,
     height: 44,
     borderRadius: 22,
@@ -34635,20 +34626,20 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: 'transparent',
   },
-  shareFloatingButtonTwitter: {
+  shareInlineButtonTwitter: {
     backgroundColor: '#000000',
     borderColor: '#333333',
   },
-  shareFloatingButtonFacebook: {
+  shareInlineButtonFacebook: {
     backgroundColor: '#1877F2',
   },
-  shareFloatingButtonCopy: {
+  shareInlineButtonCopy: {
     backgroundColor: 'transparent',
   },
-  shareFloatingButtonNative: {
+  shareInlineButtonNative: {
     backgroundColor: 'rgba(100, 100, 100, 0.2)',
   },
-  shareFloatingIcon: {
+  shareInlineIcon: {
     fontSize: fontSize.lg,
     color: '#ffffff',
   },

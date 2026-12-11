@@ -9,6 +9,8 @@ const THEME_STORAGE_KEY = 'metalforge-theme-preference';
 
 export const themes = {
   dark: {
+    artistGenre: colors.accent.gold,
+    artistLink: '#ff615d',
     // Backgrounds (using new deeper near-black palette)
     background: colors.bg.primary,           // #0a0a0a (was #121212)
     surface: colors.bg.secondary,            // #141414 (new)
@@ -49,6 +51,8 @@ export const themes = {
     shadowColor: '#000000',
   },
   light: {
+    artistGenre: '#826201',
+    artistLink: '#bf2222',
     // Backgrounds
     background: '#f5f5f5',
     surface: '#ffffff',

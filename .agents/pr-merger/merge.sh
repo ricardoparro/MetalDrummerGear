@@ -39,7 +39,10 @@ CI_POLL_SECS=10
 CI_POLL_MAX=60               # 10 min per BEHIND PR
 # Check-run NAMES (= the job `name:` in the workflow) that must be green before a
 # merge. Only listed here because GitHub has no required checks on main.
-GATE_CHECKS=("Bundle budget + homepage request graph")   # perf-budget.yml (#4410)
+GATE_CHECKS=(
+  "Bundle budget + homepage request graph"
+  "Check vercel.json bot-UA rewrites vs api/meta handlers" # Includes catalog, photo and canonical tests
+)
 GATE_GRACE_SECS=180          # a gate run may take a few seconds to appear on a fresh SHA
 GATE_STUCK_SECS=$((45 * 60)) # a gate still pending this long after the commit is treated as failed
 GATE_MARKER='<!-- pr-merger-gate -->'

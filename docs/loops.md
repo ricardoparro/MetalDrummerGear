@@ -48,15 +48,21 @@ or property is needed. The sitewide reports continue to cover the full drum arch
   for GSC lag. The entrance events are `instrument_select_drums` and
   `instrument_select_guitar`. They count homepage card clicks only.
   The 08:00 and 19:00 UTC Telegram summaries include guitar users, views,
-  Google impressions and clicks, and homepage selections for both instruments.
+  Google impressions and clicks, homepage selections, and the published count
+  from the live guitar directory. A failed count leaves the other metrics intact.
   Parentheses show changes against the prior week.
 - Each SEO run prepares a private runner file with a candidate from
-  `.agents/scripts/guitar-brief.mjs`. Low CTR on a documented profile takes
+  `.agents/scripts/guitar-brief.mjs`. The launch goal is 30 live profiles
+  by January 11, 2027. Until the catalog reaches 30, prioritize verified new
+  artists with search demand, then editorial leads. Try alternate candidates
+  when a model or reusable photo cannot be confirmed. From 30, low CTR takes
   priority, followed by matched artist demand, high-view profiles and editorial
   research leads. Missing data or a failed issue lookup pauses this lane.
   An empty, successful report can seed a new profile.
 - SEO verifies the primary source before filing a `[Guitar/slug]` proposal.
-  Allow at most one per rolling week and one open at a time, including holds.
+  Allow one proposal per UTC date, and one open at a time including holds.
+  At 30–59 entries also cap at three per rolling week, then one at 60+.
+  Closed proposals count too. These are limits, not guaranteed publications.
   The CEO reviews within the normal backlog cap. A promoted issue goes through
   the normal Roadie branch, PR, test and release path. The guitar exception
   covers one catalog entry. All other page freezes and newsletter rules stand.
@@ -75,7 +81,7 @@ or property is needed. The sitewide reports continue to cover the full drum arch
 | **CEO Agent** | `ceo-agent.yml` | every six hours `0 */6 * * *` | Triages proposals, **promotes `seo-proposal` → `ai-fix`** but only up to a **backlog cap of 80** (so work never outruns the implementer), closes zombies/duplicates, logs decisions. |
 | **Roadie** (day) | `roadie.yml` | `13 7-17/2` (08:00–18:00 Lisbon) + on `issue opened/reopened`; 3 workers, 2h cap | Drains the eligible issue queue, one branch + PR each (`roadie/issue-<n>`). Implements via `claude --print` against `.roadie/AGENT.md`. |
 | **Roadie Night Fleet** | `roadie-night-fleet.yml` | `0 19,23,3` = three 4h shifts covering **20:00–08:00 Lisbon**; 8 workers | Same drain as Roadie but parallel: each matrix worker takes a different issue (via `ROADIE_WORKER_OFFSET` + the `in-progress` label + a pre-PR dup guard). |
-| **PR Merger** | `pr-merger.yml` | `7,22,37,52 * * * *` (~15 min) + on `check_suite completed` | Squash-merges CLEAN/UNSTABLE PRs oldest-first **once the CI gate is green**: `main` has no required status checks, so a PR is CLEAN seconds after opening; the merger therefore waits for the check runs named in `merge.sh` `GATE_CHECKS` (today: perf-budget.yml's *Bundle budget + homepage request graph*) on the head SHA — pending → defer to next run, failed → HOLD the PR (one comment, linked issue gets `needs-human`). Added 2026-09-07 after discovering the gate had 1 success in ~830 runs because PRs were merged before it could start. **Reaps DIRTY `roadie/*` (and legacy `ralph/*`) branches** — closes them and clears the issue labels so Roadie re-implements from fresh `main`. |
+| **PR Merger** | `pr-merger.yml` | `7,22,37,52 * * * *` (~15 min) + on `check_suite completed` | Squash-merges CLEAN/UNSTABLE PRs oldest-first **once the CI gate is green**: `main` has no required status checks, so a PR is CLEAN seconds after opening; the merger therefore waits for the check runs named in `merge.sh` `GATE_CHECKS` (the performance budget and the crawler, canonical and guitar catalog tests when applicable) on the head SHA — pending → defer to next run, failed → HOLD the PR (one comment, linked issue gets `needs-human`). Added 2026-09-07 after discovering the gate had 1 success in ~830 runs because PRs were merged before it could start. **Reaps DIRTY `roadie/*` (and legacy `ralph/*`) branches** — closes them and clears the issue labels so Roadie re-implements from fresh `main`. |
 
 Day worker and night fleet partition the clock cleanly: **08:00–20:00 Lisbon =
 3-wide day, 20:00–08:00 = 8-wide night**, with no overlap (overlap would just

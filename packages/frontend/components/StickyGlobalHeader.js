@@ -18,7 +18,7 @@ const HEADER_HEIGHT = 52;
 export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchChange, onSearchClear, rightSlot }) {
   const { theme } = useTheme();
   const { width } = useWindowDimensions();
-  const isMobile = width < 860;
+  const isMobile = width <= 920;
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchExpanded, setSearchExpanded] = useState(false);
   const searchRef = useRef(null);
@@ -48,6 +48,7 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
     ...(Platform.OS === 'web' ? [{ label: 'Guitar', path: '/guitar' }] : []),
     { label: 'Gear', path: '/gear' },
     { label: 'Tools', path: '/tools' },
+    ...(Platform.OS === 'web' ? [{ label: 'Compare', path: '/tools/compare' }] : []),
   ];
 
   return (
@@ -55,7 +56,7 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
       style={[styles.container, { backgroundColor: theme.surface, borderBottomColor: theme.border }]}
       accessibilityRole="banner"
     >
-      <View style={styles.inner}>
+      <View style={[styles.inner, width < 376 && { paddingHorizontal: 8 }]}>
         {/* Logo */}
         <TouchableOpacity
           onPress={() => handleNavPress('/')}
@@ -150,6 +151,7 @@ export default function StickyGlobalHeader({ onNavigate, searchValue, onSearchCh
             >
               <Text style={[styles.iconText, { color: theme.secondaryText || colors.text.secondary }]}>{menuOpen ? '✕' : '☰'}</Text>
             </TouchableOpacity>
+            {!searchExpanded && rightSlot}
           </View>
         )}
       </View>

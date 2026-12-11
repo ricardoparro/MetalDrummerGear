@@ -153,7 +153,7 @@ export default function RelatedDrummersBlock({ drummer, allDrummers = [], theme,
 
   return (
     <View style={[styles.section, { backgroundColor: t.card, borderColor: t.border }]}>
-      <Text style={[styles.title, { color: t.text }]} accessibilityRole="header">
+      <Text style={[styles.title, { color: t.text }]} accessibilityRole="header" aria-level={2}>
         {title}
       </Text>
       <View style={styles.grid}>

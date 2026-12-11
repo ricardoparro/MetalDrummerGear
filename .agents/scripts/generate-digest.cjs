@@ -540,7 +540,27 @@ function buildMarkdown(gh, metrics, decisions) {
   return lines.join('\n');
 }
 
-function buildTelegramText(gh, metrics, fullUrl) {
+// Count published profiles from the public directory, excluding pending releases.
+async function liveGuitarCount(request = fetch) {
+  try {
+    const res = await request('https://metalforge.io/guitar', { signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return null;
+    const html = await res.text();
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      const list = JSON.parse(json)['@graph']?.find(n => n['@type'] === 'ItemList');
+      if (Array.isArray(list?.itemListElement)) {
+        const urls = list.itemListElement.map(item => item.url);
+        if (urls.every(url => /^https:\/\/metalforge\.io\/guitar\/[a-z0-9-]+$/.test(url)))
+          return new Set(urls).size;
+      }
+    }
+  } catch {
+    // Network or schema errors must never interrupt the rest of the report.
+  }
+  return null;
+}
+
+function buildTelegramText(gh, metrics, fullUrl, liveCount) {
   const ageHours = (iso) => Math.floor((now - new Date(iso)) / 3600000);
   const esc = (s) => String(s).replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
   const lines = [];
@@ -551,6 +571,12 @@ function buildTelegramText(gh, metrics, fullUrl) {
   lines.push(`• ai-fix open: <b>${gh.openAiFix.length}</b>`);
   lines.push(`• PRs open: ${gh.openPRs.length} · merged ${WINDOW_HOURS}h: <b>${gh.recentlyClosedPRs.length}</b>`);
   lines.push(`• Issues closed: ${gh.closedIssues.length}`);
+  if (Number.isInteger(liveCount)) {
+    const goal = liveCount < 30 ? ' / 30 · goal Jan 11, 2027' : '';
+    lines.push(`• Guitarists live: <b>${liveCount}</b>${goal}`);
+  } else if (liveCount === null) {
+    lines.push('• Live guitarist count unavailable');
+  }
   lines.push('');
 
   if (metrics.available && metrics.ga4Available) {
@@ -693,7 +719,7 @@ function postToTelegram(text) {
   });
 }
 
-module.exports = { parseMetricsMd, buildTelegramText };
+module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount };
 
 if (require.main === module) (async () => {
   process.stderr.write(`Generating digest for window ${sinceIso} → ${now.toISOString()}\n`);
@@ -719,7 +745,7 @@ if (require.main === module) (async () => {
   const repo = process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
   const branch = process.env.DIGEST_BRANCH || 'digest';
   const fullUrl = `https://github.com/${repo}/blob/${branch}/DIGEST.md`;
-  const telegramText = buildTelegramText(gh, metrics, fullUrl);
+  const telegramText = buildTelegramText(gh, metrics, fullUrl, await liveGuitarCount());
   await postToTelegram(telegramText);
 
   process.exit(0);

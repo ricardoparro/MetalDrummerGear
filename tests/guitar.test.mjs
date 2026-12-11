@@ -150,20 +150,49 @@ test('GA4 and GSC segment before ranking and compare disjoint weeks', async () =
   assert.equal(gsc.Guitar.top[0].path,'/guitar/jim-root');
   assert.match(reports.renderSegments(ga,gsc,ranges),/\| Guitar \| 12 \| 12 \| 9 \| 1 \| 1 \| 56 \|/);
   assert.match(reports.renderSegments(null,null,ranges),/\| Guitar \| — \| —/);
-  assert.match(guitarBrief(ga.Guitar,gsc.Guitar,[]),/jim-root-intent/);
+  const mature = Array(30).fill({slug:'jim-root'});
+  assert.match(guitarBrief(ga.Guitar,gsc.Guitar,[],Date.now(),mature),/jim-root-intent/);
 });
 
-test('guitar loop treats absent data, cold start, engagement, holds and duplicates separately', () => {
+test('launch prioritizes new artists and allows one proposal per UTC date, including closed issues', () => {
+  const now = Date.parse('2026-12-12T01:00Z');
   const start = {views:0,previous:0,users:0,clicks:0,impressions:0,top:[]};
-  const old = {title:'[Guitar/gus-g] profile',state:'CLOSED',createdAt:'2020-01-01'};
-  assert.match(guitarBrief(null,start,[]),/paused/);
-  assert.match(guitarBrief(start,start,[]),/Editorial seed/);
-  assert.match(guitarBrief(start,start,[{...old,state:'OPEN'}]),/paused/);
-  assert.match(guitarBrief(start,start,[{...old,createdAt:new Date().toISOString()}]),/Weekly/);
-  assert.doesNotMatch(guitarBrief(start,start,[old]),/gus-g/);
   const popular = {...start,top:[{path:'/guitar/jim-root',views:12}]};
-  assert.match(guitarBrief(popular,start,[]),/jim-root-depth/);
-  assert.match(guitarBrief(popular,{...start,top:[{query:'tosin abasi guitar'}]},[]),/tosin-abasi/);
+  const gap = {...start,top:[{path:'/guitar/jim-root',impressions:65,ctr:0,query:'tosin abasi guitar'}]};
+  const old = {title:'[Guitar/gus-g] profile',state:'CLOSED',createdAt:'2026-12-11T22:59Z'};
+  const run = (issues, ga=start, gsc=start) => guitarBrief(ga,gsc,issues,now,guitarists.slice(0,6));
+  assert.match(run([], null), /paused/);
+  assert.match(run([], start, null), /paused/);
+  assert.match(run([{...old,state:'OPEN'}]), /paused/);
+  assert.match(run([{...old,createdAt:'invalid'}]), /paused/);
+  assert.match(run([{...old,createdAt:'2026-12-12T00:00Z'}]), /Daily/);
+  assert.match(run([old], popular), /candidate \[Guitar\/synyster-gates\]/);
+  assert.match(run([old], popular, gap), /candidate \[Guitar\/tosin-abasi\]/);
+  assert.doesNotMatch(run([old]), /gus-g/);
+  const catalog = guitarists.slice(0,6);
+  for (let i=0; i<24; i++) {
+    const brief = guitarBrief(start,start,[],now,catalog);
+    const slug = brief.match(/candidate \[Guitar\/([a-z0-9-]+)\]/)?.[1];
+    assert.ok(slug && !catalog.some(g => g.slug === slug), brief);
+    catalog.push({slug});
+  }
+  const after = issues => guitarBrief(popular,gap,issues,now,catalog);
+  assert.match(after([old]), /jim-root-intent/);
+  assert.match(after([old,old,old]), /Weekly/);
+  assert.match(guitarBrief(popular,start,[],now,catalog), /jim-root-depth/);
+  assert.match(guitarBrief(start,start,[old],now,[...catalog,...catalog]), /Weekly/);
+  assert.match(guitarBrief(start,start,[old],now+7*86400000,[...catalog,...catalog]), /Editorial seed/);
+});
+
+test('digest counts published profiles only and tolerates a directory outage', async () => {
+  const {liveGuitarCount, buildTelegramText} = await import('../.agents/scripts/generate-digest.cjs');
+  const count = await liveGuitarCount(async () => new Response(renderGuitar()));
+  assert.equal(count, guitarists.length);
+  assert.equal(await liveGuitarCount(async () => new Response('offline', {status:503})), null);
+  assert.equal(await liveGuitarCount(async () => new Response('missing')), null);
+  const gh = {openAiFix:[], openPRs:[], recentlyClosedPRs:[], closedIssues:[]};
+  assert.match(buildTelegramText(gh, {}, '', 7), /Guitarists live: <b>7<\/b> \/ 30/);
+  assert.doesNotMatch(buildTelegramText(gh, {}, '', 30), /goal Jan/);
 });
 
 test('Telegram includes the guitar week, comparisons and both entrance counts without a live send', async () => {

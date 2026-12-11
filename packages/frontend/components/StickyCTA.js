@@ -345,7 +345,9 @@ export default function StickyCTA({ onNavigate, onShareResult }) {
   // Don't render on non-web or if no CTA for this page
   if (Platform.OS !== 'web') return null;
   if (!pageType || !ctaConfig) return null;
-  if (isDismissed() && !isVisible) return null;
+  // The mobile stack can exceed the 100px slide distance. A hidden CTA
+  // must not cover an artist card or remain keyboard-focusable.
+  if (!isVisible && !showFeedback) return null;
   
   // Mobile: FAB (Floating Action Button)
   if (isMobile) {

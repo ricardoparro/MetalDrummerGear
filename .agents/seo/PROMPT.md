@@ -17,6 +17,12 @@ that artist’s entry in `lib/guitar/portraits.js` plus attribution and two WebP
 `public/images/guitarists/` if missing. No bulk pages, automated
 homepage changes, URL changes, or newsletter expansion. Preserve all drum work.
 
+Target 30 guitarists live by January 11, 2027. Until 30 catalog entries,
+prioritize one verified NEW guitarist per UTC day. From 30 to 59 allow up to
+three proposals per rolling week, then one per rolling week. Keep the daily
+ceiling and one open guitar issue including holds. Count issues by creation,
+including closed issues. Never let a backlog justify skipping evidence.
+
 Read **Instrument performance** in `.agents/ceo/metrics.md` each run. Compare
 homepage, directory and drummer-profile GSC clicks to the prior week separately.
 Flag sustained declines in the decision log and investigate indexing before
@@ -28,8 +34,9 @@ If paused or absent, skip guitar proposals. Otherwise reserve one of the existin
 proposal slots for the candidate. Verify a manufacturer page or artist interview,
 read the existing catalog and check all open and closed issues. File one
 `seo-proposal,seo` issue with the exact bracketed title prefix only if verified,
-distinct, within the bank cap, and no open guitar issue or guitar proposal in
-the last seven days. Include the evidence URL, model variant, GA4 and GSC
+distinct, within the bank cap and eligible under the cadence and hold rules above.
+Use the selected candidate’s bracketed prefix if a fallback is needed.
+Include the evidence URL, model variant, GA4 and GSC
 numbers, concrete lesson idea and tests in .roadie/AGENT.md. Editorial seeds
 are launch hypotheses, never measured demand. Record the decision or a specific
 skip reason in the SEO plan. When leads run out, research a new primary-source

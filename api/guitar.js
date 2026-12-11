@@ -1,3 +1,4 @@
+import { portraits, portraitPath } from '../lib/guitar/portraits.js';
 import analytics from '../packages/frontend/scripts/ga-loader.cjs';
 import { guitarists, guitarMeta } from '../lib/guitar/catalog.js';
 
@@ -11,48 +12,93 @@ const specs = artist => [
   ['Pickups', artist.pickups], ['Bridge', artist.bridge],
 ];
 
-function directory() {
-  return `<section aria-label="Guitarists">
-    <div class="filters" hidden>
-      <input type="search" aria-label="Search guitarists, bands or gear" placeholder="Search a guitarist, band or pickup…">
-      <select aria-label="Filter by string count"><option value="">All strings</option>
-      ${[...new Set(guitarists.map(g => g.strings))].sort((a,b) => a-b).map(n =>
-        `<option value="${n}">${n} strings</option>`).join('')}</select>
+const artists = [...guitarists].sort((a, b) => a.name.localeCompare(b.name, 'en'));
+
+function portrait(g, large = false) {
+  const { x, y, zoom } = portraits[g.slug];
+  const size = large ? 120 : 60;
+  return `<span class="portrait" style="--x:-${x}%;--y:-${y}%;--zoom:${zoom * 100}%">
+    <img src="${portraitPath(g.slug, !large)}" alt="${escape(g.name)} performing live"
+      width="${size}" height="${size}" ${large ? 'fetchpriority="high"' : 'decoding="async"'}>
+  </span>`;
+}
+
+function card(g) {
+  const keywords = [g.model, g.pickups, g.focus, g.lesson, g.strings + ' strings', g.scale + '″'].join(' ');
+  return `<a class="card" href="${href(g)}" data-strings="${g.strings}" data-keywords="${escape(keywords)}">
+    ${portrait(g)}
+    <div><h2>${escape(g.name)}</h2>
+      <span class="band">${escape(g.band)}</span>
+      <em>${escape(portraits[g.slug].genre)}</em>
     </div>
-    <p role="status" hidden></p>
-    <div class="cards">${guitarists.map(g => `<a class="card" href="${href(g)}" data-strings="${g.strings}">
-      <span class="overline">${escape(g.band)}</span>
-      <h2>${escape(g.name)} <span aria-hidden="true">↗</span></h2>
-      <strong>${escape(g.model)}</strong>
-      <p>${g.strings} strings · ${g.scale}″ · ${escape(g.pickups)}</p>
-      <div class="tip">${escape(g.focus)} / ${escape(g.lesson)}</div>
-    </a>`).join('')}</div>
+  </a>`;
+}
+
+function credits(shown) {
+  return `<details id="photos"><summary>Photo credits</summary>
+    <p>Concert photos from Wikimedia Commons. Images are resized for the web and framed to fit. Each photo retains its original license.</p>
+    <ul>${shown.map(g => {
+      const { source, credit, license } = portraits[g.slug];
+      const terms = license ? `<a href="https://creativecommons.org/licenses/${license}/">CC ${license.replace('/', ' ').toUpperCase()}</a>`
+        : `<a href="${escape(source)}#Licensing">Attribution required</a>`;
+      return `<li><a href="${escape(source)}">${escape(g.name)}</a> · © ${escape(credit)} · ${terms}</li>`;
+    }).join('')}</ul></details>`;
+}
+
+function directory() {
+  const genres = [...new Set(artists.flatMap(g => portraits[g.slug].genre.split(' / ')))].sort();
+  const strings = [...new Set(artists.map(g => g.strings))].sort((a,b) => a-b);
+  return `<section aria-label="Guitarists">
+    <a class="back" href="/">← Back to Home</a>
+    <h1><span aria-hidden="true">🎸</span> All Guitarists</h1>
+    <p>Browse ${artists.length} metal guitarists. Filter by genre or strings, or search for a player, band or pickup.</p>
+    <div class="filters" hidden>
+      <label class="search"><span aria-hidden="true">🔍</span><input id="search" type="search" aria-label="Search guitarists, bands or gear" placeholder="Search guitarists, bands, gear…"></label>
+      <button id="toggle-filters" aria-controls="controls" aria-expanded="false">Show Filters</button>
+      <div class="controls" id="controls">
+        <label>Sort <select id="sort"><option value="az">A–Z (Name)</option><option value="za">Z–A (Name)</option><option value="band">Band</option></select></label>
+        <label>Strings <select id="strings" aria-label="Filter by string count"><option value="">All</option>${strings.map(n => `<option value="${n}">${n} strings</option>`).join('')}</select></label>
+        <div class="chips" role="group" aria-label="Genre"><span>Genre</span>
+          ${genres.map(genre => `<button type="button" aria-pressed="false">${escape(genre)}</button>`).join('')}
+        </div>
+      </div>
+    </div>
+    <div class="count"><span role="status">Showing ${artists.length} guitarists</span>
+      <button id="clear" hidden>Clear filters</button><a href="#compare">Compare guitars ↓</a></div>
+    <div class="cards">${artists.map(card).join('')}</div>
     </section>
-    <section id="compare"><h2>Compare guitars</h2>
-    <p>Longer scales increase string tension at the same tuning and gauge. Use the table to find a different feel or compare pickup layouts.</p>
+    <section class="panel" id="compare"><h2>Compare guitars</h2>
+    <p>Longer scales increase string tension at the same tuning and gauge. Compare signature models and pickup layouts side by side.</p>
     <div class="scroll" tabindex="0" role="region" aria-label="Signature guitar comparison">
-    <table><thead><tr><th scope="col">Artist</th>${specs(guitarists[0]).map(([k]) => `<th scope="col">${k}</th>`).join('')}</tr></thead>
-    <tbody>${guitarists.map(g => `<tr><th scope="row"><a href="${href(g)}">${escape(g.name)}</a></th>${specs(g).map(([,v]) => `<td>${escape(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>
-    </div></section>`;
+    <table><thead><tr><th scope="col">Artist</th>${specs(artists[0]).map(([k]) => `<th scope="col">${k}</th>`).join('')}</tr></thead>
+    <tbody>${artists.map(g => `<tr><th scope="row"><a href="${href(g)}">${escape(g.name)}</a></th>${specs(g).map(([,v]) => `<td>${escape(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>
+    </div></section>${credits(artists)}`;
 }
 
 function profile(g) {
-  const others = guitarists.filter(other => other !== g).sort((a,b) =>
-    Number(b.focus === g.focus) - Number(a.focus === g.focus));
+  const others = artists.filter(other => other !== g).sort((a,b) =>
+    Number(b.focus === g.focus) - Number(a.focus === g.focus)).slice(0,3);
   return `<article>
-    <section><span class="overline">Signature model</span><h2>${escape(g.model)}</h2>
-    <p>${escape(g.notes)}</p>
-    <dl>${specs(g).map(([k,v]) => `<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl>
-    <a href="${escape(g.source)}">Manufacturer specifications ↗</a></section>
-    <aside><span class="overline">${escape(g.focus)} / Practice drill</span>
-      <h2>${escape(g.lesson)}</h2><p>${escape(g.practice)}</p>
-      <a href="/bpm">Open the BPM tool →</a></aside>
+    <a class="back" href="/guitar">← Back to List</a>
+    <div class="identity">
+      ${portrait(g, true)}
+      <div><h1>${escape(g.name)}</h1>
+        <strong>${escape(g.model)}</strong>
+        <div class="band">${escape(g.band)}</div>
+        <em>${escape(portraits[g.slug].genre)}</em>
+      </div>
+    </div>
+    <section class="panel"><h2>Quick facts about ${escape(g.name)}’s guitar</h2>
+      <dl>${specs(g).map(([k,v]) => `<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl>
+      <a href="${escape(g.source)}">Manufacturer specifications ↗</a></section>
+    <section class="panel"><h2>Signature guitar</h2><p>${escape(g.notes)}</p></section>
+    <section class="panel"><h2>${escape(g.focus)} practice</h2>
+      <h3>${escape(g.lesson)}</h3><p>${escape(g.practice)}</p>
+      <a href="/bpm">Open the BPM tool →</a></section>
     </article>
-    <section><h2>More guitarists</h2>
-      <div class="cards">${others.slice(0,3).map(other => `<a class="card" href="${href(other)}">
-        <strong>${escape(other.name)} ↗</strong><p>${escape(other.model)}</p></a>`).join('')}</div>
+    <section><h2>More guitarists</h2><div class="cards">${others.map(card).join('')}</div>
       <a href="/guitar#compare">Compare all guitars →</a>
-    </section>`;
+    </section>${credits([g, ...others])}`;
 }
 
 export function renderGuitar(g) {
@@ -63,28 +109,29 @@ export function renderGuitar(g) {
     { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, path], i) =>
       ({ '@type': 'ListItem', position: i + 1, name, item: origin + path })) },
     g ? { '@type': 'WebPage', name: title, description, url, citation: g.source,
-      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist' } }
-      : { '@type': 'ItemList', name: title, url, itemListElement: guitarists.map((artist, i) =>
+      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', image: origin + portraitPath(g.slug) } }
+      : { '@type': 'ItemList', name: title, url, itemListElement: artists.map((artist, i) =>
         ({ '@type': 'ListItem', position: i + 1, name: artist.name, url: origin + href(artist) })) },
   ];
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escape(title)}</title><meta name="description" content="${escape(description)}">
-    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=1">
+    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=2">
     <meta property="og:url" content="${url}"><meta property="og:type" content="website">
     <meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}">
     <meta property="og:image" content="${image}">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>
-    ${ga}<script src="/guitar.js?v=1" defer></script></head><body>
-    <header><nav><a class="logo" href="/">METAL<span>FORGE</span></a>
-      <a href="/drummers">Drummers</a><a href="/guitar" aria-current="${g ? 'true':'page'}">Guitar</a>
-      <a href="/guitar#compare">Compare</a></nav></header>
+    ${ga}<script src="/guitar.js?v=2"></script></head><body>
+    <header><nav aria-label="Primary navigation">
+      <a class="logo" href="/" aria-label="MetalForge home">METAL<span>FORGE</span></a>
+      <a class="find" href="${g ? '/guitar' : ''}#search" aria-label="Find a guitarist">🔍 <span>Search guitarists…</span></a>
+      <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Toggle navigation" hidden>☰</button>
+      <div id="links"><a href="/drummers">Drummers</a><a href="/guitar" aria-current="${g ? 'true':'page'}">Guitar</a>
+        <a href="/gear">Gear</a><a href="/tools">Tools</a><a href="/guitar#compare">Compare</a></div>
+      <button id="theme" hidden></button>
+    </nav></header>
     <main>
-    <div class="hero"><span class="overline">${g ? `<a href="/guitar">← Guitar</a> / ${escape(g.band)}` : 'MetalForge / Guitar'}</span>
-      <h1>${g ? escape(g.name) : 'Metal guitarists'}</h1>
-      <p>${g ? escape(g.model) + ' · ' + g.strings + ' strings' : 'Find a signature guitar. Compare its specs. Try a new riff.'}</p>
-    </div>
     ${g ? profile(g) : directory()}
     <footer><a href="/">MetalForge</a> / <a href="/drummers">Explore metal drummers →</a></footer>
     </main></body></html>`;

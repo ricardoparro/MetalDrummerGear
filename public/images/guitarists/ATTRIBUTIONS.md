@@ -1,0 +1,13 @@
+# Guitarist photo credits
+
+These Wikimedia Commons photographs are resized as WebP files at 160 and 400 pixels wide. MetalForge uses CSS to frame the portraits. Both sizes retain the terms linked below.
+
+| File prefix and source | Photographer | Terms |
+| --- | --- | --- |
+| [james-hetfield](https://commons.wikimedia.org/wiki/File:James_Hetfield_2025_Marvel_Stadium_%288%29.jpg) | © 4TheWynne | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [stephen-carpenter](https://commons.wikimedia.org/wiki/File:Stephen_Carpenter_Deftones_Rock_im_Park_2016.jpg) | © pitpony.photography | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [kirk-hammett](https://commons.wikimedia.org/wiki/File:Kirk_Hammett_2025_Marvel_Stadium_%284%29.jpg) | © 4TheWynne | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [jim-root](https://commons.wikimedia.org/wiki/File:SLIPKNOT_%40_Knotfest_M%C3%A9xico_2016_%2830832077306%29_%28cropped%29.jpg) | © Factor Metal | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [marten-hagstrom](https://commons.wikimedia.org/wiki/File:Meshuggah_Full_Force_2023_13_%28cropped%29.jpg) | © Stefan Bollmann | [Attribution required](https://commons.wikimedia.org/wiki/File:Meshuggah_Full_Force_2023_13_%28cropped%29.jpg#Licensing) |
+| [alexi-laiho](https://commons.wikimedia.org/wiki/File:Provinssirock_20130615_-_Children_of_Bodom_-_54.jpg) | © Cecil | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [gus-g](https://commons.wikimedia.org/wiki/File:Gus_G_Live_%28cropped%29.jpg) | © Xpiredjello | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |

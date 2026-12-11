@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { register } from 'node:module';
 import handler, { renderGuitar } from '../api/guitar.js';
+import sharp from 'sharp';
+import { portraits, portraitPath } from '../lib/guitar/portraits.js';
 import { guitarists } from '../lib/guitar/catalog.js';
 import instruments from '../packages/frontend/instruments.cjs';
 import gaLoader from '../packages/frontend/scripts/ga-loader.cjs';
@@ -86,6 +88,40 @@ test('every catalog entry has a unique, linked, guarded and self-canonical profi
   }
   const odd = renderGuitar({...guitarists[0],name:'</script><img src=x>'});
   assert.ok(!odd.includes('<img src=x>'));
+});
+
+test('guitar portraits have credits, both sizes and enough coverage for a square frame', async () => {
+  for (const [slug, { credit, source, license, genre, zoom, x, y }] of Object.entries(portraits)) {
+    assert.ok(credit.trim() && genre.trim(), slug);
+    assert.ok(source.startsWith('https://commons.wikimedia.org/wiki/File:'), slug);
+    assert.ok(license === null || /^by(-sa)?\/[234]\.0$/.test(license), slug);
+    for (const small of [true, false]) {
+      const file = new URL('../public' + portraitPath(slug, small), import.meta.url);
+      const { format, width, height } = await sharp(readFileSync(file)).metadata();
+      assert.equal(format, 'webp');
+      assert.equal(width, small ? 160 : 400);
+      assert.ok(Math.min(x, 100 - x) * zoom >= 50, slug);
+      assert.ok(Math.min(y, 100 - y) * zoom * height / width >= 50, slug);
+    }
+  }
+});
+
+test('each guitarist has credited directory, profile, sharing and sitemap photos', () => {
+  const hub = response({hub:'1'}).html;
+  for (const { slug } of guitarists) {
+    const photo = portraits[slug];
+    assert.ok(photo, slug);
+    const profile = response({ slug }).html;
+    const url = 'https://metalforge.io' + portraitPath(slug);
+    for (const html of [hub, profile]) {
+      assert.ok(html.includes(photo.source) && html.includes(photo.credit), slug);
+      if (photo.license) assert.ok(html.includes('https://creativecommons.org/licenses/' + photo.license + '/'));
+    }
+    assert.ok(hub.includes(`src="${portraitPath(slug, true)}"`));
+    assert.ok(profile.includes(`src="${portraitPath(slug)}"`));
+    assert.ok(profile.includes(`property="og:image" content="${url}"`));
+    assert.ok(xml.includes(`<image:loc>${url}</image:loc>`));
+  }
 });
 
 const ranges = reports.windows(n => String(n));

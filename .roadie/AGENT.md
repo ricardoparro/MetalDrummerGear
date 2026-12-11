@@ -12,6 +12,13 @@ include original technical commentary and an actionable original practice drill.
 Do not infer recording equipment or stage use from an endorsement. No invented
 specs, copied tabs or new URL families. The hub, comparison, sitemap and profile
 HTML derive from that catalog. Preserve existing slugs. If evidence fails, hold.
+For a new artist, check `lib/guitar/portraits.js` for a prepared photo first.
+If absent, independently verify the subject, credit and reuse terms on Wikimedia
+Commons. Hold if unclear. Add only this slug’s portrait record, genre and framing.
+Use sharp to resize the original at 400 and 160 pixels wide, preserving aspect
+ratio, to `public/images/guitarists/<slug>.webp` and `<slug>-160w.webp`.
+Add the credit to the neighboring `ATTRIBUTIONS.md`.
+Check both the circle and the profile square, plus the rendered credits.
 Run `node --test tests/guitar.test.mjs`, `node scripts/check-sitemap-drift.mjs`
 and check the rendered page, source link and canonical before opening the PR.
 

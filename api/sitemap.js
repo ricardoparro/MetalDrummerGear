@@ -1,4 +1,4 @@
-import { guitarists } from '../lib/guitar/catalog.js';
+import { guitarists, guitarMeta } from '../lib/guitar/catalog.js';
 // Vercel Serverless Function - sitemap.xml
 // Issue #361: Added band pages
 // Issue #339: Added gear category pages for SEO
@@ -615,7 +615,10 @@ export function buildSitemapXml() {
     // Issue #1053: #2 organic page (GA4) — drummer database hub, links to all 62 profiles
     { loc: '/drummers', priority: '0.9', changefreq: 'weekly' },
     { loc: '/guitar', lastmod: guitarists.map(g => g.dateModified).sort().at(-1), priority: '0.9', changefreq: 'weekly' },
-    ...guitarists.map(({ slug, dateModified }) => ({ loc: `/guitar/${slug}`, lastmod: dateModified, priority: '0.8', changefreq: 'monthly' })),
+    ...guitarists.map(g => ({
+      loc: `/guitar/${g.slug}`, lastmod: g.dateModified, priority: '0.8', changefreq: 'monthly',
+      image: { loc: guitarMeta(g).image, title: g.name, caption: `${g.name} of ${g.band} performing live` },
+    })),
     // Issue #1053: #3 organic page (GA4) — "Which Metal Drummer Are You?" match quiz
     { loc: '/quiz', priority: '0.9', changefreq: 'weekly' },
     { loc: '/kit-quiz', priority: '0.9', changefreq: 'weekly' },

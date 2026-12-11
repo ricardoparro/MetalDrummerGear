@@ -4121,6 +4121,17 @@ export function getMetaForPath(pathname) {
             answer: `MetalForge documents ${evolution.eras.length} distinct gear eras for ${drummer.name}, spanning ${evolution.totalYearsActive}.`,
           },
         ],
+        // Issue #11662: eras.description/keyChanges/quote already existed as structured
+        // data but were never rendered as visible body copy — bots only ever saw the
+        // 3-question FAQ shell above. Additive-only, reuses the contentSections hook #9343.
+        contentSections: evolution.eras.map(era => ({
+          heading: `${era.era} (${era.years})`,
+          content: [
+            era.description,
+            era.quote ? `"${era.quote.text}" — ${era.quote.source}` : null,
+          ].filter(Boolean).join('\n\n'),
+          items: era.keyChanges && era.keyChanges.length > 0 ? era.keyChanges : undefined,
+        })),
       };
     }
   }
@@ -5617,6 +5628,30 @@ export function getMetaForPath(pathname) {
         ],
         speakableSchema: true,
         speakableCssSelector: ['h1', 'h2', 'p'],
+        faqSchema: [
+          {
+            question: `How has ${drummer.name}'s drum kit changed over the years?`,
+            answer: `${drummer.name}'s setup evolved across ${evolution.eras.length} distinct eras with ${drummer.band}, from the "${evolution.eras[0].era}" (${evolution.eras[0].years}) to their current setup. See the full era-by-era gear breakdown on MetalForge.`,
+          },
+          {
+            question: `What was ${drummer.name}'s first drum kit?`,
+            answer: `${drummer.name}'s earliest documented setup was during the "${evolution.eras[0].era}" (${evolution.eras[0].years}). ${evolution.eras[0].description || ''}`.trim(),
+          },
+          {
+            question: `How many gear eras does ${drummer.name} have documented?`,
+            answer: `MetalForge documents ${evolution.eras.length} distinct gear eras for ${drummer.name}, spanning ${evolution.totalYearsActive}.`,
+          },
+        ],
+        // Issue #11662: same fix as the plural /drummers/<slug>/evolution handler above —
+        // render eras.description/keyChanges/quote as visible body copy via contentSections.
+        contentSections: evolution.eras.map(era => ({
+          heading: `${era.era} (${era.years})`,
+          content: [
+            era.description,
+            era.quote ? `"${era.quote.text}" — ${era.quote.source}` : null,
+          ].filter(Boolean).join('\n\n'),
+          items: era.keyChanges && era.keyChanges.length > 0 ? era.keyChanges : undefined,
+        })),
       };
     }
   }

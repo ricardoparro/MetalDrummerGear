@@ -2,6 +2,11 @@ name: SEO Agent
 
 on:
   workflow_dispatch:
+    inputs:
+      guitar_only:
+        description: Review only the guitar brief with the normal proposal limits
+        type: boolean
+        default: false
   schedule:
     # 4×/day (2026-07-31). Was 2×/day since 2026-07-28, when the ai-fix queue
     # sat at ~22 with 0 PRs shipped for 3 days because Roadie's Claude calls
@@ -90,7 +95,11 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
           GSC_SITE: ${{ secrets.GSC_SITE }}
         run: |
-          cat .agents/seo/PROMPT.md "$RUNNER_TEMP/guitar-brief.md" | bash .agents/scripts/run-claude.sh
+          if [[ "${{ inputs.guitar_only }}" == "true" ]]; then
+            cat .agents/seo/guitar-review.md "$RUNNER_TEMP/guitar-brief.md" | bash .agents/scripts/run-claude.sh
+          else
+            cat .agents/seo/PROMPT.md "$RUNNER_TEMP/guitar-brief.md" | bash .agents/scripts/run-claude.sh
+          fi
 
       - name: Commit state changes from this run
         if: always()
@@ -99,20 +108,7 @@ jobs:
           if ! git diff --staged --quiet; then
             git commit -m "seo: autonomous run state update [skip ci]"
           fi
-          git fetch origin main --quiet
-          if [ "$(git rev-list --count origin/main..HEAD)" -gt 0 ]; then
-            for attempt in 1 2 3 4; do
-              if git push origin main; then
-                echo "Push succeeded on attempt $attempt"
-                break
-              fi
-              echo "Push attempt $attempt failed; sleeping $((attempt * 2))s and retrying"
-              sleep $((attempt * 2))
-              git pull --rebase origin main || true
-            done
-          else
-            echo "No SEO state changes to commit or push."
-          fi
+          bash .agents/scripts/push-agent-state.sh
 
       - name: Upload run log artifact
         if: always()

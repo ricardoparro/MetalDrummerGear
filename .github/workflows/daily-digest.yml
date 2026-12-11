@@ -79,14 +79,4 @@ jobs:
 
           git commit -m "digest: $(date -u +%FT%H:%MZ) [skip ci]"
 
-          for attempt in 1 2 3 4; do
-            if git push origin main; then
-              echo "Push succeeded on attempt $attempt"
-              exit 0
-            fi
-            echo "Push attempt $attempt failed; sleeping $((attempt * 2))s and retrying"
-            sleep $((attempt * 2))
-            git pull --rebase origin main || true
-          done
-          echo "Push failed after 4 attempts — main may have re-acquired protection."
-          exit 1
+          bash .agents/scripts/push-agent-state.sh

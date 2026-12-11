@@ -119,12 +119,12 @@ test('GA4 and GSC segment before ranking and compare disjoint weeks', async () =
 
 test('guitar loop treats absent data, cold start, engagement, holds and duplicates separately', () => {
   const start = {views:0,previous:0,users:0,clicks:0,impressions:0,top:[]};
-  const old = {title:'[Guitar/mark-morton] profile',state:'CLOSED',createdAt:'2020-01-01'};
+  const old = {title:'[Guitar/gus-g] profile',state:'CLOSED',createdAt:'2020-01-01'};
   assert.match(guitarBrief(null,start,[]),/paused/);
   assert.match(guitarBrief(start,start,[]),/Editorial seed/);
   assert.match(guitarBrief(start,start,[{...old,state:'OPEN'}]),/paused/);
   assert.match(guitarBrief(start,start,[{...old,createdAt:new Date().toISOString()}]),/Weekly/);
-  assert.doesNotMatch(guitarBrief(start,start,[old]),/mark-morton/);
+  assert.doesNotMatch(guitarBrief(start,start,[old]),/gus-g/);
   const popular = {...start,top:[{path:'/guitar/jim-root',views:12}]};
   assert.match(guitarBrief(popular,start,[]),/jim-root-depth/);
   assert.match(guitarBrief(popular,{...start,top:[{query:'tosin abasi guitar'}]},[]),/tosin-abasi/);

@@ -3,7 +3,7 @@ import { guitarists } from '../../lib/guitar/catalog.js';
 
 // Research leads, never publishable facts. SEO must check primary sources first.
 const leads = [
-  ['mark-morton', 'Mark Morton', 'Jackson'],
+  ['gus-g', 'Gus G.', 'Jackson', 'https://www.jacksonguitars.com/products/usa-signature-gus-g-san-dimas'],
   ['synyster-gates', 'Synyster Gates', 'Schecter'],
   ['javier-reyes', 'Javier Reyes', 'ESP'],
   ['nita-strauss', 'Nita Strauss', 'Ibanez'],
@@ -37,8 +37,8 @@ export function guitarBrief(ga, gsc, issues, now = Date.now()) {
   if (popular && !requested) return propose(popular.slug + '-depth', `Deepen /guitar/${popular.slug} (${popular.views} GA4 views). Research a documented tone or technique question left unanswered. Add a sourced answer and refine the drill, skipping cosmetic edits.`);
   const lead = requested || next[0];
   if (!lead) return wait('Refresh research leads or identify a new measured gap.');
-  const [slug, name, maker] = lead;
-  return propose(slug, `${requested ? 'GSC name match' : 'Editorial seed'} • research ${name} via ${maker} for one /guitar/${slug} profile. Verify the exact signature model and specs independently before filing.`);
+  const [slug, name, maker, source] = lead;
+  return propose(slug, `${requested ? 'GSC name match' : 'Editorial seed'} • research ${name} via ${maker}${source ? ' (' + source + ')' : ''} for one /guitar/${slug} profile. Verify the exact signature model and specs independently before filing.`);
 }
 
 export function prepareBrief(ga, gsc) {

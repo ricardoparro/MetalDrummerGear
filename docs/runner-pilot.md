@@ -1,14 +1,14 @@
 # Runner migration
 
-**Private merger test passed on 12 December 2026.** The production workflow count and last completed runner assignments are in the [project digest](../DIGEST.md). Only production jobs count towards the migration.
+**The production PR merger moved to Hopper on 12 December 2026.** The production workflow count and last completed runner assignments are in the [project digest](../DIGEST.md). Only production jobs count towards the migration.
 
-| Stage | What counts as complete | Rehearsal result |
+| Stage | What counts as complete | Status |
 |---|---|---|
 | Inventory | Identify scheduled work and recurring checks | Five workflows selected |
 | Offline rehearsal | Run the merger against fixture data in isolation | Passed all five cases |
 | Private staging | Test an isolated runner with a disposable private project | Passed, including a real merge of a test PR |
-| First production job | Verify a trusted PR merger job and its rollback | Pending |
-| Remaining jobs | Verify SEO, editorial approval, day and night implementation | Pending |
+| First production job | Read the production queue and confirm a single active merger | PR merger on Hopper |
+| Remaining jobs | Verify SEO, editorial approval, day and night implementation | GitHub-hosted |
 
 ## Rehearsal
 
@@ -20,13 +20,15 @@ Each job ran in a new Linux VM with no host home directory, Docker socket or def
 
 The first private merge attempt deferred when GitHub returned unknown mergeability. The next attempt merged the synthetic change and removed its temporary branch. The merger now supplies the checked commit to GitHub when merging. A failed queue read fails the job so the watchdog can flag lost access.
 
-## Before the first production job
+## Production and recovery
 
-Keep public pull request checks on hosted workers. Use separate repository-scoped credentials to provision private workers and to run the merger. The private test token cannot operate the production merger. Verify a fresh production queue read and verify the external observer can see the new scheduler. An overnight availability sample alone does not demonstrate a production merge.
+A private GitHub Actions workflow checks the production PR queue at minutes 07, 22, 37 and 52 UTC each hour. GitHub may delay scheduled jobs. Hopper checks for queued work once a minute and starts a fresh VM for each job. A scheduled pass reads PR data through the GitHub API and runs the trusted merger from the private checkout. Public PR code and CI checks stay on hosted workers. The scripts must match in both repositories. Review and pin updates to the private worker before relying on a changed merger.
 
-Before changing repository visibility, recheck branch protection, remaining Actions costs, Vercel author access and bot-generated PR checks. A private staging pass does not change repository visibility.
+The runner App can provision workers in the private control repository. A separate merger App can read checks and update code, issues and pull requests in MetalDrummerGear. An unassigned label named `ops-pr-merger` records only the last production pass result and UTC time. It lets GitHub-hosted monitoring check Hopper without access to the private control repository. The digest treats results older than three hours as stale. If the hosted workflow is active again, monitoring switches back to hosted run data.
 
-Roll out one trusted workflow at a time. Stop dispatch and reconcile pending writes before switching a workflow back to its prior hosted runner. Keep one merger active. Check one complete overnight cycle before increasing capacity. The digest counts self-hosted assignments from the latest completed runs and marks missing evidence as unknown.
+For rollback, disable the private workflow, turn off live mode and stop new workers. Reconcile all queued and running jobs, the last merge and any issue or branch updates. Only then enable and dispatch the original hosted `pr-merger.yml`. Verify the next run and the digest. Never enable both writers at once.
+
+Check one complete overnight cycle before moving another workload. Before changing visibility, verify access to the original workflow metadata from the private runner, branch protection, remaining Actions costs, Vercel author access and bot-generated PR checks.
 
 ## Where to look
 

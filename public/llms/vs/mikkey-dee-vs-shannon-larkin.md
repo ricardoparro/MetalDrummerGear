@@ -67,4 +67,4 @@ A: No — Shannon Larkin was Godsmack's drummer from 2002 to 2024, making him th
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

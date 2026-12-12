@@ -66,4 +66,4 @@ A: Mike Mangini holds multiple Guinness World Records for drumming speed, a dist
 
 ---
 
-*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

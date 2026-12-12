@@ -67,4 +67,4 @@ A: George Kollias uses Zildjian A Custom Series. Tomas Haake uses Sabian HHX & A
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

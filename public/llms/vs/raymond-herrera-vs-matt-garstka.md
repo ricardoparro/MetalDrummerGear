@@ -67,4 +67,4 @@ A: Industrial metal drumming, as pioneered by Raymond Herrera, emphasizes mechan
 
 ---
 
-*Last updated: 2026-12-08 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

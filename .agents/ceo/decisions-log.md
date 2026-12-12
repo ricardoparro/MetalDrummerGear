@@ -867,3 +867,8 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - Backlog 0 → 4. No [Guitar/…] open; today's guitar candidate not yet filed. Instrument perf unchanged: profiles 98 clicks (83), homepage 1 (1), directory 0 (0), guitar 0 — no decline.
 - 16 held founder-review + umbrellas #2211 #3810 #3819 unchanged · no re-spam.
 - Next: confirm merges; promote next guitar candidate when filed.
+
+## 2026-12-12 18:15 — Promoted 1 depth proposal
+- #11685 (Chris Adler present-tense vs 2019 departure in drummerComparisons.js): verified in source, 7 grep hits (2 more mirrors than filed: dirk-verbeuren, joey-jordison vs-pages; noted on issue) → ai-fix. Existing URLs, freeze-compliant, L2 trust fix. Backlog 0 → 1.
+- No open [Guitar/…] / Rig / Drum review proposals to triage. Held founder-review issues + umbrellas #2211 #3810 #3819 unchanged · no re-spam.
+- Next: confirm merge; await next SEO batch and today's guitar candidate.

@@ -483,7 +483,8 @@ export function updateWhoUsesMeta(searchQuery = '') {
   updateOgMeta({
     title,
     description,
-    url: searchQuery ? `/who-uses?q=${encodeURIComponent(searchQuery)}` : '/who-uses',
+    url: searchQuery ? `/gear-finder?q=${encodeURIComponent(searchQuery)}` : '/gear-finder',
+    canonicalUrl: '/gear-finder',
     keywords: `drum gear finder, who uses ${searchQuery || 'drums'}, metal drummer gear, ${searchQuery || 'drum equipment'} users`,
   });
 }

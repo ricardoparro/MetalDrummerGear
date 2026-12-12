@@ -22875,6 +22875,7 @@ function updateDrummerVsMeta(comparison, drummer1, drummer2) {
   };
 
   if (comparison) {
+    const pairSlug = getDrummerComparisonSlugFromURL() || comparison.slug;
     const toTitleCase = (slug) => (slug || '').replace(/-/g, ' ').replace(/\b\w/g, s => s.toUpperCase());
     const d1Name = drummer1?.name || toTitleCase(comparison.drummers[0]) || 'Drummer 1';
     const d2Name = drummer2?.name || toTitleCase(comparison.drummers[1]) || 'Drummer 2';
@@ -22886,7 +22887,7 @@ function updateDrummerVsMeta(comparison, drummer1, drummer2) {
     setMeta('og:title', comparison.metaTitle, true);
     setMeta('og:description', comparison.metaDescription, true);
     setMeta('og:type', 'article', true);
-    setMeta('og:url', `https://metalforge.io/vs/${comparison.slug}`, true);
+    setMeta('og:url', `https://metalforge.io/vs/${pairSlug}`, true);
     setMeta('twitter:card', 'summary_large_image');
     setMeta('twitter:title', comparison.metaTitle);
     setMeta('twitter:description', comparison.metaDescription);
@@ -22898,7 +22899,7 @@ function updateDrummerVsMeta(comparison, drummer1, drummer2) {
       canonicalLink.setAttribute('rel', 'canonical');
       document.head.appendChild(canonicalLink);
     }
-    canonicalLink.setAttribute('href', `https://metalforge.io/vs/${comparison.slug}`);
+    canonicalLink.setAttribute('href', `https://metalforge.io/vs/${pairSlug}`);
 
 
     let ldScript = document.querySelector('script[data-schema="drummer-comparison"]');
@@ -22913,11 +22914,11 @@ function updateDrummerVsMeta(comparison, drummer1, drummer2) {
     const comparisonSchema = {
       "@context": "https://schema.org",
       "@type": "Article",
-      "@id": `https://metalforge.io/vs/${comparison.slug}#article`,
+      "@id": `https://metalforge.io/vs/${pairSlug}#article`,
       "headline": comparison.title,
       "name": comparison.title,
       "description": comparison.metaDescription,
-      "url": `https://metalforge.io/vs/${comparison.slug}`,
+      "url": `https://metalforge.io/vs/${pairSlug}`,
       "image": drummer1?.image || drummer2?.image || "https://metalforge.io/og-vs.png",
       "datePublished": "2026-03-05",
       "dateModified": new Date().toISOString().split('T')[0],
@@ -23007,7 +23008,7 @@ function updateDrummerVsMeta(comparison, drummer1, drummer2) {
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://metalforge.io" },
         { "@type": "ListItem", "position": 2, "name": "Drummer Comparisons", "item": "https://metalforge.io/vs" },
-        { "@type": "ListItem", "position": 3, "name": comparison.title, "item": `https://metalforge.io/vs/${comparison.slug}` }
+        { "@type": "ListItem", "position": 3, "name": comparison.title, "item": `https://metalforge.io/vs/${pairSlug}` }
       ]
     };
     breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema);

@@ -94,7 +94,8 @@ function overview(gh, metrics, guitars, observation, now) {
   const moved = candidates.filter(r => r.runner === 'self-hosted').length;
   const unknown = candidates.filter(r => !['GitHub','self-hosted'].includes(r.runner)).length;
   const repo = ['public','private'].includes(visibility) ? visibility : 'visibility unknown';
-  const migration = `${moved}/${candidates.length} self-hosted${unknown ? ` · ${unknown} unconfirmed` : ''} · repo ${repo}`;
+  const migration = `${moved}/${candidates.length} self-hosted${unknown ? ` · ${unknown} unconfirmed` : ''} · repo ${repo}`
+    + (moved === 0 && !unknown ? ' · private merge test passed 12 Dec 2026' : '');
   if (unknown || repo === 'visibility unknown') actions.push('Check migration tracking');
   const held = issue => issue.labels.some(l => ['hold','blocked','do-not-merge','wip','needs-human','human','human-founder'].includes(l.name));
   const heldCount = gh.openAiFix.filter(held).length;

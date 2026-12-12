@@ -81,8 +81,7 @@ comment_conflict_once() {
 # not have been created yet, so we defer. Any API hiccup also defers — deferring is
 # always safe, merging blind is not.
 gate_state() {
-  local n="$1" sha commit_date age_secs runs
-  sha=$(gh pr view "$n" --repo "$REPO" --json headRefOid --jq '.headRefOid // ""' 2>/dev/null)
+  local sha="$1" commit_date age_secs runs
   [[ -z "$sha" ]] && { echo pending; return; }
   commit_date=$(gh api "repos/$REPO/commits/$sha" --jq '.commit.committer.date // ""' 2>/dev/null)
   # Unknown commit age → 0 (= "fresh"), so an API/date hiccup can only make us
@@ -145,10 +144,10 @@ hold_gate_failure() {
 # merge_pr behind the CI gate. Returns 0 only on an actual merge; on
 # pending/failed it records the reason and returns 1.
 gated_merge() {
-  local n="$1" gs
-  gs=$(gate_state "$n")
+  local n="$1" sha="$2" gs
+  gs=$(gate_state "$sha")
   case "$gs" in
-    ok) merge_pr "$n" && return 0
+    ok) merge_pr "$n" "$sha" && return 0
         SKIP[$n]=1; SKIPPED_LINES+=("#$n merge failed"); return 1 ;;
     pending) SKIP[$n]=1; SKIPPED_LINES+=("#$n CI gate still running (retry next run)"); return 1 ;;
     fail:*) hold_gate_failure "$n" "${gs#fail:}"
@@ -158,13 +157,14 @@ gated_merge() {
 }
 
 merge_pr() {
-  local n="$1"
+  local n="$1" sha="$2"
+  [[ -n "$sha" ]] || return 1
   # Parse the linked issue BEFORE merging (same heuristic as reap): first
   # "#<number>" in the body ("Closes #N") or title ("fix: #N ...").
   local issue
   issue=$(gh pr view "$n" --repo "$REPO" --json body,title \
     --jq '((.body // "") + " " + (.title // "")) | capture("#(?<i>[0-9]+)").i // ""' 2>/dev/null)
-  if gh pr merge "$n" --repo "$REPO" --squash --delete-branch; then
+  if gh pr merge "$n" --repo "$REPO" --squash --delete-branch --match-head-commit "$sha"; then
     MERGED+=("#$n")
     log "MERGED #$n"
     # ⚠️ Do NOT rely on GitHub's "Closes #N" keyword auto-close — it was observed
@@ -208,7 +208,7 @@ reap_dirty_bot_pr() {
   fi
 }
 
-OPEN_AT_START=$(gh pr list --repo "$REPO" --state open --base "$BASE" --json number --jq 'length' 2>/dev/null || echo "?")
+OPEN_AT_START=""
 
 while :; do
   if (( $(elapsed) > WALL_CAP_SECS )); then
@@ -217,9 +217,15 @@ while :; do
   fi
 
   # Oldest-first list of open PRs to main
-  LIST=$(gh pr list --repo "$REPO" --state open --base "$BASE" \
-    --json number,title,isDraft,labels,mergeable,mergeStateStatus,createdAt \
-    --jq 'sort_by(.createdAt)' 2>/dev/null || echo '[]')
+  # Fail visibly if the credential cannot read the queue. An API error is
+  # different from a successful read of an empty queue.
+  if ! LIST=$(gh pr list --repo "$REPO" --state open --base "$BASE" \
+    --json number,createdAt --jq 'sort_by(.createdAt)') ||
+    ! jq -e 'type == "array" and all(.[]; .number | type=="number")' <<<"$LIST" >/dev/null; then
+    log "Cannot read PR queue. No further changes."
+    exit 1
+  fi
+  if [[ -z "$OPEN_AT_START" ]]; then OPEN_AT_START=$(jq length <<<"$LIST"); fi
 
   # Pick the oldest PR we haven't already skipped this run
   CAND=""
@@ -235,8 +241,14 @@ while :; do
   fi
 
   # Re-check this PR's live state right before acting (strict mode invalidates stale reads)
-  ST=$(gh pr view "$CAND" --repo "$REPO" --json number,title,isDraft,labels,mergeable,mergeStateStatus,headRefName 2>/dev/null || echo '{}')
-  TITLE=$(echo "$ST" | jq -r '.title // ""')
+  if ! ST=$(gh pr view "$CAND" --repo "$REPO" --json isDraft,labels,mergeable,mergeStateStatus,headRefName,headRefOid,state,baseRefName); then
+    log "Cannot read PR #$CAND. No further changes."
+    exit 1
+  fi
+  if ! jq -e --arg b "$BASE" '.state=="OPEN" and .baseRefName==$b and (.labels|type=="array") and (.isDraft|type=="boolean")' <<<"$ST" >/dev/null; then
+    SKIP[$CAND]=1; SKIPPED_LINES+=("#$CAND no longer eligible"); continue
+  fi
+  HEAD_SHA=$(jq -r '.headRefOid // ""' <<<"$ST")
   IS_DRAFT=$(echo "$ST" | jq -r '.isDraft // false')
   MERGEABLE=$(echo "$ST" | jq -r '.mergeable // "UNKNOWN"')
   MSS=$(echo "$ST" | jq -r '.mergeStateStatus // "UNKNOWN"')
@@ -266,7 +278,7 @@ while :; do
 
   case "$MSS" in
     CLEAN)
-      gated_merge "$CAND" || true
+      gated_merge "$CAND" "$HEAD_SHA" || true
       # loop: re-list and continue
       ;;
     BEHIND)
@@ -280,9 +292,15 @@ while :; do
         STATE=$(gh pr view "$CAND" --repo "$REPO" --json mergeStateStatus --jq .mergeStateStatus 2>/dev/null || echo UNKNOWN)
         case "$STATE" in
           CLEAN)
-            GS=$(gate_state "$CAND")
+            # The branch may have changed while waiting. Refresh labels,
+            # draft state and the exact commit before evaluating its checks.
+            ST=$(gh pr view "$CAND" --repo "$REPO" --json state,baseRefName,isDraft,labels,headRefOid,mergeStateStatus) || break
+            jq -e --arg b "$BASE" '.state=="OPEN" and .baseRefName==$b and .isDraft==false and .mergeStateStatus=="CLEAN" and (.labels|type=="array")' <<<"$ST" >/dev/null || break
+            if is_blocked_by_label "$(jq -c .labels <<<"$ST")"; then break; fi
+            HEAD_SHA=$(jq -r '.headRefOid // ""' <<<"$ST")
+            GS=$(gate_state "$HEAD_SHA")
             case "$GS" in
-              ok) merge_pr "$CAND" && MERGED_THIS=1; break ;;
+              ok) merge_pr "$CAND" "$HEAD_SHA" && MERGED_THIS=1; break ;;
               pending) continue ;;   # CI gate still running → keep polling
               fail:*) hold_gate_failure "$CAND" "${GS#fail:}"; SKIPPED_LINES+=("#$CAND HELD — CI gate failed: ${GS#fail:}"); MERGED_THIS=2; break ;;
               *) continue ;;
@@ -303,7 +321,7 @@ while :; do
       # Required checks pass (else GitHub would report BLOCKED); only a
       # non-required check is red/pending → safe to merge per policy.
       log "#$CAND UNSTABLE → required checks pass; merging if the CI gate is green (other non-required checks may be red/pending)"
-      gated_merge "$CAND" || true ;;
+      gated_merge "$CAND" "$HEAD_SHA" || true ;;
     *)
       SKIP[$CAND]=1; SKIPPED_LINES+=("#$CAND state $MSS (skipped)") ;;
   esac

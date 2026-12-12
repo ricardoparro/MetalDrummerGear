@@ -13,7 +13,7 @@ pilot() {
   bwrap --unshare-all --die-with-parent --new-session --clearenv \
     --setenv PATH /tmp/bin:/usr/bin --setenv HOME /tmp \
     --ro-bind /usr/bin /usr/bin --ro-bind /usr/lib /usr/lib \
-    --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib /lib64 \
+    --symlink usr/bin /bin --symlink usr/lib /lib --ro-bind /lib64 /lib64 \
     --proc /proc --dev /dev --tmpfs /tmp --chdir /tmp \
     -- /bin/bash --noprofile --norc -c '
       set -euo pipefail
@@ -22,6 +22,8 @@ pilot() {
       test "$(tail -n +3 /proc/net/dev | wc -l)" = 1
       grep -q "lo:" /proc/net/dev
       mkdir /tmp/bin
+      # Ubuntu ships /usr/bin/awk as a symlink outside our namespace.
+      if [[ ! -x /usr/bin/awk ]]; then ln -s /usr/bin/gawk /tmp/bin/awk; fi
       cat > /tmp/fixture
       bash /tmp/fixture
     ' <<PAYLOAD
@@ -30,9 +32,8 @@ set -euo pipefail
 cat > /tmp/bin/gh <<'FAKE'
 #!/bin/bash
 case "$*" in
-  "pr list "*"--jq length") echo 5 ;;
-  "pr list "*) if [[ -f /tmp/would-merge ]]; then echo "[]"; exit 0; fi; echo '[{"number":1},{"number":2},{"number":3},{"number":4},{"number":5}]' ;;
-  "pr view "*"--json headRefOid"*) echo "test-$3" ;;
+  "pr list "*"--jq length") exit 2 ;;
+  "pr list "*) if [[ -e /tmp/deny ]]; then exit 1; fi; if [[ -f /tmp/would-merge ]]; then echo "[]"; exit 0; fi; echo '[{"number":1},{"number":2},{"number":3},{"number":4},{"number":5}]' ;;
   "pr view "*"--json comments"*) exit 1 ;;
   "pr view "*"--json body,title"*) exit 0 ;;
   "pr view "*)
@@ -40,7 +41,7 @@ case "$*" in
       1) echo '{"isDraft":true}' ;;
       2) echo '{"labels":[{"name":"hold"}]}' ;;
       *) echo '{"mergeable":"MERGEABLE","mergeStateStatus":"CLEAN"}' ;;
-    esac ;;
+    esac | jq --arg sha "test-$3" '{state:"OPEN",baseRefName:"main",labels:[],isDraft:false,headRefOid:$sha} + .' ;;
   "api "*"check-runs"*)
     case "$2" in
       */test-3/*) printf "Bundle budget + homepage request graph\tin_progress\t\t\n" ;;
@@ -49,7 +50,7 @@ case "$*" in
     esac ;;
   "api "*) date -u +%FT%TZ ;;
   "pr comment 4 "*) exit 0 ;;
-  "pr merge 5 "*) echo 5 >> /tmp/would-merge ;;
+  "pr merge 5 "*"--match-head-commit test-5") echo 5 >> /tmp/would-merge ;;
   *) echo unexpected >> /tmp/unexpected; exit 1 ;;
 esac
 FAKE
@@ -66,7 +67,10 @@ grep -Fq '#1 held (draft)' /tmp/report
 grep -Fq '#2 held (blocking label)' /tmp/report
 grep -Fq '#3 CI gate still running' /tmp/report
 grep -Fq '#4 HELD' /tmp/report
-echo 'PASS: offline merger simulated five PRs. Only the green fixture would merge.'
+touch /tmp/deny
+if REPO=offline/demo timeout 12s bash /tmp/merge.sh > /tmp/denied; then exit 1; fi
+grep -Fq 'Cannot read PR queue' /tmp/denied
+echo 'PASS: offline merger simulated five PRs. Only the green fixture would merge. Queue errors stop the job.'
 PAYLOAD
 }
 pilot "$@"

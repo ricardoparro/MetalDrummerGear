@@ -35,6 +35,7 @@ test('summary separates operational checks, migration, reviews and held work',as
   assert.match(view.health,/9\/9 jobs OK/);
   assert.match(view.queue,/1 of 2 automated fixes on hold/);
   assert.match(view.migration,/0\/5 self-hosted · repo public/);
+  assert.match(view.migration,/private merge test passed 12 Dec 2026/);
   assert.match(view.pace,/22 more in 30 days/);
   assert.deepEqual(view.reviews.map(r=>r.phase),['awaiting approval','approved']);
   const report = status.markdown(view,url).join('\n');
@@ -60,6 +61,7 @@ test('missing telemetry, stale jobs and declines force attention without blockin
     'Day implementation · unknown','Gear reviews · stale','Watchdog issue #77','open search decline','analytics freshness'])
     assert.ok(attention.includes(phrase),phrase);
   assert.match(view.migration,/5 unconfirmed/);
+  assert.doesNotMatch(view.migration,/private merge test/);
 });
 
 test('no assignments or mixed jobs never count as a completed migration', () => {

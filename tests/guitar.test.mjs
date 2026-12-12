@@ -7,6 +7,7 @@ import sharp from 'sharp';
 import { portraits, portraitPath } from '../lib/guitar/portraits.js';
 import { guitarists } from '../lib/guitar/catalog.js';
 import instruments from '../packages/frontend/instruments.cjs';
+import homeLinks from '../packages/frontend/home-links.cjs';
 import gaLoader from '../packages/frontend/scripts/ga-loader.cjs';
 import reports from '../.agents/scripts/instrument-metrics.cjs';
 import { guitarBrief } from '../.agents/scripts/guitar-brief.mjs';
@@ -46,6 +47,32 @@ test('root and drum routes retain their identities and link both worlds', () => 
   }
   assert.equal((xml.match(/<loc>https:\/\/metalforge.io\/drummer\/[^/<>]+<\/loc>/g) || []).length,
     drummers.length);
+});
+
+test('featured artist links match the live catalogs, sitemap and homepage structured data', () => {
+  const home = getMetaForPath('/');
+  const graph = JSON.parse(home.articleSchema);
+  assert.ok(graph.some(n => n['@type'] === 'WebSite' && n.potentialAction));
+  assert.ok(graph.some(n => n['@type'] === 'Organization'));
+  assert.deepEqual(graph.find(n => n['@type'] === 'ItemList'), homeLinks.itemList);
+  assert.equal(new Set(homeLinks.artists.map(a => a.href)).size, 6);
+  for (const [prefix, catalog] of [['/drummer/',drummers], ['/guitar/',guitarists]]) {
+    const picks = homeLinks.artists.filter(a => a.href.startsWith(prefix));
+    assert.equal(picks.length, 3);
+    for (const { href, name } of picks) {
+      const artist = catalog.find(a => a.name === name);
+      assert.ok(artist, name);
+      const slug = href.slice(prefix.length);
+      if (prefix === '/guitar/') assert.equal(artist.slug, slug);
+      else {
+        assert.equal(artist.image, `/images/drummers/${slug}.webp`);
+        assert.ok(readFileSync(new URL(`../public/images/drummers/${slug}-100w.webp`, import.meta.url)).length);
+      }
+      assert.ok(home.ssrLinks.some(l => l.href === href && l.label.includes(name)));
+      assert.ok(xml.includes(`<loc>https://metalforge.io${href}</loc>`));
+      assert.equal(getMetaForPath(href).url, 'https://metalforge.io' + href);
+    }
+  }
 });
 
 test('both user agents reach server HTML before the SPA rewrite, with a real 404', () => {

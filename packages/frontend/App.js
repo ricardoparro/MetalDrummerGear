@@ -306,6 +306,8 @@ import RelatedDrummersBlock from './components/RelatedDrummersBlock';
 // "Continue exploring" recently-viewed rail (Issue #1240) - client-only,
 // localStorage-backed personalisation for returning homepage visitors.
 import instruments from './instruments.cjs';
+import { itemList as featuredItemList } from './home-links.cjs';
+import InstrumentHome from './components/InstrumentHome';
 import ContinueExploringRail from './components/ContinueExploringRail';
 import { recordRecentlyViewed } from './utils/recentlyViewed';
 // Shared-Gear Drummers internal-linking block (Issue #1006, split 2/3 of #874)
@@ -5756,8 +5758,9 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
   // Calculate kit cost for SEO if drummer exists
   const kitCost = drummer ? calculateKitCost(drummer.gear) : null;
 
-  // Build dynamic title and description based on filters
-  const hasFilters = filters.genre || filters.brand || filters.search;
+  // Filters retained after a directory visit must not change the homepage metadata.
+  const isHome = window.location.pathname === '/';
+  const hasFilters = !isHome && (filters.genre || filters.brand || filters.search);
   let filterTitle = '';
   let filterDescription = '';
 
@@ -5976,7 +5979,7 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
       "@graph": graphEntities
     };
   } else {
-    // Homepage schema with ItemList for drummers collection
+    // Homepage and directory schema
     const baseUrl = "https://metalforge.io";
     schema = [
       {
@@ -6015,8 +6018,9 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
       }
     ];
 
-    // Add ItemList schema if drummers are available
-    if (drummers && drummers.length > 0) {
+    if (isHome) {
+      schema.push(featuredItemList);
+    } else if (drummers && drummers.length > 0) {
       schema.push({
         "@context": "https://schema.org",
         "@type": "ItemList",
@@ -6329,12 +6333,12 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
     const speakableSchema = {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "name": "MetalForge - Metal Drummer Gear Database",
+      "name": isHome ? instruments.title : "MetalForge - Metal Drummer Gear Database",
       "url": baseUrl,
-      "description": "Comprehensive database of professional metal drummers and their gear setups. Discover what drums, cymbals, and hardware your favorite metal drummers play.",
+      "description": isHome ? instruments.description : "Comprehensive database of professional metal drummers and their gear setups. Discover what drums, cymbals, and hardware your favorite metal drummers play.",
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": [
+        "cssSelector": isHome ? [".mf-home h1", ".mf-world h2", ".mf-picks h2"] : [
           "#site-title",
           "#site-description",
           "#drummer-list-summary"
@@ -6350,6 +6354,8 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
 }
 
 function SEOHead({ drummer, drummers = [], filters = {} }) {
+  // Home and the directory share this component and may retain the same filter object.
+  const isHome = Platform.OS === 'web' && typeof window !== 'undefined' && window.location.pathname === '/';
   const [bandsReady, setBandsReady] = useState(isBandsLoaded());
   
   // Wait for bands module to load for MusicGroup schema (fix for #541)
@@ -6371,7 +6377,7 @@ function SEOHead({ drummer, drummers = [], filters = {} }) {
     // Always update meta - the fallback MusicGroup schema handles cases when bands aren't loaded yet (fix #603, #605)
     // The bandsReady dependency ensures we re-update once bands load with full data
     updateDocumentMeta(drummer, drummers, filters);
-  }, [drummer, drummers, filters, bandsReady]);
+  }, [drummer, drummers, filters, bandsReady, isHome]);
   
   return null;
 }
@@ -20674,6 +20680,10 @@ function DrummersPage({
           },
         ],
       });
+      return () => {
+        ldScript.remove();
+        faqScript.remove();
+      };
     }
   }, [drummers, drummers.length, filteredDrummers, filteredDrummers.length, filters]);
 
@@ -20903,7 +20913,6 @@ function FeaturedDrummersSectionHeader({ theme }) {
 
 function DrummerList({
   theme,
-  showHomeNewsletter,
   onSelectDrummer,
   drummers,
   loading,
@@ -20982,7 +20991,6 @@ function DrummerList({
         onNavigateToCompare={onNavigateToCompare}
         onNavigateToBeginnerGuide={onNavigateToBeginnerGuide}
       />
-      {showHomeNewsletter && <NewsletterFooter theme={theme} />}
       {/* Browse by Gear Type - 6 category hub links (Issue #1235) */}
       <BrowseByGearCategory theme={theme} />
       {/* Featured Drummers Section Header (Issue #496) — moved above FilterBar so
@@ -25357,7 +25365,7 @@ function CompareYourKitView({ theme, onBack, drummer, onSelectDrummer }) {
 }
 
 // Newsletter Signup Footer Component
-function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVisibilityChange }) {
+function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, landing = false, onVisibilityChange }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   
@@ -25474,7 +25482,8 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
   // For web, render the newsletter form
   if (Platform.OS === 'web') {
     return (
-      <View style={[styles.newsletterFooter, !embedded && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' }]}>
+      <View style={[styles.newsletterFooter, !embedded && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' },
+        landing && { paddingVertical: 24, borderWidth: 1, borderColor: theme.border, borderRadius: 14 }]}>
         {/* Close button */}
         {!embedded && <TouchableOpacity
           onPress={handleDismiss}
@@ -25495,12 +25504,12 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
         >
           <Text style={{ color: theme.secondaryText, fontSize: 16, fontWeight: '600' }}>✕</Text>
         </TouchableOpacity>}
-        <View style={[styles.newsletterContainer, isMobile && styles.newsletterContainerMobile]}>
+        <View style={[styles.newsletterContainer, landing && { maxWidth: 1040, gap: 20 }, isMobile && styles.newsletterContainerMobile]}>
           <View style={[styles.newsletterTextSection, !embedded && isMobile && { paddingRight: 26 }]}>
-            <Text style={[styles.newsletterTitle, { color: theme.text }]}>
-              🥁 Behind the Kit by MetalForge
+            <Text style={[styles.newsletterTitle, { color: theme.text }, landing && { fontSize: 22, marginBottom: 6 }]}>
+              {landing ? 'Behind the Kit' : '🥁 Behind the Kit by MetalForge'}
             </Text>
-            <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }]}>
+            <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }, landing && { lineHeight: 21, maxWidth: 410 }]}>
               Get metal drumming news, standout performances and gear in your inbox every month.
             </Text>
           </View>
@@ -25542,8 +25551,9 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
                     fontSize: 16,
                     borderRadius: 8,
                     border: `2px solid ${error ? colors.semantic.error : colors.border.hover}`,
-                    backgroundColor: colors.bg.elevated,
-                    color: colors.text.primary,
+                    backgroundColor: landing ? theme.background : colors.bg.elevated,
+                    color: landing ? theme.text : colors.text.primary,
+                    minWidth: 0,
                     outline: 'none',
                     height: 48,
                     boxSizing: 'border-box',
@@ -25555,7 +25565,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
                   type="submit"
                   disabled={isLoading}
                   style={{
-                    backgroundColor: isLoading ? '#a3a3a3' : colors.buttons.accent.bg,
+                    backgroundColor: isLoading ? '#a3a3a3' : landing ? '#c32121' : colors.buttons.accent.bg,
                     padding: '12px 24px',
                     borderRadius: 8,
                     border: 'none',
@@ -25565,7 +25575,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
                     cursor: isLoading ? 'not-allowed' : 'pointer',
                     fontSize: 16,
                     fontWeight: 600,
-                    color: theme.shadowColor,
+                    color: landing ? '#fff' : theme.shadowColor,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -25602,7 +25612,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
                   Unsubscribe using the link in any email, or contact privacy@metalforge.io. See our{' '}
                   <a 
                     href="/privacy" 
-                    style={styles.textDecor2}
+                    style={landing ? { color: 'inherit' } : styles.textDecor2}
                     onClick={(e) => e.stopPropagation()}
                   >
                     Privacy Policy
@@ -25620,9 +25630,9 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, onVi
           )}
         </View>
         {/* Sitewide quick link — keeps the /facts Quick Facts page (FAQPage schema) crawlable. Issue #1051 */}
-        <View style={styles.newsletterQuickLinks}>
+        {!landing && <View style={styles.newsletterQuickLinks}>
           <a href="/facts" style={styles.textDecor2}>Quick Facts</a>
-        </View>
+        </View>}
       </View>
     );
   }
@@ -26090,7 +26100,9 @@ function AppContent() {
     const handleKeyDown = (e) => {
       if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
         e.preventDefault();
-        searchInputRef.current?.focus();
+        const field = searchInputRef.current || document.querySelector('[aria-label="Search drummers"]');
+        if (field) field.focus();
+        else document.querySelector('[aria-label="Open search"]')?.click();
       }
       // Close suggestions on Escape
       if (e.key === 'Escape') {
@@ -26201,7 +26213,7 @@ function AppContent() {
     // short-circuit, so it just re-requested the plain, unsized original —
     // a wasted duplicate download of the same drummer's image. Only remote
     // spotlight images (not yet migrated to local assets) need this preload.
-    if (apiSpotlight?.image && !isLocalDrummerImage(apiSpotlight.image)) {
+    if (!home && apiSpotlight?.image && !isLocalDrummerImage(apiSpotlight.image)) {
       // Use the criticalCss utility for proper LCP preloading
       const spotlightImageUrl = getOptimizedImageUrl(apiSpotlight.image, {
         width: IMAGE_WIDTHS.medium,
@@ -26209,13 +26221,13 @@ function AppContent() {
       });
       preloadLcpImage(spotlightImageUrl);
     }
-  }, [apiSpotlight]);
+  }, [apiSpotlight, home]);
   
   // Preload above-fold drummer images for faster LCP (Issue #442, #667)
   // This preloads the first 6 drummer card images after data loads
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
-    if (!drummers || drummers.length === 0) return;
+    if (home || !drummers || drummers.length === 0) return;
     
     // Preload first 6 drummer thumbnails (above-fold)
     // Use idle callback to avoid blocking LCP
@@ -26254,7 +26266,7 @@ function AppContent() {
     } else {
       setTimeout(preloadThumbnails, 100);
     }
-  }, [drummers]);
+  }, [drummers, home]);
 
   useEffect(() => {
     const fetchInitialData = async () => {
@@ -32253,11 +32265,20 @@ setShowList(false);
         }
       }} />;
     }
+    if (home) {
+      return (
+        <InstrumentHome
+          theme={theme}
+          dark={isDarkMode}
+          entrances={<InstrumentEntrances theme={theme} />}
+          newsletter={<NewsletterFooter theme={theme} landing />}
+        />
+      );
+    }
     return (
       <UnknownRouteBoundary drummers={drummers} rosterLoaded={drummers.length > 0 && !loadingDrummers} theme={theme}>
       <View style={styles.mainContent} accessibilityRole="main">
         <DrummerList
-          showHomeNewsletter={home}
           theme={theme}
           onSelectDrummer={handleSelectDrummer}
           drummers={drummers}
@@ -32309,9 +32330,9 @@ setShowList(false);
       {!selectedDrummer && !showCompare && !showQuiz && !showPrivacy && !showQuotes && !selectedGear && !showBpmTap && !showBpmRange && !showBirthdayCalendar && !showBandDetail && !showGearFinder && !showBioPage && !showGearIndex && !showGearCategory && !showGearComparison && !showGearComparisonsIndex && !showSpotlights && !showGenrePage && !showGenresList && !showKitBuilder && !showTechniquesIndex && !showTechniqueDetail && !showDrummerVsIndex && !showDrummerVsDetail && <SEOHead drummers={drummers} filters={filters} />}
       {/* Sticky Global Header (Issue #1238) */}
       <StickyGlobalHeader
-        searchValue={searchValue}
-        onSearchChange={selectedDrummer && Platform.OS === 'web' ? text => {
-          // Header searches from a profile open the directory at the typed query.
+        searchValue={home ? '' : searchValue}
+        onSearchChange={(home || selectedDrummer) && Platform.OS === 'web' ? text => {
+          // Header searches open the full directory at the typed query.
           window.history.pushState({}, '', drummerDirectoryURL({ search: text }));
           window.dispatchEvent(new PopStateEvent('popstate'));
         } : handleSearchChange}

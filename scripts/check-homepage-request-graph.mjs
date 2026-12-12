@@ -73,9 +73,34 @@ async function probeHomepage() {
     for (const href of ['/drummers', '/guitar']) {
       await page.locator('a.mf-world[href="' + href + '"]').waitFor({ timeout: 5000 });
     }
-    await page.getByText('Explore metal drummers', { exact: true }).waitFor({ timeout: 5000 });
+    for (const prefix of ['/drummer/', '/guitar/']) {
+      const artists = page.locator(`.mf-picks a[href^="${prefix}"]`);
+      await artists.first().waitFor({ timeout: 5000 });
+      if (await artists.count() !== 3) throw new Error(`Expected three featured profiles under ${prefix}`);
+    }
+    if (await page.locator('a[href^="/drummer/"]').count() !== 3) throw new Error('Full drummer list leaked onto homepage');
+    await page.getByRole('button', { name: 'Subscribe to newsletter' }).waitFor({ timeout: 5000 });
     if (await page.locator('h1').count() !== 1) throw new Error('Expected one homepage H1');
-    return requestedPaths;
+    // Keep the performance sample scoped to the homepage before navigating.
+    const homepagePaths = requestedPaths.slice();
+    const meta = () => page.evaluate(() => ({
+      title: document.title,
+      canonical: document.querySelector('link[rel="canonical"]')?.href,
+      description: document.querySelector('meta[name="description"]')?.content,
+      schema: document.querySelector('script[data-schema="main"]')?.textContent,
+    }));
+    const before = await meta();
+    if (before.canonical !== 'https://metalforge.io/' || !before.schema) throw new Error('Missing homepage metadata');
+    await page.getByLabel('Search drummers', { exact: true }).fill('lars');
+    await page.getByLabel('Go back to home').waitFor({ timeout: 5000 });
+    await page.getByLabel('Go back to home').click();
+    await page.locator('.mf-picks').waitFor({ timeout: 5000 });
+    await page.waitForFunction(() => document.querySelector('link[rel="canonical"]')?.href === 'https://metalforge.io/');
+    if (JSON.stringify(await meta()) !== JSON.stringify(before) ||
+        await page.locator('script[data-schema^="drummers-"]').count()) {
+      throw new Error('Directory metadata persisted after returning home');
+    }
+    return homepagePaths;
   } finally {
     await browser.close();
   }

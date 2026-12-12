@@ -1,3 +1,4 @@
+import homeLinks from '../../packages/frontend/home-links.cjs';
 import { guitarists, guitarMeta } from '../../lib/guitar/catalog.js';
 /**
  * Catchall Meta Tags API Endpoint
@@ -733,6 +734,7 @@ export function getMetaForPath(pathname) {
         { href: '/guitar', label: 'Metal guitarists and signature guitars' },
         { href: '/gear', label: 'Drum gear database' },
         { href: '/tools', label: 'Drumming tools' },
+        ...homeLinks.artists.map(({ name, band, href }) => ({ href, label: `${name} — ${band}` })),
       ],
       image: DEFAULT_IMAGE,
       type: 'website',
@@ -766,6 +768,7 @@ export function getMetaForPath(pathname) {
           description: 'Metal drummer gear, signature licks, guitar rigs and practice guides.',
           logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo.png` },
         },
+        homeLinks.itemList,
       ]),
       // Issue #4863: SpeakableSpecification — last hub/utility page missing it
       // from the site-wide sweep (#4831-#4849).

@@ -116,6 +116,19 @@ export function generateWeeklyBattle(weekNum = getISOWeekNumber(), year = new Da
   };
 }
 
+// The weekly match keeps its original vote key. Other curated pair links
+// have their own results so a shared link can never vote in the wrong poll.
+export function resolveBattle(slug, drummers, weekly = generateWeeklyBattle()) {
+  if (!slug) return weekly;
+  const names = new Map(drummers.map(d => [d.id, generateDrummerSlug(d.name)]));
+  const pair = CURATED_MATCHUPS.find(({drummer1Id, drummer2Id}) =>
+    names.has(drummer1Id) && names.has(drummer2Id) &&
+    getBattleSlug(names.get(drummer1Id), names.get(drummer2Id)) === slug);
+  if (!pair) return null;
+  if (pair.drummer1Id === weekly.drummer1Id && pair.drummer2Id === weekly.drummer2Id) return weekly;
+  return { ...weekly, ...pair, id: `${weekly.id}-${slug}` };
+}
+
 /**
  * Get battle slug from drummer slugs
  * @param {string} slug1 - First drummer's slug

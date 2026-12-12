@@ -78,7 +78,7 @@ on the shared Resend account separate.
 
 1. Reuse the owner's existing Supabase **Wyper** project (`krjrzftflrzskeqqpbiu`).
    Tables live in the private `metalforge_newsletter` schema. Production uses
-   `metalforge_newsletter_app`, granted only usage and table CRUD in that schema.
+   `metalforge_newsletter_app`, granted only usage and table CRUD in that schema. The tools migration also gives this runtime role\n   narrow access to polls and shared rankings in `metalforge_tools`.
    Set `DATABASE_URL` to its transaction-pooler connection (port 6543), and
    `DATABASE_CA_CERT` to Supabase's published PEM CA certificate. The `pg` driver
    verifies TLS and uses unnamed queries with at most two connections per instance.

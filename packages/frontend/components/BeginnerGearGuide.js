@@ -47,7 +47,7 @@ export function getBeginnerGuideSlugFromURL() {
   const pathname = window.location.pathname.replace(/\/+$/, ''); // strip trailing slash
 
   // Legacy alias kept for back-compat.
-  if (pathname === '/beginner-setup') return DEFAULT_BEGINNER_GUIDE_SLUG;
+  if (pathname === '/beginner-setup' || pathname === '/beginner-guide') return DEFAULT_BEGINNER_GUIDE_SLUG;
 
   if (pathname.startsWith('/guides/')) {
     const slug = pathname.slice('/guides/'.length);
@@ -79,7 +79,8 @@ export function updateBeginnerGuideMeta(guide) {
     const title = guide.title;
     const description = guide.description;
     const image = `https://metalforge.io${guide.ogImage}`;
-    const url = `https://metalforge.io/guides/${guide.slug}`;
+    const url = window.location.pathname.replace(/\/+$/, '') === '/beginner-guide'
+      ? 'https://metalforge.io/beginner-guide' : `https://metalforge.io/guides/${guide.slug}`;
 
     document.title = `${title} | MetalForge`;
     setMeta('description', description);

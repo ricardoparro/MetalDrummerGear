@@ -2522,19 +2522,19 @@ export function getMetaForPath(pathname) {
       description: 'Generate an epic metal drummer name in seconds. Perfect for band projects, gaming aliases, or just for fun.',
       image: `${BASE_URL}/images/og/default.png`,
       type: 'website',
-      url: `${BASE_URL}/tools/name-generator`,
+      url: `${BASE_URL}/tools/metal-drummer-name-generator`,
       articleSchema: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
         name: 'Metal Drummer Name Generator',
         applicationCategory: 'UtilitiesApplication',
-        url: `${BASE_URL}/tools/name-generator`,
+        url: `${BASE_URL}/tools/metal-drummer-name-generator`,
         operatingSystem: 'Any',
       }),
       breadcrumbSchema: [
         { name: 'Home', url: BASE_URL },
         { name: 'Tools', url: `${BASE_URL}/tools` },
-        { name: 'Name Generator', url: `${BASE_URL}/tools/name-generator` },
+        { name: 'Name Generator', url: `${BASE_URL}/tools/metal-drummer-name-generator` },
       ],
     };
   }

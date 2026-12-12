@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { getDatabase } from '../../lib/newsletter/database.js';
+import { getDatabase } from '../../lib/database.js';
 import { NewsletterStore } from '../../lib/newsletter/store.js';
 
 export async function migrate(db) {

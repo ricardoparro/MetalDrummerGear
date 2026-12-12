@@ -564,6 +564,8 @@ function isBeginnerGuidePage() {
   const isKnownBeginnerGuide = _beginnerGuideModule?.isBeginnerGuidePage?.() ?? (typeof window !== 'undefined' && (
     window.location.pathname === '/guides/beginner-metal-drummer-setup' ||
     window.location.pathname === '/guides/beginner-metal-drummer-setup/' ||
+    window.location.pathname === '/beginner-guide' ||
+    window.location.pathname === '/beginner-guide/' ||
     window.location.pathname === '/beginner-setup' ||
     window.location.pathname === '/beginner-setup/'
   ));
@@ -1510,9 +1512,9 @@ function getAllBirthdaysSorted() { return _birthdaysModule?.getAllBirthdaysSorte
 function getBirthdaysByMonth(month) { return _birthdaysModule?.getBirthdaysByMonth(month) || []; }
 function getTodaysBirthdays() { return _birthdaysModule?.getTodaysBirthdays() || []; }
 function getUpcomingBirthdays(days) { return _birthdaysModule?.getUpcomingBirthdays(days) || []; }
-function calculateAge(year, month, day) { return _birthdaysModule?.calculateAge(year, month, day) || null; }
-function formatBirthday(dateStr) { return _birthdaysModule?.formatBirthday(dateStr) || ''; }
-function getZodiacSign(dateStr) { return _birthdaysModule?.getZodiacSign(dateStr) || ''; }
+function calculateAge(year, month, day, deathDate) { return _birthdaysModule?.calculateAge(year, month, day, deathDate) ?? null; }
+function formatBirthday(month, day) { return _birthdaysModule?.formatBirthday(month, day) || ''; }
+function getZodiacSign(month, day) { return _birthdaysModule?.getZodiacSign(month, day) || ''; }
 // MONTH_NAMES is a constant, keep inline to avoid extra async load
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 // ==========================================
@@ -10806,7 +10808,7 @@ function BirthdayCalendarPage({ theme, onBack, onSelectDrummer }) {
                   accessibilityRole="button"
                 >
                   <Text style={styles.todayBirthdayName}>
-                    {drummer.name} ({drummer.band}) - {calculateAge(drummer.birthYear, drummer.birthMonth, drummer.birthDay)} years old!
+                    {drummer.name} ({drummer.band}) · {drummer.isLiving ? `${calculateAge(drummer.birthYear, drummer.birthMonth, drummer.birthDay)} years old` : 'In memoriam'}
                   </Text>
                 </TouchableOpacity>
               ))}
@@ -10966,7 +10968,7 @@ function BirthdayCalendarPage({ theme, onBack, onSelectDrummer }) {
                   </View>
                   <View style={styles.birthdayCardFooter}>
                     <Text style={[styles.birthdayCardAge, { color: theme.secondaryText }]}>
-                      {drummer.isLiving ? `${age} years old` : `Lived ${age} years (1975-2021)`}
+                      {drummer.isLiving ? `${age} years old` : `Lived ${age} years (${drummer.birthYear}–${drummer.deathDate?.slice(0, 4)})`}
                     </Text>
                     <Text style={[styles.birthdayCardPlace, { color: theme.secondaryText }]} numberOfLines={2}>
                       📍 {drummer.birthPlace}
@@ -17604,6 +17606,10 @@ function DrummerVsPage({ comparisonSlug, theme, onBack, onSelectDrummer, drummer
   const [votes, setVotes] = useState({ drummer1: 0, drummer2: 0 });
   const [hasVoted, setHasVoted] = useState(false);
   
+  const [submitting, setSubmitting] = useState(false);
+  const [voteError, setVoteError] = useState('');
+  const voteStarted = useRef(false);
+
   // Load comparison data (Issue #650: Support dynamic generation for all drummer pairs)
   useEffect(() => {
     let mounted = true;
@@ -17619,14 +17625,10 @@ function DrummerVsPage({ comparisonSlug, theme, onBack, onSelectDrummer, drummer
           fetch(`/api/battles/vote?battleId=${comparisonSlug}`)
             .then(res => res.json())
             .then(data => {
-              if (mounted) {
-                setVotes({ drummer1: data.votes?.drummer1 || 0, drummer2: data.votes?.drummer2 || 0 });
-                if (data.hasVoted) {
-                  setHasVoted(true);
-                  // Check localStorage for which choice they made
-                  const storedVote = localStorage.getItem(`vs-vote-${comparisonSlug}`);
-                  if (storedVote) setVote(storedVote);
-                }
+              if (mounted && !voteStarted.current && data.votes) {
+                setVotes(data.votes);
+                setHasVoted(data.hasVoted);
+                setVote(data.choice);
               }
             })
             .catch(err => console.error('Failed to load votes:', err));
@@ -17653,43 +17655,31 @@ function DrummerVsPage({ comparisonSlug, theme, onBack, onSelectDrummer, drummer
   }, [comparison, drummer1, drummer2]);
 
   const handleVote = async (choice) => {
-    if (hasVoted) return;
-    
-    // Optimistic update
-    setVote(choice);
-    setHasVoted(true);
-    const newVotes = { ...votes, [choice]: votes[choice] + 1 };
-    setVotes(newVotes);
-    
-    // Store choice locally (to remember which one they picked)
-    if (Platform.OS === 'web' && typeof localStorage !== 'undefined') {
-      localStorage.setItem(`vs-vote-${comparisonSlug}`, choice);
-    }
-
-    // Send vote to API
-    if (Platform.OS === 'web') {
-      try {
-        const res = await fetch(`/api/battles/vote?battleId=${comparisonSlug}`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ choice }),
-        });
-        const data = await res.json();
-        // Update with server counts
-        if (data.votes) {
-          setVotes({ drummer1: data.votes.drummer1, drummer2: data.votes.drummer2 });
-        }
-      } catch (err) {
-        console.error('Failed to submit vote:', err);
-      }
-    }
-
-    if (Platform.OS === 'web' && typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'drummer_vs_vote', {
-        comparison: comparisonSlug,
-        choice: choice,
-        drummer: choice === 'drummer1' ? drummer1?.name : drummer2?.name,
+    if (hasVoted || submitting) return;
+    voteStarted.current = true;
+    setVoteError('');
+    setSubmitting(true);
+    try {
+      const res = await fetch(`/api/battles/vote?battleId=${encodeURIComponent(comparisonSlug)}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ choice }),
       });
+      const data = await res.json();
+      if (!res.ok || !data.hasVoted || !data.votes) throw new Error('Vote not recorded');
+      setVotes(data.votes);
+      setHasVoted(true);
+      setVote(data.choice);
+      if (data.success && Platform.OS === 'web' && typeof window !== 'undefined') {
+        window.gtag?.('event', 'drummer_vs_vote', {
+          comparison: comparisonSlug, choice,
+          drummer: choice === 'drummer1' ? drummer1?.name : drummer2?.name,
+        });
+      }
+    } catch {
+      setVoteError('Your vote could not be confirmed. Please try again.');
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -17813,10 +17803,10 @@ function DrummerVsPage({ comparisonSlug, theme, onBack, onSelectDrummer, drummer
         <View style={{ marginBottom: 24, backgroundColor: theme.card, borderRadius: 12, padding: 20, borderColor: theme.border, borderWidth: 1 }}>
           <Text style={{ fontSize: 20, fontWeight: 'bold', color: theme.text, marginBottom: 16, textAlign: 'center' }}>🗳️ Who's Your Favorite?</Text>
           <View style={[styles.flexRow, styles.gap3, styles.mb4]}>
-            <TouchableOpacity style={{ flex: 1, backgroundColor: vote === 'drummer1' ? theme.primary : theme.background, padding: 16, borderRadius: 8, borderWidth: 2, borderColor: theme.primary, alignItems: 'center', opacity: hasVoted && vote !== 'drummer1' ? 0.6 : 1 }} onPress={() => handleVote('drummer1')} disabled={hasVoted}>
+            <TouchableOpacity style={{ flex: 1, backgroundColor: vote === 'drummer1' ? theme.primary : theme.background, padding: 16, borderRadius: 8, borderWidth: 2, borderColor: theme.primary, alignItems: 'center', opacity: hasVoted && vote !== 'drummer1' ? 0.6 : 1 }} onPress={() => handleVote('drummer1')} disabled={hasVoted || submitting}>
               <Text style={{ color: theme.text, fontWeight: '600', fontSize: 14 }}>{drummer1?.name || 'Drummer 1'}</Text>
             </TouchableOpacity>
-            <TouchableOpacity style={{ flex: 1, backgroundColor: vote === 'drummer2' ? '#3b82f6' : theme.background, padding: 16, borderRadius: 8, borderWidth: 2, borderColor: '#3b82f6', alignItems: 'center', opacity: hasVoted && vote !== 'drummer2' ? 0.6 : 1 }} onPress={() => handleVote('drummer2')} disabled={hasVoted}>
+            <TouchableOpacity style={{ flex: 1, backgroundColor: vote === 'drummer2' ? '#3b82f6' : theme.background, padding: 16, borderRadius: 8, borderWidth: 2, borderColor: '#3b82f6', alignItems: 'center', opacity: hasVoted && vote !== 'drummer2' ? 0.6 : 1 }} onPress={() => handleVote('drummer2')} disabled={hasVoted || submitting}>
               <Text style={{ color: theme.text, fontWeight: '600', fontSize: 14 }}>{drummer2?.name || 'Drummer 2'}</Text>
             </TouchableOpacity>
           </View>
@@ -17833,7 +17823,9 @@ function DrummerVsPage({ comparisonSlug, theme, onBack, onSelectDrummer, drummer
               </View>
             </View>
           )}
-          {!hasVoted && <Text style={{ color: theme.secondaryText, fontSize: 13, textAlign: 'center' }}>Cast your vote to see the results!</Text>}
+          {!hasVoted && <Text accessibilityLiveRegion="polite" style={{ color: theme.secondaryText, fontSize: 13, textAlign: 'center' }}>
+            {voteError || (submitting ? 'Recording vote…' : 'Cast your vote to see the results!')}
+          </Text>}
         </View>
 
         {/* Gear Comparison */}
@@ -19956,17 +19948,24 @@ function BattlePage(props) {
     preloadBattles().then(() => { if (mounted) setReady(true); });
     return () => { mounted = false; };
   }, []);
-  if (!ready) {
+  if (!ready || !props.drummers.length) {
     return (
       <View style={[styles.detailContainer, { backgroundColor: props.theme.background, alignItems: 'center', justifyContent: 'center' }]}>
         <ActivityIndicator size="large" color={props.theme.primary} />
       </View>
     );
   }
-  return <BattlePageInner {...props} />;
+  const battle = _battlesModule.resolveBattle(props.battleSlug, props.drummers);
+  if (!battle) return (
+    <View style={[styles.detailContent, { backgroundColor: props.theme.background }]}>
+      <Text style={{ color: props.theme.text }}>Battle not found</Text>
+      <TouchableOpacity onPress={props.onBack}><Text style={{ color: props.theme.artistLink }}>← Back to Home</Text></TouchableOpacity>
+    </View>
+  );
+  return <BattlePageInner {...props} battle={battle} key={battle.id} />;
 }
 
-function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
+function BattlePageInner({ theme, drummers, onBack, battleSlug, battle }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   
@@ -19977,8 +19976,8 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
   const [votedFor, setVotedFor] = useState(null);
   const [showShareMenu, setShowShareMenu] = useState(false);
   
-  // Get current battle
-  const battle = useMemo(() => generateWeeklyBattle(), []);
+  const [voteError, setVoteError] = useState('');
+  const votingStarted = useRef(false);
   
   // Find drummers for the battle
   const drummer1 = useMemo(() => 
@@ -20009,19 +20008,15 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
   
   // Load initial vote state and fetch votes
   useEffect(() => {
-    // Check localStorage for existing vote
-    const existingVote = getUserVote(battle.id);
-    if (existingVote) {
-      setHasVoted(true);
-      setVotedFor(existingVote);
-    }
-    
     // Fetch current vote counts from API
     const fetchVotes = async () => {
       try {
         const res = await fetch(`/api/battles/vote?battleId=${battle.id}`);
         if (res.ok) {
           const data = await res.json();
+          if (votingStarted.current) return;
+          setHasVoted(data.hasVoted);
+          if (data.choice) setVotedFor(data.choice === 'drummer1' ? battle.drummer1Id : battle.drummer2Id);
           // API returns { votes: { drummer1, drummer2 } }
           setVotes({ 
             votes1: data.votes?.drummer1 || 0, 
@@ -20034,25 +20029,28 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
     };
     
     fetchVotes();
-  }, [battle.id]);
+  }, [battle.id, battle.drummer1Id, battle.drummer2Id]);
   
   // Update SEO meta
   useEffect(() => {
     if (drummer1 && drummer2) {
-      updateBattleMeta(drummer1, drummer2, currentBattleSlug);
+      if (battleSlug) updateBattleMeta(drummer1, drummer2, currentBattleSlug);
+      else updateBattleMeta();
     }
-  }, [drummer1, drummer2, currentBattleSlug]);
+  }, [drummer1, drummer2, currentBattleSlug, battleSlug]);
   
   // Handle vote
   const handleVote = async (drummer, position) => {
     if (hasVoted || isVoting) return;
     
+    votingStarted.current = true;
+    setVoteError('');
     setIsVoting(true);
     
     try {
       // Submit vote to API - position is 1 or 2, API expects 'drummer1' or 'drummer2'
       const choice = position === 1 ? 'drummer1' : 'drummer2';
-      const res = await fetch('/api/battles/vote', {
+      const res = await fetch(`/api/battles/vote?battleId=${encodeURIComponent(battle.id)}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -20061,24 +20059,30 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
         }),
       });
       
-      if (res.ok) {
-        const data = await res.json();
+      if (!res.ok) throw new Error('Vote unavailable');
+      const data = await res.json();
+      if (data.success || data.error === 'Already voted') {
         // API returns { votes: { drummer1, drummer2 } }
         setVotes({ 
           votes1: data.votes?.drummer1 || 0, 
           votes2: data.votes?.drummer2 || 0 
         });
         
+        setHasVoted(true);
+        if (!data.success) {
+          setVotedFor(data.choice === 'drummer1' ? battle.drummer1Id : battle.drummer2Id);
+          setVoteError('This browser has already voted in this battle.');
+          return;
+        }
         // Save to localStorage
         saveUserVote(battle.id, drummer.id);
-        setHasVoted(true);
         setVotedFor(drummer.id);
         
         // Track GA4 event
         trackBattleVote(drummer, battle.id);
-      }
+      } else throw new Error('Vote not recorded');
     } catch (error) {
-      console.error('Vote failed:', error);
+      setVoteError('Your vote could not be confirmed. Please try again.');
     } finally {
       setIsVoting(false);
     }
@@ -20136,11 +20140,11 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
             <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Home</Text>
           </TouchableOpacity>
           
-          <Text style={[styles.battlePageTitle, { color: theme.text }]}>
-            🥊 Drummer Battle
+          <Text style={[styles.battlePageTitle, { color: theme.text, fontSize: isMobile ? 28 : 34 }]}>
+            Drummer Battle
           </Text>
           <Text style={[styles.battlePageSubtitle, { color: theme.secondaryText }]}>
-            Who has better gear? You decide!
+            {battle.title} · Which setup would you play?
           </Text>
           
           {/* Timer */}
@@ -20152,26 +20156,24 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
         </View>
         
         {/* Battle Arena */}
-        <View style={[styles.battleArena, { borderColor: theme.border }]}>
+        <View style={[styles.battleArena, { borderColor: theme.border }, isMobile && { padding: 0, borderWidth: 0, gap: 8 }]}>
           {/* Drummer 1 */}
-          <TouchableOpacity
+          <View
             style={[
-              styles.battleDrummerCard,
+              styles.battleDrummerCard, isMobile && { padding: 10, minWidth: 0 },
               { backgroundColor: theme.card, borderColor: votedFor === drummer1.id ? theme.primary : theme.border },
               votedFor === drummer1.id && styles.battleDrummerCardVoted,
             ]}
-            onPress={() => !hasVoted && handleVote(drummer1, 1)}
-            disabled={hasVoted || isVoting}
           >
             <ImageWithFallback
               source={{ uri: drummer1.image }}
-              style={styles.battleDrummerImage}
+              style={[styles.battleDrummerImage, isMobile && { width: 76, height: 76 }]}
               width={120}
               height={120}
               imageContext="card"
               accessibilityLabel={`Photo of ${drummer1.name}`}
             />
-            <Text style={[styles.battleDrummerName, { color: theme.text }]}>
+            <Text style={[styles.battleDrummerName, { color: theme.text }, isMobile && { fontSize: 17 }]}>
               {drummer1.name}
             </Text>
             <Text style={[styles.battleDrummerBand, { color: theme.secondaryText }]}>
@@ -20195,11 +20197,13 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
                 </Text>
               </View>
             ) : (
-              <View style={[styles.battleVoteBtn, { backgroundColor: theme.primary }]}>
+              <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Vote for ${drummer1.name}`}
+                onPress={() => handleVote(drummer1, 1)} disabled={isVoting}
+                style={[styles.battleVoteBtn, { backgroundColor: '#c32121', marginTop: 'auto' }]}>
                 <Text style={styles.battleVoteBtnText}>
                   {isVoting ? '...' : 'Vote'}
                 </Text>
-              </View>
+              </TouchableOpacity>
             )}
             
             {votedFor === drummer1.id && (
@@ -20213,36 +20217,34 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
               onPress={() => handleDrummerClick(drummer1)}
               style={styles.battleGearLink}
             >
-              <Text style={[styles.battleGearLinkText, { color: theme.primary }]}>
+              <Text style={[styles.battleGearLinkText, { color: theme.artistLink }]}>
                 View Gear →
               </Text>
             </TouchableOpacity>
-          </TouchableOpacity>
+          </View>
           
           {/* VS Divider */}
-          <View style={styles.battleVsDivider}>
-            <Text style={[styles.battleVsText, { color: theme.primary }]}>VS</Text>
+          <View style={[styles.battleVsDivider, isMobile && {paddingHorizontal: 0}]}>
+            <Text style={[styles.battleVsText, { color: theme.artistLink, fontSize: isMobile ? 14 : 22 }]}>VS</Text>
           </View>
           
           {/* Drummer 2 */}
-          <TouchableOpacity
+          <View
             style={[
-              styles.battleDrummerCard,
+              styles.battleDrummerCard, isMobile && { padding: 10, minWidth: 0 },
               { backgroundColor: theme.card, borderColor: votedFor === drummer2.id ? theme.primary : theme.border },
               votedFor === drummer2.id && styles.battleDrummerCardVoted,
             ]}
-            onPress={() => !hasVoted && handleVote(drummer2, 2)}
-            disabled={hasVoted || isVoting}
           >
             <ImageWithFallback
               source={{ uri: drummer2.image }}
-              style={styles.battleDrummerImage}
+              style={[styles.battleDrummerImage, isMobile && { width: 76, height: 76 }]}
               width={120}
               height={120}
               imageContext="card"
               accessibilityLabel={`Photo of ${drummer2.name}`}
             />
-            <Text style={[styles.battleDrummerName, { color: theme.text }]}>
+            <Text style={[styles.battleDrummerName, { color: theme.text }, isMobile && { fontSize: 17 }]}>
               {drummer2.name}
             </Text>
             <Text style={[styles.battleDrummerBand, { color: theme.secondaryText }]}>
@@ -20266,11 +20268,13 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
                 </Text>
               </View>
             ) : (
-              <View style={[styles.battleVoteBtn, { backgroundColor: theme.primary }]}>
+              <TouchableOpacity accessibilityRole="button" accessibilityLabel={`Vote for ${drummer2.name}`}
+                onPress={() => handleVote(drummer2, 2)} disabled={isVoting}
+                style={[styles.battleVoteBtn, { backgroundColor: '#c32121', marginTop: 'auto' }]}>
                 <Text style={styles.battleVoteBtnText}>
                   {isVoting ? '...' : 'Vote'}
                 </Text>
-              </View>
+              </TouchableOpacity>
             )}
             
             {votedFor === drummer2.id && (
@@ -20284,13 +20288,14 @@ function BattlePageInner({ theme, drummers, onBack, battleSlug }) {
               onPress={() => handleDrummerClick(drummer2)}
               style={styles.battleGearLink}
             >
-              <Text style={[styles.battleGearLinkText, { color: theme.primary }]}>
+              <Text style={[styles.battleGearLinkText, { color: theme.artistLink }]}>
                 View Gear →
               </Text>
             </TouchableOpacity>
-          </TouchableOpacity>
+          </View>
         </View>
         
+        {voteError && <Text accessibilityRole="alert" style={{ color: theme.text, marginBottom: 12 }}>{voteError}</Text>}
         {/* Vote Count */}
         <View style={[styles.battleVoteCount, { backgroundColor: theme.card, borderColor: theme.border }]}>
           <Text style={[styles.battleVoteCountText, { color: theme.text }]}>
@@ -21793,7 +21798,7 @@ function getBirthdayMonthFromURL() {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return null;
   const params = new URLSearchParams(window.location.search);
   const month = params.get('month');
-  return month ? parseInt(month, 10) : null;
+  return /^(?:[1-9]|1[0-2])$/.test(month) ? Number(month) : null;
 }
 
 // Update URL with selected month
@@ -32263,6 +32268,7 @@ setShowList(false);
     if (showDrummerVsDetail && drummerVsSlug) {
       return (
         <DrummerVsPage
+          key={drummerVsSlug}
           comparisonSlug={drummerVsSlug}
           theme={theme}
           onBack={handleBackFromDrummerVs}
@@ -36347,7 +36353,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
   },
   upcomingBirthdayLeft: {
-    flex: 1,
+    flex: 1, minWidth: 0, marginRight: 12,
   },
   upcomingBirthdayName: {
     fontSize: 16,

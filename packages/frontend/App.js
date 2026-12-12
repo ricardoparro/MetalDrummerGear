@@ -308,6 +308,7 @@ import RelatedDrummersBlock from './components/RelatedDrummersBlock';
 import instruments from './instruments.cjs';
 import { itemList as featuredItemList } from './home-links.cjs';
 import InstrumentHome from './components/InstrumentHome';
+import { edition as newsletterEdition } from '../../lib/newsletter/editions';
 import ContinueExploringRail from './components/ContinueExploringRail';
 import { recordRecentlyViewed } from './utils/recentlyViewed';
 // Shared-Gear Drummers internal-linking block (Issue #1006, split 2/3 of #874)
@@ -25369,6 +25370,9 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   
+  const [expanded, setExpanded] = useState(false);
+  const compact = !landing && !embedded;
+
   // Check localStorage for dismissal (7-day expiration)
   const [isDismissed, setIsDismissed] = useState(() => {
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
@@ -25400,18 +25404,16 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
     setIsDismissed(true);
   };
 
-  // Only trust confirmations from the durable-storage signup flow.
-  // The legacy metalforge_subscribed flag could be set after a log-only signup.
-  const [isSubscribed, setIsSubscribed] = useState(() => {
-    if (Platform.OS === 'web' && typeof window !== 'undefined') {
-      try {
-        return localStorage.getItem('metalforge_newsletter_saved_v1') === 'true';
-      } catch {
-        return false;
-      }
-    }
-    return false;
+  // The original durable signup key only covers the drum edition.
+  const keys = { drums: 'metalforge_newsletter_saved_v1', guitar: 'metalforge_newsletter_guitar_saved_v1' };
+  const [saved, setSaved] = useState(() => {
+    try {
+      return { drums: localStorage.getItem(keys.drums) === 'true', guitar: localStorage.getItem(keys.guitar) === 'true' };
+    } catch { return {}; }
   });
+  const [instrument, setInstrument] = useState(landing && saved.drums && !saved.guitar ? 'guitar' : 'drums');
+  const list = newsletterEdition(instrument);
+  const isSubscribed = saved[instrument];
 
   // All useState hooks must be called before any conditional returns (React Rules of Hooks)
   const [email, setEmail] = useState('');
@@ -25426,7 +25428,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
   }, [embedded, isDismissed, onVisibilityChange]);
 
   // If dismissed, don't render the component (must be after all hooks)
-  if (isDismissed && !embedded) {
+  if (isDismissed && !embedded && !landing) {
     return null;
   }
 
@@ -25451,25 +25453,25 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
       const response = await fetch('/api/newsletter/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, gdprConsent: true, source }),
+        body: JSON.stringify({ email, gdprConsent: true, source, instrument }),
       });
       
       const data = await response.json();
       
-      if (!response.ok) {
+      if (!response.ok || !data.success || data.instrument !== instrument) {
         throw new Error(data.error || 'Failed to subscribe');
       }
       
-      setSuccessMessage(data.message || "You're on the list. Look out for Behind the Kit, our metal drumming roundup.");
-      setIsSubscribed(true);
+      setSuccessMessage(data.message);
+      setSaved(previous => ({ ...previous, [instrument]: true }));
       setEmail('');
       setGdprConsent(false);
       // Signups were invisible in GA4 (only the automatic form_start existed).
-      trackEvent('newsletter_subscribe', { method: source === 'quiz' ? 'quiz' : 'footer_panel' });
+      trackEvent('newsletter_subscribe', { instrument, method: landing ? 'homepage' : source === 'quiz' ? 'quiz' : 'footer_panel' });
       
       // Save to localStorage
       try {
-        localStorage.setItem('metalforge_newsletter_saved_v1', 'true');
+        localStorage.setItem(keys[instrument], 'true');
       } catch {}
       
     } catch (err) {
@@ -25481,12 +25483,29 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
 
   // For web, render the newsletter form
   if (Platform.OS === 'web') {
+    if (compact && !expanded) {
+      return (
+        <footer style={{ display: 'flex', alignItems: 'center', justifyContent: 'center',
+          gap: isMobile ? 16 : 32, padding: '0 12px', borderTop: `1px solid ${theme.border}`,
+          background: theme.card, fontSize: 13, color: theme.secondaryText }}>
+          <button type="button" onClick={() => setExpanded(true)} aria-expanded="false"
+            style={{ cursor: 'pointer', border: 0, background: 'none', color: theme.text,
+              fontSize: 14, fontWeight: 600, minHeight: 44, padding: 0 }}>
+            {isSubscribed ? '✓ Behind the Kit' : 'Drum newsletter'} ↑
+          </button>
+          <a href="/facts" style={{ color: 'inherit' }}>Quick Facts</a>
+          <button type="button" onClick={handleDismiss} aria-label="Dismiss newsletter panel"
+            style={{ minWidth: 36, minHeight: 44, fontSize: 16, color: 'inherit', border: 0, background: 'none', cursor: 'pointer' }}>✕</button>
+        </footer>
+      );
+    }
     return (
-      <View style={[styles.newsletterFooter, !embedded && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' },
+      <View style={[styles.newsletterFooter, !embedded && !landing && !isMobile && { paddingRight: 48 }, { backgroundColor: theme.card, borderTopColor: theme.border, position: 'relative' },
+        compact && { maxHeight: '65vh', overflow: 'auto' },
         landing && { paddingVertical: 24, borderWidth: 1, borderColor: theme.border, borderRadius: 14 }]}>
-        {/* Close button */}
-        {!embedded && <TouchableOpacity
-          onPress={handleDismiss}
+        {/* Inline forms always remain available. */}
+        {!embedded && !landing && <TouchableOpacity
+          onPress={() => setExpanded(false)}
           style={{
             position: 'absolute',
             top: 12,
@@ -25499,25 +25518,41 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
             justifyContent: 'center',
             zIndex: 10,
           }}
-          accessibilityLabel="Dismiss newsletter panel"
+          accessibilityLabel="Collapse newsletter panel"
           accessibilityRole="button"
         >
           <Text style={{ color: theme.secondaryText, fontSize: 16, fontWeight: '600' }}>✕</Text>
         </TouchableOpacity>}
         <View style={[styles.newsletterContainer, landing && { maxWidth: 1040, gap: 20 }, isMobile && styles.newsletterContainerMobile]}>
-          <View style={[styles.newsletterTextSection, !embedded && isMobile && { paddingRight: 26 }]}>
+          <View style={[styles.newsletterTextSection, !embedded && !landing && isMobile && { paddingRight: 26 }]}>
+            {landing && (
+              <div className="mf-editions" role="group" aria-label="Monthly newsletter">
+                {['drums', 'guitar'].map(key => (
+                  <button type="button" key={key} aria-pressed={instrument === key} disabled={isLoading}
+                    onClick={() => {
+                      if (key === instrument) return;
+                      setInstrument(key);
+                      setGdprConsent(false);
+                      setSuccessMessage('');
+                      setError('');
+                    }}>
+                    {key === 'guitar' ? 'Guitar' : 'Drums'}
+                  </button>
+                ))}
+              </div>
+            )}
             <Text style={[styles.newsletterTitle, { color: theme.text }, landing && { fontSize: 22, marginBottom: 6 }]}>
-              {landing ? 'Behind the Kit' : '🥁 Behind the Kit by MetalForge'}
+              {landing ? list.name : '🥁 Behind the Kit by MetalForge'}
             </Text>
             <Text style={[styles.newsletterSubtitle, { color: theme.secondaryText }, landing && { lineHeight: 21, maxWidth: 410 }]}>
-              Get metal drumming news, standout performances and gear in your inbox every month.
+              {list.summary}
             </Text>
           </View>
 
           {isSubscribed || successMessage ? (
-            <View style={styles.newsletterSuccessContainer}>
+            <View accessibilityLiveRegion="polite" style={styles.newsletterSuccessContainer}>
               <Text style={[styles.newsletterSuccess, { color: theme.text }]}>
-                {successMessage || "✓ You're on the list. Look out for Behind the Kit, our metal drumming roundup."}
+                {successMessage || `✓ You're on the list. Look out for ${list.name}, our ${list.topic} roundup.`}
               </Text>
             </View>
           ) : (
@@ -25608,8 +25643,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
                   }}
                 />
                 <span>
-                  I agree to receive newsletter emails about gear updates and drummer content. 
-                  Unsubscribe using the link in any email, or contact privacy@metalforge.io. See our{' '}
+                  I agree to receive {list.name}, the monthly {list.topic} newsletter. Unsubscribe anytime.{' '}
                   <a 
                     href="/privacy" 
                     style={landing ? { color: 'inherit' } : styles.textDecor2}
@@ -25622,7 +25656,7 @@ function NewsletterFooter({ theme, source = 'footer_cta', embedded = false, land
               
               {/* Error Message */}
               {error && (
-                <Text style={{ color: colors.semantic.error, fontSize: 13, marginTop: -4 }}>
+                <Text accessibilityRole="alert" style={{ color: colors.semantic.error, fontSize: 13, marginTop: -4 }}>
                   {error}
                 </Text>
               )}
@@ -32271,7 +32305,7 @@ setShowList(false);
           theme={theme}
           dark={isDarkMode}
           entrances={<InstrumentEntrances theme={theme} />}
-          newsletter={<NewsletterFooter theme={theme} landing />}
+          newsletter={<NewsletterFooter theme={theme} source="homepage" landing />}
         />
       );
     }

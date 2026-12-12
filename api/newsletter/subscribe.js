@@ -1,4 +1,5 @@
 // Signup persists the subscriber and Telegram outbox atomically before reporting success.
+import { edition, instruments } from '../../lib/newsletter/editions.js';
 import { getStore as defaultGetStore, flushNotifications } from '../../lib/newsletter/service.js';
 
 // Common disposable email domains to reject
@@ -58,8 +59,10 @@ export function createNewsletterHandler({ getStore = defaultGetStore, notify } =
     });
 
     try {
-      const { email, gdprConsent, source: requestedSource } = req.body || {};
-      const source = requestedSource === 'quiz' ? 'quiz' : 'footer_cta';
+      const { email, gdprConsent, source: requestedSource, instrument = 'drums' } = req.body || {};
+      if (!instruments.includes(instrument)) return res.status(400).json({ error: 'Select a newsletter.' });
+      const list = edition(instrument);
+      const source = ['quiz', 'homepage', 'guitar_directory', 'guitar_profile'].includes(requestedSource) ? requestedSource : 'footer_cta';
 
       // Validate required fields
       if (typeof email !== 'string' || !email.trim()) {
@@ -90,14 +93,15 @@ export function createNewsletterHandler({ getStore = defaultGetStore, notify } =
       try { store = await getStore(); } catch { /* Missing configuration fails closed. */ }
       if (!store) return res.status(503).json({ error: 'Signups are temporarily unavailable. Please try again later.' });
       if (!(await store.allowSignup(clientIP))) return res.status(429).json({ error: 'Too many subscription attempts. Please try again later.' });
-      const subscription = await store.subscribe({ email: normalizedEmail, source });
-      if (!subscription) return res.status(409).json({ error: 'This email is already registered. If you left the list, contact privacy@metalforge.io to rejoin.' });
+      const subscription = await store.subscribe({ email: normalizedEmail, source, instrument });
+      if (!subscription) return res.status(409).json({ error: 'This address is already registered or cannot be added to this list. Contact privacy@metalforge.io for help.' });
       // Persistence already succeeded. Notification failure stays queued and must not hide success.
       let notified = false;
       try { notified = (await flushNotifications(store, notify, 1)) > 0; } catch { console.warn('[Newsletter] Notification remains queued'); }
       return res.status(200).json({
         success: true,
-        message: "You're on the list. Look out for Behind the Kit, our metal drumming roundup.",
+        message: `You're on the list. Look out for ${list.name}, our ${list.topic} roundup.`,
+        instrument,
         notified,
       });
 

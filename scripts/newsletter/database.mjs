@@ -3,8 +3,10 @@ import { getDatabase } from '../../lib/newsletter/database.js';
 import { NewsletterStore } from '../../lib/newsletter/store.js';
 
 export async function migrate(db) {
-  const sql=await readFile(new URL('../../migrations/001-newsletter.sql',import.meta.url),'utf8');
-  for(const statement of sql.split(';').map(s=>s.trim()).filter(Boolean))await db.query(statement);
+  for (const file of ['001-newsletter.sql','002-newsletter-instruments.sql','003-newsletter-independent-signups.sql']) {
+    const sql = await readFile(new URL('../../migrations/' + file, import.meta.url), 'utf8');
+    for (const statement of sql.split(';').map(s=>s.trim()).filter(Boolean)) await db.query(statement);
+  }
 }
 export async function openStore({local=false,memory=false}={}) {
   if(local||memory){

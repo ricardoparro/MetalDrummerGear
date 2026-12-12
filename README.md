@@ -61,18 +61,16 @@ packages/
 .roadie/        # Roadie agent configuration
 ```
 
-## Newsletter — Behind the Kit
+## Monthly newsletters
 
-Consent-based signup saves to PostgreSQL before notifying Telegram. A durable
-outbox retries failed notifications. The scheduled collector finds metal drumming
-stories, prepares a monthly draft (weekly configurable), and sends a private
-review link to Telegram. Approving the saved draft queues individual emails via
-Resend, with unsubscribe links and delivery/bounce tracking.
+**Behind the Kit** covers metal drumming and **Behind the Riff** covers guitar.
+The homepage lets readers choose an edition. Each signup saves separate consent
+in Supabase before notifying Telegram. The two editions have independent drafts,
+recipient lists, review links and unsubscribe links. Signed Resend events track
+delivery and suppress bounced or complaining addresses across both lists.
 
-**Production activation still requires database and email configuration.** Nothing
-is mailed without sender setup, `NEWSLETTER_SEND_ENABLED=true`, and explicit
-approval of an edition. The recovered subscribers currently live in the private
-local database, outside Git. See [setup, operation and recovery](docs/newsletter.md)
+Only explicit approval of a saved edition can queue mail. See
+[setup, operation and recovery](docs/newsletter.md)
 and the [initial project audit](docs/audits/2026-11-27-project-newsletter-audit.md).
 
 ```bash

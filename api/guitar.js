@@ -1,3 +1,4 @@
+import { edition } from '../lib/newsletter/editions.js';
 import { rigs } from '../lib/guitar/rigs.js';
 import { portraits, portraitPath } from '../lib/guitar/portraits.js';
 import analytics from '../packages/frontend/scripts/ga-loader.cjs';
@@ -126,6 +127,26 @@ function profile(g) {
     </section>${credits([g, ...others])}`;
 }
 
+function newsletter(profile) {
+  const list = edition('guitar');
+  return `<section class="panel signup" id="newsletter" aria-labelledby="newsletter-title">
+    <div><h2 id="newsletter-title">${list.name}</h2><p>${list.summary}</p></div>
+    <div>
+      <form method="post" hidden data-source="${profile ? 'guitar_profile' : 'guitar_directory'}">
+        <div class="signup-fields">
+          <input type="email" placeholder="Enter your email" aria-label="Email address for newsletter signup" autocomplete="email" required maxlength="254">
+          <button type="submit" aria-label="Subscribe to newsletter">Subscribe</button>
+        </div>
+        <label><input type="checkbox" required>
+          <span>I agree to receive ${list.name}, the monthly ${list.topic} newsletter. Unsubscribe anytime. <a href="/privacy">Privacy Policy</a>.</span>
+        </label>
+      </form>
+      <div class="signup-result" aria-live="polite"></div>
+      <noscript>Enable JavaScript to subscribe.</noscript>
+    </div>
+  </section>`;
+}
+
 export function renderGuitar(g) {
   const { url, title, description, image } = guitarMeta(g);
   const crumbs = [['MetalForge', '/'], ['Guitar', '/guitar']];
@@ -142,13 +163,13 @@ export function renderGuitar(g) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escape(title)}</title><meta name="description" content="${escape(description)}">
-    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=3">
+    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=4">
     <meta property="og:url" content="${url}"><meta property="og:type" content="website">
     <meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}">
     <meta property="og:image" content="${image}">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>
-    ${ga}<script src="/guitar.js?v=2"></script></head><body>
+    ${ga}<script src="/guitar.js?v=3"></script></head><body>
     <header><nav aria-label="Primary navigation">
       <a class="logo" href="/" aria-label="MetalForge home">METAL<span>FORGE</span></a>
       <a class="find" href="${g ? '/guitar' : ''}#search" aria-label="Find a guitarist">🔍 <span>Search guitarists…</span></a>
@@ -159,6 +180,7 @@ export function renderGuitar(g) {
     </nav></header>
     <main>
     ${g ? profile(g) : directory()}
+    ${newsletter(g)}
     <footer><a href="/">MetalForge</a> / <a href="/drummers">Explore metal drummers →</a></footer>
     </main></body></html>`;
 }

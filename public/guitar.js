@@ -45,6 +45,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  setupNewsletter();
+
   // Search terms stay in the browser. The full catalog is available without JS.
   const filters = document.querySelector('.filters');
   if (!filters) return;
@@ -101,3 +103,49 @@ document.addEventListener('DOMContentLoaded', () => {
   filter();
   if (location.hash === '#search') search.focus();
 });
+
+function setupNewsletter() {
+  const form = document.querySelector('#newsletter form');
+  if (!form) return;
+  const key = 'metalforge_newsletter_guitar_saved_v1';
+  const result = document.querySelector('.signup-result');
+  const email = form.querySelector('[type=email]');
+  const consent = form.querySelector('[type=checkbox]');
+  const submit = form.querySelector('button');
+  try {
+    if (localStorage.getItem(key) === 'true') {
+      result.textContent = '✓ You’re on the list for Behind the Riff.';
+      return;
+    }
+  } catch {}
+  form.hidden = false;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (submit.disabled || !consent.checked || !form.reportValidity()) return;
+    const source = form.dataset.source;
+    result.textContent = '';
+    submit.disabled = email.disabled = consent.disabled = true;
+    submit.textContent = 'Subscribing…';
+    try {
+      const response = await fetch('/api/newsletter/subscribe', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email.value, instrument: 'guitar', source, gdprConsent: true }),
+      });
+      const data = await response.json();
+      if (!response.ok || !data.success || data.instrument !== 'guitar') {
+        result.textContent = data.error || 'Unable to subscribe. Please try again.';
+        return;
+      }
+      form.reset();
+      form.hidden = true;
+      result.textContent = data.message;
+      try { localStorage.setItem(key, 'true'); } catch {}
+      window.gtag?.('event', 'newsletter_subscribe', { instrument: 'guitar', method: source });
+    } catch {
+      result.textContent = 'Unable to confirm your signup. Please try again.';
+    } finally {
+      submit.disabled = email.disabled = consent.disabled = false;
+      submit.textContent = 'Subscribe';
+    }
+  });
+}

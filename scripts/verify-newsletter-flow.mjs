@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { chromium, expect } from '@playwright/test';
 import { createNewsletterHandler } from '../api/newsletter/subscribe.js';
+import guitar from '../api/guitar.js';
 import init from '../api/init/index.js';
 import { QUIZ_QUESTIONS } from '../packages/frontend/data/quizData.js';
 import { createTestStore } from '../tests/helpers/newsletter-store.mjs';
@@ -30,6 +31,11 @@ const server = createServer(async (req, res) => {
       submissions.push(req.body);
       return await handler(req, res);
     }
+    if (url.pathname === '/guitar' || url.pathname.startsWith('/guitar/')) {
+      res.send = html => res.end(html);
+      req.query = url.pathname === '/guitar' ? { hub: '1' } : { slug: url.pathname.split('/')[2] };
+      return guitar(req,res);
+    }
     if (url.pathname === '/api/init') return init(req, res);
     let file = path.resolve(dist, '.' + decodeURIComponent(url.pathname));
     if (file !== path.resolve(dist) && !file.startsWith(dist)) return res.status(403).end();
@@ -53,7 +59,15 @@ try {
   await context.addInitScript(() => localStorage.setItem('metalforge_subscribed', 'true'));
   await page.goto(`${origin}/?ci_test=1`);
   const email = page.getByRole('textbox', { name: 'Email address for newsletter signup' });
+  const guitarTab = page.getByRole('button', {name:'Guitar',exact:true});
   await email.fill('footer@example.com');
+  await page.locator('input[type=checkbox]').check();
+  await guitarTab.click();
+  await expect(page.locator('input[type=checkbox]')).not.toBeChecked();
+  await expect(page.getByText('Behind the Riff',{exact:true})).toBeVisible();
+  await page.getByRole('group',{name:'Monthly newsletter'}).screenshot({path:'/tmp/mf-news-tabs.png'});
+  await page.getByRole('button',{name:'Drums',exact:true}).click();
+  await expect(email).toHaveValue('footer@example.com');
   await page.getByRole('button', { name: 'Subscribe to newsletter', exact: true }).click();
   await expect(page.getByText('Please agree to receive emails to subscribe')).toBeVisible();
   assert.equal(submissions.length, 0);
@@ -64,10 +78,41 @@ try {
   store = testDatabase.store;
   await page.getByRole('button', { name: 'Subscribe to newsletter', exact: true }).click();
   await expect(page.getByText("You're on the list. Look out for Behind the Kit, our metal drumming roundup.")).toBeVisible();
-  assert.equal((await store.query('SELECT source FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1', ['footer@example.com']))[0].source, 'footer_cta');
+  assert.equal((await store.query('SELECT source FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1', ['footer@example.com']))[0].source, 'homepage');
   await expect(page.getByText('🤘 Take Quiz', { exact: true })).toHaveCount(0);
   await page.screenshot({ path: '/tmp/metalforge-newsletter-audit-mobile.png', fullPage: true });
 
+  // Reload with the legacy drummer confirmation. The guitar form still works.
+  await page.reload();
+  await expect(guitarTab).toHaveAttribute('aria-pressed','true');
+  await email.fill('footer@example.com');
+  await page.locator('input[type=checkbox]').check();
+  await page.getByRole('button',{name:'Subscribe to newsletter',exact:true}).click();
+  await expect(page.getByText(/You're on the list. Look out for Behind the Riff/)).toBeVisible();
+  assert.equal(await store.activeCount('guitar'),1);
+  assert.equal(await store.activeCount('drums'),1);
+  await page.goto(`${origin}/guitar?ci_test=1`);
+  await expect(page.getByText(/on the list for Behind the Riff/)).toBeVisible();
+  await expect(email).not.toBeVisible();
+  for (const [path,source,width] of [['/guitar','guitar_directory',390],['/guitar/james-hetfield','guitar_profile',1200]]) {
+    await page.evaluate(()=>localStorage.removeItem('metalforge_newsletter_guitar_saved_v1'));
+    await page.setViewportSize({width,height:844});
+    await page.goto(`${origin}${path}?ci_test=1`);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+    await email.fill(source+'@example.com');
+    await page.locator('#newsletter').screenshot({path:`/tmp/mf-${source}.png`});
+    const before = submissions.length;
+    await page.getByRole('button',{name:'Subscribe to newsletter'}).click();
+    assert.equal(submissions.length,before);
+    await page.locator('#newsletter input[type=checkbox]').check();
+    await page.getByRole('button',{name:'Subscribe to newsletter'}).click();
+    await expect(page.getByText(/You're on the list. Look out for Behind the Riff/)).toBeVisible();
+    assert.equal(submissions.at(-1).instrument,'guitar');
+    assert.equal(submissions.at(-1).source,source);
+  }
+  assert.equal(await store.activeCount('guitar'),3);
+  assert.equal(await store.activeCount('drums'),1);
+  await page.setViewportSize({width:390,height:844});
   // Complete the quiz with a dismissed footer: its embedded form must still work.
   await page.evaluate(() => {
     localStorage.removeItem('metalforge_newsletter_saved_v1');
@@ -93,7 +138,7 @@ try {
     await expect(page.getByText("✓ You're on the list. Look out for Behind the Kit, our metal drumming roundup.")).toBeVisible();
   }
   assert.deepEqual(errors, []);
-  console.log('PASS: mobile footer consent, storage outage/retry, success, quiz signup, source attribution, and no runtime errors.');
+  console.log('PASS: monthly edition selector, separate subscriptions, guitar directory and profile, mobile footer consent, storage outage/retry, success, quiz signup, source attribution, and no runtime errors.');
 } finally {
   await browser.close();
   await testDatabase.close();

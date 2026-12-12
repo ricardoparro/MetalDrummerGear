@@ -28,7 +28,7 @@ try{
     const result=await collectStories();await store.saveStories(result.stories);
     console.log(JSON.stringify({saved:result.stories.length,failedSources:result.failed}));
   }else if(command==='draft'){
-    const result=await prepareEdition(store,{manual:true});console.log(JSON.stringify({id:result.id,stories:result.stories?.length,skipped:result.skipped}));
+    const result=await prepareEdition(store,{manual:true,instrument:arg || 'drums'});console.log(JSON.stringify({id:result.id,stories:result.stories?.length,skipped:result.skipped}));
   }else if(command==='preview'||command==='review-link'){
     const campaign=await store.campaign(arg);if(!campaign)throw new Error('Edition not found');
     await mkdir('.newsletter',{recursive:true,mode:0o700});
@@ -40,10 +40,10 @@ try{
     const missing=sendingReady().missing.filter(name=>name!=='NEWSLETTER_SEND_ENABLED=true');
     if(missing.length||!process.env.NEWSLETTER_TEST_EMAIL)throw new Error('Configure sender, webhook, signing secret and NEWSLETTER_TEST_EMAIL first');
     const campaign=await store.campaign(arg);if(!campaign)throw new Error('Edition not found');
-    const [subscriber]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1',[process.env.NEWSLETTER_TEST_EMAIL.toLowerCase()]);
+    const [subscriber]=await store.query('SELECT * FROM metalforge_newsletter.newsletter_subscribers WHERE email=$1 AND instrument=$2 AND status=$3',[process.env.NEWSLETTER_TEST_EMAIL.toLowerCase(),campaign.instrument,'active']);
     if(!subscriber)throw new Error('Test address must be in the database so unsubscribe can be verified');
     const payload=deliveryPayload({...campaign,subject:`[TEST] ${campaign.subject}`},subscriber);
     const key=createHash('sha256').update(`${campaign.id}:${campaign.version}:${subscriber.id}`).digest('hex');
     const result=await sendEmail(payload,`test-${key}`);console.log(JSON.stringify(result));
-  }else throw new Error('Commands: migrate, import <private.json>, status, collect, draft, preview <id>, review-link <id>, notify, test-email <id>, send. Add --local for the private local Postgres database.');
+  }else throw new Error('Commands: migrate, import <private.json>, status, collect, draft [drums|guitar], preview <id>, review-link <id>, notify, test-email <id>, send. Add --local for the private local Postgres database.');
 }finally{await close();}

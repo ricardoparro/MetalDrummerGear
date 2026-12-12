@@ -1,30 +1,31 @@
-# Behind the Kit — newsletter operation
+# MetalForge newsletters
 
-The newsletter turns interest in metal drumming into an editorial mailing list.
-Start **monthly**, with 3–6 links covering players, performances, gear and news.
-Use an original introduction and short personal notes. Review relevance and the
-original sources before approving; the automated collector is a starting point.
+**Behind the Kit** covers drums. **Behind the Riff** covers metal guitar players,
+performances, guitars, amps, pickups and pedals. The homepage offers both.
+The guitar directory and profiles subscribe to guitar. The quiz and drum
+footer subscribe to drums. Each submission requires its own consent, even
+when a reader uses the same email address for both lists.
 
-## Current state — 1 December 2026
+## Upgrading an existing installation
 
-- Production storage is ready in the existing Supabase **Wyper** project,
-  private schema `metalforge_newsletter`. All eight recovered subscribers are
-  imported with their original signup dates and screenshot provenance.
-- Vercel production has the restricted database connection and verified TLS CA,
-  monthly cadence, canonical URL, send-disabled flag, permanent signing secret,
-  cron secret, and existing Telegram credentials. The unused free Neon database
-  is disconnected and empty.
-- A five-story first draft is stored in production, unapproved. No subscriber
-  emails have been sent. Resend's `news.metalforge.io` domain is awaiting DNS
-  verification; the sending key, webhook and public sender contact details
-  remain to be configured before email delivery can be enabled.
-- Release PR #11419 includes the newsletter flow and deployment-check repairs:
-  generated endorsement data refreshed, the Playwright runner pinned to Ubuntu
-  24.04, and gear-history datasets kept out of the initial shared browser bundle.
-  The initial bundle fell from 5,602.8 KiB to 4,317.6 KiB, within the existing
-  5,021.0 KiB budget. Monthly is the default; weekly is supported by configuration.
-- The private legacy recovery files remain under the original worktree's ignored
-  `.newsletter/` directory. Do not copy them into Git or a deployment artifact.
+1. Apply `migrations/002-newsletter-instruments.sql` as the schema owner.
+   All existing subscribers and campaigns default to drums. IDs, unsubscribe
+   links, consent, prior suppressions and deliveries remain intact.
+2. Deploy the edition-aware application. Confirm the subscription handler
+   validates `instrument` and the worker filters by instrument.
+3. Confirm the unique index on `(email,instrument)` exists. Apply
+   `migrations/003-newsletter-independent-signups.sql` to allow the same
+   address on both lists. The old application expects email alone to be
+   unique and cannot safely serve multi-edition data. Roll forward with
+   edition-aware code if an issue occurs. Pause sending first.
+
+The original import remains drum-only. Never import it as a guitar list.
+A message's one-click unsubscribe acts on that individual subscription ID.
+Bounces and complaints suppress the whole address. The hourly worker shares
+one set of provider credentials and sends separate Telegram review notices.
+When a list is empty its draft can be edited. Approval stays disabled until
+there is an active subscriber. Check the named list and audience count before
+each approval.
 
 ## Flow
 
@@ -51,19 +52,19 @@ for a one-hour rate limit; raw IP addresses are not stored or sent to Telegram.
 
 The hourly `/api/newsletter/run` job is protected with `CRON_SECRET`. It collects
 RSS once per UTC day and retries source failures. Blabbermouth, Metal Injection
-and Loudwire are filtered for drum-related subjects and known drummers. It stores
+and Loudwire are filtered separately for drums and guitar. Guitar World adds\nmetal-specific guitar coverage. The collector stores
 headlines and links, not full articles. Drafts require at least three matching
 stories and select at most two per source, six total. Limited RSS history means
 collection should run throughout the month; it cannot reconstruct a whole month
 on its first day.
 
 Monthly periods close on the first at 09:00 UTC; weekly periods on Monday at
-09:00 UTC. One draft per period is created, including catch-up after downtime.
+09:00 UTC. One draft per edition per period is created, including catch-up after downtime.
 Sparse periods remain pending until enough in-period stories are available.
 The private review link expires after seven days; saving edits invalidates old
 versions and redirects to the new link. The review page can select stories,
 change the subject/introduction, and add editorial notes. Only an explicit
-approval POST queues recipients. Telegram previews and email scanners cannot
+approval POST queues recipients for that edition. Telegram previews and email scanners cannot
 approve an edition by visiting a link.
 
 Approval freezes content, sender configuration, unsubscribe links and recipients
@@ -73,7 +74,7 @@ record delivery/click events and suppress bounced/complaining addresses. Events
 without the `newsletter=metalforge` tag are ignored, keeping other applications
 on the shared Resend account separate.
 
-## Production setup
+## Fresh installation
 
 1. Reuse the owner's existing Supabase **Wyper** project (`krjrzftflrzskeqqpbiu`).
    Tables live in the private `metalforge_newsletter` schema. Production uses
@@ -85,7 +86,7 @@ on the shared Resend account separate.
    `anon`/`authenticated`. Keep preview deployments on a separate database with
    sending disabled. Apply migrations with an administrative connection; the
    runtime role deliberately cannot create tables or access Wyper's public tables.
-2. Using the production database URL in the environment, run:
+2. Use an administrative connection for migration, then the restricted role\n   for normal commands. Skip the import unless restoring legacy drum subscriptions.
 
    ```bash
    node scripts/newsletter/manage.mjs migrate
@@ -133,7 +134,7 @@ node scripts/newsletter/manage.mjs preview <campaign-id>
 node scripts/newsletter/manage.mjs review-link <campaign-id>
 ```
 
-`draft` creates an idempotent manual draft for today using a rolling 30-day/monthly
+`draft guitar` or `draft drums` creates an idempotent manual draft for today using a rolling 30-day/monthly
 or 7-day/weekly window. Scheduled drafts use calendar periods. `preview` writes
 private HTML; `review-link` writes a private signed URL under `.newsletter/`.
 Links authorize editing and approval: treat them as secrets and keep the Telegram
@@ -189,12 +190,6 @@ node scripts/verify-newsletter-review.mjs
 Tests use an isolated, real PostgreSQL engine (PGlite), signed synthetic webhooks,
 and intercepted mail/Telegram calls. They do not contact subscribers. Browser
 checks exercise consent, storage failure/retry, quiz signup, mobile review,
-editing, approval, unsubscribe and suppression. Live DNS, sender verification,
-Neon HTTP connectivity, and provider delivery need the production credentials.
-
-Verified on 27 November: 97 Node tests and 34 backend Jest tests pass, production
-build passes, both browser scripts pass using installed Chrome. Newsletter tests
-account for 33 of the Node tests. JavaScript syntax and `git diff --check` pass.
-`npm run lint` reports `Missing script: "lint"`; the repository has no configured
-linter. Expo/Jest encountered the existing Watchman timeout and used their
-fallback successfully. Provider delivery has not been tested against live accounts.
+editing, approval, unsubscribe and suppression. Live provider checks can use a dedicated Resend simulation address and
+a signed test event. Verify the database state, Telegram outbox and webhook
+receipts. Keep the simulation address off active lists after testing.

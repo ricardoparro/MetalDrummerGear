@@ -32,6 +32,10 @@ const style = `
 .mf-foot summary {cursor:pointer}
 .mf-foot details[open] {flex-basis:100%}
 .mf-foot nav {display:flex; gap:10px 20px; flex-wrap:wrap; margin-top:12px}
+.mf-editions {display:flex; align-self:flex-start; margin-bottom:12px; background:var(--page); border:1px solid var(--line); padding:3px; border-radius:10px}
+.mf-editions button {line-height:1.3; font-family:inherit; font-size:14px; font-weight:600; border:0; border-radius:7px; background:none; color:var(--muted); cursor:pointer; padding:9px 22px}
+.mf-editions button[aria-pressed=true] {background:var(--ink); color:var(--page)}
+.mf-landing button:focus-visible {outline:2px solid var(--ink); outline-offset:3px}
 .mf-landing .newsletter-input:focus {border-color:var(--ink)!important}
 @media(max-width:720px){
   .mf-content {padding:0 14px}

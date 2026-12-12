@@ -63,3 +63,27 @@ test('GET is rejected and OPTIONS does not use database',async()=>{
   assert.equal((await request(handler(),{},'GET')).code,405);
   assert.equal((await request(handler(),{},'OPTIONS')).code,200);
 });
+
+test('guitar opt-in is independent and an unknown or malformed instrument fails closed',async()=>{
+  const body={email:' BOTH@example.com ',gdprConsent:true,source:'homepage'};
+  for (const instrument of ['bass','both',null,['guitar']]) {
+    assert.equal((await request(handler(),{...body,instrument})).code,400);
+  }
+  assert.equal((await request(handler(),{...body,gdprConsent:false,instrument:'guitar'})).code,400);
+  const notices=[];
+  const h=handler(async payload=>{notices.push(payload);return true;});
+  assert.equal((await request(h,body)).body.instrument,'drums');
+  const guitar=await request(h,{...body,instrument:'guitar'});
+  assert.equal(guitar.code,200);
+  assert.match(guitar.body.message,/Behind the Riff/);
+  const [signup]=await store.activeSubscribers('guitar');
+  assert.equal(signup.source,'homepage');
+  assert.ok(signup.consent_at);
+  assert.equal(signup.email,'both@example.com');
+  assert.notEqual(signup.id,(await store.activeSubscribers('drums'))[0].id);
+  await store.unsubscribe(signup.id);
+  assert.equal((await request(h,{...body,instrument:'guitar'})).code,409);
+  assert.equal(await store.activeCount('drums'),1);
+  assert.equal(await store.activeCount('guitar'),0);
+  assert.deepEqual(notices.map(n=>n.instrument),['drums','guitar']);
+});

@@ -51,7 +51,7 @@ test('collection filters irrelevant, stale, future and off-domain links; caps ea
   assert.equal(normalizeStory({...item,title:'10 metal songs for dinner',contentSnippet:'The drummer joined the band'},FEEDS[0],now),null);
   assert.equal(selectStories([...stories,...stories]).length,6);
   const result=await collectStories(async()=>{throw new Error('offline');},now);
-  assert.equal(result.failed.length,3);assert.equal(result.stories.length,0);
+  assert.equal(result.failed.length,FEEDS.length+1);assert.equal(result.stories.length,0);
 });
 test('draft creation and notification are atomic and idempotent; sparse editions stay unsent',async()=>{
   assert.equal((await prepareEdition(store,{now:new Date('2026-12-01T09:00:00Z')})).available,0);
@@ -187,4 +187,123 @@ test('newsletter routes cannot inherit the public news cache policy',async()=>{
   const rule=config.headers.find(rule=>rule.source==='/api/newsletter/:path*');
   assert.equal(rule.headers.find(h=>h.key==='Cache-Control').value,'no-store');
   assert.ok(config.crons.some(job=>job.path==='/api/newsletter/run'&&job.schedule==='0 * * * *'));
+});
+
+const guitarStories = stories.map((s,i)=>({...s,title:'Metal guitar rig '+i,url:s.url.replace('drummer','guitar')}));
+const guitarSubscriber = (email='metal@example.com')=>store.subscribe({email,instrument:'guitar',source:'guitar_profile',notify:false});
+const guitarEdition = async()=>{
+  await store.saveStories(guitarStories);
+  return prepareEdition(store,{now:new Date('2026-12-01T10:00:00Z'),instrument:'guitar'});
+};
+
+test('separate monthly editorial queues from one collection preserve historical calendar keys',async()=>{
+  let collections=0;
+  const messages=[];
+  const deps={
+    now:new Date('2026-12-01T10:00:00Z'),
+    collect:async()=>{collections++;return {stories:[...stories,...guitarStories],failed:[]};},
+    notify:async(payload,db)=>notifyTelegram(payload,db,async(_,opts)=>{
+      messages.push(JSON.parse(opts.body).text);return Response.json({ok:true});
+    }),
+    sender:()=>assert.fail('automatic review must not send email'),
+  };
+  await guitarSubscriber();
+  const first=await tick(store,deps);
+  assert.deepEqual(first.editions,(await tick(store,deps)).editions);
+  assert.equal(collections,1);
+  const drums=await store.campaign(first.editions.drums.draftId);
+  const guitar=await store.campaign(first.editions.guitar.draftId);
+  assert.equal(drums.period_key,'monthly-2026-12-01');
+  assert.equal(guitar.period_key,'guitar-monthly-2026-12-01');
+  assert.equal(guitar.stories.length,6);
+  assert.equal(drums.stories.length,6);
+  assert.ok(drums.stories.every(s=>s.title.startsWith('Drummer')));
+  assert.ok(guitar.stories.every(s=>s.title.startsWith('Metal guitar')));
+  assert.equal(messages.length,2);
+  assert.ok(messages.some(text=>text.includes('Behind the Riff') && text.includes('1 active') && text.includes(guitar.id)));
+  assert.ok(messages.some(text=>text.includes('Behind the Kit') && text.includes('0 active') && text.includes(drums.id)));
+  assert.ok(!(await store.stats()).deliveries.length);
+});
+
+test('guitar review and approval show only eligible readers and use the guitar template, tags and links',async()=>{
+  const {campaign:drums,subscriber}=await setup();
+  const guitar=await guitarEdition();
+  const handler=createReviewHandler(async()=>store);
+  const query=queryFor(guitar);
+  let res=response();await handler({method:'GET',query},res);
+  assert.match(res.body,/Behind the Riff — edition review/);
+  assert.match(res.body,/no active subscribers yet/);
+  assert.match(res.body,/button disabled>Approve/);
+  res=response();await handler({method:'POST',query,body:{action:'approve',confirm:'yes'}},res);
+  assert.equal(res.code,409);
+  const dual=await guitarSubscriber(subscriber.email);
+  const solo=await guitarSubscriber();
+  await store.subscribe({email:'drums-only@example.com',source:'quiz',notify:false});
+  res=response();await handler({method:'GET',query},res);
+  assert.match(res.body,/2 active metal guitar subscribers/);
+  res=response();await handler({method:'POST',query,body:{action:'approve',confirm:'yes'}},res);
+  assert.equal(res.code,200);
+  await approveEdition(store,drums);
+  const rows=await store.query('SELECT * FROM metalforge_newsletter.newsletter_deliveries');
+  assert.equal(rows.length,4);
+  const guitarMail=rows.filter(d=>d.campaign_id===guitar.id);
+  assert.deepEqual(guitarMail.map(d=>d.subscriber_id).sort(),[dual.id,solo.id].sort());
+  for(const {payload} of guitarMail) {
+    assert.match(payload.html,/BEHIND THE RIFF/);
+    assert.match(payload.text,/metalforge.io\/guitar/);
+    assert.doesNotMatch(payload.html,/drumm|Behind the Kit/i);
+    assert.ok(payload.tags.some(t=>t.name==='instrument' && t.value==='guitar'));
+    assert.equal(payload.headers['List-Unsubscribe-Post'],'List-Unsubscribe=One-Click');
+  }
+  const link=guitarMail.find(d=>d.subscriber_id===dual.id).payload.headers['List-Unsubscribe'].slice(1,-1);
+  res=response();await createUnsubscribeHandler(async()=>store)({method:'POST',query:Object.fromEntries(new URL(link).searchParams)},res);
+  assert.match(res.body,/Behind the Riff/);
+  assert.equal((await store.subscriber(subscriber.id)).status,'active');
+  assert.equal(await store.activeCount('guitar'),1);
+  const sent=[];
+  await sendPending(store,async payload=>{sent.push(payload);return {providerId:'resend-'+sent.length};},{delay:0});
+  assert.equal(sent.length,3);
+  assert.deepEqual(sent.filter(p=>p.subject.includes('Behind the Riff')).map(p=>p.to[0]),[solo.email]);
+});
+
+test('complaints suppress all editions and a bounce prevents joining the second list',async()=>{
+  const {subscriber}=await setup();
+  const both=await guitarSubscriber(subscriber.email);
+  const other=await guitarSubscriber();
+  const event=(type,email)=>({type,data:{email_id:'provider',to:[email],tags:{newsletter:'metalforge',instrument:'guitar'}}});
+  assert.equal((await webhook(event('email.complained',both.email),'complaint')).code,200);
+  assert.equal((await store.subscriber(subscriber.id)).status,'complained');
+  assert.equal((await store.subscriber(both.id)).status,'complained');
+  await webhook(event('email.bounced',other.email),'bounce');
+  assert.equal(await store.subscribe({email:other.email,source:'quiz'}),null);
+});
+
+test('guitar filters include known players and gear and keep unrelated and nonmetal Guitar World headlines out',()=>{
+  const titles=['James Hetfield on touring','Pedalboard or amp?','Synyster Gates talks technique','High-gain amps for metal','Jazz guitar in LA','Guitar Hero returns','Drummer shares a kit'];
+  const candidates=titles.map((title,i)=>({title,source:i===3||i===4?'Guitar World':'Feed '+i}));
+  assert.deepEqual(selectStories(candidates,'guitar'),candidates.slice(0,4));
+  assert.deepEqual(selectStories(candidates),candidates.slice(-1));
+});
+
+test('migration preserves legacy identifiers, opt-outs, delivered history and calendar draft identity',async()=>{
+  const {PGlite}=await import('@electric-sql/pglite');
+  const {migrate}=await import('../scripts/newsletter/database.mjs');
+  const db=new PGlite();
+  try{
+    await db.exec(await readFile(new URL('../migrations/001-newsletter.sql',import.meta.url),'utf8'));
+    const id='12345678-0000-4123-a012-000000000001';
+    const campaign='12345678-0000-4123-a012-000000000002';
+    await db.query("INSERT INTO metalforge_newsletter.newsletter_subscribers(id,email,subscribed_at,status,consent_version,source) VALUES($1,'legacy@example.com',now(),'unsubscribed','legacy','quiz')",[id]);
+    await db.query("INSERT INTO metalforge_newsletter.newsletter_campaigns(id,period_key,subject,intro,stories,status) VALUES($1,'monthly-2026-12-01','November','Hello','[]','sent')",[campaign]);
+    await db.query("INSERT INTO metalforge_newsletter.newsletter_deliveries(id,subscriber_id,campaign_id,payload,status,delivered_at) VALUES(gen_random_uuid(),$1,$2,'{}','sent',now())",[id,campaign]);
+    await migrate(db);await migrate(db);
+    const migrated=new store.constructor({query:async(sql,params)=>(await db.query(sql,params)).rows});
+    assert.equal((await migrated.subscriber(id)).instrument,'drums');
+    assert.equal((await migrated.subscriber(id)).status,'unsubscribed');
+    assert.equal((await migrated.campaign(campaign)).instrument,'drums');
+    assert.equal((await migrated.stats()).engagement[0].delivered,1);
+    assert.ok(await migrated.subscribe({email:'legacy@example.com',source:'homepage',instrument:'guitar'}));
+    assert.equal(await migrated.activeCount('drums'),0);
+    assert.equal(await migrated.activeCount('guitar'),1);
+  }finally{await db.close();}
 });

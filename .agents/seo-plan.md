@@ -20636,3 +20636,34 @@ Brief candidate `[Guitar/synyster-gates]` via Schecter (editorial seed, GA4/GSC 
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: `joey jordison drum set` still the sole row, still the known-oscillator — watch but do not file unless CTR structurally breaks from the multi-month band.
 5. Every previously-identified page family (gear-history/licks/signature-gear/bands/evolution/endorsements/studies/vs/battles/comparisons) is now confirmed either fixed or a false lead — if the bank stays dry next run too, this is a genuine signal to widen the search (e.g. a founder-level flag on the orphaned singular-twin pages per #11664's note) rather than re-scanning the same ground again.
+
+## 2026-12-12 ~13:xx UTC run (bank-capped — 2 fresh proposals filed #11680-11681, sitewide audit via fresh-commit-diff method)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start — 14 `human`/`human-founder` founder-review holds + 3 umbrellas (#2211, #3810, #3819) + 1 already `ai-fix`-labeled (#11679, guitar, promoted earlier). 0 fresh/untriaged. Well under the 45 top-up threshold. 21 open `ai-fix`, 0 open PRs. Today is Saturday — drum-chair watch not due (next Monday 2026-12-14, group 3). Guitar lane paused this run per the appended brief — skipped, no guitar proposal filed.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents (incl. Google-Extended, confirmed present further down the file than a partial fetch first suggested) explicitly `Allow: /` — no regression.
+- Sitemap: 3,165 URLs (unchanged from last check) — no freeze violation.
+- Homepage schema (SearchAction/WebSite/Organization) already fully present — the founder's own direct commit (`a3bccc9c8`, "Balance the MetalForge homepage with six featured players") didn't regress it. GA4 homepage/profile view counts dipped vs prior week, but this run's instructed check is GSC *clicks*: homepage 1→1, directory 0→0, drummer profiles 83→98 (up) — flat-to-improving, nothing to flag as a decline.
+- Content-gap table (metrics.md, latest refresh): `ben koller` (71 impr/1.41% CTR/pos 11.8) and `joey jordison drum set` (85 impr/1.18% CTR/pos 10.5). Ben Koller already has an open founder-review hold (#11506, cymbal-brand 3-way conflict) covering this exact entity — not re-filing. Joey Jordison is the long-reconfirmed known oscillator (`learned-patterns.md`) — holding, not re-filing.
+
+### This run's work
+Prior 2 runs' notes flagged every previously-swept page family as exhausted/false-lead. Switched to the other proven high-yield method (per `learned-patterns.md`'s own note on method yield): diffed the last-14-days ground-truth commits on `drummerEvolution.js`/`endorsementNews.js`/etc. against lagging mirror/guide files, rather than re-scanning page families. The most recent such commit, `8571ef501` (2026-12-09, #11642/#11646), rewrote 7 drummers' `band` header fields in `drummerEvolution.js` to add `ex-`/date-range framing for disbanded bands — a 3-day-old change, prime candidate for an unswept propagation gap.
+
+Checked all 7 touched drummers (gene-hoglan, shannon-larkin, mikkey-dee, martin-lopez, dirk-verbeuren, paul-bostaph, martin-axenrot) plus Jason Bittner (whose own, separate root fix was #11605/2026-12-06) across `soundLikeGuides.js`/`endorsementNews.js`/`gearPriceHistory.js`. Ruled out `gearPriceHistory.js`'s bare "Opeth"/"Slayer" tags as false leads — confirmed via Paul Bostaph's own 2015-era entry in that file that it's an intentional era-scoped historical convention (same class as the already-documented Ben Koller Jane-Doe-era non-bug), not a current-status claim. Found 2 genuine, verified, non-duplicate propagation gaps:
+
+1. **#11680 — `soundLikeGuides.js` has 4 more guides (Dave Lombardo, Paul Bostaph, Jon Dette, Jason Bittner) with bare, pre-fix band framing** — same bug class closed #11592 already fixed for Shannon Larkin/Chris Adler in this identical file. Confirmed not a duplicate: #11592's own body lists Paul Bostaph as "checked, clean" but that check (closed 2026-12-06 07:24 UTC) predates the #11642/#11646 root convention change (merged 2026-12-09) that makes his bare tag stale now; Lombardo/Dette/Bittner were never in #11592's checked list at all.
+2. **#11681 — Jason Bittner's `drummerEvolution.js` + Paul Bostaph's `endorsementNews.js` entries still carry pre-fix band framing**, plus Jason Bittner's own `endorsementNews.js` entry — none of these 3 locations were in scope of either #11605 (only touched `api/drummers/index.js`+pedals/snares files) or #11642 (only touched `drummerEvolution.js`, and not for Bittner at all). Traced a second-order symptom to the same root cause: ~30 `public/llms/**` mirrors (drummers/jason-bittner.md, evolution/*, guides/how-to-sound-like-paul-bostaph.md, lists.md ×12, etc.) still show the bare tags because their generators read from these stale source files, not from the already-fixed `api/drummers/index.js` — regen alone won't fix it until the source fields are corrected, so bundled the source fix + a `generate-all-llms.cjs` regen instruction into one issue.
+
+Both dedup-checked (`gh issue list --state all --search`) against the extensive (~40+) closed Ben-Koller/Jason-Bittner/Paul-Bostaph issue history on this site — no true duplicates found; all near-misses target different facts (gear fabrications, not tenure-framing) or different files already fixed.
+
+### State delta
+- Proposal bank: 18 → 20 open (2 new: #11680-11681, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11680-11681 through CEO triage/Roadie; after #11681 ships, spot-check whether any of the ~30 flagged `public/llms/**` mirrors *still* show stale tags post-regen (per its own Verify step 5/6) — if so, that's a 3rd still-unfixed source file and warrants a tight follow-up, not a re-scan.
+2. The fresh-commit-diff method (14-day window on ground-truth files vs. lagging mirrors) just broke a 2-run dry streak — prefer it over re-scanning already-exhausted page families when the bank is thin next time, but re-check the *next* ground-truth commit batch, not this same one.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: `ben koller` now a 2nd-run content-gap entry but fully covered by open hold #11506 — don't file separately. `joey jordison drum set` still the known-oscillator — watch only.
+5. `gearPriceHistory.js`'s era-scoped bare-band convention (Opeth/Slayer/etc. without `ex-` when the historical era predates departure) is confirmed correct-by-design — don't re-flag it as a tenure bug in future sweeps.

@@ -61,6 +61,7 @@ jobs:
           git config user.email "ricardo.parro@gmail.com"
 
       - name: Generate digest + push to Telegram
+        id: report
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
@@ -70,6 +71,7 @@ jobs:
         run: node .agents/scripts/generate-digest.cjs
 
       - name: Commit DIGEST.md + archive to main
+        if: always() && !cancelled() && steps.report.outputs.generated == 'true'
         run: |
           git add DIGEST.md .agents/digest/ .agents/ceo/metrics.md 2>/dev/null || true
           if git diff --staged --quiet; then

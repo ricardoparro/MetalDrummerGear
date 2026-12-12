@@ -9,7 +9,7 @@
  *   - .agents/ceo/decisions-log.md (recent decisions)
  *
  * Writes:
- *   - DIGEST.md at repo root (committed to the `digest` branch, not main)
+ *   - DIGEST.md at repo root on main
  *   - .agents/digest/history/YYYY-MM-DD-HH.md (timestamped archive)
  *
  * Pushes:
@@ -22,6 +22,7 @@
  *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
  */
 
+const statusReport = require('./project-status.cjs');
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
@@ -62,12 +63,14 @@ function ghRequest(method, urlPath) {
       res.on('data', (c) => body += c);
       res.on('end', () => {
         if (res.statusCode >= 200 && res.statusCode < 300) {
-          resolve(body ? JSON.parse(body) : null);
+          try { resolve(body ? JSON.parse(body) : null); }
+          catch { reject(new Error("Malformed GitHub response")); }
         } else {
           reject(new Error(`GH ${method} ${urlPath} → ${res.statusCode}: ${body.slice(0, 300)}`));
         }
       });
     });
+    req.setTimeout(15000, () => req.destroy(new Error('GitHub timed out')));
     req.on('error', reject);
     req.end();
   });
@@ -130,6 +133,7 @@ function parseMetricsMd(text = fs.existsSync(METRICS_FILE) ? fs.readFileSync(MET
   };
   return {
     available: true,
+    updated: text.match(/last run (\d{4}-\d{2}-\d{2} \d\d:\d\d) UTC/)?.[1]?.replace(' ', 'T')?.concat('Z'),
     instruments: text.match(/## Instrument performance[\s\S]*?(?=### Drummer profiles)/)?.[0].trim(),
     ga4Available,
     gscAvailable,
@@ -338,7 +342,7 @@ function classifyAgentRuns(runs) {
   return byWorkflow;
 }
 
-function buildMarkdown(gh, metrics, decisions) {
+function buildMarkdown(gh, metrics, decisions, status, url) {
   const stamp = now.toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
   const ageHours = (iso) => Math.floor((now - new Date(iso)) / 3600000);
 
@@ -350,6 +354,7 @@ function buildMarkdown(gh, metrics, decisions) {
   lines.push('---');
   lines.push('');
 
+  lines.push(...statusReport.markdown(status, url));
   lines.push(`## 🚦 Pipeline health (last ${WINDOW_HOURS}h)`);
   lines.push('');
   lines.push('| Metric | Value |');
@@ -560,121 +565,63 @@ async function liveGuitarCount(request = fetch) {
   return null;
 }
 
-function buildTelegramText(gh, metrics, fullUrl, liveCount) {
-  const ageHours = (iso) => Math.floor((now - new Date(iso)) / 3600000);
+function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   const esc = (s) => String(s).replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
-  const lines = [];
-  lines.push(`🤘 <b>MetalForge Digest</b>`);
-  lines.push(`<i>${now.toISOString().slice(0, 16).replace('T', ' ')} UTC · last ${WINDOW_HOURS}h</i>`);
-  lines.push('');
-  lines.push(`<b>📊 Pipeline</b>`);
-  lines.push(`• ai-fix open: <b>${gh.openAiFix.length}</b>`);
-  lines.push(`• PRs open: ${gh.openPRs.length} · merged ${WINDOW_HOURS}h: <b>${gh.recentlyClosedPRs.length}</b>`);
-  lines.push(`• Issues closed: ${gh.closedIssues.length}`);
-  if (Number.isInteger(liveCount)) {
+  const base = fullUrl.split('/blob/')[0];
+  const lines = [`<b>MetalForge · ${now.toISOString().slice(0,16).replace('T',' ')} UTC</b>`];
+  if (status) {
+    lines.push(`<b>${esc(status.headline)}</b> · ${esc(status.health)}`);
+    if (!status.actions.length) lines.push(esc(status.next));
+    for (const action of status.actions.slice(0,3)) lines.push('• ' + esc(action));
+    if (status.actions.length > 3) lines.push(`+ ${status.actions.length - 3} more in the report`);
+    lines.push('', `🥁 Drummers live · <b>${status.drums || 'unknown'}</b>`);
+  }
+  if (liveCount) {
     const goal = liveCount < 30 ? ' / 30 · goal Jan 11, 2027' : '';
-    lines.push(`• Guitarists live: <b>${liveCount}</b>${goal}`);
-  } else if (liveCount === null) {
-    lines.push('• Live guitarist count unavailable');
-  }
-  lines.push('');
-
-  if (metrics.available && metrics.ga4Available) {
-    lines.push(`<b>📈 GA4 7d</b>`);
-    lines.push(`• Users: <b>${metrics.activeUsers || '?'}</b> · Sessions: ${metrics.sessions || '?'}`);
-    if (metrics.gscAvailable) {
-      lines.push(`• GSC impr: ${metrics.impressions || '?'} · CTR: ${metrics.ctr || '?'} · Pos: ${metrics.position || '?'}`);
+    lines.push(`🎸 Guitarists live: <b>${liveCount}</b>${goal}`);
+    if (status && goal) lines.push(status.pace);
+  } else if (liveCount !== undefined) lines.push('Guitar directory count unavailable');
+  if (status) {
+    for (const r of status.reviews.slice(0, 3)) {
+      lines.push(`• <a href="${base}/issues/${r.number}">${r.type} review #${r.number}</a> · ${r.phase}`);
     }
-    lines.push('');
   }
+  lines.push('', '<b>Audience · 7 days</b>');
+  lines.push(metrics.ga4Available && metrics.activeUsers
+    ? `${metrics.activeUsers} users · ${metrics.pageViews || '?'} views` : 'GA4 unavailable');
+  lines.push(metrics.gscAvailable && metrics.clicks
+    ? `${metrics.clicks} Google clicks · ${metrics.impressions || '?'} impressions` : 'Search Console unavailable');
 
   // Read only numeric cells from the shared digest table. Search terms
   // and paths must never become part of the Telegram HTML.
   const table = metrics.instruments || '';
-  const row = table.match(/^\| Guitar \| (.+) \|$/m);
-  if (row) {
+  const end = table.match(/ – (\d{4}-\d{2}-\d{2}) vs/)?.[1];
+  if (end) lines.push('', `<b>Drums &amp; Guitar · 7 days through ${end}</b>`);
+  const early = end && end <= '2026-12-11';
+  if (early) lines.push('Too early to measure guitar traffic after launch.');
+  for (const name of ['Drummer profiles','Guitar']) {
+    const row = table.split('\n').find(line => line.startsWith('| ' + name + ' | '));
+    if (!row) continue;
     const [views, prior, users, clicks, priorClicks, impressions] =
-      row[1].split(' | ').map(cell => /^\d+$/.test(cell) ? Number(cell) : null);
-    const end = table.match(/ – (\d{4}-\d{2}-\d{2}) vs/)?.[1];
-    const selections = table.match(/Homepage selections • drums (\d+) • guitar (\d+)/);
-    lines.push(`<b>🎸 Guitar · 7 days${end ? ' through ' + end : ''}</b>`);
-    lines.push(views == null ? '• GA4 unavailable' :
-      `• ${users} users · ${views} views${dlt(views, prior)}`);
-    lines.push(clicks == null ? '• Search Console unavailable' :
-      `• ${impressions} Google impressions · ${clicks} clicks${dlt(clicks, priorClicks)}`);
-    if (selections) lines.push(`• Homepage picks · Guitar ${selections[2]} · Drums ${selections[1]}`);
-    lines.push('');
+      row.split(' | ').slice(1).map(cell => cell.replace(/ \|$/, '')).map(cell => /^\d+$/.test(cell) ? Number(cell) : null);
+    if (early && name === 'Guitar' && [views,users,clicks,impressions].every(n => n === 0)) continue;
+    lines.push(`• ${name} · ` + (views == null || users == null ? 'GA4 unavailable' :
+      `${users} users · ${views} views${dlt(views, prior)}`));
+    lines.push(clicks == null || impressions == null ? 'Search Console unavailable' :
+      `${impressions} Google impressions · ${clicks} clicks${dlt(clicks, priorClicks)}`);
   }
-
-  const rev = estimateRevenue(metrics);
-  if (rev.available) {
-    lines.push(`<b>💰 Rev (est, not real)</b>`);
-    lines.push(`• ~€${rev.adMo.toFixed(0)}/mo ads @ €${rev.rpm}/1k · ${rev.pctToTarget.toFixed(1)}% to €${rev.target} (${rev.multiple.toFixed(0)}× pv)`);
-    lines.push('');
-  }
-
-  const events = upcomingEvents(gh);
-  if (events.length) {
-    lines.push(`<b>📅 Eventos</b>`);
-    for (const e of events.slice(0, 3)) {
-      lines.push(`• ${esc(e.subject)} — ${e.anniversary} anos em ${e.daysUntil}d ${e.issue ? `(#${e.issue})` : '(por criar)'}`);
+  const selections = table.match(/Homepage selections • drums (\d+) • guitar (\d+)/);
+  if (selections && (!early || Number(selections[1]) || Number(selections[2]))) lines.push(`Homepage picks · Guitar ${selections[2]} · Drums ${selections[1]}`);
+  if (status) {
+    lines.push('', '<b>Delivery</b>', status.queue, `<a href="${base}/blob/main/docs/runner-pilot.md">Hopper pilot</a> · ${status.migration}`);
+    if (status.decision) {
+      const item = status.decision;
+      const title = Array.from(item.title.replace(/\s+/g,' '));
+      lines.push('', `<b>Latest item for you</b> · <a href="${base}/issues/${item.number}">#${item.number}</a>`,
+        esc(title.slice(0,165).join('') + (title.length > 165 ? '…' : '')));
     }
-    lines.push('');
-  }
-
-  const loops = improvementLoops(gh);
-  if (loops.l1 || loops.l2 || loops.l3 || loops.l4) {
-    lines.push(`<b>🔬 Loops (KPI trend)</b>`);
-    if (loops.l1) lines.push(`• L1 Google: ${loops.l1.clicks} cliques/sem${dlt(loops.l1.clicks, loops.l1prev && loops.l1prev.clicks)} · posição média ${loops.l1.avgPos.toFixed(1)}${dlt(loops.l1.avgPos, loops.l1prev && loops.l1prev.avgPos, 1)} (menor = melhor)`);
-    if (loops.l2) lines.push(`• L2 IA: ${loops.l2.cited} de ${loops.l2.total} perguntas citam o site (só Perplexity)`);
-    if (loops.l3) {
-      if (loops.l3.sentInspected) {
-        const full = loops.l3.earning != null ? ` · site inteiro: ${loops.l3.earning} de ${loops.l3.sitemap} URLs visíveis no Google (${loops.l3.earningWindow}d)` : '';
-        lines.push(`• L3 indexação: ${loops.l3.sentIndexed}/${loops.l3.sentInspected} páginas-sentinela${dlt(loops.l3.sentIndexed, loops.l3prev && loops.l3prev.sentIndexed)}${full}`);
-      } else {
-        lines.push(`• L3 indexação: ${loops.l3.indexed}/${loops.l3.inspected} das páginas prioritárias${dlt(loops.l3.indexed, loops.l3prev && loops.l3prev.indexed)} — amostra top-${loops.l3.inspected}, sitemap tem ${loops.l3.sitemap} URLs`);
-      }
-    }
-    if (loops.l4) {
-      const w = loops.l4.worst;
-      const worstStr = w ? ` · pior página: ${w.label} ${w.score ?? '?'} / LCP ${w.lcp != null ? (w.lcp / 1000).toFixed(0) : '?'}s` : '';
-      const chronicStr = loops.l4.chronicCount ? ` · ${loops.l4.chronicCount}/${loops.l4.urls} páginas lentas${dlt(loops.l4.chronicCount, loops.l4prev && loops.l4prev.chronicCount)}` : ' · nenhuma página lenta';
-      lines.push(`• L4: homepage perf ${loops.l4.homepageScore ?? '?'}${dlt(loops.l4.homepageScore, loops.l4prev && loops.l4prev.homepageScore)} · TBT ${loops.l4.homepageTbt != null ? Math.round(loops.l4.homepageTbt) : '?'}ms${worstStr}${chronicStr}`);
-    }
-    lines.push('');
-  }
-
-  const bl = backlinkSignal();
-  if (bl.auto || bl.manual) {
-    lines.push(`<b>🔗 Backlinks</b>`);
-    if (bl.auto) {
-      lines.push(`• Domínios a linkar (GA4, cliques reais): ${bl.auto.totalDomains}${dlt(bl.auto.totalDomains, bl.autoPrev && bl.autoPrev.totalDomains)}${bl.auto.newDomains.length ? ` · 🆕 ${bl.auto.newDomains.slice(0, 3).join(', ')}` : ''}`);
-    }
-    if (bl.manual) {
-      lines.push(`• GSC Links (${esc(bl.manual.date)}): ${bl.manual.totalBacklinks} backlinks / ${bl.manual.referringDomains} domínios`);
-    }
-    lines.push('');
-  }
-
-  if (gh.recentlyClosedPRs.length > 0) {
-    lines.push(`<b>📦 Shipped (${gh.recentlyClosedPRs.length})</b>`);
-    for (const pr of gh.recentlyClosedPRs.slice(0, 6)) {
-      lines.push(`• #${pr.number} ${esc(pr.title).slice(0, 80)}`);
-    }
-    if (gh.recentlyClosedPRs.length > 6) lines.push(`• <i>+${gh.recentlyClosedPRs.length - 6} more</i>`);
-    lines.push('');
-  }
-
-  const oldPRs = gh.openPRs.filter(p => ageHours(p.created_at) >= 24);
-  if (oldPRs.length > 0) {
-    lines.push(`<b>🔴 Old PRs (>24h)</b>`);
-    for (const pr of oldPRs.slice(0, 3)) {
-      lines.push(`• #${pr.number} ${esc(pr.title).slice(0, 60)} (${ageHours(pr.created_at)}h)`);
-    }
-    lines.push('');
-  }
-
-  lines.push(`<a href="${fullUrl}">Full digest →</a>`);
+    lines.push(`<a href="${base}/issues?q=is%3Aopen+label%3Ahuman-founder">${status.flags} founder items</a> · <a href="${fullUrl}">Full digest →</a>`);
+  } else lines.push(`<a href="${fullUrl}">Full digest →</a>`);
   return lines.join('\n');
 }
 
@@ -704,16 +651,19 @@ function postToTelegram(text) {
       let chunks = '';
       res.on('data', (c) => chunks += c);
       res.on('end', () => {
-        if (res.statusCode >= 200 && res.statusCode < 300) {
+        let confirmed = false;
+        try { confirmed = JSON.parse(chunks).ok === true; } catch { /* Invalid response. */ }
+        if (res.statusCode >= 200 && res.statusCode < 300 && confirmed) {
           process.stderr.write('Telegram: sent.\n');
           resolve(true);
         } else {
-          process.stderr.write(`Telegram failed (${res.statusCode}): ${chunks.slice(0, 300)}\n`);
+          process.stderr.write(`Telegram failed (${res.statusCode})\n`);
           resolve(false);
         }
       });
     });
-    req.on('error', (e) => { process.stderr.write(`Telegram error: ${e.message}\n`); resolve(false); });
+    req.setTimeout(15000, () => req.destroy());
+    req.on('error', () => { process.stderr.write('Telegram connection failed.\n'); resolve(false); });
     req.write(body);
     req.end();
   });
@@ -733,20 +683,33 @@ if (require.main === module) (async () => {
   const decisions = extractDecisionsSince();
   process.stderr.write(`  Decisions today: ${decisions.length}\n`);
 
-  const markdown = buildMarkdown(gh, metrics, decisions);
+  const repo = process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
+  const base = `https://github.com/${repo}`;
+  const [liveCount, observation] = await Promise.all([
+    liveGuitarCount(),
+    statusReport.collect(path => ghRequest('GET', '/repos/' + repo + (path ? '/' + path : '')), now),
+  ]);
+  try {
+    observation.alerts = Object.keys(JSON.parse(fs.readFileSync(path.join(REPO_ROOT,'.agents/seo/traffic-alert-state.json'),'utf8'))).length;
+  } catch { observation.alerts = null; }
+  const status = statusReport.overview(gh, metrics, liveCount, observation, now);
+  const markdown = buildMarkdown(gh, metrics, decisions, status, base);
+  const fullUrl = `${base}/blob/${process.env.DIGEST_BRANCH || 'main'}/DIGEST.md`;
+  const telegramText = buildTelegramText(gh, metrics, fullUrl, liveCount, status);
+  if (process.env.DIGEST_PREVIEW === '1') {
+    console.log(telegramText);
+    console.log(markdown.split('## 🚦 Pipeline')[0]);
+    return;
+  }
   fs.writeFileSync(DIGEST_FILE, markdown);
-
   fs.mkdirSync(HISTORY_DIR, { recursive: true });
   const stamp = now.toISOString().slice(0, 13).replace('T', '-');
   fs.writeFileSync(path.join(HISTORY_DIR, `${stamp}.md`), markdown);
-
   process.stderr.write(`Wrote ${DIGEST_FILE} (${markdown.length} chars)\n`);
-
-  const repo = process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
-  const branch = process.env.DIGEST_BRANCH || 'digest';
-  const fullUrl = `https://github.com/${repo}/blob/${branch}/DIGEST.md`;
-  const telegramText = buildTelegramText(gh, metrics, fullUrl, await liveGuitarCount());
-  await postToTelegram(telegramText);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'generated=true\n');
+  if (!await postToTelegram(telegramText) && process.env.GITHUB_ACTIONS === 'true') {
+    throw new Error('Telegram delivery not confirmed');
+  }
 
   process.exit(0);
 })().catch(e => {

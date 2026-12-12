@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# Run from the repo root, or pipe this file followed by merge.sh into bash -s
+# with the --stream flag. No checkout, credentials, or runner registration needed.
+set -euo pipefail
+
+pilot() {
+  local source
+  if [[ ${1:-} == --stream ]]; then
+    source=$(cat)
+  else
+    source=$(cat .agents/pr-merger/merge.sh)
+  fi
+  bwrap --unshare-all --die-with-parent --new-session --clearenv \
+    --setenv PATH /tmp/bin:/usr/bin --setenv HOME /tmp \
+    --ro-bind /usr/bin /usr/bin --ro-bind /usr/lib /usr/lib \
+    --symlink usr/bin /bin --symlink usr/lib /lib --symlink usr/lib /lib64 \
+    --proc /proc --dev /dev --tmpfs /tmp --chdir /tmp \
+    -- /bin/bash --noprofile --norc -c '
+      set -euo pipefail
+      test ! -e /var/run/docker.sock
+      test ! -d /home
+      test "$(tail -n +3 /proc/net/dev | wc -l)" = 1
+      grep -q "lo:" /proc/net/dev
+      mkdir /tmp/bin
+      cat > /tmp/fixture
+      bash /tmp/fixture
+    ' <<PAYLOAD
+$(cat <<'FIXTURE'
+set -euo pipefail
+cat > /tmp/bin/gh <<'FAKE'
+#!/bin/bash
+case "$*" in
+  "pr list "*"--jq length") echo 5 ;;
+  "pr list "*) if [[ -f /tmp/would-merge ]]; then echo "[]"; exit 0; fi; echo '[{"number":1},{"number":2},{"number":3},{"number":4},{"number":5}]' ;;
+  "pr view "*"--json headRefOid"*) echo "test-$3" ;;
+  "pr view "*"--json comments"*) exit 1 ;;
+  "pr view "*"--json body,title"*) exit 0 ;;
+  "pr view "*)
+    case "$3" in
+      1) echo '{"isDraft":true}' ;;
+      2) echo '{"labels":[{"name":"hold"}]}' ;;
+      *) echo '{"mergeable":"MERGEABLE","mergeStateStatus":"CLEAN"}' ;;
+    esac ;;
+  "api "*"check-runs"*)
+    case "$2" in
+      */test-3/*) printf "Bundle budget + homepage request graph\tin_progress\t\t\n" ;;
+      */test-4/*) printf "Bundle budget + homepage request graph\tcompleted\tfailure\t\n" ;;
+      */test-5/*) printf "Bundle budget + homepage request graph\tcompleted\tsuccess\t\nCheck vercel.json bot-UA rewrites vs api/meta handlers\tcompleted\tsuccess\t\n" ;;
+    esac ;;
+  "api "*) date -u +%FT%TZ ;;
+  "pr comment 4 "*) exit 0 ;;
+  "pr merge 5 "*) echo 5 >> /tmp/would-merge ;;
+  *) echo unexpected >> /tmp/unexpected; exit 1 ;;
+esac
+FAKE
+chmod 700 /tmp/bin/gh
+cat > /tmp/merge.sh <<'MERGER'
+FIXTURE
+)
+$source
+MERGER
+GITHUB_STEP_SUMMARY=/tmp/report REPO=offline/demo timeout 12s bash /tmp/merge.sh
+test ! -f /tmp/unexpected
+test "\$(cat /tmp/would-merge)" = 5
+grep -Fq '#1 held (draft)' /tmp/report
+grep -Fq '#2 held (blocking label)' /tmp/report
+grep -Fq '#3 CI gate still running' /tmp/report
+grep -Fq '#4 HELD' /tmp/report
+echo 'PASS: offline merger simulated five PRs. Only the green fixture would merge.'
+PAYLOAD
+}
+pilot "$@"

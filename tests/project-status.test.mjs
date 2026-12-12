@@ -1,0 +1,90 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import status from '../.agents/scripts/project-status.cjs';
+import digest from '../.agents/scripts/generate-digest.cjs';
+
+const now = new Date('2026-12-12T10:00:00Z');
+const url = 'https://github.com/acme/demo';
+const issue = (number, title, ...labels) => ({ number, title, labels: labels.map(name => ({ name })) });
+const guitar = issue(42, '[Rig review/player] studio', 'seo-proposal','ai-fix');
+const drums = issue(43, '[Drum review/player] tour', 'seo-proposal');
+const gh = {
+  recentlyClosedPRs: [{number:41}], openPRs: [],
+  openSeoProposal: [drums,guitar], openAiFix:[issue(40,'held','hold'),guitar],
+  openHumanFounder:[issue(7,'Review <b> & "links"')],
+};
+const metrics = digest.parseMetricsMd('*last run 2026-12-12 08:00 UTC*\n| Active users | 321 |\n| Clicks | 0 |');
+const fake = async path => {
+  if (!path) return { visibility:'public' };
+  if (path.startsWith('issues?')) return [];
+  if (path.includes('/jobs')) return {jobs:[{runner_id:1,labels:['ubuntu-latest']}]};
+  return { workflow_runs:[{id:100, updated_at:'2026-12-12T09:00:00Z',conclusion:'success'}] };
+};
+const request = async address => {
+  assert.match(address,/\?ci_test=true$/);
+  return address.includes('/api/drummers')
+    ? Response.json([{id:1,name:'A'},{id:1,name:'A'}])
+    : new Response('<title>MetalForge</title><script src="/app.js"></script>');
+};
+const snap = async () => ({ ...await status.collect(fake,now,request), alerts:0 });
+
+test('summary separates operational checks, migration, reviews and held work',async () => {
+  const view = status.overview(gh,metrics,8,await snap(),now);
+  assert.equal(view.drums,1);
+  assert.equal(view.actions.length,0);
+  assert.match(view.health,/9\/9 jobs OK/);
+  assert.match(view.queue,/1 of 2 automated fixes on hold/);
+  assert.match(view.migration,/0\/5 self-hosted · repo public/);
+  assert.match(view.pace,/22 more in 30 days/);
+  assert.deepEqual(view.reviews.map(r=>r.phase),['awaiting approval','approved']);
+  const report = status.markdown(view,url).join('\n');
+  assert.ok(report.includes(url + '/actions/runs/100'));
+  const message = digest.buildTelegramText(gh,metrics,url+'/blob/main/DIGEST.md',8,view);
+  assert.match(message,/Review &lt;b&gt; &amp;/);
+  assert.ok(message.includes(url+'/issues/43'));
+  assert.ok(message.length < 4096);
+});
+
+test('missing telemetry, stale jobs and declines force attention without blocking reporting',async () => {
+  const get = async path => {
+    if (path.includes('pr-merger')) return {workflow_runs:[{id:1,conclusion:'failure',updated_at:now.toISOString()}]};
+    if (path.includes('gear-editor')) return {workflow_runs:[{id:2,conclusion:'success',updated_at:'2026-12-01'}]};
+    if (path.startsWith('issues?')) return [issue(77,'🚨 Loop Watchdog')];
+    throw Error('unavailable');
+  };
+  const observations = await status.collect(get,now,async()=>new Response('outage',{status:503}));
+  const view = status.overview(gh,{},null,{...observations,alerts:1},now);
+  assert.match(view.headline,/Check needed/);
+  const attention = view.actions.join(' ');
+  for (const phrase of ['homepage','drummer directory','guitarist directory','PR merger · failure',
+    'Day implementation · unknown','Gear reviews · stale','Watchdog issue #77','open search decline','analytics freshness'])
+    assert.ok(attention.includes(phrase),phrase);
+  assert.match(view.migration,/5 unconfirmed/);
+});
+
+test('no assignments or mixed jobs never count as a completed migration', () => {
+  const assigned = { runner_id:1, labels:['self-hosted','linux'] };
+  assert.equal(status.runnerType([assigned]),'self-hosted');
+  assert.equal(status.runnerType([{labels:['self-hosted']}]),'unknown');
+  assert.equal(status.runnerType([assigned,{runner_id:2,labels:['ubuntu-24.04']}]),'mixed or unknown');
+  assert.equal(status.runnerType([]),'unknown');
+});
+
+test('launch pace changes at the deadline, includes stale analytics and respects real zero clicks',async () => {
+  assert.equal(metrics.clicks,'0');
+  assert.equal(status.launchPace(30,now),'30-player goal reached');
+  assert.match(status.launchPace(26,new Date('2027-01-11')),/4 still needed today/);
+  assert.match(status.launchPace(27,new Date('2027-01-12')),/3 short/);
+  const view = status.overview(gh,metrics,8,await snap(),new Date('2027-01-09'));
+  assert.ok(view.actions.some(a=>a.includes('at risk')));
+  assert.ok(view.actions.some(a=>a.includes('analytics freshness')));
+});
+
+test('prelaunch report avoids implying a guitar traffic drop', () => {
+  const instruments = '7 days – 2026-12-09 vs previous\n| Guitar | 0 | 0 | 0 | 0 | 0 | 0 |\nHomepage selections • drums 0 • guitar 0';
+  const msg = digest.buildTelegramText(gh,{...metrics,instruments},url,8);
+  assert.match(msg,/Too early/);
+  assert.doesNotMatch(msg,/0 users|Homepage picks/);
+  const later = digest.buildTelegramText(gh,{...metrics,instruments:instruments.replace('-09','-15')},url,8);
+  assert.match(later,/Guitar · 0 users/);
+});

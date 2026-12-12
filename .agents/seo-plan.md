@@ -20667,3 +20667,30 @@ Both dedup-checked (`gh issue list --state all --search`) against the extensive 
 3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 4. GSC content-gap: `ben koller` now a 2nd-run content-gap entry but fully covered by open hold #11506 — don't file separately. `joey jordison drum set` still the known-oscillator — watch only.
 5. `gearPriceHistory.js`'s era-scoped bare-band convention (Opeth/Slayer/etc. without `ex-` when the historical era predates departure) is confirmed correct-by-design — don't re-flag it as a tenure bug in future sweeps.
+
+## 2026-12-12 ~13:03 UTC run (bank-capped — 1 fresh proposal filed #11685)
+
+### Context
+Bank check: 21 open `seo-proposal` at run start (14 held founder-review/human-founder + 3 umbrellas + 4 already-promoted-but-not-yet-unlabeled per `decisions-log.md`'s 12:15 batch). Well under the 45 top-up threshold. 24 open `ai-fix`, 0 open PRs. Today is Saturday — drum-chair watch not due (next Monday 2026-12-14, group 3, pantera...volto). Guitar lane paused this run per the appended brief (daily proposal limit reached) — skipped entirely, no guitar proposal filed.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 9 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Instrument performance (metrics.md, 13:02 UTC refresh): compared GSC clicks only (not GA4 views, per this run's specific instruction) — homepage 1→1 (flat), drum directory 0→0 (flat), drummer profiles 98→83 prior (up). No sustained decline to flag; GA4 page-view dips for the same sections are a different metric and not in scope for the decline check.
+- Content-gap table: `ben koller` (71 impr/1.41% CTR) already covered by open founder-review hold #11506 — not re-filing. `joey jordison drum set` (85 impr/1.18% CTR) — long-reconfirmed known oscillator (`learned-patterns.md`) — holding, not re-filing.
+
+### This run's work
+Prior run's note flagged the fresh-commit-diff method had just broken a dry streak and to check the *next* ground-truth commit batch rather than re-diff 8571ef501. The next tenure-related ground-truth commit was `93e58742b` (2026-12-11, #11668/#11672, Chris Adler Mapex "ex-Lamb of God" fix) — narrow single-file fix, unlikely to have its own propagation gap. Broadened the check to the entity itself: searched all 8 Chris Adler comparison pairs in `drummerComparisons.js` for the same tenure-framing bug class the site has spent ~50 commits fixing site-wide this month.
+
+Found a genuine, verified, non-duplicate gap: 4 of the 8 pairs (`chris-adler-vs-ray-luzier`, `dave-lombardo-vs-chris-adler`, `chris-adler-vs-travis-orbin`, `chris-adler-vs-matt-halpern`) still render his Mapex Saturn gear facts in present tense ("Chris Adler plays...") while 2 sibling entries in the identical file (`chris-adler-vs-art-cruz`, `matt-greiner-vs-chris-adler`) already correctly use past tense ("Chris Adler played...") for the exact same facts — and `chris-adler-vs-ray-luzier` directly contradicts itself within its own `faqs` array (FAQ #1 present tense vs. FAQ #3 explicitly stating the 2019 departure, already fixed by closed #10622's date correction). Confirmed the bug propagates to 5 `public/llms/**` mirrors via `grep -n "Adler plays"`. Dedup-checked all 4 slugs + "Chris Adler plays Mapex" against ~40 prior Chris Adler issues — all were gear-fabrication fixes (wrong brand/model), none addressed this tense/departure-framing gap. Filed **#11685** with exact line numbers (8 occurrences across 4 entries + 5 mirror files) and a reworded FAQ #1 suggestion.
+
+Two older, thin, pre-FAQ-era entries (`chris-adler-vs-joey-jordison`, `dirk-verbeuren-vs-chris-adler`) were also checked — no tense bug (they already use past tense/neutral framing), but they have zero `faqs` arrays and 1-sentence fields, a different and larger thin-content gap not actioned this run (would need its own scoping, not bundled into the tense fix).
+
+### State delta
+- Proposal bank: 21 → 22 open (1 new: #11685, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11685 through CEO triage/Roadie.
+2. The entity-focused re-sweep (checking all comparison pairs for one drummer against the file's own established-correct convention) is a viable variant of the fresh-commit-diff method when a specific ground-truth commit is too narrow to yield its own gap — consider applying it to other recently-corrected drummers (e.g. Jay Weinberg, Shannon Larkin) if the bank runs dry again, but don't re-run it on Chris Adler without a new trigger.
+3. `chris-adler-vs-joey-jordison` / `dirk-verbeuren-vs-chris-adler` thin-content gap (no FAQs, 1-sentence fields) flagged but not actioned — a possible future candidate if a FAQ-depth angle is needed, but scope it separately (likely more than 2 entries share this old pre-FAQ-era shape; needs its own survey before filing).
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

@@ -6,6 +6,7 @@
  * across all pages for improved social media sharing.
  */
 
+import { tools } from '../tool-links.cjs';
 import { Platform } from 'react-native';
 
 // Default OG image for the site
@@ -37,7 +38,7 @@ function setMeta(name, content, isProperty = false) {
  * Set canonical URL link
  * @param {string} url - Canonical URL
  */
-function setCanonical(url) {
+export function setCanonical(url) {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
   
   let canonical = document.querySelector('link[rel="canonical"]');
@@ -683,60 +684,22 @@ export function updateSoundLikeGuideMeta(guide = null) {
  * Central landing page showcasing all interactive tools
  */
 export function updateToolsHubMeta() {
-  updateOgMeta({
-    title: 'The Ultimate Metal Drummer Toolkit | Interactive Tools | MetalForge',
-    description: 'Discover 5 interactive tools for metal drummers: Drum Kit Builder, Gear Comparison Tool, Evolution Timeline, Drummer Quiz, and Stage Name Generator. Build, compare, learn, and have fun!',
-    url: '/tools',
-    image: 'https://metalforge.io/og-tools-hub.png',
-    keywords: 'metal drummer tools, drum kit builder, gear comparison, drummer quiz, stage name generator, metal drumming timeline',
+  const title = 'Drummer Tools & Calculators | MetalForge';
+  const description = 'Compare drum kits and guitar specs, tap out a tempo, search for gear, design a kit or find your drummer match. Free tools for metal musicians.';
+  updateOgMeta({ title, description, url: '/tools', image: '/api/og/tools',
+    keywords: 'metal drummer tools, drum kit builder, gear comparison, drummer quiz, BPM calculator, compare guitars',
   });
-
-  // Add ItemList schema for SEO (Schema.org ItemList)
   if (typeof document !== 'undefined') {
     const toolsSchema = {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      name: 'The Ultimate Metal Drummer Toolkit',
-      description: '5 interactive tools for metal drummers to build kits, compare gear, explore history, find their drummer match, and generate stage names.',
+      name: title,
+      description,
       url: `${BASE_URL}/tools`,
-      numberOfItems: 5,
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Drum Kit Builder',
-          description: 'Build your dream metal drum kit with gear from legendary drummers.',
-          url: `${BASE_URL}/kit-builder`,
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Gear Comparison Tool',
-          description: 'Compare drummer setups side-by-side to find the perfect gear combination.',
-          url: `${BASE_URL}/tools/compare`,
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Evolution Timeline',
-          description: 'Explore 50+ years of metal drumming history from 1970 to present.',
-          url: `${BASE_URL}/history`,
-        },
-        {
-          '@type': 'ListItem',
-          position: 4,
-          name: 'Which Drummer Are You? Quiz',
-          description: 'Take our quiz to find out which legendary metal drummer matches your style.',
-          url: `${BASE_URL}/kit-quiz`,
-        },
-        {
-          '@type': 'ListItem',
-          position: 5,
-          name: 'Stage Name Generator',
-          description: 'Generate your brutal metal drummer stage name for your next project.',
-          url: `${BASE_URL}/tools/metal-drummer-name-generator`,
-        },
-      ],
+      numberOfItems: tools.length,
+      itemListElement: tools.map(({ title, description, route }, index) => ({
+        '@type': 'ListItem', position: index + 1, name: title, description, url: BASE_URL + route,
+      })),
     };
 
     let script = document.querySelector('script[data-schema="tools-hub"]');

@@ -1,3 +1,4 @@
+import toolLinks from '../../packages/frontend/tool-links.cjs';
 import homeLinks from '../../packages/frontend/home-links.cjs';
 import { guitarists, guitarMeta } from '../../lib/guitar/catalog.js';
 /**
@@ -1205,7 +1206,7 @@ export function getMetaForPath(pathname) {
     const toolsFaqItems = [
       {
         question: 'What free tools does MetalForge offer for drummers?',
-        answer: 'MetalForge offers 6 free tools: Gear Search (find gear by brand or drummer), Dream Set Builder (design your ideal kit), Kit Builder, Gear Comparison, Drummer Tier List, and Metal Drummer Name Generator. All are free at metalforge.io/tools.',
+        answer: 'Compare drum kits, check guitar specs, measure BPM, search for gear, build a custom setup or play a drummer quiz. Every tool is free.',
       },
       {
         question: 'How do I compare drummer gear setups online?',
@@ -1213,7 +1214,7 @@ export function getMetaForPath(pathname) {
       },
       {
         question: 'Is there a metal drummer name generator?',
-        answer: "Yes — MetalForge's Metal Drummer Name Generator at metalforge.io/tools/metal-drummer-name-generator creates unique metal drummer aliases using genre, style, and influence inputs.",
+        answer: "Yes — MetalForge's Metal Drummer Name Generator at metalforge.io/tools/metal-drummer-name-generator can generate an alias based on your name or choose one at random.",
       },
     ];
     return {
@@ -1225,11 +1226,7 @@ export function getMetaForPath(pathname) {
       // Issue #4925: crawlable links to every tool sub-page — missed from
       // #4355's 9-hub ssrLinks sweep, leaving /tools with a bare bot-facing shell.
       ssrLinks: [
-        { href: '/tools/compare', label: 'Compare Drummer Gear Setups' },
-        { href: '/tools/setup-builder', label: 'Build Your Kit' },
-        { href: '/tools/metal-drummer-name-generator', label: 'Metal Drummer Name Generator' },
-        { href: '/tools/tier-list', label: 'Gear Tier List' },
-        { href: '/tools/gear-search', label: 'Gear Search' },
+        ...toolLinks.tools.map(({ route, title }) => ({ href: route, label: title })),
         { href: '/tools/kit-builder', label: 'Kit Builder' },
       ],
       faqDisplayItems: toolsFaqItems,
@@ -1242,14 +1239,9 @@ export function getMetaForPath(pathname) {
             description: 'Free tools for metal drummers: gear search, kit builder, tier list, name generator, and more.',
             url: `${BASE_URL}/tools`,
             publisher: { '@type': 'Organization', name: 'MetalForge', url: BASE_URL },
-            hasPart: [
-              { '@type': 'WebApplication', name: 'Gear Search', url: `${BASE_URL}/tools/gear-search` },
-              { '@type': 'WebApplication', name: 'Dream Set Builder', url: `${BASE_URL}/tools/dream-set-builder` },
-              { '@type': 'WebApplication', name: 'Kit Builder', url: `${BASE_URL}/tools/kit-builder` },
-              { '@type': 'WebApplication', name: 'Gear Comparison', url: `${BASE_URL}/tools/compare` },
-              { '@type': 'WebApplication', name: 'Tier List', url: `${BASE_URL}/tools/tier-list` },
-              { '@type': 'WebApplication', name: 'Name Generator', url: `${BASE_URL}/tools/metal-drummer-name-generator` },
-            ],
+            hasPart: toolLinks.tools.map(({ route, title }) => ({
+              '@type': 'WebPage', name: title, url: BASE_URL + route,
+            })),
           },
           {
             '@type': 'FAQPage',

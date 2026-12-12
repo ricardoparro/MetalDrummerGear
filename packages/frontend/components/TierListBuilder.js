@@ -13,19 +13,16 @@
  * - Dark metal theme with tier colors
  */
 
-import React, { useState, useEffect, useCallback, useRef, useMemo } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   View,
   Text,
   TouchableOpacity,
   StyleSheet,
   Platform,
-  useWindowDimensions,
-  ScrollView,
-  TextInput,
   Modal,
 } from 'react-native';
-import { Image } from 'expo-image';
+import { setCanonical } from '../utils/ogMetaTags';
 import { colors } from '../colors';
 import { fontSize, fontWeight, lineHeight } from '../typography';
 import { spacing } from '../spacing';
@@ -104,6 +101,7 @@ export const updateTierListMeta = (category = 'custom') => {
   const description = `Create and share your metal drummer tier list. ${categoryInfo.description}. Drag and drop to rank the best drummers in metal!`;
   
   document.title = title;
+  setCanonical('https://metalforge.io/tools/tier-list');
   
   // Update meta tags
   const metaTags = {
@@ -160,217 +158,17 @@ export const getTierListIdFromUrl = () => {
 };
 
 // ==========================================
-// DRUMMER CARD COMPONENT
-// ==========================================
-
-function DrummerCard({ drummer, isDragging, onDragStart, onDragEnd, onTouchStart, onTouchMove, onTouchEnd, compact }) {
-  const cardRef = useRef(null);
-  
-  const handleDragStart = (e) => {
-    e.dataTransfer.setData('text/plain', drummer.id.toString());
-    e.dataTransfer.effectAllowed = 'move';
-    onDragStart?.(drummer.id);
-  };
-  
-  const handleDragEnd = (e) => {
-    onDragEnd?.();
-  };
-  
-  const handleTouchStart = (e) => {
-    onTouchStart?.(e, drummer.id);
-  };
-  
-  return (
-    <div
-      ref={cardRef}
-      draggable={Platform.OS === 'web'}
-      onDragStart={handleDragStart}
-      onDragEnd={handleDragEnd}
-      onTouchStart={handleTouchStart}
-      onTouchMove={onTouchMove}
-      onTouchEnd={onTouchEnd}
-      style={{
-        ...styles.drummerCard,
-        ...(compact ? styles.drummerCardCompact : {}),
-        opacity: isDragging ? 0.5 : 1,
-        cursor: 'grab',
-        userSelect: 'none',
-        WebkitUserSelect: 'none',
-        touchAction: 'none',
-      }}
-    >
-      <Image
-        source={{ uri: drummer.image }}
-        style={compact ? styles.drummerImageCompact : styles.drummerImage}
-        contentFit="cover"
-        transition={200}
-        accessibilityLabel={`Photo of ${drummer.name}`}
-      />
-      <View style={compact ? styles.drummerInfoCompact : styles.drummerInfo}>
-        <Text style={compact ? styles.drummerNameCompact : styles.drummerName} numberOfLines={1}>
-          {drummer.name}
-        </Text>
-        {!compact && (
-          <Text style={styles.drummerBand} numberOfLines={1}>
-            {drummer.band}
-          </Text>
-        )}
-      </View>
-    </div>
-  );
-}
-
-// ==========================================
-// TIER ROW COMPONENT
-// ==========================================
-
-function TierRow({ tier, drummers, onDrop, onDragOver, onRemoveDrummer, compact }) {
-  const config = TIER_CONFIG[tier];
-  
-  const handleDragOver = (e) => {
-    e.preventDefault();
-    e.dataTransfer.dropEffect = 'move';
-    onDragOver?.(tier);
-  };
-  
-  const handleDrop = (e) => {
-    e.preventDefault();
-    const drummerId = parseInt(e.dataTransfer.getData('text/plain'), 10);
-    if (!isNaN(drummerId)) {
-      onDrop?.(drummerId, tier);
-    }
-  };
-  
-  return (
-    <div
-      onDragOver={handleDragOver}
-      onDrop={handleDrop}
-      style={{
-        ...styles.tierRow,
-        borderColor: config.color,
-      }}
-    >
-      <div style={{ ...styles.tierLabel, backgroundColor: config.color }}>
-        <Text style={{ ...styles.tierLabelText, color: config.textColor }}>{tier}</Text>
-      </div>
-      <div style={styles.tierContent}>
-        {drummers.map((drummer) => (
-          <div key={drummer.id} style={{ position: 'relative' }}>
-            <DrummerCard drummer={drummer} compact={compact} />
-            <TouchableOpacity
-              onPress={() => onRemoveDrummer?.(drummer.id, tier)}
-              style={styles.removeButton}
-            >
-              <Text style={styles.removeButtonText}>×</Text>
-            </TouchableOpacity>
-          </div>
-        ))}
-        {drummers.length === 0 && (
-          <Text style={styles.emptyTierText}>Drop drummers here</Text>
-        )}
-      </div>
-    </div>
-  );
-}
-
-// ==========================================
-// DRUMMER POOL COMPONENT
-// ==========================================
-
-function DrummerPool({ drummers, searchQuery, onSearchChange, onDragStart, onDragEnd, compact }) {
-  const filteredDrummers = useMemo(() => {
-    if (!searchQuery) return drummers;
-    const q = searchQuery.toLowerCase();
-    return drummers.filter(d => 
-      d.name.toLowerCase().includes(q) || 
-      d.band.toLowerCase().includes(q)
-    );
-  }, [drummers, searchQuery]);
-  
-  return (
-    <View style={styles.drummerPool}>
-      <View style={styles.poolHeader}>
-        <Text style={styles.poolTitle}>Drummers ({filteredDrummers.length})</Text>
-        <TextInput
-          style={styles.searchInput}
-          placeholder="Search..."
-          placeholderTextColor={colors.text.muted}
-          value={searchQuery}
-          onChangeText={onSearchChange}
-        />
-      </View>
-      <ScrollView 
-        style={styles.poolContent}
-        contentContainerStyle={styles.poolGrid}
-        horizontal={false}
-      >
-        {filteredDrummers.map((drummer) => (
-          <DrummerCard
-            key={drummer.id}
-            drummer={drummer}
-            onDragStart={onDragStart}
-            onDragEnd={onDragEnd}
-            compact={compact}
-          />
-        ))}
-        {filteredDrummers.length === 0 && (
-          <Text style={styles.emptyPoolText}>
-            {searchQuery ? 'No drummers match your search' : 'All drummers have been ranked!'}
-          </Text>
-        )}
-      </ScrollView>
-    </View>
-  );
-}
-
-// ==========================================
-// CATEGORY SELECTOR
-// ==========================================
-
-function CategorySelector({ selectedCategory, onSelectCategory }) {
-  return (
-    <View style={styles.categorySelector}>
-      <Text style={styles.categorySelectorTitle}>Category</Text>
-      <ScrollView 
-        horizontal 
-        showsHorizontalScrollIndicator={false}
-        style={styles.categoryScroll}
-      >
-        {PRESET_CATEGORIES.map((category) => (
-          <TouchableOpacity
-            key={category.id}
-            style={[
-              styles.categoryButton,
-              selectedCategory === category.id && styles.categoryButtonActive,
-            ]}
-            onPress={() => onSelectCategory(category.id)}
-          >
-            <Text style={styles.categoryEmoji}>{category.emoji}</Text>
-            <Text style={[
-              styles.categoryName,
-              selectedCategory === category.id && styles.categoryNameActive,
-            ]}>
-              {category.name}
-            </Text>
-          </TouchableOpacity>
-        ))}
-      </ScrollView>
-    </View>
-  );
-}
-
-// ==========================================
 // SHARE MODAL
-// ==========================================
-
 function ShareModal({ visible, onClose, tierData, category }) {
   const [shareUrl, setShareUrl] = useState('');
   const [copied, setCopied] = useState(false);
+  const [error,setError] = useState('');
   const [saving, setSaving] = useState(false);
   const [generating, setGenerating] = useState(false);
   
   const handleSaveAndShare = async () => {
     setSaving(true);
+    setError('');
     try {
       const id = generateUniqueId();
       const response = await fetch('/api/tier-list', {
@@ -384,13 +182,11 @@ function ShareModal({ visible, onClose, tierData, category }) {
         }),
       });
       
-      if (response.ok) {
-        const url = getTierListShareUrl(id);
-        setShareUrl(url);
-        trackTierListEvent('save', { category, id });
-      }
+      if (!response.ok) throw new Error('Unable to save tier list');
+      setShareUrl(getTierListShareUrl(id));
+      trackTierListEvent('save', { category, id });
     } catch (err) {
-      console.error('Failed to save tier list:', err);
+      setError('The share link could not be saved. Try again or download a PNG.');
     } finally {
       setSaving(false);
     }
@@ -435,6 +231,7 @@ function ShareModal({ visible, onClose, tierData, category }) {
         <View style={styles.modalContent}>
           <Text style={styles.modalTitle}>Share Your Tier List</Text>
           
+          {!!error && <Text style={{color:'#ff9494',marginBottom:12}}>{error}</Text>}
           {!shareUrl ? (
             <TouchableOpacity
               style={styles.primaryButton}
@@ -459,7 +256,8 @@ function ShareModal({ visible, onClose, tierData, category }) {
           
           <View style={styles.shareButtons}>
             <TouchableOpacity
-              style={styles.shareButton}
+              disabled={!shareUrl}
+              style={[styles.shareButton,{opacity:shareUrl?1:0.5}]}
               onPress={shareOnTwitter}
             >
               <Text style={styles.shareButtonText}>🐦 Twitter/X</Text>
@@ -512,56 +310,28 @@ const generateTierListImage = async (tierData, category) => {
   ctx.textAlign = 'center';
   ctx.fillText(`Metal Drummer Tier List: ${categoryInfo.name}`, WIDTH / 2, 60);
   
-  // Tier rows
-  const TIER_HEIGHT = 120;
-  const TIER_LABEL_WIDTH = 80;
-  const CARD_SIZE = 80;
-  const CARD_GAP = 8;
-  const START_Y = 100;
-  
-  for (let i = 0; i < TIER_ORDER.length; i++) {
-    const tier = TIER_ORDER[i];
-    const config = TIER_CONFIG[tier];
-    const y = START_Y + (i * (TIER_HEIGHT + 10));
-    const drummers = tierData[tier] || [];
-    
-    // Tier background
-    ctx.fillStyle = colors.bg.secondary;
-    ctx.fillRect(20, y, WIDTH - 40, TIER_HEIGHT);
-    
-    // Tier label
-    ctx.fillStyle = config.color;
-    ctx.fillRect(20, y, TIER_LABEL_WIDTH, TIER_HEIGHT);
-    
-    ctx.fillStyle = config.textColor;
-    ctx.font = 'bold 48px system-ui, -apple-system, sans-serif';
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.fillText(tier, 20 + TIER_LABEL_WIDTH / 2, y + TIER_HEIGHT / 2);
-    
-    // Drummer cards (simplified - just names due to async image loading complexity)
-    ctx.textAlign = 'left';
-    ctx.font = '20px system-ui, -apple-system, sans-serif';
-    ctx.fillStyle = colors.text.primary;
-    
-    drummers.forEach((drummer, j) => {
-      const x = TIER_LABEL_WIDTH + 30 + (j * (CARD_SIZE + CARD_GAP));
-      if (x + CARD_SIZE < WIDTH - 40) {
-        // Card background
-        ctx.fillStyle = colors.bg.elevated;
-        ctx.fillRect(x, y + 10, CARD_SIZE, TIER_HEIGHT - 20);
-        
-        // Name (rotated for vertical cards)
-        ctx.save();
-        ctx.fillStyle = colors.text.primary;
-        ctx.font = '12px system-ui, -apple-system, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText(drummer.name.split(' ')[0], x + CARD_SIZE / 2, y + TIER_HEIGHT / 2);
-        ctx.restore();
-      }
+  // Fit every player and retain surnames even if one rank contains the entire roster.
+  const rowUnits = TIER_ORDER.map(tier => Math.max(2,Math.ceil(tierData[tier].length / 4)));
+  const line = 850 / rowUnits.reduce((a,b) => a+b,0);
+  let y=100;
+  TIER_ORDER.forEach((tier,index) => {
+    const height=line*rowUnits[index]-6;
+    ctx.fillStyle=colors.bg.secondary;
+    ctx.fillRect(20,y,1040,height);
+    ctx.fillStyle=TIER_CONFIG[tier].color;
+    ctx.fillRect(20,y,70,height);
+    ctx.fillStyle='#111';
+    ctx.font='bold 34px system-ui';
+    ctx.textBaseline='middle';
+    ctx.fillText(tier,55,y+height/2);
+    ctx.font=`${Math.min(23,line*0.68)}px system-ui`;
+    ctx.fillStyle=colors.text.primary;
+    tierData[tier].forEach((drummer,i) => {
+      ctx.fillText(drummer.name,211+(i%4)*240,y+line*(Math.floor(i/4)+0.5)-3,225);
     });
-  }
-  
+    y+=height+6;
+  });
+
   // Watermark
   ctx.fillStyle = colors.text.muted;
   ctx.font = '24px system-ui, -apple-system, sans-serif';
@@ -584,481 +354,146 @@ const generateTierListImage = async (tierData, category) => {
 // MAIN TIER LIST BUILDER COMPONENT
 // ==========================================
 
-export default function TierListBuilder({ drummers: allDrummers, onBack }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  
-  const [selectedCategory, setSelectedCategory] = useState('custom');
-  const [tiers, setTiers] = useState(() => {
-    const initial = {};
-    TIER_ORDER.forEach(tier => { initial[tier] = []; });
-    return initial;
-  });
-  const [availableDrummers, setAvailableDrummers] = useState([]);
-  const [searchQuery, setSearchQuery] = useState('');
-  const [draggedId, setDraggedId] = useState(null);
-  const [dragOverTier, setDragOverTier] = useState(null);
-  const [showShareModal, setShowShareModal] = useState(false);
-  const [loading, setLoading] = useState(true);
-  
-  // Load drummers
+const blankRanking = () => Object.fromEntries(TIER_ORDER.map(tier => [tier, []]));
+
+const boardStyle = `
+.mf-tier {height:100%; overflow:auto; background:var(--page); color:var(--ink); font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.mf-tier * {box-sizing:border-box}
+.mf-tier > div {max-width:1180px; margin:auto; padding:20px}
+.mf-tier header {display:flex; gap:10px; align-items:center}
+.mf-tier h1 {margin:20px 0 4px; font-size:clamp(26px,4vw,32px)}
+.mf-tier p {margin:0 0 16px; color:var(--muted)}
+.mf-tier button,.mf-tier input,.mf-tier select {padding:10px 12px; color:inherit; font:inherit; border:1px solid var(--line); background:var(--card); border-radius:8px}
+.mf-tier button,.mf-tier select {cursor:pointer}
+.mf-tier :focus-visible,.mf-tier button:hover {outline:2px solid var(--tone); outline-offset:1px}
+.mf-tier button:disabled {opacity:.55;cursor:default}
+.mf-tier .primary {background:#c32121; color:white; border-color:#c32121}
+.mf-tier .board {display:grid; grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); align-items:start; gap:18px; margin-top:18px}
+.mf-tier .row {display:flex; margin-bottom:8px; border-radius:10px; background:var(--card); border:1px solid var(--line); overflow:hidden; min-height:78px}
+.mf-tier .label {width:52px; flex:none; display:grid; place-items:center; color:#161616; font-size:23px; font-weight:800}
+.mf-tier .placed {display:flex; flex-wrap:wrap; align-items:center; color:var(--muted); font-size:14px; padding:10px; gap:8px}
+.mf-tier .placed button {display:flex; align-items:center; gap:6px; color:var(--ink); padding:6px}
+.mf-tier img {height:38px; width:38px; object-fit:cover; border-radius:50%; flex:none}
+.mf-tier .player {display:flex; gap:10px; align-items:center; border-bottom:1px solid var(--line); padding:10px 0; cursor:grab}
+.mf-tier .player small {display:block; color:var(--muted); font-size:13px}
+.mf-tier .player select {margin-left:auto;max-width:96px}
+.mf-tier input {width:100%; margin-bottom:8px}
+.mf-tier .pool {height:452px; overflow:auto; padding:0 4px}
+@media (max-width:740px) {
+  .mf-tier > div {padding:16px 14px}
+  .mf-tier .board {grid-template-columns:1fr; gap:12px}
+  .mf-tier .row {min-height:44px; margin-bottom:5px}
+  .mf-tier .label {width:40px; font-size:18px}
+  .mf-tier .pool {height:auto}
+  .mf-tier .placed {padding:6px 10px}
+  .mf-tier button {font-size:14px}
+}
+`;
+
+export default function TierListBuilder({ drummers = [], onBack, theme }) {
+  const [category, setCategory] = useState('custom');
+  const [tiers, setTiers] = useState(blankRanking);
+  const [query, setQuery] = useState('');
+  const [sharing, setSharing] = useState(false);
+  const [error, setError] = useState('');
+  const [loading, setLoading] = useState(Boolean(getTierListIdFromUrl()));
+
   useEffect(() => {
-    if (allDrummers && allDrummers.length > 0) {
-      setAvailableDrummers(allDrummers);
-      setLoading(false);
-    } else {
-      // Fetch drummers if not provided
-      fetch('/api/drummers')
-        .then(res => res.json())
-        .then(data => {
-          setAvailableDrummers(data);
-          setLoading(false);
-        })
-        .catch(err => {
-          console.error('Failed to load drummers:', err);
-          setLoading(false);
-        });
-    }
-  }, [allDrummers]);
-  
-  // Update meta tags
-  useEffect(() => {
-    updateTierListMeta(selectedCategory);
-    trackTierListEvent('view', { category: selectedCategory });
-  }, [selectedCategory]);
-  
-  // Load shared tier list from URL
+    updateTierListMeta(category);
+    trackTierListEvent('view', { category });
+  }, [category]);
+
   useEffect(() => {
     const id = getTierListIdFromUrl();
-    if (id) {
-      fetch(`/api/tier-list/${id}`)
-        .then(res => res.json())
-        .then(data => {
-          if (data.tiers) {
-            setTiers(data.tiers);
-            setSelectedCategory(data.category || 'custom');
-            // Remove placed drummers from available pool
-            const placedIds = new Set(
-              Object.values(data.tiers).flat().map(d => d.id)
-            );
-            setAvailableDrummers(prev => prev.filter(d => !placedIds.has(d.id)));
+    if (!id) return;
+    const controller = new AbortController();
+    fetch(`/api/tier-list/${id}`, {signal:controller.signal}).then(response => response.json()).then(data => {
+      if (!TIER_ORDER.every(t => Array.isArray(data.tiers?.[t]))) throw Error();
+      const placed = new Set();
+      const next = blankRanking();
+      for (const tier of TIER_ORDER) {
+        for (const d of data.tiers[tier]) {
+          if (Number.isInteger(d?.id) && typeof d.name === 'string' && !placed.has(d.id)) {
+            next[tier].push({id:d.id,name:d.name});
+            placed.add(d.id);
           }
-        })
-        .catch(err => console.error('Failed to load tier list:', err));
-    }
-  }, []);
-  
-  // Handle drop
-  const handleDrop = useCallback((drummerId, tier) => {
-    const drummer = availableDrummers.find(d => d.id === drummerId);
-    if (drummer) {
-      setTiers(prev => ({
-        ...prev,
-        [tier]: [...prev[tier], drummer],
-      }));
-      setAvailableDrummers(prev => prev.filter(d => d.id !== drummerId));
-      trackTierListEvent('drop', { tier, drummer_id: drummerId });
-    } else {
-      // Might be moving from one tier to another
-      for (const t of TIER_ORDER) {
-        const existingDrummer = tiers[t].find(d => d.id === drummerId);
-        if (existingDrummer) {
-          setTiers(prev => ({
-            ...prev,
-            [t]: prev[t].filter(d => d.id !== drummerId),
-            [tier]: [...prev[tier], existingDrummer],
-          }));
-          break;
         }
       }
-    }
-    setDraggedId(null);
-    setDragOverTier(null);
-  }, [availableDrummers, tiers]);
-  
-  // Handle remove from tier
-  const handleRemove = useCallback((drummerId, tier) => {
-    const drummer = tiers[tier].find(d => d.id === drummerId);
-    if (drummer) {
-      setTiers(prev => ({
-        ...prev,
-        [tier]: prev[tier].filter(d => d.id !== drummerId),
-      }));
-      setAvailableDrummers(prev => [...prev, drummer]);
-      trackTierListEvent('remove', { tier, drummer_id: drummerId });
-    }
-  }, [tiers]);
-  
-  // Reset tier list
-  const handleReset = useCallback(() => {
-    const allPlaced = Object.values(tiers).flat();
-    setAvailableDrummers(prev => [...prev, ...allPlaced]);
-    setTiers(() => {
-      const initial = {};
-      TIER_ORDER.forEach(tier => { initial[tier] = []; });
-      return initial;
+      setTiers(next);
+      setCategory(PRESET_CATEGORIES.find(c => c.id === data.category)?.id || 'custom');
+    }).catch(() => {
+      if (!controller.signal.aborted) setError('This shared ranking could not be loaded. You can start a new one.');
+    }).finally(() => setLoading(false));
+    return () => controller.abort();
+  }, []);
+
+  const placed = new Set(Object.values(tiers).flat().map(d => d.id));
+  const available = drummers.filter(d => !placed.has(d.id) && `${d.name} ${d.band}`.toLowerCase().includes(query.trim().toLowerCase()));
+
+  function rank(id, tier) {
+    const player = drummers.find(d => d.id === id);
+    if (!player && tier) return;
+    setTiers(previous => {
+      const next = blankRanking();
+      for (const key of TIER_ORDER) next[key] = previous[key].filter(d => d.id !== id);
+      if (tier) next[tier].push({id,name:player.name});
+      return next;
     });
-    trackTierListEvent('reset', { category: selectedCategory });
-  }, [tiers, selectedCategory]);
-  
-  // Get tier data for sharing (with drummer info)
-  const getTierDataForShare = useCallback(() => {
-    return tiers;
-  }, [tiers]);
-  
-  if (loading) {
-    return (
-      <View style={styles.container}>
-        <View style={styles.loadingContainer}>
-          <Text style={styles.loadingText}>Loading drummers...</Text>
-        </View>
-      </View>
-    );
+    trackTierListEvent(tier ? 'drop' : 'remove', {tier, drummer_id:id});
   }
-  
-  return (
-    <View style={styles.container}>
-      {/* Header */}
-      <View style={styles.header}>
-        <TouchableOpacity onPress={onBack} style={styles.backButton}>
-          <Text style={styles.backButtonText}>← Back</Text>
-        </TouchableOpacity>
-        <View style={styles.headerTitleContainer}>
-          <Text style={styles.headerTitle}>🥁 Tier List Builder</Text>
-          <Text style={styles.headerSubtitle}>Rank the greatest metal drummers</Text>
-        </View>
-        <View style={styles.headerActions}>
-          <TouchableOpacity style={styles.resetButton} onPress={handleReset}>
-            <Text style={styles.resetButtonText}>🔄 Reset</Text>
-          </TouchableOpacity>
-          <TouchableOpacity 
-            style={styles.shareButtonHeader} 
-            onPress={() => setShowShareModal(true)}
-          >
-            <Text style={styles.shareButtonHeaderText}>📤 Share</Text>
-          </TouchableOpacity>
-        </View>
-      </View>
-      
-      {/* Category Selector */}
-      <CategorySelector
-        selectedCategory={selectedCategory}
-        onSelectCategory={setSelectedCategory}
-      />
-      
-      <ScrollView style={styles.content} contentContainerStyle={styles.contentInner}>
-        {/* Tier Rows */}
-        <View style={styles.tiersContainer}>
-          {TIER_ORDER.map((tier) => (
-            <TierRow
-              key={tier}
-              tier={tier}
-              drummers={tiers[tier]}
-              onDrop={handleDrop}
-              onDragOver={setDragOverTier}
-              onRemoveDrummer={handleRemove}
-              compact={isMobile}
-            />
-          ))}
-        </View>
-        
-        {/* Drummer Pool */}
-        <DrummerPool
-          drummers={availableDrummers}
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          onDragStart={setDraggedId}
-          onDragEnd={() => setDraggedId(null)}
-          compact={isMobile}
-        />
-      </ScrollView>
-      
-      {/* Share Modal */}
-      <ShareModal
-        visible={showShareModal}
-        onClose={() => setShowShareModal(false)}
-        tierData={getTierDataForShare()}
-        category={selectedCategory}
-      />
-    </View>
-  );
+
+  return <main className="mf-tier" style={{
+    '--page':theme.background, '--card':theme.card, '--ink':theme.text,
+    '--line':theme.border, '--muted':theme.secondaryText, '--tone':theme.artistLink,
+  }}>
+    <style>{boardStyle}</style>
+    <div>
+      <header>
+        <button style={{marginRight:'auto'}} onClick={onBack}>← Back to Tools</button>
+        <button disabled={!placed.size} onClick={() => {setTiers(blankRanking()); setQuery(''); trackTierListEvent('reset',{category});}}>Reset</button>
+        <button className="primary" disabled={!placed.size} onClick={() => setSharing(true)}>Share</button>
+      </header>
+      <h1>Drummer Tier List Builder</h1>
+      <p>Choose a rank beside a player or drag them to a tier. Select a ranked player to remove them.</p>
+      <label>Rank by <select value={category} onChange={event => setCategory(event.target.value)}>
+        {PRESET_CATEGORIES.map(c => <option key={c.id} value={c.id}>{c.name}</option>)}
+      </select></label>
+      {error && <p role="alert">{error}</p>}
+      {loading ? <p>Loading ranking…</p> : <div className="board">
+        <section aria-label="Tier rankings" aria-live="polite">
+          {TIER_ORDER.map(tier => <div key={tier} className="row" data-tier={tier}
+            onDragOver={event => event.preventDefault()} onDrop={event => {
+              event.preventDefault();
+              rank(Number(event.dataTransfer.getData('text/plain')),tier);
+            }}>
+            <div className="label" style={{background:TIER_CONFIG[tier].color}}>{tier}</div>
+            <div className="placed">
+              {!tiers[tier].length && 'Unassigned'}
+              {tiers[tier].map(d => <button key={d.id} draggable onDragStart={event => event.dataTransfer.setData('text/plain',String(d.id))}
+                aria-label={`Remove ${d.name} from ${tier}`} onClick={() => rank(d.id,null)}>{d.name} ×</button>)}
+            </div>
+          </div>)}
+        </section>
+        <section aria-label="Available drummers">
+          <input type="search" aria-label="Find a drummer" value={query} onChange={event=>setQuery(event.target.value)} placeholder="Search drummers or bands…" />
+          <div className="pool">
+            {available.map(d => <div key={d.id} className="player" draggable onDragStart={e => e.dataTransfer.setData('text/plain',String(d.id))}>
+              <img src={d.image} loading="lazy" alt="" draggable="false" />
+              <span>{d.name}<small>{d.band}</small></span>
+              <select aria-label={`Rank ${d.name}`} value="" onChange={event => rank(d.id,event.target.value)}>
+                <option value="" disabled>Rank</option>
+                {TIER_ORDER.map(t => <option key={t} value={t}>{t}</option>)}
+              </select>
+            </div>)}
+            {!available.length && <p>{!drummers.length ? 'Loading players…' : query ? 'No unranked players match.' : 'All players ranked.'}</p>}
+          </div>
+        </section>
+      </div>}
+      {sharing && <ShareModal visible onClose={() => setSharing(false)} tierData={tiers} category={category} />}
+    </div>
+  </main>;
 }
-
-// ==========================================
-// STYLES
-// ==========================================
-
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: colors.bg.primary,
-  },
-  loadingContainer: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  loadingText: {
-    color: colors.text.secondary,
-    fontSize: fontSize.lg,
-  },
-  
-  // Header
-  header: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    padding: spacing.md,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border.default,
-    backgroundColor: colors.bg.secondary,
-    flexWrap: 'wrap',
-    gap: spacing.sm,
-  },
-  backButton: {
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-  },
-  backButtonText: {
-    color: colors.text.secondary,
-    fontSize: fontSize.md,
-  },
-  headerTitleContainer: {
-    flex: 1,
-    minWidth: 200,
-  },
-  headerTitle: {
-    color: colors.text.primary,
-    fontSize: fontSize.xl,
-    fontWeight: fontWeight.bold,
-  },
-  headerSubtitle: {
-    color: colors.text.secondary,
-    fontSize: fontSize.sm,
-    marginTop: 2,
-  },
-  headerActions: {
-    flexDirection: 'row',
-    gap: spacing.sm,
-  },
-  resetButton: {
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-    backgroundColor: colors.bg.elevated,
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: colors.border.default,
-  },
-  resetButtonText: {
-    color: colors.text.secondary,
-    fontSize: fontSize.sm,
-  },
-  shareButtonHeader: {
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-    backgroundColor: colors.brand.primary,
-    borderRadius: 8,
-  },
-  shareButtonHeaderText: {
-    color: colors.text.primary,
-    fontSize: fontSize.sm,
-    fontWeight: fontWeight.semibold,
-  },
-  
-  // Category Selector
-  categorySelector: {
-    padding: spacing.md,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.border.default,
-  },
-  categorySelectorTitle: {
-    color: colors.text.secondary,
-    fontSize: fontSize.sm,
-    marginBottom: spacing.sm,
-  },
-  categoryScroll: {
-    flexDirection: 'row',
-  },
-  categoryButton: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-    marginRight: spacing.sm,
-    backgroundColor: colors.bg.elevated,
-    borderRadius: 20,
-    borderWidth: 1,
-    borderColor: colors.border.default,
-  },
-  categoryButtonActive: {
-    backgroundColor: colors.brand.primary,
-    borderColor: colors.brand.primary,
-  },
-  categoryEmoji: {
-    fontSize: fontSize.lg,
-    marginRight: spacing.xs,
-  },
-  categoryName: {
-    color: colors.text.secondary,
-    fontSize: fontSize.sm,
-  },
-  categoryNameActive: {
-    color: colors.text.primary,
-    fontWeight: fontWeight.semibold,
-  },
-  
-  // Content
-  content: {
-    flex: 1,
-  },
-  contentInner: {
-    padding: spacing.md,
-  },
-  
-  // Tier Rows
-  tiersContainer: {
-    marginBottom: spacing.xl,
-  },
-  tierRow: {
-    flexDirection: 'row',
-    minHeight: 100,
-    marginBottom: spacing.sm,
-    borderRadius: 8,
-    overflow: 'hidden',
-    backgroundColor: colors.bg.secondary,
-    borderWidth: 2,
-  },
-  tierLabel: {
-    width: 50,
-    justifyContent: 'center',
-    alignItems: 'center',
-    padding: spacing.sm,
-  },
-  tierLabelText: {
-    fontSize: 28,
-    fontWeight: 'bold',
-  },
-  tierContent: {
-    flex: 1,
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    alignItems: 'center',
-    padding: spacing.sm,
-    minHeight: 80,
-    gap: spacing.xs,
-  },
-  emptyTierText: {
-    color: colors.text.muted,
-    fontSize: fontSize.sm,
-    fontStyle: 'italic',
-  },
-  
-  // Drummer Cards
-  drummerCard: {
-    width: 100,
-    backgroundColor: colors.bg.elevated,
-    borderRadius: 8,
-    overflow: 'hidden',
-    borderWidth: 1,
-    borderColor: colors.border.default,
-    margin: 2,
-  },
-  drummerCardCompact: {
-    width: 70,
-  },
-  drummerImage: {
-    width: '100%',
-    height: 80,
-  },
-  drummerImageCompact: {
-    width: '100%',
-    height: 50,
-  },
-  drummerInfo: {
-    padding: spacing.xs,
-  },
-  drummerInfoCompact: {
-    padding: 4,
-  },
-  drummerName: {
-    color: colors.text.primary,
-    fontSize: fontSize.xs,
-    fontWeight: fontWeight.semibold,
-  },
-  drummerNameCompact: {
-    color: colors.text.primary,
-    fontSize: 10,
-    fontWeight: fontWeight.semibold,
-  },
-  drummerBand: {
-    color: colors.text.muted,
-    fontSize: 10,
-  },
-  removeButton: {
-    position: 'absolute',
-    top: 2,
-    right: 2,
-    width: 20,
-    height: 20,
-    borderRadius: 10,
-    backgroundColor: 'rgba(0,0,0,0.7)',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  removeButtonText: {
-    color: colors.text.primary,
-    fontSize: 14,
-    fontWeight: 'bold',
-    lineHeight: 16,
-  },
-  
-  // Drummer Pool
-  drummerPool: {
-    backgroundColor: colors.bg.secondary,
-    borderRadius: 8,
-    padding: spacing.md,
-    borderWidth: 1,
-    borderColor: colors.border.default,
-  },
-  poolHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: spacing.md,
-    flexWrap: 'wrap',
-    gap: spacing.sm,
-  },
-  poolTitle: {
-    color: colors.text.primary,
-    fontSize: fontSize.lg,
-    fontWeight: fontWeight.semibold,
-  },
-  searchInput: {
-    backgroundColor: colors.bg.elevated,
-    borderRadius: 8,
-    paddingVertical: spacing.sm,
-    paddingHorizontal: spacing.md,
-    color: colors.text.primary,
-    fontSize: fontSize.sm,
-    minWidth: 150,
-    borderWidth: 1,
-    borderColor: colors.border.default,
-  },
-  poolContent: {
-    maxHeight: 400,
-  },
-  poolGrid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: spacing.sm,
-  },
-  emptyPoolText: {
-    color: colors.text.muted,
-    fontSize: fontSize.md,
-    textAlign: 'center',
-    paddingVertical: spacing.xl,
-  },
-  
   // Modal
   modalOverlay: {
     flex: 1,

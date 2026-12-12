@@ -775,6 +775,7 @@ export function getSearchParamsFromURL() {
 export function updateSearchURL(params) {
   if (typeof window === 'undefined') return;
   const urlParams = new URLSearchParams();
+  if (new URLSearchParams(window.location.search).has('ci_test')) urlParams.set('ci_test','true');
   if (params.q) urlParams.set('q', params.q);
   if (params.category) urlParams.set('category', params.category);
   if (params.brand) urlParams.set('brand', params.brand);
@@ -783,7 +784,7 @@ export function updateSearchURL(params) {
   
   const queryString = urlParams.toString();
   const newPath = queryString ? `/tools/gear-search?${queryString}` : '/tools/gear-search';
-  window.history.pushState({}, '', newPath);
+  if (window.location.pathname + window.location.search !== newPath) window.history.pushState({}, '', newPath);
 }
 
 // ==========================================

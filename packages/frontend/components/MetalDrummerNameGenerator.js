@@ -290,7 +290,7 @@ function ShareButtons({ metalName, theme }) {
       <View style={styles.shareButtons}>
         {showNativeShare && (
           <TouchableOpacity
-            style={[buttonStyle, { backgroundColor: theme.accent }]}
+            style={[buttonStyle, { backgroundColor: theme.primary }]}
             onPress={() => shareHandlers.native(metalName)}
             accessibilityLabel="Share via device"
             accessibilityRole="button"
@@ -327,7 +327,7 @@ function ShareButtons({ metalName, theme }) {
         </TouchableOpacity>
         
         <TouchableOpacity
-          style={[buttonStyle, { backgroundColor: copied ? '#10b981' : theme.cardBg }]}
+          style={[buttonStyle, { backgroundColor: copied ? '#10b981' : theme.card }]}
           onPress={() => shareHandlers.copy(metalName, setCopied)}
           accessibilityLabel={copied ? 'Copied!' : 'Copy link'}
           accessibilityRole="button"
@@ -350,21 +350,21 @@ function ResultCard({ metalName, drummerMatch, theme, onGenerateAnother, onDrumm
   const isMobile = width < 768;
   
   return (
-    <View style={[styles.resultCard, { backgroundColor: theme.cardBg, borderColor: theme.accent }]}>
+    <View style={[styles.resultCard, { backgroundColor: theme.card, borderColor: theme.artistLink }]}>
       {/* Generated Name Display */}
       <View style={styles.nameDisplay}>
-        <Text style={[styles.nameLabel, { color: theme.textMuted }]}>Your Metal Drummer Name:</Text>
-        <Text style={[styles.generatedName, { color: theme.accent }]}>
+        <Text style={[styles.nameLabel, { color: theme.secondaryText }]}>Your Metal Drummer Name:</Text>
+        <Text style={[styles.generatedName, { color: theme.artistLink }]}>
           {metalName.fullName}
         </Text>
       </View>
       
       {/* Drummer Match */}
       <View style={styles.drummerMatch}>
-        <Text style={[styles.matchLabel, { color: theme.textMuted }]}>You Match With:</Text>
+        <Text style={[styles.matchLabel, { color: theme.secondaryText }]}>You Match With:</Text>
         
         <TouchableOpacity
-          style={[styles.drummerCard, { backgroundColor: theme.bg, borderColor: theme.border }]}
+          style={[styles.drummerCard, { backgroundColor: theme.background, borderColor: theme.border }]}
           onPress={() => onDrummerClick(drummerMatch)}
           accessibilityRole="button"
           accessibilityLabel={`View ${drummerMatch.name}'s profile`}
@@ -379,14 +379,14 @@ function ResultCard({ metalName, drummerMatch, theme, onGenerateAnother, onDrumm
             <Text style={[styles.drummerName, { color: theme.text }]}>
               {drummerMatch.name}
             </Text>
-            <Text style={[styles.drummerBand, { color: theme.textMuted }]}>
+            <Text style={[styles.drummerBand, { color: theme.secondaryText }]}>
               {drummerMatch.band}
             </Text>
-            <Text style={[styles.matchQuote, { color: theme.accent }]}>
+            <Text style={[styles.matchQuote, { color: theme.artistLink }]}>
               "{drummerMatch.matchQuote}"
             </Text>
           </View>
-          <Text style={[styles.viewProfile, { color: theme.accent }]}>
+          <Text style={[styles.viewProfile, { color: theme.artistLink }]}>
             View Gear →
           </Text>
         </TouchableOpacity>
@@ -397,12 +397,12 @@ function ResultCard({ metalName, drummerMatch, theme, onGenerateAnother, onDrumm
       
       {/* Generate Another Button */}
       <TouchableOpacity
-        style={[styles.generateAnotherBtn, { borderColor: theme.accent }]}
+        style={[styles.generateAnotherBtn, { borderColor: theme.artistLink }]}
         onPress={onGenerateAnother}
         accessibilityRole="button"
         accessibilityLabel="Generate another name"
       >
-        <Text style={[styles.generateAnotherText, { color: theme.accent }]}>
+        <Text style={[styles.generateAnotherText, { color: theme.artistLink }]}>
           🎲 Generate Another
         </Text>
       </TouchableOpacity>
@@ -477,7 +477,7 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
   
   return (
     <ScrollView 
-      style={[styles.container, { backgroundColor: theme.bg }]}
+      style={[styles.container, { backgroundColor: theme.background }]}
       contentContainerStyle={styles.contentContainer}
     >
       {/* Back Button (Issue #729) */}
@@ -496,30 +496,29 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
       
       {/* Hero Section */}
       <View style={styles.hero}>
-        <Text style={[styles.heroEmoji]}>🥁</Text>
         <Text style={[styles.heroTitle, { color: theme.text }]}>
-          What's Your Metal Drummer Name? 🤘
+          Metal Drummer Name Generator
         </Text>
-        <Text style={[styles.heroSubtitle, { color: theme.textMuted }]}>
-          Transform your name into an epic metal drummer alias and discover which legendary drummer you match with!
+        <Text style={[styles.heroSubtitle, { color: theme.secondaryText }]}>
+          Enter a name or try a random alias to find your drummer match.
         </Text>
       </View>
       
       {/* Show input form OR result */}
       {!generatedName ? (
-        <View style={[styles.inputSection, { backgroundColor: theme.cardBg }]}>
+        <View style={[styles.inputSection, { backgroundColor: theme.card }]}>
           <TextInput
             style={[
               styles.input,
               { 
-                backgroundColor: theme.bg, 
+                backgroundColor: theme.background,
                 color: theme.text,
                 borderColor: theme.border,
                 fontSize: isMobile ? fontSize.lg : fontSize.xl,
               }
             ]}
             placeholder="Enter your name (optional)"
-            placeholderTextColor={theme.textMuted}
+            placeholderTextColor={theme.secondaryText}
             value={inputName}
             onChangeText={setInputName}
             onSubmitEditing={handleGenerateFromInput}
@@ -531,7 +530,7 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
           <TouchableOpacity
             style={[
               styles.generateBtn,
-              { backgroundColor: theme.accent },
+              { backgroundColor: theme.primary },
               isGenerating && styles.generateBtnDisabled
             ]}
             onPress={handleGenerateFromInput}
@@ -540,20 +539,20 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
             accessibilityLabel={inputName.trim() ? "Generate your metal name" : "Generate random metal name"}
           >
             <Text style={styles.generateBtnText}>
-              {isGenerating ? '⚡ Generating...' : '🔥 Generate My Metal Name'}
+              {isGenerating ? '⚡ Generating...' : 'Generate my metal name'}
             </Text>
           </TouchableOpacity>
           
           <View style={styles.orDivider}>
             <View style={[styles.dividerLine, { backgroundColor: theme.border }]} />
-            <Text style={[styles.orText, { color: theme.textMuted }]}>OR</Text>
+            <Text style={[styles.orText, { color: theme.secondaryText }]}>OR</Text>
             <View style={[styles.dividerLine, { backgroundColor: theme.border }]} />
           </View>
           
           <TouchableOpacity
             style={[
               styles.randomBtn,
-              { borderColor: theme.accent },
+              { borderColor: theme.artistLink },
               isGenerating && styles.generateBtnDisabled
             ]}
             onPress={handleGenerateRandom}
@@ -561,7 +560,7 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
             accessibilityRole="button"
             accessibilityLabel="Generate completely random metal name"
           >
-            <Text style={[styles.randomBtnText, { color: theme.accent }]}>
+            <Text style={[styles.randomBtnText, { color: theme.artistLink }]}>
               🎲 Generate Random
             </Text>
           </TouchableOpacity>
@@ -577,32 +576,32 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
       )}
       
       {/* How It Works Section */}
-      <View style={[styles.howItWorks, { backgroundColor: theme.cardBg }]}>
+      <View style={[styles.howItWorks, { backgroundColor: theme.card }]}>
         <Text style={[styles.sectionTitle, { color: theme.text }]}>
           How It Works
         </Text>
         <View style={styles.stepList}>
           <View style={styles.step}>
             <Text style={styles.stepEmoji}>1️⃣</Text>
-            <Text style={[styles.stepText, { color: theme.textMuted }]}>
+            <Text style={[styles.stepText, { color: theme.secondaryText }]}>
               Enter your name or go full random
             </Text>
           </View>
           <View style={styles.step}>
             <Text style={styles.stepEmoji}>2️⃣</Text>
-            <Text style={[styles.stepText, { color: theme.textMuted }]}>
+            <Text style={[styles.stepText, { color: theme.secondaryText }]}>
               Our algorithm transforms it into a metal masterpiece
             </Text>
           </View>
           <View style={styles.step}>
             <Text style={styles.stepEmoji}>3️⃣</Text>
-            <Text style={[styles.stepText, { color: theme.textMuted }]}>
+            <Text style={[styles.stepText, { color: theme.secondaryText }]}>
               Discover which legendary drummer you match with
             </Text>
           </View>
           <View style={styles.step}>
             <Text style={styles.stepEmoji}>4️⃣</Text>
-            <Text style={[styles.stepText, { color: theme.textMuted }]}>
+            <Text style={[styles.stepText, { color: theme.secondaryText }]}>
               Share your metal name with the world!
             </Text>
           </View>
@@ -614,7 +613,7 @@ export function MetalDrummerNameGeneratorPage({ theme, onSelectDrummer, onBack }
         <Text style={[styles.sectionTitle, { color: theme.text }]}>
           🤘 Did You Know?
         </Text>
-        <Text style={[styles.factText, { color: theme.textMuted }]}>
+        <Text style={[styles.factText, { color: theme.secondaryText }]}>
           Many metal drummers use stage names! Joey Jordison (born Nathan Jonas Jordison), 
           Nicko McBrain (born Michael Henry McBrain), and Inferno (Zbigniew Robert Promiński) 
           all adopted metal personas.
@@ -756,7 +755,7 @@ const styles = StyleSheet.create({
   },
   generatedName: {
     fontSize: fontSize['2xl'],
-    fontWeight: fontWeight.black,
+    fontWeight: fontWeight.bold,
     textAlign: 'center',
   },
   

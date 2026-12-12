@@ -82,7 +82,7 @@ import {
   updateQuotesPageMeta,
   updateBattleMeta,
   updateGearStatsMeta,
-  updateToolsHubMeta,
+  setCanonical as setAbsoluteCanonical,
   updateRedditLandingMeta,
 } from './utils/ogMetaTags';
 
@@ -309,6 +309,7 @@ import instruments from './instruments.cjs';
 import { itemList as featuredItemList } from './home-links.cjs';
 import { DirectoryCard, DirectoryGrid, DirectorySearch, DirectoryStatus, useDirectoryModule } from './components/Discovery';
 import { setPageCanonical } from './utils/pageCanonical';
+import ToolsHubPage from './components/ToolsHub';
 import InstrumentHome from './components/InstrumentHome';
 import { edition as newsletterEdition } from '../../lib/newsletter/editions';
 import ContinueExploringRail from './components/ContinueExploringRail';
@@ -10913,249 +10914,6 @@ function BirthdayCalendarPage({ theme, onBack, onSelectDrummer }) {
   );
 }
 
-// ==========================================
-// TOOLS HUB PAGE (Issue #729)
-// Central landing page showcasing all 5 interactive tools
-// ==========================================
-
-// Tools data with consistent structure
-const TOOLS_HUB_DATA = [
-  {
-    id: 'setup-builder',
-    icon: '✨',
-    title: 'Dream Setup Builder',
-    subtitle: 'Step-by-Step Gear Wizard',
-    description: 'Build your perfect setup with our guided wizard. Set your budget, genre, and skill level to get personalized gear recommendations with pro drummer comparisons!',
-    cta: 'Build Dream Setup',
-    route: '/tools/setup-builder',
-    color: '#8b5cf6', // Purple
-    features: ['Guided wizard', 'Pro matching', 'Budget tracker'],
-    isNew: true,
-  },
-  {
-    id: 'kit-builder',
-    icon: '🥁',
-    title: 'Drum Kit Builder',
-    subtitle: 'Build Your Dream Setup',
-    description: 'Create your perfect metal drum kit by mixing and matching gear from legendary drummers. Get price estimates, compare setups, and share your custom builds.',
-    cta: 'Start Building',
-    route: '/kit-builder',
-    color: '#ef4444', // Red
-    features: ['60+ gear items', 'Real pricing', 'Share builds'],
-  },
-  {
-    id: 'gear-compare',
-    icon: '⚔️',
-    title: 'Gear Comparison Tool',
-    subtitle: 'Battle of the Setups',
-    description: 'Compare drummer setups side-by-side. Analyze kits, cymbals, hardware, and costs to find the perfect combination for your style.',
-    cta: 'Compare Now',
-    route: '/tools/compare',
-    color: '#f59e0b', // Orange/Amber
-    features: ['Side-by-side view', 'Cost analysis', 'Detailed specs'],
-  },
-  {
-    id: 'timeline',
-    icon: '📅',
-    title: 'Evolution Timeline',
-    subtitle: '50+ Years of Metal Drumming',
-    description: 'Explore the complete history of metal drumming from 1970 to present. Discover pivotal moments, legendary albums, and the evolution of techniques.',
-    cta: 'Explore History',
-    route: '/history',
-    color: '#9333ea', // Purple
-    features: ['6 decades', '100+ events', 'Interactive filters'],
-  },
-  {
-    id: 'quiz',
-    icon: '🎯',
-    title: 'Which Drummer Are You?',
-    subtitle: 'Find Your Match',
-    description: 'Answer 8 quick questions to discover which legendary metal drummer matches your playing style, gear preferences, and musical taste.',
-    cta: 'Take the Quiz',
-    route: '/kit-quiz',
-    color: '#3b82f6', // Blue
-    features: ['8 questions', 'Instant results', 'Shareable'],
-  },
-  {
-    id: 'name-generator',
-    icon: '🎸',
-    title: 'Stage Name Generator',
-    subtitle: 'Get Your Metal Identity',
-    description: 'Generate your brutal metal drummer stage name. Perfect for bands, solo projects, or just for fun. Over 10,000 unique combinations!',
-    cta: 'Generate Name',
-    route: '/tools/metal-drummer-name-generator',
-    color: '#10b981', // Green
-    features: ['10,000+ combos', 'Multiple styles', 'Copy & share'],
-  },
-  {
-    id: 'tier-list',
-    icon: '🏆',
-    title: 'Tier List Builder',
-    subtitle: 'Rank the Legends',
-    description: 'Create and share your own metal drummer tier list! Drag and drop to rank drummers by technical skill, influence, speed, or any custom category.',
-    cta: 'Build Tier List',
-    route: '/tools/tier-list',
-    color: '#dc2626', // MetalForge Red
-    features: ['Drag & drop', 'Save & share', 'Download PNG'],
-    isNew: true,
-  },
-];
-
-function ToolsHubPage({ theme, onBack, onNavigateToTool }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  const isTablet = width >= 768 && width < 1024;
-
-  // Update meta tags on mount
-  useEffect(() => {
-    updateToolsHubMeta();
-    // Track page view
-    if (Platform.OS === 'web' && typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'page_view', {
-        page_title: 'Tools Hub',
-        page_location: window.location.href,
-        page_path: '/tools',
-      });
-    }
-  }, []);
-
-  const handleToolClick = (tool) => {
-    // Track tool click
-    if (Platform.OS === 'web' && typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'tool_hub_click', {
-        tool_id: tool.id,
-        tool_name: tool.title,
-      });
-    }
-    onNavigateToTool(tool.route);
-  };
-
-  const gridColumns = isMobile ? 1 : isTablet ? 2 : 3;
-
-  return (
-    <ScrollView 
-      style={[styles.container, { backgroundColor: theme.background }]}
-      contentContainerStyle={{ paddingBottom: 40 }}
-    >
-      {/* Back Button */}
-      <View style={styles.backButtonContainer}>
-        <TouchableOpacity
-          onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card }]}
-          accessibilityRole="button"
-          accessibilityLabel="Go back to home"
-        >
-          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
-        </TouchableOpacity>
-      </View>
-
-      {/* Hero Section */}
-      <View style={[styles.toolsHubHero, { backgroundColor: theme.card }]}>
-        <Text style={[styles.toolsHubHeroEmoji]}>🛠️</Text>
-        <Text style={[styles.toolsHubHeroTitle, { color: theme.text }]}>
-          The Ultimate Metal Drummer Toolkit
-        </Text>
-        <Text style={[styles.toolsHubHeroSubtitle, { color: theme.secondaryText }]}>
-          5 interactive tools to build, compare, explore, discover, and create
-        </Text>
-      </View>
-
-      {/* Tools Grid */}
-      <View style={[
-        styles.toolsHubGrid,
-        { flexDirection: isMobile ? 'column' : 'row', flexWrap: 'wrap' }
-      ]}>
-        {TOOLS_HUB_DATA.map((tool, index) => (
-          <TouchableOpacity
-            key={tool.id}
-            onPress={() => handleToolClick(tool)}
-            style={[
-              styles.toolsHubCard,
-              { 
-                backgroundColor: theme.card,
-                borderColor: tool.color,
-                borderLeftWidth: 4,
-                width: isMobile ? '100%' : isTablet ? '48%' : '31%',
-                marginRight: isMobile ? 0 : '2%',
-                marginBottom: 16,
-              }
-            ]}
-            accessibilityRole="button"
-            accessibilityLabel={`${tool.title}: ${tool.description}`}
-          >
-            {/* Icon Badge */}
-            <View style={[styles.toolsHubIconBadge, { backgroundColor: `${tool.color}20` }]}>
-              <Text style={styles.toolsHubIcon}>{tool.icon}</Text>
-            </View>
-
-            {/* Content */}
-            <View style={styles.toolsHubCardContent}>
-              <Text style={[styles.toolsHubCardTitle, { color: theme.text }]}>
-                {tool.title}
-              </Text>
-              <Text style={[styles.toolsHubCardSubtitle, { color: tool.color }]}>
-                {tool.subtitle}
-              </Text>
-              <Text style={[styles.toolsHubCardDescription, { color: theme.secondaryText }]}>
-                {tool.description}
-              </Text>
-
-              {/* Features */}
-              <View style={styles.toolsHubFeatures}>
-                {tool.features.map((feature, i) => (
-                  <View 
-                    key={i} 
-                    style={[styles.toolsHubFeatureBadge, { backgroundColor: `${tool.color}15` }]}
-                  >
-                    <Text style={[styles.toolsHubFeatureText, { color: tool.color }]}>
-                      {feature}
-                    </Text>
-                  </View>
-                ))}
-              </View>
-
-              {/* CTA Button */}
-              <View style={[styles.toolsHubCta, { backgroundColor: tool.color }]}>
-                <Text style={styles.toolsHubCtaText}>{tool.cta} →</Text>
-              </View>
-            </View>
-          </TouchableOpacity>
-        ))}
-      </View>
-
-      {/* Discover More Section */}
-      <View style={[styles.toolsHubDiscoverSection, { backgroundColor: theme.card }]}>
-        <Text style={[styles.toolsHubDiscoverTitle, { color: theme.text }]}>
-          🔥 Ready to Explore More?
-        </Text>
-        <Text style={[styles.toolsHubDiscoverDescription, { color: theme.secondaryText }]}>
-          Discover 60+ legendary metal drummers, their complete gear setups, techniques, and the stories behind their iconic sounds.
-        </Text>
-        <TouchableOpacity
-          onPress={() => {
-            if (Platform.OS === 'web' && typeof window !== 'undefined') {
-              window.history.pushState({}, '', '/drummers');
-              window.dispatchEvent(new PopStateEvent('popstate'));
-            }
-          }}
-          style={[styles.toolsHubDiscoverCta, { backgroundColor: theme.primary }]}
-          accessibilityRole="link"
-          accessibilityLabel="Browse all drummers"
-        >
-          <Text style={styles.toolsHubDiscoverCtaText}>Browse All Drummers →</Text>
-        </TouchableOpacity>
-      </View>
-
-      {/* SEO Footer */}
-      <View style={[styles.toolsHubSeoFooter, { borderTopColor: theme.border }]}>
-        <Text style={[styles.toolsHubSeoText, { color: theme.secondaryText }]}>
-          MetalForge Tools — Build your dream kit, compare legendary setups, explore 50+ years of metal drumming history, find your drummer match, and generate your stage name. All free, no signup required.
-        </Text>
-      </View>
-    </ScrollView>
-  );
-}
-
 // Evolution Timeline Page - Metal Drumming History (Issue #723)
 function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }) {
   const { width } = useWindowDimensions();
@@ -11182,7 +10940,7 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
   // Filter events based on selections
   const filteredEvents = useMemo(() => {
     if (!isLoaded) return [];
-    let events = allEvents;
+    let events = searchQuery ? searchTimeline(searchQuery) : allEvents;
     
     if (selectedDecade) {
       events = events.filter(e => e.decade === selectedDecade);
@@ -11192,9 +10950,6 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
     }
     if (selectedSubgenre) {
       events = events.filter(e => e.subgenre === selectedSubgenre);
-    }
-    if (searchQuery) {
-      events = searchTimeline(searchQuery);
     }
     
     return events;
@@ -11215,6 +10970,7 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
   useEffect(() => {
     if (!isLoaded) return;
     if (typeof document !== 'undefined') {
+      setAbsoluteCanonical('https://metalforge.io/history');
       const title = selectedDecade 
         ? `${selectedDecade} Metal Drumming History | MetalForge`
         : 'Metal Drummer Evolution Timeline (1970-2024) | MetalForge';
@@ -11232,7 +10988,7 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
       const ogDesc = document.querySelector('meta[property="og:description"]');
       if (ogDesc) ogDesc.setAttribute('content', description);
     }
-  }, [selectedDecade]);
+  }, [selectedDecade,isLoaded]);
   
   // Inject ItemList + HistoricalEvent + BreadcrumbList schema for SEO (Issue #727)
   useEffect(() => {
@@ -12164,7 +11920,7 @@ function KitBuilderPage({ theme, onBack, drummers, onSelectDrummer }) {
   const [showStartOptions, setShowStartOptions] = useState(() => {
     // Show start options only if kit is empty
     const urlKit = getKitFromURL();
-    return !urlKit || (!urlKit.drums && !urlKit.snare && !urlKit.cymbals);
+    return !urlKit || !KIT_CATEGORIES.some(cat => urlKit[cat.key]);
   });
 
   // Calculate total kit cost
@@ -12418,7 +12174,7 @@ function KitBuilderPage({ theme, onBack, drummers, onSelectDrummer }) {
 
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
-      <View style={[styles.contentContainer, isMobile && styles.contentContainerMobile]}>
+      <View style={{width:'100%',maxWidth:1220,alignSelf:'center',padding:isMobile?14:24,paddingBottom:40}}>
         {/* Header */}
         <View style={styles.kitBuilderHeader}>
           <TouchableOpacity 
@@ -12602,12 +12358,7 @@ function KitBuilderPage({ theme, onBack, drummers, onSelectDrummer }) {
           {/* Left Panel - Category Selection & Gear Grid */}
           <View style={[styles.kitBuilderLeftPanel, !isMobile && styles.kitBuilderLeftPanelDesktop]}>
             {/* Category Tabs */}
-            <ScrollView 
-              horizontal 
-              showsHorizontalScrollIndicator={false}
-              style={styles.categoryTabs}
-              contentContainerStyle={styles.categoryTabsContent}
-            >
+            <View style={[styles.categoryTabs, styles.categoryTabsContent]}>
               {KIT_CATEGORIES.map(cat => {
                 const isSelected = activeCategory === cat.key;
                 const hasGear = !!kit[cat.key];
@@ -12619,7 +12370,11 @@ function KitBuilderPage({ theme, onBack, drummers, onSelectDrummer }) {
                       { backgroundColor: isSelected ? theme.text : theme.card, borderColor: theme.border },
                       hasGear && !isSelected && styles.categoryTabHasGear,
                     ]}
-                    onPress={() => setActiveCategory(cat.key)}
+                    onPress={() => {
+                      setActiveCategory(cat.key);
+                      setSearchQuery('');
+                      setBrandFilter('');
+                    }}
                     accessibilityRole="button"
                     accessibilityLabel={cat.label}
                   >
@@ -12638,7 +12393,7 @@ function KitBuilderPage({ theme, onBack, drummers, onSelectDrummer }) {
                   </TouchableOpacity>
                 );
               })}
-            </ScrollView>
+            </View>
 
             {/* Category Description */}
             <View style={[styles.categoryDescription, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -13058,7 +12813,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
   // Song database state
   const [songFilter, setSongFilter] = useState(() => getSongFilterFromURL());
   const [selectedGenre, setSelectedGenre] = useState('');
-  const [bpmRange, setBpmRange] = useState({ min: 0, max: 300 });
+
   const [sortBy, setSortBy] = useState('bpm');
   
   // Get unique genres from database
@@ -13086,8 +12841,6 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
       songs = songs.filter(s => s.genre === selectedGenre);
     }
     
-    // Filter by BPM range
-    songs = songs.filter(s => s.bpm >= bpmRange.min && s.bpm <= bpmRange.max);
     
     // Sort
     if (sortBy === 'bpm') {
@@ -13101,7 +12854,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
     }
     
     return songs;
-  }, [songFilter, selectedGenre, bpmRange, sortBy]);
+  }, [songFilter, selectedGenre, sortBy]);
   
   // Find songs near the tapped BPM
   const matchingSongs = useMemo(() => {
@@ -13146,6 +12899,8 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
   // Handle tap
   const handleTap = useCallback(() => {
     const now = Date.now();
+    // Bound keyboard auto-repeat and duplicated touch/click events.
+    if (taps.length && now - taps[taps.length - 1] < 100) return;
     
     // Clear timeout for reset
     if (timeoutRef.current) {
@@ -13170,7 +12925,9 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
       const calculatedBpm = Math.round(60000 / avgInterval);
       setBpm(calculatedBpm);
       updateBpmURL(calculatedBpm, songFilter);
-      updateBpmMeta(calculatedBpm);
+    } else if (bpm) {
+      setBpm(null);
+      updateBpmURL(null, songFilter);
     }
     
     // Auto-reset after 3 seconds of inactivity
@@ -13184,7 +12941,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
         tap_count: newTaps.length,
       });
     }
-  }, [taps, songFilter]);
+  }, [taps, songFilter, bpm]);
   
   // Handle reset
   const handleReset = useCallback(() => {
@@ -13192,7 +12949,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
     setBpm(null);
     setIsActive(false);
     updateBpmURL(null, songFilter);
-    updateBpmMeta(null);
+    clearTimeout(timeoutRef.current);
   }, [songFilter]);
   
   // Handle copy link
@@ -13233,14 +12990,17 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
     };
   }, [bpm]);
   
+  useEffect(() => () => clearTimeout(timeoutRef.current), []);
+
   // Keyboard support for spacebar tapping
   useEffect(() => {
     if (Platform.OS !== 'web') return;
     
     const handleKeyDown = (e) => {
+      if (e.target?.closest?.('input,textarea,select,[contenteditable=true],a,button,[role=button]:not([aria-label="Tap to calculate BPM"])')) return;
       if (e.code === 'Space' || e.key === ' ') {
         e.preventDefault();
-        handleTap();
+        if (!e.repeat) handleTap();
       }
     };
     
@@ -13253,7 +13013,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
   return (
     <ScrollView 
       style={[styles.listContainer, { backgroundColor: theme.background }]}
-      contentContainerStyle={{ paddingBottom: 40 }}
+      contentContainerStyle={{ paddingBottom: 40, maxWidth: 980, width:'100%', alignSelf:'center' }}
     >
       {/* Header */}
       <View style={styles.bpmPageHeader}>
@@ -13276,42 +13036,21 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
           onPress={handleTap}
           style={[
             styles.bpmTapButton,
-            isActive && styles.bpmTapButtonActive,
-            { borderColor: isActive ? theme.primary : theme.border }
+            { backgroundColor: isActive ? theme.primaryHover : theme.primary }
           ]}
           activeOpacity={0.7}
           accessibilityRole="button"
           accessibilityLabel="Tap to calculate BPM"
         >
-          <Text style={styles.bpmTapEmoji}>{isActive ? '🔥' : '👆'}</Text>
-          <Text style={[styles.bpmTapText, { color: theme.text }]}>
-            {isActive ? 'Keep Tapping!' : 'Tap Here'}
+          <Text testID="bpm-value" style={{ fontSize:bpm ? 42 : 22, color:'#fff',fontWeight:'700' }}>
+            {bpm || (isActive ? 'Tap again' : 'Tap here')}
           </Text>
-          <Text style={[styles.bpmTapHint, { color: theme.secondaryText }]}>
-            or press Spacebar
-          </Text>
+          <Text style={{color:'#fff',fontSize:14}}>{bpm ? 'BPM' : isMobile ? 'to the beat' : 'or press Space'}</Text>
         </TouchableOpacity>
-        
-        {/* BPM Display */}
-        {bpm && (
-          <View style={styles.bpmResultSection}>
-            <View style={styles.bpmResultDisplay}>
-              <Text style={[styles.bpmResultValue, { color: bpmCategory?.color || theme.text }]}>
-                {bpm}
-              </Text>
-              <Text style={[styles.bpmResultUnit, { color: theme.secondaryText }]}>BPM</Text>
-            </View>
-            <View style={[styles.bpmResultBadge, { backgroundColor: bpmCategory?.color }]}>
-              <Text style={styles.bpmResultBadgeText}>
-                {bpmCategory?.emoji} {bpmCategory?.label}
-              </Text>
-            </View>
-            <Text style={[styles.bpmTapCount, { color: theme.secondaryText }]}>
-              Based on {taps.length} taps
-            </Text>
-          </View>
-        )}
-        
+        <Text accessibilityLiveRegion="polite" style={[styles.bpmTapCount,{color:theme.secondaryText}]}>
+          {bpm ? `${bpmCategory.label} · ${taps.length ? taps.length + ' taps' : 'Shared tempo'}` : 'Try four steady taps to measure the tempo.'}
+        </Text>
+
         {/* Action Buttons */}
         <View style={styles.bpmActionButtons}>
           <TouchableOpacity
@@ -13319,25 +13058,25 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
             style={[styles.bpmResetButton, { borderColor: theme.border }]}
             accessibilityRole="button"
           >
-            <Text style={[styles.bpmResetButtonText, { color: theme.text }]}>🔄 Reset</Text>
+            <Text style={[styles.bpmResetButtonText, { color: theme.text }]}>Reset</Text>
           </TouchableOpacity>
           {bpm && (
             <>
               <TouchableOpacity
                 onPress={handleCopyLink}
-                style={[styles.bpmShareButton, { backgroundColor: colors.buttons.ghost.bg, borderWidth: 1, borderColor: colors.buttons.ghost.border }]}
+                style={[styles.bpmShareButton, { backgroundColor: theme.card, borderWidth: 1, borderColor: theme.border }]}
                 accessibilityRole="button"
               >
-                <Text style={[styles.bpmShareButtonText, { color: colors.buttons.ghost.text }]}>
-                  {copied ? '✓ Copied!' : '📋 Copy Link'}
+                <Text style={[styles.bpmShareButtonText, { color: theme.text }]}>
+                  {copied ? '✓ Copied!' : 'Copy link'}
                 </Text>
               </TouchableOpacity>
               <TouchableOpacity
                 onPress={handleShareTwitter}
-                style={[styles.bpmShareButton, { backgroundColor: colors.buttons.ghost.bg, borderWidth: 1, borderColor: colors.buttons.ghost.border }]}
+                style={[styles.bpmShareButton, { backgroundColor: theme.card, borderWidth: 1, borderColor: theme.border }]}
                 accessibilityRole="button"
               >
-                <Text style={[styles.bpmShareButtonText, { color: '#1DA1F2' }]}>🐦 Tweet</Text>
+                <Text style={[styles.bpmShareButtonText, { color: theme.text }]}>Share</Text>
               </TouchableOpacity>
             </>
           )}
@@ -13348,7 +13087,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
       {matchingSongs.length > 0 && (
         <View style={[styles.bpmMatchingSection, { backgroundColor: theme.card, borderColor: theme.primary }]}>
           <Text style={[styles.bpmMatchingTitle, { color: theme.text }]}>
-            🎯 Songs near {bpm} BPM
+            Songs near {bpm} BPM
           </Text>
           {matchingSongs.map((song, idx) => (
             <TouchableOpacity
@@ -13393,7 +13132,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
       {/* Song Database Section */}
       <View style={styles.bpmDatabaseSection}>
         <Text style={[styles.bpmDatabaseTitle, { color: theme.text }]}>
-          📀 Metal Song BPM Database
+          Metal Song BPM Database
         </Text>
         <Text style={[styles.bpmDatabaseSubtitle, { color: theme.secondaryText }]}>
           {METAL_SONGS_DATABASE.length} songs • Browse by tempo, genre, or search
@@ -13429,7 +13168,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
           <View style={styles.bpmFilterItem}>
             <Text style={[styles.bpmFilterLabel, { color: theme.secondaryText }]}>Genre</Text>
             <View style={styles.bpmGenreButtons}>
-              {genres.slice(0, isMobile ? 4 : 8).map(genre => (
+              {genres.map(genre => (
                 <TouchableOpacity
                   key={genre || 'all'}
                   style={[
@@ -13437,7 +13176,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
                     selectedGenre === genre && styles.bpmGenreButtonActive,
                     { borderColor: selectedGenre === genre ? theme.primary : theme.border }
                   ]}
-                  onPress={() => setSelectedGenre(genre)}
+                  accessibilityRole="button" onPress={() => setSelectedGenre(genre)}
                 >
                   <Text style={[
                     styles.bpmGenreButtonText,
@@ -13488,8 +13227,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
         
         {/* Song List */}
         <View style={styles.bpmSongList}>
-          {filteredSongs.slice(0, 50).map((song, idx) => {
-            const category = getBpmCategory(song.bpm);
+          {filteredSongs.map((song, idx) => {
             const drummer = drummers.find(d => d.name === song.drummer);
             
             return (
@@ -13503,9 +13241,9 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
                   if (drummer) onSelectDrummer(drummer.id);
                 }}
               >
-                <View style={[styles.bpmSongBpmBadge, { backgroundColor: category.color }]}>
-                  <Text style={styles.bpmSongBpmBadgeText}>{song.bpm}</Text>
-                  <Text style={styles.bpmSongBpmBadgeUnit}>BPM</Text>
+                <View style={[styles.bpmSongBpmBadge, { backgroundColor: theme.background }]}>
+                  <Text style={[styles.bpmSongBpmBadgeText,{color:theme.artistLink}]}>{song.bpm}</Text>
+                  <Text style={[styles.bpmSongBpmBadgeUnit,{color:theme.secondaryText}]}>BPM</Text>
                 </View>
                 <View style={styles.bpmSongDetails}>
                   {getSongPageSlugFor(song) && Platform.OS === 'web' ? (
@@ -13521,7 +13259,7 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
                       }}
                       style={{ textDecoration: 'none' }}
                     >
-                      <Text style={[styles.bpmSongTitle, { color: theme.primary }]} numberOfLines={1}>
+                      <Text style={[styles.bpmSongTitle, { color: theme.artistLink }]} numberOfLines={1}>
                         {song.song}
                       </Text>
                     </a>
@@ -13545,12 +13283,6 @@ function BpmTapPage({ theme, onBack, drummers, onSelectDrummer }) {
               </TouchableOpacity>
             );
           })}
-          
-          {filteredSongs.length > 50 && (
-            <Text style={[styles.bpmShowMore, { color: theme.secondaryText }]}>
-              Showing first 50 results. Refine your search to see more.
-            </Text>
-          )}
           
           {filteredSongs.length === 0 && (
             <View style={styles.bpmNoResults}>
@@ -21628,6 +21360,7 @@ function updateKitURL(kit) {
   if (kit.heads) params.set('heads', kit.heads);
   if (kit.accessories) params.set('accessories', kit.accessories);
   if (kit.kitName) params.set('name', kit.kitName);
+  if (new URLSearchParams(window.location.search).has('ci_test')) params.set('ci_test', 'true');
   const queryString = params.toString();
   // Use /tools/kit-builder as the primary path (Issue #724)
   const basePath = window.location.pathname.includes('/tools/') ? '/tools/kit-builder' : '/kit-builder';
@@ -21639,6 +21372,7 @@ function updateKitURL(kit) {
 function updateKitBuilderMeta(kit, totalCost) {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
 
+  setAbsoluteCanonical('https://metalforge.io/kit-builder');
   const setMeta = (name, content, isProperty = false) => {
     const attr = isProperty ? 'property' : 'name';
     let meta = document.querySelector(`meta[${attr}="${name}"]`);
@@ -21706,7 +21440,7 @@ function getBpmFromURL() {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return null;
   const params = new URLSearchParams(window.location.search);
   const bpm = params.get('bpm');
-  return bpm ? parseInt(bpm, 10) : null;
+  return /^\d+$/.test(bpm) && Number(bpm) >= 1 && Number(bpm) <= 600 ? Number(bpm) : null;
 }
 
 // Get song filter from URL params
@@ -21720,6 +21454,7 @@ function getSongFilterFromURL() {
 function updateBpmURL(bpm, songFilter = '') {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return;
   const params = new URLSearchParams();
+  if (new URLSearchParams(window.location.search).has('ci_test')) params.set('ci_test','true');
   if (bpm) params.set('bpm', Math.round(bpm).toString());
   if (songFilter) params.set('q', songFilter);
   const queryString = params.toString();
@@ -21766,7 +21501,7 @@ function updateBpmMeta(bpm) {
     setMeta('twitter:card', 'summary');
     setMeta('twitter:title', title);
     setMeta('twitter:description', description);
-    setCanonical(shareUrl);
+    setCanonical('https://metalforge.io/bpm');
   } else {
     const title = 'BPM Tap Calculator - Find Song Tempo | MetalForge';
     const description = 'Tap to find the BPM of any song. Browse metal songs by tempo and discover tracks perfect for your drumming practice. Free tap tempo tool for drummers!';
@@ -22103,6 +21838,7 @@ function updateKitQuizResultURL(result) {
 function updateKitQuizMeta(result) {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
 
+  setAbsoluteCanonical('https://metalforge.io/kit-quiz');
   const setMeta = (name, content, isProperty = false) => {
     const attr = isProperty ? 'property' : 'name';
     let meta = document.querySelector(`meta[${attr}="${name}"]`);
@@ -22224,6 +21960,7 @@ function updateGuessTheKitResultURL(result) {
 function updateGuessTheKitMeta(result) {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
 
+  setAbsoluteCanonical('https://metalforge.io/guess-the-kit');
   const setMeta = (name, content, isProperty = false) => {
     const attr = isProperty ? 'property' : 'name';
     let meta = document.querySelector(`meta[${attr}="${name}"]`);
@@ -23377,7 +23114,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
   const [sharedMatch, setSharedMatch] = useState(null);
   const [quizDataLoaded, setQuizDataLoaded] = useState(false);
   const [quizQuestions, setQuizQuestions] = useState([]);
-  const [quizCount, setQuizCount] = useState(12847);
 
   // Load quiz data on mount (lazy loading)
   useEffect(() => {
@@ -23385,10 +23121,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
       _quizDataModule = module;
       setQuizQuestions(module.QUIZ_QUESTIONS);
       setQuizDataLoaded(true);
-      // Get quiz completion count for social proof
-      if (module.getQuizCompletionCount) {
-        setQuizCount(module.getQuizCompletionCount());
-      }
     });
   }, []);
 
@@ -23598,9 +23330,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
               title="🔥 Share Your Result"
               matchPercentage={matchPercent}
             />
-            <Text style={[styles.shareSubtext, { color: theme.secondaryText }]}>
-              {quizCount.toLocaleString()}+ drummers have taken this quiz
-            </Text>
           </View>
 
           {/* Runner Ups */}
@@ -23690,15 +23419,8 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
               Which Metal Drummer's Setup Matches Your Style?
             </Text>
             <Text style={[styles.kitQuizIntroSubtitle, { color: theme.secondaryText }]}>
-              Answer {quizQuestions.length} quick questions about your playing style, preferences, and gear to discover which legendary metal drummer you drum like!
+              Pick your favorite tempos, sounds and gear to find your closest match.
             </Text>
-
-            {/* Social Proof */}
-            <View style={[styles.kitQuizInfoBox, { backgroundColor: theme.card, borderColor: theme.border }]}>
-              <Text style={[styles.kitQuizInfoText, { color: theme.text }]}>
-                🎯 {quizCount.toLocaleString()} drummers have taken this quiz
-              </Text>
-            </View>
 
             {/* Quiz Info */}
             <View style={[styles.kitQuizInfoBox, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -23742,9 +23464,6 @@ function QuizView({ theme, onBack, drummers, onSelectDrummer }) {
         <View style={styles.quizHeader}>
           <Text style={[styles.quizTitle, { color: theme.text }]}>
             🥁 Which Metal Drummer Are You?
-          </Text>
-          <Text style={[styles.quizSubtitle, { color: theme.secondaryText }]}>
-            Question {currentQuestion + 1} of {quizQuestions.length}
           </Text>
         </View>
 
@@ -24347,10 +24066,10 @@ function GuessTheKitPhotoQuiz({ theme, onBack, drummers, onSelectDrummer }) {
           <View style={styles.kitQuizIntro}>
             <Text style={styles.kitQuizIntroEmoji}>📸</Text>
             <Text style={[styles.kitQuizIntroTitle, { color: theme.text }]}>
-              Guess the Drummer by Their Kit
+              Guess the Drummer by Photo
             </Text>
             <Text style={[styles.kitQuizIntroSubtitle, { color: theme.secondaryText }]}>
-              Can you identify legendary metal drummers just by looking at their setups?
+              Recognize the player from a portrait or a shot of their kit.
             </Text>
             
             <View style={[styles.kitQuizInfoBox, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -24493,14 +24212,14 @@ function GuessTheKitPhotoQuiz({ theme, onBack, drummers, onSelectDrummer }) {
 
         {/* Photo Question Card */}
         <View style={[styles.photoQuizQuestionCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.photoQuizQuestionTitle, { color: theme.text }]}>📸 Whose kit is this?</Text>
+          <Text style={[styles.photoQuizQuestionTitle, { color: theme.text }]}>Who is the drummer?</Text>
           
           {/* Kit Photo */}
           <View style={styles.photoQuizImageContainer}>
             <ImageWithFallback
               source={{ uri: question.kitPhoto || PLACEHOLDER_IMAGE }}
               style={[styles.photoQuizImage, isMobile && styles.photoQuizImageMobile]}
-              accessibilityLabel="Drum kit photo - guess the drummer"
+              accessibilityLabel="Drummer photo challenge"
               width={isMobile ? 280 : 400}
               height={isMobile ? 200 : 280}
               imageContext="full"
@@ -24551,14 +24270,14 @@ function GuessTheKitPhotoQuiz({ theme, onBack, drummers, onSelectDrummer }) {
                 accessibilityRole="button"
                 accessibilityLabel={`${drummer.name} from ${drummer.band}`}
               >
-                <ImageWithFallback
+                {showFeedback && <ImageWithFallback
                   source={{ uri: drummer.image || PLACEHOLDER_IMAGE }}
                   style={styles.kitQuizOptionImage}
                   accessibilityLabel={`${drummer.name} photo`}
                   width={48}
                   height={48}
                   imageContext="thumbnail"
-                />
+                />}
                 <View style={styles.kitQuizOptionInfo}>
                   <Text style={[styles.kitQuizOptionName, { color: showFeedback && isCorrectAnswer ? '#fff' : theme.text }]}>{drummer.name}</Text>
                   <Text style={[styles.kitQuizOptionBand, { color: showFeedback && isCorrectAnswer ? 'rgba(255,255,255,0.8)' : theme.secondaryText }]}>{drummer.band}</Text>
@@ -30047,8 +29766,9 @@ setShowList(false);
             drummers={drummers}
             onBack={() => {
               setShowGearSearch(false);
+              setShowToolsHub(true);
               if (Platform.OS === 'web' && typeof window !== 'undefined') {
-                window.history.pushState({}, '', '/');
+                window.history.pushState({}, '', '/tools');
               }
             }}
             onSelectDrummer={handleSelectDrummer}
@@ -30100,27 +29820,7 @@ setShowList(false);
       );
     }
     // Tools Hub Page (Issue #729) - /tools
-    // Central landing page showcasing all 5 interactive tools
-    if (showToolsHub) {
-      return (
-        <ToolsHubPage
-          theme={theme}
-          onBack={() => {
-            setShowToolsHub(false);
-            if (Platform.OS === 'web' && typeof window !== 'undefined') {
-              window.history.pushState({}, '', '/');
-            }
-          }}
-          onNavigateToTool={(route) => {
-            setShowToolsHub(false);
-            if (Platform.OS === 'web' && typeof window !== 'undefined') {
-              window.history.pushState({}, '', route);
-              window.dispatchEvent(new PopStateEvent('popstate'));
-            }
-          }}
-        />
-      );
-    }
+    if (showToolsHub) return <ToolsHubPage theme={theme} />;
     // Signature Gear Spotlight Page (Issue #739) - /drummers/[slug]/signature/[gear-slug]
     // Dedicated pages for iconic signature gear pieces
     if (showSignatureGear && signatureGearSlug) {
@@ -32108,7 +31808,11 @@ setShowList(false);
 
   return (
     <View style={[styles.container, { backgroundColor: theme.background }]}>
-      {!selectedDrummer && !showCompare && !showQuiz && !showPrivacy && !showQuotes && !selectedGear && !showBpmTap && !showBpmRange && !showBirthdayCalendar && !showBandDetail && !showGearFinder && !showBioPage && !showGearIndex && !showGearCategory && !showGearComparison && !showGearComparisonsIndex && !showSpotlights && !showGenrePage && !showGenresList && !showKitBuilder && !showTechniquesIndex && !showTechniqueDetail && !showDrummerVsIndex && !showDrummerVsDetail && <SEOHead drummers={drummers} filters={filters} />}
+      {!selectedDrummer && !showCompare && !showQuiz && !showPrivacy && !showQuotes && !selectedGear && !showBpmTap && !showBpmRange && !showBirthdayCalendar && !showBandDetail && !showGearFinder && !showBioPage && !showGearIndex && !showGearCategory && !showGearComparison && !showGearComparisonsIndex && !showSpotlights && !showGenrePage && !showGenresList && !showKitBuilder && !showTechniquesIndex && !showTechniqueDetail && !showDrummerVsIndex && !showDrummerVsDetail &&
+        !showBeginnerGuide && !showBattlePage && !showToolsHub && !showGearComparisonTool && !showGearSearch && !showGearBrand && !showNameGenerator &&
+        !showTierList && !showSetupBuilder && !showKitQuiz && !showGuessTheKit && !showTimelinePage &&
+        (Platform.OS !== 'web' || typeof window === 'undefined' || !/^\/(bands|lists|articles|songs|studies|brands|stats|news|gear-news|drummer)(?:\/|$)/.test(window.location.pathname)) &&
+        <SEOHead drummers={drummers} filters={filters} />}
       {/* Sticky Global Header (Issue #1238) */}
       <StickyGlobalHeader
         searchValue={home ? '' : searchValue}
@@ -33856,7 +33560,7 @@ const styles = StyleSheet.create({
     paddingVertical: spacing[8],
   },
   kitQuizIntroEmoji: {
-    fontSize: 64,
+    fontSize: 36,
     marginBottom: spacing[4],
   },
   kitQuizIntroTitle: {
@@ -34078,7 +33782,7 @@ const styles = StyleSheet.create({
     width: 400,
     height: 280,
     borderRadius: spacing[3],
-    resizeMode: 'cover',
+    ...(Platform.OS === 'web' ? { objectFit: 'contain' } : { resizeMode: 'contain' }),
   },
   photoQuizImageMobile: {
     width: 280,
@@ -37880,14 +37584,14 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
   },
   kitBuilderLeftPanel: {
-    flex: 1,
+    minWidth: 0,
   },
   kitBuilderLeftPanelDesktop: {
     flex: 2,
     marginRight: 20,
   },
   kitBuilderRightPanel: {
-    flex: 1,
+    minWidth: 0,
   },
   kitBuilderRightPanelDesktop: {
     flex: 1,
@@ -37898,7 +37602,8 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   categoryTabsContent: {
-    gap: 10,
+    flexDirection: 'row', flexWrap: 'wrap',
+    gap: 8,
     paddingVertical: 4,
   },
   categoryTab: {
@@ -38535,6 +38240,31 @@ const styles = StyleSheet.create({
     fontWeight: '500',
   },
   // BPM Page Styles (Issue #342)
+  bpmActionButtons: { flexDirection:'row', flexWrap:'wrap', justifyContent:'center', gap:8, marginTop:14 },
+  bpmDatabaseTitle: {fontSize:22,fontWeight:'700'},
+  bpmDatabaseSubtitle: {fontSize:15,marginTop:4},
+  bpmFilters: {gap:12,marginVertical:16},
+  bpmFilterItem: {gap:6},
+  bpmFilterLabel: {fontSize:14,fontWeight:'600'},
+  bpmSearchInput: {borderWidth:1,borderRadius:8,padding:12,fontSize:16},
+  bpmGenreButtons: {flexDirection:'row',flexWrap:'wrap',gap:6},
+  bpmSortButtons: {flexDirection:'row',flexWrap:'wrap',gap:6},
+  bpmGenreButton: {paddingVertical:8,paddingHorizontal:12,borderWidth:1,borderRadius:20},
+  bpmSortButton: {paddingVertical:8,paddingHorizontal:12,borderWidth:1,borderRadius:8},
+  bpmResultsCount: {marginBottom:12},
+  bpmSongList: {gap:8},
+  bpmSongListItem: {flexDirection:'row',alignItems:'center',borderRadius:10,borderWidth:1,padding:12,gap:12},
+  bpmSongBpmBadge: {minWidth:52,alignItems:'center',borderRadius:8,paddingVertical:8},
+  bpmSongBpmBadgeText: {fontSize:19,fontWeight:'700'},
+  bpmSongBpmBadgeUnit: {fontSize:12},
+  bpmSongDetails: {flex:1,minWidth:0,gap:3},
+  bpmSongInfo: {flex:1,minWidth:0},
+  bpmSongTitle: {fontSize:16,fontWeight:'600'},
+  bpmSongGenreBadge: {padding:6,maxWidth:'26%',borderRadius:6},
+  bpmSongGenreText: {fontSize:12},
+  bpmTipsSection: {padding:18,marginTop:20,borderWidth:1,borderRadius:12},
+  bpmTipsTitle: {fontSize:18,fontWeight:'700',marginBottom:10},
+  bpmTipsList: {gap:6},
   bpmPageHeader: {
     paddingTop: 20,
     paddingBottom: 10,
@@ -38556,11 +38286,10 @@ const styles = StyleSheet.create({
     maxWidth: 400,
   },
   bpmTapSection: {
-    padding: 30,
+    padding: 18,
     borderRadius: 16,
     borderWidth: 1,
     alignItems: 'center',
-    marginHorizontal: 20,
     marginBottom: 30,
   },
   bpmTapButton: {
@@ -38569,7 +38298,6 @@ const styles = StyleSheet.create({
     borderRadius: 80,
     alignItems: 'center',
     justifyContent: 'center',
-    marginBottom: 20,
   },
   bpmTapEmoji: {
     fontSize: 48,
@@ -38591,7 +38319,7 @@ const styles = StyleSheet.create({
     marginLeft: 4,
   },
   bpmResultBadge: {
-    paddingHorizontal: 16,
+    paddingHorizontal: 12,
     paddingVertical: 6,
     borderRadius: 20,
     marginTop: 8,
@@ -38606,21 +38334,19 @@ const styles = StyleSheet.create({
     marginTop: 12,
   },
   bpmResetButton: {
-    paddingHorizontal: 20,
+    paddingHorizontal: 12,
     paddingVertical: 10,
     borderRadius: 8,
     borderWidth: 1,
-    marginTop: 16,
   },
   bpmResetButtonText: {
     fontSize: 14,
     fontWeight: '600',
   },
   bpmShareButton: {
-    paddingHorizontal: 16,
+    paddingHorizontal: 12,
     paddingVertical: 10,
     borderRadius: 8,
-    marginLeft: 8,
   },
   bpmShareButtonText: {
     color: '#ffffff',
@@ -39660,140 +39386,6 @@ const styles = StyleSheet.create({
     fontSize: fontSize.sm,
     textAlign: 'center',
   },
-  // ==========================================
-  // TOOLS HUB PAGE STYLES (Issue #729)
-  // ==========================================
-  toolsHubHero: {
-    padding: spacing[6],
-    marginHorizontal: spacing[4],
-    marginTop: spacing[4],
-    marginBottom: spacing[5],
-    borderRadius: spacing[4],
-    alignItems: 'center',
-  },
-  toolsHubHeroEmoji: {
-    fontSize: 64,
-    marginBottom: spacing[4],
-  },
-  toolsHubHeroTitle: {
-    fontSize: 28,
-    fontWeight: fontWeight.bold,
-    textAlign: 'center',
-    marginBottom: spacing[2],
-    letterSpacing: -0.5,
-  },
-  toolsHubHeroSubtitle: {
-    fontSize: fontSize.md,
-    textAlign: 'center',
-    maxWidth: 400,
-  },
-  toolsHubGrid: {
-    paddingHorizontal: spacing[4],
-    justifyContent: 'flex-start',
-  },
-  toolsHubCard: {
-    borderRadius: spacing[3],
-    padding: spacing[4],
-    overflow: 'hidden',
-  },
-  toolsHubIconBadge: {
-    width: 56,
-    height: 56,
-    borderRadius: 28,
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginBottom: spacing[3],
-  },
-  toolsHubIcon: {
-    fontSize: 28,
-  },
-  toolsHubCardContent: {
-    flex: 1,
-  },
-  toolsHubCardTitle: {
-    fontSize: fontSize.lg,
-    fontWeight: fontWeight.bold,
-    marginBottom: spacing[1],
-  },
-  toolsHubCardSubtitle: {
-    fontSize: fontSize.sm,
-    fontWeight: fontWeight.semibold,
-    marginBottom: spacing[2],
-  },
-  toolsHubCardDescription: {
-    fontSize: fontSize.sm,
-    lineHeight: 20,
-    marginBottom: spacing[3],
-  },
-  toolsHubFeatures: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: spacing[2],
-    marginBottom: spacing[4],
-  },
-  toolsHubFeatureBadge: {
-    paddingHorizontal: spacing[2],
-    paddingVertical: spacing[1],
-    borderRadius: spacing[1],
-  },
-  toolsHubFeatureText: {
-    fontSize: fontSize.xs,
-    fontWeight: fontWeight.medium,
-  },
-  toolsHubCta: {
-    paddingVertical: spacing[3],
-    paddingHorizontal: spacing[4],
-    borderRadius: spacing[2],
-    alignItems: 'center',
-  },
-  toolsHubCtaText: {
-    color: '#fff',
-    fontWeight: fontWeight.semibold,
-    fontSize: fontSize.sm,
-  },
-  toolsHubDiscoverSection: {
-    marginHorizontal: spacing[4],
-    marginTop: spacing[4],
-    padding: spacing[5],
-    borderRadius: spacing[4],
-    alignItems: 'center',
-  },
-  toolsHubDiscoverTitle: {
-    fontSize: fontSize.xl,
-    fontWeight: fontWeight.bold,
-    marginBottom: spacing[2],
-    textAlign: 'center',
-  },
-  toolsHubDiscoverDescription: {
-    fontSize: fontSize.md,
-    textAlign: 'center',
-    marginBottom: spacing[4],
-    maxWidth: 500,
-    lineHeight: 24,
-  },
-  toolsHubDiscoverCta: {
-    paddingVertical: spacing[4],
-    paddingHorizontal: spacing[6],
-    borderRadius: spacing[3],
-  },
-  toolsHubDiscoverCtaText: {
-    color: '#fff',
-    fontWeight: fontWeight.bold,
-    fontSize: fontSize.md,
-  },
-  toolsHubSeoFooter: {
-    marginTop: spacing[6],
-    paddingTop: spacing[5],
-    paddingHorizontal: spacing[4],
-    paddingBottom: spacing[4],
-    borderTopWidth: 1,
-  },
-  toolsHubSeoText: {
-    fontSize: fontSize.xs,
-    textAlign: 'center',
-    lineHeight: 18,
-  },
-
   // Popular Brands Section (Issue #1236)
   popularBrandsSection: {
     marginVertical: 24,

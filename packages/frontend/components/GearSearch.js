@@ -319,7 +319,7 @@ function saveSearch(searchParams) {
   const filtered = searches.filter(s => 
     s.q !== searchParams.q || 
     s.category !== searchParams.category || 
-    s.brand !== searchParams.brand
+    s.brand !== searchParams.brand || s.price !== searchParams.price || s.sort !== searchParams.sort
   );
   filtered.unshift(newSearch);
   // Keep only last 10
@@ -346,6 +346,8 @@ function getShareUrl(searchParams) {
   if (searchParams.q) params.set('q', searchParams.q);
   if (searchParams.category) params.set('category', searchParams.category);
   if (searchParams.brand) params.set('brand', searchParams.brand);
+  if (searchParams.price) params.set('price', searchParams.price);
+  if (searchParams.sort) params.set('sort', searchParams.sort);
   params.set('utm_source', 'share');
   params.set('utm_medium', 'social');
   return `${baseUrl}?${params.toString()}`;
@@ -400,7 +402,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
   const [sortBy, setSortBy] = useState(() => getSearchParamsFromURL().sort || 'popularity');
   const [results, setResults] = useState([]);
   const [selectedDrummers, setSelectedDrummers] = useState([]);
-  const [showSavedSearches, setShowSavedSearches] = useState(false);
+  const [saveError, setSaveError] = useState(false);
   const [savedSearches, setSavedSearches] = useState(() => getSavedSearches());
   const [showShareModal, setShowShareModal] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -414,17 +416,12 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
   const cymbalBrands = useMemo(() => allBrands.filter(b => b.type === 'cymbals'), [allBrands]);
   const otherBrands = useMemo(() => allBrands.filter(b => !['drums', 'cymbals'].includes(b.type)), [allBrands]);
 
-  // Perform search
-  const performSearch = useCallback(() => {
-    const searchResults = searchGear(searchQuery, {
-      category: filters.category,
-      brand: filters.brand,
-      tier: filters.price,
-    });
-    
+  // Evaluate the next values directly. A delayed callback still captures stale filters.
+  const performSearch = ({ q = searchQuery, criteria = filters, order = sortBy, restore = false } = {}) => {
+    const searchResults = searchGear(q, { category: criteria.category, brand: criteria.brand, priceRange: criteria.price });
     // Sort results
     let sorted = [...searchResults];
-    switch (sortBy) {
+    switch (order) {
       case 'price-low':
         sorted.sort((a, b) => a.price - b.price);
         break;
@@ -444,67 +441,56 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
         });
     }
     
-    setResults(sorted);
-    setHasSearched(true);
-    trackGearSearch(searchQuery, filters);
-    updateSearchURL({ q: searchQuery, ...filters, sort: sortBy });
-    updateGearSearchMeta(searchQuery, sorted.length);
-  }, [searchQuery, filters, sortBy]);
+    const filtered = Boolean(q || criteria.brand || criteria.category || criteria.price || order !== 'popularity');
+    setSearchQuery(q);
+    setFilters(criteria);
+    setSortBy(order);
+    setResults(filtered ? sorted : sorted.slice(0,20));
+    setHasSearched(filtered);
+    setSelectedDrummers([]);
+    if (!restore) {
+      trackGearSearch(q, criteria);
+      updateSearchURL({ q, ...criteria, sort: order });
+    }
+    updateGearSearchMeta(q, sorted.length);
+  };
 
-  // Auto-search on mount if URL has params
+  const recall = ({q,category,brand,price,sort}, restore) => performSearch({
+    q, criteria: { category, brand, price }, order: sort || 'popularity', restore,
+  });
+
   useEffect(() => {
-    const urlParams = getSearchParamsFromURL();
-    if (urlParams.q || urlParams.category || urlParams.brand || urlParams.price) {
-      performSearch();
-    } else {
-      // Show popular gear by default
-      const popularGear = searchGear('', {});
-      popularGear.sort((a, b) => {
-        const aCount = getDrummersUsingGear(a.id).length;
-        const bCount = getDrummersUsingGear(b.id).length;
-        return bCount - aCount;
-      });
-      setResults(popularGear.slice(0, 20));
-      updateGearSearchMeta('', 0);
+    const restore = () => {
+      if (Platform.OS !== 'web' || isGearSearchPage()) recall(getSearchParamsFromURL(), true);
+    };
+    restore();
+    if (Platform.OS === 'web') {
+      window.addEventListener('popstate', restore);
+      return () => window.removeEventListener('popstate', restore);
     }
   }, []);
 
-  // Handle search submit
-  const handleSearch = () => {
-    performSearch();
-  };
+  const handleSearch = () => performSearch();
+  const handleFilterChange = (key, value) => performSearch({ criteria: { ...filters, [key]: value } });
+  const handleQuickTag = (type, id) => performSearch({
+    q: type === 'gear' ? getGearById(id)?.name || '' : '',
+    criteria: { category: '', price: '', brand: type === 'brand' ? id : '' },
+    order: 'popularity',
+  });
 
-  // Handle filter change
-  const handleFilterChange = (filterType, value) => {
-    setFilters(prev => ({ ...prev, [filterType]: value }));
-  };
-
-  // Handle quick tag click
-  const handleQuickTag = (tagType, tagId) => {
-    if (tagType === 'brand') {
-      setFilters(prev => ({ ...prev, brand: tagId }));
-      setSearchQuery('');
-    } else {
-      setSearchQuery('');
-      const gearItem = getGearById(tagId);
-      if (gearItem) {
-        setSearchQuery(gearItem.name);
-      }
-    }
-    setTimeout(() => performSearch(), 100);
-  };
-
-  // Handle save search
   const handleSaveSearch = () => {
-    const saved = saveSearch({ q: searchQuery, ...filters });
-    setSavedSearches(getSavedSearches());
+    try {
+      saveSearch({ q: searchQuery, ...filters, sort: sortBy });
+      setSavedSearches(getSavedSearches());
+      setSaveError(false);
+    } catch { setSaveError(true); }
   };
 
   // Handle compare drummers
   const handleCompare = () => {
     if (selectedDrummers.length >= 2) {
       trackCompareClick(selectedDrummers);
-      const compareUrl = `/compare?d1=${selectedDrummers[0]}&d2=${selectedDrummers[1]}${selectedDrummers[2] ? `&d3=${selectedDrummers[2]}` : ''}`;
+      const compareUrl = `/tools/compare?d1=${selectedDrummers[0]}&d2=${selectedDrummers[1]}`;
       window.history.pushState({}, '', compareUrl);
       window.location.reload();
     }
@@ -516,7 +502,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
       if (prev.includes(drummerSlug)) {
         return prev.filter(s => s !== drummerSlug);
       }
-      if (prev.length < 3) {
+      if (prev.length < 2) {
         return [...prev, drummerSlug];
       }
       return prev;
@@ -525,7 +511,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
 
   // Handle share
   const handleShare = async (platform) => {
-    const shareUrl = getShareUrl({ q: searchQuery, ...filters });
+    const shareUrl = getShareUrl({ q: searchQuery, ...filters, sort: sortBy });
     const shareText = getShareText({ q: searchQuery, ...filters }, results.length);
 
     trackShareSearch(platform);
@@ -554,7 +540,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
     trackDrummerFromGear(drummerSlug, gearId);
     const drummer = drummers.find(d => d.id === drummerSlug || d.slug === drummerSlug);
     if (drummer && onSelectDrummer) {
-      onSelectDrummer(drummer);
+      onSelectDrummer(drummer.id);
     } else {
       window.history.pushState({}, '', `/drummer/${drummerSlug}`);
       window.location.reload();
@@ -585,21 +571,21 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
     >
       {/* Back Button */}
       <TouchableOpacity 
-        style={styles.backButton}
+        style={[styles.backButton, { backgroundColor:theme.card, borderColor:theme.border }]}
         onPress={onBack}
         accessibilityRole="button"
-        accessibilityLabel="Go back"
+        accessibilityLabel="Back to Tools"
       >
-        <Text style={[styles.backButtonText, { color: theme.accent }]}>← Back</Text>
+        <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Tools</Text>
       </TouchableOpacity>
 
       {/* Header */}
       <View style={styles.header}>
         <Text style={[styles.title, { color: theme.text }]}>
-          🔍 Gear Search Engine
+          Gear Search Engine
         </Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>
-          Find drummers by the equipment they use
+          Find drum gear and see who uses it. Select two players to compare their setups.
         </Text>
       </View>
 
@@ -608,7 +594,8 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
         <View style={styles.searchInputContainer}>
           <TextInput
             ref={searchInputRef}
-            style={[styles.searchInput, { color: theme.text, borderColor: theme.border }]}
+            accessibilityLabel="Search drum gear"
+            style={[styles.searchInput, { minWidth:0, color: theme.text, borderColor: theme.border }]}
             placeholder="Search gear, brands, models..."
             placeholderTextColor={theme.secondaryText}
             value={searchQuery}
@@ -617,7 +604,8 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             returnKeyType="search"
           />
           <TouchableOpacity 
-            style={[styles.searchButton, { backgroundColor: theme.accent }]}
+            accessibilityRole="button"
+            style={[styles.searchButton, { backgroundColor: theme.primary }]}
             onPress={handleSearch}
           >
             <Text style={styles.searchButtonText}>Search</Text>
@@ -631,7 +619,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             <Text style={[styles.filterLabel, { color: theme.secondaryText }]}>Category</Text>
             {Platform.OS === 'web' ? (
               <select
-                value={filters.category}
+                aria-label="Category" value={filters.category}
                 onChange={(e) => handleFilterChange('category', e.target.value)}
                 style={{
                   padding: 8,
@@ -658,7 +646,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             <Text style={[styles.filterLabel, { color: theme.secondaryText }]}>Brand</Text>
             {Platform.OS === 'web' ? (
               <select
-                value={filters.brand}
+                aria-label="Brand" value={filters.brand}
                 onChange={(e) => handleFilterChange('brand', e.target.value)}
                 style={{
                   padding: 8,
@@ -697,7 +685,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             <Text style={[styles.filterLabel, { color: theme.secondaryText }]}>Price Range</Text>
             {Platform.OS === 'web' ? (
               <select
-                value={filters.price}
+                aria-label="Price range" value={filters.price}
                 onChange={(e) => handleFilterChange('price', e.target.value)}
                 style={{
                   padding: 8,
@@ -711,7 +699,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
               >
                 <option value="">All Prices</option>
                 {PRICE_RANGES.map(range => (
-                  <option key={range.id} value={range.id}>{range.emoji} {range.label}</option>
+                  <option key={range.id} value={range.id}>{{budget:'Under $500',mid:'$500 to $1,999',pro:'$2,000 and up'}[range.id] || range.label}</option>
                 ))}
               </select>
             ) : (
@@ -721,13 +709,30 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
         </View>
       </View>
 
+      {saveError && <Text style={{color:theme.artistLink}}>Could not save this search in your browser.</Text>}
+      {savedSearches.length > 0 && <View style={styles.tagGroup}>
+        <Text style={[styles.quickTagsTitle, { color: theme.text }]}>Saved on this device</Text>
+        <View style={styles.tagsList}>
+          {savedSearches.map(saved => <View key={saved.id} style={{flexDirection:'row',alignItems:'center'}}>
+            <TouchableOpacity accessibilityRole="button" onPress={() => recall(saved, false)} style={[styles.tag,{borderColor:theme.border}]}>
+              <Text style={{color:theme.text}}>{[saved.q,saved.brand,saved.category,saved.price].filter(Boolean).join(' · ') || 'All gear'}</Text>
+            </TouchableOpacity>
+            <TouchableOpacity accessibilityRole="button" accessibilityLabel="Remove saved search" style={{padding:10}} onPress={()=>{
+              try { removeSavedSearch(saved.id); setSavedSearches(getSavedSearches()); } catch { setSaveError(true); }
+            }}><Text style={{color:theme.text}}>×</Text></TouchableOpacity>
+          </View>)}
+        </View>
+      </View>}
+      {hasSearched && <TouchableOpacity accessibilityRole="button" onPress={()=>handleQuickTag('','')} style={{alignSelf:'flex-start',paddingBottom:16}}>
+        <Text style={{color:theme.artistLink}}>Clear filters</Text>
+      </TouchableOpacity>}
       {/* Quick Tags */}
-      <View style={styles.quickTagsSection}>
+      {!hasSearched && <View style={styles.quickTagsSection}>
         <Text style={[styles.quickTagsTitle, { color: theme.text }]}>Quick Filters</Text>
         
         {/* Popular Brands */}
         <View style={styles.tagGroup}>
-          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>🔥 Popular Brands</Text>
+          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>Popular brands</Text>
           <View style={styles.tagsList}>
             {QUICK_TAGS.popularBrands.map(tag => (
               <TouchableOpacity
@@ -735,7 +740,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                 style={[styles.tag, { backgroundColor: theme.card, borderColor: theme.border }]}
                 onPress={() => handleQuickTag('brand', tag.id)}
               >
-                <Text style={[styles.tagText, { color: theme.text }]}>{tag.icon} {tag.label}</Text>
+                <Text style={[styles.tagText, { color: theme.text }]}>{tag.label}</Text>
               </TouchableOpacity>
             ))}
           </View>
@@ -743,7 +748,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
 
         {/* Budget-Friendly */}
         <View style={styles.tagGroup}>
-          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>💰 Budget-Friendly</Text>
+          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>Starter picks</Text>
           <View style={styles.tagsList}>
             {QUICK_TAGS.budgetFriendly.map(tag => (
               <TouchableOpacity
@@ -751,7 +756,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                 style={[styles.tag, { backgroundColor: theme.card, borderColor: theme.border }]}
                 onPress={() => handleQuickTag('gear', tag.id)}
               >
-                <Text style={[styles.tagText, { color: theme.text }]}>{tag.icon} {tag.label}</Text>
+                <Text style={[styles.tagText, { color: theme.text }]}>{tag.label}</Text>
               </TouchableOpacity>
             ))}
           </View>
@@ -759,7 +764,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
 
         {/* Pro Tier */}
         <View style={styles.tagGroup}>
-          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>🏆 Pro Tier</Text>
+          <Text style={[styles.tagGroupLabel, { color: theme.secondaryText }]}>Pro picks</Text>
           <View style={styles.tagsList}>
             {QUICK_TAGS.proTier.map(tag => (
               <TouchableOpacity
@@ -767,12 +772,12 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                 style={[styles.tag, { backgroundColor: theme.card, borderColor: theme.border }]}
                 onPress={() => handleQuickTag('gear', tag.id)}
               >
-                <Text style={[styles.tagText, { color: theme.text }]}>{tag.icon} {tag.label}</Text>
+                <Text style={[styles.tagText, { color: theme.text }]}>{tag.label}</Text>
               </TouchableOpacity>
             ))}
           </View>
         </View>
-      </View>
+      </View>}
 
       {/* Results Header */}
       {hasSearched && (
@@ -786,11 +791,9 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             {/* Sort Dropdown */}
             {Platform.OS === 'web' && (
               <select
+                aria-label="Sort results"
                 value={sortBy}
-                onChange={(e) => {
-                  setSortBy(e.target.value);
-                  setTimeout(performSearch, 100);
-                }}
+                onChange={(e) => performSearch({order:e.target.value})}
                 style={{
                   padding: 6,
                   borderRadius: 6,
@@ -823,7 +826,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
             
             {selectedDrummers.length >= 2 && (
               <TouchableOpacity 
-                style={[styles.actionButton, styles.compareButton, { backgroundColor: theme.accent }]}
+                style={[styles.actionButton, styles.compareButton, { backgroundColor: theme.primary }]}
                 onPress={handleCompare}
               >
                 <Text style={[styles.actionButtonText, { color: '#fff' }]}>
@@ -845,14 +848,14 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
           return (
             <View 
               key={gear.id}
-              style={[styles.gearCard, { backgroundColor: theme.card, borderColor: theme.border }]}
+              style={[styles.gearCard, { backgroundColor: theme.card, borderColor: theme.border }, isMobile && {flexBasis:'auto',flexGrow:0,minWidth:0,maxWidth:'100%'}]}
             >
               {/* Gear Header */}
               <View style={styles.gearHeader}>
                 <Text style={styles.gearIcon}>{categoryInfo?.icon || '🎵'}</Text>
                 <View style={styles.gearTitleSection}>
                   <Text style={[styles.gearName, { color: theme.text }]}>{gear.name}</Text>
-                  <Text style={[styles.gearBrand, { color: theme.accent }]}>
+                  <Text style={[styles.gearBrand, { color: theme.artistLink }]}>
                     {brandInfo?.name || gear.brand}
                   </Text>
                 </View>
@@ -892,7 +895,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                         key={slug}
                         style={[
                           styles.drummerCard,
-                          { backgroundColor: theme.background, borderColor: isSelected ? theme.accent : theme.border },
+                          { backgroundColor: theme.background, borderColor: isSelected ? theme.artistLink : theme.border },
                           isSelected && styles.drummerCardSelected
                         ]}
                         onPress={() => handleDrummerClick(slug, gear.id)}
@@ -900,6 +903,9 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                       >
                         <View style={styles.drummerCheckbox}>
                           <TouchableOpacity
+                            accessibilityRole="checkbox"
+                            accessibilityLabel={`Compare ${info.name}`}
+                            accessibilityState={{checked:isSelected}}
                             onPress={(e) => {
                               e.stopPropagation();
                               toggleDrummerSelection(slug);
@@ -907,7 +913,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                             style={[
                               styles.checkbox,
                               { borderColor: theme.border },
-                              isSelected && { backgroundColor: theme.accent, borderColor: theme.accent }
+                              isSelected && { backgroundColor: theme.primary, borderColor: theme.artistLink }
                             ]}
                           >
                             {isSelected && <Text style={styles.checkmark}>✓</Text>}
@@ -930,7 +936,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
                 </View>
 
                 {drummersUsing.length > 4 && (
-                  <Text style={[styles.moreCount, { color: theme.accent }]}>
+                  <Text style={[styles.moreCount, { color: theme.artistLink }]}>
                     +{drummersUsing.length - 4} more
                   </Text>
                 )}
@@ -939,7 +945,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
               {/* Shop CTA */}
               {brandInfo?.affiliateUrl && (
                 <TouchableOpacity
-                  style={[styles.shopButton, { backgroundColor: theme.accent }]}
+                  style={[styles.shopButton, { backgroundColor: theme.primary }]}
                   onPress={() => {
                     trackAffiliateClick(gear.brand, brandInfo.affiliateUrl);
                     window.open(brandInfo.affiliateUrl, '_blank');
@@ -964,25 +970,6 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
         </View>
       )}
 
-      {/* Newsletter CTA */}
-      <View style={[styles.newsletterCta, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        <Text style={[styles.newsletterTitle, { color: theme.text }]}>
-          🔔 Get Brand Updates
-        </Text>
-        <Text style={[styles.newsletterText, { color: theme.secondaryText }]}>
-          Subscribe to get notified when your favorite brands release new gear or when drummers update their setups.
-        </Text>
-        <TouchableOpacity
-          style={[styles.newsletterButton, { backgroundColor: theme.accent }]}
-          onPress={() => {
-            window.history.pushState({}, '', '/#newsletter');
-            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
-          }}
-        >
-          <Text style={styles.newsletterButtonText}>Subscribe to Newsletter</Text>
-        </TouchableOpacity>
-      </View>
-
       {/* Share Modal */}
       {showShareModal && (
         <View style={styles.modalOverlay}>
@@ -1005,7 +992,7 @@ export function GearSearchPage({ theme, onBack, drummers, onSelectDrummer }) {
               </TouchableOpacity>
               
               <TouchableOpacity 
-                style={[styles.shareButton, { backgroundColor: theme.accent }]}
+                style={[styles.shareButton, { backgroundColor: theme.primary }]}
                 onPress={() => handleShare('copy')}
               >
                 <Text style={styles.shareButtonText}>
@@ -1065,7 +1052,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
     return (
       <View style={[styles.container, { backgroundColor: theme.background }]}>
         <TouchableOpacity style={styles.backButton} onPress={onBack}>
-          <Text style={[styles.backButtonText, { color: theme.accent }]}>← Back</Text>
+          <Text style={[styles.backButtonText, { color: theme.artistLink }]}>← Back</Text>
         </TouchableOpacity>
         <Text style={[styles.errorText, { color: theme.text }]}>Brand not found</Text>
       </View>
@@ -1092,7 +1079,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
     trackDrummerFromGear(slug, brandSlug);
     const drummer = drummers.find(d => d.id === slug || d.slug === slug);
     if (drummer && onSelectDrummer) {
-      onSelectDrummer(drummer);
+      onSelectDrummer(drummer.id);
     } else {
       window.history.pushState({}, '', `/drummer/${slug}`);
       window.location.reload();
@@ -1104,7 +1091,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
       if (prev.includes(drummerSlug)) {
         return prev.filter(s => s !== drummerSlug);
       }
-      if (prev.length < 3) {
+      if (prev.length < 2) {
         return [...prev, drummerSlug];
       }
       return prev;
@@ -1114,7 +1101,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
   const handleCompare = () => {
     if (selectedDrummers.length >= 2) {
       trackCompareClick(selectedDrummers);
-      const compareUrl = `/compare?d1=${selectedDrummers[0]}&d2=${selectedDrummers[1]}${selectedDrummers[2] ? `&d3=${selectedDrummers[2]}` : ''}`;
+      const compareUrl = `/tools/compare?d1=${selectedDrummers[0]}&d2=${selectedDrummers[1]}`;
       window.history.pushState({}, '', compareUrl);
       window.location.reload();
     }
@@ -1127,7 +1114,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
     >
       {/* Back Button */}
       <TouchableOpacity style={styles.backButton} onPress={onBack}>
-        <Text style={[styles.backButtonText, { color: theme.accent }]}>← Back to Search</Text>
+        <Text style={[styles.backButtonText, { color: theme.artistLink }]}>← Back to Search</Text>
       </TouchableOpacity>
 
       {/* Brand Header */}
@@ -1147,11 +1134,11 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
       {/* Drummers Count */}
       <View style={styles.statsRow}>
         <View style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.statNumber, { color: theme.accent }]}>{brandDrummers.length}</Text>
+          <Text style={[styles.statNumber, { color: theme.artistLink }]}>{brandDrummers.length}</Text>
           <Text style={[styles.statLabel, { color: theme.secondaryText }]}>Drummers Use {brand.name}</Text>
         </View>
         <View style={[styles.statCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.statNumber, { color: theme.accent }]}>{brandGear.length}</Text>
+          <Text style={[styles.statNumber, { color: theme.artistLink }]}>{brandGear.length}</Text>
           <Text style={[styles.statLabel, { color: theme.secondaryText }]}>Products in Database</Text>
         </View>
       </View>
@@ -1159,7 +1146,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
       {/* Compare Button */}
       {selectedDrummers.length >= 2 && (
         <TouchableOpacity 
-          style={[styles.floatingCompare, { backgroundColor: theme.accent }]}
+          style={[styles.floatingCompare, { backgroundColor: theme.primary }]}
           onPress={handleCompare}
         >
           <Text style={styles.floatingCompareText}>
@@ -1195,7 +1182,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
                 key={slug}
                 style={[
                   styles.drummerFullCard,
-                  { backgroundColor: theme.card, borderColor: isSelected ? theme.accent : theme.border },
+                  { backgroundColor: theme.card, borderColor: isSelected ? theme.artistLink : theme.border },
                   isSelected && styles.drummerFullCardSelected
                 ]}
               >
@@ -1204,7 +1191,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
                   style={[
                     styles.selectCheckbox,
                     { borderColor: theme.border },
-                    isSelected && { backgroundColor: theme.accent, borderColor: theme.accent }
+                    isSelected && { backgroundColor: theme.primary, borderColor: theme.artistLink }
                   ]}
                 >
                   {isSelected && <Text style={styles.checkmark}>✓</Text>}
@@ -1234,7 +1221,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
                     </View>
                   )}
 
-                  <Text style={[styles.viewProfile, { color: theme.accent }]}>View Profile →</Text>
+                  <Text style={[styles.viewProfile, { color: theme.artistLink }]}>View Profile →</Text>
                 </TouchableOpacity>
               </View>
             );
@@ -1269,7 +1256,7 @@ export function GearBrandPage({ brandSlug, theme, onBack, drummers, onSelectDrum
                 </View>
                 
                 {drummersUsing.length > 0 && (
-                  <Text style={[styles.productUsers, { color: theme.accent }]}>
+                  <Text style={[styles.productUsers, { color: theme.artistLink }]}>
                     Used by {drummersUsing.length} {drummersUsing.length === 1 ? 'drummer' : 'drummers'}
                   </Text>
                 )}
@@ -1379,7 +1366,8 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   backButton: {
-    marginBottom: spacing.md,
+    alignSelf:'flex-start', borderWidth:1, borderRadius:8, paddingVertical:12, paddingHorizontal:16,
+    marginBottom: spacing.xl,
   },
   backButtonText: {
     fontSize: fontSize.md,

@@ -9,14 +9,13 @@
  * - Pro drummer comparison widget
  * - Save & Share with unique URLs
  * - Full affiliate integration (Thomann EU + Sweetwater US)
- * - Email capture for saved setups
+ * - Local saved setups
  */
 
 import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import {
   View,
   Text,
-  TextInput,
   TouchableOpacity,
   ScrollView,
   StyleSheet,
@@ -25,13 +24,12 @@ import {
   Modal,
   Animated,
 } from 'react-native';
-import { Image } from 'expo-image';
 import { colors } from '../colors';
 import { fontSize, fontWeight, lineHeight } from '../typography';
 import { spacing } from '../spacing';
 import { formatPrice, EUR_TO_USD } from '../gearPrices';
 import { getThomannLink, getSweetwaterLink } from '../affiliateLinks';
-import { getOptimizedImageUrl } from '../imageUtils';
+import { setCanonical } from '../utils/ogMetaTags';
 import { KIT_BUILDER_CATALOG } from './KitBuilder';
 import { injectWebApplicationSchema, TOOL_SCHEMAS } from '../utils/webApplicationSchema';
 
@@ -333,59 +331,43 @@ export function getSetupFromURL() {
   const priority = params.get('priority');
   const kit = params.get('kit');
   
+  const selected = {};
   if (kit) {
     try {
-      return JSON.parse(decodeURIComponent(kit));
-    } catch (e) {
-      return null;
-    }
+      // Links created before the redesign encoded the JSON twice.
+      const ids = JSON.parse(kit.startsWith('{') ? kit : decodeURIComponent(kit));
+      for (const category of Object.keys(KIT_BUILDER_CATALOG)) {
+        const item = findGearById(ids?.[category],category);
+        if (item) selected[category] = item;
+      }
+    } catch { /* Keep usable preferences if an old link has damaged gear data. */ }
   }
-  
-  return { setupId, budget, genre, skill, priority };
+  return { setupId, budget, genre, skill, priority, selected };
+}
+
+function setupParams(preferences, selectedGear) {
+  const params = new URLSearchParams();
+  for (const { id } of WIZARD_STEPS) {
+    if (preferences[id]) params.set(id, preferences[id]);
+  }
+  // Serialize in catalog order so editing and reopening a link yield the same URL.
+  const ids = {};
+  for (const { key } of SETUP_CATEGORIES) {
+    if (selectedGear[key]?.id) ids[key] = selectedGear[key].id;
+  }
+  if (Object.keys(ids).length) params.set('kit', JSON.stringify(ids));
+  return params;
 }
 
 export function updateSetupURL(preferences, selectedGear) {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return;
-  
-  const params = new URLSearchParams();
-  if (preferences.budget) params.set('budget', preferences.budget);
-  if (preferences.genre) params.set('genre', preferences.genre);
-  if (preferences.skill) params.set('skill', preferences.skill);
-  if (preferences.priority) params.set('priority', preferences.priority);
-  
-  // Encode selected gear compactly
-  if (Object.keys(selectedGear).length > 0) {
-    const gearIds = {};
-    Object.entries(selectedGear).forEach(([category, item]) => {
-      if (item) gearIds[category] = item.id;
-    });
-    if (Object.keys(gearIds).length > 0) {
-      params.set('kit', encodeURIComponent(JSON.stringify(gearIds)));
-    }
-  }
-  
-  const newURL = `${window.location.pathname}?${params.toString()}`;
-  window.history.replaceState({}, '', newURL);
+  const params = setupParams(preferences, selectedGear);
+  if (new URLSearchParams(window.location.search).has('ci_test')) params.set('ci_test', 'true');
+  window.history.replaceState({}, '', window.location.pathname + (params.size ? '?' + params : ''));
 }
 
 export function generateShareableURL(preferences, selectedGear) {
-  const baseUrl = 'https://metalforge.io/tools/setup-builder';
-  const params = new URLSearchParams();
-  
-  if (preferences.budget) params.set('budget', preferences.budget);
-  if (preferences.genre) params.set('genre', preferences.genre);
-  if (preferences.skill) params.set('skill', preferences.skill);
-  if (preferences.priority) params.set('priority', preferences.priority);
-  
-  const gearIds = {};
-  Object.entries(selectedGear).forEach(([category, item]) => {
-    if (item) gearIds[category] = item.id;
-  });
-  if (Object.keys(gearIds).length > 0) {
-    params.set('kit', encodeURIComponent(JSON.stringify(gearIds)));
-  }
-  
-  return `${baseUrl}?${params.toString()}`;
+  return `https://metalforge.io/tools/setup-builder?${setupParams(preferences, selectedGear)}`;
 }
 
 // ==========================================
@@ -425,6 +407,7 @@ export function updateSetupBuilderMeta(preferences = {}, totalCost = 0) {
     description = `Create the perfect ${genreLabel.toLowerCase()} drum setup. Get personalized gear recommendations based on your budget and skill level.`;
   }
   
+  setCanonical('https://metalforge.io/tools/setup-builder');
   document.title = title;
   setMeta('description', description);
   setMeta('og:title', title, true);
@@ -476,28 +459,31 @@ export function findGearById(gearId, category = null) {
 
 // Get recommended gear based on preferences
 export function getRecommendedGear(preferences) {
-  const { budget, genre, skill, priority } = preferences;
-  
-  // Determine tier based on budget
-  let tier = 'mid';
+  const { budget, genre, priority } = preferences;
   const budgetOption = BUDGET_OPTIONS.find(b => b.id === budget);
-  if (budgetOption) {
-    tier = budgetOption.tier;
-  }
-  
-  // Get genre-specific recommendations
+  const ceiling = budgetOption?.value || Infinity;
   const genreRecs = GENRE_GEAR_RECOMMENDATIONS[genre] || GENRE_GEAR_RECOMMENDATIONS.thrash;
-  const tierRecs = genreRecs[tier] || genreRecs.mid;
-  
-  // Build recommended gear set
+  const tierRecs = genreRecs[budgetOption?.tier] || genreRecs.mid;
+  const focus = { speed: 'hardware', power: 'drums', precision: 'snare', versatility: 'cymbals' }[priority];
   const recommended = {};
-  Object.entries(tierRecs).forEach(([category, gearId]) => {
-    const item = findGearById(gearId, category);
-    if (item) {
+  const tryItem = (category, item) => {
+    if (item && calculateTotalCost({ ...recommended, [category]: item }).totalUsd <= ceiling) {
       recommended[category] = item;
     }
-  });
-  
+  };
+
+  // Reserve basic parts before upgrading to the genre picks. A low budget
+  // may only cover a few parts, so keep incomplete kits editable too.
+  const categories = Object.keys(tierRecs);
+  for (const category of new Set(['drums', 'sticks', focus, ...categories])) {
+    const catalog = KIT_BUILDER_CATALOG[category];
+    if (!catalog?.length) continue;
+    const cheapest = catalog.reduce((best, item) => item.price < best.price ? item : best);
+    tryItem(category, { ...cheapest, category });
+  }
+  for (const category of new Set([focus, ...categories])) {
+    if (category) tryItem(category, findGearById(tierRecs[category], category));
+  }
   return recommended;
 }
 
@@ -719,16 +705,16 @@ function WizardStep({ step, currentStep, isCompleted, onPress, theme }) {
         styles.wizardStep,
         isActive && styles.wizardStepActive,
         isCompleted && styles.wizardStepCompleted,
-        { borderColor: isActive ? colors.purple[500] : theme.border },
+        { borderColor: isActive ? colors.brand.primary : theme.border },
       ]}
       onPress={onPress}
       accessibilityRole="button"
       accessibilityLabel={`${step.title} step${isCompleted ? ' (completed)' : ''}`}
     >
-      <Text style={styles.wizardStepEmoji}>{step.emoji}</Text>
+
       <Text style={[
         styles.wizardStepTitle, 
-        { color: isActive ? colors.purple[500] : theme.text }
+        { color: isActive ? colors.brand.primary : theme.text }
       ]}>
         {step.title}
       </Text>
@@ -743,7 +729,7 @@ function WizardStep({ step, currentStep, isCompleted, onPress, theme }) {
 
 function OptionCard({ option, isSelected, onPress, theme, colorOverride }) {
   const bgColor = isSelected 
-    ? (colorOverride || colors.purple[500]) 
+    ? (colorOverride || colors.brand.primary)
     : theme.card;
   
   return (
@@ -752,14 +738,14 @@ function OptionCard({ option, isSelected, onPress, theme, colorOverride }) {
         styles.optionCard,
         { 
           backgroundColor: bgColor,
-          borderColor: isSelected ? colorOverride || colors.purple[500] : theme.border,
+          borderColor: isSelected ? colorOverride || colors.brand.primary : theme.border,
         },
       ]}
       onPress={onPress}
       accessibilityRole="button"
       accessibilityState={{ selected: isSelected }}
     >
-      <Text style={styles.optionEmoji}>{option.emoji}</Text>
+
       <Text style={[
         styles.optionName,
         { color: isSelected ? '#fff' : theme.text }
@@ -769,7 +755,7 @@ function OptionCard({ option, isSelected, onPress, theme, colorOverride }) {
       {option.description && (
         <Text style={[
           styles.optionDescription,
-          { color: isSelected ? 'rgba(255,255,255,0.8)' : theme.textSecondary }
+          { color: isSelected ? 'rgba(255,255,255,0.8)' : theme.secondaryText }
         ]}>
           {option.description}
         </Text>
@@ -777,7 +763,7 @@ function OptionCard({ option, isSelected, onPress, theme, colorOverride }) {
       {option.years && (
         <Text style={[
           styles.optionYears,
-          { color: isSelected ? 'rgba(255,255,255,0.7)' : theme.textMuted }
+          { color: isSelected ? 'rgba(255,255,255,0.7)' : theme.secondaryText }
         ]}>
           {option.years}
         </Text>
@@ -791,36 +777,24 @@ function OptionCard({ option, isSelected, onPress, theme, colorOverride }) {
 // ==========================================
 
 function GearCard({ item, category, isSelected, onSelect, onBuy, theme, isDesktop }) {
-  const imageUrl = item.image 
-    ? getOptimizedImageUrl(`/images/gear/${item.image}`, 120)
-    : null;
-  
   return (
     <View style={[
       styles.gearCard,
       { 
         backgroundColor: theme.card,
-        borderColor: isSelected ? colors.purple[500] : theme.border,
+        borderColor: isSelected ? colors.brand.primary : theme.border,
         borderWidth: isSelected ? 2 : 1,
       },
     ]}>
-      {imageUrl && (
-        <Image
-          source={{ uri: imageUrl }}
-          style={styles.gearCardImage}
-          contentFit="cover"
-          accessibilityLabel={`${item.brand} ${item.name}`}
-        />
-      )}
       <View style={styles.gearCardContent}>
-        <Text style={[styles.gearCardBrand, { color: theme.textSecondary }]}>
+        <Text style={[styles.gearCardBrand, { color: theme.secondaryText }]}>
           {item.brand}
         </Text>
         <Text style={[styles.gearCardName, { color: theme.text }]} numberOfLines={2}>
           {item.name}
         </Text>
         {item.usedBy && item.usedBy.length > 0 && (
-          <Text style={[styles.gearCardUsedBy, { color: theme.textMuted }]} numberOfLines={1}>
+          <Text style={[styles.gearCardUsedBy, { color: theme.secondaryText }]} numberOfLines={1}>
             Used by: {item.usedBy.slice(0, 2).join(', ')}
           </Text>
         )}
@@ -828,7 +802,7 @@ function GearCard({ item, category, isSelected, onSelect, onBuy, theme, isDeskto
           <Text style={[styles.gearCardPrice, { color: colors.green[500] }]}>
             €{item.price.toLocaleString()}
           </Text>
-          <Text style={[styles.gearCardPriceUsd, { color: theme.textMuted }]}>
+          <Text style={[styles.gearCardPriceUsd, { color: theme.secondaryText }]}>
             ~${Math.round(item.price * EUR_TO_USD).toLocaleString()}
           </Text>
         </View>
@@ -839,6 +813,8 @@ function GearCard({ item, category, isSelected, onSelect, onBuy, theme, isDeskto
             styles.gearCardButton,
             isSelected ? styles.gearCardButtonRemove : styles.gearCardButtonAdd,
           ]}
+          accessibilityRole="button"
+          accessibilityLabel={`${isSelected ? 'Remove' : 'Add'} ${item.name}`}
           onPress={() => onSelect(item)}
         >
           <Text style={styles.gearCardButtonText}>
@@ -846,10 +822,10 @@ function GearCard({ item, category, isSelected, onSelect, onBuy, theme, isDeskto
           </Text>
         </TouchableOpacity>
         <TouchableOpacity
-          style={[styles.gearCardButton, styles.gearCardButtonBuy]}
+          style={[styles.gearCardButton, { backgroundColor: theme.card }]}
           onPress={() => onBuy(item, 'thomann')}
         >
-          <Text style={styles.gearCardButtonText}>🛒 Buy</Text>
+          <Text style={[styles.gearCardButtonText, { color: theme.text }]}>Thomann ↗</Text>
         </TouchableOpacity>
       </View>
     </View>
@@ -879,9 +855,14 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
       isDesktop && styles.summaryContainerDesktop,
     ]}>
       <Text style={[styles.summaryTitle, { color: theme.text }]}>
-        🥁 Your Dream Setup
+        Your setup
       </Text>
       
+      {SETUP_CATEGORIES.some(cat => cat.key !== 'accessories' && !selectedGear[cat.key]) && (
+        <Text style={{ color: theme.secondaryText, marginBottom: 8 }}>
+          Partial setup. You can still add {SETUP_CATEGORIES.filter(cat => cat.key !== 'accessories' && !selectedGear[cat.key]).map(cat => cat.name).join(', ')}.
+        </Text>
+      )}
       {/* Budget Progress */}
       {maxBudget < Infinity && (
         <View style={styles.budgetProgress}>
@@ -896,7 +877,7 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
               ]}
             />
           </View>
-          <Text style={[styles.budgetProgressText, { color: theme.textSecondary }]}>
+          <Text style={[styles.budgetProgressText, { color: theme.secondaryText }]}>
             ${totalUsd.toLocaleString()} / ${maxBudget.toLocaleString()} ({Math.round(budgetUsed)}%)
           </Text>
         </View>
@@ -912,7 +893,7 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
             <View key={cat.key} style={[styles.summaryItem, { borderColor: theme.border }]}>
               <Text style={styles.summaryItemEmoji}>{cat.emoji}</Text>
               <View style={styles.summaryItemInfo}>
-                <Text style={[styles.summaryItemCategory, { color: theme.textMuted }]}>
+                <Text style={[styles.summaryItemCategory, { color: theme.secondaryText }]}>
                   {cat.name}
                 </Text>
                 <Text style={[styles.summaryItemName, { color: theme.text }]} numberOfLines={1}>
@@ -942,7 +923,7 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
           <Text style={[styles.summaryTotalPrice, { color: colors.green[500] }]}>
             €{totalEur.toLocaleString()}
           </Text>
-          <Text style={[styles.summaryTotalPriceUsd, { color: theme.textSecondary }]}>
+          <Text style={[styles.summaryTotalPriceUsd, { color: theme.secondaryText }]}>
             ~${totalUsd.toLocaleString()} USD
           </Text>
         </View>
@@ -956,24 +937,24 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
           </Text>
           {similarDrummers.slice(0, 3).map((drummer, index) => (
             <View key={drummer.name} style={styles.proComparisonItem}>
-              <Text style={[styles.proComparisonRank, { color: theme.textMuted }]}>
+              <Text style={[styles.proComparisonRank, { color: theme.secondaryText }]}>
                 #{index + 1}
               </Text>
               <View style={styles.proComparisonInfo}>
                 <Text style={[styles.proComparisonName, { color: theme.text }]}>
                   {drummer.name}
                 </Text>
-                <Text style={[styles.proComparisonBand, { color: theme.textSecondary }]}>
+                <Text style={[styles.proComparisonBand, { color: theme.secondaryText }]}>
                   {drummer.band}
                 </Text>
               </View>
-              <View style={[styles.proComparisonBadge, { backgroundColor: colors.purple[500] }]}>
+              <View style={[styles.proComparisonBadge, { backgroundColor: colors.brand.primary }]}>
                 <Text style={styles.proComparisonPercent}>{drummer.percentage}%</Text>
               </View>
             </View>
           ))}
           {similarDrummers[0] && similarDrummers[0].percentage < 70 && (
-            <Text style={[styles.proComparisonHint, { color: theme.textMuted }]}>
+            <Text style={[styles.proComparisonHint, { color: theme.secondaryText }]}>
               💡 Add signature gear to increase your match!
             </Text>
           )}
@@ -1005,9 +986,19 @@ function SetupSummary({ selectedGear, preferences, drummers, theme, onRemove, on
 // COMPONENT: ShareModal
 // ==========================================
 
+function readSetups() {
+  const saved = JSON.parse(localStorage.getItem('metalforge_saved_setups') || '[]');
+  return Array.isArray(saved) ? saved : [];
+}
+
+function savedLinks() {
+  try {
+    return readSetups().filter(s => typeof s?.url === 'string' && s.url.startsWith('https://metalforge.io/tools/setup-builder?'));
+  } catch { return []; }
+}
+
 function ShareModal({ visible, onClose, shareUrl, preferences, selectedGear, theme }) {
-  const [email, setEmail] = useState('');
-  const [saved, setSaved] = useState(false);
+  const [saveMessage, setSaveMessage] = useState('');
   const [copied, setCopied] = useState(false);
   const { totalUsd } = calculateTotalCost(selectedGear);
   const genreLabel = GENRE_OPTIONS.find(g => g.id === preferences.genre)?.name || 'Metal';
@@ -1030,27 +1021,17 @@ function ShareModal({ visible, onClose, shareUrl, preferences, selectedGear, the
   };
   
   const handleSaveSetup = () => {
-    if (email) {
-      // In production, this would call an API to save the setup
-      trackSetupBuilderEvent('save_setup', { has_email: true });
-      setSaved(true);
-      // Store in localStorage for now
-      if (Platform.OS === 'web') {
-        const savedSetups = JSON.parse(localStorage.getItem('metalforge_saved_setups') || '[]');
-        savedSetups.push({
-          email,
-          url: shareUrl,
-          preferences,
-          gear: Object.fromEntries(
-            Object.entries(selectedGear).map(([k, v]) => [k, v?.id])
-          ),
-          createdAt: new Date().toISOString(),
-        });
-        localStorage.setItem('metalforge_saved_setups', JSON.stringify(savedSetups));
-      }
+    try {
+      const current = readSetups().filter(item => item.url !== shareUrl);
+      const entry = {url: shareUrl, preferences, createdAt: new Date().toISOString()};
+      localStorage.setItem('metalforge_saved_setups', JSON.stringify([entry,...current]));
+      setSaveMessage('Saved on this device. Open the setup builder again to find it.');
+      trackSetupBuilderEvent('save_setup', { method:'device' });
+    } catch {
+      setSaveMessage('Browser storage is unavailable. Copy the link to save your setup.');
     }
   };
-  
+
   return (
     <Modal
       visible={visible}
@@ -1070,7 +1051,7 @@ function ShareModal({ visible, onClose, shareUrl, preferences, selectedGear, the
           
           {/* URL Copy */}
           <View style={[styles.shareUrlContainer, { backgroundColor: theme.background }]}>
-            <Text style={[styles.shareUrl, { color: theme.textSecondary }]} numberOfLines={1}>
+            <Text style={[styles.shareUrl, { color: theme.secondaryText }]} numberOfLines={1}>
               {shareUrl}
             </Text>
             <TouchableOpacity style={styles.copyButton} onPress={handleCopy}>
@@ -1088,42 +1069,11 @@ function ShareModal({ visible, onClose, shareUrl, preferences, selectedGear, the
             </TouchableOpacity>
           </View>
           
-          {/* Save Setup */}
           <View style={styles.saveSetupSection}>
-            <Text style={[styles.saveSetupTitle, { color: theme.text }]}>
-              💾 Save Your Setup
-            </Text>
-            <Text style={[styles.saveSetupDesc, { color: theme.textSecondary }]}>
-              Enter your email to save this setup and get notified of price drops!
-            </Text>
-            {!saved ? (
-              <View style={styles.saveSetupForm}>
-                <TextInput
-                  style={[styles.emailInput, { 
-                    backgroundColor: theme.background,
-                    color: theme.text,
-                    borderColor: theme.border,
-                  }]}
-                  placeholder="your@email.com"
-                  placeholderTextColor={theme.textMuted}
-                  value={email}
-                  onChangeText={setEmail}
-                  keyboardType="email-address"
-                  autoCapitalize="none"
-                />
-                <TouchableOpacity
-                  style={[styles.saveButton, !email && styles.saveButtonDisabled]}
-                  onPress={handleSaveSetup}
-                  disabled={!email}
-                >
-                  <Text style={styles.saveButtonText}>Save</Text>
-                </TouchableOpacity>
-              </View>
-            ) : (
-              <View style={styles.savedMessage}>
-                <Text style={styles.savedMessageText}>✅ Setup saved! Check your email.</Text>
-              </View>
-            )}
+            <TouchableOpacity accessibilityRole="button" style={styles.saveButton} onPress={handleSaveSetup}>
+              <Text style={styles.saveButtonText}>Save on this device</Text>
+            </TouchableOpacity>
+            <Text accessibilityLiveRegion="polite" style={{color:theme.secondaryText,marginTop:8}}>{saveMessage}</Text>
           </View>
         </View>
       </View>
@@ -1140,58 +1090,23 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
   const isDesktop = width >= 1024;
   const isMobile = width < 640;
   
-  // Wizard state
-  const [currentStep, setCurrentStep] = useState('budget');
-  const [completedSteps, setCompletedSteps] = useState(new Set());
-  
-  // User preferences
-  const [preferences, setPreferences] = useState({
-    budget: null,
-    genre: null,
-    skill: null,
-    priority: null,
-  });
-  
-  // Selected gear
-  const [selectedGear, setSelectedGear] = useState({});
-  
-  // UI state
-  const [activeCategory, setActiveCategory] = useState('drums');
+  // Restore a shared kit before the URL-writing effect can replace its query.
+  const [initial] = useState(() => getSetupFromURL() || { selected: {} });
+  const [preferences, setPreferences] = useState(() =>
+    Object.fromEntries(WIZARD_STEPS.map(({ id }) => [id, initial[id] || null])));
+  const [completedSteps, setCompletedSteps] = useState(() =>
+    new Set(Object.keys(preferences).filter(key => preferences[key])));
+  const [currentStep, setCurrentStep] = useState(() =>
+    WIZARD_STEPS.find(step => !completedSteps.has(step.id))?.id || 'build');
+  const [selectedGear, setSelectedGear] = useState(initial.selected);
+  const [activeCategory, setActiveCategory] = useState(() => Object.keys(initial.selected)[0] || 'drums');
   const [showShareModal, setShowShareModal] = useState(false);
-  const [showWizard, setShowWizard] = useState(true);
-  
-  // Load from URL on mount
-  useEffect(() => {
-    const urlData = getSetupFromURL();
-    if (urlData) {
-      if (urlData.budget) {
-        setPreferences(prev => ({ ...prev, budget: urlData.budget }));
-        setCompletedSteps(prev => new Set([...prev, 'budget']));
-      }
-      if (urlData.genre) {
-        setPreferences(prev => ({ ...prev, genre: urlData.genre }));
-        setCompletedSteps(prev => new Set([...prev, 'genre']));
-      }
-      if (urlData.skill) {
-        setPreferences(prev => ({ ...prev, skill: urlData.skill }));
-        setCompletedSteps(prev => new Set([...prev, 'skill']));
-      }
-      if (urlData.priority) {
-        setPreferences(prev => ({ ...prev, priority: urlData.priority }));
-        setCompletedSteps(prev => new Set([...prev, 'priority']));
-      }
-      
-      // If all steps completed, skip wizard
-      if (urlData.budget && urlData.genre && urlData.skill && urlData.priority) {
-        setShowWizard(false);
-        setCurrentStep('build');
-      }
-    }
-    
-    updateSetupBuilderMeta();
-    trackSetupBuilderEvent('page_view');
-  }, []);
-  
+  const [showWizard, setShowWizard] = useState(() =>
+    !Object.keys(initial.selected).length && currentStep !== 'build');
+  const [saved] = useState(savedLinks);
+
+  useEffect(() => { trackSetupBuilderEvent('page_view'); }, []);
+
   // Update URL and meta when preferences change
   useEffect(() => {
     updateSetupURL(preferences, selectedGear);
@@ -1217,6 +1132,7 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
       // Auto-populate with recommended gear
       const recommended = getRecommendedGear({ ...preferences, [stepId]: value });
       setSelectedGear(recommended);
+      setActiveCategory(Object.keys(recommended)[0] || 'drums');
       trackSetupBuilderEvent('wizard_complete', preferences);
     }
   }, [preferences]);
@@ -1384,6 +1300,13 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
   // Render wizard
   const renderWizard = () => (
     <View style={[styles.wizardContainer, { backgroundColor: theme.background }]}>
+      {saved.length > 0 && Platform.OS === 'web' && <details style={{color:theme.text,marginBottom:24}}>
+        <summary style={{cursor:'pointer'}}>Saved on this device ({saved.length})</summary>
+        {saved.map((s,i) => <a key={i} style={{display:'block',color:theme.artistLink,padding:8}}
+          href={s.url.slice('https://metalforge.io'.length)}>
+          {GENRE_OPTIONS.find(g => g.id === s.preferences?.genre)?.name || 'Custom kit'} · {new Date(s.createdAt).toLocaleString()}
+        </a>)}
+      </details>}
       {/* Progress Steps */}
       <View style={styles.wizardProgress}>
         {WIZARD_STEPS.map((step, index) => (
@@ -1395,10 +1318,10 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
               onPress={() => setCurrentStep(step.id)}
               theme={theme}
             />
-            {index < WIZARD_STEPS.length - 1 && (
+            {!isMobile && index < WIZARD_STEPS.length - 1 && (
               <View style={[
                 styles.wizardConnector,
-                { backgroundColor: completedSteps.has(step.id) ? colors.purple[500] : theme.border }
+                { backgroundColor: completedSteps.has(step.id) ? colors.brand.primary : theme.border }
               ]} />
             )}
           </React.Fragment>
@@ -1422,7 +1345,7 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
           trackSetupBuilderEvent('wizard_skipped');
         }}
       >
-        <Text style={[styles.skipButtonText, { color: theme.textSecondary }]}>
+        <Text style={[styles.skipButtonText, { color: theme.secondaryText }]}>
           Skip wizard & build from scratch
         </Text>
       </TouchableOpacity>
@@ -1435,25 +1358,21 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
       {/* Left Panel - Gear Selection */}
       <View style={[styles.gearPanel, isDesktop && styles.gearPanelDesktop]}>
         {/* Category Tabs */}
-        <ScrollView 
-          horizontal 
-          showsHorizontalScrollIndicator={false}
-          style={styles.categoryTabs}
-        >
+        <View style={styles.categoryTabs}>
           {SETUP_CATEGORIES.map(cat => (
             <TouchableOpacity
               key={cat.key}
               style={[
                 styles.categoryTab,
                 activeCategory === cat.key && styles.categoryTabActive,
-                { borderColor: activeCategory === cat.key ? colors.purple[500] : theme.border }
+                { borderColor: activeCategory === cat.key ? colors.brand.primary : theme.border }
               ]}
               onPress={() => setActiveCategory(cat.key)}
             >
               <Text style={styles.categoryTabEmoji}>{cat.emoji}</Text>
               <Text style={[
                 styles.categoryTabName,
-                { color: activeCategory === cat.key ? colors.purple[500] : theme.text }
+                { color: activeCategory === cat.key ? colors.brand.primary : theme.text }
               ]}>
                 {cat.name}
               </Text>
@@ -1464,10 +1383,13 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
               )}
             </TouchableOpacity>
           ))}
-        </ScrollView>
-        
+        </View>
+
         {/* Gear Grid */}
-        <ScrollView style={styles.gearGrid}>
+        <ScrollView key={activeCategory} style={styles.gearGrid}>
+          {!filteredCatalog[activeCategory]?.length && <Text style={{color:theme.secondaryText}}>
+            No {SETUP_CATEGORIES.find(cat => cat.key === activeCategory)?.name.toLowerCase()} in this price range. Choose a different category or change your budget.
+          </Text>}
           <View style={[styles.gearGridInner, isDesktop && styles.gearGridInnerDesktop]}>
             {(filteredCatalog[activeCategory] || []).map(item => (
               <GearCard
@@ -1506,21 +1428,28 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
       contentContainerStyle={styles.contentContainer}
     >
       {/* Header */}
+      <TouchableOpacity onPress={onBack} accessibilityRole="button" style={[styles.backButton,{borderColor:theme.border,backgroundColor:theme.card}]}>
+        <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Tools</Text>
+      </TouchableOpacity>
       <View style={styles.header}>
-        <TouchableOpacity onPress={onBack} style={styles.backButton}>
-          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
-        </TouchableOpacity>
         <View style={styles.headerTitleContainer}>
           <Text style={[styles.headerTitle, { color: theme.text }]}>
-            🥁 Dream Setup Builder
+            Dream Setup Builder
           </Text>
-          <Text style={[styles.headerSubtitle, { color: theme.textSecondary }]}>
-            Build your perfect metal drum kit
+          <Text style={[styles.headerSubtitle, { color: theme.secondaryText }]}>
+            {showWizard ? 'Select a budget and style to start a kit.' :
+              `${Object.keys(selectedGear).length} items · $${calculateTotalCost(selectedGear).totalUsd.toLocaleString()} estimated`}
           </Text>
+          {!showWizard && <TouchableOpacity accessibilityRole="button" onPress={() => {
+            setShowWizard(true);
+            setCurrentStep('budget');
+          }}>
+            <Text style={{color:theme.artistLink, paddingVertical:6}}>Change preferences</Text>
+          </TouchableOpacity>}
         </View>
         {!showWizard && Object.keys(selectedGear).length > 0 && (
           <TouchableOpacity onPress={handleShare} style={styles.shareHeaderButton}>
-            <Text style={styles.shareHeaderButtonText}>🔗 Share</Text>
+            <Text style={styles.shareHeaderButtonText}>Share</Text>
           </TouchableOpacity>
         )}
       </View>
@@ -1529,14 +1458,14 @@ export default function DreamSetupBuilderPage({ theme, onBack, drummers, onSelec
       {showWizard ? renderWizard() : renderBuilder()}
       
       {/* Share Modal */}
-      <ShareModal
-        visible={showShareModal}
+      {showShareModal && <ShareModal
+        visible
         onClose={() => setShowShareModal(false)}
         shareUrl={generateShareableURL(preferences, selectedGear)}
         preferences={preferences}
         selectedGear={selectedGear}
         theme={theme}
-      />
+      />}
     </ScrollView>
   );
 }
@@ -1550,18 +1479,18 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   contentContainer: {
-    paddingBottom: spacing.xxl,
+    padding:16, paddingBottom:40, maxWidth:1180, alignSelf:"center",width:"100%",
   },
   
   // Header
   header: {
     flexDirection: 'row',
     alignItems: 'center',
-    padding: spacing.md,
+    marginVertical:20,
     gap: spacing.md,
   },
   backButton: {
-    padding: spacing.sm,
+    alignSelf:"flex-start",borderWidth:1,borderRadius:8,padding:12,
   },
   backButtonText: {
     fontSize: fontSize.md,
@@ -1579,7 +1508,7 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   shareHeaderButton: {
-    backgroundColor: colors.purple[500],
+    backgroundColor: colors.brand.primary,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderRadius: 8,
@@ -1592,8 +1521,8 @@ const styles = StyleSheet.create({
   
   // Wizard
   wizardContainer: {
-    padding: spacing.lg,
-    maxWidth: 800,
+    paddingVertical: 12,
+    maxWidth: 780,
     alignSelf: 'center',
     width: '100%',
   },
@@ -1608,14 +1537,14 @@ const styles = StyleSheet.create({
   wizardStep: {
     flexDirection: 'row',
     alignItems: 'center',
-    padding: spacing.sm,
-    paddingHorizontal: spacing.md,
+    paddingVertical: 9,
+    paddingHorizontal: 9,
     borderRadius: 20,
     borderWidth: 1,
     gap: spacing.xs,
   },
   wizardStepActive: {
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(220, 38, 38, 0.1)',
   },
   wizardStepCompleted: {
     backgroundColor: 'rgba(34, 197, 94, 0.1)',
@@ -1640,7 +1569,7 @@ const styles = StyleSheet.create({
     marginBottom: spacing.xl,
   },
   wizardQuestion: {
-    fontSize: fontSize.xxl,
+    fontSize: fontSize.xl,
     fontWeight: fontWeight.bold,
     textAlign: 'center',
     marginBottom: spacing.xl,
@@ -1654,8 +1583,8 @@ const styles = StyleSheet.create({
     gap: spacing.md,
   },
   optionCard: {
-    width: 150,
-    padding: spacing.lg,
+    width: '47%', maxWidth:242, minHeight:76, justifyContent:'center',
+    padding: 14,
     borderRadius: 12,
     borderWidth: 2,
     alignItems: 'center',
@@ -1692,7 +1621,7 @@ const styles = StyleSheet.create({
   
   // Builder
   builderContainer: {
-    padding: spacing.md,
+    paddingVertical: 12,
   },
   builderContainerDesktop: {
     flexDirection: 'row',
@@ -1704,7 +1633,7 @@ const styles = StyleSheet.create({
   
   // Gear Panel
   gearPanel: {
-    flex: 1,
+    minWidth: 0,
   },
   gearPanelDesktop: {
     flex: 2,
@@ -1712,6 +1641,7 @@ const styles = StyleSheet.create({
   
   // Category Tabs
   categoryTabs: {
+    flexDirection: 'row', flexWrap: 'wrap', rowGap: 8,
     marginBottom: spacing.md,
   },
   categoryTab: {
@@ -1725,7 +1655,7 @@ const styles = StyleSheet.create({
     gap: spacing.xs,
   },
   categoryTabActive: {
-    backgroundColor: 'rgba(139, 92, 246, 0.1)',
+    backgroundColor: 'rgba(220, 38, 38, 0.1)',
   },
   categoryTabEmoji: {
     fontSize: 14,
@@ -1750,7 +1680,7 @@ const styles = StyleSheet.create({
   
   // Gear Grid
   gearGrid: {
-    flex: 1,
+    maxHeight: 540,
   },
   gearGridInner: {
     flexDirection: 'row',
@@ -1763,16 +1693,12 @@ const styles = StyleSheet.create({
   
   // Gear Card
   gearCard: {
-    width: 280,
+    flexBasis: 262, flexGrow: 1, flexShrink: 1,
     borderRadius: 12,
     overflow: 'hidden',
   },
-  gearCardImage: {
-    width: '100%',
-    height: 120,
-    backgroundColor: '#f0f0f0',
-  },
   gearCardContent: {
+    flexGrow: 1,
     padding: spacing.md,
   },
   gearCardBrand: {
@@ -1809,11 +1735,11 @@ const styles = StyleSheet.create({
   },
   gearCardButton: {
     flex: 1,
-    paddingVertical: spacing.sm,
+    paddingVertical: 12,
     alignItems: 'center',
   },
   gearCardButtonAdd: {
-    backgroundColor: colors.green[500],
+    backgroundColor: colors.brand.primary,
   },
   gearCardButtonRemove: {
     backgroundColor: colors.red[500],
@@ -2026,7 +1952,7 @@ const styles = StyleSheet.create({
     fontSize: fontSize.sm,
   },
   copyButton: {
-    backgroundColor: colors.purple[500],
+    backgroundColor: colors.brand.primary,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
     borderRadius: 6,

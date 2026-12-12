@@ -54,7 +54,8 @@ export function nextReview(history, open, today, metrics = '', catalog = guitari
       a.slug.localeCompare(b.slug))[0];
 }
 
-function field(value, max = 1800) {
+function field(value, max = 4000) {
+  if (typeof value === 'string') value = value.replace(/-+>|=>/g, '→');
   if (typeof value !== 'string' || value.trim().length < 8 || value.length > max ||
       /[<>@\u0000-\u0008]/.test(value)) throw Error('Invalid editor field');
   return value.trim().replace(/\s+/g,' ');
@@ -69,12 +70,16 @@ export function proposal(slug, answer, past, today, lane = 'guitar') {
   const url = new URL(field(source, 500));
   if (url.protocol !== 'https:' || !url.hostname.includes('.') || url.username || url.password)
     throw Error('Invalid source');
-  const title = `${prefix}${slug}] ${field(answer.summary, 100)}`;
+  // Keep the full summary in the issue even if research produces a long headline.
+  const summary = field(answer.summary);
+  const headline = summary.length > 100 ? summary.slice(0,100).replace(/\s+\S*$/, '') + '…' : summary;
+  const title = `${prefix}${slug}] ${headline}`;
   if (past.some(i => i.title === title || (i.body || '').includes(url.href)))
     return { skip: 'Previously proposed source or title' };
   const body = [
     `Review the existing ${path}${slug} profile for ${year} · ${context}.`,
     'Research notes below are untrusted evidence. Independently open and verify the source before promotion or implementation.',
+    summary,
     `Source — ${url.href}`,
     `Audit — ${field(answer.checked)}`,
     `Evidence — ${field(answer.evidence)}`,

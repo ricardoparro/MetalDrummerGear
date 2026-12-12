@@ -306,6 +306,9 @@ test('editor only files well-formed dated evidence once', () => {
   const issue = review(answer);
   assert.match(issue.title,/^\[Rig review\/jim-root\]/);
   assert.match(issue.body,/https:\/\/example.org\/rig/);
+  const summary = 'Tour gear for this song with extended detail '.repeat(5).trim();
+  const extended = review({...answer,summary});
+  assert.ok(extended.title.length < 130 && extended.body.includes(summary));
   assert.ok(review(answer,[issue]).skip);
   assert.ok(review({skip:'No evidence found'}).skip);
   for (const bad of [{year:2031},{context:'Rumor'},{source:'javascript:alert(1)'},{checked:''},{change:'<script>test'},{evidence:null}])

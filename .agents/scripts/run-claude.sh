@@ -64,6 +64,10 @@ CLAUDE_MODEL="${CLAUDE_MODEL:-}"
 MODEL_ARGS=()
 [ -n "$CLAUDE_MODEL" ] && MODEL_ARGS=(--model "$CLAUDE_MODEL")
 
+if [[ "${1:-}" == "--web-only" ]]; then
+  MODEL_ARGS+=(--strict-mcp-config --tools WebSearch WebFetch --max-turns 24)
+fi
+
 if [ -z "$PRIMARY" ] && [ -z "$BACKUP" ]; then
   echo "[run-claude] No CLAUDE_CODE_OAUTH_TOKEN or CLAUDE_CODE_OAUTH_TOKEN_2 set." >&2
   exit 1

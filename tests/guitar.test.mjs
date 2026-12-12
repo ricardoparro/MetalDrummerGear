@@ -10,6 +10,8 @@ import instruments from '../packages/frontend/instruments.cjs';
 import homeLinks from '../packages/frontend/home-links.cjs';
 import gaLoader from '../packages/frontend/scripts/ga-loader.cjs';
 import reports from '../.agents/scripts/instrument-metrics.cjs';
+import { rigs } from '../lib/guitar/rigs.js';
+import { drumCatalog, nextReview, proposal } from '../.agents/scripts/rig-editor.mjs';
 import { guitarBrief } from '../.agents/scripts/guitar-brief.mjs';
 
 register('../scripts/_ext-resolve-hook.mjs', import.meta.url);
@@ -241,4 +243,97 @@ test('Telegram includes the guitar week, comparisons and both entrance counts wi
   const unavailable = render(null,null);
   assert.ok(unavailable.includes('GA4 unavailable'));
   assert.ok(unavailable.includes('Search Console unavailable'));
+});
+
+test('every profile documents real use by year with source links, gear and matching structured data', () => {
+  assert.deepEqual(Object.keys(rigs).sort(), guitarists.map(g => g.slug).sort());
+  for (const g of guitarists) {
+    const html = renderGuitar(g);
+    const entries = rigs[g.slug];
+    const page = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph'][1];
+    assert.equal(page.dateModified, g.dateModified);
+    assert.deepEqual(page.citation, [...new Set([g.source, ...entries.map(r => r.url)])]);
+    const keys = new Set(entries.flatMap(r => Object.keys(r.gear)));
+    assert.ok(keys.has('Guitars') && ['Pedals','Amps','Modeling','Rack'].some(k => keys.has(k)), g.slug);
+    let year = 1900;
+    const seen = new Set();
+    for (const r of entries) {
+      assert.ok(Number.isInteger(r.year) && r.year >= year && r.year <= +g.dateModified.slice(0,4));
+      year = r.year;
+      assert.ok(['Live','Studio','Interview'].includes(r.context));
+      assert.ok(r.title.trim() && r.ref.trim() && r.note.trim().length > 45);
+      assert.ok(Object.entries(r.gear).length && Object.entries(r.gear).every(([k,v]) => k.trim() && v.trim()));
+      assert.equal(new URL(r.url).protocol,'https:');
+      assert.notEqual(r.url,g.source);
+      const key = [year,r.context,r.title].join('/');
+      assert.ok(!seen.has(key));
+      seen.add(key);
+      assert.ok(html.includes('href="' + r.url.replaceAll('&','&amp;') + '"'));
+      assert.equal(html.split('id="rig-' + year + '"').length,2);
+      assert.equal(html.split('href="#rig-' + year + '"').length,2);
+    }
+  }
+  const james = rigs['james-hetfield'];
+  assert.ok(james.some(r => r.year === 2023 && r.context === 'Live'));
+  assert.ok(james.some(r => r.year === 2023 && r.context === 'Studio' && r.gear.Pedals.includes('Klon')));
+  assert.match(renderGuitar(), /data-keywords="[^"]*Gibson Explorer[^"]*Klon Centaur/);
+});
+
+test('editor rotates including fruitless checks, honors holds and does not compete with growth', () => {
+  const today = '2026-12-12';
+  const catalog = guitarists.slice(0,5).map(g => ({...g,dateModified:today}));
+  const pick = (history, issues=[], date=today) => nextReview(history, issues, date, '', catalog)?.slug;
+  const first = pick({});
+  assert.ok(first);
+  assert.equal(pick({},[{title:'[Rig review/other] on hold'}]),undefined);
+  assert.equal(pick({},[{title:'[Guitar/new-artist] new profile'}]),first);
+  assert.notEqual(pick({},[{title:'[Guitar/' + first + '-intent] pending'}]),first);
+  const state = { [first]: { date:today, outcome:'No new evidence' } };
+  assert.equal(pick(state), undefined);
+  for (let day=13;day<17;day++) {
+    const date = '2026-12-' + day;
+    const slug = pick(state,[],date);
+    assert.ok(slug && !state[slug]);
+    state[slug] = { date };
+  }
+  assert.equal(pick(state,[],'2026-12-18'),first);
+});
+
+test('editor only files well-formed dated evidence once', () => {
+  const answer = {year:2023,context:'Live',summary:'Tour gear for this song',checked:'Existing studio entry checked',
+    evidence:'Artist interview with guitar tech', change:'Add the documented stage guitar', source:'https://example.org/rig'};
+  const review = (data, issues=[]) => proposal('jim-root',data,issues,'2026-12-12');
+  const issue = review(answer);
+  assert.match(issue.title,/^\[Rig review\/jim-root\]/);
+  assert.match(issue.body,/https:\/\/example.org\/rig/);
+  assert.ok(review(answer,[issue]).skip);
+  assert.ok(review({skip:'No evidence found'}).skip);
+  for (const bad of [{year:2031},{context:'Rumor'},{source:'javascript:alert(1)'},{checked:''},{change:'<script>test'},{evidence:null}])
+    assert.throws(() => review({...answer,...bad}));
+});
+
+test('drum editor covers every drummer, prioritizes inconsistencies, skips held artists and rotates independently', () => {
+  assert.equal(drumCatalog.length,drummers.length);
+  assert.equal(new Set(drumCatalog.map(d => d.slug)).size,drummers.length);
+  for (const d of drumCatalog) {
+    assert.ok(xml.includes('<loc>https://metalforge.io/drummer/' + d.slug + '</loc>'),d.slug);
+    assert.ok(d.eras.length && d.gear,d.slug);
+    for(const era of d.eras) for(const ref of era.evidence || []) {
+      assert.equal(new URL(ref.url).protocol,'https:');
+      assert.ok(ref.label.trim());
+    }
+  }
+  const today = '2026-12-12';
+  const drift = ['MISMATCH  lars-ulrich  hardware  example'];
+  const pick = (open=[],state={}) => nextReview(state,open,today,'',drumCatalog,'drums',drift)?.slug;
+  assert.equal(pick([{title:'[Rig review/jim-root] test'}]),'lars-ulrich');
+  assert.equal(pick([{title:'[Drum review/other] on hold'}]),undefined);
+  assert.notEqual(pick([{title:'Lars Ulrich needs human verification'}]),'lars-ulrich');
+  assert.notEqual(pick([],{'lars-ulrich':{date:'2026-12-11'}}),'lars-ulrich');
+  assert.equal(pick([],{'lars-ulrich':{date:today}}),undefined);
+  const issue = proposal('lars-ulrich',{year:2023,context:'Live',summary:'Verified pedal change',checked:'Read the interview',
+    evidence:'The drum tech described the change', change:'Update the tour pedal model', source:'https://example.org/kit'},[],today,'drums');
+  assert.match(issue.title,/^\[Drum review\/lars-ulrich\]/);
+  assert.match(issue.body,/\/drummer\/lars-ulrich/);
+  assert.doesNotMatch(issue.body,/guitar/);
 });

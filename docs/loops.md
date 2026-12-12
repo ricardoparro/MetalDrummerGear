@@ -66,6 +66,17 @@ or property is needed. The sitewide reports continue to cover the full drum arch
   The CEO reviews within the normal backlog cap. A promoted issue goes through
   the normal Roadie branch, PR, test and release path. The guitar exception
   covers one catalog entry. All other page freezes and newsletter rules stand.
+- New profiles must also document actual use in `lib/guitar/rigs.js`.
+  Gear History Editor runs at 09:35 UTC daily on main, with separate jobs
+  for one drummer and one guitarist. It rotates by oldest
+  review or profile date, then consistency flags, timeline depth, missing gear and GA4/GSC signals.
+  It records the last result per slug in `.agents/seo/rig-reviews.json` and
+  `.agents/seo/drum-reviews.json` even
+  when nothing warrants an edit. Research is limited to web tools. One open
+  `[Rig review/slug]` and one `[Drum review/slug]` at a time, independently of growth, within the overall
+  bank cap. Holds block further proposals in their own slot. CEO verifies evidence and Roadie
+  implements the approved revision through the usual PR and release checks.
+  The watchdog monitors the schedule. Manual runs use the same limits.
 - Profiles in `lib/guitar/catalog.js` automatically appear on the hub, comparison,
   sitemap and their own server-rendered pages. Check source, variant, canonical
   and `dateModified` on each edit. Run `node --test tests/guitar.test.mjs`.

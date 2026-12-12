@@ -2420,7 +2420,7 @@ const drummers = [
     country: 'UK',
     image: '/images/drummers/nicko-mcbrain.webp',
     bio: 'Nicko McBrain (born Michael Henry McBrain in 1952) is an English drummer best known as the longtime drummer of Iron Maiden since 1982. With his distinctive galloping style, intricate hi-hat work, and powerful single bass drum technique, Nicko has been instrumental in defining Iron Maiden\'s signature sound. He retired from touring in December 2024 following a 2023 stroke but remains an official/studio member; Simon Dawson has served as touring drummer since 2025. Before joining Maiden, he played with Trust and Pat Travers Band. His drumming on classic albums like "Powerslave," "Somewhere in Time," and "Seventh Son of a Seventh Son" showcases his ability to combine speed, precision, and musicality. Notable for refusing to use a double bass pedal, Nicko achieves remarkable speed with a single pedal technique.',
-    kitOverview: 'Nicko McBrain plays a British Drum Co. kit — the setup he has refined into one of heavy metal\'s most recognizable drum sets, powering Iron Maiden\'s galloping rhythms across four decades of the band\'s touring history. The cornerstone of the Nicko McBrain drum set is his Sonor Nicko McBrain Signature snare (14×6.5"), delivering the warm, authoritative crack that drives Iron Maiden\'s twin-guitar arrangements with the presence needed for the band\'s massive live productions.\n\nPaiste 2002 and Signature Series cymbals define the tonal character of the Nicko McBrain drum kit: 14" Sound Edge Hi-Hats for the precisely articulated patterns central to Iron Maiden\'s gallop rhythm; 16" and 18" Power Crashes for explosive accents; a 22" Power Ride for rhythmic clarity across marathon live sets; and a 20" China for aggressive punctuation on section transitions. Vic Firth Nicko McBrain Signature sticks and Remo Emperor drumheads complete the rig. What defines the Nicko McBrain drum set above all else is its single bass drum pedal — no double bass, no second kick drum. His legendary single-pedal technique, proven on landmark albums including Piece of Mind (1983), Powerslave (1984), and Somewhere in Time (1986), achieves the galloping power most metal drummers require double-bass setups to match.',
+    kitOverview: 'Nicko McBrain’s 2023 Iron Maiden touring kit paired a British Drum Co. Icarus with a black Talisman snare. Eight rack toms and an 18-inch floor tom gave him nine pitches to work with before he reached the single 24-inch bass drum. A DW 9000 single pedal handled the kick.\n\nFor The Future Past tour he used Code drumheads, including custom snare and tom heads. His Paiste setup included a 22-inch Powerslave ride, 15-inch hi-hats, a 13-inch Heavy Bell and a 22-inch Heavy China. The aged finish on the cymbals echoed the copper finish of the kit hardware.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Nicko_McBrain',
       'https://www.instagram.com/nicaboricua/',
@@ -2428,14 +2428,14 @@ const drummers = [
       'https://www.allmusic.com/artist/nicko-mcbrain-mn0000850059'
     ],
     gear: {
-      drums: 'British Drum Co.',
-      snare: 'Sonor Nicko McBrain Signature 14x6.5"',
-      cymbals: 'Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)',
-      hardware: 'DW 5000 Series Single Pedal',
-      sticks: 'Vic Firth Nicko McBrain Signature',
-      heads: 'Remo Emperor',
+      drums: 'British Drum Co. Icarus (2023 tour)',
+      snare: 'British Drum Co. Talisman',
+      cymbals: 'Paiste Signature, RUDE and 602 with 22″ Powerslave ride',
+      hardware: 'DW 9000 single pedal and two-leg hi-hat stand',
+      sticks: 'Vic Firth Nicko McBrain Boomer',
+      heads: 'Code drumheads',
       verified: true,
-      sources: ['https://www.britishdrumco.com/artists/nicko-mcbrain', 'https://www.paiste.com/en/musicians/nicko-mcbrain']
+      sources: ['https://www.drummingnewsnetwork.com/drumming-news-network-takes-a-closer-look-at-nicko-mcbrains-set-for-iron-maidens-2023-the-future-past-tour/', 'https://drummersreview.com/news/code-drum-heads-sign-nicko-mcbrain/', 'https://www.britishdrumco.com/artists/nicko-mcbrain', 'https://www.paiste.com/en/musicians/nicko-mcbrain']
     },
     photos: [
       '/images/drummers/nicko-mcbrain.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/a/a9/Nicko_McBrain_2.jpg
@@ -2444,7 +2444,7 @@ const drummers = [
       { name: 'British Drum Co.', url: 'https://www.britishdrumco.com/artists/nicko-mcbrain' },
       { name: 'Paiste Cymbals', url: 'https://www.paiste.com' },
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
-      { name: 'Remo Drumheads', url: 'https://remo.com' }
+      { name: 'Code Drum Heads', url: 'https://www.codedrumheads.co.uk/' }
     ],
     videos: [
       { title: 'The Trooper - Drum Cam (En Vivo 2012)', youtubeId: 'X4bgXH3sJ2Q', year: 2012 },

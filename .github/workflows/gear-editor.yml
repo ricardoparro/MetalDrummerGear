@@ -1,0 +1,48 @@
+name: Gear History Editor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 9 * * *'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: gear-history-editor
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        instrument: [drums, guitar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Review one existing profile
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_OAUTH_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+        run: node .agents/scripts/rig-editor.mjs ${{ matrix.instrument }}
+      - name: Save review rotation
+        run: |
+          git add .agents/seo/rig-reviews.json .agents/seo/drum-reviews.json
+          if ! git diff --cached --quiet; then
+            git config user.name "Ricardo Parro"
+            git config user.email "ricardo.parro@gmail.com"
+            git commit -m "gear: record ${{ matrix.instrument }} review [skip ci]"
+            bash .agents/scripts/push-agent-state.sh
+          fi

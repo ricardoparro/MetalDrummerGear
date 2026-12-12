@@ -78,9 +78,9 @@ export function guitarBrief(ga, gsc, issues, now = Date.now(), catalog = guitari
   const alternatives = next.filter(candidate => candidate !== lead).slice(0, 4)
     .map(([key, artist, brand]) => `[Guitar/${key}] ${artist} via ${brand}`).join(', ');
   const fallback = alternatives
-    ? ` If the model or licensed photo cannot be verified, try in order: ${alternatives}. Use only the chosen artist’s prefix. File at most one issue.`
+    ? ` If the model, rig or licensed photo cannot be verified, try in order: ${alternatives}. Use only the chosen artist’s prefix. File at most one issue.`
     : '';
-  return propose(slug, `${requested ? 'GSC name match' : 'Editorial seed'} • research ${name} via ${maker}${source ? ' (' + source + ')' : ''} for one /guitar/${slug} profile. Verify the exact signature model and specs independently before filing.${fallback}`);
+  return propose(slug, `${requested ? 'GSC name match' : 'Editorial seed'} • research ${name} via ${maker}${source ? ' (' + source + ')' : ''} for one /guitar/${slug} profile. Verify the exact signature model and specs independently. Include a dated rig with actual guitar use and amp, pedal or processor evidence from an interview or session source before filing.${fallback}`);
 }
 
 export function prepareBrief(ga, gsc) {

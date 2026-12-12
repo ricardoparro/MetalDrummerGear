@@ -1668,8 +1668,8 @@ export const ENDORSEMENT_TIMELINE = {
       drums: { brand: 'British Drum Co.', since: '2019' },
       cymbals: { brand: 'Paiste', model: '2002 & Signature Series', since: '1980s' },
       sticks: { brand: 'Vic Firth', model: 'Nicko McBrain Signature SNM', since: '2000s' },
-      heads: { brand: 'Remo', since: '1984' },
-      hardware: { brand: 'DW', model: '5000 Series Single Pedal', since: '1984' },
+      heads: { brand: 'Code', since: '2023' },
+      hardware: { brand: 'DW', model: '9000 single pedal (2023 tour)' },
     },
     timeline: [
       {
@@ -1686,7 +1686,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.HARDWARE,
         from: null,
         to: 'DW',
-        notes: 'Adopted a DW 5000 single pedal, kept exclusively (no double bass) throughout his career',
+        notes: 'Used a DW 5000 single pedal in this period',
       },
       {
         year: 1985,
@@ -1710,7 +1710,16 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: 'Sonor',
         to: 'British Drum Co.',
-        notes: 'Became a British Drum Co. artist; continues to use his Sonor Nicko McBrain Signature 14"x6.5" snare within the BDC kit',
+        notes: 'Became a British Drum Co. artist and toured with a Talisman snare in 2023',
+      },
+      {
+        year: 2023,
+        changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
+        category: ENDORSEMENT_CATEGORIES.HEADS,
+        from: 'Remo',
+        to: 'Code',
+        notes: 'Code supplied custom snare and tom heads for The Future Past tour.',
+        source: 'https://drummersreview.com/news/code-drum-heads-sign-nicko-mcbrain/',
       },
     ],
   },

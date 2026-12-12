@@ -618,6 +618,14 @@ function EraSection({ era, theme, isMobile, isActive }) {
         </View>
       )}
 
+      {era.evidence?.filter(item => item.url.startsWith('https://')).map(({ label, url }) => (
+        <Text key={url} accessibilityRole="link" href={url}
+          onPress={Platform.OS === 'web' ? undefined : () => Linking.openURL(url)}
+          style={{ color: theme.primary, marginBottom: 12, textDecorationLine: 'underline' }}>
+          {label} ↗
+        </Text>
+      ))}
+
       {era.quote && (
         <View style={[styles.quoteSection, { backgroundColor: theme.background, borderLeftColor: theme.primary }]}>
           <Text style={[styles.quoteText, { color: theme.text }]}>

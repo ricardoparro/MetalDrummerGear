@@ -14107,7 +14107,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Iron Maiden',
     totalYearsActive: '1982-Present',
     profileImage: '/images/drummers/nicko-mcbrain.webp',
-    summary: 'The longest-serving drummer in Iron Maiden\'s history, Nicko McBrain has powered the band\'s galloping rhythms since 1982 using a single bass drum and pedal — never a double kick — through more than four decades of arena touring. His gear evolution runs from a 1984 Pearl DLX signing, through a 1985 switch to Yamaha Recording Custom that carried him from Somewhere in Time through The Final Frontier, into the Sonor SQ setup that carried Senjutsu (2021), and more recently onto British Drum Co. — his current drum brand, still paired with his longtime Sonor signature snare.',
+    summary: 'Follow Nicko McBrain’s Iron Maiden setups through four decades, from his 1980s kits to the British Drum Co. Icarus he took on The Future Past tour. The 2023 rig paired nine toms with a single bass drum.',
 
     eras: [
       {
@@ -14260,47 +14260,51 @@ export const DRUMMER_EVOLUTION = {
         years: '2010–Present',
         startYear: 2010,
         endYear: 2026,
-        description: 'McBrain\'s post-Yamaha gear transition began with Sonor, first the SQ1 series and then the SQ2, with Kevin Shirley\'s Guillaume Tell recording sessions for Senjutsu (recorded early 2019, released 2021) capturing the kit with unusual naturalness. Senjutsu — Iron Maiden\'s first UK #1 album since A Matter of Life and Death, an 81-minute double album recorded when McBrain was 67 — represents the culmination of a gear evolution that ran from Pearl and Yamaha into Sonor, with his three-rack-tom configuration (expanded from the two-rack Piece of Mind-era setup) giving him the melodic fill vocabulary the album\'s long-form tracks demand. In November 2019, after those Senjutsu sessions wrapped, McBrain moved his drums to British Drum Co. — his current brand — while keeping the Sonor Nicko McBrain Signature snare and Paiste cymbals that have defined his sound for decades. His Paiste cymbal voice and single bass drum pedal remain the two constants across every era of his career.',
+        description: 'The 2023 Future Past touring kit shows how McBrain built a wide range of pitches around a single kick. Eight rack toms ran from 6 to 16 inches, then an 18-inch floor tom took the line lower. These details cover the stage setup, separate from the earlier Senjutsu sessions.',
         albums: ['Senjutsu (2021)'],
-        tours: ['Legacy of the Beast Tour 2018–2023', 'The Future Past Tour 2023–2025'],
+        tours: ['The Future Past Tour (2023 setup)'],
+        evidence: [
+          { label: 'Drumming News Network · 2023 touring kit', url: 'https://www.drummingnewsnetwork.com/drumming-news-network-takes-a-closer-look-at-nicko-mcbrains-set-for-iron-maidens-2023-the-future-past-tour/' },
+          { label: 'Drummer’s Review · Code drumheads', url: 'https://drummersreview.com/news/code-drum-heads-sign-nicko-mcbrain/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'British Drum Co.',
-            details: 'Single bass drum, three rack toms, two floor toms in his standard touring configuration',
-            notes: 'Recorded Senjutsu (early 2019 sessions, released 2021) on Sonor\'s SQ1/SQ2 custom program, which Kevin Shirley\'s natural recording approach captured without heavy processing; McBrain moved his drums to British Drum Co. that November, his current brand, while keeping the three-rack-tom spread adopted in the 1990s.',
+            item: 'British Drum Co. Icarus',
+            details: 'Eight rack toms, 18×16 floor tom and 24×18 bass drum',
+            notes: 'The custom wrap carried the Eddie artwork across the toms and kick.',
             change: CHANGE_TYPES.SWITCH,
           },
           snare: {
-            item: 'Sonor Nicko McBrain Signature 14"x6.5"',
-            details: 'Current signature model',
-            notes: 'A new Sonor-built signature snare replacing the Premier Signia/signature models of the prior era.',
+            item: 'British Drum Co. Talisman',
+            details: 'Signature snare with a black finish',
+            notes: 'McBrain matched the finish to the tour kit.',
             change: CHANGE_TYPES.SIGNATURE,
           },
           cymbals: {
-            item: 'Paiste 2002 & Signature Series',
-            details: '14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China',
-            notes: 'Moved to Sound Edge hi-hats and a Power crash/ride pairing across the Sonor and British Drum Co. years, adding a 20" China for aggressive punctuation on section transitions.',
+            item: 'Paiste Signature, RUDE and 602',
+            details: '15″ hi-hats, 22″ Powerslave ride, 22″ Heavy China and 13″ 602 Heavy Bell',
+            notes: 'The cymbals had an aged finish to complement the copper hardware.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
-            item: 'Sonor single bass drum pedal',
-            details: 'One pedal, one bass drum — unchanged philosophy',
-            notes: 'Sonor heavy-duty hardware and a Roc-N-Soc Nitro Throne set high for single-bass leverage, but the core single-pedal approach never changed.',
+            item: 'DW 9000 single pedal',
+            details: 'DW 9000 two-leg hi-hat stand',
+            notes: 'McBrain used high spring tension with the beater resting at roughly 45 degrees.',
             change: null,
           },
           sticks: {
-            item: 'Vic Firth Nicko McBrain Signature SNM',
-            details: 'Continued signature model',
-            notes: 'No change from the previous era.',
+            item: 'Vic Firth Nicko McBrain Boomer',
+            details: 'A longer, heavier take on a 5B',
+            notes: 'The extra length adds reach across the arc of toms.',
             change: null,
           },
           heads: {
-            item: 'Remo Powerstroke 3 Clear / Ambassador Coated',
-            details: 'Consistent configuration',
-            notes: 'Same head configuration as the Yamaha Recording Custom era.',
-            change: null,
+            item: 'Code drumheads',
+            details: 'Custom snare and tom heads',
+            notes: 'Code supplied heads for the full touring kit in 2023.',
+            change: CHANGE_TYPES.SWITCH,
           },
         },
 
@@ -14311,17 +14315,10 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Moved to Sonor SQ1/SQ2 custom drums, ending 25 years on Yamaha Recording Custom',
-          'Senjutsu (2021) — UK #1 album, 81-minute double album recorded at age 67',
-          'Grammy nomination for "The Writing on the Wall" (Best Rock Performance, 2022)',
-          'More recently switched his drums to British Drum Co., his current brand, while keeping the Sonor signature snare',
-          'Single bass drum pedal remains unchanged — the defining constant of his entire career',
+          'The British Drum Co. Icarus kit carried a matching black Talisman snare.',
+          'McBrain switched to Code heads for the 2023 tour.',
+          'The DW 9000 drove a single 24-inch bass drum.',
         ],
-
-        quote: {
-          text: "Forty years, three drum brands, one pedal. The gear around it has to earn its place — but that one foot on that one pedal, that's the whole philosophy.",
-          source: 'DRUM! Magazine Interview, 2021',
-        },
 
         videos: [],
       },
@@ -14330,11 +14327,11 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Nicko McBrain use?',
-        a: 'Nicko McBrain currently plays a British Drum Co. kit with a Sonor Nicko McBrain Signature 14"x6.5" snare and Paiste 2002 & Signature Series cymbals. He recorded Senjutsu (sessions in early 2019, released 2021) on a Sonor SQ1/SQ2 kit before moving his drums to British Drum Co. in November 2019, and before that spent 25 years on a Yamaha Recording Custom kit (1985 through The Final Frontier in 2010), after an earlier Pearl DLX era that debuted on Powerslave in 1984.',
+        a: 'For the 2023 Future Past tour, McBrain used a British Drum Co. Icarus kit with a Talisman snare and Paiste cymbals.',
       },
       {
         q: 'Does Nicko McBrain use a double bass drum pedal?',
-        a: 'No — Nicko McBrain has used a single bass drum and single pedal throughout his entire 40-plus year career with Iron Maiden, from the DW 5000 single pedal he signed in 1984 to his current Sonor single pedal. He has never switched to a double bass or double pedal setup, achieving his galloping speed with one foot.',
+        a: 'McBrain used one DW 9000 pedal with a single 24-inch bass drum on the 2023 Future Past tour.',
       },
       {
         q: 'What drums did Nicko McBrain use on Powerslave?',
@@ -14346,7 +14343,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What cymbals does Nicko McBrain use?',
-        a: 'McBrain has been a Paiste artist for his entire Iron Maiden career, starting with the Paiste 2002 series in the 1980s (Piece of Mind, Powerslave) and moving to the Paiste Signature series from the late 1990s onward. His current setup mixes Paiste 2002 and Signature Series pieces: 14" Sound Edge hi-hats, 16" and 18" Power Crashes, a 22" Power Ride, and a 20" China.',
+        a: 'His 2023 tour setup included a 22-inch Paiste Powerslave ride, 15-inch hi-hats, a 13-inch 602 Heavy Bell and a 22-inch Signature Heavy China.',
       },
     ],
 

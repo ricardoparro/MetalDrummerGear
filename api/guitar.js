@@ -1,3 +1,4 @@
+import { rigs } from '../lib/guitar/rigs.js';
 import { portraits, portraitPath } from '../lib/guitar/portraits.js';
 import analytics from '../packages/frontend/scripts/ga-loader.cjs';
 import { guitarists, guitarMeta } from '../lib/guitar/catalog.js';
@@ -24,7 +25,8 @@ function portrait(g, large = false) {
 }
 
 function card(g) {
-  const keywords = [g.model, g.pickups, g.focus, g.lesson, g.strings + ' strings', g.scale + '″'].join(' ');
+  const history = rigs[g.slug].flatMap(r => [r.year, r.title, ...Object.values(r.gear)]);
+  const keywords = [...history, g.model, g.pickups, g.focus, g.lesson, g.strings + ' strings', g.scale + '″'].join(' ');
   return `<a class="card" href="${href(g)}" data-strings="${g.strings}" data-keywords="${escape(keywords)}">
     ${portrait(g)}
     <div><h2>${escape(g.name)}</h2>
@@ -51,13 +53,13 @@ function directory() {
   return `<section aria-label="Guitarists">
     <a class="back" href="/">← Back to Home</a>
     <h1><span aria-hidden="true">🎸</span> All Guitarists</h1>
-    <p>Browse ${artists.length} metal guitarists. Filter by genre or strings, or search for a player, band or pickup.</p>
+    <p>Browse ${artists.length} metal guitarists. Filter by genre or strings, or search for a player, band, guitar, amp or pedal.</p>
     <div class="filters" hidden>
       <label class="search"><span aria-hidden="true">🔍</span><input id="search" type="search" aria-label="Search guitarists, bands or gear" placeholder="Search guitarists, bands, gear…"></label>
       <button id="toggle-filters" aria-controls="controls" aria-expanded="false">Show Filters</button>
       <div class="controls" id="controls">
         <label>Sort <select id="sort"><option value="az">A–Z (Name)</option><option value="za">Z–A (Name)</option><option value="band">Band</option></select></label>
-        <label>Strings <select id="strings" aria-label="Filter by string count"><option value="">All</option>${strings.map(n => `<option value="${n}">${n} strings</option>`).join('')}</select></label>
+        <label>Signature strings <select id="strings" aria-label="Filter by string count"><option value="">All</option>${strings.map(n => `<option value="${n}">${n} strings</option>`).join('')}</select></label>
         <div class="chips" role="group" aria-label="Genre"><span>Genre</span>
           ${genres.map(genre => `<button type="button" aria-pressed="false">${escape(genre)}</button>`).join('')}
         </div>
@@ -75,6 +77,24 @@ function directory() {
     </div></section>${credits(artists)}`;
 }
 
+function rigHistory(g) {
+  const entries = rigs[g.slug];
+  const years = [...new Set(entries.map(r => r.year))];
+  return `<section class="history" aria-labelledby="rigs">
+    <h2 id="rigs">Rig history</h2>
+    <p>Selected setups by release, tour or interview year. Each source covers the gear listed for that moment.</p>
+    <div class="years">${years.map(y => `<a href="#rig-${y}">${y}</a>`).join('')}</div>
+    <ol>${entries.map((r, i) => `<li${r.year !== entries[i-1]?.year ? ` id="rig-${r.year}"` : ''}>
+      <div class="era"><time>${r.year}</time> · ${escape(r.context)}</div>
+      <h3>${escape(r.title)}</h3>
+      <p>${escape(r.note)}</p>
+      <dl>${Object.entries(r.gear).map(([label, gear]) =>
+        `<div><dt>${escape(label)}</dt><dd>${escape(gear)}</dd></div>`).join('')}</dl>
+      <a class="source" href="${escape(r.url)}">${escape(r.ref)} ↗</a>
+    </li>`).join('')}</ol>
+  </section>`;
+}
+
 function profile(g) {
   const others = artists.filter(other => other !== g).sort((a,b) =>
     Number(b.focus === g.focus) - Number(a.focus === g.focus)).slice(0,3);
@@ -83,18 +103,23 @@ function profile(g) {
     <div class="identity">
       ${portrait(g, true)}
       <div><h1>${escape(g.name)}</h1>
-        <strong>${escape(g.model)}</strong>
         <div class="band">${escape(g.band)}</div>
         <em>${escape(portraits[g.slug].genre)}</em>
+        <a class="model" href="#signature">${escape(g.model)} specs ↓</a>
       </div>
     </div>
-    <section class="panel"><h2>Quick facts about ${escape(g.name)}’s guitar</h2>
+    <div class="profile-grid">
+    ${rigHistory(g)}
+    <div class="reference">
+    <section class="panel" id="signature"><h2>Signature guitar</h2>
       <dl>${specs(g).map(([k,v]) => `<div><dt>${k}</dt><dd>${escape(v)}</dd></div>`).join('')}</dl>
+      <p>${escape(g.notes)}</p>
       <a href="${escape(g.source)}">Manufacturer specifications ↗</a></section>
-    <section class="panel"><h2>Signature guitar</h2><p>${escape(g.notes)}</p></section>
+
     <section class="panel"><h2>${escape(g.focus)} practice</h2>
       <h3>${escape(g.lesson)}</h3><p>${escape(g.practice)}</p>
       <a href="/bpm">Open the BPM tool →</a></section>
+    </div></div>
     </article>
     <section><h2>More guitarists</h2><div class="cards">${others.map(card).join('')}</div>
       <a href="/guitar#compare">Compare all guitars →</a>
@@ -108,7 +133,8 @@ export function renderGuitar(g) {
   const graph = [
     { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, path], i) =>
       ({ '@type': 'ListItem', position: i + 1, name, item: origin + path })) },
-    g ? { '@type': 'WebPage', name: title, description, url, citation: g.source,
+    g ? { '@type': 'WebPage', name: title, description, url, dateModified: g.dateModified,
+      citation: [...new Set([g.source, ...rigs[g.slug].map(r => r.url)])],
       about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', image: origin + portraitPath(g.slug) } }
       : { '@type': 'ItemList', name: title, url, itemListElement: artists.map((artist, i) =>
         ({ '@type': 'ListItem', position: i + 1, name: artist.name, url: origin + href(artist) })) },
@@ -116,7 +142,7 @@ export function renderGuitar(g) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escape(title)}</title><meta name="description" content="${escape(description)}">
-    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=2">
+    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=3">
     <meta property="og:url" content="${url}"><meta property="og:type" content="website">
     <meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}">
     <meta property="og:image" content="${image}">

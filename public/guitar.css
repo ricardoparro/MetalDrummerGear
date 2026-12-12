@@ -88,7 +88,7 @@ article .back { margin-bottom: 20px }
 .identity { margin-bottom: 20px }
 .identity .portrait { width: 120px; height: 120px; border-radius: 16px }
 .identity h1 { font-size: 24px }
-.identity strong { color: var(--muted); font-weight: 500 }
+.model { display: inline-block; font-size: 14px; margin-top: 6px }
 .identity .band { font-size: 18px; color: var(--link) }
 .identity em { color: var(--muted) }
 article + section, #compare, details, footer { margin-top: 28px }
@@ -106,7 +106,26 @@ details, footer { font-size: 14px; color: var(--muted) }
 details ul { padding-left: 18px; margin-bottom: 0 }
 details li { margin: 7px 0 }
 footer { padding: 20px 0; border-top: 1px solid var(--line) }
+.profile-grid { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(340px, 1fr); gap: 36px; overflow-wrap: anywhere }
+#signature, .history li { scroll-margin-top: 80px }
+.reference dl div { padding-inline: 0 }
+.reference { font-size: 15px }
+.history h2 { margin-bottom: 0 }
+.history p { max-width: 74ch; line-height: 1.55 }
+.years { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 24px }
+.years a { font-size: 14px; background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 20px; padding: 6px 13px }
+.years a:hover { border-color: var(--accent); text-decoration: none }
+.history ol { list-style: none; padding: 0; margin: 0 0 0 5px }
+.history li { position: relative; border-left: 1px solid var(--line); padding: 0 0 32px 22px }
+.history li:last-child { padding-bottom: 4px }
+.history li::before { content: ""; position: absolute; width: 11px; height: 11px; background: var(--accent); border-radius: 50%; left: -6px; top: 5px }
+.era { text-transform: uppercase; color: var(--accent); letter-spacing: 1px; font-size: 13px; font-weight: 700; margin-bottom: 5px }
+.history h3 { font-size: 21px }
+.history dl { font-size: 15px; margin-top: 10px }
+.history dl div { grid-template-columns: minmax(94px, 20%) 1fr; padding: 8px 0 }
+.source { font-size: 14px }
 @media (max-width: 920px) {
+  .profile-grid { grid-template-columns: minmax(0, 1fr); gap: 24px }
   nav { gap: 12px; flex-wrap: wrap; height: auto; min-height: 52px }
   .find { width: auto; border: 0; background: none; font-size: 17px }
   .find span { display: none }
@@ -132,6 +151,13 @@ footer { padding: 20px 0; border-top: 1px solid var(--line) }
   .identity { gap: 12px }
   .identity h1 { font-size: 22px }
   dl div { padding: 9px 0 }
+}
+@media (max-width: 480px) {
+  .years { gap: 5px }
+  .years a { padding-inline: 9px }
+  .history dl div { grid-template-columns: 1fr; gap: 2px }
+  .history dt { font-size: 13px }
+  .history li { padding-left: 16px }
 }
 @media (max-width: 375px) {
   nav { padding: 0 10px; gap: 5px }

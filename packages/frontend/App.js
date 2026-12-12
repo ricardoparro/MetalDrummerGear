@@ -1903,6 +1903,7 @@ function getCompareParamsFromURL() {
 function updateCompareURL(drummerIds) {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return;
   const params = new URLSearchParams();
+  if (new URLSearchParams(window.location.search).has('ci_test')) params.set('ci_test', 'true');
   drummerIds.forEach((id, index) => {
     if (id) params.set(`d${index + 1}`, id);
   });
@@ -9926,8 +9927,16 @@ function CompareView({ theme, onBack, drummers, onNavigateToCompare }) {
   const [comparedDrummers, setComparedDrummers] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  // Fetch drummer details when selection changes
+  // Gear search shares slugs, while the three-way comparison uses numeric IDs.
+  // Wait for the roster before converting a shared selection to API IDs.
   useEffect(() => {
+    if (selectedIds.some(id => id && !/^\d+$/.test(id))) {
+      if (drummers.length) {
+        setSelectedIds(selectedIds.map(id => !id || /^\d+$/.test(id) ? id :
+          drummers.find(d => toSlug(d.name) === id)?.id.toString() || null));
+      }
+      return;
+    }
     const fetchDrummers = async () => {
       const idsToFetch = selectedIds.filter(id => id !== null);
       if (idsToFetch.length === 0) {
@@ -9957,7 +9966,7 @@ function CompareView({ theme, onBack, drummers, onNavigateToCompare }) {
 
     fetchDrummers();
     updateCompareURL(selectedIds.filter(Boolean));
-  }, [selectedIds]);
+  }, [selectedIds, drummers]);
 
   const handleSelectDrummer = (index, id) => {
     const newIds = [...selectedIds];
@@ -16952,7 +16961,16 @@ function GearComparisonPage({ comparisonSlug, theme, onBack, onSelectDrummer, dr
   }
 
   const comparison = loadState.comparison;
-  
+
+  // /compare/<pair> also hosts gear articles. Existing editorial slugs take
+  // precedence, while drummer pairs use the same tool as /tools/compare.
+  if (!comparison && comparisonSlug.includes('-vs-')) {
+    return (
+      <Suspense fallback={<PageLoadingSkeleton theme={theme} />}>
+        <LazyGearComparisonToolPage theme={theme} drummers={drummers} onBack={onBack} onSelectDrummer={onSelectDrummer} />
+      </Suspense>
+    );
+  }
   if (!comparison) {
     return (
       <View style={[styles.detailContainer, { backgroundColor: theme.background }]}>
@@ -21286,9 +21304,10 @@ function isDrummersPage() {
 function isComparePage() {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return false;
   const pathname = window.location.pathname;
-  const hasQueryParams = window.location.search.includes('d1=') || window.location.search.includes('d2=');
-  // Only match /compare with drummer query params, not /compare/:slug
-  return (pathname === '/compare' || pathname === '/compare/') && hasQueryParams;
+  if (pathname !== '/compare' && pathname !== '/compare/') return false;
+  const ids = getCompareParamsFromURL();
+  // Slug pairs belong to the gear tool. Preserve numeric and three-way links.
+  return ids.length === 3 || ids.some(id => /^\d+$/.test(id));
 }
 
 // Check if we're on the quiz page based on URL (supports /quiz and /find-your-match)
@@ -25784,7 +25803,8 @@ function AppContent() {
   const [gearBrandSlug, setGearBrandSlug] = useState(() => getGearBrandSlugFromURL());
   
   // Gear Comparison Tool Page state (Issue #721) - /tools/compare
-  const [showGearComparisonTool, setShowGearComparisonTool] = useState(() => isGearComparisonToolPage());
+  const [showGearComparisonTool, setShowGearComparisonTool] = useState(() =>
+    isGearComparisonToolPage() && !isGearComparisonPage());
   
   // Tools Hub Page state (Issue #729) - /tools
   const [showToolsHub, setShowToolsHub] = useState(() => isToolsHubPage());
@@ -26874,6 +26894,7 @@ function AppContent() {
         setSelectedGear(null);
       } else if (isGearComparisonPage()) {
         // Gear comparison detail page (Issue #345)
+        setShowGearComparisonTool(false);
         const slug = getGearComparisonSlugFromURL();
         setShowGearComparison(true);
         setGearComparisonSlug(slug);

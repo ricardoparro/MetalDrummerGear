@@ -97,6 +97,15 @@ function driftReport() {
   return check.stdout.split('\n').filter(l => l.startsWith('MISMATCH'));
 }
 
+export function reviewInput(lane, target, history, past) {
+  const { catalog } = lanes[lane];
+  const { slug } = target;
+  return read('.agents/seo/' + lane + '-editor.md') + '\n' + read('.agents/seo/rig-editor.md') + '\n' + JSON.stringify({
+    target, artist: catalog.find(g => g.slug === slug), entries: lane === 'guitar' ? rigs[slug] : undefined,
+    previous: history[slug], priorIssues: past.slice(0,10).map(i => i.title),
+  });
+}
+
 function run(lane) {
   const { catalog, prefix, stateFile } = lanes[lane];
   const today = new Date().toISOString().slice(0,10);
@@ -112,10 +121,7 @@ function run(lane) {
     '--limit','100','--json','title,body,createdAt')).filter(i => i.title.startsWith(prefix + slug + ']'));
   if (past.some(i => i.createdAt.startsWith(today))) return console.log('Already filed today.');
   console.log('Reviewing', slug, 'with', target.years, 'documented years.');
-  const input = read('.agents/seo/' + lane + '-editor.md') + '\n' + read('.agents/seo/rig-editor.md') + '\n' + JSON.stringify({
-    target, artist: catalog.find(g => g.slug === slug), entries: lane === 'guitar' ? rigs[slug] : undefined,
-    previous: history[slug], priorIssues: past.slice(0,10).map(i => i.title),
-  });
+  const input = reviewInput(lane, target, history, past);
   // Only the deterministic parent can access GitHub. Start research outside the checkout.
   const { PATH, HOME, RUNNER_TEMP, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2 } = process.env;
   const raw = execFileSync('bash',[resolve('.agents/scripts/run-claude.sh'),'--web-only'], {

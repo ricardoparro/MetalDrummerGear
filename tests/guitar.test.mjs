@@ -11,7 +11,7 @@ import homeLinks from '../packages/frontend/home-links.cjs';
 import gaLoader from '../packages/frontend/scripts/ga-loader.cjs';
 import reports from '../.agents/scripts/instrument-metrics.cjs';
 import { rigs } from '../lib/guitar/rigs.js';
-import { drumCatalog, nextReview, proposal } from '../.agents/scripts/rig-editor.mjs';
+import { drumCatalog, nextReview, proposal, reviewInput } from '../.agents/scripts/rig-editor.mjs';
 import { guitarBrief } from '../.agents/scripts/guitar-brief.mjs';
 
 register('../scripts/_ext-resolve-hook.mjs', import.meta.url);
@@ -336,4 +336,15 @@ test('drum editor covers every drummer, prioritizes inconsistencies, skips held 
   assert.match(issue.title,/^\[Drum review\/lars-ulrich\]/);
   assert.match(issue.body,/\/drummer\/lars-ulrich/);
   assert.doesNotMatch(issue.body,/guitar/);
+});
+
+test('both scheduled jobs can assemble the real prompt and artist evidence', () => {
+  for (const [lane,catalog,expected] of [['drums',drumCatalog,/Review a drummer/],['guitar',guitarists,/Review a guitarist/]]) {
+    const target = nextReview({},[],'2026-12-12','',catalog,lane);
+    const input = reviewInput(lane,target,{},[]);
+    assert.match(input,expected);
+    const record = JSON.parse(input.split('\n').at(-1));
+    assert.equal(record.artist.slug,target.slug);
+    assert.ok((record.entries || record.artist.eras).length);
+  }
 });

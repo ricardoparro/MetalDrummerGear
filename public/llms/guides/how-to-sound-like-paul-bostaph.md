@@ -1,7 +1,7 @@
 # How to Sound Like Paul Bostaph — Slayer / Groove-Thrash Drum Guide
 
 **Drummer:** Paul Bostaph  
-**Band:** Slayer / Forbidden  
+**Band:** ex-Slayer / Testament  
 **Genre:** Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-paul-bostaph
 
@@ -92,4 +92,4 @@ A: Before joining Slayer in 1992, Bostaph established his reputation in the San 
 **Drummer profile:** [https://metalforge.io/drummer/paul-bostaph](https://metalforge.io/drummer/paul-bostaph)  
 **Related guides:** [Dave Lombardo](https://metalforge.io/llms/guides/how-to-sound-like-dave-lombardo.md) · [Gene Hoglan](https://metalforge.io/llms/guides/how-to-sound-like-gene-hoglan.md)
 
-*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-06-25*
+*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-12-12*

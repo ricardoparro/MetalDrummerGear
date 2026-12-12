@@ -1,15 +1,15 @@
 # How to Sound Like Jason Bittner — Shadows Fall / Overkill NWOAHM & Thrash Drumming Guide
 
 **Drummer:** Jason Bittner  
-**Band:** Shadows Fall / Overkill  
+**Band:** ex-Shadows Fall / Overkill  
 **Genre:** NWOAHM / Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-jason-bittner
 
 ## Overview
 
-Jason Bittner has spent over two decades proving that thrash-tempo velocity and metalcore groove aren't opposing skills — they're the same skill applied to different arrangements. As the drummer behind New England's Shadows Fall since 2001, Bittner helped architect the New Wave of American Heavy Metal (NWOAHM), a style that fused melodic metalcore songwriting with thrash-level technical drumming. His breakout performance on "The Light That Blinds" from the Grammy-nominated The War Within (2004) remains a masterclass in dynamic groove control, locking dense double-bass patterns beneath syncopated riffs without ever losing the pocket.
+Jason Bittner has spent over two decades proving that thrash-tempo velocity and metalcore groove aren't opposing skills — they're the same skill applied to different arrangements. As Shadows Fall's drummer from 2001 to 2015, Bittner helped architect the New Wave of American Heavy Metal (NWOAHM), a style that fused melodic metalcore songwriting with thrash-level technical drumming. His breakout performance on "The Light That Blinds" from the Grammy-nominated The War Within (2004) remains a masterclass in dynamic groove control, locking dense double-bass patterns beneath syncopated riffs without ever losing the pocket.
 
-In 2017, Bittner took on a second full-time chair, joining New Jersey thrash legends Overkill — one of the genre's most demanding and consistent drum seats. Rather than diluting his sound, holding both roles simultaneously sharpened it: Overkill's straight-ahead thrash velocity and Shadows Fall's polyrhythmic NWOAHM textures pull from the same technical foundation, executed with different dynamic intent.
+In 2017, Bittner took on a new full-time chair, joining New Jersey thrash legends Overkill — one of the genre's most demanding and consistent drum seats, where he remains today. The move drew on the same technical foundation that defined his Shadows Fall years: Overkill's straight-ahead thrash velocity and Shadows Fall's polyrhythmic NWOAHM textures both demand precise kick-to-riff locking, just executed with different dynamic intent.
 
 ## Kit Setup
 
@@ -36,7 +36,7 @@ Bittner tunes for attack and projection that stays articulate against dense, dow
 
 ## Technique Tips
 
-Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he plays syncopated double-bass patterns that leave room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill, he switches to sustained, high-velocity even-stroke double bass that drives thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.
+Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he played syncopated double-bass patterns that left room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill, he plays sustained, high-velocity even-stroke double bass that drives thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.
 
 **Signature patterns:**
 
@@ -72,10 +72,10 @@ Bittner's technique is built on dynamic control across two distinct vocabularies
 A: Jason Bittner plays a Mapex Saturn V kit with all-maple shells, a double 22" x 18" bass drum configuration, and a 14" x 6.5" Mapex Black Panther Brass snare. His cymbals are Zildjian K and A Custom series, and he uses a Mapex Falcon Double Pedal.
 
 **Q: How does Jason Bittner combine NWOAHM groove with thrash drumming?**  
-A: Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill, he plays sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking.
+A: Bittner shifted between two vocabularies depending on the band: in Shadows Fall, he played syncopated double-bass patterns with dynamic cymbal shaping that left room for melodic guitar lines; in Overkill, he plays sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking.
 
 **Q: What bands has Jason Bittner played in?**  
-A: Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017, where he remains the band's drummer today.
+A: Jason Bittner drummed for Shadows Fall from 2001 to 2015, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017, where he remains the band's drummer today.
 
 **Q: Is Jason Bittner's style good for beginners?**  
 A: Bittner's sustained double-bass endurance work and dynamic-shaping drills are approachable for intermediate players, while his syncopated NWOAHM riff-lock patterns and thrash-velocity double bass are advanced techniques worth building toward gradually.
@@ -87,4 +87,4 @@ A: Bittner's sustained double-bass endurance work and dynamic-shaping drills are
 **Related album article:** [Jason Bittner's Drum Kit & Gear Setup — Shadows Fall / Overkill](https://metalforge.io/articles/jason-bittner-drum-setup)  
 **Related guides:** [Charlie Benante](https://metalforge.io/llms/guides/how-to-sound-like-charlie-benante.md) · [Vinnie Paul](https://metalforge.io/llms/guides/how-to-sound-like-vinnie-paul.md) · [Alex Bent](https://metalforge.io/llms/guides/how-to-sound-like-alex-bent.md)
 
-*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-07-02*
+*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-12-12*

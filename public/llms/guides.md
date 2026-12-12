@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-01 · Source: https://metalforge.io
+> Last updated: 2026-12-12 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -13,7 +13,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Joey Jordison — Slipknot](https://metalforge.io/guides/how-to-sound-like-joey-jordison) · Nu-Metal / Alternative Metal
 - [Danny Carey — Tool](https://metalforge.io/guides/how-to-sound-like-danny-carey) · Progressive Metal / Art Metal
 - [Lars Ulrich — Metallica](https://metalforge.io/guides/how-to-sound-like-lars-ulrich) · Thrash Metal / Heavy Metal
-- [Dave Lombardo — Slayer](https://metalforge.io/guides/how-to-sound-like-dave-lombardo) · Thrash Metal
+- [Dave Lombardo — ex-Slayer](https://metalforge.io/guides/how-to-sound-like-dave-lombardo) · Thrash Metal
 - [Mario Duplantier — Gojira](https://metalforge.io/guides/how-to-sound-like-mario-duplantier) · Progressive Death Metal / Groove Metal
 - [Tomas Haake — Meshuggah](https://metalforge.io/guides/how-to-sound-like-tomas-haake) · Djent / Extreme Progressive Metal
 - [Gene Hoglan — Death / Testament / Strapping Young Lad](https://metalforge.io/guides/how-to-sound-like-gene-hoglan) · Death Metal / Thrash Metal
@@ -37,7 +37,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Mikkey Dee — Motörhead / Scorpions](https://metalforge.io/guides/how-to-sound-like-mikkey-dee) · Heavy Metal / Hard Rock
 - [Sean Reinert — Death / Cynic](https://metalforge.io/guides/how-to-sound-like-sean-reinert) · Technical Death Metal / Progressive Metal
 - [Daniel Erlandsson — Arch Enemy](https://metalforge.io/guides/how-to-sound-like-daniel-erlandsson) · Melodic Death Metal
-- [Paul Bostaph — Slayer](https://metalforge.io/guides/how-to-sound-like-paul-bostaph) · Thrash Metal
+- [Paul Bostaph — ex-Slayer / Testament](https://metalforge.io/guides/how-to-sound-like-paul-bostaph) · Thrash Metal
 - [Hannes Grossmann — Obscura / ex-Necrophagist](https://metalforge.io/guides/how-to-sound-like-hannes-grossmann) · Technical Death Metal
 - [Mike Portnoy — Dream Theater](https://metalforge.io/guides/how-to-sound-like-mike-portnoy) · Progressive Metal
 - [Shannon Larkin — Godsmack](https://metalforge.io/guides/how-to-sound-like-shannon-larkin) · Hard Rock / Alternative Metal
@@ -64,12 +64,12 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Art Cruz — Lamb of God](https://metalforge.io/guides/how-to-sound-like-art-cruz) · Groove Metal / Thrash Metal
 - [Alex Bent — Trivium](https://metalforge.io/guides/how-to-sound-like-alex-bent) · Modern Metal / Technical Death Metal
 - [Nick Augusto — Trivium](https://metalforge.io/guides/how-to-sound-like-nick-augusto) · Thrash Metal / Metalcore
-- [Jon Dette — Slayer / Testament](https://metalforge.io/guides/how-to-sound-like-jon-dette) · Thrash Metal
+- [Jon Dette — ex-Slayer](https://metalforge.io/guides/how-to-sound-like-jon-dette) · Thrash Metal
 - [Raymond Herrera — Fear Factory](https://metalforge.io/guides/how-to-sound-like-raymond-herrera) · Industrial Metal / Groove Metal
 - [Adrian Erlandsson — At the Gates / Paradise Lost](https://metalforge.io/guides/how-to-sound-like-adrian-erlandsson) · Melodic Death Metal
 - [Navene Koperweis — Entheos](https://metalforge.io/guides/how-to-sound-like-navene-koperweis) · Progressive Metal / Djent / Technical Death Metal
 - [Daray — Dimmu Borgir](https://metalforge.io/guides/how-to-sound-like-daray) · Symphonic Black Metal
-- [Jason Bittner — Shadows Fall / Overkill](https://metalforge.io/guides/how-to-sound-like-jason-bittner) · NWOAHM / Thrash Metal
+- [Jason Bittner — ex-Shadows Fall / Overkill](https://metalforge.io/guides/how-to-sound-like-jason-bittner) · NWOAHM / Thrash Metal
 - [Abe Cunningham — Deftones](https://metalforge.io/guides/how-to-sound-like-abe-cunningham) · Alternative Metal
 - [Ray Luzier — Korn](https://metalforge.io/guides/how-to-sound-like-ray-luzier) · Nu-Metal / Alternative Metal
 - [Arin Ilejay — Avenged Sevenfold](https://metalforge.io/guides/how-to-sound-like-arin-ilejay) · Heavy Metal
@@ -242,7 +242,7 @@ A: Lars uses triggers live for consistency, especially for the kick drums. Studi
 
 ---
 
-## How to Sound Like Dave Lombardo (Slayer)
+## How to Sound Like Dave Lombardo (ex-Slayer)
 
 **Genre:** Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-dave-lombardo](https://metalforge.io/guides/how-to-sound-like-dave-lombardo)
@@ -1487,7 +1487,7 @@ A: Daniel Erlandsson uses a Pearl Eliminator Double Bass Pedal — Pearl's direc
 
 ---
 
-## How to Sound Like Paul Bostaph (Slayer)
+## How to Sound Like Paul Bostaph (ex-Slayer / Testament)
 
 **Genre:** Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-paul-bostaph](https://metalforge.io/guides/how-to-sound-like-paul-bostaph)
@@ -2907,7 +2907,7 @@ A: Tune the kick for punch and attack, crank the snare high for maximum crack, a
 
 ---
 
-## How to Sound Like Jon Dette (Slayer / Testament)
+## How to Sound Like Jon Dette (ex-Slayer)
 
 **Genre:** Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-jon-dette](https://metalforge.io/guides/how-to-sound-like-jon-dette)
@@ -3164,12 +3164,12 @@ A: Daray's blast beats and double-kick endurance are advanced techniques, but hi
 
 ---
 
-## How to Sound Like Jason Bittner (Shadows Fall / Overkill)
+## How to Sound Like Jason Bittner (ex-Shadows Fall / Overkill)
 
 **Genre:** NWOAHM / Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-jason-bittner](https://metalforge.io/guides/how-to-sound-like-jason-bittner)
 
-Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Shadows Fall and Overkill drummer's polyrhythmic double-bass grooves, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.
+Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Overkill drummer's polyrhythmic double-bass grooves, built across his 1999-2015 run with Shadows Fall, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.
 
 ### Style Overview
 

@@ -1,4 +1,5 @@
 // A failed, missing or stale observation must never turn into a green check.
+const { hopperResult } = require('./merger-health.cjs');
 const HOUR = 3600000;
 const GOAL = '2027-01-11';
 const workflows = [
@@ -27,14 +28,19 @@ async function workflowHealth(get, now) {
   return Promise.all(workflows.map(async ([file, name, maxHours, candidate]) => {
     const row = { file, name, candidate, status: 'unknown', runner: candidate ? 'unknown' : '—' };
     try {
-      const result = await get(`actions/workflows/${file}.yml/runs?branch=main&status=completed&per_page=1`);
-      const run = result.workflow_runs[0];
-      if (!run || !Number.isSafeInteger(run.id) || !Number.isFinite(Date.parse(run.updated_at))) return row;
-      row.id = run.id;
+      const signal = file === 'pr-merger' ? await hopperResult(get, now) : null;
+      const run = signal || (await get(`actions/workflows/${file}.yml/runs?branch=main&status=completed&per_page=1`)).workflow_runs[0];
+      if (!run || (!signal && !Number.isSafeInteger(run.id)) || !Number.isFinite(Date.parse(run.updated_at))) return row;
+      if (signal) {
+        row.source = 'hopper';
+        row.runner = 'self-hosted';
+      } else {
+        row.id = run.id;
+      }
       row.at = run.updated_at;
       row.status = run.conclusion !== 'success' ? run.conclusion || 'unknown'
         : now - Date.parse(run.updated_at) > maxHours * HOUR ? 'stale' : 'ok';
-      if (candidate) row.runner = runnerType((await get(`actions/runs/${run.id}/jobs?per_page=100`)).jobs);
+      if (candidate && !signal) row.runner = runnerType((await get(`actions/runs/${run.id}/jobs?per_page=100`)).jobs);
     } catch { /* Leave unavailable fields explicit. */ }
     return row;
   }));
@@ -95,7 +101,7 @@ function overview(gh, metrics, guitars, observation, now) {
   const unknown = candidates.filter(r => !['GitHub','self-hosted'].includes(r.runner)).length;
   const repo = ['public','private'].includes(visibility) ? visibility : 'visibility unknown';
   const migration = `${moved}/${candidates.length} self-hosted${unknown ? ` · ${unknown} unconfirmed` : ''} · repo ${repo}`
-    + (moved === 0 && !unknown ? ' · private merge test passed 12 Dec 2026' : '');
+    + (runs.some(r => r.source === 'hopper') ? ' · PR merger on Hopper' : '');
   if (unknown || repo === 'visibility unknown') actions.push('Check migration tracking');
   const held = issue => issue.labels.some(l => ['hold','blocked','do-not-merge','wip','needs-human','human','human-founder'].includes(l.name));
   const heldCount = gh.openAiFix.filter(held).length;
@@ -141,7 +147,7 @@ function markdown(status, url) {
     '<details><summary>Latest completed jobs on main</summary>', '',
     '| Job | Result | Finished UTC | Pilot runner |', '|---|---|---|---|',
     ...s.runs.map(r => `| ${r.id ? `[${r.name}](${url}/actions/runs/${r.id})` : r.name} | ${r.status} | ${r.at?.slice(0,16).replace('T',' ') || '—'} | ${r.runner} |`),
-    '', 'The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The five migration counts use assigned runner labels on completed jobs.',
+    '', 'The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.',
     '', '</details>', '',
   ];
 }

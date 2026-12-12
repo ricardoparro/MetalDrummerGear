@@ -29,7 +29,7 @@ shape — output went to zero while the backlog was non-empty.
 | --- | --- | --- |
 | `roadie.yml` | 14 | Daytime-only; 14h covers the overnight gap so a quiet night never trips stale. |
 | `roadie-night-fleet.yml` | 24 | |
-| `pr-merger.yml` | 1 | ~15-min cron, generous threshold. |
+| PR merger | 1 | [Hopper](runner-pilot.md) reports via the `ops-pr-merger` label every scheduled pass. If `pr-merger.yml` is reactivated, monitoring uses its hosted runs. |
 | `ceo-agent.yml` | 3 | |
 | `seo-agent.yml` | 3 | |
 | `check-gsc-watched-queries.yml` (L1) | 168 | Weekly. |

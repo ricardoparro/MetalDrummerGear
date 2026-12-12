@@ -39,6 +39,7 @@
  */
 
 const https = require('https');
+const { hopperResult } = require('./merger-health.cjs');
 
 const REPO = process.env.REPO || process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
 const HEARTBEAT_DAY = process.env.WATCHDOG_HEARTBEAT_DAY || 'Mon';
@@ -260,6 +261,7 @@ function postToTelegram(text) {
  * founder wants to know when quota ran out — just never mistaken for a bug.
  */
 function evalWorkflowFailure(wf, run) {
+  if (run?.unverifiedMerger) return ['PR Merger — unable to verify the active workflow or the Hopper result'];
   if (!run) return [];
   if (run.status && run.status !== 'completed') return []; // still running — don't judge
   if (FAILED_CONCLUSIONS.has(run.conclusion)) {
@@ -497,6 +499,14 @@ function buildIssueBody(alerts, now = new Date()) {
 // Network-backed collectors (only run in the live path, not in --self-test).
 // ===========================================================================
 async function latestRun(wf) {
+  if (wf.file === 'pr-merger.yml') {
+    try {
+      const result = await hopperResult(path => ghRequest('GET', `/repos/${REPO}/${path}`));
+      if (result) return result;
+    } catch {
+      return { unverifiedMerger: true, status: 'unknown', created_at: new Date().toISOString() };
+    }
+  }
   try {
     const data = await ghRequest('GET',
       `/repos/${REPO}/actions/workflows/${wf.file}/runs?per_page=1`);
@@ -829,6 +839,7 @@ function selfTest() {
   const now = new Date('2026-06-28T12:00:00Z');
   const wf = { file: 'roadie.yml', name: 'Roadie', intervalH: 14 };
 
+  check('unverified merger alerts', evalWorkflowFailure({ name: 'PR Merger' }, { unverifiedMerger: true }).length, 1);
   // Fixture A: a failed workflow run → exactly 1 alert.
   const failedRun = { status: 'completed', conclusion: 'failure', created_at: now.toISOString() };
   check('failed workflow → 1 alert', evalWorkflowFailure(wf, failedRun).length, 1);
@@ -1012,7 +1023,7 @@ async function run({ dryRun }) {
     const createdAt = runObj ? null : await workflowCreatedAt(wf);
     // Only classify actual failures — one extra API round-trip per broken run,
     // never on the healthy path.
-    if (runObj && runObj.status === 'completed' && FAILED_CONCLUSIONS.has(runObj.conclusion)) {
+    if (runObj?.id && runObj.status === 'completed' && FAILED_CONCLUSIONS.has(runObj.conclusion)) {
       runObj.quotaInfo = await classifyFailure(runObj);
       if (runObj.quotaInfo.quota) {
         process.stderr.write(`  ${wf.file}: failure is a Claude ${runObj.quotaInfo.scope}-limit pause (resets ${runObj.quotaInfo.resets || '?'}).\n`);

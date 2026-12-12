@@ -15,6 +15,7 @@ const gh = {
 };
 const metrics = digest.parseMetricsMd('*last run 2026-12-12 08:00 UTC*\n| Active users | 321 |\n| Clicks | 0 |');
 const fake = async path => {
+  if (path === 'actions/workflows/pr-merger.yml') return {state:'active'};
   if (!path) return { visibility:'public' };
   if (path.startsWith('issues?')) return [];
   if (path.includes('/jobs')) return {jobs:[{runner_id:1,labels:['ubuntu-latest']}]};
@@ -35,7 +36,7 @@ test('summary separates operational checks, migration, reviews and held work',as
   assert.match(view.health,/9\/9 jobs OK/);
   assert.match(view.queue,/1 of 2 automated fixes on hold/);
   assert.match(view.migration,/0\/5 self-hosted · repo public/);
-  assert.match(view.migration,/private merge test passed 12 Dec 2026/);
+  assert.doesNotMatch(view.migration,/on Hopper/);
   assert.match(view.pace,/22 more in 30 days/);
   assert.deepEqual(view.reviews.map(r=>r.phase),['awaiting approval','approved']);
   const report = status.markdown(view,url).join('\n');
@@ -48,6 +49,7 @@ test('summary separates operational checks, migration, reviews and held work',as
 
 test('missing telemetry, stale jobs and declines force attention without blocking reporting',async () => {
   const get = async path => {
+    if (path === 'actions/workflows/pr-merger.yml') return {state:'active'};
     if (path.includes('pr-merger')) return {workflow_runs:[{id:1,conclusion:'failure',updated_at:now.toISOString()}]};
     if (path.includes('gear-editor')) return {workflow_runs:[{id:2,conclusion:'success',updated_at:'2026-12-01'}]};
     if (path.startsWith('issues?')) return [issue(77,'🚨 Loop Watchdog')];
@@ -61,7 +63,7 @@ test('missing telemetry, stale jobs and declines force attention without blockin
     'Day implementation · unknown','Gear reviews · stale','Watchdog issue #77','open search decline','analytics freshness'])
     assert.ok(attention.includes(phrase),phrase);
   assert.match(view.migration,/5 unconfirmed/);
-  assert.doesNotMatch(view.migration,/private merge test/);
+  assert.doesNotMatch(view.migration,/on Hopper/);
 });
 
 test('no assignments or mixed jobs never count as a completed migration', () => {
@@ -89,4 +91,41 @@ test('prelaunch report avoids implying a guitar traffic drop', () => {
   assert.doesNotMatch(msg,/0 users|Homepage picks/);
   const later = digest.buildTelegramText(gh,{...metrics,instruments:instruments.replace('-09','-15')},url,8);
   assert.match(later,/Guitar · 0 users/);
+});
+
+test('the private merger reports to the digest without revealing its repository or run ID', async () => {
+  const get = async path => {
+    if (path === 'actions/workflows/pr-merger.yml') return {state:'disabled_manually'};
+    if (path === 'labels/ops-pr-merger') return {name:'ops-pr-merger',description:'Hopper success 2026-12-12T09:52:00Z'};
+    if (path.includes('pr-merger.yml/runs')) throw Error('Must not trust an old hosted run');
+    return fake(path);
+  };
+  const observations = await status.collect(get,now,request);
+  const view = status.overview(gh,metrics,8,{...observations,alerts:0},now);
+  const merger = view.runs.find(r => r.file==='pr-merger');
+  assert.equal(merger.status,'ok');
+  assert.equal(merger.runner,'self-hosted');
+  assert.equal(merger.id,undefined);
+  assert.match(view.migration,/1\/5 self-hosted · repo public · PR merger on Hopper/);
+  const text = digest.buildTelegramText(gh,metrics,url+'/blob/main/DIGEST.md',8,view);
+  assert.match(text,/1\/5 self-hosted · repo public · PR merger on Hopper/);
+  assert.ok(text.length<4096);
+});
+
+test('missing, old, invalid and failed merger signals never show a healthy queue', async () => {
+  for (const [description, expected] of [
+    [null,'unknown'],['waiting','unknown'],['Hopper success 2026-02-31T02:00:00Z','unknown'],
+    ['Hopper success 2026-12-12T10:15:00Z','unknown'],['Hopper success 2026-12-12T01:00:00Z','stale'],
+    ['Hopper failure 2026-12-12T09:52:00Z','failure'],['Hopper cancelled 2026-12-12T09:52:00Z','cancelled'],
+  ]) {
+    const rows = await status.workflowHealth(async path => {
+      if (path === 'actions/workflows/pr-merger.yml') return {state:'disabled_manually'};
+      if (path === 'labels/ops-pr-merger') {
+        if (description === null) throw Error('unavailable');
+        return {name:'ops-pr-merger',description};
+      }
+      return fake(path);
+    },now);
+    assert.equal(rows.find(r => r.file==='pr-merger').status,expected);
+  }
 });

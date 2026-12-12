@@ -613,7 +613,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   const selections = table.match(/Homepage selections • drums (\d+) • guitar (\d+)/);
   if (selections && (!early || Number(selections[1]) || Number(selections[2]))) lines.push(`Homepage picks · Guitar ${selections[2]} · Drums ${selections[1]}`);
   if (status) {
-    lines.push('', '<b>Delivery</b>', status.queue, `<a href="${base}/blob/main/docs/runner-pilot.md">Hopper pilot</a> · ${status.migration}`);
+    lines.push('', '<b>Delivery</b>', status.queue, `<a href="${base}/blob/main/docs/runner-pilot.md">Runner migration</a> · ${status.migration}`);
     if (status.decision) {
       const item = status.decision;
       const title = Array.from(item.title.replace(/\s+/g,' '));

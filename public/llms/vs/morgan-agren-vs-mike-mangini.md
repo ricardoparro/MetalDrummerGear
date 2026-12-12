@@ -66,4 +66,4 @@ A: No — Mike Mangini drummed for Dream Theater from 2010 to 2023, when the ban
 
 ---
 
-*Last updated: 2026-11-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

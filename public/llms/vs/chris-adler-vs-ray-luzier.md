@@ -47,10 +47,10 @@ Chris Adler and Ray Luzier represent two distinct schools of American heavy meta
 ## FAQ
 
 **Q: Who is heavier — Chris Adler or Ray Luzier?**
-A: Chris Adler (Lamb of God) plays in a heavier sonic context — groove metal with down-tuned guitars and aggressive double bass work. Ray Luzier (KoRn) operates in nu-metal which prioritizes groove and feel over sheer heaviness. Adler's drumming is more technically extreme; Luzier's is more dynamically nuanced.
+A: Chris Adler played in a heavier sonic context during his Lamb of God tenure — groove metal with down-tuned guitars and aggressive double bass work. Ray Luzier (KoRn) operates in nu-metal which prioritizes groove and feel over sheer heaviness. Adler's drumming was more technically extreme; Luzier's is more dynamically nuanced.
 
 **Q: What drums does Chris Adler play vs Ray Luzier?**
-A: Chris Adler plays Mapex Saturn in Satin Black Maple Burl drums with Meinl Byzance cymbals. Ray Luzier plays Pearl Reference Series drums with Sabian cymbals.
+A: Chris Adler played Mapex Saturn in Satin Black Maple Burl drums with Meinl Byzance cymbals. Ray Luzier plays Pearl Reference Series drums with Sabian cymbals.
 
 **Q: Did Chris Adler leave Lamb of God?**
 A: Yes — Chris Adler departed Lamb of God in 2019 after a period of reduced touring activity. Art Cruz joined as the band's full-time drummer. Adler's recorded legacy with Lamb of God (1994–2019) remains the benchmark for groove metal drumming.

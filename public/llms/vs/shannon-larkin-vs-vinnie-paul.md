@@ -67,4 +67,4 @@ A: Vinnie Paul was known for gripping his drumsticks by the tapered end rather t
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

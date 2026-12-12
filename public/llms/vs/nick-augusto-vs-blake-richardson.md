@@ -67,4 +67,4 @@ A: Blake Richardson has cited Terry Bozzio, Dennis Chambers, and Meshuggah's Tom
 
 ---
 
-*Last updated: 2026-11-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

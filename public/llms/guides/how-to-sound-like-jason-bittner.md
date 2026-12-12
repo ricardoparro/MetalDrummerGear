@@ -1,7 +1,7 @@
-# How to Sound Like Jason Bittner — Shadows Fall / Overkill NWOAHM & Thrash Drumming Guide
+# How to Sound Like Jason Bittner — ex-Shadows Fall / Overkill NWOAHM & Thrash Drumming Guide
 
 **Drummer:** Jason Bittner  
-**Band:** Shadows Fall / Overkill  
+**Band:** ex-Shadows Fall / Overkill  
 **Genre:** NWOAHM / Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-jason-bittner
 

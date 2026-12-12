@@ -1,7 +1,7 @@
-# How to Sound Like Dave Lombardo — Slayer Drum Sound Guide
+# How to Sound Like Dave Lombardo — ex-Slayer Drum Sound Guide
 
 **Drummer:** Dave Lombardo  
-**Band:** Slayer  
+**Band:** ex-Slayer  
 **Genre:** Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-dave-lombardo
 

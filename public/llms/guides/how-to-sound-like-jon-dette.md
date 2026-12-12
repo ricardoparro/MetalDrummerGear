@@ -1,7 +1,7 @@
-# How to Sound Like Jon Dette — Slayer / Testament Thrash Drum Sound Guide
+# How to Sound Like Jon Dette — ex-Slayer Thrash Drum Sound Guide
 
 **Drummer:** Jon Dette  
-**Band:** Slayer / Testament  
+**Band:** ex-Slayer  
 **Genre:** Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-jon-dette
 

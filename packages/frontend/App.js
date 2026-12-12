@@ -14598,14 +14598,8 @@ function GearCategoryPage({ category, theme, onBack, onSelectGear, onNavigateToC
                 "name": item.brand
               },
               "description": item.shortDescription,
-              "image": item.image,
-              "url": `https://metalforge.io/gear/item/${item.slug}`,
-              "offers": {
-                "@type": "Offer",
-                "priceCurrency": "EUR",
-                "price": item.priceEur,
-                "availability": "https://schema.org/InStock"
-              }
+              "image": item.image || undefined,
+              "url": `https://metalforge.io/gear/item/${item.slug}`
             }
           }))
         },
@@ -22323,7 +22317,7 @@ function updateGearMeta(gear) {
   setMeta('og:title', title, true);
   setMeta('og:description', description, true);
   setMeta('og:type', 'product', true);
-  setMeta('og:image', gear.image, true);
+  setMeta('og:image', gear.image || 'https://metalforge.io/og-image.png', true);
   setMeta('og:url', `https://metalforge.io/gear/item/${gear.slug}`, true);
   setMeta('twitter:card', 'summary_large_image');
   setMeta('twitter:title', title);
@@ -22343,32 +22337,14 @@ function updateGearMeta(gear) {
     "@type": "Product",
     "name": gear.name,
     "description": gear.description,
-    "image": gear.image,
+    "image": gear.image || undefined,
     "brand": {
       "@type": "Brand",
       "name": gear.brand
     },
     "category": gear.category,
-    "offers": {
-      "@type": "AggregateOffer",
-      "priceCurrency": "EUR",
-      "lowPrice": gear.priceEur,
-      "highPrice": Math.round(gear.priceEur * 1.2),
-      "offerCount": 2,
-      "availability": "https://schema.org/InStock",
-      "seller": [
-        {
-          "@type": "Organization",
-          "name": "Thomann",
-          "url": "https://www.thomann.de"
-        },
-        {
-          "@type": "Organization",
-          "name": "Sweetwater",
-          "url": "https://www.sweetwater.com"
-        }
-      ]
-    }
+    // Catalog prices are estimates. Stock levels and retailer offers are unknown.
+    "url": `https://metalforge.io/gear/item/${gear.slug}`
   };
 
   ldScript.textContent = JSON.stringify(schema);
@@ -22454,24 +22430,31 @@ function GearDetail({ gear, theme, onBack, onSelectDrummer }) {
       </TouchableOpacity>
 
       <View style={styles.gearDetailHeader}>
-        <ImageWithFallback
-          source={{ uri: gear.image }}
-          style={styles.gearDetailImage}
-          accessibilityLabel={`Photo of ${gear.name}`}
-          width={150}
-          height={150}
-          imageContext="detail"
-        />
+        {gear.image && (
+          <ImageWithFallback source={{ uri: gear.image }} style={styles.gearDetailImage}
+            accessibilityLabel={`Photo of ${gear.name}`} width={150} height={150} imageContext="detail" />
+        )}
         <View style={styles.gearDetailHeaderText}>
-          <View style={[styles.gearCategoryBadge, { backgroundColor: theme.card, borderColor: theme.border }]}>
-            <Text style={[styles.gearCategoryText, { color: theme.secondaryText }]}>
-              {categoryLabels[gear.category] || gear.category}
-            </Text>
-          </View>
-          <Text style={[styles.gearDetailName, { color: theme.text }]} accessibilityRole="header">
-            {gear.name}
+          <Text style={{ color: theme.artistLink, fontWeight: '700', marginBottom: 8, letterSpacing: 0.6, textTransform: 'uppercase' }}>
+            {gear.brand} · {categoryLabels[gear.category] || gear.category}
           </Text>
-          <Text style={[styles.gearDetailBrand, { color: theme.secondaryText }]}>{gear.brand}</Text>
+          <Text style={[styles.bandPageTitle, { color: theme.text }]} accessibilityRole="header">{gear.name}</Text>
+          <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText }]}>
+            Estimated price {formatPrice(gear.priceEur, 'EUR')} · {formatPrice(gear.priceUsd, 'USD')}
+          </Text>
+          {!!gear.usedBy?.length && (
+            <View style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+              {gear.usedBy.slice(0, 4).map(artist => (
+                <TouchableOpacity key={artist.id} accessibilityRole="button"
+                  accessibilityLabel={`Open ${artist.name} profile`} onPress={() => onSelectDrummer(artist.id)}>
+                  <ImageWithFallback source={{ uri: artist.image }} width={44} height={44}
+                    style={{ width: 44, height: 44, borderRadius: 22 }} imageContext="thumbnail"
+                    accessibilityLabel={`Photo of ${artist.name}`} />
+                </TouchableOpacity>
+              ))}
+              <Text style={{ color: theme.secondaryText }}>{gear.usedBy.length} {gear.usedBy.length === 1 ? 'player' : 'players'}</Text>
+            </View>
+          )}
         </View>
       </View>
 
@@ -22603,37 +22586,14 @@ function GearDetail({ gear, theme, onBack, onSelectDrummer }) {
           <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header">
             Related Gear
           </Text>
-          <View style={styles.relatedGearContainer}>
-            {gear.relatedGear.map((related) => (
-              <TouchableOpacity
-                key={related.id}
-                onPress={() => {
-                  if (Platform.OS === 'web' && typeof window !== 'undefined') {
-                    window.history.pushState({}, '', `/gear/item/${related.slug}`);
-                    window.dispatchEvent(new PopStateEvent('popstate'));
-                  }
-                }}
-                style={[styles.relatedGearCard, { backgroundColor: theme.background, borderColor: theme.border }]}
-                accessibilityRole="button"
-                accessibilityLabel={`View ${related.name}`}
-              >
-                <ImageWithFallback
-                  source={{ uri: related.image }}
-                  style={styles.relatedGearImage}
-                  accessibilityLabel={`Photo of ${related.name}`}
-                  width={150}
-                  height={100}
-                  imageContext="gallery"
-                />
-                <Text style={[styles.relatedGearName, { color: theme.text }]} numberOfLines={2}>
-                  {related.name}
-                </Text>
-                <Text style={[styles.relatedGearPrice, { color: theme.secondaryText }]}>
-                  {formatPrice(related.priceEur, 'EUR')}
-                </Text>
-              </TouchableOpacity>
+          <DirectoryGrid>
+            {gear.relatedGear.map(related => (
+              <DirectoryCard key={related.id} theme={theme} title={related.name} compact
+                href={`/gear/item/${related.slug}`} label={`View ${related.name}`}
+                description={`Estimated price ${formatPrice(related.priceEur, 'EUR')}`}
+                onPress={Platform.OS === 'web' ? undefined : () => Linking.openURL(`https://metalforge.io/gear/item/${related.slug}`)} />
             ))}
-          </View>
+          </DirectoryGrid>
         </View>
       )}
     </ScrollView>
@@ -33882,28 +33842,6 @@ const styles = StyleSheet.create({
     minWidth: 200,
     justifyContent: 'center',
   },
-  gearCategoryBadge: {
-    paddingVertical: 4,
-    paddingHorizontal: 12,
-    borderRadius: 16,
-    borderWidth: 1,
-    alignSelf: 'flex-start',
-    marginBottom: 8,
-  },
-  gearCategoryText: {
-    fontSize: fontSize.xs,
-    fontWeight: fontWeight.semibold,
-    textTransform: 'uppercase',
-  },
-  gearDetailName: {
-    fontSize: fontSize.xl,
-    fontWeight: fontWeight.bold,
-    marginBottom: 4,
-  },
-  gearDetailBrand: {
-    fontSize: fontSize.lg,
-    marginBottom: 8,
-  },
   specRow: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -33968,32 +33906,6 @@ const styles = StyleSheet.create({
   },
   usedByBand: {
     fontSize: fontSize.sm,
-  },
-  relatedGearContainer: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 12,
-  },
-  relatedGearCard: {
-    width: 150,
-    padding: 12,
-    borderRadius: 8,
-    borderWidth: 1,
-  },
-  relatedGearImage: {
-    width: '100%',
-    height: 100,
-    borderRadius: 6,
-    marginBottom: 8,
-    aspectRatio: 3 / 2, // Prevent CLS (Issue #248)
-  },
-  relatedGearName: {
-    fontSize: fontSize.sm,
-    fontWeight: fontWeight.medium,
-    marginBottom: 4,
-  },
-  relatedGearPrice: {
-    fontSize: fontSize.xs,
   },
   // Search and Filter styles
   searchFilterContainer: {

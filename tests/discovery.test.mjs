@@ -57,3 +57,15 @@ test('article previews include both rankings and single-drummer features', () =>
     assert.ok(preview.title && preview.description);
   }
 });
+
+test('product pages include the current roster portraits and only the four public artist fields', () => {
+  const people = get(drummers);
+  const pedal = get(gearDetail, {slug:'tama-iron-cobra-900-double-pedal'});
+  assert.ok(pedal.usedBy.length > 0);
+  assert.doesNotMatch(pedal.image || '', /Dixon/i);
+  for (const artist of pedal.usedBy) {
+    const {id, name, band, image} = people.find(person => person.id === artist.id);
+    assert.deepEqual(artist, {id, name, band, image});
+    assert.match(image, /^\/images\/drummers\//);
+  }
+});

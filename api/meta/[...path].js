@@ -5262,7 +5262,7 @@ export function getMetaForPath(pathname) {
             name: item.name,
             description: item.description,
             category: item.category,
-            image: (gearEntry && gearEntry.image) || DEFAULT_IMAGE,
+            image: gearEntry?.image || undefined,
             brand: { '@type': 'Brand', name: (gearEntry && gearEntry.brand) || item.name.split(' ')[0] },
             url: `${BASE_URL}/gear/item/${slug}`,
           },

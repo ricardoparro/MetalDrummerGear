@@ -1,6 +1,6 @@
 # Richard Christy — Signature Drum Licks & Patterns
 
-**Band:** Death / Iced Earth | **Genre:** Death Metal / Thrash Metal | **Lick Count:** 3
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned | **Genre:** Death Metal / Thrash Metal | **Lick Count:** 3
 
 ---
 
@@ -114,4 +114,4 @@ Richard Christy's style is defined by precision, timing, and genre-defining groo
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

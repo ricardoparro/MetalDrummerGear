@@ -1,6 +1,6 @@
 # Gene Hoglan — Signature Drum Licks & Patterns
 
-**Band:** Death / Testament / Dethklok | **Genre:** Death Metal / Thrash Metal | **Lick Count:** 8
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel | **Genre:** Death Metal / Thrash Metal | **Lick Count:** 8
 
 ---
 
@@ -253,4 +253,4 @@ Gene Hoglan's style is defined by precision, timing, and genre-defining grooves.
 
 ---
 
-*Last updated: 2026-11-04 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

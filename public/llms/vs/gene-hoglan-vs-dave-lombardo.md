@@ -1,6 +1,6 @@
 # Gene Hoglan vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-dave-lombardo
 
@@ -64,4 +64,4 @@ A: Both are elite for their eras. Hoglan's blast beats and double bass runs are 
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

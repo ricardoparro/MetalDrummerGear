@@ -1,6 +1,6 @@
 # Paul Bostaph vs Jon Dette — Drum Kit Comparison
 
-> Side-by-side gear comparison between Paul Bostaph (Slayer) and Jon Dette (Slayer).
+> Side-by-side gear comparison between Paul Bostaph (ex-Slayer / Testament) and Jon Dette (ex-Slayer).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/paul-bostaph-vs-jon-dette
 
@@ -67,4 +67,4 @@ A: Paul Bostaph's final Slayer setup used Pearl Masters Maple Complete (MCX) dru
 
 ---
 
-*Last updated: 2026-11-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

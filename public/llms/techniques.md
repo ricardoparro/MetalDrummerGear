@@ -3,7 +3,7 @@
 > Educational reference for metal drumming techniques: how to play them, their history,
 > the drummers who define them, and recommended gear.
 >
-> Last updated: 2026-11-09 · 29 techniques
+> Last updated: 2026-12-12 · 29 techniques
 
 ---
 ## Blast Beat
@@ -41,7 +41,7 @@ The blast beat evolved in the mid-1980s from hardcore punk and thrash metal. Ban
 - George Kollias (Nile) — Known for sustained 280+ BPM blasts — /drummer/george-kollias
 - Inferno (Behemoth) — Combines technicality with raw power — /drummer/inferno
 - Hellhammer (Mayhem) — Black metal blast beat icon — /drummer/hellhammer
-- Gene Hoglan (Death/Testament) — Technical precision in blast patterns — /drummer/gene-hoglan
+- Gene Hoglan (Death) — Technical precision in blast patterns — /drummer/gene-hoglan
 - Tomas Haake (Meshuggah) — Polyrhythmic blast variations — /drummer/tomas-haake
 
 ### Related Techniques
@@ -96,7 +96,7 @@ The buzz roll's technical foundation goes back to military and concert snare dru
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Drum corps background gives him the multiple-bounce roll control that underlies his rudiment-centric playing — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Drum corps background gives him the multiple-bounce roll control that underlies his rudiment-centric playing — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Applies rudimental roll discipline to the dynamic control that defines his playing — /drummer/gavin-harrison
 
 ### Related Techniques
@@ -149,7 +149,7 @@ Discharge's UK anarcho-punk recordings of the early 1980s codified the pattern t
 
 - Dave Lombardo (Slayer) — Punk-rooted session catalog across Fantômas, Dead Cross, and Suicidal Tendencies keeps D-beat energy alive alongside his foundational thrash work — /drummer/dave-lombardo
 - Charlie Benante (Anthrax) — Stormtroopers of Death recordings fused D-beat-adjacent hardcore urgency with thrash-metal precision — /drummer/charlie-benante
-- Igor Cavalera (Sepultura) — Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust's DIY intensity — /drummer/igor-cavalera
+- Igor Cavalera (Cavalera Conspiracy) — Raw, politically-charged early Sepultura and Soulfly work parallels D-beat-driven crust's DIY intensity — /drummer/igor-cavalera
 
 ### Related Techniques
 
@@ -205,7 +205,7 @@ While double bass drums existed in jazz (Louie Bellson pioneered them in the 194
 
 - Dave Lombardo (Slayer) — Pioneer of thrash double bass — /drummer/dave-lombardo
 - George Kollias (Nile) — Extreme speed and endurance master — /drummer/george-kollias
-- Gene Hoglan (Death/Testament) — Technical precision and creativity — /drummer/gene-hoglan
+- Gene Hoglan (Death) — Technical precision and creativity — /drummer/gene-hoglan
 - Joey Jordison (Slipknot) — Explosive power and speed — /drummer/joey-jordison
 - Mario Duplantier (Gojira) — Groove-focused double bass — /drummer/mario-duplantier
 - Tomas Haake (Meshuggah) — Polyrhythmic double bass patterns — /drummer/tomas-haake
@@ -264,7 +264,7 @@ The double paradiddle is one of the 26 American Standard Rudiments codified by t
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Uses double-paradiddle-based sticking to build odd-time fills that shift against the underlying pulse — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Uses double-paradiddle-based sticking to build odd-time fills that shift against the underlying pulse — /drummer/mike-mangini
 - Matt Garstka (Animals as Leaders) — Splits the double paradiddle's six notes between hands and feet for jazz-influenced progressive metal fills — /drummer/matt-garstka
 - Danny Carey (Tool) — Builds hypnotic polyrhythmic vocabulary from six-note rudimental cells like the double paradiddle — /drummer/danny-carey
 
@@ -319,7 +319,7 @@ The double stroke roll is one of the two rudiments (alongside the single stroke 
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Applies rudimental roll discipline underlying the double stroke roll to dynamic, ghost-note-dense phrasing — /drummer/gavin-harrison
 
 ### Related Techniques
@@ -370,7 +370,7 @@ The drag is one of the original rudiments in the 26 American Standard Rudiments 
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Uses drag-style ornamentation to add subtle texture around dynamic, ghost-note-dense phrasing — /drummer/gavin-harrison
 - Matt Garstka (Animals as Leaders) — Draws on drag and rudiment-derived ornaments when constructing linear, jazz-influenced fills — /drummer/matt-garstka
 
@@ -424,7 +424,7 @@ The five stroke roll is one of the original rudiments codified in the 26 America
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Uses five-stroke-roll figures as compact punctuation inside rapid, technically dense fills — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Uses five-stroke-roll figures as compact punctuation inside rapid, technically dense fills — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Applies measured-roll discipline to phrasing that resolves against displaced, polymetric grooves — /drummer/gavin-harrison
 - Thomas Lang (Various) — Treats the five stroke roll as a foundational block for extended, high-speed roll combinations
 
@@ -478,7 +478,7 @@ The flam tap is one of the 26 American Standard Rudiments codified by the Nation
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Applies flam-tap-based phrasing within drum-corps-rooted fills to add weight to specific notes — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Applies flam-tap-based phrasing within drum-corps-rooted fills to add weight to specific notes — /drummer/mike-mangini
 - Matt Garstka (Animals as Leaders) — Draws on flam tap and flam-family rudiments when constructing linear, jazz-influenced fills — /drummer/matt-garstka
 - Charlie Benante (Anthrax) — Carries rudimental flam-based accents from a snare drumming background into powerful thrash fills — /drummer/charlie-benante
 
@@ -532,7 +532,7 @@ Flams originated in military and rudimental drumming, where the technique's abil
 ### Masters
 
 - Martin Lopez (Opeth / Soen) — Weaves flam accents through his ghost-note-dense, jazz-influenced progressive metal grooves — /drummer/martin-lopez
-- Mike Mangini (Dream Theater) — Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents — /drummer/mike-mangini
 
 ### Related Techniques
 
@@ -744,9 +744,9 @@ Groove metal emerged in the early 1990s as bands like Pantera, Sepultura, and la
 ### Masters
 
 - Vinnie Paul (Pantera) — The godfather of groove metal — /drummer/vinnie-paul
-- Chris Adler (Lamb of God) — Technical groove pioneer — /drummer/chris-adler
+- Chris Adler (Ex-Lamb of God) — Technical groove pioneer — /drummer/chris-adler
 - Mario Duplantier (Gojira) — Heavy groove with environmental themes — /drummer/mario-duplantier
-- Eloy Casagrande (Sepultura) — Modern groove metal excellence — /drummer/eloy-casagrande
+- Eloy Casagrande (Slipknot) — Modern groove metal excellence — /drummer/eloy-casagrande
 - Matt Halpern (Periphery) — Djent-style progressive groove — /drummer/matt-halpern
 
 ### Related Techniques
@@ -856,7 +856,7 @@ Heel-toe pedal technique grew out of the same drum-corps and rudimental-percussi
 
 - George Kollias (Nile) — Co-designed the Pearl Demon XR pedal around his heel-toe technique and sustains blast beats past 240 BPM with it — /drummer/george-kollias
 - Derek Roddy (Hate Eternal) — Layers heel-toe strokes into a heel-up foundation for short bursts of extra double bass speed — /drummer/derek-roddy
-- Gene Hoglan (Death/Testament) — Builds his double bass approach around heel-toe motion and consistent stroke weight — /drummer/gene-hoglan
+- Gene Hoglan (Death) — Builds his double bass approach around heel-toe motion and consistent stroke weight — /drummer/gene-hoglan
 
 ### Related Techniques
 
@@ -1017,7 +1017,7 @@ The technique takes its name from Sanford "Gus" Moeller, who documented a whip-l
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Refined traditional Moeller principles into a biomechanical system for sustained speed without injury — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Refined traditional Moeller principles into a biomechanical system for sustained speed without injury — /drummer/mike-mangini
 - Inferno (Behemoth) — Moeller-influenced single-stroke blast beats built for endurance across full live sets — /drummer/inferno
 - Frost (Satyricon/1349) — Ankle-driven, Moeller-adjacent double-kick technique sustains blast velocity without leg fatigue — /drummer/frost
 
@@ -1078,7 +1078,7 @@ Odd meters entered rock through progressive bands like King Crimson, Yes, and Ru
 - Brann Dailor (Mastodon) — Progressive odd-time fills — /drummer/brann-dailor
 - Matt Garstka (Animals as Leaders) — Modern prog-metal odd time innovator — /drummer/matt-garstka
 - Tomas Haake (Meshuggah) — Odd groupings over 4/4 foundation — /drummer/tomas-haake
-- Chris Adler (Lamb of God) — Groove metal in complex meters — /drummer/chris-adler
+- Chris Adler (Ex-Lamb of God) — Groove metal in complex meters — /drummer/chris-adler
 
 ### Related Techniques
 
@@ -1182,7 +1182,7 @@ The paradiddle is one of the oldest documented rudiments, appearing in 19th-cent
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Uses paradiddle-based sticking as a building block for intricate fills and odd-time patterns — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Uses paradiddle-based sticking as a building block for intricate fills and odd-time patterns — /drummer/mike-mangini
 - Matt Garstka (Animals as Leaders) — Builds rudiment-derived linear patterns from paradiddle-family stickings split across hands and feet — /drummer/matt-garstka
 - Gavin Harrison (Porcupine Tree / King Crimson) — Applies paradiddle-based accent groupings to displaced and polymetric grooves — /drummer/gavin-harrison
 
@@ -1236,7 +1236,7 @@ The paradiddle-diddle is one of the 40 International Drum Rudiments recognized b
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Uses the paradiddle-diddle's rolling doubles to add legato movement inside displaced, polymetric grooves — /drummer/gavin-harrison
 - Matt Garstka (Animals as Leaders) — Splits the paradiddle-diddle's six notes between hands and feet for jazz-influenced progressive metal fills — /drummer/matt-garstka
 
@@ -1348,7 +1348,7 @@ Rudiments date back centuries to military drumming, where standardized patterns 
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Drum corps background makes him the most rudiment-centric player in progressive metal — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Drum corps background makes him the most rudiment-centric player in progressive metal — /drummer/mike-mangini
 - Gavin Harrison (Porcupine Tree / King Crimson) — Applies rudimental sticking to displaced and polymetric grooves — /drummer/gavin-harrison
 - Matt Garstka (Animals as Leaders) — Builds linear fills and independence exercises from rudiment vocabulary — /drummer/matt-garstka
 
@@ -1408,7 +1408,7 @@ The seven stroke roll is one of the 26 American Standard Rudiments codified by t
 
 ### Masters
 
-- Mike Mangini (Dream Theater) — Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps — /drummer/mike-mangini
 - Thomas Lang (Various) — Builds the seven stroke roll into extended, high-speed roll combinations as a longer counterpart to the five stroke roll
 - Gavin Harrison (Porcupine Tree / King Crimson) — Draws on seven-stroke measured-roll phrasing inside displaced and polymetric grooves — /drummer/gavin-harrison
 
@@ -1464,7 +1464,7 @@ Along with the double stroke roll, the single stroke roll anchors the Percussive
 
 - Pete Sandoval (Morbid Angel) — Built the pioneering "hyper blast" on relentless single-stroke alternation between hands and feet — /drummer/pete-sandoval
 - George Kollias (Nile) — Sustains single-stroke-based blast patterns past 280 BPM through rudimental evenness and endurance — /drummer/george-kollias
-- Mike Mangini (Dream Theater) — Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis — /drummer/mike-mangini
+- Mike Mangini (Godsmack) — Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis — /drummer/mike-mangini
 
 ### Related Techniques
 
@@ -1518,7 +1518,7 @@ The six stroke roll is one of the 26 American Standard Rudiments codified by the
 
 - George Kollias (Nile) — Builds fill and transition vocabulary on mixed single/double roll technique to move seamlessly between blasts and fills — /drummer/george-kollias
 - Pete Sandoval (Morbid Angel) — Drew on rudimental single-and-double-stroke roll technique in developing the pioneering hyper-blast — /drummer/pete-sandoval
-- Gene Hoglan (Death/Testament) — Applies the six stroke roll's blend of singles and doubles within technically precise, groove-driven fills — /drummer/gene-hoglan
+- Gene Hoglan (Death) — Applies the six stroke roll's blend of singles and doubles within technically precise, groove-driven fills — /drummer/gene-hoglan
 
 ### Related Techniques
 
@@ -1571,7 +1571,7 @@ Electronic triggers emerged in the 1980s with pioneers like Bill Bruford and Nei
 ### Masters
 
 - Tomas Haake (Meshuggah) — Pioneered triggered precision in metal — /drummer/tomas-haake
-- Gene Hoglan (Death/Testament) — Uses triggers while maintaining dynamic feel — /drummer/gene-hoglan
+- Gene Hoglan (Death) — Uses triggers while maintaining dynamic feel — /drummer/gene-hoglan
 - Joey Jordison (Slipknot) — Balanced triggered and acoustic — /drummer/joey-jordison
 - George Kollias (Nile) — Triggers essential for extreme speed clarity — /drummer/george-kollias
 - Mario Duplantier (Gojira) — Triggers with groove sensibility — /drummer/mario-duplantier

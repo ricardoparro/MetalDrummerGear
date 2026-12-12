@@ -36,7 +36,7 @@ Heel-toe pedal technique grew out of the same drum-corps and rudimental-percussi
 
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Co-designed the Pearl Demon XR pedal around his heel-toe technique and sustains blast beats past 240 BPM with it
 - [Derek Roddy](https://metalforge.io/drummer/derek-roddy) (Hate Eternal) — Layers heel-toe strokes into a heel-up foundation for short bursts of extra double bass speed
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death/Testament) — Builds his double bass approach around heel-toe motion and consistent stroke weight
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death) — Builds his double bass approach around heel-toe motion and consistent stroke weight
 
 See all [Heel-Toe Technique drummers on MetalForge](https://metalforge.io/technique/heel-toe-technique/drummers).
 
@@ -63,7 +63,7 @@ A: George Kollias (Nile) is among the most cited heel-toe technique drummers, al
 A: Start by mastering the fundamentals: Set your pedal up with a longboard or extended footboard - a short standard board makes the heel-drop hard to control; Place your whole foot flat on the footboard, with the ball resting near the beater pivot point; Press down with the ball of the foot for the first (toe) stroke. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use heel-toe technique?**
-A: Some of the most prominent practitioners include George Kollias (Nile), Derek Roddy (Hate Eternal), Gene Hoglan (Death/Testament). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include George Kollias (Nile), Derek Roddy (Hate Eternal), Gene Hoglan (Death). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn heel-toe technique?**
 A: Heel-Toe Technique is rated **intermediate** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -89,4 +89,4 @@ A: Closely related techniques include Double Bass, Hand Foot Independence. Maste
 
 ---
 
-*Last updated: 2026-11-09 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -12,7 +12,7 @@
 ## Metal Drummers Who Use Evans Drumheads
 
 - **[Joey Jordison](https://metalforge.io/drummer/joey-jordison)** (Slipknot)
-- **[Gene Hoglan](https://metalforge.io/drummer/gene-hoglan)** (Death / Testament / Dethklok)
+- **[Gene Hoglan](https://metalforge.io/drummer/gene-hoglan)** (ex-Death / ex-Testament / ex-Dethklok / Dark Angel)
 - **[George Kollias](https://metalforge.io/drummer/george-kollias)** (Nile)
 - **[Eloy Casagrande](https://metalforge.io/drummer/eloy-casagrande)** (Slipknot)
 - **[Jay Weinberg](https://metalforge.io/drummer/jay-weinberg)** (ex-Slipknot / Suicidal Tendencies)
@@ -24,17 +24,17 @@
 - **[Blake Richardson](https://metalforge.io/drummer/blake-richardson)** (Between the Buried and Me)
 - **[Flo Mounier](https://metalforge.io/drummer/flo-mounier)** (Cryptopsy)
 - **[Ryan Van Poederooyen](https://metalforge.io/drummer/ryan-van-poederooyen)** (Devin Townsend Project)
-- **[Jason Bittner](https://metalforge.io/drummer/jason-bittner)** (Shadows Fall / Overkill / Category 7)
+- **[Jason Bittner](https://metalforge.io/drummer/jason-bittner)** (ex-Shadows Fall / Overkill / Category 7)
 - **[Travis Orbin](https://metalforge.io/drummer/travis-orbin)** (Darkest Hour / ex-Periphery)
 - **[Chris Turner](https://metalforge.io/drummer/chris-turner)** (Oceans Ate Alaska)
 - **[Mikkey Dee](https://metalforge.io/drummer/mikkey-dee)** (Scorpions / Motörhead)
 - **[Derek Roddy](https://metalforge.io/drummer/derek-roddy)** (Hate Eternal / Nile)
 - **[Dirk Verbeuren](https://metalforge.io/drummer/dirk-verbeuren)** (Megadeth)
-- **[Richard Christy](https://metalforge.io/drummer/richard-christy)** (Death / Iced Earth)
+- **[Richard Christy](https://metalforge.io/drummer/richard-christy)** (ex-Death / ex-Iced Earth / Charred Walls of the Damned)
 - **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Obscura / ex-Necrophagist / Alkaloid)
 - **[Daray](https://metalforge.io/drummer/daray)** (Dimmu Borgir / Vader)
 - **[Jocke Wallgren](https://metalforge.io/drummer/jocke-wallgren)** (Amon Amarth)
-- **[Martin Axenrot](https://metalforge.io/drummer/martin-axenrot)** (Opeth)
+- **[Martin Axenrot](https://metalforge.io/drummer/martin-axenrot)** (ex-Opeth / Bloodbath)
 - **[Adrian Erlandsson](https://metalforge.io/drummer/adrian-erlandsson)** (At the Gates)
 - **[Jimmy DeGrasso](https://metalforge.io/drummer/jimmy-degrasso)** (Megadeth)
 - **[Alex Rüdinger](https://metalforge.io/drummer/alex-rudinger)** (Trivium)
@@ -61,4 +61,4 @@ A: MetalForge tracks all Evans drumheads used by professional metal drummers. Vi
 
 ---
 
-*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-11-23*
+*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-12-12*

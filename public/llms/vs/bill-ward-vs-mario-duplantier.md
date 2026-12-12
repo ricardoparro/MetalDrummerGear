@@ -1,6 +1,6 @@
 # Bill Ward vs Mario Duplantier — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Mario Duplantier (Gojira).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Mario Duplantier (Gojira).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-mario-duplantier
 
@@ -67,4 +67,4 @@ A: Mario Duplantier combines crushing double bass patterns with complex polyrhyt
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

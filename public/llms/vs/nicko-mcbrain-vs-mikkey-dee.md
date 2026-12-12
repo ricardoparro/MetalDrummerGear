@@ -10,11 +10,11 @@ Iron Maiden's Nicko McBrain vs Motörhead's Mikkey Dee. Two titans of British he
 
 ## Nicko McBrain Setup
 
-- **Drums:** British Drum Co.
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Pedals/Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Snare:** British Drum Co. Talisman
+- **Pedals/Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
 
 ## Mikkey Dee Setup
 
@@ -47,16 +47,16 @@ Nicko McBrain is the technical architect of Iron Maiden's galloping sound — co
 ## FAQ
 
 **Q: What are the main differences between Nicko McBrain's and Mikkey Dee's drum kits?**
-A: Nicko McBrain — Drums: British Drum Co.. Cymbals: Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China). Mikkey Dee — Drums: Sonor SQ2. Cymbals: Paiste Signature Series (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China). Nicko plays a British Drum Co. kit with Paiste 2002 cymbals for a bright, cutting tone. Mikkey endorses Sonor drums with Paiste Signature Series cymbals for aggressive projection.
+A: Nicko McBrain — Drums: British Drum Co. Icarus (2023 tour). Cymbals: Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Mikkey Dee — Drums: Sonor SQ2. Cymbals: Paiste Signature Series (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China). Nicko plays a British Drum Co. kit with Paiste 2002 cymbals for a bright, cutting tone. Mikkey endorses Sonor drums with Paiste Signature Series cymbals for aggressive projection.
 
 **Q: What drums does Nicko McBrain play vs Mikkey Dee?**
-A: Nicko McBrain plays British Drum Co.. Mikkey Dee plays Sonor SQ2.
+A: Nicko McBrain plays British Drum Co. Icarus (2023 tour). Mikkey Dee plays Sonor SQ2.
 
 **Q: Who is the better thrash metal drummer, Nicko McBrain or Mikkey Dee?**
 A: Both are legends in their own right. Nicko McBrain is the technical architect of Iron Maiden's galloping sound — complex, melodic, and precise. See the full analysis at [metalforge.io/vs/nicko-mcbrain-vs-mikkey-dee](https://metalforge.io/vs/nicko-mcbrain-vs-mikkey-dee).
 
 **Q: What cymbals do Nicko McBrain and Mikkey Dee use?**
-A: Nicko McBrain uses Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China). Mikkey Dee uses Paiste Signature Series (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China).
+A: Nicko McBrain uses Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Mikkey Dee uses Paiste Signature Series (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China).
 
 ---
 
@@ -67,4 +67,4 @@ A: Nicko McBrain uses Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

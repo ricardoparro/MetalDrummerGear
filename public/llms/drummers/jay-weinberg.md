@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "SJC"
 profile_url: "https://metalforge.io/drummer/jay-weinberg"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-12"
 ---
 
 # Jay Weinberg — Drum Kit & Gear Setup
@@ -55,6 +55,7 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
 - **2023** — Parted ways with Slipknot in November; expressed being "blindsided"
 - **2024** — Joined Infectious Grooves and Suicidal Tendencies
 - **2024** — Surprise appearance with E Street Band at Barcelona show
+- **2026** — Departed Suicidal Tendencies in January, citing the birth of his first child and other music projects
 
 ## Style & Influences
 
@@ -144,7 +145,7 @@ A: Jay Weinberg uses a DW 9000 Series double bass drum pedal, paired with a DW 9
 
 **Q: What band is Jay Weinberg in?**
 
-A: Jay Weinberg has drummed for Suicidal Tendencies since 2024, and previously played drums for Slipknot from 2014 to 2023 after replacing Joey Jordison.
+A: Jay Weinberg played drums for Suicidal Tendencies from 2024 to January 2026, and previously drummed for Slipknot from 2014 to 2023 after replacing Joey Jordison. He is not currently a member of either band.
 
 **Q: What drumsticks does Jay Weinberg use?**
 
@@ -230,4 +231,4 @@ Dated brand-endorsement timeline: [Jay Weinberg's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

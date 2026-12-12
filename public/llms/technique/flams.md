@@ -34,7 +34,7 @@ Flams originated in military and rudimental drumming, where the technique's abil
 ## Drummers Who Define Flams
 
 - [Martin Lopez](https://metalforge.io/drummer/martin-lopez) (Opeth / Soen) — Weaves flam accents through his ghost-note-dense, jazz-influenced progressive metal grooves
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Drum-corps-rooted, rudiment-centric precision carries directly into his flam-based accents
 
 See all [Flams drummers on MetalForge](https://metalforge.io/technique/flams/drummers).
 
@@ -61,7 +61,7 @@ A: Martin Lopez (Opeth / Soen) is among the most cited flams drummers, alongside
 A: Start by mastering the fundamentals: Start by playing both hands together as a unison hit, then slightly stagger one hand earlier; Keep the grace note quiet and the main note loud - the volume contrast is what makes a flam sound "fat" instead of sloppy; Practice both flam directions (right-hand flam and left-hand flam) so the grace note can lead from either hand. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use flams?**
-A: Some of the most prominent practitioners include Martin Lopez (Opeth / Soen), Mike Mangini (Dream Theater). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Martin Lopez (Opeth / Soen), Mike Mangini (Godsmack). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn flams?**
 A: Flams is rated **beginner** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -87,4 +87,4 @@ A: Closely related techniques include Rudiments, Ghost Notes. Mastering these co
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

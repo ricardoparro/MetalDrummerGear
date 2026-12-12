@@ -1,6 +1,6 @@
 # Nicko McBrain vs Bill Ward — Drum Kit Comparison
 
-> Side-by-side gear comparison between Nicko McBrain (Iron Maiden) and Bill Ward (Black Sabbath).
+> Side-by-side gear comparison between Nicko McBrain (Iron Maiden) and Bill Ward (ex-Black Sabbath).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/nicko-mcbrain-vs-bill-ward
 
@@ -10,11 +10,11 @@ Iron Maiden's Nicko McBrain vs Black Sabbath's Bill Ward: the galloping single-p
 
 ## Nicko McBrain Setup
 
-- **Drums:** British Drum Co.
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Pedals/Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Snare:** British Drum Co. Talisman
+- **Pedals/Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
 
 ## Bill Ward Setup
 
@@ -67,4 +67,4 @@ A: Both are considered foundational to classic heavy metal drumming, but for dif
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

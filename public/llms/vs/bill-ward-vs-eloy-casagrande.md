@@ -1,6 +1,6 @@
 # Bill Ward vs Eloy Casagrande — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Eloy Casagrande (Slipknot).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Eloy Casagrande (Slipknot).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-eloy-casagrande
 
@@ -67,4 +67,4 @@ A: Yes — Eloy Casagrande was named the No. 1 metal drummer in Modern Drummer m
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -34,7 +34,7 @@ The double stroke roll is one of the two rudiments (alongside the single stroke 
 
 ## Drummers Who Define Double Stroke Roll
 
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Drum-corps-rooted rebound control from double-stroke and roll rudiments drives his fast, dense sticking
 - [Gavin Harrison](https://metalforge.io/drummer/gavin-harrison) (Porcupine Tree / King Crimson) — Applies rudimental roll discipline underlying the double stroke roll to dynamic, ghost-note-dense phrasing
 
 See all [Double Stroke Roll drummers on MetalForge](https://metalforge.io/technique/double-stroke-roll/drummers).
@@ -56,13 +56,13 @@ A: The double stroke roll - also called the "long roll" - alternates two control
 A: Double Stroke Roll is typically played around Any.
 
 **Q: Who is the best double stroke roll drummer?**
-A: Mike Mangini (Dream Theater) is among the most cited double stroke roll drummers, alongside Gavin Harrison.
+A: Mike Mangini (Godsmack) is among the most cited double stroke roll drummers, alongside Gavin Harrison.
 
 **Q: How do I learn double stroke roll?**
 A: Start by mastering the fundamentals: Start with a single hand - play one stroke, then let the stick rebound naturally into a second, quieter stroke of matching volume; Practice the "down-up" motion slowly - a full stroke followed by a controlled bounce, not two separately muscled hits; Alternate hands (RRLL) only once each hand can produce two even-volume strokes per motion on its own. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use double stroke roll?**
-A: Some of the most prominent practitioners include Mike Mangini (Dream Theater), Gavin Harrison (Porcupine Tree / King Crimson). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Mike Mangini (Godsmack), Gavin Harrison (Porcupine Tree / King Crimson). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn double stroke roll?**
 A: Double Stroke Roll is rated **beginner** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -88,4 +88,4 @@ A: Closely related techniques include Buzz Roll, Rudiments. Mastering these comp
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

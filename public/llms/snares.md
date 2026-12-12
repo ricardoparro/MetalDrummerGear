@@ -2,7 +2,7 @@
 
 This page indexes every verified snare catalogued in MetalForge's snares database — 52 entries, each parsed from the drummer's roster gear record and cross-referenced to their profile.
 
-> Last Updated: 2026-11-23 · Source: https://metalforge.io
+> Last Updated: 2026-12-12 · Source: https://metalforge.io
 
 For shell material, size, and tuning reference pages see the Reference Guides section below. For a buying guide anchored on the verified signature snares see [https://metalforge.io/snares/best-for-metal](https://metalforge.io/snares/best-for-metal).
 
@@ -36,7 +36,7 @@ Shell and size set the ceiling; tuning, snare wires, and heads decide what actua
 - [Pearl](https://metalforge.io/llms/snares/brands/pearl.md) — Pearl's snare lineup splits into two verified-roster standards — the brass/steel Reference series for maximum cut, and the maple Masters series for a warmer tone — alongside multiple artist-signature models, including Joey Jordison's 13x6.5" snare.
 - [Ludwig](https://metalforge.io/llms/snares/brands/ludwig.md) — Ludwig is the oldest American drum company, and its snare identity on the verified metal roster rests on two of the most recorded shells in drumming history: the brass Black Beauty (Art Cruz) and the aluminium/steel Supraphonic (Bill Ward).
 - [Sonor](https://metalforge.io/llms/snares/brands/sonor.md) — Sonor is one of the oldest percussion manufacturers in the world, and on the verified metal roster its customizable maple SQ2 series is the most common single Sonor snare, used alongside artist-signature models built for Tomas Haake, Nicko McBrain, and Gavin Harrison.
-- [Mapex](https://metalforge.io/llms/snares/brands/mapex.md) — Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill, Shadows Fall).
+- [Mapex](https://metalforge.io/llms/snares/brands/mapex.md) — Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (ex-Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill; ex-Shadows Fall).
 - [DW](https://metalforge.io/llms/snares/brands/dw.md) — DW's verified-roster snares split across its two core lines: the steel-shell Performance series (Navene Koperweis) for cut, and the maple-shell Collector's Series (Hannes Grossmann) for tonal body.
 
 ## Best for Metal

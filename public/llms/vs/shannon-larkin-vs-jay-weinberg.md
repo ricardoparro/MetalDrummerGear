@@ -26,7 +26,7 @@ Godsmack's Shannon Larkin vs ex-Slipknot's Jay Weinberg. Two faces of modern are
 
 ## Playing Style
 
-Shannon Larkin drove Godsmack's hard rock machine with thunderous groove power and veteran authority from 2002 until departing in 2024 — a seasoned performer who brought deep rhythmic instinct and dynamic control to one of modern hard rock's biggest bands. Jay Weinberg redefined Slipknot's percussive identity across four studio albums, channeling his predecessor Joey Jordison's ferocity while stamping precision-based explosive energy onto the band's massive live and studio work.
+Shannon Larkin drove Godsmack's hard rock machine with thunderous groove power and veteran authority from 2002 until departing in 2024 — a seasoned performer who brought deep rhythmic instinct and dynamic control to one of modern hard rock's biggest bands. Jay Weinberg redefined Slipknot's percussive identity across three studio albums, channeling his predecessor Joey Jordison's ferocity while stamping precision-based explosive energy onto the band's massive live and studio work.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: Shannon Larkin played with Wrathchild America (1989–1991) and Ugly Kid Joe 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

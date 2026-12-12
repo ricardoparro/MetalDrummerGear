@@ -1,6 +1,6 @@
 # Dave Lombardo vs Chris Adler — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dave Lombardo (Slayer) and Chris Adler (Lamb of God).
+> Side-by-side gear comparison between Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) and Chris Adler (ex-Lamb of God / Firstborne).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/dave-lombardo-vs-chris-adler
 
@@ -67,4 +67,4 @@ A: No direct collaboration exists between the two, though both drummers moved in
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

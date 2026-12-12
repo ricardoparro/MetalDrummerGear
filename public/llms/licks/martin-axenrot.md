@@ -1,6 +1,6 @@
 # Martin Axenrot — Signature Drum Licks & Patterns
 
-**Band:** Opeth | **Genre:** Progressive Metal / Progressive Death Metal | **Lick Count:** 2
+**Band:** ex-Opeth / Bloodbath | **Genre:** Progressive Metal / Progressive Death Metal | **Lick Count:** 2
 
 ---
 
@@ -81,4 +81,4 @@ Martin Axenrot's style is defined by precision, timing, and genre-defining groov
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

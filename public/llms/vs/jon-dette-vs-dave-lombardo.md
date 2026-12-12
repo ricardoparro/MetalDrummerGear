@@ -1,6 +1,6 @@
 # Jon Dette vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Jon Dette (Slayer) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Jon Dette (ex-Slayer) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/jon-dette-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: After his 1996-97 Slayer touring stint, Jon Dette returned to Testament for a
 
 ---
 
-*Last updated: 2026-11-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

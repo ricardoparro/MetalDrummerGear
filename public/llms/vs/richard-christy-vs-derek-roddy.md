@@ -1,6 +1,6 @@
 # Richard Christy vs Derek Roddy — Drum Kit Comparison
 
-> Side-by-side gear comparison between Richard Christy (Death / Iced Earth) and Derek Roddy (Hate Eternal / Nile).
+> Side-by-side gear comparison between Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) and Derek Roddy (Hate Eternal / Nile).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/richard-christy-vs-derek-roddy
 
@@ -67,4 +67,4 @@ A: Richard Christy plays a Pearl Masters Custom kit with a 14x6.5" Pearl Masters
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

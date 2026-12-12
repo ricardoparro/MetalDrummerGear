@@ -1,6 +1,6 @@
 # Chris Adler vs Joey Jordison — Drum Kit Comparison
 
-> Side-by-side gear comparison between Chris Adler (Lamb of God) and Joey Jordison (Slipknot).
+> Side-by-side gear comparison between Chris Adler (ex-Lamb of God / Firstborne) and Joey Jordison (Slipknot).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/chris-adler-vs-joey-jordison
 
@@ -67,4 +67,4 @@ A: Chris Adler uses Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Dark Crash
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

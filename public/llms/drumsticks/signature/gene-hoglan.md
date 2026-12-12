@@ -1,6 +1,6 @@
 # What Drumsticks Does Gene Hoglan Use? ProMark Classic Forward 2B (TX2B family)
 
-**Band:** Death / Testament / Dethklok | **Brand:** ProMark | **Model:** Classic Forward 2B (TX2B family)
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel | **Brand:** ProMark | **Model:** Classic Forward 2B (TX2B family)
 
 ---
 
@@ -47,4 +47,4 @@ A: It's an artist endorsement of a stock ProMark model, not a custom signature s
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

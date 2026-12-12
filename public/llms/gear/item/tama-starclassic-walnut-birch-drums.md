@@ -20,7 +20,7 @@ Tama Starclassic Walnut/Birch drums combine the warmth and low-end of walnut wit
 
 ## Drummers Who Use This
 
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death / Testament / Dethklok)
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (ex-Death / ex-Testament / ex-Dethklok / Dark Angel)
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira)
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) (Mastodon)
 
@@ -40,4 +40,4 @@ A: Gene Hoglan, Mario Duplantier, Brann Dailor use the Tama Starclassic Walnut/B
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

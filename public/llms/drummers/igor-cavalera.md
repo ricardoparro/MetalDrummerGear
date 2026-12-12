@@ -6,7 +6,7 @@ country: "Brazil"
 primary_brand: "Yamaha"
 profile_url: "https://metalforge.io/drummer/igor-cavalera"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-12"
 ---
 
 # Igor Cavalera — Drum Kit & Gear Setup
@@ -110,8 +110,8 @@ Igor Cavalera's drumming style revolutionized metal by incorporating Brazilian t
 
 ## Endorsements
 
-- [Tama Drums](https://www.tama.com)
-- [Paiste Cymbals](https://www.paiste.com)
+- [Yamaha Drums](https://www.yamaha.com)
+- [Zildjian Cymbals](https://zildjian.com)
 - [Vic Firth Sticks](https://vicfirth.zildjian.com)
 - [Remo Drumheads](https://remo.com)
 
@@ -236,4 +236,4 @@ Dated brand-endorsement timeline: [Igor Cavalera's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

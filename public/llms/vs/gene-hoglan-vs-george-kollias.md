@@ -1,6 +1,6 @@
 # Gene Hoglan vs George Kollias — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and George Kollias (Nile).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and George Kollias (Nile).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-george-kollias
 
@@ -67,4 +67,4 @@ A: Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride,
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

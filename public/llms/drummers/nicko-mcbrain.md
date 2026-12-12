@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "British"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-12"
 ---
 
 # Nicko McBrain — Drum Kit & Gear Setup
@@ -22,19 +22,19 @@ Nicko McBrain's drum kit and gear setup. Nicko McBrain is a professional metal d
 | Genre | Heavy Metal / NWOBHM |
 | Country | UK |
 | Primary brand | British |
-| Drum kit | British Drum Co. |
-| Signature snare | Sonor Nicko McBrain Signature 14x6.5" |
-| Sticks | Vic Firth Nicko McBrain Signature |
+| Drum kit | British Drum Co. Icarus (2023 tour) |
+| Signature snare | British Drum Co. Talisman |
+| Sticks | Vic Firth Nicko McBrain Boomer |
 
 ## Kit Overview
 
-Nicko McBrain plays a British Drum Co. kit — the setup he has refined into one of heavy metal's most recognizable drum sets, powering Iron Maiden's galloping rhythms through four decades of arena touring. The cornerstone of the Nicko McBrain drum set is his Sonor Nicko McBrain Signature snare (14×6.5"), delivering the warm, authoritative crack that drives Iron Maiden's twin-guitar arrangements with the presence needed for the band's massive live productions.
+Nicko McBrain’s 2023 Iron Maiden touring kit paired a British Drum Co. Icarus with a black Talisman snare. Eight rack toms and an 18-inch floor tom gave him nine pitches to work with before he reached the single 24-inch bass drum. A DW 9000 single pedal handled the kick.
 
-Paiste 2002 and Signature Series cymbals define the tonal character of the Nicko McBrain drum kit: 14" Sound Edge Hi-Hats for the precisely articulated patterns central to Iron Maiden's gallop rhythm; 16" and 18" Power Crashes for explosive accents; a 22" Power Ride for rhythmic clarity across marathon live sets; and a 20" China for aggressive punctuation on section transitions. Vic Firth Nicko McBrain Signature sticks and Remo Emperor drumheads complete the rig. What defines the Nicko McBrain drum set above all else is its single bass drum pedal — no double bass, no second kick drum. His legendary single-pedal technique, proven on landmark albums including Piece of Mind (1983), Powerslave (1984), and Somewhere in Time (1986), achieves the galloping power most metal drummers require double-bass setups to match.
+For The Future Past tour he used Code drumheads, including custom snare and tom heads. His Paiste setup included a 22-inch Powerslave ride, 15-inch hi-hats, a 13-inch Heavy Bell and a 22-inch Heavy China. The aged finish on the cymbals echoed the copper finish of the kit hardware.
 
 ## Biography
 
-Nicko McBrain (born Michael Henry McBrain in 1952) is an English drummer best known as the longtime drummer of Iron Maiden since 1982. With his distinctive galloping style, intricate hi-hat work, and powerful single bass drum technique, Nicko has been instrumental in defining Iron Maiden's signature sound. Before joining Maiden, he played with Trust and Pat Travers Band. His drumming on classic albums like "Powerslave," "Somewhere in Time," and "Seventh Son of a Seventh Son" showcases his ability to combine speed, precision, and musicality. Notable for refusing to use a double bass pedal, Nicko achieves remarkable speed with a single pedal technique.
+Nicko McBrain (born Michael Henry McBrain in 1952) is an English drummer best known as the longtime drummer of Iron Maiden since 1982. With his distinctive galloping style, intricate hi-hat work, and powerful single bass drum technique, Nicko has been instrumental in defining Iron Maiden's signature sound. He retired from touring in December 2024 following a 2023 stroke but remains an official/studio member; Simon Dawson has served as touring drummer since 2025. Before joining Maiden, he played with Trust and Pat Travers Band. His drumming on classic albums like "Powerslave," "Somewhere in Time," and "Seventh Son of a Seventh Son" showcases his ability to combine speed, precision, and musicality. Notable for refusing to use a double bass pedal, Nicko achieves remarkable speed with a single pedal technique.
 
 Nicko McBrain (born Michael Henry McBrain; June 5, 1952, in Hackney, London, England) is a British drummer best known as the longtime drummer for heavy metal legends Iron Maiden since 1982. He replaced Clive Burr and has been the band's drummer through their most commercially successful era.
 
@@ -99,12 +99,12 @@ Nicko McBrain's drumming style is defined by his preference for single bass drum
 
 ## Gear
 
-- **Drums:** British Drum Co.
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
-- **Heads:** Remo Emperor
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Snare:** British Drum Co. Talisman
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
+- **Heads:** Code drumheads
 
 See the [Nicko McBrain vs Scott Travis](/vs/scott-travis-vs-nicko-mcbrain) comparison for a full breakdown of Iron Maiden's single-pedal gallop vs Judas Priest's double-bass power.
 
@@ -113,7 +113,7 @@ See the [Nicko McBrain vs Scott Travis](/vs/scott-travis-vs-nicko-mcbrain) compa
 - [British Drum Co.](https://www.britishdrumco.com/artists/nicko-mcbrain)
 - [Paiste Cymbals](https://www.paiste.com)
 - [Vic Firth Sticks](https://vicfirth.zildjian.com)
-- [Remo Drumheads](https://remo.com)
+- [Code Drum Heads](https://www.codedrumheads.co.uk/)
 
 ## Notable Performances
 
@@ -249,4 +249,4 @@ Dated brand-endorsement timeline: [Nicko McBrain's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

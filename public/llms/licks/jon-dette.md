@@ -1,6 +1,6 @@
 # Jon Dette — Signature Drum Licks & Patterns
 
-**Band:** Slayer | **Genre:** Thrash Metal | **Lick Count:** 3
+**Band:** ex-Slayer | **Genre:** Thrash Metal | **Lick Count:** 3
 
 ---
 
@@ -102,4 +102,4 @@ Jon Dette's style is defined by precision, timing, and genre-defining grooves. K
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

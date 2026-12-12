@@ -1,6 +1,6 @@
 # Flo Mounier vs Pete Sandoval — Drum Kit Comparison
 
-> Side-by-side gear comparison between Flo Mounier (Cryptopsy) and Pete Sandoval (Morbid Angel).
+> Side-by-side gear comparison between Flo Mounier (Cryptopsy) and Pete Sandoval (Terrorizer (ex-Morbid Angel)).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/flo-mounier-vs-pete-sandoval
 
@@ -66,4 +66,4 @@ A: Both are foundational. Pete Sandoval is credited as one of the key inventors 
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

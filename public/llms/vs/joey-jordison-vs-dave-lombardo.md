@@ -1,6 +1,6 @@
 # Joey Jordison vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Joey Jordison (Slipknot) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Joey Jordison (Slipknot) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/joey-jordison-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: Joey Jordison uses Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18"
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

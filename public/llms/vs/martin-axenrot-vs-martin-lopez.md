@@ -1,6 +1,6 @@
 # Martin Axenrot vs Martin Lopez — Drum Kit Comparison
 
-> Side-by-side gear comparison between Martin Axenrot (Opeth) and Martin Lopez (Soen / ex-Opeth).
+> Side-by-side gear comparison between Martin Axenrot (ex-Opeth / Bloodbath) and Martin Lopez (Soen / ex-Opeth).
 
 **Category:** Progressive Metal · **URL:** https://metalforge.io/vs/martin-axenrot-vs-martin-lopez
 
@@ -67,4 +67,4 @@ A: Martin Axenrot plays a custom hand-made DW kit with maple/gum shells and SABI
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

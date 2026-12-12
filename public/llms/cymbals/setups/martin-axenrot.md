@@ -1,6 +1,6 @@
 # What Cymbals Does Martin Axenrot Use? Full Setup
 
-**Band:** Opeth | **Brand(s):** SABIAN
+**Band:** ex-Opeth / Bloodbath | **Brand(s):** SABIAN
 
 ---
 
@@ -43,4 +43,4 @@ A: Martin Axenrot plays SABIAN cymbals: 15" HHX Groove Hats, 18" HHX Evolution O
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

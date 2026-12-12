@@ -21,7 +21,7 @@ The Tama Iron Cobra 900 is one of the most popular double bass pedals in metal d
 ## Drummers Who Use This
 
 - [Lars Ulrich](https://metalforge.io/drummer/lars-ulrich) (Metallica)
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death / Testament / Dethklok)
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (ex-Death / ex-Testament / ex-Dethklok / Dark Angel)
 - [Eloy Casagrande](https://metalforge.io/drummer/eloy-casagrande) (Slipknot)
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira)
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) (Mastodon)
@@ -43,4 +43,4 @@ A: Lars Ulrich, Gene Hoglan, Eloy Casagrande, Mario Duplantier, Brann Dailor, Mi
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

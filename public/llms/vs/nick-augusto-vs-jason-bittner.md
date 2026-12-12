@@ -1,6 +1,6 @@
 # Nick Augusto vs Jason Bittner — Drum Kit Comparison
 
-> Side-by-side gear comparison between Nick Augusto (ex-Trivium) and Jason Bittner (Shadows Fall / Overkill / Category 7).
+> Side-by-side gear comparison between Nick Augusto (ex-Trivium) and Jason Bittner (ex-Shadows Fall / Overkill / Category 7).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/nick-augusto-vs-jason-bittner
 
@@ -67,4 +67,4 @@ A: Jason Bittner joined Overkill in 2017, replacing longtime drummer Ron Lipnick
 
 ---
 
-*Last updated: 2026-11-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

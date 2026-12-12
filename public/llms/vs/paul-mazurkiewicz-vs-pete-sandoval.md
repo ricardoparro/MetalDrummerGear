@@ -1,6 +1,6 @@
 # Paul Mazurkiewicz vs Pete Sandoval — Drum Kit Comparison
 
-> Side-by-side gear comparison between Paul Mazurkiewicz (Cannibal Corpse) and Pete Sandoval (Morbid Angel).
+> Side-by-side gear comparison between Paul Mazurkiewicz (Cannibal Corpse) and Pete Sandoval (Terrorizer (ex-Morbid Angel)).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/paul-mazurkiewicz-vs-pete-sandoval
 
@@ -67,4 +67,4 @@ A: The gravity blast (also called the "Morrisound blast" or "rebound blast") is 
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

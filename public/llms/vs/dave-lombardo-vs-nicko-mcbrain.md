@@ -1,6 +1,6 @@
 # Dave Lombardo vs Nicko McBrain — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dave Lombardo (Slayer) and Nicko McBrain (Iron Maiden).
+> Side-by-side gear comparison between Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) and Nicko McBrain (Iron Maiden).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/dave-lombardo-vs-nicko-mcbrain
 
@@ -18,11 +18,11 @@ Slayer's Dave Lombardo vs Iron Maiden's Nicko McBrain. Double bass thrash pionee
 
 ## Nicko McBrain Setup
 
-- **Drums:** British Drum Co.
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Pedals/Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Snare:** British Drum Co. Talisman
+- **Pedals/Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
 
 ## Playing Style
 
@@ -67,4 +67,4 @@ A: Dave Lombardo's drumming on Slayer's "Reign in Blood" (1986) is widely consid
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

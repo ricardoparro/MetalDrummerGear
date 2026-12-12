@@ -1,6 +1,6 @@
 # Gene Hoglan vs Pete Sandoval — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Pete Sandoval (Morbid Angel).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Pete Sandoval (Terrorizer (ex-Morbid Angel)).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-pete-sandoval
 
@@ -67,4 +67,4 @@ A: Gene Hoglan plays a Pearl Reference Pure kit with a Pearl snare (the specific
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

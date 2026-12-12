@@ -1,5 +1,5 @@
 # MetalForge — Metal Drum Gear Guide
-> Last Updated: 2026-11-23 · Source: https://metalforge.io
+> Last Updated: 2026-12-12 · Source: https://metalforge.io
 
 A brand-by-brand guide to the drums, cymbals, pedals, and sticks used by the world's legendary metal drummers. Each brand lists the roster drummers who play it; follow the brand link for the full breakdown.
 
@@ -141,7 +141,7 @@ Used by 17 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [G
 ### Sonor
 Brand page: [/brands/sonor](https://metalforge.io/brands/sonor)
 
-Used by 7 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Nicko McBrain](/llms/drummers/nicko-mcbrain.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md).
+Used by 6 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md).
 
 ### Ludwig
 Brand page: [/brands/ludwig](https://metalforge.io/brands/ludwig)
@@ -175,7 +175,7 @@ Drumhead brands tuned for the attack, durability, and resonance metal playing de
 ### Remo
 Brand page: [/brands/remo](https://metalforge.io/brands/remo)
 
-Used by 28 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Tomas Haake](/llms/drummers/tomas-haake.md), [John Otto](/llms/drummers/john-otto.md), [Mario Duplantier](/llms/drummers/mario-duplantier.md), [Arin Ilejay](/llms/drummers/arin-ilejay.md), [Alex Bent](/llms/drummers/alex-bent.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Bill Ward](/llms/drummers/bill-ward.md), [Ben Koller](/llms/drummers/ben-koller.md), [Martin Lopez](/llms/drummers/martin-lopez.md), [Nicko McBrain](/llms/drummers/nicko-mcbrain.md), [Scott Travis](/llms/drummers/scott-travis.md), [Frost](/llms/drummers/frost.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Abe Cunningham](/llms/drummers/abe-cunningham.md), [Aquiles Priester](/llms/drummers/aquiles-priester.md), [Paul Mazurkiewicz](/llms/drummers/paul-mazurkiewicz.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Tim Yeung](/llms/drummers/tim-yeung.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Sean Reinert](/llms/drummers/sean-reinert.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jon Dette](/llms/drummers/jon-dette.md).
+Used by 27 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Tomas Haake](/llms/drummers/tomas-haake.md), [John Otto](/llms/drummers/john-otto.md), [Mario Duplantier](/llms/drummers/mario-duplantier.md), [Arin Ilejay](/llms/drummers/arin-ilejay.md), [Alex Bent](/llms/drummers/alex-bent.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Bill Ward](/llms/drummers/bill-ward.md), [Ben Koller](/llms/drummers/ben-koller.md), [Martin Lopez](/llms/drummers/martin-lopez.md), [Scott Travis](/llms/drummers/scott-travis.md), [Frost](/llms/drummers/frost.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Abe Cunningham](/llms/drummers/abe-cunningham.md), [Aquiles Priester](/llms/drummers/aquiles-priester.md), [Paul Mazurkiewicz](/llms/drummers/paul-mazurkiewicz.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Tim Yeung](/llms/drummers/tim-yeung.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Sean Reinert](/llms/drummers/sean-reinert.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jon Dette](/llms/drummers/jon-dette.md).
 
 ### Evans
 Brand page: [/brands/evans](https://metalforge.io/brands/evans)
@@ -369,8 +369,8 @@ Official brand endorsement deals documented for roster drummers.
 - Remo Drumheads: https://remo.com
 
 ### Igor Cavalera
-- Tama Drums: https://www.tama.com
-- Paiste Cymbals: https://www.paiste.com
+- Yamaha Drums: https://www.yamaha.com
+- Zildjian Cymbals: https://zildjian.com
 - Vic Firth Sticks: https://vicfirth.zildjian.com
 - Remo Drumheads: https://remo.com
 
@@ -448,7 +448,7 @@ Official brand endorsement deals documented for roster drummers.
 - British Drum Co.: https://www.britishdrumco.com/artists/nicko-mcbrain
 - Paiste Cymbals: https://www.paiste.com
 - Vic Firth Sticks: https://vicfirth.zildjian.com
-- Remo Drumheads: https://remo.com
+- Code Drum Heads: https://www.codedrumheads.co.uk/
 
 ### Scott Travis
 - ddrum Drums: https://www.ddrum.com
@@ -574,9 +574,9 @@ Official brand endorsement deals documented for roster drummers.
 - Remo Drumheads: https://remo.com
 
 ### Nick Menza
-- Tama Drums: https://www.tama.com
-- Zildjian Cymbals: https://zildjian.com
-- Vic Firth Sticks: https://vicfirth.zildjian.com
+- Pearl Drums: https://pearldrum.com
+- Sabian Cymbals: https://sabian.com
+- Vater Sticks: https://vater.com
 - Remo Drumheads: https://remo.com
 
 ### Adrian Erlandsson

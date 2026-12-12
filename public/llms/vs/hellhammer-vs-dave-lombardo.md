@@ -1,6 +1,6 @@
 # Hellhammer vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Hellhammer (Mayhem) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Hellhammer (Mayhem) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/hellhammer-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: Hellhammer favors relentless, atmosphere-first blast beats built for black me
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

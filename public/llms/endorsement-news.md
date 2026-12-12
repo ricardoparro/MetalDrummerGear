@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-01 · 71 drummers tracked · 39 brands
+> Last updated: 2026-12-12 · 71 drummers tracked · 40 brands
 
 ---
 
@@ -19,7 +19,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Axis
 
 - Hellhammer (Mayhem / Dimmu Borgir) — Hardware/Pedals — since 1999 — /drummer/hellhammer
-- Richard Christy (Death) — Hardware/Pedals — since 1998 — /drummer/richard-christy
+- Richard Christy (Charred Walls of the Damned (ex-Death)) — Hardware/Pedals — since 1998 — /drummer/richard-christy
 - Martin Lopez (Soen) — Hardware/Pedals — since 2010 — /drummer/martin-lopez
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Hardware/Pedals — since 2021 — /drummer/alex-bent
 
@@ -27,14 +27,18 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 - Nicko McBrain (Iron Maiden) — Drums — since 2019 — /drummer/nicko-mcbrain
 
+### Code
+
+- Nicko McBrain (Iron Maiden) — Drumheads — since 2023 — /drummer/nicko-mcbrain
+
 ### DW
 
 - Jay Weinberg (ex-Suicidal Tendencies) — Hardware/Pedals — since 2014 — /drummer/jay-weinberg
 - Matt Greiner (August Burns Red) — Hardware/Pedals — since 2016 — /drummer/matt-greiner
 - Mikkey Dee (Scorpions / Motörhead) — Hardware/Pedals — /drummer/mikkey-dee
 - Scott Travis (Judas Priest) — Hardware/Pedals — since 2018 — /drummer/scott-travis
-- Nicko McBrain (Iron Maiden) — Hardware/Pedals — since 1984 — /drummer/nicko-mcbrain
-- Shannon Larkin (Godsmack) — Hardware/Pedals — since 2002 — /drummer/shannon-larkin
+- Nicko McBrain (Iron Maiden) — Hardware/Pedals — /drummer/nicko-mcbrain
+- Shannon Larkin (Godsmack (ex)) — Hardware/Pedals — since 2002 — /drummer/shannon-larkin
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Hardware/Pedals — since 2010 — /drummer/travis-orbin
 - Aquiles Priester (Angra / W.A.S.P.) — Hardware/Pedals — since 2023 — /drummer/aquiles-priester
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Drums — since 2011 — /drummer/arin-ilejay
@@ -44,8 +48,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drums — since 2015 — /drummer/navene-koperweis
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Hardware/Pedals — since 2015 — /drummer/navene-koperweis
 - Ray Luzier (Korn) — Hardware/Pedals — since 2010 — /drummer/ray-luzier
-- Raymond Herrera (Fear Factory) — Hardware/Pedals — since 1995 — /drummer/raymond-herrera
-- Martin Axenrot (Opeth) — Drums — since 2006 — /drummer/martin-axenrot
+- Raymond Herrera (Fear Factory (ex)) — Hardware/Pedals — since 1995 — /drummer/raymond-herrera
+- Martin Axenrot (Bloodbath (ex-Opeth)) — Drums — since 2006 — /drummer/martin-axenrot
 - Matt Garstka (Animals as Leaders) — Drums — since 2021 — /drummer/matt-garstka
 - Sean Reinert (Death / Cynic) — Drums — since 2008 — /drummer/sean-reinert
 - Sean Reinert (Death / Cynic) — Hardware/Pedals — since 2008 — /drummer/sean-reinert
@@ -68,24 +72,24 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Mikkey Dee (Scorpions / Motörhead) — Drumheads — /drummer/mikkey-dee
 - Flo Mounier (Cryptopsy) — Drumheads — since 2012 — /drummer/flo-mounier
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Drumheads — since 2008 — /drummer/vinnie-paul
-- Gene Hoglan (Death / Testament / Dethklok) — Drumheads — since 1980s — /drummer/gene-hoglan
-- Shannon Larkin (Godsmack) — Drumheads — since 2002 — /drummer/shannon-larkin
+- Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Drumheads — since 1980s — /drummer/gene-hoglan
+- Shannon Larkin (Godsmack (ex)) — Drumheads — since 2002 — /drummer/shannon-larkin
 - Dirk Verbeuren (Megadeth) — Drumheads — since 2016 — /drummer/dirk-verbeuren
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Drumheads — since 2010 — /drummer/travis-orbin
 - Blake Richardson (Between the Buried and Me) — Drumheads — since 2018 — /drummer/blake-richardson
 - Chris Turner (Oceans Ate Alaska) — Drumheads — since 2017 — /drummer/chris-turner
 - Derek Roddy (Hate Eternal) — Drumheads — since 2001 — /drummer/derek-roddy
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Drumheads — since 2014 — /drummer/hannes-grossmann
-- Jason Bittner (Shadows Fall / Overkill) — Drumheads — since 1997 — /drummer/jason-bittner
+- Jason Bittner (ex-Shadows Fall / Overkill) — Drumheads — since 1997 — /drummer/jason-bittner
 - Jocke Wallgren (Amon Amarth) — Drumheads — since 2016 — /drummer/jocke-wallgren
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumheads — since 2015 — /drummer/navene-koperweis
 - Ray Luzier (Korn) — Drumheads — since 2010 — /drummer/ray-luzier
 - Daray (Dimmu Borgir) — Drumheads — since 2008 — /drummer/daray
-- Martin Axenrot (Opeth) — Drumheads — since 2006 — /drummer/martin-axenrot
+- Martin Axenrot (Bloodbath (ex-Opeth)) — Drumheads — since 2006 — /drummer/martin-axenrot
 - Art Cruz (Lamb of God) — Drumheads — since 2019 — /drummer/art-cruz
 - Adrian Erlandsson (At the Gates) — Drumheads — since 2014 — /drummer/adrian-erlandsson
 - Jimmy DeGrasso (Megadeth) — Drumheads — since 1998 — /drummer/jimmy-degrasso
-- Alex Rüdinger (The Faceless) — Drumheads — since 2010s — /drummer/alex-rudinger
+- Alex Rüdinger (Trivium) — Drumheads — since 2010s — /drummer/alex-rudinger
 
 ### Evans / Remo
 
@@ -112,8 +116,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Adler (ex-Lamb of God / Firstborne) — Drums — since 2010s (signature model) — /drummer/chris-adler
 - Matt Greiner (August Burns Red) — Drums — since 2016 — /drummer/matt-greiner
 - Aquiles Priester (Angra / W.A.S.P.) — Drums — since 2023 — /drummer/aquiles-priester
-- Jason Bittner (Shadows Fall / Overkill) — Drums — since 1997 — /drummer/jason-bittner
-- Jason Bittner (Shadows Fall / Overkill) — Hardware/Pedals — since 2002 — /drummer/jason-bittner
+- Jason Bittner (ex-Shadows Fall / Overkill) — Drums — since 1997 — /drummer/jason-bittner
+- Jason Bittner (ex-Shadows Fall / Overkill) — Hardware/Pedals — since 2002 — /drummer/jason-bittner
 
 ### Meinl
 
@@ -127,7 +131,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Cymbals — since 2010 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Cymbals — since 1990s — /drummer/paul-mazurkiewicz
 - Matt Garstka (Animals as Leaders) — Cymbals — since 2012 — /drummer/matt-garstka
-- Alex Rüdinger (The Faceless) — Cymbals — since 2015 — /drummer/alex-rudinger
+- Alex Rüdinger (Trivium) — Cymbals — since 2015 — /drummer/alex-rudinger
 - John Longstreth (Origin) — Cymbals — since 2000s — /drummer/john-longstreth
 
 ### Monolit
@@ -170,10 +174,10 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Inferno (Behemoth) — Drums — since 2000s — /drummer/inferno
 - Jaska Raatikainen (Children of Bodom) — Drums — since 2004 — /drummer/jaska-raatikainen
 - Jaska Raatikainen (Children of Bodom) — Hardware/Pedals — since 2000s — /drummer/jaska-raatikainen
-- Paul Bostaph (Slayer / Testament / Exodus) — Drums — since 2015 — /drummer/paul-bostaph
-- Paul Bostaph (Slayer / Testament / Exodus) — Hardware/Pedals — since 2015 — /drummer/paul-bostaph
-- Gene Hoglan (Death / Testament / Dethklok) — Drums — since 2018 — /drummer/gene-hoglan
-- Gene Hoglan (Death / Testament / Dethklok) — Hardware/Pedals — since 2018 — /drummer/gene-hoglan
+- Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Drums — since 2015 — /drummer/paul-bostaph
+- Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Hardware/Pedals — since 2015 — /drummer/paul-bostaph
+- Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Drums — since 2018 — /drummer/gene-hoglan
+- Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Hardware/Pedals — since 2018 — /drummer/gene-hoglan
 - Daniel Erlandsson (Arch Enemy) — Drums — since 2001 — /drummer/daniel-erlandsson
 - Daniel Erlandsson (Arch Enemy) — Hardware/Pedals — since 2001 — /drummer/daniel-erlandsson
 - Jocke Wallgren (Amon Amarth) — Drums — since 2016 — /drummer/jocke-wallgren
@@ -184,7 +188,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Mazurkiewicz (Cannibal Corpse) — Drums — since 1990s — /drummer/paul-mazurkiewicz
 - Paul Mazurkiewicz (Cannibal Corpse) — Hardware/Pedals — since 1990s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drums — since 2013 — /drummer/ray-luzier
-- Richard Christy (Death) — Drums — since 1998 — /drummer/richard-christy
+- Richard Christy (Charred Walls of the Damned (ex-Death)) — Drums — since 1998 — /drummer/richard-christy
 - Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2009 — /drummer/ryan-van-poederooyen
 - Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2009 — /drummer/ryan-van-poederooyen
 - Daray (Dimmu Borgir) — Hardware/Pedals — since 2010 — /drummer/daray
@@ -200,15 +204,15 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 - Abe Cunningham (Deftones) — Drumsticks — since 1997 — /drummer/abe-cunningham
 - Nick Augusto (ex-Trivium) — Drumsticks — /drummer/nick-augusto
-- Raymond Herrera (Fear Factory) — Drumsticks — since 1995 — /drummer/raymond-herrera
-- Martin Axenrot (Opeth) — Drumsticks — since 2006 — /drummer/martin-axenrot
+- Raymond Herrera (Fear Factory (ex)) — Drumsticks — since 1995 — /drummer/raymond-herrera
+- Martin Axenrot (Bloodbath (ex-Opeth)) — Drumsticks — since 2006 — /drummer/martin-axenrot
 
 ### ProMark
 
-- Gene Hoglan (Death / Testament / Dethklok) — Drumsticks — since 2018 — /drummer/gene-hoglan
+- Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Drumsticks — since 2018 — /drummer/gene-hoglan
 - Aquiles Priester (Angra / W.A.S.P.) — Drumsticks — since 2023 (signature model) — /drummer/aquiles-priester
 - Daniel Erlandsson (Arch Enemy) — Drumsticks — since 2001 — /drummer/daniel-erlandsson
-- Jason Bittner (Shadows Fall / Overkill) — Drumsticks — since 1997 (signature model) — /drummer/jason-bittner
+- Jason Bittner (ex-Shadows Fall / Overkill) — Drumsticks — since 1997 (signature model) — /drummer/jason-bittner
 
 ### Promark
 
@@ -227,7 +231,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Promark or Vic Firth
 
-- Pete Sandoval (Morbid Angel) — Drumsticks — since 1989 — /drummer/pete-sandoval
+- Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drumsticks — since 1989 — /drummer/pete-sandoval
 
 ### Remo
 
@@ -245,8 +249,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drumheads — since 2002 — /drummer/gavin-harrison
 - Hellhammer (Mayhem / Dimmu Borgir) — Drumheads — since 1988 — /drummer/hellhammer
 - Scott Travis (Judas Priest) — Drumheads — since 1990 — /drummer/scott-travis
-- Nicko McBrain (Iron Maiden) — Drumheads — since 1984 — /drummer/nicko-mcbrain
-- Paul Bostaph (Slayer / Testament / Exodus) — Drumheads — since 2015 — /drummer/paul-bostaph
+- Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Drumheads — since 2015 — /drummer/paul-bostaph
 - Igor Cavalera (Sepultura / Cavalera Conspiracy) — Drumheads — since 2007 — /drummer/igor-cavalera
 - Frost (Satyricon) — Drumheads — since 1996 — /drummer/frost
 - Abe Cunningham (Deftones) — Drumheads — since 1997 — /drummer/abe-cunningham
@@ -256,8 +259,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumheads — since 2011 — /drummer/mike-mangini
 - Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drumheads — since 1988 — /drummer/morgan-agren
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumheads — since 1990s — /drummer/paul-mazurkiewicz
-- Pete Sandoval (Morbid Angel) — Drumheads — since 1989 — /drummer/pete-sandoval
-- Raymond Herrera (Fear Factory) — Drumheads — since 1995 — /drummer/raymond-herrera
+- Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drumheads — since 1989 — /drummer/pete-sandoval
+- Raymond Herrera (Fear Factory (ex)) — Drumheads — since 1995 — /drummer/raymond-herrera
 - Tim Yeung (Morbid Angel) — Drumheads — since 2005 — /drummer/tim-yeung
 - Kevin Talley (Dying Fetus) — Drumheads — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumheads — since 1997 — /drummer/martin-lopez
@@ -269,7 +272,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Remo / Evans
 
-- Richard Christy (Death) — Drumheads — since 1998 — /drummer/richard-christy
+- Richard Christy (Charred Walls of the Damned (ex-Death)) — Drumheads — since 1998 — /drummer/richard-christy
 
 ### SJC
 
@@ -285,19 +288,19 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Mike Portnoy (Dream Theater) — Cymbals — since 1980s — /drummer/mike-portnoy
 - Flo Mounier (Cryptopsy) — Cymbals — since 2012 — /drummer/flo-mounier
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Cymbals — since 1990s — /drummer/vinnie-paul
-- Paul Bostaph (Slayer / Testament / Exodus) — Cymbals — since 2015 — /drummer/paul-bostaph
-- Gene Hoglan (Death / Testament / Dethklok) — Cymbals — since 1991 — /drummer/gene-hoglan
-- Shannon Larkin (Godsmack) — Cymbals — since 2002 — /drummer/shannon-larkin
+- Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Cymbals — since 2015 — /drummer/paul-bostaph
+- Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Cymbals — since 1991 — /drummer/gene-hoglan
+- Shannon Larkin (Godsmack (ex)) — Cymbals — since 2002 — /drummer/shannon-larkin
 - Blake Richardson (Between the Buried and Me) — Cymbals — since 2018 — /drummer/blake-richardson
 - Daniel Erlandsson (Arch Enemy) — Cymbals — since 2014 — /drummer/daniel-erlandsson
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Cymbals — since 2011 — /drummer/mike-mangini
 - Nick Augusto (ex-Trivium) — Cymbals — /drummer/nick-augusto
 - Ray Luzier (Korn) — Cymbals — since 2013 — /drummer/ray-luzier
-- Richard Christy (Death) — Cymbals — since 1998 — /drummer/richard-christy
+- Richard Christy (Charred Walls of the Damned (ex-Death)) — Cymbals — since 1998 — /drummer/richard-christy
 - Ryan Van Poederooyen (Devin Townsend Project) — Cymbals — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Cymbals — since 2005 — /drummer/tim-yeung
 - Kevin Talley (Dying Fetus) — Cymbals — since 2000 — /drummer/kevin-talley
-- Martin Axenrot (Opeth) — Cymbals — since 2006 — /drummer/martin-axenrot
+- Martin Axenrot (Bloodbath (ex-Opeth)) — Cymbals — since 2006 — /drummer/martin-axenrot
 - Nick Menza (Megadeth) — Cymbals — since 1997 — /drummer/nick-menza
 - Adrian Erlandsson (At the Gates) — Cymbals — since 2014 — /drummer/adrian-erlandsson
 - Jimmy DeGrasso (Megadeth) — Cymbals — since 1998 — /drummer/jimmy-degrasso
@@ -321,11 +324,11 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Hellhammer (Mayhem / Dimmu Borgir) — Drums — since 1999 — /drummer/hellhammer
 - Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drums — since 2012 — /drummer/morgan-agren
 - Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
-- Nick Barker (Dimmu Borgir) — Drums — since 1990s — /drummer/nick-barker
+- Nick Barker (Dimmu Borgir (ex)) — Drums — since 1990s — /drummer/nick-barker
 
 ### Tama
 
-- Lars Ulrich (Metallica) — Drums — since 1986 (signature model) — /drummer/lars-ulrich
+- Lars Ulrich (Metallica) — Drums — since 1984 (signature model) — /drummer/lars-ulrich
 - Lars Ulrich (Metallica) — Hardware/Pedals — since 1990s — /drummer/lars-ulrich
 - Tomas Haake (Meshuggah) — Hardware/Pedals — since 2010s — /drummer/tomas-haake
 - Dave Lombardo (Slayer / Dead Cross) — Drums — /drummer/dave-lombardo
@@ -337,7 +340,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Brann Dailor (Mastodon) — Hardware/Pedals — since 2021 — /drummer/brann-dailor
 - Charlie Benante (Anthrax / Pantera (touring)) — Drums — since 1980s — /drummer/charlie-benante
 - Charlie Benante (Anthrax / Pantera (touring)) — Hardware/Pedals — since 2010s — /drummer/charlie-benante
-- Ben Koller (Converge) — Drums — since 2017 — /drummer/ben-koller
+- Ben Koller (Converge) — Drums — since 2009 — /drummer/ben-koller
 - Ben Koller (Converge) — Hardware/Pedals — since 2004 — /drummer/ben-koller
 - Flo Mounier (Cryptopsy) — Drums — since 2012 — /drummer/flo-mounier
 - Flo Mounier (Cryptopsy) — Hardware/Pedals — since 2012 — /drummer/flo-mounier
@@ -355,14 +358,14 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Turner (Oceans Ate Alaska) — Hardware/Pedals — since 2017 — /drummer/chris-turner
 - Derek Roddy (Hate Eternal) — Drums — since 2001 — /drummer/derek-roddy
 - Derek Roddy (Hate Eternal) — Hardware/Pedals — since 2000 — /drummer/derek-roddy
-- Raymond Herrera (Fear Factory) — Drums — since 1995 — /drummer/raymond-herrera
+- Raymond Herrera (Fear Factory (ex)) — Drums — since 1995 — /drummer/raymond-herrera
 - Tim Yeung (Morbid Angel) — Drums — since 2005 — /drummer/tim-yeung
 - Tim Yeung (Morbid Angel) — Hardware/Pedals — since 2005 — /drummer/tim-yeung
 - Daray (Dimmu Borgir) — Drums — since 2014 — /drummer/daray
 - Matt Garstka (Animals as Leaders) — Hardware/Pedals — since 2021 — /drummer/matt-garstka
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drums — since 2017 — /drummer/alex-bent
 - Adrian Erlandsson (At the Gates) — Drums — since 2014 — /drummer/adrian-erlandsson
-- Alex Rüdinger (The Faceless) — Drums — since 2010s — /drummer/alex-rudinger
+- Alex Rüdinger (Trivium) — Drums — since 2010s — /drummer/alex-rudinger
 
 ### Trick
 
@@ -373,7 +376,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 - Jay Weinberg (ex-Suicidal Tendencies) — Drumsticks — since 2014 — /drummer/jay-weinberg
 - Brann Dailor (Mastodon) — Drumsticks — since 2000s — /drummer/brann-dailor
-- Paul Bostaph (Slayer / Testament / Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
+- Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
 - Derek Roddy (Hate Eternal) — Drumsticks — since 2001 — /drummer/derek-roddy
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumsticks — since 2011 — /drummer/mike-mangini
 - Nick Menza (Megadeth) — Drumsticks — since 1997 (signature model) — /drummer/nick-menza
@@ -386,14 +389,14 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Charlie Benante (Anthrax / Pantera (touring)) — Drumsticks — since 1990s — /drummer/charlie-benante
 - Jaska Raatikainen (Children of Bodom) — Drumsticks — since 1990s — /drummer/jaska-raatikainen
 - Ben Koller (Converge) — Drumsticks — since 1999 — /drummer/ben-koller
-- Matt Greiner (August Burns Red) — Drumsticks — since 2017 (signature model) — /drummer/matt-greiner
+- Matt Greiner (August Burns Red) — Drumsticks — since 2009 (signature model) — /drummer/matt-greiner
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drumsticks — since 2007 (signature model) — /drummer/gavin-harrison
 - Hellhammer (Mayhem / Dimmu Borgir) — Drumsticks — since 1999 — /drummer/hellhammer
 - Flo Mounier (Cryptopsy) — Drumsticks — since 1992 — /drummer/flo-mounier
-- Scott Travis (Judas Priest) — Drumsticks — since 2000s — /drummer/scott-travis
+- Scott Travis (Judas Priest) — Drumsticks — since 1990 — /drummer/scott-travis
 - Nicko McBrain (Iron Maiden) — Drumsticks — since 2000s — /drummer/nicko-mcbrain
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Drumsticks — since 1990s — /drummer/vinnie-paul
-- Shannon Larkin (Godsmack) — Drumsticks — since 2002 — /drummer/shannon-larkin
+- Shannon Larkin (Godsmack (ex)) — Drumsticks — since 2002 — /drummer/shannon-larkin
 - Igor Cavalera (Sepultura / Cavalera Conspiracy) — Drumsticks — since 1993 — /drummer/igor-cavalera
 - Frost (Satyricon) — Drumsticks — since 1999 — /drummer/frost
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Drumsticks — since 2010 — /drummer/travis-orbin
@@ -405,7 +408,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumsticks — since 2015 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumsticks — since 2000s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drumsticks — since 2013 — /drummer/ray-luzier
-- Richard Christy (Death) — Drumsticks — since 1998 — /drummer/richard-christy
+- Richard Christy (Charred Walls of the Damned (ex-Death)) — Drumsticks — since 1998 — /drummer/richard-christy
 - Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Drumsticks — since 2005 — /drummer/tim-yeung
 - Daray (Dimmu Borgir) — Drumsticks — since 2008 — /drummer/daray
@@ -444,9 +447,9 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Abe Cunningham (Deftones) — Cymbals — since 2022 — /drummer/abe-cunningham
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Cymbals — since 2010 — /drummer/travis-orbin
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Cymbals — since 2011 — /drummer/arin-ilejay
-- Jason Bittner (Shadows Fall / Overkill) — Cymbals — since 1997 — /drummer/jason-bittner
+- Jason Bittner (ex-Shadows Fall / Overkill) — Cymbals — since 1997 — /drummer/jason-bittner
 - Jocke Wallgren (Amon Amarth) — Cymbals — since 2005 — /drummer/jocke-wallgren
-- Raymond Herrera (Fear Factory) — Cymbals — since 1995 — /drummer/raymond-herrera
+- Raymond Herrera (Fear Factory (ex)) — Cymbals — since 1995 — /drummer/raymond-herrera
 - Martin Lopez (Soen) — Cymbals — since 2010 — /drummer/martin-lopez
 - Sean Reinert (Death / Cynic) — Cymbals — since 2008 — /drummer/sean-reinert
 - Art Cruz (Lamb of God) — Cymbals — since 2019 — /drummer/art-cruz
@@ -457,9 +460,9 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Scott Travis (Judas Priest) — Drums — since 2018 — /drummer/scott-travis
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Drums — since 2008 — /drummer/vinnie-paul
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Hardware/Pedals — since 2008 — /drummer/vinnie-paul
-- Shannon Larkin (Godsmack) — Drums — since 2002 — /drummer/shannon-larkin
-- Pete Sandoval (Morbid Angel) — Drums — since 1989 — /drummer/pete-sandoval
-- Pete Sandoval (Morbid Angel) — Hardware/Pedals — since 1989 — /drummer/pete-sandoval
+- Shannon Larkin (Godsmack (ex)) — Drums — since 2002 — /drummer/shannon-larkin
+- Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drums — since 1989 — /drummer/pete-sandoval
+- Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Hardware/Pedals — since 1989 — /drummer/pete-sandoval
 
 ---
 
@@ -542,6 +545,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 - **1981** (Drums): Signed with Pearl — First kit was Pearl Maxwin, at the start of his time with Slayer, before his later long-running switch to Tama
 - **1986** (Drums): Renewed Pearl deal — Still on Pearl through the Reign in Blood era
+- **2001** (Drums): Switched from Pearl to Tama — Switched to Tama Starclassic Maple upon returning to Slayer in 2001, carried through the reunion era and beyond
 - **2000s** (Cymbals): Signed with Paiste — Signed with Paiste, playing the RUDE Series
 - **undefined** (Drumsticks): Signature product: Promark Dave Lombardo Signature 2Bx — Signature Promark stick model; exact signing year not verified
 - **1980s** (Drumheads): Signed with Remo — Long-running Remo drumhead endorsement
@@ -679,23 +683,23 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **1999** (Drums): Signed with Tama — Joined Converge in 1999 playing standard touring-grade Tama kits through "Jane Doe" (2001)
 - **1999** (Drumsticks): Signed with Vic Firth — Signed with Vic Firth around the same time as joining Converge, settling on American Classic 5B
 - **1999** (Drumheads): Signed with Remo — Signed with Remo drumheads around the same time as joining Converge, settling on Coated heads
-- **2004** (Drums): Switched from Tama (standard) to Tama Starclassic — Upgraded to Tama Starclassic shells and solidified the Zildjian K Custom/A Custom cymbal setup through "Axe to Fall" and "All We Love We Leave Behind"
-- **2004** (Cymbals): Signed with Zildjian — Solidified the Zildjian K Custom & A Custom Series cymbal setup alongside the Tama Starclassic upgrade
-- **2004** (Hardware/Pedals): Signed with Tama — Adopted the Tama Iron Cobra Double Pedal alongside the Starclassic shell upgrade
-- **2017** (Drums): Renewed Tama deal — Settled into the Tama Starclassic Performer B/B birch/bubinga kit still used on "The Dusk in Us" and "Bloodmoon: I"
+- **2004** (Cymbals): Signed with Zildjian — Signed with Zildjian, settling on the K Custom & A Custom Series cymbal setup
+- **2004** (Hardware/Pedals): Signed with Tama — Adopted the Tama Iron Cobra Double Pedal
+- **2009** (Drums): Switched from Tama (standard) to Tama Starclassic Performer B/B — Upgraded to Tama Starclassic Performer B/B birch/bubinga shells for "Axe to Fall," the band's most ambitious production to date — the platform refined across "All We Love We Leave Behind," "The Dusk in Us," and "Bloodmoon: I"
+- **2017** (Drums): Renewed Tama deal — Still on the Tama Starclassic Performer B/B birch/bubinga kit used on "The Dusk in Us" and "Bloodmoon: I"
 - Profile: https://metalforge.io/drummer/ben-koller
 
 ### Matt Greiner (August Burns Red)
 
 - **2003** (Drums): Signed with Pearl — Co-founded August Burns Red playing Pearl Export/Vision kits, with a developing Meinl cymbal endorsement
 - **2003** (Cymbals): Signed with Meinl — Developing Meinl cymbal endorsement alongside the Pearl Export/Vision kits used to co-found August Burns Red
+- **2009** (Drumsticks): Signature product: Vic Firth Matt Greiner Signature Drumsticks — Received a Vic Firth signature stick model with a custom taper and bead
 - **2011** (Drums): Renewed Pearl deal — Upgraded to Pearl Reference kits and solidified the Meinl Byzance cymbal setup around "Leveler" and "Found in Far Away Places"
 - **2011** (Cymbals): Renewed Meinl deal — Solidified the Meinl Byzance cymbal setup around "Leveler" and "Found in Far Away Places", alongside the upgrade to Pearl Reference kits
 - **2016** (Drums): Switched from Pearl to Mapex — Switched to Mapex Black Panther Design Lab and Paiste Formula 602 cymbals for August Burns Red's technically demanding metalcore sets
 - **2016** (Cymbals): Signed with Paiste — Signed with Paiste, pairing Formula 602 cymbals with the new Mapex kit setup
 - **2016** (Drumheads): Signed with Evans — Signed with Evans, running G2 batters and EMAD2 bass drum heads on the new Mapex kit
 - **2016** (Hardware/Pedals): Signed with DW — Signed with DW, running the 9000 Series Double Pedal alongside the new Mapex/Paiste setup
-- **2017** (Drumsticks): Signature product: Vic Firth Matt Greiner Signature Drumsticks — Received a Vic Firth signature stick model with a custom taper and bead
 - Profile: https://metalforge.io/drummer/matt-greiner
 
 ### Mikkey Dee (Scorpions / Motörhead)
@@ -744,6 +748,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **1987** (Cymbals): Signed with Paiste — Established his Paiste endorsement during his Racer X years, before joining Judas Priest
 - **1990** (Drums): Signed with Tama — Debuted on Tama Artstar II kit for "Painkiller," one of metal's most influential drumming performances
 - **1990** (Drumheads): Signed with Remo — Remo heads, established alongside his 1990 Tama Artstar II debut on "Painkiller"
+- **1990** (Drumsticks): Signed with Vic Firth — Vic Firth 5B established from his first Judas Priest sessions on "Painkiller"
 - **2005** (Drums): Switched from Tama to Pearl — Gradual migration to Pearl's Reference Series through the 2000s
 - **2018** (Drums): Switched from Pearl to ddrum — Switched to a ddrum Dominion Series shell pack and DW 9000 Series Double Pedal for "Firepower," carrying through 2024's "Invincible Shield"
 - **2018** (Hardware/Pedals): Switched from null to DW — DW 9000 Series Double Pedal, adopted alongside the ddrum Dominion Series kit switch for "Firepower"
@@ -752,10 +757,11 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 ### Nicko McBrain (Iron Maiden)
 
 - **1984** (Drums): Signed with Pearl — Pearl DLX kit used for the "Powerslave" world tour and "Live After Death"
-- **1984** (Hardware/Pedals): Signed with DW — Adopted a DW 5000 single pedal, kept exclusively (no double bass) throughout his career
+- **1984** (Hardware/Pedals): Signed with DW — Used a DW 5000 single pedal in this period
 - **1985** (Drums): Switched from Pearl to Yamaha — Moved to a Yamaha Recording Custom kit, used through 2010
 - **2010** (Drums): Switched from Yamaha to Sonor — Switched to the Sonor SQ2 signature kit, used until his 2019 British Drum Co. move
-- **2019** (Drums): Switched from Sonor to British Drum Co. — Became a British Drum Co. artist; continues to use his Sonor Nicko McBrain Signature 14"x6.5" snare within the BDC kit
+- **2019** (Drums): Switched from Sonor to British Drum Co. — Became a British Drum Co. artist and toured with a Talisman snare in 2023
+- **2023** (Drumheads): Switched from Remo to Code — Code supplied custom snare and tom heads for The Future Past tour.
 - Profile: https://metalforge.io/drummer/nicko-mcbrain
 
 ### Vinnie Paul (Pantera / Damageplan / Hellyeah)
@@ -767,7 +773,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2008** (Hardware/Pedals): Signed with ddrum — Signed with ddrum hardware alongside the ddrum drums deal
 - Profile: https://metalforge.io/drummer/vinnie-paul
 
-### Paul Bostaph (Slayer / Testament / Exodus)
+### Paul Bostaph (ex-Slayer / Testament / ex-Exodus)
 
 - **1994** (Drums): Signed with Tama — Debut Slayer studio album "Divine Intervention" recorded on a Tama Artstar II kit with Paiste RUDE cymbals
 - **1994** (Cymbals): Signed with Paiste — Paiste RUDE cymbals, paired with his debut Tama Artstar II kit for Slayer's "Divine Intervention"
@@ -782,7 +788,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2015** (Hardware/Pedals): Switched from null to Pearl — Pearl Eliminator Double Pedal, adopted alongside the move to Pearl Masters Maple Complete for "Repentless"
 - Profile: https://metalforge.io/drummer/paul-bostaph
 
-### Gene Hoglan (Death / Testament / Dethklok)
+### Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok))
 
 - **1983** (Drums): Signed with Tama — Debuted on a Tama Superstar kit during his Dark Angel years, developing the metronomic precision that earned him the "Atomic Clock" nickname
 - **1983** (Cymbals): Signed with Zildjian — Paired his Tama kit with Zildjian A Series cymbals from his earliest thrash recordings with Dark Angel
@@ -792,7 +798,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2018** (Drumsticks): Signed with ProMark — Settled on ProMark Classic Forward 2B sticks for his Pearl Reference Pure setup of that era, favoring their balance across marathon touring and clinic schedules
 - Profile: https://metalforge.io/drummer/gene-hoglan
 
-### Shannon Larkin (Godsmack)
+### Shannon Larkin (Godsmack (ex))
 
 - **2002** (Drums): Signed with ddrum — Joined Godsmack in 2002, replacing Tommy Stewart, and brought his ddrum Dios Series kit into the band's platinum-selling run
 - **2002** (Cymbals): Signed with Sabian — Adopted Sabian AAX Series cymbals for the powerful, cutting attack behind Godsmack's "Faceless" (2003) breakthrough
@@ -934,7 +940,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2014** (Drumheads): Signed with Evans — Signed with Evans heads alongside the DW kit switch while co-founding Alkaloid
 - Profile: https://metalforge.io/drummer/hannes-grossmann
 
-### Jason Bittner (Shadows Fall / Overkill)
+### Jason Bittner (ex-Shadows Fall / Overkill)
 
 - **1997** (Drums): Signed with Mapex — Signed with Mapex in Shadows Fall's formative years, settling on the Saturn V shell pack
 - **1997** (Cymbals): Signed with Zildjian — Began his Zildjian relationship alongside the Mapex deal, building the K and A Custom Series setup that still defines his sound
@@ -1001,7 +1007,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2000** (Drumsticks): Signature product: Vic Firth Paul Mazurkiewicz Signature — Developed a Vic Firth signature stick spec — heavier overall weight and a durable wood tip built for the power demands of 180-250 BPM blast beats
 - Profile: https://metalforge.io/drummer/paul-mazurkiewicz
 
-### Pete Sandoval (Morbid Angel)
+### Pete Sandoval (Terrorizer (ex-Morbid Angel))
 
 - **1989** (Drums): Signed with ddrum — ddrum endorser for much of his Morbid Angel career, including the double-bass work that helped invent death metal drumming on "Altars of Madness" (1989); specific kit series unconfirmed
 - **1989** (Drumheads): Signed with Remo — Played Remo heads (Pinstripe or Emperor) going back to the "Altars of Madness" (1989) era; specific model unconfirmed
@@ -1017,7 +1023,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2013** (Drumsticks): Signature product: Vic Firth Ray Luzier Signature — Moved to his own Vic Firth Ray Luzier Signature model starting with "The Paradigm Shift" (2013)
 - Profile: https://metalforge.io/drummer/ray-luzier
 
-### Raymond Herrera (Fear Factory)
+### Raymond Herrera (Fear Factory (ex))
 
 - **1995** (Drums): Signed with Tama — Built his hybrid acoustic/electronic setup around a Tama Starclassic kit with extensive triggering for "Demanufacture" (1995), the album that defined industrial metal drumming; kept unchanged through "Obsolete" (1998) and "Digimortal" (2001)
 - **1995** (Cymbals): Signed with Zildjian — Chose Zildjian Z Custom cymbals for their durability and bright, cutting projection above Fear Factory's down-tuned guitars, starting on "Demanufacture" (1995)
@@ -1027,7 +1033,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **1995** (Hardware/Pedals): Signed with DW — Drove his triggered kit with a DW 5000 Series Double Pedal starting on "Demanufacture" (1995)
 - Profile: https://metalforge.io/drummer/raymond-herrera
 
-### Richard Christy (Death)
+### Richard Christy (Charred Walls of the Damned (ex-Death))
 
 - **1998** (Drums): Signed with Pearl — Recorded Death's final album "The Sound of Perseverance" (1998) on a Pearl Masters Custom maple kit with a deeper-than-typical 22" x 18" kick for the low-end weight Chuck Schuldiner wanted; carried the same kit into Control Denied and Iced Earth
 - **1998** (Cymbals): Signed with Sabian — Paired the Pearl kit with Sabian AA and AAX cymbals (14" AA Regular Hi-Hats, 16" AAX Studio Crash, 20" AA Medium Ride, 18" AAX Chinese) on "The Sound of Perseverance" (1998)
@@ -1042,6 +1048,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2009** (Cymbals): Signed with Sabian — Built his cymbal setup around Sabian AAX and HHX pieces starting with "Addicted" (2009), unchanged through "Deconstruction" (2011) and "Transcendence" (2016)
 - **2009** (Drumsticks): Signed with Vic Firth — First documented Vic Firth relationship, playing American Classic 5B sticks starting with "Addicted" (2009), carried across the Devin Townsend Project catalogue through "Transcendence" (2016)
 - **2009** (Drumheads): Signed with Evans / Remo — Rounded out the Pearl/Sabian rig with Evans and Remo heads starting with "Addicted" (2009), unchanged through the Devin Townsend Project catalogue (2009–2018)
+- **2009** (Hardware/Pedals): Signed with Pearl — First documented Pearl Demon Drive double bass pedal endorsement, starting with "Addicted" (2009)
 - **2011** (Hardware/Pedals): Renewed Pearl deal — Carried the Pearl Demon Drive double bass pedal across "Deconstruction" and "Ghost" (both 2011), released the same day and recorded on the same physical kit
 - Profile: https://metalforge.io/drummer/ryan-van-poederooyen
 
@@ -1074,12 +1081,13 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2015** (Drums): Renewed Pearl deal — Carried the same Pearl Reference Masters setup into Jungle Rot's "Order Shall Prevail" (2015), adapting it to a more groove-oriented death metal context
 - Profile: https://metalforge.io/drummer/kevin-talley
 
-### Martin Axenrot (Opeth)
+### Martin Axenrot (Bloodbath (ex-Opeth))
 
 - **2006** (Drums): Signed with DW — Joined Opeth mid-tour on the Ghost Reveries cycle in 2006, playing a custom hand-made DW kit with maple/gum shells — the same setup he described in a 2016 MusicRadar interview around the Sorceress cycle
 - **2006** (Cymbals): Signed with Sabian — SABIAN artist endorsing HHX / AAX Series cymbals since joining Opeth in 2006, per SABIAN's own artist page
 - **2006** (Drumsticks): Signed with Pro-Mark — Pro-Mark endorsee since joining Opeth in 2006
 - **2006** (Drumheads): Signed with Evans — Evans drumhead endorsee since joining Opeth in 2006
+- **2021** (Drums): Ended Opeth endorsement — Left Opeth in November 2021 citing conflict of interest and refusal to be vaccinated against COVID-19, replaced by Waltteri Vayrynen in 2022; gear endorsements (DW, Sabian, Pro-Mark, Evans) unaffected
 - Profile: https://metalforge.io/drummer/martin-axenrot
 
 ### Martin Lopez (Soen)
@@ -1177,13 +1185,13 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2008** (Drums): Signature product: Pearl JD1455 Signature Snare — Pearl unveiled his 14x5.5" hammered brass, gold-plated-hardware signature snare at the 2008 NAMM Show
 - Profile: https://metalforge.io/drummer/jimmy-degrasso
 
-### Nick Barker (Dimmu Borgir)
+### Nick Barker (Dimmu Borgir (ex))
 
 - **1993** (Drums): Signed with Sonor — Sonor's own artist page credits his Sonor endorsement back through his 1993–1999 tenure in Cradle of Filth, recording "The Principle of Evil Made Flesh" (1994) and "Cruelty and the Beast" (1998)
 - **1999** (Drums): Renewed Sonor deal — Continued on Sonor through his 1999–2004 run in Dimmu Borgir, recording "Puritanical Euphoric Misanthropia" (2001) and "Death Cult Armageddon" (2003)
 - Profile: https://metalforge.io/drummer/nick-barker
 
-### Alex Rüdinger (The Faceless)
+### Alex Rüdinger (Trivium)
 
 - **2013** (Drums): Signed with Tama — Became a Tama Drums artist around his tenure in The Faceless and the launch of Conquering Dystopia, playing the Starclassic Performer B/B kit listed on Tama's own artist page
 - **2013** (Drumheads): Signed with Evans — Evans' own artist page credits his head setup — a UV EQ4 Coated bass batter, G2 Clear tom batters, and an HD Dry snare batter
@@ -1214,4 +1222,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

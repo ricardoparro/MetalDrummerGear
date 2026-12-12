@@ -26,7 +26,7 @@ Eloy Casagrande (Slipknot) vs Jay Weinberg (ex-Slipknot). Both drummers carried 
 
 ## Playing Style
 
-Eloy Casagrande rose through Sepultura before joining Slipknot in 2024, bringing razor-sharp groove, thunderous double bass, and a thrash-meets-modern-metal authority to the biggest stage in the genre. Jay Weinberg redefined Slipknot's percussive identity across four albums, channeling predecessor Joey Jordison's ferocity while stamping his own precision-based identity on the band's live and studio work.
+Eloy Casagrande rose through Sepultura before joining Slipknot in 2024, bringing razor-sharp groove, thunderous double bass, and a thrash-meets-modern-metal authority to the biggest stage in the genre. Jay Weinberg redefined Slipknot's percussive identity across three studio albums, channeling predecessor Joey Jordison's ferocity while stamping his own precision-based identity on the band's live and studio work.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: Both are exceptional. Eloy's groove-driven thrash power suits Slipknot's cata
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

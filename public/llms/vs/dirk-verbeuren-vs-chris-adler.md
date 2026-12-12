@@ -1,6 +1,6 @@
 # Dirk Verbeuren vs Chris Adler — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dirk Verbeuren (Megadeth) and Chris Adler (Lamb of God).
+> Side-by-side gear comparison between Dirk Verbeuren (Megadeth) and Chris Adler (ex-Lamb of God / Firstborne).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/dirk-verbeuren-vs-chris-adler
 
@@ -67,4 +67,4 @@ A: Dirk Verbeuren uses Meinl Byzance Brilliant & Classics Custom Dark Series (14
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

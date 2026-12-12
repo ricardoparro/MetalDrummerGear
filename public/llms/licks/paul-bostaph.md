@@ -1,6 +1,6 @@
 # Paul Bostaph — Signature Drum Licks & Patterns
 
-**Band:** Slayer | **Genre:** Thrash Metal | **Lick Count:** 3
+**Band:** ex-Slayer / Testament | **Genre:** Thrash Metal | **Lick Count:** 3
 
 ---
 
@@ -109,4 +109,4 @@ Paul Bostaph's style is defined by precision, timing, and genre-defining grooves
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

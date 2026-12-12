@@ -1,24 +1,24 @@
 ---
 name: "Bill Ward"
-band: "Black Sabbath"
+band: "ex-Black Sabbath"
 genre: "Heavy Metal / Hard Rock / Blues Rock"
 country: "UK"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/bill-ward"
 source: "https://metalforge.io"
-last_updated: "2026-11-14"
+last_updated: "2026-12-12"
 ---
 
 # Bill Ward — Drum Kit & Gear Setup
 
-Bill Ward's drum kit and gear setup. Bill Ward is a professional metal drummer best known for their work with Black Sabbath, a defining act in heavy metal / hard rock / blues rock.
+Bill Ward's drum kit and gear setup. Bill Ward is a professional metal drummer best known for their work with ex-Black Sabbath, a defining act in heavy metal / hard rock / blues rock.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Bill Ward |
-| Band | Black Sabbath |
+| Band | ex-Black Sabbath |
 | Genre | Heavy Metal / Hard Rock / Blues Rock |
 | Country | UK |
 | Primary brand | Ludwig |
@@ -284,4 +284,4 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

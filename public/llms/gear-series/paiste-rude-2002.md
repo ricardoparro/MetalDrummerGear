@@ -13,7 +13,7 @@
 ## Metal Drummers Who Use the Paiste RUDE & 2002
 
 - **[Joey Jordison](https://metalforge.io/drummer/joey-jordison)** (Slipknot) — 14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride
-- **[Dave Lombardo](https://metalforge.io/drummer/dave-lombardo)** (Slayer) — 15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China
+- **[Dave Lombardo](https://metalforge.io/drummer/dave-lombardo)** (ex-Slayer / Dead Cross / Mr. Bungle) — 15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China
 - **[Charlie Benante](https://metalforge.io/drummer/charlie-benante)** (Anthrax / S.O.D. / Pantera) — 14" Hi-Hats, 18" & 19" Crashes, 20" Power Ride, 18" China
 - **[Scott Travis](https://metalforge.io/drummer/scott-travis)** (Judas Priest) — 14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 22" RUDE Power Ride, 18" RUDE China
 - **[Daray](https://metalforge.io/drummer/daray)** (Dimmu Borgir / Vader) — 14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride
@@ -28,7 +28,7 @@ See all 5 drummers on the [Paiste RUDE & 2002 gear page](https://metalforge.io/g
 
 ## Why Metal Drummers Choose the Paiste RUDE & 2002
 
-The Paiste RUDE & 2002 cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Joey Jordison (Slipknot), Dave Lombardo (Slayer), Charlie Benante (Anthrax / S.O.D. / Pantera) choose this series because it can punch through high-gain guitar walls in live and studio settings. The RUDE & 2002 line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
+The Paiste RUDE & 2002 cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Joey Jordison (Slipknot), Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle), Charlie Benante (Anthrax / S.O.D. / Pantera) choose this series because it can punch through high-gain guitar walls in live and studio settings. The RUDE & 2002 line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
 
 ## Frequently Asked Questions
 
@@ -46,4 +46,4 @@ A: MetalForge tracks all Paiste series used by professional metal drummers. Visi
 
 ---
 
-*Source: [metalforge.io/gear/paiste/rude-2002/drummers-using](https://metalforge.io/gear/paiste/rude-2002/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/paiste/rude-2002/drummers-using](https://metalforge.io/gear/paiste/rude-2002/drummers-using) · Last updated: 2026-12-12*

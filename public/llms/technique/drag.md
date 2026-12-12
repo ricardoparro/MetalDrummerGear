@@ -34,7 +34,7 @@ The drag is one of the original rudiments in the 26 American Standard Rudiments 
 
 ## Drummers Who Define Drag (Ruff)
 
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Applies drag-based figures within intricate, rudiment-derived fills to add texture without full roll density
 - [Gavin Harrison](https://metalforge.io/drummer/gavin-harrison) (Porcupine Tree / King Crimson) — Uses drag-style ornamentation to add subtle texture around dynamic, ghost-note-dense phrasing
 - [Matt Garstka](https://metalforge.io/drummer/matt-garstka) (Animals as Leaders) — Draws on drag and rudiment-derived ornaments when constructing linear, jazz-influenced fills
 
@@ -58,13 +58,13 @@ A: The drag, also called a ruff, is a rudiment built from two quiet grace notes 
 A: Drag (Ruff) is typically played around Any.
 
 **Q: Who is the best drag (ruff) drummer?**
-A: Mike Mangini (Dream Theater) is among the most cited drag (ruff) drummers, alongside Gavin Harrison, Matt Garstka.
+A: Mike Mangini (Godsmack) is among the most cited drag (ruff) drummers, alongside Gavin Harrison, Matt Garstka.
 
 **Q: How do I learn drag (ruff)?**
 A: Start by mastering the fundamentals: Isolate the two grace notes first - practice a quiet, quick double-stroke bounce on one hand alone until it sounds even and controlled; Add a single accented main stroke immediately after the grace notes, keeping a clear volume contrast between the soft drag and the loud accent; Practice the drag with the main stroke on the same hand that played the grace notes before trying the opposite-hand version. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use drag (ruff)?**
-A: Some of the most prominent practitioners include Mike Mangini (Dream Theater), Gavin Harrison (Porcupine Tree / King Crimson), Matt Garstka (Animals as Leaders). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Mike Mangini (Godsmack), Gavin Harrison (Porcupine Tree / King Crimson), Matt Garstka (Animals as Leaders). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn drag (ruff)?**
 A: Drag (Ruff) is rated **beginner** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Double Stroke Roll, Paradiddle, Rudiments.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

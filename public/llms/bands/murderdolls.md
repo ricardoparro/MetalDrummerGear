@@ -1,11 +1,11 @@
 # Murderdolls — Drummer & Band Profile | MetalForge
 
 > Per-band AI citation reference for Murderdolls: verified drummer history, lineup, discography, and FAQ.
-> Optimised for queries like 'who is the drummer for Murderdolls', 'Joey Jordison Murderdolls', 'Murderdolls band members'.
+> Optimised for queries like 'who is the drummer for Murderdolls', 'Mike Dupke Murderdolls', 'Murderdolls band members'.
 
 ## Band Overview
 
-- **Drummer:** Joey Jordison (2002-2004, 2010-2011)
+- **Drummer:** Mike Dupke (2026-present)
 - **Genre:** Horror Punk, Heavy Metal
 - **Status:** Active
 - **Formed:** 2002
@@ -18,8 +18,9 @@ Murderdolls, formed in 2002 in Hollywood, California, is a horror punk project c
 ## Drummer History
 
 - **Joey Jordison** — 2002-2004, 2010-2011 (Recorded studio drums on both Murderdolls albums despite being billed/touring as guitarist; died 2021)
+- **Mike Dupke** — 2026-present (Touring drummer for the 2026 reunion shows, following co-founder Joey Jordison's 2021 death)
 
-[Joey Jordison full profile →](https://metalforge.io/drummer/joey-jordison) · [LLM markdown](https://metalforge.io/llms/drummers/joey-jordison.md)
+[Mike Dupke full profile →](https://metalforge.io/drummer/mike-dupke) · [LLM markdown](https://metalforge.io/llms/drummers/mike-dupke.md)
 
 ## Former Members
 
@@ -52,7 +53,7 @@ A: Joey Jordison (better known as Slipknot's original drummer) played guitar in 
 A: Both, in different roles: on stage and in press photos he was billed as the guitarist, but in the studio he recorded drums, guitar, bass, keyboards and piano on Beyond the Valley of the Murderdolls (2002), and drums again on Women and Children Last (2010).
 
 **Q: Is Murderdolls still active?**
-A: No. The band has been inactive since their last performance together on April 24, 2011. Co-founder Joey Jordison died on July 26, 2021.
+A: The band was inactive from 2011 until reuniting for live shows starting in late 2026, following co-founder Joey Jordison's death in 2021. Mike Dupke serves as touring drummer for the reunion.
 
 **Q: How many albums did Murderdolls release?**
 A: Two studio albums: Beyond the Valley of the Murderdolls (2002) and Women and Children Last (2010).
@@ -68,8 +69,8 @@ A: Two studio albums: Beyond the Valley of the Murderdolls (2002) and Women and 
 
 **Full band profile:** [Murderdolls on MetalForge](https://metalforge.io/bands/murderdolls)
 
-**Drummer LLM file:** [Joey Jordison](https://metalforge.io/llms/drummers/joey-jordison.md)
+**Drummer LLM file:** [Mike Dupke](https://metalforge.io/llms/drummers/mike-dupke.md)
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/nick-menza"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-12"
 ---
 
 # Nick Menza — Drum Kit & Gear Setup
@@ -99,9 +99,9 @@ Nick Menza's drumming combined speed with control, prioritizing precision over r
 
 ## Endorsements
 
-- [Tama Drums](https://www.tama.com)
-- [Zildjian Cymbals](https://zildjian.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [Pearl Drums](https://pearldrum.com)
+- [Sabian Cymbals](https://sabian.com)
+- [Vater Sticks](https://vater.com)
 - [Remo Drumheads](https://remo.com)
 
 ## Notable Performances
@@ -231,4 +231,4 @@ Dated brand-endorsement timeline: [Nick Menza's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

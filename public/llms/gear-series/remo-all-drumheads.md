@@ -19,7 +19,7 @@
 - **[Alex Bent](https://metalforge.io/drummer/alex-bent)** (ex-Trivium / Arkaik / Dragonlord)
 - **[Morgan Ågren](https://metalforge.io/drummer/morgan-agren)** (Mats/Morgan Band / Kaipa / Fredrik Thordendal\)
 - **[Igor Cavalera](https://metalforge.io/drummer/igor-cavalera)** (Sepultura / Cavalera Conspiracy / Soulwax)
-- **[Bill Ward](https://metalforge.io/drummer/bill-ward)** (Black Sabbath)
+- **[Bill Ward](https://metalforge.io/drummer/bill-ward)** (ex-Black Sabbath)
 - **[Ben Koller](https://metalforge.io/drummer/ben-koller)** (Converge / Mutoid Man / Killer Be Killed)
 - **[Martin Lopez](https://metalforge.io/drummer/martin-lopez)** (Soen / ex-Opeth)
 - **[Nicko McBrain](https://metalforge.io/drummer/nicko-mcbrain)** (Iron Maiden)
@@ -35,10 +35,10 @@
 - **[Jaska Raatikainen](https://metalforge.io/drummer/jaska-raatikainen)** (Children of Bodom)
 - **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains)
 - **[Kevin Talley](https://metalforge.io/drummer/kevin-talley)** (Dying Fetus / Misery Index / Six Feet Under)
-- **[Paul Bostaph](https://metalforge.io/drummer/paul-bostaph)** (Slayer)
+- **[Paul Bostaph](https://metalforge.io/drummer/paul-bostaph)** (ex-Slayer / Testament)
 - **[Sean Reinert](https://metalforge.io/drummer/sean-reinert)** (Death / Cynic)
 - **[Nick Menza](https://metalforge.io/drummer/nick-menza)** (Megadeth)
-- **[Jon Dette](https://metalforge.io/drummer/jon-dette)** (Slayer)
+- **[Jon Dette](https://metalforge.io/drummer/jon-dette)** (ex-Slayer)
 
 See all 28 drummers on the [Remo drumheads gear page](https://metalforge.io/gear/remo/all-drumheads/drummers-using).
 
@@ -62,4 +62,4 @@ A: MetalForge tracks all Remo drumheads used by professional metal drummers. Vis
 
 ---
 
-*Source: [metalforge.io/gear/remo/all-drumheads/drummers-using](https://metalforge.io/gear/remo/all-drumheads/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/remo/all-drumheads/drummers-using](https://metalforge.io/gear/remo/all-drumheads/drummers-using) · Last updated: 2026-12-12*

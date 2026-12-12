@@ -1,6 +1,6 @@
 # Dave Lombardo — Signature Drum Licks & Patterns
 
-**Band:** Slayer | **Genre:** Thrash Metal | **Lick Count:** 8
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle | **Genre:** Thrash Metal | **Lick Count:** 8
 
 ---
 
@@ -243,4 +243,4 @@ Dave Lombardo's style is defined by precision, timing, and genre-defining groove
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

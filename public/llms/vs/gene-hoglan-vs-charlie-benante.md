@@ -1,6 +1,6 @@
 # Gene Hoglan vs Charlie Benante — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Charlie Benante (Anthrax / S.O.D. / Pantera).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Charlie Benante (Anthrax / S.O.D. / Pantera).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-charlie-benante
 
@@ -67,4 +67,4 @@ A: Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride,
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

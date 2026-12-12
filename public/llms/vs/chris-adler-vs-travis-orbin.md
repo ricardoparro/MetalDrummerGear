@@ -1,6 +1,6 @@
 # Chris Adler vs Travis Orbin — Drum Kit Comparison
 
-> Side-by-side gear comparison between Chris Adler (Lamb of God) and Travis Orbin (Darkest Hour / ex-Periphery).
+> Side-by-side gear comparison between Chris Adler (ex-Lamb of God / Firstborne) and Travis Orbin (Darkest Hour / ex-Periphery).
 
 **Category:** Progressive Metal · **URL:** https://metalforge.io/vs/chris-adler-vs-travis-orbin
 
@@ -67,4 +67,4 @@ A: Chris Adler's most celebrated work is on Lamb of God's "Ashes of the Wake" (2
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # What Cymbals Does Dave Lombardo Use? Full Setup
 
-**Band:** Slayer | **Brand(s):** Paiste
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle | **Brand(s):** Paiste
 
 ---
 
@@ -41,4 +41,4 @@ A: Dave Lombardo plays Paiste cymbals: 15" RUDE & 2002 Sound Edge Hi-Hats, 18" R
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

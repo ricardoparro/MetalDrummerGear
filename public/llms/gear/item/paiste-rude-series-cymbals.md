@@ -21,7 +21,7 @@ Paiste RUDE cymbals are designed specifically for heavy hitting drummers. Made f
 ## Drummers Who Use This
 
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) (Slipknot)
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (Slayer)
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (ex-Slayer / Dead Cross / Mr. Bungle)
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) (Anthrax / S.O.D. / Pantera)
 - [Inferno](https://metalforge.io/drummer/inferno) (Behemoth)
 
@@ -41,4 +41,4 @@ A: Joey Jordison, Dave Lombardo, Charlie Benante, Inferno use the Paiste RUDE Se
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

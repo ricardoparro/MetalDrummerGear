@@ -1,6 +1,6 @@
 # Jaska Raatikainen vs Bill Ward — Drum Kit Comparison
 
-> Side-by-side gear comparison between Jaska Raatikainen (Children of Bodom) and Bill Ward (Black Sabbath).
+> Side-by-side gear comparison between Jaska Raatikainen (Children of Bodom) and Bill Ward (ex-Black Sabbath).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/jaska-raatikainen-vs-bill-ward
 
@@ -67,4 +67,4 @@ A: Jaska Raatikainen uses Zildjian A Custom & K Custom Series (14" A Custom Hi-H
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

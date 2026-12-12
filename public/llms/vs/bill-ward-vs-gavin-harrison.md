@@ -1,6 +1,6 @@
 # Bill Ward vs Gavin Harrison — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Gavin Harrison (Porcupine Tree / King Crimson).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Gavin Harrison (Porcupine Tree / King Crimson).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-gavin-harrison
 
@@ -67,4 +67,4 @@ A: Yes — Gavin Harrison has won multiple Modern Drummer Reader Poll awards and
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

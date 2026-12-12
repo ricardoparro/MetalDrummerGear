@@ -21,7 +21,7 @@ The Pearl Demon Drive is an advanced double bass pedal featuring the innovative 
 ## Drummers Who Use This
 
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) (Slipknot)
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (Slayer)
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (ex-Slayer / Dead Cross / Mr. Bungle)
 - [Matt Halpern](https://metalforge.io/drummer/matt-halpern) (Periphery)
 - [Inferno](https://metalforge.io/drummer/inferno) (Behemoth)
 
@@ -41,4 +41,4 @@ A: Joey Jordison, Dave Lombardo, Matt Halpern, Inferno use the Pearl Demon Drive
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

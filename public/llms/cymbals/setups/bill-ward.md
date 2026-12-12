@@ -1,6 +1,6 @@
 # What Cymbals Does Bill Ward Use? Full Setup
 
-**Band:** Black Sabbath | **Brand(s):** Zildjian
+**Band:** ex-Black Sabbath | **Brand(s):** Zildjian
 
 ---
 
@@ -39,4 +39,4 @@ A: Bill Ward plays Zildjian cymbals: 14" Avedis Hi-Hats, 16" Avedis Crash, 18" A
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

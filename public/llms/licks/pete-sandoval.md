@@ -1,6 +1,6 @@
 # Pete Sandoval — Signature Drum Licks & Patterns
 
-**Band:** Morbid Angel | **Genre:** Death Metal | **Lick Count:** 3
+**Band:** Terrorizer (ex-Morbid Angel) | **Genre:** Death Metal | **Lick Count:** 3
 
 ---
 
@@ -108,4 +108,4 @@ Pete Sandoval's style is defined by precision, timing, and genre-defining groove
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

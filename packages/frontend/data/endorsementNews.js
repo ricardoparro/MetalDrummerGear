@@ -1780,7 +1780,7 @@ export const ENDORSEMENT_TIMELINE = {
   'paul-bostaph': {
     slug: 'paul-bostaph',
     name: 'Paul Bostaph',
-    band: 'Slayer / Testament / Exodus',
+    band: 'ex-Slayer / Testament / ex-Exodus',
     currentEndorsements: {
       drums: { brand: 'Pearl', model: 'Masters Maple Complete (MCX)', since: '2015' },
       cymbals: { brand: 'Sabian', model: 'AAX Series', since: '2015' },
@@ -2847,7 +2847,7 @@ export const ENDORSEMENT_TIMELINE = {
   'jason-bittner': {
     slug: 'jason-bittner',
     name: 'Jason Bittner',
-    band: 'Shadows Fall / Overkill',
+    band: 'ex-Shadows Fall / Overkill',
     currentEndorsements: {
       drums: { brand: 'Mapex', model: 'Saturn V', since: '1997' },
       cymbals: { brand: 'Zildjian', model: 'K and A Custom Series', since: '1997' },

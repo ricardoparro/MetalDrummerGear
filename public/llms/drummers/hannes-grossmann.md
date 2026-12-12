@@ -6,7 +6,7 @@ country: "Germany"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/hannes-grossmann"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-12"
 ---
 
 # Hannes Grossmann — Drum Kit & Gear Setup
@@ -19,7 +19,7 @@ Hannes Grossmann's drum kit and gear setup. Hannes Grossmann is a professional m
 |---|---|
 | Name | Hannes Grossmann |
 | Band | Obscura / ex-Necrophagist / Alkaloid |
-| All bands | Alkaloid, Obscura, Necrophagist |
+| All bands | Alkaloid, Hate Eternal, Obscura, Necrophagist |
 | Genre | Technical Death Metal |
 | Country | Germany |
 | Primary brand | DW |
@@ -94,6 +94,7 @@ Hannes Grossmann's drumming style is characterized by extraordinary precision, j
 ## Band History
 
 - **Alkaloid** — 2013–present (current)
+- **Hate Eternal** — 2015–2018
 - **Obscura** — 2008–2014
 - **Necrophagist** — 2001–2004
 
@@ -230,4 +231,4 @@ Dated brand-endorsement timeline: [Hannes Grossmann's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

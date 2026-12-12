@@ -1,6 +1,6 @@
 # Dirk Verbeuren vs Paul Bostaph — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dirk Verbeuren (Megadeth) and Paul Bostaph (Slayer).
+> Side-by-side gear comparison between Dirk Verbeuren (Megadeth) and Paul Bostaph (ex-Slayer / Testament).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/dirk-verbeuren-vs-paul-bostaph
 
@@ -67,4 +67,4 @@ A: Paul Bostaph recorded four studio albums with Slayer: "Divine Intervention" (
 
 ---
 
-*Last updated: 2026-11-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

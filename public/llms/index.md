@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-11-23  
+> Last Updated: 2026-12-12  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -30,8 +30,8 @@ This index provides machine-readable links to all content optimized for LLM cons
 |---------|------|-------|---------|--------------|
 | Lars Ulrich | Metallica | Thrash Metal | [Profile](https://metalforge.io/drummer/lars-ulrich) | [Markdown](https://metalforge.io/api/drummer/lars-ulrich/markdown) |
 | Joey Jordison | Slipknot | Nu Metal / Death Metal | [Profile](https://metalforge.io/drummer/joey-jordison) | [Markdown](https://metalforge.io/api/drummer/joey-jordison/markdown) |
-| Gene Hoglan | Death / Testament / Dethklok | Death Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/gene-hoglan) | [Markdown](https://metalforge.io/api/drummer/gene-hoglan/markdown) |
-| Dave Lombardo | Slayer | Thrash Metal | [Profile](https://metalforge.io/drummer/dave-lombardo) | [Markdown](https://metalforge.io/api/drummer/dave-lombardo/markdown) |
+| Gene Hoglan | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | Death Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/gene-hoglan) | [Markdown](https://metalforge.io/api/drummer/gene-hoglan/markdown) |
+| Dave Lombardo | ex-Slayer / Dead Cross / Mr. Bungle | Thrash Metal | [Profile](https://metalforge.io/drummer/dave-lombardo) | [Markdown](https://metalforge.io/api/drummer/dave-lombardo/markdown) |
 | Tomas Haake | Meshuggah | Progressive Metal / Djent | [Profile](https://metalforge.io/drummer/tomas-haake) | [Markdown](https://metalforge.io/api/drummer/tomas-haake/markdown) |
 | George Kollias | Nile | Technical Death Metal | [Profile](https://metalforge.io/drummer/george-kollias) | [Markdown](https://metalforge.io/api/drummer/george-kollias/markdown) |
 | Eloy Casagrande | Slipknot | Nu Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/eloy-casagrande) | [Markdown](https://metalforge.io/api/drummer/eloy-casagrande/markdown) |
@@ -44,11 +44,11 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Danny Carey | Tool | Progressive Metal | [Profile](https://metalforge.io/drummer/danny-carey) | [Markdown](https://metalforge.io/api/drummer/danny-carey/markdown) |
 | Mario Duplantier | Gojira | Progressive Death Metal | [Profile](https://metalforge.io/drummer/mario-duplantier) | [Markdown](https://metalforge.io/api/drummer/mario-duplantier/markdown) |
 | Brann Dailor | Mastodon | Progressive/Sludge Metal | [Profile](https://metalforge.io/drummer/brann-dailor) | [Markdown](https://metalforge.io/api/drummer/brann-dailor/markdown) |
-| Chris Adler | Lamb of God | Groove Metal | [Profile](https://metalforge.io/drummer/chris-adler) | [Markdown](https://metalforge.io/api/drummer/chris-adler/markdown) |
+| Chris Adler | ex-Lamb of God / Firstborne | Groove Metal | [Profile](https://metalforge.io/drummer/chris-adler) | [Markdown](https://metalforge.io/api/drummer/chris-adler/markdown) |
 | Matt Halpern | Periphery | Progressive/Djent | [Profile](https://metalforge.io/drummer/matt-halpern) | [Markdown](https://metalforge.io/api/drummer/matt-halpern/markdown) |
 | Inferno | Behemoth | Black/Death Metal | [Profile](https://metalforge.io/drummer/inferno) | [Markdown](https://metalforge.io/api/drummer/inferno/markdown) |
 | Hellhammer | Mayhem | Black Metal | [Profile](https://metalforge.io/drummer/hellhammer) | [Markdown](https://metalforge.io/api/drummer/hellhammer/markdown) |
-| Pete Sandoval | Morbid Angel | Death Metal | [Profile](https://metalforge.io/drummer/pete-sandoval) | [Markdown](https://metalforge.io/api/drummer/pete-sandoval/markdown) |
+| Pete Sandoval | Terrorizer (ex-Morbid Angel) | Death Metal | [Profile](https://metalforge.io/drummer/pete-sandoval) | [Markdown](https://metalforge.io/api/drummer/pete-sandoval/markdown) |
 | Art Cruz | Lamb of God | Groove Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/art-cruz) | [Markdown](https://metalforge.io/api/drummer/art-cruz/markdown) |
 | Arin Ilejay | ex-Avenged Sevenfold | Heavy Metal / Hard Rock | [Profile](https://metalforge.io/drummer/arin-ilejay) | [Markdown](https://metalforge.io/api/drummer/arin-ilejay/markdown) |
 | Navene Koperweis | Entheos / ex-Animals as Leaders | Progressive Metal / Djent / Technical Death Metal | [Profile](https://metalforge.io/drummer/navene-koperweis) | [Markdown](https://metalforge.io/api/drummer/navene-koperweis/markdown) |
@@ -57,14 +57,14 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Raymond Herrera | Fear Factory / Arkaea / Brujeria | Industrial Metal / Death Metal | [Profile](https://metalforge.io/drummer/raymond-herrera) | [Markdown](https://metalforge.io/api/drummer/raymond-herrera/markdown) |
 | Morgan Ågren | Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects | Progressive Rock / Progressive Metal / Jazz Fusion | [Profile](https://metalforge.io/drummer/morgan-agren) | [Markdown](https://metalforge.io/api/drummer/morgan-agren/markdown) |
 | Igor Cavalera | Sepultura / Cavalera Conspiracy / Soulwax | Thrash Metal / Groove Metal / Death Metal | [Profile](https://metalforge.io/drummer/igor-cavalera) | [Markdown](https://metalforge.io/api/drummer/igor-cavalera/markdown) |
-| Bill Ward | Black Sabbath | Heavy Metal / Hard Rock / Blues Rock | [Profile](https://metalforge.io/drummer/bill-ward) | [Markdown](https://metalforge.io/api/drummer/bill-ward/markdown) |
+| Bill Ward | ex-Black Sabbath | Heavy Metal / Hard Rock / Blues Rock | [Profile](https://metalforge.io/drummer/bill-ward) | [Markdown](https://metalforge.io/api/drummer/bill-ward/markdown) |
 | Nick Augusto | ex-Trivium | Metalcore / Thrash Metal | [Profile](https://metalforge.io/drummer/nick-augusto) | [Markdown](https://metalforge.io/api/drummer/nick-augusto/markdown) |
 | Chris Turner | Oceans Ate Alaska | Progressive Metalcore | [Profile](https://metalforge.io/drummer/chris-turner) | [Markdown](https://metalforge.io/api/drummer/chris-turner/markdown) |
 | Matt Greiner | August Burns Red | Metalcore / Christian Metal | [Profile](https://metalforge.io/drummer/matt-greiner) | [Markdown](https://metalforge.io/api/drummer/matt-greiner/markdown) |
 | Blake Richardson | Between the Buried and Me | Progressive Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/blake-richardson) | [Markdown](https://metalforge.io/api/drummer/blake-richardson/markdown) |
 | Ben Koller | Converge / Mutoid Man / Killer Be Killed | Metalcore / Hardcore Punk / Grindcore | [Profile](https://metalforge.io/drummer/ben-koller) | [Markdown](https://metalforge.io/api/drummer/ben-koller/markdown) |
 | Flo Mounier | Cryptopsy | Technical Death Metal / Brutal Death Metal | [Profile](https://metalforge.io/drummer/flo-mounier) | [Markdown](https://metalforge.io/api/drummer/flo-mounier/markdown) |
-| Jason Bittner | Shadows Fall / Overkill / Category 7 | Thrash Metal / Heavy Metal | [Profile](https://metalforge.io/drummer/jason-bittner) | [Markdown](https://metalforge.io/api/drummer/jason-bittner/markdown) |
+| Jason Bittner | ex-Shadows Fall / Overkill / Category 7 | Thrash Metal / Heavy Metal | [Profile](https://metalforge.io/drummer/jason-bittner) | [Markdown](https://metalforge.io/api/drummer/jason-bittner/markdown) |
 | Martin Lopez | Soen / ex-Opeth | Progressive Metal / Progressive Death Metal | [Profile](https://metalforge.io/drummer/martin-lopez) | [Markdown](https://metalforge.io/api/drummer/martin-lopez/markdown) |
 | Travis Orbin | Darkest Hour / ex-Periphery | Thrash Metal / Progressive Metal / Djent | [Profile](https://metalforge.io/drummer/travis-orbin) | [Markdown](https://metalforge.io/api/drummer/travis-orbin/markdown) |
 | Ryan Van Poederooyen | Devin Townsend Project | Progressive Metal / Extreme Metal | [Profile](https://metalforge.io/drummer/ryan-van-poederooyen) | [Markdown](https://metalforge.io/api/drummer/ryan-van-poederooyen/markdown) |
@@ -76,7 +76,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Frost | Satyricon / 1349 | Black Metal | [Profile](https://metalforge.io/drummer/frost) | [Markdown](https://metalforge.io/api/drummer/frost/markdown) |
 | Gavin Harrison | Porcupine Tree / King Crimson | Progressive Metal / Progressive Rock | [Profile](https://metalforge.io/drummer/gavin-harrison) | [Markdown](https://metalforge.io/api/drummer/gavin-harrison/markdown) |
 | Abe Cunningham | Deftones | Alternative Metal / Nu Metal | [Profile](https://metalforge.io/drummer/abe-cunningham) | [Markdown](https://metalforge.io/api/drummer/abe-cunningham/markdown) |
-| Richard Christy | Death / Iced Earth | Death Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/richard-christy) | [Markdown](https://metalforge.io/api/drummer/richard-christy/markdown) |
+| Richard Christy | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Death Metal / Thrash Metal | [Profile](https://metalforge.io/drummer/richard-christy) | [Markdown](https://metalforge.io/api/drummer/richard-christy/markdown) |
 | Aquiles Priester | Angra / W.A.S.P. | Power Metal / Heavy Metal | [Profile](https://metalforge.io/drummer/aquiles-priester) | [Markdown](https://metalforge.io/api/drummer/aquiles-priester/markdown) |
 | Paul Mazurkiewicz | Cannibal Corpse | Death Metal | [Profile](https://metalforge.io/drummer/paul-mazurkiewicz) | [Markdown](https://metalforge.io/api/drummer/paul-mazurkiewicz/markdown) |
 | Mike Mangini | Godsmack (2026-present); Dream Theater (2010-2023) | Progressive Metal | [Profile](https://metalforge.io/drummer/mike-mangini) | [Markdown](https://metalforge.io/api/drummer/mike-mangini/markdown) |
@@ -89,12 +89,12 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Tim Yeung | Morbid Angel / Hate Eternal / Vital Remains | Death Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/tim-yeung) | [Markdown](https://metalforge.io/api/drummer/tim-yeung/markdown) |
 | Kevin Talley | Dying Fetus / Misery Index / Six Feet Under | Brutal Death Metal / Grindcore | [Profile](https://metalforge.io/drummer/kevin-talley) | [Markdown](https://metalforge.io/api/drummer/kevin-talley/markdown) |
 | Isaac Lamb | Kublai Khan TX | Metalcore / Beatdown Hardcore | [Profile](https://metalforge.io/drummer/isaac-lamb) | [Markdown](https://metalforge.io/api/drummer/isaac-lamb/markdown) |
-| Martin Axenrot | Opeth | Progressive Metal / Progressive Death Metal | [Profile](https://metalforge.io/drummer/martin-axenrot) | [Markdown](https://metalforge.io/api/drummer/martin-axenrot/markdown) |
-| Paul Bostaph | Slayer | Thrash Metal | [Profile](https://metalforge.io/drummer/paul-bostaph) | [Markdown](https://metalforge.io/api/drummer/paul-bostaph/markdown) |
+| Martin Axenrot | ex-Opeth / Bloodbath | Progressive Metal / Progressive Death Metal | [Profile](https://metalforge.io/drummer/martin-axenrot) | [Markdown](https://metalforge.io/api/drummer/martin-axenrot/markdown) |
+| Paul Bostaph | ex-Slayer / Testament | Thrash Metal | [Profile](https://metalforge.io/drummer/paul-bostaph) | [Markdown](https://metalforge.io/api/drummer/paul-bostaph/markdown) |
 | Sean Reinert | Death / Cynic | Progressive Death Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/sean-reinert) | [Markdown](https://metalforge.io/api/drummer/sean-reinert/markdown) |
 | Nick Menza | Megadeth | Thrash Metal | [Profile](https://metalforge.io/drummer/nick-menza) | [Markdown](https://metalforge.io/api/drummer/nick-menza/markdown) |
 | Adrian Erlandsson | At the Gates | Melodic Death Metal | [Profile](https://metalforge.io/drummer/adrian-erlandsson) | [Markdown](https://metalforge.io/api/drummer/adrian-erlandsson/markdown) |
-| Jon Dette | Slayer | Thrash Metal | [Profile](https://metalforge.io/drummer/jon-dette) | [Markdown](https://metalforge.io/api/drummer/jon-dette/markdown) |
+| Jon Dette | ex-Slayer | Thrash Metal | [Profile](https://metalforge.io/drummer/jon-dette) | [Markdown](https://metalforge.io/api/drummer/jon-dette/markdown) |
 | Jimmy DeGrasso | Megadeth | Thrash Metal | [Profile](https://metalforge.io/drummer/jimmy-degrasso) | [Markdown](https://metalforge.io/api/drummer/jimmy-degrasso/markdown) |
 | Nick Barker | Dimmu Borgir | Black Metal / Death Metal | [Profile](https://metalforge.io/drummer/nick-barker) | [Markdown](https://metalforge.io/api/drummer/nick-barker/markdown) |
 | Alex Rüdinger | Trivium | Technical Death Metal / Progressive Metal | [Profile](https://metalforge.io/drummer/alex-rudinger) | [Markdown](https://metalforge.io/api/drummer/alex-rudinger/markdown) |
@@ -103,7 +103,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 
 ---
 
-## Articles (447 total)
+## Articles (448 total)
 
 Clean Markdown gear breakdowns for every album drum-setup and "what's in <drummer>'s kit" article, ingestible in one request.
 
@@ -322,6 +322,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | What's In Sean Reinert's Progressive Arsenal: A Tribute to Jazz-Death Metal's Pioneer | Sean Reinert | [Markdown](https://metalforge.io/llms/articles/whats-in-sean-reinerts-kit.md) |
 | Traced in Air Drum Setup: Sean Reinert's Cynic Reunion (2008) | Sean Reinert | [Markdown](https://metalforge.io/llms/articles/traced-in-air-drum-setup.md) |
 | Cynic Focus Drum Setup: Sean Reinert's 1993 Progressive Death Metal Gear | Sean Reinert | [Markdown](https://metalforge.io/llms/articles/focus-drum-setup.md) |
+| Sean Reinert's Legacy: 7 Years On — The Kit, The Sound, The Influence | Sean Reinert | [Markdown](https://metalforge.io/llms/articles/sean-reinert-legacy.md) |
 | What's In Alex Bent's Trivium Arsenal: Complete Gear Breakdown | Alex Bent | [Markdown](https://metalforge.io/llms/articles/whats-in-alex-bents-kit.md) |
 | The Sin and the Sentence Drum Setup: Alex Bent's Trivium Debut (2017) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-sin-and-the-sentence-drum-setup.md) |
 | What the Dead Men Say Drum Setup: Alex Bent's Pandemic-Era Trivium Album (2020) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-what-the-dead-men-say-drum-setup.md) |

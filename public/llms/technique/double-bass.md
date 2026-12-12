@@ -38,7 +38,7 @@ While double bass drums existed in jazz (Louie Bellson pioneered them in the 194
 
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (Slayer) — Pioneer of thrash double bass
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Extreme speed and endurance master
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death/Testament) — Technical precision and creativity
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death) — Technical precision and creativity
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) (Slipknot) — Explosive power and speed
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira) — Groove-focused double bass
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) (Meshuggah) — Polyrhythmic double bass patterns
@@ -72,7 +72,7 @@ A: Dave Lombardo (Slayer) is among the most cited double bass drumming drummers,
 A: Start by mastering the fundamentals: Master single-foot technique first - clean strokes at various dynamics; Practice heel-toe technique for efficient high-speed playing; Start with simple 8th note patterns at 80-100 BPM. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use double bass drumming?**
-A: Some of the most prominent practitioners include Dave Lombardo (Slayer), George Kollias (Nile), Gene Hoglan (Death/Testament), Joey Jordison (Slipknot). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Dave Lombardo (Slayer), George Kollias (Nile), Gene Hoglan (Death), Joey Jordison (Slipknot). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn double bass drumming?**
 A: Double Bass Drumming is rated **intermediate** difficulty and typically operates at 120-260+ BPM. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -100,4 +100,4 @@ A: Closely related techniques include Gallop, Blast Beat, Triggered Drums. Maste
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

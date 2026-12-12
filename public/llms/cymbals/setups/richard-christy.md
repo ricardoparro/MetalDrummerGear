@@ -1,6 +1,6 @@
 # What Cymbals Does Richard Christy Use? Full Setup
 
-**Band:** Death / Iced Earth | **Brand(s):** Sabian
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned | **Brand(s):** Sabian
 
 ---
 
@@ -39,4 +39,4 @@ A: Richard Christy plays Sabian cymbals: 14" AAX Stage Hi-Hats, 18" AAX X-Plosio
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

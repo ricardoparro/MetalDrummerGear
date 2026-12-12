@@ -1,6 +1,6 @@
 # Chris Adler vs Matt Halpern — Drum Kit Comparison
 
-> Side-by-side gear comparison between Chris Adler (Lamb of God) and Matt Halpern (Periphery).
+> Side-by-side gear comparison between Chris Adler (ex-Lamb of God / Firstborne) and Matt Halpern (Periphery).
 
 **Category:** Progressive Metal · **URL:** https://metalforge.io/vs/chris-adler-vs-matt-halpern
 
@@ -67,4 +67,4 @@ A: Matt Halpern is more directly tied to djent, having helped architect the genr
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

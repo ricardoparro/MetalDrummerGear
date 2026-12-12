@@ -36,7 +36,7 @@ Along with the double stroke roll, the single stroke roll anchors the Percussive
 
 - [Pete Sandoval](https://metalforge.io/drummer/pete-sandoval) (Morbid Angel) — Built the pioneering "hyper blast" on relentless single-stroke alternation between hands and feet
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Sustains single-stroke-based blast patterns past 280 BPM through rudimental evenness and endurance
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Holds multiple recognized speed records built on refining single-stroke technique through biomechanical analysis
 
 See all [Single Stroke Roll drummers on MetalForge](https://metalforge.io/technique/single-stroke-roll/drummers).
 
@@ -64,7 +64,7 @@ A: Pete Sandoval (Morbid Angel) is among the most cited single stroke roll drumm
 A: Start by mastering the fundamentals: Start painfully slow - alternate right and left hand strokes on a pad at a tempo where every note is completely even; Focus on matching volume and tone between hands - most single-stroke problems come from a dominant hand overpowering the other; Keep strokes small and relaxed rather than lifting high and forcing power into every hit. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use single stroke roll?**
-A: Some of the most prominent practitioners include Pete Sandoval (Morbid Angel), George Kollias (Nile), Mike Mangini (Dream Theater). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Pete Sandoval (Morbid Angel), George Kollias (Nile), Mike Mangini (Godsmack). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn single stroke roll?**
 A: Single Stroke Roll is rated **beginner** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Blast Beat, Gravity Blast, One Handed Roll
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

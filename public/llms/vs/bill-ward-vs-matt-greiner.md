@@ -1,6 +1,6 @@
 # Bill Ward vs Matt Greiner — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Matt Greiner (August Burns Red).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Matt Greiner (August Burns Red).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-matt-greiner
 
@@ -67,4 +67,4 @@ A: Matt Greiner and August Burns Red have not won a Grammy, but the band receive
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

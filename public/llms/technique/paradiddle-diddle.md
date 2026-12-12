@@ -34,7 +34,7 @@ The paradiddle-diddle is one of the 40 International Drum Rudiments recognized b
 
 ## Drummers Who Define Paradiddle-Diddle
 
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Applies paradiddle-family stickings, including diddle-heavy variations, as building blocks for dense progressive-metal fills
 - [Gavin Harrison](https://metalforge.io/drummer/gavin-harrison) (Porcupine Tree / King Crimson) — Uses the paradiddle-diddle's rolling doubles to add legato movement inside displaced, polymetric grooves
 - [Matt Garstka](https://metalforge.io/drummer/matt-garstka) (Animals as Leaders) — Splits the paradiddle-diddle's six notes between hands and feet for jazz-influenced progressive metal fills
 
@@ -58,13 +58,13 @@ A: The paradiddle-diddle is a six-note sticking pattern - right, left, right, ri
 A: Paradiddle-Diddle is typically played around Any.
 
 **Q: Who is the best paradiddle-diddle drummer?**
-A: Mike Mangini (Dream Theater) is among the most cited paradiddle-diddle drummers, alongside Gavin Harrison, Matt Garstka.
+A: Mike Mangini (Godsmack) is among the most cited paradiddle-diddle drummers, alongside Gavin Harrison, Matt Garstka.
 
 **Q: How do I learn paradiddle-diddle?**
 A: Start by mastering the fundamentals: Master the single paradiddle first so the opening right-left pair feels automatic before adding the extra doubles; Say the sticking aloud - "right left right right left left" - before picking up the sticks; Practice slowly on a pad, keeping the two closing double strokes as even as the opening single strokes. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use paradiddle-diddle?**
-A: Some of the most prominent practitioners include Mike Mangini (Dream Theater), Gavin Harrison (Porcupine Tree / King Crimson), Matt Garstka (Animals as Leaders). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Mike Mangini (Godsmack), Gavin Harrison (Porcupine Tree / King Crimson), Matt Garstka (Animals as Leaders). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn paradiddle-diddle?**
 A: Paradiddle-Diddle is rated **intermediate** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Paradiddle, Double Paradiddle, Rudiments. 
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

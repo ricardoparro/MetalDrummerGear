@@ -1,6 +1,6 @@
 # What Cymbals Does Jason Bittner Use? Full Setup
 
-**Band:** Shadows Fall / Overkill / Category 7 | **Brand(s):** Zildjian
+**Band:** ex-Shadows Fall / Overkill / Category 7 | **Brand(s):** Zildjian
 
 ---
 
@@ -41,4 +41,4 @@ A: Jason Bittner plays Zildjian cymbals: 14" K Hi-Hats, 18" A Custom Crash, 19" 
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

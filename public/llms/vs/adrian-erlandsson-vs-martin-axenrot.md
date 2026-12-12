@@ -1,6 +1,6 @@
 # Adrian Erlandsson vs Martin Axenrot — Drum Kit Comparison
 
-> Side-by-side gear comparison between Adrian Erlandsson (At the Gates) and Martin Axenrot (Opeth).
+> Side-by-side gear comparison between Adrian Erlandsson (At the Gates) and Martin Axenrot (ex-Opeth / Bloodbath).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/adrian-erlandsson-vs-martin-axenrot
 
@@ -67,4 +67,4 @@ A: Adrian Erlandsson recorded "Slaughter of the Soul" (1995) on a budget Pearl E
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

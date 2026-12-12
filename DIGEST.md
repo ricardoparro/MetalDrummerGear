@@ -1,30 +1,64 @@
 # MetalForge — Digest
 
-*Generated 2026-12-12 08:14 UTC · Window: last 12h*
+*Generated 2026-12-12 10:25 UTC · Window: last 12h*
 
 ---
+
+## 🟢 Operational
+
+Homepage responding · 9/9 jobs OK
+
+Next up · automated source checks for the gear reviews.
+
+| Area | Current status |
+|---|---|
+| Live catalog | 72 drummers · 8 guitarists |
+| Audience · last 7 days | 822 users · 366 Google clicks |
+| Guitar target · 30 by Jan 11, 2027 | 22 more in 30 days · 5.1/week needed |
+| Gear reviews | Guitar [#11684](https://github.com/ricardoparro/MetalDrummerGear/issues/11684) awaiting approval · Drums [#11683](https://github.com/ricardoparro/MetalDrummerGear/issues/11683) awaiting approval |
+| Development | 5 merged in 12h · 0 open PRs · 20 of 20 SEO fixes on hold |
+| Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
+| Runner migration | 0/5 self-hosted · repo public · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
+
+<details><summary>Latest completed jobs on main</summary>
+
+| Job | Result | Finished UTC | Pilot runner |
+|---|---|---|---|
+| [PR merger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48962071856) | ok | 2026-12-12 10:15 | GitHub |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48957042133) | ok | 2026-12-12 09:20 | GitHub |
+| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48923499134) | ok | 2026-12-12 03:11 | GitHub |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48944740509) | ok | 2026-12-12 07:10 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48940325690) | ok | 2026-12-12 06:13 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48959071121) | ok | 2026-12-12 09:42 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48952076669) | ok | 2026-12-12 08:25 | — |
+| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48953095314) | ok | 2026-12-12 08:36 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48945419931) | ok | 2026-12-12 07:10 | — |
+
+The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The five migration counts use assigned runner labels on completed jobs.
+
+</details>
 
 ## 🚦 Pipeline health (last 12h)
 
 | Metric | Value |
 | --- | --- |
 | Open `ai-fix` issues | **20** |
-| Open `seo-proposal` issues | 19 |
+| Open `seo-proposal` issues | 21 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
 | Open PRs | 0 |
 | PRs merged in window | **5** |
 | Issues closed in window | 5 |
-| Commits to `main` in window | 21 |
+| Commits to `main` in window | 29 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **816** |
-| Sessions | 897 |
-| Page views | 1,165 |
-| Engagement rate | 44.04% |
+| Active users | **822** |
+| Sessions | 905 |
+| Page views | 1,173 |
+| Engagement rate | 44.20% |
 | GSC impressions | 24,558 |
 | GSC clicks | 366 |
 | GSC CTR | 1.49% |
@@ -48,10 +82,10 @@ Homepage selections • drums 0 • guitar 0
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,993 |
-| Est. ad revenue / mo | **~€14.98** |
+| Est. pageviews / mo | ~5,027 |
+| Est. ad revenue / mo | **~€15.08** |
 | Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (67× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (66× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -84,25 +118,27 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| PR Merger | 39 | 39 | 0 |
-| Check Vercel Bot Rewrites | 13 | 9 | 4 |
-| Verify YouTube Videos | 8 | 6 | 2 |
-| Check Video SEO | 6 | 4 | 2 |
-| Verify API Modules | 6 | 4 | 2 |
+| PR Merger | 44 | 44 | 0 |
+| Check Vercel Bot Rewrites | 10 | 9 | 1 |
+| Verify YouTube Videos | 5 | 5 | 0 |
+| Validate Workflow Permissions | 4 | 4 | 0 |
+| Health Check | 4 | 4 | 0 |
 | Deploy to Production (batched) | 4 | 4 | 0 |
-| SEO Agent | 3 | 3 | 0 |
-| Health Check | 3 | 3 | 0 |
-| CEO Agent | 3 | 3 | 0 |
-| Validate Workflow Permissions | 3 | 3 | 0 |
+| Gear History Editor | 3 | 2 | 1 |
+| Verify API Modules | 3 | 3 | 0 |
+| Perf Budget Gate | 3 | 3 | 0 |
+| Daily Digest | 2 | 1 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
+| Check Sitemap Drift | 2 | 2 | 0 |
+| Search traffic alerts | 2 | 2 | 0 |
 | Check llms freshness | 2 | 0 | 2 |
-| Roadie Night Fleet | 2 | 2 | 0 |
-| Perf Budget Gate | 2 | 2 | 0 |
-| Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
+| SEO Agent | 2 | 2 | 0 |
+| CEO Agent | 2 | 2 | 0 |
+| Check Video SEO | 2 | 2 | 0 |
+| Verify Data Modules | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
 | Prune Proposals | 1 | 1 | 0 |
-| Search traffic alerts | 1 | 1 | 0 |
-| Check Sitemap Drift | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -123,11 +159,11 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 373h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 931h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3241h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3337h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3514h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 375h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 934h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3243h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3339h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3517h)_
 
 ---
 

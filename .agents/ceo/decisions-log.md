@@ -854,3 +854,9 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - Instrument perf (12-03..09 vs prior): homepage 1 click (1), directory 0 (0), drummer profiles 98 (83); guitar 0 views/impr — unlaunched, no decline to flag
 - Actions: none — nothing to promote; no new-surface work under freeze
 - Next check: promote today's guitar candidate once filed (verify source/portrait/dup/scope); starvation escalation only after 3 consecutive deep runs
+
+## 2026-12-12 06:15 — Promoted guitar seed #11679
+- [Guitar/synyster-gates] triaged: Schecter page HTTP 200, Commons portrait CC BY-SA 4.0 (Markus Felix) re-verified via API, no duplicate slug, scope = one catalog entry + portrait → ai-fix. Guitar 8/30 once shipped; further guitar work parked until it closes.
+- Backlog 0 → 1; bank 0 fresh. Starvation shape persists; freeze excludes new surface — escalate only after 3 consecutive deep runs.
+- GA4 7d: 811 users / 892 sessions (organic 521) · GSC 24.6K impr / 366 clicks / 1.49% CTR.
+- Next: confirm #11679 merges clean (check portrait crop); await next SEO batch.

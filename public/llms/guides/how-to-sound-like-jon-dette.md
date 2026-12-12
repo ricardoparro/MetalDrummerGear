@@ -1,7 +1,7 @@
 # How to Sound Like Jon Dette — Slayer / Testament Thrash Drum Sound Guide
 
 **Drummer:** Jon Dette  
-**Band:** Slayer / Testament  
+**Band:** ex-Slayer  
 **Genre:** Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-jon-dette
 
@@ -89,4 +89,4 @@ A: Dette was Testament's touring drummer, not a studio member — these are stil
 **Related album article:** [Jon Dette's Drum Setup — Slayer's Underrated Thrash Machine](https://metalforge.io/articles/jon-dette-drum-setup)  
 **Related guides:** [Paul Bostaph](https://metalforge.io/llms/guides/how-to-sound-like-paul-bostaph.md) · [Charlie Benante](https://metalforge.io/llms/guides/how-to-sound-like-charlie-benante.md)
 
-*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-07-01*
+*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-12-12*

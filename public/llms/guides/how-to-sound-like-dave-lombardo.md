@@ -1,7 +1,7 @@
 # How to Sound Like Dave Lombardo — Slayer Drum Sound Guide
 
 **Drummer:** Dave Lombardo  
-**Band:** Slayer  
+**Band:** ex-Slayer  
 **Genre:** Thrash Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-dave-lombardo
 
@@ -86,4 +86,4 @@ A: Dave uses a 22" Paiste Reign Power Ride, 15" Sound Edge Hi-Hats, 18" and 19" 
 **Drummer profile:** [https://metalforge.io/drummer/dave-lombardo](https://metalforge.io/drummer/dave-lombardo)  
 **Related guides:** [Lars Ulrich](https://metalforge.io/llms/guides/how-to-sound-like-lars-ulrich.md) · [Gene Hoglan](https://metalforge.io/llms/guides/how-to-sound-like-gene-hoglan.md)
 
-*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-06-19*
+*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-12-12*

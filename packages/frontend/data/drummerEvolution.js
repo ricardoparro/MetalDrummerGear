@@ -21613,6 +21613,57 @@ export const DRUMMER_EVOLUTION = {
       },
 
       {
+        id: 'nick-barker-2003-dimmu-death-cult-tour',
+        era: 'Dimmu Borgir: "Death Cult Armageddon" European Tour — Live Rig',
+        years: '2003',
+        startYear: 2003,
+        endYear: 2003,
+        description: 'A one-of-a-kind touring kit Barker had built for Dimmu Borgir\'s 2003 European tour behind "Death Cult Armageddon": a custom all-black 10-ply maple Pearl Masterworks kit, paired with custom special-order black Paiste cymbals and a full Pearl Icon curved rack. Barker later sold this exact kit via a 2009 Drummerszone listing that names the 2003 European tour directly; a companion Sick Drummer Magazine component inventory of the same kit corroborates the all-black Masterworks build, the black Paiste cymbals, and the Pearl Icon rack, dating the hardware\'s special-order black finish to 2003. This documents the live stage rig for this specific tour only — it does not establish studio gear used on "Death Cult Armageddon" itself, and a later Sonor artist listing is not evidence of this tour\'s actual stage setup.',
+        albums: [],
+        tours: ['Dimmu Borgir — "Death Cult Armageddon" European Tour (2003)'],
+        evidence: [
+          { label: 'Drummerszone · Bid on Nick Barker\'s one-of-a-kind touring drum kit (2009)', url: 'https://drummerszone.com/news/bid-on-nick-barkers-one-of-a-kind-touring-drum-kit/artist-news-1-7185/article/' },
+          { label: 'Sick Drummer Magazine · Nick Barker original Pearl Masterworks kit for sale', url: 'https://sickdrummermagazine.com/news/latest-news/nick-barker-original-pearl-masterworks-kit-for-sale/' },
+        ],
+        image: null,
+
+        gear: {
+          drums: {
+            item: 'Pearl Masterworks',
+            details: 'Custom all-black 10-ply maple shell kit, handmade to order',
+            notes: 'Drummerszone\'s 2009 listing states Barker played the kit "on the European tour back in 2003" supporting Dimmu Borgir\'s "Death Cult Armageddon"; Sick Drummer Magazine\'s inventory of the same kit corroborates the all-black 10-ply maple Masterworks build. Scoped to this tour\'s live rig only, not studio gear.',
+            change: null,
+          },
+          snare: {
+            item: 'Not separately confirmed for this tour',
+            details: 'Not itemized in the touring account independent of the full kit',
+            notes: 'The 2009 sale listing\'s snare spec and heads reflect the kit as refurbished for resale, not a confirmed touring configuration, so this profile omits snare-model and head specifics for the tour rather than guessing.',
+            change: null,
+          },
+          cymbals: {
+            item: 'Paiste (custom black finish)',
+            details: 'Custom special-order black-finish cymbals',
+            notes: 'Drummerszone describes "custom-special order black Paiste cymbals" as part of this touring kit; Sick Drummer Magazine\'s inventory of the same kit lists the specific black-finish Paiste models and dates the special order to 2003.',
+            change: null,
+          },
+          hardware: {
+            item: 'Pearl Icon curved rack',
+            details: 'Full 5-leg Pearl Icon curved rack system',
+            notes: 'Drummerszone names "a full Pearl Icon curved rack" as part of the touring kit; Sick Drummer Magazine\'s inventory of the same kit lists the Icon rack\'s clamps and mounts, all finished in black to match.',
+            change: null,
+          },
+        },
+
+        keyChanges: [
+          'Built a one-of-a-kind, all-black 10-ply maple Pearl Masterworks kit for Dimmu Borgir\'s 2003 European "Death Cult Armageddon" tour',
+          'Paired the kit with custom special-order black Paiste cymbals and a full Pearl Icon curved rack',
+          'Documented specifically as this tour\'s live stage rig, independent of his broader Sonor artist relationship',
+        ],
+
+        videos: [],
+      },
+
+      {
         id: 'nick-barker-2004-lock-up-session',
         era: 'Lock Up & Session Work',
         years: '2004-Present',

@@ -1,6 +1,6 @@
 # Gene Hoglan vs George Kollias — Drum Kit Battle
 
-> MetalForge Drummer Battle: Gene Hoglan (Death / Testament / Dethklok) vs George Kollias (Nile)
+> MetalForge Drummer Battle: Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) vs George Kollias (Nile)
 
 **Battle Category:** Death Metal Kings · **URL:** https://metalforge.io/battles/gene-hoglan-vs-george-kollias
 
@@ -12,7 +12,7 @@ Gene Hoglan and George Kollias face off in the MetalForge community drum kit bat
 
 Gene Hoglan, nicknamed "The Atomic Clock" for his precise timing, is one of the most respected drummers in extreme metal. Born in 1967, he has played with Death, Dark Angel, Testament, Strapping Young Lad, Fear Factory, and Dethklok. His combination of speed, power, and musicality has influenced countless metal drummers.
 
-**Band:** Death / Testament / Dethklok  
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel  
 **Career:** Dark Angel, Death, Testament, Dethklok, Fear Factory, Strapping Young Lad  
 **Genre:** Death Metal / Thrash Metal  
 **Current Kit:** Pearl Reference Pure  
@@ -60,7 +60,7 @@ A: Gene Hoglan's Pearl Reference Pure + Sabian AAX is estimated at $8,000–$12,
 A: Gene Hoglan plays Pearl Reference Pure paired with Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China). George Kollias opts for Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware) with Zildjian A Custom Series. The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/gene-hoglan-vs-george-kollias](https://metalforge.io/battles/gene-hoglan-vs-george-kollias).
 
 **Q: Who wins the drum kit battle, Gene Hoglan or George Kollias?**  
-A: The winner is decided by community votes on MetalForge. Gene Hoglan (Death / Testament / Dethklok) and George Kollias (Nile) both bring world-class rigs. Cast your vote at [metalforge.io/battles/gene-hoglan-vs-george-kollias](https://metalforge.io/battles/gene-hoglan-vs-george-kollias).
+A: The winner is decided by community votes on MetalForge. Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and George Kollias (Nile) both bring world-class rigs. Cast your vote at [metalforge.io/battles/gene-hoglan-vs-george-kollias](https://metalforge.io/battles/gene-hoglan-vs-george-kollias).
 
 **Q: What drum kits do Gene Hoglan and George Kollias play?**  
 A: Gene Hoglan plays Pearl Reference Pure. George Kollias plays Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware).
@@ -76,4 +76,4 @@ A: Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride,
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

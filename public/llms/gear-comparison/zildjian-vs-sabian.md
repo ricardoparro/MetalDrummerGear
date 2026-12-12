@@ -1,7 +1,7 @@
 # Zildjian vs Sabian Cymbals for Metal — Side-by-Side Gear Comparison
 
 > MetalForge's side-by-side comparison of Zildjian and Sabian cymbals used by pro metal drummers.
-> Last updated: 2026-11-23
+> Last updated: 2026-12-12
 
 The ultimate Zildjian vs Sabian comparison for metal drummers. A/K series vs AAX/HHX, sound profiles, durability, pricing, and which cymbals top metal drummers actually use.
 
@@ -15,7 +15,7 @@ Zildjian is particularly well-suited for: Thrash metal, black metal, nu-metal, d
 
 ## Which Metal Drummers Use Sabian?
 
-Pro metal drummers who endorse Sabian include: **Tomas Haake (Meshuggah), Gene Hoglan (Death/Testament), Vinnie Paul (Pantera), Mike Portnoy (Dream Theater), Ray Luzier (Korn), Richard Christy (Death/Charred Walls)**.
+Pro metal drummers who endorse Sabian include: **Tomas Haake (Meshuggah), Gene Hoglan (ex-Death/ex-Testament), Vinnie Paul (Pantera), Mike Portnoy (Dream Theater), Ray Luzier (Korn), Richard Christy (Death/Charred Walls)**.
 
 Sabian is particularly well-suited for: Progressive metal, djent, groove metal, death metal.
 
@@ -98,7 +98,7 @@ A: Zildjian for cutting brightness (thrash, black metal). Sabian for complex war
 A: Zildjian is endorsed by notable metal drummers including Lars Ulrich (Metallica), Mario Duplantier (Gojira), Jay Weinberg (ex-Slipknot), Abe Cunningham (Deftones), Ben Koller (Converge), Art Cruz (Lamb of God), Frost (1349). The brand is especially popular for Thrash metal, black metal, nu-metal, drummers who need bright cut.
 
 **Q: Which metal drummers endorse Sabian?**
-A: Sabian is endorsed by notable metal drummers including Tomas Haake (Meshuggah), Gene Hoglan (Death/Testament), Vinnie Paul (Pantera), Mike Portnoy (Dream Theater), Ray Luzier (Korn), Richard Christy (Death/Charred Walls). The brand is especially popular for Progressive metal, djent, groove metal, death metal.
+A: Sabian is endorsed by notable metal drummers including Tomas Haake (Meshuggah), Gene Hoglan (ex-Death/ex-Testament), Vinnie Paul (Pantera), Mike Portnoy (Dream Theater), Ray Luzier (Korn), Richard Christy (Death/Charred Walls). The brand is especially popular for Progressive metal, djent, groove metal, death metal.
 
 **Q: How do Zildjian and Sabian price points compare?**
 A: Zildjian (A Custom) is priced at €1,500 - €2,500 (full setup). Sabian (AAX) runs €1,400 - €2,300 (full setup). Sabian offers marginally better value, especially at mid-tier. Both are investments that last decades.

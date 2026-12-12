@@ -1,6 +1,6 @@
 # Bill Ward vs Brann Dailor — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Brann Dailor (Mastodon).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Brann Dailor (Mastodon).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-brann-dailor
 
@@ -67,4 +67,4 @@ A: Bill Ward uses Zildjian Avedis Series. Brann Dailor uses Meinl Byzance Series
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

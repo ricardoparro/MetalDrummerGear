@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-11-23 · Source: https://metalforge.io
+> Last Updated: 2026-12-12 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -12,10 +12,10 @@ Lars Ulrich plays Tama Starclassic Maple. The Metallica drummer rounds out the k
 Joey Jordison plays Pearl Reference Series. The Slipknot drummer rounds out the kit with a Pearl Joey Jordison Signature 13x6.5" snare and Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride) cymbals. [see /llms/drummers/joey-jordison.md]
 
 ### What drums does Gene Hoglan use?
-Gene Hoglan plays Pearl Reference Pure. The Death / Testament / Dethklok drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China) cymbals. [see /llms/drummers/gene-hoglan.md]
+Gene Hoglan plays Pearl Reference Pure. The ex-Death / ex-Testament / ex-Dethklok / Dark Angel drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China) cymbals. [see /llms/drummers/gene-hoglan.md]
 
 ### What drums does Dave Lombardo use?
-Dave Lombardo plays Tama Starclassic Walnut/Birch. The Slayer drummer rounds out the kit with a Tama S.L.P. 14x6.5" snare and Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China) cymbals. [see /llms/drummers/dave-lombardo.md]
+Dave Lombardo plays Tama Starclassic Walnut/Birch. The ex-Slayer / Dead Cross / Mr. Bungle drummer rounds out the kit with a Tama S.L.P. 14x6.5" snare and Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China) cymbals. [see /llms/drummers/dave-lombardo.md]
 
 ### What drums does Tomas Haake use?
 Tomas Haake plays Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms). The Meshuggah drummer rounds out the kit with a Sonor Tomas Haake Signature 14x6.5" & Artist Series Bronze snare and Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China) cymbals. [see /llms/drummers/tomas-haake.md]
@@ -54,7 +54,7 @@ Mario Duplantier plays Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" &
 Brann Dailor plays Tama Starclassic Performer B/B. The Mastodon drummer rounds out the kit with a Tama S.L.P. 14x6.5" G-Maple snare and Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, 21" Ghost Ride, 18" Extra Dry China) cymbals. [see /llms/drummers/brann-dailor.md]
 
 ### What drums does Chris Adler use?
-Chris Adler plays Mapex Saturn in Satin Black Maple Burl. The Lamb of God drummer rounds out the kit with a Mapex Chris Adler Signature 14x5.5" Walnut/Maple snare and Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Dark Crashes, 21" Transition Ride, 18" Extra Dry China) cymbals. [see /llms/drummers/chris-adler.md]
+Chris Adler plays Mapex Saturn in Satin Black Maple Burl. The ex-Lamb of God / Firstborne drummer rounds out the kit with a Mapex Chris Adler Signature 14x5.5" Walnut/Maple snare and Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Dark Crashes, 21" Transition Ride, 18" Extra Dry China) cymbals. [see /llms/drummers/chris-adler.md]
 
 ### What drums does Matt Halpern use?
 Matt Halpern plays Pearl Reference Series. The Periphery drummer rounds out the kit with a Pearl Matt Halpern Signature 14x6" Brass (MH1460/B) snare and Meinl Byzance Series (14" Traditional Medium Hi-Hats, 18" & 20" Traditional Extra Thin Hammered Crashes, 21" Byzance Dark Double Down Crash-Ride, plus Artist Concept "Double Down Stack") cymbals. [see /llms/drummers/matt-halpern.md]
@@ -66,7 +66,7 @@ Inferno plays Pearl Reference Series. The Behemoth drummer rounds out the kit wi
 Hellhammer plays Sonor SQ2 Heavy Beech. The Mayhem drummer rounds out the kit with a Sonor SQ2 14x5.5" Maple snare and Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China) cymbals. [see /llms/drummers/hellhammer.md]
 
 ### What drums does Pete Sandoval use?
-Pete Sandoval plays ddrum (specific series unconfirmed). The Morbid Angel drummer rounds out the kit with a ddrum (specific model unconfirmed) snare and Cymbal brand/model not publicly documented cymbals. [see /llms/drummers/pete-sandoval.md]
+Pete Sandoval plays ddrum (specific series unconfirmed). The Terrorizer (ex-Morbid Angel) drummer rounds out the kit with a ddrum (specific model unconfirmed) snare and Cymbal brand/model not publicly documented cymbals. [see /llms/drummers/pete-sandoval.md]
 
 ### What drums does Art Cruz use?
 Art Cruz plays Ludwig Drums. The Lamb of God drummer rounds out the kit with a Ludwig 14x6.5" Black Beauty snare and Zildjian (14" A Custom Mastersound Hi-Hats, 18" A Custom EFX, 18" A Custom Medium Crash, 19" A Custom Projection Crash, 20" A Custom Crash, 21" A Zildjian Mega Bell Ride, 19" A Ultra Hammered Chinas, 17" K China w/ EFX Holes, 10" Splash, FX Blast Bell) cymbals. [see /llms/drummers/art-cruz.md]
@@ -93,7 +93,7 @@ Morgan Ågren plays Sonor SQ2 Beech. The Mats/Morgan Band / Kaipa / Fredrik Thor
 Igor Cavalera plays Yamaha Absolute Hybrid Maple. The Sepultura / Cavalera Conspiracy / Soulwax drummer rounds out the kit with a Yamaha snare and Zildjian A Custom Series cymbals. [see /llms/drummers/igor-cavalera.md]
 
 ### What drums does Bill Ward use?
-Bill Ward plays Ludwig Standard / Club Date Series. The Black Sabbath drummer rounds out the kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals. [see /llms/drummers/bill-ward.md]
+Bill Ward plays Ludwig Standard / Club Date Series. The ex-Black Sabbath drummer rounds out the kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals. [see /llms/drummers/bill-ward.md]
 
 ### What drums does Nick Augusto use?
 Nick Augusto plays Pearl Reference Pure. The ex-Trivium drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian AAX Series (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/nick-augusto.md]
@@ -114,7 +114,7 @@ Ben Koller plays Tama Starclassic Performer B/B. The Converge / Mutoid Man / Kil
 Flo Mounier plays Tama Starclassic Maple. The Cryptopsy drummer rounds out the kit with Sabian AAX & HHX Series (14" HHX Stage Hi-Hats, 17" & 18" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/flo-mounier.md]
 
 ### What drums does Jason Bittner use?
-Jason Bittner plays Mapex Saturn V. The Shadows Fall / Overkill / Category 7 drummer rounds out the kit with a Mapex Black Panther 14x6.5" Brass snare and Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) cymbals. [see /llms/drummers/jason-bittner.md]
+Jason Bittner plays Mapex Saturn V. The ex-Shadows Fall / Overkill / Category 7 drummer rounds out the kit with a Mapex Black Panther 14x6.5" Brass snare and Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) cymbals. [see /llms/drummers/jason-bittner.md]
 
 ### What drums does Martin Lopez use?
 Martin Lopez plays Noble & Cooley Walnut. The Soen / ex-Opeth drummer rounds out the kit with a Noble & Cooley Solid Shell 14x6" Maple snare and Zildjian K Dark Series (14" K Dark Thin Hi-Hats, 18" & 20" K Dark Medium Thin Crashes, 22" K Dark Light Ride, 18" K China) cymbals. [see /llms/drummers/martin-lopez.md]
@@ -126,7 +126,7 @@ Travis Orbin plays SJC Custom Drums. The Darkest Hour / ex-Periphery drummer rou
 Ryan Van Poederooyen plays Pearl Reference Series. The Devin Townsend Project drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China) cymbals. [see /llms/drummers/ryan-van-poederooyen.md]
 
 ### What drums does Nicko McBrain use?
-Nicko McBrain plays British Drum Co.. The Iron Maiden drummer rounds out the kit with a Sonor Nicko McBrain Signature 14x6.5" snare and Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China) cymbals. [see /llms/drummers/nicko-mcbrain.md]
+Nicko McBrain plays British Drum Co. Icarus (2023 tour). The Iron Maiden drummer rounds out the kit with a British Drum Co. Talisman snare and Paiste Signature, RUDE and 602 with 22″ Powerslave ride cymbals. [see /llms/drummers/nicko-mcbrain.md]
 
 ### What drums does Scott Travis use?
 Scott Travis plays ddrum Dominion Series. The Judas Priest drummer rounds out the kit with a ddrum Scott Travis Signature 14x6.5" snare and Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 22" RUDE Power Ride, 18" RUDE China) cymbals. [see /llms/drummers/scott-travis.md]
@@ -150,7 +150,7 @@ Gavin Harrison plays Sonor SQ2 Series. The Porcupine Tree / King Crimson drummer
 Abe Cunningham plays Tama Starclassic Bubinga (Egyptian Night Mist). The Deftones drummer rounds out the kit with a Tama Starclassic matching snare (no separate model documented) snare and Zildjian K Custom & A Custom Series (14" K Custom Hi-Hats, 18" & 20" K Custom Crashes, 22" K Custom Ride, 19" A Custom China) cymbals. [see /llms/drummers/abe-cunningham.md]
 
 ### What drums does Richard Christy use?
-Richard Christy plays Pearl Masters Custom. The Death / Iced Earth drummer rounds out the kit with a Pearl Masters Custom 14x6.5" Maple snare and Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese) cymbals. [see /llms/drummers/richard-christy.md]
+Richard Christy plays Pearl Masters Custom. The ex-Death / ex-Iced Earth / Charred Walls of the Damned drummer rounds out the kit with a Pearl Masters Custom 14x6.5" Maple snare and Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese) cymbals. [see /llms/drummers/richard-christy.md]
 
 ### What drums does Aquiles Priester use?
 Aquiles Priester plays Mapex Saturn Evolution All Maple (signature kit). The Angra / W.A.S.P. drummer rounds out the kit with Paiste Custom red-coated set incl. 18" Psychoctopus Giga Bell Ride cymbals. [see /llms/drummers/aquiles-priester.md]
@@ -189,10 +189,10 @@ Kevin Talley plays Pearl Masters Custom / Reference Series. The Dying Fetus / Mi
 Isaac Lamb plays Not publicly documented. The Kublai Khan TX drummer rounds out the kit with a Not publicly documented snare and Not publicly documented cymbals. [see /llms/drummers/isaac-lamb.md]
 
 ### What drums does Martin Axenrot use?
-Martin Axenrot plays DW (Drum Workshop) — custom, maple/gum shells. The Opeth drummer rounds out the kit with a DW custom (specific model unverified) snare and SABIAN HHX / AAX Series (HHX Groove Hats, HHX Evolution O-Zone Crash, HHX Legacy Ride, HHX Chinese, AAX Splash) cymbals. [see /llms/drummers/martin-axenrot.md]
+Martin Axenrot plays DW (Drum Workshop) — custom, maple/gum shells. The ex-Opeth / Bloodbath drummer rounds out the kit with a DW custom (specific model unverified) snare and SABIAN HHX / AAX Series (HHX Groove Hats, HHX Evolution O-Zone Crash, HHX Legacy Ride, HHX Chinese, AAX Splash) cymbals. [see /llms/drummers/martin-axenrot.md]
 
 ### What drums does Paul Bostaph use?
-Paul Bostaph plays Pearl Masters Maple Complete (MCX). The Slayer drummer rounds out the kit with a Pearl Masters Steel 14x6.5" snare and Sabian AAX Series (14" AAX Stage Hi-Hats, 17" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/paul-bostaph.md]
+Paul Bostaph plays Pearl Masters Maple Complete (MCX). The ex-Slayer / Testament drummer rounds out the kit with a Pearl Masters Steel 14x6.5" snare and Sabian AAX Series (14" AAX Stage Hi-Hats, 17" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/paul-bostaph.md]
 
 ### What drums does Sean Reinert use?
 Sean Reinert plays DW Collector's Series. The Death / Cynic drummer rounds out the kit with a DW Collector's Series Maple Shell snare and Zildjian K Custom Series cymbals. [see /llms/drummers/sean-reinert.md]
@@ -204,7 +204,7 @@ Nick Menza plays Pearl Reference Custom. The Megadeth drummer rounds out the kit
 Adrian Erlandsson plays Tama Starclassic Bubinga. The At the Gates drummer rounds out the kit with a Tama Starclassic Bubinga 14x6.5" snare and Sabian AAX/HHX Series (15" HHX Xcelerator Hi-Hats, 20" AAX Iso Crash, 19" AAX Paragon China) cymbals. [see /llms/drummers/adrian-erlandsson.md]
 
 ### What drums does Jon Dette use?
-Jon Dette plays Ludwig Classic Maple. The Slayer drummer rounds out the kit with a 14x6.5" Metal or Maple Snare snare and Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) cymbals. [see /llms/drummers/jon-dette.md]
+Jon Dette plays Ludwig Classic Maple. The ex-Slayer drummer rounds out the kit with a 14x6.5" Metal or Maple Snare snare and Sabian AAX / Zildjian A Series (14" Hi-Hats, 16" & 18" Crash, 20" Ride, 18" China) cymbals. [see /llms/drummers/jon-dette.md]
 
 ### What drums does Jimmy DeGrasso use?
 Jimmy DeGrasso plays Pearl. The Megadeth drummer rounds out the kit with a Pearl JD1455 Jimmy DeGrasso Signature 14x5.5" Hammered Brass snare and Sabian cymbals. [see /llms/drummers/jimmy-degrasso.md]
@@ -746,9 +746,9 @@ A: Jon Dette joined Slayer in 1996 as touring drummer, filling in when Paul Bost
 
 A: Martin Axenrot plays a custom hand-made DW (Drum Workshop) drum kit with maple/gum shells, as he described in a 2016 MusicRadar interview around Opeth's Sorceress cycle.
 
-**Q: Who is the current Opeth drummer?**
+**Q: Is Martin Axenrot still Opeth's drummer?**
 
-A: Martin Axenrot is Opeth's drummer since 2006, when he replaced Martin Lopez mid-tour on the Ghost Reveries cycle.
+A: No — Martin Axenrot drummed for Opeth from 2006 to 2021, when he departed; Waltteri Väyrynen has been Opeth's drummer since September 2022. Axenrot's current band is death metal supergroup Bloodbath, which he has drummed for since 2008.
 
 **Q: What cymbals does Martin Axenrot use?**
 
@@ -756,7 +756,7 @@ A: Martin Axenrot is a current SABIAN artist, per SABIAN's own artist page, play
 
 **Q: What bands has Martin Axenrot played in?**
 
-A: Martin Axenrot drums for Opeth (since 2006) and death metal supergroup Bloodbath (since 2008), and previously played in Witchery (1997-2010) and Nifelheim.
+A: Martin Axenrot currently drums for death metal supergroup Bloodbath (since 2008) and previously drummed for Opeth (2006-2021) as well as Witchery (1997-2010) and Nifelheim.
 
 **Q: When did Martin Axenrot join Opeth?**
 
@@ -824,7 +824,7 @@ A: Shannon Larkin sits on a Pork Pie Big Boy throne behind his ddrum Dios Series
 
 **Q: What drum kit does Raymond Herrera use?**
 
-A: Raymond Herrera plays a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
+A: Raymond Herrera played a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
 
 **Q: What drum set does Raymond Herrera use?**
 
@@ -832,23 +832,23 @@ A: Raymond Herrera's drum set centers on a Tama 14"x6.5" Brass snare delivering 
 
 **Q: What cymbals does Raymond Herrera play?**
 
-A: Raymond Herrera plays Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
+A: Raymond Herrera played Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
 
 **Q: What snare does Raymond Herrera use?**
 
-A: Raymond Herrera's snare is a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
+A: Raymond Herrera's snare was a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
 
 **Q: What sticks does Raymond Herrera use?**
 
-A: Raymond Herrera uses Pro-Mark 5A Oak Nylon Tip drumsticks.
+A: Raymond Herrera used Pro-Mark 5A Oak Nylon Tip drumsticks.
 
 **Q: What bass drum pedal does Raymond Herrera use?**
 
-A: Raymond Herrera drives his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
+A: Raymond Herrera drove his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
 
 **Q: What drumheads does Raymond Herrera use?**
 
-A: Raymond Herrera uses Attack Drumheads across his Tama Starclassic kit.
+A: Raymond Herrera used Attack Drumheads across his Tama Starclassic kit.
 
 **Q: What band is Raymond Herrera in?**
 
@@ -856,7 +856,7 @@ A: Raymond Herrera co-founded and drummed for Fear Factory from 1990 to 2006. He
 
 **Q: Does Raymond Herrera use electronic drum triggers?**
 
-A: Raymond Herrera uses ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
+A: Raymond Herrera used ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
 
 ### Morgan Ågren
 
@@ -1864,7 +1864,7 @@ A: Jay Weinberg uses a DW 9000 Series double bass drum pedal, paired with a DW 9
 
 **Q: What band is Jay Weinberg in?**
 
-A: Jay Weinberg has drummed for Suicidal Tendencies since 2024, and previously played drums for Slipknot from 2014 to 2023 after replacing Joey Jordison.
+A: Jay Weinberg played drums for Suicidal Tendencies from 2024 to January 2026, and previously drummed for Slipknot from 2014 to 2023 after replacing Joey Jordison. He is not currently a member of either band.
 
 **Q: What drumsticks does Jay Weinberg use?**
 

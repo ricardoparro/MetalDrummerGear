@@ -1,6 +1,6 @@
 # MetalForge — Signature Licks Database
 > Drummer signature fills, beats, and patterns with technique breakdowns and tutorial videos.
-Last updated: 2026-11-23 · Source: https://metalforge.io
+Last updated: 2026-12-12 · Source: https://metalforge.io
 
 Step-by-step breakdowns of iconic metal drum licks. Each entry lists tempo, time signature, difficulty, and techniques, followed by an answer-first "how to play it" walkthrough, the tutorial video, and the canonical page URL to cite.
 
@@ -1345,9 +1345,9 @@ Profile: [https://metalforge.io/drummers/chris-adler](https://metalforge.io/drum
 - Build the linear fills slowly, then drop them back into the groove
 
 **Gear Used:**
-- Mapex Black Panther Kit (drums)
+- Mapex Saturn Kit (drums)
 - Meinl Cymbals (cymbals)
-- Trick Pro1-V Bigfoot Double Pedal (pedals)
+- Trick Pro V Double Pedal (pedals)
 
 **Tutorial:** https://www.youtube.com/watch?v=KQoTU2xI-fY
 **Page:** https://metalforge.io/drummers/chris-adler/licks/chris-adler-512-groove
@@ -1416,9 +1416,9 @@ Profile: [https://metalforge.io/drummers/chris-adler](https://metalforge.io/drum
 - Record yourself and compare the snare accent weights — any unevenness between straight backbeats and cross-accent placements will reveal where the technique needs work
 
 **Gear Used:**
-- Mapex Black Panther Kit (drums)
+- Mapex Saturn Kit (drums)
 - Meinl Cymbals (cymbals)
-- Trick Pro1-V Bigfoot Double Pedal (pedals)
+- Trick Pro V Double Pedal (pedals)
 
 **Tutorial:** https://www.youtube.com/watch?v=1LotRCL7uiY
 **Page:** https://metalforge.io/drummers/chris-adler/licks/chris-adler-contractor-drum-setup
@@ -5924,7 +5924,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Tutorial:** https://www.youtube.com/watch?v=nQXnWXdsaNc
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-tornado-of-souls-melodic-groove
@@ -5949,7 +5948,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Tutorial:** https://www.youtube.com/watch?v=PkfVG2w-XaQ
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-holy-wars-intro-blast-pattern
@@ -5974,7 +5972,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 
 **Tutorial:** https://www.youtube.com/watch?v=jkH6Ke1IFZg
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-hangar-18-technical-fill-sequence
@@ -5999,7 +5996,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-tornado-of-souls-lick
 
 ### Holy Wars Gallop Groove — "Holy Wars...The Punishment Due", Rust in Peace (1990)
@@ -6022,7 +6018,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Tama Artstar II Kit (drums)
 - Zildjian A / A Custom Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-holy-wars-lick
 
 ### Sweating Bullets Tick-Tock Swing — "Sweating Bullets", Countdown to Extinction (1992)
@@ -6045,7 +6040,6 @@ Profile: [https://metalforge.io/drummers/nick-menza](https://metalforge.io/drumm
 **Gear Used:**
 - Pearl Masters Kit (drums)
 - Paiste 2002 Cymbals (cymbals)
-- Yamaha Double Bass Pedal (hardware)
 **Page:** https://metalforge.io/drummers/nick-menza/licks/nick-menza-sweating-bullets-lick
 
 ## Nicko McBrain (Iron Maiden)
@@ -6462,7 +6456,7 @@ Profile: [https://metalforge.io/drummers/raymond-herrera](https://metalforge.io/
 - **Techniques:** double-bass, blast-technique, industrial-metal
 
 **How to play it:**
-1. Sustain constant sixteenth-note triplet double bass subdivisions at ~200 BPM with zero variation
+1. Execute sixteenth-note triplet double bass subdivisions at ~200 BPM in Herrera's signature stop-go pattern — precise bursts broken by deliberate, syncopated gaps rather than an unbroken blast
 2. Lock the double bass pattern to the guitar riff so both instruments operate as a single rhythmic entity
 3. Deliver sharp, military-precision snare accents across the double bass foundation without disrupting kick evenness
 4. Use triggered kick pads to achieve the mechanised, processed sound that defines the Fear Factory aesthetic

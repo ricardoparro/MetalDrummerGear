@@ -1,6 +1,6 @@
 # Jason Bittner vs Navene Koperweis — Drum Kit Comparison
 
-> Side-by-side gear comparison between Jason Bittner (Shadows Fall / Overkill / Category 7) and Navene Koperweis (Entheos / ex-Animals as Leaders).
+> Side-by-side gear comparison between Jason Bittner (ex-Shadows Fall / Overkill / Category 7) and Navene Koperweis (Entheos / ex-Animals as Leaders).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/jason-bittner-vs-navene-koperweis
 
@@ -67,4 +67,4 @@ A: Navene Koperweis left Animals as Leaders in 2012 after the "Weightless" touri
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

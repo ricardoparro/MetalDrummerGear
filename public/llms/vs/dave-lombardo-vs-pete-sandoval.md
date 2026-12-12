@@ -1,6 +1,6 @@
 # Dave Lombardo vs Pete Sandoval — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dave Lombardo (Slayer) and Pete Sandoval (Morbid Angel).
+> Side-by-side gear comparison between Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) and Pete Sandoval (Terrorizer (ex-Morbid Angel)).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/dave-lombardo-vs-pete-sandoval
 
@@ -67,4 +67,4 @@ A: Dave Lombardo uses Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 1
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

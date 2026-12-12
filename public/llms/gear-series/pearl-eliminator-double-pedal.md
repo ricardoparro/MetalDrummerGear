@@ -14,7 +14,7 @@
 
 - **[Jaska Raatikainen](https://metalforge.io/drummer/jaska-raatikainen)** (Children of Bodom) — standard configuration
 - **[Kevin Talley](https://metalforge.io/drummer/kevin-talley)** (Dying Fetus / Misery Index / Six Feet Under) — standard configuration
-- **[Paul Bostaph](https://metalforge.io/drummer/paul-bostaph)** (Slayer) — standard configuration
+- **[Paul Bostaph](https://metalforge.io/drummer/paul-bostaph)** (ex-Slayer / Testament) — standard configuration
 
 See all 3 drummers on the [Pearl Eliminator Double Pedal gear page](https://metalforge.io/gear/pearl/eliminator-double-pedal/drummers-using).
 
@@ -26,7 +26,7 @@ See all 3 drummers on the [Pearl Eliminator Double Pedal gear page](https://meta
 
 ## Why Metal Drummers Choose the Pearl Eliminator Double Pedal
 
-The Pearl Eliminator Double Pedal double pedal is trusted by metal's elite for its mechanical precision and low latency response. Drummers like Jaska Raatikainen (Children of Bodom), Kevin Talley (Dying Fetus / Misery Index / Six Feet Under), Paul Bostaph (Slayer) depend on its consistent spring tension and direct drive feel for blazing double bass passages, including blast beats and polyrhythmic patterns at 200+ BPM. The pedal's adjustability allows each drummer to dial in the exact feel needed for their style.
+The Pearl Eliminator Double Pedal double pedal is trusted by metal's elite for its mechanical precision and low latency response. Drummers like Jaska Raatikainen (Children of Bodom), Kevin Talley (Dying Fetus / Misery Index / Six Feet Under), Paul Bostaph (ex-Slayer / Testament) depend on its consistent spring tension and direct drive feel for blazing double bass passages, including blast beats and polyrhythmic patterns at 200+ BPM. The pedal's adjustability allows each drummer to dial in the exact feel needed for their style.
 
 ## Frequently Asked Questions
 
@@ -44,4 +44,4 @@ A: MetalForge tracks all Pearl series used by professional metal drummers. Visit
 
 ---
 
-*Source: [metalforge.io/gear/pearl/eliminator-double-pedal/drummers-using](https://metalforge.io/gear/pearl/eliminator-double-pedal/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/pearl/eliminator-double-pedal/drummers-using](https://metalforge.io/gear/pearl/eliminator-double-pedal/drummers-using) · Last updated: 2026-12-12*

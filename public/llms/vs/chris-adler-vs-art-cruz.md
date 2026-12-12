@@ -1,6 +1,6 @@
 # Chris Adler vs Art Cruz — Drum Kit Comparison
 
-> Side-by-side gear comparison between Chris Adler (Lamb of God) and Art Cruz (Lamb of God).
+> Side-by-side gear comparison between Chris Adler (ex-Lamb of God / Firstborne) and Art Cruz (Lamb of God).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/chris-adler-vs-art-cruz
 
@@ -67,4 +67,4 @@ A: Chris Adler played a Mapex Saturn in Satin Black Maple Burl kit with a Mapex 
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

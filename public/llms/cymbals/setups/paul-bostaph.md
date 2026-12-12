@@ -1,6 +1,6 @@
 # What Cymbals Does Paul Bostaph Use? Full Setup
 
-**Band:** Slayer | **Brand(s):** Sabian
+**Band:** ex-Slayer / Testament | **Brand(s):** Sabian
 
 ---
 
@@ -41,4 +41,4 @@ A: Paul Bostaph plays Sabian cymbals: 14" AAX Stage Hi-Hats, 17" AAX X-Plosion C
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

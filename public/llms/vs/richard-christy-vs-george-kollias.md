@@ -1,6 +1,6 @@
 # Richard Christy vs George Kollias — Drum Kit Comparison
 
-> Side-by-side gear comparison between Richard Christy (Death / Iced Earth) and George Kollias (Nile).
+> Side-by-side gear comparison between Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) and George Kollias (Nile).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/richard-christy-vs-george-kollias
 
@@ -67,4 +67,4 @@ A: Yes — George Kollias is one of extreme metal's most prominent drumming educ
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

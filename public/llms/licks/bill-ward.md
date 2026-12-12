@@ -1,6 +1,6 @@
 # Bill Ward — Signature Drum Licks & Patterns
 
-**Band:** Black Sabbath | **Genre:** Heavy Metal / Hard Rock / Blues Rock | **Lick Count:** 3
+**Band:** ex-Black Sabbath | **Genre:** Heavy Metal / Hard Rock / Blues Rock | **Lick Count:** 3
 
 ---
 
@@ -108,4 +108,4 @@ Bill Ward's style is defined by precision, timing, and genre-defining grooves. K
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-11-21 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-12 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -23,8 +23,8 @@ Based on 72 drummers with verified kit data (100% of roster).
 - **Ludwig:** 4% (3/72 drummers) █
 
 **Notable examples:**
-- Tama: Lars Ulrich (Metallica), Dave Lombardo (Slayer), Tomas Haake (Meshuggah)
-- Pearl: Joey Jordison (Slipknot), Gene Hoglan (Death / Testament / Dethklok), George Kollias (Nile)
+- Tama: Lars Ulrich (Metallica), Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle), Tomas Haake (Meshuggah)
+- Pearl: Joey Jordison (Slipknot), Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel), George Kollias (Nile)
 
 ## Cymbal Brands
 
@@ -65,7 +65,7 @@ Based on 66 drummers with verified snare data (92% of roster).
 - **Tama:** 28% (20/72 drummers) ██████
 - **Pearl:** 24% (17/72 drummers) █████
 - **DW:** 11% (8/72 drummers) ██
-- **Sonor:** 10% (7/72 drummers) ██
+- **Sonor:** 8% (6/72 drummers) ██
 - **ddrum:** 6% (4/72 drummers) █
 - **Mapex:** 4% (3/72 drummers) █
 - **Ludwig:** 3% (2/72 drummers) █
@@ -89,9 +89,9 @@ Based on 70 drummers with verified stick data (97% of roster).
 
 Based on 57 drummers with verified drumhead data (79% of roster).
 
-**Most popular drumhead brand:** Remo (28/72 drummers, 39%)
+**Most popular drumhead brand:** Remo (27/72 drummers, 38%)
 
-- **Remo:** 39% (28/72 drummers) ████████
+- **Remo:** 38% (27/72 drummers) ████████
 - **Evans:** 38% (27/72 drummers) ████████
 - **Attack:** 1% (1/72 drummers) █
 

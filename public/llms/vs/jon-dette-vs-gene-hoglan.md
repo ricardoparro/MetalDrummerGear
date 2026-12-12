@@ -1,6 +1,6 @@
 # Jon Dette vs Gene Hoglan — Drum Kit Comparison
 
-> Side-by-side gear comparison between Jon Dette (Slayer) and Gene Hoglan (Death / Testament / Dethklok).
+> Side-by-side gear comparison between Jon Dette (ex-Slayer) and Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/jon-dette-vs-gene-hoglan
 
@@ -67,4 +67,4 @@ A: Jon Dette is best known for his two touring-only stints with Testament (1994-
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

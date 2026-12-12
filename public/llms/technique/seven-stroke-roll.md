@@ -34,7 +34,7 @@ The seven stroke roll is one of the 26 American Standard Rudiments codified by t
 
 ## Drummers Who Define Seven Stroke Roll
 
-- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Dream Theater) — Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps
+- [Mike Mangini](https://metalforge.io/drummer/mike-mangini) (Godsmack) — Extends double-stroke and five-stroke vocabulary into seven-stroke figures to bridge larger rhythmic gaps
 - Thomas Lang (Various) — Builds the seven stroke roll into extended, high-speed roll combinations as a longer counterpart to the five stroke roll
 - [Gavin Harrison](https://metalforge.io/drummer/gavin-harrison) (Porcupine Tree / King Crimson) — Draws on seven-stroke measured-roll phrasing inside displaced and polymetric grooves
 
@@ -58,13 +58,13 @@ A: The seven stroke roll extends the same measured-roll logic as the five stroke
 A: Seven Stroke Roll is typically played around Any.
 
 **Q: Who is the best seven stroke roll drummer?**
-A: Mike Mangini (Dream Theater) is among the most cited seven stroke roll drummers, alongside Thomas Lang, Gavin Harrison.
+A: Mike Mangini (Godsmack) is among the most cited seven stroke roll drummers, alongside Thomas Lang, Gavin Harrison.
 
 **Q: How do I learn seven stroke roll?**
 A: Start by mastering the fundamentals: Confirm the five stroke roll is solid first, since the seven stroke roll is the same technique with one more double stroke added; Say the sticking aloud - "right right left left right right left" - before adding the sticks, to internalize the extra double; Practice all three double strokes at a matched, even volume before worrying about speed. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use seven stroke roll?**
-A: Some of the most prominent practitioners include Mike Mangini (Dream Theater), Thomas Lang (Various), Gavin Harrison (Porcupine Tree / King Crimson). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Mike Mangini (Godsmack), Thomas Lang (Various), Gavin Harrison (Porcupine Tree / King Crimson). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn seven stroke roll?**
 A: Seven Stroke Roll is rated **beginner** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Five Stroke Roll, Double Stroke Roll, Rudi
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

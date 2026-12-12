@@ -13,7 +13,7 @@
 ## Metal Drummers Who Use the Meinl Byzance
 
 - **[Brann Dailor](https://metalforge.io/drummer/brann-dailor)** (Mastodon) — 14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, 21" Ghost Ride, 18" Extra Dry China
-- **[Chris Adler](https://metalforge.io/drummer/chris-adler)** (Lamb of God) — 14" Dark Hi-Hats, 18" & 19" Dark Crashes, 21" Transition Ride, 18" Extra Dry China
+- **[Chris Adler](https://metalforge.io/drummer/chris-adler)** (ex-Lamb of God / Firstborne) — 14" Dark Hi-Hats, 18" & 19" Dark Crashes, 21" Transition Ride, 18" Extra Dry China
 - **[Matt Halpern](https://metalforge.io/drummer/matt-halpern)** (Periphery) — 14" Traditional Medium Hi-Hats, 18" & 20" Traditional Extra Thin Hammered Crashes, 21" Byzance Dark Double Down Crash-Ride, plus Artist Concept "Double Down Stack"
 - **[Navene Koperweis](https://metalforge.io/drummer/navene-koperweis)** (Entheos / ex-Animals as Leaders) — 15" Dual Hi-Hats, 18" & 19" Extra Dry Medium Crashes, 21" Transition Ride, 18" Extra Dry China, 10" Splash
 - **[Chris Turner](https://metalforge.io/drummer/chris-turner)** (Oceans Ate Alaska) — 15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China
@@ -30,7 +30,7 @@ See all 7 drummers on the [Meinl Byzance gear page](https://metalforge.io/gear/m
 
 ## Why Metal Drummers Choose the Meinl Byzance
 
-The Meinl Byzance cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Brann Dailor (Mastodon), Chris Adler (Lamb of God), Matt Halpern (Periphery) choose this series because it can punch through high-gain guitar walls in live and studio settings. The Byzance line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
+The Meinl Byzance cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Brann Dailor (Mastodon), Chris Adler (ex-Lamb of God / Firstborne), Matt Halpern (Periphery) choose this series because it can punch through high-gain guitar walls in live and studio settings. The Byzance line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
 
 ## Frequently Asked Questions
 
@@ -48,4 +48,4 @@ A: MetalForge tracks all Meinl series used by professional metal drummers. Visit
 
 ---
 
-*Source: [metalforge.io/gear/meinl/byzance/drummers-using](https://metalforge.io/gear/meinl/byzance/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/meinl/byzance/drummers-using](https://metalforge.io/gear/meinl/byzance/drummers-using) · Last updated: 2026-12-12*

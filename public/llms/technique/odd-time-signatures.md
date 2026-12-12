@@ -41,7 +41,7 @@ Odd meters entered rock through progressive bands like King Crimson, Yes, and Ru
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) (Mastodon) — Progressive odd-time fills
 - [Matt Garstka](https://metalforge.io/drummer/matt-garstka) (Animals as Leaders) — Modern prog-metal odd time innovator
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) (Meshuggah) — Odd groupings over 4/4 foundation
-- [Chris Adler](https://metalforge.io/drummer/chris-adler) (Lamb of God) — Groove metal in complex meters
+- [Chris Adler](https://metalforge.io/drummer/chris-adler) (Ex-Lamb of God) — Groove metal in complex meters
 
 See all [Odd Time Signatures drummers on MetalForge](https://metalforge.io/technique/odd-time-signatures/drummers).
 
@@ -95,4 +95,4 @@ A: Closely related techniques include Polyrhythms, Double Bass. Mastering these 
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # What Drumsticks Does Dave Lombardo Use? ProMark TX2BXN
 
-**Band:** Slayer | **Brand:** ProMark | **Model:** TX2BXN
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle | **Brand:** ProMark | **Model:** TX2BXN
 
 ---
 
@@ -47,4 +47,4 @@ A: It's a named signature model — the ProMark TX2BXN is designed and marketed 
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

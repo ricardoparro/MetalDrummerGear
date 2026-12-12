@@ -10,11 +10,11 @@ Iron Maiden's Nicko McBrain vs Metallica's Lars Ulrich. Two icons of classic hea
 
 ## Nicko McBrain Setup
 
-- **Drums:** British Drum Co.
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Pedals/Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Snare:** British Drum Co. Talisman
+- **Pedals/Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
 
 ## Lars Ulrich Setup
 
@@ -47,16 +47,16 @@ Two pillars of classic heavy metal. Nicko McBrain is the technical master of Iro
 ## FAQ
 
 **Q: What are the main differences between Nicko McBrain's and Lars Ulrich's drum kits?**
-A: Nicko McBrain — Drums: British Drum Co.. Cymbals: Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China). Lars Ulrich — Drums: Tama Starclassic Maple. Cymbals: Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Nicko plays a British Drum Co. kit with Paiste cymbals for bright, cutting tone. Lars uses Tama Starclassic with Zildjian cymbals.
+A: Nicko McBrain — Drums: British Drum Co. Icarus (2023 tour). Cymbals: Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Lars Ulrich — Drums: Tama Starclassic Maple. Cymbals: Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Nicko plays a British Drum Co. kit with Paiste cymbals for bright, cutting tone. Lars uses Tama Starclassic with Zildjian cymbals.
 
 **Q: What drums does Nicko McBrain play vs Lars Ulrich?**
-A: Nicko McBrain plays British Drum Co.. Lars Ulrich plays Tama Starclassic Maple.
+A: Nicko McBrain plays British Drum Co. Icarus (2023 tour). Lars Ulrich plays Tama Starclassic Maple.
 
 **Q: Who is the better thrash metal drummer, Nicko McBrain or Lars Ulrich?**
 A: Both are legends in their own right. Two pillars of classic heavy metal. See the full analysis at [metalforge.io/vs/nicko-mcbrain-vs-lars-ulrich](https://metalforge.io/vs/nicko-mcbrain-vs-lars-ulrich).
 
 **Q: What cymbals do Nicko McBrain and Lars Ulrich use?**
-A: Nicko McBrain uses Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China). Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride).
+A: Nicko McBrain uses Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride).
 
 ---
 
@@ -67,4 +67,4 @@ A: Nicko McBrain uses Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -10,11 +10,11 @@ Iron Maiden's Nicko McBrain vs Pantera's Vinnie Paul: heavy metal royalty versus
 
 ## Nicko McBrain Setup
 
-- **Drums:** British Drum Co.
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Pedals/Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Snare:** British Drum Co. Talisman
+- **Pedals/Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
 
 ## Vinnie Paul Setup
 
@@ -67,4 +67,4 @@ A: Nicko McBrain generates Iron Maiden's galloping triplet rhythms with a single
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

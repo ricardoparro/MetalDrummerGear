@@ -1,6 +1,6 @@
 # Martin Axenrot vs Lars Ulrich — Drum Kit Comparison
 
-> Side-by-side gear comparison between Martin Axenrot (Opeth) and Lars Ulrich (Metallica).
+> Side-by-side gear comparison between Martin Axenrot (ex-Opeth / Bloodbath) and Lars Ulrich (Metallica).
 
 **Category:** Progressive Metal · **URL:** https://metalforge.io/vs/martin-axenrot-vs-lars-ulrich
 
@@ -67,4 +67,4 @@ A: Martin Axenrot replaced Martin Lopez as Opeth's drummer in 2006 after Lopez d
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

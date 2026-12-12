@@ -35,6 +35,7 @@ Dave Lombardo endorses Remo for drumheads. This partnership began in 1980s.
 - **1981** (Drums): Signed with Pearl — First kit was Pearl Maxwin, at the start of his time with Slayer, before his later long-running switch to Tama
 - **1986** (Drums): Renewed Pearl deal — Still on Pearl through the Reign in Blood era
 - **2000s** (Cymbals): Signed with Paiste — Signed with Paiste, playing the RUDE Series
+- **2001** (Drums): Switched from Pearl to Tama — Switched to Tama Starclassic Maple upon returning to Slayer in 2001, carried through the reunion era and beyond
 
 ## FAQ
 
@@ -57,4 +58,4 @@ A: See the Endorsement History section above for a full timeline of Dave Lombard
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Chris Adler — Signature Drum Licks & Patterns
 
-**Band:** Lamb of God | **Genre:** Groove Metal | **Lick Count:** 6
+**Band:** ex-Lamb of God / Firstborne | **Genre:** Groove Metal | **Lick Count:** 6
 
 ---
 
@@ -187,4 +187,4 @@ Chris Adler's style is defined by precision, timing, and genre-defining grooves.
 
 ---
 
-*Last updated: 2026-12-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

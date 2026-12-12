@@ -1,6 +1,6 @@
 # Gene Hoglan vs Tomas Haake — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Tomas Haake (Meshuggah).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Tomas Haake (Meshuggah).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-tomas-haake
 
@@ -67,4 +67,4 @@ A: The gravity blast is a blast beat variation Gene Hoglan pioneered that uses t
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Flo Mounier vs Bill Ward — Drum Kit Comparison
 
-> Side-by-side gear comparison between Flo Mounier (Cryptopsy) and Bill Ward (Black Sabbath).
+> Side-by-side gear comparison between Flo Mounier (Cryptopsy) and Bill Ward (ex-Black Sabbath).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/flo-mounier-vs-bill-ward
 
@@ -63,4 +63,4 @@ A: Flo Mounier has been the drummer for Canadian technical death metal band Cryp
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

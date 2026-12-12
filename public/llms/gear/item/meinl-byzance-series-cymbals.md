@@ -22,7 +22,7 @@ Meinl Byzance cymbals are hand-hammered in Turkey using traditional B20 bronze a
 
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira)
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) (Mastodon)
-- [Chris Adler](https://metalforge.io/drummer/chris-adler) (Lamb of God)
+- [Chris Adler](https://metalforge.io/drummer/chris-adler) (ex-Lamb of God / Firstborne)
 - [Matt Halpern](https://metalforge.io/drummer/matt-halpern) (Periphery)
 - [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem)
 
@@ -42,4 +42,4 @@ A: Mario Duplantier, Brann Dailor, Chris Adler, Matt Halpern, Hellhammer use the
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

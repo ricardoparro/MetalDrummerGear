@@ -15404,7 +15404,7 @@ export const DRUMMER_EVOLUTION = {
   'jason-bittner': {
     slug: 'jason-bittner',
     name: 'Jason Bittner',
-    band: 'Overkill / Shadows Fall',
+    band: 'Overkill / ex-Shadows Fall',
     totalYearsActive: '2001-Present',
     profileImage: '/images/drummers/jason-bittner.webp',
     summary: 'A Connecticut-born, Berklee-trained drummer whose career spans four major metal bands across three decades — from Shadows Fall\'s NWOAHM breakthrough, through a Flotsam and Jetsam interlude and session work (including Sanctuary\'s 2014 comeback), to becoming Overkill\'s full-time thrash engine. Jason Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, the same setup that powered Shadows Fall\'s Grammy-nominated The War Within and has carried through his ongoing Overkill tenure.',

@@ -1,6 +1,6 @@
 # Ben Koller vs Richard Christy — Drum Kit Comparison
 
-> Side-by-side gear comparison between Ben Koller (Converge / Mutoid Man / Killer Be Killed) and Richard Christy (Death / Iced Earth).
+> Side-by-side gear comparison between Ben Koller (Converge / Mutoid Man / Killer Be Killed) and Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/ben-koller-vs-richard-christy
 
@@ -67,4 +67,4 @@ A: Beyond his technical death metal career, Richard Christy has worked on The Ho
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

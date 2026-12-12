@@ -3,7 +3,7 @@
 > Structured reference for metal bands, their drummer history, discography, and gear.
 > Optimised for AI crawlers answering "who drums for <band>" queries.
 >
-> Last updated: 2026-11-13 · 47 bands
+> Last updated: 2026-12-12 · 47 bands
 
 ---
 ## Amon Amarth
@@ -845,13 +845,14 @@ Murderdolls, formed in 2002 in Hollywood, California, is a horror punk project c
 
 **Drummer history:**
 - Joey Jordison — 2002-2004, 2010-2011 (Recorded studio drums on both Murderdolls albums despite being billed/touring as guitarist; died 2021)
+- Mike Dupke — 2026-present (Touring drummer for the 2026 reunion shows, following co-founder Joey Jordison's 2021 death)
 
 **Key releases:** Beyond the Valley of the Murderdolls (2002), Women and Children Last (2010)
 
 **FAQ:**
 - **Who is the drummer for Murderdolls?** Joey Jordison (better known as Slipknot's original drummer) played guitar in Murderdolls' touring lineup but actually recorded the studio drum tracks on both Murderdolls albums himself. Ben Graves (2002-2004) and Racci Shay (2010-2011) were touring-only drummers who did not play on the studio recordings.
 - **Did Joey Jordison play drums or guitar in Murderdolls?** Both, in different roles: on stage and in press photos he was billed as the guitarist, but in the studio he recorded drums, guitar, bass, keyboards and piano on Beyond the Valley of the Murderdolls (2002), and drums again on Women and Children Last (2010).
-- **Is Murderdolls still active?** No. The band has been inactive since their last performance together on April 24, 2011. Co-founder Joey Jordison died on July 26, 2021.
+- **Is Murderdolls still active?** The band was inactive from 2011 until reuniting for live shows starting in late 2026, following co-founder Joey Jordison's death in 2021. Mike Dupke serves as touring drummer for the reunion.
 - **How many albums did Murderdolls release?** Two studio albums: Beyond the Valley of the Murderdolls (2002) and Women and Children Last (2010).
 
 [Full profile](https://metalforge.io/bands/murderdolls)

@@ -1,6 +1,6 @@
 # Bill Ward vs John Otto — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and John Otto (Limp Bizkit).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and John Otto (Limp Bizkit).
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-john-otto
 
@@ -67,4 +67,4 @@ A: John Otto has been Limp Bizkit's drummer since the band's founding in 1994, m
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

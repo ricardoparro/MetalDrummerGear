@@ -1,6 +1,6 @@
 # Bill Ward vs Charlie Benante — Drum Kit Comparison
 
-> Side-by-side gear comparison between Bill Ward (Black Sabbath) and Charlie Benante (Anthrax / S.O.D. / Pantera).
+> Side-by-side gear comparison between Bill Ward (ex-Black Sabbath) and Charlie Benante (Anthrax / S.O.D. / Pantera).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/bill-ward-vs-charlie-benante
 
@@ -67,4 +67,4 @@ A: Bill Ward is widely credited as one of the true originators of heavy metal dr
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

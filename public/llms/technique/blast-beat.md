@@ -39,7 +39,7 @@ The blast beat evolved in the mid-1980s from hardcore punk and thrash metal. Ban
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Known for sustained 280+ BPM blasts
 - [Inferno](https://metalforge.io/drummer/inferno) (Behemoth) — Combines technicality with raw power
 - [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem) — Black metal blast beat icon
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death/Testament) — Technical precision in blast patterns
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death) — Technical precision in blast patterns
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) (Meshuggah) — Polyrhythmic blast variations
 
 See all [Blast Beat drummers on MetalForge](https://metalforge.io/technique/blast-beat/drummers).
@@ -98,4 +98,4 @@ A: Closely related techniques include Gravity Blast, Double Bass, Triggered Drum
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

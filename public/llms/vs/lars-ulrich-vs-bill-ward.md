@@ -1,6 +1,6 @@
 # Lars Ulrich vs Bill Ward — Drum Kit Comparison
 
-> Side-by-side gear comparison between Lars Ulrich (Metallica) and Bill Ward (Black Sabbath).
+> Side-by-side gear comparison between Lars Ulrich (Metallica) and Bill Ward (ex-Black Sabbath).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/lars-ulrich-vs-bill-ward
 
@@ -67,4 +67,4 @@ A: Yes — Lars Ulrich uses Tama Iron Cobra double bass pedals for Metallica's f
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

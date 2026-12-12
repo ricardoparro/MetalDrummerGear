@@ -1,6 +1,6 @@
 # Hellhammer vs Bill Ward — Drum Kit Comparison
 
-> Side-by-side gear comparison between Hellhammer (Mayhem) and Bill Ward (Black Sabbath).
+> Side-by-side gear comparison between Hellhammer (Mayhem) and Bill Ward (ex-Black Sabbath).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/hellhammer-vs-bill-ward
 
@@ -67,4 +67,4 @@ A: No. Bill Ward built Black Sabbath's foundational heaviness entirely with a si
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

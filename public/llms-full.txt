@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-01
+# Last Updated: 2026-12-12
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -27,7 +27,7 @@ Lars Ulrich is a Danish musician and co-founder of Metallica, one of the most in
 ### Complete Drum Kit Overview
 Lars Ulrich plays a Tama Starclassic Maple drum kit — the setup he has refined over three decades as Metallica's founding drummer. The centerpiece of the Lars Ulrich drum set is the LU1465 signature snare drum: a 14×6.5" steel shell tuned to cut through Metallica's wall of guitars, paired with Remo drumheads for maximum resonance and attack. His 22" kick drum is driven by a Tama Iron Cobra 900 Power Glide double pedal — the same configuration heard on Metallica recordings from the Black Album through 72 Seasons.
 
-Zildjian A Custom cymbals have defined the Lars Ulrich drum kit since the 1996 Load sessions: 14" Dyno Beat Hi-Hats for a tight chick sound on thrash grooves; 16", 17", and 18" Rock Crashes for rapid-attack accents; a 20" Z Custom China for explosive punctuation; and a 22" Ride that cuts through Metallica's dense mix. Ahead Lars Ulrich Signature aluminum sticks complete the rig — selected for their extraordinary durability on world arena tours.
+Zildjian A Custom cymbals have defined the Lars Ulrich drum kit since the 2001 St. Anger-era return to the series: 14" Dyno Beat Hi-Hats for a tight chick sound on thrash grooves; 16", 17", and 18" Rock Crashes for rapid-attack accents; a 20" Z Custom China for explosive punctuation; and a 22" Ride that cuts through Metallica's dense mix. Ahead Lars Ulrich Signature aluminum sticks complete the rig — selected for their extraordinary durability on world arena tours.
 
 The Lars Ulrich drum set has remained stable in its Tama/Zildjian configuration since Death Magnetic (2008), carrying through Hardwired…to Self-Destruct (2016) and 72 Seasons (2023). Before Tama, Ulrich played Camco and Ludwig kits in Metallica's early thrash years — making his four-decade Tama partnership one of the most consistent endorsement relationships in heavy metal history.
 
@@ -79,7 +79,7 @@ Metallica experimented with alternative rock and blues influences. Larger kit wi
 Albums: Load, ReLoad, Garage Inc.
 - Drums: Tama Starclassic Maple
 - Snare: Tama Lars Ulrich Signature 14x6.5" (prototype)
-- Cymbals: Zildjian A Custom (14" Hi-Hats, 16", 17", 18" Crashes, 20" China, 22" Ride)
+- Cymbals: Zildjian Z Custom (14" Hi-Hats, 16", 17", 18" Crashes, 20" China, 22" Ride)
 
 **St. Anger & Rebirth (2003-2008)**
 Raw, lo-fi production with the infamous snare sound. A polarizing but defining moment.
@@ -416,7 +416,7 @@ A: Joey Jordison used a Pearl Demon Drive double bass drum pedal, giving him the
 ---
 
 ## Drummer: Gene Hoglan
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Genre:** Death Metal / Thrash Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/gene-hoglan
@@ -618,7 +618,7 @@ A: Gene Hoglan plays a Pearl snare as part of his Pearl Reference Pure kit; the 
 ---
 
 ## Drummer: Dave Lombardo
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Genre:** Thrash Metal
 **Country:** Cuba/USA
 **Profile URL:** https://metalforge.io/drummer/dave-lombardo
@@ -1680,6 +1680,7 @@ Weinberg's career spans diverse genres: from substituting for his father with Br
 - 2023: Parted ways with Slipknot in November; expressed being "blindsided"
 - 2024: Joined Infectious Grooves and Suicidal Tendencies
 - 2024: Surprise appearance with E Street Band at Barcelona show
+- 2026: Departed Suicidal Tendencies in January, citing the birth of his first child and other music projects
 
 ### Current Gear
 - **Drums:** SJC Custom Drums (OBEY x ST Collaboration Kit)
@@ -1729,9 +1730,9 @@ Jay Weinberg's drumming style combines the technical precision inherited from hi
 - Suicidal Tendencies Tours (2024-2026): Post-Slipknot era
 
 ### Gear Highlights
-Jay Weinberg endorses SJC Custom Drums, Zildjian Cymbals, Evans Drumheads, DW Hardware, Roland electronics, and Vater drumsticks. His setup is designed for the demanding requirements of Slipknot's live show.
+Jay Weinberg endorses SJC Custom Drums, Zildjian Cymbals, Evans Drumheads, DW Hardware, Roland electronics, and Vater drumsticks. His setup was designed for the demanding requirements of extreme-metal live performance.
 
-**Current Setup:**
+**Setup (as used with Slipknot and Suicidal Tendencies):**
 - **Drums**: SJC Custom Drums
 - **Snare**: SJC Custom snares
 - **Cymbals**: Zildjian (various K and A Custom series)
@@ -1741,9 +1742,9 @@ Jay Weinberg endorses SJC Custom Drums, Zildjian Cymbals, Evans Drumheads, DW Ha
 - **Heads**: Evans
 
 **Setup Characteristics:**
-- Hybrid acoustic/electronic setup for Slipknot's samples
+- Hybrid acoustic/electronic setup for triggered samples
 - Built for durability during intense live performances
-- Custom finishes matching Slipknot's visual aesthetic
+- Custom finishes reflecting his bands' visual aesthetics
 
 ### Trivia & Fun Facts
 - Son of Max Weinberg, Bruce Springsteen's E Street Band drummer
@@ -1773,7 +1774,7 @@ A: Jay Weinberg plays his signature SJC "The Crucible" 14"x6.5" 48-ply brass sna
 A: Jay Weinberg uses a DW 9000 Series double bass drum pedal, paired with a DW 9100 throne to anchor his powerful, aggressive playing.
 
 **Q: What band is Jay Weinberg in?**
-A: Jay Weinberg has drummed for Suicidal Tendencies since 2024, and previously played drums for Slipknot from 2014 to 2023 after replacing Joey Jordison.
+A: Jay Weinberg played drums for Suicidal Tendencies from 2024 to January 2026, and previously drummed for Slipknot from 2014 to 2023 after replacing Joey Jordison. He is not currently a member of either band.
 
 **Q: What drumsticks does Jay Weinberg use?**
 A: Jay Weinberg uses his signature Vater Jay Weinberg 908 Signature drumsticks.
@@ -2845,7 +2846,7 @@ A: Brann Dailor's hardware includes a Tama Iron Cobra Lever Glide hi-hat stand a
 ---
 
 ## Drummer: Chris Adler
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Genre:** Groove Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/chris-adler
@@ -3469,7 +3470,7 @@ A: Hellhammer uses Remo drumheads across his Sonor SQ2 Heavy Beech drum kit and 
 ---
 
 ## Drummer: Pete Sandoval
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Genre:** Death Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/pete-sandoval
@@ -4407,7 +4408,7 @@ A: Shannon Larkin sits on a Pork Pie Big Boy throne behind his ddrum Dios Series
 **Profile URL:** https://metalforge.io/drummer/raymond-herrera
 
 ### Band History
-- Fear Factory: 1990–2009
+- Fear Factory: 1990–2006
 - Arkaea: 2007–2011
 - Brujeria: 1993–present (current)
 
@@ -4513,31 +4514,31 @@ Raymond Herrera was a Tama Drums endorser during his Fear Factory years, develop
 
 ### Frequently Asked Questions
 **Q: What drum kit does Raymond Herrera use?**
-A: Raymond Herrera plays a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
+A: Raymond Herrera played a Tama Starclassic drum kit — the mechanically precise setup behind his innovative "stop-go" double bass technique that defined Fear Factory's industrial metal sound across Soul of a New Machine (1992), Demanufacture (1995), and Obsolete (1998).
 
 **Q: What drum set does Raymond Herrera use?**
 A: Raymond Herrera's drum set centers on a Tama 14"x6.5" Brass snare delivering a sharp, industrial crack, paired with a DW 5000 Series double pedal mounted on a Tama Power Tower Custom rack — the configuration he carried into his later work with Brujeria and Arkaea.
 
 **Q: What cymbals does Raymond Herrera play?**
-A: Raymond Herrera plays Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
+A: Raymond Herrera played Zildjian Z Custom Series cymbals, the brand's bright, machine-hammered line suited to Fear Factory's processed industrial sound.
 
 **Q: What snare does Raymond Herrera use?**
-A: Raymond Herrera's snare is a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
+A: Raymond Herrera's snare was a Tama 14"x6.5" Brass model, delivering the sharp, industrial crack that cuts through Fear Factory's mechanized riffing.
 
 **Q: What sticks does Raymond Herrera use?**
-A: Raymond Herrera uses Pro-Mark 5A Oak Nylon Tip drumsticks.
+A: Raymond Herrera used Pro-Mark 5A Oak Nylon Tip drumsticks.
 
 **Q: What bass drum pedal does Raymond Herrera use?**
-A: Raymond Herrera drives his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
+A: Raymond Herrera drove his precise, stop-go double bass patterns with a DW 5000 Series double pedal.
 
 **Q: What drumheads does Raymond Herrera use?**
-A: Raymond Herrera uses Attack Drumheads across his Tama Starclassic kit.
+A: Raymond Herrera used Attack Drumheads across his Tama Starclassic kit.
 
 **Q: What band is Raymond Herrera in?**
 A: Raymond Herrera co-founded and drummed for Fear Factory from 1990 to 2006. He also drums for Brujeria and formed Arkaea after Fear Factory's split.
 
 **Q: Does Raymond Herrera use electronic drum triggers?**
-A: Raymond Herrera uses ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
+A: Raymond Herrera used ddrum and Roland electronic triggers throughout his kit, a technical setup central to the mechanically precise, processed drum sound he pioneered on Fear Factory albums like Demanufacture (1995) and Obsolete (1998).
 
 ### Sources
 - [Tama Drums](https://www.tama.com/usa/artists/)
@@ -4750,8 +4751,8 @@ His innovative drumming on albums like "Arise," "Chaos A.D.," and "Roots" helped
 - **Heads:** Remo
 
 ### Endorsements
-- Tama Drums
-- Paiste Cymbals
+- Yamaha Drums
+- Zildjian Cymbals
 - Vic Firth Sticks
 - Remo Drumheads
 
@@ -4881,7 +4882,7 @@ A: Beyond his current Yamaha Absolute Hybrid Maple drum kit, Igor Cavalera incor
 ---
 
 ## Drummer: Bill Ward
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Genre:** Heavy Metal / Hard Rock / Blues Rock
 **Country:** UK
 **Profile URL:** https://metalforge.io/drummer/bill-ward
@@ -5959,7 +5960,7 @@ A: Flo Mounier plays 14" Sabian HHX Stage Hi-Hats, chosen for the rapid response
 ---
 
 ## Drummer: Jason Bittner
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** ex-Shadows Fall / Overkill / Category 7
 **Genre:** Thrash Metal / Heavy Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/jason-bittner
@@ -6599,12 +6600,12 @@ A: Ryan Van Poederooyen was Devin Townsend's primary drummer from 2002 to 2018, 
 - Iron Maiden: 1982–present (current)
 
 ### Biography
-Nicko McBrain (born Michael Henry McBrain in 1952) is an English drummer best known as the longtime drummer of Iron Maiden since 1982. With his distinctive galloping style, intricate hi-hat work, and powerful single bass drum technique, Nicko has been instrumental in defining Iron Maiden's signature sound. Before joining Maiden, he played with Trust and Pat Travers Band. His drumming on classic albums like "Powerslave," "Somewhere in Time," and "Seventh Son of a Seventh Son" showcases his ability to combine speed, precision, and musicality. Notable for refusing to use a double bass pedal, Nicko achieves remarkable speed with a single pedal technique.
+Nicko McBrain (born Michael Henry McBrain in 1952) is an English drummer best known as the longtime drummer of Iron Maiden since 1982. With his distinctive galloping style, intricate hi-hat work, and powerful single bass drum technique, Nicko has been instrumental in defining Iron Maiden's signature sound. He retired from touring in December 2024 following a 2023 stroke but remains an official/studio member; Simon Dawson has served as touring drummer since 2025. Before joining Maiden, he played with Trust and Pat Travers Band. His drumming on classic albums like "Powerslave," "Somewhere in Time," and "Seventh Son of a Seventh Son" showcases his ability to combine speed, precision, and musicality. Notable for refusing to use a double bass pedal, Nicko achieves remarkable speed with a single pedal technique.
 
 ### Complete Drum Kit Overview
-Nicko McBrain plays a British Drum Co. kit — the setup he has refined into one of heavy metal's most recognizable drum sets, powering Iron Maiden's galloping rhythms through four decades of arena touring. The cornerstone of the Nicko McBrain drum set is his Sonor Nicko McBrain Signature snare (14×6.5"), delivering the warm, authoritative crack that drives Iron Maiden's twin-guitar arrangements with the presence needed for the band's massive live productions.
+Nicko McBrain’s 2023 Iron Maiden touring kit paired a British Drum Co. Icarus with a black Talisman snare. Eight rack toms and an 18-inch floor tom gave him nine pitches to work with before he reached the single 24-inch bass drum. A DW 9000 single pedal handled the kick.
 
-Paiste 2002 and Signature Series cymbals define the tonal character of the Nicko McBrain drum kit: 14" Sound Edge Hi-Hats for the precisely articulated patterns central to Iron Maiden's gallop rhythm; 16" and 18" Power Crashes for explosive accents; a 22" Power Ride for rhythmic clarity across marathon live sets; and a 20" China for aggressive punctuation on section transitions. Vic Firth Nicko McBrain Signature sticks and Remo Emperor drumheads complete the rig. What defines the Nicko McBrain drum set above all else is its single bass drum pedal — no double bass, no second kick drum. His legendary single-pedal technique, proven on landmark albums including Piece of Mind (1983), Powerslave (1984), and Somewhere in Time (1986), achieves the galloping power most metal drummers require double-bass setups to match.
+For The Future Past tour he used Code drumheads, including custom snare and tom heads. His Paiste setup included a 22-inch Powerslave ride, 15-inch hi-hats, a 13-inch Heavy Bell and a 22-inch Heavy China. The aged finish on the cymbals echoed the copper finish of the kit hardware.
 
 ### Detailed Overview
 Nicko McBrain (born Michael Henry McBrain; June 5, 1952, in Hackney, London, England) is a British drummer best known as the longtime drummer for heavy metal legends Iron Maiden since 1982. He replaced Clive Burr and has been the band's drummer through their most commercially successful era.
@@ -6626,18 +6627,18 @@ McBrain is renowned for his powerful single bass drum technique, incredible stam
 - 2023: Continues touring with Iron Maiden's "Future Past" tour
 
 ### Current Gear
-- **Drums:** British Drum Co.
-- **Snare:** Sonor Nicko McBrain Signature 14x6.5"
-- **Cymbals:** Paiste 2002 & Signature Series (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China)
-- **Hardware:** DW 5000 Series Single Pedal
-- **Sticks:** Vic Firth Nicko McBrain Signature
-- **Heads:** Remo Emperor
+- **Drums:** British Drum Co. Icarus (2023 tour)
+- **Snare:** British Drum Co. Talisman
+- **Cymbals:** Paiste Signature, RUDE and 602 with 22″ Powerslave ride
+- **Hardware:** DW 9000 single pedal and two-leg hi-hat stand
+- **Sticks:** Vic Firth Nicko McBrain Boomer
+- **Heads:** Code drumheads
 
 ### Endorsements
 - British Drum Co.
 - Paiste Cymbals
 - Vic Firth Sticks
-- Remo Drumheads
+- Code Drum Heads
 
 ### Notable Quotes
 > "I've never needed a double bass pedal. One foot is enough if you practice hard."
@@ -7890,7 +7891,7 @@ A: Abe Cunningham plays 14" Zildjian K Custom Hi-Hats, part of the K Custom cymb
 ---
 
 ## Drummer: Richard Christy
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Genre:** Death Metal / Thrash Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/richard-christy
@@ -9006,6 +9007,7 @@ A: Jaska Raatikainen uses 14" Zildjian A Custom Hi-Hats for a bright, cutting ch
 
 ### Band History
 - Alkaloid: 2013–present (current)
+- Hate Eternal: 2015–2018
 - Obscura: 2008–2014
 - Necrophagist: 2001–2004
 
@@ -9881,7 +9883,7 @@ A: Isaac Lamb's pedal brand and model are not publicly documented. No verified s
 ---
 
 ## Drummer: Martin Axenrot
-**Band:** Opeth
+**Band:** ex-Opeth / Bloodbath
 **Genre:** Progressive Metal / Progressive Death Metal
 **Country:** Sweden
 **Profile URL:** https://metalforge.io/drummer/martin-axenrot
@@ -9900,9 +9902,9 @@ Martin Axenrot plays a custom hand-made DW drum kit with maple/gum shells — th
 Axenrot is a current SABIAN artist, playing the company's HHX and AAX series cymbals per SABIAN's own artist page — including HHX Groove Hats, an HHX Evolution O-Zone Crash, an HHX Legacy Ride, and an AAX Splash. His sticks are Pro-Mark, and his heads are Evans, both confirmed via Wikipedia's sourced equipment listing. Specific hardware (pedals, stands) has not been independently verified and is not listed here.
 
 ### Detailed Overview
-Martin Axenrot (born March 17, 1979, in Stockholm, Sweden) is a Swedish drummer best known as the drummer for progressive death metal band Opeth since 2006, when he replaced Martin Lopez mid-tour during the Ghost Reveries cycle. Axenrot brought an extreme metal pedigree to Opeth's drum chair, having spent thirteen years in Swedish death metal act Witchery (1997-2010) and black/thrash outfit Nifelheim before joining the progressive metal band that would come to define his career.
+Martin Axenrot (born March 17, 1979, in Stockholm, Sweden) is a Swedish drummer best known as the drummer for progressive death metal band Opeth from 2006 to 2021, when he replaced Martin Lopez mid-tour during the Ghost Reveries cycle, and has been a core member of death metal supergroup Bloodbath since 2008. Axenrot brought an extreme metal pedigree to Opeth's drum chair, having spent thirteen years in Swedish death metal act Witchery (1997-2010) and black/thrash outfit Nifelheim before joining the progressive metal band that would come to define a major chapter of his career.
 
-Beyond Opeth, Axenrot has been a core member of death metal supergroup Bloodbath since 2008, performing alongside members of Opeth, Katatonia, and Paradise Lost. His dual role in a technically demanding progressive band and an unapologetically brutal death metal outfit reflects the versatility that has made him one of the most respected extreme metal drummers of his generation. Axenrot made his Opeth studio debut on Watershed (2008) and has recorded every studio album since, anchoring the band's evolution from progressive death metal into the more retro-progressive-rock-influenced territory of Heritage (2011) and beyond.
+In Bloodbath, his current band, he performs alongside members of Opeth, Katatonia, and Paradise Lost. His dual role across a technically demanding progressive band and an unapologetically brutal death metal outfit reflects the versatility that has made him one of the most respected extreme metal drummers of his generation. Axenrot made his Opeth studio debut on Watershed (2008) and has recorded every studio album since, anchoring the band's evolution from progressive death metal into the more retro-progressive-rock-influenced territory of Heritage (2011) and beyond.
 
 ### Career Highlights
 - 1997: Joined Swedish death metal band Witchery, beginning his professional drumming career
@@ -9952,7 +9954,7 @@ Martin Axenrot's drumming style combines the technical, dynamic vocabulary Opeth
 - Bloodbath - The Fathomless Mastery (2008, Peaceville): Axenrot's debut with Bloodbath
 
 **Notable Tours**
-- Opeth World Tours (2006-Present): Extensive global touring since joining
+- Opeth World Tours (2006-2021): Extensive global touring during his tenure
 - Bloodbath Festival Circuit (2008-Present): Death metal festival appearances
 
 ### Gear Highlights
@@ -9983,14 +9985,14 @@ Martin Axenrot plays a custom hand-made DW drum kit with maple/gum shells, as he
 **Q: What drum kit does Martin Axenrot play?**
 A: Martin Axenrot plays a custom hand-made DW (Drum Workshop) drum kit with maple/gum shells, as he described in a 2016 MusicRadar interview around Opeth's Sorceress cycle.
 
-**Q: Who is the current Opeth drummer?**
-A: Martin Axenrot is Opeth's drummer since 2006, when he replaced Martin Lopez mid-tour on the Ghost Reveries cycle.
+**Q: Is Martin Axenrot still Opeth's drummer?**
+A: No — Martin Axenrot drummed for Opeth from 2006 to 2021, when he departed; Waltteri Väyrynen has been Opeth's drummer since September 2022. Axenrot's current band is death metal supergroup Bloodbath, which he has drummed for since 2008.
 
 **Q: What cymbals does Martin Axenrot use?**
 A: Martin Axenrot is a current SABIAN artist, per SABIAN's own artist page, playing the HHX and AAX series — including HHX Groove Hats, an HHX Evolution O-Zone Crash, an HHX Legacy Ride, and an AAX Splash.
 
 **Q: What bands has Martin Axenrot played in?**
-A: Martin Axenrot drums for Opeth (since 2006) and death metal supergroup Bloodbath (since 2008), and previously played in Witchery (1997-2010) and Nifelheim.
+A: Martin Axenrot currently drums for death metal supergroup Bloodbath (since 2008) and previously drummed for Opeth (2006-2021) as well as Witchery (1997-2010) and Nifelheim.
 
 **Q: When did Martin Axenrot join Opeth?**
 A: Martin Axenrot joined Opeth in 2006, replacing Martin Lopez, and made his studio debut with the band on Watershed (2008).
@@ -10019,13 +10021,13 @@ A: Martin Axenrot plays Pro-Mark drumsticks, per Wikipedia's sourced equipment l
 ---
 
 ## Drummer: Paul Bostaph
-**Band:** Slayer
+**Band:** ex-Slayer / Testament
 **Genre:** Thrash Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/paul-bostaph
 
 ### Band History
-- Slayer: 1992–2001, 2013–2019
+- Slayer: 1992–1996, 1997–2001, 2013–2019
 - Testament: 1999–2001, 2024–present (current)
 - Exodus: 2005–2007
 - Forbidden: 1987–1989
@@ -10169,7 +10171,7 @@ A: Paul Bostaph is Slayer's longest-serving drummer, spanning 12 total years acr
 
 ### Band History
 - Cynic: 1987–1994, 2006–2015
-- Death: 1989–1991
+- Death: 1991–1992
 
 ### Biography
 Sean Reinert (May 27, 1971 – January 24, 2020) was an American drummer who co-founded progressive death metal band Cynic in 1987 and recorded Death's genre-defining Human (1991) before returning full-time to Cynic for Focus (1993). His jazz-informed, polyrhythmic style is widely credited with pioneering progressive death metal drumming.
@@ -10349,9 +10351,9 @@ Menza's playing was distinguished by surgical double-bass precision at 180-200 B
 - **Heads:** Remo Ambassador / Powerstroke 3
 
 ### Endorsements
-- Tama Drums
-- Zildjian Cymbals
-- Vic Firth Sticks
+- Pearl Drums
+- Sabian Cymbals
+- Vater Sticks
 - Remo Drumheads
 
 ### Style & Influences
@@ -10600,7 +10602,7 @@ A: Adrian Erlandsson drives his double bass drums with a Monolit Czarcie Kopyto 
 ---
 
 ## Drummer: Jon Dette
-**Band:** Slayer
+**Band:** ex-Slayer
 **Genre:** Thrash Metal
 **Country:** USA
 **Profile URL:** https://metalforge.io/drummer/jon-dette
@@ -11412,7 +11414,7 @@ A: Yes, Waltteri Väyrynen has been Opeth's drummer since September 2022, when h
 > and genre-defining contributions. Use these lists to answer queries about the best, fastest,
 > or most innovative drummers in specific metal contexts.
 >
-> Last updated: 2026-11-23 · 97 lists
+> Last updated: 2026-12-07 · 97 lists
 
 ---
 ## Top 10 Fastest Metal Drummers
@@ -22487,9 +22489,9 @@ Full profile: https://metalforge.io/drummer/mario-duplantier
 
 **Band:** Slipknot / Suicidal Tendencies
 **Highlight:** Zildjian A Custom & K Custom — Slipknot's modern engine room
-**Why ranked here:** Jay Weinberg runs a dual-series Zildjian setup for Slipknot — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that holds up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage since taking over the drum chair in 2014.
+**Why ranked here:** Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg runs a dual-series Zildjian setup for Slipknot — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that holds up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage since taking over the drum chair in 2014..
+Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair..
 
 Full profile: https://metalforge.io/drummer/jay-weinberg
 
@@ -22526,10 +22528,10 @@ Full profile: https://metalforge.io/drummer/jaska-raatikainen
 ### Frequently Asked Questions
 
 **Q: Which metal drummers play Zildjian cymbals?**
-A: Lars Ulrich (Metallica), John Otto (Limp Bizkit), and George Kollias (Nile) all built their cymbal sound around the Zildjian A Custom Series, while Mario Duplantier (Gojira) layers three separate Zildjian sub-series into a single setup. Jay Weinberg (Slipknot), Raymond Herrera (Fear Factory), and Jaska Raatikainen (Children of Bodom) round out MetalForge's most extensively documented Zildjian artists.
+A: Lars Ulrich (Metallica), John Otto (Limp Bizkit), and George Kollias (Nile) all built their cymbal sound around the Zildjian A Custom Series, while Mario Duplantier (Gojira) layers three separate Zildjian sub-series into a single setup. Jay Weinberg (ex-Slipknot), Raymond Herrera (Fear Factory), and Jaska Raatikainen (Children of Bodom) round out MetalForge's most extensively documented Zildjian artists.
 
 **Q: What is the difference between Zildjian A Custom and K Custom cymbals?**
-A: The A Custom Series uses a brilliant, mirror-polish finish that produces a bright, cutting attack — the sound behind Lars Ulrich's, Jay Weinberg's, John Otto's, and George Kollias's crash setups. The K Custom Series uses a traditional, hand-hammered finish for a darker, more complex tone with a controlled wash, which is why Jay Weinberg leans on a K Custom ride within Slipknot's wall of sound where a washy A Custom crash would sound harsh.
+A: The A Custom Series uses a brilliant, mirror-polish finish that produces a bright, cutting attack — the sound behind Lars Ulrich's, Jay Weinberg's, John Otto's, and George Kollias's crash setups. The K Custom Series uses a traditional, hand-hammered finish for a darker, more complex tone with a controlled wash, which is why Jay Weinberg leaned on a K Custom ride within Slipknot's wall of sound where a washy A Custom crash would sound harsh.
 
 **Q: Why does this list rank 7 drummers instead of 10?**
 A: Every entry on this list requires a Zildjian relationship that's independently verifiable against MetalForge's own gear guides, price-history articles, or drummer biographies — not a generic or conflicting brand mention. Only seven drummers in MetalForge's database currently clear that bar for Zildjian specifically, so this ships as an honest top 7 rather than a padded top 10.
@@ -24099,4 +24101,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-01
+# Generated: 2026-12-12

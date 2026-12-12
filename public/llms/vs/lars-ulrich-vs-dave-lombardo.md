@@ -1,6 +1,6 @@
 # Lars Ulrich vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Lars Ulrich (Metallica) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Lars Ulrich (Metallica) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/lars-ulrich-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

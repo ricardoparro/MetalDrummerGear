@@ -1,7 +1,7 @@
 # Jason Bittner — Brand Endorsements
 
 **Drummer:** Jason Bittner
-**Band:** Shadows Fall / Overkill
+**Band:** ex-Shadows Fall / Overkill
 **Profile:** https://metalforge.io/drummers/jason-bittner/endorsements
 
 ---
@@ -63,4 +63,4 @@ A: See the Endorsement History section above for a full timeline of Jason Bittne
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

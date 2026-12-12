@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-01 · Source: https://metalforge.io
+> Last updated: 2026-12-12 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -16,10 +16,10 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Dave Lombardo — Slayer](https://metalforge.io/guides/how-to-sound-like-dave-lombardo) · Thrash Metal
 - [Mario Duplantier — Gojira](https://metalforge.io/guides/how-to-sound-like-mario-duplantier) · Progressive Death Metal / Groove Metal
 - [Tomas Haake — Meshuggah](https://metalforge.io/guides/how-to-sound-like-tomas-haake) · Djent / Extreme Progressive Metal
-- [Gene Hoglan — Death / Testament / Strapping Young Lad](https://metalforge.io/guides/how-to-sound-like-gene-hoglan) · Death Metal / Thrash Metal
+- [Gene Hoglan — Dark Angel (ex-Death / Testament / Strapping Young Lad)](https://metalforge.io/guides/how-to-sound-like-gene-hoglan) · Death Metal / Thrash Metal
 - [Brann Dailor — Mastodon](https://metalforge.io/guides/how-to-sound-like-brann-dailor) · Progressive Metal / Sludge Metal
 - [Matt Halpern — Periphery](https://metalforge.io/guides/how-to-sound-like-matt-halpern) · Djent / Progressive Metal
-- [Chris Adler — Lamb of God](https://metalforge.io/guides/how-to-sound-like-chris-adler) · Groove Metal / Thrash Metal
+- [Chris Adler — ex-Lamb of God](https://metalforge.io/guides/how-to-sound-like-chris-adler) · Groove Metal / Thrash Metal
 - [Matt Greiner — August Burns Red](https://metalforge.io/guides/how-to-sound-like-matt-greiner) · Metalcore / Progressive Metalcore
 - [George Kollias — Nile](https://metalforge.io/guides/how-to-sound-like-george-kollias) · Technical Death Metal / Death Metal
 - [Travis Orbin — Periphery](https://metalforge.io/guides/how-to-sound-like-travis-orbin) · Djent / Progressive Metal
@@ -40,7 +40,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Paul Bostaph — Slayer](https://metalforge.io/guides/how-to-sound-like-paul-bostaph) · Thrash Metal
 - [Hannes Grossmann — Obscura / ex-Necrophagist](https://metalforge.io/guides/how-to-sound-like-hannes-grossmann) · Technical Death Metal
 - [Mike Portnoy — Dream Theater](https://metalforge.io/guides/how-to-sound-like-mike-portnoy) · Progressive Metal
-- [Shannon Larkin — Godsmack](https://metalforge.io/guides/how-to-sound-like-shannon-larkin) · Hard Rock / Alternative Metal
+- [Shannon Larkin — ex-Godsmack](https://metalforge.io/guides/how-to-sound-like-shannon-larkin) · Hard Rock / Alternative Metal
 - [Scott Travis — Judas Priest](https://metalforge.io/guides/how-to-sound-like-scott-travis) · Heavy Metal / Speed Metal
 - [Inferno — Behemoth](https://metalforge.io/guides/how-to-sound-like-inferno) · Black Metal / Blackened Death Metal
 - [Pete Sandoval — Morbid Angel](https://metalforge.io/guides/how-to-sound-like-pete-sandoval) · Death Metal
@@ -76,7 +76,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Ryan Van Poederooyen — Devin Townsend Project](https://metalforge.io/guides/how-to-sound-like-ryan-van-poederooyen) · Progressive Metal
 - [Kevin Talley — Dying Fetus / Misery Index / Six Feet Under](https://metalforge.io/guides/how-to-sound-like-kevin-talley) · Brutal Death Metal / Grindcore
 - [Isaac Lamb — Kublai Khan TX](https://metalforge.io/guides/how-to-sound-like-isaac-lamb) · Metalcore / Beatdown Hardcore
-- [Martin Axenrot — Opeth](https://metalforge.io/guides/how-to-sound-like-martin-axenrot) · Progressive Metal / Progressive Death Metal
+- [Martin Axenrot — Bloodbath (ex-Opeth)](https://metalforge.io/guides/how-to-sound-like-martin-axenrot) · Progressive Metal / Progressive Death Metal
 - [Jimmy DeGrasso — Megadeth](https://metalforge.io/guides/how-to-sound-like-jimmy-degrasso) · Thrash Metal
 - [Nick Barker — Dimmu Borgir](https://metalforge.io/guides/how-to-sound-like-nick-barker) · Black Metal / Death Metal
 - [Alex Rüdinger — Former The Faceless / Trivium](https://metalforge.io/guides/how-to-sound-like-alex-rudinger) · Technical Death Metal / Progressive Metal
@@ -382,7 +382,7 @@ A: Yes, Tomas uses kick triggers live for consistency at extreme speeds. His sna
 
 ---
 
-## How to Sound Like Gene Hoglan (Death / Testament / Strapping Young Lad)
+## How to Sound Like Gene Hoglan (Dark Angel (ex-Death / Testament / Strapping Young Lad))
 
 **Genre:** Death Metal / Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-gene-hoglan](https://metalforge.io/guides/how-to-sound-like-gene-hoglan)
@@ -523,12 +523,12 @@ A: Start slow with a click. Focus on the groove first, then add complexity. Matt
 
 ---
 
-## How to Sound Like Chris Adler (Lamb of God)
+## How to Sound Like Chris Adler (ex-Lamb of God)
 
 **Genre:** Groove Metal / Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-chris-adler](https://metalforge.io/guides/how-to-sound-like-chris-adler)
 
-Master Chris Adler's explosive groove metal drumming. Learn his signature techniques, Mapex setup, and the power behind Lamb of God's crushing sound.
+Master Chris Adler's explosive groove metal drumming. Learn his signature techniques, Mapex setup, and the power behind Lamb of God's classic 1994-2019 sound.
 
 ### Style Overview
 
@@ -1645,12 +1645,12 @@ A: Portnoy's style synthesizes progressive rock composition, jazz dynamics, and 
 
 ---
 
-## How to Sound Like Shannon Larkin (Godsmack)
+## How to Sound Like Shannon Larkin (ex-Godsmack)
 
 **Genre:** Hard Rock / Alternative Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-shannon-larkin](https://metalforge.io/guides/how-to-sound-like-shannon-larkin)
 
-Master Shannon Larkin's Godsmack drum sound. Learn his hard-hitting rock groove, aggressive double-bass, heavy backbeat approach, and the Ddrum / Sabian / DW setup behind Faceless, IV, and When Legends Rise.
+Master Shannon Larkin's Godsmack drum sound. Learn his hard-hitting rock groove, aggressive double-bass, heavy backbeat approach, and the Ddrum / Sabian / DW setup he played during his 2002-2024 tenure on Faceless, IV, and When Legends Rise.
 
 ### Style Overview
 
@@ -3524,7 +3524,7 @@ A: Yes. Tune for dead, controlled attack with heavy muffling rather than natural
 
 ---
 
-## How to Sound Like Martin Axenrot (Opeth)
+## How to Sound Like Martin Axenrot (Bloodbath (ex-Opeth))
 
 **Genre:** Progressive Metal / Progressive Death Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-martin-axenrot](https://metalforge.io/guides/how-to-sound-like-martin-axenrot)

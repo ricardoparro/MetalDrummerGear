@@ -35,7 +35,7 @@ Electronic triggers emerged in the 1980s with pioneers like Bill Bruford and Nei
 ## Drummers Who Define Triggered Drums
 
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) (Meshuggah) — Pioneered triggered precision in metal
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death/Testament) — Uses triggers while maintaining dynamic feel
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death) — Uses triggers while maintaining dynamic feel
 - [Joey Jordison](https://metalforge.io/drummer/joey-jordison) (Slipknot) — Balanced triggered and acoustic
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Triggers essential for extreme speed clarity
 - [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira) — Triggers with groove sensibility
@@ -71,7 +71,7 @@ A: Tomas Haake (Meshuggah) is among the most cited triggered drums drummers, alo
 A: Start by mastering the fundamentals: Start with a quality trigger module (Roland TM-2, ddrum); Position triggers correctly on the drum head; Adjust sensitivity to avoid double-triggering. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use triggered drums?**
-A: Some of the most prominent practitioners include Tomas Haake (Meshuggah), Gene Hoglan (Death/Testament), Joey Jordison (Slipknot), George Kollias (Nile). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include Tomas Haake (Meshuggah), Gene Hoglan (Death), Joey Jordison (Slipknot), George Kollias (Nile). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn triggered drums?**
 A: Triggered Drums is rated **intermediate** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -97,4 +97,4 @@ A: Closely related techniques include Blast Beat, Double Bass. Mastering these c
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

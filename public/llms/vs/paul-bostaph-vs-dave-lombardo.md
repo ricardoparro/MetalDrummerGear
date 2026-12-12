@@ -1,6 +1,6 @@
 # Paul Bostaph vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Paul Bostaph (Slayer) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Paul Bostaph (ex-Slayer / Testament) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/paul-bostaph-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: Dave Lombardo plays a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. G-
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

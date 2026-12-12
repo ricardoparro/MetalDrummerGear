@@ -1,6 +1,6 @@
 # Gene Hoglan vs Paul Mazurkiewicz — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Paul Mazurkiewicz (Cannibal Corpse).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Paul Mazurkiewicz (Cannibal Corpse).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-paul-mazurkiewicz
 
@@ -67,4 +67,4 @@ A: Gene Hoglan has played with Dark Angel, Death, Dethklok, Strapping Young Lad,
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

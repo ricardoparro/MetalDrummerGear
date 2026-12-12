@@ -1,6 +1,6 @@
 # Gene Hoglan vs Eloy Casagrande — Drum Kit Comparison
 
-> Side-by-side gear comparison between Gene Hoglan (Death / Testament / Dethklok) and Eloy Casagrande (Slipknot).
+> Side-by-side gear comparison between Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) and Eloy Casagrande (Slipknot).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/gene-hoglan-vs-eloy-casagrande
 
@@ -67,4 +67,4 @@ A: Eloy Casagrande joined Slipknot in 2024 after departing Sepultura. His combin
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

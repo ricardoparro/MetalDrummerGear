@@ -1,6 +1,6 @@
 # What Cymbals Does Gene Hoglan Use? Full Setup
 
-**Band:** Death / Testament / Dethklok | **Brand(s):** Sabian
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel | **Brand(s):** Sabian
 
 ---
 
@@ -41,4 +41,4 @@ A: Gene Hoglan plays Sabian cymbals: 15" AAX Hi-Hats, 18" AAX Crash, 20" AAX Cra
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

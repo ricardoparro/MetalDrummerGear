@@ -34,6 +34,7 @@ Ryan Van Poederooyen endorses Pearl for hardware / pedals. They play the Pearl D
 - **2009** (Cymbals): Signed with Sabian — Built his cymbal setup around Sabian AAX and HHX pieces starting with "Addicted" (2009), unchanged through "Deconstruction" (2011) and "Transcendence" (2016)
 - **2009** (Drumsticks): Signed with Vic Firth — First documented Vic Firth relationship, playing American Classic 5B sticks starting with "Addicted" (2009), carried across the Devin Townsend Project catalogue through "Transcendence" (2016)
 - **2009** (Drumheads): Signed with Evans / Remo — Rounded out the Pearl/Sabian rig with Evans and Remo heads starting with "Addicted" (2009), unchanged through the Devin Townsend Project catalogue (2009–2018)
+- **2009** (Hardware / Pedals): Signed with Pearl — First documented Pearl Demon Drive double bass pedal endorsement, starting with "Addicted" (2009)
 - **2011** (Hardware / Pedals): Renewed Pearl deal — Carried the Pearl Demon Drive double bass pedal across "Deconstruction" and "Ghost" (both 2011), released the same day and recorded on the same physical kit
 
 ## FAQ
@@ -57,4 +58,4 @@ A: See the Endorsement History section above for a full timeline of Ryan Van Poe
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

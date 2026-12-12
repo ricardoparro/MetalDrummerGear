@@ -1,6 +1,6 @@
 # What Cymbals Does Chris Adler Use? Full Setup
 
-**Band:** Lamb of God | **Brand(s):** Meinl
+**Band:** ex-Lamb of God / Firstborne | **Brand(s):** Meinl
 
 ---
 
@@ -41,4 +41,4 @@ A: Chris Adler plays Meinl cymbals: 14" Byzance Dark Hi-Hats, 18" Byzance Dark C
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Brann Dailor vs Chris Adler — Drum Kit Battle
 
-> MetalForge Drummer Battle: Brann Dailor (Mastodon) vs Chris Adler (Lamb of God)
+> MetalForge Drummer Battle: Brann Dailor (Mastodon) vs Chris Adler (ex-Lamb of God / Firstborne)
 
 **Battle Category:** Modern Metal Masters · **URL:** https://metalforge.io/battles/brann-dailor-vs-chris-adler
 
@@ -29,7 +29,7 @@ Brann Dailor, born in 1975 in Rochester, New York, is the drummer and vocalist f
 
 Chris Adler, born in 1972 in Washington, D.C., is best known as the co-founder and former drummer of Lamb of God. His precision double bass drumming and innovative groove patterns helped define the New Wave of American Heavy Metal. Adler's work on albums like "Ashes of the Wake" and "Sacrament" showcased his ability to combine technical proficiency with raw power. He briefly played with Megadeth on their 2016 album "Dystopia." His drumming style emphasizes groove, power, and precision, influencing a generation of metal drummers.
 
-**Band:** Lamb of God  
+**Band:** ex-Lamb of God / Firstborne  
 **Career:** Lamb of God, Megadeth, Firstborne  
 **Genre:** Groove Metal  
 **Current Kit:** Mapex Saturn in Satin Black Maple Burl  
@@ -60,7 +60,7 @@ A: Brann Dailor's Tama Starclassic Performer B/B + Meinl Byzance is estimated at
 A: Brann Dailor plays Tama Starclassic Performer B/B paired with Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Brilliant Heavy Hammered Crashes, 21" Ghost Ride, 18" Extra Dry China). Chris Adler opts for Mapex Saturn in Satin Black Maple Burl with Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Dark Crashes, 21" Transition Ride, 18" Extra Dry China). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/brann-dailor-vs-chris-adler](https://metalforge.io/battles/brann-dailor-vs-chris-adler).
 
 **Q: Who wins the drum kit battle, Brann Dailor or Chris Adler?**  
-A: The winner is decided by community votes on MetalForge. Brann Dailor (Mastodon) and Chris Adler (Lamb of God) both bring world-class rigs. Cast your vote at [metalforge.io/battles/brann-dailor-vs-chris-adler](https://metalforge.io/battles/brann-dailor-vs-chris-adler).
+A: The winner is decided by community votes on MetalForge. Brann Dailor (Mastodon) and Chris Adler (ex-Lamb of God / Firstborne) both bring world-class rigs. Cast your vote at [metalforge.io/battles/brann-dailor-vs-chris-adler](https://metalforge.io/battles/brann-dailor-vs-chris-adler).
 
 **Q: What drum kits do Brann Dailor and Chris Adler play?**  
 A: Brann Dailor plays Tama Starclassic Performer B/B. Chris Adler plays Mapex Saturn in Satin Black Maple Burl.
@@ -76,4 +76,4 @@ A: Brann Dailor uses Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Brilliant
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

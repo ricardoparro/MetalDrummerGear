@@ -1,6 +1,6 @@
 # Igor Cavalera vs Dave Lombardo — Drum Kit Comparison
 
-> Side-by-side gear comparison between Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) and Dave Lombardo (Slayer).
+> Side-by-side gear comparison between Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle).
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/igor-cavalera-vs-dave-lombardo
 
@@ -67,4 +67,4 @@ A: Igor Cavalera currently plays a Yamaha Absolute Hybrid Maple kit with Zildjia
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

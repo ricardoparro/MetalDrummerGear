@@ -1,7 +1,7 @@
 # Richard Christy — Brand Endorsements
 
 **Drummer:** Richard Christy
-**Band:** Death
+**Band:** Charred Walls of the Damned (ex-Death)
 **Profile:** https://metalforge.io/drummers/richard-christy/endorsements
 
 ---
@@ -57,4 +57,4 @@ A: See the Endorsement History section above for a full timeline of Richard Chri
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

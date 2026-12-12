@@ -3,13 +3,14 @@
 > Every documented drum-chair change (one drummer handing off to the next) across MetalForge's tracked metal bands, most recent first.
 > Optimised for queries like 'who is the new drummer for <band>', 'who replaced <drummer>'.
 
-> Last updated: 2026-10-30 · 122 changes across 47 bands
+> Last updated: 2026-12-12 · 123 changes across 47 bands
 
 ---
 
 ## 2020s
 
 - **2026** — [Suicidal Tendencies](https://metalforge.io/bands/suicidal-tendencies): Jay Weinberg → Xavier Ware — Announced as new drummer January 2026
+- **2026** — [Murderdolls](https://metalforge.io/bands/murderdolls): Joey Jordison → Mike Dupke — Touring drummer for the 2026 reunion shows, following co-founder Joey Jordison's 2021 death
 - **2026** — [Godsmack](https://metalforge.io/bands/godsmack): Shannon Larkin → Mike Mangini — Ex-Dream Theater drummer; joined as touring drummer in June 2026 after the band cycled through interim touring drummers Will Hunt and Wade Murff following Larkin's 2024 departure
 - **2025** — [Cynic](https://metalforge.io/bands/cynic): Matt Lynch → Michel Belanger — Also drummer for Gorguts; joined May 2025
 - **2025** — [Iron Maiden](https://metalforge.io/bands/iron-maiden): Nicko Mcbrain → Simon Dawson — Touring-only successor to McBrain, not a formal lineup change
@@ -151,4 +152,4 @@
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

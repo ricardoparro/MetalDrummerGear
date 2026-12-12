@@ -12,7 +12,7 @@
 
 ## Metal Drummers Who Use the Pearl Reference Pure
 
-- **[Gene Hoglan](https://metalforge.io/drummer/gene-hoglan)** (Death / Testament / Dethklok) — standard configuration
+- **[Gene Hoglan](https://metalforge.io/drummer/gene-hoglan)** (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) — standard configuration
 - **[Nick Augusto](https://metalforge.io/drummer/nick-augusto)** (ex-Trivium) — standard configuration
 - **[Mike Mangini](https://metalforge.io/drummer/mike-mangini)** (Godsmack (2026-present); Dream Theater (2010-2023)) — standard configuration
 - **[Daniel Erlandsson](https://metalforge.io/drummer/daniel-erlandsson)** (Arch Enemy) — standard configuration
@@ -28,7 +28,7 @@ See all 5 drummers on the [Pearl Reference Pure gear page](https://metalforge.io
 
 ## Why Metal Drummers Choose the Pearl Reference Pure
 
-The Pearl Reference Pure is one of the most respected drum kit series in professional metal drumming. Players including Gene Hoglan (Death / Testament / Dethklok), Nick Augusto (ex-Trivium), Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) choose this kit for its reliable maple construction and consistent tone across all dynamics. The Reference Pure stands up to the physical demands of metal touring — heavy hitting, extreme tempos, and constant travel.
+The Pearl Reference Pure is one of the most respected drum kit series in professional metal drumming. Players including Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel), Nick Augusto (ex-Trivium), Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) choose this kit for its reliable maple construction and consistent tone across all dynamics. The Reference Pure stands up to the physical demands of metal touring — heavy hitting, extreme tempos, and constant travel.
 
 ## Frequently Asked Questions
 
@@ -36,7 +36,7 @@ The Pearl Reference Pure is one of the most respected drum kit series in profess
 A: 5 metal drummers in the MetalForge database play the Pearl Reference Pure: Gene Hoglan, Nick Augusto, Mike Mangini, Daniel Erlandsson, and Jocke Wallgren. Each profile includes their exact setup and full kit configuration.
 
 **Q: Is the Pearl Reference Pure good for metal drumming?**
-A: Yes — the Pearl Reference Pure is a proven metal choice, endorsed by 5 professional drummers across death, thrash, progressive, and groove metal. Gene Hoglan of Death / Testament / Dethklok is among the signature players relying on this drums / kits for high-intensity performance.
+A: Yes — the Pearl Reference Pure is a proven metal choice, endorsed by 5 professional drummers across death, thrash, progressive, and groove metal. Gene Hoglan of ex-Death / ex-Testament / ex-Dethklok / Dark Angel is among the signature players relying on this drums / kits for high-intensity performance.
 
 **Q: How much does the Pearl Reference Pure cost?**
 A: The Pearl Reference Pure is estimated at $2,500–$8,000 street price. Actual pricing varies by retailer, finish, and configuration. Check Thomann (EU) or Sweetwater (US) for current deals.
@@ -46,4 +46,4 @@ A: MetalForge tracks all Pearl series used by professional metal drummers. Visit
 
 ---
 
-*Source: [metalforge.io/gear/pearl/reference-pure/drummers-using](https://metalforge.io/gear/pearl/reference-pure/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/pearl/reference-pure/drummers-using](https://metalforge.io/gear/pearl/reference-pure/drummers-using) · Last updated: 2026-12-12*

@@ -1,6 +1,6 @@
 # What Drumsticks Does Jason Bittner Use? ProMark Jason Bittner Signature 5BX (TX5BXN)
 
-**Band:** Shadows Fall / Overkill / Category 7 | **Brand:** ProMark | **Model:** Jason Bittner Signature 5BX (TX5BXN)
+**Band:** ex-Shadows Fall / Overkill / Category 7 | **Brand:** ProMark | **Model:** Jason Bittner Signature 5BX (TX5BXN)
 
 ---
 
@@ -47,4 +47,4 @@ A: It's a named signature model — the ProMark Jason Bittner Signature 5BX (TX5
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

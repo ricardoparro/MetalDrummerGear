@@ -1,6 +1,6 @@
 # Vinnie Paul vs Dave Lombardo — Drum Kit Battle
 
-> MetalForge Drummer Battle: Vinnie Paul (Pantera / Damageplan / Hellyeah) vs Dave Lombardo (Slayer)
+> MetalForge Drummer Battle: Vinnie Paul (Pantera / Damageplan / Hellyeah) vs Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle)
 
 **Battle Category:** Groove Metal Icons · **URL:** https://metalforge.io/battles/vinnie-paul-vs-dave-lombardo
 
@@ -29,7 +29,7 @@ Vinnie Paul (1964-2018) was the co-founder and drummer of Pantera, one of the mo
 
 Dave Lombardo, born in Cuba in 1965, is widely regarded as one of the greatest drummers in metal history. As the original drummer of Slayer, he pioneered the double bass drumming style that defined thrash metal. His work on albums like "Reign in Blood" is considered groundbreaking. He has also played with Fantomas, Suicidal Tendencies, and Dead Cross.
 
-**Band:** Slayer  
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle  
 **Career:** Slayer, Suicidal Tendencies, Dead Cross, Mr. Bungle, Fantômas  
 **Genre:** Thrash Metal  
 **Current Kit:** Tama Starclassic Walnut/Birch  
@@ -60,7 +60,7 @@ A: Vinnie Paul's ddrum Vinnie Paul Signature + Sabian AA/AAX is estimated at $8,
 A: Vinnie Paul plays ddrum (brand confirmed; specific kit series unverified) paired with Sabian (brand per secondary sources; specific models unverified). Dave Lombardo opts for Tama Starclassic Walnut/Birch with Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/vinnie-paul-vs-dave-lombardo](https://metalforge.io/battles/vinnie-paul-vs-dave-lombardo).
 
 **Q: Who wins the drum kit battle, Vinnie Paul or Dave Lombardo?**  
-A: The winner is decided by community votes on MetalForge. Vinnie Paul (Pantera / Damageplan / Hellyeah) and Dave Lombardo (Slayer) both bring world-class rigs. Cast your vote at [metalforge.io/battles/vinnie-paul-vs-dave-lombardo](https://metalforge.io/battles/vinnie-paul-vs-dave-lombardo).
+A: The winner is decided by community votes on MetalForge. Vinnie Paul (Pantera / Damageplan / Hellyeah) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) both bring world-class rigs. Cast your vote at [metalforge.io/battles/vinnie-paul-vs-dave-lombardo](https://metalforge.io/battles/vinnie-paul-vs-dave-lombardo).
 
 **Q: What drum kits do Vinnie Paul and Dave Lombardo play?**  
 A: Vinnie Paul plays ddrum (brand confirmed; specific kit series unverified). Dave Lombardo plays Tama Starclassic Walnut/Birch.
@@ -76,4 +76,4 @@ A: Vinnie Paul uses Sabian (brand per secondary sources; specific models unverif
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

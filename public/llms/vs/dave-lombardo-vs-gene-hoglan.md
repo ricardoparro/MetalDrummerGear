@@ -1,6 +1,6 @@
 # Dave Lombardo vs Gene Hoglan — Drum Kit Comparison
 
-> Side-by-side gear comparison between Dave Lombardo (Slayer) and Gene Hoglan (Death / Testament / Dethklok).
+> Side-by-side gear comparison between Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) and Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/dave-lombardo-vs-gene-hoglan
 
@@ -67,4 +67,4 @@ A: Dave Lombardo uses Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 1
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # What Cymbals Does Jon Dette Use? Full Setup
 
-**Band:** Slayer | **Brand(s):** Sabian & Zildjian
+**Band:** ex-Slayer | **Brand(s):** Sabian & Zildjian
 
 ---
 
@@ -41,4 +41,4 @@ A: Jon Dette plays Sabian & Zildjian cymbals: 14" Hi-Hats, 16" Crash, 18" Crash,
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

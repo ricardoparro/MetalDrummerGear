@@ -36,7 +36,7 @@ The six stroke roll is one of the 26 American Standard Rudiments codified by the
 
 - [George Kollias](https://metalforge.io/drummer/george-kollias) (Nile) — Builds fill and transition vocabulary on mixed single/double roll technique to move seamlessly between blasts and fills
 - [Pete Sandoval](https://metalforge.io/drummer/pete-sandoval) (Morbid Angel) — Drew on rudimental single-and-double-stroke roll technique in developing the pioneering hyper-blast
-- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death/Testament) — Applies the six stroke roll's blend of singles and doubles within technically precise, groove-driven fills
+- [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (Death) — Applies the six stroke roll's blend of singles and doubles within technically precise, groove-driven fills
 
 See all [Six Stroke Roll drummers on MetalForge](https://metalforge.io/technique/six-stroke-roll/drummers).
 
@@ -64,7 +64,7 @@ A: George Kollias (Nile) is among the most cited six stroke roll drummers, along
 A: Start by mastering the fundamentals: Master the single stroke roll and double stroke roll separately first, since the six stroke roll alternates directly between the two techniques; Say the sticking aloud - "right left-left right-right left" - before picking up the sticks, to internalize where the singles and doubles fall; Practice the two double strokes in the middle of the phrase at a matched, even volume before worrying about the surrounding singles. Practice consistently with a metronome and increase tempo gradually.
 
 **Q: Which metal bands use six stroke roll?**
-A: Some of the most prominent practitioners include George Kollias (Nile), Pete Sandoval (Morbid Angel), Gene Hoglan (Death/Testament). These drummers have defined the technique across extreme, progressive, and groove metal genres.
+A: Some of the most prominent practitioners include George Kollias (Nile), Pete Sandoval (Morbid Angel), Gene Hoglan (Death). These drummers have defined the technique across extreme, progressive, and groove metal genres.
 
 **Q: How hard is it to learn six stroke roll?**
 A: Six Stroke Roll is rated **intermediate** difficulty and typically operates at Any. Dedicated daily practice with gradual tempo progression is the recommended approach for most drummers.
@@ -91,4 +91,4 @@ A: Closely related techniques include Five Stroke Roll, Seven Stroke Roll, Blast
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

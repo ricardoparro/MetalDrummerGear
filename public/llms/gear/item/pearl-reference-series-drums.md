@@ -20,7 +20,7 @@ Pearl Reference drums feature the innovative Reference Shell construction with b
 
 ## Drummers Who Use This
 
-- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (Slayer)
+- [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (ex-Slayer / Dead Cross / Mr. Bungle)
 - [Ray Luzier](https://metalforge.io/drummer/ray-luzier) (Korn)
 - [Matt Halpern](https://metalforge.io/drummer/matt-halpern) (Periphery)
 
@@ -40,4 +40,4 @@ A: Dave Lombardo, Ray Luzier, Matt Halpern use the Pearl Reference Series Drums.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

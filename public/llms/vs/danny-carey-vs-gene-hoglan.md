@@ -1,6 +1,6 @@
 # Danny Carey vs Gene Hoglan — Drum Kit Comparison
 
-> Side-by-side gear comparison between Danny Carey (Tool) and Gene Hoglan (Death / Testament / Dethklok).
+> Side-by-side gear comparison between Danny Carey (Tool) and Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel).
 
 **Category:** Progressive Metal · **URL:** https://metalforge.io/vs/danny-carey-vs-gene-hoglan
 
@@ -67,4 +67,4 @@ A: Gene Hoglan has played drums for Death, Dark Angel, Testament, Strapping Youn
 
 ---
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

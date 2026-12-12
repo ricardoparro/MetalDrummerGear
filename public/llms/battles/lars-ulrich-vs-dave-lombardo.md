@@ -1,6 +1,6 @@
 # Lars Ulrich vs Dave Lombardo — Drum Kit Battle
 
-> MetalForge Drummer Battle: Lars Ulrich (Metallica) vs Dave Lombardo (Slayer)
+> MetalForge Drummer Battle: Lars Ulrich (Metallica) vs Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle)
 
 **Battle Category:** Thrash Legends · **URL:** https://metalforge.io/battles/lars-ulrich-vs-dave-lombardo
 
@@ -28,7 +28,7 @@ Lars Ulrich is a Danish musician and co-founder of Metallica, one of the most in
 
 Dave Lombardo, born in Cuba in 1965, is widely regarded as one of the greatest drummers in metal history. As the original drummer of Slayer, he pioneered the double bass drumming style that defined thrash metal. His work on albums like "Reign in Blood" is considered groundbreaking. He has also played with Fantomas, Suicidal Tendencies, and Dead Cross.
 
-**Band:** Slayer  
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle  
 **Career:** Slayer, Suicidal Tendencies, Dead Cross, Mr. Bungle, Fantômas  
 **Genre:** Thrash Metal  
 **Current Kit:** Tama Starclassic Walnut/Birch  
@@ -59,7 +59,7 @@ A: Lars Ulrich's Tama Starclassic Maple + Zildjian A Custom is estimated at $7,0
 A: Lars Ulrich plays Tama Starclassic Maple paired with Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Dave Lombardo opts for Tama Starclassic Walnut/Birch with Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/lars-ulrich-vs-dave-lombardo](https://metalforge.io/battles/lars-ulrich-vs-dave-lombardo).
 
 **Q: Who wins the drum kit battle, Lars Ulrich or Dave Lombardo?**  
-A: The winner is decided by community votes on MetalForge. Lars Ulrich (Metallica) and Dave Lombardo (Slayer) both bring world-class rigs. Cast your vote at [metalforge.io/battles/lars-ulrich-vs-dave-lombardo](https://metalforge.io/battles/lars-ulrich-vs-dave-lombardo).
+A: The winner is decided by community votes on MetalForge. Lars Ulrich (Metallica) and Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) both bring world-class rigs. Cast your vote at [metalforge.io/battles/lars-ulrich-vs-dave-lombardo](https://metalforge.io/battles/lars-ulrich-vs-dave-lombardo).
 
 **Q: What drum kits do Lars Ulrich and Dave Lombardo play?**  
 A: Lars Ulrich plays Tama Starclassic Maple. Dave Lombardo plays Tama Starclassic Walnut/Birch.
@@ -75,4 +75,4 @@ A: Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*

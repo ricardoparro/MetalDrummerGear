@@ -18,9 +18,11 @@
 export const fontSize = {
   xs: 12,    // Captions, badges, small labels
   sm: 14,    // Secondary text, metadata
+  md: 16,    // Alias for base
   base: 16,  // Body text, standard content
   lg: 18,    // Section titles, card titles
   xl: 24,    // Page titles
+  xxl: 32,   // Alias for 2xl
   '2xl': 32, // Major headings
   
   // Display sizes for special UI elements (kept separate from main scale)
@@ -47,6 +49,7 @@ export const fontWeight = {
   medium: '500',
   semibold: '600',
   bold: '700',
+  black: '900',
 };
 
 // Pre-built Text Styles (common combinations)

@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // StudiesHubPage — /studies
 // Issue #4764 (phase 1/3 of epic #4763): index of MetalForge's data-driven studies.
 // Grows in phase 2/3 as more studies ship (see data/studies/index.js registry).
@@ -51,10 +52,11 @@ function removeSchema() {
 }
 
 export function StudiesHubPage() {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
 
   useEffect(() => {
     if (Platform.OS === 'web') {
+      setPageCanonical();
       document.title = 'Studies — Data-Driven Metal Drumming Analysis | MetalForge';
       injectSchema();
     }
@@ -67,10 +69,9 @@ export function StudiesHubPage() {
       contentContainerStyle={styles.scrollContent}
     >
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>Studies</Text>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>Studies</Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>
-          Data-driven analysis computed directly from MetalForge's documented drummer roster —
-          every number traces back to a build-time stats engine, not a hand-written claim.
+          Explore the drum kits, endorsements and tempos in MetalForge’s artist and song archives.
         </Text>
       </View>
 
@@ -97,7 +98,7 @@ export function StudiesHubPage() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 28, fontWeight: '700', marginBottom: 8 },
   subtitle: { fontSize: 16, lineHeight: 22 },

@@ -3826,8 +3826,10 @@ export default function handler(req, res) {
     );
   }
 
-  res.status(200).json(results.map(({ id, name, band, genre, country, image }) => ({
-    id, name, band, genre, country, image
+  // Brand directories need current setups. Keep the default roster response lean.
+  const includeGear = req.query.include === 'gear';
+  res.status(200).json(results.map(({ id, name, band, genre, country, image, gear }) => ({
+    id, name, band, genre, country, image, ...(includeGear ? { gear } : {})
   })));
 }
 

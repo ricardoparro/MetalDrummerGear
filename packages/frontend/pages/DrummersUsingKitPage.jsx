@@ -123,7 +123,7 @@ function navigate(path) {
 }
 
 export function DrummersUsingKitPage({ brandSlug, seriesSlug, onBack }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const kitKey = `${brandSlug}/${seriesSlug}`;
   const drummers = DRUMMERS_BY_KIT[kitKey] || [];
   const brandName = toDisplayName(brandSlug);
@@ -147,7 +147,7 @@ export function DrummersUsingKitPage({ brandSlug, seriesSlug, onBack }) {
       contentContainerStyle={styles.scrollContent}
     >
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>
           {seriesName} Drummers
         </Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>

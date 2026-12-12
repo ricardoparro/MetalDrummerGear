@@ -546,7 +546,7 @@
     { "source": "/api/drummer/:id/markdown", "destination": "/api/drummer/[id]/markdown?id=:id" },
     { "source": "/api/drummers/:id", "destination": "/api/drummers/[id]?id=:id" },
     { "source": "/api/gear/category/:category", "destination": "/api/gear/category/[category]?category=:category" },
-    { "source": "/api/gear/:id", "destination": "/api/gear/[id]?id=:id" },
+    { "source": "/api/gear/:slug", "destination": "/api/gear/[slug]?slug=:slug" },
     { "source": "/api/tier-list/:id", "destination": "/api/tier-list/[id]?id=:id" },
     { "source": "/api/meta/:path*", "destination": "/api/meta/[...path]?path=:path*" },
     { "source": "/gear-news/feed.xml", "destination": "/api/gear-news/feed" },

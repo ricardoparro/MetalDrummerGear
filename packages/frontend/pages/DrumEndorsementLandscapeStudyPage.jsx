@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // DrumEndorsementLandscapeStudyPage — /studies/drum-endorsement-landscape
 // Issue #4765 (phase 2/3 of epic #4763): which brands endorse the most drummers
 // in the roster, signature-model counts, and brand x genre patterns, computed
@@ -79,7 +80,7 @@ function BrandLink({ brand, theme }) {
   const slug = BRAND_SLUGS[brand];
   if (!slug) return <strong>{brand}</strong>;
   return (
-    <WebLink href={`/brands/${slug}`} style={{ color: theme.primary, fontWeight: 600 }}>
+    <WebLink href={`/brands/${slug}`} style={{ color: theme.artistLink, fontWeight: 600 }}>
       {brand}
     </WebLink>
   );
@@ -89,7 +90,7 @@ function GenreLink({ genre, theme }) {
   const slug = GENRE_SLUGS[genre];
   if (!slug) return <strong>{genre}</strong>;
   return (
-    <WebLink href={`/genre/${slug}`} style={{ color: theme.primary, fontWeight: 600 }}>
+    <WebLink href={`/genre/${slug}`} style={{ color: theme.artistLink, fontWeight: 600 }}>
       {genre}
     </WebLink>
   );
@@ -325,12 +326,13 @@ function GenreMatrixTable({ buckets, theme }) {
 }
 
 export function DrumEndorsementLandscapeStudyPage() {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const study = getStudyBySlug(STUDY_SLUG);
   const { brandReach, signatureModels, genreBrandMatrix, totalDrummers, generatedAt } = DRUM_ENDORSEMENT_LANDSCAPE;
 
   useEffect(() => {
     if (Platform.OS === 'web' && study) {
+      setPageCanonical();
       document.title = `${study.seoTitle} | MetalForge`;
       injectSchema(study);
     }
@@ -347,7 +349,7 @@ export function DrumEndorsementLandscapeStudyPage() {
       contentContainerStyle={styles.scrollContent}
     >
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>{study.seoTitle}</Text>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>{study.seoTitle}</Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>{study.description}</Text>
       </View>
 
@@ -441,7 +443,7 @@ export function DrumEndorsementLandscapeStudyPage() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 26, fontWeight: '700', marginBottom: 8, lineHeight: 32 },
   subtitle: { fontSize: 16, lineHeight: 22 },

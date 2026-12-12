@@ -1287,6 +1287,12 @@ export function getAllBrandSlugs() {
   return Object.keys(brands);
 }
 
+const brandGearKeys = ['drums', 'snare', 'cymbals', 'hardware', 'sticks', 'heads'];
+// Match whole names. DW must not match Ludwig or hardware, and ProMark also appears as Pro-Mark.
+const brandPatterns = Object.fromEntries(Object.keys(brands).map(slug => [
+  slug, new RegExp('\\b' + slug.replace(/-/g, '[-\\s]*') + '\\b', 'i'),
+]));
+
 /**
  * Get drummers that use a specific brand
  * @param {string} brandSlug - The brand slug (e.g., 'tama')
@@ -1296,22 +1302,7 @@ export function getAllBrandSlugs() {
 export function getDrummersByBrand(brandSlug, drummers) {
   if (!brandSlug || !drummers) return [];
   
-  const searchTerm = brandSlug.toLowerCase();
-  
-  return drummers.filter(drummer => {
-    if (!drummer.gear) return false;
-    
-    // Check all gear fields for the brand name
-    const gearText = [
-      drummer.gear.drums,
-      drummer.gear.snare,
-      drummer.gear.cymbals,
-      drummer.gear.hardware,
-      drummer.gear.sticks
-    ].filter(Boolean).join(' ').toLowerCase();
-    
-    return gearText.includes(searchTerm);
-  });
+  return drummers.filter(drummer => getDrummerBrandGear(drummer, brandSlug).length > 0);
 }
 
 /**
@@ -1323,17 +1314,17 @@ export function getDrummersByBrand(brandSlug, drummers) {
 export function getDrummerBrandGear(drummer, brandSlug) {
   if (!drummer?.gear || !brandSlug) return [];
   
-  const searchTerm = brandSlug.toLowerCase();
+  const pattern = brandPatterns[String(brandSlug).toLowerCase()];
+  if (!(pattern instanceof RegExp)) return [];
   const gearItems = [];
   
   // Check each gear category
-  const categories = ['drums', 'snare', 'cymbals', 'hardware', 'sticks'];
-  categories.forEach(category => {
+  brandGearKeys.forEach(category => {
     if (drummer.gear[category]) {
       // Split by comma and check each item
-      const items = drummer.gear[category].split(',').map(item => item.trim());
+      const items = String(drummer.gear[category]).split(',').map(item => item.trim());
       items.forEach(item => {
-        if (item.toLowerCase().includes(searchTerm)) {
+        if (pattern.test(item)) {
           gearItems.push({ category, item });
         }
       });

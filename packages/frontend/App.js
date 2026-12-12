@@ -307,6 +307,8 @@ import RelatedDrummersBlock from './components/RelatedDrummersBlock';
 // localStorage-backed personalisation for returning homepage visitors.
 import instruments from './instruments.cjs';
 import { itemList as featuredItemList } from './home-links.cjs';
+import { DirectoryCard, DirectoryGrid, DirectorySearch, DirectoryStatus, useDirectoryModule } from './components/Discovery';
+import { setPageCanonical } from './utils/pageCanonical';
 import InstrumentHome from './components/InstrumentHome';
 import { edition as newsletterEdition } from '../../lib/newsletter/editions';
 import ContinueExploringRail from './components/ContinueExploringRail';
@@ -1292,7 +1294,6 @@ function onBandsLoaded(callback) {
 }
 function isBandsLoaded() { return _bandsModule !== null; }
 function getBand(slug) { return _bandsModule?.getBand(slug) || null; }
-function getAllBands() { return _bandsModule?.getAllBands() || []; }
 function hasBand(slug) { return _bandsModule?.hasBand(slug) || false; }
 function getAllBandSlugs() { return _bandsModule?.getAllBandSlugs() || []; }
 function getBandsForDrummer(drummerId) { return _bandsModule?.getBandsForDrummer(drummerId) || []; }
@@ -1315,7 +1316,6 @@ function preloadGenres() {
 }
 function isGenresLoaded() { return _genresModule !== null; }
 function getGenre(slug) { return _genresModule?.getGenre(slug) || null; }
-function getAllGenres() { return _genresModule?.getAllGenres() || []; }
 function hasGenre(slug) { return _genresModule?.hasGenre(slug) || false; }
 function getAllGenreSlugs() { return _genresModule?.getAllGenreSlugs() || []; }
 function getDrummersByGenre(slug, drummers) { return _genresModule?.getDrummersByGenre(slug, drummers) || []; }
@@ -1323,6 +1323,11 @@ function getRelatedGenres(slug) { return _genresModule?.getRelatedGenres(slug) |
 
 // Brand data for landing pages (Issue #656)
 // Lazy loaded for TBT optimization
+async function loadBrandRoster() {
+  const response = await fetch('/api/drummers?include=gear');
+  if (!response.ok) throw new Error('Brand roster unavailable');
+  return response.json();
+}
 let _brandsModule = null;
 let _brandsLoadPromise = null;
 const loadBrands = () => import('./data/brands');
@@ -1340,7 +1345,6 @@ function hasBrandData(slug) { return _brandsModule?.hasBrand(slug) || false; }
 function getAllBrandSlugsData() { return _brandsModule?.getAllBrandSlugs() || []; }
 function getDrummersByBrandData(slug, drummers) { return _brandsModule?.getDrummersByBrand(slug, drummers) || []; }
 function getDrummerBrandGearData(drummer, slug) { return _brandsModule?.getDrummerBrandGear(drummer, slug) || []; }
-function getBrandsTimelineData() { return _brandsModule?.getBrandsTimeline() || []; }
 function getBrandCategoryGroupsData() { return _brandsModule?.getBrandCategoryGroups() || []; }
 const BRAND_TYPE_LABELS = { drums: 'Drum', cymbals: 'Cymbal', drumheads: 'Drumhead', sticks: 'Stick', pedals: 'Pedal' };
 function getBrandTypeLabel(type) { return BRAND_TYPE_LABELS[type] || 'Gear'; }
@@ -2536,16 +2540,16 @@ const BROWSE_GEAR_CATEGORIES = [
   { slug: 'hardware', label: 'Metal Drum Hardware', icon: '🔧' },
 ];
 
+// Sticks, cymbals, snares, and pedals are specialized theme areas: their
+// entrances are the /drumsticks, /cymbals, /snares, and /pedals hubs, not
+// the generic /gear/<slug> page (Issue #4434 door consolidation).
+const gearCategoryHref = (slug) => (
+  slug === 'sticks' ? '/drumsticks' : slug === 'cymbals' ? '/cymbals' : slug === 'snares' ? '/snares' : slug === 'pedals' ? '/pedals' : `/gear/${slug}`
+);
+
 function BrowseByGearCategory({ theme }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
-
-  // Sticks, cymbals, snares, and pedals are specialized theme areas: their
-  // entrances are the /drumsticks, /cymbals, /snares, and /pedals hubs, not
-  // the generic /gear/<slug> page (Issue #4434 door consolidation).
-  const gearCategoryHref = (slug) => (
-    slug === 'sticks' ? '/drumsticks' : slug === 'cymbals' ? '/cymbals' : slug === 'snares' ? '/snares' : slug === 'pedals' ? '/pedals' : `/gear/${slug}`
-  );
 
   const navigateToCategory = (slug) => {
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
@@ -3727,7 +3731,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
   if (!list) {
     return (
       <View style={[styles.container, { backgroundColor: theme.background }]}>
-        <TouchableOpacity onPress={onBack} style={styles.backButton}>
+        <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor: theme.card, borderColor: theme.border, margin: 20}]}>
           <Text style={[styles.backButtonText, { color: theme.primary }]}>← Back</Text>
         </TouchableOpacity>
         <Text style={[styles.errorText, { color: theme.text }]}>List not found</Text>
@@ -3745,9 +3749,9 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
   // Render album article layout (Issue #663)
   if (isAlbumArticle) {
     return (
-      <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
-        <TouchableOpacity onPress={onBack} style={styles.backButton}>
-          <Text style={[styles.backButtonText, { color: theme.primary }]}>← Back to Home</Text>
+      <ScrollView contentContainerStyle={styles.readingPage} style={[styles.container, { backgroundColor: theme.background }]}>
+        <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor: theme.card, borderColor: theme.border, margin: 20}]}>
+          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Home</Text>
         </TouchableOpacity>
 
         {/* Article Header - handles album, drummer-kit, gear-guide, and how-to types */}
@@ -3759,7 +3763,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
                 ? `Tutorial • ${list.genre || 'Metal Drumming'}`
                 : `${list.artist} • ${list.albumTitle} (${list.year})`}
           </Text>
-          <Text style={[styles.topListPageTitle, { color: theme.text, marginTop: 8 }]}>{list.title}</Text>
+          <Text accessibilityRole="heading" aria-level={1} style={[styles.topListPageTitle, { color: theme.text, marginTop: 8 }]}>{list.title}</Text>
           <Text style={[styles.topListPageDescription, { color: theme.secondaryText, marginTop: 12 }]}>
             {list.description}
           </Text>
@@ -4439,14 +4443,14 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
   }
 
   return (
-    <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
-      <TouchableOpacity onPress={onBack} style={styles.backButton}>
-        <Text style={[styles.backButtonText, { color: theme.primary }]}>← Back to Home</Text>
+    <ScrollView contentContainerStyle={styles.readingPage} style={[styles.container, { backgroundColor: theme.background }]}>
+      <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor: theme.card, borderColor: theme.border, margin: 20}]}>
+        <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Home</Text>
       </TouchableOpacity>
 
       <View style={styles.topListPageHeader}>
         <Text style={styles.topListPageEmoji}>{list.emoji}</Text>
-        <Text style={[styles.topListPageTitle, { color: theme.text }]}>{list.title}</Text>
+        <Text accessibilityRole="heading" aria-level={1} style={[styles.topListPageTitle, { color: theme.text }]}>{list.title}</Text>
         <Text style={[styles.topListPageDescription, { color: theme.secondaryText }]}>
           {list.description}
         </Text>
@@ -4762,235 +4766,93 @@ function GenreTag({ genre, size = 'small' }) {
   );
 }
 
-// Articles Index Page - Lists all articles for SEO and LLM crawling
-function ArticlesIndexPage({ theme, onBack, onSelectArticle }) {
-  const [albumArticles, setAlbumArticles] = useState([]);
-  const [top10Articles, setTop10Articles] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
+// Search only the small catalogs. Keep every link in the initial document.
+function ReadingDirectory({theme, lists = false, onBack, onSelect}) {
+  const {data: rankings, error: listsError} = useDirectoryModule(preloadTop10ListsCatalog, _top10ListsCatalogModule);
+  const {data: albums, error: albumError} = useDirectoryModule(preloadAlbumArticles, lists ? true : _albumArticlesCatalogModule);
+  const [query, setQuery] = useState('');
+  const title = lists ? 'Top 10 Metal Drummer Lists' : 'Metal Drumming Articles';
+  const pageTitle = lists ? title : 'Metal Drumming Articles & Guides';
+  const path = lists ? '/lists' : '/articles';
+  const description = lists
+    ? 'Explore metal drummer rankings by genre, technique and speed.'
+    : 'Find drum setups by album, drummer or band, plus technique guides and drummer rankings.';
 
-  useEffect(() => {
-    // Load both data sources in parallel and wait for completion (fix for #790)
-    const loadData = async () => {
-      setIsLoading(true);
-      
-      // Load both modules in parallel. Issue #7149: this list view only
-      // needs title/slug metadata, so it loads the small albumArticlesCatalog
-      // chunk instead of the ~10MB full-body album-articles bundle.
-      const [albumModule, top10Module] = await Promise.all([
-        import('./data/albumArticles/albumArticlesCatalog.js'),
-        loadTop10Lists()
-      ]);
+  const groups = useMemo(() => {
+    const allLists = Object.values(rankings?.TOP10_LISTS_META || {});
+    if (lists) return [{path: '/lists', items: allLists}];
+    return [
+      {path: '/articles', name: 'Album gear breakdowns and guides', items: Object.values(albums?.ALBUM_ARTICLES_META || {})},
+      {path: '/lists', name: 'Top 10 rankings', items: allLists.filter(item => item.isArticle)},
+    ];
+  }, [lists, albums, rankings]);
 
-      // Extract album articles
-      const articles = Object.values(albumModule.ALBUM_ARTICLES_META || {});
-      setAlbumArticles(articles);
-      
-      // Extract top10 lists that are articles (fix: use getAllTop10Lists() not top10Lists)
-      const lists = top10Module.getAllTop10Lists();
-      setTop10Articles(lists.filter(l => l.isArticle));
-      
-      setIsLoading(false);
-    };
-    
-    loadData();
-  }, []);
-
-  // SEO meta tags
   useEffect(() => {
     if (Platform.OS !== 'web' || typeof document === 'undefined') return;
-
-    document.title = 'Metal Drumming Articles & Guides | MetalForge';
-
-    const setMeta = (name, content, isProperty = false) => {
-      const attr = isProperty ? 'property' : 'name';
+    const url = 'https://metalforge.io' + path;
+    document.title = pageTitle + ' | MetalForge';
+    setPageCanonical(path);
+    for (const [name, content] of Object.entries({
+      description, 'og:title': document.title, 'og:description': description, 'og:type': 'website', 'og:url': url,
+      'twitter:card': 'summary_large_image', 'twitter:title': document.title, 'twitter:description': description,
+    })) {
+      const attr = name.startsWith('og:') ? 'property' : 'name';
       let meta = document.querySelector(`meta[${attr}="${name}"]`);
       if (!meta) {
         meta = document.createElement('meta');
         meta.setAttribute(attr, name);
         document.head.appendChild(meta);
       }
-      meta.setAttribute('content', content);
-    };
+      meta.content = content;
+    }
+    const script = document.createElement('script');
+    script.id = path.slice(1) + '-index-schema';
+    script.type = 'application/ld+json';
+    script.textContent = JSON.stringify({
+      '@context': 'https://schema.org', '@type': 'CollectionPage', name: pageTitle, url, description,
+      publisher: {'@type': 'Organization', name: 'MetalForge', url: 'https://metalforge.io'},
+      hasPart: groups.flatMap(group => group.items.map(item => ({
+        '@type': 'Article', name: item.title, url: `https://metalforge.io${group.path}/${item.slug}`,
+      }))),
+    });
+    document.head.appendChild(script);
+    return () => script.remove();
+  }, [groups, pageTitle, description, path]);
 
-    const description = 'Explore in-depth articles about metal drumming: album gear breakdowns, drummer rankings, technique guides, and equipment analysis. Your complete resource for metal drum knowledge.';
-    
-    setMeta('description', description);
-    setMeta('og:title', 'Metal Drumming Articles & Guides | MetalForge', true);
-    setMeta('og:description', description, true);
-    setMeta('og:type', 'website', true);
-    setMeta('og:url', 'https://metalforge.io/articles/', true);
-    setMeta('twitter:card', 'summary_large_image');
-    setMeta('twitter:title', 'Metal Drumming Articles & Guides | MetalForge');
-    setMeta('twitter:description', description);
-
-    // Schema.org CollectionPage markup
-    const schemaScript = document.getElementById('articles-index-schema');
-    if (schemaScript) schemaScript.remove();
-    
-    const schema = {
-      '@context': 'https://schema.org',
-      '@type': 'CollectionPage',
-      'name': 'Metal Drumming Articles & Guides',
-      'description': description,
-      'url': 'https://metalforge.io/articles/',
-      'publisher': {
-        '@type': 'Organization',
-        'name': 'MetalForge',
-        'url': 'https://metalforge.io'
-      },
-      'hasPart': [
-        ...albumArticles.map(a => ({
-          '@type': 'Article',
-          'name': a.title,
-          'url': `https://metalforge.io/articles/${a.slug}`
-        })),
-        ...top10Articles.map(a => ({
-          '@type': 'Article', 
-          'name': a.title,
-          'url': `https://metalforge.io/lists/${a.slug}`
-        }))
-      ]
-    };
-
-    const newScript = document.createElement('script');
-    newScript.id = 'articles-index-schema';
-    newScript.type = 'application/ld+json';
-    newScript.textContent = JSON.stringify(schema);
-    document.head.appendChild(newScript);
-
-    return () => {
-      const script = document.getElementById('articles-index-schema');
-      if (script) script.remove();
-    };
-  }, [albumArticles, top10Articles]);
-
-  if (isLoading) {
-    return (
-      <View style={[styles.container, { backgroundColor: theme.background, alignItems: 'center', justifyContent: 'center', paddingTop: 100 }]}>
-        <ActivityIndicator size="large" color={theme.primary} />
-        <Text style={{ color: theme.secondaryText, marginTop: 16 }}>Loading articles...</Text>
-      </View>
-    );
-  }
+  const search = query.toLowerCase().trim();
+  const matches = groups.map(group => ({...group, items: group.items.filter(item =>
+    [item.title,item.band,item.artist,item.albumTitle,item.genre,item.year].join(' ').toLowerCase().includes(search))}));
+  const count = matches.reduce((total,group) => total + group.items.length,0);
 
   return (
-    <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
-      <TouchableOpacity onPress={onBack} style={styles.backButton}>
-        <Text style={[styles.backButtonText, { color: theme.primary }]}>← Back to Home</Text>
-      </TouchableOpacity>
-
-      {/* Header */}
-      <View style={{ paddingHorizontal: 20, paddingTop: 20 }}>
-        <Text style={[styles.topListPageTitle, { color: theme.text }]}>
-          📰 Metal Drumming Articles
-        </Text>
-        <Text style={[styles.topListPageDescription, { color: theme.secondaryText, marginTop: 8 }]}>
-          In-depth articles about metal drumming: gear breakdowns, drummer rankings, and technique guides.
-        </Text>
-      </View>
-
-      {/* Album Gear Breakdowns */}
-      {albumArticles.length > 0 && (
-        <View style={{ marginTop: 32, paddingHorizontal: 20 }}>
-          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 16 }]}>
-            🥁 Iconic Album Gear Breakdowns
-          </Text>
-          <Text style={[styles.textSm, { color: theme.secondaryText, marginBottom: 16 }]}>
-            Complete drum setup analysis for legendary metal albums
-          </Text>
-          {albumArticles.map((article) => (
-            <TouchableOpacity
-              key={article.slug}
-              style={[styles.articleListItem, { backgroundColor: theme.card, borderColor: theme.border }]}
-              onPress={() => onSelectArticle(article.slug, 'album')}
-              accessibilityRole="link"
-              href={`/articles/${article.slug}`}
-            >
-              <View style={{ flex: 1 }}>
-                <Text style={[styles.articleListTitle, { color: theme.text }]}>{article.title}</Text>
-                <Text style={[styles.articleListMeta, { color: theme.secondaryText }]}>
-                  {article.articleType === 'drummer-kit' || article.articleType === 'gear-guide'
-                    ? `${article.band || ''} • ${article.genre || 'Gear Guide'}`
-                    : `${article.artist} • ${article.albumTitle} (${article.year})`}
-                </Text>
-              </View>
-              <Text style={{ color: theme.secondaryText, fontSize: 20 }}>→</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-      )}
-
-      {/* Top 10 Lists (Article style) */}
-      {top10Articles.length > 0 && (
-        <View style={{ marginTop: 32, paddingHorizontal: 20 }}>
-          <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 16 }]}>
-            🏆 Top 10 Rankings
-          </Text>
-          <Text style={[styles.textSm, { color: theme.secondaryText, marginBottom: 16 }]}>
-            Curated drummer rankings by category
-          </Text>
-          {top10Articles.map((article) => (
-            <TouchableOpacity
-              key={article.slug}
-              style={[styles.articleListItem, { backgroundColor: theme.card, borderColor: theme.border }]}
-              onPress={() => onSelectArticle(article.slug, 'list')}
-              accessibilityRole="link"
-              href={`/lists/${article.slug}`}
-            >
-              <View style={{ flex: 1 }}>
-                <Text style={[styles.articleListTitle, { color: theme.text }]}>
-                  {article.emoji} {article.title}
-                </Text>
-                <Text style={[styles.articleListMeta, { color: theme.secondaryText }]}>
-                  {article.drummerIds?.length || 10} drummers ranked
-                </Text>
-              </View>
-              <Text style={{ color: theme.secondaryText, fontSize: 20 }}>→</Text>
-            </TouchableOpacity>
-          ))}
-        </View>
-      )}
-
-      {/* Data Studies (Issue #4766, phase 3/3 of epic #4763) */}
-      <View style={{ marginTop: 32, paddingHorizontal: 20 }}>
-        <Text style={[styles.sectionTitle, { color: theme.text, marginBottom: 16 }]}>
-          📊 Data Studies
-        </Text>
-        <Text style={[styles.textSm, { color: theme.secondaryText, marginBottom: 16 }]}>
-          Computed analyses of gear, tempo, and technique trends across our documented drummer roster.
-        </Text>
-        <TouchableOpacity
-          style={[styles.articleListItem, { backgroundColor: theme.card, borderColor: theme.border }]}
-          onPress={() => {
-            if (Platform.OS === 'web' && typeof window !== 'undefined') {
-              window.history.pushState({}, '', '/studies');
-              window.dispatchEvent(new PopStateEvent('popstate'));
-            }
-          }}
-          accessibilityRole="link"
-          href="/studies"
-        >
-          <View style={{ flex: 1 }}>
-            <Text style={[styles.articleListTitle, { color: theme.text }]}>All MetalForge Studies</Text>
-            <Text style={[styles.articleListMeta, { color: theme.secondaryText }]}>
-              Brand usage, tempo by subgenre, endorsements, and kit configurations
-            </Text>
-          </View>
-          <Text style={{ color: theme.secondaryText, fontSize: 20 }}>→</Text>
+    <ScrollView style={[styles.detailContainer, {backgroundColor: theme.background}]}>
+      <View style={[styles.directoryPage, styles.detailContent]}>
+        <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor:theme.card,borderColor:theme.border}]}>
+          <Text style={[styles.backButtonText, {color:theme.text}]}>← Back to Home</Text>
         </TouchableOpacity>
+        <Text style={[styles.bandPageTitle, {color: theme.text}]} accessibilityRole="heading" aria-level={1}>{title}</Text>
+        <Text style={[styles.bandPageSubtitle,{color:theme.secondaryText}]}>{description}</Text>
+        {Platform.OS === 'web' && <View style={[styles.flexRowWrap, {gap: 20, marginVertical: 16}]}>
+          <a style={{color:theme.artistLink}} href={lists ? '/articles' : '/lists'}>{lists ? 'All articles' : 'All rankings'} →</a>
+          <a style={{color:theme.artistLink}} href="/studies">All MetalForge Studies →</a>
+        </View>}
+        {!albums || !rankings ? <DirectoryStatus theme={theme} error={listsError || albumError} /> :
+          <DirectorySearch theme={theme} label={lists ? 'Search rankings' : 'Search articles, albums or artists'}
+            value={query} onChange={setQuery} count={count} />}
+        {matches.map(group => group.items.length > 0 && (
+          <View key={group.path} style={{marginBottom: 24}}>
+            {!!group.name && <Text accessibilityRole="heading" aria-level={2} style={[styles.sectionTitle,{color:theme.text}]}>{group.name}</Text>}
+            <DirectoryGrid>
+              {group.items.map(item => (
+                <DirectoryCard key={item.slug} theme={theme} compact title={item.title}
+                  description={group.path === '/lists' ? item.description :
+                    [item.artist || item.band, item.albumTitle || item.genre, item.year].filter(Boolean).join(' · ')}
+                  href={`${group.path}/${item.slug}`} onPress={() => onSelect(item.slug,group.path === '/lists' ? 'list' : 'album')} />
+              ))}
+            </DirectoryGrid>
+          </View>
+        ))}
       </View>
-
-      {/* Coming Soon / More Content */}
-      <View style={{ marginTop: 32, marginBottom: 40, paddingHorizontal: 20 }}>
-        <View style={[styles.comingSoonCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.comingSoonTitle, { color: theme.text }]}>📝 More Content Coming Soon</Text>
-          <Text style={[styles.comingSoonText, { color: theme.secondaryText }]}>
-            We're working on more in-depth guides, technique breakdowns, and drummer interviews. Stay tuned!
-          </Text>
-        </View>
-      </View>
-
-      <View style={{ height: 40 }} />
     </ScrollView>
   );
 }
@@ -7791,7 +7653,7 @@ function DrummerQuickFacts({ drummer, theme, isMobile }) {
                           window.history.pushState(null, '', `/bands/${row.bandSlug}`);
                           window.dispatchEvent(new PopStateEvent('popstate'));
                         }}
-                        style={{ color: theme.primary, textDecoration: 'none' }}
+                        style={{ color: theme.artistLink, textDecoration: 'none' }}
                       >
                         {row.value}
                       </a>
@@ -7826,6 +7688,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   const drummerSlug = toSlug(drummer.name);
+  const wideProfile = width >= 980;
   // Issue #1186: primary band slug for linking header band name to band page
   const primaryBandSlug = drummer.band
     ? drummer.band.split(' / ').map(b => toSlug(b.trim())).find(slug => hasBand(slug)) || null
@@ -7943,7 +7806,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
     <View style={styles.drummerDetailWrapper}>
       <ScrollView
         style={styles.detailContainer}
-        contentContainerStyle={[styles.detailContent, styles.artistPage]}
+        contentContainerStyle={[styles.detailContent, styles.directoryPage]}
       >
         <SEOHead drummer={drummer} />
         <TouchableOpacity
@@ -7994,40 +7857,43 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
           </View>
         </View>
 
-        <DrummerQuickFacts drummer={drummer} theme={theme} isMobile={isMobile} />
-
-      <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
-        <Text style={[styles.sectionTitle, { color: theme.text, fontSize: isMobile ? 21 : 23 }]} accessibilityRole="header" aria-level={2}>Biography</Text>
-        <Text style={[styles.bioText, { color: theme.secondaryText, fontSize: 16, lineHeight: 23 }]}>{drummer.bio}</Text>
-        {hasBio && (
-          Platform.OS === 'web' ? (
-            <a
-              href={`/drummer/${drummerSlug}/bio`}
-              onClick={(e) => {
-                e.preventDefault();
-                if (onNavigateToBio) onNavigateToBio(drummerSlug);
-              }}
-              style={styles.marginSpacing1}
-              data-testid="extended-bio-link"
-            >
-              <Text style={[styles.bioMoreLink, { color: theme.primary }]}>
-                Read Extended Bio →
-              </Text>
-            </a>
-          ) : (
-            <TouchableOpacity
-              onPress={() => onNavigateToBio && onNavigateToBio(drummerSlug)}
-              style={styles.mt3}
-              accessibilityRole="link"
-              accessibilityLabel={`Read extended biography of ${drummer.name}`}
-            >
-              <Text style={[styles.bioMoreLink, { color: theme.primary }]}>
-                Read Extended Bio →
-              </Text>
-            </TouchableOpacity>
-          )
-        )}
-      </View>
+        <View style={wideProfile && styles.profileOverview}>
+          <View style={wideProfile && { flex: 1 }}>
+            <DrummerQuickFacts drummer={drummer} theme={theme} isMobile={isMobile} />
+          </View>
+          <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }, wideProfile && { flex: 1 }]}>
+            <Text style={[styles.sectionTitle, { color: theme.text, fontSize: isMobile ? 21 : 23 }]} accessibilityRole="header" aria-level={2}>Biography</Text>
+            <Text style={[styles.bioText, { color: theme.secondaryText, fontSize: 16, lineHeight: 23 }]}>{drummer.bio}</Text>
+            {hasBio && (
+              Platform.OS === 'web' ? (
+                <a
+                  href={`/drummer/${drummerSlug}/bio`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    if (onNavigateToBio) onNavigateToBio(drummerSlug);
+                  }}
+                  style={styles.marginSpacing1}
+                  data-testid="extended-bio-link"
+                >
+                  <Text style={[styles.bioMoreLink, { color: theme.artistLink }]}>
+                    Read Extended Bio →
+                  </Text>
+                </a>
+              ) : (
+                <TouchableOpacity
+                  onPress={() => onNavigateToBio && onNavigateToBio(drummerSlug)}
+                  style={styles.mt3}
+                  accessibilityRole="link"
+                  accessibilityLabel={`Read extended biography of ${drummer.name}`}
+                >
+                  <Text style={[styles.bioMoreLink, { color: theme.artistLink }]}>
+                    Read Extended Bio →
+                  </Text>
+                </TouchableOpacity>
+              )
+            )}
+          </View>
+        </View>
 
       <ProfileShareButtons drummer={drummer} theme={theme} />
 
@@ -14562,7 +14428,7 @@ function BandDetailPage({ bandSlug, drummers, onBack, onSelectDrummer, theme }) 
   if (!band) {
     return (
       <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-        <View style={styles.detailContent}>
+        <View style={[styles.detailContent, styles.directoryPage]}>
           <TouchableOpacity
             onPress={onBack}
             style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -14590,7 +14456,7 @@ function BandDetailPage({ bandSlug, drummers, onBack, onSelectDrummer, theme }) 
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         {/* Back button */}
         <TouchableOpacity
           onPress={onBack}
@@ -14764,13 +14630,11 @@ function BandDetailPage({ bandSlug, drummers, onBack, onSelectDrummer, theme }) 
 
 // Bands List Page - Browse all bands (Issue #7156)
 function BandsListPage({ onBack, onSelectBand, theme }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  const allBands = useMemo(
-    () => getAllBands().slice().sort((a, b) => a.name.localeCompare(b.name)),
-    []
-  );
-
+  const {data, error} = useDirectoryModule(preloadBands, _bandsModule);
+  const allBands = useMemo(() => data ? data.getAllBands().slice().sort((a,b) => a.name.localeCompare(b.name)) : [], [data]);
+  const [query, setQuery] = useState('');
+  const results = allBands.filter(band =>
+    [band.name,band.origin,...band.genres].join(' ').replaceAll('-', ' ').toLowerCase().includes(query.trim().replaceAll('-', ' ').toLowerCase()));
   const formatGenre = (genre) => genre.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 
   // Update SEO meta tags + CollectionPage/ItemList structured data (Issue #7156),
@@ -14862,44 +14726,9 @@ function BandsListPage({ onBack, onSelectBand, theme }) {
     };
   }, [allBands]);
 
-  const renderBandCard = (band) => (
-    <TouchableOpacity
-      key={band.slug}
-      style={[styles.genreCard, {
-        backgroundColor: theme.card,
-        borderColor: theme.border,
-        borderWidth: 2,
-        borderRadius: 12,
-        padding: 16,
-        width: isMobile ? '100%' : 'calc(50% - 8px)',
-        maxWidth: 400,
-      }]}
-      onPress={() => onSelectBand(band.slug)}
-      accessibilityRole="link"
-      accessibilityLabel={`View ${band.name}`}
-    >
-      <Text style={[styles.genreCardTitle, { color: theme.text }]}>
-        {band.name}
-      </Text>
-      <Text style={[styles.textSm, { color: theme.secondaryText, marginTop: 4 }]}>
-        Est. {band.formed} • {band.origin}
-      </Text>
-      <View style={[styles.flexRowWrap, styles.gap2, { marginTop: 8 }]}>
-        {band.genres.map((genre) => (
-          <View key={genre} style={[styles.bandGenreTag, { backgroundColor: theme.border }]}>
-            <Text style={[styles.bandGenreText, { color: theme.text }]}>{formatGenre(genre)}</Text>
-          </View>
-        ))}
-      </View>
-      <Text style={{ color: theme.accent, fontWeight: '600', marginTop: 8 }}>
-        View band →
-      </Text>
-    </TouchableOpacity>
-  );
-
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         <TouchableOpacity
           onPress={onBack}
           style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -14913,17 +14742,19 @@ function BandsListPage({ onBack, onSelectBand, theme }) {
           Metal Bands & Their Drummers
         </Text>
         <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
-          Browse {allBands.length} metal bands and the drummers behind them — lineups, drum gear, and discographies.
+          Explore {data ? allBands.length + ' ' : ''}metal bands, their drummers, lineups, gear and discographies.
         </Text>
 
-        <View style={{
-          flexDirection: 'row',
-          flexWrap: 'wrap',
-          gap: 16,
-          justifyContent: isMobile ? 'center' : 'flex-start',
-        }}>
-          {allBands.map(renderBandCard)}
-        </View>
+        {!data ? <DirectoryStatus theme={theme} error={error} /> : <>
+          <DirectorySearch theme={theme} label="Search bands, genres or locations" value={query} onChange={setQuery} count={results.length} />
+          <DirectoryGrid>
+            {results.map(band => (
+              <DirectoryCard key={band.slug} theme={theme} title={band.name}
+                description={`Est. ${band.formed} · ${band.origin}`} meta={band.genres.map(formatGenre).join(' / ')}
+                label={`View ${band.name}`} href={`/bands/${band.slug}`} onPress={() => onSelectBand(band.slug)} />
+            ))}
+          </DirectoryGrid>
+        </>}
       </View>
     </ScrollView>
   );
@@ -14938,13 +14769,16 @@ function BandsListPage({ onBack, onSelectBand, theme }) {
 /**
  * GearIndexPage - Main gear landing page with all categories
  */
-function GearIndexPage({ theme, onBack, onNavigateToCategory, onSelectGear }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
+const gearDirectory = BROWSE_GEAR_CATEGORIES.map(({slug,label}) => ({
+  slug, label, href: gearCategoryHref(slug),
+  description: GEAR_CATEGORY_META[slug === 'snares' ? 'snare' : slug].description,
+}));
 
+function GearIndexPage({ theme, onBack, onNavigateToCategory }) {
   // Update SEO meta tags
   useEffect(() => {
     if (Platform.OS === 'web' && typeof document !== 'undefined') {
+      setPageCanonical('/gear');
       document.title = 'Metal Drumming Gear Guide - Cymbals, Snares, Pedals & More | MetalForge';
 
       const setMeta = (name, content, isProperty = false) => {
@@ -14980,11 +14814,11 @@ function GearIndexPage({ theme, onBack, onNavigateToCategory, onSelectGear }) {
         "@type": "ItemList",
         "name": "Metal Drumming Gear Categories",
         "description": description,
-        "itemListElement": Object.entries(GEAR_CATEGORY_META).map(([slug, meta], index) => ({
+        "itemListElement": gearDirectory.map(({label,href}, index) => ({
           "@type": "ListItem",
           "position": index + 1,
-          "name": meta.title,
-          "url": `https://metalforge.io/gear/${slug}`
+          "name": label,
+          "url": `https://metalforge.io${href}`
         }))
       };
 
@@ -15006,54 +14840,29 @@ function GearIndexPage({ theme, onBack, onNavigateToCategory, onSelectGear }) {
     };
   }, []);
 
-  const categories = Object.entries(GEAR_CATEGORY_META);
-
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={[styles.detailContent, { maxWidth: 1000, marginHorizontal: 'auto' }]}>
-        <TouchableOpacity
-          onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
-          accessibilityRole="button"
-          accessibilityLabel="Go back"
-        >
-          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
+      <View style={[styles.detailContent, styles.directoryPage]}>
+        <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor: theme.card, borderColor: theme.border}]}
+          accessibilityRole="button" accessibilityLabel="Go back">
+          <Text style={[styles.backButtonText, {color: theme.text}]}>← Back</Text>
         </TouchableOpacity>
-
-        <Text style={[styles.listPageTitle, { color: theme.text }]} accessibilityRole="heading">
-          🥁 Metal Drumming Gear Guide
+        <Text style={[styles.bandPageTitle, {color: theme.text}]} accessibilityRole="heading" aria-level={1}>
+          Metal Drumming Gear Guide
         </Text>
-        <Text style={[styles.listPageIntro, { color: theme.secondaryText }]}>
-          Explore the essential gear categories used by legendary metal drummers. From cymbal setups to double bass pedals, 
-          discover what the pros use to create their iconic sounds.
+        <Text style={[styles.bandPageSubtitle, {color: theme.secondaryText, marginBottom: 24}]}>
+          Explore the kits, cymbals and hardware metal drummers use on stage and in the studio.
         </Text>
-
-        <View style={[styles.listIndexGrid, isMobile && styles.listIndexGridMobile]}>
-          {categories.map(([slug, meta]) => (
-            <TouchableOpacity
-              key={slug}
-              onPress={() => onNavigateToCategory(slug)}
-              style={[
-                styles.listIndexCard,
-                { backgroundColor: theme.card, borderColor: theme.border },
-                isMobile && { maxWidth: '100%' }
-              ]}
-              accessibilityRole="link"
-              accessibilityLabel={`Browse ${meta.title}`}
-            >
-              <Text style={styles.listIndexEmoji}>{meta.icon}</Text>
-              <Text style={[styles.listIndexCardTitle, { color: theme.text }]}>
-                {meta.title}
-              </Text>
-              <Text style={[styles.listIndexCardDesc, { color: theme.secondaryText }]}>
-                {meta.description}
-              </Text>
-              <Text style={[styles.listIndexCardCount, { color: '#f59e0b' }]}>
-                Browse gear →
-              </Text>
-            </TouchableOpacity>
+        <DirectoryGrid>
+          {gearDirectory.map(({slug,label,description,href}) => (
+            <DirectoryCard key={slug} title={label} description={description} theme={theme}
+              label={`Browse ${label}`} href={href} onPress={() => onNavigateToCategory(slug)} />
           ))}
-        </View>
+        </DirectoryGrid>
+        {Platform.OS === 'web' && <View style={[styles.flexRowWrap, {gap: 20, marginTop: 24}]}>
+          {[['/brands','Gear brands'], ['/gear-finder','Gear finder'], ['/gear-by-budget','Gear by budget'], ['/guitar#compare','Compare guitars']].map(([href,label]) =>
+            <a key={href} href={href} style={{color: theme.artistLink, fontWeight: 600, fontFamily: 'system-ui'}}>{label} →</a>)}
+        </View>}
       </View>
     </ScrollView>
   );
@@ -15062,15 +14871,30 @@ function GearIndexPage({ theme, onBack, onNavigateToCategory, onSelectGear }) {
 /**
  * GearCategoryPage - Individual gear category page with SEO
  */
-function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSelectGear, onNavigateToCategory }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
+function GearCategoryPage({ category, theme, onBack, onSelectGear, onNavigateToCategory }) {
+  // Loading here covers both direct category visits and client-side transitions.
+  const [categoryData, setData] = useState(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    let active = true;
+    fetch(`/api/gear/category/${category}`)
+      .then(response => {
+        if (!response.ok) throw new Error('Gear category unavailable');
+        return response.json();
+      })
+      .then(data => { if (active) setData(data); })
+      .catch(() => { if (active) setFailed(true); });
+    return () => { active = false; };
+  }, [category]);
+  const [selectedBrand, setSelectedBrand] = useState('');
   const meta = GEAR_CATEGORY_META[category] || {};
+  const title = gearDirectory.find(item => item.slug === category)?.label || meta.label;
+  const metaTitle = `${title} | MetalForge`;
 
   // Update SEO meta tags
   useEffect(() => {
     if (Platform.OS === 'web' && typeof document !== 'undefined' && categoryData) {
-      document.title = meta.metaTitle || `${meta.title} | MetalForge`;
+      document.title = metaTitle;
 
       const setMeta = (name, content, isProperty = false) => {
         const attr = isProperty ? 'property' : 'name';
@@ -15083,13 +14907,13 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
         metaTag.setAttribute('content', content);
       };
 
-      const description = categoryData.meta?.description || meta.description;
+      const description = category === 'hardware' ? meta.description : categoryData.meta?.description || meta.description;
       const keywords = categoryData.meta?.keywords?.join(', ') || `${category}, metal drumming, drum gear`;
 
       setMeta('description', description);
       setMeta('keywords', keywords);
       // Issue #672: Complete OG tags for better social sharing
-      setMeta('og:title', meta.metaTitle, true);
+      setMeta('og:title', metaTitle, true);
       setMeta('og:description', description, true);
       setMeta('og:type', 'website', true);
       setMeta('og:url', `https://metalforge.io/gear/${category}`, true);
@@ -15097,7 +14921,7 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
       setMeta('og:image', 'https://metalforge.io/og-image.png', true);
       setMeta('twitter:card', 'summary_large_image');
       setMeta('twitter:site', '@MetalDrumGear');
-      setMeta('twitter:title', meta.metaTitle);
+      setMeta('twitter:title', metaTitle);
       setMeta('twitter:description', description);
       setMeta('twitter:image', 'https://metalforge.io/og-image.png');
 
@@ -15114,12 +14938,12 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
       const collectionSchema = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": meta.title,
-        "description": categoryData.meta?.longDescription || description,
+        "name": title,
+        "description": description,
         "url": `https://metalforge.io/gear/${category}`,
         "mainEntity": {
           "@type": "ItemList",
-          "name": `${meta.title} for Metal Drumming`,
+          "name": `${title} for Metal Drumming`,
           "numberOfItems": categoryData.items?.length || 0,
           "itemListElement": (categoryData.items || []).map((item, index) => ({
             "@type": "ListItem",
@@ -15148,7 +14972,7 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://metalforge.io" },
             { "@type": "ListItem", "position": 2, "name": "Gear", "item": "https://metalforge.io/gear" },
-            { "@type": "ListItem", "position": 3, "name": meta.title, "item": `https://metalforge.io/gear/${category}` }
+            { "@type": "ListItem", "position": 3, "name": title, "item": `https://metalforge.io/gear/${category}` }
           ]
         }
       };
@@ -15193,15 +15017,15 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
         if (canonicalLink) canonicalLink.remove();
       }
     };
-  }, [category, categoryData, meta]);
+  }, [category, categoryData, meta, title, metaTitle]);
 
-  if (loading) {
+  if (!categoryData && !failed) {
     return (
       <View style={[styles.container, { backgroundColor: theme.background }]}>
         <View style={styles.centerContainer}>
           <ActivityIndicator size="large" color={theme.text} />
           <Text style={[styles.loadingText, { color: theme.secondaryText }]}>
-            Loading {meta.title}...
+            Loading {title}...
           </Text>
         </View>
       </View>
@@ -15210,7 +15034,8 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
 
   const items = categoryData?.items || [];
   const brands = categoryData?.brands || [];
-  const otherCategories = Object.entries(GEAR_CATEGORY_META).filter(([slug]) => slug !== category);
+  const otherCategories = gearDirectory.filter(item => item.slug !== category);
+  const matches = selectedBrand ? items.filter(item => item.brand === selectedBrand) : items;
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
@@ -15227,105 +15052,62 @@ function GearCategoryPage({ category, categoryData, loading, theme, onBack, onSe
 
         {/* Page header */}
         <Text style={[styles.listPageTitle, { color: theme.text }]} accessibilityRole="heading">
-          {meta.icon} {meta.title}
+          {title}
         </Text>
         <Text style={[styles.listPageIntro, { color: theme.secondaryText }]}>
-          {categoryData?.meta?.longDescription || meta.description}
+          {category === 'hardware' ? meta.description : categoryData?.meta?.longDescription || meta.description}
         </Text>
 
-        {/* Category editorial intro — improves indexation quality for hub pages */}
-        {meta.editorialIntro && (
-          <Text style={[styles.listPageIntro, { color: theme.secondaryText, marginTop: 12 }]}>
-            {meta.editorialIntro}
-          </Text>
-        )}
-
+        {failed && <DirectoryStatus theme={theme} error />}
         {/* Brand filters */}
         {brands.length > 0 && (
           <View style={styles.mb6}>
             <Text style={[{ fontSize: 14, fontWeight: '600', marginBottom: 8 }, { color: theme.text }]}>
-              Filter by Brand:
+              Filter by brand
             </Text>
             <View style={[styles.flexRowWrap, styles.gap2]}>
-              {brands.map(brand => (
+              {['', ...brands].map(brand => (
                 <TouchableOpacity
                   key={brand}
+                  onPress={() => setSelectedBrand(brand)}
+                  accessibilityState={{selected: selectedBrand === brand}}
                   style={[
-                    { paddingHorizontal: 12, paddingVertical: 6, borderRadius: 20, borderWidth: 1 },
-                    { backgroundColor: theme.card, borderColor: theme.border }
+                    { paddingHorizontal: 14, paddingVertical: 11, borderRadius: 20, borderWidth: 1 },
+                    { backgroundColor: selectedBrand === brand ? '#c32121' : theme.card, borderColor: theme.border }
                   ]}
                   accessibilityRole="button"
-                  accessibilityLabel={`Filter by ${brand}`}
+                  accessibilityLabel={brand ? `Filter by ${brand}` : 'All brands'}
                 >
-                  <Text style={{ color: theme.text, fontSize: 13 }}>{brand}</Text>
+                  <Text style={{ color: selectedBrand === brand ? '#fff' : theme.text, fontSize: 14 }}>{brand || 'All brands'}</Text>
                 </TouchableOpacity>
               ))}
             </View>
           </View>
         )}
 
-        {/* Gear items grid */}
-        <View style={[styles.relatedGearContainer, { marginTop: 16 }]}>
-          {items.map(item => (
-            <TouchableOpacity
-              key={item.id}
-              onPress={() => onSelectGear(item.slug)}
-              style={[
-                styles.relatedGearCard,
-                { backgroundColor: theme.card, borderColor: theme.border },
-                isMobile && { width: '100%', maxWidth: '100%' }
-              ]}
-              accessibilityRole="link"
-              accessibilityLabel={`View ${item.name}`}
-            >
-              <ImageWithFallback
-                source={{ uri: item.image }}
-                style={styles.relatedGearImage}
-                accessibilityLabel={`Photo of ${item.name}`}
-                width={150}
-                height={100}
-                imageContext="gallery"
-              />
-              <Text style={[styles.relatedGearName, { color: theme.text }]} numberOfLines={2}>
-                {item.name}
-              </Text>
-              <Text style={[{ fontSize: 12, marginBottom: 4 }, { color: theme.secondaryText }]}>
-                {item.brand}
-              </Text>
-              <Text style={[styles.relatedGearPrice, { color: '#f59e0b' }]}>
-                {formatPrice(item.priceEur, 'EUR')}
-              </Text>
-              {item.drummerCount > 0 && (
-                <Text style={[{ fontSize: 11, marginTop: 4 }, { color: theme.secondaryText }]}>
-                  Used by {item.drummerCount} pro drummer{item.drummerCount !== 1 ? 's' : ''}
-                </Text>
-              )}
-            </TouchableOpacity>
+        <DirectoryGrid>
+          {matches.map(item => (
+            <DirectoryCard key={item.id} theme={theme} title={item.name} label={`View ${item.name}`}
+              description={item.shortDescription} meta={`${formatPrice(item.priceEur, 'EUR')} · ${item.drummerCount} drummer${item.drummerCount === 1 ? '' : 's'}`}
+              href={`/gear/item/${item.slug}`} onPress={() => onSelectGear(item.slug)} />
           ))}
-        </View>
+        </DirectoryGrid>
+
+        {/* Category editorial intro — improves indexation quality for hub pages */}
+        {meta.editorialIntro && (
+          <Text style={[styles.listPageIntro, { color: theme.secondaryText, marginTop: 24 }]}>
+            {meta.editorialIntro}
+          </Text>
+        )}
 
         {/* Related categories */}
         <View style={[styles.relatedListsSection, { borderTopColor: theme.border }]}>
           <Text style={[styles.relatedListsTitle, { color: theme.text }]}>
             Explore Other Gear Categories
           </Text>
-          <View style={[styles.relatedListsGrid, isMobile && styles.relatedListsGridMobile]}>
-            {otherCategories.slice(0, 4).map(([slug, catMeta]) => (
-              <TouchableOpacity
-                key={slug}
-                onPress={() => onNavigateToCategory(slug)}
-                style={[
-                  styles.relatedListCard,
-                  { backgroundColor: theme.card, borderColor: theme.border }
-                ]}
-                accessibilityRole="link"
-                accessibilityLabel={`Browse ${catMeta.title}`}
-              >
-                <Text style={styles.relatedListEmoji}>{catMeta.icon}</Text>
-                <Text style={[styles.relatedListName, { color: theme.text }]}>
-                  {catMeta.title}
-                </Text>
-              </TouchableOpacity>
+          <View style={[{flexDirection: 'row', flexWrap: 'wrap', gap: 16}]}>
+            {otherCategories.map(({slug,label,href}) => (
+              <DirectoryCard key={slug} title={label} theme={theme} href={href} onPress={() => onNavigateToCategory(slug)} />
             ))}
           </View>
         </View>
@@ -15352,6 +15134,7 @@ const EXTREME_GENRE_TECHNIQUE_SLUGS = {
 function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavigateGenre, theme }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
+  const {data, error} = useDirectoryModule(preloadGenres, _genresModule);
   const genre = getGenre(genreSlug);
   const relatedGenres = getRelatedGenres(genreSlug);
 
@@ -15533,10 +15316,11 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
   }, [genre, genreSlug, genreDrummers]);
 
   // Genre not found
+  if (!data) return <DirectoryStatus theme={theme} error={error} />;
   if (!genre) {
     return (
       <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-        <View style={styles.detailContent}>
+        <View style={[styles.detailContent, styles.directoryPage]}>
           <TouchableOpacity
             onPress={onBack}
             style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -15556,7 +15340,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         {/* Back Button */}
         <TouchableOpacity
           onPress={onBack}
@@ -15570,12 +15354,11 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
         {/* Genre Header */}
         <View style={[styles.genreHeader, { marginBottom: 24 }]}>
           <View style={[styles.flexRow, styles.mb2]}>
-            <Text style={{ fontSize: 40, marginRight: 12 }}>{genre.icon}</Text>
             <View style={styles.flex1}>
-              <Text style={[styles.bandPageTitle, { color: theme.text, marginBottom: 0 }]}>
+              <Text accessibilityRole="heading" aria-level={1} style={[styles.bandPageTitle, { color: theme.text, marginBottom: 0 }]}>
                 {genre.name}
               </Text>
-              <Text style={[styles.genreTagline, { color: theme.accent }]}>
+              <Text style={[styles.genreTagline, { color: theme.artistGenre }]}>
                 {genreDrummers.length} drummer{genreDrummers.length !== 1 ? 's' : ''} • Est. {genre.foundedYear}
               </Text>
             </View>
@@ -15610,7 +15393,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
                 return (
                   <TouchableOpacity
                     key={index}
-                    style={[styles.pioneerTag, { 
+                    style={[{
                       backgroundColor: drummerData ? theme.accent + '20' : theme.background,
                       borderColor: drummerData ? theme.accent : theme.border,
                       borderWidth: 1,
@@ -15623,7 +15406,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
                     accessibilityRole={drummerData ? 'button' : 'text'}
                   >
                     <Text style={{ 
-                      color: drummerData ? theme.accent : theme.secondaryText,
+                      color: drummerData ? theme.artistGenre : theme.secondaryText,
                       fontWeight: drummerData ? '600' : '400'
                     }}>
                       {pioneer} {drummerData ? '→' : ''}
@@ -15645,7 +15428,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
               {genreDrummers.map((drummer) => (
                 <TouchableOpacity
                   key={drummer.id}
-                  style={[styles.drummerRow, { 
+                  style={[{
                     backgroundColor: theme.background,
                     borderColor: theme.border,
                     borderWidth: 1,
@@ -15680,7 +15463,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
                       {drummer.band}
                     </Text>
                   </View>
-                  <Text style={{ color: theme.accent, fontSize: 18 }}>→</Text>
+                  <Text style={{ color: theme.artistGenre, fontSize: 18 }}>→</Text>
                 </TouchableOpacity>
               ))}
             </View>
@@ -15728,7 +15511,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
                           {guideEntry.title}
                         </Text>
                       </View>
-                      <Text style={{ color: theme.accent, fontSize: 18 }}>→</Text>
+                      <Text style={{ color: theme.artistGenre, fontSize: 18 }}>→</Text>
                     </View>
                   </a>
                 ) : (
@@ -15744,7 +15527,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
                         {guideEntry.title}
                       </Text>
                     </View>
-                    <Text style={{ color: theme.accent, fontSize: 18 }}>→</Text>
+                    <Text style={{ color: theme.artistGenre, fontSize: 18 }}>→</Text>
                   </TouchableOpacity>
                 );
               })}
@@ -15949,9 +15732,7 @@ function GenreLandingPage({ genreSlug, drummers, onBack, onSelectDrummer, onNavi
 
 // Genres List Page - Browse all genres
 function GenresListPage({ onBack, onSelectGenre, theme }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  const allGenres = getAllGenres();
+  const {data, error} = useDirectoryModule(preloadGenres, _genresModule);
 
   // Update SEO with complete OG tags (Issue #672)
   useEffect(() => {
@@ -15960,7 +15741,7 @@ function GenresListPage({ onBack, onSelectGenre, theme }) {
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         <TouchableOpacity
           onPress={onBack}
           style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -15970,53 +15751,19 @@ function GenresListPage({ onBack, onSelectGenre, theme }) {
           <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
         </TouchableOpacity>
 
-        <Text style={[styles.bandPageTitle, { color: theme.text }]}>Metal Genres</Text>
+        <Text accessibilityRole="heading" aria-level={1} style={[styles.bandPageTitle, { color: theme.text }]}>Metal Genres</Text>
         <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
           Explore metal subgenres and discover the drummers who defined them.
         </Text>
 
-        <View style={{ 
-          flexDirection: 'row', 
-          flexWrap: 'wrap', 
-          gap: 16,
-          justifyContent: isMobile ? 'center' : 'flex-start'
-        }}>
-          {allGenres.map((genre) => (
-            <TouchableOpacity
-              key={genre.slug}
-              style={[styles.genreCard, { 
-                backgroundColor: theme.card,
-                borderColor: genre.color,
-                borderWidth: 2,
-                borderRadius: 12,
-                padding: 16,
-                width: isMobile ? '100%' : 'calc(50% - 8px)',
-                maxWidth: 400,
-              }]}
-              onPress={() => onSelectGenre(genre.slug)}
-              accessibilityRole="button"
-              accessibilityLabel={`Explore ${genre.name}`}
-            >
-              <View style={[styles.flexRow, styles.mb2]}>
-                <Text style={{ fontSize: 28, marginRight: 10 }}>{genre.icon}</Text>
-                <Text style={[styles.genreCardTitle, { color: theme.text, flex: 1 }]}>
-                  {genre.name}
-                </Text>
-              </View>
-              <Text style={[styles.textSm, styles.lineHeightSm, { color: theme.secondaryText }]} numberOfLines={3}>
-                {genre.description}
-              </Text>
-              <View style={styles.rowLayout6}>
-                <Text style={{ color: genre.color, fontWeight: '600', fontSize: 12 }}>
-                  Est. {genre.foundedYear}
-                </Text>
-                <Text style={{ color: theme.accent, fontWeight: '600' }}>
-                  Explore →
-                </Text>
-              </View>
-            </TouchableOpacity>
-          ))}
-        </View>
+        {!data ? <DirectoryStatus theme={theme} error={error} /> :
+          <DirectoryGrid>
+            {data.getAllGenres().map(genre => (
+              <DirectoryCard key={genre.slug} theme={theme} title={genre.name}
+                description={genre.description} meta={`Est. ${genre.foundedYear}`}
+                label={`Explore ${genre.name}`} href={`/genre/${genre.slug}`} onPress={() => onSelectGenre(genre.slug)} />
+            ))}
+          </DirectoryGrid>}
       </View>
     </ScrollView>
   );
@@ -16030,13 +15777,15 @@ function GenresListPage({ onBack, onSelectGenre, theme }) {
 function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavigateBrand, theme }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
+  const {data, error} = useDirectoryModule(preloadBrands, _brandsModule);
+  const {data: roster, error: rosterError} = useDirectoryModule(loadBrandRoster, Platform.OS === 'web' ? null : drummers);
   const brand = getBrandData(brandSlug);
 
   // Filter drummers for this brand
   const brandDrummers = useMemo(() => {
-    if (!brand || !drummers) return [];
-    return getDrummersByBrandData(brandSlug, drummers);
-  }, [brandSlug, drummers, brand]);
+    if (!brand || !roster) return [];
+    return getDrummersByBrandData(brandSlug, roster);
+  }, [brandSlug, roster, brand]);
 
   // Update SEO meta tags for brand page with complete OG tags (Issue #672)
   useEffect(() => {
@@ -16180,10 +15929,11 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
   }, [brand, brandSlug, brandDrummers]);
 
   // Brand not found
+  if (!data) return <DirectoryStatus theme={theme} error={error} />;
   if (!brand) {
     return (
       <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-        <View style={styles.detailContent}>
+        <View style={[styles.detailContent, styles.directoryPage]}>
           <TouchableOpacity
             onPress={onBack}
             style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -16203,7 +15953,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         {/* Back Button */}
         <TouchableOpacity
           onPress={onBack}
@@ -16217,13 +15967,12 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
         {/* Brand Header */}
         <View style={[styles.genreHeader, { marginBottom: 24 }]}>
           <View style={[styles.flexRow, styles.mb2]}>
-            <Text style={{ fontSize: 40, marginRight: 12 }}>{brand.icon}</Text>
             <View style={styles.flex1}>
-              <Text style={[styles.bandPageTitle, { color: theme.text, marginBottom: 0 }]}>
+              <Text accessibilityRole="heading" aria-level={1} style={[styles.bandPageTitle, { color: theme.text, marginBottom: 0 }]}>
                 {brand.name}
               </Text>
-              <Text style={[styles.genreTagline, { color: theme.accent }]}>
-                {brandDrummers.length} drummer{brandDrummers.length !== 1 ? 's' : ''} • {getBrandTypeLabel(brand.type)} Brand • Est. {brand.foundedYear}
+              <Text style={[styles.genreTagline, { color: theme.artistGenre }]}>
+                {roster && `${brandDrummers.length} drummer${brandDrummers.length !== 1 ? 's' : ''} • `} {getBrandTypeLabel(brand.type)} Brand • Est. {brand.foundedYear}
               </Text>
             </View>
           </View>
@@ -16301,7 +16050,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
               {brand.themeLinks.map((link) => (
                 <TouchableOpacity
                   key={link.path}
-                  style={[styles.pioneerTag, {
+                  style={[{
                     backgroundColor: brand.color + '20',
                     borderColor: brand.color,
                     borderWidth: 1,
@@ -16351,6 +16100,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
         )}
 
         {/* Drummers using this Brand */}
+        {!roster && <DirectoryStatus theme={theme} error={rosterError} />}
         {brandDrummers.length > 0 && (
           <View style={[styles.genreSection, { backgroundColor: theme.card, borderColor: theme.border }]}>
             <Text style={[styles.sectionTitle, { color: theme.text }]}>
@@ -16362,7 +16112,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
                 return (
                   <TouchableOpacity
                     key={drummer.id}
-                    style={[styles.drummerRow, { 
+                    style={[{
                       backgroundColor: theme.background,
                       borderColor: theme.border,
                       borderWidth: 1,
@@ -16402,7 +16152,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
                         </Text>
                       )}
                     </View>
-                    <Text style={{ color: theme.accent, fontSize: 18 }}>→</Text>
+                    <Text style={{ color: theme.artistGenre, fontSize: 18 }}>→</Text>
                   </TouchableOpacity>
                 );
               })}
@@ -16436,7 +16186,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
               .map((otherBrand) => (
                 <TouchableOpacity
                   key={otherBrand.slug}
-                  style={[styles.pioneerTag, { 
+                  style={[{
                     backgroundColor: otherBrand.color + '20',
                     borderColor: otherBrand.color,
                     borderWidth: 1,
@@ -16471,7 +16221,8 @@ const BRAND_ERA_DISPLAY = {
 function BrandsListPage({ onBack, onSelectBrand, theme }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
-  const timeline = getBrandsTimelineData();
+  const {data, error} = useDirectoryModule(preloadBrands, _brandsModule);
+  const timeline = useMemo(() => data?.getBrandsTimeline() || [], [data]);
   const categoryGroups = getBrandCategoryGroupsData();
   const oldestBrand = timeline[0];
 
@@ -16562,24 +16313,24 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
     };
   }, [timeline, oldestBrand]);
 
+  if (!data) return <DirectoryStatus theme={theme} error={error} />;
+
   const renderBrandCard = (brand) => (
     <TouchableOpacity
       key={brand.slug}
-      style={[styles.genreCard, {
+      style={[{
         backgroundColor: theme.card,
-        borderColor: brand.color,
-        borderWidth: 2,
+        borderColor: theme.border,
+        borderWidth: 1,
         borderRadius: 12,
         padding: 16,
         width: isMobile ? '100%' : 'calc(50% - 8px)',
-        maxWidth: 400,
       }]}
       onPress={() => onSelectBrand(brand.slug)}
       accessibilityRole="button"
       accessibilityLabel={`Explore ${brand.name}`}
     >
       <View style={[styles.flexRow, styles.mb2]}>
-        <Text style={{ fontSize: 28, marginRight: 10 }}>{brand.icon}</Text>
         <Text style={[styles.genreCardTitle, { color: theme.text, flex: 1 }]}>
           {brand.name}
         </Text>
@@ -16588,10 +16339,10 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
         {brand.description}
       </Text>
       <View style={styles.rowLayout6}>
-        <Text style={{ color: brand.color, fontWeight: '600', fontSize: 12 }}>
+        <Text style={{ color: theme.artistLink, fontWeight: '600', fontSize: 12 }}>
           {brand.country} • Est. {brand.foundedYear}
         </Text>
-        <Text style={{ color: theme.accent, fontWeight: '600' }}>
+        <Text style={{ color: theme.artistGenre, fontWeight: '600' }}>
           Explore →
         </Text>
       </View>
@@ -16602,7 +16353,7 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
               key={link.path}
               style={{
                 backgroundColor: brand.color + '20',
-                borderColor: brand.color,
+                borderColor: theme.border,
                 borderWidth: 1,
                 paddingHorizontal: 10,
                 paddingVertical: 6,
@@ -16618,7 +16369,7 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
               accessibilityRole="link"
               accessibilityLabel={link.label}
             >
-              <Text style={{ color: brand.color, fontWeight: '600', fontSize: 12 }}>{link.label} →</Text>
+              <Text style={{ color: theme.artistLink, fontWeight: '600', fontSize: 12 }}>{link.label} →</Text>
             </TouchableOpacity>
           ))}
         </View>
@@ -16634,12 +16385,12 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
       accessibilityRole="link"
       accessibilityLabel={`${brand.name}, founded ${brand.foundedYear}`}
     >
-      <Text style={{ color: brand.color, fontWeight: '700', width: 64, fontSize: 15 }}>
+      <Text style={{ color: theme.artistLink, fontWeight: '700', width: 64, fontSize: 15 }}>
         {brand.foundedYear}
       </Text>
       <View style={styles.flex1}>
         <Text style={{ color: theme.text, fontWeight: '700', fontSize: 15 }}>
-          {brand.icon} {brand.name}
+          {brand.name}
           {brand.foundedPlace ? (
             <Text style={{ color: theme.secondaryText, fontWeight: '400' }}> · {brand.foundedPlace}</Text>
           ) : null}
@@ -16653,7 +16404,7 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         <TouchableOpacity
           onPress={onBack}
           style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -16696,7 +16447,7 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
           </Text>
           {eraGroups.map((group) => (
             <View key={group.era} style={{ marginTop: 12 }}>
-              <Text style={{ color: theme.accent, fontWeight: '700', fontSize: 13, letterSpacing: 1, textTransform: 'uppercase' }}>
+              <Text style={{ color: theme.artistGenre, fontWeight: '700', fontSize: 13, letterSpacing: 1, textTransform: 'uppercase' }}>
                 {BRAND_ERA_DISPLAY[group.era] || group.era}
               </Text>
               {group.brands.map(renderTimelineRow)}
@@ -18155,7 +17906,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
   if (!isLoaded) {
     return (
       <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-        <View style={styles.detailContent}>
+        <View style={[styles.detailContent, styles.directoryPage]}>
           <TouchableOpacity
             onPress={onBack}
             style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -18164,7 +17915,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
           >
             <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
           </TouchableOpacity>
-          <Text style={[styles.bandPageTitle, { color: theme.text }]}>🥁 Metal Drumming Techniques</Text>
+          <Text style={[styles.bandPageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>Metal Drumming Techniques</Text>
           <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
             Master the essential techniques of metal drumming. From blast beats to polyrhythms, learn how the pros do it.
           </Text>
@@ -18179,7 +17930,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         <TouchableOpacity
           onPress={onBack}
           style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -18189,7 +17940,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
           <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
         </TouchableOpacity>
 
-        <Text style={[styles.bandPageTitle, { color: theme.text }]}>🥁 Metal Drumming Techniques</Text>
+        <Text style={[styles.bandPageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>Metal Drumming Techniques</Text>
         <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
           Master the essential techniques of metal drumming. From blast beats to polyrhythms, learn how the pros do it.
         </Text>
@@ -18216,6 +17967,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
                 {techniques.map(technique => (
                   <TouchableOpacity
                     key={technique.slug}
+                    href={`/techniques/${technique.slug}`}
                     style={{
                       backgroundColor: theme.card,
                       borderColor: theme.border,
@@ -18223,7 +17975,6 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
                       borderRadius: 12,
                       padding: 16,
                       width: isMobile ? '100%' : 'calc(50% - 8px)',
-                      maxWidth: 400,
                     }}
                     onPress={() => onSelectTechnique(technique.slug)}
                     accessibilityRole="button"
@@ -18238,7 +17989,7 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
                         borderRadius: 6,
                       }}>
                         <Text style={{ 
-                          color: getDifficultyColor(technique.difficulty), 
+                          color: theme.text,
                           fontWeight: '600', 
                           fontSize: 12 
                         }}>
@@ -18254,9 +18005,9 @@ function TechniquesIndexPage({ theme, onBack, onSelectTechnique, onSelectDrummer
                     </Text>
                     <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 8 }}>
                       <Text style={[styles.textXs, { color: theme.secondaryText }]}>
-                        ⚡ {technique.bpmRange} BPM
+                        ⚡ {technique.bpmRange}
                       </Text>
-                      <Text style={{ color: theme.primary, fontWeight: '600', fontSize: 14 }}>
+                      <Text style={{ color: theme.artistLink, fontWeight: '600', fontSize: 14 }}>
                         Learn →
                       </Text>
                     </View>
@@ -18443,7 +18194,7 @@ function TechniqueDetailPage({ techniqueSlug, theme, onBack, onSelectDrummer, on
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
+      <View style={[styles.detailContent, styles.directoryPage]}>
         <TouchableOpacity
           onPress={onBack}
           style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -18458,7 +18209,7 @@ function TechniqueDetailPage({ techniqueSlug, theme, onBack, onSelectDrummer, on
           <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 12, flexWrap: 'wrap', gap: 12 }}>
             <Text style={styles.loadingEmojiLg}>{technique.emoji}</Text>
             <View style={styles.flex1}>
-              <Text style={[styles.bandPageTitle, { color: theme.text, marginBottom: 4 }]}>{technique.title}</Text>
+              <Text style={[styles.bandPageTitle, { color: theme.text, marginBottom: 4 }]} accessibilityRole="heading" aria-level={1}>{technique.title}</Text>
               <View style={styles.rowLayout16}>
                 <View style={{ 
                   backgroundColor: getDifficultyColor(technique.difficulty) + '20',
@@ -18475,7 +18226,7 @@ function TechniqueDetailPage({ techniqueSlug, theme, onBack, onSelectDrummer, on
                   </Text>
                 </View>
                 <Text style={[styles.textSm, { color: theme.secondaryText }]}>
-                  ⚡ {technique.bpmRange} BPM
+                  ⚡ {technique.bpmRange === 'Any' ? 'Any tempo' : technique.bpmRange}
                 </Text>
                 <Text style={[styles.textSm, { color: theme.secondaryText }]}>
                   📁 {TECHNIQUE_CATEGORIES[technique.category]?.label}
@@ -19002,6 +18753,7 @@ function GearStatsPage({ theme, onBack, onSelectDrummer }) {
   // Update SEO meta tags
   useEffect(() => {
     updateGearStatsMeta();
+    if (Platform.OS === 'web') setPageCanonical();
   }, []);
 
   // Bar chart component for visual display
@@ -19441,22 +19193,22 @@ function NewsCardLarge({ item, theme, onDrummerPress, onBandPress }) {
               <TouchableOpacity
                 key={d.id}
                 onPress={() => onDrummerPress(d)}
-                style={[styles.newsTag, styles.newsTagDrummer]}
+                style={[styles.newsTag, {borderColor: theme.border}]}
                 accessibilityRole="link"
                 accessibilityLabel={`View ${d.name}'s profile`}
               >
-                <Text style={styles.newsTagText}>🥁 {d.name}</Text>
+                <Text style={[styles.newsTagText, {color: theme.text}]}>🥁 {d.name}</Text>
               </TouchableOpacity>
             ))}
             {item.bands?.map(b => (
               <TouchableOpacity
                 key={b.slug}
                 onPress={() => onBandPress(b)}
-                style={[styles.newsTag, styles.newsTagBand]}
+                style={[styles.newsTag, {borderColor: theme.border}]}
                 accessibilityRole="link"
                 accessibilityLabel={`View ${b.name} band page`}
               >
-                <Text style={styles.newsTagText}>🎸 {b.name}</Text>
+                <Text style={[styles.newsTagText, {color: theme.text}]}>🎸 {b.name}</Text>
               </TouchableOpacity>
             ))}
           </View>
@@ -19548,7 +19300,7 @@ function NewsPage({ theme, onBack, onNavigateToDrummer, onNavigateToBand }) {
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={[styles.detailContent, isMobile && { paddingHorizontal: 16 }]}>
+      <View style={[styles.detailContent, styles.readingPage, isMobile && { paddingHorizontal: 16 }]}>
         {/* Header */}
         <View style={styles.newsPageHeader}>
           <TouchableOpacity
@@ -19683,7 +19435,7 @@ function GearNewsPage({ theme, onBack, onNavigateToDrummer, onNavigateToBrand })
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={[styles.detailContent, isMobile && { paddingHorizontal: 16 }]}>
+      <View style={[styles.detailContent, styles.readingPage, isMobile && { paddingHorizontal: 16 }]}>
         {/* Header */}
         <View style={styles.newsPageHeader}>
           <TouchableOpacity
@@ -23194,6 +22946,7 @@ function updateGearMeta(gear) {
   const description = `${gear.description.substring(0, 150)}... See which pro drummers use the ${gear.name} and where to buy it.`;
 
   document.title = title;
+  setPageCanonical(`/gear/item/${gear.slug}`);
 
   const setMeta = (name, content, isProperty = false) => {
     const attr = isProperty ? 'property' : 'name';
@@ -23212,6 +22965,7 @@ function updateGearMeta(gear) {
   setMeta('og:description', description, true);
   setMeta('og:type', 'product', true);
   setMeta('og:image', gear.image, true);
+  setMeta('og:url', `https://metalforge.io/gear/item/${gear.slug}`, true);
   setMeta('twitter:card', 'summary_large_image');
   setMeta('twitter:title', title);
   setMeta('twitter:description', description);
@@ -23296,7 +23050,7 @@ function updateGearMeta(gear) {
         "@type": "ListItem",
         "position": 3,
         "name": gear.name,
-        "item": baseUrl + "/gear/" + gear.slug
+        "item": baseUrl + "/gear/item/" + gear.slug
       }
     ]
   };
@@ -23330,7 +23084,7 @@ function GearDetail({ gear, theme, onBack, onSelectDrummer }) {
   };
 
   return (
-    <ScrollView style={styles.detailContainer} contentContainerStyle={styles.detailContent}>
+    <ScrollView style={styles.detailContainer} contentContainerStyle={[styles.detailContent, styles.directoryPage]}>
       <TouchableOpacity
         onPress={onBack}
         style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
@@ -23475,7 +23229,7 @@ function GearDetail({ gear, theme, onBack, onSelectDrummer }) {
           </View>
           {Platform.OS === 'web' && gear.category && (
             <a
-              href={`/gear/${gear.category}`}
+              href={gearCategoryHref(gear.category === 'snare' ? 'snares' : gear.category)}
               style={{ color: '#e74c3c', textDecoration: 'none', marginTop: 12, display: 'block', fontSize: 14 }}
             >
               {`See all metal drummers and their ${gear.category} setups →`}
@@ -23496,7 +23250,7 @@ function GearDetail({ gear, theme, onBack, onSelectDrummer }) {
                 key={related.id}
                 onPress={() => {
                   if (Platform.OS === 'web' && typeof window !== 'undefined') {
-                    window.history.pushState({}, '', `/gear/${related.slug}`);
+                    window.history.pushState({}, '', `/gear/item/${related.slug}`);
                     window.dispatchEvent(new PopStateEvent('popstate'));
                   }
                 }}
@@ -25931,8 +25685,6 @@ function AppContent() {
   const [showGearIndex, setShowGearIndex] = useState(() => isGearIndexPage());
   const [showGearCategory, setShowGearCategory] = useState(() => isGearCategoryPage());
   const [gearCategory, setGearCategory] = useState(() => getGearCategoryFromURL());
-  const [gearCategoryData, setGearCategoryData] = useState(null);
-  const [loadingGearCategory, setLoadingGearCategory] = useState(false);
 
   // Gear Statistics Page state (Issue #695)
   const [showGearStats, setShowGearStats] = useState(() => isGearStatsPage());
@@ -26532,7 +26284,6 @@ function AppContent() {
         setShowGearIndex(true);
         setShowGearCategory(false);
         setGearCategory(null);
-        setGearCategoryData(null);
         setShowDrummersPage(false);
         setShowToolsHub(false);
         setShowBandDetail(false);
@@ -26556,7 +26307,6 @@ function AppContent() {
         setShowGearCategory(true);
         setGearCategory(category);
         setShowGearIndex(false);
-        setLoadingGearCategory(true);
         setShowBandDetail(false);
         setBandSlug(null);
         setShowQuotes(false);
@@ -26572,14 +26322,6 @@ function AppContent() {
         setSelectedDrummer(null);
         setSelectedDrummerId(null);
         setSelectedGear(null);
-        // Fetch category data
-        fetch(`/api/gear/category/${category}`)
-          .then(response => response.ok ? response.json() : null)
-          .then(data => {
-            if (data) setGearCategoryData(data);
-          })
-          .catch(err => console.error('Error fetching gear category:', err))
-          .finally(() => setLoadingGearCategory(false));
       } else if (isKitBuilderPage()) {
         // Kit Builder page (Issue #341)
         setShowKitBuilder(true);
@@ -28537,7 +28279,6 @@ function AppContent() {
         setShowGearIndex(false);
         setShowGearCategory(false);
         setGearCategory(null);
-        setGearCategoryData(null);
         setShowRedditLanding(false);
         setShowSpotlights(false);
         setShowBattlePage(false);
@@ -28620,7 +28361,6 @@ function AppContent() {
         setShowGearIndex(false);
         setShowGearCategory(false);
         setGearCategory(null);
-        setGearCategoryData(null);
         setShowGearComparison(false);
         setGearComparisonSlug(null);
         setShowGearComparisonsIndex(false);
@@ -28661,7 +28401,7 @@ function AppContent() {
     if (!selectedGear) return;
     recordRecentlyViewed({
       type: 'gear',
-      url: `/gear/${selectedGear.slug}`,
+      url: `/gear/item/${selectedGear.slug}`,
       title: selectedGear.name,
       subtitle: [selectedGear.brand, selectedGear.category].filter(Boolean).join(' '),
       image: selectedGear.image,
@@ -28856,7 +28596,7 @@ function AppContent() {
         setShowCompare(false);
         setShowQuiz(false);
         if (Platform.OS === 'web' && typeof window !== 'undefined') {
-          window.history.pushState({}, '', `/gear/${slug}`);
+          window.history.pushState({}, '', `/gear/item/${slug}`);
         }
       }
     } catch (err) {
@@ -29398,7 +29138,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29434,7 +29173,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29470,7 +29208,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29506,7 +29243,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29540,7 +29276,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29617,11 +29352,14 @@ setShowList(false);
   };
 
   // Navigate to gear category page (Issue #339)
-  const handleNavigateToGearCategory = async (category) => {
+  const handleNavigateToGearCategory = (category) => {
+    if (Platform.OS === 'web' && !GEAR_CATEGORIES.includes(category)) {
+      window.location.assign(gearCategoryHref(category));
+      return;
+    }
     setShowGearCategory(true);
     setGearCategory(category);
     setShowGearIndex(false);
-    setLoadingGearCategory(true);
     // Reset other views
     setShowGearFinder(false);
     setShowGearByBudget(false);
@@ -29641,18 +29379,6 @@ setShowList(false);
     setSelectedGear(null);
     // Update URL
     updateGearCategoryURL(category);
-    // Fetch category data
-    try {
-      const response = await fetch(`/api/gear/category/${category}`);
-      if (response.ok) {
-        const data = await response.json();
-        setGearCategoryData(data);
-      }
-    } catch (err) {
-      console.error('Error fetching gear category:', err);
-    } finally {
-      setLoadingGearCategory(false);
-    }
   };
 
   // Navigate to gear index page (Issue #339)
@@ -29660,7 +29386,6 @@ setShowList(false);
     setShowGearIndex(true);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     // Reset other views
     setShowGearFinder(false);
     setShowGearByBudget(false);
@@ -29688,7 +29413,6 @@ setShowList(false);
   const handleBackFromGearCategory = () => {
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowGearIndex(false);
     // Navigate back to home
     if (Platform.OS === 'web' && typeof window !== 'undefined') {
@@ -29707,7 +29431,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29740,7 +29463,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29797,7 +29519,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29838,7 +29559,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29901,7 +29621,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -29941,7 +29660,6 @@ setShowList(false);
     setShowGearIndex(false);
     setShowGearCategory(false);
     setGearCategory(null);
-    setGearCategoryData(null);
     setShowBandDetail(false);
     setBandSlug(null);
     setShowList(false);
@@ -30237,6 +29955,9 @@ setShowList(false);
           onSearchClear={handleSearchClear}
         />
       );
+    }
+    if (isListIndexPage()) {
+      return <ReadingDirectory theme={theme} lists onBack={() => window.location.assign('/')} onSelect={handleNavigateToList} />;
     }
     if (showList && listSlug) {
       return (
@@ -31882,7 +31603,7 @@ setShowList(false);
     // Articles Index Page - /articles/ listing all articles
     if (showArticlesIndex) {
       return (
-        <ArticlesIndexPage
+        <ReadingDirectory
           theme={theme}
           onBack={() => {
             setShowArticlesIndex(false);
@@ -31890,7 +31611,7 @@ setShowList(false);
               window.history.pushState({}, '', '/');
             }
           }}
-          onSelectArticle={(slug, type) => {
+          onSelect={(slug, type) => {
             setShowArticlesIndex(false);
             if (type === 'album') {
               setShowArticle(true);
@@ -32139,7 +31860,6 @@ setShowList(false);
           theme={theme}
           onBack={handleBackFromGearCategory}
           onNavigateToCategory={handleNavigateToGearCategory}
-          onSelectGear={handleSelectGear}
         />
       );
     }
@@ -32147,9 +31867,8 @@ setShowList(false);
     if (showGearCategory && gearCategory) {
       return (
         <GearCategoryPage
+          key={gearCategory}
           category={gearCategory}
-          categoryData={gearCategoryData}
-          loading={loadingGearCategory}
           theme={theme}
           onBack={handleBackFromGearCategory}
           onSelectGear={handleSelectGear}
@@ -32654,6 +32373,46 @@ const styles = StyleSheet.create({
     fontSize: fontSize.sm,
     textAlign: 'center',
   },
+  // Shared surfaces and reading widths for discovery, profiles and editorial pages.
+  directoryPage: { width: '100%', maxWidth: 1220, alignSelf: 'center' },
+  readingPage: { width: '100%', maxWidth: 920, alignSelf: 'center' },
+  profileOverview: { flexDirection: 'row', alignItems: 'flex-start', gap: 20 },
+  textSm: { fontSize: 14, lineHeight: 20 },
+  textXs: { fontSize: 12, lineHeight: 17 },
+  lineHeightSm: { lineHeight: 20 },
+  alignCenter: { alignItems: 'center' },
+  sectionHeaderXl: { fontSize: 23, lineHeight: 30, fontWeight: '700', marginBottom: 12 },
+  sectionHeaderLg: { fontSize: 18, lineHeight: 24, fontWeight: '700', marginBottom: 8 },
+  contentCard: { padding: 20, borderRadius: 12, borderWidth: 1, marginBottom: 20 },
+  contentCardMd: { padding: 16, borderRadius: 12, borderWidth: 1, marginBottom: 16 },
+  genreHeader: { gap: 6 },
+  genreTagline: { fontSize: 15, marginTop: 6 },
+  genreSection: { padding: 16, borderRadius: 12, borderWidth: 1, marginBottom: 16 },
+  genreParagraph: { fontSize: 16, lineHeight: 25, maxWidth: 840 },
+  bandSummary: { fontSize: 16, lineHeight: 24, maxWidth: 840 },
+  genreCardTitle: { fontSize: 18, lineHeight: 24, fontWeight: '700' },
+  faqQuestion: { fontSize: 17, fontWeight: '600', lineHeight: 23, marginBottom: 6 },
+  faqAnswer: { fontSize: 16, lineHeight: 24 },
+  newsPageHeader: { marginBottom: 18 },
+  newsPageTitle: { fontSize: 30, fontWeight: '700', marginBottom: 8 },
+  newsPageSubtitle: { fontSize: 16, lineHeight: 23 },
+  newsLastUpdate: { fontSize: 13, marginTop: 8 },
+  newsFilters: { marginBottom: 18 },
+  newsCardLarge: { borderWidth: 1, borderRadius: 12, marginBottom: 16, overflow: 'hidden' },
+  newsCardLargeImage: { width: '100%', height: 200 },
+  newsCardLargeContent: { padding: 16, gap: 10 },
+  newsCardLargeTitle: { fontSize: 20, fontWeight: '700', lineHeight: 26 },
+  newsCardLargeSnippet: { fontSize: 15, lineHeight: 22 },
+  newsCardLargeMeta: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
+  newsTags: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  newsTag: { paddingVertical: 8, paddingHorizontal: 10, borderRadius: 8, borderWidth: 1 },
+  newsTagText: { fontSize: 14, fontWeight: '600' },
+  newsEmpty: { padding: 24, alignItems: 'center', gap: 12 },
+  newsEmptyText: { fontSize: 16, textAlign: 'center' },
+  newsRetryButton: { padding: 14, borderRadius: 8 },
+  newsRetryText: { color: '#fff', fontWeight: '600' },
+  newsAttribution: { marginTop: 16, paddingTop: 12 },
+  newsAttributionText: { fontSize: 13, lineHeight: 18 },
   detailContainer: {
     flex: 1,
   },
@@ -32990,11 +32749,14 @@ const styles = StyleSheet.create({
     flexWrap: 'wrap',
   },
   bandPageTitle: {
+    marginBottom: 8,
     fontSize: fontSize['2xl'],
     fontWeight: fontWeight.bold,
   },
   bandPageSubtitle: {
-    fontSize: fontSize.lg,
+    maxWidth: 840,
+    lineHeight: 24,
+    fontSize: fontSize.base,
     marginBottom: spacing[3],      // 12px
   },
   bandStatusBadge: {
@@ -33761,6 +33523,7 @@ const styles = StyleSheet.create({
     marginTop: spacing[1],         // 4px
   },
   genreTag: {
+    maxWidth: '100%',
     borderRadius: spacing[3],      // 12px
   },
   genreTagSmall: {

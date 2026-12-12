@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // MostUsedGearBrandsStudyPage — /studies/most-used-gear-brands-metal
 // Issue #4764 (phase 1/3 of epic #4763): the flagship study proving the
 // /studies pattern — every number here comes from data/studies/mostUsedGearBrands.js,
@@ -191,7 +192,7 @@ function CategoryTable({ categoryKey, data, theme, totalDrummers }) {
                 <td style={tableCellStyle(theme)}>{i + 1}</td>
                 <td style={tableCellStyle(theme)}>
                   {brandSlug ? (
-                    <WebLink href={`/brands/${brandSlug}`} style={{ color: theme.primary, fontWeight: 600 }}>
+                    <WebLink href={`/brands/${brandSlug}`} style={{ color: theme.artistLink, fontWeight: 600 }}>
                       {row.brand}
                     </WebLink>
                   ) : (
@@ -227,12 +228,13 @@ function tableCellStyle(theme) {
 }
 
 export function MostUsedGearBrandsStudyPage() {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const study = getStudyBySlug(STUDY_SLUG);
   const { categories, totalDrummers, generatedAt } = MOST_USED_GEAR_BRANDS;
 
   useEffect(() => {
     if (Platform.OS === 'web' && study) {
+      setPageCanonical();
       document.title = `${study.seoTitle} | MetalForge`;
       injectSchema(study);
     }
@@ -249,7 +251,7 @@ export function MostUsedGearBrandsStudyPage() {
       contentContainerStyle={styles.scrollContent}
     >
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>{study.seoTitle}</Text>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>{study.seoTitle}</Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>{study.description}</Text>
       </View>
 
@@ -318,7 +320,7 @@ export function MostUsedGearBrandsStudyPage() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 26, fontWeight: '700', marginBottom: 8, lineHeight: 32 },
   subtitle: { fontSize: 16, lineHeight: 22 },

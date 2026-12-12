@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // TempoBySubgenreStudyPage — /studies/metal-tempo-by-subgenre
 // Issue #4765 (phase 2/3 of epic #4763): average/median/max BPM per subgenre,
 // tempo distribution, and the 200+ BPM "hall of speed," computed from
@@ -149,7 +150,7 @@ function GenreLink({ genre, label, theme }) {
   const slug = GENRE_SLUGS[genre];
   if (!slug) return <strong>{label}</strong>;
   return (
-    <WebLink href={`/genre/${slug}`} style={{ color: theme.primary, fontWeight: 600 }}>
+    <WebLink href={`/genre/${slug}`} style={{ color: theme.artistLink, fontWeight: 600 }}>
       {label}
     </WebLink>
   );
@@ -263,12 +264,13 @@ function tableCellStyle(theme) {
 }
 
 export function TempoBySubgenreStudyPage() {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const study = getStudyBySlug(STUDY_SLUG);
   const { genres, overall, hallOfSpeed, totalSongs, bpmVerified } = TEMPO_BY_SUBGENRE;
 
   useEffect(() => {
     if (Platform.OS === 'web' && study) {
+      setPageCanonical();
       document.title = `${study.seoTitle} | MetalForge`;
       injectSchema(study);
     }
@@ -283,7 +285,7 @@ export function TempoBySubgenreStudyPage() {
       contentContainerStyle={styles.scrollContent}
     >
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>{study.seoTitle}</Text>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>{study.seoTitle}</Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>{study.description}</Text>
       </View>
 
@@ -366,7 +368,7 @@ export function TempoBySubgenreStudyPage() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 26, fontWeight: '700', marginBottom: 8, lineHeight: 32 },
   subtitle: { fontSize: 16, lineHeight: 22 },

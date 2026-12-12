@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // DrumChairChangesPage — /bands/drum-chair-changes
 // Issue #4769 (epic #4753 extension): timeline of every drum-chair change
 // (one drummer handing off to the next) across all bands, derived entirely
@@ -96,7 +97,7 @@ function groupByDecade(changes) {
 }
 
 export function DrumChairChangesPage({ drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const changes = getDrumChairChanges();
   const decadeGroups = groupByDecade(changes);
   const mostRecentDecade = decadeGroups[0]?.decade;
@@ -109,6 +110,7 @@ export function DrumChairChangesPage({ drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS === 'web') {
+      setPageCanonical();
       document.title = 'Drum Chair Changes — Who Replaced Who in Metal | MetalForge';
       injectSchema(changes);
     }
@@ -121,7 +123,7 @@ export function DrumChairChangesPage({ drummers = [] }) {
     const name = drummer?.name || humanize(slug);
     if (!drummer) return <Text style={{ color: theme.text, fontWeight: fontWeightBold }}>{name}</Text>;
     return (
-      <WebLink href={`/drummer/${slug}`} style={{ color: theme.primary, fontWeight: fontWeightBold }}>
+      <WebLink href={`/drummer/${slug}`} style={{ color: theme.artistLink, fontWeight: fontWeightBold }}>
         {name}
       </WebLink>
     );
@@ -192,7 +194,7 @@ const fontWeightBold = '700';
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 28, fontWeight: '700', marginBottom: 8 },
   subtitle: { fontSize: 16, lineHeight: 22 },

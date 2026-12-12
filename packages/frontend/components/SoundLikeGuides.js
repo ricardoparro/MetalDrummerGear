@@ -68,7 +68,7 @@ export function GuidesHubPage({ theme, onBack, onSelectGuide }) {
 
       {/* Hero Section */}
       <View style={[styles.heroSection, { backgroundColor: theme.card }]}>
-        <Text style={[styles.heroTitle, { color: theme.text }]}>
+        <Text style={[styles.heroTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>
           🥁 Metal Drumming Guides
         </Text>
         <Text style={[styles.heroSubtitle, { color: theme.secondaryText }]}>
@@ -904,6 +904,9 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   contentContainer: {
+    maxWidth: 1120,
+    width: '100%',
+    alignSelf: 'center',
     paddingBottom: 40,
   },
   header: {

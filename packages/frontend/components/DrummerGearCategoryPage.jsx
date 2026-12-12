@@ -35,7 +35,7 @@ function injectSchema(schema) {
 // Gear item card component
 function GearItemCard({ item, theme }) {
   return (
-    <View style={[styles.gearItemCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}>
+    <View style={[styles.gearItemCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
       <Text style={[styles.gearItemName, { color: theme.text }]}>{item.name}</Text>
       {item.brand && (
         <Text style={[styles.gearItemBrand, { color: theme.primary }]}>{item.brand}</Text>
@@ -58,7 +58,7 @@ function FAQSection({ faq, theme }) {
         <Pressable 
           key={index}
           onPress={() => setExpanded(prev => ({ ...prev, [index]: !prev[index] }))}
-          style={[styles.faqItem, { backgroundColor: theme.cardBg, borderColor: theme.border }]}
+          style={[styles.faqItem, { backgroundColor: theme.card, borderColor: theme.border }]}
         >
           <Text style={[styles.faqQuestion, { color: theme.text }]}>
             {expanded[index] ? '▼' : '▶'} {item.question}
@@ -85,7 +85,7 @@ function RelatedDrummersSection({ drummers, category, theme, onNavigate }) {
         <Pressable 
           key={index}
           onPress={() => onNavigate && onNavigate(drummer.slug, category)}
-          style={[styles.relatedDrummerCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}
+          style={[styles.relatedDrummerCard, { backgroundColor: theme.card, borderColor: theme.border }]}
           accessibilityRole="link"
           accessibilityLabel={`${drummer.name} - ${drummer.band}`}
         >
@@ -154,7 +154,7 @@ function Breadcrumbs({ items, theme }) {
 
 // Main Page Component
 export function DrummerGearCategoryPage({ drummerSlug: propSlug, category: propCategory, onBack, onNavigate, onNavigateToDrummer }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
@@ -254,7 +254,7 @@ export function DrummerGearCategoryPage({ drummerSlug: propSlug, category: propC
       
       {/* Header */}
       <View style={styles.header}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>
           {catMeta?.emoji} {drummer.name}'s {catMeta?.title}
         </Text>
         <Text style={[styles.subtitle, { color: theme.secondaryText }]}>
@@ -263,7 +263,7 @@ export function DrummerGearCategoryPage({ drummerSlug: propSlug, category: propC
       </View>
       
       {/* Main Gear Info */}
-      <View style={[styles.gearCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}>
+      <View style={[styles.gearCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
         {gear.brand && (
           <View style={[styles.brandBadge, { backgroundColor: theme.primary }]}>
             <Text style={styles.brandBadgeText}>{gear.brand}</Text>
@@ -318,7 +318,7 @@ export function DrummerGearCategoryPage({ drummerSlug: propSlug, category: propC
         <View style={styles.videosSection}>
           <Text style={[styles.sectionTitle, { color: theme.text }]}>🎬 Watch {drummer.name} Play</Text>
           {data.videos.map((video, index) => (
-            <View key={index} style={[styles.videoCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}>
+            <View key={index} style={[styles.videoCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
               <Text style={[styles.videoTitle, { color: theme.text }]}>{video.title}</Text>
               <Text style={[styles.videoYear, { color: theme.secondaryText }]}>{video.year}</Text>
             </View>
@@ -363,7 +363,7 @@ export function DrummerGearCategoryPage({ drummerSlug: propSlug, category: propC
         <View style={styles.endorsementsSection}>
           <Text style={[styles.sectionTitle, { color: theme.text }]}>🏆 Official Endorsements</Text>
           {data.endorsements.map((endorsement, index) => (
-            <View key={index} style={[styles.endorsementCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}>
+            <View key={index} style={[styles.endorsementCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
               <Text style={[styles.endorsementName, { color: theme.text }]}>{endorsement.name}</Text>
             </View>
           ))}
@@ -386,9 +386,7 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 16,
   },
-  scrollContent: {
-    paddingBottom: 40,
-  },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   loadingText: {
     textAlign: 'center',
     marginTop: 16,

@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // SongDetailPage — /songs/<slug>
 // Issue #4761 (songs epic #4758, phase 3/4): per-song pages behind the
 // content-richness gate in data/metalSongsBpm.js (getSongPageSlugs /
@@ -161,7 +162,7 @@ function SongVideo({ video, theme }) {
 }
 
 export function SongDetailPage({ slug, drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const albumArticlesList = useAlbumArticlesList();
   const song = useMemo(() => getSongPageData(slug, albumArticlesList), [slug, albumArticlesList]);
 
@@ -176,6 +177,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS !== 'web' || !song) return;
+    setPageCanonical();
     document.title = `"${song.song}" by ${song.band} — BPM, Drummer & Tempo | MetalForge`;
     injectSchema([
       buildMusicRecordingSchema(song),
@@ -188,7 +190,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
   if (!song) {
     return (
       <ScrollView style={[styles.container, { backgroundColor: theme.background }]} contentContainerStyle={styles.scrollContent}>
-        <Text style={[styles.pageTitle, { color: theme.text }]}>Song Not Found</Text>
+        <Text style={[styles.pageTitle, { color: theme.text }]} accessibilityRole="heading" aria-level={1}>Song Not Found</Text>
         <WebLink href="/songs" style={{ color: theme.primary }}>← Back to Songs</WebLink>
       </ScrollView>
     );
@@ -221,7 +223,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
         {song.bpmNote ? (
           <Text style={[styles.bpmNote, { color: theme.secondaryText }]}>{song.bpmNote}</Text>
         ) : null}
-        <WebLink href={`/bpm?bpm=${song.bpm}`} style={[styles.practiceLink, { color: theme.accent, borderColor: theme.accent }]}>
+        <WebLink href={`/bpm?bpm=${song.bpm}`} style={[styles.practiceLink, { color: theme.artistGenre, borderColor: theme.border }]}>
           Practice at this tempo →
         </WebLink>
       </View>
@@ -229,7 +231,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
       <View style={[styles.drummerCard, { backgroundColor: theme.card, borderColor: theme.border }]}>
         <Text style={[styles.sectionTitle, { color: theme.text }]}>Drummer</Text>
         {drummer ? (
-          <WebLink href={`/drummer/${song.drummer}`} style={{ color: theme.primary, fontWeight: '700', fontSize: 16 }}>
+          <WebLink href={`/drummer/${song.drummer}`} style={{ color: theme.artistLink, fontWeight: '700', fontSize: 16 }}>
             {drummerName} — full gear profile →
           </WebLink>
         ) : (
@@ -240,7 +242,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
       {song.albumArticle ? (
         <View style={styles.section}>
           <Text style={[styles.sectionTitle, { color: theme.text }]}>Album</Text>
-          <WebLink href={`/articles/${song.albumArticle.slug}`} style={{ color: theme.primary, fontWeight: '600' }}>
+          <WebLink href={`/articles/${song.albumArticle.slug}`} style={{ color: theme.artistLink, fontWeight: '600' }}>
             {song.albumArticle.title} →
           </WebLink>
         </View>
@@ -281,7 +283,7 @@ export function SongDetailPage({ slug, drummers = [] }) {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   breadcrumbRow: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
   header: { marginBottom: 16 },
   pageTitle: { fontSize: 28, fontWeight: '700', marginBottom: 8 },

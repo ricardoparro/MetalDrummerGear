@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // SongsListPages — /songs/fastest-metal-songs, /songs/tempo/<tier>, /songs/drummer/<slug>
 // Issue #4760 (songs epic #4758, phase 2/4): the ranked list pages that carry
 // the query volume ("fastest metal songs", "thrash metal songs bpm"). All
@@ -118,7 +119,7 @@ function DrummerRef({ slug, drummerBySlug, theme }) {
   const name = drummer?.name || humanize(slug);
   if (!drummer) return <Text style={{ color: theme.secondaryText }}>{name}</Text>;
   return (
-    <WebLink href={`/drummer/${slug}`} style={{ color: theme.primary, fontWeight: '700' }}>
+    <WebLink href={`/drummer/${slug}`} style={{ color: theme.artistLink, fontWeight: '700' }}>
       {name}
     </WebLink>
   );
@@ -168,7 +169,7 @@ function RankedSongsTable({ songs, drummerBySlug, theme, showDrummerColumn = tru
             <Text style={[styles.bpmValue, { color: theme.primary }]}>{s.bpm} BPM</Text>
             <WebLink
               href={`/bpm?bpm=${s.bpm}`}
-              style={[styles.practiceLink, { color: theme.accent, borderColor: theme.accent }]}
+              style={[styles.practiceLink, { color: theme.artistGenre, borderColor: theme.border }]}
             >
               Practice at this tempo →
             </WebLink>
@@ -180,7 +181,7 @@ function RankedSongsTable({ songs, drummerBySlug, theme, showDrummerColumn = tru
 }
 
 function ListPageShell({ title, subtitle, breadcrumb, children }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   return (
     <ScrollView
       style={[styles.container, { backgroundColor: theme.background }]}
@@ -210,7 +211,7 @@ function ListPageShell({ title, subtitle, breadcrumb, children }) {
 // /songs/fastest-metal-songs — the flagship, 200+ BPM ranked, with FAQPage
 // schema answering "what is the fastest metal song?" from our top entry.
 export function FastestMetalSongsPage({ drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const songs = useMemo(() => getFastestMetalSongs(), []);
   const drummerBySlug = useDrummerLookup(drummers);
   const albumArticlesList = useAlbumArticlesList();
@@ -219,6 +220,7 @@ export function FastestMetalSongsPage({ drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
+    setPageCanonical();
     document.title = 'Fastest Metal Songs Ranked by BPM | MetalForge';
     const faqAnswer = top
       ? `The fastest metal song in MetalForge's database is "${top.song}" by ${top.band} at ${top.bpm} BPM, drummed by ${humanize(top.drummer)}. ` +
@@ -272,7 +274,7 @@ export function FastestMetalSongsPage({ drummers = [] }) {
 
 // /songs/tempo/<tier> — one page per TEMPO_RANGES tier (doom/groove/thrash/extreme/blast).
 export function SongsTempoTierPage({ tierSlug, drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const tier = useMemo(() => getTempoTierBySlug(tierSlug), [tierSlug]);
   const drummerBySlug = useDrummerLookup(drummers);
   const albumArticlesList = useAlbumArticlesList();
@@ -280,6 +282,7 @@ export function SongsTempoTierPage({ tierSlug, drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS !== 'web' || !tier) return;
+    setPageCanonical();
     document.title = `${tier.label} Metal Songs (${tier.min}-${tier.max} BPM) | MetalForge`;
     injectSchema('songs-tempo-tier', [
       buildItemListSchema({
@@ -326,7 +329,7 @@ export function SongsTempoTierPage({ tierSlug, drummers = [] }) {
 // on a real song list, it just shows plain text instead of a drummer link
 // when the roster hasn't resolved a match yet.
 export function SongsByDrummerPage({ drummerSlug, drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const songs = useMemo(() => getSongsByDrummerSlug(drummerSlug), [drummerSlug]);
   const drummerBySlug = useDrummerLookup(drummers);
   const albumArticlesList = useAlbumArticlesList();
@@ -336,6 +339,7 @@ export function SongsByDrummerPage({ drummerSlug, drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS !== 'web' || songs.length === 0) return;
+    setPageCanonical();
     document.title = `${displayName} Songs by BPM | MetalForge`;
     injectSchema('songs-by-drummer', [
       buildItemListSchema({
@@ -372,7 +376,7 @@ export function SongsByDrummerPage({ drummerSlug, drummers = [] }) {
       breadcrumb={[{ name: 'Home', href: '/' }, { name: 'Songs', href: '/songs' }, { name: displayName }]}
     >
       {drummer ? (
-        <WebLink href={`/drummer/${drummerSlug}`} style={[styles.profileLink, { color: theme.primary, borderColor: theme.primary }]}>
+        <WebLink href={`/drummer/${drummerSlug}`} style={[styles.profileLink, { color: theme.artistLink, borderColor: theme.primary }]}>
           View {displayName}'s full gear profile →
         </WebLink>
       ) : null}
@@ -383,7 +387,7 @@ export function SongsByDrummerPage({ drummerSlug, drummers = [] }) {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   breadcrumbRow: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 12 },
   header: { marginBottom: 20 },
   pageTitle: { fontSize: 28, fontWeight: '700', marginBottom: 8 },

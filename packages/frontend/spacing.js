@@ -37,6 +37,9 @@ export const space = {
   },
 };
 
+// Match the named tokens used by the shared directory, guide and tool components.
+Object.assign(spacing, space.inset, { xxl: 32 });
+
 export function mapToGrid(pixelValue) {
   if (pixelValue <= 2) return 0;
   if (pixelValue <= 6) return 1;

@@ -1,3 +1,4 @@
+import { setPageCanonical } from '../utils/pageCanonical';
 // SongsHubPage — /songs
 // Issue #4760 (songs epic #4758, phase 2/4): browsable hub over the full
 // metalSongsBpm.js database — by tempo range (reusing TEMPO_RANGES), genre,
@@ -89,7 +90,7 @@ function removeSchema() {
 }
 
 export function SongsHubPage({ drummers = [] }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const tiers = useMemo(() => getTempoTiers(), []);
   const genres = useMemo(() => getAllGenres(), []);
   const bands = useMemo(() => getAllBands(), []);
@@ -123,6 +124,7 @@ export function SongsHubPage({ drummers = [] }) {
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
+    setPageCanonical();
     document.title = `Metal Songs Database — Browse by Tempo, Genre & Drummer | MetalForge`;
     injectSchema(buildCollectionSchema(tiers));
     return () => removeSchema();
@@ -229,7 +231,7 @@ export function SongsHubPage({ drummers = [] }) {
                   {drummer ? (
                     <>
                       {' · '}
-                      <WebLink href={`/drummer/${s.drummer}`} style={{ color: theme.primary, fontWeight: '700' }}>
+                      <WebLink href={`/drummer/${s.drummer}`} style={{ color: theme.artistLink, fontWeight: '700' }}>
                         {drummer.name}
                       </WebLink>
                     </>
@@ -240,7 +242,7 @@ export function SongsHubPage({ drummers = [] }) {
                 <Text style={[styles.bpmValue, { color: theme.primary }]}>{s.bpm} BPM</Text>
                 <WebLink
                   href={`/bpm?bpm=${s.bpm}`}
-                  style={[styles.practiceLink, { color: theme.accent, borderColor: theme.accent }]}
+                  style={[styles.practiceLink, { color: theme.artistGenre, borderColor: theme.border }]}
                 >
                   Practice at this tempo →
                 </WebLink>
@@ -268,14 +270,14 @@ const selectStyle = {
 
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   header: { marginBottom: 24 },
   pageTitle: { fontSize: 28, fontWeight: '700', marginBottom: 8 },
   subtitle: { fontSize: 16, lineHeight: 22 },
   section: { marginBottom: 20 },
   sectionTitle: { fontSize: 20, fontWeight: '700', marginBottom: 12 },
   cardGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
-  tierCard: { padding: 14, borderRadius: 10, borderWidth: 2, width: 180 },
+  tierCard: { padding: 14, borderRadius: 12, borderWidth: 1, flexGrow: 1, flexBasis: 148 },
   flagshipCard: { borderWidth: 2 },
   tierCardTitle: { fontSize: 15, fontWeight: '700', marginTop: 6 },
   tierCardMeta: { fontSize: 12, marginTop: 4 },

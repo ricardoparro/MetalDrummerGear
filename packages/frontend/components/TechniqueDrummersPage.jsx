@@ -257,7 +257,7 @@ function QuickFactsBox({ technique, theme }) {
     { label: 'Pioneer', value: originator ? originator.name : '—' },
   ];
   return (
-    <View style={[styles.quickFacts, { backgroundColor: theme.cardBg, borderColor: theme.primary }]}>
+    <View style={[styles.quickFacts, { backgroundColor: theme.card, borderColor: theme.primary }]}>
       <Text style={[styles.sectionTitle, { color: theme.text }]}>⚡ Quick Facts</Text>
       {facts.map((f, i) => (
         <View key={i} style={styles.factRow}>
@@ -414,7 +414,7 @@ function DrummersList({ masters, theme, onSelectDrummer }) {
         <Pressable
           key={index}
           onPress={() => onSelectDrummer && m.slug && onSelectDrummer(m.slug)}
-          style={[styles.drummerCard, { backgroundColor: theme.cardBg, borderColor: theme.border }]}
+          style={[styles.drummerCard, { backgroundColor: theme.card, borderColor: theme.border }]}
           accessibilityRole="link"
           accessibilityLabel={`${m.name}${m.band ? ` - ${m.band}` : ''}`}
         >
@@ -437,7 +437,7 @@ function FaqList({ faq, theme }) {
         <Pressable
           key={index}
           onPress={() => setExpanded((prev) => ({ ...prev, [index]: !prev[index] }))}
-          style={[styles.faqItem, { backgroundColor: theme.cardBg, borderColor: theme.border }]}
+          style={[styles.faqItem, { backgroundColor: theme.card, borderColor: theme.border }]}
         >
           <Text style={[styles.faqQuestion, { color: theme.text }]}>
             {expanded[index] ? '▼' : '▶'} {item.question}
@@ -478,7 +478,7 @@ function RelatedTechniques({ related, theme, onSelectTechnique }) {
 // MAIN PAGE COMPONENT
 // ==========================================
 export function TechniqueDrummersPage({ slug: propSlug, onBack, onSelectDrummer, onSelectTechnique }) {
-  const theme = useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
   const slug = propSlug || getTechniqueDrummersSlugFromURL();
   const [loading, setLoading] = useState(true);
 
@@ -556,7 +556,7 @@ export function TechniqueDrummersPage({ slug: propSlug, onBack, onSelectDrummer,
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 16 },
   centered: { alignItems: 'center', justifyContent: 'center' },
-  scrollContent: { paddingBottom: 40 },
+  scrollContent: { paddingBottom: 40, maxWidth: 1120, width: '100%', alignSelf: 'center' },
   loadingText: { textAlign: 'center', marginTop: 16, fontSize: 16 },
   emoji: { fontSize: 48, marginBottom: 12 },
   notFoundTitle: { fontSize: 24, fontWeight: '700', marginBottom: 8 },

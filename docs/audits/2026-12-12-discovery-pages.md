@@ -12,3 +12,15 @@ This pass sampled shared page templates from the sitemap. Chrome loaded 31 repre
 | Data and updates | `/studies`, `/studies/most-used-gear-brands-metal`, `/stats`, `/news`, `/gear-news` | Check study headings, tables, feed filters and date labels. Wide tables and source filters scroll inside their own containers. |
 
 The browser checks used local API handlers. After release, verify the production gear rewrite, image proxy and canonical URLs, including cold visits to `/bands`, `/brands`, `/articles`, `/news`, `/gear-news` and `/stats` after the global metadata component has settled. The API regression checks are in `tests/discovery.test.mjs`.
+
+## Combined release checks
+
+The integrated web build was loaded in Chrome on 116 distinct paths at 390 × 820 in light mode and 1280 × 820 in dark mode. This covers shared templates, all 12 editorial equipment comparisons, instrument landing pages and selected deep links. It is a sample of the rendered site. All 3,166 sitemap paths were also checked through the server metadata resolver. The tap-tempo alias at `/bpm-tap` intentionally points to `/bpm`. A missing shared ranking returns to the tier builder.
+
+- `/tools/compare` lets readers compare players. `/compare` lists equipment guides. Existing player links, query aliases and the three-player view remain usable.
+- The budget directory compares setups with all five priced gear groups. A lack of documented gear no longer produces an empty directory or an artificially cheap kit.
+- Tool checks cover keyboard and touch controls, reload, browser history, failed requests, budget limits, saved searches and sharing. A temporary database supports vote deduplication and reopening a ranking without generating public votes.
+- The generic homepage metadata no longer overwrites the checked directories and editorial links. Comparison scores are editorial. They do not appear as aggregate customer reviews in structured data.
+- The homepage request check found no duplicate image fetches or early downloads of restricted article and ranking chunks.
+
+The local preview uses isolated storage. External notifications and production subscriptions must be tested separately. The canonical URL scan and rendered layout checks cannot predict future search rankings.

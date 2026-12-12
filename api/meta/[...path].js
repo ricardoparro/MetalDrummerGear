@@ -37,7 +37,7 @@ import { TOP_10_LISTS } from '../../packages/frontend/data/top10Lists.js';
 // frontend /vs hub page itself renders (getAllDrummerComparisons()).
 import { drummerComparisons as DRUMMER_COMPARISONS } from '../../packages/frontend/data/drummerComparisons.js';
 // Issue #4884: /compare/<slug> gear comparison FAQ — real editorial data instead of slug-derived boilerplate.
-import { getGearComparisonBySlug } from '../../packages/frontend/data/gearComparisons.js';
+import { getAllGearComparisons, getGearComparisonBySlug } from '../../packages/frontend/data/gearComparisons.js';
 // Issue #1379: /gear/<brand>/<series>/drummers-using SSR meta (~40 pages).
 // Issue #3714: GEAR_INDEX_BRAND_LEVEL adds brand-only "drummers using" pages
 // (Evans, Remo drumheads) at the reserved series slug (see BRAND_LEVEL_SERIES_SLUG).
@@ -2263,25 +2263,29 @@ export function getMetaForPath(pathname) {
   // Compare page
   if (path === '/compare') {
     return {
-      title: `Drummer Gear Comparison Tool | ${SITE_NAME}`,
-      description: 'Compare drum setups side-by-side. See how your favorite metal drummers\' gear stacks up.',
+      title: `Drum Gear Comparisons - Kits, Cymbals & More | ${SITE_NAME}`,
+      description: 'Compare drum kits, cymbals, snares and pedals. See specs, price ranges, player choices and side-by-side drum setups.',
       image: `${BASE_URL}/images/og/compare-preview.png`,
       type: 'website',
       url: `${BASE_URL}/compare`,
       articleSchema: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Drummer Gear Comparison Tool',
-        description: 'Compare drum setups side-by-side. See how your favorite metal drummers\' gear stacks up.',
+        name: 'Drum Gear Comparisons - Kits, Cymbals & More',
+        description: 'Compare drum kits, cymbals, snares and pedals. See specs, price ranges, player choices and side-by-side drum setups.',
         url: `${BASE_URL}/compare`,
         publisher: { '@type': 'Organization', name: 'MetalForge', url: BASE_URL },
       }),
+      ssrLinks: [
+        { href: '/tools/compare', label: 'Compare two drummers’ kits' },
+        ...getAllGearComparisons().map(guide => ({ href: `/compare/${guide.slug}`, label: guide.title })),
+      ],
       breadcrumbSchema: [
         { name: 'Home', url: BASE_URL },
         { name: 'Compare', url: `${BASE_URL}/compare` },
       ],
       faqSchema: [
-        { question: 'How can I compare two metal drummers gear?', answer: `Use MetalForge Compare at /compare — select any two of ${drummers.length} metal drummers to see their kits, cymbals, pedals, and hardware side-by-side with full spec breakdowns.` },
+        { question: 'How can I compare two metal drummers gear?', answer: `Use MetalForge Compare at /tools/compare — select any two of ${drummers.length} metal drummers to see their kits, cymbals, pedals, and hardware side-by-side with full spec breakdowns.` },
         { question: 'Who has a bigger drum kit, Lars Ulrich or Joey Jordison?', answer: 'Compare Lars Ulrich vs Joey Jordison on MetalForge. Both use large format kits with double bass; see the complete side-by-side on /compare.' },
         { question: 'Which metal drummer uses more cymbals?', answer: 'Mike Portnoy and Danny Carey are known for having the largest cymbal configurations among metal drummers. Compare any two drummers cymbal setups on MetalForge.' },
       ],

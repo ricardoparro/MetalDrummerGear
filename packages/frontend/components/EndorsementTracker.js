@@ -2,6 +2,7 @@
 // Issue #802: Drummer Endorsement Tracker & News Section
 // URL: /drummers/[slug]/endorsements and /endorsement-news
 
+import { setPageCanonical } from '../utils/pageCanonical';
 import { StyleSheet, Text, View, ScrollView, TouchableOpacity, useWindowDimensions, Platform, Linking } from 'react-native';
 import { useState, useEffect } from 'react';
 
@@ -58,6 +59,7 @@ export function getEndorsementDrummerSlugFromURL() {
 export function updateEndorsementMeta(drummer, timeline) {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
   
+  setPageCanonical(`/drummers/${drummer.slug}/endorsements`);
   const meta = generateEndorsementMeta(drummer);
   if (!meta) return;
   
@@ -90,6 +92,7 @@ export function updateEndorsementMeta(drummer, timeline) {
 export function updateEndorsementNewsMeta() {
   if (Platform.OS !== 'web' || typeof document === 'undefined') return;
   
+  setPageCanonical('/endorsement-news');
   document.title = 'Endorsement News - Latest Metal Drummer Brand Deals | MetalForge';
   
   const setMeta = (name, content) => {
@@ -387,7 +390,7 @@ export function DrummerEndorsementPage({ drummer, theme, onBack, onNavigateToDru
   const timeline = getEndorsementTimeline(drummer?.slug);
   
   useEffect(() => {
-    if (drummer && timeline) {
+    if (drummer) {
       updateEndorsementMeta(drummer, timeline);
     }
   }, [drummer, timeline]);

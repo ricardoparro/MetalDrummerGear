@@ -376,6 +376,7 @@ export default function GearComparisonToolPage({theme, drummers = []}) {
       <div className="gc-about">
         <h2>About the gear comparison tool</h2>
         <p>Compare metal drummers’ kits side by side, from shells and snares to cymbals, hardware, sticks and heads. Each setup reflects a documented selection of gear. Artists may switch equipment between tours and recordings.</p>
+        <p><a href="/compare">Compare drum brands and models →</a></p>
         <a href="/drummers">Browse all drummers →</a>
       </div>
     </div>

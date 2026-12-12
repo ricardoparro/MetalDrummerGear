@@ -10,6 +10,7 @@
  * - Social sharing integration
  */
 
+import { setPageCanonical } from '../utils/pageCanonical';
 import { useState, useEffect, useCallback, useMemo } from 'react';
 import { StyleSheet, View, Text, TouchableOpacity, ScrollView, Linking, Platform, useWindowDimensions } from 'react-native';
 import { Image } from 'expo-image';
@@ -40,6 +41,7 @@ export function isGearCardsPage() {
 export function updateGearCardsMeta() {
   if (typeof document === 'undefined') return;
   
+  setPageCanonical('/cards');
   const title = 'Drummer Gear Cards - Share Your Favorite Metal Drummer Setup | MetalForge';
   const description = 'Download and share auto-generated gear cards for 21 legendary metal drummers. Instagram-ready, Twitter-optimized visuals featuring complete kit setups and stats.';
   

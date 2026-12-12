@@ -7,6 +7,7 @@
  * Includes visual line chart, price breakdown, vintage vs modern comparison.
  */
 
+import { setPageCanonical } from '../utils/pageCanonical';
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import {
   View,
@@ -519,9 +520,10 @@ export function GearPriceHistoryPage({ drummerSlug, theme, onNavigate, drummers 
   // Update meta tags on mount
   useEffect(() => {
     if (priceData) {
+      if (Platform.OS === 'web') setPageCanonical(`/drummers/${drummerSlug}/gear-history`);
       updateGearHistoryMeta(priceData);
     }
-  }, [priceData]);
+  }, [priceData, drummerSlug]);
   
   // Calculate inflation metrics
   const inflationStats = useMemo(() => {

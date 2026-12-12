@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import articlePreview from '../api/article-preview/[slug].js';
 import drummers from '../api/drummers/index.js';
 import gearCategory from '../api/gear/category/[category].js';
 import gearDetail from '../api/gear/[slug].js';
@@ -47,5 +48,12 @@ test('gear directory products reach the slug handler and return the selected pro
     for (const { slug } of items) {
       assert.equal(get(gearDetail, { slug }).slug, slug);
     }
+  }
+});
+
+test('article previews include both rankings and single-drummer features', () => {
+  for (const slug of ['most-expensive-drum-setups', 'jocke-wallgren-drum-setup']) {
+    const preview = get(articlePreview, { slug });
+    assert.ok(preview.title && preview.description);
   }
 });

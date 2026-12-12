@@ -31,8 +31,9 @@ import { ThemeProvider, useTheme } from './ThemeContext';
 import { colors } from './colors';
 import { fontSize, lineHeight, fontWeight, textStyles } from './typography';
 import { spacing, space } from './spacing';
-import { useState, useEffect, useCallback, useMemo, useRef, lazy, Suspense, startTransition } from 'react';
+import { Fragment, useState, useEffect, useCallback, useMemo, useRef, lazy, Suspense, startTransition } from 'react';
 import { getAffiliateLinks, extractPrimaryProduct, getThomannLink, getSweetwaterLink } from './affiliateLinks';
+import { kitSummary } from './components/gearComparisonModel';
 import { calculateKitCost, formatPrice, EUR_TO_USD } from './gearPrices';
 import { 
   getOptimizedImageUrl, 
@@ -1324,9 +1325,9 @@ function getRelatedGenres(slug) { return _genresModule?.getRelatedGenres(slug) |
 
 // Brand data for landing pages (Issue #656)
 // Lazy loaded for TBT optimization
-async function loadBrandRoster() {
+async function loadGearRoster() {
   const response = await fetch('/api/drummers?include=gear');
-  if (!response.ok) throw new Error('Brand roster unavailable');
+  if (!response.ok) throw new Error('Gear roster unavailable');
   return response.json();
 }
 let _brandsModule = null;
@@ -3301,7 +3302,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
     };
 
     // Determine if album article for correct URL structure (Issue #663)
-    const urlBase = list.isAlbumArticle ? 'articles' : 'lists';
+    const urlBase = isArticleRoute || list.isAlbumArticle ? 'articles' : 'lists';
     const metaDescription = list.description || list.seoDescription;
     
     setMeta('description', metaDescription);
@@ -3628,7 +3629,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
       const musicAlbumScript = document.querySelector('script[data-schema="album-music-album"]');
       if (musicAlbumScript) musicAlbumScript.remove();
     };
-  }, [list, isAlbumArticle, drummers]);
+  }, [list, isAlbumArticle, isArticleRoute, drummers]);
 
   // Issue #7115: remove this page's own canonical link on true component
   // unmount, rather than resetting it to a hardcoded URL (previous #3280 fix),
@@ -10391,182 +10392,89 @@ function SpotlightsArchivePage({ theme, onBack, drummers, onSelectDrummer }) {
 }
 
 // Gear By Budget Page - shows drummers organized by kit cost
+const budgetCategories = ['drums', 'snare', 'cymbals', 'hardware', 'sticks'].map(key => ({ key }));
+
 function GearByBudgetPage({ theme, onBack, drummers, onSelectDrummer }) {
   const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  const [selectedTier, setSelectedTier] = useState(null);
+  const { data: roster, error } = useDirectoryModule(loadGearRoster, Platform.OS === 'web' ? null : drummers);
+  const [selectedTier, setSelectedTier] = useState(getBudgetTierFromURL);
+  const [ceiling, setCeiling] = useState(null);
+  const [query, setQuery] = useState('');
 
-  // Calculate kit costs and organize by tier
-  const drummersByTier = useMemo(() => {
-    const tiers = {
-      entry: [],
-      intermediate: [],
-      professional: [],
-      premium: [],
-    };
+  // Keep the five priced gear groups consistent with the comparison tool.
+  // An undocumented pedal or snare must not make a kit look cheaper.
+  const kits = useMemo(() => (roster || []).flatMap(drummer => {
+    const { totalEur, priced } = kitSummary(drummer.gear, budgetCategories);
+    if (priced.length !== budgetCategories.length) return [];
+    return [{ ...drummer, totalEur, totalUsd: Math.round(totalEur * EUR_TO_USD) }];
+  }).sort((a, b) => a.totalUsd - b.totalUsd), [roster]);
+  const results = kits.filter(d =>
+    (!selectedTier || getBudgetTierForPrice(d.totalUsd) === selectedTier) &&
+    (!ceiling || d.totalUsd <= ceiling) &&
+    `${d.name} ${d.band}`.toLowerCase().includes(query.trim().toLowerCase()));
 
-    if (!drummers || !Array.isArray(drummers)) return tiers;
-    
-    drummers.forEach(drummer => {
-      const kitCost = calculateKitCost(drummer.gear);
-      if (kitCost && kitCost.totalUsd) {
-        const tier = getBudgetTierForPrice(kitCost.totalUsd);
-        if (tiers[tier]) {
-          tiers[tier].push({
-            ...drummer,
-            kitCost,
-          });
-        }
-      }
-    });
-
-    // Sort each tier by price (lowest first)
-    Object.keys(tiers).forEach(tier => {
-      tiers[tier].sort((a, b) => a.kitCost.totalUsd - b.kitCost.totalUsd);
-    });
-
-    return tiers;
-  }, [drummers]);
-
-  // Update SEO with complete OG tags (Issue #672)
-  useEffect(() => {
-    updateBudgetGearMeta();
-  }, []);
-
-  const tierOrder = ['entry', 'intermediate', 'professional', 'premium'];
-  const tiersToShow = selectedTier ? [selectedTier] : tierOrder;
+  useEffect(() => { updateBudgetGearMeta(); }, []);
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
-        <TouchableOpacity
-          onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
-          accessibilityRole="button"
-          accessibilityLabel="Go back to home"
-        >
+      <View style={[styles.detailContent, styles.directoryPage]}>
+        <TouchableOpacity onPress={onBack} accessibilityRole="button"
+          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}>
           <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Home</Text>
         </TouchableOpacity>
-
-        <Text style={[styles.budgetPageTitle, { color: theme.text }]} accessibilityRole="header">
-          💰 Gear by Budget
+        <Text style={[styles.bandPageTitle, { color: theme.text }]} accessibilityRole="header">
+          Gear by budget
         </Text>
-        <Text style={[styles.budgetPageSubtitle, { color: theme.secondaryText }]}>
-          Find pro drum setups that fit your budget. See what legendary drummers use at every price point.
+        <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 16 }]}>
+          Compare estimated kit prices from lowest to highest. Each setup includes drums, snare, cymbals, hardware and sticks. Prices are estimates, including typical prices where a model is unknown.
         </Text>
-
-        {/* Tier Filter Buttons */}
-        <View style={[styles.budgetTierButtons, isMobile && styles.budgetTierButtonsMobile]}>
-          {tierOrder.map(tierId => {
-            const tier = BUDGET_TIERS[tierId];
-            const count = drummersByTier[tierId].length;
-            const isSelected = selectedTier === tierId;
-            return (
-              <TouchableOpacity
-                key={tierId}
-                onPress={() => setSelectedTier(isSelected ? null : tierId)}
-                style={[
-                  styles.budgetTierButton,
-                  { 
-                    backgroundColor: isSelected ? tier.color : theme.card,
-                    borderColor: tier.color,
-                  }
-                ]}
-                accessibilityRole="button"
-                accessibilityState={{ selected: isSelected }}
-              >
-                <Text style={styles.budgetTierButtonEmoji}>{tier.emoji}</Text>
-                <Text style={[styles.budgetTierButtonLabel, { color: isSelected ? theme.text : theme.text }]}>
-                  {tier.label}
-                </Text>
-                <Text style={[styles.budgetTierButtonRange, { color: isSelected ? 'rgba(255,255,255,0.8)' : theme.secondaryText }]}>
-                  {tier.maxPrice === Infinity ? `$${tier.minPrice.toLocaleString()}+` : `$${tier.minPrice.toLocaleString()} - $${tier.maxPrice.toLocaleString()}`}
-                </Text>
-                <Text style={[styles.budgetTierButtonCount, { color: isSelected ? 'rgba(255,255,255,0.8)' : theme.secondaryText }]}>
-                  {count} drummer{count !== 1 ? 's' : ''}
-                </Text>
-              </TouchableOpacity>
-            );
-          })}
-        </View>
-
-        {selectedTier && (
-          <TouchableOpacity
-            onPress={() => setSelectedTier(null)}
-            style={[styles.clearBudgetFilter, { borderColor: theme.border }]}
-          >
-            <Text style={[styles.clearBudgetFilterText, { color: theme.text }]}>
-              Show All Tiers
-            </Text>
-          </TouchableOpacity>
+        {Platform.OS === 'web' && (
+          <Text href="/tools/kit-builder" accessibilityRole="link" style={{ color: theme.artistLink, fontWeight: '700', marginBottom: 20 }}>
+            Build a kit for your own budget →
+          </Text>
         )}
-
-        {/* Drummer Lists by Tier */}
-        {tiersToShow.map(tierId => {
-          const tier = BUDGET_TIERS[tierId];
-          const tierDrummers = drummersByTier[tierId];
-          if (tierDrummers.length === 0) return null;
-
-          return (
-            <View key={tierId} style={styles.budgetTierSection}>
-              <View style={styles.budgetTierHeader}>
-                <Text style={[styles.budgetTierSectionTitle, { color: tier.color }]}>
-                  {tier.emoji} {tier.label}
-                </Text>
-                <Text style={[styles.budgetTierSectionRange, { color: theme.secondaryText }]}>
-                  {tier.maxPrice === Infinity ? `$${tier.minPrice.toLocaleString()}+` : `$${tier.minPrice.toLocaleString()} - $${tier.maxPrice.toLocaleString()}`}
-                </Text>
-              </View>
-              <Text style={[styles.budgetTierDescription, { color: theme.secondaryText }]}>
-                {tier.description}
-              </Text>
-              
-              <View style={[styles.budgetDrummerGrid, isMobile && styles.budgetDrummerGridMobile]}>
-                {tierDrummers.map(drummer => (
-                  <TouchableOpacity
-                    key={drummer.id}
-                    onPress={() => onSelectDrummer(drummer.id)}
-                    style={[styles.budgetDrummerCard, { backgroundColor: theme.card, borderColor: theme.border }]}
-                    accessibilityRole="button"
-                    accessibilityLabel={`View ${drummer.name}'s gear - ${formatPrice(drummer.kitCost.totalEur, 'EUR')}`}
-                  >
-                    <ImageWithFallback
-                      source={{ uri: drummer.image }}
-                      style={styles.budgetDrummerImage}
-                      accessibilityLabel={`Photo of ${drummer.name}`}
-                      width={60}
-                      height={60}
-                      imageContext="thumbnail"
-                    />
-                    <View style={styles.budgetDrummerInfo}>
-                      <Text style={[styles.budgetDrummerName, { color: theme.text }]} numberOfLines={1}>
-                        {drummer.name}
-                      </Text>
-                      <Text style={[styles.budgetDrummerBand, { color: theme.secondaryText }]} numberOfLines={1}>
-                        {drummer.band}
-                      </Text>
-                      <View style={styles.budgetDrummerCost}>
-                        <Text style={[styles.budgetDrummerPrice, { color: tier.color }]}>
-                          {formatPrice(drummer.kitCost.totalEur, 'EUR')}
-                        </Text>
-                        <Text style={[styles.budgetDrummerPriceUsd, { color: theme.secondaryText }]}>
-                          ({formatPrice(drummer.kitCost.totalUsd, 'USD')})
-                        </Text>
-                      </View>
-                    </View>
+        {!roster ? <DirectoryStatus theme={theme} error={error} /> : (
+          <>
+            <View style={[styles.flexRowWrap, styles.gap2, { marginBottom: 16 }]}>
+              {[null, 6000, 7000, 8000].map(limit => {
+                const active = !selectedTier && limit === ceiling;
+                return (
+                  <TouchableOpacity key={limit || 'all'} accessibilityRole="button"
+                    accessibilityState={{ selected: active }}
+                    onPress={() => {
+                      if (selectedTier) updateBudgetTierURL(null);
+                      setSelectedTier(null);
+                      setCeiling(limit);
+                    }}
+                    style={{ backgroundColor: active ? theme.text : theme.card, borderRadius: 8, padding: 12, borderWidth: 1, borderColor: active ? theme.text : theme.border }}>
+                    <Text style={{ color: active ? theme.background : theme.text, fontWeight: '600' }}>
+                      {limit ? `Up to ${formatPrice(limit, 'USD')}` : 'All kits'}
+                    </Text>
                   </TouchableOpacity>
-                ))}
-              </View>
+                );
+              })}
             </View>
-          );
-        })}
-
-        {tiersToShow.every(tierId => drummersByTier[tierId].length === 0) && (
-          <View style={styles.noBudgetDrummers}>
-            <Text style={[styles.noBudgetDrummersText, { color: theme.secondaryText }]}>
-              No drummers found in this budget range.
-            </Text>
-          </View>
+            {selectedTier && <Text style={{ color: theme.text }}>{BUDGET_TIERS[selectedTier].label}</Text>}
+            <DirectorySearch theme={theme} label="Search by drummer or band" value={query} onChange={setQuery} count={results.length} />
+            <View style={styles.budgetDrummerGrid}>
+              {results.map(drummer => (
+                <TouchableOpacity key={drummer.id} onPress={() => onSelectDrummer(drummer.id)}
+                  style={[styles.budgetDrummerCard, { backgroundColor: theme.card, borderColor: theme.border, width: width < 768 ? '100%' : '48%' }]}
+                  accessibilityRole="button" accessibilityLabel={`View ${drummer.name}'s gear, estimated ${formatPrice(drummer.totalUsd, 'USD')}`}>
+                  <ImageWithFallback source={{ uri: drummer.image }} style={styles.budgetDrummerImage}
+                    accessibilityLabel={`Photo of ${drummer.name}`} width={60} height={60} imageContext="thumbnail" />
+                  <View style={styles.budgetDrummerInfo}>
+                    <Text style={[styles.budgetDrummerName, { color: theme.text }]} numberOfLines={1}>{drummer.name}</Text>
+                    <Text style={[styles.budgetDrummerBand, { color: theme.secondaryText }]} numberOfLines={1}>{drummer.band}</Text>
+                    <View style={styles.budgetDrummerCost}>
+                      <Text style={[styles.budgetDrummerPrice, { color: theme.artistLink }]}>{formatPrice(drummer.totalUsd, 'USD')}</Text>
+                      <Text style={[styles.budgetDrummerPriceUsd, { color: theme.secondaryText }]}>{formatPrice(drummer.totalEur)}</Text>
+                    </View>
+                  </View>
+                </TouchableOpacity>
+              ))}
+            </View>
+          </>
         )}
       </View>
     </ScrollView>
@@ -10916,6 +10824,7 @@ function BirthdayCalendarPage({ theme, onBack, onSelectDrummer }) {
 
 // Evolution Timeline Page - Metal Drumming History (Issue #723)
 function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }) {
+  const timelinePath = typeof window !== 'undefined' && /^\/timeline\/?$/.test(window.location.pathname) ? '/timeline' : '/history';
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   const [selectedDecade, setSelectedDecade] = useState(initialDecade || null);
@@ -10961,16 +10870,16 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
     setSelectedDecade(newDecade);
     setSelectedEvent(null);
     if (typeof window !== 'undefined') {
-      const path = newDecade ? `/history?decade=${newDecade}` : '/history';
+      const path = newDecade ? `${timelinePath}?decade=${newDecade}` : timelinePath;
       window.history.replaceState({}, '', path);
     }
-  }, [selectedDecade]);
+  }, [selectedDecade, timelinePath]);
   
   // Update SEO meta tags - MUST be before conditional return
   useEffect(() => {
     if (!isLoaded) return;
     if (typeof document !== 'undefined') {
-      setAbsoluteCanonical('https://metalforge.io/history');
+      setAbsoluteCanonical(`https://metalforge.io${timelinePath}`);
       const title = selectedDecade 
         ? `${selectedDecade} Metal Drumming History | MetalForge`
         : 'Metal Drummer Evolution Timeline (1970-2024) | MetalForge';
@@ -10988,14 +10897,14 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
       const ogDesc = document.querySelector('meta[property="og:description"]');
       if (ogDesc) ogDesc.setAttribute('content', description);
     }
-  }, [selectedDecade,isLoaded]);
+  }, [selectedDecade, isLoaded, timelinePath]);
   
   // Inject ItemList + HistoricalEvent + BreadcrumbList schema for SEO (Issue #727)
   useEffect(() => {
     if (typeof document === 'undefined' || !isLoaded) return;
     
     const baseUrl = 'https://metalforge.io';
-    const pageUrl = `${baseUrl}/history`;
+    const pageUrl = `${baseUrl}${timelinePath}`;
     
     // Build BreadcrumbList schema
     const breadcrumbSchema = {
@@ -11155,11 +11064,11 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
       if (itemList) itemList.remove();
       if (events) events.remove();
     };
-  }, [selectedDecade, filteredEvents, isLoaded]);
+  }, [selectedDecade, filteredEvents, isLoaded, timelinePath]);
   
   // Share functionality
   const handleShare = async (eventId = null) => {
-    let shareUrl = 'https://metalforge.io/history';
+    let shareUrl = `https://metalforge.io${timelinePath}`;
     if (eventId) {
       shareUrl += `?event=${eventId}`;
     } else if (selectedDecade) {
@@ -11186,7 +11095,7 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
     } else {
       text = '🥁 The Complete History of Metal Drumming (1970-2024) - From Black Sabbath to modern djent!';
     }
-    let shareUrl = 'https://metalforge.io/history';
+    let shareUrl = `https://metalforge.io${timelinePath}`;
     if (event) {
       shareUrl += `?event=${event.id}`;
     } else if (selectedDecade) {
@@ -11204,7 +11113,7 @@ function EvolutionTimelinePage({ theme, initialDecade, onBack, onSelectDrummer }
     setSearchQuery('');
     setSelectedEvent(null);
     if (typeof window !== 'undefined') {
-      window.history.replaceState({}, '', '/history');
+      window.history.replaceState({}, '', timelinePath);
     }
   };
   
@@ -13534,6 +13443,7 @@ function DrummerBioPage({ theme, onBack, drummer, onSelectDrummer }) {
       setMeta('og:description', bio.metaDescription, true);
       setMeta('og:type', 'article', true);
       setMeta('og:image', bio.ogImage || drummer.image || 'https://metalforge.io/og-image.png', true);
+      setPageCanonical(`/drummer/${drummerSlug}/bio`);
       setMeta('og:url', `https://metalforge.io/drummer/${drummerSlug}/bio`, true);
       setMeta('og:site_name', 'MetalForge', true);
 
@@ -15510,7 +15420,7 @@ function BrandLandingPage({ brandSlug, drummers, onBack, onSelectDrummer, onNavi
   const { width } = useWindowDimensions();
   const isMobile = width < 768;
   const {data, error} = useDirectoryModule(preloadBrands, _brandsModule);
-  const {data: roster, error: rosterError} = useDirectoryModule(loadBrandRoster, Platform.OS === 'web' ? null : drummers);
+  const {data: roster, error: rosterError} = useDirectoryModule(loadGearRoster, Platform.OS === 'web' ? null : drummers);
   const brand = getBrandData(brandSlug);
 
   // Filter drummers for this brand
@@ -16230,162 +16140,58 @@ function BrandsListPage({ onBack, onSelectBrand, theme }) {
 
 // Gear Comparisons Index Page - List all available comparisons
 function GearComparisonsIndexPage({ theme, onBack, onSelectComparison }) {
-  const { width } = useWindowDimensions();
-  const isMobile = width < 768;
-  
-  // Fix for #541: ALWAYS start with loading state, never try to read data synchronously
-  // This prevents race conditions where the module check passes but data isn't ready
-  const [loadState, setLoadState] = useState({ isLoading: true, comparisons: [] });
-  
-  // Load gear comparisons module (fix for #541)
-  useEffect(() => {
-    let mounted = true;
-    
-    preloadGearComparisons().then(() => {
-      if (mounted) {
-        setLoadState({ isLoading: false, comparisons: getAllGearComparisons() });
-      }
-    });
-    
-    return () => { mounted = false; };
-  }, []);
+  const { data, error } = useDirectoryModule(preloadGearComparisons, _gearComparisonsModule);
+  const categories = [
+    ['drums', 'Drum kit comparisons'], ['cymbals', 'Cymbal comparisons'],
+    ['hardware', 'Hardware comparisons'], ['snares', 'Snare drum comparisons'],
+  ];
 
-  // Group comparisons by category
-  const comparisonsByCategory = useMemo(() => {
-    const groups = {};
-    loadState.comparisons.forEach(c => {
-      if (!groups[c.category]) groups[c.category] = [];
-      groups[c.category].push(c);
-    });
-    return groups;
-  }, [loadState.comparisons]);
-
-  const categoryLabels = {
-    drums: '🥁 Drum Kit Comparisons',
-    cymbals: '🔔 Cymbal Comparisons',
-    hardware: '⚙️ Hardware Comparisons',
-    snares: '🔵 Snare Drum Comparisons',
-  };
-
-  const categoryOrder = ['drums', 'cymbals', 'hardware', 'snares'];
-
-  // Update SEO
   useEffect(() => {
     updateGearComparisonMeta(null);
-  }, []);
-  
-  // Show loading state while module is loading (fix for #541)
-  if (loadState.isLoading) {
-    return (
-      <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-        <View style={styles.detailContent}>
-          <TouchableOpacity
-            onPress={onBack}
-            style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
-            accessibilityRole="button"
-            accessibilityLabel="Go back"
-          >
-            <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
-          </TouchableOpacity>
-          <Text style={[styles.bandPageTitle, { color: theme.text }]}>⚖️ Gear Comparisons</Text>
-          <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
-            Compare top drum brands and gear for metal drumming. Expert analysis, specs, pricing, and pro endorsements.
-          </Text>
-          <View style={styles.centeredLayout2}>
-            <Text style={styles.emojiText1}>⏳</Text>
-            <Text style={{ color: theme.secondaryText }}>Loading comparisons...</Text>
-          </View>
-        </View>
-      </ScrollView>
-    );
-  }
+    return clearGearComparisonSchema;
+  }, [data]);
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
-        <TouchableOpacity
-          onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
-          accessibilityRole="button"
-          accessibilityLabel="Go back"
-        >
-          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back</Text>
+      <View style={[styles.detailContent, styles.directoryPage]}>
+        <TouchableOpacity onPress={onBack} style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]} accessibilityRole="button">
+          <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Home</Text>
         </TouchableOpacity>
-
-        <Text style={[styles.bandPageTitle, { color: theme.text }]}>⚖️ Gear Comparisons</Text>
-        <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText, marginBottom: 24 }]}>
-          Compare top drum brands and gear for metal drumming. Expert analysis, specs, pricing, and pro endorsements.
+        <Text style={[styles.bandPageTitle, { color: theme.text }]} accessibilityRole="header">Gear comparisons</Text>
+        <Text style={[styles.bandPageSubtitle, { color: theme.secondaryText }]}>
+          Compare specs, price ranges and player choices for metal drum kits, cymbals, snares and pedals.
         </Text>
-
-        {categoryOrder.map(category => {
-          const comparisons = comparisonsByCategory[category] || [];
-          if (comparisons.length === 0) return null;
-
-          return (
-            <View key={category} style={styles.mb8}>
-              <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>
-                {categoryLabels[category]}
-              </Text>
-              <View style={{ 
-                flexDirection: 'row', 
-                flexWrap: 'wrap', 
-                gap: 16,
-                justifyContent: isMobile ? 'center' : 'flex-start'
-              }}>
-                {comparisons.map(comparison => (
-                  <TouchableOpacity
-                    key={comparison.slug}
-                    style={{
-                      backgroundColor: theme.card,
-                      borderColor: theme.border,
-                      borderWidth: 1,
-                      borderRadius: 12,
-                      padding: 16,
-                      width: isMobile ? '100%' : 'calc(50% - 8px)',
-                      maxWidth: 400,
-                    }}
-                    onPress={() => onSelectComparison(comparison.slug)}
-                    accessibilityRole="button"
-                    accessibilityLabel={`Compare ${comparison.title}`}
-                  >
-                    <View style={[styles.flexRow, styles.mb3]}>
-                      <View style={[styles.flexRow, styles.gap2]}>
-                        <Text style={{ fontSize: 18, fontWeight: 'bold', color: theme.text }}>
-                          {comparison.items[0].brand}
-                        </Text>
-                        <Text style={{ fontSize: 16, color: theme.secondaryText }}>vs</Text>
-                        <Text style={{ fontSize: 18, fontWeight: 'bold', color: theme.text }}>
-                          {comparison.items[1].brand}
-                        </Text>
-                      </View>
-                    </View>
-                    <Text style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 8 }}>
-                      {comparison.items[0].model} vs {comparison.items[1].model}
-                    </Text>
-                    <View style={[styles.flexRow, styles.mt2]}>
-                      <Text style={{ color: theme.primary, fontWeight: '600', fontSize: 14 }}>
-                        Compare →
-                      </Text>
-                    </View>
-                  </TouchableOpacity>
-                ))}
-              </View>
-            </View>
-          );
-        })}
-
-        {/* SEO Footer */}
-        <View style={{ marginTop: 24, padding: 20, backgroundColor: theme.card, borderRadius: 12, borderColor: theme.border, borderWidth: 1 }}>
-          <Text style={{ fontSize: 16, fontWeight: '600', color: theme.text, marginBottom: 8 }}>
-            🎯 Finding the Right Gear
+        {Platform.OS === 'web' && (
+          <Text href="/tools/compare" accessibilityRole="link" style={{ color: theme.artistLink, fontWeight: '700', fontSize: 16, paddingVertical: 8 }}>
+            Compare two drummers’ kits →
           </Text>
-          <Text style={[styles.textSm, styles.lineHeightSm, { color: theme.secondaryText }]}>
-            Our gear comparisons are designed to help metal drummers make informed decisions. We compare specs, pricing, durability, and most importantly—which pro metal drummers use each piece of equipment. Whether you're choosing between Tama and Pearl drums, Meinl and Zildjian cymbals, or Iron Cobra and Demon Drive pedals, we've got you covered.
-          </Text>
-        </View>
+        )}
+        {!data && <DirectoryStatus theme={theme} error={error} />}
+        {data && categories.map(([category, label]) => (
+          <View key={category} style={{ marginTop: 24 }}>
+            <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>{label}</Text>
+            <DirectoryGrid>
+              {data.getGearComparisonsByCategory(category).map(comparison => (
+                <DirectoryCard key={comparison.slug} theme={theme} title={comparison.title}
+                  href={`/compare/${comparison.slug}`} label={`Compare ${comparison.title}`}
+                  onPress={Platform.OS === 'web' ? undefined : () => onSelectComparison(comparison.slug)}
+                  description={comparison.items.map(gearModel).join(' vs ')} meta="Compare →" />
+              ))}
+            </DirectoryGrid>
+          </View>
+        ))}
       </View>
     </ScrollView>
   );
+}
+
+function gearModel(item) {
+  return item.model || item.models?.join(', ') || item.brand;
+}
+
+function clearGearComparisonSchema() {
+  if (typeof document === 'undefined') return;
+  document.querySelectorAll('script[data-schema="comparison"], script[data-schema="comparison-breadcrumb"]').forEach(node => node.remove());
 }
 
 // Gear Comparison Detail Page - Single comparison view
@@ -16418,6 +16224,7 @@ function GearComparisonPage({ comparisonSlug, theme, onBack, onSelectDrummer, dr
   useEffect(() => {
     if (loadState.comparison) {
       updateGearComparisonMeta(loadState.comparison);
+      return clearGearComparisonSchema;
     }
   }, [loadState.comparison]);
   
@@ -16472,8 +16279,12 @@ function GearComparisonPage({ comparisonSlug, theme, onBack, onSelectDrummer, dr
     );
   }
 
-  const item1 = comparison.items[0];
-  const item2 = comparison.items[1];
+  // Long-form cymbal guides store several models and annotated artist profiles.
+  const items = comparison.items.map(item => ({
+    ...item,
+    model: gearModel(item),
+    usedBy: item.usedBy.map(profile => typeof profile === 'string' ? profile : profile.name),
+  }));
 
   // Helper to find drummer by name
   const findDrummerByName = (name) => {
@@ -16482,303 +16293,147 @@ function GearComparisonPage({ comparisonSlug, theme, onBack, onSelectDrummer, dr
     return drummers.find(d => d.name.toLowerCase().replace(/\s+/g, '-') === normalized);
   };
 
-  // Render stars for rating
-  const renderRating = (rating) => {
-    const fullStars = Math.floor(rating);
-    const hasHalf = rating % 1 >= 0.5;
-    const stars = [];
-    for (let i = 0; i < fullStars; i++) stars.push('★');
-    if (hasHalf) stars.push('½');
-    return stars.join('');
-  };
+  const columns = { flexDirection: isMobile ? 'column' : 'row', gap: 14, marginBottom: 24 };
+  const panel = { flex: isMobile ? undefined : 1, backgroundColor: theme.card, borderColor: theme.border, borderWidth: 1, borderRadius: 12, padding: 18 };
+  const heading = [styles.sectionHeaderXl, { color: theme.text }];
+  const specNames = [...new Set(items.flatMap(item => Object.keys(item.specs)))];
 
   return (
     <ScrollView style={[styles.detailContainer, { backgroundColor: theme.background }]}>
-      <View style={styles.detailContent}>
-        <TouchableOpacity
-          onPress={onBack}
-          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}
-          accessibilityRole="button"
-          accessibilityLabel="Go back to comparisons"
-        >
+      <View style={[styles.detailContent, styles.directoryPage]}>
+        <TouchableOpacity onPress={onBack} accessibilityRole="button" accessibilityLabel="Go back to comparisons"
+          style={[styles.backButton, { backgroundColor: theme.card, borderColor: theme.border }]}>
           <Text style={[styles.backButtonText, { color: theme.text }]}>← Back to Comparisons</Text>
         </TouchableOpacity>
-
-        {/* Header */}
-        <View style={[styles.alignCenter, styles.mb6]}>
-          <Text style={{ fontSize: 14, color: theme.secondaryText, marginBottom: 8, textTransform: 'uppercase', letterSpacing: 1 }}>
-            Gear Comparison
-          </Text>
-          <Text style={[styles.bandPageTitle, { color: theme.text, textAlign: 'center' }]}>
-            {comparison.title}
-          </Text>
-        </View>
-
-        {/* VS Card */}
-        <View style={{ 
-          flexDirection: isMobile ? 'column' : 'row', 
-          gap: 16, 
-          marginBottom: 24,
-          alignItems: 'stretch'
-        }}>
-          {/* Item 1 */}
-          <View style={{ 
-            flex: 1, 
-            backgroundColor: theme.card, 
-            borderRadius: 12, 
-            padding: 20, 
-            borderColor: theme.primary, 
-            borderWidth: 2 
-          }}>
-            <Text style={{ fontSize: 24, fontWeight: 'bold', color: theme.text, marginBottom: 4 }}>
-              {item1.brand}
-            </Text>
-            <Text style={{ fontSize: 16, color: theme.secondaryText, marginBottom: 12 }}>
-              {item1.model}
-            </Text>
-            <View style={{ backgroundColor: theme.background, borderRadius: 8, padding: 12, marginBottom: 12 }}>
-              <Text style={{ color: theme.success, fontWeight: '600', fontSize: 18 }}>
-                {item1.priceRange}
-              </Text>
-            </View>
-            <View style={[styles.flexRow, styles.mb3]}>
-              <Text style={{ color: '#fbbf24', fontSize: 16, marginRight: 8 }}>
-                {renderRating(item1.rating)}
-              </Text>
-              <Text style={[styles.textSm, { color: theme.secondaryText }]}>
-                {item1.rating}/5
-              </Text>
-            </View>
-            <Text style={{ color: theme.secondaryText, fontSize: 13, fontStyle: 'italic' }}>
-              Best for: {item1.bestFor}
-            </Text>
-          </View>
-
-          {/* VS Badge */}
-          <View style={{ 
-            alignItems: 'center', 
-            justifyContent: 'center',
-            paddingVertical: isMobile ? 8 : 0 
-          }}>
-            <View style={{ 
-              backgroundColor: theme.primary, 
-              width: 50, 
-              height: 50, 
-              borderRadius: 25, 
-              alignItems: 'center', 
-              justifyContent: 'center' 
-            }}>
-              <Text style={{ color: theme.text, fontWeight: 'bold', fontSize: 16 }}>VS</Text>
-            </View>
-          </View>
-
-          {/* Item 2 */}
-          <View style={{ 
-            flex: 1, 
-            backgroundColor: theme.card, 
-            borderRadius: 12, 
-            padding: 20, 
-            borderColor: '#3b82f6', 
-            borderWidth: 2 
-          }}>
-            <Text style={{ fontSize: 24, fontWeight: 'bold', color: theme.text, marginBottom: 4 }}>
-              {item2.brand}
-            </Text>
-            <Text style={{ fontSize: 16, color: theme.secondaryText, marginBottom: 12 }}>
-              {item2.model}
-            </Text>
-            <View style={{ backgroundColor: theme.background, borderRadius: 8, padding: 12, marginBottom: 12 }}>
-              <Text style={{ color: theme.success, fontWeight: '600', fontSize: 18 }}>
-                {item2.priceRange}
-              </Text>
-            </View>
-            <View style={[styles.flexRow, styles.mb3]}>
-              <Text style={{ color: '#fbbf24', fontSize: 16, marginRight: 8 }}>
-                {renderRating(item2.rating)}
-              </Text>
-              <Text style={[styles.textSm, { color: theme.secondaryText }]}>
-                {item2.rating}/5
-              </Text>
-            </View>
-            <Text style={{ color: theme.secondaryText, fontSize: 13, fontStyle: 'italic' }}>
-              Best for: {item2.bestFor}
-            </Text>
-          </View>
-        </View>
-
-        {/* Pros & Cons Comparison */}
-        <View style={styles.mb6}>
-          <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>
-            ⚖️ Pros & Cons
-          </Text>
-          <View style={{ flexDirection: isMobile ? 'column' : 'row', gap: 16 }}>
-            {/* Item 1 Pros/Cons */}
-            <View style={{ flex: 1, backgroundColor: theme.card, borderRadius: 12, padding: 16, borderColor: theme.border, borderWidth: 1 }}>
-              <Text style={{ fontSize: 16, fontWeight: '600', color: theme.text, marginBottom: 12 }}>
-                {item1.brand} {item1.model}
-              </Text>
-              <Text style={{ color: colors.semantic.success, fontWeight: '600', marginBottom: 8 }}>✓ Pros</Text>
-              {item1.pros.map((pro, i) => (
-                <Text key={i} style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 4, paddingLeft: 8 }}>
-                  • {pro}
-                </Text>
-              ))}
-              <Text style={{ color: colors.semantic.error, fontWeight: '600', marginTop: 12, marginBottom: 8 }}>✗ Cons</Text>
-              {item1.cons.map((con, i) => (
-                <Text key={i} style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 4, paddingLeft: 8 }}>
-                  • {con}
-                </Text>
-              ))}
-            </View>
-            {/* Item 2 Pros/Cons */}
-            <View style={{ flex: 1, backgroundColor: theme.card, borderRadius: 12, padding: 16, borderColor: theme.border, borderWidth: 1 }}>
-              <Text style={{ fontSize: 16, fontWeight: '600', color: theme.text, marginBottom: 12 }}>
-                {item2.brand} {item2.model}
-              </Text>
-              <Text style={{ color: colors.semantic.success, fontWeight: '600', marginBottom: 8 }}>✓ Pros</Text>
-              {item2.pros.map((pro, i) => (
-                <Text key={i} style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 4, paddingLeft: 8 }}>
-                  • {pro}
-                </Text>
-              ))}
-              <Text style={{ color: colors.semantic.error, fontWeight: '600', marginTop: 12, marginBottom: 8 }}>✗ Cons</Text>
-              {item2.cons.map((con, i) => (
-                <Text key={i} style={{ color: theme.secondaryText, fontSize: 14, marginBottom: 4, paddingLeft: 8 }}>
-                  • {con}
-                </Text>
-              ))}
-            </View>
-          </View>
-        </View>
-
-        {/* Specs Comparison Table */}
-        <View style={[styles.contentCardMd, { backgroundColor: theme.card, borderColor: theme.border }]}>
-          <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>
-            📊 Specifications
-          </Text>
-          <View style={{ borderTopWidth: 1, borderColor: theme.border }}>
-            <View style={{ flexDirection: 'row', backgroundColor: theme.background, paddingVertical: 12, paddingHorizontal: 8 }}>
-              <Text style={{ flex: 1, fontWeight: '600', color: theme.text, fontSize: 14 }}>Feature</Text>
-              <Text style={{ flex: 1, fontWeight: '600', color: theme.primary, fontSize: 14, textAlign: 'center' }}>{item1.brand}</Text>
-              <Text style={styles.flexOne2}>{item2.brand}</Text>
-            </View>
-            {Object.keys(item1.specs).map((key, i) => (
-              <View key={key} style={{ 
-                flexDirection: 'row', 
-                paddingVertical: 12, 
-                paddingHorizontal: 8,
-                borderTopWidth: 1,
-                borderColor: theme.border,
-                backgroundColor: i % 2 === 0 ? 'transparent' : theme.background
-              }}>
-                <Text style={{ flex: 1, color: theme.secondaryText, fontSize: 14, textTransform: 'capitalize' }}>
-                  {key.replace(/([A-Z])/g, ' $1').trim()}
-                </Text>
-                <Text style={{ flex: 1, color: theme.text, fontSize: 14, textAlign: 'center' }}>
-                  {item1.specs[key]}
-                </Text>
-                <Text style={{ flex: 1, color: theme.text, fontSize: 14, textAlign: 'center' }}>
-                  {item2.specs[key] || '-'}
+        <Text style={[styles.bandPageTitle, { color: theme.text, marginBottom: 18 }]} accessibilityRole="header">
+          {comparison.title}
+        </Text>
+        <View style={[columns, { gap: isMobile ? 8 : 14 }]}>
+          {items.map((item, index) => (
+            <Fragment key={item.brand}>
+              {index === 1 && <Text style={{ alignSelf: 'center', color: theme.secondaryText, fontWeight: '700' }}>VS</Text>}
+              <View style={panel}>
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+                  <Text style={{ fontSize: 21, fontWeight: '700', color: theme.text }}>{item.brand}</Text>
+                  <Text style={{ color: theme.artistGenre, fontWeight: '600' }} accessibilityLabel={`Editorial score ${item.rating} out of 5`}>
+                    ★ {item.rating}/5
+                  </Text>
+                </View>
+                <Text style={{ color: theme.secondaryText, fontSize: 15, marginTop: 4 }}>{item.model}</Text>
+                <Text style={{ color: theme.text, fontSize: 18, fontWeight: '700', marginVertical: 12 }}>{item.priceRange}</Text>
+                <Text style={{ color: theme.secondaryText, fontSize: 15, lineHeight: 21 }}>
+                  <Text style={{ color: theme.text, fontWeight: '600' }}>Best for </Text>{item.bestFor}
                 </Text>
               </View>
+            </Fragment>
+          ))}
+        </View>
+
+        <Text style={heading}>Pros &amp; Cons</Text>
+        <View style={columns}>
+          {items.map(item => (
+            <View key={item.brand} style={panel}>
+              <Text style={{ fontSize: 17, fontWeight: '700', color: theme.text }}>{item.brand} {item.model}</Text>
+              {[['pros', '✓ Pros'], ['cons', '✗ Cons']].map(([key, label]) => (
+                <View key={key} style={{ gap: 6, marginTop: 14 }}>
+                  <Text style={{ color: theme.text, fontWeight: '700' }}>{label}</Text>
+                  {item[key].map(line => (
+                    <Text key={line} style={{ color: theme.secondaryText, fontSize: 15, lineHeight: 21 }}>• {line}</Text>
+                  ))}
+                </View>
+              ))}
+            </View>
+          ))}
+        </View>
+
+        <Text style={heading}>Specifications</Text>
+        <View style={[panel, { flex: undefined, marginBottom: 24 }]}>
+          <View style={{ flexDirection: 'row', gap: 12, paddingBottom: 12 }}>
+            {!isMobile && <Text style={{ flex: 1, color: theme.text, fontWeight: '600' }}>Feature</Text>}
+            {items.map(item => (
+              <Text key={item.brand} style={{ flex: 1, fontWeight: '700', color: theme.text }}>{item.brand}</Text>
             ))}
           </View>
+          {specNames.map(key => (
+            <View key={key} style={{ flexDirection: isMobile ? 'column' : 'row', gap: 12, paddingVertical: 14, borderTopWidth: 1, borderColor: theme.border }}>
+              <Text style={{ flex: isMobile ? undefined : 1, color: theme.secondaryText, textTransform: 'capitalize' }}>
+                {key.replace(/([A-Z])/g, ' $1').trim()}
+              </Text>
+              <View style={{ flexDirection: 'row', gap: 12, flex: isMobile ? undefined : 2 }}>
+                {items.map(item => (
+                  <Text key={item.brand} style={{ flex: 1, color: theme.text, lineHeight: 21 }}>{item.specs[key] || '—'}</Text>
+                ))}
+              </View>
+            </View>
+          ))}
         </View>
 
         {/* Head-to-Head Comparison */}
         <View style={[styles.contentCardMd, { backgroundColor: theme.card, borderColor: theme.border }]}>
           <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>
-            🎯 Head-to-Head
+            Head-to-head
           </Text>
           {Object.entries(comparison.comparison).map(([key, value]) => (
             <View key={key} style={styles.mb4}>
-              <Text style={{ color: theme.text, fontWeight: '600', fontSize: 15, marginBottom: 6, textTransform: 'capitalize' }}>
-                {key === 'forMetal' ? '🤘 For Metal' : `${key.charAt(0).toUpperCase() + key.slice(1)}`}
+              <Text style={{ color: theme.text, fontWeight: '600', fontSize: 15, marginBottom: 6 }}>
+                {value.title || (key === 'forMetal' ? 'For metal' : key.charAt(0).toUpperCase() + key.slice(1))}
               </Text>
-              <Text style={[styles.textSm, styles.lineHeightSm, { color: theme.secondaryText }]}>
-                {value}
-              </Text>
+              {typeof value === 'string' ? (
+                <Text style={[styles.textSm, styles.lineHeightSm, { color: theme.secondaryText }]}>{value}</Text>
+              ) : value.breakdown ? value.breakdown.map(row => (
+                <View key={row.genre} style={styles.mb3}>
+                  <Text style={{ color: theme.text, fontWeight: '600' }}>{row.genre}</Text>
+                  <Text style={{ color: theme.secondaryText }}>Zildjian {row.zildjian} · Sabian {row.sabian}</Text>
+                  <Text style={{ color: theme.secondaryText, lineHeight: 21 }}>{row.notes}</Text>
+                </View>
+              )) : (
+                [value.zildjian, value.sabian, value.verdict].map((line, i) => (
+                  <Text key={i} style={{ color: theme.secondaryText, lineHeight: 21, marginBottom: 6 }}>{line}</Text>
+                ))
+              )}
             </View>
           ))}
         </View>
 
-        {/* Pro Endorsements */}
-        <View style={styles.mb6}>
-          <Text style={[styles.sectionHeaderXl, { color: theme.text }]}>
-            🎸 Pro Endorsements
-          </Text>
-          <View style={{ flexDirection: isMobile ? 'column' : 'row', gap: 16 }}>
-            {/* Item 1 Users */}
-            <View style={{ flex: 1, backgroundColor: theme.card, borderRadius: 12, padding: 16, borderColor: theme.primary, borderWidth: 2 }}>
-              <Text style={{ fontSize: 16, fontWeight: '600', color: theme.text, marginBottom: 12 }}>
-                {item1.brand} Users
-              </Text>
-              <View style={[styles.flexRowWrap, styles.gap2]}>
-                {item1.usedBy.map((name, i) => {
-                  const drummer = findDrummerByName(name);
-                  return (
-                    <TouchableOpacity
-                      key={i}
-                      style={{
-                        backgroundColor: drummer ? theme.primary : theme.background,
-                        paddingHorizontal: 12,
-                        paddingVertical: 6,
-                        borderRadius: 16,
-                      }}
-                      onPress={() => drummer && onSelectDrummer(drummer.id)}
-                      disabled={!drummer}
-                    >
-                      <Text style={{ color: drummer ? theme.text : theme.text, fontSize: 13 }}>
-                        {name}
-                      </Text>
-                    </TouchableOpacity>
-                  );
-                })}
-              </View>
+        {items.some(item => item.usedBy.length > 0) && (
+          <>
+            <Text style={heading}>Pro endorsements</Text>
+            <View style={columns}>
+              {items.filter(item => item.usedBy.length).map(item => (
+                <View key={item.brand} style={panel}>
+                  <Text style={{ color: theme.text, fontWeight: '700', fontSize: 16, marginBottom: 10 }}>{item.brand} users</Text>
+                  <View style={[styles.flexRowWrap, styles.gap2]}>
+                    {item.usedBy.map(name => {
+                      const drummer = findDrummerByName(name);
+                      return (
+                        <TouchableOpacity key={name} onPress={() => drummer && onSelectDrummer(drummer.id)}
+                          accessibilityRole={drummer ? 'button' : undefined} disabled={!drummer}
+                          style={{ padding: 12, borderRadius: 8, backgroundColor: theme.background }}>
+                          <Text style={{ color: drummer ? theme.artistLink : theme.secondaryText, fontWeight: '600' }}>{name}</Text>
+                        </TouchableOpacity>
+                      );
+                    })}
+                  </View>
+                </View>
+              ))}
             </View>
-            {/* Item 2 Users */}
-            <View style={{ flex: 1, backgroundColor: theme.card, borderRadius: 12, padding: 16, borderColor: '#3b82f6', borderWidth: 2 }}>
-              <Text style={{ fontSize: 16, fontWeight: '600', color: theme.text, marginBottom: 12 }}>
-                {item2.brand} Users
-              </Text>
-              <View style={[styles.flexRowWrap, styles.gap2]}>
-                {item2.usedBy.map((name, i) => {
-                  const drummer = findDrummerByName(name);
-                  return (
-                    <TouchableOpacity
-                      key={i}
-                      style={{
-                        backgroundColor: drummer ? '#3b82f6' : theme.background,
-                        paddingHorizontal: 12,
-                        paddingVertical: 6,
-                        borderRadius: 16,
-                      }}
-                      onPress={() => drummer && onSelectDrummer(drummer.id)}
-                      disabled={!drummer}
-                    >
-                      <Text style={{ color: drummer ? theme.text : theme.text, fontSize: 13 }}>
-                        {name}
-                      </Text>
-                    </TouchableOpacity>
-                  );
-                })}
-              </View>
-            </View>
-          </View>
-        </View>
+          </>
+        )}
 
         {/* Verdict */}
         <View style={{ 
           marginBottom: 24, 
-          backgroundColor: theme.primary, 
+          backgroundColor: theme.card,
+          borderColor: theme.border,
+          borderWidth: 1,
           borderRadius: 12, 
           padding: 20 
         }}>
           <Text style={{ fontSize: 20, fontWeight: 'bold', color: theme.text, marginBottom: 12 }}>
-            🏆 The Verdict
+            {comparison.verdict.title || 'The verdict'}
           </Text>
           <Text style={{ color: theme.text, fontSize: 16, lineHeight: 24 }}>
-            {comparison.verdict}
+            {comparison.verdict.content || comparison.verdict}
           </Text>
         </View>
 
@@ -20865,7 +20520,7 @@ function getBudgetTierFromURL() {
   if (Platform.OS !== 'web' || typeof window === 'undefined') return null;
   const params = new URLSearchParams(window.location.search);
   const tier = params.get('tier');
-  return tier && BUDGET_TIERS[tier] ? tier : null;
+  return Object.hasOwn(BUDGET_TIERS, tier) ? tier : null;
 }
 
 // Update URL for budget tier filter
@@ -22161,12 +21816,12 @@ function updateGearComparisonMeta(comparison) {
         {
           "@type": "Brand",
           "name": item1.brand,
-          "description": `${item1.brand} ${item1.model} - ${item1.bestFor}`
+          "description": `${item1.brand} ${gearModel(item1)} - ${item1.bestFor}`
         },
         {
           "@type": "Brand",
           "name": item2.brand,
-          "description": `${item2.brand} ${item2.model} - ${item2.bestFor}`
+          "description": `${item2.brand} ${gearModel(item2)} - ${item2.bestFor}`
         }
       ],
       "mainEntity": {
@@ -22178,14 +21833,8 @@ function updateGearComparisonMeta(comparison) {
             "position": 1,
             "item": {
               "@type": "Product",
-              "name": `${item1.brand} ${item1.model}`,
+              "name": `${item1.brand} ${gearModel(item1)}`,
               "brand": { "@type": "Brand", "name": item1.brand },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": item1.rating,
-                "bestRating": 5,
-                "worstRating": 1
-              },
               "description": item1.pros.join('. ')
             }
           },
@@ -22194,14 +21843,8 @@ function updateGearComparisonMeta(comparison) {
             "position": 2,
             "item": {
               "@type": "Product",
-              "name": `${item2.brand} ${item2.model}`,
+              "name": `${item2.brand} ${gearModel(item2)}`,
               "brand": { "@type": "Brand", "name": item2.brand },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": item2.rating,
-                "bestRating": 5,
-                "worstRating": 1
-              },
               "description": item2.pros.join('. ')
             }
           }
@@ -22252,28 +21895,7 @@ function updateGearComparisonMeta(comparison) {
     breadcrumbScript.textContent = JSON.stringify(breadcrumbSchema);
 
   } else {
-    // Index page
-    const title = 'Gear Comparisons - Tama vs Pearl, Meinl vs Zildjian & More | MetalForge';
-    const description = 'Compare top drum brands and gear for metal drumming. Tama vs Pearl, Meinl vs Zildjian, and more. Expert analysis, specs, and pro drummer endorsements.';
-    document.title = title;
-    setMeta('description', description);
-    setMeta('og:title', title, true);
-    setMeta('og:description', description, true);
-    setMeta('og:type', 'website', true);
-    setMeta('og:url', 'https://metalforge.io/compare', true);
-    setMeta('twitter:card', 'summary_large_image');
-    setMeta('twitter:title', title);
-    setMeta('twitter:description', description);
-
-    // Canonical URL for index
-    let canonicalLink = document.querySelector('link[rel="canonical"]');
-    if (!canonicalLink) {
-      canonicalLink = document.createElement('link');
-      canonicalLink.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonicalLink);
-    }
-    canonicalLink.setAttribute('href', 'https://metalforge.io/compare');
-
+    const description = document.querySelector('meta[name="description"]')?.content;
     // CollectionPage schema for index
     let ldScript = document.querySelector('script[data-schema="comparison"]');
     if (!ldScript) {
@@ -25278,7 +24900,7 @@ function AppContent() {
   
   // Gear Comparison Tool Page state (Issue #721) - /tools/compare
   const [showGearComparisonTool, setShowGearComparisonTool] = useState(() =>
-    isGearComparisonToolPage() && !isGearComparisonPage());
+    isGearComparisonToolPage() && !isGearComparisonPage() && !isGearComparisonsIndexPage());
   
   // Tools Hub Page state (Issue #729) - /tools
   const [showToolsHub, setShowToolsHub] = useState(() => isToolsHubPage());
@@ -26382,6 +26004,7 @@ function AppContent() {
         setSelectedGear(null);
       } else if (isGearComparisonsIndexPage()) {
         // Gear comparisons index page (Issue #345)
+        setShowGearComparisonTool(false);
         setShowGearComparisonsIndex(true);
         setShowGearComparison(false);
         setGearComparisonSlug(null);
@@ -29929,7 +29552,7 @@ setShowList(false);
         <Suspense fallback={<PageLoadingSkeleton theme={theme} />}>
           <LazyDrummerEndorsementPage
             theme={theme}
-            drummer={drummer}
+            drummer={drummer && { ...drummer, slug: endorsementDrummerSlug }}
             onBack={() => {
               setShowEndorsementPage(false);
               setEndorsementDrummerSlug(null);
@@ -31644,28 +31267,6 @@ setShowList(false);
         />
       );
     }
-    // Gear Comparison Page (Issue #345)
-    if (showGearComparison && gearComparisonSlug) {
-      return (
-        <GearComparisonPage
-          comparisonSlug={gearComparisonSlug}
-          theme={theme}
-          onBack={handleBackFromGearComparison}
-          onSelectDrummer={handleSelectDrummer}
-          drummers={drummers}
-        />
-      );
-    }
-    // Gear Comparisons Index Page (Issue #345)
-    if (showGearComparisonsIndex) {
-      return (
-        <GearComparisonsIndexPage
-          theme={theme}
-          onBack={handleBackFromGearComparison}
-          onSelectComparison={handleNavigateToGearComparison}
-        />
-      );
-    }
     // Technique Drummers Landing Page (Issue #992) - /technique/<slug>/drummers
     // Live URL guard prevents a stale flag from shadowing other pages after SPA nav.
     if (showTechniqueDrummers && isTechniqueDrummersPage()) {
@@ -31810,6 +31411,7 @@ setShowList(false);
     <View style={[styles.container, { backgroundColor: theme.background }]}>
       {!selectedDrummer && !showCompare && !showQuiz && !showPrivacy && !showQuotes && !selectedGear && !showBpmTap && !showBpmRange && !showBirthdayCalendar && !showBandDetail && !showGearFinder && !showBioPage && !showGearIndex && !showGearCategory && !showGearComparison && !showGearComparisonsIndex && !showSpotlights && !showGenrePage && !showGenresList && !showKitBuilder && !showTechniquesIndex && !showTechniqueDetail && !showDrummerVsIndex && !showDrummerVsDetail &&
         !showBeginnerGuide && !showBattlePage && !showToolsHub && !showGearComparisonTool && !showGearSearch && !showGearBrand && !showNameGenerator &&
+        !showGearByBudget && !showGearCards && !showDrummerEvolution && !showGearPriceHistory && !showEndorsementPage && !showEndorsementNews &&
         !showTierList && !showSetupBuilder && !showKitQuiz && !showGuessTheKit && !showTimelinePage &&
         (Platform.OS !== 'web' || typeof window === 'undefined' || !/^\/(bands|lists|articles|songs|studies|brands|stats|news|gear-news|drummer)(?:\/|$)/.test(window.location.pathname)) &&
         <SEOHead drummers={drummers} filters={filters} />}
@@ -35615,95 +35217,12 @@ const styles = StyleSheet.create({
   },
   // ==========================================
   // GEAR BY BUDGET PAGE STYLES
-  // ==========================================
-  budgetPageTitle: {
-    fontSize: 32,
-    fontWeight: 'bold',
-    marginBottom: 8,
-    marginTop: 16,
-  },
-  budgetPageSubtitle: {
-    fontSize: 16,
-    lineHeight: 24,
-    marginBottom: 24,
-  },
-  budgetTierButtons: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    gap: 12,
-    marginBottom: 16,
-  },
-  budgetTierButtonsMobile: {
-    flexDirection: 'column',
-    gap: 10,
-  },
-  budgetTierButton: {
-    flex: 1,
-    minWidth: 140,
-    padding: 16,
-    borderRadius: 12,
-    borderWidth: 2,
-    alignItems: 'center',
-  },
-  budgetTierButtonEmoji: {
-    fontSize: 28,
-    marginBottom: 8,
-  },
-  budgetTierButtonLabel: {
-    fontSize: 16,
-    fontWeight: '700',
-    marginBottom: 4,
-  },
-  budgetTierButtonRange: {
-    fontSize: 13,
-    marginBottom: 4,
-  },
-  budgetTierButtonCount: {
-    fontSize: 12,
-  },
-  clearBudgetFilter: {
-    padding: 12,
-    borderRadius: 8,
-    borderWidth: 1,
-    alignItems: 'center',
-    marginBottom: 24,
-  },
-  clearBudgetFilterText: {
-    fontSize: 14,
-    fontWeight: '500',
-  },
-  budgetTierSection: {
-    marginBottom: 32,
-  },
-  budgetTierHeader: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'baseline',
-    marginBottom: 8,
-  },
-  budgetTierSectionTitle: {
-    fontSize: 24,
-    fontWeight: '700',
-  },
-  budgetTierSectionRange: {
-    fontSize: 14,
-  },
-  budgetTierDescription: {
-    fontSize: 14,
-    marginBottom: 16,
-    lineHeight: 20,
-  },
   budgetDrummerGrid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
     gap: 16,
   },
-  budgetDrummerGridMobile: {
-    flexDirection: 'column',
-    gap: 12,
-  },
   budgetDrummerCard: {
-    width: '48%',
     padding: 16,
     borderRadius: 12,
     borderWidth: 1,
@@ -35741,14 +35260,6 @@ const styles = StyleSheet.create({
   },
   budgetDrummerPriceUsd: {
     fontSize: 12,
-  },
-  noBudgetDrummers: {
-    padding: 40,
-    alignItems: 'center',
-  },
-  noBudgetDrummersText: {
-    fontSize: 16,
-    textAlign: 'center',
   },
   // ==========================================
   // BIRTHDAY CALENDAR PAGE STYLES (Issue #343)

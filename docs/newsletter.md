@@ -52,7 +52,8 @@ for a one-hour rate limit; raw IP addresses are not stored or sent to Telegram.
 
 The hourly `/api/newsletter/run` job is protected with `CRON_SECRET`. It collects
 RSS once per UTC day and retries source failures. Blabbermouth, Metal Injection
-and Loudwire are filtered separately for drums and guitar. Guitar World adds\nmetal-specific guitar coverage. The collector stores
+and Loudwire are filtered separately for drums and guitar. Guitar World adds
+metal-specific guitar coverage. The collector stores
 headlines and links, not full articles. Drafts require at least three matching
 stories and select at most two per source, six total. Limited RSS history means
 collection should run throughout the month; it cannot reconstruct a whole month
@@ -78,7 +79,9 @@ on the shared Resend account separate.
 
 1. Reuse the owner's existing Supabase **Wyper** project (`krjrzftflrzskeqqpbiu`).
    Tables live in the private `metalforge_newsletter` schema. Production uses
-   `metalforge_newsletter_app`, granted only usage and table CRUD in that schema. The tools migration also gives this runtime role\n   narrow access to polls and shared rankings in `metalforge_tools`.
+   `metalforge_newsletter_app`, granted only usage and table CRUD in that schema.
+   The tools migration also gives this runtime role
+   narrow access to polls and shared rankings in `metalforge_tools`.
    Set `DATABASE_URL` to its transaction-pooler connection (port 6543), and
    `DATABASE_CA_CERT` to Supabase's published PEM CA certificate. The `pg` driver
    verifies TLS and uses unnamed queries with at most two connections per instance.
@@ -86,7 +89,8 @@ on the shared Resend account separate.
    `anon`/`authenticated`. Keep preview deployments on a separate database with
    sending disabled. Apply migrations with an administrative connection; the
    runtime role deliberately cannot create tables or access Wyper's public tables.
-2. Use an administrative connection for migration, then the restricted role\n   for normal commands. Skip the import unless restoring legacy drum subscriptions.
+2. Use an administrative connection for migration, then the restricted role
+   for normal commands. Skip the import unless restoring legacy drum subscriptions.
 
    ```bash
    node scripts/newsletter/manage.mjs migrate

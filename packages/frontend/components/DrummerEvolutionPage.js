@@ -7,6 +7,7 @@
  * Initial launch: Lars Ulrich, Joey Jordison, Dave Lombardo
  */
 
+import { setPageCanonical } from '../utils/pageCanonical';
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import {
   View,
@@ -698,6 +699,7 @@ export function DrummerEvolutionPage({
   
   useEffect(() => {
     if (drummerData) {
+      if (Platform.OS === 'web') setPageCanonical(`/drummers/${drummerSlug}/evolution`);
       updateEvolutionMeta(drummerData);
       
       if (Platform.OS === 'web' && typeof document !== 'undefined') {

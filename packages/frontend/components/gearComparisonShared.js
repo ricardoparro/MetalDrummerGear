@@ -225,7 +225,8 @@ export function updateGearComparisonToolMeta(drummer1 = null, drummer2 = null) {
   } else {
     title = 'Gear Comparison Tool - Side-by-Side Drummer Setup Battles | MetalForge';
     description = 'Compare any two metal drummers\' complete gear setups side-by-side. Drums, cymbals, hardware, and more. Find out who has the ultimate kit!';
-    url = 'https://metalforge.io/tools/compare';
+    url = typeof window !== 'undefined' && /^\/compare\/?$/.test(window.location.pathname)
+      ? 'https://metalforge.io/compare' : 'https://metalforge.io/tools/compare';
     image = 'https://metalforge.io/og-image.png';
   }
 

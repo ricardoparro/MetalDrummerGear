@@ -13,6 +13,10 @@ for (const width of [390,1280]) {
     for (const [route,pattern] of [
       ['/beginner-guide',/beginner/i],
       ['/lists',/ranking|lists/i],
+      ['/gear-by-budget',/Lars Ulrich/],
+      ['/compare/zildjian-vs-sabian',/Metal-Specific Performance/],
+      ['/drummers/lars-ulrich/endorsements',/Tama/],
+      ['/gear/drums',/Tama/],
       ['/bands',/metallica/i],
       ['/brands/tama',/Tama/],
       ['/genre/thrash',/Lars Ulrich/],
@@ -22,8 +26,17 @@ for (const width of [390,1280]) {
       await page.goto(route+'?ci_test=true',{waitUntil:'domcontentloaded'});
       await expect(page.locator('body')).toContainText(pattern);
       await expect(page.locator('body')).not.toContainText(/(?:December|January|February|March|April|May|June|July|August|September|October|November) undefined|Genre Not Found|Brand Not Found/);
+      if (route === '/gear-by-budget') {
+        await page.getByLabel('Search by drummer or band').fill('Metallica');
+        await expect(page.getByText('Lars Ulrich', {exact:true})).toBeVisible();
+        await page.getByRole('button', {name:'Up to $6,000'}).click();
+        await expect(page.getByText('Lars Ulrich', {exact:true})).toHaveCount(0);
+        await page.getByRole('button', {name:'All kits'}).click();
+        await expect(page.getByText('Lars Ulrich', {exact:true})).toBeVisible();
+      }
       if (route.startsWith('/battles/')) {
-        await expect(page.getByRole('button',{name:'Vote for Lars Ulrich'})).toBeVisible();
+        // A returning voter sees results instead of the two buttons.
+        await expect(page.getByText('Lars Ulrich', {exact:true})).toBeVisible();
       }
       await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://metalforge.io'+route);
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

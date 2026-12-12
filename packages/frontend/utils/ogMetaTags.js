@@ -327,7 +327,7 @@ export function updateBudgetGearMeta() {
   updateOgMeta({
     title: 'Gear by Budget - Find Drum Kits in Your Price Range | MetalForge',
     description: 'Find professional drum setups that fit your budget. Browse gear from entry level to premium, used by legendary metal drummers.',
-    url: '/budget',
+    url: '/gear-by-budget',
     keywords: 'budget drum gear, affordable drum kits, drum gear price range, metal drummer budget',
   });
 }

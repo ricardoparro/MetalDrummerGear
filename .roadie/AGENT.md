@@ -44,7 +44,8 @@ year links, search, mobile layout and canonical before opening the PR.
 Read the evidence and independently verify the exact model and manufacturer URL.
 Alongside the required rig, implement only the approved entry in `lib/guitar/catalog.js`. Match its fields, set dateModified to the revision date in YYYY-MM-DD format,
 include original technical commentary and an actionable original practice drill.
-Do not infer recording equipment or stage use from an endorsement. No invented
+Do not infer recording equipment or stage use from an endorsement.
+A music video only documents an appearance, never the audio recording chain. No invented
 specs, copied tabs or new URL families. The hub, comparison, sitemap and profile
 HTML derive from that catalog. Preserve existing slugs. If evidence fails, hold.
 For a new artist, check `lib/guitar/portraits.js` for a prepared photo first.

@@ -67,6 +67,10 @@ export function proposal(slug, answer, past, today, lane = 'guitar') {
   const { year, context, source } = answer;
   if (!Number.isInteger(year) || year < 1900 || year > Number(today.slice(0,4)) ||
       !['Studio','Live','Interview'].includes(context)) throw Error('Invalid rig date or context');
+  // An appearance on camera does not document the audio recording chain.
+  if (context === 'Studio' && /\b(music video|video shoot|promo video|video clip)\b/i.test(
+    [answer.summary, answer.evidence, answer.change].join(' ')))
+    return { skip: 'Separate video appearance from studio evidence and verify recording use.' };
   const url = new URL(field(source, 500));
   if (url.protocol !== 'https:' || !url.hostname.includes('.') || url.username || url.password)
     throw Error('Invalid source');

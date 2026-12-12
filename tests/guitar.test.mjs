@@ -309,6 +309,8 @@ test('editor only files well-formed dated evidence once', () => {
   const summary = 'Tour gear for this song with extended detail '.repeat(5).trim();
   const extended = review({...answer,summary});
   assert.ok(extended.title.length < 130 && extended.body.includes(summary));
+  assert.ok(review({...answer,context:'Studio',evidence:'Used for the music video'}).skip);
+  assert.ok(review({...answer,context:'Interview',evidence:'Borrowed for a video shoot'}).title);
   assert.ok(review(answer,[issue]).skip);
   assert.ok(review({skip:'No evidence found'}).skip);
   for (const bad of [{year:2031},{context:'Rumor'},{source:'javascript:alert(1)'},{checked:''},{change:'<script>test'},{evidence:null}])

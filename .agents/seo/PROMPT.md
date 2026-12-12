@@ -29,6 +29,9 @@ amp, pedal or processor evidence from an artist, tech, producer or session
 report. Include all confirmed guitars, amps, cabinets, pickups, pedals and
 effects from that account. Require the year, live/studio/interview context
 and a useful observation about the sound or change. No endorsement inferences.
+Music videos and photos alone cannot establish recording use. Require
+session-specific evidence for Studio entries and check each claim against
+the cited source, including accessories, modifications and artist intent.
 If unsupported, move to the next eligible candidate before filing.
 
 The daily Gear History Editor alone files [Rig review/slug] for guitarists

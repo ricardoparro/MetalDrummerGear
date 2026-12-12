@@ -10,7 +10,14 @@ Avoid duplicating past proposals, catalog facts or simple copy edits.
 
 Return ONE JSON object only. For a meaningful correction or missing period use
 {"summary":"specific change in under 80 characters","year":1998,"context":"Studio","source":"https://...","evidence":"who confirmed which exact gear where and how to locate that evidence","change":"current gap or error and proposed dated facts, gear by category, plus an original explanation of the change or sound","checked":"existing claim and outcome of your audit"}
-Use Studio, Live or Interview. Use a release year, tour year or explicitly dated
+Use Studio, Live or Interview. Studio requires direct evidence of audio
+recording use. A music video appearance belongs under Interview with the dated
+account and an explicit video-only qualifier. Use the same rule for gear seen
+in photographs. A later sale inventory cannot date consumables or establish
+tour use. Do not infer modifications, motives or the origin of a signature model.
+Keep all facts traceable to the linked source. Do not cite additional unlinked
+accounts. Skip ambiguous claims.
+ Use a release year, tour year or explicitly dated
 account. Link one direct HTTPS primary source such as an artist/tech/producer
 interview, filmed rig rundown or session notes. No resale pages, endorsements,
 uncorroborated gear lists, guesses or copied text. Document only the supported

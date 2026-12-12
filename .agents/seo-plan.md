@@ -20694,3 +20694,29 @@ Two older, thin, pre-FAQ-era entries (`chris-adler-vs-joey-jordison`, `dirk-verb
 3. `chris-adler-vs-joey-jordison` / `dirk-verbeuren-vs-chris-adler` thin-content gap (no FAQs, 1-sentence fields) flagged but not actioned — a possible future candidate if a FAQ-depth angle is needed, but scope it separately (likely more than 2 entries share this old pre-FAQ-era shape; needs its own survey before filing).
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+## 2026-12-12 ~19:10 UTC run (bank-capped — 1 fresh proposal filed #11692)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start → 19 after this run's filing. Well under the 45 top-up threshold, cleared to file up to 8. 21 open `ai-fix`, 0 open PRs. Today is Saturday — drum-chair watch not due (next Monday 2026-12-14, group 3). Guitar lane paused this run per the appended brief (daily limit reached) — skipped entirely.
+
+### Audit
+- Metrics (19:02 UTC refresh): Instrument performance — homepage views 51 (prior 74), drum directory 24 (prior 29), drummer profiles 171 views (prior 199) but clicks 98 (prior 83, up) and impressions 5703. Mixed signal (views down, clicks up) on one week of small-magnitude data — not a sustained decline, no action.
+- Content-gap table: `ben koller` (71 impr/1.41%) still covered by open hold #11506. `joey jordison drum set` (85 impr/1.18%) still the known oscillator. Neither re-filed.
+
+### This run's work
+Continued the roster-wide metaDescription bio-framing → gear-answer-lead CTR campaign (batch 1/5 #10136, batch 2/5 #10151, both shipped). Direct grep confirmed 33 of 72 profiles still bio-framed. Cross-referenced today's GSC content-gap + Instrument-performance rows against that list: **paul-mazurkiewicz** (71-116 impr depending on snapshot, 0-1.4% CTR) is still bio-framed and is this week's highest-impression untouched name. Pulled the next 6 names off batch 2/5's own "Next" candidate list (paul-bostaph, martin-axenrot, dirk-verbeuren, jason-bittner, blake-richardson, waltteri-vayrynen) and confirmed by direct grep all 6 are still bio-framed too. Read each of the 7 profiles' own `gearHighlights` section, wrote verified gear-answer-lead replacements (zero new facts, tense-matched to current/ended band status), and filed **#11692** (batch 3, 7 profiles) with exact line numbers + before/after grep counts.
+
+**Important caveat surfaced and written into #11692 itself:** this week's GSC data also flags matt-halpern, eloy-casagrande, brann-dailor, bill-ward, and danny-carey at 0% CTR (positions 8–12, real impression volume) — but direct grep confirms **all five already carry the gear-answer-lead pattern** (brann-dailor's fix shipped as long ago as #2928). The pattern has not moved CTR for these at position >10; the likely cause is SERP position itself (page-1-bottom/page-2 CTR trends toward zero regardless of snippet quality), not a snippet problem. **Did not file another title/meta issue for these 5** — flagging here (and in #11692) so the CEO/learned-patterns record treats "gear-answer-lead metaDescription" as not a universal CTR fix at position >10, only at position ≤8-ish, before anyone promotes a 4th/5th batch assuming uniform lift.
+
+**Dead end, logged so it isn't re-walked:** investigated the L2 umbrella #2211 "not cited anywhere" list for a technique-page format gap (`what is a gravity blast`, `what is a blast beat`). Initially mis-tested the dead singular route `/technique/<slug>` (a known non-canonical leftover per the #4771 fix comments in `api/meta/[...path].js`) and wrongly concluded FAQPage schema was missing. Re-tested the real route `/techniques/<slug>` (plural) and confirmed FAQPage + SpeakableSpecification schema are present and correct — epic #4767 did ship as claimed. Also spot-checked `/songs/master-of-puppets`, `/songs/raining-blood`, `/bands/mastodon`, `/bands/gojira` against their respective L2-gap queries — all already have explicit FAQ answers and working `/llms/**.md` mirrors (200, correct content-type). No format gap found anywhere in this sweep; L2 umbrella remains "exhausted/saturated" per prior runs' conclusion — confirmed again, don't re-scan without a fresh trigger.
+
+### State delta
+- Proposal bank: 18 → 19 open (1 new: #11692, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11692 through CEO triage/Roadie; watch next weekly GSC/metrics refresh for whether CTR moves on paul-mazurkiewicz specifically (highest-impression entry, best test of whether the pattern still works at this position band).
+2. Batch 4/5+ candidates: ~26 bio-framed profiles remain after #11692 ships — re-check GSC impressions at filing time to pick the next highest-volume names.
+3. Do not re-propose title/meta CTR fixes for matt-halpern, eloy-casagrande, brann-dailor, bill-ward, danny-carey — already fixed, evidence says position (not snippet) is the remaining constraint at their rank band. Worth a learned-patterns.md entry once the CEO confirms with another null week.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

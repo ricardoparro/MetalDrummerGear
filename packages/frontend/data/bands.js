@@ -1883,7 +1883,7 @@ export const bands = {
     genres: ["horror-punk", "heavy-metal"],
     status: "active",
     metaTitle: "Murderdolls - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore the Murderdolls, the horror punk project co-founded by Slipknot's Joey Jordison.",
+    metaDescription: "Joey Jordison co-founded the Murderdolls, the horror punk project outside his Slipknot drumming — explore the band's history.",
     summary: "Murderdolls, formed in 2002 in Hollywood, California, is a horror punk project co-founded by Wednesday 13 and Slipknot's Joey Jordison.",
     keywords: ["murderdolls", "joey jordison", "wednesday 13", "horror punk", "drummer gear"],
     formerMembers: [
@@ -1929,7 +1929,7 @@ export const bands = {
     genres: ["progressive-metal"],
     status: "hiatus",
     metaTitle: "Sons of Apollo - Mike Portnoy Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Mike Portnoy's drumming with progressive metal supergroup Sons of Apollo.",
+    metaDescription: "Mike Portnoy is Sons of Apollo's drummer, the progressive metal supergroup — explore his drumming gear and career.",
     summary: "Sons of Apollo, formed in 2017, is a progressive metal supergroup featuring Dream Theater co-founder Mike Portnoy alongside members of Journey, Mr. Big, and Guns N' Roses.",
     keywords: ["sons of apollo", "mike portnoy", "progressive metal", "supergroup", "drummer gear"],
     formerMembers: [
@@ -1971,7 +1971,7 @@ export const bands = {
     genres: ["death-metal", "thrash-metal"],
     status: "active",
     metaTitle: "Vader - Daray Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Daray's extreme drumming with Polish death metal band Vader.",
+    metaDescription: "Daray is Vader's drummer, the Polish death metal band known for his extreme drumming — explore his gear and style.",
     summary: "Vader, formed in 1983 in Olsztyn, Poland, is one of the longest-running and most influential death metal bands in Europe.",
     keywords: ["vader", "daray", "death metal", "polish metal", "drummer gear"],
     members: [
@@ -2042,7 +2042,7 @@ export const bands = {
     genres: ["progressive-rock", "jazz-fusion"],
     status: "active",
     metaTitle: "Volto! - Danny Carey Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Danny Carey's jazz-fusion drumming with instrumental progressive rock trio Volto!.",
+    metaDescription: "Danny Carey is Volto!'s drummer, the instrumental progressive rock trio — explore his jazz-fusion gear and style.",
     summary: "Volto!, formed in Los Angeles in the early 2000s, is an instrumental progressive rock/jazz-fusion project featuring Tool drummer Danny Carey.",
     keywords: ["volto", "danny carey", "progressive rock", "jazz fusion", "instrumental rock", "drummer gear"],
     members: [
@@ -2081,7 +2081,7 @@ export const bands = {
     genres: ["blackened-death-metal", "death-metal"],
     status: "active",
     metaTitle: "Behemoth - Inferno Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Inferno's extreme drumming with Polish blackened death metal band Behemoth.",
+    metaDescription: "Inferno is Behemoth's drummer, the Polish blackened death metal band — explore his extreme-metal gear and style.",
     summary: "Behemoth, formed in 1991, evolved from black metal to become a leading blackened death metal band.",
     keywords: ["behemoth", "inferno", "nergal", "blackened death metal", "polish metal", "drummer gear"],
     members: [
@@ -2157,7 +2157,7 @@ export const bands = {
     genres: ["melodic-death-metal", "viking-metal"],
     status: "active",
     metaTitle: "Amon Amarth - Jocke Wallgren Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Amon Amarth's Viking metal drumming legacy from Niko Kaukinen to current drummer Jocke Wallgren.",
+    metaDescription: "Jocke Wallgren is Amon Amarth's current drummer, following Niko Kaukinen — explore the band's Viking metal drumming history.",
     summary: "Amon Amarth, formed in 1992 in Tumba, Sweden, is one of the most successful melodic death metal bands, known for Viking-themed lyrics and driving double-bass grooves.",
     keywords: ["amon amarth", "jocke wallgren", "viking metal", "melodic death metal", "swedish metal", "drummer gear"],
     members: [
@@ -2222,7 +2222,7 @@ export const bands = {
     genres: ["power-metal", "progressive-metal"],
     status: "active",
     metaTitle: "Angra - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Brazilian power metal band Angra's drummer lineage from Ricardo Confessori to current drummer Bruno Valverde.",
+    metaDescription: "Bruno Valverde is Angra's current drummer, following Ricardo Confessori — explore the Brazilian power metal band's drumming history.",
     summary: "Angra, formed in 1991 in São Paulo, is Brazil's leading power/progressive metal band, blending neoclassical melodies with Brazilian rhythmic influences.",
     keywords: ["angra", "bruno valverde", "aquiles priester", "power metal", "brazilian metal", "drummer gear"],
     members: [
@@ -2286,7 +2286,7 @@ export const bands = {
     genres: ["melodic-death-metal"],
     status: "active",
     metaTitle: "Arch Enemy - Daniel Erlandsson Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Arch Enemy's melodic death metal drumming legacy with longtime drummer Daniel Erlandsson.",
+    metaDescription: "Daniel Erlandsson is Arch Enemy's longtime drummer — explore his melodic death metal drumming gear and style.",
     summary: "Arch Enemy, formed in 1995 in Halmstad, Sweden, is a leading melodic death metal band known for its dual-guitar attack and Daniel Erlandsson's precise, powerful drumming.",
     keywords: ["arch enemy", "daniel erlandsson", "melodic death metal", "swedish metal", "drummer gear"],
     members: [
@@ -2348,7 +2348,7 @@ export const bands = {
     genres: ["melodic-death-metal", "death-metal"],
     status: "hiatus",
     metaTitle: "At the Gates - Adrian Erlandsson Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore At the Gates' influential melodic death metal drumming with founding drummer Adrian Erlandsson.",
+    metaDescription: "Adrian Erlandsson is At the Gates' founding drummer — explore his influential melodic death metal gear and style.",
     summary: "At the Gates, formed in 1990 in Gothenburg, Sweden, pioneered the melodic death metal sound that defined the Gothenburg scene, most famously on 1995's Slaughter of the Soul.",
     keywords: ["at the gates", "adrian erlandsson", "melodic death metal", "gothenburg sound", "swedish metal", "drummer gear"],
     members: [
@@ -2402,7 +2402,7 @@ export const bands = {
     genres: ["metalcore", "christian-metal"],
     status: "active",
     metaTitle: "August Burns Red - Matt Greiner Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore August Burns Red's technical metalcore drumming with founding drummer Matt Greiner.",
+    metaDescription: "Matt Greiner is August Burns Red's founding drummer — explore his technical metalcore drumming gear and style.",
     summary: "August Burns Red, formed in 2003 in Manheim, Pennsylvania, is a Grammy-nominated metalcore band known for founding drummer Matt Greiner's technical, dynamic playing.",
     keywords: ["august burns red", "matt greiner", "metalcore", "christian metal", "drummer gear"],
     members: [
@@ -2457,7 +2457,7 @@ export const bands = {
     genres: ["progressive-metal", "technical-death-metal", "metalcore"],
     status: "active",
     metaTitle: "Between the Buried and Me - Blake Richardson Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Between the Buried and Me's progressive metal drumming with longtime drummer Blake Richardson.",
+    metaDescription: "Blake Richardson is Between the Buried and Me's longtime drummer — explore his progressive metal gear and style.",
     summary: "Between the Buried and Me, formed in 2000 in Raleigh, North Carolina, is a genre-defying progressive metal band known for Blake Richardson's jazz-influenced technical drumming.",
     keywords: ["between the buried and me", "blake richardson", "progressive metal", "technical death metal", "btbam", "drummer gear"],
     members: [
@@ -2525,7 +2525,7 @@ export const bands = {
     genres: ["technical-death-metal", "progressive-metal"],
     status: "active",
     metaTitle: "Entheos - Navene Koperweis Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Entheos's technical death metal drumming with founding drummer Navene Koperweis.",
+    metaDescription: "Navene Koperweis is Entheos's founding drummer — explore his technical death metal drumming gear and style.",
     summary: "Entheos, formed in 2015 in Santa Cruz, California, is an American progressive/technical death metal band founded by drummer Navene Koperweis and vocalist Chaney Crabb.",
     keywords: ["entheos", "navene koperweis", "chaney crabb", "technical death metal", "progressive metal", "drummer gear"],
     members: [
@@ -2576,7 +2576,7 @@ export const bands = {
     genres: ["industrial-metal", "groove-metal"],
     status: "active",
     metaTitle: "Fear Factory - Raymond Herrera Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Fear Factory's industrial metal drumming legacy, from founding drummer Raymond Herrera's stop-go technique to the band's current lineup.",
+    metaDescription: "Raymond Herrera was Fear Factory's founding drummer, known for his stop-go technique — explore the band's drumming history.",
     summary: "Fear Factory, formed in Los Angeles in 1990, pioneered a mechanically precise industrial metal sound built around Raymond Herrera's innovative 'stop-go' double bass drumming.",
     keywords: ["fear factory", "raymond herrera", "mike heller", "industrial metal", "groove metal", "drummer gear"],
     members: [
@@ -2639,7 +2639,7 @@ export const bands = {
     genres: ["alternative-metal", "hard-rock", "post-grunge"],
     status: "active",
     metaTitle: "Godsmack - Shannon Larkin Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Godsmack's drumming legacy, from founding drummer Tommy Stewart to longtime drummer Shannon Larkin's two-decade run.",
+    metaDescription: "Shannon Larkin was Godsmack's drummer for two decades, following founding drummer Tommy Stewart — explore the band's drumming history.",
     summary: "Godsmack, formed in 1995 in Lawrence, Massachusetts, is an alternative metal band fronted by Sully Erna, whose sound was defined for two decades by drummer Shannon Larkin's hard-hitting groove.",
     keywords: ["godsmack", "shannon larkin", "tommy stewart", "sully erna", "alternative metal", "drummer gear"],
     members: [
@@ -2700,7 +2700,7 @@ export const bands = {
     genres: ["death-metal"],
     status: "hiatus",
     metaTitle: "Hate Eternal - Derek Roddy Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Hate Eternal's death metal drumming legacy, from founding drummer Tim Yeung through Derek Roddy, Jade Simonetto, and beyond.",
+    metaDescription: "Hate Eternal's drummers have included founding member Tim Yeung, Derek Roddy, and Jade Simonetto — explore the band's full drumming history.",
     summary: "Hate Eternal, formed in 1997 in St. Petersburg, Florida, by guitarist/vocalist Erik Rutan (ex-Morbid Angel), is a death metal band known for its relentless blast-beat drumming across a series of technically demanding drummers.",
     keywords: ["hate eternal", "derek roddy", "erik rutan", "tim yeung", "death metal", "drummer gear"],
     members: [
@@ -2759,7 +2759,7 @@ export const bands = {
     genres: ["heavy-metal", "nwobhm"],
     status: "active",
     metaTitle: "Iron Maiden - Nicko McBrain Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Iron Maiden's drumming legacy, from Clive Burr's classic-era fills to Nicko McBrain's four-decade tenure and 2025 touring successor Simon Dawson.",
+    metaDescription: "Simon Dawson is Iron Maiden's touring drummer, following Nicko McBrain's four-decade tenure and Clive Burr's classic era — explore the band's drumming history.",
     summary: "Iron Maiden, formed in Leyton, East London in 1975 by bassist Steve Harris, became one of the most influential heavy metal bands in history, pairing multi-guitar harmonies with a series of celebrated drummers headlined by Nicko McBrain's four-decade tenure.",
     keywords: ["iron maiden", "nicko mcbrain", "clive burr", "simon dawson", "heavy metal", "nwobhm", "drummer gear"],
     members: [
@@ -2831,7 +2831,7 @@ export const bands = {
     genres: ["heavy-metal", "speed-metal"],
     status: "active",
     metaTitle: "Judas Priest - Scott Travis Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Judas Priest's drumming lineage, from founding-era drummers John Hinch and Les Binks to Scott Travis's three-decade-plus tenure since Painkiller.",
+    metaDescription: "Scott Travis is Judas Priest's drummer since Painkiller, following founding-era drummers John Hinch and Les Binks — explore the band's drumming history.",
     summary: "Judas Priest, formed in Birmingham, England in 1969, is a pioneering heavy metal band whose twin-guitar attack and leather-and-studs image helped define the genre, cycling through five drummers before Scott Travis anchored the band from 1989 onward.",
     keywords: ["judas priest", "scott travis", "dave holland", "les binks", "heavy metal", "speed metal", "drummer gear"],
     members: [

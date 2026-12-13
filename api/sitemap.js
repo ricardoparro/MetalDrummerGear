@@ -801,11 +801,15 @@ export function buildSitemapXml() {
     ...REFERENCE_PAGE_ORDER.map(slug => ({ loc: `/drumsticks/${slug}`, priority: '0.85', changefreq: 'monthly' })),
     // Issue #4138: /drumsticks/signature/<drummer> pages (only drummers with a
     // confirmed stick mapping in DRUMMER_STICKS).
-    ...Object.keys(DRUMMER_STICKS).map(slug => ({ loc: `/drumsticks/signature/${slug}`, priority: '0.8', changefreq: 'monthly' })),
+    // Issue #11696: removed from sitemap — 29 pages, 5 months, 0 indexed, 0 GSC
+    // presence (.agents/seo/indexation-snapshot.md, gsc-watch-snapshot.md). Routes,
+    // components and data file are untouched; only de-listed from indexing requests.
     // Issue #4139: /drumsticks/brands hub + per-brand pages, and the
     // /drumsticks/best-for-metal buying guide.
     { loc: '/drumsticks/brands', priority: '0.85', changefreq: 'monthly' },
-    ...DRUMSTICK_BRANDS.map(brand => ({ loc: `/drumsticks/brands/${brand.slug}`, priority: '0.8', changefreq: 'monthly' })),
+    // Issue #11696: removed from sitemap — per-brand pages, 5 months, 0 indexed, 0
+    // GSC presence (9 brands at audit time, now 10 incl. a later addition; same
+    // template, same rationale as the signature-page removal above).
     { loc: '/drumsticks/best-for-metal', priority: '0.9', changefreq: 'monthly' },
     // Issue #4305: /cymbals pillar page + types/alloys/sizes-weights reference pages.
     { loc: '/cymbals', priority: '0.9', changefreq: 'weekly' },

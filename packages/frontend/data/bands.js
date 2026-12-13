@@ -14,7 +14,7 @@ export const bands = {
     genres: ["thrash-metal", "heavy-metal"],
     status: "active",
     metaTitle: "Metallica - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Metallica drumming legacy with Lars Ulrich.",
+    metaDescription: "Lars Ulrich is Metallica's drummer — explore his drumming legacy with the band.",
     summary: "Metallica, formed in 1981 in Los Angeles, is one of the most influential thrash metal bands.",
     keywords: ["metallica", "lars ulrich", "thrash metal", "metal drums", "drummer gear"],
     members: [
@@ -194,7 +194,7 @@ export const bands = {
     genres: ["progressive-death-metal", "groove-metal", "technical-metal"],
     status: "active",
     metaTitle: "Gojira - Mario Duplantier Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Gojira's powerhouse drummer Mario Duplantier and his complete gear setup.",
+    metaDescription: "Mario Duplantier is Gojira's powerhouse drummer — explore his complete gear setup.",
     summary: "Gojira is a French progressive/technical death metal band formed in 1996 in Bayonne by brothers Joe and Mario Duplantier. Originally named Godzilla, they changed to Gojira in 2001. Known for their environmentally-conscious lyrics, crushing grooves, and technical precision, Gojira has become one of the most influential metal bands of the 21st century. Albums like 'From Mars to Sirius' and 'Magma' have earned Grammy nominations and critical acclaim worldwide.",
     keywords: ["gojira", "mario duplantier", "joe duplantier", "progressive death metal", "french metal", "drummer gear", "flying whales", "environmental metal"],
     members: [
@@ -324,7 +324,7 @@ export const bands = {
     genres: ["thrash-metal", "speed-metal"],
     status: "disbanded",
     metaTitle: "Slayer - Dave Lombardo Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Slayer's legendary drummer Dave Lombardo and his iconic gear.",
+    metaDescription: "Dave Lombardo is Slayer's legendary drummer — explore his iconic gear.",
     summary: "Slayer, formed in 1981, defined extreme thrash metal with aggressive drumming.",
     keywords: ["slayer", "dave lombardo", "thrash metal", "double bass", "drummer gear"],
     formerMembers: [
@@ -459,7 +459,7 @@ export const bands = {
     genres: ["progressive-metal", "progressive-rock"],
     status: "active",
     metaTitle: "Dream Theater - Mike Portnoy Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Mike Portnoy's legendary progressive metal drumming with Dream Theater.",
+    metaDescription: "Mike Portnoy is Dream Theater's legendary drummer — explore his progressive metal drumming.",
     summary: "Dream Theater, formed in 1985, defined progressive metal with virtuosic musicianship.",
     keywords: ["dream theater", "mike portnoy", "progressive metal", "technical drumming", "drummer gear"],
     members: [
@@ -645,7 +645,7 @@ export const bands = {
     genres: ["nu-metal", "alternative-metal"],
     status: "active",
     metaTitle: "Korn - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Korn's drummer history from David Silveria to Ray Luzier.",
+    metaDescription: "Ray Luzier is Korn's drummer, following David Silveria — explore the band's drummer history.",
     summary: "Korn, formed in 1993 in Bakersfield, California, is credited with pioneering the nu-metal genre.",
     keywords: ["korn", "ray luzier", "david silveria", "nu metal", "drummer gear"],
     members: [
@@ -782,7 +782,7 @@ export const bands = {
     genres: ["alternative-metal", "nu-metal", "shoegaze"],
     status: "active",
     metaTitle: "Deftones - Abe Cunningham Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Abe Cunningham's dynamic drumming with Deftones.",
+    metaDescription: "Abe Cunningham is Deftones' drummer — explore his dynamic drumming.",
     summary: "Deftones, formed in 1988 in Sacramento, blend heavy music with atmospheric, shoegaze textures.",
     keywords: ["deftones", "abe cunningham", "alternative metal", "shoegaze", "drummer gear"],
     members: [
@@ -916,7 +916,7 @@ export const bands = {
     genres: ["nu-metal", "rap-metal"],
     status: "active",
     metaTitle: "Limp Bizkit - John Otto Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore John Otto's hip-hop influenced drumming with Limp Bizkit.",
+    metaDescription: "John Otto is Limp Bizkit's drummer — explore his hip-hop influenced drumming.",
     summary: "Limp Bizkit, formed in 1994, fused rap and metal to become one of the biggest nu-metal bands.",
     keywords: ["limp bizkit", "john otto", "nu metal", "rap metal", "drummer gear"],
     members: [
@@ -1077,7 +1077,7 @@ export const bands = {
     genres: ["technical-death-metal", "brutal-death-metal"],
     status: "active",
     metaTitle: "Nile - George Kollias Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore George Kollias's extreme drumming with Nile.",
+    metaDescription: "George Kollias is Nile's drummer — explore his extreme drumming.",
     summary: "Nile, formed in 1993, combines technical death metal with ancient Egyptian themes.",
     keywords: ["nile", "george kollias", "technical death metal", "egyptian metal", "drummer gear"],
     members: [
@@ -1136,7 +1136,7 @@ export const bands = {
     genres: ["death-metal"],
     status: "active",
     metaTitle: "Cannibal Corpse - Paul Mazurkiewicz Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Paul Mazurkiewicz's brutal drumming with Cannibal Corpse.",
+    metaDescription: "Paul Mazurkiewicz is Cannibal Corpse's drummer — explore his brutal drumming.",
     summary: "Cannibal Corpse, formed in 1988, is one of the best-selling and most influential death metal bands.",
     keywords: ["cannibal corpse", "paul mazurkiewicz", "death metal", "brutal death metal", "drummer gear"],
     members: [
@@ -1198,7 +1198,7 @@ export const bands = {
     genres: ["thrash-metal"],
     status: "active",
     metaTitle: "Megadeth - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Megadeth's drumming legacy with Nick Menza and Dirk Verbeuren.",
+    metaDescription: "Dirk Verbeuren is Megadeth's drummer, following Nick Menza — explore the band's drumming legacy.",
     summary: "Megadeth, formed in 1983 in Los Angeles by Dave Mustaine, is one of the 'Big Four' of thrash metal alongside Metallica, Slayer, and Anthrax.",
     keywords: ["megadeth", "nick menza", "dirk verbeuren", "thrash metal", "big four", "drummer gear"],
     members: [
@@ -1347,7 +1347,7 @@ export const bands = {
     genres: ["groove-metal", "metalcore"],
     status: "active",
     metaTitle: "Lamb of God - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Lamb of God's drumming legacy with founding drummer Chris Adler and successor Art Cruz.",
+    metaDescription: "Art Cruz is Lamb of God's drummer, succeeding founding drummer Chris Adler — explore the band's drumming legacy.",
     summary: "Lamb of God, formed in 1994 in Richmond, Virginia, is one of the most influential groove metal bands of the 21st century.",
     keywords: ["lamb of god", "chris adler", "art cruz", "groove metal", "metalcore", "drummer gear"],
     members: [
@@ -1468,7 +1468,7 @@ export const bands = {
     genres: ["progressive-metal", "djent"],
     status: "active",
     metaTitle: "Periphery - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Periphery's drumming legacy from founding drummer Travis Orbin to Matt Halpern.",
+    metaDescription: "Matt Halpern is Periphery's drummer, following founding drummer Travis Orbin — explore the band's drumming legacy.",
     summary: "Periphery, formed in 2005 in the Washington D.C. area, helped pioneer the djent movement within progressive metal.",
     keywords: ["periphery", "travis orbin", "matt halpern", "djent", "progressive metal", "drummer gear"],
     members: [
@@ -1584,7 +1584,7 @@ export const bands = {
     genres: ["progressive-metal", "djent"],
     status: "active",
     metaTitle: "Animals as Leaders - Drummer History & Gear | MetalForge",
-    metaDescription: "Explore Animals as Leaders' drumming legacy with Navene Koperweis and Matt Garstka.",
+    metaDescription: "Matt Garstka is Animals as Leaders' drummer, following Navene Koperweis — explore the band's drumming legacy.",
     summary: "Animals as Leaders, formed in 2007 in Washington D.C. by guitarist Tosin Abasi, is a leading instrumental progressive metal act known for its complex, technical compositions.",
     keywords: ["animals as leaders", "navene koperweis", "matt garstka", "djent", "progressive metal", "instrumental metal", "drummer gear"],
     members: [
@@ -1640,7 +1640,7 @@ export const bands = {
     genres: ["progressive-metal", "sludge-metal"],
     status: "active",
     metaTitle: "Mastodon - Brann Dailor Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Brann Dailor's dynamic drumming and vocals with Mastodon.",
+    metaDescription: "Brann Dailor is Mastodon's drummer and vocalist — explore his dynamic drumming and vocals.",
     summary: "Mastodon, formed in 2000 in Atlanta, Georgia, blends sludge metal heaviness with progressive rock complexity.",
     keywords: ["mastodon", "brann dailor", "progressive metal", "sludge metal", "drummer gear"],
     members: [
@@ -1693,7 +1693,7 @@ export const bands = {
     genres: ["thrash-metal", "groove-metal"],
     status: "active",
     metaTitle: "Cavalera Conspiracy - Igor Cavalera Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Igor Cavalera's drumming with Cavalera Conspiracy, reuniting the Cavalera brothers after Sepultura.",
+    metaDescription: "Igor Cavalera is Cavalera Conspiracy's drummer, reuniting the Cavalera brothers after Sepultura.",
     summary: "Cavalera Conspiracy, formed in 2007, reunited brothers Max and Igor Cavalera after their departures from Sepultura.",
     keywords: ["cavalera conspiracy", "igor cavalera", "max cavalera", "thrash metal", "groove metal", "drummer gear"],
     members: [
@@ -1740,7 +1740,7 @@ export const bands = {
     genres: ["technical-death-metal", "progressive-metal"],
     status: "active",
     metaTitle: "Cynic - Sean Reinert Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Sean Reinert's jazz-influenced technical drumming with Cynic.",
+    metaDescription: "Sean Reinert was Cynic's drummer — explore his jazz-influenced technical drumming.",
     summary: "Cynic, formed in 1987 in Miami, Florida, fused technical death metal with jazz fusion, most notably on their 1993 landmark album Focus.",
     keywords: ["cynic", "sean reinert", "technical death metal", "progressive metal", "jazz fusion metal", "drummer gear"],
     members: [
@@ -1789,7 +1789,7 @@ export const bands = {
     genres: ["groove-metal"],
     status: "disbanded",
     metaTitle: "Damageplan - Vinnie Paul Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Vinnie Paul's drumming with Damageplan, formed with brother Dimebag Darrell after Pantera.",
+    metaDescription: "Vinnie Paul was Damageplan's drummer, formed with brother Dimebag Darrell after Pantera.",
     summary: "Damageplan, formed in 2003 by brothers Vinnie Paul and Dimebag Darrell Abbott after Pantera's breakup, disbanded following Dimebag's murder onstage in 2004.",
     keywords: ["damageplan", "vinnie paul", "dimebag darrell", "groove metal", "drummer gear"],
     formerMembers: [
@@ -1829,7 +1829,7 @@ export const bands = {
     genres: ["groove-metal", "southern-metal"],
     status: "hiatus",
     metaTitle: "Hellyeah - Vinnie Paul Drummer Profile & Gear | MetalForge",
-    metaDescription: "Explore Vinnie Paul's groove metal drumming with Hellyeah, his final full-time band.",
+    metaDescription: "Vinnie Paul was Hellyeah's drummer in his final full-time band — explore his groove metal drumming.",
     summary: "Hellyeah, formed in 2006, was a groove metal supergroup featuring Pantera's Vinnie Paul on drums until his death in 2018.",
     keywords: ["hellyeah", "vinnie paul", "groove metal", "southern metal", "drummer gear"],
     members: [

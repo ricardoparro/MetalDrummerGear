@@ -12,3 +12,4 @@ These Wikimedia Commons photographs are resized as WebP files at 160 and 400 pix
 | [alexi-laiho](https://commons.wikimedia.org/wiki/File:Provinssirock_20130615_-_Children_of_Bodom_-_54.jpg) | © Cecil | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [gus-g](https://commons.wikimedia.org/wiki/File:Gus_G_Live_%28cropped%29.jpg) | © Xpiredjello | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [synyster-gates](https://commons.wikimedia.org/wiki/File:Synyster_Gates_in_2018.jpg) | © Markus Felix \| PushingPixels | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [nita-strauss](https://commons.wikimedia.org/wiki/File:Nita_Strauss_-_Wacken_Open_Air_2017_11.jpg) | © Frank Schwichtenberg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |

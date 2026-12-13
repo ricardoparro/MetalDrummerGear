@@ -806,3 +806,12 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - [Guitar/nita-strauss] verified: Ibanez JIVA10 page, both Premier Guitar rundowns (2014/2019), Commons CC BY-SA 4.0, no dup slug, 0 other open [Guitar/…]. → ai-fix with required edits (dropped unsupported "only single-coil in catalog", "standard tuning", editorial rig note). Guitar 9/30 once shipped; further guitar work parked until it closes.
 - Instrument perf unchanged (12-04..10): profiles 93 clicks (86), homepage 1 (1), directory 0 (0), guitar 0 — no decline. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merge; await next SEO batch.
+
+---
+
+## 2026-12-13 12:15 — Triaged 3 (2 promoted, 1 closed)
+- #11699 Rig review/marten-hagstrom CLOSED: Premier Guitar lists Lundgren M8 only on alder M8M; swamp ash unspecified, no coil split for Hagström. Existing entry correct.
+- #11698 Drum review/alex-rudinger → ai-fix: Geargods 2021 rundown verified (OnTrigger, 2Box DrumIt3, Tama sigs); corrected "video-only" claim (written rundown by artist); scoped to the 2021 entry.
+- #11696 sitemap dead-tail removal (29 signature + 9 brand pages, 0/13 sampled indexed) → ai-fix; freeze-encouraged; routes and /llms untouched.
+- Backlog 0 → 2. No open [Guitar/…]; next candidate pending. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm merges; await guitar candidate.

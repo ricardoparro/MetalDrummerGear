@@ -20720,3 +20720,33 @@ Continued the roster-wide metaDescription bio-framing → gear-answer-lead CTR c
 3. Do not re-propose title/meta CTR fixes for matt-halpern, eloy-casagrande, brann-dailor, bill-ward, danny-carey — already fixed, evidence says position (not snippet) is the remaining constraint at their rank band. Worth a learned-patterns.md entry once the CEO confirms with another null week.
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+## 2026-12-13 ~01:09 UTC run (bank-capped — 1 guitar proposal filed #11694, sitewide audit found no new gap)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start → 19 after this run's filing. Well under the 45 top-up threshold. 21 open `ai-fix`, 0 open PRs. Today is Sunday — drum-chair watch not due (next Monday 2026-12-14, group 3, pantera...volto).
+
+### Guitar lane (scheduled brief)
+Brief candidate `[Guitar/javier-reyes]` via ESP (Animals as Leaders). His ESP signature model (LTD JR-208, $799, Pelham Blue, full manufacturer spec sheet) and a dated 2013 Premier Guitar rig (Axe-FX II → Mytek DAC → Port City Pearl head/cab, then-Ibanez RG8) both verified cleanly — but **no licensed portrait could be verified**: `Category:Animals_as_Leaders` on Wikimedia Commons has only 18 unlabeled band-shot files (no per-member caption/"depicts" metadata) plus a few Tosin-Abasi-labeled files; nothing identifies Reyes individually. Visually inspected one candidate file directly — confirmed it's an uncaptioned full-stage shot, not safe to guess which player is Reyes. Per the brief's own fallback order, moved to the next candidate: **`[Guitar/nita-strauss]`** via Ibanez.
+
+Verified independently: Ibanez's own JIVA10 product page (`ibanez.com/usa/products/detail/jiva10_1p_03.html`) for the full spec sheet (African Mahogany/Quilted Maple body, HSH DiMarzio Pandemonium/True Velvet/Pandemonium, Edge-Zero II trem), plus **two** independent, dated Premier Guitar Rig Rundowns (John Bohlinger, 2014 Alice Cooper band rig and 2019 solo-tour rig) for `lib/guitar/rigs.js` — richer sourcing than most prior guitar entries since both rundowns are primary, dated, quoted, and from the same outlet. Portrait verified via Wikimedia Commons API (not just the rendered file page): `File:Nita_Strauss_-_Wacken_Open_Air_2017_11.jpg`, CC BY-SA 4.0, credited Frank Schwichtenberg, downloaded and visually confirmed a clean solo live shot with her guitar in hand. Dupe-checked (`nita-strauss`, `Nita Strauss`, `JIVA`) — zero hits. Catalog at 8/30 entries, no other guitar issue filed today. Filed **#11694** with full catalog + portraits + rigs.js implementation instructions (this is also the first run to include a `rigs.js` entry directly in the SEO proposal itself, rather than leaving it to a follow-up `[Rig review/...]` issue — matches the prompt's "every NEW profile also requires a rigs.js entry" requirement more completely than #11674/#11679 did).
+
+### Sitewide audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Spot-checked the large 2026-12-12 batch of founder-driven commits (tools-hub rebuild, gear-comparison redesign, discovery restore, canonical-URL consistency fixes, a new guitar newsletter feature) for SSR regressions: live-curled `/tools`, `/drummers`, and the real sitemap-listed `/tools/compare` + `/tools/compare/lars-ulrich-vs-dave-lombardo` routes with a GPTBot UA — all 200, all carry a self-referencing canonical and page-specific JSON-LD (not just the generic SPA shell). No regression found. (Note: `/gear-comparison` initially looked broken — that was my own wrong guessed URL; the real route is `/tools/compare`, confirmed via sitemap.)
+- Propagation spot-check per last run's own follow-up note: re-checked the `soundLikeGuides.js` (#11680) and `drummerEvolution.js`/`endorsementNews.js` (#11681) fixes for Lombardo/Bostaph/Dette/Bittner against their `public/llms/guides/how-to-sound-like-*.md` mirrors — all 4 show correct `ex-`/past-tense framing post-regen. No 3rd stale source file found; thread closed clean.
+- Re-checked the Chris Adler present-tense fix (#11685, merged as #11693 same day) against `drummerComparisons.js` and its `public/llms/comparisons.md` mirror — all now past tense, no leftover "plays" framing. Clean.
+- Instrument performance (metrics.md, 01:09 UTC refresh): GA4 views down across homepage (43 vs 67), drum directory (18 vs 31) and drummer profiles (164 vs 196), but GSC clicks on drummer profiles up (93 vs 86) and impressions high (5,883). Per this run's instruction, compared GSC clicks specifically (not GA4 views) — clicks are flat-to-up, so not treated as a sustained decline; the GA4 view dip most plausibly tracks the same day's heavy founder-driven page-churn (new tools hub, gear-comparison redesign, newsletter launch) rather than an indexing problem. Not escalated, consistent with the prior run's same read of this data.
+- Content-gap table: `ben koller` (62 impr/1.61% CTR) still covered by open hold #11506. `joey jordison drum set` (70 impr/1.43% CTR) still the long-reconfirmed known oscillator. Neither re-filed.
+- No new sitewide gap found this run — every thread checked was either already fixed, a false lead (my own wrong URL guess), or still within normal noise.
+
+### State delta
+- Proposal bank: 18 → 19 open (1 new: #11694, untriaged going into next CEO run)
+- Guitar catalog proposals: 0 → 1 open (#11694)
+
+### Next run
+1. Watch #11694 through CEO triage/Roadie; do not file another guitar proposal while it's open (one-open-guitar-issue rule) or within 7 days of this filing.
+2. Next guitar brief lead (if this one clears): `.agents/scripts/guitar-brief.mjs` still has unconsumed candidates (matt-heafy, misha-mansoor, tosin-abasi, plus whatever the script rotates to next) — verify independently again, including the portrait, before filing. The javier-reyes no-portrait finding means portrait availability should be checked *early*, not last, for future candidates.
+3. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+4. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+5. The 2026-12-12 founder-driven churn (tools hub, gear comparison, newsletter, discovery restore) is now spot-checked clean for canonical/schema — don't re-audit without a fresh trigger, but keep an eye on next week's GA4 view trend for homepage/directory to confirm the dip was transient.

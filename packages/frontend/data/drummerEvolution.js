@@ -21808,6 +21808,56 @@ export const DRUMMER_EVOLUTION = {
       },
 
       {
+        id: 'alex-rudinger-2021-whitechapel-playthrough',
+        era: 'Whitechapel "Lost Boy" Drum-Through — Video-Only Rig',
+        years: '2021',
+        startYear: 2021,
+        endYear: 2021,
+        description: 'Rüdinger gave Gear Gods an in-depth rundown of his rig for a Sept 17, 2021 drum-through playthrough of Whitechapel\'s "Lost Boy," the lead single off "Kin." This is the first locatable, dated source documenting his sticks and electronics, which this profile had previously listed as undocumented. It is video-only — not confirmed as the gear used to actually track "Kin" in the studio — and shows a Tama STAR Maple kit, ACD Darwin \'FTW\' pedals, and a 1st Chair Glide Rider throne, all distinct from the Tama Starclassic Performer B/B, Speed Cobra, and Ergo-Rider rig verified on Tama\'s own current artist page.',
+        albums: [],
+        tours: [],
+        evidence: [
+          { label: 'Gear Gods · Alex Rüdinger drum-through rig rundown (Whitechapel "Lost Boy," Sept 2021)', url: 'https://geargods.net/playthrough/watch-alex-rudinger-drum-through-whitechapels-new-single-lost-boy/' },
+        ],
+        image: null,
+
+        gear: {
+          drums: {
+            item: 'Tama STAR Maple (Smoky Black)',
+            details: '10"-20" diameter-by-depth shell pack',
+            notes: 'Per Rüdinger\'s own rig rundown published by Gear Gods, Sept 17 2021, tied to his drum-through playthrough of Whitechapel\'s "Lost Boy." Video-only; distinct from the Tama Starclassic Performer B/B documented as his current kit.',
+            change: CHANGE_TYPES.SWITCH,
+          },
+          hardware: {
+            item: 'ACD Darwin \'FTW\' Bass Drum Pedals with Pearl Quad Beaters',
+            details: '1st Chair Glide Rider "Cloth Top" throne top on a Roc-N-Soc Standard Base',
+            notes: 'Same source. Distinct from the Tama Speed Cobra pedals and 1st Chair Ergo-Rider throne documented on Tama\'s current artist page.',
+            change: CHANGE_TYPES.SWITCH,
+          },
+          sticks: {
+            item: 'Tama Signature Alex Rüdinger Drumsticks',
+            details: 'Named in the rig rundown; no wood/tip/diameter spec published in the source',
+            notes: 'First documented stick model for this profile — previously listed as undocumented.',
+            change: CHANGE_TYPES.NEW,
+          },
+          electronics: {
+            item: 'OnTrigger Alex Rüdinger Signature Triggers (pedal-mounted) + 2Box DrumIt3',
+            details: 'Signature triggers mounted on the bass drum pedals, feeding a 2Box DrumIt3 electronic drum module',
+            notes: 'First documented electronics for this profile — previously listed as undocumented. Names the DrumIt3 specifically, not the DrumIt Five some secondary sources had guessed.',
+            change: CHANGE_TYPES.NEW,
+          },
+        },
+
+        keyChanges: [
+          'First documented sticks (Tama Signature Alex Rüdinger) and electronics (OnTrigger pedal-mounted triggers + 2Box DrumIt3) for this profile',
+          'Video-only rig for a Sept 2021 Gear Gods drum-through playthrough of Whitechapel\'s "Lost Boy" (off "Kin"); not confirmed as the gear used to track "Kin" in the studio',
+          'Distinct Tama STAR Maple kit, ACD Darwin \'FTW\' pedals, and 1st Chair Glide Rider throne — predates the Tama Starclassic Performer B/B / Speed Cobra / Ergo-Rider rig verified as his current setup',
+        ],
+
+        videos: [],
+      },
+
+      {
         id: 'alex-rudinger-2013-progressive-era',
         era: 'Progressive Metal Era: Conquering Dystopia, Session Work & Trivium',
         years: '2013-Present',

@@ -815,3 +815,10 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 112 impr/1.79% CTR/pos 9
 - #11696 sitemap dead-tail removal (29 signature + 9 brand pages, 0/13 sampled indexed) → ai-fix; freeze-encouraged; routes and /llms untouched.
 - Backlog 0 → 2. No open [Guitar/…]; next candidate pending. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merges; await guitar candidate.
+
+---
+
+## 2026-12-13 18:10 — Promoted 2 depth proposals
+- #11700/#11701 (bands.js metaDescription answer-lead, 35 /bands/ pages, batches 1–2): verified pattern (37 "Explore " hits), existing URLs, freeze-compliant → ai-fix with tense-safety + no-new-facts edits (examples not copyable; no present tense for departed/disputed drummers). Backlog 0 → 2. Caveat: no batch 3+ without L1 evidence.
+- Guitar: #11694 closed today (UTC-day slot used); no open [Guitar/…]/Rig/Drum review. Instrument perf unchanged vs 12-04..10 — no decline. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm merges; await next SEO batch and tomorrow's guitar candidate.

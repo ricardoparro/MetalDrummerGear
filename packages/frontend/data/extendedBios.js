@@ -1369,7 +1369,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
       { slug: 'forbidden', period: '1986-1991', role: 'Drummer' }
     ],
     metaTitle: 'Paul Bostaph Drum Kit & Gear Setup — Slayer Drummer | MetalForge',
-    metaDescription: 'Complete biography of Paul Bostaph, Slayer\'s longest-serving drummer. Explore his career from Forbidden to Slayer, his technical style, and contributions to thrash metal.',
+    metaDescription: 'See what drum kit Paul Bostaph (Slayer) played — Pearl Masters Maple Complete (MCX) kit, a Pearl Masters 14x6.5" steel snare, Sabian AAX Series cymbals, and a Pearl Eliminator double pedal. Complete gear guide.',
     ogImage: '/images/drummers/paul-bostaph.webp',
     sections: {
       overview: {
@@ -1582,7 +1582,7 @@ Dette served as Slayer's touring drummer during 1996-1997, filling in when Paul 
       { slug: 'witchery', period: '1997-2010', role: 'Drummer' }
     ],
     metaTitle: 'Martin Axenrot Drum Kit & Gear Setup — Bloodbath & ex-Opeth Drummer | MetalForge',
-    metaDescription: 'Complete biography of Martin Axenrot, drummer for death metal supergroup Bloodbath since 2008 and Opeth\'s drummer from 2006 to 2021. Explore his succession of Martin Lopez, extreme metal background, drumming style, and DW/SABIAN gear setup.',
+    metaDescription: 'See what drum kit Martin Axenrot (Bloodbath) plays — a custom hand-made DW kit with maple/gum shells, SABIAN HHX/AAX cymbals, Pro-Mark sticks, and Evans heads. Complete gear guide.',
     ogImage: '/images/drummers/martin-axenrot.webp',
     keywords: ['opeth', 'progressive death metal', 'dw drums', 'martin axenrot drum kit', 'martin axenrot opeth gear', 'bloodbath', 'swedish drummer', 'watershed'],
     relatedDrummers: ['martin-lopez', 'tomas-haake', 'mario-duplantier', 'danny-carey'],
@@ -2375,7 +2375,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
       { slug: 'cannibal-corpse', period: '1988-present', role: 'Drummer, co-founder' }
     ],
     metaTitle: 'Paul Mazurkiewicz Drum Kit & Gear Setup — Cannibal Corpse Drummer | MetalForge',
-    metaDescription: 'Complete biography of Paul Mazurkiewicz, co-founder and drummer of Cannibal Corpse. Explore his 35+ year career, brutal drumming style, and influence on death metal.',
+    metaDescription: 'See what drum kit Paul Mazurkiewicz (Cannibal Corpse) plays — Pearl Reference kit, Pearl Free-Floating Steel snare, Meinl Classics Custom/Byzance cymbals, and a Pearl Eliminator double pedal. Complete gear guide.',
     ogImage: '/images/drummers/paul-mazurkiewicz.webp',
     sections: {
       overview: {
@@ -4193,7 +4193,7 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
       { slug: 'scarve', period: '1995-2008', role: 'Drummer' }
     ],
     metaTitle: 'Dirk Verbeuren Drum Kit & Gear Setup — Megadeth Drummer | MetalForge',
-    metaDescription: 'Complete biography of Dirk Verbeuren, Megadeth\'s drummer since 2016. Explore his career with Soilwork, melodic death metal roots, and his powerful thrash drumming style.',
+    metaDescription: 'See what drum kit Dirk Verbeuren (Megadeth) plays — Tama Starclassic Maple kit, a Tama S.L.P. Dynamic Bronze 14x5.5" snare, Meinl Byzance Brilliant & Classics Custom Dark cymbals, and a Tama Speed Cobra 910 double pedal. Complete gear guide.',
     ogImage: '/images/drummers/dirk-verbeuren.webp',
     sections: {
       overview: {
@@ -6389,7 +6389,7 @@ His lightning-fast blast beats, complex polyrhythmic patterns, and jazz-influenc
       { slug: 'flotsam-and-jetsam', period: '2013-2017', role: 'Drummer' }
     ],
     metaTitle: 'Jason Bittner Drum Kit & Gear Setup — Overkill & Shadows Fall Drummer | MetalForge',
-    metaDescription: 'Complete biography of Jason Bittner, drummer for Overkill and Shadows Fall. Explore his career spanning thrash metal and metalcore, his powerful style, and signature gear.',
+    metaDescription: 'See what drum kit Jason Bittner (Overkill) plays — Mapex Saturn V/Black Panther kit, a Mapex Black Panther Brass 14x6.5" snare, Zildjian K and A Custom Series cymbals, and a Mapex Falcon double pedal. Complete gear guide.',
     ogImage: '/images/drummers/jason-bittner.webp',
     sections: {
       overview: {
@@ -7262,7 +7262,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
       { slug: 'between-the-buried-and-me', period: '2005-present', role: 'Drummer' }
     ],
     metaTitle: 'Blake Richardson Drum Kit & Gear Setup — Between the Buried and Me Drummer | MetalForge',
-    metaDescription: 'Complete biography of Blake Richardson, drummer of Between the Buried and Me. Explore his progressive metal mastery, work on Colors and The Great Misdirect, and his influence on technical metal.',
+    metaDescription: 'See what drum kit Blake Richardson (Between the Buried and Me) plays — Tama Starclassic Bubinga kit, a Tama Starphonic 14x6" Brass snare, Sabian HHX/AAX cymbals, and twin Tama Iron Cobra Power Glide single pedals. Complete gear guide.',
     ogImage: '/images/drummers/blake-richardson.webp',
     keywords: ['between the buried and me', 'btbam', 'progressive metal', 'meinl cymbals', 'colors album', 'technical metal', 'north carolina', 'prog death'],
     relatedDrummers: ['danny-carey', 'mario-duplantier', 'brann-dailor', 'matt-halpern'],
@@ -9155,7 +9155,7 @@ He drives his kick pedals with ACD Unlimited hardware paired with FootBlaster tr
       { slug: 'opeth', period: '2022-present', role: 'Drummer' }
     ],
     metaTitle: 'Waltteri Väyrynen Drum Kit & Gear Setup — Opeth Drummer | MetalForge',
-    metaDescription: 'Complete biography of Waltteri Väyrynen, Opeth\'s drummer since 2022 and formerly Paradise Lost\'s drummer from 2015-2022. Explore his Pearl drum kit, Sabian cymbal setup, and career across progressive and gothic doom metal.',
+    metaDescription: 'See what drum kit Waltteri Väyrynen (Opeth) plays — Pearl drums, Sabian cymbals including a confirmed 22" HH Power Bell Ride, and his own Wincent W-5BXL signature sticks. Complete gear guide.',
     ogImage: '/images/drummers/waltteri-vayrynen.webp',
     keywords: ['progressive metal', 'gothic doom metal', 'opeth', 'paradise lost', 'pearl drums', 'waltteri vayrynen drum kit', 'sabian cymbals'],
     relatedDrummers: ['martin-axenrot', 'martin-lopez', 'daniel-erlandsson', 'jocke-wallgren'],

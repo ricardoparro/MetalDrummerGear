@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-13 08:15 UTC · Window: last 12h*
+*Generated 2026-12-13 19:09 UTC · Window: last 12h*
 
 ---
 
@@ -8,15 +8,15 @@
 
 Homepage responding · 9/9 jobs OK
 
-No urgent intervention indicated by these checks.
+Check pending pull requests before the next release.
 
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 8 guitarists |
-| Audience · last 7 days | 791 users · 362 Google clicks |
+| Audience · last 7 days | 836 users · 362 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 22 more in 29 days · 5.3/week needed |
 | Gear reviews | No open review proposals |
-| Development | 2 merged in 12h · 0 open PRs · 20 of 20 SEO fixes on hold |
+| Development | 3 merged in 12h · 2 open PRs · 20 of 22 SEO fixes on hold |
 | Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
 
@@ -24,15 +24,15 @@ No urgent intervention indicated by these checks.
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-13 07:56 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49081212790) | ok | 2026-12-13 07:25 | GitHub |
+| PR merger | ok | 2026-12-13 18:57 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49139468710) | ok | 2026-12-13 17:18 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49060134891) | ok | 2026-12-13 03:13 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49079654592) | ok | 2026-12-13 07:07 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49075494354) | ok | 2026-12-13 06:14 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/48959071121) | ok | 2026-12-12 09:42 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49015253334) | ok | 2026-12-12 19:18 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49150494063) | ok | 2026-12-13 19:05 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49144976323) | ok | 2026-12-13 18:10 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49094042183) | ok | 2026-12-13 09:45 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49086905870) | ok | 2026-12-13 08:25 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49074917343) | ok | 2026-12-13 06:06 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49080330547) | ok | 2026-12-13 07:09 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49151121792) | ok | 2026-12-13 19:07 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -42,23 +42,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **20** |
-| Open `seo-proposal` issues | 18 |
+| Open `ai-fix` issues | **22** |
+| Open `seo-proposal` issues | 20 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **2** |
-| Issues closed in window | 2 |
-| Commits to `main` in window | 7 |
+| Open PRs | 2 |
+| PRs merged in window | **3** |
+| Issues closed in window | 4 |
+| Commits to `main` in window | 13 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **791** |
-| Sessions | 879 |
-| Page views | 1,142 |
-| Engagement rate | 46.30% |
+| Active users | **836** |
+| Sessions | 933 |
+| Page views | 1,234 |
+| Engagement rate | 45.66% |
 | GSC impressions | 25,252 |
 | GSC clicks | 362 |
 | GSC CTR | 1.43% |
@@ -82,10 +82,10 @@ Homepage selections • drums 0 • guitar 0
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~4,894 |
-| Est. ad revenue / mo | **~€14.68** |
-| Progress to €1000/mo | 1.5% |
-| Pageviews/mo needed for €1000 | ~333,333 (68× current) |
+| Est. pageviews / mo | ~5,289 |
+| Est. ad revenue / mo | **~€15.87** |
+| Progress to €1000/mo | 1.6% |
+| Pageviews/mo needed for €1000 | ~333,333 (63× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -118,21 +118,24 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Verify YouTube Videos | 4 | 3 | 1 |
+| Verify YouTube Videos | 10 | 6 | 2 |
+| Check Sitemap Drift | 10 | 6 | 2 |
+| Verify Data Modules | 7 | 4 | 1 |
+| Roadie (Watcher + Implementer) | 6 | 6 | 0 |
+| Perf Budget Gate | 4 | 1 | 1 |
+| Check llms freshness | 4 | 1 | 1 |
 | Health Check | 4 | 4 | 0 |
+| Check Video SEO | 3 | 2 | 1 |
+| Verify API Modules | 3 | 2 | 1 |
 | Check Vercel Bot Rewrites | 3 | 2 | 1 |
-| Check Sitemap Drift | 3 | 2 | 1 |
-| Verify Data Modules | 3 | 2 | 1 |
-| Check llms freshness | 2 | 1 | 1 |
+| Daily Digest | 2 | 1 | 0 |
+| Loop Watchdog | 2 | 2 | 0 |
 | SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Perf Budget Gate | 2 | 1 | 1 |
-| Roadie Night Fleet | 2 | 2 | 0 |
-| Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
-| Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
+| X Agent | 1 | 1 | 0 |
+| Gear History Editor | 1 | 1 | 0 |
+| Search traffic alerts | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -143,20 +146,21 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-13 00:25 — Promoted 1 depth proposal
 - 2026-12-13 06:20 — Promoted guitar seed #11694
 
-## 📦 Shipped to main (2)
+## 📦 Shipped to main (3)
 
+- #11703 fix: #11698 [Drum review/alex-rudinger] 2021 Rudinger rundown fills sticks/electronics gap: OnTrigger, 2Box DrumIt3
+- #11702 fix: #11696 SEO: drop /drumsticks/signature/<drummer> (29 pages) + /drumsticks/brands/<brand> (9 pages) from sitemap — 5 months, 0 indexed, 0 GSC presence
 - #11697 fix: #11694 [Guitar/nita-strauss] Ibanez JIVA10 profile — new guitar catalog entry
-- #11695 fix: #11692 SEO batch: rewrite metaDescription bio-framing → gear-answer lead, batch 3 (7 profiles)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 397h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 956h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3265h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3361h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3538h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 408h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 966h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3276h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3372h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3549h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

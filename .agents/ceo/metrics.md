@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 12:11 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 13:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,18 +8,18 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 812 |
-| Sessions | 900 |
-| Page views | 1,168 |
-| Engagement rate | 45.89% |
+| Active users | 815 |
+| Sessions | 903 |
+| Page views | 1,184 |
+| Engagement rate | 45.96% |
 | Avg session (s) | 103 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 67 | 43 |
+| / | 68 | 44 |
+| /drummers | 36 | 6 |
 | /bpm | 27 | 2 |
-| /drummers | 27 | 5 |
 | /songs/fastest-metal-songs | 22 | 15 |
 | /guitar | 19 | 5 |
 | /articles/images-and-words-drum-setup | 12 | 2 |
@@ -31,16 +31,16 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 533 | 453 |
-| Direct | 359 | 353 |
-| Unassigned | 10 | 9 |
+| Organic Search | 535 | 455 |
+| Direct | 360 | 354 |
+| Unassigned | 11 | 10 |
 | Referral | 2 | 2 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 252 | 229 |
+| United States | 253 | 230 |
 | Singapore | 185 | 185 |
 | United Kingdom | 49 | 38 |
 | Germany | 36 | 34 |
@@ -49,7 +49,7 @@
 | Italy | 21 | 20 |
 | France | 20 | 15 |
 | China | 19 | 18 |
-| Australia | 17 | 16 |
+| Australia | 18 | 17 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 00:23 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 01:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 763 |
-| Sessions | 848 |
-| Page views | 1,102 |
-| Engagement rate | 46.34% |
+| Active users | 766 |
+| Sessions | 853 |
+| Page views | 1,108 |
+| Engagement rate | 46.42% |
 | Avg session (s) | 92 |
 
 ### Top pages (by page views, last 7d)
@@ -26,30 +26,30 @@
 | /drummer/bill-ward | 12 | 11 |
 | /articles/nick-menza-drum-setup | 10 | 9 |
 | /articles/whats-in-joey-jordisons-kit | 10 | 10 |
-| /articles/john-otto-drum-setup | 9 | 7 |
+| /drummer/frost | 10 | 2 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 508 | 429 |
+| Organic Search | 514 | 433 |
 | Direct | 333 | 329 |
-| Unassigned | 15 | 15 |
+| Unassigned | 18 | 18 |
 | Referral | 2 | 2 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 235 | 215 |
+| United States | 237 | 216 |
 | Singapore | 166 | 166 |
-| United Kingdom | 48 | 38 |
+| United Kingdom | 49 | 38 |
 | Germany | 35 | 33 |
 | Canada | 34 | 26 |
 | Brazil | 25 | 25 |
 | Italy | 21 | 20 |
 | France | 20 | 15 |
+| Australia | 17 | 16 |
 | Japan | 17 | 11 |
-| Portugal | 17 | 9 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

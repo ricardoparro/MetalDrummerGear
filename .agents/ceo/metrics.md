@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 01:09 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-13 06:13 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,90 +8,90 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 766 |
-| Sessions | 853 |
-| Page views | 1,108 |
-| Engagement rate | 46.42% |
-| Avg session (s) | 92 |
+| Active users | 783 |
+| Sessions | 871 |
+| Page views | 1,130 |
+| Engagement rate | 46.27% |
+| Avg session (s) | 90 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 62 | 40 |
+| / | 63 | 41 |
 | /bpm | 27 | 2 |
 | /drummers | 26 | 5 |
 | /songs/fastest-metal-songs | 22 | 15 |
-| /guitar | 15 | 4 |
+| /guitar | 19 | 5 |
 | /articles/images-and-words-drum-setup | 12 | 2 |
 | /drummer/bill-ward | 12 | 11 |
-| /articles/nick-menza-drum-setup | 10 | 9 |
+| /articles/nick-menza-drum-setup | 11 | 10 |
 | /articles/whats-in-joey-jordisons-kit | 10 | 10 |
 | /drummer/frost | 10 | 2 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 514 | 433 |
-| Direct | 333 | 329 |
-| Unassigned | 18 | 18 |
+| Organic Search | 524 | 443 |
+| Direct | 339 | 334 |
+| Unassigned | 23 | 23 |
 | Referral | 2 | 2 |
 | AI Assistant | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 237 | 216 |
-| Singapore | 166 | 166 |
+| United States | 246 | 223 |
+| Singapore | 169 | 169 |
 | United Kingdom | 49 | 38 |
 | Germany | 35 | 33 |
 | Canada | 34 | 26 |
-| Brazil | 25 | 25 |
+| Brazil | 26 | 26 |
 | Italy | 21 | 20 |
 | France | 20 | 15 |
+| China | 18 | 18 |
 | Australia | 17 | 16 |
-| Japan | 17 | 11 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 20,748 |
-| Clicks | 308 |
-| CTR | 1.48% |
-| Avg position | 8.6 |
+| Impressions | 25,252 |
+| Clicks | 362 |
+| CTR | 1.43% |
+| Avg position | 8.5 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| nick menza drum kit | 17 | 4 | 23.53% | 2.5 |
-| john otto drum kit | 19 | 2 | 10.53% | 4.5 |
-| mario duplantier drum kit | 38 | 2 | 5.26% | 11.3 |
-| 80s drummers | 3 | 1 | 33.33% | 10.0 |
-| abe cunningham cymbal setup | 2 | 1 | 50.00% | 6.5 |
+| nick menza drum kit | 18 | 4 | 22.22% | 2.5 |
+| john otto drum kit | 21 | 2 | 9.52% | 4.2 |
+| mario duplantier drum kit | 44 | 2 | 4.55% | 10.6 |
+| 80s drummers | 4 | 1 | 25.00% | 10.0 |
+| abe cunningham cymbal setup | 3 | 1 | 33.33% | 7.0 |
 | abe cunningham cymbals | 9 | 1 | 11.11% | 8.6 |
 | abe cunningham drum kit | 14 | 1 | 7.14% | 10.4 |
-| ben koller | 62 | 1 | 1.61% | 11.8 |
+| ben koller | 66 | 1 | 1.52% | 11.8 |
 | ben koller drum setup | 1 | 1 | 100.00% | 1.0 |
 | best china cymbal | 8 | 1 | 12.50% | 13.6 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,270 | 104 | 1.66% | 7.6 |
-| gbr | 1,105 | 23 | 2.08% | 7.9 |
-| deu | 624 | 22 | 3.53% | 8.9 |
-| aus | 695 | 16 | 2.30% | 7.8 |
-| can | 935 | 16 | 1.71% | 7.9 |
-| jpn | 148 | 9 | 6.08% | 7.0 |
-| bra | 1,037 | 8 | 0.77% | 11.2 |
-| nld | 291 | 8 | 2.75% | 6.3 |
-| fra | 327 | 7 | 2.14% | 8.9 |
-| pol | 330 | 7 | 2.12% | 6.7 |
+| usa | 7,590 | 121 | 1.59% | 7.6 |
+| deu | 764 | 29 | 3.80% | 8.8 |
+| gbr | 1,338 | 26 | 1.94% | 8.2 |
+| can | 1,134 | 20 | 1.76% | 8.0 |
+| aus | 846 | 16 | 1.89% | 7.8 |
+| ita | 365 | 11 | 3.01% | 8.4 |
+| esp | 228 | 9 | 3.95% | 7.0 |
+| jpn | 170 | 9 | 5.29% | 7.1 |
+| nld | 352 | 9 | 2.56% | 6.6 |
+| swe | 329 | 9 | 2.74% | 7.5 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| ben koller | 62 | 1.61% | 11.8 | open issue to answer better |
-| joey jordison drum set | 70 | 1.43% | 10.8 | open issue to answer better |
+| ben koller | 66 | 1.52% | 11.8 | open issue to answer better |
+| joey jordison drum set | 85 | 1.18% | 10.8 | open issue to answer better |
 
 ## Instrument performance
 2026-12-04 – 2026-12-10 vs previous seven days. Selected paths only. — means unavailable.

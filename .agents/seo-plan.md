@@ -20776,3 +20776,26 @@ Pivoted to Rule 4 (dead-tail cleanup, explicitly encouraged under the freeze) si
 4. Drum-chair watch: due today... no, next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
 6. L2 #2211 methodology note (hand-curated-46 vs full-100 tracking) is still unactioned since 2026-11-17 — if a future run has spare capacity, actually building that split-tracking view would resolve the ambiguity instead of re-noting it.
+
+## 2026-12-13 ~13:xx UTC run (bank-capped — 2 fresh proposals filed #11700-11701, bands.js metaDescription CTR-gap lane)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11696 dead-tail cleanup, untriaged, + #11698 Gear History Editor drum-review slot) → 21 after this run's filing. Well under the 45 top-up threshold, file-up-to-8 applies. Guitar lane paused this run per the appended brief — skipped entirely, not even checked. Drum-chair watch not due (next Monday 2026-12-14, group 3).
+
+### Audit
+- robots.txt (live-curled, GPTBot UA against production): all 9 AI/LLM user-agents (GPTBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly `Allow: /`, no regression.
+- Metrics fresh (12:12 UTC refresh). Content-gap table: `ben koller` (66 impr, covered by hold #11506) and `joey jordison drum set` (85 impr, long-reconfirmed known-oscillator) — neither re-filed.
+- Followed up on last run's flagged lead: the band/list/guide-page CTR-gap queries from `.agents/seo/gsc-watch-snapshot.md` (2026-12-07 snapshot) are a different lane from the already-exhausted drummer-profile `extendedBios.js` metaDescription campaign. Live-curled `/bands/megadeth` and `/bands/cannibal-corpse` — both still carry the bare "Explore X's drumming legacy with Y" framing (`packages/frontend/data/bands.js`), the exact pre-fix anti-pattern already proven and closed on 63 drummer-profile pages (#10136/#10151/#11692), but **never swept on `bands.js`** (confirmed via `gh issue list --state all --search "bands.js metaDescription"` — no prior hits). `grep -c '"Explore '` confirmed exactly 35 of 47 band entries share this framing. Filed as 2 batches (#11700, #11701) rather than 1 to stay atomic/parallelizable; explicitly flagged the 5 entries (gojira, slayer, megadeth, periphery, mastodon) that overlap open founder-review holds (#11249/#11451/#11512/#11220/#11250) with a hard "no new facts beyond what's already in the existing string" constraint so the rewrite can't restate or conflict with the disputed claims.
+- Checked `best cymbal set for metal` (51 impr, 0% CTR, pos 4.3 — meets the official ≥50 impr bar): live-curled `/cymbals/best-for-metal`, found title+meta already reasonably answer-shaped (leads with the B8-vs-B20 reason, budget tiers, confirmed setups) — not the same bare-boilerplate bug class. Query/page phrasing mismatch ("cymbal set" vs. the page's types/budget framing) is plausible but not a concrete, verifiable fix without deeper per-section content inspection — did not file, logged as a watch item rather than forcing a weak proposal.
+- Re-checked the `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail-cleanup lead flagged last run (candidates for the #11696 treatment): zero hits for all three in both `.agents/seo/indexation-snapshot.md` and `.agents/seo/gsc-watch-snapshot.md` — the rotating sample simply hasn't reached them yet this cycle. Without indexation/GSC evidence as strong as #11696's, declined to file a removal proposal on inference alone — logged as still-unconfirmed, re-check when rotation reaches them.
+- L2 #2211 methodology note (hand-curated-46 vs full-100 split tracking) still unactioned since 2026-11-17 — not crisp enough to turn into a proposal this run without first scoping the actual script/doc change; left for a future run with spare capacity.
+
+### State delta
+- Proposal bank: 19 → 21 open (2 new: #11700, #11701, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11700/#11701 through CEO triage/Roadie; confirm the rewrite keeps the 5 hold-adjacent entries fact-free of new claims.
+2. `best cymbal set for metal` (51 impr, 0% CTR) — possible fresh lane, needs per-section content inspection of `/cymbals/best-for-metal` before a concrete fix can be proposed; not done this run.
+3. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once `indexation-snapshot.md`/`gsc-watch-snapshot.md` rotation includes them.
+4. Drum-chair watch due Monday 2026-12-14, group 3 (pantera...volto).
+5. L2 #2211 methodology note (hand-curated-46 vs full-100) still unactioned since 2026-11-17 — scope as a concrete small proposal if a future run has spare capacity.

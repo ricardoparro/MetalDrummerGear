@@ -20799,3 +20799,28 @@ Bank check: 19 open `seo-proposal` at run start (14 held founder-review/human + 
 3. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once `indexation-snapshot.md`/`gsc-watch-snapshot.md` rotation includes them.
 4. Drum-chair watch due Monday 2026-12-14, group 3 (pantera...volto).
 5. L2 #2211 methodology note (hand-curated-46 vs full-100) still unactioned since 2026-11-17 — scope as a concrete small proposal if a future run has spare capacity.
+
+## 2026-12-13 ~19:xx UTC run (bank-capped — 1 fresh proposal filed #11704, CTR-gap lane)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11700/#11701 bands.js batch, already promoted `ai-fix` but not yet unlabeled) → 20 after this run's filing. Well under the 45 top-up threshold. 22 open `ai-fix`, 0 open PRs. Today is Sunday — drum-chair watch not due (next Monday 2026-12-14, group 3, pantera...volto). Guitar lane paused this run per the appended brief (daily limit reached) — skipped entirely. No open `[Rig review/…]`/`[Drum review/…]`/`[Guitar/…]` slot issues to avoid overlapping.
+
+### Audit
+- robots.txt (live-curled): all 9 AI/LLM user-agents (GPTBot, ChatGPT-User, ClaudeBot, Claude-Web, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly `Allow: /` — no regression.
+- Metrics fresh (19:02 UTC refresh). Instrument performance: compared GSC clicks specifically (not GA4 views) per standing instruction — homepage 1→1 (flat), drum directory 0→0 (flat), drummer profiles 93 clicks (prior 86, up), impressions 5,883. GA4 view dips across the same sections (homepage 43 vs 67, directory 18 vs 31, profiles 164 vs 196) are the same read as the last 3 runs (founder-driven page-churn noise on 2026-12-12, not a decline) — not re-escalated without a fresh signal. Guitar 0/0 — unlaunched, no decline.
+- Content-gap table (metrics.md): `ben koller` still covered by open hold #11506, `joey jordison drum set` still the long-reconfirmed known oscillator. Neither re-filed.
+
+### This run's work
+Re-checked the full `gsc-watch-snapshot.md` ctr-gap-opportunity list (2026-12-07, 15 rows) against everything already actioned by prior runs and the in-flight #11700/#11701 batch. `paul-mazurkiewicz`, `matt-halpern`, `eloy-casagrande`, `bill-ward`, `brann-dailor` — already confirmed fixed/position-ceilinged, not re-filed. `megadeth`/`cannibal-corpse`/`august-burns-red` drummer queries — covered by the in-flight bands.js "Explore..." batch. `best cymbal set for metal` — re-inspected `cymbalBestForMetal.js` + live title/meta directly: already answer-shaped, FAQ-complete, sourced; the query/snippet mismatch ("set" vs the page's "guide" framing) isn't a concrete, evidence-backed fix without speculating on SERP behavior — declined again, same as the last 2 runs.
+
+Found a genuine new gap: `death drummer` (25 impr) / `death drummers` (20 impr), both 0% CTR, resolve to `/bands/death`. Confirmed via `grep -c '"Explore '` that Death is one of the 12 `bands.js` entries using the *other* ("Complete history of...") framing that #11700's own rationale explicitly excluded as "correctly" different — true for the other 11 (no ctr-gap evidence this week), but Death's metaDescription names zero drummers at all, and has direct 0%-CTR evidence. Sourced the rewrite entirely from the Death entry's own `drummerHistory`/`faq` arrays (Richard Christy final drummer 1997-2001, Gene Hoglan 1992-1995) — no fact from outside the entry. Dedup-checked (`bands.js metaDescription`, `death drummer bands.js`) — no prior hits on this entry. No open hold on Death. Filed **#11704**.
+
+### State delta
+- Proposal bank: 19 → 20 open (1 new: #11704, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11704 through CEO triage/Roadie.
+2. The other 11 non-"Explore" `bands.js` entries (Slipknot, Pantera, Testament, Tool, Meshuggah, Opeth, Anthrax, Suicidal Tendencies, Morbid Angel, Sepultura, Kublai Khan TX) have no ctr-gap evidence this week — don't batch-rewrite them speculatively; only action one if a future GSC snapshot flags it directly, same bar applied to Death this run.
+3. `best cymbal set for metal` (51 impr, 0% CTR, pos 4.3) — still an unconfirmed lane after 3 runs of declining it; would need actual SERP-snippet inspection (not available to this agent) rather than more source-file reading to turn into a real fix. Stop re-checking it every run without a new angle.
+4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
+5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

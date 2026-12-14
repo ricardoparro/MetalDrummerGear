@@ -260,6 +260,16 @@ function mergeQueries(curated, gscDerived, cap) {
     else errCount++;
   }
 
+  // Curated-only tally — a stable, non-rotating apples-to-apples count that
+  // doesn't require diffing against last week's history file to interpret
+  // (the gsc-derived half of `results` re-selects fresh every run).
+  let curatedCited = 0, curatedTotal = 0;
+  for (const r of results) {
+    if (r._source !== 'curated') continue;
+    curatedTotal++;
+    if (Object.values(r.providers).some(p => p.cited)) curatedCited++;
+  }
+
   const report = {
     generatedAt: new Date().toISOString(),
     targetsFile: TARGETS_FILE,
@@ -269,6 +279,8 @@ function mergeQueries(curated, gscDerived, cap) {
     queriesCitedAny: citedAny,
     queriesNotCitedAny: notCitedAny,
     queriesErrored: errCount,
+    curatedQueriesTotal: curatedTotal,
+    curatedQueriesCitedAny: curatedCited,
     competitorsTracked: competitors,
     results,
   };
@@ -276,7 +288,7 @@ function mergeQueries(curated, gscDerived, cap) {
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(report, null, 2));
   log(`wrote ${OUT}`);
-  log(`summary: cited=${citedAny}/${queries.length} not-cited=${notCitedAny} errored=${errCount}`);
+  log(`summary: cited=${citedAny}/${queries.length} not-cited=${notCitedAny} errored=${errCount} curated=${curatedCited}/${curatedTotal}`);
 })().catch(e => {
   log(`FATAL: ${e.stack || e.message || e}`);
   process.exit(1);

@@ -20917,3 +20917,27 @@ Both read healthy and flat vs the 12-07 snapshot (pre-#11696 cleanup baseline wa
 4. Watch #11711 (FAQ batch 1/2) through CEO triage/Roadie before proposing batch 2 (14 remaining `/vs/` pages).
 5. Drum-chair watch: next due Monday 2026-12-21, re-derive the group split fresh from current `bands.js` key count (28 bands as of 12-14).
 6. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+## 2026-12-14 ~19:xx UTC run (bank-capped — 1 fresh proposal filed #11719, /vs/ FAQ schema batch 2/2)
+
+### Context
+Bank check: 17 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas — #11708/#11709/#11711 all already triaged/closed since the 13:xx run). Well under the 45 top-up threshold, cleared to file up to 8. 0 eligible (non-hold) open `ai-fix`, 0 open PRs. Today is Monday but drum-chair watch already ran clean this week (01:16 UTC, group 3: sepultura/slayer/slipknot/testament/tool/vader/volto, zero candidates cleared 2-source bar) — not repeating. Full L1/L2/L3 close-the-loop also already ran this week (13:xx UTC run) — not due again. Guitar lane paused this run per the appended brief (daily limit reached) — skipped entirely.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM crawlers `Allow: /` — no regression.
+- Metrics fresh (19:02 UTC refresh). Instrument performance: GSC clicks — homepage 0 (prior 2), drum directory 0→0 (flat), drummer profiles 91 (prior 87, up), impressions 6,101. Guitar 0/0 (unlaunched, flat). Same small-magnitude read as prior runs today — not escalated.
+- Content-gap table: `ben koller` (63 impr, 1.59% CTR) still covered by open founder-review hold #11506. `joey jordison drum set` (87 impr, 1.15% CTR) still the long-reconfirmed known oscillator. Neither re-filed.
+
+### This run's work
+**#11719 — FAQ schema for the remaining 14 live `/vs/` pages (batch 2/2, zero new facts):** confirmed #11711 (batch 1) shipped clean first — `grep -c "faqs:"` went 172→180 exactly as scoped, verified before proceeding. Re-derived the live/indexable gate fresh from `api/sitemap.js`'s `VS_DEMAND_DRUMMERS` set + curated list: 227 total entries, 47 without `faqs`, exactly 14 of those live — matches #11711's own batch-2 flag precisely. Pulled all 14 entries' existing `comparison.style`/`gear`/`influence` fields and hand-wrote 3 Q&As per page as pure restatements (same method as batch 1) — cross-checked every entity against the 3 open founder-review holds that touch this batch's drummers (#11249 Mario Duplantier tom-config, #11451 Dave Lombardo cymbal-year, #11452 Bill Ward sticks-brand): none of the disputed specifics appear in any of these 14 entries' existing fields, so nothing restates a disputed claim. Found and bundled one drive-by fix: `matt-greiner-vs-mario-duplantier`'s `comparison.influence` field says "signature Pearl snare," contradicting its own `comparison.gear` field (Mapex) and `api/drummers/index.js:2044` (Mapex Black Panther, switched 2016) — same bug class as the already-closed #5569 Matt Greiner pre-2016-gear sweep, which evidently missed this one entry. Dedup-checked (`gh issue list --search "vs FAQ schema"`) — only #11711 (batch 1, closed) and unrelated hits. This closes the `/vs/` FAQ-schema surface entirely: 194/227 once shipped = every live-indexable `/vs/` page covered.
+
+### State delta
+- Proposal bank: 17 → 18 open (1 new: #11719, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11719 through CEO triage/Roadie; confirm the Matt Greiner Pearl→Mapex drive-by fix lands alongside the 14 FAQ inserts.
+2. `/vs/` FAQ-schema surface is now fully closed once #11719 ships — no batch 3 exists (47-14=33 remaining non-faqs entries are all outside the sitemap gate, not live).
+3. `matt-halpern`/`matt-garstka` class-2 bare-name conclusion reconfirmed at position 7.4-7.5 — still just a documentation note, not yet added to `learned-patterns.md`; low priority, pick up only if a run has nothing else to do.
+4. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once rotation reaches them.
+5. Drum-chair watch: next due Monday 2026-12-21, re-derive the group split fresh from current `bands.js` key count.
+6. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

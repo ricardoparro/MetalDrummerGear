@@ -20885,3 +20885,35 @@ Bank check: 19 open `seo-proposal` at run start (14 held founder-review/human + 
 3. This week's GSC/indexation/LLM-citation cron snapshots (Monday 07:30+ UTC) still hadn't landed at this run's ~07:20 UTC timestamp — next run should pick up the fresh weekly L1/L3 pass once available.
 4. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed as of the 12-07 snapshot, re-check once rotation reaches them.
 5. No open `[Guitar/…]`/`[Rig review/…]`/`[Drum review/…]` slot conflicts this run — guitar lane paused per the appended brief, #11708 still the one open guitar catalog proposal.
+
+## 2026-12-14 ~13:xx UTC run (bank-capped — audit-only, fresh weekly L1/L3 close-the-loop, 0 new proposals)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11711, already `ai-fix`-promoted — 0 untriaged fresh). Well under the 45 top-up threshold, cleared to file up to 8, but nothing cleared the evidence bar this run (see below). 0 open PRs. Drum-chair watch already ran clean this week (01:16 UTC today, group 3) — not repeating. Guitar lane paused this run per the appended brief (daily limit reached) — skipped.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM crawlers `Allow: /` — no regression.
+- Sitemap: 3128 URLs (flat vs the 07:20 UTC run, confirms #11696's −38 dead-tail removal is the new steady state). `public/llms/**`: 2018 `.md` files, `llms.txt`/`llms-full.txt` present.
+- **This week's Monday cron snapshots landed for the first time today** (GSC 08:16 UTC, indexation 09:32 UTC, LLM citations ~07:48 UTC) — ran the full L1/L2/L3 close-the-loop pass flagged as pending by the last 3 runs.
+
+### L1 (GSC, 1469 queries: 16 big-loss / 13 ctr-gap / 32 big-win / 38 new / 731 null / 1098 noise)
+- **Big losses (16):** all small-magnitude (≤15 prior impr) except `mario duplantier drum kit` (72→34 impr, clicks up 1→2 — covered by hold #11249, tom-config dispute, not a regression) and `best cymbal set for metal` (51→11 impr, position actually *improved* 4.3→3.2) — a volume-only drop with better position reads as seasonal query-volume decay, not a site fault; this query has already been declined 3 straight runs for lack of an actionable snippet fix (12-13 notes) — not re-investigating a 4th time without a new angle.
+- **CTR-gap (13 rows):** cross-checked every row against in-flight/held work. `megadeth drummer`, `cannibal corpse drummer`, `judas priest drummer` are the exact 3 queries #11700/#11701 (bands.js "Explore..." → answer-lead rewrite, 35 pages) already targeted — both batches are merged/closed (not in the open bank), so this morning's 0%-CTR read predates their rollout, not a fresh gap. `death drummer` → already fixed by #11704 (merged). `matt halpern` (115 impr, pos 7.5) and `matt garstka` (107 impr, pos 7.4) — live-curled both: both already carry the gear-answer-lead title+meta pattern (confirmed clean), so this is the standing class-2 bare-name/position-ceiling conclusion (learned-patterns.md), now reconfirmed at a *better* position band (7.4-7.5) than where it was first declined (>10) — strengthens rather than contradicts the existing rule. `bill ward drum kit` → covered by open hold #11452 (sticks-brand conflict, different field). `eloy casagrande`/`brann dailor drum kit` → previously confirmed already-fixed/position-ceiling. `best drum sticks 2026`/`lars ulrich drum kit`/`best metal drummers of all time`/`fastest metal song` → all live-checked, pages already answer-shaped and specific; no mechanical copy fix available, logged as noise/SERP-competition at this position band. Zero new CTR-gap issues filed.
+- **Duplicate-canonical cluster** (`/bpm`, 2 guides, 1 technique page → Google-selected canonical `/lists/math-metal-drummers`): live-curled all 4, all serve correct self-referencing canonicals right now. This is the same stale-crawl artifact confirmed 7+ times since 2026-08 (`learned-patterns.md` lines 169/238/248/262/268/276, `seo-plan.md` lines 7892/10390) — 8th confirmation, still not re-investigated; last-crawl dates unchanged (07-02 to 07-08).
+
+### L2 (LLM citations: 24/100 cited, up from 23/100 last week)
+Verified this morning's #11709 methodology fix (curated-only tracking, merged as `7569b69b0`) against the raw `.agents/seo/llm-citation-history/2026-12-14.json`: computed directly — **curated-only subset cites at 20/49 (41%)**, the rotating GSC-derived slice at only 4/51 (8%). This confirms the multi-month hypothesis (flagged unactioned since 2026-11-17, re-noted 4+ times) that the blended full-100 headline (24%) badly understates real L2 performance by diluting a strong curated signal with a weak bio-intent rotating slice. The render fix is merged, but the `#2211` umbrella body generated this morning (07:48 UTC) predates the merge landing — still shows only the old blended headline, no curated-only line yet. Not a new action item, just a confirmation: **next week's refresh should show the curated-only line in #2211 for the first time** — worth an explicit check, not a re-raise if it's there.
+
+### L3 (indexation: 403/500 sample indexed = 80.6%, sentinel 222/250 = 88.8%)
+Both read healthy and flat vs the 12-07 snapshot (pre-#11696 cleanup baseline was also ~88%). `crawled-not-indexed` (75) and `discovered-not-indexed` (6) clusters are the same long-tracked families (thin genre-gear guides, drummer `/bio` sub-pages, signature/brand reference pages) — no fresh last-crawl dates, no new shape found. No L3 issues filed.
+
+### State delta
+- Proposal bank: 20 → 20 open (0 new — audit-only, every CTR-gap/big-loss/duplicate-canonical lead cross-checked against in-flight work, holds, or already-established non-actionable patterns; nothing cleared the evidence bar for a fresh issue)
+
+### Next run
+1. Confirm next week's `#2211` LLM-citation refresh shows the new curated-only line (`#11709`'s fix) — first real-world check of that render change.
+2. `matt-halpern`/`matt-garstka` class-2 bare-name conclusion now reconfirmed at position 7.4-7.5 (better than the >10 band it was first declined at) — strengthens the existing rule; worth a one-line addition to `learned-patterns.md` on the next run with spare capacity.
+3. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed as of the 12-07 snapshot; re-check once the rotation (now cursor 2588) reaches them.
+4. Watch #11711 (FAQ batch 1/2) through CEO triage/Roadie before proposing batch 2 (14 remaining `/vs/` pages).
+5. Drum-chair watch: next due Monday 2026-12-21, re-derive the group split fresh from current `bands.js` key count (28 bands as of 12-14).
+6. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

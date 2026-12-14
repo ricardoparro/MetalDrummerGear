@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-14 12:13 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-14 13:03 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 822 |
-| Sessions | 926 |
-| Page views | 1,236 |
-| Engagement rate | 47.19% |
+| Active users | 829 |
+| Sessions | 932 |
+| Page views | 1,245 |
+| Engagement rate | 47.42% |
 | Avg session (s) | 109 |
 
 ### Top pages (by page views, last 7d)
@@ -25,14 +25,14 @@
 | /drummer/hellhammer | 15 | 8 |
 | /articles/john-otto-drum-setup | 14 | 10 |
 | /drummer/frost | 14 | 3 |
+| /articles/whats-in-joey-jordisons-kit | 13 | 12 |
 | /articles/images-and-words-drum-setup | 12 | 2 |
-| /articles/whats-in-joey-jordisons-kit | 12 | 11 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 556 | 466 |
-| Direct | 363 | 350 |
+| Organic Search | 559 | 469 |
+| Direct | 367 | 354 |
 | Unassigned | 19 | 17 |
 | Referral | 2 | 2 |
 
@@ -40,7 +40,7 @@
 | Country | Sessions | Users |
 | --- | --- | --- |
 | United States | 260 | 234 |
-| Singapore | 178 | 178 |
+| Singapore | 181 | 181 |
 | United Kingdom | 55 | 38 |
 | Germany | 39 | 36 |
 | Canada | 38 | 30 |
@@ -48,7 +48,7 @@
 | France | 21 | 16 |
 | Italy | 21 | 20 |
 | Brazil | 20 | 20 |
-| Australia | 18 | 16 |
+| Australia | 19 | 17 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

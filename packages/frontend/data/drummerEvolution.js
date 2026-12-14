@@ -22016,21 +22016,83 @@ export const DRUMMER_EVOLUTION = {
 
       {
         id: 'john-longstreth-2006-origin-reunion',
-        era: 'Origin\'s Reunion & Technical Death Metal Dominance',
-        years: '2006-Present',
+        era: 'Origin\'s Reunion & the Rocket Shells/Premier Dual-Kit Years',
+        years: '2006-2009',
         startYear: 2006,
+        endYear: 2009,
+        description: 'Longstreth rejoined Angelcorpse for its 2006-2007 reunion while restarting Origin\'s main run, recording "Antithesis" (2008). A dated July 21, 2007 self-interview on Eternal Terror documents his actual gear for this window: "I currently have 2 kits, one is a carbon fiber, Rocket Shells kit that stays in Kansas for the Origin tours, and the other is my old Premier kit that I\'ve had since the 90\'s... I don\'t really believe in one specific company." Neither Pearl, Meinl, nor Scorpion Percussion is named anywhere in that piece. This corrects this profile\'s prior claim of an unsupported Pearl endorsement dated to 2006 — his confirmed Pearl/Meinl/Scorpion Percussion/ACD Unlimited rig is only independently dated from 2010 onward (see next era).',
+        albums: ['Origin - Antithesis (2008)'],
+        tours: ['Angelcorpse reunion tour (2006-2007)', 'Origin touring lineup (2006-2009)'],
+        evidence: [
+          { label: 'Eternal Terror · John Longstreth interview (July 21, 2007)', url: 'https://eternal-terror.com/?p=1123' },
+        ],
+        image: null,
+
+        gear: {
+          drums: {
+            item: 'Rocket Shells (carbon fiber) & Premier — dual-kit setup',
+            details: 'Carbon fiber Rocket Shells kit kept in Kansas for Origin tours; older Premier kit owned since the 1990s used outside touring',
+            notes: 'Per Longstreth\'s own July 21, 2007 interview on Eternal Terror. He states no fixed-brand preference as of this interview ("I don\'t really believe in one specific company"), so neither kit reflects a documented endorsement deal — these are his own words on the gear he was actually using that year.',
+            change: CHANGE_TYPES.NEW,
+          },
+          snare: {
+            item: 'Not publicly documented',
+            details: 'No specific model confirmed',
+            notes: 'The 2007 interview names only the two kits; no snare model is specified for this window.',
+            change: null,
+          },
+          cymbals: {
+            item: 'Not publicly documented',
+            details: 'No specific brand confirmed for this window',
+            notes: 'His Meinl endorsement is only confirmed from 2010 onward.',
+            change: null,
+          },
+          hardware: {
+            item: 'Not publicly documented',
+            details: 'No specific brand confirmed for this window',
+            notes: 'His ACD Unlimited/FootBlaster hardware relationship is only confirmed from 2010 onward.',
+            change: null,
+          },
+          sticks: {
+            item: 'Not publicly documented',
+            details: 'No specific model confirmed for this window',
+            notes: 'His Scorpion Percussion signature stick model is only confirmed from 2010 onward.',
+            change: null,
+          },
+        },
+
+        estimatedCost: {
+          original: 3200,
+          inflationAdjusted: 6900,
+          currency: 'USD',
+        },
+
+        keyChanges: [
+          'Rejoined Angelcorpse for its 2006-2007 reunion while restarting Origin\'s main run',
+          'Recorded "Antithesis" (2008)',
+          'A dated July 2007 interview documents a carbon-fiber Rocket Shells touring kit plus an older Premier kit, with no fixed-brand endorsement — correcting this profile\'s prior unsupported "Pearl since 2006" claim',
+        ],
+
+        videos: [],
+      },
+
+      {
+        id: 'john-longstreth-2010-pearl-era',
+        era: 'Origin\'s Technical Death Metal Dominance',
+        years: '2010-Present',
+        startYear: 2010,
         endYear: 2026,
-        description: 'Longstreth rejoined Angelcorpse for its 2006-2007 reunion while restarting Origin\'s main run, recording "Antithesis" (2008), "Entity" (2011), "Omnipresent" (2014), "Unparalleled Universe" (2017), and "Chaosmos" (2022) — a run of albums that cemented Origin\'s reputation for extreme technicality. He also filled in for regular drummer Hannes Grossmann on Hate Eternal\'s November 2018 US tour, and did extensive session work for Dying Fetus, Dim Mak, Gorguts, Unmerciful, Codex Ritual, Exhumed, and The Red Chord. This era is anchored by his confirmed Pearl Drums endorsement, Meinl Classics Custom Dark cymbal setup (8" Dark Splash, 14" Dark Hihats, 18" Dark China, plus a Generation X 12"/14" Trash Hat), his own Scorpion Percussion "Wee Heavy" signature drumsticks, and ACD Unlimited bass drum pedals paired with FootBlaster triggers — a rig built to sustain his high-speed blast beats and double-bass patterns.',
-        albums: ['Origin - Antithesis (2008)', 'Origin - Entity (2011)', 'Origin - Omnipresent (2014)', 'Origin - Unparalleled Universe (2017)', 'Origin - Chaosmos (2022)'],
-        tours: ['Angelcorpse reunion tour (2006-2007)', 'Origin touring lineup (2006-present)', 'Hate Eternal touring dates (fill-in, November 2018)'],
+        description: 'From 2010 onward, recording "Entity" (2011), "Omnipresent" (2014), "Unparalleled Universe" (2017), and "Chaosmos" (2022) — a run of albums that cemented Origin\'s reputation for extreme technicality. He also filled in for regular drummer Hannes Grossmann on Hate Eternal\'s November 2018 US tour, and did extensive session work for Dying Fetus, Dim Mak, Gorguts, Unmerciful, Codex Ritual, Exhumed, and The Red Chord. This era is anchored by his confirmed Pearl Drums endorsement, Meinl Classics Custom Dark cymbal setup (8" Dark Splash, 14" Dark Hihats, 18" Dark China, plus a Generation X 12"/14" Trash Hat), his own Scorpion Percussion "Wee Heavy" signature drumsticks, and ACD Unlimited bass drum pedals paired with FootBlaster triggers — a rig built to sustain his high-speed blast beats and double-bass patterns.',
+        albums: ['Origin - Entity (2011)', 'Origin - Omnipresent (2014)', 'Origin - Unparalleled Universe (2017)', 'Origin - Chaosmos (2022)'],
+        tours: ['Origin touring lineup (2010-present)', 'Hate Eternal touring dates (fill-in, November 2018)'],
         image: null,
 
         gear: {
           drums: {
             item: 'Pearl',
             details: 'Endorsement confirmed via his own Scorpion Percussion artist bio; specific kit model/shell sizes not independently documented',
-            notes: 'Pearl\'s own artist specification page could not be independently accessed for this profile (it blocks automated requests), so shell sizes and finish are omitted rather than guessed.',
-            change: CHANGE_TYPES.SIGNATURE,
+            notes: 'Pearl\'s own artist specification page could not be independently accessed for this profile (it blocks automated requests), so shell sizes and finish are omitted rather than guessed. The exact year Longstreth switched to Pearl is not independently documented; placed here (2010) to align with his otherwise-confirmed Meinl/Scorpion Percussion/ACD Unlimited signings, since a July 2007 interview rules out a 2006 start (he was running Rocket Shells/Premier kits then, see previous era).',
+            change: CHANGE_TYPES.SWITCH,
           },
           snare: {
             item: 'Not publicly documented',
@@ -22065,8 +22127,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Rejoined Angelcorpse for its 2006-2007 reunion while restarting Origin\'s main run',
-          'Recorded five Origin studio albums from "Antithesis" (2008) through "Chaosmos" (2022)',
+          'Recorded four Origin studio albums from "Entity" (2011) through "Chaosmos" (2022)',
           'Filled in for Hannes Grossmann on Hate Eternal\'s November 2018 US tour',
           'Established his Pearl, Meinl, Scorpion Percussion, and ACD Unlimited/FootBlaster endorsements, verified 2026-07-23',
         ],

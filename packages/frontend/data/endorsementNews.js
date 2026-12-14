@@ -4401,19 +4401,19 @@ export const ENDORSEMENT_TIMELINE = {
     name: 'John Longstreth',
     band: 'Origin',
     currentEndorsements: {
-      drums: { brand: 'Pearl', since: '2006' },
+      drums: { brand: 'Pearl', since: '2010' },
       cymbals: { brand: 'Meinl', model: 'Classics Custom Dark Series', since: '2000s' },
       sticks: { brand: 'Scorpion Percussion', model: '"Wee Heavy" Signature', since: '2010s' },
       hardware: { brand: 'ACD Unlimited', model: 'Bass Drum Pedals + FootBlaster Triggers', since: '2010s' },
     },
     timeline: [
       {
-        year: 2006,
+        year: 2010,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: null,
         to: 'Pearl',
-        notes: 'Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career (reunion onward, recording "Antithesis" through "Chaosmos"); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse and early Origin years',
+        notes: 'Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career, recording "Entity" (2011) through "Chaosmos" (2022); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse/early Origin years. A dated July 21, 2007 interview (eternal-terror.com) rules out a 2006 Pearl start — he names a carbon-fiber Rocket Shells kit (Origin touring) and an older Premier kit as his actual gear that year, with no brand endorsement ("I don\'t really believe in one specific company"). Pearl\'s exact signing year is not independently documented; placed at 2010 to align with his otherwise-confirmed Meinl/Scorpion Percussion/ACD Unlimited signings below, not a confirmed date in its own right.',
       },
       {
         year: 2010,

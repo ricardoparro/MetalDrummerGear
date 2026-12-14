@@ -20855,3 +20855,33 @@ Recomputed the rotation from scratch rather than trusting the prior "pantera...v
 4. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
 5. This week's GSC/indexation/LLM-citation cron snapshots (Monday 07:30+ UTC) hadn't landed yet at this run's 01:xx UTC timestamp — a later run today should pick up the fresh weekly L1/L2/L3 close-the-loop pass once they do.
 6. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed in the 12-07 snapshot, re-check once rotation reaches them.
+
+---
+
+## 2026-12-14 ~07:20 UTC run (bank-capped — 1 fresh depth proposal filed #11711, drum-chair watch already clean this week)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11708/#11709, already `ai-fix`-promoted at 06:25 but not yet unlabeled) → 20 after this run's filing. Well under the 45 top-up threshold, cleared to file up to 8. 2 open eligible `ai-fix` (unlabeled, non-hold). Today is Monday but this week's drum-chair sweep (group 3: sepultura/slayer/slipknot/testament/tool/vader/volto) already ran and logged clean at 01:16 UTC today — not repeating.
+
+### Audit
+- robots.txt (`api/robots.js`, grepped live): all 8 AI/LLM crawlers (GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Applebot-Extended, cohere-ai, Google-Extended) explicitly `Allow: /` — no regression.
+- Sitemap: 3128 URLs live (curled `sitemap.xml`), down from 3166 at the 01:16 UTC run — the drop is exactly 38, matching #11696's dead-tail removal (29 signature + 9 brand pages) having shipped and deployed. Confirms the cleanup landed clean.
+- `public/llms/*.md`: 32 top-level files + nested `gear/`/family subdirectories (2018 total `.md` under `public/llms/` recursively) — `llms.txt`/`llms-full.txt` both present.
+- Metrics fresh (07:14 UTC refresh). Instrument performance: GSC clicks (the standing comparison metric, not GA4 views) — homepage 0 (prior 2, tiny absolute magnitude), drum directory 0→0 (flat), drummer profiles 91 (prior 87, up), impressions 6,101. Guitar 0/0 (unlaunched, flat). Same small-magnitude read as the last several runs — not escalated.
+- Content-gap table: `ben koller` (63 impr, 1.59% CTR) still covered by open founder-review hold #11506 (cymbal-brand 3-way conflict) — not re-filed. `joey jordison drum set` (87 impr, 1.15% CTR) still the long-reconfirmed known oscillator (`learned-patterns.md`, fix already shipped #3059) — holding, not re-filing.
+- `.agents/seo/gsc-watch-snapshot.md` / `indexation-snapshot.md` still dated 2026-12-07 — this week's Monday 07:30+ UTC cron refresh hadn't landed yet at this run's timestamp. A later run today should pick up the fresh weekly L1/L3 close-the-loop pass once it does.
+- L2: latest `.agents/seo/llm-citation-history/2026-12-07.json` — 23/100 cited (noisy band, consistent with the 13-39 oscillation range across the last 9 weekly snapshots; not a new signal). #11709 (hand-curated-subset tracking split) already filed and promoted this morning to cut through exactly this noise going forward — nothing further to action here.
+
+### This run's work
+**#11711 — FAQ schema for 8 live `/vs/` comparison pages missing `faqs` (zero new facts):** Surveyed all 227 `drummerComparisons.js` entries; 172 already have `faqs`, 55 don't. Cross-referenced against the sitemap's actual gate (`VS_DEMAND_DRUMMERS` set + curated list, `api/sitemap.js:269-280`/`759-774`) to find the subset that's actually live and indexable — **22 live pages have zero FAQ schema**, pure missed depth on pages that already earn indexation (Rule 2/3 territory: existing-URL enrichment + citable-fact structure). Confirmed `faqs` already auto-wires into FAQPage JSON-LD with no component change needed (`packages/frontend/App.js:22122-22133`). Picked the first 8 (highest-profile entities per this week's GSC/GA4 top rows: Joey Jordison, Lars Ulrich, Dave Lombardo, Mike Portnoy, George Kollias, Danny Carey, Mario Duplantier, Tomas Haake, John Otto) and hand-wrote 3 Q&A per page, each one a pure restatement of that same entry's own existing `comparison.*`/`verdict` strings — deliberately avoided any fact currently in a founder-review hold (checked Dave Lombardo's cymbal-switch-year hold #11451 and Mario Duplantier's tom-configuration hold #11249 don't overlap with what I wrote — no year or tom-config claim made for either). Dedup-checked all 8 slugs individually (`gh issue list --state open --search "<slug>"`) — no conflicts beyond the generic #2211 umbrella. Exact line-numbered before/after + a Verify section with a one-liner that asserts all 8 entries end up with exactly 3 faqs each. Remaining 14 live pages still missing faqs flagged in the issue as a natural batch 2 — not filing until batch 1 ships clean (standing campaign-class caveat: no next batch without confirming this batch's content is correct first).
+
+### State delta
+- Proposal bank: 19 → 20 open (1 new: #11711, untriaged going into next CEO run)
+- Sitemap: 3166 → 3128 (−38, #11696 dead-tail removal confirmed shipped)
+
+### Next run
+1. Watch #11711 through CEO triage/Roadie; once it ships clean, the next natural pick is batch 2 of the same FAQ-depth pattern on the remaining 14 live `drummerComparisons.js` entries without `faqs` (listed in #11711's body) — verify batch 1's content didn't drift before starting batch 2.
+2. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+3. This week's GSC/indexation/LLM-citation cron snapshots (Monday 07:30+ UTC) still hadn't landed at this run's ~07:20 UTC timestamp — next run should pick up the fresh weekly L1/L3 pass once available.
+4. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed as of the 12-07 snapshot, re-check once rotation reaches them.
+5. No open `[Guitar/…]`/`[Rig review/…]`/`[Drum review/…]` slot conflicts this run — guitar lane paused per the appended brief, #11708 still the one open guitar catalog proposal.

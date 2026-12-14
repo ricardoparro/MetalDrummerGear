@@ -30,8 +30,9 @@ shape — output went to zero while the backlog was non-empty.
 | `roadie.yml` | 14 | Daytime-only; 14h covers the overnight gap so a quiet night never trips stale. |
 | `roadie-night-fleet.yml` | 24 | |
 | PR merger | 1 | [Hopper](runner-pilot.md) reports via the `ops-pr-merger` label every scheduled pass. If `pr-merger.yml` is reactivated, monitoring uses its hosted runs. |
-| `ceo-agent.yml` | 3 | |
-| `seo-agent.yml` | 3 | |
+| `ceo-agent.yml` | 7 | Runs every six hours with an hour of scheduling slack. |
+| `seo-agent.yml` | 7 | Same cadence as editorial approval. |
+| `daily-digest.yml` | 14 | Checks the last completed run on main, including confirmation of Telegram delivery. |
 | `check-gsc-watched-queries.yml` (L1) | 168 | Weekly. |
 | `check-llm-citations.yml` (L2) | 168 | Weekly. |
 | `check-indexation.yml` (L3) | 168 | Weekly. |
@@ -43,23 +44,23 @@ after ~3h of silence, Roadie after ~29h, the weekly verifiers after ~15 days.
 ## Outputs
 
 - **Telegram** — on any alert, one HTML message: `🚨 Loop Watchdog` + a bullet
-  list of alerts + a link to the Actions tab. Reuses `postToTelegram` verbatim
-  from `generate-digest.cjs` (`TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`; silently
-  skips if the secrets are missing).
+  list of alerts and a link to the Actions tab. The watchdog, digest and search
+  alerts use the same Telegram client. A failed connection can retry once over
+  IPv4 before sending the request. An ambiguous response after transmission
+  needs inspection to avoid duplicate messages. A missing confirmation fails
+  the hosted job. The watchdog still records the incident in GitHub.
 - **Umbrella issue** — a single durable record titled `🚨 Loop Watchdog …`,
   label `ops`, with a hidden marker. Upserted like the other loops: **open** when
   the first alert appears, **edit in place + comment** while alerts persist,
   **close** with an all-clear comment when everything passes again.
-- **Weekly heartbeat** — when healthy, the watchdog is silent *except* on the
-  heartbeat day (`WATCHDOG_HEARTBEAT_DAY`, default `Mon`), when it sends a
-  `✅ all loops healthy` Telegram so that silence can't be mistaken for "the
-  watchdog itself died".
+- **Weekly heartbeat** — when healthy, the watchdog sends one confirmation on
+  the first attempt of the 07:00 UTC schedule on the heartbeat day
+  (`WATCHDOG_HEARTBEAT_DAY`, default `Mon`).
 
 ## Behaviour guarantees
 
-- **A detected problem is success.** The job never exits non-zero on an alert —
-  only on the watchdog's own internal error. So a red watchdog run means the
-  watchdog broke, not the pipeline.
+- **A reported incident counts as success.** A red watchdog run means the
+  check or one of its reporting steps failed. Check the incident issue too.
 - **Quiet by default.** No Telegram on a healthy non-heartbeat run.
 
 ## Pieces
@@ -67,7 +68,7 @@ after ~3h of silence, Roadie after ~29h, the weekly verifiers after ~15 days.
 | File | Role |
 | --- | --- |
 | `.agents/scripts/watchdog.cjs` | Pure Node. Collects state from the GitHub REST API, runs the pure alert evaluators, sends Telegram + upserts the umbrella issue. |
-| `.github/workflows/watchdog.yml` | Cron `0 7,13,19 * * *` + `workflow_dispatch`. `permissions: contents: read, issues: write`. Runs `--self-test` as a gate, then the live check. |
+| `.github/workflows/watchdog.yml` | Runs at 07:00, 13:00 and 19:00 UTC or on manual dispatch. Reads Actions and repository data and maintains the incident issue. Runs `--self-test` and offline Telegram tests before the live check. |
 
 ## Flags
 

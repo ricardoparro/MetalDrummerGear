@@ -20,7 +20,8 @@ on:
   workflow_dispatch:
   schedule:
     # 07/13/19 UTC: post-night-fleet morning, midday, evening.
-    - cron: '0 7,13,19 * * *'
+    - cron: '0 7 * * *'
+    - cron: '0 13,19 * * *'
 
 permissions:
   contents: read
@@ -46,10 +47,13 @@ jobs:
 
       # Gate: the pure alert-evaluation logic must pass before we trust a run.
       - name: Self-test (pure fixtures, no network)
-        run: node .agents/scripts/watchdog.cjs --self-test
+        run: |
+          node .agents/scripts/watchdog.cjs --self-test
+          node --test tests/telegram-delivery.test.mjs
 
       - name: Run watchdog
         env:
+          WATCHDOG_SCHEDULE: ${{ github.event.schedule }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO: ${{ github.repository }}

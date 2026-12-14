@@ -2,6 +2,7 @@
 // Dates are Search Console reporting dates. December 11 was a partial launch day.
 const fs = require('node:fs');
 const path = require('node:path');
+const { telegram } = require('./telegram.cjs');
 const { sections, pageRegex } = require('./instrument-metrics.cjs');
 const statePath = path.join(__dirname, '../seo/traffic-alert-state.json');
 const launch = '2026-12-11';
@@ -121,16 +122,6 @@ function evaluate(snapshot, active = {}) {
     'https://search.google.com/search-console/performance/search-analytics',
   ].join('\n') : null;
   return { next, message };
-}
-
-async function telegram(method, fields = {}) {
-  const { TELEGRAM_BOT_TOKEN: token, TELEGRAM_CHAT_ID: chat_id } = process.env;
-  if (!token || !chat_id) throw new Error('Missing Telegram configuration');
-  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ chat_id, ...fields }), signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok || !(await res.json()).ok) throw new Error(`Telegram ${method} failed (HTTP ${res.status})`);
 }
 
 async function run(snapshot, state, send) {

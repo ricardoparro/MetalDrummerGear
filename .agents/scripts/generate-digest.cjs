@@ -22,6 +22,7 @@
  *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
  */
 
+const { postToTelegram } = require('./telegram.cjs');
 const statusReport = require('./project-status.cjs');
 const fs = require('fs');
 const path = require('path');
@@ -625,50 +626,6 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   return lines.join('\n');
 }
 
-function postToTelegram(text) {
-  const token = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) {
-    process.stderr.write('Telegram skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing.\n');
-    return Promise.resolve(false);
-  }
-  const body = JSON.stringify({
-    chat_id: chatId,
-    text,
-    parse_mode: 'HTML',
-    disable_web_page_preview: true,
-  });
-  return new Promise((resolve) => {
-    const req = https.request({
-      method: 'POST',
-      hostname: 'api.telegram.org',
-      path: `/bot${token}/sendMessage`,
-      headers: {
-        'Content-Type': 'application/json',
-        'Content-Length': Buffer.byteLength(body),
-      },
-    }, (res) => {
-      let chunks = '';
-      res.on('data', (c) => chunks += c);
-      res.on('end', () => {
-        let confirmed = false;
-        try { confirmed = JSON.parse(chunks).ok === true; } catch { /* Invalid response. */ }
-        if (res.statusCode >= 200 && res.statusCode < 300 && confirmed) {
-          process.stderr.write('Telegram: sent.\n');
-          resolve(true);
-        } else {
-          process.stderr.write(`Telegram failed (${res.statusCode})\n`);
-          resolve(false);
-        }
-      });
-    });
-    req.setTimeout(15000, () => req.destroy());
-    req.on('error', () => { process.stderr.write('Telegram connection failed.\n'); resolve(false); });
-    req.write(body);
-    req.end();
-  });
-}
-
 module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount };
 
 if (require.main === module) (async () => {
@@ -707,9 +664,7 @@ if (require.main === module) (async () => {
   fs.writeFileSync(path.join(HISTORY_DIR, `${stamp}.md`), markdown);
   process.stderr.write(`Wrote ${DIGEST_FILE} (${markdown.length} chars)\n`);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'generated=true\n');
-  if (!await postToTelegram(telegramText) && process.env.GITHUB_ACTIONS === 'true') {
-    throw new Error('Telegram delivery not confirmed');
-  }
+  await postToTelegram(telegramText);
 
   process.exit(0);
 })().catch(e => {

@@ -18,14 +18,13 @@
  * it stays silent — except a weekly "all loops healthy" heartbeat (Mondays) so
  * that silence can't be confused with "the watchdog itself died".
  *
- * Reuses generate-digest.cjs conventions verbatim: the GitHub REST helper style
- * (Bearer GITHUB_TOKEN, api.github.com) and postToTelegram (HTML, resolves
- * false if the Telegram secrets are missing).
+ * A hosted notification must receive Telegram's confirmation. An incident
+ * still gets an umbrella issue if delivery fails.
  *
  * Required env:
  *   GITHUB_TOKEN  (+ REPO or GITHUB_REPOSITORY)
+ *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID for hosted notifications
  * Optional env:
- *   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
  *   WATCHDOG_HEARTBEAT_DAY (default 'Mon') — weekday for the healthy heartbeat
  *
  * Flags:
@@ -39,10 +38,10 @@
  */
 
 const https = require('https');
+const { postToTelegram } = require('./telegram.cjs');
 const { hopperResult } = require('./merger-health.cjs');
 
 const REPO = process.env.REPO || process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
-const HEARTBEAT_DAY = process.env.WATCHDOG_HEARTBEAT_DAY || 'Mon';
 
 const ISSUE_MARKER = '<!-- loop-watchdog-umbrella -->';
 const ISSUE_TITLE_PREFIX = '🚨 Loop Watchdog';
@@ -59,15 +58,10 @@ const CRITICAL_WORKFLOWS = [
   { file: 'roadie.yml', name: 'Roadie', intervalH: 14 },
   { file: 'roadie-night-fleet.yml', name: 'Roadie Night Fleet', intervalH: 24 },
   { file: 'pr-merger.yml', name: 'PR Merger', intervalH: 1 },
-  // CEO cron throttled to every 3h (2026-07-23); use 4h so a single skipped
-  // run (e.g. a subscription-limit window) doesn't trip the stale check.
-  // CEO cron throttled to every 6h (2026-07-28); 7h leaves a little slack so a
-  // single skipped run (e.g. a quota window) doesn't trip the stale check.
+  // Both production agents run every six hours with some scheduling jitter.
   { file: 'ceo-agent.yml', name: 'CEO Agent', intervalH: 7 },
-  // SEO Agent's cron is '0 7,19 * * *' (2026-07-28: 12×/day → 2×/day) — the two
-  // slots are 12h apart, so 12h is the true expected interval; the stale check
-  // only fires past 2×+buffer (25h), i.e. a full day of silence.
-  { file: 'seo-agent.yml', name: 'SEO Agent', intervalH: 12 },
+  { file: 'seo-agent.yml', name: 'SEO Agent', intervalH: 7 },
+  { file: 'daily-digest.yml', name: 'Daily Digest', intervalH: 14 },
   { file: 'gear-editor.yml', name: 'Gear History Editor', intervalH: 24 },
   { file: 'seo-alerts.yml', name: 'Search traffic alerts', intervalH: 14 },
   { file: 'check-gsc-watched-queries.yml', name: 'GSC Watch (L1)', intervalH: 168 },
@@ -193,50 +187,6 @@ function ghWrite(method, urlPath, payload) {
       });
     });
     req.on('error', reject);
-    req.write(body);
-    req.end();
-  });
-}
-
-// ===========================================================================
-// Telegram — copied verbatim from generate-digest.cjs.
-// ===========================================================================
-function postToTelegram(text) {
-  const token = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) {
-    process.stderr.write('Telegram skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing.\n');
-    return Promise.resolve(false);
-  }
-  const body = JSON.stringify({
-    chat_id: chatId,
-    text,
-    parse_mode: 'HTML',
-    disable_web_page_preview: true,
-  });
-  return new Promise((resolve) => {
-    const req = https.request({
-      method: 'POST',
-      hostname: 'api.telegram.org',
-      path: `/bot${token}/sendMessage`,
-      headers: {
-        'Content-Type': 'application/json',
-        'Content-Length': Buffer.byteLength(body),
-      },
-    }, (res) => {
-      let chunks = '';
-      res.on('data', (c) => chunks += c);
-      res.on('end', () => {
-        if (res.statusCode >= 200 && res.statusCode < 300) {
-          process.stderr.write('Telegram: sent.\n');
-          resolve(true);
-        } else {
-          process.stderr.write(`Telegram failed (${res.statusCode}): ${chunks.slice(0, 300)}\n`);
-          resolve(false);
-        }
-      });
-    });
-    req.on('error', (e) => { process.stderr.write(`Telegram error: ${e.message}\n`); resolve(false); });
     req.write(body);
     req.end();
   });
@@ -508,8 +458,11 @@ async function latestRun(wf) {
     }
   }
   try {
+    // The evening digest starts at the same time as this check. A pending
+    // attempt cannot resolve an earlier Telegram delivery failure.
+    const filter = wf.file === 'daily-digest.yml' ? 'branch=main&status=completed&' : '';
     const data = await ghRequest('GET',
-      `/repos/${REPO}/actions/workflows/${wf.file}/runs?per_page=1`);
+      `/repos/${REPO}/actions/workflows/${wf.file}/runs?${filter}per_page=1`);
     return (data && data.workflow_runs && data.workflow_runs[0]) || null;
   } catch (e) {
     // A 404 means the workflow file doesn't exist on the default branch yet —
@@ -1007,9 +960,18 @@ function selfTest() {
 // ===========================================================================
 // Main live path.
 // ===========================================================================
-function isHeartbeatDay(now = new Date()) {
+function heartbeatDue(now, env = process.env) {
   const day = now.toLocaleDateString('en-US', { weekday: 'short', timeZone: 'UTC' }); // e.g. "Mon"
-  return day === HEARTBEAT_DAY;
+  return day === (env.WATCHDOG_HEARTBEAT_DAY || 'Mon') &&
+    env.WATCHDOG_SCHEDULE === '0 7 * * *' && env.GITHUB_RUN_ATTEMPT === '1';
+}
+
+async function reportIncident(alerts, now, notify = postToTelegram, record = upsertUmbrellaIssue) {
+  try {
+    await notify(buildTelegramText(alerts, now));
+  } finally {
+    await record(alerts, now);
+  }
 }
 
 async function run({ dryRun }) {
@@ -1048,27 +1010,26 @@ async function run({ dryRun }) {
   process.stderr.write(`  ${alerts.length} alert(s).\n`);
 
   if (alerts.length > 0) {
-    const text = buildTelegramText(alerts, now);
     if (dryRun) {
+      const text = buildTelegramText(alerts, now);
       process.stdout.write('\n--- TELEGRAM (dry-run) ---\n' + text + '\n');
       process.stdout.write('\n--- ISSUE BODY (dry-run) ---\n' + buildIssueBody(alerts, now) + '\n');
     } else {
-      await postToTelegram(text);
-      await upsertUmbrellaIssue(alerts, now);
+      await reportIncident(alerts, now);
     }
   } else {
     // Healthy. Close any lingering umbrella issue, then maybe heartbeat.
     if (dryRun) {
       process.stdout.write('\nNo alerts. (Would close umbrella issue if open.)\n');
-      if (isHeartbeatDay(now)) {
+      if (heartbeatDue(now)) {
         process.stdout.write('\n--- TELEGRAM heartbeat (dry-run) ---\n' + buildHeartbeatText(now) + '\n');
       }
     } else {
       await upsertUmbrellaIssue(alerts, now);
-      if (isHeartbeatDay(now)) {
+      if (heartbeatDue(now)) {
         await postToTelegram(buildHeartbeatText(now));
       } else {
-        process.stderr.write('  Healthy, not heartbeat day — staying silent.\n');
+        process.stderr.write('  Healthy. No weekly heartbeat due.\n');
       }
     }
   }
@@ -1078,7 +1039,7 @@ async function run({ dryRun }) {
 // ===========================================================================
 // Entry point.
 // ===========================================================================
-(async () => {
+if (require.main === module) (async () => {
   const args = process.argv.slice(2);
   if (args.includes('--self-test')) {
     const ok = selfTest();
@@ -1094,6 +1055,7 @@ async function run({ dryRun }) {
 });
 
 module.exports = {
+  heartbeatDue, reportIncident,
   evalWorkflowFailure, evalWorkflowStale, evalRoadieDrought,
   evalSnapshotFreshness, evaluateAll, buildTelegramText, buildIssueBody,
 };

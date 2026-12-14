@@ -36,6 +36,7 @@ lines.push('');
 lines.push(`**Generated:** ${report.generatedAt}`);
 lines.push(`**Providers used:** ${providers.join(', ') || '(none)'}` + (report.providersSkipped?.length ? `  (skipped: ${report.providersSkipped.map(s => `${s.name} — missing ${s.missing}`).join('; ')})` : ''));
 lines.push(`**Queries:** ${report.queriesTotal} total — ✅ **${report.queriesCitedAny}** cite us | ❌ **${report.queriesNotCitedAny}** do not | ⚠️ ${report.queriesErrored} errored`);
+lines.push(`**Curated-only (stable, non-rotating) cited:** ${report.curatedQueriesCitedAny}/${report.curatedQueriesTotal}`);
 lines.push('');
 lines.push('## What this is');
 lines.push('');

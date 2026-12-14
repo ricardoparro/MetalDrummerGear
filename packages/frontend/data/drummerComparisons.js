@@ -39,6 +39,11 @@ export const drummerComparisons = {
       influence: 'Mario influenced modern progressive death metal. Tomas pioneered the djent movement and polyrhythmic metal.',
     },
     verdict: 'Two masters of progressive metal drumming. Mario brings organic power and tribal energy. Tomas delivers robotic precision and mathematical complexity. Both have redefined what\'s possible behind the kit.',
+    faqs: [
+      { q: 'Mario Duplantier vs Tomas Haake: whose style is more technical?', a: 'Mario Duplantier combines tribal rhythms with technical death metal in Gojira, using raw power, endurance, and explosive fills. Tomas Haake invented djent drumming with polyrhythmic complexity and machine-like precision in Meshuggah.' },
+      { q: 'What gear do Mario Duplantier and Tomas Haake use?', a: 'Mario Duplantier endorses a Zildjian A Custom/K Custom cymbal array for dark, complex tones. Tomas Haake plays Sonor drums with Sabian cymbals for focused attack.' },
+      { q: 'How have Mario Duplantier and Tomas Haake influenced progressive metal?', a: 'Mario Duplantier influenced modern progressive death metal with Gojira. Tomas Haake pioneered the djent movement and polyrhythmic metal with Meshuggah.' },
+    ],
   },
 
   // Death Metal Speed Kings
@@ -73,6 +78,11 @@ export const drummerComparisons = {
       influence: 'Joey proved nu-metal could be technically extreme. John showed nu-metal\'s rhythmic connection to hip-hop and funk.',
     },
     verdict: 'Joey Jordison redefined nu-metal\'s technical ceiling. John Otto exemplified groove-based nu-metal drumming. Together they represent the genre\'s full spectrum.',
+    faqs: [
+      { q: 'What\'s the difference between Joey Jordison\'s and John Otto\'s drumming styles?', a: 'Joey Jordison brought extreme metal intensity to nu-metal with blast beats and speed. John Otto focused on groove, hip-hop influenced rhythms and pocket.' },
+      { q: 'What drums did Joey Jordison and John Otto play?', a: 'Joey Jordison played Pearl drums with custom kits. John Otto plays an OCDP (Orange County Drum & Percussion) custom kit with emphasis on tight, punchy tones.' },
+      { q: 'How did Joey Jordison and John Otto influence nu-metal drumming?', a: 'Joey Jordison proved nu-metal could be technically extreme. John Otto showed nu-metal\'s rhythmic connection to hip-hop and funk.' },
+    ],
   },
 
   // Progressive Legends
@@ -90,6 +100,11 @@ export const drummerComparisons = {
       influence: 'Mike shaped 90s progressive metal through Dream Theater. Danny defined Tool\'s unique sound and influenced modern prog rock.',
     },
     verdict: 'Mike Portnoy epitomizes technical progressive metal. Danny Carey represents artistic, spiritual drumming. Both are genre-defining visionaries.',
+    faqs: [
+      { q: 'Mike Portnoy vs Danny Carey: whose technique is more complex?', a: 'Mike Portnoy excels at rapid-fire transitions and theatrical fills for Dream Theater. Danny Carey masters polyrhythmic patterns and electronic integration for Tool.' },
+      { q: 'What gear do Mike Portnoy and Danny Carey use?', a: 'Mike Portnoy plays Tama drums with Sabian cymbals. Danny Carey uses Sonor drums with Paiste cymbals, including custom Mandala pads.' },
+      { q: 'How have Mike Portnoy and Danny Carey shaped progressive metal?', a: 'Mike Portnoy shaped 90s progressive metal through Dream Theater. Danny Carey defined Tool\'s unique sound and influenced modern prog rock.' },
+    ],
   },
 
   // Speed Icons
@@ -260,6 +275,11 @@ export const drummerComparisons = {
       influence: 'Lars shaped how millions perceive metal drumming through Metallica\'s commercial success. Joey proved extreme techniques could work in mainstream metal.',
     },
     verdict: 'Lars Ulrich co-founded the biggest metal band in history and became the voice of the metal drummer. Joey Jordison revolutionized what a masked metal drummer could achieve. Both transcended their eras to become immortal icons of heavy music.',
+    faqs: [
+      { q: 'Lars Ulrich vs Joey Jordison: who has the more technical style?', a: 'Lars Ulrich favors mid-tempo stomps with powerful fills and iconic ride patterns. Joey Jordison combined death metal speed with theatrical showmanship on a rotating drum kit.' },
+      { q: 'What gear do Lars Ulrich and Joey Jordison use?', a: 'Lars Ulrich plays Tama Starclassic with Zildjian cymbals and Ahead sticks. Joey Jordison endorsed Pearl drums with Paiste cymbals for aggressive attack.' },
+      { q: 'How did Lars Ulrich and Joey Jordison influence metal drumming?', a: 'Lars Ulrich shaped how millions perceive metal drumming through Metallica\'s commercial success. Joey Jordison proved extreme techniques could work in mainstream metal.' },
+    ],
   },
 
   // Issue #598: Danny Carey vs Mario Duplantier - Progressive Titans
@@ -277,6 +297,11 @@ export const drummerComparisons = {
       influence: 'Danny defined Tool\'s unique sound and influenced a generation of progressive rock drummers. Mario pioneered the "environmental metal" drumming style with Gojira.',
     },
     verdict: 'Danny Carey is the philosopher-drummer whose mathematical approach created Tool\'s sonic universe. Mario Duplantier is the primal force whose organic power drives Gojira\'s environmental message. Both represent the pinnacle of thinking drummers.',
+    faqs: [
+      { q: 'Danny Carey vs Mario Duplantier: how do their styles compare?', a: 'Danny Carey creates hypnotic, spiritual progressive rock with occult undertones for Tool. Mario Duplantier combines tribal rhythms with technical death metal for Gojira\'s environmental metal.' },
+      { q: 'What gear do Danny Carey and Mario Duplantier play?', a: 'Danny Carey plays Sonor drums with Paiste cymbals and custom Mandala pads. Mario Duplantier endorses Tama drums with a Zildjian A Custom/K Custom cymbal array for dark, complex tones.' },
+      { q: 'What is Danny Carey\'s and Mario Duplantier\'s influence on progressive metal?', a: 'Danny Carey defined Tool\'s unique sound and influenced a generation of progressive rock drummers. Mario Duplantier pioneered the "environmental metal" drumming style with Gojira.' },
+    ],
   },
 
   // Issue #2297: Gene Hoglan vs Tomas Haake - Atomic Clock vs Djent Architect
@@ -451,6 +476,11 @@ export const drummerComparisons = {
       influence: 'Joey proved extreme techniques could work in mainstream metal. Dave defined the Slayer sound that influenced all of extreme metal.',
     },
     verdict: 'Two generations of extreme metal. Dave Lombardo invented thrash drumming; Joey Jordison brought it to a new audience. Both pushed the limits of speed and intensity.',
+    faqs: [
+      { q: 'Joey Jordison vs Dave Lombardo: who drummed faster?', a: 'Joey Jordison combined death metal speed with theatrical showmanship on a rotating kit for Slipknot. Dave Lombardo revolutionized double bass and blast beats in thrash metal with Slayer.' },
+      { q: 'What drums and cymbals do Joey Jordison and Dave Lombardo play?', a: 'Joey Jordison played Pearl drums with Paiste cymbals. Dave Lombardo uses Tama Starclassic Walnut/Birch drums with Paiste RUDE cymbals for aggressive cut.' },
+      { q: 'What is Joey Jordison\'s and Dave Lombardo\'s legacy in extreme metal?', a: 'Dave Lombardo defined the Slayer sound that influenced all of extreme metal. Joey Jordison proved extreme techniques could work in mainstream metal, bringing it to a new audience.' },
+    ],
   },
 
   // Issue #691: Top 20 SEO Comparison Pages - Progressive Metal
@@ -616,6 +646,11 @@ export const drummerComparisons = {
       influence: 'Joey proved extreme techniques could work in mainstream metal. Mike shaped 90s progressive metal through Dream Theater.',
     },
     verdict: 'Two different paths to drumming greatness. Joey Jordison brought extreme metal to the masses. Mike Portnoy elevated progressive metal to new heights. Both are essential to understanding modern metal drumming.',
+    faqs: [
+      { q: 'Joey Jordison vs Mike Portnoy: nu-metal intensity or progressive artistry?', a: 'Joey Jordison brought extreme metal intensity to mainstream nu-metal with raw aggression in Slipknot. Mike Portnoy delivers theatrical prog metal with complex arrangements in Dream Theater.' },
+      { q: 'What gear do Joey Jordison and Mike Portnoy use?', a: 'Joey Jordison played Pearl drums with Paiste cymbals. Mike Portnoy uses Tama drums with Sabian cymbals for his iconic sound.' },
+      { q: 'How did Joey Jordison and Mike Portnoy shape metal drumming?', a: 'Joey Jordison proved extreme techniques could work in mainstream metal. Mike Portnoy shaped 90s progressive metal through Dream Theater.' },
+    ],
   },
 
   // Issue #2164: Batch 7 — Prog/Tech Metal Comparisons
@@ -4790,6 +4825,11 @@ export const drummerComparisons = {
       influence: 'Joey proved extreme metal technicality could exist inside a mainstream nu-metal act, influencing a generation of hybrid metal drummers. George raised the technical ceiling for sustained blast beats in death metal and became a leading voice in modern drum education.',
     },
     verdict: 'Joey Jordison brought extreme drumming into the mainstream through Slipknot\'s massive reach. George Kollias pushed sustained blast beat technicality further than almost anyone in death metal. Both share a Pearl drums foundation while representing different paths to extreme metal drumming mastery.',
+    faqs: [
+      { q: 'Joey Jordison vs George Kollias: whose blast beats are faster?', a: 'Joey Jordison combined blast beats with groove and showmanship at extreme tempos for Slipknot. George Kollias uses heel-toe double bass technique to sustain blast beats far longer than most drummers, a skill he has documented in his own instructional books, for Nile.' },
+      { q: 'What gear do Joey Jordison and George Kollias play?', a: 'Joey Jordison played Pearl drums with Paiste RUDE and 2002 series cymbals, using Promark signature sticks. George Kollias plays Pearl drums (Masterworks Series) with Zildjian cymbals (14" K Mastersound Hi-Hats, 17" & 18" K Custom Dark Crashes, 21" A Custom Mega Bell Ride, 18" China), Vic Firth sticks, and signature Pearl Demon XR pedals.' },
+      { q: 'How did Joey Jordison and George Kollias influence extreme metal drumming?', a: 'Joey Jordison proved extreme metal technicality could exist inside a mainstream nu-metal act. George Kollias raised the technical ceiling for sustained blast beats in death metal and became a leading voice in modern drum education.' },
+    ],
   },
 };
 

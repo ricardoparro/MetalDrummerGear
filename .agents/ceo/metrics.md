@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-14 01:10 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-14 06:20 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,89 +8,89 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 773 |
-| Sessions | 868 |
-| Page views | 1,154 |
-| Engagement rate | 46.31% |
-| Avg session (s) | 109 |
+| Active users | 794 |
+| Sessions | 893 |
+| Page views | 1,187 |
+| Engagement rate | 46.47% |
+| Avg session (s) | 110 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 72 | 45 |
-| /drummers | 32 | 6 |
-| /bpm | 27 | 2 |
-| /songs/fastest-metal-songs | 23 | 16 |
-| /guitar | 19 | 5 |
+| / | 74 | 47 |
+| /drummers | 33 | 7 |
+| /bpm | 28 | 3 |
+| /songs/fastest-metal-songs | 25 | 17 |
+| /guitar | 21 | 5 |
 | /articles/john-otto-drum-setup | 14 | 10 |
 | /drummer/frost | 14 | 3 |
 | /articles/images-and-words-drum-setup | 12 | 2 |
 | /articles/whats-in-joey-jordisons-kit | 12 | 11 |
-| /drummer/bill-ward | 10 | 10 |
+| /articles/nick-menza-drum-setup | 10 | 9 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 522 | 437 |
-| Direct | 339 | 331 |
-| Unassigned | 22 | 19 |
+| Organic Search | 539 | 451 |
+| Direct | 346 | 336 |
+| Unassigned | 31 | 27 |
 | Referral | 2 | 2 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 244 | 222 |
+| United States | 254 | 229 |
 | Singapore | 168 | 168 |
-| United Kingdom | 54 | 37 |
-| Canada | 36 | 28 |
-| Germany | 36 | 33 |
+| United Kingdom | 55 | 38 |
+| Canada | 38 | 30 |
+| Germany | 37 | 34 |
+| France | 21 | 16 |
 | Italy | 21 | 20 |
-| France | 20 | 15 |
-| Portugal | 20 | 11 |
+| Portugal | 21 | 12 |
 | Brazil | 19 | 19 |
 | China | 17 | 14 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 21,393 |
-| Clicks | 299 |
-| CTR | 1.40% |
-| Avg position | 8.5 |
+| Impressions | 26,085 |
+| Clicks | 357 |
+| CTR | 1.37% |
+| Avg position | 8.4 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| nick menza drum kit | 15 | 3 | 20.00% | 2.4 |
-| john otto drum kit | 20 | 2 | 10.00% | 4.0 |
-| mario duplantier drum kit | 26 | 2 | 7.69% | 11.1 |
-| abe cunningham cymbal setup | 3 | 1 | 33.33% | 7.0 |
+| nick menza drum kit | 17 | 4 | 23.53% | 2.4 |
+| john otto drum kit | 26 | 2 | 7.69% | 4.1 |
+| mario duplantier drum kit | 34 | 2 | 5.88% | 10.1 |
+| metalcore drum kit | 6 | 2 | 33.33% | 7.7 |
+| abe cunningham cymbal setup | 4 | 1 | 25.00% | 7.5 |
 | abe cunningham cymbals | 6 | 1 | 16.67% | 8.0 |
-| abe cunningham drum kit | 10 | 1 | 10.00% | 10.0 |
-| ben koller | 58 | 1 | 1.72% | 11.8 |
+| abe cunningham drum kit | 15 | 1 | 6.67% | 10.0 |
+| ben koller | 63 | 1 | 1.59% | 11.8 |
 | ben koller drum setup | 1 | 1 | 100.00% | 1.0 |
 | best china cymbal | 8 | 1 | 12.50% | 13.6 |
-| black sabbath drum kit | 4 | 1 | 25.00% | 4.3 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,499 | 97 | 1.49% | 7.6 |
-| deu | 657 | 26 | 3.96% | 9.0 |
-| gbr | 1,144 | 22 | 1.92% | 8.4 |
-| can | 962 | 19 | 1.98% | 8.0 |
-| aus | 732 | 12 | 1.64% | 7.9 |
-| ita | 316 | 10 | 3.16% | 7.5 |
-| jpn | 137 | 9 | 6.57% | 7.0 |
-| esp | 191 | 8 | 4.19% | 6.9 |
-| bra | 1,046 | 7 | 0.67% | 10.6 |
-| pol | 295 | 7 | 2.37% | 6.9 |
+| usa | 7,818 | 117 | 1.50% | 7.7 |
+| deu | 821 | 27 | 3.29% | 8.7 |
+| gbr | 1,375 | 27 | 1.96% | 8.5 |
+| can | 1,193 | 20 | 1.68% | 7.7 |
+| aus | 863 | 15 | 1.74% | 8.0 |
+| ita | 373 | 12 | 3.22% | 7.7 |
+| esp | 230 | 10 | 4.35% | 7.0 |
+| fra | 392 | 9 | 2.30% | 8.9 |
+| jpn | 161 | 9 | 5.59% | 7.0 |
+| pol | 349 | 9 | 2.58% | 6.9 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| ben koller | 58 | 1.72% | 11.8 | open issue to answer better |
-| joey jordison drum set | 73 | 1.37% | 11.2 | open issue to answer better |
+| ben koller | 63 | 1.59% | 11.8 | open issue to answer better |
+| joey jordison drum set | 87 | 1.15% | 10.8 | open issue to answer better |
 
 ## Instrument performance
 2026-12-05 – 2026-12-11 vs previous seven days. Selected paths only. — means unavailable.

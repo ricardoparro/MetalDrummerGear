@@ -19,7 +19,9 @@ on:
       - 'scripts/build.sh'
       - '.github/workflows/perf-budget.yml'
   push:
-    branches: [main]
+    # Bot-created PRs can have a workflow record but no runnable job. Check
+    # the actual worker branch on GitHub-hosted runners before it is deleted.
+    branches: [main, 'roadie/**', 'ralph/**']
     paths:
       - 'packages/frontend/**'
       - 'api/init/**'
@@ -41,6 +43,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:

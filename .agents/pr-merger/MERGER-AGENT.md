@@ -18,12 +18,14 @@ Repo: `ricardoparro/MetalDrummerGear`  ·  Base branch: `main`
   either**, so `mergeStateStatus` is CLEAN seconds after a PR opens.)
 - **CI gate enforced by the merger itself (2026-09-07).** Because nothing is required
   at the GitHub level, `merge.sh` keeps its own list `GATE_CHECKS` of check-run names
-  (currently `Bundle budget + homepage request graph` from `perf-budget.yml`) and, right
+  (bundle and homepage performance plus Vercel rewrite and catalog checks) and, right
   before every merge, reads the check runs on the PR's head SHA:
   - gate check **pending** (or not yet created and the commit is < 3 min old) → defer the
     PR to the next run (the gate's own `check_suite completed` event re-triggers us);
-  - gate check **absent** on an older commit → not applicable (the workflow's `paths:`
-    filter didn't match) → merge;
+  - gate check **absent** on an older commit → compare the full PR file list with
+    the reviewed workflow paths. Defer on a match, incomplete listing or changed head.
+    Bot-created PR workflows sometimes start zero jobs. Both gates also run on hosted
+    Roadie branch pushes. Only successful GitHub Actions checks count.
   - gate check **failed / cancelled / timed out / stuck > 45 min** → **HOLD**: comment once
     (`<!-- pr-merger-gate -->`), add `needs-human` to the linked issue, leave the PR open.
     Never reap a gate-held Roadie PR — a perf regression is not something to blindly

@@ -43,6 +43,24 @@ GATE_CHECKS=(
   "Bundle budget + homepage request graph"
   "Check vercel.json bot-UA rewrites vs api/meta handlers" # Includes catalog, photo and canonical tests
 )
+# Only reviewed, literal patterns. The parity test compares these with both
+# workflow triggers. Never load workflow files or code from a PR on the worker.
+PERF_PATHS=(
+  'packages/frontend/**' 'api/init/**' 'perf-budgets.json'
+  'scripts/check-bundle-budget.mjs' 'scripts/check-homepage-request-graph.mjs'
+  'scripts/build.sh' '.github/workflows/perf-budget.yml'
+)
+REWRITE_PATHS=(
+  '.github/workflows/check-vercel-rewrites.yml' 'scripts/check-vercel-rewrites.cjs'
+  'api/meta/**' 'api/guitar.js' 'lib/guitar/**' 'public/guitar.*' 'public/images/guitarists/**'
+  'packages/frontend/instruments.cjs' 'packages/frontend/scripts/ga-loader.cjs'
+  '.agents/scripts/generate-digest.cjs' '.agents/scripts/project-status.cjs'
+  '.agents/scripts/guitar-brief.mjs' '.agents/scripts/rig-editor.mjs'
+  '.github/workflows/gear-editor.yml' '.agents/scripts/instrument-metrics.cjs'
+  '.agents/scripts/seo-alerts.cjs' 'vercel.json' 'middleware.js' 'tests/**'
+  'scripts/generate-all-llms.cjs' 'scripts/generate-llms-vs.cjs'
+  'scripts/generate-llms-battles.cjs' 'package.json' 'package-lock.json'
+)
 GATE_GRACE_SECS=180          # a gate run may take a few seconds to appear on a fresh SHA
 GATE_STUCK_SECS=$((45 * 60)) # a gate still pending this long after the commit is treated as failed
 GATE_MARKER='<!-- pr-merger-gate -->'
@@ -74,14 +92,45 @@ comment_conflict_once() {
 }
 
 # ---- CI gate -----------------------------------------------------------------
+# Return both sides of renames. Never use a partial listing to excuse a
+# missing check. Recheck the head after pagination and again at merge time.
+changed_paths() {
+  local n="$1" sha="$2" files snapshot
+  files=$(gh api "repos/$REPO/pulls/$n/files?per_page=100" --paginate \
+    --jq '.[] | {filename,previous_filename,status}' 2>/dev/null) || return 1
+  snapshot=$(gh api "repos/$REPO/pulls/$n" --jq '[.head.sha,.changed_files]' 2>/dev/null) || return 1
+  jq -ers --argjson pr "$snapshot" --arg sha "$sha" '
+    def valid: type=="string" and length>0 and (test("[[:cntrl:]]")|not);
+    if $pr[0]==$sha and length>0 and length==$pr[1] and
+       (unique_by(.filename)|length)==length and
+       all(.[]; (.filename|valid) and
+          (if .status=="renamed" or .previous_filename!=null then (.previous_filename|valid) else true end))
+    then .[] | .filename, (.previous_filename // empty)
+    else error("Incomplete PR file list or head changed") end
+  ' <<<"$files"
+}
+
+# Path values are untrusted strings, never patterns. Bash ** matches across
+# directory boundaries. The single-star public/guitar.* glob must not.
+applies_to_pr() {
+  local paths="$1" path pattern
+  shift
+  while IFS= read -r path; do
+    for pattern in "$@"; do
+      if [[ "$pattern" == 'public/guitar.*' && "$path" == public/*/* ]]; then continue; fi
+      # Only the trusted workflow glob is expanded.
+      # shellcheck disable=SC2254
+      case "$path" in $pattern) return 0 ;; esac
+    done
+  done <<<"$paths"
+  return 1
+}
+
+# A missing check on an old commit may be a workflow with no jobs. Allow it
+# only if the complete diff proves that its path filter doesn't match.
 # Prints exactly one of: ok | pending | fail:<check name>|<html url>
-# Looks at the latest check run per name on the PR's head SHA. A gate check that
-# does not exist for the SHA is "not applicable" (its workflow has a `paths:`
-# filter) once the commit is older than GATE_GRACE_SECS; before that it may simply
-# not have been created yet, so we defer. Any API hiccup also defers — deferring is
-# always safe, merging blind is not.
 gate_state() {
-  local sha="$1" commit_date age_secs runs
+  local sha="$1" n="$2" commit_date age_secs runs paths=""
   [[ -z "$sha" ]] && { echo pending; return; }
   commit_date=$(gh api "repos/$REPO/commits/$sha" --jq '.commit.committer.date // ""' 2>/dev/null)
   # Unknown commit age → 0 (= "fresh"), so an API/date hiccup can only make us
@@ -92,14 +141,23 @@ gate_state() {
     [[ -n "$ts" ]] && age_secs=$(( $(date +%s) - ts ))
   fi
   runs=$(gh api "repos/$REPO/commits/$sha/check-runs?per_page=100" \
-    --jq '.check_runs[] | [.name, .status, (.conclusion // ""), (.html_url // "")] | @tsv' 2>/dev/null) \
+    --jq '.check_runs[] | select(.app.slug=="github-actions") | [.name, .status, (.conclusion // ""), (.html_url // "")] | @tsv' 2>/dev/null) \
     || { echo pending; return; }
   local name line status conclusion url
   for name in "${GATE_CHECKS[@]}"; do
     line=$(printf '%s\n' "$runs" | awk -F'\t' -v n="$name" '$1==n' | head -1)
     if [[ -z "$line" ]]; then
       (( age_secs < GATE_GRACE_SECS )) && { echo pending; return; }
-      continue   # older commit, no such check → workflow's paths filter did not match
+      if [[ -z "$paths" ]]; then
+        paths=$(changed_paths "$n" "$sha") || { echo pending; return; }
+        [[ -n "$paths" ]] || { echo pending; return; }
+      fi
+      case "$name" in
+        "${GATE_CHECKS[0]}") applies_to_pr "$paths" "${PERF_PATHS[@]}" && { echo pending; return; } ;;
+        "${GATE_CHECKS[1]}") applies_to_pr "$paths" "${REWRITE_PATHS[@]}" && { echo pending; return; } ;;
+        *) echo pending; return ;;
+      esac
+      continue
     fi
     status=$(printf '%s' "$line" | cut -f2)
     conclusion=$(printf '%s' "$line" | cut -f3)
@@ -109,7 +167,7 @@ gate_state() {
       echo pending; return
     fi
     case "$conclusion" in
-      success|neutral|skipped) ;;
+      success) ;;
       *) echo "fail:${name} (${conclusion:-no conclusion})|${url}"; return ;;
     esac
   done
@@ -145,7 +203,7 @@ hold_gate_failure() {
 # pending/failed it records the reason and returns 1.
 gated_merge() {
   local n="$1" sha="$2" gs
-  gs=$(gate_state "$sha")
+  gs=$(gate_state "$sha" "$n")
   case "$gs" in
     ok) merge_pr "$n" "$sha" && return 0
         SKIP[$n]=1; SKIPPED_LINES+=("#$n merge failed"); return 1 ;;
@@ -298,7 +356,7 @@ while :; do
             jq -e --arg b "$BASE" '.state=="OPEN" and .baseRefName==$b and .isDraft==false and .mergeStateStatus=="CLEAN" and (.labels|type=="array")' <<<"$ST" >/dev/null || break
             if is_blocked_by_label "$(jq -c .labels <<<"$ST")"; then break; fi
             HEAD_SHA=$(jq -r '.headRefOid // ""' <<<"$ST")
-            GS=$(gate_state "$HEAD_SHA")
+            GS=$(gate_state "$HEAD_SHA" "$CAND")
             case "$GS" in
               ok) merge_pr "$CAND" "$HEAD_SHA" && MERGED_THIS=1; break ;;
               pending) continue ;;   # CI gate still running → keep polling

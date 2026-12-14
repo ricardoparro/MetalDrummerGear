@@ -12,7 +12,7 @@
 
 ## Rehearsal
 
-On a compatible Linux test system with Bubblewrap, Bash, jq and GNU coreutils, run `bash .agents/pr-merger/offline-pilot.sh` from the repository root. The test uses a mock GitHub command in a temporary namespace with no external network, credentials, checkout mounts or Docker socket. The real merger should defer the draft, blocked, pending and failed fixtures and choose only the successful fixture. Never run untrusted branches on a privileged host.
+On a compatible Linux test system with Bubblewrap, Bash, jq and GNU coreutils, run `bash .agents/pr-merger/offline-pilot.sh` from the repository root. The test uses a mock GitHub command in a temporary namespace with no external network, credentials, checkout mounts or Docker socket. The merger should skip the draft, blocked, pending, failed and missing-check fixtures and choose only the successful fixture. Never run untrusted branches on a privileged host.
 
 ## What the pilot proved
 
@@ -29,6 +29,10 @@ The runner App can provision workers in the private control repository. A separa
 For rollback, disable the private workflow, turn off live mode and stop new workers. Reconcile all queued and running jobs, the last merge and any issue or branch updates. Only then enable and dispatch the original hosted `pr-merger.yml`. Verify the next run and the digest. Never enable both writers at once.
 
 Check one complete overnight cycle before moving another workload. Before changing visibility, verify access to the original workflow metadata from the private runner, branch protection, remaining Actions costs, Vercel author access and bot-generated PR checks.
+
+The 24-hour observation completed on 14 December with 97 successful probes and no missed samples. The worker timer remains active. The SEO and editorial comparisons still have read-only access.
+
+Both the performance and routing checks run on GitHub-hosted workers for matching Roadie branch pushes. A pull request workflow can exist without a single job. On 14 December this happened on two frontend changes whose performance checks succeeded only after merging. The merger now defers missing checks unless the full file list, including old paths on renames, proves the filter does not apply. If a check stays absent, inspect the hosted workflow and the exact head revision. Keep both sets of path filters in sync with the merger and run `node --test tests/merger-gates.test.mjs` after any change.
 
 ## Where to look
 

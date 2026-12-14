@@ -841,7 +841,7 @@ export const bands = {
     genres: ["death-metal", "progressive-death-metal"],
     status: "disbanded",
     metaTitle: "Death - Drummer History & Gear | MetalForge",
-    metaDescription: "Complete history of drummers for Death, the pioneering death metal band.",
+    metaDescription: "Richard Christy was Death's final drummer, following Gene Hoglan — explore the pioneering death metal band's full drummer history and gear.",
     summary: "Death, formed in 1984 by Chuck Schuldiner, is considered the pioneer of death metal.",
     keywords: ["death", "chuck schuldiner", "death metal", "gene hoglan", "richard christy", "drummer gear"],
     formerMembers: [

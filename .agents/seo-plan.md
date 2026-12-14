@@ -20824,3 +20824,34 @@ Found a genuine new gap: `death drummer` (25 impr) / `death drummers` (20 impr),
 3. `best cymbal set for metal` (51 impr, 0% CTR, pos 4.3) — still an unconfirmed lane after 3 runs of declining it; would need actual SERP-snippet inspection (not available to this agent) rather than more source-file reading to turn into a real fix. Stop re-checking it every run without a new angle.
 4. Drum-chair watch: next due Monday 2026-12-14, group 3 (pantera...volto).
 5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+## 2026-12-14 ~01:16 UTC run (bank-capped — 2 fresh proposals filed #11708-11709, drum-chair watch group 3 clean)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11704, already promoted `ai-fix` but not yet unlabeled) → 19 after this run's filing (the #11704 label appears to have been stripped by a CEO pass mid-run). Well under the 45 top-up threshold. 21 open `ai-fix`, 0 open PRs. Today is Monday — drum-chair watch due.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3166 URLs (down from the 3180 cited in the freeze doc / 3159 in last week's indexation snapshot — consistent with #11696's dead-tail drumstick-family removal having shipped).
+- Metrics fresh (01:10 UTC refresh). Instrument performance: compared GSC clicks specifically (not GA4 views) per standing instruction — homepage 0 clicks (prior 2, down but tiny absolute magnitude), drum directory 0→0 (flat), drummer profiles 91 clicks (prior 87, up), impressions 6,101. Guitar 0 clicks/0 impr (unlaunched, flat). GA4 view dips (homepage 55 vs 62, profiles 160 vs 187) are the same small-magnitude noise class as the last several runs — not escalated.
+- Content-gap table: `ben koller` (58 impr, 1.72% CTR) still covered by open hold #11506. `joey jordison drum set` (73 impr, 1.37% CTR) still the long-reconfirmed known oscillator. Neither re-filed.
+- `.agents/seo/gsc-watch-snapshot.md` / `indexation-snapshot.md` both still dated 2026-12-07 (this week's cron refresh — Mondays 07:30+ UTC — hadn't landed yet at this run's 01:xx UTC timestamp); re-checked the standing `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail-cleanup lead against both — still zero hits in either snapshot, rotation hasn't reached them yet, not actioned without evidence (same as last run's conclusion). Re-checked `best stainless steel/industrial drum sticks` family in the fresh 12-07 snapshot — still 6-19 impr/0 clicks both weeks, sub-actionable, no new angle.
+
+### Drum-chair watch (due today, group 3)
+Recomputed the rotation from scratch rather than trusting the prior "pantera...volto" note: `bands.js` now has 28 band keys (roster shrank since that note was written), so alphabetical groups of 7 put pantera in group 2, not group 3. ISO week 51 % 4 = 3 → **group 3 = sepultura, slayer, slipknot, testament, tool, vader, volto**. Searched all 7 (last ~14 days). Zero verified new permanent drummer changes: Sepultura (Nekrutman back from a brief Trivium fill-in, same drummer, not a change), Slayer (Bostaph's already-known 2026 reunion dates), Slipknot (only stale 2024 Casagrande news), Testament (Chris Dovas confirmed explicitly *temporary* touring fill-in for Lombardo, fails the permanent-change bar regardless of source count; a single unsourced "Jon Allen" rumor discarded, no 2nd source), Tool (no lineup news), Vader (Andrzejczyk unchanged since 2022), Volto! (Carey unchanged). Nothing cleared the 2-source bar — nothing to dedup-check, nothing filed. **Correction for future runs: the rotation groups have shifted since the roster count changed — re-derive groups from the current `bands.js` key count each time rather than reusing a cached "group N = these bands" note.**
+
+### This run's work
+1. **Guitar lane (#11708):** processed the scheduled brief. Primary candidate `[Guitar/javier-reyes]` (ESP) re-checked — model/rig still verify cleanly but the licensed-portrait gap found yesterday is unchanged (Commons API re-check: still only uncaptioned band shots in `Category:Animals_as_Leaders`). Fell through to fallback #1, `[Guitar/matt-heafy]` via Epiphone: Gibson/Epiphone's own Origins product page (model/specs), two independent dated 2014/2022 Premier Guitar Rig Rundowns (Kemper-profile era → back to a real EVH 5150III tube head, an explicit sourced observation), and a Commons portrait individually captioned `Category:Matt Heafy` (CC BY-SA 3.0 AT, Alfred Nitsch) — all verified independently, zero dedup hits, catalog at 9/30 once shipped.
+2. **L2 methodology fix (#11709):** scoped and filed the hand-curated-vs-rotating-gsc-derived citation-tracking split flagged as unactioned since 2026-11-17 and re-flagged in at least 4 learned-patterns.md entries (11-09/11-16/11-23/11-30) where the raw "/100 cited" headline had to be manually reconciled against the rotation each time. Read `check-llm-citations.cjs`'s `mergeQueries()` (confirmed each result already carries `_source: 'curated'|'gsc'`) and `render-llm-citation-issue.cjs`'s header block (line 38) to scope an exact, additive 2-line code change (no new pages/routes) that surfaces a stable curated-only cited/total count in the umbrella issue body going forward, next to the existing rotating headline. Dedup-checked (`gh issue list --search "curated-only cited llm citation"` / `"hand-curated-46"`) — no prior hits beyond the standing #2211 umbrella itself.
+
+### State delta
+- Proposal bank: 18 → 19 open (2 new: #11708, #11709, untriaged going into next CEO run)
+- Guitar catalog proposals: 0 → 1 open (#11708)
+
+### Next run
+1. Watch #11708/#11709 through CEO triage/Roadie; do not file another guitar proposal while #11708 is open (one-open-guitar-issue rule) or within 7 days of this filing.
+2. Next guitar brief lead (if #11708 clears): remaining unconsumed fallback candidates from today's brief were misha-mansoor (Jackson), tosin-abasi (Abasi Concepts), mark-morton (Jackson) — verify independently again, portrait first, before filing.
+3. Drum-chair watch: group rotation groups have shifted (28 bands now, not ~36-40) — next due Monday 2026-12-21, re-derive the group split fresh rather than reusing any cached "group N = these bands" note; group 0 = week%4==0 next.
+4. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+5. This week's GSC/indexation/LLM-citation cron snapshots (Monday 07:30+ UTC) hadn't landed yet at this run's 01:xx UTC timestamp — a later run today should pick up the fresh weekly L1/L2/L3 close-the-loop pass once they do.
+6. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed in the 12-07 snapshot, re-check once rotation reaches them.

@@ -33,7 +33,7 @@ cat > /tmp/bin/gh <<'FAKE'
 #!/bin/bash
 case "$*" in
   "pr list "*"--jq length") exit 2 ;;
-  "pr list "*) if [[ -e /tmp/deny ]]; then exit 1; fi; if [[ -f /tmp/would-merge ]]; then echo "[]"; exit 0; fi; echo '[{"number":1},{"number":2},{"number":3},{"number":4},{"number":6},{"number":5}]' ;;
+  "pr list "*) if [[ -e /tmp/deny ]]; then exit 1; fi; if [[ -f /tmp/would-merge ]]; then echo "[]"; exit 0; fi; echo '[{"number":1},{"number":2},{"number":3},{"number":4},{"number":6},{"number":7},{"number":5}]' ;;
   "pr view "*"--json comments"*) exit 1 ;;
   "pr view "*"--json body,title"*) exit 0 ;;
   "pr view "*)
@@ -46,11 +46,15 @@ case "$*" in
     case "$2" in
       */test-3/*) printf "Bundle budget + homepage request graph\tin_progress\t\t\n" ;;
       */test-4/*) printf "Bundle budget + homepage request graph\tcompleted\tfailure\t\n" ;;
-      */test-5/*) printf "Bundle budget + homepage request graph\tcompleted\tsuccess\t\nCheck vercel.json bot-UA rewrites vs api/meta handlers\tcompleted\tsuccess\t\n" ;;
+      */test-5/*) printf "Bundle budget + homepage request graph\tcompleted\tsuccess\t\nCheck vercel.json bot-UA rewrites vs api/meta handlers\tcompleted\tsuccess\t\nRegenerate public/llms and diff against committed output\tcompleted\tsuccess\t\n" ;;
+      */test-7/*) printf "Bundle budget + homepage request graph\tcompleted\tsuccess\t\n" ;;
     esac ;;
   "api repos/offline/demo/commits/test-6 "*) echo '2020-01-01T00:00:00Z' ;;
   "api repos/offline/demo/pulls/6/files?"*) echo '{"filename":"packages/frontend/data/drums.js","status":"modified"}' ;;
   "api repos/offline/demo/pulls/6 "*) echo '["test-6",1]' ;;
+  "api repos/offline/demo/commits/test-7 "*) echo '2020-01-01T00:00:00Z' ;;
+  "api repos/offline/demo/pulls/7/files?"*) echo '{"filename":"packages/frontend/data/drummerComparisons.js","status":"modified"}' ;;
+  "api repos/offline/demo/pulls/7 "*) echo '["test-7",1]' ;;
   "api "*) date -u +%FT%TZ ;;
   "pr comment 4 "*) exit 0 ;;
   "pr merge 5 "*"--match-head-commit test-5") echo 5 >> /tmp/would-merge ;;
@@ -71,10 +75,11 @@ grep -Fq '#2 held (blocking label)' /tmp/report
 grep -Fq '#3 CI gate still running' /tmp/report
 grep -Fq '#4 HELD' /tmp/report
 grep -Fq '#6 CI gate still running' /tmp/report
+grep -Fq '#7 CI gate still running' /tmp/report
 touch /tmp/deny
 if REPO=offline/demo timeout 12s bash /tmp/merge.sh > /tmp/denied; then exit 1; fi
 grep -Fq 'Cannot read PR queue' /tmp/denied
-echo 'PASS: offline merger simulated six PRs. Only the green fixture would merge. Missing checks defer. Queue errors stop the job.'
+echo 'PASS: offline merger simulated seven PRs. Only the green fixture would merge. Missing checks defer. Queue errors stop the job.'
 PAYLOAD
 }
 pilot "$@"

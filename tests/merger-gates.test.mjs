@@ -7,10 +7,12 @@ const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8'
 const script = read('.agents/pr-merger/merge.sh');
 const budget = 'Bundle budget + homepage request graph';
 const rewrite = 'Check vercel.json bot-UA rewrites vs api/meta handlers';
+const freshness = 'Regenerate public/llms and diff against committed output';
 const ok = name => [name,'completed','success','https://example.test/ci'].join('\t');
 
-test('merger matches both hosted workflow path filters and worker push triggers', () => {
-  for (const [prefix,workflow,name] of [['PERF','perf-budget',budget],['REWRITE','check-vercel-rewrites',rewrite]]) {
+test('merger matches all hosted workflow path filters and worker push triggers', () => {
+  for (const [prefix,workflow,name] of [['PERF','perf-budget',budget],['REWRITE','check-vercel-rewrites',rewrite],
+    ['FRESHNESS','check-llms-freshness',freshness]]) {
     const yaml = read('.github/workflows/' + workflow + '.yml');
     const patterns = script.split(prefix + '_PATHS=(')[1].split('\n)')[0];
     const expected = [...patterns.matchAll(/'([^']+)'/g)].map(m => m[1]).sort();
@@ -56,15 +58,33 @@ test('an older commit with a zero-job gate must still wait on the affected paths
   const guitar = 'lib/guitar/catalog.js';
   assert.equal(gate([drums]), 'pending');
   assert.equal(gate([drums],[ok(rewrite)]), 'pending');
-  assert.equal(gate([drums],[ok(budget)]), 'ok');
+  assert.equal(gate([drums],[ok(budget)]), 'pending');
+  assert.equal(gate([drums],[ok(budget),ok(freshness)]), 'ok');
   assert.equal(gate([guitar]), 'pending');
   assert.equal(gate([guitar],[ok(rewrite)]), 'ok');
   assert.equal(gate(['packages/frontend/instruments.cjs'],[ok(budget)]), 'pending');
-  assert.equal(gate([drums,guitar],[ok(rewrite),ok(budget)]), 'ok');
+  assert.equal(gate([drums,guitar],[ok(rewrite),ok(budget),ok(freshness)]), 'ok');
   assert.equal(gate(['docs/notes.md']), 'ok');
   assert.equal(gate(['public/guitar.html']), 'pending');
   assert.equal(gate(['public/guitar.foo/page']), 'ok');
   assert.match(gate([drums],[ok(budget).replace('success','skipped')]), /^fail:/);
+});
+
+test('a performance pass cannot substitute for generated reference checks', () => {
+  const file = 'packages/frontend/data/drummerComparisons.js';
+  assert.equal(gate([file],[ok(budget)]),'pending');
+  assert.equal(gate([file],[ok(budget),ok(freshness).replace('completed','in_progress')]),'pending');
+  assert.match(gate([file],[ok(budget),ok(freshness).replace('success','failure')]),/^fail:Regenerate/);
+  for (const path of ['public/llms/vs/one.md','public/llms.txt','public/llms-full.txt',
+    'api/drummers/index.js','scripts/generate-llms-drummers.cjs']) {
+    assert.equal(gate([path]),'pending');
+    assert.equal(gate([path],[ok(freshness)]),'ok');
+    assert.equal(gate([{filename:'archive/file',previous_filename:path,status:'renamed'}]),'pending');
+  }
+  assert.equal(gate(['scripts/generate-llms-old/nested.cjs']),'ok');
+  assert.equal(gate(['packages/frontend/components/test.js'],[ok(budget)]),'ok');
+  assert.equal(gate(['scripts/generate-llms-vs.cjs'],[ok(rewrite)]),'pending');
+  assert.equal(gate(['scripts/build.sh'],[ok(budget)]),'pending');
 });
 
 test('incomplete file reads, renamed files and changed heads cannot bypass a check', () => {

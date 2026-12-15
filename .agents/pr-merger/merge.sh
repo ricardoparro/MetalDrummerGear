@@ -42,6 +42,7 @@ CI_POLL_MAX=60               # 10 min per BEHIND PR
 GATE_CHECKS=(
   "Bundle budget + homepage request graph"
   "Check vercel.json bot-UA rewrites vs api/meta handlers" # Includes catalog, photo and canonical tests
+  "Regenerate public/llms and diff against committed output"
 )
 # Only reviewed, literal patterns. The parity test compares these with both
 # workflow triggers. Never load workflow files or code from a PR on the worker.
@@ -60,6 +61,11 @@ REWRITE_PATHS=(
   '.agents/scripts/seo-alerts.cjs' 'vercel.json' 'middleware.js' 'tests/**'
   'scripts/generate-all-llms.cjs' 'scripts/generate-llms-vs.cjs'
   'scripts/generate-llms-battles.cjs' 'package.json' 'package-lock.json'
+)
+FRESHNESS_PATHS=(
+  '.github/workflows/check-llms-freshness.yml' 'api/drummers/index.js' 'packages/frontend/data/**'
+  'scripts/generate-llms-*.cjs' 'scripts/generate-all-llms.cjs' 'scripts/build.sh' 'package.json'
+  'public/llms/**' 'public/llms-full.txt' 'public/llms.txt' 'scripts/check-llms-freshness.cjs'
 )
 GATE_GRACE_SECS=180          # a gate run may take a few seconds to appear on a fresh SHA
 GATE_STUCK_SECS=$((45 * 60)) # a gate still pending this long after the commit is treated as failed
@@ -111,13 +117,14 @@ changed_paths() {
 }
 
 # Path values are untrusted strings, never patterns. Bash ** matches across
-# directory boundaries. The single-star public/guitar.* glob must not.
+# directory boundaries. The two single-star globs apply to direct children.
 applies_to_pr() {
   local paths="$1" path pattern
   shift
   while IFS= read -r path; do
     for pattern in "$@"; do
       if [[ "$pattern" == 'public/guitar.*' && "$path" == public/*/* ]]; then continue; fi
+      if [[ "$pattern" == 'scripts/generate-llms-*.cjs' && "$path" == scripts/*/* ]]; then continue; fi
       # Only the trusted workflow glob is expanded.
       # shellcheck disable=SC2254
       case "$path" in $pattern) return 0 ;; esac
@@ -155,6 +162,7 @@ gate_state() {
       case "$name" in
         "${GATE_CHECKS[0]}") applies_to_pr "$paths" "${PERF_PATHS[@]}" && { echo pending; return; } ;;
         "${GATE_CHECKS[1]}") applies_to_pr "$paths" "${REWRITE_PATHS[@]}" && { echo pending; return; } ;;
+        "${GATE_CHECKS[2]}") applies_to_pr "$paths" "${FRESHNESS_PATHS[@]}" && { echo pending; return; } ;;
         *) echo pending; return ;;
       esac
       continue

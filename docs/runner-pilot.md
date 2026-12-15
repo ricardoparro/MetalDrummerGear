@@ -32,7 +32,7 @@ Check one complete overnight cycle before moving another workload. Before changi
 
 The 24-hour observation completed on 14 December with 97 successful probes and no missed samples. The worker timer remains active. The SEO and editorial comparisons still have read-only access.
 
-Both the performance and routing checks run on GitHub-hosted workers for matching Roadie branch pushes. A pull request workflow can exist without a single job. On 14 December this happened on two frontend changes whose performance checks succeeded only after merging. The merger now defers missing checks unless the full file list, including old paths on renames, proves the filter does not apply. If a check stays absent, inspect the hosted workflow and the exact head revision. Keep both sets of path filters in sync with the merger and run `node --test tests/merger-gates.test.mjs` after any change.
+Performance, routing and [generated reference checks](https://github.com/ricardoparro/MetalDrummerGear/actions/workflows/check-llms-freshness.yml) run on GitHub-hosted workers for matching Roadie branch pushes. A pull request workflow can exist without a single job. On 14 December this happened on two frontend changes whose performance checks succeeded only after merging. On 15 December a performance check passed on the actual branch while the generated pages still lagged behind. Roadie should regenerate those pages alongside the source change. The merger now requires each applicable check on the exact revision. It defers missing checks unless the full file list, including old paths on renames, proves the filter does not apply. Keep all three sets of path filters in sync and run `node --test tests/merger-gates.test.mjs` after any change.
 
 ## Independent metrics check
 

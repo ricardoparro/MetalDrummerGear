@@ -58,6 +58,17 @@ Check both the circle and the profile square, plus the rendered credits.
 Run `node --test tests/guitar.test.mjs`, `node scripts/check-sitemap-drift.mjs`
 and check the rendered page, source link and canonical before opening the PR.
 
+## Generated reference pages
+
+When editing drummer data, frontend data, reference generators or their
+outputs, run `npm run generate:llms` before committing. Inspect the generated
+diff and include the corresponding changes in `public/llms/`, `public/llms.txt`
+and `public/llms-full.txt` in the same commit as the approved source change.
+For a scoped drum review, this only permits the generator's own updates for
+that review. Do not edit unrelated profiles, override holds or weaken checks.
+Regenerate after committing and run `node scripts/check-llms-freshness.cjs`.
+If output drifts, resolve the source discrepancy before finishing.
+
 ## Tech Stack
 - **Frontend:** React Native Web (Expo), JavaScript/TypeScript
 - **Backend:** Node.js, Express

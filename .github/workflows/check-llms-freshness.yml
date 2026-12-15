@@ -16,6 +16,21 @@ on:
   schedule:
     # Daily at 07:30 UTC, right after verify-youtube.yml (07:00 UTC).
     - cron: '30 7 * * *'
+  # Bot PR events can have zero jobs. Test the actual worker branch SHA.
+  push:
+    branches: [main, 'roadie/**', 'ralph/**']
+    paths:
+      - '.github/workflows/check-llms-freshness.yml'
+      - 'api/drummers/index.js'
+      - 'packages/frontend/data/**'
+      - 'scripts/generate-llms-*.cjs'
+      - 'scripts/generate-all-llms.cjs'
+      - 'scripts/build.sh'
+      - 'package.json'
+      - 'public/llms/**'
+      - 'public/llms-full.txt'
+      - 'public/llms.txt'
+      - 'scripts/check-llms-freshness.cjs'
   pull_request:
     paths:
       - '.github/workflows/check-llms-freshness.yml'
@@ -27,6 +42,7 @@ on:
       - 'package.json'
       - 'public/llms/**'
       - 'public/llms-full.txt'
+      - 'public/llms.txt'
       - 'scripts/check-llms-freshness.cjs'
 
 permissions:
@@ -38,6 +54,8 @@ jobs:
     name: Regenerate public/llms and diff against committed output
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-node@v4
         with:

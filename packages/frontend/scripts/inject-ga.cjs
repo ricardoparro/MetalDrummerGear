@@ -82,59 +82,80 @@ const adsenseScript = `
 // candidate, so the preload and the render share one fetch.
 const spotlightPreload = `
     <!-- LCP: Spotlight Image Preload (#752, #4470) -->
-    <script>(function(){var r=['tomas-haake','danny-carey','dave-lombardo','lars-ulrich','mario-duplantier','gene-hoglan','joey-jordison','george-kollias','brann-dailor','chris-adler'],w=Math.floor((Date.now()-1704067200000)/604800000),d=r[w%10];var cw=window.matchMedia('(max-width:479px)').matches?100:140;var tw=cw*(window.devicePixelRatio||1);var sfx=tw<=100?'-100w':tw<=200?'-200w':tw<=400?'-400w':'';var base='/images/drummers/'+d;var l=document.createElement('link');l.rel='preload';l.href=base+sfx+'.webp';l.imageSrcset=base+'-100w.webp 100w, '+base+'-200w.webp 200w, '+base+'-400w.webp 400w, '+base+'.webp 800w';l.imageSizes='(max-width: 479px) 100px, 140px';l.as='image';l.type='image/webp';l.fetchPriority='high';document.head.appendChild(l);})();</script>`;
+    <script>(function(){if(location.pathname!=='/drummers'&&location.pathname!=='/drummers/')return;var r=['tomas-haake','danny-carey','dave-lombardo','lars-ulrich','mario-duplantier','gene-hoglan','joey-jordison','george-kollias','brann-dailor','chris-adler'],w=Math.floor((Date.now()-1704067200000)/604800000),d=r[w%10];var cw=window.matchMedia('(max-width:479px)').matches?100:140;var tw=cw*(window.devicePixelRatio||1);var sfx=tw<=100?'-100w':tw<=200?'-200w':tw<=400?'-400w':'';var base='/images/drummers/'+d;var l=document.createElement('link');l.rel='preload';l.href=base+sfx+'.webp';l.imageSrcset=base+'-100w.webp 100w, '+base+'-200w.webp 200w, '+base+'-400w.webp 400w, '+base+'.webp 800w';l.imageSizes='(max-width: 479px) 100px, 140px';l.as='image';l.type='image/webp';l.fetchPriority='high';document.head.appendChild(l);})();</script>`;
 
-// LCP Optimization — Issue #11724 (L4 perf: homepage regressed 73->60 after
-// the instrument-chooser relaunch, 2026-12-11/12, made the LCP element a
-// real <img> — forge-drums.webp / forge-guitar.webp, see instruments.cjs —
-// instead of the old static H1 text). Those images are only discovered once the
-// inline `instrumentHero` script below executes deep in <body> and sets
-// innerHTML — same-origin, same cost as any other JS-driven image, so the
-// preload scanner can't find them during speculative parsing. A <head>
-// preload (same technique as spotlightPreload above) starts the fetch as
-// soon as the HTML parser reaches <head>, well before the inline script
-// runs, which is what actually matters once real network RTT (not
-// localhost) is in the picture. Static, non-rotating images — no JS needed
-// to pick a variant, unlike spotlightPreload.
-const instrumentHeroPreload = `
-    <!-- LCP: Homepage instrument-entrance hero preload (#11724) -->
-    <script>if(location.pathname==='/'){['drums','guitar'].forEach(function(i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href='/images/forge-'+i+'.webp';l.fetchPriority='high';document.head.appendChild(l)})}</script>`;
+// Start the route's actual content ahead of third-party scripts and Expo.
+// One matching responsive preload per entrance avoids fetching both the
+// mobile candidate and the full desktop photo.
+const firstPaint = `
+    <!-- Route-specific first paint -->
+    <script>
+      (function () {
+        if (location.pathname === '/') {
+          ${JSON.stringify(Object.values(instruments.images))}.forEach(function (image) {
+            var link = document.createElement('link');
+            link.rel = 'preload';
+            link.as = 'image';
+            link.imageSrcset = image.srcset;
+            link.imageSizes = image.sizes;
+            link.fetchPriority = 'high';
+            document.head.appendChild(link);
+          });
+          return;
+        }
+        var route = location.pathname.match(/^\\/(list|article)s\\/([a-z0-9-]+)\\/?$/);
+        if (!route) return;
+        window.__mfPreview = fetch('/api/' + route[1] + '-preview/' + route[2], {priority:'high'})
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .catch(function () { return null; });
+      })();
+    </script>`;
 
-// LCP Optimization (Issue #7148): /lists/:slug renders its real H1/intro only
-// after the SPA lazy-loads data/top10Lists.js in full (~830KB raw) — that
-// route-level chunk was the page's LCP-blocking resource on slow connections.
-// This kicks off a tiny same-origin fetch (/api/list-preview/:slug, a few
-// hundred bytes) as early as possible and swaps the shared critical-hero's
-// placeholder H1/paragraph for the list's real title/description — served
-// from the same source of truth (top10Lists.js) via that endpoint, not a
-// duplicated copy. No-ops on every other route (regex match fails first).
-// Issue #10666 (L4 perf: this page still chronically slow despite #7148):
-// React mounts TopListPage's "Loading list..." spinner into #root well
-// before this fetch resolves on a throttled connection, and heroCleanupScript
-// below tore down #critical-hero the moment *any* child appeared there — so
-// the swap below usually ran against an already-removed node (a silent
-// no-op, since every DOM read here is null-guarded) and Lighthouse credited
-// the real, chunk-gated render many seconds later as the LCP element instead
-// of this fast static one. window.__mfHeroPending makes the cleanup wait for
-// this fetch to settle before honoring the "React mounted" removal signal.
-const listPreviewHeroSwap = `
-    <!-- LCP: Top-10 list hero swap (#7148, race fixed #10666) -->
-    <script>(function(){var m=location.pathname.match(/^\\/lists\\/([a-z0-9-]+)\\/?$/);if(!m)return;window.__mfHeroPending=(window.__mfHeroPending||0)+1;function done(){window.__mfHeroPending--;window.__mfHeroCheckRemove&&window.__mfHeroCheckRemove()}fetch('/api/list-preview/'+m[1]).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;function apply(){var h=document.querySelector('#critical-hero h1'),p=document.querySelector('#critical-hero p');if(h)h.textContent=(d.emoji?d.emoji+' ':'')+d.title;if(p){p.textContent=d.description;p.style.fontSize='16px';p.style.lineHeight='24px';p.style.maxWidth='600px'}}if(document.getElementById('critical-hero'))apply();else document.addEventListener('DOMContentLoaded',apply,{once:true})}).catch(function(){}).then(done)})();</script>`;
+// The preview is ready before the lazy article or ranking. React clears
+// #root on its first (loading) render. Keep the actual title and introduction
+// readable until the page heading replaces them, without moving the layout.
+const readingHero = `
+    <script>
+      (function (preview) {
+        if (!preview) return;
+        var hero = document.getElementById('critical-hero');
+        var root = hero.parentNode;
+        var path = location.pathname;
+        hero.style.cssText = 'box-sizing:border-box;position:fixed;inset:0;background:#0a0a0a;z-index:10;padding:164px max(20px,calc((100vw - 880px)/2)) 0;text-align:center;overflow:auto';
+        var loading = document.createElement('div');
+        loading.className = 'skeleton';
+        loading.style.cssText = 'border-radius:8px;height:96px';
+        hero.replaceChildren(loading);
+        preview.then(function (data) {
+          if (!hero.isConnected || location.pathname !== path) return;
+          if (!data || !data.title) { hero.textContent = 'Loading…'; return; }
+          var title = document.createElement('h1'), intro = document.createElement('p');
+          var icon = document.createElement('div');
+          icon.style.cssText = 'font-size:48px;margin-bottom:12px';
+          icon.textContent = data.emoji || '';
+          title.style.cssText = 'font-size:28px;line-height:1.3;margin:0 0 12px';
+          title.textContent = data.title;
+          intro.style.cssText = 'margin:auto;max-width:600px;font-size:16px;line-height:1.6;color:#c8c8cf';
+          intro.textContent = data.description || '';
+          hero.replaceChildren(icon, title, intro);
 
-// LCP Optimization (Issue #8452): /articles/:slug shares TopListPage with
-// /lists/:slug (see App.js), but the #7148 hero swap only matched the /lists/
-// path — album articles still showed the generic, mismatched static hero
-// until the per-drummer chunk (#7149) finished loading, so Lighthouse's LCP
-// kept crediting the late, fully-hydrated article body. Same technique, same
-// swap target, sourced from /api/article-preview/:slug (the already-committed
-// lightweight catalog from #7149 — no duplicated data).
-// Issue #10666: same hero-removal race as listPreviewHeroSwap above (album
-// articles share TopListPage's "Loading..." spinner) — same __mfHeroPending
-// guard so this fetch gets a chance to paint before React's slower,
-// chunk-gated real render replaces critical-hero.
-const articlePreviewHeroSwap = `
-    <!-- LCP: Album article hero swap (#8452, race fixed #10666) -->
-    <script>(function(){var m=location.pathname.match(/^\\/articles\\/([a-z0-9-]+)\\/?$/);if(!m)return;window.__mfHeroPending=(window.__mfHeroPending||0)+1;function done(){window.__mfHeroPending--;window.__mfHeroCheckRemove&&window.__mfHeroCheckRemove()}fetch('/api/article-preview/'+m[1]).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;function apply(){var h=document.querySelector('#critical-hero h1'),p=document.querySelector('#critical-hero p');if(h)h.textContent=d.title;if(p){p.textContent=d.description;p.style.fontSize='16px';p.style.lineHeight='24px';p.style.maxWidth='600px'}}if(document.getElementById('critical-hero'))apply();else document.addEventListener('DOMContentLoaded',apply,{once:true})}).catch(function(){}).then(done)})();</script>`;
+          var observer = new MutationObserver(function () {
+            if (location.pathname !== path || root.querySelector('h1, [role=alert], #reading-unavailable')) finish();
+          });
+          function finish() {
+            observer.disconnect();
+            clearTimeout(timeout);
+            hero.remove();
+            root.inert = false;
+          }
+          // Fail open if an application error prevents a heading from mounting.
+          var timeout = setTimeout(finish, 12000);
+          observer.observe(root, {childList:true, subtree:true});
+          root.before(hero);
+          root.inert = true;
+        });
+      })(window.__mfPreview);
+    </script>`;
 
 // LCP Optimization (Issue #10050): /cymbals and /drumsticks hero swap. Same
 // critical-hero swap target as the article/list scripts above, but no fetch
@@ -213,28 +234,6 @@ const criticalHeroHTML = `
           <div style="height:80px;border-radius:12px;background:#141414" class="skeleton"></div>
         </div>
       </div>`;
-
-// Script to remove critical hero after React hydrates
-const heroCleanupScript = `
-    <script>
-      // Remove static content once React mounts (#752). Issue #10666: also
-      // wait for any in-flight hero-swap fetch (__mfHeroPending, set by the
-      // list/article scripts above) to settle first — React's "Loading..."
-      // state mounts into #root well before that same-origin fetch resolves
-      // on a throttled connection, so removing on the first mutation tore
-      // down critical-hero before the fast swap ever got to paint, handing
-      // Lighthouse's LCP to the slow, chunk-gated real render instead.
-      function mfTryRemoveHero() {
-        var h = document.getElementById('critical-hero');
-        if (h && h.parentElement.childElementCount > 1 && !window.__mfHeroPending) {
-          h.remove();
-          observer.disconnect();
-        }
-      }
-      window.__mfHeroCheckRemove = mfTryRemoveHero;
-      var observer = new MutationObserver(mfTryRemoveHero);
-      observer.observe(document.getElementById('root'), { childList: true });
-    </script>`;
 
 // Organization + WebSite + SearchAction JSON-LD (Issue #3727). AI crawlers
 // (GPTBot, ClaudeBot, PerplexityBot, etc.) don't execute JS, so the equivalent
@@ -325,24 +324,10 @@ if (require.main === module) try {
     injectedSomething = true;
   }
 
-  // Inject homepage instrument-entrance hero preload (#11724)
-  if (!html.includes('instrument-entrance hero preload')) {
-    html = html.replace('</head>', instrumentHeroPreload + '\n  </head>');
-    console.log('✅ Injected homepage instrument-entrance hero preload (#11724)');
-    injectedSomething = true;
-  }
-
-  // Inject top-10 list hero swap (#7148)
-  if (!html.includes('Top-10 list hero swap')) {
-    html = html.replace('</head>', listPreviewHeroSwap + '\n  </head>');
-    console.log('✅ Injected top-10 list hero swap (#7148)');
-    injectedSomething = true;
-  }
-
-  // Inject album article hero swap (#8452)
-  if (!html.includes('Album article hero swap')) {
-    html = html.replace('</head>', articlePreviewHeroSwap + '\n  </head>');
-    console.log('✅ Injected album article hero swap (#8452)');
+  if (!html.includes('Route-specific first paint')) {
+    // Choose the image after the viewport is known. Before this tag mobile
+    // Chrome assumes a 980px layout and downloads the desktop image as well.
+    html = html.replace(perfHints, () => perfHints + firstPaint);
     injectedSomething = true;
   }
 
@@ -360,11 +345,10 @@ if (require.main === module) try {
   
   // Inject critical hero HTML (#752) - check for actual hero div, not just the id reference
   if (!html.includes('id="critical-hero"')) {
-    // Match root div with any whitespace variations. The hub hero swap
-    // (#10050) is inlined right after the hero markup, inside #root, so it
-    // runs synchronously the instant that DOM node is parsed — no fetch, no
-    // DOMContentLoaded wait.
-    html = html.replace(/<div id="root"><\/div>/g, '<div id="root">' + criticalHeroHTML + instrumentHero + hubHeroSwapScript + '\n    </div>');
+    // Expo's createRoot replaces the placeholder at first render. Keep
+    // scripts outside #root so they can never be mistaken for mounted UI.
+    html = html.replace(/<div id="root">\s*<\/div>/g,
+      () => '<div id="root">' + criticalHeroHTML + '\n    </div>' + readingHero + instrumentHero + hubHeroSwapScript);
     if (html.includes('id="critical-hero"')) {
       console.log('✅ Injected critical hero HTML (#752)');
       injectedSomething = true;
@@ -373,13 +357,6 @@ if (require.main === module) try {
     }
   }
   
-  // Inject hero cleanup script (#752)
-  if (!html.includes('Remove static content once React mounts')) {
-    html = html.replace('</body>', heroCleanupScript + '\n  </body>');
-    console.log('✅ Injected hero cleanup script (#752)');
-    injectedSomething = true;
-  }
-
   // Inject Organization/WebSite/SearchAction JSON-LD (Issue #3727)
   if (!html.includes('data-schema="main"')) {
     html = html.replace('</head>', homepageSchemaScript + '\n  </head>');

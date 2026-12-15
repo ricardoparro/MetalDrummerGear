@@ -7,6 +7,16 @@ const entrances = [
   ['guitar', '/guitar', 'Guitar', 'Guitarists, pickups & tone'],
 ];
 
+// Keep the preload scanner, first paint and React on the same resource.
+const widths = [480, 768];
+const sizes = '(max-width: 720px) calc(100vw - 28px), (max-width: 1220px) calc(50vw - 34px), 576px';
+const images = Object.fromEntries(entrances.map(([instrument]) => {
+  const base = `/images/forge-${instrument}`;
+  const src = base + '.webp';
+  const srcset = [...widths.map(w => `${base}-${w}w.webp ${w}w`), src + ' 1254w'].join(', ');
+  return [instrument, { src, srcset, sizes }];
+}));
+
 const html = `<style>
 @font-face{font-family:Forge;src:url(/fonts/barlow-condensed.woff2) format('woff2');font-style:italic;font-weight:800;font-display:swap}
 .mf-home{box-sizing:border-box;max-width:1220px;margin:auto;padding:clamp(28px,4vw,60px) 24px 12px;font-family:Arial,sans-serif}
@@ -31,11 +41,11 @@ const html = `<style>
   <h1>Metal drummer gear <span>&amp;</span> guitar rigs</h1>
   <nav aria-label="Choose your instrument" class="mf-worlds">
     ${entrances.map(([instrument, href, label, detail]) => `<a class="mf-world" data-instrument="${instrument}" href="${href}">
-      <img src="/images/forge-${instrument}.webp" width="1254" height="625" alt="" fetchpriority="high">
+      <img src="${images[instrument].src}" srcset="${images[instrument].srcset}" sizes="${sizes}" width="1254" height="625" alt="" fetchpriority="high">
       <h2>${label}</h2><small>${detail}</small>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg>
     </a>`).join('')}
   </nav>
 </section>`;
 
-module.exports = { html, title, description };
+module.exports = { html, title, description, images, widths };

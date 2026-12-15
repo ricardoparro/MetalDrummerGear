@@ -8,6 +8,8 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 import initHandler from '../api/init/index.js';
 import popularHandler from '../api/gear/popular.js';
+import articlePreview from '../api/article-preview/[slug].js';
+import listPreview from '../api/list-preview/[slug].js';
 
 const REPO_ROOT = path.resolve(import.meta.dirname, '..');
 const DIST_DIR = path.join(REPO_ROOT, 'packages/frontend/dist');
@@ -34,6 +36,11 @@ function vercelResAdapter(res) {
 function startServer() {
   const server = http.createServer((req, res) => {
     const { pathname } = new URL(req.url, BASE_URL);
+    const preview = pathname.match(/^\/api\/(article|list)-preview\/([a-z0-9-]+)$/);
+    if (preview) {
+      req.query = { slug: preview[2] };
+      return (preview[1] === 'article' ? articlePreview : listPreview)(req, vercelResAdapter(res));
+    }
     if (pathname === '/api/gear/popular') {
       return popularHandler(req, vercelResAdapter(res));
     }
@@ -57,9 +64,64 @@ function startServer() {
 const CHUNK_NAME_RE = /\/_expo\/static\/js\/web\/([A-Za-z0-9_]+?)-[a-f0-9]{32}\.js$/;
 const IMAGE_PATH_RE = /\.(png|jpe?g|webp|gif|svg|ico)$/i;
 
+async function checkMobileFirstPaint(browser) {
+  const page = await browser.newPage({viewport:{width:412,height:823}, isMobile:true, deviceScaleFactor:1.75});
+  const photos = [];
+  page.on('request', request => {
+    const path = new URL(request.url()).pathname;
+    if (path.startsWith('/images/forge-')) photos.push(path);
+  });
+  await page.goto(BASE_URL + '/?ci_test=true', {waitUntil:'networkidle'});
+  await page.locator('.mf-picks').waitFor();
+  const images = await page.locator('.mf-world img').evaluateAll(nodes =>
+    nodes.map(img => img.naturalWidth && new URL(img.currentSrc).pathname));
+  if (photos.length !== 2 || images.length !== 2 ||
+      !['drums','guitar'].every(name => {
+        const path = '/images/forge-' + name + '-768w.webp';
+        return images.includes(path) && photos.includes(path);
+      })) throw Error('Expected one responsive photo per entrance, got ' + photos);
+  await page.close();
+
+  for (const [path, title] of [
+    ['/articles/sacrament-drum-setup', 'Sacrament'],
+    ['/lists/best-death-metal-drummers', 'Death Metal Drummers'],
+  ]) {
+    const reader = await browser.newPage({viewport:{width:412,height:823},isMobile:true});
+    // Let the real preview resolve while the application is still downloading.
+    // A script inside #root previously triggered cleanup in the same frame.
+    let release;
+    const paused = new Promise(resolve => { release = resolve; });
+    await reader.route('**/_expo/**/*.js', async route => { await paused; await route.continue(); });
+    try {
+      await reader.goto(BASE_URL + path + '?ci_test=true', {waitUntil:'commit'});
+      await reader.waitForFunction(text =>
+        document.querySelector('#critical-hero h1')?.textContent.includes(text) &&
+        document.querySelector('#critical-hero p')?.textContent.length > 20, title, {timeout:5000});
+      await reader.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+      if (!await reader.locator('#critical-hero h1').isVisible()) throw Error('Preview vanished on ' + path);
+    } finally { release(); }
+    await reader.waitForFunction(({title, path}) =>
+      !document.querySelector('#critical-hero') && !document.getElementById('root').inert &&
+      document.querySelectorAll('h1').length === 1 &&
+      document.querySelector('h1')?.textContent.includes(title) &&
+      document.querySelector('link[rel=canonical]')?.href === 'https://metalforge.io' + path,
+    {title, path}, {timeout:10000});
+    await reader.close();
+  }
+  // A slow or failed preview must never hide an already usable app.
+  const fallback = await browser.newPage();
+  await fallback.route('**/api/list-preview/**', route => route.fulfill({status:503,body:'Unavailable'}));
+  await fallback.goto(BASE_URL + '/lists/best-death-metal-drummers?ci_test=true');
+  await fallback.waitForFunction(() => !document.getElementById('root').inert &&
+    !document.querySelector('#critical-hero') && document.querySelector('h1')?.textContent.includes('Death Metal Drummers'));
+  await fallback.close();
+  console.log('Mobile entrances, article and list previews and canonical URLs passed.');
+}
+
 async function probeHomepage() {
   const browser = await chromium.launch({ channel: process.env.PLAYWRIGHT_CHANNEL });
   try {
+    await checkMobileFirstPaint(browser);
     const page = await browser.newPage();
     const requestedPaths = [];
     page.on('request', (req) => {

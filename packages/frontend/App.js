@@ -3183,7 +3183,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
         const catalogModule = await preloadTop10ListsCatalog();
         const catalogMeta = catalogModule.TOP10_LISTS_META[listSlug];
         if (catalogMeta) {
-          setList(catalogMeta);
+          setList({ ...catalogMeta, previewOnly: true });
           setIsAlbumArticle(false);
           setIsLoading(false);
         }
@@ -3217,7 +3217,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
         await catalogPromise;
         const meta = getAlbumArticleMeta(listSlug);
         if (meta) {
-          setList(meta);
+          setList({ ...meta, previewOnly: true });
           setIsAlbumArticle(true);
           setIsLoading(false);
         }
@@ -3736,7 +3736,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
         <TouchableOpacity onPress={onBack} style={[styles.backButton, {backgroundColor: theme.card, borderColor: theme.border, margin: 20}]}>
           <Text style={[styles.backButtonText, { color: theme.primary }]}>← Back</Text>
         </TouchableOpacity>
-        <Text style={[styles.errorText, { color: theme.text }]}>List not found</Text>
+        <Text nativeID="reading-unavailable" style={[styles.errorText, { color: theme.text }]}>List not found</Text>
       </View>
     );
   }
@@ -3842,6 +3842,8 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
           )}
         </View>
 
+        {/* Do not flash the footer or related links before the body is available. */}
+        {list.previewOnly ? <ActivityIndicator color={theme.primary} /> : <>
         {/* Intro Section */}
         {list.intro && (
           <View style={[styles.articleIntroSection, { backgroundColor: theme.card, borderColor: theme.border, marginHorizontal: 20 }]}>
@@ -4439,6 +4441,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
           </View>
         )}
 
+        </>}
         <View style={{ height: 40 }} />
       </ScrollView>
     );
@@ -4499,6 +4502,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
         )}
       </View>
 
+      {list.previewOnly ? <ActivityIndicator color={theme.primary} /> : <>
       {/* Article Intro Section (Issue #634) */}
       {isArticle && list.intro && (
         <View style={[styles.articleIntroSection, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -4724,6 +4728,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
         </View>
       )}
 
+      </>}
       <View style={styles.inlineStyle2} />
     </ScrollView>
   );

@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-12 · Source: https://metalforge.io
+> Last Updated: 2026-12-15 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -219,7 +219,7 @@ Alex Rüdinger plays Tama Starclassic Performer B/B. The Trivium drummer rounds 
 John Longstreth plays Pearl (endorsement confirmed via his own Scorpion Percussion artist bio; specific kit model/shell sizes not independently documented — omitted rather than guessed). The Origin drummer rounds out the kit with Meinl Classics Custom Dark Series (8" Dark Splash, 14" Dark Hihat, 18" Dark China) + Meinl Generation X 12"/14" Trash Hat cymbals. [see /llms/drummers/john-longstreth.md]
 
 ### What drums does Waltteri Väyrynen use?
-Waltteri Väyrynen plays Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed). The Opeth drummer rounds out the kit with Sabian (endorsed artist; confirmed favourite piece per Sabian's own artist page: 22" HH Power Bell Ride — full setup not itemized there, so omitted rather than guessed) cymbals. [see /llms/drummers/waltteri-vayrynen.md]
+Waltteri Väyrynen plays Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22" kicks tuned slightly apart, acquired just before tracking "The Last Will and Testament" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed). The Opeth drummer rounds out the kit with a Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit) snare and Sabian (endorsed artist; confirmed favourite piece per Sabian's own artist page: 22" HH Power Bell Ride — full setup not itemized there, so omitted rather than guessed) cymbals. [see /llms/drummers/waltteri-vayrynen.md]
 
 ## General Metal Drumming
 

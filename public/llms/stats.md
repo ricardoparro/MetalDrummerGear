@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-12-12 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-15 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -41,7 +41,7 @@ Based on 71 drummers with verified cymbal data (99% of roster).
 
 ## Hardware & Pedals
 
-Based on 69 drummers with verified hardware/pedal data (96% of roster).
+Based on 70 drummers with verified hardware/pedal data (97% of roster).
 
 **Double bass setup:** 51/72 drummers (71%) use a double bass pedal setup.
 
@@ -49,7 +49,7 @@ Based on 69 drummers with verified hardware/pedal data (96% of roster).
 
 - **Tama:** 32% (23/72 drummers) ██████
 - **DW:** 32% (23/72 drummers) ██████
-- **Pearl:** 24% (17/72 drummers) █████
+- **Pearl:** 25% (18/72 drummers) █████
 - **Axis:** 6% (4/72 drummers) █
 - **Gibraltar:** 4% (3/72 drummers) █
 - **Trick:** 3% (2/72 drummers) █
@@ -58,7 +58,7 @@ Based on 69 drummers with verified hardware/pedal data (96% of roster).
 
 ## Snare Drums
 
-Based on 66 drummers with verified snare data (92% of roster).
+Based on 67 drummers with verified snare data (93% of roster).
 
 **Most popular snare brand:** Tama (20/72 drummers, 28%)
 

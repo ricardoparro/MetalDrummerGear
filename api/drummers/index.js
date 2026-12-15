@@ -3765,7 +3765,7 @@ const drummers = [
     country: 'Finland',
     image: '/images/drummers/waltteri-vayrynen.webp',
     bio: "Waltteri Väyrynen is a Finnish drummer born July 5, 1994, in Puolanka, Finland, now based in Helsinki. He first appeared as a session drummer for British gothic doom metal band Paradise Lost in 2015, became an official member in 2016, and recorded the albums Medusa (2017) and Obsidian (2020) with the band before departing in September 2022. In 2020, while still in Paradise Lost, he joined Bodom After Midnight — the project former Children of Bodom frontman Alexi Laiho formed after that band's 2019 split — tracking material later released posthumously as the Paint the Sky with Blood EP (2021) following Laiho's death in December 2020. Väyrynen has also drummed for Finnish death metal band Abhorrence since 2016 and performed live with Bloodbath. In September 2022 he joined Swedish progressive metal band Opeth, replacing longtime drummer Martin Axenrot, and recorded his first album with the band, The Last Will and Testament (2024). His stated influences include Dirk Verbeuren, Kai Hahto, and Daniel Erlandsson.",
-    kitOverview: "Waltteri Väyrynen is an endorsed Pearl Drums artist — the relationship is confirmed via Pearl's own artist roster, though that page blocks automated access, so specific shell sizes and finish are omitted rather than guessed; Antelope Audio's writeup of his 2020 studio session at Orgone Studios independently corroborates the Pearl (and Sabian) gear. His Sabian cymbal endorsement is documented on Sabian's own artist page, which names a 22\" HH Power Bell Ride as his favourite piece in the setup — the rest of his cymbal lineup isn't itemized there, so only that confirmed piece is listed here.\n\nHe plays Wincent's W-5BXL signature stick model, announced through Wincent's artist roster in December 2022.",
+    kitOverview: "Waltteri Väyrynen is an endorsed Pearl Drums artist — the relationship is confirmed via Pearl's own artist roster, though that page blocks automated access; Antelope Audio's writeup of his 2020 studio session at Orgone Studios independently corroborates the Pearl (and Sabian) gear from his Paradise Lost years, when specific shell sizes and finish went undocumented. For the Opeth era, XLN Audio's feature on his kit quotes him describing the kit he got just before tracking \"The Last Will and Testament\" (2024): a Pearl Reference Pure kit — one of the last made before Pearl discontinued the line — built around two separate 22\" kick drums tuned slightly apart on purpose, a steel snare praised for its sensitivity, and Pearl Eliminator quad beaters (felt side, for that session). His Sabian cymbal endorsement is documented on Sabian's own artist page, which names a 22\" HH Power Bell Ride as his favourite piece in the setup — the rest of his cymbal lineup isn't itemized there, so only that confirmed piece is listed here.\n\nHe plays Wincent's W-5BXL signature stick model, announced through Wincent's artist roster in December 2022.",
     sameAs: [
       'https://en.wikipedia.org/wiki/Waltteri_V%C3%A4yrynen',
       'https://www.wikidata.org/wiki/Q33524365',
@@ -3774,12 +3774,14 @@ const drummers = [
       'https://www.allmusic.com/artist/waltteri-v%C3%A4yrynen-mn0003667066'
     ],
     gear: {
-      drums: "Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed)",
+      drums: 'Pearl Reference Pure (Opeth era, per XLN Audio\'s feature on his kit: two separate 22" kicks tuned slightly apart, acquired just before tracking "The Last Will and Testament" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed)',
+      snare: 'Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio\'s feature on his kit)',
       cymbals: 'Sabian (endorsed artist; confirmed favourite piece per Sabian\'s own artist page: 22" HH Power Bell Ride — full setup not itemized there, so omitted rather than guessed)',
+      hardware: 'Pearl Eliminator quad beaters (felt side used per XLN Audio\'s feature on his kit)',
       sticks: 'Wincent W-5BXL',
       verified: true,
-      verifiedAt: '2026-07-23',
-      sources: ['https://sabian.com/artist/waltteri-vayrynen/', 'https://www.drummingnewsnetwork.com/?p=11605', 'https://en.antelopeaudio.com/2020/05/recording-drums-with-waltteri-vayrynen/']
+      verifiedAt: '2026-12-15',
+      sources: ['https://sabian.com/artist/waltteri-vayrynen/', 'https://www.drummingnewsnetwork.com/?p=11605', 'https://en.antelopeaudio.com/2020/05/recording-drums-with-waltteri-vayrynen/', 'https://www.xlnaudio.com/blog/from-pots-pans-to-progressive-precision']
     },
     photos: [
       '/images/drummers/waltteri-vayrynen.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/a/a4/Paradise_Lost_Rockharz_2018_03.jpg (CC BY, Stefan Bollmann; Paradise Lost live at Rockharz Open Air 2018, Ballenstedt, Germany)

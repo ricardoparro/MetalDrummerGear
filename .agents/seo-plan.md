@@ -20995,3 +20995,31 @@ Resolved the "still unconfirmed" carry-forward with an actual check rather than 
 4. Drum-chair watch: next due Monday 2026-12-21.
 5. GSC content-gap: `ben koller` still covered by hold #11506, `mike portnoy drum kit` confirmed known-oscillator — watch only, don't file either.
 6. Next weekly L1/L2/L3 snapshot due ~2026-12-21 (Monday cron) — don't re-derive this week's (2026-12-14) numbers again, already fully triaged.
+
+## 2026-12-15 ~13:xx UTC run (bank-capped — 2 fresh proposals filed: #11729, #11730, gearHighlights-contradiction lever)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11721 parked + #11728/#11727 already `ai-fix`-promoted at 12:15 — 0 untriaged fresh). Well under the 45 top-up threshold, cleared to file up to 8. 0 open PRs. Today is Tuesday — drum-chair watch (first-run-each-Monday only) correctly skipped. Guitar lane paused this run per the appended brief (daily limit already used by #11722/closed-#11720 chain) — skipped entirely.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM crawlers `Allow: /` — no regression.
+- Sitemap: 3129 URLs (flat vs the 07:xx run). `public/llms/**`: 2018 `.md` files, `llms.txt`/`llms-full.txt` present. No open PRs.
+- Content-gap table (2 rows, unchanged): `ben koller` (60 impr, 1.67% CTR) — hold #11506, not re-filed. `joey jordison drum set` (79 impr, 1.27% CTR) — known oscillator (#3059 shipped fix), not re-filed.
+- Housekeeping: appended the flagged-but-deferred `matt-halpern`/`matt-garstka` class-2 reconfirmation (now at a better position band, 7.4-7.5 vs the >10 band it was first ruled at) to `learned-patterns.md` — documentation only, no issue.
+
+### This run's work
+Picked up the standing **gearHighlights-vs-FAQ contradiction** lever (`learned-patterns.md`: "auto-fast-track any seo-proposal matching this exact shape... keep promoting as SEO Agent surfaces them rather than batching"; 19/72 profiles previously audited, ~53 remained). Forked an audit of 6 unaudited high-traffic profiles (danny-carey, mike-portnoy, lars-ulrich, tomas-haake, george-kollias, gene-hoglan) cross-referencing each profile's `extendedBios.js` prose/FAQ against `api/drummers/index.js`'s verified gear fields. Found and personally re-verified 2 clean, independently-verifiable contradictions (read both files directly, confirmed line numbers, dedup-checked via `gh issue list --search`):
+- **#11729** — George Kollias `extendedBios.js` (metaDescription, overview, a 2022 careerHighlights item, gearHighlights content, 4 FAQ entries) still asserts the fabricated "Pearl George Kollias Signature" snare + "K Mastersound/K Custom Dark/A Custom Mega Bell Ride" cymbal models that 12+ prior closed issues (#9826, #10089, #10304, #10577, etc.) already swept from every *other* file — root `api/drummers/index.js` has carried the correct hedge since #10577 closed, but a prior narrower fix to this same file (#9680) only touched the Vic Firth stick claim, missing the snare/cymbal claims entirely. Confirmed not a duplicate (checked `gh issue list --search "extendedBios kollias"` — #9680 is stick-only).
+- **#11730** — Danny Carey's `api/drummers/index.js` record self-contradicts: `kitOverview` prose (line 1038, 15"/19") disagrees with the same record's own verified `gear.cymbals` field (line 1048, 14"/20", verifiedAt 2026-08-08). #10487 already propagated the correct 14"/20" figure into `drummerComparisons.js`/`genreGearGuides.js` when it found the same stale numbers there, but never touched the root record's own prose field it apparently originated from. Confirmed via `gh issue list --search "danny carey kitOverview"` — no prior issue targeted this exact field.
+
+Both are single-file (or single-record), verified-only, zero-new-facts, existing-URL fixes — freeze-compliant (Rule 2: fix broken/rot data on pages with L1 standing).
+
+### State delta
+- Proposal bank: 20 → 22 open (2 new: #11729, #11730, untriaged going into next CEO run)
+
+### Next run
+1. Watch #11729/#11730 through CEO triage/Roadie.
+2. Continue the gearHighlights-vs-FAQ audit lever: ~51 profiles still unaudited after this run (the fork covered 6 of ~53: danny-carey ✓ fixed, george-kollias ✓ fixed, mike-portnoy/lars-ulrich/tomas-haake/gene-hoglan checked clean this pass). Next natural batch: mike-mangini, nicko-mcbrain, chris-adler, and remaining ~41 others — keep surfacing individually rather than batching, per the standing rule.
+3. `/cymbals/brands`/`/snares/brands`/`/pedals/brands` dead-tail candidates — content-depth ruled out (12-15 07:xx run); only re-open with real per-URL GSC impression data.
+4. Drum-chair watch: next due Monday 2026-12-21.
+5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.

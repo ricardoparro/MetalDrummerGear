@@ -62,7 +62,7 @@ const CRITICAL_WORKFLOWS = [
   { file: 'ceo-agent.yml', name: 'CEO Agent', intervalH: 7 },
   { file: 'seo-agent.yml', name: 'SEO Agent', intervalH: 7 },
   { file: 'daily-digest.yml', name: 'Daily Digest', intervalH: 14 },
-  { file: 'gear-editor.yml', name: 'Gear History Editor', intervalH: 24 },
+  { file: 'gear-editor.yml', name: 'Gear History Editor', intervalH: 12 },
   { file: 'seo-alerts.yml', name: 'Search traffic alerts', intervalH: 14 },
   { file: 'check-gsc-watched-queries.yml', name: 'GSC Watch (L1)', intervalH: 168 },
   { file: 'check-llm-citations.yml', name: 'LLM Citations (L2)', intervalH: 168 },

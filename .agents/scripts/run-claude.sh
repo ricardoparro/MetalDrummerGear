@@ -2,13 +2,10 @@
 # run-claude.sh — run `claude --print` with automatic failover between two
 # Claude subscription tokens.
 #
-# Non-interactive agents (CEO, SEO, …) bill a Claude *subscription*, so when that
-# plan hits its rolling session/usage limit the CLI exits non-zero with a message
-# like "You've hit your session limit · resets 11pm (UTC)". With a single token
-# the whole run dies. This wrapper tries the primary token
-# (CLAUDE_CODE_OAUTH_TOKEN) and, if it hits such a limit, replays the SAME prompt
-# on the backup (CLAUDE_CODE_OAUTH_TOKEN_2) — so one exhausted subscription no
-# longer kills the run. Mirrors the failover already in .roadie/drain.sh.
+# Unattended requests can draw on enabled paid usage credits. Account
+# failover only happens on an error, so it cannot enforce a spending limit.
+# Use the CLI fallback within a session for model availability. On a quota
+# rejection or fast failure try the second subscription with Sonnet.
 #
 # Usage:   <prompt-on-stdin> | .agents/scripts/run-claude.sh
 # Reads the prompt from stdin and runs `claude --print --dangerously-skip-permissions`.
@@ -56,16 +53,19 @@ PRIMARY="${CLAUDE_CODE_OAUTH_TOKEN:-}"
 BACKUP="${CLAUDE_CODE_OAUTH_TOKEN_2:-}"
 PROMPT="$(cat)"  # buffer stdin so the prompt can be replayed on the backup token
 
-# Optional model pin (e.g. CLAUDE_MODEL=claude-sonnet-5). Empty => inherit the
-# CLI's own default. Set per-workflow: high-volume, well-specified, mechanical
-# loops (SEO Agent, Roadie) pin Sonnet; loops doing higher-stakes judgment
-# (CEO triage, fabrication/tenure verification cross-checks) stay unpinned.
+# Claude Code handles model availability within the same turn. Account
+# exhaustion is separate. On quota failover reserve the backup for Sonnet.
 CLAUDE_MODEL="${CLAUDE_MODEL:-}"
 MODEL_ARGS=()
-[ -n "$CLAUDE_MODEL" ] && MODEL_ARGS=(--model "$CLAUDE_MODEL")
-
+if [[ -n "$CLAUDE_MODEL" ]]; then
+  MODEL_ARGS=(--model "$CLAUDE_MODEL")
+  if [[ "$CLAUDE_MODEL" == claude-fable-5-2 ]]; then
+    MODEL_ARGS+=(--fallback-model claude-sonnet-5)
+  fi
+fi
+TOOL_ARGS=()
 if [[ "${1:-}" == "--web-only" ]]; then
-  MODEL_ARGS+=(--strict-mcp-config --tools WebSearch WebFetch --max-turns 24)
+  TOOL_ARGS+=(--no-session-persistence --setting-sources "" --strict-mcp-config --tools WebSearch WebFetch --max-turns 24)
 fi
 
 if [ -z "$PRIMARY" ] && [ -z "$BACKUP" ]; then
@@ -82,12 +82,14 @@ FASTFAIL_SECS="${RUN_CLAUDE_FASTFAIL_SECS:-25}"
 run_with() {
   local token="$1" out rc start end dur
   start=$(date +%s)
-  out="$(printf '%s' "$PROMPT" | env CLAUDE_CODE_OAUTH_TOKEN="$token" ANTHROPIC_API_KEY="" \
-        claude --print --dangerously-skip-permissions "${MODEL_ARGS[@]}" 2>&1)"
+  printf '[run-claude] requested model %s\n' "${MODEL_ARGS[1]:-default}" >&2
+  out="$(printf '%s' "$PROMPT" | env -u CLAUDE_CODE_OAUTH_TOKEN_2 CLAUDE_CODE_OAUTH_TOKEN="$token" ANTHROPIC_API_KEY="" \
+        claude --print --dangerously-skip-permissions "${MODEL_ARGS[@]}" "${TOOL_ARGS[@]}" 2>&1)"
   rc=$?
   end=$(date +%s)
   dur=$((end - start))
-  printf '%s\n' "$out"
+  # Keep a failed attempt out of the next attempt's structured response.
+  if [ "$rc" -eq 0 ]; then printf '%s\n' "$out"; else printf '%s\n' "$out" >&2; fi
   if [ "$rc" -ne 0 ] && { looks_limited "$out" || [ "$dur" -lt "$FASTFAIL_SECS" ]; }; then
     if ! looks_limited "$out"; then
       echo "[run-claude] non-zero exit after ${dur}s (< ${FASTFAIL_SECS}s) — treating as a limit/auth failure." >&2
@@ -100,6 +102,9 @@ run_with() {
 if [ -n "$PRIMARY" ]; then
   run_with "$PRIMARY"; rc=$?
   if [ "$rc" -ne 10 ]; then exit "$rc"; fi
+  if [[ "$CLAUDE_MODEL" == claude-fable-5-2 ]]; then
+    MODEL_ARGS=(--model claude-sonnet-5)
+  fi
   echo "[run-claude] Primary subscription hit its limit — failing over to backup token." >&2
 fi
 

@@ -1212,6 +1212,7 @@ Standing at 6'5" (196 cm), Carey is an imposing presence behind his massive Sono
       sources: {
         title: 'Sources',
         items: [
+          { name: 'MusicRadar · Danny Carey and Joe Slaby on the 2023 live kit', url: 'https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby' },
           { name: 'Sonor Drums Artist Profile', url: 'https://www.sonor.com' },
           { name: 'Paiste Artist Profile', url: 'https://www.paiste.com' },
           { name: 'Modern Drummer Hall of Fame', url: 'https://www.moderndrummer.com' },

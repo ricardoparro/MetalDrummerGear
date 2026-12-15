@@ -10,7 +10,7 @@ const workflows = [
   ['roadie-night-fleet', 'Night implementation', 30, true],
   ['seo-agent', 'SEO research', 14, true],
   ['ceo-agent', 'Editorial approval', 14, true],
-  ['gear-editor', 'Gear reviews', 50],
+  ['gear-editor', 'Gear reviews', 25],
   ['seo-alerts', 'Search alerts', 29],
   ['deploy-prod', 'Deploy trigger', 50],
   ['watchdog', 'Watchdog', 29],
@@ -81,6 +81,19 @@ function launchPace(count, now) {
   return `${remaining} more in ${days} days · ${(remaining * 7 / days).toFixed(1)}/week needed`;
 }
 
+// Count completed checks separately from filed proposals. Publication and
+// website traffic have their own signals. Never include model text in the report.
+function gearProgress(rows, now) {
+  if (!Array.isArray(rows)) return 'Gear review history unavailable';
+  const end = now.toISOString().slice(0,10);
+  const start = new Date(Date.parse(end) - 6 * 24 * HOUR).toISOString().slice(0,10);
+  const recent = rows.filter(r => r?.date >= start && r.date <= end &&
+    ['drums','guitar'].includes(r.lane) && ['proposed','skipped'].includes(r.result));
+  const drums = recent.filter(r => r.lane === 'drums').length;
+  const filed = recent.filter(r => r.result === 'proposed').length;
+  return `Gear checks · 7 days · Drums ${drums} · Guitar ${recent.length - drums} · ${filed} proposed · ${recent.length - filed} skipped`;
+}
+
 function overview(gh, metrics, guitars, observation, now) {
   const { runs, home, drums, ops, visibility, alerts } = observation;
   const actions = [];
@@ -146,7 +159,8 @@ function overview(gh, metrics, guitars, observation, now) {
   const flags = gh.openHumanFounder.length;
   const decision = gh.openHumanFounder.find(i => Number.isSafeInteger(i.number));
   const dreaming = dreamingStatus(observation.dreaming, now);
-  return { headline, next, health, traffic, actions, migration, reviews, queue, flags, decision, pace: launchPace(guitars, now), drums, guitars, runs, dreaming };
+  const gear = gearProgress(observation.gear, now);
+  return { gear, headline, next, health, traffic, actions, migration, reviews, queue, flags, decision, pace: launchPace(guitars, now), drums, guitars, runs, dreaming };
 }
 
 function markdown(status, url) {
@@ -160,6 +174,7 @@ function markdown(status, url) {
     `| Audience · last 7 days | ${s.traffic} |`,
     `| Guitar target · 30 by Jan 11, 2027 | ${s.pace} |`,
     `| Gear reviews | ${s.reviews.map(r => `${r.type} ${link(r.number)} ${r.phase}`).join(' · ') || 'No open review proposals'} |`,
+    `| Content research | ${s.gear} |`,
     `| Development | ${s.queue} |`,
     `| Dreaming · 7 days | ${s.dreaming.join('<br>')} |`,
     `| Decisions | [${s.flags} founder items](${url}/issues?q=is%3Aopen+label%3Ahuman-founder) |`,

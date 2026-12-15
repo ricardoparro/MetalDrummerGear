@@ -3662,28 +3662,31 @@ export const DRUMMER_EVOLUTION = {
         years: '2019–Present',
         startYear: 2019,
         endYear: 2026,
-        description: 'After a 13-year studio absence, Tool returned with their most ambitious album — and Carey\'s most elaborate kit in history. The Fear Inoculum rig is a masterclass in custom drum architecture: an expanded Sonor SQ2 configuration, multiple Roland electronics, gongs, and a custom MIDI trigger array.',
+        description: 'Why do the smallest drums have the thickest shells? On Tool’s 2023 tour, Danny Carey wanted the high toms of his Sonor SQ2 kit to carry over the guitar and bass amps. Thicker shells helped them cut through. He found that thinner shells gave his floor toms and kick drums a lower resonant pitch.',
         albums: ['10,000 Days (2006)', 'Fear Inoculum (2019)'],
         tours: ['10,000 Days Tour', 'Fear Inoculum World Tour'],
+        evidence: [
+          { label: 'MusicRadar · Danny Carey and tech Joe Slaby on Tool’s 2023 touring kit', url: 'https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Sonor SQ2 Heavy Beech',
-            details: 'Custom Heavy Beech shells, expanded touring configuration: 22"/24" kicks, 8"/10"/12"/13"/14"/16"/18"/20" toms',
-            notes: 'Longtime Sonor endorser — the SQ2 Heavy Beech configuration was expanded to its largest touring form for the Fear Inoculum electronics-heavy rig. Purpose-built for polyrhythmic complexity.',
+            item: 'Sonor SQ2',
+            details: 'Graduated shell thicknesses, vintage-style teardrop lugs and a separate 14-inch RotoTom',
+            notes: 'Slaby showed the SQ2 shells on the road in 2023. Carey explained that shell thickness decreased as drum diameter increased.',
             change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
-            item: 'Sonor Danny Carey Signature 14"×8" Bronze',
-            details: 'Signature bronze shell snare',
-            notes: 'Sonor\'s Danny Carey signature bronze snare delivers the cutting tone he uses across Tool\'s complex rhythmic passages.',
+            item: 'Sonor bronze and beech snares',
+            details: 'Three 14 × 8-inch drums. The bronze shells had 10 or 12 lugs and the beech shell had 10.',
+            notes: 'Slaby identified all three as options for this leg of the tour.',
             change: CHANGE_TYPES.UPGRADE,
           },
           cymbals: {
-            item: 'Paiste Signature / 602 / Custom + Gongs',
-            details: '14" hi-hats, multiple crashes 14"–22", rides, Chinas, splash cymbals, Turkish cymbals, 28"/32" gongs',
-            notes: 'The Fear Inoculum live rig incorporates full gong arrangements alongside traditional cymbal setups — a massively complex suspended percussion array.',
+            item: 'Paiste Monad ride, Signature crashes and two gongs',
+            details: '22-inch Dry Heavy Ride, 12-inch Stewart Copeland Signature hi-hats, 18-inch Full and Power crashes, 20-inch Power Crash, 24-inch 2002 China and 22-inch Signature Thin China',
+            notes: 'A 38-inch Symphonic Gong sat behind the kit. Slaby identified a separate 60-inch Earth Gong for the solo and noted that the cymbal selection varied.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -3705,9 +3708,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.UPGRADE,
           },
           electronics: {
-            item: 'Roland SPD-SX + Multiple Octapads + Custom MIDI Trigger System',
-            details: 'Multiple sampling pads, triggers on kick/snare, custom MIDI trigger array',
-            notes: 'Most elaborate electronics rig of Carey\'s career — triggers, sampling pads, and a custom MIDI system allow real-time manipulation of samples and loops during live performance.',
+            item: 'Mandala pads and Native Instruments Battery',
+            details: 'Computer running Battery with a Universal Audio Apollo x6 interface, plus two Drum Tech FAT pedals',
+            notes: 'Carey could assign different samples to zones on one pad. Slaby also showed a Korg Wavedrum and a Marimba Lumina Gold controlling an Access Virus Indigo synth.',
             change: CHANGE_TYPES.UPGRADE,
           },
         },
@@ -3719,10 +3722,10 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Expanded to 8 toms — most complex Sonor SQ2 kit configuration',
-          'Gong integration for full suspended percussion array',
-          'Custom MIDI trigger and sampling system',
-          'Fear Inoculum (2019) — Tool\'s first album in 13 years',
+          'Thicker small toms for projection and thinner shells on the larger drums',
+          'Three same-size snare options with different shell materials or lug counts',
+          'Multiple sample zones on the Mandala pads',
+          'Fear Inoculum (2019) — Tool’s first album in 13 years',
         ],
 
         videos: [],

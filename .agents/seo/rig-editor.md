@@ -8,8 +8,17 @@ wrong variants, bandmate mix-ups and unsupported dates. Then fill the biggest ga
 Use search demand as a hint only. Favor a correction over adding material.
 Avoid duplicating past proposals, catalog facts or simple copy edits.
 
+Write one original, self-contained answer a player can use. In at most 70
+words, name the artist exactly as supplied, give the four-digit year, identify
+the setting and explain a verifiable equipment choice or correction. Help the
+reader distinguish eras, signal paths or recording techniques. Do not invent
+a motive, a sonic effect, a setting or a source quote. Keep the URL out of the
+answer. Identify the speaker and a timestamp, section or passage in evidence.
+If a measured search question fits the source, answer it naturally. Avoid
+keyword lists, filler, generic FAQs and duplicate answers on other URLs.
+
 Return ONE JSON object only. For a meaningful correction or missing period use
-{"summary":"specific change in under 80 characters","year":1998,"context":"Studio","source":"https://...","evidence":"who confirmed which exact gear where and how to locate that evidence","change":"current gap or error and proposed dated facts, gear by category, plus an original explanation of the change or sound","checked":"existing claim and outcome of your audit"}
+{"summary":"specific change in under 80 characters","year":1998,"context":"Studio","source":"https://...","answer":"short dated answer with the exact artist name","evidence":"who confirmed which exact gear where and how to locate that evidence","change":"current gap or error and proposed dated facts, gear by category, plus an original explanation of the change or sound","checked":"existing claim and outcome of your audit"}
 Use Studio, Live or Interview. Studio requires direct evidence of audio
 recording use. A music video appearance belongs under Interview with the dated
 account and an explicit video-only qualifier. Use the same rule for gear seen
@@ -17,7 +26,7 @@ in photographs. A later sale inventory cannot date consumables or establish
 tour use. Do not infer modifications, motives or the origin of a signature model.
 Keep all facts traceable to the linked source. Do not cite additional unlinked
 accounts. Skip ambiguous claims.
- Use a release year, tour year or explicitly dated
+Use a release year, tour year or explicitly dated
 account. Link one direct HTTPS primary source such as an artist/tech/producer
 interview, filmed rig rundown or session notes. No resale pages, endorsements,
 uncorroborated gear lists, guesses or copied text. Document only the supported

@@ -5,7 +5,7 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummers/danny-carey"
 evolution_url: "https://metalforge.io/drummers/danny-carey/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-09-22"
+last_updated: "2026-12-15"
 ---
 
 # Danny Carey Drum Kit Evolution — Complete Timeline
@@ -95,29 +95,19 @@ Tool's progressive masterpiece era. The Fibonacci-sequence time signatures and s
 **Albums:** 10,000 Days (2006), Fear Inoculum (2019)
 **Tours:** 10,000 Days Tour, Fear Inoculum World Tour
 
-After a 13-year studio absence, Tool returned with their most ambitious album — and Carey's most elaborate kit in history. The Fear Inoculum rig is a masterclass in custom drum architecture: an expanded Sonor SQ2 configuration, multiple Roland electronics, gongs, and a custom MIDI trigger array.
+### Tool’s 2023 stage setup
 
-- **Drums:** Sonor SQ2 Heavy Beech (expanded touring configuration) — 22"/24" kicks, 8"/10"/12"/13"/14"/16"/18"/20" toms *(upgrade — 8 toms)*
-- **Snare:** Sonor Danny Carey Signature 14"×8" Bronze *(upgrade — signature bronze shell)*
-- **Cymbals:** Paiste Signature / 602 / Custom + Gongs — multiple crashes 14"–22", rides, Chinas, splash cymbals, Turkish cymbals, 28"/32" gongs *(upgrade — full gong integration)*
-- **Hardware:** Sonor Giant Step Twin Effect Double Pedal, Mandala Drum electronic pads
-- **Sticks:** Vic Firth Danny Carey Signature (current production)
-- **Heads:** Remo — longtime Remo endorser since the 2000s, maintained through the Fear Inoculum era
-- **Electronics:** Roland SPD-SX + Multiple Octapads + Custom MIDI Trigger System *(upgrade — most elaborate electronics of career)*
-- **Estimated kit cost:** ~$45,000
+In [MusicRadar’s November 2023 kit tour](https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby), Danny Carey explained how drum size affects his choice of shell thickness. Guitar and bass amps could drown out his smaller toms. A thicker shell helped those notes carry. For the floor toms and kick drums, he liked the lower resonance of a thinner shell.
 
-**Key developments:**
-- Expanded to 8 toms — most complex Sonor SQ2 kit configuration
-- Gong integration adds full orchestral percussion dimension to live performance
-- Custom MIDI trigger and sampling system allows real-time sample manipulation
-- Fear Inoculum (2019) — Tool's first studio album in 13 years
+Drum tech Joe Slaby identified the instruments for this leg of the tour. The setup could change between shows.
 
-| Gear | Change |
+| Part | What Slaby showed |
 |---|---|
-| Sonor SQ2 Heavy Beech (8 toms) | Upgrade — expanded configuration |
-| Sonor Danny Carey Signature snare | Upgrade — signature bronze shell |
-| Paiste + Gong Array | Upgrade — orchestral integration |
-| Roland SPD-SX + Custom MIDI | Upgrade — most complex electronics |
+| Drums | Sonor SQ2 with vintage-style teardrop lugs and a 14-inch RotoTom |
+| Snares | Three 14 × 8-inch options. Two bronze shells with 10 or 12 lugs and a 10-lug beech shell |
+| Cymbals | Paiste 22-inch Dry Heavy Ride “Monad”, 12-inch Stewart Copeland Signature hi-hats and 18- and 20-inch crashes |
+| Gongs | A 38-inch Symphonic Gong behind the kit and a separate 60-inch Earth Gong for the solo |
+| Electronics | Mandala pads with multiple trigger zones, Battery software, Apollo x6 audio interface and a Korg Wavedrum |
 
 ---
 
@@ -144,11 +134,11 @@ After a 13-year studio absence, Tool returned with their most ambitious album �
 
 ## FAQ
 
-**Q: What drum kit does Danny Carey currently play?**
-A: Carey plays a Sonor SQ2 Heavy Beech custom kit — one of the largest touring configurations in rock, with 8 toms (8", 10", 12", 13", 14", 16", 18", 20") and dual 22"/24" kick drums. No drum brand is documented for Carey before Tool's 2000s-era Sonor endorsement.
+**Q: Which drum kit did Danny Carey play on Tool’s 2023 tour?**
+A: Carey played a Sonor SQ2 with the thickest shells on his smallest toms. He also used a 14-inch RotoTom.
 
-**Q: What cymbals does Danny Carey use?**
-A: Carey plays Paiste cymbals throughout his career — currently using a combination of Paiste Signature, 602, and custom cymbals. His Fear Inoculum live rig also incorporates large gongs (28"–32") as a suspended percussion element.
+**Q: What cymbals did Danny Carey use on that tour?**
+A: Alongside the purple Paiste Monad ride, Slaby showed a pair of 12-inch hi-hats in the center of the kit and two Chinas, a 24-inch 2002 and a 22-inch Signature Thin China.
 
 **Q: What double pedal does Danny Carey use?**
 A: Carey's current Fear Inoculum-era hardware includes a Sonor Giant Step Twin Effect double pedal. No verified source documents a specific pedal brand for his earlier eras.
@@ -156,8 +146,8 @@ A: Carey's current Fear Inoculum-era hardware includes a Sonor Giant Step Twin E
 **Q: What sticks does Danny Carey play?**
 A: Carey plays Vic Firth Danny Carey Signature drumsticks. The signature deal was established in 2005; before that he played standard Vic Firth 5B hickory.
 
-**Q: What electronics does Danny Carey use?**
-A: Carey's live rig includes Roland SPD-SX sampling pads and multiple Roland Octapads, plus a custom MIDI trigger system. This allows him to trigger samples, loops, and textural layers in real time during Tool's live performances.
+**Q: How did Danny Carey trigger different samples from one pad?**
+A: In 2023, Slaby described how different zones on a Mandala pad could call up different samples in Native Instruments Battery.
 
 ---
 

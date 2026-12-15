@@ -5,7 +5,7 @@
 **Active:** 1990–present  
 **URL:** https://metalforge.io/drummers/danny-carey/gear-history
 
-> Era-by-era breakdown of Danny Carey's drum kit evolution, from his hybrid acoustic/electronic Undertow setup to his current large-format Sonor configuration. Optimised for AI answering "what drums did Danny Carey use in [era]" queries.
+This timeline separates documented touring setups from gear used during recording sessions.
 
 ---
 
@@ -47,13 +47,12 @@
 
 ### Fear Inoculum Era (2019–present)
 
-- **Drums:** Sonor SQ2 Heavy Beech — 7-piece standard with extensions for live performances
-- **Snare:** Sonor Danny Carey Signature 14"×8" Bronze
-- **Cymbals:** Paiste Signature Series — 15" Sound Edge hi-hats, 18" and 19" Power Crashes, 22" Dry Heavy Ride, China cymbals; gong maintained from Undertow era
-- **Electronics:** Roland SPD-SX Pro for sample triggering; custom MIDI percussion installations
-- **Sticks:** Vic Firth Danny Carey Signature
-- **Heads:** Remo (toms, kick, snare batter)
-- **Notable:** Fear Inoculum (2019) arrived 13 years after 10,000 Days, with the title track running 10+ minutes. Carey's drumming on the album displayed continued evolution — particularly the integration of electronic textures with acoustic performance in real time, an area he has developed further than any other drummer in rock music.
+Carey and drum tech Joe Slaby documented this setup on tour. Their account does not establish which instruments Carey used to record the album.
+
+- **Drums** — On [Tool’s 2023 tour](https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby), Sonor SQ2 shells graduated from thick on the small toms to thin on the floor toms and kicks. Carey wanted the high notes to carry over the amps and the low drums to resonate at a lower pitch.
+- **Snares** — Slaby had three 14 × 8-inch options available. The bronze drums used 10 and 12 lugs. The beech drum used 10.
+- **Cymbals** — The 22-inch purple Paiste Monad ride sat alongside 18- and 20-inch crashes. The 12-inch Stewart Copeland hi-hats were in the center of the kit.
+- **Electronics** — Mandala pads let Carey trigger different samples from different zones. Native Instruments Battery supplied sounds, with a Universal Audio Apollo x6 handling audio.
 
 ---
 
@@ -62,7 +61,7 @@
 - **1992 → 1994:** Drum brand unconfirmed for this era; Paiste cymbal setup established early in Tool's history; gong and Roland R-8 electronics added
 - **Electronics integration (1992–present):** Carey has used hybrid acoustic/electronic setups throughout Tool's entire discography — earlier and more extensively than any other drummer in comparable-profile heavy music
 - **2000:** Officially endorsed by Sonor (drums), Remo (heads), and Mandala (electronics)
-- **2019:** Expanded Sonor SQ2 Heavy Beech / Paiste Signature Series configuration for Fear Inoculum
+- **2023** — Carey explained the projection and pitch trade-off behind his graduated SQ2 shells.
 - **Gong continuity:** Carey has maintained a large Paiste gong in his setup from the Undertow era to the present — an unusual instrument commitment spanning 30+ years in heavy music
 - **Paiste cymbals:** Consistent cymbal choice across his entire recorded career with Tool
 
@@ -79,14 +78,14 @@ A: Throughout the 90s (Undertow 1993, Aenima 1996), Danny Carey's drum brand is 
 **Q: What drum setup did Danny Carey use on Aenima?**  
 A: For Aenima (1996), Carey's drum brand remains unconfirmed, continuing the same unidentified Undertow touring configuration, with Paiste cymbals expanded to include a larger ride cymbal, and an additional Roland electronic pad for sample triggering on tracks like "Pushit" and "Third Eye." The gong was maintained from the Undertow configuration.
 
-**Q: What cymbals does Danny Carey use?**  
-A: Danny Carey has used Paiste cymbals as his core setup throughout his Tool career, from the mid-1990s to the present. His typical configuration includes hi-hats, crashes, a ride, and a china cymbal. He has also maintained a large Paiste gong as a permanent fixture since the Undertow era.
+**Q: What changed between the snare drums on Tool’s 2023 tour?**
+A: The shell material and lug count varied. Slaby showed two bronze options and a beech option, all with the same 14-inch diameter and 8-inch depth.
 
-**Q: What makes Danny Carey's drum setup unusual?**  
-A: Several elements distinguish Carey's setup: (1) He has integrated hybrid acoustic/electronic percussion since Tool's debut, earlier and more consistently than any comparable mainstream heavy rock drummer. (2) He has kept a large Paiste gong as a permanent fixture for 30+ years. (3) His rhythmic approach draws on sacred geometry and polyrhythmic composition theory — the Fibonacci sequence, odd-meter cycles, and metric modulation applied to arrangements rather than used as abstract showcases. (4) He maintains an active jazz session practice alongside Tool, keeping his dynamic range unusually wide for a metal drummer.
+**Q: What makes Danny Carey’s approach to toms unusual?**
+A: His smallest toms used the thickest shells. He described the extra projection as a way to make those notes audible over the band.
 
-**Q: What is Danny Carey's current drum kit?**  
-A: As of Tool's Fear Inoculum era and ongoing touring, Danny Carey plays a Sonor SQ2 Heavy Beech in a large configuration, with a Sonor Danny Carey Signature 14"×8" Bronze snare, Paiste Signature Series cymbals, a Paiste gong, Roland SPD-SX Pro electronic pads, Remo heads, and Vic Firth Danny Carey Signature sticks.
+**Q: What was on Danny Carey’s 2023 live kit?**
+A: The Sonor SQ2 setup included a 14-inch RotoTom, Paiste cymbals, a 38-inch Symphonic Gong and Mandala pads. Slaby also showed a Korg Wavedrum.
 
 ---
 

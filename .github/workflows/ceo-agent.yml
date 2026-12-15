@@ -41,7 +41,7 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Install Claude Code CLI
-        run: npm install -g @anthropic-ai/claude-code
+        run: npm install -g @anthropic-ai/claude-code@2.1.348
 
       - name: Write service-account credentials
         env:
@@ -80,6 +80,7 @@ jobs:
           # 2nd subscription — run-claude.sh fails over to it when the primary
           # hits its session/usage limit, so a maxed-out plan doesn't kill the run.
           CLAUDE_CODE_OAUTH_TOKEN_2: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN_2 }}
+          CLAUDE_MODEL: ${{ vars.METALFORGE_CONTENT_MODEL || 'claude-fable-5-2' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp/metrics.json
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}

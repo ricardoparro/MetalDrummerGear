@@ -648,6 +648,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
     if (status && goal) lines.push(status.pace);
   } else if (liveCount !== undefined) lines.push('Guitar directory count unavailable');
   if (status) {
+    if (status.gear) lines.push(esc(status.gear));
     for (const r of status.reviews.slice(0, 3)) {
       lines.push(`• <a href="${base}/issues/${r.number}">${r.type} review #${r.number}</a> · ${r.phase}`);
     }
@@ -717,6 +718,11 @@ if (require.main === module) (async () => {
   } catch { observation.alerts = null; }
   const loops = improvementLoops(gh);
   observation.performance = performanceWarning(loops, now);
+  try {
+    observation.gear = JSON.parse(fs.readFileSync(path.join(REPO_ROOT, '.agents/seo/gear-activity.json'), 'utf8'));
+  } catch {
+    observation.gear = null;
+  }
   observation.dreaming = process.env.METALFORGE_DREAMING_V1;
   if (!observation.performance) observation.verified = verificationNote(loops);
   const status = statusReport.overview(gh, metrics, liveCount, observation, now);

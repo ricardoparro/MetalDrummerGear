@@ -20,7 +20,7 @@ night-window crons shift by one hour — each affected file says how.
   SEO Agent ──files──> seo-proposal ──CEO Agent promotes (cap 80)──> ai-fix              │
                                                                         │                 │
                                                                         ▼                 │
-                                                      Roadie (day 3-wide / night 8-wide)  │
+                                                      Roadie (2 by day / 4 by night)     │
                                                                         │ opens roadie/* PR
                                                                         ▼                 │
                                                                    PR Merger ──merge──> main
@@ -67,16 +67,28 @@ or property is needed. The sitewide reports continue to cover the full drum arch
   the normal Roadie branch, PR, test and release path. The guitar exception
   covers one catalog entry. All other page freezes and newsletter rules stand.
 - New profiles must also document actual use in `lib/guitar/rigs.js`.
-  Gear History Editor runs at 09:35 UTC daily on main, with separate jobs
-  for one drummer and one guitarist. It rotates by oldest
-  review or profile date, then consistency flags, timeline depth, missing gear and GA4/GSC signals.
-  It records the last result per slug in `.agents/seo/rig-reviews.json` and
-  `.agents/seo/drum-reviews.json` even
-  when nothing warrants an edit. Research is limited to web tools. One open
-  `[Rig review/slug]` and one `[Drum review/slug]` at a time, independently of growth, within the overall
-  bank cap. Holds block further proposals in their own slot. CEO verifies evidence and Roadie
-  implements the approved revision through the usual PR and release checks.
-  The watchdog monitors the schedule. Manual runs use the same limits.
+- Gear History Editor can review one drummer and one guitarist in each of
+  three UTC windows. The scheduled runs start at 03:35, 09:35 and 15:35.
+  Manual runs and retries share the same slots (before 09:00, 09:00 to
+  14:59 and from 15:00). The 09:35 rotation favors older reviews and pages.
+  Extra passes favor search queries with at least 50 impressions and CTR below
+  2%. They wait seven days before revisiting an artist. At most one proposal
+  per instrument can be open at a time, including holds. Both count toward
+  the overall proposal cap of 80. The jobs run serially.
+- Extra reviews pause at 45 open proposals or eight active implementation
+  issues, on stale or incomplete GA4 and Search Console reports, during a
+  search decline alert or if the last scheduled search monitor has failed
+  or is over 18 hours old. These checks run again before filing.
+- Research can use only web tools. A useful draft names the artist, year and
+  gear in up to 70 words, with a direct primary source and a specific passage.
+  The editor records a skip when evidence is weak. CEO and Roadie verify the
+  evidence independently before a change can ship. Preserve the canonical
+  URL and earlier eras. Check the visible page and its machine-readable copy.
+- `.agents/seo/rig-reviews.json` and `drum-reviews.json` hold the latest
+  result per artist. `gear-activity.json` retains 28 days of outcomes. The
+  Telegram digest counts the last seven UTC dates by instrument, proposals
+  and skips. Use merged PRs and releases to track delivery. Compare clicks,
+  impressions and the weekly citation report separately after a full week.
 - Profiles in `lib/guitar/catalog.js` automatically appear on the hub, comparison,
   sitemap and their own server-rendered pages. Check source, variant, canonical
   and `dateModified` on each edit. Run `node --test tests/guitar.test.mjs`.
@@ -109,10 +121,11 @@ eligible reporting date is December 12, 2026, following the December 11 rollout.
 
 | Loop | Workflow | Trigger / cadence (UTC) | Role |
 | --- | --- | --- | --- |
-| **SEO Agent** | `seo-agent.yml` | four times a day `0 1,7,13,19 * * *` | Audits GSC + the data modules, files net-new **`seo-proposal`** issues (article gaps, comparisons, guides, lick pages…). **Bank-capped:** only files while the open `seo-proposal` count is under ~80, so the idea bank stays small and fresh instead of accumulating. Verifies against the DB to avoid false positives. |
+| **SEO Agent** | `seo-agent.yml` | `0 1,7,13,19 * * *` | Finds gaps using Search Console and AI citations. Works within the existing page freeze and the scoped guitar exception. |
+| **Gear History Editor** | `gear-editor.yml` | `35 3,9,15 * * *` | Reviews up to six existing profiles per day, with the checks above. |
 | **CEO Agent** | `ceo-agent.yml` | every six hours `0 */6 * * *` | Triages proposals, **promotes `seo-proposal` → `ai-fix`** but only up to a **backlog cap of 80** (so work never outruns the implementer), closes zombies/duplicates, logs decisions. |
-| **Roadie** (day) | `roadie.yml` | `13 7-17/2` (08:00–18:00 Lisbon) + on `issue opened/reopened`; 3 workers, 2h cap | Drains the eligible issue queue, one branch + PR each (`roadie/issue-<n>`). Implements via `claude --print` against `.roadie/AGENT.md`. |
-| **Roadie Night Fleet** | `roadie-night-fleet.yml` | `0 19,23,3` = three 4h shifts covering **20:00–08:00 Lisbon**; 8 workers | Same drain as Roadie but parallel: each matrix worker takes a different issue (via `ROADIE_WORKER_OFFSET` + the `in-progress` label + a pre-PR dup guard). |
+| **Roadie** (day) | `roadie.yml` | `13 7-17/2` plus issue triggers, 2 workers, 2h cap | Drains the eligible issue queue, one branch + PR each (`roadie/issue-<n>`). Implements via `claude --print` against `.roadie/AGENT.md`. |
+| **Roadie Night Fleet** | `roadie-night-fleet.yml` | `0 19,23,3`, three 4h shifts with 4 workers | Same drain as Roadie but parallel: each matrix worker takes a different issue (via `ROADIE_WORKER_OFFSET` + the `in-progress` label + a pre-PR dup guard). |
 | **PR Merger** | [Private workflow on Hopper](runner-pilot.md) | `7,22,37,52 * * * *` (~15 min) | Squash-merges CLEAN/UNSTABLE PRs oldest-first **once the CI gate is green**: `main` has no required status checks, so a PR is CLEAN seconds after opening; the merger therefore waits for the check runs named in `merge.sh` `GATE_CHECKS` (the performance budget and the crawler, canonical and guitar catalog tests when applicable) on the head SHA — pending → defer to next run, failed → HOLD the PR (one comment, linked issue gets `needs-human`). Added 2026-09-07 after discovering the gate had 1 success in ~830 runs because PRs were merged before it could start. **Reaps DIRTY `roadie/*` (and legacy `ralph/*`) branches** — closes them and clears the issue labels so Roadie re-implements from fresh `main`. |
 
 Day worker and night fleet partition the clock cleanly: **08:00–20:00 Lisbon =
@@ -187,39 +200,32 @@ Agent reads on its next run.
 
 ## Conventions shared across loops
 
-- **Token budget (Claude subscription) — allocation matters more than volume.**
-  Every agentic loop draws on the SAME two subscriptions, and so does any
-  interactive Claude Code session the founder runs. The verifier loops
-  (L1/L3/L4), digest, watchdog, event scanner, and X agent are deterministic
-  Node — **zero Claude tokens** (L2 uses Perplexity, not the subscription).
-  Count runs/day, not just width: a CEO or SEO run is a full agentic session
-  even when it concludes "nothing to do".
-  **The failure mode to avoid is planning agents starving the implementer.**
-  Roadie is the only loop that ships; if CEO+SEO consume the quota first,
-  Roadie's `claude` calls die in ~1s, the circuit breaker trips after 12
-  no-ops, and the pipeline produces 0 PRs while the queue is full — exactly
-  what happened 2026-07-26→28 (22 `ai-fix` waiting, 0 PRs for 3 days, while
-  SEO ran 12×/day and CEO 8×/day).
-  **Rule: when the `ai-fix` queue is non-empty, quota belongs to Roadie.**
-  Throttle the planners (SEO cron, then CEO cron) *before* touching Roadie
-  width — the reverse (2026-07-23: fleet 8→4, day 3→2, CEO hourly→3h, SEO
-  untouched at 12×/day) cut the producer and left the consumer, and is what
-  caused the stall. Current cadence after the 2026-07-28 rebalance: SEO
-  2×/day, CEO every 6h, Roadie night 4-wide / day 2-wide. Restore planner
-  cadence only once Roadie is consistently draining the queue.
-- **Model allocation (2026-07-28).** `run-claude.sh` (CEO/SEO) and
-  `.roadie/drain.sh` (Roadie) both accept `CLAUDE_MODEL` — set per-workflow via
-  `env:`, passed to the CLI as `--model`, empty inherits the CLI default.
-  **SEO Agent and Roadie pin `claude-sonnet-5`**: both do high-volume,
-  well-specified, mechanical work (rule-following proposal generation; bulk
-  implementation of atomic pre-scoped issues) — Sonnet is a strong fit and
-  materially cheaper/faster than the default, and Roadie is the single biggest
-  quota consumer, so this is the highest-leverage token saving available.
-  **CEO Agent stays unpinned** (default/Opus): it does higher-stakes judgment
-  — triage quality, atomic-split calls, cross-checking L1/L2/L3 verifier
-  output, catching fabrication risk (the #4160 tenure-verification class of
-  error) — at low volume (4×/day), where the stronger model matters more than
-  the cost delta.
+- **Protect implementation capacity.** In July 2026 both subscriptions hit
+  their limits. With 22 queued fixes, Roadie produced zero PRs for three days.
+  Keep SEO and CEO at four runs each per day. Keep two Roadie workers by day
+  and four by night. Dial back extra research first if delivery stalls.
+- **Model selection.** The five content workflows install Claude Code 2.1.348.
+  They request `claude-fable-5-2` for SEO, editorial decisions, gear research
+  and Roadie issues starting with `[Guitar/`, `[Rig review/`, `[Drum review/`,
+  `SEO:` or `SEO batch:`. Other Roadie work uses `claude-sonnet-5`.
+  On model overload the CLI can fall back to Sonnet. On an explicit limit
+  or fast failure the wrapper can retry on the second account using Sonnet.
+  Check the job log for the requested model. A request alone cannot prove
+  which model answered. For an authenticated test, manually run Gear History
+  Editor on main with `verify_model_only` selected. It makes a single short
+  request on the primary account, checks the assistant model and output token
+  count and skips both publishing jobs. Normal usage rules apply.
+  Hopper's independent SEO comparison stays on Sonnet.
+- **Cost and rollback.** [Unattended Fable requests](https://code.claude.com/docs/en/model-config#fable-and-usage-credits)
+  can use enabled usage credits without a prompt. Failover cannot cap cost.
+  Check the allowance on the primary account before enabling this profile.
+  To reduce load, set the repository variable `METALFORGE_GEAR_PACE=daily`
+  to suppress both extra research passes. Set `METALFORGE_CONTENT_MODEL=claude-sonnet-5`
+  to use Sonnet across the five workflows. Remove the overrides to restore
+  adaptive review and Fable. No change to payment settings is required.
+- **Verification.** Run `node --test tests/content-pace.test.mjs tests/guitar.test.mjs tests/project-status.test.mjs`
+  before changing cadences, models or checks. Coordinate reviewed file hashes
+  with the private Hopper comparisons before rolling out script changes.
 - **Branch prefixes:** `roadie/*` = the implementer (auto-reaped if DIRTY);
   `ralph/*` = legacy, still reaped during transition; `claude/*` = ad-hoc
   human/assistant branches.

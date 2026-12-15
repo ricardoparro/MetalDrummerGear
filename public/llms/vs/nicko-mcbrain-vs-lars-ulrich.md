@@ -46,17 +46,14 @@ Two pillars of classic heavy metal. Nicko McBrain is the technical master of Iro
 
 ## FAQ
 
-**Q: What are the main differences between Nicko McBrain's and Lars Ulrich's drum kits?**
-A: Nicko McBrain — Drums: British Drum Co. Icarus (2023 tour). Cymbals: Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Lars Ulrich — Drums: Tama Starclassic Maple. Cymbals: Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Nicko plays a British Drum Co. kit with Paiste cymbals for bright, cutting tone. Lars uses Tama Starclassic with Zildjian cymbals.
+**Q: What's the difference between Nicko McBrain's and Lars Ulrich's drumming styles?**
+A: Nicko McBrain brings galloping rhythms and technical precision to Iron Maiden's progressive metal. Lars Ulrich defined accessible thrash with groove-oriented power.
 
-**Q: What drums does Nicko McBrain play vs Lars Ulrich?**
-A: Nicko McBrain plays British Drum Co. Icarus (2023 tour). Lars Ulrich plays Tama Starclassic Maple.
+**Q: What drums do Nicko McBrain and Lars Ulrich play?**
+A: Nicko McBrain plays a British Drum Co. kit with Paiste cymbals for bright, cutting tone. Lars Ulrich uses Tama Starclassic with Zildjian cymbals.
 
-**Q: Who is the better thrash metal drummer, Nicko McBrain or Lars Ulrich?**
-A: Both are legends in their own right. Two pillars of classic heavy metal. See the full analysis at [metalforge.io/vs/nicko-mcbrain-vs-lars-ulrich](https://metalforge.io/vs/nicko-mcbrain-vs-lars-ulrich).
-
-**Q: What cymbals do Nicko McBrain and Lars Ulrich use?**
-A: Nicko McBrain uses Paiste Signature, RUDE and 602 with 22″ Powerslave ride. Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride).
+**Q: How did Nicko McBrain and Lars Ulrich influence heavy metal drumming?**
+A: Nicko McBrain shaped British heavy metal drumming through four decades with Iron Maiden, retiring from touring in December 2024 while remaining an official band member. Lars Ulrich shaped how millions perceive metal drumming through Metallica.
 
 ---
 
@@ -67,4 +64,4 @@ A: Nicko McBrain uses Paiste Signature, RUDE and 602 with 22″ Powerslave ride.
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

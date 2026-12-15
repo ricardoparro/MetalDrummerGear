@@ -46,17 +46,14 @@ Two drummers who defined extreme metal drumming. Dave Lombardo is thrash metal r
 
 ## FAQ
 
-**Q: What are the main differences between Dave Lombardo's and Gene Hoglan's drum kits?**
-A: Dave Lombardo — Drums: Tama Starclassic Walnut/Birch. Cymbals: Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China). Gene Hoglan — Drums: Pearl Reference Pure. Cymbals: Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China). Dave plays Tama Starclassic drums with Paiste RUDE cymbals for aggressive cut. Gene endorses Pearl for power and projection with signature sticks.
+**Q: What's the difference between Dave Lombardo's and Gene Hoglan's drumming styles?**
+A: Dave Lombardo pioneered thrash metal drumming with relentless aggression and speed. Gene Hoglan brought scientific precision to death metal with inhuman timing.
 
-**Q: What drums does Dave Lombardo play vs Gene Hoglan?**
-A: Dave Lombardo plays Tama Starclassic Walnut/Birch. Gene Hoglan plays Pearl Reference Pure.
+**Q: What drums do Dave Lombardo and Gene Hoglan play?**
+A: Dave Lombardo plays Tama Starclassic drums with Paiste RUDE cymbals for aggressive cut. Gene Hoglan endorses Pearl drums for power and projection with signature sticks.
 
-**Q: Who is the better extreme / death / black metal drummer, Dave Lombardo or Gene Hoglan?**
-A: Both are legends in their own right. Two drummers who defined extreme metal drumming. See the full analysis at [metalforge.io/vs/dave-lombardo-vs-gene-hoglan](https://metalforge.io/vs/dave-lombardo-vs-gene-hoglan).
-
-**Q: What cymbals do Dave Lombardo and Gene Hoglan use?**
-A: Dave Lombardo uses Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China). Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China).
+**Q: How did Dave Lombardo and Gene Hoglan influence extreme metal?**
+A: Dave Lombardo defined the Slayer sound that influenced all of extreme metal. Gene Hoglan has been the backbone of Death, Testament, and countless legendary bands.
 
 ---
 
@@ -67,4 +64,4 @@ A: Dave Lombardo uses Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 1
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

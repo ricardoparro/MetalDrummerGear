@@ -46,17 +46,14 @@ Danny Carey is the philosopher-drummer whose mathematical approach created Tool'
 
 ## FAQ
 
-**Q: What are the main differences between Danny Carey's and Mario Duplantier's drum kits?**
-A: Danny Carey — Drums: Sonor SQ2 Heavy Beech. Cymbals: Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" Power Crashes, 22" Dry Heavy Ride "Monad", 2002 & Signature China cymbals). Mario Duplantier — Drums: Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). Cymbals: Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). Danny plays Sonor drums with Paiste cymbals and custom Mandala pads. Mario endorses Tama drums with a Zildjian A Custom/K Custom cymbal array for dark, complex tones.
+**Q: Danny Carey vs Mario Duplantier: how do their styles compare?**
+A: Danny Carey creates hypnotic, spiritual progressive rock with occult undertones for Tool. Mario Duplantier combines tribal rhythms with technical death metal for Gojira's environmental metal.
 
-**Q: What drums does Danny Carey play vs Mario Duplantier?**
-A: Danny Carey plays Sonor SQ2 Heavy Beech. Mario Duplantier plays Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom).
+**Q: What gear do Danny Carey and Mario Duplantier play?**
+A: Danny Carey plays Sonor drums with Paiste cymbals and custom Mandala pads. Mario Duplantier endorses Tama drums with a Zildjian A Custom/K Custom cymbal array for dark, complex tones.
 
-**Q: Who is the better progressive metal drummer, Danny Carey or Mario Duplantier?**
-A: Both are legends in their own right. Danny Carey is the philosopher-drummer whose mathematical approach created Tool's sonic universe. See the full analysis at [metalforge.io/vs/danny-carey-vs-mario-duplantier](https://metalforge.io/vs/danny-carey-vs-mario-duplantier).
-
-**Q: What cymbals do Danny Carey and Mario Duplantier use?**
-A: Danny Carey uses Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" Power Crashes, 22" Dry Heavy Ride "Monad", 2002 & Signature China cymbals). Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas).
+**Q: What is Danny Carey's and Mario Duplantier's influence on progressive metal?**
+A: Danny Carey defined Tool's unique sound and influenced a generation of progressive rock drummers. Mario Duplantier pioneered the "environmental metal" drumming style with Gojira.
 
 ---
 
@@ -67,4 +64,4 @@ A: Danny Carey uses Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" P
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

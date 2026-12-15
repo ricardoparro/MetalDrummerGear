@@ -46,17 +46,14 @@ Lars Ulrich defined accessible thrash drumming for millions. Dave Lombardo pushe
 
 ## FAQ
 
-**Q: What are the main differences between Lars Ulrich's and Dave Lombardo's drum kits?**
-A: Lars Ulrich — Drums: Tama Starclassic Maple. Cymbals: Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Dave Lombardo — Drums: Tama Starclassic Walnut/Birch. Cymbals: Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China). Both endorse Tama drums. Lars uses Zildjian cymbals for bright attack; Dave prefers Paiste RUDE for aggressive cut.
+**Q: What's the difference between Lars Ulrich's and Dave Lombardo's drumming styles?**
+A: Lars Ulrich brings groove-oriented thrash with iconic mid-tempo stomps. Dave Lombardo delivers relentless speed and technical precision with blast beat pioneering.
 
-**Q: What drums does Lars Ulrich play vs Dave Lombardo?**
-A: Lars Ulrich plays Tama Starclassic Maple. Dave Lombardo plays Tama Starclassic Walnut/Birch.
+**Q: What drums do Lars Ulrich and Dave Lombardo play?**
+A: Both endorse Tama drums. Lars Ulrich uses Zildjian cymbals for bright attack; Dave Lombardo prefers Paiste RUDE cymbals for aggressive cut.
 
-**Q: Who is the better thrash metal drummer, Lars Ulrich or Dave Lombardo?**
-A: Both are legends in their own right. Lars Ulrich defined accessible thrash drumming for millions. See the full analysis at [metalforge.io/vs/lars-ulrich-vs-dave-lombardo](https://metalforge.io/vs/lars-ulrich-vs-dave-lombardo).
-
-**Q: What cymbals do Lars Ulrich and Dave Lombardo use?**
-A: Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 18" Rock Crashes, 20" Z Custom China, 22" Ride). Dave Lombardo uses Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China).
+**Q: How did Lars Ulrich and Dave Lombardo influence metal drumming?**
+A: Lars Ulrich shaped mainstream metal drumming through Metallica's commercial success. Dave Lombardo defined extreme thrash drumming and influenced death metal.
 
 ---
 
@@ -67,4 +64,4 @@ A: Lars Ulrich uses Zildjian A Custom Series (14" Dyno Beat Hi-Hats, 16", 17" & 
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

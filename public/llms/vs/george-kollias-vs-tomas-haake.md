@@ -46,17 +46,14 @@ George Kollias and Tomas Haake pursue technical mastery from opposite directions
 
 ## FAQ
 
-**Q: What are the main differences between George Kollias's and Tomas Haake's drum kits?**
-A: George Kollias — Drums: Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware). Cymbals: Zildjian A Custom Series. Tomas Haake — Drums: Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms). Cymbals: Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China). Kollias plays Pearl Masterworks Stadium Exotic drums with Zildjian cymbals (14" K Mastersound Hi-Hats, 17" & 18" K Custom Dark Crashes, 21" A Custom Mega Bell Ride, 18" China) and the Pearl Demon XR double pedal. Haake uses Sonor SQ2 Heavy Beech drums with Sabian HHX & AAX cymbals and two Tama Speed Cobra single pedals.
+**Q: What's the difference between George Kollias's and Tomas Haake's drumming styles?**
+A: George Kollias represents the apex of death metal speed — blast beats at 240+ BPM with heel-toe double bass, delivering ancient Egyptian brutality with Nile. Tomas Haake invented djent drumming with Meshuggah — robotic polyrhythmic precision and machine-like consistency that created an entirely new sub-genre.
 
-**Q: What drums does George Kollias play vs Tomas Haake?**
-A: George Kollias plays Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware). Tomas Haake plays Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms).
+**Q: What drums do George Kollias and Tomas Haake play?**
+A: George Kollias plays Pearl Masterworks Stadium Exotic drums with a Zildjian cymbal setup and the Pearl Demon XR double pedal. Tomas Haake uses Sonor SQ2 Heavy Beech drums with Sabian HHX & AAX cymbals and two Tama Speed Cobra single pedals.
 
-**Q: Who is the better extreme / death / black metal drummer, George Kollias or Tomas Haake?**
-A: Both are legends in their own right. George Kollias and Tomas Haake pursue technical mastery from opposite directions — Kollias through pure kinetic speed, Haake through polyrhythmic complexity. See the full analysis at [metalforge.io/vs/george-kollias-vs-tomas-haake](https://metalforge.io/vs/george-kollias-vs-tomas-haake).
-
-**Q: What cymbals do George Kollias and Tomas Haake use?**
-A: George Kollias uses Zildjian A Custom Series. Tomas Haake uses Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China).
+**Q: How did George Kollias and Tomas Haake influence extreme metal drumming?**
+A: George Kollias raised the ceiling for death metal speed drumming and spread advanced blast beat technique globally through instructional content. Tomas Haake pioneered the djent movement — his polyrhythmic templates inspired Periphery, Animals as Leaders, and an entire generation of modern metal drummers.
 
 ---
 
@@ -67,4 +64,4 @@ A: George Kollias uses Zildjian A Custom Series. Tomas Haake uses Sabian HHX & A
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

@@ -46,17 +46,14 @@ Gene Hoglan earned "The Atomic Clock" nickname through legendary precision acros
 
 ## FAQ
 
-**Q: What are the main differences between Gene Hoglan's and George Kollias's drum kits?**
-A: Gene Hoglan — Drums: Pearl Reference Pure. Cymbals: Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China). George Kollias — Drums: Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware). Cymbals: Zildjian A Custom Series. Gene endorses Pearl drums for power and projection with signature sticks. George plays Pearl drums with Pearl Demon XR pedals for ultimate speed.
+**Q: What's the difference between Gene Hoglan's and George Kollias's drumming styles?**
+A: Gene Hoglan brings scientific precision to progressive death and thrash metal with inhuman timing. George Kollias delivers Egyptian-themed technical brutality with sustained extreme tempos.
 
-**Q: What drums does Gene Hoglan play vs George Kollias?**
-A: Gene Hoglan plays Pearl Reference Pure. George Kollias plays Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware).
+**Q: What drums do Gene Hoglan and George Kollias play?**
+A: Gene Hoglan endorses Pearl drums for power and projection with signature sticks. George Kollias plays Pearl drums with Pearl Demon XR pedals for ultimate speed.
 
-**Q: Who is the better extreme / death / black metal drummer, Gene Hoglan or George Kollias?**
-A: Both are legends in their own right. Gene Hoglan earned "The Atomic Clock" nickname through legendary precision across 40+ years. See the full analysis at [metalforge.io/vs/gene-hoglan-vs-george-kollias](https://metalforge.io/vs/gene-hoglan-vs-george-kollias).
-
-**Q: What cymbals do Gene Hoglan and George Kollias use?**
-A: Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China). George Kollias uses Zildjian A Custom Series.
+**Q: How did Gene Hoglan and George Kollias influence extreme metal drumming?**
+A: Gene Hoglan influenced three decades of extreme metal through Death, Dark Angel, Testament, and more. George Kollias raised the bar for technical death metal and extreme speed drumming.
 
 ---
 
@@ -67,4 +64,4 @@ A: Gene Hoglan uses Sabian AAX Series (15" Hi-Hats, 18" & 20" Crashes, 22" Ride,
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

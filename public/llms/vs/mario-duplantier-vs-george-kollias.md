@@ -46,17 +46,14 @@ Mario Duplantier brings atmospheric, eco-conscious tribal power to extreme metal
 
 ## FAQ
 
-**Q: What are the main differences between Mario Duplantier's and George Kollias's drum kits?**
-A: Mario Duplantier — Drums: Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). Cymbals: Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). George Kollias — Drums: Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware). Cymbals: Zildjian A Custom Series. Mario endorses Tama Starclassic Bubinga drums with Zildjian K Sweet and A Custom cymbals and Tama signature sticks. George plays Pearl Masterworks drums with Pearl Demon XR pedals specifically engineered for extreme-tempo double bass.
+**Q: What's the difference between Mario Duplantier's and George Kollias's drumming styles?**
+A: Mario Duplantier combines tribal, atmospheric drumming with progressive death metal for Gojira's "environmental metal" sound. George Kollias delivers relentless ancient-Egyptian-themed technical brutality with Nile, sustaining extreme blast beats at speeds that redefine human limits.
 
-**Q: What drums does Mario Duplantier play vs George Kollias?**
-A: Mario Duplantier plays Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). George Kollias plays Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware).
+**Q: What drums do Mario Duplantier and George Kollias play?**
+A: Mario Duplantier endorses Tama Starclassic Bubinga drums with Zildjian K Sweet and A Custom cymbals and Tama signature sticks. George Kollias plays Pearl Masterworks drums with Pearl Demon XR pedals specifically engineered for extreme-tempo double bass.
 
-**Q: Who is the better extreme / death / black metal drummer, Mario Duplantier or George Kollias?**
-A: Both are legends in their own right. Mario Duplantier brings atmospheric, eco-conscious tribal power to extreme metal — his drumming breathes with the music. See the full analysis at [metalforge.io/vs/mario-duplantier-vs-george-kollias](https://metalforge.io/vs/mario-duplantier-vs-george-kollias).
-
-**Q: What cymbals do Mario Duplantier and George Kollias use?**
-A: Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). George Kollias uses Zildjian A Custom Series.
+**Q: How did Mario Duplantier and George Kollias influence extreme metal drumming?**
+A: Mario Duplantier pioneered the environmental metal drumming style and influences modern prog-death drummers worldwide. George Kollias raised the ceiling for technical death metal speed and precision, inspiring a generation of extreme drummers.
 
 ---
 
@@ -67,4 +64,4 @@ A: Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

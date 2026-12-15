@@ -46,17 +46,14 @@ Joey Jordison redefined nu-metal's technical ceiling. John Otto exemplified groo
 
 ## FAQ
 
-**Q: What are the main differences between Joey Jordison's and John Otto's drum kits?**
-A: Joey Jordison — Drums: Pearl Reference Series. Cymbals: Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride). John Otto — Drums: Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic. Cymbals: Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom). Joey played Pearl drums with custom kits. John plays an OCDP (Orange County Drum & Percussion) custom kit with emphasis on tight, punchy tones.
+**Q: What's the difference between Joey Jordison's and John Otto's drumming styles?**
+A: Joey Jordison brought extreme metal intensity to nu-metal with blast beats and speed. John Otto focused on groove, hip-hop influenced rhythms and pocket.
 
-**Q: What drums does Joey Jordison play vs John Otto?**
-A: Joey Jordison plays Pearl Reference Series. John Otto plays Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic.
+**Q: What drums did Joey Jordison and John Otto play?**
+A: Joey Jordison played Pearl drums with custom kits. John Otto plays an OCDP (Orange County Drum & Percussion) custom kit with emphasis on tight, punchy tones.
 
-**Q: Who is the better alternative / nu-metal drummer, Joey Jordison or John Otto?**
-A: Both are legends in their own right. Joey Jordison redefined nu-metal's technical ceiling. See the full analysis at [metalforge.io/vs/joey-jordison-vs-john-otto](https://metalforge.io/vs/joey-jordison-vs-john-otto).
-
-**Q: What cymbals do Joey Jordison and John Otto use?**
-A: Joey Jordison uses Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride). John Otto uses Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom).
+**Q: How did Joey Jordison and John Otto influence nu-metal drumming?**
+A: Joey Jordison proved nu-metal could be technically extreme. John Otto showed nu-metal's rhythmic connection to hip-hop and funk.
 
 ---
 
@@ -67,4 +64,4 @@ A: Joey Jordison uses Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18"
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

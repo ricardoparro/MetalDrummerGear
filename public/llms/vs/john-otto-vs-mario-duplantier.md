@@ -46,17 +46,14 @@ John Otto and Mario Duplantier show just how far groove-driven metal drumming ca
 
 ## FAQ
 
-**Q: What are the main differences between John Otto's and Mario Duplantier's drum kits?**
-A: John Otto — Drums: Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic. Cymbals: Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom). Mario Duplantier — Drums: Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). Cymbals: Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares and Zildjian A Custom cymbals, driven by Gibraltar Professional Series pedals. Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a sprawling Zildjian cymbal array including a 21" Z Custom Mega Bell Ride.
+**Q: What's the difference between John Otto's and Mario Duplantier's drumming styles?**
+A: John Otto has been Limp Bizkit's drummer and founding member since 1994, blending hip-hop-influenced grooves and funk-inspired beats that helped define the rap-metal sound. Mario Duplantier co-founded Gojira with his brother Joe in 1996, building a tribal, progressive death metal style that combines crushing double bass with complex rhythmic structures.
 
-**Q: What drums does John Otto play vs Mario Duplantier?**
-A: John Otto plays Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic. Mario Duplantier plays Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom).
+**Q: What drums do John Otto and Mario Duplantier play?**
+A: John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares and Zildjian A Custom cymbals, driven by Gibraltar Professional Series pedals. Mario Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a Zildjian cymbal array.
 
-**Q: Who is the better alternative / nu-metal drummer, John Otto or Mario Duplantier?**
-A: Both are legends in their own right. John Otto and Mario Duplantier show just how far groove-driven metal drumming can stretch across genres. See the full analysis at [metalforge.io/vs/john-otto-vs-mario-duplantier](https://metalforge.io/vs/john-otto-vs-mario-duplantier).
-
-**Q: What cymbals do John Otto and Mario Duplantier use?**
-A: John Otto uses Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom). Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas).
+**Q: How did John Otto and Mario Duplantier influence their genres?**
+A: John Otto's jazz-meets-hip-hop grooves gave Limp Bizkit's sound instant recognizability, helping drive one of the best-selling records of the nu-metal era. Mario Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.
 
 ---
 
@@ -67,4 +64,4 @@ A: John Otto uses Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

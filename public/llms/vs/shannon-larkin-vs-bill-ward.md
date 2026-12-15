@@ -46,17 +46,14 @@ Shannon Larkin and Bill Ward represent two eras of the same hard-hitting, groove
 
 ## FAQ
 
-**Q: What are the main differences between Shannon Larkin's and Bill Ward's drum kits?**
-A: Shannon Larkin — Drums: ddrum Dios Series. Cymbals: Sabian AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese). Bill Ward — Drums: Ludwig Standard / Club Date Series. Cymbals: Zildjian Avedis Series. Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals, including a 20" ride, driven by a single pedal.
+**Q: What's the difference between Shannon Larkin's and Bill Ward's drumming styles?**
+A: Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock. Bill Ward co-founded Black Sabbath in 1968 and, drawing on jazz heroes Gene Krupa and Buddy Rich, built an open, swinging feel that became the rhythmic template for heavy metal itself.
 
-**Q: What drums does Shannon Larkin play vs Bill Ward?**
-A: Shannon Larkin plays ddrum Dios Series. Bill Ward plays Ludwig Standard / Club Date Series.
+**Q: What drums do Shannon Larkin and Bill Ward play?**
+A: Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Bill Ward played a Ludwig Standard/Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals, driven by a single pedal.
 
-**Q: Who is the better alternative / nu-metal drummer, Shannon Larkin or Bill Ward?**
-A: Both are legends in their own right. Shannon Larkin and Bill Ward represent two eras of the same hard-hitting, groove-first lineage that runs from Black Sabbath through modern hard rock. See the full analysis at [metalforge.io/vs/shannon-larkin-vs-bill-ward](https://metalforge.io/vs/shannon-larkin-vs-bill-ward).
-
-**Q: What cymbals do Shannon Larkin and Bill Ward use?**
-A: Shannon Larkin uses Sabian AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese). Bill Ward uses Zildjian Avedis Series.
+**Q: How did Shannon Larkin and Bill Ward influence hard rock and metal drumming?**
+A: Shannon Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure. Bill Ward is widely credited as one of the true originators of heavy metal drumming — every metal drummer who followed, including Larkin, built on the rhythmic vocabulary he created with Sabbath.
 
 ---
 
@@ -67,4 +64,4 @@ A: Shannon Larkin uses Sabian AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

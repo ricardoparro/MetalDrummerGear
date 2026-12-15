@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-12 · 71 drummers tracked · 40 brands
+> Last updated: 2026-12-15 · 71 drummers tracked · 40 brands
 
 ---
 
@@ -197,7 +197,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Nick Menza (Megadeth) — Drums — since 1997 — /drummer/nick-menza
 - Nick Menza (Megadeth) — Hardware/Pedals — since 1990 — /drummer/nick-menza
 - Jimmy DeGrasso (Megadeth) — Drums — since 2008 — /drummer/jimmy-degrasso
-- John Longstreth (Origin) — Drums — since 2006 — /drummer/john-longstreth
+- John Longstreth (Origin) — Drums — since 2010 — /drummer/john-longstreth
 - Waltteri Väyrynen (Opeth) — Drums — since 2010s — /drummer/waltteri-vayrynen
 
 ### Pro-Mark
@@ -1200,7 +1200,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### John Longstreth (Origin)
 
-- **2006** (Drums): Signed with Pearl — Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career (reunion onward, recording "Antithesis" through "Chaosmos"); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse and early Origin years
+- **2010** (Drums): Signed with Pearl — Pearl endorsement confirmed via his own Scorpion Percussion artist bio for his ongoing Origin career, recording "Entity" (2011) through "Chaosmos" (2022); no single fixed kit brand is publicly documented for his earlier 1995-2003 Angelcorpse/early Origin years. A dated July 21, 2007 interview (eternal-terror.com) rules out a 2006 Pearl start — he names a carbon-fiber Rocket Shells kit (Origin touring) and an older Premier kit as his actual gear that year, with no brand endorsement ("I don't really believe in one specific company"). Pearl's exact signing year is not independently documented; placed at 2010 to align with his otherwise-confirmed Meinl/Scorpion Percussion/ACD Unlimited signings below, not a confirmed date in its own right.
 - **2010** (Cymbals): Signed with Meinl — Signed with Meinl Cymbals, per the brand's own artist page — Classics Custom Dark series (8" Splash, 14" Hi-Hats, 18" China) plus a Generation X 12"/14" Trash Hat
 - **2010** (Drumsticks): Signature product: Scorpion Percussion "Wee Heavy" Signature Drumsticks — Scorpion Percussion credits him as a signature artist for its "Wee Heavy" stick model on the brand's own artist page
 - **2010** (Hardware/Pedals): Signed with ACD Unlimited — Endorses ACD Unlimited hardware, using the brand's Bass Drum Pedals and FootBlaster Triggers
@@ -1222,4 +1222,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

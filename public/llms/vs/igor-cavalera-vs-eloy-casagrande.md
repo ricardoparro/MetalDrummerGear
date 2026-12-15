@@ -46,17 +46,14 @@ Igor Cavalera created Sepultura's iconic sound. Eloy Casagrande honored it throu
 
 ## FAQ
 
-**Q: What are the main differences between Igor Cavalera's and Eloy Casagrande's drum kits?**
-A: Igor Cavalera — Drums: Yamaha Absolute Hybrid Maple. Cymbals: Zildjian A Custom Series. Eloy Casagrande — Drums: Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms). Cymbals: Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong). Igor played various brands throughout his career. Eloy endorses Tama drums with Paiste cymbals.
+**Q: What's the difference between Igor Cavalera's and Eloy Casagrande's drumming styles?**
+A: Igor Cavalera pioneered groove-based thrash with tribal influences. Eloy Casagrande brought modern technical precision to Sepultura from 2011-2024 before departing for Slipknot in 2024.
 
-**Q: What drums does Igor Cavalera play vs Eloy Casagrande?**
-A: Igor Cavalera plays Yamaha Absolute Hybrid Maple. Eloy Casagrande plays Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms).
+**Q: What drums do Igor Cavalera and Eloy Casagrande play?**
+A: Igor Cavalera played various brands throughout his career. Eloy Casagrande endorses Tama drums with Paiste cymbals.
 
-**Q: Who is the better thrash metal drummer, Igor Cavalera or Eloy Casagrande?**
-A: Both are legends in their own right. Igor Cavalera created Sepultura's iconic sound. See the full analysis at [metalforge.io/vs/igor-cavalera-vs-eloy-casagrande](https://metalforge.io/vs/igor-cavalera-vs-eloy-casagrande).
-
-**Q: What cymbals do Igor Cavalera and Eloy Casagrande use?**
-A: Igor Cavalera uses Zildjian A Custom Series. Eloy Casagrande uses Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong).
+**Q: How did Igor Cavalera and Eloy Casagrande influence Brazilian metal?**
+A: Igor Cavalera defined Brazilian metal and groove metal. Eloy Casagrande carried that torch at Sepultura for over a decade before joining Slipknot in 2024.
 
 ---
 
@@ -67,4 +64,4 @@ A: Igor Cavalera uses Zildjian A Custom Series. Eloy Casagrande uses Paiste (15"
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

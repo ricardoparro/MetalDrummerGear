@@ -46,17 +46,14 @@ Two masters of progressive metal drumming. Mario brings organic power and tribal
 
 ## FAQ
 
-**Q: What are the main differences between Mario Duplantier's and Tomas Haake's drum kits?**
-A: Mario Duplantier — Drums: Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). Cymbals: Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). Tomas Haake — Drums: Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms). Cymbals: Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China). Mario endorses a Zildjian A Custom/K Custom cymbal array for dark, complex tones. Tomas plays Sonor drums with Sabian cymbals for focused attack.
+**Q: Mario Duplantier vs Tomas Haake: whose style is more technical?**
+A: Mario Duplantier combines tribal rhythms with technical death metal in Gojira, using raw power, endurance, and explosive fills. Tomas Haake invented djent drumming with polyrhythmic complexity and machine-like precision in Meshuggah.
 
-**Q: What drums does Mario Duplantier play vs Tomas Haake?**
-A: Mario Duplantier plays Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom). Tomas Haake plays Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms).
+**Q: What gear do Mario Duplantier and Tomas Haake use?**
+A: Mario Duplantier endorses a Zildjian A Custom/K Custom cymbal array for dark, complex tones. Tomas Haake plays Sonor drums with Sabian cymbals for focused attack.
 
-**Q: Who is the better progressive metal drummer, Mario Duplantier or Tomas Haake?**
-A: Both are legends in their own right. Two masters of progressive metal drumming. See the full analysis at [metalforge.io/vs/mario-duplantier-vs-tomas-haake](https://metalforge.io/vs/mario-duplantier-vs-tomas-haake).
-
-**Q: What cymbals do Mario Duplantier and Tomas Haake use?**
-A: Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, 21" Z Custom Mega Bell Ride, 18" & 20" Chinas). Tomas Haake uses Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China).
+**Q: How have Mario Duplantier and Tomas Haake influenced progressive metal?**
+A: Mario Duplantier influenced modern progressive death metal with Gojira. Tomas Haake pioneered the djent movement and polyrhythmic metal with Meshuggah.
 
 ---
 
@@ -67,4 +64,4 @@ A: Mario Duplantier uses Zildjian (14" K Sweet Hi-Hats, 14" A Custom Hi-Hats, 18
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

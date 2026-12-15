@@ -46,17 +46,14 @@ Danny Carey and Tomas Haake are the two great polyrhythmic masters of modern met
 
 ## FAQ
 
-**Q: What are the main differences between Danny Carey's and Tomas Haake's drum kits?**
-A: Danny Carey — Drums: Sonor SQ2 Heavy Beech. Cymbals: Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" Power Crashes, 22" Dry Heavy Ride "Monad", 2002 & Signature China cymbals). Tomas Haake — Drums: Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms). Cymbals: Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China). Danny plays Sonor SQ2 Heavy Beech drums with Paiste Signature Series cymbals, a custom Sonor 14x8" Bronze snare, and Sonor Giant Step double pedals plus Mandala electronic pads. Tomas plays Sonor SQ2 Heavy Beech drums with Sabian HHX & AAX cymbals — both legends share the same drum shell yet arrive at entirely opposite musical destinations.
+**Q: What's the difference between Danny Carey's and Tomas Haake's drumming styles?**
+A: Danny Carey blends tribal, spiritual polyrhythms with occult-influenced progressive rock — his patterns breathe and expand across Tool's slow-building arrangements. Tomas Haake invented djent drumming with Meshuggah — robotic polyrhythmic precision and machine-like consistency where his kick patterns run independent of the guitar riff cycles.
 
-**Q: What drums does Danny Carey play vs Tomas Haake?**
-A: Danny Carey plays Sonor SQ2 Heavy Beech. Tomas Haake plays Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 16"x14", 18"x16" Toms).
+**Q: What drums do Danny Carey and Tomas Haake play?**
+A: Danny Carey plays Sonor SQ2 Heavy Beech drums with Paiste Signature Series cymbals, a custom Sonor 14x8" Bronze snare, and Sonor Giant Step double pedals plus Mandala electronic pads. Tomas Haake also plays Sonor SQ2 Heavy Beech drums, paired with Sabian HHX & AAX cymbals — both share the same drum shell yet arrive at entirely opposite musical destinations.
 
-**Q: Who is the better progressive metal drummer, Danny Carey or Tomas Haake?**
-A: Both are legends in their own right. Danny Carey and Tomas Haake are the two great polyrhythmic masters of modern metal. See the full analysis at [metalforge.io/vs/danny-carey-vs-tomas-haake](https://metalforge.io/vs/danny-carey-vs-tomas-haake).
-
-**Q: What cymbals do Danny Carey and Tomas Haake use?**
-A: Danny Carey uses Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" Power Crashes, 22" Dry Heavy Ride "Monad", 2002 & Signature China cymbals). Tomas Haake uses Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China).
+**Q: How did Danny Carey and Tomas Haake influence progressive metal drumming?**
+A: Danny Carey defined the spiritual, art-rock approach to progressive drumming and directed a generation of listeners toward rhythmic and compositional complexity. Tomas Haake's djent template inspired Periphery, Animals as Leaders, and an entire wave of modern metal drummers who now treat polyrhythmic independence as a prerequisite.
 
 ---
 
@@ -67,4 +64,4 @@ A: Danny Carey uses Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" P
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

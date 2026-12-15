@@ -46,17 +46,14 @@ John Otto's jazz-meets-hip-hop grooves made Limp Bizkit's sound instantly recogn
 
 ## FAQ
 
-**Q: What are the main differences between John Otto's and Ray Luzier's drum kits?**
-A: John Otto — Drums: Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic. Cymbals: Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom). Ray Luzier — Drums: Pearl Reference Series. Cymbals: Sabian AAX Series (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China). John Otto plays an OCDP custom kit with a hip-hop-inspired setup focused on groove and pocket. Ray endorses Pearl Reference drums with Sabian AAX cymbals for a bright, punchy attack.
+**Q: What's the difference between John Otto's and Ray Luzier's drumming styles?**
+A: John Otto blends jazz sophistication, hip-hop groove, and metal power into Limp Bizkit's rap-rock foundation. Ray Luzier brings session-musician precision and modern technique to Korn's heavy alternative metal.
 
-**Q: What drums does John Otto play vs Ray Luzier?**
-A: John Otto plays Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic. Ray Luzier plays Pearl Reference Series.
+**Q: What drums do John Otto and Ray Luzier play?**
+A: John Otto plays an OCDP custom kit with a hip-hop-inspired setup focused on groove and pocket. Ray Luzier endorses Pearl Reference drums with Sabian AAX cymbals for a bright, punchy attack.
 
-**Q: Who is the better alternative / nu-metal drummer, John Otto or Ray Luzier?**
-A: Both are legends in their own right. John Otto's jazz-meets-hip-hop grooves made Limp Bizkit's sound instantly recognizable and commercially unstoppable. See the full analysis at [metalforge.io/vs/john-otto-vs-ray-luzier](https://metalforge.io/vs/john-otto-vs-ray-luzier).
-
-**Q: What cymbals do John Otto and Ray Luzier use?**
-A: John Otto uses Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom). Ray Luzier uses Sabian AAX Series (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China).
+**Q: How did John Otto and Ray Luzier influence nu-metal drumming?**
+A: John Otto defined the rhythmic DNA of one of the best-selling bands of the late 1990s, bringing jazz vocabulary to mainstream metal. Ray Luzier maintains Korn's heavyweight nu-metal legacy while adding modern technical flair.
 
 ---
 
@@ -67,4 +64,4 @@ A: John Otto uses Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

@@ -655,3 +655,11 @@ GSC content-gap table: 0 qualifying rows this run (metrics.md: "no significant g
 - #11727 Drum review/waltteri-vayrynen → ai-fix with edits: XLN Audio facts are article narration, not his quotes; snare not tied to album; no cymbals/heads, no backdating.
 - No open [Guitar/…]; #11721 parked (bulk mirrors). Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merges; guitar candidate 12-16.
+
+---
+
+## 2026-12-15 18:15 — Promoted #11730, #11729 (backlog 0 → 2)
+- #11730 Danny Carey kitOverview 15"/19" vs verified gear.cymbals 14"/20" → ai-fix (checked line 1038 vs 1048). Existing URL, one line.
+- #11729 George Kollias extendedBios still asserts signature snare + K cymbal models vs hedged root record → ai-fix (grep confirms hits at 772-773, 808-809). Data-rot, no new pages.
+- Watchdog #11731: PR Merger stale 3h at 13:09 UTC — umbrella self-closes; no action. No open [Guitar/…]; guitar candidate 12-16. Held/founder-review issues unchanged · no re-spam.
+- Next: confirm merges; deep run 07:00 UTC.

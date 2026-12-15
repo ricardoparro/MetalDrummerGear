@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-15 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-15 18:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,31 +8,31 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 947 |
-| Sessions | 1,055 |
-| Page views | 1,397 |
-| Engagement rate | 44.17% |
-| Avg session (s) | 106 |
+| Active users | 975 |
+| Sessions | 1,086 |
+| Page views | 1,448 |
+| Engagement rate | 43.92% |
+| Avg session (s) | 105 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 74 | 49 |
-| /drummers | 40 | 10 |
+| / | 75 | 50 |
+| /drummers | 45 | 11 |
 | /bpm | 28 | 3 |
-| /guitar | 25 | 6 |
+| /guitar | 26 | 7 |
 | /songs/fastest-metal-songs | 25 | 17 |
-| /articles/john-otto-drum-setup | 19 | 12 |
+| /articles/john-otto-drum-setup | 20 | 12 |
 | /drummer/frost | 18 | 4 |
 | /drummer/hellhammer | 15 | 8 |
 | /articles/whats-in-joey-jordisons-kit | 12 | 11 |
-| /articles/images-and-words-drum-setup | 11 | 1 |
+| /drummer/eloy-casagrande | 12 | 11 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 573 | 481 |
-| Direct | 471 | 456 |
+| Organic Search | 583 | 488 |
+| Direct | 492 | 477 |
 | Unassigned | 19 | 17 |
 | AI Assistant | 3 | 3 |
 | Referral | 2 | 2 |
@@ -40,13 +40,13 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 273 | 244 |
-| Singapore | 252 | 252 |
+| United States | 275 | 246 |
+| Singapore | 265 | 265 |
 | United Kingdom | 63 | 41 |
-| Germany | 43 | 39 |
-| Canada | 39 | 33 |
+| Germany | 46 | 41 |
+| Canada | 40 | 34 |
 | Portugal | 27 | 15 |
-| France | 25 | 20 |
+| France | 26 | 20 |
 | Australia | 22 | 20 |
 | Brazil | 22 | 22 |
 | Italy | 20 | 20 |

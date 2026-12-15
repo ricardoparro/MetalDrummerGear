@@ -446,7 +446,7 @@ A: Tomas Haake plays a Sonor Tomas Haake Signature 14"x6.5" snare drum, along wi
 
 **Q: What drums does George Kollias play?**
 
-A: George plays Pearl Masterworks drums with his signature snare and co-designed Demon XR pedal.
+A: George plays a Pearl Masterworks kit with a Pearl snare (specific model not independently verified) and co-designed Demon XR pedal.
 
 **Q: How fast can George Kollias play blast beats?**
 
@@ -470,15 +470,15 @@ A: George Kollias was born on August 30, 1977, and turns 49 on August 30, 2026.
 
 **Q: What drum kit does George Kollias use?**
 
-A: George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, built around his signature Pearl George Kollias 14"x6.5" snare drum. The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian cymbals and a Pearl D-3000 throne.
+A: George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian A Custom Series cymbals and a Pearl D-3000 throne.
 
 **Q: What drum set does George Kollias use?**
 
-A: George Kollias's drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, centered on his Pearl George Kollias Signature 14"x6.5" snare. He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.
+A: George Kollias's drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.
 
 **Q: What cymbals does George Kollias use?**
 
-A: George Kollias uses Zildjian cymbals, including 14" K Mastersound Hi-Hats, K Custom Dark Crashes, and an A Custom Mega Bell Ride. The K Mastersound hats and Custom Dark crashes are chosen for quick response and cutting articulation at extreme blast-beat tempos.
+A: George Kollias uses Zildjian A Custom Series cymbals. The specific individual models in his setup are not independently verified.
 
 **Q: What pedals does George Kollias use?**
 

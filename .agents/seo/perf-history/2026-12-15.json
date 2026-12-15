@@ -1,0 +1,125 @@
+{
+  "generatedAt": "2026-12-15T06:03:43.734Z",
+  "byUrl": {
+    "https://metalforge.io/": {
+      "label": "Homepage",
+      "performanceScore": 60,
+      "fcp": 796.035,
+      "lcp": 9334.486,
+      "tbt": 578.5,
+      "cls": 0.006255353068944267,
+      "speedIndex": 2241.0994336626563,
+      "totalBytes": 1684333,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585867
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529946
+        }
+      ]
+    },
+    "https://metalforge.io/drummer/lars-ulrich": {
+      "label": "Drummer profile (Lars Ulrich)",
+      "performanceScore": 81,
+      "fcp": 785.6255,
+      "lcp": 795.4555,
+      "tbt": 780,
+      "cls": 0.01588592840406951,
+      "speedIndex": 1764.810598821173,
+      "totalBytes": 2415358,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585867
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529919
+        }
+      ]
+    },
+    "https://metalforge.io/drumsticks": {
+      "label": "Drumsticks hub",
+      "performanceScore": 89,
+      "fcp": 809.9575,
+      "lcp": 809.9575,
+      "tbt": 452.5,
+      "cls": 0.006200827072220443,
+      "speedIndex": 1728.926204000387,
+      "totalBytes": 3104196,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585894
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529919
+        }
+      ]
+    },
+    "https://metalforge.io/cymbals": {
+      "label": "Cymbals hub",
+      "performanceScore": 86,
+      "fcp": 814.127,
+      "lcp": 814.127,
+      "tbt": 539.2919999999999,
+      "cls": 0.003366163267776812,
+      "speedIndex": 1538.8311625848169,
+      "totalBytes": 4606500,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585895
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529920
+        }
+      ]
+    },
+    "https://metalforge.io/articles/sacrament-drum-setup": {
+      "label": "Album article (Sacrament drum setup)",
+      "performanceScore": 54,
+      "fcp": 789.0325,
+      "lcp": 9473.1745,
+      "tbt": 586,
+      "cls": 0.1524967853814484,
+      "speedIndex": 1574.7230019380572,
+      "totalBytes": 1595221,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585868
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529919
+        }
+      ]
+    },
+    "https://metalforge.io/lists/best-death-metal-drummers": {
+      "label": "Top-10 list (best death metal drummers)",
+      "performanceScore": 57,
+      "fcp": 790.712,
+      "lcp": 10219.712,
+      "tbt": 563,
+      "cls": 0.1206809092946714,
+      "speedIndex": 1798.7826155387438,
+      "totalBytes": 1787971,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-69b629e6e8547d8afc9b79e4f8a7d8a6.js",
+          "transferSize": 585867
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529920
+        }
+      ]
+    }
+  }
+}

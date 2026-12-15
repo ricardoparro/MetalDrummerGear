@@ -22237,35 +22237,38 @@ export const DRUMMER_EVOLUTION = {
         years: '2022-Present',
         startYear: 2022,
         endYear: 2026,
-        description: 'In September 2022, Väyrynen joined Swedish progressive metal band Opeth, replacing longtime drummer Martin Axenrot, and recorded his first album with the band, "The Last Will and Testament" (2024). That December, Wincent announced Väyrynen to its artist roster with his own W-5BXL signature stick model, while his Pearl and Sabian relationships from his Paradise Lost years continued unchanged.',
+        description: 'In September 2022, Väyrynen joined Swedish progressive metal band Opeth, replacing longtime drummer Martin Axenrot, and recorded his first album with the band, "The Last Will and Testament" (2024). That December, Wincent announced Väyrynen to its artist roster with his own W-5BXL signature stick model, while his Pearl and Sabian relationships from his Paradise Lost years continued unchanged. XLN Audio\'s feature on building a sample library from his kit quotes Väyrynen describing the kit he got just before tracking "The Last Will and Testament": a Pearl Reference Pure kit — one of the last made before Pearl discontinued the line — with two separate 22" kicks he tunes slightly apart on purpose, and a steel snare. This is specific to this Opeth-era session; it does not establish shell sizes or model for his earlier Paradise Lost-era Pearl kit, which remain unconfirmed (see previous era).',
         albums: ['Opeth - The Last Will and Testament (2024)'],
         tours: ['Opeth touring lineup (2022-present)'],
+        evidence: [
+          { label: 'XLN Audio · "From Pots and Pans to Progressive Precision" (Waltteri Väyrynen feature)', url: 'https://www.xlnaudio.com/blog/from-pots-pans-to-progressive-precision' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl',
-            details: 'Specific kit model/shell sizes not independently documented',
-            notes: 'Continued Pearl endorsement carried from his Paradise Lost years.',
-            change: null,
+            item: 'Pearl Reference Pure',
+            details: 'Two separate 22" kick drums (not a double pedal setup), tuned slightly apart on purpose so they don\'t sound identical; one of the last Reference Pure kits made before Pearl discontinued the line',
+            notes: 'Per Väyrynen\'s own account in XLN Audio\'s feature on his kit, acquired just before tracking "The Last Will and Testament" (2024). Scoped to this Opeth-era session only — his earlier Paradise Lost-era Pearl kit model/shell sizes remain separately unconfirmed and are not backdated from this source.',
+            change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
-            item: 'Not independently documented',
-            details: 'No specific model confirmed',
-            notes: 'Not itemized on Pearl\'s artist materials.',
-            change: null,
+            item: 'Steel snare (specific model unconfirmed)',
+            details: 'A steel-shell snare Väyrynen praised for its sensitivity',
+            notes: 'Named only as "the steel snare" in XLN Audio\'s feature on his kit; no manufacturer or model given there, so none is guessed.',
+            change: CHANGE_TYPES.NEW,
           },
           cymbals: {
             item: 'Sabian',
             details: '22" HH Power Bell Ride confirmed as his favourite piece',
-            notes: 'Unchanged Sabian relationship carried from his Paradise Lost years.',
+            notes: 'Unchanged Sabian relationship carried from his Paradise Lost years. XLN Audio\'s feature on his kit does not cover cymbals.',
             change: null,
           },
           hardware: {
-            item: 'Not independently documented',
-            details: 'No specific brand confirmed',
-            notes: 'Not itemized on Pearl\'s or Sabian\'s artist materials.',
-            change: null,
+            item: 'Pearl Eliminator quad beaters',
+            details: 'Four-sided beaters (felt to plastic options); felt side used for this session',
+            notes: 'Per Väyrynen\'s own account in XLN Audio\'s feature on his kit, covering the same Opeth-era session as the Reference Pure kit above.',
+            change: CHANGE_TYPES.NEW,
           },
           sticks: {
             item: 'Wincent W-5BXL',
@@ -22284,6 +22287,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Opeth in September 2022, replacing longtime drummer Martin Axenrot',
           'Recorded "The Last Will and Testament" (2024), his first album with Opeth',
+          'Got a Pearl Reference Pure kit — two 22" kicks tuned slightly apart, a steel snare, Pearl Eliminator quad beaters — just before tracking that album, per XLN Audio\'s feature on his kit',
           'Announced to Wincent\'s artist roster in December 2022 with his own W-5BXL signature stick model',
           'Continued his Pearl and Sabian endorsements from his Paradise Lost years',
         ],
@@ -22304,7 +22308,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drum kit does Waltteri Väyrynen play?',
-        a: 'Waltteri Väyrynen is an endorsed Pearl Drums artist, a relationship confirmed via Pearl\'s own artist roster and corroborated by Antelope Audio\'s 2020 writeup of his studio session at Orgone Studios. Specific kit model and shell sizes are not independently documented, since Pearl\'s own artist page blocks automated access.',
+        a: 'Waltteri Väyrynen is an endorsed Pearl Drums artist, a relationship confirmed via Pearl\'s own artist roster and corroborated by Antelope Audio\'s 2020 writeup of his studio session at Orgone Studios. For his Paradise Lost years, specific kit model and shell sizes are not independently documented, since Pearl\'s own artist page blocks automated access. For the Opeth era, XLN Audio\'s feature on his kit quotes him describing a Pearl Reference Pure kit — one of the last made before Pearl discontinued the line — with two 22" kicks tuned slightly apart and a steel snare, acquired just before tracking "The Last Will and Testament" (2024).',
       },
       {
         q: 'Why did Waltteri Väyrynen join Opeth?',

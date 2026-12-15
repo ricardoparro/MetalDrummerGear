@@ -6,7 +6,7 @@ country: "Finland"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/waltteri-vayrynen"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Waltteri Väyrynen — Drum Kit & Gear Setup
@@ -23,12 +23,13 @@ Waltteri Väyrynen's drum kit and gear setup. Waltteri Väyrynen is a profession
 | Genre | Progressive Metal / Gothic Doom Metal |
 | Country | Finland |
 | Primary brand | Pearl |
-| Drum kit | Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed) |
+| Drum kit | Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22" kicks tuned slightly apart, acquired just before tracking "The Last Will and Testament" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed) |
+| Signature snare | Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit) |
 | Sticks | Wincent W-5BXL |
 
 ## Kit Overview
 
-Waltteri Väyrynen is an endorsed Pearl Drums artist — the relationship is confirmed via Pearl's own artist roster, though that page blocks automated access, so specific shell sizes and finish are omitted rather than guessed; Antelope Audio's writeup of his 2020 studio session at Orgone Studios independently corroborates the Pearl (and Sabian) gear. His Sabian cymbal endorsement is documented on Sabian's own artist page, which names a 22" HH Power Bell Ride as his favourite piece in the setup — the rest of his cymbal lineup isn't itemized there, so only that confirmed piece is listed here.
+Waltteri Väyrynen is an endorsed Pearl Drums artist — the relationship is confirmed via Pearl's own artist roster, though that page blocks automated access; Antelope Audio's writeup of his 2020 studio session at Orgone Studios independently corroborates the Pearl (and Sabian) gear from his Paradise Lost years, when specific shell sizes and finish went undocumented. For the Opeth era, XLN Audio's feature on his kit quotes him describing the kit he got just before tracking "The Last Will and Testament" (2024): a Pearl Reference Pure kit — one of the last made before Pearl discontinued the line — built around two separate 22" kick drums tuned slightly apart on purpose, a steel snare praised for its sensitivity, and Pearl Eliminator quad beaters (felt side, for that session). His Sabian cymbal endorsement is documented on Sabian's own artist page, which names a 22" HH Power Bell Ride as his favourite piece in the setup — the rest of his cymbal lineup isn't itemized there, so only that confirmed piece is listed here.
 
 He plays Wincent's W-5BXL signature stick model, announced through Wincent's artist roster in December 2022.
 
@@ -87,8 +88,10 @@ Waltteri Väyrynen's drumming bridges gothic doom metal's atmospheric weight and
 
 ## Gear
 
-- **Drums:** Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed)
+- **Drums:** Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22" kicks tuned slightly apart, acquired just before tracking "The Last Will and Testament" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed)
+- **Snare:** Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit)
 - **Cymbals:** Sabian (endorsed artist; confirmed favourite piece per Sabian's own artist page: 22" HH Power Bell Ride — full setup not itemized there, so omitted rather than guessed)
+- **Hardware:** Pearl Eliminator quad beaters (felt side used per XLN Audio's feature on his kit)
 - **Sticks:** Wincent W-5BXL
 
 ## Endorsements
@@ -197,4 +200,4 @@ Dated brand-endorsement timeline: [Waltteri Väyrynen's endorsement history](htt
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

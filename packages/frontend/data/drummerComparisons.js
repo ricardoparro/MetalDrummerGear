@@ -22,6 +22,11 @@ export const drummerComparisons = {
       influence: 'Lars shaped mainstream metal drumming through Metallica\'s commercial success. Dave defined extreme thrash drumming and influenced death metal.',
     },
     verdict: 'Lars Ulrich defined accessible thrash drumming for millions. Dave Lombardo pushed technical boundaries that influenced generations of extreme drummers. Both are irreplaceable icons of the genre.',
+    faqs: [
+      { q: 'What\'s the difference between Lars Ulrich\'s and Dave Lombardo\'s drumming styles?', a: 'Lars Ulrich brings groove-oriented thrash with iconic mid-tempo stomps. Dave Lombardo delivers relentless speed and technical precision with blast beat pioneering.' },
+      { q: 'What drums do Lars Ulrich and Dave Lombardo play?', a: 'Both endorse Tama drums. Lars Ulrich uses Zildjian cymbals for bright attack; Dave Lombardo prefers Paiste RUDE cymbals for aggressive cut.' },
+      { q: 'How did Lars Ulrich and Dave Lombardo influence metal drumming?', a: 'Lars Ulrich shaped mainstream metal drumming through Metallica\'s commercial success. Dave Lombardo defined extreme thrash drumming and influenced death metal.' },
+    ],
   },
 
   // Progressive Titans
@@ -224,6 +229,11 @@ export const drummerComparisons = {
       influence: 'Igor defined Brazilian metal and groove metal. Eloy carried that torch at Sepultura for over a decade before joining Slipknot in 2024.',
     },
     verdict: 'Igor Cavalera created Sepultura\'s iconic sound. Eloy Casagrande honored it through 2024 while pushing technical boundaries, before moving on to Slipknot. Both represent Brazilian metal excellence.',
+    faqs: [
+      { q: 'What\'s the difference between Igor Cavalera\'s and Eloy Casagrande\'s drumming styles?', a: 'Igor Cavalera pioneered groove-based thrash with tribal influences. Eloy Casagrande brought modern technical precision to Sepultura from 2011-2024 before departing for Slipknot in 2024.' },
+      { q: 'What drums do Igor Cavalera and Eloy Casagrande play?', a: 'Igor Cavalera played various brands throughout his career. Eloy Casagrande endorses Tama drums with Paiste cymbals.' },
+      { q: 'How did Igor Cavalera and Eloy Casagrande influence Brazilian metal?', a: 'Igor Cavalera defined Brazilian metal and groove metal. Eloy Casagrande carried that torch at Sepultura for over a decade before joining Slipknot in 2024.' },
+    ],
   },
 
   // Classic vs Modern Thrash
@@ -343,6 +353,11 @@ export const drummerComparisons = {
       influence: 'Gene influenced three decades of extreme metal through Death, Dark Angel, Testament, and more. George raised the bar for technical death metal and extreme speed drumming.',
     },
     verdict: 'Gene Hoglan earned "The Atomic Clock" nickname through legendary precision across 40+ years. George Kollias represents the modern evolution of extreme drumming speed and technique. Together they span death metal\'s entire history.',
+    faqs: [
+      { q: 'What\'s the difference between Gene Hoglan\'s and George Kollias\'s drumming styles?', a: 'Gene Hoglan brings scientific precision to progressive death and thrash metal with inhuman timing. George Kollias delivers Egyptian-themed technical brutality with sustained extreme tempos.' },
+      { q: 'What drums do Gene Hoglan and George Kollias play?', a: 'Gene Hoglan endorses Pearl drums for power and projection with signature sticks. George Kollias plays Pearl drums with Pearl Demon XR pedals for ultimate speed.' },
+      { q: 'How did Gene Hoglan and George Kollias influence extreme metal drumming?', a: 'Gene Hoglan influenced three decades of extreme metal through Death, Dark Angel, Testament, and more. George Kollias raised the bar for technical death metal and extreme speed drumming.' },
+    ],
   },
 
   // Issue #691: Top 20 SEO Comparison Pages - Slipknot Succession
@@ -384,6 +399,11 @@ export const drummerComparisons = {
       influence: 'Dave defined the Slayer sound that influenced all of extreme metal. Gene has been the backbone of Death, Testament, and countless legendary bands.',
     },
     verdict: 'Two drummers who defined extreme metal drumming. Dave Lombardo is thrash metal royalty. Gene Hoglan is "The Atomic Clock." Together they represent the pinnacle of speed and precision.',
+    faqs: [
+      { q: 'What\'s the difference between Dave Lombardo\'s and Gene Hoglan\'s drumming styles?', a: 'Dave Lombardo pioneered thrash metal drumming with relentless aggression and speed. Gene Hoglan brought scientific precision to death metal with inhuman timing.' },
+      { q: 'What drums do Dave Lombardo and Gene Hoglan play?', a: 'Dave Lombardo plays Tama Starclassic drums with Paiste RUDE cymbals for aggressive cut. Gene Hoglan endorses Pearl drums for power and projection with signature sticks.' },
+      { q: 'How did Dave Lombardo and Gene Hoglan influence extreme metal?', a: 'Dave Lombardo defined the Slayer sound that influenced all of extreme metal. Gene Hoglan has been the backbone of Death, Testament, and countless legendary bands.' },
+    ],
   },
 
   // Issue #691: Top 20 SEO Comparison Pages - Tech Drummers
@@ -435,6 +455,11 @@ export const drummerComparisons = {
       influence: 'Nicko shaped British heavy metal drumming through four decades with Maiden, retiring from touring in December 2024 (remaining an official band member). Lars shaped how millions perceive metal drumming through Metallica.',
     },
     verdict: 'Two pillars of classic heavy metal. Nicko McBrain is the technical master of Iron Maiden\'s galloping sound. Lars Ulrich is the heartbeat of the biggest metal band ever. Both are irreplaceable legends.',
+    faqs: [
+      { q: 'What\'s the difference between Nicko McBrain\'s and Lars Ulrich\'s drumming styles?', a: 'Nicko McBrain brings galloping rhythms and technical precision to Iron Maiden\'s progressive metal. Lars Ulrich defined accessible thrash with groove-oriented power.' },
+      { q: 'What drums do Nicko McBrain and Lars Ulrich play?', a: 'Nicko McBrain plays a British Drum Co. kit with Paiste cymbals for bright, cutting tone. Lars Ulrich uses Tama Starclassic with Zildjian cymbals.' },
+      { q: 'How did Nicko McBrain and Lars Ulrich influence heavy metal drumming?', a: 'Nicko McBrain shaped British heavy metal drumming through four decades with Iron Maiden, retiring from touring in December 2024 while remaining an official band member. Lars Ulrich shaped how millions perceive metal drumming through Metallica.' },
+    ],
   },
 
   // Issue #691: Top 20 SEO Comparison Pages - British Metal
@@ -532,6 +557,11 @@ export const drummerComparisons = {
       influence: 'John Otto defined the rhythmic DNA of one of the best-selling bands of the late 1990s, bringing jazz vocabulary to mainstream metal. Ray Luzier maintains Korn\'s heavyweight nu-metal legacy while adding modern technical flair.',
     },
     verdict: 'John Otto\'s jazz-meets-hip-hop grooves made Limp Bizkit\'s sound instantly recognizable and commercially unstoppable. Ray Luzier\'s technical precision has sustained Korn\'s intensity for over a decade. Both represent nu-metal drumming at its finest.',
+    faqs: [
+      { q: 'What\'s the difference between John Otto\'s and Ray Luzier\'s drumming styles?', a: 'John Otto blends jazz sophistication, hip-hop groove, and metal power into Limp Bizkit\'s rap-rock foundation. Ray Luzier brings session-musician precision and modern technique to Korn\'s heavy alternative metal.' },
+      { q: 'What drums do John Otto and Ray Luzier play?', a: 'John Otto plays an OCDP custom kit with a hip-hop-inspired setup focused on groove and pocket. Ray Luzier endorses Pearl Reference drums with Sabian AAX cymbals for a bright, punchy attack.' },
+      { q: 'How did John Otto and Ray Luzier influence nu-metal drumming?', a: 'John Otto defined the rhythmic DNA of one of the best-selling bands of the late 1990s, bringing jazz vocabulary to mainstream metal. Ray Luzier maintains Korn\'s heavyweight nu-metal legacy while adding modern technical flair.' },
+    ],
   },
 
   // Issue #1975: SEO batch — Modern thrash rivals
@@ -723,6 +753,11 @@ export const drummerComparisons = {
       influence: 'Mario pioneered the environmental metal drumming style and influences modern prog-death drummers worldwide, with 20%+ organic search CTR on Gojira-related queries. George raised the ceiling for technical death metal speed and precision, inspiring a generation of extreme drummers.',
     },
     verdict: 'Mario Duplantier brings atmospheric, eco-conscious tribal power to extreme metal — his drumming breathes with the music. George Kollias brings ancient-world ferocity and machine-like speed to death metal — his drumming overwhelms with precision. Both are the defining modern voices of extreme metal drumming, each operating at the peak of their chosen approach.',
+    faqs: [
+      { q: 'What\'s the difference between Mario Duplantier\'s and George Kollias\'s drumming styles?', a: 'Mario Duplantier combines tribal, atmospheric drumming with progressive death metal for Gojira\'s "environmental metal" sound. George Kollias delivers relentless ancient-Egyptian-themed technical brutality with Nile, sustaining extreme blast beats at speeds that redefine human limits.' },
+      { q: 'What drums do Mario Duplantier and George Kollias play?', a: 'Mario Duplantier endorses Tama Starclassic Bubinga drums with Zildjian K Sweet and A Custom cymbals and Tama signature sticks. George Kollias plays Pearl Masterworks drums with Pearl Demon XR pedals specifically engineered for extreme-tempo double bass.' },
+      { q: 'How did Mario Duplantier and George Kollias influence extreme metal drumming?', a: 'Mario Duplantier pioneered the environmental metal drumming style and influences modern prog-death drummers worldwide. George Kollias raised the ceiling for technical death metal speed and precision, inspiring a generation of extreme drummers.' },
+    ],
   },
 
   // Issue #2298: Matt Greiner vs Matt Halpern (split 2/4 of #2150)
@@ -791,6 +826,11 @@ export const drummerComparisons = {
       influence: 'Carey defined the spiritual, art-rock approach to progressive drumming and directed a generation of listeners toward rhythmic and compositional complexity. Haake\'s djent template inspired Periphery, Animals as Leaders, and an entire wave of modern metal drummers who now treat polyrhythmic independence as a prerequisite.',
     },
     verdict: 'Danny Carey and Tomas Haake are the two great polyrhythmic masters of modern metal. Carey pursues transcendence through rhythm; Haake pursues mathematical perfection. Both play Sonor SQ2 drums yet use the same shells to create entirely different music. The debate is a study in two philosophies of rhythmic complexity: spiritual vs mechanical, expansive vs locked-in.',
+    faqs: [
+      { q: 'What\'s the difference between Danny Carey\'s and Tomas Haake\'s drumming styles?', a: 'Danny Carey blends tribal, spiritual polyrhythms with occult-influenced progressive rock — his patterns breathe and expand across Tool\'s slow-building arrangements. Tomas Haake invented djent drumming with Meshuggah — robotic polyrhythmic precision and machine-like consistency where his kick patterns run independent of the guitar riff cycles.' },
+      { q: 'What drums do Danny Carey and Tomas Haake play?', a: 'Danny Carey plays Sonor SQ2 Heavy Beech drums with Paiste Signature Series cymbals, a custom Sonor 14x8" Bronze snare, and Sonor Giant Step double pedals plus Mandala electronic pads. Tomas Haake also plays Sonor SQ2 Heavy Beech drums, paired with Sabian HHX & AAX cymbals — both share the same drum shell yet arrive at entirely opposite musical destinations.' },
+      { q: 'How did Danny Carey and Tomas Haake influence progressive metal drumming?', a: 'Danny Carey defined the spiritual, art-rock approach to progressive drumming and directed a generation of listeners toward rhythmic and compositional complexity. Tomas Haake\'s djent template inspired Periphery, Animals as Leaders, and an entire wave of modern metal drummers who now treat polyrhythmic independence as a prerequisite.' },
+    ],
   },
 
   // Issue #2619: SEO batch 17 — Big-4 era groove vs thrash
@@ -825,6 +865,11 @@ export const drummerComparisons = {
       influence: 'Kollias raised the ceiling for death metal speed drumming and spread advanced blast beat technique globally through instructional content. Haake pioneered the djent movement — his polyrhythmic templates inspired Periphery, Animals as Leaders, and an entire generation of modern metal drummers.',
     },
     verdict: 'George Kollias and Tomas Haake pursue technical mastery from opposite directions — Kollias through pure kinetic speed, Haake through polyrhythmic complexity. Both operate at the limits of human drumming capability. The debate is really between two philosophies: raw velocity vs mathematical precision.',
+    faqs: [
+      { q: 'What\'s the difference between George Kollias\'s and Tomas Haake\'s drumming styles?', a: 'George Kollias represents the apex of death metal speed — blast beats at 240+ BPM with heel-toe double bass, delivering ancient Egyptian brutality with Nile. Tomas Haake invented djent drumming with Meshuggah — robotic polyrhythmic precision and machine-like consistency that created an entirely new sub-genre.' },
+      { q: 'What drums do George Kollias and Tomas Haake play?', a: 'George Kollias plays Pearl Masterworks Stadium Exotic drums with a Zildjian cymbal setup and the Pearl Demon XR double pedal. Tomas Haake uses Sonor SQ2 Heavy Beech drums with Sabian HHX & AAX cymbals and two Tama Speed Cobra single pedals.' },
+      { q: 'How did George Kollias and Tomas Haake influence extreme metal drumming?', a: 'George Kollias raised the ceiling for death metal speed drumming and spread advanced blast beat technique globally through instructional content. Tomas Haake pioneered the djent movement — his polyrhythmic templates inspired Periphery, Animals as Leaders, and an entire generation of modern metal drummers.' },
+    ],
   },
 
   // Issue #2673: SEO batch 19 — prog, extreme, and modern-tech subgenre pairs
@@ -3507,6 +3552,11 @@ export const drummerComparisons = {
       influence: 'Larkin became Godsmack\'s longest-serving drummer, giving the band\'s multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure. Ward is widely credited as one of the true originators of heavy metal drumming — every metal drummer who followed, including Larkin, built on the rhythmic vocabulary he created with Sabbath.',
     },
     verdict: 'Shannon Larkin and Bill Ward represent two eras of the same hard-hitting, groove-first lineage that runs from Black Sabbath through modern hard rock. Ward invented the jazz-swung, riff-driven foundation of heavy metal drumming in 1968; Larkin carried that hard-hitting, song-serving philosophy into Godsmack\'s platinum-selling sound from 2002 until his 2024 departure, even briefly filling in for Black Sabbath\'s touring lineup in 1997. Both prioritize power and groove over technical spectacle, and both remain indispensable architects of hard rock\'s heaviest drumming lineage.',
+    faqs: [
+      { q: 'What\'s the difference between Shannon Larkin\'s and Bill Ward\'s drumming styles?', a: 'Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band\'s heavy, riff-driven hard rock. Bill Ward co-founded Black Sabbath in 1968 and, drawing on jazz heroes Gene Krupa and Buddy Rich, built an open, swinging feel that became the rhythmic template for heavy metal itself.' },
+      { q: 'What drums do Shannon Larkin and Bill Ward play?', a: 'Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Bill Ward played a Ludwig Standard/Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals, driven by a single pedal.' },
+      { q: 'How did Shannon Larkin and Bill Ward influence hard rock and metal drumming?', a: 'Shannon Larkin became Godsmack\'s longest-serving drummer, giving the band\'s multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure. Bill Ward is widely credited as one of the true originators of heavy metal drumming — every metal drummer who followed, including Larkin, built on the rhythmic vocabulary he created with Sabbath.' },
+    ],
   },
 
   'eloy-casagrande-vs-jaska-raatikainen': {
@@ -3539,6 +3589,11 @@ export const drummerComparisons = {
       influence: 'Otto\'s jazz-meets-hip-hop grooves gave Limp Bizkit\'s sound instant recognizability, helping drive one of the best-selling records of the nu-metal era in "Chocolate Starfish and the Hot Dog Flavored Water." Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.',
     },
     verdict: 'John Otto and Mario Duplantier show just how far groove-driven metal drumming can stretch across genres. Otto\'s hip-hop-informed pocket made Limp Bizkit\'s rap-metal commercially unstoppable, while Duplantier\'s tribal, dual-bass-drum power turned Gojira into progressive death metal\'s most acclaimed modern voice. Neither relies on flash-for-flash\'s-sake technicality — both serve songs first, proving groove and feel matter as much as speed in heavy music.',
+    faqs: [
+      { q: 'What\'s the difference between John Otto\'s and Mario Duplantier\'s drumming styles?', a: 'John Otto has been Limp Bizkit\'s drummer and founding member since 1994, blending hip-hop-influenced grooves and funk-inspired beats that helped define the rap-metal sound. Mario Duplantier co-founded Gojira with his brother Joe in 1996, building a tribal, progressive death metal style that combines crushing double bass with complex rhythmic structures.' },
+      { q: 'What drums do John Otto and Mario Duplantier play?', a: 'John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares and Zildjian A Custom cymbals, driven by Gibraltar Professional Series pedals. Mario Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a Zildjian cymbal array.' },
+      { q: 'How did John Otto and Mario Duplantier influence their genres?', a: 'John Otto\'s jazz-meets-hip-hop grooves gave Limp Bizkit\'s sound instant recognizability, helping drive one of the best-selling records of the nu-metal era. Mario Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.' },
+    ],
   },
 
   'matt-greiner-vs-ben-koller': {
@@ -3619,6 +3674,11 @@ export const drummerComparisons = {
       influence: 'Casagrande\'s technical prowess and dual stints in two of metal\'s biggest bands have made him one of the most decorated modern metal drummers, voted the genre\'s best by Modern Drummer readers. Larkin became Godsmack\'s longest-serving drummer, giving the band\'s multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure.',
     },
     verdict: 'Eloy Casagrande and Shannon Larkin represent two generations of hard-hitting metal drumming built on very different foundations. Casagrande\'s Modern Drummer-crowned technical intensity carried Sepultura and now Slipknot through their heaviest, most demanding material. Larkin\'s straightforward, song-serving power turned Godsmack into one of hard rock\'s most consistent multi-platinum acts from 2002 until his 2024 departure. Both prove that impact matters more than flash, whether it comes from dual-bass-drum virtuosity or a rock-solid, hard-hitting pocket.',
+    faqs: [
+      { q: 'What\'s the difference between Eloy Casagrande\'s and Shannon Larkin\'s drumming styles?', a: 'Eloy Casagrande spent 13 years driving Sepultura\'s thrash-death fusion before joining Slipknot in 2024, earning Modern Drummer\'s No. 1 Metal Drummer honor in their 2024 Readers\' Poll. Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band\'s heavy, riff-driven hard rock.' },
+      { q: 'What drums do Eloy Casagrande and Shannon Larkin play?', a: 'Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and an extensive Paiste array including Masters Dark and 2002 cymbals, driven by a Tama Iron Cobra double pedal. Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal.' },
+      { q: 'How did Eloy Casagrande and Shannon Larkin influence metal drumming?', a: 'Eloy Casagrande\'s technical prowess and dual stints in two of metal\'s biggest bands have made him one of the most decorated modern metal drummers, voted the genre\'s best by Modern Drummer readers. Shannon Larkin became Godsmack\'s longest-serving drummer, giving the band\'s multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure.' },
+    ],
   },
 
   'matt-greiner-vs-mario-duplantier': {
@@ -3632,9 +3692,14 @@ export const drummerComparisons = {
       style: 'Matt Greiner co-founded August Burns Red in 2003 and has driven the band\'s Grammy-nominated metalcore for over two decades, combining jazz-influenced dynamics with blazing double bass across albums like "Messengers" and "Phantom Anthem." Mario Duplantier co-founded Gojira with his brother Joe in 1996, building a tribal, progressive death metal style that combines crushing double bass with complex rhythmic structures across albums like "From Mars to Sirius" and "Magma."',
       technique: 'Greiner weaves odd time signatures seamlessly into song structures rather than showcasing them as a display, incorporating creative stacked-cymbal work and rapid-fire double bass into metalcore\'s heavy foundation. Duplantier forgoes a double pedal in favor of dual bass drums for a more organic feel, layering tribal, almost ritualistic polyrhythms beneath Gojira\'s environmentally-themed death metal.',
       gear: 'Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a sprawling Zildjian cymbal array including a 21" Z Custom Mega Bell Ride.',
-      influence: 'Greiner earned two Grammy nominations for Best Metal Performance with August Burns Red and has influenced a generation of metalcore drummers through his signature Pearl snare, Vic Firth stick line, and worldwide clinics. Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.',
+      influence: 'Greiner earned two Grammy nominations for Best Metal Performance with August Burns Red and has influenced a generation of metalcore drummers through his signature Mapex snare, Vic Firth stick line, and worldwide clinics. Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.',
     },
     verdict: 'Matt Greiner and Mario Duplantier both push progressive songwriting into heavy music, but from different directions. Greiner turns odd-time complexity into meticulously arranged, radio-friendly metalcore with August Burns Red, folding technicality invisibly into song structure. Duplantier builds Gojira\'s progressive death metal around organic, dual-bass-drum polyrhythms and tribal intensity that feels ritualistic rather than rehearsed. Both are Grammy-nominated architects of technical songwriting in modern heavy music, proving polyrhythmic complexity can serve radically different sonic goals.',
+    faqs: [
+      { q: 'What\'s the difference between Matt Greiner\'s and Mario Duplantier\'s drumming styles?', a: 'Matt Greiner co-founded August Burns Red in 2003 and has driven the band\'s Grammy-nominated metalcore for over two decades, combining jazz-influenced dynamics with blazing double bass. Mario Duplantier co-founded Gojira with his brother Joe in 1996, building a tribal, progressive death metal style that combines crushing double bass with complex rhythmic structures.' },
+      { q: 'What drums do Matt Greiner and Mario Duplantier play?', a: 'Matt Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. Mario Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a Zildjian cymbal array.' },
+      { q: 'How did Matt Greiner and Mario Duplantier influence modern metal drumming?', a: 'Matt Greiner earned two Grammy nominations for Best Metal Performance with August Burns Red and has influenced a generation of metalcore drummers through his signature Mapex snare, Vic Firth stick line, and worldwide clinics. Mario Duplantier pioneered the "environmental metal" style that made Gojira one of the most critically acclaimed progressive death metal bands of the 21st century, earning multiple Grammy nominations.' },
+    ],
   },
 
   // Issue #3939: SEO batch - this week's top GSC/GA4 signal drummer pairs
@@ -3941,6 +4006,11 @@ export const drummerComparisons = {
       influence: 'Eloy\'s 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal\'s biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal\'s tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L\'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.',
     },
     verdict: 'Both drummers build their sound on a Tama Starclassic Bubinga kit, yet arrived there by very different paths — Eloy Casagrande through thirteen years of Sepultura thrash before Slipknot\'s stadium stage, Mario Duplantier through thirty years of building Gojira\'s tribal-progressive death metal identity from the ground up. Eloy brings Brazilian swing to extreme speed; Mario brings ceremonial dynamics to crushing power. Two of modern metal\'s most technically gifted drummers, separated by genre but united by a shared Tama foundation.',
+    faqs: [
+      { q: 'What\'s the difference between Eloy Casagrande\'s and Mario Duplantier\'s drumming styles?', a: 'Eloy Casagrande joined Sepultura at just 20 in 2011, spending 13 years driving the band\'s thrash engine before joining Slipknot in 2024, and was voted the #1 metal drummer in Modern Drummer\'s 2024 Readers\' Poll. Mario Duplantier co-founded Gojira with his brother Joe in Bayonne, France, in 1996, building a progressive death metal style defined by tribal, ceremonial grooves layered over crushing double bass.' },
+      { q: 'What drums do Eloy Casagrande and Mario Duplantier play?', a: 'Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.' },
+      { q: 'How did Eloy Casagrande and Mario Duplantier influence modern metal drumming?', a: 'Eloy Casagrande\'s 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal\'s biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal\'s tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L\'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.' },
+    ],
   },
 
   'gavin-harrison-vs-matt-greiner': {

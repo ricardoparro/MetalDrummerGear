@@ -1,5 +1,6 @@
 // A failed, missing or stale observation must never turn into a green check.
 const { hopperResult, HOPPER_MAX_HOURS } = require('./merger-health.cjs');
+const { dreamingStatus } = require('./dreaming-status.cjs');
 const HOUR = 3600000;
 const GOAL = '2027-01-11';
 const workflows = [
@@ -144,7 +145,8 @@ function overview(gh, metrics, guitars, observation, now) {
   ].join(' · ');
   const flags = gh.openHumanFounder.length;
   const decision = gh.openHumanFounder.find(i => Number.isSafeInteger(i.number));
-  return { headline, next, health, traffic, actions, migration, reviews, queue, flags, decision, pace: launchPace(guitars, now), drums, guitars, runs };
+  const dreaming = dreamingStatus(observation.dreaming, now);
+  return { headline, next, health, traffic, actions, migration, reviews, queue, flags, decision, pace: launchPace(guitars, now), drums, guitars, runs, dreaming };
 }
 
 function markdown(status, url) {
@@ -159,6 +161,7 @@ function markdown(status, url) {
     `| Guitar target · 30 by Jan 11, 2027 | ${s.pace} |`,
     `| Gear reviews | ${s.reviews.map(r => `${r.type} ${link(r.number)} ${r.phase}`).join(' · ') || 'No open review proposals'} |`,
     `| Development | ${s.queue} |`,
+    `| Dreaming · 7 days | ${s.dreaming.join('<br>')} |`,
     `| Decisions | [${s.flags} founder items](${url}/issues?q=is%3Aopen+label%3Ahuman-founder) |`,
     `| Runner migration | ${s.migration} · [Pilot and next steps](${url}/blob/main/docs/runner-pilot.md) |`, '',
     '<details><summary>Latest completed jobs on main</summary>', '',

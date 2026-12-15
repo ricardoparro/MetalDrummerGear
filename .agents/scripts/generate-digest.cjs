@@ -680,6 +680,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   if (selections && (!early || Number(selections[1]) || Number(selections[2]))) lines.push(`Homepage picks · Guitar ${selections[2]} · Drums ${selections[1]}`);
   if (status) {
     lines.push('', '<b>Delivery</b>', status.queue, `<a href="${base}/blob/main/docs/runner-pilot.md">Runner migration</a> · ${status.migration}`);
+    lines.push('', '<b>🌙 Dreaming · 7 days</b>', ...status.dreaming.map(esc));
     if (status.decision) {
       const item = status.decision;
       const title = Array.from(item.title.replace(/\s+/g,' '));
@@ -716,6 +717,7 @@ if (require.main === module) (async () => {
   } catch { observation.alerts = null; }
   const loops = improvementLoops(gh);
   observation.performance = performanceWarning(loops, now);
+  observation.dreaming = process.env.METALFORGE_DREAMING_V1;
   if (!observation.performance) observation.verified = verificationNote(loops);
   const status = statusReport.overview(gh, metrics, liveCount, observation, now);
   const markdown = buildMarkdown(gh, metrics, decisions, status, base, loops);

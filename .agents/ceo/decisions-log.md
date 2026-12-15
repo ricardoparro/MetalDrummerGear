@@ -647,3 +647,11 @@ GSC content-gap table: 0 qualifying rows this run (metrics.md: "no significant g
 - #11721 /llms/guitarists mirrors parked: bulk output for a section with ~0 impressions.
 - Instrument perf (12-06..12): homepage clicks 0 vs 2, drummer profiles 82 vs 96, directory 0 vs 0. One week only, not a sustained decline. Guitar 24 views vs 0 prior (new). Unavailable rows not treated as zero. Re-check next week.
 - Held/founder-review issues + umbrellas unchanged · no re-spam. Next: confirm merges; guitar candidate 12-16.
+
+---
+
+## 2026-12-15 12:15 — Promoted #11728, #11727 (backlog 0 → 2)
+- #11728 Rig review/jim-root → ai-fix: Guitar World 2024-08-23 verified; undated interview account → Interview context, no invented "smaller rooms".
+- #11727 Drum review/waltteri-vayrynen → ai-fix with edits: XLN Audio facts are article narration, not his quotes; snare not tied to album; no cymbals/heads, no backdating.
+- No open [Guitar/…]; #11721 parked (bulk mirrors). Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm merges; guitar candidate 12-16.

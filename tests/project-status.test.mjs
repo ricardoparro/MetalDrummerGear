@@ -84,7 +84,8 @@ test('summary separates operational checks, migration, reviews and held work',as
   assert.equal(view.drums,1);
   assert.equal(view.actions.length,0);
   assert.match(view.health,/9\/9 jobs OK/);
-  assert.match(view.queue,/1 of 2 automated fixes on hold/);
+  assert.match(view.queue,/1 active implementation request/);
+  assert.match(view.queue,/1 request on hold/);
   assert.match(view.migration,/0\/5 self-hosted · repo public/);
   assert.doesNotMatch(view.migration,/on Hopper/);
   assert.match(view.pace,/22 more in 30 days/);
@@ -95,6 +96,22 @@ test('summary separates operational checks, migration, reviews and held work',as
   assert.match(message,/Review &lt;b&gt; &amp;/);
   assert.ok(message.includes(url+'/issues/43'));
   assert.ok(message.length < 4096);
+});
+
+test('held page requests are distinct from active issues and deployable PRs',async () => {
+  const parked = [
+    ...Array.from({length:14},(_,i)=>issue(100+i,'feat(roster): add a drummer','seo','ai-fix','hold')),
+    ...Array.from({length:6},(_,i)=>issue(200+i,'feat(bands): fill band pages','seo','ai-fix','hold')),
+  ];
+  const data = {...gh,openAiFix:parked,openSeoProposal:[]};
+  const view = status.overview(data,metrics,10,await snap(),now);
+  for (const text of [status.markdown(view,url).join('\n'),digest.buildTelegramText(data,metrics,url,10,view)]) {
+    assert.match(text,/0 open PRs · 0 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches/);
+    assert.doesNotMatch(text,/20 SEO fixes/);
+  }
+  const mixed = status.overview({...data,openAiFix:[parked[0],issue(1,'feat(bands): edit','ai-fix'),issue(2,'review','human')]},metrics,10,await snap(),now);
+  assert.match(mixed.queue,/1 active implementation request.*1 drummer profile.*1 other request/);
+  assert.doesNotMatch(mixed.queue,/band batch/);
 });
 
 test('missing telemetry, stale jobs and declines force attention without blocking reporting',async () => {

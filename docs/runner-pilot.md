@@ -24,7 +24,7 @@ The first private merge attempt deferred when GitHub returned unknown mergeabili
 
 A private GitHub Actions workflow checks the production PR queue at minutes 07, 22, 37 and 52 UTC each hour. GitHub may delay scheduled jobs. Hopper checks for queued work once a minute and starts a fresh VM for each job. A scheduled pass reads PR data through the GitHub API and runs the trusted merger from the private checkout. Public PR code and CI checks stay on hosted workers. The scripts must match in both repositories. Review and pin updates to the private worker before relying on a changed merger.
 
-The runner App can provision workers in the private control repository. A separate merger App can read checks and update code, issues and pull requests in MetalDrummerGear. An unassigned label named `ops-pr-merger` records only the last production pass result and UTC time. It lets GitHub-hosted monitoring check Hopper without access to the private control repository. The digest treats results older than three hours as stale. If the hosted workflow is active again, monitoring switches back to hosted run data.
+The runner App can provision workers in the private control repository. A separate merger App can read checks and update code, issues and pull requests in MetalDrummerGear. An unassigned label named `ops-pr-merger` records only the last production pass result and UTC time. It lets GitHub-hosted monitoring check Hopper without access to the private control repository. Both the digest and watchdog flag a missing or failed signal, or one older than one hour, when they run. If the hosted workflow is active again, monitoring switches back to hosted run data.
 
 For rollback, disable the private workflow, turn off live mode and stop new workers. Reconcile all queued and running jobs, the last merge and any issue or branch updates. Only then enable and dispatch the original hosted `pr-merger.yml`. Verify the next run and the digest. Never enable both writers at once.
 
@@ -49,3 +49,5 @@ The separate manual [synthetic workflow](https://github.com/ricardoparro/MetalDr
 [Daily digest](../DIGEST.md) · [Automation overview](loops.md) · [Watchdog](watchdog.md)
 
 The morning and evening Telegram summary reports live catalog counts, estimated guitar growth needed, operational exceptions, gear proposals, traffic, release activity and decisions. The full digest retains the detailed metrics. A workflow success indicates that its job completed. It cannot establish newsletter delivery, publication of a particular change or causality for a search trend.
+
+The delivery section separates open PRs, active implementation requests and paused drummer and band requests. The [editorial policy](../.agents/ceo/PROMPT.md#L67-L85) paused expansion in July. The later exception for researched guitar profiles leaves the drummer and band holds in place. The workers skip held items.

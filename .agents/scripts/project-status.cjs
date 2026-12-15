@@ -121,9 +121,23 @@ function overview(gh, metrics, guitars, observation, now) {
     : 'Site checks passed.';
   const health = `${home ? 'Homepage responding' : 'Homepage unconfirmed'} · ${runs.length - unhealthy.length}/${runs.length} jobs OK`
     + (observation.verified ? '\n' + observation.verified : '');
-  const taskType = gh.openAiFix.every(i => i.labels.some(l => l.name === 'seo')) ? 'SEO fixes' : 'automated fixes';
-  const holds = gh.openAiFix.length ? `${heldCount} of ${gh.openAiFix.length} ${taskType} on hold` : 'No queued automated fixes';
-  const queue = `${gh.recentlyClosedPRs.length} merged in 12h · ${gh.openPRs.length} open PRs · ${holds}`;
+  // The ai-fix label includes ideas parked before implementation. Keep them
+  // separate from active work and from the pull requests waiting to ship.
+  const parked = gh.openAiFix.filter(i => i.labels.some(l => l.name === 'hold'));
+  const drummerRequests = parked.filter(i => /^feat\(roster\): add /i.test(i.title)).length;
+  const bandBatches = parked.filter(i => /^feat\(bands\):/i.test(i.title)).length;
+  const otherHeld = heldCount - drummerRequests - bandBatches;
+  const active = gh.openAiFix.length - heldCount;
+  const paused = [
+    drummerRequests && `${drummerRequests} drummer profile${drummerRequests === 1 ? '' : 's'}`,
+    bandBatches && `${bandBatches} band batch${bandBatches === 1 ? '' : 'es'}`,
+  ].filter(Boolean).join(' and ');
+  const queue = [
+    `${gh.recentlyClosedPRs.length} merged in 12h`, `${gh.openPRs.length} open PRs`,
+    `${active} active implementation request${active === 1 ? '' : 's'}`,
+    paused && `New pages paused · ${paused}`,
+    otherHeld && `${otherHeld}${paused ? ' other' : ''} request${otherHeld === 1 ? '' : 's'} on hold`,
+  ].filter(Boolean).join(' · ');
   const traffic = [
     metrics.ga4Available && metrics.activeUsers ? metrics.activeUsers + ' users' : 'GA4 unavailable',
     metrics.gscAvailable && metrics.clicks ? metrics.clicks + ' Google clicks' : 'Search Console unavailable',

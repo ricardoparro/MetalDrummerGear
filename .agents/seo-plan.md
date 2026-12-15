@@ -20941,3 +20941,31 @@ Bank check: 17 open `seo-proposal` at run start (14 held founder-review/human + 
 4. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once rotation reaches them.
 5. Drum-chair watch: next due Monday 2026-12-21, re-derive the group split fresh from current `bands.js` key count.
 6. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+## 2026-12-15 ~01:xx UTC run (bank-capped — 3 fresh proposals filed: #11720 guitar, #11721 + #11722 depth/L2)
+
+### Context
+Bank check: 18 open `seo-proposal` at run start (14 held founder-review/human + 3 umbrellas + #11719, already `ai-fix`-promoted per the 00:25 CEO log entry — 0 untriaged fresh). Well under the 45 top-up threshold, cleared to file up to 8. Today is Tuesday — drum-chair watch (first-run-each-Monday only) skipped entirely, correctly.
+
+### Guitar brief (today's candidate chain)
+Brief candidate `[Guitar/javier-reyes]` via ESP: model/rig verify cleanly (ESP LTD JR-608/JR-208/JR-7/JRV-8 signature line; Premier Guitar rundowns document Axe-FX II → Mytek DAC → Port City Pearl) but **held at the portrait gate** — Commons API search (`srsearch="Javier Reyes"`, `srnamespace=6`) returns 0 hits for the guitarist (only unrelated namesakes); `Category:Animals_as_Leaders` has no file individually captioned to him. Same finding as the prior javier-reyes runs logged above. Per the brief's fallback order, moved to fallback 1.
+
+Fallback 1, `[Guitar/misha-mansoor]` via Jackson: **also held at the portrait gate** — Commons API search for `"Misha Mansoor"` (all namespaces) returned 0 file hits, and `Category:Periphery (band)` doesn't exist on Commons. Model/rig otherwise verify cleanly (Jackson USA Signature Juggernaut HT6, Peavey Invective120 — Premier Guitar's Periphery Rig Rundown, shot 2 Apr 2023, Marathon Music Works Nashville). Moved to fallback 2.
+
+Fallback 2, `[Guitar/tosin-abasi]` via Abasi Concepts: **verified, filed as #11720.** Portrait: Commons `File:TosinAbasi.jpg`, CC BY 2.0, Daniele Di Egidio, 2011 Rome concert (downloaded + visually inspected before filing — solo subject, clear). Model: Abasi Concepts Larada 8 (MusicRadar's spec roundup) — flagged one honest gap for Roadie (exact fanned-fret scale-length numbers not found in any source checked; told to pull from Abasi Concepts' live product page or omit rather than guess). Rig: Guitar World, 21 Jun 2023, Bad Cat Amps Lynx + unreleased "Jet Black" model in stereo, Dream Theater/Devin Townsend tour — amp-only confirmed entry (article doesn't name a specific guitar model for this date; told not to fabricate one). Catalog would go 10/30 → 11/30 once shipped.
+
+### General SEO audit
+- robots.txt (live-curled): all 8 AI/LLM crawlers `Allow: /`, served dynamically via `api/robots.js` (not the absent `public/robots.txt` — don't grep the wrong file next time). No regression.
+- Content-gap table (2 rows): `ben koller` (54 impr, 1.85% CTR) — still the open founder-review hold #11506, not re-filed. `mike portnoy drum kit` (67 impr, 1.49% CTR, pos 10.1) — checked `learned-patterns.md` line 153: this exact query is an explicitly logged do-not-file watchlist oscillator (one win→loss cycle already confirmed with zero correlated code change, 2026-07-23). Live-checked anyway: `extendedBios.js`'s `mike-portnoy` entry already has exact-phrase title ("Drum Set & Kit"), metaDescription ("drum set and drum kit breakdown"), and a dedicated FAQ Q&A ("What drum kit did Mike Portnoy use?") — nothing left to mechanically fix. Correctly held, not re-filed.
+- **New gap found + filed: #11721** — `/llms/guitarists/<slug>.md` has zero coverage (confirmed: no directory, no generator script references guitarists anywhere in `scripts/*.cjs`) vs. drummers' 72/72. Scoped as a pure mirror of already-shipped `/guitar/<slug>` pages (Rule 3: "improve /llms/** coverage for pages we already have") — flagged the sitemap-inclusion question for CEO/founder rather than deciding unilaterally (current `CLAUDE.md` rule says no `/llms/**.md` in sitemap; the *already-shipped* drummer mirrors conflict with that rule per `api/sitemap.js:505-513`'s own comments — a pre-existing policy tension, not something to resolve by fiat in a proposal).
+- **New gap found + filed: #11722** — `guitarMeta()` (`lib/guitar/catalog.js:101-108`) returns only `{url, title, description, type, image}` for all 10 `/guitar/<slug>` pages: zero JSON-LD, zero `ssrLinks`, zero `breadcrumbSchema` — confirmed via the function body, its only call site, and a `ld+json`/`/guitar` grep across `App.js` (zero hits). Every sibling profile family (`/drummer`, `/brands`, `/genre`) has at least Person/CollectionPage + breadcrumb. Scoped additive-only; `ssrLinks` restricted to the 4/10 artists whose band already has a `/bands/<slug>` page (checked against `bands.js` keys directly — Metallica/Deftones/Slipknot/Meshuggah; the other 6 bands have no page, so no link for them, no guessed slugs).
+
+### State delta
+- Proposal bank: 18 → 21 open (3 new: #11720 guitar catalog entry, #11721 llms mirrors batch, #11722 schema gap — all untriaged going into next CEO run)
+
+### Next run
+1. Watch #11720/#11721/#11722 through CEO triage/Roadie.
+2. Guitar lane: today's UTC slot used (#11720). Next brief lead still needs researching per the brief's own instructions (`.agents/scripts/guitar-brief.mjs` next candidate) — leaving that to the script/CEO cycle, not re-deriving it manually this run.
+3. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once rotation reaches them.
+4. Drum-chair watch: next due Monday 2026-12-21.
+5. GSC content-gap: `ben koller` still covered by hold #11506, `mike portnoy drum kit` now reconfirmed as the same do-not-file oscillator class as `joey jordison drum set` — watch only, don't file either.

@@ -50,8 +50,33 @@ test('a successful pipeline cannot hide a slow site in either digest',async () =
   assert.match(warning(audit(65,0)),/1 regressed/);
   assert.equal(warning(audit(89,0)),null);
   assert.match(warning(null),/unavailable/);
+  assert.match(warning({...prev,generatedAt:2026}),/incomplete/);
   assert.match(warning({...prev,byUrl:{}}),/incomplete/);
   assert.match(warning({...prev,generatedAt:'2026-10-25'}),/stale/);
+  const recheck = {...audit(86,0),runId:223,generatedAt:'2026-12-12T10:35:00Z'};
+  const history = [prev,audit(60,3)];
+  assert.deepEqual(digest.performancePair(history,recheck).map(r=>r.homepageScore),[60,86]);
+  const earlier = {...prev,generatedAt:'2026-12-01T06:00:00Z'};
+  const partial = {...audit(64,0),generatedAt:recheck.generatedAt,runId:223,prevHistoryFile:'2026-12-01.json'};
+  assert.equal(digest.performancePair([earlier,history[1]],partial)[1].regressions,1);
+  assert.deepEqual(digest.performancePair(history,{...recheck,runId:null}).map(r=>r.homepageScore),[73,60]);
+  assert.deepEqual(digest.performancePair(history,{...recheck,byUrl:{}}).map(r=>r.homepageScore),[73,60]);
+  assert.deepEqual(digest.performancePair(history,{...recheck,generatedAt:'invalid'}).map(r=>r.homepageScore),[73,60]);
+  assert.equal(digest.performancePair([null,history[1]],recheck)[1].homepageScore,86);
+  const updated = structuredClone(recheck);
+  for (const {url} of l4.URLS.slice(1,4)) updated.byUrl[url].performanceScore = 85;
+  const [alert,retest] = digest.performancePair(history,updated);
+  const verified = digest.verificationNote({l4:retest,l4prev:alert});
+  assert.match(verified,/0\/6 slow · 0 regressions vs 2026-12-12 · 3 lower scores/);
+  assert.equal(digest.verificationNote({l4:alert}),null);
+  const clear = {...gh,openSeoProposal:[],openAiFix:[]};
+  const healthy = status.overview(clear,metrics,10,{...await snap(),verified},now);
+  for (const text of [status.markdown(healthy,url).join('\n'),digest.buildTelegramText(clear,metrics,url,10,healthy)]) {
+    assert.match(text,/Lighthouse recheck .* · homepage 60 → 86/);
+    assert.match(text,/Editorial decisions are listed below/);
+  }
+  const next = {...audit(81,0),generatedAt:'2026-12-15T06:00:00Z'};
+  assert.deepEqual(digest.performancePair([history[1],next],recheck).map(r=>r.homepageScore),[60,81]);
 });
 
 test('summary separates operational checks, migration, reviews and held work',async () => {

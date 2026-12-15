@@ -217,11 +217,15 @@ function summariseIdx(snap) {
 // point with require.main, so requiring it here runs nothing).
 const L4 = require('./check-performance.cjs');
 function summarisePerf(snap, previous) {
-  if (!snap || !snap.byUrl) return null;
+  if (!snap?.byUrl || typeof snap.generatedAt !== 'string' || !Number.isFinite(Date.parse(snap.generatedAt))) return null;
   // Homepage key must match HOMEPAGE_URL in check-performance.cjs.
   const home = snap.byUrl[L4.HOMEPAGE_URL];
-  if (!home || !L4.URLS.every(({url}) => Number.isFinite(snap.byUrl[url]?.performanceScore)
-      && Number.isFinite(snap.byUrl[url]?.lcp))) return null;
+  if (!home || Object.keys(snap.byUrl).length !== L4.URLS.length ||
+      !L4.URLS.every(({url}) => {
+        const row = snap.byUrl[url];
+        return Number.isFinite(row?.performanceScore) && row.performanceScore >= 0 &&
+          row.performanceScore <= 100 && Number.isFinite(row.lcp) && row.lcp > 0;
+      })) return null;
   const chronic = L4.detectChronic(snap.byUrl);   // worst-first
   const worst = chronic[0] ? {
     label: chronic[0].label,
@@ -246,7 +250,7 @@ function performanceWarning({l4, l4prev}, now) {
   if (now - time > 18 * 86400000) return `Last Lighthouse audit is stale · ${date}`;
   if (!l4.regressions && !l4.chronicCount) return null;
   const score = l4prev ? `${l4prev.homepageScore} → ${l4.homepageScore}` : l4.homepageScore;
-  return [`Lighthouse ${date}`, `homepage ${score}`,
+  return [`Lighthouse${l4.runId ? ' recheck' : ''} ${date}`, `homepage ${score}`,
     l4.regressions && `${l4.regressions} regressed`,
     l4.chronicCount && `${l4.chronicCount}/${l4.urls} slow pages`].filter(Boolean).join(' · ');
 }
@@ -275,11 +279,49 @@ function l2FromIssues(gh) {
   if (!m) return null;
   return { total: +m[1], cited: +m[2], notCited: +m[3], issue: u.number };
 }
-// Collect all three loops (each: current + previous where available).
+// A reviewed recheck can update the digest without overwriting the scheduled
+// snapshot or changing the next fortnight's comparison. New schedules always
+// supersede older rechecks. Keep the aggregate results only, never raw logs.
+function performancePair(scheduled, recheck) {
+  const latest = scheduled.at(-1);
+  const verified = Number.isSafeInteger(recheck?.runId) && recheck.runId > 0 &&
+    summarisePerf(latest) && summarisePerf(recheck) &&
+    Date.parse(recheck.generatedAt) > Date.parse(latest.generatedAt);
+  if (!verified) return scheduled.map((snap,i) => summarisePerf(snap, scheduled[i-1]));
+  // Show improvement since the alert. For the regression threshold use
+  // the same baseline as the verifier, even when both runs are today.
+  const baseline = scheduled.find(s => typeof s?.generatedAt === 'string' &&
+    s.generatedAt.slice(0,10) + '.json' === recheck.prevHistoryFile) || latest;
+  const rows = L4.URLS.map(({url,label}) => ({
+    url, label, before: latest.byUrl[url].performanceScore, after: recheck.byUrl[url].performanceScore,
+    beforeLcp: latest.byUrl[url].lcp, afterLcp: recheck.byUrl[url].lcp,
+  }));
+  return [summarisePerf(latest), {
+    ...summarisePerf(recheck, baseline), runId: recheck.runId, rows,
+    baselineDate: baseline.generatedAt.slice(0,10),
+  }];
+}
+
+function verificationNote({l4, l4prev}) {
+  if (!l4?.runId || !l4prev) return null;
+  const time = new Date(l4.at).toISOString().slice(0,16).replace('T', ' ');
+  const lower = l4.rows.filter(r => r.after < r.before).length;
+  return [
+    `Lighthouse recheck ${time} UTC · homepage ${l4prev.homepageScore} → ${l4.homepageScore}`,
+    `${l4.chronicCount}/${l4.urls} slow · ${l4.regressions} regressions vs ${l4.baselineDate}`,
+    lower && `${lower} lower scores vs the last scheduled check`,
+  ].filter(Boolean).join(' · ');
+}
+
+// Collect the current + previous observations, where available.
 function improvementLoops(gh) {
   const g = twoNewestSnapshots(GSC_HIST_DIR).map(summariseGsc);
   const i = twoNewestSnapshots(IDX_HIST_DIR).map(summariseIdx);
-  const f = twoNewestSnapshots(PERF_HIST_DIR).map((snap, i, all) => summarisePerf(snap, all[i-1]));
+  const recheckFile = path.join(PERF_HIST_DIR, 'verified.json');
+  let recheck;
+  try { recheck = JSON.parse(fs.readFileSync(recheckFile, 'utf8')); }
+  catch { /* No verified follow-up. Keep the scheduled audit. */ }
+  const f = performancePair(twoNewestSnapshots(PERF_HIST_DIR), recheck);
   return {
     l1: g.length ? g[g.length - 1] : null,
     l1prev: g.length > 1 ? g[0] : null,
@@ -464,7 +506,16 @@ function buildMarkdown(gh, metrics, decisions, status, url, loops) {
       lines.push(`| **L4 performance** (${loops.l4.urls} URLs, live site) | homepage ${loops.l4.homepageScore ?? '?'} perf · TBT ${loops.l4.homepageTbt != null ? Math.round(loops.l4.homepageTbt) : '?'}ms${worstStr}${chronicStr} | homepage score${dlt(loops.l4.homepageScore, p && p.homepageScore)} · TBT${dlt(loops.l4.homepageTbt, p && p.homepageTbt)}ms · chronic${dlt(loops.l4.chronicCount, p && p.chronicCount)} _(TBT/chronic ↓ = better)_ |`);
     }
     lines.push('');
-    lines.push('> _L1/L3 are week-over-week and L4 is fortnight-over-fortnight, all from committed verifier snapshots; L2 is the weekly citation umbrella. Rising clicks / falling avg position / more indexed / higher perf score = the loops are working._');
+    const l4Period = loops.l4?.runId
+      ? `The [L4 recheck](${url}/actions/runs/${loops.l4.runId}) uses ${loops.l4.baselineDate} for regression alerts. The table compares the last scheduled check with the recheck`
+      : 'L4 compares scheduled audits';
+    lines.push(`> _L1 and L3 compare weeks. L2 tracks weekly citations. ${l4Period}._`);
+    if (loops.l4?.rows) {
+      lines.push('', '| Page | Score | Largest contentful paint |', '|---|---|---|');
+      for (const r of loops.l4.rows) {
+        lines.push(`| [${r.label}](${r.url}) | ${r.before} → ${r.after} | ${(r.beforeLcp/1000).toFixed(2)}s → ${(r.afterLcp/1000).toFixed(2)}s |`);
+      }
+    }
   }
   lines.push('');
 
@@ -640,7 +691,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   return lines.join('\n');
 }
 
-module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount, summarisePerf, performanceWarning };
+module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount, summarisePerf, performanceWarning, performancePair, verificationNote };
 
 if (require.main === module) (async () => {
   process.stderr.write(`Generating digest for window ${sinceIso} → ${now.toISOString()}\n`);
@@ -665,6 +716,7 @@ if (require.main === module) (async () => {
   } catch { observation.alerts = null; }
   const loops = improvementLoops(gh);
   observation.performance = performanceWarning(loops, now);
+  if (!observation.performance) observation.verified = verificationNote(loops);
   const status = statusReport.overview(gh, metrics, liveCount, observation, now);
   const markdown = buildMarkdown(gh, metrics, decisions, status, base, loops);
   const fullUrl = `${base}/blob/${process.env.DIGEST_BRANCH || 'main'}/DIGEST.md`;

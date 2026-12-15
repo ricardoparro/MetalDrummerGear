@@ -1,0 +1,128 @@
+{
+  "generatedAt": "2026-12-15T13:51:59.769Z",
+  "runId": 49555694823,
+  "revision": "a79848d019ef77b75b10170ba2d69f7a20106228",
+  "prevHistoryFile": "2026-12-01.json",
+  "byUrl": {
+    "https://metalforge.io/": {
+      "label": "Homepage",
+      "performanceScore": 78,
+      "fcp": 807.423,
+      "lcp": 2153.4790000000003,
+      "tbt": 925,
+      "cls": 0.006255353068944267,
+      "speedIndex": 1790.8144094476188,
+      "totalBytes": 1560973,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586078
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529897
+        }
+      ]
+    },
+    "https://metalforge.io/drummer/lars-ulrich": {
+      "label": "Drummer profile (Lars Ulrich)",
+      "performanceScore": 74,
+      "fcp": 839.3,
+      "lcp": 839.3,
+      "tbt": 1494,
+      "cls": 0.002775665643950659,
+      "speedIndex": 1822.546633048371,
+      "totalBytes": 2437529,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586024
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529971
+        }
+      ]
+    },
+    "https://metalforge.io/drumsticks": {
+      "label": "Drumsticks hub",
+      "performanceScore": 77,
+      "fcp": 843.825,
+      "lcp": 843.825,
+      "tbt": 1075.5,
+      "cls": 0.006200827072220443,
+      "speedIndex": 1647.2669528835079,
+      "totalBytes": 3098220,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586024
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529891
+        }
+      ]
+    },
+    "https://metalforge.io/cymbals": {
+      "label": "Cymbals hub",
+      "performanceScore": 76,
+      "fcp": 853.3315000000001,
+      "lcp": 853.3315000000001,
+      "tbt": 1154,
+      "cls": 0.003366163267776812,
+      "speedIndex": 1866.5618576935094,
+      "totalBytes": 4600778,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586015
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529971
+        }
+      ]
+    },
+    "https://metalforge.io/articles/sacrament-drum-setup": {
+      "label": "Album article (Sacrament drum setup)",
+      "performanceScore": 70,
+      "fcp": 2055.247,
+      "lcp": 3183.8109999999997,
+      "tbt": 985.9999999999991,
+      "cls": 0,
+      "speedIndex": 2448.095996294238,
+      "totalBytes": 1589648,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586105
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529891
+        }
+      ]
+    },
+    "https://metalforge.io/lists/best-death-metal-drummers": {
+      "label": "Top-10 list (best death metal drummers)",
+      "performanceScore": 78,
+      "fcp": 831.8140000000001,
+      "lcp": 2038.7509999999997,
+      "tbt": 948,
+      "cls": 0,
+      "speedIndex": 1845.869075453519,
+      "totalBytes": 1782057,
+      "biggestJsRequests": [
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/index-db52f18fbc1fcdcd09fe5cfa617bf162.js",
+          "transferSize": 586024
+        },
+        {
+          "url": "https://metalforge.io/_expo/static/js/web/__common-244c7f9b8fa4cf8e52a3ebeae41759ce.js",
+          "transferSize": 529891
+        }
+      ]
+    }
+  }
+}

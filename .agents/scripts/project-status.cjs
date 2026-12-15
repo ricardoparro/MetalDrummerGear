@@ -117,8 +117,10 @@ function overview(gh, metrics, guitars, observation, now) {
     : reviews.some(r => r.phase === 'awaiting approval') ? 'Next up · automated source checks for the gear reviews.'
     : reviews.some(r => r.phase === 'approved') ? 'Approved gear changes are waiting for implementation.'
     : gh.openPRs.length ? 'Check pending pull requests before the next release.'
-    : 'No urgent intervention indicated by these checks.';
-  const health = `${home ? 'Homepage responding' : 'Homepage unconfirmed'} · ${runs.length - unhealthy.length}/${runs.length} jobs OK`;
+    : gh.openHumanFounder.length ? 'Site checks passed. Editorial decisions are listed below.'
+    : 'Site checks passed.';
+  const health = `${home ? 'Homepage responding' : 'Homepage unconfirmed'} · ${runs.length - unhealthy.length}/${runs.length} jobs OK`
+    + (observation.verified ? '\n' + observation.verified : '');
   const taskType = gh.openAiFix.every(i => i.labels.some(l => l.name === 'seo')) ? 'SEO fixes' : 'automated fixes';
   const holds = gh.openAiFix.length ? `${heldCount} of ${gh.openAiFix.length} ${taskType} on hold` : 'No queued automated fixes';
   const queue = `${gh.recentlyClosedPRs.length} merged in 12h · ${gh.openPRs.length} open PRs · ${holds}`;

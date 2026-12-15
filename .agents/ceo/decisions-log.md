@@ -638,3 +638,12 @@ GSC content-gap table: 0 qualifying rows this run (metrics.md: "no significant g
 - #11719 /vs/ FAQ schema batch 2/2 (14 pages) → ai-fix: batch 1 (#11716) merged and spot-checked (restatements only); existing URLs, no new pages; disputed claims (#11249/#11451/#11452) untouched; Greiner Pearl→Mapex drive-by to be verified against api/drummers/index.js.
 - No open [Guitar/…] other than none; today's UTC guitar slot open (SEO Agent files ~01:15). Rig/Drum review: none open. 13 founder-review conflicts unchanged · no re-spam.
 - Next: confirm merge; deep run 07:00 UTC.
+
+---
+
+## 2026-12-15 06:30 — Promoted #11722, closed #11720, parked #11721
+- #11722 guitar JSON-LD/breadcrumb/ssrLinks (existing 10 URLs) → ai-fix. Depth, no new pages. Backlog 0 → 1.
+- #11720 [Guitar/tosin-abasi] closed: portrait verified (CC BY 2.0), but the Guitar World 2023 rig source names no guitar. It is amp-only, so it fails the guitar-use evidence bar. Re-file when a source documents the guitar. Today's UTC slot is used, so no new guitar candidate until 12-16.
+- #11721 /llms/guitarists mirrors parked: bulk output for a section with ~0 impressions.
+- Instrument perf (12-06..12): homepage clicks 0 vs 2, drummer profiles 82 vs 96, directory 0 vs 0. One week only, not a sustained decline. Guitar 24 views vs 0 prior (new). Unavailable rows not treated as zero. Re-check next week.
+- Held/founder-review issues + umbrellas unchanged · no re-spam. Next: confirm merges; guitar candidate 12-16.

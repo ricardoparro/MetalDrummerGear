@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-15 07:04 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-15 08:16 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 896 |
-| Sessions | 1,002 |
-| Page views | 1,333 |
-| Engagement rate | 44.81% |
-| Avg session (s) | 103 |
+| Active users | 910 |
+| Sessions | 1,017 |
+| Page views | 1,352 |
+| Engagement rate | 44.44% |
+| Avg session (s) | 102 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -20,35 +20,35 @@
 | / | 73 | 48 |
 | /drummers | 40 | 10 |
 | /bpm | 28 | 3 |
+| /guitar | 25 | 6 |
 | /songs/fastest-metal-songs | 25 | 17 |
-| /guitar | 24 | 5 |
 | /articles/john-otto-drum-setup | 19 | 12 |
 | /drummer/frost | 15 | 3 |
 | /drummer/hellhammer | 15 | 8 |
+| /articles/whats-in-joey-jordisons-kit | 12 | 11 |
 | /articles/images-and-words-drum-setup | 11 | 1 |
-| /articles/whats-in-joey-jordisons-kit | 11 | 10 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 552 | 464 |
-| Direct | 438 | 422 |
-| Unassigned | 37 | 33 |
+| Organic Search | 556 | 467 |
+| Direct | 449 | 433 |
+| Unassigned | 42 | 38 |
 | AI Assistant | 3 | 3 |
 | Referral | 2 | 2 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 265 | 237 |
-| Singapore | 226 | 226 |
+| United States | 269 | 240 |
+| Singapore | 234 | 234 |
 | United Kingdom | 59 | 39 |
 | Germany | 39 | 36 |
 | Canada | 38 | 32 |
 | Portugal | 27 | 15 |
 | France | 24 | 19 |
 | Australia | 21 | 19 |
-| Brazil | 20 | 20 |
+| Brazil | 21 | 21 |
 | Italy | 19 | 19 |
 
 ## Search Console — Search performance

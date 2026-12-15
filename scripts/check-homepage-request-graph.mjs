@@ -115,6 +115,27 @@ async function checkMobileFirstPaint(browser) {
   await fallback.waitForFunction(() => !document.getElementById('root').inert &&
     !document.querySelector('#critical-hero') && document.querySelector('h1')?.textContent.includes('Death Metal Drummers'));
   await fallback.close();
+
+  // An unresponsive image server must not hold the application hostage.
+  const slow = await browser.newPage();
+  let releasePhotos;
+  const offline = new Promise(resolve => { releasePhotos = resolve; });
+  await slow.route('**/images/forge-*.webp', async route => { await offline; await route.abort(); });
+  try {
+    await slow.goto(BASE_URL + '/?ci_test=true', {waitUntil:'commit'});
+    await slow.locator('.mf-picks').waitFor({timeout:8000});
+    if (await slow.locator('.mf-world').count() !== 2) throw Error('App blocked by a stalled photo');
+  } finally { releasePhotos(); }
+  await slow.waitForLoadState('load');
+  await slow.close();
+
+  // No preview on profile and directory routes. The application must
+  // start without waiting for any instrument image or article endpoint.
+  const hub = await browser.newPage();
+  await hub.goto(BASE_URL + '/drumsticks?ci_test=true', {waitUntil:'domcontentloaded'});
+  await hub.waitForFunction(() => !document.getElementById('critical-hero') &&
+    document.querySelector('h1')?.textContent.includes('Drumsticks'), null, {timeout:10000});
+  await hub.close();
   console.log('Mobile entrances, article and list previews and canonical URLs passed.');
 }
 

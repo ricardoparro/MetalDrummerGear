@@ -12,7 +12,7 @@ node scripts/generate-top10-lists-catalog.mjs
 cd packages/frontend
 npx expo export --platform web --clear
 node scripts/inject-ga.cjs
-# LCP Optimization (#752): Inject modulepreload for main bundle
+# Give the first screen priority over the Expo bundles.
 node scripts/inject-bundle-preload.cjs
 cp -r ../../public/* dist/
 node scripts/generate-hero-images.cjs

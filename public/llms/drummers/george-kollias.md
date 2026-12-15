@@ -6,7 +6,7 @@ country: "Greece"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/george-kollias"
 source: "https://metalforge.io"
-last_updated: "2026-12-01"
+last_updated: "2026-12-15"
 ---
 
 # George Kollias — Drum Kit & Gear Setup
@@ -39,7 +39,7 @@ George Kollias, born in 1977, is a Greek drummer known for his extreme speed and
 
 George Kollias (born August 30, 1977, in Korinth, Greece) is a Greek drummer best known as the drummer for American technical death metal band Nile since 2004. He is widely regarded as one of the most technically proficient drummers in extreme metal, known for his incredible speed, stamina, and precision.
 
-Beyond his work with Nile, Kollias is an accomplished drum educator, having released instructional DVDs and teaching at clinics worldwide. His signature snare with Pearl Drums and endorsement with Vic Firth reflect his status as an influential figure in modern extreme metal drumming.
+Beyond his work with Nile, Kollias is an accomplished drum educator, having released instructional DVDs and teaching at clinics worldwide. His endorsements with Pearl Drums and Vic Firth reflect his status as an influential figure in modern extreme metal drumming.
 
 **August 30, 2026** marks George Kollias's 49th birthday. Fans continue to mark the anniversary by revisiting his blast-beat clinics and his run of albums with Nile — a body of work that remains a benchmark for technical death metal drumming.
 
@@ -54,7 +54,6 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
 - **2015** — Co-designed Pearl Demon XR double pedal
 - **2017** — Released second instructional DVD: "Intense Metal Drumming II"
 - **2019** — Released "Vile Nilotic Rites" with Nile
-- **2022** — Received Pearl George Kollias signature snare drum
 
 ## Style & Influences
 
@@ -122,7 +121,7 @@ George Kollias's drumming style combines extreme speed with remarkable endurance
 
 **Q: What drums does George Kollias play?**
 
-A: George plays Pearl Masterworks drums with his signature snare and co-designed Demon XR pedal.
+A: George plays a Pearl Masterworks kit with a Pearl snare (specific model not independently verified) and co-designed Demon XR pedal.
 
 **Q: How fast can George Kollias play blast beats?**
 
@@ -146,15 +145,15 @@ A: George Kollias was born on August 30, 1977, and turns 49 on August 30, 2026.
 
 **Q: What drum kit does George Kollias use?**
 
-A: George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, built around his signature Pearl George Kollias 14"x6.5" snare drum. The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian cymbals and a Pearl D-3000 throne.
+A: George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian A Custom Series cymbals and a Pearl D-3000 throne.
 
 **Q: What drum set does George Kollias use?**
 
-A: George Kollias's drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, centered on his Pearl George Kollias Signature 14"x6.5" snare. He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.
+A: George Kollias's drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.
 
 **Q: What cymbals does George Kollias use?**
 
-A: George Kollias uses Zildjian cymbals, including 14" K Mastersound Hi-Hats, K Custom Dark Crashes, and an A Custom Mega Bell Ride. The K Mastersound hats and Custom Dark crashes are chosen for quick response and cutting articulation at extreme blast-beat tempos.
+A: George Kollias uses Zildjian A Custom Series cymbals. The specific individual models in his setup are not independently verified.
 
 **Q: What pedals does George Kollias use?**
 
@@ -229,4 +228,4 @@ Dated brand-endorsement timeline: [George Kollias's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*

@@ -697,7 +697,7 @@ Haake's approach to drumming involves complex polyrhythmic patterns that create 
       { slug: 'nile', period: '2004-present', role: 'Drummer' }
     ],
     metaTitle: 'George Kollias Drum Kit & Gear Setup — Nile Drummer | MetalForge',
-    metaDescription: 'See what drum kit George Kollias (Nile) plays — Pearl Masterworks Stadium Exotic kit, Pearl Signature snare, Zildjian K/A Custom cymbals, and the Pearl Demon XR double pedal. Complete gear guide.',
+    metaDescription: 'See what drum kit George Kollias (Nile) plays — Pearl Masterworks Stadium Exotic kit, a Pearl snare, Zildjian A Custom cymbals, and the Pearl Demon XR double pedal. Complete gear guide.',
     ogImage: '/images/drummers/george-kollias.webp',
     keywords: ['nile', 'death metal', 'greek drummer', 'pearl drums', 'blast beats', 'extreme drumming', 'drum educator'],
     relatedDrummers: ['gene-hoglan', 'flo-mounier', 'joey-jordison', 'dave-lombardo'],
@@ -710,7 +710,7 @@ Haake's approach to drumming involves complex polyrhythmic patterns that create 
         title: 'Overview',
         content: `George Kollias (born August 30, 1977, in Korinth, Greece) is a Greek drummer best known as the drummer for American technical death metal band Nile since 2004. He is widely regarded as one of the most technically proficient drummers in extreme metal, known for his incredible speed, stamina, and precision.
 
-Beyond his work with Nile, Kollias is an accomplished drum educator, having released instructional DVDs and teaching at clinics worldwide. His signature snare with Pearl Drums and endorsement with Vic Firth reflect his status as an influential figure in modern extreme metal drumming.
+Beyond his work with Nile, Kollias is an accomplished drum educator, having released instructional DVDs and teaching at clinics worldwide. His endorsements with Pearl Drums and Vic Firth reflect his status as an influential figure in modern extreme metal drumming.
 
 **August 30, 2026** marks George Kollias's 49th birthday. Fans continue to mark the anniversary by revisiting his blast-beat clinics and his run of albums with Nile — a body of work that remains a benchmark for technical death metal drumming.`
       },
@@ -725,8 +725,7 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
           { year: '2010', event: 'Released first instructional DVD: "Intense Metal Drumming"' },
           { year: '2015', event: 'Co-designed Pearl Demon XR double pedal' },
           { year: '2017', event: 'Released second instructional DVD: "Intense Metal Drumming II"' },
-          { year: '2019', event: 'Released "Vile Nilotic Rites" with Nile' },
-          { year: '2022', event: 'Received Pearl George Kollias signature snare drum' }
+          { year: '2019', event: 'Released "Vile Nilotic Rites" with Nile' }
         ]
       },
       styleAndInfluences: {
@@ -765,20 +764,19 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
       },
       gearHighlights: {
         title: 'Gear Highlights',
-        content: `George Kollias has a signature snare with Pearl Drums and endorses Vic Firth sticks. He was instrumental in co-designing the Pearl Demon XR double pedal, specifically engineered for extreme speed applications.
+        content: `George Kollias endorses Pearl Drums and Vic Firth sticks. He was instrumental in co-designing the Pearl Demon XR double pedal, specifically engineered for extreme speed applications.
 
 **Current Setup:**
 - **Drums**: Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware)
-- **Snare**: Pearl George Kollias Signature 14"x6.5"
-- **Cymbals**: Zildjian (14" K Mastersound Hi-Hats, K Custom Dark Crashes, A Custom Mega Bell Ride)
+- **Snare**: Pearl snare (specific model not independently verified)
+- **Cymbals**: Zildjian A Custom Series
 - **Hardware**: Pearl Demon XR Double Pedal (co-designed)
 - **Throne**: Pearl D-3000
 - **Sticks**: Vic Firth
 - **Heads**: Evans
 
 **Signature Product Features:**
-- Pearl Demon XR pedal: linear action optimized for extreme speeds
-- Signature snare: designed for cut and articulation in dense metal mixes`
+- Pearl Demon XR pedal: linear action optimized for extreme speeds`
       },
       trivia: {
         title: 'Trivia & Notes',
@@ -798,15 +796,15 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
       faq: {
         title: 'Frequently Asked Questions',
         items: [
-          { q: 'What drums does George Kollias play?', a: 'George plays Pearl Masterworks drums with his signature snare and co-designed Demon XR pedal.' },
+          { q: 'What drums does George Kollias play?', a: 'George plays a Pearl Masterworks kit with a Pearl snare (specific model not independently verified) and co-designed Demon XR pedal.' },
           { q: 'How fast can George Kollias play blast beats?', a: 'George can sustain blast beats at 240+ BPM with clarity and precision.' },
           { q: 'Where is George Kollias from?', a: 'George Kollias was born on August 30, 1977, in Korinth, Greece.' },
           { q: 'When did George Kollias join Nile?', a: 'George joined Nile in 2004, replacing Tony Laureano.' },
           { q: 'Does George Kollias teach drumming?', a: 'Yes, George is an accomplished drum educator with instructional DVDs and worldwide clinics.' },
           { q: 'When was George Kollias born?', a: 'George Kollias was born on August 30, 1977, and turns 49 on August 30, 2026.' },
-          { q: 'What drum kit does George Kollias use?', a: 'George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, built around his signature Pearl George Kollias 14"x6.5" snare drum. The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian cymbals and a Pearl D-3000 throne.' },
-          { q: 'What drum set does George Kollias use?', a: 'George Kollias\'s drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, centered on his Pearl George Kollias Signature 14"x6.5" snare. He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.' },
-          { q: 'What cymbals does George Kollias use?', a: 'George Kollias uses Zildjian cymbals, including 14" K Mastersound Hi-Hats, K Custom Dark Crashes, and an A Custom Mega Bell Ride. The K Mastersound hats and Custom Dark crashes are chosen for quick response and cutting articulation at extreme blast-beat tempos.' },
+          { q: 'What drum kit does George Kollias use?', a: 'George Kollias plays a Pearl Masterworks Stadium Exotic drum kit finished in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). The drum kit is powered by the Pearl Demon XR double pedal — a pedal George co-designed specifically for extreme-speed blast beats — and topped with Zildjian A Custom Series cymbals and a Pearl D-3000 throne.' },
+          { q: 'What drum set does George Kollias use?', a: 'George Kollias\'s drum set is a Pearl Masterworks Stadium Exotic configuration in Piano Black with Gold Hardware, with a Pearl snare (specific model not independently verified). He drives the drum set with the Pearl Demon XR double pedal he co-designed, plays Vic Firth sticks, and heads it with Evans drumheads.' },
+          { q: 'What cymbals does George Kollias use?', a: 'George Kollias uses Zildjian A Custom Series cymbals. The specific individual models in his setup are not independently verified.' },
           { q: 'What pedals does George Kollias use?', a: 'George Kollias uses the Pearl Demon XR double bass drum pedal, which he co-designed with Pearl specifically for extreme-speed applications. Its linear action and lightweight beater design give Kollias the responsiveness needed to sustain blast beats well above 240 BPM.' },
           { q: 'How fast does George Kollias play?', a: 'George Kollias can sustain blast beats at 240+ BPM with clarity and precision, one of the fastest sustained tempos in extreme metal drumming. His endurance and gravity blast technique allow him to maintain that speed through extended passages without losing articulation.' }
         ]

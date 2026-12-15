@@ -1,5 +1,5 @@
 // A failed, missing or stale observation must never turn into a green check.
-const { hopperResult } = require('./merger-health.cjs');
+const { hopperResult, HOPPER_MAX_HOURS } = require('./merger-health.cjs');
 const HOUR = 3600000;
 const GOAL = '2027-01-11';
 const workflows = [
@@ -39,7 +39,7 @@ async function workflowHealth(get, now) {
       }
       row.at = run.updated_at;
       row.status = run.conclusion !== 'success' ? run.conclusion || 'unknown'
-        : now - Date.parse(run.updated_at) > maxHours * HOUR ? 'stale' : 'ok';
+        : now - Date.parse(run.updated_at) > (signal ? HOPPER_MAX_HOURS : maxHours) * HOUR ? 'stale' : 'ok';
       if (candidate && !signal) row.runner = runnerType((await get(`actions/runs/${run.id}/jobs?per_page=100`)).jobs);
     } catch { /* Leave unavailable fields explicit. */ }
     return row;
@@ -88,6 +88,7 @@ function overview(gh, metrics, guitars, observation, now) {
   if (!guitars) actions.push('Check the guitarist directory');
   const unhealthy = runs.filter(r => r.status !== 'ok');
   for (const r of unhealthy) actions.push(`${r.name} · ${r.status}`);
+  if (observation.performance) actions.push(observation.performance);
   if (ops) actions.push(`Watchdog issue #${ops}`);
   if (ops === null) actions.push('Watchdog issue lookup unavailable');
   if (alerts) actions.push(`${alerts} open search decline alert(s)`);

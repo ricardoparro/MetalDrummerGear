@@ -20,6 +20,11 @@ name: Check performance (L4)
 
 on:
   workflow_dispatch:
+    inputs:
+      verify_only:
+        description: 'Measure production and save an artifact without changing history, issues or Telegram'
+        type: boolean
+        default: false
   schedule:
     # Day 1 and 15 of the month, 06:00 UTC — biweekly.
     - cron: '0 6 1,15 * *'
@@ -40,6 +45,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: ${{ !inputs.verify_only }}
 
       - uses: actions/setup-node@v4
         with:
@@ -65,17 +71,21 @@ jobs:
 
       - name: Run performance check
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERIFY_ONLY: ${{ inputs.verify_only }}
+          GITHUB_TOKEN: ${{ !inputs.verify_only && secrets.GITHUB_TOKEN || '' }}
           REPO: ${{ github.repository }}
           CHROME_PATH: ${{ steps.chrome.outputs.path }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ !inputs.verify_only && secrets.TELEGRAM_BOT_TOKEN || '' }}
+          TELEGRAM_CHAT_ID: ${{ !inputs.verify_only && secrets.TELEGRAM_CHAT_ID || '' }}
         run: |
+          options=()
+          if [[ "$VERIFY_ONLY" == true ]]; then options+=(--dry-run); fi
           node .agents/scripts/check-performance.cjs \
             --history-dir .agents/seo/perf-history \
-            --out performance.json
+            --out performance.json "${options[@]}"
 
       - name: Commit snapshot + history
+        if: ${{ !inputs.verify_only }}
         run: |
           git add .agents/seo/perf-history/
           if git diff --cached --quiet; then

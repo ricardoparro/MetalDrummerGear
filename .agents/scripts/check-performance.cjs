@@ -44,7 +44,7 @@
  *   --self-test   Pure delta/regression logic against inline fixtures, no
  *                 network, no chrome. Exit non-zero on mismatch.
  *   --dry-run     Still runs Lighthouse for real, but prints the Telegram
- *                 message + issue body instead of sending/mutating GitHub.
+ *                 message + issue body and leaves the baseline untouched.
  *
  * Exit codes:
  *   0 — completed (a detected regression is NOT a failure)
@@ -134,9 +134,12 @@ const ISSUE_LABEL = 'performance-watch';
  * ------------------------------------------------------------------------- */
 function runLighthouse(url) {
   return new Promise((resolve, reject) => {
+    // Exclude synthetic visits from GA4 while keeping canonical history keys.
+    const visit = new URL(url);
+    visit.searchParams.set('ci_test', 'true');
     const outPath = path.join(os.tmpdir(), `lh-${Date.now()}-${Math.random().toString(36).slice(2)}.json`);
     const args = [
-      'lighthouse', url,
+      'lighthouse', visit.href,
       '--output=json',
       `--output-path=${outPath}`,
       '--only-categories=performance',
@@ -722,8 +725,10 @@ async function main() {
   const prev = loadPrevSnapshot(HISTORY_DIR, todayFileName);
 
   const snapshot = { generatedAt: now.toISOString(), byUrl };
-  fs.writeFileSync(path.join(HISTORY_DIR, todayFileName), JSON.stringify(snapshot, null, 2));
-  log(`wrote ${path.join(HISTORY_DIR, todayFileName)}`);
+  if (!dryRun) {
+    fs.writeFileSync(path.join(HISTORY_DIR, todayFileName), JSON.stringify(snapshot, null, 2));
+    log(`wrote ${path.join(HISTORY_DIR, todayFileName)}`);
+  }
 
   const regressions = detectRegressions(prev && prev.data && prev.data.byUrl, byUrl);
   log(`${regressions.length} regression(s) vs ${prev ? prev.file : '(no previous snapshot)'}`);

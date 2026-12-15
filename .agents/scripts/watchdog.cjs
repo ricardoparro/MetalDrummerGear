@@ -39,7 +39,7 @@
 
 const https = require('https');
 const { postToTelegram } = require('./telegram.cjs');
-const { hopperResult } = require('./merger-health.cjs');
+const { hopperResult, HOPPER_MAX_HOURS } = require('./merger-health.cjs');
 
 const REPO = process.env.REPO || process.env.GITHUB_REPOSITORY || 'ricardoparro/MetalDrummerGear';
 
@@ -256,6 +256,11 @@ function evalWorkflowStale(wf, run, now = new Date(), workflowCreatedAt = null) 
     return [`${wf.name} (${wf.file}) has no runs on record`];
   }
   const ageH = (now.getTime() - new Date(run.created_at).getTime()) / 3600000;
+  if (run.source === 'hopper') {
+    return ageH > HOPPER_MAX_HOURS
+      ? [`${wf.name} on Hopper · last result ${run.created_at} (${Math.floor(ageH * 60)} min ago, limit ${HOPPER_MAX_HOURS * 60} min)`]
+      : [];
+  }
   const thresholdH = wf.intervalH * 2 + STALE_BUFFER_H;
   if (ageH > thresholdH) {
     return [`${wf.name} hasn't run since ${run.created_at} (${Math.floor(ageH)}h ago, expected ≤${wf.intervalH}h)`];
@@ -887,6 +892,11 @@ function selfTest() {
   };
   check('healthy recent success → 0 failure alerts', evalWorkflowFailure(wf, healthyRun).length, 0);
   check('healthy recent success → 0 stale alerts', evalWorkflowStale(wf, healthyRun, now).length, 0);
+  const merger = CRITICAL_WORKFLOWS.find(job => job.file === 'pr-merger.yml');
+  const late = { ...healthyRun, created_at: new Date(now.getTime() - 61 * 60000).toISOString() };
+  check('Hopper at the one-hour limit', evalWorkflowStale(merger, {...healthyRun,source:'hopper'},now).length, 0);
+  check('Hopper over the one-hour limit', evalWorkflowStale(merger, {...late,source:'hopper'},now).length, 1);
+  check('hosted fallback retains its buffer', evalWorkflowStale(merger,late,now).length, 0);
 
   // Fixture C: stale workflow (last run way past 2× interval) → 1 alert.
   const staleRun = {

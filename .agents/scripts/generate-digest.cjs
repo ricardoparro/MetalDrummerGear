@@ -216,11 +216,12 @@ function summariseIdx(snap) {
 // never disagree with the umbrella issue (check-performance.cjs guards its entry
 // point with require.main, so requiring it here runs nothing).
 const L4 = require('./check-performance.cjs');
-function summarisePerf(snap) {
+function summarisePerf(snap, previous) {
   if (!snap || !snap.byUrl) return null;
   // Homepage key must match HOMEPAGE_URL in check-performance.cjs.
   const home = snap.byUrl[L4.HOMEPAGE_URL];
-  if (!home) return null;
+  if (!home || !L4.URLS.every(({url}) => Number.isFinite(snap.byUrl[url]?.performanceScore)
+      && Number.isFinite(snap.byUrl[url]?.lcp))) return null;
   const chronic = L4.detectChronic(snap.byUrl);   // worst-first
   const worst = chronic[0] ? {
     label: chronic[0].label,
@@ -228,12 +229,26 @@ function summarisePerf(snap) {
     lcp: chronic[0].curr.lcp,
   } : null;
   return {
+    at: snap.generatedAt,
+    regressions: L4.detectRegressions(previous?.byUrl, snap.byUrl).length,
     urls: Object.keys(snap.byUrl).length,
     homepageScore: home.performanceScore,
     homepageTbt: home.tbt,
     chronicCount: chronic.length,
     worst,
   };
+}
+function performanceWarning({l4, l4prev}, now) {
+  const time = Date.parse(l4?.at);
+  if (!Number.isFinite(time) || time > now.getTime()) return 'Lighthouse audit unavailable or incomplete';
+  const date = new Date(time).toISOString().slice(0,10);
+  // The verifier runs on the 1st and 15th. The longest gap is 17 days.
+  if (now - time > 18 * 86400000) return `Last Lighthouse audit is stale · ${date}`;
+  if (!l4.regressions && !l4.chronicCount) return null;
+  const score = l4prev ? `${l4prev.homepageScore} → ${l4.homepageScore}` : l4.homepageScore;
+  return [`Lighthouse ${date}`, `homepage ${score}`,
+    l4.regressions && `${l4.regressions} regressed`,
+    l4.chronicCount && `${l4.chronicCount}/${l4.urls} slow pages`].filter(Boolean).join(' · ');
 }
 function summariseReferral(snap) {
   if (!snap || !snap.domains) return null;
@@ -264,7 +279,7 @@ function l2FromIssues(gh) {
 function improvementLoops(gh) {
   const g = twoNewestSnapshots(GSC_HIST_DIR).map(summariseGsc);
   const i = twoNewestSnapshots(IDX_HIST_DIR).map(summariseIdx);
-  const f = twoNewestSnapshots(PERF_HIST_DIR).map(summarisePerf);
+  const f = twoNewestSnapshots(PERF_HIST_DIR).map((snap, i, all) => summarisePerf(snap, all[i-1]));
   return {
     l1: g.length ? g[g.length - 1] : null,
     l1prev: g.length > 1 ? g[0] : null,
@@ -343,7 +358,7 @@ function classifyAgentRuns(runs) {
   return byWorkflow;
 }
 
-function buildMarkdown(gh, metrics, decisions, status, url) {
+function buildMarkdown(gh, metrics, decisions, status, url, loops) {
   const stamp = now.toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
   const ageHours = (iso) => Math.floor((now - new Date(iso)) / 3600000);
 
@@ -417,7 +432,6 @@ function buildMarkdown(gh, metrics, decisions, status, url) {
   lines.push('');
 
   // Improvement loops — is the machine actually moving KPIs?
-  const loops = improvementLoops(gh);
   lines.push(`## 🔬 Improvement loops — are the KPIs moving?`);
   lines.push('');
   if (!loops.l1 && !loops.l2 && !loops.l3 && !loops.l4) {
@@ -626,7 +640,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   return lines.join('\n');
 }
 
-module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount };
+module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount, summarisePerf, performanceWarning };
 
 if (require.main === module) (async () => {
   process.stderr.write(`Generating digest for window ${sinceIso} → ${now.toISOString()}\n`);
@@ -649,8 +663,10 @@ if (require.main === module) (async () => {
   try {
     observation.alerts = Object.keys(JSON.parse(fs.readFileSync(path.join(REPO_ROOT,'.agents/seo/traffic-alert-state.json'),'utf8'))).length;
   } catch { observation.alerts = null; }
+  const loops = improvementLoops(gh);
+  observation.performance = performanceWarning(loops, now);
   const status = statusReport.overview(gh, metrics, liveCount, observation, now);
-  const markdown = buildMarkdown(gh, metrics, decisions, status, base);
+  const markdown = buildMarkdown(gh, metrics, decisions, status, base, loops);
   const fullUrl = `${base}/blob/${process.env.DIGEST_BRANCH || 'main'}/DIGEST.md`;
   const telegramText = buildTelegramText(gh, metrics, fullUrl, liveCount, status);
   if (process.env.DIGEST_PREVIEW === '1') {

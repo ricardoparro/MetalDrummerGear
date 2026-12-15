@@ -2,6 +2,8 @@
 // unassigned label with its result and UTC time. Neither observer needs a key
 // for the controller, and the signal never triggers a build or changes main.
 const LABEL = 'ops-pr-merger';
+// The private merger is due every 15 minutes. Allow four missed slots.
+const HOPPER_MAX_HOURS = 1;
 
 async function hopperResult(get, now = new Date()) {
   const { state } = await get('actions/workflows/pr-merger.yml');
@@ -18,4 +20,4 @@ async function hopperResult(get, now = new Date()) {
   return { source: 'hopper', status: 'completed', conclusion, created_at: at, updated_at: at };
 }
 
-module.exports = { hopperResult };
+module.exports = { hopperResult, HOPPER_MAX_HOURS };

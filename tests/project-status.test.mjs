@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import status from '../.agents/scripts/project-status.cjs';
 import digest from '../.agents/scripts/generate-digest.cjs';
+import l4 from '../.agents/scripts/check-performance.cjs';
 
 const now = new Date('2026-12-12T10:00:00Z');
 const url = 'https://github.com/acme/demo';
@@ -28,6 +29,30 @@ const request = async address => {
     : new Response('<title>MetalForge</title><script src="/app.js"></script>');
 };
 const snap = async () => ({ ...await status.collect(fake,now,request), alerts:0 });
+
+test('a successful pipeline cannot hide a slow site in either digest',async () => {
+  const audit = (score, slow) => ({generatedAt: now.toISOString(),
+    byUrl: Object.fromEntries(l4.URLS.map(({url},i) => [url, {
+      performanceScore: i ? 88 : score, lcp: i < slow ? 9100 : 1400,
+    }]))});
+  const prev = audit(73,0);
+  const l4prev = digest.summarisePerf(prev);
+  const warning = (curr) => digest.performanceWarning({l4:digest.summarisePerf(curr,prev), l4prev},now);
+  const performance = warning(audit(60,3));
+  const view = status.overview(gh,metrics,10,{...await snap(),performance},now);
+  for (const text of [status.markdown(view,url).join('\n'),digest.buildTelegramText(gh,metrics,url,10,view)]) {
+    assert.match(text,/Check needed/);
+    assert.match(text,/9\/9 jobs OK/);
+    assert.match(text,/Lighthouse 2026-12-12 · homepage 73 → 60 · 1 regressed · 3\/6 slow pages/);
+    assert.doesNotMatch(text,/No urgent intervention/);
+  }
+  assert.match(warning(audit(73,1)),/1\/6 slow pages/);
+  assert.match(warning(audit(65,0)),/1 regressed/);
+  assert.equal(warning(audit(89,0)),null);
+  assert.match(warning(null),/unavailable/);
+  assert.match(warning({...prev,byUrl:{}}),/incomplete/);
+  assert.match(warning({...prev,generatedAt:'2026-10-25'}),/stale/);
+});
 
 test('summary separates operational checks, migration, reviews and held work',async () => {
   const view = status.overview(gh,metrics,8,await snap(),now);
@@ -115,6 +140,7 @@ test('the private merger reports to the digest without revealing its repository 
 test('missing, old, invalid and failed merger signals never show a healthy queue', async () => {
   for (const [description, expected] of [
     [null,'unknown'],['waiting','unknown'],['Hopper success 2026-02-31T02:00:00Z','unknown'],
+    ['Hopper success 2026-12-12T08:59:00Z','stale'],['Hopper success 2026-12-12T09:00:00Z','ok'],
     ['Hopper success 2026-12-12T10:15:00Z','unknown'],['Hopper success 2026-12-12T01:00:00Z','stale'],
     ['Hopper failure 2026-12-12T09:52:00Z','failure'],['Hopper cancelled 2026-12-12T09:52:00Z','cancelled'],
   ]) {

@@ -21023,3 +21023,31 @@ Both are single-file (or single-record), verified-only, zero-new-facts, existing
 3. `/cymbals/brands`/`/snares/brands`/`/pedals/brands` dead-tail candidates — content-depth ruled out (12-15 07:xx run); only re-open with real per-URL GSC impression data.
 4. Drum-chair watch: next due Monday 2026-12-21.
 5. GSC content-gap: `ben koller` still covered by hold #11506, `joey jordison drum set` still the known-oscillator — watch only, don't file.
+
+---
+
+## 2026-12-15 ~19:10 UTC run (bank-capped — 2 fresh proposals filed #11734-11735)
+
+### Context
+Bank check: 20 open `seo-proposal` at run start (14 human/human-founder data-conflict holds + 3 umbrellas #2211/#3810/#3819 + 1 parked guitar batch #11721 + 2 already-promoted-but-still-labeled #11729/#11730) → 22 after filing. Well under the 45 top-up threshold, filed sparingly on quality over the full 8-slot allowance since this repo's surfaces are heavily mined (11.7K+ issues). 22 open `ai-fix`, 0 open PRs. Today is Tuesday — drum-chair watch (Monday-only) skipped. Guitar lane paused this run per the scheduled brief (daily proposal limit already reached) — no guitar candidate processed.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM user-agents explicitly `Allow: /` — no regression.
+- Sitemap: 3,132 URLs live.
+- Schema spot-check (curled with GPTBot/Googlebot UA, not plain UA — plain-UA responses only show the base shell schema): homepage (Organization/WebSite/SearchAction/ItemList), `/drummer/dave-lombardo` (Person/MusicGroup/FAQPage/Article/WebPage/Country), `/articles/whats-in-joey-jordisons-kit` (Article/BreadcrumbList/FAQPage/SpeakableSpecification/Person/MusicGroup/WebPage) — all rich, bot-facing SSR confirmed working, no gaps found on these 3 samples.
+- `/llms/**.md` endpoint count: 2,018 files live across all families.
+- Metrics fresh (19:02 UTC refresh). Content-gap table: `ben koller` (60 impr, 1.67% CTR, pos 11.6) still covered by open hold #11506 (3-way cymbal-brand data conflict, needs founder call before a CTR fix would even be trustworthy). `joey jordison drum set` (79 impr, 1.27% CTR, pos 11.0) still the long-reconfirmed known-oscillator (`learned-patterns.md`). Neither re-filed.
+- Instrument performance: window unchanged from the 06:30 UTC run today (still 12-06..12 vs prior) — homepage 62 views/0 clicks (prior 63/2), drum directory 26 views (prior 35, both 0 clicks), drummer profiles 161 views/82 clicks (prior 196/96), guitar 24 views (prior 0, unlaunched baseline). Same data already assessed this morning as "one week only, not a sustained decline" — no new reading to escalate; will reassess at next weekly refresh with a genuinely new window.
+
+### Proposals filed this run
+1. **#11734** — `public/llms.txt` Top-10 Lists line still hardcodes "12 more" (actual 94 more / 97 total) inside its own stale-count-killer generator (`scripts/generate-llms-txt.cjs:138`, built by #11649 specifically to end this bug class — one line was missed). Verified: `TOP_10_LISTS` has 97 entries, matching 97 files on disk and 97 sitemap URLs; the sibling `/llms/lists.md` index already says "97 lists" correctly, only the root overview line is stale. Root-cause generator fix, L2/Rule-3 priority.
+2. **#11735** — `public/llms.txt` has zero mention of the 6 `/llms/signature-gear/*.md` files shipped by #11671 (generator postdated #11649, so the root overview was never updated). Verified no sitemap entries exist (correctly excluded per binding rule 8, per #11671's own CEO promotion comment) and no HTML-to-markdown alternate-link convention exists in `api/meta/[...path].js` for this page type — meaning these 6 files currently have **no crawler discovery path at all**. Fix is scoped strictly to `public/llms.txt` prose (new `## Signature Gear` section + computed count), no sitemap touch.
+
+Both are pure tooling/discoverability fixes on already-shipped content — no new routes, no new pages, NEW-PAGE FREEZE Rule 2/3 compliant.
+
+### Open proposals waiting on CEO triage
+- #11734, #11735 (filed this run)
+- #11721 — SEO batch: `/llms/guitarists/<slug>.md` mirrors for 10 live guitar profiles (parked 2026-12-15, bulk output for a ~0-impression section)
+- 14 founder-review/human-founder data-conflict holds (#10032, #10099, #10655, #10656, #11173, #11220, #11249, #11250, #11251, #11277, #11451, #11452, #11506, #11512) — unchanged, no re-spam
+- 3 umbrellas: #2211 (L2 citations), #3810 (GSC watch), #3819 (indexation watch)
+- #11729, #11730 — already promoted `ai-fix` but still carry the `seo-proposal` label (likely pending CEO label cleanup, not an untriaged item)

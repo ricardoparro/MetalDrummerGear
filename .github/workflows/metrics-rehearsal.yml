@@ -43,8 +43,9 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
-          dest="$RUNNER_TEMP/seo-rehearsal"
-          mkdir "$dest" "$dest/scripts" "$dest/ceo"
+          # fetch-metrics.cjs resolves the report from <root>/.agents/scripts.
+          dest="$RUNNER_TEMP/seo-rehearsal/.agents"
+          mkdir "$RUNNER_TEMP/seo-rehearsal" "$dest" "$dest/scripts" "$dest/ceo"
           cp .agents/scripts/{fetch-metrics,instrument-metrics}.cjs "$dest/scripts/"
           key=$(mktemp "$RUNNER_TEMP/google.XXXXXXXX")
           trap 'rm -f -- "$key"' EXIT
@@ -54,12 +55,16 @@ jobs:
           # No GitHub token, model, issue lookup, guitar brief or production state.
           env -i PATH="$PATH" HOME="$HOME" NODE_PATH="$GITHUB_WORKSPACE/node_modules" \
             GOOGLE_APPLICATION_CREDENTIALS="$key" GA4_PROPERTY_ID="$GA4_PROPERTY_ID" GSC_SITE="$GSC_SITE" \
-            node "$dest/scripts/fetch-metrics.cjs" >/dev/null 2>&1
+            node "$dest/scripts/fetch-metrics.cjs" >/dev/null 2>&1 || {
+              echo "Isolated metrics command failed. Check dependencies and the temporary report layout."
+              exit 1
+            }
+          test -s "$dest/ceo/metrics.md"
       - name: Validate freshness and compare both instruments without publishing data
         shell: bash
         run: |
           set -euo pipefail
-          dest="$RUNNER_TEMP/seo-rehearsal"
+          dest="$RUNNER_TEMP/seo-rehearsal/.agents"
           trap 'rm -f -- "$dest/ceo/metrics.md"' EXIT
           node .agents/scripts/verify-metrics-refresh.cjs "$dest"
           git diff --exit-code --quiet HEAD -- .agents/ceo/metrics.md

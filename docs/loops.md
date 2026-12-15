@@ -211,7 +211,11 @@ Agent reads on its next run.
   On model overload the CLI can fall back to Sonnet. On an explicit limit
   or fast failure the wrapper can retry on the second account using Sonnet.
   Check the job log for the requested model. A request alone cannot prove
-  which model answered. Hopper's independent SEO comparison stays on Sonnet.
+  which model answered. For an authenticated test, manually run Gear History
+  Editor on main with `verify_model_only` selected. It makes a single short
+  request on the primary account, checks the assistant model and output token
+  count and skips both publishing jobs. Normal usage rules apply.
+  Hopper's independent SEO comparison stays on Sonnet.
 - **Cost and rollback.** [Unattended Fable requests](https://code.claude.com/docs/en/model-config#fable-and-usage-credits)
   can use enabled usage credits without a prompt. Failover cannot cap cost.
   Check the allowance on the primary account before enabling this profile.

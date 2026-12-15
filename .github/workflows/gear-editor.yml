@@ -2,6 +2,12 @@ name: Gear History Editor
 
 on:
   workflow_dispatch:
+    inputs:
+      verify_model_only:
+        description: Check one reply from the primary model without tools, fallback or publishing
+        required: false
+        type: boolean
+        default: false
   schedule:
     # Stagger research ahead of the 06, 12 and 18 UTC editorial decisions.
     - cron: '35 3,9,15 * * *'
@@ -12,12 +18,48 @@ permissions:
   actions: read
 
 concurrency:
-  group: gear-history-editor
+  group: ${{ inputs.verify_model_only && 'gear-model-verification' || 'gear-history-editor' }}
   cancel-in-progress: false
 
 jobs:
+  verify-model:
+    if: github.ref == 'refs/heads/main' && inputs.verify_model_only
+    permissions: {}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: npm install -g @anthropic-ai/claude-code@2.1.348
+      - name: Verify the responding model on the primary account
+        env:
+          CLAUDE_MODEL: ${{ vars.METALFORGE_CONTENT_MODEL || 'claude-fable-5-2' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$CLAUDE_CODE_OAUTH_TOKEN"
+          test "$CLAUDE_MODEL" = claude-fable-5-2
+          claude --version
+          # Never publish transcripts, session IDs, credential details or costs.
+          claude -p 'Respond with just the word READY' --model "$CLAUDE_MODEL" \
+            --tools "" --strict-mcp-config --setting-sources "" --max-turns 1 \
+            --no-session-persistence --verbose --output-format stream-json |
+            jq -esr --arg expected "$CLAUDE_MODEL" '
+              [ .[] | select(.type == "assistant") | .message |
+                select(any(.content[]?; .type == "text" and (.text | length > 0))) | .model ] as $models |
+              (map(select(.type == "result")) | last) as $result |
+              if $result.subtype == "success" and $result.is_error == false and
+                 ($models | length) > 0 and
+                 all($models[]; . == $expected or test("^claude-fable-5-2-[0-9]{8}$")) and
+                 ($result.usage.output_tokens // 0) > 0
+              then "Verified assistant model \($models[-1]) with \($result.usage.output_tokens) output tokens, no fallback"
+              elif ($result.result // "" | test("limit|quota|credits|billing"; "i"))
+              then error("Model unavailable under current limits or credit settings")
+              elif ($result.result // "" | test("auth|login|sign in|permission"; "i"))
+              then error("Primary account authentication or model access failed")
+              else error("No verified Fable 5.2 response") end' | tee -a "$GITHUB_STEP_SUMMARY"
+
   review:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && !inputs.verify_model_only
     strategy:
       fail-fast: false
       max-parallel: 1

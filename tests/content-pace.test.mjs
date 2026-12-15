@@ -204,3 +204,30 @@ console.log(JSON.stringify({year:2013, context:'Interview', summary:'Document a 
   assert.equal(JSON.parse(read(log)).length,2);
   assert.equal(read(file('filed')),issued);
 });
+
+test('model verification needs a real assistant response, with no secondary model, checkout or publishing', t => {
+  const block = read('.github/workflows/gear-editor.yml').split('  verify-model:\n')[1].split('\n  review:\n')[0];
+  assert.match(block,/permissions: \{\}/);
+  assert.match(block,/github\.ref == 'refs\/heads\/main' && inputs\.verify_model_only/);
+  assert.doesNotMatch(block,/--fallback-model|OAUTH_TOKEN_2|checkout|GH_TOKEN/);
+  assert.match(block,/--tools "" --strict-mcp-config/);
+  const script = block.split('        run: |\n')[1].replace(/^          /gm,'');
+  const box = sandbox(t);
+  const env = {...box,GITHUB_STEP_SUMMARY:join(box.HOME,'summary')};
+  const check = (model, tokens, isError=false) => {
+    const payload = [
+      {type:'system',model:'claude-fable-5-2'},
+      {type:'assistant',message:{model,content:[{type:'text',text:'private fixture'}]}},
+      {type:'result',subtype:'success',is_error:isError,usage:{output_tokens:tokens}},
+    ];
+    writeFileSync(join(box.HOME,'claude'),'#!/bin/bash\nif [[ "$1" == --version ]]; then exit 0; fi\ncat <<\'RESULT\'\n'+
+      payload.map(row=>JSON.stringify(row)).join('\n')+'\nRESULT\n',{mode:0o700});
+    return spawnSync('bash',['-c',script],{env,encoding:'utf8',cwd:box.HOME});
+  };
+  assert.notEqual(check('claude-sonnet-5',7).status,0);
+  assert.notEqual(check('claude-fable-5-2',0).status,0);
+  assert.notEqual(check('claude-fable-5-2',1,true).status,0);
+  const good = check('claude-fable-5-2',4);
+  assert.equal(good.status,0,good.stderr);
+  assert.match(read(env.GITHUB_STEP_SUMMARY),/^Verified assistant model claude-fable-5-2 with 4 output tokens, no fallback\n$/);
+});

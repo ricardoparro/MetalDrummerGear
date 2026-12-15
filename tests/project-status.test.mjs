@@ -197,3 +197,17 @@ test('missing, old, invalid and failed merger signals never show a healthy queue
     assert.equal(rows.find(r => r.file==='pr-merger').status,expected);
   }
 });
+
+test('both digests distinguish checks, filed proposals and evidence skips in the last seven UTC dates',async () => {
+  const gear = [
+    {date:'2026-12-05',lane:'drums',result:'proposed'},
+    {date:'2026-12-06',lane:'drums',result:'proposed'},
+    {date:'2026-12-12',lane:'guitar',result:'skipped'},
+    {date:'2026-12-13',lane:'drums',result:'proposed'},
+  ];
+  const view = status.overview(gh,metrics,10,{...await snap(),gear},now);
+  for (const text of [status.markdown(view,url).join('\n'),digest.buildTelegramText(gh,metrics,url,10,view)]) {
+    assert.match(text,/Drums 1 · Guitar 1 · 1 proposed · 1 skipped/);
+  }
+  assert.match(status.overview(gh,metrics,10,await snap(),now).gear,/unavailable/);
+});

@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-12",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "nick-barker",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-12",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "synyster-gates",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-13",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "alex-rudinger",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-13",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "marten-hagstrom",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-14",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "john-longstreth",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-14",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "alexi-laiho",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-15",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "waltteri-vayrynen",
+    "result": "proposed"
+  },
+  {
+    "date": "2026-12-15",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "jim-root",
+    "result": "proposed"
+  }
+]

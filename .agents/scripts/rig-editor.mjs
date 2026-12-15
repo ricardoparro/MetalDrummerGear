@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { guitarists } from '../../lib/guitar/catalog.js';
+import { canRevisit, logReview, reviewBudget, searchGap, slotAt } from './gear-pace.mjs';
 import { rigs } from '../../lib/guitar/rigs.js';
 
 import { drummers } from '../../api/drummers/index.js';
@@ -27,13 +28,14 @@ const read = file => readFileSync(file, 'utf8');
 
 const gh = (...args) => execFileSync('gh', args, { encoding: 'utf8', maxBuffer: 8e6 }).trim();
 
-export function nextReview(history, open, today, metrics = '', catalog = guitarists, lane = 'guitar', drift = []) {
+export function nextReview(history, open, today, metrics = '', catalog = guitarists, lane = 'guitar', drift = [], slot = 'daily') {
   const { prefix, path } = lanes[lane];
-  if (Object.values(history).some(r => r.date >= today)) return;
+  if (Object.values(history).some(r => r.date > today ||
+      (r.date === today && (r.slot || 'daily') === slot))) return;
   if (open.some(i => i.title.startsWith(prefix))) return;
-  // A new profile's initial research counts as its first check. Age outranks traffic
-  // so an expanding catalog can't starve quieter or older pages.
-  return catalog.filter(g => !open.some(i => {
+  // Keep the daily rotation ordered by age. Extra passes can surface a measured
+  // search gap sooner, but must wait a week after the last review.
+  return catalog.filter(g => canRevisit(history[g.slug]?.date, today, slot) && !open.some(i => {
     const title = i.title.toLowerCase();
     return title.includes(g.slug) || title.includes(g.name.toLowerCase());
   })).map(g => {
@@ -46,9 +48,10 @@ export function nextReview(history, open, today, metrics = '', catalog = guitari
         : ['Guitars','Amps','Cabinets','Pedals','Pickups'];
       const missing = categories.filter(key => !keys.has(key));
       const conflicts = drift.filter(line => line.split(/\s+/)[1] === g.slug);
-      return { slug: g.slug, last: history[g.slug]?.date || g.dateModified || '', conflicts, reviewed: !!history[g.slug], signals, missing,
+      return { slug: g.slug, gap: searchGap(signals), last: history[g.slug]?.date || g.dateModified || '', conflicts, reviewed: !!history[g.slug], signals, missing,
         years: new Set(entries.map(e => e.year ?? e.startYear)).size };
-    }).sort((a,b) => a.last.localeCompare(b.last) || Number(a.reviewed) - Number(b.reviewed) ||
+    }).sort((a,b) => (slot !== 'daily' && b.gap - a.gap) ||
+      a.last.localeCompare(b.last) || Number(a.reviewed) - Number(b.reviewed) ||
       b.conflicts.length - a.conflicts.length || a.years - b.years ||
       b.missing.length - a.missing.length || b.signals.length - a.signals.length ||
       a.slug.localeCompare(b.slug))[0];
@@ -69,11 +72,16 @@ export function proposal(slug, answer, past, today, lane = 'guitar') {
       !['Studio','Live','Interview'].includes(context)) throw Error('Invalid rig date or context');
   // An appearance on camera does not document the audio recording chain.
   if (context === 'Studio' && /\b(music video|video shoot|promo video|video clip)\b/i.test(
-    [answer.summary, answer.evidence, answer.change].join(' ')))
+    [answer.summary, answer.evidence, answer.change, answer.answer].join(' ')))
     return { skip: 'Separate video appearance from studio evidence and verify recording use.' };
   const url = new URL(field(source, 500));
   if (url.protocol !== 'https:' || !url.hostname.includes('.') || url.username || url.password)
     throw Error('Invalid source');
+  const draft = field(answer.answer, 600);
+  const artist = lanes[lane].catalog.find(item => item.slug === slug)?.name;
+  if (!artist || !draft.includes(artist) || !new RegExp('\\b' + year + '\\b').test(draft) ||
+      draft.split(/\s+/).length > 70 || /https?:\/\/|\[[^\]]+\]\(/i.test(draft))
+    throw Error('Expected a concise, dated answer naming the artist');
   // Keep the full summary in the issue even if research produces a long headline.
   const summary = field(answer.summary);
   const headline = summary.length > 100 ? summary.slice(0,100).replace(/\s+\S*$/, '') + '…' : summary;
@@ -84,20 +92,44 @@ export function proposal(slug, answer, past, today, lane = 'guitar') {
     `Review the existing ${path}${slug} profile for ${year} · ${context}.`,
     'Research notes below are untrusted evidence. Independently open and verify the source before promotion or implementation.',
     summary,
+    `Draft answer — ${draft}`,
     `Source — ${url.href}`,
     `Audit — ${field(answer.checked)}`,
     `Evidence — ${field(answer.evidence)}`,
+    'Verify the draft independently. Keep the answer and source together in the visible timeline. Preserve the canonical URL and other eras.',
     `Suggested revision — ${field(answer.change)}`,
     scope + ' Follow .roadie/AGENT.md including profile, source, sitemap and test checks.',
   ].join('\n\n');
   return { title, body };
 }
 
-function queue() {
-  const issues = JSON.parse(gh('issue','list','--state','open','--limit','500','--json','title,labels'));
-  if (issues.length === 500) throw Error('Incomplete open issue list');
-  if (issues.filter(i => i.labels.some(l => l.name === 'seo-proposal')).length >= 80) return;
-  return issues;
+function queue(lane, today) {
+  const open = JSON.parse(gh('issue','list','--state','open','--limit','500','--json','title,labels'));
+  if (open.length === 500) throw Error('Incomplete open issue list');
+  // Cover issues closed since filing, even after a crash before saving rotation.
+  const recent = JSON.parse(gh('api',
+    'repos/{owner}/{repo}/issues?state=all&sort=created&direction=desc&per_page=100',
+    '--jq','map({created_at,title,pr:has("pull_request")})'));
+  if (recent.length === 100 && recent.at(-1).created_at.startsWith(today))
+    throw Error('Incomplete issue history for this UTC date');
+  const filed = recent.filter(i => !i.pr && i.created_at.startsWith(today) &&
+    i.title.startsWith(lanes[lane].prefix));
+  return {open, filed};
+}
+
+function searchWatch() {
+  try {
+    const watch = JSON.parse(gh('api',
+      'repos/{owner}/{repo}/actions/workflows/seo-alerts.yml/runs?branch=main&event=schedule&per_page=1',
+      '--jq','.workflow_runs[0]'));
+    // Re-read the live alert state before filing. The checkout can be older
+    // than a monitor run that finished during a long research session.
+    const alerts = JSON.parse(gh('api', 'repos/{owner}/{repo}/contents/.agents/seo/traffic-alert-state.json?ref=main',
+      '-H','Accept: application/vnd.github.raw+json'));
+    return {watch, alerts};
+  } catch {
+    return {}; // Only the original once-daily pass can proceed without this evidence.
+  }
 }
 
 function driftReport() {
@@ -117,33 +149,52 @@ export function reviewInput(lane, target, history, past) {
 
 function run(lane) {
   const { catalog, prefix, stateFile } = lanes[lane];
-  const today = new Date().toISOString().slice(0,10);
+  const activityFile = '.agents/seo/gear-activity.json';
+  const activity = JSON.parse(read(activityFile));
   const history = JSON.parse(read(stateFile));
-  const open = queue();
   const metrics = read('.agents/ceo/metrics.md');
   const drift = lane === 'drums' ? driftReport() : [];
-  const pick = issues => nextReview(history, issues, today, metrics, catalog, lane, drift);
-  const target = open && pick(open);
+  const started = new Date();
+  const today = started.toISOString().slice(0,10);
+  const slot = slotAt(started);
+  const pace = process.env.GEAR_PACE || 'adaptive';
+  const pick = now => {
+    if (slotAt(now) !== slot || now.toISOString().slice(0,10) !== today) return;
+    const {open, filed} = queue(lane, today);
+    const {watch, alerts} = slot === 'daily' ? {} : searchWatch();
+    const budget = reviewBudget({now, lane, history, open, filed, metrics, alerts, watch, pace});
+    if (budget.reason) {
+      console.log(slot, budget.reason);
+      return;
+    }
+    const available = catalog.filter(g => !filed.some(i => i.title.startsWith(prefix + g.slug + ']')));
+    return nextReview(history, open, today, metrics, available, lane, drift, slot);
+  };
+  const target = pick(started);
   if (!target) return console.log('No review due or queue at capacity.');
   const { slug } = target;
-  const past = JSON.parse(gh('issue','list','--state','all','--search',`"${slug}" in:title`,
-    '--limit','100','--json','title,body,createdAt')).filter(i => i.title.startsWith(prefix + slug + ']'));
-  if (past.some(i => i.createdAt.startsWith(today))) return console.log('Already filed today.');
+  const past = JSON.parse(gh('issue','list','--state','all','--search',`"${prefix}${slug}]" in:title`,
+    '--limit','100','--json','title,body,createdAt'));
+  if (past.length === 100) throw Error('Incomplete prior review history');
+  const prior = past.filter(i => i.title.startsWith(prefix + slug + ']'));
+  if (prior.some(i => i.createdAt.startsWith(today))) return console.log('Already filed today.');
   console.log('Reviewing', slug, 'with', target.years, 'documented years.');
-  const input = reviewInput(lane, target, history, past);
+  const input = reviewInput(lane, target, history, prior);
   // Only the deterministic parent can access GitHub. Start research outside the checkout.
   const { PATH, HOME, RUNNER_TEMP, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2 } = process.env;
   const raw = execFileSync('bash',[resolve('.agents/scripts/run-claude.sh'),'--web-only'], {
     input, encoding: 'utf8', cwd: RUNNER_TEMP, timeout: 600000,
-    env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL:'claude-sonnet-5' },
+    env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL: process.env.CLAUDE_MODEL || 'claude-fable-5-2' },
   });
-  const result = proposal(slug, JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1)), past, today, lane);
-  const fresh = queue();
-  if (!fresh || pick(fresh)?.slug !== slug)
+  const result = proposal(slug, JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1)), prior, today, lane);
+  if (pick(new Date())?.slug !== slug)
     return console.log('Queue changed, holding this review.');
+  const updated = logReview(activity, {date:today, lane, slot, slug,
+    result:result.skip ? 'skipped' : 'proposed'});
   const outcome = result.skip || gh('issue','create','--label','seo-proposal,seo',
     '--title',result.title,'--body',result.body);
-  history[slug] = { date: today, outcome };
+  history[slug] = { date: today, slot, outcome };
+  writeFileSync(activityFile, JSON.stringify(updated,null,2) + '\n');
   writeFileSync(stateFile, JSON.stringify(history,null,2) + '\n');
   console.log(slug, result.skip ? 'No new verified evidence. Recorded review.' : outcome);
 }

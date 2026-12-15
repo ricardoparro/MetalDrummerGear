@@ -63,12 +63,16 @@ NOOP_CIRCUIT="${NOOP_CIRCUIT:-12}"
 ROADIE_TOKEN_PRIMARY="${CLAUDE_CODE_OAUTH_TOKEN:-}"
 ROADIE_TOKEN_BACKUP="${CLAUDE_CODE_OAUTH_TOKEN_2:-}"
 PRIMARY_DEAD=0
-# Optional model pin (e.g. CLAUDE_MODEL=claude-sonnet-5). Empty => inherit the
-# CLI's own default. Roadie implements well-specified, atomic issues in bulk —
-# a good fit for Sonnet; set per-workflow (roadie.yml / roadie-night-fleet.yml).
+# Choose the model from the approved task type, never from a model name
+# supplied in an issue. A worker switches back to Sonnet after failover.
 CLAUDE_MODEL="${CLAUDE_MODEL:-}"
-MODEL_ARGS=()
-[ -n "$CLAUDE_MODEL" ] && MODEL_ARGS=(--model "$CLAUDE_MODEL")
+CLAUDE_CONTENT_MODEL="${CLAUDE_CONTENT_MODEL:-$CLAUDE_MODEL}"
+model_for_issue() {
+  case "$1" in
+    "[Guitar/"*|"[Rig review/"*|"[Drum review/"*|"SEO:"*|"SEO batch:"*) printf '%s' "$CLAUDE_CONTENT_MODEL" ;;
+    *) printf '%s' "$CLAUDE_MODEL" ;;
+  esac
+}
 elapsed() { echo $(( $(date +%s) - START )); }
 log() { echo "[$(date -u +%H:%M:%S)] $*"; }
 
@@ -78,17 +82,23 @@ looks_rate_limited() {
 }
 
 # Run claude for one issue with preferred→backup failover.
-#   $1 = prompt file, $2 = output log. Returns claude's exit code.
+#   $1 = prompt file, $2 = output log, $3 = issue title. Returns claude's exit code.
 run_claude() {
-  local prompt="$1" out="$2" tok t0 dt rc
+  local prompt="$1" out="$2" tok t0 dt rc model
+  local -a args=()
+  model=$(model_for_issue "$3")
   if (( PRIMARY_DEAD )) && [ -n "$ROADIE_TOKEN_BACKUP" ]; then
     tok="$ROADIE_TOKEN_BACKUP"
+    model="$CLAUDE_MODEL"
   else
     tok="$ROADIE_TOKEN_PRIMARY"
   fi
+  if [[ -n "$model" ]]; then args=(--model "$model"); fi
+  if [[ "$model" == claude-fable-5-2 ]]; then args+=(--fallback-model claude-sonnet-5); fi
+  log "Requested model ${model:-default}"
   t0=$(date +%s)
   CLAUDE_CODE_OAUTH_TOKEN="$tok" timeout "${PER_ISSUE_TIMEOUT}s" \
-    claude --print --dangerously-skip-permissions "${MODEL_ARGS[@]}" < "$prompt" > "$out" 2>&1
+    claude --print --dangerously-skip-permissions "${args[@]}" < "$prompt" > "$out" 2>&1
   rc=$?
   dt=$(( $(date +%s) - t0 ))
   # Fail over to the backup once, retrying THIS issue, when the preferred token
@@ -99,9 +109,11 @@ run_claude() {
      && { looks_rate_limited "$out" || (( dt < 30 )); }; then
     log "preferred Claude token looks limited (rc=$rc, ${dt}s) — failing over to backup token for the rest of this run"
     PRIMARY_DEAD=1
+    args=()
+    if [[ -n "$CLAUDE_MODEL" ]]; then args=(--model "$CLAUDE_MODEL"); fi
     t0=$(date +%s)
     CLAUDE_CODE_OAUTH_TOKEN="$ROADIE_TOKEN_BACKUP" timeout "${PER_ISSUE_TIMEOUT}s" \
-      claude --print --dangerously-skip-permissions "${MODEL_ARGS[@]}" < "$prompt" > "$out" 2>&1
+      claude --print --dangerously-skip-permissions "${args[@]}" < "$prompt" > "$out" 2>&1
     rc=$?
   fi
   return $rc
@@ -237,7 +249,8 @@ implement_issue() {
   # offset scheme alone isn't enough (#8668). A lost race means another
   # worker is already on this issue, which is the system working as
   # designed, not a failure — don't trip the circuit breaker.
-  local claim_token="w${ROADIE_WORKER_OFFSET}-$$-$(date -u +%s)"
+  local claim_token
+  claim_token="w${ROADIE_WORKER_OFFSET}-$$-$(date -u +%s)"
   if ! claim_issue "$n" "$claim_token"; then
     log "#$n lost the claim race to another worker — skipping"
     DONE_NOOP+=("$n"); return
@@ -247,7 +260,8 @@ implement_issue() {
 
   git checkout -q main 2>/dev/null || git checkout -qB main origin/main
   git fetch -q origin main && git reset -q --hard origin/main
-  local br="roadie/issue-$n-$(date -u +%Y%m%d%H%M%S)"
+  local br
+  br="roadie/issue-$n-$(date -u +%Y%m%d%H%M%S)"
   git checkout -qb "$br"
 
   gh issue view "$n" --repo "$REPO" --json title,body > "$RUNS_DIR/issue-$n.json"
@@ -276,7 +290,7 @@ implement_issue() {
   log "Running Roadie on #$n ($title)"
   local t_issue dt_issue
   t_issue=$(date +%s)
-  run_claude "/tmp/roadie-$n.md" "$RUNS_DIR/issue-$n.log"
+  run_claude "/tmp/roadie-$n.md" "$RUNS_DIR/issue-$n.log" "$title"
   local rc=$?
   dt_issue=$(( $(date +%s) - t_issue ))
   [ "$rc" = "124" ] && log "#$n timed out after ${PER_ISSUE_TIMEOUT}s"

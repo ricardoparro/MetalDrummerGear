@@ -4,6 +4,17 @@
 
 A gear reference for metal drummers and guitarists.
 
+## Writing and verification for instrument content
+
+Read the original evidence independently. Use the approved draft as a lead.
+Give the reader a direct answer naming the player, dated setting and verified
+gear, then explain any documented change in original words. Cite the passage
+next to the fact in the existing timeline. Omit unsupported details.
+Keep other eras and canonical URLs intact. Avoid generic FAQs or synthetic
+quotes. Check the rendered answer and source link. Regenerate
+affected reader and machine-readable references using the existing generators
+when required and verify their freshness. Never add Markdown to the sitemap.
+
 ## Approved [Drum review/…] content issues
 
 Independently verify the player and dated usage in the linked primary account.

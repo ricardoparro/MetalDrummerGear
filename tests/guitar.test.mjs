@@ -300,11 +300,12 @@ test('editor rotates including fruitless checks, honors holds and does not compe
 });
 
 test('editor only files well-formed dated evidence once', () => {
-  const answer = {year:2023,context:'Live',summary:'Tour gear for this song',checked:'Existing studio entry checked',
+  const answer = {year:2023,context:'Live',summary:'Tour gear for this song',answer:'Jim Root used the stage rig in 2023.',checked:'Existing studio entry checked',
     evidence:'Artist interview with guitar tech', change:'Add the documented stage guitar', source:'https://example.org/rig'};
   const review = (data, issues=[]) => proposal('jim-root',data,issues,'2026-12-12');
   const issue = review(answer);
   assert.match(issue.title,/^\[Rig review\/jim-root\]/);
+  assert.match(issue.body,/Draft answer — Jim Root/);
   assert.match(issue.body,/https:\/\/example.org\/rig/);
   const summary = 'Tour gear for this song with extended detail '.repeat(5).trim();
   const extended = review({...answer,summary});
@@ -313,7 +314,7 @@ test('editor only files well-formed dated evidence once', () => {
   assert.ok(review({...answer,context:'Interview',evidence:'Borrowed for a video shoot'}).title);
   assert.ok(review(answer,[issue]).skip);
   assert.ok(review({skip:'No evidence found'}).skip);
-  for (const bad of [{year:2031},{context:'Rumor'},{source:'javascript:alert(1)'},{checked:''},{change:'<script>test'},{evidence:null}])
+  for (const bad of [{answer:'Missing name in 2023'},{answer:'Jim Root on tour in 2022'},{answer:'Jim Root 2023 '+ 'note '.repeat(71)},{year:2031},{context:'Rumor'},{source:'javascript:alert(1)'},{checked:''},{change:'<script>test'},{evidence:null}])
     assert.throws(() => review({...answer,...bad}));
 });
 
@@ -336,7 +337,7 @@ test('drum editor covers every drummer, prioritizes inconsistencies, skips held 
   assert.notEqual(pick([{title:'Lars Ulrich needs human verification'}]),'lars-ulrich');
   assert.notEqual(pick([],{'lars-ulrich':{date:'2026-12-11'}}),'lars-ulrich');
   assert.equal(pick([],{'lars-ulrich':{date:today}}),undefined);
-  const issue = proposal('lars-ulrich',{year:2023,context:'Live',summary:'Verified pedal change',checked:'Read the interview',
+  const issue = proposal('lars-ulrich',{year:2023,context:'Live',summary:'Verified pedal change',answer:'Lars Ulrich used the touring setup in 2023.',checked:'Read the interview',
     evidence:'The drum tech described the change', change:'Update the tour pedal model', source:'https://example.org/kit'},[],today,'drums');
   assert.match(issue.title,/^\[Drum review\/lars-ulrich\]/);
   assert.match(issue.body,/\/drummer\/lars-ulrich/);

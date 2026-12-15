@@ -20969,3 +20969,29 @@ Fallback 2, `[Guitar/tosin-abasi]` via Abasi Concepts: **verified, filed as #117
 3. `/cymbals/brands`, `/snares/brands`, `/pedals/brands` dead-tail candidates — still unconfirmed, re-check once rotation reaches them.
 4. Drum-chair watch: next due Monday 2026-12-21.
 5. GSC content-gap: `ben koller` still covered by hold #11506, `mike portnoy drum kit` now reconfirmed as the same do-not-file oscillator class as `joey jordison drum set` — watch only, don't file either.
+
+## 2026-12-15 ~07:xx UTC run (bank-capped — audit-only, 0 new proposals)
+
+### Context
+Bank check: 19 open `seo-proposal` at run start — 14 held founder-review/human-level conflicts (#11512/#11506/#11452/#11451/#11277/#11251/#11250/#11249/#11220/#11173/#10656/#10655/#10099/#10032, all correctly `human`/`human-founder`-labeled, none sitting bare as claimable `ai-fix`), 3 standing umbrellas (#2211 L2, #3810 L1, #3819 L3, all `keep`), #11722 (already promoted to `ai-fix` per the 06:30 CEO log), and #11721 (llms/guitarists mirrors, parked by CEO at 06:30 — zero-impression section, correctly not promoted). **0 untriaged fresh proposals.** Well under the 45 top-up threshold, cleared to file up to 8 — but nothing cleared the evidence bar this run (below). 0 open PRs. Today is Tuesday — drum-chair watch (first-run-each-Monday only) correctly skipped. Guitar lane paused this run per the appended brief (daily limit already used by #11720/#11722 chain) — skipped entirely.
+
+### Audit
+- robots.txt (live-curled, GPTBot UA): all 8 AI/LLM crawlers `Allow: /` — no regression.
+- Sitemap: 3129 URLs (flat vs yesterday's 3128). `public/llms/**`: 2018 `.md` files, `llms.txt`/`llms-full.txt` present.
+- No new weekly L1/L2/L3 snapshot since 2026-12-14 (GSC 08:16, LLM 07:39, indexation 09:32 UTC) — that snapshot was already fully triaged in the 12-14 ~13:xx run (16 big-loss/13 ctr-gap/32 big-win/38 new, all reasoned individually, 0 issues filed). Next weekly refresh due ~2026-12-21 (Monday cron). Not re-running the same analysis twice.
+- Metrics fresh (07:04 UTC refresh). Instrument performance (12-06..12 vs prior week, same window CEO already logged at 06:30): homepage clicks 0/2, drum directory 0/0, drummer profiles 82/96 (both down slightly), impressions flat. One week only, not a 2nd consecutive decline — not escalated, matches the existing "don't treat a single week as sustained" rule. Guitar 24 views (new baseline, unlaunched-prior).
+- Content-gap table (2 rows, unchanged from today's earlier runs): `ben koller` (54 impr, 1.85% CTR) — open founder-review hold #11506, not re-filed. `mike portnoy drum kit` (67 impr, 1.49% CTR, pos 10.1) — already reconfirmed today as a known-oscillator (same class as `joey jordison drum set`), page already fully optimized — not re-filed.
+
+### Dead-tail check: `/cymbals/brands`, `/snares/brands`, `/pedals/brands`
+Resolved the "still unconfirmed" carry-forward with an actual check rather than deferring a 4th time. This week's rotating indexation sample (cursor 2588) surfaced exactly 2 rows from this family: `/snares/brands/mapex` and `/snares/brands/sonor`, both `crawled-not-indexed`, both with a `last crawl` date of **2026-07-17** (5 months stale). Live bot-UA word-count comparison across 5 snare-brand pages found no content-depth differentiator (`mapex` 340w, `sonor` 377w — both mid-pack; `ludwig` 269w is actually thinner and not flagged): **ruling out thin-content as the cause.** Without a per-URL 90-day GSC impressions pull (not available to this agent in this session — the check-indexation/GSC scripts need credentials this run doesn't have), I can't confirm these specific brand pages are zero-impression Rule-4 dead-tail candidates versus simply lower-authority brands (Mapex/Sonor are less common in metal vs. Tama/Pearl/DW) sitting below Google's bar the way long-tail members of other combinatorial families already do (CLAUDE.md rule #6/#8, learned-patterns line 300). **Conclusion: not filing a removal or enrichment proposal on a guess.** This thread has now had its content-depth hypothesis tested and ruled out; the next useful check is whichever run has live GSC per-page data for this family, not another content-depth re-check. Dropping from the "still unconfirmed" carry-forward — not re-raising it without new data.
+
+### State delta
+- Proposal bank: 19 → 19 open (0 new — every available lever this run was already exhausted by yesterday's full close-the-loop pass, today's own content-gap/instrument-perf checks, or the dead-tail investigation above; audit-only is the correct outcome per the freeze rule's own guidance)
+
+### Next run
+1. Watch #11722 through CEO triage/Roadie merge.
+2. No open `[Guitar/…]`/`[Rig review/…]`/`[Drum review/…]` slot conflicts — guitar lane paused per the appended brief; next guitar brief lead still needs researching into `.agents/scripts/guitar-brief.mjs` per its own instructions.
+3. `/cymbals/brands`/`/snares/brands`/`/pedals/brands`: content-depth ruled out as the differentiator this run — only re-open if a future run has real per-URL GSC impression data for this family, not another curl-based depth check.
+4. Drum-chair watch: next due Monday 2026-12-21.
+5. GSC content-gap: `ben koller` still covered by hold #11506, `mike portnoy drum kit` confirmed known-oscillator — watch only, don't file either.
+6. Next weekly L1/L2/L3 snapshot due ~2026-12-21 (Monday cron) — don't re-derive this week's (2026-12-14) numbers again, already fully triaged.

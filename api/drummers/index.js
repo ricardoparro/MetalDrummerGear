@@ -1035,7 +1035,7 @@ const drummers = [
     country: 'USA',
     image: '/images/drummers/danny-carey.webp',
     bio: 'Danny Carey, born in 1961 in Lawrence, Kansas, is widely regarded as one of the greatest drummers in rock and metal history. As the drummer for Tool since the band\'s formation in 1990, he has developed a unique style that blends complex polyrhythmic patterns with influences from jazz, world music, and progressive rock. His technical proficiency and creative approach to rhythm have earned him numerous accolades, including being voted the best drummer by readers of Modern Drummer magazine. Carey\'s drumming incorporates unusual time signatures, intricate subdivisions, and the use of electronic percussion. Beyond Tool, he has collaborated with artists like Pigface, Zaum, and Volto! His towering presence behind his massive Sonor kit and his dedication to expanding the boundaries of rock drumming have made him an icon in the drumming community.',
-    kitOverview: 'Danny Carey plays a Sonor SQ2 Heavy Beech drum kit — one of the most architecturally complex setups in metal, chosen for its warm, articulate tone at loud dynamics. The centerpiece of the Danny Carey drum set is his oversized Sonor signature bronze snare (14x8") that delivers the fat, cutting crack defining Tool\'s rhythmic presence. Extending beyond standard tom configurations, Carey adds Octobans: eight small single-headed cylindrical drums tuned chromatically and mounted in an arc above the kit for melodic rim-shot and pitched accent hits. LP Bongo Drums complete the percussion palette, reflecting his interest in Afro-Cuban and world-music textures embedded in Tool\'s polyrhythmic structures.\n\nPaiste Signature Series cymbals define the tonal landscape of the Danny Carey drum kit: 14" Sound Edge Hi-Hats for an open, washy feel on odd-time grooves; 18" and 20" Power Crashes that cut through dense guitar walls; a 22" Dry Heavy Ride offering dark, controlled articulation; and several 2002 and Signature Series China cymbals for explosive accents. A Sonor Giant Step Twin Effect double pedal drives fluid double-bass lines, while Mandala Drum electronic pads trigger melodic samples central to Tool\'s sonic identity.\n\nThe rig has evolved across two landmark eras: on Lateralus (2001), Carey used a Sonor SQ2 with nascent Mandala integration to build Fibonacci-sequence polyrhythms; on Fear Inoculum (2019), he expanded the configuration with additional China cymbals and a deeper electronics rig, producing the cinematic, ambient sound that defines Tool\'s most recent release.',
+    kitOverview: 'Danny Carey’s drum kit on Tool’s 2023 tour used Sonor SQ2 shells of different thicknesses. Carey explained that his small toms needed thicker shells to cut through the guitars. He preferred thinner shells on his floor toms and bass drums for a lower resonant pitch. His setup also included a 14-inch RotoTom.\n\nDrum tech Joe Slaby showed three 14 × 8-inch snare options for that tour leg. Two were bronze, one with ten lugs and one with twelve. The ten-lug beech snare kept the same dimensions while changing the shell material.\n\nAround the acoustic drums, Slaby pointed out a purple 22-inch Paiste Dry Heavy Ride called the Monad and a pair of 12-inch Stewart Copeland Signature hi-hats in the center of the kit. Carey could trigger different samples by striking different zones of a Mandala pad. Slaby traced those sounds to Native Instruments Battery running on a computer with a Universal Audio Apollo x6 interface.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Danny_Carey',
       'https://www.instagram.com/dannycareyofficial/',
@@ -1052,7 +1052,8 @@ const drummers = [
       verifiedAt: '2026-08-08',
       sources: [
         'https://www.sonor.com/drums/artists/artists-detail/danny-carey',
-        'https://www.paiste.com/en/musicians/danny-carey'
+        'https://www.paiste.com/en/musicians/danny-carey',
+        'https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby'
       ]
     },
     photos: [
@@ -1122,16 +1123,16 @@ const drummers = [
       {
         era: 'Fear Inoculum Era',
         years: '2019-Present',
-        description: 'Tool\'s triumphant return after 13 years. Danny\'s drumming reached new creative heights.',
+        description: 'On Tool’s 2023 tour, Danny Carey used different shell thicknesses to balance his small toms against the deeper drums.',
         albums: ['Fear Inoculum'],
         gear: {
-          drums: 'Sonor SQ2 Heavy Beech (massive configuration)',
-          snare: 'Sonor Danny Carey Signature 14x8" Bronze',
-          cymbals: 'Paiste Signature Series (14" Sound Edge Hi-Hats, 18" & 20" Power Crashes, 22" Dry Heavy Ride "Monad", 2002 & Signature China cymbals)',
+          drums: 'Sonor SQ2 with graduated shell thicknesses and a 14-inch RotoTom',
+          snare: 'Sonor 14 × 8-inch bronze snares with 10 or 12 lugs, plus a 10-lug beech option',
+          cymbals: 'Paiste 22-inch Monad ride, 12-inch Stewart Copeland Signature hi-hats, 18- and 20-inch crashes, 22- and 24-inch Chinas',
           hardware: 'Sonor Giant Step Twin Effect Double Pedal, Sonor Drummer Throne, Mandala Drum electronic pads',
           sticks: 'Vic Firth Danny Carey Signature'
         },
-        notes: '"Pneuma" became one of the most viral drum performances ever, showcasing Danny\'s legendary technique.'
+        notes: 'Joe Slaby’s November 2023 kit tour documents that live setup. Carey explained why he used the thickest shells on his smallest toms.'
       }
     ],
     spotlight: {

@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-01 · 71 drummers covered
+> Last updated: 2026-12-15 · 71 drummers covered
 
 ---
 
@@ -683,10 +683,9 @@ Danny Carey's mid-1990s setup for Tool's defining Undertow and Aenima era — on
 
 ### Fear Inoculum Era (2019–present)
 
-- **Kit:** Sonor SQ2 Heavy Beech — 7-piece standard with extensions for live performances
-- **Snare:** Sonor Danny Carey Signature 14"×8" Bronze
-- **Cymbals:** Paiste Signature Series — 15" Sound Edge hi-hats, 18" and 19" Power Crashes, 22" Dry Heavy Ride, China cymbals; gong maintained from Undertow era
-- **Notable:** Fear Inoculum (2019) arrived 13 years after 10,000 Days, with the title track running 10+ minutes. Carey's drumming on the album displayed continued evolution — particularly the integration of electronic textures with acoustic performance in real time, an area he has developed further than any other drummer in rock music.
+- **Drums** — On [Tool’s 2023 tour](https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby), Sonor SQ2 shells graduated from thick on the small toms to thin on the floor toms and kicks. Carey wanted the high notes to carry over the amps and the low drums to resonate at a lower pitch.
+- **Snares** — Slaby had three 14 × 8-inch options available. The bronze drums used 10 and 12 lugs. The beech drum used 10.
+- **Cymbals** — The 22-inch purple Paiste Monad ride sat alongside 18- and 20-inch crashes. The 12-inch Stewart Copeland hi-hats were in the center of the kit.
 
 **Price Evolution:**
 - 1994: $4,595 (Original Purchase) — Undertow touring / Aenima pre-production

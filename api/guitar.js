@@ -96,9 +96,10 @@ function rigHistory(g) {
   </section>`;
 }
 
-function profile(g) {
+function profile(g, ssrLinks) {
   const others = artists.filter(other => other !== g).sort((a,b) =>
     Number(b.focus === g.focus) - Number(a.focus === g.focus)).slice(0,3);
+  const bandLink = ssrLinks?.find(l => l.href.startsWith('/bands/'));
   return `<article>
     <a class="back" href="/guitar">← Back to List</a>
     <div class="identity">
@@ -107,6 +108,7 @@ function profile(g) {
         <div class="band">${escape(g.band)}</div>
         <em>${escape(portraits[g.slug].genre)}</em>
         <a class="model" href="#signature">${escape(g.model)} specs ↓</a>
+        ${bandLink ? `<a class="model" href="${bandLink.href}">${escape(bandLink.label)} →</a>` : ''}
       </div>
     </div>
     <div class="profile-grid">
@@ -148,18 +150,19 @@ function newsletter(profile) {
 }
 
 export function renderGuitar(g) {
-  const { url, title, description, image } = guitarMeta(g);
-  const crumbs = [['MetalForge', '/'], ['Guitar', '/guitar']];
-  if (g) crumbs.push([g.name, href(g)]);
+  const { url, title, description, image, breadcrumbSchema, ssrLinks, speakableSchema, speakableCssSelector } = guitarMeta(g);
+  const crumbs = breadcrumbSchema || [{ name: 'MetalForge', url: origin + '/' }, { name: 'Guitar', url: origin + '/guitar' }];
   const graph = [
-    { '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, path], i) =>
-      ({ '@type': 'ListItem', position: i + 1, name, item: origin + path })) },
-    g ? { '@type': 'WebPage', name: title, description, url, dateModified: g.dateModified,
+    { '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) =>
+      ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) },
+    g ? { '@type': 'ProfilePage', name: title, description, url, dateModified: g.dateModified,
       citation: [...new Set([g.source, ...rigs[g.slug].map(r => r.url)])],
-      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', image: origin + portraitPath(g.slug) } }
+      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', memberOf: { '@type': 'MusicGroup', name: g.band }, url, image: origin + portraitPath(g.slug) } }
       : { '@type': 'ItemList', name: title, url, itemListElement: artists.map((artist, i) =>
         ({ '@type': 'ListItem', position: i + 1, name: artist.name, url: origin + href(artist) })) },
   ];
+  const speakable = speakableSchema ? `
+    <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'SpeakableSpecification',cssSelector:speakableCssSelector}).replaceAll('<','\\u003c')}</script>` : '';
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escape(title)}</title><meta name="description" content="${escape(description)}">
@@ -168,7 +171,7 @@ export function renderGuitar(g) {
     <meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}">
     <meta property="og:image" content="${image}">
     <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>
+    <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>${speakable}
     ${ga}<script src="/guitar.js?v=3"></script></head><body>
     <header><nav aria-label="Primary navigation">
       <a class="logo" href="/" aria-label="MetalForge home">METAL<span>FORGE</span></a>
@@ -179,7 +182,7 @@ export function renderGuitar(g) {
       <button id="theme" hidden></button>
     </nav></header>
     <main>
-    ${g ? profile(g) : directory()}
+    ${g ? profile(g, ssrLinks) : directory()}
     ${newsletter(g)}
     <footer><a href="/">MetalForge</a> / <a href="/drummers">Explore metal drummers →</a></footer>
     </main></body></html>`;

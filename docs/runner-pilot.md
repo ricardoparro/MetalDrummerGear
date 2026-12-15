@@ -44,6 +44,8 @@ The final step logs a UTC time and comparison flags. `sameGA4` covers the site a
 
 The separate manual [synthetic workflow](https://github.com/ricardoparro/MetalDrummerGear/actions/workflows/metrics-fixture.yml) uses invented numbers for both instruments. It has no checkout, repository permissions or Google access. It archives only the sample for one day. The test checks that a reader can identify one specific hosted run, attempt and revision even when the shared metrics file changes. Never put real analytics, queries or credentials in this public artifact.
 
+The optional recipient field accepts a one-time public certificate for the encrypted rehearsal. The certificate and resulting artifact are public. Keep the private key in the receiving guest. Use a fresh certificate and a new dispatch for each test. The reader verifies the exact hosted run and workflow separately before accepting the decrypted sample. Leave the field empty to run the plain fixture.
+
 ## Where to look
 
 [Daily digest](../DIGEST.md) · [Automation overview](loops.md) · [Watchdog](watchdog.md)

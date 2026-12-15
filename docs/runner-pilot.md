@@ -34,6 +34,12 @@ The 24-hour observation completed on 14 December with 97 successful probes and n
 
 Both the performance and routing checks run on GitHub-hosted workers for matching Roadie branch pushes. A pull request workflow can exist without a single job. On 14 December this happened on two frontend changes whose performance checks succeeded only after merging. The merger now defers missing checks unless the full file list, including old paths on renames, proves the filter does not apply. If a check stays absent, inspect the hosted workflow and the exact head revision. Keep both sets of path filters in sync with the merger and run `node --test tests/merger-gates.test.mjs` after any change.
 
+## Independent metrics check
+
+The manual [metrics rehearsal](https://github.com/ricardoparro/MetalDrummerGear/actions/workflows/metrics-rehearsal.yml) runs only on hosted main under the owner account. It checks the reviewed metrics scripts and dependency lock, fetches fresh GA4 and Search Console reports in a temporary directory, and validates the time window, instrument totals and both discovery lists. Review changes to the scripts or lock before updating the expected hashes.
+
+The final step logs a UTC time and comparison flags. `sameGA4` covers the site audience, `sameGSC` covers site search results and `sameInputs` covers the full instrument section. A change between requests is normal for rolling totals. A missing baseline limits the comparison. A missing or partial refresh fails the job. The rehearsal has no publishing step, recurring schedule, model access or connection to Hopper.
+
 ## Where to look
 
 [Daily digest](../DIGEST.md) · [Automation overview](loops.md) · [Watchdog](watchdog.md)

@@ -1,0 +1,65 @@
+name: Independent SEO metrics rehearsal
+
+# No schedule or publishing step. Leave Google access on the hosted runner.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: independent-seo-metrics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: >-
+      github.repository_id == '1146663723' && github.actor == 'ricardoparro' &&
+      github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '20'
+      - name: Check reviewed inputs and run the offline tests
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git hash-object .agents/scripts/fetch-metrics.cjs)" = 2c1742cd3a11128d4952cbdf793e73158b304159
+          test "$(git hash-object .agents/scripts/instrument-metrics.cjs)" = 6c5f8a66564a3d3be2eac1a8927b6287d5078d45
+          test "$(git hash-object package-lock.json)" = 67a6201ff957e98fa4b210fab23ad9c3991c500e
+          node --test tests/metrics-rehearsal.test.mjs
+          npm ci --ignore-scripts --no-audit --no-fund
+      - name: Fetch GA4 and Search Console in a disposable directory
+        env:
+          GA_JSON: ${{ secrets.GA_SERVICE_ACCOUNT_JSON }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          dest="$RUNNER_TEMP/seo-rehearsal"
+          mkdir "$dest" "$dest/scripts" "$dest/ceo"
+          cp .agents/scripts/{fetch-metrics,instrument-metrics}.cjs "$dest/scripts/"
+          key=$(mktemp "$RUNNER_TEMP/google.XXXXXXXX")
+          trap 'rm -f -- "$key"' EXIT
+          printf '%s' "$GA_JSON" > "$key"
+          unset GA_JSON
+          date +%s > "$dest/start"
+          # No GitHub token, model, issue lookup, guitar brief or production state.
+          env -i PATH="$PATH" HOME="$HOME" NODE_PATH="$GITHUB_WORKSPACE/node_modules" \
+            GOOGLE_APPLICATION_CREDENTIALS="$key" GA4_PROPERTY_ID="$GA4_PROPERTY_ID" GSC_SITE="$GSC_SITE" \
+            node "$dest/scripts/fetch-metrics.cjs" >/dev/null 2>&1
+      - name: Validate freshness and compare both instruments without publishing data
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/seo-rehearsal"
+          trap 'rm -f -- "$dest/ceo/metrics.md"' EXIT
+          node .agents/scripts/verify-metrics-refresh.cjs "$dest"
+          git diff --exit-code --quiet HEAD -- .agents/ceo/metrics.md

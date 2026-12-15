@@ -30,17 +30,20 @@ function findPermissionBlocks(lines) {
   for (let i = 0; i < lines.length; i++) {
     const m = /^(\s*)permissions:\s*(.*)$/.exec(lines[i]);
     if (!m) continue;
-    const [, indent, inlineValue] = m;
-    if (inlineValue.trim()) {
+    const indent = m[1];
+    const inlineValue = m[2].replace(/(?:^|\s+)#.*$/, '').trim();
+    // An empty YAML mapping explicitly removes every GITHUB_TOKEN permission.
+    if (/^\{\s*\}$/.test(inlineValue)) continue;
+    if (inlineValue) {
       // Scalar form, e.g. `permissions: read-all`.
-      blocks.push({ line: i + 1, entries: [{ key: inlineValue.trim(), line: i + 1, scalar: true }] });
+      blocks.push({ line: i + 1, entries: [{ key: inlineValue, line: i + 1, scalar: true }] });
       continue;
     }
     const entries = [];
     for (let j = i + 1; j < lines.length; j++) {
       const entryMatch = /^(\s*)([\w-]+):/.exec(lines[j]);
       if (!entryMatch) {
-        if (lines[j].trim() === '') continue;
+        if (/^\s*(?:#|$)/.test(lines[j])) continue;
         break;
       }
       if (entryMatch[1].length <= indent.length) break;
@@ -89,4 +92,5 @@ function main() {
   console.log(`OK: ${files.length} workflow file(s), permissions blocks valid.`);
 }
 
-main();
+if (require.main === module) main();
+module.exports = { validateFile };

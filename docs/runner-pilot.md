@@ -5,7 +5,7 @@
 | Stage | What counts as complete | Status |
 |---|---|---|
 | Inventory | Identify scheduled work and recurring checks | Five workflows selected |
-| Offline rehearsal | Run the merger against fixture data in isolation | Passed all five cases |
+| Offline rehearsal | Run the merger against fixture data in isolation | Passed all seven cases |
 | Private staging | Test an isolated runner with a disposable private project | Passed, including a real merge of a test PR |
 | First production job | Read the production queue and confirm a single active merger | PR merger on Hopper |
 | Remaining jobs | Verify SEO, editorial approval, day and night implementation | GitHub-hosted |
@@ -39,6 +39,10 @@ Performance, routing and [generated reference checks](https://github.com/ricardo
 The manual [metrics rehearsal](https://github.com/ricardoparro/MetalDrummerGear/actions/workflows/metrics-rehearsal.yml) runs only on hosted main under the owner account. It checks the reviewed metrics scripts and dependency lock, fetches fresh GA4 and Search Console reports in a temporary directory, and validates the time window, instrument totals and both discovery lists. Review changes to the scripts or lock before updating the expected hashes.
 
 The final step logs a UTC time and comparison flags. `sameGA4` covers the site audience, `sameGSC` covers site search results and `sameInputs` covers the full instrument section. A change between requests is normal for rolling totals. A missing baseline limits the comparison. A missing or partial refresh fails the job. The rehearsal has no publishing step, recurring schedule, model access or connection to Hopper.
+
+## Synthetic report test
+
+The separate manual [synthetic workflow](https://github.com/ricardoparro/MetalDrummerGear/actions/workflows/metrics-fixture.yml) uses invented numbers for both instruments. It has no checkout, repository permissions or Google access. It archives only the sample for one day. The test checks that a reader can identify one specific hosted run, attempt and revision even when the shared metrics file changes. Never put real analytics, queries or credentials in this public artifact.
 
 ## Where to look
 

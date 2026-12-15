@@ -1,0 +1,51 @@
+name: Synthetic SEO report
+# Tests the transport separately from Google access. No checkout or collector.
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  sample:
+    if: >-
+      github.repository_id == '1146663723' && github.actor == 'ricardoparro' &&
+      github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Build a synthetic instrument report
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          node <<'NODE'
+          const { GITHUB_RUN_ID: id, GITHUB_RUN_ATTEMPT: attempt, GITHUB_SHA: sha, RUNNER_TEMP: dir } = process.env;
+          const now = Date.now();
+          const days = n => new Date(now - 86400000 * n).toISOString().slice(0, 10);
+          const stamp = new Date(now).toISOString().slice(0, 16).replace('T', ' ');
+          const report = [
+            'Synthetic MetalForge fixture ' + id + '/' + attempt + '/' + sha,
+            '*Synthetic data — last run ' + stamp + ' UTC*', '',
+            '## GA4 — Audience',
+            '| Active users | 11 |', '| Sessions | 12 |', '| Page views | 19 |', '',
+            '## Search Console — Search performance',
+            '| Impressions | 501 |', '| Clicks | 20 |', '',
+            '## Instrument performance',
+            days(9) + ' – ' + days(3) + ' vs previous seven days. Synthetic data.', '',
+            '| Homepage | 8 | 7 | 5 | 7 | 6 | 230 |',
+            '| Drum directory | 3 | 2 | 2 | 2 | 1 | 51 |',
+            '| Drummer profiles | 5 | 5 | 3 | 6 | 5 | 120 |',
+            '| Guitar | 3 | 1 | 2 | 5 | 4 | 100 |', '',
+            'Homepage selections • drums 3 • guitar 2', '',
+            '### Drummer profiles discovery', 'Synthetic data only.', '',
+            '### Guitar discovery', 'Synthetic data only.', '',
+          ].join('\n');
+          require('node:fs').writeFileSync(dir + '/sample.md', report, { flag: 'wx' });
+          NODE
+      - name: Archive only the synthetic report
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: sample-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/sample.md
+          retention-days: 1
+          if-no-files-found: error

@@ -84,6 +84,22 @@ const spotlightPreload = `
     <!-- LCP: Spotlight Image Preload (#752, #4470) -->
     <script>(function(){var r=['tomas-haake','danny-carey','dave-lombardo','lars-ulrich','mario-duplantier','gene-hoglan','joey-jordison','george-kollias','brann-dailor','chris-adler'],w=Math.floor((Date.now()-1704067200000)/604800000),d=r[w%10];var cw=window.matchMedia('(max-width:479px)').matches?100:140;var tw=cw*(window.devicePixelRatio||1);var sfx=tw<=100?'-100w':tw<=200?'-200w':tw<=400?'-400w':'';var base='/images/drummers/'+d;var l=document.createElement('link');l.rel='preload';l.href=base+sfx+'.webp';l.imageSrcset=base+'-100w.webp 100w, '+base+'-200w.webp 200w, '+base+'-400w.webp 400w, '+base+'.webp 800w';l.imageSizes='(max-width: 479px) 100px, 140px';l.as='image';l.type='image/webp';l.fetchPriority='high';document.head.appendChild(l);})();</script>`;
 
+// LCP Optimization — Issue #11724 (L4 perf: homepage regressed 73->60 after
+// the instrument-chooser relaunch, 2026-12-11/12, made the LCP element a
+// real <img> — forge-drums.webp / forge-guitar.webp, see instruments.cjs —
+// instead of the old static H1 text). Those images are only discovered once the
+// inline `instrumentHero` script below executes deep in <body> and sets
+// innerHTML — same-origin, same cost as any other JS-driven image, so the
+// preload scanner can't find them during speculative parsing. A <head>
+// preload (same technique as spotlightPreload above) starts the fetch as
+// soon as the HTML parser reaches <head>, well before the inline script
+// runs, which is what actually matters once real network RTT (not
+// localhost) is in the picture. Static, non-rotating images — no JS needed
+// to pick a variant, unlike spotlightPreload.
+const instrumentHeroPreload = `
+    <!-- LCP: Homepage instrument-entrance hero preload (#11724) -->
+    <script>if(location.pathname==='/'){['drums','guitar'].forEach(function(i){var l=document.createElement('link');l.rel='preload';l.as='image';l.href='/images/forge-'+i+'.webp';l.fetchPriority='high';document.head.appendChild(l)})}</script>`;
+
 // LCP Optimization (Issue #7148): /lists/:slug renders its real H1/intro only
 // after the SPA lazy-loads data/top10Lists.js in full (~830KB raw) — that
 // route-level chunk was the page's LCP-blocking resource on slow connections.
@@ -306,6 +322,13 @@ if (require.main === module) try {
   if (!html.includes('Spotlight Image Preload')) {
     html = html.replace('</head>', spotlightPreload + '\n  </head>');
     console.log('✅ Injected spotlight image preload (#752)');
+    injectedSomething = true;
+  }
+
+  // Inject homepage instrument-entrance hero preload (#11724)
+  if (!html.includes('instrument-entrance hero preload')) {
+    html = html.replace('</head>', instrumentHeroPreload + '\n  </head>');
+    console.log('✅ Injected homepage instrument-entrance hero preload (#11724)');
     injectedSomething = true;
   }
 

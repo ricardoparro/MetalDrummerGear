@@ -9,6 +9,25 @@ const { drummers } = await import('../api/drummers/index.js');
 const require = createRequire(import.meta.url);
 const { matchesRewriteSource } = require('../scripts/check-vercel-rewrites.cjs');
 const vercel = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url)));
+
+test('the general HTML cache policy cannot override mobile photos or hashed bundles', () => {
+  // These static paths only use the regex subset of the Vercel rules. For
+  // the same header the last matching entry determines the response.
+  const cache = path => vercel.headers
+    .filter(rule => new RegExp('^' + rule.source + '$').test(path))
+    .flatMap(rule => rule.headers).filter(h => h.key === 'Cache-Control').at(-1)?.value;
+  for (const name of ['drums','guitar']) {
+    for (const size of ['', '-480w', '-768w']) {
+      const value = cache('/images/forge-' + name + size + '.webp');
+      assert.match(value, /, max-age=3600,/);
+      assert.doesNotMatch(value, /immutable/);
+    }
+  }
+  assert.match(cache('/_expo/static/js/web/index-12345.js'), /max-age=31536000, immutable/);
+  for (const path of ['/', '/drummers', '/guitar', '/articles/sacrament-drum-setup']) {
+    assert.equal(cache(path), 'public, s-maxage=86400, stale-while-revalidate=604800');
+  }
+});
 const botRules = vercel.rewrites.filter(rule => rule.destination.includes('/api/meta/') && rule.has?.some(c => c.key === 'user-agent'));
 const agents = ['Googlebot', 'Google-InspectionTool', 'Bingbot', 'bingbot/2.0', 'GPTBot', 'ChatGPT-User',
   'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'Claude-Web', 'anthropic-ai', 'PerplexityBot',

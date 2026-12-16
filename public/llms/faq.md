@@ -99,7 +99,7 @@ Bill Ward plays Ludwig Standard / Club Date Series. The ex-Black Sabbath drummer
 Nick Augusto plays Pearl Reference Pure. The ex-Trivium drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian AAX Series (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/nick-augusto.md]
 
 ### What drums does Chris Turner use?
-Chris Turner plays Tama Starclassic Maple/Birch. The Oceans Ate Alaska drummer rounds out the kit with a Tama S.L.P. 14x5.5" G-Maple snare and Meinl Byzance Series (15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China) cymbals. [see /llms/drummers/chris-turner.md]
+Chris Turner plays DW (series not published). The Oceans Ate Alaska drummer rounds out the kit with Sabian (models not published; names the Holy China as his favourite) cymbals. [see /llms/drummers/chris-turner.md]
 
 ### What drums does Matt Greiner use?
 Matt Greiner plays Mapex Black Panther Design Lab. The August Burns Red drummer rounds out the kit with a Mapex Black Panther 14x5.5" Maple snare and Paiste Formula 602 (14" Hi-Hats, 16"/17"/18" Crashes, 22" Ride, 18" China, 10" Splash) cymbals. [see /llms/drummers/matt-greiner.md]

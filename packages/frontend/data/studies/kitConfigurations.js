@@ -33,9 +33,9 @@ export const KIT_CONFIGURATIONS = {
     "overall": {
       "doubleBass": 2,
       "twinSinglePedals": 2,
-      "doublePedal": 47,
+      "doublePedal": 46,
       "singlePedal": 1,
-      "unspecified": 20
+      "unspecified": 21
     },
     "bucketMinDrummers": 2,
     "byGenre": [

@@ -1,6 +1,6 @@
 # The Drum Endorsement Landscape in Metal
 
-> **Last updated:** 2026-11-19 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/drum-endorsement-landscape)
+> **Last updated:** 2026-12-16 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/drum-endorsement-landscape)
 
 ---
 
@@ -21,12 +21,12 @@ Vic Firth reaches more metal drummers than any other brand tracked by MetalForge
 | Rank | Brand | Drummers | % of 72 | Categories |
 | --- | --- | --- | --- | --- |
 | 1 | Vic Firth | 36 | 50% | Sticks |
-| 2 | Tama | 26 | 36.1% | Kits, Snares, Sticks, Pedals |
-| 3 | Sabian | 22 | 30.6% | Cymbals |
+| 2 | Tama | 25 | 34.7% | Kits, Snares, Sticks, Pedals |
+| 3 | Sabian | 23 | 31.9% | Cymbals |
 | 4 | Zildjian | 22 | 30.6% | Cymbals, Sticks |
 | 5 | Pearl | 21 | 29.2% | Kits, Snares, Pedals |
-| 6 | Promark | 19 | 26.4% | Sticks |
-| 7 | DW | 18 | 25% | Kits, Snares, Pedals |
+| 6 | DW | 19 | 26.4% | Kits, Snares, Pedals |
+| 7 | Promark | 19 | 26.4% | Sticks |
 | 8 | Paiste | 14 | 19.4% | Cymbals |
 
 ### Signature Drumsticks by Brand
@@ -82,4 +82,4 @@ Dataset: 72 documented drummers, snapshot dated 2026-07-25. Brand reach counts a
 
 ---
 
-*Last updated: 2026-11-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

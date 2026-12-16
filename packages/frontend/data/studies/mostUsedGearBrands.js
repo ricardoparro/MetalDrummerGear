@@ -27,9 +27,156 @@ export const MOST_USED_GEAR_BRANDS = {
       "label": "Drum Kits",
       "ranked": [
         {
+          "brand": "Pearl",
+          "count": 20,
+          "percent": 27.8,
+          "drummers": [
+            {
+              "id": 2,
+              "name": "Joey Jordison",
+              "slug": "joey-jordison",
+              "band": "Slipknot",
+              "configString": "Pearl Reference Series"
+            },
+            {
+              "id": 3,
+              "name": "Gene Hoglan",
+              "slug": "gene-hoglan",
+              "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
+              "configString": "Pearl Reference Pure"
+            },
+            {
+              "id": 6,
+              "name": "George Kollias",
+              "slug": "george-kollias",
+              "band": "Nile",
+              "configString": "Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware)"
+            },
+            {
+              "id": 8,
+              "name": "Ray Luzier",
+              "slug": "ray-luzier",
+              "band": "Korn",
+              "configString": "Pearl Reference Series"
+            },
+            {
+              "id": 18,
+              "name": "Matt Halpern",
+              "slug": "matt-halpern",
+              "band": "Periphery",
+              "configString": "Pearl Reference Series"
+            },
+            {
+              "id": 19,
+              "name": "Inferno",
+              "slug": "inferno",
+              "band": "Behemoth",
+              "configString": "Pearl Reference Series"
+            },
+            {
+              "id": 31,
+              "name": "Nick Augusto",
+              "slug": "nick-augusto",
+              "band": "ex-Trivium",
+              "configString": "Pearl Reference Pure"
+            },
+            {
+              "id": 36,
+              "name": "Ryan Van Poederooyen",
+              "slug": "ryan-van-poederooyen",
+              "band": "Devin Townsend Project",
+              "configString": "Pearl Reference Series"
+            },
+            {
+              "id": 49,
+              "name": "Richard Christy",
+              "slug": "richard-christy",
+              "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
+              "configString": "Pearl Masters Custom"
+            },
+            {
+              "id": 51,
+              "name": "Paul Mazurkiewicz",
+              "slug": "paul-mazurkiewicz",
+              "band": "Cannibal Corpse",
+              "configString": "Pearl Reference"
+            },
+            {
+              "id": 52,
+              "name": "Mike Mangini",
+              "slug": "mike-mangini",
+              "band": "Godsmack (2026-present); Dream Theater (2010-2023)",
+              "configString": "Pearl Reference Pure"
+            },
+            {
+              "id": 54,
+              "name": "Daniel Erlandsson",
+              "slug": "daniel-erlandsson",
+              "band": "Arch Enemy",
+              "configString": "Pearl Reference Pure"
+            },
+            {
+              "id": 55,
+              "name": "Jaska Raatikainen",
+              "slug": "jaska-raatikainen",
+              "band": "Children of Bodom",
+              "configString": "Pearl Masters Premium Maple"
+            },
+            {
+              "id": 58,
+              "name": "Jocke Wallgren",
+              "slug": "jocke-wallgren",
+              "band": "Amon Amarth",
+              "configString": "Pearl Reference Pure"
+            },
+            {
+              "id": 60,
+              "name": "Kevin Talley",
+              "slug": "kevin-talley",
+              "band": "Dying Fetus / Misery Index / Six Feet Under",
+              "configString": "Pearl Masters Custom / Reference Series"
+            },
+            {
+              "id": 63,
+              "name": "Paul Bostaph",
+              "slug": "paul-bostaph",
+              "band": "ex-Slayer / Testament",
+              "configString": "Pearl Masters Maple Complete (MCX)"
+            },
+            {
+              "id": 65,
+              "name": "Nick Menza",
+              "slug": "nick-menza",
+              "band": "Megadeth",
+              "configString": "Pearl Reference Custom"
+            },
+            {
+              "id": 68,
+              "name": "Jimmy DeGrasso",
+              "slug": "jimmy-degrasso",
+              "band": "Megadeth",
+              "configString": "Pearl"
+            },
+            {
+              "id": 71,
+              "name": "John Longstreth",
+              "slug": "john-longstreth",
+              "band": "Origin",
+              "configString": "Pearl (endorsement confirmed via his own Scorpion Percussion artist bio; specific kit model/shell sizes not independently documented — omitted rather than guessed)"
+            },
+            {
+              "id": 72,
+              "name": "Waltteri Väyrynen",
+              "slug": "waltteri-vayrynen",
+              "band": "Opeth",
+              "configString": "Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22\" kicks tuned slightly apart, acquired just before tracking \"The Last Will and Testament\" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed)"
+            }
+          ]
+        },
+        {
           "brand": "Tama",
-          "count": 21,
-          "percent": 29.2,
+          "count": 20,
+          "percent": 27.8,
           "drummers": [
             {
               "id": 1,
@@ -42,7 +189,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 4,
               "name": "Dave Lombardo",
               "slug": "dave-lombardo",
-              "band": "Slayer",
+              "band": "ex-Slayer / Dead Cross / Mr. Bungle",
               "configString": "Tama Starclassic Walnut/Birch"
             },
             {
@@ -116,13 +263,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "configString": "Tama Starclassic Maple"
             },
             {
-              "id": 40,
-              "name": "Chris Turner",
-              "slug": "chris-turner",
-              "band": "Oceans Ate Alaska",
-              "configString": "Tama Starclassic Maple/Birch"
-            },
-            {
               "id": 44,
               "name": "Derek Roddy",
               "slug": "derek-roddy",
@@ -181,149 +321,58 @@ export const MOST_USED_GEAR_BRANDS = {
           ]
         },
         {
-          "brand": "Pearl",
-          "count": 20,
-          "percent": 27.8,
+          "brand": "DW",
+          "count": 7,
+          "percent": 9.7,
           "drummers": [
             {
-              "id": 2,
-              "name": "Joey Jordison",
-              "slug": "joey-jordison",
-              "band": "Slipknot",
-              "configString": "Pearl Reference Series"
+              "id": 23,
+              "name": "Arin Ilejay",
+              "slug": "arin-ilejay",
+              "band": "ex-Avenged Sevenfold",
+              "configString": "DW Collector's Series"
             },
             {
-              "id": 3,
-              "name": "Gene Hoglan",
-              "slug": "gene-hoglan",
-              "band": "Death / Testament / Dethklok",
-              "configString": "Pearl Reference Pure"
+              "id": 24,
+              "name": "Navene Koperweis",
+              "slug": "navene-koperweis",
+              "band": "Entheos / ex-Animals as Leaders",
+              "configString": "DW Drums Performance Series"
             },
             {
-              "id": 6,
-              "name": "George Kollias",
-              "slug": "george-kollias",
-              "band": "Nile",
-              "configString": "Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware)"
+              "id": 40,
+              "name": "Chris Turner",
+              "slug": "chris-turner",
+              "band": "Oceans Ate Alaska",
+              "configString": "DW (series not published)"
             },
             {
-              "id": 8,
-              "name": "Ray Luzier",
-              "slug": "ray-luzier",
-              "band": "Korn",
-              "configString": "Pearl Reference Series"
+              "id": 53,
+              "name": "Matt Garstka",
+              "slug": "matt-garstka",
+              "band": "Animals as Leaders",
+              "configString": "DW Collector's Series"
             },
             {
-              "id": 18,
-              "name": "Matt Halpern",
-              "slug": "matt-halpern",
-              "band": "Periphery",
-              "configString": "Pearl Reference Series"
+              "id": 56,
+              "name": "Hannes Grossmann",
+              "slug": "hannes-grossmann",
+              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "configString": "DW Collectors Series"
             },
             {
-              "id": 19,
-              "name": "Inferno",
-              "slug": "inferno",
-              "band": "Behemoth",
-              "configString": "Pearl Reference Series"
+              "id": 62,
+              "name": "Martin Axenrot",
+              "slug": "martin-axenrot",
+              "band": "ex-Opeth / Bloodbath",
+              "configString": "DW (Drum Workshop) — custom, maple/gum shells"
             },
             {
-              "id": 31,
-              "name": "Nick Augusto",
-              "slug": "nick-augusto",
-              "band": "ex-Trivium",
-              "configString": "Pearl Reference Pure"
-            },
-            {
-              "id": 36,
-              "name": "Ryan Van Poederooyen",
-              "slug": "ryan-van-poederooyen",
-              "band": "Devin Townsend Project",
-              "configString": "Pearl Reference Series"
-            },
-            {
-              "id": 49,
-              "name": "Richard Christy",
-              "slug": "richard-christy",
-              "band": "Death / Iced Earth",
-              "configString": "Pearl Masters Custom"
-            },
-            {
-              "id": 51,
-              "name": "Paul Mazurkiewicz",
-              "slug": "paul-mazurkiewicz",
-              "band": "Cannibal Corpse",
-              "configString": "Pearl Reference"
-            },
-            {
-              "id": 52,
-              "name": "Mike Mangini",
-              "slug": "mike-mangini",
-              "band": "Godsmack (2026-present); Dream Theater (2010-2023)",
-              "configString": "Pearl Reference Pure"
-            },
-            {
-              "id": 54,
-              "name": "Daniel Erlandsson",
-              "slug": "daniel-erlandsson",
-              "band": "Arch Enemy",
-              "configString": "Pearl Reference Pure"
-            },
-            {
-              "id": 55,
-              "name": "Jaska Raatikainen",
-              "slug": "jaska-raatikainen",
-              "band": "Children of Bodom",
-              "configString": "Pearl Masters Premium Maple"
-            },
-            {
-              "id": 58,
-              "name": "Jocke Wallgren",
-              "slug": "jocke-wallgren",
-              "band": "Amon Amarth",
-              "configString": "Pearl Reference Pure"
-            },
-            {
-              "id": 60,
-              "name": "Kevin Talley",
-              "slug": "kevin-talley",
-              "band": "Dying Fetus / Misery Index / Six Feet Under",
-              "configString": "Pearl Masters Custom / Reference Series"
-            },
-            {
-              "id": 63,
-              "name": "Paul Bostaph",
-              "slug": "paul-bostaph",
-              "band": "Slayer",
-              "configString": "Pearl Masters Maple Complete (MCX)"
-            },
-            {
-              "id": 65,
-              "name": "Nick Menza",
-              "slug": "nick-menza",
-              "band": "Megadeth",
-              "configString": "Pearl Reference Custom"
-            },
-            {
-              "id": 68,
-              "name": "Jimmy DeGrasso",
-              "slug": "jimmy-degrasso",
-              "band": "Megadeth",
-              "configString": "Pearl"
-            },
-            {
-              "id": 71,
-              "name": "John Longstreth",
-              "slug": "john-longstreth",
-              "band": "Origin",
-              "configString": "Pearl (endorsement confirmed via his own Scorpion Percussion artist bio; specific kit model/shell sizes not independently documented — omitted rather than guessed)"
-            },
-            {
-              "id": 72,
-              "name": "Waltteri Väyrynen",
-              "slug": "waltteri-vayrynen",
-              "band": "Opeth",
-              "configString": "Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed)"
+              "id": 64,
+              "name": "Sean Reinert",
+              "slug": "sean-reinert",
+              "band": "Death / Cynic",
+              "configString": "DW Collector's Series"
             }
           ]
         },
@@ -384,55 +433,6 @@ export const MOST_USED_GEAR_BRANDS = {
           ]
         },
         {
-          "brand": "DW",
-          "count": 6,
-          "percent": 8.3,
-          "drummers": [
-            {
-              "id": 23,
-              "name": "Arin Ilejay",
-              "slug": "arin-ilejay",
-              "band": "ex-Avenged Sevenfold",
-              "configString": "DW Collector's Series"
-            },
-            {
-              "id": 24,
-              "name": "Navene Koperweis",
-              "slug": "navene-koperweis",
-              "band": "Entheos / ex-Animals as Leaders",
-              "configString": "DW Drums Performance Series"
-            },
-            {
-              "id": 53,
-              "name": "Matt Garstka",
-              "slug": "matt-garstka",
-              "band": "Animals as Leaders",
-              "configString": "DW Collector's Series"
-            },
-            {
-              "id": 56,
-              "name": "Hannes Grossmann",
-              "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
-              "configString": "DW Collectors Series"
-            },
-            {
-              "id": 62,
-              "name": "Martin Axenrot",
-              "slug": "martin-axenrot",
-              "band": "Opeth",
-              "configString": "DW (Drum Workshop) — custom, maple/gum shells"
-            },
-            {
-              "id": 64,
-              "name": "Sean Reinert",
-              "slug": "sean-reinert",
-              "band": "Death / Cynic",
-              "configString": "DW Collector's Series"
-            }
-          ]
-        },
-        {
           "brand": "ddrum",
           "count": 4,
           "percent": 5.6,
@@ -448,7 +448,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 21,
               "name": "Pete Sandoval",
               "slug": "pete-sandoval",
-              "band": "Morbid Angel",
+              "band": "Terrorizer (ex-Morbid Angel)",
               "configString": "ddrum (specific series unconfirmed)"
             },
             {
@@ -476,7 +476,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 17,
               "name": "Chris Adler",
               "slug": "chris-adler",
-              "band": "Lamb of God",
+              "band": "ex-Lamb of God / Firstborne",
               "configString": "Mapex Saturn in Satin Black Maple Burl"
             },
             {
@@ -490,7 +490,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "Shadows Fall / Overkill / Category 7",
+              "band": "ex-Shadows Fall / Overkill / Category 7",
               "configString": "Mapex Saturn V"
             },
             {
@@ -518,14 +518,14 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 30,
               "name": "Bill Ward",
               "slug": "bill-ward",
-              "band": "Black Sabbath",
+              "band": "ex-Black Sabbath",
               "configString": "Ludwig Standard / Club Date Series"
             },
             {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "Ludwig Classic Maple"
             }
           ]
@@ -599,7 +599,7 @@ export const MOST_USED_GEAR_BRANDS = {
         {
           "slug": "nicko-mcbrain",
           "name": "Nicko McBrain",
-          "raw": "British Drum Co."
+          "raw": "British Drum Co. Icarus (2023 tour)"
         },
         {
           "slug": "isaac-lamb",
@@ -613,8 +613,8 @@ export const MOST_USED_GEAR_BRANDS = {
       "ranked": [
         {
           "brand": "Tama",
-          "count": 20,
-          "percent": 27.8,
+          "count": 19,
+          "percent": 26.4,
           "drummers": [
             {
               "id": 1,
@@ -627,7 +627,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 4,
               "name": "Dave Lombardo",
               "slug": "dave-lombardo",
-              "band": "Slayer",
+              "band": "ex-Slayer / Dead Cross / Mr. Bungle",
               "configString": "Tama S.L.P. 14x6.5\""
             },
             {
@@ -692,13 +692,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "slug": "ben-koller",
               "band": "Converge / Mutoid Man / Killer Be Killed",
               "configString": "Tama S.L.P. 14x6\" Brass"
-            },
-            {
-              "id": 40,
-              "name": "Chris Turner",
-              "slug": "chris-turner",
-              "band": "Oceans Ate Alaska",
-              "configString": "Tama S.L.P. 14x5.5\" G-Maple"
             },
             {
               "id": 44,
@@ -774,7 +767,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 3,
               "name": "Gene Hoglan",
               "slug": "gene-hoglan",
-              "band": "Death / Testament / Dethklok",
+              "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
               "configString": "Pearl (specific model not independently verified)"
             },
             {
@@ -823,7 +816,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 49,
               "name": "Richard Christy",
               "slug": "richard-christy",
-              "band": "Death / Iced Earth",
+              "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
               "configString": "Pearl Masters Custom 14x6.5\" Maple"
             },
             {
@@ -865,7 +858,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 63,
               "name": "Paul Bostaph",
               "slug": "paul-bostaph",
-              "band": "Slayer",
+              "band": "ex-Slayer / Testament",
               "configString": "Pearl Masters Steel 14x6.5\""
             },
             {
@@ -881,62 +874,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "slug": "jimmy-degrasso",
               "band": "Megadeth",
               "configString": "Pearl JD1455 Jimmy DeGrasso Signature 14x5.5\" Hammered Brass"
-            }
-          ]
-        },
-        {
-          "brand": "Sonor",
-          "count": 7,
-          "percent": 9.7,
-          "drummers": [
-            {
-              "id": 5,
-              "name": "Tomas Haake",
-              "slug": "tomas-haake",
-              "band": "Meshuggah",
-              "configString": "Sonor Tomas Haake Signature 14x6.5\" & Artist Series Bronze"
-            },
-            {
-              "id": 14,
-              "name": "Danny Carey",
-              "slug": "danny-carey",
-              "band": "Tool",
-              "configString": "Sonor Danny Carey Signature 14x8\" Bronze"
-            },
-            {
-              "id": 20,
-              "name": "Hellhammer",
-              "slug": "hellhammer",
-              "band": "Mayhem",
-              "configString": "Sonor SQ2 14x5.5\" Maple"
-            },
-            {
-              "id": 28,
-              "name": "Morgan Ågren",
-              "slug": "morgan-agren",
-              "band": "Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects",
-              "configString": "Sonor SQ2 Beech 14x5.5\" Maple"
-            },
-            {
-              "id": 41,
-              "name": "Nicko McBrain",
-              "slug": "nicko-mcbrain",
-              "band": "Iron Maiden",
-              "configString": "Sonor Nicko McBrain Signature 14x6.5\""
-            },
-            {
-              "id": 43,
-              "name": "Mikkey Dee",
-              "slug": "mikkey-dee",
-              "band": "Scorpions / Motörhead",
-              "configString": "Sonor Mikkey Dee Signature 14x7.25\" Birch"
-            },
-            {
-              "id": 47,
-              "name": "Gavin Harrison",
-              "slug": "gavin-harrison",
-              "band": "Porcupine Tree / King Crimson",
-              "configString": "Sonor Gavin Harrison Signature 12x5\" & 14x5.25\""
             }
           ]
         },
@@ -977,7 +914,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 62,
               "name": "Martin Axenrot",
               "slug": "martin-axenrot",
-              "band": "Opeth",
+              "band": "ex-Opeth / Bloodbath",
               "configString": "DW custom (specific model unverified)"
             },
             {
@@ -986,6 +923,55 @@ export const MOST_USED_GEAR_BRANDS = {
               "slug": "sean-reinert",
               "band": "Death / Cynic",
               "configString": "DW Collector's Series Maple Shell"
+            }
+          ]
+        },
+        {
+          "brand": "Sonor",
+          "count": 6,
+          "percent": 8.3,
+          "drummers": [
+            {
+              "id": 5,
+              "name": "Tomas Haake",
+              "slug": "tomas-haake",
+              "band": "Meshuggah",
+              "configString": "Sonor Tomas Haake Signature 14x6.5\" & Artist Series Bronze"
+            },
+            {
+              "id": 14,
+              "name": "Danny Carey",
+              "slug": "danny-carey",
+              "band": "Tool",
+              "configString": "Sonor Danny Carey Signature 14x8\" Bronze"
+            },
+            {
+              "id": 20,
+              "name": "Hellhammer",
+              "slug": "hellhammer",
+              "band": "Mayhem",
+              "configString": "Sonor SQ2 14x5.5\" Maple"
+            },
+            {
+              "id": 28,
+              "name": "Morgan Ågren",
+              "slug": "morgan-agren",
+              "band": "Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects",
+              "configString": "Sonor SQ2 Beech 14x5.5\" Maple"
+            },
+            {
+              "id": 43,
+              "name": "Mikkey Dee",
+              "slug": "mikkey-dee",
+              "band": "Scorpions / Motörhead",
+              "configString": "Sonor Mikkey Dee Signature 14x7.25\" Birch"
+            },
+            {
+              "id": 47,
+              "name": "Gavin Harrison",
+              "slug": "gavin-harrison",
+              "band": "Porcupine Tree / King Crimson",
+              "configString": "Sonor Gavin Harrison Signature 12x5\" & 14x5.25\""
             }
           ]
         },
@@ -1005,7 +991,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 21,
               "name": "Pete Sandoval",
               "slug": "pete-sandoval",
-              "band": "Morbid Angel",
+              "band": "Terrorizer (ex-Morbid Angel)",
               "configString": "ddrum (specific model unconfirmed)"
             },
             {
@@ -1033,7 +1019,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 17,
               "name": "Chris Adler",
               "slug": "chris-adler",
-              "band": "Lamb of God",
+              "band": "ex-Lamb of God / Firstborne",
               "configString": "Mapex Chris Adler Signature 14x5.5\" Walnut/Maple"
             },
             {
@@ -1047,7 +1033,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "Shadows Fall / Overkill / Category 7",
+              "band": "ex-Shadows Fall / Overkill / Category 7",
               "configString": "Mapex Black Panther 14x6.5\" Brass"
             }
           ]
@@ -1068,7 +1054,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 30,
               "name": "Bill Ward",
               "slug": "bill-ward",
-              "band": "Black Sabbath",
+              "band": "ex-Black Sabbath",
               "configString": "Ludwig Supraphonic 14x6.5\" LM402"
             }
           ]
@@ -1137,12 +1123,22 @@ export const MOST_USED_GEAR_BRANDS = {
           ]
         }
       ],
-      "skippedCount": 8,
+      "skippedCount": 10,
       "skipped": [
+        {
+          "slug": "chris-turner",
+          "name": "Chris Turner",
+          "raw": ""
+        },
         {
           "slug": "flo-mounier",
           "name": "Flo Mounier",
           "raw": ""
+        },
+        {
+          "slug": "nicko-mcbrain",
+          "name": "Nicko McBrain",
+          "raw": "British Drum Co. Talisman"
         },
         {
           "slug": "aquiles-priester",
@@ -1177,7 +1173,7 @@ export const MOST_USED_GEAR_BRANDS = {
         {
           "slug": "waltteri-vayrynen",
           "name": "Waltteri Väyrynen",
-          "raw": ""
+          "raw": "Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit)"
         }
       ]
     },
@@ -1186,14 +1182,14 @@ export const MOST_USED_GEAR_BRANDS = {
       "ranked": [
         {
           "brand": "Sabian",
-          "count": 22,
-          "percent": 30.6,
+          "count": 23,
+          "percent": 31.9,
           "drummers": [
             {
               "id": 3,
               "name": "Gene Hoglan",
               "slug": "gene-hoglan",
-              "band": "Death / Testament / Dethklok",
+              "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
               "configString": "Sabian AAX Series (15\" Hi-Hats, 18\" & 20\" Crashes, 22\" Ride, 20\" China)"
             },
             {
@@ -1260,10 +1256,17 @@ export const MOST_USED_GEAR_BRANDS = {
               "configString": "Sabian HHX & AAX Series (14\" HHX Evolution Hi-Hats, 18\" & 20\" HHX Evolution Crashes, 21\" HHX Raw Bell Dry Ride, 19\" AAXtreme China)"
             },
             {
+              "id": 40,
+              "name": "Chris Turner",
+              "slug": "chris-turner",
+              "band": "Oceans Ate Alaska",
+              "configString": "Sabian (models not published; names the Holy China as his favourite)"
+            },
+            {
               "id": 49,
               "name": "Richard Christy",
               "slug": "richard-christy",
-              "band": "Death / Iced Earth",
+              "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
               "configString": "Sabian AA/AAX Series (14\" AAX Stage Hi-Hats, 18\" & 19\" AAX X-Plosion Crashes, 18\" AAX Chinese)"
             },
             {
@@ -1298,14 +1301,14 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 62,
               "name": "Martin Axenrot",
               "slug": "martin-axenrot",
-              "band": "Opeth",
+              "band": "ex-Opeth / Bloodbath",
               "configString": "SABIAN HHX / AAX Series (HHX Groove Hats, HHX Evolution O-Zone Crash, HHX Legacy Ride, HHX Chinese, AAX Splash)"
             },
             {
               "id": 63,
               "name": "Paul Bostaph",
               "slug": "paul-bostaph",
-              "band": "Slayer",
+              "band": "ex-Slayer / Testament",
               "configString": "Sabian AAX Series (14\" AAX Stage Hi-Hats, 17\" & 19\" AAX X-Plosion Crashes, 21\" AAX Stage Ride, 18\" AAXtreme China)"
             },
             {
@@ -1326,7 +1329,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "Sabian AAX / Zildjian A Series (14\" Hi-Hats, 16\" & 18\" Crash, 20\" Ride, 18\" China)"
             },
             {
@@ -1424,7 +1427,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 30,
               "name": "Bill Ward",
               "slug": "bill-ward",
-              "band": "Black Sabbath",
+              "band": "ex-Black Sabbath",
               "configString": "Zildjian Avedis Series"
             },
             {
@@ -1438,7 +1441,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "Shadows Fall / Overkill / Category 7",
+              "band": "ex-Shadows Fall / Overkill / Category 7",
               "configString": "Zildjian K & A Custom Series (14\" K Hi-Hats, 18\" & 19\" A Custom Crashes, 21\" K Custom Ride, 18\" K China)"
             },
             {
@@ -1501,7 +1504,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "Sabian AAX / Zildjian A Series (14\" Hi-Hats, 16\" & 18\" Crash, 20\" Ride, 18\" China)"
             }
           ]
@@ -1522,7 +1525,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 4,
               "name": "Dave Lombardo",
               "slug": "dave-lombardo",
-              "band": "Slayer",
+              "band": "ex-Slayer / Dead Cross / Mr. Bungle",
               "configString": "Paiste RUDE & 2002 Series (15\" Sound Edge Hi-Hats, 18\" & 19\" Crashes, 22\" Reign Power Ride, 18\" China)"
             },
             {
@@ -1579,7 +1582,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Nicko McBrain",
               "slug": "nicko-mcbrain",
               "band": "Iron Maiden",
-              "configString": "Paiste 2002 & Signature Series (14\" Sound Edge Hi-Hats, 16\" & 18\" Power Crashes, 22\" Power Ride, 20\" China)"
+              "configString": "Paiste Signature, RUDE and 602 with 22″ Powerslave ride"
             },
             {
               "id": 42,
@@ -1613,8 +1616,8 @@ export const MOST_USED_GEAR_BRANDS = {
         },
         {
           "brand": "Meinl",
-          "count": 12,
-          "percent": 16.7,
+          "count": 11,
+          "percent": 15.3,
           "drummers": [
             {
               "id": 16,
@@ -1627,7 +1630,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 17,
               "name": "Chris Adler",
               "slug": "chris-adler",
-              "band": "Lamb of God",
+              "band": "ex-Lamb of God / Firstborne",
               "configString": "Meinl Byzance Series (14\" Dark Hi-Hats, 18\" & 19\" Dark Crashes, 21\" Transition Ride, 18\" Extra Dry China)"
             },
             {
@@ -1643,13 +1646,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "slug": "navene-koperweis",
               "band": "Entheos / ex-Animals as Leaders",
               "configString": "Meinl Byzance Series (15\" Dual Hi-Hats, 18\" & 19\" Extra Dry Medium Crashes, 21\" Transition Ride, 18\" Extra Dry China, 10\" Splash)"
-            },
-            {
-              "id": 40,
-              "name": "Chris Turner",
-              "slug": "chris-turner",
-              "band": "Oceans Ate Alaska",
-              "configString": "Meinl Byzance Series (15\" Dual Hi-Hats, 18\" & 20\" Extra Dry Medium Crashes, 22\" Dual Ride, 18\" Extra Dry China)"
             },
             {
               "id": 44,
@@ -1875,14 +1871,14 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Chris Turner",
               "slug": "chris-turner",
               "band": "Oceans Ate Alaska",
-              "configString": "Vic Firth American Classic 5A"
+              "configString": "Vic Firth (model not published)"
             },
             {
               "id": 41,
               "name": "Nicko McBrain",
               "slug": "nicko-mcbrain",
               "band": "Iron Maiden",
-              "configString": "Vic Firth Nicko McBrain Signature"
+              "configString": "Vic Firth Nicko McBrain Boomer"
             },
             {
               "id": 42,
@@ -1909,7 +1905,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 49,
               "name": "Richard Christy",
               "slug": "richard-christy",
-              "band": "Death / Iced Earth",
+              "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
               "configString": "Vic Firth American Classic 5A"
             },
             {
@@ -2000,14 +1996,14 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 3,
               "name": "Gene Hoglan",
               "slug": "gene-hoglan",
-              "band": "Death / Testament / Dethklok",
+              "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
               "configString": "Promark Classic Forward 2B"
             },
             {
               "id": 4,
               "name": "Dave Lombardo",
               "slug": "dave-lombardo",
-              "band": "Slayer",
+              "band": "ex-Slayer / Dead Cross / Mr. Bungle",
               "configString": "Promark Dave Lombardo Signature 2Bx"
             },
             {
@@ -2028,7 +2024,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 17,
               "name": "Chris Adler",
               "slug": "chris-adler",
-              "band": "Lamb of God",
+              "band": "ex-Lamb of God / Firstborne",
               "configString": "Promark TX5AXW Chris Adler Signature"
             },
             {
@@ -2042,7 +2038,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 21,
               "name": "Pete Sandoval",
               "slug": "pete-sandoval",
-              "band": "Morbid Angel",
+              "band": "Terrorizer (ex-Morbid Angel)",
               "configString": "Pro-Mark (historical endorsement — current sticks unverified)"
             },
             {
@@ -2063,7 +2059,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 30,
               "name": "Bill Ward",
               "slug": "bill-ward",
-              "band": "Black Sabbath",
+              "band": "ex-Black Sabbath",
               "configString": "Pro-Mark Standard 5A/5B equivalent"
             },
             {
@@ -2077,7 +2073,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "Shadows Fall / Overkill / Category 7",
+              "band": "ex-Shadows Fall / Overkill / Category 7",
               "configString": "Promark Jason Bittner Signature 5BX"
             },
             {
@@ -2105,14 +2101,14 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 62,
               "name": "Martin Axenrot",
               "slug": "martin-axenrot",
-              "band": "Opeth",
+              "band": "ex-Opeth / Bloodbath",
               "configString": "Pro-Mark"
             },
             {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "Promark / Vater 5B"
             },
             {
@@ -2161,7 +2157,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 63,
               "name": "Paul Bostaph",
               "slug": "paul-bostaph",
-              "band": "Slayer",
+              "band": "ex-Slayer / Testament",
               "configString": "Vater Power 5B"
             },
             {
@@ -2175,7 +2171,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "Promark / Vater 5B"
             }
           ]
@@ -2287,8 +2283,8 @@ export const MOST_USED_GEAR_BRANDS = {
       "ranked": [
         {
           "brand": "Tama",
-          "count": 22,
-          "percent": 30.6,
+          "count": 21,
+          "percent": 29.2,
           "drummers": [
             {
               "id": 1,
@@ -2301,7 +2297,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 4,
               "name": "Dave Lombardo",
               "slug": "dave-lombardo",
-              "band": "Slayer",
+              "band": "ex-Slayer / Dead Cross / Mr. Bungle",
               "configString": "Tama Iron Cobra 900 Double Pedal"
             },
             {
@@ -2375,13 +2371,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "configString": "Tama Speed Cobra 910 Twin Pedal"
             },
             {
-              "id": 40,
-              "name": "Chris Turner",
-              "slug": "chris-turner",
-              "band": "Oceans Ate Alaska",
-              "configString": "Tama Speed Cobra 910 Double Pedal"
-            },
-            {
               "id": 44,
               "name": "Derek Roddy",
               "slug": "derek-roddy",
@@ -2434,7 +2423,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "DW 9000 or Tama Iron Cobra Double Pedal"
             },
             {
@@ -2519,7 +2508,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Nicko McBrain",
               "slug": "nicko-mcbrain",
               "band": "Iron Maiden",
-              "configString": "DW 5000 Series Single Pedal"
+              "configString": "DW 9000 single pedal and two-leg hi-hat stand"
             },
             {
               "id": 42,
@@ -2560,7 +2549,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 67,
               "name": "Jon Dette",
               "slug": "jon-dette",
-              "band": "Slayer",
+              "band": "ex-Slayer",
               "configString": "DW 9000 or Tama Iron Cobra Double Pedal"
             }
           ]
@@ -2581,7 +2570,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 3,
               "name": "Gene Hoglan",
               "slug": "gene-hoglan",
-              "band": "Death / Testament / Dethklok",
+              "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
               "configString": "Pearl Demon Drive Double Pedal"
             },
             {
@@ -2658,7 +2647,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 63,
               "name": "Paul Bostaph",
               "slug": "paul-bostaph",
-              "band": "Slayer",
+              "band": "ex-Slayer / Testament",
               "configString": "Pearl Eliminator Double Pedal"
             }
           ]
@@ -2693,7 +2682,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 49,
               "name": "Richard Christy",
               "slug": "richard-christy",
-              "band": "Death / Iced Earth",
+              "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
               "configString": "Axis A Longboard Double Pedal"
             }
           ]
@@ -2763,7 +2752,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 21,
               "name": "Pete Sandoval",
               "slug": "pete-sandoval",
-              "band": "Morbid Angel",
+              "band": "Terrorizer (ex-Morbid Angel)",
               "configString": "ddrum (specific pedal/hardware model unconfirmed)"
             }
           ]
@@ -2777,7 +2766,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 17,
               "name": "Chris Adler",
               "slug": "chris-adler",
-              "band": "Lamb of God",
+              "band": "ex-Lamb of God / Firstborne",
               "configString": "Trick Pro V Double Pedal"
             },
             {
@@ -2798,7 +2787,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 30,
               "name": "Bill Ward",
               "slug": "bill-ward",
-              "band": "Black Sabbath",
+              "band": "ex-Black Sabbath",
               "configString": "Ludwig Speed King Pedal"
             }
           ]
@@ -2812,7 +2801,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "Shadows Fall / Overkill / Category 7",
+              "band": "ex-Shadows Fall / Overkill / Category 7",
               "configString": "Mapex Falcon Double Pedal"
             }
           ]

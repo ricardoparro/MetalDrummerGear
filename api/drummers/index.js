@@ -2008,32 +2008,35 @@ const drummers = [
     genre: 'Progressive Metalcore',
     country: 'UK',
     image: '/images/drummers/chris-turner.webp',
-    bio: 'Chris Turner is a British drummer and founding member of the progressive metalcore band Oceans Ate Alaska, formed in 2010 in Birmingham. Known for his exceptionally technical and polyrhythmic drumming style, Turner has been praised for pushing the boundaries of modern metalcore drumming. His playing incorporates complex time signatures, intricate blast beats, and fusion-influenced patterns that have earned him recognition as one of the most innovative drummers in contemporary metal. Oceans Ate Alaska\'s unique blend of metalcore with Japanese musical influences, particularly on their album "Hikari" (2017), showcases Turner\'s versatility and creativity. He has cited drummers like Matt Halpern and Matt Garstka as influences.',
-    kitOverview: 'Chris Turner plays a Tama Starclassic Maple/Birch drum kit, the setup behind Oceans Ate Alaska\'s technical, polyrhythmic progressive metalcore on albums like "Hikari" (2017). At the center of the Chris Turner drum kit is a Tama S.L.P. 14x5.5" G-Maple snare, chosen for a fast, articulate attack that keeps pace with his complex time signatures and blast-beat-driven fills. A Tama Speed Cobra 910 Double Pedal delivers the quick, controlled double bass response his polyrhythmic patterns demand, mounted alongside a Tama 1st Chair Throne.\n\nMeinl Byzance Series cymbals define the Chris Turner drum set\'s tone: 15" Dual Hi-Hats for nuanced articulation across shifting time signatures, 18" and 20" Extra Dry Medium Crashes for controlled dynamic accents, a 22" Dual Ride for rhythmic clarity through dense arrangements, and an 18" Extra Dry China for sharp punctuation. Vic Firth American Classic 5A sticks and Evans drumheads round out the rig. This gear configuration is verified via Meinl\'s official artist roster and Turner\'s own channel.',
+    bio: 'Chris Turner is a British drummer and founding member of the progressive metalcore band Oceans Ate Alaska, formed in 2010 in Birmingham. Known for his exceptionally technical and polyrhythmic drumming style, Turner has been praised for pushing the boundaries of modern metalcore drumming. His playing incorporates complex time signatures, intricate blast beats, and fusion-influenced patterns that have earned him recognition as one of the most innovative drummers in contemporary metal. Oceans Ate Alaska\'s unique blend of metalcore with Japanese musical influences, particularly on their album "Hikari" (2017), showcases Turner\'s versatility and creativity. In his Sabian artist profile he names Chris Coleman and Jojo Mayer as his biggest influences.',
+    kitOverview: 'Chris Turner is listed as an artist by DW Drums, Sabian cymbals, Remo drumheads and Vic Firth sticks. Sabian\'s artist profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals", and gives his favourite Sabian cymbals as "any Holy China". Remo\'s profile for him lists Powerstroke P3 (clear and coated), Emperor Clear, Ambassador Clear and Ambassador Hazy Snare Side heads. The manufacturers do not publish his exact kit series, snare, pedal or cymbal sizes, so MetalForge does not list them.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Oceans_Ate_Alaska',
       'https://www.instagram.com/christurnerdrums/',
       'https://www.youtube.com/@ChrisTurnerDrums'
     ],
     gear: {
-      drums: 'Tama Starclassic Maple/Birch',
-      snare: 'Tama S.L.P. 14x5.5" G-Maple',
-      cymbals: 'Meinl Byzance Series (15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China)',
-      hardware: 'Tama Speed Cobra 910 Double Pedal, Tama 1st Chair Throne',
-      sticks: 'Vic Firth American Classic 5A',
-      heads: 'Evans',
+      drums: 'DW (series not published)',
+      cymbals: 'Sabian (models not published; names the Holy China as his favourite)',
+      sticks: 'Vic Firth (model not published)',
+      heads: 'Remo — Powerstroke P3 Clear/Coated, Emperor Clear, Ambassador Clear, Ambassador Hazy Snare Side',
       verified: true,
-      verifiedAt: '2026-02-03',
-      sources: ['https://meinlcymbals.com/en/artists', 'https://www.youtube.com/@ChrisTurnerDrums']
+      verifiedAt: '2026-12-16',
+      sources: [
+        'https://sabian.com/artist/chris-turner/',
+        'https://www.dwdrums.com/artists/chris-turner/',
+        'https://remo.com/profile/chris-turner',
+        'https://vicfirth.com/blogs/artist/chris-turner-vf'
+      ]
     },
     photos: [
       '/images/drummers/chris-turner.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/d/dc/Oceans_Ate_Alaska_With_Full_Force_2018_10.jpg
     ],
     endorsements: [
-      { name: 'Tama Drums', url: 'https://www.tama.com' },
-      { name: 'Meinl Cymbals', url: 'https://meinlcymbals.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
-      { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' }
+      { name: 'DW Drums', url: 'https://www.dwdrums.com/artists/chris-turner/' },
+      { name: 'Sabian Cymbals', url: 'https://sabian.com/artist/chris-turner/' },
+      { name: 'Vic Firth Sticks', url: 'https://vicfirth.com/blogs/artist/chris-turner-vf' },
+      { name: 'Remo Drumheads', url: 'https://remo.com/profile/chris-turner' }
     ],
     videos: [
       { title: 'Hansha - Drum Playthrough', youtubeId: 'CwDimmMy69c', year: 2022 },

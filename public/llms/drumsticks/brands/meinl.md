@@ -36,8 +36,8 @@ A: Heavy series (SB108 / SB110). Full descriptions are in the Notable Lines sect
 
 ## Study Rankings
 
-- [Meinl ranks #4 in cymbals usage in our brand-usage study (16.7% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
-- [Meinl ranks #9 for overall brand reach in our endorsement-landscape study (16.7% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
+- [Meinl ranks #4 in cymbals usage in our brand-usage study (15.3% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
+- [Meinl ranks #9 for overall brand reach in our endorsement-landscape study (15.3% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
 
 ## Other Drumstick Brands We Cover
 
@@ -62,4 +62,4 @@ MetalForge tracks 10 drumstick brands relevant to metal drummers. Besides Meinl 
 
 ---
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

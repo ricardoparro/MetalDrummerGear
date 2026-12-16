@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/joey-jordison"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-16"
 ---
 
 # Joey Jordison — Drum Kit & Gear Setup
@@ -221,6 +221,10 @@ Joey Jordison plays a Pearl Demon Drive double pedal (direct-drive).
 
 Full breakdown: [Joey Jordison's pedal setup](https://metalforge.io/pedals/setups/joey-jordison).
 
+## Study Rankings
+
+- Counted in our most-used gear brands study. [Most-Used Drum & Cymbal Brands in Metal](https://metalforge.io/studies/most-used-gear-brands-metal)
+
 ## Gear Evolution
 
 Full album-by-album gear evolution: [Joey Jordison's gear evolution timeline](https://metalforge.io/llms/evolution/joey-jordison.md).
@@ -246,4 +250,4 @@ Dated brand-endorsement timeline: [Joey Jordison's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

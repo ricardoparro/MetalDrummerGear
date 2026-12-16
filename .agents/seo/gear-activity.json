@@ -75,5 +75,12 @@
     "slot": "daily",
     "slug": "hellhammer",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-16",
+    "lane": "drums",
+    "slot": "late",
+    "slug": "arin-ilejay",
+    "result": "proposed"
   }
 ]

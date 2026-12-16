@@ -24,5 +24,10 @@
     "date": "2026-12-16",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11755"
+  },
+  "arin-ilejay": {
+    "date": "2026-12-16",
+    "slot": "late",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11762"
   }
 }

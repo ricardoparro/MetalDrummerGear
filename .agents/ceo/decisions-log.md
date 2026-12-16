@@ -594,3 +594,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - Next: confirm the four merges; promote #11745 after #11744 lands; file the next Chris Turner downstream module only after that; new weekly perf at the next metrics refresh.
 
 ---
+
+## 2026-12-16 18:15 — Promoted #11763, #11762, #11756, #11745; parked #11757 (backlog 0 → 4)
+- #11763 [Rig review/kirk-hammett] → ai-fix: Guitar World 2023-05-12 read (Fidelman). Cabinets confirmed: older Marshalls with 25/30-watt Celestions (stated generally, not as rhythm cabs); 75-watt Celestions plus a Mesa "Black Shadow" cab for solos. Eminence is his guess, so it stays out. Randall note reworded: added for clear midrange, no role assigned.
+- #11762 [Drum review/arin-ilejay] → ai-fix with edits: the band site blocks fetches, so I read the Wayback capture (post dated 2014-09-29, Mayhem Festival 2014). List matches item for item. It is the site's text, not his quote; the video was not loaded. Cite the archived URL. Scoped to Mayhem 2014, no backdating; the Modern Drummer 2016 leads (TRX, Promark, Vic Firth note) are out of scope and unverified.
+- #11756 Gavin Harrison root record → ai-fix: Zildjian page (8 lines, no Special Dry, undated) and Beatit 2018-07-11 first-person transcript both read. Pedal/hardware/heads keep the "2018 King Crimson tour kit" qualifier. The 2018 ride name differs from Zildjian's page; root follows the page. Primary-source correction, no founder hold (same basis as #11744).
+- #11757 Harrison cymbal-setup page: approved, parked until #11756 merges; omit `series` where the page prints none.
+- #11745 Chris Turner extendedBios → ai-fix now that #11744 merged (b08992174).
+- No open [Guitar/…]; today's slot used (#11739, catalog 11). #11721 stays parked. Instrument perf table unchanged (12-07..13). Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm the four merges; promote #11757 after #11756; Ilejay Modern Drummer leads need their own review; evening review after 19:00 UTC.
+
+---

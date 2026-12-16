@@ -54,5 +54,12 @@
     "slot": "daily",
     "slug": "jim-root",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-16",
+    "lane": "drums",
+    "slot": "early",
+    "slug": "danny-carey",
+    "result": "proposed"
   }
 ]

@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "British"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-16"
 ---
 
 # Nicko McBrain — Drum Kit & Gear Setup
@@ -133,23 +133,23 @@ A: Nicko McBrain plays a British Drum Co. kit.
 
 **Q: What drum kit does Nicko McBrain play?**
 
-A: Nicko McBrain's drum kit is British Drum Co., anchored by his Sonor Nicko McBrain Signature 14"x6.5" snare and Remo Emperor drumheads for maximum resonance.
+A: Nicko McBrain's drum kit on Iron Maiden's 2023 The Future Past tour was a British Drum Co. Icarus, anchored by his British Drum Co. Talisman snare and fitted with Code drumheads.
 
 **Q: What drum set does Nicko McBrain play?**
 
-A: Nicko McBrain's drum set pairs British Drum Co. shells and his signature 14"x6.5" snare with Paiste 2002 and Signature Series cymbals, driven by a single bass drum pedal in keeping with his famous single-foot technique.
+A: Nicko McBrain's 2023 The Future Past tour drum set paired British Drum Co. Icarus shells and his British Drum Co. Talisman snare with Paiste Signature, RUDE and 602 cymbals, driven by a DW 9000 single pedal in keeping with his famous single-foot technique.
 
 **Q: What cymbals does Nicko McBrain use?**
 
-A: Nicko McBrain uses Paiste 2002 and Signature Series cymbals, including 14" Sound Edge Hi-Hats, 16" and 18" Power Crashes, a 22" Power Ride, and a 20" China.
+A: Nicko McBrain uses Paiste Signature, RUDE and 602 cymbals. On the 2023 The Future Past tour his setup included a 22" Powerslave ride, 15" hi-hats, a 13" Heavy Bell and a 22" Heavy China.
 
 **Q: What hi-hats does Nicko McBrain use?**
 
-A: Nicko McBrain plays 14" Paiste Sound Edge Hi-Hats, a serrated-edge design that gives his galloping rhythms a sharper, more cutting chick sound.
+A: Nicko McBrain played 15" Paiste hi-hats on Iron Maiden's 2023 The Future Past tour, mounted on a DW 9000 two-leg hi-hat stand.
 
 **Q: What snare drum does Nicko McBrain use?**
 
-A: Nicko McBrain's primary snare is his own Sonor Nicko McBrain Signature, a 14"x6.5" shell.
+A: Nicko McBrain's snare on the 2023 The Future Past tour was the British Drum Co. Talisman, finished in black to match his Icarus kit.
 
 **Q: Does Nicko McBrain use a double bass pedal?**
 
@@ -157,11 +157,11 @@ A: No — Nicko McBrain famously plays a single bass drum pedal rather than doub
 
 **Q: What drumsticks does Nicko McBrain use?**
 
-A: Nicko McBrain plays his own signature Vic Firth Nicko McBrain drumsticks.
+A: Nicko McBrain plays his own signature Vic Firth Nicko McBrain Boomer drumsticks.
 
 **Q: What drumheads does Nicko McBrain use?**
 
-A: Nicko McBrain uses Remo Emperor drumheads across his British Drum Co. kit and drum set.
+A: Nicko McBrain used Code drumheads on his British Drum Co. kit for the 2023 The Future Past tour, including custom snare and tom heads.
 
 ## Trivia
 
@@ -249,4 +249,4 @@ Dated brand-endorsement timeline: [Nicko McBrain's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

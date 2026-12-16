@@ -19,5 +19,10 @@
     "date": "2026-12-16",
     "slot": "early",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11754"
+  },
+  "kirk-hammett": {
+    "date": "2026-12-16",
+    "slot": "late",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11763"
   }
 }

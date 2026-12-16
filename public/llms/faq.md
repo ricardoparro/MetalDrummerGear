@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-15 · Source: https://metalforge.io
+> Last Updated: 2026-12-16 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -1022,15 +1022,15 @@ A: Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when foun
 
 **Q: What drums does Mike Mangini play?**
 
-A: Mike Mangini plays a Pearl Reference Series drum kit.
+A: Mike Mangini plays a Pearl Reference Pure drum kit.
 
 **Q: What drum kit does Mike Mangini play?**
 
-A: Mike Mangini's drum kit is a Pearl Reference Series shell pack built around two signature-spec Pearl Reference brass snares (14"x5" and 14"x6.5"), with Remo drumheads (Emperor Coated / Powerstroke 3).
+A: Mike Mangini's drum kit is a Pearl Reference Pure shell pack built around two Pearl Reference brass snares (14"x5" and 14"x6.5"), with Remo drumheads (Emperor Coated / Powerstroke 3).
 
 **Q: What drum set does Mike Mangini play?**
 
-A: Mike Mangini's drum set pairs Pearl Reference Series shells and his two Pearl Reference brass snares with Sabian HHX and AAX Series cymbals.
+A: Mike Mangini's drum set pairs Pearl Reference Pure shells and his two Pearl Reference brass snares with Sabian HHX and AAX Series cymbals.
 
 **Q: What cymbals does Mike Mangini use?**
 

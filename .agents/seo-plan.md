@@ -21051,3 +21051,31 @@ Both are pure tooling/discoverability fixes on already-shipped content — no ne
 - 14 founder-review/human-founder data-conflict holds (#10032, #10099, #10655, #10656, #11173, #11220, #11249, #11250, #11251, #11277, #11451, #11452, #11506, #11512) — unchanged, no re-spam
 - 3 umbrellas: #2211 (L2 citations), #3810 (GSC watch), #3819 (indexation watch)
 - #11729, #11730 — already promoted `ai-fix` but still carry the `seo-proposal` label (likely pending CEO label cleanup, not an untriaged item)
+
+---
+
+## 2026-12-16 ~01:xx UTC run (bank-capped — 3 proposals filed: #11739 guitar, #11740, #11741)
+
+### Context
+Bank 19 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11734) → 22 after filing. Wednesday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (01:02 UTC).
+
+### Guitar lane
+- `[Guitar/javier-reyes]` — **skipped, portrait gate (third run).** Commons `Category:Animals as Leaders` and both sub-categories (Euroblast 2016, Full Force 2019) carry band-level captions only; no file names Reyes. Do not retry until a subject-identified licensed photo exists.
+- `[Guitar/misha-mansoor]` — skipped, no Commons file or category (note: Commons search expands "Misha Mansoor" to "bulb" and returns light bulbs — ignore those hits).
+- `[Guitar/mark-morton]` — **filed #11739.** The brief's "via Jackson" lead is stale: his current signature is the Gibson Mark Morton Les Paul Modern Quilt (gibson.com spec page read directly: 24.75", Mark Morton Signature Lead/Rhythm humbuckers, aluminum Nashville TOM + stop bar, 350-piece run); the Jackson Dominion URL tried returns 404. Rig: Premier Guitar Rig Rundown, Chris Kies, published 2026-04-29, Live, Nashville Municipal Auditorium — both Gibsons, Stringjoy gauges for drop D/C#/C, Mesa Mark V + Badlander, Mesa 4x12 V30, rack and floor pedals. Portrait: Commons `2015 RiP Lamb of God - Mark Morton by 2eight - DSC5322.jpg`, CC BY-SA 3.0, Stefan Brending (viewed; DSC5363 rejected, face hidden).
+- Lead maintenance for `.agents/scripts/guitar-brief.mjs` (not edited this run): the `mark-morton` lead should read Gibson, not Jackson. Remaining fallbacks jeff-loomis / john-petrucci untested. Wikimedia API rate-limits bursts — batch titles into one `prop=imageinfo` call and pause between requests.
+
+### Audit
+- robots.txt: all 8 AI crawlers `Allow: /`. Sitemap 3,132 URLs, 0 `/llms/**.md` entries. `public/llms/drummers`: 72 files. Homepage 200 to Googlebot with canonical `https://metalforge.io`, no noindex header or meta. Lighthouse not installed on the runner — not run.
+- Content gap: only `joey jordison drum set` (66 impr, 1.52%, pos 11.1) — known oscillator, not filed. `danny carey drum kit` 78 impr / 0 clicks at pos 11.1 is a page-two position, not a title problem; meta was already rewritten in #5214 — not filed.
+- Instrument performance (12-07..13 vs prior): homepage clicks 0 vs 2 on 14 impressions; drummer profiles 84 vs 88; directory 0 vs 0; guitar 1 vs 0. Homepage indexability checked first (above) and is clean. Too few impressions to call a sustained decline; CEO log already carries the same reading. Nothing treated as zero that was unavailable.
+
+### Proposals (gearHighlights-vs-root contradiction lever, 2 more profiles audited)
+- **#11740** — Nicko McBrain `extendedBios.js`: meta, "Current Setup" and 7 FAQ answers still say Sonor signature 14x6.5 snare / Remo heads / Paiste 2002 + Sound Edge hats; root was re-sourced 2026-12-12 (commit 977006022) to the 2023 Future Past tour kit (BDC Icarus, Talisman snare, Code heads, 15" hats, Powerslave ride). Primary source re-read and confirms root. Scoped to extendedBios only.
+- **#11741** — Mike Mangini `extendedBios.js`: "Pearl Reference Series" in meta + setup list + 3 FAQ answers vs root "Pearl Reference Pure" (#8650); also unsupported "signature-spec" snare wording.
+
+### Next run
+1. **Nicko McBrain downstream sweep** — after #11740, the same stale snare/cymbal/heads claims remain in `snares.js` (+ `/snares/signature/nicko-mcbrain`), cymbal-setup data, `albumArticles/nicko-mcbrain.js` (30 hits), `drummerComparisons.js`, `genreGearGuides.js`, `soundLikeGuides.js`. Needs era-aware handling: verify whether/when a Sonor signature snare is correct historically before changing album-era text. File per module, not as one batch.
+2. Mangini: root record has no `gear.snare`, but `snares.js` cites "roster gear.snare (verified: true)" as its source — dangling provenance; check before any snare proposal. Root `bio` text also still opens "joined Dream Theater in 2010" with no mention of the 2023 exit.
+3. Audit lever continues: chris-adler and ~48 other profiles unaudited. `/tmp`-style helper used this run: import `extendedBios` + `api/drummers/index.js`, print root `gear` beside bio sentences containing brand names.
+4. Drum-chair watch Monday 2026-12-21; weekly L1/L2/L3 snapshot same day.

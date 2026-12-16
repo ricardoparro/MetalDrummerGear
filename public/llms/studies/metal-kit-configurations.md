@@ -1,6 +1,6 @@
 # Metal Drum Kit Configurations: Double Bass vs. Double Pedal
 
-> **Last updated:** 2026-11-19 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/metal-kit-configurations)
+> **Last updated:** 2026-12-16 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/metal-kit-configurations)
 
 ---
 
@@ -12,7 +12,7 @@ How MetalForge’s 72 documented metal drummers set up double-kick sound — phy
 
 ## Headline Finding
 
-Double pedal is by far the most common bass-drum configuration among metal drummers, used by 47 of the 72 documented drummers on MetalForge (65.3%).
+Double pedal is by far the most common bass-drum configuration among metal drummers, used by 46 of the 72 documented drummers on MetalForge (63.9%).
 
 ## Key Tables
 
@@ -20,11 +20,11 @@ Double pedal is by far the most common bass-drum configuration among metal drumm
 
 | Configuration | Drummers | % of 72 |
 | --- | --- | --- |
-| Double Pedal | 47 | 65.3% |
+| Double Pedal | 46 | 63.9% |
 | Double Bass (twin kicks) | 2 | 2.8% |
 | Twin Single Pedals | 2 | 2.8% |
 | Single Pedal | 1 | 1.4% |
-| Unspecified | 20 | 27.8% |
+| Unspecified | 21 | 29.2% |
 
 ### Pedal Configuration by Genre
 
@@ -95,4 +95,4 @@ Dataset: 72 documented drummers, snapshot dated 2026-07-25. Pedal-configuration 
 
 ---
 
-*Last updated: 2026-11-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

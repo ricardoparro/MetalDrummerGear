@@ -45,8 +45,8 @@ A: Byzance (incl. Dark, Extra Dry, Traditional), Mb20, Classics Custom Dark. Ful
 
 ## Study Rankings
 
-- [Meinl ranks #4 in cymbals usage in our brand-usage study (16.7% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
-- [Meinl ranks #9 for overall brand reach in our endorsement-landscape study (16.7% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
+- [Meinl ranks #4 in cymbals usage in our brand-usage study (15.3% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
+- [Meinl ranks #9 for overall brand reach in our endorsement-landscape study (15.3% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
 
 ## Other Cymbal Brands We Cover
 
@@ -65,4 +65,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Meinl, see
 
 ---
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

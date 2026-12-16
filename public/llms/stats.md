@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-12-15 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-16 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -12,11 +12,11 @@ For brand-first drummer lists see [/llms/gear-by-brand.md](https://metalforge.io
 
 Based on 72 drummers with verified kit data (100% of roster).
 
-**Most popular:** Tama (21/72 drummers, 29%)
+**Most popular:** Tama (20/72 drummers, 28%)
 
-- **Tama:** 29% (21/72 drummers) ██████
+- **Tama:** 28% (20/72 drummers) ██████
 - **Pearl:** 28% (20/72 drummers) ██████
-- **DW:** 14% (10/72 drummers) ███
+- **DW:** 15% (11/72 drummers) ███
 - **Sonor:** 10% (7/72 drummers) ██
 - **Mapex:** 6% (4/72 drummers) █
 - **ddrum:** 6% (4/72 drummers) █
@@ -30,25 +30,25 @@ Based on 72 drummers with verified kit data (100% of roster).
 
 Based on 71 drummers with verified cymbal data (99% of roster).
 
-**Most popular:** Zildjian (22/72 drummers, 31%)
+**Most popular:** Sabian (23/72 drummers, 32%)
 
+- **Sabian:** 32% (23/72 drummers) ██████
 - **Zildjian:** 31% (22/72 drummers) ██████
-- **Sabian:** 31% (22/72 drummers) ██████
 - **Paiste:** 19% (14/72 drummers) ████
-- **Meinl:** 17% (12/72 drummers) ███
+- **Meinl:** 15% (11/72 drummers) ███
 
-**Key insight:** Zildjian and Sabian together account for 62% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
+**Key insight:** Sabian and Zildjian together account for 63% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
 
 ## Hardware & Pedals
 
-Based on 70 drummers with verified hardware/pedal data (97% of roster).
+Based on 69 drummers with verified hardware/pedal data (96% of roster).
 
-**Double bass setup:** 51/72 drummers (71%) use a double bass pedal setup.
+**Double bass setup:** 50/72 drummers (69%) use a double bass pedal setup.
 
-**Most popular hardware brand:** Tama (23/72 drummers, 32%)
+**Most popular hardware brand:** DW (23/72 drummers, 32%)
 
-- **Tama:** 32% (23/72 drummers) ██████
 - **DW:** 32% (23/72 drummers) ██████
+- **Tama:** 31% (22/72 drummers) ██████
 - **Pearl:** 25% (18/72 drummers) █████
 - **Axis:** 6% (4/72 drummers) █
 - **Gibraltar:** 4% (3/72 drummers) █
@@ -58,11 +58,11 @@ Based on 70 drummers with verified hardware/pedal data (97% of roster).
 
 ## Snare Drums
 
-Based on 67 drummers with verified snare data (93% of roster).
+Based on 66 drummers with verified snare data (92% of roster).
 
-**Most popular snare brand:** Tama (20/72 drummers, 28%)
+**Most popular snare brand:** Tama (19/72 drummers, 26%)
 
-- **Tama:** 28% (20/72 drummers) ██████
+- **Tama:** 26% (19/72 drummers) █████
 - **Pearl:** 24% (17/72 drummers) █████
 - **DW:** 11% (8/72 drummers) ██
 - **Sonor:** 8% (6/72 drummers) ██
@@ -89,22 +89,22 @@ Based on 70 drummers with verified stick data (97% of roster).
 
 Based on 57 drummers with verified drumhead data (79% of roster).
 
-**Most popular drumhead brand:** Remo (27/72 drummers, 38%)
+**Most popular drumhead brand:** Remo (28/72 drummers, 39%)
 
-- **Remo:** 38% (27/72 drummers) ████████
-- **Evans:** 38% (27/72 drummers) ████████
+- **Remo:** 39% (28/72 drummers) ████████
+- **Evans:** 36% (26/72 drummers) ███████
 - **Attack:** 1% (1/72 drummers) █
 
 ## Key Facts
 
 - **Total drummers in database:** 72
-- **Double bass pedal setups:** 51/72 (71%)
-- **#1 drum kit brand:** Tama (29% of roster)
-- **#1 cymbal brand:** Zildjian (31% of roster)
-- **#1 pedal/hardware brand:** Tama (32% of roster)
+- **Double bass pedal setups:** 50/72 (69%)
+- **#1 drum kit brand:** Tama (28% of roster)
+- **#1 cymbal brand:** Sabian (32% of roster)
+- **#1 pedal/hardware brand:** DW (32% of roster)
 - **#1 drumstick brand:** Vic Firth (50% of roster)
 - **Biggest drumstick gap:** Vic Firth leads Promark by 32 percentage points
-- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (31%), Sabian (31%), Paiste (19%), Meinl (17%)
+- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (32%), Sabian (31%), Paiste (19%), Meinl (15%)
 
 ## Gear Preferences by Genre
 
@@ -113,7 +113,7 @@ Observed patterns from MetalForge's genre-tagged roster:
 - **Death Metal / Technical Death Metal:** Pearl drums and Sabian cymbals are dominant. Double bass pedals: near-universal (100% in the database subset).
 - **Thrash Metal:** Tama drums, Zildjian or Paiste cymbals. DW pedals widely used.
 - **Black Metal:** Mix of Tama, Sonor, and Pearl. Paiste cymbals popular for the raw, cutting tone needed in black metal production.
-- **Progressive / Djent:** Sonor SQ2 and Pearl Reference kits appear frequently. Meinl Byzance cymbals are the genre standout (11 of 12 Meinl users lean prog/djent/death).
+- **Progressive / Djent:** Sonor SQ2 and Pearl Reference kits appear frequently. Meinl Byzance cymbals are the genre standout (10 of 11 Meinl users lean prog/djent/death).
 - **Nu Metal / Groove Metal:** Pearl and Tama split evenly. DW hardware most common.
 
 ---

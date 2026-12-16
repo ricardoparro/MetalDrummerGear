@@ -18,11 +18,9 @@ Fear Factory's Raymond Herrera vs Oceans Ate Alaska's Chris Turner — machine-p
 
 ## Chris Turner Setup
 
-- **Drums:** Tama Starclassic Maple/Birch
-- **Cymbals:** Meinl Byzance Series (15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China)
-- **Snare:** Tama S.L.P. 14x5.5" G-Maple
-- **Pedals/Hardware:** Tama Speed Cobra 910 Double Pedal, Tama 1st Chair Throne
-- **Sticks:** Vic Firth American Classic 5A
+- **Drums:** DW (series not published)
+- **Cymbals:** Sabian (models not published; names the Holy China as his favourite)
+- **Sticks:** Vic Firth (model not published)
 
 ## Playing Style
 
@@ -67,4 +65,4 @@ A: Raymond Herrera played a Tama Starclassic kit (with triggering) with a trigge
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

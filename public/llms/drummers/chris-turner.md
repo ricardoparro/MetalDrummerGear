@@ -3,10 +3,10 @@ name: "Chris Turner"
 band: "Oceans Ate Alaska"
 genre: "Progressive Metalcore"
 country: "UK"
-primary_brand: "Tama"
+primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/chris-turner"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-16"
 ---
 
 # Chris Turner — Drum Kit & Gear Setup
@@ -21,20 +21,17 @@ Chris Turner's drum kit and gear setup. Chris Turner is a professional metal dru
 | Band | Oceans Ate Alaska |
 | Genre | Progressive Metalcore |
 | Country | UK |
-| Primary brand | Tama |
-| Drum kit | Tama Starclassic Maple/Birch |
-| Signature snare | Tama S.L.P. 14x5.5" G-Maple |
-| Sticks | Vic Firth American Classic 5A |
+| Primary brand | DW |
+| Drum kit | DW (series not published) |
+| Sticks | Vic Firth (model not published) |
 
 ## Kit Overview
 
-Chris Turner plays a Tama Starclassic Maple/Birch drum kit, the setup behind Oceans Ate Alaska's technical, polyrhythmic progressive metalcore on albums like "Hikari" (2017). At the center of the Chris Turner drum kit is a Tama S.L.P. 14x5.5" G-Maple snare, chosen for a fast, articulate attack that keeps pace with his complex time signatures and blast-beat-driven fills. A Tama Speed Cobra 910 Double Pedal delivers the quick, controlled double bass response his polyrhythmic patterns demand, mounted alongside a Tama 1st Chair Throne.
-
-Meinl Byzance Series cymbals define the Chris Turner drum set's tone: 15" Dual Hi-Hats for nuanced articulation across shifting time signatures, 18" and 20" Extra Dry Medium Crashes for controlled dynamic accents, a 22" Dual Ride for rhythmic clarity through dense arrangements, and an 18" Extra Dry China for sharp punctuation. Vic Firth American Classic 5A sticks and Evans drumheads round out the rig. This gear configuration is verified via Meinl's official artist roster and Turner's own channel.
+Chris Turner is listed as an artist by DW Drums, Sabian cymbals, Remo drumheads and Vic Firth sticks. Sabian's artist profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals", and gives his favourite Sabian cymbals as "any Holy China". Remo's profile for him lists Powerstroke P3 (clear and coated), Emperor Clear, Ambassador Clear and Ambassador Hazy Snare Side heads. The manufacturers do not publish his exact kit series, snare, pedal or cymbal sizes, so MetalForge does not list them.
 
 ## Biography
 
-Chris Turner is a British drummer and founding member of the progressive metalcore band Oceans Ate Alaska, formed in 2010 in Birmingham. Known for his exceptionally technical and polyrhythmic drumming style, Turner has been praised for pushing the boundaries of modern metalcore drumming. His playing incorporates complex time signatures, intricate blast beats, and fusion-influenced patterns that have earned him recognition as one of the most innovative drummers in contemporary metal. Oceans Ate Alaska's unique blend of metalcore with Japanese musical influences, particularly on their album "Hikari" (2017), showcases Turner's versatility and creativity. He has cited drummers like Matt Halpern and Matt Garstka as influences.
+Chris Turner is a British drummer and founding member of the progressive metalcore band Oceans Ate Alaska, formed in 2010 in Birmingham. Known for his exceptionally technical and polyrhythmic drumming style, Turner has been praised for pushing the boundaries of modern metalcore drumming. His playing incorporates complex time signatures, intricate blast beats, and fusion-influenced patterns that have earned him recognition as one of the most innovative drummers in contemporary metal. Oceans Ate Alaska's unique blend of metalcore with Japanese musical influences, particularly on their album "Hikari" (2017), showcases Turner's versatility and creativity. In his Sabian artist profile he names Chris Coleman and Jojo Mayer as his biggest influences.
 
 Chris Turner (born February 4, 1992, in Birmingham, United Kingdom) is a British drummer and founding member of progressive metalcore band Oceans Ate Alaska. He has gained widespread recognition as one of the most technically proficient drummers in modern metal, known for his jaw-dropping precision, lightning-fast footwork, and complex polyrhythmic patterns.
 
@@ -88,19 +85,17 @@ Chris Turner's drumming style is characterized by extreme technical precision, c
 
 ## Gear
 
-- **Drums:** Tama Starclassic Maple/Birch
-- **Snare:** Tama S.L.P. 14x5.5" G-Maple
-- **Cymbals:** Meinl Byzance Series (15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China)
-- **Hardware:** Tama Speed Cobra 910 Double Pedal, Tama 1st Chair Throne
-- **Sticks:** Vic Firth American Classic 5A
-- **Heads:** Evans
+- **Drums:** DW (series not published)
+- **Cymbals:** Sabian (models not published; names the Holy China as his favourite)
+- **Sticks:** Vic Firth (model not published)
+- **Heads:** Remo — Powerstroke P3 Clear/Coated, Emperor Clear, Ambassador Clear, Ambassador Hazy Snare Side
 
 ## Endorsements
 
-- [Tama Drums](https://www.tama.com)
-- [Meinl Cymbals](https://meinlcymbals.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
-- [Evans Drumheads](https://www.daddario.com/evans)
+- [DW Drums](https://www.dwdrums.com/artists/chris-turner/)
+- [Sabian Cymbals](https://sabian.com/artist/chris-turner/)
+- [Vic Firth Sticks](https://vicfirth.com/blogs/artist/chris-turner-vf)
+- [Remo Drumheads](https://remo.com/profile/chris-turner)
 
 ## Notable Performances
 
@@ -225,4 +220,4 @@ Dated brand-endorsement timeline: [Chris Turner's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

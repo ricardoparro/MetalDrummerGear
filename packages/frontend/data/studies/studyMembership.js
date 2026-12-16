@@ -29,20 +29,20 @@ export const STUDY_MEMBERSHIP = {
         "label": "Drum Kits",
         "ranked": [
           {
-            "brand": "Tama",
-            "percent": 29.2
-          },
-          {
             "brand": "Pearl",
             "percent": 27.8
           },
           {
-            "brand": "Sonor",
-            "percent": 9.7
+            "brand": "Tama",
+            "percent": 27.8
           },
           {
             "brand": "DW",
-            "percent": 8.3
+            "percent": 9.7
+          },
+          {
+            "brand": "Sonor",
+            "percent": 9.7
           },
           {
             "brand": "ddrum",
@@ -79,18 +79,18 @@ export const STUDY_MEMBERSHIP = {
         "ranked": [
           {
             "brand": "Tama",
-            "percent": 27.8
+            "percent": 26.4
           },
           {
             "brand": "Pearl",
             "percent": 23.6
           },
           {
-            "brand": "Sonor",
-            "percent": 9.7
+            "brand": "DW",
+            "percent": 8.3
           },
           {
-            "brand": "DW",
+            "brand": "Sonor",
             "percent": 8.3
           },
           {
@@ -128,7 +128,7 @@ export const STUDY_MEMBERSHIP = {
         "ranked": [
           {
             "brand": "Sabian",
-            "percent": 30.6
+            "percent": 31.9
           },
           {
             "brand": "Zildjian",
@@ -140,7 +140,7 @@ export const STUDY_MEMBERSHIP = {
           },
           {
             "brand": "Meinl",
-            "percent": 16.7
+            "percent": 15.3
           }
         ]
       },
@@ -182,7 +182,7 @@ export const STUDY_MEMBERSHIP = {
         "ranked": [
           {
             "brand": "Tama",
-            "percent": 30.6
+            "percent": 29.2
           },
           {
             "brand": "DW",
@@ -224,6 +224,26 @@ export const STUDY_MEMBERSHIP = {
       }
     },
     "topDrummerSlugs": [
+      "joey-jordison",
+      "gene-hoglan",
+      "george-kollias",
+      "ray-luzier",
+      "matt-halpern",
+      "inferno",
+      "nick-augusto",
+      "ryan-van-poederooyen",
+      "richard-christy",
+      "paul-mazurkiewicz",
+      "mike-mangini",
+      "daniel-erlandsson",
+      "jaska-raatikainen",
+      "jocke-wallgren",
+      "kevin-talley",
+      "paul-bostaph",
+      "nick-menza",
+      "jimmy-degrasso",
+      "john-longstreth",
+      "waltteri-vayrynen",
       "lars-ulrich",
       "dave-lombardo",
       "eloy-casagrande",
@@ -235,8 +255,6 @@ export const STUDY_MEMBERSHIP = {
       "raymond-herrera",
       "blake-richardson",
       "ben-koller",
-      "flo-mounier",
-      "chris-turner",
       "derek-roddy",
       "dirk-verbeuren",
       "frost",
@@ -245,26 +263,14 @@ export const STUDY_MEMBERSHIP = {
       "tim-yeung",
       "adrian-erlandsson",
       "alex-rudinger",
-      "gene-hoglan",
       "tomas-haake",
-      "ray-luzier",
       "vinnie-paul",
       "shannon-larkin",
-      "nick-augusto",
-      "ryan-van-poederooyen",
-      "richard-christy",
-      "mike-mangini",
-      "daniel-erlandsson",
-      "kevin-talley",
+      "flo-mounier",
+      "chris-turner",
       "martin-axenrot",
-      "paul-bostaph",
-      "nick-menza",
       "jon-dette",
-      "jimmy-degrasso",
-      "waltteri-vayrynen",
-      "george-kollias",
       "danny-carey",
-      "inferno",
       "hellhammer",
       "art-cruz",
       "navene-koperweis",
@@ -276,11 +282,8 @@ export const STUDY_MEMBERSHIP = {
       "nicko-mcbrain",
       "scott-travis",
       "gavin-harrison",
-      "paul-mazurkiewicz",
       "matt-garstka",
-      "jaska-raatikainen",
       "hannes-grossmann",
-      "jocke-wallgren",
       "sean-reinert"
     ]
   },
@@ -292,11 +295,11 @@ export const STUDY_MEMBERSHIP = {
       },
       {
         "brand": "Tama",
-        "percent": 36.1
+        "percent": 34.7
       },
       {
         "brand": "Sabian",
-        "percent": 30.6
+        "percent": 31.9
       },
       {
         "brand": "Zildjian",
@@ -307,12 +310,12 @@ export const STUDY_MEMBERSHIP = {
         "percent": 29.2
       },
       {
-        "brand": "Promark",
+        "brand": "DW",
         "percent": 26.4
       },
       {
-        "brand": "DW",
-        "percent": 25
+        "brand": "Promark",
+        "percent": 26.4
       },
       {
         "brand": "Paiste",
@@ -320,11 +323,11 @@ export const STUDY_MEMBERSHIP = {
       },
       {
         "brand": "Meinl",
-        "percent": 16.7
+        "percent": 15.3
       },
       {
         "brand": "Sonor",
-        "percent": 11.1
+        "percent": 9.7
       },
       {
         "brand": "Vater",

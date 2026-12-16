@@ -184,14 +184,14 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Chris Turner",
           "slug": "chris-turner",
           "band": "Oceans Ate Alaska",
-          "configString": "Vic Firth American Classic 5A"
+          "configString": "Vic Firth (model not published)"
         },
         {
           "id": 41,
           "name": "Nicko McBrain",
           "slug": "nicko-mcbrain",
           "band": "Iron Maiden",
-          "configString": "Vic Firth Nicko McBrain Signature"
+          "configString": "Vic Firth Nicko McBrain Boomer"
         },
         {
           "id": 42,
@@ -218,7 +218,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 49,
           "name": "Richard Christy",
           "slug": "richard-christy",
-          "band": "Death / Iced Earth",
+          "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
           "configString": "Vic Firth American Classic 5A"
         },
         {
@@ -295,8 +295,8 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
     },
     {
       "brand": "Tama",
-      "count": 26,
-      "percent": 36.1,
+      "count": 25,
+      "percent": 34.7,
       "categories": [
         "kits",
         "snares",
@@ -315,7 +315,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 4,
           "name": "Dave Lombardo",
           "slug": "dave-lombardo",
-          "band": "Slayer",
+          "band": "ex-Slayer / Dead Cross / Mr. Bungle",
           "configString": "Tama Iron Cobra 900 Double Pedal"
         },
         {
@@ -403,13 +403,6 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "configString": "Tama Speed Cobra 910 Twin Pedal"
         },
         {
-          "id": 40,
-          "name": "Chris Turner",
-          "slug": "chris-turner",
-          "band": "Oceans Ate Alaska",
-          "configString": "Tama Speed Cobra 910 Double Pedal"
-        },
-        {
           "id": 44,
           "name": "Derek Roddy",
           "slug": "derek-roddy",
@@ -476,7 +469,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "DW 9000 or Tama Iron Cobra Double Pedal"
         },
         {
@@ -490,8 +483,8 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
     },
     {
       "brand": "Sabian",
-      "count": 22,
-      "percent": 30.6,
+      "count": 23,
+      "percent": 31.9,
       "categories": [
         "cymbals"
       ],
@@ -500,7 +493,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 3,
           "name": "Gene Hoglan",
           "slug": "gene-hoglan",
-          "band": "Death / Testament / Dethklok",
+          "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
           "configString": "Sabian AAX Series (15\" Hi-Hats, 18\" & 20\" Crashes, 22\" Ride, 20\" China)"
         },
         {
@@ -567,10 +560,17 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "configString": "Sabian HHX & AAX Series (14\" HHX Evolution Hi-Hats, 18\" & 20\" HHX Evolution Crashes, 21\" HHX Raw Bell Dry Ride, 19\" AAXtreme China)"
         },
         {
+          "id": 40,
+          "name": "Chris Turner",
+          "slug": "chris-turner",
+          "band": "Oceans Ate Alaska",
+          "configString": "Sabian (models not published; names the Holy China as his favourite)"
+        },
+        {
           "id": 49,
           "name": "Richard Christy",
           "slug": "richard-christy",
-          "band": "Death / Iced Earth",
+          "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
           "configString": "Sabian AA/AAX Series (14\" AAX Stage Hi-Hats, 18\" & 19\" AAX X-Plosion Crashes, 18\" AAX Chinese)"
         },
         {
@@ -605,14 +605,14 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 62,
           "name": "Martin Axenrot",
           "slug": "martin-axenrot",
-          "band": "Opeth",
+          "band": "ex-Opeth / Bloodbath",
           "configString": "SABIAN HHX / AAX Series (HHX Groove Hats, HHX Evolution O-Zone Crash, HHX Legacy Ride, HHX Chinese, AAX Splash)"
         },
         {
           "id": 63,
           "name": "Paul Bostaph",
           "slug": "paul-bostaph",
-          "band": "Slayer",
+          "band": "ex-Slayer / Testament",
           "configString": "Sabian AAX Series (14\" AAX Stage Hi-Hats, 17\" & 19\" AAX X-Plosion Crashes, 21\" AAX Stage Ride, 18\" AAXtreme China)"
         },
         {
@@ -633,7 +633,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "Sabian AAX / Zildjian A Series (14\" Hi-Hats, 16\" & 18\" Crash, 20\" Ride, 18\" China)"
         },
         {
@@ -735,7 +735,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 30,
           "name": "Bill Ward",
           "slug": "bill-ward",
-          "band": "Black Sabbath",
+          "band": "ex-Black Sabbath",
           "configString": "Zildjian Avedis Series"
         },
         {
@@ -749,7 +749,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 37,
           "name": "Jason Bittner",
           "slug": "jason-bittner",
-          "band": "Shadows Fall / Overkill / Category 7",
+          "band": "ex-Shadows Fall / Overkill / Category 7",
           "configString": "Zildjian K & A Custom Series (14\" K Hi-Hats, 18\" & 19\" A Custom Crashes, 21\" K Custom Ride, 18\" K China)"
         },
         {
@@ -812,7 +812,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "Sabian AAX / Zildjian A Series (14\" Hi-Hats, 16\" & 18\" Crash, 20\" Ride, 18\" China)"
         }
       ]
@@ -838,7 +838,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 3,
           "name": "Gene Hoglan",
           "slug": "gene-hoglan",
-          "band": "Death / Testament / Dethklok",
+          "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
           "configString": "Pearl Demon Drive Double Pedal"
         },
         {
@@ -887,7 +887,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 49,
           "name": "Richard Christy",
           "slug": "richard-christy",
-          "band": "Death / Iced Earth",
+          "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
           "configString": "Pearl Masters Custom 14x6.5\" Maple"
         },
         {
@@ -943,7 +943,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 63,
           "name": "Paul Bostaph",
           "slug": "paul-bostaph",
-          "band": "Slayer",
+          "band": "ex-Slayer / Testament",
           "configString": "Pearl Eliminator Double Pedal"
         },
         {
@@ -972,157 +972,14 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Waltteri Väyrynen",
           "slug": "waltteri-vayrynen",
           "band": "Opeth",
-          "configString": "Pearl (endorsement confirmed via Pearl's own artist roster and corroborated by Antelope Audio's 2020 studio-session writeup; specific kit model/shell sizes not independently documented — omitted rather than guessed)"
-        }
-      ]
-    },
-    {
-      "brand": "Promark",
-      "count": 19,
-      "percent": 26.4,
-      "categories": [
-        "sticks"
-      ],
-      "drummers": [
-        {
-          "id": 2,
-          "name": "Joey Jordison",
-          "slug": "joey-jordison",
-          "band": "Slipknot",
-          "configString": "Promark Joey Jordison Signature TX515W"
-        },
-        {
-          "id": 3,
-          "name": "Gene Hoglan",
-          "slug": "gene-hoglan",
-          "band": "Death / Testament / Dethklok",
-          "configString": "Promark Classic Forward 2B"
-        },
-        {
-          "id": 4,
-          "name": "Dave Lombardo",
-          "slug": "dave-lombardo",
-          "band": "Slayer",
-          "configString": "Promark Dave Lombardo Signature 2Bx"
-        },
-        {
-          "id": 7,
-          "name": "Eloy Casagrande",
-          "slug": "eloy-casagrande",
-          "band": "Slipknot",
-          "configString": "Promark Eloy Casagrande Signature"
-        },
-        {
-          "id": 13,
-          "name": "Mike Portnoy",
-          "slug": "mike-portnoy",
-          "band": "Dream Theater / Liquid Tension Experiment / The Winery Dogs",
-          "configString": "Promark Mike Portnoy Signature TXMP420XW-AG"
-        },
-        {
-          "id": 17,
-          "name": "Chris Adler",
-          "slug": "chris-adler",
-          "band": "Lamb of God",
-          "configString": "Promark TX5AXW Chris Adler Signature"
-        },
-        {
-          "id": 18,
-          "name": "Matt Halpern",
-          "slug": "matt-halpern",
-          "band": "Periphery",
-          "configString": "Promark Matt Halpern Signature"
-        },
-        {
-          "id": 21,
-          "name": "Pete Sandoval",
-          "slug": "pete-sandoval",
-          "band": "Morbid Angel",
-          "configString": "Pro-Mark (historical endorsement — current sticks unverified)"
-        },
-        {
-          "id": 23,
-          "name": "Arin Ilejay",
-          "slug": "arin-ilejay",
-          "band": "ex-Avenged Sevenfold",
-          "configString": "Promark 5B"
-        },
-        {
-          "id": 27,
-          "name": "Raymond Herrera",
-          "slug": "raymond-herrera",
-          "band": "Fear Factory / Arkaea / Brujeria",
-          "configString": "Pro-Mark 5A Oak Nylon Tip"
-        },
-        {
-          "id": 30,
-          "name": "Bill Ward",
-          "slug": "bill-ward",
-          "band": "Black Sabbath",
-          "configString": "Pro-Mark Standard 5A/5B equivalent"
-        },
-        {
-          "id": 31,
-          "name": "Nick Augusto",
-          "slug": "nick-augusto",
-          "band": "ex-Trivium",
-          "configString": "Pro-Mark Nylon Tip 5B"
-        },
-        {
-          "id": 37,
-          "name": "Jason Bittner",
-          "slug": "jason-bittner",
-          "band": "Shadows Fall / Overkill / Category 7",
-          "configString": "Promark Jason Bittner Signature 5BX"
-        },
-        {
-          "id": 48,
-          "name": "Abe Cunningham",
-          "slug": "abe-cunningham",
-          "band": "Deftones",
-          "configString": "Pro-Mark"
-        },
-        {
-          "id": 50,
-          "name": "Aquiles Priester",
-          "slug": "aquiles-priester",
-          "band": "Angra / W.A.S.P.",
-          "configString": "ProMark Aquiles Priester Signature"
-        },
-        {
-          "id": 54,
-          "name": "Daniel Erlandsson",
-          "slug": "daniel-erlandsson",
-          "band": "Arch Enemy",
-          "configString": "ProMark 5B"
-        },
-        {
-          "id": 62,
-          "name": "Martin Axenrot",
-          "slug": "martin-axenrot",
-          "band": "Opeth",
-          "configString": "Pro-Mark"
-        },
-        {
-          "id": 67,
-          "name": "Jon Dette",
-          "slug": "jon-dette",
-          "band": "Slayer",
-          "configString": "Promark / Vater 5B"
-        },
-        {
-          "id": 68,
-          "name": "Jimmy DeGrasso",
-          "slug": "jimmy-degrasso",
-          "band": "Megadeth",
-          "configString": "Promark"
+          "configString": "Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22\" kicks tuned slightly apart, acquired just before tracking \"The Last Will and Testament\" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed)"
         }
       ]
     },
     {
       "brand": "DW",
-      "count": 18,
-      "percent": 25,
+      "count": 19,
+      "percent": 26.4,
       "categories": [
         "kits",
         "snares",
@@ -1193,11 +1050,18 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "configString": "DW 9000 Series Double Pedal"
         },
         {
+          "id": 40,
+          "name": "Chris Turner",
+          "slug": "chris-turner",
+          "band": "Oceans Ate Alaska",
+          "configString": "DW (series not published)"
+        },
+        {
           "id": 41,
           "name": "Nicko McBrain",
           "slug": "nicko-mcbrain",
           "band": "Iron Maiden",
-          "configString": "DW 5000 Series Single Pedal"
+          "configString": "DW 9000 single pedal and two-leg hi-hat stand"
         },
         {
           "id": 42,
@@ -1238,7 +1102,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 62,
           "name": "Martin Axenrot",
           "slug": "martin-axenrot",
-          "band": "Opeth",
+          "band": "ex-Opeth / Bloodbath",
           "configString": "DW custom (specific model unverified)"
         },
         {
@@ -1252,8 +1116,151 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "DW 9000 or Tama Iron Cobra Double Pedal"
+        }
+      ]
+    },
+    {
+      "brand": "Promark",
+      "count": 19,
+      "percent": 26.4,
+      "categories": [
+        "sticks"
+      ],
+      "drummers": [
+        {
+          "id": 2,
+          "name": "Joey Jordison",
+          "slug": "joey-jordison",
+          "band": "Slipknot",
+          "configString": "Promark Joey Jordison Signature TX515W"
+        },
+        {
+          "id": 3,
+          "name": "Gene Hoglan",
+          "slug": "gene-hoglan",
+          "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
+          "configString": "Promark Classic Forward 2B"
+        },
+        {
+          "id": 4,
+          "name": "Dave Lombardo",
+          "slug": "dave-lombardo",
+          "band": "ex-Slayer / Dead Cross / Mr. Bungle",
+          "configString": "Promark Dave Lombardo Signature 2Bx"
+        },
+        {
+          "id": 7,
+          "name": "Eloy Casagrande",
+          "slug": "eloy-casagrande",
+          "band": "Slipknot",
+          "configString": "Promark Eloy Casagrande Signature"
+        },
+        {
+          "id": 13,
+          "name": "Mike Portnoy",
+          "slug": "mike-portnoy",
+          "band": "Dream Theater / Liquid Tension Experiment / The Winery Dogs",
+          "configString": "Promark Mike Portnoy Signature TXMP420XW-AG"
+        },
+        {
+          "id": 17,
+          "name": "Chris Adler",
+          "slug": "chris-adler",
+          "band": "ex-Lamb of God / Firstborne",
+          "configString": "Promark TX5AXW Chris Adler Signature"
+        },
+        {
+          "id": 18,
+          "name": "Matt Halpern",
+          "slug": "matt-halpern",
+          "band": "Periphery",
+          "configString": "Promark Matt Halpern Signature"
+        },
+        {
+          "id": 21,
+          "name": "Pete Sandoval",
+          "slug": "pete-sandoval",
+          "band": "Terrorizer (ex-Morbid Angel)",
+          "configString": "Pro-Mark (historical endorsement — current sticks unverified)"
+        },
+        {
+          "id": 23,
+          "name": "Arin Ilejay",
+          "slug": "arin-ilejay",
+          "band": "ex-Avenged Sevenfold",
+          "configString": "Promark 5B"
+        },
+        {
+          "id": 27,
+          "name": "Raymond Herrera",
+          "slug": "raymond-herrera",
+          "band": "Fear Factory / Arkaea / Brujeria",
+          "configString": "Pro-Mark 5A Oak Nylon Tip"
+        },
+        {
+          "id": 30,
+          "name": "Bill Ward",
+          "slug": "bill-ward",
+          "band": "ex-Black Sabbath",
+          "configString": "Pro-Mark Standard 5A/5B equivalent"
+        },
+        {
+          "id": 31,
+          "name": "Nick Augusto",
+          "slug": "nick-augusto",
+          "band": "ex-Trivium",
+          "configString": "Pro-Mark Nylon Tip 5B"
+        },
+        {
+          "id": 37,
+          "name": "Jason Bittner",
+          "slug": "jason-bittner",
+          "band": "ex-Shadows Fall / Overkill / Category 7",
+          "configString": "Promark Jason Bittner Signature 5BX"
+        },
+        {
+          "id": 48,
+          "name": "Abe Cunningham",
+          "slug": "abe-cunningham",
+          "band": "Deftones",
+          "configString": "Pro-Mark"
+        },
+        {
+          "id": 50,
+          "name": "Aquiles Priester",
+          "slug": "aquiles-priester",
+          "band": "Angra / W.A.S.P.",
+          "configString": "ProMark Aquiles Priester Signature"
+        },
+        {
+          "id": 54,
+          "name": "Daniel Erlandsson",
+          "slug": "daniel-erlandsson",
+          "band": "Arch Enemy",
+          "configString": "ProMark 5B"
+        },
+        {
+          "id": 62,
+          "name": "Martin Axenrot",
+          "slug": "martin-axenrot",
+          "band": "ex-Opeth / Bloodbath",
+          "configString": "Pro-Mark"
+        },
+        {
+          "id": 67,
+          "name": "Jon Dette",
+          "slug": "jon-dette",
+          "band": "ex-Slayer",
+          "configString": "Promark / Vater 5B"
+        },
+        {
+          "id": 68,
+          "name": "Jimmy DeGrasso",
+          "slug": "jimmy-degrasso",
+          "band": "Megadeth",
+          "configString": "Promark"
         }
       ]
     },
@@ -1276,7 +1283,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 4,
           "name": "Dave Lombardo",
           "slug": "dave-lombardo",
-          "band": "Slayer",
+          "band": "ex-Slayer / Dead Cross / Mr. Bungle",
           "configString": "Paiste RUDE & 2002 Series (15\" Sound Edge Hi-Hats, 18\" & 19\" Crashes, 22\" Reign Power Ride, 18\" China)"
         },
         {
@@ -1333,7 +1340,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Nicko McBrain",
           "slug": "nicko-mcbrain",
           "band": "Iron Maiden",
-          "configString": "Paiste 2002 & Signature Series (14\" Sound Edge Hi-Hats, 16\" & 18\" Power Crashes, 22\" Power Ride, 20\" China)"
+          "configString": "Paiste Signature, RUDE and 602 with 22″ Powerslave ride"
         },
         {
           "id": 42,
@@ -1367,8 +1374,8 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
     },
     {
       "brand": "Meinl",
-      "count": 12,
-      "percent": 16.7,
+      "count": 11,
+      "percent": 15.3,
       "categories": [
         "cymbals"
       ],
@@ -1384,7 +1391,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 17,
           "name": "Chris Adler",
           "slug": "chris-adler",
-          "band": "Lamb of God",
+          "band": "ex-Lamb of God / Firstborne",
           "configString": "Meinl Byzance Series (14\" Dark Hi-Hats, 18\" & 19\" Dark Crashes, 21\" Transition Ride, 18\" Extra Dry China)"
         },
         {
@@ -1400,13 +1407,6 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "slug": "navene-koperweis",
           "band": "Entheos / ex-Animals as Leaders",
           "configString": "Meinl Byzance Series (15\" Dual Hi-Hats, 18\" & 19\" Extra Dry Medium Crashes, 21\" Transition Ride, 18\" Extra Dry China, 10\" Splash)"
-        },
-        {
-          "id": 40,
-          "name": "Chris Turner",
-          "slug": "chris-turner",
-          "band": "Oceans Ate Alaska",
-          "configString": "Meinl Byzance Series (15\" Dual Hi-Hats, 18\" & 20\" Extra Dry Medium Crashes, 22\" Dual Ride, 18\" Extra Dry China)"
         },
         {
           "id": 44,
@@ -1461,8 +1461,8 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
     },
     {
       "brand": "Sonor",
-      "count": 8,
-      "percent": 11.1,
+      "count": 7,
+      "percent": 9.7,
       "categories": [
         "kits",
         "snares",
@@ -1496,13 +1496,6 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "slug": "morgan-agren",
           "band": "Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects",
           "configString": "Sonor Giant Step Double Pedal"
-        },
-        {
-          "id": 41,
-          "name": "Nicko McBrain",
-          "slug": "nicko-mcbrain",
-          "band": "Iron Maiden",
-          "configString": "Sonor Nicko McBrain Signature 14x6.5\""
         },
         {
           "id": 43,
@@ -1567,7 +1560,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 63,
           "name": "Paul Bostaph",
           "slug": "paul-bostaph",
-          "band": "Slayer",
+          "band": "ex-Slayer / Testament",
           "configString": "Vater Power 5B"
         },
         {
@@ -1581,7 +1574,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "Promark / Vater 5B"
         }
       ]
@@ -1619,7 +1612,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 49,
           "name": "Richard Christy",
           "slug": "richard-christy",
-          "band": "Death / Iced Earth",
+          "band": "ex-Death / ex-Iced Earth / Charred Walls of the Damned",
           "configString": "Axis A Longboard Double Pedal"
         }
       ]
@@ -1645,7 +1638,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 21,
           "name": "Pete Sandoval",
           "slug": "pete-sandoval",
-          "band": "Morbid Angel",
+          "band": "Terrorizer (ex-Morbid Angel)",
           "configString": "ddrum (specific pedal/hardware model unconfirmed)"
         },
         {
@@ -1678,7 +1671,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 17,
           "name": "Chris Adler",
           "slug": "chris-adler",
-          "band": "Lamb of God",
+          "band": "ex-Lamb of God / Firstborne",
           "configString": "Mapex Chris Adler Signature 14x5.5\" Walnut/Maple"
         },
         {
@@ -1692,7 +1685,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 37,
           "name": "Jason Bittner",
           "slug": "jason-bittner",
-          "band": "Shadows Fall / Overkill / Category 7",
+          "band": "ex-Shadows Fall / Overkill / Category 7",
           "configString": "Mapex Falcon Double Pedal"
         },
         {
@@ -1725,14 +1718,14 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 30,
           "name": "Bill Ward",
           "slug": "bill-ward",
-          "band": "Black Sabbath",
+          "band": "ex-Black Sabbath",
           "configString": "Ludwig Speed King Pedal"
         },
         {
           "id": 67,
           "name": "Jon Dette",
           "slug": "jon-dette",
-          "band": "Slayer",
+          "band": "ex-Slayer",
           "configString": "Ludwig Classic Maple"
         }
       ]
@@ -1829,7 +1822,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 17,
           "name": "Chris Adler",
           "slug": "chris-adler",
-          "band": "Lamb of God",
+          "band": "ex-Lamb of God / Firstborne",
           "configString": "Trick Pro V Double Pedal"
         },
         {
@@ -1927,7 +1920,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 4,
                 "name": "Dave Lombardo",
                 "slug": "dave-lombardo",
-                "band": "Slayer",
+                "band": "ex-Slayer / Dead Cross / Mr. Bungle",
                 "genre": "Thrash Metal"
               },
               {
@@ -1948,7 +1941,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 17,
                 "name": "Chris Adler",
                 "slug": "chris-adler",
-                "band": "Lamb of God",
+                "band": "ex-Lamb of God / Firstborne",
                 "genre": "Groove Metal"
               },
               {
@@ -1976,7 +1969,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 37,
                 "name": "Jason Bittner",
                 "slug": "jason-bittner",
-                "band": "Shadows Fall / Overkill / Category 7",
+                "band": "ex-Shadows Fall / Overkill / Category 7",
                 "genre": "Thrash Metal / Heavy Metal"
               }
             ]
@@ -2177,7 +2170,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 3,
                 "name": "Gene Hoglan",
                 "slug": "gene-hoglan",
-                "band": "Death / Testament / Dethklok",
+                "band": "ex-Death / ex-Testament / ex-Dethklok / Dark Angel",
                 "genre": "Death Metal / Thrash Metal"
               }
             ]
@@ -2265,7 +2258,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 17,
                 "name": "Chris Adler",
                 "slug": "chris-adler",
-                "band": "Lamb of God",
+                "band": "ex-Lamb of God / Firstborne",
                 "genre": "Groove Metal"
               }
             ]

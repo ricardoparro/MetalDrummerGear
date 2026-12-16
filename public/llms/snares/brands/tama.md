@@ -54,8 +54,8 @@ A: S.L.P. (Sound Lab Project), Starclassic, LU1465 Lars Ulrich Signature. Full d
 
 ## Study Rankings
 
-- [Tama ranks #1 in drum kits usage in our brand-usage study (29.2% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
-- [Tama ranks #2 for overall brand reach in our endorsement-landscape study (36.1% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
+- [Tama ranks #2 in drum kits usage in our brand-usage study (27.8% of the roster).](https://metalforge.io/studies/most-used-gear-brands-metal)
+- [Tama ranks #2 for overall brand reach in our endorsement-landscape study (34.7% of the roster).](https://metalforge.io/studies/drum-endorsement-landscape)
 
 ## Other Snare Brands We Cover
 
@@ -76,4 +76,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Tama, see:
 
 ---
 
-*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

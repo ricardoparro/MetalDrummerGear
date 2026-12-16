@@ -26,9 +26,9 @@ export const STUDY_SUMMARY = {
     "generatedAt": "2026-07-25",
     "totalDrummers": 72,
     "topKitBrand": {
-      "brand": "Tama",
-      "count": 21,
-      "percent": 29.2
+      "brand": "Pearl",
+      "count": 20,
+      "percent": 27.8
     }
   },
   "tempoBySubgenre": {
@@ -49,8 +49,8 @@ export const STUDY_SUMMARY = {
   "kitConfigurations": {
     "generatedAt": "2026-07-25",
     "totalDrummers": 72,
-    "doublePedalCount": 47,
-    "doublePedalPercent": 65.3
+    "doublePedalCount": 46,
+    "doublePedalPercent": 63.9
   }
 };
 

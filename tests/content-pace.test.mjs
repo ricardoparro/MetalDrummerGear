@@ -5,7 +5,7 @@ import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { canRevisit, logReview, reviewBudget, slotAt, searchGap } from '../.agents/scripts/gear-pace.mjs';
-import { drumCatalog, nextReview } from '../.agents/scripts/rig-editor.mjs';
+import { drumCatalog, nextReview, proposal, reviewInput } from '../.agents/scripts/rig-editor.mjs';
 
 const read = f => readFileSync(f, 'utf8');
 const metrics = `*Auto-refreshed — last run 2026-12-15 01:04 UTC*
@@ -84,6 +84,34 @@ test('activity retains skips, rejects repeats and keeps 28 days of bounded histo
   assert.throws(()=>logReview(rows,{...entry,slug:'b'}));
   assert.throws(()=>logReview(rows,{...entry,slot:'late'}));
   assert.equal(logReview(rows,{...entry,lane:'guitar'}).length,2);
+});
+
+test('gear drafts keep the catalog spelling and only restore an unambiguous final initial', () => {
+  const draft = (answer, slug = 'gus-g') => proposal(slug, {
+    answer, year:2013, context:'Interview', summary:'Document a rehearsal',
+    source:'https://example.org/2013', evidence:'Interview passage one',
+    checked:'Compared both timelines', change:'Explain the rehearsal setup',
+  }, [], '2026-12-16');
+  for (const name of ['Gus G.', 'Gus G']) {
+    const issue = draft('In 2013, '+name+' described his rehearsal setup.');
+    assert.match(issue.body, /Draft answer — In 2013, Gus G\. described/);
+    assert.match(issue.body, /Source — https:\/\/example.org\/2013/);
+  }
+  assert.match(draft('Gus G’s rehearsal rig in 2013.').body, /Gus G\.’s/);
+  assert.match(draft('In 2013, Mårten Hagström explained the rig.'.normalize('NFD'),
+    'marten-hagstrom').body, /Mårten Hagström/);
+  for (const wrong of ['Gus', 'Gus Guitars', 'Gus G.B.', 'NotGus G', 'Gus G-Smith', 'Jim Root'])
+    assert.throws(() => draft('In 2013, '+wrong+' explained the rig.'), /artist name/);
+  assert.throws(() => draft('In 2013, Jim Rooted explained the rig.', 'jim-root'), /artist name/);
+  assert.throws(() => draft('In 2013, Marten Hagstrom explained the rig.', 'marten-hagstrom'), /artist name/);
+  assert.ok(draft('Gus G. 2013 '+ 'note '.repeat(67)).title);
+  assert.throws(() => draft('Gus G. 2013 '+ 'note '.repeat(68)), /70 words/);
+  assert.throws(() => draft('Gus G. 2013 '+ 'x'.repeat(590)), /600 characters/);
+  assert.throws(() => draft('Gus G. in 2012 used the rig.'), /year/);
+  assert.throws(() => draft('Gus G. in 2013 used https://example.org'), /link/);
+  assert.throws(() => draft('Gus G. in 2013 used [gear](other)'), /link/);
+  const input = reviewInput('guitar', {slug:'gus-g'}, {}, []);
+  assert.match(input, /In YEAR, Gus G\./);
 });
 
 function sandbox(t) {
@@ -177,17 +205,35 @@ if (process.env.GH_TOKEN || process.env.CLAUDE_CODE_OAUTH_TOKEN_2) process.exit(
 const {artist} = JSON.parse(fs.readFileSync(0,'utf8').trim().split('\\n').at(-1));
 fs.appendFileSync('called',artist.slug+'\\n');
 if (fs.existsSync('trigger')) fs.writeFileSync('alert','active');
+const fault = fs.existsSync('invalid') && fs.readFileSync('invalid','utf8');
+if (fault === 'json') { console.log('{"a":DRAFT}'); process.exit(0); }
 console.log(JSON.stringify({year:2013, context:'Interview', summary:'Document a rehearsal',
-  source:'https://example.org/2013',answer:artist.name+' described the 2013 rehearsal setup.',
+  source:fault === 'source' ? 'private fixture' : 'https://example.org/2013',
+  answer:artist.name+(fault === 'year' ? ' private fixture 2012' : ' described the 2013 rehearsal setup.'),
   evidence:'Interview passage one',checked:'Compared both timelines',change:'Explain the rehearsal setup'}));
 `,{mode:0o700});
   const run = lane => execFileSync(process.execPath,['--import',file('clock.mjs'),
     resolve('.agents/scripts/rig-editor.mjs'),lane],{cwd:dir,env,encoding:'utf8',stdio:'pipe'});
+  // A rejected draft must stay eligible and must never leak to the job log.
+  const faults = [['year',/selected year/], ['json',/invalid JSON/], ['source',/Invalid source/]];
+  for (const [fault,diagnostic] of faults) {
+    writeFileSync(file('invalid'),fault);
+    assert.throws(() => run('guitar'), error => {
+      assert.match(error.stderr,diagnostic);
+      assert.doesNotMatch(error.stdout+error.stderr,/private fixture|DRAFT|never-share/);
+      return true;
+    });
+  }
+  assert.equal(read(file('called')).trim().split('\n').length,faults.length);
+  assert.throws(() => read(file('filed')), {code:'ENOENT'});
+  assert.equal(read(log),'[]');
+  assert.equal(read(file('.agents/seo/rig-reviews.json')),'{}');
+  rmSync(file('invalid'));
   for (const lane of ['drums','guitar']) {
     run(lane);
     assert.match(run(lane),/already recorded/);
   }
-  assert.equal(read(file('called')).trim().split('\n').length,2);
+  assert.equal(read(file('called')).trim().split('\n').length,faults.length + 2);
   assert.deepEqual(JSON.parse(read(log)).map(r=>[r.lane,r.slot,r.result]),
     [['drums','early','proposed'],['guitar','early','proposed']]);
   const issued = read(file('filed'));
@@ -200,7 +246,7 @@ console.log(JSON.stringify({year:2013, context:'Interview', summary:'Document a 
   writeFileSync(file('.agents/ceo/metrics.md'),metrics.replace('01:04','13:04'));
   writeFileSync(file('gh'),read(file('gh')).replace(watch.updated_at,'2026-12-15T08:18:00Z'));
   assert.match(run('drums'),/Search decline/);
-  assert.equal(read(file('called')).trim().split('\n').length,3);
+  assert.equal(read(file('called')).trim().split('\n').length,faults.length + 3);
   assert.equal(JSON.parse(read(log)).length,2);
   assert.equal(read(file('filed')),issued);
 });

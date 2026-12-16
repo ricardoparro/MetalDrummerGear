@@ -64,6 +64,33 @@ function field(value, max = 4000) {
   return value.trim().replace(/\s+/g,' ');
 }
 
+function draftAnswer(value, artist, year) {
+  if (!artist) throw Error('Unknown gear review artist');
+  if (typeof value !== 'string' || value.trim().length < 8) throw Error('Missing or incomplete editor answer');
+  if (value.length > 600) throw Error('Editor answer exceeds 600 characters');
+  const text = field(value, 600).normalize('NFC');
+  if (/https?:\/\/|\[[^\]]+\]\(/i.test(text)) throw Error('Editor answer contains a link, use the source field');
+  if (!new RegExp('\\b' + year + '\\b').test(text)) throw Error('Editor answer is missing the selected year');
+  const words = text.split(/\s+/).length;
+  if (words > 70) throw Error('Editor answer exceeds 70 words (' + words + ')');
+
+  // Restore only the period of a standalone final initial. Never insert an
+  // absent name, fold accents or allow a prefix like "Gus Guitars" to match.
+  const initial = /\s\p{Lu}\.$/u.test(artist);
+  const stem = initial ? artist.slice(0,-1) : artist;
+  let named = false;
+  const draft = text.replaceAll(stem, (match, offset) => {
+    const after = text.slice(offset + match.length);
+    if (/[\p{L}\p{M}\p{N}_-]$/u.test(text.slice(0,offset)) ||
+        /^(?:[\p{L}\p{M}\p{N}_-]|\.[\p{L}\p{N}])/u.test(after)) return match;
+    named = true;
+    return initial && !after.startsWith('.') ? artist : match;
+  });
+  if (!named) throw Error('Editor answer is missing the exact artist name');
+  if (draft.length > 600) throw Error('Editor answer exceeds 600 characters');
+  return draft;
+}
+
 export function proposal(slug, answer, past, today, lane = 'guitar') {
   const { prefix, path, scope } = lanes[lane];
   if (answer.skip) return { skip: field(answer.skip) };
@@ -74,14 +101,13 @@ export function proposal(slug, answer, past, today, lane = 'guitar') {
   if (context === 'Studio' && /\b(music video|video shoot|promo video|video clip)\b/i.test(
     [answer.summary, answer.evidence, answer.change, answer.answer].join(' ')))
     return { skip: 'Separate video appearance from studio evidence and verify recording use.' };
-  const url = new URL(field(source, 500));
+  const link = field(source, 500);
+  if (!URL.canParse(link)) throw Error('Invalid source');
+  const url = new URL(link);
   if (url.protocol !== 'https:' || !url.hostname.includes('.') || url.username || url.password)
     throw Error('Invalid source');
-  const draft = field(answer.answer, 600);
   const artist = lanes[lane].catalog.find(item => item.slug === slug)?.name;
-  if (!artist || !draft.includes(artist) || !new RegExp('\\b' + year + '\\b').test(draft) ||
-      draft.split(/\s+/).length > 70 || /https?:\/\/|\[[^\]]+\]\(/i.test(draft))
-    throw Error('Expected a concise, dated answer naming the artist');
+  const draft = draftAnswer(answer.answer, artist, year);
   // Keep the full summary in the issue even if research produces a long headline.
   const summary = field(answer.summary);
   const headline = summary.length > 100 ? summary.slice(0,100).replace(/\s+\S*$/, '') + '…' : summary;
@@ -141,9 +167,11 @@ function driftReport() {
 export function reviewInput(lane, target, history, past) {
   const { catalog } = lanes[lane];
   const { slug } = target;
+  const artist = catalog.find(g => g.slug === slug);
   return read('.agents/seo/' + lane + '-editor.md') + '\n' + read('.agents/seo/rig-editor.md') + '\n' + JSON.stringify({
-    target, artist: catalog.find(g => g.slug === slug), entries: lane === 'guitar' ? rigs[slug] : undefined,
+    target, artist, entries: lane === 'guitar' ? rigs[slug] : undefined,
     previous: history[slug], priorIssues: past.slice(0,10).map(i => i.title),
+    answerStart: 'In YEAR, ' + artist.name + ' ',
   });
 }
 
@@ -186,7 +214,14 @@ function run(lane) {
     input, encoding: 'utf8', cwd: RUNNER_TEMP, timeout: 600000,
     env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL: process.env.CLAUDE_MODEL || 'claude-fable-5-2' },
   });
-  const result = proposal(slug, JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1)), prior, today, lane);
+  let answer;
+  try {
+    answer = JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
+  } catch {
+    // Node's parser includes fragments of the untrusted response in its exception.
+    throw Error('Gear editor returned invalid JSON');
+  }
+  const result = proposal(slug, answer, prior, today, lane);
   if (pick(new Date())?.slug !== slug)
     return console.log('Queue changed, holding this review.');
   const updated = logReview(activity, {date:today, lane, slot, slug,

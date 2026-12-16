@@ -11570,9 +11570,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2014–Present',
         startYear: 2014,
         endYear: 2026,
-        description: 'Hellhammer\'s modern era refines rather than reinvents his platform — Sonor SQ2 Heavy Beech and an Axis double bass pedal remain his confirmed current setup. Mayhem\'s "Esoteric Warfare" (2014) and "Daemon" (2019) balance the band\'s black metal identity with surprising melodic and textural range, and his performances continue to combine extreme blast-beat velocity with dynamic subtlety. He remains famous for playing barefoot, citing the direct tactile feedback through the pedal as essential to his tempo accuracy at 200+ BPM.',
+        description: 'Hellhammer\'s modern era refines rather than reinvents his platform — Sonor SQ2 Heavy Beech and an Axis double bass pedal remain his confirmed current setup. Mayhem\'s "Esoteric Warfare" (2014) and "Daemon" (2019) balance the band\'s black metal identity with surprising melodic and textural range, and his performances continue to combine extreme blast-beat velocity with dynamic subtlety. He remains famous for playing barefoot, citing the direct tactile feedback through the pedal as essential to his tempo accuracy at 200+ BPM. In a July 2019 Eternal Terror interview, Hellhammer said he had recorded the drums for Mayhem\'s then-unreleased album three weeks earlier at Necromorbus Studio in Stockholm, and that the drumming would be all old school, with lots of De Mysteriis-inspired sounds and no triggered bass drums. Asked in the same interview about his endorsements, he listed Sonor drums, Paiste cymbals, Axis pedals, Vic Firth sticks, Remo heads and Roland electronics to trigger the bass drums. The Roland listing is an endorsement only: the interview gives no model, does not say where he uses the triggers, and does not name the album.',
         albums: ['Esoteric Warfare (2014)', 'Daemon (2019)'],
         tours: ['Mayhem world tours 2014–present', 'Dimmu Borgir festival dates 2014–present'],
+        evidence: [
+          { label: 'Eternal Terror · Hellhammer interview on the new Mayhem album and his endorsements (July 2019)', url: 'https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/' },
+        ],
         image: null,
 
         gear: {
@@ -11612,6 +11615,12 @@ export const DRUMMER_EVOLUTION = {
             notes: 'Reliable head choice maintained through the modern touring era.',
             change: null,
           },
+          electronics: {
+            item: 'Roland electronics for triggering the bass drums (2019 endorsement listing, model not stated)',
+            details: 'Named by Hellhammer among his endorsements in a July 2019 Eternal Terror interview',
+            notes: 'An endorsement listing, not a documented session: in the same interview he said the Mayhem album he had just tracked at Necromorbus Studio in Stockholm would not have triggered bass drums. The interview does not say where the Roland triggers are used.',
+            change: null,
+          },
         },
 
         estimatedCost: {
@@ -11625,6 +11634,8 @@ export const DRUMMER_EVOLUTION = {
           'Sonor SQ2 and Axis double pedal confirmed as current setup',
           'Paiste RUDE Series cymbals define the modern rig\'s sonic character',
           '35+ years as Mayhem\'s drummer — the longest tenure in the band\'s history',
+          '2019 interview: new Mayhem album drums tracked at Necromorbus Studio, Stockholm, described as old school with no triggered bass drums',
+          '2019 interview: Roland bass drum trigger electronics listed among his endorsements, model not stated',
         ],
 
         quote: {

@@ -186,7 +186,15 @@ function run(lane) {
     input, encoding: 'utf8', cwd: RUNNER_TEMP, timeout: 600000,
     env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL: process.env.CLAUDE_MODEL || 'claude-fable-5-2' },
   });
-  const result = proposal(slug, JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1)), prior, today, lane);
+  let result;
+  try {
+    result = proposal(slug, JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1)), prior, today, lane);
+  } catch (err) {
+    // A rejected answer (bad format, unverifiable date/source) is a hold, not
+    // an infra failure — don't let one bad reply crash the scheduled run.
+    console.error('Rejected unverifiable research answer for', slug + ':', err.message);
+    result = { skip: 'Rejected unverifiable research answer: ' + err.message };
+  }
   if (pick(new Date())?.slug !== slug)
     return console.log('Queue changed, holding this review.');
   const updated = logReview(activity, {date:today, lane, slot, slug,

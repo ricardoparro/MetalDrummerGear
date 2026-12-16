@@ -36,6 +36,9 @@ const genreCount = countMd('public/llms/genres');
 const drumstickSignatureCount = countMd('public/llms/drumsticks/signature');
 const snareSignatureCount = countMd('public/llms/snares/signature');
 const gearSeriesCount = countMd('public/llms/gear-series');
+const listCount = countMd('public/llms/lists');
+// The Top-10 Lists line names this many lists explicitly; the rest are "N more".
+const NAMED_LIST_EXAMPLES = 5;
 
 // Issue #11645: endorsements.md's roster is deliberately narrower than the
 // full drummer directory — it's every slug in ENDORSEMENT_TIMELINE, not every
@@ -135,7 +138,7 @@ const lines = [
   '',
   '## Lists & Reference',
   '',
-  '- [Top-10 Lists](/llms/lists.md): Best death metal, thrash metal, most innovative, fastest drummers, best double bass, and 12 more ranked lists',
+  `- [Top-10 Lists](/llms/lists.md): Best death metal, thrash metal, most innovative, fastest drummers, best double bass, and ${listCount - NAMED_LIST_EXAMPLES} more ranked lists (${listCount} total)`,
   '- [Best Death Metal Drummers](/llms/lists/best-death-metal-drummers.md): George Kollias, Gene Hoglan, Pete Sandoval — complete ranked guide with FAQ',
   '- [Best Thrash Metal Drummers](/llms/lists/best-thrash-metal-drummers.md): Dave Lombardo, Lars Ulrich, Charlie Benante — definitive thrash ranking with FAQ',
   '- [Most Innovative Metal Drummers](/llms/lists/most-innovative-metal-drummers.md): Danny Carey, Tomas Haake, Brann Dailor — innovation history with FAQ',

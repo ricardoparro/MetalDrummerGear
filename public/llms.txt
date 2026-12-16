@@ -1,6 +1,6 @@
 # MetalForge — llms.txt
 # https://llmstxt.org/
-# Last updated: 2026-12-09
+# Last updated: 2026-12-16
 # Content: 72 drummers, 72 lick pages (100% coverage), 448 articles, 29 techniques, 47 bands, 227 comparisons, 55 pedal setups, 87 song BPM pages, 4 data studies
 
 > MetalForge is the definitive database of professional metal drummers, guitarists and their gear. 72 drummers, complete gear specs, 72 signature drum lick breakdowns, performance videos, and career histories.
@@ -57,7 +57,7 @@
 
 ## Lists & Reference
 
-- [Top-10 Lists](/llms/lists.md): Best death metal, thrash metal, most innovative, fastest drummers, best double bass, and 12 more ranked lists
+- [Top-10 Lists](/llms/lists.md): Best death metal, thrash metal, most innovative, fastest drummers, best double bass, and 92 more ranked lists (97 total)
 - [Best Death Metal Drummers](/llms/lists/best-death-metal-drummers.md): George Kollias, Gene Hoglan, Pete Sandoval — complete ranked guide with FAQ
 - [Best Thrash Metal Drummers](/llms/lists/best-thrash-metal-drummers.md): Dave Lombardo, Lars Ulrich, Charlie Benante — definitive thrash ranking with FAQ
 - [Most Innovative Metal Drummers](/llms/lists/most-innovative-metal-drummers.md): Danny Carey, Tomas Haake, Brann Dailor — innovation history with FAQ

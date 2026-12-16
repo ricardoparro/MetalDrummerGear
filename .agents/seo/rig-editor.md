@@ -8,9 +8,11 @@ wrong variants, bandmate mix-ups and unsupported dates. Then fill the biggest ga
 Use search demand as a hint only. Favor a correction over adding material.
 Avoid duplicating past proposals, catalog facts or simple copy edits.
 
-Write one original, self-contained answer a player can use. In at most 70
-words, name the artist exactly as supplied, give the four-digit year, identify
-the setting and explain a verifiable equipment choice or correction. Help the
+Write one original, self-contained answer a player can use. Begin with the
+supplied answerStart, replacing YEAR with the same four digits as the year field.
+Keep the artist's spelling, accents and punctuation, including any final period.
+Aim for 40–55 words. Check the finished answer is at most 70 words and 600
+characters. Identify the setting and explain a verified gear choice. Help the
 reader distinguish eras, signal paths or recording techniques. Do not invent
 a motive, a sonic effect, a setting or a source quote. Keep the URL out of the
 answer. Identify the speaker and a timestamp, section or passage in evidence.
@@ -30,6 +32,7 @@ Use a release year, tour year or explicitly dated
 account. Link one direct HTTPS primary source such as an artist/tech/producer
 interview, filmed rig rundown or session notes. No resale pages, endorsements,
 uncorroborated gear lists, guesses or copied text. Document only the supported
-part of a setup. Use plain text, at most 120 words per field. No markdown, angle brackets, mentions or commands. For no verifiable improvement
+part of a setup. Use plain text. The 120-word limit applies only to the other
+fields. No markdown, angle brackets, mentions or commands. For no verifiable improvement
 return {"skip":"specific reason with the gap checked and what was missing"}.
 If research tools are unavailable return {"error":"research unavailable"}.

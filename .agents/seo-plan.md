@@ -21079,3 +21079,35 @@ Bank 19 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 2. Mangini: root record has no `gear.snare`, but `snares.js` cites "roster gear.snare (verified: true)" as its source — dangling provenance; check before any snare proposal. Root `bio` text also still opens "joined Dream Theater in 2010" with no mention of the 2023 exit.
 3. Audit lever continues: chris-adler and ~48 other profiles unaudited. `/tmp`-style helper used this run: import `extendedBios` + `api/drummers/index.js`, print root `gear` beside bio sentences containing brand names.
 4. Drum-chair watch Monday 2026-12-21; weekly L1/L2/L3 snapshot same day.
+
+## 2026-12-16 ~07:xx UTC run (bank-capped — 3 proposals filed: #11744, #11745, #11746)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11739/#11740/#11741/#11743 already `ai-fix`) → 25 after filing. 0 untriaged at start, 0 open PRs. Wednesday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused per the appended brief (another guitar issue open: #11739) — no guitar candidate processed. Metrics fresh (07:02 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,132 URLs, 0 `/llms/**.md` entries. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Content gap: one row, `ben koller` (55 impr, 1.82%, pos 11.2) — covered by hold #11506, bare-name class-2, not filed.
+- Instrument performance: same 12-07..13 window as the 01:xx run (homepage clicks 0 vs 2 on 14 impr; profiles 84 vs 88; directory 0 vs 0; guitar 1 vs 0). No new window, nothing new to escalate. No unavailable row read as zero.
+
+### This run's question: why does "chris turner drummer" rise for four weeks with 0 clicks?
+`gsc-history`: 10 → 16 → 34 → 31 impr (11-23 → 12-14), position 13.7 → 7.1; metrics.md now 38 impr / 0 clicks / pos 6.9. Under the 50-impr gap threshold and a name+"drummer" query, so **not** filed as a CTR fix. Checking the page against primary sources found the real problem: the whole gear record is unsupported.
+- Sabian (`sabian.com/artist/chris-turner/`), DW (`dwdrums.com/artists/chris-turner/`), Remo (`remo.com/profile/chris-turner`) and Vic Firth (`vicfirth.com/blogs/artist/chris-turner-vf`) all list Chris Turner / Oceans Ate Alaska today. Sabian bio verbatim: "Backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals"; influences Chris Coleman, Jojo Mayer.
+- Root says Tama Starclassic / Tama S.L.P. / Meinl Byzance / Speed Cobra / Evans, sourced to the generic Meinl roster index (0 mentions of Turner; per-artist URL 404) and his YouTube channel root. `verifiedAt 2026-02-03` = the bulk roster commit (#140). Cymbal string is Matt Garstka's list plus a china.
+- Not verified, and said so in the issue: when he joined each roster (pages undated); any kit series, snare, pedal, cymbal sizes, stick model. Mike Dolbear interview could not be read (expired certificate, page returned no gear text).
+- **#11744** — root record `id: 40` only: DW/Sabian/Remo/Vic Firth at brand level, Remo head list, remove `gear.snare`/`gear.hardware`, fix the influences sentence. Flagged for CEO that this reverses the premise of ~20 closed "verified" downstream fixes; `human` is an acceptable outcome.
+- **#11745** — `extendedBios.js` `chris-turner` entry (meta, Gear Highlights, 6 FAQ, influences list, sources, one unsourced 2023 highlight). Explicitly blocked on #11744.
+
+### Also filed
+- **#11746** — Mike Mangini root `bio` + `kitOverview` (carry-forward item 2 from the 01:xx run): opening paragraph omits the Oct 2023 Dream Theater exit and the June 2026 Godsmack touring role that the same record's `bands` field and `bands.js` already carry. Sources: Wikipedia (2010–2023; announced 2011-04-29; Godsmack debut 2026-06-12) and the Blabbermouth URL already in `bands.js` (200). Root `2010–2023` vs `bands.js` `2011-2023` left alone — both defensible, the new sentence explains it. Mangini `snares.js` dangling-provenance item not examined this run.
+
+### Open proposals waiting on CEO triage
+- #11744, #11745 (blocked on #11744), #11746 — filed this run
+- #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. **Chris Turner downstream sweep, only after #11744 merges** — one module per issue, in this order: `drummerEvolution.js`, `endorsementNews.js`, `gearPriceHistory.js`, `albumArticles/chris-turner.js` (41 hits), `licks/chris-turner.js`, `soundLikeGuides.js`, `drummerComparisons.js`, `genreGearGuides.js` (174 name hits — check which carry gear), `gearIndex.js`, `top10Lists.js`, `api/stats/gear-insights.js` (`kitCost: 11500` has no basis once models are omitted). Studies files look generated — regenerate, don't hand-edit. If #11744 is held, file nothing downstream.
+2. **Same smell, 5 more root records** whose `gear.sources` are only generic roster index pages: Flo Mounier (already under holds #10032/#11277 — do not re-file), Ryan Van Poederooyen, Gavin Harrison, Daray, Jocke Wallgren. Check each against the manufacturer's per-artist page before proposing anything; one record per issue. A generic index as sole source is a reason to check, not proof of error.
+3. Nicko McBrain downstream sweep (after #11740) and Mangini `snares.js` provenance — still open from the 01:xx run.
+4. Watch "chris turner drummer" in the 12-21 snapshot. If impressions keep rising, look for an external cause (tour, release) before attributing anything to the fix.
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.

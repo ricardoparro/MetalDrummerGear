@@ -68,5 +68,12 @@
     "slot": "early",
     "slug": "gus-g",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-16",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "hellhammer",
+    "result": "proposed"
   }
 ]

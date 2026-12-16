@@ -3657,13 +3657,47 @@ export const DRUMMER_EVOLUTION = {
       },
 
       {
+        id: 'carey-2006-10000-days-studio',
+        era: '10,000 Days Studio Tracking',
+        years: '2006',
+        startYear: 2006,
+        endYear: 2006,
+        description: 'Danny Carey\'s drums for Tool\'s 2006 album 10,000 Days were tracked at O\'Henry Studios in Burbank, California, through the studio\'s 88-input API console. Engineer and mixer Joe Barresi told Mix that Carey wanted a different drum sound this time and asked to track on an API, so the band spent a couple of weeks on drums there. Because the kit was so large, Barresi leaned on close mics: three overheads (left, center and right), spot mics on the remaining cymbals, and a top and bottom mic on every tom, backed by room mics at three distances. Mix reports that all tracks went to Studer A827 tape machines. The article names no drum, snare, cymbal or drum-microphone brands, so none are listed here.',
+        albums: ['10,000 Days (2006)'],
+        tours: [],
+        evidence: [
+          { label: 'Mix · Joe Barresi on recording Tool’s 10,000 Days (July 2006)', url: 'https://www.mixonline.com/recording/making-tools-10000-days-365657' },
+        ],
+        image: null,
+
+        gear: {
+          electronics: {
+            item: 'Mandala electronic pads',
+            details: 'Pads triggering sounds Carey had sampled himself',
+            notes: 'Barresi described seeing these at a Tool rehearsal and credited the design to Carey\'s friend Vince De Franco. The 2006 article gives no Mandala version and does not itemize which album parts used the pads.',
+            change: null,
+          },
+        },
+
+        keyChanges: [
+          'Studio setup only: drums tracked at O\'Henry Studios, Burbank, on an 88-input API console that Carey requested',
+          'Close-miked kit with left, center and right overheads, cymbal spot mics, and toms miked top and bottom',
+          'Room mics placed fairly close, mid-room and very distant',
+          'Recorded to Studer A827 tape; Barresi shaped the drum sound mostly by swapping microphones, with only slight EQ',
+          'Mandala pads triggering Carey\'s own samples, seen by Barresi at rehearsal',
+        ],
+
+        videos: [],
+      },
+
+      {
         id: 'carey-2019-fear-inoculum',
         era: 'Fear Inoculum Era',
         years: '2019–Present',
         startYear: 2019,
         endYear: 2026,
         description: 'Why do the smallest drums have the thickest shells? On Tool’s 2023 tour, Danny Carey wanted the high toms of his Sonor SQ2 kit to carry over the guitar and bass amps. Thicker shells helped them cut through. He found that thinner shells gave his floor toms and kick drums a lower resonant pitch.',
-        albums: ['10,000 Days (2006)', 'Fear Inoculum (2019)'],
+        albums: ['Fear Inoculum (2019)'],
         tours: ['10,000 Days Tour', 'Fear Inoculum World Tour'],
         evidence: [
           { label: 'MusicRadar · Danny Carey and tech Joe Slaby on Tool’s 2023 touring kit', url: 'https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby' },

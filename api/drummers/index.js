@@ -1107,6 +1107,16 @@ const drummers = [
         notes: 'Lateralus features legendary polyrhythmic drumming on tracks like "Ticks & Leeches" and the title track.'
       },
       {
+        era: '10,000 Days Studio Tracking',
+        years: '2006',
+        description: 'Danny Carey’s drums for Tool’s 2006 album 10,000 Days were tracked at O’Henry Studios in Burbank on an 88-input API console he had asked to use. Engineer Joe Barresi close-miked the large kit with left, center and right overheads, cymbal spot mics, top and bottom mics on every tom and room mics at three distances.',
+        albums: ['10,000 Days'],
+        gear: {
+          hardware: 'Mandala electronic pads triggering Carey’s own samples (seen by Barresi at rehearsal)'
+        },
+        notes: 'Source: Joe Barresi in Mix, July 2006. Mix reports the tracks went to Studer A827 tape. The article names no drum, snare or cymbal brands and no Mandala version.'
+      },
+      {
         era: '10,000 Days & Hiatus',
         years: '2006-2019',
         description: 'Despite Tool\'s long hiatus, Danny refined his setup and performed with Volto! and other projects.',
@@ -1115,7 +1125,7 @@ const drummers = [
           drums: 'Sonor SQ2 Heavy Beech',
           snare: 'Sonor Danny Carey Signature 14x8" Bronze',
           cymbals: 'Paiste Signature Series (15" Sound Edge Hi-Hats, various crashes, 22" Dry Heavy Ride)',
-          hardware: 'Sonor Giant Step Twin Effect Double Pedal, Mandala Drum v3',
+          hardware: 'Sonor Giant Step Twin Effect Double Pedal, Mandala electronic pads',
           sticks: 'Vic Firth Danny Carey Signature'
         },
         notes: '10,000 Days showcased Danny\'s most mature playing, particularly on "Rosetta Stoned" and "Right in Two".'

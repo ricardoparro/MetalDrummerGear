@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-15
+# Last Updated: 2026-12-16
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -2344,6 +2344,10 @@ Albums: Ænima, Lateralus
 - Drums: Sonor SQ2
 - Snare: Sonor Bronze 14x8"
 - Cymbals: Paiste Signature Series (Sound Edge Hi-Hats, Power crashes, Dry Heavy Ride)
+
+**10,000 Days Studio Tracking (2006)**
+Danny Carey’s drums for Tool’s 2006 album 10,000 Days were tracked at O’Henry Studios in Burbank on an 88-input API console he had asked to use. Engineer Joe Barresi close-miked the large kit with left, center and right overheads, cymbal spot mics, top and bottom mics on every tom and room mics at three distances.
+Albums: 10,000 Days
 
 **10,000 Days & Hiatus (2006-2019)**
 Despite Tool's long hiatus, Danny refined his setup and performed with Volto! and other projects.
@@ -24102,4 +24106,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-15
+# Generated: 2026-12-16

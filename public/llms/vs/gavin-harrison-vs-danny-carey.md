@@ -11,9 +11,9 @@ Gavin Harrison (Porcupine Tree / King Crimson) vs Danny Carey (Tool) — two of 
 ## Gavin Harrison Setup
 
 - **Drums:** Sonor SQ2 Series
-- **Cymbals:** Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China)
+- **Cymbals:** Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5")
 - **Snare:** Sonor Gavin Harrison Signature 12x5" & 14x5.25"
-- **Pedals/Hardware:** Sonor Perfect Balance Pedal, Sonor 600 Series Hardware
+- **Pedals/Hardware:** Tama Speed Cobra pedals, Gibraltar hardware (2018 King Crimson tour kit)
 - **Sticks:** Vic Firth Gavin Harrison Signature
 
 ## Danny Carey Setup
@@ -64,4 +64,4 @@ A: Carey's odd-time compositions (Tool's Lateralus follows the Fibonacci sequenc
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

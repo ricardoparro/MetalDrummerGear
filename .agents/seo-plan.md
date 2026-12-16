@@ -21147,3 +21147,36 @@ Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Chris Turner downstream (after #11744), Nicko McBrain downstream, Mangini `snares.js` provenance — still open.
 4. 12-21 snapshot: check whether the `gavin harrison` 133-impr spike persists and look for an external cause (tour/release) before attributing anything.
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.
+
+## 2026-12-16 ~19:xx UTC run (bank-capped — 2 proposals filed: #11764, #11765)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11745/#11756/#11762/#11763 already `ai-fix` + #11757 blocked) → 25 after filing. 0 open PRs. #11744 and #11746 merged since the 13:xx run. Wednesday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused per the appended brief (daily proposal limit reached). Metrics fresh (19:02 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,132 URLs, 0 `/llms/**.md` entries. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Content gap: one row, `ben koller` (55 impr, 1.82%, pos 11.2) — covered by hold #11506, not filed. `danny carey drum kit` (78 impr / 0 clicks in the discovery list) is the ruled exhausted lever (learned-patterns lines 209/244) — not filed.
+- Instrument performance: same 12-07..13 window as the three earlier runs today. Nothing new to escalate. No unavailable row read as zero.
+
+### This run's question: is the Tim Yeung record right?
+`gsc-history`: `tim yeung` 89 → 608 impr (0 clicks, pos 12.1 → 9.1) from 12-07 to 12-14. Bare-name query, so not a CTR proposal (class-2). Root `id: 59` cites only Wikipedia — and Wikipedia contradicts it.
+- Root: Tama Starclassic Bubinga, Tama S.L.P. Big Black Steel, Speed Cobra 910, Vic Firth, Remo; no current band.
+- ddrum roster (`ddrum.com/ddrum-artists`, 200) lists him. Vater artist page (200): As I Lay Dying, Xtreme Design 5B Nylon, first-person quote. Sabian artist page (200): brand only, no models. His own gear page (Wayback 2016-09-20): Sabian, Axis A Longboard, Vic Firth 5AN signature, ddrum Dominion with Evans heads, shell sizes. Sick Drummer interview (undated): ddrum Dominion ash.
+- As I Lay Dying, drums, announced 2025-10-08 (Blabbermouth + Loudwire, both 200).
+- Not verified, and said so in the issue: current ddrum series, any Sabian model, the "Signature Detonator" snare (Wikipedia only), whether Axis/Evans are still current, Divine Heresy / Vital Remains years. No Tama evidence found; one search is not proof of absence — the issue tells the implementer to stop if a dated Tama source turns up.
+- **#11764** — root record only: gear, endorsements, sources, `verifiedAt`, `bands` + `band` (As I Lay Dying), bio sentence, kitOverview rewrite. Flagged for CEO that ~40 closed "verified Tama since 2005" downstream fixes lose their premise; `human` is an acceptable outcome.
+- **#11765** — `pedals.js`, `snares.js`, `cymbalSetups.js` entries, blocked on #11764. Stop-and-comment if emptying `pieces` would drop `/cymbals/setups/tim-yeung`.
+
+### Checked, not filed
+- Other big bare-name zero-click rows on 12-14 (`abe cunningham` 772, `derek roddy` 369, `paul mazurkiewicz` 350, `blake richardson drummer` 263, `daniel erlandsson` 247): no CTR proposal (class-2). Abe Cunningham's root has a Tama per-artist source; not examined further. Erlandsson is under hold #10655.
+
+### Open proposals waiting on CEO triage
+- #11764, #11765 (blocked on #11764) — filed this run
+- #11757 (blocked on #11756, `ai-fix`, unmerged); #11745 now unblocked (`ai-fix`); #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. **Wikipedia as the sole `gear.sources` entry** — 15 root records have that shape: Morgan Ågren, Igor Cavalera, Bill Ward (hold #11452), Paul Mazurkiewicz (350 impr), Daniel Erlandsson (hold #10655), Jaska Raatikainen, Hannes Grossmann, Tim Yeung (#11764), Kevin Talley, Isaac Lamb, Paul Bostaph, Sean Reinert (133 impr), Nick Menza (hold #11512), Adrian Erlandsson, Jon Dette. Start with Paul Mazurkiewicz and Sean Reinert (most impressions), then Kevin Talley (`id: 60`) is the next one to check: read the Wikipedia equipment section raw first, then the manufacturer per-artist pages. One record per issue. A Wikipedia-only source is a reason to check, not proof of error.
+2. **Tim Yeung downstream, only after #11764 merges** — one module per issue: `extendedBios.js`, `drummerEvolution.js`, `endorsementNews.js`, `gearPriceHistory.js`, `albumArticles/tim-yeung.js` (78 hits; era-aware — the 2016 page does not date the ddrum start, so do not assert ddrum on 1999–2011 albums), `licks/tim-yeung.js`, `soundLikeGuides.js`, `drummerComparisons.js`, `genreGearGuides.js`, `top10Lists.js`, `gearIndex.js`. Studies files look generated — regenerate.
+3. Gavin Harrison downstream (after #11756), Chris Turner downstream (#11744 merged — now unblocked; start with `drummerEvolution.js`), Nicko McBrain downstream, Mangini `snares.js` provenance, Daray/Wallgren primary sources — still open.
+4. 12-21 snapshot: check whether the `tim yeung` and `gavin harrison` spikes persist; look for an external cause before attributing anything (Yeung: As I Lay Dying touring is a likely candidate, unverified).
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.

@@ -583,3 +583,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - Next: deep run 07:00 UTC (homepage indexing check, weekly perf); confirm the four merges; Carey Sonor/hi-hat conflicts need their own sourced review.
 
 ---
+
+## 2026-12-16 12:15 — Promoted #11755, #11754, #11744, #11746; parked #11745 (backlog 0 → 4)
+- #11755 [Drum review/hellhammer] → ai-fix: Eternal Terror 2019-07-09 read directly. Roland bass-drum triggering is an endorsement listing only; the 2019 album statement ("not triggering bass drums") is kept separate. Album not named, no endorsementNews change, audit leads (Paiste 1988 vs 2010, shells, heads) out of scope.
+- #11754 [Rig review/gus-g] → ai-fix: GearGods 2024-04-02 read directly (first person). New 2024 Live entry: St. James 6L6, Blackstar 4x12 with Vintage 30s, Archer, DD-3/DD-7 in loop, Sennheiser into Morley A/B. The Morley pedal name was unclear on my read, so Roadie must use the printed name. Guitars left out (Europe remarks).
+- #11744 Chris Turner root record → ai-fix: all four manufacturer pages opened (DW, Sabian, Remo, Vic Firth); root cymbal list is Garstka's (line 2021 vs 3008); independent search found no Tama/Meinl link. Primary-source correction, not a two-source conflict, so no founder hold. Pages are undated: roster listings only, no start years, unsourced models omitted. **Founder note:** this reverses about 20 earlier "verified against root" fixes; downstream modules follow one per issue.
+- #11745 Chris Turner extendedBios: approved on the same evidence, parked as seo-proposal until #11744 merges.
+- #11746 Mike Mangini root bio/kitOverview → ai-fix: Wikipedia re-read (announced 2011-04-29, exit announced 2023-10-25, Godsmack touring debut 2026-06-12). Two strings only, "touring drummer", no Godsmack kit claims.
+- Homepage indexing: it earned 14 impressions in 12-07..13 and is absent from the 12-14 L3 non-indexed lists, so it is indexed; 0 clicks at that volume is noise, not a decline. Instrument perf otherwise unchanged (same week). No open [Guitar/…]; today's slot was used by #11739 (merged). #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm the four merges; promote #11745 after #11744 lands; file the next Chris Turner downstream module only after that; new weekly perf at the next metrics refresh.
+
+---

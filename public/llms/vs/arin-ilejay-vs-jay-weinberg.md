@@ -11,7 +11,7 @@ Avenged Sevenfold's Arin Ilejay vs ex-Slipknot's Jay Weinberg. Two drummers who 
 ## Arin Ilejay Setup
 
 - **Drums:** DW Collector's Series
-- **Cymbals:** Zildjian (14" A Custom Mastersound Hi-Hats, 18" & 19" A Custom Crashes, 21" A Sweet Ride, 18" A Custom China)
+- **Cymbals:** Zildjian (14" A Custom Mastersound Hi-Hat Bottoms x2 as hi-hats, 10" FX Trashformer, 12" FX Oriental China Trash, 19" A Custom Projection Crashes x2, 20" A Custom Crashes x2, 19" A Ultra Hammered China, 20" A Custom China, 20" A Custom EFX + 18" A Custom Crash stack, 22" A Custom Rides x2)
 - **Snare:** DW Collector's Series
 - **Pedals/Hardware:** DW 9000 Series Double Pedal
 - **Sticks:** Promark 5B
@@ -67,4 +67,4 @@ A: Arin Ilejay held Avenged Sevenfold's drum chair for about four years (2011-20
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

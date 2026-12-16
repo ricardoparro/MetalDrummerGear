@@ -72,7 +72,7 @@ Pete Sandoval plays ddrum (specific series unconfirmed). The Terrorizer (ex-Morb
 Art Cruz plays Ludwig Drums. The Lamb of God drummer rounds out the kit with a Ludwig 14x6.5" Black Beauty snare and Zildjian (14" A Custom Mastersound Hi-Hats, 18" A Custom EFX, 18" A Custom Medium Crash, 19" A Custom Projection Crash, 20" A Custom Crash, 21" A Zildjian Mega Bell Ride, 19" A Ultra Hammered Chinas, 17" K China w/ EFX Holes, 10" Splash, FX Blast Bell) cymbals. [see /llms/drummers/art-cruz.md]
 
 ### What drums does Arin Ilejay use?
-Arin Ilejay plays DW Collector's Series. The ex-Avenged Sevenfold drummer rounds out the kit with a DW Collector's Series snare and Zildjian (14" A Custom Mastersound Hi-Hats, 18" & 19" A Custom Crashes, 21" A Sweet Ride, 18" A Custom China) cymbals. [see /llms/drummers/arin-ilejay.md]
+Arin Ilejay plays DW Collector's Series. The ex-Avenged Sevenfold drummer rounds out the kit with a DW Collector's Series snare and Zildjian (14" A Custom Mastersound Hi-Hat Bottoms x2 as hi-hats, 10" FX Trashformer, 12" FX Oriental China Trash, 19" A Custom Projection Crashes x2, 20" A Custom Crashes x2, 19" A Ultra Hammered China, 20" A Custom China, 20" A Custom EFX + 18" A Custom Crash stack, 22" A Custom Rides x2) cymbals. [see /llms/drummers/arin-ilejay.md]
 
 ### What drums does Navene Koperweis use?
 Navene Koperweis plays DW Drums Performance Series. The Entheos / ex-Animals as Leaders drummer rounds out the kit with a DW Performance 14x6.5" Steel snare and Meinl Byzance Series (15" Dual Hi-Hats, 18" & 19" Extra Dry Medium Crashes, 21" Transition Ride, 18" Extra Dry China, 10" Splash) cymbals. [see /llms/drummers/navene-koperweis.md]

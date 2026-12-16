@@ -19355,9 +19355,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2011–2015',
         startYear: 2011,
         endYear: 2015,
-        description: 'Avenged Sevenfold announced on January 20, 2011 that "former Confide drummer" Arin Ilejay would begin touring with the band, filling the seat vacated after Jimmy "The Rev" Sullivan\'s 2009 death and Mike Portnoy\'s session stint on "Nightmare" (2010). Ilejay was confirmed as a full-time member during the recording of "Hail to the King" (2013), which debuted at number one on the Billboard 200, and he built out a DW Collector\'s Series / Zildjian A Custom Mastersound rig for the album\'s touring cycle before the band announced their split in July 2015.',
+        description: 'Avenged Sevenfold announced on January 20, 2011 that "former Confide drummer" Arin Ilejay would begin touring with the band, filling the seat vacated after Jimmy "The Rev" Sullivan\'s 2009 death and Mike Portnoy\'s session stint on "Nightmare" (2010). Ilejay was confirmed as a full-time member during the recording of "Hail to the King" (2013), which debuted at number one on the Billboard 200, and he built out a DW Collector\'s Series / Zildjian A Custom Mastersound rig for the album\'s touring cycle before the band announced their split in July 2015. The one dated cymbal list for this era comes from the road: on Mayhem Festival 2014, Ilejay talked with Zildjian about his setup at the time, and Avenged Sevenfold\'s official site published it on September 29, 2014. His hi-hats were two 14" A Custom Mastersound hi-hat bottoms run as a pair; the crashes were doubled (two 19" A Custom Projection, two 20" A Custom), as were the rides (two 22" A Custom); the chinas were a 19" A Ultra Hammered and a 20" A Custom; and the effects were a 10" FX Trashformer, a 12" FX Oriental China "Trash" and a 20" A Custom EFX stacked with an 18" A Custom Crash. That list describes the 2014 festival rig only — it is not documented for his 2011 arrival or for the Hail to the King studio sessions.',
         albums: ['Avenged Sevenfold: Hail to the King (2013)'],
         tours: ['Hail to the King World Tour (2013–2015)'],
+        evidence: [
+          { label: 'Avenged Sevenfold (official site) · Zildjian\'s Sound Legacy With Arin Ilejay — Mayhem Festival 2014 cymbal setup (September 29, 2014)', url: 'https://mail.avengedsevenfold.com/news/zildjians-sound-legacy-with-arin-ilejay' },
+        ],
         image: null,
 
         gear: {
@@ -19374,9 +19377,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.NEW,
           },
           cymbals: {
-            item: 'Zildjian A Custom Series',
-            details: '14" A Custom Mastersound Hi-Hats, 18" & 19" A Custom Crashes, 21" A Sweet Ride, 18" A Custom China',
-            notes: 'Bright, cutting A Custom voicing suited to Hail to the King\'s arena-metal production.',
+            item: 'Zildjian A Custom and FX (Mayhem Festival 2014 live setup)',
+            details: '14" A Custom Mastersound Hi-Hat Bottoms x2 (as the hi-hat pair), 10" FX Trashformer, 12" FX Oriental China "Trash", 19" A Custom Projection Crashes x2, 20" A Custom Crashes x2, 19" A Ultra Hammered China, 20" A Custom China, 20" A Custom EFX + 18" A Custom Crash (stack), 22" A Custom Rides x2',
+            notes: 'Live setup as listed on Avenged Sevenfold\'s official site on September 29, 2014, from Ilejay\'s Mayhem Festival 2014 conversation with Zildjian. Dated to that 2014 tour only; his cymbal models for 2011–2013 and for the Hail to the King studio sessions are not documented.',
             change: CHANGE_TYPES.NEW,
           },
           hardware: {
@@ -19409,6 +19412,7 @@ export const DRUMMER_EVOLUTION = {
           'Began touring with Avenged Sevenfold in 2011',
           'Confirmed full-time member during Hail to the King (2013) recording sessions',
           'Hail to the King debuted at #1 on the Billboard 200',
+          'Mayhem Festival 2014: live Zildjian setup with paired 19" A Custom Projection and 20" A Custom crashes, two 22" A Custom rides and hi-hats made from two 14" Mastersound bottoms',
           'Band announced their split with Ilejay in July 2015',
         ],
 

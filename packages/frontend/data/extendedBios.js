@@ -2509,7 +2509,7 @@ His drumming style combines relentless blast beats, complex double bass patterns
       { slug: 'steve-vai', period: '1996-2000', role: 'Drummer' }
     ],
     metaTitle: 'Mike Mangini Drum Kit & Gear Setup — Godsmack & Dream Theater Drummer | MetalForge',
-    metaDescription: 'See what drum kit Mike Mangini (Godsmack) plays — Pearl Reference Series kit, Sabian HHX/AAX cymbals, Pearl Eliminator Redline pedal, and Vater Wicked Piston sticks. Complete gear guide.',
+    metaDescription: 'See what drum kit Mike Mangini (Godsmack) plays — Pearl Reference Pure kit, Sabian HHX/AAX cymbals, Pearl Eliminator Redline pedal, and Vater Wicked Piston sticks. Complete gear guide.',
     ogImage: '/images/drummers/mike-mangini.webp',
     sections: {
       overview: {
@@ -2582,7 +2582,7 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
         content: `Mike Mangini uses a massive Pearl Drums kit with numerous acoustic elements. His setup reflects his technical approach—designed for maximum efficiency and sonic variety.
 
 **Current Setup:**
-- **Drums**: Pearl Reference Series (custom configuration)
+- **Drums**: Pearl Reference Pure
 - **Snares**: Pearl Reference 14"x5" and 14"x6.5" (multiple)
 - **Cymbals**: Sabian (HHX Evolution, AAX X-Plosion crashes, custom hi-hats)
 - **Hardware**: Pearl Eliminator Redline Double Pedal
@@ -2614,9 +2614,9 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
         title: 'Frequently Asked Questions',
         items: [
           { q: 'What band does Mike Mangini play drums for?', a: 'Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack\'s touring drummer, and he continues to play with Extreme.' },
-          { q: 'What drums does Mike Mangini play?', a: 'Mike Mangini plays a Pearl Reference Series drum kit.' },
-          { q: 'What drum kit does Mike Mangini play?', a: 'Mike Mangini\'s drum kit is a Pearl Reference Series shell pack built around two signature-spec Pearl Reference brass snares (14"x5" and 14"x6.5"), with Remo drumheads (Emperor Coated / Powerstroke 3).' },
-          { q: 'What drum set does Mike Mangini play?', a: 'Mike Mangini\'s drum set pairs Pearl Reference Series shells and his two Pearl Reference brass snares with Sabian HHX and AAX Series cymbals.' },
+          { q: 'What drums does Mike Mangini play?', a: 'Mike Mangini plays a Pearl Reference Pure drum kit.' },
+          { q: 'What drum kit does Mike Mangini play?', a: 'Mike Mangini\'s drum kit is a Pearl Reference Pure shell pack built around two Pearl Reference brass snares (14"x5" and 14"x6.5"), with Remo drumheads (Emperor Coated / Powerstroke 3).' },
+          { q: 'What drum set does Mike Mangini play?', a: 'Mike Mangini\'s drum set pairs Pearl Reference Pure shells and his two Pearl Reference brass snares with Sabian HHX and AAX Series cymbals.' },
           { q: 'What cymbals does Mike Mangini use?', a: 'Mike Mangini uses Sabian HHX and AAX Series cymbals, including 14" HHX Evolution Hi-Hats, 17", 18", and 19" HHX Evolution Crashes, and a 21" HHX Raw Bell Dry Ride.' },
           { q: 'What hi-hats does Mike Mangini use?', a: 'Mike Mangini plays 14" Sabian HHX Evolution Hi-Hats, providing the crisp, articulate chick sound needed to cut through Dream Theater\'s dense, technical arrangements.' },
           { q: 'What snare drum does Mike Mangini use?', a: 'Mike Mangini plays two Pearl Reference brass snares — a 14"x5" and a 14"x6.5" — switching between them for different sonic needs.' },

@@ -14,3 +14,4 @@ These Wikimedia Commons photographs are resized as WebP files at 160 and 400 pix
 | [synyster-gates](https://commons.wikimedia.org/wiki/File:Synyster_Gates_in_2018.jpg) | © Markus Felix \| PushingPixels | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [nita-strauss](https://commons.wikimedia.org/wiki/File:Nita_Strauss_-_Wacken_Open_Air_2017_11.jpg) | © Frank Schwichtenberg | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [matt-heafy](https://commons.wikimedia.org/wiki/File:20140614-077-Nova_Rock_2014-Trivium-Matt_Heafy.JPG) | © Alfred Nitsch | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [mark-morton](https://commons.wikimedia.org/wiki/File:2015_RiP_Lamb_of_God_-_Mark_Morton_by_2eight_-_DSC5322.jpg) | © Stefan Brending (2eight) — Foto: Stefan Brending, Lizenz: Creative Commons by-sa-3.0 de | [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/legalcode) |

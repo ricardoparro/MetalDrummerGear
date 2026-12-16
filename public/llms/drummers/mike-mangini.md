@@ -28,11 +28,11 @@ Mike Mangini's drum kit and gear setup. Mike Mangini is a professional metal dru
 
 ## Kit Overview
 
-Mike Mangini plays a Pearl Reference Pure kit — a single-species maple configuration he switched to in 2019, succeeding the Masterworks Maple shells he used earlier in his Dream Theater tenure — complemented by Sabian HHX and AAX cymbals including 14" HHX Evolution Hi-Hats, 17"/18"/19" Evolution Crashes, and a 21" HHX Raw Bell Dry Ride. A Roland SPD-SX sampling pad integrates electronics into his hybrid setup, driven by Pearl Eliminator Redline double pedals — a configuration built for Dream Theater's complex progressive metal landscapes.
+Mike Mangini plays a Pearl Reference Pure kit — a single-species maple configuration he switched to in 2019, succeeding the Masterworks Maple shells he used earlier in his Dream Theater tenure — complemented by Sabian HHX and AAX cymbals including 14" HHX Evolution Hi-Hats, 17"/18"/19" Evolution Crashes, and a 21" HHX Raw Bell Dry Ride. A Roland SPD-SX sampling pad integrates electronics into his hybrid setup, driven by Pearl Eliminator Redline double pedals — the configuration he built during his Dream Theater years.
 
 ## Biography
 
-Mike Mangini (born April 18, 1963) is an American drummer who joined Dream Theater in 2010. A former Berklee College of Music professor, Mangini holds multiple world records for drumming speed. Before Dream Theater, he played with Steve Vai, Extreme, and Annihilator. His technical approach incorporates odd time signatures, complex polyrhythms, and innovative use of hybrid acoustic/electronic setups.
+Mike Mangini (born April 18, 1963) is an American drummer best known for his 2010–2023 tenure in Dream Theater; he was publicly announced as the band's drummer on April 29, 2011, and left when Mike Portnoy returned in October 2023. Since June 2026 he has been Godsmack's touring drummer. A former Berklee College of Music professor, Mangini holds multiple world records for drumming speed. Before Dream Theater, he played with Steve Vai, Extreme, and Annihilator. His technical approach incorporates odd time signatures, complex polyrhythms, and innovative use of hybrid acoustic/electronic setups.
 
 Mike Mangini (born April 18, 1963, in Newton, Massachusetts) is an American drummer who joined progressive metal legends Dream Theater in 2010, succeeding founding member Mike Portnoy. A former professor at Berklee College of Music, Mangini holds multiple world records for drumming speed and is widely regarded as one of the most technically proficient drummers alive.
 

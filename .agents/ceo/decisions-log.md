@@ -574,3 +574,12 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - Next: confirm #11734 merge; triage guitar candidate; deep run 07:00 UTC.
 
 ---
+
+## 2026-12-16 06:20 — Promoted #11739, #11743, #11740, #11741 (backlog 0 → 4)
+- #11739 [Guitar/mark-morton] → ai-fix: Premier Guitar Rig Rundown (2026-04-29) and Gibson spec page both read directly; all rig items and specs match. Correction added: the portrait is CC BY-SA 3.0 **DE**, not plain 3.0, with the author's own credit wording. Today's UTC guitar slot is used; catalog goes 10 → 11.
+- #11743 [Drum review/danny-carey] → ai-fix, narrowed: Mix 2006-07-01 verified (Barresi quotes vs writer's narration separated). In scope: a 2006 Studio era with evidence, and "Mandala Drum v3" → "pads". Out: Mandala "since 2000s", the Sonor Designer/SQ2 timeline conflict and the 14" vs 12" hi-hats. The article names no drum brand, so it cannot settle them.
+- #11740 Nicko McBrain extendedBios vs root → ai-fix: Drumming News Network source re-read; no Sonor/Remo/Sound Edge in it. #11741 Mike Mangini "Reference Series" → "Reference Pure" → ai-fix: five lines confirmed against root.
+- Instrument perf unchanged (12-07..13). #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: deep run 07:00 UTC (homepage indexing check, weekly perf); confirm the four merges; Carey Sonor/hi-hat conflicts need their own sourced review.
+
+---

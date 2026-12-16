@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-16 01:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-16 06:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,19 +8,19 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 886 |
-| Sessions | 995 |
-| Page views | 1,343 |
-| Engagement rate | 43.02% |
-| Avg session (s) | 112 |
+| Active users | 916 |
+| Sessions | 1,026 |
+| Page views | 1,406 |
+| Engagement rate | 43.57% |
+| Avg session (s) | 111 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 75 | 50 |
-| /drummers | 45 | 11 |
+| / | 84 | 56 |
+| /drummers | 56 | 16 |
 | /bpm | 28 | 3 |
-| /guitar | 27 | 7 |
+| /guitar | 28 | 8 |
 | /songs/fastest-metal-songs | 24 | 17 |
 | /articles/john-otto-drum-setup | 20 | 12 |
 | /drummer/frost | 18 | 4 |
@@ -31,20 +31,20 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 536 | 444 |
-| Direct | 449 | 433 |
-| Unassigned | 23 | 21 |
+| Organic Search | 557 | 464 |
+| Direct | 459 | 443 |
+| Unassigned | 25 | 22 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 261 | 235 |
-| Singapore | 233 | 233 |
+| United States | 280 | 253 |
+| Singapore | 237 | 237 |
 | United Kingdom | 62 | 39 |
-| Germany | 43 | 35 |
-| Canada | 35 | 30 |
+| Germany | 44 | 36 |
+| Canada | 37 | 32 |
 | Portugal | 27 | 15 |
 | France | 26 | 21 |
 | Australia | 19 | 17 |
@@ -54,43 +54,43 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 22,196 |
-| Clicks | 298 |
-| CTR | 1.34% |
-| Avg position | 8.4 |
+| Impressions | 26,407 |
+| Clicks | 372 |
+| CTR | 1.41% |
+| Avg position | 8.3 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| john otto drum kit | 16 | 2 | 12.50% | 4.0 |
-| limp bizkit drum kit | 11 | 2 | 18.18% | 3.7 |
-| matt garstka drum kit | 17 | 2 | 11.76% | 6.4 |
-| metalcore drum kit | 8 | 2 | 25.00% | 6.9 |
-| mike portnoy drum kit | 75 | 2 | 2.67% | 9.6 |
-| nick menza drum kit | 12 | 2 | 16.67% | 2.4 |
-| ben koller | 41 | 1 | 2.44% | 11.3 |
-| ben koller drum setup | 1 | 1 | 100.00% | 1.0 |
-| bill ward drum set | 7 | 1 | 14.29% | 5.3 |
-| black sabbath drum kit | 6 | 1 | 16.67% | 2.8 |
+| ben koller drum setup | 3 | 3 | 100.00% | 1.3 |
+| john otto drum kit | 19 | 2 | 10.53% | 4.2 |
+| john otto drum set | 9 | 2 | 22.22% | 7.6 |
+| limp bizkit drum kit | 12 | 2 | 16.67% | 3.5 |
+| matt garstka drum kit | 20 | 2 | 10.00% | 6.8 |
+| metalcore drum kit | 9 | 2 | 22.22% | 7.2 |
+| mike portnoy drum kit | 91 | 2 | 2.20% | 9.6 |
+| nick menza drum kit | 13 | 2 | 15.38% | 3.1 |
+| and justice for all drum kit | 2 | 1 | 50.00% | 3.5 |
+| ben koller | 55 | 1 | 1.82% | 11.2 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,282 | 87 | 1.38% | 7.9 |
-| gbr | 1,129 | 22 | 1.95% | 8.5 |
-| can | 1,031 | 20 | 1.94% | 7.5 |
-| deu | 742 | 19 | 2.56% | 8.4 |
-| ita | 322 | 13 | 4.04% | 7.9 |
-| aus | 691 | 11 | 1.59% | 8.2 |
-| fra | 334 | 9 | 2.69% | 8.0 |
-| esp | 197 | 8 | 4.06% | 7.0 |
-| grc | 134 | 7 | 5.22% | 7.4 |
-| jpn | 144 | 7 | 4.86% | 7.3 |
+| usa | 7,382 | 106 | 1.44% | 8.0 |
+| deu | 900 | 28 | 3.11% | 8.2 |
+| gbr | 1,368 | 27 | 1.97% | 8.7 |
+| can | 1,206 | 26 | 2.16% | 7.5 |
+| aus | 804 | 17 | 2.11% | 8.1 |
+| ita | 384 | 14 | 3.65% | 7.7 |
+| fra | 404 | 10 | 2.48% | 7.8 |
+| nld | 384 | 10 | 2.60% | 7.8 |
+| esp | 224 | 8 | 3.57% | 7.5 |
+| grc | 165 | 8 | 4.85% | 7.3 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| joey jordison drum set | 66 | 1.52% | 11.1 | open issue to answer better |
+| ben koller | 55 | 1.82% | 11.2 | open issue to answer better |
 
 ## Instrument performance
 2026-12-07 – 2026-12-13 vs previous seven days. Selected paths only. — means unavailable.

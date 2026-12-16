@@ -68,7 +68,7 @@ Double-bass pedals and hardware built to survive sustained metal abuse.
 ### Tama
 Brand page: [/brands/tama](https://metalforge.io/brands/tama)
 
-Used by 22 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Dave Lombardo](/llms/drummers/dave-lombardo.md), [Tomas Haake](/llms/drummers/tomas-haake.md), [Eloy Casagrande](/llms/drummers/eloy-casagrande.md), [Charlie Benante](/llms/drummers/charlie-benante.md), [Mike Portnoy](/llms/drummers/mike-portnoy.md), [Mario Duplantier](/llms/drummers/mario-duplantier.md), [Brann Dailor](/llms/drummers/brann-dailor.md), [Raymond Herrera](/llms/drummers/raymond-herrera.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Blake Richardson](/llms/drummers/blake-richardson.md), [Ben Koller](/llms/drummers/ben-koller.md), [Flo Mounier](/llms/drummers/flo-mounier.md), [Derek Roddy](/llms/drummers/derek-roddy.md), [Dirk Verbeuren](/llms/drummers/dirk-verbeuren.md), [Frost](/llms/drummers/frost.md), [Abe Cunningham](/llms/drummers/abe-cunningham.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Tim Yeung](/llms/drummers/tim-yeung.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jon Dette](/llms/drummers/jon-dette.md), [Alex Rüdinger](/llms/drummers/alex-rudinger.md).
+Used by 23 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Dave Lombardo](/llms/drummers/dave-lombardo.md), [Tomas Haake](/llms/drummers/tomas-haake.md), [Eloy Casagrande](/llms/drummers/eloy-casagrande.md), [Charlie Benante](/llms/drummers/charlie-benante.md), [Mike Portnoy](/llms/drummers/mike-portnoy.md), [Mario Duplantier](/llms/drummers/mario-duplantier.md), [Brann Dailor](/llms/drummers/brann-dailor.md), [Raymond Herrera](/llms/drummers/raymond-herrera.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Blake Richardson](/llms/drummers/blake-richardson.md), [Ben Koller](/llms/drummers/ben-koller.md), [Flo Mounier](/llms/drummers/flo-mounier.md), [Derek Roddy](/llms/drummers/derek-roddy.md), [Dirk Verbeuren](/llms/drummers/dirk-verbeuren.md), [Frost](/llms/drummers/frost.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Abe Cunningham](/llms/drummers/abe-cunningham.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Tim Yeung](/llms/drummers/tim-yeung.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jon Dette](/llms/drummers/jon-dette.md), [Alex Rüdinger](/llms/drummers/alex-rudinger.md).
 
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)
@@ -93,7 +93,7 @@ Used by 2 roster drummers: [Chris Adler](/llms/drummers/chris-adler.md), [Art Cr
 ### Gibraltar
 Brand page: [/brands/gibraltar](https://metalforge.io/brands/gibraltar)
 
-Used by 3 roster drummers: [John Otto](/llms/drummers/john-otto.md), [Art Cruz](/llms/drummers/art-cruz.md), [Scott Travis](/llms/drummers/scott-travis.md).
+Used by 4 roster drummers: [John Otto](/llms/drummers/john-otto.md), [Art Cruz](/llms/drummers/art-cruz.md), [Scott Travis](/llms/drummers/scott-travis.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md).
 
 ## Drumsticks
 

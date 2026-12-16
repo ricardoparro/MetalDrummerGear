@@ -144,7 +144,7 @@ Dirk Verbeuren plays Tama Starclassic Maple. The Megadeth drummer rounds out the
 Frost plays Tama Starclassic Bubinga. The Satyricon / 1349 drummer rounds out the kit with a Tama Starclassic Bubinga 14x5.5" snare and Zildjian A Series cymbals. [see /llms/drummers/frost.md]
 
 ### What drums does Gavin Harrison use?
-Gavin Harrison plays Sonor SQ2 Series. The Porcupine Tree / King Crimson drummer rounds out the kit with a Sonor Gavin Harrison Signature 12x5" & 14x5.25" snare and Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China) cymbals. [see /llms/drummers/gavin-harrison.md]
+Gavin Harrison plays Sonor SQ2 Series. The Porcupine Tree / King Crimson drummer rounds out the kit with a Sonor Gavin Harrison Signature 12x5" & 14x5.25" snare and Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5") cymbals. [see /llms/drummers/gavin-harrison.md]
 
 ### What drums does Abe Cunningham use?
 Abe Cunningham plays Tama Starclassic Bubinga (Egyptian Night Mist). The Deftones drummer rounds out the kit with a Tama Starclassic matching snare (no separate model documented) snare and Zildjian K Custom & A Custom Series (14" K Custom Hi-Hats, 18" & 20" K Custom Crashes, 22" K Custom Ride, 19" A Custom China) cymbals. [see /llms/drummers/abe-cunningham.md]

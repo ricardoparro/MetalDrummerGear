@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/gavin-harrison"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-16"
 ---
 
 # Gavin Harrison — Drum Kit & Gear Setup
@@ -31,11 +31,11 @@ Gavin Harrison's drum kit and gear setup. Gavin Harrison is a professional metal
 
 Gavin Harrison plays a Sonor SQ2 Series drum kit — a fully customizable German-built platform chosen for the warm, controlled resonance that suits the odd-time signatures and dynamic shading central to Porcupine Tree and King Crimson's progressive material. Distinctively, the Gavin Harrison drum set features two signature Sonor snares in rotation, a 12x5" and a 14x5.25", letting him switch between a tighter, higher-pitched crack for intricate ghost-note passages and a fuller backbeat for King Crimson's heavier sections.
 
-Zildjian K Custom Special Dry cymbals define the dry, understated character of the Gavin Harrison drum kit: 14" Hi-Hats for the subtle, closed patterns that anchor his polyrhythmic phrasing; 16" and 18" Crashes for restrained, musical accents rather than blunt power; a 21" Special Dry Ride prized for its dark, low-sustain wash under complex time signatures; and an 18" Trash China for textured, non-metallic punctuation. A single Sonor Perfect Balance pedal reflects his famously economical bass drum technique, while Vic Firth's Gavin Harrison signature sticks — designed for precise ghost notes — and Remo Ambassador heads complete a setup built for touch and nuance over sheer volume.
+Zildjian's artist page lists the Gavin Harrison cymbal setup, left to right, as five custom bells from 7" to 4.5", 14" K Session Hi-Hats, a 20" Sweet Crash, a 17" A Crash, a 22" K Dry Ride, a 12" Oriental Trash China, a 19" Sweet Crash and a 22" Swish Knocker. The pedal, hardware and head details come from Harrison's own walk-through of his 2018 King Crimson tour kit: Tama Speed Cobra pedals, Gibraltar hardware, Remo Vintage Emperor heads on the first three toms, regular Emperors on the floor toms and a Remo Powerstroke 3 on the bass drum, played with his Vic Firth signature sticks.
 
 ## Biography
 
-Gavin Harrison (born 1963) is an English drummer widely regarded as one of the finest drummers in progressive music. He is best known for his work with Porcupine Tree (2002-2010, 2021-present), King Crimson (2008-present), and The Pineapple Thief (2016-present). His intricate, polyrhythmic approach, ghost note mastery, and ability to play complex odd-time signatures with musicality have earned him numerous awards and accolades. Harrison has won multiple awards from Modern Drummer magazine and is considered a major influence on progressive rock and metal drummers worldwide.
+Gavin Harrison (born 1963) is an English drummer widely regarded as one of the finest drummers in progressive music. He is best known for his work with Porcupine Tree (2002-2010, 2021-present), King Crimson (2007–2021), and The Pineapple Thief (2016-present). His intricate, polyrhythmic approach, ghost note mastery, and ability to play complex odd-time signatures with musicality have earned him numerous awards and accolades. Harrison has won multiple awards from Modern Drummer magazine and is considered a major influence on progressive rock and metal drummers worldwide.
 
 Gavin Harrison (born May 28, 1963, in Harrow, London, England) is an English drummer widely regarded as one of the finest and most influential drummers in progressive rock and metal. He is best known for his work with Porcupine Tree (2002-2010, reunited 2021), King Crimson (2008-present), and The Pineapple Thief (2016-present).
 
@@ -103,10 +103,10 @@ Gavin Harrison's drumming style is defined by sophisticated polyrhythmic concept
 
 - **Drums:** Sonor SQ2 Series
 - **Snare:** Sonor Gavin Harrison Signature 12x5" & 14x5.25"
-- **Cymbals:** Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China)
-- **Hardware:** Sonor Perfect Balance Pedal, Sonor 600 Series Hardware
+- **Cymbals:** Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5")
+- **Hardware:** Tama Speed Cobra pedals, Gibraltar hardware (2018 King Crimson tour kit)
 - **Sticks:** Vic Firth Gavin Harrison Signature
-- **Heads:** Remo Ambassador
+- **Heads:** Remo (Vintage Emperor on rack toms, Emperor on floor toms, Powerstroke 3 on bass drum — 2018 King Crimson tour kit)
 
 See the [Gavin Harrison vs Mike Mangini](/vs/gavin-harrison-vs-mike-mangini) comparison for a full breakdown of Porcupine Tree/King Crimson's polyrhythmic feel vs Dream Theater's technical science.
 
@@ -246,4 +246,4 @@ Dated brand-endorsement timeline: [Gavin Harrison's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*

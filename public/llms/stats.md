@@ -45,13 +45,13 @@ Based on 69 drummers with verified hardware/pedal data (96% of roster).
 
 **Double bass setup:** 50/72 drummers (69%) use a double bass pedal setup.
 
-**Most popular hardware brand:** DW (23/72 drummers, 32%)
+**Most popular hardware brand:** Tama (23/72 drummers, 32%)
 
+- **Tama:** 32% (23/72 drummers) ██████
 - **DW:** 32% (23/72 drummers) ██████
-- **Tama:** 31% (22/72 drummers) ██████
 - **Pearl:** 25% (18/72 drummers) █████
 - **Axis:** 6% (4/72 drummers) █
-- **Gibraltar:** 4% (3/72 drummers) █
+- **Gibraltar:** 6% (4/72 drummers) █
 - **Trick:** 3% (2/72 drummers) █
 
 **Key insight:** Tama Iron Cobra and Pearl Demon Drive are the two most-cited individual pedal models in the database. DW 9000 and 9002 series rank third.
@@ -101,7 +101,7 @@ Based on 57 drummers with verified drumhead data (79% of roster).
 - **Double bass pedal setups:** 50/72 (69%)
 - **#1 drum kit brand:** Tama (28% of roster)
 - **#1 cymbal brand:** Sabian (32% of roster)
-- **#1 pedal/hardware brand:** DW (32% of roster)
+- **#1 pedal/hardware brand:** Tama (32% of roster)
 - **#1 drumstick brand:** Vic Firth (50% of roster)
 - **Biggest drumstick gap:** Vic Firth leads Promark by 32 percentage points
 - **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (32%), Sabian (31%), Paiste (19%), Meinl (15%)

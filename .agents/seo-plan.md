@@ -21111,3 +21111,39 @@ Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Nicko McBrain downstream sweep (after #11740) and Mangini `snares.js` provenance — still open from the 01:xx run.
 4. Watch "chris turner drummer" in the 12-21 snapshot. If impressions keep rising, look for an external cause (tour, release) before attributing anything to the fix.
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.
+
+## 2026-12-16 ~13:xx UTC run (bank-capped — 2 proposals filed: #11756, #11757)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11744/#11746/#11754/#11755 already `ai-fix` + #11745 blocked) → 25 after filing. 0 open PRs. Wednesday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused per the appended brief (daily proposal limit reached) — no guitar candidate processed. Metrics fresh (13:02 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,132 URLs, 0 `/llms/**.md` entries. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Content gap: one row, `ben koller` (55 impr, 1.82%, pos 11.2) — covered by hold #11506, not filed.
+- Instrument performance: same 12-07..13 window as the two earlier runs today (homepage clicks 0 vs 2 on 14 impr; profiles 84 vs 88; directory 0 vs 0; guitar 1 vs 0). No new window, nothing new to escalate. No unavailable row read as zero.
+- Watchdog #11747: Gear History Editor run failed 03:37 UTC; #11753 (draft-validation fix) merged since and the editor filed #11754/#11755 afterwards — looks recovered, not acted on.
+
+### This run's question: is the Gavin Harrison record right? (carry-forward item 2, "generic roster index as sole source")
+`gsc-history/2026-12-14.json`: `gavin harrison` jumped to 133 impr / 0 clicks / pos 12 (prior weeks 1–3 impr); cymbal queries (`cymbal setup` 10, `cymbals` 7, `zildjian setup`, `ride cymbal`) sit at pos 5–6 with 0 clicks for two weeks after 1–2 clicks/week in November. Root `id: 47` cites only `sonor.com/artists/` and `zildjian.com/artists`.
+- Zildjian artist page (`zildjian.com/blogs/artist/gavin-harrison`, read raw): 14" K Session hats, 20" + 19" Sweet Crash, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells. **No K Custom Special Dry** — root's whole cymbal list is unsupported.
+- Beatit.tv 2018-07-11, Harrison first-person on the 2018 King Crimson tour kit: Tama Speed Cobra pedals, Gibraltar hardware, Remo Vintage Emperor / Emperor / Powerstroke 3, 12" Protean snare, Vic Firth signature sticks. Root says Sonor Perfect Balance pedal + Sonor 600 hardware + Remo Ambassador.
+- Sonor artist page supports "SQ2" only. `gavharrison.com` serves a hosting default page (cert mismatch) — unusable.
+- Not verified and said so in the issue: shell sizes, 14x5.25 snare on any dated kit, current-year pedal/hardware.
+- **#11756** — root record `id: 47` only: cymbals, hardware, heads, sources, `verifiedAt`, kitOverview paragraph 2, bio "King Crimson (2008-present)" → 2007–2021 (matches own `bands` field).
+- **#11757** — `cymbalSetups.js` `gavin-harrison` entry (`/cymbals/setups/gavin-harrison`), blocked on #11756. `series` values flagged as my catalog reading, omit if the shape allows.
+
+### Checked, not filed
+- **Daray** (root: Tama kit, Paiste RUDE, Pearl Demon Drive, Vic Firth; sole source pearldrum.com roster): Wikipedia says he endorses Meinl, Tama, Czarcie Kopyto, Regal Tip, with Pearl/Vic Firth as former. Secondary only — Meinl per-artist URLs tried return 404, Wincent page does not mention him. No primary source, so no issue. GSC volume ~8 impr/wk.
+- **Jocke Wallgren**: Pearl per-artist page exists (`pearldrum.com/en/artist/jocke-wallgren/19226`) but returns 403 to the runner; cymbal brand unconfirmed. Not filed.
+- Ryan Van Poederooyen: record already hedged (`verified: false`); not examined.
+
+### Open proposals waiting on CEO triage
+- #11756, #11757 (blocked on #11756) — filed this run
+- #11745 (blocked on #11744, which is `ai-fix` and unmerged); #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. **Gavin Harrison downstream, only after #11756 merges** — one module per issue: `pedals.js` (`sonor-perfect-balance-gavin-harrison` entry → `/pedals/setups/gavin-harrison`; an id rename may move a URL — check before proposing), `extendedBios.js`, `drummerEvolution.js`, `soundLikeGuides.js`, `gearPriceHistory.js`, `albumArticles/gavin-harrison.js` (era-aware: do not project the 2018 kit backwards onto 2002–2009 albums), `drummerComparisons.js`, `genreGearGuides.js`, `top10Lists.js`, `gearIndex.js`. Earlier closed issues (#8842, #10303, #6305) "verified" Special Dry against the root — their premise goes away with #11756.
+2. Daray: find a primary source (Meinl artist search, Tama artist page, Czarcie Kopyto artist list, a dated rig interview) before proposing. Wallgren: read the Pearl page through another route.
+3. Chris Turner downstream (after #11744), Nicko McBrain downstream, Mangini `snares.js` provenance — still open.
+4. 12-21 snapshot: check whether the `gavin harrison` 133-impr spike persists and look for an external cause (tour/release) before attributing anything.
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.

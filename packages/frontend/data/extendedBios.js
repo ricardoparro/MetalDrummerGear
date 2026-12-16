@@ -7007,12 +7007,12 @@ During his four years with Trivium, Augusto recorded two studio albums—"In Wav
       { slug: 'oceans-ate-alaska', period: '2010-present', role: 'Drummer, founding member' }
     ],
     metaTitle: 'Chris Turner Drum Kit & Gear Setup — Oceans Ate Alaska Drummer | MetalForge',
-    metaDescription: 'Complete biography of Chris Turner, founding drummer of Oceans Ate Alaska. Explore his revolutionary technical drumming style, viral videos, and influence on progressive metalcore.',
+    metaDescription: 'Chris Turner, founding drummer of Oceans Ate Alaska: DW, Sabian, Remo and Vic Firth artist behind Lost Isles, Hikari and Disparity — sourced gear and career.',
     ogImage: '/images/drummers/chris-turner.webp',
-    keywords: ['oceans ate alaska', 'progressive metalcore', 'technical drumming', 'british drummer', 'djent', 'tama drums', 'viral drummer', 'extreme precision'],
+    keywords: ['oceans ate alaska', 'progressive metalcore', 'technical drumming', 'british drummer', 'djent', 'dw drums', 'viral drummer', 'extreme precision'],
     relatedDrummers: ['matt-greiner', 'matt-halpern', 'tomas-haake', 'chris-adler'],
     summary: 'Chris Turner, founding drummer of Oceans Ate Alaska and viral technical drumming sensation. Known for extreme precision, speed, and innovative patterns.',
-    lastUpdated: '2026-02-14',
+    lastUpdated: '2026-12-16',
     imageAlt: 'Chris Turner performing intricate technical patterns with Oceans Ate Alaska',
     schemaType: 'Person',
     sections: {
@@ -7028,10 +7028,10 @@ Turner's drumming videos have gone viral on social media, showcasing his ability
           { year: '2010', event: 'Co-founded Oceans Ate Alaska in Birmingham, UK' },
           { year: '2012', event: 'Released debut EP "Into the Deep" with independent label' },
           { year: '2015', event: 'Signed to Fearless Records; released debut album "Lost Isles"' },
+          { year: '2016', event: 'Played the entire Vans Warped Tour on the Monster Energy Stage — the career highlight he names in his Sabian artist profile' },
           { year: '2017', event: 'Released "Hikari" to critical acclaim; viral drumming videos began gaining millions of views' },
           { year: '2020', event: 'Social media presence exploded with technical drum playthrough videos' },
-          { year: '2022', event: 'Released third album "Disparity" showcasing even more advanced drumming' },
-          { year: '2023', event: 'Became one of the most followed metal drummers on Instagram and TikTok' }
+          { year: '2022', event: 'Released third album "Disparity" showcasing even more advanced drumming' }
         ]
       },
       styleAndInfluences: {
@@ -7039,10 +7039,7 @@ Turner's drumming videos have gone viral on social media, showcasing his ability
         content: `Chris Turner's drumming style is characterized by extreme technical precision, complex polyrhythms, and seamless integration of blast beats, groove patterns, and jazz-influenced fills. His ability to play incredibly demanding patterns while maintaining groove and musicality sets him apart in the progressive metalcore scene.
 
 **Key Influences:**
-- **Tomas Haake (Meshuggah)**: Polyrhythmic concepts
-- **Matt Greiner (August Burns Red)**: Metalcore technicality
-- **Matt Halpern (Periphery)**: Djent drumming approach
-- **Danny Carey (Tool)**: Progressive metal musicality
+In his Sabian artist profile Turner names **Chris Coleman** and **Jojo Mayer** as his biggest influences.
 
 **Signature Techniques:**
 - Extreme-speed double bass patterns with clarity
@@ -7067,21 +7064,16 @@ Turner's drumming videos have gone viral on social media, showcasing his ability
       },
       gearHighlights: {
         title: 'Gear Highlights',
-        content: `Chris Turner endorses Tama Drums and Meinl Cymbals, using high-end equipment designed to withstand his demanding playing style while providing the clarity needed for technical patterns.
+        content: `Chris Turner is listed as an artist by DW Drums, Sabian, Remo and Vic Firth. Sabian's profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals".
 
 **Current Setup:**
-- **Drums**: Tama Starclassic Maple/Birch in custom finish
-- **Snare**: Tama S.L.P. 14"x5.5" G-Maple
-- **Cymbals**: Meinl Byzance Series (Extra Dry / Dual)
-- **Hardware**: Tama Speed Cobra 910 double pedal
-- **Throne**: Tama 1st Chair Throne
-- **Sticks**: Vic Firth American Classic 5A
-- **Heads**: Evans
+- **Drums**: DW (series not published)
+- **Cymbals**: Sabian — favourite: "any Holy China"
+- **Heads**: Remo — Powerstroke P3 Clear/Coated, Emperor Clear, Ambassador Clear, Ambassador Hazy Snare Side
+- **Sticks**: Vic Firth (model not published)
 
 **Setup Characteristics:**
-- Emphasizes speed and responsiveness
-- Meinl Byzance cymbals for dark, complex tones
-- Speed Cobra pedals optimized for rapid footwork`
+- Emphasizes speed and responsiveness`
       },
       trivia: {
         title: 'Trivia & Notes',
@@ -7101,12 +7093,10 @@ Turner's drumming videos have gone viral on social media, showcasing his ability
         items: [
           { q: 'What band is Chris Turner in?', a: 'Chris Turner is the founding drummer of progressive metalcore band Oceans Ate Alaska since 2010.' },
           { q: 'Why is Chris Turner famous?', a: 'Chris Turner is known for his extreme technical precision, viral drumming videos, and innovative approach to progressive metalcore drumming.' },
-          { q: 'What drum kit does Chris Turner use?', a: 'Chris Turner plays a Tama Starclassic Maple/Birch drum kit, the setup behind Oceans Ate Alaska\'s technical, polyrhythmic metalcore on albums like "Hikari" (2017).' },
-          { q: 'What drum set does Chris Turner use?', a: 'Chris Turner\'s drum set pairs his Tama Starclassic shells and S.L.P. 14"x5.5" G-Maple snare with a Tama Speed Cobra 910 double pedal mounted on a Tama 1st Chair Throne, giving him the rapid footwork response his polyrhythmic patterns demand.' },
-          { q: 'What snare does Chris Turner use?', a: 'Turner\'s snare is a Tama S.L.P. 14"x5.5" G-Maple, chosen for a fast, articulate attack that keeps pace with his complex time signatures.' },
-          { q: 'What cymbals does Chris Turner play?', a: 'Chris Turner plays Meinl Byzance Series cymbals: 15" Dual Hi-Hats, 18" and 20" Extra Dry Medium Crashes, a 22" Dual Ride, and an 18" Extra Dry China.' },
-          { q: 'What bass drum pedal does Chris Turner use?', a: 'Turner drives his polyrhythmic footwork with a Tama Speed Cobra 910 Double Pedal, mounted on a Tama 1st Chair Throne.' },
-          { q: 'What sticks does Chris Turner use?', a: 'Chris Turner plays Vic Firth American Classic 5A sticks, paired with Evans drumheads.' },
+          { q: 'What drum kit does Chris Turner use?', a: 'Chris Turner is a DW Drums artist. DW and Sabian both list him on their artist rosters; neither publishes the exact series or sizes of his kit.' },
+          { q: 'What drum set does Chris Turner use?', a: 'Turner\'s drum set is DW, with Sabian cymbals, Remo heads and Vic Firth sticks, per Sabian\'s artist profile. The specific shell series, snare and pedal are not published by the manufacturers.' },
+          { q: 'What cymbals does Chris Turner play?', a: 'Chris Turner plays Sabian cymbals. In his Sabian artist profile he gives his favourite as "any Holy China"; Sabian does not publish a full model list for him.' },
+          { q: 'What sticks does Chris Turner use?', a: 'Chris Turner is a Vic Firth artist; Vic Firth\'s page for him does not name a model. His heads are Remo — his Remo profile lists Powerstroke P3, Emperor Clear and Ambassador Clear.' },
           { q: 'How fast can Chris Turner play?', a: 'Chris Turner is capable of playing extremely fast double bass patterns (200+ BPM) while maintaining clarity and groove.' }
         ]
       },
@@ -7114,8 +7104,10 @@ Turner's drumming videos have gone viral on social media, showcasing his ability
         title: 'Sources',
         items: [
           { name: 'Oceans Ate Alaska Official', url: 'https://www.oceansatealaska.com' },
-          { name: 'Tama Drums Artist Profile', url: 'https://www.tama.com' },
-          { name: 'Meinl Cymbals Artist Profile', url: 'https://www.meinlcymbals.com' },
+          { name: 'Sabian Artist Profile: Chris Turner', url: 'https://sabian.com/artist/chris-turner/' },
+          { name: 'DW Drums Artist Page: Chris Turner', url: 'https://www.dwdrums.com/artists/chris-turner/' },
+          { name: 'Remo Artist Profile: Chris Turner', url: 'https://remo.com/profile/chris-turner' },
+          { name: 'Vic Firth Artist Page: Chris Turner', url: 'https://vicfirth.com/blogs/artist/chris-turner-vf' },
           { name: 'Wikipedia: Oceans Ate Alaska', url: 'https://en.wikipedia.org/wiki/Oceans_Ate_Alaska' }
         ]
       }

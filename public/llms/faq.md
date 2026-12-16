@@ -2396,27 +2396,19 @@ A: Chris Turner is known for his extreme technical precision, viral drumming vid
 
 **Q: What drum kit does Chris Turner use?**
 
-A: Chris Turner plays a Tama Starclassic Maple/Birch drum kit, the setup behind Oceans Ate Alaska's technical, polyrhythmic metalcore on albums like "Hikari" (2017).
+A: Chris Turner is a DW Drums artist. DW and Sabian both list him on their artist rosters; neither publishes the exact series or sizes of his kit.
 
 **Q: What drum set does Chris Turner use?**
 
-A: Chris Turner's drum set pairs his Tama Starclassic shells and S.L.P. 14"x5.5" G-Maple snare with a Tama Speed Cobra 910 double pedal mounted on a Tama 1st Chair Throne, giving him the rapid footwork response his polyrhythmic patterns demand.
-
-**Q: What snare does Chris Turner use?**
-
-A: Turner's snare is a Tama S.L.P. 14"x5.5" G-Maple, chosen for a fast, articulate attack that keeps pace with his complex time signatures.
+A: Turner's drum set is DW, with Sabian cymbals, Remo heads and Vic Firth sticks, per Sabian's artist profile. The specific shell series, snare and pedal are not published by the manufacturers.
 
 **Q: What cymbals does Chris Turner play?**
 
-A: Chris Turner plays Meinl Byzance Series cymbals: 15" Dual Hi-Hats, 18" and 20" Extra Dry Medium Crashes, a 22" Dual Ride, and an 18" Extra Dry China.
-
-**Q: What bass drum pedal does Chris Turner use?**
-
-A: Turner drives his polyrhythmic footwork with a Tama Speed Cobra 910 Double Pedal, mounted on a Tama 1st Chair Throne.
+A: Chris Turner plays Sabian cymbals. In his Sabian artist profile he gives his favourite as "any Holy China"; Sabian does not publish a full model list for him.
 
 **Q: What sticks does Chris Turner use?**
 
-A: Chris Turner plays Vic Firth American Classic 5A sticks, paired with Evans drumheads.
+A: Chris Turner is a Vic Firth artist; Vic Firth's page for him does not name a model. His heads are Remo — his Remo profile lists Powerstroke P3, Emperor Clear and Ambassador Clear.
 
 **Q: How fast can Chris Turner play?**
 

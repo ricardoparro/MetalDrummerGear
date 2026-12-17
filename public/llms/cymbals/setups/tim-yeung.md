@@ -1,6 +1,6 @@
 # What Cymbals Does Tim Yeung Use? Full Setup
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains | **Brand(s):** Sabian
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | **Brand(s):** Sabian
 
 ---
 
@@ -39,4 +39,4 @@ A: Tim Yeung plays Sabian cymbals: 14" AAX Stage Hi-Hats, 18" AAX X-Plosion Cras
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

@@ -33,7 +33,7 @@
 - **[Matt Garstka](https://metalforge.io/drummer/matt-garstka)** (Animals as Leaders)
 - **[Daniel Erlandsson](https://metalforge.io/drummer/daniel-erlandsson)** (Arch Enemy)
 - **[Jaska Raatikainen](https://metalforge.io/drummer/jaska-raatikainen)** (Children of Bodom)
-- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains)
+- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal)
 - **[Kevin Talley](https://metalforge.io/drummer/kevin-talley)** (Dying Fetus / Misery Index / Six Feet Under)
 - **[Paul Bostaph](https://metalforge.io/drummer/paul-bostaph)** (ex-Slayer / Testament)
 - **[Sean Reinert](https://metalforge.io/drummer/sean-reinert)** (Death / Cynic)
@@ -62,4 +62,4 @@ A: MetalForge tracks all Remo drumheads used by professional metal drummers. Vis
 
 ---
 
-*Source: [metalforge.io/gear/remo/all-drumheads/drummers-using](https://metalforge.io/gear/remo/all-drumheads/drummers-using) · Last updated: 2026-12-12*
+*Source: [metalforge.io/gear/remo/all-drumheads/drummers-using](https://metalforge.io/gear/remo/all-drumheads/drummers-using) · Last updated: 2026-12-17*

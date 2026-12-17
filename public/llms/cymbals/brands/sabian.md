@@ -32,7 +32,7 @@
 | [Richard Christy](https://metalforge.io/cymbals/setups/richard-christy) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese) |
 | [Ryan Van Poederooyen](https://metalforge.io/cymbals/setups/ryan-van-poederooyen) | Devin Townsend Project | Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China) |
 | [Shannon Larkin](https://metalforge.io/cymbals/setups/shannon-larkin) | ex-Godsmack / Ugly Kid Joe / Wrathchild America | Sabian AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" AAX Raw Bell Dry Ride, 10" AAX Splash, 18" AAX Chinese) |
-| [Tim Yeung](https://metalforge.io/cymbals/setups/tim-yeung) | Morbid Angel / Hate Eternal / Vital Remains | Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride) |
+| [Tim Yeung](https://metalforge.io/cymbals/setups/tim-yeung) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride) |
 | [Tomas Haake](https://metalforge.io/cymbals/setups/tomas-haake) | Meshuggah | Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Artisan Hi-Hats, 19" & 20" & 21" HHX Stage Crashes, 22" Legacy Ride, 19" AAXtreme China) |
 
 These 15 entries are pulled directly from MetalForge's verified cymbal setups database, parsed from each drummer's roster gear record — never guessed from a photo or a forum post.
@@ -72,4 +72,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Sabian, se
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

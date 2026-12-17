@@ -14,7 +14,7 @@
 
 - **[Derek Roddy](https://metalforge.io/drummer/derek-roddy)** (Hate Eternal / Nile) — standard configuration
 - **[Matt Garstka](https://metalforge.io/drummer/matt-garstka)** (Animals as Leaders) — standard configuration
-- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains) — standard configuration
+- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) — standard configuration
 
 See all 3 drummers on the [Tama Speed Cobra 910 Double Pedal gear page](https://metalforge.io/gear/tama/speed-cobra-910-double-pedal/drummers-using).
 
@@ -27,7 +27,7 @@ See all 3 drummers on the [Tama Speed Cobra 910 Double Pedal gear page](https://
 
 ## Why Metal Drummers Choose the Tama Speed Cobra 910 Double Pedal
 
-The Tama Speed Cobra 910 Double Pedal double pedal is trusted by metal's elite for its mechanical precision and low latency response. Drummers like Derek Roddy (Hate Eternal / Nile), Matt Garstka (Animals as Leaders), Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) depend on its consistent spring tension and direct drive feel for blazing double bass passages, including blast beats and polyrhythmic patterns at 200+ BPM. The pedal's adjustability allows each drummer to dial in the exact feel needed for their style.
+The Tama Speed Cobra 910 Double Pedal double pedal is trusted by metal's elite for its mechanical precision and low latency response. Drummers like Derek Roddy (Hate Eternal / Nile), Matt Garstka (Animals as Leaders), Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) depend on its consistent spring tension and direct drive feel for blazing double bass passages, including blast beats and polyrhythmic patterns at 200+ BPM. The pedal's adjustability allows each drummer to dial in the exact feel needed for their style.
 
 ## Frequently Asked Questions
 
@@ -45,4 +45,4 @@ A: MetalForge tracks all Tama series used by professional metal drummers. Visit 
 
 ---
 
-*Source: [metalforge.io/gear/tama/speed-cobra-910-double-pedal/drummers-using](https://metalforge.io/gear/tama/speed-cobra-910-double-pedal/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/tama/speed-cobra-910-double-pedal/drummers-using](https://metalforge.io/gear/tama/speed-cobra-910-double-pedal/drummers-using) · Last updated: 2026-12-17*

@@ -1,41 +1,41 @@
 ---
 name: "Tim Yeung"
-band: "Morbid Angel / Hate Eternal / Vital Remains"
+band: "As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal"
 genre: "Death Metal / Technical Death Metal"
 country: "USA"
-primary_brand: "Tama"
+primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/tim-yeung"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-17"
 ---
 
 # Tim Yeung — Drum Kit & Gear Setup
 
-Tim Yeung's drum kit and gear setup. Tim Yeung is a professional metal drummer best known for their work with Morbid Angel / Hate Eternal / Vital Remains, a defining act in death metal / technical death metal.
+Tim Yeung's drum kit and gear setup. Tim Yeung is a professional metal drummer best known for their work with As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal, a defining act in death metal / technical death metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Tim Yeung |
-| Band | Morbid Angel / Hate Eternal / Vital Remains |
-| All bands | Hate Eternal, Morbid Angel, Vital Remains |
+| Band | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal |
+| All bands | Hate Eternal, Vital Remains, Morbid Angel, As I Lay Dying |
 | Genre | Death Metal / Technical Death Metal |
 | Country | USA |
-| Primary brand | Tama |
-| Drum kit | Tama Starclassic Bubinga |
-| Signature snare | Tama S.L.P. Big Black Steel 14x6.5" |
-| Sticks | Vic Firth American Classic 5A |
+| Primary brand | ddrum |
+| Drum kit | ddrum (Dominion series documented on his own gear page, 2016) |
+| Signature snare | ddrum 14x6.5" (2016 gear page; model not documented) |
+| Sticks | Vater Xtreme Design 5B Nylon |
 
 ## Kit Overview
 
-Tim Yeung plays a Tama Starclassic Bubinga drum kit — a dense, bass-heavy shell pack chosen for the low-end weight and fast attack his blast-beat-driven playing demands across three decades of extreme metal session and touring work. The Tim Yeung drum set centers on a Tama S.L.P. Big Black Steel 14x6.5" snare, delivering a sharp, aggressive crack that cuts through the dense, downtuned arrangements of Hate Eternal, Divine Heresy, and Vital Remains.
+Tim Yeung plays ddrum drums, Sabian cymbals and Vater sticks. He is listed on ddrum's current artist roster, and the most detailed description of the Tim Yeung drum kit comes from his own gear page as archived in 2016: a ddrum Dominion drum set with Evans heads, built around two 20x22" kicks, 7x8", 8x10", 8x12" and 8.5x13" rack toms, a 14x16" floor tom and a 6.5x14" snare. The series, shell sizes and heads are documented for 2016 only; which ddrum series he plays today, now that he is the drummer of As I Lay Dying (since October 2025), is not documented.
 
-Sabian AAX and HHX Series cymbals define the Tim Yeung drum kit's tonal character: 14" AAX Stage Hi-Hats for tight, controlled articulation at extreme tempos; 18" and 19" AAX X-Plosion Crashes for fast-attacking accents; and a 21" HHX Raw Bell Dry Ride for dark, cutting definition. A Tama Speed Cobra 910 double pedal anchors his legendary speed and stamina, powering the relentless double-bass runs that made him one of death metal's most in-demand session drummers, recording and touring with acts including Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. Vic Firth 5B sticks and Remo Powerstroke 3 drumheads round out a rig built for precision under extreme speed.
+Sabian lists Yeung as a cymbal artist, but his artist page does not name models or sizes, so none are given here. His current sticks are the Vater Xtreme Design 5B Nylon; on his Vater artist page he calls it "the most well-balanced stick I've ever played for my style of drumming" and says the nylon tip helps his cymbals cut through during live shows. He previously used Vic Firth 5AN sticks, per the 2016 gear page. The same page lists Axis A Longboard pedals in classic black on his double-kick drum kit; whether the Axis pedals and Evans heads are still part of his setup has not been confirmed.
 
 ## Biography
 
-Tim Yeung (born November 27, 1978) is an American extreme metal drummer. He has played with bands such as Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. His incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal.
+Tim Yeung (born November 27, 1978) is an American extreme metal drummer. He has played with bands such as Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. His incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal. He joined As I Lay Dying in October 2025.
 
 Tim Yeung (born November 27, 1978, in Rochester, New York) is an American extreme metal drummer whose incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal. His resume reads like a who's who of extreme metal, having performed with Morbid Angel, Vital Remains, Hate Eternal, Divine Heresy, and Nile.
 
@@ -92,23 +92,24 @@ Tim Yeung's drumming style is defined by extreme speed, unwavering consistency, 
 ## Band History
 
 - **Hate Eternal** — 1997–2000
-- **Morbid Angel** — 2010–2015
 - **Vital Remains** — 2003–2007
+- **Morbid Angel** — 2010–2015
+- **As I Lay Dying** — 2025–present (current)
 
 ## Gear
 
-- **Drums:** Tama Starclassic Bubinga
-- **Snare:** Tama S.L.P. Big Black Steel 14x6.5"
-- **Cymbals:** Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride)
-- **Hardware:** Tama Speed Cobra 910 Double Pedal
-- **Sticks:** Vic Firth American Classic 5A
-- **Heads:** Remo
+- **Drums:** ddrum (Dominion series documented on his own gear page, 2016)
+- **Snare:** ddrum 14x6.5" (2016 gear page; model not documented)
+- **Cymbals:** Sabian (models not listed on his Sabian artist page)
+- **Hardware:** Axis A Longboard double pedals, classic black (2016 gear page; current pedal not confirmed)
+- **Sticks:** Vater Xtreme Design 5B Nylon
+- **Heads:** Evans (2016 gear page; current heads not confirmed)
 
 ## Endorsements
 
-- [Tama Drums](https://www.tama.com)
-- [Sabian Cymbals](https://www.sabian.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [ddrum Drums](https://www.ddrum.com/ddrum-artists)
+- [Sabian Cymbals](https://sabian.com/artist/tim-yeung/)
+- [Vater Drumsticks](https://vater.com/artist/tim-yeung/)
 
 ## Notable Performances
 
@@ -229,4 +230,4 @@ Dated brand-endorsement timeline: [Tim Yeung's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-12  
+> Last Updated: 2026-12-17  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -86,7 +86,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Hannes Grossmann | Obscura / ex-Necrophagist / Alkaloid | Technical Death Metal | [Profile](https://metalforge.io/drummer/hannes-grossmann) | [Markdown](https://metalforge.io/api/drummer/hannes-grossmann/markdown) |
 | Daray | Dimmu Borgir / Vader | Black Metal / Death Metal | [Profile](https://metalforge.io/drummer/daray) | [Markdown](https://metalforge.io/api/drummer/daray/markdown) |
 | Jocke Wallgren | Amon Amarth | Melodic Death Metal / Viking Metal | [Profile](https://metalforge.io/drummer/jocke-wallgren) | [Markdown](https://metalforge.io/api/drummer/jocke-wallgren/markdown) |
-| Tim Yeung | Morbid Angel / Hate Eternal / Vital Remains | Death Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/tim-yeung) | [Markdown](https://metalforge.io/api/drummer/tim-yeung/markdown) |
+| Tim Yeung | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Death Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/tim-yeung) | [Markdown](https://metalforge.io/api/drummer/tim-yeung/markdown) |
 | Kevin Talley | Dying Fetus / Misery Index / Six Feet Under | Brutal Death Metal / Grindcore | [Profile](https://metalforge.io/drummer/kevin-talley) | [Markdown](https://metalforge.io/api/drummer/kevin-talley/markdown) |
 | Isaac Lamb | Kublai Khan TX | Metalcore / Beatdown Hardcore | [Profile](https://metalforge.io/drummer/isaac-lamb) | [Markdown](https://metalforge.io/api/drummer/isaac-lamb/markdown) |
 | Martin Axenrot | ex-Opeth / Bloodbath | Progressive Metal / Progressive Death Metal | [Profile](https://metalforge.io/drummer/martin-axenrot) | [Markdown](https://metalforge.io/api/drummer/martin-axenrot/markdown) |

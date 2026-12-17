@@ -34,7 +34,7 @@
 | [Mario Duplantier](https://metalforge.io/pedals/setups/mario-duplantier) | Gojira | Tama Iron Cobra 900 Power Glide | [Markdown](https://metalforge.io/llms/pedals/setups/mario-duplantier.md) |
 | [Matt Garstka](https://metalforge.io/pedals/setups/matt-garstka) | Animals as Leaders | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/matt-garstka.md) |
 | [Nick Menza](https://metalforge.io/pedals/setups/nick-menza) | Megadeth | Tama Iron Cobra Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/nick-menza.md) |
-| [Tim Yeung](https://metalforge.io/pedals/setups/tim-yeung) | Morbid Angel / Hate Eternal / Vital Remains | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/tim-yeung.md) |
+| [Tim Yeung](https://metalforge.io/pedals/setups/tim-yeung) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/tim-yeung.md) |
 | [Tomas Haake](https://metalforge.io/pedals/setups/tomas-haake) | Meshuggah | Tama Speed Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/tomas-haake.md) |
 
 Source: [Tama — official site](https://www.tama.com).
@@ -54,4 +54,4 @@ Source: [Tama — official site](https://www.tama.com).
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

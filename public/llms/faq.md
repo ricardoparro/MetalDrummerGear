@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-16 · Source: https://metalforge.io
+> Last Updated: 2026-12-17 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -180,7 +180,7 @@ Daray plays Tama Starclassic Performer B/B, Piano Black. The Dimmu Borgir / Vade
 Jocke Wallgren plays Pearl Reference Pure. The Amon Amarth drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride) cymbals. [see /llms/drummers/jocke-wallgren.md]
 
 ### What drums does Tim Yeung use?
-Tim Yeung plays Tama Starclassic Bubinga. The Morbid Angel / Hate Eternal / Vital Remains drummer rounds out the kit with a Tama S.L.P. Big Black Steel 14x6.5" snare and Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride) cymbals. [see /llms/drummers/tim-yeung.md]
+Tim Yeung plays ddrum (Dominion series documented on his own gear page, 2016). The As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal drummer rounds out the kit with a ddrum 14x6.5" (2016 gear page; model not documented) snare and Sabian (models not listed on his Sabian artist page) cymbals. [see /llms/drummers/tim-yeung.md]
 
 ### What drums does Kevin Talley use?
 Kevin Talley plays Pearl Masters Custom / Reference Series. The Dying Fetus / Misery Index / Six Feet Under drummer rounds out the kit with a Pearl Masters 14"x6.5" Steel snare and Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride) cymbals. [see /llms/drummers/kevin-talley.md]

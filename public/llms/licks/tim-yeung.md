@@ -1,6 +1,6 @@
 # Tim Yeung — Signature Drum Licks & Patterns
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains | **Genre:** Death Metal / Technical Death Metal | **Lick Count:** 3
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | **Genre:** Death Metal / Technical Death Metal | **Lick Count:** 3
 
 ---
 
@@ -111,4 +111,4 @@ Tim Yeung's style is defined by precision, timing, and genre-defining grooves. K
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

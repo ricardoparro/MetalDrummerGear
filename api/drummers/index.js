@@ -3236,38 +3236,45 @@ const drummers = [
   {
     id: 59,
     name: 'Tim Yeung',
-    band: 'Morbid Angel / Hate Eternal / Vital Remains',
+    band: 'As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal',
     bands: [
       { name: 'Hate Eternal', period: '1997–2000', current: false },
+      { name: 'Vital Remains', period: '2003–2007', current: false },
       { name: 'Morbid Angel', period: '2010–2015', current: false },
-      { name: 'Vital Remains', period: '2003–2007', current: false }
+      { name: 'As I Lay Dying', period: '2025–present', current: true }
     ],
     genre: 'Death Metal / Technical Death Metal',
     country: 'USA',
     image: '/images/drummers/tim-yeung.webp',
-    bio: 'Tim Yeung (born November 27, 1978) is an American extreme metal drummer. He has played with bands such as Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. His incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal.',
-    kitOverview: 'Tim Yeung plays a Tama Starclassic Bubinga drum kit — a dense, bass-heavy shell pack chosen for the low-end weight and fast attack his blast-beat-driven playing demands across three decades of extreme metal session and touring work. The Tim Yeung drum set centers on a Tama S.L.P. Big Black Steel 14x6.5" snare, delivering a sharp, aggressive crack that cuts through the dense, downtuned arrangements of Hate Eternal, Divine Heresy, and Vital Remains.\n\nSabian AAX and HHX Series cymbals define the Tim Yeung drum kit\'s tonal character: 14" AAX Stage Hi-Hats for tight, controlled articulation at extreme tempos; 18" and 19" AAX X-Plosion Crashes for fast-attacking accents; and a 21" HHX Raw Bell Dry Ride for dark, cutting definition. A Tama Speed Cobra 910 double pedal anchors his legendary speed and stamina, powering the relentless double-bass runs that made him one of death metal\'s most in-demand session drummers, recording and touring with acts including Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. Vic Firth 5B sticks and Remo Powerstroke 3 drumheads round out a rig built for precision under extreme speed.',
+    bio: 'Tim Yeung (born November 27, 1978) is an American extreme metal drummer. He has played with bands such as Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. His incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal. He joined As I Lay Dying in October 2025.',
+    kitOverview: 'Tim Yeung plays ddrum drums, Sabian cymbals and Vater sticks. He is listed on ddrum\'s current artist roster, and the most detailed description of the Tim Yeung drum kit comes from his own gear page as archived in 2016: a ddrum Dominion drum set with Evans heads, built around two 20x22" kicks, 7x8", 8x10", 8x12" and 8.5x13" rack toms, a 14x16" floor tom and a 6.5x14" snare. The series, shell sizes and heads are documented for 2016 only; which ddrum series he plays today, now that he is the drummer of As I Lay Dying (since October 2025), is not documented.\n\nSabian lists Yeung as a cymbal artist, but his artist page does not name models or sizes, so none are given here. His current sticks are the Vater Xtreme Design 5B Nylon; on his Vater artist page he calls it "the most well-balanced stick I\'ve ever played for my style of drumming" and says the nylon tip helps his cymbals cut through during live shows. He previously used Vic Firth 5AN sticks, per the 2016 gear page. The same page lists Axis A Longboard pedals in classic black on his double-kick drum kit; whether the Axis pedals and Evans heads are still part of his setup has not been confirmed.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Tim_Yeung',
       'https://www.discogs.com/artist/327188-Tim-Yeung'
     ],
     gear: {
-      drums: 'Tama Starclassic Bubinga',
-      snare: 'Tama S.L.P. Big Black Steel 14x6.5"',
-      cymbals: 'Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride)',
-      hardware: 'Tama Speed Cobra 910 Double Pedal',
-      sticks: 'Vic Firth American Classic 5A',
-      heads: 'Remo',
+      drums: 'ddrum (Dominion series documented on his own gear page, 2016)',
+      snare: 'ddrum 14x6.5" (2016 gear page; model not documented)',
+      cymbals: 'Sabian (models not listed on his Sabian artist page)',
+      hardware: 'Axis A Longboard double pedals, classic black (2016 gear page; current pedal not confirmed)',
+      sticks: 'Vater Xtreme Design 5B Nylon',
+      heads: 'Evans (2016 gear page; current heads not confirmed)',
       verified: true,
-      sources: ['https://en.wikipedia.org/wiki/Tim_Yeung']
+      verifiedAt: '2026-12-16',
+      sources: [
+        'https://www.ddrum.com/ddrum-artists',
+        'https://sabian.com/artist/tim-yeung/',
+        'https://vater.com/artist/tim-yeung/',
+        'http://web.archive.org/web/20160920014719/http://www.timyeung.com/gear/'
+      ]
     },
     photos: [
       '/images/drummers/tim-yeung.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/4/42/Tim_Yeung.jpg
     ],
     endorsements: [
-      { name: 'Tama Drums', url: 'https://www.tama.com' },
-      { name: 'Sabian Cymbals', url: 'https://www.sabian.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
+      { name: 'ddrum Drums', url: 'https://www.ddrum.com/ddrum-artists' },
+      { name: 'Sabian Cymbals', url: 'https://sabian.com/artist/tim-yeung/' },
+      { name: 'Vater Drumsticks', url: 'https://vater.com/artist/tim-yeung/' }
     ],
     videos: [
       { title: 'Rapture - Morbid Angel Drum Cam', youtubeId: '1CVjY2e8BZg', year: 2012 },

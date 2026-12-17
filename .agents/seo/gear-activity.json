@@ -89,5 +89,12 @@
     "slot": "late",
     "slug": "kirk-hammett",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-17",
+    "lane": "drums",
+    "slot": "early",
+    "slug": "mike-portnoy",
+    "result": "proposed"
   }
 ]

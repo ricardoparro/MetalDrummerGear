@@ -19994,7 +19994,8 @@ export const DRUMMER_EVOLUTION = {
 
   // ==========================================
   // Chris Turner - Oceans Ate Alaska (Drummer Evolution batch 25, Issue #3712)
-  // Birmingham club circuit -> Lost Isles/Hikari breakthrough -> Disparity viral era
+  // Birmingham club circuit -> Lost Isles/Hikari breakthrough -> Disparity era
+  // Gear: current DW / Sabian / Remo / Vic Firth listings only (undated; #11744, #11771)
   // ==========================================
   'chris-turner': {
     slug: 'chris-turner',
@@ -20002,7 +20003,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Oceans Ate Alaska',
     totalYearsActive: '2010-Present',
     profileImage: '/images/drummers/chris-turner.webp',
-    summary: 'Chris Turner co-founded Oceans Ate Alaska in Birmingham in 2010, building the polyrhythmic, blast-beat-driven style that carried the band from the "Into the Deep" EP through the "Lost Isles" (2015) and "Hikari" (2017) breakthrough, and onto the viral Tama Starclassic / Meinl Byzance rig behind "Disparity" (2022) and his technical drum-playthrough era.',
+    summary: 'Chris Turner co-founded Oceans Ate Alaska in Birmingham in 2010, building the polyrhythmic, blast-beat-driven style that carried the band from the "Into the Deep" EP through the "Lost Isles" (2015) and "Hikari" (2017) breakthrough, and on to "Disparity" (2022) and his technical drum-playthrough era. His current manufacturer artist pages list him with DW drums, Sabian cymbals, Remo drumheads and Vic Firth sticks; none of them gives a start date.',
 
     eras: [
       {
@@ -20077,61 +20078,54 @@ export const DRUMMER_EVOLUTION = {
         years: '2015–2019',
         startYear: 2015,
         endYear: 2019,
-        description: 'Oceans Ate Alaska released their Fearless Records debut full-length "Lost Isles" in 2015, followed by the critically acclaimed "Hikari" (2017), which blended djent-inspired metalcore with Japanese musical influences and established Turner as one of the most technically proficient drummers in modern metal. It was during this breakthrough stretch that Turner established his documented Tama Starclassic Maple/Birch kit and Meinl Byzance cymbal setup, and released the viral single drum-playthroughs for "Escapist" and "Hansha" (both 2017, from "Hikari") that first brought his technical drumming to a wide audience.',
+        description: 'Oceans Ate Alaska released their Fearless Records debut full-length "Lost Isles" in 2015, followed by the critically acclaimed "Hikari" (2017), which blended djent-inspired metalcore with Japanese musical influences and established Turner as one of the most technically proficient drummers in modern metal. The drum-playthroughs for "Escapist" (2017) and "Hansha" (2018), both from "Hikari", first brought his technical drumming to a wide audience. No dated source documents the drum, cymbal, stick or head brands he used during this period, so MetalForge does not list them for this era.',
         albums: ['Oceans Ate Alaska: Lost Isles (2015)', 'Oceans Ate Alaska: Hikari (2017)'],
         tours: ['Hikari World Tour (2017–2019)'],
         image: null,
 
         gear: {
           drums: {
-            item: 'Tama Starclassic Maple/Birch',
-            details: 'Maple/birch hybrid shell pack',
-            notes: 'Established as his documented endorsement during the Lost Isles/Hikari breakthrough.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No fixed brand documented',
+            notes: 'No dated source documents his kit for the Lost Isles/Hikari era.',
+            change: null,
           },
           snare: {
-            item: 'Tama Starclassic matching snare',
-            details: 'Stock Starclassic snare, bright attack',
-            notes: 'First documented Tama snare, predating his later S.L.P. G-Maple switch.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No fixed snare documented',
+            notes: 'No fixed snare brand documented for the Lost Isles/Hikari era.',
+            change: null,
           },
           cymbals: {
-            item: 'Meinl Byzance Series',
-            details: 'Early Byzance hi-hat/crash/ride configuration',
-            notes: 'First documented Meinl relationship, established during the Hikari touring cycle.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No fixed brand documented',
+            notes: 'No dated source documents his cymbal setup for this period.',
+            change: null,
           },
           hardware: {
-            item: 'Standard double pedal',
-            details: 'No fixed brand confirmed for this era',
-            notes: 'Predates his documented Tama Speed Cobra 910 endorsement.',
+            item: 'Not documented for this era',
+            details: 'No fixed brand documented',
+            notes: 'No fixed hardware brand documented for this period.',
             change: null,
           },
           sticks: {
-            item: 'Vic Firth American Classic 5A',
-            details: 'Standard hickory',
-            notes: 'First documented Vic Firth relationship.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No fixed model documented',
+            notes: 'No dated source documents his sticks for this period.',
+            change: null,
           },
           heads: {
-            item: 'Evans',
-            details: 'Standard head package',
-            notes: 'Established during the Lost Isles/Hikari era and unchanged since.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No fixed brand documented',
+            notes: 'No fixed head brand documented for this period.',
+            change: null,
           },
-        },
-
-        estimatedCost: {
-          original: 3800,
-          inflationAdjusted: 4900,
-          currency: 'USD',
         },
 
         keyChanges: [
           'Released Fearless Records debut Lost Isles (2015)',
           'Released breakthrough album Hikari (2017), blending djent and Japanese musical influences',
-          'Established documented Tama Starclassic / Meinl Byzance endorsement during this era',
-          'Released viral drum-playthroughs for Escapist (2017) and Hansha (2017), both from Hikari',
+          'Released drum-playthroughs for Escapist (2017) and Hansha (2018), both from Hikari',
         ],
 
         videos: [],
@@ -20143,61 +20137,54 @@ export const DRUMMER_EVOLUTION = {
         years: '2020–Present',
         startYear: 2020,
         endYear: 2026,
-        description: 'Turner recorded Oceans Ate Alaska\'s "Disparity" (2022), described as the band\'s technical masterwork, and released the viral single drum-playthrough for "Endless Hollow" (2024) that showcased his refined rig in full detail. His setup was upgraded to the Tama S.L.P. 14x5.5" G-Maple snare and a complete Meinl Byzance array, paired with a Tama Speed Cobra 910 Double Pedal for the fast, controlled double-bass response his polyrhythmic patterns demand — a configuration verified via Meinl\'s official artist roster and Turner\'s own channel.',
+        description: 'Turner recorded Oceans Ate Alaska\'s "Disparity" (2022), described as the band\'s technical masterwork, and released the drum-playthrough for "Endless Hollow" (2024). His current manufacturer artist pages list him with DW drums, Sabian cymbals, Remo drumheads and Vic Firth sticks: Sabian\'s profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals" and gives his favourite Sabian cymbals as "any Holy China", while Remo\'s profile lists Powerstroke P3 (clear and coated), Emperor Clear, Ambassador Clear and Ambassador Hazy Snare Side heads. None of these pages is dated, so they show his current affiliations rather than when each one began, and they do not publish his kit series, snare, pedal, cymbal sizes or stick model.',
         albums: ['Oceans Ate Alaska: Disparity (2022)'],
         tours: ['Disparity World Tour (2022–present)'],
         image: null,
 
         gear: {
           drums: {
-            item: 'Tama Starclassic Maple/Birch',
-            details: 'Unchanged maple/birch hybrid shell pack',
-            notes: 'Kit shell configuration unchanged since the Lost Isles/Hikari era.',
+            item: 'DW (series not published)',
+            details: 'Listed on DW\'s artist roster',
+            notes: 'Current manufacturer listing; start date not published.',
             change: null,
           },
           snare: {
-            item: 'Tama S.L.P. 14x5.5" G-Maple',
-            details: 'G-Maple shell, fast and articulate attack',
-            notes: 'Upgraded from the stock Starclassic snare for the Disparity era\'s dense polyrhythmic patterns.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Not published',
+            details: 'No snare model published',
+            notes: 'The manufacturers\' artist pages do not name a snare.',
+            change: null,
           },
           cymbals: {
-            item: 'Meinl Byzance Series',
-            details: '15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China',
-            notes: 'Expanded to a full documented Byzance array across the Disparity and viral-playthrough years.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Sabian (models not published; names the Holy China as his favourite)',
+            details: 'Sabian artist profile: favourite cymbals "any Holy China"',
+            notes: 'Current manufacturer listing; start date not published.',
+            change: null,
           },
           hardware: {
-            item: 'Tama Speed Cobra 910 Double Pedal, Tama 1st Chair Throne',
-            details: 'Direct-drive double pedal',
-            notes: 'First documented hardware endorsement, giving the quick double-bass response his patterns demand.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not published',
+            details: 'No pedal or throne model published',
+            notes: 'The manufacturers\' artist pages do not name his pedals or hardware.',
+            change: null,
           },
           sticks: {
-            item: 'Vic Firth American Classic 5A',
-            details: 'Standard hickory',
-            notes: 'No change from the previous era.',
+            item: 'Vic Firth (model not published)',
+            details: 'Listed as a Vic Firth drum set artist',
+            notes: 'Current manufacturer listing; start date not published.',
             change: null,
           },
           heads: {
-            item: 'Evans',
-            details: 'Standard head package',
-            notes: 'No change from the previous era.',
+            item: 'Remo — Powerstroke P3 Clear/Coated, Emperor Clear, Ambassador Clear, Ambassador Hazy Snare Side',
+            details: 'Heads listed on his Remo artist profile',
+            notes: 'Current manufacturer listing; start date not published.',
             change: null,
           },
-        },
-
-        estimatedCost: {
-          original: 5200,
-          inflationAdjusted: 5600,
-          currency: 'USD',
         },
 
         keyChanges: [
           'Recorded Disparity (2022), described as the band\'s technical masterwork',
-          'Released the viral drum-playthrough for Endless Hollow (2024)',
-          'Upgraded to the Tama S.L.P. 14x5.5" G-Maple snare and a full Meinl Byzance cymbal array',
-          'Added the Tama Speed Cobra 910 Double Pedal, his first documented hardware endorsement',
+          'Released the drum-playthrough for Endless Hollow (2024)',
+          'Currently listed as an artist by DW, Sabian, Remo and Vic Firth (start dates not published)',
         ],
 
         videos: [],
@@ -20207,15 +20194,15 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Chris Turner play?',
-        a: 'Chris Turner plays a Tama Starclassic Maple/Birch kit with a Tama S.L.P. 14x5.5" G-Maple snare, Meinl Byzance Series cymbals, and a Tama Speed Cobra 910 Double Pedal — a rig refined during Oceans Ate Alaska\'s Disparity (2022) era.',
+        a: 'Chris Turner is listed as an artist by DW Drums, Sabian cymbals, Remo drumheads and Vic Firth sticks. Sabian\'s artist profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals" and gives his favourite Sabian cymbals as "any Holy China"; Remo lists Powerstroke P3, Emperor Clear and Ambassador heads for him. His exact kit series, snare, pedal, cymbal sizes and stick model are not published.',
       },
       {
         q: 'What band is Chris Turner in?',
         a: 'Chris Turner is the founding drummer of progressive metalcore band Oceans Ate Alaska, which he co-founded in Birmingham, UK in 2010.',
       },
       {
-        q: 'When did Chris Turner start using Tama drums?',
-        a: 'Turner\'s documented Tama Starclassic endorsement was established during Oceans Ate Alaska\'s Lost Isles (2015) and Hikari (2017) breakthrough era, later refined with a Tama S.L.P. G-Maple snare for Disparity (2022).',
+        q: 'When did Chris Turner join DW and Sabian?',
+        a: 'The manufacturers\' artist pages list him but give no start date. DW, Sabian, Remo and Vic Firth all show Turner on their current rosters, and none of those pages is dated, so MetalForge does not assign a year to any of these relationships.',
       },
       {
         q: 'What albums has Chris Turner recorded with Oceans Ate Alaska?',
@@ -20223,12 +20210,12 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Why is Chris Turner known for viral drumming videos?',
-        a: 'Turner\'s exceptionally technical, polyrhythmic playing on tracks like Escapist (2017), Hansha (2017), and Endless Hollow (2024) has gone viral for its precision and lightning-fast footwork.',
+        a: 'Turner\'s exceptionally technical, polyrhythmic playing on tracks like Escapist (2017), Hansha (2018), and Endless Hollow (2024) has gone viral for its precision and lightning-fast footwork.',
       },
     ],
 
     metaTitle: 'Chris Turner Gear Evolution Timeline | Oceans Ate Alaska Drum Kit History',
-    metaDescription: 'Explore Chris Turner\'s complete drum gear evolution: from the undocumented Birmingham club-circuit years through the Tama Starclassic / Meinl Byzance rig behind Oceans Ate Alaska\'s Lost Isles (2015), Hikari (2017), and Disparity (2022).',
+    metaDescription: 'Explore Chris Turner\'s complete drum gear evolution: from Oceans Ate Alaska\'s 2010 founding and the Into the Deep EP (2012) through Lost Isles (2015), Hikari (2017) and Disparity (2022), plus his current DW, Sabian, Remo and Vic Firth listings.',
   },
 
   // ==========================================

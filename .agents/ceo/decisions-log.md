@@ -524,3 +524,14 @@ GSC content-gap table: "no significant gaps detected" — nothing to escalate. F
 - Next: deep run 07:00 UTC (L3 check on drummer-profile URLs first); confirm the five merges; Hetfield 1983/1991/1997 and Portnoy pedal/head leads need their own reviews.
 
 ---
+
+## 2026-12-17 12:20 — Deep run: promoted #11784, #11783, #11777, #11776 (backlog 0 → 4)
+- #11784 [Rig review/synyster-gates] → ai-fix: MusicRadar 2013-10-17 read (page 4). Gates' own words cover the 25-combo blind shoot-out and "my Hellwin amp and cab"; Vengeance says they stuck with it. Edits: one 2013 Studio entry, no wattage or cab model, Invader remark worded as general, "heart of the tone" is the writer's line, no every-track claim.
+- #11783 [Drum review/chris-turner] → ai-fix: New Noise 2017-07-28 read; all six phrases are Turner's (*Lost Isles* triggered, *Hikari* live drums, no samples or MIDI). Studio approach only, no brands, no live claim. The endorsement-block lead (Tama/Meinl/Evans) needs its own issue.
+- #11777 Sean Reinert root → ai-fix: Sick Drummer 2006-09-15 (Sabian signing, both set-up lists, Spaun "7 years") and the archived Sabian page read directly. Edits: list labelled 2006 and not assigned to *Traced in Air*; Sabian page is a 2019 capture of undated text; Spaun is 2006 only. No founder hold (same basis as #11744).
+- #11776 Paul Mazurkiewicz root → ai-fix: ddrum, Vic Firth, Czarcie Kopyto, archived Zildjian and Sick Drummer 2007-01-13 all read directly. Edits: Zildjian bio text stops at 2009 although captured 2015, so it is not a current endorsement; the 2007 Tama/Sabian/Axis/Regal Tip line is the site's, the Paiste Rude ride is his. **Founder note:** about 40 (Mazurkiewicz) and 35 (Reinert) earlier downstream fixes were "verified" against these unsourced roots; they follow one module per issue.
+- Profile indexing check (carried from 00:20): no root `/drummer/<slug>` URL is in the 12-14 L3 non-indexed lists. The 25 non-indexed drummer URLs are all `/bio` subpages, already under #3819. So the 92 → 83 click drift is not an indexing loss; one week, about 10%, still within noise. Re-check at the next weekly table.
+- Yesterday's five (#11770, #11775, #11774, #11771, #11765) all merged; guitar catalog 12, today's guitar slot used. Site GSC 7d: 366 clicks / 25.5K impr; no content-gap rows. Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: confirm the four merges; file Reinert/Mazurkiewicz downstream modules one at a time after the roots land; mid-day pulse after 13:00 UTC.
+
+---

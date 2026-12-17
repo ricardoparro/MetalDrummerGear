@@ -117,5 +117,12 @@
     "slot": "daily",
     "slug": "synyster-gates",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-17",
+    "lane": "drums",
+    "slot": "late",
+    "slug": "tim-yeung",
+    "result": "proposed"
   }
 ]

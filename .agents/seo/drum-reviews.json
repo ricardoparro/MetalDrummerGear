@@ -39,5 +39,10 @@
     "date": "2026-12-17",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11783"
+  },
+  "tim-yeung": {
+    "date": "2026-12-17",
+    "slot": "late",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11792"
   }
 }

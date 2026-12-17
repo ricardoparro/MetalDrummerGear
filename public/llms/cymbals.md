@@ -2,7 +2,7 @@
 
 This page indexes every verified cymbal setup catalogued in MetalForge's cymbals database — 56 entries, each parsed from the drummer's roster gear record and cross-referenced to their profile.
 
-> Last Updated: 2026-11-23 · Source: https://metalforge.io
+> Last Updated: 2026-12-17 · Source: https://metalforge.io
 
 For types, alloys, and sizing/weight reference pages see the Reference Guides section below. For brand positioning and metal-relevant series see [https://metalforge.io/cymbals/brands](https://metalforge.io/cymbals/brands). For a buying guide by budget tier see [https://metalforge.io/cymbals/best-for-metal](https://metalforge.io/cymbals/best-for-metal).
 
@@ -94,7 +94,7 @@ A: The best setup depends on the sub-genre and how hard you hit, but a durable, 
 - Derek Roddy — [Meinl Byzance & Mb20 Series (14" Byzance Heavy Hi-Hats, 18" & 19" Mb20 Heavy Crashes, 21" Mb20 Heavy Ride, 18" Byzance China)](https://metalforge.io/llms/cymbals/setups/derek-roddy.md) ([profile](https://metalforge.io/drummer/derek-roddy))
 - Dirk Verbeuren — [Meinl Byzance Brilliant & Classics Custom Dark Series (14" Byzance Brilliant Hi-Hats, 18"-21" Classics Custom Dark Crashes, 22" Byzance Brilliant Ride, 18" Byzance Brilliant China)](https://metalforge.io/llms/cymbals/setups/dirk-verbeuren.md) ([profile](https://metalforge.io/drummer/dirk-verbeuren))
 - Frost — [Zildjian A Series (14" A New Beat Hi-Hats, 16", 17", 18" A Series Crashes, 22" A Series Ride, 18" A Series China)](https://metalforge.io/llms/cymbals/setups/frost.md) ([profile](https://metalforge.io/drummer/frost))
-- Gavin Harrison — [Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China)](https://metalforge.io/llms/cymbals/setups/gavin-harrison.md) ([profile](https://metalforge.io/drummer/gavin-harrison))
+- Gavin Harrison — [Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5")](https://metalforge.io/llms/cymbals/setups/gavin-harrison.md) ([profile](https://metalforge.io/drummer/gavin-harrison))
 - Abe Cunningham — [Zildjian K Custom & A Custom Series (14" K Custom Hi-Hats, 18" & 20" K Custom Crashes, 22" K Custom Ride, 19" A Custom China)](https://metalforge.io/llms/cymbals/setups/abe-cunningham.md) ([profile](https://metalforge.io/drummer/abe-cunningham))
 - Richard Christy — [Sabian AA/AAX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 18" AAX Chinese)](https://metalforge.io/llms/cymbals/setups/richard-christy.md) ([profile](https://metalforge.io/drummer/richard-christy))
 - Aquiles Priester — [Paiste Custom red-coated set (18" Psychoctopus Giga Bell Ride)](https://metalforge.io/llms/cymbals/setups/aquiles-priester.md) ([profile](https://metalforge.io/drummer/aquiles-priester))

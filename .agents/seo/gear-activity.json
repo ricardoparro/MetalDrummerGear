@@ -103,5 +103,12 @@
     "slot": "early",
     "slug": "james-hetfield",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-17",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "chris-turner",
+    "result": "proposed"
   }
 ]

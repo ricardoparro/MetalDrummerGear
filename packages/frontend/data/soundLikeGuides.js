@@ -16443,16 +16443,6 @@ This guide covers the blast beat and double bass technique behind Talley's sound
         title: "Kevin Talley - Epidemic of Hate Drum Intro (Dying Fetus)",
         url: "https://www.youtube.com/watch?v=Rt4TLrHmW4k",
         description: "Talley's intro on Epidemic of Hate showcasing his blast beat speed and precision"
-      },
-      {
-        title: "Kevin Talley - Subjected to a Beating (Insane Drum Break)",
-        url: "https://www.youtube.com/watch?v=_idv6zoZ8RU",
-        description: "A breakdown of one of Talley's most technically demanding recorded passages"
-      },
-      {
-        title: "Dying Fetus - Kevin Talley Live in Poland (Drum Cam)",
-        url: "https://www.youtube.com/watch?v=nUBHGzfJSzM",
-        description: "Live footage showing Talley's technique and endurance at full performance tempo"
       }
     ],
     budgetSetups: {

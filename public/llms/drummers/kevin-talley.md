@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/kevin-talley"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-17"
 ---
 
 # Kevin Talley — Drum Kit & Gear Setup
@@ -113,9 +113,7 @@ Kevin Talley's drumming style is characterized by extreme speed, technical preci
 
 ## Notable Performances
 
-- Epidemic of Hate Drum Intro - Dying Fetus (2018)
-- Subjected to a Beating - Insane Drum Break (2019)
-- Dying Fetus - Live Poland (Drum Cam) (2023)
+- Epidemic of Hate Drum Intro - Dying Fetus
 
 ## Frequently Asked Questions
 
@@ -230,4 +228,4 @@ Dated brand-endorsement timeline: [Kevin Talley's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

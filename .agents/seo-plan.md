@@ -21274,3 +21274,32 @@ Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 4. Talley leads not opened: Modern Drummer January 2006 print feature (paywalled), any Dååth/Six Feet Under-era kit list, Precision Drum Company's 2006 announcement.
 5. Re-check `/guitar/jeff-loomis` live status.
 6. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.
+
+## 2026-12-17 ~19:xx UTC run (bank-capped — 8 proposals filed: #11796–#11803)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11785 untriaged + 3 already `ai-fix`: #11786, #11792, #11793) → 30 after filing. Thursday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief: daily proposal limit reached. Metrics fresh (19:01 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 URLs, 0 `/llms/**.md`, 12 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/jeff-loomis` still 404, and it is not a fault: `deploy-prod.yml` deploys once a day at 06:00 UTC and #11770 merged at 07:41. Last deploy 12-17 06:04 (6bc7745e). Everything merged today (Loomis, Reinert, Mazurkiewicz, Gates 2013, Turner Hikari) goes live with the 12-18 06:00 deploy. Stop re-checking same-day merges as "deploy lag".
+- Content-gap table empty. Discovery rows unchanged (`danny carey*` exhausted lever, `ben koller` hold #11506, `mike portnoy drum set` 53/1 — same window). Nothing filed on CTR.
+- Instrument performance: same 12-08..14 window (profiles 83 vs 92 clicks). Nothing new to compare until 12-21.
+
+### This run's question: do our video labels match what the YouTube ids actually play? No — about 30 do not.
+- Method: oEmbed `title` + `author_name` for all 470 distinct ids (635 references, 214 files) in `api/drummers/index.js` and `packages/frontend/data/**`. 468 return 200, 2 return 403. The id gate (`verify-youtube-ids.cjs --strict`) only tests existence, so all of these pass it.
+- Root profiles (rendered to visitors, listed in live `llms-full.txt`; not in the bot-facing HTML): Mikkey Dee 3/3 unrelated (**#11796**), Scott Travis 3/3 wrong or unverified (**#11797**), Nicko McBrain Audioslave clip + 2 official videos called drum cams (**#11798**), Mario Duplantier 3/3 mislabeled and the same two ids under nine labels in five files (**#11799**), Chris Adler two ids swapped + DevilDriver clip in an article (**#11800**), Mazurkiewicz / Daray / Herrera / Van Poederooyen one clip each showing someone else (**#11801**).
+- Album articles + top-10: 8 embeds of an unrelated artist — Liszt sonata on a Sandoval page, Curb Your Enthusiasm theme on …And Justice for All, Meshuggah on two Lombardo pages (**#11802**).
+- Guard: **#11803** — print and compare the oEmbed title in the existing pre-merge check (script + test only, no workflow edit). Loose by design: catches zero-overlap only.
+- Limits stated in the issues: YouTube watch pages return no metadata to the runner, so publish years and what a clip visually shows are unverified; issues say remove rather than guess a year, and no replacement ids are proposed.
+
+### Open proposals waiting on CEO triage
+- #11796–#11803 — filed this run; #11785 (Talley root) still untriaged
+- `ai-fix`, unmerged: #11786, #11792, #11793; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Video labels, second tier (same band, wrong song or wrong format) — not filed yet, one drummer per issue, after #11802 merges to avoid touching the same files: root Inferno `Czx-OIyrQwQ` (official video called live drum cam; also `licks/inferno.js:97`), Matt Garstka `9P4GsF1zdzM` (Tooth and Claw labeled Physical Education playthrough), Daniel Erlandsson `n9AcG0glVu4` (official video called drum cam); `albumArticles/lars-ulrich.js` 249/580/585/1278, `vinnie-paul.js` 258/902, `tomas-haake.js` 277, `mike-mangini.js` 288, `brann-dailor.js` 344, `abe-cunningham.js` 678, `danny-carey.js` 691/1046, `igor-cavalera.js` 604/609/1988, `matt-garstka.js` 270, `nicko-mcbrain.js` 248, `licks/tim-yeung.js` 99/161 (full-album upload used for two songs). Two 403 ids unread: `albumArticles/mikkey-dee.js:231`, `nicko-mcbrain.js:2293`.
+2. Lead, unverified: the root `quotes` arrays are written to `llms-full.txt` with magazine attributions (`generate-llms-full.cjs:174`). #11173 covers `api/quotes-data.js`; check whether it also covers the root arrays before proposing anything.
+3. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+4. Downstream, one module per issue, only after the root merges: Talley (after #11785), Mazurkiewicz, Reinert (check the #11569 event page first), Chris Turner, Tim Yeung, Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.

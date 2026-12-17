@@ -74,7 +74,11 @@ jobs:
       - name: Commit DIGEST.md + archive to main
         if: always() && !cancelled() && steps.report.outputs.generated == 'true'
         run: |
-          git add DIGEST.md .agents/digest/ .agents/ceo/metrics.md 2>/dev/null || true
+          # The digest and SEO both run at 19:00 UTC. Keep the fresh numbers
+          # in the delivered report, but leave the shared research snapshot
+          # to SEO and editorial. A dirty checkout also prevents a rebase.
+          git restore --source=HEAD --staged --worktree -- .agents/ceo/metrics.md
+          git add -- DIGEST.md .agents/digest/history/
           if git diff --staged --quiet; then
             echo "No digest changes to commit."
             exit 0

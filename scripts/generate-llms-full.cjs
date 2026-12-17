@@ -241,7 +241,7 @@ ${extBio.sections.gearHighlights.content}
   if (drummer.videos && drummer.videos.length > 0) {
     output += `### Featured Videos\n`;
     for (const v of drummer.videos) {
-      output += `- ${v.title} (${v.year}): https://youtube.com/watch?v=${v.youtubeId}\n`;
+      output += `- ${v.title}${v.year ? ` (${v.year})` : ''}: https://youtube.com/watch?v=${v.youtubeId}\n`;
     }
     output += '\n';
   }

@@ -3323,9 +3323,7 @@ const drummers = [
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
     ],
     videos: [
-      { title: 'Epidemic of Hate Drum Intro - Dying Fetus', youtubeId: 'Rt4TLrHmW4k', year: 2018 },
-      { title: 'Subjected to a Beating - Insane Drum Break', youtubeId: '_idv6zoZ8RU', year: 2019 },
-      { title: 'Dying Fetus - Live Poland (Drum Cam)', youtubeId: 'nUBHGzfJSzM', year: 2023 }
+      { title: 'Epidemic of Hate Drum Intro - Dying Fetus', youtubeId: 'Rt4TLrHmW4k' }
     ]
   },
   {

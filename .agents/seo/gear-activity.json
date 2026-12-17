@@ -110,5 +110,12 @@
     "slot": "daily",
     "slug": "chris-turner",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-17",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "synyster-gates",
+    "result": "proposed"
   }
 ]

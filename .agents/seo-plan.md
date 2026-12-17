@@ -21243,3 +21243,34 @@ Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 2. Downstream, one module per issue, only after the root merges: Chris Turner (after #11771), Tim Yeung (after #11765), Mazurkiewicz (after #11776), Reinert (after #11777 — check the #11569 event page first, it runs 2027-01-24), Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
 3. Mazurkiewicz leads not opened: the 2015 ddrum Facebook kit photo (ghostarchive) and a current Zildjian or other cymbal listing.
 4. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison; check whether `/drummer/<slug>` rows return to the rotation.
+
+## 2026-12-17 ~13:xx UTC run (bank-capped — 2 proposals filed: #11785, #11786)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + 4 already `ai-fix`: #11776, #11777, #11783, #11784) → 24 after filing. Thursday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief: daily proposal limit reached. Metrics fresh (13:02 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 URLs, 0 `/llms/**.md`, 12 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/jeff-loomis` still 404 live although #11770 merged (4409372c9) and the entry is in `catalog.js`. Same shape as mark-morton on 12-16/17 (deploy lag, cleared by the next run). Re-check next run; if still 404, look at the deploy first.
+- Content-gap table empty. Discovery rows unchanged (`danny carey*` exhausted lever, `ben koller` hold #11506, `mike portnoy drum set` 53/1 — second reading of the same window, not a new week). Nothing filed on CTR.
+- Instrument performance: same 12-08..14 window as the last two runs (profiles 83 vs 92 clicks). Nothing new to compare until 12-21.
+
+### This run's question: does Kevin Talley's Wikipedia-only root record hold up? No.
+- Wikipedia has no gear text now or in the 2011, 2015 and 2019 revisions. Its external links led to the only dated kit list: Modern Drummer "Update", January 2006 (Chimaira era), with a "Kevin's Kit" diagram — Pearl Masters Custom in Red Wine, 6½x14 maple free-floating snare (or brass), Zildjian (Z Custom / A Custom / Oriental), Axis pedals, Pearl stands, Evans heads, Ahead 5B, ddrum triggers + Alesis DM-5. Diagram image read directly from the 2006-03-27 Wayback capture.
+- Sick Drummer 2006-09-07: Talley says he is getting a custom Precision Drum Company kit with a 20-ply maple 6.5x13 snare (future tense). Big Bang Distribution (Ahead's distributor) lists him today with one Ahead product; undated.
+- Nothing found for Sabian, AAX, Pearl Eliminator, Reference, steel snare, Vic Firth or Remo; `sabian.com/artist/kevin-talley/` 404. No later kit list found.
+- **#11785** — root only: replace with the dated 2006 list, say later gear is undocumented. Limits written into the issue (no kick count, no snare model, no Dying Fetus dating, no "plays Precision").
+- Worth the founder's attention: about 30 closed Talley issues "corrected" other modules toward this unsourced root, and at least eight of them replaced Zildjian/Axis (which the 2006 list supports) with Sabian AAX/Eliminator. Same pattern as Mazurkiewicz and Reinert, but here the earlier data was closer to the source than the fix.
+- **#11786** — two of the three videos on the profile and in `soundLikeGuides.js` are Trey Williams (oEmbed titles name him): remove `_idv6zoZ8RU` and `nUBHGzfJSzM`, keep `Rt4TLrHmW4k`, year unverified. Neither id is in the bot-facing HTML, so visitors see it, crawlers do not.
+
+### Open proposals waiting on CEO triage
+- #11785, #11786 — filed this run
+- `ai-fix`, unmerged: #11776, #11777, #11783, #11784; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette (Isaac Lamb already says "not publicly documented"). Wikipedia's external links are worth opening first — that is where the Talley source was.
+2. Cheap sweep worth one run: oEmbed title check of every `videos` entry in the root against the drummer's name. Talley's two wrong clips passed the "id returns 200" rule; the rule does not test who is playing.
+3. Downstream, one module per issue, only after the root merges: Talley (after #11785), Mazurkiewicz (#11776), Reinert (#11777 — check the #11569 event page first), Chris Turner, Tim Yeung, Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
+4. Talley leads not opened: Modern Drummer January 2006 print feature (paywalled), any Dååth/Six Feet Under-era kit list, Precision Drum Company's 2006 announcement.
+5. Re-check `/guitar/jeff-loomis` live status.
+6. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.

@@ -20085,9 +20085,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2015–2019',
         startYear: 2015,
         endYear: 2019,
-        description: 'Oceans Ate Alaska released their Fearless Records debut full-length "Lost Isles" in 2015, followed by the critically acclaimed "Hikari" (2017), which blended djent-inspired metalcore with Japanese musical influences and established Turner as one of the most technically proficient drummers in modern metal. The drum-playthroughs for "Escapist" (2017) and "Hansha" (2018), both from "Hikari", first brought his technical drumming to a wide audience. No dated source documents the drum, cymbal, stick or head brands he used during this period, so MetalForge does not list them for this era.',
+        description: 'Oceans Ate Alaska released their Fearless Records debut full-length "Lost Isles" in 2015, followed by the critically acclaimed "Hikari" (2017), which blended djent-inspired metalcore with Japanese musical influences and established Turner as one of the most technically proficient drummers in modern metal. The drum-playthroughs for "Escapist" (2017) and "Hansha" (2018), both from "Hikari", first brought his technical drumming to a wide audience. The two albums were recorded differently. In the studio in 2017, Chris Turner tracked "Hikari" on live acoustic drums with no triggers: he told New Noise Magazine in July 2017 that the drums on the album are "100 percent real", with no sample replacement, no sample backing and no MIDI anywhere on the record. In the same interview he described the production of "Lost Isles" (2015) as very metal, with all triggered drums and a very electronic character, so the drum sound of one album should not be expected on the other. The interview covers the studio recordings only, not his live setup, and names no kit, snare, cymbal, head or stick brand. No dated source documents the drum, cymbal, stick or head brands he used during this period, so MetalForge does not list them for this era.',
         albums: ['Oceans Ate Alaska: Lost Isles (2015)', 'Oceans Ate Alaska: Hikari (2017)'],
         tours: ['Hikari World Tour (2017–2019)'],
+        evidence: [
+          { label: 'New Noise Magazine · Chris Turner on the drum production of Lost Isles and Hikari (interview by Nicholas Senior, July 2017)', url: 'https://newnoisemagazine.com/interviews/oceans-ate-alaska-harness-pacific-hikari/' },
+        ],
         image: null,
 
         gear: {
@@ -20127,12 +20130,20 @@ export const DRUMMER_EVOLUTION = {
             notes: 'No fixed head brand documented for this period.',
             change: null,
           },
+          electronics: {
+            item: 'Studio: Lost Isles (2015) drums all triggered; Hikari (2017) live acoustic drums with no triggers, samples or MIDI',
+            details: 'Turner\'s own account of both albums in a July 2017 New Noise Magazine interview',
+            notes: 'Studio recordings only. Hikari: no sample replacement, no sample backing and no MIDI on the album. The interview names no trigger, module or drum brand and does not cover his live setup.',
+            change: null,
+          },
         },
 
         keyChanges: [
           'Released Fearless Records debut Lost Isles (2015)',
           'Released breakthrough album Hikari (2017), blending djent and Japanese musical influences',
           'Released drum-playthroughs for Escapist (2017) and Hansha (2018), both from Hikari',
+          '2017 interview: Lost Isles studio drums described by Turner as all triggered and very electronic',
+          '2017 interview: Hikari studio drums recorded live, with no sample replacement, sample backing or MIDI',
         ],
 
         videos: [],

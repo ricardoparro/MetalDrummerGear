@@ -24,5 +24,10 @@
     "date": "2026-12-16",
     "slot": "late",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11763"
+  },
+  "james-hetfield": {
+    "date": "2026-12-17",
+    "slot": "early",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11775"
   }
 }

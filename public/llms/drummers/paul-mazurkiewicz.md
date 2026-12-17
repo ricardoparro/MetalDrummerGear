@@ -3,10 +3,10 @@ name: "Paul Mazurkiewicz"
 band: "Cannibal Corpse"
 genre: "Death Metal"
 country: "USA"
-primary_brand: "Pearl"
+primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/paul-mazurkiewicz"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-17"
 ---
 
 # Paul Mazurkiewicz — Drum Kit & Gear Setup
@@ -21,16 +21,15 @@ Paul Mazurkiewicz's drum kit and gear setup. Paul Mazurkiewicz is a professional
 | Band | Cannibal Corpse |
 | Genre | Death Metal |
 | Country | USA |
-| Primary brand | Pearl |
-| Drum kit | Pearl Reference |
-| Signature snare | Pearl Free-Floating Steel |
-| Sticks | Vic Firth Paul Mazurkiewicz Signature |
+| Primary brand | ddrum |
+| Drum kit | ddrum (listed on ddrum's artist roster; series not stated) |
+| Sticks | Vic Firth (model not listed on his artist page) |
 
 ## Kit Overview
 
-Paul Mazurkiewicz plays a Pearl Reference drum kit with Meinl Classics Custom / Byzance Series cymbals — the blast-beat-optimized drum set that has powered Cannibal Corpse's relentless death metal assault for over three decades. The centerpiece of the Paul Mazurkiewicz drum kit is a Pearl Free-Floating steel snare, tuned bright and tight to cut through down-tuned guitars on landmark recordings from Tomb of the Mutilated through Violence Unimagined. A Pearl Eliminator Double Bass Pedal anchors Mazurkiewicz's locomotive double bass technique — the same configuration carried across Cannibal Corpse's entire discography.
+Paul Mazurkiewicz plays ddrum drums, Czarcie Kopyto pedals and Vic Firth sticks. ddrum lists the Cannibal Corpse drummer on its artist roster, but the roster names the brand only, so the series, shell sizes and finish of the Paul Mazurkiewicz drum kit are not documented here. Czarcie Kopyto, the Polish pedal maker, has an artist page for him that does not name a pedal model. On his Vic Firth artist page he answers the question of why he chooses the brand with "The consistency and durability is unmatched!"; the page does not name a stick model.
 
-The Meinl cymbal spread rounds out the Paul Mazurkiewicz drum set: Byzance Hi-Hats deliver a punchy, controlled chick beneath extreme blast beat tempos; Byzance Crashes provide fast-attacking accents for riff-change punctuation; a Byzance Ride offers cutting rhythmic definition over dense guitar passages; and a Byzance China adds brutal trashy impact on the most intense sections. Vic Firth Paul Mazurkiewicz Signature sticks and Remo drumheads complete the drum kit configuration. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).
+For cymbals, the only manufacturer evidence is a Zildjian artist profile archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" and lists no models; whether he is still a Zildjian artist has not been confirmed. His snare, cymbal models and drumheads are not documented by any of these sources, so none are given. His gear has changed over the years: in a Hall of Fame profile posted in January 2007, Sick Drummer Magazine wrote that he used Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).
 
 ## Biography
 
@@ -100,18 +99,16 @@ Paul Mazurkiewicz's drumming style is the foundation of Cannibal Corpse's brutal
 
 ## Gear
 
-- **Drums:** Pearl Reference
-- **Snare:** Pearl Free-Floating Steel
-- **Cymbals:** Meinl Classics Custom & Byzance Series
-- **Hardware:** Pearl Eliminator Double Bass Pedal
-- **Sticks:** Vic Firth Paul Mazurkiewicz Signature
-- **Heads:** Remo
+- **Drums:** ddrum (listed on ddrum's artist roster; series not stated)
+- **Cymbals:** Zildjian (artist profile archived 2015; models and current status not confirmed)
+- **Hardware:** Czarcie Kopyto pedals (per his Czarcie Kopyto artist page; model not stated)
+- **Sticks:** Vic Firth (model not listed on his artist page)
 
 ## Endorsements
 
-- [Pearl Drums](https://pearldrum.com)
-- [Meinl Cymbals](https://www.meinlcymbals.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [ddrum Drums](https://www.ddrum.com/ddrum-artists)
+- [Vic Firth Sticks](https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf)
+- [Czarcie Kopyto Pedals](https://www.czarciekopyto.com/artist/paul-mazurkiewicz/)
 
 ## Notable Performances
 
@@ -231,4 +228,4 @@ Dated brand-endorsement timeline: [Paul Mazurkiewicz's endorsement history](http
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

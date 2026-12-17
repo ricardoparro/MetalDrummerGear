@@ -18,11 +18,10 @@ Nile's George Kollias vs Cannibal Corpse's Paul Mazurkiewicz. Technical blast-be
 
 ## Paul Mazurkiewicz Setup
 
-- **Drums:** Pearl Reference
-- **Cymbals:** Meinl Classics Custom & Byzance Series
-- **Snare:** Pearl Free-Floating Steel
-- **Pedals/Hardware:** Pearl Eliminator Double Bass Pedal
-- **Sticks:** Vic Firth Paul Mazurkiewicz Signature
+- **Drums:** ddrum (listed on ddrum's artist roster; series not stated)
+- **Cymbals:** Zildjian (artist profile archived 2015; models and current status not confirmed)
+- **Pedals/Hardware:** Czarcie Kopyto pedals (per his Czarcie Kopyto artist page; model not stated)
+- **Sticks:** Vic Firth (model not listed on his artist page)
 
 ## Playing Style
 
@@ -78,4 +77,4 @@ A: Nile is generally considered more technically complex, built around Egyptian-
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

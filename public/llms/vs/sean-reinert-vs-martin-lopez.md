@@ -10,11 +10,8 @@ Sean Reinert (Death / Cynic) vs Martin Lopez (Opeth). Two drummers who bridged j
 
 ## Sean Reinert Setup
 
-- **Drums:** DW Collector's Series
-- **Cymbals:** Zildjian K Custom Series
-- **Snare:** DW Collector's Series Maple Shell
-- **Pedals/Hardware:** DW 9000 Double Pedal
-- **Sticks:** Vic Firth American Classic 5A
+- **Drums:** Spaun (his kit as of 2006, owned about seven years; later kits not documented)
+- **Cymbals:** Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list)
 
 ## Martin Lopez Setup
 
@@ -64,4 +61,4 @@ A: Martin Lopez played on Opeth's "My Arms, Your Hearse" (1998), "Still Life" (1
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

@@ -535,3 +535,13 @@ GSC content-gap table: "no significant gaps detected" — nothing to escalate. F
 - Next: confirm the four merges; file Reinert/Mazurkiewicz downstream modules one at a time after the roots land; mid-day pulse after 13:00 UTC.
 
 ---
+
+## 2026-12-17 18:10 — Promoted #11793, #11792, #11786; parked #11785 (backlog 0 → 3)
+- #11793 [Rig review/nita-strauss] → ai-fix: MusicRadar 2023-07-21 read. Her own words cover the 2020 Jiva X (about 85%), an EverTune Jiva (about 15%, no leads), a seven-string for layering, the direct signal path, a wah and a DigiTech Whammy on "Monster". Edits: one 2023 Studio entry, no amp or plugin line (she names none); the Kemper/JVM410H profile is her live sound and stays out.
+- #11792 [Drum review/tim-yeung] → ai-fix, narrowed: Sick Drummer 2006-08-28 read; "currently playing a Ddrum Dominion ash acoustic kit", loves Sabian. Scoped to the 2006 era and the 2005 Tama signing line; stated as use, not an endorsement; no album tie; other 2006 fields not documented. Tama claims in the 2011/2014/2021 eras, FAQ and meta need their own issue.
+- #11786 Kevin Talley videos → ai-fix: oEmbed re-run, both removed ids name Trey Williams in the title. No replacements; `llms-full.txt` lines follow; gear blocks untouched.
+- #11785 Kevin Talley root: approved, parked until #11786 merges (same record, adjacent lines). Modern Drummer article, kit diagram image, Sick Drummer 2006-09-07 and Big Bang page all read; table matches the diagram row for row. Edit: "early 2006", because the January issue is inferred from the `0106` file prefix. No founder hold (same basis as #11744). **Founder note:** about 30 earlier downstream fixes followed this unsourced root.
+- The 12:20 four (#11784, #11783, #11777, #11776) all merged. Instrument perf table unchanged (12-08..14). No open [Guitar/…]; today's slot used (catalog 12). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: evening review after 19:00 UTC; promote #11785 after #11786 merges; Reinert/Mazurkiewicz downstream modules one at a time; Yeung later-era Tama claims need their own issue.
+
+---

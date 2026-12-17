@@ -6,19 +6,21 @@
 
 ## Direct Answer
 
-Gavin Harrison plays Zildjian cymbals: 14" K Custom Special Dry Hi-Hats, 16" K Custom Special Dry Crash, 18" K Custom Special Dry Crash, 21" K Custom Special Dry Special Dry Ride, 18" K Custom Special Dry Trash China.
+Gavin Harrison plays Zildjian cymbals: 14" K Session Hi-Hats, 20" Sweet Crash, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 19" Sweet Crash, 22" Swish Knocker.
 
 ## Cymbal Breakdown
 
 | Piece | Size | Series | Model |
 |-------|------|--------|-------|
-| Hi-hat | 14" | K Custom Special Dry | Hi-Hats |
-| Crash | 16" | K Custom Special Dry | Crash |
-| Crash | 18" | K Custom Special Dry | Crash |
-| Ride | 21" | K Custom Special Dry | Special Dry Ride |
-| China | 18" | K Custom Special Dry | Trash China |
+| Hi-hat | 14" | — | K Session Hi-Hats |
+| Crash | 20" | — | Sweet Crash |
+| Crash | 17" | — | A Crash |
+| Ride | 22" | — | K Dry Ride |
+| China | 12" | — | Oriental Trash China |
+| Crash | 19" | — | Sweet Crash |
+| China | 22" | — | Swish Knocker |
 
-Verified roster hardware entry: "Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China)." Source: roster gear.cymbals (verified: true; sources on the drummer record).
+Verified roster hardware entry: "Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5")." Source: https://zildjian.com/blogs/artist/gavin-harrison (artist-page setup, read 2026-12-16).
 
 ## Setup Context
 
@@ -30,7 +32,7 @@ Verified roster hardware entry: "Zildjian K Custom Special Dry Series (14" Hi-Ha
 ## FAQ
 
 **Q: What cymbals does Gavin Harrison use?**
-A: Gavin Harrison plays Zildjian cymbals: 14" K Custom Special Dry Hi-Hats, 16" K Custom Special Dry Crash, 18" K Custom Special Dry Crash, 21" K Custom Special Dry Special Dry Ride, 18" K Custom Special Dry Trash China.
+A: Gavin Harrison plays Zildjian cymbals: 14" K Session Hi-Hats, 20" Sweet Crash, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 19" Sweet Crash, 22" Swish Knocker.
 
 ## More Resources
 
@@ -41,4 +43,4 @@ A: Gavin Harrison plays Zildjian cymbals: 14" K Custom Special Dry Hi-Hats, 16" 
 
 ---
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

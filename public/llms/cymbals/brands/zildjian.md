@@ -25,7 +25,7 @@
 | [Ben Koller](https://metalforge.io/cymbals/setups/ben-koller) | Converge / Mutoid Man / Killer Be Killed | Zildjian K Custom & A Custom Series (14" K Custom Thin Hi-Hats, 18" & 19" K Custom Medium Thin Crashes, 21" K Custom Ride, 18" K China) |
 | [Bill Ward](https://metalforge.io/cymbals/setups/bill-ward) | ex-Black Sabbath | Zildjian Avedis Series (14" Hi-Hats, 16" & 18" Crashes, 20" Ride) |
 | [Frost](https://metalforge.io/cymbals/setups/frost) | Satyricon / 1349 | Zildjian A Series (14" A New Beat Hi-Hats, 16", 17", 18" A Series Crashes, 22" A Series Ride, 18" A Series China) |
-| [Gavin Harrison](https://metalforge.io/cymbals/setups/gavin-harrison) | Porcupine Tree / King Crimson | Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China) |
+| [Gavin Harrison](https://metalforge.io/cymbals/setups/gavin-harrison) | Porcupine Tree / King Crimson | Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5") |
 | [George Kollias](https://metalforge.io/cymbals/setups/george-kollias) | Nile | Zildjian A Custom Series |
 | [Igor Cavalera](https://metalforge.io/cymbals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Zildjian A Custom Series, adopted for the Cavalera Conspiracy era starting with "Inflikted" |
 | [Jaska Raatikainen](https://metalforge.io/cymbals/setups/jaska-raatikainen) | Children of Bodom | Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 17" & 18" A Custom Crashes, 20" K Custom Ride) |
@@ -78,4 +78,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Zildjian, 
 
 ---
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

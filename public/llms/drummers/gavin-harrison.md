@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/gavin-harrison"
 source: "https://metalforge.io"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Gavin Harrison — Drum Kit & Gear Setup
@@ -198,15 +198,17 @@ Gavin Harrison plays a signature snare: the Sonor Gavin Harrison Signature (12x5
 
 ## Cymbal Setup
 
-Gavin Harrison's cymbals: Zildjian K Custom Special Dry Series (14" Hi-Hats, 16" & 18" Crashes, 21" Special Dry Ride, 18" Trash China).
+Gavin Harrison's cymbals: Zildjian (14" K Session Hi-Hats, 20" & 19" Sweet Crashes, 17" A Crash, 22" K Dry Ride, 12" Oriental Trash China, 22" Swish Knocker, five custom bells 7"–4.5").
 
 | Piece | Size | Series | Model |
 |---|---|---|---|
-| hi-hat | 14" | K Custom Special Dry | Hi-Hats |
-| crash | 16" | K Custom Special Dry | Crash |
-| crash | 18" | K Custom Special Dry | Crash |
-| ride | 21" | K Custom Special Dry | Special Dry Ride |
-| china | 18" | K Custom Special Dry | Trash China |
+| hi-hat | 14" | — | K Session Hi-Hats |
+| crash | 20" | — | Sweet Crash |
+| crash | 17" | — | A Crash |
+| ride | 22" | — | K Dry Ride |
+| china | 12" | — | Oriental Trash China |
+| crash | 19" | — | Sweet Crash |
+| china | 22" | — | Swish Knocker |
 
 Full breakdown: [Gavin Harrison's cymbal setup](https://metalforge.io/cymbals/setups/gavin-harrison).
 
@@ -246,4 +248,4 @@ Dated brand-endorsement timeline: [Gavin Harrison's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

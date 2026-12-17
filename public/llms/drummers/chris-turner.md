@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/chris-turner"
 source: "https://metalforge.io"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Chris Turner — Drum Kit & Gear Setup
@@ -27,7 +27,7 @@ Chris Turner's drum kit and gear setup. Chris Turner is a professional metal dru
 
 ## Kit Overview
 
-Chris Turner is listed as an artist by DW Drums, Sabian cymbals, Remo drumheads and Vic Firth sticks. Sabian's artist profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals", and gives his favourite Sabian cymbals as "any Holy China". Remo's profile for him lists Powerstroke P3 (clear and coated), Emperor Clear, Ambassador Clear and Ambassador Hazy Snare Side heads. The manufacturers do not publish his exact kit series, snare, pedal or cymbal sizes, so MetalForge does not list them.
+Chris Turner is listed as an artist by DW Drums, Sabian cymbals, Remo drumheads and Vic Firth sticks. Sabian's artist profile describes him as "backed by DW Drums, Vic Firth Sticks, Remo Drum Heads and Sabian Cymbals", and gives his favourite Sabian cymbals as "any Holy China". Remo's profile for him lists Powerstroke P3 (clear and coated), Emperor Clear, Ambassador Clear and Ambassador Hazy Snare Side heads. The manufacturers do not publish his exact kit series, snare, pedal or cymbal sizes, so MetalForge does not list them. In a July 2017 New Noise Magazine interview he said the studio drums on "Hikari" (2017) are "100 percent real" live drums with no sample replacement, sample backing or MIDI, whereas "Lost Isles" (2015) was all triggered drums; the interview names no drum brands and does not cover his live setup.
 
 ## Biography
 
@@ -211,4 +211,4 @@ Dated brand-endorsement timeline: [Chris Turner's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-17 01:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-17 06:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 879 |
-| Sessions | 984 |
-| Page views | 1,444 |
-| Engagement rate | 43.70% |
-| Avg session (s) | 107 |
+| Active users | 901 |
+| Sessions | 1,012 |
+| Page views | 1,476 |
+| Engagement rate | 43.08% |
+| Avg session (s) | 104 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -23,7 +23,7 @@
 | /bpm | 29 | 4 |
 | /articles/john-otto-drum-setup | 20 | 12 |
 | /drummer/frost | 17 | 3 |
-| /drummer/ben-koller | 14 | 9 |
+| /drummer/ben-koller | 15 | 9 |
 | /drummer/hellhammer | 14 | 7 |
 | /songs/fastest-metal-songs | 14 | 10 |
 | /tools | 14 | 4 |
@@ -31,61 +31,61 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Organic Search | 524 | 433 |
-| Direct | 450 | 436 |
-| Unassigned | 13 | 10 |
+| Organic Search | 538 | 441 |
+| Direct | 464 | 450 |
+| Unassigned | 20 | 16 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 255 | 230 |
-| Singapore | 246 | 248 |
-| United Kingdom | 60 | 36 |
-| Germany | 45 | 34 |
-| Canada | 33 | 30 |
+| United States | 262 | 235 |
+| Singapore | 259 | 261 |
+| United Kingdom | 62 | 36 |
+| Germany | 46 | 35 |
+| Canada | 34 | 31 |
 | Portugal | 27 | 15 |
 | France | 26 | 24 |
-| Australia | 20 | 17 |
+| Australia | 21 | 17 |
 | Italy | 16 | 16 |
 | Brazil | 15 | 15 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 22,378 |
-| Clicks | 305 |
-| CTR | 1.36% |
-| Avg position | 8.3 |
+| Impressions | 25,527 |
+| Clicks | 366 |
+| CTR | 1.43% |
+| Avg position | 8.2 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| ben koller drum setup | 2 | 2 | 100.00% | 1.5 |
-| john otto drum set | 5 | 2 | 40.00% | 6.6 |
+| ben koller drum setup | 5 | 3 | 60.00% | 1.2 |
+| john otto drum set | 6 | 2 | 33.33% | 6.8 |
 | limp bizkit drum kit | 8 | 2 | 25.00% | 2.8 |
-| matt garstka drum kit | 20 | 2 | 10.00% | 6.8 |
+| matt garstka drum kit | 21 | 2 | 9.52% | 6.8 |
 | metalcore drum kit | 9 | 2 | 22.22% | 7.2 |
-| mike portnoy drum kit | 76 | 2 | 2.63% | 9.4 |
+| mike portnoy drum kit | 98 | 2 | 2.04% | 9.7 |
 | and justice for all drum kit | 1 | 1 | 100.00% | 1.0 |
-| ben koller | 41 | 1 | 2.44% | 10.8 |
-| bill ward cymbals | 1 | 1 | 100.00% | 1.0 |
-| bill ward drum set | 5 | 1 | 20.00% | 6.4 |
+| behemoth drum kit | 1 | 1 | 100.00% | 10.0 |
+| ben koller | 44 | 1 | 2.27% | 11.0 |
+| best drummers metal | 3 | 1 | 33.33% | 8.7 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 6,170 | 89 | 1.44% | 8.0 |
-| deu | 732 | 25 | 3.42% | 7.6 |
-| can | 1,039 | 21 | 2.02% | 7.6 |
-| gbr | 1,131 | 20 | 1.77% | 9.0 |
-| aus | 682 | 13 | 1.91% | 8.2 |
-| ita | 318 | 12 | 3.77% | 7.9 |
-| fra | 352 | 8 | 2.27% | 7.8 |
-| grc | 129 | 8 | 6.20% | 7.2 |
-| nld | 344 | 8 | 2.33% | 7.8 |
-| arg | 307 | 6 | 1.95% | 9.6 |
+| usa | 7,276 | 113 | 1.55% | 8.1 |
+| deu | 831 | 31 | 3.73% | 7.4 |
+| can | 1,190 | 23 | 1.93% | 7.5 |
+| gbr | 1,311 | 23 | 1.75% | 8.8 |
+| aus | 758 | 14 | 1.85% | 8.4 |
+| ita | 377 | 14 | 3.71% | 7.7 |
+| fra | 405 | 12 | 2.96% | 7.6 |
+| nld | 395 | 10 | 2.53% | 8.0 |
+| grc | 151 | 8 | 5.30% | 7.5 |
+| swe | 296 | 7 | 2.36% | 8.0 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 _no significant gaps detected — all queries with traction have decent CTR_

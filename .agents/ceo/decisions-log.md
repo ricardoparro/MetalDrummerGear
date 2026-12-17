@@ -514,3 +514,13 @@ GSC content-gap table: "no significant gaps detected" — nothing to escalate. F
 
 ---
 
+
+## 2026-12-17 06:20 — Promoted #11770, #11775, #11774, #11771, #11765 (backlog 0 → 5)
+- #11770 [Guitar/jeff-loomis] → ai-fix: Guitar World 2022-03-15, the Jackson SL7 page, both Commons file pages and Guitar World 2024-01-02 (exit from Arch Enemy) read directly. Clears the bar #11720 missed: he states six-strings only in Arch Enemy, describes his signature guitars and names the Line 6 Helix. Edits: one 2022 Interview entry, no SL7 or Kelly on the Arch Enemy stage, no tour dates (the article gives no year), VRTS ticket is on the original file only, no `memberOf`. Today's UTC guitar slot is used; catalog goes 11 → 12.
+- #11775 [Rig review/james-hetfield] → ai-fix: Sound On Sound May 2011 read; the miking, Boogie/B&B EQ and "six or eight rhythm guitars, played by James" are Rasmussen's own words. New 1988 Studio entry, hedges kept, no amp model, no Marshall or ESP (writer's brackets). Audit leads on 1983/1991/1997 out of scope.
+- #11774 [Drum review/mike-portnoy] → ai-fix, narrowed: MusicRadar 2019-01-02 read. Sabian "since 1993" replaces the 1985 signing; the pre-1993 "Sabian AA" line (with Zildjian's "New Beat" name) becomes not-documented; Tama 1985 reworded to a first kit bought in high school; early-90s non-Tama spell noted without a brand (Mapex is unverified). Speed Cobra and Colortone heads out of scope (2018 Sons Of Apollo kit).
+- #11771 Chris Turner drummerEvolution → ai-fix on the #11744 evidence (root and extendedBios merged; 22 Tama/Meinl/Evans lines remain). #11765 Tim Yeung pedals/snares/cymbalSetups → ai-fix now that #11764 merged (2359fc23e); #11757 also merged.
+- Instrument perf table unchanged (12-08..14; profiles 83 vs 92). #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: deep run 07:00 UTC (L3 check on drummer-profile URLs first); confirm the five merges; Hetfield 1983/1991/1997 and Portnoy pedal/head leads need their own reviews.
+
+---

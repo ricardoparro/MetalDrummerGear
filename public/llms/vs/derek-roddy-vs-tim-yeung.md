@@ -1,6 +1,6 @@
 # Derek Roddy vs Tim Yeung — Drum Kit Comparison
 
-> Side-by-side gear comparison between Derek Roddy (Hate Eternal / Nile) and Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains).
+> Side-by-side gear comparison between Derek Roddy (Hate Eternal / Nile) and Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/derek-roddy-vs-tim-yeung
 
@@ -18,11 +18,11 @@ Hate Eternal's Derek Roddy vs Morbid Angel's Tim Yeung. Two of technical death m
 
 ## Tim Yeung Setup
 
-- **Drums:** Tama Starclassic Bubinga
-- **Cymbals:** Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride)
-- **Snare:** Tama S.L.P. Big Black Steel 14x6.5"
-- **Pedals/Hardware:** Tama Speed Cobra 910 Double Pedal
-- **Sticks:** Vic Firth American Classic 5A
+- **Drums:** ddrum (Dominion series documented on his own gear page, 2016)
+- **Cymbals:** Sabian (models not listed on his Sabian artist page)
+- **Snare:** ddrum 14x6.5" (2016 gear page; model not documented)
+- **Pedals/Hardware:** Axis A Longboard double pedals, classic black (2016 gear page; current pedal not confirmed)
+- **Sticks:** Vater Xtreme Design 5B Nylon
 
 ## Playing Style
 
@@ -67,4 +67,4 @@ A: Derek Roddy has played with Hate Eternal (2000–2006), Nile (2000), and Auro
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

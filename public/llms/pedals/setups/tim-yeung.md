@@ -1,6 +1,6 @@
 # What Pedals Does Tim Yeung Use? Full Setup
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains | **Configuration:** double | **Drive Type:** chain
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | **Configuration:** double | **Drive Type:** chain
 
 ---
 
@@ -38,4 +38,4 @@ A: Tim Yeung plays a Tama Speed Cobra 910 double pedal (chain-drive).
 
 ---
 
-*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

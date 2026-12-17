@@ -18,7 +18,7 @@
 - **[Chris Turner](https://metalforge.io/drummer/chris-turner)** (Oceans Ate Alaska) — standard configuration
 - **[Richard Christy](https://metalforge.io/drummer/richard-christy)** (ex-Death / ex-Iced Earth / Charred Walls of the Damned) — standard configuration
 - **[Jaska Raatikainen](https://metalforge.io/drummer/jaska-raatikainen)** (Children of Bodom) — standard configuration
-- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains) — standard configuration
+- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) — standard configuration
 - **[Sean Reinert](https://metalforge.io/drummer/sean-reinert)** (Death / Cynic) — standard configuration
 
 See all 8 drummers on the [Vic Firth American Classic 5A gear page](https://metalforge.io/gear/vic-firth/american-classic-5a/drummers-using).
@@ -49,4 +49,4 @@ A: MetalForge tracks all Vic Firth series used by professional metal drummers. V
 
 ---
 
-*Source: [metalforge.io/gear/vic-firth/american-classic-5a/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5a/drummers-using) · Last updated: 2026-12-12*
+*Source: [metalforge.io/gear/vic-firth/american-classic-5a/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5a/drummers-using) · Last updated: 2026-12-17*

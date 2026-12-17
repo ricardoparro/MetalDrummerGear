@@ -18,7 +18,7 @@
 - **[Derek Roddy](https://metalforge.io/drummer/derek-roddy)** (Hate Eternal / Nile) — standard configuration
 - **[Frost](https://metalforge.io/drummer/frost)** (Satyricon / 1349) — standard configuration
 - **[Abe Cunningham](https://metalforge.io/drummer/abe-cunningham)** (Deftones) — standard configuration
-- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains) — standard configuration
+- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) — standard configuration
 - **[Adrian Erlandsson](https://metalforge.io/drummer/adrian-erlandsson)** (At the Gates) — standard configuration
 
 See all 8 drummers on the [Tama Starclassic Bubinga gear page](https://metalforge.io/gear/tama/starclassic-bubinga/drummers-using).
@@ -48,4 +48,4 @@ A: MetalForge tracks all Tama series used by professional metal drummers. Visit 
 
 ---
 
-*Source: [metalforge.io/gear/tama/starclassic-bubinga/drummers-using](https://metalforge.io/gear/tama/starclassic-bubinga/drummers-using) · Last updated: 2026-11-07*
+*Source: [metalforge.io/gear/tama/starclassic-bubinga/drummers-using](https://metalforge.io/gear/tama/starclassic-bubinga/drummers-using) · Last updated: 2026-12-17*

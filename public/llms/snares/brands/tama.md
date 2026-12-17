@@ -35,7 +35,7 @@
 | [Lars Ulrich](https://metalforge.io/llms/drummers/lars-ulrich.md) | Metallica | Tama LU1465 Lars Ulrich Signature 14x6.5" |
 | [Mario Duplantier](https://metalforge.io/llms/drummers/mario-duplantier.md) | Gojira | Tama S.L.P. 14x6.5" G-Maple |
 | [Raymond Herrera](https://metalforge.io/llms/drummers/raymond-herrera.md) | Fear Factory / Arkaea / Brujeria | Tama 14x6.5" Brass |
-| [Tim Yeung](https://metalforge.io/llms/drummers/tim-yeung.md) | Morbid Angel / Hate Eternal / Vital Remains | Tama S.L.P. Big Black Steel 14x6.5" |
+| [Tim Yeung](https://metalforge.io/llms/drummers/tim-yeung.md) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Tama S.L.P. Big Black Steel 14x6.5" |
 
 These 17 entries are pulled directly from MetalForge's verified snares database, parsed from each drummer's roster gear record — never guessed from a photo or a forum post.
 
@@ -76,4 +76,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Tama, see:
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

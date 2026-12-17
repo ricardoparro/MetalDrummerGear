@@ -13,7 +13,7 @@
 ## Metal Drummers Who Use the Sabian AAX & HHX
 
 - **[Flo Mounier](https://metalforge.io/drummer/flo-mounier)** (Cryptopsy) — 14" HHX Stage Hi-Hats, 17" & 18" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride, 18" AAXtreme China
-- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (Morbid Angel / Hate Eternal / Vital Remains) — 14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride
+- **[Tim Yeung](https://metalforge.io/drummer/tim-yeung)** (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) — 14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride
 
 See all 2 drummers on the [Sabian AAX & HHX gear page](https://metalforge.io/gear/sabian/aax-hhx/drummers-using).
 
@@ -25,7 +25,7 @@ See all 2 drummers on the [Sabian AAX & HHX gear page](https://metalforge.io/gea
 
 ## Why Metal Drummers Choose the Sabian AAX & HHX
 
-The Sabian AAX & HHX cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Flo Mounier (Cryptopsy), Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) choose this series because it can punch through high-gain guitar walls in live and studio settings. The AAX & HHX line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
+The Sabian AAX & HHX cymbals are a go-to choice in the metal scene for their cutting projection and defined attack. Players like Flo Mounier (Cryptopsy), Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) choose this series because it can punch through high-gain guitar walls in live and studio settings. The AAX & HHX line delivers consistent response across crashes, rides, and hi-hats — essential when drummers need reliable articulation at extreme tempos.
 
 ## Frequently Asked Questions
 
@@ -43,4 +43,4 @@ A: MetalForge tracks all Sabian series used by professional metal drummers. Visi
 
 ---
 
-*Source: [metalforge.io/gear/sabian/aax-hhx/drummers-using](https://metalforge.io/gear/sabian/aax-hhx/drummers-using) · Last updated: 2026-12-03*
+*Source: [metalforge.io/gear/sabian/aax-hhx/drummers-using](https://metalforge.io/gear/sabian/aax-hhx/drummers-using) · Last updated: 2026-12-17*

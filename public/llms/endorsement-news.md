@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-15 · 71 drummers tracked · 40 brands
+> Last updated: 2026-12-17 · 71 drummers tracked · 40 brands
 
 ---
 
@@ -285,7 +285,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Sabian
 
 - Tomas Haake (Meshuggah) — Cymbals — since 2000s — /drummer/tomas-haake
-- Mike Portnoy (Dream Theater) — Cymbals — since 1980s — /drummer/mike-portnoy
+- Mike Portnoy (Dream Theater) — Cymbals — since 1993 — /drummer/mike-portnoy
 - Flo Mounier (Cryptopsy) — Cymbals — since 2012 — /drummer/flo-mounier
 - Vinnie Paul (Pantera / Damageplan / Hellyeah) — Cymbals — since 1990s — /drummer/vinnie-paul
 - Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Cymbals — since 2015 — /drummer/paul-bostaph
@@ -582,8 +582,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Mike Portnoy (Dream Theater)
 
-- **1985** (Drums): Signed with Tama — One of the longest-running Tama endorsements in metal
-- **1985** (Cymbals): Signed with Sabian — Long-term Sabian artist with signature cymbals
+- **1993** (Cymbals): Signed with Sabian — Has played Sabian since 1993 by his own account in a January 2019 MusicRadar interview; later signature cymbals
 - **2023** (Drums): Renewed Tama deal — Returned to Dream Theater with same Tama setup after 13 years
 - **2000s** (Drumsticks): Signed with Promark — Signed with Promark for signature stick models
 - **1980s** (Drumheads): Signed with Remo — Signed with Remo drumheads
@@ -1222,4 +1221,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

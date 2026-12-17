@@ -14,7 +14,7 @@ Mike Portnoy endorses Tama for drums. This partnership began in 1980s.
 
 ### Cymbals: Sabian
 
-Mike Portnoy endorses Sabian for cymbals. This partnership began in 1980s.
+Mike Portnoy endorses Sabian for cymbals. This partnership began in 1993.
 
 ### Drumsticks: Promark
 
@@ -27,8 +27,7 @@ Mike Portnoy endorses Remo for drumheads. This partnership began in 1980s.
 ## Endorsement History
 
 - **1980s** (Drumheads): Signed with Remo — Signed with Remo drumheads
-- **1985** (Drums): Signed with Tama — One of the longest-running Tama endorsements in metal
-- **1985** (Cymbals): Signed with Sabian — Long-term Sabian artist with signature cymbals
+- **1993** (Cymbals): Signed with Sabian — Has played Sabian since 1993 by his own account in a January 2019 MusicRadar interview; later signature cymbals
 - **2000s** (Drumsticks): Signed with Promark — Signed with Promark for signature stick models
 - **2023** (Drums): Renewed Tama deal — Returned to Dream Theater with same Tama setup after 13 years
 
@@ -53,4 +52,4 @@ A: See the Endorsement History section above for a full timeline of Mike Portnoy
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

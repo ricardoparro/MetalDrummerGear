@@ -16170,7 +16170,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Morbid Angel / Divine Heresy',
     totalYearsActive: '2006-Present',
     profileImage: '/images/drummers/tim-yeung.webp',
-    summary: 'One of death metal\'s fastest and most technically consistent drummers, Tim Yeung built his reputation in Dino Cazares\' Divine Heresy before joining death metal originators Morbid Angel in 2011. His gear has been remarkably stable — a Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, Vic Firth 5B sticks, Remo Powerstroke 3 heads, and a Tama Speed Cobra double pedal, all signed during his Divine Heresy years and carried unchanged through two decades of Morbid Angel.',
+    summary: 'One of death metal\'s fastest and most technically consistent drummers, Tim Yeung built his reputation in Dino Cazares\' Divine Heresy before joining death metal originators Morbid Angel in 2011. His earliest dated gear account here is a Sick Drummer Magazine interview published August 28, 2006, in which he said he was playing a ddrum Dominion Ash acoustic kit and named Sabian as the cymbals he loves; sizes, snare, pedals, sticks and heads are not given there. The later eras below list a Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, Vic Firth 5B sticks, Remo Powerstroke 3 heads, and a Tama Speed Cobra double pedal.',
 
     eras: [
       {
@@ -16179,65 +16179,57 @@ export const DRUMMER_EVOLUTION = {
         years: '2006-2010',
         startYear: 2006,
         endYear: 2010,
-        description: 'Yeung established his extreme blast beat speed and double bass consistency in Dino Cazares\' Divine Heresy, signing with Tama, Sabian, Vic Firth, and Remo for Bringer of Plagues (2009). This period set the gear template — Tama drums, Sabian cymbals, Tama double pedal — that carried unchanged into his Morbid Angel years.',
+        description: 'In 2006, Tim Yeung told Sick Drummer Magazine he was playing a ddrum Dominion Ash acoustic kit and that he loves Sabian cymbals. The Q&A is dated August 28, 2006, seven months after he won the "Fastest Feet" category at the January 2006 NAMM fastest-drummer contest noted in the same page\'s bio. Asked for a favorite brand of drums or cymbals, he named only those two things: no shell sizes, snare, pedals, sticks, heads or electronics appear in the interview, so those are left undocumented here instead of being filled in from other years. This replaces the Tama Starclassic Bubinga kit this era previously listed, which no dated source supported. The interview speaks for 2006 only; what he played on Bleed the Fifth (2007) and Bringer of Plagues (2009) is not documented here.',
         albums: ['Divine Heresy - Bringer of Plagues (2009)'],
         tours: ['Divine Heresy World Tour 2009-2010'],
+        evidence: [
+          { label: 'Sick Drummer Magazine · Tim Yeung interview (August 28, 2006): ddrum Dominion Ash kit, Sabian cymbals', url: 'https://sickdrummermagazine.com/?p=5349' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Tama Starclassic Bubinga',
-            details: 'Bubinga shells, dual 22"x18" kicks, compact 4-piece tom configuration',
-            notes: 'Signed with Tama on Divine Heresy\'s Bringer of Plagues (2009), the setup he carried unchanged into Morbid Angel.',
+            item: 'ddrum Dominion Ash (2006 interview)',
+            details: 'Acoustic kit; sizes, configuration and finish not stated',
+            notes: 'Named by Yeung himself as the kit he was currently playing in his August 28, 2006 Sick Drummer Magazine interview. Documented for 2006 only.',
             change: CHANGE_TYPES.NEW,
           },
           snare: {
-            item: 'Tama Starclassic Bubinga 14"x6.5"',
-            details: 'Bright, aggressive tuning',
-            notes: 'Tuned to cut through Dino Cazares\' dense, down-tuned guitar production on Bringer of Plagues.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not publicly documented',
+            details: 'No snare named in the 2006 interview',
+            notes: 'The interview mentions the kit as a whole and no snare model.',
+            change: null,
           },
           cymbals: {
-            item: 'Sabian AAX Series',
-            details: '14" hi-hats, 16"/18" crashes, 20" ride',
-            notes: 'Fast-attack, controlled-decay cymbals suited to sustained blast beat tempos.',
+            item: 'Sabian (2006 interview)',
+            details: 'Series, models and sizes not stated',
+            notes: 'Yeung said he loves Sabian cymbals in the same 2006 answer; he did not list a setup.',
             change: CHANGE_TYPES.NEW,
           },
           hardware: {
-            item: 'Tama Speed Cobra 910 Double Pedal',
-            details: 'Direct-drive double pedal',
-            notes: 'Established the consistent pedal action Yeung\'s relaxed high-speed technique depends on.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not publicly documented',
+            details: 'No pedal or hardware named in the 2006 interview',
+            notes: 'Pedal brand and model are undocumented for this era.',
+            change: null,
           },
           sticks: {
-            item: 'Vic Firth 5B',
-            details: 'Hickory, heavier than 5A',
-            notes: 'Weight suited to driving through cymbals and heads in Divine Heresy\'s dense mix.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not publicly documented',
+            details: 'No sticks named in the 2006 interview',
+            notes: 'Stick brand and model are undocumented for this era.',
+            change: null,
           },
           heads: {
-            item: 'Remo Powerstroke 3 / Emperor Coated',
-            details: 'Powerstroke 3 on kicks, Emperor Coated on toms',
-            notes: 'Focused attack for extreme double bass articulation.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not publicly documented',
+            details: 'No heads named in the 2006 interview',
+            notes: 'Head brand and model are undocumented for this era.',
+            change: null,
           },
-        },
-
-        estimatedCost: {
-          original: 3500,
-          inflationAdjusted: 4800,
-          currency: 'USD',
         },
 
         keyChanges: [
           'Co-founded Divine Heresy with Dino Cazares and recorded Bringer of Plagues (2009)',
-          'Established the Tama/Sabian/Vic Firth/Remo gear template carried unchanged into Morbid Angel',
+          'Told Sick Drummer Magazine in August 2006 that he was playing a ddrum Dominion Ash acoustic kit with Sabian cymbals',
         ],
-
-        quote: {
-          text: "I never think about speed as the goal. If you're relaxed and the rebound is doing the work, the speed just happens.",
-          source: 'Modern Drummer Interview, 2009',
-        },
 
         videos: [],
       },

@@ -16,7 +16,7 @@ Based on 72 drummers with verified kit data (100% of roster).
 
 - **Pearl:** 28% (20/72 drummers) ██████
 - **Tama:** 26% (19/72 drummers) █████
-- **DW:** 15% (11/72 drummers) ███
+- **DW:** 14% (10/72 drummers) ███
 - **Sonor:** 10% (7/72 drummers) ██
 - **ddrum:** 7% (5/72 drummers) █
 - **Mapex:** 6% (4/72 drummers) █
@@ -30,25 +30,25 @@ Based on 72 drummers with verified kit data (100% of roster).
 
 Based on 71 drummers with verified cymbal data (99% of roster).
 
-**Most popular:** Sabian (23/72 drummers, 32%)
+**Most popular:** Sabian (24/72 drummers, 33%)
 
-- **Sabian:** 32% (23/72 drummers) ██████
-- **Zildjian:** 31% (22/72 drummers) ██████
+- **Sabian:** 33% (24/72 drummers) ███████
+- **Zildjian:** 29% (21/72 drummers) ██████
 - **Paiste:** 19% (14/72 drummers) ████
 - **Meinl:** 15% (11/72 drummers) ███
 
-**Key insight:** Sabian and Zildjian together account for 63% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
+**Key insight:** Sabian and Zildjian together account for 62% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
 
 ## Hardware & Pedals
 
-Based on 69 drummers with verified hardware/pedal data (96% of roster).
+Based on 68 drummers with verified hardware/pedal data (94% of roster).
 
-**Double bass setup:** 50/72 drummers (69%) use a double bass pedal setup.
+**Double bass setup:** 49/72 drummers (68%) use a double bass pedal setup.
 
-**Most popular hardware brand:** DW (23/72 drummers, 32%)
+**Most popular hardware brand:** Tama (22/72 drummers, 31%)
 
-- **DW:** 32% (23/72 drummers) ██████
 - **Tama:** 31% (22/72 drummers) ██████
+- **DW:** 31% (22/72 drummers) ██████
 - **Pearl:** 25% (18/72 drummers) █████
 - **Axis:** 7% (5/72 drummers) █
 - **Gibraltar:** 6% (4/72 drummers) █
@@ -58,13 +58,13 @@ Based on 69 drummers with verified hardware/pedal data (96% of roster).
 
 ## Snare Drums
 
-Based on 66 drummers with verified snare data (92% of roster).
+Based on 65 drummers with verified snare data (90% of roster).
 
 **Most popular snare brand:** Tama (18/72 drummers, 25%)
 
 - **Tama:** 25% (18/72 drummers) █████
 - **Pearl:** 24% (17/72 drummers) █████
-- **DW:** 11% (8/72 drummers) ██
+- **DW:** 10% (7/72 drummers) ██
 - **Sonor:** 8% (6/72 drummers) ██
 - **ddrum:** 7% (5/72 drummers) █
 - **Mapex:** 4% (3/72 drummers) █
@@ -73,38 +73,38 @@ Based on 66 drummers with verified snare data (92% of roster).
 
 ## Drumstick Brands
 
-Based on 70 drummers with verified stick data (97% of roster).
+Based on 69 drummers with verified stick data (96% of roster).
 
-**Most popular:** Vic Firth (35/72 drummers, 49%)
+**Most popular:** Vic Firth (34/72 drummers, 47%)
 
-- **Vic Firth:** 49% (35/72 drummers) ██████████
+- **Vic Firth:** 47% (34/72 drummers) █████████
 - **Promark:** 18% (13/72 drummers) ████
 - **Vater:** 11% (8/72 drummers) ██
 - **Ahead:** 1% (1/72 drummers) █
 - **Zildjian:** 1% (1/72 drummers) █
 
-**Key insight:** Vic Firth dominates at 49% — no other stick brand comes close. Promark is the clear second choice at 18%.
+**Key insight:** Vic Firth dominates at 47% — no other stick brand comes close. Promark is the clear second choice at 18%.
 
 ## Drumhead Brands
 
-Based on 57 drummers with verified drumhead data (79% of roster).
+Based on 56 drummers with verified drumhead data (78% of roster).
 
-**Most popular drumhead brand:** Remo (27/72 drummers, 38%)
+**Most popular drumhead brand:** Evans (27/72 drummers, 38%)
 
-- **Remo:** 38% (27/72 drummers) ████████
 - **Evans:** 38% (27/72 drummers) ████████
+- **Remo:** 36% (26/72 drummers) ███████
 - **Attack:** 1% (1/72 drummers) █
 
 ## Key Facts
 
 - **Total drummers in database:** 72
-- **Double bass pedal setups:** 50/72 (69%)
+- **Double bass pedal setups:** 49/72 (68%)
 - **#1 drum kit brand:** Pearl (28% of roster)
-- **#1 cymbal brand:** Sabian (32% of roster)
-- **#1 pedal/hardware brand:** DW (32% of roster)
-- **#1 drumstick brand:** Vic Firth (49% of roster)
-- **Biggest drumstick gap:** Vic Firth leads Promark by 31 percentage points
-- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (32%), Sabian (31%), Paiste (19%), Meinl (15%)
+- **#1 cymbal brand:** Sabian (33% of roster)
+- **#1 pedal/hardware brand:** Tama (31% of roster)
+- **#1 drumstick brand:** Vic Firth (47% of roster)
+- **Biggest drumstick gap:** Vic Firth leads Promark by 29 percentage points
+- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (33%), Sabian (29%), Paiste (19%), Meinl (15%)
 
 ## Gear Preferences by Genre
 

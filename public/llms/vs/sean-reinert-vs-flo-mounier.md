@@ -10,11 +10,8 @@ Death/Cynic's Sean Reinert vs Cryptopsy's Flo Mounier — jazz-fusion technical 
 
 ## Sean Reinert Setup
 
-- **Drums:** DW Collector's Series
-- **Cymbals:** Zildjian K Custom Series
-- **Snare:** DW Collector's Series Maple Shell
-- **Pedals/Hardware:** DW 9000 Double Pedal
-- **Sticks:** Vic Firth American Classic 5A
+- **Drums:** Spaun (his kit as of 2006, owned about seven years; later kits not documented)
+- **Cymbals:** Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list)
 
 ## Flo Mounier Setup
 
@@ -66,4 +63,4 @@ A: Sean Reinert played a DW Collector's Series drum kit with Zildjian K Custom c
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

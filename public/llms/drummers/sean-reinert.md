@@ -3,10 +3,10 @@ name: "Sean Reinert"
 band: "Death / Cynic"
 genre: "Progressive Death Metal / Technical Death Metal"
 country: "USA"
-primary_brand: "DW"
+primary_brand: "Spaun"
 profile_url: "https://metalforge.io/drummer/sean-reinert"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-17"
 ---
 
 # Sean Reinert — Drum Kit & Gear Setup
@@ -22,18 +22,16 @@ Sean Reinert's drum kit and gear setup. Sean Reinert is a professional metal dru
 | All bands | Cynic, Death |
 | Genre | Progressive Death Metal / Technical Death Metal |
 | Country | USA |
-| Primary brand | DW |
-| Drum kit | DW Collector's Series |
-| Signature snare | DW Collector's Series Maple Shell |
-| Sticks | Vic Firth American Classic 5A |
+| Primary brand | Spaun |
+| Drum kit | Spaun (his kit as of 2006, owned about seven years; later kits not documented) |
 
 ## Kit Overview
 
-Sean Reinert's final setup was a DW Collector's Series maple shell kit paired with darker, more complex Zildjian K Custom cymbals, adopted after Cynic reunited in 2006 and carried through Traced in Air (2008) and Kindly Bent to Free Us (2014) — a DW 9000 double pedal replaced his earlier DW 5000, suited to the atmospheric, self-produced sound of Cynic's reunion era.
+Sean Reinert played Sabian cymbals from 2006, the year Cynic reunited. In a Sick Drummer Magazine feature posted in September 2006 he announced the deal himself: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals." The same feature gives the Sean Reinert cymbal setup for Cynic in 2006, piece by piece, as he listed it: 13" Manhattan Jazz Hats (HHX), 12" V-FX Mini Hats (Signature), 18" Evolution Crash (HHX), 20" Duo Ride (Hand Hammered), 16" Legacy Crash (HHX), 10" Paragon Splash (Signature), 21" Dry Ride (HHX), 14" Encore Hi-Hats (Signature), 19" Plosion Crash (HHX), 18" Legacy Crash (HHX) and 20" Thin Chinese (Hand Hammered) — eleven pieces, including three pairs of hi-hats and two rides. He listed a separate, smaller seven-piece Sabian set-up for his other band Aeon Spoke, all of it HHX.
 
-That rig succeeded the Tama Artstar II birch shell kit Reinert played on Death's Human (1991) — the album, recorded at Morrisound with producer Scott Burns when Reinert was just 20, that introduced jazz vocabulary and polyrhythmic complexity to death metal drumming. That earlier Sean Reinert drum set centered on a single 22x16" bass drum with a DW 5000 double pedal rather than the twin-kick setups favored by his death metal peers, paired with a 14x5.5" Tama birch snare tuned medium-high for the ghost-note sensitivity his playing required.
+The Sean Reinert drum kit documented for that period is a Spaun. In the 2006 interview he said: "I really love my Spaun drum kit. I've had it for 7 years now", adding that it had never let him down in the studio. He did not give its sizes or finish, and the kits he played after 2006 are not documented here. Sabian's artist page for Reinert, as archived in July 2019, still listed him as a drumset artist and noted that Cynic's Traced in Air (2008) "profiles some of the great sounds SABIAN has to offer"; it does not say which cymbals are on the album. On that page he named his favorite Sabian cymbals as a tie between his 20" Jack DeJohnette Encore ride and his 21" Ed Thigpen Crystal Ride.
 
-Zildjian's A/K Series cymbals defined that earlier sound: 14" A Quick Beat Hi-Hats, 16" and 18" A Crashes, a 16" China, a 10" A Splash, and — central to his revolutionary approach — a 20" K Custom Dry Ride that he actually rode with sustained jazz-fusion patterns, unprecedented in death metal at the time. Vic Firth American Classic 5A sticks, a medium-weight model atypical for metal drummers of the era, gave Reinert the fast rebound and dynamic control his jazz-informed vocabulary demanded, a setup he carried into Cynic's Focus (1993), the landmark album he co-founded with Paul Masvidal, and continued using through his final recordings. Sean Reinert passed away on January 24, 2020, at age 48, leaving behind a drumming legacy that proved death metal could swing.
+The drums and cymbals Reinert used on Death's Human (1991) and Cynic's Focus (1993) are not documented here, and neither are his pedals, sticks or drumheads from any era. Human was recorded at Morrisound with producer Scott Burns when Reinert was 20, and it brought jazz vocabulary and polyrhythmic complexity into death metal drumming; Focus followed with Cynic, the band he co-founded with Paul Masvidal. Sean Reinert died on January 24, 2020, at age 48.
 
 ## Biography
 
@@ -91,19 +89,12 @@ Sean Reinert's drumming style fused jazz-informed technique with death metal pow
 
 ## Gear
 
-- **Drums:** DW Collector's Series
-- **Snare:** DW Collector's Series Maple Shell
-- **Cymbals:** Zildjian K Custom Series
-- **Hardware:** DW 9000 Double Pedal
-- **Sticks:** Vic Firth American Classic 5A
-- **Heads:** Remo Powerstroke 3 / Ambassador
+- **Drums:** Spaun (his kit as of 2006, owned about seven years; later kits not documented)
+- **Cymbals:** Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list)
 
 ## Endorsements
 
-- [DW Drums](https://www.dwdrums.com)
-- [Zildjian Cymbals](https://zildjian.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
-- [Remo Drumheads](https://remo.com)
+- [Sabian Cymbals](http://web.archive.org/web/20190721195708/https://sabian.com/en/artist/sean-reinert)
 
 ## Notable Performances
 
@@ -213,4 +204,4 @@ Dated brand-endorsement timeline: [Sean Reinert's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

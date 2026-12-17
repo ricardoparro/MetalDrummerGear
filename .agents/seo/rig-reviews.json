@@ -30,5 +30,10 @@
     "date": "2026-12-17",
     "slot": "early",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11775"
+  },
+  "nita-strauss": {
+    "date": "2026-12-17",
+    "slot": "late",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11793"
   }
 }

@@ -615,26 +615,21 @@ export const ENDORSEMENT_TIMELINE = {
     band: 'Dream Theater',
     currentEndorsements: {
       drums: { brand: 'Tama', since: '1980s' },
-      cymbals: { brand: 'Sabian', since: '1980s' },
+      cymbals: { brand: 'Sabian', since: '1993' },
       sticks: { brand: 'Promark', since: '2000s' },
       heads: { brand: 'Remo', since: '1980s' },
     },
     timeline: [
+      // No dated Tama signing is listed: Portnoy bought his first Tama kit in high
+      // school (a purchase, not a deal) and played another, unnamed drum brand for a
+      // couple of early-90s years (MusicRadar, January 2019). See drummerEvolution.js.
       {
-        year: 1985,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.DRUMS,
-        from: null,
-        to: 'Tama',
-        notes: 'One of the longest-running Tama endorsements in metal',
-      },
-      {
-        year: 1985,
+        year: 1993,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.CYMBALS,
         from: null,
         to: 'Sabian',
-        notes: 'Long-term Sabian artist with signature cymbals',
+        notes: 'Has played Sabian since 1993 by his own account in a January 2019 MusicRadar interview; later signature cymbals',
       },
       {
         year: 2023,

@@ -737,16 +737,19 @@ export const DRUMMER_EVOLUTION = {
         years: '1988–1993',
         startYear: 1988,
         endYear: 1993,
-        description: 'Dream Theater\'s commercial breakthrough. Portnoy built his reputation on a Tama foundation, channelling Rush and Queensrÿche into progressive metal drumming.',
+        description: 'Mike Portnoy began playing Sabian cymbals in 1993, by his own account: walking MusicRadar through his Sons Of Apollo tour kit in an interview published in January 2019, he said he had played Sabian since 1993, 25 years at that point. In the same interview he dated Tama differently — about 35 years, starting with a first Tama kit he bought as a teenager in high school, with a couple of years in the early 90s spent on another drum brand that he did not name. So the years of Dream Theater\'s commercial breakthrough were not unbroken Tama use, and his cymbal brand before 1993 is not documented here.',
         albums: ['When Dream and Day Unite (1989)', 'Images & Words (1992)'],
         tours: ['Images & Words World Tour'],
+        evidence: [
+          { label: 'MusicRadar · Mike Portnoy on his Sons Of Apollo live kit, Sabian and Tama history (interview, January 2019)', url: 'https://www.musicradar.com/features/mike-portnoys-apollonion-monster-live-kit-in-detail-i-love-that-quick-trashy-sound' },
+        ],
         image: null,
 
         gear: {
           drums: {
             item: 'Tama Artstar II',
             details: 'Birch shells: 22" kick, 10"/12"/13"/14"/16" toms',
-            notes: 'Neil Peart-inspired large kit; Tama was the natural endorsement choice for prog drummers of the era.',
+            notes: 'Portnoy says he bought his first Tama kit in high school — a purchase, not a sponsorship — and that a couple of his early-90s years were on another drum brand he did not name. The 2019 interview does not date that spell exactly or confirm this kit model, so Tama use is not verified for every year of this era.',
             change: null,
           },
           snare: {
@@ -756,9 +759,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           cymbals: {
-            item: 'Sabian AA',
-            details: '14" New Beat hi-hats, 17"/18" crashes, 20" ride, 18" China',
-            notes: 'Longtime Sabian artist — signed with Sabian in 1985, before Images & Words.',
+            item: 'Sabian (from 1993)',
+            details: 'Models not documented',
+            notes: 'Portnoy dates his Sabian use from 1993 ("since 1993", he said in 2019). His cymbal brand and models before 1993 are not named in that interview and are left out here.',
             change: null,
           },
           hardware: {
@@ -788,7 +791,8 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'First Tama endorsement deal',
+          'Began playing Sabian cymbals in 1993, per Portnoy\'s own 2019 account',
+          'A couple of early-90s years on a non-Tama drum brand he has not named',
           'Developed signature prog metal chops',
           'Large multi-tom setup inspired by Neil Peart',
         ],
@@ -816,7 +820,7 @@ export const DRUMMER_EVOLUTION = {
           drums: {
             item: 'Tama Artstar II (expanded)',
             details: 'Birch shells: 22"/24" kicks, 8"/10"/12"/13"/14"/16"/18" toms',
-            notes: 'Kit expanded significantly — two kick drums and more toms for wider tonal range.',
+            notes: 'Kit expanded significantly — two kick drums and more toms for wider tonal range. Portnoy has said a couple of his early-90s years were on another, unnamed drum brand; his 2019 interview does not date that spell exactly, so Tama use at the start of this era is not confirmed by it.',
             change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
@@ -828,7 +832,7 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Sabian AAX',
             details: '14" hi-hats, 16"/17"/18"/19" crashes, 22" ride, 18"/20" Chinas',
-            notes: 'Expanded cymbal setup for wider articulation, continuing his Sabian endorsement.',
+            notes: 'Expanded cymbal setup for wider articulation, continuing with Sabian, which he dates from 1993.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -1175,13 +1179,16 @@ export const DRUMMER_EVOLUTION = {
         description: 'Post-Dream Theater renaissance. Portnoy has played with Adrenaline Mob, The Winery Dogs, Sons of Apollo, and eventually rejoined Dream Theater in 2023 — adapting his kit for each project.',
         albums: ['The Winery Dogs (2013)', 'Hot Streak (2015)', 'A View from the Top of the World (Dream Theater, 2021)', 'Parasomnia (Dream Theater, 2025)'],
         tours: ['Winery Dogs World Tour', 'Sons of Apollo Tour', 'Dream Theater 2024 Tour'],
+        evidence: [
+          { label: 'MusicRadar · Mike Portnoy on his Sons Of Apollo live kit, Sabian and Tama history (interview, January 2019)', url: 'https://www.musicradar.com/features/mike-portnoys-apollonion-monster-live-kit-in-detail-i-love-that-quick-trashy-sound' },
+        ],
         image: null,
 
         gear: {
           drums: {
             item: 'Tama Starclassic Maple + Starclassic Bubinga ("Dream Monster" dual kit)',
             details: 'Dual side-by-side Starclassic shell kit',
-            notes: 'Longtime Tama endorser since 1985; the Starclassic dual kit remains his rig across Winery Dogs, Sons of Apollo, and Dream Theater.',
+            notes: 'In 2019 Portnoy put his time with Tama at about 35 years, starting with a kit he bought in high school and broken only by a couple of early-90s years on another brand; the Starclassic dual kit remains his rig across Winery Dogs, Sons of Apollo, and Dream Theater.',
             change: null,
           },
           snare: {

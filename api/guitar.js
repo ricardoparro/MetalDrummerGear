@@ -157,7 +157,7 @@ export function renderGuitar(g) {
       ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) },
     g ? { '@type': 'ProfilePage', name: title, description, url, dateModified: g.dateModified,
       citation: [...new Set([g.source, ...rigs[g.slug].map(r => r.url)])],
-      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', memberOf: { '@type': 'MusicGroup', name: g.band }, url, image: origin + portraitPath(g.slug) } }
+      about: { '@type': 'Person', name: g.name, jobTitle: 'Guitarist', ...(g.formerBand ? {} : { memberOf: { '@type': 'MusicGroup', name: g.band } }), url, image: origin + portraitPath(g.slug) } }
       : { '@type': 'ItemList', name: title, url, itemListElement: artists.map((artist, i) =>
         ({ '@type': 'ListItem', position: i + 1, name: artist.name, url: origin + href(artist) })) },
   ];

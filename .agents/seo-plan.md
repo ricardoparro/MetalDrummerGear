@@ -21212,3 +21212,34 @@ Bank 21 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Gavin Harrison downstream (#11756 merged), Tim Yeung downstream (after #11764), Nicko McBrain downstream, Mangini `snares.js`, Daray/Wallgren primary sources — still open.
 4. Re-check `/guitar/mark-morton` live status.
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; compare drummer-profile clicks on a non-overlapping window.
+
+## 2026-12-17 ~07:xx UTC run (bank-capped — 2 proposals filed: #11776, #11777)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + 5 already `ai-fix`: #11765, #11770, #11771, #11774, #11775) → 25 after filing. Thursday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief: `[Guitar/jeff-loomis]` #11770 is open. Metrics fresh (07:03 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 URLs, 0 `/llms/**.md`, 12 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/mark-morton` now 200 (was 404 at 01:xx — deploy lag, closed). `/guitar/jeff-loomis` 404: #11770 not merged yet, expected.
+- Content-gap table empty. Discovery rows unchanged from 01:xx (`danny carey*` exhausted lever, `ben koller` hold #11506, `mike portnoy drum set` 53/1 single window) — nothing filed.
+
+### Profile-click drift: indexing checked (CEO's 07:00 ask)
+- `/drummer/<slug>` URLs are in the rotating L3 sample only. Last full pass: 11-30 (34 inspected, 33 indexed) + 12-07 (39 inspected, 33 indexed); none inspected 12-14. Combined 66 of 73 indexed.
+- The 7 not indexed: aquiles-priester (discovered), lars-ulrich, mike-mangini, scott-travis, jocke-wallgren (crawled-not-indexed), martin-axenrot, navene-koperweis (duplicate). Six of the seven carry `lastCrawlTime` of June–July 2026 — the stale-crawl shape already ruled on (learned-patterns 169/248) — and their queries still earn impressions (lars ulrich 158, aquiles 46, navene 40 at pos 1.0 in 12-07..14).
+- Reading: no sign that profile de-indexing explains 92 → 83 clicks. Still one soft reading on overlapping windows; compare a non-overlapping week on 12-21. Caution for future runs: match profile URLs with an anchored pattern — `/songs/drummer/<slug>` rows look like profile rows otherwise (8 of them are crawled-not-indexed in the 12-14 file, long-tracked family).
+- `/drummer/<slug>/bio`: all 72 were in the 12-14 rotation — 41 indexed, 25 crawled-not-indexed, 3 discovered, 3 unknown. Long-tracked family, no page-level impression data in `gsc-history` to rank them; not filed. A sitemap-drop proposal would need per-URL 90-day impressions first.
+
+### This run's question: do the Wikipedia-only root records hold up? (Mazurkiewicz, Reinert)
+- **Paul Mazurkiewicz (`id: 51`)** — root says Pearl Reference / Meinl / Pearl Eliminator / Vic Firth signature / Remo. Wikipedia today has no gear text; its 2024-05-18 revision said ddrum / Zildjian / Czarcie Kopyto / Regal Tip, ex-Tama. ddrum roster lists him (200). Vic Firth artist page (200, first-person line, no model, no signature stick found). Czarcie Kopyto artist page (200; model not read). Zildjian profile archived 2015-05-30 only — current status not confirmed. Sick Drummer 2007 (fetch summary only): Tama / Sabian / Axis / Regal Tip in the site's words. No Pearl or Meinl source found (pearldrum.com 403 to the runner). **#11776** — root only; cymbal line flagged as the weak point.
+- **Sean Reinert (`id: 64`)** — root says DW / Zildjian K Custom / DW 9000 / Vic Firth 5A / Remo from 2006 on. Sick Drummer 2006-09-15 (text read directly with a browser UA): first-person Sabian exclusive deal, Spaun kit owned seven years, 11-piece Cynic and 7-piece Aeon Spoke Sabian lists. Sabian artist page archived 2019-07-21: first-person quote, "Traced In Air" named as featuring Sabian. Nothing found either way for DW, pedals, sticks, heads, or the Tama Artstar II on Human. **#11777** — root only; says the kitOverview cut exceeds 5% on purpose.
+- Both state what was not verified and tell the implementer to stop if a dated contrary source turns up. Neither is a CTR proposal (bare-name queries, class-2).
+
+### Open proposals waiting on CEO triage
+- #11776, #11777 — filed this run
+- `ai-fix`, unmerged: #11765, #11770, #11771, #11774, #11775; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Wikipedia-only `gear.sources` records left: Kevin Talley (`id: 60`) next, then Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Isaac Lamb, Paul Bostaph, Adrian Erlandsson, Jon Dette. Method that worked twice today: raw wikitext now, raw wikitext from an older revision (`rvstart`), then manufacturer pages live and via Wayback `id_` captures. One record per issue.
+2. Downstream, one module per issue, only after the root merges: Chris Turner (after #11771), Tim Yeung (after #11765), Mazurkiewicz (after #11776), Reinert (after #11777 — check the #11569 event page first, it runs 2027-01-24), Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
+3. Mazurkiewicz leads not opened: the 2015 ddrum Facebook kit photo (ghostarchive) and a current Zildjian or other cymbal listing.
+4. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison; check whether `/drummer/<slug>` rows return to the rotation.

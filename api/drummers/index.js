@@ -2923,28 +2923,32 @@ const drummers = [
     image: '/images/drummers/paul-mazurkiewicz.webp',
     imageCredit: 'Photo by Markus Felix | PushingPixels, CC BY-SA 3.0, via Wikimedia Commons (RockHard Festival 2016)',
     bio: 'Paul Mazurkiewicz (born September 8, 1968) is an American drummer and co-founder of legendary death metal band Cannibal Corpse, formed in Buffalo, New York in 1988. As one of the most consistent and dedicated drummers in extreme metal, Mazurkiewicz has performed on every Cannibal Corpse album since their 1990 debut "Eaten Back to Life." His drumming style combines relentless blast beats, complex double bass patterns, and groove-oriented sections that have helped define the death metal sound. With Cannibal Corpse being the best-selling death metal band of all time, Mazurkiewicz\'s contribution to the genre is immeasurable.',
-    kitOverview: 'Paul Mazurkiewicz plays a Pearl Reference drum kit with Meinl Classics Custom / Byzance Series cymbals — the blast-beat-optimized drum set that has powered Cannibal Corpse\'s relentless death metal assault for over three decades. The centerpiece of the Paul Mazurkiewicz drum kit is a Pearl Free-Floating steel snare, tuned bright and tight to cut through down-tuned guitars on landmark recordings from Tomb of the Mutilated through Violence Unimagined. A Pearl Eliminator Double Bass Pedal anchors Mazurkiewicz\'s locomotive double bass technique — the same configuration carried across Cannibal Corpse\'s entire discography.\n\nThe Meinl cymbal spread rounds out the Paul Mazurkiewicz drum set: Byzance Hi-Hats deliver a punchy, controlled chick beneath extreme blast beat tempos; Byzance Crashes provide fast-attacking accents for riff-change punctuation; a Byzance Ride offers cutting rhythmic definition over dense guitar passages; and a Byzance China adds brutal trashy impact on the most intense sections. Vic Firth Paul Mazurkiewicz Signature sticks and Remo drumheads complete the drum kit configuration. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).',
+    kitOverview: 'Paul Mazurkiewicz plays ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals. The Cannibal Corpse drummer is listed on ddrum\'s artist roster, but the roster names the brand only, so the series and shell sizes of the Paul Mazurkiewicz drum kit are not documented here. His Czarcie Kopyto artist page confirms the pedal maker without naming a model, and his Vic Firth artist page does not list a stick model; asked there why he chooses Vic Firth, he answers: "The consistency and durability is unmatched!"\n\nCymbals are the least certain part of the Paul Mazurkiewicz drum set. Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. His snare, cymbal models and drumheads are not documented in any source we have verified, so none are given. For an earlier era, Sick Drummer Magazine\'s 2007 profile listed him with Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).',
     sameAs: [
       'https://en.wikipedia.org/wiki/Paul_Mazurkiewicz',
       'https://www.discogs.com/artist/257779-Paul-Mazurkiewicz'
     ],
     gear: {
-      drums: 'Pearl Reference',
-      snare: 'Pearl Free-Floating Steel',
-      cymbals: 'Meinl Classics Custom & Byzance Series',
-      hardware: 'Pearl Eliminator Double Bass Pedal',
-      sticks: 'Vic Firth Paul Mazurkiewicz Signature',
-      heads: 'Remo',
+      drums: 'ddrum (listed on ddrum\'s artist roster; series not stated)',
+      cymbals: 'Zildjian (artist profile archived 2015; models and current status not confirmed)',
+      hardware: 'Czarcie Kopyto pedals (per his Czarcie Kopyto artist page; model not stated)',
+      sticks: 'Vic Firth (model not listed on his artist page)',
       verified: true,
-      sources: ['https://en.wikipedia.org/wiki/Paul_Mazurkiewicz']
+      verifiedAt: '2026-12-17',
+      sources: [
+        'https://www.ddrum.com/ddrum-artists',
+        'https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf',
+        'https://www.czarciekopyto.com/artist/paul-mazurkiewicz/',
+        'http://web.archive.org/web/20150530053912/http://zildjian.com/Artists/M/Paul-Mazurkiewicz'
+      ]
     },
     photos: [
       '/images/drummers/paul-mazurkiewicz.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/a/a2/Cannibal_Corpse_-_Wacken_Open_Air_2022-3714.jpg
     ],
     endorsements: [
-      { name: 'Pearl Drums', url: 'https://pearldrum.com' },
-      { name: 'Meinl Cymbals', url: 'https://www.meinlcymbals.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
+      { name: 'ddrum Drums', url: 'https://www.ddrum.com/ddrum-artists' },
+      { name: 'Vic Firth Sticks', url: 'https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf' },
+      { name: 'Czarcie Kopyto Pedals', url: 'https://www.czarciekopyto.com/artist/paul-mazurkiewicz/' }
     ],
     videos: [
       { title: 'Cannibal Corpse - Hammer Smashed Face (Drum Cam)', youtubeId: 'InGtiEXQyF0', year: 2018 }

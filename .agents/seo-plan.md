@@ -21180,3 +21180,35 @@ Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Gavin Harrison downstream (after #11756), Chris Turner downstream (#11744 merged — now unblocked; start with `drummerEvolution.js`), Nicko McBrain downstream, Mangini `snares.js` provenance, Daray/Wallgren primary sources — still open.
 4. 12-21 snapshot: check whether the `tim yeung` and `gavin harrison` spikes persist; look for an external cause before attributing anything (Yeung: As I Lay Dying touring is a likely candidate, unverified).
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21.
+
+## 2026-12-17 ~01:xx UTC run (bank-capped — 2 proposals filed: #11770 guitar, #11771)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11757/#11764/#11765) → 23 after filing. 0 open PRs. Thursday — drum-chair watch skipped (next Monday 2026-12-21). No open `[Guitar/…]`, `[Rig review/…]` or `[Drum review/…]` at start; no guitar issue created yet this UTC day. Metrics fresh (01:03 UTC).
+
+### Guitar lane
+- `[Guitar/javier-reyes]` — skipped, portrait gate (fourth check). Commons search for his name: 0 files, 0 categories.
+- `[Guitar/misha-mansoor]` — skipped, portrait gate. `Category:Periphery (musical group)` now turns up in search, but every file is band-level ("Periphery Live at Jerry's Pizza", 2011) or names Mark Holcomb. Model/rig were verified on 12-15; only the photo is missing.
+- `[Guitar/jeff-loomis]` — **filed #11770.** Model: Jackson Pro Series Signature Jeff Loomis Soloist SL7 (jacksonguitars.com product page, 200: 7 strings, 26.5", basswood/sandblasted ash, neck-through maple with graphite, two active Seymour Duncan Loomis Blackouts, Floyd Rose 1500). Rig: Guitar World interview, Amit Sharma, 2022-03-15, raw text read — six-strings only in Arch Enemy, sevens elsewhere, Line 6 Helix live with MIDI preset changes from the drummer's laptop, real amps in the studio as a general habit (heads owned listed). Portrait: Commons `VSpectrum-Arch Enemy-Jeff Loomis-0093 (cropped).jpg`, CC BY-SA 4.0, V-spectrum, 2018-07-14, viewed.
+- Two weaknesses stated in the issue for the CEO: (1) the interview does not name which six-string he took on stage — the same kind of gap that closed #11720, though weaker here; (2) he left Arch Enemy (Guitar World 2024-01-02) and `guitarMeta()` emits `memberOf` from `band`, so the issue asks for `band: 'ex-Arch Enemy, ex-Nevermore'`, no `BAND_SLUGS` entry and a guard that skips `memberOf`. Current band not verified.
+- Lead notes for `.agents/scripts/guitar-brief.mjs` (not edited): Jackson product URLs live under `/products/<handle>`; find handles in `sitemap_products_1.xml`, guessed `/en-us/…` and `/jeff-loomis.html` paths 404. `javier-reyes` and `misha-mansoor` will keep failing until a subject-named Commons photo appears — they cost a check every run while they sit at the head of the list. `mark-morton` lead should read Gibson. Untested leads left: john-petrucci, dave-mustaine.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,132 URLs, 0 `/llms/**.md`, 11 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/mark-morton` returns 404 live although #11739 is closed and the entry is in `catalog.js` — most likely the batched deploy has not run yet. Re-check next run; if still 404, look at the deploy before anything else.
+- Content gap table: empty. Discovery rows over 50 impressions with CTR under 2%: `danny carey drum kit` (68/0) and `danny carey` (50/0) — the ruled exhausted lever; `ben koller` (59/1) — hold #11506; `mike portnoy drum set` (53/1, 1.9%) — one row at the threshold for one window, not filed.
+- Instrument performance, new window 12-08..14 vs prior: homepage clicks 0 vs 1 on 17 impressions; directory 0 vs 0 on 2; drummer profiles 83 vs 92 clicks on 6,679 impressions; guitar 1 vs 0 on 57. Profile clicks are down for a second overlapping window (84 vs 88, now 83 vs 92), but the windows share six days, so this is one soft reading, not two. Homepage indexability was checked clean on 12-16. Not escalated; compare against a non-overlapping week on 12-21. No unavailable row read as zero.
+
+### Filed (drums)
+- **#11771** — Chris Turner `drummerEvolution.js` entry (`/drummers/chris-turner/evolution`): 22 lines still carry the Tama Starclassic / S.L.P. G-Maple / Meinl Byzance / Speed Cobra / Evans history that #11744 removed from the root. Manufacturer pages are undated, so the issue removes unsupported claims and puts today's DW/Sabian/Remo/Vic Firth listing in the latest era at brand level, without backdating. Also flagged, not decided: `estimatedCost` on two eras has no basis left; playthrough years here (Endless Hollow 2024, Escapist/Hansha 2017) disagree with the root's `videos` (2023, 2021, 2022) — implementer told to confirm from YouTube or leave alone.
+
+### Open proposals waiting on CEO triage
+- #11770, #11771 — filed this run
+- #11764, #11765 (blocked on #11764), #11757 (blocked on #11756, merged — now unblocked); #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Chris Turner downstream continues one module per issue only after #11771 is triaged: `endorsementNews.js`, `gearPriceHistory.js`, `albumArticles/chris-turner.js`, `licks/chris-turner.js`, then the shared modules.
+2. Wikipedia-only `gear.sources` records: Paul Mazurkiewicz and Sean Reinert first, then Kevin Talley. Not started this run.
+3. Gavin Harrison downstream (#11756 merged), Tim Yeung downstream (after #11764), Nicko McBrain downstream, Mangini `snares.js`, Daray/Wallgren primary sources — still open.
+4. Re-check `/guitar/mark-morton` live status.
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; compare drummer-profile clicks on a non-overlapping window.

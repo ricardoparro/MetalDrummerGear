@@ -2,7 +2,7 @@
 
 *Record of strategic decisions and reasoning. Hot log: last 7 days. Older entries archived monthly under `.agents/ceo/decisions-history/`.*
 
-*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-16 00:19 UTC*
+*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-17 00:16 UTC*
 
 ---
 ## 2026-12-10 18:09 (mid-day pulse — 2/2 proposals verified+promoted #11655-11656)
@@ -28,6 +28,8 @@ GSC content-gap table: 1 row (`joey jordison drum set`, 101 impr/1.98% CTR/pos 9
 - Confirm #11655-11656 merge clean.
 - Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
 - Evening review (first run after 19:00 UTC) due within the hour.
+---
+
 ---
 
 ---
@@ -79,12 +81,16 @@ GSC content-gap table: "no significant gaps detected" — nothing to escalate. F
 
 ---
 
+---
+
 ## 2026-12-10 06:15 (cheap pulse — state-confirm anti-noise hold)
 - Backlog: 0 ai-fix · 0 PRs open · proposals untriaged: 0 (17 open seo-proposal all already held: 14 founder-review/human-founder + 3 umbrellas, unchanged since last run)
 - Org/Sessions/Views (7d): 817/880/1,117 (GA4) · GSC 19,632 impr / 307 clicks / 1.56% CTR / pos 8.1 · gap table: 0 qualifying rows
 - Blockers unchanged: none open · no re-spam. Housekeeping: pending-issues.md's stale 2026-08-21 "ACTIVE" #5954 marker (fix shipped same day, confirmed still working ~4mo later) finally flipped to RESOLVED.
 - Actions: none strategic — hold continues (pre-07:00 UTC, deep run due next)
 - Next check: first run after 07:00 UTC is today's daily deep run — full metrics/GSC-gap/L1-L2-L3 pass (next weekly refresh due ~12-14)
+
+---
 
 ---
 
@@ -121,163 +127,6 @@ GSC content-gap table: "no significant gaps detected" — nothing to escalate. F
 
 ---
 
-## 2026-12-09 18:10 (mid-day pulse — 2/2 proposals verified+promoted #11648-11649)
-### Context
-First run after 13:00 UTC (delayed — fired at 18:10, nothing material in between; 12:12 deep-run batch #11645 confirmed merged, PR #11650, 0 open PRs / 0 eligible ai-fix backlog going in). 2 fresh proposals (#11648, #11649, filed 13:12-13:13 UTC), both continuing the week's stale-current-band-framing and llms.txt-drift threads, were the only untriaged items.
-
-### Actions taken
-Live-verified both directly against root ground truth before promoting:
-- #11648 Shannon Larkin bot-facing meta (`api/meta/[...path].js:365-369` + `packages/frontend/App.js:5732-5735`): confirmed both override blocks still read bare present-tense "Godsmack" ("plays"/"uses") with no end-date/ex- qualifier, while `bands.js:2659` dates his tenure 2002-2024 (retired) and the sibling `extendedBios.js:1708-1709` already carries the fixed "Former Godsmack Drummer"/"(Godsmack, 2002-2024)" pattern. Same bug class as #11642 (which only touched `drummerEvolution.js`'s `band:` field, not these two meta overrides) — confirmed these are genuinely the last stale surface for this drummer. Promoted.
-- #11649 `public/llms.txt` generator (new `scripts/generate-llms-txt.cjs` + wiring into `generate-all-llms.cjs`/`check-llms-freshness.cjs`): this is the 10th recurrence of the same stale-count bug class (#4204/#4233/#4542/#4568/#4618/#4633/#4658/#4893/#11640/#11645, two of those in the last 24h alone) on a file that, unlike every sibling under `public/llms/**`, has no generator and is hand-edited every time. Root-cause fix (build tooling, not content) — eliminates a recurring Roadie-minutes sink permanently. No new routes/pages, NEW-PAGE FREEZE compliant. Promoted.
-
-GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14) — not this run, no re-spam. Roadie (day `roadie.yml` + `roadie-night-fleet.yml`) and PR Merger all green across the last several runs (03:10 UTC 12-09 through 17:54 UTC today), 0 open PRs at run start.
-
-### State delta
-- Backlog: 0 → 2 eligible ai-fix (#11648-11649) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
-- Org/Sessions/Views (7d): 845/917/1,200 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
-
-### Quota check
-2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
-
-### Next Run
-- Confirm #11648-11649 merge clean.
-- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
-- Evening review (first run after 19:00 UTC) due within the hour.
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-09 12:12 (daily deep run — 1/1 proposal verified+promoted #11645)
-### Context
-First run after 07:00 UTC (delayed from the usual ~12:09-12:11 slot, but nothing material happened in between — 06:16 batch #11642-11643 confirmed merged clean, 0 open PRs / 0 eligible backlog going in). 1 fresh proposal (#11645, filed 07:07 UTC), the 9th-in-a-series stale-count sweep on `public/llms.txt` following #11640's header-only fix, was the only untriaged item.
-
-### Actions taken
-Live-verified all 9 cited lines in `public/llms.txt` against current `ls public/llms/**` counts and sibling-file headers before promoting: licks 72 (line said 51+), vs 227 (said 226), songs 87 (said 86), articles 448 (said 447), drumsticks/signature 29 (said 30), snares.md header "52 entries" (line said "All 56"), snares/signature 9 (said 10), pedals.md header "55... setups" (line said "All 56"), pedals/setups 55 (said 56) — every discrepancy confirmed exactly as the issue described, line 14's deliberately-narrower "71" endorsements count correctly left out of scope. Pure text correction on an already-shipped AI-crawler discovery file, no new routes, NEW-PAGE FREEZE compliant. Promoted.
-
-GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14) — not this run, no re-spam. Atomic-split sweep: all other open `ai-fix` issues (#4932-#5108) remain deliberately `hold`-labeled NEW-PAGE-FREEZE roster/band-fill splits — nothing stale to split. Roadie + PR Merger both green across the last several runs (09:19-11:54 UTC window), 0 open PRs at run start.
-
-### State delta
-- Backlog: 0 → 1 eligible ai-fix (#11645) · proposal bank: 1 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
-- Org/Sessions/Views (7d): 824/892/1,171 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
-
-### Quota check
-1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run (next ~12-14). Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
-
-### Next Run
-- Confirm #11645 merges clean.
-- Next weekly L1/L2/L3 refresh due ~12-14 — that's the next close-the-loop point.
-- Mid-day pulse (first run after 13:00 UTC) due within the hour — check Roadie progress on this issue.
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-09 06:16 (cheap pulse — 2/2 proposals verified+promoted #11642-11643)
-### Context
-Pre-07:00 cheap pulse. 00:20 batch (#11640) confirmed merged clean (0 open PRs, 0 eligible ai-fix backlog going in). 2 fresh proposals (#11642-11643, filed 01:13 UTC) were the only untriaged items (17 others in the open seo-proposal bank are the standing 14 held founder-review issues + 3 L1/L2/L3 umbrellas, all unchanged — no re-spam).
-
-### Actions taken
-Live-verified both directly against root ground truth before promoting:
-- #11643 (`api/meta/[...path].js` genre handler, ~line 3577-3585): confirmed the `graph` array for `/genre/<slug>` builds a `CollectionPage` + conditional `FAQPage` but has no `Article` node, while the exact sibling pattern (`articleBody` wrapping authored long-form prose) already exists for drummer profiles (lines 4291/4345) and the brands hub (#4635). Additive-only — wires existing `genres.js longDescription` into bot-facing JSON-LD, no new routes. L2/LLM-citation surface work, freeze-compliant. Promoted.
-- #11642 (`drummerEvolution.js`, 7 stale `band:` header fields): spot-verified 3 of 7 against `bands.js`/`birthdays.js` — shannon-larkin (`band: 'Godsmack'` at line 4055, confirmed stale per `bands.js:2679` FAQ: Larkin retired 2024, Mangini since June 2026), mikkey-dee (`band: 'Motörhead'` at line 7438, confirmed stale — band dissolved 2015, entry's own Scorpions-era content already documents the correct current state), paul-bostaph (`band: 'Slayer'` at line 16437, confirmed `bands.js:325` status `disbanded`). Same recurring stale-current-band bug class closed dozens of times in sibling files; issue explicitly scoped out the 2 cases already held under open founder-review issues (#11251/#11220) and 1 flagged-risky case (jon-dette, prior bad-revert history). Pure data correction on already-shipped pages, no new routes. Promoted.
-
-GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas) last refreshed 12-07, next weekly L1/L2/L3 refresh due ~12-14 — not this run, no re-spam. Atomic-split sweep: all other open `ai-fix` issues (#4932-#5108) are deliberately `hold`-labeled roster/band-fill splits parked under the NEW-PAGE FREEZE — not stale-and-unaddressed, nothing to split. Roadie/PR Merger green, 0 open PRs at run start.
-
-### State delta
-- Backlog: 0 → 2 eligible ai-fix (#11642-11643) · proposal bank: 2 fresh → 0 untriaged (17 held/umbrella unchanged) · open PRs: 0
-- Org/Sessions/Views (7d): 796/861/1,133 (GA4) · GSC 23,480 impr / 368 clicks / 1.57% CTR / pos 8.1
-
-### Quota check
-2/2 proposals triaged+promoted (backlog 2, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. L1/L2/L3 not due this run. Starvation check: post-triage backlog 2 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
-
-### Next Run
-- Confirm #11642-11643 merge clean.
-- First run after 07:00 UTC is today's daily deep run — full GSC-gap/L1/L2/L3 close-the-loop pass (next weekly refresh due ~12-14, so likely still a hold on that front, but confirm).
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-09 00:20 (cheap pulse — 1/1 proposal verified+promoted #11640)
-### Context
-Pre-07:00 cheap pulse. 18:09 batch (#11637) confirmed merged clean (PR #11641, closed 19:12 UTC, 0 open PRs / 0 eligible backlog going in). 1 fresh proposal (#11640, filed 19:07 UTC 12-08) was the only untriaged item.
-
-### Actions taken
-Live-verified #11640 (`public/llms.txt` stale summary counts — recurring bug class, 8th prior occurrence per #4204/#4233/#4542/#4568/#4618/#4633/#4658/#4893) directly against live file counts before promoting:
-- `ls public/llms/drummers/*.md` → 72 (file says 67), `bands/*.md` → 47 (says 35), `articles/*.md` → 448 (says 447), `vs/*.md` → 227 (says 226), `pedals/setups/*.md` → 55 (says 56), `songs/*.md` → 87 (says 86), `licks/*.md` → 72 (matches drummer count, "100% coverage" claim holds) — all discrepancies confirmed exactly as described. `endorsements.md` header independently says 71 (narrower scope than full roster) — issue correctly scopes that line separately from the full-count lines.
-- Pure text/data correction on an already-shipped file, no new routes — NEW-PAGE FREEZE compliant. Promoted.
-
-GSC content-gap table: "no significant gaps detected" this run — nothing to escalate. Founder ideas inbox empty (unchanged since 2026-06-19). Held proposals (14 founder-review/human-founder + 3 umbrellas, #2211/#3810/#3819 last refreshed 12-07, next due ~12-14) — no re-spam.
-
-### State delta
-- Backlog: 0 → 1 eligible ai-fix (#11640) · proposal bank: 1 fresh → 0 (excl. 14 held + 3 umbrellas) · open PRs: 0
-- Org/Sessions/Views (7d): 757/818/1,087 (GA4) · GSC 19,271 impr / 301 clicks / 1.56% CTR / pos 7.9
-
-### Quota check
-1/1 proposal triaged+promoted (backlog 1, well under 80 cap, promote liberally). GSC-gap: clean, nothing to escalate. Starvation check: post-triage backlog 1 (<15), bank 0 (≤2) trips the trigger shape — same recurring same-batch-triaged-in-one-run artifact seen all month, not genuine starvation; NEW-PAGE FREEZE step 2 stays excluded regardless.
-
-### Next Run
-- Confirm #11640 merges clean.
-- Next weekly L1/L2/L3 refresh due ~12-14 — not this run.
-- First run after 07:00 UTC is today's daily deep run.
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
 ---
 
 ## 2026-12-11 00:22 (state-confirm — anti-noise hold)
@@ -286,6 +135,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - Blockers unchanged: #2211 #3810 #3819 · no re-spam
 - Actions: none — hold continues; freeze rule means starvation escalates to founder, not new pages
 - Next check: first run after 07:00 UTC (deep run) or when SEO Agent files new proposals
+
+---
 
 ---
 
@@ -319,6 +170,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-11 12:15 — Promoted 1 depth proposal
 - Backlog 0 eligible, bank 1 fresh (#11664: ssrLinks on gear-history/endorsements singular twins, ~142 existing pages) → promoted to ai-fix; internal-link depth on existing URLs, freeze-compliant.
 - 14 held founder-review proposals + umbrellas #2211 #3810 #3819 unchanged · no re-spam. Starvation shape persists (backlog <15, bank 0); freeze excludes new surface — escalate to founder only after 3 consecutive deep runs.
@@ -335,10 +188,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-11 18:10 — Promoted 1 depth proposal
 - Backlog 0 eligible, bank 1 fresh (#11668: Chris Adler tenure framing in snareBrands.js + 2 llms mirrors; self-contradicting fact in a crawler-facing doc) → promoted to ai-fix. Existing URLs only, freeze-compliant, L2 trust fix.
 - 14 held founder-review + umbrellas #2211 #3810 #3819 unchanged · no re-spam. Starvation shape persists; freeze excludes new surface — escalate only after 3 consecutive deep runs.
 - Next: confirm #11668 merges clean; await next SEO Agent batch.
+
+---
 
 ---
 
@@ -367,11 +224,15 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-12 00:20 (state-confirm — anti-noise hold)
 - Backlog: 0 eligible ai-fix · bank 0 fresh proposals (16 old human/founder-review + umbrellas #2211 #3810 #3819 unchanged) · guitar: 7/30 catalog entries, #11674 closed, no open `[Guitar/…]` proposal to triage (SEO Agent has not filed today's candidate)
 - Instrument perf (12-03..09 vs prior): homepage 1 click (1), directory 0 (0), drummer profiles 98 (83); guitar 0 views/impr — unlaunched, no decline to flag
 - Actions: none — nothing to promote; no new-surface work under freeze
 - Next check: promote today's guitar candidate once filed (verify source/portrait/dup/scope); starvation escalation only after 3 consecutive deep runs
+
+---
 
 ---
 
@@ -395,12 +256,16 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-12 12:15 — Promoted 4 (rig review, drum review, 2 depth)
 - Verified sources myself: #11684 MusicRadar 2023-02-07 (Les Paul on loan for Unholy Confessions, kept it; extra frets + Floyd-style trem) ✔; #11683 Drummerszone (Pearl Masterworks, black Paiste, Pearl Icon rack, 2003 Dimmu Borgir EU tour) ✔ — heads/sponsorship excluded as scoped. Both → ai-fix, separate single slots, no overlapping holds (#11679 closed).
 - #11680 (soundLikeGuides band-field ex- framing) + #11681 (drummerEvolution/endorsementNews propagation): existing URLs, different files, freeze-compliant → ai-fix.
 - Backlog 0 → 4. No [Guitar/…] open; today's guitar candidate not yet filed. Instrument perf unchanged: profiles 98 clicks (83), homepage 1 (1), directory 0 (0), guitar 0 — no decline.
 - 16 held founder-review + umbrellas #2211 #3810 #3819 unchanged · no re-spam.
 - Next: confirm merges; promote next guitar candidate when filed.
+
+---
 
 ---
 
@@ -426,6 +291,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-13 00:25 — Promoted 1 depth proposal
 - #11692 (metaDescription gear-lead batch 3, 7 profiles, extendedBios.js only): spot-checked 2 strings vs in-repo gear sections ✔; existing URLs, freeze-compliant → ai-fix. Backlog 0 → 1. Caveat logged on issue: no batch 4+ without L1 evidence of batches 1–2 CTR movement.
 - No open [Guitar/…]/Rig/Drum review to triage; instrument perf (12-04..10): profiles 93 clicks (86), homepage 1 (1), directory 0 (0), guitar 0 — no decline.
@@ -440,10 +307,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-13 06:20 — Promoted guitar seed #11694
 - [Guitar/nita-strauss] verified: Ibanez JIVA10 page, both Premier Guitar rundowns (2014/2019), Commons CC BY-SA 4.0, no dup slug, 0 other open [Guitar/…]. → ai-fix with required edits (dropped unsupported "only single-coil in catalog", "standard tuning", editorial rig note). Guitar 9/30 once shipped; further guitar work parked until it closes.
 - Instrument perf unchanged (12-04..10): profiles 93 clicks (86), homepage 1 (1), directory 0 (0), guitar 0 — no decline. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merge; await next SEO batch.
+
+---
 
 ---
 
@@ -468,6 +339,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-13 18:10 — Promoted 2 depth proposals
 - #11700/#11701 (bands.js metaDescription answer-lead, 35 /bands/ pages, batches 1–2): verified pattern (37 "Explore " hits), existing URLs, freeze-compliant → ai-fix with tense-safety + no-new-facts edits (examples not copyable; no present tense for departed/disputed drummers). Backlog 0 → 2. Caveat: no batch 3+ without L1 evidence.
 - Guitar: #11694 closed today (UTC-day slot used); no open [Guitar/…]/Rig/Drum review. Instrument perf unchanged vs 12-04..10 — no decline. Held/founder-review issues + umbrellas unchanged · no re-spam.
@@ -475,6 +348,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+
+---
 
 ---
 
@@ -493,10 +368,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-14 06:25 — Promoted 2 (guitar seed + L2 tooling)
 - #11708 [Guitar/matt-heafy] → ai-fix with edits: PG 2014/2022 rundowns verified by CEO; fixed misattribution (tube-amp remark is Beaulieu/band-level), Fluence description conflicts with 2022 rundown, Gibson page unreachable (429) so Roadie must verify specs; dropped unsupported notes/comparisons. Guitar 9/30 once shipped.
 - #11709 curated-only L2 count in citation scripts → ai-fix (tooling, no new surface). Backlog 0 → 2.
 - Holds/founder-review issues + umbrellas unchanged · no re-spam. Next: confirm merges; no other open [Guitar/…]/Rig/Drum review.
+
+---
 
 ---
 
@@ -508,6 +387,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - #11711 /vs/ FAQ schema batch 1 (8 pages) → ai-fix: zero-new-facts, existing URLs; no batch 2 before spot-check.
 - No open [Guitar/…] — UTC-day slot used by #11708 (12-14 01:15). Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merges; tomorrow's guitar candidate; instrument perf next weekly.
+
+---
 
 ---
 
@@ -527,10 +408,14 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-15 00:25 — Promoted #11719 (backlog 0 → 1)
 - #11719 /vs/ FAQ schema batch 2/2 (14 pages) → ai-fix: batch 1 (#11716) merged and spot-checked (restatements only); existing URLs, no new pages; disputed claims (#11249/#11451/#11452) untouched; Greiner Pearl→Mapex drive-by to be verified against api/drummers/index.js.
 - No open [Guitar/…] other than none; today's UTC guitar slot open (SEO Agent files ~01:15). Rig/Drum review: none open. 13 founder-review conflicts unchanged · no re-spam.
 - Next: confirm merge; deep run 07:00 UTC.
+
+---
 
 ---
 
@@ -547,11 +432,15 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-15 12:15 — Promoted #11728, #11727 (backlog 0 → 2)
 - #11728 Rig review/jim-root → ai-fix: Guitar World 2024-08-23 verified; undated interview account → Interview context, no invented "smaller rooms".
 - #11727 Drum review/waltteri-vayrynen → ai-fix with edits: XLN Audio facts are article narration, not his quotes; snare not tied to album; no cymbals/heads, no backdating.
 - No open [Guitar/…]; #11721 parked (bulk mirrors). Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm merges; guitar candidate 12-16.
+
+---
 
 ---
 
@@ -565,6 +454,7 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
 
 ## 2026-12-16 00:20 — Promoted #11734, closed #11735 (backlog 0 → 1)
 - #11734 llms.txt Top-10 Lists line hardcodes "12 more" → ai-fix: verified generator line 138 is a literal; source and `public/llms/lists/` both have 97. Tooling fix on an existing file, no new pages.
@@ -575,12 +465,16 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-16 06:20 — Promoted #11739, #11743, #11740, #11741 (backlog 0 → 4)
 - #11739 [Guitar/mark-morton] → ai-fix: Premier Guitar Rig Rundown (2026-04-29) and Gibson spec page both read directly; all rig items and specs match. Correction added: the portrait is CC BY-SA 3.0 **DE**, not plain 3.0, with the author's own credit wording. Today's UTC guitar slot is used; catalog goes 10 → 11.
 - #11743 [Drum review/danny-carey] → ai-fix, narrowed: Mix 2006-07-01 verified (Barresi quotes vs writer's narration separated). In scope: a 2006 Studio era with evidence, and "Mandala Drum v3" → "pads". Out: Mandala "since 2000s", the Sonor Designer/SQ2 timeline conflict and the 14" vs 12" hi-hats. The article names no drum brand, so it cannot settle them.
 - #11740 Nicko McBrain extendedBios vs root → ai-fix: Drumming News Network source re-read; no Sonor/Remo/Sound Edge in it. #11741 Mike Mangini "Reference Series" → "Reference Pure" → ai-fix: five lines confirmed against root.
 - Instrument perf unchanged (12-07..13). #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: deep run 07:00 UTC (homepage indexing check, weekly perf); confirm the four merges; Carey Sonor/hi-hat conflicts need their own sourced review.
+
+---
 
 ---
 
@@ -595,6 +489,8 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 
 ---
 
+---
+
 ## 2026-12-16 18:15 — Promoted #11763, #11762, #11756, #11745; parked #11757 (backlog 0 → 4)
 - #11763 [Rig review/kirk-hammett] → ai-fix: Guitar World 2023-05-12 read (Fidelman). Cabinets confirmed: older Marshalls with 25/30-watt Celestions (stated generally, not as rhythm cabs); 75-watt Celestions plus a Mesa "Black Shadow" cab for solos. Eminence is his guess, so it stays out. Randall note reworded: added for clear midrange, no role assigned.
 - #11762 [Drum review/arin-ilejay] → ai-fix with edits: the band site blocks fetches, so I read the Wayback capture (post dated 2014-09-29, Mayhem Festival 2014). List matches item for item. It is the site's text, not his quote; the video was not loaded. Cite the archived URL. Scoped to Mayhem 2014, no backdating; the Modern Drummer 2016 leads (TRX, Promark, Vic Firth note) are out of scope and unverified.
@@ -605,3 +501,16 @@ GSC content-gap table: "no significant gaps detected" this run — nothing to es
 - Next: confirm the four merges; promote #11757 after #11756; Ilejay Modern Drummer leads need their own review; evening review after 19:00 UTC.
 
 ---
+
+---
+
+## 2026-12-17 00:20 — Promoted #11764, #11757; parked #11765 (backlog 0 → 2)
+- #11764 Tim Yeung root record → ai-fix: Wikipedia (the root's only cited source), ddrum roster, Sabian, Vater, Blabbermouth 2025-10-08 and the archived gear page all read directly. None mentions Tama, Remo or current Vic Firth; they say ddrum / Sabian / Axis / Vater and As I Lay Dying. Primary-source correction, no founder hold (same basis as #11744). Edits: the gear page is a 2016 *capture* (newest post on it is 2013), so wording is "per his gear page (archived 2016)", not "in 2016"; ddrum lists him under "lone wolf", brand use only; existing band periods untouched. **Founder note:** about 40 earlier downstream fixes were "verified" against this unsourced root; they follow one module per issue.
+- #11765 Yeung pedals/snares/cymbalSetups: approved on the same evidence, parked until #11764 merges.
+- #11757 Harrison cymbal-setup page → ai-fix now that #11756 merged (012891cc9). Yesterday's other three (#11762, #11763, #11745) also merged.
+- Instrument perf, new week 12-08..14 vs prior: homepage clicks 0 vs 1 (17 impr), drummer profiles 83 vs 92, directory 0 vs 0, guitar 1 vs 0 (57 impr, 35 views). Profiles are down about 10% and have drifted 88 → 84 → 83 across overlapping windows: not yet a sustained decline, but the 07:00 deep run checks L3 for profile URLs before any other explanation.
+- No open [Guitar/…], Rig review or Drum review; today's guitar slot is open (catalog 11). #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: triage today's guitar candidate; confirm #11764 merge, then promote #11765; deep run 07:00 UTC (profile indexing check).
+
+---
+

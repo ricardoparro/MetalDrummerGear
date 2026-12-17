@@ -2,7 +2,7 @@
 
 This page indexes every verified snare catalogued in MetalForge's snares database — 52 entries, each parsed from the drummer's roster gear record and cross-referenced to their profile.
 
-> Last Updated: 2026-12-12 · Source: https://metalforge.io
+> Last Updated: 2026-12-17 · Source: https://metalforge.io
 
 For shell material, size, and tuning reference pages see the Reference Guides section below. For a buying guide anchored on the verified signature snares see [https://metalforge.io/snares/best-for-metal](https://metalforge.io/snares/best-for-metal).
 
@@ -100,7 +100,7 @@ A: 14x6.5" is the most common "workhorse" size across the verified metal roster,
 - Jaska Raatikainen — [Pearl Masters 14x5.5" Maple](https://metalforge.io/drummer/jaska-raatikainen)
 - Hannes Grossmann — [DW Collectors 14x5.5" Maple](https://metalforge.io/drummer/hannes-grossmann)
 - Daray — [Tama S.L.P. Black Brass LBR1465](https://metalforge.io/drummer/daray)
-- Tim Yeung — [Tama S.L.P. Big Black Steel 14x6.5"](https://metalforge.io/drummer/tim-yeung)
+- Tim Yeung — [ddrum 14x6.5" (model not documented; 2016 gear page)](https://metalforge.io/drummer/tim-yeung)
 - Kevin Talley — [Pearl Masters 14x6.5" Steel](https://metalforge.io/drummer/kevin-talley)
 - Martin Axenrot — [DW Custom maple/gum shells 14x5.75"](https://metalforge.io/drummer/martin-axenrot)
 - Paul Bostaph — [Pearl Masters Steel 14x6.5"](https://metalforge.io/drummer/paul-bostaph)

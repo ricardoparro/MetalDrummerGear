@@ -117,7 +117,7 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Scott Travis](https://metalforge.io/pedals/setups/scott-travis) | Judas Priest | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/scott-travis.md) |
 | [Sean Reinert](https://metalforge.io/pedals/setups/sean-reinert) | Death / Cynic | DW 9000 Double Pedal | [Markdown](https://metalforge.io/llms/pedals/setups/sean-reinert.md) |
 | [Shannon Larkin](https://metalforge.io/pedals/setups/shannon-larkin) | ex-Godsmack / Ugly Kid Joe / Wrathchild America | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/shannon-larkin.md) |
-| [Tim Yeung](https://metalforge.io/pedals/setups/tim-yeung) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Tama Speed Cobra 910 | [Markdown](https://metalforge.io/llms/pedals/setups/tim-yeung.md) |
+| [Tim Yeung](https://metalforge.io/pedals/setups/tim-yeung) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/tim-yeung.md) |
 | [Tomas Haake](https://metalforge.io/pedals/setups/tomas-haake) | Meshuggah | Tama Speed Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/tomas-haake.md) |
 | [Travis Orbin](https://metalforge.io/pedals/setups/travis-orbin) | Darkest Hour / ex-Periphery | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/travis-orbin.md) |
 

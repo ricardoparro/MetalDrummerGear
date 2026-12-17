@@ -14,7 +14,7 @@
 - **AXiS A / AXiS A Longboard:** Axis's flagship direct-drive double pedal, with a Longboard variant offering an extended footboard for more leverage — used by Alex Bent (ex-Trivium).
 - **AXiS Percussion Double Pedal:** Direct-drive double pedal built for zero-lag speed and consistency — used by Martin Lopez (ex-Opeth, Soen).
 
-## Confirmed Metal Drummers (4)
+## Confirmed Metal Drummers (5)
 
 | Drummer | Band | Pedal | Setup Page |
 |---------|------|-------|------------|
@@ -22,6 +22,7 @@
 | [Hellhammer](https://metalforge.io/pedals/setups/hellhammer) | Mayhem | Axis | [Markdown](https://metalforge.io/llms/pedals/setups/hellhammer.md) |
 | [Martin Lopez](https://metalforge.io/pedals/setups/martin-lopez) | Soen / ex-Opeth | Axis Percussion | [Markdown](https://metalforge.io/llms/pedals/setups/martin-lopez.md) |
 | [Richard Christy](https://metalforge.io/pedals/setups/richard-christy) | ex-Death / ex-Iced Earth / Charred Walls of the Damned | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/richard-christy.md) |
+| [Tim Yeung](https://metalforge.io/pedals/setups/tim-yeung) | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Axis A Longboard | [Markdown](https://metalforge.io/llms/pedals/setups/tim-yeung.md) |
 
 Source: [Axis Percussion — About Axis](https://axispdc.com/pages/about-axis).
 
@@ -40,4 +41,4 @@ Source: [Axis Percussion — About Axis](https://axispdc.com/pages/about-axis).
 
 ---
 
-*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*

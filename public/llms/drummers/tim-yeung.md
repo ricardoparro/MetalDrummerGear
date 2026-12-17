@@ -179,24 +179,17 @@ Each lick page includes a video demonstration, HowTo breakdown, and gear notes.
 
 ## Snare
 
-Tim Yeung's snare: Tama S.L.P. Big Black Steel 14x6.5". See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
+Tim Yeung's snare: ddrum 14x6.5" (model not documented; 2016 gear page). See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
 
 ## Cymbal Setup
 
-Tim Yeung's cymbals: Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride).
-
-| Piece | Size | Series | Model |
-|---|---|---|---|
-| hi-hat | 14" | AAX | Stage Hi-Hats |
-| crash | 18" | AAX | X-Plosion Crash |
-| crash | 19" | AAX | X-Plosion Crash |
-| ride | 21" | HHX | Raw Bell Dry Ride |
+Tim Yeung's cymbals: Sabian (models not listed on his Sabian artist page).
 
 Full breakdown: [Tim Yeung's cymbal setup](https://metalforge.io/cymbals/setups/tim-yeung).
 
 ## Pedal
 
-Tim Yeung plays a Tama Speed Cobra 910 double pedal (chain-drive).
+Tim Yeung plays an Axis A Longboard double pedal.
 
 Full breakdown: [Tim Yeung's pedal setup](https://metalforge.io/pedals/setups/tim-yeung).
 

@@ -1,33 +1,32 @@
 # What Pedals Does Tim Yeung Use? Full Setup
 
-**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | **Configuration:** double | **Drive Type:** chain
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | **Configuration:** double | **Drive Type:** unknown
 
 ---
 
 ## Direct Answer
 
-Tim Yeung plays a Tama Speed Cobra 910 double pedal (chain-drive).
+Tim Yeung plays an Axis A Longboard double pedal.
 
 ## Pedal Breakdown
 
 | Field | Value |
 |-------|-------|
-| Brand | Tama |
-| Model | Speed Cobra 910 |
+| Brand | Axis |
+| Model | A Longboard |
 | Configuration | double |
-| Drive Type | chain |
+| Drive Type | — |
 
-Verified roster hardware entry: "Tama Speed Cobra 910 Double Pedal." Source: roster gear.hardware (verified: true; sources on the drummer record).
+Verified roster hardware entry: "Axis A Longboard double pedals (classic black) — per his 2016 gear page." Source: His own gear page, archived 2016-09-20 (2016): http://web.archive.org/web/20160920014719/http://www.timyeung.com/gear/ — "Tim uses AXIS A longboard (classic black) pedals".
 
 ## Setup Context
 
-- Chain drive: Slight flex/give — a natural, slightly cushioned feel most drummers find comfortable. A small amount of lag exists (every chain link is a point of contact), though it's effectively imperceptible in normal play.
 - Double pedal: A primary pedal mounted on the hoop plus a slave pedal, linked by a drive shaft that runs along the floor and turns a second beater on the same head. Best suited to blast beats, sustained sixteenth-note kick patterns, and virtually every other modern metal subgenre.
 
 ## FAQ
 
 **Q: What pedals does Tim Yeung use?**
-A: Tim Yeung plays a Tama Speed Cobra 910 double pedal (chain-drive).
+A: Tim Yeung plays an Axis A Longboard double pedal.
 
 ## More Resources
 

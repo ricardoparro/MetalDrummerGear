@@ -716,15 +716,10 @@ export const CYMBAL_SETUPS = [
   },
   {
     drummerSlug: 'tim-yeung',
-    summary: 'Sabian AAX & HHX Series (14" AAX Stage Hi-Hats, 18" & 19" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride)',
+    summary: 'Sabian (models not listed on his Sabian artist page)',
     brands: ['Sabian'],
-    pieces: [
-      { type: 'hi-hat', sizeIn: 14, series: 'AAX', model: 'Stage Hi-Hats' },
-      { type: 'crash', sizeIn: 18, series: 'AAX', model: 'X-Plosion Crash' },
-      { type: 'crash', sizeIn: 19, series: 'AAX', model: 'X-Plosion Crash' },
-      { type: 'ride', sizeIn: 21, series: 'HHX', model: 'Raw Bell Dry Ride' },
-    ],
-    source: 'roster gear.cymbals (verified: true; sources on the drummer record)',
+    pieces: [],
+    source: 'Sabian artist page: https://sabian.com/artist/tim-yeung/ (confirms Sabian; names no models or sizes)',
     retailerUrls: {},
   },
   {

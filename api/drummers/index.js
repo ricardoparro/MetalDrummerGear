@@ -3251,7 +3251,7 @@ const drummers = [
     country: 'USA',
     image: '/images/drummers/tim-yeung.webp',
     bio: 'Tim Yeung (born November 27, 1978) is an American extreme metal drummer. He has played with bands such as Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile. His incredible speed, precision, and endurance have made him one of the most sought-after drummers in death metal. He joined As I Lay Dying in October 2025.',
-    kitOverview: 'Tim Yeung plays ddrum drums, Sabian cymbals and Vater sticks. He is listed on ddrum\'s current artist roster, and the most detailed description of the Tim Yeung drum kit comes from his own gear page as archived in 2016: a ddrum Dominion drum set with Evans heads, built around two 20x22" kicks, 7x8", 8x10", 8x12" and 8.5x13" rack toms, a 14x16" floor tom and a 6.5x14" snare. The series, shell sizes and heads are documented for 2016 only; which ddrum series he plays today, now that he is the drummer of As I Lay Dying (since October 2025), is not documented.\n\nSabian lists Yeung as a cymbal artist, but his artist page does not name models or sizes, so none are given here. His current sticks are the Vater Xtreme Design 5B Nylon; on his Vater artist page he calls it "the most well-balanced stick I\'ve ever played for my style of drumming" and says the nylon tip helps his cymbals cut through during live shows. He previously used Vic Firth 5AN sticks, per the 2016 gear page. The same page lists Axis A Longboard pedals in classic black on his double-kick drum kit; whether the Axis pedals and Evans heads are still part of his setup has not been confirmed.',
+    kitOverview: 'Tim Yeung plays ddrum drums, Sabian cymbals and Vater sticks. He is listed on ddrum\'s current artist roster, and the most detailed description of the Tim Yeung drum kit comes from his own gear page as archived in 2016: a ddrum Dominion drum set with Evans heads, built around two 20x22" kicks, 7x8", 8x10", 8x12" and 8.5x13" rack toms, a 14x16" floor tom and a 6.5x14" snare. The series, shell sizes and heads are documented for 2016 only; which ddrum series he plays today, now that he is the drummer of As I Lay Dying (since October 2025), is not documented. His earliest dated ddrum account is much older: in a Sick Drummer Magazine interview published August 28, 2006, he said he was playing a ddrum Dominion Ash acoustic kit and that he loves Sabian cymbals, without giving sizes, snare, pedals, sticks or heads.\n\nSabian lists Yeung as a cymbal artist, but his artist page does not name models or sizes, so none are given here. His current sticks are the Vater Xtreme Design 5B Nylon; on his Vater artist page he calls it "the most well-balanced stick I\'ve ever played for my style of drumming" and says the nylon tip helps his cymbals cut through during live shows. He previously used Vic Firth 5AN sticks, per the 2016 gear page. The same page lists Axis A Longboard pedals in classic black on his double-kick drum kit; whether the Axis pedals and Evans heads are still part of his setup has not been confirmed.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Tim_Yeung',
       'https://www.discogs.com/artist/327188-Tim-Yeung'
@@ -3269,7 +3269,8 @@ const drummers = [
         'https://www.ddrum.com/ddrum-artists',
         'https://sabian.com/artist/tim-yeung/',
         'https://vater.com/artist/tim-yeung/',
-        'http://web.archive.org/web/20160920014719/http://www.timyeung.com/gear/'
+        'http://web.archive.org/web/20160920014719/http://www.timyeung.com/gear/',
+        'https://sickdrummermagazine.com/?p=5349'
       ]
     },
     photos: [

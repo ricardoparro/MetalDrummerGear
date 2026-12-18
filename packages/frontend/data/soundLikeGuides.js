@@ -11396,8 +11396,8 @@ This guide breaks down the technique, gear, and practice approach behind Frost's
       ],
       keySongs: [
         { song: "Mother North", album: "Nemesis Divina", year: 1996, why: "Foundational template for architectural black metal blasting" },
-        { song: "K.I.N.G.", album: "Volcano", year: 2002, why: "Shows Frost driving a track on pure groove, no blast required" },
-        { song: "The Pentagram Burns", album: "Nemesis Divina", year: 1996, why: "Tremolo-rhythm drum patterns mirroring the guitar work" },
+        { song: "K.I.N.G.", album: "Now, Diabolical", year: 2006, why: "Shows Frost driving a track on pure groove, no blast required" },
+        { song: "The Pentagram Burns", album: "Now, Diabolical", year: 2006, why: "Tremolo-rhythm drum patterns mirroring the guitar work" },
         { song: "Now, Diabolical", album: "Now, Diabolical", year: 2006, why: "Major-label-scale production with huge, controlled drum sound" },
         { song: "Our World, It Rumbles Tonight", album: "Satyricon", year: 2013, why: "The most dynamically refined playing of his career" }
       ]

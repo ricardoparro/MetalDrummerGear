@@ -2356,8 +2356,8 @@ Frost plays heel-up on both feet for all bass drum work, delivering sustained bl
 ### Key Songs to Study
 
 - *Mother North* (Nemesis Divina, 1996) — Foundational template for architectural black metal blasting
-- *K.I.N.G.* (Volcano, 2002) — Shows Frost driving a track on pure groove, no blast required
-- *The Pentagram Burns* (Nemesis Divina, 1996) — Tremolo-rhythm drum patterns mirroring the guitar work
+- *K.I.N.G.* (Now, Diabolical, 2006) — Shows Frost driving a track on pure groove, no blast required
+- *The Pentagram Burns* (Now, Diabolical, 2006) — Tremolo-rhythm drum patterns mirroring the guitar work
 - *Now, Diabolical* (Now, Diabolical, 2006) — Major-label-scale production with huge, controlled drum sound
 - *Our World, It Rumbles Tonight* (Satyricon, 2013) — The most dynamically refined playing of his career
 

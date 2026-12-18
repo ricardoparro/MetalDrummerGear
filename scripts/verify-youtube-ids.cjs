@@ -9,7 +9,8 @@
 //   node scripts/verify-youtube-ids.cjs --json out.json  # also write JSON
 //   node scripts/verify-youtube-ids.cjs --create-issues  # open one GitHub issue per broken video
 //   node scripts/verify-youtube-ids.cjs --strict [--base <ref>]  # PRE-MERGE GATE
-//   node scripts/verify-youtube-ids.cjs --list-changed [--base <ref>]  # debug: print changed IDs
+//   node scripts/verify-youtube-ids.cjs --list-changed [--base <ref>]  # debug: print changed IDs + titles
+//   node scripts/verify-youtube-ids.cjs --titles   # whole-repo label-vs-YouTube-title audit (exit 0)
 //
 // --create-issues requires GITHUB_TOKEN and GITHUB_REPOSITORY (set by Actions).
 // Issues are tagged with `broken-video` and an id-specific marker so the script
@@ -22,6 +23,23 @@
 // the failure mode that fabricated/removed IDs produce. Embedding-disabled (401) and
 // un-verifiable (network) IDs are warned but never block, to keep the gate from flaking.
 // It does NOT open issues. Requires full git history on the base ref (fetch-depth: 0).
+//
+// --strict also runs an IDENTITY check (issue #11803): oEmbed 200 only proves the id
+// exists, not that it is the video our label says it is. For each changed id the gate
+// prints file:line, our nearby `title`, YouTube's title and the channel, and fails when
+// YouTube's title + channel share NO token (length >= 4, generic words dropped) with
+// our label or, for albumArticles/<slug>.js and licks/<slug>.js, the drummer slug.
+//
+// !! A GREEN IDENTITY CHECK IS NOT PROOF THE LABEL IS RIGHT. The rule is deliberately
+// !! loose: it only catches ZERO-overlap cases (an astronaut video labelled as a drum
+// !! demo). It does NOT catch right-band-wrong-song, wrong-drummer-same-band, wrong
+// !! year, or covers labelled as the original. Read the printed titles yourself.
+// It also only looks at ids on added/changed lines: editing just the label of an
+// existing id is not re-checked (use --titles for that).
+//
+// Genuine cases where the uploader's title is unhelpful go in
+// scripts/youtube-title-allowlist.json as { "<id>": "<reason>" }.
+// Network failures / non-200 never block the identity check.
 
 const fs = require('fs');
 const path = require('path');
@@ -47,7 +65,9 @@ const ID_PATTERNS = [
   /youtube\.com\/embed\/([A-Za-z0-9_-]{11})/g,
   /youtube\.com\/watch\?v=([A-Za-z0-9_-]{11})/g,
   /youtu\.be\/([A-Za-z0-9_-]{11})/g,
-  /\b(?:youtubeId|videoId|youtube|video)\s*:\s*['"]([A-Za-z0-9_-]{11})['"]/g,
+  // Optional closing quote covers JSON-style keys ("youtubeId": "…") used by
+  // albumArticles/ and licks/ — unquoted-only matching skipped those files.
+  /\b(?:youtubeId|videoId|youtube|video)['"]?\s*:\s*['"]([A-Za-z0-9_-]{11})['"]/g,
 ];
 
 function walk(dir) {
@@ -95,8 +115,16 @@ function extractIds(files) {
 function fetchStatus(url) {
   return new Promise((resolve) => {
     const req = https.get(url, { timeout: REQUEST_TIMEOUT_MS, headers: { 'User-Agent': 'metalforge-youtube-verifier/1.0' } }, (res) => {
-      res.resume();
-      resolve({ status: res.statusCode });
+      if (res.statusCode !== 200) {
+        res.resume();
+        resolve({ status: res.statusCode });
+        return;
+      }
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', (c) => { body += c; });
+      res.on('end', () => resolve({ status: 200, body }));
+      res.on('error', () => resolve({ status: 200, body: '' }));
     });
     req.on('error', (err) => resolve({ status: 0, error: err.code || err.message }));
     req.on('timeout', () => { req.destroy(); resolve({ status: 0, error: 'TIMEOUT' }); });
@@ -111,7 +139,18 @@ async function checkId(id) {
     if (last.status !== 0) break;
     await new Promise(r => setTimeout(r, 500 * (attempt + 1)));
   }
-  if (last.status === 200) return { id, state: 'ok' };
+  if (last.status === 200) {
+    // Keep what the video actually is; null when the body is unreadable (the
+    // identity check then skips rather than blocks).
+    let title = null;
+    let author = null;
+    try {
+      const json = JSON.parse(last.body);
+      if (typeof json.title === 'string') title = json.title;
+      if (typeof json.author_name === 'string') author = json.author_name;
+    } catch (e) { /* leave null */ }
+    return { id, state: 'ok', title, author };
+  }
   if (last.status === 401) return { id, state: 'broken', reason: 'embedding_disabled' };
   if (last.status === 404) return { id, state: 'broken', reason: 'not_found' };
   if (last.status === 0) return { id, state: 'unknown', reason: `network:${last.error}` };
@@ -365,11 +404,200 @@ async function syncIssues(idToLocations, results) {
 }
 
 // ---------------------------------------------------------------------------
+// Identity check (issue #11803): does YouTube's title look like our label?
+// Loose by design — see the header. Zero token overlap is the only failure.
+// ---------------------------------------------------------------------------
+
+const ALLOWLIST_PATH = path.join(__dirname, 'youtube-title-allowlist.json');
+const IDENTITY_FAIL_HINT = "the id exists but YouTube's title does not match the label; "
+  + 'fix the label, remove the entry, or add the id to the allowlist with a reason';
+const LABEL_WINDOW = 3;
+const MIN_TOKEN_LENGTH = 4;
+
+// Words that appear in almost every drum video title and so identify nothing.
+const GENERIC_WORDS = new Set([
+  'drum', 'drums', 'drummer', 'drumming', 'drumcam', 'live', 'official', 'video',
+  'cam', 'playthrough', 'solo', 'performance', 'lesson', 'cover', 'audio', 'music',
+  'with', 'from', 'feat',
+]);
+
+// Lowercase, fold diacritics (Ågren → agren, Motörhead → motorhead), turn
+// punctuation into spaces.
+function normalizeText(s) {
+  return String(s == null ? '' : s)
+    .normalize('NFKD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss').replace(/đ/g, 'd').replace(/ł/g, 'l')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function tokensOf(s, dropGeneric) {
+  return [...new Set(normalizeText(s).split(' '))]
+    .filter(t => t.length >= MIN_TOKEN_LENGTH && !(dropGeneric && GENERIC_WORDS.has(t)));
+}
+
+// Drummer slug for per-drummer modules only; null for root records and barrels.
+function drummerSlugForFile(file) {
+  const m = String(file || '').replace(/\\/g, '/').match(/(?:^|\/)(?:albumArticles|licks)\/([^/]+)\.js$/);
+  if (!m || m[1] === 'index' || m[1] === 'various') return null;
+  return m[1];
+}
+
+// Pure comparison. Returns { status: 'match' | 'mismatch' | 'allowlisted' | 'skipped', ... }.
+// 'skipped' = nothing to compare (no YouTube title fetched, or neither a label
+// nor a slug on our side); callers warn and never block on it.
+function compareTitle({ id, label, file, youtubeTitle, channel, allowlist }) {
+  if (allowlist && id && Object.prototype.hasOwnProperty.call(allowlist, id)) {
+    return { status: 'allowlisted', reason: String(allowlist[id]) };
+  }
+  if (!youtubeTitle && !channel) return { status: 'skipped', reason: 'no YouTube title available' };
+  const slug = drummerSlugForFile(file);
+  const tokens = [...new Set([...tokensOf(label, true), ...(slug ? tokensOf(slug, false) : [])])];
+  if (tokens.length === 0) return { status: 'skipped', reason: 'no label or drummer slug to compare' };
+  const haystack = `${normalizeText(youtubeTitle)} ${normalizeText(channel)}`;
+  const matched = tokens.filter(t => haystack.includes(t));
+  return matched.length > 0
+    ? { status: 'match', matched, tokens }
+    : { status: 'mismatch', matched, tokens };
+}
+
+function loadAllowlist(file = ALLOWLIST_PATH) {
+  if (!fs.existsSync(file)) return {};
+  const parsed = JSON.parse(fs.readFileSync(file, 'utf8'));
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new Error(`${path.basename(file)} must be a JSON object of { "<id>": "<reason>" }`);
+  }
+  return parsed;
+}
+
+const TITLE_RE = /(?:^|[\s{,])["']?title["']?\s*:\s*(["'`])((?:\\.|(?!\1).)*)\1/;
+
+function titleIn(text) {
+  const m = TITLE_RE.exec(text);
+  return m ? m[2].replace(/\\(.)/g, '$1') : null;
+}
+
+function braceDelta(line) {
+  return (line.match(/\{/g) || []).length - (line.match(/\}/g) || []).length;
+}
+
+// Our `title` for the id on 1-based `lineNo` of `lines`: same object, within
+// ±LABEL_WINDOW lines. Returns null when there is none.
+function findLabel(lines, lineNo, id) {
+  const idx = lineNo - 1;
+  const here = lines[idx];
+  if (here == null) return null;
+
+  // Single-line record: restrict to the { … } that encloses the id.
+  const at = id ? here.indexOf(id) : -1;
+  if (at >= 0) {
+    const open = here.lastIndexOf('{', at);
+    const close = here.indexOf('}', at);
+    if (open >= 0 && close >= 0) return titleIn(here.slice(open, close + 1));
+  }
+  const same = titleIn(here);
+  if (same != null) return same;
+
+  // Multi-line record: walk outward, stopping at the object's own braces.
+  let up = braceDelta(here) <= 0;    // id line doesn't itself open the object
+  let down = braceDelta(here) >= 0;  // …or close it
+  for (let d = 1; d <= LABEL_WINDOW && (up || down); d++) {
+    if (up) {
+      const l = lines[idx - d];
+      if (l == null || braceDelta(l) < 0) up = false;            // previous sibling
+      else {
+        const t = titleIn(l);
+        if (t != null) return t;
+        if (braceDelta(l) > 0) up = false;                         // our opening line
+      }
+    }
+    if (down) {
+      const l = lines[idx + d];
+      if (l == null || braceDelta(l) > 0) down = false;          // nested child
+      else {
+        const t = titleIn(l);
+        if (t != null) return t;
+        if (braceDelta(l) < 0) down = false;                       // our closing line
+      }
+    }
+  }
+  return null;
+}
+
+// One entry per (id, location): our label next to what YouTube says it is.
+function identityRows(idToLocations, results, allowlist) {
+  const fileLines = new Map();
+  const linesFor = (file) => {
+    if (!fileLines.has(file)) {
+      let lines = [];
+      try { lines = fs.readFileSync(path.join(REPO_ROOT, file), 'utf8').split('\n'); } catch (e) { /* deleted */ }
+      fileLines.set(file, lines);
+    }
+    return fileLines.get(file);
+  };
+  const rows = [];
+  for (const r of results) {
+    for (const loc of (idToLocations.get(r.id) || [])) {
+      const label = loc.line ? findLabel(linesFor(loc.file), loc.line, r.id) : null;
+      const verdict = r.state === 'ok'
+        ? compareTitle({ id: r.id, label, file: loc.file, youtubeTitle: r.title, channel: r.author, allowlist })
+        : { status: 'skipped', reason: r.reason };
+      rows.push({ id: r.id, file: loc.file, line: loc.line, label, youtubeTitle: r.title || null, channel: r.author || null, verdict });
+    }
+  }
+  return rows;
+}
+
+function formatRow(row) {
+  const q = (v) => (v == null ? '(none)' : JSON.stringify(v));
+  const yt = row.verdict.status === 'skipped' && row.youtubeTitle == null
+    ? `(not fetched: ${row.verdict.reason})` : q(row.youtubeTitle);
+  return `${row.file}:${row.line || '?'}  ${row.id}  label=${q(row.label)}  youtube=${yt}  channel=${q(row.channel)}`;
+}
+
+function formatMismatch(row) {
+  return [
+    `  • ${row.id}  ${row.file}:${row.line || '?'}  https://www.youtube.com/watch?v=${row.id}`,
+    `      our label:     ${row.label == null ? '(none)' : row.label}`,
+    `      YouTube title: ${row.youtubeTitle == null ? '(none)' : row.youtubeTitle}`,
+    `      channel:       ${row.channel == null ? '(none)' : row.channel}`,
+  ];
+}
+
+// --titles: the same comparison over every id in the repo. Audit only, exit 0.
+async function runTitles() {
+  const allowlist = loadAllowlist();
+  const idToLocations = extractIds(collectFiles());
+  const ids = [...idToLocations.keys()];
+  process.stderr.write(`Title audit — ${ids.length} unique YouTube IDs (concurrency=${CONCURRENCY})\n`);
+  const results = await runWithConcurrency(ids, checkId, CONCURRENCY);
+  const rows = identityRows(idToLocations, results, allowlist);
+  const count = (s) => rows.filter(r => r.verdict.status === s).length;
+  const mismatches = rows.filter(r => r.verdict.status === 'mismatch');
+
+  const out = [];
+  out.push(`YouTube title audit: ${rows.length} reference(s) to ${ids.length} id(s) — `
+    + `${count('match')} match, ${mismatches.length} mismatch, ${count('allowlisted')} allowlisted, ${count('skipped')} not compared.`);
+  if (mismatches.length > 0) {
+    out.push('');
+    out.push(`Mismatches (${IDENTITY_FAIL_HINT}):`);
+    for (const row of mismatches) out.push(...formatMismatch(row));
+  }
+  out.push('');
+  out.push('Note: a match only means at least one token overlaps; it does not prove the label is right.');
+  process.stdout.write(out.join('\n') + '\n');
+  process.exit(0);
+}
+
+// ---------------------------------------------------------------------------
 // Strict pre-merge gate (issue #984)
 // ---------------------------------------------------------------------------
 
 // Extract YouTube IDs that appear on ADDED lines in the diff of HEAD vs baseRef.
-// Returns Map<id, [{ file, snippet }]>. Only the scanned source dirs/files count.
+// Returns Map<id, [{ file, line, snippet }]> (line = line number in the new file).
+// Only the scanned source dirs/files count.
 function changedIds(baseRef) {
   const paths = [...SCAN_DIRS, ...EXTRA_FILES];
   // Three-dot (merge-base) is what this branch *introduced*; fall back to
@@ -394,13 +622,19 @@ function changedIds(baseRef) {
 
   const idToLoc = new Map();
   let currentFile = null;
+  let newLine = 0;
+  let inHunk = false;
   for (const raw of diff.split('\n')) {
-    if (raw.startsWith('+++ ')) {
+    if (!inHunk && raw.startsWith('+++ ')) {
       const m = raw.match(/^\+\+\+ b\/(.+)$/);
       currentFile = m ? m[1] : null;
       continue;
     }
-    if (raw.startsWith('+') && !raw.startsWith('+++')) {
+    if (raw.startsWith('diff --git ')) { inHunk = false; continue; }
+    const hunk = raw.match(/^@@ -\d+(?:,\d+)? \+(\d+)(?:,\d+)? @@/);
+    if (hunk) { newLine = parseInt(hunk[1], 10); inHunk = true; continue; }
+    if (inHunk && raw.startsWith('+')) {
+      const line = newLine++;
       const added = raw.slice(1);
       for (const pattern of ID_PATTERNS) {
         pattern.lastIndex = 0;
@@ -408,7 +642,7 @@ function changedIds(baseRef) {
         while ((m = pattern.exec(added)) !== null) {
           const id = m[1];
           if (!idToLoc.has(id)) idToLoc.set(id, []);
-          idToLoc.get(id).push({ file: currentFile || '(changed)', snippet: added.trim().slice(0, 120) });
+          idToLoc.get(id).push({ file: currentFile || '(changed)', line, snippet: added.trim().slice(0, 120) });
         }
       }
     }
@@ -434,12 +668,21 @@ async function runStrict(baseRef, listOnly) {
   }
   process.stderr.write(`  ${ids.length} new/changed ID(s): ${ids.join(', ')}\n`);
 
-  if (listOnly) {
-    process.stdout.write(ids.join('\n') + '\n');
-    process.exit(0);
+  let allowlist;
+  try {
+    allowlist = loadAllowlist();
+  } catch (e) {
+    process.stderr.write(`ERROR: ${e.message}\n`);
+    process.exit(2);
   }
 
   const results = await runWithConcurrency(ids, checkId, CONCURRENCY);
+  const rows = identityRows(changed, results, allowlist);
+  process.stdout.write('Changed YouTube IDs (file:line, id, our label, YouTube title, channel):\n');
+  for (const row of rows) process.stdout.write(`  ${formatRow(row)}\n`);
+
+  if (listOnly) process.exit(0);
+
   const dead = results.filter(r => r.state === 'broken' && r.reason === 'not_found');
   const embedDisabled = results.filter(r => r.state === 'broken' && r.reason === 'embedding_disabled');
   const unknown = results.filter(r => r.state === 'unknown');
@@ -462,14 +705,35 @@ async function runStrict(baseRef, listOnly) {
     lines.push('');
     lines.push('Remove or replace these IDs with verified, embeddable videos before merging.');
     process.stdout.write(lines.join('\n') + '\n');
-    process.exit(1);
   }
 
-  process.stdout.write(`YouTube gate: all ${ids.length} new/changed ID(s) verified working. ✅\n`);
+  for (const row of rows) {
+    if (row.verdict.status === 'allowlisted') {
+      process.stderr.write(`  ℹ️  ${row.id} — title check allowlisted: ${row.verdict.reason}\n`);
+    } else if (row.verdict.status === 'skipped' && row.youtubeTitle != null) {
+      process.stderr.write(`  ⚠️  ${row.id} — title not compared (${row.verdict.reason}); not blocking. ${row.file}:${row.line || '?'}\n`);
+    }
+  }
+  const mismatches = rows.filter(r => r.verdict.status === 'mismatch');
+  if (mismatches.length > 0) {
+    const lines = [];
+    lines.push(`❌ YouTube gate FAILED — ${mismatches.length} reference(s) where ${IDENTITY_FAIL_HINT}:`);
+    for (const row of mismatches) lines.push(...formatMismatch(row));
+    lines.push('');
+    lines.push('Allowlist: scripts/youtube-title-allowlist.json  { "<id>": "<reason>" }');
+    process.stdout.write(lines.join('\n') + '\n');
+  }
+
+  if (dead.length > 0 || mismatches.length > 0) process.exit(1);
+
+  process.stdout.write(`YouTube gate: all ${ids.length} new/changed ID(s) exist and share at least one token with their label `
+    + '(loose check — not proof the label is right). ✅\n');
   process.exit(0);
 }
 
-(async () => {
+module.exports = { compareTitle, normalizeText, drummerSlugForFile, findLabel, loadAllowlist, GENERIC_WORDS };
+
+if (require.main === module) (async () => {
   const args = process.argv.slice(2);
   const jsonIdx = args.indexOf('--json');
   const jsonOut = jsonIdx >= 0 ? args[jsonIdx + 1] : null;
@@ -480,6 +744,10 @@ async function runStrict(baseRef, listOnly) {
 
   if (args.includes('--strict') || args.includes('--list-changed')) {
     await runStrict(baseRef, args.includes('--list-changed'));
+    return;
+  }
+  if (args.includes('--titles')) {
+    await runTitles();
     return;
   }
 

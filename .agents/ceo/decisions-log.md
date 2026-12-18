@@ -520,3 +520,17 @@
 - **Founder note:** the title audit found 24 more mislabeled embeds on top of the first 30; the gate now blocks new ones, the old ones are being cleared in these five issues.
 - #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm the seven merges; promote #11824 after #11820; Koperweis tenure (2009 vs 2010) and the "Weightless sessions in 2012" line need their own proposals; Talley's other eras and "since 2000" dates need their own review; 12-21 L1/L2/L3 refresh.
+
+---
+
+## 2026-12-18 18:15 — Promoted #11824, #11848, #11847 and the guide song/album sweep #11832–#11839 (backlog 0 → 11)
+- All seven from 12:25 merged (#11819–#11823, #11830, #11831); no open PRs.
+- #11824 root videos + allowlist → ai-fix now that #11820 merged. The Christy clip is still removed unless the PR can say who is playing.
+- #11848 [Rig review/stephen-carpenter] → ai-fix: Guitar World 2017-08-22 read. ESP signature model, Seymour Duncan JBs, ADA MP-1 into a Marshall 9200, the two JCM 800 heads before it, the Rocktron Intellifex and the shelf pedals are his own answers about *Around the Fur*. Edits: stated as a 2017 recollection; no brand on the reverb pedal, no model numbers; no tuning, cabs or string count.
+- #11847 [Drum review/paul-mazurkiewicz] → ai-fix, narrowed: The Moshville Times 2017-11-07 read; "still with DDrum", "supporting me for a few years now", Czarcie Kopyto pedals first offered "at Brutal Assault a few years ago". Scoped to the 2010–Present era and one profile sentence, as of November 2017; he does not say "endorse"; no start year, no series or model, no claim about the *Red Before Black* recording.
+- #11832 Frost, #11833 Flo Mounier, #11834 Daniel Erlandsson, #11835 Aquiles Priester, #11836 Matt Greiner, #11837 Art Cruz, #11838 Hoglan/Dee, #11839 eight single rows → ai-fix. The 13:10 SEO run checked guide key songs against album track lists. The CEO read the wikitext of all 41 album pages: every song is absent from the album we name and present on the one proposed, and the eight release years #11839 left open are confirmed.
+- Notable: the Mounier guide is built on "Who Was Called?", which is not on *None So Vile* (eight mentions go); four Hoglan/Dee rows are songs recorded by other drummers (Adrian White, Louie Clemente, Phil Taylor) and are removed, not relabeled. "Carve a Name" is on none of four ABR pages; the PR finds it on a cited track list or deletes the row.
+- Founder-review items are untouched: the Mounier, Erlandsson and Koller guide fixes change song rows only (#11277, #10032, #10655, #11506).
+- All eight guide issues edit `soundLikeGuides.js` in different entries and regenerate `guides.md`; a dirty PR gets re-queued at the next pulse. Several issue line numbers are one off; the PRs match on song text.
+- Instrument perf table unchanged (12-09..15; profiles 84 vs 96, decision waits for 12-21). GA4 7d 1,082 sessions, 531 organic. No open [Guitar/…]; today's guitar slot used (catalog 13). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: evening review after 19:00 UTC; confirm the eleven merges and re-queue any dirty PR; Mazurkiewicz `endorsementNews.js` block (Pearl, Meinl, Remo, signature stick, all unsourced) needs its own proposal; 12-21 L1/L2/L3 refresh.

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/paul-mazurkiewicz"
 source: "https://metalforge.io"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 ---
 
 # Paul Mazurkiewicz — Drum Kit & Gear Setup
@@ -109,10 +109,6 @@ Paul Mazurkiewicz's drumming style is the foundation of Cannibal Corpse's brutal
 - [ddrum Drums](https://www.ddrum.com/ddrum-artists)
 - [Vic Firth Sticks](https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf)
 - [Czarcie Kopyto Pedals](https://www.czarciekopyto.com/artist/paul-mazurkiewicz/)
-
-## Notable Performances
-
-- Cannibal Corpse - Hammer Smashed Face (Drum Cam) (2018)
 
 ## Frequently Asked Questions
 
@@ -228,4 +224,4 @@ Dated brand-endorsement timeline: [Paul Mazurkiewicz's endorsement history](http
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

@@ -27,6 +27,7 @@ const statusReport = require('./project-status.cjs');
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const { setTimeout: delay } = require('node:timers/promises');
 
 const REPO_ROOT = path.resolve(__dirname, '..', '..');
 const METRICS_FILE = path.join(REPO_ROOT, '.agents/ceo/metrics.md');
@@ -45,12 +46,13 @@ const now = new Date();
 const since = new Date(now.getTime() - WINDOW_MS);
 const sinceIso = since.toISOString();
 
-function ghRequest(method, urlPath) {
-  const token = process.env.GITHUB_TOKEN;
-  if (!token) throw new Error('GITHUB_TOKEN missing');
+// Retry only individual read-only GitHub lookups, never the digest or its delivery.
+const retryableReads = new Set([502, 503, 504, 'ECONNRESET', 'ETIMEDOUT', 'EAI_AGAIN']);
+
+function readOnce(urlPath, token, request) {
   return new Promise((resolve, reject) => {
-    const req = https.request({
-      method,
+    const req = request({
+      method: 'GET',
       hostname: 'api.github.com',
       path: urlPath,
       headers: {
@@ -61,20 +63,45 @@ function ghRequest(method, urlPath) {
       },
     }, (res) => {
       let body = '';
+      res.setEncoding('utf8');
       res.on('data', (c) => body += c);
+      res.on('error', reject);
+      res.on('aborted', () => reject(Object.assign(new Error('GitHub response interrupted'), { code: 'ECONNRESET' })));
       res.on('end', () => {
         if (res.statusCode >= 200 && res.statusCode < 300) {
           try { resolve(body ? JSON.parse(body) : null); }
-          catch { reject(new Error("Malformed GitHub response")); }
+          catch { reject(new Error('Malformed GitHub response')); }
         } else {
-          reject(new Error(`GH ${method} ${urlPath} → ${res.statusCode}: ${body.slice(0, 300)}`));
+          // No response text in Actions logs. Respect a server-requested pause.
+          reject(Object.assign(new Error(`GH GET ${urlPath} → ${res.statusCode}`), {
+            code: res.statusCode, retryAfter: res.headers['retry-after'],
+          }));
         }
       });
     });
-    req.setTimeout(15000, () => req.destroy(new Error('GitHub timed out')));
+    req.setTimeout(15000, () => req.destroy(Object.assign(new Error('GitHub timed out'), { code: 'ETIMEDOUT' })));
     req.on('error', reject);
     req.end();
   });
+}
+
+async function githubGet(urlPath, {
+  token = process.env.GITHUB_TOKEN, request = https.request, sleep = delay,
+} = {}) {
+  if (!token) throw new Error('GITHUB_TOKEN missing');
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await readOnce(urlPath, token, request);
+    } catch (error) {
+      if (attempt >= 2 || !retryableReads.has(error.code)) throw error;
+      let wait = 1000 * (2 ** attempt);
+      if (error.retryAfter !== undefined) {
+        if (!/^[0-5]$/.test(error.retryAfter)) throw error;
+        wait = Math.max(wait, Number(error.retryAfter) * 1000);
+      }
+      await sleep(wait);
+    }
+  }
 }
 
 async function ghPaginated(urlPath, max = 200) {
@@ -82,7 +109,7 @@ async function ghPaginated(urlPath, max = 200) {
   let page = 1;
   while (out.length < max) {
     const sep = urlPath.includes('?') ? '&' : '?';
-    const data = await ghRequest('GET', `${urlPath}${sep}per_page=100&page=${page}`);
+    const data = await githubGet(`${urlPath}${sep}per_page=100&page=${page}`);
     if (!Array.isArray(data) || data.length === 0) break;
     out.push(...data);
     if (data.length < 100) break;
@@ -114,7 +141,7 @@ async function collectGitHubData() {
 
   const commits = await ghPaginated(`/repos/${repo}/commits?sha=main&since=${sinceIso}`, 100);
 
-  const workflowRuns = await ghRequest('GET', `/repos/${repo}/actions/runs?created=>=${sinceIso.split('T')[0]}&per_page=100`);
+  const workflowRuns = await githubGet(`/repos/${repo}/actions/runs?created=>=${sinceIso.split('T')[0]}&per_page=100`);
   const runsInWindow = (workflowRuns?.workflow_runs || []).filter(r => withinWindow(r.created_at));
 
   return {
@@ -693,7 +720,7 @@ function buildTelegramText(gh, metrics, fullUrl, liveCount, status) {
   return lines.join('\n');
 }
 
-module.exports = { parseMetricsMd, buildTelegramText, liveGuitarCount, summarisePerf, performanceWarning, performancePair, verificationNote };
+module.exports = { githubGet, parseMetricsMd, buildTelegramText, liveGuitarCount, summarisePerf, performanceWarning, performancePair, verificationNote };
 
 if (require.main === module) (async () => {
   process.stderr.write(`Generating digest for window ${sinceIso} → ${now.toISOString()}\n`);
@@ -711,7 +738,7 @@ if (require.main === module) (async () => {
   const base = `https://github.com/${repo}`;
   const [liveCount, observation] = await Promise.all([
     liveGuitarCount(),
-    statusReport.collect(path => ghRequest('GET', '/repos/' + repo + (path ? '/' + path : '')), now),
+    statusReport.collect(path => githubGet('/repos/' + repo + (path ? '/' + path : '')), now),
   ]);
   try {
     observation.alerts = Object.keys(JSON.parse(fs.readFileSync(path.join(REPO_ROOT,'.agents/seo/traffic-alert-state.json'),'utf8'))).length;

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/scott-travis"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-18"
 ---
 
 # Scott Travis — Drum Kit & Gear Setup
@@ -110,12 +110,6 @@ See the [Scott Travis vs Nicko McBrain](/vs/scott-travis-vs-nicko-mcbrain) compa
 - [Paiste Cymbals](https://www.paiste.com)
 - [Vic Firth Sticks](https://vicfirth.zildjian.com)
 - [Remo Drumheads](https://remo.com)
-
-## Notable Performances
-
-- Painkiller - Live (2015 Drum Cam) (2015)
-- Judas Priest - Firepower Tour (Drum Cam) (2018)
-- Judas Priest - Breaking the Law (Live) (2015)
 
 ## Frequently Asked Questions
 
@@ -245,4 +239,4 @@ Dated brand-endorsement timeline: [Scott Travis's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

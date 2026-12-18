@@ -54,5 +54,10 @@
     "date": "2026-12-18",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11830"
+  },
+  "paul-mazurkiewicz": {
+    "date": "2026-12-18",
+    "slot": "late",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11847"
   }
 }

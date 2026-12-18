@@ -14060,9 +14060,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2008–Present',
         startYear: 2008,
         endYear: 2026,
-        description: 'Harrison joined King Crimson\'s revolutionary three-drummer lineup in 2008, alongside Pat Mastelotto and Bill Rieflin, requiring a setup refined for interlocking, layered percussion parts rather than a solo drum chair. He added The Pineapple Thief in 2016, and in 2022 brought the same core Sonor SQ2 and Zildjian K Custom Special Dry rig back for Porcupine Tree\'s Closure/Continuation — the band\'s first album in thirteen years and its highest-ever UK chart position. Across all three projects, Harrison formalized the 12" Sonor Protean as a dedicated secondary snare voice alongside his 14"x5.25" signature model, giving him a distinct tonal option for the tighter, more articulate sounds that multi-drummer and studio-layered contexts demand.',
+        description: 'Harrison joined King Crimson\'s revolutionary three-drummer lineup in 2008, alongside Pat Mastelotto and Bill Rieflin, requiring a setup refined for interlocking, layered percussion parts rather than a solo drum chair. He added The Pineapple Thief in 2016, and in 2022 brought the same core Sonor SQ2 and Zildjian K Custom Special Dry rig back for Porcupine Tree\'s Closure/Continuation — the band\'s first album in thirteen years and its highest-ever UK chart position. Across all three projects, Harrison formalized the 12" Sonor Protean as a dedicated secondary snare voice alongside his 14"x5.25" signature model, giving him a distinct tonal option for the tighter, more articulate sounds that multi-drummer and studio-layered contexts demand. On King Crimson\'s 2018 tour, Harrison ran electronics beside the acoustic Sonor drums: walking Beatit.tv through that tour kit, he pointed out a Nord Drum 3 pad, loaded with patches for particular parts of the songs, and on the opposite side of the kit the older Nord Drum 2 with its pad. A Potter & Davis BC2 tactile monitoring system, with the bass drum plugged into it, handled what he feels rather than hears. The same walk-through is the only dated source here for his pedals, hardware and heads — Tama Speed Cobra pedals, Gibraltar hardware, Remo Vintage Emperors on the first three toms, regular Emperors on the floor toms and a Powerstroke 3 on the bass drum — and the snare he shows is the 12" Protean, joined by a 6" LP micro snare. Those details are documented for 2018 only, not for the whole era.',
         albums: ['Closure/Continuation (2022, Porcupine Tree)', 'The Pineapple Thief studio work (2016–present)'],
         tours: ['King Crimson touring (2008–present)', 'Closure/Continuation Tour 2022–2023'],
+        evidence: [
+          { label: 'Beatit.tv · Gavin Harrison walks through his King Crimson 2018 world tour kit (filmed walk-through, published 11 July 2018)', url: 'https://en.beatit.tv/gavin-harrisons-king-crimson-2018-world-tour-drum-kit/' },
+        ],
         image: null,
 
         gear: {
@@ -14075,7 +14078,7 @@ export const DRUMMER_EVOLUTION = {
           snare: {
             item: 'Sonor Gavin Harrison Signature 14"x5.25" + 12" Protean',
             details: 'Dual-snare setup: primary brass signature plus 12" Protean secondary',
-            notes: 'Formalized the 12" Protean as a dedicated secondary voice for tighter, more articulate sounds — increasingly useful across King Crimson\'s layered, multi-drummer arrangements.',
+            notes: 'Formalized the 12" Protean as a dedicated secondary voice for tighter, more articulate sounds — increasingly useful across King Crimson\'s layered, multi-drummer arrangements. On the 2018 King Crimson tour kit, the snare Harrison shows in his Beatit.tv walk-through is the 12" Protean, with a 6" LP micro snare he had just started using; the 14" model does not come up there.',
             change: CHANGE_TYPES.NEW,
           },
           cymbals: {
@@ -14085,9 +14088,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           hardware: {
-            item: 'Sonor Perfect Balance Pedal + 600 Series (continued)',
-            details: 'Consistent platform',
-            notes: 'No change from the Fear of a Blank Planet era — the same resonance-preserving hardware.',
+            item: 'Not documented across this era — 2018 King Crimson tour only: Tama Speed Cobra pedals, Gibraltar hardware',
+            details: 'One dated source: the 2018 King Crimson tour kit',
+            notes: 'Named by Harrison in his 2018 Beatit.tv kit walk-through: "The hardware is all Gibraltar hardware" and Tama Speed Cobra pedals. Pedals and hardware for the other years of this era are not documented here.',
             change: null,
           },
           sticks: {
@@ -14097,10 +14100,16 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           heads: {
-            item: 'Remo Ambassador (continued)',
-            details: 'Standard configuration',
-            notes: 'Unchanged head configuration.',
+            item: 'Remo Vintage Emperor / Emperor / Powerstroke 3 (2018 King Crimson tour)',
+            details: 'Vintage Emperor on the first three toms, regular Emperor on the floor toms, Powerstroke 3 on the bass drum',
+            notes: 'From his 2018 Beatit.tv kit walk-through, where he says he chose these tom heads for a little more attack and keeps coming back to the Powerstroke 3 for bass drum tone. Documented for the 2018 tour kit only.',
             change: null,
+          },
+          electronics: {
+            item: 'Nord Drum 3 pad + Nord Drum 2 with pad (2018 King Crimson tour)',
+            details: 'Nord Drum 3 patches set up for certain parts of the songs; Potter & Davis BC2 tactile monitoring fed by the bass drum',
+            notes: 'Harrison names all three in his 2018 Beatit.tv kit walk-through. The Nord units are pad-triggered sounds separate from the acoustic Sonor drums; the BC2 is a monitoring system, not a sound source. Documented for the 2018 tour only.',
+            change: CHANGE_TYPES.NEW,
           },
         },
 
@@ -14114,6 +14123,7 @@ export const DRUMMER_EVOLUTION = {
           'Joined King Crimson\'s three-drummer lineup alongside Pat Mastelotto and Bill Rieflin (2008)',
           'Joined The Pineapple Thief (2016), adding a third active progressive project',
           'Formalized the 12" Sonor Protean as a dedicated secondary snare voice',
+          '2018 King Crimson tour: Nord Drum 3 pad and Nord Drum 2 with pad beside the Sonor kit, plus Potter & Davis BC2 tactile monitoring',
           'Closure/Continuation (2022) — Porcupine Tree\'s highest-ever UK chart position, first album in 13 years',
         ],
 

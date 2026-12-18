@@ -152,5 +152,12 @@
     "slot": "daily",
     "slug": "kevin-talley",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-18",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "marten-hagstrom",
+    "result": "proposed"
   }
 ]

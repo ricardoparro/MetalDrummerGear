@@ -18075,7 +18075,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Dying Fetus / Misery Index / Six Feet Under',
     totalYearsActive: '1996-Present',
     profileImage: '/images/drummers/kevin-talley.webp',
-    summary: 'Kevin Talley\'s polyrhythmic double-kick patterns on Dying Fetus\'s "Destroy the Opposition" (2000) — shifting between straight and triplet groupings at 200+ BPM — became a reference point for extreme metal drummers, played on the Pearl Masters / Sabian AAX / Pearl Eliminator rig he signed with in 2000. Talley carried that same setup through Misery Index\'s "Retaliate" (2003) and back into Dying Fetus for "War of Attrition" (2007), then through his Six Feet Under years, renewing the same Pearl Masters Custom / Reference Series configuration on Jungle Rot\'s "Order Shall Prevail" (2015) and into his current setup.',
+    summary: 'Kevin Talley\'s polyrhythmic double-kick patterns on Dying Fetus\'s "Destroy the Opposition" (2000) — shifting between straight and triplet groupings at 200+ BPM — became a reference point for extreme metal drummers, played on the Pearl Masters / Sabian AAX / Pearl Eliminator rig he signed with in 2000. Talley carried that same setup through Misery Index\'s "Retaliate" (2003) and back into Dying Fetus for "War of Attrition" (2007), then through his Six Feet Under years, renewing the same Pearl Masters Custom / Reference Series configuration on Jungle Rot\'s "Order Shall Prevail" (2015) and into his current setup. The one dated kit list from those years differs: filling in with Suffocation in New York City on 28 December 2013, he played a ddrum Reflux kit with Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks.',
 
     eras: [
       {
@@ -18216,7 +18216,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2011–2017',
         startYear: 2011,
         endYear: 2017,
-        description: 'Talley\'s 2011–2017 run with Six Feet Under, alongside session and touring work with Jungle Rot, carried the same Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator rig he had played since 2000 — renewed in this window on Jungle Rot\'s "Order Shall Prevail" (2015), adapting it to a more groove-oriented death metal context.',
+        description: 'Talley\'s 2011–2017 run with Six Feet Under, alongside session and touring work with Jungle Rot, carried the same Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator rig he had played since 2000 — renewed in this window on Jungle Rot\'s "Order Shall Prevail" (2015), adapting it to a more groove-oriented death metal context. The rows below carry no dated source; the one dated kit list from these years, for a Suffocation show on 28 December 2013, names different gear and has its own entry.',
         albums: ['Six Feet Under studio and touring material (2011–2017)', 'Jungle Rot\'s "Order Shall Prevail" (2015)'],
         tours: ['Six Feet Under touring dates 2011–2017', 'Jungle Rot session/touring dates'],
         image: null,
@@ -18269,8 +18269,76 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Six Feet Under (2011–2017), alongside session/touring work with Jungle Rot',
           'Renewed his Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator setup on Jungle Rot\'s "Order Shall Prevail" (2015)',
-          'Continuous Pearl/Sabian rig carried across Six Feet Under and Jungle Rot work',
-          'No brand changes across this stretch of his career',
+          'The one dated kit list inside this window — Suffocation in New York City, 28 December 2013 — names ddrum, Zildjian, Axis and Ahead gear instead; see the 2013 entry',
+        ],
+
+        videos: [],
+      },
+
+      {
+        id: 'kevin-talley-2013-suffocation-live',
+        era: 'Suffocation Fill-In: New York City Live Kit',
+        years: '2013',
+        startYear: 2013,
+        endYear: 2013,
+        description: 'On 28 December 2013 Kevin Talley played a Suffocation show in New York City behind a ddrum Reflux kit: 8", 10" and 12" rack toms, a 16" floor tom, 22" kicks and a 14"x6.5" cast steel snare. He listed Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks with grip wrap, with both mics and triggers on the kicks. The list comes from Sick Drummer Magazine, which on 8 January 2014 published footage Talley sent of the show under the heading "Kevin\'s gear in the video", written in his first person ("on my right", "on my left"). In the accompanying Q&A he said he was filling in: "The band, and Dave, want me to fill in for now and we aren\'t sure what the future holds." Nothing here matches the Pearl, Sabian, Pearl Eliminator and Vic Firth rows shown for the surrounding 2011–2017 era; the list covers this one show only, names no drumheads, snare brand or trigger module, and does not say whether the kit was his own.',
+        albums: [],
+        tours: ['Suffocation, New York City (28 December 2013)'],
+        evidence: [
+          { label: 'Sick Drummer Magazine · "Kevin\'s gear in the video" list for Suffocation, NYC, 28 December 2013 (published January 8, 2014)', url: 'https://sickdrummermagazine.com/news/latest-news/on-stage-views-with-suffocation-and-kevin-talley-hour-long-footage-122813-nyc-plus-interview-you-are-going-to-want-to-see-this/' },
+        ],
+        image: null,
+
+        gear: {
+          drums: {
+            item: 'ddrum Reflux — Suffocation, NYC, 28 December 2013',
+            details: '8", 10" and 12" rack toms, 16" floor tom, 22" kicks',
+            notes: 'Sizes as listed under "Kevin\'s gear in the video"; the list gives diameters only and no finish.',
+            change: null,
+          },
+          snare: {
+            item: '14"x6.5" cast steel snare (brand not stated) — 28 December 2013',
+            details: 'Listed as "Snare is a 14" x 6.5" cast steel"',
+            notes: 'The list names the shell and size but no maker; an SM57 was placed top and bottom.',
+            change: null,
+          },
+          cymbals: {
+            item: 'Zildjian — 28 December 2013',
+            details: 'Three 19" A Custom crashes, two pairs of 14" Mastersound hats (one on each side), 21" Mega Bell ride, two 12" mini China Trashes, 18" Oriental China Trash (right), 17" K Custom china (left)',
+            notes: 'Every cymbal on the list is Zildjian; positions are Talley\'s own ("on my right", "on my left").',
+            change: null,
+          },
+          hardware: {
+            item: 'Axis A longboard pedals — 28 December 2013',
+            details: 'Listed as "Axis A longboards"',
+            notes: 'No stands or other hardware are named in the list.',
+            change: null,
+          },
+          sticks: {
+            item: 'Ahead 5B with grip wrap — 28 December 2013',
+            details: 'Listed as "5B Ahead sticks with grip wrap"',
+            notes: 'Same stick brand and size as the 2006 Modern Drummer kit diagram on his profile.',
+            change: null,
+          },
+          heads: {
+            item: 'Not documented for this show',
+            details: 'No drumheads listed',
+            notes: 'The 2013 gear list does not name any heads.',
+            change: null,
+          },
+          electronics: {
+            item: 'Kick triggers alongside mics (brand and module not stated) — 28 December 2013',
+            details: 'Listed as "Mics and trigs on the kick"; "604 mics on the toms"; "SM57 top and bottom snare"',
+            notes: 'Triggers are listed on the kicks only, and no trigger brand or module is named.',
+            change: null,
+          },
+        },
+
+        keyChanges: [
+          'Filled in with Suffocation in New York City on 28 December 2013',
+          'Played a ddrum Reflux kit (8"/10"/12" racks, 16" floor, 22" kicks) with a 14"x6.5" cast steel snare',
+          'Listed an all-Zildjian cymbal setup, Axis A longboard pedals and Ahead 5B sticks with grip wrap',
+          'Ran mics and triggers together on the kicks; no heads, snare brand or trigger module are named',
         ],
 
         videos: [],

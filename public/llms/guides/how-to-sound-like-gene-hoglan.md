@@ -40,7 +40,7 @@ Gene uses **matched grip** with a powerful, arm-incorporated stroke. He emphasiz
 - **Musical Blast Beats (200+ BPM, Advanced):** Gene's blasts serve the music. They're placed strategically for maximum impact rather than as constant texture. Learn when NOT to blast — Gene's restraint is as important as his speed.
 - **Progressive Death Grooves (Variable, Intermediate-Advanced):** Gene's work with Death showcased intelligent groove within technical death metal — odd times, tempo changes, and dynamics. Study Death albums and learn the arrangements, not just the drum parts.
 
-**Key songs to study:** *Crystal Mountain* (Symbolic/Death, 1995) · *Overactive Imagination* (Individual Thought Patterns/Death, 1993) · *S.Y.L.* (City/SYL, 1997) · *The Preacher* (Dark Roots of Earth/Testament, 2012) · *Darkness Descends* (Dark Angel, 1986)
+**Key songs to study:** *Crystal Mountain* (Symbolic/Death, 1995) · *Overactive Imagination* (Individual Thought Patterns/Death, 1993) · *Darkness Descends* (Dark Angel, 1986)
 
 ## Gear Shopping List
 

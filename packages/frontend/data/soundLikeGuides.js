@@ -1616,8 +1616,6 @@ At 6'3" and over 250 pounds, Gene's physical presence translates to a massive dr
       keySongs: [
         { song: "Crystal Mountain", album: "Symbolic (Death)", year: 1995, why: "Progressive death metal perfection" },
         { song: "Overactive Imagination", album: "Individual Thought Patterns (Death)", year: 1993, why: "Precision at speed" },
-        { song: "S.Y.L.", album: "City (SYL)", year: 1997, why: "Extreme metal chaos with precision" },
-        { song: "The Preacher", album: "Dark Roots of Earth (Testament)", year: 2012, why: "Modern thrash mastery" },
         { song: "Darkness Descends", album: "Darkness Descends (Dark Angel)", year: 1986, why: "Early thrash defining work" }
       ]
     },
@@ -6313,10 +6311,8 @@ Understanding his style means abandoning the impulse toward complexity. Dee's dr
       ],
       keySongs: [
         { song: "Sacrifice", album: "Sacrifice", year: 1995, why: "Showcase of Dee's straight-ahead power groove at its most direct and driving" },
-        { song: "Just 'Cos You Got the Power", album: "Bastards", year: 1993, why: "Floor tom fill punctuation and ride-driven groove in a mid-tempo context" },
         { song: "Orgasmatron (Live)", album: "Everything Louder Than Everyone Else", year: 1999, why: "Live double bass propulsion at full Motörhead velocity — the locomotive groove at its most powerful" },
-        { song: "Killed by Death (Live)", album: "Various live recordings", year: 1995, why: "Dee's version of a Motörhead classic — compare to earlier versions for his distinct contribution" },
-        { song: "Rock 'n' Roll", album: "Snake Bite Love", year: 1998, why: "Mid-tempo rock authority — crash-kick accents and deliberate fill placement" }
+        { song: "Killed by Death (Live)", album: "Various live recordings", year: 1995, why: "Dee's version of a Motörhead classic — compare to earlier versions for his distinct contribution" }
       ]
     },
     gear: {
@@ -6487,7 +6483,7 @@ Understanding his style means abandoning the impulse toward complexity. Dee's dr
       },
       {
         question: "What are the best Motörhead songs to study Mikkey Dee's drumming?",
-        answer: "Start with tracks from Bastards (1993) and Sacrifice (1995) — these are his earliest Motörhead albums and showcase his style in its most direct form. 'Just 'Cos You Got the Power' and 'Sacrifice' demonstrate his ride-driven groove and floor tom fills. For his live approach, Everything Louder Than Everyone Else (1999) captures his full-power performance at Motörhead's classic velocity. Inferno (2004) and Motörizer (2008) show his later development with the band."
+        answer: "Start with tracks from Bastards (1993) and Sacrifice (1995) — these are his earliest Motörhead albums and showcase his style in its most direct form. The title track 'Sacrifice' demonstrates his straight-ahead power groove. For his live approach, Everything Louder Than Everyone Else (1999) captures his full-power performance at Motörhead's classic velocity. Inferno (2004) and Motörizer (2008) show his later development with the band."
       }
     ],
     related: {

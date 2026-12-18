@@ -405,8 +405,6 @@ Gene uses matched grip with a powerful, arm-incorporated stroke. His technique e
 
 - *Crystal Mountain* (Symbolic (Death), 1995) — Progressive death metal perfection
 - *Overactive Imagination* (Individual Thought Patterns (Death), 1993) — Precision at speed
-- *S.Y.L.* (City (SYL), 1997) — Extreme metal chaos with precision
-- *The Preacher* (Dark Roots of Earth (Testament), 2012) — Modern thrash mastery
 - *Darkness Descends* (Darkness Descends (Dark Angel), 1986) — Early thrash defining work
 
 ### Gear Setup
@@ -1347,10 +1345,8 @@ Dee plays matched grip with a physical, arm-led technique that generates signifi
 ### Key Songs to Study
 
 - *Sacrifice* (Sacrifice, 1995) — Showcase of Dee's straight-ahead power groove at its most direct and driving
-- *Just 'Cos You Got the Power* (Bastards, 1993) — Floor tom fill punctuation and ride-driven groove in a mid-tempo context
 - *Orgasmatron (Live)* (Everything Louder Than Everyone Else, 1999) — Live double bass propulsion at full Motörhead velocity — the locomotive groove at its most powerful
 - *Killed by Death (Live)* (Various live recordings, 1995) — Dee's version of a Motörhead classic — compare to earlier versions for his distinct contribution
-- *Rock 'n' Roll* (Snake Bite Love, 1998) — Mid-tempo rock authority — crash-kick accents and deliberate fill placement
 
 ### Gear Setup
 
@@ -1374,7 +1370,7 @@ A: Dee's signature is powerful straight-ahead rock timing combined with floor to
 A: Philthy Animal Taylor (Motörhead's original drummer) played with a looser, more chaotic feel that matched the early Motörhead's raw energy. Mikkey Dee brought greater technical precision, more deliberate fill placement, and a more powerful baseline volume to the role. Where Taylor's playing had a loose, almost ramshackle urgency, Dee's playing has controlled authority — the same aggression, but more precisely channeled. Both approaches serve the music but represent different interpretations of the Motörhead drummer role.
 
 **Q: What are the best Motörhead songs to study Mikkey Dee's drumming?**
-A: Start with tracks from Bastards (1993) and Sacrifice (1995) — these are his earliest Motörhead albums and showcase his style in its most direct form. 'Just 'Cos You Got the Power' and 'Sacrifice' demonstrate his ride-driven groove and floor tom fills. For his live approach, Everything Louder Than Everyone Else (1999) captures his full-power performance at Motörhead's classic velocity. Inferno (2004) and Motörizer (2008) show his later development with the band.
+A: Start with tracks from Bastards (1993) and Sacrifice (1995) — these are his earliest Motörhead albums and showcase his style in its most direct form. The title track 'Sacrifice' demonstrates his straight-ahead power groove. For his live approach, Everything Louder Than Everyone Else (1999) captures his full-power performance at Motörhead's classic velocity. Inferno (2004) and Motörizer (2008) show his later development with the band.
 
 ---
 

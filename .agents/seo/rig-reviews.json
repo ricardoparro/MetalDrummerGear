@@ -35,5 +35,10 @@
     "date": "2026-12-17",
     "slot": "late",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11793"
+  },
+  "matt-heafy": {
+    "date": "2026-12-18",
+    "slot": "early",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11818"
   }
 }

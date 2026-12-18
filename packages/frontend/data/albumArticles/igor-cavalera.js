@@ -597,18 +597,18 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "F_6IjeprfEs",
-        "title": "Roots Bloody Roots - Live",
-        "description": "Classic Sepultura performance showcasing tribal drumming"
+        "title": "Roots Bloody Roots - Official Video",
+        "description": "Official video for the Roots single"
       },
       {
         "youtubeId": "NiwqRSCWw2g",
-        "title": "Refuse/Resist - Live",
-        "description": "Chaos A.D. era groove and power"
+        "title": "Ratamahatta - Official Video",
+        "description": "Official video for the Roots single"
       },
       {
         "youtubeId": "6ODNxy3YOPU",
-        "title": "Arise - Live",
-        "description": "Pure thrash metal excellence"
+        "title": "Refuse/Resist - Official Video",
+        "description": "Official video for the Chaos A.D. single"
       }
     ],
     "quotes": [
@@ -1983,11 +1983,6 @@ export const articles = {
         "youtubeId": "Q_WHGV5bejk",
         "title": "Territory - Official Video",
         "description": "Classic video showing Sepultura's 1993 era"
-      },
-      {
-        "youtubeId": "NiwqRSCWw2g",
-        "title": "Slave New World - Official Video",
-        "description": "Political imagery meets heavy music"
       }
     ],
     "relatedAlbums": [

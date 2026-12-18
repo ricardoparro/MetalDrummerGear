@@ -49,5 +49,10 @@
     "date": "2026-12-18",
     "slot": "early",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11817"
+  },
+  "kevin-talley": {
+    "date": "2026-12-18",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11830"
   }
 }

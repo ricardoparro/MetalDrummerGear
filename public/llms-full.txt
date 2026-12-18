@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-17
+# Last Updated: 2026-12-18
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -4550,7 +4550,6 @@ A: Raymond Herrera used ddrum and Roland electronic triggers throughout his kit,
 - [Wikipedia: Raymond Herrera](https://en.wikipedia.org/wiki/Raymond_Herrera)
 
 ### Featured Videos
-- Zero Signal - Drum Performance (2018): https://youtube.com/watch?v=3OwfqJNoRNU
 - Transgression - Foot Cam (2006): https://youtube.com/watch?v=AyXejgiu78M
 - G4 TV Drum Off (2007): https://youtube.com/watch?v=EPlTV5XoG48
 
@@ -6571,7 +6570,6 @@ A: Ryan Van Poederooyen was Devin Townsend's primary drummer from 2002 to 2018, 
 ### Featured Videos
 - Regulator - Barcelona Drum Cam (2017): https://youtube.com/watch?v=M2wHrzRkq5U
 - Higher - Dallas Drum Cam (2016): https://youtube.com/watch?v=S7auRW4YsLc
-- Failure - Drum Breakdown (2020): https://youtube.com/watch?v=vyYq8_m6x2k
 
 ---
 
@@ -8341,9 +8339,6 @@ A: Paul Mazurkiewicz has appeared on every Cannibal Corpse album since the band'
 - [Modern Drummer Magazine](https://www.moderndrummer.com)
 - [Wikipedia: Paul Mazurkiewicz](https://en.wikipedia.org/wiki/Paul_Mazurkiewicz)
 
-### Featured Videos
-- Cannibal Corpse - Hammer Smashed Face (Drum Cam) (2018): https://youtube.com/watch?v=InGtiEXQyF0
-
 ---
 
 ---
@@ -9273,9 +9268,6 @@ A: Daray uses trigger-assisted drums live to maintain consistency at the extreme
 - [Dimmu Borgir Official](https://www.dimmu-borgir.com)
 - [Paiste Cymbals](https://www.paiste.com)
 - [Wikipedia: Daray](https://en.wikipedia.org/wiki/Dariusz_Brzozowski)
-
-### Featured Videos
-- Dimmu Borgir - Progenies of the Great Apocalypse (Drum Cam) (2018): https://youtube.com/watch?v=joYKnDbwUoI
 
 ---
 
@@ -24080,4 +24072,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-17
+# Generated: 2026-12-18

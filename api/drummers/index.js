@@ -1823,7 +1823,6 @@ const drummers = [
       { name: 'Attack Drumheads', url: 'https://www.universalpercussion.com' }
     ],
     videos: [
-      { title: 'Zero Signal - Drum Performance', youtubeId: '3OwfqJNoRNU', year: 2018 },
       { title: 'Transgression - Foot Cam', youtubeId: 'AyXejgiu78M', year: 2006 },
       { title: 'G4 TV Drum Off', youtubeId: 'EPlTV5XoG48', year: 2007 }
     ]
@@ -2415,8 +2414,7 @@ const drummers = [
     ],
     videos: [
       { title: 'Regulator - Barcelona Drum Cam', youtubeId: 'M2wHrzRkq5U', year: 2017 },
-      { title: 'Higher - Dallas Drum Cam', youtubeId: 'S7auRW4YsLc', year: 2016 },
-      { title: 'Failure - Drum Breakdown', youtubeId: 'vyYq8_m6x2k', year: 2020 }
+      { title: 'Higher - Dallas Drum Cam', youtubeId: 'S7auRW4YsLc', year: 2016 }
     ],
     quotes: [
       { text: "Working with Devin is never boring. Every album is a completely different challenge.", source: "Modern Drummer Magazine", year: 2015 },
@@ -2950,9 +2948,7 @@ const drummers = [
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf' },
       { name: 'Czarcie Kopyto Pedals', url: 'https://www.czarciekopyto.com/artist/paul-mazurkiewicz/' }
     ],
-    videos: [
-      { title: 'Cannibal Corpse - Hammer Smashed Face (Drum Cam)', youtubeId: 'InGtiEXQyF0', year: 2018 }
-    ]
+    videos: []
   },
   {
     id: 52,
@@ -3193,9 +3189,7 @@ const drummers = [
       { name: 'Paiste Cymbals', url: 'https://www.paiste.com' },
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
     ],
-    videos: [
-      { title: 'Dimmu Borgir - Progenies of the Great Apocalypse (Drum Cam)', youtubeId: 'joYKnDbwUoI', year: 2018 }
-    ]
+    videos: []
   },
   {
     id: 58,

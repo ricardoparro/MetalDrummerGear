@@ -6,7 +6,7 @@ country: "Canada"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/ryan-van-poederooyen"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-18"
 ---
 
 # Ryan Van Poederooyen — Drum Kit & Gear Setup
@@ -109,7 +109,6 @@ Ryan Van Poederooyen's drumming style is characterized by power, precision, and 
 
 - Regulator - Barcelona Drum Cam (2017)
 - Higher - Dallas Drum Cam (2016)
-- Failure - Drum Breakdown (2020)
 
 ## Frequently Asked Questions
 
@@ -235,4 +234,4 @@ Dated brand-endorsement timeline: [Ryan Van Poederooyen's endorsement history](h
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

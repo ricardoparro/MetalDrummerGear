@@ -16178,11 +16178,6 @@ This guide breaks down exactly how to capture Van Poederooyen's playing — from
         title: "Devin Townsend Project - Higher (Dallas Drum Cam)",
         url: "https://www.youtube.com/watch?v=S7auRW4YsLc",
         description: "A close look at Van Poederooyen's technique and dynamic control on Higher"
-      },
-      {
-        title: "Ryan Van Poederooyen - Failure Drum Breakdown",
-        url: "https://www.youtube.com/watch?v=vyYq8_m6x2k",
-        description: "Van Poederooyen breaks down his own playing, illustrating the versatility behind his style"
       }
     ],
     budgetSetups: {

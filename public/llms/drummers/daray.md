@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/daray"
 source: "https://metalforge.io"
-last_updated: "2026-12-01"
+last_updated: "2026-12-18"
 ---
 
 # Daray — Drum Kit & Gear Setup
@@ -105,10 +105,6 @@ Daray's drumming style combines the extreme speed and brutality of death metal w
 - [Pearl Drums](https://pearldrum.com)
 - [Paiste Cymbals](https://www.paiste.com)
 - [Vic Firth Sticks](https://vicfirth.zildjian.com)
-
-## Notable Performances
-
-- Dimmu Borgir - Progenies of the Great Apocalypse (Drum Cam) (2018)
 
 ## Frequently Asked Questions
 
@@ -226,4 +222,4 @@ Dated brand-endorsement timeline: [Daray's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

@@ -2617,10 +2617,9 @@ His 2017 Vic Firth Matt Greiner Signature stick cemented his status among the ge
       ],
       keySongs: [
         { song: "Meddler", album: "Constellations", year: 2009, why: "Showcases dynamics from delicate to destructive within a single song" },
-        { song: "White Washed", album: "Leveler", year: 2011, why: "Jazz-influenced hi-hat work in a metalcore context" },
-        { song: "Carve a Name", album: "Rescue & Restore", year: 2013, why: "Intricate kick patterns locking with heavy guitar riffs" },
-        { song: "Provision", album: "Leveler", year: 2011, why: "Greiner's restraint and musicality at their most evident" },
-        { song: "King of Sorrow", album: "Constellations", year: 2009, why: "Hard-hitting pocket with explosive fills" }
+        { song: "White Washed", album: "Constellations", year: 2009, why: "Jazz-influenced hi-hat work in a metalcore context" },
+        { song: "Provision", album: "Rescue & Restore", year: 2013, why: "Greiner's restraint and musicality at their most evident" },
+        { song: "King of Sorrow", album: "Phantom Anthem", year: 2017, why: "Hard-hitting pocket with explosive fills" }
       ]
     },
     gear: {

@@ -173,7 +173,7 @@ export const licks = {
       "youtubeId": "xnKhsTXoKCI",
       "startTime": 20,
       "endTime": 80,
-      "title": "Master of Puppets - Live",
+      "title": "Master of Puppets (lyric video)",
       "description": "The thrash anthem that never gets old"
     },
     "gearUsed": [

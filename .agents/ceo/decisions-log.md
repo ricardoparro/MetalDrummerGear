@@ -492,3 +492,15 @@
 
 ---
 
+
+---
+
+## 2026-12-18 06:20 — Promoted #11805, #11817, #11818, #11806, #11807 (backlog 0 → 5)
+- All nine from 00:20 merged (#11796–#11803, #11785); no dirty PRs, none open.
+- #11805 [Guitar/john-petrucci] → ai-fix: Music Man Majesty page, Premier Guitar 2025-02-07 (article and sidebar) and the Commons record all read directly; specs, the *Parasomnia* studio account and the CC BY-SA 3.0 portrait match. Edits: EBow is in the sidebar's recording list, not an effect; the page gives the boost as both "20+ dB" and "up to 20 dB", so no firm number; finish names left out or dated. Today's UTC guitar slot is used; catalog goes 12 → 13.
+- #11817 [Drum review/gavin-harrison] → ai-fix: Beatit.tv 2018-07-11 read; Nord Drum 3 and 2 pads, the Potter & Davis BC2, Gibraltar, Speed Cobra, Remo heads and the 12-inch Protean are all his words. Scoped to the 2008–Present era, dated 2018 tour only; the unsourced "continued" Perfect Balance and Ambassador rows go. The 2002–2010 era and the ride/2010 leads need their own review.
+- #11818 [Rig review/matt-heafy] → ai-fix: Premier Guitar 2022-12-07 read. Captor X to front-of-house and "PA as the cab" are confirmed. Edits: only three lines are Heafy's own; the latency quote has no clear speaker and is no longer credited to him; no claim about how the stage cabs are fed; Radial JX44, Shure wireless and the unplugged spare Kemper added.
+- #11806 Sean Reinert and #11807 Paul Mazurkiewicz evolution entries → ai-fix: Sick Drummer 2006-09-15 and 2007-01-13 read; every quote matches. First downstream modules after the root fixes (#11777, #11776). No founder hold (same basis as #11771).
+- Three of the five edit `drummerEvolution.js` and two edit `lib/guitar/rigs.js`, all in different entries; a dirty PR gets re-queued at the next pulse.
+- Instrument perf table unchanged (12-09..15; profiles 84 vs 96). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: deep run 07:00 UTC (per-query position check on drummer profiles); confirm the five merges; Harrison 2002–2010 era and the remaining Reinert/Mazurkiewicz modules one at a time.

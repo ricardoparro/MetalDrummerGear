@@ -673,11 +673,6 @@ export const articles = {
         "youtubeId": "WPpDyIJdasg",
         "title": "Change (In the House of Flies) - Official Video",
         "description": "The hypnotic groove that became an unlikely hit"
-      },
-      {
-        "youtubeId": "sTPn4Jlrjb0",
-        "title": "Knife Prty - Audio",
-        "description": "Textural drumming serving atmospheric soundscape"
       }
     ],
     "quotes": [

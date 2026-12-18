@@ -253,11 +253,6 @@ export const articles = {
         "youtubeId": "AkFqg5wAuFk",
         "title": "Walk - Official Video",
         "description": "The iconic groove captured on video"
-      },
-      {
-        "youtubeId": "7m7njvwB-Ks",
-        "title": "Mouth for War - Live",
-        "description": "Live performance showing Vinnie's power"
       }
     ],
     "relatedAlbums": [
@@ -895,8 +890,8 @@ export const articles = {
       },
       {
         "youtubeId": "i97OkCXwotE",
-        "title": "Vinnie Paul Drum Cam Compilation",
-        "description": "Various footage of Vinnie's legendary playing"
+        "title": "Cowboys From Hell - Official Music Video",
+        "description": "Official video for the title track"
       }
     ],
     "relatedAlbums": [

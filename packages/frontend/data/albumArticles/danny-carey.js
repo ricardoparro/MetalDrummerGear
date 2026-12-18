@@ -686,11 +686,6 @@ export const articles = {
         "youtubeId": "q7DfQMPmJRI",
         "title": "Fear Inoculum - Live 2019",
         "description": "Full song performance from the Fear Inoculum tour"
-      },
-      {
-        "youtubeId": "Y7JG63IuaWs",
-        "title": "Invincible - Live Performance",
-        "description": "Extended live version showing full kit utilization"
       }
     ],
     "relatedAlbums": [
@@ -1044,8 +1039,8 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "Y7JG63IuaWs",
-        "title": "The Grudge - Live",
-        "description": "Extended live performance"
+        "title": "Lateralus - Official Audio",
+        "description": "Official audio of the title track"
       }
     ],
     "relatedAlbums": [

@@ -7,7 +7,7 @@
 
 ## Overview
 
-Flo Mounier's blast beats on "Who Was Called?" — Cryptopsy's closing track on the 1996 death metal landmark "None So Vile" — became a canonical benchmark: a moment that demonstrated where the technical ceiling of death metal drumming sat. The song opens with unrelenting blasts in the 280+ BPM range and doesn't apologize. In death metal circles, playing through "Who Was Called?" correctly has long been a rite of passage. As Cryptopsy's only constant member since joining in 1992, Mounier has been the technical engine behind every phase of the band's evolution — from the raw brutality of "Blasphemy Made Flesh" through the chaotic avant-garde of "Lord Worm" era material to the progressive complexity of later work. His drumming on "None So Vile" and "Whisper Supremacy" is some of the most technically demanding music ever committed to tape. What distinguishes Mounier from many extreme metal drummers is his micro-dynamic control within blast sections — he rarely blasts at a single static volume.
+Flo Mounier's blast beats on Cryptopsy's 1996 death metal landmark "None So Vile" are the usual starting point for anyone studying his playing. As Cryptopsy's only constant member since joining in 1992, Mounier has been the technical engine behind every phase of the band's evolution — from the raw brutality of "Blasphemy Made Flesh" through the chaotic avant-garde of "Lord Worm" era material to the progressive complexity of later work. His drumming on "None So Vile" and "Whisper Supremacy" is some of the most technically demanding music ever committed to tape. What distinguishes Mounier from many extreme metal drummers is his micro-dynamic control within blast sections — he rarely blasts at a single static volume.
 
 ## Kit Setup
 
@@ -40,7 +40,7 @@ Flo uses **matched grip** with a wrist-dominant technique for sustained blast wo
 - **Chaotic Fill Architecture (Variable, Expert):** Rapid fills that are structured around song rhythmic anchors — tom runs that end on the downbeat of the next section. Transcribe fills from recordings before improvising. The chaos has structure.
 - **Dynamic Blast Variation (280+ BPM, Advanced):** Blast beats at multiple dynamic levels within a single song — open a passage at fff and gradually pull back. Tempo stays constant; only volume changes.
 
-**Key songs to study:** *Who Was Called?* (None So Vile, 1996) · *Slit Your Guts* (None So Vile, 1996) · *Cold Hate, Warm Blood* (Whisper Supremacy, 1998) · *Emaciate* (Whisper Supremacy, 1998) · *The Pestilence That Walketh in Darkness* (None So Vile, 1996)
+**Key songs to study:** *Slit Your Guts* (None So Vile, 1996) · *Cold Hate, Warm Blood* (Whisper Supremacy, 1998) · *Emaciate* (Whisper Supremacy, 1998) · *The Pestilence That Walketh in Darkness* (Once Was Not, 2005)
 
 ## Gear Shopping List
 
@@ -64,9 +64,6 @@ Flo uses **matched grip** with a wrist-dominant technique for sustained blast wo
 **Common mistakes:** Adding speed before achieving endurance at lower tempos (tempo jumps too fast kill long-term progress); gripping sticks tightly for power (loose grip gives both power and endurance); treating fills as separate from blasts (learn the full song form); neglecting the kick drum (blast endurance lives as much in the feet as the hands).
 
 ## FAQ
-
-**Q: What is 'Who Was Called?' and why is it significant?**  
-A: "Who Was Called?" is the closing track on Cryptopsy's 1996 album "None So Vile." It features sustained blast beats in the 280+ BPM range with technical complexity that set a new ceiling for the genre. In death metal circles, playing it correctly is a recognized achievement and a canonical benchmark.
 
 **Q: How fast does Flo Mounier play?**  
 A: Flo Mounier is widely regarded as one of the fastest and most technically proficient drummers in extreme metal, sustaining blast beats in the 280+ BPM range during Cryptopsy performances. Unlike some speed records, these tempos are maintained across full-length songs in live performance.

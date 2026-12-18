@@ -42,7 +42,7 @@ Koller plays **matched grip** with heavy, direct strokes. His blast beats run co
 - **Odd-Time Groove Locking (120–180 BPM, Advanced):** Koller locks precisely to BTBAM's riffs regardless of meter — learn the guitar riff first, then build the groove around its natural accent points.
 - **Hardcore Chug Stomp (100–140 BPM, Intermediate):** Driving kick-snare patterns mirroring palm-muted chugs exactly. Keep the snare backbeat heavy and slightly behind the beat for maximum pit weight.
 
-**Key songs to study:** *Concubine* (Jane Doe, 2001) · *Jane Doe* (Jane Doe, 2001) · *Axe to Fall* (Axe to Fall, 2009) · *Dark Horse* (All We Love We Leave Behind, 2012) · *Cruel Bloom* (The Dusk in Us, 2017)
+**Key songs to study:** *Concubine* (Jane Doe, 2001) · *Jane Doe* (Jane Doe, 2001) · *Axe to Fall* (Axe to Fall, 2009) · *Dark Horse* (All We Love We Leave Behind, 2012) · *Cruel Bloom* (Axe to Fall, 2009)
 
 ## Gear Shopping List
 

@@ -40,7 +40,7 @@ George uses **matched grip** with a highly refined wrist technique. His approach
 - **Single-Stroke Blast (180–260 BPM, Expert):** Alternating single-stroke blast — right snare, left kick, left snare, right kick. More sustainable than hand-to-hand at extreme tempos. Start at 160 BPM; speed follows consistency.
 - **Dynamic Death Metal Groove (140–180 BPM, Intermediate-Advanced):** Shifting from full blast to heavy mid-tempo groove. Practice the transition specifically: 8 bars of groove, 4 bars of blast, back to groove. The groove should settle immediately.
 
-**Key songs to study:** *Annihilation of the Wicked* (Annihilation of the Wicked, 2005) · *Cast Down the Heretic* (Ithyphallic, 2007) · *What Should Not Be Unearthed* (What Should Not Be Unearthed, 2015) · *Lashed to the Slave Stick* (Annihilation of the Wicked, 2005) · *Kafir!* (Those Whom the Gods Detest, 2009)
+**Key songs to study:** *Annihilation of the Wicked* (Annihilation of the Wicked, 2005) · *Cast Down the Heretic* (Annihilation of the Wicked, 2005) · *What Should Not Be Unearthed* (What Should Not Be Unearthed, 2015) · *Lashed to the Slave Stick* (Annihilation of the Wicked, 2005) · *Kafir!* (Those Whom the Gods Detest, 2009)
 
 ## Gear Shopping List
 

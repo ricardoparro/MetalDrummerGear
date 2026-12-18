@@ -42,7 +42,7 @@ Lopez's technique is built around seamless transitions between extreme metal bru
 - **Odd-Meter Groove Integration (100–160 BPM, Advanced):** Weaves unusual time signatures directly into death metal riffs without the seams showing. Take a riff in 7/8 and loop it slowly, focusing on where kick and snare align with the guitar's phrasing.
 - **Ghost-Note Density Groove (90–130 BPM, Advanced):** Layers dense jazz-style ghost notes underneath a heavy backbeat for a breathing, pocket-driven feel. Add quiet ghost notes on the 16th-note subdivisions between snare hits at roughly ten percent volume.
 
-**Key songs to study:** *Bleak* (Still Life, 1999) · *The Drapery Falls* (Blackwater Park, 2001) · *Wreath* (Deliverance, 2002) · *Ghost of Perdition* (Ghost Reveries, 2005)
+**Key songs to study:** *Bleak* (Blackwater Park, 2001) · *The Drapery Falls* (Blackwater Park, 2001) · *Wreath* (Deliverance, 2002) · *Ghost of Perdition* (Ghost Reveries, 2005)
 
 ## Gear Shopping List
 

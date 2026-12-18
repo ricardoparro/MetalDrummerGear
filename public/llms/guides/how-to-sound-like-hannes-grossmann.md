@@ -45,7 +45,7 @@ Grossmann uses **open-handed matched grip** as his primary technique — left ha
 - **Technical Blast with Ghost Notes (185–220 BPM, Advanced):** Blast beats with ghost notes (very quiet strokes at ~10% volume) between primary blast strokes, borrowed from jazz drumming practice. These add rhythmic depth and density without adding volume. Practice ghost notes at 10% volume only — if they're louder than 20% of the primary stroke, they collapse the dynamic architecture.
 - **Odd-Meter Groove Navigation (Variable, Advanced):** Fluent in 7/8, 5/8, 11/8, and mixed meters. Grossmann doesn't count odd meters consciously during performance — he internalizes phrase lengths and feels where cycles resolve. This gives his odd-meter playing natural, musical quality. Learn Obscura songs phrase by phrase rather than bar by bar.
 
-**Key songs to study:** *Anticosmic Overload* (Cosmogenesis, 2009) · *Orbital Elements* (Omnivium, 2011) · *Stabwound* (Epitaph/Necrophagist, 2004) · *Euclidean Elements* (Omnivium, 2011) · *The Mellow Hardy Galoot* (Alkaloid, 2022)
+**Key songs to study:** *Anticosmic Overload* (Cosmogenesis, 2009) · *Orbital Elements* (Cosmogenesis, 2009) · *Stabwound* (Epitaph/Necrophagist, 2004) · *Euclidean Elements* (Omnivium, 2011) · *The Mellow Hardy Galoot* (Alkaloid, 2022)
 
 ## Gear Shopping List
 

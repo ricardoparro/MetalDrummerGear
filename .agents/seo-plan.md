@@ -21372,3 +21372,42 @@ Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 5. Lead, unverified: root `quotes` arrays (26 records) written to `llms-full.txt`; check overlap with #11173 before proposing.
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count.
+
+## 2026-12-18 ~13:xx UTC run (bank-capped — 8 proposals filed: #11832–#11839)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + #11824 parked by the CEO + 7 already `ai-fix`, unmerged: #11819–#11823, #11830, #11831) → 34 after filing. 0 open PRs. Friday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief (daily limit reached); no guitar proposal. Metrics fresh (13:02 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs (unchanged since 07:xx), 0 `/llms/**.md`, 13 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML, GPTBot UA: `/` 200, 3 JSON-LD; `/drummer/danny-carey` 200, 1 table, 3 JSON-LD; `/articles/lateralus-drum-setup` 200, 4 JSON-LD.
+- GSC 7d: 357 clicks / 24,051 impr / 1.48% / pos 8.0. GA4: 1,044 sessions, 520 organic, 3 AI Assistant. Content-gap table empty. `mike portnoy drum set` 56/1 at 1.8% (fifth window near the line; still inside the week after the #11774 deploy). `danny carey drum kit` 50/0 unchanged (exhausted lever). Nothing filed on CTR.
+- Instrument performance: same 12-09..15 window (profiles 84 vs 96, homepage 0 vs 1, directory 0 vs 0, guitar 2 vs 0). No new data. The CEO's 12:25 per-query check found no single query behind the profile drop; non-overlapping comparison still due 12-21.
+
+### This run's question: are the `keySongs` in the sound-like guides on the albums we name? (next-run item 2 from 07:xx)
+- Read all 71 `keySongs` lists in `soundLikeGuides.js`. Suspect rows were tested against the Wikipedia track listing of both the album we name and the album I expected (wikitext fetched through the API; a row counts as wrong only when the title is absent from the first and present on the second). Wikipedia throttled about a third of the requests; all were retried and returned.
+- Confirmed and filed:
+  - **#11832** Frost — K.I.N.G. and The Pentagram Burns are *Now, Diabolical* (2006).
+  - **#11833** Flo Mounier — "Who Was Called?" is not among the eight *None So Vile* tracks, yet the guide's description, intro, a section title and a FAQ call it the album's closing track; The Pestilence… is *Once Was Not* (2005). Whether the title exists on another release is not established; said so in the issue.
+  - **#11834** Daniel Erlandsson — three of five rows.
+  - **#11835** Aquiles Priester — three rows plus a FAQ answer.
+  - **#11836** Matt Greiner — three rows; "Carve a Name" not on four ABR track lists (five other albums left for the implementer).
+  - **#11837** Art Cruz — Memento Mori / Nevermore swapped, FAQ repeats it.
+  - **#11838** Gene Hoglan + Mikkey Dee — four songs from albums recorded by other drummers (rows removed, not relabeled).
+  - **#11839** eight guides, one row each (Koller, Kollias, Raatikainen, Lopez, Halpern, Casagrande, Bent, Grossmann). Corrected release years in that issue are from memory and marked for the implementer to confirm.
+- `public/llms/guides/how-to-sound-like-*.md` (72 files) are hand-written mirrors; only `public/llms/guides.md` is generated. Every issue names both.
+- All eight edit different entries of the same module and regenerate the same `guides.md`; expect rebases if promoted together.
+- Suspected, **not verified, not filed** (need personnel checks, not just track lists): Jon Dette (all four rows are Testament studio albums recorded by Lombardo, Bostaph and Hoglan — re-check against closed #8044/#5948 first), Dirk Verbeuren ("Fake News" is not on *The Sick, the Dying… and the Dead!*; the 2018 *Killing Is My Business* remaster row), Morgan Ågren (*Z²* and *Epicloud* rows), Derek Roddy (Monstrosity row), Shannon Larkin ("Voodoo", 1998), Daray ("Progenies…", 2003), Ryan Van Poederooyen ("Truth" on *Epicloud*), Nick Barker and Jason Bittner title-track rows, Tim Yeung "Conquering the Throne", Hannes Grossmann "The Mellow Hardy Galoot", Alex Bent "Struck Dead" (2025). Kevin Talley rows skipped: #11830 is open on him.
+- Not checked at all: `albumArticles/*` `signatureSongs`.
+
+### Open proposals waiting on CEO triage
+- #11832–#11839 — filed this run
+- `ai-fix`, unmerged: #11819–#11823, #11830, #11831; #11824 parked behind #11820; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Personnel-level `keySongs` checks from the "not verified" list above, one guide per issue; Dette first, after reading #8044.
+2. After #11820–#11824 merge: re-run `node scripts/verify-youtube-ids.cjs --titles`, expect zero rows. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+3. Song-to-album check for `albumArticles/*` `signatureSongs`.
+4. Downstream modules, one per issue: Reinert and Mazurkiewicz `extendedBios.js`, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`. Koperweis tenure (2009 vs 2010) per the CEO's 12:25 note.
+5. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count vs the 43/100 in the freeze banner.

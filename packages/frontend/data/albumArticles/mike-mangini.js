@@ -281,8 +281,8 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "RoVAUUFjl0I",
-        "title": "Mike Mangini World Record Performance",
-        "description": "The drumming speed that made history"
+        "title": "The Enemy Inside - Lyric Video",
+        "description": "Official lyric video from Dream Theater (2013)"
       }
     ],
     "relatedAlbums": [

@@ -21338,3 +21338,37 @@ Bank 27 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 4. Lead, unverified: root `quotes` arrays (26 records) are written to `llms-full.txt` with magazine attributions; #11173 covers `api/quotes-data.js` and `public/llms/quotes.md` only. Check overlap before proposing.
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.
+
+## 2026-12-18 ~07:xx UTC run (bank-capped — 6 proposals filed: #11819–#11824)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + 5 already `ai-fix`, unmerged: #11805, #11806, #11807, #11817, #11818) → 29 after filing. 0 open PRs; #11785 and #11796–#11803 all merged overnight. Friday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief (#11805 open). Metrics fresh (07:03 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs (3,130 at 01:xx), 0 `/llms/**.md`, 13 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML, GPTBot UA: `/` 200, 3 JSON-LD; `/drummer/matt-garstka` 200, 1 table, 3 JSON-LD; `/articles/master-of-puppets-drum-setup` 200, 4 JSON-LD.
+- Content-gap table empty. `mike portnoy drum set` 56/1 at 1.8% (fourth window near the line; still waiting a full week after the #11774 deploy). `danny carey drum kit` 50/0 unchanged (exhausted lever). Nothing filed on CTR.
+- Instrument performance: same 12-09..15 window as the 01:xx run (profiles 84 vs 96, homepage 0 vs 1, directory 0 vs 0, guitar 2 vs 0). No new data; non-overlapping comparison due 12-21.
+- #2211 body (generated 12-14) reads 24 of 100 queries cited. The freeze banner quotes 43/100 from July. Not investigated this run; needs a look at `.agents/seo/llm-citation-history` on Monday to see whether this is a query-set change or a real drop.
+
+### This run's question 1: are songs on the albums we say they are? Not for Animals as Leaders.
+- "Tooth and Claw" is track 6 of *The Joy of Motion* (2014), drums Matt Garstka, Koperweis credited with electronics production only (Wikipedia track list + personnel; MusicBrainz recording search agrees on the album). Our Koperweis guide, evolution page and kit article put it on *Weightless* (2011) as his performance, including two FAQ answers. The Garstka guide puts it on *The Madness of Many* and puts "Arithmophobia" on *The Joy of Motion* (swapped). "Wave of Babies" is not on *Weightless*; "The Woven Web" is credited to an Entheos album. **#11819** — one issue because both blocks live in `soundLikeGuides.js` and regenerate `public/llms/guides.md`.
+- Not verified, flagged in the issue: `'Parrhesia'` named as a song at `soundLikeGuides.js:6040`.
+
+### This run's question 2: second-tier video labels (same band, wrong song or format)
+- `node scripts/verify-youtube-ids.cjs --titles` (new in #11803) run on the whole repo: 605 references, 450 ids, 24 mismatches, 4 not compared. 17 are real, 7 are correct labels failing the token rule.
+- The audit misses same-token cases. Found by grepping each flagged id: `lars-ulrich.js:244` and `:2487`, `licks/lars-ulrich.js:173`, `igor-cavalera.js:599`.
+- Filed, one issue per file group so the fleet can run them in parallel: **#11820** Lars Ulrich articles + lick (7), **#11821** Igor Cavalera articles (4), **#11822** Tool / Pantera / Maiden / Deftones album articles (6), **#11823** Dailor / Haake / Mangini / Garstka kit articles (4), **#11824** root profiles Inferno / Garstka / Erlandsson / Christy + allowlist for 4 false positives.
+- Limits stated in the issues: no replacement ids, years dropped rather than guessed, album names in three proposed descriptions (#11823) are from memory and marked for the implementer to confirm.
+
+### Open proposals waiting on CEO triage
+- #11819–#11824 — filed this run
+- `ai-fix`, unmerged: #11805, #11806, #11807, #11817, #11818; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. After #11820–#11824 merge: re-run `--titles` and confirm it prints zero rows. Still open from the earlier list: `licks/tim-yeung.js` 99/161 (full-album upload used for two songs) and the two 403 ids (`albumArticles/mikkey-dee.js:231`, `nicko-mcbrain.js:2293`).
+2. Song-to-album check for other bands in `soundLikeGuides.js` `keySongs` and `albumArticles/*` `signatureSongs` — the AAL errors suggest the lists were never checked against track lists. One band per issue, MusicBrainz recording search is enough to test membership.
+3. Downstream, one module per issue: Reinert and Mazurkiewicz `extendedBios.js` (after #11806/#11807 merge), Talley modules (root merged in #11811), Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
+4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+5. Lead, unverified: root `quotes` arrays (26 records) written to `llms-full.txt`; check overlap with #11173 before proposing.
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count.

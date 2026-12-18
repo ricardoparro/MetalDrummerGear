@@ -2,15 +2,15 @@
 name: "Sean Reinert"
 band: "Death / Cynic"
 page_type: "gear_evolution"
-profile_url: "https://metalforge.io/drummers/sean-reinert"
+profile_url: "https://metalforge.io/drummer/sean-reinert"
 evolution_url: "https://metalforge.io/drummers/sean-reinert/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-11-04"
+last_updated: "2026-12-18"
 ---
 
 # Sean Reinert Drum Kit Evolution — Complete Timeline
 
-Sean Reinert (1971–2020) was one of the most innovative drummers in extreme metal history. A jazz-trained polyrhythmic visionary, he brought unprecedented subtlety, dynamic range, and compositional sophistication to death metal across two landmark albums in a three-year peak: Death's *Human* (1991) and Cynic's *Focus* (1993). His gear was consistent — Tama Artstar II throughout — but each recording showed progressive refinement. This timeline documents his equipment era by era.
+Sean Reinert (1971–2020) played Sabian cymbals from 2006, the year Cynic reunited, and his drum kit at that time was a Spaun he had owned for about seven years. Both facts come from his own words in a Sick Drummer Magazine feature posted in September 2006. The drums and cymbals he used on Death's *Human* (1991) and Cynic's *Focus* (1993) are not documented, and neither are his snare, pedals, sticks or drumheads from any era. This timeline states only what the sources below support.
 
 See also: [Sean Reinert drummer profile](/llms/drummers/sean-reinert.md)
 
@@ -21,24 +21,19 @@ See also: [Sean Reinert drummer profile](/llms/drummers/sean-reinert.md)
 **Albums:** Human (1991)
 **Tours:** Human Tour 1991 (limited dates)
 
-The landmark album and Sean Reinert's recording debut with Death. *Human* (1991) is widely considered one of the greatest technical death metal recordings ever made. Recorded in four days at Morrisound Studios in Tampa, FL with producer Scott Burns, Sean's drumming on Human remains a masterclass in applying jazz technique to extreme metal — precise ghost notes, polyrhythmic groove, and dynamics that no death metal drummer of the era was bringing to the table. His Tama Artstar II birch kit was an unusual choice for the genre.
+Sean Reinert recorded *Human* (1991) with Death at Morrisound with producer Scott Burns when he was 20, and the album brought jazz vocabulary and polyrhythmic complexity into death metal drumming. No dated source names the gear he used on it.
 
-- **Drums:** Tama Artstar II — birch shells: 22" kick, 10"/12"/13"/14"/16" toms
-- **Snare:** Tama Artstar II 14"×5.5" birch, die-cast hoops
-- **Cymbals:** Zildjian A Series — 14" hi-hats, 16"/18" crashes, 20" ride
-- **Hardware:** DW 5000 single-chain double pedal
-- **Sticks:** Vic Firth 5A hickory
-- **Heads:** Remo Ambassador (clear on toms, coated on snare)
-- **Estimated kit cost (original):** ~$6,500
+- **Drums:** Not documented for this era
+- **Snare:** Not documented for this era
+- **Cymbals:** Not documented for this era
+- **Hardware:** Not documented for this era
+- **Sticks:** Not documented for this era
+- **Heads:** Not documented for this era
 
 **Key developments:**
-- First major recording with Death — established jazz-influenced approach to death metal
-- Human (1991) recorded in four days at Morrisound — landmark technical death metal album
-- Tama Artstar II birch sound integral to Human's identity: less compressed and more open than most death metal of the period
-- Ride cymbal work on "Suicide Machine" and "Lack of Comprehension" demonstrates extraordinary control
-- Jazz ghost notes and polyrhythmic vocabulary pushed death metal drumming permanently forward
-
-> "Human was recorded very fast. Chuck had these incredible songs and we just played them. I tried to bring a musicality that went beyond the obvious technical approach." — *Decibel Magazine, 2013*
+- Recorded Human (1991) with Death at Morrisound with producer Scott Burns, aged 20
+- Brought jazz vocabulary and polyrhythmic complexity into death metal drumming
+- The kit was not the Spaun he described in 2006: he had owned that one for about seven years at that point, which puts the purchase around 1999
 
 ---
 
@@ -47,72 +42,81 @@ The landmark album and Sean Reinert's recording debut with Death. *Human* (1991)
 **Albums:** Focus (1993)
 **Tours:** Focus Tour 1993 (supporting Death, limited dates)
 
-The apex. Cynic's *Focus* (1993) is the defining jazz-fusion death metal record — and Sean Reinert's drumming is inseparable from that achievement. Co-written and co-produced with Paul Masvidal, *Focus* fused death metal brutality with Weather Report-style complexity and vocal processing that had never been attempted in extreme metal. The Tama Artstar II reached its fullest expression here, with the same Zildjian A/K Series cymbal blend carried over from Human.
+After *Human*, Reinert returned full-time to Cynic, the band he co-founded in 1987 with Paul Masvidal, and recorded *Focus* (1993). His jazz-informed, polyrhythmic playing on these two albums is widely credited with pioneering progressive death metal drumming. No dated source names the gear he used on *Focus*.
 
-- **Drums:** Tama Artstar II — birch shells: 22" kick, 10"/12"/13"/14"/16" toms (continued)
-- **Snare:** Tama Artstar II 14"×6.5" birch — tuned higher and more open than Death recordings *(refined)*
-- **Cymbals:** Zildjian A/K Series — 14" hi-hats, 16"/18" crashes, 20" ride *(continued blend, not a narrowing to K alone)*
-- **Hardware:** DW 5000 double pedal (continued)
-- **Sticks:** Vic Firth 5A — continued
-- **Heads:** Remo Ambassador — open, resonant (continued)
-- **Estimated kit cost (original):** ~$7,000
+- **Drums:** Not documented for this era
+- **Snare:** Not documented for this era
+- **Cymbals:** Not documented for this era
+- **Hardware:** Not documented for this era
+- **Sticks:** Not documented for this era
+- **Heads:** Not documented for this era
 
 **Key developments:**
-- Continued the Zildjian A/K Series cymbal blend from Human — wouldn't narrow to K Custom alone until Cynic's 2008 reunion album *Traced in Air*
-- Snare tuned higher and more open than on the Death recordings
-- Focus (1993) — the defining jazz-death fusion record
-- Double bass used for polyrhythmic texture rather than speed showcases
-- Drumming cited among the greatest metal drum performances by Modern Drummer and Decibel Magazine
-
-> "Focus was about going somewhere no one had been before. Paul and I wanted to prove that death metal and jazz were not as far apart as people thought." — *Decibel Magazine, Focus 20th Anniversary Issue, 2013*
+- Returned full-time to Cynic and recorded Focus (1993)
+- Widely credited with pioneering progressive death metal drumming
+- The Spaun kit he talked about in 2006 was bought around 1999, so it is not the Focus kit either
 
 ---
 
-## Career Cost Overview
+## Cynic — Reunion Era (2006–2015)
 
-| Era | Years | Kit Cost (Original) | Inflation-Adjusted |
-|---|---|---|---|
-| Death — Human | 1991 | $6,500 | ~$14,500 |
-| Cynic — Focus | 1992–1993 | $7,000 | ~$15,000 |
+**Albums:** Traced in Air (2008), Kindly Bent to Free Us (2014)
+**Tours:** Traced in Air Tour, Kindly Bent to Free Us Tour
+
+In 2006, the year Cynic reunited, Reinert signed with Sabian and was playing a Spaun kit. On the cymbals he wrote: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals." On the drums he said: "I really love my Spaun drum kit. I've had it for 7 years now and they still not only look brand new, but they also have never let me down in the studio." (Sick Drummer Magazine, posted September 2006.)
+
+- **Drums:** Spaun — his kit as of 2006, owned about seven years. Series, sizes, wood and finish not given.
+- **Cymbals:** Sabian, from 2006 (HHX, Signature and Hand Hammered models in his 2006 set-up, listed below)
+- **Snare:** Not documented for this era
+- **Hardware:** Not documented for this era
+- **Sticks:** Not documented for this era
+- **Heads:** Not documented for this era
+
+**2006 set-up (Cynic), as he listed it:**
+1. 13" Manhattan Jazz Hats (HHX)
+2. 12" V-FX Mini Hats (Signature)
+3. 18" Evolution Crash (HHX)
+4. 20" Duo Ride (Hand Hammered)
+5. 16" Legacy Crash (HHX)
+6. 10" Paragon Splash (Signature)
+7. 21" Dry Ride (HHX)
+8. 14" Encore Hi-Hats (Signature)
+9. 19" Plosion Crash (HHX)
+10. 18" Legacy Crash (HHX)
+11. 20" Thin Chinese (Hand Hammered)
+
+This list is a 2006 set-up. It predates both reunion albums, and no source says which cymbals or drums are on *Traced in Air* (2008) or *Kindly Bent to Free Us* (2014). Per Sabian's artist page (archived 2019), *Traced in Air* "profiles some of the great sounds SABIAN has to offer"; the page does not name models. The kits he played after 2006 are not documented.
+
+**Key developments:**
+- Reunited with Cynic in 2006
+- Signed with Sabian in 2006; what he played before is not documented
+- Playing a Spaun kit as of 2006, owned about seven years
+- Traced in Air (2008) and Kindly Bent to Free Us (2014) — two more studio albums with Cynic
+- With Cynic until 2015; he died in January 2020
 
 ---
 
-## Gear Brand Partnerships Timeline
+## Sources
 
-- **Tama Artstar II** — 1991–1993 (both landmark albums; consistent throughout career peak)
-- **Zildjian A/K Series** — 1991–1993 (Human and Focus; blend continued unchanged until Cynic's 2008 reunion)
-- **Vic Firth 5A** — 1991–1993 (consistent lighter stick for dynamic range)
+- [Sick Drummer Magazine — Sean Reinert feature and interview, posted September 2006](https://sickdrummermagazine.com/?p=5464): Sabian signing, 2006 Cynic cymbal set-up, Spaun kit
+- [Sabian — Sean Reinert artist page, Wayback Machine capture of July 2019](https://web.archive.org/web/20190721195708/https://sabian.com/en/artist/sean-reinert): *Traced in Air* sentence
 
 ---
 
 ## FAQ
 
-**Q: Who played drums on Cynic Focus?**
-A: Sean Reinert played drums on Cynic's *Focus* (1993). He also co-wrote and co-produced the album with guitarist/vocalist Paul Masvidal. Reinert and Masvidal had previously played together on Death's *Human* (1991). *Focus* is widely considered one of the greatest jazz-fusion death metal albums ever recorded.
+**Q: What cymbals did Sean Reinert play with Cynic after 2006?**
+A: Sabian. He announced the deal himself in September 2006: "I am now exclusively playing Sabian cymbals." His 2006 Cynic set-up was eleven Sabian pieces from the HHX, Signature and Hand Hammered lines. Which of them appear on the two reunion albums is not documented.
 
-**Q: What drums did Sean Reinert use on Human?**
-A: Sean Reinert used Tama Artstar II drums on *Human* (1991) — birch shells with a 22" kick and 10", 12", 13", 14", and 16" toms, paired with Zildjian A Series cymbals and a DW 5000 double pedal. This was Reinert's recording debut with Death. The punchy, focused birch tone was recorded at Morrisound Studios with producer Scott Burns.
+**Q: What drum kit did Sean Reinert play?**
+A: The only kit documented is a Spaun, which he said in 2006 he had owned for seven years. He gave no series, sizes or finish, and later kits are not documented.
 
-**Q: What cymbals did Sean Reinert use on Focus?**
-A: For Cynic's *Focus* (1993), Sean continued the same Zildjian A/K Series blend he used on *Human* — the mix of bright A Series attack and darker K Series complexity carried through unchanged. His Focus setup was 14" hi-hats, 16" and 18" crashes, and a 20" ride. Sean wouldn't narrow to K Custom alone until Cynic's 2008 reunion album *Traced in Air*.
-
-**Q: What was Sean Reinert's snare drum?**
-A: Sean Reinert used a Tama Artstar II birch snare throughout his peak recording years — 14"×5.5" on *Human* and 14"×6.5" on *Focus*. The shallower depth on Human gave a crisper, more jazz-influenced response that supported his ghost note vocabulary. For *Focus*, he moved to the deeper 6.5" shell and tuned it notably higher and more open than on the Death recordings.
-
-**Q: What double bass pedal did Sean Reinert use?**
-A: Sean used a DW 5000 single-chain drive double pedal throughout his work with Death and Cynic. His double bass technique was notably fluid and musical — drawn from jazz fusion rather than the brute-force approach of most death metal contemporaries. On *Focus*, double bass was used primarily for polyrhythmic texture rather than speed.
-
-**Q: What made Sean Reinert's drumming different from other death metal drummers?**
-A: Sean Reinert came from a jazz background. He brought ghost notes, dynamic range, polyrhythmic phrases, and compositional thinking to a genre that had prioritized speed and aggression over subtlety. His setup — Tama Artstar II birch shells, Zildjian A/K cymbals, Remo Ambassador heads with no muffling — was tuned for resonance and expressiveness rather than the compressed, triggered sound that dominated death metal of the early 1990s.
+**Q: What drums and cymbals did Sean Reinert use on Human and Focus?**
+A: Not documented. No dated source names the gear on either album. The Spaun kit was bought around 1999, so it is not the kit on those records.
 
 ---
 
 ## Related Pages
 
 - [Sean Reinert Drummer Profile](/llms/drummers/sean-reinert.md)
-- [Human Album Article](/llms/articles/human.md)
-- [Focus Album Article](/llms/articles/focus.md)
-- [Death Band Profile](/llms/bands.md)
-- [Cynic Band Profile](/llms/bands.md)
-- [Tama Drums Brand Guide](/llms/brands/tama.md)
-- [Zildjian Cymbals Brand Guide](/llms/brands/zildjian.md)
+- [Sabian Cymbals Brand Guide](/llms/brands/sabian.md)

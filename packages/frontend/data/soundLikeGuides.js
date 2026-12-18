@@ -3327,7 +3327,7 @@ Orbin left Periphery in February 2009, replaced by Matt Halpern, who has recorde
     genre: 'Technical Death Metal / Brutal Death Metal',
     priority: 14,
     title: "How to Sound Like Flo Mounier: Complete Gear & Technique Guide",
-    description: "Master Flo Mounier's legendary Cryptopsy blast beat technique. Learn the 'Who Was Called?' benchmark, his technical death metal setup, and the extreme methods behind none so vile drumming.",
+    description: "Master Flo Mounier's legendary Cryptopsy blast beat technique. Learn his technical death metal setup and the extreme methods behind none so vile drumming.",
     seoKeywords: ['flo mounier drumming', 'how to sound like flo mounier', 'cryptopsy drums', 'flo mounier blast beat', 'cryptopsy drum technique', 'none so vile drums'],
     ogImage: '/images/guides/flo-mounier-guide.webp',
     datePublished: '2026-06-20',
@@ -3337,13 +3337,12 @@ Orbin left Periphery in February 2009, replaced by Matt Halpern, who has recorde
     readingTime: '10 min',
     intro: {
       title: "The Death Metal Benchmark That Redefined the Ceiling",
-      content: `Flo Mounier's blast beats on "Who Was Called?" — Cryptopsy's closing track on the 1996 death metal landmark "None So Vile" — became a canonical benchmark: a moment that demonstrated where the technical ceiling of death metal drumming sat. The song opens with unrelenting blasts in the 280+ BPM range and doesn't apologize. In death metal circles, playing through "Who Was Called?" correctly has long been a rite of passage.
+      content: `Flo Mounier's blast beats on Cryptopsy's 1996 death metal landmark "None So Vile" are the usual starting point for anyone studying his playing.
 
-But Mounier's legacy extends well beyond a single track. As Cryptopsy's only constant member since joining in 1992, he has been the technical engine behind every phase of the band's evolution — from the raw brutality of "Blasphemy Made Flesh" through the chaotic avant-garde of "Lord Worm" era material to the progressive complexity of later work. His drumming on "None So Vile" and "Whisper Supremacy" is simply some of the most technically demanding music ever committed to tape.
+But Mounier's legacy extends well beyond a single album. As Cryptopsy's only constant member since joining in 1992, he has been the technical engine behind every phase of the band's evolution — from the raw brutality of "Blasphemy Made Flesh" through the chaotic avant-garde of "Lord Worm" era material to the progressive complexity of later work. His drumming on "None So Vile" and "Whisper Supremacy" is simply some of the most technically demanding music ever committed to tape.
 
 This guide breaks down Mounier's blast technique, his endurance methodology, and the gear that supports one of death metal's most punishing drummers.`,
       keyPoints: [
-        "'Who Was Called?' is a canonical death metal drumming benchmark",
         "Only constant Cryptopsy member since 1992 — over three decades of extreme drumming",
         "None So Vile (1996) and Whisper Supremacy (1998) are landmark death metal records",
         "Combines inhuman stamina with genuine musicality within brutal death metal"
@@ -3385,11 +3384,10 @@ This guide breaks down Mounier's blast technique, his endurance methodology, and
         }
       ],
       keySongs: [
-        { song: "Who Was Called?", album: "None So Vile", year: 1996, why: "The canonical death metal blast benchmark — the ceiling-defining performance" },
         { song: "Slit Your Guts", album: "None So Vile", year: 1996, why: "Demonstrates Mounier's dynamic control alongside Lord Worm's vocals" },
         { song: "Cold Hate, Warm Blood", album: "Whisper Supremacy", year: 1998, why: "Technical complexity increasing from the NSV era" },
         { song: "Emaciate", album: "Whisper Supremacy", year: 1998, why: "Complex groove shifts within brutal death metal framework" },
-        { song: "The Pestilence That Walketh in Darkness", album: "None So Vile", year: 1996, why: "Shows Mounier's control over chaos — structured brutality" }
+        { song: "The Pestilence That Walketh in Darkness", album: "Once Was Not", year: 2005, why: "Shows Mounier's control over chaos — structured brutality" }
       ]
     },
     gear: {
@@ -3471,7 +3469,7 @@ This guide breaks down Mounier's blast technique, his endurance methodology, and
       }
     },
     practice: {
-      title: "Building Towards 'Who Was Called?'",
+      title: "Building Towards 'None So Vile'",
       exercises: [
         {
           name: "None So Vile Tempo Progression",
@@ -3506,7 +3504,7 @@ This guide breaks down Mounier's blast technique, his endurance methodology, and
       {
         title: "Cryptopsy - None So Vile (Official Album Stream)",
         url: "https://www.youtube.com/watch?v=j_vF1Wptvbw",
-        description: "The landmark album featuring 'Who Was Called?' — the essential Mounier reference"
+        description: "The landmark 1996 album — the essential Mounier reference"
       },
       {
         title: "Flo Mounier Drum Clinic - Cryptopsy Slit Your Guts (Part 1)",
@@ -3545,10 +3543,6 @@ This guide breaks down Mounier's blast technique, his endurance methodology, and
       }
     },
     faq: [
-      {
-        question: "What is 'Who Was Called?' and why is it significant?",
-        answer: "'Who Was Called?' is the closing track on Cryptopsy's 1996 album 'None So Vile.' It's significant as a canonical death metal drumming benchmark — the track features sustained blast beats in the 280+ BPM range with technical complexity that set a new ceiling for the genre. In death metal circles, playing it correctly is a recognized achievement."
-      },
       {
         question: "How fast does Flo Mounier play?",
         answer: "Flo Mounier is known for sustained blast beats in the 280+ BPM range during Cryptopsy performances, including on 'None So Vile.' Unlike some speed records, these tempos are maintained across full-length songs in live performance."

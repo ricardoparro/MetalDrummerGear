@@ -725,7 +725,7 @@ A: Some fundamentals are accessible to intermediate players — his basic djent-
 **Genre:** Technical Death Metal / Brutal Death Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-flo-mounier](https://metalforge.io/guides/how-to-sound-like-flo-mounier)
 
-Master Flo Mounier's legendary Cryptopsy blast beat technique. Learn the 'Who Was Called?' benchmark, his technical death metal setup, and the extreme methods behind none so vile drumming.
+Master Flo Mounier's legendary Cryptopsy blast beat technique. Learn his technical death metal setup and the extreme methods behind none so vile drumming.
 
 ### Style Overview
 
@@ -741,11 +741,10 @@ Flo uses matched grip with a wrist-dominant technique for sustained blast work a
 
 ### Key Songs to Study
 
-- *Who Was Called?* (None So Vile, 1996) — The canonical death metal blast benchmark — the ceiling-defining performance
 - *Slit Your Guts* (None So Vile, 1996) — Demonstrates Mounier's dynamic control alongside Lord Worm's vocals
 - *Cold Hate, Warm Blood* (Whisper Supremacy, 1998) — Technical complexity increasing from the NSV era
 - *Emaciate* (Whisper Supremacy, 1998) — Complex groove shifts within brutal death metal framework
-- *The Pestilence That Walketh in Darkness* (None So Vile, 1996) — Shows Mounier's control over chaos — structured brutality
+- *The Pestilence That Walketh in Darkness* (Once Was Not, 2005) — Shows Mounier's control over chaos — structured brutality
 
 ### Gear Setup
 
@@ -755,9 +754,6 @@ Flo uses matched grip with a wrist-dominant technique for sustained blast work a
 - Pedals: Tama Tama Speed Cobra 910 Twin Pedal
 
 ### Frequently Asked Questions
-
-**Q: What is 'Who Was Called?' and why is it significant?**
-A: 'Who Was Called?' is the closing track on Cryptopsy's 1996 album 'None So Vile.' It's significant as a canonical death metal drumming benchmark — the track features sustained blast beats in the 280+ BPM range with technical complexity that set a new ceiling for the genre. In death metal circles, playing it correctly is a recognized achievement.
 
 **Q: How fast does Flo Mounier play?**
 A: Flo Mounier is known for sustained blast beats in the 280+ BPM range during Cryptopsy performances, including on 'None So Vile.' Unlike some speed records, these tempos are maintained across full-length songs in live performance.

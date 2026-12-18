@@ -42,7 +42,7 @@ Aquiles plays **matched grip** with a relaxed, upright posture. His foundational
 - **Progressive Feel Transitions (Variable, Advanced):** Angra songs cycle through blast beats, double-bass runs, and atmospheric sections within the same composition. Aquiles navigates these without breaking the pocket by internalizing each section so the transitions are automatic. Practice the two bars before and after each transition specifically.
 - **Five-Tom Cascades (Variable, Intermediate):** Single-stroke fills through 10", 12", 13", 16", 18" toms with matching volumes and clear pitch arc. The interval from 10" to 18" is a melodic gesture — one movement, not five separate hits.
 
-**Key songs to study:** *Spread Your Fire* (Rebirth, 2001) · *Heroes of Sand* (Temple of Shadows, 2004) · *The Shadow Hunter* (Temple of Shadows, 2004) · *Morning Star* (Aurora Consurgens, 2006)
+**Key songs to study:** *Spread Your Fire* (Temple of Shadows, 2004) · *Heroes of Sand* (Rebirth, 2001) · *The Shadow Hunter* (Temple of Shadows, 2004) · *Morning Star* (Temple of Shadows, 2004)
 
 ## Gear Shopping List
 
@@ -82,7 +82,7 @@ A: Aquiles currently uses the DW 9000 Series double pedal, chosen for its consis
 A: Relaxation technique. He keeps his ankles completely loose, lets the beaters return on rebound after each stroke, and maintains a neutral upper body. Speed comes from eliminating muscular tension, not increasing muscular effort. He builds tempo incrementally only after achieving even dynamics at the lower speed.
 
 **Q: What are the best Angra songs to learn Aquiles' drumming?**  
-A: Start with "Spread Your Fire" (Rebirth, 2001) for the relaxation-based even double bass at ~182 BPM. For progressive arrangement navigation, "Heroes of Sand" (Temple of Shadows, 2004) demonstrates how he moves through blast beats, double-bass runs, and atmospheric sections in one composition. Both have drum-cam or lesson breakdowns from Aquiles in his Inside My Drums series.
+A: Start with "Spread Your Fire" (Temple of Shadows, 2004) for the relaxation-based even double bass at ~182 BPM. For progressive arrangement navigation, "Heroes of Sand" (Rebirth, 2001) demonstrates how he moves through blast beats, double-bass runs, and atmospheric sections in one composition. Both have drum-cam or lesson breakdowns from Aquiles in his Inside My Drums series.
 
 **Q: What sticks does Aquiles Priester play?**  
 A: His own ProMark Aquiles Priester Signature sticks, built for both power and control at high tempos. Promark 5B is a solid starting alternative.

@@ -5236,10 +5236,10 @@ This guide covers Aquiles' core technique — neoclassical speed with relaxation
         }
       ],
       keySongs: [
-        { song: "Spread Your Fire", album: "Rebirth", year: 2001, why: "Definitive showcase of sustained even double bass at 182 BPM — the relaxation technique made audible" },
-        { song: "Heroes of Sand", album: "Temple of Shadows", year: 2004, why: "Progressive feel transitions across blast beats, grooves, and atmospheric sections within one song" },
+        { song: "Spread Your Fire", album: "Temple of Shadows", year: 2004, why: "Definitive showcase of sustained even double bass at 182 BPM — the relaxation technique made audible" },
+        { song: "Heroes of Sand", album: "Rebirth", year: 2001, why: "Progressive feel transitions across blast beats, grooves, and atmospheric sections within one song" },
         { song: "The Shadow Hunter", album: "Temple of Shadows", year: 2004, why: "Double-bass density combined with snare authority — both elements at their peak" },
-        { song: "Morning Star", album: "Aurora Consurgens", year: 2006, why: "Demonstrates dynamic range — from delicate musical passages to explosive power metal peaks" }
+        { song: "Morning Star", album: "Temple of Shadows", year: 2004, why: "Demonstrates dynamic range — from delicate musical passages to explosive power metal peaks" }
       ]
     },
     gear: {
@@ -5410,7 +5410,7 @@ This guide covers Aquiles' core technique — neoclassical speed with relaxation
       },
       {
         question: "What are the best Angra songs to learn Aquiles Priester's drumming?",
-        answer: "Start with 'Spread Your Fire' from Rebirth (2001) — it showcases the relaxation-based even double bass at ~182 BPM in its purest form. For progressive arrangement navigation, 'Heroes of Sand' from Temple of Shadows (2004) demonstrates how he moves through blast beats, double-bass runs, lyrical grooves, and atmospheric sections within the same composition. Both are available as drum transcriptions online and have drum-cam or lesson breakdowns from Aquiles himself."
+        answer: "Start with 'Spread Your Fire' from Temple of Shadows (2004) — it showcases the relaxation-based even double bass at ~182 BPM in its purest form. For progressive arrangement navigation, 'Heroes of Sand' from Rebirth (2001) demonstrates how he moves through blast beats, double-bass runs, lyrical grooves, and atmospheric sections within the same composition. Both are available as drum transcriptions online and have drum-cam or lesson breakdowns from Aquiles himself."
       },
       {
         question: "What sticks does Aquiles Priester play?",

@@ -22,12 +22,12 @@ Paul Mazurkiewicz's drum kit and gear setup. Paul Mazurkiewicz is a professional
 | Genre | Death Metal |
 | Country | USA |
 | Primary brand | ddrum |
-| Drum kit | ddrum (listed on ddrum's artist roster; series not stated) |
+| Drum kit | ddrum (confirmed in his November 2017 Moshville Times interview and listed on ddrum's artist roster; series not stated) |
 | Sticks | Vic Firth (model not listed on his artist page) |
 
 ## Kit Overview
 
-Paul Mazurkiewicz plays ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals. The Cannibal Corpse drummer is listed on ddrum's artist roster, but the roster names the brand only, so the series and shell sizes of the Paul Mazurkiewicz drum kit are not documented here. His Czarcie Kopyto artist page confirms the pedal maker without naming a model, and his Vic Firth artist page does not list a stick model; asked there why he chooses Vic Firth, he answers: "The consistency and durability is unmatched!"
+Paul Mazurkiewicz plays ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals. The Cannibal Corpse drummer is listed on ddrum's artist roster, but the roster names the brand only, so the series and shell sizes of the Paul Mazurkiewicz drum kit are not documented here. Both brands are dated by his own words: in a November 2017 interview with The Moshville Times, around the release of "Red Before Black", he said "I’m still with DDrum as they’ve been supporting me for a few years now" and "I’m also still using Czarcie Kopyto pedals", adding that the pedal maker approached him at Brutal Assault and that he switched after trying the pedals on his kit at home. His Czarcie Kopyto artist page confirms the pedal maker without naming a model, and his Vic Firth artist page does not list a stick model; asked there why he chooses Vic Firth, he answers: "The consistency and durability is unmatched!"
 
 Cymbals are the least certain part of the Paul Mazurkiewicz drum set. Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. His snare, cymbal models and drumheads are not documented in any source we have verified, so none are given. For an earlier era, Sick Drummer Magazine's 2007 profile listed him with Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).
 
@@ -99,9 +99,9 @@ Paul Mazurkiewicz's drumming style is the foundation of Cannibal Corpse's brutal
 
 ## Gear
 
-- **Drums:** ddrum (listed on ddrum's artist roster; series not stated)
+- **Drums:** ddrum (confirmed in his November 2017 Moshville Times interview and listed on ddrum's artist roster; series not stated)
 - **Cymbals:** Zildjian (artist profile archived 2015; models and current status not confirmed)
-- **Hardware:** Czarcie Kopyto pedals (per his Czarcie Kopyto artist page; model not stated)
+- **Hardware:** Czarcie Kopyto pedals (confirmed in his November 2017 Moshville Times interview and on his Czarcie Kopyto artist page; model not stated)
 - **Sticks:** Vic Firth (model not listed on his artist page)
 
 ## Endorsements

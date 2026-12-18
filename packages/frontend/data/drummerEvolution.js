@@ -4692,7 +4692,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Cannibal Corpse',
     totalYearsActive: '1988-Present',
     profileImage: '/images/drummers/paul-mazurkiewicz.webp',
-    summary: 'Paul Mazurkiewicz co-founded Cannibal Corpse in Buffalo, New York in 1988 and has played on every one of the band\'s albums since the 1990 debut "Eaten Back to Life". His gear history is only partly documented: Sick Drummer Magazine\'s January 2007 profile lists Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks, while his current manufacturer pages list ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals, and a Zildjian artist profile archived in May 2015 covers cymbals. None of the current pages gives a start date, and the kits of the 1990s are not documented in any source we have verified.',
+    summary: 'Paul Mazurkiewicz co-founded Cannibal Corpse in Buffalo, New York in 1988 and has played on every one of the band\'s albums since the 1990 debut "Eaten Back to Life". His gear history is only partly documented: Sick Drummer Magazine\'s January 2007 profile lists Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks, while his current manufacturer pages list ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals, and a Zildjian artist profile archived in May 2015 covers cymbals. He confirmed the ddrum drums and Czarcie Kopyto pedals himself in a November 2017 interview with The Moshville Times, which is the earliest dated anchor for either brand. No source gives a start year for any of these affiliations, and the kits of the 1990s are not documented in any source we have verified.',
 
     eras: [
       {
@@ -4888,10 +4888,11 @@ export const DRUMMER_EVOLUTION = {
         years: '2010–Present',
         startYear: 2010,
         endYear: 2026,
-        description: 'Five more Cannibal Corpse albums, from "Torture" (2012) to "Chaos Horrific" (2023). His current gear is known from manufacturer pages: he is listed on ddrum\'s artist roster (brand only, no series), has a Vic Firth artist page that lists no stick model, and has a Czarcie Kopyto artist page that names no pedal model. For cymbals, Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. The ddrum, Vic Firth and Czarcie Kopyto pages are undated, so they show his affiliations rather than when each one began, and MetalForge does not assign a start year to any of them.',
+        description: 'In 2017, Paul Mazurkiewicz was playing ddrum drums and Czarcie Kopyto pedals. Asked by The Moshville Times, in an interview published November 7, 2017 around the release of Cannibal Corpse\'s "Red Before Black", what equipment he was using, he answered: "I’m still with DDrum as they’ve been supporting me for a few years now" and "I’m also still using Czarcie Kopyto pedals". He explained that the pedal maker, then little known, approached him at the Brutal Assault festival "a few years ago"; he held off mid-festival-run rather than change a setup he was used to, tried the pedals on his own kit at home and stayed with them. The interview names no drum series, shell sizes, pedal model, cymbals, sticks or triggers, and "a few years" is the only timing he gives, so MetalForge dates both brands to 2017 without assigning either a start year. This era covers five more Cannibal Corpse albums, from "Torture" (2012) to "Chaos Horrific" (2023). Beyond that interview, his gear is known from manufacturer pages: he is listed on ddrum\'s artist roster (brand only, no series), has a Vic Firth artist page that lists no stick model, and has a Czarcie Kopyto artist page that names no pedal model. For cymbals, Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. The ddrum, Vic Firth and Czarcie Kopyto pages are themselves undated, so they show his affiliations rather than when each one began, and MetalForge does not assign a start year to any of them.',
         albums: ['Torture (2012)', 'A Skeletal Domain (2014)', 'Red Before Black (2017)', 'Violence Unimagined (2021)', 'Chaos Horrific (2023)'],
         tours: [],
         evidence: [
+          { label: 'The Moshville Times · Paul Mazurkiewicz interview (November 7, 2017): "still with DDrum" and "still using Czarcie Kopyto pedals"; no series or pedal model named', url: 'https://moshville.co.uk/interview/2017/11/interview-paul-mazurkiewicz-of-cannibal-corpse/' },
           { label: 'ddrum · artist roster listing Paul Mazurkiewicz, Cannibal Corpse (undated)', url: 'https://www.ddrum.com/ddrum-artists' },
           { label: 'Vic Firth · Paul Mazurkiewicz artist page (undated; no stick model listed)', url: 'https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf' },
           { label: 'Czarcie Kopyto · Paul Mazurkiewicz artist page (undated; no pedal model listed)', url: 'https://www.czarciekopyto.com/artist/paul-mazurkiewicz/' },
@@ -4901,9 +4902,9 @@ export const DRUMMER_EVOLUTION = {
 
         gear: {
           drums: {
-            item: 'ddrum (series not stated)',
-            details: 'Listed on ddrum\'s artist roster',
-            notes: 'Manufacturer listing, brand only; start date not published.',
+            item: 'ddrum (series not stated) — confirmed in his own words, November 2017',
+            details: 'Per his November 2017 Moshville Times interview; also listed on ddrum\'s artist roster',
+            notes: 'In 2017 he said ddrum had been supporting him "for a few years now". Brand only; no series or shell sizes named, and no start year is given.',
             change: null,
           },
           snare: {
@@ -4919,9 +4920,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           hardware: {
-            item: 'Czarcie Kopyto pedals (model not stated)',
-            details: 'Per his Czarcie Kopyto artist page',
-            notes: 'Manufacturer listing; no pedal model named and start date not published.',
+            item: 'Czarcie Kopyto pedals (model not stated) — confirmed in his own words, November 2017',
+            details: 'Per his November 2017 Moshville Times interview; also on his Czarcie Kopyto artist page',
+            notes: 'He said the maker approached him at Brutal Assault "a few years ago" and that he adopted the pedals after trying them on his kit at home. No pedal model named, and no start year is given.',
             change: null,
           },
           sticks: {
@@ -4940,6 +4941,8 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Recorded Torture (2012), A Skeletal Domain (2014), Red Before Black (2017), Violence Unimagined (2021) and Chaos Horrific (2023)',
+          'Confirmed ddrum drums and Czarcie Kopyto pedals in his own words in a November 2017 Moshville Times interview',
+          'Adopted Czarcie Kopyto pedals after a home trial that followed a Brutal Assault approach (year not stated)',
           'Listed as an artist by ddrum, Vic Firth and Czarcie Kopyto (start dates not published)',
           'Zildjian artist profile archived in May 2015 (current status not confirmed)',
         ],

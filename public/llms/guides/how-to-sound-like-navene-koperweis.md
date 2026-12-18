@@ -40,11 +40,11 @@ Koperweis's defining skill is treating the kick drum as a compositional instrume
 
 **Signature patterns:**
 
-- **Riff-Locked Double Bass (140–200 BPM, Advanced):** Rather than a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — first documented on Animals as Leaders' "Tooth and Claw" and refined throughout Entheos's catalog.
+- **Riff-Locked Double Bass (140–200 BPM, Advanced):** Rather than a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — first documented on Animals as Leaders' "Weightless" (2011) and refined throughout Entheos's catalog.
 - **Layered Polyrhythmic Precision (Variable, Advanced):** Entheos songs frequently stack simultaneous rhythmic groupings — ghost notes implying one meter against a hi-hat pattern in another — while Koperweis maintains a clear rhythmic centre.
 - **Dynamic Restraint (Variable, Intermediate):** Uses silence and sparse, restrained passages as expressively as his most technical sections, making the heaviest moments hit harder by contrast.
 
-**Key songs to study:** *Tooth and Claw* (Weightless, Animals as Leaders, 2011) · *Chemical Flashback* (Primal EP, Entheos, 2015) · *The Interior Wilderness* (Time Will Take Us All, Entheos, 2023) · *An End to Everything* (An End to Everything EP, Entheos, 2024)
+**Key songs to study:** *Chemical Flashback* (Primal EP, Entheos, 2015) · *The Interior Wilderness* (Time Will Take Us All, Entheos, 2023) · *An End to Everything* (An End to Everything EP, Entheos, 2024)
 
 ## Gear Shopping List
 
@@ -75,7 +75,7 @@ A: Koperweis plays at the intersection of djent, progressive metal, and technica
 A: Koperweis currently plays a DW Performance Series kit with a double 22" x 18" bass drum configuration and a DW Performance 14" x 6.5" steel snare. His cymbals are Meinl Byzance — 15" Dual Hi-Hats, 18" and 19" Extra Dry crashes, a 21" Transition Ride, and an 18" Extra Dry China. He uses a DW 9000 Series double pedal and Vic Firth American Classic 5B sticks.
 
 **Q: What is riff-locked drumming?**  
-A: Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts — a compositional approach first documented on Animals as Leaders' "Tooth and Claw."
+A: Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts — a compositional approach first documented on Animals as Leaders' "Weightless" (2011).
 
 **Q: What bands has Navene Koperweis played in?**  
 A: Koperweis played with the grindcore band Animosity, then joined Animals as Leaders from 2009 to 2012 during the Weightless era that helped define djent drumming. He founded Entheos in 2015, and has also done session and touring work with Machine Head and Job for a Cowboy.

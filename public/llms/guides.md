@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-12 · Source: https://metalforge.io
+> Last updated: 2026-12-18 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -1287,17 +1287,16 @@ Garstka plays traditional grip with a relaxed, efficient technique informed by h
 ### Signature Patterns
 
 - **Polyrhythmic Independence — 4 Against 3** (80-140 BPM, Advanced): Garstka's most foundational technique: running a 3-note grouping pattern in the feet while a 4-note grouping pattern runs in the hands, creating a polyrhythm where both streams resolve together every 12 beats. On 'Arithmophobia' and sections of The Joy of Motion, this technique generates rhythmic density that sounds notated but actually emerges from the combination of two relatively simple patterns. The challenge is mental before it's physical — holding two independent pulse streams in separate cognitive tracks.
-- **Displaced Hi-Hat Accent Patterns** (100-160 BPM, Intermediate-Advanced): Rather than locking the hi-hat to a metronomic 8th or 16th-note grid, Garstka displaces hi-hat accents to create syncopated right-hand rhythms that float over the kick/snare foundation. On 'Wave of Babies' and 'The Future That Awaited Me', the hi-hat functions as a melodic voice rather than a timekeeping device — its accents fall at rhythmically unexpected points that create tension against the underlying pulse. This approach comes directly from jazz ride cymbal technique applied to metal contexts.
-- **Metric Modulation Groove Shifts** (Variable, Advanced): Animals as Leaders regularly changes the felt tempo by subdividing existing pulses differently rather than changing the actual BPM. Garstka executes these metric modulations by introducing a new note grouping that recontextualizes the underlying pulse — suddenly what was an 8th note becomes a dotted quarter, and the whole tempo feels like it has shifted up or down while the click remains constant. 'Tooth and Claw' and 'Parrhesia' demonstrate this technique at its clearest.
+- **Displaced Hi-Hat Accent Patterns** (100-160 BPM, Intermediate-Advanced): Rather than locking the hi-hat to a metronomic 8th or 16th-note grid, Garstka displaces hi-hat accents to create syncopated right-hand rhythms that float over the kick/snare foundation. On 'The Future That Awaited Me', the hi-hat functions as a melodic voice rather than a timekeeping device — its accents fall at rhythmically unexpected points that create tension against the underlying pulse. This approach comes directly from jazz ride cymbal technique applied to metal contexts.
+- **Metric Modulation Groove Shifts** (Variable, Advanced): Animals as Leaders regularly changes the felt tempo by subdividing existing pulses differently rather than changing the actual BPM. Garstka executes these metric modulations by introducing a new note grouping that recontextualizes the underlying pulse — suddenly what was an 8th note becomes a dotted quarter, and the whole tempo feels like it has shifted up or down while the click remains constant. 'Tooth and Claw' demonstrates this technique at its clearest.
 - **Dynamic Control Within Technical Density** (Variable, Intermediate): Most technical metal drumming operates at a single dynamic level — maximum. Garstka, drawing from jazz, actively shapes dynamics throughout Animals as Leaders' music, dropping to brushes-level sensitivity on some passages and building back to full power. This dynamic range is what prevents the complexity from becoming fatiguing. On 'Lippincott' and 'Mind-Spun', the contrast between delicate and crushing sections demonstrates a level of dynamic control rare in the genre.
 
 ### Key Songs to Study
 
-- *Arithmophobia* (The Joy of Motion, 2014) — Foundational showcase of four-way limb independence and polyrhythmic layering
+- *Arithmophobia* (The Madness of Many, 2016) — Foundational showcase of four-way limb independence and polyrhythmic layering
 - *The Future That Awaited Me* (The Joy of Motion, 2014) — Displaced hi-hat accent technique within a polyrhythmic framework
-- *Tooth and Claw* (The Madness of Many, 2016) — Metric modulation and groove shifts — tempo feels shift without BPM changing
+- *Tooth and Claw* (The Joy of Motion, 2014) — Metric modulation and groove shifts — tempo feels shift without BPM changing
 - *Lippincott* (The Joy of Motion, 2014) — Dynamic contrast and jazz-influenced phrasing within technical metal context
-- *Wave of Babies* (Weightless, 2011) — Earlier Animals as Leaders material showing the development of Garstka's predecessor's approach — essential context
 
 ### Gear Setup
 
@@ -3079,13 +3078,12 @@ Koperweis's defining skill is treating the kick drum as a compositional instrume
 
 ### Signature Patterns
 
-- **Riff-Locked Double Bass** (140-200 BPM, Advanced): Rather than applying a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — a compositional bond between drums and riff first documented on Animals as Leaders' "Tooth and Claw" and refined throughout Entheos's catalog.
+- **Riff-Locked Double Bass** (140-200 BPM, Advanced): Rather than applying a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — a compositional bond between drums and riff first documented on Animals as Leaders' "Weightless" (2011) and refined throughout Entheos's catalog.
 - **Layered Polyrhythmic Precision** (Variable, Advanced): Entheos songs frequently stack simultaneous rhythmic groupings — ghost notes implying one meter against a hi-hat pattern in another — while Koperweis maintains a clear rhythmic centre throughout.
 - **Dynamic Restraint** (Variable, Intermediate): Koperweis uses silence and sparse, restrained passages as expressively as his most technical sections — a dynamic range that makes Entheos's heaviest moments hit harder because of the contrast surrounding them.
 
 ### Key Songs to Study
 
-- *Tooth and Claw* (Weightless (Animals as Leaders), 2011) — Landmark early djent drumming performance that helped define the riff-locked kick approach
 - *Chemical Flashback* (Primal EP (Entheos), 2015) — First clear statement of djent-locked double bass under his own band
 - *The Interior Wilderness* (Time Will Take Us All (Entheos), 2023) — Peak polyrhythmic complexity in the Entheos catalog
 - *An End to Everything* (An End to Everything EP (Entheos), 2024) — Demonstrates dynamic restraint in an extreme metal context
@@ -3106,7 +3104,7 @@ A: Koperweis plays at the intersection of djent, progressive metal, and technica
 A: Koperweis currently plays a DW Performance Series kit with a double 22" x 18" bass drum configuration and a DW Performance 14" x 6.5" steel snare. His cymbals are Meinl Byzance — 15" Dual Hi-Hats, 18" and 19" Extra Dry crashes, a 21" Transition Ride, and an 18" Extra Dry China. He uses a DW 9000 Series double pedal and Vic Firth American Classic 5B sticks.
 
 **Q: What is riff-locked drumming?**
-A: Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts. It's a compositional approach that bonds the drums to the arrangement instead of layering them on top of it, first documented on Animals as Leaders' "Tooth and Claw."
+A: Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts. It's a compositional approach that bonds the drums to the arrangement instead of layering them on top of it, first documented on Animals as Leaders' "Weightless" (2011).
 
 **Q: What bands has Navene Koperweis played in?**
 A: Koperweis played with the grindcore band Animosity, then joined Animals as Leaders from 2009 to 2012 during the Weightless era that helped define djent drumming. He founded Entheos in 2015 with vocalist Chaney Crabb, and has also done session and touring work with Machine Head and Job for a Cowboy.

@@ -43,7 +43,7 @@ Garstka plays **matched grip** with a relaxed, jazz-informed technique. His defi
 - **Metric Modulation Groove Shifts (Variable, Advanced):** Felt tempo shifts by subdividing existing pulses differently without changing the actual BPM. A new note grouping recontextualizes the underlying pulse — triplets make the groove feel faster without changing the click tempo. Practice shifting between quarter, triplet, and dotted-quarter subdivisions over a constant click.
 - **Dynamic Control Within Technical Density (Variable, Intermediate):** Actively shapes dynamics throughout — from brushes-level sensitivity to full power. Practice any Garstka pattern at ppp, mf, and fff; equal technical control at all three levels is the goal.
 
-**Key songs to study:** *Arithmophobia* (The Joy of Motion, 2014) · *The Future That Awaited Me* (The Joy of Motion, 2014) · *Tooth and Claw* (The Madness of Many, 2016) · *Lippincott* (The Joy of Motion, 2014)
+**Key songs to study:** *Arithmophobia* (The Madness of Many, 2016) · *The Future That Awaited Me* (The Joy of Motion, 2014) · *Tooth and Claw* (The Joy of Motion, 2014) · *Lippincott* (The Joy of Motion, 2014)
 
 ## Gear Shopping List
 

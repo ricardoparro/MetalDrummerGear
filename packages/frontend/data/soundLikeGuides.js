@@ -6030,14 +6030,14 @@ His signature approach involves treating each limb as an independent rhythmic vo
         },
         {
           name: "Displaced Hi-Hat Accent Patterns",
-          description: "Rather than locking the hi-hat to a metronomic 8th or 16th-note grid, Garstka displaces hi-hat accents to create syncopated right-hand rhythms that float over the kick/snare foundation. On 'Wave of Babies' and 'The Future That Awaited Me', the hi-hat functions as a melodic voice rather than a timekeeping device — its accents fall at rhythmically unexpected points that create tension against the underlying pulse. This approach comes directly from jazz ride cymbal technique applied to metal contexts.",
+          description: "Rather than locking the hi-hat to a metronomic 8th or 16th-note grid, Garstka displaces hi-hat accents to create syncopated right-hand rhythms that float over the kick/snare foundation. On 'The Future That Awaited Me', the hi-hat functions as a melodic voice rather than a timekeeping device — its accents fall at rhythmically unexpected points that create tension against the underlying pulse. This approach comes directly from jazz ride cymbal technique applied to metal contexts.",
           tempo: "100-160 BPM",
           difficulty: "Intermediate-Advanced",
           practiceHint: "Take a basic jazz ride cymbal pattern and move it to the hi-hat at metal tempos. The 'long-short' rhythmic feel of jazz phrasing translates to displaced accents in 16th-note contexts. Record yourself: the hi-hat should feel like it's commenting on the pulse rather than enforcing it."
         },
         {
           name: "Metric Modulation Groove Shifts",
-          description: "Animals as Leaders regularly changes the felt tempo by subdividing existing pulses differently rather than changing the actual BPM. Garstka executes these metric modulations by introducing a new note grouping that recontextualizes the underlying pulse — suddenly what was an 8th note becomes a dotted quarter, and the whole tempo feels like it has shifted up or down while the click remains constant. 'Tooth and Claw' and 'Parrhesia' demonstrate this technique at its clearest.",
+          description: "Animals as Leaders regularly changes the felt tempo by subdividing existing pulses differently rather than changing the actual BPM. Garstka executes these metric modulations by introducing a new note grouping that recontextualizes the underlying pulse — suddenly what was an 8th note becomes a dotted quarter, and the whole tempo feels like it has shifted up or down while the click remains constant. 'Tooth and Claw' demonstrates this technique at its clearest.",
           tempo: "Variable",
           difficulty: "Advanced",
           practiceHint: "Start with a simple example: play quarter notes at 120 BPM, then shift to triplets while maintaining the same click tempo. The triplets feel faster even though the BPM didn't change. This is metric modulation at its most basic. Build complexity from there."
@@ -6051,11 +6051,10 @@ His signature approach involves treating each limb as an independent rhythmic vo
         }
       ],
       keySongs: [
-        { song: "Arithmophobia", album: "The Joy of Motion", year: 2014, why: "Foundational showcase of four-way limb independence and polyrhythmic layering" },
+        { song: "Arithmophobia", album: "The Madness of Many", year: 2016, why: "Foundational showcase of four-way limb independence and polyrhythmic layering" },
         { song: "The Future That Awaited Me", album: "The Joy of Motion", year: 2014, why: "Displaced hi-hat accent technique within a polyrhythmic framework" },
-        { song: "Tooth and Claw", album: "The Madness of Many", year: 2016, why: "Metric modulation and groove shifts — tempo feels shift without BPM changing" },
-        { song: "Lippincott", album: "The Joy of Motion", year: 2014, why: "Dynamic contrast and jazz-influenced phrasing within technical metal context" },
-        { song: "Wave of Babies", album: "Weightless", year: 2011, why: "Earlier Animals as Leaders material showing the development of Garstka's predecessor's approach — essential context" }
+        { song: "Tooth and Claw", album: "The Joy of Motion", year: 2014, why: "Metric modulation and groove shifts — tempo feels shift without BPM changing" },
+        { song: "Lippincott", album: "The Joy of Motion", year: 2014, why: "Dynamic contrast and jazz-influenced phrasing within technical metal context" }
       ]
     },
     gear: {
@@ -14549,7 +14548,7 @@ This guide breaks down the technique, gear, and practice approach behind Koperwe
       signaturePatterns: [
         {
           name: "Riff-Locked Double Bass",
-          description: "Rather than applying a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — a compositional bond between drums and riff first documented on Animals as Leaders' \"Tooth and Claw\" and refined throughout Entheos's catalog.",
+          description: "Rather than applying a fixed kick template, Koperweis rewrites the double-bass figure every time the guitar riff changes — a compositional bond between drums and riff first documented on Animals as Leaders' \"Weightless\" (2011) and refined throughout Entheos's catalog.",
           tempo: "140-200 BPM",
           difficulty: "Advanced",
           practiceHint: "Take a single riff, transcribe a kick pattern that locks to its exact rhythm, then change the riff slightly and rebuild the kick pattern from scratch rather than reusing the old one."
@@ -14570,7 +14569,6 @@ This guide breaks down the technique, gear, and practice approach behind Koperwe
         }
       ],
       keySongs: [
-        { song: "Tooth and Claw", album: "Weightless (Animals as Leaders)", year: 2011, why: "Landmark early djent drumming performance that helped define the riff-locked kick approach" },
         { song: "Chemical Flashback", album: "Primal EP (Entheos)", year: 2015, why: "First clear statement of djent-locked double bass under his own band" },
         { song: "The Interior Wilderness", album: "Time Will Take Us All (Entheos)", year: 2023, why: "Peak polyrhythmic complexity in the Entheos catalog" },
         { song: "An End to Everything", album: "An End to Everything EP (Entheos)", year: 2024, why: "Demonstrates dynamic restraint in an extreme metal context" }
@@ -14726,7 +14724,7 @@ This guide breaks down the technique, gear, and practice approach behind Koperwe
       },
       {
         question: "What is riff-locked drumming?",
-        answer: "Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts. It's a compositional approach that bonds the drums to the arrangement instead of layering them on top of it, first documented on Animals as Leaders' \"Tooth and Claw.\""
+        answer: "Riff-locked drumming, as Koperweis plays it, means rewriting the double-bass kick pattern to match the exact rhythm of each guitar riff rather than applying a fixed template underneath changing parts. It's a compositional approach that bonds the drums to the arrangement instead of layering them on top of it, first documented on Animals as Leaders' \"Weightless\" (2011)."
       },
       {
         question: "What bands has Navene Koperweis played in?",

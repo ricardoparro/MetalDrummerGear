@@ -45,7 +45,7 @@ Koperweis started drumming at age 11 and cut his teeth professionally in the Bay
 **Tours:** Animals as Leaders World Tour 2011–2012
 
 **Q: What was Navene Koperweis's role in Animals as Leaders?**
-A: Koperweis joined Animals as Leaders in 2009 and recorded "Weightless" (2011), a landmark record that helped define djent's drumming vocabulary. His performance on "Tooth and Claw" introduced the riff-locked double-bass approach — rewriting the kick pattern to match each guitar riff rather than applying a fixed template — that would become his signature. Meinl Cymbals, the one brand constant across his entire career, entered the picture during this era, while his drum and hardware setup remained undocumented tour-grade gear as he built his reputation on the progressive metal festival circuit.
+A: Koperweis joined Animals as Leaders in 2009 and recorded "Weightless" (2011), a landmark record that helped define djent's drumming vocabulary. That record documented the riff-locked double-bass approach — rewriting the kick pattern to match each guitar riff rather than applying a fixed template — that would become his signature. Meinl Cymbals, the one brand constant across his entire career, entered the picture during this era, while his drum and hardware setup remained undocumented tour-grade gear as he built his reputation on the progressive metal festival circuit.
 
 - **Drums:** Various touring/session kits — no single fixed brand documented
 - **Snare:** Varied by engagement, no fixed snare documented
@@ -58,7 +58,6 @@ A: Koperweis joined Animals as Leaders in 2009 and recorded "Weightless" (2011),
 **Key developments:**
 - Joined Animals as Leaders in 2010
 - Recorded Weightless (2011), a djent-genre landmark
-- "Tooth and Claw" introduced his riff-locked double-bass technique
 - Meinl Cymbals endorsement began — the one constant across his entire career
 
 ---
@@ -137,7 +136,7 @@ A: Koperweis carried the DW Performance / Meinl Byzance rig through Entheos's "D
 A: Navene Koperweis plays a DW Performance Series kit with a DW Performance 14"x6.5" Steel snare, Meinl Byzance cymbals, and a DW 9000 Series double pedal — a rig established around Entheos's 2015 Primal EP and carried unchanged through Time Will Take Us All (2023).
 
 **Q: Was Navene Koperweis in Animals as Leaders?**
-A: Yes — Koperweis was Animals as Leaders' drummer from 2010 to 2012, recording the djent landmark "Weightless" (2011), including "Tooth and Claw," which introduced his riff-locked double-bass technique. He later returned to co-produce the band's "The Joy of Motion" (2014).
+A: Yes — Koperweis was Animals as Leaders' drummer from 2010 to 2012, recording the djent landmark "Weightless" (2011), which documented his riff-locked double-bass technique. He later returned to co-produce the band's "The Joy of Motion" (2014).
 
 **Q: What bands has Navene Koperweis played in?**
 A: Navene Koperweis has drummed for Animosity (2003–2008), Animals as Leaders (2009–2012), and Entheos (2015–present), which he founded with vocalist Chaney Crabb. He has also done session work for Whitechapel and Machine Head.

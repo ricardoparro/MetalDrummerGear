@@ -1466,7 +1466,7 @@ const drummers = [
       { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' }
     ],
     videos: [
-      { title: 'Behemoth - Blow Your Trumpets Gabriel (Live Drum Cam)', youtubeId: 'Czx-OIyrQwQ', year: 2018 },
+      { title: 'Behemoth - Blow Your Trumpets Gabriel (Official Video)', youtubeId: 'Czx-OIyrQwQ' },
       { title: 'Behemoth - Ora Pro Nobis Lucifer (Brutal Assault 2018)', youtubeId: 'JYQCNgwdMRs', year: 2018 },
       { title: 'Behemoth - Slaves Shall Serve (Drum Cam)', youtubeId: 'FM5tn8Yy10o', year: 2019 }
     ]
@@ -2845,8 +2845,7 @@ const drummers = [
     ],
     videos: [
       { title: 'Death Drummer Discussion', youtubeId: '_UQqqJ8AHGM', year: 2022 },
-      { title: 'Scavenger of Human Sorrow Drum Intro', youtubeId: 't9vOO6C3-ZU', year: 2020 },
-      { title: 'Sound of Perseverance - Drum Cover', youtubeId: 'nZDB1NW5CeY', year: 2023 }
+      { title: 'Scavenger of Human Sorrow Drum Intro', youtubeId: 't9vOO6C3-ZU', year: 2020 }
     ],
     quotes: [
       { text: "Playing with Chuck Schuldiner was the greatest musical experience of my life.", source: "Metal Maniacs", year: 2002 },
@@ -3022,7 +3021,7 @@ const drummers = [
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
     ],
     videos: [
-      { title: 'Animals as Leaders - Physical Education (Drum Playthrough)', youtubeId: '9P4GsF1zdzM', year: 2014 }
+      { title: 'Animals as Leaders - Tooth and Claw', youtubeId: '9P4GsF1zdzM' }
     ]
   },
   {
@@ -3061,7 +3060,7 @@ const drummers = [
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],
     videos: [
-      { title: 'Arch Enemy - Nemesis (Drum Cam)', youtubeId: 'n9AcG0glVu4', year: 2017 }
+      { title: 'Arch Enemy - Nemesis (Official Video)', youtubeId: 'n9AcG0glVu4' }
     ]
   },
   {

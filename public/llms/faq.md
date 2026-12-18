@@ -156,7 +156,7 @@ Richard Christy plays Pearl Masters Custom. The ex-Death / ex-Iced Earth / Charr
 Aquiles Priester plays Mapex Saturn Evolution All Maple (signature kit). The Angra / W.A.S.P. drummer rounds out the kit with Paiste Custom red-coated set incl. 18" Psychoctopus Giga Bell Ride cymbals. [see /llms/drummers/aquiles-priester.md]
 
 ### What drums does Paul Mazurkiewicz use?
-Paul Mazurkiewicz plays ddrum (listed on ddrum's artist roster; series not stated). The Cannibal Corpse drummer rounds out the kit with Zildjian (artist profile archived 2015; models and current status not confirmed) cymbals. [see /llms/drummers/paul-mazurkiewicz.md]
+Paul Mazurkiewicz plays ddrum (confirmed in his November 2017 Moshville Times interview and listed on ddrum's artist roster; series not stated). The Cannibal Corpse drummer rounds out the kit with Zildjian (artist profile archived 2015; models and current status not confirmed) cymbals. [see /llms/drummers/paul-mazurkiewicz.md]
 
 ### What drums does Mike Mangini use?
 Mike Mangini plays Pearl Reference Pure. The Godsmack (2026-present); Dream Theater (2010-2023) drummer rounds out the kit with Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 17", 18", 19" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride) cymbals. [see /llms/drummers/mike-mangini.md]

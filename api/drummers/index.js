@@ -2912,19 +2912,20 @@ const drummers = [
     image: '/images/drummers/paul-mazurkiewicz.webp',
     imageCredit: 'Photo by Markus Felix | PushingPixels, CC BY-SA 3.0, via Wikimedia Commons (RockHard Festival 2016)',
     bio: 'Paul Mazurkiewicz (born September 8, 1968) is an American drummer and co-founder of legendary death metal band Cannibal Corpse, formed in Buffalo, New York in 1988. As one of the most consistent and dedicated drummers in extreme metal, Mazurkiewicz has performed on every Cannibal Corpse album since their 1990 debut "Eaten Back to Life." His drumming style combines relentless blast beats, complex double bass patterns, and groove-oriented sections that have helped define the death metal sound. With Cannibal Corpse being the best-selling death metal band of all time, Mazurkiewicz\'s contribution to the genre is immeasurable.',
-    kitOverview: 'Paul Mazurkiewicz plays ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals. The Cannibal Corpse drummer is listed on ddrum\'s artist roster, but the roster names the brand only, so the series and shell sizes of the Paul Mazurkiewicz drum kit are not documented here. His Czarcie Kopyto artist page confirms the pedal maker without naming a model, and his Vic Firth artist page does not list a stick model; asked there why he chooses Vic Firth, he answers: "The consistency and durability is unmatched!"\n\nCymbals are the least certain part of the Paul Mazurkiewicz drum set. Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. His snare, cymbal models and drumheads are not documented in any source we have verified, so none are given. For an earlier era, Sick Drummer Magazine\'s 2007 profile listed him with Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).',
+    kitOverview: 'Paul Mazurkiewicz plays ddrum drums, Vic Firth sticks and Czarcie Kopyto pedals. The Cannibal Corpse drummer is listed on ddrum\'s artist roster, but the roster names the brand only, so the series and shell sizes of the Paul Mazurkiewicz drum kit are not documented here. Both brands are dated by his own words: in a November 2017 interview with The Moshville Times, around the release of "Red Before Black", he said "I’m still with DDrum as they’ve been supporting me for a few years now" and "I’m also still using Czarcie Kopyto pedals", adding that the pedal maker approached him at Brutal Assault and that he switched after trying the pedals on his kit at home. His Czarcie Kopyto artist page confirms the pedal maker without naming a model, and his Vic Firth artist page does not list a stick model; asked there why he chooses Vic Firth, he answers: "The consistency and durability is unmatched!"\n\nCymbals are the least certain part of the Paul Mazurkiewicz drum set. Zildjian carried an artist profile for him, archived in May 2015, which describes him as "using no triggers and a very basic cymbal set up" but names no models; whether he is still a Zildjian artist has not been confirmed. His snare, cymbal models and drumheads are not documented in any source we have verified, so none are given. For an earlier era, Sick Drummer Magazine\'s 2007 profile listed him with Tama drums, Sabian cymbals, Axis pedals and Regal Tip sticks. For the full breakdown, see the [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup).',
     sameAs: [
       'https://en.wikipedia.org/wiki/Paul_Mazurkiewicz',
       'https://www.discogs.com/artist/257779-Paul-Mazurkiewicz'
     ],
     gear: {
-      drums: 'ddrum (listed on ddrum\'s artist roster; series not stated)',
+      drums: 'ddrum (confirmed in his November 2017 Moshville Times interview and listed on ddrum\'s artist roster; series not stated)',
       cymbals: 'Zildjian (artist profile archived 2015; models and current status not confirmed)',
-      hardware: 'Czarcie Kopyto pedals (per his Czarcie Kopyto artist page; model not stated)',
+      hardware: 'Czarcie Kopyto pedals (confirmed in his November 2017 Moshville Times interview and on his Czarcie Kopyto artist page; model not stated)',
       sticks: 'Vic Firth (model not listed on his artist page)',
       verified: true,
-      verifiedAt: '2026-12-17',
+      verifiedAt: '2026-12-18',
       sources: [
+        'https://moshville.co.uk/interview/2017/11/interview-paul-mazurkiewicz-of-cannibal-corpse/',
         'https://www.ddrum.com/ddrum-artists',
         'https://vicfirth.com/blogs/artist/paul-mazurkiewicz-vf',
         'https://www.czarciekopyto.com/artist/paul-mazurkiewicz/',

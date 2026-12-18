@@ -2118,7 +2118,7 @@ This guide explores Matt's groove-first approach to modern progressive metal.`,
       keySongs: [
         { song: "Marigold", album: "Periphery III: Select Difficulty", year: 2016, why: "Perfect blend of groove and technicality" },
         { song: "Scarlet", album: "Periphery II", year: 2012, why: "Heavy with incredible pocket" },
-        { song: "Lune", album: "Periphery II", year: 2012, why: "Dynamics and feel on display" },
+        { song: "Lune", album: "Periphery III: Select Difficulty", year: 2016, why: "Dynamics and feel on display" },
         { song: "Prayer Position", album: "Periphery III: Select Difficulty", year: 2016, why: "Modern Periphery complexity" },
         { song: "Reptile", album: "Periphery IV", year: 2019, why: "Epic 17-minute progressive journey" }
       ]
@@ -2879,7 +2879,7 @@ This guide breaks down Kollias's technique, the endurance training behind his st
       ],
       keySongs: [
         { song: "Annihilation of the Wicked", album: "Annihilation of the Wicked", year: 2005, why: "Showcases sustained blast endurance across an extended track" },
-        { song: "Cast Down the Heretic", album: "Ithyphallic", year: 2007, why: "Relentless tempo with dynamic shifts between brutal sections" },
+        { song: "Cast Down the Heretic", album: "Annihilation of the Wicked", year: 2005, why: "Relentless tempo with dynamic shifts between brutal sections" },
         { song: "What Should Not Be Unearthed", album: "What Should Not Be Unearthed", year: 2015, why: "Technical complexity combined with maximum velocity" },
         { song: "Lashed to the Slave Stick", album: "Annihilation of the Wicked", year: 2005, why: "Demonstrates both speed and musicality within extreme tempo" },
         { song: "Kafir!", album: "Those Whom the Gods Detest", year: 2009, why: "Modern Nile showcasing Kollias at peak command" }
@@ -5515,7 +5515,7 @@ This guide covers Eloy's core technique — double-bass drive, dynamic control, 
         { song: "Isolation", album: "Quadra", year: 2020, why: "Blast beats integrated into groove framework — transitions are the lesson" },
         { song: "Vandal's Nest", album: "Machine Messiah", year: 2017, why: "Technical precision with explosive dynamics across tempo changes" },
         { song: "Phantom Self", album: "Machine Messiah", year: 2017, why: "Double-bass complexity within a locked groove feel" },
-        { song: "Alethea", album: "Quadra", year: 2020, why: "Dynamic control — quiet to explosive within a single song" }
+        { song: "Alethea", album: "Machine Messiah", year: 2017, why: "Dynamic control — quiet to explosive within a single song" }
       ]
     },
     gear: {
@@ -7636,7 +7636,7 @@ This guide covers Grossmann's technique in depth — classical influences, open-
       ],
       keySongs: [
         { song: "Anticosmic Overload", album: "Cosmogenesis", year: 2009, why: "Polyrhythmic construction and open-handed technique — the Grossmann blueprint" },
-        { song: "Orbital Elements", album: "Omnivium", year: 2011, why: "Classical voice-leading in fills, complex meter navigation, and ghost note application" },
+        { song: "Orbital Elements", album: "Cosmogenesis", year: 2009, why: "Classical voice-leading in fills, complex meter navigation, and ghost note application" },
         { song: "Epitaph", album: "Epitaph (Necrophagist)", year: 2004, why: "His introduction to the global extreme metal audience — precision under extreme technical pressure" },
         { song: "Euclidean Elements", album: "Omnivium", year: 2011, why: "Polyrhythmic sophistication at its most compositionally dense" },
         { song: "The Mellow Hardy Galoot", album: "The Mellow Hardy Galoot (Alkaloid)", year: 2022, why: "Most compositionally mature Grossmann recording — jazz influence fully integrated with extreme metal" }
@@ -9172,7 +9172,7 @@ Raatikainen's signature approach involves power stroke hi-hat work, guitar-synch
         { song: "Bodom Beach Terror", album: "Follow the Reaper", year: 2000, why: "Power stroke hi-hat work at its clearest — study the verse groove specifically" },
         { song: "Hate Crew Deathroll", album: "Hate Crew Deathroll", year: 2003, why: "Mid-tempo power and dynamic range — the album's title track shows his controlled authority" },
         { song: "Needled 24/7", album: "Hate Crew Deathroll", year: 2003, why: "Speed and groove in balance — fast but musical throughout" },
-        { song: "In Your Face", album: "Blooddrunk", year: 2008, why: "Later-era Jaska with expanded dynamic range and compositional sophistication" }
+        { song: "In Your Face", album: "Are You Dead Yet?", year: 2005, why: "Expanded dynamic range and compositional sophistication" }
       ]
     },
     gear: {
@@ -10168,7 +10168,7 @@ This guide breaks down the technique, gear, and practice system behind Koller's 
         { song: "Jane Doe", album: "Jane Doe", year: 2001, why: "Epic dynamic range from delicate to all-out assault" },
         { song: "Axe to Fall", album: "Axe to Fall", year: 2009, why: "Complex odd-time structures with crushing groove" },
         { song: "Dark Horse", album: "All We Love We Leave Behind", year: 2012, why: "Pure hardcore intensity with precise locking" },
-        { song: "Cruel Bloom", album: "The Dusk in Us", year: 2017, why: "Modern Koller — dynamics and density in balance" }
+        { song: "Cruel Bloom", album: "Axe to Fall", year: 2009, why: "Dynamics and density in balance" }
       ]
     },
     gear: {
@@ -12373,7 +12373,7 @@ This guide breaks down the technique, gear, and practice approach behind Lopez's
         }
       ],
       keySongs: [
-        { song: "Bleak", album: "Still Life", year: 1999, why: "Dynamic shifts from acoustic passages to crushing death metal within one song" },
+        { song: "Bleak", album: "Blackwater Park", year: 2001, why: "Dynamic shifts from acoustic passages to crushing death metal within one song" },
         { song: "The Drapery Falls", album: "Blackwater Park", year: 2001, why: "Ghost-note density and brush-influenced touch across a genre-defining track" },
         { song: "Wreath", album: "Deliverance", year: 2002, why: "Odd-meter groove integration inside a relentless, heavy arrangement" },
         { song: "Ghost of Perdition", album: "Ghost Reveries", year: 2005, why: "Final Opeth album — the full range of Lopez's dynamic vocabulary on display" }
@@ -13595,7 +13595,7 @@ This guide breaks down the technique, gear, and practice system behind Bent's so
       ],
       keySongs: [
         { song: "The Sin and the Sentence", album: "The Sin and the Sentence", year: 2017, why: "Bent's studio debut with Trivium showcases his blast beat clarity and riff-lock precision" },
-        { song: "Betrayer", album: "What the Dead Men Say", year: 2020, why: "Demonstrates his ability to shift between technical passages and arena-ready groove" },
+        { song: "Betrayer", album: "The Sin and the Sentence", year: 2017, why: "Demonstrates his ability to shift between technical passages and arena-ready groove" },
         { song: "In the Court of the Dragon", album: "In the Court of the Dragon", year: 2021, why: "Progressive song structures highlight his song-serving fill approach" },
         { song: "Struck Dead", album: "Struck Dead", year: 2025, why: "His final album with Trivium, capturing eight years of rhythmic development" }
       ]

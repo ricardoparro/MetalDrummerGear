@@ -499,7 +499,7 @@ Matt uses matched grip with emphasis on wrist control and finesse. His technique
 
 - *Marigold* (Periphery III: Select Difficulty, 2016) — Perfect blend of groove and technicality
 - *Scarlet* (Periphery II, 2012) — Heavy with incredible pocket
-- *Lune* (Periphery II, 2012) — Dynamics and feel on display
+- *Lune* (Periphery III: Select Difficulty, 2016) — Dynamics and feel on display
 - *Prayer Position* (Periphery III: Select Difficulty, 2016) — Modern Periphery complexity
 - *Reptile* (Periphery IV, 2019) — Epic 17-minute progressive journey
 
@@ -645,7 +645,7 @@ Kollias uses matched grip with a highly refined wrist technique for both hands a
 ### Key Songs to Study
 
 - *Annihilation of the Wicked* (Annihilation of the Wicked, 2005) — Showcases sustained blast endurance across an extended track
-- *Cast Down the Heretic* (Ithyphallic, 2007) — Relentless tempo with dynamic shifts between brutal sections
+- *Cast Down the Heretic* (Annihilation of the Wicked, 2005) — Relentless tempo with dynamic shifts between brutal sections
 - *What Should Not Be Unearthed* (What Should Not Be Unearthed, 2015) — Technical complexity combined with maximum velocity
 - *Lashed to the Slave Stick* (Annihilation of the Wicked, 2005) — Demonstrates both speed and musicality within extreme tempo
 - *Kafir!* (Those Whom the Gods Detest, 2009) — Modern Nile showcasing Kollias at peak command
@@ -1124,7 +1124,7 @@ Eloy plays matched grip with a powerful, upright technique that generates both s
 - *Isolation* (Quadra, 2020) — Blast beats integrated into groove framework — transitions are the lesson
 - *Vandal's Nest* (Machine Messiah, 2017) — Technical precision with explosive dynamics across tempo changes
 - *Phantom Self* (Machine Messiah, 2017) — Double-bass complexity within a locked groove feel
-- *Alethea* (Quadra, 2020) — Dynamic control — quiet to explosive within a single song
+- *Alethea* (Machine Messiah, 2017) — Dynamic control — quiet to explosive within a single song
 
 ### Gear Setup
 
@@ -1563,7 +1563,7 @@ Grossmann's technique synthesizes classical percussion training, jazz polyrhythm
 ### Key Songs to Study
 
 - *Anticosmic Overload* (Cosmogenesis, 2009) — Polyrhythmic construction and open-handed technique — the Grossmann blueprint
-- *Orbital Elements* (Omnivium, 2011) — Classical voice-leading in fills, complex meter navigation, and ghost note application
+- *Orbital Elements* (Cosmogenesis, 2009) — Classical voice-leading in fills, complex meter navigation, and ghost note application
 - *Epitaph* (Epitaph (Necrophagist), 2004) — His introduction to the global extreme metal audience — precision under extreme technical pressure
 - *Euclidean Elements* (Omnivium, 2011) — Polyrhythmic sophistication at its most compositionally dense
 - *The Mellow Hardy Galoot* (The Mellow Hardy Galoot (Alkaloid), 2022) — Most compositionally mature Grossmann recording — jazz influence fully integrated with extreme metal
@@ -1883,7 +1883,7 @@ Raatikainen's technique is rooted in European metal drumming traditions — cont
 - *Bodom Beach Terror* (Follow the Reaper, 2000) — Power stroke hi-hat work at its clearest — study the verse groove specifically
 - *Hate Crew Deathroll* (Hate Crew Deathroll, 2003) — Mid-tempo power and dynamic range — the album's title track shows his controlled authority
 - *Needled 24/7* (Hate Crew Deathroll, 2003) — Speed and groove in balance — fast but musical throughout
-- *In Your Face* (Blooddrunk, 2008) — Later-era Jaska with expanded dynamic range and compositional sophistication
+- *In Your Face* (Are You Dead Yet?, 2005) — Expanded dynamic range and compositional sophistication
 
 ### Gear Setup
 
@@ -2095,7 +2095,7 @@ Koller plays matched grip with heavy, direct strokes. His blast beats are fast a
 - *Jane Doe* (Jane Doe, 2001) — Epic dynamic range from delicate to all-out assault
 - *Axe to Fall* (Axe to Fall, 2009) — Complex odd-time structures with crushing groove
 - *Dark Horse* (All We Love We Leave Behind, 2012) — Pure hardcore intensity with precise locking
-- *Cruel Bloom* (The Dusk in Us, 2017) — Modern Koller — dynamics and density in balance
+- *Cruel Bloom* (Axe to Fall, 2009) — Dynamics and density in balance
 
 ### Gear Setup
 
@@ -2564,7 +2564,7 @@ Lopez's technique is built around seamless transitions between extreme metal bru
 
 ### Key Songs to Study
 
-- *Bleak* (Still Life, 1999) — Dynamic shifts from acoustic passages to crushing death metal within one song
+- *Bleak* (Blackwater Park, 2001) — Dynamic shifts from acoustic passages to crushing death metal within one song
 - *The Drapery Falls* (Blackwater Park, 2001) — Ghost-note density and brush-influenced touch across a genre-defining track
 - *Wreath* (Deliverance, 2002) — Odd-meter groove integration inside a relentless, heavy arrangement
 - *Ghost of Perdition* (Ghost Reveries, 2005) — Final Opeth album — the full range of Lopez's dynamic vocabulary on display
@@ -2824,7 +2824,7 @@ Bent plays matched grip with a clean, controlled stroke honed in technical death
 ### Key Songs to Study
 
 - *The Sin and the Sentence* (The Sin and the Sentence, 2017) — Bent's studio debut with Trivium showcases his blast beat clarity and riff-lock precision
-- *Betrayer* (What the Dead Men Say, 2020) — Demonstrates his ability to shift between technical passages and arena-ready groove
+- *Betrayer* (The Sin and the Sentence, 2017) — Demonstrates his ability to shift between technical passages and arena-ready groove
 - *In the Court of the Dragon* (In the Court of the Dragon, 2021) — Progressive song structures highlight his song-serving fill approach
 - *Struck Dead* (Struck Dead, 2025) — His final album with Trivium, capturing eight years of rhythmic development
 

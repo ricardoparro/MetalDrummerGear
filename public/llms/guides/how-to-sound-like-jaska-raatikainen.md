@@ -40,7 +40,7 @@ Raatikainen plays **matched grip** with full arm strokes on accent beats and wri
 - **Power Stroke Hi-Hat Patterns (140–180 BPM, Intermediate):** Hi-hat strokes with consistent, authoritative weight on every 8th note position — no ghost strokes, no light filler hits. Every stroke is deliberate and heard in the mix. Build an even base at identical volume for all 8th notes, then add accent patterns on top. The deliberate, even approach is what gives Jaska's hi-hat presence and authority.
 - **Neoclassical Metal Fill (Variable, Advanced):** Tom fills that mirror the intervallic direction of Laiho's guitar runs — descending guitar melody = descending tom pattern; ascending melody = ascending toms. The fills occupy specific structural positions in the composition and serve the melodic development rather than functioning as pure technical display. Know the guitar melody before constructing the fill.
 
-**Key songs to study:** *Follow the Reaper* (Follow the Reaper, 2000) · *Bodom Beach Terror* (Follow the Reaper, 2000) · *Hate Crew Deathroll* (Hate Crew Deathroll, 2003) · *Needled 24/7* (Hate Crew Deathroll, 2003) · *In Your Face* (Blooddrunk, 2008)
+**Key songs to study:** *Follow the Reaper* (Follow the Reaper, 2000) · *Bodom Beach Terror* (Follow the Reaper, 2000) · *Hate Crew Deathroll* (Hate Crew Deathroll, 2003) · *Needled 24/7* (Hate Crew Deathroll, 2003) · *In Your Face* (Are You Dead Yet?, 2005)
 
 ## Gear Shopping List
 

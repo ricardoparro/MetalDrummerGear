@@ -40,7 +40,7 @@ Matt uses **matched grip** with emphasis on wrist control and finesse. He modifi
 - **Djent-Pocket Fusion (100–160 BPM, Advanced):** Matt's djent grooves have actual pocket — they make you want to move despite complexity. Practice the feel, not just the notes. Record yourself and listen for groove rather than just accuracy.
 - **Linear Patterns (Variable, Intermediate):** Matt often uses linear (no simultaneous hits) patterns creating sophisticated textures. Practice standard paradiddles applied to kit: R=crash, L=snare, feet=kick. Create variations.
 
-**Key songs to study:** *Marigold* (Periphery III: Select Difficulty, 2016) · *Scarlet* (Periphery II, 2012) · *Lune* (Periphery II, 2012) · *Prayer Position* (Periphery III: Select Difficulty, 2016) · *Reptile* (Periphery IV, 2019)
+**Key songs to study:** *Marigold* (Periphery III: Select Difficulty, 2016) · *Scarlet* (Periphery II, 2012) · *Lune* (Periphery III: Select Difficulty, 2016) · *Prayer Position* (Periphery III: Select Difficulty, 2016) · *Reptile* (Periphery IV, 2019)
 
 ## Gear Shopping List
 

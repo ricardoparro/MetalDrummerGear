@@ -42,7 +42,7 @@ Bent plays **matched grip** with a compact, controlled stroke honed in technical
 - **Riff-Locked Double Bass (160–200 BPM, Advanced):** Double bass patterns that mirror Trivium's guitar riffs note for note rather than defaulting to straight 16ths.
 - **Song-Serving Fills (Variable, Intermediate-Advanced):** Compact fills that punctuate structural transitions and lead directly into the next section's downbeat.
 
-**Key songs to study:** *The Sin and the Sentence* (The Sin and the Sentence, 2017) · *Betrayer* (What the Dead Men Say, 2020) · *In the Court of the Dragon* (In the Court of the Dragon, 2021) · *Struck Dead* (Struck Dead, 2025)
+**Key songs to study:** *The Sin and the Sentence* (The Sin and the Sentence, 2017) · *Betrayer* (The Sin and the Sentence, 2017) · *In the Court of the Dragon* (In the Court of the Dragon, 2021) · *Struck Dead* (Struck Dead, 2025)
 
 ## Gear Shopping List
 

@@ -39,7 +39,7 @@ Eloy uses **matched grip** with a powerful, upright technique that balances spee
 - **Explosive Blast Beats (180–210 BPM, Advanced):** Even-velocity alternating hits between snare and kick. Build from 120 BPM with matching volumes between hands and feet before increasing speed. Every note must be distinct — blur means the dynamics are uneven.
 - **Brazilian Groove Pocket (100–140 BPM, Intermediate):** Heavy, deliberate kick placement with syncopated snare accents. Focus on weight of each hit rather than tempo. Record yourself: the groove should feel physical, not merely metronomic.
 
-**Key songs to study:** *Means To An End* (Quadra, 2020) · *Isolation* (Quadra, 2020) · *Vandal's Nest* (Machine Messiah, 2017) · *Phantom Self* (Machine Messiah, 2017) · *Alethea* (Quadra, 2020)
+**Key songs to study:** *Means To An End* (Quadra, 2020) · *Isolation* (Quadra, 2020) · *Vandal's Nest* (Machine Messiah, 2017) · *Phantom Self* (Machine Messiah, 2017) · *Alethea* (Machine Messiah, 2017)
 
 ## Gear Shopping List
 

@@ -255,11 +255,6 @@ export const articles = {
         "youtubeId": "K6_zsJ8KPP0",
         "title": "Angel of Death - Live 1986",
         "description": "Era-appropriate live performance"
-      },
-      {
-        "youtubeId": "vOd-T58qHLA",
-        "title": "Raining Blood - Live Performance",
-        "description": "Classic song live execution"
       }
     ],
     "relatedAlbums": [
@@ -2692,11 +2687,6 @@ export const articles = {
         "youtubeId": "3ivOfkqFmxg",
         "title": "War Ensemble - Drum Cam (Yankee Stadium)",
         "description": "Later Slayer period showing evolved setup"
-      },
-      {
-        "youtubeId": "vOd-T58qHLA",
-        "title": "Raining Blood - Live Performance",
-        "description": "Iconic song live execution"
       }
     ],
     "quotes": [

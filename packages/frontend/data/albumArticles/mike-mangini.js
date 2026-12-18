@@ -280,11 +280,6 @@ export const articles = {
     },
     "videos": [
       {
-        "youtubeId": "n-DKs0qfdEk",
-        "title": "Dream Theater - On the Backs of Angels",
-        "description": "Mangini's Grammy-nominated Dream Theater debut"
-      },
-      {
         "youtubeId": "RoVAUUFjl0I",
         "title": "Mike Mangini World Record Performance",
         "description": "The drumming speed that made history"

@@ -941,11 +941,6 @@ export const articles = {
         "youtubeId": "DU_ggFovJNo",
         "title": "Blackened - Seattle 1989",
         "description": "Era-appropriate live performance"
-      },
-      {
-        "youtubeId": "Ag1o3koTLWM",
-        "title": "One - Live Seattle 1989",
-        "description": "Full performance from the Damaged Justice Tour"
       }
     ],
     "relatedAlbums": [

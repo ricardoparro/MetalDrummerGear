@@ -1155,11 +1155,6 @@ export const articles = {
         "youtubeId": "qc98u-eGzlc",
         "title": "Bleed - Official Music Video",
         "description": "The legendary track in full, studio video"
-      },
-      {
-        "youtubeId": "lCHM1do5Vqw",
-        "title": "Bleed - Live at Wacken",
-        "description": "Live performance demonstrating consistency"
       }
     ],
     "relatedAlbums": [

@@ -44,5 +44,10 @@
     "date": "2026-12-17",
     "slot": "late",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11792"
+  },
+  "gavin-harrison": {
+    "date": "2026-12-18",
+    "slot": "early",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11817"
   }
 }

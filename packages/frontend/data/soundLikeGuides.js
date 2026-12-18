@@ -6789,7 +6789,7 @@ Focus (1993), with Cynic, pushed even further into jazz-fusion territory. Reiner
       title: "The Architect of Gothenburg's Most Melodic Blast Beats",
       content: `Daniel Erlandsson (born May 22, 1976, in Malmö, Sweden) has been the rhythmic backbone of Arch Enemy since co-founding the band in 1995. Over a career spanning more than three decades and eleven studio albums — from Black Earth (1996) through Deceivers (2022) — he has refined a style that does something most metal drummers struggle to achieve: making extreme aggression sound melodic.
 
-What distinguishes Erlandsson from other melodic death metal drummers is his dynamic intelligence. He doesn't simply play blast beats behind melodic guitar lines — he sculpts the rhythm to serve the melody. On "We Will Rise" from Wages of Sin (2001), his thundering half-time groove creates space for Angela Gossow's vocals while his fills anticipate the chord changes with uncanny precision. On "Nemesis" from Doomsday Machine (2005), he navigates tempo shifts and builds with the kind of controlled intensity that makes a 220 BPM blast feel like a release rather than an attack.
+What distinguishes Erlandsson from other melodic death metal drummers is his dynamic intelligence. He doesn't simply play blast beats behind melodic guitar lines — he sculpts the rhythm to serve the melody. On "We Will Rise" from Anthems of Rebellion (2003), his thundering half-time groove creates space for Angela Gossow's vocals while his fills anticipate the chord changes with uncanny precision. On "Nemesis" from Doomsday Machine (2005), he navigates tempo shifts and builds with the kind of controlled intensity that makes a 220 BPM blast feel like a release rather than an attack.
 
 Erlandsson also carries a notable distinction: his precision is so reliable that he has been called upon as a live drummer for both Carcass and In Flames — bands whose drummers have very different styles. That adaptability speaks to his fundamentals. He plays everything correctly first, then adds personality.
 
@@ -6845,9 +6845,9 @@ This guide covers Daniel's technique across Arch Enemy's melodic death metal cat
       ],
       keySongs: [
         { song: "Nemesis", album: "Doomsday Machine", year: 2005, why: "Showcases tempo navigation, dynamic builds, and controlled blast-to-groove transitions" },
-        { song: "We Will Rise", album: "Wages of Sin", year: 2001, why: "Half-time groove mastery — deliberate, powerful, and melodically aware" },
-        { song: "Silverwing", album: "Wages of Sin", year: 2001, why: "Classic Gothenburg blast beat delivery — controlled and melodic simultaneously" },
-        { song: "My Apocalypse", album: "Rise of the Tyrant", year: 2007, why: "Dense arrangement with blast beats, double-bass runs, and half-time groove in one track" },
+        { song: "We Will Rise", album: "Anthems of Rebellion", year: 2003, why: "Half-time groove mastery — deliberate, powerful, and melodically aware" },
+        { song: "Silverwing", album: "Burning Bridges", year: 1999, why: "Classic Gothenburg blast beat delivery — controlled and melodic simultaneously" },
+        { song: "My Apocalypse", album: "Doomsday Machine", year: 2005, why: "Dense arrangement with blast beats, double-bass runs, and half-time groove in one track" },
         { song: "War Eternal", album: "War Eternal", year: 2014, why: "Modern Arch Enemy production — clearest example of his drum sound with Alissa White-Gluz era" }
       ]
     },

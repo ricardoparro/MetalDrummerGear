@@ -9,7 +9,7 @@
 
 Daniel Erlandsson (born May 22, 1976, in Malmö, Sweden) has been the rhythmic backbone of Arch Enemy since co-founding the band in 1995. Over a career spanning more than three decades and eleven studio albums — from Black Earth (1996) through Deceivers (2022) — he has refined a style that does something most metal drummers struggle to achieve: making extreme aggression sound melodic.
 
-What distinguishes Erlandsson from other melodic death metal drummers is his dynamic intelligence. He doesn't simply play blast beats behind melodic guitar lines — he sculpts the rhythm to serve the melody. On "We Will Rise" from Wages of Sin (2001), his thundering half-time groove creates space for the vocals while his fills anticipate chord changes with uncanny precision. On "Nemesis" from Doomsday Machine (2005), he navigates tempo shifts and dynamic builds with controlled intensity that makes a 220 BPM blast feel like a release rather than an attack.
+What distinguishes Erlandsson from other melodic death metal drummers is his dynamic intelligence. He doesn't simply play blast beats behind melodic guitar lines — he sculpts the rhythm to serve the melody. On "We Will Rise" from Anthems of Rebellion (2003), his thundering half-time groove creates space for the vocals while his fills anticipate chord changes with uncanny precision. On "Nemesis" from Doomsday Machine (2005), he navigates tempo shifts and dynamic builds with controlled intensity that makes a 220 BPM blast feel like a release rather than an attack.
 
 Erlandsson also carries a notable distinction: his precision is so reliable that he has been called upon as a live drummer for both Carcass and In Flames — bands whose drummers have very different styles. His brother Adrian Erlandsson plays with At The Gates — together, the two brothers essentially defined the rhythmic approach of the Gothenburg melodic death metal scene.
 
@@ -45,7 +45,7 @@ Erlandsson uses **matched grip** with an efficient, compact wrist technique. His
 - **Transitional Fill Architecture (Variable, Intermediate-Advanced):** Fills structured around chord changes, not rhythmic cycles. Erlandsson anticipates section changes 1-2 beats ahead with tom runs that mirror the melodic movement of the guitar. Study fills by identifying the chord change first, then understanding how the fill approaches it.
 - **Double-Bass Groove Runs (140–170 BPM, Intermediate-Advanced):** Continuous 16th-note double bass under hi-hat or ride patterns. The double bass is a metronomic foundation — perfectly even notes, locked to the hi-hat, creating driving forward momentum rather than a speed showcase.
 
-**Key songs to study:** *Nemesis* (Doomsday Machine, 2005) · *We Will Rise* (Wages of Sin, 2001) · *Silverwing* (Wages of Sin, 2001) · *My Apocalypse* (Rise of the Tyrant, 2007) · *War Eternal* (War Eternal, 2014)
+**Key songs to study:** *Nemesis* (Doomsday Machine, 2005) · *We Will Rise* (Anthems of Rebellion, 2003) · *Silverwing* (Burning Bridges, 1999) · *My Apocalypse* (Doomsday Machine, 2005) · *War Eternal* (War Eternal, 2014)
 
 ## Gear Shopping List
 

@@ -1455,9 +1455,9 @@ Erlandsson uses matched grip with an upright posture and deliberate arm incorpor
 ### Key Songs to Study
 
 - *Nemesis* (Doomsday Machine, 2005) — Showcases tempo navigation, dynamic builds, and controlled blast-to-groove transitions
-- *We Will Rise* (Wages of Sin, 2001) — Half-time groove mastery — deliberate, powerful, and melodically aware
-- *Silverwing* (Wages of Sin, 2001) — Classic Gothenburg blast beat delivery — controlled and melodic simultaneously
-- *My Apocalypse* (Rise of the Tyrant, 2007) — Dense arrangement with blast beats, double-bass runs, and half-time groove in one track
+- *We Will Rise* (Anthems of Rebellion, 2003) — Half-time groove mastery — deliberate, powerful, and melodically aware
+- *Silverwing* (Burning Bridges, 1999) — Classic Gothenburg blast beat delivery — controlled and melodic simultaneously
+- *My Apocalypse* (Doomsday Machine, 2005) — Dense arrangement with blast beats, double-bass runs, and half-time groove in one track
 - *War Eternal* (War Eternal, 2014) — Modern Arch Enemy production — clearest example of his drum sound with Alissa White-Gluz era
 
 ### Gear Setup

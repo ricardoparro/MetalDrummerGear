@@ -42,7 +42,7 @@ Frost plays **heel-up double kick** on both feet, delivering sustained blast bea
 - **Tremolo Rhythm Patterns (180–220 BPM, Advanced):** Rapid, repetitive hi-hat and kick figures that mirror Satyricon's tremolo-picked guitar riffs. Loop a tremolo riff and build a hand/foot pattern that locks to its picking rate.
 - **Heel-Up Double Kick Endurance (200–240 BPM, Advanced):** Ankle-driven double kick that sustains velocity without leg fatigue. Practice heel-up single strokes on one pedal for 2-minute stretches.
 
-**Key songs to study:** *Mother North* (Nemesis Divina, 1996) · *K.I.N.G.* (Volcano, 2002) · *The Pentagram Burns* (Nemesis Divina, 1996) · *Now, Diabolical* (Now, Diabolical, 2006) · *Our World, It Rumbles Tonight* (Satyricon, 2013)
+**Key songs to study:** *Mother North* (Nemesis Divina, 1996) · *K.I.N.G.* (Now, Diabolical, 2006) · *The Pentagram Burns* (Now, Diabolical, 2006) · *Now, Diabolical* (Now, Diabolical, 2006) · *Our World, It Rumbles Tonight* (Satyricon, 2013)
 
 ## Gear Shopping List
 

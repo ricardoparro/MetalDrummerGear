@@ -38,8 +38,8 @@ Chris Adler, born in 1972 in Washington, D.C., is best known as the co-founder a
 
 **Watch:**
 
-- Lamb of God - Laid to Rest (Live Drum Cam) (2018)
-- Lamb of God - Redneck (Live Drum Cam) (2016)
+- Lamb of God - Redneck (Official Video) (2009)
+- Lamb of God - Laid to Rest (Official Video) (2011)
 - Lamb of God - Blood of the Scribe (Modern Drummer) (2005)
 
 ## Gear Comparison
@@ -76,4 +76,4 @@ A: Brann Dailor uses Meinl Byzance Series (14" Dark Hi-Hats, 18" & 19" Brilliant
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

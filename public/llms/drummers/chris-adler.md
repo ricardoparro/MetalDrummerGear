@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Mapex"
 profile_url: "https://metalforge.io/drummer/chris-adler"
 source: "https://metalforge.io"
-last_updated: "2026-12-05"
+last_updated: "2026-12-18"
 ---
 
 # Chris Adler — Drum Kit & Gear Setup
@@ -117,8 +117,8 @@ Chris Adler's drumming style blends thrash metal aggression with groove metal's 
 
 ## Notable Performances
 
-- Lamb of God - Laid to Rest (Live Drum Cam) (2018)
-- Lamb of God - Redneck (Live Drum Cam) (2016)
+- Lamb of God - Redneck (Official Video) (2009)
+- Lamb of God - Laid to Rest (Official Video) (2011)
 - Lamb of God - Blood of the Scribe (Modern Drummer) (2005)
 
 ## Frequently Asked Questions
@@ -238,4 +238,4 @@ Dated brand-endorsement timeline: [Chris Adler's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

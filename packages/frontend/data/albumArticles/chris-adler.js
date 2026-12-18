@@ -1561,13 +1561,7 @@ export const articles = {
         }
       ]
     },
-    "videos": [
-      {
-        "youtubeId": "PjACk_dw1v8",
-        "title": "Omerta - Official Video",
-        "description": "Dynamic contrast from soft to crushing"
-      }
-    ],
+    "videos": [],
     "relatedAlbums": [
       "as-the-palaces-burn-drum-setup",
       "vulgar-display-of-power-drum-setup",

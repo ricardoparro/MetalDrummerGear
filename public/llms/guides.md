@@ -2771,8 +2771,8 @@ Cruz's playing combines Lamb of God's established groove-metal foundation with a
 
 ### Key Songs to Study
 
-- *Memento Mori* (Omens (Lamb of God), 2022) — Explosive dynamics and precise riff-locked groove define this standout track
-- *Nevermore* (Lamb of God (Lamb of God), 2020) — Cruz's studio debut with the band showcases his syncopated groove-lock approach
+- *Memento Mori* (Lamb of God (Lamb of God), 2020) — Explosive dynamics and precise riff-locked groove define this standout track
+- *Nevermore* (Omens (Lamb of God), 2022) — Showcases his syncopated groove-lock approach
 - *Laid to Rest* (Ashes of the Wake (live performance), 2022) — Cruz performing Chris Adler's catalog live shows his versatility across eras
 - *Ditch* (Omens (Lamb of God), 2022) — Precise double bass work locked tightly with the riff's rhythmic subdivisions
 
@@ -2795,7 +2795,7 @@ A: Cruz plays a Ludwig drum kit with a 14" x 6.5" Ludwig Black Beauty brass snar
 A: Cruz built his reputation through extensive touring and recording with Winds of Plague and Prong, developing the reliability, power, and versatility that made him a natural fit to handle Chris Adler's technical catalog live while bringing his own explosive dynamics to new Lamb of God material.
 
 **Q: What songs best showcase Art Cruz's technique?**
-A: "Memento Mori" and "Ditch" from 2022's "Omens" showcase his explosive dynamic drops and precise, riff-locked double bass work, while "Nevermore" from the 2020 self-titled album marks his studio debut with the band.
+A: "Memento Mori" from the 2020 self-titled album, his first with the band, showcases his explosive dynamic drops, and "Ditch" from 2022's "Omens" his precise, riff-locked double bass work, while "Nevermore", also from "Omens", shows his syncopated groove-lock approach.
 
 **Q: What should I practice first to sound like Art Cruz?**
 A: Start with the Riff-Lock Precision Drill — learning a groove-metal riff's exact syncopated accents by ear, then building a drum pattern that reinforces those specific accents. Cruz's power comes from precision locked to the riff, not raw speed or force.

@@ -43,7 +43,7 @@ Dee plays **matched grip** with a physical, arm-led technique that generates sig
 - **Aggressive Right-Hand Crash Accents (Variable, Beginner-Intermediate):** Full-arm crash strokes that bury the stick into the cymbal for maximum attack. Combined with simultaneous kick hits (crash-kick) on phrase boundaries. A quiet crash on a loud groove disappears; use full arm strokes aimed at the bell or upper bow for maximum projection.
 - **Double Bass Drive in Straight Rock Context (160–200 BPM, Intermediate):** Both feet alternate to create a constant 8th-note kick stream beneath the groove on faster songs. Straight and even — pure propulsion, not technical display. Develop left foot to match right foot at equal weight before combining.
 
-**Key songs to study:** *Sacrifice* (Sacrifice, 1995) · *Just 'Cos You Got the Power* (Bastards, 1993) · *Orgasmatron (Live)* (Everything Louder Than Everyone Else, 1999) · *Rock 'n' Roll* (Snake Bite Love, 1998)
+**Key songs to study:** *Sacrifice* (Sacrifice, 1995) · *Orgasmatron (Live)* (Everything Louder Than Everyone Else, 1999)
 
 ## Gear Shopping List
 
@@ -81,7 +81,7 @@ A: Dee's signature is powerful straight-ahead rock timing combined with floor to
 A: Philthy Animal Taylor (Motörhead's original drummer) played with a looser, more chaotic feel that matched the early Motörhead's raw energy. Dee brought greater technical precision, more deliberate fill placement, and more consistent controlled power. Where Taylor's playing had a loose urgency, Dee's has controlled authority — the same aggression, more precisely channeled.
 
 **Q: What are the best Motörhead songs to study Mikkey Dee's drumming?**  
-A: Start with tracks from Bastards (1993) and Sacrifice (1995) — his earliest Motörhead albums in their most direct form. 'Just 'Cos You Got the Power' and 'Sacrifice' demonstrate his ride-driven groove and floor tom fills. For live performance, Everything Louder Than Everyone Else (1999) captures his full-power approach at Motörhead's classic velocity.
+A: Start with tracks from Bastards (1993) and Sacrifice (1995) — his earliest Motörhead albums in their most direct form. The title track 'Sacrifice' demonstrates his straight-ahead power groove. For live performance, Everything Louder Than Everyone Else (1999) captures his full-power approach at Motörhead's classic velocity.
 
 ---
 

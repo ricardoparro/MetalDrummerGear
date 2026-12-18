@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-17
+# Last Updated: 2026-12-18
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -6895,11 +6895,6 @@ A: Scott Travis uses Remo drumheads across his ddrum Dominion Series drum kit an
 - [Paiste](https://www.paiste.com)
 - [Judas Priest Official](https://www.judaspriest.com)
 - [Wikipedia: Scott Travis](https://en.wikipedia.org/wiki/Scott_Travis)
-
-### Featured Videos
-- Painkiller - Live (2015 Drum Cam) (2015): https://youtube.com/watch?v=WS6-vI70oc0
-- Judas Priest - Firepower Tour (Drum Cam) (2018): https://youtube.com/watch?v=nKDgFCojiT8
-- Judas Priest - Breaking the Law (Live) (2015): https://youtube.com/watch?v=L397TWLwrUU
 
 ---
 
@@ -24080,4 +24075,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-17
+# Generated: 2026-12-18

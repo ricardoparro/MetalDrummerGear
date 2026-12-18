@@ -2506,11 +2506,7 @@ const drummers = [
       { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],
-    videos: [
-      { title: 'Painkiller - Live (2015 Drum Cam)', youtubeId: 'WS6-vI70oc0', year: 2015 },
-      { title: 'Judas Priest - Firepower Tour (Drum Cam)', youtubeId: 'nKDgFCojiT8', year: 2018 },
-      { title: 'Judas Priest - Breaking the Law (Live)', youtubeId: 'L397TWLwrUU', year: 2015 }
-    ],
+    videos: [],
     quotes: [
       { text: "Painkiller was a turning point for the band and for me. We pushed each other to new limits.", source: "Drum! Magazine", year: 2012 },
       { text: "Speed is nothing without control. You have to master both.", source: "Modern Drummer", year: 2018 }

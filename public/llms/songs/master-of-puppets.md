@@ -22,7 +22,7 @@ Full drum-setup breakdown: [Master of Puppets Drum Setup: Lars Ulrich's Gear Bre
 
 ## Video
 
-[Master of Puppets - Live](https://www.youtube.com/watch?v=xnKhsTXoKCI)
+[Master of Puppets (lyric video)](https://www.youtube.com/watch?v=xnKhsTXoKCI)
 
 ## FAQ
 
@@ -51,4 +51,4 @@ GetSongBPM/SongBPM half-time reading (105-110) doubled to match the universally 
 
 **More resources:** [Metal Songs Database](https://metalforge.io/songs) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

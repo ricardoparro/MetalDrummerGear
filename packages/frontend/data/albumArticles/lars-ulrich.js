@@ -241,14 +241,9 @@ export const articles = {
     },
     "videos": [
       {
-        "youtubeId": "xnKhsTXoKCI",
-        "title": "Master of Puppets - Live (Seattle 1989)",
-        "description": "Classic live performance showing Lars's setup"
-      },
-      {
         "youtubeId": "E0ozmU9cJDg",
-        "title": "Battery - Official Music Video",
-        "description": "Studio footage from the Master of Puppets era"
+        "title": "Master of Puppets (Remastered) - Official Audio",
+        "description": "Official audio of the title track"
       },
       {
         "youtubeId": "A96QtqEpqUA",
@@ -577,14 +572,9 @@ export const articles = {
     },
     "videos": [
       {
-        "youtubeId": "xnKhsTXoKCI",
-        "title": "Enter Sandman - Live 2021",
-        "description": "Modern era show with current setup"
-      },
-      {
         "youtubeId": "uhBHL3v4d3I",
-        "title": "Battery - Live Performance",
-        "description": "Thrash era speed and endurance on display"
+        "title": "Hardwired - Official Music Video",
+        "description": "Official video for the 2016 single"
       }
     ],
     "quotes": [
@@ -1268,11 +1258,6 @@ export const articles = {
         "youtubeId": "CD-E-LDc384",
         "title": "Enter Sandman - Official Music Video",
         "description": "The defining Black Album video — Lars's groove on full display"
-      },
-      {
-        "youtubeId": "WM8bTdBs-cw",
-        "title": "Sad But True - Official Music Video",
-        "description": "Half-time groove showcase — the Black Album snare sound at its most prominent"
       },
       {
         "youtubeId": "tAGnKpE4NCI",
@@ -2482,13 +2467,7 @@ export const articles = {
         }
       ]
     },
-    "videos": [
-      {
-        "youtubeId": "WM8bTdBs-cw",
-        "title": "Metallica - That Was Just Your Life (Official)",
-        "description": "Official music video for the Death Magnetic opener"
-      }
-    ],
+    "videos": [],
     "relatedAlbums": [
       "master-of-puppets-drum-setup",
       "and-justice-for-all-drum-setup"

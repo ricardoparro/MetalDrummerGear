@@ -21303,3 +21303,38 @@ Bank 22 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 3. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 4. Downstream, one module per issue, only after the root merges: Talley (after #11785), Mazurkiewicz, Reinert (check the #11569 event page first), Chris Turner, Tim Yeung, Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
 5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.
+
+## 2026-12-18 ~01:xx UTC run (bank-capped — 3 proposals filed: #11805, #11806, #11807)
+
+### Context
+Bank 27 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + 9 already `ai-fix`, unmerged: #11785, #11796–#11803) → 30 after filing. 0 open PRs. Friday — drum-chair watch skipped (next Monday 2026-12-21). No open `[Guitar/…]`, `[Rig review/…]` or `[Drum review/…]` at start; no guitar issue created yet this UTC day. Metrics fresh (01:02 UTC).
+
+### Guitar lane
+- `[Guitar/javier-reyes]` — skipped, portrait gate (fifth check). No Commons file or category names him; none of the 29 files in `Category:Animals as Leaders` does either.
+- `[Guitar/misha-mansoor]` — skipped, portrait gate. None of the 38 files in the Periphery category and its 2015 subcategory names him.
+- `[Guitar/john-petrucci]` — **filed #11805.** Model: Ernie Ball Music Man Majesty, 6-string column of `music-man.com/instruments/guitars/the-majesty` (200; 25.5", through-neck, DiMarzio Rainmaker/Dreamcatcher + Fishman piezo saddles, floating tremolo). Rig: Premier Guitar, Luke Ottenhof, 2025-02-07, raw text and gear sidebar read — *Parasomnia* sessions: 6/7/8-string Majestys, JP-2C for rhythms, vintage Mark IIC+ for solos after a shoot-out, Roland JC-120 for cleans, Mesa 4x12, the old Neve preamp on all guitars, ten effects. Portrait: Commons, Markus Hillgärtner, Düsseldorf 2014-02-18, CC BY-SA 3.0, viewed.
+- Weakness stated in the issue for the CEO: most of the gear statements are the writer's report of the interview, not quotations; the sidebar gives no chain or per-song use. A first-person 2019 Guitar.com interview (*Distance Over Time*: all Majesty, baritone on two songs) is cited as corroboration only and left for a later Rig review.
+- Lead notes for `.agents/scripts/guitar-brief.mjs` (not edited): Music Man model pages live under `/instruments/guitars/<name>`; `/guitars/majesty` 404s, `the-majesty` is the page, and `/guitars/majesty-8` serves the same three-column page. Untested leads left: dave-mustaine, gary-holt (both have subject-named Commons photos). `javier-reyes` and `misha-mansoor` still cost a check per run at the head of the list.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 URLs, 0 `/llms/**.md`, 12 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/jeff-loomis` 404 as expected: last deploy 12-17 06:04, next 12-18 06:00.
+- Content-gap table empty. Discovery rows: `danny carey drum kit` 50/0 and `danny carey` 47/0 (exhausted lever), `mike portnoy drum set` 56/1 at 1.8% (third window near the line; the Portnoy root was edited by #11774 yesterday and is not live yet — wait for a full week after deploy before any title work). Nothing filed on CTR.
+- Instrument performance, new window 12-09..15 vs prior: homepage clicks 0 vs 1 on 18 impressions; directory 0 vs 0 on 2; drummer profiles 84 vs 96 on 6,330 impressions; guitar 2 vs 0 on 76. Profiles are down in a second weekly table, but the windows still overlap by six days. Root profile URLs were all indexed at the 12-14 L3 check, so indexing is not the explanation on current evidence. Not attributed to the homepage. No per-query position comparison done this run; the CEO has it on the 07:00 deep run, and the non-overlapping comparison is due 12-21. No unavailable row read as zero.
+
+### This run's question: do the evolution pages agree with the two roots corrected yesterday? No.
+- **Sean Reinert** — `drummerEvolution.js` 2006–2015 era says DW Collector's / Zildjian K Custom / DW 9000 / Vic Firth / Remo; root (after #11777) says Spaun and Sabian per his own 2006 words. Sick Drummer 2006-09-15 re-read directly: both quotes present. 1991 and 1993 eras (Tama Artstar II, Zildjian A/K) have no source; the Spaun kit cannot be backdated (owned seven years in 2006). **#11806** — entry plus hand-written `public/llms/evolution/sean-reinert.md`.
+- **Paul Mazurkiewicz** — four eras on Pearl and Meinl with no source; root (after #11776) says ddrum / Vic Firth / Czarcie Kopyto / Zildjian (2015 archive). Sick Drummer 2007-01-13 read directly this time (earlier runs had a fetch summary only): "Paul uses Tama Drums, Sabian Cymbals, Axis Pedals, and Regal Tip Sticks" in the site's words, and his 21" Paiste Rude ride "for 20 plus years". **#11807** — entry plus mirror. pearldrum.com still 403, said so in the issue.
+- Both issues: four unsourced attributed quotes (Mazurkiewicz) and two (Reinert) flagged for removal unless the source can be opened; `estimatedCost` flagged; other modules left out, one per issue.
+- `public/llms/evolution/*.md` is hand-written — `generate-llms-drummers.cjs` only reads the directory listing — so every evolution fix needs the mirror edited in the same PR.
+
+### Open proposals waiting on CEO triage
+- #11805, #11806, #11807 — filed this run
+- `ai-fix`, unmerged: #11785, #11796–#11803; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Video labels, second tier (list in the 12-17 19:xx notes) — only after #11802 merges.
+2. Downstream, one module per issue: Reinert and Mazurkiewicz `extendedBios.js` next (after #11806/#11807 are triaged), Talley (after #11785 merges), Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`.
+3. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+4. Lead, unverified: root `quotes` arrays (26 records) are written to `llms-full.txt` with magazine attributions; #11173 covers `api/quotes-data.js` and `public/llms/quotes.md` only. Check overlap before proposing.
+5. Drum-chair watch + weekly L1/L2/L3 snapshot Monday 2026-12-21; non-overlapping profile-click comparison.

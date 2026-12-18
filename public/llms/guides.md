@@ -592,10 +592,9 @@ Matt uses matched grip with a relaxed, musical approach unusual in heavy metalco
 ### Key Songs to Study
 
 - *Meddler* (Constellations, 2009) — Showcases dynamics from delicate to destructive within a single song
-- *White Washed* (Leveler, 2011) — Jazz-influenced hi-hat work in a metalcore context
-- *Carve a Name* (Rescue & Restore, 2013) — Intricate kick patterns locking with heavy guitar riffs
-- *Provision* (Leveler, 2011) — Greiner's restraint and musicality at their most evident
-- *King of Sorrow* (Constellations, 2009) — Hard-hitting pocket with explosive fills
+- *White Washed* (Constellations, 2009) — Jazz-influenced hi-hat work in a metalcore context
+- *Provision* (Rescue & Restore, 2013) — Greiner's restraint and musicality at their most evident
+- *King of Sorrow* (Phantom Anthem, 2017) — Hard-hitting pocket with explosive fills
 
 ### Gear Setup
 

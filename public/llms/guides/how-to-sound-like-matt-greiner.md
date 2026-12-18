@@ -40,7 +40,7 @@ Matt uses **matched grip** with a relaxed, musical approach unusual in heavy met
 - **Jazz-Ghost Groove (140–180 BPM, Intermediate):** Ghost notes layered beneath metalcore grooves — left hand ghosts constantly at pp while right hand drives the main pattern. Volume differential is the skill.
 - **Progressive Time-Feel Shifts (Variable, Advanced):** ABR shifts feels within songs. Learn songs measure-by-measure. Know where the one lives before adding complexity.
 
-**Key songs to study:** *Meddler* (Constellations, 2009) · *White Washed* (Leveler, 2011) · *Carve a Name* (Rescue & Restore, 2013) · *Provision* (Leveler, 2011) · *King of Sorrow* (Constellations, 2009)
+**Key songs to study:** *Meddler* (Constellations, 2009) · *White Washed* (Constellations, 2009) · *Provision* (Rescue & Restore, 2013) · *King of Sorrow* (Phantom Anthem, 2017)
 
 ## Gear Shopping List
 

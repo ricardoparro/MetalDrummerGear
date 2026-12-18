@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-17
+# Last Updated: 2026-12-18
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -3001,8 +3001,8 @@ A: Chris Adler plays 14" Meinl Byzance Dark Hi-Hats, part of the Byzance cymbal 
 - [Wikipedia: Chris Adler](https://en.wikipedia.org/wiki/Chris_Adler)
 
 ### Featured Videos
-- Lamb of God - Laid to Rest (Live Drum Cam) (2018): https://youtube.com/watch?v=oqdZpxkzNvc
-- Lamb of God - Redneck (Live Drum Cam) (2016): https://youtube.com/watch?v=HL9kaJZw8iw
+- Lamb of God - Redneck (Official Video) (2009): https://youtube.com/watch?v=oqdZpxkzNvc
+- Lamb of God - Laid to Rest (Official Video) (2011): https://youtube.com/watch?v=HL9kaJZw8iw
 - Lamb of God - Blood of the Scribe (Modern Drummer) (2005): https://youtube.com/watch?v=AInJFYy3yvs
 
 ---
@@ -24080,4 +24080,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-17
+# Generated: 2026-12-18

@@ -2484,14 +2484,14 @@ This guide explores how to capture Chris's powerful groove metal style.`,
     },
     videos: [
       {
-        title: "Lamb of God - Laid to Rest (Live Drum Cam)",
+        title: "Lamb of God - Redneck (Official Video)",
         url: "https://www.youtube.com/watch?v=oqdZpxkzNvc",
-        description: "Watch Chris on LOG's signature track"
+        description: "Lamb of God's official music video for Redneck, from Sacrament"
       },
       {
-        title: "Lamb of God - Redneck (Live Drum Cam)",
+        title: "Lamb of God - Laid to Rest (Official Video)",
         url: "https://www.youtube.com/watch?v=HL9kaJZw8iw",
-        description: "Chris's groove metal approach in concert"
+        description: "Chris's groove metal approach on the Ashes of the Wake opener"
       }
     ],
     budgetSetups: {

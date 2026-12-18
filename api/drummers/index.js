@@ -1375,8 +1375,8 @@ const drummers = [
       { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' }
     ],
     videos: [
-      { title: 'Lamb of God - Laid to Rest (Live Drum Cam)', youtubeId: 'oqdZpxkzNvc', year: 2018 },
-      { title: 'Lamb of God - Redneck (Live Drum Cam)', youtubeId: 'HL9kaJZw8iw', year: 2016 },
+      { title: 'Lamb of God - Redneck (Official Video)', youtubeId: 'oqdZpxkzNvc', year: 2009 },
+      { title: 'Lamb of God - Laid to Rest (Official Video)', youtubeId: 'HL9kaJZw8iw', year: 2011 },
       { title: 'Lamb of God - Blood of the Scribe (Modern Drummer)', youtubeId: 'AInJFYy3yvs', year: 2005 }
     ]
   },

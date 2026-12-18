@@ -2461,9 +2461,8 @@ const drummers = [
       { name: 'Code Drum Heads', url: 'https://www.codedrumheads.co.uk/' }
     ],
     videos: [
-      { title: 'The Trooper - Drum Cam (En Vivo 2012)', youtubeId: 'X4bgXH3sJ2Q', year: 2012 },
-      { title: 'Aces High - Drum Cam (Rock in Rio 2019)', youtubeId: 'Xg9aQvjMS60', year: 2019 },
-      { title: 'Nicko McBrain Drum Solo - Flight of Icarus (Live)', youtubeId: '7QU1nvuxaMA', year: 2008 }
+      { title: 'Iron Maiden - The Trooper (Official Video)', youtubeId: 'X4bgXH3sJ2Q', year: 2015 },
+      { title: 'Iron Maiden - Aces High (Official Video)', youtubeId: 'Xg9aQvjMS60', year: 2015 }
     ],
     quotes: [
       { text: "I've never needed a double bass pedal. One foot is enough if you practice hard.", source: "Modern Drummer", year: 2010 },

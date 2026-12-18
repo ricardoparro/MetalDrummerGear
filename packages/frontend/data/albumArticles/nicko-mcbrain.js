@@ -240,11 +240,6 @@ export const articles = {
     },
     "videos": [
       {
-        "youtubeId": "7QU1nvuxaMA",
-        "title": "Nicko McBrain Drum Solo - Flight of Icarus",
-        "description": "Nicko's live interpretation showing his technique"
-      },
-      {
         "youtubeId": "WxnN05vOuSM",
         "title": "Hallowed Be Thy Name - Live",
         "description": "Live performance of the epic track"
@@ -2296,8 +2291,8 @@ export const articles = {
       },
       {
         "youtubeId": "Xg9aQvjMS60",
-        "title": "Iron Maiden - Fear of the Dark (Live)",
-        "description": "Epic dynamic performance from the legacy tour"
+        "title": "Iron Maiden - Aces High (Official Video)",
+        "description": "The band's official video for the Powerslave opener"
       }
     ],
     "relatedAlbums": [

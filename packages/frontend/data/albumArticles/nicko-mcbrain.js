@@ -241,8 +241,8 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "WxnN05vOuSM",
-        "title": "Hallowed Be Thy Name - Live",
-        "description": "Live performance of the epic track"
+        "title": "The Number of the Beast - Official Video",
+        "description": "Official video for the title track"
       }
     ],
     "relatedAlbums": [

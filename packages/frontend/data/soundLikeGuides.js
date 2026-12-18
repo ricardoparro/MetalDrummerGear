@@ -13346,8 +13346,8 @@ This guide breaks down the technique, gear, and practice approach behind Cruz's 
         }
       ],
       keySongs: [
-        { song: "Memento Mori", album: "Omens (Lamb of God)", year: 2022, why: "Explosive dynamics and precise riff-locked groove define this standout track" },
-        { song: "Nevermore", album: "Lamb of God (Lamb of God)", year: 2020, why: "Cruz's studio debut with the band showcases his syncopated groove-lock approach" },
+        { song: "Memento Mori", album: "Lamb of God (Lamb of God)", year: 2020, why: "Explosive dynamics and precise riff-locked groove define this standout track" },
+        { song: "Nevermore", album: "Omens (Lamb of God)", year: 2022, why: "Showcases his syncopated groove-lock approach" },
         { song: "Laid to Rest", album: "Ashes of the Wake (live performance)", year: 2022, why: "Cruz performing Chris Adler's catalog live shows his versatility across eras" },
         { song: "Ditch", album: "Omens (Lamb of God)", year: 2022, why: "Precise double bass work locked tightly with the riff's rhythmic subdivisions" }
       ]
@@ -13507,7 +13507,7 @@ This guide breaks down the technique, gear, and practice approach behind Cruz's 
       },
       {
         question: "What songs best showcase Art Cruz's technique?",
-        answer: "\"Memento Mori\" and \"Ditch\" from 2022's \"Omens\" showcase his explosive dynamic drops and precise, riff-locked double bass work, while \"Nevermore\" from the 2020 self-titled album marks his studio debut with the band."
+        answer: "\"Memento Mori\" from the 2020 self-titled album, his first with the band, showcases his explosive dynamic drops, and \"Ditch\" from 2022's \"Omens\" his precise, riff-locked double bass work, while \"Nevermore\", also from \"Omens\", shows his syncopated groove-lock approach."
       },
       {
         question: "What should I practice first to sound like Art Cruz?",

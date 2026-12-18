@@ -42,7 +42,7 @@ Cruz's playing combines Lamb of God's established groove-metal foundation with a
 - **Explosive Dynamic Drops (Variable, Advanced):** Sudden, deliberate dynamic contrast — dropping to near silence before an explosive re-entry — to make the heaviest sections hit harder.
 - **Precise Double Bass Patterns (150–190 BPM, Advanced):** Double bass work favoring precision and consistency, locking exactly with the riff's rhythmic subdivisions rather than blanket 16th notes.
 
-**Key songs to study:** *Memento Mori* (Omens, Lamb of God, 2022) · *Nevermore* (Lamb of God, Lamb of God, 2020) · *Laid to Rest* (Ashes of the Wake, live performance, 2022) · *Ditch* (Omens, Lamb of God, 2022)
+**Key songs to study:** *Memento Mori* (Lamb of God, Lamb of God, 2020) · *Nevermore* (Omens, Lamb of God, 2022) · *Laid to Rest* (Ashes of the Wake, live performance, 2022) · *Ditch* (Omens, Lamb of God, 2022)
 
 ## Gear Shopping List
 
@@ -77,7 +77,7 @@ A: Cruz plays a Ludwig drum kit with a 14" x 6.5" Ludwig Black Beauty brass snar
 A: Cruz built his reputation through extensive touring and recording with Winds of Plague and Prong, developing the reliability, power, and versatility that made him a natural fit to handle Chris Adler's technical catalog live while bringing his own explosive dynamics to new material.
 
 **Q: What songs best showcase Art Cruz's technique?**  
-A: "Memento Mori" and "Ditch" from 2022's "Omens" showcase his explosive dynamic drops and precise, riff-locked double bass work, while "Nevermore" from the 2020 self-titled album marks his studio debut with the band.
+A: "Memento Mori" from the 2020 self-titled album, his first with the band, showcases his explosive dynamic drops, and "Ditch" from 2022's "Omens" his precise, riff-locked double bass work, while "Nevermore", also from "Omens", shows his syncopated groove-lock approach.
 
 **Q: What should I practice first to sound like Art Cruz?**  
 A: Start with the Riff-Lock Precision Drill — learning a groove-metal riff's exact syncopated accents by ear, then building a drum pattern that reinforces those specific accents.

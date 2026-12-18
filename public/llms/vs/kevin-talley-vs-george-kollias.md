@@ -10,11 +10,11 @@ Dying Fetus/Misery Index's Kevin Talley vs Nile's George Kollias — brutal deat
 
 ## Kevin Talley Setup
 
-- **Drums:** Pearl Masters Custom / Reference Series
-- **Cymbals:** Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride)
-- **Snare:** Pearl Masters 14"x6.5" Steel
-- **Pedals/Hardware:** Pearl Eliminator Double Pedal
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum
+- **Cymbals:** Zildjian (2006, Chimaira era): 9½" Zil-Bel, 14" Z Custom hi-hats, 20" Oriental China Trash, 18" Z Custom medium crash, 18" A Custom Projection crash, 11" Oriental Trash splash, 12" Oriental China Trash, 18" A Custom Projection crash, 18" Z Custom Thrash ride, 21" Z Custom Mega Bell ride, 20" Oriental China Trash, 14" A Custom hi-hats
+- **Snare:** 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era)
+- **Pedals/Hardware:** Pearl stands, Axis bass drum pedals (medium spring tension) (2006, Chimaira era)
+- **Sticks:** Ahead 5B (2006, Chimaira era)
 
 ## George Kollias Setup
 
@@ -67,4 +67,4 @@ A: Kevin Talley plays a Pearl Masters Custom / Reference Series kit with a 14x6.
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

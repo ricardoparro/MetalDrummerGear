@@ -2555,11 +2555,7 @@ const drummers = [
       { name: 'Wincent Drumsticks', url: 'https://wincentdrumsticks.com' },
       { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' }
     ],
-    videos: [
-      { title: 'Motörhead - Ace of Spades (Official Video)', youtubeId: 'e7kJRGPgvRQ', year: 1980 },
-      { title: 'Scorpions - Rock You Like a Hurricane (Official)', youtubeId: 'IjjCp_QU5Qk', year: 2010 },
-      { title: 'Mikkey Dee - Drum Interview & Demo', youtubeId: 'kOIj7AgonHM', year: 2016 }
-    ],
+    videos: [],
     quotes: [
       { text: "Playing with Lemmy was like being in a hurricane every night. Pure adrenaline.", source: "Rhythm Magazine", year: 2016 },
       { text: "I hit hard because that's what rock and roll demands. No holding back.", source: "Modern Drummer", year: 2012 }

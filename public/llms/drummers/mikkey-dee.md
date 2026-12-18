@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/mikkey-dee"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-18"
 ---
 
 # Mikkey Dee — Drum Kit & Gear Setup
@@ -112,12 +112,6 @@ Mikkey Dee's drumming style is characterized by raw power, incredible stamina, a
 - [Paiste Cymbals](https://www.paiste.com)
 - [Wincent Drumsticks](https://wincentdrumsticks.com)
 - [Evans Drumheads](https://www.daddario.com/evans)
-
-## Notable Performances
-
-- Motörhead - Ace of Spades (Official Video) (1980)
-- Scorpions - Rock You Like a Hurricane (Official) (2010)
-- Mikkey Dee - Drum Interview & Demo (2016)
 
 ## Frequently Asked Questions
 
@@ -247,4 +241,4 @@ Dated brand-endorsement timeline: [Mikkey Dee's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

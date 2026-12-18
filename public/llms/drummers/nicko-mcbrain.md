@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "British"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 source: "https://metalforge.io"
-last_updated: "2026-12-16"
+last_updated: "2026-12-18"
 ---
 
 # Nicko McBrain — Drum Kit & Gear Setup
@@ -117,9 +117,8 @@ See the [Nicko McBrain vs Scott Travis](/vs/scott-travis-vs-nicko-mcbrain) compa
 
 ## Notable Performances
 
-- The Trooper - Drum Cam (En Vivo 2012) (2012)
-- Aces High - Drum Cam (Rock in Rio 2019) (2019)
-- Nicko McBrain Drum Solo - Flight of Icarus (Live) (2008)
+- Iron Maiden - The Trooper (Official Video) (2015)
+- Iron Maiden - Aces High (Official Video) (2015)
 
 ## Frequently Asked Questions
 
@@ -249,4 +248,4 @@ Dated brand-endorsement timeline: [Nicko McBrain's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

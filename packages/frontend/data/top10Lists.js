@@ -310,7 +310,7 @@ This ranking considers documented BPM records, sustained speed over full perform
         highlight: 'Technical death metal mastery', 
         reason: 'Mario Duplantier\'s double bass technique combines speed with Gojira\'s signature groove. His foot control and dynamics set him apart from pure speed drummers.', 
         bpm: '200+',
-        showcaseVideo: { youtubeId: 'BGHlZwMYO9g', title: 'Mario Duplantier - Gojira Flying Whales Live' },
+        showcaseVideo: { youtubeId: 'BGHlZwMYO9g', title: 'Gojira - L\'Enfant Sauvage (Official Video)' },
         gearHighlight: 'Tama Starclassic Bubinga, dual 22" bass drums for organic sound',
         technique: 'Groove-focused approach with exceptional dynamics and control',
         funFacts: [
@@ -505,7 +505,7 @@ Whether it's the spine-tingling buildup of a Dream Theater epic or the controlle
         highlight: 'Tribal Progressive Fury', 
         reason: 'Mario Duplantier\'s drum solos with Gojira combine tribal rhythms with progressive death metal intensity. His extended performances of tracks like "Flying Whales" and "Silvera" showcase a unique approach that balances raw power with artistic expression. The ability to maintain dynamics and groove at extreme intensities makes his solos stand out.',
         duration: '4-8 minutes',
-        showcaseVideo: { youtubeId: 'BGHlZwMYO9g', title: 'Mario Duplantier - Gojira Flying Whales Live' },
+        showcaseVideo: { youtubeId: 'BGHlZwMYO9g', title: 'Gojira - L\'Enfant Sauvage (Official Video)' },
         gearHighlight: 'Tama Starclassic Bubinga, dual 22" bass drums, Zildjian K cymbals',
         technique: 'Tribal patterns, dynamic control, groove-focused power',
         funFacts: [

@@ -1236,9 +1236,9 @@ Mario's approach to dynamics—from whisper-quiet tribal sections to crushing de
     },
     videos: [
       {
-        title: "Gojira - Flying Whales (Live, Mario Duplantier)",
+        title: "Gojira - L'Enfant Sauvage (Official Video)",
         url: "https://www.youtube.com/watch?v=BGHlZwMYO9g",
-        description: "Mario's dynamics on full display in an epic live setting"
+        description: "Gojira's official video for the title track of L'Enfant Sauvage"
       }
     ],
     budgetSetups: {

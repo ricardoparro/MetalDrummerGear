@@ -36,9 +36,9 @@ Mario Duplantier, born in 1981 in Bayonne, France, is the drummer and co-founder
 
 **Watch:**
 
-- Gojira - Silvera (Live Drum Cam) (2017)
-- Gojira - Stranded (Live Drum Cam) (2017)
-- Gojira - Flying Whales (Live Drum Cam) (2019)
+- Gojira - L'Enfant Sauvage (Official Video) (2012)
+- Gojira - Stranded (Official Video) (2016)
+- Gojira - Another World (Official Video) (2020)
 
 ## Gear Comparison
 
@@ -74,4 +74,4 @@ A: Tomas Haake uses Sabian HHX & AAX Series (14" HHX Compression Hi-Hats, 15" Ar
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

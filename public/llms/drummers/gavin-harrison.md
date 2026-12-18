@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/gavin-harrison"
 source: "https://metalforge.io"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 ---
 
 # Gavin Harrison — Drum Kit & Gear Setup
@@ -31,7 +31,7 @@ Gavin Harrison's drum kit and gear setup. Gavin Harrison is a professional metal
 
 Gavin Harrison plays a Sonor SQ2 Series drum kit — a fully customizable German-built platform chosen for the warm, controlled resonance that suits the odd-time signatures and dynamic shading central to Porcupine Tree and King Crimson's progressive material. Distinctively, the Gavin Harrison drum set features two signature Sonor snares in rotation, a 12x5" and a 14x5.25", letting him switch between a tighter, higher-pitched crack for intricate ghost-note passages and a fuller backbeat for King Crimson's heavier sections.
 
-Zildjian's artist page lists the Gavin Harrison cymbal setup, left to right, as five custom bells from 7" to 4.5", 14" K Session Hi-Hats, a 20" Sweet Crash, a 17" A Crash, a 22" K Dry Ride, a 12" Oriental Trash China, a 19" Sweet Crash and a 22" Swish Knocker. The pedal, hardware and head details come from Harrison's own walk-through of his 2018 King Crimson tour kit: Tama Speed Cobra pedals, Gibraltar hardware, Remo Vintage Emperor heads on the first three toms, regular Emperors on the floor toms and a Remo Powerstroke 3 on the bass drum, played with his Vic Firth signature sticks.
+Zildjian's artist page lists the Gavin Harrison cymbal setup, left to right, as five custom bells from 7" to 4.5", 14" K Session Hi-Hats, a 20" Sweet Crash, a 17" A Crash, a 22" K Dry Ride, a 12" Oriental Trash China, a 19" Sweet Crash and a 22" Swish Knocker. The pedal, hardware and head details come from Harrison's own walk-through of his 2018 King Crimson tour kit: Tama Speed Cobra pedals, Gibraltar hardware, Remo Vintage Emperor heads on the first three toms, regular Emperors on the floor toms and a Remo Powerstroke 3 on the bass drum, played with his Vic Firth signature sticks. In that same 2018 walk-through he also shows the electronics on the tour kit: a Nord Drum 3 pad with patches set up for certain parts of the songs, a Nord Drum 2 with its pad on the other side, and a Potter & Davis BC2 tactile monitoring system that the bass drum plugs into.
 
 ## Biography
 
@@ -248,4 +248,4 @@ Dated brand-endorsement timeline: [Gavin Harrison's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

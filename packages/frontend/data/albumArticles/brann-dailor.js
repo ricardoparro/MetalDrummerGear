@@ -342,8 +342,8 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "TsdIO8RHMTc",
-        "title": "Oblivion - Official Video",
-        "description": "Melodic drumming and vocals on display"
+        "title": "Blood and Thunder - Official Music Video",
+        "description": "Official video for the Leviathan single"
       },
       {
         "youtubeId": "wNFyE2FlWjo",

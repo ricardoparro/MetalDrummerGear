@@ -265,13 +265,7 @@ export const articles = {
         "notes": "Matt continues to refine his approach while maintaining the core philosophy of dynamics and musicality."
       }
     ],
-    "videos": [
-      {
-        "youtubeId": "bt-RoSzsEKA",
-        "title": "Matt Garstka Drumeo Lesson",
-        "description": "Comprehensive technique breakdown"
-      }
-    ],
+    "videos": [],
     "quotes": [
       {
         "text": "Dynamics are everything. If you play at one volume, you're not really playing music — you're just making noise.",

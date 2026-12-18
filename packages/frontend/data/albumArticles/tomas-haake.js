@@ -275,8 +275,8 @@ export const articles = {
       },
       {
         "youtubeId": "zg2076b5Lqc",
-        "title": "Tomas Haake Drum Playthrough - Rational Gaze",
-        "description": "Studio playthrough showing technique and setup"
+        "title": "Demiurge - Official Music Video",
+        "description": "Official video"
       }
     ],
     "quotes": [

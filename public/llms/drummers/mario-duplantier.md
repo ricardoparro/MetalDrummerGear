@@ -6,7 +6,7 @@ country: "France"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/mario-duplantier"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-18"
 ---
 
 # Mario Duplantier — Drum Kit & Gear Setup
@@ -107,9 +107,9 @@ Mario Duplantier's drumming style is characterized by incredible power, tribal r
 
 ## Notable Performances
 
-- Gojira - Silvera (Live Drum Cam) (2017)
-- Gojira - Stranded (Live Drum Cam) (2017)
-- Gojira - Flying Whales (Live Drum Cam) (2019)
+- Gojira - L'Enfant Sauvage (Official Video) (2012)
+- Gojira - Stranded (Official Video) (2016)
+- Gojira - Another World (Official Video) (2020)
 
 ## Frequently Asked Questions
 
@@ -253,4 +253,4 @@ Dated brand-endorsement timeline: [Mario Duplantier's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

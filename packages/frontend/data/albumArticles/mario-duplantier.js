@@ -348,7 +348,7 @@ export const articles = {
     "videos": [
       {
         "youtubeId": "FNdC_3LR2AI",
-        "title": "Silvera (Official Video)",
+        "title": "Stranded (Official Video)",
         "description": "Studio-quality representation of Mario's playing"
       }
     ],
@@ -858,23 +858,7 @@ export const articles = {
         }
       ]
     },
-    "videos": [
-      {
-        "youtubeId": "BGHlZwMYO9g",
-        "title": "Flying Whales - Live Performance",
-        "description": "Epic live performance showcasing Mario's power and dynamics"
-      },
-      {
-        "youtubeId": "_hHDxlm66dE",
-        "title": "Backbone - Official Video",
-        "description": "Studio-era footage showing the band's approach"
-      },
-      {
-        "youtubeId": "FNdC_3LR2AI",
-        "title": "Gojira - Stranded (Drum Playthrough)",
-        "description": "Mario's technique on display in modern context"
-      }
-    ],
+    "videos": [],
     "relatedAlbums": [
       "obzen-drum-setup",
       "lateralus-drum-setup",
@@ -1225,13 +1209,7 @@ export const articles = {
         "Physical conditioning for extended demanding performances"
       ]
     },
-    "videos": [
-      {
-        "youtubeId": "BGHlZwMYO9g",
-        "title": "The Art of Dying - Official Video",
-        "description": "Arguably the greatest death metal song ever written — 9 minutes of progressive devastation"
-      }
-    ],
+    "videos": [],
     "relatedAlbums": [
       "from-mars-to-sirius-drum-setup",
       "obzen-drum-setup",

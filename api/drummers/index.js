@@ -1211,9 +1211,9 @@ const drummers = [
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],
     videos: [
-      { title: 'Gojira - Silvera (Live Drum Cam)', youtubeId: 'BGHlZwMYO9g', year: 2017 },
-      { title: 'Gojira - Stranded (Live Drum Cam)', youtubeId: 'FNdC_3LR2AI', year: 2017 },
-      { title: 'Gojira - Flying Whales (Live Drum Cam)', youtubeId: 'iqrMFNMgVS0', year: 2019 }
+      { title: 'Gojira - L\'Enfant Sauvage (Official Video)', youtubeId: 'BGHlZwMYO9g', year: 2012 },
+      { title: 'Gojira - Stranded (Official Video)', youtubeId: 'FNdC_3LR2AI', year: 2016 },
+      { title: 'Gojira - Another World (Official Video)', youtubeId: 'iqrMFNMgVS0', year: 2020 }
     ],
     quotes: [
       { text: "The most important thing for me is to serve the song. Everything I play has to enhance the music, not show off.", source: "Modern Drummer Magazine", year: 2017 },

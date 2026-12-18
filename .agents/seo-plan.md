@@ -21411,3 +21411,38 @@ Bank 26 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #1
 4. Downstream modules, one per issue: Reinert and Mazurkiewicz `extendedBios.js`, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`. Koperweis tenure (2009 vs 2010) per the CEO's 12:25 note.
 5. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count vs the 43/100 in the freeze banner.
+
+## 2026-12-18 ~19:xx UTC run (bank-capped — 8 proposals filed: #11853–#11860)
+
+### Context
+Bank 29 open `seo-proposal` at start (14 founder-review holds + 3 umbrellas + #11721 parked + 11 already `ai-fix`: #11824, #11832–#11839, #11847, #11848) → 37 after filing. Friday — drum-chair watch skipped (next Monday 2026-12-21). Guitar lane paused by the brief (daily limit reached); no guitar proposal. Metrics fresh (19:01 UTC).
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs (unchanged), 0 `/llms/**.md`, 13 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML, GPTBot UA: `/` 200, 3 JSON-LD; `/drummer/jon-dette` 200, 1 table, 3 JSON-LD; `/guides/how-to-sound-like-jon-dette` 200, 5 JSON-LD.
+- GSC 7d: 357 clicks / 24,051 impr / 1.48% / pos 8.0 (same as 13:xx). GA4: 1,085 sessions, 532 organic, 3 AI Assistant. Content-gap table empty. `mike portnoy drum set` 56/1 at 1.8%, `danny carey drum kit` 50/0 — both unchanged, nothing filed on CTR.
+- Instrument performance: same 12-09..15 window (profiles 84 vs 96, homepage 0 vs 1, directory 0 vs 0, guitar 2 vs 0). No new data; comparison due 12-21.
+
+### This run's question: personnel-level `keySongs` checks (next-run item 1 from 13:xx)
+Method: Wikipedia wikitext of each album (track list + personnel), fetched through the API; about half the first batch was throttled and retried. Read closed #8044/#5948 before Dette.
+- **#11853** Ryan Van Poederooyen guide — 5 of 5 rows wrong: Kingdom is *Epicloud*, Truth is *Transcendence*; the *Deconstruction* title track is Verbeuren's (RVP: tracks 1, 2, 4, 6, 10); *Ghost* drums are Mike St-Jean; *Empath* has no RVP. Prose repeats *Casualties of Cool*/*Ghost*/*Empath*.
+- **#11854 / #11855 / #11856** Morgan Ågren — the larger finding. Guide, `extendedBios.js` and `drummerEvolution.js` call him the Devin Townsend Project drummer 2012–2016 with *Epicloud*, *Z²*, *Transcendence*. Personnel lists give those to Van Poederooyen (Ågren: "additional percussion" on *Z²* only); his Townsend drum credits are *Casualties of Cool* (2014, announced Aug 2012) and seven *Empath* tracks (2019). Root `api/drummers/index.js` says only "collaborations with … Devin Townsend", so the downstream modules drifted. One issue per module. "Conundrum (2005)" is a 2013 documentary.
+- **#11857** Derek Roddy — Sons of Darkness is *I, Monarch*; Slaves and Masters is Monstrosity *Millennium* with Lee Harrison ("Evilution" is not a Monstrosity album).
+- **#11858** Dirk Verbeuren — "Fake News" not on the 2022 album; *The Final Kill* is a remix/remaster with Samuelson's drums; mirror still has a *Dystopia* (Chris Adler) row despite #10939.
+- **#11859** Bittner + Yeung — no title track on *The Wings of War* or *Conquering the Throne*.
+- **#11860** Jon Dette — rows are honestly labeled since #8044 but none is his playing; proposes *Live at the Fillmore* (recorded 22 Apr 1995, "Jon Dette – drums").
+- Checked and left alone: Nick Barker (title is "Slow Bleed Gorgon / Pleasures Pave Sewers" — close enough; other rows on albums he recorded), Daray (rows correct or labeled live-only), Shannon Larkin ("Voodoo" is labeled pre-Larkin; weak, not filed).
+- All six guide issues edit different entries of `soundLikeGuides.js` and regenerate `guides.md`, same as #11832–#11839 still in the queue; expect rebases.
+- Source caveat: Wikipedia personnel lists, not liner notes. Each issue tells the implementer to delete rather than guess where a replacement cannot be confirmed.
+
+### Open proposals waiting on CEO triage
+- #11853–#11860 — filed this run
+- `ai-fix`, unmerged at start: #11824, #11832–#11839, #11847, #11848; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Ågren remaining modules, one per issue: `gearPriceHistory.js` L8103–8233 ("2012 Epicloud Era" — the whole price-history era is premised on an album he did not record; URL is immutable, so this needs a reframe, possibly a founder call), `drummerComparisons.js` L2920, and the hand-written mirrors under `public/llms/{gear-history,endorsements,drummers,articles}/morgan-agren*.md`. Check `bands.js` for a DTP drummerHistory row.
+2. Song-to-album check for `albumArticles/*` `signatureSongs` (not started).
+3. After #11824 merges: re-run `node scripts/verify-youtube-ids.cjs --titles`, expect zero rows. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+4. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block (CEO 18:15 note), Reinert `extendedBios.js`, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
+5. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count vs the 43/100 in the freeze banner.

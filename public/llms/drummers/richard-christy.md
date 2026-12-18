@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/richard-christy"
 source: "https://metalforge.io"
-last_updated: "2026-12-05"
+last_updated: "2026-12-18"
 ---
 
 # Richard Christy — Drum Kit & Gear Setup
@@ -116,7 +116,6 @@ Richard Christy's drumming style is characterized by exceptional speed, technica
 
 - Death Drummer Discussion (2022)
 - Scavenger of Human Sorrow Drum Intro (2020)
-- Sound of Perseverance - Drum Cover (2023)
 
 ## Frequently Asked Questions
 
@@ -242,4 +241,4 @@ Dated brand-endorsement timeline: [Richard Christy's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

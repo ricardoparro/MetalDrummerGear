@@ -1,3 +1,7 @@
 {
-  "WM8bTdBs-cw": "Label is the song title 'One'; token too short for the overlap rule"
+  "WM8bTdBs-cw": "Label is the song title 'One'; token too short for the overlap rule",
+  "3tWvneQTgRU": "On the John Otto profile; YouTube title 'John Otto Drum Solo' (tuffsy46) names him, our label 'Drum Solo (Classic)' has only generic tokens",
+  "RJKGE9-WaNU": "On the Morgan Ågren profile; his own channel's 'Morgan Ågren drumimpro. 16/03/11', our label 'Drum Improv Session' shares no token of length >= 4",
+  "dF2o2SJ6Dv4": "On the Nick Augusto profile; YouTube title 'Trivium Nick Augusto Drum Cam  In Wave' (Tommy KSE) names him, uploader wrote 'Wave' so 'Waves' does not match",
+  "he7QfNFRdv0": "On the Charlie Benante profile; YouTube title 'CHARLIE BENANTE (ANTHRAX) DRUM CAM!!' (HARD MUSIC ID) names him, our label 'Drum Cam Compilation' has only generic tokens"
 }

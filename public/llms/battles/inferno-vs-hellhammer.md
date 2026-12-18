@@ -21,7 +21,7 @@ Zbigniew Robert Promiński, known as Inferno, born in 1978, is the drummer for P
 
 **Watch:**
 
-- Behemoth - Blow Your Trumpets Gabriel (Live Drum Cam) (2018)
+- Behemoth - Blow Your Trumpets Gabriel (Official Video)
 - Behemoth - Ora Pro Nobis Lucifer (Brutal Assault 2018) (2018)
 - Behemoth - Slaves Shall Serve (Drum Cam) (2019)
 
@@ -76,4 +76,4 @@ A: Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Cras
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

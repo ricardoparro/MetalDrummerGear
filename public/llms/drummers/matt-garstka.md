@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/matt-garstka"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-18"
 ---
 
 # Matt Garstka — Drum Kit & Gear Setup
@@ -108,7 +108,7 @@ Matt Garstka's drumming represents a new paradigm in progressive metal—combini
 
 ## Notable Performances
 
-- Animals as Leaders - Physical Education (Drum Playthrough) (2014)
+- Animals as Leaders - Tooth and Claw
 
 ## Frequently Asked Questions
 
@@ -232,4 +232,4 @@ Dated brand-endorsement timeline: [Matt Garstka's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

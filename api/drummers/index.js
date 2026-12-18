@@ -3291,28 +3291,32 @@ const drummers = [
     country: 'USA',
     image: '/images/drummers/kevin-talley.webp',
     bio: 'Kevin Talley (born May 21, 1979) is an American drummer renowned for his work with brutal death metal and grindcore bands including Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation. His incredibly fast and precise drumming helped define the brutal death metal sound.',
-    kitOverview: 'Kevin Talley plays a Pearl Masters Custom / Reference Series drum kit — a durable, all-maple shell pack chosen for the low-end punch and touring reliability his relentless schedule across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation has demanded for over two decades. The Kevin Talley drum set centers on a Pearl Masters 14"x6.5" steel snare, delivering a bright, cracking response that cuts through brutal death metal\'s dense, downtuned guitar work at his signature blistering tempos.\n\nSabian AAX Series cymbals round out the Kevin Talley drum kit: 14" Stage Hi-Hats for tight, controlled chops; 17" and 18" X-Plosion Crashes for fast-decaying accents; and a 20" Stage Ride for cutting rhythmic definition. A Pearl Eliminator double pedal drives Talley\'s renowned speed and endurance, powering the relentless blast beats and gravity-blast technique that helped define brutal death metal and grindcore across his work with Dying Fetus and Misery Index. Vic Firth American Classic 5B sticks and Remo drumheads complete a rig built to withstand the physical demands of some of extreme metal\'s fastest drumming.',
+    kitOverview: 'The only dated Kevin Talley kit list we have found is the "Kevin\'s Kit" diagram Modern Drummer published with its January 2006 Update feature "Drumming At Warp Speed", when he was the drummer in Chimaira. It shows a Pearl Masters Custom kit in Red Wine finish: 9x10, 10x12 and 12x14 rack toms, a 16x16 floor tom and a 16x22 kick drum, with a 6½x14 maple free-floating snare (or brass shell). The cymbals are all Zildjian: 14" Z Custom hi-hats and 14" A Custom hi-hats, an 18" Z Custom medium crash, two 18" A Custom Projection crashes, an 18" Z Custom Thrash ride, a 21" Z Custom Mega Bell ride, two 20" Oriental China Trashes, a 12" Oriental China Trash, an 11" Oriental Trash splash and a 9½" Zil-Bel.\n\nThe same 2006 diagram lists Pearl stands, Axis bass drum pedals set to medium spring tension, Ahead 5B sticks, Evans heads (coated Power Center on the snare, Hydraulic Glass on the toms, EQ3 on the kicks), ddrum triggers on the kicks and an Alesis DM-5 drum module.\n\nIn a Sick Drummer interview dated September 7, 2006, Talley said he was getting his first all-custom kit from Precision Drum Company, including a 20-ply maple 6.5x13 snare; the interview describes a kit he was about to receive, not one he was already playing. We have not found a source documenting the kit he used before 2006 (including his Dying Fetus and Misery Index years) or any kit after that interview, so this page does not state a current rig.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Kevin_Talley',
       'https://www.discogs.com/artist/382628-Kevin-Talley'
     ],
     gear: {
-      drums: 'Pearl Masters Custom / Reference Series',
-      snare: 'Pearl Masters 14"x6.5" Steel',
-      cymbals: 'Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride)',
-      hardware: 'Pearl Eliminator Double Pedal',
-      sticks: 'Vic Firth American Classic 5B',
-      heads: 'Remo',
+      drums: 'Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum',
+      snare: '6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era)',
+      cymbals: 'Zildjian (2006, Chimaira era): 9½" Zil-Bel, 14" Z Custom hi-hats, 20" Oriental China Trash, 18" Z Custom medium crash, 18" A Custom Projection crash, 11" Oriental Trash splash, 12" Oriental China Trash, 18" A Custom Projection crash, 18" Z Custom Thrash ride, 21" Z Custom Mega Bell ride, 20" Oriental China Trash, 14" A Custom hi-hats',
+      hardware: 'Pearl stands, Axis bass drum pedals (medium spring tension) (2006, Chimaira era)',
+      sticks: 'Ahead 5B (2006, Chimaira era)',
+      heads: 'Evans coated Power Center on snare, Hydraulic Glass on toms, EQ3 on kicks (2006, Chimaira era)',
       verified: true,
-      sources: ['https://en.wikipedia.org/wiki/Kevin_Talley']
+      verifiedAt: '2026-12-18',
+      notes: 'Every value is transcribed from the "Kevin\'s Kit" diagram in Modern Drummer\'s January 2006 Update feature (Chimaira era), which also lists ddrum triggers on kicks and an Alesis DM-5 drum module. In a Sick Drummer interview dated 2006-09-07 he said he was getting a custom Precision Drum Company kit with a 20 ply maple 6.5 by 13 inch snare. No later kit list was found; this is not a current rig.',
+      sources: [
+        'https://web.archive.org/web/20060406212847/http://www.moderndrummer.com/updatefull/200001608',
+        'https://web.archive.org/web/20060327231923im_/http://www.moderndrummer.com/rsrc/updates/0106_KevinTalley_setup.jpg?0.3677673050885262',
+        'https://web.archive.org/web/20070726212111/http://sickdrummer.com/index.php?option=com_content&task=view&id=45&Itemid=63'
+      ]
     },
     photos: [
       '/images/drummers/kevin-talley.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/1/14/Dying_Fetus_Deathfeast_2009.jpg
     ],
     endorsements: [
-      { name: 'Pearl Drums', url: 'https://pearldrum.com' },
-      { name: 'Sabian Cymbals', url: 'https://www.sabian.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
+      { name: 'Ahead Drumsticks', url: 'https://bigbangdist.com/?p=8146' }
     ],
     videos: [
       { title: 'Epidemic of Hate Drum Intro - Dying Fetus', youtubeId: 'Rt4TLrHmW4k' }

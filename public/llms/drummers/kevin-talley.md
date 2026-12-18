@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/kevin-talley"
 source: "https://metalforge.io"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 ---
 
 # Kevin Talley — Drum Kit & Gear Setup
@@ -23,15 +23,17 @@ Kevin Talley's drum kit and gear setup. Kevin Talley is a professional metal dru
 | Genre | Brutal Death Metal / Grindcore |
 | Country | USA |
 | Primary brand | Pearl |
-| Drum kit | Pearl Masters Custom / Reference Series |
-| Signature snare | Pearl Masters 14"x6.5" Steel |
-| Sticks | Vic Firth American Classic 5B |
+| Drum kit | Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum |
+| Signature snare | 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era) |
+| Sticks | Ahead 5B (2006, Chimaira era) |
 
 ## Kit Overview
 
-Kevin Talley plays a Pearl Masters Custom / Reference Series drum kit — a durable, all-maple shell pack chosen for the low-end punch and touring reliability his relentless schedule across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation has demanded for over two decades. The Kevin Talley drum set centers on a Pearl Masters 14"x6.5" steel snare, delivering a bright, cracking response that cuts through brutal death metal's dense, downtuned guitar work at his signature blistering tempos.
+The only dated Kevin Talley kit list we have found is the "Kevin's Kit" diagram Modern Drummer published with its January 2006 Update feature "Drumming At Warp Speed", when he was the drummer in Chimaira. It shows a Pearl Masters Custom kit in Red Wine finish: 9x10, 10x12 and 12x14 rack toms, a 16x16 floor tom and a 16x22 kick drum, with a 6½x14 maple free-floating snare (or brass shell). The cymbals are all Zildjian: 14" Z Custom hi-hats and 14" A Custom hi-hats, an 18" Z Custom medium crash, two 18" A Custom Projection crashes, an 18" Z Custom Thrash ride, a 21" Z Custom Mega Bell ride, two 20" Oriental China Trashes, a 12" Oriental China Trash, an 11" Oriental Trash splash and a 9½" Zil-Bel.
 
-Sabian AAX Series cymbals round out the Kevin Talley drum kit: 14" Stage Hi-Hats for tight, controlled chops; 17" and 18" X-Plosion Crashes for fast-decaying accents; and a 20" Stage Ride for cutting rhythmic definition. A Pearl Eliminator double pedal drives Talley's renowned speed and endurance, powering the relentless blast beats and gravity-blast technique that helped define brutal death metal and grindcore across his work with Dying Fetus and Misery Index. Vic Firth American Classic 5B sticks and Remo drumheads complete a rig built to withstand the physical demands of some of extreme metal's fastest drumming.
+The same 2006 diagram lists Pearl stands, Axis bass drum pedals set to medium spring tension, Ahead 5B sticks, Evans heads (coated Power Center on the snare, Hydraulic Glass on the toms, EQ3 on the kicks), ddrum triggers on the kicks and an Alesis DM-5 drum module.
+
+In a Sick Drummer interview dated September 7, 2006, Talley said he was getting his first all-custom kit from Precision Drum Company, including a 20-ply maple 6.5x13 snare; the interview describes a kit he was about to receive, not one he was already playing. We have not found a source documenting the kit he used before 2006 (including his Dying Fetus and Misery Index years) or any kit after that interview, so this page does not state a current rig.
 
 ## Biography
 
@@ -98,18 +100,16 @@ Kevin Talley's drumming style is characterized by extreme speed, technical preci
 
 ## Gear
 
-- **Drums:** Pearl Masters Custom / Reference Series
-- **Snare:** Pearl Masters 14"x6.5" Steel
-- **Cymbals:** Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride)
-- **Hardware:** Pearl Eliminator Double Pedal
-- **Sticks:** Vic Firth American Classic 5B
-- **Heads:** Remo
+- **Drums:** Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum
+- **Snare:** 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era)
+- **Cymbals:** Zildjian (2006, Chimaira era): 9½" Zil-Bel, 14" Z Custom hi-hats, 20" Oriental China Trash, 18" Z Custom medium crash, 18" A Custom Projection crash, 11" Oriental Trash splash, 12" Oriental China Trash, 18" A Custom Projection crash, 18" Z Custom Thrash ride, 21" Z Custom Mega Bell ride, 20" Oriental China Trash, 14" A Custom hi-hats
+- **Hardware:** Pearl stands, Axis bass drum pedals (medium spring tension) (2006, Chimaira era)
+- **Sticks:** Ahead 5B (2006, Chimaira era)
+- **Heads:** Evans coated Power Center on snare, Hydraulic Glass on toms, EQ3 on kicks (2006, Chimaira era)
 
 ## Endorsements
 
-- [Pearl Drums](https://pearldrum.com)
-- [Sabian Cymbals](https://www.sabian.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [Ahead Drumsticks](https://bigbangdist.com/?p=8146)
 
 ## Notable Performances
 
@@ -228,4 +228,4 @@ Dated brand-endorsement timeline: [Kevin Talley's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*

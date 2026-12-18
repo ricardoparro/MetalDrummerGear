@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-17 · Source: https://metalforge.io
+> Last Updated: 2026-12-18 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -183,7 +183,7 @@ Jocke Wallgren plays Pearl Reference Pure. The Amon Amarth drummer rounds out th
 Tim Yeung plays ddrum (Dominion series documented on his own gear page, 2016). The As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal drummer rounds out the kit with a ddrum 14x6.5" (2016 gear page; model not documented) snare and Sabian (models not listed on his Sabian artist page) cymbals. [see /llms/drummers/tim-yeung.md]
 
 ### What drums does Kevin Talley use?
-Kevin Talley plays Pearl Masters Custom / Reference Series. The Dying Fetus / Misery Index / Six Feet Under drummer rounds out the kit with a Pearl Masters 14"x6.5" Steel snare and Sabian AAX Series (14" Stage Hi-Hats, 17" & 18" X-Plosion Crashes, 20" Stage Ride) cymbals. [see /llms/drummers/kevin-talley.md]
+Kevin Talley plays Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum. The Dying Fetus / Misery Index / Six Feet Under drummer rounds out the kit with a 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era) snare and Zildjian (2006, Chimaira era): 9½" Zil-Bel, 14" Z Custom hi-hats, 20" Oriental China Trash, 18" Z Custom medium crash, 18" A Custom Projection crash, 11" Oriental Trash splash, 12" Oriental China Trash, 18" A Custom Projection crash, 18" Z Custom Thrash ride, 21" Z Custom Mega Bell ride, 20" Oriental China Trash, 14" A Custom hi-hats cymbals. [see /llms/drummers/kevin-talley.md]
 
 ### What drums does Isaac Lamb use?
 Isaac Lamb plays Not publicly documented. The Kublai Khan TX drummer rounds out the kit with a Not publicly documented snare and Not publicly documented cymbals. [see /llms/drummers/isaac-lamb.md]

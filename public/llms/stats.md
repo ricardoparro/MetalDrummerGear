@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-12-17 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-18 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -30,27 +30,27 @@ Based on 72 drummers with verified kit data (100% of roster).
 
 Based on 71 drummers with verified cymbal data (99% of roster).
 
-**Most popular:** Sabian (24/72 drummers, 33%)
+**Most popular:** Zildjian (23/72 drummers, 32%)
 
-- **Sabian:** 33% (24/72 drummers) ███████
-- **Zildjian:** 31% (22/72 drummers) ██████
+- **Zildjian:** 32% (23/72 drummers) ██████
+- **Sabian:** 32% (23/72 drummers) ██████
 - **Paiste:** 19% (14/72 drummers) ████
 - **Meinl:** 14% (10/72 drummers) ███
 
-**Key insight:** Sabian and Zildjian together account for 64% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
+**Key insight:** Zildjian and Sabian together account for 64% of cymbal choices. Meinl has grown significantly in the djent/progressive metal scene.
 
 ## Hardware & Pedals
 
 Based on 68 drummers with verified hardware/pedal data (94% of roster).
 
-**Double bass setup:** 48/72 drummers (67%) use a double bass pedal setup.
+**Double bass setup:** 47/72 drummers (65%) use a double bass pedal setup.
 
 **Most popular hardware brand:** Tama (22/72 drummers, 31%)
 
 - **Tama:** 31% (22/72 drummers) ██████
 - **DW:** 31% (22/72 drummers) ██████
 - **Pearl:** 24% (17/72 drummers) █████
-- **Axis:** 7% (5/72 drummers) █
+- **Axis:** 8% (6/72 drummers) ██
 - **Gibraltar:** 6% (4/72 drummers) █
 - **Trick:** 3% (2/72 drummers) █
 
@@ -63,7 +63,7 @@ Based on 64 drummers with verified snare data (89% of roster).
 **Most popular snare brand:** Tama (18/72 drummers, 25%)
 
 - **Tama:** 25% (18/72 drummers) █████
-- **Pearl:** 22% (16/72 drummers) ████
+- **Pearl:** 21% (15/72 drummers) ████
 - **DW:** 10% (7/72 drummers) ██
 - **Sonor:** 8% (6/72 drummers) ██
 - **ddrum:** 7% (5/72 drummers) █
@@ -75,36 +75,36 @@ Based on 64 drummers with verified snare data (89% of roster).
 
 Based on 69 drummers with verified stick data (96% of roster).
 
-**Most popular:** Vic Firth (34/72 drummers, 47%)
+**Most popular:** Vic Firth (33/72 drummers, 46%)
 
-- **Vic Firth:** 47% (34/72 drummers) █████████
+- **Vic Firth:** 46% (33/72 drummers) █████████
 - **Promark:** 18% (13/72 drummers) ████
 - **Vater:** 11% (8/72 drummers) ██
-- **Ahead:** 1% (1/72 drummers) █
+- **Ahead:** 3% (2/72 drummers) █
 - **Zildjian:** 1% (1/72 drummers) █
 
-**Key insight:** Vic Firth dominates at 47% — no other stick brand comes close. Promark is the clear second choice at 18%.
+**Key insight:** Vic Firth dominates at 46% — no other stick brand comes close. Promark is the clear second choice at 18%.
 
 ## Drumhead Brands
 
 Based on 55 drummers with verified drumhead data (76% of roster).
 
-**Most popular drumhead brand:** Evans (27/72 drummers, 38%)
+**Most popular drumhead brand:** Evans (28/72 drummers, 39%)
 
-- **Evans:** 38% (27/72 drummers) ████████
-- **Remo:** 35% (25/72 drummers) ███████
+- **Evans:** 39% (28/72 drummers) ████████
+- **Remo:** 33% (24/72 drummers) ███████
 - **Attack:** 1% (1/72 drummers) █
 
 ## Key Facts
 
 - **Total drummers in database:** 72
-- **Double bass pedal setups:** 48/72 (67%)
+- **Double bass pedal setups:** 47/72 (65%)
 - **#1 drum kit brand:** Tama (26% of roster)
-- **#1 cymbal brand:** Sabian (33% of roster)
+- **#1 cymbal brand:** Zildjian (32% of roster)
 - **#1 pedal/hardware brand:** Tama (31% of roster)
-- **#1 drumstick brand:** Vic Firth (47% of roster)
-- **Biggest drumstick gap:** Vic Firth leads Promark by 29 percentage points
-- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (33%), Sabian (31%), Paiste (19%), Meinl (14%)
+- **#1 drumstick brand:** Vic Firth (46% of roster)
+- **Biggest drumstick gap:** Vic Firth leads Promark by 28 percentage points
+- **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (32%), Sabian (32%), Paiste (19%), Meinl (14%)
 
 ## Gear Preferences by Genre
 

@@ -226,13 +226,7 @@ export const articles = {
         }
       ]
     },
-    "videos": [
-      {
-        "youtubeId": "IeKMMDxrsBE",
-        "title": "Chapel of Ghouls - Live",
-        "description": "Classic Morbid Angel performance showcasing Pete's technique"
-      }
-    ],
+    "videos": [],
     "quotes": [
       {
         "text": "Speed is nothing without control. Anyone can play fast for a few seconds. Playing fast for an entire song while staying tight with the band — that's the challenge.",

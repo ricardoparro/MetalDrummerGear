@@ -604,11 +604,6 @@ export const articles = {
         "youtubeId": "E929gqIcwwI",
         "title": "Pantera - Cowboys from Hell (Live)",
         "description": "Vinnie's power and groove in full effect"
-      },
-      {
-        "youtubeId": "i8Jjy3Zy7kk",
-        "title": "Vinnie Paul Drum Cam - Hellyeah",
-        "description": "Late-career footage showing consistent power"
       }
     ],
     "relatedAlbums": [

@@ -18455,7 +18455,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2009–2012',
         startYear: 2009,
         endYear: 2012,
-        description: 'Koperweis joined Animals as Leaders in 2009 and recorded "Weightless" (2011), a landmark record that helped define djent\'s drumming vocabulary. His performance on "Tooth and Claw" introduced the riff-locked double-bass approach — rewriting the kick pattern to match each guitar riff rather than applying a fixed template — that would become his signature. Meinl Cymbals, the one brand constant across his entire career, entered the picture during this era, while his drum and hardware setup remained undocumented tour-grade gear as he built his reputation on the progressive metal festival circuit.',
+        description: 'Koperweis joined Animals as Leaders in 2009 and recorded "Weightless" (2011), a landmark record that helped define djent\'s drumming vocabulary. That record documented the riff-locked double-bass approach — rewriting the kick pattern to match each guitar riff rather than applying a fixed template — that would become his signature. Meinl Cymbals, the one brand constant across his entire career, entered the picture during this era, while his drum and hardware setup remained undocumented tour-grade gear as he built his reputation on the progressive metal festival circuit.',
         albums: ['Animals as Leaders: Weightless (2011)'],
         tours: ['Animals as Leaders World Tour 2011–2012'],
         image: null,
@@ -18508,7 +18508,6 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Animals as Leaders in 2009',
           'Recorded Weightless (2011), a djent-genre landmark',
-          '"Tooth and Claw" introduced his riff-locked double-bass technique',
           'Meinl Cymbals endorsement began — the one constant across his entire career',
         ],
 
@@ -18655,7 +18654,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Was Navene Koperweis in Animals as Leaders?',
-        a: 'Yes — Koperweis was Animals as Leaders\' drummer from 2009 to 2012, recording the djent landmark "Weightless" (2011), including "Tooth and Claw," which introduced his riff-locked double-bass technique. He later returned to co-produce the band\'s "The Joy of Motion" (2014).',
+        a: 'Yes — Koperweis was Animals as Leaders\' drummer from 2009 to 2012, recording the djent landmark "Weightless" (2011), which documented his riff-locked double-bass technique. He later returned to co-produce the band\'s "The Joy of Motion" (2014).',
       },
       {
         q: 'What bands has Navene Koperweis played in?',

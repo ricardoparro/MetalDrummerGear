@@ -182,16 +182,6 @@ export const articles = {
           "song": "An End to Everything",
           "album": "An End to Everything EP (Entheos, 2024)",
           "note": "Dynamic restraint in extreme metal context"
-        },
-        {
-          "song": "Tooth and Claw",
-          "album": "Weightless (Animals as Leaders, 2011)",
-          "note": "Djent drumming landmark"
-        },
-        {
-          "song": "The Woven Web",
-          "album": "The Infinite Nothing (Entheos, 2016)",
-          "note": "Technical death metal at full intensity"
         }
       ]
     },

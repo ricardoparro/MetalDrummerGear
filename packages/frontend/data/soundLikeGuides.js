@@ -15985,7 +15985,7 @@ This guide breaks down the technique, gear, and practice approach behind Ilejay'
       title: "The Versatile Engine Behind Devin Townsend's Musical Universe",
       content: `Ryan Van Poederooyen drummed for Devin Townsend from 2002 to 2018 (Devin Townsend Band 2002-2007, Devin Townsend Project 2009-2018), after Townsend recruited him on Gene Hoglan's recommendation — a 16-year run that stands as one of the longest, most consistent drummer-artist partnerships in progressive metal. Across a catalogue that swings from the crushing extreme metal of "Deconstruction" to the near-ambient stillness of "Ghost," and from the orchestral sprawl of "Z²: Dark Matters / Sky Blue" to the accessible heavy rock of "Epicloud," Van Poederooyen was the rhythmic constant that let Townsend's restless creativity go anywhere it wanted.
 
-What sets Van Poederooyen apart isn't a single signature lick or a blistering top speed — it's range. He can sit in a whisper-quiet ambient passage on "Casualties of Cool" one moment and drive a full-intensity double-kick assault on "Deconstruction" the next, often within the same album cycle. That dynamic control, paired with powerful, precise double bass and tasteful, arrangement-serving fills, is what defines his sound.
+What sets Van Poederooyen apart isn't a single signature lick or a blistering top speed — it's range. He can sit in a whisper-quiet passage one moment and drive a full-intensity double-kick assault on "Deconstruction" the next, often within the same album cycle. That dynamic control, paired with powerful, precise double bass and tasteful, arrangement-serving fills, is what defines his sound.
 
 This guide breaks down exactly how to capture Van Poederooyen's playing — from his dynamic range and double bass approach to his Pearl Reference kit and Sabian cymbal setup. Whether you're building a prog-metal vocabulary from scratch or trying to nail the specific feel of a Devin Townsend record, this guide covers the technique and gear that get you there.`,
       keyPoints: [
@@ -16017,25 +16017,24 @@ This guide breaks down exactly how to capture Van Poederooyen's playing — from
         },
         {
           name: "Whisper-to-Wall Dynamic Shift",
-          description: "A hallmark of the Deconstruction/Ghost era: shifting within a single arrangement from near-silent brushed or rim-click textures to full-intensity blast-driven sections without losing time or feel.",
+          description: "A hallmark of his Devin Townsend Project work: shifting within a single arrangement from near-silent brushed or rim-click textures to full-intensity blast-driven sections without losing time or feel.",
           tempo: "Variable",
           difficulty: "Advanced",
           practiceHint: "Practice a simple groove at four dynamic levels (pp, mp, f, ff) in succession without a click, then with one, focusing on the transition points rather than each level in isolation."
         },
         {
           name: "Orchestral Prog Fills",
-          description: "On sprawling, arrangement-heavy tracks like those on \"Empath,\" Van Poederooyen uses cascading tom fills and cymbal swells that follow the orchestration rather than filling every bar, leaving space for strings, choir, and layered guitars.",
+          description: "On sprawling, arrangement-heavy tracks like those on \"Z²: Dark Matters / Sky Blue,\" Van Poederooyen uses cascading tom fills and cymbal swells that follow the orchestration rather than filling every bar, leaving space for strings, choir, and layered guitars.",
           tempo: "Variable",
           difficulty: "Intermediate",
           practiceHint: "Learn a dense, multi-section song by ear and mark exactly where the arrangement calls for a fill versus where it needs the drums to lay out — restraint is the hard part."
         }
       ],
       keySongs: [
-        { song: "Kingdom", album: "Addicted", year: 2009, why: "Driving double-bass groove locked tightly to the riff" },
-        { song: "Deconstruction", album: "Deconstruction", year: 2011, why: "One of prog-metal's most demanding full-album performances" },
-        { song: "Ghost", album: "Ghost", year: 2011, why: "The dynamic opposite of Deconstruction — recorded the same year" },
-        { song: "Truth", album: "Epicloud", year: 2012, why: "Accessible heavy rock with powerful, song-serving double bass" },
-        { song: "Genesis", album: "Empath", year: 2019, why: "Orchestral prog complexity handled with restraint and dynamic control" }
+        { song: "Kingdom", album: "Epicloud", year: 2012, why: "Driving double-bass groove locked tightly to the riff" },
+        { song: "Stand", album: "Deconstruction", year: 2011, why: "One of the Deconstruction tracks he drummed — the album's drum chair is split with Dirk Verbeuren" },
+        { song: "Ziltoid Goes Home", album: "Z²", year: 2014, why: "From the Dark Matters half of the Z² double album, with Van Poederooyen on drums" },
+        { song: "Truth", album: "Transcendence", year: 2016, why: "Opening track of Transcendence — a re-recording of the song from Townsend's Infinity" }
       ]
     },
     gear: {

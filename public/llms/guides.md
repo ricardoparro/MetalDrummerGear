@@ -2384,7 +2384,7 @@ A: Yes. Frost also drums for 1349, one of Norway's most extreme and relentless b
 **Genre:** Progressive Rock / Jazz Fusion / Progressive Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-morgan-agren](https://metalforge.io/guides/how-to-sound-like-morgan-agren)
 
-Master Morgan Ågren's four-over-three polyrhythms and extreme dynamic range. Learn the technique behind the drummer Frank Zappa invited on stage for a one-off Stockholm guest appearance and Devin Townsend Project's rhythmic architect, plus his Sonor kit and Paiste Signature cymbal setup.
+Master Morgan Ågren's four-over-three polyrhythms and extreme dynamic range. Learn the technique behind the drummer Frank Zappa invited on stage for a one-off Stockholm guest appearance and the drummer on Devin Townsend's Casualties of Cool and Empath, plus his Sonor kit and Paiste Signature cymbal setup.
 
 ### Style Overview
 
@@ -2401,9 +2401,8 @@ Master Morgan Ågren's four-over-three polyrhythms and extreme dynamic range. Le
 ### Key Songs to Study
 
 - *Sprite* (Empath (Devin Townsend), 2019) — Signature metric-modulation showcase
-- *Z²* (Z² (Devin Townsend Project), 2014) — Extreme independence integrated into dense, orchestrated metal
-- *Epicloud* (Epicloud (Devin Townsend Project), 2012) — Jazz-metal independence applied to a studio-ambitious metal record
-- *Conundrum* (Morgan Ågren's Conundrum, 2005) — Full compositional and dynamic range in a solo context
+- *Why?* (Empath (Devin Townsend), 2019) — Another of the seven Empath tracks on which Ågren is the credited drummer
+- *Pier* (Casualties of Cool (Devin Townsend & Ché Aimee Dorval), 2014) — Co-written by Ågren, from the album on which he is credited with drums and percussion
 
 ### Gear Setup
 

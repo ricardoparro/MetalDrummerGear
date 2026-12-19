@@ -11571,7 +11571,7 @@ This guide breaks down the technique, gear, and practice approach behind Frost's
     genre: 'Progressive Rock / Jazz Fusion / Progressive Metal',
     priority: 44,
     title: "How to Sound Like Morgan Ågren: Complete Gear & Technique Guide",
-    description: "Master Morgan Ågren's four-over-three polyrhythms and extreme dynamic range. Learn the technique behind the drummer Frank Zappa invited on stage for a one-off Stockholm guest appearance and Devin Townsend Project's rhythmic architect, plus his Sonor kit and Paiste Signature cymbal setup.",
+    description: "Master Morgan Ågren's four-over-three polyrhythms and extreme dynamic range. Learn the technique behind the drummer Frank Zappa invited on stage for a one-off Stockholm guest appearance and the drummer on Devin Townsend's Casualties of Cool and Empath, plus his Sonor kit and Paiste Signature cymbal setup.",
     seoKeywords: ['morgan agren drumming style', 'how to sound like morgan agren', 'morgan agren technique', 'morgan agren gear', 'morgan agren polyrhythm', 'devin townsend drummer'],
     ogImage: '/images/guides/morgan-agren-guide.webp',
     datePublished: '2026-07-01',
@@ -11581,7 +11581,7 @@ This guide breaks down the technique, gear, and practice approach behind Frost's
     readingTime: '9 min',
     intro: {
       title: "The Polyrhythm Architect",
-      content: `Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 at just 20 years old, and anchored three Devin Townsend Project albums (Epicloud, Z², Transcendence) that count among progressive metal's most technically ambitious studio records. Few drummers move as fluently between jazz-fusion, avant-garde composition, and heavy music as Ågren.
+      content: `Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 at just 20 years old, and drummed on Devin Townsend's Casualties of Cool (2014) and on seven tracks of Empath (2019), with additional percussion on Devin Townsend Project's Z² (2014). Few drummers move as fluently between jazz-fusion, avant-garde composition, and heavy music as Ågren.
 
 What makes him a benchmark rather than just a technician is that his complexity always serves dynamic contrast. His signature four-over-three polyrhythm — hands playing four evenly spaced strokes against three in the feet — requires complete four-limb independence, and he improvises melodic tom content over it while maintaining the underlying structure. He can drop to near-inaudible ghost notes and explode to full-force rimshots within a single phrase, a range rooted directly in jazz vocabulary.
 
@@ -11590,7 +11590,7 @@ This guide breaks down the technique, gear, and practice approach behind Ågren'
         "Personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 — one of music's most demanding musicianship endorsements",
         "Signature four-over-three polyrhythm with improvised melodic overlay, requiring full four-limb independence",
         "Extreme dynamic range — from near-inaudible ghost notes to full-force rimshots in one phrase",
-        "Devin Townsend Project drummer 2012-2016; Mats/Morgan Band since 1981"
+        "Devin Townsend collaborator (Casualties of Cool 2014, Empath 2019); Mats/Morgan Band since 1981"
       ]
     },
     technique: {
@@ -11630,9 +11630,8 @@ This guide breaks down the technique, gear, and practice approach behind Ågren'
       ],
       keySongs: [
         { song: "Sprite", album: "Empath (Devin Townsend)", year: 2019, why: "Signature metric-modulation showcase" },
-        { song: "Z²", album: "Z² (Devin Townsend Project)", year: 2014, why: "Extreme independence integrated into dense, orchestrated metal" },
-        { song: "Epicloud", album: "Epicloud (Devin Townsend Project)", year: 2012, why: "Jazz-metal independence applied to a studio-ambitious metal record" },
-        { song: "Conundrum", album: "Morgan Ågren's Conundrum", year: 2005, why: "Full compositional and dynamic range in a solo context" }
+        { song: "Why?", album: "Empath (Devin Townsend)", year: 2019, why: "Another of the seven Empath tracks on which Ågren is the credited drummer" },
+        { song: "Pier", album: "Casualties of Cool (Devin Townsend & Ché Aimee Dorval)", year: 2014, why: "Co-written by Ågren, from the album on which he is credited with drums and percussion" }
       ]
     },
     gear: {

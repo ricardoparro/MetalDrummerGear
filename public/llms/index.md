@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-17  
+> Last Updated: 2026-12-19  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -103,7 +103,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 
 ---
 
-## Articles (448 total)
+## Articles (446 total)
 
 Clean Markdown gear breakdowns for every album drum-setup and "what's in <drummer>'s kit" article, ingestible in one request.
 
@@ -342,8 +342,6 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | What's In Dirk Verbeuren's Megadeth Arsenal: Complete Gear Breakdown | Dirk Verbeuren | [Markdown](https://metalforge.io/llms/articles/whats-in-dirk-verbeurens-kit.md) |
 | Dirk Verbeuren's Drum Setup on Megadeth's 'The Sick, the Dying... and the Dead!' (2022) | Dirk Verbeuren | [Markdown](https://metalforge.io/llms/articles/the-sick-the-dying-and-the-dead-drum-setup.md) |
 | Dirk Verbeuren's Drum Setup on Soilwork's 'Stabbing the Drama' (2005) | Dirk Verbeuren | [Markdown](https://metalforge.io/llms/articles/stabbing-the-drama-drum-setup.md) |
-| Dirk Verbeuren's Drum Setup on Soilwork's 'Natural Born Chaos' (2002) | Dirk Verbeuren | [Markdown](https://metalforge.io/llms/articles/natural-born-chaos-drum-setup.md) |
-| Dirk Verbeuren's Drum Setup on Soilwork's 'Figure Number Five' (2003) | Dirk Verbeuren | [Markdown](https://metalforge.io/llms/articles/figure-number-five-drum-setup.md) |
 | What's In Richard Christy's Death Metal Arsenal | Richard Christy | [Markdown](https://metalforge.io/llms/articles/whats-in-richard-christys-kit.md) |
 | The Sound of Perseverance Drum Setup: Richard Christy's Death Swan Song | Richard Christy | [Markdown](https://metalforge.io/llms/articles/sound-of-perseverance-drum-setup.md) |
 | Rust in Peace Drum Setup: Nick Menza's Gear Breakdown | Nick Menza | [Markdown](https://metalforge.io/llms/articles/rust-in-peace-drum-setup.md) |

@@ -102,8 +102,6 @@ A: On 'Stabbing the Drama,' Verbeuren played a Tama Starclassic Performer kit wi
 
 - [What's In Dirk Verbeuren's Megadeth Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-dirk-verbeurens-kit)
 - [Top 10 Thrash Metal Drummers](https://metalforge.io/lists/thrash-metal-drummers)
-- [Dirk Verbeuren's Drum Setup on Soilwork's 'Figure Number Five' (2003)](https://metalforge.io/articles/figure-number-five-drum-setup)
-- [Dirk Verbeuren's Drum Setup on Soilwork's 'Natural Born Chaos' (2002)](https://metalforge.io/articles/natural-born-chaos-drum-setup)
 - [Dirk Verbeuren's Drum Setup on Megadeth's 'The Sick, the Dying... and the Dead!' (2022)](https://metalforge.io/articles/the-sick-the-dying-and-the-dead-drum-setup)
 
 ## Related Drummers

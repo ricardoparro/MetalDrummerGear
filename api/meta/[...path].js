@@ -656,12 +656,16 @@ function documentedEndorsementFaqs(drummer) {
   }] : [];
 }
 
+// Issue #11901: articles flagged `noindex` are retired correction notices. The
+// URL still resolves, but they are left out of every listing and link rail.
+const LISTED_ALBUM_ARTICLES = Object.values(ALBUM_ARTICLES).filter(a => !a.noindex);
+
 // A drummer's own articles must outrank articles that merely mention them.
 // The old filter took the first three matches in object order, so e.g. Joey
 // Jordison's profile linked three Lars Ulrich articles (which list him under
 // relatedDrummers) and none of his own Slipknot album breakdowns.
 function pickRelatedArticles(drummer, slug, max = 3) {
-  const all = Object.values(ALBUM_ARTICLES);
+  const all = LISTED_ALBUM_ARTICLES;
   const own = all.filter(a => a.drummerId === drummer.id || a.relatedDrummerSlug === slug);
   const mentions = all.filter(a => !own.includes(a) && (a.relatedDrummers || []).includes(drummer.id));
   return [...own, ...mentions].slice(0, max);
@@ -2716,6 +2720,24 @@ export function getMetaForPath(pathname) {
     // ALBUM_ARTICLES entries. ARTICLE_METADATA above wins on conflict (hand-tuned
     // overrides); this only fires for slugs not in that 8-entry map.
     const album = ALBUM_ARTICLES[articleSlug];
+    // Issue #11901: retired article — serve the short correction notice only,
+    // noindex, with no Article/FAQ schema and no gear lead.
+    if (album && album.noindex) {
+      return {
+        title: `${album.title} | ${SITE_NAME}`,
+        description: album.description,
+        noindex: true,
+        image: DEFAULT_IMAGE,
+        type: 'article',
+        url: `${BASE_URL}/articles/${articleSlug}`,
+        contentSections: album.intro?.content
+          ? [{ heading: album.intro.title || 'Correction', content: album.intro.content }]
+          : null,
+        ssrLinks: Array.isArray(album.gearLegacy?.links)
+          ? album.gearLegacy.links.map(l => ({ href: l.href, label: l.label }))
+          : null,
+      };
+    }
     if (album) {
       const keywords = Array.isArray(album.seoKeywords)
         ? album.seoKeywords
@@ -2978,7 +3000,7 @@ export function getMetaForPath(pathname) {
     const articlesHubFaqItems = [
       {
         question: 'How many drum-setup articles does MetalForge have?',
-        answer: `MetalForge has ${Object.values(ALBUM_ARTICLES).length} in-depth articles covering metal drummer gear, album recording setups, and equipment breakdowns.`,
+        answer: `MetalForge has ${LISTED_ALBUM_ARTICLES.length} in-depth articles covering metal drummer gear, album recording setups, and equipment breakdowns.`,
       },
       {
         question: 'What do MetalForge\'s articles cover?',
@@ -2994,7 +3016,7 @@ export function getMetaForPath(pathname) {
       // Issue #4795: include the 12 TOP_10_LISTS entries flagged isArticle:true
       // (served at /articles/:slug — see #3973) so the hub links to all live article pages.
       ssrLinks: [
-        ...Object.values(ALBUM_ARTICLES).map(a => ({
+        ...LISTED_ALBUM_ARTICLES.map(a => ({
           href: `/articles/${a.slug}`,
           label: a.title,
         })),
@@ -3014,7 +3036,7 @@ export function getMetaForPath(pathname) {
           description: 'In-depth articles about metal drummer gear, album recording setups, and equipment breakdowns.',
           url: `${BASE_URL}/articles`,
           publisher: { '@type': 'Organization', name: 'MetalForge', url: BASE_URL },
-          hasPart: Object.values(ALBUM_ARTICLES).slice(0, 20).map(a => ({
+          hasPart: LISTED_ALBUM_ARTICLES.slice(0, 20).map(a => ({
             '@type': 'Article',
             headline: a.title,
             url: `${BASE_URL}/articles/${a.slug}`,
@@ -4318,7 +4340,7 @@ export function getMetaForPath(pathname) {
       // them a crawlable inbound link from the profile page.
       const extraRelatedArticles = (override?.extraRelatedArticles || [])
         .map(s => ALBUM_ARTICLES[s])
-        .filter(a => a && !autoRelatedArticles.some(existing => existing.slug === a.slug));
+        .filter(a => a && !a.noindex && !autoRelatedArticles.some(existing => existing.slug === a.slug));
       const relatedArticles = [...autoRelatedArticles, ...extraRelatedArticles];
       // Issue #4611: prefer the full FAQ authored in extendedBios.js (often 8+
       // questions) over the generic 3-question template.
@@ -8782,7 +8804,7 @@ export default function handler(req, res) {
   res.setHeader('Cache-Control', meta.notFound
     ? 'public, s-maxage=300'
     : 'public, s-maxage=3600, stale-while-revalidate=86400');
-  if (meta.notFound) res.setHeader('X-Robots-Tag', 'noindex');
+  if (meta.notFound || meta.noindex) res.setHeader('X-Robots-Tag', 'noindex');
 
   // Return HTML
   res.status(meta.notFound ? 404 : 200).send(generateMetaHtml(meta, originalUrl));

@@ -217,7 +217,10 @@ function preloadAlbumArticles() {
   return _albumArticlesCatalogLoadPromise;
 }
 function isAlbumArticlesLoaded() { return _albumArticlesCatalogModule !== null; }
-function getAllAlbumArticles() { return _albumArticlesCatalogModule ? Object.values(_albumArticlesCatalogModule.ALBUM_ARTICLES_META) : []; }
+// Issue #11901: `noindex` articles are retired correction notices — the URL
+// still resolves (isAlbumArticleSlug/getAlbumArticleMeta), but they are left
+// out of every listing and rail.
+function getAllAlbumArticles() { return _albumArticlesCatalogModule ? Object.values(_albumArticlesCatalogModule.ALBUM_ARTICLES_META).filter(a => !a.noindex) : []; }
 function isAlbumArticleSlug(slug) { return !!_albumArticlesCatalogModule?.ALBUM_ARTICLES_META[slug]; }
 function getAlbumArticleMeta(slug) { return _albumArticlesCatalogModule?.ALBUM_ARTICLES_META[slug] || null; }
 
@@ -3155,6 +3158,9 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
   // song page exists. Matched by drummer + normalized album + track title;
   // never links a slug that doesn't clear getSongPageSlugs()'s gate.
   const [trackSongSlugs, setTrackSongSlugs] = useState({});
+  // Issue #11901: retired articles (data flag `noindex`) keep their URL but
+  // must not be indexed; mirrors the noindex the SSR meta shell emits.
+  useNoindexWhile(!!list?.noindex);
 
   // Load list data lazily - check album articles first, then top10 lists
   useEffect(() => {
@@ -4789,7 +4795,7 @@ function ReadingDirectory({theme, lists = false, onBack, onSelect}) {
     const allLists = Object.values(rankings?.TOP10_LISTS_META || {});
     if (lists) return [{path: '/lists', items: allLists}];
     return [
-      {path: '/articles', name: 'Album gear breakdowns and guides', items: Object.values(albums?.ALBUM_ARTICLES_META || {})},
+      {path: '/articles', name: 'Album gear breakdowns and guides', items: Object.values(albums?.ALBUM_ARTICLES_META || {}).filter(a => !a.noindex)},
       {path: '/lists', name: 'Top 10 rankings', items: allLists.filter(item => item.isArticle)},
     ];
   }, [lists, albums, rankings]);

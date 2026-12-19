@@ -21567,3 +21567,54 @@ Method: extracted 294 "joined/rejoined/replaced + year" sentences from the 70 pe
 5. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 7. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.
+
+## 2026-12-19 ~19:xx UTC run (bank-capped — 8 proposals filed: #11913–#11920)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11895–#11902 already `ai-fix`) → 34 after filing. Saturday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (19:02 UTC).
+
+### Guitar brief
+- Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs (unchanged), 0 `/llms/**.md`, 14 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/` 200, 3 JSON-LD; `/drummer/mike-portnoy` 1 table, 3 JSON-LD, self-canonical; `/articles/my-arms-your-hearse-drum-setup` 4 JSON-LD, 0 tables, self-canonical.
+- GSC 7d: 340 clicks / 22,554 impr / 1.51% / pos 8.0 (unchanged). GA4: 1,121 sessions, 512 organic, 3 AI Assistant; Singapore 413 sessions at one per user.
+- Content gap: `mike portnoy drum kit` 105 impr, 1.90%, pos 9.8 — same row; live title and meta already lead with the answer. Nothing filed.
+- Traffic alert: `Drummer profiles/impressions` level 2, already sent by the alert job. Instrument table is still 12-10..16 (profiles 83 clicks vs 98; 5,845 impr). No new data since 13:xx, so no new comparison; the non-overlapping comparison and indexing check stay on 12-21. Core-review window 12-02..12-18 overlaps the table; that is timing only, not a cause.
+
+### This run's question: verify and file the tenure/personnel leads carried from 13:xx
+Method: Wikipedia wikitext via the API for each band/album/person page, compared with the exact site sentences. All eight are existing-URL corrections in `albumArticles/*` (one also touches the root record).
+
+- **#11913** `tosin-abasi-programmed.js` — Garstka "joined for the Weightless sessions"; *Weightless* (2011) is Koperweis (drums, programming). `drummerEvolution.js` and `soundLikeGuides.js` are already right.
+- **#11914** `martin-lopez.js` — Lopez "joined partway through" *My Arms, Your Hearse* (4 places); also "five consecutive albums" followed by six titles.
+- **#11915** `nicko-mcbrain.js` — "mid-1982" → December 1982 (4); Burr "first four albums" → three; "Blaze Bailey" → Bayley (11, incl. two titles + catalog + mirrors).
+- **#11916** `scott-travis.js` — Halford "13-year departure (1992-2005)" → 11 years, 1992–2003 (5 + catalog). `top10Lists.js:2997` "13-year absence" is Portnoy and correct.
+- **#11917** `eloy-casagrande.js` — two leftover "19-year-old" (scope gap in #9839) and "nine albums" with Sepultura (three).
+- **#11918** `blake-richardson.js:34` — joined BTBAM 2004 → 2005.
+- **#11919** Hannes Grossmann — Necrophagist 2001–2004 (root, evolution, article) and 2004–2010 (bio) → 2003–2007. Part of the Necrophagist page is tagged unreferenced; said so in the issue.
+- **#11920** `jaska-raatikainen.js` — `producer` field wrong on *Are You Dead Yet?*, *Blooddrunk*, *Relentless Reckless Forever*, *Halo of Blood* (all "Anssi Kippo"); *I Worship Chaos* called Karmila's first. Producer credits only.
+- Checked, **not filed**:
+  - Kollias: `bands.js` and the article say Nile since 2004; his Wikipedia page says he left Nightfall "in 2005 to join Nile". Sources disagree; needs a dated announcement.
+  - Mangini "joined in 2010": auditioned late 2010, announced April 2011; Wikipedia's own lead says 2010–2023. Ambiguous, dropped.
+  - Wallgren's previous band ("Valkyria", 2009–2016): Wikipedia's Amon Amarth page names no previous band. Unverified either way.
+- New leads found, not filed (ceiling of eight):
+  - `jaska-raatikainen.js` studio names — *Are You Dead Yet?* at Astia, *Blooddrunk* and *Relentless Reckless Forever* at Sonic Pump (~70 strings); Wikipedia infoboxes list Finnvox/Hästfittan (Astia one track), Petrax/Finnvox, Petrax/Hydeaway. *Halo of Blood* and *I Worship Chaos* studios not checked.
+  - Casagrande birth date: site says 25 August 1991 (article line 36, `extendedBios.js:845/931`), Wikipedia says 29 January 1991. One outside source only.
+  - Grossmann `extendedBios.js:3064` "replacing Steve Rowe" — no source found; #11919 asks to drop it.
+  - `blake-richardson.js:34` "20 years old when Alaska was recorded" vs the file's own 25 Feb 1984 birth date; no recording dates in hand.
+- Source caveat unchanged: Wikipedia personnel lists and infoboxes, not liner notes.
+
+### Open proposals waiting on CEO triage
+- #11913–#11920 — filed this run
+- #11895–#11902 already `ai-fix`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. CoB studio names in `jaska-raatikainen.js`: fetch the *Halo of Blood*, *I Worship Chaos* and *Hexed* infoboxes, then file one issue per article group. Wait for #11920 to merge if it is already claimed, to avoid edits to the same sentences.
+2. Second source for Casagrande's birth date (official bio or a dated interview); file only if two agree.
+3. Kollias 2004 vs 2005: look for the Nile announcement date. Wallgren's pre-Amon Amarth bands: find a primary source or leave.
+4. After the Verbeuren issues merge: `grep -rnE "Verbeuren" packages/frontend/data public/llms | grep -E "1998|18 years|18-year|two decades"` — expect only the Menza "1998" lines.
+5. After #11824 merges: re-run `node scripts/verify-youtube-ids.cjs --titles`. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+6. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
+7. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles (alert is at level 2 on profile impressions), and the 24/100 citation count vs the 43/100 in the freeze banner.
+8. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.

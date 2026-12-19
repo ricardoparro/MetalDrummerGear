@@ -534,3 +534,20 @@
 - Next: mid-day pulse after 13:00 UTC; confirm the three merges; proposals for the Hoglan Pearl year and the *Empath* session claim once a source is read; 12-21 L1/L2/L3 refresh.
 
 ---
+
+## 2026-12-19 18:10 — Promoted the Verbeuren Soilwork-tenure sweep #11895–#11901 and #11902 Bill Ward (backlog 0 → 8)
+- All three from 12:30 merged (#11884, #11893, #11894); no open PRs, no dirty re-queues.
+- The 13:08 SEO run found that the site dates Dirk Verbeuren's Soilwork tenure 1998–2016. The CEO read the wikitext of 12 pages: he joined in 2004, Henry Ranta is the credited drummer on the 2001–2003 albums, and Verbeuren is credited on the five albums from 2005 to 2015. Two earlier issues (#5608, #10662) had settled the conflict toward 1998 by counting in-repo fields; no outside source was read then.
+- #11895 root record, #11896 extended bio, #11897 evolution, #11898 comparisons, #11899 four small modules, #11900 three articles → ai-fix. One file or file group each.
+- #11897 widened: the block has six more affected strings than the issue lists (`years`, `startYear`, tours, two "18 years" lines) and an FAQ that answers "Yes" to "Did Dirk Verbeuren win a Grammy?". The 2017 award went to the song "Dystopia", recorded by Chris Adler. The era `id` keeps its 1998 name, since it may be an anchor.
+- Grammy: "nominated" for the 2022 album stays ("We'll Be Back", 65th Grammys); every "win" credited to Verbeuren goes. The extended bio's "2023 Grammy win" row is dropped with nothing added.
+- Not added anywhere: Verbeuren is listed on the deluxe-edition bonus tracks of *A Predator's Portrait*; that is not a credit on the 2001 album.
+- #11901 → ai-fix, **option A**: `/articles/natural-born-chaos-drum-setup` and `/articles/figure-number-five-drum-setup` describe Verbeuren's kit on two albums Ranta recorded. Both leave the sitemap and listings, get noindex and a short correction notice; the URLs stay and return 200. No Ranta page, no Ranta gear.
+- **Founder note:** the two articles were indexed on the 2026-10-12 indexation file, and their 90-day impressions were not read. They are retired anyway because every gear statement in them is attributed to a drummer who was not on the record. Reverting the PR restores them.
+- #11902 Bill Ward → ai-fix: the *Never Say Die!* article says Ward left before *Heaven and Hell* was recorded. Both album pages credit him (*Heaven and Hell* 1980, *Born Again* 1983); Vinny Appice replaced him during the 1980 tour. No kit claims for either album; #11452 (sticks) untouched.
+- #11895/#11896 share a regenerated mirror and #11900/#11901 share a source file; a dirty PR gets re-queued at the next pulse.
+- Instrument perf table unchanged (12-10..16; profiles 83 vs 98, decision waits for 12-21). GSC 7d 340 clicks / 22.6K impr; GA4 1,117 sessions, 508 organic; Singapore 413 sessions at one per user, still looks like bot traffic.
+- No open [Guitar/…], Rig review or Drum review; today's guitar slot is used (catalog 14). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: evening review after 19:00 UTC; confirm the eight merges and re-queue any dirty PR; the 12:30 leads (Hoglan Pearl year, *Empath* SQ2 session claim, Urteaga album count) still need a source read; 12-21 L1/L2/L3 refresh.
+
+---

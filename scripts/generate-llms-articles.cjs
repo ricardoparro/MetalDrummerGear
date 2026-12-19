@@ -245,7 +245,7 @@ async function main() {
   const { TOP_10_LISTS } = await import('../packages/frontend/data/top10Lists.js');
 
   for (const a of Object.values(articles)) {
-    if (a && a.slug) albumArticleTitles.set(a.slug, a.title || a.slug);
+    if (a && a.slug && !a.noindex) albumArticleTitles.set(a.slug, a.title || a.slug);
   }
   for (const l of Object.values(TOP_10_LISTS)) {
     if (l && l.slug) top10ListTitles.set(l.slug, l.title || l.slug);
@@ -263,6 +263,9 @@ async function main() {
       console.warn(`Skipping entry "${key}" — missing slug.`);
       continue;
     }
+    // Issue #11901: noindex articles are retired correction notices — the HTML
+    // URL still resolves, but no Markdown mirror is emitted for LLMs.
+    if (article.noindex) continue;
     const { slug, md } = buildMarkdown(article);
     const words = md.split(/\s+/).filter(Boolean).length;
     if (words < MIN_WORDS) {

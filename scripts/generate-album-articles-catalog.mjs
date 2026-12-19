@@ -51,6 +51,9 @@ const LIGHT_FIELDS = [
   'relatedDrummers', 'year', 'genre', 'title', 'description', 'ogImage',
   'datePublished', 'dateModified', 'isAlbumArticle',
   'articleType', 'articleSection', 'band', 'bands', 'country', 'label', 'producer',
+  // Issue #11901: per-slug retirement flag — the URL still resolves, but the
+  // article is noindex and left out of every listing, rail and sitemap.
+  'noindex',
 ];
 
 const files = fs.readdirSync(ARTICLES_DIR)

@@ -2716,50 +2716,30 @@ export const ALBUM_ARTICLES_META = {
     "slug": "natural-born-chaos-drum-setup",
     "albumTitle": "Natural Born Chaos",
     "artist": "Soilwork",
-    "drummer": "Dirk Verbeuren",
-    "drummerId": 22,
-    "relatedDrummerSlug": "dirk-verbeuren",
-    "relatedDrummers": [
-      22,
-      1,
-      4
-    ],
     "year": 2002,
     "genre": "Melodic Death Metal",
-    "title": "Dirk Verbeuren's Drum Setup on Soilwork's 'Natural Born Chaos' (2002)",
-    "description": "The breakthrough album that put Dirk Verbeuren's technical drumming on the melodic death metal map. Full breakdown of the Tama Starclassic Performer kit, Meinl Byzance cymbals, and Iron Cobra pedals he used to record 'Natural Born Chaos.'",
-    "ogImage": "/images/albums/natural-born-chaos-drums.webp",
+    "title": "Correction: Henry Ranta Played Drums on Soilwork's 'Natural Born Chaos' (2002)",
+    "description": "Correction: this page used to describe a Dirk Verbeuren drum setup for Soilwork's 'Natural Born Chaos' (2002). Henry Ranta was the drummer on that album, so the gear breakdown has been removed.",
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-19",
     "isAlbumArticle": true,
     "band": "Soilwork",
-    "label": "Nuclear Blast Records",
-    "producer": "Fredrik Nordström"
+    "noindex": true
   },
   "figure-number-five-drum-setup": {
     "moduleFile": "dirk-verbeuren",
     "slug": "figure-number-five-drum-setup",
     "albumTitle": "Figure Number Five",
     "artist": "Soilwork",
-    "drummer": "Dirk Verbeuren",
-    "drummerId": 22,
-    "relatedDrummerSlug": "dirk-verbeuren",
-    "relatedDrummers": [
-      22,
-      1,
-      4
-    ],
     "year": 2003,
     "genre": "Melodic Death Metal",
-    "title": "Dirk Verbeuren's Drum Setup on Soilwork's 'Figure Number Five' (2003)",
-    "description": "The fan-favorite that closed out Soilwork's early-2000s run. Full breakdown of the Tama Starclassic Performer kit, Meinl Byzance cymbals, and Iron Cobra pedals Dirk Verbeuren used to record 'Figure Number Five' — frequently cited as one of the band's best albums.",
-    "ogImage": "/images/albums/figure-number-five-drums.webp",
+    "title": "Correction: Henry Ranta Played Drums on Soilwork's 'Figure Number Five' (2003)",
+    "description": "Correction: this page used to describe a Dirk Verbeuren drum setup for Soilwork's 'Figure Number Five' (2003). Henry Ranta was the drummer on that album, so the gear breakdown has been removed.",
     "datePublished": "2026-07-08",
-    "dateModified": "2026-07-08",
+    "dateModified": "2026-12-19",
     "isAlbumArticle": true,
     "band": "Soilwork",
-    "label": "Nuclear Blast Records",
-    "producer": "Self-produced by Soilwork; mixed by Fredrik Nordström & Patrik J. Sten"
+    "noindex": true
   },
   "whats-in-eloy-casagrandes-kit": {
     "moduleFile": "eloy-casagrande",

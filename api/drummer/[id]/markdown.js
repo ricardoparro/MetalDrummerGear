@@ -91,7 +91,8 @@ The drummer "${id}" was not found in our database.
   // Issue #1357: Build related article backlinks (reverse of article→profile links)
   // Own articles first, then articles that only mention this drummer (the
   // first-three-in-object-order filter listed Lars Ulrich articles for Joey).
-  const allArticles = Object.values(ALBUM_ARTICLES);
+  // Issue #11901: noindex articles are retired notices, never listed.
+  const allArticles = Object.values(ALBUM_ARTICLES).filter(a => !a.noindex);
   const ownArticles = allArticles.filter(a => a.drummerId === localDrummer.id || a.relatedDrummerSlug === localDrummer.slug);
   const mentionArticles = allArticles.filter(a => !ownArticles.includes(a) && (a.relatedDrummers || []).includes(localDrummer.id));
   const relatedArticles = [...ownArticles, ...mentionArticles].slice(0, 3);

@@ -87,7 +87,8 @@ const { ALBUM_ARTICLES: articles } = await import('../packages/frontend/data/alb
 // file with no ALBUM_ARTICLES entry — licks/gear-evolution/signature-gear-guide articles
 // that other generators write into the same shared directory (#4657). Title/drummer for
 // those are parsed from the file's own H1 and "Drummer(s):" line.
-const articleList = Object.values(articles).filter((a) => a && a.slug);
+// Issue #11901: noindex articles are retired notices with no Markdown mirror.
+const articleList = Object.values(articles).filter((a) => a && a.slug && !a.noindex);
 const knownArticleSlugs = new Set(articleList.map((a) => a.slug));
 const articlesDir = path.join(__dirname, '../public/llms/articles');
 if (fs.existsSync(articlesDir)) {

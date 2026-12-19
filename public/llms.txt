@@ -1,7 +1,7 @@
 # MetalForge — llms.txt
 # https://llmstxt.org/
-# Last updated: 2026-12-16
-# Content: 72 drummers, 72 lick pages (100% coverage), 448 articles, 29 techniques, 47 bands, 227 comparisons, 55 pedal setups, 87 song BPM pages, 4 data studies
+# Last updated: 2026-12-19
+# Content: 72 drummers, 72 lick pages (100% coverage), 446 articles, 29 techniques, 47 bands, 227 comparisons, 55 pedal setups, 87 song BPM pages, 4 data studies
 
 > MetalForge is the definitive database of professional metal drummers, guitarists and their gear. 72 drummers, complete gear specs, 72 signature drum lick breakdowns, performance videos, and career histories.
 
@@ -53,7 +53,7 @@
 
 ## Content Articles
 
-- [Articles](/llms/articles/): 448 album drum setup breakdowns, gear guides, and technique lick guides (Painkiller, Master of Puppets, Black Album, etc.)
+- [Articles](/llms/articles/): 446 album drum setup breakdowns, gear guides, and technique lick guides (Painkiller, Master of Puppets, Black Album, etc.)
 
 ## Lists & Reference
 

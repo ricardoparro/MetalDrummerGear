@@ -4,7 +4,7 @@ import { gzipSync, gunzipSync } from 'node:zlib';
 import { spawnSync } from 'node:child_process';
 import { readFileSync, statSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import { check, metadata, validId, validateTranscript } from './sources.mjs';
+import { check, matches, metadata, validId, validateTranscript } from './sources.mjs';
 
 const lanes = ['drums', 'guitar'];
 const ttl = 24 * 3600000;
@@ -75,10 +75,10 @@ async function stage([command, lane, slug, id, path]) {
   check(['--check', '--stage'].includes(command) && lanes.includes(lane) && statSync(path).size < 500000);
   const packet = packExport(lane, slug, id, readFileSync(path, 'utf8'));
   const { transcript } = unpackExport(packet, lane);
-  const { matches } = await import('./sources.mjs');
+  // The editor imports this parser, so the standalone CLI reads the catalog directly.
   const people =
     lane === 'drums'
-      ? (await import('../../.agents/scripts/rig-editor.mjs')).drumCatalog
+      ? Object.values((await import('../../packages/frontend/data/drummerEvolution.js')).DRUMMER_EVOLUTION)
       : (await import('../../lib/guitar/catalog.js')).guitarists;
   check(matches(await metadata(id), people).some(p => p.slug === slug));
   console.log('Validated', lane, slug, id, transcript.cues.length, 'timestamps.');

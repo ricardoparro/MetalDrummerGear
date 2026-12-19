@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-18 · Source: https://metalforge.io
+> Last Updated: 2026-12-19 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -862,7 +862,7 @@ A: Raymond Herrera used ddrum and Roland electronic triggers throughout his kit,
 
 **Q: What drum kit does Morgan Ågren use?**
 
-A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend Project, Kaipa, and the Mats/Morgan Band.
+A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend, Kaipa, and the Mats/Morgan Band.
 
 **Q: What drum set does Morgan Ågren use?**
 
@@ -874,7 +874,7 @@ A: Morgan Ågren plays Paiste Signature and 2002 Series cymbals: 14" Signature H
 
 **Q: What snare does Morgan Ågren use?**
 
-A: Morgan Ågren's snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend Project.
+A: Morgan Ågren's snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend.
 
 **Q: What sticks does Morgan Ågren use?**
 
@@ -890,7 +890,7 @@ A: Morgan Ågren uses Remo drumheads across his Sonor SQ2 kit.
 
 **Q: What band is Morgan Ågren in?**
 
-A: Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981 and has drummed for Devin Townsend Project (2012-2016), Kaipa (2002-2005), and sat in with Frank Zappa's band for one Stockholm concert in 1988.
+A: Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, has recorded with Devin Townsend (Casualties of Cool, 2014; Empath, 2019), drummed for Kaipa (2002-2005), and sat in with Frank Zappa's band for one Stockholm concert in 1988.
 
 **Q: How did Morgan Ågren start working with Frank Zappa?**
 

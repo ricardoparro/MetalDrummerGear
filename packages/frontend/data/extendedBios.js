@@ -1960,7 +1960,6 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
     drummerId: 20,
     name: 'Morgan Ågren',
     bands: [
-      { slug: 'devin-townsend-project', period: '2012-2016', role: 'Drummer' },
       { slug: 'frank-zappa', period: '1988', role: 'One-off guest sit-in (Stockholm, May 1, 1988)' },
       { slug: 'mats-morgan-band', period: '1981-present', role: 'Drummer, co-founder' },
       { slug: 'kaipa', period: '2002-2005', role: 'Drummer' }
@@ -1971,7 +1970,7 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
     sections: {
       overview: {
         title: 'Overview',
-        content: `Morgan Ågren (born July 13, 1967, in Umeå, Sweden) is a Swedish drummer and multi-instrumentalist renowned for his extraordinary technical ability and musical versatility. A child prodigy who was performing professionally by age 13, Ågren gained international recognition after sitting in with Frank Zappa's band for one Stockholm concert in 1988 and later with Devin Townsend Project.
+        content: `Morgan Ågren (born July 13, 1967, in Umeå, Sweden) is a Swedish drummer and multi-instrumentalist renowned for his extraordinary technical ability and musical versatility. A child prodigy who was performing professionally by age 13, Ågren gained international recognition after sitting in with Frank Zappa's band for one Stockholm concert in 1988 and later recorded with Devin Townsend on Casualties of Cool (2014) and Empath (2019).
 
 Ågren's drumming combines jazz fusion sophistication with rock power, making him one of the most technically accomplished drummers in progressive music. His work with the Mats/Morgan Band alongside keyboardist Mats Öberg showcases his incredible improvisational abilities and compositional skills.`
       },
@@ -1983,9 +1982,9 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
           { year: '1991', event: 'Released first Mats/Morgan Band album' },
           { year: '2002', event: 'Joined Swedish progressive band Kaipa' },
           { year: '2005', event: 'Released solo album "Morgan Ågren\'s Conundrum"' },
-          { year: '2012', event: 'Joined Devin Townsend Project for "Epicloud" album' },
-          { year: '2014', event: 'Recorded "Z²" with Devin Townsend, including Ziltoid material' },
-          { year: '2016', event: 'Performed on "Transcendence" with Devin Townsend Project' },
+          { year: '2012', event: 'Announced by Devin Townsend as the drummer for Casualties of Cool (released 2014)' },
+          { year: '2014', event: 'Casualties of Cool released; additional percussion on Devin Townsend Project\'s Z²' },
+          { year: '2019', event: 'Drums on seven tracks of Devin Townsend\'s Empath' },
           { year: '2019', event: 'Continued session work and Mats/Morgan Band activities' }
         ]
       },
@@ -2010,15 +2009,13 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
         title: 'Notable Recordings & Tours',
         albums: [
           { name: 'Mats/Morgan Band - Heat Death', year: 2009, label: 'Cuneiform', note: 'Progressive fusion showcase' },
-          { name: 'Devin Townsend Project - Epicloud', year: 2012, label: 'HevyDevy', note: 'First DTP album' },
-          { name: 'Devin Townsend Project - Z²', year: 2014, label: 'HevyDevy', note: 'Double album epic' },
-          { name: 'Devin Townsend Project - Transcendence', year: 2016, label: 'HevyDevy', note: 'Final DTP album' },
+          { name: 'Casualties of Cool - Casualties of Cool', year: 2014, label: 'HevyDevy', note: 'Drums and percussion' },
+          { name: 'Devin Townsend - Empath', year: 2019, label: 'HevyDevy', note: 'Drums on seven tracks' },
           { name: 'Morgan Ågren\'s Conundrum', year: 2005, label: 'Mascot', note: 'Solo showcase' },
           { name: 'Kaipa - Keyholder', year: 2003, label: 'Inside Out', note: 'Swedish prog' }
         ],
         tours: [
           { name: 'Frank Zappa Guest Appearance', year: '1988', note: 'One-off guest sit-in with Zappa\'s band, Stockholm, May 1, 1988' },
-          { name: 'Devin Townsend Project Tours', year: '2012-2016', note: 'Multiple world tours' },
           { name: 'Mats/Morgan European Tours', year: '1991-present', note: 'Ongoing performances' }
         ]
       },
@@ -2057,14 +2054,14 @@ His drumming on classic Fear Factory albums like "Demanufacture" (1995) and "Obs
       faq: {
         title: 'Frequently Asked Questions',
         items: [
-          { q: 'What drum kit does Morgan Ågren use?', a: 'Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend Project, Kaipa, and the Mats/Morgan Band.' },
+          { q: 'What drum kit does Morgan Ågren use?', a: 'Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend, Kaipa, and the Mats/Morgan Band.' },
           { q: 'What drum set does Morgan Ågren use?', a: 'Morgan Ågren\'s drum set pairs his Sonor SQ2 Beech shells and snare with a Sonor Giant Step double pedal, the configuration he has used since 2012.' },
           { q: 'What cymbals does Morgan Ågren play?', a: 'Morgan Ågren plays Paiste Signature and 2002 Series cymbals: 14" Signature Heavy Hi-Hats for tight control on his rapid polyrhythmic patterns, 18" and 20" Signature Fast Crashes, a 22" Signature Dry Heavy Ride, and an 18" 2002 China.' },
-          { q: 'What snare does Morgan Ågren use?', a: 'Morgan Ågren\'s snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend Project.' },
+          { q: 'What snare does Morgan Ågren use?', a: 'Morgan Ågren\'s snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend.' },
           { q: 'What sticks does Morgan Ågren use?', a: 'Morgan Ågren uses Vic Firth American Classic 5A drumsticks.' },
           { q: 'What bass drum pedal does Morgan Ågren use?', a: 'Morgan Ågren plays a Sonor Giant Step double pedal, seated on a Sonor throne.' },
           { q: 'What drumheads does Morgan Ågren use?', a: 'Morgan Ågren uses Remo drumheads across his Sonor SQ2 kit.' },
-          { q: 'What band is Morgan Ågren in?', a: 'Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981 and has drummed for Devin Townsend Project (2012-2016), Kaipa (2002-2005), and sat in with Frank Zappa\'s band for one Stockholm concert in 1988.' },
+          { q: 'What band is Morgan Ågren in?', a: 'Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, has recorded with Devin Townsend (Casualties of Cool, 2014; Empath, 2019), drummed for Kaipa (2002-2005), and sat in with Frank Zappa\'s band for one Stockholm concert in 1988.' },
           { q: 'How did Morgan Ågren start working with Frank Zappa?', a: 'Morgan Ågren was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988, a milestone that introduced his virtuosic playing to a global audience alongside his ongoing work co-founding and drumming for the Mats/Morgan Band since 1981.' }
         ]
       },

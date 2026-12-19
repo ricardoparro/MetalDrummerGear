@@ -5,6 +5,8 @@ import { pathToFileURL } from 'node:url';
 import { guitarists } from '../../lib/guitar/catalog.js';
 import { canRevisit, logReview, reviewBudget, searchGap, slotAt } from './gear-pace.mjs';
 import { rigs } from '../../lib/guitar/rigs.js';
+import { prepare, queueVideo } from '../../scripts/rundowns/loop.mjs';
+import { seenSource } from '../../scripts/rundowns/review.mjs';
 
 import { drummers } from '../../api/drummers/index.js';
 import { DRUMMER_EVOLUTION } from '../../packages/frontend/data/drummerEvolution.js';
@@ -175,7 +177,22 @@ export function reviewInput(lane, target, history, past) {
   });
 }
 
-function run(lane) {
+function webResearch(input) {
+  // Only the deterministic parent can access GitHub. Start research outside the checkout.
+  const { PATH, HOME, RUNNER_TEMP, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2 } = process.env;
+  const raw = execFileSync('bash',[resolve('.agents/scripts/run-claude.sh'),'--web-only'], {
+    input, encoding: 'utf8', cwd: RUNNER_TEMP, timeout: 600000,
+    env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL: process.env.CLAUDE_MODEL || 'claude-fable-5-2' },
+  });
+  try {
+    return JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
+  } catch {
+    // Node's parser includes fragments of the untrusted response in its exception.
+    throw Error('Gear editor returned invalid JSON');
+  }
+}
+
+async function run(lane) {
   const { catalog, prefix, stateFile } = lanes[lane];
   const activityFile = '.agents/seo/gear-activity.json';
   const activity = JSON.parse(read(activityFile));
@@ -186,7 +203,7 @@ function run(lane) {
   const today = started.toISOString().slice(0,10);
   const slot = slotAt(started);
   const pace = process.env.GEAR_PACE || 'adaptive';
-  const pick = now => {
+  const pick = (now,shortlist) => {
     if (slotAt(now) !== slot || now.toISOString().slice(0,10) !== today) return;
     const {open, filed} = queue(lane, today);
     const {watch, alerts} = slot === 'daily' ? {} : searchWatch();
@@ -195,43 +212,51 @@ function run(lane) {
       console.log(slot, budget.reason);
       return;
     }
-    const available = catalog.filter(g => !filed.some(i => i.title.startsWith(prefix + g.slug + ']')));
+    const available = catalog.filter(g => (!shortlist || shortlist.includes(g.slug)) &&
+      !filed.some(i => i.title.startsWith(prefix + g.slug + ']')));
     return nextReview(history, open, today, metrics, available, lane, drift, slot);
   };
-  const target = pick(started);
+  const priorFor = slug => {
+    const past = JSON.parse(gh('issue','list','--state','all','--search',`"${prefix}${slug}]" in:title`,
+      '--limit','100','--json','title,body,createdAt'));
+    if (past.length === 100) throw Error('Incomplete prior review history');
+    return past.filter(i => i.title.startsWith(prefix + slug + ']'));
+  };
+  let video;
+  if (process.env.RUNDOWN_RESEARCH === '1') {
+    video = await prepare({
+      lane, people:catalog, today, slot, choose:slugs => pick(new Date(),slugs), history:priorFor,
+      summary:process.env.GITHUB_STEP_SUMMARY,
+      entriesFor:g => lane === 'guitar' ? rigs[g.slug] : g.eras,
+    });
+  }
+  const target = video?.target || pick(new Date());
   if (!target) return console.log('No review due or queue at capacity.');
   const { slug } = target;
-  const past = JSON.parse(gh('issue','list','--state','all','--search',`"${prefix}${slug}]" in:title`,
-    '--limit','100','--json','title,body,createdAt'));
-  if (past.length === 100) throw Error('Incomplete prior review history');
-  const prior = past.filter(i => i.title.startsWith(prefix + slug + ']'));
+  const prior = priorFor(slug);
+  if (video && seenSource(video.row.id,prior)) {
+    video.close('duplicate');
+    return console.log('Source already filed, dropping duplicate.');
+  }
   if (prior.some(i => i.createdAt.startsWith(today))) return console.log('Already filed today.');
   console.log('Reviewing', slug, 'with', target.years, 'documented years.');
-  const input = reviewInput(lane, target, history, prior);
-  // Only the deterministic parent can access GitHub. Start research outside the checkout.
-  const { PATH, HOME, RUNNER_TEMP, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2 } = process.env;
-  const raw = execFileSync('bash',[resolve('.agents/scripts/run-claude.sh'),'--web-only'], {
-    input, encoding: 'utf8', cwd: RUNNER_TEMP, timeout: 600000,
-    env: { PATH, HOME, CLAUDE_CODE_OAUTH_TOKEN, CLAUDE_CODE_OAUTH_TOKEN_2, CLAUDE_MODEL: process.env.CLAUDE_MODEL || 'claude-fable-5-2' },
-  });
-  let answer;
-  try {
-    answer = JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
-  } catch {
-    // Node's parser includes fragments of the untrusted response in its exception.
-    throw Error('Gear editor returned invalid JSON');
-  }
-  const result = proposal(slug, answer, prior, today, lane);
-  if (pick(new Date())?.slug !== slug)
+  const answer = video?.review.proposal || webResearch(reviewInput(lane, target, history, prior));
+  const defer = !video && process.env.RUNDOWN_RESEARCH === '1' &&
+    queueVideo(answer.source,lane,slug,today);
+  const result = defer ? {skip:'YouTube evidence needs transcript review.'} :
+    proposal(slug, answer, prior, today, lane);
+  if (video && !result.skip) result.body += '\n\n' + video.review.locator;
+  if (pick(new Date(),video ? [slug] : undefined)?.slug !== slug)
     return console.log('Queue changed, holding this review.');
   const updated = logReview(activity, {date:today, lane, slot, slug,
     result:result.skip ? 'skipped' : 'proposed'});
   const outcome = result.skip || gh('issue','create','--label','seo-proposal,seo',
     '--title',result.title,'--body',result.body);
+  video?.close(result.skip ? 'duplicate' : 'proposed');
   history[slug] = { date: today, slot, outcome };
   writeFileSync(activityFile, JSON.stringify(updated,null,2) + '\n');
   writeFileSync(stateFile, JSON.stringify(history,null,2) + '\n');
   console.log(slug, result.skip ? 'No new verified evidence. Recorded review.' : outcome);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) run(process.argv[2]);
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await run(process.argv[2]);

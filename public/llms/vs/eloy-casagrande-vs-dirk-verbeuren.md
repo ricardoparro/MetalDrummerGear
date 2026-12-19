@@ -26,7 +26,7 @@ Sepultura/Slipknot's Eloy Casagrande vs Megadeth's Dirk Verbeuren — two modern
 
 ## Playing Style
 
-Eloy Casagrande became Sepultura's drummer in 2011 at just 20 years old, spending 13 years driving the Brazilian thrash institution's modern era before joining Slipknot in 2024, where his explosive speed and technical prowess earned him Modern Drummer magazine's No. 1 metal drummer honor in their 2024 Readers' Poll. Dirk Verbeuren joined Megadeth's touring lineup in 2016 after nearly two decades as Soilwork's drummer, bringing European melodic death metal precision to the band's modern era; his actual studio debut, "The Sick, the Dying... and the Dead!" (2022), came six years later — the band's Grammy-winning "Dystopia" (2016) was recorded entirely by Chris Adler before Verbeuren joined.
+Eloy Casagrande became Sepultura's drummer in 2011 at just 20 years old, spending 13 years driving the Brazilian thrash institution's modern era before joining Slipknot in 2024, where his explosive speed and technical prowess earned him Modern Drummer magazine's No. 1 metal drummer honor in their 2024 Readers' Poll. Dirk Verbeuren joined Megadeth's touring lineup in 2016 after twelve years as Soilwork's drummer, bringing European melodic death metal precision to the band's modern era; his actual studio debut, "The Sick, the Dying... and the Dead!" (2022), came six years later — the band's Grammy-winning "Dystopia" (2016) was recorded entirely by Chris Adler before Verbeuren joined.
 
 ## Technique
 
@@ -42,18 +42,18 @@ Casagrande represents metal drumming's modern generation — Modern Drummer's 20
 
 ## Verdict
 
-Eloy Casagrande and Dirk Verbeuren both carried thrash metal's founding-era bands into a more technical present. Casagrande spent 13 years modernizing Sepultura's Brazilian thrash lineage before his explosive speed carried him to Slipknot and Modern Drummer's top ranking in 2024. Verbeuren imported nearly two decades of Soilwork's melodic death metal precision into Megadeth's classic thrash framework, delivering his own Grammy-nominated studio debut on "The Sick, the Dying... and the Dead!" Casagrande is groove-driven thrash's rising powerhouse; Verbeuren is technical death metal's import into thrash's old guard — both prove founding-era thrash bands still demand drummers who can outrun the genre's own history.
+Eloy Casagrande and Dirk Verbeuren both carried thrash metal's founding-era bands into a more technical present. Casagrande spent 13 years modernizing Sepultura's Brazilian thrash lineage before his explosive speed carried him to Slipknot and Modern Drummer's top ranking in 2024. Verbeuren imported twelve years of Soilwork's melodic death metal precision into Megadeth's classic thrash framework, delivering his own Grammy-nominated studio debut on "The Sick, the Dying... and the Dead!" Casagrande is groove-driven thrash's rising powerhouse; Verbeuren is technical death metal's import into thrash's old guard — both prove founding-era thrash bands still demand drummers who can outrun the genre's own history.
 
 ## FAQ
 
 **Q: How do Eloy Casagrande and Dirk Verbeuren compare as drummers?**
-A: Eloy Casagrande drove Sepultura's modern thrash era from 2011 to 2024 with explosive speed before joining Slipknot. Dirk Verbeuren joined Megadeth in 2016 after nearly two decades with Soilwork, bringing melodic death metal precision to the band's classic thrash framework.
+A: Eloy Casagrande drove Sepultura's modern thrash era from 2011 to 2024 with explosive speed before joining Slipknot. Dirk Verbeuren joined Megadeth in 2016 after twelve years with Soilwork, bringing melodic death metal precision to the band's classic thrash framework.
 
 **Q: What gear do Eloy Casagrande and Dirk Verbeuren use?**
 A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals.
 
 **Q: What bands are Eloy Casagrande and Dirk Verbeuren known for?**
-A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Dirk Verbeuren drummed for Soilwork from 1998 to 2016 before joining Megadeth.
+A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Dirk Verbeuren drummed for Soilwork from 2004 to 2016 before joining Megadeth.
 
 **Q: Has Dirk Verbeuren won any awards with Megadeth?**
 A: Megadeth's "Dystopia" (2016) won the Grammy for Best Metal Performance, but its drum parts were recorded by Chris Adler before Verbeuren joined the band. Verbeuren's own studio debut, "The Sick, the Dying... and the Dead!" (2022), earned a Grammy nomination in the same category.
@@ -67,4 +67,4 @@ A: Megadeth's "Dystopia" (2016) won the Grammy for Best Metal Performance, but i
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

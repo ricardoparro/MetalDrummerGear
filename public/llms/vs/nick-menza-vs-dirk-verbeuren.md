@@ -26,7 +26,7 @@ Megadeth's Nick Menza (Rust in Peace era) vs Dirk Verbeuren (The Sick, the Dying
 
 ## Playing Style
 
-Nick Menza joined Megadeth in 1989 and defined the band's golden thrash era across "Rust in Peace" (1990), "Countdown to Extinction" (1992), "Youthanasia" (1994), and "Cryptic Writings" (1997), bringing aggressive power, driving grooves, and the muscular double bass that made those albums Megadeth's commercial and critical peak before his 1998 departure. Dirk Verbeuren joined Megadeth's touring lineup in 2016 after nearly two decades as Soilwork's drummer, bringing European melodic death metal precision to the band's modern era; his actual studio debut came six years later on "The Sick, the Dying... and the Dead!" (2022) — the band's Grammy-winning "Dystopia" (2016) was recorded entirely by Chris Adler before Verbeuren joined.
+Nick Menza joined Megadeth in 1989 and defined the band's golden thrash era across "Rust in Peace" (1990), "Countdown to Extinction" (1992), "Youthanasia" (1994), and "Cryptic Writings" (1997), bringing aggressive power, driving grooves, and the muscular double bass that made those albums Megadeth's commercial and critical peak before his 1998 departure. Dirk Verbeuren joined Megadeth's touring lineup in 2016 after twelve years as Soilwork's drummer, bringing European melodic death metal precision to the band's modern era; his actual studio debut came six years later on "The Sick, the Dying... and the Dead!" (2022) — the band's Grammy-winning "Dystopia" (2016) was recorded entirely by Chris Adler before Verbeuren joined.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: "The Sick, the Dying... and the Dead!" (2022) is Dirk Verbeuren's actual stud
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

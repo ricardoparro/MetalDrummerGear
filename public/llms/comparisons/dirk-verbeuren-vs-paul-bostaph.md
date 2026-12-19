@@ -7,13 +7,13 @@
 ---
 
 **Q: Who is Dirk Verbeuren?**
-A: Dirk Verbeuren (born 1975) is a Belgian drummer who has been Megadeth's drummer since 2016, joining after Chris Adler's touring and session stint on "Dystopia" (2016). Before Megadeth, he spent 18 years (1998–2016) as the drummer for Swedish melodic death metal band Soilwork. He recorded "The Sick, the Dying... and the Dead!" (2022) with Megadeth and has also performed with Devin Townsend and Scarve.
+A: Dirk Verbeuren (born 1975) is a Belgian drummer who has been Megadeth's drummer since 2016, joining after Chris Adler's touring and session stint on "Dystopia" (2016). Before Megadeth, he spent 12 years (2004–2016) as the drummer for Swedish melodic death metal band Soilwork. He recorded "The Sick, the Dying... and the Dead!" (2022) with Megadeth and has also performed with Devin Townsend and Scarve.
 
 **Q: Who is Paul Bostaph?**
 A: Paul Bostaph (born 1964) is an American drummer best known for his tenure with Slayer, serving as their drummer from 1992–2001, 2013–2019, and returning for the band's 2024 reunion shows. He replaced Dave Lombardo and recorded "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), and "Repentless" (2015). Before Slayer, he was a founding member of Forbidden, recording "Forbidden Evil" and "Twisted into Form." He has also played with Testament, Exodus, and Systematic.
 
 **Q: Who is Megadeth's drummer?**
-A: Dirk Verbeuren has been Megadeth's drummer since 2016, following Chris Adler's touring and session work on "Dystopia." He brought 18 years of melodic death metal experience from Soilwork to the band.
+A: Dirk Verbeuren has been Megadeth's drummer since 2016, following Chris Adler's touring and session work on "Dystopia." He brought twelve years of melodic death metal experience from Soilwork to the band.
 
 **Q: Who is Slayer's drummer?**
 A: Paul Bostaph is Slayer's longest-serving drummer outside of founding member Dave Lombardo, playing from 1992–2001 and 2013–2019, and returning for the band's 2024 reunion shows after their 2019 "final" tour.
@@ -34,7 +34,7 @@ A: Dirk Verbeuren uses Meinl Byzance Brilliant & Classics Custom Dark cymbals (1
 A: Dirk Verbeuren uses a Tama Speed Cobra 910 double pedal with Tama O-DVM2 signature sticks. Paul Bostaph uses a Pearl Eliminator double pedal with Vater Power 5B sticks.
 
 **Q: What bands did Dirk Verbeuren play in before Megadeth?**
-A: Dirk Verbeuren was the drummer for Soilwork for 18 years (1998–2016) and the French metal band Scarve (1995–2008) before joining Megadeth in 2016.
+A: Dirk Verbeuren was the drummer for Soilwork for 12 years (2004–2016) and the French metal band Scarve (1995–2008) before joining Megadeth in 2016.
 
 **Q: What albums did Paul Bostaph record with Slayer?**
 A: Paul Bostaph recorded "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), and "Repentless" (2015) with Slayer, and performed on the band's Final World Tour (2018–2019) and final show in Los Angeles in November 2019.

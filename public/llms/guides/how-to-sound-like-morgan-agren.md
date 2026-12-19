@@ -7,7 +7,7 @@
 
 ## Overview
 
-Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, was personally selected by Frank Zappa to tour in 1988 at just 20 years old, and anchored three Devin Townsend Project albums (Epicloud, Z², Transcendence) that count among progressive metal's most technically ambitious studio records. Few drummers move as fluently between jazz-fusion, avant-garde composition, and heavy music as Ågren.
+Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, was personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 at just 20 years old, and drummed on Devin Townsend's Casualties of Cool (2014) and on seven tracks of Empath (2019), with additional percussion on Devin Townsend Project's Z² (2014). Few drummers move as fluently between jazz-fusion, avant-garde composition, and heavy music as Ågren.
 
 What makes him a benchmark rather than just a technician is that his complexity always serves dynamic contrast. His signature four-over-three polyrhythm — hands playing four evenly spaced strokes against three in the feet — requires complete four-limb independence, and he improvises melodic tom content over it while maintaining the underlying structure. He can drop to near-inaudible ghost notes and explode to full-force rimshots within a single phrase, a range rooted directly in jazz vocabulary.
 
@@ -42,7 +42,7 @@ What makes him a benchmark rather than just a technician is that his complexity 
 - **Odd-Time Navigation (Variable, Advanced):** Moves through 7/8, 5/4, 11/8, and more by internalizing subdivision rather than counting bars. Sing or hum the subdivision pattern until it feels like a natural phrase before playing it.
 - **Extreme Dynamic Range (Variable, Advanced):** Moves from near-inaudible ghost notes to explosive rimshots within a single phrase. Practice a smooth 4-bar crescendo from quietest to loudest with no sudden jumps.
 
-**Key songs to study:** *Sprite* (Empath, Devin Townsend, 2019) · *Z²* (Z², Devin Townsend Project, 2014) · *Epicloud* (Epicloud, Devin Townsend Project, 2012) · *Conundrum* (Morgan Ågren's Conundrum, 2005)
+**Key songs to study:** *Sprite* (Empath, Devin Townsend, 2019) · *Why?* (Empath, Devin Townsend, 2019) · *Pier* (Casualties of Cool, 2014)
 
 ## Gear Shopping List
 
@@ -80,7 +80,7 @@ A: Ågren's cymbals are Paiste Signature & 2002 Series — 14" Signature Heavy H
 A: Build the dynamic range that underlies everything he plays first: a smooth, controlled crescendo from near-inaudible ghost notes to full-force rimshots within a single phrase.
 
 **Q: Why was Morgan Ågren chosen by Frank Zappa?**  
-A: Zappa personally selected Ågren to tour in 1988 when Ågren was just 20 — Zappa rigorously auditioned musicians and valued dramatic dynamic contrast, which matched exactly what Ågren's jazz-fusion-rooted technique offered.
+A: Zappa personally selected Ågren to sit in with his band for one Stockholm concert in 1988 when Ågren was just 20 — Zappa rigorously auditioned musicians and valued dramatic dynamic contrast, which matched exactly what Ågren's jazz-fusion-rooted technique offered.
 
 ---
 

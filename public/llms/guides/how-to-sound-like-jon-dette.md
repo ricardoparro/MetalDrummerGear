@@ -42,7 +42,7 @@ Dette plays **matched grip** with an economical, controlled stroke built for acc
 - **Heel-Up Endurance Footwork (190-220 BPM, Advanced):** Ankle-driven double bass technique essential for holding 200+ BPM patterns without cramping. Practice heel-up single strokes on a pad in five-minute blocks, focusing on relaxed ankle motion.
 - **Rapid Setlist Internalization (Variable, Advanced):** Dette's defining professional skill — learning an entire demanding setlist through systematic transcription and section-by-section drilling rather than casual repetition.
 
-**Key songs to study:** *D.N.R. (Do Not Resuscitate)* (The Gathering, 1999) · *Down for Life* (The Gathering, 1999) · *More Than Meets the Eye* (The Formation of Damnation, 2008) · *Native Blood* (Dark Roots of Earth, 2012)
+**Key songs to study:** *Into the Pit* (Live at the Fillmore, 1995) · *The New Order* (Live at the Fillmore, 1995) · *Low* (Live at the Fillmore, 1995) · *Dog Faced Gods* (Live at the Fillmore, 1995)
 
 ## Gear Shopping List
 
@@ -80,7 +80,7 @@ A: Tune the kick for punchy, defined attack rather than boom, keep the snare med
 A: Jon Dette played with three major thrash metal acts: Slayer (touring, 1996-1997, filling in for Paul Bostaph), Testament (touring drummer, 1994-1995 and 1997-1998 — not a studio member), and Anthrax (touring fill-in for Charlie Benante in 2010).
 
 **Q: What Testament albums should I study for Jon Dette's drumming?**  
-A: Dette was Testament's touring drummer, not a studio member — these are still useful records to study the drum chair's standard: The Gathering (1999) via "D.N.R. (Do Not Resuscitate)" and "Down for Life" (recorded by Dave Lombardo), The Formation of Damnation (2008) via "More Than Meets the Eye" (recorded by Paul Bostaph), and Dark Roots of Earth (2012) via "Native Blood" (recorded by Gene Hoglan).
+A: Dette was Testament's touring drummer and did not record a studio album with them — the studio albums released in that era and afterward were recorded by Dave Lombardo, Paul Bostaph, and Gene Hoglan. The record to study is Live at the Fillmore (1995), the live album recorded on 22 April 1995 with Dette on drums: start with "Into the Pit", "The New Order", "Low", and "Dog Faced Gods" from its live set.
 
 ---
 

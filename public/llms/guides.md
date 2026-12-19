@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-18 · Source: https://metalforge.io
+> Last updated: 2026-12-19 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -2918,10 +2918,10 @@ Dette plays matched grip with an economical, controlled stroke built for accurac
 
 ### Key Songs to Study
 
-- *D.N.R. (Do Not Resuscitate)* (The Gathering, 1999) — Testament's heaviest era, released the year after Dette's second touring stint ended — study it for the metronomic double-bass drive that defines his playing style; studio drums by Dave Lombardo
-- *Down for Life* (The Gathering, 1999) — Another Dave Lombardo studio performance — demonstrates the precision and endurance the Testament drum chair demands, the same standard Dette held to during his own touring stints
-- *More Than Meets the Eye* (The Formation of Damnation, 2008) — Testament's Nuclear Blast-era comeback single, recorded by Paul Bostaph a decade after Dette's Testament touring stints had ended
-- *Native Blood* (Dark Roots of Earth, 2012) — Studio drums by Gene Hoglan — anchors one of Testament's most acclaimed tracks, part of the catalogue long after Dette's own touring tenure
+- *Into the Pit* (Live at the Fillmore, 1995) — Dette's live performance of a song first recorded in the studio by Louie Clemente on The New Order (1988) — live recording with Dette on drums, 22 April 1995
+- *The New Order* (Live at the Fillmore, 1995) — Dette's live performance of the title track of The New Order (1988), originally recorded by Louie Clemente — live recording with Dette on drums, 22 April 1995
+- *Low* (Live at the Fillmore, 1995) — Dette's live performance of the title track of Low (1994), recorded in the studio by John Tempesta — live recording with Dette on drums, 22 April 1995
+- *Dog Faced Gods* (Live at the Fillmore, 1995) — Dette's live performance of a song first recorded in the studio by John Tempesta on Low (1994) — live recording with Dette on drums, 22 April 1995
 
 ### Gear Setup
 
@@ -2945,7 +2945,7 @@ A: Tune the kick for punchy, defined attack rather than boom, keep the snare med
 A: Jon Dette played with three major thrash metal acts: Slayer (touring, 1996-1997, filling in for Paul Bostaph), Testament (touring drummer, 1994-1995 and 1997-1998 — not a studio member on the era's albums), and Anthrax (touring fill-in for Charlie Benante in 2010). This makes him one of only a handful of drummers to have performed with three of thrash's biggest bands.
 
 **Q: What Testament albums should I study for Jon Dette's drumming?**
-A: Dette was Testament's touring drummer across two stints (1994-1995, 1997-1998), not a studio member — the studio albums released in that era and afterward were recorded by Dave Lombardo, Paul Bostaph, and Gene Hoglan. Still, these are useful records to study the drum chair's standard: The Gathering (1999) via 'D.N.R. (Do Not Resuscitate)' and 'Down for Life' for the metronomic double-bass drive, The Formation of Damnation (2008) via 'More Than Meets the Eye' for the band's comeback era, and Dark Roots of Earth (2012) via 'Native Blood' for its most acclaimed later material.
+A: Dette was Testament's touring drummer across two stints (1994-1995, 1997-1998) and did not record a studio album with them — the studio albums released in that era and afterward were recorded by Dave Lombardo, Paul Bostaph, and Gene Hoglan. The record to study is Live at the Fillmore (1995), the live album recorded on 22 April 1995 with Dette on drums: start with 'Into the Pit', 'The New Order', 'Low', and 'Dog Faced Gods' from its live set.
 
 ---
 

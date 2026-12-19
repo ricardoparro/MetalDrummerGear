@@ -8483,26 +8483,27 @@ export const DRUMMER_EVOLUTION = {
         years: '2006-2015',
         startYear: 2006,
         endYear: 2015,
-        description: 'Sean Reinert played Sabian cymbals and a Spaun drum kit in 2006, the year Cynic reunited. Both come from his own words in a Sick Drummer Magazine feature posted in September 2006. On the cymbals: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals." On the drums: "I really love my Spaun drum kit. I\'ve had it for 7 years now and they still not only look brand new, but they also have never let me down in the studio." The same feature lists his eleven-piece Sabian set-up for Cynic, mixing HHX, Signature and Hand Hammered models. That list is a 2006 set-up; it predates both reunion albums, Traced in Air (2008) and Kindly Bent to Free Us (2014), and no source says which cymbals or drums are on either record. Per Sabian\'s artist page (archived 2019), Traced in Air "profiles some of the great sounds SABIAN has to offer", without naming models. His snare, pedals, sticks and heads are not documented, and neither are the kits he played after 2006. Reinert was with Cynic until 2015 and died in January 2020.',
+        description: 'Sean Reinert played Sabian cymbals and a Spaun drum kit in 2006, the year Cynic reunited. Both come from his own words in a Sick Drummer Magazine feature posted in September 2006. On the cymbals: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals." On the drums: "I really love my Spaun drum kit. I\'ve had it for 7 years now and they still not only look brand new, but they also have never let me down in the studio." The same feature lists his eleven-piece Sabian set-up for Cynic, mixing HHX, Signature and Hand Hammered models. That list is a 2006 set-up; it predates both reunion albums, Traced in Air (2008) and Kindly Bent to Free Us (2014), and no source says which cymbals or drums are on either record. Per Sabian\'s artist page (archived 2019), Traced in Air "profiles some of the great sounds SABIAN has to offer", without naming models. In January 2007 he gave the sizes. Asked by The Metal Circus what he used in the studio and live, Reinert said that with Cynic he played a six-piece Spaun: a 20x18 bass drum with a Tama Iron Cobra double pedal, a 14x6.5 snare, and four toms, 8x7, 10x9, 12x11 and 14x13. He set the toms in an unusual order, 12-10-8-14 from left to right, because he thought of the kit as two kits, a left one and a right one. In the same interview he named Sabian cymbals and Spaun drums as his sponsors. He did not say who made the snare. That is the set-up he described ahead of the summer 2007 European shows Cynic had planned; it is not a statement about what is on Traced in Air. With his other band Aeon Spoke he used a four-piece version of the same Spaun kit (20x18 bass drum, 12x11 and 14x13 toms, 14x6.5 snare) and a Roland SPDS sampler. His sticks and heads are not documented, and neither are the kits he played after 2007. Reinert was with Cynic until 2015 and died in January 2020.',
         albums: ['Traced in Air (2008)', 'Kindly Bent to Free Us (2014)'],
         tours: ['Traced in Air Tour', 'Kindly Bent to Free Us Tour'],
         evidence: [
           { label: 'Sick Drummer Magazine · Sean Reinert feature and interview: Sabian signing, 2006 Cynic cymbal set-up, Spaun kit (posted September 2006)', url: 'https://sickdrummermagazine.com/?p=5464' },
+          { label: 'The Metal Circus · Sean Reinert interview (in Spanish): six-piece Spaun sizes for Cynic, 14x6.5 snare, Tama Iron Cobra double pedal, Sabian and Spaun sponsorship (16 January 2007)', url: 'https://www.themetalcircus.com/entrevistas/sean-reinert-deathcynic-entrevistamos-al-bateria-sobre-su-carrera-y-su-instrumento/' },
           { label: 'Sabian · Sean Reinert artist page (Wayback Machine capture, July 2019)', url: 'https://web.archive.org/web/20190721195708/https://sabian.com/en/artist/sean-reinert' },
         ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Spaun (his kit as of 2006, owned about seven years)',
-            details: 'Series, sizes, wood and finish not given',
-            notes: 'In the 2006 Sick Drummer Magazine interview he said he had had his Spaun kit for seven years and that it had never let him down in the studio. He did not say which recordings it was used on, and the kits he played after 2006 are not documented.',
+            item: 'Spaun six-piece (Cynic set-up as described in January 2007)',
+            details: '20x18 bass drum; toms 8x7, 10x9, 12x11 and 14x13, set 12-10-8-14 from left to right. Series, wood and finish not given',
+            notes: 'In the 2006 Sick Drummer Magazine interview he said he had had his Spaun kit for seven years and that it had never let him down in the studio. In January 2007 he gave The Metal Circus the Cynic configuration and sizes, explained the tom order by saying he thought of the kit as a left kit and a right kit, and named Spaun as a sponsor. He did not say which recordings it was used on, and the kits he played after 2007 are not documented.',
             change: null,
           },
           snare: {
-            item: 'Not documented for this era',
-            details: 'No snare documented',
-            notes: 'The 2006 interview does not name a snare.',
+            item: '14x6.5 snare (maker not stated; January 2007)',
+            details: '14x6.5; brand, model and shell material not given',
+            notes: 'He gave the size in the January 2007 The Metal Circus interview, as part of both his Cynic and Aeon Spoke set-ups. He did not say who made it. The 2006 interview does not name a snare.',
             change: null,
           },
           cymbals: {
@@ -8512,9 +8513,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           hardware: {
-            item: 'Not documented for this era',
-            details: 'No pedal brand or model documented',
-            notes: 'No dated source documents his pedals for this period.',
+            item: 'Tama Iron Cobra double pedal (January 2007)',
+            details: 'Double pedal on the 20x18 bass drum; exact Iron Cobra model not given',
+            notes: 'Named in the January 2007 The Metal Circus interview as part of his Cynic set-up. Stands, throne and other hardware are not documented, and no source describes a pedal endorsement.',
             change: null,
           },
           sticks: {
@@ -8535,6 +8536,8 @@ export const DRUMMER_EVOLUTION = {
           'Reunited with Cynic in 2006',
           'Signed with Sabian in 2006: "I am now exclusively playing Sabian cymbals"',
           'Playing a Spaun kit as of 2006, owned about seven years',
+          'January 2007: describes his Cynic kit as a six-piece Spaun (20x18 bass drum, 8x7, 10x9, 12x11 and 14x13 toms, 14x6.5 snare) with a Tama Iron Cobra double pedal',
+          'January 2007: names Sabian and Spaun as his sponsors',
           'Traced in Air (2008) and Kindly Bent to Free Us (2014) — two more studio albums with Cynic',
           'With Cynic until 2015; he died in January 2020',
         ],

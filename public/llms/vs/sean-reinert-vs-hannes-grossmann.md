@@ -10,7 +10,7 @@ Death/Cynic's Sean Reinert vs Necrophagist/Obscura's Hannes Grossmann. Technical
 
 ## Sean Reinert Setup
 
-- **Drums:** Spaun (his kit as of 2006, owned about seven years; later kits not documented)
+- **Drums:** Spaun (six-piece Cynic kit as he described it in January 2007: 20x18 bass drum, 8x7, 10x9, 12x11 and 14x13 toms; owned about seven years as of 2006; later kits not documented)
 - **Cymbals:** Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list)
 
 ## Hannes Grossmann Setup
@@ -64,4 +64,4 @@ A: Yes — Sean Reinert was the drummer on Cynic's debut album "Focus" (1993), w
 
 ---
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

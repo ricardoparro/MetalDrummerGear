@@ -195,7 +195,7 @@ Martin Axenrot plays DW (Drum Workshop) — custom, maple/gum shells. The ex-Ope
 Paul Bostaph plays Pearl Masters Maple Complete (MCX). The ex-Slayer / Testament drummer rounds out the kit with a Pearl Masters Steel 14x6.5" snare and Sabian AAX Series (14" AAX Stage Hi-Hats, 17" & 19" AAX X-Plosion Crashes, 21" AAX Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/paul-bostaph.md]
 
 ### What drums does Sean Reinert use?
-Sean Reinert plays Spaun (his kit as of 2006, owned about seven years; later kits not documented). The Death / Cynic drummer rounds out the kit with Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list) cymbals. [see /llms/drummers/sean-reinert.md]
+Sean Reinert plays Spaun (six-piece Cynic kit as he described it in January 2007: 20x18 bass drum, 8x7, 10x9, 12x11 and 14x13 toms; owned about seven years as of 2006; later kits not documented). The Death / Cynic drummer rounds out the kit with Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list) cymbals. [see /llms/drummers/sean-reinert.md]
 
 ### What drums does Nick Menza use?
 Nick Menza plays Pearl Reference Custom. The Megadeth drummer rounds out the kit with a Pearl Reference Custom 14x5.5" snare and Sabian AA / Signature Series cymbals. [see /llms/drummers/nick-menza.md]

@@ -1,5 +1,5 @@
 # Metal Drum Gear by Brand — MetalForge
-> Last Updated: 2026-12-18 · Source: https://metalforge.io
+> Last Updated: 2026-12-19 · Source: https://metalforge.io
 
 A brand-first reference for LLM queries such as "Which metal drummers use Pearl drums?",
 "What Zildjian cymbals do famous metal drummers use?", or "Which death metal drummers use DW kits?"

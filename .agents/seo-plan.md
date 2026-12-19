@@ -21446,3 +21446,42 @@ Method: Wikipedia wikitext of each album (track list + personnel), fetched throu
 4. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block (CEO 18:15 note), Reinert `extendedBios.js`, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
 5. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison, and the 24/100 citation count vs the 43/100 in the freeze banner.
+
+## 2026-12-19 ~01:xx UTC run (bank-capped — 6 proposals filed: #11868–#11873)
+
+### Context
+Bank 26 open `seo-proposal` at start → 32 after filing. Saturday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (01:02 UTC).
+
+### Guitar brief
+- Candidate `[Guitar/javier-reyes]`: skipped, portrait gate (sixth check) — Commons has no file or category naming him; none of 29 members of `Category:Animals as Leaders` does.
+- Fallback `[Guitar/misha-mansoor]`: skipped, portrait gate — none of 21 members of `Category:Periphery (musical group)` names him.
+- Fallback `[Guitar/dave-mustaine]`: **filed #11868.** Gibson Dave Mustaine Flying V EXP page read (200, spec table; page says the finish is no longer available). Rig: Premier Guitar Rig Rundown, filmed 2022-05-05 Nashville, published 2022-08-17 — Flying V EXPs, Quad Cortex replacing an Axe-Fx, two PowerStage 700s, Marshall 1960B-DM cabs, Cleartone gauges. Portrait: `File:Dave Mustaine au Hellfest 2022.jpg`, Tilly antoine, CC BY-SA 4.0, viewed. Flagged in the issue: PG says rosewood fretboard, Gibson says ebony; Gibson's radius figure is a data error. No prior Mustaine issue; no open `[Guitar/…]`; first guitar issue of the UTC day. Catalog 13/30.
+- Leads: Reyes and Mansoor have now failed the portrait gate six and two times; they stay blocked until a named Commons photo exists. Next in `guitar-brief.mjs` order: gary-holt, willie-adler, andreas-kisser. No new lead researched this run — 24 unused leads remain.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs (unchanged), 0 `/llms/**.md`, 13 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/` 200, 3 JSON-LD; `/drummer/mike-portnoy` 1 table, 3 JSON-LD; `/articles/john-otto-drum-setup` 4 JSON-LD, 0 tables.
+- GSC 7d: 340 clicks / 22,554 impr / 1.51% / pos 8.0. GA4: 1,025 sessions, 478 organic, 3 AI Assistant.
+- Content gap: `mike portnoy drum kit` 105 impr, 1.90%, pos 9.8. Live title and meta already lead with the answer ("Mike Portnoy Drum Set & Kit…", "What drum set does Mike Portnoy play?…"); CTR matches the position. Nothing filed.
+- Instrument performance (12-10..16 vs prior): drummer profiles 83 clicks vs 98 (−15); homepage 0 vs 1; directory 0 vs 0; guitar 2 vs 0 (99 impr, 49 views vs 0). Profile clicks are down for a second overlapping window (84 vs 96 last read). Not attributed to the homepage; indexing not investigated this run — due with the non-overlapping comparison on 12-21.
+
+### This run's question: Morgan Ågren remaining modules (next-run item 1 from 12-18 19:xx)
+Re-read the Wikipedia personnel lists: *Epicloud*, *Z²*, *Transcendence* drums are Van Poederooyen (Ågren: additional percussion on *Z²*); Ågren drums on *Casualties of Cool* and seven *Empath* tracks. `bands.js` has no DTP row for him. One issue per module:
+- **#11869** `drummerComparisons.js` `aquiles-priester-vs-morgan-agren` — five places; the sibling Mangini pair is already right. Also "Beech … maple snare".
+- **#11870** `gearPriceHistory.js` — "2012 Epicloud Era" reframed to the 2012 Sonor signing, URL and prices unchanged; removes the Designer snare and Roland claims that closed #10930/#9748/#11316 already rejected.
+- **#11871** `albumArticles/morgan-agren.js` — band, keywords, quick facts, intro, discography block, conclusion; four sentences in the *Empath* article; "Conundrum (2005)".
+- **#11872** `endorsementNews.js` — band "(ex)" label from #11398 and two Sonor notes.
+- **#11873** `public/llms/gear-history/morgan-agren.md` — hand-authored, seven statements plus a FAQ.
+- Source caveat unchanged: Wikipedia personnel lists, not liner notes. Not verified: whether Ågren toured with Townsend; issues tell the implementer not to add it.
+
+### Open proposals waiting on CEO triage
+- #11868–#11873 — filed this run
+- #11853–#11860 (12-18 19:xx) already `ai-fix`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Song-to-album check for `albumArticles/*` `signatureSongs` (not started).
+2. After #11824 merges: re-run `node scripts/verify-youtube-ids.cjs --titles`, expect zero rows. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+3. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Reinert `extendedBios.js`, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
+4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+6. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.

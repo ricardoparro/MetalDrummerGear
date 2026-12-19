@@ -1,1 +1,153 @@
-{"version":1,"window":null,"rows":[]}
+{
+  "version": 1,
+  "window": "2026-12-19/late",
+  "rows": [
+    {
+      "id": "npWIjH3HraQ",
+      "slug": "charlie-benante",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "s5JFU5gmPDo",
+      "slug": "charlie-benante",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "cZ7oqWdMvt8",
+      "slug": "danny-carey",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "0fGDFKOCGAE",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "iR_uMXA9VDw",
+      "slug": "charlie-benante",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "WNNDQxXRpSg",
+      "slug": "gavin-harrison",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "HvkXWE_LoOg",
+      "slug": "gene-hoglan",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "MlDMADh8TRM",
+      "slug": "mike-portnoy",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "Sxcwl3qXiDQ",
+      "slug": "dirk-verbeuren",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "7eczLQDjoeU",
+      "slug": "nicko-mcbrain",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "eTQ0JWOWoPo",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "hAZePHk9zvc",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "zDgQHVHSFME",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "6zxcaiUl1wc",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "pyI_nxMvTz4",
+      "slug": "nicko-mcbrain",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "cJojQphAWPY",
+      "slug": "paul-bostaph",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "jbmy4Gwrdzc",
+      "slug": "lars-ulrich",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "yZdVFR9aKk0",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "zP-HlvYQWoE",
+      "slug": "ray-luzier",
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "dpwW4hDy3A0",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "cf-CY_9BJWU",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-19",
+      "status": "pending"
+    }
+  ]
+}

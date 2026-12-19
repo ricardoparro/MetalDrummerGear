@@ -1,6 +1,18 @@
-# Metal Drummer Gear 🥁🤘
+# MetalForge
 
-A web app for metal drummers to discover legendary drummers and their gear setups.
+Our goal is to make MetalForge the most reliable historical gear database for
+metal musicians. A drummer or guitarist should be able to look up a record
+or tour, see what the musician played, and check the evidence.
+
+## Editorial standard
+
+- Tie each setup to a player, date and context. Distinguish studio sessions,
+  concerts and interviews. A sponsorship alone cannot establish what was used.
+- Link the original source and identify the passage or timestamp that supports
+  the claim. Mark uncertain details as unknown and preserve conflicting
+  accounts when the evidence cannot resolve them.
+- Correct unsupported claims first. Preserve earlier setups when adding a
+  later one. Explain what changed and, when documented, how it affected the sound.
 
 ## Tech Stack
 
@@ -10,8 +22,8 @@ A web app for metal drummers to discover legendary drummers and their gear setup
 
 ## Features
 
-- Browse legendary metal drummers
-- View detailed gear setups (drums, cymbals, hardware)
+- Browse metal drummers and guitarists
+- Explore dated kits, cymbals, guitars, amplifiers and effects
 - Search by band, genre, or drummer name
 - Dark mode support
 

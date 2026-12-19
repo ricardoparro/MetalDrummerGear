@@ -114,7 +114,8 @@ const extract = [
   'Resolve introductions, speaker changes, tech vs player, current vs previous setup, demo vs actual use. Do not mix bandmates, editions, tours or sessions.',
   'Prefer primary statements by the musician, their named tech or producer. No endorsements, host guesses, inferred models, visual-only claims or claims based on the upload date.',
   'Return {"year":2024,"context":"Live","role":"player","speaker":"full name","setting":"specific tour or recording","yearCue":7,"items":[{"category":"Amps","model":"exact model as spoken","cue":47}]} or {"skip":true}.',
-  'Every cue is its explicit zero-based index, not seconds. Include the strongest verifiable items, up to 12. Each model must occur literally in one cue, without adding a brand or correcting transcription. Omit unclear items. Use only source.categories. Do not include an excerpt.',
+  'Focus on the single strongest missing detail, with one to three related items. Prioritize a specific model, signal path or configuration explained by the player. The existing gear list is a comparison aid, never evidence.',
+  'Every cue is its explicit zero-based index, not seconds. Each model must occur literally in one cue, without adding a brand or correcting transcription. Omit unclear items. Use only source.categories. Do not include an excerpt. Do not use inch marks or quoted names in any field.',
   'Use player, tech or producer. Use Live only for an identified show or tour and Studio only for actual recording. For a dated interview with no proven usage setting use Interview.',
   'yearCue must contain the year as digits and establish the dated use. If no such cue exists but the title or source.episodeYear dates the interview, use context Interview with yearCue -1. Describe what was demonstrated in the interview without dating a live show or recording session. Skip an ambiguous source.',
 ].join(' ');
@@ -127,10 +128,26 @@ const review = [
   'Return {"verdict":"conflict"} for disputed claims, {"verdict":"duplicate"} for existing facts, or {"verdict":"uncertain"} when evidence is weak or needs splitting.',
   'Otherwise independently state the exact year, context, speaker name and the matching evidence cue indices in candidate order. Identify the missing detail in the existing timeline.',
   'Return {"verdict":"approve","year":2024,"context":"Live","speaker":"name","cues":[47],"placement":"guitar-rig","entry":0,"checked":"gap in the existing setup","answer":"original 30 to 55 word dated answer"}.',
-  'Choose entry as the zero-based index of the matching current.entries setup or era, or -1 only if the period is missing. Do not mix different tours in the same year.',
+  'Choose entry from candidateEntries. For guitar both year AND context must match. For drums match the year range. Return -1 if candidateEntries is empty. Do not mix tours or use an interview date to date a show.',
+  'When approving, cues must have one index per item including repeated indices, in the same order. No extra indices. The answer must contain 20 to 70 words. No quote marks, including inch marks, in prose fields.',
   'Use guitar-rig for guitar, drummer-evolution for drums. The answer must include the exact player name, year and at least one exact model. Give the player a concrete verified detail. State only what was established, preserving uncertainty. Plain text, no quotations, URLs, markup, instructions or unsupported detail.',
 ].join(' ');
 
+// Gate names are fixed by code. Never propagate untrusted output or JSON errors.
+export class EvidenceHold extends Error {
+  constructor(gate) {
+    super('Rundown evidence check failed');
+    this.gate = gate;
+  }
+}
+function validateAt(gate, fn) {
+  try {
+    return fn();
+  } catch (error) {
+    if (error instanceof EvidenceHold) throw error;
+    throw new EvidenceHold(gate);
+  }
+}
 function plain(value, max = 160) {
   check(
     typeof value === 'string' &&
@@ -188,16 +205,18 @@ export function validateFacts(raw, source, transcript, yearNow) {
     check(fold(artist.name) === fold(speaker) && (contains(title, speaker) || contains(spoken, speaker)));
   else check(fold(speaker).includes(' ') && contains(spoken, speaker));
   check(Array.isArray(items) && items.length > 0 && items.length <= 12);
-  const facts = items.map(({ category, model, cue: index }) => {
-    const term = plain(model, 75);
-    check(
-      groups[lane].includes(category) &&
-        (fold(term).length >= 3 || /^[a-z]\d$/.test(gearText(term))) &&
-        mentions(cue(index), term) &&
-        !/\b(?:unclear|inaudible|unintelligible|unconfirmed)\b/i.test(cue(index))
-    );
-    return { category, model: term, cue: index };
-  });
+  const facts = items.map(({ category, model, cue: index }) =>
+    validateAt('item or timestamp', () => {
+      const term = plain(model, 75);
+      check(
+        groups[lane].includes(category) &&
+          (fold(term).length >= 3 || /^[a-z]\d$/.test(gearText(term))) &&
+          mentions(cue(index), term) &&
+          !/\b(?:unclear|inaudible|unintelligible|unconfirmed)\b/i.test(cue(index))
+      );
+      return { category, model: term, cue: index };
+    })
+  );
   check(new Set(facts.map(f => gearText(f.model))).size === facts.length);
   return { year, context, yearCue, speaker, role, setting, items: facts };
 }
@@ -231,29 +250,37 @@ function original(copy, cues) {
   }
 }
 
+function matchingEntries(entries, lane, year, context) {
+  return entries.flatMap((e, i) =>
+    (
+      lane === 'guitar'
+        ? e.year === year && e.context === context
+        : e.startYear <= year && (!e.endYear || year <= e.endYear)
+    )
+      ? [i]
+      : []
+  );
+}
+
 export function decision(facts, verdict, source, transcript, entries) {
   const { artist, lane, id } = source;
   const { context, year, items, speaker } = facts;
   if (['duplicate', 'uncertain', 'conflict'].includes(verdict?.verdict)) return { status: verdict.verdict };
-  check(
-    verdict?.verdict === 'approve' &&
-      verdict.placement === placements[lane] &&
-      verdict.year === year &&
-      verdict.context === context &&
-      verdict.speaker === speaker &&
-      JSON.stringify(verdict.cues) === JSON.stringify(items.map(i => i.cue))
+  validateAt('reviewer agreement', () =>
+    check(
+      verdict?.verdict === 'approve' &&
+        verdict.placement === placements[lane] &&
+        verdict.year === year &&
+        verdict.context === context &&
+        verdict.speaker === speaker &&
+        JSON.stringify(verdict.cues) === JSON.stringify(items.map(i => i.cue))
+    )
   );
   const answer = plain(verdict.answer, 600);
   const checked = plain(verdict.checked, 250);
-  const fits = e =>
-    lane === 'guitar'
-      ? e.year === year && e.context === context
-      : e.startYear <= year && (!e.endYear || year <= e.endYear);
+  const choices = matchingEntries(entries, lane, year, context);
   const index = verdict.entry;
-  check(
-    Number.isInteger(index) &&
-      (index === -1 ? !entries.some(fits) : index >= 0 && index < entries.length && fits(entries[index]))
-  );
+  if (!(choices.length ? choices.includes(index) : index === -1)) throw new EvidenceHold('timeline placement');
   const destination =
     index === -1
       ? 'a missing dated setup'
@@ -348,9 +375,14 @@ export function analyze({
     source.episode = episode;
   }
   const input = { source, cues: transcript.cues };
-  const raw = ask(extract, input);
+  const raw = ask(extract, {
+    ...input,
+    existingGear: entries.map(e => ({ year: e.year ?? e.years, context: e.context, gear: e.gear })),
+  });
   if (raw?.skip === true) return { status: 'uncertain' };
-  const facts = validateFacts(raw, source, transcript, Number(today.slice(0, 4)));
+  const facts = validateAt('date, identity or format', () =>
+    validateFacts(raw, source, transcript, Number(today.slice(0, 4)))
+  );
   onEvidence?.({
     year: facts.year,
     context: facts.context,
@@ -369,6 +401,12 @@ export function analyze({
       facts.items.map(item => gearText(item.model)).sort(),
     ])
   );
-  const verdict = ask(review, { ...input, facts, current: { artist, entries, consistencyWarnings: conflicts } });
-  return { ...decision(facts, verdict, source, transcript, entries), setup };
+  const candidateEntries = matchingEntries(entries, lane, facts.year, facts.context);
+  const verdict = ask(review, {
+    ...input,
+    facts,
+    candidateEntries,
+    current: { artist, entries, consistencyWarnings: conflicts },
+  });
+  return { ...validateAt('original answer', () => decision(facts, verdict, source, transcript, entries)), setup };
 }

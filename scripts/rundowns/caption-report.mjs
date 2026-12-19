@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { guitarists } from '../../lib/guitar/catalog.js';
 import { rigs } from '../../lib/guitar/rigs.js';
 import { drumCatalog } from '../../.agents/scripts/rig-editor.mjs';
-import { analyze, claude, groups } from './review.mjs';
+import { analyze, claude, groups, EvidenceHold } from './review.mjs';
 import { receive } from './loop.mjs';
 import { unpackExport } from './brave.mjs';
 import { check } from './sources.mjs';
@@ -26,6 +26,7 @@ export async function captionReport(lane, packet, { ask = claude, lookup, now = 
   const entries = lane === 'drums' ? artist.eras : rigs[slug];
   const today = new Date(now).toISOString().slice(0, 10);
   let evidence,
+    hold,
     reads = 0,
     status = 'held';
   const reader = (...args) => {
@@ -48,10 +49,11 @@ export async function captionReport(lane, packet, { ask = claude, lookup, now = 
       },
     });
     status = result.status;
-  } catch {
+  } catch (error) {
     // Invalid claims stay on hold. An independent evidence audit can still
     // find useful pointers. Do not retry a failed provider call.
-    if (!reads) throw Error('Analyst failed');
+    if (!(error instanceof EvidenceHold)) throw Error('Analyst failed');
+    hold = error.gate;
   }
   const audit = reader(auditPrompt, { meta, artist, entries, categories: groups[lane], cues: transcript.cues });
   check(Array.isArray(audit?.checks) && audit.checks.length <= 3);
@@ -65,7 +67,7 @@ export async function captionReport(lane, packet, { ask = claude, lookup, now = 
     );
     return { category, seconds: Math.floor(transcript.cues[cue][0]), finding };
   });
-  return { lane, id, slug, timestamps: transcript.cues.length, reads, status, evidence, pointers };
+  return { lane, id, slug, timestamps: transcript.cues.length, reads, status, hold, evidence, pointers };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

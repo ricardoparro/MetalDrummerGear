@@ -42,7 +42,7 @@ Verbeuren's signature is versatility — the same technical precision that power
 - **Thrash Gallop Groove (140–180 BPM, Intermediate-Advanced):** A driving, riff-locked groove pattern for Megadeth's mid-tempo gallops — precise snare and kick placement locked to the guitar riff's accents.
 - **Dynamic Tempo Transitions (Variable, Advanced):** Moving between blast-beat extremes and mid-tempo thrash grooves within a single song without losing precision.
 
-**Key songs to study:** *The Threat Is Real* (Dystopia, Megadeth, 2016) · *Fake News* (The Sick, the Dying... and the Dead!, Megadeth, 2022) · *Killing Is My Business... The Final Kill* (Killing Is My Business... Remaster, Megadeth, 2018) · *Stabbing the Drama* (Stabbing the Drama, Soilwork, 2005)
+**Key songs to study:** *We'll Be Back* (The Sick, the Dying... and the Dead!, Megadeth, 2022) · *Stabbing the Drama* (Stabbing the Drama, Soilwork, 2005) · *Juular* (Deconstruction, Devin Townsend Project, 2011)
 
 ## Gear Shopping List
 

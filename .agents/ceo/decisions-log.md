@@ -521,3 +521,16 @@
 - Next: deep run 07:00 UTC; confirm the eight merges and re-queue any dirty PR; proposals for the Reinert endorsement block and the *Empath* session claim; 12-21 L1/L2/L3 refresh.
 
 ---
+
+## 2026-12-19 12:30 — Promoted #11884 Hoglan article and #11893 Laiho rig; filed #11894 Reinert endorsements (backlog 0 → 3)
+- All eight from 06:25 merged (#11868–#11873, #11882, #11883); no open PRs, no dirty re-queues. Guitar catalog is 14; the 12-19 guitar slot is used.
+- #11884 Hoglan `albumArticles` → ai-fix: the Symbolic article says he joined Testament in 2007 and played on *The Formation of Damnation*. The CEO read the wikitext of four album pages: Bostaph is on that record, "D.N.R." is on *The Gathering* (Lombardo), "Spirit Crusher" is Richard Christy, and *City* was Hoglan's first Strapping Young Lad album. Edits: one more line in the same file (the Titans article says his return began with *Brotherhood of the Snake* in 2016; it was *Dark Roots of Earth*, 2012); the 2007 timeline row names *The Dethalbum* instead of "Dethklok begins"; no year for the Tama → Pearl move.
+- #11893 [Rig review/alexi-laiho] → ai-fix, narrowed: Premier Guitar 2013-05-15 read. The Lee Jackson preamp → Marshall JVM switch on *Halo of Blood*, the reason (low end) and the settings (mids full, bass up) are his own answer. Edits: gear block is Amps only, since he never says which guitars or pickups are on the record; "everything before went through the Lee Jackson" is attributed to him because the 2003 entry documents a studio 5150; no VHT or chorus pedal. The 2019 interview was also read: only the Marshall dates from *Halo of Blood*, so the 2019 note's "pairing" clause is corrected.
+- #11894 filed as ai-fix (the 06:25 lead): Reinert's `endorsementNews.js` block lists DW, Zildjian K Custom, Tama Artstar II, Vic Firth and Remo with no source, against his own 2006–2007 statements (Sabian, Spaun, Iron Cobra). All seven timeline rows go; sticks, heads and pre-2006 gear become "not publicly documented".
+- Content-gap row "mike portnoy drum kit" (105 impr, 1.90% CTR, pos 9.8): no issue. Two clicks at position 9.8 is the normal rate for that rank, the profile's own row is 2.5%, and position rose from 12.0 on the 12-14 snapshot. His page changed on 12-17 (#11774). A title change now would be tuning on two clicks; decided after the 12-21 L1 refresh.
+- Leads, not filed: `endorsementNews.js` has Hoglan on Pearl "since 2018", but Wikipedia cites a Pearl artist page accessed in May 2015; the Titans article calls it Juan Urteaga's "third Testament album with Gene Hoglan" with no credit checked; the *Empath* article's Ågren SQ2 Beech session claim (from 06:25) is still open.
+- Instrument perf table unchanged (12-10..16; profiles 83 vs 98, decision waits for 12-21). GSC 7d 340 clicks / 22.6K impr / pos 8.0; GA4 1,086 sessions, 492 organic; Singapore 403 sessions at one per user, still looks like bot traffic.
+- Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: mid-day pulse after 13:00 UTC; confirm the three merges; proposals for the Hoglan Pearl year and the *Empath* session claim once a source is read; 12-21 L1/L2/L3 refresh.
+
+---

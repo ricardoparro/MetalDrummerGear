@@ -504,3 +504,20 @@
 - Next: confirm the eight merges and re-queue any dirty PR; Ågren's four remaining modules need proposals; triage today's guitar candidate when filed; deep run 07:00 UTC; 12-21 L1/L2/L3 refresh.
 
 ---
+
+
+## 2026-12-19 06:25 — Promoted #11868 Mustaine, #11883, #11882 and the Ågren follow-ups #11869–#11873 (backlog 0 → 8)
+- All eight from 00:25 merged (#11853–#11860); no open PRs, no dirty re-queues.
+- #11868 [Guitar/dave-mustaine] → ai-fix (the 12-19 slot; catalog 13 → 14): Gibson page, Premier Guitar rundown (2022-08-17, Nashville May 5, 2022) and the Commons record read. Every spec row, the Quad Cortex / PowerStage 700 / 1960B-DM rig and the Tilly antoine CC BY-SA 4.0 credit match. Javier Reyes and Misha Mansoor stay held at the portrait gate. Edits: the Premier Guitar page shows text from unrelated rundowns below the article; the "Tuxedo V" is listed as pictured only.
+- #11883 [Rig review/mark-morton] → ai-fix: MusicRadar 2026-04-05 read. Badlander with a first-generation Tube Screamer (drive all the way down) for his rhythm tracks, Mark IV with a Klon for leads, reverbs and delays at the mix are his own words. Edits: 2026 is the album year, no claim about when it was tracked; nothing on Adler; no pedal model numbers, guitars or cabs.
+- #11882 [Drum review/sean-reinert] → ai-fix, narrowed: The Metal Circus 2007-01-16 read. Six-piece Spaun with Cynic, sizes, 14x6.5 snare, Iron Cobra double pedal and the 12-10-8-14 tom order match. Edits: the interview is in Spanish, so paraphrase only; the SPD-S and the named Sabian models belong to the Aeon Spoke kit; dated January 2007, no claim about *Traced in Air*; `endorsementNews.js` is not touched.
+- #11869 comparisons, #11870 price history, #11871 drum-setup article, #11872 endorsement tracker, #11873 hand-written llms gear history → ai-fix. The album credits were read at 00:25; this run confirmed each error in its file and that *Conundrum* is a 2013 documentary.
+- #11870 changed: the album field cannot become "Casualties of Cool (2014)", because no source puts this kit on that record; it becomes the 2012 Sonor signing. The snare's Designer catalog citation is removed, not swapped for an SQ2 one nobody has read.
+- #11870 and #11873 both regenerate `gear-history.md`; a dirty PR gets re-queued at the next pulse.
+- **Founder note:** Ågren's price record keeps its dollar figures, but none of them has a source that can be opened ("Modern Drummer interview, 2013" has no URL; the snare price was for a different model). Retiring or keeping that record is your call; nothing is removed.
+- Leads, not filed: Reinert's `endorsementNews.js` block (Tama Artstar II and DW 5000 on *Human*, DW and Zildjian K Custom on *Traced in Air*) has no source and disagrees with the evolution page, which says the *Human* gear is undocumented and that Sabian lists *Traced in Air*. The *Empath* article says Ågren used his SQ2 Beech kit at the Monnow Valley sessions without a source.
+- Instrument perf table unchanged (12-10..16; profiles 83 vs 98, decision waits for 12-21). GSC 7d 340 clicks / 22.6K impr / pos 8.0; GA4 1,068 sessions, 484 organic; Singapore 396 sessions at one per user, still looks like bot traffic.
+- Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: deep run 07:00 UTC; confirm the eight merges and re-queue any dirty PR; proposals for the Reinert endorsement block and the *Empath* session claim; 12-21 L1/L2/L3 refresh.
+
+---

@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-19 · 71 drummers tracked · 40 brands
+> Last updated: 2026-12-19 · 71 drummers tracked · 41 brands
 
 ---
 
@@ -51,8 +51,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Raymond Herrera (Fear Factory (ex)) — Hardware/Pedals — since 1995 — /drummer/raymond-herrera
 - Martin Axenrot (Bloodbath (ex-Opeth)) — Drums — since 2006 — /drummer/martin-axenrot
 - Matt Garstka (Animals as Leaders) — Drums — since 2021 — /drummer/matt-garstka
-- Sean Reinert (Death / Cynic) — Drums — since 2008 — /drummer/sean-reinert
-- Sean Reinert (Death / Cynic) — Hardware/Pedals — since 2008 — /drummer/sean-reinert
 
 ### DW / Tama
 
@@ -265,7 +263,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Kevin Talley (Dying Fetus) — Drumheads — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumheads — since 1997 — /drummer/martin-lopez
 - Matt Garstka (Animals as Leaders) — Drumheads — since 2012 — /drummer/matt-garstka
-- Sean Reinert (Death / Cynic) — Drumheads — since 1990 — /drummer/sean-reinert
 - Nick Menza (Megadeth) — Drumheads — since 1990 — /drummer/nick-menza
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drumheads — since 2017 — /drummer/alex-bent
 - Jon Dette (Slayer) — Drumheads — since 1996 — /drummer/jon-dette
@@ -301,6 +298,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Tim Yeung (Morbid Angel) — Cymbals — since 2005 — /drummer/tim-yeung
 - Kevin Talley (Dying Fetus) — Cymbals — since 2000 — /drummer/kevin-talley
 - Martin Axenrot (Bloodbath (ex-Opeth)) — Cymbals — since 2006 — /drummer/martin-axenrot
+- Sean Reinert (Death / Cynic) — Cymbals — since 2006 — /drummer/sean-reinert
 - Nick Menza (Megadeth) — Cymbals — since 1997 — /drummer/nick-menza
 - Adrian Erlandsson (At the Gates) — Cymbals — since 2014 — /drummer/adrian-erlandsson
 - Jimmy DeGrasso (Megadeth) — Cymbals — since 1998 — /drummer/jimmy-degrasso
@@ -325,6 +323,10 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Morgan Ågren (Mats/Morgan Band) — Drums — since 2012 — /drummer/morgan-agren
 - Morgan Ågren (Mats/Morgan Band) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
 - Nick Barker (Dimmu Borgir (ex)) — Drums — since 1990s — /drummer/nick-barker
+
+### Spaun
+
+- Sean Reinert (Death / Cynic) — Drums — /drummer/sean-reinert
 
 ### Tama
 
@@ -415,7 +417,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Kevin Talley (Dying Fetus) — Drumsticks — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumsticks — since 1997 — /drummer/martin-lopez
 - Matt Garstka (Animals as Leaders) — Drumsticks — since 2014 (signature model) — /drummer/matt-garstka
-- Sean Reinert (Death / Cynic) — Drumsticks — since 1991 — /drummer/sean-reinert
 - Art Cruz (Lamb of God) — Drumsticks — since 2019 — /drummer/art-cruz
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drumsticks — since 2017 — /drummer/alex-bent
 - Adrian Erlandsson (At the Gates) — Drumsticks — since 2014 — /drummer/adrian-erlandsson
@@ -451,7 +452,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Jocke Wallgren (Amon Amarth) — Cymbals — since 2005 — /drummer/jocke-wallgren
 - Raymond Herrera (Fear Factory (ex)) — Cymbals — since 1995 — /drummer/raymond-herrera
 - Martin Lopez (Soen) — Cymbals — since 2010 — /drummer/martin-lopez
-- Sean Reinert (Death / Cynic) — Cymbals — since 2008 — /drummer/sean-reinert
 - Art Cruz (Lamb of God) — Cymbals — since 2019 — /drummer/art-cruz
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Cymbals — since 2017 — /drummer/alex-bent
 
@@ -1110,13 +1110,8 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Sean Reinert (Death / Cynic)
 
-- **1991** (Drums): Signed with Tama Artstar II — Played a Tama Artstar II birch shell kit with Zildjian A series cymbals on his recording debut, Death's "Human" (1991), tracked at Morrisound Recording with Scott Burns
-- **1991** (Drumsticks): Switched from Vic Firth SD9 Short Handle to Vic Firth American Classic 5A — Switched to Vic Firth's American Classic 5A for "Human" (1991), a medium-weight model atypical for metal drummers of the era that gave Reinert the rebound and dynamic control his ghost-note vocabulary required
-- **1991** (Hardware/Pedals): Signed with DW 5000 Double Pedal — Played a DW 5000 double pedal for "Human" (1991); carried the same pedal into Cynic's "Focus" (1993)
-- **1991** (Cymbals): Signed with Zildjian A/K Series — Played Zildjian A/K series cymbals on his recording debut, Death's "Human" (1991), tracked at Morrisound Recording with Scott Burns
-- **2008** (Drums): Switched from Tama Artstar II to DW Collector's Series — Upgraded to a DW Collector's Series maple shell kit for Cynic's reunion album "Traced in Air" (2008), his first recording in 15 years since "Focus" — maple's warmer resonance suited the self-produced, atmospheric sound
-- **2008** (Cymbals): Switched from Zildjian A/K Series to Zildjian K Custom — Narrowed to Zildjian K Custom cymbals throughout "Traced in Air" (2008) — darker and more complex than the A/K Series blend used on "Human" and "Focus," suited to the album's introspective character
-- **2008** (Hardware/Pedals): Switched from DW 5000 Double Pedal to DW 9000 Double Pedal — Moved to the DW 9000 double pedal for "Traced in Air" (2008), retained for the same smooth, compositional double-bass feel through the remainder of the Cynic reunion era, including "Kindly Bent to Free Us" (2014)
+- **2006** (Cymbals): Signed with Sabian — Signed with Sabian: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals and I could not be happier!" (Sick Drummer Magazine, September 2006, https://sickdrummermagazine.com/?p=5464)
+- **2007** (Drums): Signed with Spaun — In a January 2007 interview with The Metal Circus, Reinert named Spaun alongside Sabian as his sponsors and described his six-piece Spaun kit for Cynic (20x18 bass drum, 14x6.5 snare, four toms) with a Tama Iron Cobra double pedal on the bass drum. He had said in the 2006 Sick Drummer Magazine interview that he had owned the Spaun kit for about seven years, but January 2007 is the first source naming Spaun as a sponsor (https://www.themetalcircus.com/entrevistas/sean-reinert-deathcynic-entrevistamos-al-bateria-sobre-su-carrera-y-su-instrumento/)
 - Profile: https://metalforge.io/drummer/sean-reinert
 
 ### Nick Menza (Megadeth)

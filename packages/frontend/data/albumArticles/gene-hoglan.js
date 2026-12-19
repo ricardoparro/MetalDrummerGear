@@ -184,11 +184,6 @@ export const articles = {
       "content": "Gene Hoglan's drumming philosophy centers on a paradox: extreme technical ability in service of the song. Despite being capable of playing at absurd speeds, Gene prioritizes feel, dynamics, and musical appropriateness.\n\n**Signature Techniques:**\n\n- **Metronomic Timing**: The \"Atomic Clock\" nickname isn't hyperbole. Gene's internal clock is legendary — he can lock to a grid without a click while making it feel human.\n\n- **Effortless Blast Beats**: Gene's blast beats maintain clarity at any tempo. Where other drummers tense up at extreme speeds, Gene stays relaxed, letting technique rather than force do the work.\n\n- **Musical Odd Time Signatures**: Gene doesn't play odd times to show off — he makes 7/8 and 5/4 feel as natural as 4/4. His work on Death's \"Symbolic\" exemplifies this: complex time signatures that groove.\n\n- **Powerful Double Bass Work**: Gene's double bass is fast but never sacrifices groove. He plays patterns, not just streams of notes. Each foot has purpose.\n\n- **Dynamic Control**: From whisper-quiet ghost notes to thunderous accents, Gene uses the full dynamic range. This separates him from \"one-speed\" extreme metal drummers.\n\n**Influences:**\n\nGene cites Neil Peart for compositional complexity, Bill Bruford for jazz sensibility, Dave Lombardo for thrash intensity, and Terry Bozzio for technical innovation. This diverse palette informs his versatility across projects.\n\n**Practice Philosophy:**\n\nDespite his natural gifts, Gene is known for disciplined practice. He plays to a click, practices rudiments, and maintains physical conditioning. At nearly 60, he still tours relentlessly — proof that technique trumps youth.",
       "signatureSongs": [
         {
-          "song": "Spirit Crusher",
-          "album": "The Sound of Perseverance (Death)",
-          "note": "Peak technical death metal"
-        },
-        {
           "song": "Crystal Mountain",
           "album": "Symbolic (Death)",
           "note": "Groovy yet complex"
@@ -202,11 +197,6 @@ export const articles = {
           "song": "Love?",
           "album": "City (SYL)",
           "note": "Apocalyptic chaos"
-        },
-        {
-          "song": "D.N.R.",
-          "album": "The Formation of Damnation (Testament)",
-          "note": "Modern thrash precision"
         },
         {
           "song": "Thunderhorse",
@@ -252,11 +242,11 @@ export const articles = {
         },
         {
           "year": "2007",
-          "event": "Became Testament's drummer; Dethklok begins"
+          "event": "Dethklok begins"
         },
         {
-          "year": "2008",
-          "event": "\"The Formation of Damnation\" — Testament's comeback"
+          "year": "2011",
+          "event": "Rejoined Testament; recorded \"Dark Roots of Earth\" (2012)"
         },
         {
           "year": "2012-2013",
@@ -647,7 +637,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Symbolic to Testament: The Atomic Clock's Journey",
-      "content": "\"Symbolic\" cemented Gene Hoglan's reputation as the greatest technical drummer in death metal. His subsequent career would see him bringing that precision to countless other projects while continuing to evolve.\n\n**Immediate Impact:**\n\"Symbolic\" influenced virtually every progressive and technical death metal drummer who followed. The album proved that extreme music could have musicality, that blast beats and jazz could coexist, and that technique should serve emotion.\n\n**Post-Death Career:**\nAfter \"Symbolic,\" Gene returned to Strapping Young Lad with Devin Townsend, applying his precision to industrial metal madness. \"City\" (1997) and \"Alien\" (2005) showcased different facets of his playing while maintaining the consistency that earned him \"The Atomic Clock\" nickname.\n\n**Testament Era:**\nIn 2007, Gene joined Testament, becoming their definitive modern drummer. Albums like \"The Formation of Damnation\" (2008) and \"Titans of Creation\" (2020) brought his \"Symbolic\"-era precision to thrash metal, creating some of the genre's heaviest modern recordings.\n\n**Gear Evolution:**\nGene transitioned from Tama to Pearl drums in the 2000s, eventually settling on Pearl Reference Pure. His cymbal choices shifted to Sabian AAX series. But his fundamental approach — precision, power, musicality — remained unchanged.\n\n**Modern Setup:**\nToday, Gene plays:\n- Pearl Reference Pure drums\n- A Pearl snare (specific model not independently verified)\n- Sabian AAX cymbals (15\" Hi-Hats, 20\" crashes, 22\" Ride)\n- Pearl Demon Drive double pedal\n- ProMark Classic Forward 2B drumsticks\n\n**Legacy:**\n\"Symbolic\" remains the standard for technical death metal drumming. When drummers ask how to combine speed with musicality, power with finesse, complexity with groove — the answer is to study Gene Hoglan on \"Symbolic.\"",
+      "content": "\"Symbolic\" cemented Gene Hoglan's reputation as the greatest technical drummer in death metal. His subsequent career would see him bringing that precision to countless other projects while continuing to evolve.\n\n**Immediate Impact:**\n\"Symbolic\" influenced virtually every progressive and technical death metal drummer who followed. The album proved that extreme music could have musicality, that blast beats and jazz could coexist, and that technique should serve emotion.\n\n**Post-Death Career:**\nAfter \"Symbolic,\" Gene joined Strapping Young Lad with Devin Townsend, applying his precision to industrial metal madness. \"City\" (1997) and \"Alien\" (2005) showcased different facets of his playing while maintaining the consistency that earned him \"The Atomic Clock\" nickname.\n\n**Testament Era:**\nGene first recorded with Testament on \"Demonic\" (1997). He rejoined in 2011 and recorded \"Dark Roots of Earth\" (2012), \"Brotherhood of the Snake\" (2016) and \"Titans of Creation\" (2020) before leaving in 2022.\n\n**Gear Evolution:**\nGene later moved from Tama to Pearl, settling on Pearl Reference Pure. His cymbal choices shifted to Sabian AAX series. But his fundamental approach — precision, power, musicality — remained unchanged.\n\n**Modern Setup:**\nToday, Gene plays:\n- Pearl Reference Pure drums\n- A Pearl snare (specific model not independently verified)\n- Sabian AAX cymbals (15\" Hi-Hats, 20\" crashes, 22\" Ride)\n- Pearl Demon Drive double pedal\n- ProMark Classic Forward 2B drumsticks\n\n**Legacy:**\n\"Symbolic\" remains the standard for technical death metal drumming. When drummers ask how to combine speed with musicality, power with finesse, complexity with groove — the answer is to study Gene Hoglan on \"Symbolic.\"",
       "thenVsNow": [
         {
           "category": "Kit",

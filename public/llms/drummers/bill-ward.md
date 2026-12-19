@@ -210,11 +210,11 @@ A: "Dirty Women" is the closing track on *Technical Ecstasy* (1976), Black Sabba
 
 ## Never Say Die! (1978)
 
-Sessions for *Never Say Die!* began in the winter of 1977–78 at Sounds Interchange Studios in Toronto — a famously difficult stretch for the band — before finishing at Criteria Studios in Miami. Released in September 1978, it was Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he left the band in 1980 before *Heaven and Hell* was recorded, replaced by Vinnie Appice. Ward's gear stayed the same Ludwig kit and Paiste 2002 cymbals used on *Technical Ecstasy* and *Sabotage*, and he sang lead vocals again on the closing track, "Swinging the Chain."
+Sessions for *Never Say Die!* began in the winter of 1977–78 at Sounds Interchange Studios in Toronto — a famously difficult stretch for the band — before finishing at Criteria Studios in Miami. Released in September 1978, it was Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he stayed on for *Heaven and Hell* (1980) with Ronnie James Dio, then left during its tour and was replaced by Vinny Appice. Ward's gear stayed the same Ludwig kit and Paiste 2002 cymbals used on *Technical Ecstasy* and *Sabotage*, and he sang lead vocals again on the closing track, "Swinging the Chain."
 
 **Q: What was Bill Ward's last studio album with Black Sabbath before he left?**
 
-A: *Never Say Die!* (1978) was Bill Ward's last studio album with Black Sabbath's original lineup. He departed in 1980 before *Heaven and Hell* was recorded, and was replaced by Vinnie Appice.
+A: *Never Say Die!* (1978) was Bill Ward's last studio album with Black Sabbath's original Ozzy Osbourne lineup. He then recorded *Heaven and Hell* (1980) with Ronnie James Dio, left during that tour and was replaced by Vinny Appice, and returned for one more studio album, *Born Again* (1983).
 
 **Q: What drums did Bill Ward use on Never Say Die!?**
 
@@ -222,7 +222,7 @@ A: Bill Ward used the same Ludwig Standard Maple kit, Ludwig Supraphonic snare, 
 
 **Q: What albums did Black Sabbath record with all original members in the 1970s?**
 
-A: Black Sabbath's original lineup recorded eight studio albums in the 1970s: *Black Sabbath* (1970), *Paranoid* (1970), *Master of Reality* (1971), *Vol. 4* (1972), *Sabbath Bloody Sabbath* (1973), *Sabotage* (1975), *Technical Ecstasy* (1976), and *Never Say Die!* (1978) — Bill Ward's last with the band before Vinnie Appice replaced him for *Heaven and Hell* (1980).
+A: Black Sabbath's original lineup recorded eight studio albums in the 1970s: *Black Sabbath* (1970), *Paranoid* (1970), *Master of Reality* (1971), *Vol. 4* (1972), *Sabbath Bloody Sabbath* (1973), *Sabotage* (1975), *Technical Ecstasy* (1976), and *Never Say Die!* (1978). Ward also played on *Heaven and Hell* (1980) before Vinny Appice replaced him during its tour.
 
 **Full article:** [Never Say Die! (1978) Drum Setup](https://metalforge.io/articles/never-say-die-drum-setup)
 

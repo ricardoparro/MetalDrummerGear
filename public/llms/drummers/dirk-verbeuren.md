@@ -6,7 +6,7 @@ country: "Belgium"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/dirk-verbeuren"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-19"
 ---
 
 # Dirk Verbeuren — Drum Kit & Gear Setup
@@ -29,13 +29,13 @@ Dirk Verbeuren's drum kit and gear setup. Dirk Verbeuren is a professional metal
 
 ## Kit Overview
 
-Dirk Verbeuren plays a Tama Starclassic Maple drum kit — an all-maple shell configuration chosen for the deep, punchy low end and articulate attack needed to anchor Megadeth's thrash riffing while still translating the melodic death metal groove he built over eighteen years with Soilwork. The heart of the Dirk Verbeuren drum set is a Tama S.L.P. Dynamic Bronze 14x5.5" snare, a warm, cutting bronze shell that gives tracks like "Tornado of Souls" and "The Conjuring" their sharp backbeat live.
+Dirk Verbeuren plays a Tama Starclassic Maple drum kit — an all-maple shell configuration chosen for the deep, punchy low end and articulate attack needed to anchor Megadeth's thrash riffing while still translating the melodic death metal groove he built over twelve years with Soilwork. The heart of the Dirk Verbeuren drum set is a Tama S.L.P. Dynamic Bronze 14x5.5" snare, a warm, cutting bronze shell that gives tracks like "Tornado of Souls" and "The Conjuring" their sharp backbeat live.
 
 Meinl Byzance Brilliant and Classics Custom Dark cymbals shape the tonal palette of the Dirk Verbeuren drum kit: a 14" Byzance Brilliant Hi-Hat for crisp, controlled chops during rapid thrash picking patterns; 18", 19", 20", and 21" Classics Custom Dark Crashes stacked for layered accents; a 22" Byzance Brilliant Ride for definition through Megadeth's technical arrangements; and an 18" Byzance Brilliant China for abrupt punctuation. Tama Speed Cobra 910 double pedals deliver the fast, even double-bass runs heard throughout his Soilwork catalog and Megadeth's The Sick, the Dying... and the Dead! era, while Tama O-DVM2 Dirk Verbeuren Signature sticks and Evans heads complete a setup built for both precision and power.
 
 ## Biography
 
-Dirk Verbeuren (born 1975) is a Belgian drummer who has been the drummer for Megadeth since 2016. Before joining Megadeth, he was best known for his work with Swedish melodic death metal band Soilwork from 1998 to 2016. His precise, powerful playing combines European metal sensibilities with American thrash aggression. Verbeuren's technical abilities, double bass precision, and dynamic range have been praised by critics and fans alike. He has also performed with Devin Townsend, Scarve, and various other metal projects.
+Dirk Verbeuren (born 1975) is a Belgian drummer who has been the drummer for Megadeth since 2016. Before joining Megadeth, he was best known for his work with Swedish melodic death metal band Soilwork from 2004 to 2016. His precise, powerful playing combines European metal sensibilities with American thrash aggression. Verbeuren's technical abilities, double bass precision, and dynamic range have been praised by critics and fans alike. He has also performed with Devin Townsend, Scarve, and various other metal projects.
 
 Dirk Verbeuren (born January 8, 1975, in Belgium) is a Belgian drummer who has been the drummer for thrash metal legends Megadeth since 2016. Before joining Megadeth, Verbeuren spent nearly two decades as the drummer for Swedish melodic death metal band Soilwork, establishing himself as one of the premier drummers in modern metal.
 
@@ -92,7 +92,7 @@ Dirk Verbeuren's drumming style bridges melodic death metal technicality with th
 ## Band History
 
 - **Megadeth** — 2016–present (current)
-- **Soilwork** — 1998–2016
+- **Soilwork** — 2004–2016
 
 ## Gear
 
@@ -242,4 +242,4 @@ Dated brand-endorsement timeline: [Dirk Verbeuren's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

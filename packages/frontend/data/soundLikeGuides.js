@@ -11874,7 +11874,7 @@ This guide breaks down the technique, gear, and practice approach behind Yeung's
       ],
       keySongs: [
         { song: "Too Extreme!", album: "Illud Divinum Insanus (Morbid Angel)", year: 2011, why: "Debut Morbid Angel blast beat showcase" },
-        { song: "Conquering the Throne", album: "Conquering the Throne (Hate Eternal)", year: 1999, why: "Technical death metal blast beat intensity on Yeung's actual Hate Eternal recording, under Erik Rutan" },
+        { song: "Praise of the Almighty", album: "Conquering the Throne (Hate Eternal)", year: 1999, why: "Opening track of Yeung's recording debut, Hate Eternal's first album under Erik Rutan" },
         { song: "Bleed the Fifth", album: "Bleed the Fifth (Divine Heresy)", year: 2007, why: "Cited by drummers studying extreme blast beat technique" }
       ]
     },
@@ -15044,7 +15044,7 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
       keySongs: [
         { song: "The Light That Blinds", album: "The War Within", year: 2004, why: "Bittner's signature performance — dynamic groove control with syncopated double-bass density" },
         { song: "What Drives the Weak", album: "The War Within", year: 2004, why: "Sustained double-bass foundation beneath dense, melodic NWOAHM arrangement" },
-        { song: "The Wings of War", album: "The Wings of War", year: 2019, why: "Bittner's debut Overkill recording, showcasing straight thrash velocity and precision" }
+        { song: "Last Man Standing", album: "The Wings of War", year: 2019, why: "Opening track of Bittner's first Overkill studio album" }
       ]
     },
     gear: {

@@ -42,7 +42,7 @@ Yeung's approach differs from power-based blasters in a fundamental way: he gene
 - **Rebound-Driven Double Bass (200–240 BPM, Advanced):** Relies on the pedal's own mechanical rebound rather than driving each stroke with leg force. Practice single strokes on a double pedal letting the beater return on its own spring.
 - **Sustained Tempo Consistency (Variable, Advanced):** Blast beats hold identical tempo and articulation from the first bar to the last. Record 3 minutes of blasting and compare the first and last 10 seconds for drift.
 
-**Key songs to study:** *Too Extreme!* (Illud Divinum Insanus, Morbid Angel, 2011) · *Kingdoms Disdained* (Kingdoms Disdained, Morbid Angel, 2017) · *I, Monarch* (I, Monarch, Hate Eternal, 2005) · *Fury & Flames* (Fury & Flames, Hate Eternal, 2008)
+**Key songs to study:** *Too Extreme!* (Illud Divinum Insanus, Morbid Angel, 2011) · *Praise of the Almighty* (Conquering the Throne, Hate Eternal, 1999) · *Bleed the Fifth* (Bleed the Fifth, Divine Heresy, 2007)
 
 ## Gear Shopping List
 

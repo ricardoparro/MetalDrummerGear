@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-18 · Source: https://metalforge.io
+> Last updated: 2026-12-19 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -2453,7 +2453,7 @@ Yeung's approach differs from power-based blasters in a fundamental way: he gene
 ### Key Songs to Study
 
 - *Too Extreme!* (Illud Divinum Insanus (Morbid Angel), 2011) — Debut Morbid Angel blast beat showcase
-- *Conquering the Throne* (Conquering the Throne (Hate Eternal), 1999) — Technical death metal blast beat intensity on Yeung's actual Hate Eternal recording, under Erik Rutan
+- *Praise of the Almighty* (Conquering the Throne (Hate Eternal), 1999) — Opening track of Yeung's recording debut, Hate Eternal's first album under Erik Rutan
 - *Bleed the Fifth* (Bleed the Fifth (Divine Heresy), 2007) — Cited by drummers studying extreme blast beat technique
 
 ### Gear Setup
@@ -3176,7 +3176,7 @@ Bittner's technique is built on dynamic control across two distinct vocabularies
 
 - *The Light That Blinds* (The War Within, 2004) — Bittner's signature performance — dynamic groove control with syncopated double-bass density
 - *What Drives the Weak* (The War Within, 2004) — Sustained double-bass foundation beneath dense, melodic NWOAHM arrangement
-- *The Wings of War* (The Wings of War, 2019) — Bittner's debut Overkill recording, showcasing straight thrash velocity and precision
+- *Last Man Standing* (The Wings of War, 2019) — Opening track of Bittner's first Overkill studio album
 
 ### Gear Setup
 

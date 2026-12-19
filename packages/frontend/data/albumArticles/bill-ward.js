@@ -1497,7 +1497,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Sabotage to Technical Ecstasy: Same Gear, Wider Musical Range",
-      "content": "Bill Ward's gear didn't change between *Sabotage* (1975) and *Technical Ecstasy* (1976) — the same Ludwig Standard Maple kit, Supraphonic snare, and Zildjian cymbals carried over unchanged. What changed was the material he was asked to support, from the proto-thrash gallop of \"Symptom of the Universe\" to the funk-inflected groove of \"All Moving Parts (Stand Still)\" and, on \"It's Alright,\" no drumming at all.\n\nThat consistency would hold for one more album. Ward's setup stayed effectively the same through *Never Say Die!* (1978), his final studio album with Black Sabbath's original lineup before Vinnie Appice took over the drum stool for *Heaven and Hell* in 1980.",
+      "content": "Bill Ward's gear didn't change between *Sabotage* (1975) and *Technical Ecstasy* (1976) — the same Ludwig Standard Maple kit, Supraphonic snare, and Zildjian cymbals carried over unchanged. What changed was the material he was asked to support, from the proto-thrash gallop of \"Symptom of the Universe\" to the funk-inflected groove of \"All Moving Parts (Stand Still)\" and, on \"It's Alright,\" no drumming at all.\n\nThat consistency would hold for one more album. Ward's setup stayed effectively the same through *Never Say Die!* (1978), his final studio album with Black Sabbath's original Ozzy-era lineup. Ward stayed for *Heaven and Hell* (1980) with Ronnie James Dio and left during its tour, when Vinny Appice took over the drum stool.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -1630,7 +1630,7 @@ export const articles = {
     "dateModified": "2026-07-02",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's 'Never Say Die!' (1978)",
-    "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup before Vinnie Appice took over for Heaven and Hell.",
+    "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
     "seoKeywords": [
       "never say die drums",
       "bill ward 1978 drum kit",
@@ -1641,10 +1641,10 @@ export const articles = {
     "ogImage": "/images/albums/never-say-die-drums.webp",
     "intro": {
       "title": "A Difficult Toronto Winter and the End of an Era",
-      "content": "Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, a demanding rehearsal schedule at a converted hockey arena, and mounting personal and creative tensions within the band. The record was finished and mixed at the more familiar surroundings of Criteria Studios in Miami, where the band had recorded *Technical Ecstasy* two years earlier.\n\n*Never Say Die!*, released in September 1978, would be Bill Ward's last studio album with Black Sabbath's original lineup. He continued to tour behind the record, but left the band in 1980 before recording began on *Heaven and Hell*, replaced by Vinnie Appice — closing out a decade-long run that began with the band's self-titled 1970 debut. Fittingly, the album gave Ward a second turn at the microphone, singing lead vocals on the jazz-inflected closer \"Swinging the Chain,\" echoing the vocal spotlight he'd had on *Technical Ecstasy*'s \"It's Alright.\"\n\nThis article covers the Ludwig kit and Zildjian cymbal setup Ward used across his final album with the classic Ozzy-era lineup — gear that stayed remarkably consistent even as the band's sound stretched toward jazz-rock textures and, on \"Breakout,\" a horn section.",
+      "content": "Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, a demanding rehearsal schedule at a converted hockey arena, and mounting personal and creative tensions within the band. The record was finished and mixed at the more familiar surroundings of Criteria Studios in Miami, where the band had recorded *Technical Ecstasy* two years earlier.\n\n*Never Say Die!*, released in September 1978, would be Bill Ward's last studio album with Black Sabbath's original lineup. He stayed on for *Heaven and Hell* (1980), the first album with Ronnie James Dio, then left during its 1980 tour and was replaced by Vinny Appice — closing out a run that began with the band's self-titled 1970 debut. Fittingly, the album gave Ward a second turn at the microphone, singing lead vocals on the jazz-inflected closer \"Swinging the Chain,\" echoing the vocal spotlight he'd had on *Technical Ecstasy*'s \"It's Alright.\"\n\nThis article covers the Ludwig kit and Zildjian cymbal setup Ward used across his final album with the classic Ozzy-era lineup — gear that stayed remarkably consistent even as the band's sound stretched toward jazz-rock textures and, on \"Breakout,\" a horn section.",
       "keyPoints": [
         "Recording began at Sounds Interchange Studios in Toronto during a famously difficult winter, finishing at Criteria Studios in Miami",
-        "Bill Ward's last studio album with Black Sabbath's original lineup before Vinnie Appice replaced him for Heaven and Hell (1980)",
+        "Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he played one more, Heaven and Hell (1980), before Vinny Appice replaced him on tour",
         "Ward sings lead vocals on the closing track, \"Swinging the Chain\"",
         "\"Breakout\" adds a horn section, the most overt jazz-rock detour of the band's original run"
       ]
@@ -1672,7 +1672,7 @@ export const articles = {
         "Kit configuration unchanged from Technical Ecstasy and Sabotage — same 22\" bass drum, toms, and floor tom",
         "\"Air Dance\" and \"Breakout\" push into jazz-rock textures, the most overt departure from riff-driven metal in Ward's Sabbath catalog",
         "Ward sings lead vocals on the closing track, \"Swinging the Chain\"",
-        "His last studio album with the band before departing in 1980, ahead of Heaven and Hell"
+        "His last studio album with the original Ozzy-era lineup"
       ],
       "estimatedValue": "$1,100–1,900 (1978) / $6,500–16,000 (vintage today)"
     },
@@ -1808,7 +1808,7 @@ export const articles = {
       },
       {
         "question": "What was Bill Ward's last studio album with Black Sabbath before he left?",
-        "answer": "*Never Say Die!* (1978) was Bill Ward's last studio album with Black Sabbath's original lineup. He continued to tour behind the record but departed the band in 1980 before recording began on *Heaven and Hell*, and was replaced by Vinnie Appice. Ward would not record another studio album with Black Sabbath until the band's later reunion-era work."
+        "answer": "*Never Say Die!* (1978) was Bill Ward's last studio album with Black Sabbath's original Ozzy Osbourne lineup. He then recorded *Heaven and Hell* (1980) with Ronnie James Dio, left during that tour and was replaced by Vinny Appice, and returned for one more studio album, *Born Again* (1983)."
       },
       {
         "question": "Did Bill Ward sing on Never Say Die!?",
@@ -1816,12 +1816,12 @@ export const articles = {
       },
       {
         "question": "What albums did Black Sabbath record with all original members in the 1970s?",
-        "answer": "Black Sabbath's original lineup of Ozzy Osbourne, Tony Iommi, Geezer Butler, and Bill Ward recorded eight studio albums together in the 1970s: *Black Sabbath* (1970), *Paranoid* (1970), *Master of Reality* (1971), *Vol. 4* (1972), *Sabbath Bloody Sabbath* (1973), *Sabotage* (1975), *Technical Ecstasy* (1976), and *Never Say Die!* (1978). Ward left after the *Never Say Die!* tour, and Vinnie Appice replaced him for 1980's *Heaven and Hell*, the first Sabbath album with vocalist Ronnie James Dio. See the [Bill Ward drummer profile](/drummer/bill-ward) for the complete gear breakdown across all eight albums."
+        "answer": "Black Sabbath's original lineup of Ozzy Osbourne, Tony Iommi, Geezer Butler, and Bill Ward recorded eight studio albums together in the 1970s: *Black Sabbath* (1970), *Paranoid* (1970), *Master of Reality* (1971), *Vol. 4* (1972), *Sabbath Bloody Sabbath* (1973), *Sabotage* (1975), *Technical Ecstasy* (1976), and *Never Say Die!* (1978). Ward also played on 1980's *Heaven and Hell*, the first Sabbath album with vocalist Ronnie James Dio, before Vinny Appice replaced him during its tour. See the [Bill Ward drummer profile](/drummer/bill-ward) for the complete gear breakdown across all eight original-lineup albums."
       }
     ],
     "evolution": {
       "title": "The End of an Era: Same Gear, Final Album",
-      "content": "Bill Ward's gear stayed remarkably consistent through the final stretch of his original run with Black Sabbath — the same Ludwig Standard Maple kit, Supraphonic snare, and Zildjian cymbals carried unchanged from *Sabotage* (1975) through *Technical Ecstasy* (1976) and into *Never Say Die!* (1978). What changed was the material, stretching from the proto-thrash of \"Symptom of the Universe\" to the horn-backed jazz-rock of \"Breakout\" over just three years.\n\nWard's departure in 1980, ahead of *Heaven and Hell*, closed out a run that began with the same jazz-informed vocabulary he brought to the band's 1970 debut. Vinnie Appice's arrival marked Black Sabbath's first drummer change in over a decade — a clean break that makes *Never Say Die!* the definitive endpoint of Ward's classic-era gear evolution.",
+      "content": "Bill Ward's gear stayed remarkably consistent through the final stretch of his original run with Black Sabbath — the same Ludwig Standard Maple kit, Supraphonic snare, and Zildjian cymbals carried unchanged from *Sabotage* (1975) through *Technical Ecstasy* (1976) and into *Never Say Die!* (1978). What changed was the material, stretching from the proto-thrash of \"Symptom of the Universe\" to the horn-backed jazz-rock of \"Breakout\" over just three years.\n\nWard's departure during the 1980 *Heaven and Hell* tour closed out a run that began with the same jazz-informed vocabulary he brought to the band's 1970 debut. Vinny Appice's arrival marked Black Sabbath's first drummer change in over a decade. *Never Say Die!* is the endpoint of Ward's Ozzy-era gear evolution covered here.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -1889,7 +1889,7 @@ export const articles = {
         {
           "@type": "Article",
           "headline": "Bill Ward's Drum Setup on Black Sabbath's 'Never Say Die!' (1978)",
-          "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup before Vinnie Appice took over for Heaven and Hell.",
+          "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
           "author": {
             "@type": "Organization",
             "name": "MetalForge Editorial"

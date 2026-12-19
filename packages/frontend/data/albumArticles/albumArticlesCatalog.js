@@ -879,7 +879,7 @@ export const ALBUM_ARTICLES_META = {
     "year": 1978,
     "genre": "Heavy Metal / Hard Rock / Jazz Rock",
     "title": "Bill Ward's Drum Setup on Black Sabbath's 'Never Say Die!' (1978)",
-    "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup before Vinnie Appice took over for Heaven and Hell.",
+    "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
     "ogImage": "/images/albums/never-say-die-drums.webp",
     "datePublished": "2026-07-02",
     "dateModified": "2026-07-02",

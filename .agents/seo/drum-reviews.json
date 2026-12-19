@@ -59,5 +59,10 @@
     "date": "2026-12-18",
     "slot": "late",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11847"
+  },
+  "sean-reinert": {
+    "date": "2026-12-19",
+    "slot": "early",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11882"
   }
 }

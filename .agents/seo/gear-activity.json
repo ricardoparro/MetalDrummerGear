@@ -173,5 +173,12 @@
     "slot": "late",
     "slug": "stephen-carpenter",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-19",
+    "lane": "drums",
+    "slot": "early",
+    "slug": "sean-reinert",
+    "result": "proposed"
   }
 ]

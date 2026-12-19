@@ -26,7 +26,7 @@ Deftones' Abe Cunningham vs Megadeth's Dirk Verbeuren. Alt-metal atmosphere vs t
 
 ## Playing Style
 
-Abe Cunningham is the heartbeat of Deftones — a founding member since 1988 whose playing prioritizes emotional arc, space, and dynamic texture over technical showmanship. His grooves breathe within the band's shoegaze-influenced atmospheric metal, shifting effortlessly from whisper-quiet shimmer to thundering heaviness. Dirk Verbeuren spent 18 years as the backbone of Swedish melodic death metal band Soilwork before joining Megadeth in 2016, where he brings the technical precision of his MDM roots to classic thrash metal's aggressive demands — all without sacrificing the groove and power that thrash requires at arena scale.
+Abe Cunningham is the heartbeat of Deftones — a founding member since 1988 whose playing prioritizes emotional arc, space, and dynamic texture over technical showmanship. His grooves breathe within the band's shoegaze-influenced atmospheric metal, shifting effortlessly from whisper-quiet shimmer to thundering heaviness. Dirk Verbeuren spent twelve years as the backbone of Swedish melodic death metal band Soilwork before joining Megadeth in 2016, where he brings the technical precision of his MDM roots to classic thrash metal's aggressive demands — all without sacrificing the groove and power that thrash requires at arena scale.
 
 ## Technique
 
@@ -38,7 +38,7 @@ Abe Cunningham plays Tama Starclassic Bubinga drums with Zildjian cymbals (14" A
 
 ## Influence & Legacy
 
-Cunningham has been the defining rhythmic voice of Deftones across nine studio albums and 35+ years — his drumming on "White Pony" (2000, Grammy winner) and "Diamond Eyes" (2010) helped shape alternative metal's atmospheric direction for a generation of drummers. Verbeuren's 18-year tenure with Soilwork established him as one of the most versatile drummers in modern metal, and his seamless transition to Megadeth — a Grammy-winning band (Best Metal Performance, "Dystopia") — proved his adaptability across metal's spectrum.
+Cunningham has been the defining rhythmic voice of Deftones across nine studio albums and 35+ years — his drumming on "White Pony" (2000, Grammy winner) and "Diamond Eyes" (2010) helped shape alternative metal's atmospheric direction for a generation of drummers. Verbeuren's 12-year tenure with Soilwork established him as one of the most versatile drummers in modern metal, and his seamless transition to Megadeth — whose 2017 Grammy for Best Metal Performance went to the Chris Adler-recorded title track "Dystopia", made before Verbeuren joined — proved his adaptability across metal's spectrum.
 
 ## Verdict
 
@@ -56,7 +56,7 @@ A: Both endorse Tama drums. Abe Cunningham plays Tama Starclassic Bubinga with Z
 A: Abe Cunningham co-founded Deftones in Sacramento, California in 1988, left the band briefly in 1990, and has been its drummer continuously since returning in 1993 — over 30 years since his return. His Grammy came with "Elite" (White Pony, 2000, Best Metal Performance).
 
 **Q: What bands did Dirk Verbeuren play in before Megadeth?**
-A: Dirk Verbeuren was the drummer for Swedish melodic death metal band Soilwork for 18 years (1998–2016) and the French metal band Scarve (1995–2008) before joining Megadeth in 2016, where he has recorded "The Sick, the Dying... and the Dead!" (2022).
+A: Dirk Verbeuren was the drummer for Swedish melodic death metal band Soilwork for 12 years (2004–2016) and the French metal band Scarve (1995–2008) before joining Megadeth in 2016, where he has recorded "The Sick, the Dying... and the Dead!" (2022).
 
 ---
 
@@ -67,4 +67,4 @@ A: Dirk Verbeuren was the drummer for Swedish melodic death metal band Soilwork 
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

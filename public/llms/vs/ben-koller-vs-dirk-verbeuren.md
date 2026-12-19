@@ -26,7 +26,7 @@ Converge's Ben Koller vs Megadeth's Dirk Verbeuren. Unpredictable mathcore inten
 
 ## Playing Style
 
-Ben Koller joined Converge in late 1999 and became central to the band's mathcore evolution, driving landmark records including "Jane Doe" (2001) and "The Dusk in Us" (2017) with abrupt tempo shifts and a raw, almost violent physicality. Dirk Verbeuren spent 18 years with Soilwork before joining Megadeth in 2016, bringing European technical precision and blinding double bass speed to modern thrash on "The Sick, the Dying... and the Dead!" (2022).
+Ben Koller joined Converge in late 1999 and became central to the band's mathcore evolution, driving landmark records including "Jane Doe" (2001) and "The Dusk in Us" (2017) with abrupt tempo shifts and a raw, almost violent physicality. Dirk Verbeuren spent twelve years with Soilwork before joining Megadeth in 2016, bringing European technical precision and blinding double bass speed to modern thrash on "The Sick, the Dying... and the Dead!" (2022).
 
 ## Technique
 
@@ -38,7 +38,7 @@ Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass
 
 ## Influence & Legacy
 
-Koller is widely regarded as one of the most respected drummers in extreme and hardcore music, and Converge's "Jane Doe" reshaped how hardcore and metal drummers approach unpredictability and dynamics. Verbeuren brought a new level of technical sophistication to Megadeth after 2016, delivering the band's Grammy-nominated "The Sick, the Dying... and the Dead!" following nearly two decades defining Soilwork's melodic death metal sound.
+Koller is widely regarded as one of the most respected drummers in extreme and hardcore music, and Converge's "Jane Doe" reshaped how hardcore and metal drummers approach unpredictability and dynamics. Verbeuren brought a new level of technical sophistication to Megadeth after 2016, delivering the band's Grammy-nominated "The Sick, the Dying... and the Dead!" following twelve years defining Soilwork's melodic death metal sound.
 
 ## Verdict
 
@@ -67,4 +67,4 @@ A: Ben Koller uses Zildjian K Custom & A Custom Series (14" K Custom Thin Hi-Hat
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

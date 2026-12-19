@@ -707,3 +707,27 @@ console.log(JSON.stringify({subtype:'success',is_error:false,result:JSON.stringi
     assert.doesNotMatch(result, /SECRET-SPEECH|fixture|Test Drive/);
   }
 });
+test('invalid model evidence reports only the gate and does not cause a provider outage or prevent another candidate', async () => {
+  const packet = packExport('guitar', artist.slug, id, exported);
+  const mismatch = { ...facts, items: [{ ...facts.items[0], model: 'Invented Model' }] };
+  const result = await captionReport('guitar', packet, {
+    lookup: async () => meta,
+    ask: (_, input) => (input.categories ? { checks: [] } : mismatch),
+  });
+  assert.equal(result.hold, 'item or timestamp');
+  assert.equal(result.status, 'held');
+  assert.doesNotMatch(JSON.stringify(result), /Invented|SECRET-SPEECH/);
+  const db = { ...empty(), rows: [{ ...row }, { ...row, id: 'pdJhTsVfFH0' }] };
+  const next = await research(db, { ...researchOpts, inspectOne: r => (r.id === id ? run(mismatch) : run()) });
+  assert.equal(db.rows[0].status, 'uncertain');
+  assert.equal(next.row.id, 'pdJhTsVfFH0');
+  await assert.rejects(
+    captionReport('guitar', packet, {
+      lookup: async () => meta,
+      ask: () => {
+        throw Error('outage');
+      },
+    }),
+    /Analyst failed/
+  );
+});

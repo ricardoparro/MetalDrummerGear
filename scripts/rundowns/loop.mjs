@@ -12,7 +12,7 @@ import {
   videoId,
   whisper,
 } from './sources.mjs';
-import { analyze, claude, seenSource } from './review.mjs';
+import { analyze, claude, seenSource, EvidenceHold } from './review.mjs';
 import { unpackExport } from './brave.mjs';
 import { publisherEpisodes } from './feeds.mjs';
 
@@ -234,7 +234,12 @@ export async function research(
     let review;
     try {
       review = await inspectOne(row, { lane, artist, entries, today, config, conflicts: target.conflicts });
-    } catch {
+    } catch (error) {
+      if (error instanceof EvidenceHold) {
+        row.status = 'uncertain';
+        console.log('Rundown held for', row.id, 'at', error.gate);
+        continue;
+      }
       row.status = 'unavailable';
       // Do not fan out on provider failures, missing authority or malformed output.
       break;

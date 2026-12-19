@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Spaun"
 profile_url: "https://metalforge.io/drummer/sean-reinert"
 source: "https://metalforge.io"
-last_updated: "2026-12-17"
+last_updated: "2026-12-19"
 ---
 
 # Sean Reinert — Drum Kit & Gear Setup
@@ -23,15 +23,15 @@ Sean Reinert's drum kit and gear setup. Sean Reinert is a professional metal dru
 | Genre | Progressive Death Metal / Technical Death Metal |
 | Country | USA |
 | Primary brand | Spaun |
-| Drum kit | Spaun (his kit as of 2006, owned about seven years; later kits not documented) |
+| Drum kit | Spaun (six-piece Cynic kit as he described it in January 2007: 20x18 bass drum, 8x7, 10x9, 12x11 and 14x13 toms; owned about seven years as of 2006; later kits not documented) |
 
 ## Kit Overview
 
 Sean Reinert played Sabian cymbals from 2006, the year Cynic reunited. In a Sick Drummer Magazine feature posted in September 2006 he announced the deal himself: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals." The same feature gives the Sean Reinert cymbal setup for Cynic in 2006, piece by piece, as he listed it: 13" Manhattan Jazz Hats (HHX), 12" V-FX Mini Hats (Signature), 18" Evolution Crash (HHX), 20" Duo Ride (Hand Hammered), 16" Legacy Crash (HHX), 10" Paragon Splash (Signature), 21" Dry Ride (HHX), 14" Encore Hi-Hats (Signature), 19" Plosion Crash (HHX), 18" Legacy Crash (HHX) and 20" Thin Chinese (Hand Hammered) — eleven pieces, including three pairs of hi-hats and two rides. He listed a separate, smaller seven-piece Sabian set-up for his other band Aeon Spoke, all of it HHX.
 
-The Sean Reinert drum kit documented for that period is a Spaun. In the 2006 interview he said: "I really love my Spaun drum kit. I've had it for 7 years now", adding that it had never let him down in the studio. He did not give its sizes or finish, and the kits he played after 2006 are not documented here. Sabian's artist page for Reinert, as archived in July 2019, still listed him as a drumset artist and noted that Cynic's Traced in Air (2008) "profiles some of the great sounds SABIAN has to offer"; it does not say which cymbals are on the album. On that page he named his favorite Sabian cymbals as a tie between his 20" Jack DeJohnette Encore ride and his 21" Ed Thigpen Crystal Ride.
+The Sean Reinert drum kit documented for that period is a Spaun. In the 2006 interview he said: "I really love my Spaun drum kit. I've had it for 7 years now", adding that it had never let him down in the studio. He gave the sizes four months later. In a January 2007 interview with The Metal Circus, Reinert said that with Cynic he played a six-piece Spaun: a 20x18 bass drum with a Tama Iron Cobra double pedal, a 14x6.5 snare, and 8x7, 10x9, 12x11 and 14x13 toms, set 12-10-8-14 from left to right because he thought of the kit as a left kit and a right kit. He named Sabian and Spaun as his sponsors and did not say who made the snare. That is a set-up he described before Cynic's planned summer 2007 European shows, not a record of what is on any album, and the kits he played after 2007 are not documented here. Sabian's artist page for Reinert, as archived in July 2019, still listed him as a drumset artist and noted that Cynic's Traced in Air (2008) "profiles some of the great sounds SABIAN has to offer"; it does not say which cymbals are on the album. On that page he named his favorite Sabian cymbals as a tie between his 20" Jack DeJohnette Encore ride and his 21" Ed Thigpen Crystal Ride.
 
-The drums and cymbals Reinert used on Death's Human (1991) and Cynic's Focus (1993) are not documented here, and neither are his pedals, sticks or drumheads from any era. Human was recorded at Morrisound with producer Scott Burns when Reinert was 20, and it brought jazz vocabulary and polyrhythmic complexity into death metal drumming; Focus followed with Cynic, the band he co-founded with Paul Masvidal. Sean Reinert died on January 24, 2020, at age 48.
+The drums and cymbals Reinert used on Death's Human (1991) and Cynic's Focus (1993) are not documented here, and neither are his sticks or drumheads from any era; the only pedal documented is the Tama Iron Cobra he named in 2007. Human was recorded at Morrisound with producer Scott Burns when Reinert was 20, and it brought jazz vocabulary and polyrhythmic complexity into death metal drumming; Focus followed with Cynic, the band he co-founded with Paul Masvidal. Sean Reinert died on January 24, 2020, at age 48.
 
 ## Biography
 
@@ -89,7 +89,7 @@ Sean Reinert's drumming style fused jazz-informed technique with death metal pow
 
 ## Gear
 
-- **Drums:** Spaun (his kit as of 2006, owned about seven years; later kits not documented)
+- **Drums:** Spaun (six-piece Cynic kit as he described it in January 2007: 20x18 bass drum, 8x7, 10x9, 12x11 and 14x13 toms; owned about seven years as of 2006; later kits not documented)
 - **Cymbals:** Sabian (endorsed from 2006; HHX, Signature and Hand Hammered models per his 2006 set-up list)
 
 ## Endorsements
@@ -204,4 +204,4 @@ Dated brand-endorsement timeline: [Sean Reinert's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

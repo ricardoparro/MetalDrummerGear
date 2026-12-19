@@ -46,5 +46,10 @@
     "date": "2026-12-18",
     "slot": "late",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11848"
+  },
+  "mark-morton": {
+    "date": "2026-12-19",
+    "slot": "early",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11883"
   }
 }

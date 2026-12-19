@@ -9628,7 +9628,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2007–2014',
         startYear: 2007,
         endYear: 2014,
-        description: 'Ågren\'s playing reached its most widely celebrated form during this era. His work during this period attracted broader international media coverage, with features in Modern Drummer, Rhythm, and Drumhead highlighting his unique technical and musical approach. In 2012 he joined Devin Townsend Project, recording "Epicloud," and continued with the band through "Z²" (2014) — around the same time he signed with Sonor, settling into the SQ2 custom-order beech configuration that has defined his kit ever since.',
+        description: 'Ågren\'s playing reached its most widely celebrated form during this era. His work during this period attracted broader international media coverage, with features in Modern Drummer, Rhythm, and Drumhead highlighting his unique technical and musical approach. In August 2012 Devin Townsend announced him as the drummer for "Casualties of Cool" (released 2014) — around the same time he signed with Sonor, settling into the SQ2 custom-order beech configuration that has defined his kit ever since.',
         albums: ['Mats/Morgan Band: In Rosenberg Ville (2007)', 'Mats/Morgan Band: Naked (2013)', 'Various collaborative projects'],
         tours: ['European festival headlining dates', 'US and Japan avant-garde tours'],
         image: null,
@@ -9637,7 +9637,7 @@ export const DRUMMER_EVOLUTION = {
           drums: {
             item: 'Sonor SQ2 Beech',
             details: 'Beech shells: 22" kick, 8"/10"/12"/14"/16" toms',
-            notes: 'Signed with Sonor in 2012, settling into the SQ2 custom-order beech configuration around the time Devin Townsend recruited him for the Devin Townsend Project\'s "Epicloud" (2012); the kit used during 2007–2011 is not publicly documented.',
+            notes: 'Signed with Sonor in 2012, settling into the SQ2 custom-order beech configuration around the time Devin Townsend announced him as the drummer for "Casualties of Cool" (August 2012); the kit used during 2007–2011 is not publicly documented.',
             change: CHANGE_TYPES.NEW,
           },
           snare: {
@@ -9681,7 +9681,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Signed with Sonor in 2012, settling into the SQ2 custom-order beech configuration',
           'International features in Modern Drummer, Rhythm, and Drumhead',
-          'Joined Devin Townsend Project in 2012, recording "Epicloud" and later "Z²" (2014)',
+          'Recorded "Casualties of Cool" with Devin Townsend (announced 2012, released 2014); additional percussion on "Z²" (2014)',
           'Large Paiste Signature ride adopted for its complex overtone response',
           'In Rosenberg Ville (2007) — career high-water mark for Mats/Morgan Band',
           'Drum/snare brand used during 2007–2011, before the 2012 Sonor signing, is not publicly documented',
@@ -9699,7 +9699,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2015–Present',
         startYear: 2015,
         endYear: 2026,
-        description: 'Ågren\'s most recent era consolidates everything that came before — a mature setup centered on his Sonor SQ2 kit (signed in 2012) and a continued Paiste cymbal arrangement dating back to 1988. He closed out his Devin Townsend Project tenure with "Transcendence" (2016), bringing that four-year run (2012–2016) to an end. He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band while taking on an increasing range of special collaborative projects.',
+        description: 'Ågren\'s most recent era consolidates everything that came before — a mature setup centered on his Sonor SQ2 kit (signed in 2012) and a continued Paiste cymbal arrangement dating back to 1988. He is credited with drums on several tracks of Devin Townsend\'s "Empath" (2019). He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band while taking on an increasing range of special collaborative projects.',
         albums: ['Mats/Morgan Band: Mats/Morgan (2015)', 'Recent collaborative and solo projects'],
         tours: ['Continued European and international touring', 'Avant-garde festival appearances'],
         image: null,
@@ -9750,7 +9750,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Closed out Devin Townsend Project tenure with "Transcendence" (2016), a four-year run (2012–2016)',
+          'Credited with drums on several tracks of Devin Townsend\'s "Empath" (2019)',
           'Multi-implement approach — sticks, brushes, mallets across a single performance',
           'Two-snare configuration for maximum tonal contrast',
           'Moved to Sonor\'s SQ2 custom-order beech kit',
@@ -9775,7 +9775,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drum kit does Morgan Ågren use?',
-        a: 'Morgan Ågren plays a Sonor SQ2 Beech kit — beech shells with a 22" kick and 8", 10", 12", 14", and 16" toms. He has used Sonor since signing with the brand in 2012, around the time he joined Devin Townsend Project; the drum brand he used earlier in his career is not publicly documented.',
+        a: 'Morgan Ågren plays a Sonor SQ2 Beech kit — beech shells with a 22" kick and 8", 10", 12", 14", and 16" toms. He has used Sonor since signing with the brand in 2012, around the time he began recording with Devin Townsend; the drum brand he used earlier in his career is not publicly documented.',
       },
       {
         q: 'What cymbals does Morgan Ågren use?',

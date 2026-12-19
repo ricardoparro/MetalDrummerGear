@@ -101,7 +101,7 @@ A: Morgan Ågren is impossible to categorize within a single genre. His playing 
 **Tours:** European festival headlining dates, US and Japan avant-garde tours
 
 **Q: What changed in Morgan Ågren's setup during 2007–2014?**
-A: Ågren's playing reached its most widely celebrated form during this era, with international features in Modern Drummer, Rhythm, and Drumhead. In 2012 he signed with Sonor, settling into the SQ2 custom-order beech configuration, around the same time Devin Townsend recruited him for the Devin Townsend Project's "Epicloud" (2012); he continued with the band through "Z²" (2014). His cymbal setup during this era also expanded with a large Paiste Signature ride prized for its complex, near-liquid overtone response. The kit used during 2007–2011, before the Sonor signing, is not publicly documented.
+A: Ågren's playing reached its most widely celebrated form during this era, with international features in Modern Drummer, Rhythm, and Drumhead. In 2012 he signed with Sonor, settling into the SQ2 custom-order beech configuration, around the same time Devin Townsend announced him as the drummer for "Casualties of Cool" (announced August 2012, released 2014). His cymbal setup during this era also expanded with a large Paiste Signature ride prized for its complex, near-liquid overtone response. The kit used during 2007–2011, before the Sonor signing, is not publicly documented.
 
 - **Drums:** Sonor SQ2 Beech — beech shells: 22" kick, 8"/10"/12"/14"/16" toms *(signed with Sonor in 2012, settling into the SQ2 custom-order beech configuration; the kit used during 2007–2011 is not publicly documented)*
 - **Snare:** Sonor SQ2 Beech 14"×5" (sensitized) *(adopted with the 2012 Sonor signing — shallower, more sensitive snare for extreme ghost note and dynamic range work; the snare used during 2007–2011 is not publicly documented)*
@@ -114,7 +114,7 @@ A: Ågren's playing reached its most widely celebrated form during this era, wit
 **Key developments:**
 - Signed with Sonor in 2012, settling into the SQ2 custom-order beech configuration
 - International features in Modern Drummer, Rhythm, and Drumhead
-- Joined Devin Townsend Project in 2012, recording "Epicloud" and later "Z²" (2014)
+- Recorded "Casualties of Cool" with Devin Townsend (announced 2012, released 2014); additional percussion on "Z²" (2014)
 - Large Paiste Signature ride adopted for its complex overtone response
 - In Rosenberg Ville (2007) — career high-water mark for Mats/Morgan Band
 - Drum/snare/pedal brand used during 2007–2011, before the 2012 Sonor signing, is not publicly documented
@@ -128,7 +128,7 @@ A: Ågren's playing reached its most widely celebrated form during this era, wit
 **Tours:** Continued European and international touring, avant-garde festival appearances
 
 **Q: What drum setup does Morgan Ågren use now?**
-A: In the modern era, Morgan Ågren plays a kit centered on his Sonor SQ2 Beech kit, his setup since 2012. His acoustic configuration spans an extensive tom arrangement (8", 10", 12", 14", 16") with an expanded multi-series Paiste cymbal palette (Signature and 2002 Series pieces across the kit). He uses multiple implements — Vic Firth 5A sticks, wire brushes, and mallets — across a single performance to maximize tonal range. A two-snare configuration (primary shallow Sonor SQ2 beech plus piccolo for accents) and a Sonor Giant Step double pedal complete one of drumming's most sophisticated performing rigs. This era also saw him close out his Devin Townsend Project tenure with "Transcendence" (2016), bringing that four-year run (2012–2016) to an end.
+A: In the modern era, Morgan Ågren plays a kit centered on his Sonor SQ2 Beech kit, his setup since 2012. His acoustic configuration spans an extensive tom arrangement (8", 10", 12", 14", 16") with an expanded multi-series Paiste cymbal palette (Signature and 2002 Series pieces across the kit). He uses multiple implements — Vic Firth 5A sticks, wire brushes, and mallets — across a single performance to maximize tonal range. A two-snare configuration (primary shallow Sonor SQ2 beech plus piccolo for accents) and a Sonor Giant Step double pedal complete one of drumming's most sophisticated performing rigs. In this era he is also credited with drums on several tracks of Devin Townsend's "Empath" (2019).
 
 - **Drums:** Sonor SQ2 Beech — beech shells, customized hardware: 22" kick, 8"/10"/12"/14"/16" toms *(upgrade — moved to Sonor's SQ2 custom-order line, continuing the Sonor relationship established with his 2012 signing, with a modern, fully customizable shell platform)*
 - **Snare:** Sonor SQ2 Beech 14"×5" + secondary piccolo *(new — two-snare configuration for maximum tonal contrast across diverse arrangements)*
@@ -139,7 +139,7 @@ A: In the modern era, Morgan Ågren plays a kit centered on his Sonor SQ2 Beech 
 - **Estimated kit cost (original):** ~$25,000
 
 **Key developments:**
-- Closed out Devin Townsend Project tenure with "Transcendence" (2016), a four-year run (2012–2016)
+- Credited with drums on several tracks of Devin Townsend's "Empath" (2019)
 - Moved to Sonor SQ2 Beech custom-order line in 2012
 - Multi-implement approach — sticks, brushes, mallets across a single performance
 - Two-snare configuration for maximum tonal contrast
@@ -174,10 +174,10 @@ A: In the modern era, Morgan Ågren plays a kit centered on his Sonor SQ2 Beech 
 ## FAQ
 
 **Q: Who is Morgan Ågren?**
-A: Morgan Ågren (born 1967 in Umeå, Sweden) is one of the world's most technically advanced and musically inventive drummers. He is best known as the founding drummer of the Mats/Morgan Band, which he formed with keyboardist Mats Öberg in 1981 at age 14 — a group that has produced some of the most original music at the intersection of jazz, progressive rock, metal, and avant-garde. He was hand-picked by Frank Zappa to sit in with his band for one Stockholm concert in 1988, who reportedly called him one of the greatest drummers he had ever heard. He later joined Kaipa (2002–2005) and Devin Townsend Project (2012–2016).
+A: Morgan Ågren (born 1967 in Umeå, Sweden) is one of the world's most technically advanced and musically inventive drummers. He is best known as the founding drummer of the Mats/Morgan Band, which he formed with keyboardist Mats Öberg in 1981 at age 14 — a group that has produced some of the most original music at the intersection of jazz, progressive rock, metal, and avant-garde. He was hand-picked by Frank Zappa to sit in with his band for one Stockholm concert in 1988, who reportedly called him one of the greatest drummers he had ever heard. He later joined Kaipa (2002–2005) and recorded with Devin Townsend on "Casualties of Cool" (2014) and "Empath" (2019).
 
 **Q: What drum kit does Morgan Ågren use?**
-A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — beech shells configured with a 22" kick and 8", 10", 12", 14", and 16" toms. He has used Sonor since signing with the brand in 2012, around the time he joined Devin Townsend Project; the drum brand he used earlier in his career is not publicly documented.
+A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — beech shells configured with a 22" kick and 8", 10", 12", 14", and 16" toms. He has used Sonor since signing with the brand in 2012, around the time he began recording with Devin Townsend; the drum brand he used earlier in his career is not publicly documented.
 
 **Q: What cymbals does Morgan Ågren use?**
 A: Ågren plays a multi-series Paiste cymbal arrangement in the modern era, combining Signature and 2002 Series pieces — including 14" Signature Heavy Hi-Hats, 18"/20" Signature Fast Crashes, a 22" Signature Dry Heavy Ride, and an 18" 2002 China. He has played Paiste continuously since the start of his career in the early 1980s, with Signature pieces added alongside the original 2002 Series from the late 1990s onward.

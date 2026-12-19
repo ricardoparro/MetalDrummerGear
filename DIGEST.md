@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-18 20:48 UTC · Window: last 12h*
+*Generated 2026-12-19 08:11 UTC · Window: last 12h*
 
 ---
 
@@ -9,17 +9,17 @@
 Homepage responding · 9/9 jobs OK
 Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 regressions vs 2026-12-01 · 3 lower scores vs the last scheduled check
 
-Check pending pull requests before the next release.
+Approved gear changes are waiting for implementation.
 
 | Area | Current status |
 |---|---|
-| Live catalog | 72 drummers · 12 guitarists |
-| Audience · last 7 days | 996 users · 357 Google clicks |
-| Guitar target · 30 by Jan 11, 2027 | 18 more in 24 days · 5.3/week needed |
-| Gear reviews | No open review proposals |
+| Live catalog | 72 drummers · 13 guitarists |
+| Audience · last 7 days | 976 users · 340 Google clicks |
+| Guitar target · 30 by Jan 11, 2027 | 17 more in 23 days · 5.2/week needed |
+| Gear reviews | Guitar [#11883](https://github.com/ricardoparro/MetalDrummerGear/issues/11883) approved · Drums [#11882](https://github.com/ricardoparro/MetalDrummerGear/issues/11882) approved |
 | Content research | Gear checks · 7 days · Drums 13 · Guitar 12 · 25 proposed · 0 skipped |
-| Development | 13 merged in 12h · 5 open PRs · 5 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches |
-| Dreaming · 7 days | 4 mornings · 5 ideas · 5 tested<br>3 trials started · 0 kept · 0 retired<br>3 active · 1 awaiting approval · next review 2026-12-22 |
+| Development | 18 merged in 12h · 5 open PRs · 5 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches |
+| Dreaming · 7 days | 5 mornings · 7 ideas · 7 tested<br>3 trials started · 0 kept · 0 retired<br>3 active · 2 awaiting approval · next review 2026-12-22 |
 | Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
 
@@ -27,15 +27,15 @@ Check pending pull requests before the next release.
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-18 20:42 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50347413814) | ok | 2026-12-18 17:17 | GitHub |
-| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50367490334) | ok | 2026-12-18 19:12 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50366723667) | ok | 2026-12-18 19:09 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50357011876) | ok | 2026-12-18 18:12 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50328459267) | ok | 2026-12-18 15:41 | — |
+| PR merger | ok | 2026-12-19 07:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50458831377) | ok | 2026-12-19 07:25 | GitHub |
+| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50435659128) | ok | 2026-12-19 03:11 | GitHub |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50457490743) | ok | 2026-12-19 07:08 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50452666088) | ok | 2026-12-19 06:13 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50438659810) | ok | 2026-12-19 03:41 | — |
 | [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50369625818) | ok | 2026-12-18 19:17 | — |
-| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50237096497) | ok | 2026-12-18 06:05 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50367562082) | ok | 2026-12-18 19:06 | — |
+| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50452233569) | ok | 2026-12-19 06:04 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50458307704) | ok | 2026-12-19 07:10 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -46,38 +46,38 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 | Metric | Value |
 | --- | --- |
 | Open `ai-fix` issues | **25** |
-| Open `seo-proposal` issues | 31 |
+| Open `seo-proposal` issues | 24 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
 | Open PRs | 5 |
-| PRs merged in window | **13** |
-| Issues closed in window | 13 |
-| Commits to `main` in window | 22 |
+| PRs merged in window | **18** |
+| Issues closed in window | 18 |
+| Commits to `main` in window | 26 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **996** |
-| Sessions | 1,109 |
-| Page views | 1,586 |
-| Engagement rate | 40.67% |
-| GSC impressions | 24,051 |
-| GSC clicks | 357 |
-| GSC CTR | 1.48% |
+| Active users | **976** |
+| Sessions | 1,075 |
+| Page views | 1,484 |
+| Engagement rate | 38.51% |
+| GSC impressions | 22,554 |
+| GSC clicks | 340 |
+| GSC CTR | 1.51% |
 | GSC avg position | 8.0 |
 
 ## Instrument performance
-2026-12-09 – 2026-12-15 vs previous seven days. Selected paths only. — means unavailable.
+2026-12-10 – 2026-12-16 vs previous seven days. Selected paths only. — means unavailable.
 
 | Section | Views | Prior views | Users | Clicks | Prior clicks | Impressions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Homepage | 76 | 55 | 51 | 0 | 1 | 18 |
-| Drum directory | 45 | 31 | 11 | 0 | 0 | 2 |
-| Drummer profiles | 192 | 176 | 133 | 84 | 96 | 6330 |
-| Guitar | 40 | 0 | 9 | 2 | 0 | 76 |
+| Homepage | 87 | 51 | 56 | 0 | 1 | 18 |
+| Drum directory | 60 | 24 | 18 | 0 | 0 | 5 |
+| Drummer profiles | 201 | 171 | 131 | 83 | 98 | 5845 |
+| Guitar | 49 | 0 | 12 | 2 | 0 | 99 |
 
-Homepage selections • drums 7 • guitar 8
+Homepage selections • drums 8 • guitar 10
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -85,10 +85,10 @@ Homepage selections • drums 7 • guitar 8
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~6,797 |
-| Est. ad revenue / mo | **~€20.39** |
-| Progress to €1000/mo | 2.0% |
-| Pageviews/mo needed for €1000 | ~333,333 (49× current) |
+| Est. pageviews / mo | ~6,360 |
+| Est. ad revenue / mo | **~€19.08** |
+| Progress to €1000/mo | 1.9% |
+| Pageviews/mo needed for €1000 | ~333,333 (52× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -123,58 +123,67 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Lars Ulrich — 63º aniversário | 8d | _awaiting scanner run_ |
-| Sean Reinert — 7 anos | 37d | _awaiting scanner run_ |
-| Dave Lombardo — 62º aniversário | 60d | _awaiting scanner run_ |
+| Lars Ulrich — 63º aniversário | 7d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 36d | _awaiting scanner run_ |
+| Dave Lombardo — 62º aniversário | 59d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Verify YouTube Videos | 19 | 12 | 4 |
-| Verify Data Modules | 18 | 11 | 4 |
-| Check Sitemap Drift | 18 | 11 | 4 |
-| Check llms freshness | 18 | 11 | 4 |
-| Perf Budget Gate | 18 | 11 | 4 |
-| Check Vercel Bot Rewrites | 4 | 2 | 2 |
-| Verify API Modules | 3 | 2 | 1 |
+| Check llms freshness | 19 | 13 | 2 |
+| Verify YouTube Videos | 17 | 12 | 2 |
+| Perf Budget Gate | 17 | 12 | 2 |
+| Check Sitemap Drift | 16 | 11 | 2 |
+| Verify Data Modules | 16 | 11 | 2 |
+| Check Vercel Bot Rewrites | 5 | 3 | 1 |
+| Verify API Modules | 2 | 1 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Search traffic alerts | 1 | 1 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| SEO Agent | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Health Check | 1 | 1 | 0 |
+| CEO Agent | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
-- 2026-12-17 00:20 — Promoted #11764, #11757; parked #11765 (backlog 0 → 2)
-- 2026-12-17 06:20 — Promoted #11770, #11775, #11774, #11771, #11765 (backlog 0 → 5)
-- 2026-12-17 12:20 — Deep run: promoted #11784, #11783, #11777, #11776 (backlog 0 → 4)
-- 2026-12-17 18:10 — Promoted #11793, #11792, #11786; parked #11785 (backlog 0 → 3)
 - 2026-12-18 00:20 — Promoted the wrong-video sweep #11796–#11803 and #11785 (backlog 0 → 9)
 - 2026-12-18 06:20 — Promoted #11805, #11817, #11818, #11806, #11807 (backlog 0 → 5)
+- 2026-12-18 12:25 — Deep run: promoted #11831, #11830, #11819–#11823; parked #11824 (backlog 0 → 7)
+- 2026-12-18 18:15 — Promoted #11824, #11848, #11847 and the guide song/album sweep #11832–#11839 (backlog 0 → 11)
+- 2026-12-19 00:25 — Promoted the second guide song/credit sweep #11853–#11860 (backlog 0 → 8)
+- 2026-12-19 06:25 — Promoted #11868 Mustaine, #11883, #11882 and the Ågren follow-ups #11869–#11873 (backlog 0 → 8)
 
-## 📦 Shipped to main (13)
+## 📦 Shipped to main (18)
 
-- #11849 fix: #11832 SEO: Frost sound-like guide — "K.I.N.G." and "The Pentagram Burns" are Now, Diabolical (2006) tracks, listed under Volcano and Nemesis Divina
-- #11867 fix: #11847 [Drum review/paul-mazurkiewicz] Date ddrum drums and Czarcie Kopyto pedals to 2017 from his own interview
-- #11866 fix: #11848 [Rig review/stephen-carpenter] Add 1997 Around the Fur studio rig: ADA MP-1 preamp into Marshall 9200 power amp
-- #11865 fix: #11836 SEO: Matt Greiner sound-like guide — three August Burns Red songs under the wrong album and one title not found on four track lists
-- #11864 fix: #11837 SEO: Art Cruz sound-like guide — Memento Mori (2020) and Nevermore (2022) are swapped between Lamb of God albums, FAQ repeats it
-- #11863 fix: #11839 SEO: eight sound-like guides with one key song on the wrong album each (Koller, Kollias, Raatikainen, Lopez, Halpern, Casagrande, Bent, Grossmann)
-- #11846 fix: #11831 [Rig review/marten-hagstrom] Immutable chain: EVH preamp into Mesa Roadster power amp and EVH cabs
-- #11845 fix: #11830 [Drum review/kevin-talley] Add 2013 Suffocation live kit: ddrum Reflux, Zildjian, Axis A, Ahead 5B
-- #11844 fix: #11823 SEO: Dailor, Haake, Mangini and Garstka kit articles — four embeds labeled as a playthrough, lesson or record attempt that play something else
-- #11843 fix: #11821 SEO: Igor Cavalera articles — Ratamahatta video labeled Refuse/Resist and Slave New World, and three official videos called live
-- #11842 fix: #11822 SEO: Tool, Pantera, Iron Maiden and Deftones album articles — six video embeds labeled as a different song or as live/drum-cam footage
-- #11841 fix: #11819 SEO: "Tooth and Claw" is credited to Navene Koperweis on Weightless (2011) — it is a Joy of Motion (2014) track with Matt Garstka on drums; four more Animals as Leaders song-album errors in the two guides
-- #11840 fix: #11820 SEO: Lars Ulrich articles — six video embeds and one lick play a different song or a lyric video than labeled (One shown as Sad But True, fan lyric video shown as Seattle 1989 live)
+- #11887 fix: #11871 SEO: Morgan Ågren drum-setup article — "Devin Townsend Project drummer 2012–2016" and a three-album discography block he did not record; Conundrum is a 2013 film
+- #11886 fix: #11868 [Guitar/dave-mustaine] Gibson Dave Mustaine Flying V EXP profile — new guitar catalog entry
+- #11885 fix: #11869 SEO: Morgan Ågren drummerComparisons.js — Aquiles Priester pair says he "joined Devin Townsend Project for Epicloud, Z² and Transcendence"; sibling Mangini pair already has Casualties of Cool and Empath
+- #11881 fix: #11858 SEO: Dirk Verbeuren sound-like guide — "Fake News" is not on the 2022 Megadeth album and The Final Kill row credits him with parts on a Gar Samuelson record; mirror still lists a Dystopia song
+- #11880 fix: #11860 SEO: Jon Dette sound-like guide — all four key songs are other drummers' recordings; use Live at the Fillmore (1995), the Testament record he plays on
+- #11879 fix: #11859 SEO: Jason Bittner and Tim Yeung sound-like guides — The Wings of War and Conquering the Throne have no title track; point each row at a real song
+- #11878 fix: #11857 SEO: Derek Roddy sound-like guide — "Sons of Darkness" is an I, Monarch (2005) track; "Slaves and Masters" is Monstrosity with Lee Harrison on an album title that does not exist
+- #11877 fix: #11854 SEO: Morgan Ågren sound-like guide — "Devin Townsend Project drummer 2012–2016" and three key songs rest on albums Ryan Van Poederooyen recorded; Conundrum is a 2013 film
+- #11876 fix: #11853 SEO: Ryan Van Poederooyen sound-like guide — all five key songs are on the wrong album or were drummed by someone else (Kingdom, Truth, Deconstruction, Ghost, Genesis)
+- #11875 fix: #11856 SEO: Morgan Ågren drummerEvolution.js — "joined Devin Townsend Project in 2012 … four-year run" is not on the album credits; the 2012 link is Casualties of Cool
+- #11874 fix: #11855 SEO: Morgan Ågren extendedBios.js — remove the Devin Townsend Project 2012–2016 membership, albums and tours; his Townsend records are Casualties of Cool and Empath
+- #11862 fix: #11838 SEO: Gene Hoglan and Mikkey Dee sound-like guides — four key songs come from albums recorded by other drummers (S.Y.L., The Preacher, Just 'Cos You Got the Power, Rock 'n' Roll)
+- #11861 fix: #11833 SEO: Flo Mounier sound-like guide — "Who Was Called?" is not on None So Vile (the guide calls it the closing track); one Once Was Not song dated 1996
+- #11852 fix: #11835 SEO: Aquiles Priester sound-like guide — Spread Your Fire and Heroes of Sand are on each other's Angra albums; Morning Star is a Temple of Shadows track
+- #11851 fix: #11824 SEO: root profile videos for Inferno, Garstka, Erlandsson and Christy carry a wrong song, format or year; allowlist four correct labels so the title audit reads clean
+- _+3 more_
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 529h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1088h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3397h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3493h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3671h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 541h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1099h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3409h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3505h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3682h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

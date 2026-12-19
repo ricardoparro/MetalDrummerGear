@@ -1,7 +1,7 @@
 # Dirk Verbeuren Drum Kit Gear History — Megadeth
 
 **Drummer:** Dirk Verbeuren  
-**Bands:** Megadeth (2016–present) / Soilwork (1998–2016) / Scarve (1995–2008)  
+**Bands:** Megadeth (2016–present) / Soilwork (2004–2016) / Scarve (1995–2008)  
 **Active:** 1995–present  
 **URL:** https://metalforge.io/drummers/dirk-verbeuren/gear-history
 
@@ -11,9 +11,9 @@
 
 ## Gear Timeline
 
-### Soilwork Era (1998–2016)
+### Soilwork Era (2004–2016)
 
-- **Notable:** Verbeuren spent 18 years as Soilwork's drummer, recording albums including "A Predator's Portrait" (2001), "Natural Born Chaos" (2002), and "Stabbing the Drama" (2005), establishing himself as one of melodic death metal's premier technical drummers before joining Megadeth.
+- **Notable:** Verbeuren spent twelve years (2004–2016) as Soilwork's drummer, recording albums including "Stabbing the Drama" (2005), "The Living Infinite" (2013), and "The Ride Majestic" (2015), establishing himself as one of melodic death metal's premier technical drummers before joining Megadeth.
 
 ### Dystopia Era (2016)
 
@@ -50,7 +50,7 @@
 - **2017:** "Dystopia" wins Best Metal Performance at the 59th Grammy Awards
 - **2022:** First full studio album written with Megadeth, "The Sick, the Dying... and the Dead!" — debuts his Tama S.L.P. Dynamic Bronze signature snare and expands to a dual-line Meinl Byzance Brilliant/Classics Custom Dark cymbal setup
 - **Current:** Tama Starclassic Maple with Tama S.L.P. Dynamic Bronze snare, Meinl Byzance cymbals, Tama O-DVM2 signature sticks, and Tama Speed Cobra pedals
-- **Career constant:** Precision, high-speed double-bass technique carried over from his 18-year Soilwork tenure
+- **Career constant:** Precision, high-speed double-bass technique carried over from his twelve-year Soilwork tenure (2004–2016)
 
 ---
 
@@ -66,10 +66,10 @@ A: No — Chris Adler recorded all the drum tracks on "Dystopia" at Dave Mustain
 A: Dirk Verbeuren's current verified kit is a Tama Starclassic Maple setup with his Tama S.L.P. Dynamic Bronze 14"x5.5" signature snare, Meinl Byzance Brilliant Heavy Hammered/Classics Custom Dark cymbals, a Tama Speed Cobra 910 double pedal, and his signature Tama O-DVM2 sticks.
 
 **Q: Did Dirk Verbeuren win a Grammy?**  
-A: Megadeth's "Dystopia" won the Grammy Award for Best Metal Performance at the 59th Grammy Awards in 2017. Verbeuren joined Megadeth that year and toured extensively behind the album, though Chris Adler recorded the studio drum tracks.
+A: No — Megadeth's "Dystopia" won the Grammy Award for Best Metal Performance at the 59th Grammy Awards in 2017, but Chris Adler recorded its drum tracks. Verbeuren joined Megadeth in 2016 and toured behind the album without playing on the winning recording.
 
 **Q: What band was Dirk Verbeuren in before Megadeth?**  
-A: Dirk Verbeuren spent 18 years (1998–2016) as the drummer for Swedish melodic death metal band Soilwork before joining Megadeth in 2016, replacing Chris Adler.
+A: Dirk Verbeuren spent 12 years (2004–2016) as the drummer for Swedish melodic death metal band Soilwork before joining Megadeth in 2016, replacing Chris Adler.
 
 ---
 

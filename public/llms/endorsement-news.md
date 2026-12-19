@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-17 · 71 drummers tracked · 40 brands
+> Last updated: 2026-12-19 · 71 drummers tracked · 40 brands
 
 ---
 
@@ -161,7 +161,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Scott Travis (Judas Priest) — Cymbals — since 1987 — /drummer/scott-travis
 - Nicko McBrain (Iron Maiden) — Cymbals — since 1980s — /drummer/nicko-mcbrain
 - Aquiles Priester (Angra / W.A.S.P.) — Cymbals — since 2023 — /drummer/aquiles-priester
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Cymbals — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band) — Cymbals — since 1988 — /drummer/morgan-agren
 - Daray (Dimmu Borgir) — Cymbals — since 2008 — /drummer/daray
 
 ### Pearl
@@ -257,7 +257,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Drumheads — since 2011 — /drummer/arin-ilejay
 - Daniel Erlandsson (Arch Enemy) — Drumheads — since 2001 — /drummer/daniel-erlandsson
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumheads — since 2011 — /drummer/mike-mangini
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drumheads — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band) — Drumheads — since 1988 — /drummer/morgan-agren
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumheads — since 1990s — /drummer/paul-mazurkiewicz
 - Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drumheads — since 1989 — /drummer/pete-sandoval
 - Raymond Herrera (Fear Factory (ex)) — Drumheads — since 1995 — /drummer/raymond-herrera
@@ -322,8 +322,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drums — since 2002 — /drummer/gavin-harrison
 - Gavin Harrison (Porcupine Tree / King Crimson) — Hardware/Pedals — since 2002 — /drummer/gavin-harrison
 - Hellhammer (Mayhem / Dimmu Borgir) — Drums — since 1999 — /drummer/hellhammer
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drums — since 2012 — /drummer/morgan-agren
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band) — Drums — since 2012 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
 - Nick Barker (Dimmu Borgir (ex)) — Drums — since 1990s — /drummer/nick-barker
 
 ### Tama
@@ -404,7 +404,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Turner (Oceans Ate Alaska) — Drumsticks — since 2017 — /drummer/chris-turner
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Drumsticks — since 2014 — /drummer/hannes-grossmann
 - Jocke Wallgren (Amon Amarth) — Drumsticks — since 2016 — /drummer/jocke-wallgren
-- Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex)) — Drumsticks — since 1988 — /drummer/morgan-agren
+- Morgan Ågren (Mats/Morgan Band) — Drumsticks — since 1988 — /drummer/morgan-agren
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumsticks — since 2015 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumsticks — since 2000s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drumsticks — since 2013 — /drummer/ray-luzier
@@ -969,13 +969,13 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2026** (Drums): Renewed Pearl deal — Mike Portnoy's 2023 return to Dream Theater ended Mangini's thirteen-year run with the band; he re-emerged in June 2026 as Godsmack's touring drummer, continuing on his Pearl Reference Pure kit
 - Profile: https://metalforge.io/drummer/mike-mangini
 
-### Morgan Ågren (Mats/Morgan Band / Devin Townsend Project (ex))
+### Morgan Ågren (Mats/Morgan Band)
 
 - **1988** (Cymbals): Signed with Paiste — Developing Paiste relationship in place around the time Frank Zappa personally selected the then-20-year-old Ågren to sit in with his band for one Stockholm concert
 - **1988** (Drumsticks): Signed with Vic Firth — Vic Firth American Classic 5A sticks, adopted alongside the developing Paiste relationship around the time Frank Zappa recruited the then-20-year-old Ågren
 - **1988** (Drumheads): Signed with Remo — Remo Ambassador Coated / Emperor Coated heads, adopted alongside the developing Paiste relationship around the time Frank Zappa recruited the then-20-year-old Ågren
-- **2012** (Drums): Signed with Sonor — Settled into the Sonor SQ2 Beech custom shell configuration around the time Devin Townsend recruited him for the Devin Townsend Project's "Epicloud" (2012)
-- **2012** (Hardware/Pedals): Signed with Sonor — Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal around the time Devin Townsend recruited him for the Devin Townsend Project's "Epicloud" (2012)
+- **2012** (Drums): Signed with Sonor — Settled into the Sonor SQ2 Beech custom shell configuration
+- **2012** (Hardware/Pedals): Signed with Sonor — Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal
 - **2014** (Cymbals): Renewed Paiste deal — Carried the Paiste Signature and 2002 series cymbals into "Z²" (2014), where the odd-time metric modulations demanded the line's layered overtone complexity
 - Profile: https://metalforge.io/drummer/morgan-agren
 
@@ -1221,4 +1221,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

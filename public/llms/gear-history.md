@@ -2209,7 +2209,7 @@ Morgan Ågren's 2012 setup captures the gear behind one of progressive drumming'
 - **Snare:** Sonor SQ2 Beech 14"x5" + secondary piccolo
 - **Cymbals:** Paiste Signature / 2002 Series mix
 - **Inflation-adjusted to 2026:** ~$25,000
-- **Notable:** Ågren closed out his Devin Townsend Project tenure with Transcendence (2016), bringing that four-year run (2012–2016) to an end. He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band and taking on an increasing range of special collaborative projects, with a two-snare configuration (shallow SQ2 beech + piccolo) and a multi-implement stick/brush/mallet approach defining his current setup.
+- **Notable:** He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band and taking on an increasing range of special collaborative projects, with a two-snare configuration (shallow SQ2 beech + piccolo) and a multi-implement stick/brush/mallet approach defining his current setup.
 
 **Price Evolution:**
 - 1988: $1,500 (Zappa Guest Appearance) — Selected by Frank Zappa to sit in with his band for one Stockholm concert at age 20, playing a modest professional kit

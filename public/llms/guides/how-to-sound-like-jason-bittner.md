@@ -44,7 +44,7 @@ Bittner's technique is built on dynamic control across two distinct vocabularies
 - **Thrash Even-Stroke Double Bass (180–210 BPM, Advanced):** Sustained, even 16th-note double bass at high velocity, providing continuous rhythmic momentum under Overkill's thrash riff cycles rather than punctuating accents.
 - **Dynamic Cymbal Shaping (Variable, Intermediate):** Pulling back cymbal density and snare volume during melodic passages, then driving at full velocity through breakdowns and choruses.
 
-**Key songs to study:** *The Light That Blinds* (The War Within, 2004) · *What Drives the Weak* (The War Within, 2004) · *The Wings of War* (The Wings of War, 2019)
+**Key songs to study:** *The Light That Blinds* (The War Within, 2004) · *What Drives the Weak* (The War Within, 2004) · *Last Man Standing* (The Wings of War, 2019)
 
 ## Gear Shopping List
 

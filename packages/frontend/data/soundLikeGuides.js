@@ -12599,9 +12599,8 @@ This guide breaks down the technique, gear, and practice approach behind Roddy's
       ],
       keySongs: [
         { song: "King of All Kings", album: "King of All Kings (Hate Eternal)", year: 2002, why: "Definitive gravity blast performance and a benchmark technical death metal recording" },
-        { song: "Sons of Darkness", album: "King of All Kings (Hate Eternal)", year: 2002, why: "Showcases the relaxed, economical technique behind Roddy's extreme speed" },
-        { song: "I, Monarch", album: "I, Monarch (Hate Eternal)", year: 2005, why: "Masterclass in controlled, high-velocity double bass technique" },
-        { song: "Slaves and Masters", album: "Evilution (Monstrosity)", year: 1996, why: "Early polyrhythmic fill vocabulary from before his Hate Eternal era" }
+        { song: "Sons of Darkness", album: "I, Monarch (Hate Eternal)", year: 2005, why: "Showcases the relaxed, economical technique behind Roddy's extreme speed" },
+        { song: "I, Monarch", album: "I, Monarch (Hate Eternal)", year: 2005, why: "Masterclass in controlled, high-velocity double bass technique" }
       ]
     },
     gear: {

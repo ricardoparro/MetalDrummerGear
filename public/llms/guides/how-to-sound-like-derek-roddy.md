@@ -42,7 +42,7 @@ Roddy's signature is generating extreme blast beat speed from wrist mechanics an
 - **Heel-Toe Double Bass Speed (200–260 BPM, Advanced):** For short bursts beyond heel-up technique alone, Roddy uses a heel-toe motion on the pedal — two distinct strokes per foot motion — for extra top-end speed.
 - **Sustained One-Take Consistency (Variable, Advanced):** A relaxed, economical technique consistent enough to hold tempo and articulation across a full song in a single pass, without punch-ins or editing.
 
-**Key songs to study:** *King of All Kings* (King of All Kings, Hate Eternal, 2002) · *Sons of Darkness* (King of All Kings, Hate Eternal, 2002) · *I, Monarch* (I, Monarch, Hate Eternal, 2005) · *Slaves and Masters* (Evilution, Monstrosity, 1996)
+**Key songs to study:** *King of All Kings* (King of All Kings, Hate Eternal, 2002) · *Sons of Darkness* (I, Monarch, Hate Eternal, 2005) · *I, Monarch* (I, Monarch, Hate Eternal, 2005)
 
 ## Gear Shopping List
 

@@ -673,3 +673,37 @@ test('Gemini is disconnected and the Brave-only dispatch has no publishing or ch
   assert.doesNotMatch(report, /GH_TOKEN|contents: write|git push|git commit|secret set/);
   assert.match(workflow, /!inputs\.review_brave_only/);
 });
+test('standalone Brave launcher and read-only workflow can load both catalogs without an import cycle', t => {
+  const dir = sandbox(t);
+  const input = join(dir, 'captions.txt');
+  const mock = join(dir, 'oembed.mjs');
+  writeFileSync(mock, "globalThis.fetch=async()=>Response.json({title:process.env.TITLE,author_name:'Publisher'});");
+  writeFileSync(input, exported);
+  writeFileSync(
+    join(dir, 'claude'),
+    `#!/usr/bin/env node
+const input=JSON.parse(require('node:fs').readFileSync(0,'utf8').trim().split('\\n').at(-1));
+if(process.env.RUNDOWN_BRAVE_PACKET || process.env.GH_TOKEN || input.cues[1][0]!==1) process.exit(2);
+const result=input.categories?{checks:[]}:{skip:true};
+console.log(JSON.stringify({subtype:'success',is_error:false,result:JSON.stringify(result)}));`,
+    { mode: 0o700 }
+  );
+  for (const [lane, slug, title] of [
+    ['drums', 'charlie-benante', 'Charlie Benante Tour Kit Rundown 2025'],
+    ['guitar', artist.slug, meta.title],
+  ]) {
+    const env = { PATH: dir + ':' + process.env.PATH, TITLE: title };
+    const invoke = (script, ...args) =>
+      execFileSync(
+        process.execPath,
+        ['--no-warnings', '--import', mock, resolve('scripts/rundowns/' + script + '.mjs'), ...args],
+        { cwd: dir, env, encoding: 'utf8', stdio: 'pipe', timeout: 15000 }
+      );
+    assert.match(invoke('brave', '--check', lane, slug, id, input), new RegExp('Validated ' + lane + ' ' + slug));
+    env.RUNDOWN_BRAVE_PACKET = packExport(lane, slug, id, exported);
+    env.CLAUDE_CODE_OAUTH_TOKEN = 'fixture';
+    const result = invoke('caption-report', lane);
+    assert.ok(result.includes('"reads":2'));
+    assert.doesNotMatch(result, /SECRET-SPEECH|fixture|Test Drive/);
+  }
+});

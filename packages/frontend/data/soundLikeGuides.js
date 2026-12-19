@@ -13038,14 +13038,14 @@ This guide breaks down the technique, gear, and practice approach behind Otto's 
     readingTime: '9 min',
     intro: {
       title: "From Melodic Death Metal to Thrash Royalty",
-      content: `Dirk Verbeuren has been Megadeth's drummer since 2016, stepping into one of thrash metal's most demanding chairs after nearly two decades anchoring Swedish melodic death metal band Soilwork. He joined during the touring cycle for "Dystopia" (2016) — the album that won the band's first competitive Grammy, Best Metal Performance, but was recorded entirely by Chris Adler (Lamb of God), who couldn't tour it. Verbeuren's actual studio debut with Megadeth came six years later with 2022's "The Sick, the Dying... and the Dead!"
+      content: `Dirk Verbeuren has been Megadeth's drummer since 2016, stepping into one of thrash metal's most demanding chairs after twelve years anchoring Swedish melodic death metal band Soilwork. He joined during the touring cycle for "Dystopia" (2016) — the album that won the band's first competitive Grammy, Best Metal Performance, but was recorded entirely by Chris Adler (Lamb of God), who couldn't tour it. Verbeuren's actual studio debut with Megadeth came six years later with 2022's "The Sick, the Dying... and the Dead!"
 
 What makes Verbeuren's transition remarkable is how directly his melodic death metal background translates to thrash. Soilwork demanded technical precision, complex arrangements, and blast-beat stamina; Megadeth demands driving thrash grooves and tight, riff-locked aggression. Verbeuren brings both — a versatile hybrid player equally comfortable blasting at extreme tempo or locking into Dave Mustaine's mid-tempo gallops, succeeding a drum chair that already includes Nick Menza's classic power and Chris Adler's brief tenure.
 
 This guide breaks down the technique, gear, and practice approach behind Verbeuren's sound — from his Tama Starclassic kit and Meinl Byzance Brilliant & Classics Custom Dark cymbals to the blast-and-groove hybrid mechanics that define his modern Megadeth sound.`,
       keyPoints: [
         "Megadeth drummer since 2016; studio debut \"The Sick, the Dying... and the Dead!\" (2022) — \"Dystopia\" (2016), which won the band's first Grammy, was recorded by Chris Adler before Verbeuren joined",
-        "18 years with Swedish melodic death metal band Soilwork (1998-2016) before joining Megadeth",
+        "12 years with Swedish melodic death metal band Soilwork (2004-2016) before joining Megadeth",
         "Versatile blast-beat/groove hybrid style bridging technical death metal and thrash",
         "Tama Starclassic kit and Meinl Byzance Brilliant & Classics Custom Dark cymbals define his current tone"
       ]
@@ -13235,7 +13235,7 @@ This guide breaks down the technique, gear, and practice approach behind Verbeur
     faq: [
       {
         question: "How did Dirk Verbeuren's Soilwork background shape his Megadeth playing?",
-        answer: "Verbeuren spent 18 years (1998-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision and complex arrangement skills. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same technical discipline underlies his tight, riff-locked groove work on mid-tempo gallops."
+        answer: "Verbeuren spent 12 years (2004-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision and complex arrangement skills. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same technical discipline underlies his tight, riff-locked groove work on mid-tempo gallops."
       },
       {
         question: "What gear should I use to sound like Dirk Verbeuren?",

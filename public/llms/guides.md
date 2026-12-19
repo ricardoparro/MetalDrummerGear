@@ -2722,7 +2722,7 @@ Verbeuren's signature is versatility — the same technical precision that power
 ### Frequently Asked Questions
 
 **Q: How did Dirk Verbeuren's Soilwork background shape his Megadeth playing?**
-A: Verbeuren spent 18 years (1998-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision and complex arrangement skills. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same technical discipline underlies his tight, riff-locked groove work on mid-tempo gallops.
+A: Verbeuren spent 12 years (2004-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision and complex arrangement skills. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same technical discipline underlies his tight, riff-locked groove work on mid-tempo gallops.
 
 **Q: What gear should I use to sound like Dirk Verbeuren?**
 A: Verbeuren plays a Tama Starclassic Maple kit with a double 22" x 18" bass drum configuration, a 14" x 5.5" Tama S.L.P. Dynamic Bronze snare, Meinl Byzance Brilliant & Classics Custom Dark cymbals, a Tama Speed Cobra 910 double pedal, and Tama O-DVM2 signature sticks. A Pearl Export kit with Meinl HCS cymbals approximates the attack-focused character on a budget.

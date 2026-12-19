@@ -1,6 +1,6 @@
 # Top 10 Melodic Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-death-metal-drummers)
+> **Last updated:** 2026-12-19 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-death-metal-drummers)
 
 ---
 
@@ -49,10 +49,10 @@ Full drummer profile: [Jocke Wallgren on MetalForge](https://metalforge.io/drumm
 ### 4. Dirk Verbeuren
 
 **Band:** Megadeth
-**Highlight:** Soilwork's defining rhythmic voice for 18 years
-**Why ranked here:** Dirk Verbeuren spent 1998 to 2016 as Soilwork's drummer, one of melodic death metal's most influential Swedish bands, before joining Megadeth — his precise, powerful playing fuses European melodic death metal sensibility with American thrash aggression, a technical bridge between the genre's two biggest audiences
+**Highlight:** Soilwork's defining rhythmic voice for 12 years
+**Why ranked here:** Dirk Verbeuren spent 2004 to 2016 as Soilwork's drummer, one of melodic death metal's most influential Swedish bands, before joining Megadeth — his precise, powerful playing fuses European melodic death metal sensibility with American thrash aggression, a technical bridge between the genre's two biggest audiences
 
-Dirk Verbeuren (Megadeth) earns rank #4 for: soilwork's defining rhythmic voice for 18 years. Dirk Verbeuren spent 1998 to 2016 as Soilwork's drummer, one of melodic death metal's most influential Swedish bands, before joining Megadeth — his precise, powerful playing fuses European melodic death metal sensibility with American thrash aggression, a technical bridge between the genre's two biggest audiences.
+Dirk Verbeuren (Megadeth) earns rank #4 for: soilwork's defining rhythmic voice for 12 years. Dirk Verbeuren spent 2004 to 2016 as Soilwork's drummer, one of melodic death metal's most influential Swedish bands, before joining Megadeth — his precise, powerful playing fuses European melodic death metal sensibility with American thrash aggression, a technical bridge between the genre's two biggest audiences.
 
 Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drummer/dirk-verbeuren)
 
@@ -121,7 +121,7 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 ## Frequently Asked Questions
 
 **Q: Who is the best melodic death metal drummer?**
-A: Daniel Erlandsson of Arch Enemy is the most widely cited best melodic death metal drummer — founding drummer since 1995 with technically precise, Scandinavian-schooled playing that has anchored every Arch Enemy album and given Michael Amott's melodic lead guitar work its rhythmic backbone. Jaska Raatikainen of Children of Bodom is the alternative choice, having spent 26 years co-driving one of the genre's most commercially successful bands. Dirk Verbeuren earns the argument for genre-defining longevity — 18 years with Soilwork, one of melodic death metal's most influential Swedish acts, before his move to Megadeth.
+A: Daniel Erlandsson of Arch Enemy is the most widely cited best melodic death metal drummer — founding drummer since 1995 with technically precise, Scandinavian-schooled playing that has anchored every Arch Enemy album and given Michael Amott's melodic lead guitar work its rhythmic backbone. Jaska Raatikainen of Children of Bodom is the alternative choice, having spent 26 years co-driving one of the genre's most commercially successful bands. Dirk Verbeuren earns the argument for sustained tenure — 12 years with Soilwork, one of melodic death metal's most influential Swedish acts, before his move to Megadeth.
 
 **Q: Who is the fastest melodic death metal drummer?**
 A: George Kollias, though best known for technical death metal band Nile rather than melodic death metal specifically, holds documented blast beat speeds exceeding 240 BPM and represents the extreme-speed ceiling melodic death metal drummers draw on. Within melodic death metal proper, Jaska Raatikainen's sustained double bass work across Children of Bodom's catalog and Daniel Erlandsson's blast beat execution on Arch Enemy's heavier material set the genre's practical speed standard, balancing extreme tempo with the riff-tracking precision melodic guitar lines require.
@@ -150,4 +150,4 @@ A: Melodic death metal drummers favor gear built for both riff-locked precision 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

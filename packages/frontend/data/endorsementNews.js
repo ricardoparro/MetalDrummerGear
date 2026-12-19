@@ -2102,7 +2102,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.CYMBALS,
         from: null,
         to: 'Meinl',
-        notes: 'Adopted Meinl Byzance Dark cymbals for Soilwork\'s melodic death metal sound, a dark-voiced setup he carried for two decades into his Megadeth years',
+        notes: 'Adopted Meinl Byzance Dark cymbals for Soilwork\'s melodic death metal sound, a dark-voiced setup he carried into his Megadeth years',
       },
       {
         year: 2016,

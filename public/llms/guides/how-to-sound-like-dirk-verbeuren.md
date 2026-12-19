@@ -7,7 +7,7 @@
 
 ## Overview
 
-Dirk Verbeuren has been Megadeth's drummer since 2016, stepping into one of thrash metal's most demanding chairs after nearly two decades anchoring Swedish melodic death metal band Soilwork. He joined during the touring cycle for "Dystopia" (2016) — the album that won the band's first competitive Grammy, Best Metal Performance, but was recorded entirely by Chris Adler (Lamb of God), who couldn't tour it. Verbeuren's actual studio debut with Megadeth came six years later with 2022's "The Sick, the Dying... and the Dead!"
+Dirk Verbeuren has been Megadeth's drummer since 2016, stepping into one of thrash metal's most demanding chairs after twelve years anchoring Swedish melodic death metal band Soilwork. He joined during the touring cycle for "Dystopia" (2016) — the album that won the band's first competitive Grammy, Best Metal Performance, but was recorded entirely by Chris Adler (Lamb of God), who couldn't tour it. Verbeuren's actual studio debut with Megadeth came six years later with 2022's "The Sick, the Dying... and the Dead!"
 
 What makes Verbeuren's transition remarkable is how directly his melodic death metal background translates to thrash. Soilwork demanded technical precision, complex arrangements, and blast-beat stamina; Megadeth demands driving thrash grooves and tight, riff-locked aggression. Verbeuren brings both — a versatile hybrid player equally comfortable blasting at extreme tempo or locking into Dave Mustaine's mid-tempo gallops, succeeding a drum chair that already includes Nick Menza's classic power and Chris Adler's brief tenure.
 
@@ -68,7 +68,7 @@ Verbeuren's signature is versatility — the same technical precision that power
 ## FAQ
 
 **Q: How did Dirk Verbeuren's Soilwork background shape his Megadeth playing?**  
-A: Verbeuren spent 18 years (1998-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same discipline underlies his riff-locked groove work.
+A: Verbeuren spent 12 years (2004-2016) as Soilwork's drummer, developing technical melodic death metal blast-beat precision. That foundation transfers directly to Megadeth — his extreme-tempo control now drives thrash-tempo blast passages, while the same discipline underlies his riff-locked groove work.
 
 **Q: What gear should I use to sound like Dirk Verbeuren?**  
 A: Verbeuren plays a Tama Starclassic Maple kit with a double 22" x 18" bass drum configuration, a 14" x 5.5" Tama S.L.P. Dynamic Bronze snare, Meinl Byzance Brilliant & Classics Custom Dark cymbals, a Tama Speed Cobra 910 double pedal, and Tama O-DVM2 Dirk Verbeuren Signature sticks.

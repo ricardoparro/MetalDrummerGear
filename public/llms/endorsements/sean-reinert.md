@@ -8,43 +8,38 @@
 
 ## Current Endorsements
 
-### Drums: DW
+### Drums: Spaun
 
-Sean Reinert endorses DW for drums. They play the DW DW Collector's Series. This partnership began in 2008.
+Sean Reinert endorses Spaun for drums.
 
-### Cymbals: Zildjian
+### Cymbals: Sabian
 
-Sean Reinert endorses Zildjian for cymbals. They play the Zildjian K Custom. This partnership began in 2008.
+Sean Reinert endorses Sabian for cymbals. They play the Sabian HHX, Signature and Hand Hammered models (2006 set-up list). This partnership began in 2006.
 
-### Drumsticks: Vic Firth
+### Drumsticks: null
 
-Sean Reinert endorses Vic Firth for drumsticks. They play the Vic Firth American Classic 5A. This partnership began in 1991.
+Sean Reinert endorses null for drumsticks. They play the null not publicly documented.
 
-### Drumheads: Remo
+### Drumheads: null
 
-Sean Reinert endorses Remo for drumheads. They play the Remo Ambassador Coated. This partnership began in 1990.
+Sean Reinert endorses null for drumheads. They play the null not publicly documented.
 
-### Hardware / Pedals: DW
+### Hardware / Pedals: null
 
-Sean Reinert endorses DW for hardware / pedals. They play the DW 9000 Double Pedal. This partnership began in 2008.
+Sean Reinert endorses null for hardware / pedals. They play the null not publicly documented.
 
 ## Endorsement History
 
-- **1991** (Drums): Signed with Tama Artstar II — Played a Tama Artstar II birch shell kit with Zildjian A series cymbals on his recording debut, Death's "Human" (1991), tracked at Morrisound Recording with Scott Burns
-- **1991** (Drumsticks): Switched from Vic Firth SD9 Short Handle to Vic Firth American Classic 5A — Switched to Vic Firth's American Classic 5A for "Human" (1991), a medium-weight model atypical for metal drummers of the era that gave Reinert the rebound and dynamic control his ghost-note vocabulary required
-- **1991** (Hardware / Pedals): Signed with DW 5000 Double Pedal — Played a DW 5000 double pedal for "Human" (1991); carried the same pedal into Cynic's "Focus" (1993)
-- **1991** (Cymbals): Signed with Zildjian A/K Series — Played Zildjian A/K series cymbals on his recording debut, Death's "Human" (1991), tracked at Morrisound Recording with Scott Burns
-- **2008** (Drums): Switched from Tama Artstar II to DW Collector's Series — Upgraded to a DW Collector's Series maple shell kit for Cynic's reunion album "Traced in Air" (2008), his first recording in 15 years since "Focus" — maple's warmer resonance suited the self-produced, atmospheric sound
-- **2008** (Cymbals): Switched from Zildjian A/K Series to Zildjian K Custom — Narrowed to Zildjian K Custom cymbals throughout "Traced in Air" (2008) — darker and more complex than the A/K Series blend used on "Human" and "Focus," suited to the album's introspective character
-- **2008** (Hardware / Pedals): Switched from DW 5000 Double Pedal to DW 9000 Double Pedal — Moved to the DW 9000 double pedal for "Traced in Air" (2008), retained for the same smooth, compositional double-bass feel through the remainder of the Cynic reunion era, including "Kindly Bent to Free Us" (2014)
+- **2006** (Cymbals): Signed with Sabian — Signed with Sabian: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals and I could not be happier!" (Sick Drummer Magazine, September 2006, https://sickdrummermagazine.com/?p=5464)
+- **2007** (Drums): Signed with Spaun — In a January 2007 interview with The Metal Circus, Reinert named Spaun alongside Sabian as his sponsors and described his six-piece Spaun kit for Cynic (20x18 bass drum, 14x6.5 snare, four toms) with a Tama Iron Cobra double pedal on the bass drum. He had said in the 2006 Sick Drummer Magazine interview that he had owned the Spaun kit for about seven years, but January 2007 is the first source naming Spaun as a sponsor (https://www.themetalcircus.com/entrevistas/sean-reinert-deathcynic-entrevistamos-al-bateria-sobre-su-carrera-y-su-instrumento/)
 
 ## FAQ
 
 **Q: What brands does Sean Reinert endorse?**
-A: Sean Reinert endorses DW, Zildjian, Vic Firth, Remo. Their primary drum endorsement is DW and they play Zildjian cymbals.
+A: Sean Reinert endorses Spaun, Sabian, . Their primary drum endorsement is Spaun and they play Sabian cymbals.
 
 **Q: Does Sean Reinert have a signature drum or cymbal?**
-A: Sean Reinert is a key DW endorser but does not have a dedicated signature kit model in the current lineup.
+A: Sean Reinert is a key Spaun endorser but does not have a dedicated signature kit model in the current lineup.
 
 **Q: What is Sean Reinert's endorsement history?**
 A: See the Endorsement History section above for a full timeline of Sean Reinert's brand deals.

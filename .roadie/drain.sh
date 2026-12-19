@@ -119,22 +119,45 @@ run_claude() {
   return $rc
 }
 
-# A branch (anywhere on origin) whose name contains the issue number as a token
+# Return 0 for an existing reference, 1 for confirmed absence, 2 on
+# lookup failure. An unavailable check must never authorize a new claim.
 branch_exists_for() {
-  git ls-remote --heads origin 2>/dev/null | awk '{print $2}' \
-    | grep -qE "(^|[^0-9])$1([^0-9]|$)"
+  local heads
+  heads=$(git ls-remote --heads origin 2>/dev/null) || return 2
+  awk '{print $2}' <<<"$heads" | grep -E "(^|[^0-9])$1([^0-9]|$)" >/dev/null
 }
-# An open PR references the issue in its title/body
 open_pr_for() {
-  [ -n "$(gh pr list --repo "$REPO" --state open --search "$1 in:title,body" --json number --jq '.[0].number // ""' 2>/dev/null)" ]
+  local pulls
+  pulls=$(gh pr list --repo "$REPO" --state open --search "$1 in:title,body" --json number 2>/dev/null) || return 2
+  if jq -e 'type == "array" and length == 0' <<<"$pulls" >/dev/null 2>&1; then return 1; fi
+  jq -e 'type == "array" and length > 0' <<<"$pulls" >/dev/null 2>&1 || return 2
 }
+unworked() {
+  local check
+  for check in open_pr_for branch_exists_for; do
+    "$check" "$1"
+    case $? in
+      0) return 1 ;;
+      1) continue ;;
+      *) return 2 ;;
+    esac
+  done
+  return 0
+}
+
+# One eligibility rule for search, the direct issue read, and recovery.
+ELIGIBILITY='def eligible:
+  (.labels | type == "array") and all(.labels[]; .name | type == "string") and
+  ([.labels[].name] as $names |
+    ($names - ["human","human-founder","needs-human","in-progress","pr-opened","wontfix","invalid","duplicate","question","do-not-merge","hold","wip","blocked"]) == $names
+    and (($names | index("seo-proposal") | not) or ($names | index("ai-fix"))));'
 
 # Coordination-comment prefix used by claim_issue() below.
 CLAIM_PREFIX="🤖 roadie-claim"
 
 # Confirm (not just assume) this worker owns issue $1 before spending 25min of
-# Claude time on it. Returns 0 if WE won the claim, 1 if another worker's
-# claim is older (race lost — caller must skip, not implement).
+# Claude time on it. Returns 0 if WE won the claim, nonzero for lost or
+# unconfirmed claims. Never run Claude without the in-progress label.
 #
 # Why this is needed on top of next_issue()'s offset scheme (#8668): two
 # workers can resolve the SAME offset to the SAME issue because the signals
@@ -154,6 +177,9 @@ CLAIM_PREFIX="🤖 roadie-claim"
 # post within the same second.
 claim_issue() {
   local n="$1" token="$2" first settle since
+  # Avoid posting a second claim on an already assigned or held issue.
+  gh issue view "$n" --repo "$REPO" --json state,labels 2>/dev/null |
+    jq -e "$ELIGIBILITY"' .state == "OPEN" and eligible' >/dev/null 2>&1 || return 1
   gh issue comment "$n" --repo "$REPO" --body "${CLAIM_PREFIX} ${token}" >/dev/null 2>&1 || return 1
   settle="${CLAIM_SETTLE_SECS:-5}"
   sleep "$settle"
@@ -172,24 +198,38 @@ claim_issue() {
   # poisoning, which is exactly what happened to #4753/#8648/#8669-8681 etc.
   # across the 6 runs this bug was live.
   since=$(( $(date -u +%s) - settle - 10 ))
-  first=$(gh issue view "$n" --repo "$REPO" --json comments 2>/dev/null | \
-            jq -r --arg p "$CLAIM_PREFIX" --argjson since "$since" \
-            '[.comments[] | select(.body | startswith($p)) | select((.createdAt | fromdateiso8601) >= $since)] | sort_by(.createdAt, .id) | .[0].body // ""' 2>/dev/null)
-  [ "$first" = "${CLAIM_PREFIX} ${token}" ]
+  # The search index may still show an eligible issue after the first
+  # worker's claim comment ages out. Check its current labels directly.
+  first=$(gh issue view "$n" --repo "$REPO" --json comments,state,labels 2>/dev/null | \
+            jq -r --arg p "$CLAIM_PREFIX" --argjson since "$since" "$ELIGIBILITY"'
+              select(.state == "OPEN" and eligible) |
+              [.comments[] | select(.body | startswith($p)) | select((.createdAt | fromdateiso8601) >= $since)]
+              | sort_by(.createdAt, .id) | .[0].body // ""' 2>/dev/null) || return 1
+  [ "$first" = "${CLAIM_PREFIX} ${token}" ] || return 1
+  gh issue edit "$n" --repo "$REPO" --add-label in-progress >/dev/null 2>&1
 }
 
-# Self-heal: clear `in-progress` orphaned by a previously killed run
-# (issue has in-progress but no open PR and no branch → reclaim it).
+# A worker has no remote branch while Claude is running. Only worker zero
+# may recover a claim, after six hours of silence (both jobs time out at
+# 350 minutes). Recheck the version and labels after the PR/branch reads.
 reclaim_orphans() {
-  local n
-  for n in $(gh issue list --repo "$REPO" --state open --limit 300 \
-              --json number,labels \
-              --jq '[.[]|select([.labels[].name]|index("in-progress"))]|.[].number' 2>/dev/null); do
-    if ! open_pr_for "$n" && ! branch_exists_for "$n"; then
-      log "Reclaiming orphaned in-progress on #$n"
-      gh issue edit "$n" --repo "$REPO" --remove-label in-progress >/dev/null 2>&1 || true
+  (( ROADIE_WORKER_OFFSET == 0 )) || return 0
+  local n stamp candidates
+  local stale='def stale:
+    (.updatedAt | fromdateiso8601?) <= (now - 21600) and
+    any(.labels[]; .name == "in-progress") and
+    (.labels |= map(select(.name != "in-progress")) | eligible);'
+  candidates=$(gh issue list --repo "$REPO" --state open --limit 300 --json number,labels,updatedAt 2>/dev/null |
+    jq -r "$ELIGIBILITY$stale"' .[] | select(stale) | [.number, .updatedAt] | @tsv' 2>/dev/null) || return 0
+  while IFS=$'\t' read -r n stamp; do
+    [[ "$n" =~ ^[1-9][0-9]*$ ]] || continue
+    unworked "$n" || continue
+    gh issue view "$n" --repo "$REPO" --json state,labels,updatedAt 2>/dev/null |
+      jq -e --arg stamp "$stamp" "$ELIGIBILITY$stale"' .state == "OPEN" and .updatedAt == $stamp and stale' >/dev/null 2>&1 || continue
+    if gh issue edit "$n" --repo "$REPO" --remove-label in-progress >/dev/null 2>&1; then
+      log "Reclaimed stale in-progress on #$n"
     fi
-  done
+  done <<<"$candidates"
 }
 
 # Oldest open issue (any label, or none) that is eligible and truly unworked.
@@ -207,11 +247,8 @@ next_issue() {
   # transient gh failure with no diagnostic trail (#4962).
   local issue_nums gh_rc
   issue_nums=$(gh issue list --repo "$REPO" --state open --limit 300 \
-      --json number,labels \
-      --jq '[.[] | select(
-              (([.labels[].name] - ["human","human-founder","needs-human","in-progress","pr-opened","wontfix","invalid","duplicate","question","do-not-merge","hold","wip","blocked"]) == [.labels[].name])
-              and (([.labels[].name] | index("seo-proposal") | not) or ([.labels[].name] | index("ai-fix")))
-            )] | sort_by(.number) | .[].number' 2>/dev/null)
+      --json number,labels 2>/dev/null |
+      jq -r "$ELIGIBILITY"' [.[] | select(eligible)] | sort_by(.number) | .[].number' 2>/dev/null)
   gh_rc=$?
   if (( gh_rc != 0 )); then
     # next_issue's stdout is captured via `ISSUE=$(next_issue)` by the caller, so
@@ -222,8 +259,12 @@ next_issue() {
   fi
   for n in $issue_nums; do
     [ -n "${TRIED[$n]:-}" ] && continue   # already attempted this run — don't loop on it
-    open_pr_for "$n" && continue
-    branch_exists_for "$n" && continue
+    unworked "$n"
+    case $? in
+      0) ;;
+      1) continue ;;
+      *) log "Could not verify existing work for #$n" >&2; return 2 ;;
+    esac
     claimable+=("$n")
     # Collect a few past our offset, then stop — no need to probe the whole queue.
     (( ${#claimable[@]} > ROADIE_WORKER_OFFSET + 1 )) && break
@@ -252,11 +293,9 @@ implement_issue() {
   local claim_token
   claim_token="w${ROADIE_WORKER_OFFSET}-$$-$(date -u +%s)"
   if ! claim_issue "$n" "$claim_token"; then
-    log "#$n lost the claim race to another worker — skipping"
+    log "#$n claim lost or unconfirmed — skipping"
     DONE_NOOP+=("$n"); return
   fi
-
-  gh issue edit "$n" --repo "$REPO" --add-label in-progress >/dev/null 2>&1 || true
 
   git checkout -q main 2>/dev/null || git checkout -qB main origin/main
   git fetch -q origin main && git reset -q --hard origin/main
@@ -342,7 +381,13 @@ implement_issue() {
 
   # Parallel-fleet dup guard: another worker may have opened a PR for this issue
   # between our claim and now. If so, discard our work rather than open a 2nd PR.
-  if open_pr_for "$n"; then
+  local pr_state
+  open_pr_for "$n"; pr_state=$?
+  if (( pr_state != 1 )); then
+    if (( pr_state == 2 )); then
+      log "#$n PR lookup failed — preserving in-progress and skipping push"
+      DONE_ERR+=("$n"); CONSEC_FAIL=$((CONSEC_FAIL+1)); return
+    fi
     log "#$n already has a PR (raced by another worker) — discarding our branch"
     gh issue edit "$n" --repo "$REPO" --remove-label in-progress >/dev/null 2>&1 || true
     DONE_NOOP+=("$n"); CONSEC_FAIL=0; return   # a race means the system is working, not stuck

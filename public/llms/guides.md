@@ -2606,9 +2606,8 @@ Roddy's signature is generating extreme blast beat speed from wrist mechanics an
 ### Key Songs to Study
 
 - *King of All Kings* (King of All Kings (Hate Eternal), 2002) — Definitive gravity blast performance and a benchmark technical death metal recording
-- *Sons of Darkness* (King of All Kings (Hate Eternal), 2002) — Showcases the relaxed, economical technique behind Roddy's extreme speed
+- *Sons of Darkness* (I, Monarch (Hate Eternal), 2005) — Showcases the relaxed, economical technique behind Roddy's extreme speed
 - *I, Monarch* (I, Monarch (Hate Eternal), 2005) — Masterclass in controlled, high-velocity double bass technique
-- *Slaves and Masters* (Evilution (Monstrosity), 1996) — Early polyrhythmic fill vocabulary from before his Hate Eternal era
 
 ### Gear Setup
 

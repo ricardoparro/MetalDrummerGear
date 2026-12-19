@@ -13087,9 +13087,8 @@ This guide breaks down the technique, gear, and practice approach behind Verbeur
       ],
       keySongs: [
         { song: "We'll Be Back", album: "The Sick, the Dying... and the Dead! (Megadeth)", year: 2022, why: "Grammy-nominated studio debut performance blending thrash aggression with technical precision" },
-        { song: "Fake News", album: "The Sick, the Dying... and the Dead! (Megadeth)", year: 2022, why: "Modern thrash gallop groove locked tightly with the riff" },
-        { song: "Killing Is My Business... and Business Is Good... The Final Kill", album: "Killing Is My Business... (Remaster, Megadeth)", year: 2018, why: "Verbeuren's re-recorded parts on the classic-era remaster" },
-        { song: "Stabbing the Drama", album: "Stabbing the Drama (Soilwork)", year: 2005, why: "Technical melodic death metal blast work from his Soilwork era" }
+        { song: "Stabbing the Drama", album: "Stabbing the Drama (Soilwork)", year: 2005, why: "Technical melodic death metal blast work from his Soilwork era" },
+        { song: "Juular", album: "Deconstruction (Devin Townsend Project)", year: 2011, why: "Track 3 of an album whose personnel list credits him with drums on tracks 3, 5, 6, 7, 8 and 9" }
       ]
     },
     gear: {

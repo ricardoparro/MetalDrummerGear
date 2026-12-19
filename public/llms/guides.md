@@ -2709,9 +2709,8 @@ Verbeuren's signature is versatility — the same technical precision that power
 ### Key Songs to Study
 
 - *We'll Be Back* (The Sick, the Dying... and the Dead! (Megadeth), 2022) — Grammy-nominated studio debut performance blending thrash aggression with technical precision
-- *Fake News* (The Sick, the Dying... and the Dead! (Megadeth), 2022) — Modern thrash gallop groove locked tightly with the riff
-- *Killing Is My Business... and Business Is Good... The Final Kill* (Killing Is My Business... (Remaster, Megadeth), 2018) — Verbeuren's re-recorded parts on the classic-era remaster
 - *Stabbing the Drama* (Stabbing the Drama (Soilwork), 2005) — Technical melodic death metal blast work from his Soilwork era
+- *Juular* (Deconstruction (Devin Townsend Project), 2011) — Track 3 of an album whose personnel list credits him with drums on tracks 3, 5, 6, 7, 8 and 9
 
 ### Gear Setup
 

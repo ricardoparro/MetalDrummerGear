@@ -3023,7 +3023,7 @@ export const ENDORSEMENT_TIMELINE = {
   'morgan-agren': {
     slug: 'morgan-agren',
     name: 'Morgan Ågren',
-    band: "Mats/Morgan Band / Devin Townsend Project (ex)",
+    band: "Mats/Morgan Band",
     currentEndorsements: {
       drums: { brand: 'Sonor', model: 'SQ2 Beech', since: '2012' },
       cymbals: { brand: 'Paiste', model: 'Signature / 2002 Series', since: '1988' },
@@ -3062,7 +3062,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: null,
         to: 'Sonor',
-        notes: 'Settled into the Sonor SQ2 Beech custom shell configuration around the time Devin Townsend recruited him for the Devin Townsend Project\'s "Epicloud" (2012)',
+        notes: 'Settled into the Sonor SQ2 Beech custom shell configuration',
       },
       {
         year: 2012,
@@ -3070,7 +3070,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.HARDWARE,
         from: null,
         to: 'Sonor',
-        notes: 'Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal around the time Devin Townsend recruited him for the Devin Townsend Project\'s "Epicloud" (2012)',
+        notes: 'Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal',
       },
       {
         year: 2014,

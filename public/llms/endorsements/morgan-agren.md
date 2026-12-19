@@ -1,7 +1,7 @@
 # Morgan Ågren — Brand Endorsements
 
 **Drummer:** Morgan Ågren
-**Band:** Mats/Morgan Band / Devin Townsend Project (ex)
+**Band:** Mats/Morgan Band
 **Profile:** https://metalforge.io/drummers/morgan-agren/endorsements
 
 ---
@@ -33,8 +33,8 @@ Morgan Ågren endorses Sonor for hardware / pedals. They play the Sonor Giant St
 - **1988** (Cymbals): Signed with Paiste — Developing Paiste relationship in place around the time Frank Zappa personally selected the then-20-year-old Ågren to sit in with his band for one Stockholm concert
 - **1988** (Drumsticks): Signed with Vic Firth — Vic Firth American Classic 5A sticks, adopted alongside the developing Paiste relationship around the time Frank Zappa recruited the then-20-year-old Ågren
 - **1988** (Drumheads): Signed with Remo — Remo Ambassador Coated / Emperor Coated heads, adopted alongside the developing Paiste relationship around the time Frank Zappa recruited the then-20-year-old Ågren
-- **2012** (Drums): Signed with Sonor — Settled into the Sonor SQ2 Beech custom shell configuration around the time Devin Townsend recruited him for the Devin Townsend Project's "Epicloud" (2012)
-- **2012** (Hardware / Pedals): Signed with Sonor — Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal around the time Devin Townsend recruited him for the Devin Townsend Project's "Epicloud" (2012)
+- **2012** (Drums): Signed with Sonor — Settled into the Sonor SQ2 Beech custom shell configuration
+- **2012** (Hardware / Pedals): Signed with Sonor — Sonor Giant Step Double Pedal, adopted as part of the Sonor kit deal
 - **2014** (Cymbals): Renewed Paiste deal — Carried the Paiste Signature and 2002 series cymbals into "Z²" (2014), where the odd-time metric modulations demanded the line's layered overtone complexity
 
 ## FAQ
@@ -58,4 +58,4 @@ A: See the Endorsement History section above for a full timeline of Morgan Ågre
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

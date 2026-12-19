@@ -8100,19 +8100,19 @@ export const GEAR_PRICE_HISTORY = {
   },
 
   // ==========================================
-  // MORGAN ÅGREN - 2012 Epicloud Era
+  // MORGAN ÅGREN - 2012 Sonor SQ2 Era
   // Sonor SQ2 Beech / Paiste Signature Setup
   // ==========================================
   'morgan-agren': {
     slug: 'morgan-agren',
     name: 'Morgan Ågren',
-    band: 'Devin Townsend Project',
+    band: 'Mats/Morgan Band',
     iconicYear: 2012,
-    era: 'Epicloud Era',
-    albumReference: 'Epicloud (2012)',
+    era: 'Sonor SQ2 Era',
+    albumReference: 'Casualties of Cool (2014)',
     profileImage: '/images/drummers/morgan-agren.webp',
 
-    summary: "Morgan Ågren's 2012 setup behind the Devin Townsend Project's Epicloud captures the gear behind one of progressive drumming's most credentialed figures — personally selected by Frank Zappa to sit in with his band for one Stockholm concert at just 20 years old in 1988, an endorsement Zappa rarely extended lightly. After building his reputation through the Mats/Morgan Band, which he co-founded with Mats Öberg in 1981, and a run with Swedish progressives Kaipa, Ågren settled into a Sonor SQ2 Beech custom shell configuration around the time Devin Townsend recruited him for Epicloud, pairing it with a Sonor Designer 14\"x6.5\" maple snare and Sonor Giant Step double pedal, all driven alongside the Paiste Signature / 2002 Series cymbal setup he'd carried since Zappa hand-picked him for that 1988 Stockholm sit-in. The complete rig cost approximately $11,448 in 2012 dollars, equivalent to roughly $16,334 today after inflation.\n\nEach component served Ågren's core musical identity: dynamic range as a primary tool, moving from near-inaudible ghost notes to full-force rimshots within a single phrase. The Signature/2002 Series cymbals' bright, articulate voicing — including a China cymbal for textural contrast — gave him a wide tonal palette for Epicloud's genre-spanning arrangements, while the Sonor Giant Step double pedal's refined action supported the nuanced double-bass vocabulary Townsend's compositions required.\n\nThat Sonor / Paiste Signature core proved foundational: Ågren carried it through \"Z²\" (2014) and \"Transcendence\" (2016) as his work with the Devin Townsend Project continued, refining it into the fully realized hybrid acoustic/electronic setup with added Roland electronic trigger integration he uses today. His modern setup, evolved directly from this 2012 configuration into the same Sonor SQ2 Beech / Paiste Signature and 2002 Series arrangement, remains one of the most sophisticated and studied rigs in progressive and avant-garde drumming.",
+    summary: "Morgan Ågren's 2012 setup captures the gear behind one of progressive drumming's most credentialed figures — personally selected by Frank Zappa to sit in with his band for one Stockholm concert at just 20 years old in 1988, an endorsement Zappa rarely extended lightly. After building his reputation through the Mats/Morgan Band, which he co-founded with Mats Öberg in 1981, and a run with Swedish progressives Kaipa, Ågren moved to a Sonor SQ2 Beech custom kit in 2012 — the year Devin Townsend announced him as the drummer for \"Casualties of Cool\" (2014) — pairing it with a Sonor SQ2 Beech 14\"x5.5\" snare and Sonor Giant Step double pedal alongside the Paiste Signature / 2002 Series cymbals he already played. The complete rig cost approximately $11,448 in 2012 dollars, equivalent to roughly $16,334 today after inflation.\n\nEach component served Ågren's core musical identity: dynamic range as a primary tool, moving from near-inaudible ghost notes to full-force rimshots within a single phrase. The Signature/2002 Series cymbals' bright, articulate voicing — including a China cymbal for textural contrast — gave him a wide tonal palette, while the Sonor Giant Step double pedal's refined action supported his nuanced double-bass vocabulary.\n\nÅgren later drummed on seven tracks of Devin Townsend's \"Empath\" (2019). No session source documents which kit he used on \"Casualties of Cool\" or \"Empath\", so this page prices the 2012 Sonor / Paiste setup itself rather than a recording rig. His current setup keeps the same Sonor SQ2 Beech / Paiste Signature and 2002 Series arrangement.",
 
     setup: {
       drums: {
@@ -8122,7 +8122,7 @@ export const GEAR_PRICE_HISTORY = {
         originalPrice: 7500,
         year: 2012,
         source: 'Sonor SQ2 custom-build catalog pricing 2012',
-        notes: "Signed to Sonor's SQ2 custom program around the time Devin Townsend recruited him for the Devin Townsend Project's Epicloud, built for the album's dense, technical arrangements.",
+        notes: "Signed to Sonor's SQ2 custom program in 2012.",
         vintageValue2026: 6500,
         modernEquivalent: {
           item: 'Sonor SQ2 Beech (Current Line)',
@@ -8131,16 +8131,16 @@ export const GEAR_PRICE_HISTORY = {
         },
       },
       snare: {
-        item: 'Sonor Designer 14"x6.5" Maple',
-        model: 'Deeper maple shell for projection',
-        specs: '14" x 6.5" maple shell',
+        item: 'Sonor SQ2 Beech 14"x5.5"',
+        model: 'SQ2 custom snare',
+        specs: '14" x 5.5"',
         originalPrice: 650,
         year: 2012,
-        source: 'Sonor Designer Series snare catalog pricing 2012',
-        notes: 'Deeper snare shell chosen for volume and crack across Epicloud-era festival and concert-hall dates.',
+        source: 'Sonor snare catalog pricing 2012',
+        notes: 'Matches the SQ2 Beech kit he moved to in 2012.',
         vintageValue2026: 550,
         modernEquivalent: {
-          item: 'Sonor Designer Maple 14"x6.5" (Current)',
+          item: 'Sonor SQ2 Beech 14"x5.5" (Current)',
           price: 900,
           link: '',
         },
@@ -8152,7 +8152,7 @@ export const GEAR_PRICE_HISTORY = {
         originalPrice: 2500,
         year: 2001,
         source: 'Paiste catalog pricing 2001',
-        notes: "Upgraded within the Signature / 2002 Series lineup for a brighter, more articulate tone; added a 2002 China cymbal for textural contrast across the band's wide dynamic range.",
+        notes: "Upgraded within the Signature / 2002 Series lineup for a brighter, more articulate tone; added a 2002 China cymbal for textural contrast across a wide dynamic range.",
         vintageValue2026: 2200,
         modernEquivalent: {
           item: 'Paiste Signature / 2002 Series (Current Configuration)',
@@ -8167,7 +8167,7 @@ export const GEAR_PRICE_HISTORY = {
         originalPrice: 700,
         year: 2012,
         source: 'Sonor hardware catalog pricing 2012',
-        notes: "Signed alongside the SQ2 kit for the refined feel and response Townsend's nuanced double-bass vocabulary required.",
+        notes: "Adopted alongside the SQ2 kit in 2012.",
         vintageValue2026: 500,
         modernEquivalent: {
           item: 'Sonor Giant Step Double Pedal (Current)',
@@ -8216,8 +8216,8 @@ export const GEAR_PRICE_HISTORY = {
 
     priceEvolution: [
       { year: 1988, price: 1500, label: 'Zappa Guest Appearance', event: 'Selected by Frank Zappa to sit in with his band for one Stockholm concert at age 20, playing a modest professional kit' },
-      { year: 2012, price: 11448, label: 'Original Purchase', event: "Epicloud recorded — signed to Sonor SQ2 Beech kit and Sonor Giant Step double pedal alongside the existing Paiste Signature / 2002 Series cymbal setup" },
-      { year: 2026, price: 16334, label: 'Current adjusted', event: 'Inflation-adjusted value of the 2012 Epicloud-era Sonor / Paiste Signature setup' },
+      { year: 2012, price: 11448, label: 'Original Purchase', event: "Signed to Sonor: SQ2 Beech kit and Giant Step double pedal alongside the existing Paiste Signature / 2002 Series cymbals" },
+      { year: 2026, price: 16334, label: 'Current adjusted', event: 'Inflation-adjusted value of the 2012 Sonor / Paiste setup' },
     ],
 
     sources: [
@@ -8228,9 +8228,9 @@ export const GEAR_PRICE_HISTORY = {
     ],
 
     meta: {
-      title: "Morgan Ågren Drum Setup Cost | Devin Townsend Project Gear Price History",
-      description: "How much was Morgan Ågren's Epicloud-era Sonor SQ2 drum kit worth? Original ~$11,448 in 2012, inflation-adjusted to ~$16,334 today. Complete gear breakdown from Zappa's hand-picked progressive drummer.",
-      keywords: ['morgan agren drum setup cost', 'devin townsend project drum kit price', 'sonor sq2 price', 'morgan agren gear cost today', 'paiste signature price', 'morgan agren drummer gear cost'],
+      title: "Morgan Ågren Drum Setup Cost | Sonor SQ2 Gear Price History",
+      description: "How much was Morgan Ågren's 2012 Sonor SQ2 drum kit worth? Original ~$11,448 in 2012, inflation-adjusted to ~$16,334 today. Complete gear breakdown from Zappa's hand-picked progressive drummer.",
+      keywords: ['morgan agren drum setup cost', 'sonor sq2 price', 'morgan agren gear cost today', 'paiste signature price', 'morgan agren drummer gear cost'],
     },
   },
 

@@ -21485,3 +21485,43 @@ Re-read the Wikipedia personnel lists: *Epicloud*, *Z²*, *Transcendence* drums 
 4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 6. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.
+
+## 2026-12-19 ~07:xx UTC run (bank-capped — 1 proposal filed: #11884)
+
+### Context
+Bank 26 open `seo-proposal` at start → 27 after filing. Saturday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (07:02 UTC).
+
+### Guitar brief
+- Paused by the brief: another guitar issue is open (#11868 `[Guitar/dave-mustaine]`, `ai-fix`). No guitar proposal, no lead research this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs (+1 vs 01:xx), 0 `/llms/**.md`, 14 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/` 200, 3 JSON-LD; `/drummer/mario-duplantier` 1 table, 3 JSON-LD; `/articles/black-album-drum-setup` 4 JSON-LD, 0 tables.
+- GSC 7d: 340 clicks / 22,554 impr / 1.51% / pos 8.0 (unchanged from 01:xx). GA4: 1,073 sessions, 486 organic, 3 AI Assistant; Singapore 398 sessions at one per user.
+- Content gap: `mike portnoy drum kit` 105 impr, 1.90%, pos 9.8 — same row as 01:xx, title/meta already lead with the answer. Nothing filed.
+- Instrument performance: same 12-10..16 table (profiles 83 vs 98, homepage 0 vs 1, directory 0 vs 0, guitar 2 vs 0). No new data; comparison and indexing check due 12-21.
+
+### This run's question: `albumArticles/*` `signatureSongs` song-to-album check (next-run item 1)
+Method: listed all 57 rows in 6 files; checked the doubtful ones against Wikipedia track lists and personnel (wikitext via the API).
+- **Finding that changes the scope: `playingStyle.signatureSongs`, `legacy.timeline` and the article-level `gearTimeline` are not read by any component or generator.** `App.js` has no `list.playingStyle`/`list.legacy`; the `/llms/articles/*.md` mirrors do not contain the rows. Errors there reach no reader.
+- **#11884** Gene Hoglan — the one error that is rendered: `symbolic-drum-setup` `evolution.content` says he joined Testament in 2007 and played on *The Formation of Damnation* (Bostaph; `bands.js` has Hoglan 1996-1997 and 2011-2022, and the same file's Brotherhood article says 2011). Also "returned to" Strapping Young Lad and "Tama to Pearl in the 2000s". The issue includes the unrendered rows in the same file (Spirit Crusher → Christy; D.N.R. is *The Gathering*, Lombardo; 2007/2008 timeline events). Residual of closed #9842/#10580.
+- Wrong but unrendered, **not filed** (no reader benefit today; fix if a renderer or generator ever reads these fields):
+  - `derek-roddy.js` `whats-in-derek-roddys-kit`: "The Stygian Deep" is *Infernus* (2015, Chason Westmoreland); "Powers That Be" is *King of All Kings*, and *Fury & Flames* drums are Jade Simonetto; "Papyrus Containing the Spell…" is *Ithyphallic* (2007, Kollias), not *In Their Darkened Shrines* (Laureano). `gearTimeline` lists *Fury & Flames* under Roddy and calls his Nile stint "live drummer" (Wikipedia: session drummer on *Black Seeds of Vengeance*, 2000).
+  - `martin-lopez.js` `deliverance-drum-setup`: "Rattlesnake — Ghost Reveries" is not on the album's track list.
+  - `martin-axenrot.js` `watershed-drum-setup`: "The Lotus Eater" labeled "Single"; Wikipedia lists Porcelain Heart and Burden as the singles.
+- Checked and correct: Garstka (all rows), Lopez (all other rows), Axenrot (other rows), Hoglan (Crystal Mountain, The Merciless Truth, Love?, Thunderhorse), Roddy (King of All Kings, I, Monarch).
+- Not verified: Koperweis's three Entheos rows — Wikipedia has no track lists for *Primal* or *Time Will Take Us All*.
+- Source caveat unchanged: Wikipedia personnel lists, not liner notes.
+- Why one proposal with the bank at 26: the remaining leads either overlap an open review (#11882 Reinert) or an open Ågren issue (#11871 covers the *Empath* article), or are unrendered.
+
+### Open proposals waiting on CEO triage
+- #11884 — filed this run
+- #11868–#11873, #11882, #11883 already `ai-fix`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Rendered article fields only: scan `evolution.content`, `intro`, `sections[]`, `faq` in `albumArticles/*` for tenure/album claims that disagree with `bands.js` (the Hoglan pattern). Skip `playingStyle`, `legacy`, article `gearTimeline`.
+2. After #11824 merges: re-run `node scripts/verify-youtube-ids.cjs --titles`, expect zero rows. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+3. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Nicko McBrain, Mangini `snares.js`; Koperweis tenure (2009 vs 2010). Reinert `endorsementNews.js`/`extendedBios.js` only after #11882 closes.
+4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
+5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+6. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.

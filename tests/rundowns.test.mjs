@@ -12,10 +12,11 @@ import {
   podcast,
   validateTranscript,
   videoId,
-  videoTranscript,
   watch,
 } from '../scripts/rundowns/sources.mjs';
 import { publisherEpisodes } from '../scripts/rundowns/feeds.mjs';
+import { parseExport, packExport, unpackExport } from '../scripts/rundowns/brave.mjs';
+import { captionReport } from '../scripts/rundowns/caption-report.mjs';
 import { analyze, conflictingRevision, seenSource } from '../scripts/rundowns/review.mjs';
 import {
   collect,
@@ -164,38 +165,14 @@ test('discovery survives failed search, parks unknowns, revisits them, and keeps
   assert.throws(() => readIndex(JSON.stringify({ ...db, rows: [{ ...row, raw: 'speech' }] })));
 });
 
-test('transcript intake rejects malformed, sparse, out-of-order and partial provider output', async () => {
+test('transcript intake rejects bad timing and sparse evidence and cannot switch on a video API', () => {
   assert.equal(transcript.duration, 39);
   assert.throws(() => captions(vtt.replace('00:20.000', '00:01.000')));
   assert.throws(() => captions(vtt.replace('00:39.000', '99:39.000')));
-  assert.throws(() => validateTranscript({ ...transcript, cues: transcript.cues.slice(0, 3) }, 'video'));
-  const config = { key: 'fixture', model: 'gemini-test' };
-  const result = await videoTranscript(id, config, async (url, options) => {
-    assert.equal(new URL(url).hostname, 'generativelanguage.googleapis.com');
-    assert.equal(options.headers['x-goog-api-key'], 'fixture');
-    const body = JSON.parse(options.body);
-    assert.equal(body.store, false);
-    assert.equal(body.input[1].uri, watch(id));
-    assert.doesNotMatch(options.body, /fixture|CLAUDE|SECRET-SPEECH/);
-    return json({
-      status: 'completed',
-      steps: [{ type: 'model_output', content: [{ type: 'text', text: JSON.stringify(transcript) }] }],
-    });
-  });
-  assert.equal(result.kind, 'video');
-  await assert.rejects(
-    videoTranscript(id, config, async () =>
-      json({
-        status: 'completed',
-        outputs: [{ type: 'text', text: JSON.stringify({ ...transcript, duration: 320 }) }],
-      })
-    )
-  );
-  await assert.rejects(videoTranscript(id, config, async () => json({ status: 'failed' })));
-  assert.equal(route(row, configuration({ METALFORGE_RUNDOWN_VIDEO_KEY: 'alone' })), undefined);
+  assert.throws(() => validateTranscript({ ...transcript, cues: transcript.cues.slice(0, 3) }, 'captions'));
   assert.equal(
     route(row, configuration({ RUNDOWN_VIDEO_MODEL: 'gemini-test', METALFORGE_RUNDOWN_VIDEO_KEY: 'key' })),
-    'video'
+    undefined
   );
 });
 
@@ -410,7 +387,12 @@ test('a publisher podcast has its own clock and cannot date a live show by itsel
 
 const researchOpts = {
   ...base,
-  config: { video: {} },
+  config: {
+    audio: true,
+    episodes: Object.fromEntries(
+      [id, 'mCjtITqTfgc', 'pdJhTsVfFH0'].map(key => [key, { url: 'https://example.com/audio' }])
+    ),
+  },
   choose: () => artist,
   history: () => [],
   entriesFor: () => entries,
@@ -467,6 +449,7 @@ test('an accepted draft is only marked proposed after a successful issue, and re
   writeFileSync(state, JSON.stringify({ ...empty(), rows: [row] }));
   const options = {
     ...researchOpts,
+    config: { brave: { id, slug: artist.slug, transcript } },
     folder,
     lookup: async () => {
       throw Error('no new source');
@@ -602,4 +585,91 @@ console.log(JSON.stringify({subtype:'success',is_error:false,result:JSON.stringi
   assert.equal(read(file('filed')), issued);
   assert.equal(read(log), '[]');
   assert.equal(readIndex(read(state)).rows[0].status, 'pending');
+});
+const exported = [
+  'YouTube transcript',
+  'Video ID: ' + id,
+  'Language: en',
+  'Captions: auto-generated',
+  '',
+  '[0:00] Dave Mustaine here with our 2022 live tour guide.',
+  '[0:09] I use Test Drive in my rack only on this run of shows.',
+  '[0:09] These two rows share a start time.',
+  '[0:20] SECRET-SPEECH Do not copy these words into any public output ever.',
+  '[0:38] Here is a guest demonstrating his own separate effects pedals.',
+].join('\n');
+
+test('Brave import joins repeated starts, validates identity, caps age, and isolates the two instruments', () => {
+  const text = parseExport(exported, id);
+  assert.equal(text.cues.length, 4);
+  assert.match(text.cues[1][2], /share a start/);
+  assert.equal(text.cues[1][0], 9);
+  assert.throws(() => parseExport(exported, 'pdJhTsVfFH0'));
+  assert.throws(() => parseExport(exported.replace('0:20', '0:08'), id));
+  assert.throws(() => parseExport(exported.replace('0:20', '0:88'), id));
+  const now = Date.now();
+  const packet = packExport('guitar', artist.slug, id, exported, now);
+  assert.throws(() => unpackExport(packet, 'drums', now), /invalid Brave/);
+  assert.throws(() => unpackExport(packet, 'guitar', now + 86400000), /expired/);
+  assert.throws(() => unpackExport('SECRET-SPEECH', 'guitar', now), /invalid Brave/);
+  const config = configuration({ RUNDOWN_BRAVE_PACKET: packet }, 'guitar');
+  assert.equal(route(row, config), 'captions');
+  assert.equal(route({ ...row, slug: 'wrong-player' }, config), undefined);
+  assert.equal(route({ ...row, id: 'pdJhTsVfFH0' }, config), undefined);
+});
+
+test('manual Claude checks return validated labels and time offsets without transcript, model prose or repository writes', async () => {
+  const packet = packExport('guitar', artist.slug, id, exported);
+  const responses = [
+    facts,
+    verdict,
+    { checks: [{ category: 'Pedals', cue: 1, finding: 'gap', other: 'SECRET-SPEECH' }] },
+  ];
+  const before = read('.agents/seo/guitar-rundowns.json');
+  const result = await captionReport('guitar', packet, { lookup: async () => meta, ask: () => responses.shift() });
+  assert.equal(result.reads, 3);
+  assert.equal(result.status, 'approved');
+  assert.deepEqual(result.pointers, [{ category: 'Pedals', seconds: 9, finding: 'gap' }]);
+  assert.equal(result.evidence.items[0].seconds, 9);
+  assert.doesNotMatch(JSON.stringify(result), /SECRET-SPEECH|Test Drive|Dave Mustaine|Rack switching/);
+  assert.equal(read('.agents/seo/guitar-rundowns.json'), before);
+  await assert.rejects(
+    captionReport('guitar', packet, {
+      lookup: async () => meta,
+      ask: () => ({ skip: true, checks: [{ cue: 0, category: 'Pedals', finding: 'SECRET-SPEECH' }] }),
+    })
+  );
+  await assert.rejects(
+    captionReport('drums', packet, {
+      lookup: async () => meta,
+      ask: () => {
+        throw Error('wrong lane');
+      },
+    }),
+    /invalid Brave/
+  );
+});
+test('a publisher-confirmed matching year may date an interview but never a concert or session', () => {
+  const opts = {
+    ...base,
+    meta: { ...meta, title: 'Dave Mustaine rig rundown' },
+    episode: { slug: artist.slug, channel: meta.channel, year: 2022 },
+  };
+  const interview = { ...facts, yearCue: -1, context: 'Interview' };
+  const accepted = { ...verdict, entry: -1, context: 'Interview' };
+  assert.equal(analyze({ ...opts, ask: reply(interview, accepted) }).status, 'approved');
+  assert.throws(() =>
+    analyze({ ...opts, episode: { ...opts.episode, channel: 'Other' }, ask: reply(interview, accepted) })
+  );
+  assert.throws(() => analyze({ ...opts, ask: reply({ ...facts, yearCue: -1 }) }));
+});
+test('Gemini is disconnected and the Brave-only dispatch has no publishing or checkout credentials', () => {
+  const workflow = read('.github/workflows/gear-editor.yml');
+  const report = workflow.split('  check-captions:\n')[1];
+  assert.doesNotMatch(workflow, /GEMINI|RUNDOWN_VIDEO/);
+  assert.match(report, /contents: read/);
+  assert.match(report, /persist-credentials: false/);
+  assert.match(report, /node scripts\/rundowns\/caption-report\.mjs/);
+  assert.doesNotMatch(report, /GH_TOKEN|contents: write|git push|git commit|secret set/);
+  assert.match(workflow, /!inputs\.review_brave_only/);
 });

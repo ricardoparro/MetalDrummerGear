@@ -43,26 +43,20 @@ video directly, it goes back through the transcript checks.
 
 ## Where the speech comes from
 
-The loop uses the first available route below. Never paste tokens or speech
+The loop uses the first available route below. Gemini is disconnected. Never paste tokens or speech
 into a public issue or commit subtitle files.
 
+- **Brave exports.** An operator selects individual captioned videos in Brave.
+  The importer verifies each export against its video ID and roster match,
+  combines caption lines with equal times and keeps the original start times.
+  The hosted runner can receive one private input per instrument. It has no
+  access to your browser session and cannot operate Brave on your Mac.
 - **Supplied subtitles.** Set `RUNDOWN_CAPTIONS` to a private directory
   containing authorized WebVTT files named `<video-id>.vtt`. This is a local
   option. The hosted runner does not have access to a laptop directory.
-- **Public YouTube video.** To activate this optional provider, set the Actions
-  secret `METALFORGE_RUNDOWN_VIDEO_KEY` and repository variable
-  `METALFORGE_RUNDOWN_VIDEO_MODEL` to a Gemini model supporting
-  [YouTube URL input](https://ai.google.dev/gemini-api/docs/video-understanding#youtube).
-  This is a separate Google service with its own terms, limits and possible
-  charges. Both settings are required. The request sends only the public
-  video URL and a fixed transcription instruction with `store: false`.
-  Unavailable, partial and malformed responses cannot become evidence.
-  The [YouTube captions API](https://developers.google.com/youtube/data/reference/rest/v3/captions/download)
-  requires permission to edit the video's captions.
 - **Publisher podcast.** The default hosted route checks the
   [Premier Guitar](https://feeds.captivate.fm/rig-rundowns/) and
-  [Modern Drummer](https://feeds.blubrry.com/feeds/3870550.xml) feeds when the
-  video provider is off. Require a matching publisher, artist and embedded or
+  [Modern Drummer](https://feeds.blubrry.com/feeds/3870550.xml) feeds. Require a matching publisher, artist and embedded or
   explicitly linked video. A few separately verified matches are pinned in
   `sources.mjs`. For an eligible match, the runner installs faster-whisper
   and a pinned multilingual small model on demand. The decoder only reads
@@ -82,7 +76,7 @@ any correction. Re-listen to the named speaker and verify time codes.
 - The search, extraction and review calls use the primary
   `CLAUDE_CODE_OAUTH_TOKEN` and the existing `METALFORGE_CONTENT_MODEL`
   setting (default `claude-fable-5-2`). Only the scout has WebSearch. The
-  transcript sessions receive no tools, shell, GitHub token or video key.
+  transcript sessions receive no tools, shell or GitHub token.
   The CLI starts in a fresh temporary directory each time. The ordinary
   web editor retains its existing fallback. No billing settings change.
   [Enabled Claude usage credits](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
@@ -101,8 +95,44 @@ any correction. Re-listen to the named speaker and verify time codes.
   as artifacts or written into the index. Proposals contain original short
   answers and evidence references.
 - To disable all new processing set `METALFORGE_RUNDOWNS=off` in Actions
-  variables. The original gear editor continues. Remove the video model variable
-  to switch off only Google video processing. No additional cron is needed.
+  variables. The original gear editor continues. No additional cron is needed.
+
+## Reviewing individual Brave exports
+
+Use the browser transcript export on an authorized YouTube watch page. Keep
+the timed text file in private temporary storage outside the checkout.
+The file must have the YouTube transcript header, video ID, language, caption
+type and a start time on each line. Review the titles and IDs before staging.
+
+```sh
+node scripts/rundowns/brave.mjs --check drums charlie-benante npWIjH3HraQ "$DRUM_EXPORT"
+node scripts/rundowns/brave.mjs --check guitar stephen-carpenter mCjtITqTfgc "$GUITAR_EXPORT"
+```
+
+For a hosted check, rerun with `--stage` on the owner’s Mac. This sends
+the compressed input by stdin to GitHub's encrypted Actions secrets for
+MetalForge. The importer refuses to overwrite an existing slot. Use the
+read-only dispatch for immediate results even when proposals are held.
+
+```sh
+gh workflow run gear-editor.yml --ref main -f review_brave_only=true
+```
+
+The check has read-only repository access. It runs the normal extraction and
+review and a separate audit of the profile. A rejected candidate can still
+yield a pointer for investigation. The output contains identifiers, decisions,
+counts, categories and timestamps only. No proposal is filed or scheduled
+by this check. While staged, the regular editor can independently consider
+the same input under its ordinary queue and SEO controls.
+
+Clear only the temporary slots you created once the requested review
+finishes, then remove the private temporary copies. The importer rejects
+inputs 24 hours after staging. Expiry does not delete the GitHub secrets.
+
+```sh
+gh secret delete METALFORGE_RUNDOWN_DRUMS --repo ricardoparro/MetalDrummerGear
+gh secret delete METALFORGE_RUNDOWN_GUITAR --repo ricardoparro/MetalDrummerGear
+```
 
 ## Read-only checks
 

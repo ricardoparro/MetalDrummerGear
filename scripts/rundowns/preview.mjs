@@ -10,7 +10,7 @@ const catalogs = { drums: drumCatalog, guitar: guitarists };
 const today = new Date().toISOString().slice(0, 10);
 
 async function preview([command, lane, id, slug]) {
-  const config = configuration();
+  const config = configuration(process.env, lane);
   if (!command) {
     for (const [instrument, people] of Object.entries(catalogs)) {
       const db = { version: 1, window: null, rows: [] };

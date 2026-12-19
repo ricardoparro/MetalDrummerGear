@@ -10,10 +10,10 @@ import {
   seeds,
   validId,
   videoId,
-  videoTranscript,
   whisper,
 } from './sources.mjs';
 import { analyze, claude, seenSource } from './review.mjs';
+import { unpackExport } from './brave.mjs';
 import { publisherEpisodes } from './feeds.mjs';
 
 const day = 86400000;
@@ -143,36 +143,39 @@ export async function collect(db, { lane, people, today, slot, search = discover
   return stats;
 }
 
-export function configuration(env = process.env) {
-  const key = env.METALFORGE_RUNDOWN_VIDEO_KEY;
-  const model = env.RUNDOWN_VIDEO_MODEL;
-  return {
-    folder: env.RUNDOWN_CAPTIONS,
-    audio: env.RUNDOWN_PODCASTS === '1',
-    video: key && model ? { key, model } : undefined,
-  };
+export function configuration(env = process.env, lane) {
+  const config = { folder: env.RUNDOWN_CAPTIONS, audio: env.RUNDOWN_PODCASTS === '1' };
+  if (env.RUNDOWN_BRAVE_PACKET) {
+    try {
+      config.brave = unpackExport(env.RUNDOWN_BRAVE_PACKET, lane);
+    } catch {
+      console.log('::warning::Expired or invalid Brave input. Ignoring it.');
+    }
+  }
+  return config;
+}
+
+function fromBrave(row, config) {
+  return config.brave?.id === row.id && config.brave.slug === row.slug;
 }
 
 export function route(row, config) {
   check(validId(row.id));
   if (config.folder && existsSync(join(config.folder, row.id + '.vtt'))) return 'captions';
-  if (config.video) return 'video';
+  if (fromBrave(row, config)) return 'captions';
   const pair = (config.episodes || episodes)[row.id];
   if (config.audio && pair?.url && (!pair.slug || pair.slug === row.slug)) return 'podcast';
 }
 
-export async function receive(
-  row,
-  { artist, config, lookup = metadata, readVideo = videoTranscript, readAudio = podcast, asr = whisper }
-) {
+export async function receive(row, { artist, config, lookup = metadata, readAudio = podcast, asr = whisper }) {
   check(artist.slug === row.slug);
   const meta = await lookup(row.id);
   check(meta.id === row.id && matches(meta, [artist]).length === 1);
   const mode = route(row, config);
   const episode = (config.episodes || episodes)[row.id];
   let transcript;
-  if (mode === 'captions') transcript = localFile(config.folder, row.id);
-  else if (mode === 'video') transcript = await readVideo(row.id, config.video);
+  if (mode === 'captions')
+    transcript = fromBrave(row, config) ? config.brave.transcript : localFile(config.folder, row.id);
   else if (mode === 'podcast') transcript = await readAudio(meta, row.slug, asr, episode);
   else return;
   check(transcript.kind === mode);
@@ -196,7 +199,7 @@ export function eligibleRows(db, today, config) {
           (row.status === 'unavailable' && Date.parse(today) - Date.parse(row.checked) >= day)) &&
         route(row, config)
     )
-    .sort((a, b) => a.added.localeCompare(b.added));
+    .sort((a, b) => Number(fromBrave(b, config)) - Number(fromBrave(a, config)) || a.added.localeCompare(b.added));
 }
 
 export async function research(
@@ -285,7 +288,7 @@ export async function prepare({
   entriesFor,
   folder = '.agents/seo',
   summary,
-  config = configuration(),
+  config = configuration(process.env, lane),
   search,
   lookup,
   inspectOne,
@@ -294,11 +297,11 @@ export async function prepare({
   const path = join(folder, lane + '-rundowns.json');
   const db = readIndex(readFileSync(path, 'utf8'));
   if (db.window === today + '/' + slot) return;
-  let extra = [];
-  if (config.audio && !config.video) {
+  const extra = config.brave ? [config.brave.id] : [];
+  if (config.audio) {
     try {
       const syndicated = await feeds(lane, people);
-      extra = Object.keys(syndicated);
+      extra.push(...Object.keys(syndicated));
       config = { ...config, episodes: { ...syndicated, ...episodes } };
     } catch {
       console.log('::warning::Publisher feed unavailable. Using verified episode matches only.');

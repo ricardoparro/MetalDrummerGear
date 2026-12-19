@@ -66,7 +66,7 @@ jobs:
       matrix:
         instrument: [drums, guitar]
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
         with:
@@ -75,9 +75,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Prepare optional publisher audio support
+        id: audio
+        if: vars.METALFORGE_RUNDOWNS != 'off'
+        continue-on-error: true
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - run: npm install -g @anthropic-ai/claude-code@2.1.348
       - name: Review one existing profile
         env:
+          RUNDOWN_RESEARCH: ${{ vars.METALFORGE_RUNDOWNS == 'off' && '0' || '1' }}
+          RUNDOWN_PODCASTS: ${{ steps.audio.outcome == 'success' && '1' || '0' }}
+          RUNDOWN_INSTALL_ASR: '1'
+          RUNDOWN_VIDEO_MODEL: ${{ vars.METALFORGE_RUNDOWN_VIDEO_MODEL }}
+          METALFORGE_RUNDOWN_VIDEO_KEY: ${{ secrets.METALFORGE_RUNDOWN_VIDEO_KEY }}
           CLAUDE_MODEL: ${{ vars.METALFORGE_CONTENT_MODEL || 'claude-fable-5-2' }}
           GEAR_PACE: ${{ vars.METALFORGE_GEAR_PACE || 'adaptive' }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -86,6 +98,7 @@ jobs:
         run: node .agents/scripts/rig-editor.mjs ${{ matrix.instrument }}
       - name: Save review rotation
         run: |
+          git add .agents/seo/drums-rundowns.json .agents/seo/guitar-rundowns.json
           git add .agents/seo/rig-reviews.json .agents/seo/drum-reviews.json .agents/seo/gear-activity.json
           if ! git diff --cached --quiet; then
             git config user.name "Ricardo Parro"

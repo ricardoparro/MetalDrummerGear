@@ -79,7 +79,12 @@ or property is needed. The sitewide reports continue to cover the full drum arch
   issues, on stale or incomplete GA4 and Search Console reports, during a
   search decline alert or if the last scheduled search monitor has failed
   or is over 18 hours old. These checks run again before filing.
-- Research can use only web tools. A useful draft names the artist, year and
+- [YouTube rundown research](rundowns.md) uses the same three windows and
+  proposal limits. It checks public video metadata, matches available transcripts
+  and asks two independent Claude sessions to extract and review dated gear.
+  Disputed setups stay out of the publication queue. The job summary shows
+  which videos are waiting for transcripts.
+- General research can use only web tools. A useful draft names the artist, year and
   gear in up to 70 words, with a direct primary source and a specific passage.
   The editor records a skip when evidence is weak. CEO and Roadie verify the
   evidence independently before a change can ship. Preserve the canonical

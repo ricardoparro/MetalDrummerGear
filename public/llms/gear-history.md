@@ -845,9 +845,9 @@ Derek Roddy's 2005 setup behind Hate Eternal's I, Monarch — one of death metal
 
 Dirk Verbeuren's 2022 setup recorded his actual Grammy-nominated studio debut with Megadeth, "The Sick, the Dying... and the Dead!" — the first Megadeth album built around him from the ground up, six years after he joined the band's touring lineup in 2016.
 
-### Soilwork Era (1998–2016)
+### Soilwork Era (2004–2016)
 
-- **Notable:** Verbeuren spent 18 years as Soilwork's drummer, recording albums including "A Predator's Portrait" (2001), "Natural Born Chaos" (2002), and "Stabbing the Drama" (2005), establishing himself as one of melodic death metal's premier technical drummers before joining Megadeth.
+- **Notable:** Verbeuren spent twelve years (2004–2016) as Soilwork's drummer, recording albums including "Stabbing the Drama" (2005), "The Living Infinite" (2013), and "The Ride Majestic" (2015), establishing himself as one of melodic death metal's premier technical drummers before joining Megadeth.
 
 ### The Sick, the Dying... and the Dead! Era (2022)
 

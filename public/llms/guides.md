@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-18 · Source: https://metalforge.io
+> Last updated: 2026-12-19 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -3373,16 +3373,15 @@ Van Poederooyen's technique is built around serving the song across an unusually
 ### Signature Patterns
 
 - **Drive-Over-Speed Double Bass** (140-170 BPM, Intermediate-Advanced): Van Poederooyen's double bass on tracks like "Kingdom" and "Truth" prioritizes forward momentum and lock with the guitar riff over raw tempo — a groove-first approach rather than a blast-beat mentality.
-- **Whisper-to-Wall Dynamic Shift** (Variable, Advanced): A hallmark of the Deconstruction/Ghost era: shifting within a single arrangement from near-silent brushed or rim-click textures to full-intensity blast-driven sections without losing time or feel.
-- **Orchestral Prog Fills** (Variable, Intermediate): On sprawling, arrangement-heavy tracks like those on "Empath," Van Poederooyen uses cascading tom fills and cymbal swells that follow the orchestration rather than filling every bar, leaving space for strings, choir, and layered guitars.
+- **Whisper-to-Wall Dynamic Shift** (Variable, Advanced): A hallmark of his Devin Townsend Project work: shifting within a single arrangement from near-silent brushed or rim-click textures to full-intensity blast-driven sections without losing time or feel.
+- **Orchestral Prog Fills** (Variable, Intermediate): On sprawling, arrangement-heavy tracks like those on "Z²: Dark Matters / Sky Blue," Van Poederooyen uses cascading tom fills and cymbal swells that follow the orchestration rather than filling every bar, leaving space for strings, choir, and layered guitars.
 
 ### Key Songs to Study
 
-- *Kingdom* (Addicted, 2009) — Driving double-bass groove locked tightly to the riff
-- *Deconstruction* (Deconstruction, 2011) — One of prog-metal's most demanding full-album performances
-- *Ghost* (Ghost, 2011) — The dynamic opposite of Deconstruction — recorded the same year
-- *Truth* (Epicloud, 2012) — Accessible heavy rock with powerful, song-serving double bass
-- *Genesis* (Empath, 2019) — Orchestral prog complexity handled with restraint and dynamic control
+- *Kingdom* (Epicloud, 2012) — Driving double-bass groove locked tightly to the riff
+- *Stand* (Deconstruction, 2011) — One of the Deconstruction tracks he drummed — the album's drum chair is split with Dirk Verbeuren
+- *Ziltoid Goes Home* (Z², 2014) — From the Dark Matters half of the Z² double album, with Van Poederooyen on drums
+- *Truth* (Transcendence, 2016) — Opening track of Transcendence — a re-recording of the song from Townsend's Infinity
 
 ### Gear Setup
 

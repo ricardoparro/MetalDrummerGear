@@ -86,7 +86,8 @@ test('fetch only final data, enforce complete property dates, and propagate API 
   } } };
   const report = await readDaily(client, 'site', '2026-12-27');
   assert.equal(report.end, '2026-12-24');
-  assert.equal(requests.length, 5);
+  assert.equal(requests.length, 6);
+  assert.match(requests.at(-1).dimensionFilterGroups[0].filters[0].expression, /guitar\/\[/);
   assert.ok(requests.every(r => r.dataState === 'final' && r.dimensions[0] === 'date'));
   assert.ok(!requests[0].dimensionFilterGroups);
   assert.equal(evaluate(report).message, null);

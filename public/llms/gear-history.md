@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-15 · 71 drummers covered
+> Last updated: 2026-12-19 · 71 drummers covered
 
 ---
 
@@ -2183,11 +2183,11 @@ Mikkey Dee's 1993 setup behind Motörhead's Bastards — his studio debut with t
 
 ---
 
-## Morgan Ågren — Devin Townsend Project
+## Morgan Ågren — Mats/Morgan Band
 
-**Active:** 1981–present | **Iconic era:** Epicloud (2012)
+**Active:** 1981–present | **Iconic era:** Casualties of Cool (2014)
 
-Morgan Ågren's 2012 setup behind the Devin Townsend Project's Epicloud captures the gear behind one of progressive drumming's most credentialed figures — personally selected by Frank Zappa to sit in with his band for one Stockholm concert at just 20 years old in 1988, an endorsement Zappa rarely extended lightly.
+Morgan Ågren's 2012 setup captures the gear behind one of progressive drumming's most credentialed figures — personally selected by Frank Zappa to sit in with his band for one Stockholm concert at just 20 years old in 1988, an endorsement Zappa rarely extended lightly.
 
 ### Self-Taught Prodigy / Umeå Underground Era (1981–1989)
 
@@ -2213,8 +2213,8 @@ Morgan Ågren's 2012 setup behind the Devin Townsend Project's Epicloud captures
 
 **Price Evolution:**
 - 1988: $1,500 (Zappa Guest Appearance) — Selected by Frank Zappa to sit in with his band for one Stockholm concert at age 20, playing a modest professional kit
-- 2012: $11,448 (Original Purchase) — Epicloud recorded — signed to Sonor SQ2 Beech kit and Sonor Giant Step double pedal alongside the existing Paiste Signature / 2002 Series cymbal setup
-- 2026: $16,334 (Current adjusted) — Inflation-adjusted value of the 2012 Epicloud-era Sonor / Paiste Signature setup
+- 2012: $11,448 (Original Purchase) — Signed to Sonor: SQ2 Beech kit and Giant Step double pedal alongside the existing Paiste Signature / 2002 Series cymbals
+- 2026: $16,334 (Current adjusted) — Inflation-adjusted value of the 2012 Sonor / Paiste setup
 
 **Sources:**
 - Sonor SQ2 Custom Catalog (2012)
@@ -3133,7 +3133,7 @@ Waltteri Väyrynen's setup around Opeth's The Last Will and Testament (2024) —
 | Mike Mangini | A Dramatic Turn of Events (2011) | $12,356 | ~$17,998 |
 | Mike Portnoy | Images and Words (1992) | $5,100 | ~$11,908 |
 | Mikkey Dee | Bastards (1993) | $4,500 | ~$10,202 |
-| Morgan Ågren | Epicloud (2012) | $11,448 | ~$16,334 |
+| Morgan Ågren | Casualties of Cool (2014) | $11,448 | ~$16,334 |
 | Navene Koperweis | Weightless (2011) | $5,828 | ~$8,316 |
 | Nick Augusto | In Waves (2011) | $8,273 | ~$12,051 |
 | Nick Barker | Death Cult Armageddon (2003) | $6,400 | ~$11,395 |

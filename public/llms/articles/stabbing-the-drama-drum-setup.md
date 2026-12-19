@@ -18,7 +18,7 @@ Recorded and mixed at Fascination Street Recordings with additional drum trackin
 
 Verbeuren's arrival marked a noticeable shift in Soilwork's rhythmic identity. Where Henry Ranta had anchored the band's earlier, more straightforward melodic death metal grooves, Verbeuren brought the jazz-informed precision and stamina he had developed in the European extreme metal scene, layering intricate fills and rapid double bass work into songs built around Björn "Speed" Strid's increasingly melodic vocal hooks. Tracks like the title cut "Stabbing the Drama," the driving "Nerve," and "One with the Flies" showcase a drummer settling into a new band while immediately raising its technical ceiling.
 
-The album reached #52 on the German Albums Chart and drew strong reviews, including four out of five stars from AllMusic, cementing Soilwork's status as one of the era's most consistent melodic death metal acts. It was also the last album for a time to feature longtime guitarist Peter Wichers, who departed after the supporting tour before rejoining the band in 2008. This article breaks down the gear Dirk Verbeuren used to record his first Soilwork album — the foundation of the sound he would refine across five more studio releases before joining Megadeth in 2016.
+The album reached #52 on the German Albums Chart and drew strong reviews, including four out of five stars from AllMusic, cementing Soilwork's status as one of the era's most consistent melodic death metal acts. It was also the last album for a time to feature longtime guitarist Peter Wichers, who departed after the supporting tour before rejoining the band in 2008. This article breaks down the gear Dirk Verbeuren used to record his first Soilwork album — the foundation of the sound he would refine across four more studio albums before joining Megadeth in 2016.
 
 ## Gear Breakdown
 
@@ -53,7 +53,7 @@ The combination of the Fascination Street tracking room and Dug-Out Studios' dru
 
 The 14" Byzance Dark hi-hats provided the fast, articulate foundation for his technical patterns, while the paired 16" and 18" Traditional crashes gave him a range of accent weights for the album's shifts between aggressive verses and hook-driven choruses. The 20" Byzance ride's clear bell definition cuts through during the record's more melodic, mid-tempo sections, where Verbeuren's dynamic control is most audible.
 
-The 18" Byzance China rounds out the setup, delivering the trashy, explosive accent that punctuates riff changes throughout tracks like "Nerve" and "Observation Slave." This same dark-cymbal philosophy would remain a constant across Verbeuren's catalogue, from his earliest Soilwork sessions through his Grammy-winning work with Megadeth a decade later.
+The 18" Byzance China rounds out the setup, delivering the trashy, explosive accent that punctuates riff changes throughout tracks like "Nerve" and "Observation Slave." This same dark-cymbal philosophy would remain a constant across Verbeuren's catalogue, from his earliest Soilwork sessions through his Grammy-nominated work with Megadeth years later.
 
 ## Where Dirk Verbeuren's Technical Signature Began
 
@@ -63,7 +63,7 @@ The 18" Byzance China rounds out the setup, delivering the trashy, explosive acc
 The Tama Starclassic Performer kit, Meinl Byzance cymbals, and Iron Cobra pedals Verbeuren used on this album established brand relationships that lasted the rest of his career. Two decades later, he's still a Tama and Meinl artist — the specific models have evolved, but the core sonic philosophy traces directly back to these 2004 sessions.
 
 **A Career-Long Arc:**
-"Stabbing the Drama" opens a run of six studio albums Verbeuren recorded with Soilwork between 2005 and 2015, before he departed for Megadeth in 2016. For the album that introduced his playing to a global thrash metal audience, see the [The Sick, the Dying... and the Dead! Drum Setup article](/articles/the-sick-the-dying-and-the-dead-drum-setup) — his actual Megadeth studio debut. For his complete gear evolution across both bands, visit the [Dirk Verbeuren drummer profile](/drummer/dirk-verbeuren).
+"Stabbing the Drama" opens a run of five studio albums Verbeuren recorded with Soilwork between 2005 and 2015, before he departed for Megadeth in 2016. For the album that introduced his playing to a global thrash metal audience, see the [The Sick, the Dying... and the Dead! Drum Setup article](/articles/the-sick-the-dying-and-the-dead-drum-setup) — his actual Megadeth studio debut. For his complete gear evolution across both bands, visit the [Dirk Verbeuren drummer profile](/drummer/dirk-verbeuren).
 
 ## Key Facts
 
@@ -72,7 +72,7 @@ The Tama Starclassic Performer kit, Meinl Byzance cymbals, and Iron Cobra pedals
 - Produced by Jens Bogren & Daniel Bergstrand
 - Reached #52 on the German Albums Chart; four out of five stars from AllMusic
 - Tama Starclassic Performer kit with Meinl Byzance cymbals
-- First of six Soilwork studio albums recorded by Verbeuren before joining Megadeth in 2016
+- First of five Soilwork studio albums recorded by Verbeuren before joining Megadeth in 2016
 - Tama Starclassic Performer — birch/maple hybrid shells
 - Single 22" bass drum with double pedal, carried forward for most of his career
 - Compact rack tom pairing for fast fill transitions
@@ -88,7 +88,7 @@ A: For his 2005 studio debut with Soilwork, Dirk Verbeuren played a Tama Starcla
 
 **Q: Was 'Stabbing the Drama' Dirk Verbeuren's first album with Soilwork?**
 
-A: Yes. Dirk Verbeuren joined Soilwork in 2004, replacing outgoing drummer Henry Ranta, and 'Stabbing the Drama' (released March 8, 2005) was his first studio recording with the band. He went on to record five more studio albums with Soilwork — 'Sworn to a Great Divide' (2007), 'The Panic Broadcast' (2010), 'The Living Infinite' (2013), and 'The Ride Majestic' (2015) — before departing in 2016 to become Megadeth's full-time drummer. See the [What's In Dirk Verbeuren's Kit article](/articles/whats-in-dirk-verbeurens-kit) for the full arc of his career.
+A: Yes. Dirk Verbeuren joined Soilwork in 2004, replacing outgoing drummer Henry Ranta, and 'Stabbing the Drama' (released March 8, 2005) was his first studio recording with the band. He went on to record four more studio albums with Soilwork — 'Sworn to a Great Divide' (2007), 'The Panic Broadcast' (2010), 'The Living Infinite' (2013), and 'The Ride Majestic' (2015) — before departing in 2016 to become Megadeth's full-time drummer. See the [What's In Dirk Verbeuren's Kit article](/articles/whats-in-dirk-verbeurens-kit) for the full arc of his career.
 
 **Q: Who produced Soilwork's 'Stabbing the Drama'?**
 
@@ -116,4 +116,4 @@ A: On 'Stabbing the Drama,' Verbeuren played a Tama Starclassic Performer kit wi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

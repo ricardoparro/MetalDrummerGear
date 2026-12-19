@@ -9,9 +9,9 @@
 
 ## Overview
 
-Dirk Verbeuren represents something rare in metal drumming: a musician who seamlessly transitioned between two completely different subgenres at the highest level. After 18 years anchoring Soilwork's melodic death metal assault, he stepped into one of the most demanding seats in metal — drummer for Megadeth, one of thrash metal's Big Four.
+Dirk Verbeuren represents something rare in metal drumming: a musician who seamlessly transitioned between two completely different subgenres at the highest level. After twelve years anchoring Soilwork's melodic death metal assault, he stepped into one of the most demanding seats in metal — drummer for Megadeth, one of thrash metal's Big Four.
 
-Born January 8, 1975, in Belgium, Verbeuren developed his craft through years of European metal scenes before joining Soilwork in 1998. Chris Adler (Lamb of God) recorded the drum parts for Megadeth's 2016 album "Dystopia," but scheduling conflicts kept him from touring it. Dave Mustaine turned to Verbeuren instead, who took over touring duties in 2016 and was subsequently confirmed as the band's permanent drummer, proving himself night after night on the world's biggest metal stages.
+Born January 8, 1975, in Belgium, Verbeuren developed his craft through years of European metal scenes before joining Soilwork in 2004. Chris Adler (Lamb of God) recorded the drum parts for Megadeth's 2016 album "Dystopia," but scheduling conflicts kept him from touring it. Dave Mustaine turned to Verbeuren instead, who took over touring duties in 2016 and was subsequently confirmed as the band's permanent drummer, proving himself night after night on the world's biggest metal stages.
 
 What makes Dirk remarkable isn't just his technical ability — it's his versatility. He had to master decades of Megadeth classics, from the thrash fury of "Peace Sells" to the progressive complexity of "Rust in Peace," while bringing his own precision and power. His first full studio album with the band, "The Sick, the Dying... and the Dead!" (2022), showcased his complete integration into Megadeth's sound.
 
@@ -65,13 +65,13 @@ The 18" Byzance Brilliant China delivers the aggressive accent that defines thra
 Dirk Verbeuren didn't inherit Megadeth's drum throne — he earned it. When you join a band with the legacy of Gar Samuelson, Nick Menza, and countless other talented drummers, you're not just learning songs. You're becoming a steward of thrash metal history.
 
 **What Makes Dirk's Approach Work:**
-His 18 years with Soilwork gave him something invaluable: the technical precision of melodic death metal combined with the stamina to deliver night after night. When he plays "Tornado of Souls" or "Holy Wars," he honors the original performances while bringing his own power and clarity.
+His twelve years with Soilwork gave him something invaluable: the technical precision of melodic death metal combined with the stamina to deliver night after night. When he plays "Tornado of Souls" or "Holy Wars," he honors the original performances while bringing his own power and clarity.
 
 **The Gear Philosophy:**
 Dirk's setup is professional without being excessive. His Tama Starclassic delivers the projection and attack thrash requires. His Meinl cymbals add depth and complexity. His Speed Cobra pedals enable the footwork Megadeth demands. It's a working drummer's arsenal — chosen for reliability and sound, not flash.
 
 **The Belgian in the Big Four:**
-Verbeuren is one of the few European drummers to play in a Big Four band. This perspective — shaped by the Swedish metal scene, the European festival circuit, and nearly two decades of Soilwork's progressive melodeath — adds a unique flavor to Megadeth's sound. He's not trying to be Nick Menza; he's Dirk Verbeuren playing Megadeth songs.
+Verbeuren is one of the few European drummers to play in a Big Four band. This perspective — shaped by the Swedish metal scene, the European festival circuit, and twelve years of Soilwork's progressive melodeath — adds a unique flavor to Megadeth's sound. He's not trying to be Nick Menza; he's Dirk Verbeuren playing Megadeth songs.
 
 **For Drummers Today:**
 Study Dirk to understand what it means to serve a legacy while maintaining your identity. Notice how he interprets classic songs without copying note-for-note. Pay attention to his dynamic control — Megadeth isn't all blast beats, and Dirk knows when to pull back. Learn from his transition: sometimes the best career move is taking on a challenge that seems impossible.
@@ -87,7 +87,7 @@ The Big Four of thrash metal required drummers who could match the genre's found
 - Speed Cobra 910 pedals for precise double bass
 - First full Megadeth album: "The Sick, the Dying... and the Dead!" (2022)
 - Joined Megadeth in 2016 during the touring cycle for the Grammy-winning "Dystopia" (recorded by Chris Adler)
-- 18 years with Soilwork before joining Megadeth
+- Twelve years with Soilwork before joining Megadeth
 - Single bass drum setup with double pedal for mobility
 - Starclassic Maple for balanced attack and projection
 - Star-Cast mounting preserves tom resonance
@@ -127,4 +127,4 @@ A: Dirk Verbeuren's Tama Starclassic Maple shell pack is estimated at $4,500 to 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

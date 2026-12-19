@@ -16,7 +16,7 @@ Released September 2, 2022 on Dave Mustaine's own Tradecraft label via Universal
 
 That extended timeline let Verbeuren dig in as a contributor rather than just a performer: he earned his first Megadeth songwriting credits on the album, co-writing two of its tracks. The result is a record where his rhythmic fingerprint — precision double bass, jazz-informed dynamics inherited from his Soilwork years, and an ear for arrangement — is woven into the songs themselves, not just the performances of them.
 
-Commercially, the album became one of Megadeth's biggest successes: it debuted at #3 on the all-genre Billboard 200, the band's eighth top-10 album. The lead single, "We'll Be Back," reached #14 on Billboard's Hot Hard Rock Songs chart and earned Megadeth a nomination for the Grammy Award for Best Metal Performance at the 65th Grammy Awards (2023) — the band's second consecutive Verbeuren-era Grammy nomination, following "Dystopia's" win in 2017. "Soldier On!" and the title track followed as further singles, both charting on Hot Hard Rock Songs.
+Commercially, the album became one of Megadeth's biggest successes: it debuted at #3 on the all-genre Billboard 200, the band's eighth top-10 album. The lead single, "We'll Be Back," reached #14 on Billboard's Hot Hard Rock Songs chart and earned Megadeth a nomination for the Grammy Award for Best Metal Performance at the 65th Grammy Awards (2023) — following the win for the Chris Adler-recorded "Dystopia" in 2017. "Soldier On!" and the title track followed as further singles, both charting on Hot Hard Rock Songs.
 
 Mixed by Josh Wilbur and mastered by Ted Jensen at Sterling Sound, the album carries a heavier, more modern low end than "Dystopia" while keeping the same core mission: honor four decades of Megadeth's thrash legacy while pushing the band's most technically accomplished rhythm section forward. This article breaks down the gear Dirk Verbeuren used to record it.
 
@@ -89,7 +89,7 @@ A: As of 2026, Megadeth's most recent studio album is "The Sick, the Dying... an
 
 **Q: Did Megadeth win a Grammy for "We'll Be Back"?**
 
-A: No — "We'll Be Back" was nominated for the Grammy Award for Best Metal Performance at the 65th Grammy Awards (February 2023), but the award went to Ozzy Osbourne featuring Tony Iommi for "Degradation Rules." Other nominees that year included Ghost, Muse, and Turnstile. This marked Megadeth's second Verbeuren-era nomination in the category, following the band's actual win for "Dystopia" at the 59th Grammy Awards in 2017.
+A: No — "We'll Be Back" was nominated for the Grammy Award for Best Metal Performance at the 65th Grammy Awards (February 2023), but the award went to Ozzy Osbourne featuring Tony Iommi for "Degradation Rules." Other nominees that year included Ghost, Muse, and Turnstile. It followed the band's win for "Dystopia" — recorded by Chris Adler, not Verbeuren — at the 59th Grammy Awards in 2017.
 
 **Q: What drums does Dirk Verbeuren play on 'The Sick, the Dying... and the Dead!'?**
 
@@ -121,4 +121,4 @@ A: The album was produced by Dave Mustaine and longtime Megadeth collaborator Ch
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

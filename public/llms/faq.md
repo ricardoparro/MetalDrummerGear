@@ -1556,7 +1556,7 @@ A: Dirk Verbeuren uses Tama Speed Cobra 910 double pedals, delivering the fast, 
 
 **Q: What band is Dirk Verbeuren in?**
 
-A: Dirk Verbeuren has been Megadeth's drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 1998 to 2016.
+A: Dirk Verbeuren has been Megadeth's drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 2004 to 2016.
 
 **Q: What drumsticks does Dirk Verbeuren use?**
 

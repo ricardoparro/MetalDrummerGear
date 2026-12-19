@@ -4185,7 +4185,7 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
     name: 'Dirk Verbeuren',
     bands: [
       { slug: 'megadeth', period: '2016-present', role: 'Drummer' },
-      { slug: 'soilwork', period: '1998-2016', role: 'Drummer' },
+      { slug: 'soilwork', period: '2004-2016', role: 'Drummer' },
       { slug: 'scarve', period: '1995-2008', role: 'Drummer' }
     ],
     metaTitle: 'Dirk Verbeuren Drum Kit & Gear Setup — Megadeth Drummer | MetalForge',
@@ -4194,7 +4194,7 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
     sections: {
       overview: {
         title: 'Overview',
-        content: `Dirk Verbeuren (born January 8, 1975, in Belgium) is a Belgian drummer who has been the drummer for thrash metal legends Megadeth since 2016. Before joining Megadeth, Verbeuren spent nearly two decades as the drummer for Swedish melodic death metal band Soilwork, establishing himself as one of the premier drummers in modern metal.
+        content: `Dirk Verbeuren (born January 8, 1975, in Belgium) is a Belgian drummer who has been the drummer for thrash metal legends Megadeth since 2016. Before joining Megadeth, Verbeuren spent twelve years (2004–2016) as the drummer for Swedish melodic death metal band Soilwork, establishing himself as one of the premier drummers in modern metal.
 
 Verbeuren's drumming combines the technical precision of melodic death metal with the power and groove required for classic thrash. His transition from Soilwork's progressive melodic style to Megadeth's aggressive thrash was seamless, earning him praise from fans and critics alike for his ability to honor Megadeth's legacy while bringing his own flair.`
       },
@@ -4202,14 +4202,13 @@ Verbeuren's drumming combines the technical precision of melodic death metal wit
         title: 'Career Highlights',
         items: [
           { year: '1995', event: 'Joined French metal band Scarve' },
-          { year: '1998', event: 'Joined Soilwork, beginning 18-year tenure' },
-          { year: '1999', event: 'First Soilwork album: "A Predator\'s Portrait"' },
-          { year: '2005', event: 'Released "Stabbing the Drama" with Soilwork' },
+          { year: '2004', event: 'Joined Soilwork' },
+          { year: '2005', event: 'Released "Stabbing the Drama", his first album with Soilwork' },
           { year: '2010', event: 'Released "The Panic Broadcast" with Soilwork' },
           { year: '2016', event: 'Joined Megadeth, replacing Chris Adler' },
-          { year: '2016', event: 'First tour with Megadeth; released "Dystopia"' },
+          { year: '2016', event: 'First tour with Megadeth, supporting "Dystopia" (recorded by Chris Adler)' },
           { year: '2022', event: 'Released "The Sick, the Dying... and the Dead!" with Megadeth' },
-          { year: '2023', event: 'Extensive touring with Megadeth; Grammy win' },
+          { year: '2023', event: 'Extensive touring with Megadeth' },
           { year: '2024', event: 'Continued touring; "Crush the World" tour' }
         ]
       },
@@ -4233,15 +4232,13 @@ Verbeuren's drumming combines the technical precision of melodic death metal wit
       notableRecordings: {
         title: 'Notable Recordings & Tours',
         albums: [
-          { name: 'Soilwork - A Predator\'s Portrait', year: 2001, label: 'Nuclear Blast', note: 'First Soilwork album' },
-          { name: 'Soilwork - Natural Born Chaos', year: 2002, label: 'Nuclear Blast', note: 'Breakthrough album' },
-          { name: 'Soilwork - Stabbing the Drama', year: 2005, label: 'Nuclear Blast', note: 'Commercial peak' },
+          { name: 'Soilwork - Stabbing the Drama', year: 2005, label: 'Nuclear Blast', note: 'First Soilwork album' },
           { name: 'Soilwork - The Ride Majestic', year: 2015, label: 'Nuclear Blast', note: 'Final Soilwork album' },
           { name: 'Megadeth - Dystopia', year: 2016, label: 'Tradecraft', note: 'First Megadeth tour (Chris Adler recorded)' },
           { name: 'Megadeth - The Sick, the Dying... and the Dead!', year: 2022, label: 'UMe', note: 'First full album with Megadeth' }
         ],
         tours: [
-          { name: 'Soilwork World Tours', year: '1998-2016', note: '18 years of touring' },
+          { name: 'Soilwork World Tours', year: '2004-2016', note: '12 years of touring' },
           { name: 'Megadeth Dystopia Tour', year: '2016-2017', note: 'First Megadeth touring cycle' },
           { name: 'Metal Tour of the Year', year: '2021', note: 'With Lamb of God, Trivium, In Flames' },
           { name: 'Crush the World Tour', year: '2023-2024', note: 'Ongoing Megadeth touring' }
@@ -4268,14 +4265,13 @@ Verbeuren's drumming combines the technical precision of melodic death metal wit
       trivia: {
         title: 'Trivia & Notes',
         items: [
-          'Was with Soilwork for 18 years before joining Megadeth',
+          'Was with Soilwork for 12 years (2004–2016) before joining Megadeth',
           'Born in Belgium but has lived in Sweden and the United States',
           '"The Sick, the Dying... and the Dead!" was his first studio album with Megadeth',
           'Chris Adler recorded "Dystopia" but Dirk toured on it',
           'Known for his professionalism and quick learning ability',
           'Maintains connections to the melodic death metal community',
           'Has stated that honoring Megadeth\'s legacy is his top priority',
-          'Won a Grammy with Megadeth for "Dystopia" (Best Metal Performance)',
           'One of the few European drummers in a Big Four band\'s history'
         ]
       },
@@ -4287,7 +4283,7 @@ Verbeuren's drumming combines the technical precision of melodic death metal wit
           { q: 'What cymbals does Dirk Verbeuren use?', a: 'Dirk Verbeuren uses Meinl Byzance Brilliant and Classics Custom Dark cymbals: a 14" Byzance Brilliant Hi-Hat, 18", 19", 20", and 21" Classics Custom Dark Crashes stacked for layered accents, a 22" Byzance Brilliant Ride, and an 18" Byzance Brilliant China for punctuation.' },
           { q: 'What snare drum does Dirk Verbeuren play?', a: 'Dirk Verbeuren plays a Tama S.L.P. Dynamic Bronze 14"x5.5" snare, a warm, resonant bronze shell that gives tracks like "Tornado of Souls" and "The Conjuring" their sharp, cutting backbeat live.' },
           { q: 'What bass drum pedals does Dirk Verbeuren use?', a: 'Dirk Verbeuren uses Tama Speed Cobra 910 double pedals, delivering the fast, even double-bass runs heard throughout his Soilwork catalog and Megadeth\'s The Sick, the Dying... and the Dead! era.' },
-          { q: 'What band is Dirk Verbeuren in?', a: 'Dirk Verbeuren has been Megadeth\'s drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 1998 to 2016.' },
+          { q: 'What band is Dirk Verbeuren in?', a: 'Dirk Verbeuren has been Megadeth\'s drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 2004 to 2016.' },
           { q: 'What drumsticks does Dirk Verbeuren use?', a: 'Dirk Verbeuren uses his signature Tama O-DVM2 Dirk Verbeuren drumsticks.' },
           { q: 'What drumheads does Dirk Verbeuren use?', a: 'Dirk Verbeuren uses Evans drumheads across his Tama Starclassic Maple kit.' },
           { q: 'What size bass drum does Dirk Verbeuren use?', a: 'Dirk Verbeuren plays a 22"x18" bass drum as part of his Tama Starclassic drum kit and drum set, giving Megadeth\'s thrash riffing a tight, articulate low end.' }

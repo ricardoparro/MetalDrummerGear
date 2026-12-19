@@ -37,21 +37,20 @@ Meinl Byzance Brilliant and Classics Custom Dark cymbals shape the tonal palette
 
 Dirk Verbeuren (born 1975) is a Belgian drummer who has been the drummer for Megadeth since 2016. Before joining Megadeth, he was best known for his work with Swedish melodic death metal band Soilwork from 2004 to 2016. His precise, powerful playing combines European metal sensibilities with American thrash aggression. Verbeuren's technical abilities, double bass precision, and dynamic range have been praised by critics and fans alike. He has also performed with Devin Townsend, Scarve, and various other metal projects.
 
-Dirk Verbeuren (born January 8, 1975, in Belgium) is a Belgian drummer who has been the drummer for thrash metal legends Megadeth since 2016. Before joining Megadeth, Verbeuren spent nearly two decades as the drummer for Swedish melodic death metal band Soilwork, establishing himself as one of the premier drummers in modern metal.
+Dirk Verbeuren (born January 8, 1975, in Belgium) is a Belgian drummer who has been the drummer for thrash metal legends Megadeth since 2016. Before joining Megadeth, Verbeuren spent twelve years (2004–2016) as the drummer for Swedish melodic death metal band Soilwork, establishing himself as one of the premier drummers in modern metal.
 
 Verbeuren's drumming combines the technical precision of melodic death metal with the power and groove required for classic thrash. His transition from Soilwork's progressive melodic style to Megadeth's aggressive thrash was seamless, earning him praise from fans and critics alike for his ability to honor Megadeth's legacy while bringing his own flair.
 
 ## Career Highlights
 
 - **1995** — Joined French metal band Scarve
-- **1998** — Joined Soilwork, beginning 18-year tenure
-- **1999** — First Soilwork album: "A Predator's Portrait"
-- **2005** — Released "Stabbing the Drama" with Soilwork
+- **2004** — Joined Soilwork
+- **2005** — Released "Stabbing the Drama", his first album with Soilwork
 - **2010** — Released "The Panic Broadcast" with Soilwork
 - **2016** — Joined Megadeth, replacing Chris Adler
-- **2016** — First tour with Megadeth; released "Dystopia"
+- **2016** — First tour with Megadeth, supporting "Dystopia" (recorded by Chris Adler)
 - **2022** — Released "The Sick, the Dying... and the Dead!" with Megadeth
-- **2023** — Extensive touring with Megadeth; Grammy win
+- **2023** — Extensive touring with Megadeth
 - **2024** — Continued touring; "Crush the World" tour
 
 ## Style & Influences
@@ -75,16 +74,14 @@ Dirk Verbeuren's drumming style bridges melodic death metal technicality with th
 
 **Albums:**
 
-- **Soilwork - A Predator's Portrait** (2001, Nuclear Blast) — First Soilwork album
-- **Soilwork - Natural Born Chaos** (2002, Nuclear Blast) — Breakthrough album
-- **Soilwork - Stabbing the Drama** (2005, Nuclear Blast) — Commercial peak
+- **Soilwork - Stabbing the Drama** (2005, Nuclear Blast) — First Soilwork album
 - **Soilwork - The Ride Majestic** (2015, Nuclear Blast) — Final Soilwork album
 - **Megadeth - Dystopia** (2016, Tradecraft) — First Megadeth tour (Chris Adler recorded)
 - **Megadeth - The Sick, the Dying... and the Dead!** (2022, UMe) — First full album with Megadeth
 
 **Tours:**
 
-- **Soilwork World Tours** (1998-2016) — 18 years of touring
+- **Soilwork World Tours** (2004-2016) — 12 years of touring
 - **Megadeth Dystopia Tour** (2016-2017) — First Megadeth touring cycle
 - **Metal Tour of the Year** (2021) — With Lamb of God, Trivium, In Flames
 - **Crush the World Tour** (2023-2024) — Ongoing Megadeth touring
@@ -140,7 +137,7 @@ A: Dirk Verbeuren uses Tama Speed Cobra 910 double pedals, delivering the fast, 
 
 **Q: What band is Dirk Verbeuren in?**
 
-A: Dirk Verbeuren has been Megadeth's drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 1998 to 2016.
+A: Dirk Verbeuren has been Megadeth's drummer since 2016, and previously drummed for Swedish melodic death metal band Soilwork from 2004 to 2016.
 
 **Q: What drumsticks does Dirk Verbeuren use?**
 
@@ -156,14 +153,13 @@ A: Dirk Verbeuren plays a 22"x18" bass drum as part of his Tama Starclassic drum
 
 ## Trivia
 
-- Was with Soilwork for 18 years before joining Megadeth
+- Was with Soilwork for 12 years (2004–2016) before joining Megadeth
 - Born in Belgium but has lived in Sweden and the United States
 - "The Sick, the Dying... and the Dead!" was his first studio album with Megadeth
 - Chris Adler recorded "Dystopia" but Dirk toured on it
 - Known for his professionalism and quick learning ability
 - Maintains connections to the melodic death metal community
 - Has stated that honoring Megadeth's legacy is his top priority
-- Won a Grammy with Megadeth for "Dystopia" (Best Metal Performance)
 - One of the few European drummers in a Big Four band's history
 
 ## Quotes

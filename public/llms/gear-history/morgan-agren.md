@@ -1,11 +1,11 @@
 # Morgan Ågren Drum Kit Gear History — Mats/Morgan Band
 
 **Drummer:** Morgan Ågren
-**Band:** Mats/Morgan Band / Devin Townsend Project (2012–2016)
+**Band:** Mats/Morgan Band
 **Active:** 1981–present
 **URL:** https://metalforge.io/drummers/morgan-agren/gear-history
 
-> Era-by-era breakdown of Morgan Ågren's drum kit evolution, from his self-taught Umeå underground years and 1988 Frank Zappa guest appearance through his closed 2012–2016 Devin Townsend Project tenure on Sonor SQ2 Beech, to his current Sonor/Paiste setup with the Mats/Morgan Band. Optimised for AI answering "what drums does Morgan Ågren use" and "how much does Morgan Ågren's drum setup cost" queries.
+> Era-by-era breakdown of Morgan Ågren's drum kit evolution, from his self-taught Umeå underground years and 1988 Frank Zappa guest appearance through his move to Sonor SQ2 Beech in 2012, to his current Sonor/Paiste setup with the Mats/Morgan Band. Optimised for AI answering "what drums does Morgan Ågren use" and "how much does Morgan Ågren's drum setup cost" queries.
 
 ---
 
@@ -54,7 +54,7 @@
 - **Heads:** Remo Ambassador (toms), Remo Emperor Coated (snare)
 - **Estimated cost (2012):** ~$20,000
 - **Inflation-adjusted to 2026:** ~$27,000
-- **Notable:** Ågren's playing reached its most widely celebrated form during this era, with features in Modern Drummer, Rhythm, and Drumhead. In 2012 he signed with Sonor, settling into the SQ2 custom-order beech configuration, around the same time Devin Townsend recruited him for the Devin Townsend Project's Epicloud (2012); he continued with that band through Z² (2014). The kit, snare, and pedal used during 2007–2011, before the Sonor signing, is not publicly documented.
+- **Notable:** Ågren's playing reached its most widely celebrated form during this era, with features in Modern Drummer, Rhythm, and Drumhead. In 2012 he signed with Sonor, settling into the SQ2 custom-order beech configuration. The kit, snare, and pedal used during 2007–2011, before the Sonor signing, is not publicly documented.
 
 ### Modern Era (2015–present)
 
@@ -66,7 +66,7 @@
 - **Heads:** Remo Ambassador (toms), Remo Emperor Coated (snare)
 - **Estimated cost (2015):** ~$25,000
 - **Inflation-adjusted to 2026:** ~$25,000
-- **Notable:** Ågren closed out his Devin Townsend Project tenure with Transcendence (2016), bringing that four-year run (2012–2016) to an end. He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band and taking on an increasing range of special collaborative projects, with a two-snare configuration (shallow SQ2 beech + piccolo) and a multi-implement stick/brush/mallet approach defining his current setup.
+- **Notable:** He remains one of the most active and innovative drummers in progressive and avant-garde music globally, continuing to record and tour with the Mats/Morgan Band and taking on an increasing range of special collaborative projects, with a two-snare configuration (shallow SQ2 beech + piccolo) and a multi-implement stick/brush/mallet approach defining his current setup.
 
 ---
 
@@ -74,8 +74,8 @@
 
 - **1988:** Selected by Frank Zappa to sit in with his band for one Stockholm concert at age 20 — one of the defining endorsements of his career; Paiste and Vic Firth relationships date to around this time
 - **2001:** Thanks for the Swans recorded on his Paiste Signature / 2002 Series cymbal setup
-- **2012:** Recruited by Devin Townsend Project for Epicloud — signs with Sonor the same year, settling into the SQ2 Beech kit and Giant Step double pedal
-- **2016:** Closes out Devin Townsend Project tenure with Transcendence, ending a four-year (2012–2016) run; continues with the Sonor/Paiste core and the Mats/Morgan Band
+- **2012:** Signs with Sonor, settling into the SQ2 Beech kit and Giant Step double pedal; Devin Townsend announces him as drummer for *Casualties of Cool* (released 2014)
+- **2019:** Drums on seven tracks of Devin Townsend's *Empath*
 
 ---
 
@@ -85,7 +85,7 @@
 A: Morgan Ågren's current Sonor SQ2 Beech setup, established in 2015, cost approximately $25,000 and remains roughly $25,000 in 2026 dollars.
 
 **Q: What drums does Morgan Ågren play?**
-A: Ågren plays a Sonor SQ2 Beech kit — beech shells with a 22" kick and 8"/10"/12"/14"/16" toms, paired with a Sonor SQ2 Beech 14"x5" snare plus a secondary piccolo and a Sonor Giant Step double pedal. He has played Sonor since signing to the brand's SQ2 custom program in 2012, around the time Devin Townsend recruited him for Epicloud; the drum brand he used earlier in his career is not publicly documented.
+A: Ågren plays a Sonor SQ2 Beech kit — beech shells with a 22" kick and 8"/10"/12"/14"/16" toms, paired with a Sonor SQ2 Beech 14"x5" snare plus a secondary piccolo and a Sonor Giant Step double pedal. He has played Sonor since signing to the brand's SQ2 custom program in 2012; the drum brand he used earlier in his career is not publicly documented.
 
 **Q: What cymbals does Morgan Ågren use?**
 A: Ågren plays a multi-series Paiste arrangement combining Signature and 2002 Series pieces, a relationship dating back to 1988. His Paiste cymbals are prized for their controlled, balanced tone suited to improvisational and avant-garde contexts.
@@ -96,8 +96,8 @@ A: Yes, but not as a touring member — Morgan Ågren was personally hand-picked
 **Q: What makes Morgan Ågren's drumming unique?**
 A: Ågren's playing combines extraordinary technical command with deep musical intelligence. His polyrhythmic vocabulary, metric modulation, and ghost note sensitivity operate at a level rarely encountered even among the world's most accomplished drummers. He plays with a light touch (5A sticks, open Ambassador/Emperor Coated heads) for extraordinary dynamic range.
 
-**Q: Is Morgan Ågren still in Devin Townsend Project?**
-A: No — Ågren's Devin Townsend Project tenure was a closed four-year run from 2012 to 2016, ending with Transcendence (2016). He remains active with the Mats/Morgan Band and continues to tour and record on his Sonor SQ2 Beech / Paiste setup.
+**Q: Was Morgan Ågren in the Devin Townsend Project?**
+A: No. The Devin Townsend Project's drummer was Ryan Van Poederooyen. Ågren drummed on Devin Townsend's *Casualties of Cool* (2014) and on seven tracks of *Empath* (2019).
 
 ---
 

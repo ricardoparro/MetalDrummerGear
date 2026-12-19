@@ -6,26 +6,25 @@ export const articles = {
     "drummer": "Morgan Ågren",
     "drummerId": 28,
     "relatedDrummerSlug": "morgan-agren",
-    "band": "Devin Townsend Project",
+    "band": "Mats/Morgan Band",
     "bands": [
-      "Devin Townsend Project",
       "Mats/Morgan Band",
+      "Devin Townsend (Casualties of Cool, Empath)",
       "Frank Zappa (guest appearance)"
     ],
     "genre": "Avant-Garde / Jazz-Metal / Progressive Metal",
     "country": "Sweden",
     "isAlbumArticle": true,
     "datePublished": "2026-06-19",
-    "dateModified": "2026-06-19",
+    "dateModified": "2026-12-19",
     "author": "MetalForge Editorial",
     "headline": "Morgan Ågren Drum Setup — The Avant-Garde Architect Behind Zappa and Devin Townsend",
     "title": "Morgan Ågren Drum Setup — The Avant-Garde Architect Behind Zappa and Devin Townsend",
-    "description": "Morgan Ågren uses a Sonor SQ2 Beech kit built for avant-garde metal and jazz-fusion. Explore the complete gear setup of the drummer Zappa hand-picked for a one-off Stockholm guest appearance and Devin Townsend Project's rhythmic architect.",
+    "description": "Morgan Ågren uses a Sonor SQ2 Beech kit built for avant-garde metal and jazz-fusion. Explore the complete gear setup of the drummer Zappa hand-picked for a one-off Stockholm guest appearance and who later drummed on Devin Townsend's Casualties of Cool and Empath.",
     "seoKeywords": [
       "Morgan Ågren",
       "Morgan Agren drum setup",
       "Morgan Agren kit",
-      "Devin Townsend Project drummer",
       "Zappa drummer",
       "Morgan Agren Sonor",
       "Morgan Agren Paiste",
@@ -35,7 +34,6 @@ export const articles = {
       "Morgan Ågren",
       "Morgan Agren drum setup",
       "Morgan Agren kit",
-      "Devin Townsend Project drummer",
       "Zappa drummer"
     ],
     "ogImage": "/images/drummers/morgan-agren.webp",
@@ -44,19 +42,19 @@ export const articles = {
       "cymbals": "Paiste Signature and 2002 Series",
       "pedals": "Sonor Giant Step Double Pedal",
       "sticks": "Vic Firth American Classic 5A",
-      "bands": "Devin Townsend Project / Mats/Morgan Band / Frank Zappa (guest appearance)",
+      "bands": "Mats/Morgan Band / Devin Townsend (Casualties of Cool, Empath) / Frank Zappa (guest appearance)",
       "signatureTechnique": "4-over-3 polyrhythm, odd-time independence"
     },
     "intro": {
       "title": "Morgan Ågren: The Avant-Garde Architect",
-      "content": "Morgan Ågren uses a Sonor SQ2 Beech kit, the cornerstone of a setup designed for maximum expressiveness across avant-garde metal, jazz-fusion, and progressive rock — the three musical worlds he has occupied since starting as a professional drummer at age 13 in Umeå, Sweden.\n\nBorn July 13, 1967, Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981. Seven years later, at just 20 years old, he was personally selected by Frank Zappa to sit in with Zappa's band for one Stockholm concert in 1988 — an endorsement that remains one of the most credible validation stamps available in the world of technically demanding music. Zappa was famously rigorous about musicianship; being chosen was not a coincidence.\n\nThe prog-metal crossover arrived in 2012, when Devin Townsend specifically sought Ågren for the Devin Townsend Project, recognising that the compositional complexity of albums like Epicloud (2012), Z² (2014), and Transcendence (2016) required a drummer capable of navigating odd-time signatures and metric modulations without losing the feel that makes heavy music physically compelling. Ågren delivered exactly that across all three records and the global live cycles between them.\n\nHis Sonor SQ2 Beech kit, Paiste Signature and 2002 Series cymbals, and Sonor Giant Step double pedal configuration are not chosen for brute force. They are chosen for dynamic range — the ability to move from near-silence to full-power in a single phrase and make that contrast feel musical rather than arbitrary. This article breaks down every component of Morgan Ågren's drum setup and explains how each choice serves his approach.",
+      "content": "Morgan Ågren uses a Sonor SQ2 Beech kit, the cornerstone of a setup designed for maximum expressiveness across avant-garde metal, jazz-fusion, and progressive rock — the three musical worlds he has occupied since starting as a professional drummer at age 13 in Umeå, Sweden.\n\nBorn July 13, 1967, Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981. Seven years later, at just 20 years old, he was personally selected by Frank Zappa to sit in with Zappa's band for one Stockholm concert in 1988 — an endorsement that remains one of the most credible validation stamps available in the world of technically demanding music. Zappa was famously rigorous about musicianship; being chosen was not a coincidence.\n\nIn August 2012 Devin Townsend announced Ågren as the drummer for Casualties of Cool (released 2014); he later drummed on seven tracks of Empath (2019).\n\nHis Sonor SQ2 Beech kit, Paiste Signature and 2002 Series cymbals, and Sonor Giant Step double pedal configuration are not chosen for brute force. They are chosen for dynamic range — the ability to move from near-silence to full-power in a single phrase and make that contrast feel musical rather than arbitrary. This article breaks down every component of Morgan Ågren's drum setup and explains how each choice serves his approach.",
       "keyPoints": [
         "Personally selected by Frank Zappa to sit in with his band for one Stockholm concert in 1988 — one of the most demanding musicianship endorsements in music",
         "Sonor SQ2 Beech kit — high-end custom configuration built for dynamic range",
         "Paiste Signature and 2002 Series cymbals — bright, articulate character suited to jazz-metal and avant-garde contexts",
         "Sonor Giant Step double pedal for the independence-heavy footwork his odd-time approach demands",
         "Vic Firth American Classic 5A sticks — versatile weight balancing jazz touch with rock power",
-        "Devin Townsend Project drummer 2012–2016, Mats/Morgan Band 1981–present"
+        "Mats/Morgan Band 1981–present; drums on Devin Townsend's Casualties of Cool (2014) and seven Empath (2019) tracks"
       ]
     },
     "drumKit": {
@@ -94,7 +92,7 @@ export const articles = {
       "model": "Sonor Designer Snare",
       "size": "14\" x 5\" or 14\" x 6\"",
       "shell": "Maple or Beech",
-      "description": "Ågren's snare selection stays within the Sonor family, using Designer series snares in either 14\"×5\" or 14\"×6\" configurations depending on the specific musical context. The Designer series occupies Sonor's professional-level snare range, built for players who need a consistent, expressive instrument capable of performing at jazz dynamics and rock volumes without reconfiguration.\n\nThe 14\"×5\" depth suits jazz-fusion contexts where ghost note sensitivity and fast response take priority. The 14\"×6\" provides more body and volume for heavier Devin Townsend Project material where the snare competes with wall-of-guitar arrangements. The fact that Ågren moves between these configurations rather than committing to one reflects the range of his work — different projects place different acoustic demands on the same instrument.\n\nIn Devin Townsend's production environment, the snare functions as the rhythmic spine of dense, layered arrangements. It must cut through guitar saturation without being tuned so high that it loses character. Ågren's approach — medium tension for balance between sensitivity and projection — suits both the studio recordings and the live contexts where Devin Townsend Project's music achieves its full impact.",
+      "description": "Ågren's snare selection stays within the Sonor family, using Designer series snares in either 14\"×5\" or 14\"×6\" configurations depending on the specific musical context. The Designer series occupies Sonor's professional-level snare range, built for players who need a consistent, expressive instrument capable of performing at jazz dynamics and rock volumes without reconfiguration.\n\nThe 14\"×5\" depth suits jazz-fusion contexts where ghost note sensitivity and fast response take priority. The 14\"×6\" provides more body and volume. The fact that Ågren moves between these configurations rather than committing to one reflects the range of his work — different projects place different acoustic demands on the same instrument.\n\nIn Devin Townsend's production environment, the snare functions as the rhythmic spine of dense, layered arrangements. It must cut through guitar saturation without being tuned so high that it loses character. Ågren's approach — medium tension for balance between sensitivity and projection — suits that role.",
       "tuningSetting": "Medium tension — balance between sensitivity for ghost notes and projection for live performance",
       "heads": "Remo Ambassador Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$300–600 (Sonor Designer series)"
@@ -182,7 +180,7 @@ export const articles = {
     },
     "playingStyle": {
       "title": "Technique Overview: Polyrhythm, Independence, and Odd-Time Mastery",
-      "content": "Morgan Ågren's technique is the product of over four decades of professional performance across jazz-fusion, avant-garde, and progressive metal — contexts that all demand different things from the drummer and that, in Ågren's case, have produced a player who treats the drum kit as a compositional instrument rather than a timekeeping device.\n\n**4-Over-3 Polyrhythm:**\nÅgren's most studied technique is the four-over-three polyrhythm: the hands play four evenly spaced strokes while the feet play three, creating a rhythmic displacement that produces a rolling, cyclical feel fundamentally different from standard rock or metal patterns. This technique requires complete four-limb independence — each limb must maintain its own pulse without being pulled into the rhythm of the others. Ågren not only plays four-over-three accurately but improvises over it, adding melodic tom patterns and dynamic variation while maintaining the underlying polyrhythmic structure.\n\n**Odd-Time Signature Navigation:**\nFrom his earliest work in the Mats/Morgan Band, Ågren has navigated odd-time signatures — 7/8, 5/4, 11/8, and more complex combinations — as naturally as most drummers play in 4/4. His Devin Townsend Project work documents this in a metal context: on tracks from Z² and Empath (where he contributed), the time signatures shift multiple times within single songs. Ågren navigates these transitions by internalising the subdivision rather than counting bars, which allows him to maintain feel and groove through the changes rather than mechanically re-counting every eight bars.\n\n**Dynamic Range as Primary Tool:**\nUnlike many technically advanced drummers who prioritise speed or complexity, Ågren's primary musical tool is dynamic range. He can play at near-inaudible volume — ghost notes between ghost notes — and then explode to full-force rimshots in the same phrase. This range is what made him attractive to both Zappa (who valued dramatic dynamic contrast in his arrangements) and Devin Townsend (whose productions move from whisper-quiet passages to crushing walls of sound within seconds). The Sonor SQ2 and Paiste Signature/2002 Series gear support this range at the equipment level.\n\n**The Jazz Foundation:**\nÅgren's formal musical language is jazz-fusion. His hand technique, grip, and approach to hi-hat work all derive from jazz vocabulary — particularly the Tony Williams-lineage drumming that prioritises ride cymbal voice and left-hand color. Applied to metal contexts, this produces playing that is simultaneously technically demanding and musically sophisticated: he doesn't just play the required notes, he makes the architecture of the music audible through the drum part.\n\nFor more on polyrhythm technique and practice: see the [technique section at MetalForge](/technique) and [Morgan Ågren's lick page](/drummers/morgan-agren/licks).",
+      "content": "Morgan Ågren's technique is the product of over four decades of professional performance across jazz-fusion, avant-garde, and progressive metal — contexts that all demand different things from the drummer and that, in Ågren's case, have produced a player who treats the drum kit as a compositional instrument rather than a timekeeping device.\n\n**4-Over-3 Polyrhythm:**\nÅgren's most studied technique is the four-over-three polyrhythm: the hands play four evenly spaced strokes while the feet play three, creating a rhythmic displacement that produces a rolling, cyclical feel fundamentally different from standard rock or metal patterns. This technique requires complete four-limb independence — each limb must maintain its own pulse without being pulled into the rhythm of the others. Ågren not only plays four-over-three accurately but improvises over it, adding melodic tom patterns and dynamic variation while maintaining the underlying polyrhythmic structure.\n\n**Odd-Time Signature Navigation:**\nFrom his earliest work in the Mats/Morgan Band, Ågren has navigated odd-time signatures — 7/8, 5/4, 11/8, and more complex combinations — as naturally as most drummers play in 4/4. His work with Devin Townsend documents this outside jazz-fusion: on Casualties of Cool and his Empath tracks. Ågren navigates time-signature transitions by internalising the subdivision rather than counting bars, which allows him to maintain feel and groove through the changes rather than mechanically re-counting every eight bars.\n\n**Dynamic Range as Primary Tool:**\nUnlike many technically advanced drummers who prioritise speed or complexity, Ågren's primary musical tool is dynamic range. He can play at near-inaudible volume — ghost notes between ghost notes — and then explode to full-force rimshots in the same phrase. This range is what made him attractive to both Zappa (who valued dramatic dynamic contrast in his arrangements) and Devin Townsend (whose productions move from whisper-quiet passages to crushing walls of sound within seconds). The Sonor SQ2 and Paiste Signature/2002 Series gear support this range at the equipment level.\n\n**The Jazz Foundation:**\nÅgren's formal musical language is jazz-fusion. His hand technique, grip, and approach to hi-hat work all derive from jazz vocabulary — particularly the Tony Williams-lineage drumming that prioritises ride cymbal voice and left-hand color. Applied to metal contexts, this produces playing that is simultaneously technically demanding and musically sophisticated: he doesn't just play the required notes, he makes the architecture of the music audible through the drum part.\n\nFor more on polyrhythm technique and practice: see the [technique section at MetalForge](/technique) and [Morgan Ågren's lick page](/drummers/morgan-agren/licks).",
       "keyTechniques": [
         "4-over-3 polyrhythm with improvised melodic overlay — complete four-limb independence",
         "Odd-time signature navigation (7/8, 5/4, 11/8) by subdivision internalisation, not bar-counting",
@@ -212,7 +210,6 @@ export const articles = {
         "years": "2002–2011",
         "albums": [
           "Kaipa — Keyholder (2003)",
-          "Morgan Ågren's Conundrum (2005)",
           "Mats/Morgan Band — Heat Death (2009)"
         ],
         "description": "Consolidating the Sonor SQ2 setup and expanding into solo composition.",
@@ -221,25 +218,16 @@ export const articles = {
           "snare": "Sonor Designer 14\"×5\" or 14\"×6\"",
           "cymbals": "Paiste Signature and 2002 Series",
           "pedals": "Sonor Giant Step double pedal"
-        },
-        "notes": "Conundrum (2005) documents Ågren's compositional range outside collaborative contexts. The album demonstrates the full technical and dynamic scope that attracted Devin Townsend seven years later."
+        }
       },
       {
-        "era": "Devin Townsend Project",
-        "years": "2012–2016",
+        "era": "Devin Townsend (guest drummer)",
+        "years": "2014–2019",
         "albums": [
-          "Epicloud (2012)",
-          "Z² (2014)",
-          "Transcendence (2016)"
+          "Casualties of Cool (2014)",
+          "Empath (2019) — seven tracks"
         ],
-        "description": "Bringing jazz-metal independence to one of progressive metal's most ambitious studio projects.",
-        "gear": {
-          "drums": "Sonor SQ2 Beech (touring and studio)",
-          "snare": "Sonor Designer 14\"×6\" (heavier configuration for metal context)",
-          "cymbals": "Full Paiste Signature and 2002 Series setup",
-          "pedals": "Sonor Giant Step double pedal"
-        },
-        "notes": "The Z² double album is the most ambitious document of Ågren's ability to function within dense, orchestrated metal arrangements. His drum parts support Townsend's layered productions without competing with them — musicianship in service of composition."
+        "description": "Drums and percussion on Devin Townsend's Casualties of Cool, then drums on seven tracks of Empath alongside Samus Paulicelli and Anup Sastry."
       }
     ],
     "faq": [
@@ -269,7 +257,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "Morgan Ågren: A Musicianship Benchmark",
-      "content": "Morgan Ågren's drum setup — Sonor SQ2 Beech, Paiste Signature and 2002 Series cymbals, Sonor Giant Step double pedal, Vic Firth 5A sticks — is the equipment expression of a career built on one principle: the drum kit is a compositional instrument, and every component of the setup should expand rather than constrain the range of musical ideas the drummer can express.\n\nHis career arc demonstrates this principle in operation. A Swedish teenager who co-founded the Mats/Morgan Band at 14 was hand-picked by Frank Zappa for a one-off Stockholm guest appearance at 20 — selected by one of music's most demanding judges of technical musicianship — and went on to anchor three Devin Townsend Project albums that are among the most technically ambitious progressive metal records of the 2010s. None of this would have been possible with a setup chosen for brute force over expressiveness.\n\nFor drummers studying Ågren's approach, the gear is a secondary lesson. The primary lesson is that technique serves music: his four-over-three polyrhythms and odd-time navigation are not displays of complexity but compositional tools that serve specific musical purposes in specific arrangements. The Sonor SQ2 and Paiste Signature/2002 Series exist because they allow those tools to operate at their full dynamic range.\n\nStudy Z² and Transcendence for how extreme independence integrates into dense, orchestrated metal. Study Mats/Morgan Band recordings for the jazz-fusion application of the same vocabulary. Study both together to understand a complete musician rather than a technique specialist.\n\nFor deeper exploration:\n- **Full drummer profile**: [Morgan Ågren at MetalForge](/drummers/morgan-agren)\n- **Signature lick — Sprite metric modulation**: [Morgan Ågren lick page](/drummers/morgan-agren/licks)\n- **Progressive metal technique**: [Technique guides at MetalForge](/technique)"
+      "content": "Morgan Ågren's drum setup — Sonor SQ2 Beech, Paiste Signature and 2002 Series cymbals, Sonor Giant Step double pedal, Vic Firth 5A sticks — is the equipment expression of a career built on one principle: the drum kit is a compositional instrument, and every component of the setup should expand rather than constrain the range of musical ideas the drummer can express.\n\nHis career arc demonstrates this principle in operation. A Swedish teenager who co-founded the Mats/Morgan Band at 14 was hand-picked by Frank Zappa for a one-off Stockholm guest appearance at 20 — selected by one of music's most demanding judges of technical musicianship — and went on to record with Devin Townsend. None of this would have been possible with a setup chosen for brute force over expressiveness.\n\nFor drummers studying Ågren's approach, the gear is a secondary lesson. The primary lesson is that technique serves music: his four-over-three polyrhythms and odd-time navigation are not displays of complexity but compositional tools that serve specific musical purposes in specific arrangements. The Sonor SQ2 and Paiste Signature/2002 Series exist because they allow those tools to operate at their full dynamic range.\n\nStudy Casualties of Cool and his Empath tracks for how extreme independence integrates into Devin Townsend's arrangements. Study Mats/Morgan Band recordings for the jazz-fusion application of the same vocabulary. Study both together to understand a complete musician rather than a technique specialist.\n\nFor deeper exploration:\n- **Full drummer profile**: [Morgan Ågren at MetalForge](/drummers/morgan-agren)\n- **Signature lick — Sprite metric modulation**: [Morgan Ågren lick page](/drummers/morgan-agren/licks)\n- **Progressive metal technique**: [Technique guides at MetalForge](/technique)"
     }
   },
   "empath-drum-setup": {
@@ -288,7 +276,7 @@ export const articles = {
     "producer": "Devin Townsend",
     "isAlbumArticle": true,
     "datePublished": "2026-07-09",
-    "dateModified": "2026-07-09",
+    "dateModified": "2026-12-19",
     "author": "MetalForge Editorial",
     "headline": "Empath Drum Setup — Morgan Ågren's Metric Modulation Masterclass",
     "title": "Empath Drum Setup — Morgan Ågren's Metric Modulation Masterclass",
@@ -335,9 +323,9 @@ export const articles = {
         ],
         "shells": "Beech — warm, balanced tone with controlled resonance"
       },
-      "description": "Morgan Ågren brought his working Sonor SQ2 Beech configuration into the Monnow Valley sessions for Empath, the same kit that anchors his Devin Townsend Project studio work and Mats/Morgan Band recordings. For a record built around abrupt shifts between ambient passages, blast-beat aggression, and orchestral density, the beech shell's balanced, controlled-resonance character was essential — it needed to sit convincingly under both the whisper-quiet sections of the album's calmer material and the full-force rimshot work \"Sprite\" demands as its meter shifts.\n\nThe compact tom configuration — 10\" and 12\" rack toms, 14\" and 16\" floor toms — gave Ågren the fast-responding melodic voice his fills need when navigating \"Sprite\"'s 4/4-to-7/8-to-5/4 transitions. Because that arrangement moves through metric modulation rather than a fixed groove, every tom hit has to resolve cleanly into whatever subdivision the next bar establishes; a slower-decaying kit would blur those transitions rather than articulate them.",
+      "description": "Morgan Ågren brought his working Sonor SQ2 Beech configuration into the Monnow Valley sessions for Empath, the same kit that anchors his Mats/Morgan Band work. For a record built around abrupt shifts between ambient passages, blast-beat aggression, and orchestral density, the beech shell's balanced, controlled-resonance character was essential — it needed to sit convincingly under both the whisper-quiet sections of the album's calmer material and the full-force rimshot work \"Sprite\" demands as its meter shifts.\n\nThe compact tom configuration — 10\" and 12\" rack toms, 14\" and 16\" floor toms — gave Ågren the fast-responding melodic voice his fills need when navigating \"Sprite\"'s 4/4-to-7/8-to-5/4 transitions. Because that arrangement moves through metric modulation rather than a fixed groove, every tom hit has to resolve cleanly into whatever subdivision the next bar establishes; a slower-decaying kit would blur those transitions rather than articulate them.",
       "notes": [
-        "Same Sonor SQ2 Beech configuration Ågren uses across his Devin Townsend Project and Mats/Morgan Band work",
+        "Same Sonor SQ2 Beech configuration Ågren uses across his Mats/Morgan Band work",
         "Compact tom spread suited to fast melodic fills through metric modulation transitions",
         "Beech shells provide the controlled resonance needed across Empath's extreme dynamic range",
         "Drums and bass tracked at Monnow Valley Studios, Wales, beginning September 2018"
@@ -436,7 +424,7 @@ export const articles = {
       },
       {
         "question": "What drum kit did Morgan Ågren use on Empath?",
-        "answer": "Morgan Ågren used his standard Sonor SQ2 Beech kit on Empath — the same configuration he plays across his Devin Townsend Project and Mats/Morgan Band work. His setup includes a single 22\" bass drum, 10\" and 12\" rack toms, and 14\" and 16\" floor toms, paired with Paiste Signature and 2002 Series cymbals, a Sonor Giant Step double pedal, and Vic Firth American Classic 5A sticks. Drums for Empath were tracked at Monnow Valley Studios in Wales starting in September 2018."
+        "answer": "Morgan Ågren used his standard Sonor SQ2 Beech kit on Empath — the same configuration he plays across his Mats/Morgan Band work. His setup includes a single 22\" bass drum, 10\" and 12\" rack toms, and 14\" and 16\" floor toms, paired with Paiste Signature and 2002 Series cymbals, a Sonor Giant Step double pedal, and Vic Firth American Classic 5A sticks. Drums for Empath were tracked at Monnow Valley Studios in Wales starting in September 2018."
       },
       {
         "question": "What is metric modulation, and how does Morgan Ågren use it on 'Sprite'?",

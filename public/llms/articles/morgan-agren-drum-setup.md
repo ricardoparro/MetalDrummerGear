@@ -1,10 +1,10 @@
 # Morgan Ågren Drum Setup — The Avant-Garde Architect Behind Zappa and Devin Townsend
 
-> Morgan Ågren uses a Sonor SQ2 Beech kit built for avant-garde metal and jazz-fusion. Explore the complete gear setup of the drummer Zappa hand-picked for a one-off Stockholm guest appearance and Devin Townsend Project's rhythmic architect.
+> Morgan Ågren uses a Sonor SQ2 Beech kit built for avant-garde metal and jazz-fusion. Explore the complete gear setup of the drummer Zappa hand-picked for a one-off Stockholm guest appearance and who later drummed on Devin Townsend's Casualties of Cool and Empath.
 
 **Type:** Kit Breakdown
 **Drummer(s):** [Morgan Ågren](/llms/drummers/morgan-agren.md)
-**Band / Album:** Devin Townsend Project
+**Band / Album:** Mats/Morgan Band
 **Genre:** Avant-Garde / Jazz-Metal / Progressive Metal
 
 ## Overview
@@ -13,7 +13,7 @@ Morgan Ågren uses a Sonor SQ2 Beech kit, the cornerstone of a setup designed fo
 
 Born July 13, 1967, Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981. Seven years later, at just 20 years old, he was personally selected by Frank Zappa to sit in with Zappa's band for one Stockholm concert in 1988 — an endorsement that remains one of the most credible validation stamps available in the world of technically demanding music. Zappa was famously rigorous about musicianship; being chosen was not a coincidence.
 
-The prog-metal crossover arrived in 2012, when Devin Townsend specifically sought Ågren for the Devin Townsend Project, recognising that the compositional complexity of albums like Epicloud (2012), Z² (2014), and Transcendence (2016) required a drummer capable of navigating odd-time signatures and metric modulations without losing the feel that makes heavy music physically compelling. Ågren delivered exactly that across all three records and the global live cycles between them.
+In August 2012 Devin Townsend announced Ågren as the drummer for Casualties of Cool (released 2014); he later drummed on seven tracks of Empath (2019).
 
 His Sonor SQ2 Beech kit, Paiste Signature and 2002 Series cymbals, and Sonor Giant Step double pedal configuration are not chosen for brute force. They are chosen for dynamic range — the ability to move from near-silence to full-power in a single phrase and make that contrast feel musical rather than arbitrary. This article breaks down every component of Morgan Ågren's drum setup and explains how each choice serves his approach.
 
@@ -38,9 +38,9 @@ The compact tom configuration (10", 12", and floor toms of 14" and 16") reflects
 
 Ågren's snare selection stays within the Sonor family, using Designer series snares in either 14"×5" or 14"×6" configurations depending on the specific musical context. The Designer series occupies Sonor's professional-level snare range, built for players who need a consistent, expressive instrument capable of performing at jazz dynamics and rock volumes without reconfiguration.
 
-The 14"×5" depth suits jazz-fusion contexts where ghost note sensitivity and fast response take priority. The 14"×6" provides more body and volume for heavier Devin Townsend Project material where the snare competes with wall-of-guitar arrangements. The fact that Ågren moves between these configurations rather than committing to one reflects the range of his work — different projects place different acoustic demands on the same instrument.
+The 14"×5" depth suits jazz-fusion contexts where ghost note sensitivity and fast response take priority. The 14"×6" provides more body and volume. The fact that Ågren moves between these configurations rather than committing to one reflects the range of his work — different projects place different acoustic demands on the same instrument.
 
-In Devin Townsend's production environment, the snare functions as the rhythmic spine of dense, layered arrangements. It must cut through guitar saturation without being tuned so high that it loses character. Ågren's approach — medium tension for balance between sensitivity and projection — suits both the studio recordings and the live contexts where Devin Townsend Project's music achieves its full impact.
+In Devin Townsend's production environment, the snare functions as the rhythmic spine of dense, layered arrangements. It must cut through guitar saturation without being tuned so high that it loses character. Ågren's approach — medium tension for balance between sensitivity and projection — suits that role.
 
 ### Paiste Signature and 2002 Series: Bright Precision for Avant-Garde Contexts
 
@@ -54,11 +54,11 @@ The 22" Signature Dry Heavy Ride is Ågren's centrepiece cymbal. With a dry, def
 
 Morgan Ågren's drum setup — Sonor SQ2 Beech, Paiste Signature and 2002 Series cymbals, Sonor Giant Step double pedal, Vic Firth 5A sticks — is the equipment expression of a career built on one principle: the drum kit is a compositional instrument, and every component of the setup should expand rather than constrain the range of musical ideas the drummer can express.
 
-His career arc demonstrates this principle in operation. A Swedish teenager who co-founded the Mats/Morgan Band at 14 was hand-picked by Frank Zappa for a one-off Stockholm guest appearance at 20 — selected by one of music's most demanding judges of technical musicianship — and went on to anchor three Devin Townsend Project albums that are among the most technically ambitious progressive metal records of the 2010s. None of this would have been possible with a setup chosen for brute force over expressiveness.
+His career arc demonstrates this principle in operation. A Swedish teenager who co-founded the Mats/Morgan Band at 14 was hand-picked by Frank Zappa for a one-off Stockholm guest appearance at 20 — selected by one of music's most demanding judges of technical musicianship — and went on to record with Devin Townsend. None of this would have been possible with a setup chosen for brute force over expressiveness.
 
 For drummers studying Ågren's approach, the gear is a secondary lesson. The primary lesson is that technique serves music: his four-over-three polyrhythms and odd-time navigation are not displays of complexity but compositional tools that serve specific musical purposes in specific arrangements. The Sonor SQ2 and Paiste Signature/2002 Series exist because they allow those tools to operate at their full dynamic range.
 
-Study Z² and Transcendence for how extreme independence integrates into dense, orchestrated metal. Study Mats/Morgan Band recordings for the jazz-fusion application of the same vocabulary. Study both together to understand a complete musician rather than a technique specialist.
+Study Casualties of Cool and his Empath tracks for how extreme independence integrates into Devin Townsend's arrangements. Study Mats/Morgan Band recordings for the jazz-fusion application of the same vocabulary. Study both together to understand a complete musician rather than a technique specialist.
 
 For deeper exploration:
 - **Full drummer profile**: [Morgan Ågren at MetalForge](/drummers/morgan-agren)
@@ -72,7 +72,7 @@ For deeper exploration:
 - Paiste Signature and 2002 Series cymbals — bright, articulate character suited to jazz-metal and avant-garde contexts
 - Sonor Giant Step double pedal for the independence-heavy footwork his odd-time approach demands
 - Vic Firth American Classic 5A sticks — versatile weight balancing jazz touch with rock power
-- Devin Townsend Project drummer 2012–2016, Mats/Morgan Band 1981–present
+- Mats/Morgan Band 1981–present; drums on Devin Townsend's Casualties of Cool (2014) and seven Empath (2019) tracks
 - Sonor SQ2 — top-tier German custom shell pack, built to individual specification
 - Beech shells: balanced tone between maple brightness and birch warmth
 - Compact configuration for fast-responding toms in odd-time and polyrhythmic contexts
@@ -108,4 +108,4 @@ A: Morgan Ågren plays Paiste Signature and 2002 Series cymbals. His setup centr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

@@ -99,8 +99,9 @@ or property is needed. The sitewide reports continue to cover the full drum arch
 ## Google Search traffic alerts
 
 `seo-alerts.yml` runs at 08:15 and 19:15 UTC. It checks final Search Console
-dates for the property, homepage, drum directory, drummer profiles and guitar
-section independently. The digest continues on its own schedule. The first
+dates for the property, homepage, drum directory, drummer profiles, guitar
+section and guitarist profiles independently. The guitar section includes
+the profiles, so those two totals overlap. The digest continues on its own schedule. The first
 eligible reporting date is December 12, 2026, following the December 11 rollout.
 
 - Compare seven days with the previous seven. For the first 31 reporting days,
@@ -115,7 +116,42 @@ eligible reporting date is December 12, 2026, following the December 11 rollout.
 - A manual run also checks the configured Telegram chat. Failed API requests,
   incomplete property windows or data more than five days old fail the job.
   Loop Watchdog monitors the job for failures and missed runs.
-- Run `node --test tests/seo-alerts.test.mjs` to simulate alerts without sending.
+- Run `node --test tests/seo-alerts.test.mjs tests/seo-investigation.test.mjs` to simulate alerts without sending.
+
+### Automatic decline investigations
+
+The same job investigates new or escalated instrument alerts, including
+an open alert from the previous summary-only version once. It uses the
+original comparison dates and divides four-week baseline counts by four.
+No new credentials, schedule, model calls, content edits or separate bot.
+
+- Fetch at most 1,000 Web results per dimension (pages and searches) in each
+  window. Compare the page sums to the daily totals before inferring that a
+  missing page lost all visibility. Search Console omits some searches.
+  The report shows only aggregated categories and compares positions for the
+  same terms using the lower impression count as weight, with a minimum
+  combined weight of 20. A change in the mix can affect overall position.
+- Inspect up to three leading losses and the largest click loser through
+  Google's read-only URL Inspection API, once per known URL per run.
+  A technical issue takes priority. Content checks flag possible conflicting
+  drum gear facts or a guitarist with a single documented rig. Treat these
+  as leads. Keep editorial evidence and publication approvals intact.
+- Missing details do not suppress a decline. The next check retries once
+  while the decline remains open and sends a supplement only on success.
+  No raw search terms, arbitrary URLs or inspection responses enter this
+  job's logs, state files, public issues or Telegram message.
+- For an overlapping core update, use Google's public ranking incident
+  feed. An announcement alone does not count. Store rollout dates and
+  follow-up progress separately in `.agents/seo/core-review.json` so they
+  cannot hold gear reviews open. After seven complete post-rollout dates,
+  send a single comparison with the week before release, even if the
+  alert has cleared. The initial entry records [the December 2–18 release](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
+  for the open drummer alert. Flag a missing prelaunch baseline. Seasonality, query
+  mix, site edits and demand can all influence the result.
+- On delivery failure the job leaves the previous state intact. Check
+  Telegram before repeating an ambiguous delivery or a failed state push.
+  To revert, restore the previous alert code and workflow together. Keep
+  the live alert levels and clear dates intact.
 
 ## A. Production pipeline — creates & ships content
 

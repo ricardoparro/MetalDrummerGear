@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/morgan-agren"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-19"
 ---
 
 # Morgan Ågren — Drum Kit & Gear Setup
@@ -38,7 +38,7 @@ The Sonor/Paiste configuration has remained Ågren's foundation across a career 
 
 Morgan Ågren (born July 13, 1967) is a Swedish drummer renowned for his extraordinary technical ability and complex polyrhythmic playing. He began drumming as a child and formed the Mats/Morgan Band with keyboardist Mats Öberg in 1981, performing Frank Zappa's music. Ågren has collaborated with Dweezil and Ahmet Zappa, recorded the legendary Sol Niger Within album with Meshuggah's Fredrik Thordendal, and has been a member of progressive rock band Kaipa since 2002. He's also worked with Devin Townsend on Casualties of Cool and Empath. A documentary about him, "Morgan Ågren's Conundrum: A Percussive Misadventure," was released in 2013.
 
-Morgan Ågren (born July 13, 1967, in Umeå, Sweden) is a Swedish drummer and multi-instrumentalist renowned for his extraordinary technical ability and musical versatility. A child prodigy who was performing professionally by age 13, Ågren gained international recognition after sitting in with Frank Zappa's band for one Stockholm concert in 1988 and later with Devin Townsend Project.
+Morgan Ågren (born July 13, 1967, in Umeå, Sweden) is a Swedish drummer and multi-instrumentalist renowned for his extraordinary technical ability and musical versatility. A child prodigy who was performing professionally by age 13, Ågren gained international recognition after sitting in with Frank Zappa's band for one Stockholm concert in 1988 and later recorded with Devin Townsend on Casualties of Cool (2014) and Empath (2019).
 
 Ågren's drumming combines jazz fusion sophistication with rock power, making him one of the most technically accomplished drummers in progressive music. His work with the Mats/Morgan Band alongside keyboardist Mats Öberg showcases his incredible improvisational abilities and compositional skills.
 
@@ -49,9 +49,9 @@ Morgan Ågren (born July 13, 1967, in Umeå, Sweden) is a Swedish drummer and mu
 - **1991** — Released first Mats/Morgan Band album
 - **2002** — Joined Swedish progressive band Kaipa
 - **2005** — Released solo album "Morgan Ågren's Conundrum"
-- **2012** — Joined Devin Townsend Project for "Epicloud" album
-- **2014** — Recorded "Z²" with Devin Townsend, including Ziltoid material
-- **2016** — Performed on "Transcendence" with Devin Townsend Project
+- **2012** — Announced by Devin Townsend as the drummer for Casualties of Cool (released 2014)
+- **2014** — Casualties of Cool released; additional percussion on Devin Townsend Project's Z²
+- **2019** — Drums on seven tracks of Devin Townsend's Empath
 - **2019** — Continued session work and Mats/Morgan Band activities
 
 ## Style & Influences
@@ -76,16 +76,14 @@ Morgan Ågren's drumming style blends jazz fusion complexity with rock intensity
 **Albums:**
 
 - **Mats/Morgan Band - Heat Death** (2009, Cuneiform) — Progressive fusion showcase
-- **Devin Townsend Project - Epicloud** (2012, HevyDevy) — First DTP album
-- **Devin Townsend Project - Z²** (2014, HevyDevy) — Double album epic
-- **Devin Townsend Project - Transcendence** (2016, HevyDevy) — Final DTP album
+- **Casualties of Cool - Casualties of Cool** (2014, HevyDevy) — Drums and percussion
+- **Devin Townsend - Empath** (2019, HevyDevy) — Drums on seven tracks
 - **Morgan Ågren's Conundrum** (2005, Mascot) — Solo showcase
 - **Kaipa - Keyholder** (2003, Inside Out) — Swedish prog
 
 **Tours:**
 
 - **Frank Zappa Guest Appearance** (1988) — One-off guest sit-in with Zappa's band, Stockholm, May 1, 1988
-- **Devin Townsend Project Tours** (2012-2016) — Multiple world tours
 - **Mats/Morgan European Tours** (1991-present) — Ongoing performances
 
 ## Gear
@@ -114,7 +112,7 @@ Morgan Ågren's drumming style blends jazz fusion complexity with rock intensity
 
 **Q: What drum kit does Morgan Ågren use?**
 
-A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend Project, Kaipa, and the Mats/Morgan Band.
+A: Morgan Ågren plays a Sonor SQ2 Beech drum kit — his setup since 2012, reflecting the exacting standards behind his polyrhythmic playing with Devin Townsend, Kaipa, and the Mats/Morgan Band.
 
 **Q: What drum set does Morgan Ågren use?**
 
@@ -126,7 +124,7 @@ A: Morgan Ågren plays Paiste Signature and 2002 Series cymbals: 14" Signature H
 
 **Q: What snare does Morgan Ågren use?**
 
-A: Morgan Ågren's snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend Project.
+A: Morgan Ågren's snare is part of his Sonor SQ2 Beech kit, delivering a warm, articulate crack suited to both his jazz-fusion sensibility and his work with Devin Townsend.
 
 **Q: What sticks does Morgan Ågren use?**
 
@@ -142,7 +140,7 @@ A: Morgan Ågren uses Remo drumheads across his Sonor SQ2 kit.
 
 **Q: What band is Morgan Ågren in?**
 
-A: Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981 and has drummed for Devin Townsend Project (2012-2016), Kaipa (2002-2005), and sat in with Frank Zappa's band for one Stockholm concert in 1988.
+A: Morgan Ågren co-founded the Mats/Morgan Band with keyboardist Mats Öberg in 1981, has recorded with Devin Townsend (Casualties of Cool, 2014; Empath, 2019), drummed for Kaipa (2002-2005), and sat in with Frank Zappa's band for one Stockholm concert in 1988.
 
 **Q: How did Morgan Ågren start working with Frank Zappa?**
 
@@ -224,4 +222,4 @@ Dated brand-endorsement timeline: [Morgan Ågren's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

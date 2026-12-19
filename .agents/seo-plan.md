@@ -21525,3 +21525,45 @@ Method: listed all 57 rows in 6 files; checked the doubtful ones against Wikiped
 4. Wikipedia-only `gear.sources` records left: Morgan Ågren, Igor Cavalera, Jaska Raatikainen, Hannes Grossmann, Paul Bostaph, Adrian Erlandsson, Jon Dette.
 5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 6. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.
+
+## 2026-12-19 ~13:xx UTC run (bank-capped — 8 proposals filed: #11895–#11902)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11884, #11893) → 28 after filing. Saturday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (13:02 UTC).
+
+### Guitar brief
+- Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs (unchanged), 0 `/llms/**.md`, 14 `/guitar` URLs. `public/llms/**`: 2,018 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/` 200, 3 JSON-LD; `/drummer/danny-carey` 1 table, 3 JSON-LD; `/articles/whats-in-joey-jordisons-kit` 4 JSON-LD, 0 tables.
+- GSC 7d: 340 clicks / 22,554 impr / 1.51% / pos 8.0 (unchanged). GA4: 1,092 sessions, 494 organic, 3 AI Assistant; Singapore 406 sessions at one per user.
+- Content gap: `mike portnoy drum kit` 105 impr, 1.90%, pos 9.8 — same row, title/meta already lead with the answer. Nothing filed.
+- Instrument performance: same 12-10..16 table (profiles 83 vs 98, homepage 0 vs 1, directory 0 vs 0, guitar 2 vs 0). No new data; comparison and indexing check due 12-21.
+
+### This run's question: rendered tenure/album claims in `albumArticles/*` vs `bands.js` (next-run item 1)
+Method: extracted 294 "joined/rejoined/replaced + year" sentences from the 70 per-drummer article files, read them all, checked the doubtful ones against `bands.js` and Wikipedia personnel lists (wikitext via the API).
+
+- **Dirk Verbeuren / Soilwork — sitewide, and two earlier issues fixed it the wrong way.** He joined Soilwork in 2004 (Wikipedia, Blabbermouth refs; *Stabbing the Drama* is his first album). The site says 1998–2016 / "18 years" in the root record, extended bio, evolution, 32 comparison lines, lists, guides, price history and three articles, and credits him with *A Predator's Portrait* and *Natural Born Chaos* (Henry Ranta). Closed #5608 and #10662 each resolved a 2004-vs-1998 conflict toward 1998 by counting in-repo fields, with no outside source. One issue per module:
+  - **#11895** `api/drummers/index.js` (3 strings) · **#11896** `extendedBios.js` (period, highlights, discography, trivia, FAQ; also a Grammy-win claim — the 2017 award was for the Adler-recorded "Dystopia") · **#11897** `drummerEvolution.js` · **#11898** `drummerComparisons.js` · **#11899** `top10Lists.js`/`soundLikeGuides.js`/`gearPriceHistory.js`/`endorsementNews.js` · **#11900** three articles in `albumArticles/dirk-verbeuren.js` ("six Soilwork albums" → five).
+  - **#11901** `/articles/natural-born-chaos-drum-setup` and `/articles/figure-number-five-drum-setup` are whole articles about Verbeuren's setup on albums Ranta recorded (shipped by #3770/#3866). Proposed: retire from sitemap + noindex + short correction notice (A), or rewrite without gear (B). Needs a CEO call. Not checked: the two URLs' 90-day GSC impressions.
+- **#11902** Bill Ward — `never-say-die-drum-setup` (7 places), the Technical Ecstasy article, the catalog description and the profile mirror say Appice replaced Ward *for* *Heaven and Hell*. Ward is the drummer on *Heaven and Hell* (1980) and *Born Again* (1983); Appice replaced him on the 1980 tour. Also "Vinnie" → "Vinny". Does not touch the stick question in #11452.
+- **Lesson (candidate for learned-patterns):** a cross-module conflict must be settled by an outside source, never by which value has more in-repo copies. The Verbeuren copies all descend from one wrong seed.
+- Confirmed wrong, **not filed this run** (ceiling of eight reached) — next run:
+  - `tosin-abasi-programmed.js` 220/258/270: "Matt Garstka joined for the Weightless sessions in 2012"; *Weightless* (2011) is Koperweis (Wikipedia personnel; `bands.js` agrees). Line 220 also says Koperweis "did not appear on any studio recording".
+  - `martin-lopez.js` 395/524/592/853/978/1111: Lopez "joined partway through the recording" of *My Arms, Your Hearse*. Wikipedia: he joined before the sessions and is the album's drummer; it was bassist Méndez who joined too late to record.
+- Internal inconsistencies seen, not yet verified against a source: `scott-travis.js` Halford "13-year departure (1992–2005)" next to "rejoined in 2003" (5 places); `nicko-mcbrain.js` "joined in mid-1982" (4 places; `bands.js` says Burr was fired after the Beast on the Road tour) and "Blaze Bailey" for Bayley (9 places); `george-kollias.js` "since 2004" vs "joined Nile in 2005"; `mike-mangini.js:1664` "joined in 2010" vs April 2011 elsewhere; `eloy-casagrande.js:1237` "a 19-year-old who joined in 2011" vs age 20 elsewhere; `paul-mazurkiewicz.js` Rutan joined "2020" vs "February 2021"; `blake-richardson.js:34` "joined in 2004" vs `bands.js` 2005; `hannes-grossmann.js:56` Necrophagist "2001"; `jaska-raatikainen.js` Karmila "replacing Anssi Kippo" in 2015; `jocke-wallgren.js` "Valkyria" band name/genre.
+- Source caveat unchanged: Wikipedia personnel lists, not liner notes.
+
+### Open proposals waiting on CEO triage
+- #11895–#11902 — filed this run (#11901 needs an A/B decision)
+- #11884, #11893 from earlier today; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. File Garstka/*Weightless* (`tosin-abasi-programmed.js`) and Lopez/*My Arms, Your Hearse* (`martin-lopez.js`) — both verified above.
+2. Verify, then file one per file: Scott Travis 13-year, McBrain mid-1982 + Bayley spelling, Kollias 2004/2005, Mangini 2010, Casagrande age, Richardson 2004, Grossmann 2001, Raatikainen producer, Wallgren's previous band.
+3. After the Verbeuren issues merge: `grep -rnE "Verbeuren" packages/frontend/data public/llms | grep -E "1998|18 years|18-year|two decades"` — expect only the Menza "1998" lines.
+4. After #11824 merges: re-run `node scripts/verify-youtube-ids.cjs --titles`. Still open: `licks/tim-yeung.js` 99/161 and the two 403 ids.
+5. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+7. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.

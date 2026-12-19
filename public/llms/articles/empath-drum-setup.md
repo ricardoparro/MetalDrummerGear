@@ -29,7 +29,7 @@ This article focuses on Ågren's contribution to Empath — his gear, his approa
 
 ### Sonor SQ2 Beech on Empath
 
-Morgan Ågren brought his working Sonor SQ2 Beech configuration into the Monnow Valley sessions for Empath, the same kit that anchors his Devin Townsend Project studio work and Mats/Morgan Band recordings. For a record built around abrupt shifts between ambient passages, blast-beat aggression, and orchestral density, the beech shell's balanced, controlled-resonance character was essential — it needed to sit convincingly under both the whisper-quiet sections of the album's calmer material and the full-force rimshot work "Sprite" demands as its meter shifts.
+Morgan Ågren brought his working Sonor SQ2 Beech configuration into the Monnow Valley sessions for Empath, the same kit that anchors his Mats/Morgan Band work. For a record built around abrupt shifts between ambient passages, blast-beat aggression, and orchestral density, the beech shell's balanced, controlled-resonance character was essential — it needed to sit convincingly under both the whisper-quiet sections of the album's calmer material and the full-force rimshot work "Sprite" demands as its meter shifts.
 
 The compact tom configuration — 10" and 12" rack toms, 14" and 16" floor toms — gave Ågren the fast-responding melodic voice his fills need when navigating "Sprite"'s 4/4-to-7/8-to-5/4 transitions. Because that arrangement moves through metric modulation rather than a fixed groove, every tom hit has to resolve cleanly into whatever subdivision the next bar establishes; a slower-decaying kit would blur those transitions rather than articulate them.
 
@@ -62,7 +62,7 @@ For deeper exploration:
 - Ågren played on "Genesis," "Sprite," "Why?," "Borderlands," and additional tracks, per Townsend's own account
 - "Sprite" is the album's signature showcase for Ågren's metric modulation and odd-time technique
 - Same Sonor SQ2 Beech / Paiste Signature and 2002 Series / Sonor Giant Step setup Ågren has used throughout his career anchors his Empath performance
-- Same Sonor SQ2 Beech configuration Ågren uses across his Devin Townsend Project and Mats/Morgan Band work
+- Same Sonor SQ2 Beech configuration Ågren uses across his Mats/Morgan Band work
 - Compact tom spread suited to fast melodic fills through metric modulation transitions
 - Beech shells provide the controlled resonance needed across Empath's extreme dynamic range
 - Drums and bass tracked at Monnow Valley Studios, Wales, beginning September 2018
@@ -77,7 +77,7 @@ A: No. Empath features three different drummers across its ten tracks — Morgan
 
 **Q: What drum kit did Morgan Ågren use on Empath?**
 
-A: Morgan Ågren used his standard Sonor SQ2 Beech kit on Empath — the same configuration he plays across his Devin Townsend Project and Mats/Morgan Band work. His setup includes a single 22" bass drum, 10" and 12" rack toms, and 14" and 16" floor toms, paired with Paiste Signature and 2002 Series cymbals, a Sonor Giant Step double pedal, and Vic Firth American Classic 5A sticks. Drums for Empath were tracked at Monnow Valley Studios in Wales starting in September 2018.
+A: Morgan Ågren used his standard Sonor SQ2 Beech kit on Empath — the same configuration he plays across his Mats/Morgan Band work. His setup includes a single 22" bass drum, 10" and 12" rack toms, and 14" and 16" floor toms, paired with Paiste Signature and 2002 Series cymbals, a Sonor Giant Step double pedal, and Vic Firth American Classic 5A sticks. Drums for Empath were tracked at Monnow Valley Studios in Wales starting in September 2018.
 
 **Q: What is metric modulation, and how does Morgan Ågren use it on 'Sprite'?**
 
@@ -100,4 +100,4 @@ A: Empath's drum and bass tracks were recorded at Monnow Valley Studios in Wales
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*

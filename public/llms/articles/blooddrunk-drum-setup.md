@@ -7,12 +7,12 @@
 **Band / Album:** Children of Bodom — *Blooddrunk* (2008)
 **Genre:** Melodic Death Metal
 **Label:** Spinefarm Records
-**Studio:** Sonic Pump Studios, Helsinki, Finland
-**Producer:** Anssi Kippo
+**Studio:** Petrax Studio and Finnvox
+**Producer:** Mikko Karmila
 
 ## Overview
 
-Released on April 2, 2008, *Blooddrunk* is Children of Bodom's sixth full-length album and a deliberate return to the aggressive, velocity-driven approach that defined their earlier work after the more commercially accessible *Are You Dead Yet?* (2005). Recorded at Sonic Pump Studios in Helsinki, Finland — a departure from the Astia Studio environment that had defined CoB's recording history — *Blooddrunk* marked the first time Anssi Kippo worked with the band in a different studio context, producing a drum sound with a new character while maintaining the musical intelligence of Raatikainen's playing.
+Released on April 2, 2008, *Blooddrunk* is Children of Bodom's sixth full-length album and a deliberate return to the aggressive, velocity-driven approach that defined their earlier work after the more commercially accessible *Are You Dead Yet?* (2005). The album was produced by Mikko Karmila and recorded at Petrax Studio and Finnvox.
 
 For Jaska Raatikainen, *Blooddrunk* represented the Pearl Masters era fully established. The Pearl Masters Premium Maple shells, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal that had debuted on *Are You Dead Yet?* were now a settled, familiar setup — the same gear foundation deployed across the CoB discography from this point forward. The result is a drum sound with the focused attack of Pearl's maple construction, the bright precision of Zildjian A Custom cymbals, and the aggressive double-kick capability of the Eliminator.
 
@@ -29,7 +29,7 @@ Tracks like "Hellhounds on My Trail," "Blooddrunk," and "LoBodomy" demonstrated 
 
 ### Pearl Masters Premium Maple: The Established Pearl Era
 
-For *Blooddrunk*, Jaska Raatikainen played the established Pearl Masters Premium Maple setup — the same core kit configuration that had debuted on *Are You Dead Yet?* (2005), now captured for the first time at Sonic Pump Studios in Helsinki rather than the Astia Studio environment that had defined all previous CoB studio recordings.
+For *Blooddrunk*, Jaska Raatikainen played the established Pearl Masters Premium Maple setup — the same core kit configuration that had debuted on *Are You Dead Yet?* (2005).
 
 The Pearl Masters' six-ply maple construction was a settled, familiar setup by 2008: the shell construction's focused attack and controlled resonance suited both the high-velocity passages that dominated *Blooddrunk*'s more aggressive tracklist and the dynamic range required for the album's more varied arrangements. Raatikainen had three years of live and studio experience with the Pearl Masters by the time the *Blooddrunk* sessions began, and that familiarity is audible in the assurance of the performances.
 
@@ -39,11 +39,9 @@ The compact tom spread — 10" and 12" rack toms, 14" and 16" floor toms — mai
 
 ### Pearl Masters 14" x 5.5" Maple Snare
 
-Raatikainen's snare on *Blooddrunk* was a Pearl Masters maple model — the same shell series as his *Are You Dead Yet?* snare, now captured in Sonic Pump Studios' different acoustic environment. The 14" x 5.5" dimensions delivered the focused crack and attack appropriate for *Blooddrunk*'s return to aggressive tempos, with the Pearl maple construction providing the controlled body that kept the snare sound precise rather than boomy in Anssi Kippo's mix.
+Raatikainen's snare on *Blooddrunk* was a Pearl Masters maple model — the same shell series as his *Are You Dead Yet?* snare. The 14" x 5.5" dimensions delivered the focused crack and attack appropriate for *Blooddrunk*'s return to aggressive tempos, with the Pearl maple construction providing the controlled body that kept the snare sound precise rather than boomy.
 
-*Blooddrunk*'s more aggressive character compared to *Are You Dead Yet?* changed the snare's role in the arrangements: higher velocities and more blast beat deployment required the Pearl maple snare to serve the same high-impact function that the Tama Starclassic snare had on *Follow the Reaper* and *Hate Crew Deathroll*. The Pearl snare's focused attack delivered this at Sonic Pump's different acoustic profile.
-
-Kippo's adaptation to Sonic Pump Studios — handling the room's different reflection character compared to Astia Studio — meant the snare's close-miked signal was treated with greater care to preserve the natural Pearl character against the unfamiliar acoustic environment. The result is a snare sound on *Blooddrunk* with a distinctive clarity that differs slightly from the Astia Studio snare recordings of earlier albums.
+*Blooddrunk*'s more aggressive character compared to *Are You Dead Yet?* changed the snare's role in the arrangements: higher velocities and more blast beat deployment required the Pearl maple snare to serve the same high-impact function that the Tama Starclassic snare had on *Follow the Reaper* and *Hate Crew Deathroll*. The Pearl snare's focused attack delivered this.
 
 ### Zildjian A Custom and K Custom: Established Precision for the Aggressive Return
 
@@ -69,7 +67,7 @@ For the complete picture of Jaska Raatikainen's gear arc — from the early Tama
 ## Key Facts
 
 - Released April 2, 2008 — deliberate return to aggressive approach after Are You Dead Yet?
-- First CoB album recorded at Sonic Pump Studios, Helsinki — departure from Astia Studio tradition
+- Produced by Mikko Karmila — recorded at Petrax Studio and Finnvox
 - Pearl Masters Premium Maple kit fully established — same setup that debuted on Are You Dead Yet?
 - Zildjian A Custom and K Custom cymbals — settled configuration of the Pearl endorsement era
 - Pearl Eliminator double pedal — comfortable and established after debut on Are You Dead Yet?
@@ -78,7 +76,6 @@ For the complete picture of Jaska Raatikainen's gear arc — from the early Tama
 - Six-ply maple construction with focused attack suited to return to high-velocity arrangements
 - Double 22" x 18" bass drums — more demanding double-kick usage than Are You Dead Yet?
 - Compact tom spread (10", 12", 14", 16") — established fill language in Pearl shell character
-- Sonic Pump Studios environment captures Pearl attack differently from Astia Studio — first studio change
 - Estimated kit value: $2,200–4,500 (Pearl Masters Premium Maple shell pack, 2008)
 - Estimated snare value: $380–580 (Pearl Masters maple snare, 2008)
 
@@ -114,4 +111,4 @@ A: *Blooddrunk* (2008) represents a deliberate return to the aggressive, high-ve
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

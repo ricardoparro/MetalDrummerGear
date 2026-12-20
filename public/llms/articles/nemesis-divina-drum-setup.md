@@ -1,20 +1,20 @@
 # Nemesis Divina Drum Setup: Frost's Black Metal Landmark (1996)
 
-> Inside Frost's drum setup on Satyricon's Nemesis Divina (1996) — the Pearl Export kit, Paiste 2002 cymbals, and single-pedal blast beat technique that built Norwegian black metal's blast beat foundation at Waterfall Studios in Bergen.
+> Inside Frost's drum setup on Satyricon's Nemesis Divina (1996) — the Pearl Export kit, Paiste 2002 cymbals, and single-pedal blast beat technique that built Norwegian black metal's blast beat foundation at Waterfall Studios in Oslo.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Frost](/llms/drummers/frost.md)
 **Band / Album:** Satyricon — *Nemesis Divina* (1996)
 **Genre:** Black Metal
 **Label:** Moonfog Productions
-**Studio:** Waterfall Studios, Bergen, Norway
+**Studio:** Waterfall Studios, Oslo, Norway
 **Producer:** Satyricon (self-produced)
 
 ## Overview
 
 Frost joined Satyricon in 1993, stepping into Norway's second-wave black metal scene alongside Satyr at the height of the movement's raw, corpse-painted underground period. Three years later, Nemesis Divina arrived — and with it, the record that "established the primitive, hyperspeed blast beat foundation that would define his career," as the drumming was relentless, metronomic, and captured with the lo-fi, icy production aesthetic the Norwegian scene demanded above all else. This is drumming built for atmosphere and aggression, not polish, and it remains the single most studied document in Frost's four-decade catalog.
 
-Released on Moonfog Productions in 1996 and tracked at Waterfall Studios in Bergen, Nemesis Divina is routinely cited as a black metal landmark and a genuine masterpiece of the genre's second wave — the record that moved Satyricon from underground curiosity to a defining name in Norwegian extreme metal. Frost's playing across the album, especially on "Mother North" and "The Pentagram Burns," became the template that a generation of black metal drummers studied and imitated.
+Released on Moonfog Productions in 1996 and tracked at Waterfall Studios in Oslo, Nemesis Divina is routinely cited as a black metal landmark and a genuine masterpiece of the genre's second wave — the record that moved Satyricon from underground curiosity to a defining name in Norwegian extreme metal. Frost's playing across the album, especially on "Mother North" and "The Pentagram Burns," became the template that a generation of black metal drummers studied and imitated.
 
 What makes the Nemesis Divina sessions especially interesting from a gear perspective is how little Frost had to work with. This was an underground budget rig — a Pearl Export kit, Paiste 2002 cymbals, a single bass drum pedal — a world away from the Tama Starclassic Bubinga kit, Zildjian A series, and Roland trigger setup he tours with today. The hyperspeed blast beats on this record were built on a single kick drum and a single foot, not the double-bass configuration most listeners assume. That constraint is part of what makes Nemesis Divina worth studying on its own terms, separate from the rest of Frost's career-spanning gear evolution.
 
@@ -63,7 +63,7 @@ Nemesis Divina made the case in 1996 that Norwegian black metal's raw aggression
 
 ## Key Facts
 
-- Recorded 1996 at Waterfall Studios, Bergen, Norway — released on Moonfog Productions
+- Recorded 1996 at Waterfall Studios, Oslo, Norway — released on Moonfog Productions
 - Pearl Export kit with a single 22" bass drum — no double bass pedal yet
 - Paiste 2002 cymbals, not the Zildjian A series Frost is known for today
 - Single-foot blast beat technique, the foundation of his later hyperspeed double-kick style
@@ -97,7 +97,7 @@ A: Frost used Paiste 2002 series cymbals on Nemesis Divina — 14" hi-hats, 16" 
 
 **Q: How does Nemesis Divina compare to Mayhem's De Mysteriis Dom Sathanas?**
 
-A: Both albums are foundational, Bergen-area-recorded documents of Norwegian black metal's second wave, released two years apart — Mayhem's De Mysteriis Dom Sathanas (1994, Grieghallen Studio) and Satyricon's Nemesis Divina (1996, Waterfall Studios). Hellhammer's atmospheric, texture-first blast beats on De Mysteriis and Frost's hyperspeed, single-pedal blast beats on Nemesis Divina represent two of the genre's most studied drumming templates. For the full breakdown of Hellhammer's session, see the [De Mysteriis Dom Sathanas Drum Setup article](/articles/de-mysteriis-dom-sathanas-drum-setup) and [Hellhammer's drummer profile](/drummer/hellhammer).
+A: Both albums are foundational documents of Norwegian black metal's second wave, released two years apart — Mayhem's De Mysteriis Dom Sathanas (1994, Grieghallen Studio) and Satyricon's Nemesis Divina (1996, Waterfall Studios). Hellhammer's atmospheric, texture-first blast beats on De Mysteriis and Frost's hyperspeed, single-pedal blast beats on Nemesis Divina represent two of the genre's most studied drumming templates. For the full breakdown of Hellhammer's session, see the [De Mysteriis Dom Sathanas Drum Setup article](/articles/de-mysteriis-dom-sathanas-drum-setup) and [Hellhammer's drummer profile](/drummer/hellhammer).
 
 ## Related Articles
 
@@ -114,4 +114,4 @@ A: Both albums are foundational, Bergen-area-recorded documents of Norwegian bla
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -29,7 +29,7 @@ For Hellhammer, "Esoteric Warfare" represented a session built around adaptation
 
 ### Sonor SQ2 Heavy Beech: Continuity Through a Lineup Change
 
-Hellhammer's Sonor SQ2 Heavy Beech kit on "Esoteric Warfare" is the same documented flagship configuration he carried through the surrounding years of his career, per the gear timeline that spans his Mayhem and Dimmu Borgir work from 1999 through 2014 and into the modern era beyond. Recorded at Mølla Studio in Gjerstad — where "Ordo Ad Chao" had been tracked in 2006 — the double 22" x 18" bass drum configuration and five-piece tom spread gave Hellhammer the same physical foundation across a session defined more by compositional change (new guitarist Teloch) than by equipment change.
+Hellhammer's Sonor SQ2 Heavy Beech kit on "Esoteric Warfare" is the same documented flagship configuration he carried through the surrounding years of his career, per the gear timeline that covers his Mayhem albums and his 2005–2007 Dimmu Borgir sessions and runs into the modern era beyond. Recorded at Mølla Studio in Gjerstad — where "Ordo Ad Chao" had been tracked in 2006 — the double 22" x 18" bass drum configuration and five-piece tom spread gave Hellhammer the same physical foundation across a session defined more by compositional change (new guitarist Teloch) than by equipment change.
 
 That continuity mattered. With Mayhem's guitar-writing voice shifting for the first time since the mid-1990s, Hellhammer's familiar kit and studio environment functioned as a stabilizing constant — his drumming provided a throughline of identity across the lineup transition, audible on tracks like "Trinity" and "Throne of Time" where the rhythmic vocabulary remains recognizably his even as the guitar material around it evolves.
 
@@ -117,4 +117,4 @@ A: Esoteric Warfare (2014) is generally regarded as a leaner, more traditionally
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

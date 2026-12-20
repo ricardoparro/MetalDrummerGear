@@ -13,7 +13,7 @@ Hellhammer (born Jan Axel Blomberg on August 2, 1969, in Trysil Municipality, No
 
 He joined Mayhem in 1988 as a teenager, replacing founding drummer Manheim, and immediately began shaping the band's sound toward the ferocity that would define "De Mysteriis Dom Sathanas" (1994). That album — Mayhem's debut full-length, recorded under circumstances that have become the stuff of black metal mythology — is now recognized as one of the defining documents of the genre. Hellhammer's drumming on it set a standard for black metal blast beats that remains the benchmark thirty years later.
 
-His career did not stop at Mayhem. Beginning in 1999, Hellhammer became the drummer for Dimmu Borgir, one of symphonic black metal's most commercially successful acts, and he has remained a member alongside his Mayhem duties. His ability to adapt from Mayhem's raw, atmospheric extremity to Dimmu Borgir's orchestrated grandeur — maintaining the same precision and power in both — demonstrates a musical range that eludes most extreme metal drummers.
+His career did not stop at Mayhem. In 2005, Hellhammer came in as a session drummer for Dimmu Borgir, one of symphonic black metal's most commercially successful acts, recording the re-recorded "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) alongside his Mayhem duties; he never became an official member of the band. His ability to adapt from Mayhem's raw, atmospheric extremity to Dimmu Borgir's orchestrated grandeur — maintaining the same precision and power in both — demonstrates a musical range that eludes most extreme metal drummers.
 
 Hellhammer is also famous for playing barefoot, a practice that gives him direct tactile feedback through the bass drum pedal and hi-hat stand — a physical connection to the instrument that he cites as essential to maintaining tempo accuracy at the extreme speeds his music demands.
 
@@ -140,4 +140,4 @@ A: Hellhammer drives his extreme-tempo double bass playing with an Axis double p
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -29,7 +29,7 @@ The detail that makes "Ordo Ad Chao" uniquely demanding on Hellhammer is its bas
 
 ### Sonor SQ2 Heavy Beech: Carrying the Album's Structural Weight
 
-Hellhammer's Sonor SQ2 Heavy Beech kit — the same flagship configuration documented across his 1999–2014 dual Mayhem/Dimmu Borgir era — took on an unusually load-bearing structural role on "Ordo Ad Chao." With no independently recorded bass part providing a separate low-frequency voice, the album's rhythmic and harmonic foundation rests almost entirely on the interaction between Hellhammer's kick drums and Blasphemer's guitar-doubled bass lines. The double 22" x 18" bass drum configuration had to do more work here than on a conventionally arranged black metal record — not simply reinforcing a bass guitar's low end, but effectively constituting it.
+Hellhammer's Sonor SQ2 Heavy Beech kit — the same flagship configuration documented across his 2005–2007 dual Mayhem/Dimmu Borgir era — took on an unusually load-bearing structural role on "Ordo Ad Chao." With no independently recorded bass part providing a separate low-frequency voice, the album's rhythmic and harmonic foundation rests almost entirely on the interaction between Hellhammer's kick drums and Blasphemer's guitar-doubled bass lines. The double 22" x 18" bass drum configuration had to do more work here than on a conventionally arranged black metal record — not simply reinforcing a bass guitar's low end, but effectively constituting it.
 
 The raw, deliberately harsh mix Attila Csihar and Blasphemer built at Mølla Studio placed the kit in a more exposed sonic position than the more polished "Chimera" three years earlier. On tracks like "Deconsecrate" and "Illuminate Eliminate," the kick drum pattern is audible as a distinct rhythmic and textural element in a way that a fuller, bass-guitar-supported mix would not require — a direct consequence of the album's unconventional recording approach.
 
@@ -81,7 +81,7 @@ For deeper exploration:
 
 **Q: What drums did Hellhammer use on Mayhem's Ordo Ad Chao?**
 
-A: Hellhammer played a Sonor SQ2 Heavy Beech kit on Ordo Ad Chao (2007) — the same double-bass, five-tom configuration documented across his 1999–2014 Mayhem/Dimmu Borgir dual era. The album was recorded at Mølla Studio in Gjerstad, Norway. See the [full Hellhammer gear profile](/articles/hellhammer-drum-setup) for his complete career-spanning equipment breakdown.
+A: Hellhammer played a Sonor SQ2 Heavy Beech kit on Ordo Ad Chao (2007) — the same double-bass, five-tom configuration documented across his 2005–2007 Mayhem/Dimmu Borgir dual era. The album was recorded at Mølla Studio in Gjerstad, Norway. See the [full Hellhammer gear profile](/articles/hellhammer-drum-setup) for his complete career-spanning equipment breakdown.
 
 **Q: Is it true Ordo Ad Chao was recorded without a bassist?**
 
@@ -117,4 +117,4 @@ A: Attila Csihar sang on Ordo Ad Chao (2007), marking his return to Mayhem as vo
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

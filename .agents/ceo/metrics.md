@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 07:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 12:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,20 +8,20 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 986 |
-| Sessions | 1,076 |
-| Page views | 1,460 |
-| Engagement rate | 35.87% |
-| Avg session (s) | 73 |
+| Active users | 1,012 |
+| Sessions | 1,105 |
+| Page views | 1,499 |
+| Engagement rate | 36.02% |
+| Avg session (s) | 81 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 65 | 54 |
-| /drummers | 49 | 20 |
+| / | 66 | 56 |
+| /drummers | 52 | 21 |
 | /guitar | 20 | 5 |
+| /drummer/ben-koller | 14 | 10 |
 | /drummer/hellhammer | 14 | 7 |
-| /drummer/ben-koller | 13 | 9 |
 | /articles/john-otto-drum-setup | 12 | 6 |
 | /drummer/frost | 11 | 6 |
 | /tools | 10 | 2 |
@@ -31,22 +31,22 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 592 | 579 |
-| Organic Search | 465 | 391 |
-| Unassigned | 51 | 49 |
+| Direct | 613 | 599 |
+| Organic Search | 473 | 397 |
+| Unassigned | 30 | 28 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 424 | 424 |
-| United States | 256 | 230 |
+| Singapore | 444 | 444 |
+| United States | 261 | 233 |
 | United Kingdom | 43 | 26 |
 | Germany | 41 | 31 |
 | Canada | 28 | 26 |
 | France | 25 | 23 |
-| Australia | 21 | 17 |
+| Australia | 22 | 18 |
 | China | 18 | 15 |
 | Portugal | 16 | 11 |
 | Brazil | 15 | 15 |

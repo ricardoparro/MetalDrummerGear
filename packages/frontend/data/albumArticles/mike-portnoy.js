@@ -3537,10 +3537,10 @@ export const articles = {
     "producer": "Kevin Shirley & John Petrucci",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Falling into Infinity Drum Setup — Mike Portnoy's Tama Starclassic Maple Era (1997)",
-    "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Falling into Infinity (1997). Discover the Tama Starclassic Maple 10-ply kit, Sabian HH and HHX cymbals, and the gear behind DT's most commercially successful album — plus the untold story of Elektra's interference.",
+    "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Falling into Infinity (1997). Discover the Tama Starclassic Maple 10-ply kit, Sabian HH and HHX cymbals, and the gear behind DT's 1997 album — plus the untold story of Elektra's interference.",
     "seoKeywords": [
       "falling into infinity drum setup",
       "mike portnoy 1997 drum kit",
@@ -3552,10 +3552,10 @@ export const articles = {
     ],
     "ogImage": "/images/albums/falling-into-infinity-drums.webp",
     "intro": {
-      "title": "Dream Theater's Most Commercially Successful Album: The Drum Story",
-      "content": "Released on September 23, 1997, *Falling into Infinity* occupies a uniquely complicated place in Dream Theater's catalogue. It is the band's highest-charting album of the Portnoy era — certified 5× Platinum in the United States — and yet it was recorded under severe creative pressure from Elektra Records, which demanded shorter songs, more accessible structures, and external co-writers including pop hitmaker Desmond Child. The result is a record that contains some of Mike Portnoy's most melodically sensitive drumming alongside some of the most commercially compromised Dream Theater material ever recorded.\n\nBetween *Awake* (1994) and *Metropolis Pt. 2: Scenes from a Memory* (1999), *Falling into Infinity* is the essential middle chapter — the album where Portnoy, John Petrucci, and Kevin Moore's departure-replacement Derek Sherinian navigated label politics without abandoning the musical identity that made Dream Theater matter. For Portnoy specifically, the album demanded a different kind of excellence: restraint, melodicism, and the discipline to serve songs that were shorter and more direct than anything Dream Theater had attempted since *When Dream and Day Unite* (1989).\n\nThe sessions at BearTracks Studios in Suffern, New York — the same facility where *Metropolis Pt. 2* would later be recorded — placed Portnoy behind a Tama Starclassic Maple 10-ply kit with Sabian HH and HHX cymbals, a setup that represented a pivotal transition in his gear history. The Starclassic Maple's warmth and resonance suited the album's tonal palette — more melodic, more atmospheric, more openly emotional than the Artstar II birch kit of the *Awake* era.\n\nThis article documents exactly what Mike Portnoy played on *Falling into Infinity*, track by track, piece by piece — and why the album's behind-the-scenes turmoil makes it one of the most revealing windows into how great drummers adapt to difficult creative circumstances.",
+      "title": "Dream Theater Under Label Pressure: The Drum Story",
+      "content": "Released on September 23, 1997, *Falling into Infinity* occupies a uniquely complicated place in Dream Theater's catalogue. It debuted at number 52 on the Billboard 200, and it was recorded under severe creative pressure from Elektra Records, which demanded shorter songs, more accessible structures, and external co-writers including pop hitmaker Desmond Child. The result is a record that contains some of Mike Portnoy's most melodically sensitive drumming alongside some of the most commercially compromised Dream Theater material ever recorded.\n\nBetween *Awake* (1994) and *Metropolis Pt. 2: Scenes from a Memory* (1999), *Falling into Infinity* is the essential middle chapter — the album where Portnoy, John Petrucci, and Kevin Moore's departure-replacement Derek Sherinian navigated label politics without abandoning the musical identity that made Dream Theater matter. For Portnoy specifically, the album demanded a different kind of excellence: restraint, melodicism, and the discipline to serve songs that were shorter and more direct than anything Dream Theater had attempted since *When Dream and Day Unite* (1989).\n\nThe sessions at BearTracks Studios in Suffern, New York — the same facility where *Metropolis Pt. 2* would later be recorded — placed Portnoy behind a Tama Starclassic Maple 10-ply kit with Sabian HH and HHX cymbals, a setup that represented a pivotal transition in his gear history. The Starclassic Maple's warmth and resonance suited the album's tonal palette — more melodic, more atmospheric, more openly emotional than the Artstar II birch kit of the *Awake* era.\n\nThis article documents exactly what Mike Portnoy played on *Falling into Infinity*, track by track, piece by piece — and why the album's behind-the-scenes turmoil makes it one of the most revealing windows into how great drummers adapt to difficult creative circumstances.",
       "keyPoints": [
-        "Dream Theater's highest-charting Portnoy-era album — 5× Platinum US",
+        "Debuted at number 52 on the Billboard 200",
         "Recorded at BearTracks Studios, Suffern NY — same room as Metropolis Pt. 2",
         "Elektra Records demanded shorter songs and external co-writers (Desmond Child)",
         "Tama Starclassic Maple 10-ply — transitional kit between Artstar II and later Starclassic configs",
@@ -3888,7 +3888,7 @@ export const articles = {
           "name": "MetalForge Editorial"
         },
         "datePublished": "2026-06-27",
-        "dateModified": "2026-06-27"
+        "dateModified": "2026-12-20"
       },
       {
         "@context": "https://schema.org",

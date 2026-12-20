@@ -7013,10 +7013,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 1997,
     "genre": "Progressive Metal",
     "title": "Falling into Infinity Drum Setup — Mike Portnoy's Tama Starclassic Maple Era (1997)",
-    "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Falling into Infinity (1997). Discover the Tama Starclassic Maple 10-ply kit, Sabian HH and HHX cymbals, and the gear behind DT's most commercially successful album — plus the untold story of Elektra's interference.",
+    "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Falling into Infinity (1997). Discover the Tama Starclassic Maple 10-ply kit, Sabian HH and HHX cymbals, and the gear behind DT's 1997 album — plus the untold story of Elektra's interference.",
     "ogImage": "/images/albums/falling-into-infinity-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Elektra Records",
     "producer": "Kevin Shirley & John Petrucci"

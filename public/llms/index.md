@@ -372,7 +372,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Koi No Yokan Drum Setup: Abe Cunningham's Dream-State Masterwork | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/koi-no-yokan-drum-setup.md) |
 | Around the Fur Drum Setup: Abe Cunningham's Breakthrough Record | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/around-the-fur-drum-setup.md) |
 | Saturday Night Wrist Drum Setup: Abe Cunningham's Experimental Era | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/saturday-night-wrist-drum-setup.md) |
-| Deftones Self-Titled Drum Setup: Abe Cunningham's Grammy-Nominated Gear (2003) | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/deftones-self-titled-drum-setup.md) |
+| Deftones Self-Titled Drum Setup: Abe Cunningham's Gear (2003) | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/deftones-self-titled-drum-setup.md) |
 | Ohms Drum Setup: Abe Cunningham's Gear on Deftones' Newest Album (2020) | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/ohms-drum-setup.md) |
 | Gore Drum Setup: Abe Cunningham's Gear on Deftones' Highest-Charting Album | Abe Cunningham | [Markdown](https://metalforge.io/llms/articles/gore-drum-setup.md) |
 | What's In Gavin Harrison's Prog Metal Arsenal: Complete Gear Breakdown | Gavin Harrison | [Markdown](https://metalforge.io/llms/articles/whats-in-gavin-harrisons-kit.md) |

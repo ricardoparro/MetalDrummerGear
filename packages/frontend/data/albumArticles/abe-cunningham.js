@@ -1589,11 +1589,11 @@ export const articles = {
     "year": 1997,
     "genre": "Alternative Metal / Nu-Metal",
     "label": "Maverick Records",
-    "studio": "Studios in Burbank, California",
+    "studio": "Studio Litho, Seattle, Washington",
     "producer": "Terry Date",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Around the Fur Drum Setup: Abe Cunningham's Breakthrough Record",
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' landmark Around the Fur album. Complete breakdown of the 1997 record that made Deftones famous and defined Abe's late-90s playing style.",
@@ -1941,7 +1941,7 @@ export const articles = {
       },
       {
         "question": "What album made Deftones famous?",
-        "answer": "Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, their first certified Platinum record, and the record that introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)' to a generation of heavy music fans. While the debut Adrenaline (1995) established the band's identity, Around the Fur made them internationally famous."
+        "answer": "Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, was certified Gold by the RIAA in 1999 and Platinum in 2011, and introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)' to a generation of heavy music fans. While the debut Adrenaline (1995) established the band's identity, Around the Fur made them internationally famous."
       },
       {
         "question": "What gear did Abe Cunningham use in the late 1990s?",
@@ -2073,7 +2073,7 @@ export const articles = {
               "name": "What album made Deftones famous?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, their first certified Platinum record, and introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)'."
+                "text": "Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, was certified Gold by the RIAA in 1999 and Platinum in 2011, and introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)'."
               }
             },
             {

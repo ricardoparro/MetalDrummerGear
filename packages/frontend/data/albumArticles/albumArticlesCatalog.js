@@ -2809,7 +2809,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Eloy Casagrande's definitive Sepultura statement — Quadra (2020) drum setup breakdown. Tama Starclassic Walnut/Birch shells, Paiste cymbals, Tama Bell Brass (BB146) snare. The double-concept album that showcased Eloy at his Sepultura peak.",
     "ogImage": "/images/albums/quadra-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2020-02-07",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Jens Bogren"
@@ -2831,7 +2831,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Eloy Casagrande's first studio album with Sepultura — The Mediator Between Head and Hands Must Be the Heart (2013) drum setup breakdown. Tama Starclassic Bubinga shells, Paiste RUDE/2002 cymbals, the raw Ross Robinson sessions that introduced a 22-year-old prodigy to thrash metal's biggest stage.",
     "ogImage": "/images/albums/the-mediator-between-head-and-hands-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Ross Robinson (co-produced by Steve Evetts)"

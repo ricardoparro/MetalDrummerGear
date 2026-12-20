@@ -4261,7 +4261,7 @@ export const GEAR_PRICE_HISTORY = {
     albumReference: 'De Mysteriis Dom Sathanas (1994)',
     profileImage: '/images/drummers/hellhammer.webp',
 
-    summary: "Hellhammer's 1994 setup behind Mayhem's De Mysteriis Dom Sathanas — the benchmark black metal album and the raw, developing-endorsement Sonor kit that set the template for blast-beat drumming. Recorded at Grieghallen Studio in Bergen under producer Pytten, this stripped-down rig favoured a bright-tuned steel snare and Paiste cymbals over prestige gear, letting speed and precision carry the performance. Jan Axel Blomberg joined Mayhem in 1988, replacing founding drummer Manheim, and his gear has evolved through 35+ years and a second simultaneous career with Dimmu Borgir since 1999.",
+    summary: "Hellhammer's 1994 setup behind Mayhem's De Mysteriis Dom Sathanas — the benchmark black metal album and the raw, developing-endorsement Sonor kit that set the template for blast-beat drumming. Recorded at Grieghallen Studio in Bergen under producer Pytten, this stripped-down rig favoured a bright-tuned steel snare and Paiste cymbals over prestige gear, letting speed and precision carry the performance. Jan Axel Blomberg joined Mayhem in 1988, replacing founding drummer Manheim, and his gear has evolved through 35+ years and a 2005–2007 session stint with Dimmu Borgir.",
 
     setup: {
       drums: {

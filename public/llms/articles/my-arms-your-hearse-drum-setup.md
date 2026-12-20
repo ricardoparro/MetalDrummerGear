@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 18, 1998, "My Arms, Your Hearse" is Opeth's third studio album and Martin Lopez's debut recording with the band. The album sits at the hinge between Opeth's atmospheric early period and the progressive-death-metal identity they would refine across the next decade. For Lopez, joining mid-album after original drummer Anders Nordin's departure, it was a baptism by fire — and the first document of a drumming voice that would define progressive metal for the next twenty years.
+Released on August 18, 1998, "My Arms, Your Hearse" is Opeth's third studio album and Martin Lopez's debut recording with the band. The album sits at the hinge between Opeth's atmospheric early period and the progressive-death-metal identity they would refine across the next decade. For Lopez, joining after original drummer Anders Nordin's departure, it was a baptism by fire — and the first document of a drumming voice that would define progressive metal for the next twenty years.
 
 "My Arms, Your Hearse" is the only Opeth studio album without acoustic clean-vocal sections — a deliberate concession to Candlelight Records, who wanted a heavier, more single-minded death metal record. The constraint shaped the drumming. Lopez had no acoustic interludes to soften the album's edges, no brush-work breathing room, no jazz ride passages to lean on. What you hear instead is a Uruguayan-born drummer with jazz training delivering the most uncompromising death metal performance of his career, with the dynamic vocabulary he would later unleash still held in reserve.
 
@@ -66,7 +66,7 @@ The cymbal upgrade between My Arms, Your Hearse and Still Life is one of the cle
 My Arms, Your Hearse is the overlooked starting point of one of progressive metal's most influential drumming careers. The album that gets the accolades is Blackwater Park; the album that hints at greatness is Still Life. But the album where Martin Lopez first put his stamp on Opeth — and where the four-tom layout, architectural fills, and precision kick work that would define his career first appeared on tape — is this 1998 record.
 
 **What Lopez Accomplished on My Arms, Your Hearse:**
-Stepping into Opeth mid-session, with budget gear and tighter compositional constraints than he would ever face again in the band, Lopez delivered a performance that established his presence and his technique simultaneously. The compositional constraint (no clean vocals) and the production constraint (self-produced, heavily compressed) compressed his vocabulary visibly — but every signature element of his later playing is present in embryonic form.
+On his first recording with Opeth, with budget gear and tighter compositional constraints than he would ever face again in the band, Lopez delivered a performance that established his presence and his technique simultaneously. The compositional constraint (no clean vocals) and the production constraint (self-produced, heavily compressed) compressed his vocabulary visibly — but every signature element of his later playing is present in embryonic form.
 
 **The Gear Perspective:**
 This is the only Lopez Opeth album where the gear meaningfully constrained the player. The budget touring kit, entry-level Sabian B8 Pro cymbals, and self-produced recording all kept the album tighter and more clipped than anything that followed. The clearest gear-evolution moment in Lopez's career happens between this album and [Still Life (1999)](/articles/still-life-drum-setup) — the Sabian HH cymbal upgrade alone transformed his sound. By Blackwater Park, with the Sonor Designer Series and Steven Wilson behind the board, the player and the gear were finally fully matched.
@@ -82,7 +82,7 @@ Martin Lopez found his Opeth role on My Arms, Your Hearse. Still Life unlocked h
 
 - Recorded at Fredman Studio, Gothenburg in 1998
 - Produced by Mikael Åkerfeldt and Opeth — no outside producer
-- Martin Lopez's debut Opeth recording — replaced Anders Nordin mid-session
+- Martin Lopez's debut Opeth recording — he replaced Anders Nordin before the sessions
 - Only Opeth studio album with no clean acoustic vocal sections
 - Budget touring kit — Lopez's pre-endorsement era
 - Opens the five-album Lopez/Opeth arc that defined progressive death metal
@@ -98,7 +98,7 @@ Martin Lopez found his Opeth role on My Arms, Your Hearse. Still Life unlocked h
 
 **Q: When did Martin Lopez join Opeth?**
 
-A: Martin Lopez joined Opeth in 1997, partway through the recording of "My Arms, Your Hearse" (1998). He replaced original drummer Anders Nordin, who had left the band, and went on to record five consecutive studio albums with Opeth: My Arms, Your Hearse (1998), [Still Life (1999)](/articles/still-life-drum-setup), [Blackwater Park (2001)](/articles/blackwater-park-drum-setup), [Deliverance (2002)](/articles/deliverance-drum-setup), and Damnation (2003), plus Ghost Reveries (2005), before leaving the band in 2006. My Arms, Your Hearse is the document of his first year in Opeth and the foundation of what would become one of progressive death metal's most influential drumming careers.
+A: Martin Lopez joined Opeth in 1997, before "My Arms, Your Hearse" (1998) was recorded, and plays drums on all of it. He replaced original drummer Anders Nordin, who had left the band, and went on to record six consecutive studio albums with Opeth: My Arms, Your Hearse (1998), [Still Life (1999)](/articles/still-life-drum-setup), [Blackwater Park (2001)](/articles/blackwater-park-drum-setup), [Deliverance (2002)](/articles/deliverance-drum-setup), Damnation (2003), and Ghost Reveries (2005), before leaving the band in 2006. My Arms, Your Hearse is the document of his first year in Opeth and the foundation of what would become one of progressive death metal's most influential drumming careers.
 
 **Q: What drum kit did Martin Lopez use on My Arms, Your Hearse?**
 
@@ -131,4 +131,4 @@ A: My Arms, Your Hearse is the entry point for the five-album Lopez/Opeth cluste
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

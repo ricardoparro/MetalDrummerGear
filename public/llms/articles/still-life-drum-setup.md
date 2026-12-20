@@ -14,7 +14,7 @@
 
 Released on October 18, 1999, "Still Life" is the concept album that put Opeth on the world stage and established Martin Lopez as one of progressive death metal's most distinctive drummers. A concept record exploring themes of death and reincarnation through the story of an exiled man returning to his village, Still Life demanded something most death metal albums never required: emotional nuance. Lopez delivered it.
 
-Lopez had joined Opeth in 1997, replacing original drummer Anders Nordin mid-recording of "My Arms, Your Hearse" (1998). Still Life was his first record with the band from inception to completion—and it shows. The drumming is more integrated with the compositions, more willing to breathe, more jazz-informed than the Swedish death metal norm.
+Lopez had joined Opeth in 1997, replacing original drummer Anders Nordin, and made his first recording with the band on "My Arms, Your Hearse" (1998). Still Life was his second record with the band—and it shows. The drumming is more integrated with the compositions, more willing to breathe, more jazz-informed than the Swedish death metal norm.
 
 The album was recorded at Fredman Studio in Gothenburg, with Mikael Åkerfeldt producing. Without the influence of Steven Wilson—who would later transform the drum sound on Blackwater Park—the production here is more typical of late-1990s Swedish death metal, but Lopez's playing already transcended the genre's expectations. His ghost notes on "Benighted" and "Face of Melinda," his brush sensitivity on "White Cluster," and his explosive blast beats on "The Moor" showed the full range in a single album.
 
@@ -118,7 +118,7 @@ A: Still Life's drum production reflects standard Swedish death metal practice c
 
 **Q: Why was Still Life important to Martin Lopez's development as a drummer?**
 
-A: Still Life was the first Opeth album Martin Lopez tracked from inception to completion — My Arms, Your Hearse (1998) had him joining partway through production. This made Still Life his first opportunity to think about the drums compositionally across an entire album's arc. The concept album structure — a continuous narrative spanning 67 minutes — required Lopez to sustain emotional phrasing in ways track-by-track metal albums rarely demand. The disciplines he developed on Still Life (dynamic storytelling, ghost note architecture, brush sensitivity, jazz ride vocabulary) were the exact tools Steven Wilson recognized and captured on Blackwater Park. Without Still Life, there is no Blackwater Park as we know it. For the [Blackwater Park drum setup breakdown](/articles/blackwater-park-drum-setup) and how Lopez evolved his approach, see the full article. For his later work, the [Deliverance drum setup](/articles/deliverance-drum-setup) shows his most extreme Opeth performance.
+A: Still Life was Martin Lopez's second album with Opeth, after My Arms, Your Hearse (1998), and the first with Martín Méndez on bass. Still Life asked him to think about the drums compositionally across an entire album's arc. The concept album structure — a continuous narrative spanning 67 minutes — required Lopez to sustain emotional phrasing in ways track-by-track metal albums rarely demand. The disciplines he developed on Still Life (dynamic storytelling, ghost note architecture, brush sensitivity, jazz ride vocabulary) were the exact tools Steven Wilson recognized and captured on Blackwater Park. Without Still Life, there is no Blackwater Park as we know it. For the [Blackwater Park drum setup breakdown](/articles/blackwater-park-drum-setup) and how Lopez evolved his approach, see the full article. For his later work, the [Deliverance drum setup](/articles/deliverance-drum-setup) shows his most extreme Opeth performance.
 
 ## Related Articles
 
@@ -135,4 +135,4 @@ A: Still Life was the first Opeth album Martin Lopez tracked from inception to c
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7,12 +7,12 @@
 **Band / Album:** Deftones — *Saturday Night Wrist* (2006)
 **Genre:** Alternative Metal / Experimental Rock
 **Label:** Maverick Records
-**Studio:** Various studios, California
-**Producer:** Terry Date, Bob Ezrin, Deftones
+**Studio:** The Carriage House (Stamford, CT); The Spot and The Hangar (Sacramento, CA); The Airport (Burbank, CA); Morning View House (Malibu, CA)
+**Producer:** Bob Ezrin, Deftones
 
 ## Overview
 
-Released on October 24, 2006, "Saturday Night Wrist" was Deftones' fifth studio album and one of the most anticipated — and troubled — comebacks in alternative metal history. The recording sessions were notoriously difficult: internal tensions and personal struggles within the band made for a fractured process that stretched over years. Several producers came and went before the record finally took shape with contributions from Terry Date, Bob Ezrin, and the band themselves.
+Released on October 31, 2006, "Saturday Night Wrist" was Deftones' fifth studio album and one of the most anticipated — and troubled — comebacks in alternative metal history. The recording sessions were notoriously difficult: internal tensions and personal struggles within the band made for a fractured process that stretched over years. Several producers came and went before the record finally took shape with producer Bob Ezrin and the band themselves, with Shaun Lopez producing the vocals.
 
 The result is a contradictory, fascinating record — at once the most experimental and the most emotionally raw in the Deftones catalog up to that point. Songs like "Hole in the Earth" and "Cherry Waves" offer the atmospheric beauty that Deftones fans had come to expect; tracks like "Beware" and "Rats!Rats!Rats!" push into darker, heavier territory; "Kimdracula" explores angular angles the band had never taken so explicitly.
 
@@ -37,7 +37,7 @@ For the Saturday Night Wrist sessions, Abe Cunningham continued his longstanding
 
 The kit's core configuration remained unchanged from the [Around the Fur](/articles/around-the-fur-drum-setup) years: a single 22-inch bass drum, two rack toms (10 and 12 inch), and two floor toms (14 and 16 inch). This consistency reflects Abe's fundamental philosophy — the same minimal, focused setup maintained throughout his career, trusting that good playing on a focused kit beats having more drums to hide behind.
 
-The sessions for Saturday Night Wrist were spread across multiple studios and involved multiple production teams, which means the drum sound varies somewhat track to track. Terry Date's sessions lean toward the natural, dynamic approach developed over their earlier work together. Bob Ezrin's contributions brought a different sonic sensibility. The result is a record where the drums sound somewhat different depending on where you are in the tracklist — which suits the album's experimental, fragmented character.
+The sessions for Saturday Night Wrist were spread across five credited studios in Connecticut and California, which means the drum sound varies somewhat track to track — the drums on "Beware," for example, are credited to a different recording engineer, Joe Johnston. The result is a record where the drums sound somewhat different depending on where you are in the tracklist — which suits the album's experimental, fragmented character.
 
 The 22-inch bass drum remains consistent and central throughout. On "Hole in the Earth," it drives the song's urgent groove with focused, punchy hits that lock with Chi Cheng's bass guitar. On "Cherry Waves," it barely registers in the quietest sections before arriving with full authority in the song's climactic moments.
 
@@ -49,7 +49,7 @@ The snare sound on Saturday Night Wrist reflects the album's transitional charac
 
 The steel/brass character suits Saturday Night Wrist's emotional register. Songs like "Beware" and "Rats!Rats!Rats!" need a snare that hits hard and cuts through angular, aggressive guitars. Songs like "Cherry Waves" and "Rivière" need something that can play softly and reveal musical tones when barely touched. A well-tuned 14x6.5-inch metal snare covers both bases — bright and cutting when hit hard, warm and responsive when played softly.
 
-The fractured recording process meant that the snare sound isn't entirely consistent across the album. Terry Date's engineering approach differs from Bob Ezrin's, and the listener can hear those differences. But in every context, Abe's snare is a musical instrument — not just a timekeeper, but a voice that responds to the song's emotional arc.
+The fractured recording process meant that the snare sound isn't entirely consistent across the album. The sessions moved between several studios, and the listener can hear those differences. But in every context, Abe's snare is a musical instrument — not just a timekeeper, but a voice that responds to the song's emotional arc.
 
 For heavier sections of "Beware" and the title track, the snare is pushed hard, delivering the aggressive backbeat the songs require. For atmospheric sections of "Cherry Waves" and "Rivière," the same drum reveals its softer, more resonant side. This versatility — central to [Abe Cunningham's](/drummer/abe-cunningham) entire approach — is why natural metal shells have defined his snare choices throughout his career.
 
@@ -91,15 +91,15 @@ Then listen to the whole album, with the knowledge of what came after. Saturday 
 
 ## Key Facts
 
-- Released October 24, 2006 on Maverick Records
-- Produced by Terry Date, Bob Ezrin, and Deftones across multiple sessions
+- Released October 31, 2006 on Maverick Records
+- Produced by Bob Ezrin and Deftones; vocals produced by Shaun Lopez
 - Deftones' most experimental album — angular, dark, and emotionally raw
 - Singles 'Hole in the Earth' and 'Cherry Waves' were immediate fan favorites
 - Zildjian A Custom / K Custom cymbal setup carries through, consistent with the rest of his catalog
 - Final full Deftones studio album featuring Chi Cheng on bass
 - Tama Starclassic — warmth with focused attack
 - Consistent single 22" bass drum across all sessions
-- Multiple production teams created some sonic variation across tracks
+- Sessions across several studios created some sonic variation across tracks
 - Same fundamental 4-tom configuration maintained throughout career
 - Built to handle both studio sessions and major festival touring
 - Estimated kit value: $3,000-5,000 (2006 era Starclassic shell pack)
@@ -117,7 +117,7 @@ A: After White Pony (2000) came the self-titled Deftones album (2003), followed 
 
 **Q: Who produced Saturday Night Wrist?**
 
-A: Saturday Night Wrist was produced by Terry Date, Bob Ezrin, and Deftones themselves, across fractured sessions that stretched over multiple years. Terry Date — who had produced Adrenaline, Around the Fur, and White Pony — began the sessions, but creative tensions within the band led to the involvement of Bob Ezrin (Alice Cooper, Pink Floyd, KISS) and eventually band production on some tracks. The multi-producer approach is audible in the album's varied sonic character.
+A: Saturday Night Wrist was produced by Bob Ezrin and Deftones, with vocals produced by Shaun Lopez, across sessions that ran from November 2004 to April 2006. It was the band's first studio album not produced by Terry Date.
 
 **Q: Is Saturday Night Wrist the last Deftones album with Chi Cheng?**
 
@@ -140,4 +140,4 @@ A: Yes — Saturday Night Wrist (2006) is the last Deftones studio album to feat
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

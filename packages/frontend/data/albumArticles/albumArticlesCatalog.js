@@ -140,10 +140,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Saturday Night Wrist album. Complete breakdown of the 2006 comeback record — the last Deftones album with Chi Cheng on bass.",
     "ogImage": "/images/albums/saturday-night-wrist-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
-    "producer": "Terry Date, Bob Ezrin, Deftones"
+    "producer": "Bob Ezrin, Deftones"
   },
   "deftones-self-titled-drum-setup": {
     "moduleFile": "abe-cunningham",
@@ -189,7 +189,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Ohms album — their most recent studio release. Complete breakdown of the 2020 record featuring 'Ceremony' and Terry Date's reunion production.",
     "ogImage": "/images/albums/ohms-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "band": "Deftones",
     "label": "Reprise Records",

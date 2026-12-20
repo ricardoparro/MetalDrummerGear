@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-20/early",
+  "window": "2026-12-20/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -13,15 +13,15 @@
       "id": "mCjtITqTfgc",
       "slug": "stephen-carpenter",
       "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
+      "checked": "2026-12-20",
+      "status": "unavailable"
     },
     {
       "id": "CJJ5RLnLdHQ",
       "slug": "matt-heafy",
       "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
+      "checked": "2026-12-20",
+      "status": "uncertain"
     },
     {
       "id": "VEGdTLt0igs",
@@ -186,6 +186,69 @@
     },
     {
       "id": "fhKo-JURY6w",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "_US5Rg_UwRs",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "rFm9-hMnO64",
+      "slug": "stephen-carpenter",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "dZI8XQsfPbg",
+      "slug": "stephen-carpenter",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "Qlolt-AWkDI",
+      "slug": "stephen-carpenter",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "L23zPp7vWvM",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "nDj6XodwOYU",
+      "slug": "synyster-gates",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "c5BjFlmXHzM",
+      "slug": "alexi-laiho",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "_KymLvXLZrc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "S8eKuSuik80",
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-20",

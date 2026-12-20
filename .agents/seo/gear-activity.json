@@ -201,5 +201,12 @@
     "slot": "daily",
     "slug": "art-cruz",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-20",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "jim-root",
+    "result": "proposed"
   }
 ]

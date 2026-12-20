@@ -1085,7 +1085,6 @@ export function buildSitemapXml() {
     { loc: '/llms/articles/pete-sandoval-evolution.md', priority: '0.5', changefreq: 'monthly' },
     { loc: '/llms/articles/tomas-haake-signature-gear-guide.md', priority: '0.5', changefreq: 'monthly' },
     { loc: '/llms/articles/vinnie-paul-gear-evolution.md', priority: '0.5', changefreq: 'monthly' },
-    { loc: '/llms/articles/vol3-subliminal-verses-drum-setup.md', priority: '0.5', changefreq: 'monthly' },
     // Issue #1201: per-technique deep-dive Markdown files for AI citation.
     // One file per technique slug mirrors the per-drummer pattern above.
     ...getAllTechniqueSlugs().map(slug => ({ loc: `/llms/technique/${slug}.md`, priority: '0.5', changefreq: 'monthly' })),

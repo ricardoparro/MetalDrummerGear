@@ -6,7 +6,7 @@ country: "Germany"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/hannes-grossmann"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-20"
 ---
 
 # Hannes Grossmann — Drum Kit & Gear Setup
@@ -39,12 +39,12 @@ Hannes Grossmann (born September 8, 1982) is a German drummer, composer, and pro
 
 Hannes Grossmann (born September 8, 1982, in Bayreuth, Germany) is a German drummer, composer, and producer widely regarded as one of the most technically proficient drummers in extreme metal. His playing combines classical music influences with precision extreme metal technique, creating a unique style that bridges technical death metal with progressive and jazz elements.
 
-Grossmann first gained international recognition as the drummer for Necrophagist (2004-2010), one of the most influential technical death metal bands. He subsequently co-founded Obscura, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.
+Grossmann first gained international recognition as the drummer for Necrophagist (2003–2007), one of the most influential technical death metal bands. He subsequently co-founded Obscura, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.
 
 ## Career Highlights
 
 - **1999** — Began serious drum studies, combining metal with classical percussion training
-- **2004** — Joined Necrophagist, replacing Steve Rowe
+- **2003** — Joined Necrophagist
 - **2004** — Recorded drum tracks for Necrophagist's "Epitaph," a technical death metal landmark
 - **2007** — Co-founded Obscura with Steffen Kummerer
 - **2007** — Joined Ron Jarzombek's Blotted Science project
@@ -96,7 +96,7 @@ Hannes Grossmann's drumming style is characterized by extraordinary precision, j
 - **Alkaloid** — 2013–present (current)
 - **Hate Eternal** — 2015–2018
 - **Obscura** — 2008–2014
-- **Necrophagist** — 2001–2004
+- **Necrophagist** — 2003–2007
 
 ## Gear
 
@@ -160,7 +160,6 @@ A: Hannes Grossmann holds a degree in classical percussion and music theory, tra
 ## Trivia
 
 - Holds a degree in classical percussion and music theory
-- One of the few drummers to have played on both Necrophagist albums
 - His production credits include work for bands across multiple subgenres
 - Alkaloid was formed as a creative outlet separate from Obscura's style
 - Known for his warm, educational approach at drum clinics
@@ -231,4 +230,4 @@ Dated brand-endorsement timeline: [Hannes Grossmann's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

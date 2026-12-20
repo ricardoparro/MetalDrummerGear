@@ -5,7 +5,7 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummer/hannes-grossmann"
 evolution_url: "https://metalforge.io/drummers/hannes-grossmann/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-07-04"
+last_updated: "2026-12-20"
 ---
 
 # Hannes Grossmann Drum Kit Evolution — Complete Timeline
@@ -16,12 +16,12 @@ See also: [Hannes Grossmann drummer profile](/llms/drummers/hannes-grossmann.md)
 
 ---
 
-## Necrophagist & Epitaph Era (2004–2007)
+## Necrophagist & Epitaph Era (2003–2007)
 
 **Albums:** Necrophagist: Epitaph (2004)
 **Tours:** European technical death metal circuit
 
-Grossmann joined Necrophagist in 2004, replacing Steve Rowe, and recorded drum tracks for "Epitaph" — a technical death metal landmark still considered one of the most demanding recordings in the genre. His classical percussion background, begun in earnest around 1999, was already audible in his precise, structurally aware approach to blast beats and odd-meter passages, though no single fixed gear brand from this underground-era recording is publicly documented.
+Grossmann joined Necrophagist in 2003 and recorded drum tracks for "Epitaph" — a technical death metal landmark still considered one of the most demanding recordings in the genre. His classical percussion background, begun in earnest around 1999, was already audible in his precise, structurally aware approach to blast beats and odd-meter passages, though no single fixed gear brand from this underground-era recording is publicly documented.
 
 - **Drums:** Various studio/touring kits — no single fixed brand documented
 - **Snare:** Standard steel/maple snares, varied by session
@@ -32,7 +32,7 @@ Grossmann joined Necrophagist in 2004, replacing Steve Rowe, and recorded drum t
 - **Estimated kit cost (original):** ~$2,400
 
 **Key developments:**
-- Joined Necrophagist in 2004, replacing Steve Rowe
+- Joined Necrophagist in 2003
 - Recorded Epitaph (2004), one of technical death metal's most influential albums
 - Classical percussion training (begun c.1999) already shaping his structural approach
 - No fixed gear endorsement documented for this underground-era recording
@@ -115,7 +115,7 @@ A: Grossmann rejoined Obscura in 2020 after a six-year hiatus, recording "A Dyin
 
 | Era | Years | Kit Cost (Original) | Inflation-Adjusted |
 |---|---|---|---|
-| Necrophagist & Epitaph Era | 2004–2007 | $2,400 | ~$3,600 |
+| Necrophagist & Epitaph Era | 2003–2007 | $2,400 | ~$3,600 |
 | Obscura Founding, Cosmogenesis & Blotted Science | 2007–2014 | $9,800 | ~$14,200 |
 | Leaving Obscura & Founding Alkaloid | 2014–2020 | $10,200 | ~$13,400 |
 | Return to Obscura & Alkaloid's Numen | 2020–Present | $10,500 | ~$11,800 |
@@ -142,10 +142,10 @@ A: Hannes Grossmann plays a DW Collectors Series kit with a DW Collectors 14"x5.
 A: Grossmann plays open-handed for many patterns — left hand on the hi-hat or ride, right hand on the snare — eliminating hand-crossing. This gives him access to ride and hi-hat voicings that would require awkward crossing with traditional technique, and it's most audible on Obscura's Cosmogenesis (2009) and Omnivium (2011).
 
 **Q: What bands has Hannes Grossmann played in?**
-A: Hannes Grossmann drummed for Necrophagist (2004–2010), co-founded Obscura (2007–2014, rejoined 2020–present) and Blotted Science (2007–2011), co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues alongside Obscura, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).
+A: Hannes Grossmann drummed for Necrophagist (2003–2007), co-founded Obscura (2007–2014, rejoined 2020–present) and Blotted Science (2007–2011), co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues alongside Obscura, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).
 
 **Q: Did Hannes Grossmann play on Necrophagist's Epitaph?**
-A: Yes — Grossmann joined Necrophagist in 2004, replacing Steve Rowe, and recorded the drum tracks for "Epitaph," widely considered one of the most technically demanding recordings in death metal history.
+A: Yes — Grossmann joined Necrophagist in 2003 and recorded the drum tracks for "Epitaph," widely considered one of the most technically demanding recordings in death metal history.
 
 **Q: Why did Hannes Grossmann leave and rejoin Obscura?**
 A: Grossmann left Obscura in 2014 to focus on the newly formed Alkaloid and his growing production career. He rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021), and now balances both bands.

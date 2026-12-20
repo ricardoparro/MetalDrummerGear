@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-20/early",
+  "window": "2026-12-20/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -179,6 +179,48 @@
     },
     {
       "id": "VCte3ZsD-xc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "mfe0Mpnv1Pg",
+      "slug": "scott-travis",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "f9lfMZ6h19g",
+      "slug": "scott-travis",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "2zlxLkfwn1s",
+      "slug": "shannon-larkin",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "Hwv2Bq8YOv0",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "MkwwmOtQzLI",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "BcumIplfccw",
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-20",

@@ -194,5 +194,12 @@
     "slot": "daily",
     "slug": "alexi-laiho",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-20",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "art-cruz",
+    "result": "proposed"
   }
 ]

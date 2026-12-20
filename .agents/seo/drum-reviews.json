@@ -64,5 +64,10 @@
     "date": "2026-12-19",
     "slot": "early",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11882"
+  },
+  "art-cruz": {
+    "date": "2026-12-20",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11953"
   }
 }

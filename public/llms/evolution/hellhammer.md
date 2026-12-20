@@ -5,12 +5,12 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummer/hellhammer"
 evolution_url: "https://metalforge.io/drummers/hellhammer/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-10-16"
+last_updated: "2026-12-20"
 ---
 
 # Hellhammer Drum Kit Evolution — Complete Timeline
 
-Jan Axel "Hellhammer" Blomberg joined Mayhem in 1988 and became the single most consequential drummer in Norwegian black metal history, setting the blast-beat benchmark on "De Mysteriis Dom Sathanas" (1994) before adding a second, simultaneous career drumming for Dimmu Borgir's symphonic black metal beginning in 1999. For over 35 years he has played barefoot, citing the direct tactile feedback through the pedal as essential to his tempo accuracy at extreme speeds. This timeline documents his complete gear evolution across both bands — from a developing Sonor endorsement to the refined Sonor SQ2 Heavy Beech / Axis Double Pedal rig he plays today.
+Jan Axel "Hellhammer" Blomberg joined Mayhem in 1988 and became the single most consequential drummer in Norwegian black metal history, setting the blast-beat benchmark on "De Mysteriis Dom Sathanas" (1994) before also recording two albums with Dimmu Borgir as a session drummer in 2005–2007. For over 35 years he has played barefoot, citing the direct tactile feedback through the pedal as essential to his tempo accuracy at extreme speeds. This timeline documents his complete gear evolution across both bands — from a developing Sonor endorsement to the refined Sonor SQ2 Heavy Beech / Axis Double Pedal rig he plays today.
 
 See also: [Hellhammer drummer profile](/llms/drummers/hellhammer.md), [Hellhammer drum setup breakdown](/llms/articles/hellhammer-drum-setup.md), [De Mysteriis Dom Sathanas drum setup](/llms/articles/de-mysteriis-dom-sathanas-drum-setup.md)
 
@@ -41,12 +41,12 @@ Hellhammer joined Mayhem in 1988, replacing founding drummer Manheim and steppin
 
 ---
 
-## Dimmu Borgir / Mayhem Dual Era (1999–2013)
+## Dimmu Borgir / Mayhem Dual Era (2005–2007)
 
-**Albums:** Puritanical Euphoric Misanthropia (2001); Death Cult Armageddon (2003); Ordo Ad Chao (2007)
-**Tours:** Dimmu Borgir world tours 1999–2013; Mayhem European and festival dates 1999–2013
+**Albums:** Stormblåst MMV (2005); In Sorte Diaboli (2007); Ordo Ad Chao (2007)
+**Tours:** Dimmu Borgir In Sorte Diaboli tour dates (2007); Mayhem European and festival dates
 
-In 1999, Hellhammer took on a second, simultaneous career — joining symphonic black metal act Dimmu Borgir while remaining Mayhem's drummer. The dual commitment demanded extraordinary versatility: Dimmu Borgir's orchestrated grandeur required a different precision than Mayhem's raw, atmospheric attack. Mayhem's "Ordo Ad Chao" (2007), recorded without a bassist, stands among his most demanding studio performances — the drums and guitars alone carrying the structural weight.
+Between 2005 and 2007, while remaining Mayhem's drummer, Hellhammer worked with symphonic black metal act Dimmu Borgir as a session drummer — recording "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) without becoming an official member — and left the band's 2007 dates after an arm injury that June, with Tony Laureano stepping in. The dual commitment demanded extraordinary versatility: Dimmu Borgir's orchestrated grandeur required a different precision than Mayhem's raw, atmospheric attack. Mayhem's "Ordo Ad Chao" (2007), recorded without a bassist, stands among his most demanding studio performances — the drums and guitars alone carrying the structural weight.
 
 - **Drums:** Sonor SQ2 Heavy Beech *(upgrade — flagship beech shells for a dual-band touring and recording schedule)*
 - **Snare:** Sonor SQ2 Heavy Beech Snare 14"×5.5" *(upgrade — consistent across both bands' production contexts)*
@@ -57,7 +57,7 @@ In 1999, Hellhammer took on a second, simultaneous career — joining symphonic 
 - **Estimated kit cost (original):** ~$7,500
 
 **Key developments:**
-- Joined Dimmu Borgir in 1999 while remaining Mayhem's drummer — a dual career unique in black metal
+- Recorded "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) with Dimmu Borgir as a session drummer while remaining Mayhem's drummer
 - Upgraded to Sonor SQ2 Heavy Beech and switched to the Axis direct-drive pedal
 - Full Paiste RUDE Series cymbal setup established
 - "Ordo Ad Chao" (2007) — recorded without a bassist, among his most demanding performances
@@ -113,7 +113,7 @@ A: Hellhammer plays a Sonor SQ2 Heavy Beech kit — flagship beech shells he mov
 A: Hellhammer plays without shoes because it gives him direct tactile feedback through the bass drum pedal and hi-hat stand — feedback that shoe soles absorb and distort. At blast-beat tempos exceeding 200 BPM, that physical connection is essential to maintaining tempo accuracy.
 
 **Q: Is Hellhammer still in Dimmu Borgir?**
-A: No. Hellhammer joined Dimmu Borgir in 1999 while remaining Mayhem's drummer, sustaining dual membership in both bands until his Dimmu Borgir tenure ended in 2013. He has remained Mayhem's drummer throughout.
+A: No. Hellhammer was never an official member of Dimmu Borgir: he worked with the band as a session drummer from 2005 to 2007, recording "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007), and Tony Laureano stepped in for live dates after Hellhammer's arm injury in June 2007. He has remained Mayhem's drummer throughout.
 
 **Q: What album features Hellhammer's most famous drumming?**
 A: "De Mysteriis Dom Sathanas" (1994) is widely considered Hellhammer's defining performance — the benchmark black metal album and the benchmark black metal drum performance, recorded at Grieghallen Studio in Bergen and still studied by extreme metal drummers today.

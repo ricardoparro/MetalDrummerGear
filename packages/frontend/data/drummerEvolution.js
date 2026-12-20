@@ -11449,12 +11449,17 @@ export const DRUMMER_EVOLUTION = {
       {
         id: 'hellhammer-1999-dimmu-dual-era',
         era: 'Dimmu Borgir / Mayhem Dual Era',
-        years: '1999–2013',
-        startYear: 1999,
-        endYear: 2013,
-        description: 'In 1999, Hellhammer took on a second, simultaneous career — joining symphonic black metal act Dimmu Borgir while remaining Mayhem\'s drummer. The dual commitment demanded extraordinary versatility: Dimmu Borgir\'s orchestrated grandeur required a different precision than Mayhem\'s raw, atmospheric attack. Mayhem\'s "Ordo Ad Chao" (2007), recorded without a bassist, is among his most demanding studio performances — the drums and guitars alone carrying the structural weight.',
-        albums: ['Puritanical Euphoric Misanthropia (2001)', 'Death Cult Armageddon (2003)', 'Ordo Ad Chao (2007)'],
-        tours: ['Dimmu Borgir world tours 1999–2013', 'Mayhem European and festival dates 1999–2013'],
+        years: '2005–2007',
+        startYear: 2005,
+        endYear: 2007,
+        description: 'Between 2005 and 2007, while remaining Mayhem\'s drummer, Hellhammer worked with symphonic black metal act Dimmu Borgir as a session drummer — recording "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) without becoming an official member — and left the band\'s 2007 dates after an arm injury that June, with Tony Laureano stepping in. The dual commitment demanded extraordinary versatility: Dimmu Borgir\'s orchestrated grandeur required a different precision than Mayhem\'s raw, atmospheric attack. Mayhem\'s "Ordo Ad Chao" (2007), recorded without a bassist, is among his most demanding studio performances — the drums and guitars alone carrying the structural weight.',
+        albums: ['Stormblåst MMV (2005)', 'In Sorte Diaboli (2007)', 'Ordo Ad Chao (2007)'],
+        tours: ['Dimmu Borgir In Sorte Diaboli tour dates (2007)', 'Mayhem European and festival dates'],
+        evidence: [
+          { label: 'Blabbermouth · Silenoz on Dimmu Borgir\'s lineup: Hellhammer a hired drummer for festivals and the upcoming album (June 2006)', url: 'https://www.blabbermouth.net/news/dimmu-borgir-guitarist-sets-record-straight-regarding-band-s-current-lineup' },
+          { label: 'Blabbermouth · Tony Laureano recruited for Dimmu Borgir shows after Hellhammer\'s arm injury (June 2007)', url: 'https://www.blabbermouth.net/news/dimmu-borgir-recruits-drummer-tony-laureano-for-upcoming-shows' },
+          { label: 'Wikipedia · List of Dimmu Borgir members (Hellhammer, session, 2005–2007)', url: 'https://en.wikipedia.org/wiki/List_of_Dimmu_Borgir_members' },
+        ],
         image: null,
 
         gear: {
@@ -11503,7 +11508,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Dimmu Borgir in 1999 while remaining Mayhem\'s drummer — a dual career unique in black metal',
+          'Recorded "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) with Dimmu Borgir as a session drummer while remaining Mayhem\'s drummer',
           'Moved to Sonor SQ2 Heavy Beech kit and Axis direct-drive double pedal',
           'Full Paiste RUDE cymbal setup established',
           '"Ordo Ad Chao" (2007) — recorded without a bassist, among his most demanding performances',
@@ -11615,7 +11620,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Is Hellhammer still in Dimmu Borgir?',
-        a: 'No. Hellhammer joined Dimmu Borgir in 1999 while remaining Mayhem\'s drummer, sustaining dual membership in both bands for over a decade until his Dimmu Borgir tenure ended in 2013. He has remained Mayhem\'s drummer throughout.',
+        a: 'No. Hellhammer was never an official member of Dimmu Borgir: he worked with the band as a session drummer from 2005 to 2007, recording "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007), and Tony Laureano stepped in for live dates after Hellhammer\'s arm injury in June 2007. He has remained Mayhem\'s drummer throughout.',
       },
       {
         q: 'What album features Hellhammer\'s most famous drumming?',

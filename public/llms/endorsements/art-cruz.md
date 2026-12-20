@@ -10,15 +10,15 @@
 
 ### Drums: Ludwig
 
-Art Cruz endorses Ludwig for drums. They play the Ludwig Black Beauty (14x6.5"). This partnership began in 2019.
+Art Cruz endorses Ludwig for drums. They play the Ludwig Black Beauty (14x6.5").
 
 ### Cymbals: Zildjian
 
-Art Cruz endorses Zildjian for cymbals. They play the Zildjian A Custom / K China. This partnership began in 2019.
+Art Cruz endorses Zildjian for cymbals. They play the Zildjian A Custom / K China. This partnership began in 2023.
 
 ### Drumsticks: Vic Firth
 
-Art Cruz endorses Vic Firth for drumsticks. They play the Vic Firth American Classic 5B. This partnership began in 2019.
+Art Cruz endorses Vic Firth for drumsticks. They play the Vic Firth American Classic 5B. This partnership began in 2018.
 
 ### Drumheads: Evans
 
@@ -26,17 +26,15 @@ Art Cruz endorses Evans for drumheads. This partnership began in 2019.
 
 ### Hardware / Pedals: Trick
 
-Art Cruz endorses Trick for hardware / pedals. They play the Trick Pro 1-V Double Pedal. This partnership began in 2019.
+Art Cruz endorses Trick for hardware / pedals. They play the Trick Pro 1-V Double Pedal. This partnership began in 2018.
 
 ## Endorsement History
 
-- **2019** (Drums): Signed with Ludwig — Adopted a Ludwig kit anchored by the 14x6.5" Black Beauty snare after joining Lamb of God in 2019 to replace Chris Adler, following his 2010-2012 run with Winds of Plague and 2012-2019 run with Prong
-- **2019** (Cymbals): Signed with Zildjian — Signed with Zildjian (A Custom Mastersound hi-hats, A Custom crashes, K China with EFX holes) alongside the Ludwig kit for his Lamb of God debut
-- **2019** (Drumsticks): Signed with Vic Firth — Paired Vic Firth American Classic 5B sticks with the Ludwig/Zildjian setup for his Lamb of God debut in 2019
-- **2019** (Drumheads): Signed with Evans — Ran Evans heads on the Ludwig Black Beauty-anchored kit upon joining Lamb of God in 2019
-- **2019** (Hardware / Pedals): Signed with Trick — Adopted the Trick Pro 1-V double pedal alongside the Ludwig kit for his Lamb of God debut in 2019
-- **2020** (Drums): Renewed Ludwig deal — Carried the Black Beauty-anchored Ludwig setup through Lamb of God's self-titled 2020 album, his first studio record with the band
-- **2022** (Cymbals): Renewed Zildjian deal — Continued the Zildjian A Custom/K China cymbal mix, plus Vic Firth American Classic 5B sticks and Evans heads, through Lamb of God's "Omens" (2022)
+- **2010** (Drums): Signed with Crush — By his own account to zZounds in March 2019, he started with Crush at roughly the beginning of the brand, around 2010. In that interview his touring kit was one of the new Crush AXM kits, with a 13x7" Crush Multi-Species wood snare. The date of his later move to Ludwig is not documented here
+- **2018** (Drumsticks): Signed with Vic Firth — Listed with Vic Firth sticks in Beatit.tv's July 31, 2018 report on his Lamb of God live debut; the report names no stick model and does not date the start of the relationship
+- **2018** (Hardware / Pedals): Signed with Trick — Listed with Trick pedals in Beatit.tv's July 31, 2018 report on his Lamb of God live debut; the report names no pedal model
+- **2019** (Drumheads): Signed with Evans — Evans heads are part of his Lamb of God-era setup; the drumhead brand is not named in the 2018 or 2019 sources for his Crush touring kit
+- **2023** (Cymbals): Switched from Meinl to Zildjian — Announced as a Zildjian artist, reported by Beatit.tv on May 29, 2023, with A Custom Mastersound hi-hats, A Custom crashes, a 21" A Mega Bell ride and a 17" K China; Beatit.tv had listed him with Meinl cymbals at his July 2018 Lamb of God debut
 
 ## FAQ
 
@@ -59,4 +57,4 @@ A: See the Endorsement History section above for a full timeline of Art Cruz's b
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -31,7 +31,7 @@ For Hellhammer, "Chimera" is a session that demanded a specific kind of restrain
 
 ### Sonor SQ2 Heavy Beech: The Kit Behind Mayhem's Course Correction
 
-By the "Chimera" sessions, Hellhammer had settled into the Sonor SQ2 Heavy Beech as his documented studio and touring platform — the same flagship kit he carried across the parallel Dimmu Borgir dates of this period, per the equipment record covering his 1999–2014 dual-band era. The double 22" x 18" bass drum configuration gave the record's more direct songwriting the low-end authority it needed: where "Grand Declaration of War" had often buried the kick beneath layered guitar textures and samples, "Chimera" pushes the drums back toward the front of the mix, and Hellhammer's kick pattern work carries much of the album's rhythmic identity as a result.
+By the "Chimera" sessions, Hellhammer had settled into the Sonor SQ2 Heavy Beech as his documented studio and touring platform per the equipment record for this period. The double 22" x 18" bass drum configuration gave the record's more direct songwriting the low-end authority it needed: where "Grand Declaration of War" had often buried the kick beneath layered guitar textures and samples, "Chimera" pushes the drums back toward the front of the mix, and Hellhammer's kick pattern work carries much of the album's rhythmic identity as a result.
 
 The five-piece tom configuration (10", 12", 14" racks; 16", 18" floors) gave him room for the melodic fill work that punctuates tracks like "Dark Night of the Soul" and the title track — fills that function as connective tissue between the record's more compact, verse-chorus structures, a contrast to the through-composed sprawl of the previous album.
 
@@ -73,7 +73,7 @@ For deeper exploration:
 - Final album with vocalist Maniac before Attila Csihar's return later in 2004
 - Hellhammer's blast beat work on "Rape Humanity With Pride" and "Impious Devious Leper Lord" reasserted the velocity fans expected after the prior album's departure
 - Sonor SQ2 Heavy Beech kit and Paiste RUDE cymbals — the same core gear architecture documented across Hellhammer's dual Mayhem/Dimmu Borgir era
-- Sonor SQ2 Heavy Beech — Hellhammer's documented kit across the 1999–2014 Mayhem/Dimmu Borgir dual era
+- Sonor SQ2 Heavy Beech — Hellhammer's documented kit across his Mayhem work and the 2005–2007 Dimmu Borgir sessions
 - Double 22" bass drums restore the low-end drive that the prior album's production had softened
 - Five-tom spread for melodic fills connecting Chimera's more compact song structures
 - Recorded at Fagerborg Studio, Oslo, November 19–27, 2003
@@ -120,4 +120,4 @@ A: Hellhammer used Paiste RUDE cymbals on Chimera — 14" RUDE Hi-Hats, 17" and 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

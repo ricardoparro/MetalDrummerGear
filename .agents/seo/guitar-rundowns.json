@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-19/late",
+  "window": "2026-12-20/early",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -119,6 +119,76 @@
       "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "tCCvVblnCKI",
+      "slug": "mark-morton",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "B72ZvE6bOOg",
+      "slug": "marten-hagstrom",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "oAFJmgA2G5E",
+      "slug": "marten-hagstrom",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "ayqX2zDR_tk",
+      "slug": "matt-heafy",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "UParB8iOWcc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "7K0HO1sfz-I",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "nAn73hs3Kfg",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "WUlljQfetFM",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "GlvaYmvyDmk",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "fhKo-JURY6w",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
       "status": "pending"
     }
   ]

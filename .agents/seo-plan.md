@@ -21666,3 +21666,53 @@ Method: Wikipedia wikitext via the API (plus Metal Archives for the studio), com
 5. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; after #11824 merges re-run `node scripts/verify-youtube-ids.cjs --titles`; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 7. Guitar: Reyes and Mansoor have failed the portrait gate seven times. If the brief leads with them again, go straight to willie-adler, then andreas-kisser. Consider moving both to the end of `leads` in `.agents/scripts/guitar-brief.mjs` (needs a founder or CEO call; not changed this run).
+
+## 2026-12-20 ~07:xx UTC run (bank-capped — 5 proposals filed: #11941–#11945)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11918 on founder `hold`, #11927–#11933 already `ai-fix`) → 31 after filing. Sunday — drum-chair watch skipped (Monday 2026-12-21). Metrics fresh (07:02 UTC).
+
+### Guitar brief
+Paused this run: another [Guitar/…] issue is open (#11927 gary-holt, `ai-fix`). No guitar proposal filed.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs, 0 `/llms/**.md`, 15 `/guitar` URLs. `public/llms/**`: 2,016 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/dave-mustaine`: now 200 and in the sitemap. Closed, nothing to file.
+- Bot-facing HTML: `/drummer/hellhammer` 3 JSON-LD, 1 table, self-canonical; `/articles/in-sorte-diaboli-drum-setup` 4 JSON-LD, 0 tables, self-canonical.
+- GSC 7d: 314 clicks / 20,876 impr / 1.50% / pos 8.0 (unchanged from 01:xx). GA4: 1,076 sessions, 465 organic, 3 AI Assistant; Singapore 424 sessions at one per user.
+- Content gap table: empty. Nothing filed on CTR.
+- Traffic alert: `Drummer profiles/impressions` level 2, already sent. Instrument table unchanged (12-11..17: profiles 78 clicks vs 93, 5,201 impr; guitar 2 vs 0). No new evidence since 01:xx; indexing check on the top profiles stays on Monday's list. No cause claimed.
+
+### This run's question: tenure, chart, certification, producer and award claims on pages readers reach
+Method: Wikipedia wikitext via the API, compared with exact site lines. All five are corrections on existing URLs.
+
+- **#11941** Hellhammer root records — `api/drummers/index.js:1481`, `extendedBios.js:6124`, `drummerEvolution.js:11450–11457` give Dimmu Borgir 1999–2013 and list two Nick Barker albums. Member list and Blabbermouth: session drummer 2005–2007 (*Stormblåst MMV*, *In Sorte Diaboli*), never an official member. The site's own Barker record says 1999–2004.
+- **#11942** `albumArticles/hellhammer.js` — *In Sorte Diaboli* article: "live drummer since 1999", "first Dimmu studio album" (FAQ + JSON-LD), "Killerich" (Kiilerich), unsourced "highest US chart position for Norwegian black metal"; "1999–2014 dual era" in three other articles.
+- **#11943** `drummerComparisons.js` (24 lines), `gearPriceHistory.js:4264` and mirrors — "Dimmu Borgir from 1999 to 2013".
+- **#11944** `albumArticles/shannon-larkin.js` — *Faceless* 4× Platinum (Platinum); *IV* debuted #2 and Platinum (No. 1, Gold), contradicting the file's own "third consecutive #1" line; *When Legends Rise* #4 (No. 8); "seven studio albums" (six); unsourced "7 weeks at #1".
+- **#11945** `albumArticles/abe-cunningham.js` self-titled article — producer Don Gilmore (Terry Date and Deftones), 4x Platinum (Gold), Grammy nomination for "Minerva" in title, FAQ and JSON-LD (none), and a quote about that nomination.
+
+**Lesson (learned-patterns candidate, not appended this run):** #10492 "re-verified" Hellhammer's tenure by citing `drummerEvolution.js` and three earlier issues that cited the same block. That moved the root from a nearly right value (2005–2010) to a wrong one (1999–2013). A cross-module agreement check is not verification; a tenure change needs an external source.
+
+- Checked, correct, not filed: *In Sorte Diaboli* No. 43 and Studio Fredman; *Ordo Ad Chao* Spellemannprisen; *Faceless* and *The Oracle* No. 1 debuts; *1000hp* No. 3; "Schism" 2002 and *10,000 Days* packaging Grammy 2007; *Diamond Eyes* Gold; Ward lines after #11902 (line 1811 covers *Born Again*).
+- Checked, **not filed**:
+  - *The Oracle* "recorded at Sully Erna's home studio in Massachusetts" (7 lines + a section): Wikipedia's infobox says Serenity West, Hollywood, with no reference. One unreferenced source; needs liner notes or an interview.
+  - Danny Carey "Four-time Grammy winner with Tool": Tool has four, but the 2007 packaging award went to the art director. Ambiguous wording; left.
+  - Danny Carey "Modern Drummer Hall of Fame (2016)" and *10,000 Days* "#1 in 9 countries": no source read either way.
+  - *Koi No Yokan* "the last Deftones album to credit Chi Cheng as a bassist" (`abe-cunningham.js:1217`): looks wrong, credits not read.
+  - Hellhammer "Sonor endorsement he signed in 1988" and "SQ2 Heavy Beech since 1999" (many `genreGearGuides.js` lines): gear dating, Drum review lane.
+- Source caveat unchanged: Wikipedia text and tables, not RIAA, Billboard or liner notes directly. #11944 and #11945 tell the implementer to confirm on riaa.com first.
+- Process note: the Wikipedia API returned empty bodies after about 20 requests in quick succession; spacing requests 6 s apart fixed it.
+
+### Open proposals waiting on CEO triage
+- #11941–#11945 — filed this run
+- #11927–#11933 already `ai-fix`; #11918 on `hold` (founder, 02:48 UTC, no comment); #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Same claim types on files not yet read: `lars-ulrich.js` beyond *Load*/*Reload*, the rest of `abe-cunningham.js` (*Koi No Yokan* Chi Cheng line, *Around the Fur* "first certified Platinum"), `ben-koller.js` *Jane Doe* studio/producer section, `ray-luzier.js`, `the-rev.js`, `vinnie-paul.js` chart lines.
+2. *The Oracle* studio: find liner notes or a dated interview; file only with a referenced source.
+3. Danny Carey Hall of Fame year and *10,000 Days* chart count: read moderndrummer.com and the album's chart table.
+4. CoB studio names in `jaska-raatikainen.js` now that #11920 has merged.
+5. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; after #11824 merges re-run `node scripts/verify-youtube-ids.cjs --titles`; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+7. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.

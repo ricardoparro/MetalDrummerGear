@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 06:10 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 07:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 980 |
-| Sessions | 1,070 |
-| Page views | 1,451 |
-| Engagement rate | 35.98% |
+| Active users | 986 |
+| Sessions | 1,076 |
+| Page views | 1,460 |
+| Engagement rate | 35.87% |
 | Avg session (s) | 73 |
 
 ### Top pages (by page views, last 7d)
@@ -26,27 +26,27 @@
 | /drummer/frost | 11 | 6 |
 | /tools | 10 | 2 |
 | /articles/whats-in-lars-ulrichs-kit | 9 | 7 |
-| /drummer/joey-jordison | 9 | 8 |
+| /articles/white-pony-drum-setup | 9 | 5 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 588 | 575 |
-| Organic Search | 463 | 389 |
-| Unassigned | 49 | 47 |
+| Direct | 592 | 579 |
+| Organic Search | 465 | 391 |
+| Unassigned | 51 | 49 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 421 | 421 |
-| United States | 255 | 229 |
+| Singapore | 424 | 424 |
+| United States | 256 | 230 |
 | United Kingdom | 43 | 26 |
 | Germany | 41 | 31 |
 | Canada | 28 | 26 |
 | France | 25 | 23 |
-| Australia | 20 | 16 |
+| Australia | 21 | 17 |
 | China | 18 | 15 |
 | Portugal | 16 | 11 |
 | Brazil | 15 | 15 |

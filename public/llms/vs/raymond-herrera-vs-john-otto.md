@@ -26,7 +26,7 @@ Fear Factory's Raymond Herrera vs Limp Bizkit's John Otto — industrial metal m
 
 ## Playing Style
 
-Raymond Herrera co-founded Fear Factory in 1990 and spent nearly two decades — through "Demanufacture" (1995), "Obsolete" (1998), and "Digimortal" (2001) — pioneering a hybrid acoustic/electronic drumming approach built for a band whose entire lyrical and sonic identity revolved around the collision of humanity and machine. Every drum in his kit ran through triggers, layering an electronically processed sample beneath each acoustic stroke to produce a sound that was simultaneously raw and robotic. John Otto co-founded Limp Bizkit in 1994 and took an almost opposite route to nu-metal: trained in jazz at Douglas Anderson School of the Arts, Otto brought hip-hop groove placement, ghost notes, and genuine swing to Limp Bizkit's rap-metal fusion, powering "Significant Other" (1999, 15x Platinum) and "Chocolate Starfish and the Hot Dog Flavored Water" (2000, #1 debut) with feel rather than force.
+Raymond Herrera co-founded Fear Factory in 1990 and spent nearly two decades — through "Demanufacture" (1995), "Obsolete" (1998), and "Digimortal" (2001) — pioneering a hybrid acoustic/electronic drumming approach built for a band whose entire lyrical and sonic identity revolved around the collision of humanity and machine. Every drum in his kit ran through triggers, layering an electronically processed sample beneath each acoustic stroke to produce a sound that was simultaneously raw and robotic. John Otto co-founded Limp Bizkit in 1994 and took an almost opposite route to nu-metal: trained in jazz at Douglas Anderson School of the Arts, Otto brought hip-hop groove placement, ghost notes, and genuine swing to Limp Bizkit's rap-metal fusion, powering "Significant Other" (1999, 7x Platinum) and "Chocolate Starfish and the Hot Dog Flavored Water" (2000, #1 debut) with feel rather than force.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: On "Significant Other" (1999), John Otto played his newly adopted custom Oran
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

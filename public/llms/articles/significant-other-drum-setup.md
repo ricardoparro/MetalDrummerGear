@@ -1,6 +1,6 @@
 # John Otto Drum Setup: Limp Bizkit's 'Significant Other' (1999) Gear Breakdown
 
-> Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold 15 million copies.
+> Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold at least 16 million copies worldwide.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [John Otto](/llms/drummers/john-otto.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on June 22, 1999, on Flip Records/Interscope, Limp Bizkit's second studio album "Significant Other" became one of the fastest-selling records of the year — debuting at #1 on the Billboard 200, shifting 645,000 copies in its first week, and ultimately achieving 15× Platinum certification in the United States. It was the commercial breakthrough that transformed Limp Bizkit from a rising Jacksonville act into the defining band of late-1990s nu-metal.
+Released on June 22, 1999, on Flip Records/Interscope, Limp Bizkit's second studio album "Significant Other" became one of the fastest-selling records of the year — debuting at #1 on the Billboard 200, shifting about 644,000 copies in its first week, and ultimately achieving 7× Platinum certification in the United States. It was the commercial breakthrough that transformed Limp Bizkit from a rising Jacksonville act into the defining band of late-1990s nu-metal.
 
 At the center of that sonic explosion was John Otto, founding drummer and the rhythmic architect of Limp Bizkit's genre-defining sound. Otto is one of the few drummers in heavy music who genuinely bridges jazz sophistication, hip-hop groove, and metal power in a way that feels completely natural rather than contrived. Modern Drummer described his playing as "grounded in metal, jazz, and hip-hop" — and nowhere is that synthesis more audible than on "Significant Other."
 
@@ -59,7 +59,7 @@ The 18" A China added the aggressive trash accent that nu-metal's most aggressiv
 
 ## The Album That Defined Nu-Metal Drumming — and Otto's Place in It
 
-"Significant Other" is not just one of the best-selling albums in nu-metal history — it is one of the best drum performances in the genre. John Otto's jazz-informed groove sensibility, his hip-hop pocket, his ghost note sensitivity, and his genre-fusing technique produced a drum track that served 15 million buyers without ever feeling like a compromise.
+"Significant Other" is not just one of the best-selling albums in nu-metal history — it is one of the best drum performances in the genre. John Otto's jazz-informed groove sensibility, his hip-hop pocket, his ghost note sensitivity, and his genre-fusing technique produced a drum track that served millions of buyers without ever feeling like a compromise.
 
 The newly adopted OCDP custom kit gave him the tonal balance his dynamic range demanded. The Zildjian cymbals gave him the projection and articulation to cut through one of the most densely arranged records of the era. Together, the gear and the technique produced a sound that defined what nu-metal drumming could be at its most musically sophisticated.
 
@@ -80,8 +80,8 @@ Internal links for the complete John Otto picture:
 
 ## Key Facts
 
-- Released June 22, 1999 — debuted #1 Billboard 200, first-week 645,000 copies
-- 15× Platinum certified US — one of the fastest-selling albums of 1999
+- Released June 22, 1999 — debuted #1 Billboard 200, first-week sales of about 644,000 copies
+- 7× Platinum certified US — one of the fastest-selling albums of 1999
 - John Otto plays his newly adopted OCDP custom kit with Zildjian cymbals — the setup that carried Limp Bizkit's commercial peak
 - Key tracks: "Nookie," "Break Stuff," "Re-Arranged," "N 2 Gether Now"
 - Produced by Terry Date and Limp Bizkit — same team that would helm Chocolate Starfish
@@ -102,7 +102,7 @@ A: On Limp Bizkit's 'Significant Other' (1999, Flip Records/Interscope), John Ot
 
 **Q: What is Limp Bizkit's best-selling album?**
 
-A: 'Significant Other' (1999) is Limp Bizkit's best-selling US album, certified 15× Platinum — making it the band's highest-certified release. However, 'Chocolate Starfish and the Hot Dog Flavored Water' (2000) holds the record for first-week sales in the band's discography: 1.05 million copies in one week, then a record for fastest-selling album in the US. Both albums debuted at #1 on the Billboard 200. Together they represent the commercial peak of Limp Bizkit and of nu-metal's mainstream moment. See: [Chocolate Starfish drum setup](/articles/chocolate-starfish-drum-setup).
+A: 'Significant Other' (1999) is Limp Bizkit's best-selling US album, certified 7× Platinum — making it the band's highest-certified release. However, 'Chocolate Starfish and the Hot Dog Flavored Water' (2000) holds the record for first-week sales in the band's discography: 1.05 million copies in one week, then a first-week record for a rock album in the US. Both albums debuted at #1 on the Billboard 200. Together they represent the commercial peak of Limp Bizkit and of nu-metal's mainstream moment. See: [Chocolate Starfish drum setup](/articles/chocolate-starfish-drum-setup).
 
 **Q: What makes John Otto's drumming style unique in nu-metal?**
 
@@ -114,7 +114,7 @@ A: John Otto used Zildjian A and A Custom series cymbals on 'Significant Other' 
 
 **Q: How did Significant Other change nu-metal?**
 
-A: 'Significant Other' (1999) arrived at the peak of nu-metal's mainstream breakthrough — but Limp Bizkit's approach was rhythmically distinct from contemporaries like Korn or Deftones. John Otto's jazz-hip-hop groove foundation gave the band a commercial radio-readiness that extreme-leaning nu-metal bands lacked. The album debuted at #1 Billboard 200 with 645,000 first-week copies and went 15× Platinum US — numbers that validated hip-hop/metal fusion to the major label world. Its success directly enabled the even bigger 'Chocolate Starfish' campaign in 2000. See: [nu-metal drummers top 10](/top10/nu-metal-drummers).
+A: 'Significant Other' (1999) arrived at the peak of nu-metal's mainstream breakthrough — but Limp Bizkit's approach was rhythmically distinct from contemporaries like Korn or Deftones. John Otto's jazz-hip-hop groove foundation gave the band a commercial radio-readiness that extreme-leaning nu-metal bands lacked. The album debuted at #1 Billboard 200 with about 644,000 first-week copies and went 7× Platinum US — numbers that validated hip-hop/metal fusion to the major label world. Its success directly enabled the even bigger 'Chocolate Starfish' campaign in 2000. See: [nu-metal drummers top 10](/top10/nu-metal-drummers).
 
 ## Related Articles
 
@@ -132,4 +132,4 @@ A: 'Significant Other' (1999) arrived at the peak of nu-metal's mainstream break
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

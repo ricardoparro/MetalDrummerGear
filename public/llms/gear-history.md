@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-19 · 71 drummers covered
+> Last updated: 2026-12-20 · 71 drummers covered
 
 ---
 
@@ -1615,7 +1615,7 @@ John Longstreth's setup around Origin's Chaosmos (2022) documents the rig behind
 
 **Active:** 1994–present | **Iconic era:** Significant Other (1999)
 
-John Otto's 1999 setup powered Limp Bizkit's commercial breakthrough, "Significant Other" — debuting at #1 on the Billboard 200 and eventually certified 15x Platinum. A newly adopted Orange County Drum and Percussion (OCDP) custom kit gave Otto's jazz-and-hip-hop-informed groove the tonal balance to cut through Wes Borland's detuned guitars and DJ Lethal's turntable work, while Zildjian A Series cymbals supplied the bright, projecting attack the dense nu-metal mix demanded.
+John Otto's 1999 setup powered Limp Bizkit's commercial breakthrough, "Significant Other" — debuting at #1 on the Billboard 200 and eventually certified 7x Platinum. A newly adopted Orange County Drum and Percussion (OCDP) custom kit gave Otto's jazz-and-hip-hop-informed groove the tonal balance to cut through Wes Borland's detuned guitars and DJ Lethal's turntable work, while Zildjian A Series cymbals supplied the bright, projecting attack the dense nu-metal mix demanded.
 
 ### Significant Other / Chocolate Starfish Era (1999–2000)
 
@@ -1638,8 +1638,8 @@ John Otto's 1999 setup powered Limp Bizkit's commercial breakthrough, "Significa
 - **Notable:** Otto's verified current setup centers on the same custom OCDP kit he's used continuously since 1999, carrying forward his long-running Zildjian and Remo relationships through the band's Pearl-hardware reunion era and into today.
 
 **Price Evolution:**
-- 1999: $4,876 (Original Purchase) — Significant Other debuts at #1, eventually 15x Platinum
-- 2000: $5,100 (Chocolate Starfish era) — Album sets largest first-week SoundScan total at the time
+- 1999: $4,876 (Original Purchase) — Significant Other debuts at #1, eventually 7x Platinum
+- 2000: $5,100 (Chocolate Starfish era) — Album sets first-week sales record for a rock album in the US
 - 2009: $6,800 (Reunion tour) — Original lineup reunites for world tour
 - 2021: $8,700 (Still Sucks era) — First Limp Bizkit album in 10 years
 - 2026: $9,588 (Current adjusted) — Inflation-adjusted value, OCDP custom kit era

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on October 17, 2000, on Flip Records/Interscope, Limp Bizkit's third studio album "Chocolate Starfish and the Hot Dog Flavored Water" set a record that stood for years: over 1.05 million copies sold in its first week in the United States, making it the fastest-selling album in US chart history at the time. It debuted at #1 on the Billboard 200 and achieved 6× Platinum certification — the commercial apex of nu-metal's mainstream dominance and the undisputed peak of Limp Bizkit's career.
+Released on October 17, 2000, on Flip Records/Interscope, Limp Bizkit's third studio album "Chocolate Starfish and the Hot Dog Flavored Water" set a record that stood for years: over 1.05 million copies sold in its first week in the United States, making it the fastest-selling rock album in US chart history at the time. It debuted at #1 on the Billboard 200 and achieved 6× Platinum certification — the commercial apex of nu-metal's mainstream dominance and the undisputed peak of Limp Bizkit's career.
 
 Behind those numbers was John Otto, once again driving the band's sound with the jazz-hip-hop-metal synthesis that had made "Significant Other" such a commercial force the year before. If anything, "Chocolate Starfish" pushed Otto's approach further: the production is bigger, the performances more aggressive in places, and the demand for groove-credibility higher as the band faced the scrutiny of matching one of rock's biggest commercial success stories.
 
@@ -106,7 +106,7 @@ A: On Limp Bizkit's 'Chocolate Starfish and the Hot Dog Flavored Water' (2000, F
 
 **Q: What was Limp Bizkit's fastest-selling album?**
 
-A: 'Chocolate Starfish and the Hot Dog Flavored Water' (2000) set a US record at the time with 1.05 million copies sold in its first week — the fastest-selling album in US chart history when released. It debuted at #1 on the Billboard 200 and achieved 6× Platinum certification. This surpassed 'Significant Other' (1999), which sold 645,000 copies in its first week but went on to a higher total US certification at 15× Platinum. Both albums debuted at #1 Billboard 200. See also: [Significant Other drum setup](/articles/significant-other-drum-setup).
+A: 'Chocolate Starfish and the Hot Dog Flavored Water' (2000) set a US record at the time with 1.05 million copies sold in its first week — the fastest-selling rock album in US chart history at the time. It debuted at #1 on the Billboard 200 and achieved 6× Platinum certification. This surpassed 'Significant Other' (1999), which sold about 644,000 copies in its first week but went on to a higher total US certification at 7× Platinum. Both albums debuted at #1 Billboard 200. See also: [Significant Other drum setup](/articles/significant-other-drum-setup).
 
 **Q: What is the drum pattern on 'Rollin'' by Limp Bizkit?**
 
@@ -136,4 +136,4 @@ A: John Otto's jazz and hip-hop background led him to prioritize groove over den
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

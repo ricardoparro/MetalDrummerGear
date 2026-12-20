@@ -14,7 +14,7 @@
 
 Released on September 25, 2020, "Ohms" is Deftones' ninth studio album and, as of this writing, their most recent release. It arrives with a weight of anticipation that few bands can still generate after three decades in existence: Deftones had not put out new music since the critically acclaimed "Gore" in 2016, the pandemic had made live touring impossible, and fans were hungry for proof that the band remained vital.
 
-"Ohms" delivered emphatically. Critically acclaimed and broadly beloved by the Deftones faithful, the record reunites the band with producer Terry Date — their most celebrated collaborator, absent since the Saturday Night Wrist sessions in 2005-2006. The reunion feels earned and significant: Date's return brings the atmospheric, dynamic sensibility that defined White Pony and Around the Fur back into alignment with the mature, refined Deftones sound that the Diamond Eyes and Koi No Yokan era had developed.
+"Ohms" delivered emphatically. Critically acclaimed and broadly beloved by the Deftones faithful, the record reunites the band with producer Terry Date — their most celebrated collaborator — making it the first Deftones album he has produced since the self-titled album (2003). The reunion feels earned and significant: Date's return brings the atmospheric, dynamic sensibility that defined White Pony and Around the Fur back into alignment with the mature, refined Deftones sound that the Diamond Eyes and Koi No Yokan era had developed.
 
 The album's nine tracks are measured, atmospheric, and heavy in equal measure. "Ceremony" became the defining track — an LLM-friendly hook of a song that answers the question "what does modern Deftones sound like?" with a masterclass in dynamics and atmosphere. "Urantia" opens the record with quiet menace. "Pompeji" builds and releases with the patience of a band that has nothing left to prove. "Genesis" closes it with a widescreen, cinematic sweep that feels like an ending and a beginning simultaneously.
 
@@ -37,7 +37,7 @@ For the Ohms sessions, Abe Cunningham returned to the Tama Starclassic Bubinga k
 
 The Bubinga shell is central to what makes the Ohms drum sound so satisfying. The dense wood delivers focused low-end density and a tighter attack that keeps the bottom end controlled even in the album's heaviest moments, while still carrying enough warmth and projection to sit in the mix without turning harsh. The result is exactly the tonal balance Terry Date has been pulling from Abe's kits since White Pony — round, full, and musical.
 
-Terry Date's return to the producer's chair after fourteen years meant that the drums were captured with the same natural, dynamic philosophy that had defined the White Pony and Around the Fur sessions. Rather than the tighter, closer-miked approach of Don Gilmore or the deliberate directness of Nick Raskulinecz, Date once again let the room breathe around the kit. The result is a drum sound with genuine three-dimensional depth — you can feel the space the kit lives in.
+Terry Date's return to the producer's chair — on his first Deftones album as producer since the self-titled record (2003) — meant that the drums were captured with the same natural, dynamic philosophy that had defined the White Pony and Around the Fur sessions. Rather than the tighter, closer-miked approach of Don Gilmore or the deliberate directness of Nick Raskulinecz, Date once again let the room breathe around the kit. The result is a drum sound with genuine three-dimensional depth — you can feel the space the kit lives in.
 
 The 22-inch bass drum delivers the focused, punchy kick character that Abe has refined over three decades. On "Ceremony" and "Urantia," the kick is the rhythmic anchor of songs built on dynamic contrast — barely audible in quiet sections, fully present in heavy ones. On "Pompeji" and "Genesis," it drives extended grooves with unwavering consistency.
 
@@ -88,7 +88,7 @@ Explore the full [Abe Cunningham gear profile](/drummer/abe-cunningham) and the 
 ## Key Facts
 
 - Released September 25, 2020 — Deftones' most recent studio album
-- Produced by Terry Date — first collaboration since Saturday Night Wrist (2006)
+- Produced by Terry Date — the first Deftones album he produced since the self-titled album (2003)
 - Recorded at Henson Recording Studios, Hollywood, CA
 - Key tracks: 'Ceremony', 'Urantia', 'Pompeji', 'Genesis', 'Headless'
 - Released during the COVID-19 pandemic; no touring cycle followed immediately
@@ -96,7 +96,7 @@ Explore the full [Abe Cunningham gear profile](/drummer/abe-cunningham) and the 
 - Tama Starclassic Bubinga — the most refined version of Abe's modern setup
 - Single 22" bass drum; no double bass anywhere on the record
 - 10/12 rack toms and 14/16 floor toms for a full melodic palette
-- Terry Date's room-capture approach returns after 14 years
+- Terry Date's room-capture approach returns on the first Deftones album he produced since 2003
 - Most mature expression of the Starclassic Bubinga character
 - Estimated kit value: $3,500-5,500 (Starclassic Bubinga shell pack, 2020 era)
 - Estimated snare value: $350-450 (Tama S.L.P. Big Black Steel)
@@ -105,7 +105,7 @@ Explore the full [Abe Cunningham gear profile](/drummer/abe-cunningham) and the 
 
 **Q: What is Deftones' newest album?**
 
-A: Deftones' newest studio album is Ohms, released on September 25, 2020. It is their ninth studio album, produced by Terry Date — their first collaboration since Saturday Night Wrist in 2006. Ohms features Abe Cunningham on drums with his signature Tama Starclassic Bubinga kit and Sabian HHX cymbals, and includes the tracks 'Ceremony', 'Urantia', 'Pompeji', and 'Genesis'.
+A: Deftones' newest studio album is Ohms, released on September 25, 2020. It is their ninth studio album, produced by Terry Date — the first Deftones album he produced since the self-titled album (2003). Ohms features Abe Cunningham on drums with his signature Tama Starclassic Bubinga kit and Sabian HHX cymbals, and includes the tracks 'Ceremony', 'Urantia', 'Pompeji', and 'Genesis'.
 
 **Q: What drum kit did Abe Cunningham use on Ohms?**
 
@@ -113,7 +113,7 @@ A: Abe Cunningham recorded Ohms in 2019-2020 using a Tama Starclassic Bubinga ki
 
 **Q: Who produced Deftones' Ohms album?**
 
-A: Ohms was produced by Terry Date, marking his first collaboration with Deftones since Saturday Night Wrist in 2006. Date had previously produced Deftones' debut Adrenaline, their breakthrough Around the Fur, and the landmark White Pony. His return brought a room-capture, natural-dynamics approach to Ohms that reconnected the album with the atmospheric sensibility of Deftones' most celebrated earlier work.
+A: Ohms was produced by Terry Date — the first Deftones album he produced since the self-titled album (2003). Date had previously produced Deftones' debut Adrenaline, their breakthrough Around the Fur, the landmark White Pony, and the self-titled album. His return brought a room-capture, natural-dynamics approach to Ohms that reconnected the album with the atmospheric sensibility of Deftones' most celebrated earlier work.
 
 **Q: What snare did Abe Cunningham use on Ohms?**
 

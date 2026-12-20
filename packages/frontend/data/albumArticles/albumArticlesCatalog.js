@@ -6031,7 +6031,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit, cymbals, and gear Martin Lopez used on his Opeth debut My Arms, Your Hearse (1998). Complete breakdown of the budget touring kit, Fredman Studio sessions, and the album that opened the Lopez/Opeth cluster.",
     "ogImage": "/images/albums/my-arms-your-hearse-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "1998-09-15",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Candlelight Records",
     "producer": "Mikael Åkerfeldt & Opeth"
@@ -6054,7 +6054,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit, cymbals, and gear Martin Lopez used to record Opeth's Still Life (1999). Complete breakdown of Lopez's jazz-influenced technique, dynamic range, and how this album set the stage for Blackwater Park.",
     "ogImage": "/images/albums/still-life-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Peaceville Records",
     "producer": "Mikael Åkerfeldt"

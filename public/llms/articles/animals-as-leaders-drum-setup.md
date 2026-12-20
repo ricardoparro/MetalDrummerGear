@@ -16,7 +16,7 @@ Animals as Leaders' self-titled debut, released April 28, 2009 on Prosthetic Rec
 
 The album began as a solo guitar project. Tosin Abasi had recently been offered a record deal by Prosthetic after his work in the band Reflux, and he initially declined — feeling he needed time to develop as a guitarist before fronting a solo record. He spent that time studying jazz at Atlanta Institute of Music, then returned to the project and built the album in his home studio. With no full band assembled and a tight production budget, programming drums was the practical and editorial choice.
 
-This is editorially honest framing that the Animals as Leaders fan base has long known: the debut is a guitar-led solo album with sequenced drums. The drums are excellent — Tosin's programming work is musical, dynamic, and informed by his deep knowledge of progressive metal vocabulary — but no human drummer played them. Navene Koperweis (later of Entheos and Animosity) joined the live touring lineup after the album's release and toured with the band for the debut cycle, but did not appear on the recording. Matt Garstka, the band's current drummer, did not join until 2012 for the Weightless sessions.
+This is editorially honest framing that the Animals as Leaders fan base has long known: the debut is a guitar-led solo album with sequenced drums. The drums are excellent — Tosin's programming work is musical, dynamic, and informed by his deep knowledge of progressive metal vocabulary — but no human drummer played them. Navene Koperweis (later of Entheos and Animosity) joined the live touring lineup after the album's release and toured with the band for the debut cycle, but did not appear on the recording. Matt Garstka, the band's current drummer, joined in 2012, after Weightless (2011).
 
 This article documents the programmed drum production on the Animals as Leaders self-titled debut: the sample libraries used, the MIDI workflow Tosin employed, the production approach Misha Mansoor brought to mixing, and the editorial reasoning behind the programmed-drums approach. For a guide on a live-drummer Animals as Leaders record, see the Weightless or The Joy of Motion drum setup articles.
 
@@ -61,7 +61,7 @@ The China cymbal accents above the floor tom are a djent-era constant, and Tosin
 
 Animals as Leaders' self-titled debut is one of the most influential progressive instrumental metal albums of the 2000s. It is also a programmed-drums record — sequenced by Tosin Abasi, voiced through Toontrack samples, mixed by Misha Mansoor. Any honest discussion of its "drum setup" has to acknowledge that this album has no live drummer.
 
-This is not a criticism of the album. Tosin's programming work is musical, the sample library used is professional, and the production approach was appropriate for the budget and the project scope. The album launched a band that has since become one of the defining acts of modern progressive metal, and Matt Garstka's live drumming on every subsequent record has built one of the catalog drummers will study most closely from the post-2010 era.
+This is not a criticism of the album. Tosin's programming work is musical, the sample library used is professional, and the production approach was appropriate for the budget and the project scope. The album launched a band that has since become one of the defining acts of modern progressive metal, and Matt Garstka's live drumming on the records from The Joy of Motion (2014) onward has built one of the catalog drummers will study most closely from the post-2010 era.
 
 But the self-titled debut belongs in a separate category from the rest of the Animals as Leaders catalog when it comes to "gear" discussions. There was no kit setup, no snare choice, no cymbal selection, no pedal model — the drums on this record came from a sample library triggered by MIDI in a DAW. The editorial value here is naming that honestly rather than papering over it with a fictional gear list. This is what the album is and how it was made.
 
@@ -74,7 +74,7 @@ For drum-gear study of the Animals as Leaders catalog, the live-drummer records 
 - No live drummer played on the recording — Navene Koperweis joined the live lineup post-release
 - Drum samples primarily from Toontrack libraries (Drumkit From Hell and related)
 - Co-produced by Misha Mansoor (Periphery) at Tosin Abasi's home studio
-- Matt Garstka — the band's long-term drummer — did not join until 2012's Weightless
+- Matt Garstka — the band's long-term drummer — joined in 2012, after Weightless (2011)
 - No physical drum kit was used — drums are entirely programmed in MIDI
 - Primary sample source: Toontrack Drumkit From Hell library
 - Underlying samples were recorded at Dug-Out Studios, Sweden (Tama Starclassic shells)
@@ -87,7 +87,7 @@ For drum-gear study of the Animals as Leaders catalog, the live-drummer records 
 
 **Q: Did Animals as Leaders use a live drummer on the self-titled album?**
 
-A: No. The Animals as Leaders self-titled debut (2009) features fully programmed drums — sequenced in MIDI by Tosin Abasi himself, voiced through Toontrack sample libraries (primarily Drumkit From Hell). No live drummer played on the recording. Navene Koperweis joined the live touring lineup after the album's release to play the programmed material in concert, but he did not appear on the studio recording. Matt Garstka, the band's long-term drummer, did not join until 2012 for the Weightless sessions. This editorial fact is part of the album's identity and history.
+A: No. The Animals as Leaders self-titled debut (2009) features fully programmed drums — sequenced in MIDI by Tosin Abasi himself, voiced through Toontrack sample libraries (primarily Drumkit From Hell). No live drummer played on the recording. Navene Koperweis joined the live touring lineup after the album's release to play the programmed material in concert, but he did not appear on the studio recording. Matt Garstka, the band's long-term drummer, joined in 2012; his first album with the band is The Joy of Motion (2014). This editorial fact is part of the album's identity and history.
 
 **Q: What drum samples were used on the Animals as Leaders debut?**
 
@@ -99,7 +99,7 @@ A: The album was produced collaboratively by Tosin Abasi (composition, performan
 
 **Q: When did Animals as Leaders start using a live drummer on records?**
 
-A: Matt Garstka joined Animals as Leaders for the Weightless sessions in 2012 and has been the band's drummer ever since. Weightless (2011) was the transitional album that moved away from programmed drums to live drum tracking. Every Animals as Leaders studio album after the self-titled debut features Matt Garstka performing the drums live — including The Joy of Motion (2014), The Madness of Many (2016), and Parrhesia (2022). The 2009 debut remains the only programmed-drums record in the catalog.
+A: Matt Garstka joined Animals as Leaders in March 2012 and has been the band's drummer ever since. Navene Koperweis drummed on Weightless (2011), which uses live drums alongside programming. Garstka performs the drums on The Joy of Motion (2014), The Madness of Many (2016), and Parrhesia (2022). The 2009 debut remains the only album in the catalog with no live drummer.
 
 **Q: Why did Tosin Abasi program the drums instead of hiring a drummer?**
 
@@ -113,4 +113,4 @@ A: The Animals as Leaders debut began as Tosin Abasi's solo project — he had r
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

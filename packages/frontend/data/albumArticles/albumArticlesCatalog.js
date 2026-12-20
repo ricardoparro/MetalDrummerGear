@@ -9913,7 +9913,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Tosin Abasi's self-titled Animals as Leaders debut (2009) features fully programmed drums — sequenced by Abasi himself using Toontrack samples and a MIDI workflow. Honest breakdown of the programmed drum production behind the djent-defining instrumental album.",
     "ogImage": "/images/albums/animals-as-leaders-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Prosthetic Records",
     "producer": "Misha Mansoor + Tosin Abasi"

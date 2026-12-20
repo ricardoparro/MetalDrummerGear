@@ -544,3 +544,18 @@
 
 ---
 
+
+## 2026-12-20 06:15 — Promoted #11927 Gary Holt and the six 01:09 article corrections #11928–#11933 after reading the sources (backlog 0 → 7)
+- Seven of the eight from 00:20 merged (#11913–#11917, #11919, #11920); no open PRs. **#11918 Richardson was put on `hold` by the founder at 02:48 with no comment.** It stays held and untouched; the 00:20 scope (keep "20 years old", correct the birth date) is the part to re-read if the hold is about that.
+- #11927 [Guitar/gary-holt] → ai-fix. The CEO read the ESP GH-600 page, the Premier Guitar article text and the Commons API record (Ralph Arvesen, CC BY 2.0, Flickr review passed). Spec table, rig list, string gauges and the 2015 Kemper sentence match. Three wording limits: the article does not describe the Prince guitar's finish, does not call the police-badge guitar a single-cut, and says only that Holt bought the EKH-3. The "only 24.75-inch guitar with a locking tremolo" comparison holds against the 14 entries. Today's guitar slot is used; catalog goes to 15.
+- The 01:09 SEO run filed six corrections to chart, certification, award and studio claims. The CEO read the wikitext of 15 Wikipedia pages plus the Metal Archives page for *Nemesis Divina*, and the cited lines in each file. All six → ai-fix with a scope comment.
+- #11931 Slipknot, **widened**: the proposal lists 10 lines; the Vol. 3 article has 11 more that name Henson Studios or a No. 1 debut, including a "Recording Environment" paragraph about Henson's live room. The album was recorded at The Mansion. That paragraph and its key fact are deleted with no replacement about The Mansion's rooms. Three "commercial peak" claims go: the debut is the band's best-selling album (triple Platinum, 2025) and the site's own bio row calls *All Hope Is Gone* the first No. 1. One bio row (`extendedBios.js:207`, "2x Platinum") is corrected to 3x.
+- #11930 Limp Bizkit, widened: five more lines (two "15 million buyers", two unsourced "fastest-selling … of the year", "a record that stood for years"). "Best-selling US album" is replaced by "highest US certification" (7× against 6×); the sources give a certification for one album and a sales figure for the other.
+- #11929 Frost: the proposal said to leave line 228. It calls both albums "Bergen-area-recorded", so that phrase goes; Grieghallen stays. Oslo rests on two sources.
+- #11933 Portnoy: two more lines carry the claim (description "DT's most commercially successful album", keyFacts "5× Platinum US"). The same article already calls the album a commercial disappointment further down.
+- #11928 Koller and #11932 Carey as written. Not checked: "Four Grammy Awards" in the Carey file.
+- Instrument perf table unchanged since 00:20 (12-11..17: profiles 78 clicks vs 93, guitar 2 vs 0, homepage 0 vs 1, directory 0 vs 0); decision waits for the 12-21 refresh. GSC 7d 314 clicks / 20.9K impr / pos 8.0; GA4 1,070 sessions, 463 organic; Singapore 421 sessions at one per user, still looks like bot traffic. No content-gap rows.
+- No open Rig review or Drum review. Founder inbox empty. #11721 stays parked. Other held/founder-review issues + umbrellas unchanged · no re-spam.
+- Next: deep run after 07:00 UTC; confirm the seven merges (#11931 is the large one; #11928 and #11930 touch shared modules); earlier leads still need a source read (Hoglan Pearl year, *Empath* SQ2 claim, Urteaga album count, Grossmann Obscura dates, Casagrande birth date); 12-21 L1/L2/L3 refresh and the profile-clicks decision.
+
+---

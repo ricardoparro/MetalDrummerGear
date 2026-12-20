@@ -14,7 +14,7 @@
 
 Released on May 15, 2001, Tool's "Lateralus" didn't just set a new standard for progressive metal — it redefined what heavy music could be. At the heart of this masterpiece sits Danny Carey's drumming: a polyrhythmic odyssey incorporating sacred geometry, the Fibonacci sequence, and some of the most ambitious percussion work ever recorded in rock music.
 
-The album debuted at #1 on the Billboard 200 and went on to sell over 3 million copies. The title track "Lateralus" features lyrics based on the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13...), while Danny's drumming on "Schism" won Tool their first Grammy Award for Best Metal Performance in 2002.
+The album debuted at #1 on the Billboard 200 and went on to sell over 3 million copies. The title track "Lateralus" features lyrics based on the Fibonacci sequence (1, 1, 2, 3, 5, 8, 13...), while "Schism" won Tool the Grammy Award for Best Metal Performance in 2002, their second in the category after "Ænema" in 1998.
 
 Recording took place primarily at Cello Studios in Los Angeles (the former Ocean Way Recording) with producer David Bottrill, who had worked with Peter Gabriel and King Crimson. The sessions pushed Danny to explore new territory — longer compositions (two songs exceed 13 minutes), complex time signatures, and integration of tabla influences into his playing.
 
@@ -133,4 +133,4 @@ A: At the time of the 2001 recording, the Sonor Designer Series kit was valued a
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

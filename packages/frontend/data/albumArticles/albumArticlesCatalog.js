@@ -5184,10 +5184,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 1999,
     "genre": "Nu-Metal / Rap Metal",
     "title": "John Otto Drum Setup: Limp Bizkit's 'Significant Other' (1999) Gear Breakdown",
-    "description": "Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold 15 million copies.",
+    "description": "Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold at least 16 million copies worldwide.",
     "ogImage": "/images/drummers/john-otto.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Flip Records / Interscope",
     "producer": "Terry Date & Limp Bizkit"
@@ -5211,7 +5211,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's record-breaking 'Chocolate Starfish and the Hot Dog Flavored Water' (2000) — over 1 million copies in the first week.",
     "ogImage": "/images/drummers/john-otto.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Flip Records / Interscope",
     "producer": "Terry Date & Limp Bizkit"

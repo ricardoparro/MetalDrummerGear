@@ -3711,7 +3711,7 @@ export const GEAR_PRICE_HISTORY = {
     albumReference: 'Significant Other (1999)',
     profileImage: '/images/drummers/john-otto.webp',
 
-    summary: "John Otto's 1999 setup powered Limp Bizkit's commercial breakthrough, \"Significant Other\" — debuting at #1 on the Billboard 200 and eventually certified 15x Platinum. A newly adopted Orange County Drum and Percussion (OCDP) custom kit gave Otto's jazz-and-hip-hop-informed groove the tonal balance to cut through Wes Borland's detuned guitars and DJ Lethal's turntable work, while Zildjian A Series cymbals supplied the bright, projecting attack the dense nu-metal mix demanded. The original rig — kit, snare, cymbals, Gibraltar hardware, and Zildjian sticks — cost roughly $4,876 in 1999. Adjusted for 2026 inflation, that's equivalent to approximately $9,590 today. Otto carried the same OCDP/Zildjian setup into 2000's \"Chocolate Starfish and the Hot Dog Flavored Water,\" which debuted with the largest first-week sales total in SoundScan history at the time. His gear has continued to evolve within that same OCDP/Zildjian foundation: his current rig remains built around Orange County Drum and Percussion (OCDP) with Zildjian cymbals and Gibraltar hardware, a brand he's endorsed since 1999 — a setup that still carries the same groove-first philosophy he brought to Limp Bizkit's biggest records.",
+    summary: "John Otto's 1999 setup powered Limp Bizkit's commercial breakthrough, \"Significant Other\" — debuting at #1 on the Billboard 200 and eventually certified 7x Platinum. A newly adopted Orange County Drum and Percussion (OCDP) custom kit gave Otto's jazz-and-hip-hop-informed groove the tonal balance to cut through Wes Borland's detuned guitars and DJ Lethal's turntable work, while Zildjian A Series cymbals supplied the bright, projecting attack the dense nu-metal mix demanded. The original rig — kit, snare, cymbals, Gibraltar hardware, and Zildjian sticks — cost roughly $4,876 in 1999. Adjusted for 2026 inflation, that's equivalent to approximately $9,590 today. Otto carried the same OCDP/Zildjian setup into 2000's \"Chocolate Starfish and the Hot Dog Flavored Water,\" which debuted with the largest first-week sales total in SoundScan history at the time. His gear has continued to evolve within that same OCDP/Zildjian foundation: his current rig remains built around Orange County Drum and Percussion (OCDP) with Zildjian cymbals and Gibraltar hardware, a brand he's endorsed since 1999 — a setup that still carries the same groove-first philosophy he brought to Limp Bizkit's biggest records.",
 
     setup: {
       drums: {
@@ -3814,8 +3814,8 @@ export const GEAR_PRICE_HISTORY = {
     },
 
     priceEvolution: [
-      { year: 1999, price: 4876, label: 'Original Purchase', event: 'Significant Other debuts at #1, eventually 15x Platinum' },
-      { year: 2000, price: 5100, label: 'Chocolate Starfish era', event: 'Album sets largest first-week SoundScan total at the time' },
+      { year: 1999, price: 4876, label: 'Original Purchase', event: 'Significant Other debuts at #1, eventually 7x Platinum' },
+      { year: 2000, price: 5100, label: 'Chocolate Starfish era', event: 'Album sets first-week sales record for a rock album in the US' },
       { year: 2009, price: 6800, label: 'Reunion tour', event: 'Original lineup reunites for world tour' },
       { year: 2021, price: 8700, label: 'Still Sucks era', event: 'First Limp Bizkit album in 10 years' },
       { year: 2026, price: 9588, label: 'Current adjusted', event: 'Inflation-adjusted value, OCDP custom kit era' },

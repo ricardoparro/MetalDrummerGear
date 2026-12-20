@@ -21754,3 +21754,45 @@ Paused by the brief: daily proposal limit reached. No guitar proposal, no lead r
 4. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; re-run `node scripts/verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
 5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 6. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.
+
+## 2026-12-20 ~19:xx UTC run (bank-capped — 8 proposals filed: #11966–#11973)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11918 on `hold`, #11955–#11958 already `ai-fix`) → 31 after filing. `ai-fix` 25. Sunday — drum-chair watch skipped (Monday 2026-12-21). Metrics fresh (19:02 UTC).
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs, 0 `/llms/**.md`, 15 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 314 clicks / 20,876 impr / 1.50% / pos 8.0 (unchanged). GA4: 1,152 sessions, 492 organic, 3 AI Assistant; Singapore 465 sessions at one per user.
+- Content gap table: empty. One profile row in the discovery list is at 62 impressions / 1.6% CTR, position ~9. Live title and description for that profile and one other already lead with the kit/set wording and are self-canonical. At position 9 this is not a title problem; nothing filed on CTR.
+- Traffic alert: `Drummer profiles/impressions` level 2, already sent. Instrument table unchanged (12-11..17). No new evidence, no cause claimed; the indexing check stays on Monday's list.
+
+### This run's question: studio and producer credits in album articles (six files not read before)
+Method: Wikipedia infobox + credits + body via `action=raw` (3 s apart), compared with the site's `studio`/`producer` fields, sections, FAQ and `public/llms/articles/*.md` mirrors. 18 albums read. All eight proposals are corrections on existing URLs.
+
+- **#11966** Jane Doe (`ben-koller.js`) — site: produced and tracked by Ballou at GodCity. Page: mostly Q Division, additional GodCity and Fort Apache; produced by Matthew Ellard with Ballou (body cited). Removes an unsourced mic list; may exceed 5% of the text.
+- **#11967** Avenged Sevenfold self-titled (`the-rev.js`) — site: Mudrock at Track Recording Studio. Page: self-produced; Sunset Sound, Eldorado, Capitol.
+- **#11968** City of Evil (`the-rev.js`) — site: Track Recording Studio, Huntington Beach. Page: The Hobby Shop and Ocean Way; Mudrock with the band.
+- **#11969** Far Beyond Driven (`vinnie-paul.js`) — site: Pantego. Infobox: Abtrax Recording, Nashville. **Infobox only, uncited** → issue has a confirm-or-remove path.
+- **#11970** The Paradigm Shift (`ray-luzier.js`) — site: Henson. Infobox: Buck Owens Studio and NRG. **Infobox only** → confirm-or-remove path.
+- **#11971** Korn III (`ray-luzier.js`) — site: NRG live room. Credits: recorded and mixed at Korn Studios.
+- **#11972** Nostradamus (`scott-travis.js`) — site: Roy Z as producer in 5+ places. Credits: Glenn Tipton and K. K. Downing, The Old Smithy. Includes the *Angel of Retribution* studio field (Sound City + Old Smithy).
+- **#11973** Significant Other (`john-otto.js`) — site: Westlake only. Infobox: NRG, Westlake, D&D; DJ Premier produced track 10. Smallest of the eight.
+- Checked, matches, not filed: *You Fail Me* (studios, Douches/Ballou), *Axe to Fall* studio (the site adds Matt Bayles as producer — not on the page, not checked further), Korn III producer, Paradigm Shift producer, *Far Beyond Driven* producers.
+- Read, not filed (vague rather than wrong): *Diamond Eyes* (The Pass, Amerycan), *Path of Totality* (Korn Studios), *Serenity of Suffering* (Rock Falcon, Buck Owens, Steakhouse), *Results May Vary* (Record Plant, Interscope, NRG; Terry Date co-produced with Durst; Rick Rubin original production on one track).
+- Not verifiable from Wikipedia: *Ohms*, *Gold Cobra*, *Chocolate Starfish* (empty infobox studio fields).
+- Lead for the Drum review editor: the Korn III block calls the kit a "DW Collector's kit"; the *Paradigm Shift* block says Pearl Reference Maple. Not checked.
+- Source caveat unchanged: Wikipedia text and transcribed credits, not booklets.
+
+### Open proposals waiting on CEO triage
+- #11966–#11973 — filed this run
+- #11955–#11958 already `ai-fix`; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+2. Vague-studio follow-ups, one per issue, only where a body citation exists: *Diamond Eyes*, *Serenity of Suffering*, *Path of Totality*, *Results May Vary* producer credit; *Axe to Fall* Matt Bayles credit.
+3. Same check on files not yet read: `lars-ulrich.js` beyond *Load*/*Reload*, `shannon-larkin.js` ("Various Studios"), `daniel-erlandsson.js` ("Studios in England"), `hannes-grossmann.js` ("Studios in Germany"), `dave-lombardo.js`.
+4. Carried: *The Oracle* studio; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue.
+5. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.

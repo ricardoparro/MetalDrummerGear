@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 18:08 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-20 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,051 |
-| Sessions | 1,147 |
-| Page views | 1,550 |
-| Engagement rate | 36.01% |
+| Active users | 1,056 |
+| Sessions | 1,152 |
+| Page views | 1,558 |
+| Engagement rate | 36.11% |
 | Avg session (s) | 80 |
 
 ### Top pages (by page views, last 7d)
@@ -24,15 +24,15 @@
 | /drummer/hellhammer | 14 | 7 |
 | /articles/john-otto-drum-setup | 12 | 6 |
 | /drummer/frost | 11 | 6 |
+| /drummer/eloy-casagrande | 10 | 7 |
 | /tools | 10 | 2 |
 | /articles/whats-in-lars-ulrichs-kit | 9 | 7 |
-| /articles/white-pony-drum-setup | 9 | 5 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 640 | 624 |
-| Organic Search | 489 | 411 |
+| Direct | 642 | 626 |
+| Organic Search | 492 | 414 |
 | Unassigned | 35 | 33 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
@@ -40,12 +40,12 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 463 | 463 |
-| United States | 266 | 237 |
+| Singapore | 465 | 465 |
+| United States | 268 | 239 |
 | United Kingdom | 45 | 28 |
 | Germany | 44 | 33 |
+| France | 29 | 26 |
 | Canada | 28 | 26 |
-| France | 28 | 25 |
 | Australia | 22 | 18 |
 | China | 18 | 15 |
 | Brazil | 16 | 16 |

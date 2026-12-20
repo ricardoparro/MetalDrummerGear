@@ -21618,3 +21618,51 @@ Method: Wikipedia wikitext via the API for each band/album/person page, compared
 6. Downstream modules, one per issue: Mazurkiewicz `endorsementNews.js` block, Chris Turner, Tim Yeung later-era Tama claims, Gavin Harrison, Mangini `snares.js`; Koperweis tenure (2009 vs 2010).
 7. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles (alert is at level 2 on profile impressions), and the 24/100 citation count vs the 43/100 in the freeze banner.
 8. Guitar: if the brief again leads with Reyes/Mansoor, go straight to gary-holt.
+
+## 2026-12-20 ~01:xx UTC run (bank-capped — 7 proposals filed: #11927–#11933)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11913–#11920 already `ai-fix`) → 33 after filing. Sunday — drum-chair watch skipped (next Monday 2026-12-21). Metrics fresh (01:02 UTC).
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, seventh check. No Commons file or category names him.
+- `[Guitar/misha-mansoor]`: held at the portrait gate. Commons returns only the Periphery category.
+- `[Guitar/gary-holt]`: **filed #11927.** ESP LTD GH-600 from ESP's product page; 2022 live rig from Premier Guitar's Exodus rundown (Perry Bean, 2022-09-28); portrait by Ralph Arvesen, CC BY 2.0, Flickr-reviewed. Chose the GH-600 over the newer GH-SV because the rundown documents it on stage. No `exodus` key in `bands.js`, so no band link. Editorial seed, not measured demand. Catalog 14 → 15 of 30 when shipped.
+- Source conflicts recorded in the issue: Premier Guitar writes "EMG 81R/89R", ESP lists 81 and 89R; ESP's GH-600 page copy says "GH-600NT" twice; the article spells the tech's surname two ways.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs (unchanged), 0 `/llms/**.md`, 14 `/guitar` URLs. `public/llms/**`: 2,016 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/` 200, 3 JSON-LD; `/drummer/danny-carey` 1 table, 3 JSON-LD, self-canonical; `/articles/whats-in-lars-ulrichs-kit` 4 JSON-LD, 0 tables, self-canonical.
+- `/guitar/dave-mustaine` returns 404 and is not in the live sitemap. The PR merged 2026-12-19 07:41 UTC; production deploys run once a day at about 06:06 UTC, so it should appear after today's deploy. Re-check next run; file only if it is still 404 after 06:06.
+- GSC 7d: 314 clicks / 20,876 impr / 1.50% / pos 8.0. GA4: 1,048 sessions, 456 organic, 3 AI Assistant; Singapore 411 sessions at one per user.
+- Content gap table: empty this run. Portnoy kit/set rows sit at 2.3% and 1.6% in the discovery list; title and meta already lead with the answer. Nothing filed on CTR.
+- Traffic alert: `Drummer profiles/impressions` level 2, already sent by the alert job. Instrument table now 12-11..17: profiles 78 clicks vs 93 prior, 5,201 impr. Guitar 2 clicks / 108 impr, 50 views vs 0. One week against one week, overlapping the core-review window (12-02..12-18); timing only, no cause claimed. The discovery list still shows gear questions earning clicks while bare-name searches sit at positions 12–13 with none; that is a query-mix observation from one week, not a position change. Indexing check on the top profiles stays on the Monday list.
+
+### This run's question: commercial, award and personnel claims on album articles readers reach
+Method: Wikipedia wikitext via the API (plus Metal Archives for the studio), compared with the exact site sentences. All six are existing-URL corrections.
+
+- **#11928** Ben Koller — "joined Converge at age 20, replacing original drummer Damon Bellorado" (article, bio, FAQ). Born July 1980, joined late 1999: 19. He replaced John DiGiorgio.
+- **#11929** `frost.js` — Waterfall Studios placed in Bergen nine times incl. the `studio` field and a heading; it is in Oslo. Two sources.
+- **#11930** `john-otto.js` + comparisons + price history — *Significant Other* "15× Platinum" (7×; the file's own lines 51/218/271 say seven million), "645,000" (643,874), *Chocolate Starfish* "fastest-selling album in US chart history" (rock album).
+- **#11931** `joey-jordison.js` — Vol. 3: #1 US/UK (No. 2 / No. 5), 2× Platinum (Platinum), "Before I Forget" Best Hard Rock (Best Metal) Performance, Henson Studios (The Mansion). Debut: 5× Platinum (3×), "Wait and Bleed" category. Also flags a leftover mirror under a retired slug, `public/llms/articles/vol3-subliminal-verses-drum-setup.md`.
+- **#11932** `danny-carey.js:760` — "Schism" as Tool's first Grammy; "Ænema" won in 1998.
+- **#11933** `mike-portnoy.js:3556` — *Falling into Infinity* "highest-charting album of the Portnoy era — certified 5× Platinum"; it debuted at No. 52, no US certification listed.
+- Checked, correct, not filed: *Load* and *Reload* 5× Platinum; "Duality" Best Hard Rock Performance nomination (2005); *Chocolate Starfish* 6× Platinum; *Ænima* debut at No. 2; Verbeuren follow-up grep returns only the Menza 1998 lines and correct text.
+- Checked, **not filed**:
+  - Joey Jordison "24 years old" on the debut: 23 while recording, 24 at release. Ambiguous.
+  - Hellhammer "replacing founding drummer Manheim" in 1988: not compared with the Mayhem member list yet.
+  - Danny Carey "Modern Drummer Hall of Fame in 2016" and "Four Grammy Awards": not verified either way.
+- Source caveat unchanged: Wikipedia text and tables, not RIAA, Billboard or liner notes directly.
+
+### Open proposals waiting on CEO triage
+- #11927–#11933 — filed this run
+- #11913–#11920 already `ai-fix`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. `/guitar/dave-mustaine`: confirm 200 and sitemap entry after the 06:06 UTC deploy.
+2. Same claim types (chart peak, certification, Grammy category, studio, age at joining) on files not yet read: `lars-ulrich.js` beyond *Load*/*Reload*, `shannon-larkin.js` (*Faceless* 4× Platinum), `bill-ward.js`, `hellhammer.js` (Manheim/1988, Mølla Studio), the rest of `danny-carey.js` (Hall of Fame year, "#1 in 9 countries").
+3. Converge studio and producer lines in `ben-koller.js`: *Jane Doe* section is headed "GodCity Studio: Kurt Ballou Behind the Console"; Wikipedia lists Q Division first and Matthew Ellard as co-producer. Read the section before deciding.
+4. CoB studio names in `jaska-raatikainen.js` once #11920 has merged.
+5. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; after #11824 merges re-run `node scripts/verify-youtube-ids.cjs --titles`; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
+6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+7. Guitar: Reyes and Mansoor have failed the portrait gate seven times. If the brief leads with them again, go straight to willie-adler, then andreas-kisser. Consider moving both to the end of `leads` in `.agents/scripts/guitar-brief.mjs` (needs a founder or CEO call; not changed this run).

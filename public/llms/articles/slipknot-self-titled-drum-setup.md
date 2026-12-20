@@ -16,7 +16,7 @@ Released on June 29, 1999, Slipknot's self-titled debut introduced the world to 
 
 The debut's drum sound is rawer and more aggressive than anything that followed. Producer Ross Robinson — the same producer who would push Slipknot to psychological extremity on Iowa (2001) — captured the band at Indigo Ranch Studios in Malibu with the urgency of a band that had everything to prove. The recording session was intense, the budget was limited, and the performances were fueled by the hunger of musicians who had spent years perfecting their craft in Iowa bars before anyone outside the Midwest had heard of them.
 
-"Wait and Bleed," "(sic)," "Spit It Out," and "Eyeless" showcased Jordison's ability to lock blast beats with percussive groove in ways that nu-metal had not previously demanded. The album went 5× Platinum in the United States, certified the band as a genuine phenomenon, and established Joey's kit — a ddrum setup, not yet the Pearl Masterworks that would define the Iowa era — as the foundation of one of metal's most recognizable drum sounds.
+"Wait and Bleed," "(sic)," "Spit It Out," and "Eyeless" showcased Jordison's ability to lock blast beats with percussive groove in ways that nu-metal had not previously demanded. The album was certified Platinum in the United States in May 2000 and triple Platinum in 2025, certified the band as a genuine phenomenon, and established Joey's kit — a ddrum setup, not yet the Pearl Masterworks that would define the Iowa era — as the foundation of one of metal's most recognizable drum sounds.
 
 This article breaks down the specific gear Joey Jordison used to record Slipknot's 1999 debut and examines the drum performances that launched a career.
 
@@ -63,7 +63,7 @@ Slipknot's 1999 debut is the origin document of Joey Jordison's career. Before t
 
 The gear was mid-range. The performances were not. The same qualities that would make Iowa a landmark of extreme drumming — the controlled blast beats, the flowing tom fills, the locked double-bass foundation, the musical intelligence within the chaos — are fully present on the debut. The ddrum kit was not a limiting factor; it was the instrument through which Jordison's already-developed musical voice was first captured on record.
 
-The debut's 5× Platinum success proved the market existed for what Slipknot was doing, and it gave Joey the platform to transition to the Pearl and Paiste gear that defined the Iowa era. Without the debut's commercial and critical success, there would be no Iowa sessions, no Pearl Masterworks, no rotating drum riser, no Grammy nominations.
+The debut's Platinum success proved the market existed for what Slipknot was doing, and it gave Joey the platform to transition to the Pearl and Paiste gear that defined the Iowa era. Without the debut's commercial and critical success, there would be no Iowa sessions, no Pearl Masterworks, no rotating drum riser, no Grammy nominations.
 
 For drummers studying Joey Jordison's development, the debut reveals something the Iowa mythology sometimes obscures: he arrived already fully formed. The Iowa performances are more extreme, more technically demanding, more sonically refined — but the musician executing them was already present on the 1999 debut, playing a mid-range ddrum kit with the same ferocity and intelligence.
 
@@ -74,7 +74,7 @@ For the gear evolution that followed, see the [Iowa drum setup article](/article
 - Recorded with producer Ross Robinson at Indigo Ranch Studios, Malibu
 - Pre-Pearl endorsement era: ddrum kit with Zildjian cymbals
 - Joey Jordison was 24 years old — the debut defined his early sound
-- 5× Platinum US certification — one of nu-metal's defining debut albums
+- Triple Platinum US certification (RIAA, 2025) — one of nu-metal's defining debut albums
 - "Wait and Bleed" Grammy nomination introduced Joey's playing to mainstream audiences
 - The foundation kit that preceded the Pearl Masterworks of the Iowa era
 - ddrum — pre-Pearl endorsement era kit (specific model not publicly documented)
@@ -118,4 +118,4 @@ A: Joey Jordison used Zildjian A Custom cymbals on Slipknot's 1999 debut — the
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

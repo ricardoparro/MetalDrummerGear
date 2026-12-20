@@ -103,7 +103,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 
 ---
 
-## Articles (446 total)
+## Articles (445 total)
 
 Clean Markdown gear breakdowns for every album drum-setup and "what's in <drummer>'s kit" article, ingestible in one request.
 
@@ -554,7 +554,6 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Shogun Drum Setup: Nick Augusto's Progressive Thrash Masterpiece (Trivium, 2008) | Nick Augusto | [Markdown](https://metalforge.io/llms/articles/shogun-drum-setup.md) |
 | Sonor Tomas Haake Signature Snare: The Metallic Heartbeat of Djent | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/tomas-haake-signature-gear-guide.md) |
 | Vinnie Paul Gear Evolution — Pantera Drum Kit History | Vinnie Paul | [Markdown](https://metalforge.io/llms/articles/vinnie-paul-gear-evolution.md) |
-| Vol. 3: (The Subliminal Verses) Drum Setup — Joey Jordison's Gear Breakdown (2004) | Joey Jordison | [Markdown](https://metalforge.io/llms/articles/vol3-subliminal-verses-drum-setup.md) |
 
 ---
 

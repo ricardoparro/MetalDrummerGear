@@ -4941,7 +4941,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Joey Jordison's drum setup on Slipknot's 1999 self-titled debut. ddrum kit, Zildjian A Custom cymbals, Tama Iron Cobra pedals — the pre-endorsement rig that launched one of metal's greatest drum careers.",
     "ogImage": "/images/albums/slipknot-self-titled-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Ross Robinson"
@@ -4986,10 +4986,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2004,
     "genre": "Nu Metal / Alternative Metal",
     "title": "Vol. 3: The Subliminal Verses Drum Setup — Joey Jordison",
-    "description": "Complete breakdown of Joey Jordison's drum setup on Slipknot's Vol. 3: (The Subliminal Verses). Pearl Masters kit, Pearl Free-Floating brass snare, Paiste RUDE cymbals, Pearl Demon Drive pedals — the gear behind Slipknot's Grammy-winning, #1 album. Fills the Iowa → Vol. 3 → All Hope Is Gone arc.",
+    "description": "Complete breakdown of Joey Jordison's drum setup on Slipknot's Vol. 3: (The Subliminal Verses). Pearl Masters kit, Pearl Free-Floating brass snare, Paiste RUDE cymbals, Pearl Demon Drive pedals — the gear behind Slipknot's Grammy-winning, Platinum album. Fills the Iowa → Vol. 3 → All Hope Is Gone arc.",
     "ogImage": "/images/albums/vol-3-subliminal-verses-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Rick Rubin, Slipknot"

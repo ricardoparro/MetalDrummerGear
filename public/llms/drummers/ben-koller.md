@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/ben-koller"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-20"
 ---
 
 # Ben Koller — Drum Kit & Gear Setup
@@ -43,7 +43,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
 
 ## Career Highlights
 
-- **1999** — Joined Converge, replacing original drummer Damon Bellorado
+- **1999** — Joined Converge in late 1999, replacing John DiGiorgio
 - **2001** — Recorded "Jane Doe," considered a genre-defining masterpiece
 - **2004** — Released "You Fail Me" with Converge
 - **2006** — Released "No Heroes" with Converge
@@ -133,7 +133,7 @@ A: Ben Koller also plays in Mutoid Man, All Pigs Must Die, and has recorded with
 
 **Q: When did Ben Koller join Converge?**
 
-A: Ben Koller joined Converge in 1999, replacing original drummer Damon Bellorado.
+A: Ben Koller joined Converge in late 1999, replacing John DiGiorgio, who had briefly followed original drummer Damon Bellorado.
 
 **Q: What drum kit does Ben Koller use?**
 
@@ -235,4 +235,4 @@ Dated brand-endorsement timeline: [Ben Koller's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

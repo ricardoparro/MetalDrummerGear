@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-19 · Source: https://metalforge.io
+> Last Updated: 2026-12-20 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -2506,7 +2506,7 @@ A: Ben Koller also plays in Mutoid Man, All Pigs Must Die, and has recorded with
 
 **Q: When did Ben Koller join Converge?**
 
-A: Ben Koller joined Converge in 1999, replacing original drummer Damon Bellorado.
+A: Ben Koller joined Converge in late 1999, replacing John DiGiorgio, who had briefly followed original drummer Damon Bellorado.
 
 **Q: What drum kit does Ben Koller use?**
 

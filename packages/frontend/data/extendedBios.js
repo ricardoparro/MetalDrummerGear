@@ -7396,7 +7396,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
       careerHighlights: {
         title: 'Career Highlights',
         items: [
-          { year: '1999', event: 'Joined Converge, replacing original drummer Damon Bellorado' },
+          { year: '1999', event: 'Joined Converge in late 1999, replacing John DiGiorgio' },
           { year: '2001', event: 'Recorded "Jane Doe," considered a genre-defining masterpiece' },
           { year: '2004', event: 'Released "You Fail Me" with Converge' },
           { year: '2006', event: 'Released "No Heroes" with Converge' },
@@ -7482,7 +7482,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
         items: [
           { q: 'What band is Ben Koller most known for?', a: 'Ben Koller is best known as the drummer for Converge since 1999, particularly for his work on the landmark "Jane Doe" album.' },
           { q: 'What other bands is Ben Koller in?', a: 'Ben Koller also plays in Mutoid Man, All Pigs Must Die, and has recorded with Killer Be Killed.' },
-          { q: 'When did Ben Koller join Converge?', a: 'Ben Koller joined Converge in 1999, replacing original drummer Damon Bellorado.' },
+          { q: 'When did Ben Koller join Converge?', a: 'Ben Koller joined Converge in late 1999, replacing John DiGiorgio, who had briefly followed original drummer Damon Bellorado.' },
           { q: 'What drum kit does Ben Koller use?', a: 'Ben Koller plays a Tama Starclassic Performer B/B drum kit, the streamlined, hard-hitting configuration that powers Converge\'s sonic brutality on records like "Jane Doe," "You Fail Me," and "The Dusk in Us."' },
           { q: 'What drum set does Ben Koller use?', a: 'Ben Koller\'s drum set pairs his Tama Starclassic Performer B/B shells and S.L.P. 14"x6" Brass snare with a Tama Iron Cobra double pedal, the stripped-down, hard-hitting configuration that powers Converge\'s sonic brutality.' },
           { q: 'What snare does Ben Koller use?', a: 'Koller\'s snare is a Tama S.L.P. 14"x6" Brass, delivering the sharp, cutting crack that slices through Converge\'s dense guitar assault.' },

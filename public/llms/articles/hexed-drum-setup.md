@@ -7,16 +7,16 @@
 **Band / Album:** Children of Bodom — *Hexed* (2019)
 **Genre:** Melodic Death Metal
 **Label:** Nuclear Blast
-**Studio:** Sonic Pump Studios, Helsinki, Finland
+**Studio:** Danger Johnny Studios, Helsinki
 **Producer:** Mikko Karmila
 
 ## Overview
 
-Released on March 8, 2019, Hexed is Children of Bodom's tenth and, as it turned out, final studio album. Recorded at Sonic Pump Studios in Helsinki with producer Mikko Karmila — continuing the partnership established on I Worship Chaos (2015) — the record documents Jaska Raatikainen's last studio performance with the band before he departed Children of Bodom in November 2019, months after the album's release, as internal tensions that would soon end the group altogether came to a head.
+Released on March 8, 2019, Hexed is Children of Bodom's tenth and, as it turned out, final studio album. Recorded at Danger Johnny Studios in Helsinki with producer Mikko Karmila, the record documents Jaska Raatikainen's last studio performance with the band before he departed Children of Bodom in November 2019, months after the album's release, as internal tensions that would soon end the group altogether came to a head.
 
-For Jaska Raatikainen, Hexed meant a continuation of the same Pearl Masters Premium Maple setup that had defined his sound since *Are You Dead Yet?* (2005): the six-ply maple shells, the Pearl Eliminator double pedal, and the long-running Zildjian A Custom and K Custom cymbal configuration that had survived every stage of his career, from the Tama era through the Pearl Masters decade and into this final chapter. Where I Worship Chaos had introduced a new producer to a familiar kit, Hexed captures that same settled Pearl rig one last time.
+For Jaska Raatikainen, Hexed meant a continuation of the same Pearl Masters Premium Maple setup that had defined his sound since *Are You Dead Yet?* (2005): the six-ply maple shells, the Pearl Eliminator double pedal, and the long-running Zildjian A Custom and K Custom cymbal configuration that had survived every stage of his career, from the Tama era through the Pearl Masters decade and into this final chapter. Hexed captures that same settled Pearl rig one last time.
 
-Tracks like "Hecate's Nightmare" showcase the Pearl Eliminator's double-kick precision at full command, while "Under Grass and Clover" — one of the album's lead singles — demonstrates the Pearl Masters kit's warm resonance serving CoB's melodic death metal songwriting one last time. This article breaks down every component of Raatikainen's setup on Hexed — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the Sonic Pump Studios session that closed out his thirteen-album run behind the Children of Bodom drum kit.
+Tracks like "Hecate's Nightmare" showcase the Pearl Eliminator's double-kick precision at full command, while "Under Grass and Clover" — one of the album's lead singles — demonstrates the Pearl Masters kit's warm resonance serving CoB's melodic death metal songwriting one last time. This article breaks down every component of Raatikainen's setup on Hexed — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that closed out his thirteen-album run behind the Children of Bodom drum kit.
 
 ## Gear Breakdown
 
@@ -31,7 +31,7 @@ Tracks like "Hecate's Nightmare" showcase the Pearl Eliminator's double-kick pre
 
 For Hexed, Jaska Raatikainen played the same Pearl Masters Premium Maple configuration carried over from I Worship Chaos (2015) and, before that, from the entire Pearl Masters decade going back to Are You Dead Yet? (2005) — twin 22" x 18" bass drums, 10"/12" rack toms, and 14"/16" floor toms in Pearl's six-ply all-maple shell construction. By the final album, the kit represented over a decade of total familiarity, requiring no adjustment of any kind.
 
-Mikko Karmila's now-established approach to capturing the Pearl Masters shells at Sonic Pump Studios meant the shell character on Hexed required none of the exploratory treatment of his first session with the band on I Worship Chaos. The Pearl Masters' focused attack and controlled sustain were fully dialed in, producing a tom and kick sound with the same confident presence heard across the entire Nuclear Blast era.
+The Pearl Masters' focused attack and controlled sustain were fully dialed in, producing a tom and kick sound with the same confident presence heard across the entire Nuclear Blast era.
 
 The double bass drum setup maintained the 22" x 18" dimensions carried since the Pearl era began, giving "Hecate's Nightmare" and the album's other high-tempo tracks a consistent double-kick foundation. The tom spread continued CoB's melodic fill vocabulary in the Pearl Masters' familiar voicing, closing out Raatikainen's studio drumming with the same compositional instincts he had brought to the band since Something Wild (1997).
 
@@ -39,19 +39,19 @@ The double bass drum setup maintained the 22" x 18" dimensions carried since the
 
 Raatikainen's snare on Hexed was the same Pearl Masters maple model used on I Worship Chaos and every Pearl-era album before it — a 14" x 5.5" shell delivering the focused crack and controlled sustain that had defined the CoB snare voice for well over a decade.
 
-By Hexed, Mikko Karmila's treatment of the Pearl Masters snare was a fully settled part of the Sonic Pump production process, four years removed from his first session with the band on I Worship Chaos. The snare handled the same dynamic range CoB had always demanded: full-velocity backbeat work on "Hecate's Nightmare" and the more restrained, melodic phrasing of "Under Grass and Clover" and "Soon Departed."
+The snare handled the same dynamic range CoB had always demanded: full-velocity backbeat work on "Hecate's Nightmare" and the more restrained, melodic phrasing of "Under Grass and Clover" and "Soon Departed."
 
 ### Zildjian A Custom and K Custom: The Constant Across Every Era
 
 Jaska Raatikainen's Zildjian A Custom and K Custom cymbal setup on Hexed was the same configuration that had anchored every Children of Bodom album since Are You Dead Yet? (2005) — a constant that ran alongside the Premium Maple-to-MCX shell refinement of the mid-2000s and carried straight through to the band's final record.
 
-By 2019, this cymbal setup represented fourteen years of continuous use across the entire Pearl Masters era. On Hexed, the A Custom's bright, cutting character continued to interact with the Pearl Masters' shell voicing exactly as it had on every album since 2005: cymbals occupying the high-mid frequency space while the Pearl toms and kick filled the low-mid body, a balance Mikko Karmila had fully mastered over two album cycles.
+By 2019, this cymbal setup represented fourteen years of continuous use across the entire Pearl Masters era. On Hexed, the A Custom's bright, cutting character continued to interact with the Pearl Masters' shell voicing exactly as it had on every album since 2005: cymbals occupying the high-mid frequency space while the Pearl toms and kick filled the low-mid body.
 
 The K Custom 20" ride's darker presence is especially prominent on "Under Grass and Clover" and "Soon Departed," where its textural warmth complements the Pearl Masters shells' resonance in the album's more melodic, mid-paced material — a pairing that, in retrospect, closes out Raatikainen's cymbal choices for the entirety of his Children of Bodom career.
 
 ## The Final Chapter: Hexed and the Close of a Career-Long Gear Arc
 
-Hexed (2019) is the record that closes out Jaska Raatikainen's entire Children of Bodom gear history — the Pearl Masters Premium Maple kit and Pearl Eliminator double pedal at full fourteen-year maturity, the Zildjian A Custom and K Custom cymbals unchanged since Are You Dead Yet? (2005), and the Sonic Pump Studios/Mikko Karmila production partnership carried over from I Worship Chaos.
+Hexed (2019) is the record that closes out Jaska Raatikainen's entire Children of Bodom gear history — the Pearl Masters Premium Maple kit and Pearl Eliminator double pedal at full fourteen-year maturity and the Zildjian A Custom and K Custom cymbals unchanged since Are You Dead Yet? (2005).
 
 What makes Hexed essential listening for drummers studying Raatikainen's catalog is the sense of completed arcs: "Hecate's Nightmare" shows the Pearl Eliminator delivering the same mechanical confidence it had shown on Relentless Reckless Forever, now closing out fourteen years of total command. "Under Grass and Clover" closes the melodic side of his playing with the same warm, keyboard-tracking tom language first heard on Something Wild (1997) over two decades earlier.
 
@@ -62,13 +62,13 @@ For the complete picture of Jaska Raatikainen's career-spanning gear arc — fro
 ## Key Facts
 
 - Released March 8, 2019 — Children of Bodom's tenth and final studio album
-- Recorded at Sonic Pump Studios, Helsinki, with producer Mikko Karmila — continuing from I Worship Chaos (2015)
+- Recorded at Danger Johnny Studios, Helsinki, with producer Mikko Karmila
 - Pearl Masters Premium Maple kit — the same configuration in place since Are You Dead Yet? (2005)
 - Zildjian A Custom and K Custom cymbals — the long-running configuration retained across his entire career
 - Pearl Eliminator double pedal — fourteen years of continuous use, closing out his CoB tenure at full command
 - Jaska Raatikainen's last studio album with Children of Bodom before departing the band in November 2019
 - Pearl Masters Premium Maple — same kit carried through from I Worship Chaos and the full Pearl decade before it
-- Fully dialed in by the final album — over a decade of accumulated studio familiarity with Karmila and Kippo alike
+- Fully dialed in by the final album — over a decade of accumulated familiarity with the kit
 - Double 22" x 18" bass drums drive "Hecate's Nightmare" and the album's fastest passages
 - Compact tom spread (10", 12", 14", 16") carries the melodic fill language into the final CoB album
 - Last studio kit of Raatikainen's Children of Bodom tenure before his November 2019 departure
@@ -109,4 +109,4 @@ A: Yes. Hexed (2019) is Children of Bodom's tenth and final studio album, and it
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

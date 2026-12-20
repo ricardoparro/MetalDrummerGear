@@ -7,16 +7,16 @@
 **Band / Album:** Children of Bodom — *Hate Crew Deathroll* (2003)
 **Genre:** Melodic Death Metal
 **Label:** Nuclear Blast
-**Studio:** Finnvox Studios, Helsinki, Finland
-**Producer:** Mikko Karmila / Anssi Kippo
+**Studio:** Astia-Studios
+**Producer:** Anssi Kippo
 
 ## Overview
 
 Released on January 13, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.
 
-At the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. Recorded at Finnvox Studios in Helsinki under mixing engineers Mikko Karmila and Anssi Kippo — the production team behind some of the most important Finnish metal records of the era — the album captured Raatikainen's drumming with a clarity and precision that earlier releases had approached but never fully achieved.
+At the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. The album was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.
 
-For *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Jaska Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.
+For *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Janne Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.
 
 This article breaks down every component of Jaska Raatikainen's drum setup on *Hate Crew Deathroll*: the Tama Starclassic Maple shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this album a landmark in melodic death metal drumming.
 
@@ -33,7 +33,7 @@ This article breaks down every component of Jaska Raatikainen's drum setup on *H
 
 For *Hate Crew Deathroll*, Jaska Raatikainen played a Tama Starclassic Maple kit — Tama's flagship professional series, built around six-ply maple shells that deliver the combination of attack, warmth, and sustain that melodic death metal demands. The Starclassic Maple was positioned at the top of Tama's production line, used by some of the most technically demanding drummers in heavy music, and its construction reflected that positioning.
 
-The double bass drum configuration — twin 22" x 18" kick drums — was essential to Raatikainen's approach on this album. Children of Bodom's arrangements call for sustained double-kick velocity across complete songs, often deployed simultaneously with syncopated cymbal accents and melodic tom fills that track the guitar and keyboard lines above them. The 22" diameter delivered the low-frequency mass that gives kick drums presence in melodic death metal production, while the 18" depth added punch that cut through Finnvox's dense mix without becoming muddy.
+The double bass drum configuration — twin 22" x 18" kick drums — was essential to Raatikainen's approach on this album. Children of Bodom's arrangements call for sustained double-kick velocity across complete songs, often deployed simultaneously with syncopated cymbal accents and melodic tom fills that track the guitar and keyboard lines above them. The 22" diameter delivered the low-frequency mass that gives kick drums presence in melodic death metal production, while the 18" depth added punch that cut through the dense mix without becoming muddy.
 
 The compact tom spread — two rack toms (10" and 12") and two floor toms (14" and 16") — gave Raatikainen the tonal range needed for Children of Bodom's characteristically melodic fill work without requiring a sprawling setup. Where pure death metal drummers often treat toms as pure timbre sources for fills, Raatikainen used them as melodic instruments, playing phrases that echoed or answered Alexi Laiho's guitar runs and Janne Wirman's keyboard lines. The Starclassic Maple's even sustain and consistent shell response across all sizes made this melody-following approach cleaner and more audible in the mix.
 
@@ -45,7 +45,7 @@ Raatikainen's snare on *Hate Crew Deathroll* was a Tama Starclassic maple model,
 
 Maple shell construction gave the snare a warmer, slightly more complex character than steel or brass alternatives. This was a deliberate tonal choice for the album's sound — the snare needed to cut through dense arrangements without dominating them. Children of Bodom's music placed heavy compositional weight on the interplay between guitar, keyboard, and drums; a hyper-aggressive metal snare would have disrupted that balance.
 
-Mikko Karmila's mixing approach at Finnvox captured the snare with close miking and careful EQ, preserving the maple warmth in the body frequencies while enhancing the attack transient. The result is a snare sound that is aggressive and present on *Hate Crew Deathroll* without overwhelming the melodic content — a sound that rewards close listening through headphones as much as it hits hard through club speakers.
+The result is a snare sound that is aggressive and present on *Hate Crew Deathroll* without overwhelming the melodic content — a sound that rewards close listening through headphones as much as it hits hard through club speakers.
 
 ### Zildjian A Series: Brightness and Cut, Unchanged Since Hatebreeder
 
@@ -74,7 +74,7 @@ For Jaska Raatikainen's complete career gear evolution — from the Tama era thr
 ## Key Facts
 
 - Debuted at #1 on Finnish charts — Children of Bodom's commercial and critical peak
-- Recorded at Finnvox Studios, Helsinki — mixed by Mikko Karmila and Anssi Kippo
+- Produced and recorded by Anssi Kippo at Astia-Studios — mixed by Mikko Karmila
 - Tama Starclassic Maple kit — distinct from Raatikainen's later Pearl endorsement era
 - Zildjian A Series cymbals (unchanged since Hatebreeder) and Tama Iron Cobra double pedals throughout the sessions
 - Tracks like "Needled 24/7" and "Sixpounder" set new benchmarks for melodic death metal drumming
@@ -83,7 +83,7 @@ For Jaska Raatikainen's complete career gear evolution — from the Tama era thr
 - Double 22" x 18" bass drums for sustained double-kick at melodic death metal tempos
 - Compact tom spread (10", 12", 14", 16") for fast melodic fill work
 - Distinct from Raatikainen's later Pearl Masters era — different tonal character
-- Finnvox Studios recording environment captured Starclassic attack with clarity
+- Recorded at Astia-Studios with producer Anssi Kippo; mixed by Mikko Karmila
 - Estimated kit value: $2,000–4,500 (Tama Starclassic Maple shell pack, 2003)
 - Estimated snare value: $350–550 (Tama Starclassic maple snare, 2003)
 
@@ -91,7 +91,7 @@ For Jaska Raatikainen's complete career gear evolution — from the Tama era thr
 
 **Q: What drums did Jaska Raatikainen use on Hate Crew Deathroll?**
 
-A: On *Hate Crew Deathroll* (2003), Jaska Raatikainen played a Tama Starclassic Maple kit with a double bass drum configuration. The setup centered on twin 22" x 18" bass drums for sustained double-kick work, with rack toms (10" and 12") and floor toms (14" and 16") for the melodic fill work that characterizes Children of Bodom's arrangements. This was part of Raatikainen's Tama era — distinct from his later Pearl Masters endorsement period. The Starclassic Maple's six-ply shell construction delivered the attack and sustain needed for Finnvox Studios' recording environment. For Raatikainen's complete gear history across Children of Bodom's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen).
+A: On *Hate Crew Deathroll* (2003), Jaska Raatikainen played a Tama Starclassic Maple kit with a double bass drum configuration. The setup centered on twin 22" x 18" bass drums for sustained double-kick work, with rack toms (10" and 12") and floor toms (14" and 16") for the melodic fill work that characterizes Children of Bodom's arrangements. This was part of Raatikainen's Tama era — distinct from his later Pearl Masters endorsement period. The Starclassic Maple's six-ply shell construction delivered the attack and sustain needed for the album's dense arrangements. For Raatikainen's complete gear history across Children of Bodom's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen).
 
 **Q: What pedals did Jaska Raatikainen use on Hate Crew Deathroll?**
 
@@ -121,4 +121,4 @@ A: On *Hate Crew Deathroll* (2003), Jaska Raatikainen used Zildjian A Series cym
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

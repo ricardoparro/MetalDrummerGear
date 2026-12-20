@@ -288,7 +288,7 @@ export const articles = {
     "studio": "Helsinki, Finland",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Something Wild Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 1997 Debut",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Something Wild (1997). Complete breakdown of the pre-endorsement Pearl configuration, Zildjian A Series cymbals, and double pedal setup behind CoB's debut.",
@@ -486,7 +486,7 @@ export const articles = {
       },
       {
         "question": "How does Something Wild compare to Hatebreeder in terms of drum sound?",
-        "answer": "*Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance, recorded at Astia Studio with producer Anssi Kippo, who established the sonic blueprint for CoB's next decade of recordings. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison."
+        "answer": "*Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance, recorded at Astia Studio with producer Anssi Kippo. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison."
       },
       {
         "question": "What cymbals did Jaska Raatikainen use on Something Wild?",
@@ -583,7 +583,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-27",
-          "dateModified": "2026-06-27"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -667,7 +667,7 @@ export const articles = {
               "name": "How does Something Wild compare to Hatebreeder in terms of drum sound?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Something Wild (1997) is rawer and more direct than Hatebreeder (1999) — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series providing natural brightness without post-production polish. Hatebreeder has more refined production recorded at Astia Studio with producer Anssi Kippo, who established the sonic blueprint for CoB's next decade. Both records use the same fundamental drumming vocabulary, but Something Wild's pre-endorsement immediacy gives it a character that no subsequent CoB album replicates."
+                "text": "Something Wild (1997) is rawer and more direct than Hatebreeder (1999) — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series providing natural brightness without post-production polish. Hatebreeder has more refined production recorded at Astia Studio with producer Anssi Kippo. Both records use the same fundamental drumming vocabulary, but Something Wild's pre-endorsement immediacy gives it a character that no subsequent CoB album replicates."
               }
             },
             {
@@ -1129,11 +1129,11 @@ export const articles = {
     "year": 2003,
     "genre": "Melodic Death Metal",
     "label": "Nuclear Blast",
-    "studio": "Finnvox Studios, Helsinki, Finland",
-    "producer": "Mikko Karmila / Anssi Kippo",
+    "studio": "Astia-Studios",
+    "producer": "Anssi Kippo",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Hate Crew Deathroll Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2003 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hate Crew Deathroll (2003). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Iron Cobra double pedals behind CoB's commercial and critical peak.",
@@ -1150,10 +1150,10 @@ export const articles = {
     "ogImage": "/images/albums/hate-crew-deathroll-drums.webp",
     "intro": {
       "title": "Finland's Finest: The Drum Kit Behind Hate Crew Deathroll",
-      "content": "Released on January 13, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.\n\nAt the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. Recorded at Finnvox Studios in Helsinki under mixing engineers Mikko Karmila and Anssi Kippo — the production team behind some of the most important Finnish metal records of the era — the album captured Raatikainen's drumming with a clarity and precision that earlier releases had approached but never fully achieved.\n\nFor *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Jaska Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.\n\nThis article breaks down every component of Jaska Raatikainen's drum setup on *Hate Crew Deathroll*: the Tama Starclassic Maple shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this album a landmark in melodic death metal drumming.",
+      "content": "Released on January 13, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.\n\nAt the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. The album was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.\n\nFor *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Janne Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.\n\nThis article breaks down every component of Jaska Raatikainen's drum setup on *Hate Crew Deathroll*: the Tama Starclassic Maple shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this album a landmark in melodic death metal drumming.",
       "keyPoints": [
         "Debuted at #1 on Finnish charts — Children of Bodom's commercial and critical peak",
-        "Recorded at Finnvox Studios, Helsinki — mixed by Mikko Karmila and Anssi Kippo",
+        "Produced and recorded by Anssi Kippo at Astia-Studios — mixed by Mikko Karmila",
         "Tama Starclassic Maple kit — distinct from Raatikainen's later Pearl endorsement era",
         "Zildjian A Series cymbals (unchanged since Hatebreeder) and Tama Iron Cobra double pedals throughout the sessions",
         "Tracks like \"Needled 24/7\" and \"Sixpounder\" set new benchmarks for melodic death metal drumming",
@@ -1179,13 +1179,13 @@ export const articles = {
         ],
         "shells": "Six-ply maple shells — Tama Starclassic professional series"
       },
-      "description": "For *Hate Crew Deathroll*, Jaska Raatikainen played a Tama Starclassic Maple kit — Tama's flagship professional series, built around six-ply maple shells that deliver the combination of attack, warmth, and sustain that melodic death metal demands. The Starclassic Maple was positioned at the top of Tama's production line, used by some of the most technically demanding drummers in heavy music, and its construction reflected that positioning.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — was essential to Raatikainen's approach on this album. Children of Bodom's arrangements call for sustained double-kick velocity across complete songs, often deployed simultaneously with syncopated cymbal accents and melodic tom fills that track the guitar and keyboard lines above them. The 22\" diameter delivered the low-frequency mass that gives kick drums presence in melodic death metal production, while the 18\" depth added punch that cut through Finnvox's dense mix without becoming muddy.\n\nThe compact tom spread — two rack toms (10\" and 12\") and two floor toms (14\" and 16\") — gave Raatikainen the tonal range needed for Children of Bodom's characteristically melodic fill work without requiring a sprawling setup. Where pure death metal drummers often treat toms as pure timbre sources for fills, Raatikainen used them as melodic instruments, playing phrases that echoed or answered Alexi Laiho's guitar runs and Janne Wirman's keyboard lines. The Starclassic Maple's even sustain and consistent shell response across all sizes made this melody-following approach cleaner and more audible in the mix.\n\nTama's craftsmanship in the Starclassic line meant that every shell performed identically — critical for a drummer who needed the same response from a 10\" rack tom and a 16\" floor tom in the same fill at 200 BPM.",
+      "description": "For *Hate Crew Deathroll*, Jaska Raatikainen played a Tama Starclassic Maple kit — Tama's flagship professional series, built around six-ply maple shells that deliver the combination of attack, warmth, and sustain that melodic death metal demands. The Starclassic Maple was positioned at the top of Tama's production line, used by some of the most technically demanding drummers in heavy music, and its construction reflected that positioning.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — was essential to Raatikainen's approach on this album. Children of Bodom's arrangements call for sustained double-kick velocity across complete songs, often deployed simultaneously with syncopated cymbal accents and melodic tom fills that track the guitar and keyboard lines above them. The 22\" diameter delivered the low-frequency mass that gives kick drums presence in melodic death metal production, while the 18\" depth added punch that cut through the dense mix without becoming muddy.\n\nThe compact tom spread — two rack toms (10\" and 12\") and two floor toms (14\" and 16\") — gave Raatikainen the tonal range needed for Children of Bodom's characteristically melodic fill work without requiring a sprawling setup. Where pure death metal drummers often treat toms as pure timbre sources for fills, Raatikainen used them as melodic instruments, playing phrases that echoed or answered Alexi Laiho's guitar runs and Janne Wirman's keyboard lines. The Starclassic Maple's even sustain and consistent shell response across all sizes made this melody-following approach cleaner and more audible in the mix.\n\nTama's craftsmanship in the Starclassic line meant that every shell performed identically — critical for a drummer who needed the same response from a 10\" rack tom and a 16\" floor tom in the same fill at 200 BPM.",
       "notes": [
         "Tama Starclassic Maple — flagship professional six-ply maple shells",
         "Double 22\" x 18\" bass drums for sustained double-kick at melodic death metal tempos",
         "Compact tom spread (10\", 12\", 14\", 16\") for fast melodic fill work",
         "Distinct from Raatikainen's later Pearl Masters era — different tonal character",
-        "Finnvox Studios recording environment captured Starclassic attack with clarity"
+        "Recorded at Astia-Studios with producer Anssi Kippo; mixed by Mikko Karmila"
       ],
       "estimatedValue": "$2,000–4,500 (Tama Starclassic Maple shell pack, 2003)"
     },
@@ -1195,7 +1195,7 @@ export const articles = {
       "model": "Tama Starclassic 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Starclassic-grade construction",
-      "description": "Raatikainen's snare on *Hate Crew Deathroll* was a Tama Starclassic maple model, matched to the kit's shell series. The 14\" x 5.5\" dimensions balanced the competing demands of melodic death metal production: enough crack and attack for blast beat sections and fast single-stroke work, with sufficient body and sustain to sound musical in the mix alongside Janne Wirman's keyboard layers.\n\nMaple shell construction gave the snare a warmer, slightly more complex character than steel or brass alternatives. This was a deliberate tonal choice for the album's sound — the snare needed to cut through dense arrangements without dominating them. Children of Bodom's music placed heavy compositional weight on the interplay between guitar, keyboard, and drums; a hyper-aggressive metal snare would have disrupted that balance.\n\nMikko Karmila's mixing approach at Finnvox captured the snare with close miking and careful EQ, preserving the maple warmth in the body frequencies while enhancing the attack transient. The result is a snare sound that is aggressive and present on *Hate Crew Deathroll* without overwhelming the melodic content — a sound that rewards close listening through headphones as much as it hits hard through club speakers.",
+      "description": "Raatikainen's snare on *Hate Crew Deathroll* was a Tama Starclassic maple model, matched to the kit's shell series. The 14\" x 5.5\" dimensions balanced the competing demands of melodic death metal production: enough crack and attack for blast beat sections and fast single-stroke work, with sufficient body and sustain to sound musical in the mix alongside Janne Wirman's keyboard layers.\n\nMaple shell construction gave the snare a warmer, slightly more complex character than steel or brass alternatives. This was a deliberate tonal choice for the album's sound — the snare needed to cut through dense arrangements without dominating them. Children of Bodom's music placed heavy compositional weight on the interplay between guitar, keyboard, and drums; a hyper-aggressive metal snare would have disrupted that balance.\n\nThe result is a snare sound that is aggressive and present on *Hate Crew Deathroll* without overwhelming the melodic content — a sound that rewards close listening through headphones as much as it hits hard through club speakers.",
       "tuningSetting": "Medium to medium-bright — attack clarity for melodic death metal without sacrificing body",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$350–550 (Tama Starclassic maple snare, 2003)"
@@ -1276,14 +1276,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Finnvox: Capturing Melodic Death Metal's Commercial Peak",
-      "content": "By 2003, Finnvox Studios in Helsinki had become the definitive home for Finnish heavy metal production. Mixing engineers Mikko Karmila and Anssi Kippo had built their reputation on albums including Nightwish's *Wishmaster* and HIM's early work, and their approach suited Children of Bodom's dense, keyboard-saturated arrangements perfectly.\n\n**Drum Isolation and Shell Capture:**\nRaatikainen's Tama Starclassic Maple kit was recorded with close miking on each shell — Sennheiser MD421s on toms and a Shure SM57 / AKG combination on snare — to capture the attack and definition that Starclassic shells produce naturally. Room mics provided controlled ambience without washing out the precision of the double-kick work.\n\n**Kick Drum Treatment:**\nThe double bass configuration presented a mix challenge: two 22\" kick drums producing sustained low-frequency information across fast patterns risked muddying the mix. Karmila addressed this by focusing kick EQ on the upper attack transient (around 100–200 Hz punch) rather than sub-bass frequencies, allowing the kick to be heard as rhythmic information rather than sonic weight in the final mix. The result is a kick drum sound on *Hate Crew Deathroll* that remains intelligible even during \"Needled 24/7\"'s most relentless double-bass passages.\n\n**Cymbal Balance in a Keyboard-Dense Mix:**\nJanne Wirman's keyboards occupied substantial frequency space on every track. The Zildjian A Series' natural brightness and cut through the upper midrange allowed the cymbal tracks to sit in the mix without competing directly with keyboard harmonics, a tonal advantage of the A Series' lathing profile over softer bronze alternatives.\n\n**Performance Approach:**\nLike most Children of Bodom recordings, the *Hate Crew Deathroll* sessions prioritized complete takes over composite tracking. Raatikainen's ability to maintain consistent feel and accuracy across full-song performances — often at extreme tempos — was a defining characteristic of his studio contribution to the album.",
-      "keyTechniques": [
-        "Close miking of Tama Starclassic shells for attack definition in dense mix",
-        "Kick EQ focused on upper attack (100–200 Hz) to maintain intelligibility in double-bass passages",
-        "Zildjian A Series cymbals' natural cut reduced post-processing needed to balance against keyboards",
-        "Full-song performance takes preserved feel and momentum across complete tracks"
-      ]
+      "title": "Production credits",
+      "content": "*Hate Crew Deathroll* was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila."
     },
     "trackAnalysis": [
       {
@@ -1338,7 +1332,7 @@ export const articles = {
     "faq": [
       {
         "question": "What drums did Jaska Raatikainen use on Hate Crew Deathroll?",
-        "answer": "On *Hate Crew Deathroll* (2003), Jaska Raatikainen played a Tama Starclassic Maple kit with a double bass drum configuration. The setup centered on twin 22\" x 18\" bass drums for sustained double-kick work, with rack toms (10\" and 12\") and floor toms (14\" and 16\") for the melodic fill work that characterizes Children of Bodom's arrangements. This was part of Raatikainen's Tama era — distinct from his later Pearl Masters endorsement period. The Starclassic Maple's six-ply shell construction delivered the attack and sustain needed for Finnvox Studios' recording environment. For Raatikainen's complete gear history across Children of Bodom's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen)."
+        "answer": "On *Hate Crew Deathroll* (2003), Jaska Raatikainen played a Tama Starclassic Maple kit with a double bass drum configuration. The setup centered on twin 22\" x 18\" bass drums for sustained double-kick work, with rack toms (10\" and 12\") and floor toms (14\" and 16\") for the melodic fill work that characterizes Children of Bodom's arrangements. This was part of Raatikainen's Tama era — distinct from his later Pearl Masters endorsement period. The Starclassic Maple's six-ply shell construction delivered the attack and sustain needed for the album's dense arrangements. For Raatikainen's complete gear history across Children of Bodom's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen)."
       },
       {
         "question": "What pedals did Jaska Raatikainen use on Hate Crew Deathroll?",
@@ -1454,7 +1448,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -1525,7 +1519,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Hate Crew Deathroll?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Hate Crew Deathroll (2003), Jaska Raatikainen used a Tama Starclassic Maple kit with twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"). This was his Tama era, distinct from his later Pearl Masters endorsement period."
+                "text": "On Hate Crew Deathroll (2003), Jaska Raatikainen played a Tama Starclassic Maple kit with a double bass drum configuration. The setup centered on twin 22\" x 18\" bass drums for sustained double-kick work, with rack toms (10\" and 12\") and floor toms (14\" and 16\") for the melodic fill work that characterizes Children of Bodom's arrangements. This was part of Raatikainen's Tama era — distinct from his later Pearl Masters endorsement period. The Starclassic Maple's six-ply shell construction delivered the attack and sustain needed for the album's dense arrangements. For Raatikainen's complete gear history across Children of Bodom's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -1533,7 +1527,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Hate Crew Deathroll?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Tama Iron Cobra double pedal on Hate Crew Deathroll (2003). The chain-drive mechanism delivered the consistent response required for sustained double-kick patterns at 200+ BPM tempos across the album's most intense tracks."
+                "text": "Jaska Raatikainen used the Tama Iron Cobra double pedal on Hate Crew Deathroll (2003). The Iron Cobra's chain-drive mechanism was essential to the sustained double-kick patterns that define the album's most intense tracks — particularly \"Needled 24/7\" and \"Sixpounder,\" where consistent mechanical response at 200+ BPM tempos was non-negotiable. The Iron Cobra's cam geometry balanced stroke speed with beater impact weight, allowing Raatikainen to produce individually audible kick strokes even in the fastest passages rather than a continuous blur. The Tama Iron Cobra remains one of the most respected chain-drive double pedals in metal drumming for exactly the qualities that made it right for this album. See Tama drums and hardware for more on the Iron Cobra's specifications."
               }
             },
             {
@@ -1541,7 +1535,7 @@ export const articles = {
               "name": "What is the drumming style on Hate Crew Deathroll?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen's drumming on Hate Crew Deathroll combines sustained double-bass velocity at extreme tempos with melodically aware fill work that tracks the neoclassical guitar and keyboard lines. It represents the definitive melodic death metal drumming approach: technical athleticism in service of compositional intelligence, not aggression alone."
+                "text": "Jaska Raatikainen's drumming on Hate Crew Deathroll (2003) represents the definitive expression of melodic death metal drumming technique: sustained double-bass velocity at extreme tempos combined with melodically aware fill work that tracks the neoclassical guitar and keyboard lines above it. Unlike pure death metal drumming — which prioritizes aggression and velocity above all — Raatikainen's approach on this album requires musical sensitivity alongside technical athleticism. His tom fills on tracks like \"Sixpounder\" follow Alexi Laiho's guitar runs and Janne Wirman's keyboard phrases, functioning as compositional countermelody rather than purely rhythmic punctuation. Blast beat sections are deployed structurally — as intensity peaks within songs — rather than as a constant texture. Ghost notes on the snare in verses demonstrate dynamic range at the other extreme. The result is drumming that rewards close listening as much as it demands physical respect. For the broader context of this approach, see the Children of Bodom band page and the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -1549,7 +1543,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Hate Crew Deathroll?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A 14\" hi-hats, A Series crashes (16\" and 18\"), a 20\" A ride, and an 18\" A China cymbal on Hate Crew Deathroll (2003) — the same setup he had used since Hatebreeder (1999)."
+                "text": "On Hate Crew Deathroll (2003), Jaska Raatikainen used Zildjian A Series cymbals throughout — the same setup he had used since Hatebreeder (1999) — specifically 14\" A hi-hats paired with A Series crashes (16\" and 18\"), a 20\" A ride, and an 18\" A China cymbal. The Zildjian A's B20 bronze alloy and traditional lathing produce a bright, cutting sound that allowed the cymbals to cut through Hate Crew Deathroll's keyboard-dense arrangements naturally without aggressive post-processing. Raatikainen would switch to Zildjian A Custom / K Custom in 2005 for Are You Dead Yet?. See the Are You Dead Yet? drum setup article for that transition."
               }
             }
           ]
@@ -1571,11 +1565,11 @@ export const articles = {
     "year": 2000,
     "genre": "Melodic Death Metal",
     "label": "Spinefarm Records",
-    "studio": "Astia Studio, Imatra, Finland",
-    "producer": "Anssi Kippo",
+    "studio": "The Abyss, Pärlby, Sweden",
+    "producer": "Peter Tägtgren, Children of Bodom",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Follow the Reaper Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2000 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Follow the Reaper (2000). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Tama Iron Cobra double pedal behind CoB's most technically demanding album.",
@@ -1592,14 +1586,14 @@ export const articles = {
     "ogImage": "/images/albums/follow-the-reaper-drums.webp",
     "intro": {
       "title": "The Technical Peak: The Drum Kit Behind Follow the Reaper",
-      "content": "Released on September 25, 2000, *Follow the Reaper* is Children of Bodom's third full-length album and the record widely regarded as the pinnacle of Jaska Raatikainen's technical drumming within the band's catalog. Recorded at Astia Studio in Imatra, Finland — the same studio and production team responsible for *Hatebreeder* — it arrived just a year after CoB's second album and documented a dramatic leap in both compositional sophistication and technical execution.\n\nAt the center of *Follow the Reaper*'s relentless precision was Raatikainen at 21, already operating at a level of technical mastery that would define the Children of Bodom sound for years to come. His newly adopted Tama Starclassic Maple kit, paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and the Tama Iron Cobra double pedals, marked the beginning of the gear era that would reach its commercial peak on *Hate Crew Deathroll* (2003). Tracks like \"Kissing the Shadows,\" \"Follow the Reaper,\" and \"Bodom After Midnight\" deploy double-bass patterns, blast beats, and neoclassical tom fills at extremes that remain benchmarks for the genre.\n\n*Follow the Reaper* represents the critical bridge in the Jaska Raatikainen gear arc: it is where the early Tama configuration of *Hatebreeder* gave way to the Starclassic era, and where the Pearl Eliminator double pedal was superseded by the Tama Iron Cobra — his Zildjian A Series cymbals carried over unchanged. This article breaks down every component of Raatikainen's setup on *Follow the Reaper* — the Starclassic shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this CoB's most technically demanding record.",
+      "content": "Released on September 25, 2000, *Follow the Reaper* is Children of Bodom's third full-length album and the record widely regarded as the pinnacle of Jaska Raatikainen's technical drumming within the band's catalog. Recorded at The Abyss in Pärlby, Sweden, and produced by Peter Tägtgren with the band, it arrived just a year after CoB's second album and documented a dramatic leap in both compositional sophistication and technical execution.\n\nAt the center of *Follow the Reaper*'s relentless precision was Raatikainen at 21, already operating at a level of technical mastery that would define the Children of Bodom sound for years to come. His newly adopted Tama Starclassic Maple kit, paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and the Tama Iron Cobra double pedals, marked the beginning of the gear era that would reach its commercial peak on *Hate Crew Deathroll* (2003). Tracks like \"Kissing the Shadows,\" \"Follow the Reaper,\" and \"Bodom After Midnight\" deploy double-bass patterns, blast beats, and neoclassical tom fills at extremes that remain benchmarks for the genre.\n\n*Follow the Reaper* represents the critical bridge in the Jaska Raatikainen gear arc: it is where the early Tama configuration of *Hatebreeder* gave way to the Starclassic era, and where the Pearl Eliminator double pedal was superseded by the Tama Iron Cobra — his Zildjian A Series cymbals carried over unchanged. This article breaks down every component of Raatikainen's setup on *Follow the Reaper* — the Starclassic shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this CoB's most technically demanding record.",
       "keyPoints": [
         "Released September 25, 2000 — Children of Bodom's third full-length, one year after Hatebreeder",
         "Jaska Raatikainen, age 21 — first album on the Tama Starclassic Maple, marking the Starclassic era debut",
         "Zildjian A Series cymbals — unchanged from Hatebreeder",
         "Tama Iron Cobra double pedal — replaces the Pearl Eliminator of the Hatebreeder sessions",
         "\"Kissing the Shadows\" and \"Bodom After Midnight\" are the definitive CoB technical drumming showcases",
-        "Recorded at Astia Studio, Imatra with Anssi Kippo — same team as Hatebreeder, elevated production"
+        "Recorded at The Abyss, Pärlby, Sweden — produced by Peter Tägtgren and Children of Bodom"
       ]
     },
     "drumKit": {
@@ -1621,7 +1615,7 @@ export const articles = {
         ],
         "shells": "Six-ply maple shells — Tama Starclassic professional series"
       },
-      "description": "For *Follow the Reaper*, Jaska Raatikainen made the transition to the Tama Starclassic Maple — Tama's flagship professional series and a significant upgrade over the early Tama configuration of *Hatebreeder*. The Starclassic Maple's six-ply shell construction delivered a combination of attack definition, tonal body, and shell-to-shell consistency that the more demanding arrangements on *Follow the Reaper* required.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained central to Raatikainen's approach, now supported by the Iron Cobra's superior mechanical consistency over the Pearl Eliminator. Children of Bodom's arrangements on *Follow the Reaper* pushed double-kick velocity and endurance further than on any previous record: tracks like \"Kissing the Shadows\" and \"Follow the Reaper\" demand sustained blast and double-bass work across extended passages where any mechanical variance in the pedal response would compromise the precision of the patterns.\n\nThe compact tom spread — 10\" and 12\" rack toms paired with 14\" and 16\" floor toms — continued from the Hatebreeder configuration, giving Raatikainen the tonal range for Children of Bodom's characteristically melodic fill language. The Starclassic Maple's improved shell-to-shell consistency over the early Tama allowed the melody-following tom phrases to register more clearly in Anssi Kippo's mix, supporting the neoclassical keyboard and guitar countermelodies above with greater precision.",
+      "description": "For *Follow the Reaper*, Jaska Raatikainen made the transition to the Tama Starclassic Maple — Tama's flagship professional series and a significant upgrade over the early Tama configuration of *Hatebreeder*. The Starclassic Maple's six-ply shell construction delivered a combination of attack definition, tonal body, and shell-to-shell consistency that the more demanding arrangements on *Follow the Reaper* required.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained central to Raatikainen's approach, now supported by the Iron Cobra's superior mechanical consistency over the Pearl Eliminator. Children of Bodom's arrangements on *Follow the Reaper* pushed double-kick velocity and endurance further than on any previous record: tracks like \"Kissing the Shadows\" and \"Follow the Reaper\" demand sustained blast and double-bass work across extended passages where any mechanical variance in the pedal response would compromise the precision of the patterns.\n\nThe compact tom spread — 10\" and 12\" rack toms paired with 14\" and 16\" floor toms — continued from the Hatebreeder configuration, giving Raatikainen the tonal range for Children of Bodom's characteristically melodic fill language. The Starclassic Maple's improved shell-to-shell consistency over the early Tama allowed the melody-following tom phrases to register more clearly, supporting the neoclassical keyboard and guitar countermelodies above with greater precision.",
       "notes": [
         "Tama Starclassic Maple — flagship professional six-ply maple shells, debut for Raatikainen",
         "Double 22\" x 18\" bass drums for the most demanding double-kick album in early CoB catalog",
@@ -1637,7 +1631,7 @@ export const articles = {
       "model": "Tama Starclassic 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Starclassic-grade construction",
-      "description": "Raatikainen's snare on *Follow the Reaper* was a Tama Starclassic maple model, matched to the kit's shell series and suited to the extraordinary technical demands of the album's arrangements. The 14\" x 5.5\" dimensions delivered the crack and attack essential for blast beat sections and the rapid single-stroke work that defines tracks like \"Kissing the Shadows,\" with enough body and warmth to remain musical alongside Janne Wirman's dense keyboard layers.\n\nThe Starclassic maple snare's construction gave it a warmer, more complex character than steel or brass alternatives — a deliberate choice for an album where the drums needed to serve neoclassical compositions rather than compete with them. Children of Bodom's arrangements placed heavy musical value on the interplay between guitar, keyboard, and drums, and a hyper-aggressive metal snare would have disrupted that balance in Anssi Kippo's mix.\n\nThe result is a snare sound on *Follow the Reaper* that is aggressive, precise, and present without overwhelming the melodic content — the correct tool for arguably CoB's most technically demanding studio performance.",
+      "description": "Raatikainen's snare on *Follow the Reaper* was a Tama Starclassic maple model, matched to the kit's shell series and suited to the extraordinary technical demands of the album's arrangements. The 14\" x 5.5\" dimensions delivered the crack and attack essential for blast beat sections and the rapid single-stroke work that defines tracks like \"Kissing the Shadows,\" with enough body and warmth to remain musical alongside Janne Wirman's dense keyboard layers.\n\nThe Starclassic maple snare's construction gave it a warmer, more complex character than steel or brass alternatives — a deliberate choice for an album where the drums needed to serve neoclassical compositions rather than compete with them. Children of Bodom's arrangements placed heavy musical value on the interplay between guitar, keyboard, and drums, and a hyper-aggressive metal snare would have disrupted that balance.\n\nThe result is a snare sound on *Follow the Reaper* that is aggressive, precise, and present without overwhelming the melodic content — the correct tool for arguably CoB's most technically demanding studio performance.",
       "tuningSetting": "Medium to medium-bright — attack clarity for technical death metal without sacrificing body",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$350–550 (Tama Starclassic maple snare, 2000)"
@@ -1678,7 +1672,7 @@ export const articles = {
           "notes": "Aggressive upward-cutting accent for the most intense riff transitions"
         }
       ],
-      "description": "Jaska Raatikainen's cymbal setup on *Follow the Reaper* carried forward the Zildjian A Series he had used since *Hatebreeder* (1999) — the only element of his rig that didn't change alongside the new Starclassic kit and Iron Cobra pedals, and a setup that would continue through *Hate Crew Deathroll* (2003).\n\nThe Zildjian A Series' B20 bronze alloy and traditional lathing produce a bright, cutting sound with enough warmth in the sustain to avoid harshness at high velocities — qualities essential for *Follow the Reaper*'s keyboard-dense arrangements, where Janne Wirman's layers occupied substantial harmonic space across every track. The A Series' natural cut through the mix, without requiring aggressive post-processing, was a significant advantage in Astia Studio's recording environment.\n\nThe Zildjian A 14\" hi-hats gave Raatikainen the articulation precision required at the tempos on *Follow the Reaper*. \"Kissing the Shadows\" and \"Bodom After Midnight\" demand that every sixteenth note at the hi-hat registers as a distinct event; the A Series' responsive character delivered that precision across the full surface.\n\nThe two A Series crashes (16\" and 18\") provided tonal variety for accent work: the 16\" for explosive short-decay accents in tight melodic passages, the 18\" for section boundaries and builds. The 20\" ride served both time-keeping and bell accent functions. The 18\" China added the trashy upward-cutting attack deployed at structural riff transitions — always deliberate, never continuous.",
+      "description": "Jaska Raatikainen's cymbal setup on *Follow the Reaper* carried forward the Zildjian A Series he had used since *Hatebreeder* (1999) — the only element of his rig that didn't change alongside the new Starclassic kit and Iron Cobra pedals, and a setup that would continue through *Hate Crew Deathroll* (2003).\n\nThe Zildjian A Series' B20 bronze alloy and traditional lathing produce a bright, cutting sound with enough warmth in the sustain to avoid harshness at high velocities — qualities essential for *Follow the Reaper*'s keyboard-dense arrangements, where Janne Wirman's layers occupied substantial harmonic space across every track. The A Series' natural cut through the mix was a significant advantage in arrangements this dense.\n\nThe Zildjian A 14\" hi-hats gave Raatikainen the articulation precision required at the tempos on *Follow the Reaper*. \"Kissing the Shadows\" and \"Bodom After Midnight\" demand that every sixteenth note at the hi-hat registers as a distinct event; the A Series' responsive character delivered that precision across the full surface.\n\nThe two A Series crashes (16\" and 18\") provided tonal variety for accent work: the 16\" for explosive short-decay accents in tight melodic passages, the 18\" for section boundaries and builds. The 20\" ride served both time-keeping and bell accent functions. The 18\" China added the trashy upward-cutting attack deployed at structural riff transitions — always deliberate, never continuous.",
       "estimatedValue": "$900–1,400 (full Zildjian A Series setup, 2000)"
     },
     "hardware": {
@@ -1718,14 +1712,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Astia Studio: Elevated Production for the Technical Peak",
-      "content": "Astia Studio in Imatra, Finland — Anssi Kippo's production base — returned as the recording environment for *Follow the Reaper*, building on the template established during *Hatebreeder* sessions a year earlier. Kippo's deepening experience with Children of Bodom's dense, keyboard-heavy arrangements and the band's increased technical demands produced a significantly more refined result than the debut sessions.\n\n**Drum Isolation and Shell Capture:**\nRaatikainen's Tama Starclassic Maple kit was recorded with close miking on each shell, capturing the attack and definition that the six-ply maple construction produced naturally. The improved shell consistency of the Starclassic over the early Tama configuration allowed Kippo to use a more standardized miking approach across the kit, trusting the shells to deliver consistent results rather than compensating for tonal variation shell to shell.\n\n**Kick Drum Treatment:**\nThe increased double-kick demands of *Follow the Reaper* required Kippo to refine his kick EQ approach beyond the *Hatebreeder* template. The focus on the upper attack transient — preserving rhythmic clarity at the expense of sub-bass weight — became more critical on an album where tracks like \"Kissing the Shadows\" deployed sustained double-bass patterns at maximum velocity across extended passages.\n\n**Cymbal Balance with Zildjian A Series:**\nRaatikainen's Zildjian A Series cymbals carried over unchanged from *Hatebreeder*, giving Kippo a known tonal quantity to balance against Wirman's keyboards even as the rest of the kit changed. The A Series' natural brightness and cut continued to sit well against the dense keyboard arrangements without requiring aggressive post-processing.",
-      "keyTechniques": [
-        "Close miking of Tama Starclassic Maple shells for improved attack consistency over Hatebreeder sessions",
-        "Kick EQ focused on upper attack transient for rhythmic clarity during sustained double-bass passages",
-        "Zildjian A Series' natural cut reduced post-processing needed to balance cymbals against keyboard-dense mix",
-        "Full-song performance takes preserved the momentum and feel essential to CoB's technical performance style"
-      ]
+      "title": "Production credits",
+      "content": "*Follow the Reaper* was produced by Peter Tägtgren and Children of Bodom and recorded at The Abyss in Pärlby, Sweden."
     },
     "trackAnalysis": [
       {
@@ -1797,7 +1785,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Hatebreeder to Hate Crew Deathroll: The Starclassic Transition",
-      "content": "*Follow the Reaper* (2000) is the pivot point in Jaska Raatikainen's gear history — the album where the early Tama configuration of *Hatebreeder* gave way to the Starclassic era, and where the Pearl Eliminator was replaced by the Iron Cobra that would carry through *Hate Crew Deathroll*. His cymbals, however, stayed Zildjian A Series across all three albums.\n\n**The Hatebreeder Era (1999):**\nEarly Tama maple configuration, Zildjian A Series cymbals, Pearl Eliminator double pedal. The raw, direct drum sound of CoB's debut era — energetic and present, but built on less refined shell construction and earlier pedal technology.\n\n**The Follow the Reaper Transition (2000):**\nTama Starclassic Maple shells, Zildjian A Series cymbals (unchanged), Tama Iron Cobra double pedal. The Starclassic's six-ply construction delivered improved shell-to-shell consistency, and the Iron Cobra's superior cam geometry gave Raatikainen the mechanical platform for *Follow the Reaper*'s extraordinary technical demands.\n\n**The Hate Crew Deathroll Era (2003):**\nThe same Tama Starclassic Maple / Zildjian A Series / Iron Cobra setup, captured by Mikko Karmila and Anssi Kippo at Finnvox Studios with a more polished, commercially refined production. The gear was identical; the studio environment and production approach produced the more refined drum sound associated with CoB's commercial peak.",
+      "content": "*Follow the Reaper* (2000) is the pivot point in Jaska Raatikainen's gear history — the album where the early Tama configuration of *Hatebreeder* gave way to the Starclassic era, and where the Pearl Eliminator was replaced by the Iron Cobra that would carry through *Hate Crew Deathroll*. His cymbals, however, stayed Zildjian A Series across all three albums.\n\n**The Hatebreeder Era (1999):**\nEarly Tama maple configuration, Zildjian A Series cymbals, Pearl Eliminator double pedal. The raw, direct drum sound of CoB's debut era — energetic and present, but built on less refined shell construction and earlier pedal technology.\n\n**The Follow the Reaper Transition (2000):**\nTama Starclassic Maple shells, Zildjian A Series cymbals (unchanged), Tama Iron Cobra double pedal. The Starclassic's six-ply construction delivered improved shell-to-shell consistency, and the Iron Cobra's superior cam geometry gave Raatikainen the mechanical platform for *Follow the Reaper*'s extraordinary technical demands.\n\n**The Hate Crew Deathroll Era (2003):**\nThe same Tama Starclassic Maple / Zildjian A Series / Iron Cobra setup, on an album produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila. The gear was identical to *Follow the Reaper*.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -1885,7 +1873,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -1956,7 +1944,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Follow the Reaper?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Follow the Reaper (2000), Jaska Raatikainen used a Tama Starclassic Maple kit — his first Starclassic album, transitioning from the early Tama configuration of Hatebreeder (1999). The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\") in the Starclassic's six-ply maple construction."
+                "text": "On Follow the Reaper (2000), Jaska Raatikainen played a Tama Starclassic Maple kit — marking his transition from the early Tama configuration of Hatebreeder (1999) to the Starclassic series. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"), all in the Starclassic's six-ply maple construction. This was the beginning of the Tama Starclassic era that would continue through Hate Crew Deathroll (2003). For Raatikainen's complete gear history across CoB's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -1964,7 +1952,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Follow the Reaper?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Tama Iron Cobra double pedal on Follow the Reaper (2000) — an upgrade from the Pearl Eliminator of the Hatebreeder sessions. The Iron Cobra's superior chain-drive mechanism delivered the mechanical consistency required for the album's extreme double-kick demands, particularly on \"Kissing the Shadows.\""
+                "text": "Jaska Raatikainen used the Tama Iron Cobra double pedal on Follow the Reaper (2000) — a significant upgrade from the Pearl Eliminator of the Hatebreeder sessions. The Iron Cobra's chain-drive mechanism and cam geometry delivered superior mechanical consistency at the extreme tempos that Follow the Reaper demanded, particularly across the sustained double-kick passages in tracks like \"Kissing the Shadows.\" The Iron Cobra would remain Raatikainen's pedal of choice through the Hate Crew Deathroll (2003) sessions. See the Jaska Raatikainen full kit guide for his pedal evolution across CoB's career."
               }
             },
             {
@@ -1972,7 +1960,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Follow the Reaper?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A 14\" hi-hats, A Series crashes (16\" and 18\"), a 20\" A ride, and an 18\" A China on Follow the Reaper (2000) — the same Zildjian A Series setup from Hatebreeder, which continued through Hate Crew Deathroll (2003) before he switched to A Custom / K Custom in 2005."
+                "text": "On Follow the Reaper (2000), Jaska Raatikainen used Zildjian A Series cymbals — specifically 14\" A hi-hats paired with A Series crashes (16\" and 18\"), a 20\" A ride, and an 18\" A China. This was the same Zildjian A Series setup he had used since Hatebreeder (1999), and it continued unchanged through Hate Crew Deathroll (2003) before he switched to Zildjian A Custom / K Custom in 2005. For context, see the Hate Crew Deathroll drum setup article."
               }
             },
             {
@@ -1980,7 +1968,7 @@ export const articles = {
               "name": "Is Follow the Reaper Jaska Raatikainen's most technical album?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Follow the Reaper (2000) is widely regarded as Jaska Raatikainen's most technically demanding Children of Bodom studio performance, particularly \"Kissing the Shadows\" which demands sustained double-bass patterns at tempos exceeding 210 BPM across extended passages. The album documented a dramatic leap in technical ambition from Hatebreeder and set up the commercially refined approach of Hate Crew Deathroll (2003)."
+                "text": "Follow the Reaper (2000) is widely regarded as Jaska Raatikainen's most technically demanding Children of Bodom studio performance. \"Kissing the Shadows\" in particular demands sustained blast and double-bass patterns at tempos exceeding 210 BPM across extended song sections — a physical and technical feat that remains one of melodic death metal's most demanding recorded drum performances. The album arrived just one year after Hatebreeder and documented a dramatic increase in technical ambition, setting up the refined and commercially successful approach of Hate Crew Deathroll (2003). See the Hatebreeder drum setup and Hate Crew Deathroll drum setup for comparison."
               }
             }
           ]
@@ -2002,11 +1990,11 @@ export const articles = {
     "year": 2005,
     "genre": "Melodic Death Metal",
     "label": "Spinefarm Records",
-    "studio": "Astia Studio, Imatra, Finland",
-    "producer": "Anssi Kippo",
+    "studio": "Finnvox and Hästfittan Studios",
+    "producer": "Mikko Karmila",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Are You Dead Yet? Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2005 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's most commercially successful album.",
@@ -2023,14 +2011,14 @@ export const articles = {
     "ogImage": "/images/albums/are-you-dead-yet-drums.webp",
     "intro": {
       "title": "The Commercial Peak: The Drum Kit Behind Are You Dead Yet?",
-      "content": "Released on September 26, 2005, *Are You Dead Yet?* is Children of Bodom's fifth full-length album and their most commercially successful record — debuting at number 56 on the Finnish charts and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Recorded at Astia Studio in Imatra, Finland with Anssi Kippo, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.\n\nAt the center of this evolution was Jaska Raatikainen's gear transition — the move from the Tama Starclassic era of *Hate Crew Deathroll* (2003) to a Pearl Masters Premium Maple setup, paired with a switch from the Zildjian A Series he had used since *Hatebreeder* to Zildjian A Custom / K Custom cymbals and Pearl Eliminator double pedals. This was the beginning of the Pearl endorsement relationship that would define Raatikainen's setup for the remainder of Children of Bodom's career, and the combination produced a different tonal character: Pearl's more focused attack and Zildjian A Custom's multi-stage lathing bringing a brighter, more defined sound than the Tama/A Series combination.\n\n*Are You Dead Yet?* sits at the mid-point of the Jaska Raatikainen discovery arc: it fills the gear transition gap between the Tama Starclassic era (*Hate Crew Deathroll*, 2003) and the established Pearl Masters years (*Blooddrunk*, 2008). This article breaks down every component of Raatikainen's setup on *Are You Dead Yet?* — the Pearl Masters Premium Maple shells, the Zildjian A Custom cymbal selection, the Pearl Eliminator double pedal, and the adjusted stylistic approach behind CoB's most commercially successful record.",
+      "content": "Released on September 26, 2005, *Are You Dead Yet?* is Children of Bodom's fifth full-length album and their most commercially successful record — debuting at number 56 on the Finnish charts and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.\n\nAt the center of this evolution was Jaska Raatikainen's gear transition — the move from the Tama Starclassic era of *Hate Crew Deathroll* (2003) to a Pearl Masters Premium Maple setup, paired with a switch from the Zildjian A Series he had used since *Hatebreeder* to Zildjian A Custom / K Custom cymbals and Pearl Eliminator double pedals. This was the beginning of the Pearl endorsement relationship that would define Raatikainen's setup for the remainder of Children of Bodom's career, and the combination produced a different tonal character: Pearl's more focused attack and Zildjian A Custom's multi-stage lathing bringing a brighter, more defined sound than the Tama/A Series combination.\n\n*Are You Dead Yet?* sits at the mid-point of the Jaska Raatikainen discovery arc: it fills the gear transition gap between the Tama Starclassic era (*Hate Crew Deathroll*, 2003) and the established Pearl Masters years (*Blooddrunk*, 2008). This article breaks down every component of Raatikainen's setup on *Are You Dead Yet?* — the Pearl Masters Premium Maple shells, the Zildjian A Custom cymbal selection, the Pearl Eliminator double pedal, and the adjusted stylistic approach behind CoB's most commercially successful record.",
       "keyPoints": [
         "Released September 26, 2005 — Children of Bodom's fifth album and most commercially successful",
         "Debuted at #56 on Finnish charts — CoB's commercial peak at the time",
         "Jaska Raatikainen's debut on Pearl Masters Premium Maple — beginning of the Pearl endorsement era",
         "Zildjian A Custom / K Custom cymbals — switch from the Zildjian A Series used since Hatebreeder through Hate Crew Deathroll",
         "Pearl Eliminator double pedal — replaces the Tama Iron Cobra of the Tama era",
-        "Recorded at Astia Studio with Anssi Kippo — same team, evolving production approach"
+        "Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios"
       ]
     },
     "drumKit": {
@@ -2068,7 +2056,7 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Pearl Masters-grade construction",
-      "description": "Raatikainen's snare on *Are You Dead Yet?* was a Pearl Masters maple model — matched to the kit's shell series and consistent with the overall Pearl endorsement transition. The 14\" x 5.5\" dimensions maintained the dimensions of his Tama Starclassic snare while the Pearl construction brought a subtly different character: tighter maple construction producing a slightly more focused crack with less shell resonance than the Starclassic model.\n\nThe Pearl Masters snare's character suited the more groove-oriented arrangements on *Are You Dead Yet?* well. Where the *Hate Crew Deathroll* snare sound — recorded at Finnvox Studios with Mikko Karmila's production — emphasized the aggressive leading edge, Anssi Kippo's Astia Studio approach with the Pearl snare produced a sound that balanced attack with body, fitting the album's more mid-paced, accessible arrangements.\n\nGhost notes and dynamic snare work are more prominent on *Are You Dead Yet?* than on any previous CoB album — reflecting both the more groove-centred song structures and the Pearl snare's natural dynamics across a wider dynamic range than blast-and-fill-dominated playing requires.",
+      "description": "Raatikainen's snare on *Are You Dead Yet?* was a Pearl Masters maple model — matched to the kit's shell series and consistent with the overall Pearl endorsement transition. The 14\" x 5.5\" dimensions maintained the dimensions of his Tama Starclassic snare while the Pearl construction brought a subtly different character: tighter maple construction producing a slightly more focused crack with less shell resonance than the Starclassic model.\n\nThe Pearl Masters snare's character suited the more groove-oriented arrangements on *Are You Dead Yet?* well.\n\nGhost notes and dynamic snare work are more prominent on *Are You Dead Yet?* than on any previous CoB album — reflecting both the more groove-centred song structures and the Pearl snare's natural dynamics across a wider dynamic range than blast-and-fill-dominated playing requires.",
       "tuningSetting": "Medium — balancing attack for groove work with body for dynamic range in mid-paced arrangements",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$380–580 (Pearl Masters maple snare, 2005)"
@@ -2149,14 +2137,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Astia Studio: Kippo Adapts to the Pearl Era",
-      "content": "*Are You Dead Yet?* returned to Astia Studio in Imatra with producer Anssi Kippo — the third consecutive CoB album recorded in this environment — but with a different drum setup and a different sonic goal. Where the Tama-era sessions had prioritized the attack definition and controlled sustain of the Starclassic Maple for extreme-velocity playing, the Pearl Masters setup required Kippo to adapt his approach to a different shell character and a different musical brief.\n\n**Drum Isolation with Pearl Masters:**\nPearl Masters Premium Maple shells have tighter manufacturing tolerances and a more focused attack transient than the Tama Starclassic. Kippo's close-miking approach captured this character clearly — the Pearl shells' more immediate attack requiring less EQ adjustment to project through the mix than the Starclassic's slightly warmer, more open character.\n\n**Kick Drum Treatment for Groove-Oriented Arrangements:**\n*Are You Dead Yet?*'s more mid-paced arrangements allowed a different kick drum treatment than the sustained-velocity focus of *Follow the Reaper* and *Hate Crew Deathroll*. With double-bass patterns functioning as dynamic punctuation rather than continuous structural elements across many tracks, the kick EQ approach could accommodate more body frequency alongside the attack transient — giving the kick sound a fuller character suited to the album's groove orientation.\n\n**Cymbal Balance with Zildjian A Custom:**\nThe transition from Zildjian A Series to Zildjian A Custom brought a brighter, more defined cymbal character to the mix. Kippo's balancing approach with the A Custom — which cuts more aggressively in the upper frequencies than the A Series — adjusted accordingly, slightly rolling off high frequency peaks to keep the cymbal mix present without harshness against the album's keyboard layers.",
-      "keyTechniques": [
-        "Pearl Masters' tighter shell tolerances require less EQ adjustment for attack definition in close-miking approach",
-        "Kick treatment adapted for groove-oriented arrangements — more body alongside attack transient than previous albums",
-        "Zildjian A Custom's brighter upper frequency character required different balancing against keyboard-heavy mix",
-        "Full-song performance takes maintained across more varied rhythmic demands than Tama-era albums"
-      ]
+      "title": "Production credits",
+      "content": "*Are You Dead Yet?* was produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios. One track, \"Trashed, Lost & Strungout\", is credited to Anssi Kippo at Astia-Studios."
     },
     "trackAnalysis": [
       {
@@ -2228,7 +2210,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Hate Crew Deathroll to Blooddrunk: The Pearl Era Takes Hold",
-      "content": "*Are You Dead Yet?* (2005) is the gear transition album in Jaska Raatikainen's CoB discography — the point where the Tama Starclassic / Zildjian A Series / Iron Cobra combination gave way to the Pearl Masters / Zildjian A Custom / Pearl Eliminator setup that would define his sound for the remainder of Children of Bodom's career.\n\n**The Tama Era (through 2003):**\n*Hate Crew Deathroll* (2003) was the final expression of the Tama Starclassic Maple / Zildjian A Series / Iron Cobra combination. Its drum sound — captured at Finnvox Studios by Mikko Karmila — remains the most celebrated CoB drum recording for the combination of technical demands and production refinement.\n\n**The Pearl Transition (2005):**\n*Are You Dead Yet?* documented the beginning of the Pearl endorsement era. Pearl Masters Premium Maple shells replaced the Starclassic; Zildjian A Custom / K Custom replaced the Zildjian A Series he had used since *Hatebreeder*; the Pearl Eliminator replaced the Iron Cobra. The tonal shift is audible: more focused attack from the Pearl shells, brighter precision from the A Custom cymbals, and the adjustable cam flexibility of the Eliminator.\n\n**The Established Pearl Era (2008 onward):**\nBy *Blooddrunk* (2008), the Pearl Masters setup was fully established — the same core configuration, now captured with deepened familiarity at Sonic Pump Studios. The gear story from *Are You Dead Yet?* through CoB's final albums is one of refinement within a consistent endorsement framework.",
+      "content": "*Are You Dead Yet?* (2005) is the gear transition album in Jaska Raatikainen's CoB discography — the point where the Tama Starclassic / Zildjian A Series / Iron Cobra combination gave way to the Pearl Masters / Zildjian A Custom / Pearl Eliminator setup that would define his sound for the remainder of Children of Bodom's career.\n\n**The Tama Era (through 2003):**\n*Hate Crew Deathroll* (2003) was the final expression of the Tama Starclassic Maple / Zildjian A Series / Iron Cobra combination. It was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.\n\n**The Pearl Transition (2005):**\n*Are You Dead Yet?* documented the beginning of the Pearl endorsement era. Pearl Masters Premium Maple shells replaced the Starclassic; Zildjian A Custom / K Custom replaced the Zildjian A Series he had used since *Hatebreeder*; the Pearl Eliminator replaced the Iron Cobra. The tonal shift is audible: more focused attack from the Pearl shells, brighter precision from the A Custom cymbals, and the adjustable cam flexibility of the Eliminator.\n\n**The Established Pearl Era (2008 onward):**\nBy *Blooddrunk* (2008), the Pearl Masters setup was fully established — the same core configuration, recorded at Petrax Studio and Finnvox with producer Mikko Karmila. The gear story from *Are You Dead Yet?* through CoB's final albums is one of refinement within a consistent endorsement framework.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -2316,7 +2298,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -2387,7 +2369,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Are You Dead Yet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Are You Dead Yet? (2005), Jaska Raatikainen used Pearl Masters Premium Maple drums — his first Pearl album, transitioning from the Tama Starclassic Maple of Hate Crew Deathroll (2003). The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\") in Pearl's six-ply maple construction."
+                "text": "On Are You Dead Yet? (2005), Jaska Raatikainen transitioned to Pearl Masters Premium Maple drums — his first Pearl album, marking the beginning of an endorsement relationship that would continue through Children of Bodom's career. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"), all in Pearl's six-ply maple construction. This was the beginning of the Pearl Masters era that replaced the Tama Starclassic Maple of Hate Crew Deathroll (2003). For Raatikainen's complete gear history, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -2395,7 +2377,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Are You Dead Yet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Are You Dead Yet? (2005) — his transition from the Tama Iron Cobra of the Starclassic era. The Eliminator's interchangeable cam system suited the album's more groove-oriented arrangements while maintaining full double-kick capability for high-velocity passages."
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Are You Dead Yet? (2005) — his transition from the Tama Iron Cobra of the Starclassic era. The Eliminator's interchangeable cam system allowed him to dial in a specific response feel suited to Are You Dead Yet?'s more groove-oriented arrangements: controlled beater follow-through for mid-paced patterns, with the capability for full double-kick velocity when tracks like \"In Your Face\" demanded it. The Pearl Eliminator would remain his pedal choice through the remainder of CoB's career. See the Jaska Raatikainen full kit guide for his complete pedal history."
               }
             },
             {
@@ -2403,7 +2385,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Are You Dead Yet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China on Are You Dead Yet? (2005). This marked the switch from the Zildjian A Series he had used since Hatebreeder (1999) through Hate Crew Deathroll (2003)."
+                "text": "On Are You Dead Yet? (2005), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — specifically A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This marked the switch from the Zildjian A Series he had used continuously since Hatebreeder (1999) through the Hate Crew Deathroll (2003) sessions. The A Custom's multi-stage lathing brought a brighter, more defined character than the A Series' traditional lathing. For more context on how this setup evolved, see the Blooddrunk drum setup article."
               }
             },
             {
@@ -2433,11 +2415,11 @@ export const articles = {
     "year": 2008,
     "genre": "Melodic Death Metal",
     "label": "Spinefarm Records",
-    "studio": "Sonic Pump Studios, Helsinki, Finland",
-    "producer": "Anssi Kippo",
+    "studio": "Petrax Studio and Finnvox",
+    "producer": "Mikko Karmila",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Blooddrunk Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2008 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Blooddrunk (2008). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's return to aggression.",
@@ -2454,10 +2436,10 @@ export const articles = {
     "ogImage": "/images/albums/blooddrunk-drums.webp",
     "intro": {
       "title": "Return to Aggression: The Drum Kit Behind Blooddrunk",
-      "content": "Released on April 2, 2008, *Blooddrunk* is Children of Bodom's sixth full-length album and a deliberate return to the aggressive, velocity-driven approach that defined their earlier work after the more commercially accessible *Are You Dead Yet?* (2005). Recorded at Sonic Pump Studios in Helsinki, Finland — a departure from the Astia Studio environment that had defined CoB's recording history — *Blooddrunk* marked the first time Anssi Kippo worked with the band in a different studio context, producing a drum sound with a new character while maintaining the musical intelligence of Raatikainen's playing.\n\nFor Jaska Raatikainen, *Blooddrunk* represented the Pearl Masters era fully established. The Pearl Masters Premium Maple shells, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal that had debuted on *Are You Dead Yet?* were now a settled, familiar setup — the same gear foundation deployed across the CoB discography from this point forward. The result is a drum sound with the focused attack of Pearl's maple construction, the bright precision of Zildjian A Custom cymbals, and the aggressive double-kick capability of the Eliminator.\n\nTracks like \"Hellhounds on My Trail,\" \"Blooddrunk,\" and \"LoBodomy\" demonstrated the return to higher velocities and more demanding double-kick work compared to *Are You Dead Yet?*, while \"One Day You Will Cry\" showed the dynamic range the Pearl era setup could deliver across softer, more melodic passages. This article breaks down every component of Raatikainen's setup on *Blooddrunk* — the Pearl Masters shells, the Zildjian cymbal selection, the Pearl Eliminator, and the stylistic approach behind CoB's sixth studio record.",
+      "content": "Released on April 2, 2008, *Blooddrunk* is Children of Bodom's sixth full-length album and a deliberate return to the aggressive, velocity-driven approach that defined their earlier work after the more commercially accessible *Are You Dead Yet?* (2005). The album was produced by Mikko Karmila and recorded at Petrax Studio and Finnvox.\n\nFor Jaska Raatikainen, *Blooddrunk* represented the Pearl Masters era fully established. The Pearl Masters Premium Maple shells, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal that had debuted on *Are You Dead Yet?* were now a settled, familiar setup — the same gear foundation deployed across the CoB discography from this point forward. The result is a drum sound with the focused attack of Pearl's maple construction, the bright precision of Zildjian A Custom cymbals, and the aggressive double-kick capability of the Eliminator.\n\nTracks like \"Hellhounds on My Trail,\" \"Blooddrunk,\" and \"LoBodomy\" demonstrated the return to higher velocities and more demanding double-kick work compared to *Are You Dead Yet?*, while \"One Day You Will Cry\" showed the dynamic range the Pearl era setup could deliver across softer, more melodic passages. This article breaks down every component of Raatikainen's setup on *Blooddrunk* — the Pearl Masters shells, the Zildjian cymbal selection, the Pearl Eliminator, and the stylistic approach behind CoB's sixth studio record.",
       "keyPoints": [
         "Released April 2, 2008 — deliberate return to aggressive approach after Are You Dead Yet?",
-        "First CoB album recorded at Sonic Pump Studios, Helsinki — departure from Astia Studio tradition",
+        "Produced by Mikko Karmila — recorded at Petrax Studio and Finnvox",
         "Pearl Masters Premium Maple kit fully established — same setup that debuted on Are You Dead Yet?",
         "Zildjian A Custom and K Custom cymbals — settled configuration of the Pearl endorsement era",
         "Pearl Eliminator double pedal — comfortable and established after debut on Are You Dead Yet?",
@@ -2483,13 +2465,12 @@ export const articles = {
         ],
         "shells": "Six-ply maple shell construction — Pearl Masters Premium grade"
       },
-      "description": "For *Blooddrunk*, Jaska Raatikainen played the established Pearl Masters Premium Maple setup — the same core kit configuration that had debuted on *Are You Dead Yet?* (2005), now captured for the first time at Sonic Pump Studios in Helsinki rather than the Astia Studio environment that had defined all previous CoB studio recordings.\n\nThe Pearl Masters' six-ply maple construction was a settled, familiar setup by 2008: the shell construction's focused attack and controlled resonance suited both the high-velocity passages that dominated *Blooddrunk*'s more aggressive tracklist and the dynamic range required for the album's more varied arrangements. Raatikainen had three years of live and studio experience with the Pearl Masters by the time the *Blooddrunk* sessions began, and that familiarity is audible in the assurance of the performances.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained central to the *Blooddrunk* approach, with the return to higher-velocity double-kick emphasis reflecting the album's intention to reassert the aggressive character of early CoB after the commercial pivot of *Are You Dead Yet?*. Tracks like \"Hellhounds on My Trail\" and \"LoBodomy\" deploy sustained double-bass patterns at tempo ranges closer to *Follow the Reaper* and *Hate Crew Deathroll* than to the more measured approach of *Are You Dead Yet?*\n\nThe compact tom spread — 10\" and 12\" rack toms, 14\" and 16\" floor toms — maintained Raatikainen's established fill vocabulary in the Pearl era: melody-following tom phrases that track Janne Wirman's keyboard lines and Alexi Laiho's guitar runs with the Pearl shells' characteristically focused, immediate attack.",
+      "description": "For *Blooddrunk*, Jaska Raatikainen played the established Pearl Masters Premium Maple setup — the same core kit configuration that had debuted on *Are You Dead Yet?* (2005).\n\nThe Pearl Masters' six-ply maple construction was a settled, familiar setup by 2008: the shell construction's focused attack and controlled resonance suited both the high-velocity passages that dominated *Blooddrunk*'s more aggressive tracklist and the dynamic range required for the album's more varied arrangements. Raatikainen had three years of live and studio experience with the Pearl Masters by the time the *Blooddrunk* sessions began, and that familiarity is audible in the assurance of the performances.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained central to the *Blooddrunk* approach, with the return to higher-velocity double-kick emphasis reflecting the album's intention to reassert the aggressive character of early CoB after the commercial pivot of *Are You Dead Yet?*. Tracks like \"Hellhounds on My Trail\" and \"LoBodomy\" deploy sustained double-bass patterns at tempo ranges closer to *Follow the Reaper* and *Hate Crew Deathroll* than to the more measured approach of *Are You Dead Yet?*\n\nThe compact tom spread — 10\" and 12\" rack toms, 14\" and 16\" floor toms — maintained Raatikainen's established fill vocabulary in the Pearl era: melody-following tom phrases that track Janne Wirman's keyboard lines and Alexi Laiho's guitar runs with the Pearl shells' characteristically focused, immediate attack.",
       "notes": [
         "Pearl Masters Premium Maple — fully established, third Pearl album after Are You Dead Yet?",
         "Six-ply maple construction with focused attack suited to return to high-velocity arrangements",
         "Double 22\" x 18\" bass drums — more demanding double-kick usage than Are You Dead Yet?",
-        "Compact tom spread (10\", 12\", 14\", 16\") — established fill language in Pearl shell character",
-        "Sonic Pump Studios environment captures Pearl attack differently from Astia Studio — first studio change"
+        "Compact tom spread (10\", 12\", 14\", 16\") — established fill language in Pearl shell character"
       ],
       "estimatedValue": "$2,200–4,500 (Pearl Masters Premium Maple shell pack, 2008)"
     },
@@ -2499,7 +2480,7 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Pearl Masters-grade construction",
-      "description": "Raatikainen's snare on *Blooddrunk* was a Pearl Masters maple model — the same shell series as his *Are You Dead Yet?* snare, now captured in Sonic Pump Studios' different acoustic environment. The 14\" x 5.5\" dimensions delivered the focused crack and attack appropriate for *Blooddrunk*'s return to aggressive tempos, with the Pearl maple construction providing the controlled body that kept the snare sound precise rather than boomy in Anssi Kippo's mix.\n\n*Blooddrunk*'s more aggressive character compared to *Are You Dead Yet?* changed the snare's role in the arrangements: higher velocities and more blast beat deployment required the Pearl maple snare to serve the same high-impact function that the Tama Starclassic snare had on *Follow the Reaper* and *Hate Crew Deathroll*. The Pearl snare's focused attack delivered this at Sonic Pump's different acoustic profile.\n\nKippo's adaptation to Sonic Pump Studios — handling the room's different reflection character compared to Astia Studio — meant the snare's close-miked signal was treated with greater care to preserve the natural Pearl character against the unfamiliar acoustic environment. The result is a snare sound on *Blooddrunk* with a distinctive clarity that differs slightly from the Astia Studio snare recordings of earlier albums.",
+      "description": "Raatikainen's snare on *Blooddrunk* was a Pearl Masters maple model — the same shell series as his *Are You Dead Yet?* snare. The 14\" x 5.5\" dimensions delivered the focused crack and attack appropriate for *Blooddrunk*'s return to aggressive tempos, with the Pearl maple construction providing the controlled body that kept the snare sound precise rather than boomy.\n\n*Blooddrunk*'s more aggressive character compared to *Are You Dead Yet?* changed the snare's role in the arrangements: higher velocities and more blast beat deployment required the Pearl maple snare to serve the same high-impact function that the Tama Starclassic snare had on *Follow the Reaper* and *Hate Crew Deathroll*. The Pearl snare's focused attack delivered this.",
       "tuningSetting": "Medium-bright — attack priority for aggressive tempos, maintaining body for dynamic passages",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$380–580 (Pearl Masters maple snare, 2008)"
@@ -2551,7 +2532,7 @@ export const articles = {
           "brand": "Pearl",
           "model": "Pearl Eliminator Double Pedal",
           "notes": "Fully established by 2008 — three years of touring and studio experience with the cam-adjustable mechanism",
-          "description": "The Pearl Eliminator double pedal on *Blooddrunk* was not a transition tool — it was a deeply familiar piece of hardware by the time the *Blooddrunk* sessions began. Three years of touring and studio use with Children of Bodom had given Raatikainen complete confidence in the Eliminator's cam geometry and chain-drive response, and that familiarity is audible in the assurance of the double-kick performances across the album.\n\n*Blooddrunk*'s return to higher-velocity double-kick usage — more sustained blast and double-bass work than the groove-oriented *Are You Dead Yet?* had demanded — put the Eliminator to a similar test as the Iron Cobra had faced on *Follow the Reaper* and *Hate Crew Deathroll*. The cam selection would have favoured consistency and impact weight alongside speed: \"Hellhounds on My Trail\" and \"LoBodomy\" deploy sustained double-bass patterns at velocities where each beater stroke must register as a distinct musical event rather than merging into continuous noise. The Eliminator's established mechanism delivered this consistently across the Sonic Pump Studios sessions."
+          "description": "The Pearl Eliminator double pedal on *Blooddrunk* was not a transition tool — it was a deeply familiar piece of hardware by the time the *Blooddrunk* sessions began. Three years of touring and studio use with Children of Bodom had given Raatikainen complete confidence in the Eliminator's cam geometry and chain-drive response, and that familiarity is audible in the assurance of the double-kick performances across the album.\n\n*Blooddrunk*'s return to higher-velocity double-kick usage — more sustained blast and double-bass work than the groove-oriented *Are You Dead Yet?* had demanded — put the Eliminator to a similar test as the Iron Cobra had faced on *Follow the Reaper* and *Hate Crew Deathroll*. The cam selection would have favoured consistency and impact weight alongside speed: \"Hellhounds on My Trail\" and \"LoBodomy\" deploy sustained double-bass patterns at velocities where each beater stroke must register as a distinct musical event rather than merging into continuous noise. The Eliminator's established mechanism delivered this consistently."
         },
         {
           "type": "Sticks",
@@ -2580,14 +2561,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Sonic Pump Studios: Kippo in a New Environment",
-      "content": "*Blooddrunk* was the first Children of Bodom album recorded at Sonic Pump Studios in Helsinki — a significant departure from the Astia Studio, Imatra environment that had defined all previous CoB studio recordings with Anssi Kippo. The move brought a different acoustic profile to the sessions while preserving the Kippo production approach that had defined CoB's studio sound.\n\n**Sonic Pump vs. Astia Studio:**\nSonic Pump Studios' Helsinki location and larger recording spaces produced a drum sound with different natural room characteristics than Astia Studio's more controlled Imatra environment. Kippo's experience with Children of Bodom across multiple albums at Astia meant that adapting to Sonic Pump required careful attention to how the room's reflection character interacted with the Pearl Masters shells and the Zildjian cymbal setup. The result is a drum sound on *Blooddrunk* with a slightly different room character — audibly distinct from the Astia-era recordings, particularly in the way the kick drums and toms breathe in the room.\n\n**Return to Aggressive Tempos:**\nThe higher velocities and more demanding double-kick passages of *Blooddrunk* compared to *Are You Dead Yet?* required Kippo to return to the aggressive-tempo kick treatment approach of the *Follow the Reaper* and *Hate Crew Deathroll* sessions: EQ focused on the upper attack transient to maintain intelligibility during sustained double-bass patterns, with controlled low-end to prevent the kick from muddying the keyboard-heavy mix.\n\n**Pearl Masters Character in Sonic Pump's Acoustic:**\nThe Pearl Masters' more focused attack, combined with Sonic Pump's different reflective character, produced a drum sound with slightly more room dimension than the Astia recordings — the Pearl shells' controlled sustain interacting with the larger space in ways that Raatikainen's *Hatebreeder* and *Hate Crew Deathroll* recordings at Astia had not produced.",
-      "keyTechniques": [
-        "First Kippo / CoB session at Sonic Pump Studios — different acoustic profile from Astia Studio tradition",
-        "Return to aggressive-tempo kick treatment: EQ focused on attack transient for sustained double-bass intelligibility",
-        "Pearl Masters' focused attack captures differently in Sonic Pump's room — more dimension than Astia recordings",
-        "China cymbal more prominent in mix than Are You Dead Yet? — suited to album's more aggressive arrangements"
-      ]
+      "title": "Production credits",
+      "content": "*Blooddrunk* was produced by Mikko Karmila and recorded at Petrax Studio and Finnvox."
     },
     "trackAnalysis": [
       {
@@ -2659,7 +2634,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "The Pearl Era Matures: Blooddrunk Through the Final CoB Albums",
-      "content": "*Blooddrunk* (2008) represents the Pearl Masters era fully established — the same core configuration that would carry through *Relentless Reckless Forever* (2011), *Halo of Blood* (2013), *I Worship Chaos* (2015), and *Hexed* (2019). Where *Are You Dead Yet?* documented the gear transition, *Blooddrunk* documented the settled Pearl approach in its first mature expression.\n\n**The Are You Dead Yet? Transition (2005):**\nPearl Masters Premium Maple / Zildjian A Custom / Pearl Eliminator debuted — a gear change matched to a commercial pivot in CoB's approach. The Eliminator's cam system was explored; the A Custom's brightness contrasted with the Zildjian A Series' more traditional character; the Pearl shells' focused attack differed from the Starclassic's warmer character.\n\n**The Blooddrunk Establishment (2008):**\nSame gear configuration, deployed with three years of confidence. The Eliminator's established cam setting, the A Custom's character fully understood in the mix, the Pearl shells performing predictably in a new studio environment. *Blooddrunk* is the first CoB album where the Pearl era sounds settled rather than transitional.\n\n**The Late-Career Pearl Refinement (2011–2019):**\n*Relentless Reckless Forever*, *Halo of Blood*, *I Worship Chaos*, and *Hexed* continued the Pearl Masters / Zildjian approach with accumulated experience and production refinement. The gear story from *Blooddrunk* to CoB's final album is one of continuity — the same core setup, deepened familiarity, and evolving production quality.",
+      "content": "*Blooddrunk* (2008) represents the Pearl Masters era fully established — the same core configuration that would carry through *Relentless Reckless Forever* (2011), *Halo of Blood* (2013), *I Worship Chaos* (2015), and *Hexed* (2019). Where *Are You Dead Yet?* documented the gear transition, *Blooddrunk* documented the settled Pearl approach in its first mature expression.\n\n**The Are You Dead Yet? Transition (2005):**\nPearl Masters Premium Maple / Zildjian A Custom / Pearl Eliminator debuted — a gear change matched to a commercial pivot in CoB's approach. The Eliminator's cam system was explored; the A Custom's brightness contrasted with the Zildjian A Series' more traditional character; the Pearl shells' focused attack differed from the Starclassic's warmer character.\n\n**The Blooddrunk Establishment (2008):**\nSame gear configuration, deployed with three years of confidence. The Eliminator's established cam setting, the A Custom's character fully understood in the mix. *Blooddrunk* is the first CoB album where the Pearl era sounds settled rather than transitional.\n\n**The Late-Career Pearl Refinement (2011–2019):**\n*Relentless Reckless Forever*, *Halo of Blood*, *I Worship Chaos*, and *Hexed* continued the Pearl Masters / Zildjian approach with accumulated experience. The gear story from *Blooddrunk* to CoB's final album is one of continuity — the same core setup and deepened familiarity.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -2747,7 +2722,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -2814,7 +2789,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Blooddrunk?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Blooddrunk (2008), Jaska Raatikainen used Pearl Masters Premium Maple drums — the same configuration established on Are You Dead Yet? (2005), now fully settled. The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\") in Pearl's six-ply maple construction."
+                "text": "On Blooddrunk (2008), Jaska Raatikainen used Pearl Masters Premium Maple drums — the same shell configuration established on Are You Dead Yet? (2005), now fully settled after three years of touring and studio use. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\") in Pearl's six-ply maple construction. For Raatikainen's complete gear history across Children of Bodom's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -2822,7 +2797,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Blooddrunk?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Blooddrunk (2008) — the same pedal established on Are You Dead Yet? (2005), now deployed with three years of confidence across the album's more demanding double-kick passages on tracks like \"Hellhounds on My Trail\" and \"LoBodomy.\""
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Blooddrunk (2008) — the same pedal that had debuted on Are You Dead Yet? (2005), now fully established. Three years of touring and studio experience with the Eliminator's cam geometry gave Raatikainen complete confidence in the mechanism across Blooddrunk's more demanding double-kick passages, particularly on \"Hellhounds on My Trail\" and \"LoBodomy.\" See the Jaska Raatikainen full kit guide for his complete pedal history across CoB's career."
               }
             },
             {
@@ -2830,7 +2805,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Blooddrunk?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China on Blooddrunk (2008). This was the same configuration established on Are You Dead Yet? (2005), deployed in the more aggressive context of Blooddrunk's return to higher-velocity playing."
+                "text": "On Blooddrunk (2008), Jaska Raatikainen used the established Zildjian A Custom and K Custom configuration — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same setup as Are You Dead Yet? (2005), now deployed in a more aggressive musical context where the A Custom's bright, cutting character suited Blooddrunk's return to higher-velocity playing. For context on the Zildjian A Series era this setup replaced, see the Hate Crew Deathroll drum setup article."
               }
             },
             {
@@ -2838,7 +2813,7 @@ export const articles = {
               "name": "How does Blooddrunk differ from Are You Dead Yet? in drum approach?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Blooddrunk (2008) represents a return to the aggressive, high-velocity approach of Follow the Reaper (2000) and Hate Crew Deathroll (2003) after Are You Dead Yet? (2005). Double-kick patterns are more sustained and at higher tempos; blast beats are more prominent; China cymbal deployment is more frequent. The gear is identical across both albums — Pearl Masters, A Custom cymbals, Pearl Eliminator — the difference is in how Raatikainen deployed it."
+                "text": "Blooddrunk (2008) represents a deliberate return to the aggressive, high-velocity approach of Follow the Reaper (2000) and Hate Crew Deathroll (2003) after the more commercially accessible, groove-oriented Are You Dead Yet? (2005). Double-kick patterns are more sustained and at higher tempos on Blooddrunk; blast beats are more prominent; China cymbal deployment is more frequent. The Pearl Masters Premium Maple / Pearl Eliminator setup is identical across both albums — the difference is entirely in how Raatikainen deployed it. For the full arc, see the Are You Dead Yet? drum setup article and the Jaska Raatikainen drummer profile."
               }
             }
           ]
@@ -2860,11 +2835,11 @@ export const articles = {
     "year": 2011,
     "genre": "Melodic Death Metal",
     "label": "Nuclear Blast",
-    "studio": "Sonic Pump Studios, Helsinki, Finland",
-    "producer": "Anssi Kippo",
+    "studio": "Petrax Studio and Hydeaway Studio",
+    "producer": "Matt Hyde, Children of Bodom",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Relentless Reckless Forever Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2011 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Relentless Reckless Forever (2011). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's seventh studio album.",
@@ -2881,10 +2856,10 @@ export const articles = {
     "ogImage": "/images/albums/relentless-reckless-forever-drums.webp",
     "intro": {
       "title": "Pearl Masters MCX Refined: The Drum Kit Behind Relentless Reckless Forever",
-      "content": "Released on February 11, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the record that completed the band's commercial Nuclear Blast era with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Recorded at Sonic Pump Studios in Helsinki with producer Anssi Kippo — the same environment that had defined *Blooddrunk* (2008) — the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.\n\nFor Jaska Raatikainen, *Relentless Reckless Forever* represented the Pearl Masters era in its most refined state. The Pearl Masters MCX shells — an evolution from the Premium Maple configuration that had debuted on *Are You Dead Yet?* (2005) and been consolidated through *Blooddrunk* — brought a refined shell construction to the settled Zildjian A Custom and K Custom cymbal setup and the familiar Pearl Eliminator double pedal. The result is the most polished and controlled Pearl-era drum sound in CoB's catalog: every component understood, every performance deliberate.\n\nTracks like \"Shovel Knockout\" demonstrate the double-kick authority that Raatikainen had developed across six years of the Pearl endorsement, while \"Was It Worth It?\" showcases the dynamic intelligence behind the technical ferocity — melodic fill work that tracks the keyboard countermelodies with the precision that defines CoB's compositional approach. This article breaks down every component of Raatikainen's setup on *Relentless Reckless Forever* — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator, and the studio context that shaped the seventh CoB album.",
+      "content": "Released on February 11, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the record that completed the band's commercial Nuclear Blast era with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Produced by Matt Hyde with the band and recorded at Petrax Studio and Hydeaway Studio, the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.\n\nFor Jaska Raatikainen, *Relentless Reckless Forever* represented the Pearl Masters era in its most refined state. The Pearl Masters MCX shells — an evolution from the Premium Maple configuration that had debuted on *Are You Dead Yet?* (2005) and been consolidated through *Blooddrunk* — brought a refined shell construction to the settled Zildjian A Custom and K Custom cymbal setup and the familiar Pearl Eliminator double pedal. The result is the most polished and controlled Pearl-era drum sound in CoB's catalog: every component understood, every performance deliberate.\n\nTracks like \"Shovel Knockout\" demonstrate the double-kick authority that Raatikainen had developed across six years of the Pearl endorsement, while \"Was It Worth It?\" showcases the dynamic intelligence behind the technical ferocity — melodic fill work that tracks the keyboard countermelodies with the precision that defines CoB's compositional approach. This article breaks down every component of Raatikainen's setup on *Relentless Reckless Forever* — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator, and the production credits behind the seventh CoB album.",
       "keyPoints": [
         "Released February 11, 2011 — Nuclear Blast debut, seventh CoB studio album",
-        "Recorded at Sonic Pump Studios, Helsinki — same environment as Blooddrunk (2008)",
+        "Produced by Matt Hyde and Children of Bodom — recorded at Petrax Studio and Hydeaway Studio",
         "Pearl Masters MCX kit — evolved shell construction from the Premium Maple of earlier Pearl era",
         "Zildjian A Custom and K Custom cymbals — settled, refined configuration of the Pearl endorsement peak",
         "Pearl Eliminator double pedal — six years of confidence and familiarity across tours and studio work",
@@ -2910,13 +2885,12 @@ export const articles = {
         ],
         "shells": "MCX multi-ply maple construction — Pearl Masters MCX grade"
       },
-      "description": "For *Relentless Reckless Forever*, Jaska Raatikainen played the Pearl Masters MCX — the evolved Pearl Masters shell construction that refined the six-ply maple configuration of the earlier Premium Maple era into a more precisely voiced instrument. Captured at Sonic Pump Studios with the accumulated studio knowledge of three CoB albums in that environment, the MCX kit produced the most focused and consistent Pearl-era drum sound in CoB's catalog.\n\nThe Pearl Masters MCX shell construction brought improved resonance characteristics compared to the earlier Premium Maple: enhanced shell stiffness and more uniform maple ply selection produced a more immediate attack transient and a tighter, more controlled sustain. In Sonic Pump Studios' acoustic environment — which Anssi Kippo had learned thoroughly across *Blooddrunk* — the MCX shells' attack-forward character translated directly to the mix with minimal post-processing.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained the cornerstone of Raatikainen's approach, deployed across *Relentless Reckless Forever*'s varied tempo landscape. \"Shovel Knockout\" drives sustained double-kick patterns through the verse-to-chorus architecture; the slower, more melodic tracks allowed the MCX shells' controlled sustain to serve the arrangements without the kick-focused high-velocity context.\n\nThe compact tom spread — 10\" and 12\" rack toms, 14\" and 16\" floor toms — maintained the CoB fill vocabulary: Janne Wirman's keyboard lines tracked by melodic tom phrases that serve as compositional countermelody rather than pure rhythmic punctuation. In the MCX's more precisely voiced character, these fill passages had a clarity and definition that suited *Relentless Reckless Forever*'s refined production.",
+      "description": "For *Relentless Reckless Forever*, Jaska Raatikainen played the Pearl Masters MCX — the evolved Pearl Masters shell construction that refined the six-ply maple configuration of the earlier Premium Maple era into a more precisely voiced instrument. The MCX kit produced the most focused and consistent Pearl-era drum sound in CoB's catalog.\n\nThe Pearl Masters MCX shell construction brought improved resonance characteristics compared to the earlier Premium Maple: enhanced shell stiffness and more uniform maple ply selection produced a more immediate attack transient and a tighter, more controlled sustain.\n\nThe double bass drum configuration — twin 22\" x 18\" kick drums — remained the cornerstone of Raatikainen's approach, deployed across *Relentless Reckless Forever*'s varied tempo landscape. \"Shovel Knockout\" drives sustained double-kick patterns through the verse-to-chorus architecture; the slower, more melodic tracks allowed the MCX shells' controlled sustain to serve the arrangements without the kick-focused high-velocity context.\n\nThe compact tom spread — 10\" and 12\" rack toms, 14\" and 16\" floor toms — maintained the CoB fill vocabulary: Janne Wirman's keyboard lines tracked by melodic tom phrases that serve as compositional countermelody rather than pure rhythmic punctuation. In the MCX's more precisely voiced character, these fill passages had a clarity and definition that suited *Relentless Reckless Forever*'s refined production.",
       "notes": [
         "Pearl Masters MCX — evolved shell construction, most refined Pearl-era sound in CoB catalog",
         "MCX multi-ply maple provides more immediate attack transient and tighter sustain than Premium Maple",
         "Double 22\" x 18\" bass drums — settled and familiar after six years of Pearl Eliminator development",
-        "Compact tom spread (10\", 12\", 14\", 16\") — melodic fill language refined through six years of Pearl era",
-        "Sonic Pump Studios fully understood by Kippo — MCX character captured with accumulated studio knowledge"
+        "Compact tom spread (10\", 12\", 14\", 16\") — melodic fill language refined through six years of Pearl era"
       ],
       "estimatedValue": "$2,400–4,800 (Pearl Masters MCX shell pack, 2011)"
     },
@@ -2926,7 +2900,7 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" MCX Snare",
       "size": "14\" x 5.5\"",
       "shell": "MCX maple — Pearl Masters-grade construction",
-      "description": "Raatikainen's snare on *Relentless Reckless Forever* was a Pearl Masters MCX model — the evolved shell construction that brought the same refined character to the snare as to the kit's tom and bass drum shells. The 14\" x 5.5\" dimensions delivered focused crack and attack suited to the album's varied tempo demands, with the MCX construction's tighter sustain providing cleaner articulation in Anssi Kippo's dense keyboard-layered mix.\n\nThe album's dynamic range — from the sustained aggression of \"Shovel Knockout\" to the more measured architectural approach of slower tracks — required the snare to serve multiple roles: high-impact backbeat work at full velocity, ghost note passages in verse arrangements, and precise accent placement across fill phrases. The MCX snare's focused attack served all these roles with the confidence of a deeply familiar instrument.\n\nKippo's Sonic Pump Studios treatment of the MCX snare reflected six years of accumulated knowledge with Pearl Masters shells in this environment: close-miked signal treated to preserve the natural MCX attack character, with compression and EQ dialed to Raatikainen's playing dynamics and the album's production priorities.",
+      "description": "Raatikainen's snare on *Relentless Reckless Forever* was a Pearl Masters MCX model — the evolved shell construction that brought the same refined character to the snare as to the kit's tom and bass drum shells. The 14\" x 5.5\" dimensions delivered focused crack and attack suited to the album's varied tempo demands, with the MCX construction's tighter sustain providing cleaner articulation in the dense keyboard-layered mix.\n\nThe album's dynamic range — from the sustained aggression of \"Shovel Knockout\" to the more measured architectural approach of slower tracks — required the snare to serve multiple roles: high-impact backbeat work at full velocity, ghost note passages in verse arrangements, and precise accent placement across fill phrases. The MCX snare's focused attack served all these roles with the confidence of a deeply familiar instrument.",
       "tuningSetting": "Medium-bright — attack priority maintained for aggressive passages, controlled body for dynamic range",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$400–620 (Pearl Masters MCX snare, 2011)"
@@ -3007,14 +2981,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Sonic Pump: The Settled Production Blueprint",
-      "content": "*Relentless Reckless Forever* was the third Children of Bodom album recorded at Sonic Pump Studios in Helsinki — the environment that Anssi Kippo had adapted to across *Blooddrunk* (2008) and subsequent work. By 2010, the Sonic Pump sessions had a fully established blueprint: mic placement, gain structure, EQ curves, and compression settings for Raatikainen's Pearl MCX kit were accumulated institutional knowledge rather than exploratory decisions.\n\n**Pearl MCX in Sonic Pump's Established Acoustic:**\nThe Pearl Masters MCX's attack-forward shell construction suited Sonic Pump's room character — the MCX's improved shell stiffness producing a more immediate attack transient that Kippo could capture cleanly without significant acoustic treatment. The tighter sustain of the MCX construction also simplified the mix environment: less room ring meant a more defined dry sound that sat more naturally in the keyboard and guitar-dense arrangements.\n\n**Double-Kick Treatment at the Pearl Era Peak:**\n*Relentless Reckless Forever*'s double-kick treatment reflected six years of Kippo / Eliminator knowledge: the kick drum EQ focused on the upper attack transient for intelligibility at the highest velocities, with the low-end handled to avoid competing with Janne Wirman's synth bass and keyboard low frequency content. The Powerstroke 3 head's natural character required less processing than the earlier Iron Cobra / Tama sessions.\n\n**Cymbal Balance in the Refined Mix:**\nThe fully understood A Custom / K Custom setup allowed Kippo to treat the cymbal balance with precision: the A Custom's naturally bright character positioned in the high-mid frequency range to cut through the keyboard density without stridence, the K Custom ride's darker presence mixed to serve the melodic, keyboard-driven sections.",
-      "keyTechniques": [
-        "Third CoB album at Sonic Pump — Kippo's mic placement and gain structure fully institutionalized",
-        "Pearl MCX attack-forward character suits established Sonic Pump acoustic treatment approach",
-        "Six years of Eliminator knowledge informs kick EQ — attack transient preservation across full double-kick range",
-        "A Custom / K Custom cymbal balance fully understood — natural brightness positioned against keyboard density"
-      ]
+      "title": "Production credits",
+      "content": "*Relentless Reckless Forever* was produced by Matt Hyde and Children of Bodom and recorded at Petrax Studio and Hydeaway Studio."
     },
     "trackAnalysis": [
       {
@@ -3053,7 +3021,7 @@ export const articles = {
       },
       {
         "question": "What cymbals did Jaska Raatikainen use on Relentless Reckless Forever?",
-        "answer": "On *Relentless Reckless Forever* (2011), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same settled configuration established on *Are You Dead Yet?* (2005) and refined through *Blooddrunk* (2008), now fully at home in the Sonic Pump Studios acoustic environment. For cymbal history context, see the [Blooddrunk drum setup article](/articles/blooddrunk-drum-setup)."
+        "answer": "On *Relentless Reckless Forever* (2011), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same settled configuration established on *Are You Dead Yet?* (2005) and refined through *Blooddrunk* (2008). For cymbal history context, see the [Blooddrunk drum setup article](/articles/blooddrunk-drum-setup)."
       },
       {
         "question": "How does Relentless Reckless Forever fit in the Children of Bodom drum setup arc?",
@@ -3062,7 +3030,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "The Pearl MCX Era: Relentless Reckless Forever in the CoB Gear Arc",
-      "content": "*Relentless Reckless Forever* (2011) occupies a specific place in Jaska Raatikainen's gear history: the Pearl Masters MCX as the refined evolution of the Premium Maple that had defined the *Are You Dead Yet?* / *Blooddrunk* phase, and the Pearl Eliminator fully settled after six years of continuous use.\n\n**The Premium Maple Foundation (2005–2008):**\n*Are You Dead Yet?* introduced Pearl Masters Premium Maple / Zildjian A Custom / Pearl Eliminator — a transition album that documented gear change alongside musical pivot. *Blooddrunk* consolidated the setup in a return to aggression. Both albums were recorded at Sonic Pump for the first time.\n\n**The MCX Refinement (2011):**\n*Relentless Reckless Forever* introduced the Pearl Masters MCX — improved shell construction that brought more attack clarity and tighter sustain to the established Pearl / Zildjian / Eliminator foundation. The Sonic Pump acoustic environment was now fully understood; the Eliminator cam setting was deeply grooved; the A Custom / K Custom balance was settled institutional knowledge.\n\n**The Late Pearl Era (2013–2015):**\n*Halo of Blood* (2013) and *I Worship Chaos* (2015) continued the CoB Pearl arc with accumulated refinement before Raatikainen's later gear developments. For the full picture of this period, see the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup).",
+      "content": "*Relentless Reckless Forever* (2011) occupies a specific place in Jaska Raatikainen's gear history: the Pearl Masters MCX as the refined evolution of the Premium Maple that had defined the *Are You Dead Yet?* / *Blooddrunk* phase, and the Pearl Eliminator fully settled after six years of continuous use.\n\n**The Premium Maple Foundation (2005–2008):**\n*Are You Dead Yet?* introduced Pearl Masters Premium Maple / Zildjian A Custom / Pearl Eliminator — a transition album that documented gear change alongside musical pivot. *Blooddrunk* consolidated the setup in a return to aggression.\n\n**The MCX Refinement (2011):**\n*Relentless Reckless Forever* introduced the Pearl Masters MCX — improved shell construction that brought more attack clarity and tighter sustain to the established Pearl / Zildjian / Eliminator foundation. The Eliminator cam setting was deeply grooved; the A Custom / K Custom balance was settled.\n\n**The Late Pearl Era (2013–2015):**\n*Halo of Blood* (2013) and *I Worship Chaos* (2015) continued the CoB Pearl arc with accumulated refinement before Raatikainen's later gear developments. For the full picture of this period, see the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup).",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -3162,7 +3130,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -3233,7 +3201,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Relentless Reckless Forever?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Relentless Reckless Forever (2011), Jaska Raatikainen used Pearl Masters MCX drums — an evolved Pearl Masters shell construction from the Premium Maple of earlier Pearl-era albums. The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\")."
+                "text": "On Relentless Reckless Forever (2011), Jaska Raatikainen used Pearl Masters MCX drums — an evolved Pearl Masters shell construction from the Premium Maple configuration of earlier albums, brought to its most refined expression on this seventh CoB studio record. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\") in the MCX's improved maple construction. For Raatikainen's complete gear history across Children of Bodom's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -3241,7 +3209,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Relentless Reckless Forever?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Relentless Reckless Forever (2011) — the same pedal established on Are You Dead Yet? (2005), now six years into settled familiarity. The double-kick authority on tracks like \"Shovel Knockout\" reflects the deepest Pearl Eliminator confidence of the CoB studio catalog."
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Relentless Reckless Forever (2011) — the same pedal that had debuted on Are You Dead Yet? (2005), now six years into settled familiarity. The Eliminator's cam geometry and chain-drive response were deeply familiar hardware by the Relentless Reckless Forever sessions, and the confidence is audible in the double-kick authority on tracks like \"Shovel Knockout.\" See the Jaska Raatikainen full kit guide for his complete pedal history."
               }
             },
             {
@@ -3249,7 +3217,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Relentless Reckless Forever?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China on Relentless Reckless Forever (2011). This was the same settled configuration established on Are You Dead Yet? (2005) and refined through Blooddrunk (2008)."
+                "text": "On Relentless Reckless Forever (2011), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same settled configuration established on Are You Dead Yet? (2005) and refined through Blooddrunk (2008). For cymbal history context, see the Blooddrunk drum setup article."
               }
             },
             {
@@ -3257,7 +3225,7 @@ export const articles = {
               "name": "How does Relentless Reckless Forever fit in the Children of Bodom drum setup arc?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Relentless Reckless Forever (2011) represents the Pearl Masters era at peak refinement — the Pearl Masters MCX shell construction and six years of Pearl Eliminator familiarity producing the most controlled and confident Pearl-era drum sound in CoB's catalog. It follows Blooddrunk (2008) and precedes Halo of Blood (2013) in the CoB discography."
+                "text": "Relentless Reckless Forever (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows Blooddrunk (2008) as the second full Nuclear Blast album and precedes Halo of Blood (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on Are You Dead Yet?, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the Jaska Raatikainen drummer profile and the Follow the Reaper drum setup for the full CoB arc."
               }
             }
           ]
@@ -3266,7 +3234,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "The Pearl Era at Peak Confidence: Relentless Reckless Forever",
-      "content": "*Relentless Reckless Forever* (2011) is the record that demonstrates Jaska Raatikainen's Pearl era at its most settled and confident. The Pearl Masters MCX shells, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal — six years of continuous live and studio use behind every performance decision — produced a drum sound with a control and deliberateness that is the hallmark of a drummer fully at home in his instrument and environment.\n\nWhat separates *Relentless Reckless Forever* from earlier Pearl-era records is not the gear change — the MCX is an evolution, not a revolution — but the accumulated experience that the MCX's improved attack clarity captures so cleanly. \"Shovel Knockout\" is the most direct demonstration: double-kick authority at 175 BPM with a mechanical confidence that only six years of Pearl Eliminator familiarity can produce.\n\n**For Drummers Studying Relentless Reckless Forever:**\nStart with \"Shovel Knockout\" for the Eliminator at full confidence: hear the double-kick pattern consistency and compare it to the *Blooddrunk* passages — the same gear, deeper familiarity. Then listen to \"Was It Worth It?\" for the K Custom ride in its natural role: warmer textural presence in the melodic architecture, contrasting with the A Custom crashes' bright cut on intensity peaks. The dynamic range between these two tracks captures the full capability of the Pearl MCX / Zildjian configuration.\n\nFor the complete picture of Jaska Raatikainen's gear arc — from the Tama Starclassic peak of *Hate Crew Deathroll* through the Pearl transition of *Are You Dead Yet?* and into the mature Pearl era of *Blooddrunk* and *Relentless Reckless Forever* — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Follow the Reaper drum setup article](/articles/follow-the-reaper-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
+      "content": "*Relentless Reckless Forever* (2011) is the record that demonstrates Jaska Raatikainen's Pearl era at its most settled and confident. The Pearl Masters MCX shells, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal — six years of continuous live and studio use behind every performance decision — produced a drum sound with a control and deliberateness that is the hallmark of a drummer fully at home in his instrument.\n\nWhat separates *Relentless Reckless Forever* from earlier Pearl-era records is not the gear change — the MCX is an evolution, not a revolution — but the accumulated experience that the MCX's improved attack clarity captures so cleanly. \"Shovel Knockout\" is the most direct demonstration: double-kick authority at 175 BPM with a mechanical confidence that only six years of Pearl Eliminator familiarity can produce.\n\n**For Drummers Studying Relentless Reckless Forever:**\nStart with \"Shovel Knockout\" for the Eliminator at full confidence: hear the double-kick pattern consistency and compare it to the *Blooddrunk* passages — the same gear, deeper familiarity. Then listen to \"Was It Worth It?\" for the K Custom ride in its natural role: warmer textural presence in the melodic architecture, contrasting with the A Custom crashes' bright cut on intensity peaks. The dynamic range between these two tracks captures the full capability of the Pearl MCX / Zildjian configuration.\n\nFor the complete picture of Jaska Raatikainen's gear arc — from the Tama Starclassic peak of *Hate Crew Deathroll* through the Pearl transition of *Are You Dead Yet?* and into the mature Pearl era of *Blooddrunk* and *Relentless Reckless Forever* — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Follow the Reaper drum setup article](/articles/follow-the-reaper-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
     }
   },
   "i-worship-chaos-drum-setup": {
@@ -3279,11 +3247,11 @@ export const articles = {
     "year": 2015,
     "genre": "Melodic Death Metal",
     "label": "Nuclear Blast",
-    "studio": "Sonic Pump Studios, Helsinki, Finland",
+    "studio": "Danger Johnny Studios, Helsinki",
     "producer": "Mikko Karmila",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "I Worship Chaos Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2015 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's I Worship Chaos (2015). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's ninth studio album.",
@@ -3299,19 +3267,19 @@ export const articles = {
     ],
     "ogImage": "/images/albums/i-worship-chaos-drums.webp",
     "intro": {
-      "title": "A New Producer, the Same Pearl Kit: The Drum Setup Behind I Worship Chaos",
-      "content": "Released on October 2, 2015, *I Worship Chaos* is Children of Bodom's ninth full-length album and the first to be produced by Mikko Karmila rather than longtime producer Anssi Kippo — a significant change in the studio process, even as Jaska Raatikainen's instrument stayed the same. Recorded at Sonic Pump Studios in Helsinki, the album documents a new production voice applied to a deeply settled Pearl Masters Premium Maple rig.\n\nFor Jaska Raatikainen, *I Worship Chaos* meant no gear changes: the Pearl Masters Premium Maple shells that had anchored his sound since *Are You Dead Yet?* (2005), the Zildjian A Custom and K Custom cymbal configuration, and the Pearl Eliminator double pedal all carried over unchanged from *Halo of Blood* (2013). What changed was who was behind the board — Karmila's fresh approach to Sonic Pump's acoustic environment brought a different perspective to mic placement and gain structure, even with entirely familiar equipment in the room.\n\nTracks like \"I Worship Chaos\" demonstrate the Pearl Eliminator's continued double-kick authority in a new production context, while \"Morrigan\" showcases the Pearl Masters kit's dynamic range across a more melodic arrangement. This article breaks down every component of Raatikainen's setup on *I Worship Chaos* — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the new production context that shaped CoB's ninth studio record.",
+      "title": "The Same Pearl Kit: The Drum Setup Behind I Worship Chaos",
+      "content": "Released on October 2, 2015, *I Worship Chaos* is Children of Bodom's ninth full-length album. Produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki, it finds Jaska Raatikainen on a deeply settled Pearl Masters Premium Maple rig.\n\nFor Jaska Raatikainen, *I Worship Chaos* meant no gear changes: the Pearl Masters Premium Maple shells that had anchored his sound since *Are You Dead Yet?* (2005), the Zildjian A Custom and K Custom cymbal configuration, and the Pearl Eliminator double pedal all carried over unchanged from *Halo of Blood* (2013).\n\nTracks like \"I Worship Chaos\" demonstrate the Pearl Eliminator's continued double-kick authority, while \"Morrigan\" showcases the Pearl Masters kit's dynamic range across a more melodic arrangement. This article breaks down every component of Raatikainen's setup on *I Worship Chaos* — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for CoB's ninth studio record.",
       "keyPoints": [
         "Released October 2, 2015 — ninth CoB studio album on Nuclear Blast",
         "Pearl Masters Premium Maple kit carried over unchanged from Halo of Blood (2013)",
-        "Produced by Mikko Karmila — new production voice after long Anssi Kippo tenure with CoB",
+        "Produced by Mikko Karmila — recorded at Danger Johnny Studios, Helsinki",
         "Zildjian A Custom and K Custom cymbals — the same settled setup running since Are You Dead Yet? (2005)",
         "Pearl Eliminator double pedal — a decade of continuous use behind the double-kick work",
-        "\"I Worship Chaos\" and \"Morrigan\" document the Pearl setup across aggressive and melodic contexts under new production"
+        "\"I Worship Chaos\" and \"Morrigan\" document the Pearl setup across aggressive and melodic contexts"
       ]
     },
     "drumKit": {
-      "title": "Pearl Masters Premium Maple: Unchanged Under a New Producer",
+      "title": "Pearl Masters Premium Maple: Unchanged from Halo of Blood",
       "brand": "Pearl",
       "model": "Pearl Masters Premium Maple",
       "finish": "Custom finish",
@@ -3329,13 +3297,13 @@ export const articles = {
         ],
         "shells": "Six-ply all-maple shell construction — Pearl Masters Premium Maple grade"
       },
-      "description": "For *I Worship Chaos*, Jaska Raatikainen played the same Pearl Masters Premium Maple configuration that had defined his studio work across *Are You Dead Yet?* (2005), *Blooddrunk* (2008), and *Halo of Blood* (2013). The Pearl Masters Premium Maple's six-ply all-maple shell construction remained the tonal foundation it had always been: focused attack, warm tom body, and the shell resonance that lets fills function as melodic countermelodies rather than pure rhythmic punctuation.\n\nWhat changed on *I Worship Chaos* was the room's ears rather than the instrument: Mikko Karmila, producing his first Children of Bodom album at Sonic Pump Studios, brought a new approach to capturing the Pearl Masters shells that Anssi Kippo had recorded across four previous albums. The kit itself required no adjustment period — Raatikainen's decade of familiarity with the Premium Maple shells meant the only new variable in the session was the production perspective.\n\nThe double bass drum configuration maintained the 22\" x 18\" kick drum dimensions that had anchored every Pearl-era recording, giving \"I Worship Chaos\" the same sustained double-kick foundation heard on prior albums, now filtered through Karmila's different mic placement and gain staging. The tom spread continued the compact CoB configuration, tracking Alexi Laiho's guitar lines and Janne Wirman's keyboard runs with the same melodic fill vocabulary refined over the preceding decade.",
+      "description": "For *I Worship Chaos*, Jaska Raatikainen played the same Pearl Masters Premium Maple configuration that had defined his studio work across *Are You Dead Yet?* (2005), *Blooddrunk* (2008), and *Halo of Blood* (2013). The Pearl Masters Premium Maple's six-ply all-maple shell construction remained the tonal foundation it had always been: focused attack, warm tom body, and the shell resonance that lets fills function as melodic countermelodies rather than pure rhythmic punctuation.\n\nThe kit itself required no adjustment period after Raatikainen's decade of familiarity with the Premium Maple shells.\n\nThe double bass drum configuration maintained the 22\" x 18\" kick drum dimensions that had anchored every Pearl-era recording, giving \"I Worship Chaos\" the same sustained double-kick foundation heard on prior albums. The tom spread continued the compact CoB configuration, tracking Alexi Laiho's guitar lines and Janne Wirman's keyboard runs with the same melodic fill vocabulary refined over the preceding decade.",
       "notes": [
         "Pearl Masters Premium Maple — unchanged from Halo of Blood (2013), no shell adjustments needed",
-        "First session with new producer Mikko Karmila — a production change, not a gear change",
+        "Produced by Mikko Karmila at Danger Johnny Studios, Helsinki — no gear change from the previous album",
         "Double 22\" x 18\" bass drums maintained — continuity in double-kick architecture across a decade of Pearl use",
         "Compact tom spread (10\", 12\", 14\", 16\") continues the melodic fill language refined since Hatebreeder",
-        "Kit fully familiar going into the session — the only new variable was Karmila's production approach"
+        "Kit fully familiar going into the session after a decade of Pearl Masters use"
       ],
       "estimatedValue": "$2,500–4,500 (Pearl Masters Premium Maple shell pack, 2015)"
     },
@@ -3345,13 +3313,13 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Pearl Masters Premium Maple-grade construction",
-      "description": "Raatikainen's snare on *I Worship Chaos* was the same Pearl Masters maple model that had served *Halo of Blood* — a 14\" x 5.5\" shell delivering the focused crack and controlled sustain that had defined the CoB snare voice for a decade.\n\nThe snare's character was unchanged from prior Pearl-era albums; what differed was Mikko Karmila's treatment of it. Producing his first Children of Bodom record, Karmila brought fresh ears and a new post-processing approach to a snare sound Anssi Kippo had captured identically across four previous albums.\n\nThe album's dynamic demands — from \"I Worship Chaos\"'s aggressive verse passages to \"Morrigan\"'s more measured arrangement — required the Pearl Masters snare to serve across the same dynamic range that had characterized CoB's musical approach throughout their career. Its focused attack served the aggressive sections while remaining capable of the ghost-note nuance the softer, more melodic passages demanded.",
+      "description": "Raatikainen's snare on *I Worship Chaos* was the same Pearl Masters maple model that had served *Halo of Blood* — a 14\" x 5.5\" shell delivering the focused crack and controlled sustain that had defined the CoB snare voice for a decade.\n\nThe snare's character was unchanged from prior Pearl-era albums.\n\nThe album's dynamic demands — from \"I Worship Chaos\"'s aggressive verse passages to \"Morrigan\"'s more measured arrangement — required the Pearl Masters snare to serve across the same dynamic range that had characterized CoB's musical approach throughout their career. Its focused attack served the aggressive sections while remaining capable of the ghost-note nuance the softer, more melodic passages demanded.",
       "tuningSetting": "Medium-bright — attack priority maintained for aggressive passages, controlled body for dynamic range",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$400–620 (Pearl Masters Premium Maple snare, 2015)"
     },
     "cymbals": {
-      "title": "Zildjian A Custom: Settled Configuration Under a New Producer",
+      "title": "Zildjian A Custom: Settled Configuration",
       "brand": "Zildjian",
       "series": "Zildjian A Custom / Zildjian K Custom",
       "setup": [
@@ -3371,7 +3339,7 @@ export const articles = {
           "type": "Crash",
           "model": "Zildjian A Custom 18\" Crash",
           "position": "Right of rack toms",
-          "notes": "Fuller crash character unchanged — bright cut in Karmila's new production approach"
+          "notes": "Fuller crash character unchanged from prior Pearl-era albums"
         },
         {
           "type": "Ride",
@@ -3386,7 +3354,7 @@ export const articles = {
           "notes": "Bright China accent, the same structural riff-transition marker used since Blooddrunk"
         }
       ],
-      "description": "Jaska Raatikainen's Zildjian A Custom and K Custom cymbal setup on *I Worship Chaos* was carried over without modification from *Halo of Blood* (2013) — the same configuration that had first appeared on *Are You Dead Yet?* (2005) and been refined through *Blooddrunk* (2008), now in its tenth year of continuous use.\n\nThe Zildjian A Custom's bright, cutting character remained the correct tool for CoB's dense, keyboard-driven production: the 14\" hi-hats and 17\"/18\" crashes registered clearly against Janne Wirman's synth layers exactly as they had on the three previous Pearl-era albums. Mikko Karmila's production debut with the band meant a new approach to capturing that cymbal voice, but the cymbals themselves needed no adjustment.\n\nThe settled familiarity of the A Custom / K Custom setup — a decade of continuous use by *I Worship Chaos* — provided a stable reference point during the change in production team: the cymbal configuration was known, trusted, and fully integrated with Raatikainen's playing vocabulary, allowing Karmila to focus on his approach to the room rather than any new instrument.\n\nOn *I Worship Chaos* tracks like \"I Worship Chaos\" and \"Morrigan,\" the K Custom ride's darker bell tone continued its role as the warmer counterpoint to the brighter A Custom crashes, the same balance heard across every Pearl-era CoB album since 2005.",
+      "description": "Jaska Raatikainen's Zildjian A Custom and K Custom cymbal setup on *I Worship Chaos* was carried over without modification from *Halo of Blood* (2013) — the same configuration that had first appeared on *Are You Dead Yet?* (2005) and been refined through *Blooddrunk* (2008), now in its tenth year of continuous use.\n\nThe Zildjian A Custom's bright, cutting character remained the correct tool for CoB's dense, keyboard-driven production: the 14\" hi-hats and 17\"/18\" crashes registered clearly against Janne Wirman's synth layers exactly as they had on the three previous Pearl-era albums. The cymbals themselves needed no adjustment.\n\nThe settled familiarity of the A Custom / K Custom setup — a decade of continuous use by *I Worship Chaos* — meant the cymbal configuration was known, trusted, and fully integrated with Raatikainen's playing vocabulary.\n\nOn *I Worship Chaos* tracks like \"I Worship Chaos\" and \"Morrigan,\" the K Custom ride's darker bell tone continued its role as the warmer counterpoint to the brighter A Custom crashes, the same balance heard across every Pearl-era CoB album since 2005.",
       "estimatedValue": "$1,500–2,100 (full Zildjian A Custom / K Custom setup, 2015)"
     },
     "hardware": {
@@ -3397,7 +3365,7 @@ export const articles = {
           "brand": "Pearl",
           "model": "Pearl Eliminator Double Pedal",
           "notes": "A decade into the Pearl endorsement — the most deeply familiar pedal in Raatikainen's career",
-          "description": "The Pearl Eliminator double pedal on *I Worship Chaos* represented ten years of continuous use since *Are You Dead Yet?* (2005) — the Eliminator's cam geometry and chain-drive response were completely second nature by this point, unaffected by the change in producer.\n\n\"I Worship Chaos\" and the album's other demanding double-kick tracks show the Eliminator at full authority — sustained double-kick patterns delivered with the mechanical precision that a decade of familiarity produces. Mikko Karmila's new production approach captured that precision from a fresh perspective, but the pedal itself required no adjustment going into the session.\n\nThe Pearl Eliminator's chain-drive system remained one of the most reliable in Raatikainen's arsenal — its consistent mechanical response across velocities well suited to CoB's demanding double-kick material. \"I Worship Chaos\" and \"Morrigan\" both demonstrate the pedal's capability across the album's aggressive and melodic contexts alike."
+          "description": "The Pearl Eliminator double pedal on *I Worship Chaos* represented ten years of continuous use since *Are You Dead Yet?* (2005) — the Eliminator's cam geometry and chain-drive response were completely second nature by this point.\n\n\"I Worship Chaos\" and the album's other demanding double-kick tracks show the Eliminator at full authority — sustained double-kick patterns delivered with the mechanical precision that a decade of familiarity produces. The pedal itself required no adjustment going into the session.\n\nThe Pearl Eliminator's chain-drive system remained one of the most reliable in Raatikainen's arsenal — its consistent mechanical response across velocities well suited to CoB's demanding double-kick material. \"I Worship Chaos\" and \"Morrigan\" both demonstrate the pedal's capability across the album's aggressive and melodic contexts alike."
         },
         {
           "type": "Sticks",
@@ -3426,14 +3394,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Karmila at Sonic Pump: A New Production Voice, a Familiar Kit",
-      "content": "*I Worship Chaos* was the first Children of Bodom album produced by Mikko Karmila rather than Anssi Kippo — a significant production change applied to an entirely unchanged Pearl Masters Premium Maple setup. Recorded at Sonic Pump Studios, Helsinki — the same room that had hosted *Blooddrunk* (2008), *Relentless Reckless Forever* (2011), and *Halo of Blood* (2013) — the album brought fresh ears to an established environment and a well-known instrument.\n\n**Karmila vs. Kippo at Sonic Pump:**\nMikko Karmila's approach to the Sonic Pump acoustic environment differed from Kippo's established blueprint. Karmila brought a different perspective to mic placement and gain structure for the same Pearl Masters shells and Zildjian A Custom cymbals that Kippo had recorded across four previous albums. The result is a drum sound on *I Worship Chaos* with a different character from the Kippo-era Sonic Pump recordings, despite identical gear.\n\n**A Familiar Kit Under New Ears:**\nWith no gear changes to account for, Karmila's production process could focus entirely on his own approach to the room rather than tone-chasing an unfamiliar instrument. The Pearl Masters shells' attack-forward character and the Eliminator's established double-kick response gave him a known quantity to build around.\n\n**Cymbal Balance Under New Production:**\nThe Zildjian A Custom / K Custom cymbal configuration's bright character was captured with Karmila's own mic placement and gain choices, producing a slightly different high-end presence than Kippo's treatment while the underlying cymbal voice itself remained unchanged.",
-      "keyTechniques": [
-        "Mikko Karmila production debut on CoB — new approach to Sonic Pump acoustic environment",
-        "Identical Pearl Masters gear to Halo of Blood eliminates any tone-chasing in the session",
-        "Kick EQ treatment applied to the same Eliminator/Powerstroke 3 combination used on prior Pearl-era albums",
-        "A Custom/K Custom cymbal balance captured fresh by a new producer, unchanged in the cymbals themselves"
-      ]
+      "title": "Production credits",
+      "content": "*I Worship Chaos* was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki."
     },
     "trackAnalysis": [
       {
@@ -3441,12 +3403,12 @@ export const articles = {
         "bpm": "165",
         "signature": "4/4",
         "highlights": [
-          "Title track — primary showcase for the Pearl Masters kit under a new producer",
+          "Title track — primary showcase for the Pearl Masters kit on the album",
           "Pearl Eliminator double pedal at a decade of command: consistent, high-velocity double-kick patterns",
-          "A Custom hi-hat articulation at 165 BPM — settled familiarity carried straight through the producer change",
-          "Tom fills track Alexi Laiho's guitar lines — Pearl Masters tom voicing unchanged from the Kippo-era records"
+          "A Custom hi-hat articulation at 165 BPM — settled familiarity from a decade of use",
+          "Tom fills track Alexi Laiho's guitar lines — Pearl Masters tom voicing unchanged from the previous album"
         ],
-        "gearNotes": "The title track is the primary reference for the settled Pearl Masters sound under Mikko Karmila's new production approach — compare the tom fill character to Halo of Blood to hear how little the instrument itself changed."
+        "gearNotes": "The title track is the primary reference for the settled Pearl Masters sound on this album — compare the tom fill character to Halo of Blood to hear how little the instrument itself changed."
       },
       {
         "track": "Morrigan",
@@ -3458,7 +3420,7 @@ export const articles = {
           "Ghost note snare work demonstrates the Pearl Masters snare's dynamic range across soft passages",
           "Dynamic contrast with title track showcases the full range of a decade-settled Pearl Masters kit"
         ],
-        "gearNotes": "\"Morrigan\" is the track where the Pearl Masters kit's melodic side is clearest — the same warm, controlled tom resonance heard across every album since Are You Dead Yet?, now captured by a new production ear."
+        "gearNotes": "\"Morrigan\" is the track where the Pearl Masters kit's melodic side is clearest — the same warm, controlled tom resonance heard across every album since Are You Dead Yet?."
       }
     ],
     "faq": [
@@ -3476,12 +3438,12 @@ export const articles = {
       },
       {
         "question": "How does I Worship Chaos differ from earlier CoB albums in drum sound?",
-        "answer": "*I Worship Chaos* (2015) is the first CoB album produced by Mikko Karmila rather than Anssi Kippo, but the instrument itself did not change — Raatikainen continued playing the same Pearl Masters Premium Maple kit, Zildjian A Custom/K Custom cymbals, and Pearl Eliminator pedal used since *Are You Dead Yet?* (2005). Karmila's fresh approach to Sonic Pump Studios gives the album a different production character from the Kippo-era records, even with identical gear. For the full arc, see the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) and the [Hate Crew Deathroll drum setup](/articles/hate-crew-deathroll-drum-setup)."
+        "answer": "*I Worship Chaos* (2015) was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki. The instrument did not change from the previous album — Raatikainen continued playing the same Pearl Masters Premium Maple kit, Zildjian A Custom/K Custom cymbals, and Pearl Eliminator pedal used since *Are You Dead Yet?* (2005). For the full arc, see the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) and the [Hate Crew Deathroll drum setup](/articles/hate-crew-deathroll-drum-setup)."
       }
     ],
     "evolution": {
-      "title": "A Settled Pearl Kit Under New Production: I Worship Chaos in the CoB Gear Arc",
-      "content": "*I Worship Chaos* (2015) continues Jaska Raatikainen's Pearl Masters Premium Maple configuration into a second decade of use, with the only meaningful change being the arrival of producer Mikko Karmila at Sonic Pump Studios.\n\n**The Pearl Masters Decade (2005–2015):**\nFrom *Are You Dead Yet?* (2005) through *Halo of Blood* (2013) and now *I Worship Chaos* (2015), Raatikainen's Pearl Masters Premium Maple kit defined CoB's drum sound across the band's Nuclear Blast era. The Pearl Eliminator double pedal anchored the double-kick work; the Zildjian A Custom and K Custom cymbals provided the bright, articulate cymbal voice across all these albums.\n\n**The Production Change (2015):**\n*I Worship Chaos* introduced Mikko Karmila as producer, replacing Anssi Kippo's decade-long tenure behind the board. The Pearl Masters kit, the Zildjian cymbal configuration, and the Pearl Eliminator pedal were all retained exactly as they had been on *Halo of Blood* — the album documents a change in production perspective, not a change in instrument.\n\n**The Final CoB Chapter:**\n*I Worship Chaos* was followed by *Hexed* (2019) — CoB's final studio album before Alexi Laiho's passing in December 2020 brought the band to an end. The same Pearl Masters setup that carried through *I Worship Chaos* continued through that final chapter of the band's recording history.",
+      "title": "A Settled Pearl Kit: I Worship Chaos in the CoB Gear Arc",
+      "content": "*I Worship Chaos* (2015) continues Jaska Raatikainen's Pearl Masters Premium Maple configuration into a second decade of use.\n\n**The Pearl Masters Decade (2005–2015):**\nFrom *Are You Dead Yet?* (2005) through *Halo of Blood* (2013) and now *I Worship Chaos* (2015), Raatikainen's Pearl Masters Premium Maple kit defined CoB's drum sound across the band's Nuclear Blast era. The Pearl Eliminator double pedal anchored the double-kick work; the Zildjian A Custom and K Custom cymbals provided the bright, articulate cymbal voice across all these albums.\n\n**Production (2015):**\n*I Worship Chaos* was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki. The Pearl Masters kit, the Zildjian cymbal configuration, and the Pearl Eliminator pedal were all retained exactly as they had been on *Halo of Blood*.\n\n**The Final CoB Chapter:**\n*I Worship Chaos* was followed by *Hexed* (2019) — CoB's final studio album before Alexi Laiho's passing in December 2020 brought the band to an end. The same Pearl Masters setup that carried through *I Worship Chaos* continued through that final chapter of the band's recording history.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -3581,7 +3543,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -3652,7 +3614,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on I Worship Chaos?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On I Worship Chaos (2015), Jaska Raatikainen played Pearl Masters Premium Maple drums — the same configuration that had defined his studio work since Are You Dead Yet? (2005), carried over unchanged from Halo of Blood (2013)."
+                "text": "On I Worship Chaos (2015), Jaska Raatikainen played Pearl Masters Premium Maple drums — the same configuration that had defined his studio work since Are You Dead Yet? (2005), carried over unchanged from Halo of Blood (2013). The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"). For Raatikainen's complete gear history across Children of Bodom's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -3660,7 +3622,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on I Worship Chaos?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on I Worship Chaos (2015) — the same pedal in use since Are You Dead Yet? (2005), by this point a decade into total familiarity, documented in the album's double-kick passages."
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on I Worship Chaos (2015) — the same pedal in use since Are You Dead Yet? (2005), by this point a decade into total familiarity. The Eliminator's cam geometry and chain-drive response are audible at full authority on the \"I Worship Chaos\" title track. See the Halo of Blood drum setup for the pedal's prior-album context."
               }
             },
             {
@@ -3668,7 +3630,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on I Worship Chaos?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen retained the Zildjian A Custom and K Custom configuration on I Worship Chaos (2015) — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. The A Custom / K Custom setup was the same settled configuration in place since Are You Dead Yet? (2005)."
+                "text": "On I Worship Chaos (2015), Jaska Raatikainen used the Zildjian A Custom and K Custom cymbal configuration — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same settled configuration in place since Are You Dead Yet? (2005), unchanged from Halo of Blood (2013). For cymbal context across CoB's career, see the Blooddrunk drum setup article."
               }
             },
             {
@@ -3676,7 +3638,7 @@ export const articles = {
               "name": "How does I Worship Chaos differ from earlier CoB albums in drum sound?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "I Worship Chaos (2015) is the first CoB album produced by Mikko Karmila rather than Anssi Kippo, but the instrument itself did not change — Raatikainen continued playing the same Pearl Masters Premium Maple kit, Zildjian A Custom/K Custom cymbals, and Pearl Eliminator pedal. Karmila's fresh approach to Sonic Pump Studios gives the album a different production character from the Kippo-era records, even with identical gear."
+                "text": "I Worship Chaos (2015) was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki. The instrument did not change from the previous album — Raatikainen continued playing the same Pearl Masters Premium Maple kit, Zildjian A Custom/K Custom cymbals, and Pearl Eliminator pedal used since Are You Dead Yet? (2005). For the full arc, see the Follow the Reaper drum setup and the Hate Crew Deathroll drum setup."
               }
             }
           ]
@@ -3684,8 +3646,8 @@ export const articles = {
       ]
     },
     "conclusion": {
-      "title": "New Ears, Same Kit: I Worship Chaos and the Settled Pearl Era",
-      "content": "*I Worship Chaos* (2015) is a record defined by a change in production rather than a change in instrument. Mikko Karmila's arrival at Sonic Pump Studios, replacing Anssi Kippo's decade-long tenure, brought a fresh perspective to a Pearl Masters Premium Maple setup, Zildjian A Custom/K Custom cymbal configuration, and Pearl Eliminator double pedal that had already been fully settled since *Are You Dead Yet?* (2005).\n\nWhat makes *I Worship Chaos* worth studying as a drum record is precisely this contrast: a seasoned drummer bringing a decade-familiar instrument to a familiar room with a new producer, and the subtle sonic shift that results from a fresh set of ears rather than new gear. The Pearl Masters shells' attack-forward character, the Eliminator's confident double-kick response, and Karmila's approach to capturing both produced a drum sound that is unambiguously CoB — the neoclassical fill language, the double-kick authority, the dynamic architecture are all present, carried forward unchanged from the Kippo-era records.\n\n**For Drummers Studying I Worship Chaos:**\nStart with \"I Worship Chaos\" to hear the settled Pearl Masters sound under new production: compare the tom fill character and kick presence directly to \"Waste of Skin\" from *Halo of Blood* to hear how little the instrument itself changed. Then listen to \"Morrigan\" for the Pearl kit's melodic side, the same warm, controlled tom resonance heard throughout the Pearl era, now captured with Karmila's different mic placement and gain structure.\n\nFor the complete picture of Jaska Raatikainen's gear arc — from the Tama era through the decade-long Pearl Masters period that continues here — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Follow the Reaper drum setup article](/articles/follow-the-reaper-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
+      "title": "Same Kit: I Worship Chaos and the Settled Pearl Era",
+      "content": "*I Worship Chaos* (2015) is a record defined by continuity of instrument. Produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki, it features a Pearl Masters Premium Maple setup, Zildjian A Custom/K Custom cymbal configuration, and Pearl Eliminator double pedal that had already been fully settled since *Are You Dead Yet?* (2005).\n\nWhat makes *I Worship Chaos* worth studying as a drum record is precisely this continuity: a seasoned drummer playing a decade-familiar instrument. The Pearl Masters shells' attack-forward character and the Eliminator's confident double-kick response produced a drum sound that is unambiguously CoB — the neoclassical fill language, the double-kick authority, the dynamic architecture are all present, carried forward unchanged from the previous album.\n\n**For Drummers Studying I Worship Chaos:**\nStart with \"I Worship Chaos\" to hear the settled Pearl Masters sound: compare the tom fill character and kick presence directly to \"Waste of Skin\" from *Halo of Blood* to hear how little the instrument itself changed. Then listen to \"Morrigan\" for the Pearl kit's melodic side, the same warm, controlled tom resonance heard throughout the Pearl era.\n\nFor the complete picture of Jaska Raatikainen's gear arc — from the Tama era through the ten-year Pearl Masters period that continues here — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Follow the Reaper drum setup article](/articles/follow-the-reaper-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
     }
   },
   "halo-of-blood-drum-setup": {
@@ -3701,11 +3663,11 @@ export const articles = {
     "genre": "Melodic Death Metal",
     "country": "Finland",
     "label": "Nuclear Blast",
-    "studio": "Sonic Pump Studios, Helsinki, Finland",
-    "producer": "Anssi Kippo",
+    "studio": "Danger Johnny Studios, Helsinki, and Petrax Studios, Hollola",
+    "producer": "Mikko Karmila; vocal production by Peter Tägtgren",
     "isAlbumArticle": true,
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Halo of Blood Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2013 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Halo of Blood (2013). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's eighth studio album.",
@@ -3722,10 +3684,10 @@ export const articles = {
     "ogImage": "/images/albums/halo-of-blood-drums.webp",
     "intro": {
       "title": "The Pearl Era's Final Word: The Drum Kit Behind Halo of Blood",
-      "content": "Released on June 7, 2013, Halo of Blood is Children of Bodom's eighth full-length album and, in hindsight, the closing chapter of Jaska Raatikainen's decade-long Pearl Masters relationship. Recorded once again at Sonic Pump Studios in Helsinki with longtime producer Anssi Kippo, the album arrived two years after Relentless Reckless Forever (2011) and delivered a drum performance built on total familiarity with every piece of hardware in Raatikainen's rig.\n\nFor Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Nuclear Blast era.\n\nOpener \"Waste of Skin\" throws the full Pearl Eliminator authority at the listener from the first bar, while the title track \"Halo of Blood\" balances that aggression with the melodic tom phrasing that has defined Raatikainen's playing since Hatebreeder (1999). This article breaks down every component of Raatikainen's setup on Halo of Blood — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the Sonic Pump Studios session that carried the settled Pearl Masters decade into I Worship Chaos (2015) and beyond.",
+      "content": "Released on June 7, 2013, Halo of Blood is Children of Bodom's eighth full-length album and, in hindsight, the closing chapter of Jaska Raatikainen's ten-year Pearl Masters relationship. Produced by Mikko Karmila, with vocal production by Peter Tägtgren, and recorded at Danger Johnny Studios in Helsinki and Petrax Studios in Hollola, the album arrived two years after Relentless Reckless Forever (2011) and delivered a drum performance built on total familiarity with every piece of hardware in Raatikainen's rig.\n\nFor Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Nuclear Blast era.\n\nOpener \"Waste of Skin\" throws the full Pearl Eliminator authority at the listener from the first bar, while the title track \"Halo of Blood\" balances that aggression with the melodic tom phrasing that has defined Raatikainen's playing since Hatebreeder (1999). This article breaks down every component of Raatikainen's setup on Halo of Blood — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that carried the settled Pearl Masters decade into I Worship Chaos (2015) and beyond.",
       "keyPoints": [
         "Released June 7, 2013 — Children of Bodom's eighth studio album on Nuclear Blast",
-        "Recorded at Sonic Pump Studios, Helsinki, with producer Anssi Kippo — the same team behind Blooddrunk and Relentless Reckless Forever",
+        "Produced by Mikko Karmila, with vocal production by Peter Tägtgren — recorded at Danger Johnny Studios, Helsinki, and Petrax Studios, Hollola",
         "Pearl Masters MCX kit carried over unchanged from Relentless Reckless Forever (2011) — the Pearl era's final configuration",
         "Zildjian A Custom and K Custom cymbals — the same settled setup running since Are You Dead Yet? (2005)",
         "Pearl Eliminator double pedal — eight years of continuous use behind the double-kick work on \"Waste of Skin\"",
@@ -3751,10 +3713,9 @@ export const articles = {
         ],
         "shells": "MCX multi-ply maple construction — Pearl Masters MCX grade"
       },
-      "description": "For Halo of Blood, Jaska Raatikainen played the identical Pearl Masters MCX configuration that had defined Relentless Reckless Forever (2011) — the same twin 22\" x 18\" bass drums, the same compact 10\"/12\" rack tom and 14\"/16\" floor tom spread, and the same MCX multi-ply maple shell construction. After the Premium Maple-to-MCX evolution documented across Are You Dead Yet? and Blooddrunk, there was simply nothing left to refine: the MCX shells had already reached the attack-forward, tightly controlled voice that suited CoB's melodic death metal arrangements.\n\nAt Sonic Pump Studios, Anssi Kippo's fourth session with this exact Pearl configuration meant zero adjustment period — mic placement, gain staging, and EQ treatment for the MCX shells were fully solved problems by 2013. That institutional knowledge is audible in how quickly the kit sits in the mix on Halo of Blood: no track requires the shells to be reintroduced to the listener, because the sound is already a known quantity from three prior albums.\n\nThe double bass drum setup carried the album's most demanding passages, particularly on opener \"Waste of Skin,\" where the MCX shells' controlled sustain kept the kick drums articulate even at the track's highest tempo. The tom spread continued to serve Raatikainen's melodic fill vocabulary — phrases that track Janne Wirman's keyboard lines and Alexi Laiho's guitar work with the same compositional precision established across the entire Pearl era.",
+      "description": "For Halo of Blood, Jaska Raatikainen played the identical Pearl Masters MCX configuration that had defined Relentless Reckless Forever (2011) — the same twin 22\" x 18\" bass drums, the same compact 10\"/12\" rack tom and 14\"/16\" floor tom spread, and the same MCX multi-ply maple shell construction. After the Premium Maple-to-MCX evolution documented across Are You Dead Yet? and Blooddrunk, there was simply nothing left to refine: the MCX shells had already reached the attack-forward, tightly controlled voice that suited CoB's melodic death metal arrangements.\n\nThe double bass drum setup carried the album's most demanding passages, particularly on opener \"Waste of Skin,\" where the MCX shells' controlled sustain kept the kick drums articulate even at the track's highest tempo. The tom spread continued to serve Raatikainen's melodic fill vocabulary — phrases that track Janne Wirman's keyboard lines and Alexi Laiho's guitar work with the same compositional precision established across the entire Pearl era.",
       "notes": [
         "Pearl Masters MCX — unchanged from Relentless Reckless Forever, no shell adjustments needed",
-        "Fourth consecutive Kippo-produced Sonic Pump session with this exact kit — zero adjustment period",
         "Double 22\" x 18\" bass drums drive \"Waste of Skin\" — the album's fastest, most demanding track",
         "Compact tom spread (10\", 12\", 14\", 16\") continues the melodic fill language refined since Hatebreeder",
         "Pearl Masters MCX configuration carried forward unchanged through I Worship Chaos (2015) and Hexed (2019)"
@@ -3767,7 +3728,7 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" MCX Snare",
       "size": "14\" x 5.5\"",
       "shell": "MCX maple — Pearl Masters-grade construction",
-      "description": "Raatikainen's snare on Halo of Blood was the same Pearl Masters MCX model that had served Relentless Reckless Forever — a 14\" x 5.5\" maple shell delivering the focused crack and controlled sustain that had become the default CoB snare voice by 2013. No tuning philosophy changed between the two albums; the snare's role across \"Waste of Skin\"'s high-velocity backbeat work and the more measured verses of \"Transference\" required the same attack-forward, cleanly defined character established years earlier.\n\nKippo's treatment of the MCX snare at Sonic Pump Studios reflected eight years of accumulated knowledge with Raatikainen's Pearl gear: close-miked signal with compression and EQ dialed to a sound the production team had already committed to tape three times before. The result is a snare tone that sits in the mix with total confidence rather than experimentation.",
+      "description": "Raatikainen's snare on Halo of Blood was the same Pearl Masters MCX model that had served Relentless Reckless Forever — a 14\" x 5.5\" maple shell delivering the focused crack and controlled sustain that had become the default CoB snare voice by 2013. No tuning philosophy changed between the two albums; the snare's role across \"Waste of Skin\"'s high-velocity backbeat work and the more measured verses of \"Transference\" required the same attack-forward, cleanly defined character established years earlier.",
       "tuningSetting": "Medium-bright — attack priority maintained for aggressive passages, controlled body for dynamic range",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$400–620 (Pearl Masters MCX snare, 2013)"
@@ -3848,14 +3809,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Sonic Pump: The Pearl Era's Last Session",
-      "content": "Halo of Blood was the fourth Children of Bodom album recorded at Sonic Pump Studios in Helsinki with producer Anssi Kippo — and, though no one knew it at the time, the last one to feature the Pearl Masters MCX kit that had defined the room's drum sound since Are You Dead Yet? (2005). By 2013, the Kippo/Sonic Pump/Pearl combination was as close to a solved equation as CoB's studio process had ever been.\n\nA Fully Solved Pearl Sound: With identical gear to Relentless Reckless Forever and a fourth consecutive session in the same room, Kippo's mic placement and signal chain for the MCX shells required no experimentation. The attack-forward transient of the MCX kit translated to tape with the same clarity as it had in 2011, allowing the production focus to shift entirely to performance rather than tone-chasing.\n\nDouble-Kick Treatment at Full Maturity: \"Waste of Skin\"'s relentless double-kick passages received the same EQ approach as Relentless Reckless Forever's \"Shovel Knockout\" — attack transient prioritized for intelligibility, low end managed to avoid competing with Janne Wirman's keyboard bass content. The Powerstroke 3 heads' well-understood character required minimal correction.\n\nCymbal Balance in a Known Room: The A Custom/K Custom balance that Kippo had refined across three prior albums carried over exactly: A Custom brightness in the high-mid register, K Custom ride warmth reserved for the more melodic passages like \"Transference\" and \"Damaged Beyond Repair.\"",
-      "keyTechniques": [
-        "Fourth consecutive CoB album at Sonic Pump with Kippo — mic placement and signal chain fully solved",
-        "Identical Pearl MCX gear to Relentless Reckless Forever eliminates any tone-chasing in the session",
-        "Kick EQ treatment mirrors the established Eliminator/Powerstroke 3 approach from prior Pearl-era albums",
-        "A Custom/K Custom cymbal balance carried over unchanged from three previous Sonic Pump sessions"
-      ]
+      "title": "Production credits",
+      "content": "Halo of Blood was produced by Mikko Karmila, with vocal production by Peter Tägtgren, and recorded at Danger Johnny Studios in Helsinki and Petrax Studios in Hollola."
     },
     "trackAnalysis": [
       {
@@ -3903,7 +3858,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "The Pearl Era's Last Word: Halo of Blood in the CoB Gear Arc",
-      "content": "Halo of Blood (2013) occupies a distinct place in Jaska Raatikainen's gear history: the only Pearl-era CoB album that introduced no new equipment whatsoever, arriving as the pure consolidation of everything established across Are You Dead Yet? (2005), Blooddrunk (2008), and Relentless Reckless Forever (2011).\n\nThe Pearl Masters Decade, Completed (2005–2013): From the Premium Maple debut on Are You Dead Yet? through the MCX refinement on Relentless Reckless Forever, Raatikainen's Pearl Masters kit had spent eight years evolving toward its most controlled, attack-forward voice. Halo of Blood is the record that simply plays that finished instrument, with the Zildjian A Custom/K Custom cymbals and Pearl Eliminator pedal equally settled.\n\nCarrying Forward (2015 and Beyond): That same Pearl Masters kit, cymbal configuration, and pedal carried forward unchanged into I Worship Chaos (2015) — the only real change on that record was a new producer, Mikko Karmila, replacing Anssi Kippo. The Pearl Masters setup remained Raatikainen's instrument all the way through Hexed (2019), the band's final album. See the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup) for the full account of that album.",
+      "content": "Halo of Blood (2013) occupies a distinct place in Jaska Raatikainen's gear history: the only Pearl-era CoB album that introduced no new equipment whatsoever, arriving as the pure consolidation of everything established across Are You Dead Yet? (2005), Blooddrunk (2008), and Relentless Reckless Forever (2011).\n\nThe Pearl Masters Decade, Completed (2005–2013): From the Premium Maple debut on Are You Dead Yet? through the MCX refinement on Relentless Reckless Forever, Raatikainen's Pearl Masters kit had spent eight years evolving toward its most controlled, attack-forward voice. Halo of Blood is the record that simply plays that finished instrument, with the Zildjian A Custom/K Custom cymbals and Pearl Eliminator pedal equally settled.\n\nCarrying Forward (2015 and Beyond): That same Pearl Masters kit, cymbal configuration, and pedal carried forward unchanged into I Worship Chaos (2015). The Pearl Masters setup remained Raatikainen's instrument all the way through Hexed (2019), the band's final album. See the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup) for the full account of that album.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -3995,7 +3950,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-06",
-          "dateModified": "2026-07-06"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -4070,7 +4025,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Halo of Blood?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Halo of Blood (2013), Jaska Raatikainen used Pearl Masters MCX drums — the identical shell configuration from Relentless Reckless Forever (2011), carried over unchanged. The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\")."
+                "text": "On Halo of Blood (2013), Jaska Raatikainen used Pearl Masters MCX drums — the identical shell configuration that had defined Relentless Reckless Forever (2011), carried over without changes. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\") in the MCX's multi-ply maple construction. For Raatikainen's complete gear history across Children of Bodom's career, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -4078,7 +4033,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Halo of Blood?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Halo of Blood (2013) — the same pedal established on Are You Dead Yet? (2005), by this point eight years into total familiarity. The double-kick authority on \"Waste of Skin\" reflects the deepest Eliminator confidence of Raatikainen's Pearl-era catalog."
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Halo of Blood (2013) — the same pedal in use since Are You Dead Yet? (2005), by this point eight years into total familiarity. The Eliminator's cam geometry and chain-drive response are audible at their most confident on \"Waste of Skin.\" See the Relentless Reckless Forever drum setup for the pedal's prior-album context."
               }
             },
             {
@@ -4086,7 +4041,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Halo of Blood?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China on Halo of Blood (2013). This was the same settled configuration established on Are You Dead Yet? (2005) and unchanged from Relentless Reckless Forever (2011)."
+                "text": "On Halo of Blood (2013), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This was the same settled configuration in place since Are You Dead Yet? (2005), unchanged from Relentless Reckless Forever (2011). For the full kit history, see the Jaska Raatikainen full kit guide."
               }
             },
             {
@@ -4094,7 +4049,7 @@ export const articles = {
               "name": "How does Halo of Blood fit in the Children of Bodom drum setup arc?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Halo of Blood (2013) carries the Pearl Masters MCX kit and the Relentless Reckless Forever (2011) gear configuration unchanged, continuing the Pearl endorsement era that began on Are You Dead Yet? (2005). Raatikainen kept the Pearl Masters setup through I Worship Chaos (2015) and Hexed (2019), the band's final album."
+                "text": "Halo of Blood (2013) carries the Pearl Masters MCX kit and the exact gear configuration from Relentless Reckless Forever (2011) unchanged, continuing the Pearl endorsement era that began on Are You Dead Yet? (2005). Raatikainen kept playing Pearl Masters drums through I Worship Chaos (2015) and Hexed (2019), the band's final album. See the Jaska Raatikainen drummer profile and the I Worship Chaos drum setup for what came next."
               }
             }
           ]
@@ -4103,7 +4058,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "Consolidation, Not Change: Halo of Blood and the End of the Pearl Era",
-      "content": "Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Nuclear Blast era, recorded for the fourth straight time with Anssi Kippo at Sonic Pump Studios.\n\nWhat makes Halo of Blood worth studying is exactly this absence of drama: \"Waste of Skin\" delivers the Pearl Eliminator at total command from the album's opening bar, and the title track balances that aggression with the melodic tom language Raatikainen had been refining since Hatebreeder (1999). Neither track needed to reintroduce the listener to new gear — every component was already a known quantity.\n\nFor Drummers Studying Halo of Blood: Start with \"Waste of Skin\" for the Pearl Eliminator at its most assured, then compare directly to \"Shovel Knockout\" from Relentless Reckless Forever to hear how little changed between the two albums — deliberately so. Then listen to the title track for the MCX kit's melodic side, tracking Janne Wirman's keyboard lines with the same compositional precision found throughout the Pearl era.\n\nFor the complete picture of Jaska Raatikainen's gear arc — including what came immediately after this album — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Relentless Reckless Forever drum setup](/articles/relentless-reckless-forever-drum-setup), and the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), which documents the same Pearl Masters kit continuing under a new producer."
+      "content": "Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Nuclear Blast era.\n\nWhat makes Halo of Blood worth studying is exactly this absence of drama: \"Waste of Skin\" delivers the Pearl Eliminator at total command from the album's opening bar, and the title track balances that aggression with the melodic tom language Raatikainen had been refining since Hatebreeder (1999). Neither track needed to reintroduce the listener to new gear — every component was already a known quantity.\n\nFor Drummers Studying Halo of Blood: Start with \"Waste of Skin\" for the Pearl Eliminator at its most assured, then compare directly to \"Shovel Knockout\" from Relentless Reckless Forever to hear how little changed between the two albums — deliberately so. Then listen to the title track for the MCX kit's melodic side, tracking Janne Wirman's keyboard lines with the same compositional precision found throughout the Pearl era.\n\nFor the complete picture of Jaska Raatikainen's gear arc — including what came immediately after this album — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Relentless Reckless Forever drum setup](/articles/relentless-reckless-forever-drum-setup), and the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), which documents the same Pearl Masters kit continuing on the next album."
     }
   },
   "hexed-drum-setup": {
@@ -4119,11 +4074,11 @@ export const articles = {
     "genre": "Melodic Death Metal",
     "country": "Finland",
     "label": "Nuclear Blast",
-    "studio": "Sonic Pump Studios, Helsinki, Finland",
+    "studio": "Danger Johnny Studios, Helsinki",
     "producer": "Mikko Karmila",
     "isAlbumArticle": true,
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Hexed Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's Final Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hexed (2019). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's tenth and final studio album.",
@@ -4140,10 +4095,10 @@ export const articles = {
     "ogImage": "/images/albums/hexed-drums.webp",
     "intro": {
       "title": "The Final Recording: The Drum Kit Behind Hexed",
-      "content": "Released on March 8, 2019, Hexed is Children of Bodom's tenth and, as it turned out, final studio album. Recorded at Sonic Pump Studios in Helsinki with producer Mikko Karmila — continuing the partnership established on I Worship Chaos (2015) — the record documents Jaska Raatikainen's last studio performance with the band before he departed Children of Bodom in November 2019, months after the album's release, as internal tensions that would soon end the group altogether came to a head.\n\nFor Jaska Raatikainen, Hexed meant a continuation of the same Pearl Masters Premium Maple setup that had defined his sound since *Are You Dead Yet?* (2005): the six-ply maple shells, the Pearl Eliminator double pedal, and the long-running Zildjian A Custom and K Custom cymbal configuration that had survived every stage of his career, from the Tama era through the Pearl Masters decade and into this final chapter. Where I Worship Chaos had introduced a new producer to a familiar kit, Hexed captures that same settled Pearl rig one last time.\n\nTracks like \"Hecate's Nightmare\" showcase the Pearl Eliminator's double-kick precision at full command, while \"Under Grass and Clover\" — one of the album's lead singles — demonstrates the Pearl Masters kit's warm resonance serving CoB's melodic death metal songwriting one last time. This article breaks down every component of Raatikainen's setup on Hexed — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the Sonic Pump Studios session that closed out his thirteen-album run behind the Children of Bodom drum kit.",
+      "content": "Released on March 8, 2019, Hexed is Children of Bodom's tenth and, as it turned out, final studio album. Recorded at Danger Johnny Studios in Helsinki with producer Mikko Karmila, the record documents Jaska Raatikainen's last studio performance with the band before he departed Children of Bodom in November 2019, months after the album's release, as internal tensions that would soon end the group altogether came to a head.\n\nFor Jaska Raatikainen, Hexed meant a continuation of the same Pearl Masters Premium Maple setup that had defined his sound since *Are You Dead Yet?* (2005): the six-ply maple shells, the Pearl Eliminator double pedal, and the long-running Zildjian A Custom and K Custom cymbal configuration that had survived every stage of his career, from the Tama era through the Pearl Masters decade and into this final chapter. Hexed captures that same settled Pearl rig one last time.\n\nTracks like \"Hecate's Nightmare\" showcase the Pearl Eliminator's double-kick precision at full command, while \"Under Grass and Clover\" — one of the album's lead singles — demonstrates the Pearl Masters kit's warm resonance serving CoB's melodic death metal songwriting one last time. This article breaks down every component of Raatikainen's setup on Hexed — the Pearl Masters Premium Maple shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that closed out his thirteen-album run behind the Children of Bodom drum kit.",
       "keyPoints": [
         "Released March 8, 2019 — Children of Bodom's tenth and final studio album",
-        "Recorded at Sonic Pump Studios, Helsinki, with producer Mikko Karmila — continuing from I Worship Chaos (2015)",
+        "Recorded at Danger Johnny Studios, Helsinki, with producer Mikko Karmila",
         "Pearl Masters Premium Maple kit — the same configuration in place since Are You Dead Yet? (2005)",
         "Zildjian A Custom and K Custom cymbals — the long-running configuration retained across his entire career",
         "Pearl Eliminator double pedal — fourteen years of continuous use, closing out his CoB tenure at full command",
@@ -4169,10 +4124,10 @@ export const articles = {
         ],
         "shells": "Six-ply all-maple shell construction — Pearl Masters Premium Maple grade"
       },
-      "description": "For Hexed, Jaska Raatikainen played the same Pearl Masters Premium Maple configuration carried over from I Worship Chaos (2015) and, before that, from the entire Pearl Masters decade going back to Are You Dead Yet? (2005) — twin 22\" x 18\" bass drums, 10\"/12\" rack toms, and 14\"/16\" floor toms in Pearl's six-ply all-maple shell construction. By the final album, the kit represented over a decade of total familiarity, requiring no adjustment of any kind.\n\nMikko Karmila's now-established approach to capturing the Pearl Masters shells at Sonic Pump Studios meant the shell character on Hexed required none of the exploratory treatment of his first session with the band on I Worship Chaos. The Pearl Masters' focused attack and controlled sustain were fully dialed in, producing a tom and kick sound with the same confident presence heard across the entire Nuclear Blast era.\n\nThe double bass drum setup maintained the 22\" x 18\" dimensions carried since the Pearl era began, giving \"Hecate's Nightmare\" and the album's other high-tempo tracks a consistent double-kick foundation. The tom spread continued CoB's melodic fill vocabulary in the Pearl Masters' familiar voicing, closing out Raatikainen's studio drumming with the same compositional instincts he had brought to the band since Something Wild (1997).",
+      "description": "For Hexed, Jaska Raatikainen played the same Pearl Masters Premium Maple configuration carried over from I Worship Chaos (2015) and, before that, from the entire Pearl Masters decade going back to Are You Dead Yet? (2005) — twin 22\" x 18\" bass drums, 10\"/12\" rack toms, and 14\"/16\" floor toms in Pearl's six-ply all-maple shell construction. By the final album, the kit represented over a decade of total familiarity, requiring no adjustment of any kind.\n\nThe Pearl Masters' focused attack and controlled sustain were fully dialed in, producing a tom and kick sound with the same confident presence heard across the entire Nuclear Blast era.\n\nThe double bass drum setup maintained the 22\" x 18\" dimensions carried since the Pearl era began, giving \"Hecate's Nightmare\" and the album's other high-tempo tracks a consistent double-kick foundation. The tom spread continued CoB's melodic fill vocabulary in the Pearl Masters' familiar voicing, closing out Raatikainen's studio drumming with the same compositional instincts he had brought to the band since Something Wild (1997).",
       "notes": [
         "Pearl Masters Premium Maple — same kit carried through from I Worship Chaos and the full Pearl decade before it",
-        "Fully dialed in by the final album — over a decade of accumulated studio familiarity with Karmila and Kippo alike",
+        "Fully dialed in by the final album — over a decade of accumulated familiarity with the kit",
         "Double 22\" x 18\" bass drums drive \"Hecate's Nightmare\" and the album's fastest passages",
         "Compact tom spread (10\", 12\", 14\", 16\") carries the melodic fill language into the final CoB album",
         "Last studio kit of Raatikainen's Children of Bodom tenure before his November 2019 departure"
@@ -4185,7 +4140,7 @@ export const articles = {
       "model": "Pearl Masters 14\" x 5.5\" Maple Snare",
       "size": "14\" x 5.5\"",
       "shell": "Maple — Pearl Masters Premium Maple-grade construction",
-      "description": "Raatikainen's snare on Hexed was the same Pearl Masters maple model used on I Worship Chaos and every Pearl-era album before it — a 14\" x 5.5\" shell delivering the focused crack and controlled sustain that had defined the CoB snare voice for well over a decade.\n\nBy Hexed, Mikko Karmila's treatment of the Pearl Masters snare was a fully settled part of the Sonic Pump production process, four years removed from his first session with the band on I Worship Chaos. The snare handled the same dynamic range CoB had always demanded: full-velocity backbeat work on \"Hecate's Nightmare\" and the more restrained, melodic phrasing of \"Under Grass and Clover\" and \"Soon Departed.\"",
+      "description": "Raatikainen's snare on Hexed was the same Pearl Masters maple model used on I Worship Chaos and every Pearl-era album before it — a 14\" x 5.5\" shell delivering the focused crack and controlled sustain that had defined the CoB snare voice for well over a decade.\n\nThe snare handled the same dynamic range CoB had always demanded: full-velocity backbeat work on \"Hecate's Nightmare\" and the more restrained, melodic phrasing of \"Under Grass and Clover\" and \"Soon Departed.\"",
       "tuningSetting": "Medium-bright — attack priority maintained for aggressive passages, controlled body for dynamic range",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$400–620 (Pearl Masters Premium Maple snare, 2019)"
@@ -4226,7 +4181,7 @@ export const articles = {
           "notes": "Bright China accent, the same structural riff-transition marker used since Blooddrunk"
         }
       ],
-      "description": "Jaska Raatikainen's Zildjian A Custom and K Custom cymbal setup on Hexed was the same configuration that had anchored every Children of Bodom album since Are You Dead Yet? (2005) — a constant that ran alongside the Premium Maple-to-MCX shell refinement of the mid-2000s and carried straight through to the band's final record.\n\nBy 2019, this cymbal setup represented fourteen years of continuous use across the entire Pearl Masters era. On Hexed, the A Custom's bright, cutting character continued to interact with the Pearl Masters' shell voicing exactly as it had on every album since 2005: cymbals occupying the high-mid frequency space while the Pearl toms and kick filled the low-mid body, a balance Mikko Karmila had fully mastered over two album cycles.\n\nThe K Custom 20\" ride's darker presence is especially prominent on \"Under Grass and Clover\" and \"Soon Departed,\" where its textural warmth complements the Pearl Masters shells' resonance in the album's more melodic, mid-paced material — a pairing that, in retrospect, closes out Raatikainen's cymbal choices for the entirety of his Children of Bodom career.",
+      "description": "Jaska Raatikainen's Zildjian A Custom and K Custom cymbal setup on Hexed was the same configuration that had anchored every Children of Bodom album since Are You Dead Yet? (2005) — a constant that ran alongside the Premium Maple-to-MCX shell refinement of the mid-2000s and carried straight through to the band's final record.\n\nBy 2019, this cymbal setup represented fourteen years of continuous use across the entire Pearl Masters era. On Hexed, the A Custom's bright, cutting character continued to interact with the Pearl Masters' shell voicing exactly as it had on every album since 2005: cymbals occupying the high-mid frequency space while the Pearl toms and kick filled the low-mid body.\n\nThe K Custom 20\" ride's darker presence is especially prominent on \"Under Grass and Clover\" and \"Soon Departed,\" where its textural warmth complements the Pearl Masters shells' resonance in the album's more melodic, mid-paced material — a pairing that, in retrospect, closes out Raatikainen's cymbal choices for the entirety of his Children of Bodom career.",
       "estimatedValue": "$1,500–2,100 (full Zildjian A Custom / K Custom setup, 2019)"
     },
     "hardware": {
@@ -4266,14 +4221,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Karmila at Sonic Pump: Closing Out the Pearl Era",
-      "content": "Hexed was the second Children of Bodom album produced by Mikko Karmila at Sonic Pump Studios, Helsinki, following I Worship Chaos (2015). Four years on from his production debut with the band, the Karmila/Pearl Masters combination that had required a period of adjustment on the first attempt was now a fully mature production relationship.\n\nA Mature Pearl Sound: Karmila's approach to the Pearl Masters' attack-forward shell character no longer required the exploratory treatment of I Worship Chaos — the balance between the Pearl toms' low-mid body and sufficient attack transient for the double-kick material was a known formula by 2019.\n\nPearl Eliminator at Full Command: \"Hecate's Nightmare\"'s double-kick passages received a kick EQ treatment refined across two album cycles with Karmila and years more with Anssi Kippo before him: the Eliminator's mechanical response and the Powerstroke 3 heads' character were both fully understood quantities, allowing Karmila to focus on performance capture rather than tone development.\n\nCymbals as the Anchor: With the Zildjian A Custom/K Custom setup unchanged since 2005, Karmila used the cymbals as the stable reference point in the mix — positioning their established brightness against the Pearl Masters shells' warmth in the same frequency arrangement worked out on I Worship Chaos.",
-      "keyTechniques": [
-        "Second consecutive Karmila-produced album at Sonic Pump — Pearl shell balance now a mature, known formula",
-        "Pearl Eliminator kick EQ treatment refined across two album cycles rather than developed from scratch",
-        "Zildjian A Custom/K Custom cymbals serve as the stable mix reference across the entire Pearl era",
-        "Final Sonic Pump session of Raatikainen's Children of Bodom studio career"
-      ]
+      "title": "Production credits",
+      "content": "Hexed was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki."
     },
     "trackAnalysis": [
       {
@@ -4321,7 +4270,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "The Pearl Era Concludes: Hexed and the End of a Career-Long Arc",
-      "content": "Hexed (2019) closes out Jaska Raatikainen's gear arc across two distinct configurations: the Tama Starclassic era of the early catalog, and the Pearl Masters Premium Maple chapter that began on Are You Dead Yet? (2005) and continues unbroken through this final album.\n\nThe Pearl Era, Matured (2005–2019): From its introduction on Are You Dead Yet? through the MCX refinement of Relentless Reckless Forever (2011) and Halo of Blood (2013) and the producer change on I Worship Chaos (2015), the Pearl Masters Premium Maple kit remained Raatikainen's instrument for the rest of his Children of Bodom career. Hexed captures that same rig, and the same Pearl Eliminator pedal, at the close of fourteen years of total command.\n\nThe One Constant: Across every stage of Raatikainen's Pearl-era career — six-ply Premium Maple, the MCX refinement, and the producer change to Mikko Karmila — the Zildjian A Custom and K Custom cymbal configuration never changed. On Hexed, that fourteen-year-old cymbal setup is the direct throughline connecting his final album back to Are You Dead Yet? and, in spirit, to the earliest days of the band's rise.\n\nAfter Hexed: Raatikainen departed Children of Bodom in November 2019; the band itself dissolved shortly afterward, bringing a definitive end to the drum setup arc documented across this catalog. For the album that preceded this final chapter, see the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup).",
+      "content": "Hexed (2019) closes out Jaska Raatikainen's gear arc across two distinct configurations: the Tama Starclassic era of the early catalog, and the Pearl Masters Premium Maple chapter that began on Are You Dead Yet? (2005) and continues unbroken through this final album.\n\nThe Pearl Era, Matured (2005–2019): From its introduction on Are You Dead Yet? through the MCX refinement of Relentless Reckless Forever (2011) and Halo of Blood (2013), the Pearl Masters Premium Maple kit remained Raatikainen's instrument for the rest of his Children of Bodom career. Hexed captures that same rig, and the same Pearl Eliminator pedal, at the close of fourteen years of total command.\n\nThe One Constant: Across every stage of Raatikainen's Pearl-era career — six-ply Premium Maple and the MCX refinement — the Zildjian A Custom and K Custom cymbal configuration never changed. On Hexed, that fourteen-year-old cymbal setup is the direct throughline connecting his final album back to Are You Dead Yet? and, in spirit, to the earliest days of the band's rise.\n\nAfter Hexed: Raatikainen departed Children of Bodom in November 2019; the band itself dissolved shortly afterward, bringing a definitive end to the drum setup arc documented across this catalog. For the album that preceded this final chapter, see the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup).",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -4413,7 +4362,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-06",
-          "dateModified": "2026-07-06"
+          "dateModified": "2026-12-20"
         },
         {
           "@type": "MusicAlbum",
@@ -4492,7 +4441,7 @@ export const articles = {
               "name": "What drums did Jaska Raatikainen use on Hexed?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Hexed (2019), Jaska Raatikainen played Pearl Masters Premium Maple drums — the same configuration introduced on Are You Dead Yet? (2005) and carried through I Worship Chaos (2015) unchanged. The setup centered on twin 22\" x 18\" bass drums with rack toms (10\" and 12\") and floor toms (14\" and 16\")."
+                "text": "On Hexed (2019), Jaska Raatikainen played Pearl Masters Premium Maple drums — the same configuration introduced on Are You Dead Yet? (2005) and carried through I Worship Chaos (2015) unchanged. The setup centered on twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"). This was Raatikainen's last studio kit with Children of Bodom; for his complete gear history, see the Jaska Raatikainen drummer profile."
               }
             },
             {
@@ -4500,7 +4449,7 @@ export const articles = {
               "name": "What pedals did Jaska Raatikainen use on Hexed?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Hexed (2019) — the same pedal in use since Are You Dead Yet? (2005), by his final album fourteen years into total command. \"Hecate's Nightmare\" showcases the Eliminator at full command."
+                "text": "Jaska Raatikainen used the Pearl Eliminator double pedal on Hexed (2019) — the same pedal in use since Are You Dead Yet? (2005), by his final album fourteen years into total command. \"Hecate's Nightmare\" showcases the Eliminator at full command. See the I Worship Chaos drum setup for the pedal's earlier context."
               }
             },
             {
@@ -4508,7 +4457,7 @@ export const articles = {
               "name": "What cymbals did Jaska Raatikainen use on Hexed?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Jaska Raatikainen used Zildjian A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China on Hexed (2019) — a cymbal configuration in continuous use since Are You Dead Yet? (2005), spanning his entire Pearl Masters era through to the band's final album."
+                "text": "On Hexed (2019), Jaska Raatikainen used Zildjian A Custom and K Custom cymbals — A Custom 14\" hi-hats, A Custom crashes (17\" and 18\"), a K Custom 20\" ride, and an A Custom 18\" China. This cymbal configuration had been in continuous use since Are You Dead Yet? (2005), surviving every stage of the Pearl Masters era through to the band's final album. For cymbal continuity across the full catalog, see the Jaska Raatikainen full kit guide."
               }
             },
             {
@@ -4516,7 +4465,7 @@ export const articles = {
               "name": "Was Hexed Jaska Raatikainen's last album with Children of Bodom?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Hexed (2019) is Children of Bodom's tenth and final studio album, and it was Jaska Raatikainen's last studio recording with the band before he departed in November 2019."
+                "text": "Yes. Hexed (2019) is Children of Bodom's tenth and final studio album, and it was Jaska Raatikainen's last studio recording with the band before he departed Children of Bodom in November 2019. The album continues the Pearl Masters Premium Maple and Pearl Eliminator setup carried since Are You Dead Yet? (2005). See the Jaska Raatikainen drummer profile and the I Worship Chaos drum setup for the Pearl era that Hexed closes out."
               }
             }
           ]
@@ -4525,7 +4474,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "The Final Chapter: Hexed and the Close of a Career-Long Gear Arc",
-      "content": "Hexed (2019) is the record that closes out Jaska Raatikainen's entire Children of Bodom gear history — the Pearl Masters Premium Maple kit and Pearl Eliminator double pedal at full fourteen-year maturity, the Zildjian A Custom and K Custom cymbals unchanged since Are You Dead Yet? (2005), and the Sonic Pump Studios/Mikko Karmila production partnership carried over from I Worship Chaos.\n\nWhat makes Hexed essential listening for drummers studying Raatikainen's catalog is the sense of completed arcs: \"Hecate's Nightmare\" shows the Pearl Eliminator delivering the same mechanical confidence it had shown on Relentless Reckless Forever, now closing out fourteen years of total command. \"Under Grass and Clover\" closes the melodic side of his playing with the same warm, keyboard-tracking tom language first heard on Something Wild (1997) over two decades earlier.\n\nFor Drummers Studying Hexed: Start with \"Hecate's Nightmare\" to hear the Pearl Masters kit and Pearl Eliminator at their most confident, then compare it directly to \"Waste of Skin\" from Halo of Blood to hear how little the instrument itself changed across the band's final three albums. Then listen to \"Under Grass and Clover\" for the Pearl shells' melodic side, a direct descendant of \"Morrigan\"'s warm resonance.\n\nFor the complete picture of Jaska Raatikainen's career-spanning gear arc — from the Tama Starclassic beginnings through the Pearl Masters era that carried him to the end of Children of Bodom's recording history — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
+      "content": "Hexed (2019) is the record that closes out Jaska Raatikainen's entire Children of Bodom gear history — the Pearl Masters Premium Maple kit and Pearl Eliminator double pedal at full fourteen-year maturity and the Zildjian A Custom and K Custom cymbals unchanged since Are You Dead Yet? (2005).\n\nWhat makes Hexed essential listening for drummers studying Raatikainen's catalog is the sense of completed arcs: \"Hecate's Nightmare\" shows the Pearl Eliminator delivering the same mechanical confidence it had shown on Relentless Reckless Forever, now closing out fourteen years of total command. \"Under Grass and Clover\" closes the melodic side of his playing with the same warm, keyboard-tracking tom language first heard on Something Wild (1997) over two decades earlier.\n\nFor Drummers Studying Hexed: Start with \"Hecate's Nightmare\" to hear the Pearl Masters kit and Pearl Eliminator at their most confident, then compare it directly to \"Waste of Skin\" from Halo of Blood to hear how little the instrument itself changed across the band's final three albums. Then listen to \"Under Grass and Clover\" for the Pearl shells' melodic side, a direct descendant of \"Morrigan\"'s warm resonance.\n\nFor the complete picture of Jaska Raatikainen's career-spanning gear arc — from the Tama Starclassic beginnings through the Pearl Masters era that carried him to the end of Children of Bodom's recording history — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup)."
     }
   }
 };

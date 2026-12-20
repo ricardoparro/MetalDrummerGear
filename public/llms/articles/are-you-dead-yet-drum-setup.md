@@ -7,12 +7,12 @@
 **Band / Album:** Children of Bodom — *Are You Dead Yet?* (2005)
 **Genre:** Melodic Death Metal
 **Label:** Spinefarm Records
-**Studio:** Astia Studio, Imatra, Finland
-**Producer:** Anssi Kippo
+**Studio:** Finnvox and Hästfittan Studios
+**Producer:** Mikko Karmila
 
 ## Overview
 
-Released on September 26, 2005, *Are You Dead Yet?* is Children of Bodom's fifth full-length album and their most commercially successful record — debuting at number 56 on the Finnish charts and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Recorded at Astia Studio in Imatra, Finland with Anssi Kippo, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.
+Released on September 26, 2005, *Are You Dead Yet?* is Children of Bodom's fifth full-length album and their most commercially successful record — debuting at number 56 on the Finnish charts and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.
 
 At the center of this evolution was Jaska Raatikainen's gear transition — the move from the Tama Starclassic era of *Hate Crew Deathroll* (2003) to a Pearl Masters Premium Maple setup, paired with a switch from the Zildjian A Series he had used since *Hatebreeder* to Zildjian A Custom / K Custom cymbals and Pearl Eliminator double pedals. This was the beginning of the Pearl endorsement relationship that would define Raatikainen's setup for the remainder of Children of Bodom's career, and the combination produced a different tonal character: Pearl's more focused attack and Zildjian A Custom's multi-stage lathing bringing a brighter, more defined sound than the Tama/A Series combination.
 
@@ -41,7 +41,7 @@ The compact tom spread — 10" and 12" rack toms, 14" and 16" floor toms — con
 
 Raatikainen's snare on *Are You Dead Yet?* was a Pearl Masters maple model — matched to the kit's shell series and consistent with the overall Pearl endorsement transition. The 14" x 5.5" dimensions maintained the dimensions of his Tama Starclassic snare while the Pearl construction brought a subtly different character: tighter maple construction producing a slightly more focused crack with less shell resonance than the Starclassic model.
 
-The Pearl Masters snare's character suited the more groove-oriented arrangements on *Are You Dead Yet?* well. Where the *Hate Crew Deathroll* snare sound — recorded at Finnvox Studios with Mikko Karmila's production — emphasized the aggressive leading edge, Anssi Kippo's Astia Studio approach with the Pearl snare produced a sound that balanced attack with body, fitting the album's more mid-paced, accessible arrangements.
+The Pearl Masters snare's character suited the more groove-oriented arrangements on *Are You Dead Yet?* well.
 
 Ghost notes and dynamic snare work are more prominent on *Are You Dead Yet?* than on any previous CoB album — reflecting both the more groove-centred song structures and the Pearl snare's natural dynamics across a wider dynamic range than blast-and-fill-dominated playing requires.
 
@@ -73,7 +73,7 @@ For the complete picture of how this album fits within Jaska Raatikainen's gear 
 - Jaska Raatikainen's debut on Pearl Masters Premium Maple — beginning of the Pearl endorsement era
 - Zildjian A Custom / K Custom cymbals — switch from the Zildjian A Series used since Hatebreeder through Hate Crew Deathroll
 - Pearl Eliminator double pedal — replaces the Tama Iron Cobra of the Tama era
-- Recorded at Astia Studio with Anssi Kippo — same team, evolving production approach
+- Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios
 - Pearl Masters Premium Maple — debut Pearl album for Raatikainen, beginning of endorsement era
 - Six-ply maple construction with tighter tolerances than Tama Starclassic — more focused attack
 - Double 22" x 18" bass drums — continued configuration for CoB's double-kick foundation
@@ -114,4 +114,4 @@ A: *Are You Dead Yet?* (2005) represented a deliberate shift in Children of Bodo
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

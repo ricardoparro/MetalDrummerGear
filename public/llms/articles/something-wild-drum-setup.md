@@ -88,7 +88,7 @@ A: Children of Bodom's debut album *Something Wild* was released on Spinefarm Re
 
 **Q: How does Something Wild compare to Hatebreeder in terms of drum sound?**
 
-A: *Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance, recorded at Astia Studio with producer Anssi Kippo, who established the sonic blueprint for CoB's next decade of recordings. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison.
+A: *Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance, recorded at Astia Studio with producer Anssi Kippo. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison.
 
 **Q: What cymbals did Jaska Raatikainen use on Something Wild?**
 
@@ -108,4 +108,4 @@ A: On *Something Wild* (1997), Jaska Raatikainen used Zildjian A Series cymbals 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

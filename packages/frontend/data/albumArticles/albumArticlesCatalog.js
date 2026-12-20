@@ -4449,7 +4449,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Something Wild (1997). Complete breakdown of the pre-endorsement Pearl configuration, Zildjian A Series cymbals, and double pedal setup behind CoB's debut.",
     "ogImage": "/images/albums/something-wild-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Spinefarm Records"
   },
@@ -4492,10 +4492,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hate Crew Deathroll (2003). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Iron Cobra double pedals behind CoB's commercial and critical peak.",
     "ogImage": "/images/albums/hate-crew-deathroll-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Mikko Karmila / Anssi Kippo"
+    "producer": "Anssi Kippo"
   },
   "follow-the-reaper-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4514,10 +4514,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Follow the Reaper (2000). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Tama Iron Cobra double pedal behind CoB's most technically demanding album.",
     "ogImage": "/images/albums/follow-the-reaper-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Spinefarm Records",
-    "producer": "Anssi Kippo"
+    "producer": "Peter Tägtgren, Children of Bodom"
   },
   "are-you-dead-yet-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4536,10 +4536,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's most commercially successful album.",
     "ogImage": "/images/albums/are-you-dead-yet-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Spinefarm Records",
-    "producer": "Anssi Kippo"
+    "producer": "Mikko Karmila"
   },
   "blooddrunk-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4558,10 +4558,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Blooddrunk (2008). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's return to aggression.",
     "ogImage": "/images/albums/blooddrunk-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Spinefarm Records",
-    "producer": "Anssi Kippo"
+    "producer": "Mikko Karmila"
   },
   "relentless-reckless-forever-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4580,10 +4580,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Relentless Reckless Forever (2011). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's seventh studio album.",
     "ogImage": "/images/albums/relentless-reckless-forever-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Anssi Kippo"
+    "producer": "Matt Hyde, Children of Bodom"
   },
   "i-worship-chaos-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4602,7 +4602,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's I Worship Chaos (2015). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's ninth studio album.",
     "ogImage": "/images/albums/i-worship-chaos-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Mikko Karmila"
@@ -4624,7 +4624,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Halo of Blood (2013). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's eighth studio album.",
     "ogImage": "/images/albums/halo-of-blood-drums.webp",
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "band": "Children of Bodom",
     "bands": [
@@ -4632,7 +4632,7 @@ export const ALBUM_ARTICLES_META = {
     ],
     "country": "Finland",
     "label": "Nuclear Blast",
-    "producer": "Anssi Kippo"
+    "producer": "Mikko Karmila; vocal production by Peter Tägtgren"
   },
   "hexed-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4651,7 +4651,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hexed (2019). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's tenth and final studio album.",
     "ogImage": "/images/albums/hexed-drums.webp",
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "band": "Children of Bodom",
     "bands": [

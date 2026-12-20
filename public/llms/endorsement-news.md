@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-19 · 71 drummers tracked · 41 brands
+> Last updated: 2026-12-20 · 71 drummers tracked · 41 brands
 
 ---
 
@@ -102,7 +102,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Bill Ward (Black Sabbath) — Drums — since 1968 — /drummer/bill-ward
 - Bill Ward (Black Sabbath) — Drumsticks — since 1968 — /drummer/bill-ward
 - Bill Ward (Black Sabbath) — Hardware/Pedals — since 1970 — /drummer/bill-ward
-- Art Cruz (Lamb of God) — Drums — since 2019 — /drummer/art-cruz
+- Art Cruz (Lamb of God) — Drums — /drummer/art-cruz
 - Jon Dette (Slayer) — Drums — since 1996 — /drummer/jon-dette
 
 ### Mandala
@@ -372,7 +372,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Trick
 
 - Chris Adler (ex-Lamb of God / Firstborne) — Hardware/Pedals — since 2010s — /drummer/chris-adler
-- Art Cruz (Lamb of God) — Hardware/Pedals — since 2019 — /drummer/art-cruz
+- Art Cruz (Lamb of God) — Hardware/Pedals — since 2018 — /drummer/art-cruz
 
 ### Vater
 
@@ -417,7 +417,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Kevin Talley (Dying Fetus) — Drumsticks — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumsticks — since 1997 — /drummer/martin-lopez
 - Matt Garstka (Animals as Leaders) — Drumsticks — since 2014 (signature model) — /drummer/matt-garstka
-- Art Cruz (Lamb of God) — Drumsticks — since 2019 — /drummer/art-cruz
+- Art Cruz (Lamb of God) — Drumsticks — since 2018 — /drummer/art-cruz
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drumsticks — since 2017 — /drummer/alex-bent
 - Adrian Erlandsson (At the Gates) — Drumsticks — since 2014 — /drummer/adrian-erlandsson
 
@@ -452,7 +452,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Jocke Wallgren (Amon Amarth) — Cymbals — since 2005 — /drummer/jocke-wallgren
 - Raymond Herrera (Fear Factory (ex)) — Cymbals — since 1995 — /drummer/raymond-herrera
 - Martin Lopez (Soen) — Cymbals — since 2010 — /drummer/martin-lopez
-- Art Cruz (Lamb of God) — Cymbals — since 2019 — /drummer/art-cruz
+- Art Cruz (Lamb of God) — Cymbals — since 2023 — /drummer/art-cruz
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Cymbals — since 2017 — /drummer/alex-bent
 
 ### ddrum
@@ -1130,13 +1130,11 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Art Cruz (Lamb of God)
 
-- **2019** (Drums): Signed with Ludwig — Adopted a Ludwig kit anchored by the 14x6.5" Black Beauty snare after joining Lamb of God in 2019 to replace Chris Adler, following his 2010-2012 run with Winds of Plague and 2012-2019 run with Prong
-- **2019** (Cymbals): Signed with Zildjian — Signed with Zildjian (A Custom Mastersound hi-hats, A Custom crashes, K China with EFX holes) alongside the Ludwig kit for his Lamb of God debut
-- **2019** (Drumsticks): Signed with Vic Firth — Paired Vic Firth American Classic 5B sticks with the Ludwig/Zildjian setup for his Lamb of God debut in 2019
-- **2019** (Drumheads): Signed with Evans — Ran Evans heads on the Ludwig Black Beauty-anchored kit upon joining Lamb of God in 2019
-- **2019** (Hardware/Pedals): Signed with Trick — Adopted the Trick Pro 1-V double pedal alongside the Ludwig kit for his Lamb of God debut in 2019
-- **2020** (Drums): Renewed Ludwig deal — Carried the Black Beauty-anchored Ludwig setup through Lamb of God's self-titled 2020 album, his first studio record with the band
-- **2022** (Cymbals): Renewed Zildjian deal — Continued the Zildjian A Custom/K China cymbal mix, plus Vic Firth American Classic 5B sticks and Evans heads, through Lamb of God's "Omens" (2022)
+- **2010** (Drums): Signed with Crush — By his own account to zZounds in March 2019, he started with Crush at roughly the beginning of the brand, around 2010. In that interview his touring kit was one of the new Crush AXM kits, with a 13x7" Crush Multi-Species wood snare. The date of his later move to Ludwig is not documented here
+- **2018** (Drumsticks): Signed with Vic Firth — Listed with Vic Firth sticks in Beatit.tv's July 31, 2018 report on his Lamb of God live debut; the report names no stick model and does not date the start of the relationship
+- **2018** (Hardware/Pedals): Signed with Trick — Listed with Trick pedals in Beatit.tv's July 31, 2018 report on his Lamb of God live debut; the report names no pedal model
+- **2019** (Drumheads): Signed with Evans — Evans heads are part of his Lamb of God-era setup; the drumhead brand is not named in the 2018 or 2019 sources for his Crush touring kit
+- **2023** (Cymbals): Switched from Meinl to Zildjian — Announced as a Zildjian artist, reported by Beatit.tv on May 29, 2023, with A Custom Mastersound hi-hats, A Custom crashes, a 21" A Mega Bell ride and a 17" K China; Beatit.tv had listed him with Meinl cymbals at his July 2018 Lamb of God debut
 - Profile: https://metalforge.io/drummer/art-cruz
 
 ### Alex Bent (ex-Trivium / Arkaik / Dragonlord)
@@ -1216,4 +1214,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

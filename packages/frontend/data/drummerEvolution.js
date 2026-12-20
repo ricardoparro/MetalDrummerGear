@@ -11115,7 +11115,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Lamb of God',
     totalYearsActive: '2010-Present',
     profileImage: '/images/drummers/art-cruz.webp',
-    summary: 'Art Cruz built his chops in the deathcore and industrial-groove underground with Winds of Plague and Prong before being handed one of metal\'s most demanding drum chairs — succeeding Chris Adler in Lamb of God. His gear evolution tracks that journey from developing-years budget kits to the Ludwig/Zildjian/Trick rig powering "Omens" and beyond.',
+    summary: 'Art Cruz built his chops in the deathcore and industrial-groove underground with Winds of Plague and Prong before being handed one of metal\'s most demanding drum chairs — succeeding Chris Adler in Lamb of God. His gear evolution tracks that journey from the Crush kits he was still touring in 2019 to the Ludwig/Zildjian/Trick rig he plays today.',
 
     eras: [
       {
@@ -11127,19 +11127,22 @@ export const DRUMMER_EVOLUTION = {
         description: 'Before Lamb of God, Art Cruz spent most of a decade in the deathcore and industrial-metal trenches. He powered Winds of Plague\'s symphonic deathcore assault through The Great Stone War, Against the World, and Blood of My Enemy, building the touring stamina and aggressive double-bass stamina that would later define his groove metal approach. A subsequent run with Tommy Victor\'s Prong (Songs from the Black Hole, X – No Absolutes, Zero Days) added industrial-metal precision and a different rhythmic vocabulary to his playing.',
         albums: ['The Great Stone War (2009)', 'Against the World (2011)', 'Zero Days (2017)'],
         tours: ['Winds of Plague touring cycle 2010–2012', 'Prong club and festival dates 2012–2019'],
+        evidence: [
+          { label: 'zZounds · Art Cruz interview on his Crush kits and 13″×7″ snares (March 22, 2019)', url: 'https://blog.zzounds.com/2019/03/22/art-cruz-interview/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Entry-level maple/birch kits',
-            details: 'Various developing-years kits, 22" kick, standard tom config',
-            notes: 'No fixed endorsement yet — Cruz cycled through whatever kits were available on deathcore and club-circuit tours.',
+            item: 'Crush Sublime Maple (home practice kit)',
+            details: 'Sizes not given; touring kits for these years are not documented',
+            notes: 'Looking back in a March 2019 zZounds interview, Cruz said he started with Crush at roughly the beginning of the brand, around 2010, and kept a Sublime maple kit at home in Los Angeles for practice. The interview does not say which kits he toured with Winds of Plague or Prong.',
             change: null,
           },
           snare: {
-            item: 'Steel shell 14"×6.5"',
-            details: 'Standard steel snare for cutting through dense breakdowns',
-            notes: 'Generic steel snare typical of the deathcore underground — punch over polish.',
+            item: 'Crush hand-hammered brass 13"×7"',
+            details: 'Brass shell, 13"×7"; discontinued by 2019',
+            notes: 'In the same 2019 interview Cruz said he had played this brass snare "for many years" before moving to a wood snare of the same size. He gave no start year, so it is not dated to a specific album or tour.',
             change: null,
           },
           cymbals: {
@@ -11178,7 +11181,7 @@ export const DRUMMER_EVOLUTION = {
           'Joined Winds of Plague (2010) — symphonic deathcore touring stamina built here',
           'The Great Stone War, Against the World, Blood of My Enemy — Winds of Plague catalog',
           'Subsequent run in Tommy Victor\'s Prong (2012–2019) — Songs from the Black Hole, X – No Absolutes, Zero Days',
-          'No fixed gear endorsements yet — developing preferences across both bands',
+          'With Crush Drums since roughly 2010, by his own 2019 account — a Sublime maple kit at home and a 13"×7" hand-hammered brass snare',
         ],
 
         quote: {
@@ -11195,47 +11198,51 @@ export const DRUMMER_EVOLUTION = {
         years: '2018–2019',
         startYear: 2018,
         endYear: 2019,
-        description: 'When Chris Adler stepped back from touring in 2018, Lamb of God needed a drummer who could learn one of groove metal\'s most technically demanding catalogs on short notice. Cruz filled in on the band\'s 2018 North American tour supporting Slayer\'s farewell run, mastering Adler\'s intricate parts in weeks. The fill-in gig became a permanent position in 2019 — beginning his Zildjian endorsement and his search for a reliable double-pedal platform.',
+        description: 'In March 2019, Art Cruz told zZounds that his touring kit was a Crush AXM — one of the kits Crush had begun releasing earlier that year — and that his snare was Crush\'s 13"×7" Multi-Species, a wood drum. He said he had used that AXM kit with Lamb of God recently and was taking the same kit out with Mark Morton that month, while a Crush Sublime maple kit stayed home in Los Angeles for practice. This is his own account of his live rig, not a studio credit. It also marks a snare change: he had played a hand-hammered brass Crush snare in the same 13"×7" size for many years, and moved to wood for more low-end crack. When he made his Lamb of God live debut on July 26, 2018, filling in for Chris Adler on the Slayer tour, Beatit.tv listed his brands as Crush drums, Meinl cymbals, Trick pedals and Vic Firth sticks.',
         albums: ['Live performances of Lamb of God\'s back catalog (fill-in dates)'],
-        tours: ['Slayer Final Campaign — North American Support Dates (2018)'],
+        tours: ['Slayer Final Campaign — North American Support Dates (2018)', 'Mark Morton solo dates (March 2019)'],
+        evidence: [
+          { label: 'zZounds · Art Cruz interview on his Crush kits and 13″×7″ snares (March 22, 2019)', url: 'https://blog.zzounds.com/2019/03/22/art-cruz-interview/' },
+          { label: 'Beatit.tv · Art Cruz’s Lamb of God live debut and brand list (July 31, 2018)', url: 'https://en.beatit.tv/art-cruz-lamb-of-god/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Transitional Ludwig setup',
-            details: 'Early Ludwig configuration ahead of permanent endorsement',
-            notes: 'Began moving toward the Ludwig Black Beauty-anchored setup he would adopt as a full member.',
-            change: CHANGE_TYPES.SWITCH,
+            item: 'Crush AXM (touring kit)',
+            details: 'Sizes, finish and configuration are not given in the interview',
+            notes: 'Cruz called the AXM his "touring go-to" in March 2019, used with Lamb of God and on Mark Morton\'s solo dates. His Crush Sublime maple kit stayed in Los Angeles as a practice kit.',
+            change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
-            item: 'Ludwig 14"×6.5" (early)',
-            details: 'Maple or brass shell, medium-high tuning',
-            notes: 'Establishing the snare voice needed to cut through Mark Morton and Willie Adler\'s guitar wall.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Crush Multi-Species 13"×7"',
+            details: 'Wood shell, 13"×7"',
+            notes: 'Replaced the discontinued hand-hammered brass 13"×7" he had used for years. Cruz said the wood drum gave him more of the bottom-end crack he needed and worked across rock and metal.',
+            change: CHANGE_TYPES.SWITCH,
           },
           cymbals: {
-            item: 'Zildjian A Custom',
-            details: 'Hi-hats, crashes, ride established during fill-in dates',
-            notes: 'Zildjian endorsement begins — bright, articulate cymbals for Lamb of God\'s dense arrangements.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Meinl (models not documented)',
+            details: 'Brand only, from a July 2018 brand list',
+            notes: 'Beatit.tv listed Meinl cymbals when Cruz debuted with Lamb of God in July 2018. The 2019 zZounds interview does not discuss cymbals, and no models or sizes are documented here.',
+            change: null,
           },
           hardware: {
-            item: 'Trick Pro 1-V Bigfoot (early adoption)',
-            details: 'Direct-drive double pedal',
-            notes: 'Establishing the Trick pedal preference needed to handle Chris Adler\'s notoriously intricate kick patterns on a single bass drum.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Trick pedals (model not documented)',
+            details: 'Brand only, from a July 2018 brand list',
+            notes: 'Beatit.tv listed Trick pedals at his July 2018 Lamb of God debut without naming a model.',
+            change: null,
           },
           sticks: {
-            item: 'Vic Firth 5B',
-            details: 'Continued heavy hickory choice',
-            notes: 'Unchanged from his Winds of Plague/Prong years.',
+            item: 'Vic Firth (model not documented)',
+            details: 'Brand only, from a July 2018 brand list',
+            notes: 'Beatit.tv listed Vic Firth at his July 2018 Lamb of God debut without naming a stick model.',
             change: null,
           },
           heads: {
-            item: 'Evans G2 Coated / EMAD2',
-            details: 'Transitioning to Evans for the Lamb of God sound',
-            notes: 'Began adopting Evans heads to match the punchy, controlled low end LOG\'s production demands.',
-            change: CHANGE_TYPES.NEW,
+            item: 'Not documented for this era',
+            details: 'No drumhead brand documented',
+            notes: 'Neither the 2018 brand list nor the 2019 interview names his drumheads.',
+            change: null,
           },
         },
 
@@ -11247,15 +11254,10 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Filled in for Chris Adler on Lamb of God\'s 2018 Slayer farewell support dates',
-          'Learned Adler\'s catalog of intricate parts in a matter of weeks',
+          'Live debut with Lamb of God on July 26, 2018, listed with Crush drums, Meinl cymbals, Trick pedals and Vic Firth sticks',
+          'By March 2019 touring a Crush AXM kit with a 13"×7" Crush Multi-Species wood snare, replacing his long-serving brass 13"×7"',
           'Fill-in role became a permanent position in 2019',
-          'Zildjian cymbal and Trick pedal endorsements established during this transition',
         ],
-
-        quote: {
-          text: 'I didn\'t want to be Chris Adler 2.0. I wanted to learn his parts with respect but bring my own energy to them.',
-          source: 'Modern Drummer, 2020',
-        },
 
         videos: [],
       },
@@ -11266,9 +11268,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2019–Present',
         startYear: 2019,
         endYear: 2026,
-        description: 'As Lamb of God\'s full-time drummer, Cruz anchored the band\'s 2020 self-titled album and 2022\'s "Omens" — proving himself a worthy successor to one of metal\'s most iconic drum seats. His settled rig centers on a Ludwig kit anchored by the 14"×6.5" Black Beauty snare for cutting, authoritative crack, a full Zildjian A Custom cymbal setup for cutting articulation, and a Trick Pro 1-V Bigfoot double pedal driving a single bass drum through Adler\'s complex patterns and his own powerful footwork.',
+        description: 'As Lamb of God\'s full-time drummer, Cruz anchored the band\'s 2020 self-titled album and 2022\'s "Omens" — proving himself a worthy successor to one of metal\'s most iconic drum seats. He was still touring a Crush AXM kit in March 2019, and Beatit.tv reported his Zildjian signing on May 29, 2023, so the rig below is his current setup rather than a documented studio kit for either album. That current rig centers on a Ludwig kit anchored by the 14"×6.5" Black Beauty snare for cutting, authoritative crack, a full Zildjian A Custom cymbal setup for cutting articulation, and a Trick Pro 1-V Bigfoot double pedal driving a single bass drum through Adler\'s complex patterns and his own powerful footwork.',
         albums: ['Lamb of God (2020)', 'Omens (2022)'],
         tours: ['Lamb of God World Tour 2020–2022', 'Omens World Tour 2022–2023'],
+        evidence: [
+          { label: 'Beatit.tv · Art Cruz announced as a Zildjian artist, with cymbal list (May 29, 2023)', url: 'https://en.beatit.tv/art-cruz-lamb-of-god-joins-zildjian-family/' },
+        ],
         image: null,
 
         gear: {
@@ -11287,7 +11292,7 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Zildjian A Custom Series',
             details: '14" hi-hats, 17"/18"/19" crashes, 21" ride, 18" China, 10" splash',
-            notes: 'Full A Custom setup chosen for brightness and projection against Lamb of God\'s down-tuned 7-string guitar wall.',
+            notes: 'Beatit.tv reported Cruz\'s announcement as a Zildjian artist on May 29, 2023, with an A Custom-led setup. Earlier Lamb of God years are not documented as Zildjian — a July 2018 brand list had him on Meinl.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -11320,7 +11325,7 @@ export const DRUMMER_EVOLUTION = {
           'Became Lamb of God\'s official drummer (2019), succeeding Chris Adler',
           'Lamb of God (2020) — first studio album as a full member',
           'Omens (2022) — proved full integration into the band\'s sound and identity',
-          'Settled on a Ludwig kit anchored by the Black Beauty snare, Zildjian A Custom, and Trick Pro 1-V Bigfoot as his signature rig',
+          'Announced as a Zildjian artist in May 2023; current rig pairs a Ludwig kit and Black Beauty snare with Zildjian A Custom cymbals and a Trick Pro 1-V Bigfoot',
         ],
 
         quote: {

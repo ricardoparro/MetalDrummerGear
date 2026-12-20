@@ -9,7 +9,7 @@
 
 ## Overview
 
-Shannon Larkin was Godsmack's drummer from 2002 until his retirement in 2024 — one of the most commercially successful hard rock bands in American music, with multi-platinum albums and headline slots at some of the largest rock festivals in the world. His setup blended hard rock power with heavy metal precision, a combination that defined Godsmack's rhythmic identity across seven studio albums.
+Shannon Larkin was Godsmack's drummer from 2002 until his retirement in 2024 — one of the most commercially successful hard rock bands in American music, with multi-platinum albums and headline slots at some of the largest rock festivals in the world. His setup blended hard rock power with heavy metal precision, a combination that defined Godsmack's rhythmic identity across six studio albums.
 
 Born on April 24, 1967, in Chicago, Illinois, Larkin built his professional foundation with Wrathchild America (thrash metal, 1989) and Ugly Kid Joe (whose "Everything About You" became a worldwide hit in 1992), arriving in the Godsmack lineup with more than a decade of professional experience already behind him. That experience showed in his playing: disciplined, punishing where the music demanded it, and always locked into the groove that made Godsmack's brand of heavy rock so immediately identifiable.
 
@@ -60,7 +60,7 @@ The 10" AAX Splash and 18" AAX Chinese complete the setup: the splash for quick,
 
 ## Two Decades of Hard Rock Power
 
-Shannon Larkin has spent more than twenty years as Godsmack's drummer — a tenure that spans seven studio albums, multi-platinum commercial success, and some of the largest stages in American hard rock. That longevity is itself a statement about what his gear and approach deliver: consistent, reliable, powerful drumming that serves the band's music exactly as well in arena 200 as it did in 2003.
+Shannon Larkin has spent more than twenty years as Godsmack's drummer — a tenure that spans six studio albums, Platinum and Gold certifications, and some of the largest stages in American hard rock. That longevity is itself a statement about what his gear and approach deliver: consistent, reliable, powerful drumming that serves the band's music exactly as well in arena 200 as it did in 2003.
 
 His ddrum Dios Series kit, Sabian AAX cymbals, DW 9000 double pedal, and Vic Firth American Classic 5B sticks are not flashy or trend-chasing choices. They are road-tested selections from an experienced professional who understands that gear exists to serve performance — and that the best gear for a global touring drummer is gear that sounds great and never lets you down.
 
@@ -126,7 +126,7 @@ A: Shannon Larkin uses the DW 9000 Series double bass pedal. The DW 9000 is one 
 - [Cowboys from Hell Drum Setup: Vinnie Paul's Breakthrough Gear](https://metalforge.io/articles/cowboys-from-hell-drum-setup)
 - [Joey Jordison Drum Setup: Slipknot Drummer Kit & Gear Breakdown](https://metalforge.io/articles/joey-jordison-drum-setup)
 - [Faceless Drum Setup: Shannon Larkin's Gear on Godsmack's #1 Billboard Album (2003)](https://metalforge.io/articles/faceless-drum-setup)
-- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
+- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
 
 ## Related Drummers
 
@@ -138,4 +138,4 @@ A: Shannon Larkin uses the DW 9000 Series double bass pedal. The DW 9000 is one 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

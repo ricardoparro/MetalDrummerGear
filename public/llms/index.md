@@ -458,7 +458,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | How to Play Metal Breakdown Beats | — | [Markdown](https://metalforge.io/llms/articles/breakdown-beat-guide.md) |
 | Shannon Larkin Drum Setup — Godsmack's Complete Gear Guide | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/shannon-larkin-drum-setup.md) |
 | Faceless Drum Setup: Shannon Larkin's Gear on Godsmack's #1 Billboard Album (2003) | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/faceless-drum-setup.md) |
-| Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006) | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/godsmack-iv-drum-setup.md) |
+| Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006) | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/godsmack-iv-drum-setup.md) |
 | When Legends Rise Drum Setup: Shannon Larkin's ddrum Dios Series Gear on Godsmack's #1 Rock Album (2018) | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/when-legends-rise-drum-setup.md) |
 | What Drums Did Shannon Larkin Use on 1000hp? | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/godsmack-1000hp-drum-setup.md) |
 | Shannon Larkin's Drum Setup on Godsmack's The Oracle (2010) | Shannon Larkin | [Markdown](https://metalforge.io/llms/articles/the-oracle-drum-setup.md) |

@@ -65,8 +65,8 @@ The AAX Chinese and AAX Splash complete the configuration with trash-accent and 
 The journey from *Faceless* (2003) to *Lighting Up the Sky* (2023) documents one of hard rock's most sustained and commercially significant drummer-band relationships. The gear tells a story of consistency album by album:
 
 - **[Faceless (2003)](/articles/faceless-drum-setup):** ddrum Dios Series — Larkin's first Godsmack studio album, #1 Billboard 200
-- **[IV (2006)](/articles/godsmack-iv-drum-setup):** ddrum Dios Series — heavier direction, #2 Billboard 200
-- **The Oracle (2010):** ddrum Dios Series — third consecutive top-3 Billboard 200 debut, #1
+- **[IV (2006)](/articles/godsmack-iv-drum-setup):** ddrum Dios Series — heavier direction, #1 Billboard 200
+- **The Oracle (2010):** ddrum Dios Series — third consecutive #1 Billboard 200 debut
 - **1000hp (2014):** ddrum Dios Series — refined touring machine
 - **[When Legends Rise (2018)](/articles/when-legends-rise-drum-setup):** ddrum Dios Series — most polished production, #1 Mainstream Rock
 - **Lighting Up the Sky (2023):** ddrum Dios Series — the farewell statement, #1 US rock radio
@@ -130,4 +130,4 @@ A: Shannon Larkin uses the DW 9000 Series Double Bass Pedal on Lighting Up the S
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

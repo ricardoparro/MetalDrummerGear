@@ -124,7 +124,7 @@ A: Shannon Larkin's *1000hp* (2014) setup — ddrum Dios Series kit, Sabian AAX 
 - [Shannon Larkin Drum Setup — Godsmack's Complete Gear Guide](https://metalforge.io/articles/shannon-larkin-drum-setup)
 - [Shannon Larkin's Drum Setup on Godsmack's The Oracle (2010)](https://metalforge.io/articles/the-oracle-drum-setup)
 - [When Legends Rise Drum Setup: Shannon Larkin's ddrum Dios Series Gear on Godsmack's #1 Rock Album (2018)](https://metalforge.io/articles/when-legends-rise-drum-setup)
-- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
+- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
 
 ## Related Drummers
 
@@ -136,4 +136,4 @@ A: Shannon Larkin's *1000hp* (2014) setup — ddrum Dios Series kit, Sabian AAX 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on May 16, 1983, Piece of Mind is historically significant for a simple reason: it is the first Iron Maiden album with Nicko McBrain. After Clive Burr's departure following The Number of the Beast tour in 1982, Iron Maiden needed a drummer who could match their escalating ambitions — technically, physically, and musically. Nicko, recruited from French metal band Trust, was that drummer.
+Released on May 16, 1983, Piece of Mind is historically significant for a simple reason: it is the first Iron Maiden album with Nicko McBrain. After Clive Burr left the band in December 1982, Iron Maiden needed a drummer who could match their escalating ambitions — technically, physically, and musically. Nicko, recruited from French metal band Trust, was that drummer.
 
 Piece of Mind was recorded at Compass Point Studios in Nassau, Bahamas — the same facility that would host Powerslave the following year. Producer Martin Birch returned to shape the sound. What Birch captured at Compass Point was the beginning of a new Iron Maiden chapter: tighter arrangements, more ambitious compositions, and drumming that added a new vocabulary to the band's rhythmic foundation.
 
@@ -65,7 +65,7 @@ Piece of Mind is where the Nicko McBrain era of Iron Maiden began — and it beg
 
 The gear was professional and appropriate: a compact single-bass-drum kit (brand not independently documented for this pre-endorsement era), Paiste 2002 cymbals with their articulate brightness, and a single pedal establishing from the very first recording that Nicko would do this with one bass drum.
 
-What makes Piece of Mind historically significant is the before/after narrative. Clive Burr had defined Iron Maiden's rhythmic character on the first four albums. Nicko McBrain arrived and maintained everything essential — the galloping rhythms, the dynamic sensitivity, the musical approach — while adding his own vocabulary of rolling fills, swinging grooves, and explosive tom work.
+What makes Piece of Mind historically significant is the before/after narrative. Clive Burr had defined Iron Maiden's rhythmic character on the first three albums. Nicko McBrain arrived and maintained everything essential — the galloping rhythms, the dynamic sensitivity, the musical approach — while adding his own vocabulary of rolling fills, swinging grooves, and explosive tom work.
 
 "Flight of Icarus" became Iron Maiden's first major UK top-10 hit. "The Trooper" became one of their most enduring live staples. "Where Eagles Dare" became a lesson in how to open an album. All of it powered by Nicko's debut performance on a kit whose brand history begins the following year with Paiste 2002 cymbals overhead throughout.
 
@@ -73,7 +73,7 @@ For drummers approaching this album today, Piece of Mind offers a masterclass in
 
 ## Key Facts
 
-- Nicko McBrain's first Iron Maiden album, replacing Clive Burr mid-1982
+- Nicko McBrain's first Iron Maiden album, replacing Clive Burr in December 1982
 - Recorded at Compass Point Studios, Nassau, Bahamas — same facility as Powerslave
 - Drum kit brand not independently documented — Nicko's first confirmed endorsement (Pearl) came in 1984, after this album
 - "Where Eagles Dare" opens with one of metal's most iconic drum intros
@@ -97,7 +97,7 @@ A: The "Where Eagles Dare" drum intro is one of the most famous in heavy metal: 
 
 **Q: Was Piece of Mind Nicko McBrain's first album with Iron Maiden?**
 
-A: Yes — Piece of Mind (1983) is Nicko McBrain's recording debut with Iron Maiden. He replaced Clive Burr, who had drummed on the band's first four albums including The Number of the Beast (1982). Nicko was recruited from French heavy metal band Trust in mid-1982 and began the Piece of Mind sessions shortly after. The contrast between the two drummers is notable: Clive Burr brought jazz-influenced finesse; Nicko added a more aggressive, rolling double-stroke style while maintaining musical sensitivity. The [Number of the Beast drum setup article](/articles/number-of-the-beast-drum-setup) covers Clive Burr's recording in detail and explains how Nicko has interpreted those songs live since 1982.
+A: Yes — Piece of Mind (1983) is Nicko McBrain's recording debut with Iron Maiden. He replaced Clive Burr, who had drummed on the band's first three albums including The Number of the Beast (1982). Nicko was recruited from French heavy metal band Trust in December 1982 and began the Piece of Mind sessions shortly after. The contrast between the two drummers is notable: Clive Burr brought jazz-influenced finesse; Nicko added a more aggressive, rolling double-stroke style while maintaining musical sensitivity. The [Number of the Beast drum setup article](/articles/number-of-the-beast-drum-setup) covers Clive Burr's recording in detail and explains how Nicko has interpreted those songs live since 1982.
 
 **Q: What cymbals did Nicko McBrain use on Piece of Mind?**
 
@@ -121,4 +121,4 @@ A: On Piece of Mind, Nicko McBrain used a full Paiste 2002 series cymbal setup: 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

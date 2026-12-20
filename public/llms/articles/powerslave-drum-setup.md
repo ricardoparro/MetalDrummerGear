@@ -14,7 +14,7 @@
 
 Released on September 3, 1984, Powerslave is widely regarded as Iron Maiden's creative peak — and it is the album that cemented Nicko McBrain's reputation as one of heavy metal's greatest drummers.
 
-Nicko had joined Iron Maiden in mid-1982, replacing Clive Burr after the Number of the Beast tour. By the time Powerslave was recorded at Compass Point Studios in Nassau, Bahamas, he had fully mastered Iron Maiden's galloping rhythms and added his own personality: intricate hi-hat patterns, explosive fills, and a rolling double-stroke technique that gave the music a swinging momentum absent in most metal.
+Nicko had joined Iron Maiden in December 1982, replacing Clive Burr. By the time Powerslave was recorded at Compass Point Studios in Nassau, Bahamas, he had fully mastered Iron Maiden's galloping rhythms and added his own personality: intricate hi-hat patterns, explosive fills, and a rolling double-stroke technique that gave the music a swinging momentum absent in most metal.
 
 Produced once again by Martin Birch, Powerslave delivered eight tracks across a huge dynamic range — from the sprinting opener "Aces High" to the 13-minute epic "Rime of the Ancient Mariner." The drumming holds every section together while simultaneously being its own performance worthy of study.
 
@@ -121,4 +121,4 @@ A: Powerslave is considered one of the most demanding drum performances in class
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

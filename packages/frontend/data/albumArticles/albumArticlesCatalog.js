@@ -7673,7 +7673,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Number of the Beast. Originally recorded by Clive Burr, this article covers both the original sessions and how Nicko McBrain has interpreted these songs live.",
     "ogImage": "/images/albums/number-of-beast-drums.webp",
     "datePublished": "2026-03-08",
-    "dateModified": "2026-03-08",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "EMI",
     "producer": "Martin Birch"
@@ -7697,7 +7697,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Powerslave (1984). Discover the Pearl DLX drums, Paiste 2002 cymbals, and single bass drum technique that defined Nicko McBrain's performance on one of heavy metal's greatest albums.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "EMI",
     "producer": "Martin Birch"
@@ -7745,7 +7745,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Piece of Mind (1983) — Nicko McBrain's first album with the band, recorded before his first documented drum endorsement. Discover the Paiste 2002 cymbals and single-pedal technique behind 'Flight of Icarus' and 'Where Eagles Dare.'",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "EMI",
     "producer": "Martin Birch"
@@ -7932,11 +7932,11 @@ export const ALBUM_ARTICLES_META = {
     ],
     "year": 1998,
     "genre": "Heavy Metal / NWOBHM",
-    "title": "Virtual XI Drum Setup: Nicko McBrain's Gear on Iron Maiden's Blaze Bailey-Era Final Album (1998)",
-    "description": "The complete gear breakdown for Iron Maiden's Virtual XI (1998) — the second and final album of the Blaze Bailey era. Discover the Yamaha Recording Custom drums, Paiste Signature cymbals, and single bass drum technique behind Nicko McBrain's performance on 'The Clansman' and 'Futureal.'",
+    "title": "Virtual XI Drum Setup: Nicko McBrain's Gear on Iron Maiden's Blaze Bayley-Era Final Album (1998)",
+    "description": "The complete gear breakdown for Iron Maiden's Virtual XI (1998) — the second and final album of the Blaze Bayley era. Discover the Yamaha Recording Custom drums, Paiste Signature cymbals, and single bass drum technique behind Nicko McBrain's performance on 'The Clansman' and 'Futureal.'",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "EMI Records",
     "producer": "Steve Harris / Nigel Green"

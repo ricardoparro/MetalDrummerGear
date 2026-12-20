@@ -7,14 +7,14 @@
 **Band / Album:** Deftones — *Koi No Yokan* (2012)
 **Genre:** Alternative Metal
 **Label:** Reprise Records
-**Studio:** Studios in California
+**Studio:** Paramount (Los Angeles); Ameraycan and Encore (Hollywood)
 **Producer:** Nick Raskulinecz
 
 ## Overview
 
 Released on November 13, 2012, "Koi No Yokan" is the sound of a band fully in command of its own language. The Japanese phrase translates roughly as "the premonition of love" — the feeling, on meeting someone, that you will eventually fall for them. It's the perfect title for a record built on dreamlike anticipation, swelling dynamics, and the kind of patient buildups that became Deftones' signature in their post-2010 era.
 
-Koi No Yokan is also a transitional record in the band's history. It debuted at #11 on the Billboard 200 and remains one of their most critically acclaimed efforts. It's the last Deftones album to credit Chi Cheng as a bassist — Cheng would tragically pass in April 2013 without regaining full consciousness — while Sergio Vega, now fully integrated as the band's live and studio bassist, settles into the role that would define the next decade of the band.
+Koi No Yokan is also a transitional record in the band's history. It debuted at #11 on the Billboard 200 and remains one of their most critically acclaimed efforts. It was released five months before Chi Cheng's death in April 2013, while Sergio Vega, now fully integrated as the band's live and studio bassist, settles into the role that would define the next decade of the band.
 
 Producer Nick Raskulinecz returned after the success of Diamond Eyes, and the chemistry between him and the band is even tighter the second time around. Where Diamond Eyes was concise and direct, Koi No Yokan is patient and exploratory — tracks like "Tempest," "Entombed," and "Rosemary" unfold over six, seven, or eight minutes without ever losing focus. The dynamic range is enormous, and Abe Cunningham's drumming is the engine that makes it all work.
 
@@ -77,7 +77,7 @@ Koi No Yokan is the album where Deftones became the band they are today. The pat
 
 - **Melodic Drumming:** The tom melodies on "Romantic Dreams" and "Goon Squad" treat the kit as a pitched instrument, expanding Abe's vocabulary without abandoning his pocket-first identity.
 
-- **Honor the History:** As the final Chi Cheng-credited album, Koi No Yokan carries emotional weight, and Abe's drumming reflects it — patient, dignified, and built for the long view.
+- **Honor the History:** Released while Chi Cheng was still alive but unable to play, Koi No Yokan carries emotional weight, and Abe's drumming reflects it — patient, dignified, and built for the long view.
 
 **For Drummers Studying Koi No Yokan:**
 
@@ -95,7 +95,7 @@ Finally, remember: Koi No Yokan is the album where Deftones stopped having anyth
 
 - Recorded 2011-2012 with producer Nick Raskulinecz (second consecutive Deftones album)
 - Debuted at #11 on Billboard 200; widely considered one of the band's best
-- Final Deftones album to credit Chi Cheng (Cheng passed in April 2013)
+- Released five months before Chi Cheng's death in April 2013
 - Sergio Vega fully settled in as the band's bassist
 - Singles "Leathers," "Tempest," and "Romantic Dreams" defined the album's palette
 - Patient, dynamic drumming that deepened the Diamond Eyes template
@@ -115,7 +115,7 @@ A: Abe Cunningham recorded Koi No Yokan in 2011-2012 using the same Tama Starcla
 
 **Q: Who played bass on Koi No Yokan?**
 
-A: Sergio Vega (ex-Quicksand) played all the bass on Koi No Yokan, his second consecutive Deftones studio album. Original bassist Chi Cheng was still credited as a band member on the record, but he remained in a semi-comatose state following his 2008 accident and passed in April 2013. Koi No Yokan is the final Deftones album to credit Cheng.
+A: Sergio Vega (ex-Quicksand) played all the bass on Koi No Yokan, his second consecutive Deftones studio album. Original bassist Chi Cheng did not play on the record; he had been incapacitated since his November 2008 accident and died in April 2013, five months after its release.
 
 **Q: Did Abe Cunningham use double bass on Koi No Yokan?**
 
@@ -137,4 +137,4 @@ A: No. Abe Cunningham is a documented single-kick player, and Koi No Yokan uses 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

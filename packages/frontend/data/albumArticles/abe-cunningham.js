@@ -1192,11 +1192,11 @@ export const articles = {
     "year": 2012,
     "genre": "Alternative Metal",
     "label": "Reprise Records",
-    "studio": "Studios in California",
+    "studio": "Paramount (Los Angeles); Ameraycan and Encore (Hollywood)",
     "producer": "Nick Raskulinecz",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
     "title": "Koi No Yokan Drum Setup: Abe Cunningham's Dream-State Masterwork",
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Koi No Yokan album. Complete setup breakdown with recording techniques and track analysis from the 2012 dream-state record.",
@@ -1214,11 +1214,11 @@ export const articles = {
     "ogImage": "/images/albums/koi-no-yokan-drums.webp",
     "intro": {
       "title": "The Album Where Deftones Mastered Their Own Language",
-      "content": "Released on November 13, 2012, \"Koi No Yokan\" is the sound of a band fully in command of its own language. The Japanese phrase translates roughly as \"the premonition of love\" — the feeling, on meeting someone, that you will eventually fall for them. It's the perfect title for a record built on dreamlike anticipation, swelling dynamics, and the kind of patient buildups that became Deftones' signature in their post-2010 era.\n\nKoi No Yokan is also a transitional record in the band's history. It debuted at #11 on the Billboard 200 and remains one of their most critically acclaimed efforts. It's the last Deftones album to credit Chi Cheng as a bassist — Cheng would tragically pass in April 2013 without regaining full consciousness — while Sergio Vega, now fully integrated as the band's live and studio bassist, settles into the role that would define the next decade of the band.\n\nProducer Nick Raskulinecz returned after the success of Diamond Eyes, and the chemistry between him and the band is even tighter the second time around. Where Diamond Eyes was concise and direct, Koi No Yokan is patient and exploratory — tracks like \"Tempest,\" \"Entombed,\" and \"Rosemary\" unfold over six, seven, or eight minutes without ever losing focus. The dynamic range is enormous, and Abe Cunningham's drumming is the engine that makes it all work.\n\nWhat's striking about Abe's playing here is how settled it is. The pocket he found on Diamond Eyes deepens. The dynamic vocabulary expands. The willingness to play almost nothing, then explode, becomes a defining structural device. On \"Entombed,\" Abe spends the better part of three minutes playing almost ambient textures before the song's emotional payoff — and when it comes, the contrast is devastating.\n\nThis article explores the gear Abe used during the Koi No Yokan sessions, the techniques that defined its sound, and what made this album the moment Deftones became the band they are today.",
+      "content": "Released on November 13, 2012, \"Koi No Yokan\" is the sound of a band fully in command of its own language. The Japanese phrase translates roughly as \"the premonition of love\" — the feeling, on meeting someone, that you will eventually fall for them. It's the perfect title for a record built on dreamlike anticipation, swelling dynamics, and the kind of patient buildups that became Deftones' signature in their post-2010 era.\n\nKoi No Yokan is also a transitional record in the band's history. It debuted at #11 on the Billboard 200 and remains one of their most critically acclaimed efforts. It was released five months before Chi Cheng's death in April 2013, while Sergio Vega, now fully integrated as the band's live and studio bassist, settles into the role that would define the next decade of the band.\n\nProducer Nick Raskulinecz returned after the success of Diamond Eyes, and the chemistry between him and the band is even tighter the second time around. Where Diamond Eyes was concise and direct, Koi No Yokan is patient and exploratory — tracks like \"Tempest,\" \"Entombed,\" and \"Rosemary\" unfold over six, seven, or eight minutes without ever losing focus. The dynamic range is enormous, and Abe Cunningham's drumming is the engine that makes it all work.\n\nWhat's striking about Abe's playing here is how settled it is. The pocket he found on Diamond Eyes deepens. The dynamic vocabulary expands. The willingness to play almost nothing, then explode, becomes a defining structural device. On \"Entombed,\" Abe spends the better part of three minutes playing almost ambient textures before the song's emotional payoff — and when it comes, the contrast is devastating.\n\nThis article explores the gear Abe used during the Koi No Yokan sessions, the techniques that defined its sound, and what made this album the moment Deftones became the band they are today.",
       "keyPoints": [
         "Recorded 2011-2012 with producer Nick Raskulinecz (second consecutive Deftones album)",
         "Debuted at #11 on Billboard 200; widely considered one of the band's best",
-        "Final Deftones album to credit Chi Cheng (Cheng passed in April 2013)",
+        "Released five months before Chi Cheng's death in April 2013",
         "Sergio Vega fully settled in as the band's bassist",
         "Singles \"Leathers,\" \"Tempest,\" and \"Romantic Dreams\" defined the album's palette",
         "Patient, dynamic drumming that deepened the Diamond Eyes template"
@@ -1400,13 +1400,12 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Capturing the Sound: Raskulinecz Returns",
-      "content": "Nick Raskulinecz's second consecutive Deftones record finds him even more dialed in to the band's strengths. Koi No Yokan's drum sound is bigger, deeper, and more dynamically varied than Diamond Eyes — without losing any of the punch and clarity that defined the previous record.\n\n**Room Sound:**\nThe room is even more present on Koi No Yokan. Listen to the opening of \"Leathers\" or the bridge of \"Tempest\" — there's real air around the drums, and that ambience is essential to the album's dream-state atmosphere. Raskulinecz uses room mics aggressively in the mix where it serves the song.\n\n**Close Miking:**\nThe close-mic strategy mirrors Diamond Eyes: top and bottom on the snare, inside and outside on the kick, top mics on each tom, and stereo overheads. The blend is even more confident this time around, with each drum getting just the right amount of presence.\n\n**Dynamic Range:**\nKoi No Yokan is the most dynamically varied Deftones album of the post-2010 era. The contrast between near-silent verses and full-band climaxes is enormous, and Raskulinecz mixes for that contrast — when the kit explodes, it really explodes; when it whispers, you can hear every detail.\n\n**Sergio Vega Integration:**\nVega and Abe lock together even more tightly here than on Diamond Eyes. The bass/kick relationship is mixed as a single sonic entity throughout the record, giving the rhythm section a unified weight that makes the heaviest moments hit harder.\n\n**The Final Chi Cheng Credit:**\nWhile Sergio Vega plays bass throughout the record, Koi No Yokan credits Chi Cheng as a band member — the last Deftones album to do so. Cheng passed in April 2013, never having fully regained consciousness from his 2008 accident. The record carries that emotional weight, and Abe's drumming reflects it: patient, dignified, and built for the long view.",
+      "content": "Nick Raskulinecz's second consecutive Deftones record finds him even more dialed in to the band's strengths. Koi No Yokan's drum sound is bigger, deeper, and more dynamically varied than Diamond Eyes — without losing any of the punch and clarity that defined the previous record.\n\n**Room Sound:**\nThe room is even more present on Koi No Yokan. Listen to the opening of \"Leathers\" or the bridge of \"Tempest\" — there's real air around the drums, and that ambience is essential to the album's dream-state atmosphere. Raskulinecz uses room mics aggressively in the mix where it serves the song.\n\n**Close Miking:**\nThe close-mic strategy mirrors Diamond Eyes: top and bottom on the snare, inside and outside on the kick, top mics on each tom, and stereo overheads. The blend is even more confident this time around, with each drum getting just the right amount of presence.\n\n**Dynamic Range:**\nKoi No Yokan is the most dynamically varied Deftones album of the post-2010 era. The contrast between near-silent verses and full-band climaxes is enormous, and Raskulinecz mixes for that contrast — when the kit explodes, it really explodes; when it whispers, you can hear every detail.\n\n**Sergio Vega Integration:**\nVega and Abe lock together even more tightly here than on Diamond Eyes. The bass/kick relationship is mixed as a single sonic entity throughout the record, giving the rhythm section a unified weight that makes the heaviest moments hit harder.\n\n**Chi Cheng's Absence:**\nSergio Vega plays bass throughout the record. Chi Cheng, incapacitated since his November 2008 accident, died in April 2013, five months after its release. The record carries that emotional weight, and Abe's drumming reflects it: patient, dignified, and built for the long view.",
       "keyPoints": [
         "Even more prominent room sound than Diamond Eyes",
         "Confident close-mic blends with each drum perfectly placed",
         "Enormous dynamic range, mixed to preserve contrast",
-        "Bass and kick mixed as one with Sergio Vega",
-        "Final Deftones record to credit Chi Cheng"
+        "Bass and kick mixed as one with Sergio Vega"
       ]
     },
     "gearTimeline": [
@@ -1453,7 +1452,7 @@ export const articles = {
           "cymbals": "Sabian HHX",
           "hardware": "Tama Speed Cobra"
         },
-        "notes": "Final Deftones album to credit Chi Cheng; Sergio Vega fully settled in."
+        "notes": "Sergio Vega's second album on bass."
       },
       {
         "era": "Gore / Ohms and Beyond",
@@ -1495,7 +1494,7 @@ export const articles = {
       "keyPoints": [
         "Perfected the dream-state, dynamically patient Deftones template",
         "Cemented the Vega/Cunningham rhythm-section partnership",
-        "Carries emotional weight as the final Chi Cheng-credited album",
+        "The last album released during Chi Cheng's lifetime",
         "Showed full maturity with Sabian HHX cymbal vocabulary",
         "Continues to influence atmospheric heavy music a decade later"
       ]
@@ -1568,7 +1567,7 @@ export const articles = {
       },
       {
         "question": "Who played bass on Koi No Yokan?",
-        "answer": "Sergio Vega (ex-Quicksand) played all the bass on Koi No Yokan, his second consecutive Deftones studio album. Original bassist Chi Cheng was still credited as a band member on the record, but he remained in a semi-comatose state following his 2008 accident and passed in April 2013. Koi No Yokan is the final Deftones album to credit Cheng."
+        "answer": "Sergio Vega (ex-Quicksand) played all the bass on Koi No Yokan, his second consecutive Deftones studio album. Original bassist Chi Cheng did not play on the record; he had been incapacitated since his November 2008 accident and died in April 2013, five months after its release."
       },
       {
         "question": "Did Abe Cunningham use double bass on Koi No Yokan?",
@@ -1577,7 +1576,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "The Album Where Deftones Became Themselves",
-      "content": "Koi No Yokan is the album where Deftones became the band they are today. The patient buildups, the dynamic range, the dream-state textures, the locked-in rhythm section — every element of modern Deftones is on full display here, perfected to the point where everything since has been a continuation rather than a reinvention.\n\n**What Made Abe's Performance Special:**\n\n- **Dynamic Patience:** Abe's willingness to play almost nothing for minutes at a time is what makes \"Entombed,\" \"Tempest,\" and \"Rosemary\" work. The restraint is the performance.\n\n- **Settled Pocket:** With Sergio Vega fully integrated, Abe's pocket here is the deepest of his career to that point. The rhythm section is one organism.\n\n- **Melodic Drumming:** The tom melodies on \"Romantic Dreams\" and \"Goon Squad\" treat the kit as a pitched instrument, expanding Abe's vocabulary without abandoning his pocket-first identity.\n\n- **Honor the History:** As the final Chi Cheng-credited album, Koi No Yokan carries emotional weight, and Abe's drumming reflects it — patient, dignified, and built for the long view.\n\n**For Drummers Studying Koi No Yokan:**\n\nStart with the spaces. Learn to play \"Entombed\" by playing nothing for three minutes. The patience is the part.\n\nStudy \"Tempest.\" That song is a textbook of dynamic pacing — how to build a seven-minute arc that never loses the listener.\n\nLock into Sergio Vega's bass lines. The rhythm-section relationship on Koi No Yokan is one of the most musical in modern metal. Hear how the kick and bass move as one.\n\nFinally, remember: Koi No Yokan is the album where Deftones stopped having anything to prove. It's confident, patient, and completely itself. Aim for that as a drummer — to play music that sounds like it could only be you.\n\n🥁 *\"The premonition of love\" — and the certainty of pocket.* 🤘"
+      "content": "Koi No Yokan is the album where Deftones became the band they are today. The patient buildups, the dynamic range, the dream-state textures, the locked-in rhythm section — every element of modern Deftones is on full display here, perfected to the point where everything since has been a continuation rather than a reinvention.\n\n**What Made Abe's Performance Special:**\n\n- **Dynamic Patience:** Abe's willingness to play almost nothing for minutes at a time is what makes \"Entombed,\" \"Tempest,\" and \"Rosemary\" work. The restraint is the performance.\n\n- **Settled Pocket:** With Sergio Vega fully integrated, Abe's pocket here is the deepest of his career to that point. The rhythm section is one organism.\n\n- **Melodic Drumming:** The tom melodies on \"Romantic Dreams\" and \"Goon Squad\" treat the kit as a pitched instrument, expanding Abe's vocabulary without abandoning his pocket-first identity.\n\n- **Honor the History:** Released while Chi Cheng was still alive but unable to play, Koi No Yokan carries emotional weight, and Abe's drumming reflects it — patient, dignified, and built for the long view.\n\n**For Drummers Studying Koi No Yokan:**\n\nStart with the spaces. Learn to play \"Entombed\" by playing nothing for three minutes. The patience is the part.\n\nStudy \"Tempest.\" That song is a textbook of dynamic pacing — how to build a seven-minute arc that never loses the listener.\n\nLock into Sergio Vega's bass lines. The rhythm-section relationship on Koi No Yokan is one of the most musical in modern metal. Hear how the kick and bass move as one.\n\nFinally, remember: Koi No Yokan is the album where Deftones stopped having anything to prove. It's confident, patient, and completely itself. Aim for that as a drummer — to play music that sounds like it could only be you.\n\n🥁 *\"The premonition of love\" — and the certainty of pocket.* 🤘"
     }
   },
   "around-the-fur-drum-setup": {
@@ -3383,7 +3382,7 @@ export const articles = {
           "cymbals": "Sabian HHX",
           "hardware": "Tama Speed Cobra"
         },
-        "notes": "Final Chi Cheng credit; Raskulinecz second consecutive album."
+        "notes": "Raskulinecz's second consecutive album."
       },
       {
         "era": "Ohms Era",
@@ -3891,7 +3890,7 @@ export const articles = {
           "cymbals": "Sabian HHX",
           "hardware": "Tama Speed Cobra"
         },
-        "notes": "Final Deftones album to credit Chi Cheng; Sergio Vega fully settled in."
+        "notes": "Sergio Vega's second album on bass."
       },
       {
         "era": "Gore Era",

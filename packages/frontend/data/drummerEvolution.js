@@ -18759,10 +18759,10 @@ export const DRUMMER_EVOLUTION = {
       {
         id: 'hannes-grossmann-2004-necrophagist',
         era: 'Necrophagist & Epitaph Era',
-        years: '2004–2007',
-        startYear: 2004,
+        years: '2003–2007',
+        startYear: 2003,
         endYear: 2007,
-        description: 'Grossmann joined Necrophagist in 2004, replacing Steve Rowe, and recorded drum tracks for "Epitaph" — a technical death metal landmark still considered one of the most demanding recordings in the genre. His classical percussion background, begun in earnest around 1999, was already audible in his precise, structurally aware approach to blast beats and odd-meter passages, though no single fixed gear brand from this underground-era recording is publicly documented.',
+        description: 'Grossmann joined Necrophagist in 2003 and recorded drum tracks for "Epitaph" — a technical death metal landmark still considered one of the most demanding recordings in the genre. His classical percussion background, begun in earnest around 1999, was already audible in his precise, structurally aware approach to blast beats and odd-meter passages, though no single fixed gear brand from this underground-era recording is publicly documented.',
         albums: ['Necrophagist: Epitaph (2004)'],
         tours: ['European technical death metal circuit'],
         image: null,
@@ -18813,7 +18813,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Necrophagist in 2004, replacing Steve Rowe',
+          'Joined Necrophagist in 2003',
           'Recorded Epitaph (2004), one of technical death metal\'s most influential albums',
           'Classical percussion training (begun c.1999) already shaping his structural approach',
           'No fixed gear endorsement documented for this underground-era recording',
@@ -19032,11 +19032,11 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What bands has Hannes Grossmann played in?',
-        a: 'Hannes Grossmann drummed for Necrophagist (2004–2010), co-founded Obscura (2007–2014, rejoined 2020–present) and Blotted Science (2007–2011), co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues alongside Obscura, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
+        a: 'Hannes Grossmann drummed for Necrophagist (2003–2007), co-founded Obscura (2007–2014, rejoined 2020–present) and Blotted Science (2007–2011), co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues alongside Obscura, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
       },
       {
         q: 'Did Hannes Grossmann play on Necrophagist\'s Epitaph?',
-        a: 'Yes — Grossmann joined Necrophagist in 2004, replacing Steve Rowe, and recorded the drum tracks for "Epitaph," widely considered one of the most technically demanding recordings in death metal history.',
+        a: 'Yes — Grossmann joined Necrophagist in 2003 and recorded the drum tracks for "Epitaph," widely considered one of the most technically demanding recordings in death metal history.',
       },
       {
         q: 'Why did Hannes Grossmann leave and rejoin Obscura?',

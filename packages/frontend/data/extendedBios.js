@@ -3043,7 +3043,7 @@ Children of Bodom became one of Finland's most successful metal exports, selling
     name: 'Hannes Grossmann',
     bands: [
       { slug: 'obscura', period: '2007-2014, 2020-present', role: 'Drummer' },
-      { slug: 'necrophagist', period: '2004-2010', role: 'Drummer' },
+      { slug: 'necrophagist', period: '2003-2007', role: 'Drummer' },
       { slug: 'alkaloid', period: '2014-present', role: 'Drummer' },
       { slug: 'blotted-science', period: '2007-2011', role: 'Drummer' }
     ],
@@ -3055,13 +3055,13 @@ Children of Bodom became one of Finland's most successful metal exports, selling
         title: 'Overview',
         content: `Hannes Grossmann (born September 8, 1982, in Bayreuth, Germany) is a German drummer, composer, and producer widely regarded as one of the most technically proficient drummers in extreme metal. His playing combines classical music influences with precision extreme metal technique, creating a unique style that bridges technical death metal with progressive and jazz elements.
 
-Grossmann first gained international recognition as the drummer for Necrophagist (2004-2010), one of the most influential technical death metal bands. He subsequently co-founded Obscura, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.`
+Grossmann first gained international recognition as the drummer for Necrophagist (2003–2007), one of the most influential technical death metal bands. He subsequently co-founded Obscura, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.`
       },
       careerHighlights: {
         title: 'Career Highlights',
         items: [
           { year: '1999', event: 'Began serious drum studies, combining metal with classical percussion training' },
-          { year: '2004', event: 'Joined Necrophagist, replacing Steve Rowe' },
+          { year: '2003', event: 'Joined Necrophagist' },
           { year: '2004', event: 'Recorded drum tracks for Necrophagist\'s "Epitaph," a technical death metal landmark' },
           { year: '2007', event: 'Co-founded Obscura with Steffen Kummerer' },
           { year: '2007', event: 'Joined Ron Jarzombek\'s Blotted Science project' },
@@ -3129,7 +3129,6 @@ Grossmann first gained international recognition as the drummer for Necrophagist
         title: 'Trivia & Notes',
         items: [
           'Holds a degree in classical percussion and music theory',
-          'One of the few drummers to have played on both Necrophagist albums',
           'His production credits include work for bands across multiple subgenres',
           'Alkaloid was formed as a creative outlet separate from Obscura\'s style',
           'Known for his warm, educational approach at drum clinics',

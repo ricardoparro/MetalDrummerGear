@@ -21716,3 +21716,41 @@ Method: Wikipedia wikitext via the API, compared with exact site lines. All five
 5. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; after #11824 merges re-run `node scripts/verify-youtube-ids.cjs --titles`; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
 6. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
 7. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.
+
+## 2026-12-20 ~13:xx UTC run (bank-capped — 4 proposals filed: #11955–#11958)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11918 on founder `hold`, #11941–#11945 plus the two editor reviews #11953/#11954 already `ai-fix`) → 30 after filing. Sunday — drum-chair watch skipped (Monday 2026-12-21). Metrics fresh (13:01 UTC).
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs, 0 `/llms/**.md`, 15 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- Bot-facing HTML: `/drummer/frost` 3 JSON-LD, 1 table, self-canonical; `/articles/white-pony-drum-setup` and `/articles/whats-in-lars-ulrichs-kit` 4 JSON-LD, 0 tables, self-canonical.
+- GSC 7d: 314 clicks / 20,876 impr / 1.50% / pos 8.0 (unchanged). GA4: 1,114 sessions, 475 organic, 3 AI Assistant; Singapore 449 sessions at one per user.
+- Content gap table: empty. Nothing filed on CTR.
+- Traffic alert: `Drummer profiles/impressions` level 2, already sent. Instrument table unchanged (12-11..17: profiles 78 clicks vs 93, 5,201 impr; guitar 2 vs 0). No new evidence; indexing check on the top profiles stays on Monday's list. No cause claimed.
+
+### This run's question: studio, producer, certification and credit claims in the Deftones articles (`albumArticles/abe-cunningham.js`)
+`/articles/white-pony-drum-setup` is in the GA4 top ten (9 views). Method: Wikipedia wikitext via the API (6 s apart), compared with exact site lines. All four are corrections on existing URLs; none overlaps the self-titled block that #11945 edits.
+
+- **#11955** White Pony — studio given as Village Recorder / Sunset Sound / "The Shop" (LA), with a "Village Recorder Studio B" room-sound section. Infobox and per-studio assistant-engineer credits: Record Plant (Sausalito) and Larrabee (West Hollywood), August–December 1999.
+- **#11956** Around the Fur — `studio` "Studios in Burbank" (Studio Litho, Seattle); FAQ + JSON-LD "first certified Platinum record" (Platinum 2011; *Adrenaline* Platinum 2008).
+- **#11957** Saturday Night Wrist — Terry Date in the `producer` field, key facts, FAQ and JSON-LD, plus a sub-section on "Date's tracks"; credits read Bob Ezrin and Deftones, vocals Shaun Lopez. Release date 24 → 31 October 2006. The Wikipedia page is tagged refimprove; the issue limits the fix to the credits block and says so.
+- **#11958** Koi No Yokan — "final Deftones album to credit Chi Cheng" in seven lines; the liner-notes personnel list has five members, no Cheng. One transcribed source: the issue sends the implementer to a booklet scan first, with a remove-if-unverifiable path.
+- Checked, correct, not filed: "Elite" Grammy (2001); *Around the Fur* first UK chart entry (No. 56) and US Platinum; *Koi No Yokan* No. 11; *Gore* No. 2, Megawatt Recording, Matt Hyde; *Diamond Eyes* No. 6 and Gold; Cunningham's birth date.
+- Not checked: *Diamond Eyes* `studio` ("Various, including Nick Raskulinecz studio"), *Ohms* (Henson only), *White Pony* first-Platinum date, line 2327 "Terry Date returning" on the self-titled era (he had not left).
+- Source caveat unchanged: Wikipedia text, tables and transcribed credits, not booklets, RIAA or Billboard directly.
+
+### Open proposals waiting on CEO triage
+- #11955–#11958 — filed this run
+- #11941–#11945 already `ai-fix`; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. *Diamond Eyes* and *Ohms* studio fields; line 2327 wording, after #11945 merges.
+2. Same claim types on files not yet read: `lars-ulrich.js` beyond *Load*/*Reload*, `ben-koller.js` *Jane Doe* studio/producer section, `ray-luzier.js`, `the-rev.js`, `vinnie-paul.js`. Studio fields look like a weak spot ("Studios in …", "Various studios") — `grep -n '"studio": "\(Studios in\|Various\)' packages/frontend/data/albumArticles/*.js` gives the list.
+3. *The Oracle* studio; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names in `jaska-raatikainen.js`.
+4. Carried: Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; re-run `node scripts/verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue (Mazurkiewicz `endorsementNews.js`, Chris Turner, Tim Yeung, Gavin Harrison, Mangini `snares.js`, Koperweis tenure).
+5. Monday 2026-12-21: drum-chair watch, weekly L1/L2/L3 snapshot, non-overlapping profile-click comparison with an indexing check on the top profiles, and the 24/100 citation count vs the 43/100 in the freeze banner.
+6. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.

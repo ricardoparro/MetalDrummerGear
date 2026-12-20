@@ -7,7 +7,7 @@
 **Band / Album:** Deftones — *Around the Fur* (1997)
 **Genre:** Alternative Metal / Nu-Metal
 **Label:** Maverick Records
-**Studio:** Studios in Burbank, California
+**Studio:** Studio Litho, Seattle, Washington
 **Producer:** Terry Date
 
 ## Overview
@@ -111,7 +111,7 @@ A: Abe Cunningham recorded Around the Fur in 1997 using a Tama Starclassic Maple
 
 **Q: What album made Deftones famous?**
 
-A: Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, their first certified Platinum record, and the record that introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)' to a generation of heavy music fans. While the debut Adrenaline (1995) established the band's identity, Around the Fur made them internationally famous.
+A: Around the Fur (1997) is the album that broke Deftones to a wider audience. It was their first album to chart in the UK, was certified Gold by the RIAA in 1999 and Platinum in 2011, and introduced songs like 'My Own Summer (Shove It)' and 'Be Quiet and Drive (Far Away)' to a generation of heavy music fans. While the debut Adrenaline (1995) established the band's identity, Around the Fur made them internationally famous.
 
 **Q: What gear did Abe Cunningham use in the late 1990s?**
 
@@ -137,4 +137,4 @@ A: Around the Fur was produced by Terry Date, who also produced Deftones' debut 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Scott Travis's Drum Setup on Judas Priest's Angel of Retribution (2005)
 
-> Inside Scott Travis's mid-2000s drum rig on Angel of Retribution — the album that marked Rob Halford's long-awaited return to Judas Priest after a 13-year departure, bridging the 15-year arc from Painkiller (1990) to Nostradamus (2008) and the 'Eulogy/Lochness' epic.
+> Inside Scott Travis's mid-2000s drum rig on Angel of Retribution — the album that marked Rob Halford's long-awaited return to Judas Priest after an 11-year departure, bridging the 15-year arc from Painkiller (1990) to Nostradamus (2008) and the 'Eulogy/Lochness' epic.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Scott Travis](/llms/drummers/scott-travis.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-When Rob Halford rejoined Judas Priest in 2003 after a 13-year departure that began in 1992, the metal world braced for what would either be a triumphant homecoming or an awkward nostalgia trip. "Angel of Retribution," released on February 28, 2005 through Epic Records and Sony BMG, turned out to be the former — a deliberate, song-focused reunion record that hit #1 in Germany and #13 on the Billboard 200. For Scott Travis, the album represented something subtler but equally significant: his first studio album with the classic Halford-Tipton-Downing-Hill lineup that had been his original goal when he joined the band in 1989.
+When Rob Halford rejoined Judas Priest in 2003 after an 11-year departure that began in 1992, the metal world braced for what would either be a triumphant homecoming or an awkward nostalgia trip. "Angel of Retribution," released on February 28, 2005 through Epic Records and Sony BMG, turned out to be the former — a deliberate, song-focused reunion record that hit #1 in Germany and #13 on the Billboard 200. For Scott Travis, the album represented something subtler but equally significant: his first studio album with the classic Halford-Tipton-Downing-Hill lineup that had been his original goal when he joined the band in 1989.
 
 Recorded at a series of California studios and co-produced by Roy Z alongside the band itself, Angel of Retribution sits in a unique place on the Judas Priest timeline. It closes the 15-year arc gap between 1990's blistering "Painkiller" and the orchestral concept work of 2008's "Nostradamus," before the band's eventual return to brute-force metal on 2018's "Firepower." Travis's drumming on the record — particularly on the 13-minute closing epic "Eulogy/Lochness" — is the connective tissue that holds those eras together.
 
@@ -57,7 +57,7 @@ This is the same Paiste cymbal platform Travis has run since joining the band in
 
 ## Closing the Arc
 
-Angel of Retribution isn't the loudest, fastest, or most extreme Judas Priest album — and that's exactly what makes it important. It's the record where Rob Halford came home after 13 years, where the classic lineup proved it could still write together, and where Scott Travis made the quiet but decisive shift from being the drummer who reinvented Priest on Painkiller to being the long-arc drummer who could serve any version of the band that came next.
+Angel of Retribution isn't the loudest, fastest, or most extreme Judas Priest album — and that's exactly what makes it important. It's the record where Rob Halford came home after 11 years, where the classic lineup proved it could still write together, and where Scott Travis made the quiet but decisive shift from being the drummer who reinvented Priest on Painkiller to being the long-arc drummer who could serve any version of the band that came next.
 
 The new Pearl Reference Series kit, the Pearl Reference Brass snare, the Pearl Demon Drive pedals, the unchanged Paiste RUDE/2002 cymbal setup, and the Vic Firth sticks all add up to a rebuilt rig doing a new job: a mid-2000s reunion record that needed to feel modern without abandoning the band's DNA. Tracks like "Revolution," "Worth Fighting For," and the sprawling "Eulogy/Lochness" each show a different side of that toolkit, and together they bridge the 15-year arc gap between Painkiller (1990) and Nostradamus (2008) before the eventual Firepower-era gear change in 2018.
 
@@ -65,7 +65,7 @@ For drummers studying Travis's career, Angel of Retribution is the missing middl
 
 ## Key Facts
 
-- Rob Halford's first studio album back with Judas Priest after a 13-year departure (1992-2005)
+- Rob Halford's first studio album back with Judas Priest after an 11-year departure (1992–2003)
 - Closes the 15-year arc gap on the Priest timeline: Painkiller (1990) → Angel of Retribution (2005) → Nostradamus (2008) → Firepower (2018)
 - Co-produced by Roy Z with Judas Priest at various California studios
 - Scott Travis moved to a Pearl Reference Series kit, leaving behind the Tama Artstar II of his Painkiller era, while his Paiste cymbal setup carried over unchanged
@@ -94,7 +94,7 @@ A: Travis stayed on the same Paiste cymbals he'd played since joining the band, 
 
 **Q: How does Angel of Retribution fit between Painkiller and Firepower in Scott Travis's career?**
 
-A: Angel of Retribution closes a 15-year arc gap on the Judas Priest timeline: Painkiller in 1990, Angel of Retribution in 2005, Nostradamus in 2008, and Firepower in 2018. For Travis specifically, it's the album where he stops being purely the speed-metal phenom of Painkiller and becomes the long-arc Priest drummer — and where he switched from his Painkiller-era Tama Artstar II to a new Pearl Reference Series kit, while his Paiste cymbals carried over unchanged. That new Pearl platform, and a more restrained song-serving approach, both point toward the mature drumming he'd bring to the band's later work. It's also Rob Halford's first studio album back with Judas Priest after a 13-year departure, making it as much a comeback record for the band as a maturation point for Travis's playing.
+A: Angel of Retribution closes a 15-year arc gap on the Judas Priest timeline: Painkiller in 1990, Angel of Retribution in 2005, Nostradamus in 2008, and Firepower in 2018. For Travis specifically, it's the album where he stops being purely the speed-metal phenom of Painkiller and becomes the long-arc Priest drummer — and where he switched from his Painkiller-era Tama Artstar II to a new Pearl Reference Series kit, while his Paiste cymbals carried over unchanged. That new Pearl platform, and a more restrained song-serving approach, both point toward the mature drumming he'd bring to the band's later work. It's also Rob Halford's first studio album back with Judas Priest after an 11-year departure, making it as much a comeback record for the band as a maturation point for Travis's playing.
 
 **Q: What is significant about the 'Eulogy/Lochness' track for drum performance?**
 
@@ -113,4 +113,4 @@ A: Eulogy/Lochness is a 13-minute closing epic that gives Travis more long-form 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

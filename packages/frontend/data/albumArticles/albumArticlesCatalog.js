@@ -9165,10 +9165,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2005,
     "genre": "Heavy Metal",
     "title": "Scott Travis's Drum Setup on Judas Priest's Angel of Retribution (2005)",
-    "description": "Inside Scott Travis's mid-2000s drum rig on Angel of Retribution — the album that marked Rob Halford's long-awaited return to Judas Priest after a 13-year departure, bridging the 15-year arc from Painkiller (1990) to Nostradamus (2008) and the 'Eulogy/Lochness' epic.",
+    "description": "Inside Scott Travis's mid-2000s drum rig on Angel of Retribution — the album that marked Rob Halford's long-awaited return to Judas Priest after an 11-year departure, bridging the 15-year arc from Painkiller (1990) to Nostradamus (2008) and the 'Eulogy/Lochness' epic.",
     "ogImage": "/images/albums/angel-of-retribution-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Epic Records / Sony BMG",
     "producer": "Roy Z, Judas Priest"

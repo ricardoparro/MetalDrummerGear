@@ -563,7 +563,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Ben Koller's drum setup with Converge. Tama Starclassic Maple kit, Zildjian K Dark Series cymbals, Tama Iron Cobra pedals, and Evans heads — the full gear guide for hardcore's most intense drummer.",
     "ogImage": "/images/drummers/ben-koller.webp",
     "datePublished": "2026-06-18",
-    "dateModified": "2026-06-18",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "articleType": "drummer-kit",
     "band": "Converge",

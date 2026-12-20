@@ -11,7 +11,7 @@
 
 Ben Koller's drum setup is the visceral core of one of the most influential bands in modern hardcore. As Converge's drummer since 1999, Koller has spent over two decades refining a setup that can deliver the controlled chaos of "Jane Doe," the grinding intensity of "Axe to Fall," and the experimental heaviness of "Bloodmoon: I" — all while maintaining the raw energy that defines Converge's relentless live show.
 
-Born July 29, 1980, Koller joined Converge at age 20, replacing original drummer Damon Bellorado. What followed was an unbroken run of genre-defining records that established him as one of the most important drummers in heavy music. His work has influenced a generation of hardcore, metalcore, and extreme metal drummers who studied his approach to controlled aggression, creative cymbal work, and the ability to make chaos feel intentional.
+Born July 29, 1980, Koller joined Converge in late 1999 at age 19, replacing John DiGiorgio, who had briefly followed original drummer Damon Bellorado. What followed was an unbroken run of genre-defining records that established him as one of the most important drummers in heavy music. His work has influenced a generation of hardcore, metalcore, and extreme metal drummers who studied his approach to controlled aggression, creative cymbal work, and the ability to make chaos feel intentional.
 
 Koller's current setup centers on a Tama Starclassic Maple kit paired with Zildjian K Dark Series cymbals — a combination chosen for durability, cutting power in dense live mixes, and the response needed to execute his blend of blast beats, intricate fills, and full-kit chaos across Converge's demanding touring schedule. This article breaks down every piece of Ben Koller's drum setup and examines how each choice serves Converge's sound.
 
@@ -78,13 +78,13 @@ For deeper context on Ben Koller's playing and career:
 - [Ben Koller Signature Licks Hub](/drummers/ben-koller/licks)
 - [Zildjian K Custom users: Who Plays What](/gear/zildjian/k-custom/drummers-using)
 
-Ben Koller joined Converge at 20 years old and has never stopped. In a genre that burns through drummers, he has been the constant. The Tama Starclassic sits behind him on every stage, the Zildjians shimmer under every light rig, and the Iron Cobra drives forward through every blast — the same relentless forward momentum that has defined Converge across 25 years of essential heavy music.
+Ben Koller joined Converge at 19 years old and has never stopped. In a genre that burns through drummers, he has been the constant. The Tama Starclassic sits behind him on every stage, the Zildjians shimmer under every light rig, and the Iron Cobra drives forward through every blast — the same relentless forward momentum that has defined Converge across 25 years of essential heavy music.
 
 🥁 *"Converge has always been about intensity and honesty. The drums have to reflect that."* — Ben Koller 🤘
 
 ## Key Facts
 
-- Converge drummer since 1999 — joined at age 20
+- Converge drummer since 1999 — joined at age 19
 - Tama Starclassic Maple — primary touring kit
 - Zildjian K Dark Series cymbals for brightness and cut
 - Tama Iron Cobra double pedal for explosive footwork
@@ -140,4 +140,4 @@ A: Ben Koller's current Converge drum setup is built around a Tama Starclassic M
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

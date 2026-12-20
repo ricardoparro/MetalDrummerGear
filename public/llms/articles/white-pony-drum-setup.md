@@ -7,7 +7,7 @@
 **Band / Album:** Deftones — *White Pony* (2000)
 **Genre:** Alternative Metal / Shoegaze Metal
 **Label:** Maverick Records
-**Studio:** Village Recorder, Sunset Sound, The Shop
+**Studio:** Record Plant (Sausalito, CA); Larrabee Sound Studios (West Hollywood, CA)
 **Producer:** Terry Date
 
 ## Overview
@@ -16,7 +16,7 @@ Released on June 20, 2000, "White Pony" transformed Deftones from a nu-metal ban
 
 Unlike their raw debut "Adrenaline" or the aggressive "Around the Fur," White Pony demanded restraint and dynamics. Cunningham responded by stripping away flashy fills and constant double bass, replacing them with grooves that breathed and moments of silence that hit harder than any blast beat.
 
-Recorded primarily at Village Recorder and Sunset Sound in Los Angeles with producer Terry Date (Pantera, Soundgarden), the album sessions stretched over months as the band experimented with sounds they'd never tried before. Songs like "Digital Bath" featured electronic drums alongside acoustic kit. "Knife Prty" layered walls of ambient guitar. And "Change (In the House of Flies)" became an unexpected radio hit thanks to its hypnotic groove and haunting dynamics.
+Recorded at the Record Plant in Sausalito and Larrabee Sound Studios in West Hollywood with producer Terry Date (Pantera, Soundgarden), the album sessions stretched over months as the band experimented with sounds they'd never tried before. Songs like "Digital Bath" featured electronic drums alongside acoustic kit. "Knife Prty" layered walls of ambient guitar. And "Change (In the House of Flies)" became an unexpected radio hit thanks to its hypnotic groove and haunting dynamics.
 
 The album earned Deftones a Grammy for Best Metal Performance ("Elite") and has since been recognized as a landmark in heavy music — a rare record that pushed boundaries while connecting with a massive audience. White Pony proved that heaviness isn't about volume; it's about impact. And Abe Cunningham's drumming was the heartbeat of that revolution.
 
@@ -95,7 +95,7 @@ Abe Cunningham proved that metal drumming could be an art form — subtle, dynam
 
 ## Key Facts
 
-- Recorded 1999-2000 at Village Recorder, Sunset Sound, and The Shop (LA)
+- Recorded August–December 1999 at the Record Plant (Sausalito) and Larrabee (West Hollywood)
 - Producer Terry Date captured dynamics rarely heard in heavy music
 - Grammy win for "Elite" (Best Metal Performance 2001)
 - Blended live drums with electronic programming and triggered samples
@@ -139,4 +139,4 @@ A: The Tama Starclassic Maple kit Abe Cunningham used on White Pony was valued a
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

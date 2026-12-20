@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-20/daily",
+  "window": "2026-12-20/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -221,6 +221,41 @@
     },
     {
       "id": "BcumIplfccw",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "i2puJvYq9WA",
+      "slug": "tomas-haake",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "2Rsu8ji2bqc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "RRMLpqvtHss",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "E4I5lmz4Zv4",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "hEEa6RCS898",
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-20",

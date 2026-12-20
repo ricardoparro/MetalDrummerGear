@@ -26,7 +26,7 @@ August Burns Red's Matt Greiner vs Mayhem's Hellhammer. Jazz-informed metalcore 
 
 ## Playing Style
 
-Matt Greiner co-founded metalcore band August Burns Red in Lancaster, Pennsylvania, in 2003, and has driven the band's Grammy-nominated catalog for over two decades with jazz-influenced dynamics and compositional ambition across records including "Found in Far Away Places" (2015) and "Guardians" (2020). Hellhammer (born Jan Axel Blomberg on August 2, 1969, in Trysil Municipality, Norway) joined Norwegian black metal band Mayhem in 1988 as a teenager, replacing founding drummer Manheim, and delivered the genre-defining blast beats on "De Mysteriis Dom Sathanas" (1994), having run a parallel career with Dimmu Borgir from 1999 to 2013.
+Matt Greiner co-founded metalcore band August Burns Red in Lancaster, Pennsylvania, in 2003, and has driven the band's Grammy-nominated catalog for over two decades with jazz-influenced dynamics and compositional ambition across records including "Found in Far Away Places" (2015) and "Guardians" (2020). Hellhammer (born Jan Axel Blomberg on August 2, 1969, in Trysil Municipality, Norway) joined Norwegian black metal band Mayhem in 1988 as a teenager, replacing founding drummer Manheim, and delivered the genre-defining blast beats on "De Mysteriis Dom Sathanas" (1994), having recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007.
 
 ## Technique
 
@@ -56,7 +56,7 @@ A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black 
 A: Yes — Hellhammer famously plays barefoot, saying the direct tactile feedback is essential to holding his icy, relentless blast-beat tempo accuracy at extreme speeds.
 
 **Q: What bands are Matt Greiner and Hellhammer known for?**
-A: Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer. Hellhammer has drummed for Mayhem since 1988 and Dimmu Borgir from 1999 to 2013, alongside stints in Arcturus and Shining.
+A: Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer. Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007, alongside stints in Arcturus and Shining.
 
 ---
 
@@ -67,4 +67,4 @@ A: Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains t
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

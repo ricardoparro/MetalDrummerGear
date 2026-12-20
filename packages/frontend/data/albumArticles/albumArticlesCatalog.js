@@ -2165,7 +2165,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's Lateralus. Discover the Sonor kit, Paiste cymbals, and the Fibonacci-based drumming that won a Grammy and defined progressive metal.",
     "ogImage": "/images/albums/lateralus-drums.webp",
     "datePublished": "2026-03-16",
-    "dateModified": "2026-03-16",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Volcano Entertainment",
     "producer": "David Bottrill & Tool"

@@ -160,15 +160,15 @@ export const ALBUM_ARTICLES_META = {
     ],
     "year": 2003,
     "genre": "Alternative Metal",
-    "title": "Deftones Self-Titled Drum Setup: Abe Cunningham's Grammy-Nominated Gear (2003)",
-    "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Grammy-nominated, 4x Platinum self-titled album. Complete breakdown of the 2003 record featuring 'Minerva' and 'Hexagram', produced by Don Gilmore.",
+    "title": "Deftones Self-Titled Drum Setup: Abe Cunningham's Gear (2003)",
+    "description": "The drums, cymbals, and gear Abe Cunningham used on Deftones' 2003 self-titled album. Covers the record featuring 'Minerva' and 'Hexagram', produced by Terry Date and Deftones and certified Gold in the US.",
     "ogImage": "/images/albums/deftones-self-titled-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "band": "Deftones",
     "label": "Maverick Records",
-    "producer": "Don Gilmore"
+    "producer": "Terry Date and Deftones"
   },
   "ohms-drum-setup": {
     "moduleFile": "abe-cunningham",

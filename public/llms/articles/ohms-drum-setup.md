@@ -123,7 +123,7 @@ A: Abe Cunningham used a Tama S.L.P. Big Black Steel 14x8-inch snare on Ohms. Th
 
 - [What's In Abe Cunningham's Deftones Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-abe-cunninghams-kit)
 - [Koi No Yokan Drum Setup: Abe Cunningham's Dream-State Masterwork](https://metalforge.io/articles/koi-no-yokan-drum-setup)
-- [Deftones Self-Titled Drum Setup: Abe Cunningham's Grammy-Nominated Gear (2003)](https://metalforge.io/articles/deftones-self-titled-drum-setup)
+- [Deftones Self-Titled Drum Setup: Abe Cunningham's Gear (2003)](https://metalforge.io/articles/deftones-self-titled-drum-setup)
 
 ## Related Drummers
 
@@ -135,4 +135,4 @@ A: Abe Cunningham used a Tama S.L.P. Big Black Steel 14x8-inch snare on Ohms. Th
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

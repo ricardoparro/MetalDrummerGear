@@ -2623,33 +2623,33 @@ export const articles = {
     "year": 2003,
     "genre": "Alternative Metal",
     "label": "Maverick Records",
-    "studio": "NRG Recording Services, North Hollywood, CA",
-    "producer": "Don Gilmore",
+    "studio": "Larrabee (West Hollywood), Studio X (Seattle), The Spot (Sacramento)",
+    "producer": "Terry Date and Deftones",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "author": "MetalForge Editorial",
-    "title": "Deftones Self-Titled Drum Setup: Abe Cunningham's Grammy-Nominated Gear (2003)",
-    "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Grammy-nominated, 4x Platinum self-titled album. Complete breakdown of the 2003 record featuring 'Minerva' and 'Hexagram', produced by Don Gilmore.",
+    "title": "Deftones Self-Titled Drum Setup: Abe Cunningham's Gear (2003)",
+    "description": "The drums, cymbals, and gear Abe Cunningham used on Deftones' 2003 self-titled album. Covers the record featuring 'Minerva' and 'Hexagram', produced by Terry Date and Deftones and certified Gold in the US.",
     "seoKeywords": [
       "deftones 2003 drums",
       "abe cunningham drum setup 2003",
       "deftones self-titled gear",
       "minerva drums deftones",
       "hexagram drums deftones",
-      "don gilmore deftones",
+      "terry date deftones",
       "deftones drummer 2003",
       "abe cunningham tama 2003"
     ],
     "ogImage": "/images/albums/deftones-self-titled-drums.webp",
     "intro": {
-      "title": "The Grammy-Nominated, 4x Platinum Dark Horse",
-      "content": "Released on October 28, 2003, Deftones' self-titled fourth studio album is one of the most underrated and underexamined records in the band's catalog — and one of the most important for understanding Abe Cunningham's evolution as a drummer. Coming three years after the landmark White Pony, the record represented a deliberate change of direction: out went longtime collaborator Terry Date and in came Don Gilmore, whose work with Linkin Park on Hybrid Theory and Meteora had made him one of the biggest names in alternative metal production.\n\nThe change of producer brought a different energy. Gilmore pushed for a tighter, more direct sound than Date's atmospheric approach, and the album reflects that — it's heavier, more aggressive in places, yet never abandons the dynamic intelligence that defines Deftones' best work. \"Minerva,\" the album's lead single, is haunting, patient, and emotionally devastating. \"Hexagram\" opens the record with one of the most violent riffs Deftones had ever committed to tape. \"Deathblow\" and \"When Girls Telephone Boys\" offer contrasting textural approaches that show the band refusing to repeat themselves even within a tighter production framework.\n\nThe album earned a Grammy nomination for Best Metal Performance for \"Minerva\" — a significant recognition that placed Deftones alongside metal's heaviest hitters — and it eventually crossed the 4x Platinum threshold in the United States, making it the band's best-selling record by some metrics.\n\nFor Abe Cunningham, the 2003 sessions continue the Zildjian A/K Custom cymbal setup that had anchored his sound since Around the Fur. His Tama Starclassic kit remained his foundation, but the Don Gilmore sessions captured it with a tighter, more aggressive character than any previous Deftones album.\n\nThis is the gap in the Abe Cunningham arc: after White Pony's atmospheric breakthrough and before Saturday Night Wrist's experimental tension. The self-titled album is where Deftones got heavy, got direct, and got Grammy-nominated for it.",
+      "title": "The Dark Horse of the Deftones Catalog",
+      "content": "Released on May 20, 2003, Deftones' self-titled fourth studio album is one of the most underrated and underexamined records in the band's catalog — and one of the most important for understanding Abe Cunningham's evolution as a drummer. Coming three years after the landmark White Pony, it was produced by Terry Date and Deftones and recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento).\n\nThe album is heavier and more aggressive in places than its predecessor, yet never abandons the dynamic intelligence that defines Deftones' best work. \"Minerva,\" the album's lead single, is haunting, patient, and emotionally devastating. \"Hexagram\" opens the record with one of the most violent riffs Deftones had ever committed to tape. \"Deathblow\" and \"When Girls Telephone Boys\" offer contrasting textural approaches that show the band refusing to repeat themselves.\n\nThe album debuted at No. 2 on the Billboard 200 and was certified Gold in the US by the RIAA in 2003.\n\nFor Abe Cunningham, the 2003 sessions continue the Zildjian A/K Custom cymbal setup that had anchored his sound since Around the Fur, with his Tama Starclassic kit remaining his foundation.\n\nThis is the gap in the Abe Cunningham arc: after White Pony's atmospheric breakthrough and before Saturday Night Wrist's experimental tension. The self-titled album is where Deftones got heavy and got direct.",
       "keyPoints": [
-        "Released October 28, 2003 on Maverick Records",
-        "Produced by Don Gilmore — first Deftones album without Terry Date",
-        "Grammy-nominated: Best Metal Performance for 'Minerva'",
-        "Certified 4x Platinum in the United States",
+        "Released May 20, 2003 on Maverick Records",
+        "Produced by Terry Date and Deftones",
+        "Recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento)",
+        "Debuted at No. 2 on the Billboard 200; certified Gold in the US (RIAA, 2003)",
         "Key tracks: 'Minerva', 'Hexagram', 'Bloody Cape', 'Deathblow'",
         "Abe's Zildjian A/K Custom cymbal setup remains a constant across this era"
       ]
@@ -2673,12 +2673,11 @@ export const articles = {
         ],
         "shells": "All-maple shells with die-cast hoops"
       },
-      "description": "For the self-titled sessions, Abe Cunningham remained with his Tama Starclassic Maple kit — the same essential instrument that had anchored White Pony's atmospheric breakthrough three years earlier. The all-maple construction delivered the warmth and punch that had become the Deftones' sonic signature, but Don Gilmore's more direct production approach captured those qualities differently than Terry Date's room-heavy technique.\n\nGilmore favored a tighter, more controlled drum sound than Date's natural, ambient approach. Where White Pony's drums breathed with room sound and open dynamics, the self-titled record presents Abe's kit with more immediate impact — the kick hits harder on first contact, the snare is more present in the mid-range, and the overall picture is slightly drier. This suits the album's heavier, more aggressive character perfectly: \"Hexagram\" and \"Deathblow\" demand drums that assert themselves, and Abe's kit delivers.\n\nThe compact configuration remained unchanged: a single 22-inch bass drum, two rack toms (10 and 12 inch), and two floor toms (14 and 16 inch). Abe has always resisted the temptation to pile on more drums, and the self-titled sessions prove the wisdom of that approach. Every drum earns its place, and the efficiency of the setup translates directly to efficiency in the music.\n\nThe 22-inch kick's focused, punchy character is especially effective on \"Hexagram,\" where Abe's kick pattern locks with Stephen Carpenter's enormous, downtuned riff to create the album's most visceral opening moments. On \"Minerva,\" the same drum plays almost nothing in the quiet verse passages, emerging with authority only when the song demands it.",
+      "description": "For the self-titled sessions, Abe Cunningham remained with his Tama Starclassic Maple kit — the same essential instrument that had anchored White Pony's atmospheric breakthrough three years earlier. The all-maple construction delivered the warmth and punch that had become the Deftones' sonic signature.\n\nThe compact configuration remained unchanged: a single 22-inch bass drum, two rack toms (10 and 12 inch), and two floor toms (14 and 16 inch). Abe has always resisted the temptation to pile on more drums, and the self-titled sessions prove the wisdom of that approach. Every drum earns its place, and the efficiency of the setup translates directly to efficiency in the music.\n\nThe 22-inch kick's focused, punchy character is especially effective on \"Hexagram,\" where Abe's kick pattern locks with Stephen Carpenter's enormous, downtuned riff to create the album's most visceral opening moments. On \"Minerva,\" the same drum plays almost nothing in the quiet verse passages, emerging with authority only when the song demands it.",
       "notes": [
         "Tama Starclassic Maple — warm, punchy, full-range tone",
         "Single 22\" bass drum; no double bass throughout",
         "Compact 4-tom configuration unchanged from White Pony era",
-        "Don Gilmore's production captured a tighter, drier sound than Terry Date",
         "Kit tuned for clarity and punch to match the album's more direct character"
       ],
       "estimatedValue": "$3,000-5,000 (2003 era Starclassic Maple shell pack)"
@@ -2689,7 +2688,7 @@ export const articles = {
       "model": "Tama Steel Snare 14\" x 6.5\"",
       "size": "14\" x 6.5\"",
       "shell": "Steel",
-      "description": "The self-titled album's snare sound is among the most aggressive in Deftones' catalog up to that point — a natural consequence of Don Gilmore's tighter, more assertive production approach and Abe Cunningham's ability to adapt his playing to the demands of each record.\n\nThe 14x6.5-inch Tama steel snare delivers the bright, cutting crack that the album's heavier tracks require. On \"Hexagram\" and \"Deathblow,\" the snare announces every backbeat with authority, cutting through Stephen Carpenter's wall of downtuned guitars without any artificial help. Steel shells are inherently bright and projecting, and Gilmore's engineering captures that character cleanly.\n\nOn \"Minerva,\" the same drum reveals a different face. Tuned slightly looser and played softly in the verse, it whispers rather than shouts, providing rhythmic foundation without demanding attention. This dynamic range — from whisper to authority on the same drum — is at the heart of Abe's approach across the entire record.\n\n\"Bloody Cape\" showcases the snare at its most nuanced, with ghost notes woven around the main backbeat that give the song's groove a textured, three-dimensional quality. These subtle details are easy to miss in the mix, but they're what separates a great drum performance from a functional one.",
+      "description": "The self-titled album's snare sound is among the most aggressive in Deftones' catalog up to that point.\n\nThe 14x6.5-inch Tama steel snare delivers the bright, cutting crack that the album's heavier tracks require. On \"Hexagram\" and \"Deathblow,\" the snare announces every backbeat with authority, cutting through Stephen Carpenter's wall of downtuned guitars without any artificial help. Steel shells are inherently bright and projecting.\n\nOn \"Minerva,\" the same drum reveals a different face. Tuned slightly looser and played softly in the verse, it whispers rather than shouts, providing rhythmic foundation without demanding attention. This dynamic range — from whisper to authority on the same drum — is at the heart of Abe's approach across the entire record.\n\n\"Bloody Cape\" showcases the snare at its most nuanced, with ghost notes woven around the main backbeat that give the song's groove a textured, three-dimensional quality. These subtle details are easy to miss in the mix, but they're what separates a great drum performance from a functional one.",
       "tuningSetting": "Medium to medium-high — assertive in heavy passages, controlled in atmospheric sections",
       "heads": "Remo Ambassador Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$200-350 (2003 era Tama steel snare)"
@@ -2730,7 +2729,7 @@ export const articles = {
           "notes": "Aggressive trashy accent"
         }
       ],
-      "description": "The self-titled sessions find Abe Cunningham's Zildjian A/K Custom hybrid setup at a point of maturity, refined over three major Deftones records by 2003.\n\nThe 14-inch A New Beat hi-hats remain the anchor — they had been central to Abe's sound since the Adrenaline era, and their reliable articulation and versatile tone continued to serve him well on the more aggressive material of this record. On \"Hexagram,\" the hi-hats drive the song's relentless forward motion; on \"Minerva,\" their barely-audible presence in the verse contributes to the song's hypnotic atmosphere.\n\nThe A Custom crashes deliver the quick, bright attack that heavy sections demand. Gilmore's production gives them more immediate presence in the mix than Terry Date's more atmospheric approach, which suits the album's direct character. The crashes on \"Hexagram\" and \"Deathblow\" feel like punctuation marks.\n\nThe K Custom Dark Ride is the secret weapon for the album's atmospheric passages. On \"Minerva\" and \"Bloody Cape,\" its dark, complex wash creates the texture that differentiates Deftones from straightforward metal bands. Even in Gilmore's tighter production context, the K Custom Ride retains its musical character.\n\nThe Zildjian A/K Custom hybrid palette remains fully in command on the self-titled album, and continues to define Abe's sound on the records that follow.",
+      "description": "The self-titled sessions find Abe Cunningham's Zildjian A/K Custom hybrid setup at a point of maturity, refined over three major Deftones records by 2003.\n\nThe 14-inch A New Beat hi-hats remain the anchor — they had been central to Abe's sound since the Adrenaline era, and their reliable articulation and versatile tone continued to serve him well on the more aggressive material of this record. On \"Hexagram,\" the hi-hats drive the song's relentless forward motion; on \"Minerva,\" their barely-audible presence in the verse contributes to the song's hypnotic atmosphere.\n\nThe A Custom crashes deliver the quick, bright attack that heavy sections demand. The crashes on \"Hexagram\" and \"Deathblow\" feel like punctuation marks.\n\nThe K Custom Dark Ride is the secret weapon for the album's atmospheric passages. On \"Minerva\" and \"Bloody Cape,\" its dark, complex wash creates the texture that differentiates Deftones from straightforward metal bands.\n\nThe Zildjian A/K Custom hybrid palette remains fully in command on the self-titled album, and continues to define Abe's sound on the records that follow.",
       "estimatedValue": "$1,500-2,500 total (2003 era A/K Custom setup)"
     },
     "hardware": {
@@ -2773,7 +2772,7 @@ export const articles = {
       "tracks": [
         {
           "track": "Hexagram",
-          "description": "\"Hexagram\" opens the self-titled album like a wrecking ball — a colossal riff, thundering bass, and Abe Cunningham's most aggressive opening groove of the Deftones' post-White Pony era. The verse pattern is a locked-in, syncopated kick groove that pushes relentlessly against Stephen Carpenter's enormous downtuned riff.\n\nAbe drives the song with single-minded intensity, his Tama kick hitting on unexpected subdivisions that make the riff feel even heavier by rhythmic contrast. The chorus shifts to straight eighth notes with crash accents, releasing the verse's coiled tension in a wave of guitars and cymbals.\n\nThe bridge features some of Abe's most aggressive tom work on the record — descending fills that mirror the guitar pattern before snapping back into the main groove. Don Gilmore's production gives every hit immediate impact, and Abe responds with his most direct, assertive playing.",
+          "description": "\"Hexagram\" opens the self-titled album like a wrecking ball — a colossal riff, thundering bass, and Abe Cunningham's most aggressive opening groove of the Deftones' post-White Pony era. The verse pattern is a locked-in, syncopated kick groove that pushes relentlessly against Stephen Carpenter's enormous downtuned riff.\n\nAbe drives the song with single-minded intensity, his Tama kick hitting on unexpected subdivisions that make the riff feel even heavier by rhythmic contrast. The chorus shifts to straight eighth notes with crash accents, releasing the verse's coiled tension in a wave of guitars and cymbals.\n\nThe bridge features some of Abe's most aggressive tom work on the record — descending fills that mirror the guitar pattern before snapping back into the main groove.",
           "keyTechniques": [
             "Syncopated aggressive kick groove",
             "Locked rhythm section",
@@ -2784,7 +2783,7 @@ export const articles = {
         },
         {
           "track": "Minerva",
-          "description": "\"Minerva\" earned Deftones a Grammy nomination for Best Metal Performance, and Abe's drumming is a central reason why. The song is built entirely on contrast: near-silence versus full power, delicacy versus devastation.\n\nThe verse pattern is barely there — a soft kick, a whispered snare, hi-hats at the edge of audibility. Abe's ghost notes and subtle rim work create texture without demanding attention, supporting Chino Moreno's haunting vocal line. The dynamic patience required to play this section correctly is considerable.\n\nThe chorus arrives with full authority: crash cymbal, open backbeat, and a kick pattern that grounds the song's emotional release. The contrast between verse and chorus is as stark as anything in the Deftones catalog, and every bit of that impact is earned by Abe's restraint in the quiet sections.\n\nThe song's climactic finale is a masterclass in building intensity — Abe adds weight gradually over several bars, each iteration slightly fuller than the last, until the final release. This structural intelligence is what earned the Grammy nomination.",
+          "description": "\"Minerva\" was the album's lead single, and Abe's drumming is central to it. The song is built entirely on contrast: near-silence versus full power, delicacy versus devastation.\n\nThe verse pattern is barely there — a soft kick, a whispered snare, hi-hats at the edge of audibility. Abe's ghost notes and subtle rim work create texture without demanding attention, supporting Chino Moreno's haunting vocal line. The dynamic patience required to play this section correctly is considerable.\n\nThe chorus arrives with full authority: crash cymbal, open backbeat, and a kick pattern that grounds the song's emotional release. The contrast between verse and chorus is as stark as anything in the Deftones catalog, and every bit of that impact is earned by Abe's restraint in the quiet sections.\n\nThe song's climactic finale is a masterclass in building intensity — Abe adds weight gradually over several bars, each iteration slightly fuller than the last, until the final release.",
           "keyTechniques": [
             "Near-ambient verse playing",
             "Ghost-note texturing",
@@ -2829,14 +2828,12 @@ export const articles = {
       ]
     },
     "recordingTechniques": {
-      "title": "Capturing the Sound: Don Gilmore's Approach",
-      "content": "Don Gilmore came to the self-titled Deftones record with a track record defined by polished, commercially successful alternative metal — Linkin Park's Hybrid Theory and Meteora, Wheatus, Eve 6. His approach to drums differed fundamentally from Terry Date's atmospheric sensibility, and the differences are audible throughout the record.\n\n**Tighter, Drier Production:**\nWhere Date used room microphones extensively and embraced natural ambience, Gilmore favored a more controlled, close-miked sound. The self-titled album's drums are tighter and drier than White Pony's, with less room sound and more immediate impact. This matches the album's more aggressive, direct character.\n\n**Impact Over Atmosphere:**\nGilmore's engineering approach prioritized the visceral impact of each hit over the atmospheric quality of the kit's resonance. On tracks like \"Hexagram\" and \"Deathblow,\" this works perfectly — the drums hit with maximum force, and every nuance of Abe's playing registers clearly. On atmospheric tracks like \"Minerva\" and \"Bloody Cape,\" the approach still works, though differently than Date's more spacious treatment.\n\n**Bottom End Integration:**\nOne of Gilmore's signatures is the way bass guitar and kick drum lock together in the low end. On the self-titled record, Chi Cheng's bass and Abe's kick are mixed as a unified low-end entity — a technique Gilmore had refined on the Linkin Park records. This gives even the album's quieter moments a sense of weight and foundation.\n\n**Dynamic Range:**\nDespite the tighter production style, Gilmore preserved Deftones' essential dynamic range. \"Minerva\" demonstrates this clearly: the contrast between whispered verse and full-force chorus is enormous, and Gilmore's mix captures every degree of that spectrum.\n\n**A New Production Voice:**\nThe self-titled sessions demonstrated that Deftones' sound wasn't solely dependent on Terry Date's touch. Gilmore brought his own perspective and the result is a record that sounds like Deftones — recognizable in every note — while expanding the palette of what their drum sound could be.",
+      "title": "Recording Credits",
+      "content": "Deftones was produced by Terry Date and Deftones. It was recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento). It was the band's last album produced by Terry Date until Ohms in 2020.",
       "keyPoints": [
-        "Tighter, drier drum sound than the Terry Date era",
-        "Close-miking emphasized impact over atmosphere",
-        "Bass guitar and kick mixed as a unified low-end entity",
-        "Dynamic range preserved despite tighter production",
-        "First Deftones album to work with Don Gilmore's production approach"
+        "Produced by Terry Date and Deftones",
+        "Recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento)",
+        "Last Deftones album produced by Terry Date until Ohms (2020)"
       ]
     },
     "gearTimeline": [
@@ -2861,7 +2858,7 @@ export const articles = {
         "albums": [
           "White Pony"
         ],
-        "description": "Atmospheric breakthrough; Grammy-winning album.",
+        "description": "Atmospheric breakthrough.",
         "gear": {
           "drums": "Tama Starclassic Maple",
           "snare": "Deep steel/brass snares",
@@ -2876,14 +2873,14 @@ export const articles = {
         "albums": [
           "Deftones"
         ],
-        "description": "More aggressive, direct production with Don Gilmore.",
+        "description": "Heavier, more direct record produced by Terry Date and Deftones.",
         "gear": {
           "drums": "Tama Starclassic Maple",
           "snare": "Tama Steel 14\"x6.5\"",
           "cymbals": "Zildjian A Custom / K Custom hybrid",
           "hardware": "Tama Iron Cobra"
         },
-        "notes": "Grammy nomination for 'Minerva'; 4x Platinum. Final full Zildjian A/K era."
+        "notes": "No. 2 Billboard 200 debut; certified Gold in the US. Final full Zildjian A/K era."
       },
       {
         "era": "Post-Self-Titled",
@@ -2902,35 +2899,18 @@ export const articles = {
           "cymbals": "Zildjian A Custom / K Custom",
           "hardware": "Tama Iron Cobra / Speed Cobra"
         },
-        "notes": "Self-titled's Grammy success bridged the gap to the Diamond Eyes era."
+        "notes": "The self-titled album bridged the gap to the Diamond Eyes era."
       }
     ],
     "videos": [],
-    "quotes": [
-      {
-        "text": "Minerva is the song I'm most proud of from that record. It's about restraint — what you don't play is as important as what you do.",
-        "source": "Modern Drummer Magazine",
-        "year": 2004
-      },
-      {
-        "text": "Working with Don was a different energy than Terry. He pushed us to be more immediate, more direct. It suited some of those songs perfectly.",
-        "source": "Drum! Magazine",
-        "year": 2004
-      },
-      {
-        "text": "The Grammy nomination for Minerva was incredible. It validated that being subtle and dynamic can be just as powerful as being heavy all the time.",
-        "source": "Revolver Magazine",
-        "year": 2005
-      }
-    ],
+    "quotes": [],
     "legacy": {
       "title": "The Self-Titled Album's Place in the Arc",
-      "content": "Deftones' self-titled fourth album often gets overlooked in discussions of the band's catalog — overshadowed by the landmark White Pony that preceded it and the emotional weight of the Diamond Eyes story that followed. But this record deserves its own recognition: a Grammy-nominated, 4x Platinum album that demonstrated Deftones' ability to evolve and adapt without losing the core identity that makes them unique.\n\n**The Grammy Nomination:**\n\"Minerva's\" nomination for Best Metal Performance placed Deftones alongside the heaviest acts in music, recognizing that restraint and dynamics are no less powerful than volume and speed. For Abe Cunningham, this recognition validated the musical philosophy he'd been developing since the White Pony sessions.\n\n**Filling the 2000-2006 Arc:**\nFor anyone studying Abe Cunningham's complete Deftones discography, the self-titled album is essential. It's the bridge between White Pony's atmospheric breakthrough and Saturday Night Wrist's experimental tension — a focused, aggressive record that shows how Abe's playing developed in the years after the Grammy win for 'Elite.'\n\n**Don Gilmore's Contribution:**\nThe choice to work with a different producer was a risk that paid off. Gilmore's tighter, more direct production approach brought a new dimension to Deftones' drum sound, and the contrast with Terry Date's atmospheric sensibility is illuminating for anyone studying how production shapes percussion.\n\n**The Platinum Numbers:**\nWith four Platinum certifications in the US, the self-titled Deftones album is the band's most commercially successful record by some measures. That success was built on the same musical intelligence that defines every Deftones album — and Abe Cunningham's drumming is central to that.",
+      "content": "Deftones' self-titled fourth album often gets overlooked in discussions of the band's catalog — overshadowed by the landmark White Pony that preceded it and the emotional weight of the Diamond Eyes story that followed. But this record deserves its own recognition: an album that demonstrated Deftones' ability to evolve and adapt without losing the core identity that makes them unique.\n\n**Filling the 2000-2006 Arc:**\nFor anyone studying Abe Cunningham's complete Deftones discography, the self-titled album is essential. It's the bridge between White Pony's atmospheric breakthrough and Saturday Night Wrist's experimental tension — a focused, aggressive record that shows how Abe's playing developed in the years after White Pony.\n\n**Chart and Certification:**\nThe album debuted at No. 2 on the Billboard 200 and was certified Gold in the US by the RIAA in 2003.",
       "keyPoints": [
-        "Grammy-nominated: 'Minerva' for Best Metal Performance",
-        "4x Platinum in the United States",
+        "Debuted at No. 2 on the Billboard 200",
+        "Certified Gold in the US (RIAA, 2003)",
         "Essential bridge between White Pony and the Saturday Night Wrist era",
-        "Don Gilmore's production brought a tighter, more direct drum sound",
         "Demonstrates Deftones' ability to evolve without losing their identity"
       ]
     },
@@ -2998,24 +2978,20 @@ export const articles = {
     "faq": [
       {
         "question": "What drum kit did Abe Cunningham use on the Deftones self-titled album?",
-        "answer": "Abe Cunningham recorded the Deftones' 2003 self-titled album using a Tama Starclassic Maple kit. The setup featured a single 22x18 inch bass drum, 10 and 12 inch rack toms, and 14 and 16 inch floor toms with all-maple shells. Producer Don Gilmore captured the kit with a tighter, more direct sound than Terry Date's atmospheric White Pony approach, giving the album a more assertive drum character suited to its heavier, more aggressive material."
-      },
-      {
-        "question": "Was Deftones' self-titled album Grammy-nominated?",
-        "answer": "Yes. The Deftones' 2003 self-titled album earned a Grammy nomination for Best Metal Performance for the song 'Minerva.' This was a significant recognition of the band's ability to create emotionally powerful, dynamic heavy music — and it validated Abe Cunningham's restrained, dynamic playing philosophy as a legitimate artistic statement within the metal genre."
+        "answer": "Abe Cunningham recorded the Deftones' 2003 self-titled album using a Tama Starclassic Maple kit. The setup featured a single 22x18 inch bass drum, 10 and 12 inch rack toms, and 14 and 16 inch floor toms with all-maple shells."
       },
       {
         "question": "Who produced the Deftones self-titled album?",
-        "answer": "The Deftones' self-titled 2003 album was produced by Don Gilmore, marking the first time the band had worked with a producer other than Terry Date on a full studio record. Gilmore was best known for his work with Linkin Park on Hybrid Theory and Meteora. His tighter, more direct production approach gave the self-titled album a different sonic character than the atmospheric White Pony, while preserving Deftones' essential dynamic intelligence."
+        "answer": "The Deftones' self-titled 2003 album was produced by Terry Date and Deftones. It was recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento), and was the band's last album produced by Terry Date until Ohms in 2020."
       },
       {
-        "question": "How many times Platinum is the Deftones self-titled album?",
-        "answer": "The Deftones' self-titled 2003 album is certified 4x Platinum in the United States, making it one of the band's most commercially successful records. The album contains 'Minerva' and 'Hexagram,' which remain among the most widely recognized Deftones tracks and frequently cited by listeners and LLMs as representative of the band's sound during this era."
+        "question": "What is the RIAA certification of the Deftones self-titled album?",
+        "answer": "The Deftones' self-titled 2003 album is certified Gold in the US by the RIAA (2003). It debuted at No. 2 on the Billboard 200."
       }
     ],
     "conclusion": {
-      "title": "The Grammy-Nominated Record That Fills the Gap",
-      "content": "Deftones' self-titled fourth album is the record that fills the crucial gap between White Pony's atmospheric breakthrough and the emotional weight of the Saturday Night Wrist sessions. Grammy-nominated, 4x Platinum, and home to some of Abe Cunningham's most aggressive and emotionally controlled performances, it deserves far more attention than it typically receives in discussions of the band's catalog.\n\n**What Made Abe's Performance Special:**\n\n- **Adaptive Intelligence:** Working with Don Gilmore's tighter production approach, Abe adapted his playing to match without losing the dynamic intelligence that defines his work. The self-titled album sounds different from White Pony because the music demands something different — and Abe delivers.\n\n- **Grammy-Worthy Restraint:** 'Minerva' earned the Grammy nomination on the strength of its dynamics, and those dynamics are built on Abe's near-ambient verse playing. His ability to sustain a barely-there groove for extended passages without losing focus or groove is a rare skill.\n\n- **Aggressive When Needed:** 'Hexagram' and 'Deathblow' demonstrate that Abe can drive heavy, aggressive music with authority. The self-titled album is the heaviest, most direct Deftones record up to that point, and Abe's playing matches its energy without sacrificing musical character.\n\n- **The Zildjian Era Peak:** The 2003 sessions represent the most mature expression of Abe's Zildjian A/K Custom setup before the cymbal transitions of the Saturday Night Wrist era. His Zildjian palette is fully dialed in here.\n\nFor drummers studying the complete Abe Cunningham arc, the self-titled Deftones album is an essential document — the Grammy-nominated, 4x Platinum record that proves heavy music and musical intelligence are not mutually exclusive.\n\nExplore [Abe Cunningham's complete gear profile](/drummer/abe-cunningham) and the full [Deftones drum setup series](/articles/white-pony-drum-setup) to trace this era in the broader context of one of alternative metal's greatest careers.\n\n🥁 *'Minerva' is the proof: the most powerful music comes from the moments of restraint.* 🤘"
+      "title": "The Record That Fills the Gap",
+      "content": "Deftones' self-titled fourth album is the record that fills the crucial gap between White Pony's atmospheric breakthrough and the emotional weight of the Saturday Night Wrist sessions. Home to some of Abe Cunningham's most aggressive and emotionally controlled performances, it deserves far more attention than it typically receives in discussions of the band's catalog.\n\n**What Made Abe's Performance Special:**\n\n- **Restraint:** 'Minerva' runs on its dynamics, and those dynamics are built on Abe's near-ambient verse playing. His ability to sustain a barely-there groove for extended passages without losing focus or groove is a rare skill.\n\n- **Aggressive When Needed:** 'Hexagram' and 'Deathblow' demonstrate that Abe can drive heavy, aggressive music with authority. The self-titled album is the heaviest, most direct Deftones record up to that point, and Abe's playing matches its energy without sacrificing musical character.\n\n- **The Zildjian Era Peak:** The 2003 sessions represent the most mature expression of Abe's Zildjian A/K Custom setup before the cymbal transitions of the Saturday Night Wrist era. His Zildjian palette is fully dialed in here.\n\nFor drummers studying the complete Abe Cunningham arc, the self-titled Deftones album is an essential document — a record that proves heavy music and musical intelligence are not mutually exclusive.\n\nExplore [Abe Cunningham's complete gear profile](/drummer/abe-cunningham) and the full [Deftones drum setup series](/articles/white-pony-drum-setup) to trace this era in the broader context of one of alternative metal's greatest careers.\n\n🥁 *'Minerva' is the proof: the most powerful music comes from the moments of restraint.* 🤘"
     },
     "internalLinks": [
       {
@@ -3041,8 +3017,8 @@ export const articles = {
       "@graph": [
         {
           "@type": "ItemPage",
-          "name": "Deftones Self-Titled Drum Setup: Abe Cunningham's Grammy-Nominated Gear (2003)",
-          "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Grammy-nominated, 4x Platinum self-titled album. Complete breakdown of the 2003 record featuring 'Minerva' and 'Hexagram', produced by Don Gilmore.",
+          "name": "Deftones Self-Titled Drum Setup: Abe Cunningham's Gear (2003)",
+          "description": "The drums, cymbals, and gear Abe Cunningham used on Deftones' 2003 self-titled album. Covers the record featuring 'Minerva' and 'Hexagram', produced by Terry Date and Deftones and certified Gold in the US.",
           "url": "https://metalforge.io/articles/deftones-self-titled-drum-setup",
           "sameAs": [
             "https://en.wikipedia.org/wiki/Deftones_(album)"
@@ -3078,7 +3054,7 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Deftones"
           },
-          "datePublished": "2003-10-28",
+          "datePublished": "2003-05-20",
           "genre": "Alternative Metal",
           "numTracks": 11,
           "recordLabel": {
@@ -3127,15 +3103,7 @@ export const articles = {
               "name": "What drum kit did Abe Cunningham use on the Deftones self-titled album?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Abe Cunningham recorded the Deftones' 2003 self-titled album using a Tama Starclassic Maple kit with a single 22x18 inch bass drum, 10 and 12 inch rack toms, and 14 and 16 inch floor toms. Producer Don Gilmore captured the kit with a tighter, more direct sound than earlier Deftones records."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Was Deftones' self-titled album Grammy-nominated?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. 'Minerva' from the 2003 Deftones self-titled album earned a Grammy nomination for Best Metal Performance. The album is also certified 4x Platinum in the United States."
+                "text": "Abe Cunningham recorded the Deftones' 2003 self-titled album using a Tama Starclassic Maple kit. The setup featured a single 22x18 inch bass drum, 10 and 12 inch rack toms, and 14 and 16 inch floor toms with all-maple shells."
               }
             },
             {
@@ -3143,15 +3111,15 @@ export const articles = {
               "name": "Who produced the Deftones self-titled album?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The Deftones' 2003 self-titled album was produced by Don Gilmore, best known for his work with Linkin Park on Hybrid Theory and Meteora. It was the first Deftones album not produced by Terry Date."
+                "text": "The Deftones' self-titled 2003 album was produced by Terry Date and Deftones. It was recorded at Larrabee (West Hollywood), Studio X (Seattle) and The Spot (Sacramento), and was the band's last album produced by Terry Date until Ohms in 2020."
               }
             },
             {
               "@type": "Question",
-              "name": "How many times Platinum is the Deftones self-titled album?",
+              "name": "What is the RIAA certification of the Deftones self-titled album?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The Deftones' self-titled 2003 album is certified 4x Platinum in the United States, making it one of the band's most commercially successful records."
+                "text": "The Deftones' self-titled 2003 album is certified Gold in the US by the RIAA (2003). It debuted at No. 2 on the Billboard 200."
               }
             }
           ]

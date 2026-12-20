@@ -1,6 +1,6 @@
-# Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006)
+# Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)
 
-> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's IV (2006) — the #2 Billboard 200 debut, certified Platinum. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the heavier direction that followed Faceless.
+> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's IV (2006) — the #1 Billboard 200 debut, certified Gold. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the heavier direction that followed Faceless.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Shannon Larkin](/llms/drummers/shannon-larkin.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on April 25, 2006, *IV* is Godsmack's fourth studio album and the direct follow-up to the #1 Billboard 200 breakthrough *Faceless* (2003). Where *Faceless* had been Larkin's introduction to the band and its commercial apex, *IV* arrived as a statement of intent: a heavier, more aggressive album from a band that had nothing left to prove commercially and everything to gain artistically. It debuted at #2 on the Billboard 200 and certified Platinum in the United States — a remarkable achievement for a hard rock album in 2006, a year when the format was facing increasing commercial headwinds.
+Released on April 25, 2006, *IV* is Godsmack's fourth studio album and the direct follow-up to the #1 Billboard 200 breakthrough *Faceless* (2003). Where *Faceless* had been Larkin's introduction to the band and its commercial apex, *IV* arrived as a statement of intent: a heavier, more aggressive album from a band that had nothing left to prove commercially and everything to gain artistically. It debuted at #1 on the Billboard 200 and was certified Gold by the RIAA in the United States — a remarkable achievement for a hard rock album in 2006, a year when the format was facing increasing commercial headwinds.
 
 Between *Faceless* and *IV*, Shannon Larkin's gear stayed the same: the ddrum Dios Series that anchored his Godsmack debut remained his platform for *IV*, delivering the durable, punchy attack that suited the album's heavier, more direct direction. His Sabian AAX cymbal setup, DW 9000 double bass pedal, and Vic Firth American Classic 5B sticks all carried over unchanged from *Faceless*.
 
@@ -71,11 +71,11 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 
 For additional drumming context in the same hard rock tradition, explore the [drummers index](/drummers) — Shannon Larkin's approach to groove-first hard rock drumming with maximum power sits within a tradition that includes the genre's defining players.
 
-🥁 *#2 Billboard 200. Platinum certified. The ddrum Dios Series era.* 🤘
+🥁 *#1 Billboard 200. RIAA Gold. The ddrum Dios Series era.* 🤘
 
 ## Key Facts
 
-- Godsmack IV debuted #2 on Billboard 200 (April 2006) and certified Platinum in the US
+- Godsmack IV debuted #1 on the Billboard 200 (211,000 first-week US copies) and was certified Gold by the RIAA in June 2006
 - ddrum Dios Series — Shannon Larkin's kit since Faceless, unchanged for IV
 - ddrum Dios 14"x6.5" maple snare — the warm, cutting crack central to Larkin's sound
 - Sabian AAX series cymbals — unchanged bright, machine-hammered voice carried over from Faceless
@@ -109,7 +109,7 @@ A: On *IV* (2006), Shannon Larkin used the same DW 9000 Series Double Bass Pedal
 
 **Q: What is the chart position of Godsmack IV?**
 
-A: Godsmack's *IV* (released April 25, 2006, on Republic Records) debuted at #2 on the Billboard 200 — one position below the #1 peak of its predecessor *Faceless* (2003). The album was certified Platinum in the United States, demonstrating that Godsmack maintained their large commercial following even with a heavier, less accessible direction. The #2 debut made *IV* one of the strongest-charting hard rock releases of 2006, a year when the format was facing commercial contraction. Shannon Larkin's drumming on *IV* — driving the album's harder-hitting arrangements with the ddrum Dios Series kit and Sabian AAX cymbals — was central to the album's ability to satisfy both the band's existing audience and the harder rock direction they pursued.
+A: Godsmack's *IV* (released April 25, 2006, on Republic Records) debuted at #1 on the Billboard 200 with 211,000 copies sold in the US in its first week — the band's second consecutive chart-topping studio album after *Faceless* (2003). The RIAA certified the album Gold on June 26, 2006. A second straight #1 debut showed that Godsmack kept their large following even with a heavier, less accessible direction. Shannon Larkin's drumming on *IV* — driving the album's harder-hitting arrangements with the ddrum Dios Series kit and Sabian AAX cymbals — was central to the album's ability to satisfy both the band's existing audience and the harder rock direction they pursued.
 
 ## Related Articles
 
@@ -126,4 +126,4 @@ A: Godsmack's *IV* (released April 25, 2006, on Republic Records) debuted at #2 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Faceless Drum Setup: Shannon Larkin's Gear on Godsmack's #1 Billboard Album (2003)
 
-> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's Faceless (2003) — the #1 Billboard 200 debut, 4× Platinum album. ddrum Dios Series kit, Sabian cymbals, and the hard rock powerhouse that defined an era.
+> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's Faceless (2003) — the #1 Billboard 200 debut, RIAA Platinum album. ddrum Dios Series kit, Sabian cymbals, and the hard rock powerhouse that defined an era.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Shannon Larkin](/llms/drummers/shannon-larkin.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on April 8, 2003, *Faceless* is the commercial and artistic summit of Godsmack's career — a hard rock album that debuted at #1 on the Billboard 200 in its first week and eventually certified 4× Platinum in the United States. At the center of that achievement was Shannon Larkin, recording his first full studio album with Godsmack less than a year after joining the band.
+Released on April 8, 2003, *Faceless* is the commercial and artistic summit of Godsmack's career — a hard rock album that debuted at #1 on the Billboard 200 in its first week and was certified Platinum by the RIAA five weeks later. At the center of that achievement was Shannon Larkin, recording his first full studio album with Godsmack less than a year after joining the band.
 
 Larkin had replaced founding drummer Tommy Stewart in 2002, bringing with him a resume that included thrash metal work with Wrathchild America and the mainstream crossover success of Ugly Kid Joe's "Everything About You" (1992). When Godsmack entered the studio for *Faceless*, Larkin arrived with his ddrum Dios Series kit and Sabian cymbal setup — the road-tested rig he carried into every subsequent Godsmack studio album — and proceeded to record the most commercially significant hard rock drum performance of the decade's first half.
 
@@ -65,7 +65,7 @@ This Sabian AAX configuration has remained the foundation of Larkin's cymbal set
 
 ## The Groove That Topped the Charts: Faceless and the Larkin Era Begins
 
-*Faceless* (2003) represents Shannon Larkin at the beginning of one of American hard rock's most enduring drummer-band relationships — and simultaneously at its commercial peak. The album that launched his Godsmack career debuted at #1 on the Billboard 200 and eventually certified 4× Platinum, built on the rhythmic foundation Larkin established with his ddrum Dios Series kit and Sabian AAX cymbals.
+*Faceless* (2003) represents Shannon Larkin at the beginning of one of American hard rock's most enduring drummer-band relationships — and simultaneously at its commercial peak. The album that launched his Godsmack career debuted at #1 on the Billboard 200 and was certified Platinum by the RIAA five weeks later, built on the rhythmic foundation Larkin established with his ddrum Dios Series kit and Sabian AAX cymbals.
 
 The drum sound on *Faceless* is deceptively straightforward. There are no technical showpieces, no elaborate production tricks, no triggered samples obscuring the acoustic character of real drums in a real room. What there is: authoritative kick placement that makes every groove feel inevitable, a maple snare crack that defines Godsmack's backbeat with absolute clarity, and the dynamic intelligence to serve arrangements that range from the relentless pulse of "I Stand Alone" to the more nuanced arc of "Changes."
 
@@ -79,12 +79,12 @@ For Shannon Larkin's complete career arc and current setup, see the [Shannon Lar
 
 For hard rock drumming context in the same commercial crossover tradition, the [Cowboys from Hell drum setup](/articles/cowboys-from-hell-drum-setup) documents Vinnie Paul's approach — the groove-first hard rock philosophy that shaped Larkin's generation.
 
-🤘 *#1 Billboard 200. 4× Platinum. The groove that topped the charts.* 🤘
+🤘 *#1 Billboard 200. RIAA Platinum. The groove that topped the charts.* 🤘
 
 ## Key Facts
 
 - Shannon Larkin's first full studio album with Godsmack — joined the band in 2002
-- Faceless debuted #1 on Billboard 200 (April 2003) and certified 4× Platinum in the US
+- Faceless debuted #1 on Billboard 200 (April 2003) and was certified Platinum by the RIAA in May 2003
 - "I Stand Alone" became one of the most-played rock songs of the 2000s
 - ddrum Dios Series kit — Shannon's touring and recording setup since joining Godsmack
 - Sabian cymbals: AAX series hi-hats, crashes, and ride
@@ -113,7 +113,7 @@ A: Shannon Larkin is a Sabian endorsee. On *Faceless* (2003), he used the Sabian
 
 **Q: Why did Faceless debut at #1 on the Billboard 200?**
 
-A: Godsmack's *Faceless* (2003) debuted at #1 on the Billboard 200 on the strength of "I Stand Alone" — one of the most-played rock songs of the 2000s on American radio — combined with Godsmack's established mainstream following built over two previous platinum albums (*Godsmack*, 1998; *Awake*, 2000). The band's combination of accessible hard rock songwriting, heavy production, and Sully Erna's powerful vocal delivery had built a crossover audience that spanned mainstream rock and heavy metal. Shannon Larkin's arrival strengthened the live and studio unit: his powerful groove-first approach suited Godsmack's sound perfectly. "Straight Out of Line" as a follow-up single reinforced the album's commercial momentum. The album ultimately certified 4× Platinum in the US.
+A: Godsmack's *Faceless* (2003) debuted at #1 on the Billboard 200 on the strength of "I Stand Alone" — one of the most-played rock songs of the 2000s on American radio — combined with Godsmack's established mainstream following built over two previous platinum albums (*Godsmack*, 1998; *Awake*, 2000). The band's combination of accessible hard rock songwriting, heavy production, and Sully Erna's powerful vocal delivery had built a crossover audience that spanned mainstream rock and heavy metal. Shannon Larkin's arrival strengthened the live and studio unit: his powerful groove-first approach suited Godsmack's sound perfectly. "Straight Out of Line" as a follow-up single reinforced the album's commercial momentum. The RIAA certified the album Platinum on May 12, 2003, five weeks after release.
 
 **Q: When did Shannon Larkin join Godsmack?**
 
@@ -124,7 +124,7 @@ A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stew
 - [Shannon Larkin Drum Setup — Godsmack's Complete Gear Guide](https://metalforge.io/articles/shannon-larkin-drum-setup)
 - [What's In Vinnie Paul's Pantera Arsenal (Tribute)](https://metalforge.io/articles/whats-in-vinnie-pauls-kit)
 - [Cowboys from Hell Drum Setup: Vinnie Paul's Breakthrough Gear](https://metalforge.io/articles/cowboys-from-hell-drum-setup)
-- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
+- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
 
 ## Related Drummers
 
@@ -136,4 +136,4 @@ A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stew
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

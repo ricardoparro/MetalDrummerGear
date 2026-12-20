@@ -1,6 +1,6 @@
 # When Legends Rise Drum Setup: Shannon Larkin's ddrum Dios Series Gear on Godsmack's #1 Rock Album (2018)
 
-> Discover the exact drum kit, cymbals, and pedals Shannon Larkin used on Godsmack's When Legends Rise (2018) — #4 Billboard 200, #1 Mainstream Rock chart. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 pedals, and the most polished studio performance of Larkin's career.
+> Discover the exact drum kit, cymbals, and pedals Shannon Larkin used on Godsmack's When Legends Rise (2018) — #8 Billboard 200, #1 Top Rock Albums, four #1 Mainstream Rock singles. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 pedals, and the most polished studio performance of Larkin's career.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Shannon Larkin](/llms/drummers/shannon-larkin.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on April 27, 2018, *When Legends Rise* is Godsmack's seventh studio album and their most commercially polished release to date. It debuted at #4 on the Billboard 200 and hit #1 on the Billboard Top Rock Albums chart — and the title track "When Legends Rise" spent seven weeks at #1 on the Mainstream Rock chart, the longest chart-topping run of the band's career. For Shannon Larkin, the album represents the peak of his studio production work with Godsmack: a performance in which every element of his kit was selected for maximum sonic clarity and commercial impact.
+Released on April 27, 2018, *When Legends Rise* is Godsmack's seventh studio album and their most commercially polished release to date. It peaked at #8 on the Billboard 200 and hit #1 on the Billboard Top Rock Albums chart — and all four of its singles, the title track "When Legends Rise" among them, reached #1 on the Mainstream Rock chart. For Shannon Larkin, the album represents the peak of his studio production work with Godsmack: a performance in which every element of his kit was selected for maximum sonic clarity and commercial impact.
 
 By 2018, Larkin's core kit remained what it had always been: the ddrum Dios Series that anchored his sound since *Faceless* (2003). His cymbal configuration also remained consistent: the same Sabian AAX setup — bright, machine-hammered hi-hats, crashes, ride, and china — that has anchored his sound since *Faceless*, providing the cutting chick character suited to the album's polished, radio-ready production. His pedal setup returned to the DW 9000 double bass pedal — consistent with the Oracle era, prioritizing the DW's reliable spring-loaded precision for the album's more measured, groove-driven material.
 
@@ -59,12 +59,12 @@ ddrum's Dios Series has been Larkin's constant since *Faceless* — a durable, r
 
 For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/faceless-drum-setup) — the ddrum Dios Series origin — continue through [IV (2006)](/articles/godsmack-iv-drum-setup), and arrive here with *When Legends Rise*. The [Shannon Larkin drummer profile](/drummer/shannon-larkin) documents the complete career context. For the broader Godsmack drumming tradition, explore the [drummers index](/drummers).
 
-🥁 *#4 Billboard 200. #1 Mainstream Rock. Seven weeks at the top. The ddrum Dios Series era at its peak.* 🤘
+🥁 *#8 Billboard 200. #1 Top Rock Albums. Four #1 Mainstream Rock singles. The ddrum Dios Series era at its peak.* 🤘
 
 ## Key Facts
 
-- When Legends Rise debuted #4 on Billboard 200 (April 2018) and #1 on Billboard Top Rock Albums
-- "When Legends Rise" spent 7 weeks at #1 on Mainstream Rock — longest chart-topping run of Godsmack's career
+- When Legends Rise peaked at #8 on the Billboard 200 (May 2018) and #1 on Billboard Top Rock Albums
+- All four singles — "Bulletproof," "When Legends Rise," "Under Your Scars" and "Unforgettable" — reached #1 on Mainstream Rock
 - ddrum Dios Series — the same kit Larkin has used since Faceless (2003)
 - Sabian AAX cymbals — the same configuration Larkin has used since Faceless
 - DW 9000 Double Bass Pedal — reliable spring-loaded precision for groove-forward material
@@ -81,7 +81,7 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 
 - [Shannon Larkin Drum Setup — Godsmack's Complete Gear Guide](https://metalforge.io/articles/shannon-larkin-drum-setup)
 - [What Drums Did Shannon Larkin Use on 1000hp?](https://metalforge.io/articles/godsmack-1000hp-drum-setup)
-- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #2 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
+- [Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)](https://metalforge.io/articles/godsmack-iv-drum-setup)
 - [Faceless Drum Setup: Shannon Larkin's Gear on Godsmack's #1 Billboard Album (2003)](https://metalforge.io/articles/faceless-drum-setup)
 
 ## Related Drummers
@@ -92,4 +92,4 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*

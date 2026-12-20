@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-19/late",
+  "window": "2026-12-20/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -147,6 +147,41 @@
       "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-19",
+      "status": "pending"
+    },
+    {
+      "id": "xy6e545Bu9g",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "eIaoAtWvt6w",
+      "slug": "ray-luzier",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "-eWfGPL0btI",
+      "slug": "ryan-van-poederooyen",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "OEm8ieL3lC0",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "VCte3ZsD-xc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
       "status": "pending"
     }
   ]

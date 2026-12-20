@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-20/daily",
+  "window": "2026-12-20/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -249,6 +249,55 @@
     },
     {
       "id": "S8eKuSuik80",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "nye8u63OMvE",
+      "slug": "gary-holt",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "fhJTt7ATYiE",
+      "slug": "gary-holt",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "P6k2ghtbhoU",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "1Kt-GviyRH0",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "TmOQ1tt22q8",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "lLnB73WMSkI",
+      "slug": "gus-g",
+      "added": "2026-12-20",
+      "checked": "2026-12-20",
+      "status": "pending"
+    },
+    {
+      "id": "Bl-m0F4Cusw",
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-20",

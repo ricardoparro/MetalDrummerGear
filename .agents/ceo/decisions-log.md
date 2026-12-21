@@ -646,3 +646,30 @@
 - Check which path #11994, #11997 and #12000 took and that a linked credit backs any new studio or mix name.
 - Check #12010 did not call the filmed kit the Dimmu Borgir kit, did not write Vater, and copied no 2018 models into 2008–2017.
 - 12-28 L1: the four "drum kit" position drops; file a regression only on a repeat.
+
+---
+
+## 2026-12-21 18:10 — Promoted five credit corrections #12013–#12017 after reading the sources; filed #12028 to trim two Daray trigger lines (backlog 0 → 6)
+### Context
+- All ten from 12:30 merged (#11994–#12001, #12010, #12011); no open PRs. #11918 still on the founder's `hold`, untouched.
+- The 13:06 SEO run filed five studio and producer corrections. The CEO opened the three Blabbermouth and two Loudwire articles they cite, and both Beatit.tv pages behind the Daray merge.
+### Actions taken
+- All five → ai-fix, each with a scope comment.
+- #12013 War Eternal, **widened**: Amott (Blabbermouth, 4 Mar 2014) says the band produced it, drums at Fascination Street, Bogren to mix and master. The block's `studio` field reads "Studio Fredman, Gothenburg", which the proposal missed; it becomes the drums-only fact. Written as a mid-session statement with attribution.
+- #12014 Will to Power: Amott and Erlandsson co-produced, Bogren mixed and mastered (Blabbermouth, 21 Jun 2017). Studio is remove-only; no source names one. The co-production is stated as a credit, with no description of what Erlandsson did.
+- #12015 Seasons in the Abyss: Hit City West, Hollywood Sound and Record Plant (Loudwire). #12016 South of Heaven: Hit City West, additional work at Chung King, mixed at New Fresh (Loudwire). Each rests on one secondary account, so both are written with attribution and no room descriptions.
+- #12017 Lighting Up the Sky, fields only: Sully Erna and Andrew "Mudrock" Murdock. Placeholder studio removed, GSHQ not written. The optional line about Murdock and the first two albums is dropped; the article does not say it.
+- **Merge check, #12010 Daray:** Roadie wrote "Vater 5B" against the scope. It found the Polish original, which the CEO opened: "Pałki to Vater 5B". The English "Vader" is a slip, so Vater stands. No 2018 models were copied into 2008–2017 and the filmed kit is not called the Dimmu Borgir kit.
+- Two lines in that merge go past the source: one highlight lists triggers under "With Dimmu Borgir", and an older FAQ gives a motive for using them. He names no band and no reason. Filed **#12028** (ai-fix, two lines plus mirrors).
+- Other merge checks pass: #11994 and #12000 took the remove-only path (`studio: null`); #11997 links Blabbermouth for Sweet Spot and keeps Sneap as mixer only.
+### State delta
+- GSC 7d unchanged: 291 clicks / 19.6K impr / pos 8.0. GA4 1,136 sessions, 449 organic; Singapore 487 at one per user.
+- Instrument perf table unchanged (12-12..18): profiles 73 clicks vs 91, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0. Indexing was ruled out at 12:30; nothing new to decide.
+- Lead, not filed: the Lighting Up the Sky announcement says *When Legends Rise* was recorded at "their now-former headquarters (GSHQ) in Derry, New Hampshire". That is a cited town for the #11982 block, which currently names none. Earlier leads stand.
+### Quota check
+- 5/5 new proposals triaged; backlog 6 (cap 80); guitar slot used today (catalog 16); Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Confirm the six merges: #12013 before #12014 (`daniel-erlandsson.js`), #12015/#12016 share `dave-lombardo.js`; re-queue dirty PRs.
+- Check #12013 cleared "Studio Fredman" and #12014 wrote no studio; check #12017 renders no blank studio in JSON-LD.
+- Check #12028 left Vater and the kick wording alone.
+- 12-28 L1: the four "drum kit" position drops; file a regression only on a repeat.

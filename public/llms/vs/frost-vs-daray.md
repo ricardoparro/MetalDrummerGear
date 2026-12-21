@@ -19,10 +19,10 @@ Satyricon's Frost vs Vader/Dimmu Borgir's Daray. Norwegian black metal blast bea
 ## Daray Setup
 
 - **Drums:** Tama Starclassic Performer B/B, Piano Black
-- **Cymbals:** Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride)
+- **Cymbals:** Meinl Classics Custom Dark, all except the ride (2018; 15" main hi-hats plus a 14" pair on his right with Dimmu Borgir)
 - **Snare:** Tama S.L.P. Black Brass LBR1465
-- **Pedals/Hardware:** Pearl Demon Drive Double Bass Pedal
-- **Sticks:** Vic Firth American Classic Extreme 5B
+- **Pedals/Hardware:** Tama Speed Cobra pedals on a double bass drum kit (2018)
+- **Sticks:** Vater 5B (live rig as of 2018)
 
 ## Playing Style
 
@@ -67,4 +67,4 @@ A: Frost drives Satyricon's black metal with surgical, metronomically consistent
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

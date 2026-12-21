@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-20 · 71 drummers tracked · 41 brands
+> Last updated: 2026-12-21 · 71 drummers tracked · 41 brands
 
 ---
 
@@ -82,7 +82,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Jocke Wallgren (Amon Amarth) — Drumheads — since 2016 — /drummer/jocke-wallgren
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumheads — since 2015 — /drummer/navene-koperweis
 - Ray Luzier (Korn) — Drumheads — since 2010 — /drummer/ray-luzier
-- Daray (Dimmu Borgir) — Drumheads — since 2008 — /drummer/daray
 - Martin Axenrot (Bloodbath (ex-Opeth)) — Drumheads — since 2006 — /drummer/martin-axenrot
 - Art Cruz (Lamb of God) — Drumheads — since 2019 — /drummer/art-cruz
 - Adrian Erlandsson (At the Gates) — Drumheads — since 2014 — /drummer/adrian-erlandsson
@@ -128,6 +127,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Cymbals — since 2001 — /drummer/hannes-grossmann
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Cymbals — since 2010 — /drummer/navene-koperweis
 - Paul Mazurkiewicz (Cannibal Corpse) — Cymbals — since 1990s — /drummer/paul-mazurkiewicz
+- Daray (Dimmu Borgir) — Cymbals — since 2008 — /drummer/daray
 - Matt Garstka (Animals as Leaders) — Cymbals — since 2012 — /drummer/matt-garstka
 - Alex Rüdinger (Trivium) — Cymbals — since 2015 — /drummer/alex-rudinger
 - John Longstreth (Origin) — Cymbals — since 2000s — /drummer/john-longstreth
@@ -160,7 +160,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Nicko McBrain (Iron Maiden) — Cymbals — since 1980s — /drummer/nicko-mcbrain
 - Aquiles Priester (Angra / W.A.S.P.) — Cymbals — since 2023 — /drummer/aquiles-priester
 - Morgan Ågren (Mats/Morgan Band) — Cymbals — since 1988 — /drummer/morgan-agren
-- Daray (Dimmu Borgir) — Cymbals — since 2008 — /drummer/daray
 
 ### Pearl
 
@@ -189,7 +188,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Richard Christy (Charred Walls of the Damned (ex-Death)) — Drums — since 1998 — /drummer/richard-christy
 - Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2009 — /drummer/ryan-van-poederooyen
 - Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2009 — /drummer/ryan-van-poederooyen
-- Daray (Dimmu Borgir) — Hardware/Pedals — since 2010 — /drummer/daray
 - Kevin Talley (Dying Fetus) — Drums — since 2000 — /drummer/kevin-talley
 - Kevin Talley (Dying Fetus) — Hardware/Pedals — since 2000 — /drummer/kevin-talley
 - Nick Menza (Megadeth) — Drums — since 1997 — /drummer/nick-menza
@@ -260,6 +258,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drumheads — since 1989 — /drummer/pete-sandoval
 - Raymond Herrera (Fear Factory (ex)) — Drumheads — since 1995 — /drummer/raymond-herrera
 - Tim Yeung (Morbid Angel) — Drumheads — since 2005 — /drummer/tim-yeung
+- Daray (Dimmu Borgir) — Drumheads — /drummer/daray
 - Kevin Talley (Dying Fetus) — Drumheads — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumheads — since 1997 — /drummer/martin-lopez
 - Matt Garstka (Animals as Leaders) — Drumheads — since 2012 — /drummer/matt-garstka
@@ -364,6 +363,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Tim Yeung (Morbid Angel) — Drums — since 2005 — /drummer/tim-yeung
 - Tim Yeung (Morbid Angel) — Hardware/Pedals — since 2005 — /drummer/tim-yeung
 - Daray (Dimmu Borgir) — Drums — since 2014 — /drummer/daray
+- Daray (Dimmu Borgir) — Hardware/Pedals — /drummer/daray
 - Matt Garstka (Animals as Leaders) — Hardware/Pedals — since 2021 — /drummer/matt-garstka
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Drums — since 2017 — /drummer/alex-bent
 - Adrian Erlandsson (At the Gates) — Drums — since 2014 — /drummer/adrian-erlandsson
@@ -381,6 +381,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Drumsticks — since 2015 — /drummer/paul-bostaph
 - Derek Roddy (Hate Eternal) — Drumsticks — since 2001 — /drummer/derek-roddy
 - Mike Mangini (Godsmack (touring, 2026-present); ex-Dream Theater (2011-2023)) — Drumsticks — since 2011 — /drummer/mike-mangini
+- Daray (Dimmu Borgir) — Drumsticks — /drummer/daray
 - Nick Menza (Megadeth) — Drumsticks — since 1997 (signature model) — /drummer/nick-menza
 
 ### Vic Firth
@@ -413,7 +414,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Richard Christy (Charred Walls of the Damned (ex-Death)) — Drumsticks — since 1998 — /drummer/richard-christy
 - Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Drumsticks — since 2005 — /drummer/tim-yeung
-- Daray (Dimmu Borgir) — Drumsticks — since 2008 — /drummer/daray
 - Kevin Talley (Dying Fetus) — Drumsticks — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumsticks — since 1997 — /drummer/martin-lopez
 - Matt Garstka (Animals as Leaders) — Drumsticks — since 2014 (signature model) — /drummer/matt-garstka
@@ -1064,8 +1064,8 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 ### Daray (Dimmu Borgir)
 
 - **2008** (Drums): Signed with Pearl — Replaced touring drummer Tony Laureano in Dimmu Borgir and brought his Pearl Reference Pure kit (custom black finish, double 22" kick) into the band, first tracked on studio debut "Abrahadabra" (2010)
-- **2008** (Cymbals): Signed with Paiste — Built his setup around Paiste RUDE and 2002 series cymbals (15" Sound Edge Hi-Hats, 22" RUDE Power Ride) for durability and projection across Dimmu Borgir's festival-scale live shows
-- **2010** (Hardware/Pedals): Signed with Pearl — Used the Pearl Demon Drive chain-drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir
+- **2008** (Cymbals): Signed with Meinl — Told Beatit.tv in 2018: "I've been with Meinl since 2007, officially since 2008." By then all his cymbals were Meinl Classics Custom Dark except the ride, with 15" main hi-hats plus a 14" pair on his right in Dimmu Borgir. Source: https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/
+- **2010** (Hardware/Pedals): Signed with Pearl — Used the Pearl Demon Drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir
 - **2014** (Drums): Switched from Pearl to Tama — Switched to a Tama Starclassic Performer B/B kit in Piano Black, with a 14"x6.5" S.L.P. Black Brass snare (LBR1465); date is best-available, anchored to his appearance at the TAMA 40th Anniversary Drum Festival on July 5, 2014
 - Profile: https://metalforge.io/drummer/daray
 
@@ -1214,4 +1214,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

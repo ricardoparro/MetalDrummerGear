@@ -3158,27 +3158,31 @@ const drummers = [
     country: 'Poland',
     image: '/images/drummers/daray.webp',
     bio: 'Dariusz "Daray" Brzozowski (born January 30, 1980) is a Polish drummer known for his work with Norwegian symphonic black metal band Dimmu Borgir (since 2008) and Polish death metal legends Vader (2004-2008). His drumming combines extreme speed, technical precision, and theatrical flair.',
-    kitOverview: 'Daray\'s kit is anchored by a Tama Starclassic Performer B/B shell pack in Piano Black, a setup built for the volume and low-end depth needed to carry Dimmu Borgir\'s grandiose symphonic arrangements and Vader\'s blast-driven death metal assault. His Tama S.L.P. Black Brass LBR1465 snare supplies a sharp, cutting crack that stays audible against dense orchestral layers and extreme blast-beat tempos alike, forming the backbone of the Daray drum kit.\n\nPaiste\'s RUDE and 2002 Series cymbals give the kit its aggressive edge: 14" RUDE Hi-Hats for raw, driving timekeeping; 17" and 18" RUDE Crashes for explosive accents; and a 22" RUDE Power Ride cutting through extreme-tempo passages. A Pearl Demon Drive double pedal provides the speed and control behind his rapid-fire double bass work, a defining element of his playing with both Dimmu Borgir and Vader. Vic Firth American Classic Extreme 5B sticks — a heavier stick variant built for extreme metal\'s demands — and Evans heads complete the setup, engineered to withstand the speed and theatrical intensity of his live performances.',
+    kitOverview: 'Daray\'s kit is anchored by a Tama Starclassic Performer B/B shell pack in Piano Black, a setup built for the volume and low-end depth needed to carry Dimmu Borgir\'s grandiose symphonic arrangements and Vader\'s blast-driven death metal assault. His Tama S.L.P. Black Brass LBR1465 snare supplies a sharp, cutting crack that stays audible against dense orchestral layers and extreme blast-beat tempos alike, forming the backbone of the Daray drum kit.\n\nThe rest of the rig comes from Daray himself: in a 2018 Beatit.tv kit talk at Pol\'and\'Rock Festival he said he plays a Tama Starclassic Birch/Bubinga kit with Meinl Classics Custom Dark cymbals (all except the ride, a 22" Meinl Mb20 on that festival kit), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. He has been with Meinl since 2007, officially since 2008. With Dimmu Borgir he uses 15" hi-hats as the main pair plus a 14" pair on his right, runs the newer Speed Cobra pedals, and uses triggers as his main kick sound. His Remo choices in 2018 were P3 Clear kick heads, Emperor Vintage on the toms, a Black Max snare batter and Ebony resonants; he plays 5B sticks live and 2B in the studio. Crash and china sizes, the trigger brand and his current ride are not documented.',
     sameAs: [
       'https://www.discogs.com/artist/868449-Daray'
     ],
     gear: {
       drums: 'Tama Starclassic Performer B/B, Piano Black',
       snare: 'Tama S.L.P. Black Brass LBR1465',
-      cymbals: 'Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride)',
-      hardware: 'Pearl Demon Drive Double Bass Pedal',
-      sticks: 'Vic Firth American Classic Extreme 5B',
-      heads: 'Evans',
+      cymbals: 'Meinl Classics Custom Dark, all except the ride (2018; 15" main hi-hats plus a 14" pair on his right with Dimmu Borgir)',
+      hardware: 'Tama Speed Cobra pedals on a double bass drum kit (2018)',
+      sticks: 'Vater 5B (live rig as of 2018)',
+      heads: 'Remo (2018: P3 Clear kicks, Emperor Vintage toms, Black Max snare batter, Ebony resonants)',
+      electronics: 'Kick triggers as his main sound (2018; brand and module not stated)',
       verified: true,
-      sources: ['https://pearldrum.com/en/artists']
+      verifiedAt: '2026-12-21',
+      sources: [
+        'https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/',
+        'https://www.beatit.tv/polandrock-2018-od-perkusyjnej-kuchni-daray/'
+      ]
     },
     photos: [
       '/images/drummers/daray.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/3/3a/Dimmu_Borgir_Nova_Rock_2019_%285%29.jpg
     ],
     endorsements: [
-      { name: 'Pearl Drums', url: 'https://pearldrum.com' },
-      { name: 'Paiste Cymbals', url: 'https://www.paiste.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' }
+      { name: 'Tama Drums', url: 'https://www.tama.com' },
+      { name: 'Meinl Cymbals', url: 'https://meinlcymbals.com' }
     ],
     videos: []
   },

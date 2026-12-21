@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-20 · Source: https://metalforge.io
+> Last Updated: 2026-12-21 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -174,7 +174,7 @@ Jaska Raatikainen plays Pearl Masters Premium Maple. The Children of Bodom drumm
 Hannes Grossmann plays DW Collectors Series. The Obscura / ex-Necrophagist / Alkaloid drummer rounds out the kit with a DW Collectors 14x5.5" Maple snare and Meinl Byzance Series (14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride) cymbals. [see /llms/drummers/hannes-grossmann.md]
 
 ### What drums does Daray use?
-Daray plays Tama Starclassic Performer B/B, Piano Black. The Dimmu Borgir / Vader drummer rounds out the kit with a Tama S.L.P. Black Brass LBR1465 snare and Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride) cymbals. [see /llms/drummers/daray.md]
+Daray plays Tama Starclassic Performer B/B, Piano Black. The Dimmu Borgir / Vader drummer rounds out the kit with a Tama S.L.P. Black Brass LBR1465 snare and Meinl Classics Custom Dark, all except the ride (2018; 15" main hi-hats plus a 14" pair on his right with Dimmu Borgir) cymbals. [see /llms/drummers/daray.md]
 
 ### What drums does Jocke Wallgren use?
 Jocke Wallgren plays Pearl Reference Pure. The Amon Amarth drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride) cymbals. [see /llms/drummers/jocke-wallgren.md]

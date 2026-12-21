@@ -2088,13 +2088,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2022,
     "genre": "Melodic Death Metal",
     "title": "Daniel Erlandsson's Drum Setup on Arch Enemy's Deceivers (2022)",
-    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Deceivers (2022) — Arch Enemy's newest studio album, produced by Jens Bogren at Fascination Street Studio. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the final chapter of the Alissa White-Gluz era arc.",
+    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Deceivers (2022) — Arch Enemy's newest studio album, produced by Jacob Hansen at Hansen Studios in Denmark. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the final chapter of the Alissa White-Gluz era arc.",
     "ogImage": "/images/albums/deceivers-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Jens Bogren, Michael Amott"
+    "producer": "Jacob Hansen"
   },
   "whats-in-danny-careys-kit": {
     "moduleFile": "danny-carey",

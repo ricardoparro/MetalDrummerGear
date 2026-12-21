@@ -7,7 +7,7 @@
 **Band / Album:** Korn — *Korn III: Remember Who You Are* (2010)
 **Genre:** Nu-Metal
 **Label:** Roadrunner Records
-**Studio:** NRG Recording Studios, North Hollywood
+**Studio:** Korn Studios, Hollywood, CA
 **Producer:** Ross Robinson
 
 ## Overview
@@ -121,4 +121,4 @@ A: Korn III: Remember Who You Are (2010) was produced by Ross Robinson — the s
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

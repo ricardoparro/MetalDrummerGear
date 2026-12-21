@@ -10,11 +10,11 @@ export const articles = {
     "year": 2010,
     "genre": "Nu-Metal",
     "label": "Roadrunner Records",
-    "studio": "NRG Recording Studios, North Hollywood",
+    "studio": "Korn Studios, Hollywood, CA",
     "producer": "Ross Robinson",
     "isAlbumArticle": true,
     "datePublished": "2026-06-28",
-    "dateModified": "2026-06-28",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Korn III Drum Setup: Ray Luzier's 2010 Debut with Korn Gear Breakdown",
     "description": "Ray Luzier's first studio album with Korn — DW Collector's Series drums, Paiste 2002 cymbals, and DW 9002 double pedal. Complete gear breakdown of Korn III: Remember Who You Are (2010) and how Luzier replaced David Silveria.",
@@ -170,13 +170,9 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Ross Robinson's Return to Roots at NRG Studios",
-      "content": "The production story of *Korn III: Remember Who You Are* begins with the decision to bring back Ross Robinson — the producer who had defined Korn's earliest sound on their 1994 debut. Robinson's philosophy has always been about capturing emotional and physical truth in performance rather than technical perfection, and his approach to the *Korn III* sessions reflected that fully.\n\n**NRG Recording Studios, North Hollywood:**\nRobinson set up the *Korn III* sessions at NRG Recording Studios, a facility known for its high-quality live recording rooms and the ability to capture large drum kits with natural ambience. The recording environment gave Luzier's DW Collector's kit room to breathe, capturing the natural resonance of the shells rather than close-miking into a dead acoustic.\n\n**Live Band Recording Philosophy:**\nRobinson's trademark approach — recording the band together, often with minimal separation — shaped how Luzier's drums interact with the rest of the album's sonics. The Luzier/Fieldy rhythm section lock was captured as a performance unit, not as individually overdubbed parts. This gives *Korn III* its distinctive raw, locked-in character that distinguishes it from more clinically produced nu-metal recordings.\n\n**The Return to Aggression:**\nBefore the album cycle, Korn had released *Untitled* (2007) and *Untouchables* (2002) — both more polished productions that moved away from Robinson's raw capture approach. *Korn III* was explicitly positioned as a return to the band's roots, and Robinson's drum recording reflects this: less processing, more natural transient response, and a drum sound that prioritizes physical impact over sonic polish.",
+      "title": "Ross Robinson's Return to Roots",
+      "content": "The production story of *Korn III: Remember Who You Are* begins with the decision to bring back Ross Robinson — the producer who had defined Korn's earliest sound on their 1994 debut. Robinson's philosophy has always been about capturing emotional and physical truth in performance rather than technical perfection, and his approach to the *Korn III* sessions reflected that fully.\n\n**Korn Studios, Hollywood:**\nThe album was recorded and mixed at Korn Studios in Hollywood, California — the band's own studio — and mastered at Sterling Sound in New York City. Luzier described the setting in an October 2010 Altsounds interview (\"The Lowdown: Ray Luzier of Korn\"): \"we're not in the giant comfy recording studio that we're used to, we tried not to be too overproduced and really tried to capture our passion.\"\n\n**Live Band Recording Philosophy:**\nRobinson's trademark approach — recording the band together, often with minimal separation — shaped how Luzier's drums interact with the rest of the album's sonics. The Luzier/Fieldy rhythm section lock was captured as a performance unit, not as individually overdubbed parts. This gives *Korn III* its distinctive raw, locked-in character that distinguishes it from more clinically produced nu-metal recordings.\n\n**The Return to Aggression:**\nBefore the album cycle, Korn had released *Untitled* (2007) and *Untouchables* (2002) — both more polished productions that moved away from Robinson's raw capture approach. *Korn III* was explicitly positioned as a return to the band's roots, and Robinson's drum recording reflects this: less processing, more natural transient response, and a drum sound that prioritizes physical impact over sonic polish.",
       "sections": [
-        {
-          "title": "NRG Studios Live Room",
-          "description": "Robinson captured Luzier's DW kit with natural room ambience for maximum raw energy."
-        },
         {
           "title": "Ensemble Recording",
           "description": "Band tracked together with minimal separation — capturing the Luzier/Fieldy rhythm section lock live."

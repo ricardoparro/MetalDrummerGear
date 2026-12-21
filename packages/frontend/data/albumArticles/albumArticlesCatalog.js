@@ -44,7 +44,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Abe Cunningham used to record Deftones' genre-defining White Pony album. Complete setup breakdown with recording techniques and track analysis.",
     "ogImage": "/images/albums/white-pony-drums.webp",
     "datePublished": "2026-05-04",
-    "dateModified": "2026-05-04",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -92,7 +92,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Koi No Yokan album. Complete setup breakdown with recording techniques and track analysis from the 2012 dream-state record.",
     "ogImage": "/images/albums/koi-no-yokan-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Nick Raskulinecz"
@@ -116,7 +116,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' landmark Around the Fur album. Complete breakdown of the 1997 record that made Deftones famous and defined Abe's late-90s playing style.",
     "ogImage": "/images/albums/around-the-fur-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -8720,7 +8720,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Ray Luzier's first studio album with Korn — DW Collector's Series drums, Paiste 2002 cymbals, and DW 9002 double pedal. Complete gear breakdown of Korn III: Remember Who You Are (2010) and how Luzier replaced David Silveria.",
     "ogImage": "/images/drummers/ray-luzier.webp",
     "datePublished": "2026-06-28",
-    "dateModified": "2026-06-28",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Ross Robinson"

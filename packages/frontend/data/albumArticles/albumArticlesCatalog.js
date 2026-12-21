@@ -2379,10 +2379,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo's bridge album between Show No Mercy and Reign in Blood — Ludwig drums, Zildjian cymbals, and the proto-death metal drumming that shaped extreme metal. Complete gear breakdown of the 1985 setup behind 'Hell Awaits' and 'Crypts of Eternity.'",
     "ogImage": "/images/albums/hell-awaits-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Metal Blade Records",
-    "producer": "Brian Slagel"
+    "producer": "Slayer and Brian Slagel"
   },
   "south-of-heaven-drum-setup": {
     "moduleFile": "dave-lombardo",
@@ -2403,7 +2403,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo traded blast beats for groove on Slayer's controversial 1988 record. Complete gear breakdown of the Tama Artstar II kit and Paiste RUDE cymbals behind 'Mandatory Suicide' and 'Spill the Blood.'",
     "ogImage": "/images/albums/south-of-heaven-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Def Jam Recordings / Columbia",
     "producer": "Rick Rubin"

@@ -763,11 +763,11 @@ export const articles = {
     "year": 2006,
     "genre": "Hard Rock / Heavy Metal",
     "label": "Republic Records",
-    "studio": "Los Angeles, California",
-    "producer": "Godsmack",
+    "studio": "Spiral Recording Studio, Los Angeles, California",
+    "producer": "Sully Erna and Andy Johns",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Godsmack IV Drum Setup: Shannon Larkin's ddrum Dios Series Gear on the #1 Billboard Album (2006)",
     "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's IV (2006) — the #1 Billboard 200 debut, certified Gold. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the heavier direction that followed Faceless.",
@@ -1069,7 +1069,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-21"
         },
         {
           "@type": "MusicAlbum",

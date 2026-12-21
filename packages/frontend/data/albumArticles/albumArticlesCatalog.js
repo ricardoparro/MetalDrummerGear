@@ -9469,10 +9469,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's IV (2006) — the #1 Billboard 200 debut, certified Gold. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the heavier direction that followed Faceless.",
     "ogImage": "/images/drummers/shannon-larkin.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Republic Records",
-    "producer": "Godsmack"
+    "producer": "Sully Erna and Andy Johns"
   },
   "when-legends-rise-drum-setup": {
     "moduleFile": "shannon-larkin",

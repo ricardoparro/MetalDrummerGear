@@ -8720,7 +8720,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Ray Luzier's first studio album with Korn — DW Collector's Series drums, Paiste 2002 cymbals, and DW 9002 double pedal. Complete gear breakdown of Korn III: Remember Who You Are (2010) and how Luzier replaced David Silveria.",
     "ogImage": "/images/drummers/ray-luzier.webp",
     "datePublished": "2026-06-28",
-    "dateModified": "2026-06-28",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Ross Robinson"

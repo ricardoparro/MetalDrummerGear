@@ -2379,10 +2379,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo's bridge album between Show No Mercy and Reign in Blood — Ludwig drums, Zildjian cymbals, and the proto-death metal drumming that shaped extreme metal. Complete gear breakdown of the 1985 setup behind 'Hell Awaits' and 'Crypts of Eternity.'",
     "ogImage": "/images/albums/hell-awaits-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Metal Blade Records",
-    "producer": "Brian Slagel"
+    "producer": "Slayer and Brian Slagel"
   },
   "south-of-heaven-drum-setup": {
     "moduleFile": "dave-lombardo",
@@ -9563,10 +9563,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and pedals Shannon Larkin used on Godsmack's Lighting Up the Sky (2023) — the band's announced final studio album. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 pedals, and the gear behind Godsmack's farewell record and Shannon's most recent kit.",
     "ogImage": "/images/drummers/shannon-larkin.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "BMG",
-    "producer": "Godsmack"
+    "producer": "Sully Erna and Andrew \"Mudrock\" Murdock"
   },
   "avenged-sevenfold-self-titled-drum-setup": {
     "moduleFile": "the-rev",

@@ -7,8 +7,7 @@
 **Band / Album:** Godsmack — *Lighting Up the Sky* (2023)
 **Genre:** Hard Rock
 **Label:** BMG
-**Studio:** Various Studios
-**Producer:** Godsmack
+**Producer:** Sully Erna and Andrew "Mudrock" Murdock
 
 ## Overview
 
@@ -130,4 +129,4 @@ A: Shannon Larkin uses the DW 9000 Series Double Bass Pedal on Lighting Up the S
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

@@ -14,7 +14,7 @@
 
 Released June 9, 2014 on Century Media Records, Arch Enemy's ninth studio album War Eternal is the arc-opening record of the band's most recent era — the first Arch Enemy album with vocalist Alissa White-Gluz, who joined after Angela Gossow's retirement from performing following the Khaos Legions world tour. War Eternal is Arch Enemy's most-streamed album on Spotify, anchored by the title track 'War Eternal' — the band's most-played song on the platform and the track that introduced White-Gluz's voice to a global audience simultaneously discovering Arch Enemy for the first time and long-term fans absorbing the vocalist transition.
 
-Behind the kit, Daniel Erlandsson delivered a performance that maintained the precision and compositional intelligence that had defined his playing through the entire Gossow era, now within arrangements shaped for White-Gluz's different vocal approach and within a new production partnership. War Eternal was produced by Jens Bogren at Fascination Street Studio in Örebro, Sweden — a deliberate departure from the Andy Sneap / Studio Fredman production environment that had defined the Gossow-era albums. Bogren, whose credits include Opeth, Amon Amarth, and Paradise Lost, brought a warmer, more dynamic production palette: more room in the drum sound, richer low-end character on the kicks, and a more spacious snare voice than the close-cropped Sneap template.
+Behind the kit, Daniel Erlandsson delivered a performance that maintained the precision and compositional intelligence that had defined his playing through the entire Gossow era, now within arrangements shaped for White-Gluz's different vocal approach and within a new production partnership. War Eternal was produced by Jens Bogren at Fascination Street Studio in Örebro, Sweden. Bogren, whose credits include Opeth, Amon Amarth, and Paradise Lost, brought a warmer, more dynamic production palette: more room in the drum sound, richer low-end character on the kicks, and a more spacious snare voice than the close-cropped Sneap template.
 
 Erlandsson's setup for War Eternal continued with the Pearl Reference Pure kit that had defined his playing since the mid-2000s, alongside Sabian AAX/HHX cymbals and the Pearl Eliminator double bass pedal that had carried his foot technique since the earliest Arch Enemy albums. The album's production context at Fascination Street Studio captured these components in a warmer, more ambient environment than the close-miked Studio Fredman tracking approach — the result is a drum sound with more space and tonal complexity than any previous Arch Enemy record.
 
@@ -66,7 +66,7 @@ Erlandsson's performance on War Eternal holds the album's rhythm section togethe
 
 - Released June 9, 2014 on Century Media Records — Arch Enemy's most-streamed album on Spotify
 - First Arch Enemy album with vocalist Alissa White-Gluz — arc-opening record of the White-Gluz era
-- Produced by Jens Bogren at Fascination Street Studio, Örebro, Sweden — first departure from Andy Sneap
+- Produced by Jens Bogren at Fascination Street Studio, Örebro, Sweden
 - Pearl Reference Pure drum kit with double 22" x 18" bass drums — consistent Erlandsson configuration
 - Sabian AAX/HHX multi-series cymbal palette — hand-hammered B20 bronze complexity
 - Pearl Eliminator double bass pedal — cam-driven mechanics carried since the earliest Arch Enemy albums
@@ -115,4 +115,4 @@ A: War Eternal (June 9, 2014) is significant as the arc-opening record of Arch E
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

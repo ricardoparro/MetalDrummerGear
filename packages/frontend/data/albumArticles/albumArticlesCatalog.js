@@ -2003,10 +2003,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Daniel Erlandsson's drum setup on Arch Enemy's Rise of the Tyrant (2007) — peak commercial Angela Gossow era, Pearl Masters Premium shells, Sabian AA/HH cymbals, Pearl Eliminator pedals, and the album that landed on Guitar Hero: Smash Hits.",
     "ogImage": "/images/drummers/daniel-erlandsson.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Andy Sneap"
+    "producer": "Fredrik Nordström and Michael Amott (co-produced by Daniel Erlandsson)"
   },
   "khaos-legions-drum-setup": {
     "moduleFile": "daniel-erlandsson",
@@ -5187,10 +5187,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold at least 16 million copies worldwide.",
     "ogImage": "/images/drummers/john-otto.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Flip Records / Interscope",
-    "producer": "Terry Date & Limp Bizkit"
+    "producer": "Terry Date & Limp Bizkit; \"N 2 Gether Now\" produced by DJ Premier"
   },
   "chocolate-starfish-drum-setup": {
     "moduleFile": "john-otto",
@@ -8768,7 +8768,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Ray Luzier's drum setup on Korn's The Paradigm Shift (2013) — the Head reunion album. Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, and DW 9000 Series double pedal. Full gear breakdown including 'Never Never' and 'Love & Meth'.",
     "ogImage": "/images/drummers/ray-luzier.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Prospect Park Records",
     "producer": "Don Gilmore"
@@ -9583,10 +9583,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover The Rev's drum kit on Avenged Sevenfold's self-titled 2007 album — his final complete studio performance before his passing in 2009. Pearl Free-Floating snare, Pearl Masters MCX kit, Zildjian A Custom cymbals.",
     "ogImage": "/images/albums/avenged-sevenfold-self-titled-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Warner Bros. Records",
-    "producer": "Mudrock"
+    "producer": "Avenged Sevenfold"
   },
   "city-of-evil-drum-setup": {
     "moduleFile": "the-rev",
@@ -9603,10 +9603,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the Grammy-nominated technical drumming that defined The Rev's legacy.",
     "ogImage": "/images/albums/city-of-evil-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Warner Bros. Records",
-    "producer": "Mudrock"
+    "producer": "Mudrock & Avenged Sevenfold"
   },
   "tim-yeung-drum-setup": {
     "moduleFile": "tim-yeung",

@@ -7,8 +7,8 @@
 **Band / Album:** Godsmack — *Faceless* (2003)
 **Genre:** Hard Rock / Heavy Metal
 **Label:** Republic Records / Universal
-**Studio:** Boston, Massachusetts
-**Producer:** Godsmack
+**Studio:** Hit Factory Criteria, Miami, Florida
+**Producer:** Sully Erna and David Bottrill
 
 ## Overview
 
@@ -136,4 +136,4 @@ A: Shannon Larkin joined Godsmack in 2002, replacing founding drummer Tommy Stew
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

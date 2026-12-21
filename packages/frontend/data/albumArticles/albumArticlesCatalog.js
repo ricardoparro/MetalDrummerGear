@@ -44,7 +44,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Abe Cunningham used to record Deftones' genre-defining White Pony album. Complete setup breakdown with recording techniques and track analysis.",
     "ogImage": "/images/albums/white-pony-drums.webp",
     "datePublished": "2026-05-04",
-    "dateModified": "2026-05-04",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -92,7 +92,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Koi No Yokan album. Complete setup breakdown with recording techniques and track analysis from the 2012 dream-state record.",
     "ogImage": "/images/albums/koi-no-yokan-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Nick Raskulinecz"
@@ -116,7 +116,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' landmark Around the Fur album. Complete breakdown of the 1997 record that made Deftones famous and defined Abe's late-90s playing style.",
     "ogImage": "/images/albums/around-the-fur-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -10121,7 +10121,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Vinnie Paul's drum gear on Pantera's Far Beyond Driven. The Tama drum kit and Sabian AA/AAX cymbal setup behind the #1 Billboard 200 debut.",
     "ogImage": "/images/albums/far-beyond-driven-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "EastWest Records / Elektra",
     "producer": "Terry Date & Vinnie Paul"

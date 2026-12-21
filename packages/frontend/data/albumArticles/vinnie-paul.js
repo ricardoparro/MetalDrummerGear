@@ -950,11 +950,11 @@ export const articles = {
     "year": 1994,
     "genre": "Groove Metal",
     "label": "EastWest Records / Elektra",
-    "studio": "Pantego Sound Studio, Arlington, Texas",
+    "studio": null,
     "producer": "Terry Date & Vinnie Paul",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Far Beyond Driven Drum Setup: Vinnie Paul's Heaviest Era Gear Breakdown",
     "description": "Complete breakdown of Vinnie Paul's drum gear on Pantera's Far Beyond Driven. The Tama drum kit and Sabian AA/AAX cymbal setup behind the #1 Billboard 200 debut.",
@@ -968,7 +968,7 @@ export const articles = {
     "ogImage": "/images/albums/far-beyond-driven-drums.webp",
     "intro": {
       "title": "The #1 Metal Album of 1994",
-      "content": "Released on March 22, 1994, Pantera's \"Far Beyond Driven\" did what no metal album had done in years — debuted at number one on the Billboard 200. The achievement was extraordinary not just because of its commercial success, but because it arrived with absolutely zero commercial compromise. This was Pantera at their heaviest, most uncompromising, and most powerful.\n\nAt the center of that power was Vinnie Paul Abbott, who brought his most evolved drum setup to this record. The album represented the full maturation of the groove metal sound he and brother Dimebag Darrell had been building since Cowboys from Hell. By 1994, Vinnie's kit, technique, and studio approach had all reached their peak refinement.\n\nRecorded once again at the family's Pantego Sound Studio in Arlington, Texas, Far Beyond Driven featured Vinnie co-producing alongside Terry Date. The drum sound achieved on this record — heavier than Vulgar Display of Power, more refined than Cowboys from Hell — represented the definitive Vinnie Paul tone that drummers have chased ever since.\n\nTracks like \"5 Minutes Alone,\" \"I'm Broken,\" and \"Becoming\" each demanded something different from Vinnie's kit, and the Tama shell setup delivered across every dynamic. This article breaks down the gear, recording approach, and production techniques behind Pantera's greatest commercial achievement.",
+      "content": "Released on March 22, 1994, Pantera's \"Far Beyond Driven\" did what no metal album had done in years — debuted at number one on the Billboard 200. The achievement was extraordinary not just because of its commercial success, but because it arrived with absolutely zero commercial compromise. This was Pantera at their heaviest, most uncompromising, and most powerful.\n\nAt the center of that power was Vinnie Paul Abbott, who brought his most evolved drum setup to this record. The album represented the full maturation of the groove metal sound he and brother Dimebag Darrell had been building since Cowboys from Hell. By 1994, Vinnie's kit, technique, and studio approach had all reached their peak refinement.\n\nFar Beyond Driven featured Vinnie co-producing alongside Terry Date. The drum sound achieved on this record — heavier than Vulgar Display of Power, more refined than Cowboys from Hell — represented the definitive Vinnie Paul tone that drummers have chased ever since.\n\nTracks like \"5 Minutes Alone,\" \"I'm Broken,\" and \"Becoming\" each demanded something different from Vinnie's kit, and the Tama shell setup delivered across every dynamic. This article breaks down the gear, recording approach, and production techniques behind Pantera's greatest commercial achievement.",
       "keyPoints": [
         "Debuted at #1 on the Billboard 200 — the only metal album to do so in 1994",
         "Vinnie Paul's most evolved drum setup to this point in his career",
@@ -1098,8 +1098,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "The Heaviest Pantego Session",
-      "content": "Far Beyond Driven represented the peak of what Vinnie Paul and Terry Date could extract from Pantego Sound Studio. The recording techniques had been refined over Cowboys from Hell and Vulgar Display of Power, and by 1994 the team had a formula that delivered maximum impact.\n\n**Microphone Setup:**\n- Kick drums: AKG D112 inside, Neumann U47 FET outside, plus triggers on both\n- Snare: Shure SM57 top, AKG C414 bottom, plus trigger sample blending\n- Toms: Sennheiser MD421 on each, plus triggers\n- Hi-hat: AKG C451\n- Overheads: AKG C414s in spaced pair configuration\n- Room mics: Neumann U87s positioned for maximum impact\n\n**Trigger Mastery:**\nBy Far Beyond Driven, Vinnie's trigger blending technique had reached its apex. Rather than using triggers to replace drums, he used them to augment and enhance the natural sound. The attack of each bass drum hit was reinforced by a triggered sample, providing absolute consistency across the entire album — even during the most demanding passages.\n\n**Compression and Attack:**\nTerry Date's approach to drum compression on Far Beyond Driven was more aggressive than on previous records. Parallel compression — blending a heavily compressed version of the kit with the natural sound — gave the drums an almost physical impact. The snare in particular benefited from this approach: the compressed channel added sustain and body, while the uncompressed channel maintained the transient crack.\n\n**The Room Factor:**\nPantego Sound's drum room had been acoustically optimized over years of recording. The controlled but lively space contributed natural ambience that made the drums sound enormous even before mixing. Terry Date positioned the room mics specifically to capture the reflection patterns that made the Tama shells sound their most powerful.",
+      "title": "Recording Far Beyond Driven",
+      "content": "Far Beyond Driven was produced by Terry Date and Vinnie Paul. The recording techniques had been refined over Cowboys from Hell and Vulgar Display of Power, and by 1994 the team had a formula that delivered maximum impact.\n\n**Microphone Setup:**\n- Kick drums: AKG D112 inside, Neumann U47 FET outside, plus triggers on both\n- Snare: Shure SM57 top, AKG C414 bottom, plus trigger sample blending\n- Toms: Sennheiser MD421 on each, plus triggers\n- Hi-hat: AKG C451\n- Overheads: AKG C414s in spaced pair configuration\n- Room mics: Neumann U87s positioned for maximum impact\n\n**Trigger Mastery:**\nBy Far Beyond Driven, Vinnie's trigger blending technique had reached its apex. Rather than using triggers to replace drums, he used them to augment and enhance the natural sound. The attack of each bass drum hit was reinforced by a triggered sample, providing absolute consistency across the entire album — even during the most demanding passages.\n\n**Compression and Attack:**\nTerry Date's approach to drum compression on Far Beyond Driven was more aggressive than on previous records. Parallel compression — blending a heavily compressed version of the kit with the natural sound — gave the drums an almost physical impact. The snare in particular benefited from this approach: the compressed channel added sustain and body, while the uncompressed channel maintained the transient crack.",
       "keyTechniques": [
         "Full trigger blending — attack augmentation rather than replacement",
         "Parallel compression for simultaneous punch and sustain",
@@ -1240,7 +1240,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-25",
-          "dateModified": "2026-06-25"
+          "dateModified": "2026-12-21"
         },
         {
           "@type": "BreadcrumbList",

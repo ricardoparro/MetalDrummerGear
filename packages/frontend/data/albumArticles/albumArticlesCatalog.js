@@ -9512,13 +9512,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2014,
     "genre": "Hard Rock / Heavy Metal",
     "title": "What Drums Did Shannon Larkin Use on 1000hp?",
-    "description": "Explore Shannon Larkin's drum kit on Godsmack's 1000hp (2014) — the Billboard #3 album featuring Larkin's ddrum Dios Series setup with Sabian cymbals. Rob Cavallo production, the heaviest Godsmack album, and the gear that bridged The Oracle to When Legends Rise.",
+    "description": "Explore Shannon Larkin's drum kit on Godsmack's 1000hp (2014) — the Billboard #3 album featuring Larkin's ddrum Dios Series setup with Sabian cymbals. Produced by Sully Erna and Dave Fortman, the heaviest Godsmack album, and the gear that bridged The Oracle to When Legends Rise.",
     "ogImage": "/images/drummers/shannon-larkin.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Republic Records",
-    "producer": "Rob Cavallo"
+    "producer": "Sully Erna and Dave Fortman"
   },
   "the-oracle-drum-setup": {
     "moduleFile": "shannon-larkin",

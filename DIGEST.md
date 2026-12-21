@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-21 08:15 UTC · Window: last 12h*
+*Generated 2026-12-21 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -9,16 +9,16 @@
 Homepage responding · 9/9 jobs OK
 Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 regressions vs 2026-12-01 · 3 lower scores vs the last scheduled check
 
-- 1 open search decline alert(s)
+- 2 open search decline alert(s)
 
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 15 guitarists |
-| Audience · last 7 days | 1,019 users · 291 Google clicks |
+| Audience · last 7 days | 1,055 users · 291 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 15 more in 21 days · 5.0/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 12 · Guitar 12 · 24 proposed · 0 skipped |
-| Development | 11 merged in 12h · 6 open PRs · 6 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
+| Content research | Gear checks · 7 days · Drums 13 · Guitar 13 · 26 proposed · 0 skipped |
+| Development | 18 merged in 12h · 2 open PRs · 6 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
 | Dreaming · 7 days | 7 mornings · 12 ideas · 11 tested<br>4 trials started · 0 kept · 0 retired<br>4 active · 3 awaiting approval · next review 2026-12-22 |
 | Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-21 07:56 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50750159709) | ok | 2026-12-21 07:28 | GitHub |
+| PR merger | ok | 2026-12-21 18:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50855774325) | ok | 2026-12-21 17:16 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50719069637) | ok | 2026-12-21 03:16 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50747820764) | ok | 2026-12-21 07:08 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50741334388) | ok | 2026-12-21 06:18 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50722536578) | ok | 2026-12-21 03:40 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50668469115) | ok | 2026-12-20 19:17 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50875587210) | ok | 2026-12-21 19:06 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50865607865) | ok | 2026-12-21 18:11 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50836084632) | ok | 2026-12-21 15:39 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50759616711) | ok | 2026-12-21 08:24 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50740381189) | ok | 2026-12-21 06:07 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50749383453) | ok | 2026-12-21 07:14 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50876484794) | ok | 2026-12-21 19:06 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -46,22 +46,22 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 | Metric | Value |
 | --- | --- |
 | Open `ai-fix` issues | **27** |
-| Open `seo-proposal` issues | 33 |
+| Open `seo-proposal` issues | 27 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 6 |
-| PRs merged in window | **11** |
-| Issues closed in window | 11 |
-| Commits to `main` in window | 20 |
+| Open PRs | 2 |
+| PRs merged in window | **18** |
+| Issues closed in window | 18 |
+| Commits to `main` in window | 34 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **1,019** |
-| Sessions | 1,099 |
-| Page views | 1,443 |
-| Engagement rate | 33.94% |
+| Active users | **1,055** |
+| Sessions | 1,139 |
+| Page views | 1,495 |
+| Engagement rate | 34.68% |
 | GSC impressions | 19,612 |
 | GSC clicks | 291 |
 | GSC CTR | 1.48% |
@@ -85,18 +85,18 @@ Homepage selections • drums 10 • guitar 6
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~6,184 |
-| Est. ad revenue / mo | **~€18.55** |
+| Est. pageviews / mo | ~6,407 |
+| Est. ad revenue / mo | **~€19.22** |
 | Progress to €1000/mo | 1.9% |
-| Pageviews/mo needed for €1000 | ~333,333 (54× current) |
+| Pageviews/mo needed for €1000 | ~333,333 (52× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
 | Loop | Now | Trend |
 | --- | --- | --- |
-| **L1 organic** (GSC, 1469 tracked queries) | 48 clicks · 9053 impr · CTR 0.5% · avg pos 10.5 | clicks (−3) · impr (+2400) · pos (+0.5) _(pos ↓ = better)_ |
+| **L1 organic** (GSC, 1277 tracked queries) | 40 clicks · 5549 impr · CTR 0.7% · avg pos 11.4 | clicks (−8) · impr (−3504) · pos (+1.0) _(pos ↓ = better)_ |
 | **L2 AI citations** (#2211) | **25/100** queries cite metalforge.io | _refreshed weekly_ |
-| **L3 indexation** | sentinels (fixed top-250, trend-comparable): 222/250 indexed (+1) · rotating sample: 181/250 indexed · **full site: 2295 of 3128 sitemap URLs earned impressions (90d)** | 75 rejected-quality · 6 never-crawled |
+| **L3 indexation** | sentinels (fixed top-249, trend-comparable): 225/249 indexed (+3) · rotating sample: 186/249 indexed · **full site: 2310 of 3125 sitemap URLs earned impressions (90d)** | 70 rejected-quality · 3 never-crawled |
 | **L4 performance** (6 URLs, live site) | homepage 78 perf · TBT 925ms · no URL below the absolute bar | homepage score (+18) · TBT (+347)ms · chronic (−3) _(TBT/chronic ↓ = better)_ |
 
 > _L1 and L3 compare weeks. L2 tracks weekly citations. The [L4 recheck](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49555694823) uses 2026-12-01 for regression alerts. The table compares the last scheduled check with the recheck._
@@ -132,24 +132,22 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Check llms freshness | 18 | 11 | 1 |
-| Verify YouTube Videos | 17 | 10 | 1 |
-| Verify Data Modules | 17 | 10 | 1 |
-| Perf Budget Gate | 17 | 10 | 1 |
-| Check Sitemap Drift | 16 | 9 | 1 |
+| Verify YouTube Videos | 17 | 13 | 2 |
+| Verify Data Modules | 17 | 13 | 2 |
+| Check Sitemap Drift | 17 | 13 | 2 |
+| Perf Budget Gate | 16 | 10 | 2 |
+| Check llms freshness | 16 | 13 | 2 |
+| Verify API Modules | 3 | 2 | 1 |
 | Check Vercel Bot Rewrites | 3 | 2 | 1 |
+| Health Check | 2 | 2 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Check GSC watched queries | 1 | 1 | 0 |
-| Check backlink signal | 1 | 1 | 0 |
-| Check LLM citations | 1 | 1 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
 | SEO Agent | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Check broken images | 1 | 1 | 0 |
-| Health Check | 1 | 1 | 0 |
 | CEO Agent | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
+| Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -160,29 +158,34 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-21 00:30 — Promoted the eight 19:06 article corrections #11966–#11973 after reading the sources; two are remove-
 - 2026-12-21 06:30 — Promoted the 01:15 batch after reading the sources: seven album-credit corrections #11979–#11985 and 
 
-## 📦 Shipped to main (11)
+## 📦 Shipped to main (18)
 
-- #12003 fix: #11980 SEO: The Gathering article credits James Murphy as producer at Morrisound, Tampa — produced by Eric Peterson and Chuck Billy at Driftwood Studio, Oakland (albumArticles/dave-lombardo.js)
-- #12002 fix: #11978 [Guitar/willie-adler] ESP Will Adler Warbird Distressed profile — new guitar catalog entry
-- #11993 fix: #11973 SEO: Significant Other article lists Westlake only and omits DJ Premier — NRG, Westlake and D&D; Premier produced 'N 2 Gether Now' (albumArticles/john-otto.js)
-- #11992 fix: #11971 SEO: Korn III article describes sessions in an NRG live room — recorded and mixed at Korn Studios, Hollywood (albumArticles/ray-luzier.js)
-- #11991 fix: #11972 SEO: Nostradamus article credits Roy Z as producer in 5+ places — produced by Glenn Tipton and K. K. Downing at The Old Smithy (albumArticles/scott-travis.js)
-- #11990 fix: #11970 SEO: The Paradigm Shift article places the sessions at Henson Recording Studios — Buck Owens Studio (Bakersfield) and NRG (North Hollywood) (albumArticles/ray-luzier.js)
-- #11989 fix: #11966 SEO: Jane Doe article says Kurt Ballou produced and tracked the album at GodCity — recorded mostly at Q Division, produced by Matthew Ellard with Ballou (albumArticles/ben-koller.js)
-- #11988 fix: #11967 SEO: Avenged Sevenfold self-titled article credits Mudrock and Track Recording Studio — the 2007 album was self-produced at Sunset Sound, Eldorado and Capitol (albumArticles/the-rev.js)
-- #11987 fix: #11969 SEO: Far Beyond Driven article calls it 'The Heaviest Pantego Session' — credits give Abtrax Recording, Nashville (albumArticles/vinnie-paul.js)
-- #11986 fix: #11968 SEO: City of Evil article places the sessions at Track Recording Studio, Huntington Beach — The Hobby Shop and Ocean Way, Los Angeles (albumArticles/the-rev.js)
-- #11975 fix: #11956 SEO: Around the Fur article says it was recorded in Burbank and was Deftones' 'first certified Platinum record' — Studio Litho, Seattle; Platinum in 2011, after Adrenaline (2008) (albumArticles/abe-cunningham.js)
+- #12027 fix: #12010 [Drum review/daray] 2018 rig is Meinl/Remo/Speed Cobra with triggers, not Paiste/Evans/Demon Drive
+- #12026 fix: #12011 [Rig review/gus-g] Add 2010 Scream sessions: Blackstar Series One 200 and ESP signature guitars
+- #12025 fix: #12001 SEO: Godsmack IV article lists 'Los Angeles' and 'Godsmack' as studio and producer — Spiral Recording Studios; Sully Erna and Andy Johns (albumArticles/shannon-larkin.js)
+- #12024 fix: #11999 SEO: Deceivers article credits Jens Bogren and Fascination Street — produced by Jacob Hansen at Hansen Studios (albumArticles/daniel-erlandsson.js)
+- #12023 fix: #12000 SEO: The Oracle article says it was recorded at Sully Erna's home studio in Massachusetts — Serenity West, Hollywood, if confirmed; otherwise remove (albumArticles/shannon-larkin.js)
+- #12022 fix: #11998 SEO: Wages of Sin article calls Andy Sneap co-producer — produced by Fredrik Nordström and Michael Amott; Sneap mixed and mastered (albumArticles/daniel-erlandsson.js)
+- #12021 fix: #11997 SEO: Khaos Legions article credits Andy Sneap and Backstage Studio — produced by Arch Enemy and Rickard Bengtsson at Sweetspot Studio, Halmstad (albumArticles/daniel-erlandsson.js)
+- #12020 fix: #11996 SEO: World Painted Blood article places the sessions at Henson — The Pass, Los Angeles, if confirmed; otherwise remove the studio (albumArticles/dave-lombardo.js)
+- #12019 fix: #11994 SEO: Hell Awaits article places the sessions at Music Grinder Studios — Eldorado Recording, Los Angeles; produced by Slayer and Brian Slagel (albumArticles/dave-lombardo.js)
+- #12018 fix: #11995 SEO: Christ Illusion article places the sessions in Chicago and at The Mansion — NRG and Westlake, Los Angeles, per the album notes (albumArticles/dave-lombardo.js)
+- #12012 fix: #11984 SEO: Doomsday Machine article calls Andy Sneap the producer 'in England' — produced by Rickard Bengtsson at Slaughterhouse, Halmstad; Sneap mixed (albumArticles/daniel-erlandsson.js)
+- #12008 fix: #11985 SEO: Rise of the Tyrant article credits Andy Sneap and Backstage Studio — Fredrik Nordström and Michael Amott at Studio Fredman, co-produced by Erlandsson (albumArticles/daniel-erlandsson.js)
+- #12007 fix: #11981 SEO: 1000hp article credits Rob Cavallo and NRG in 11+ places — produced by Sully Erna and Dave Fortman at the band's own studio; seventh album, not sixth (albumArticles/shannon-larkin.js)
+- #12006 fix: #11983 SEO: Faceless article lists 'Boston' and 'Godsmack' as studio and producer — Hit Factory Criteria, Miami; Sully Erna and David Bottrill (albumArticles/shannon-larkin.js)
+- #12005 fix: #11979 SEO: Reign in Blood article places the sessions at Eldorado — recorded at Hit City West, Los Angeles (albumArticles/dave-lombardo.js)
+- _+3 more_
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 589h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1148h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3457h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3553h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3730h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 600h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1158h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3468h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3564h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3741h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

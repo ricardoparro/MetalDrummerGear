@@ -2044,13 +2044,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2014,
     "genre": "Melodic Death Metal",
     "title": "Daniel Erlandsson's Drum Setup on Arch Enemy's War Eternal (2014)",
-    "description": "Daniel Erlandsson's drum setup on Arch Enemy's War Eternal (2014) — the first Arch Enemy album with Alissa White-Gluz, produced by Jens Bogren at Fascination Street Studio. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the melodic death metal record that launched a new era.",
+    "description": "Daniel Erlandsson's drum setup on Arch Enemy's War Eternal (2014) — the first Arch Enemy album with Alissa White-Gluz, self-produced by the band, with drums tracked at Fascination Street Studio and Jens Bogren mixing and mastering. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the melodic death metal record that launched a new era.",
     "ogImage": "/images/albums/war-eternal-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Jens Bogren, Michael Amott"
+    "producer": "Arch Enemy (mixed and mastered by Jens Bogren)"
   },
   "will-to-power-drum-setup": {
     "moduleFile": "daniel-erlandsson",

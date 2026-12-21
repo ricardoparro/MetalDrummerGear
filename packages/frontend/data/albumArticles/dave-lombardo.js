@@ -1814,11 +1814,11 @@ export const articles = {
     "year": 2006,
     "genre": "Thrash Metal",
     "label": "American Recordings",
-    "studio": "Track Studios, Chicago / The Mansion, Los Angeles",
+    "studio": "NRG Studios, North Hollywood / Westlake Studios, Los Angeles",
     "producer": "Josh Abraham",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Dave Lombardo's Drum Setup on Slayer's Christ Illusion (2006)",
     "description": "Dave Lombardo returned to Slayer after a 14-year absence for Christ Illusion (2006), the Grammy-winning thrash album. Complete gear breakdown of the Pearl Masters MCX kit, Free-Floating brass snare, and Zildjian A Custom cymbals that powered Lombardo's comeback recording.",
@@ -1834,7 +1834,7 @@ export const articles = {
     "ogImage": "/images/albums/christ-illusion-drums.webp",
     "intro": {
       "title": "The Comeback That Won a Grammy",
-      "content": "In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track \"Eyes of the Insane\" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards, making Christ Illusion the highest-profile Lombardo-era Slayer record since Reign in Blood.\n\nThe reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at Track Studios in Chicago and The Mansion in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.\n\nFor the sessions, Lombardo moved to Pearl's Masters MCX series — a mahogany-and-birch shell system that delivered a warmer, deeper tone than the Tama Artstar II he had used on Reign in Blood twenty years earlier. The darker tuning he chose for Christ Illusion reflected both the album's more atmospheric compositions and his own evolution as a player. The blast beats were still there, but so was a more textured approach to dynamics and color.\n\nThis article examines the complete gear setup Dave Lombardo used to record Christ Illusion, the Grammy context that makes the album historically significant, and the sonic differences between his 1986 and 2006 Slayer work.",
+      "content": "In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track \"Eyes of the Insane\" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards, making Christ Illusion the highest-profile Lombardo-era Slayer record since Reign in Blood.\n\nThe reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at NRG Studios in North Hollywood and Westlake Studios in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.\n\nFor the sessions, Lombardo moved to Pearl's Masters MCX series — a mahogany-and-birch shell system that delivered a warmer, deeper tone than the Tama Artstar II he had used on Reign in Blood twenty years earlier. The darker tuning he chose for Christ Illusion reflected both the album's more atmospheric compositions and his own evolution as a player. The blast beats were still there, but so was a more textured approach to dynamics and color.\n\nThis article examines the complete gear setup Dave Lombardo used to record Christ Illusion, the Grammy context that makes the album historically significant, and the sonic differences between his 1986 and 2006 Slayer work.",
       "keyPoints": [
         "First Lombardo Slayer album since Seasons in the Abyss (1990) — a 16-year arc gap",
         "\"Eyes of the Insane\" won Grammy for Best Metal Performance at the 2007 Grammy Awards",
@@ -1958,12 +1958,11 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Josh Abraham and the 2006 Sound",
-      "content": "Christ Illusion was produced by Josh Abraham, known for his work with Linkin Park, Velvet Revolver, and other major rock acts. His approach to Lombardo's drum sound was decidedly modern compared to Rick Rubin's minimal aesthetic on Reign in Blood — more processed, more present in the low-mids, with careful room mic placement at The Mansion in Los Angeles adding dimension without sacrificing attack.\n\n**Kit Tuning:**\nLombardo chose a darker, lower tuning for Christ Illusion than the high-tension approach of Reign in Blood. The Pearl MCX shells resonated lower, and he allowed more sustain in the toms — a departure from the tightly-controlled, minimal-ring approach of the 1986 sessions. On a track like \"Jihad,\" the tom fills have a depth and color that the 1986 recordings didn't pursue.\n\n**Double Bass Production:**\nBoth bass drums were recorded with Shure Beta 52A inside each shell and secondary mics at the port — a technique that captured the full frequency range of the 22x18 drums. The result was a kick sound with both attack and body, supporting the album's down-tuned, heavy production aesthetic.\n\n**Room Sound:**\nRecording at The Mansion — a historic Los Angeles facility known for its large live room — gave Abraham the option to blend room ambience with direct drum sound. This contributed to Christ Illusion's slightly airier drum quality compared to the completely dry approach of Reign in Blood.\n\n**Snare Processing:**\nThe Pearl Free-Floating brass snare was recorded with standard close-mic technique (SM57 top, Sennheiser e604 bottom) plus subtle parallel compression to maintain its natural character while ensuring it cut through the mix at every tempo.",
+      "content": "Christ Illusion was produced by Josh Abraham, known for his work with Linkin Park, Velvet Revolver, and other major rock acts. His approach to Lombardo's drum sound was decidedly modern compared to Rick Rubin's minimal aesthetic on Reign in Blood — more processed, more present in the low-mids.\n\n**Kit Tuning:**\nLombardo chose a darker, lower tuning for Christ Illusion than the high-tension approach of Reign in Blood. The Pearl MCX shells resonated lower, and he allowed more sustain in the toms — a departure from the tightly-controlled, minimal-ring approach of the 1986 sessions. On a track like \"Jihad,\" the tom fills have a depth and color that the 1986 recordings didn't pursue.\n\n**Double Bass Production:**\nBoth bass drums were recorded with Shure Beta 52A inside each shell and secondary mics at the port — a technique that captured the full frequency range of the 22x18 drums. The result was a kick sound with both attack and body, supporting the album's down-tuned, heavy production aesthetic.\n\n**Snare Processing:**\nThe Pearl Free-Floating brass snare was recorded with standard close-mic technique (SM57 top, Sennheiser e604 bottom) plus subtle parallel compression to maintain its natural character while ensuring it cut through the mix at every tempo.",
       "keyTechniques": [
         "Modern Josh Abraham production — more room ambience than the Rubin Reign in Blood approach",
         "Darker MCX tuning with more tom sustain than classic 1986 sessions",
         "Dual-mic bass drum setup: Shure Beta 52A inside plus port mic",
-        "Recording at The Mansion provided large live room ambience option",
         "Pearl Free-Floating snare captured with parallel compression for consistency"
       ]
     },
@@ -2045,7 +2044,7 @@ export const articles = {
         {
           "category": "Studio",
           "then": "Rick Rubin producing",
-          "now": "Track Studios/The Mansion, Josh Abraham producing"
+          "now": "NRG and Westlake, Josh Abraham producing"
         }
       ]
     },

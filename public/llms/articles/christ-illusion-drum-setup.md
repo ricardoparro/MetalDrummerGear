@@ -7,14 +7,14 @@
 **Band / Album:** Slayer — *Christ Illusion* (2006)
 **Genre:** Thrash Metal
 **Label:** American Recordings
-**Studio:** Track Studios, Chicago / The Mansion, Los Angeles
+**Studio:** NRG Studios, North Hollywood / Westlake Studios, Los Angeles
 **Producer:** Josh Abraham
 
 ## Overview
 
 In 2006, Dave Lombardo returned to Slayer after a 14-year absence — his longest gap since leaving the band following Seasons in the Abyss in 1990. Christ Illusion was the album that marked his return, and it arrived with immediate critical and commercial impact: the track "Eyes of the Insane" won the Grammy Award for Best Metal Performance at the 2007 Grammy Awards, making Christ Illusion the highest-profile Lombardo-era Slayer record since Reign in Blood.
 
-The reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at Track Studios in Chicago and The Mansion in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.
+The reunion was not cosmetic. Lombardo's presence transformed Christ Illusion into something the intervening records — Diabolus in Musica, God Hates Us All, and the Paul Bostaph-era output — had lacked: the particular combination of controlled aggression and rhythmic authority that only Lombardo brought to Slayer's music. Producer Josh Abraham captured that energy at NRG Studios in North Hollywood and Westlake Studios in Los Angeles, with a modern drum sound that updated the Lombardo signature without abandoning it.
 
 For the sessions, Lombardo moved to Pearl's Masters MCX series — a mahogany-and-birch shell system that delivered a warmer, deeper tone than the Tama Artstar II he had used on Reign in Blood twenty years earlier. The darker tuning he chose for Christ Illusion reflected both the album's more atmospheric compositions and his own evolution as a player. The blast beats were still there, but so was a more textured approach to dynamics and color.
 
@@ -120,4 +120,4 @@ A: Dave Lombardo used Zildjian A Custom series cymbals on Christ Illusion — a 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Daniel Erlandsson's Drum Setup on Arch Enemy's Wages of Sin (2001)
 
-> Daniel Erlandsson's drum setup on Arch Enemy's Wages of Sin (2001) — Angela Gossow's debut as Arch Enemy vocalist, the Gothenburg melodic death metal sound at Studio Fredman, Andy Sneap production, Pearl drums, Sabian cymbals, and the album that broke Arch Enemy in North America.
+> Daniel Erlandsson's drum setup on Arch Enemy's Wages of Sin (2001) — Angela Gossow's debut as Arch Enemy vocalist, the Gothenburg melodic death metal sound at Studio Fredman, an Andy Sneap mix, Pearl drums, Sabian cymbals, and the album that broke Arch Enemy in North America.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md)
@@ -8,7 +8,7 @@
 **Genre:** Melodic Death Metal
 **Label:** Century Media Records
 **Studio:** Studio Fredman, Gothenburg, Sweden
-**Producer:** Andy Sneap, Arch Enemy
+**Producer:** Fredrik Nordström and Michael Amott
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released February 14, 2001 on Century Media Records, Arch Enemy's fourth studio 
 
 Behind the kit on Wages of Sin is Daniel Erlandsson, Arch Enemy co-founding member and one of melodic death metal's most disciplined practitioners. By 2001, Erlandsson had already cut two Arch Enemy studio albums (Black Earth, Burning Bridges) and was operating at the high end of the Gothenburg melodic death metal drumming vocabulary: blast beats deployed with compositional precision, double-kick patterns that follow guitar melodies rather than fight them, and the dynamic control to push tracks like "Enemy Within" and "Behind the Smile" through their full range without losing the band's signature combination of aggression and musicality.
 
-Wages of Sin was recorded at Studio Fredman in Gothenburg, Sweden — the same room that captured At the Gates' Slaughter of the Soul (1995), In Flames' early albums, and the broader Gothenburg melodic death metal canon. But the production team for Wages of Sin was distinctive: British producer Andy Sneap (Testament, Megadeth, Exodus) co-produced the record with Arch Enemy themselves, bringing a denser, more aggressive mix philosophy than Studio Fredman's earlier dry, gated Gothenburg template. The result is a hybrid: the Studio Fredman tracking room and house culture, processed through Sneap's modern metal production sensibility. The drum sound on Wages of Sin sits between the dry directness of mid-90s Gothenburg and the saturated polish of 2000s international metal production — punchy and articulate, but with more weight and modern low-end character than its Studio Fredman predecessors.
+Wages of Sin was recorded at Studio Fredman in Gothenburg, Sweden — the same room that captured At the Gates' Slaughter of the Soul (1995), In Flames' early albums, and the broader Gothenburg melodic death metal canon. The album was produced by Fredrik Nordström and Michael Amott and mixed by Andy Sneap ([Louder, Wages of Sin album story](https://www.loudersound.com/features/arch-enemy-wages-of-sin-album-story)). Sneap's mix brought a denser, more aggressive philosophy than Studio Fredman's earlier dry, gated Gothenburg template. The result is a hybrid: the Studio Fredman tracking room and house culture, processed through Sneap's modern metal mix sensibility. The drum sound on Wages of Sin sits between the dry directness of mid-90s Gothenburg and the saturated polish of 2000s international metal production — punchy and articulate, but with more weight and modern low-end character than its Studio Fredman predecessors.
 
 Erlandsson's gear on Wages of Sin reflects his early-2000s Pearl artist relationship: Pearl Masters / Reference-era shells in a double-kick configuration with two 22"x18" bass drums, 10" and 12" rack toms, 14" and 16" floor toms, and a Pearl Free-Floating Brass 14"x6.5" snare delivering the bright, cutting attack the album's dense production needed. His Sabian setup combined AA and HH series cymbals — the durable workhorse lines from Sabian's catalog, suited to the velocity and aggression Arch Enemy's material demanded. The Pearl Eliminator double bass pedal provided the consistency that the album's sustained double-kick patterns required, and ProMark 5B-class sticks gave him the mass and durability for tracking through long days at Studio Fredman.
 
@@ -37,7 +37,7 @@ Daniel Erlandsson has been a long-standing Pearl drums artist across his Arch En
 
 The maple shell character is essential to the Wages of Sin drum sound. Studio Fredman's tracking room is a controlled, relatively dry space — Fredrik Nordström's design philosophy from the mid-90s onward minimised room contribution in favour of close-mic definition. Maple shells project well in that environment: they have the tonal clarity and defined attack that translates directly to close microphones, without relying on room ambience to flesh out the sound. The result on Wages of Sin is a kit sound that reads as immediate and articulate even within the album's dense guitar production.
 
-The double 22" x 18" bass drum configuration delivers the low-end foundation that Andy Sneap's production approach required. Unlike the comparatively flat-EQ'd Gothenburg drum sound of the mid-90s, Wages of Sin features a fuller, more saturated low end — modern metal mix character that Sneap brought from his work with Testament, Exodus, and the broader 2000s thrash production world. Two separate kick drums give that low end the physical impact of true double-drum stereo width, audible across the album's sustained double-kick sections on tracks like "Ravenous" and "Enemy Within."
+The double 22" x 18" bass drum configuration delivers the low-end foundation that Andy Sneap's mix required. Unlike the comparatively flat-EQ'd Gothenburg drum sound of the mid-90s, Wages of Sin features a fuller, more saturated low end — modern metal mix character that Sneap brought from his work with Testament, Exodus, and the broader 2000s thrash production world. Two separate kick drums give that low end the physical impact of true double-drum stereo width, audible across the album's sustained double-kick sections on tracks like "Ravenous" and "Enemy Within."
 
 The 10/12/14/16 four-tom configuration is the workhorse setup for melodic death metal of this period: enough range to support melodic fills that follow guitar contours, compact enough to maintain physical efficiency at velocity. The smaller rack toms speak quickly for fast 16th-note fill content; the floor toms deliver the lower-pitched weight for section transitions and groove-oriented passages.
 
@@ -55,7 +55,7 @@ Daniel Erlandsson has been a long-standing Sabian artist, and his 2001 cymbal se
 
 The 14" AA Rock Hi-Hats are central to the album's drum identity. Erlandsson's hi-hat work on Wages of Sin moves between driving 8th-note patterns under verse riffs, rapid 16th-note articulation in chorus and transition sections, and tight closed-hat blast accompaniment. The AA Rock weight gives the cymbals the body needed to cut through the album's dense guitar mix without disappearing — and the bright B20 character delivers the immediate stick definition that close-mic studio capture demands.
 
-The AA crash cymbals provide the upper-frequency accent palette. The 16" Medium Crash speaks fast and decays quickly — ideal for the rapid accent work in melodic-passage transitions. The 18" Rock Crash delivers a fuller, more sustained crash voice for major structural moments, including the chorus entries on "Ravenous" and the section transitions on "Heart of Darkness." Both cymbals carry the brightness needed to project above Sneap's layered guitar production without requiring heavy EQ correction in the mix.
+The AA crash cymbals provide the upper-frequency accent palette. The 16" Medium Crash speaks fast and decays quickly — ideal for the rapid accent work in melodic-passage transitions. The 18" Rock Crash delivers a fuller, more sustained crash voice for major structural moments, including the chorus entries on "Ravenous" and the section transitions on "Heart of Darkness." Both cymbals carry the brightness needed to project above the layered guitars in Sneap's mix without requiring heavy EQ correction in the mix.
 
 The HH 20" Heavy Ride provides the tonal contrast point in the setup. Where the AA crashes are bright and cutting, the HH ride delivers the darker, more complex hand-hammered character that Sabian's HH line is built around. On groove-oriented sections — the more spacious passages on "Dead Bury Their Dead" and the bridge on "Behind the Smile" — the HH ride's defined stick articulation gives Erlandsson a tonally distinct option from the brighter AA crashes, expanding the album's textural range.
 
@@ -83,7 +83,7 @@ The gear behind that performance — Pearl Masters / Reference-era maple shells,
 
 - Angela Gossow's debut as Arch Enemy vocalist — the arc-opening album of the band's defining era
 - Recorded at Studio Fredman, Gothenburg, Sweden — the home of the Gothenburg melodic death metal sound
-- Co-produced by Andy Sneap and Arch Enemy — denser, more modern production than earlier Studio Fredman records
+- Produced by Fredrik Nordström and Michael Amott, mixed by Andy Sneap — a denser, more modern mix than earlier Studio Fredman records
 - Daniel Erlandsson's fourth studio album with Arch Enemy — fully mature melodic death metal drumming
 - Pearl Masters / Reference-era kit with double 22"x18" bass drums and Pearl Free-Floating Brass 14"x6.5" snare
 - Singles "Ravenous" and "Heart of Darkness" delivered the breakthrough into North American metal media
@@ -102,11 +102,11 @@ A: Daniel Erlandsson played drums on Arch Enemy's Wages of Sin (2001), as he has
 
 **Q: What drum kit did Daniel Erlandsson use on Wages of Sin?**
 
-A: Daniel Erlandsson used a Pearl Masters / Reference-era kit on Wages of Sin (2001), reflecting his long-standing Pearl artist relationship. The configuration followed his standard setup: two 22" x 18" bass drums in a true double-kick configuration (not double pedal on single kick), 10" and 12" rack toms, 14" and 16" floor toms, and a Pearl Free-Floating Brass 14" x 6.5" snare delivering the bright, cutting attack the album's dense Andy Sneap production demanded. His cymbal setup combined Sabian AA series (hi-hats, crashes, China, splash) for cutting brightness with a Sabian HH 20" Heavy Ride for darker tonal contrast. Pearl Eliminator double bass pedal provided the foot technique foundation, and ProMark 5B-class hickory sticks gave him the mass for sustained high-velocity playing.
+A: Daniel Erlandsson used a Pearl Masters / Reference-era kit on Wages of Sin (2001), reflecting his long-standing Pearl artist relationship. The configuration followed his standard setup: two 22" x 18" bass drums in a true double-kick configuration (not double pedal on single kick), 10" and 12" rack toms, 14" and 16" floor toms, and a Pearl Free-Floating Brass 14" x 6.5" snare delivering the bright, cutting attack the album's dense Andy Sneap mix demanded. His cymbal setup combined Sabian AA series (hi-hats, crashes, China, splash) for cutting brightness with a Sabian HH 20" Heavy Ride for darker tonal contrast. Pearl Eliminator double bass pedal provided the foot technique foundation, and ProMark 5B-class hickory sticks gave him the mass for sustained high-velocity playing.
 
 **Q: Where was Wages of Sin recorded?**
 
-A: Wages of Sin was recorded at Studio Fredman in Gothenburg, Sweden — the same studio that had been the creative home of the Gothenburg melodic death metal scene since the mid-1990s, capturing landmark records by At the Gates (Slaughter of the Soul, 1995), In Flames, Dark Tranquillity, and Hammerfall. The album was co-produced by British producer Andy Sneap (Testament, Megadeth, Exodus, Nevermore) and Arch Enemy themselves, with Sneap bringing a modern metal mix philosophy — denser low-end, more saturated character, more layered guitar production — that differentiated Wages of Sin from the dry, gated Gothenburg drum sound of the mid-90s template. The result is a hybrid Studio Fredman/Sneap production that sits at the transition point between two eras of Gothenburg melodic death metal recording.
+A: Wages of Sin was recorded at Studio Fredman in Gothenburg, Sweden — the same studio that had been the creative home of the Gothenburg melodic death metal scene since the mid-1990s, capturing landmark records by At the Gates (Slaughter of the Soul, 1995), In Flames, Dark Tranquillity, and Hammerfall. The album was produced by Fredrik Nordström and Michael Amott and mixed by Andy Sneap ([Louder, Wages of Sin album story](https://www.loudersound.com/features/arch-enemy-wages-of-sin-album-story)), with Sneap bringing a modern metal mix philosophy — denser low-end, more saturated character — that differentiated Wages of Sin from the dry, gated Gothenburg drum sound of the mid-90s template. The result pairs Studio Fredman tracking with a Sneap mix and sits at the transition point between two eras of Gothenburg melodic death metal recording.
 
 **Q: Why is Wages of Sin significant in Arch Enemy's discography?**
 
@@ -131,4 +131,4 @@ A: Daniel Erlandsson played Sabian cymbals on Wages of Sin, combining the AA and
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

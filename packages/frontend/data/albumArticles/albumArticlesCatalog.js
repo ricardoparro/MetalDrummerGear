@@ -1932,13 +1932,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2001,
     "genre": "Melodic Death Metal",
     "title": "Daniel Erlandsson's Drum Setup on Arch Enemy's Wages of Sin (2001)",
-    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Wages of Sin (2001) — Angela Gossow's debut as Arch Enemy vocalist, the Gothenburg melodic death metal sound at Studio Fredman, Andy Sneap production, Pearl drums, Sabian cymbals, and the album that broke Arch Enemy in North America.",
+    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Wages of Sin (2001) — Angela Gossow's debut as Arch Enemy vocalist, the Gothenburg melodic death metal sound at Studio Fredman, an Andy Sneap mix, Pearl drums, Sabian cymbals, and the album that broke Arch Enemy in North America.",
     "ogImage": "/images/albums/wages-of-sin-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Andy Sneap, Arch Enemy"
+    "producer": "Fredrik Nordström and Michael Amott"
   },
   "doomsday-machine-drum-setup": {
     "moduleFile": "daniel-erlandsson",

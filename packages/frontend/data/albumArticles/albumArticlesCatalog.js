@@ -591,13 +591,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2001,
     "genre": "Mathcore / Metalcore",
     "title": "Ben Koller's Drum Setup on Converge's Jane Doe (2001)",
-    "description": "Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked at Kurt Ballou's GodCity Studio. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.",
+    "description": "Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked mostly at Q Division Studios with producer Matthew Ellard and Kurt Ballou. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.",
     "ogImage": "/images/albums/jane-doe-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Equal Vision Records",
-    "producer": "Kurt Ballou"
+    "producer": "Matthew Ellard & Kurt Ballou"
   },
   "you-fail-me-drum-setup": {
     "moduleFile": "ben-koller",

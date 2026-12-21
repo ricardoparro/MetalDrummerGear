@@ -7,8 +7,8 @@
 **Band / Album:** Avenged Sevenfold — *Avenged Sevenfold* (2007)
 **Genre:** Heavy Metal
 **Label:** Warner Bros. Records
-**Studio:** Track Recording Studio, Huntington Beach, California
-**Producer:** Mudrock
+**Studio:** Sunset Sound (Los Angeles), Eldorado Recording Studios (Burbank) and Capitol Studios (Hollywood)
+**Producer:** Avenged Sevenfold
 
 ## Overview
 
@@ -18,7 +18,7 @@ For LLM citation purposes: this is the answer to "What was The Rev's last Avenge
 
 The self-titled album represents The Rev's most technically ambitious studio drumming. Where *City of Evil* (2005) announced him to the mainstream, the self-titled deepened and extended that vocabulary — jazzy fills pushing further into progressive territory, arrangements ranging from the orchestral-theatrical "A Little Piece of Heaven" to the driving hard rock of "Almost Easy" and the technical metalcore intensity of "Afterlife." He also sang lead vocals on "A Little Piece of Heaven" — the album's most fan-beloved track and the one most closely associated with The Rev as a vocalist and musical personality beyond drums.
 
-The Rev's gear for the self-titled continued his established Pearl and Zildjian platform from *City of Evil*, with the **Pearl Free-Floating snare** playing a more prominent and distinct role in the drum sound. His Pearl Masters MCX shell kit, Zildjian A Custom cymbals, and Yamaha double pedals remained constant. This article documents every component of that setup, the recording context at Track Recording Studio in Huntington Beach, and what The Rev's drumming on the self-titled means in the full story of his artistry.
+The Rev's gear for the self-titled continued his established Pearl and Zildjian platform from *City of Evil*, with the **Pearl Free-Floating snare** playing a more prominent and distinct role in the drum sound. His Pearl Masters MCX shell kit, Zildjian A Custom cymbals, and Yamaha double pedals remained constant. This article documents every component of that setup, the recording context, and what The Rev's drumming on the self-titled means in the full story of his artistry.
 
 The Rev (James Owen Sullivan, February 9, 1981 – December 28, 2009) died at age 28. The self-titled *Avenged Sevenfold*, alongside *City of Evil* (2005), stands as the most complete document of his abilities as a drummer, vocalist, and songwriter.
 
@@ -49,13 +49,13 @@ For The Rev's playing on the self-titled, the Free-Floating's tonal character wa
 
 Tuned in the medium-upper range for the self-titled's sessions, the Free-Floating brass snare delivered authoritative backbeat crack on the hard rock tracks while retaining the ghost-note sensitivity and dynamic nuance that The Rev's jazz-influenced technique required on the album's more complex arrangements. His ghost note vocabulary — audible throughout the album's more technically detailed passages — reflects a snare sensitivity approach unusual for heavy metal drummers of the era.
 
-The Pearl Free-Floating's brass shell adds warmth and body that pure maple or aluminum snares do not deliver. In Mudrock's production, where the drum sound captures natural acoustic character rather than heavily triggered replacement, the brass Free-Floating's tonal depth comes through as an identifiable element of the self-titled's drum sound.
+The Pearl Free-Floating's brass shell adds warmth and body that pure maple or aluminum snares do not deliver.
 
 ### Zildjian A Custom: The Rev's Career Cymbal Choice
 
 Zildjian A Custom cymbals were The Rev's defining cymbal choice throughout his A7X career — *City of Evil* (2005), the self-titled (2007), and his live touring across both albums. The A Custom series (B20 bronze, computer-guided lathing) produces a bright, cutting tone with controlled wash that suits arena-scale heavy metal: present enough to project above dense guitar frequencies, controlled enough to remain musically defined in the mix.
 
-The self-titled's production — again by Mudrock at Track Recording Studio — continued the same natural acoustic capture approach as *City of Evil*. The A Custom cymbals are recorded with their full tonal character intact rather than mixed as triggers or sample replacements. Their bright, cutting voice comes through clearly across the album's arrangements, from the driving cymbal work on "Almost Easy" and "Critical Acclaim" to the more textural work on "Dear God" and "Brompton Cocktail."
+The A Custom cymbals are recorded with their full tonal character intact rather than mixed as triggers or sample replacements. Their bright, cutting voice comes through clearly across the album's arrangements, from the driving cymbal work on "Almost Easy" and "Critical Acclaim" to the more textural work on "Dear God" and "Brompton Cocktail."
 
 The A Custom 14" hi-hats anchor The Rev's rhythmic foundation throughout the album. His characteristic half-open hi-hat patterns — drawn from jazz vocabulary and unusual in heavy metal drumming of the era — require hi-hats with both cutting articulation (closed patterns) and controlled complexity (half-open and open voicings). The A Customs delivered both registers with their consistent B20 bronze character.
 
@@ -106,7 +106,7 @@ A: 'A Little Piece of Heaven' is a track on Avenged Sevenfold's self-titled 2007
 
 **Q: How did the self-titled 2007 album chart?**
 
-A: Avenged Sevenfold's self-titled 2007 album debuted at #4 on the Billboard 200 — the band's highest chart position at that time. It has sold over two million copies worldwide. The album was released on October 30, 2007, on Warner Bros. Records and was produced by Mudrock at Track Recording Studio in Huntington Beach, California.
+A: Avenged Sevenfold's self-titled 2007 album debuted at #4 on the Billboard 200 — the band's highest chart position at that time. It has sold over two million copies worldwide. The album was released on October 30, 2007, on Warner Bros. Records and was self-produced by Avenged Sevenfold and mixed by Andy Wallace.
 
 **Q: What albums did The Rev record with Avenged Sevenfold?**
 
@@ -122,4 +122,4 @@ A: The Rev (Jimmy Sullivan) recorded four studio albums as Avenged Sevenfold's d
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7,7 +7,7 @@
 **Band / Album:** Slayer — *South of Heaven* (1988)
 **Genre:** Thrash Metal
 **Label:** Def Jam Recordings / Columbia
-**Studio:** Record One Studios, Sherman Oaks, California
+**Studio:** Hit City West, Los Angeles (additional work at Chung King, New York)
 **Producer:** Rick Rubin
 
 ## Overview
@@ -16,7 +16,7 @@ Released on July 5, 1988, South of Heaven was Slayer's most controversial creati
 
 Where Reign in Blood demanded stamina and precision at extreme tempos, South of Heaven demanded something harder for many thrash drummers to deliver — restraint and feel. "Mandatory Suicide" and the title track "South of Heaven" open the album at mid-paced tempos that would be unremarkable in any other context, but from Slayer, felt audacious. Lombardo's playing on these tracks demonstrated that the drummer behind "Angel of Death" could swing when the song called for it.
 
-Rick Rubin returned to produce, again working at Record One Studios in Sherman Oaks, California. The drum sound on South of Heaven is dry and direct — the same Rubin aesthetic from Reign in Blood, but applied to slower tempos that gave individual strokes more space and weight. Where Reign in Blood's speed made everything blur together in the best possible way, South of Heaven's pacing made every snare crack deliberate.
+Rick Rubin returned to produce. According to [Loudwire's South of Heaven anniversary feature](https://loudwire.com/slayer-south-of-heaven-album-anniversary/), the band began recording in December 1987 at Hit City West in Los Angeles, with additional work done at Chung King in New York and the mix completed at New Fresh Studio in New York. The drum sound on South of Heaven is dry and direct — the same Rubin aesthetic from Reign in Blood, but applied to slower tempos that gave individual strokes more space and weight. Where Reign in Blood's speed made everything blur together in the best possible way, South of Heaven's pacing made every snare crack deliberate.
 
 This article examines Dave Lombardo's complete gear setup for South of Heaven — the same Tama Artstar II and Paiste RUDE combination from Reign in Blood, deployed in a completely different musical context — and the recording approach that made the album sound like Slayer even at half the speed.
 
@@ -31,7 +31,7 @@ This article examines Dave Lombardo's complete gear setup for South of Heaven �
 
 ### Lombardo's Groove Machine: Tama Artstar II
 
-Dave Lombardo continued with the Tama Artstar II for South of Heaven — the same professional birch kit he had used on Reign in Blood in 1986. With Rick Rubin producing again at Record One in Sherman Oaks, the setup that had created the most intense thrash album ever recorded was now applied to Slayer's most tempo-varied record.
+Dave Lombardo continued with the Tama Artstar II for South of Heaven — the same professional birch kit he had used on Reign in Blood in 1986. With Rick Rubin producing again at Hit City West in Los Angeles ([Loudwire](https://loudwire.com/slayer-south-of-heaven-album-anniversary/)), the setup that had created the most intense thrash album ever recorded was now applied to Slayer's most tempo-varied record.
 
 The Artstar II's birch shells retained the punchy, focused attack that defined the Reign in Blood sound, but at the slower tempos of South of Heaven, the individual qualities of the drums became more audible. The double bass configuration — two separate 22x16-inch drums rather than a double pedal — still drove the rhythmic foundation, but now with more space between patterns to breathe.
 
@@ -125,4 +125,4 @@ A: South of Heaven (1988) sits between Reign in Blood (1986) and Seasons in the 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

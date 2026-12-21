@@ -2403,7 +2403,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo traded blast beats for groove on Slayer's controversial 1988 record. Complete gear breakdown of the Tama Artstar II kit and Paiste RUDE cymbals behind 'Mandatory Suicide' and 'Spill the Blood.'",
     "ogImage": "/images/albums/south-of-heaven-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Def Jam Recordings / Columbia",
     "producer": "Rick Rubin"

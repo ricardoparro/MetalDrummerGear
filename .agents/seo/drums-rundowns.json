@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-21/daily",
+  "window": "2026-12-21/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -375,6 +375,48 @@
     },
     {
       "id": "owgFKcWXp4s",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "Gz-suX8VSqM",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "GwcoOzB06Wc",
+      "slug": "charlie-benante",
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "eiaVRBbRweM",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "yw7-cSwtXtw",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "teMaTRUJWAo",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "VCVgkkriatk",
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",

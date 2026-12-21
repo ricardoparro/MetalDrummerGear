@@ -1350,11 +1350,11 @@ export const articles = {
     "year": 1990,
     "genre": "Thrash Metal",
     "label": "Def American / Columbia",
-    "studio": "Eldorado Recording Studios, Hollywood, California",
+    "studio": "Hit City West, Hollywood Sound and Record Plant, Los Angeles",
     "producer": "Rick Rubin",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Dave Lombardo's Drum Setup on Slayer's Seasons in the Abyss (1990)",
     "description": "Dave Lombardo's full range on one album: blast-speed 'War Ensemble,' groove-metal 'Dead Skin Mask,' and the iconic mid-tempo title track. Complete gear breakdown of the Pearl Masters Custom kit and Zildjian A/K cymbals on Slayer's commercial peak.",
@@ -1371,11 +1371,11 @@ export const articles = {
     "ogImage": "/images/albums/seasons-in-the-abyss-drums.webp",
     "intro": {
       "title": "The Album That Showed Everything Lombardo Could Do",
-      "content": "Released on October 9, 1990, Seasons in the Abyss was Slayer's most commercially successful album to that point — reaching #40 on the Billboard 200 and topping the Heatseekers chart. But the chart performance almost undersells what the album achieved artistically: on a single record, Dave Lombardo delivered the complete range of his drumming, from the relentless speed assault of \"War Ensemble\" to the half-time groove of \"Dead Skin Mask\" to the iconic mid-tempo swagger of the title track.\n\nNo other Slayer album documents Lombardo's versatility so completely. Reign in Blood (1986) showed what he could do at maximum speed. South of Heaven (1988) showed he could groove. Seasons in the Abyss showed he could do both on the same album, switching between registers without losing identity or intensity.\n\nRick Rubin produced for the third consecutive Slayer record, this time at Eldorado Recording Studios in Hollywood. But Lombardo came to these sessions with a new kit: the switch from Tama to Pearl — Pearl Masters Custom shells, Zildjian A and K series cymbals — marked a significant gear transition at the peak of the Lombardo era. The Pearl's maple character brought a warmer, more open sound than the Tama Artstar II's punchy birch, while the Zildjian cymbals provided a drier, more controlled response than the Paiste RUDE series that had defined Reign in Blood and South of Heaven.\n\nThe result is a drum sound that sits between Slayer's two earlier Rick Rubin records: heavier and more sonically varied than Reign in Blood's deliberately monolithic approach, but with more attack and aggression than South of Heaven's groove-forward mix. \"War Ensemble\" opens the album at close to Reign in Blood tempos. The title track closes it with one of the most studied mid-tempo drum performances in metal history.",
+      "content": "Released on October 9, 1990, Seasons in the Abyss was Slayer's most commercially successful album to that point — reaching #40 on the Billboard 200 and topping the Heatseekers chart. But the chart performance almost undersells what the album achieved artistically: on a single record, Dave Lombardo delivered the complete range of his drumming, from the relentless speed assault of \"War Ensemble\" to the half-time groove of \"Dead Skin Mask\" to the iconic mid-tempo swagger of the title track.\n\nNo other Slayer album documents Lombardo's versatility so completely. Reign in Blood (1986) showed what he could do at maximum speed. South of Heaven (1988) showed he could groove. Seasons in the Abyss showed he could do both on the same album, switching between registers without losing identity or intensity.\n\nRick Rubin produced for the third consecutive Slayer record. According to [Loudwire's album retrospective](https://loudwire.com/slayer-seasons-in-the-abyss-album-anniversary/), the band entered Hit City West in Los Angeles with Rubin in March 1990 and, over the following four months, also worked at Hollywood Sound and Record Plant. Lombardo came to these sessions with a new kit: the switch from Tama to Pearl — Pearl Masters Custom shells, Zildjian A and K series cymbals — marked a significant gear transition at the peak of the Lombardo era. The Pearl's maple character brought a warmer, more open sound than the Tama Artstar II's punchy birch, while the Zildjian cymbals provided a drier, more controlled response than the Paiste RUDE series that had defined Reign in Blood and South of Heaven.\n\nThe result is a drum sound that sits between Slayer's two earlier Rick Rubin records: heavier and more sonically varied than Reign in Blood's deliberately monolithic approach, but with more attack and aggression than South of Heaven's groove-forward mix. \"War Ensemble\" opens the album at close to Reign in Blood tempos. The title track closes it with one of the most studied mid-tempo drum performances in metal history.",
       "keyPoints": [
         "Reached #40 US Billboard 200 and #1 on the Heatseekers chart — peak Lombardo-era commercial performance",
         "Gear transition: Pearl Masters Custom replaces Tama Artstar II; Zildjian A/K replaces Paiste RUDE/2002",
-        "Third consecutive Rick Rubin production; recorded at Eldorado Recording Studios, Hollywood",
+        "Third consecutive Rick Rubin production; recorded at Hit City West, Hollywood Sound and Record Plant, Los Angeles",
         "\"War Ensemble\" (speed) + \"Dead Skin Mask\" (groove) + \"Seasons in the Abyss\" (mid-tempo) = complete Lombardo range on one record",
         "Final full Lombardo studio album before his first departure from Slayer in 1992"
       ]
@@ -1665,7 +1665,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-25",
-          "dateModified": "2026-06-25"
+          "dateModified": "2026-12-21"
         },
         {
           "@type": "BreadcrumbList",

@@ -1,13 +1,12 @@
 # Shannon Larkin's Drum Setup on Godsmack's The Oracle (2010)
 
-> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's The Oracle (2010) — the band's third consecutive #1 Billboard 200 debut. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the home-studio recording approach behind 'Cryin' Like a Bitch' and 'Love-Hate-Sex-Pain.'
+> Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's The Oracle (2010) — the band's third consecutive #1 Billboard 200 debut. ddrum Dios Series drums, Sabian AAX cymbals, and the DW 9000 double pedal behind 'Cryin' Like a Bitch' and 'Love-Hate-Sex-Pain.'
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Shannon Larkin](/llms/drummers/shannon-larkin.md)
 **Band / Album:** Godsmack — *The Oracle* (2010)
 **Genre:** Hard Rock / Alternative Metal
 **Label:** Universal Republic Records
-**Studio:** Sully Erna's home studio, Massachusetts
 **Producer:** Dave Fortman, Sully Erna
 
 ## Overview
@@ -16,7 +15,7 @@ Released on May 4, 2010, on Universal Republic Records, *The Oracle* is Godsmack
 
 For Shannon Larkin, *The Oracle* sessions represented his third studio album with Godsmack since joining in 2002. His ddrum Dios Series kit and Sabian AAX cymbal voice — established since *Faceless* and carried unchanged through *IV* — remained his platform, with double 22" bass drums and the four-tom spread that has been his consistent Godsmack configuration. His ddrum Dios maple snare remained his consistent choice, and his Sabian AAX cymbal selection remained the same bright, machine-hammered configuration that anchored his sound from the start.
 
-The most significant production context for *The Oracle* was that it was recorded at Sully Erna's home studio in Massachusetts, with Dave Fortman (Evanescence, Slipknot, Mudvayne) co-producing alongside Erna. That home-studio environment gave the band the time and isolation to track drums with the kind of focused attention that arena-tier studios with hourly meters don't always allow. Larkin had room to dial in head selections, microphone placement, and tuning across the full kit — an approach that suited the album's deliberate, song-first arrangements.
+*The Oracle* was produced by Sully Erna and Dave Fortman (Evanescence, Slipknot, Mudvayne).
 
 By 2010, Larkin's stick choice remained the Vic Firth American Classic 5B, the same hickory 5B he had played since joining Godsmack. Combined with his unchanged DW 9000 double bass pedal, the gear picture on *The Oracle* is one of a drummer who has settled into a refined, mature setup and is using it to serve the music rather than to chase new equipment.
 
@@ -39,15 +38,13 @@ The double 22" bass drum configuration remained constant — a fixture across La
 
 The four-tom spread (10", 12", 14", 16") is identical to the *Faceless* and *IV* configurations. This is a deliberate Larkin choice: enough range for expressive fills without the complexity overhead of an expanded kit. Godsmack's music — groove-first, power-forward — demands a drummer who lives in the pocket, and Larkin's consistent tom configuration across albums reflects a setup philosophy that prioritizes the music over the rig.
 
-The home-studio recording context at Sully Erna's Massachusetts facility allowed the ddrum Dios Series kit to be tracked with extended time and attention. Each drum could be tuned, head-tested, and miked with the kind of patience that production deadlines at clock-billed studios sometimes preclude. The result on *The Oracle* is a kit sound that is settled, mature, and serves the songs without imposing itself on them.
-
 ### ddrum Dios Maple: Cutting Crack for The Oracle
 
 Shannon Larkin's snare voice on *The Oracle* is the same ddrum Dios 14"x6.5" maple snare that had anchored his sound since *Faceless* — a warm, cutting instrument with sufficient depth for Larkin's power-driven backbeats.
 
 The maple shell produces a warm fundamental with sharp transient attack, complex overtones, and a body sound that gives each stroke musical character. On tracks like "Love-Hate-Sex-Pain," where the snare needs to anchor a dynamically arranged mid-tempo rock track, the maple shell's three-dimensional character is the right tool. On the more aggressive material on *The Oracle* — including "Cryin' Like a Bitch" — the same snare's cutting attack drives through dense guitar production with the kind of front-of-mix authority that hard rock arena drumming demands.
 
-Larkin tuned the snare at medium-high tension across *The Oracle* sessions, maintaining the cutting attack his hard rock playing requires while preserving the maple shell's tonal character. The home-studio environment allowed extended time to dial in head selection and mic placement — a degree of attention that distinguishes settled professional setups from rushed studio dates.
+Larkin tuned the snare at medium-high tension across *The Oracle* sessions, maintaining the cutting attack his hard rock playing requires while preserving the maple shell's tonal character.
 
 ### Sabian AAX: The Settled Cymbal Voice
 
@@ -63,7 +60,7 @@ The Sabian setup on *The Oracle* demonstrates Larkin's approach to cymbal select
 
 ## The Settled Era: The Oracle and the Third #1
 
-*The Oracle* (2010) is Shannon Larkin's settled-era studio performance with Godsmack — an album recorded at Sully Erna's Massachusetts home studio with the kind of time and attention that commercial sessions don't always allow. The ddrum Dios Series kit and maple snare, Sabian AAX cymbals, DW 9000 double pedal, and Vic Firth American Classic 5B sticks collectively represent a drummer who has refined his rig across two prior Godsmack studio albums and arrived at *The Oracle* with very specific ideas about the sounds he wanted to make.
+*The Oracle* (2010) is Shannon Larkin's settled-era studio performance with Godsmack. The ddrum Dios Series kit and maple snare, Sabian AAX cymbals, DW 9000 double pedal, and Vic Firth American Classic 5B sticks collectively represent a drummer who has refined his rig across two prior Godsmack studio albums and arrived at *The Oracle* with very specific ideas about the sounds he wanted to make.
 
 **For Drummers Studying The Oracle:**
 Start with "Cryin' Like a Bitch" — Larkin's most direct, unambiguous groove on the album, built entirely on the ddrum Dios Series' attack-forward character and the maple snare's cutting voice for radio-driving authority. Then work through "Love-Hate-Sex-Pain" for the maple snare's complex backbeat and the AAX Stage Ride's verse-driving voice. The title track demonstrates the architectural ambition Larkin can deliver when the arrangement demands it — extended dynamic arcs across a single track without losing pocket.
@@ -78,7 +75,7 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 ## Key Facts
 
 - The Oracle debuted at #1 on the Billboard 200 (May 2010) — Godsmack's third consecutive #1 studio album
-- Recorded at Sully Erna's home studio in Massachusetts; produced by Dave Fortman and Sully Erna
+- Produced by Dave Fortman and Sully Erna
 - Singles 'Cryin' Like a Bitch' and 'Love-Hate-Sex-Pain' anchored the album commercially
 - ddrum Dios Series — Shannon Larkin's kit since Faceless, unchanged by 2010
 - DW 9000 Series double bass pedal — unchanged since Faceless (2003), Larkin's consistent foot hardware
@@ -87,7 +84,6 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 - Custom-finish shells: warm fundamental with punchy, attack-forward character
 - Double 22" bass drums — consistent Larkin configuration across the Godsmack catalog
 - Four-tom spread (10", 12", 14", 16") — identical to Faceless and IV setups
-- Recorded at Sully Erna's home studio, allowing extended kit-tuning and head-testing time
 - Estimated kit value: $1,500–3,000 (ddrum Dios Series shell pack, 2010 era)
 - Estimated snare value: $300–500 (ddrum Dios maple snare, 2010 era)
 
@@ -97,9 +93,9 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 
 A: On Godsmack's *The Oracle* (2010), Shannon Larkin used a ddrum Dios Series kit — the same road-grade professional shell pack he has used for his entire Godsmack tenure. The configuration ran double 22" bass drums, 10" and 12" rack toms, and 14" and 16" floor toms — the same spread he used on *IV* (2006) and *Faceless* (2003). His snare was a ddrum Dios 14"x6.5" maple shell, also unchanged from prior albums. For his complete gear history across Godsmack albums, see the [Shannon Larkin drummer profile](/drummer/shannon-larkin).
 
-**Q: Where was The Oracle recorded?**
+**Q: Who produced The Oracle?**
 
-A: *The Oracle* was recorded at Sully Erna's home studio in Massachusetts. Dave Fortman (Evanescence, Slipknot, Mudvayne) co-produced the album alongside Erna. The home-studio environment gave the band extended time for drum tuning, head selection, and microphone-placement experimentation that arena-tier commercial facilities, with their billable hours, often preclude. The result is a drum sound on *The Oracle* that is considered and settled — Shannon Larkin's ddrum Dios Series kit tracked with the kind of patience that lets each track's arrangement get the kit voice it needs.
+A: *The Oracle* was produced by Sully Erna and Dave Fortman (Evanescence, Slipknot, Mudvayne).
 
 **Q: How did The Oracle chart on the Billboard 200?**
 
@@ -133,4 +129,4 @@ A: Shannon Larkin is a long-time Sabian artist. On *The Oracle* (2010), he used 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

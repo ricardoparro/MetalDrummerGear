@@ -7,8 +7,7 @@
 **Band / Album:** Slayer — *Hell Awaits* (1985)
 **Genre:** Thrash Metal
 **Label:** Metal Blade Records
-**Studio:** Music Grinder Studios, Hollywood, California
-**Producer:** Brian Slagel
+**Producer:** Slayer and Brian Slagel
 
 ## Overview
 
@@ -16,7 +15,7 @@ Released in March 1985 on Metal Blade Records, Hell Awaits is the album that clo
 
 The title track alone justifies the album's place in metal history. Eight and a half minutes of doom-tinged intro dissolving into accelerating thrash, the song demanded Lombardo navigate tempo shifts that no thrash drummer had attempted at this scale. The opening backward-masked Satan chant gives way to a slow, ominous groove — then the guitars accelerate, and Lombardo follows, building toward blast beat velocity with a control that was simply not present on Show No Mercy two years earlier.
 
-The album was produced by Brian Slagel at Music Grinder Studios in Hollywood, California — a step up from the Track Recording Studio budget sessions of Show No Mercy but still operating far below the professional infrastructure Rick Rubin would bring to Reign in Blood. The production is denser than Show No Mercy, with more separation between the drum elements, though still rough-hewn by later standards.
+The album was produced by Slayer and Brian Slagel, with Bill Metoyer engineering — a step up from the Track Recording Studio budget sessions of Show No Mercy but still operating far below the professional infrastructure Rick Rubin would bring to Reign in Blood. The production is denser than Show No Mercy, with more separation between the drum elements, though still rough-hewn by later standards.
 
 For gear, Lombardo remained pre-endorsement in 1985. The Pearl Maxwin rig he would use for Reign in Blood was still a year away. The cymbals were still Zildjian, sourced independently rather than through an endorsement deal. Hell Awaits is the last album where Lombardo performed on an independent setup before the endorsement infrastructure took hold — making it a critical transitional document in his career.
 
@@ -43,11 +42,11 @@ The kit's value lies precisely in its ordinariness. Lombardo was not yet playing
 
 ### The Evolving Crack
 
-The snare on Hell Awaits shows the progression from Show No Mercy's completely raw crack toward the precision that would define Reign in Blood. Lombardo used a Ludwig Acrolite — the same aluminum-shell snare from the debut — but Music Grinder Studios' slightly improved recording environment captured more detail in the drum's response.
+The snare on Hell Awaits shows the progression from Show No Mercy's completely raw crack toward the precision that would define Reign in Blood. Lombardo used a Ludwig Acrolite — the same aluminum-shell snare from the debut — but the album's slightly improved recording captured more detail in the drum's response.
 
 The Acrolite's aluminum construction continued to provide the bright, cutting attack Lombardo relied on. At high tension, it delivered a sharp transient that could be heard clearly even at the tempos Hell Awaits demands. On the title track's slower opening sections, the snare has an almost musical ring that disappears into pure attack when the tempo accelerates.
 
-The 14" x 5" dimensions meant a shorter, drier attack than the 6.5" deep Tama steel snare waiting on the other side of Reign in Blood. For Hell Awaits' production aesthetic — still dense and underground but with more sonic definition than Show No Mercy — the Acrolite's characteristics were a functional match. Brian Slagel's recording captured enough snare detail that the difference from a professional studio setup was becoming apparent; the album sounds like a bridge product precisely because the production quality sits between the two adjacent records.
+The 14" x 5" dimensions meant a shorter, drier attack than the 6.5" deep Tama steel snare waiting on the other side of Reign in Blood. For Hell Awaits' production aesthetic — still dense and underground but with more sonic definition than Show No Mercy — the Acrolite's characteristics were a functional match. The recording captured enough snare detail that the difference from a professional studio setup was becoming apparent; the album sounds like a bridge product precisely because the production quality sits between the two adjacent records.
 
 One notable aspect of Lombardo's snare work on Hell Awaits is the increased frequency of ghost notes and cross-stick accents compared to Show No Mercy. His two years of constant touring had refined his vocabulary considerably, and the Acrolite's responsive aluminum head translated those subtler touches more clearly than the budget recording environment of the debut.
 
@@ -55,7 +54,7 @@ One notable aspect of Lombardo's snare work on Hell Awaits is the increased freq
 
 Hell Awaits was recorded before Dave Lombardo secured any cymbal endorsement. His cymbal setup used Zildjian A Series — the same American bronze standard from Show No Mercy, chosen independently rather than provided by a corporate arrangement. Hell Awaits would be the last Slayer album featuring this Zildjian configuration; his cymbal setup would change again by Reign in Blood.
 
-The Zildjian A Series, made from B20 bronze with traditional hand-hammering, produces a warmer, more complex sonic character than the cymbal setup that would follow. On Hell Awaits' production, those Zildjian overtones are more audible than on Show No Mercy — the slightly improved recording environment at Music Grinder Studios captured more of the cymbal's natural character. The result is a crash sound with a distinct warmth that disappears from the Slayer sonic palette in later eras.
+The Zildjian A Series, made from B20 bronze with traditional hand-hammering, produces a warmer, more complex sonic character than the cymbal setup that would follow. On Hell Awaits' production, those Zildjian overtones are more audible than on Show No Mercy — the slightly improved recording captured more of the cymbal's natural character. The result is a crash sound with a distinct warmth that disappears from the Slayer sonic palette in later eras.
 
 The 14" New Beat hi-hats provided the rhythmic engine for Hell Awaits' rapid-fire hi-hat patterns. On "Kill Again" and "Crypts of Eternity," Lombardo drives eighth-note hi-hat patterns at close to 240 BPM — a physical demand that the New Beats' balanced weight and consistent response handled well. Their crisp chick on the downstroke gave the fastest passages rhythmic legibility even when tempo approached human physical limits.
 
@@ -65,7 +64,7 @@ The China cymbal remained the defining accent voice. The 18" China Boy High abov
 
 Hell Awaits is the album where Dave Lombardo became the drummer who could make Reign in Blood. Not the fully-realized Lombardo of that 1986 apex — with his Pearl Maxwin kit and Rick Rubin capturing every stroke with clinical precision — but the drummer who had closed the gap between teenage invention and professional mastery.
 
-The Ludwig kit and Zildjian cymbals would be replaced. The Music Grinder Studios production would give way to the professional infrastructure of Hit City West and Rick Rubin. But the physical capability, the double bass endurance, the ability to navigate tempo shifts without a click track, the proto-blast-beat vocabulary on "Crypts of Eternity" — all of that was built on Hell Awaits, tested on a hundred tour dates, and ready for deployment when the superior recording environment finally arrived.
+The Ludwig kit and Zildjian cymbals would be replaced. The Hell Awaits production would give way to the professional infrastructure of Hit City West and Rick Rubin. But the physical capability, the double bass endurance, the ability to navigate tempo shifts without a click track, the proto-blast-beat vocabulary on "Crypts of Eternity" — all of that was built on Hell Awaits, tested on a hundred tour dates, and ready for deployment when the superior recording environment finally arrived.
 
 For drummers studying the Lombardo arc, Hell Awaits is the essential middle chapter. Show No Mercy tells you where he started. Reign in Blood shows you where he arrived. Hell Awaits shows you how he got there — the specific set of improvements that two years of relentless gigging produced, captured at their maximum development before everything changed.
 
@@ -74,7 +73,7 @@ The Show No Mercy → Hell Awaits → Reign in Blood sequence is one of the most
 ## Key Facts
 
 - Released March 1985 — the bridge between Show No Mercy (1983) and Reign in Blood (1986)
-- Produced by Brian Slagel at Music Grinder Studios, Hollywood — a production step up from Show No Mercy
+- Produced by Slayer and Brian Slagel — a production step up from Show No Mercy
 - Ludwig drums and Zildjian cymbals — Lombardo's last pre-endorsement album setup
 - Title track runs 8.5 minutes — the most ambitious Slayer composition to that point
 - Proto-death metal drumming: blast beat DNA developed before Reign in Blood formalized it
@@ -95,9 +94,9 @@ A: Dave Lombardo recorded Hell Awaits in 1985 on a Ludwig kit in a double bass c
 
 A: Dave Lombardo used Zildjian A Series cymbals on Hell Awaits — the same Zildjian configuration as Show No Mercy, and the last Slayer album before his cymbal setup changed for Reign in Blood. His setup included Zildjian A 14-inch New Beat Hi-Hats, a 16-inch Medium Thin Crash, an 18-inch Medium Crash, a 20-inch Medium Ride, and an 18-inch China Boy High. The China cymbal's trashy character was already a central element of his vocabulary and remained so across the entire Slayer catalog.
 
-**Q: Where was Hell Awaits recorded?**
+**Q: Who produced Hell Awaits?**
 
-A: Hell Awaits was recorded at Music Grinder Studios in Hollywood, California, produced by Brian Slagel. This was a step up from the Track Recording Studio budget sessions of Show No Mercy, offering better drum separation and more controlled capture of Lombardo's performance. However, it remained considerably less refined than the Hit City West sessions with Rick Rubin that produced Reign in Blood the following year.
+A: Hell Awaits was produced by Slayer and Brian Slagel. The result was a step up from the Track Recording Studio budget sessions of Show No Mercy, with better drum separation. However, it remained considerably less refined than the Hit City West sessions with Rick Rubin that produced Reign in Blood the following year.
 
 **Q: How does Hell Awaits fit in Dave Lombardo's development as a drummer?**
 

@@ -7,8 +7,8 @@
 **Band / Album:** Godsmack — *When Legends Rise* (2018)
 **Genre:** Hard Rock
 **Label:** BMG
-**Studio:** Henson Recording Studios, Los Angeles, California
-**Producer:** Erik Ron, Marilyn Manson (co-prod. "Bulletproof")
+**Studio:** GSHQ, the band's own studio
+**Producer:** Erik Ron and Sully Erna
 
 ## Overview
 
@@ -92,4 +92,4 @@ For the complete Shannon Larkin gear arc: begin at [Faceless (2003)](/articles/f
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

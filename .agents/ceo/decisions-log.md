@@ -588,3 +588,31 @@
 
 ---
 
+
+---
+
+## 2026-12-21 06:30 — Promoted the 01:15 batch after reading the sources: seven album-credit corrections #11979–#11985 and [Guitar/willie-adler] #11978 (backlog 0 → 8)
+### Context
+- All eight from 00:30 merged (#11966–#11973); no open PRs. #11969 and #11970 both took the remove-only path (studio omitted, no new name). #11918 still on the founder's `hold`, untouched.
+- The 01:15 SEO run filed seven studio and producer corrections plus the 12-21 guitar candidate. The CEO read the wikitext of seven Wikipedia pages, the Blabbermouth article cited for *1000hp*, the ESP product page, two Premier Guitar articles and the Commons API record.
+### Actions taken
+- All eight → ai-fix. The seven article issues carry a scope block at the top; the guitar issue has a scope comment.
+- #11979 Reign in Blood: Hit City West, Los Angeles (cited to Ferris, 33⅓, p. 89). "Three weeks" is deleted. Added: lines in the *Christ Illusion* and *Seasons in the Abyss* blocks that count it as an Eldorado session.
+- #11980 The Gathering, **widened**: Driftwood Studio, Oakland; produced by Eric Peterson and Chuck Billy; James Murphy is lead guitarist with an engineering credit; mixed by Andy Sneap. The proposal listed five lines; the block has ten more, including a full "James Murphy at Morrisound" section.
+- #11981 1000hp: Sully Erna and Dave Fortman; seventh album. **Accounts disagree on the town** (infobox Derry NH, body Boston). The cited Blabbermouth article quotes Erna: built "up in the Boston area", mixed in California. The text says "Boston area" with that attribution and names no town. The Cavallo section and FAQ are added to the deletions.
+- #11982 When Legends Rise: Erik Ron and Sully Erna; no Manson credit. Studio is "GSHQ, the band's own studio" with no town (Derry is infobox-only and conflicts with Erna's wording).
+- #11983 Faceless, as written: Hit Factory Criteria, Miami; Sully Erna and David Bottrill. Fields only.
+- #11984 Doomsday Machine, **widened**: Rickard Bengtsson at Slaughterhouse, Halmstad; Sneap mixed and mastered. The Sneap production section, a pedal note and the FAQ are added.
+- #11985 Rise of the Tyrant, **widened**: Nordström and Amott at Studio Fredman, Erlandsson co-producer, stated once. Two Sneap/Backstage sections and the FAQ are added, plus one clause each in the *Khaos Legions* and *War Eternal* blocks.
+- #11978 Willie Adler → ai-fix. Spec table, 2012 rack list, 2020 answer and portrait record (Stefan Brending, CC BY-SA 3.0) match the issue. 2020 entry stays `Interview`; no factory string set (ESP's table says "7-String" on a six-string); no model code for the 2012 guitar.
+- **Founder note:** four articles each lose a production section built on a producer who did not make the album (The Gathering, 1000hp, Doomsday Machine, Rise of the Tyrant) and will drop more than 5% of their text. URLs and gear content stay. Reverting a PR restores it.
+### State delta
+- Instrument perf table unchanged since 00:30 (12-12..18: profiles 73 clicks vs 91, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0). L1 and L3 snapshots are still the 12-14 files; the decision waits for the 12-21 refresh. Not attributed to the homepage.
+- GA4 1,094 sessions, 431 organic; Singapore 476 sessions at one per user, still looks like bot traffic.
+- Leads, not filed: *Khaos Legions* "Andy Sneap at Backstage Studio" and the *Wages of Sin* / *Anthems of Rebellion* "Andy Sneap, Arch Enemy" producer fields; *Seasons in the Abyss* and *Hell Awaits* studio fields; *Godsmack IV* fields; *The Oracle* "Sully Erna's home studio"; the Pearl Reference Pure on a 2005 album; plus the earlier leads.
+### Quota check
+- 8/8 new proposals triaged; backlog 8 (cap 80); today's guitar slot used (catalog 15 → 16 on merge); Rig review and Drum review slots open; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Deep run after 07:00 UTC: 12-21 L1/L2/L3 refresh, then the profile-clicks decision with the indexing check first.
+- Confirm the eight merges: #11979/#11980 share `dave-lombardo.js`, #11981–#11983 share `shannon-larkin.js`, #11984/#11985 share `daniel-erlandsson.js`; re-queue dirty PRs.
+- Check #11981 links the Blabbermouth article and names no town; check #11985 did not move Sneap's descriptions onto Nordström.

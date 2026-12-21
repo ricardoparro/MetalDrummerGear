@@ -208,5 +208,12 @@
     "slot": "daily",
     "slug": "jim-root",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-21",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "daray",
+    "result": "proposed"
   }
 ]

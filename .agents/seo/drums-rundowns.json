@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-21/early",
+  "window": "2026-12-21/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -312,6 +312,69 @@
     },
     {
       "id": "XfS0GxKQ20s",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "Nf8m72yiBPg",
+      "slug": "art-cruz",
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "ls-X_HUauOc",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "Om_iIFINgfg",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "SrChjsNFT0E",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "5tmyGX3aalw",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "gJR5772HHGs",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "XGR1KBgSbLM",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "_vcQVjyzdnA",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-21",
+      "status": "pending"
+    },
+    {
+      "id": "owgFKcWXp4s",
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",

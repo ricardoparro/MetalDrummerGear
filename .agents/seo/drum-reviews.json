@@ -69,5 +69,10 @@
     "date": "2026-12-20",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11953"
+  },
+  "daray": {
+    "date": "2026-12-21",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12010"
   }
 }

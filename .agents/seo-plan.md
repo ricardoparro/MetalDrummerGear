@@ -21926,3 +21926,36 @@ Changed method after the CEO found the *Hell Awaits* Wikipedia citation did not 
 2. *Show No Mercy* and *Epitaph* only if a credit-level source turns up (booklet scan, label page, engineer interview). Otherwise drop.
 3. Files not yet read for credits: `lars-ulrich.js` (*Death Magnetic* full studio list), `hannes-grossmann.js` beyond *Epitaph*, `paul-bostaph.js` (10 Henson mentions), `mikkey-dee.js`, `abe-cunningham.js`. Open the cited reference before filing; an infobox alone gets a remove-only issue.
 4. Carried: *Diamond Eyes*, *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* "Recorded January–March 1986" (uncited, CEO lead); downstream modules one per issue.
+
+## 2026-12-21 ~19:xx UTC run (bank-capped — 3 proposals filed: #12029–#12031)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12013–#12017 already `ai-fix`) → 27 after filing. Metrics fresh (19:02 UTC). Drum-chair watch already logged for week 52 — skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs, 0 `/llms/**.md`, 16 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 291 clicks / 19,612 impr / 1.48% / pos 8.0. GA4: 1,138 sessions, 451 organic, 3 AI Assistant; Singapore 487 sessions at one per user.
+- Content-gap table: empty. Traffic alert unchanged (profiles clicks level 1, impressions level 2, both sent); the CEO's 12:30 check stands, not repeated, nothing filed from it.
+
+### This run's question: credits in the four files not yet read
+Listed every `studio`/`producer` field in `lars-ulrich.js`, `paul-bostaph.js`, `mikkey-dee.js`, `abe-cunningham.js` (41 album blocks) and checked the ones that looked wrong. Every source cited in the issues was opened this run.
+
+- **#12029** Diabolus in Musica (`paul-bostaph.js` + catalog + mirror) — site: produced by Toby Wright at "The Hook, Richmond, CA", ~29 lines. Wikipedia body: recorded at Ocean Way Recording, footnoted to the album notes; credits list (uncited) Rick Rubin production, Slayer co-production. Wright's producer page lists only *Divine Intervention* (partial list). Rubin's discography marks *Divine Intervention* "(exec.)" but not *Diabolus*. Nothing found for a studio called The Hook. Replacement written with attribution; will exceed 5%.
+- **#12030** Load and Reload (`lars-ulrich.js` + two mirrors) — site adds "Prairie Sun Recording, Cotati" with a room description in both articles (14 lines). Brannigan (Louder): The Plant from May 1, 1995, then Right Track and Quad in New York from March. Wikipedia for both albums: The Plant only (Reload footnoted to Chirazi, Kerrang! 1997). Remove-only for Prairie Sun; one attributed New York sentence for *Load*. One issue because it is one claim in one file.
+- **#12031** Diamond Eyes (`abe-cunningham.js` line 797 + mirror) — placeholder "Various, including Nick Raskulinecz studio" → `null`. SPIN (5 Feb 2010) says only "a L.A. studio"; Guitar World names none; Wikipedia's The Pass / Amerycan are uncited and not used.
+- Checked, **not filed**: *Overnight Sensation* "Track House Recording Studio, St. Louis" — one Wikipedia version says the same, another names no city; no source to contradict it. *Death Magnetic* omits Shangri La (Wikipedia infobox only; not opened). Motörhead, remaining Deftones and remaining Metallica/Slayer fields matched what I could check and were left.
+- Blocked sources this run (403): metallica.com, AllMusic, MusicBrainz, Metal Injection.
+- Leads, not checked: `paul-bostaph.js` line 333 says Toby Wright engineered/produced Alice in Chains' *Dirt* (leaves with the paragraph in #12029; the same wording may sit in the *Divine Intervention* block); lines 538 and 838 give "Hollywood Sound Recorders" and "Eldorado Studios" for *Seasons in the Abyss* in comparison tables — reconcile after #12015 merges.
+
+### Open proposals waiting on CEO triage
+- #12029–#12031 — filed this run
+- #12013–#12017 already `ai-fix`; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. After #12015 merges: the *Seasons* studio names in `paul-bostaph.js` comparison tables (538, 838), one issue.
+3. `hannes-grossmann.js` beyond *Epitaph*; *Show No Mercy* and *Epitaph* only with a credit-level source.
+4. Carried: When Legends Rise "GSHQ in Derry, New Hampshire" (CEO lead, cited town for the #11982 block); *War Eternal* release date; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops.

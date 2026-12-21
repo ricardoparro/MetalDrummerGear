@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-12-21T08:01:41.630Z",
+  "windowDays": 90,
+  "totalDomains": 20,
+  "newDomainsThisRun": [
+    "fr.search.yahoo.com",
+    "gateway.zscalertwo.net"
+  ],
+  "domains": [
+    {
+      "domain": "aocr.org",
+      "sessions": 11,
+      "users": 11
+    },
+    {
+      "domain": "uk.search.yahoo.com",
+      "sessions": 9,
+      "users": 8
+    },
+    {
+      "domain": "ca.search.yahoo.com",
+      "sessions": 3,
+      "users": 3
+    },
+    {
+      "domain": "cn.bing.com",
+      "sessions": 3,
+      "users": 2
+    },
+    {
+      "domain": "facebook.com",
+      "sessions": 3,
+      "users": 3
+    },
+    {
+      "domain": "au.search.yahoo.com",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "domain": "es.search.yahoo.com",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "domain": "no.search.yahoo.com",
+      "sessions": 2,
+      "users": 1
+    },
+    {
+      "domain": "oceanhero.today",
+      "sessions": 2,
+      "users": 2
+    },
+    {
+      "domain": "br.search.yahoo.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "doubao.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "fr.search.yahoo.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "gateway.zscalertwo.net",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "msn.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "noai.duckduckgo.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "notebook.google.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "qc.search.yahoo.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "se.search.yahoo.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "search.brave.com",
+      "sessions": 1,
+      "users": 1
+    },
+    {
+      "domain": "syntx.ai",
+      "sessions": 1,
+      "users": 1
+    }
+  ],
+  "prevSnapshotFile": "2026-12-14.json"
+}

@@ -538,11 +538,11 @@ export const articles = {
     "year": 2013,
     "genre": "Nu-Metal",
     "label": "Prospect Park Records",
-    "studio": "Henson Recording Studios, Hollywood, CA",
+    "studio": null,
     "producer": "Don Gilmore",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "The Paradigm Shift Drum Setup: Ray Luzier's 2013 Korn Gear Breakdown",
     "description": "Ray Luzier's drum setup on Korn's The Paradigm Shift (2013) — the Head reunion album. Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, and DW 9000 Series double pedal. Full gear breakdown including 'Never Never' and 'Love & Meth'.",
@@ -693,13 +693,9 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Don Gilmore at Henson: Polished Nu-Metal Production",
-      "content": "*The Paradigm Shift* represented a deliberate production shift for Korn. After Ross Robinson's raw, live-room aggression on *Korn III* (2010) and the electronic-producer patchwork of *The Path of Totality* (2011), the band turned to Don Gilmore — the producer behind Linkin Park's *Hybrid Theory* and *Meteora* — for a more polished, commercially oriented production approach.\n\n**Henson Recording Studios:**\nThe sessions at Henson Recording Studios in Hollywood placed the band in one of Los Angeles's most storied professional facilities. The studio's high-quality live rooms gave Luzier's Pearl Reference Maple kit the acoustic space to breathe, and Gilmore's production philosophy — emphasizing clarity and definition over raw energy — resulted in drum sounds that are notably cleaner and more open than the Robinson-era Korn recordings.\n\n**The Head Reunion Dynamic:**\nRecording with both Head and Munky on guitar for the first time since *Issues* (2000) created a different studio dynamic for the band. The expanded guitar presence — two players contributing riffs, harmonics, and layers simultaneously — meant Luzier needed to provide a rhythmic foundation that was firm enough to anchor the denser arrangement without getting into a frequency battle with the guitar wall.\n\n**Groove in a Polished Context:**\nGilmore's production approach rewards Luzier's session-player precision more than Robinson's raw energy approach. In a cleaner production environment, the details of Luzier's playing — ghost notes, hi-hat dynamics, subtle double-kick accents — are audible rather than buried. This suits the more accessible tone of songs like 'Never Never' and 'Love & Meth' while still delivering the heavy bottom for 'Prey for Me' and 'Mass Hysteria'.",
+      "title": "Don Gilmore: Polished Nu-Metal Production",
+      "content": "*The Paradigm Shift* represented a deliberate production shift for Korn. After Ross Robinson's raw, live-room aggression on *Korn III* (2010) and the electronic-producer patchwork of *The Path of Totality* (2011), the band turned to Don Gilmore — the producer behind Linkin Park's *Hybrid Theory* and *Meteora* — for a more polished, commercially oriented production approach.\n\n**The Head Reunion Dynamic:**\nRecording with both Head and Munky on guitar for the first time since *Issues* (2000) created a different studio dynamic for the band. The expanded guitar presence — two players contributing riffs, harmonics, and layers simultaneously — meant Luzier needed to provide a rhythmic foundation that was firm enough to anchor the denser arrangement without getting into a frequency battle with the guitar wall.\n\n**Groove in a Polished Context:**\nGilmore's production approach rewards Luzier's session-player precision more than Robinson's raw energy approach. In a cleaner production environment, the details of Luzier's playing — ghost notes, hi-hat dynamics, subtle double-kick accents — are audible rather than buried. This suits the more accessible tone of songs like 'Never Never' and 'Love & Meth' while still delivering the heavy bottom for 'Prey for Me' and 'Mass Hysteria'.",
       "sections": [
-        {
-          "title": "Henson Studios Live Room",
-          "description": "Professional Hollywood facility — acoustic space for Pearl Reference Maple resonance in a polished production."
-        },
         {
           "title": "Don Gilmore's Production Clarity",
           "description": "Cleaner, more defined drum sounds compared to Robinson — detail and dynamics audible in the mix."

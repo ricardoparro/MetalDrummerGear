@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-21 07:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-21 12:10 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,016 |
-| Sessions | 1,096 |
-| Page views | 1,440 |
-| Engagement rate | 33.94% |
+| Active users | 1,032 |
+| Sessions | 1,116 |
+| Page views | 1,460 |
+| Engagement rate | 34.05% |
 | Avg session (s) | 75 |
 
 ### Top pages (by page views, last 7d)
@@ -19,7 +19,7 @@
 | --- | --- | --- |
 | / | 57 | 51 |
 | /drummers | 38 | 18 |
-| /guitar | 17 | 4 |
+| /guitar | 18 | 4 |
 | /drummer/ben-koller | 12 | 8 |
 | /drummer/hellhammer | 11 | 6 |
 | /lists/fastest-double-bass-drummers | 10 | 6 |
@@ -31,23 +31,23 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 647 | 633 |
-| Organic Search | 433 | 368 |
-| Unassigned | 56 | 54 |
+| Direct | 658 | 643 |
+| Organic Search | 442 | 374 |
+| Unassigned | 26 | 25 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 476 | 476 |
-| United States | 251 | 227 |
-| Germany | 40 | 31 |
+| Singapore | 483 | 483 |
+| United States | 258 | 231 |
+| Germany | 41 | 32 |
 | United Kingdom | 39 | 26 |
 | France | 27 | 24 |
 | Canada | 24 | 22 |
-| Australia | 21 | 17 |
-| Brazil | 14 | 14 |
+| Australia | 22 | 18 |
+| Brazil | 15 | 15 |
 | Finland | 14 | 10 |
 | China | 12 | 12 |
 

@@ -616,3 +616,33 @@
 - Deep run after 07:00 UTC: 12-21 L1/L2/L3 refresh, then the profile-clicks decision with the indexing check first.
 - Confirm the eight merges: #11979/#11980 share `dave-lombardo.js`, #11981–#11983 share `shannon-larkin.js`, #11984/#11985 share `daniel-erlandsson.js`; re-queue dirty PRs.
 - Check #11981 links the Blabbermouth article and names no town; check #11985 did not move Sneap's descriptions onto Nordström.
+
+---
+
+## 2026-12-21 12:30 — Deep run: indexing ruled out for the profile-clicks dip; promoted eight article corrections #11994–#12001, [Rig review/gus-g] #12011 and [Drum review/daray] #12010 (backlog 0 → 10)
+### Context
+- All eight from 06:30 merged (#11978–#11985); no open PRs. #11981 links Blabbermouth and names no town; #11985 left no Sneap or Backstage text in the *Rise of the Tyrant* block. #11918 still on the founder's `hold`, untouched.
+- L1, L2 and L3 all refreshed this morning. The 07:07 SEO run filed eight credit corrections; the two editors filed one review each.
+### Actions taken
+- **Profile clicks (73 vs 91):** sentinel indexing rose to 90.0% (88.8%), sample 82.5% (80.6%), and no drummer or guitar profile is in a non-indexed class. Indexing is not the cause. The L1 losses are mostly fewer impressions on bare names at the same position. No action on the homepage; nothing filed. Detail in `learned-patterns.md`.
+- **L1:** four "<name> drum kit" queries lost position on small samples with no recent merge on the page (Joey Jordison 10.2 → 22.3 is the largest). One week each; file a regression only if 12-28 repeats it.
+- **L2:** 25/100 (24 last week), curated 21/49. At the floor, so no pattern issue is owed.
+- All eight article issues → ai-fix with a scope block. The CEO read the eight wikitexts and three of the references behind them.
+- #11994 Hell Awaits, **remove-only for the studio**: Wikipedia cites Eldorado to a Kerry King letter. The letter gives a start date ("this Saturday (Sept. 15)") and no studio. Music Grinder is removed; Eldorado is written only with a linked booklet credit. Producer "Slayer and Brian Slagel".
+- #11996 World Painted Blood, **confirmed**: Guitar World (Nov 2009) places the March 2009 sessions that finished the album at "L.A.'s Pass Studios". Linked; no claim that every track was cut there.
+- #11998 Wages of Sin: Louder's album story confirms Studio Fredman, Nordström's production credit and Sneap's mix. Mastering needs a second source.
+- #11997 Khaos Legions: Bengtsson and Sweet Spot confirmed; Sneap's mix is one uncited sentence and stays only with a source. #11999 Deceivers: Jacob Hansen; co-production only with a second source. #12000 The Oracle: remove-only unless AllMusic's credits name Serenity West. #11995 Christ Illusion and #12001 Godsmack IV as written (both cited).
+- #12011 Gus G → ai-fix. Guitar World (4 Sep 2025) has him saying the Series One 200 is the amp on *Scream* and the tour, and that he used his ESP signatures. Entry is 2010 Studio, marked as a 2025 retrospective; no ESP model, cabinets, pickups or pedals.
+- #12010 Daray → ai-fix. Beatit.tv (27 Aug 2018) has every quoted passage. Limits set: the source does not say which band's kit was filmed; triggers are not tied to Dimmu Borgir; the sticks are printed "Vader 5B" and the brand stays unconfirmed. His "with Meinl since 2007, officially since 2008" contradicts the Paiste-since-2008 endorsement, so that entry and the 2008–2017 cymbal brand are corrected, with no models copied back.
+- **Founder note:** Daray's profile will change cymbal, head, pedal and stick brands at once, because the old ones had no source and he names different gear on camera. *Hell Awaits*, *Khaos Legions* and *Deceivers* will each lose more than 5% of their text.
+### State delta
+- GSC 7d: 291 clicks / 19.6K impr / pos 8.0 (unchanged since 00:30). GA4 1,116 sessions, 442 organic; Singapore 483 at one per user.
+- Instrument perf table unchanged (12-12..18): profiles 73 vs 91, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0.
+- Leads, not filed: #12005 added "Recorded January–March 1986" to *Reign in Blood* from an uncited infobox line; Daray's Paiste / Demon Drive claims repeat in `cymbalSetups.js`, `extendedBios.js`, `gearIndex.js`, `soundLikeGuides.js` and four more files outside the review scope; his 2008–2017 Pearl, Evans and Vic Firth lines have no source; plus the earlier leads.
+### Quota check
+- 10/10 new proposals triaged; backlog 10 (cap 80); guitar slot used today (catalog 16); Rig review and Drum review slots now filled; founder inbox empty; no content-gap query; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Confirm the ten merges: #11994–#11996 share `dave-lombardo.js`, #11997–#11999 `daniel-erlandsson.js`, #12000/#12001 `shannon-larkin.js`; re-queue dirty PRs.
+- Check which path #11994, #11997 and #12000 took and that a linked credit backs any new studio or mix name.
+- Check #12010 did not call the filmed kit the Dimmu Borgir kit, did not write Vater, and copied no 2018 models into 2008–2017.
+- 12-28 L1: the four "drum kit" position drops; file a regression only on a repeat.

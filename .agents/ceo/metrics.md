@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-21 00:18 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-21 01:07 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,42 +8,42 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 977 |
-| Sessions | 1,052 |
-| Page views | 1,392 |
-| Engagement rate | 34.79% |
+| Active users | 982 |
+| Sessions | 1,058 |
+| Page views | 1,398 |
+| Engagement rate | 34.59% |
 | Avg session (s) | 78 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 53 | 47 |
+| / | 54 | 48 |
 | /drummers | 38 | 18 |
 | /guitar | 17 | 4 |
 | /drummer/ben-koller | 12 | 8 |
 | /drummer/hellhammer | 10 | 5 |
 | /lists/fastest-double-bass-drummers | 10 | 6 |
+| /techniques/double-bass | 10 | 10 |
 | /tools | 10 | 2 |
 | /articles/white-pony-drum-setup | 9 | 5 |
 | /drummer/eloy-casagrande | 9 | 6 |
-| /gear | 9 | 4 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 617 | 604 |
-| Organic Search | 419 | 358 |
-| Unassigned | 42 | 41 |
+| Direct | 622 | 609 |
+| Organic Search | 420 | 358 |
+| Unassigned | 43 | 42 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 456 | 456 |
-| United States | 239 | 216 |
+| Singapore | 458 | 458 |
+| United States | 242 | 219 |
 | Germany | 40 | 31 |
-| United Kingdom | 36 | 25 |
+| United Kingdom | 37 | 25 |
 | France | 27 | 24 |
 | Canada | 23 | 21 |
 | Australia | 21 | 17 |

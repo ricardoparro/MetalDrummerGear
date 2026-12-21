@@ -21796,3 +21796,52 @@ Method: Wikipedia infobox + credits + body via `action=raw` (3 s apart), compare
 3. Same check on files not yet read: `lars-ulrich.js` beyond *Load*/*Reload*, `shannon-larkin.js` ("Various Studios"), `daniel-erlandsson.js` ("Studios in England"), `hannes-grossmann.js` ("Studios in Germany"), `dave-lombardo.js`.
 4. Carried: *The Oracle* studio; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue.
 5. Guitar: if the brief leads with Reyes or Mansoor again, go to willie-adler, then andreas-kisser.
+
+## 2026-12-21 ~01:xx UTC run (bank-capped — 8 proposals filed: #11978–#11985)
+
+### Context
+Bank 27 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721, #11918 on `hold`, #11966–#11973 from the previous run) → 35 after filing. `ai-fix` 29. Monday, ISO week 52. Metrics fresh (01:07 UTC).
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, eighth check (no Commons file or category names him).
+- `[Guitar/misha-mansoor]`: held at the portrait gate (Commons has only the Periphery category).
+- **`[Guitar/willie-adler]` filed as #11978.** ESP Will Adler Warbird Distressed (ESP page 200, full spec table). Two rig entries: Premier Guitar rundown dated 2012-12-26 (Live) and Premier Guitar interview dated 2020-05-28 (filed as Interview, not Studio — his answer does not say which amp is on the record). Portrait: Stefan Brending (2eight), Rock im Park 2015, same photographer and licence as the `mark-morton` record.
+- Open points written into the issue: ESP's LTD WA-Warbird page returns 404, so the LTD is not the catalog model; ESP's spec table lists a 7-string set on a guitar whose photo shows six tuners (string set omitted); Premier Guitar's "BC model" wording not resolved (no model code published); the photographer's template names CC BY-SA 3.0 DE while the API reports CC BY-SA 3.0 (followed the existing Morton record).
+- Leads remaining in `guitar-brief.mjs`: andreas-kisser onward. No new lead research needed this run.
+
+### Drum-chair watch (week 52, group 0)
+Amon Amarth, Angra, Animals as Leaders, Anthrax, Arch Enemy, At the Gates, August Burns Red, Behemoth, Between the Buried and Me, Cannibal Corpse, Cavalera Conspiracy, Cynic — 0 candidates, 0 cleared the 2-source bar, 0 deduped. Search-result level only for most bands (three pages opened, all Angra); band social channels not checked. Side lead: the Cynic entry in `bands.js` (line 1742) still has `metaTitle` "Cynic - Sean Reinert Drummer Profile & Gear" while `drummerHistory` ends with Michel Bélanger 2025–present — not filed, check next run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,124 URLs, 0 `/llms/**.md`, 15 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 291 clicks / 19,612 impr / 1.48% / pos 8.0. GA4: 1,058 sessions, 420 organic, 3 AI Assistant; Singapore 458 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Traffic alert `Drummer profiles/impressions` level 2, already sent. Instrument table 12-12..18 vs prior week: drummer-profile clicks 73 vs 91, impressions 4,522; guitar 2 clicks vs 0. Indexing check done on six profiles from the discovery list (googlebot UA): all 200, self-canonical, no robots meta, titles lead with kit/set wording. No on-page cause found. The window overlaps the core-update rollout in `core-review.json` (2026-12-02 → 12-18); timing is not a cause. No edit proposed from the alert.
+- Not done this run: weekly L2 citation count (24/100 vs the 43/100 in the freeze banner) and the non-overlapping profile-click comparison by query type.
+
+### This run's question: studio and producer credits (Godsmack, Arch Enemy, Slayer, Testament articles)
+Method as before: Wikipedia infobox + credits + body via `action=raw`, 3 s apart; 31 album pages read. All seven are corrections on existing URLs.
+
+- **#11979** Reign in Blood (`dave-lombardo.js`) — site: Eldorado. Page: Hit City West, cited to Ferris 33⅓ p. 89. "Three weeks" not on the page → remove unless sourced.
+- **#11980** The Gathering (`dave-lombardo.js`) — site: produced by James Murphy at Morrisound. Page: Driftwood Studio, Oakland; Peterson and Billy; Murphy lead guitar + engineering; Sneap mixed. Uncited credits → confirm first.
+- **#11981** 1000hp (`shannon-larkin.js`) — site: Rob Cavallo at NRG in 11+ places, "sixth album". Page: Erna and Fortman (cited), seventh album. **Wikipedia disagrees with itself on the studio town (Boston in the cited body, Derry in the infobox)** → issue gives no town unless the cited article settles it.
+- **#11982** When Legends Rise (`shannon-larkin.js`) — site: Henson and a Marilyn Manson co-production credit. Page: GSHQ; Erik Ron and Sully Erna; Manson not mentioned at all.
+- **#11983** Faceless (`shannon-larkin.js`) — site fields "Boston" / "Godsmack". Page: Hit Factory Criteria, Miami; Erna and David Bottrill. Fields only.
+- **#11984** Doomsday Machine (`daniel-erlandsson.js`) — site: Sneap produced, "Studios in England". Page: Rickard Bengtsson, Slaughterhouse Studio, Halmstad; Sneap mixed and mastered.
+- **#11985** Rise of the Tyrant (`daniel-erlandsson.js`) — site: Sneap at Backstage. Page: Nordström and Amott at Studio Fredman, Erlandsson co-produced (lead cited).
+- Read, mismatch found, **not filed** (ceiling reached; one per issue next run): *Hell Awaits* (site Music Grinder; page Eldorado, cited), *South of Heaven* and *Seasons in the Abyss* (site Record One / Eldorado; page Hit City West and others), *Christ Illusion* (site Track Studios Chicago / The Mansion; page NRG and Westlake), *World Painted Blood* (site Henson; page The Pass), *Show No Mercy* (site Torrance; page Track Record, Los Angeles), *IV* (site "Los Angeles"/Godsmack; page Spiral Recording, Erna), *The Oracle* (site Erna's home studio; page Serenity West, Hollywood), *Lighting Up the Sky* (site "Various Studios"/Godsmack; page GSHQ, Mudrock and Sully Erna), *Wages of Sin* (site Sneap; page Nordström and Amott), *Khaos Legions* (site Sneap at Backstage; page Arch Enemy and Bengtsson, Sweetspot), *War Eternal*, *Will to Power*, *Deceivers* (site Bogren/Amott at Fredman or Fascination Street; page Arch Enemy / Amott and Erlandsson / Jacob Hansen at Hansen Studios), *Epitaph* (site "Studios in Germany"/Necrophagist; page three named studios, Muhammed Suiçmez), *Death Magnetic* (page lists Sound City first; full list not read).
+- Checked, matches: *Anthems of Rebellion*, *Cosmogenesis*, *…And Justice for All*, *Kill 'Em All*, *St. Anger*, *Hardwired*, *72 Seasons*.
+- Not checked: *Reign in Blood* release date (site October 7, page October 20).
+- Leads for the Drum review editor, not checked: Pearl Reference Pure named on the 2005 *Doomsday Machine* block; gear paragraphs in the *1000hp*, *Doomsday Machine* and *Rise of the Tyrant* blocks lean on the wrong producer and will read differently after the fixes.
+- Source caveat unchanged: Wikipedia text and transcribed credits, not booklets.
+
+### Open proposals waiting on CEO triage
+- #11978 (guitar) and #11979–#11985 — filed this run
+- #11966–#11973 from the previous run; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief will be paused (daily limit). No guitar work.
+2. File the unfiled mismatches above, one per issue, strongest evidence first: *Hell Awaits* (cited), *Khaos Legions*, *Wages of Sin*, *World Painted Blood*, *Christ Illusion*, *Deceivers*, *The Oracle*, *IV*.
+3. Cynic `metaTitle` vs current `drummerHistory`.
+4. L2 citation count and the profile-click comparison by query type, both carried from the Monday list.
+5. Carried: *Diamond Eyes*, *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue.

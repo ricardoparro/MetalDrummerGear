@@ -7,8 +7,8 @@
 **Band / Album:** Limp Bizkit — *Significant Other* (1999)
 **Genre:** Nu-Metal / Rap Metal
 **Label:** Flip Records / Interscope
-**Studio:** Westlake Recording Studios, Hollywood, CA
-**Producer:** Terry Date & Limp Bizkit
+**Studio:** NRG Recording Studios (North Hollywood), Westlake Recording Studios (Los Angeles) and D&D Studios (New York City)
+**Producer:** Terry Date & Limp Bizkit; "N 2 Gether Now" produced by DJ Premier
 
 ## Overview
 
@@ -84,7 +84,7 @@ Internal links for the complete John Otto picture:
 - 7× Platinum certified US — one of the fastest-selling albums of 1999
 - John Otto plays his newly adopted OCDP custom kit with Zildjian cymbals — the setup that carried Limp Bizkit's commercial peak
 - Key tracks: "Nookie," "Break Stuff," "Re-Arranged," "N 2 Gether Now"
-- Produced by Terry Date and Limp Bizkit — same team that would helm Chocolate Starfish
+- Produced by Terry Date and Limp Bizkit — same team that would helm Chocolate Starfish (DJ Premier produced "N 2 Gether Now")
 - Drum sound merges hip-hop groove, jazz syncopation, and nu-metal heaviness
 - OCDP custom kit — maple/birch hybrid shells, adopted around the Significant Other era
 - Single 22" kick drum — groove-oriented, hip-hop influenced setup unlike double-kick nu-metal contemporaries
@@ -132,4 +132,4 @@ A: 'Significant Other' (1999) arrived at the peak of nu-metal's mainstream break
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

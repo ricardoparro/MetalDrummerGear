@@ -301,11 +301,11 @@ export const articles = {
     "year": 1999,
     "genre": "Nu-Metal / Rap Metal",
     "label": "Flip Records / Interscope",
-    "studio": "Westlake Recording Studios, Hollywood, CA",
-    "producer": "Terry Date & Limp Bizkit",
+    "studio": "NRG Recording Studios (North Hollywood), Westlake Recording Studios (Los Angeles) and D&D Studios (New York City)",
+    "producer": "Terry Date & Limp Bizkit; \"N 2 Gether Now\" produced by DJ Premier",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "John Otto Drum Setup: Limp Bizkit's 'Significant Other' (1999) Gear Breakdown",
     "description": "Discover the exact drum kit, cymbals, and gear John Otto used on Limp Bizkit's chart-topping 'Significant Other' (1999) — Orange County Drum and Percussion, Zildjian cymbals, and the hip-hop/metal groove that sold at least 16 million copies worldwide.",
@@ -329,7 +329,7 @@ export const articles = {
         "7× Platinum certified US — one of the fastest-selling albums of 1999",
         "John Otto plays his newly adopted OCDP custom kit with Zildjian cymbals — the setup that carried Limp Bizkit's commercial peak",
         "Key tracks: \"Nookie,\" \"Break Stuff,\" \"Re-Arranged,\" \"N 2 Gether Now\"",
-        "Produced by Terry Date and Limp Bizkit — same team that would helm Chocolate Starfish",
+        "Produced by Terry Date and Limp Bizkit — same team that would helm Chocolate Starfish (DJ Premier produced \"N 2 Gether Now\")",
         "Drum sound merges hip-hop groove, jazz syncopation, and nu-metal heaviness"
       ]
     },

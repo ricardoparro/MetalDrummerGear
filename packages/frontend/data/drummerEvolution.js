@@ -19933,7 +19933,8 @@ export const DRUMMER_EVOLUTION = {
         years: '2018–Present',
         startYear: 2018,
         endYear: 2026,
-        description: 'Brzozowski recorded Dimmu Borgir\'s "Eonian" (2018) and, after an eight-year wait, the band\'s tenth studio album "Grand Serpent Rising" (2026), tracked in Gothenburg with longtime collaborator Fredrik Nordström and released on Nuclear Blast Records. By his July 5, 2014 appearance at the TAMA 40th Anniversary Drum Festival he had switched to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare, confirmed on TAMA\'s official artist page. In 2018 Daray walked Beatit.tv through his live festival kit at Pol\'and\'Rock Festival: a Tama Starclassic Birch/Bubinga kit, Meinl Classics Custom Dark cymbals (all except the ride), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. With Dimmu Borgir he said he uses 15-inch hi-hats as the main pair plus a 14-inch pair on his right, runs the newer Speed Cobra pedals, and uses triggers as his main kick sound. That kit talk describes his 2018 live setup; the gear on "Grand Serpent Rising" (2026) is not documented in it.',
+        description: 'Brzozowski recorded Dimmu Borgir\'s "Eonian" (2018) and, after an eight-year wait, the band\'s tenth studio album "Grand Serpent Rising" (2026), tracked in Gothenburg with longtime collaborator Fredrik Nordström and released on Nuclear Blast Records. By his July 5, 2014 appearance at the TAMA 40th Anniversary Drum Festival he had switched to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare, confirmed on TAMA\'s official artist page. In 2018 Daray walked Beatit.tv through his live festival kit at Pol\'and\'Rock Festival: a Tama Starclassic Birch/Bubinga kit, Meinl Classics Custom Dark cymbals (all except the ride), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. With Dimmu Borgir he said he uses 15-inch hi-hats as the main pair plus a 14-inch pair on his right and runs the newer Speed Cobra pedals. ' +
+          'He also said he uses triggers as his main kick sound, though he still wants to hear the acoustic bass drum on stage despite his in-ear monitors. That kit talk describes his 2018 live setup; the gear on "Grand Serpent Rising" (2026) is not documented in it.',
         albums: ['Dimmu Borgir: Eonian (2018)', 'Dimmu Borgir: Grand Serpent Rising (2026)'],
         tours: ['Dimmu Borgir World Tours (2018–present)'],
         evidence: [
@@ -19999,7 +20000,7 @@ export const DRUMMER_EVOLUTION = {
           'Grand Serpent Rising tracked in Gothenburg with producer Fredrik Nordström',
           'Switched from Pearl to Tama (Starclassic Performer B/B, S.L.P. Black Brass snare) by his July 5, 2014 TAMA 40th Anniversary Drum Festival appearance',
           '2018 live rig per his Beatit.tv kit talk: Meinl Classics Custom Dark cymbals, Remo heads, Vater 5B sticks, Tama Speed Cobra pedals',
-          'With Dimmu Borgir: 15" main hi-hats plus a 14" pair on his right, newer Speed Cobra pedals, triggers as the main kick sound',
+          'With Dimmu Borgir: 15" main hi-hats plus a 14" pair on his right, newer Speed Cobra pedals',
         ],
 
         videos: [],

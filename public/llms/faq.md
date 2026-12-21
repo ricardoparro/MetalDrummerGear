@@ -1252,7 +1252,7 @@ A: Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previo
 
 **Q: Does Daray use trigger-assisted drums?**
 
-A: Daray uses trigger-assisted drums live to maintain consistency at the extreme tempos Dimmu Borgir's symphonic productions demand, and relies on in-ear monitoring to stay synchronized with orchestral arrangements during performances.
+A: In a 2018 Beatit.tv kit talk (https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/), Daray said he uses triggers and that they're his main sound live, but that he still likes to hear the actual acoustic bass drum on stage despite playing with in-ear monitors.
 
 ### Jocke Wallgren
 

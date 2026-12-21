@@ -65,7 +65,7 @@ The China cymbal remained the defining accent voice. The 18" China Boy High abov
 
 Hell Awaits is the album where Dave Lombardo became the drummer who could make Reign in Blood. Not the fully-realized Lombardo of that 1986 apex — with his Pearl Maxwin kit and Rick Rubin capturing every stroke with clinical precision — but the drummer who had closed the gap between teenage invention and professional mastery.
 
-The Ludwig kit and Zildjian cymbals would be replaced. The Music Grinder Studios production would give way to the professional infrastructure of Eldorado Recording Studios and Rick Rubin. But the physical capability, the double bass endurance, the ability to navigate tempo shifts without a click track, the proto-blast-beat vocabulary on "Crypts of Eternity" — all of that was built on Hell Awaits, tested on a hundred tour dates, and ready for deployment when the superior recording environment finally arrived.
+The Ludwig kit and Zildjian cymbals would be replaced. The Music Grinder Studios production would give way to the professional infrastructure of Hit City West and Rick Rubin. But the physical capability, the double bass endurance, the ability to navigate tempo shifts without a click track, the proto-blast-beat vocabulary on "Crypts of Eternity" — all of that was built on Hell Awaits, tested on a hundred tour dates, and ready for deployment when the superior recording environment finally arrived.
 
 For drummers studying the Lombardo arc, Hell Awaits is the essential middle chapter. Show No Mercy tells you where he started. Reign in Blood shows you where he arrived. Hell Awaits shows you how he got there — the specific set of improvements that two years of relentless gigging produced, captured at their maximum development before everything changed.
 
@@ -97,7 +97,7 @@ A: Dave Lombardo used Zildjian A Series cymbals on Hell Awaits — the same Zild
 
 **Q: Where was Hell Awaits recorded?**
 
-A: Hell Awaits was recorded at Music Grinder Studios in Hollywood, California, produced by Brian Slagel. This was a step up from the Track Recording Studio budget sessions of Show No Mercy, offering better drum separation and more controlled capture of Lombardo's performance. However, it remained considerably less refined than the Eldorado Recording Studios sessions with Rick Rubin that produced Reign in Blood the following year.
+A: Hell Awaits was recorded at Music Grinder Studios in Hollywood, California, produced by Brian Slagel. This was a step up from the Track Recording Studio budget sessions of Show No Mercy, offering better drum separation and more controlled capture of Lombardo's performance. However, it remained considerably less refined than the Hit City West sessions with Rick Rubin that produced Reign in Blood the following year.
 
 **Q: How does Hell Awaits fit in Dave Lombardo's development as a drummer?**
 
@@ -125,4 +125,4 @@ A: "Crypts of Eternity" is among the fastest thrash metal recordings of 1985, wi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

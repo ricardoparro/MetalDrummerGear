@@ -1956,13 +1956,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2005,
     "genre": "Melodic Death Metal",
     "title": "Arch Enemy Doomsday Machine Drum Setup: Daniel Erlandsson's 2005 Melodic Death Gear",
-    "description": "Discover the drum setup Daniel Erlandsson used to record Arch Enemy's Doomsday Machine — the breakthrough Billboard-charting album featuring 'Nemesis' and 'My Apocalypse', produced by Andy Sneap.",
+    "description": "Discover the drum setup Daniel Erlandsson used to record Arch Enemy's Doomsday Machine — the breakthrough Billboard-charting album featuring 'Nemesis' and 'My Apocalypse', produced by Rickard Bengtsson and mixed by Andy Sneap.",
     "ogImage": "/images/albums/doomsday-machine-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Andy Sneap"
+    "producer": "Rickard Bengtsson"
   },
   "anthems-of-rebellion-drum-setup": {
     "moduleFile": "daniel-erlandsson",

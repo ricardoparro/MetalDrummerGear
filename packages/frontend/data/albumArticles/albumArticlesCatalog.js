@@ -44,7 +44,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Abe Cunningham used to record Deftones' genre-defining White Pony album. Complete setup breakdown with recording techniques and track analysis.",
     "ogImage": "/images/albums/white-pony-drums.webp",
     "datePublished": "2026-05-04",
-    "dateModified": "2026-05-04",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -92,7 +92,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Koi No Yokan album. Complete setup breakdown with recording techniques and track analysis from the 2012 dream-state record.",
     "ogImage": "/images/albums/koi-no-yokan-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Nick Raskulinecz"
@@ -116,7 +116,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' landmark Around the Fur album. Complete breakdown of the 1997 record that made Deftones famous and defined Abe's late-90s playing style.",
     "ogImage": "/images/albums/around-the-fur-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -9190,10 +9190,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Inside Scott Travis's Pearl Reference Series drum rig on Nostradamus — Judas Priest's ambitious 2008 double concept album about the 16th-century French prophet. UK #7, US #15. The most orchestrated and dynamically demanding album of Travis's career, spanning two discs and over two hours of music.",
     "ogImage": "/images/albums/nostradamus-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Epic Records / Sony BMG",
-    "producer": "Roy Z, Judas Priest"
+    "producer": "Glenn Tipton & K. K. Downing"
   },
   "redeemer-of-souls-drum-setup": {
     "moduleFile": "scott-travis",
@@ -9212,7 +9212,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #3, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).",
     "ogImage": "/images/albums/redeemer-of-souls-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Epic Records",
     "producer": "Andy Sneap, Judas Priest"

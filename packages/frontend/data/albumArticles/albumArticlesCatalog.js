@@ -44,7 +44,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Abe Cunningham used to record Deftones' genre-defining White Pony album. Complete setup breakdown with recording techniques and track analysis.",
     "ogImage": "/images/albums/white-pony-drums.webp",
     "datePublished": "2026-05-04",
-    "dateModified": "2026-05-04",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -92,7 +92,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Koi No Yokan album. Complete setup breakdown with recording techniques and track analysis from the 2012 dream-state record.",
     "ogImage": "/images/albums/koi-no-yokan-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Nick Raskulinecz"
@@ -116,7 +116,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' landmark Around the Fur album. Complete breakdown of the 1997 record that made Deftones famous and defined Abe's late-90s playing style.",
     "ogImage": "/images/albums/around-the-fur-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-20",
     "isAlbumArticle": true,
     "label": "Maverick Records",
     "producer": "Terry Date"
@@ -591,13 +591,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2001,
     "genre": "Mathcore / Metalcore",
     "title": "Ben Koller's Drum Setup on Converge's Jane Doe (2001)",
-    "description": "Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked at Kurt Ballou's GodCity Studio. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.",
+    "description": "Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked mostly at Q Division Studios with producer Matthew Ellard and Kurt Ballou. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.",
     "ogImage": "/images/albums/jane-doe-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Equal Vision Records",
-    "producer": "Kurt Ballou"
+    "producer": "Matthew Ellard & Kurt Ballou"
   },
   "you-fail-me-drum-setup": {
     "moduleFile": "ben-koller",

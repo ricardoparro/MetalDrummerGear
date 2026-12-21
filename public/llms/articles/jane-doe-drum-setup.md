@@ -1,20 +1,20 @@
 # Ben Koller's Drum Setup on Converge's Jane Doe (2001)
 
-> Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked at Kurt Ballou's GodCity Studio. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.
+> Inside Ben Koller's drum setup for Converge's Jane Doe (2001) — the mathcore masterpiece tracked mostly at Q Division Studios with producer Matthew Ellard and Kurt Ballou. Tama drums, Sabian HHX/AAX cymbals, Iron Cobra pedals, Vic Firth sticks, and the blast-and-breakdown vocabulary that redefined heavy music.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Ben Koller](/llms/drummers/ben-koller.md)
 **Band / Album:** Converge — *Jane Doe* (2001)
 **Genre:** Mathcore / Metalcore
 **Label:** Equal Vision Records
-**Studio:** GodCity Studio, Salem, Massachusetts
-**Producer:** Kurt Ballou
+**Studio:** Q Division Studios, Somerville, Massachusetts (main sessions); additional recording at GodCity Studio, Salem and Fort Apache Studios
+**Producer:** Matthew Ellard & Kurt Ballou
 
 ## Overview
 
 Released on September 4, 2001 on Equal Vision Records, Converge's Jane Doe is widely considered one of the greatest heavy records of all time — a mathcore landmark that fused hardcore punk, metal, and noise into a singular, devastating statement. At the center of that storm sits Ben Koller, whose drum setup for the Jane Doe sessions delivered the controlled chaos that turned a four-piece hardcore band into a genre-defining force.
 
-Tracked by guitarist Kurt Ballou at his GodCity Studio in Salem, Massachusetts, Jane Doe captures a band at the peak of its creative violence. Koller was only 23 when the album was recorded, but his playing on tracks like "Concubine," "Fault and Fracture," "The Broken Vow," and the closing title track established a blast-and-breakdown vocabulary that drummers in mathcore, metalcore, and extreme metal still study today.
+Recorded mostly at Q Division Studios in Somerville, Massachusetts, and produced by Matthew Ellard with guitarist Kurt Ballou, Jane Doe captures a band at the peak of its creative violence. Koller was only 23 when the album was recorded, but his playing on tracks like "Concubine," "Fault and Fracture," "The Broken Vow," and the closing title track established a blast-and-breakdown vocabulary that drummers in mathcore, metalcore, and extreme metal still study today.
 
 Ben Koller's Jane Doe drum setup centered on a Tama kit with a single bass drum, Sabian HHX and AAX cymbals, Tama Iron Cobra pedals, and Vic Firth sticks — a pragmatic, hard-touring configuration built for the brutal demands of Converge's music. Koller has been a single-kick monster throughout his career, and Jane Doe is the record where that approach reached its definitive form.
 
@@ -45,7 +45,7 @@ The snare drum is the most identifiable voice on Jane Doe, and Ben Koller's choi
 
 The 6.5" depth (deeper than a standard 5" or 5.5") provides extra body and projection on rimshots, which are the primary backbeat stroke in Koller's playing. On Jane Doe's hardest-hitting sections — the breakdown in "Fault and Fracture," the half-time crush of "The Broken Vow" — the snare lands as a single, decisive crack rather than a thin slap.
 
-Kurt Ballou recorded Jane Doe almost entirely in his GodCity Studio with a small mic locker and an aggressive close-mic philosophy. The snare was captured with a Shure SM57 on top and a condenser underneath, blended for attack and snare-wire response. The result is dry, immediate, and right in your face — there's no studio polish smoothing over the playing.
+The recorded snare sound is dry, immediate, and right in your face — there's no studio polish smoothing over the playing.
 
 Koller tuned the snare on the brighter end of medium for maximum cut, with snare wires tensioned tight to eliminate excessive buzz under the constant guitar onslaught.
 
@@ -72,12 +72,12 @@ For drummers building a Jane Doe-inspired rig, the lessons are about commitment,
 - **Sabian HHX / AAX**: Complementary dark and bright voices
 - **Tama Iron Cobra single pedal**: Smooth, consistent feel for single-foot work
 
-Twenty-five years after Jane Doe, the album still sounds violent, articulate, and alive. The drums sit at the center of that — captured by Kurt Ballou with the immediacy his GodCity Studio is now famous for, played by a 23-year-old Ben Koller who would go on to spend the next two decades as one of heavy music's most important drummers.
+Twenty-five years after Jane Doe, the album still sounds violent, articulate, and alive. The drums sit at the center of that — produced by Matthew Ellard and Kurt Ballou, played by a 23-year-old Ben Koller who would go on to spend the next two decades as one of heavy music's most important drummers.
 
 ## Key Facts
 
 - Released September 4, 2001 on Equal Vision Records
-- Produced by Kurt Ballou at GodCity Studio, Salem, Massachusetts
+- Produced by Matthew Ellard and Kurt Ballou; recorded mostly at Q Division Studios, with additional sessions at GodCity and Fort Apache
 - Considered Converge's masterpiece and a mathcore landmark
 - Koller's blast-and-breakdown vocabulary defined a generation of heavy drumming
 - Single-kick setup — no double pedal on Jane Doe
@@ -103,7 +103,7 @@ A: No. Ben Koller is one of the rare modern heavy drummers who plays single kick
 
 **Q: Where was Jane Doe recorded?**
 
-A: Jane Doe was recorded at GodCity Studio in Salem, Massachusetts, with Converge guitarist Kurt Ballou producing and engineering. The album was released on September 4, 2001 on Equal Vision Records. Ballou tracked the band live in the room for feel, and the dry, immediate drum sound is the result of his close-mic philosophy and the natural ambience of the GodCity room.
+A: Jane Doe was recorded mostly at Q Division Studios in Somerville, Massachusetts, with additional recording at GodCity Studio and Fort Apache, and mixed at Fort Apache. It was produced by Matthew Ellard with Converge guitarist Kurt Ballou and released on September 4, 2001 on Equal Vision Records.
 
 ## Related Articles
 
@@ -120,4 +120,4 @@ A: Jane Doe was recorded at GodCity Studio in Salem, Massachusetts, with Converg
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

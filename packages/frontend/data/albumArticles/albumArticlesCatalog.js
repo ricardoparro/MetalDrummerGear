@@ -9536,10 +9536,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2010,
     "genre": "Hard Rock / Alternative Metal",
     "title": "Shannon Larkin's Drum Setup on Godsmack's The Oracle (2010)",
-    "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's The Oracle (2010) — the band's third consecutive #1 Billboard 200 debut. ddrum Dios Series drums, Sabian AAX cymbals, DW 9000 double pedal, and the home-studio recording approach behind 'Cryin' Like a Bitch' and 'Love-Hate-Sex-Pain.'",
+    "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's The Oracle (2010) — the band's third consecutive #1 Billboard 200 debut. ddrum Dios Series drums, Sabian AAX cymbals, and the DW 9000 double pedal behind 'Cryin' Like a Bitch' and 'Love-Hate-Sex-Pain.'",
     "ogImage": "/images/drummers/shannon-larkin.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Universal Republic Records",
     "producer": "Dave Fortman, Sully Erna"

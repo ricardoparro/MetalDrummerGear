@@ -3269,7 +3269,7 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
           { q: 'What bass drum pedal does Daray use?', a: 'Daray drives his rapid-fire double bass work with a Pearl Demon Drive double pedal.' },
           { q: 'What drumheads does Daray use?', a: 'Daray uses Evans drumheads across his Tama Starclassic kit.' },
           { q: 'What band is Daray in?', a: 'Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previously drummed for Vader (2004-2008).' },
-          { q: 'Does Daray use trigger-assisted drums?', a: 'Daray uses trigger-assisted drums live to maintain consistency at the extreme tempos Dimmu Borgir\'s symphonic productions demand, and relies on in-ear monitoring to stay synchronized with orchestral arrangements during performances.' }
+          { q: 'Does Daray use trigger-assisted drums?', a: 'In a 2018 Beatit.tv kit talk (https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/), Daray said he uses triggers and that they\'re his main sound live, but that he still likes to hear the actual acoustic bass drum on stage despite playing with in-ear monitors.' }
         ]
       },
       sources: {

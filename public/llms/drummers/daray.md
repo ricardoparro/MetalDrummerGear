@@ -31,7 +31,7 @@ Daray's drum kit and gear setup. Daray is a professional metal drummer best know
 
 Daray's kit is anchored by a Tama Starclassic Performer B/B shell pack in Piano Black, a setup built for the volume and low-end depth needed to carry Dimmu Borgir's grandiose symphonic arrangements and Vader's blast-driven death metal assault. His Tama S.L.P. Black Brass LBR1465 snare supplies a sharp, cutting crack that stays audible against dense orchestral layers and extreme blast-beat tempos alike, forming the backbone of the Daray drum kit.
 
-The rest of the rig comes from Daray himself: in a 2018 Beatit.tv kit talk at Pol'and'Rock Festival he said he plays a Tama Starclassic Birch/Bubinga kit with Meinl Classics Custom Dark cymbals (all except the ride, a 22" Meinl Mb20 on that festival kit), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. He has been with Meinl since 2007, officially since 2008. With Dimmu Borgir he uses 15" hi-hats as the main pair plus a 14" pair on his right, runs the newer Speed Cobra pedals, and uses triggers as his main kick sound. His Remo choices in 2018 were P3 Clear kick heads, Emperor Vintage on the toms, a Black Max snare batter and Ebony resonants; he plays 5B sticks live and 2B in the studio. Crash and china sizes, the trigger brand and his current ride are not documented.
+The rest of the rig comes from Daray himself: in a 2018 Beatit.tv kit talk at Pol'and'Rock Festival he said he plays a Tama Starclassic Birch/Bubinga kit with Meinl Classics Custom Dark cymbals (all except the ride, a 22" Meinl Mb20 on that festival kit), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. He has been with Meinl since 2007, officially since 2008. With Dimmu Borgir he uses 15" hi-hats as the main pair plus a 14" pair on his right and runs the newer Speed Cobra pedals. He also said he uses triggers as his main kick sound, though he still wants to hear the acoustic bass drum on stage despite his in-ear monitors. His Remo choices in 2018 were P3 Clear kick heads, Emperor Vintage on the toms, a Black Max snare batter and Ebony resonants; he plays 5B sticks live and 2B in the studio. Crash and china sizes, the trigger brand and his current ride are not documented.
 
 ## Biography
 
@@ -142,7 +142,7 @@ A: Daray (Dariusz Brzozowski) has drummed for Dimmu Borgir since 2008 and previo
 
 **Q: Does Daray use trigger-assisted drums?**
 
-A: Daray uses trigger-assisted drums live to maintain consistency at the extreme tempos Dimmu Borgir's symphonic productions demand, and relies on in-ear monitoring to stay synchronized with orchestral arrangements during performances.
+A: In a 2018 Beatit.tv kit talk (https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/), Daray said he uses triggers and that they're his main sound live, but that he still likes to hear the actual acoustic bass drum on stage despite playing with in-ear monitors.
 
 ## Trivia
 

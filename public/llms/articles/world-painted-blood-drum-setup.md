@@ -7,7 +7,7 @@
 **Band / Album:** Slayer — *World Painted Blood* (2009)
 **Genre:** Thrash Metal
 **Label:** American Recordings
-**Studio:** Henson Recording Studios, Hollywood, CA
+**Studio:** The Pass Studios, Los Angeles
 **Producer:** Greg Fidelman
 
 ## Overview
@@ -59,7 +59,7 @@ The China cymbal above the floor tom — a constant across every Lombardo-era Sl
 
 ## The Last Arc Entry
 
-World Painted Blood is the record that closes Dave Lombardo's Slayer story — not with a Grammy or a genre-defining peak, but with a solid, direct thrash album that demonstrated everything he had developed across 26 years with the band. The Tama Starclassic Maple, the Zildjian K Custom Dark cymbals, the Iron Cobra 900 pedals, the Vic Firth signature sticks: this was the final configuration of the Lombardo Slayer rig, captured by Greg Fidelman at Henson Recording Studios before the 2013 departure.
+World Painted Blood is the record that closes Dave Lombardo's Slayer story — not with a Grammy or a genre-defining peak, but with a solid, direct thrash album that demonstrated everything he had developed across 26 years with the band. The Tama Starclassic Maple, the Zildjian K Custom Dark cymbals, the Iron Cobra 900 pedals, the Vic Firth signature sticks: this was the final configuration of the Lombardo Slayer rig, captured by Greg Fidelman, who finished the album with the band at The Pass Studios in Los Angeles in March 2009, before the 2013 departure.
 
 The album's #17 Billboard 200 debut, "Psychopathy Red"'s controversy, and the production that returned to a drier, more aggressive aesthetic after Christ Illusion's polished Grammy moment — all of these positioned World Painted Blood as a fitting conclusion to a chapter that had started with a teenager playing a budget Ludwig kit on Show No Mercy.
 
@@ -121,4 +121,4 @@ A: "Psychopathy Red" from World Painted Blood is about Soviet serial killer Andr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

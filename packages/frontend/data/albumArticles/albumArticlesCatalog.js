@@ -2475,7 +2475,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo's final Slayer studio album before his 2013 departure. Complete gear breakdown of the Tama Starclassic Maple kit, custom steel snares, Zildjian K Custom Dark cymbals, and Tama Iron Cobra 900 pedals that powered World Painted Blood — the closing chapter of a 30-year arc.",
     "ogImage": "/images/albums/world-painted-blood-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "American Recordings",
     "producer": "Greg Fidelman"

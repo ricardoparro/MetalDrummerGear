@@ -215,5 +215,12 @@
     "slot": "daily",
     "slug": "daray",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-21",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "gus-g",
+    "result": "proposed"
   }
 ]

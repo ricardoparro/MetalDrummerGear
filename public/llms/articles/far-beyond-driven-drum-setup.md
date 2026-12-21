@@ -7,7 +7,6 @@
 **Band / Album:** Pantera — *Far Beyond Driven* (1994)
 **Genre:** Groove Metal
 **Label:** EastWest Records / Elektra
-**Studio:** Pantego Sound Studio, Arlington, Texas
 **Producer:** Terry Date & Vinnie Paul
 
 ## Overview
@@ -16,7 +15,7 @@ Released on March 22, 1994, Pantera's "Far Beyond Driven" did what no metal albu
 
 At the center of that power was Vinnie Paul Abbott, who brought his most evolved drum setup to this record. The album represented the full maturation of the groove metal sound he and brother Dimebag Darrell had been building since Cowboys from Hell. By 1994, Vinnie's kit, technique, and studio approach had all reached their peak refinement.
 
-Recorded once again at the family's Pantego Sound Studio in Arlington, Texas, Far Beyond Driven featured Vinnie co-producing alongside Terry Date. The drum sound achieved on this record — heavier than Vulgar Display of Power, more refined than Cowboys from Hell — represented the definitive Vinnie Paul tone that drummers have chased ever since.
+Far Beyond Driven featured Vinnie co-producing alongside Terry Date. The drum sound achieved on this record — heavier than Vulgar Display of Power, more refined than Cowboys from Hell — represented the definitive Vinnie Paul tone that drummers have chased ever since.
 
 Tracks like "5 Minutes Alone," "I'm Broken," and "Becoming" each demanded something different from Vinnie's kit, and the Tama shell setup delivered across every dynamic. This article breaks down the gear, recording approach, and production techniques behind Pantera's greatest commercial achievement.
 
@@ -112,4 +111,4 @@ A: Vinnie Paul used the same Sabian AA and AAX Series cymbals on Far Beyond Driv
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

@@ -16,7 +16,7 @@ Released on July 8, 2014 through Epic Records, Judas Priest's eighteenth studio 
 
 For Scott Travis, *Redeemer of Souls* represented his return to straightforward Priest metal after the orchestral complexity of *Nostradamus* (2008). The album is direct and unambiguous: 13 tracks of traditional heavy metal and power metal structured around strong riffs, Rob Halford's undimmed voice, and Travis's dependable engine room. The concept album experiments were behind him. The task on *Redeemer of Souls* was to make Judas Priest sound vital, powerful, and relevant in 2014 — and the Grammy nomination confirmed the mission accomplished.
 
-Produced by Andy Sneap — his first Priest production credit, and a preview of the *Firepower* (2018) collaboration that would follow — *Redeemer of Souls* marked the beginning of the modern Sneap-era Priest sound. Where Roy Z's production on *Angel of Retribution* and *Nostradamus* had favored a warmer, more mid-range-focused drum sound, Sneap's approach was drier, more precise, and more present in the upper register. Travis's Pearl Reference Series kit — his platform since the 2005 Halford reunion — responded well to that treatment, and the album's drum sound is among the clearest in his Priest catalogue.
+Produced by Andy Sneap — his first Priest production credit, and a preview of the *Firepower* (2018) collaboration that would follow — *Redeemer of Souls* marked the beginning of the modern Sneap-era Priest sound. Where Roy Z's production on *Angel of Retribution* had favored a warmer, more mid-range-focused drum sound, Sneap's approach was drier, more precise, and more present in the upper register. Travis's Pearl Reference Series kit — his platform since the 2005 Halford reunion — responded well to that treatment, and the album's drum sound is among the clearest in his Priest catalogue.
 
 The Faulkner era began here, but the rhythmic foundation was unchanged. Travis's double-kick authority, his precise snare backbeats, and his arrangement-conscious fill vocabulary are the continuity between the K.K. Downing era and everything that followed.
 
@@ -33,7 +33,7 @@ The Faulkner era began here, but the rhythmic foundation was unchanged. Travis's
 
 By 2014, Scott Travis had been on the Pearl Reference Series for nine years — the same platform established on *Angel of Retribution* (2005) and carried through the *Nostradamus* (2008) sessions, replacing the Tama Artstar II he used through *Painkiller* and *Jugulator*. The Reference Series remained his primary recording kit for *Redeemer of Souls*, and its focused, controllable hybrid shell pack proved well matched to Andy Sneap's production approach.
 
-Sneap's drum sound on *Redeemer of Souls* is drier and more present than the Roy Z productions on the previous two Priest albums. The Reference Series shell pack's focused resonance translates well to Sneap's tight, upfront production philosophy. The kick drums sit forward and punchy, the toms are clear and percussive, the snare cuts without ringing excessively.
+Sneap's drum sound on *Redeemer of Souls* is drier and more present than the Roy Z production on *Angel of Retribution*. The Reference Series shell pack's focused resonance translates well to Sneap's tight, upfront production philosophy. The kick drums sit forward and punchy, the toms are clear and percussive, the snare cuts without ringing excessively.
 
 The 22"x18" bass drum configuration — two independent kick drums, no double-pedal linkage — is the same Travis had used since the *Angel of Retribution* era. For an album like *Redeemer of Souls*, which returns to traditional Priest power metal with strong double-kick passages on tracks like "Halls of Valhalla," "Redeemer of Souls," and "Dragonfire," that extra two inches of depth compared to the *Painkiller*-era 22"x16" kicks provides the low-end authority the songs demand.
 
@@ -113,4 +113,4 @@ A: Redeemer of Souls (2014) and Firepower (2018) are both Andy Sneap-produced Ju
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7,8 +7,8 @@
 **Band / Album:** Judas Priest — *Nostradamus* (2008)
 **Genre:** Heavy Metal / Concept Metal
 **Label:** Epic Records / Sony BMG
-**Studio:** Various studios, England & USA
-**Producer:** Roy Z, Judas Priest
+**Studio:** The Old Smithy Studio, Kempsey, Worcestershire, England
+**Producer:** Glenn Tipton & K. K. Downing
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released on June 13, 2008 through Epic Records and Sony BMG, Judas Priest's seve
 
 For Scott Travis — who had anchored the band through the reunion record *Angel of Retribution* (2005) just three years prior — *Nostradamus* represented an entirely different kind of challenge. Where *Painkiller* (1990) demanded speed and *Angel of Retribution* demanded restraint, *Nostradamus* demanded range. The album moves from full-throttle metal to orchestral balladry to atmospheric interludes within single discs, and Travis's drumming had to service all of it.
 
-Produced once again by Roy Z alongside the band — the same production team behind *Angel of Retribution* — *Nostradamus* pushed Travis's dynamic palette further than any previous Priest record. Songs like "Pestilence and Plague," "Persecution," and "Nostradamus" itself feature full-power Travis double-kick fury. "Alone," "Lament," and "Lost Love" are quiet, orchestral pieces where the drums are sparse or absent altogether. The album's 23-track arc required Travis to read arrangements with a level of sophistication the band had never previously asked of him.
+Produced by guitarists Glenn Tipton and K. K. Downing — rather than Roy Z, who had produced *Angel of Retribution* with the band — *Nostradamus* pushed Travis's dynamic palette further than any previous Priest record. Songs like "Pestilence and Plague," "Persecution," and "Nostradamus" itself feature full-power Travis double-kick fury. "Alone," "Lament," and "Lost Love" are quiet, orchestral pieces where the drums are sparse or absent altogether. The album's 23-track arc required Travis to read arrangements with a level of sophistication the band had never previously asked of him.
 
 The gear story on *Nostradamus* is one of continuity within the Pearl era. By 2008 Travis was still on the Pearl Reference Series kit he'd moved to for *Angel of Retribution* three years earlier, running his unchanged Paiste RUDE/2002 cymbals and Vic Firth sticks. The setup proved flexible enough to handle the album's extraordinary dynamic range.
 
@@ -37,7 +37,7 @@ The hybrid maple/birch/mahogany shell pack is particularly well suited to an alb
 
 Travis maintained his four-tom configuration from *Angel of Retribution*: 10" and 12" rack toms, 14" and 16" floor toms. This compact array suits a concept album's pacing — fewer drums means more deliberate fill choices, and *Nostradamus* rewards deliberation over speed-metal acrobatics. The dual 22"x18" bass drums remain the foundation, providing the low-end weight that underpins the album's densest arrangements while staying controlled enough not to overwhelm the orchestral elements.
 
-Roy Z's production approach on *Nostradamus* — orchestral layers, synthesizer beds, and Priest's guitars working in a broader frequency landscape than any previous album — required the kit to occupy a precise space. The Reference Series's focused tuning characteristics made that possible.
+The production approach on *Nostradamus* — orchestral layers, synthesizer beds, and Priest's guitars working in a broader frequency landscape than any previous album — required the kit to occupy a precise space. The Reference Series's focused tuning characteristics made that possible.
 
 ### Signature Authority on a Concept Album
 
@@ -45,7 +45,7 @@ Travis continued with his Pearl Reference Brass snare on *Nostradamus* — the s
 
 The 6.5" depth gives the drum enough body to sustain a meaningful backbeat during the heavier tracks — essential on songs like "Nostradamus" and "Pestilence and Plague" where the snare needs to anchor arrangements built around orchestral brass and synthesized strings. The die-cast hoops add rim-shot clarity for the accented fills that mark the album's key dynamic transitions.
 
-Tuned medium-high — Travis's consistent preference across his entire career — the brass snare provided the balance between snap and body that *Nostradamus*'s unusual production environment required. Roy Z mixed the drums to sit beneath the orchestral elements while retaining enough attack to read clearly in the heavier sections.
+Tuned medium-high — Travis's consistent preference across his entire career — the brass snare provided the balance between snap and body that *Nostradamus*'s unusual production environment required.
 
 ### Paiste RUDE/2002: Dynamic Range for a Concept Double Album
 
@@ -71,7 +71,7 @@ The concept album that asked heavy metal's most in-demand speed drummer to slow 
 
 - Double concept album spanning 23 tracks and over two hours — Judas Priest's most ambitious studio project
 - UK #7, US #15 — credible chart performance for an unconventional concept double album
-- Produced by Roy Z alongside Judas Priest — same team as Angel of Retribution (2005)
+- Produced by Glenn Tipton and K. K. Downing
 - Travis's most dynamically demanding Priest album — full-power metal to orchestral ballads within single discs
 - Bridges the arc from Angel of Retribution (2005) to Redeemer of Souls (2014) and Firepower (2018)
 - Same Pearl Reference Series shell pack — same platform as the Angel of Retribution 2005 setup
@@ -117,4 +117,4 @@ A: Scott Travis used Paiste RUDE and 2002 series cymbals on Nostradamus — the 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

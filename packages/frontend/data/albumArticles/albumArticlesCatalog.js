@@ -9445,10 +9445,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's Faceless (2003) — the #1 Billboard 200 debut, RIAA Platinum album. ddrum Dios Series kit, Sabian cymbals, and the hard rock powerhouse that defined an era.",
     "ogImage": "/images/drummers/shannon-larkin.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Republic Records / Universal",
-    "producer": "Godsmack"
+    "producer": "Sully Erna and David Bottrill"
   },
   "godsmack-iv-drum-setup": {
     "moduleFile": "shannon-larkin",

@@ -321,11 +321,11 @@ export const articles = {
     "year": 2003,
     "genre": "Hard Rock / Heavy Metal",
     "label": "Republic Records / Universal",
-    "studio": "Boston, Massachusetts",
-    "producer": "Godsmack",
+    "studio": "Hit Factory Criteria, Miami, Florida",
+    "producer": "Sully Erna and David Bottrill",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Faceless Drum Setup: Shannon Larkin's Gear on Godsmack's #1 Billboard Album (2003)",
     "description": "Discover the exact drum kit, cymbals, and gear Shannon Larkin used on Godsmack's Faceless (2003) — the #1 Billboard 200 debut, RIAA Platinum album. ddrum Dios Series kit, Sabian cymbals, and the hard rock powerhouse that defined an era.",
@@ -638,7 +638,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-21"
         },
         {
           "@type": "MusicAlbum",

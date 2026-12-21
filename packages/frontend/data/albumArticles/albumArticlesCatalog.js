@@ -2025,10 +2025,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Daniel Erlandsson's drum setup on Arch Enemy's Khaos Legions (2011) — Angela Gossow's final album, highest-charting Arch Enemy record (Sweden #4), Pearl Masterworks Custom shells, Sabian cymbals, Pearl Eliminator pedals, and the closing statement of the Gossow era.",
     "ogImage": "/images/drummers/daniel-erlandsson.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Andy Sneap"
+    "producer": "Arch Enemy and Rickard Bengtsson"
   },
   "war-eternal-drum-setup": {
     "moduleFile": "daniel-erlandsson",

@@ -12,33 +12,33 @@
 
 Daray endorses Tama for drums. They play the Tama Starclassic Performer B/B, Piano Black (snare: S.L.P. Black Brass LBR1465). This partnership began in 2014.
 
-### Cymbals: Paiste
+### Cymbals: Meinl
 
-Daray endorses Paiste for cymbals. They play the Paiste RUDE / 2002 Series. This partnership began in 2008.
+Daray endorses Meinl for cymbals. They play the Meinl Classics Custom Dark (all except the ride). This partnership began in 2008.
 
-### Drumsticks: Vic Firth
+### Drumsticks: Vater
 
-Daray endorses Vic Firth for drumsticks. They play the Vic Firth American Classic Extreme 5B. This partnership began in 2008.
+Daray endorses Vater for drumsticks. They play the Vater 5B (documented 2018; 2B in the studio).
 
-### Drumheads: Evans
+### Drumheads: Remo
 
-Daray endorses Evans for drumheads. They play the Evans Emperor / Ambassador. This partnership began in 2008.
+Daray endorses Remo for drumheads. They play the Remo P3 Clear kicks, Emperor Vintage toms, Black Max snare batter, Ebony resonants (documented 2018).
 
-### Hardware / Pedals: Pearl
+### Hardware / Pedals: Tama
 
-Daray endorses Pearl for hardware / pedals. They play the Pearl Demon Drive Double Bass Pedal. This partnership began in 2010.
+Daray endorses Tama for hardware / pedals. They play the Tama Speed Cobra pedals (documented 2018).
 
 ## Endorsement History
 
 - **2008** (Drums): Signed with Pearl — Replaced touring drummer Tony Laureano in Dimmu Borgir and brought his Pearl Reference Pure kit (custom black finish, double 22" kick) into the band, first tracked on studio debut "Abrahadabra" (2010)
-- **2008** (Cymbals): Signed with Paiste — Built his setup around Paiste RUDE and 2002 series cymbals (15" Sound Edge Hi-Hats, 22" RUDE Power Ride) for durability and projection across Dimmu Borgir's festival-scale live shows
-- **2010** (Hardware / Pedals): Signed with Pearl — Used the Pearl Demon Drive chain-drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir
+- **2008** (Cymbals): Signed with Meinl — Told Beatit.tv in 2018: "I've been with Meinl since 2007, officially since 2008." By then all his cymbals were Meinl Classics Custom Dark except the ride, with 15" main hi-hats plus a 14" pair on his right in Dimmu Borgir. Source: https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/
+- **2010** (Hardware / Pedals): Signed with Pearl — Used the Pearl Demon Drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir
 - **2014** (Drums): Switched from Pearl to Tama — Switched to a Tama Starclassic Performer B/B kit in Piano Black, with a 14"x6.5" S.L.P. Black Brass snare (LBR1465); date is best-available, anchored to his appearance at the TAMA 40th Anniversary Drum Festival on July 5, 2014
 
 ## FAQ
 
 **Q: What brands does Daray endorse?**
-A: Daray endorses Tama, Paiste, Vic Firth, Evans, Pearl. Their primary drum endorsement is Tama and they play Paiste cymbals.
+A: Daray endorses Tama, Meinl, Vater, Remo. Their primary drum endorsement is Tama and they play Meinl cymbals.
 
 **Q: Does Daray have a signature drum or cymbal?**
 A: Daray is a key Tama endorser but does not have a dedicated signature kit model in the current lineup.
@@ -56,4 +56,4 @@ A: See the Endorsement History section above for a full timeline of Daray's bran
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

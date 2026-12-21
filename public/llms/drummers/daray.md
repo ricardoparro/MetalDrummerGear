@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/daray"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # Daray — Drum Kit & Gear Setup
@@ -25,13 +25,13 @@ Daray's drum kit and gear setup. Daray is a professional metal drummer best know
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B, Piano Black |
 | Signature snare | Tama S.L.P. Black Brass LBR1465 |
-| Sticks | Vic Firth American Classic Extreme 5B |
+| Sticks | Vater 5B (live rig as of 2018) |
 
 ## Kit Overview
 
 Daray's kit is anchored by a Tama Starclassic Performer B/B shell pack in Piano Black, a setup built for the volume and low-end depth needed to carry Dimmu Borgir's grandiose symphonic arrangements and Vader's blast-driven death metal assault. His Tama S.L.P. Black Brass LBR1465 snare supplies a sharp, cutting crack that stays audible against dense orchestral layers and extreme blast-beat tempos alike, forming the backbone of the Daray drum kit.
 
-Paiste's RUDE and 2002 Series cymbals give the kit its aggressive edge: 14" RUDE Hi-Hats for raw, driving timekeeping; 17" and 18" RUDE Crashes for explosive accents; and a 22" RUDE Power Ride cutting through extreme-tempo passages. A Pearl Demon Drive double pedal provides the speed and control behind his rapid-fire double bass work, a defining element of his playing with both Dimmu Borgir and Vader. Vic Firth American Classic Extreme 5B sticks — a heavier stick variant built for extreme metal's demands — and Evans heads complete the setup, engineered to withstand the speed and theatrical intensity of his live performances.
+The rest of the rig comes from Daray himself: in a 2018 Beatit.tv kit talk at Pol'and'Rock Festival he said he plays a Tama Starclassic Birch/Bubinga kit with Meinl Classics Custom Dark cymbals (all except the ride, a 22" Meinl Mb20 on that festival kit), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. He has been with Meinl since 2007, officially since 2008. With Dimmu Borgir he uses 15" hi-hats as the main pair plus a 14" pair on his right, runs the newer Speed Cobra pedals, and uses triggers as his main kick sound. His Remo choices in 2018 were P3 Clear kick heads, Emperor Vintage on the toms, a Black Max snare batter and Ebony resonants; he plays 5B sticks live and 2B in the studio. Crash and china sizes, the trigger brand and his current ride are not documented.
 
 ## Biography
 
@@ -95,16 +95,16 @@ Daray's drumming style combines the extreme speed and brutality of death metal w
 
 - **Drums:** Tama Starclassic Performer B/B, Piano Black
 - **Snare:** Tama S.L.P. Black Brass LBR1465
-- **Cymbals:** Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride)
-- **Hardware:** Pearl Demon Drive Double Bass Pedal
-- **Sticks:** Vic Firth American Classic Extreme 5B
-- **Heads:** Evans
+- **Cymbals:** Meinl Classics Custom Dark, all except the ride (2018; 15" main hi-hats plus a 14" pair on his right with Dimmu Borgir)
+- **Hardware:** Tama Speed Cobra pedals on a double bass drum kit (2018)
+- **Sticks:** Vater 5B (live rig as of 2018)
+- **Heads:** Remo (2018: P3 Clear kicks, Emperor Vintage toms, Black Max snare batter, Ebony resonants)
+- **Electronics:** Kick triggers as his main sound (2018; brand and module not stated)
 
 ## Endorsements
 
-- [Pearl Drums](https://pearldrum.com)
-- [Paiste Cymbals](https://www.paiste.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [Tama Drums](https://www.tama.com)
+- [Meinl Cymbals](https://meinlcymbals.com)
 
 ## Frequently Asked Questions
 
@@ -222,4 +222,4 @@ Dated brand-endorsement timeline: [Daray's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

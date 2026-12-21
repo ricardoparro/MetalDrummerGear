@@ -19781,7 +19781,7 @@ export const DRUMMER_EVOLUTION = {
 
   // ==========================================
   // Daray - Dimmu Borgir / ex-Vader (Drummer Evolution batch 24, Issue #3682)
-  // Undocumented Vader years -> Pearl/Paiste rig for Abrahadabra -> Tama/Paiste rig for Eonian through Grand Serpent Rising
+  // Undocumented Vader years -> Pearl rig for Abrahadabra -> Tama/Meinl/Remo rig documented in his 2018 Beatit.tv kit talk (#12010)
   // ==========================================
   'daray': {
     slug: 'daray',
@@ -19789,7 +19789,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Dimmu Borgir',
     totalYearsActive: '2004-Present',
     profileImage: '/images/drummers/daray.webp',
-    summary: 'Dariusz "Daray" Brzozowski stepped in for an injured Krzysztof "Doc" Raczkowski in Vader in 2004, then crossed straight from his final Vader show into Dimmu Borgir\'s audition room in August 2008, building the Pearl Reference Pure / Paiste RUDE rig behind "Abrahadabra" (2010) before switching to a Tama Starclassic Performer B/B kit by 2014, the rig that has carried the band\'s symphonic black metal through 2026\'s "Grand Serpent Rising."',
+    summary: 'Dariusz "Daray" Brzozowski stepped in for an injured Krzysztof "Doc" Raczkowski in Vader in 2004, then crossed straight from his final Vader show into Dimmu Borgir\'s audition room in August 2008, building the Pearl Reference Pure rig behind "Abrahadabra" (2010) before switching to a Tama Starclassic Performer B/B kit by 2014. In a 2018 Beatit.tv kit talk at Pol\'and\'Rock Festival he described a Tama Starclassic Birch/Bubinga kit with Meinl Classics Custom Dark cymbals, Remo heads, Vater 5B sticks, Tama Speed Cobra pedals and triggers as his main kick sound.',
 
     eras: [
       {
@@ -19864,9 +19864,12 @@ export const DRUMMER_EVOLUTION = {
         years: '2008–2017',
         startYear: 2008,
         endYear: 2017,
-        description: 'Just days after his final Vader show, Brzozowski auditioned for Dimmu Borgir in Oslo in August 2008, replacing touring drummer Tony Laureano behind the kit. He recorded the symphonic black metal landmark "Abrahadabra" (2010), Dimmu Borgir\'s first album with him, and established the Pearl Reference Pure / Paiste RUDE & 2002 Series rig that has anchored his sound through the band\'s subsequent decade of orchestral, theatrical extreme metal.',
+        description: 'Just days after his final Vader show, Brzozowski auditioned for Dimmu Borgir in Oslo in August 2008, replacing touring drummer Tony Laureano behind the kit. He recorded the symphonic black metal landmark "Abrahadabra" (2010), Dimmu Borgir\'s first album with him, and established the Pearl Reference Pure rig of his first Dimmu Borgir years. By his own 2018 account he has been with Meinl cymbals since 2007, officially since 2008, so this period was played on Meinl; the models he used then are not documented.',
         albums: ['Dimmu Borgir: Abrahadabra (2010)'],
         tours: ['Dimmu Borgir World Tours (2008–2017)'],
+        evidence: [
+          { label: 'Beatit.tv · Pol\'and\'Rock Festival 2018 Behind the Scenes: Daray (kit talk, August 27, 2018): "I\'ve been with Meinl since 2007, officially since 2008"', url: 'https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/' },
+        ],
         image: null,
 
         gear: {
@@ -19883,9 +19886,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.NEW,
           },
           cymbals: {
-            item: 'Paiste RUDE & 2002 Series',
-            details: '14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride',
-            notes: 'Dark, aggressive RUDE voicing suited to Dimmu Borgir\'s symphonic black metal production.',
+            item: 'Meinl (models not documented for this period)',
+            details: 'Brand only; series and sizes for 2008–2017 are not documented',
+            notes: 'In 2018 Daray told Beatit.tv he had been with Meinl since 2007, officially since 2008. The earlier Paiste RUDE listing here was not supported by a source and has been removed (#12010).',
             change: CHANGE_TYPES.NEW,
           },
           hardware: {
@@ -19903,7 +19906,7 @@ export const DRUMMER_EVOLUTION = {
           heads: {
             item: 'Evans',
             details: 'Standard head package',
-            notes: 'Rounded out the Pearl/Paiste rig documented across the Abrahadabra era.',
+            notes: 'Rounded out the Pearl rig listed for the Abrahadabra era.',
             change: CHANGE_TYPES.NEW,
           },
         },
@@ -19918,7 +19921,7 @@ export const DRUMMER_EVOLUTION = {
           'Auditioned for and joined Dimmu Borgir in Oslo, August 2008',
           'Replaced touring drummer Tony Laureano',
           'Recorded Abrahadabra (2010), his first album with the band',
-          'Established the Pearl Masterworks / Paiste RUDE rig documented across his Dimmu Borgir career',
+          'Established the Pearl rig of his first Dimmu Borgir years; with Meinl cymbals since 2007, officially 2008, per his 2018 Beatit.tv kit talk',
         ],
 
         videos: [],
@@ -19930,9 +19933,13 @@ export const DRUMMER_EVOLUTION = {
         years: '2018–Present',
         startYear: 2018,
         endYear: 2026,
-        description: 'Brzozowski recorded Dimmu Borgir\'s "Eonian" (2018) and, after an eight-year wait, the band\'s tenth studio album "Grand Serpent Rising" (2026), tracked in Gothenburg with longtime collaborator Fredrik Nordström and released on Nuclear Blast Records. By his July 5, 2014 appearance at the TAMA 40th Anniversary Drum Festival he had switched to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare, confirmed on TAMA\'s official artist page — the rig documented across both albums. His Paiste RUDE cymbal setup continued unchanged.',
+        description: 'Brzozowski recorded Dimmu Borgir\'s "Eonian" (2018) and, after an eight-year wait, the band\'s tenth studio album "Grand Serpent Rising" (2026), tracked in Gothenburg with longtime collaborator Fredrik Nordström and released on Nuclear Blast Records. By his July 5, 2014 appearance at the TAMA 40th Anniversary Drum Festival he had switched to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare, confirmed on TAMA\'s official artist page. In 2018 Daray walked Beatit.tv through his live festival kit at Pol\'and\'Rock Festival: a Tama Starclassic Birch/Bubinga kit, Meinl Classics Custom Dark cymbals (all except the ride), Remo heads, Vater 5B sticks and Tama Speed Cobra pedals. With Dimmu Borgir he said he uses 15-inch hi-hats as the main pair plus a 14-inch pair on his right, runs the newer Speed Cobra pedals, and uses triggers as his main kick sound. That kit talk describes his 2018 live setup; the gear on "Grand Serpent Rising" (2026) is not documented in it.',
         albums: ['Dimmu Borgir: Eonian (2018)', 'Dimmu Borgir: Grand Serpent Rising (2026)'],
         tours: ['Dimmu Borgir World Tours (2018–present)'],
+        evidence: [
+          { label: 'Beatit.tv · Pol\'and\'Rock Festival 2018 Behind the Scenes: Daray (kit talk on his 2018 live rig, August 27, 2018)', url: 'https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/' },
+          { label: 'Beatit.tv (Polish original) · Pol\'and\'Rock 2018 od perkusyjnej kuchni: Daray (2018): "Pałki to Vater 5B"', url: 'https://www.beatit.tv/polandrock-2018-od-perkusyjnej-kuchni-daray/' },
+        ],
         image: null,
 
         gear: {
@@ -19949,28 +19956,34 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           cymbals: {
-            item: 'Paiste RUDE & 2002 Series',
-            details: 'Same configuration',
-            notes: 'No change from the previous era.',
+            item: 'Meinl Classics Custom Dark (all except the ride)',
+            details: 'With Dimmu Borgir: 15" main hi-hats plus a 14" pair on his right. Ride on the 2018 festival kit: 22" Meinl Mb20',
+            notes: 'Per his 2018 Beatit.tv kit talk: "All my cymbals are Meinl Classic Custom Dark, except the ride", which he finds short on definition and bell. He chose the series for its loud attack and short sustain. Crash and china sizes are not stated.',
             change: null,
           },
           hardware: {
-            item: 'Pearl Demon Drive Double Pedal',
-            details: 'Unchanged',
-            notes: 'No change from the previous era.',
-            change: null,
+            item: 'Tama Speed Cobra pedals',
+            details: 'The newer Speed Cobra model is on his Dimmu Borgir kit; the previous model was on the 2018 festival kit',
+            notes: 'Per his 2018 Beatit.tv kit talk. He was still swapping between felt, rubber and plastic beaters live. The earlier Pearl Demon Drive listing for this era was not supported by a source.',
+            change: CHANGE_TYPES.SWITCH,
           },
           sticks: {
-            item: 'Vic Firth American Classic Extreme 5B',
-            details: 'Unchanged',
-            notes: 'No change from the previous era.',
-            change: null,
+            item: 'Vater 5B',
+            details: '5B live; he still uses 2B in the studio',
+            notes: 'Per his 2018 Beatit.tv kit talk he moved down from 2B to 5B for live playing as he neared 40. The English text prints the brand as "Vader"; the Polish original reads "Vater 5B".',
+            change: CHANGE_TYPES.SWITCH,
           },
           heads: {
-            item: 'Evans',
-            details: 'Consistent configuration',
-            notes: 'No significant change from the previous era.',
-            change: null,
+            item: 'Remo',
+            details: 'P3 Clear on the kicks, Emperor Vintage on the toms (live), Black Max snare batter, Ebony resonants',
+            notes: 'Per his 2018 Beatit.tv kit talk. He moved from clear Emperors to Emperor Vintage on the toms for durability and had used the Black Max since January 2018.',
+            change: CHANGE_TYPES.SWITCH,
+          },
+          electronics: {
+            item: 'Kick triggers (brand and module not stated)',
+            details: 'Triggered kick is his main sound live',
+            notes: 'Per his 2018 Beatit.tv kit talk: "I do use triggers and that\'s the main sound", though he still wants to hear the acoustic bass drum on stage.',
+            change: CHANGE_TYPES.NEW,
           },
         },
 
@@ -19985,7 +19998,8 @@ export const DRUMMER_EVOLUTION = {
           'Recorded Grand Serpent Rising (2026), Dimmu Borgir\'s tenth studio album, after an eight-year gap',
           'Grand Serpent Rising tracked in Gothenburg with producer Fredrik Nordström',
           'Switched from Pearl to Tama (Starclassic Performer B/B, S.L.P. Black Brass snare) by his July 5, 2014 TAMA 40th Anniversary Drum Festival appearance',
-          'Paiste RUDE cymbal setup unchanged since the Abrahadabra era',
+          '2018 live rig per his Beatit.tv kit talk: Meinl Classics Custom Dark cymbals, Remo heads, Vater 5B sticks, Tama Speed Cobra pedals',
+          'With Dimmu Borgir: 15" main hi-hats plus a 14" pair on his right, newer Speed Cobra pedals, triggers as the main kick sound',
         ],
 
         videos: [],
@@ -19995,7 +20009,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Daray play?',
-        a: 'Daray played a Pearl Reference Pure kit (custom black finish, double 22" kick) with a Pearl Reference Series snare during Dimmu Borgir\'s Abrahadabra era (2010), before switching to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare by his July 5, 2014 TAMA 40th Anniversary Drum Festival appearance — the Tama rig documented through Eonian (2018) and Grand Serpent Rising (2026). His Paiste RUDE & 2002 Series cymbals and Pearl Demon Drive double pedal have remained constant.',
+        a: 'Daray played a Pearl Reference Pure kit (custom black finish, double 22" kick) with a Pearl Reference Series snare during Dimmu Borgir\'s Abrahadabra era (2010), before switching to a Tama Starclassic Performer B/B (Piano Black) kit with a Tama S.L.P. Black Brass snare by his July 5, 2014 TAMA 40th Anniversary Drum Festival appearance — In a 2018 Beatit.tv kit talk at Pol\'and\'Rock Festival he described his kit as a Tama Starclassic Birch/Bubinga, played with Remo heads, Vater 5B sticks and Tama Speed Cobra pedals, with triggers supplying his main kick sound.',
       },
       {
         q: 'Was Daray in Vader before Dimmu Borgir?',
@@ -20011,7 +20025,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What cymbals does Daray use?',
-        a: 'Daray uses Paiste RUDE & 2002 Series cymbals — 14" RUDE Hi-Hats, 17" and 18" RUDE Crashes, and a 22" RUDE Power Ride — a dark, aggressive setup documented since Dimmu Borgir\'s Abrahadabra era.',
+        a: 'In 2018 Daray told Beatit.tv that all his cymbals are Meinl Classics Custom Dark except the ride, and that he has been with Meinl since 2007, officially since 2008. With Dimmu Borgir he uses 15-inch hi-hats as the main pair and a 14-inch pair on his right; the ride on his 2018 festival kit was a 22-inch Meinl Mb20.',
       },
     ],
 

@@ -3577,10 +3577,10 @@ export const ENDORSEMENT_TIMELINE = {
     band: 'Dimmu Borgir',
     currentEndorsements: {
       drums: { brand: 'Tama', model: 'Starclassic Performer B/B, Piano Black (snare: S.L.P. Black Brass LBR1465)', since: '2014' },
-      cymbals: { brand: 'Paiste', model: 'RUDE / 2002 Series', since: '2008' },
-      sticks: { brand: 'Vic Firth', model: 'American Classic Extreme 5B', since: '2008' },
-      heads: { brand: 'Evans', model: 'Emperor / Ambassador', since: '2008' },
-      hardware: { brand: 'Pearl', model: 'Demon Drive Double Bass Pedal', since: '2010' },
+      cymbals: { brand: 'Meinl', model: 'Classics Custom Dark (all except the ride)', since: '2008' },
+      sticks: { brand: 'Vater', model: '5B (documented 2018; 2B in the studio)' },
+      heads: { brand: 'Remo', model: 'P3 Clear kicks, Emperor Vintage toms, Black Max snare batter, Ebony resonants (documented 2018)' },
+      hardware: { brand: 'Tama', model: 'Speed Cobra pedals (documented 2018)' },
     },
     timeline: [
       {
@@ -3596,8 +3596,8 @@ export const ENDORSEMENT_TIMELINE = {
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.CYMBALS,
         from: null,
-        to: 'Paiste',
-        notes: 'Built his setup around Paiste RUDE and 2002 series cymbals (15" Sound Edge Hi-Hats, 22" RUDE Power Ride) for durability and projection across Dimmu Borgir\'s festival-scale live shows',
+        to: 'Meinl',
+        notes: 'Told Beatit.tv in 2018: "I\'ve been with Meinl since 2007, officially since 2008." By then all his cymbals were Meinl Classics Custom Dark except the ride, with 15" main hi-hats plus a 14" pair on his right in Dimmu Borgir. Source: https://en.beatit.tv/polandrock-festival-2018-behind-the-scenes-daray/',
       },
       {
         year: 2010,
@@ -3605,7 +3605,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.HARDWARE,
         from: null,
         to: 'Pearl',
-        notes: 'Used the Pearl Demon Drive chain-drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir',
+        notes: 'Used the Pearl Demon Drive double pedal on his Dimmu Borgir studio debut "Abrahadabra" (2010), recorded alongside the Kringkastingsorkestret orchestra and Schola Cantorum choir',
       },
       {
         year: 2014,

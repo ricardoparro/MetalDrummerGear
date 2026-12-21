@@ -7,8 +7,8 @@
 **Band / Album:** Godsmack — *IV* (2006)
 **Genre:** Hard Rock / Heavy Metal
 **Label:** Republic Records
-**Studio:** Los Angeles, California
-**Producer:** Godsmack
+**Studio:** Spiral Recording Studio, Los Angeles, California
+**Producer:** Sully Erna and Andy Johns
 
 ## Overview
 
@@ -126,4 +126,4 @@ A: Godsmack's *IV* (released April 25, 2006, on Republic Records) debuted at #1 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

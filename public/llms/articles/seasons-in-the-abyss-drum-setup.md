@@ -7,7 +7,7 @@
 **Band / Album:** Slayer — *Seasons in the Abyss* (1990)
 **Genre:** Thrash Metal
 **Label:** Def American / Columbia
-**Studio:** Eldorado Recording Studios, Hollywood, California
+**Studio:** Hit City West, Hollywood Sound and Record Plant, Los Angeles
 **Producer:** Rick Rubin
 
 ## Overview
@@ -16,7 +16,7 @@ Released on October 9, 1990, Seasons in the Abyss was Slayer's most commercially
 
 No other Slayer album documents Lombardo's versatility so completely. Reign in Blood (1986) showed what he could do at maximum speed. South of Heaven (1988) showed he could groove. Seasons in the Abyss showed he could do both on the same album, switching between registers without losing identity or intensity.
 
-Rick Rubin produced for the third consecutive Slayer record, this time at Eldorado Recording Studios in Hollywood. But Lombardo came to these sessions with a new kit: the switch from Tama to Pearl — Pearl Masters Custom shells, Zildjian A and K series cymbals — marked a significant gear transition at the peak of the Lombardo era. The Pearl's maple character brought a warmer, more open sound than the Tama Artstar II's punchy birch, while the Zildjian cymbals provided a drier, more controlled response than the Paiste RUDE series that had defined Reign in Blood and South of Heaven.
+Rick Rubin produced for the third consecutive Slayer record. According to [Loudwire's album retrospective](https://loudwire.com/slayer-seasons-in-the-abyss-album-anniversary/), the band entered Hit City West in Los Angeles with Rubin in March 1990 and, over the following four months, also worked at Hollywood Sound and Record Plant. Lombardo came to these sessions with a new kit: the switch from Tama to Pearl — Pearl Masters Custom shells, Zildjian A and K series cymbals — marked a significant gear transition at the peak of the Lombardo era. The Pearl's maple character brought a warmer, more open sound than the Tama Artstar II's punchy birch, while the Zildjian cymbals provided a drier, more controlled response than the Paiste RUDE series that had defined Reign in Blood and South of Heaven.
 
 The result is a drum sound that sits between Slayer's two earlier Rick Rubin records: heavier and more sonically varied than Reign in Blood's deliberately monolithic approach, but with more attack and aggression than South of Heaven's groove-forward mix. "War Ensemble" opens the album at close to Reign in Blood tempos. The title track closes it with one of the most studied mid-tempo drum performances in metal history.
 
@@ -73,7 +73,7 @@ For drummers studying the complete Lombardo arc, see the [Reign in Blood drum se
 
 - Reached #40 US Billboard 200 and #1 on the Heatseekers chart — peak Lombardo-era commercial performance
 - Gear transition: Pearl Masters Custom replaces Tama Artstar II; Zildjian A/K replaces Paiste RUDE/2002
-- Third consecutive Rick Rubin production; recorded at Eldorado Recording Studios, Hollywood
+- Third consecutive Rick Rubin production; recorded at Hit City West, Hollywood Sound and Record Plant, Los Angeles
 - "War Ensemble" (speed) + "Dead Skin Mask" (groove) + "Seasons in the Abyss" (mid-tempo) = complete Lombardo range on one record
 - Final full Lombardo studio album before his first departure from Slayer in 1992
 - Significant kit transition: Tama Artstar II birch → Pearl Masters Custom maple

@@ -2066,13 +2066,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2017,
     "genre": "Melodic Death Metal",
     "title": "Daniel Erlandsson's Drum Setup on Arch Enemy's Will to Power (2017)",
-    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Will to Power (2017) — the chart-topping White-Gluz era album that reached the Top 5 in Germany, Sweden, and Austria. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and Jens Bogren's production at Fascination Street Studio.",
+    "description": "Daniel Erlandsson's drum setup on Arch Enemy's Will to Power (2017) — the chart-topping White-Gluz era album that reached the Top 5 in Germany, Sweden, and Austria. Pearl Reference Pure, Sabian AAX/HHX and Pearl Eliminator on an album Erlandsson co-produced with Michael Amott, mixed and mastered by Jens Bogren.",
     "ogImage": "/images/albums/will-to-power-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Jens Bogren, Michael Amott"
+    "producer": "Michael Amott and Daniel Erlandsson (mixed and mastered by Jens Bogren)"
   },
   "deceivers-drum-setup": {
     "moduleFile": "daniel-erlandsson",

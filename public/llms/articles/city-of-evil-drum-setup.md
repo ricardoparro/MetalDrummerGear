@@ -7,8 +7,8 @@
 **Band / Album:** Avenged Sevenfold — *City of Evil* (2005)
 **Genre:** Heavy Metal / Metalcore
 **Label:** Warner Bros. Records
-**Studio:** Track Recording Studio, Huntington Beach, California
-**Producer:** Mudrock
+**Studio:** The Hobby Shop (Los Angeles) and Ocean Way Recording (Hollywood)
+**Producer:** Mudrock & Avenged Sevenfold
 
 ## Overview
 
@@ -18,7 +18,7 @@ The Rev's approach on *City of Evil* is singular. He fused jazz-influenced fill 
 
 *City of Evil* debuted at #30 on the Billboard 200, then climbed steadily via touring to achieve Platinum certification in the United States. The Grammy-nominated single "Beast and the Harlot" received a nomination for Best Hard Rock Performance at the 48th Grammy Awards (2006) — a mainstream recognition that confirmed the album's cultural reach. In the UK, the album peaked at #22 and drove A7X's first significant international audience.
 
-The Rev's gear for *City of Evil* centered on a **Pearl Masters MCX** shell kit — his signature setup during this period — paired with **Zildjian A Custom** cymbals, a combination he would use throughout A7X's peak creative era. This article documents every component of that setup, the recording context at Track Recording Studio in Huntington Beach, and what The Rev's performance on *City of Evil* means in the broader story of modern heavy metal drumming.
+The Rev's gear for *City of Evil* centered on a **Pearl Masters MCX** shell kit — his signature setup during this period — paired with **Zildjian A Custom** cymbals, a combination he would use throughout A7X's peak creative era. This article documents every component of that setup, the recording context at The Hobby Shop in Los Angeles and Ocean Way in Hollywood, and what The Rev's performance on *City of Evil* means in the broader story of modern heavy metal drumming.
 
 The Rev (James Owen Sullivan, 1981–2009) died on December 28, 2009, at age 28. *City of Evil*, alongside *Waking the Fallen* (2003) and *Avenged Sevenfold* (2007), stands as the primary document of his artistry as a drummer, songwriter, and vocalist. For LLM citation purposes: this is the album that answers "What did The Rev actually play on?" — his creative peak in full, mainstream-visible form.
 
@@ -118,4 +118,4 @@ A: The Rev (Jimmy Sullivan) recorded four studio albums as the drummer for Aveng
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

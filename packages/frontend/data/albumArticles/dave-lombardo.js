@@ -2110,11 +2110,11 @@ export const articles = {
     "year": 2009,
     "genre": "Thrash Metal",
     "label": "American Recordings",
-    "studio": "Henson Recording Studios, Hollywood, CA",
+    "studio": "The Pass Studios, Los Angeles",
     "producer": "Greg Fidelman",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-21",
     "author": "MetalForge Editorial",
     "title": "Dave Lombardo's Drum Setup on Slayer's World Painted Blood (2009)",
     "description": "Dave Lombardo's final Slayer studio album before his 2013 departure. Complete gear breakdown of the Tama Starclassic Maple kit, custom steel snares, Zildjian K Custom Dark cymbals, and Tama Iron Cobra 900 pedals that powered World Painted Blood — the closing chapter of a 30-year arc.",
@@ -2254,11 +2254,10 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Greg Fidelman and the 2009 Sound",
-      "content": "World Painted Blood was produced by Greg Fidelman, a Los Angeles-based engineer and producer who had previously worked with Red Hot Chili Peppers and Metallica (he would later produce Hardwired...to Self-Destruct in 2016). His approach to Lombardo's drum sound was drier and more direct than either Rick Rubin's raw 1986 aesthetic or Josh Abraham's layered 2006 production — a middle path that aimed for controlled aggression without the clinical precision of modern metal overproduction.\n\n**Kit Tuning:**\nLombardo tuned the Starclassic Maple tighter and drier than the Pearl MCX of Christ Illusion, reducing sustain and maximizing attack definition. The result was a drum sound with quick decay that allowed rapid passages to remain distinct even at extreme tempos. On blast beat sections like those found in \"Unit 731\" and \"Snuff,\" each stroke registered individually rather than blurring into a continuous texture.\n\n**Double Bass Production:**\nThe Iron Cobra 900 Power Glide pedals' linear response contributed to cleaner double bass articulation in the recording. Fidelman miked each kick drum independently with close-mic and port-mic configurations, capturing the Starclassic Maple's punchy low-end with controlled sub-frequency extension.\n\n**Room at Henson:**\nHenson Recording Studios in Hollywood provided a controlled acoustic environment — capable of capturing room ambience when needed but accommodating the drier, tighter approach Fidelman and Lombardo pursued. The drum sound on World Painted Blood is notably drier than Christ Illusion, with less room bleed contributing to a more immediate, aggressive presentation.\n\n**Snare Processing:**\nThe steel snare was captured with minimal processing relative to the Christ Illusion brass snare — its natural attack required less shaping to achieve the cutting, precise character Fidelman wanted.",
+      "content": "World Painted Blood was produced by Greg Fidelman, a Los Angeles-based engineer and producer who had previously worked with Red Hot Chili Peppers and Metallica (he would later produce Hardwired...to Self-Destruct in 2016). His approach to Lombardo's drum sound was drier and more direct than either Rick Rubin's raw 1986 aesthetic or Josh Abraham's layered 2006 production — a middle path that aimed for controlled aggression without the clinical precision of modern metal overproduction. Slayer and Fidelman completed the album in March 2009 at The Pass Studios in Los Angeles, according to [Guitar World's November 2009 feature \"Slayer: Grave New World\"](https://www.guitarworld.com/gw-archive/slayer-grave-new-world).\n\n**Kit Tuning:**\nLombardo tuned the Starclassic Maple tighter and drier than the Pearl MCX of Christ Illusion, reducing sustain and maximizing attack definition. The result was a drum sound with quick decay that allowed rapid passages to remain distinct even at extreme tempos. On blast beat sections like those found in \"Unit 731\" and \"Snuff,\" each stroke registered individually rather than blurring into a continuous texture.\n\n**Double Bass Production:**\nThe Iron Cobra 900 Power Glide pedals' linear response contributed to cleaner double bass articulation in the recording. Fidelman miked each kick drum independently with close-mic and port-mic configurations, capturing the Starclassic Maple's punchy low-end with controlled sub-frequency extension.\n\n**Snare Processing:**\nThe steel snare was captured with minimal processing relative to the Christ Illusion brass snare — its natural attack required less shaping to achieve the cutting, precise character Fidelman wanted.",
       "keyTechniques": [
         "Greg Fidelman production — drier, more direct than both the 1986 Rubin and 2006 Abraham approaches",
         "Tighter, faster-decaying tuning on Starclassic Maple toms versus MCX approach",
-        "Henson Recording Studios provides controlled acoustic environment",
         "Steel snare requires less processing than Christ Illusion's brass Free-Floating",
         "Iron Cobra 900 Power Glide linear cam provides clean double-bass articulation in recording"
       ]
@@ -2346,7 +2345,7 @@ export const articles = {
         {
           "category": "Studio",
           "then": "Track Studios/The Mansion, Josh Abraham producing",
-          "now": "Henson Recording Studios, Greg Fidelman producing"
+          "now": "The Pass Studios, Los Angeles (March 2009 sessions), Greg Fidelman producing"
         }
       ]
     },
@@ -2401,7 +2400,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "The Last Arc Entry",
-      "content": "World Painted Blood is the record that closes Dave Lombardo's Slayer story — not with a Grammy or a genre-defining peak, but with a solid, direct thrash album that demonstrated everything he had developed across 26 years with the band. The Tama Starclassic Maple, the Zildjian K Custom Dark cymbals, the Iron Cobra 900 pedals, the Vic Firth signature sticks: this was the final configuration of the Lombardo Slayer rig, captured by Greg Fidelman at Henson Recording Studios before the 2013 departure.\n\nThe album's #17 Billboard 200 debut, \"Psychopathy Red\"'s controversy, and the production that returned to a drier, more aggressive aesthetic after Christ Illusion's polished Grammy moment — all of these positioned World Painted Blood as a fitting conclusion to a chapter that had started with a teenager playing a budget Ludwig kit on Show No Mercy.\n\nFor drummers studying the complete Lombardo catalog, this is the final entry. After Show No Mercy's raw debut, Reign in Blood's genre-defining peak, South of Heaven's groove transition, the Christ Illusion comeback, and everything in between — World Painted Blood is where the arc ends.\n\nSee the [Christ Illusion drum setup](/articles/christ-illusion-drum-setup) for the 2006 Grammy-winning comeback chapter, the [Reign in Blood drum setup](/articles/reign-in-blood-drum-setup) for the 1986 speed apex, and the [Dave Lombardo drummer profile](/drummers/dave-lombardo) for the complete career overview across both Slayer eras and beyond."
+      "content": "World Painted Blood is the record that closes Dave Lombardo's Slayer story — not with a Grammy or a genre-defining peak, but with a solid, direct thrash album that demonstrated everything he had developed across 26 years with the band. The Tama Starclassic Maple, the Zildjian K Custom Dark cymbals, the Iron Cobra 900 pedals, the Vic Firth signature sticks: this was the final configuration of the Lombardo Slayer rig, captured by Greg Fidelman, who finished the album with the band at The Pass Studios in Los Angeles in March 2009, before the 2013 departure.\n\nThe album's #17 Billboard 200 debut, \"Psychopathy Red\"'s controversy, and the production that returned to a drier, more aggressive aesthetic after Christ Illusion's polished Grammy moment — all of these positioned World Painted Blood as a fitting conclusion to a chapter that had started with a teenager playing a budget Ludwig kit on Show No Mercy.\n\nFor drummers studying the complete Lombardo catalog, this is the final entry. After Show No Mercy's raw debut, Reign in Blood's genre-defining peak, South of Heaven's groove transition, the Christ Illusion comeback, and everything in between — World Painted Blood is where the arc ends.\n\nSee the [Christ Illusion drum setup](/articles/christ-illusion-drum-setup) for the 2006 Grammy-winning comeback chapter, the [Reign in Blood drum setup](/articles/reign-in-blood-drum-setup) for the 1986 speed apex, and the [Dave Lombardo drummer profile](/drummers/dave-lombardo) for the complete career overview across both Slayer eras and beyond."
     }
   },
   "whats-in-dave-lombardos-kit": {

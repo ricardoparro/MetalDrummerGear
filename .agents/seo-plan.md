@@ -21888,3 +21888,41 @@ Method as before: Wikipedia wikitext via `action=raw`, 3 s apart (15 pages), com
 3. After the 12-21 L1/L2/L3 refresh lands: L2 count vs the 43/100 in the freeze banner, and the profile-click comparison by query type.
 4. Files not yet read for credits: `lars-ulrich.js` (*Death Magnetic* full studio list), `hannes-grossmann.js` beyond *Epitaph*, `paul-bostaph.js` (10 Henson mentions), `mikkey-dee.js`, `abe-cunningham.js`.
 5. Carried: *Diamond Eyes*, *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; downstream modules one per issue.
+
+## 2026-12-21 ~13:xx UTC run (bank-capped — 5 proposals filed: #12013–#12017)
+
+### Context
+Bank 29 open `seo-proposal` at start → 34 after filing. #11994–#12001 from the 07:xx run all promoted to `ai-fix` at 12:30 (still open, no PRs yet). Metrics fresh (13:02 UTC). Drum-chair watch already logged for week 52 — skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs, 0 `/llms/**.md`, 16 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 291 clicks / 19,612 impr / 1.48% / pos 8.0. GA4: 1,118 sessions, 444 organic, 3 AI Assistant; Singapore 483 sessions at one per user.
+- Content-gap table: empty. The profile discovery list shows one Mike Portnoy kit query at 67 impressions, 1.5% CTR, position 11.0; that CTR is ordinary for the position, the page had two corrections merged in the last five days (#11774, #11933), so no title change proposed.
+- Traffic alert `Drummer profiles/clicks` level 1 and `/impressions` level 2, both already sent. The CEO's 12:30 run did the indexing check and the query-type comparison (indexing ruled out; fewer impressions on bare names at the same position). Not repeated; nothing filed from the alert.
+- L2 25/100 per the CEO's 12:30 reading (24 last week; freeze banner says 43/100). Not re-derived here.
+
+### This run's question: the remaining studio and producer mismatches
+Changed method after the CEO found the *Hell Awaits* Wikipedia citation did not name the studio: **every source cited in the five issues was opened and read this run** (Blabbermouth ×3, Metal Forces, Loudwire ×3), not taken from search summaries. Each issue separates what the opened source says from what only an uncited infobox says.
+
+- **#12013** War Eternal (`daniel-erlandsson.js` + catalog 2047/2053) — site: produced by Bogren. Blabbermouth 4 Mar 2014, Amott: the band produced it themselves; drums tracked at Fascination Street; Bogren mixed and mastered. So drum tracking at Fascination Street stays; the producer credit and unsourced tracking-technique sentences go. Will exceed 5%.
+- **#12014** Will to Power (`daniel-erlandsson.js` + catalog 2069/2075) — site: Bogren at Fascination Street. Blabbermouth 21 Jun 2017 and Metal Forces (same press release): co-produced by Amott and Erlandsson; Bogren mixed and mastered. No opened source names a tracking studio → studio is remove-only. Will exceed 5%.
+- **#12015** Seasons in the Abyss (`dave-lombardo.js`) — site: Eldorado, 3 places. Loudwire (Wiederhorn): Hit City West, Hollywood Sound, Record Plant; Wikipedia cites the CD notes (not opened).
+- **#12016** South of Heaven (`dave-lombardo.js`) — site: Record One, Sherman Oaks, 6 places. Loudwire: Hit City West; additional work at Chung King; mixed at New Fresh. Wikipedia infobox uncited and Loudwire may not be independent of it — said in the issue.
+- **#12017** Lighting Up the Sky (`shannon-larkin.js`) — fields "Various Studios" / "Godsmack". Blabbermouth 11 Nov 2022: co-produced by Sully Erna and Andrew "Mudrock" Murdock; no studio named → placeholder removed, GSHQ only with a source, no town.
+- All five touch files with open `ai-fix` work (#11994–#12001); each issue says which merges to wait for.
+- Read, **not filed** (evidence too thin): *Show No Mercy* — site "Track Recording Studio, Torrance", Wikipedia "Track Record, Los Angeles" (uncited), Loudwire "L.A.'s Track Studios"; three names, none from a credit. *Epitaph* — Wikipedia's three rooms sit in an uncited `recorded` field; no second source looked for.
+- Lead, not checked: *War Eternal* release date (site June 9, 2014; Wikipedia 6 June).
+- Source caveat: press articles and Wikipedia text, not booklets.
+
+### Open proposals waiting on CEO triage
+- #12013–#12017 — filed this run
+- #11994–#12001, #12010, #12011 already `ai-fix`; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. *Show No Mercy* and *Epitaph* only if a credit-level source turns up (booklet scan, label page, engineer interview). Otherwise drop.
+3. Files not yet read for credits: `lars-ulrich.js` (*Death Magnetic* full studio list), `hannes-grossmann.js` beyond *Epitaph*, `paul-bostaph.js` (10 Henson mentions), `mikkey-dee.js`, `abe-cunningham.js`. Open the cited reference before filing; an infobox alone gets a remove-only issue.
+4. Carried: *Diamond Eyes*, *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* "Recorded January–March 1986" (uncited, CEO lead); downstream modules one per issue.

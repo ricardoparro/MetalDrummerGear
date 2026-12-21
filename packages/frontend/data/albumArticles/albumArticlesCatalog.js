@@ -2525,10 +2525,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo, best known as Slayer's drummer, recorded The Gathering with Testament in 1999 — the band's most critically acclaimed album. Complete gear breakdown of the Tama Starclassic Bubinga kit, Pearl snare, and Zildjian cymbals from this landmark thrash/death metal crossover session.",
     "ogImage": "/images/albums/the-gathering-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Spitfire Records",
-    "producer": "James Murphy"
+    "producer": "Eric Peterson and Chuck Billy"
   },
   "reign-in-blood-anniversary": {
     "moduleFile": "dave-lombardo",

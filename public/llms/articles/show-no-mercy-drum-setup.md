@@ -65,7 +65,7 @@ The China cymbal was already a fixture of Lombardo's vocabulary from the start. 
 
 Show No Mercy is where the Dave Lombardo story begins. Not the fully-formed Lombardo of Reign in Blood, with his Pearl Maxwin kit and Rick Rubin capturing every stroke in crystalline detail — but the 19-year-old with a Ludwig kit and Zildjian cymbals, playing at speeds nobody had attempted before, on a budget that barely covered two days of professional studio time.
 
-The rawness of Show No Mercy is its historical value. The album documents thrash metal at the moment of creation, before the genre had production standards, before the gear endorsements arrived, before Rick Rubin and Andy Wallace and Eldorado Studios. Four young musicians in a budget studio in Torrance, California, playing as hard and fast as they could.
+The rawness of Show No Mercy is its historical value. The album documents thrash metal at the moment of creation, before the genre had production standards, before the gear endorsements arrived, before Rick Rubin and Andy Wallace and Hit City West. Four young musicians in a budget studio in Torrance, California, playing as hard and fast as they could.
 
 For drummers studying this period, the lesson isn't about the gear — it's about what raw talent and relentless practice can achieve before the infrastructure catches up. Lombardo's Cuban-influenced rhythmic sensibility, his double bass stamina, his instinctive reading of riff structures: all of it is present on Show No Mercy, unpolished but unmistakable.
 
@@ -125,4 +125,4 @@ A: The contrast between the two setups traces Lombardo's entire developmental ar
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

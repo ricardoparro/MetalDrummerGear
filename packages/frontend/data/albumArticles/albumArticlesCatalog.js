@@ -2331,7 +2331,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete drum gear breakdown for Slayer's Reign in Blood. Discover Dave Lombardo's kit, cymbals, and the recording techniques that created the most intense thrash album ever.",
     "ogImage": "/images/albums/reign-in-blood-drums.webp",
     "datePublished": "2026-03-08",
-    "dateModified": "2026-03-08",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Def Jam Recordings",
     "producer": "Rick Rubin"

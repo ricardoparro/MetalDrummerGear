@@ -7,14 +7,14 @@
 **Band / Album:** Slayer — *Reign in Blood* (1986)
 **Genre:** Thrash Metal
 **Label:** Def Jam Recordings
-**Studio:** Eldorado Recording Studios, Hollywood
+**Studio:** Hit City West, Los Angeles
 **Producer:** Rick Rubin
 
 ## Overview
 
 On October 7, 1986, Slayer released Reign in Blood — 29 minutes of the most intense, uncompromising thrash metal ever recorded. At the center of this sonic assault was Dave Lombardo, whose drumming set new standards for speed, precision, and controlled chaos in heavy music.
 
-Produced by Rick Rubin at Eldorado Recording Studios in Hollywood, Reign in Blood stripped away the excess of mid-80s metal production. The drums were dry, punchy, and in-your-face — no reverb-soaked power ballad sounds here. Rubin captured Lombardo's playing with brutal honesty.
+Recorded at Hit City West in Los Angeles between January and March 1986, with Rick Rubin producing and Andy Wallace engineering, Reign in Blood stripped away the excess of mid-80s metal production. The drums were dry, punchy, and in-your-face — no reverb-soaked power ballad sounds here. Rubin captured Lombardo's playing with brutal honesty.
 
 From the opening seconds of "Angel of Death" (a song so controversial it delayed the album's release), Lombardo's double bass assault announces that this album would be different. The sustained blast beats, the Cuban-influenced fills, the sheer stamina required for songs like "Necrophobic" and "Criminally Insane" — all captured with clarity and impact.
 
@@ -71,7 +71,7 @@ The gear Dave Lombardo used was professional but not exotic. The Pearl kit and P
 
 ## Key Facts
 
-- Recorded in just three weeks at Eldorado Studios, Hollywood
+- Recorded January–March 1986 at Hit City West, Los Angeles
 - Rick Rubin's production emphasized raw power over polish
 - Album runs only 29 minutes but contains no filler
 - Lombardo's performance influenced every extreme metal drummer since
@@ -114,4 +114,4 @@ A: Dave Lombardo's Pearl double bass setup would have cost approximately $2,500 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*

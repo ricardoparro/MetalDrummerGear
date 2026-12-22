@@ -1,4 +1,10 @@
 {
+  "Sitewide/clicks": {
+    "level": 1
+  },
+  "Sitewide/impressions": {
+    "level": 1
+  },
   "Drummer profiles/clicks": {
     "level": 1,
     "detail": "sent"

@@ -120,7 +120,7 @@ Where Kollias's Demon XR favors pure linear speed, Grossmann's 9000 shows that a
 - Premium price for a chain-drive pedal
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — Drives demanding blast-beat and odd-subdivision patterns
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — Drives demanding blast-beat and odd-subdivision patterns
 
 **Verdict:** The precision choice for classically-informed technical death metal with constantly shifting subdivisions.
 

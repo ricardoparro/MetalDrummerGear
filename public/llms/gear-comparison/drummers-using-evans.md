@@ -35,7 +35,7 @@ Evans (a D'Addario brand) is one of the two dominant drumhead makers in professi
 - **[Mike Mangini](https://metalforge.io/drummers/mike-mangini)** — Dream Theater — Evans (standard configuration)
 - **[Matt Garstka](https://metalforge.io/drummers/matt-garstka)** — Animals as Leaders — Evans (standard configuration)
 - **[Daniel Erlandsson](https://metalforge.io/drummers/daniel-erlandsson)** — Arch Enemy — Evans (standard configuration)
-- **[Hannes Grossmann](https://metalforge.io/drummers/hannes-grossmann)** — Obscura / ex-Necrophagist / Alkaloid — Evans (standard configuration)
+- **[Hannes Grossmann](https://metalforge.io/drummers/hannes-grossmann)** — Alkaloid / ex-Obscura / ex-Necrophagist — Evans (standard configuration)
 - **[Daray](https://metalforge.io/drummers/daray)** — Dimmu Borgir / Vader — Evans (standard configuration)
 - **[Jocke Wallgren](https://metalforge.io/drummers/jocke-wallgren)** — Amon Amarth — Evans (standard configuration)
 - **[Tim Yeung](https://metalforge.io/drummers/tim-yeung)** — Morbid Angel / Hate Eternal / Vital Remains — Evans (standard configuration)

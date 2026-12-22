@@ -3540,7 +3540,7 @@ For the most compositionally complex corners of technical death metal, where pre
             sizes: "8\" to 18\""
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "Evans SST-ring heads for classically-informed, odd-meter precision" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "Evans SST-ring heads for classically-informed, odd-meter precision" }
           ],
           verdict: "The best choice for the genre's most compositionally complex, odd-meter-heavy corners.",
           rating: 4.6,
@@ -42055,7 +42055,7 @@ The hand-hammered B20 bronze construction favors control and articulation over s
             weight: "Medium"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "21\" Byzance Traditional Ride for classically-informed, odd-meter clarity" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "21\" Byzance Traditional Ride for classically-informed, odd-meter clarity" }
           ],
           verdict: "The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.",
           rating: 4.8,
@@ -97335,7 +97335,7 @@ The DW Collectors 14x5.5" Maple snare at the core of his setup is tuned for ghos
             tomSizes: "Various configurations"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "Crisp, controlled tone for classically-informed, odd-meter tech-death" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "Crisp, controlled tone for classically-informed, odd-meter tech-death" }
           ],
           verdict: "The precision choice for tech-death drummers who prioritize articulation and control over raw power.",
           rating: 4.8,
@@ -97752,7 +97752,7 @@ The setup reflects Grossmann's dual identity as a technical death metal drummer 
             series: "Byzance"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "Crisp, controlled tone for classically-informed, odd-meter phrasing" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "Crisp, controlled tone for classically-informed, odd-meter phrasing" }
           ],
           verdict: "The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.",
           rating: 4.8,
@@ -98168,7 +98168,7 @@ Where Kollias's Demon XR favors pure linear speed, Grossmann's 9000 shows that a
             weight: "5.2 kg (pair)"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "Drives demanding blast-beat and odd-subdivision patterns" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "Drives demanding blast-beat and odd-subdivision patterns" }
           ],
           verdict: "The precision choice for classically-informed technical death metal with constantly shifting subdivisions.",
           rating: 4.7,
@@ -100602,7 +100602,7 @@ The setup reflects Grossmann's dual identity as a technical death metal drummer 
             decay: "Bright, cutting"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "18\" & 19\" Byzance Brilliant Crashes for classically-informed, odd-meter phrasing" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "18\" & 19\" Byzance Brilliant Crashes for classically-informed, odd-meter phrasing" }
           ],
           verdict: "The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.",
           rating: 4.8,
@@ -107783,7 +107783,7 @@ The setup reflects Grossmann's dual identity as a technical death metal drummer 
             series: "Byzance"
           },
           usedBy: [
-            { name: "Hannes Grossmann", band: "Obscura / ex-Necrophagist / Alkaloid", note: "Crisp, controlled tone for classically-informed, odd-meter phrasing" }
+            { name: "Hannes Grossmann", band: "Alkaloid / ex-Obscura / ex-Necrophagist", note: "Crisp, controlled tone for classically-informed, odd-meter phrasing" }
           ],
           verdict: "The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.",
           rating: 4.7,

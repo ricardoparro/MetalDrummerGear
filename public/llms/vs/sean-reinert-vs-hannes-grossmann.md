@@ -1,6 +1,6 @@
 # Sean Reinert vs Hannes Grossmann — Drum Kit Comparison
 
-> Side-by-side gear comparison between Sean Reinert (Death / Cynic) and Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid).
+> Side-by-side gear comparison between Sean Reinert (Death / Cynic) and Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/sean-reinert-vs-hannes-grossmann
 
@@ -64,4 +64,4 @@ A: Yes — Sean Reinert was the drummer on Cynic's debut album "Focus" (1993), w
 
 ---
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

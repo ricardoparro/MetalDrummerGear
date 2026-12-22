@@ -246,7 +246,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 56,
           "name": "Hannes Grossmann",
           "slug": "hannes-grossmann",
-          "band": "Obscura / ex-Necrophagist / Alkaloid",
+          "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
           "configString": "Vic Firth American Classic 5B"
         },
         {
@@ -1095,7 +1095,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 56,
           "name": "Hannes Grossmann",
           "slug": "hannes-grossmann",
-          "band": "Obscura / ex-Necrophagist / Alkaloid",
+          "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
           "configString": "DW 9000 Series Double Pedal"
         },
         {
@@ -1440,7 +1440,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 56,
           "name": "Hannes Grossmann",
           "slug": "hannes-grossmann",
-          "band": "Obscura / ex-Necrophagist / Alkaloid",
+          "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
           "configString": "Meinl Byzance Series (14\" Byzance Traditional Hi-Hats, 18\" & 19\" Byzance Brilliant Crashes, 21\" Byzance Traditional Ride)"
         },
         {

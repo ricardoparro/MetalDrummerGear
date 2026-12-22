@@ -1,6 +1,6 @@
 # Jaska Raatikainen vs Hannes Grossmann — Drum Kit Comparison
 
-> Side-by-side gear comparison between Jaska Raatikainen (Children of Bodom) and Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid).
+> Side-by-side gear comparison between Jaska Raatikainen (Children of Bodom) and Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/jaska-raatikainen-vs-hannes-grossmann
 
@@ -67,4 +67,4 @@ A: Hannes Grossmann plays with an open-handed setup and is known for clean, arti
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

@@ -357,7 +357,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 56,
               "name": "Hannes Grossmann",
               "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
               "configString": "DW Collectors Series"
             },
             {
@@ -907,7 +907,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 56,
               "name": "Hannes Grossmann",
               "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
               "configString": "DW Collectors 14x5.5\" Maple"
             },
             {
@@ -1679,7 +1679,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 56,
               "name": "Hannes Grossmann",
               "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
               "configString": "Meinl Byzance Series (14\" Byzance Traditional Hi-Hats, 18\" & 19\" Byzance Brilliant Crashes, 21\" Byzance Traditional Ride)"
             },
             {
@@ -1933,7 +1933,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 56,
               "name": "Hannes Grossmann",
               "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
               "configString": "Vic Firth American Classic 5B"
             },
             {
@@ -2535,7 +2535,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 56,
               "name": "Hannes Grossmann",
               "slug": "hannes-grossmann",
-              "band": "Obscura / ex-Necrophagist / Alkaloid",
+              "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
               "configString": "DW 9000 Series Double Pedal"
             },
             {

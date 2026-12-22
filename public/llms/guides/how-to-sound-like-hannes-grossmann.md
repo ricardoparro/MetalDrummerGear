@@ -1,7 +1,7 @@
 # How to Sound Like Hannes Grossmann — Obscura / Technical Death Metal Drum Guide
 
 **Drummer:** Hannes Grossmann  
-**Band:** Obscura / ex-Necrophagist / Alkaloid  
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist  
 **Genre:** Technical Death Metal  
 **Guide URL:** https://metalforge.io/guides/how-to-sound-like-hannes-grossmann
 

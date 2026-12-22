@@ -1,6 +1,6 @@
 # Hannes Grossmann — Signature Drum Licks & Patterns
 
-**Band:** Obscura / ex-Necrophagist / Alkaloid | **Genre:** Technical Death Metal | **Lick Count:** 3
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist | **Genre:** Technical Death Metal | **Lick Count:** 3
 
 ---
 
@@ -111,4 +111,4 @@ Hannes Grossmann's style is defined by precision, timing, and genre-defining gro
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

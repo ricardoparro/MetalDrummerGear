@@ -86,7 +86,7 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Gavin Harrison](https://metalforge.io/pedals/setups/gavin-harrison) | Porcupine Tree / King Crimson | Sonor Perfect Balance | [Markdown](https://metalforge.io/llms/pedals/setups/gavin-harrison.md) |
 | [Gene Hoglan](https://metalforge.io/pedals/setups/gene-hoglan) | ex-Death / ex-Testament / ex-Dethklok / Dark Angel | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/gene-hoglan.md) |
 | [George Kollias](https://metalforge.io/pedals/setups/george-kollias) | Nile | Pearl Demon XR | [Markdown](https://metalforge.io/llms/pedals/setups/george-kollias.md) |
-| [Hannes Grossmann](https://metalforge.io/pedals/setups/hannes-grossmann) | Obscura / ex-Necrophagist / Alkaloid | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/hannes-grossmann.md) |
+| [Hannes Grossmann](https://metalforge.io/pedals/setups/hannes-grossmann) | Alkaloid / ex-Obscura / ex-Necrophagist | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/hannes-grossmann.md) |
 | [Hellhammer](https://metalforge.io/pedals/setups/hellhammer) | Mayhem | Axis | [Markdown](https://metalforge.io/llms/pedals/setups/hellhammer.md) |
 | [Igor Cavalera](https://metalforge.io/pedals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Tama Iron Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/igor-cavalera.md) |
 | [Inferno](https://metalforge.io/pedals/setups/inferno) | Behemoth | Monolit Czarcie Kopyto | [Markdown](https://metalforge.io/llms/pedals/setups/inferno.md) |
@@ -127,4 +127,4 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 - [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-12-17 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*

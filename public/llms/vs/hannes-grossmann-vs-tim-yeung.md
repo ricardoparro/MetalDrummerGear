@@ -1,6 +1,6 @@
 # Hannes Grossmann vs Tim Yeung — Drum Kit Comparison
 
-> Side-by-side gear comparison between Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) and Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal).
+> Side-by-side gear comparison between Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) and Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal).
 
 **Category:** Extreme / Death / Black Metal · **URL:** https://metalforge.io/vs/hannes-grossmann-vs-tim-yeung
 

@@ -11725,7 +11725,10 @@ export const DRUMMER_EVOLUTION = {
         years: '2016–2019',
         startYear: 2016,
         endYear: 2019,
-        description: 'Megadeth recruited Verbeuren in 2016 to handle touring duties for "Dystopia" — the studio album that Chris Adler had recorded — while Dirk learned four decades of Megadeth classics from "Peace Sells" to "Rust in Peace" for the live stage. "Dystopia" went on to win the Grammy for Best Metal Performance, and Dirk\'s touring work proved he could honor Megadeth\'s legacy while bringing his own power to the kit.',
+        description: 'Megadeth recruited Verbeuren in 2016 to handle touring duties for "Dystopia" — the studio album that Chris Adler had recorded — while Dirk learned four decades of Megadeth classics from "Peace Sells" to "Rust in Peace" for the live stage. "Dystopia" went on to win the Grammy for Best Metal Performance, and Dirk\'s touring work proved he could honor Megadeth\'s legacy while bringing his own power to the kit. At an October 2018 clinic in Bydgoszcz he said he does not trigger anything live, with only an occasional safety trigger on the bass drum, and that he uses a Roland SPD-SX to launch his clinic tracks and Roland V-Drums at home.',
+        evidence: [
+          { label: 'Beatit.tv · Dirk Verbeuren kit rundown, DrumCenter clinic, Bydgoszcz (10 Oct 2018)', url: 'https://en.beatit.tv/?p=22189' },
+        ],
         albums: ['Dystopia (2016, touring)'],
         tours: ['Dystopia World Tour 2016–2019'],
         image: null,
@@ -11738,15 +11741,15 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           snare: {
-            item: 'Model unconfirmed',
-            details: 'No specific snare model documented for this era',
-            notes: 'No source documents a specific snare model for the 2016–2019 touring era — his first confirmed signature snare is the Tama S.L.P. Dynamic Bronze from 2022.',
+            item: 'Tama S.L.P. Dynamic Bronze 14"×5.5"',
+            details: 'Named at his October 2018 clinic in Bydgoszcz',
+            notes: 'In his October 2018 clinic kit rundown for Beatit.tv he named a 14"×5.5" Tama S.L.P. Dynamic Bronze and called it "my signature snare". This is a clinic account, not a Megadeth tour or session record.',
             change: null,
           },
           cymbals: {
             item: 'Meinl Byzance / Mb20',
             details: 'Dark, complex cymbal voicing carried over from Soilwork',
-            notes: 'Continued Meinl endorsement — the dark Byzance voice adds complexity that distinguishes his sound from brighter thrash cymbal setups.',
+            notes: 'By October 2018 he said he mostly used Meinl Classics Custom Dark — all the crashes, the secondary hi-hat and the secondary china — with a 22" Byzance Heavy Hammered ride, an 18" Byzance china, and Byzance splashes and main hi-hat. He described Byzance and Mb20 crashes as what he "used to play", preferring the Classics Custom Dark for its shorter sustain live.',
             change: null,
           },
           hardware: {
@@ -11762,9 +11765,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SIGNATURE,
           },
           heads: {
-            item: 'Evans / Remo touring configuration',
-            details: 'Ported front head with internal dampening',
-            notes: 'Tight, controlled bass drum tone for Megadeth\'s precision-driven thrash sound.',
+            item: 'Evans EC2 (toms), ST Dry or HD Dry (snare), EQ3 (kicks)',
+            details: 'Live heads as described at his October 2018 clinic; thinner G1 or G2 tom heads in the studio',
+            notes: 'In October 2018 he said the EC2 tom heads are mostly for live and that in the studio he tends to use thinner heads such as G1 or G2. On the snare he used either ST Dry or HD Dry, and on the kicks he had recently switched to EQ3 after a long time on GMAD.',
             change: CHANGE_TYPES.NEW,
           },
         },
@@ -11778,7 +11781,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Recruited by Megadeth in 2016 for Dystopia touring duties',
           'Learned four decades of Megadeth classics for live performance',
-          'Switched to Tama Starclassic Maple; specific snare model for this era unconfirmed',
+          'Switched to Tama Starclassic Maple; named the Tama S.L.P. Dynamic Bronze 14"×5.5" as his snare at an October 2018 clinic',
           'The Chris Adler-recorded title track "Dystopia" won Megadeth the Grammy for Best Metal Performance in 2017 — Verbeuren did not play on it',
         ],
 
@@ -11873,7 +11876,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drum kit does Dirk Verbeuren play?',
-        a: 'Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14"×5.5" snare. He switched to the all-maple kit configuration when he joined Megadeth in 2016, having previously used a Tama Starclassic Performer during his Soilwork years; the Dynamic Bronze snare was introduced later, as his 2022 signature model.',
+        a: 'Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14"×5.5" snare. He switched to the all-maple kit configuration when he joined Megadeth in 2016, having previously used a Tama Starclassic Performer during his Soilwork years; he named the Dynamic Bronze as his snare at an October 2018 clinic.',
       },
       {
         q: 'Did Dirk Verbeuren play on the Dystopia album?',

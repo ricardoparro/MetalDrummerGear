@@ -2427,7 +2427,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dave Lombardo's full range on one album: blast-speed 'War Ensemble,' groove-metal 'Dead Skin Mask,' and the iconic mid-tempo title track. Complete gear breakdown of the Pearl Masters Custom kit and Zildjian A/K cymbals on Slayer's commercial peak.",
     "ogImage": "/images/albums/seasons-in-the-abyss-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-21",
     "isAlbumArticle": true,
     "label": "Def American / Columbia",
     "producer": "Rick Rubin"
@@ -8051,13 +8051,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 1998,
     "genre": "Thrash Metal",
     "title": "Diabolus in Musica Drum Setup: Slayer's 1998 Drop-Tuned Album Gear Breakdown",
-    "description": "Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit, Zildjian A Custom cymbals, and the Toby Wright production at The Hook, Richmond, CA.",
+    "description": "Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit and Zildjian A Custom cymbals on the album recorded at Ocean Way Recording, with Rick Rubin credited as producer.",
     "ogImage": "/images/albums/diabolus-in-musica-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "American Recordings",
-    "producer": "Toby Wright"
+    "producer": "Rick Rubin"
   },
   "god-hates-us-all-drum-setup": {
     "moduleFile": "paul-bostaph",

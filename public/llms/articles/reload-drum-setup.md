@@ -7,14 +7,14 @@
 **Band / Album:** Metallica — *Reload* (1997)
 **Genre:** Heavy Metal / Hard Rock
 **Label:** Vertigo / Elektra
-**Studio:** The Plant Studios, Sausalito, CA; Prairie Sun Recording, Cotati, CA
+**Studio:** The Plant Studios, Sausalito, CA
 **Producer:** Bob Rock & Metallica
 
 ## Overview
 
 Released on November 18, 1997, Metallica's seventh studio album Reload was conceived and recorded alongside Load as a sprawling double-album project. When the band and producer Bob Rock amassed more than 27 songs during the 1995–1996 sessions, Metallica chose to release the material across two separate records rather than a single double-disc set. Load arrived in June 1996; Reload followed seventeen months later with the remaining eleven tracks. The result is one of the most commercially successful companion releases in hard rock history: Reload debuted at #1 on the Billboard 200, achieved 5× Platinum certification in the United States, and produced some of the most memorable singles of Metallica's mid-career: "Fuel," "The Memory Remains," "The Unforgiven II," and "Better Than You."
 
-For Lars Ulrich, Reload represented the continuation and completion of the Load-era approach to drumming. The philosophical and technical decisions made during the Load sessions — the shift to the Tama Star Classic Maple, the adoption of Zildjian A Custom cymbals, the move away from thrash complexity toward groove and feel — carried directly into Reload without fundamental change. The same kit, the same cymbals, the same producer, the same studios: Reload is the second chapter of a unified recording project rather than a new artistic direction.
+For Lars Ulrich, Reload represented the continuation and completion of the Load-era approach to drumming. The philosophical and technical decisions made during the Load sessions — the shift to the Tama Star Classic Maple, the adoption of Zildjian A Custom cymbals, the move away from thrash complexity toward groove and feel — carried directly into Reload without fundamental change. The same kit, the same cymbals, the same producer, the same Sausalito studio: Reload is the second chapter of a unified recording project rather than a new artistic direction.
 
 Yet Reload is not simply Load's appendix. The songs assembled for Reload have a distinct character: heavier in places than Load, more varied in tempo, and including some of the most driving tracks Metallica recorded during the entire 1990s. "Fuel" opens the album with a sense of speed and aggression absent from Load's opening tracks; "Devil's Dance" and "Carpe Diem Baby" bring a harder edge to the groove-oriented framework Load established. Lars's drumming on these tracks, while still grounded in the Load-era philosophy of serving the song, finds more room for the power and force that defined his earlier career.
 
@@ -33,7 +33,7 @@ The gear that produced Reload's drum tracks is the same gear that produced Load 
 
 The Tama Star Classic Maple that had served the Load sessions continued directly into Reload without replacement. Because Load and Reload were conceived as a single recording project — the 27-song output of one extended period of creativity — the kit was already thoroughly broken in, precisely tuned, and intimately familiar to both Lars and producer Bob Rock by the time the Reload tracks were finalised and recorded.
 
-The Star Classic's enhanced maple shell construction — its improved bearing edges, refined wood selection, and flagship-tier construction quality — had been proven across more than a year of studio work before the Reload sessions reached their final recording passes. Bob Rock had developed a clear picture of how to capture the kit's natural voice at The Plant Studios and Prairie Sun Recording: which room mics to move, how much muffling to use in the kick drum, how to tune the floor toms for maximum warmth without sacrificing attack. Reload benefited from all of this accumulated knowledge.
+The Star Classic's enhanced maple shell construction — its improved bearing edges, refined wood selection, and flagship-tier construction quality — had been proven across more than a year of studio work before the Reload sessions reached their final recording passes. Bob Rock had developed a clear picture of how to capture the kit's natural voice at The Plant Studios: which room mics to move, how much muffling to use in the kick drum, how to tune the floor toms for maximum warmth without sacrificing attack. Reload benefited from all of this accumulated knowledge.
 
 The configuration remained identical to Load: 22" x 18" bass drum driven by a double pedal, 10" and 12" rack toms, 14" and 16" floor toms. For Reload's heavier tracks — particularly "Fuel," which opens with a sense of aggression that distinguishes it from anything on Load — the Star Classic's projection proved essential. The maple shells' natural warmth and resonance, which had served Load's blues-influenced groove aesthetic, equally supported Reload's heavier moments by providing the power and sustain those tracks required.
 
@@ -82,7 +82,7 @@ For the preceding record, the [Load drum setup article](/articles/load-drum-setu
 - Conceived and recorded alongside Load (1996) as a single double-album project
 - Same Tama Star Classic Maple kit and Zildjian A Custom cymbals as Load
 - Producer Bob Rock, final full production before St. Anger (2003)
-- Recorded at The Plant Studios, Sausalito CA and Prairie Sun Recording, Cotati CA
+- Recorded at The Plant Studios, Sausalito CA
 - Singles: "Fuel," "The Memory Remains," "The Unforgiven II," "Better Than You"
 - Tama Star Classic Maple — same kit as Load (1996), continued through the Reload sessions
 - Enhanced maple construction: greater warmth, projection, and natural resonance than Black Album Artist Maple
@@ -97,7 +97,7 @@ For the preceding record, the [Load drum setup article](/articles/load-drum-setu
 
 **Q: What drum kit did Lars Ulrich use on Metallica's Reload?**
 
-A: Lars Ulrich recorded Metallica's Reload (1997) on the same Tama Star Classic Maple kit used for Load (1996) — the flagship Tama maple series positioned above the Black Album's Artist Maple. Because Load and Reload were conceived as a unified double-album project and recorded in the same sessions across The Plant Studios in Sausalito and Prairie Sun Recording in Cotati, the kit was unchanged between the two records. Configuration: 22" x 18" bass drum with double pedal, 10" and 12" rack toms, 14" and 16" floor toms. The Star Classic's enhanced maple shell construction delivered the warmth and natural resonance that Bob Rock's production approach exploited through moderate room microphone placement and reduced gated reverb.
+A: Lars Ulrich recorded Metallica's Reload (1997) on the same Tama Star Classic Maple kit used for Load (1996) — the flagship Tama maple series positioned above the Black Album's Artist Maple. Because Load and Reload were conceived as a unified double-album project and recorded at The Plant Studios in Sausalito, the kit was unchanged between the two records. Configuration: 22" x 18" bass drum with double pedal, 10" and 12" rack toms, 14" and 16" floor toms. The Star Classic's enhanced maple shell construction delivered the warmth and natural resonance that Bob Rock's production approach exploited through moderate room microphone placement and reduced gated reverb.
 
 **Q: What cymbals did Lars Ulrich use on Reload?**
 
@@ -105,7 +105,7 @@ A: Lars used the Zildjian A Custom series on Reload — the same configuration t
 
 **Q: Is the Reload drum setup the same as the Load drum setup?**
 
-A: Yes, substantially identical. Load and Reload were recorded as a double-album project across the same studios (The Plant Studios, Sausalito; Prairie Sun Recording, Cotati), with the same producer (Bob Rock), using the same Tama Star Classic Maple kit and Zildjian A Custom cymbals. The snare — the Tama LU1465 Lars Ulrich Signature — was tuned to the same moderate tension on both records. The production approach was also consistent: natural room ambience, reduced gated reverb, moderate room microphone placement. What differs between the albums is the track selection: Reload includes heavier material like "Fuel" and "Better Than You" that demanded more assertive performances within the same setup.
+A: Yes, substantially identical. Load and Reload were recorded as a double-album project at The Plant Studios in Sausalito, with the same producer (Bob Rock), using the same Tama Star Classic Maple kit and Zildjian A Custom cymbals. The snare — the Tama LU1465 Lars Ulrich Signature — was tuned to the same moderate tension on both records. The production approach was also consistent: natural room ambience, reduced gated reverb, moderate room microphone placement. What differs between the albums is the track selection: Reload includes heavier material like "Fuel" and "Better Than You" that demanded more assertive performances within the same setup.
 
 **Q: What is the snare drum sound on Reload?**
 
@@ -137,4 +137,4 @@ A: Reload (1997) sits between Load (1996) and St. Anger (2003) in the Lars Ulric
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

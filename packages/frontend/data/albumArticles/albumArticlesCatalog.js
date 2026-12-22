@@ -5506,7 +5506,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete gear breakdown for Metallica's Load (1996). Discover Lars Ulrich's Tama Star Classic Maple kit, the Zildjian A Custom cymbal transition, Bob Rock's recording approach at The Plant Studios, and the drum gear behind 'Until It Sleeps', 'King Nothing', and 'The Outlaw Torn'.",
     "ogImage": "/images/albums/load-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "Elektra Records",
     "producer": "Bob Rock & Metallica"
@@ -5530,7 +5530,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete gear breakdown for Metallica's Reload (1997). Discover Lars Ulrich's Tama Star Classic Maple kit, Zildjian A Custom cymbals, Bob Rock's recording approach, and the drum gear behind 'Fuel', 'The Memory Remains', and 'Fixxxer' on this 5× Platinum companion album to Load.",
     "ogImage": "/images/albums/reload-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "Vertigo / Elektra",
     "producer": "Bob Rock & Metallica"

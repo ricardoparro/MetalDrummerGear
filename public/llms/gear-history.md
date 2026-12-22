@@ -1175,7 +1175,7 @@ Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig th
 - **Notable:** Continued Alkaloid with "Numen" (2023) on an unchanged DW Collectors / Meinl Byzance rig.
 
 **Price Evolution:**
-- 2008: $7,800 (Co-founds Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
+- 2008: $7,800 (Joins Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
 - 2009: $8,907 (Original Purchase) — Cosmogenesis recorded — full Tama Starclassic / Meinl Byzance rig documented
 - 2011: $9,315 (Omnivium era) — Same Tama / Meinl configuration carried into Obscura's second album
 - 2014: $9,315 (Departs Obscura) — Left the band; continues with Alkaloid, co-founded in 2014

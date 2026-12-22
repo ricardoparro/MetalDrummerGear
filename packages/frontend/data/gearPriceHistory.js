@@ -7806,7 +7806,7 @@ export const GEAR_PRICE_HISTORY = {
     },
 
     priceEvolution: [
-      { year: 2008, price: 7800, label: 'Co-founds Obscura', event: 'Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band' },
+      { year: 2008, price: 7800, label: 'Joins Obscura', event: 'Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band' },
       { year: 2009, price: 8907, label: 'Original Purchase', event: 'Cosmogenesis recorded — full Tama Starclassic / Meinl Byzance rig documented' },
       { year: 2011, price: 9315, label: 'Omnivium era', event: 'Same Tama / Meinl configuration carried into Obscura\'s second album' },
       { year: 2014, price: 9315, label: 'Departs Obscura', event: 'Left the band; continues with Alkaloid, co-founded in 2014' },

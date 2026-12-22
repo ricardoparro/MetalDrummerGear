@@ -74,7 +74,7 @@ Grossmann's setup on Epitaph — Tama Starclassic-era shells, Meinl cymbals in t
 Study Epitaph as a masterclass in tech-death vocabulary deployment. Grossmann demonstrates how density and complexity can be organized into musical statements rather than reduced to technical display. Listen to how "Stabwound" enters — the dynamic restraint that precedes the album's most intense passages is what makes those passages land. That's drumming as composition.
 
 **The Hannes Grossmann Legacy:**
-From Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onward through Omnivium, Akroasis, Diluvium, and the Alkaloid catalog, Hannes Grossmann has established himself as one of the defining drummers of modern progressive death metal. Epitaph is the album where that career began, and it remains required listening for every drummer working in extreme metal today.
+From Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onward through Omnivium and the Alkaloid catalog, Hannes Grossmann has established himself as one of the defining drummers of modern progressive death metal. Epitaph is the album where that career began, and it remains required listening for every drummer working in extreme metal today.
 
 **For deeper exploration:**
 - **Full drummer profile**: [Hannes Grossmann at MetalForge](/drummer/hannes-grossmann)
@@ -107,7 +107,7 @@ A: Hannes Grossmann recorded Necrophagist's Epitaph in 2003-2004 using a Tama St
 
 **Q: Who was the drummer on Necrophagist's Epitaph in 2004?**
 
-A: Hannes Grossmann was the drummer on Necrophagist's Epitaph (2004), and the album was his debut on a Necrophagist studio recording. Necrophagist's previous album, Onset of Putrefaction (1999), had been recorded almost entirely by founder Muhammed Suiçmez using programmed drumming. Epitaph was the first Necrophagist record with a proper full-band lineup, and Grossmann's arrival as the drummer transformed the band's sonic possibilities. His performance on tracks like "Stabwound," "Ignominious & Pale," and "Seven" became reference material for modern technical death metal drumming. Grossmann went on to become one of the most respected drummers in extreme metal, later co-founding Obscura (2007) and Alkaloid (2014).
+A: Hannes Grossmann was the drummer on Necrophagist's Epitaph (2004), and the album was his debut on a Necrophagist studio recording. Necrophagist's previous album, Onset of Putrefaction (1999), had been recorded almost entirely by founder Muhammed Suiçmez using programmed drumming. Epitaph was the first Necrophagist record with a proper full-band lineup, and Grossmann's arrival as the drummer transformed the band's sonic possibilities. His performance on tracks like "Stabwound," "Ignominious & Pale," and "Seven" became reference material for modern technical death metal drumming. Grossmann went on to become one of the most respected drummers in extreme metal, later joining Obscura (2007) and co-founding Alkaloid (2014).
 
 **Q: What cymbals did Hannes Grossmann use on Epitaph?**
 
@@ -139,4 +139,4 @@ A: Stabwound is widely considered one of the most important tech death drum trac
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

@@ -5,7 +5,7 @@ export const articles = {
     "articleType": "drummer-kit",
     "drummer": "Hannes Grossmann",
     "relatedDrummerSlug": "hannes-grossmann",
-    "band": "Obscura / Alkaloid / ex-Necrophagist",
+    "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
     "bands": [
       "Obscura",
       "Alkaloid",
@@ -17,7 +17,7 @@ export const articles = {
     "isAlbumArticle": true,
     "isDrummerKit": true,
     "datePublished": "2026-06-19",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-22",
     "author": "MetalForge Editorial",
     "headline": "Hannes Grossmann Drum Setup — Obscura and Alkaloid's Prog-Death Architect",
     "title": "Hannes Grossmann Drum Setup — Obscura and Alkaloid's Prog-Death Architect",
@@ -53,9 +53,9 @@ export const articles = {
     },
     "intro": {
       "title": "Hannes Grossmann: The Precision Architect of Prog-Death Metal",
-      "content": "Hannes Grossmann is the drummer for Obscura and Alkaloid, co-founder of both bands, and one of the most technically precise drummers in extreme metal — his DW Collectors Series kit, Meinl Byzance cymbals, and DW 9000 double pedal are the mechanical foundation of two of progressive death metal's defining acts.\n\nBorn September 8, 1982, in Bayreuth, Germany, Grossmann represents a rare intersection of classical percussion training, jazz sensibility, and extreme metal execution. Where most technical death metal drummers prioritize speed as the primary metric, Grossmann builds arrangements — compositions where the drum part has melodic and harmonic function within the overall architecture of the music, not merely rhythmic support beneath it.\n\nHis path through extreme metal is unusually distinguished. After honing his classical and jazz technique through formal studies, he joined Necrophagist in 2003, recording the landmark album *Epitaph* (2004) — a record that remains among the most influential technical death metal releases ever made. In 2007 he co-founded Obscura with guitarist Steffen Kummerer, recording *Cosmogenesis* (2009) and *Omnivium* (2011): two albums that defined progressive technical death metal as a genre with ears beyond pure extremity. In 2014 he co-founded Alkaloid, a supergroup-calibre project exploring the outermost territory of avant-garde progressive death — and one of the most intellectually ambitious metal acts currently active.\n\nGrossmann's open-handed technique is among his most discussed and studied characteristics. Playing hi-hat with his left hand without crossing over the right, he maintains an ergonomic, balanced setup that supports the extraordinary dynamic range his music requires — from near-silent ghost notes to explosive double-kick patterns, often within the same phrase. That technical freedom, combined with classical training that informs his compositional thinking, produces drumming that operates at elite levels of precision without sacrificing the musicality that separates Obscura's and Alkaloid's recordings from straightforward technical death metal.\n\nHis DW Collectors Series kit provides the acoustic foundation for that approach: custom North American maple shells with articulate, controlled resonance suited to dense progressive arrangements. Meinl Byzance cymbals add the warm, complex upper register that Grossmann's sensitive dynamic playing requires. The DW 9000 double pedal drives the footwork precision his music demands. Together, these components form an integrated system for one of prog-death metal's most complete musical minds.",
+      "content": "Hannes Grossmann is the drummer and co-founder of Alkaloid, was Obscura's drummer from 2007 to 2014, and is one of the most technically precise drummers in extreme metal — his DW Collectors Series kit, Meinl Byzance cymbals, and DW 9000 double pedal are the mechanical foundation of his current work.\n\nBorn September 8, 1982, in Bayreuth, Germany, Grossmann represents a rare intersection of classical percussion training, jazz sensibility, and extreme metal execution. Where most technical death metal drummers prioritize speed as the primary metric, Grossmann builds arrangements — compositions where the drum part has melodic and harmonic function within the overall architecture of the music, not merely rhythmic support beneath it.\n\nHis path through extreme metal is unusually distinguished. After honing his classical and jazz technique through formal studies, he joined Necrophagist in 2003, recording the landmark album *Epitaph* (2004) — a record that remains among the most influential technical death metal releases ever made. In 2007 he joined Obscura, the band founded by guitarist Steffen Kummerer, recording *Cosmogenesis* (2009) and *Omnivium* (2011): two albums that defined progressive technical death metal as a genre with ears beyond pure extremity. In 2014 he co-founded Alkaloid, a supergroup-calibre project exploring the outermost territory of avant-garde progressive death — and one of the most intellectually ambitious metal acts currently active.\n\nGrossmann's open-handed technique is among his most discussed and studied characteristics. Playing hi-hat with his left hand without crossing over the right, he maintains an ergonomic, balanced setup that supports the extraordinary dynamic range his music requires — from near-silent ghost notes to explosive double-kick patterns, often within the same phrase. That technical freedom, combined with classical training that informs his compositional thinking, produces drumming that operates at elite levels of precision without sacrificing the musicality that separates Obscura's and Alkaloid's recordings from straightforward technical death metal.\n\nHis DW Collectors Series kit provides the acoustic foundation for that approach: custom North American maple shells with articulate, controlled resonance suited to dense progressive arrangements. Meinl Byzance cymbals add the warm, complex upper register that Grossmann's sensitive dynamic playing requires. The DW 9000 double pedal drives the footwork precision his music demands. Together, these components form an integrated system for one of prog-death metal's most complete musical minds.",
       "keyPoints": [
-        "Co-founder of Obscura and Alkaloid — two pillars of progressive technical death metal",
+        "Co-founder of Alkaloid; Obscura's drummer from 2007 to 2014",
         "DW Collectors Series drums — flagship custom maple construction for precision and resonance control",
         "Meinl Byzance cymbals — warm, complex voicing across 14\" hi-hats, crashes, and 21\" traditional ride",
         "DW 9000 Series double pedal — adjustable cam action for the footwork his complex patterns demand",
@@ -183,15 +183,15 @@ export const articles = {
           "pedals": "Tama Iron Cobra (early touring configuration)",
           "sticks": "Vic Firth 5A"
         },
-        "notes": "Necrophagist's Epitaph (2004) remains one of technical death metal's most studied recordings. Grossmann's performances on tracks like \"Fermented Offal Discharge\" and \"Only Ash Remains\" demonstrated a technical command that had no precedent in the genre. His classical background was already audible in the compositional function of his drum parts — fills with melodic purpose, patterns that interacted with the guitar arrangements rather than simply driving beneath them."
+        "notes": "Necrophagist's Epitaph (2004) remains one of technical death metal's most studied recordings. Grossmann's performances on tracks like \"Stabwound\" and \"Only Ash Remains\" demonstrated a technical command that had no precedent in the genre. His classical background was already audible in the compositional function of his drum parts — fills with melodic purpose, patterns that interacted with the guitar arrangements rather than simply driving beneath them."
       },
       {
         "era": "Obscura — Cosmogenesis and Omnivium",
         "years": "2007–2014",
         "albums": [
           "Obscura — Cosmogenesis (2009)",
-          "Blotted Science — The Machinations of Dementia (2007)",
-          "Obscura — Omnivium (2011)"
+          "Obscura — Omnivium (2011)",
+          "Blotted Science — The Animation of Entomology (EP, 2011)"
         ],
         "description": "Defining progressive technical death metal on two landmark albums; Blotted Science instrumental work with Ron Jarzombek.",
         "gear": {
@@ -201,7 +201,7 @@ export const articles = {
           "pedals": "Tama Iron Cobra double pedal",
           "sticks": "Vic Firth 5A/5B"
         },
-        "notes": "Cosmogenesis (2009) and Omnivium (2011) are the recordings that established Grossmann's reputation beyond Necrophagist's cult following. Both albums demonstrate the open-handed technique that has become one of his most-discussed characteristics — the ergonomic hi-hat setup that gives his left hand freedom for the dynamic range progressive compositions require. His Blotted Science collaboration with Ron Jarzombek on The Machinations of Dementia (2007) pushed his technical boundaries further in an all-instrumental context of extreme compositional density."
+        "notes": "Cosmogenesis (2009) and Omnivium (2011) are the recordings that established Grossmann's reputation beyond Necrophagist's cult following. Both albums demonstrate the open-handed technique that has become one of his most-discussed characteristics — the ergonomic hi-hat setup that gives his left hand freedom for the dynamic range progressive compositions require. His Blotted Science collaboration with Ron Jarzombek on the EP The Animation of Entomology (2011) pushed his technical boundaries further in an all-instrumental context of extreme compositional density."
       },
       {
         "era": "Alkaloid and DW Transition — Current Era",
@@ -209,7 +209,6 @@ export const articles = {
         "albums": [
           "Alkaloid — The Malkuth Grimoire (2015)",
           "Alkaloid — Liquid Anatomy (2018)",
-          "Obscura — A Dying Wish (2021)",
           "Alkaloid — Numen (2023)"
         ],
         "description": "Co-founding Alkaloid's avant-garde prog-death project while returning to Obscura; transition to DW Collectors Series as primary kit.",
@@ -220,7 +219,7 @@ export const articles = {
           "pedals": "DW 9000 Series Double Pedal",
           "sticks": "Vic Firth American Classic 5B"
         },
-        "notes": "Alkaloid's discography — from The Malkuth Grimoire through Numen (2023) — documents Grossmann's most compositionally ambitious work. Numen in particular pushes progressive death metal's structural and harmonic vocabulary to areas where genre labels begin to lose meaning. His return to Obscura (2020) and A Dying Wish (2021) placed him back at the heart of one of the scene's most respected bands while maintaining Alkaloid as his primary creative vehicle. The DW Collectors Series kit that defines his current setup reflects the combination of acoustic precision and physical reliability that touring between two active bands at this compositional level demands."
+        "notes": "Alkaloid's discography — from The Malkuth Grimoire through Numen (2023) — documents Grossmann's most compositionally ambitious work. Numen in particular pushes progressive death metal's structural and harmonic vocabulary to areas where genre labels begin to lose meaning. The DW Collectors Series kit that defines his current setup reflects the combination of acoustic precision and physical reliability that touring at this compositional level demands."
       }
     ],
     "playingStyle": {
@@ -570,7 +569,7 @@ export const articles = {
     "producer": "Necrophagist",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-22",
     "author": "MetalForge Editorial",
     "title": "Necrophagist Epitaph Drum Setup: Hannes Grossmann's 2004 Tech Death Masterpiece",
     "description": "Discover the complete drum setup Hannes Grossmann used on Necrophagist's legendary Epitaph — the technical death metal masterpiece featuring 'Stabwound' and the foundation of his career.",
@@ -773,7 +772,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "The Arc: From Epitaph to Cosmogenesis and Beyond",
-      "content": "\"Epitaph\" launched Hannes Grossmann's career as one of modern extreme metal's defining drummers, and the trajectory from Epitaph (2004) to Obscura's Cosmogenesis (2009) and beyond is one of the most instructive evolutions in tech death.\n\n**From Necrophagist to Obscura:**\nOn Epitaph (2004), Grossmann played within Necrophagist's pure technical death metal framework — fast, precise, vocabulary-driven drumming that prioritized technical execution within Muhammed Suiçmez's neoclassical compositions. On Cosmogenesis (2009), the same technical capability was redeployed in a progressive context where compositional sophistication and atmospheric depth mattered as much as raw velocity. The arc from Epitaph to Cosmogenesis traces Grossmann's maturation from genre executor to genre architect.\n\n**The Gear Evolution:**\nGrossmann's relationship with Meinl deepened across this period. By Cosmogenesis, the Byzance cymbal setup had become his signature voice — one of the most recognizable cymbal tonal palettes in modern tech death. On Epitaph, that voice was in its developing stage, transitioning from Pure Alloy elements toward the mature Byzance configuration.\n\n**Beyond:**\nThe albums that followed in Obscura's catalog — Omnivium (2011), Akroasis (2016), Diluvium (2018) — and Grossmann's parallel work with Alkaloid (founded 2014) all build on the technical foundation established on Epitaph and refined across Cosmogenesis. Epitaph remains the foundational document of that career.",
+      "content": "\"Epitaph\" launched Hannes Grossmann's career as one of modern extreme metal's defining drummers, and the trajectory from Epitaph (2004) to Obscura's Cosmogenesis (2009) and beyond is one of the most instructive evolutions in tech death.\n\n**From Necrophagist to Obscura:**\nOn Epitaph (2004), Grossmann played within Necrophagist's pure technical death metal framework — fast, precise, vocabulary-driven drumming that prioritized technical execution within Muhammed Suiçmez's neoclassical compositions. On Cosmogenesis (2009), the same technical capability was redeployed in a progressive context where compositional sophistication and atmospheric depth mattered as much as raw velocity. The arc from Epitaph to Cosmogenesis traces Grossmann's maturation from genre executor to genre architect.\n\n**The Gear Evolution:**\nGrossmann's relationship with Meinl deepened across this period. By Cosmogenesis, the Byzance cymbal setup had become his signature voice — one of the most recognizable cymbal tonal palettes in modern tech death. On Epitaph, that voice was in its developing stage, transitioning from Pure Alloy elements toward the mature Byzance configuration.\n\n**Beyond:**\nObscura's Omnivium (2011) and Grossmann's later work with Alkaloid (founded 2014) both build on the technical foundation established on Epitaph and refined across Cosmogenesis. Epitaph remains the foundational document of that career.",
       "thenVsNow": [
         {
           "category": "Kit (2004)",
@@ -818,7 +817,7 @@ export const articles = {
       },
       {
         "question": "Who was the drummer on Necrophagist's Epitaph in 2004?",
-        "answer": "Hannes Grossmann was the drummer on Necrophagist's Epitaph (2004), and the album was his debut on a Necrophagist studio recording. Necrophagist's previous album, Onset of Putrefaction (1999), had been recorded almost entirely by founder Muhammed Suiçmez using programmed drumming. Epitaph was the first Necrophagist record with a proper full-band lineup, and Grossmann's arrival as the drummer transformed the band's sonic possibilities. His performance on tracks like \"Stabwound,\" \"Ignominious & Pale,\" and \"Seven\" became reference material for modern technical death metal drumming. Grossmann went on to become one of the most respected drummers in extreme metal, later co-founding Obscura (2007) and Alkaloid (2014)."
+        "answer": "Hannes Grossmann was the drummer on Necrophagist's Epitaph (2004), and the album was his debut on a Necrophagist studio recording. Necrophagist's previous album, Onset of Putrefaction (1999), had been recorded almost entirely by founder Muhammed Suiçmez using programmed drumming. Epitaph was the first Necrophagist record with a proper full-band lineup, and Grossmann's arrival as the drummer transformed the band's sonic possibilities. His performance on tracks like \"Stabwound,\" \"Ignominious & Pale,\" and \"Seven\" became reference material for modern technical death metal drumming. Grossmann went on to become one of the most respected drummers in extreme metal, later joining Obscura (2007) and co-founding Alkaloid (2014)."
       },
       {
         "question": "What cymbals did Hannes Grossmann use on Epitaph?",
@@ -835,7 +834,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "Epitaph: The Foundation of Modern Technical Death Metal",
-      "content": "Necrophagist's \"Epitaph\" stands as one of the foundational documents of modern technical death metal, and Hannes Grossmann's drum performance is one of the central reasons. The album proved that the genre could combine extreme technical complexity with musical cohesion — every track is dense with vocabulary, but every track is also organized around clear musical structures and dynamic arcs that give the technical content emotional impact.\n\n**The Gear in Perspective:**\nGrossmann's setup on Epitaph — Tama Starclassic-era shells, Meinl cymbals in transition toward the mature Byzance configuration, a high-speed double pedal, Vic Firth sticks — was professional but built around durability and articulation rather than exotic specifications. What made it produce the iconic Epitaph drum sound was the combination of Necrophagist's self-production discipline and Grossmann's playing. The lesson is consistent across great metal drumming: the gear is the foundation, but the performance is the music.\n\n**For Drummers Studying the Album:**\nStudy Epitaph as a masterclass in tech-death vocabulary deployment. Grossmann demonstrates how density and complexity can be organized into musical statements rather than reduced to technical display. Listen to how \"Stabwound\" enters — the dynamic restraint that precedes the album's most intense passages is what makes those passages land. That's drumming as composition.\n\n**The Hannes Grossmann Legacy:**\nFrom Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onward through Omnivium, Akroasis, Diluvium, and the Alkaloid catalog, Hannes Grossmann has established himself as one of the defining drummers of modern progressive death metal. Epitaph is the album where that career began, and it remains required listening for every drummer working in extreme metal today.\n\n**For deeper exploration:**\n- **Full drummer profile**: [Hannes Grossmann at MetalForge](/drummer/hannes-grossmann)\n- **Hannes Grossmann's broader kit setup**: [Hannes Grossmann drum setup](/articles/hannes-grossmann-drum-setup)\n- **Tech-death evolution**: [Obscura's Cosmogenesis drum setup](/articles/cosmogenesis-drum-setup)\n- **Tech-death predecessor**: [Death's Individual Thought Patterns drum setup](/articles/individual-thought-patterns-drum-setup)"
+      "content": "Necrophagist's \"Epitaph\" stands as one of the foundational documents of modern technical death metal, and Hannes Grossmann's drum performance is one of the central reasons. The album proved that the genre could combine extreme technical complexity with musical cohesion — every track is dense with vocabulary, but every track is also organized around clear musical structures and dynamic arcs that give the technical content emotional impact.\n\n**The Gear in Perspective:**\nGrossmann's setup on Epitaph — Tama Starclassic-era shells, Meinl cymbals in transition toward the mature Byzance configuration, a high-speed double pedal, Vic Firth sticks — was professional but built around durability and articulation rather than exotic specifications. What made it produce the iconic Epitaph drum sound was the combination of Necrophagist's self-production discipline and Grossmann's playing. The lesson is consistent across great metal drumming: the gear is the foundation, but the performance is the music.\n\n**For Drummers Studying the Album:**\nStudy Epitaph as a masterclass in tech-death vocabulary deployment. Grossmann demonstrates how density and complexity can be organized into musical statements rather than reduced to technical display. Listen to how \"Stabwound\" enters — the dynamic restraint that precedes the album's most intense passages is what makes those passages land. That's drumming as composition.\n\n**The Hannes Grossmann Legacy:**\nFrom Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onward through Omnivium and the Alkaloid catalog, Hannes Grossmann has established himself as one of the defining drummers of modern progressive death metal. Epitaph is the album where that career began, and it remains required listening for every drummer working in extreme metal today.\n\n**For deeper exploration:**\n- **Full drummer profile**: [Hannes Grossmann at MetalForge](/drummer/hannes-grossmann)\n- **Hannes Grossmann's broader kit setup**: [Hannes Grossmann drum setup](/articles/hannes-grossmann-drum-setup)\n- **Tech-death evolution**: [Obscura's Cosmogenesis drum setup](/articles/cosmogenesis-drum-setup)\n- **Tech-death predecessor**: [Death's Individual Thought Patterns drum setup](/articles/individual-thought-patterns-drum-setup)"
     }
   }
 };

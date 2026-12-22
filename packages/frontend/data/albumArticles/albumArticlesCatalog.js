@@ -3657,10 +3657,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Hannes Grossmann's complete drum setup: DW Collectors Series kit, Meinl Byzance cymbals, open-handed technique, and the gear behind Obscura and Alkaloid's prog-death metal sound.",
     "ogImage": "/images/drummers/hannes-grossmann.webp",
     "datePublished": "2026-06-19",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "articleType": "drummer-kit",
-    "band": "Obscura / Alkaloid / ex-Necrophagist",
+    "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
     "bands": [
       "Obscura",
       "Alkaloid",
@@ -3712,7 +3712,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the complete drum setup Hannes Grossmann used on Necrophagist's legendary Epitaph — the technical death metal masterpiece featuring 'Stabwound' and the foundation of his career.",
     "ogImage": "/images/albums/epitaph-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "Relapse Records",
     "producer": "Necrophagist"

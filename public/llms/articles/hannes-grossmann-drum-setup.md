@@ -4,16 +4,16 @@
 
 **Type:** Kit Breakdown
 **Drummer(s):** [Hannes Grossmann](/llms/drummers/hannes-grossmann.md)
-**Band / Album:** Obscura / Alkaloid / ex-Necrophagist
+**Band / Album:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Genre:** Technical Death Metal / Progressive Death Metal
 
 ## Overview
 
-Hannes Grossmann is the drummer for Obscura and Alkaloid, co-founder of both bands, and one of the most technically precise drummers in extreme metal — his DW Collectors Series kit, Meinl Byzance cymbals, and DW 9000 double pedal are the mechanical foundation of two of progressive death metal's defining acts.
+Hannes Grossmann is the drummer and co-founder of Alkaloid, was Obscura's drummer from 2007 to 2014, and is one of the most technically precise drummers in extreme metal — his DW Collectors Series kit, Meinl Byzance cymbals, and DW 9000 double pedal are the mechanical foundation of his current work.
 
 Born September 8, 1982, in Bayreuth, Germany, Grossmann represents a rare intersection of classical percussion training, jazz sensibility, and extreme metal execution. Where most technical death metal drummers prioritize speed as the primary metric, Grossmann builds arrangements — compositions where the drum part has melodic and harmonic function within the overall architecture of the music, not merely rhythmic support beneath it.
 
-His path through extreme metal is unusually distinguished. After honing his classical and jazz technique through formal studies, he joined Necrophagist in 2003, recording the landmark album *Epitaph* (2004) — a record that remains among the most influential technical death metal releases ever made. In 2007 he co-founded Obscura with guitarist Steffen Kummerer, recording *Cosmogenesis* (2009) and *Omnivium* (2011): two albums that defined progressive technical death metal as a genre with ears beyond pure extremity. In 2014 he co-founded Alkaloid, a supergroup-calibre project exploring the outermost territory of avant-garde progressive death — and one of the most intellectually ambitious metal acts currently active.
+His path through extreme metal is unusually distinguished. After honing his classical and jazz technique through formal studies, he joined Necrophagist in 2003, recording the landmark album *Epitaph* (2004) — a record that remains among the most influential technical death metal releases ever made. In 2007 he joined Obscura, the band founded by guitarist Steffen Kummerer, recording *Cosmogenesis* (2009) and *Omnivium* (2011): two albums that defined progressive technical death metal as a genre with ears beyond pure extremity. In 2014 he co-founded Alkaloid, a supergroup-calibre project exploring the outermost territory of avant-garde progressive death — and one of the most intellectually ambitious metal acts currently active.
 
 Grossmann's open-handed technique is among his most discussed and studied characteristics. Playing hi-hat with his left hand without crossing over the right, he maintains an ergonomic, balanced setup that supports the extraordinary dynamic range his music requires — from near-silent ghost notes to explosive double-kick patterns, often within the same phrase. That technical freedom, combined with classical training that informs his compositional thinking, produces drumming that operates at elite levels of precision without sacrificing the musicality that separates Obscura's and Alkaloid's recordings from straightforward technical death metal.
 
@@ -85,7 +85,7 @@ For deeper exploration:
 
 ## Key Facts
 
-- Co-founder of Obscura and Alkaloid — two pillars of progressive technical death metal
+- Co-founder of Alkaloid; Obscura's drummer from 2007 to 2014
 - DW Collectors Series drums — flagship custom maple construction for precision and resonance control
 - Meinl Byzance cymbals — warm, complex voicing across 14" hi-hats, crashes, and 21" traditional ride
 - DW 9000 Series double pedal — adjustable cam action for the footwork his complex patterns demand
@@ -126,4 +126,4 @@ A: Hannes Grossmann plays Meinl Byzance cymbals. His setup includes Meinl Byzanc
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

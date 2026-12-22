@@ -14,7 +14,7 @@ export const articles = {
     "producer": "Toby Wright",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-22",
     "author": "MetalForge Editorial",
     "title": "Divine Intervention Drum Setup: Paul Bostaph's Slayer Debut (1994)",
     "description": "Divine Intervention (1994) is Paul Bostaph's first album with Slayer, recorded after replacing Dave Lombardo. Complete gear breakdown of the Tama Artstar II kit, Paiste RUDE cymbals, and the Toby Wright/Rick Rubin production that gave Slayer its highest chart debut to that point.",
@@ -237,7 +237,7 @@ export const articles = {
         },
         {
           "category": "Studio",
-          "then": "Eldorado Recording Studios, Hollywood (Lombardo, Seasons in the Abyss 1990)",
+          "then": "Hit City West, Hollywood Sound and Record Plant, Los Angeles (Lombardo, Seasons in the Abyss 1990)",
           "now": "Ocean Way Recording / Sound City, Los Angeles (Bostaph, Divine Intervention 1994)"
         },
         {
@@ -533,7 +533,7 @@ export const articles = {
         },
         {
           "category": "Studio",
-          "then": "Hollywood Sound Recorders, Rick Rubin (Divine Intervention 1994)",
+          "then": "Ocean Way Recording, Los Angeles / Sound City, Van Nuys, CA, Toby Wright co-producing (Divine Intervention 1994)",
           "now": "Ocean Way Recording, Rick Rubin (Diabolus 1998)"
         },
         {
@@ -607,7 +607,7 @@ export const articles = {
     "producer": "Matt Hyde",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-22",
     "author": "MetalForge Editorial",
     "title": "God Hates Us All Drum Setup: Slayer's 9/11 Album Gear Breakdown (2001)",
     "description": "Released the morning of September 11, 2001, Slayer's God Hates Us All marked the band's last album before Dave Lombardo's return on Christ Illusion. Complete gear breakdown of the Tama Starclassic Maple kit, Iron Cobra pedals, and the Matt Hyde production at The Warehouse Studio, Vancouver.",
@@ -833,7 +833,7 @@ export const articles = {
         },
         {
           "category": "Studio",
-          "then": "Eldorado Studios, Rick Rubin producing",
+          "then": "Hit City West, Los Angeles, Rick Rubin producing (Reign in Blood 1986)",
           "now": "The Warehouse Studio Vancouver, Matt Hyde producing"
         }
       ]
@@ -1441,7 +1441,7 @@ export const articles = {
     "isAlbumArticle": false,
     "isDrummerKit": true,
     "datePublished": "2026-03-23",
-    "dateModified": "2026-03-23",
+    "dateModified": "2026-12-22",
     "author": "MetalForge Editorial",
     "title": "What's In Paul Bostaph's Slayer Arsenal",
     "description": "Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer used from Divine Intervention to the Final World Tour, plus his current Testament setup.",
@@ -1583,7 +1583,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Four Albums of Slayer Precision",
-      "content": "Paul Bostaph's four studio albums with Slayer showcase his evolution as a drummer and his ability to serve the band's changing sound while maintaining their core identity.\n\n**Divine Intervention (1994):**\nPaul's first Slayer studio album proved he belonged. Recorded at Hollywood Sound Recorders with producer Rick Rubin, the album featured a more groove-oriented approach than classic Slayer while maintaining their aggression. Tracks like \"Dittohead\" and \"213\" showcased Paul's ability to drive heavy material without simply copying Lombardo's patterns.\n\n**Undisputed Attitude (1996):**\nThis punk covers album was a departure, but it allowed Paul to showcase his versatility. The faster, simpler punk songs required a different approach than thrash metal — raw energy over technical complexity. Paul delivered, proving he could adapt to whatever Slayer needed.\n\n**Diabolus in Musica (1998):**\nSlayer's most controversial album leaned into groove metal territory. Paul's drumming drove tracks like \"Bitter Peace\" and \"Stain of Mind\" with a heaviness that suited the downtuned guitars. His precision during this era helped Slayer navigate changing metal trends while maintaining their identity.\n\n**Repentless (2015):**\nPaul's return to Slayer after Lombardo's second departure resulted in their most consistently heavy album in years. Produced by Terry Date, Repentless saw Paul delivering classic Slayer aggression on tracks like the title track and \"Pride in Prejudice.\" The album proved the post-Hanneman, post-Lombardo lineup could still devastate.\n\n**Studio vs. Live:**\nPaul's studio approach prioritized precision and consistency. Unlike drummers who record one perfect take, Paul focused on capturing the feel of his live performances — the same power and reliability fans would hear at shows.",
+      "content": "Paul Bostaph's four studio albums with Slayer showcase his evolution as a drummer and his ability to serve the band's changing sound while maintaining their core identity.\n\n**Divine Intervention (1994):**\nPaul's first Slayer studio album proved he belonged. Recorded at Ocean Way Recording, Los Angeles and Sound City, Van Nuys, with Toby Wright co-producing and Rick Rubin as executive producer, the album featured a more groove-oriented approach than classic Slayer while maintaining their aggression. Tracks like \"Dittohead\" and \"213\" showcased Paul's ability to drive heavy material without simply copying Lombardo's patterns.\n\n**Undisputed Attitude (1996):**\nThis punk covers album was a departure, but it allowed Paul to showcase his versatility. The faster, simpler punk songs required a different approach than thrash metal — raw energy over technical complexity. Paul delivered, proving he could adapt to whatever Slayer needed.\n\n**Diabolus in Musica (1998):**\nSlayer's most controversial album leaned into groove metal territory. Paul's drumming drove tracks like \"Bitter Peace\" and \"Stain of Mind\" with a heaviness that suited the downtuned guitars. His precision during this era helped Slayer navigate changing metal trends while maintaining their identity.\n\n**Repentless (2015):**\nPaul's return to Slayer after Lombardo's second departure resulted in their most consistently heavy album in years. Produced by Terry Date, Repentless saw Paul delivering classic Slayer aggression on tracks like the title track and \"Pride in Prejudice.\" The album proved the post-Hanneman, post-Lombardo lineup could still devastate.\n\n**Studio vs. Live:**\nPaul's studio approach prioritized precision and consistency. Unlike drummers who record one perfect take, Paul focused on capturing the feel of his live performances — the same power and reliability fans would hear at shows.",
       "sections": [
         {
           "title": "Divine Intervention Sessions",

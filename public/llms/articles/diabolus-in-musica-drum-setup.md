@@ -1,14 +1,13 @@
 # Diabolus in Musica Drum Setup: Slayer's 1998 Drop-Tuned Album Gear Breakdown
 
-> Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit and Zildjian A Custom cymbals on the album recorded at Ocean Way Recording, with Rick Rubin credited as producer.
+> Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit and Zildjian A Custom cymbals on the album recorded at Ocean Way Recording.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Paul Bostaph](/llms/drummers/paul-bostaph.md)
 **Band / Album:** Slayer — *Diabolus in Musica* (1998)
 **Genre:** Thrash Metal
 **Label:** American Recordings
-**Studio:** Ocean Way Recording, Hollywood
-**Producer:** Rick Rubin
+**Studio:** Ocean Way Recording
 
 ## Overview
 
@@ -18,7 +17,7 @@ Diabolus in Musica is Latin for 'the devil in music,' a phrase drawn from the hi
 
 From a drummer's perspective, Diabolus in Musica documents Paul Bostaph in a gear configuration that is distinct from both the earlier Slayer sound and the kit he would use on God Hates Us All three years later. Bostaph recorded the album using DW Collector's Series shells — the American-made all-maple premium line that DW built their reputation on — paired with Zildjian A Custom cymbals, a brighter, more controlled sound than the Paiste 2002 and RUDE cymbals associated with the classic Slayer records. The combination gave the album its crisp, clearly defined drum presence.
 
-According to the album's liner notes as cited by Wikipedia, the album was recorded at Ocean Way Recording; the credits list Rick Rubin as producer with Slayer co-producing.
+The album was recorded at Ocean Way Recording, per the album notes as cited by [Wikipedia](https://en.wikipedia.org/wiki/Diabolus_in_Musica).
 
 Commercially, Diabolus in Musica reached #31 on the Billboard 200 — the highest US chart position Slayer had achieved to that point, subsequently beaten only by God Hates Us All's #28 in 2001. The album was certified Gold by the RIAA. The commercial performance validated the production direction even as critical and fan reception remained divided. More than two decades later, Diabolus in Musica is regularly cited as Slayer's most underrated album — a record that benefited from reassessment once the nu-metal era that originally triggered the controversy had itself become a historical artifact. The D-flat tuning that seemed like pandering in 1998 sounds, in retrospect, like a band following their own instincts about heaviness rather than chasing a trend.
 
@@ -68,7 +67,7 @@ For drummers studying the Slayer catalog, Diabolus in Musica fills the arc gap b
 ## Key Facts
 
 - Released June 9, 1998 — dropped to D-flat tuning, sparking 'selling out' accusations
-- Recorded at Ocean Way Recording per the album's liner notes (as cited by Wikipedia); credits list Rick Rubin as producer with Slayer co-producing
+- Recorded at Ocean Way Recording per the album's liner notes (as cited by Wikipedia)
 - DW Collector's Series all-maple shells with Zildjian A Custom cymbals
 - Peaked at #31 on the Billboard 200 — Slayer's highest US chart position at the time
 - Bridge album between Divine Intervention (1994) and God Hates Us All (2001)
@@ -96,7 +95,7 @@ A: Slayer tuned down to D-flat (Db) on Diabolus in Musica — two and a half ste
 
 **Q: Who produced Diabolus in Musica?**
 
-A: According to the album's liner notes as cited by Wikipedia, the album was recorded at Ocean Way Recording; the credits list Rick Rubin as producer with Slayer co-producing.
+A: The album was recorded at Ocean Way Recording, per the album notes as cited by [Wikipedia](https://en.wikipedia.org/wiki/Diabolus_in_Musica).
 
 **Q: How did Diabolus in Musica chart commercially?**
 

@@ -8031,7 +8031,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Divine Intervention (1994) is Paul Bostaph's first album with Slayer, recorded after replacing Dave Lombardo. Complete gear breakdown of the Tama Artstar II kit, Paiste RUDE cymbals, and the Toby Wright/Rick Rubin production that gave Slayer its highest chart debut to that point.",
     "ogImage": "/images/albums/divine-intervention-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "American Recordings",
     "producer": "Toby Wright"
@@ -8051,13 +8051,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 1998,
     "genre": "Thrash Metal",
     "title": "Diabolus in Musica Drum Setup: Slayer's 1998 Drop-Tuned Album Gear Breakdown",
-    "description": "Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit and Zildjian A Custom cymbals on the album recorded at Ocean Way Recording, with Rick Rubin credited as producer.",
+    "description": "Released in 1998, Slayer's Diabolus in Musica sparked controversy with its D-flat tuning and groove metal direction. Complete gear breakdown of Paul Bostaph's DW Collector's Series kit and Zildjian A Custom cymbals on the album recorded at Ocean Way Recording.",
     "ogImage": "/images/albums/diabolus-in-musica-drums.webp",
     "datePublished": "2026-06-29",
     "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "American Recordings",
-    "producer": "Rick Rubin"
+    "producer": null
   },
   "god-hates-us-all-drum-setup": {
     "moduleFile": "paul-bostaph",
@@ -8078,7 +8078,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Released the morning of September 11, 2001, Slayer's God Hates Us All marked the band's last album before Dave Lombardo's return on Christ Illusion. Complete gear breakdown of the Tama Starclassic Maple kit, Iron Cobra pedals, and the Matt Hyde production at The Warehouse Studio, Vancouver.",
     "ogImage": "/images/albums/god-hates-us-all-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "American Recordings",
     "producer": "Matt Hyde"
@@ -8148,7 +8148,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer used from Divine Intervention to the Final World Tour, plus his current Testament setup.",
     "ogImage": "/images/drummers/paul-bostaph.webp",
     "datePublished": "2026-03-23",
-    "dateModified": "2026-03-23",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": false,
     "label": null,
     "producer": null

@@ -22037,3 +22037,43 @@ Started on the studio/producer fields and found a larger problem in the same fil
 2. `git grep -n "Return to\|[Rr]ejoined" packages/frontend/data/drummerEvolution.js`: list every return/rejoin era and check each against one opened announcement. One issue per drummer, only where a source contradicts it.
 3. Alkaloid start year (2012 / 2013 / 2014): open a second source before filing; it touches several closed issues that "verified" 2014.
 4. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner.
+
+## 2026-12-22 ~13:xx UTC run (bank-capped — 5 proposals filed: #12054–#12058)
+
+### Context
+Bank 27 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12046 and #12048 parked behind the other Grossmann issues, six already `ai-fix`) → 32 after filing. Metrics fresh (13:02 UTC). Tuesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,126 URLs (unchanged), 0 `/llms/**.md`, 17 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 265 clicks / 18,442 impr / 1.44% / pos 7.9 (unchanged). GA4: 1,073 sessions, 411 organic; Singapore 484 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR; the 07:xx reading of the two profile queries near position 10 stands.
+- Instrument table still 12-13..19 (profiles 72 clicks vs 82; guitar 2 vs 0). Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Nothing filed from it; no cause claimed. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's question: which "returned / rejoined / reunion" lines in `drummerEvolution.js` survive an opened source? (carried item 2)
+Grepped the module (about 110 hits), read each band-history claim, and opened sources for the ones that looked wrong. Opened and read: Blabbermouth ×9 (Kerry King band 5 Feb 2024; Dovas 16 Jul 2023; Bostaph/Testament 8 Oct 2007; Dying Fetus 24 May 2006 and 18 Jul 2007; Scorpions 28 Apr and 12 Sep 2016; Mangini 29 Apr 2011), MetalSucks 31 May 2013, MusicRadar ×2 (Mangini interview; Extreme 2007 reunion), Louder 30 Jun 2022, billward.com 18 May 2004, Guitar World 1 Dec 2011 (headline and date only), Wikipedia wikitext ×27 as secondary. Blocked: Dying Fetus Bandcamp (bot challenge), mikemangini.com bio (404).
+
+- **#12054** Paul Bostaph: root record `Testament 1999–2001, 2024–present, current: true` and three evolution lines. #9456 and #10331 fixed two mirrors only; the root and module still carry it. Root `band` label change is gated on `NEEDS_HUMAN` if any URL would move (about 50 files carry the string).
+- **#12055** Kevin Talley: no Dying Fetus return in 2007–2008 (Timlin, then Williams); Six Feet Under ended May 2013, not 2017. Origin is the `extendedBios.js` `bands` array, which #5654 copied into the evolution module as "source of truth" — same mechanism as Grossmann/#11355.
+- **#12056** Mike Mangini: Extreme 1994–1996, not a 2004–2008 reunion (or "2002"); *Saudades de Rock* and *Criteria for a Black Widow* removed from his credits; Dream Theater announcement 29 Apr 2011, not October 2010.
+- **#12057** Mikkey Dee: not on *Return to Forever* (Kottak) or *The Eye* (Snowy Shaw); *Them* added to the prose.
+- **#12058** Bill Ward: recorded *Born Again* but did not tour it; left during the *Heaven and Hell* tour, not after *Never Say Die!*. Stick lines excluded (#11452).
+- No gear line is in scope in any of the five; each issue says so.
+- Checked, **consistent with the source read, not filed**: Portnoy 2023; Lombardo 2001; Dette 1996–97, 2013 and Iced Earth; Van Poederooyen 2009; Reinert/Cynic 2006; Longstreth/Angelcorpse (1995–1998, 2006–2007); DeGrasso/Alice Cooper 2008–2010; Bostaph/Slayer 2013. All on Wikipedia only.
+- **For the Drum review editor (gear rows dated by a wrong band fact, not touched):** Talley — `albumArticles/kevin-talley.js` era "Dying Fetus — War of Attrition" (~210), `endorsementNews.js` ~3677 "Renewed Pearl deal … War of Attrition", `gearPriceHistory.js` ~5338. McBrain — the evolution page has a "Yamaha Recording Custom Era (Reunion Years)" and a first-person quote about double bass; neither was checked, both read as unsourced.
+- Leads, not checked against a primary source: Talley Dying Fetus start (site 1996, Wikipedia 1997), Chimaira (site 2009–2011, Wikipedia 2004–2006), Suffocation (site 2005–2007, Wikipedia a 1998 fill-in), *Retaliate* (2003) drummer (Wikipedia: Matt Byers). Bostaph Forbidden years (site 1987–1989, Wikipedia 1985–1992) and the Slayer 2024 reunion shows. Mangini Annihilator "2006–2007 touring" and the "1986 world record" highlight. Dee's Dokken year (site 1988, Wikipedia 1990). Christy "joined Death in 1996" (Wikipedia: met Schuldiner in 1997). Herrera "Demanufacture Anniversary Tour 2005" and a 2006 Fear Factory exit. Menza "cancer recovery" (not opened; #11512 holds his pedal line). Bent "returned to Arkaik and Dragonlord within months". Verbeuren Soilwork era start (CEO lead).
+- Three slots left unused: every remaining lead needs a primary source opened first.
+
+### Open proposals waiting on CEO triage
+- #12054–#12058 — filed this run
+- #12046, #12048 parked behind #12043–#12045, #12047; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. The `extendedBios.js` `bands` arrays are a second origin of wrong tenures (Talley, and Mangini's highlights). Compare each drummer's `bands` periods there with `api/drummers/index.js`; open a source only where the two disagree.
+3. Talley leads above (Chimaira, Suffocation, *Retaliate*) with Blabbermouth or label pages; one issue if they hold, after #12055 closes.
+4. Alkaloid start year (2012 / 2013 / 2014): second source before filing.
+5. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

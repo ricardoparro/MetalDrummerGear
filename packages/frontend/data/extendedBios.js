@@ -2522,11 +2522,10 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
         items: [
           { year: '1963', event: 'Born April 18 in Newton, Massachusetts' },
           { year: '1986', event: 'Set first world record for single-stroke roll speed' },
+          { year: '1994', event: 'Joined Extreme, replacing Paul Geary' },
           { year: '1996', event: 'Joined Steve Vai\'s band for the "Fire Garden" tour' },
-          { year: '1999', event: 'Recorded with Annihilator on "Criteria for a Black Widow"' },
-          { year: '2002', event: 'Joined Extreme for reunion; began teaching at Berklee College of Music' },
           { year: '2005', event: 'Set Guinness World Record: 1,203 single strokes in 60 seconds' },
-          { year: '2010', event: 'Won Dream Theater drummer audition; announced as new drummer October 2010' },
+          { year: '2010', event: 'Won Dream Theater drummer audition (announced April 29, 2011)' },
           { year: '2011', event: 'Released "A Dramatic Turn of Events," first Dream Theater album' },
           { year: '2013', event: 'Released self-titled "Dream Theater" album' },
           { year: '2016', event: 'Released "The Astonishing," ambitious rock opera double album' },
@@ -2559,8 +2558,6 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
         title: 'Notable Recordings & Tours',
         albums: [
           { name: 'Steve Vai - Fire Garden', year: 1996, label: 'Epic', note: 'First major touring gig' },
-          { name: 'Annihilator - Criteria for a Black Widow', year: 1999, label: 'CMC', note: 'Thrash metal precision' },
-          { name: 'Extreme - Saudades de Rock', year: 2008, label: 'Open E', note: 'Reunion album' },
           { name: 'Dream Theater - A Dramatic Turn of Events', year: 2011, label: 'Roadrunner', note: 'DT debut; Grammy nominated' },
           { name: 'Dream Theater - Dream Theater', year: 2013, label: 'Roadrunner', note: 'Self-titled statement' },
           { name: 'Dream Theater - The Astonishing', year: 2016, label: 'Roadrunner', note: 'Ambitious rock opera' },
@@ -2610,7 +2607,7 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
       faq: {
         title: 'Frequently Asked Questions',
         items: [
-          { q: 'What band does Mike Mangini play drums for?', a: 'Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack\'s touring drummer, and he continues to play with Extreme.' },
+          { q: 'What band does Mike Mangini play drums for?', a: 'Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack\'s touring drummer.' },
           { q: 'What drums does Mike Mangini play?', a: 'Mike Mangini plays a Pearl Reference Pure drum kit.' },
           { q: 'What drum kit does Mike Mangini play?', a: 'Mike Mangini\'s drum kit is a Pearl Reference Pure shell pack built around two Pearl Reference brass snares (14"x5" and 14"x6.5"), with Remo drumheads (Emperor Coated / Powerstroke 3).' },
           { q: 'What drum set does Mike Mangini play?', a: 'Mike Mangini\'s drum set pairs Pearl Reference Pure shells and his two Pearl Reference brass snares with Sabian HHX and AAX Series cymbals.' },

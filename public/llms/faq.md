@@ -1018,7 +1018,7 @@ A: Paul Mazurkiewicz has appeared on every Cannibal Corpse album since the band'
 
 **Q: What band does Mike Mangini play drums for?**
 
-A: Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack's touring drummer, and he continues to play with Extreme.
+A: Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack's touring drummer.
 
 **Q: What drums does Mike Mangini play?**
 

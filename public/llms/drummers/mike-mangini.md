@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/mike-mangini"
 source: "https://metalforge.io"
-last_updated: "2026-12-16"
+last_updated: "2026-12-22"
 ---
 
 # Mike Mangini — Drum Kit & Gear Setup
@@ -44,11 +44,10 @@ Mangini departed Dream Theater in 2023 when founding drummer Mike Portnoy rejoin
 
 - **1963** — Born April 18 in Newton, Massachusetts
 - **1986** — Set first world record for single-stroke roll speed
+- **1994** — Joined Extreme, replacing Paul Geary
 - **1996** — Joined Steve Vai's band for the "Fire Garden" tour
-- **1999** — Recorded with Annihilator on "Criteria for a Black Widow"
-- **2002** — Joined Extreme for reunion; began teaching at Berklee College of Music
 - **2005** — Set Guinness World Record: 1,203 single strokes in 60 seconds
-- **2010** — Won Dream Theater drummer audition; announced as new drummer October 2010
+- **2010** — Won Dream Theater drummer audition (announced April 29, 2011)
 - **2011** — Released "A Dramatic Turn of Events," first Dream Theater album
 - **2013** — Released self-titled "Dream Theater" album
 - **2016** — Released "The Astonishing," ambitious rock opera double album
@@ -81,8 +80,6 @@ Mike Mangini's drumming represents the intersection of academic study and practi
 **Albums:**
 
 - **Steve Vai - Fire Garden** (1996, Epic) — First major touring gig
-- **Annihilator - Criteria for a Black Widow** (1999, CMC) — Thrash metal precision
-- **Extreme - Saudades de Rock** (2008, Open E) — Reunion album
 - **Dream Theater - A Dramatic Turn of Events** (2011, Roadrunner) — DT debut; Grammy nominated
 - **Dream Theater - Dream Theater** (2013, Roadrunner) — Self-titled statement
 - **Dream Theater - The Astonishing** (2016, Roadrunner) — Ambitious rock opera
@@ -101,7 +98,7 @@ Mike Mangini's drumming represents the intersection of academic study and practi
 - **Godsmack** — 2026–present (current)
 - **Dream Theater** — 2010–2023
 - **Annihilator** — 2006–2007
-- **Extreme** — 2004–2008
+- **Extreme** — 1994–1996
 
 ## Gear
 
@@ -129,7 +126,7 @@ See the [Mike Mangini vs Gavin Harrison](/vs/gavin-harrison-vs-mike-mangini) com
 
 **Q: What band does Mike Mangini play drums for?**
 
-A: Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack's touring drummer, and he continues to play with Extreme.
+A: Mike Mangini drummed for Dream Theater from 2010 to 2023, departing when founding member Mike Portnoy returned to the band. Since June 2026 he has been Godsmack's touring drummer.
 
 **Q: What drums does Mike Mangini play?**
 
@@ -244,4 +241,4 @@ Dated brand-endorsement timeline: [Mike Mangini's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

@@ -3042,7 +3042,7 @@ Children of Bodom became one of Finland's most successful metal exports, selling
     drummerId: 56,
     name: 'Hannes Grossmann',
     bands: [
-      { slug: 'obscura', period: '2007-2014, 2020-present', role: 'Drummer' },
+      { slug: 'obscura', period: '2007-2014', role: 'Drummer' },
       { slug: 'necrophagist', period: '2003-2007', role: 'Drummer' },
       { slug: 'alkaloid', period: '2014-present', role: 'Drummer' },
       { slug: 'blotted-science', period: '2007-2011', role: 'Drummer' }
@@ -3050,12 +3050,13 @@ Children of Bodom became one of Finland's most successful metal exports, selling
     metaTitle: 'Hannes Grossmann Drum Kit & Gear Setup — Obscura & Necrophagist Drummer | MetalForge',
     metaDescription: 'See what drum kit Hannes Grossmann (Obscura) plays — DW Collectors Series kit, 14x5.5 Maple snare, Meinl Byzance cymbals, and a DW 9000 Series double pedal. Complete gear guide.',
     ogImage: '/images/drummers/hannes-grossmann.webp',
+    lastUpdated: '2026-12-22',
     sections: {
       overview: {
         title: 'Overview',
         content: `Hannes Grossmann (born September 8, 1982, in Bayreuth, Germany) is a German drummer, composer, and producer widely regarded as one of the most technically proficient drummers in extreme metal. His playing combines classical music influences with precision extreme metal technique, creating a unique style that bridges technical death metal with progressive and jazz elements.
 
-Grossmann first gained international recognition as the drummer for Necrophagist (2003–2007), one of the most influential technical death metal bands. He subsequently co-founded Obscura, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.`
+Grossmann first gained international recognition as the drummer for Necrophagist (2003–2007), one of the most influential technical death metal bands. He subsequently joined Obscura in late 2007, where he helped define the progressive technical death metal sound. Beyond performing, he is an accomplished composer and producer who has worked on numerous metal productions from his studio in Germany.`
       },
       careerHighlights: {
         title: 'Career Highlights',
@@ -3063,14 +3064,12 @@ Grossmann first gained international recognition as the drummer for Necrophagist
           { year: '1999', event: 'Began serious drum studies, combining metal with classical percussion training' },
           { year: '2003', event: 'Joined Necrophagist' },
           { year: '2004', event: 'Recorded drum tracks for Necrophagist\'s "Epitaph," a technical death metal landmark' },
-          { year: '2007', event: 'Co-founded Obscura with Steffen Kummerer' },
+          { year: '2007', event: 'Joined Obscura as drummer' },
           { year: '2007', event: 'Joined Ron Jarzombek\'s Blotted Science project' },
           { year: '2009', event: 'Released "Cosmogenesis" with Obscura, critical acclaim worldwide' },
           { year: '2011', event: 'Released "Omnivium" with Obscura, solidifying the band\'s reputation' },
           { year: '2014', event: 'Co-founded progressive death metal supergroup Alkaloid' },
-          { year: '2014', event: 'Left Obscura to focus on Alkaloid and production work' },
-          { year: '2020', event: 'Rejoined Obscura as drummer' },
-          { year: '2021', event: 'Released "A Dying Wish" with Obscura' }
+          { year: '2014', event: 'Left Obscura to focus on Alkaloid and production work' }
         ]
       },
       styleAndInfluences: {
@@ -3094,18 +3093,16 @@ Grossmann first gained international recognition as the drummer for Necrophagist
         title: 'Notable Recordings & Tours',
         albums: [
           { name: 'Necrophagist - Epitaph', year: 2004, label: 'Relapse', note: 'Technical death metal essential' },
-          { name: 'Blotted Science - The Machinations of Dementia', year: 2007, label: 'Eclectic Electric', note: 'Instrumental tech metal' },
+          { name: 'Blotted Science - The Animation of Entomology', year: 2011, label: 'Eclectic Electric', note: 'Instrumental tech metal' },
           { name: 'Obscura - Cosmogenesis', year: 2009, label: 'Relapse', note: 'Progressive tech death breakthrough' },
           { name: 'Obscura - Omnivium', year: 2011, label: 'Relapse', note: 'Critical acclaim' },
           { name: 'Alkaloid - The Malkuth Grimoire', year: 2015, label: 'Independent', note: 'Supergroup debut' },
           { name: 'Alkaloid - Liquid Anatomy', year: 2018, label: 'Season of Mist', note: 'Progressive death metal evolution' },
-          { name: 'Obscura - A Dying Wish', year: 2021, label: 'Nuclear Blast', note: 'Return to Obscura' },
           { name: 'Alkaloid - Numen', year: 2023, label: 'Season of Mist', note: 'Most ambitious work' }
         ],
         tours: [
           { name: 'Summer Slaughter', year: 'Multiple years', note: 'Premier US extreme metal festival' },
-          { name: 'European Tech Death Tours', year: '2007-present', note: 'Regular European touring' },
-          { name: 'Obscura World Tours', year: '2020-present', note: 'Current touring cycle' }
+          { name: 'European Tech Death Tours', year: '2007-present', note: 'Regular European touring' }
         ]
       },
       gearHighlights: {
@@ -3134,8 +3131,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
           'Known for his warm, educational approach at drum clinics',
           'Has released instructional content on technical death metal drumming',
           'Composes music that incorporates classical and jazz elements',
-          'Necrophagist\'s "Epitaph" remains one of the most influential tech death albums',
-          'Returned to Obscura in 2020 after a 6-year hiatus from the band'
+          'Necrophagist\'s "Epitaph" remains one of the most influential tech death albums'
         ]
       },
       faq: {
@@ -3148,7 +3144,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
           { q: 'What sticks does Hannes Grossmann use?', a: 'Hannes Grossmann uses Vic Firth American Classic 5B drumsticks.' },
           { q: 'What bass drum pedal does Hannes Grossmann use?', a: 'Hannes Grossmann drives his blast-beat and odd-subdivision bass drum patterns with a DW 9000 Series double pedal.' },
           { q: 'What drumheads does Hannes Grossmann use?', a: 'Hannes Grossmann uses Evans drumheads across his DW Collectors kit.' },
-          { q: 'What band is Hannes Grossmann in?', a: 'Hannes Grossmann drums for Obscura (2007-2014, 2020-present) and Alkaloid (2014-present), and previously drummed for Necrophagist, Blotted Science, and Hate Eternal (2015-2018, recording Upon Desolate Sands).' },
+          { q: 'What band is Hannes Grossmann in?', a: 'Hannes Grossmann drums for Alkaloid (2014-present). He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).' },
           { q: 'What is Hannes Grossmann\'s musical background?', a: 'Hannes Grossmann holds a degree in classical percussion and music theory, training that informs the jazz-influenced ghost notes and polyrhythmic precision he brings to technical death metal with Necrophagist, Obscura, and Alkaloid.' }
         ]
       },

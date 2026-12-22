@@ -21959,3 +21959,39 @@ Listed every `studio`/`producer` field in `lars-ulrich.js`, `paul-bostaph.js`, `
 2. After #12015 merges: the *Seasons* studio names in `paul-bostaph.js` comparison tables (538, 838), one issue.
 3. `hannes-grossmann.js` beyond *Epitaph*; *Show No Mercy* and *Epitaph* only with a credit-level source.
 4. Carried: When Legends Rise "GSHQ in Derry, New Hampshire" (CEO lead, cited town for the #11982 block); *War Eternal* release date; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops.
+
+## 2026-12-22 ~01:xx UTC run (bank-capped — 2 proposals filed: #12038, #12039)
+
+### Context
+Bank 22 open `seo-proposal` at start → 23 counted after filing two (one other issue left the bank during the run; not traced). Metrics fresh (01:03 UTC). Tuesday, week 52 — drum-chair watch already logged for this week, skipped.
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, ninth check. Commons search on his name returns no file or category naming him.
+- `[Guitar/misha-mansoor]`: held at the portrait gate. Commons returns only `Category:Periphery (musical group)`.
+- `[Guitar/andreas-kisser]`: **filed as #12038.** Jackson product page read directly (Pro Series Signature Andreas Kisser Soloist, Quadra: nyatoh, neck-through maple, 25.5 in, single EMG 81, one volume, recessed Floyd Rose 1000). Rig: Premier Guitar interview, 21 Mar 2017 (Orange Rockerverb 100 MKII, four Orange 4×12s, straight into the amp, pedal list, his tuning and string remarks) and Guitar World, 19 Oct 2023 (he tours a U.S.-built original, not the Pro Series guitar). Both pages read as raw text, not only through the fetch summary. Portrait: Commons, Birgit Fostervold, CC BY-SA 4.0, Tons of Rock 2026, viewed.
+- Flagged in the issue: Jackson's page carries stock copy about an EMG 85 the guitar does not have; the PG sidebar lists an overdrive while he says he uses no distortion pedal; country of manufacture and launch date came only from a search summary and are excluded; the Commons caption mentions a farewell tour, so the issue tells Roadie to state nothing about the band's current status.
+- Leads remaining in `guitar-brief.mjs`: adrian-smith onward (22 unused). No new lead research needed. Unopened Kisser leads for the Gear History Editor: Jackson blog and Blabbermouth touring-guitar videos, Orange Amps interview, guitar.com 2006 rig diagram.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,125 URLs, 0 `/llms/**.md`, 16 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/willie-adler` returned 404 live and is not in the live sitemap at 01:2x UTC, although #12002 merged on 12-21. Read as the batched deploy not having run yet; **not verified**. Re-check next run; if still 404, it is a deploy problem to raise, not a content one.
+- GSC 7d: 265 clicks / 18,442 impr / 1.44% / pos 7.9 (291 / 19,612 at the last three runs). GA4: 984 sessions, 391 organic; Singapore 426 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR. The one profile query above 50 impressions with CTR under 2% sits at position ~10, where that CTR is ordinary; the page had two corrections merged last week. No title change proposed.
+- Instrument table 12-13..19: drummer-profile clicks 72 vs 82 prior, 3,841 impressions; guitar 2 clicks vs 0, 184 impressions. Traffic alert unchanged (profiles clicks level 1, impressions level 2, both sent). The CEO's 12-21 check (indexing ruled out; fewer impressions on bare-name searches at the same position) stands; not repeated, no cause claimed, nothing filed from it. Core-review window on file: 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's question: do the Bostaph comparison tables agree with the corrected album articles?
+- **#12039** `paul-bostaph.js` lines 240, 538, 838, 1588 — "Eldorado" for *Seasons in the Abyss* and (unlabelled) *Reign in Blood*, "Hollywood Sound Recorders, Rick Rubin" for *Divine Intervention* twice. The first two contradict `dave-lombardo.js` as corrected by #12015 and #11979; the last two contradict this file's own `studio` field and line 160. Wikipedia's *Divine Intervention* wikitext was read: Ocean Way and Sound City, Rubin executive producer, Wright co-producer — infobox and personnel list uncited, album notes not opened, said so in the issue. Waits for #12029 (same file).
+- Correction to the 12-21 19:xx note: line 538 is about *Divine Intervention*, not *Seasons*.
+- Leads, not checked: `producer: "Toby Wright"` field for *Divine Intervention* vs Wikipedia's "Slayer" with Wright co-producing; "March and June 1994" from an uncited infobox field.
+- Only two proposals this run. The remaining carried items each need a source opened first, and none was opened.
+
+### Open proposals waiting on CEO triage
+- #12038, #12039 — filed this run
+- #12029–#12031 as triaged on 12-21 (#12029 is `ai-fix`); #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (expect a pause while #12038 is open or the daily slot is used).
+2. Re-check `/guitar/willie-adler` live and in the sitemap.
+3. `hannes-grossmann.js` beyond *Epitaph*; *Show No Mercy* and *Epitaph* only with a credit-level source.
+4. Carried: When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner.

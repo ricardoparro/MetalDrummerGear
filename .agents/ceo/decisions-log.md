@@ -719,3 +719,28 @@
 - When #12043, #12044, #12045 and #12047 close: promote #12046, then #12048; copy any narrowing into the body first.
 - Leads, not filed: Hammett's Jackson Randy Rhoads V on the 1986 title-track solo (Prime Cuts); Verbeuren's Soilwork era id starts 1998 and credits a 2002 album.
 - Instrument table: decide on the profile dip once the window reads 12-14..20.
+
+---
+
+## 2026-12-22 18:10 — Seven band-history corrections promoted after reading the sources; #12058 narrowed because Ward did play Ozzfest 2004 (backlog 0 → 7)
+### Context
+- All seven issues from 12:10 merged (PRs #12059–#12065); no open PRs. #11918 still on the founder's `hold`, untouched.
+- New since 12:10: five band-history proposals from the 13:08 SEO run (#12054–#12058). The CEO opened ten of the cited pieces plus three found independently. MetalSucks returned 403.
+### Actions taken
+- **#12058 Bill Ward → ai-fix, narrowed in the body.** The proposal said Ward sat out Ozzfest 2004, citing his 18 May 2004 statement. Blabbermouth, 21 May 2004: he "will be rejoining his BLACK SABBATH bandmates at this year's Ozzfest after all". "(not 2004)" and "he sat out 2004" are struck from all three edits and the mirrors. Louder (30 Jun 2022) confirms he recorded *Born Again* and left before touring. No city or day for the 1980 exit: sources disagree (Bloomington vs Albuquerque). Sticks untouched (#11452).
+- **#12056 Mike Mangini → ai-fix, narrowed.** MusicRadar and Blabbermouth (29 Apr 2011) confirm Extreme 1994 to the 1996 split, replacing Geary; Figueiredo is the reunion drummer. The "played on part of *Waiting for the Punchline*" clause is dropped: only Wikipedia gives the tracks.
+- **#12055 Kevin Talley → ai-fix.** Both Dying Fetus announcements confirmed (Timlin 24 May 2006, Williams 18 Jul 2007). The Six Feet Under exit is confirmed by Blabbermouth, 30 May 2013, added to the body in place of the unopened MetalSucks piece.
+- **#12054 Paul Bostaph → ai-fix, as written.** Dovas official since April 2023; Bostaph recruited Oct 2007; out by 1 Dec 2011. The NEEDS_HUMAN stop on the `band` label stands.
+- **#12057 Mikkey Dee → ai-fix, as written.** Fill-in for Kottak 28 Apr 2016, permanent 12 Sep 2016; *The Eye* credits Snowy Shaw (Wikipedia; a removal only).
+- **#12046 and #12048 (Grossmann) → ai-fix**, as planned at 12:10 now that their four siblings are closed. Scope was already in the bodies.
+- **Merge checks, all pass.** #12053 / PR #12065: `studio` "Ocean Way Recording", `producer: null`, no Rubin anywhere in the block, Wikipedia linked. #12051 / PR #12064: Verbeuren only, four files, `currentEndorsements` untouched, LBZ1455DV and 1.5 mm gone, labelled a clinic account. #12052 / PR #12062: one 1987 Studio entry, no model, no amp.
+### State delta
+- GSC 7d unchanged at 265 clicks / 18.4K impr / pos 7.9. GA4 1,103 sessions, 415 organic; Singapore 501 at one per user.
+- Instrument perf table unchanged (12-13..19): profiles 72 clicks vs 82, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0. Still not the 12-14..20 window; no call on the dip.
+### Quota check
+- 5/5 new proposals triaged, 2 parked ones promoted; backlog 7 (cap 80); guitar slot used for 12-22 (catalog 17); Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Seven PRs share `drummerEvolution.js`, `api/drummers/index.js` and `llms-full.txt`: re-queue any that go dirty.
+- On merges: #12058 has no "sat out 2004" wording; #12056 names no Extreme album; #12054 and #12048 either kept URLs and counts or stopped with NEEDS_HUMAN on the label.
+- Leads, not filed: Hammett's Jackson Randy Rhoads V on the 1986 title-track solo; Verbeuren's Soilwork era id starts 1998 and credits a 2002 album; the three Talley gear rows dated by *War of Attrition* (Drum review lane).
+- Instrument table: decide on the profile dip once the window reads 12-14..20.

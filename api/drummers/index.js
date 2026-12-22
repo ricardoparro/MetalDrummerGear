@@ -2949,7 +2949,7 @@ const drummers = [
       { name: 'Godsmack', period: '2026–present', current: true },
       { name: 'Dream Theater', period: '2010–2023', current: false },
       { name: 'Annihilator', period: '2006–2007', current: false },
-      { name: 'Extreme', period: '2004–2008', current: false }
+      { name: 'Extreme', period: '1994–1996', current: false }
     ],
     genre: 'Progressive Metal',
     country: 'USA',

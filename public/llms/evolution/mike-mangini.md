@@ -19,9 +19,9 @@ See also: [Mike Mangini drummer profile](/llms/drummers/mike-mangini.md)
 ## Pre-Dream Theater: World Records & Session Work (1996–2010)
 
 **Albums:** Session and touring work prior to joining Dream Theater
-**Tours:** Steve Vai touring band (1996–2000), Extreme reunion tour (2004–2008), Annihilator touring lineup (2006–2007)
+**Tours:** Extreme (1994–1996), Steve Vai touring band (1996–2000), Annihilator touring lineup (2006–2007)
 
-Before Dream Theater, Mike Mangini built an unconventional resume: touring with guitar virtuoso Steve Vai (1996–2000), playing with funk-metal band Extreme during their 2004–2008 reunion, joining thrash act Annihilator (2006–2007), and teaching at Berklee College of Music, where his computer-science background shaped a mathematical, biomechanical approach to rhythm. In 2005, he set a Guinness World Record for single-stroke speed — 1,203 hits in 60 seconds — the result of years spent analyzing drumming as an engineered system rather than an intuitive craft. Mangini played Sabian cymbals throughout this stretch, a relationship that carried unbroken into his Dream Theater career.
+Before Dream Theater, Mike Mangini built an unconventional resume: playing with funk-metal band Extreme (1994–1996), touring with guitar virtuoso Steve Vai (1996–2000), joining thrash act Annihilator (2006–2007), and teaching at Berklee College of Music, where his computer-science background shaped a mathematical, biomechanical approach to rhythm. In 2005, he set a Guinness World Record for single-stroke speed — 1,203 hits in 60 seconds — the result of years spent analyzing drumming as an engineered system rather than an intuitive craft. Mangini played Sabian cymbals throughout this stretch, a relationship that carried unbroken into his Dream Theater career.
 
 - **Drums:** Various professional kits — no single fixed brand documented for this period
 - **Snare:** Standard steel/wood snares, varied by session
@@ -32,7 +32,7 @@ Before Dream Theater, Mike Mangini built an unconventional resume: touring with 
 - **Estimated kit cost (original):** ~$3,000
 
 **Key developments:**
-- Toured with Steve Vai (1996–2000), Extreme (2004–2008), and Annihilator (2006–2007)
+- Toured with Extreme (1994–1996), Steve Vai (1996–2000), and Annihilator (2006–2007)
 - Set the Guinness World Record for single-stroke speed in 2005: 1,203 hits in 60 seconds
 - Taught at Berklee College of Music, developing his mathematical "Rhythm Knowledge" framework
 - Established a long-term Sabian cymbal relationship that continued into Dream Theater

@@ -794,7 +794,7 @@ export const articles = {
     "year": 2010,
     "genre": "Alternative Metal",
     "label": "Reprise Records",
-    "studio": "Various, including Nick Raskulinecz studio",
+    "studio": null,
     "producer": "Nick Raskulinecz",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",

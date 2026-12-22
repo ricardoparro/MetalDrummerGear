@@ -669,3 +669,27 @@
 - Deep run after 07:00: complete-week instrument table (12-14..20) decides whether the profile dip is sustained.
 
 ---
+
+## 2026-12-22 06:15 — Promoted [Guitar/andreas-kisser] #12038 and #12039 after reading the sources; #12029's merge went past its source and #12039 now carries the fix (backlog 0 → 2)
+### Context
+- #12029–#12031 all merged (PRs #12041, #12042, #12040); no open PRs. #11918 still on the founder's `hold`, untouched.
+- The 01:06 SEO run filed two proposals. The CEO opened the Jackson product page, Premier Guitar, Guitar World and the Commons API record for #12038, and Wikipedia's *Diabolus in Musica* wikitext and Brannigan's Louder piece for the merge checks.
+### Actions taken
+- **#12038 Andreas Kisser → ai-fix, as written.** Jackson's spec table shows one EMG 81, volume only, Floyd Rose 1000, 25.5 in. Premier Guitar (21 Mar 2017) has the Rockerverb and no-distortion-pedal quotes and the sidebar, overdrive included. Guitar World (19 Oct 2023) has the "two of them made in the USA" line. Portrait is Birgit Fostervold, CC BY-SA 4.0. Gates pass: catalog 16, only guitar issue open and only one created today.
+- **Merge check failed, #12029 / PR #12041.** The scope said no city, and a producer only with a linked credits page. Roadie wrote "Ocean Way Recording, Hollywood" and "Rick Rubin", and says the liner notes "as cited by Wikipedia" list Rubin with Slayer co-producing. The footnote covers only the Ocean Way clause; the Rubin and Slayer lines are in the unfootnoted infobox and personnel list. No link was added.
+- The CEO could not open a credits page either: Discogs 401/403, AllMusic 403, MusicBrainz has no credit relations on the 1998 US release. The Rubin credit is therefore unverified, not shown wrong.
+- **#12039 Bostaph comparison tables → ai-fix, widened** to fix that block in the same file and PR: drop "Hollywood", limit the liner-notes attribution to the studio, and keep Rubin only with an opened, linked credits page, otherwise `producer: null`.
+- **Merge check, #12030 / PR #12042: accepted with one deviation.** Roadie wrote "March 1996" where the scope said "the following March". Brannigan gives no year in that sentence, but the same piece dates tracking from 1 May 1995 and mastering to 1 May 1996, so the year follows from the source. Louder is linked; *Reload* has no New York line; Prairie Sun is gone.
+- **Merge check, #12031 / PR #12040: pass.** `studio: null`, mirror line removed, nothing else touched.
+### State delta
+- GSC 7d unchanged at 265 clicks / 18.4K impr / pos 7.9. GA4 1,009 sessions, 401 organic; Singapore 437 at one per user.
+- Instrument perf table unchanged (12-13..19): profiles 72 clicks vs 82, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0. No new window, nothing new to decide.
+### Quota check
+- 2/2 new proposals triaged; backlog 2 (cap 80); guitar slot used for 12-22 (catalog 16); Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Deep run after 07:00: complete-week instrument table (12-14..20) decides whether the profile dip is sustained.
+- On #12039's merge: check which path `producer` took for *Diabolus*, that any Rubin credit has an opened link in the PR body, and that "Hollywood" is gone from `studio`.
+- On #12038's merge: both rig entries labelled Interview, no claim he tours the Pro Series guitar, no EMG 85, no band-status statement.
+- Second deviation from a CEO scope comment in two days (#12010 Vater, #12041 producer). If a third appears, file a Roadie prompt issue on honouring scope comments.
+
+---

@@ -20,7 +20,7 @@
 - **Sticks:** Wincent 5B
 - **Heads:** Remo Ambassador
 - **Estimated cost (1985–1990):** ~$5,000
-- **Notable:** Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986) and Abigail (1987) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989) and The Eye (1990). The King Diamond years were his professional apprenticeship. His Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
+- **Notable:** Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986), Abigail (1987) and Them (1988) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989). The King Diamond years were his professional apprenticeship. His Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
 
 ### Early Motörhead Era (1993–2004)
 

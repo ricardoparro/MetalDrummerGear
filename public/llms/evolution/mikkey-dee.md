@@ -18,10 +18,10 @@ See also: [Mikkey Dee drummer profile](/llms/drummers/mikkey-dee.md)
 
 ## King Diamond Era (1985–1990)
 
-**Albums:** Fatal Portrait (1986), Abigail (1987), Them (1988), Conspiracy (1989), The Eye (1990)
+**Albums:** Fatal Portrait (1986), Abigail (1987), Them (1988), Conspiracy (1989)
 **Tours:** King Diamond world tours 1986–1990, North American and European touring
 
-Mikkey Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986) and Abigail (1987) before leaving in 1988 for a brief stint with Don Dokken's band. He returned to King Diamond as a session player on Conspiracy (1989) and The Eye (1990), before joining Motörhead in 1992. The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements, teaching Dee the discipline of consistent performance within complex arrangements. No fixed drum brand endorsement existed yet during this period — his Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
+Mikkey Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986), Abigail (1987) and Them (1988) before leaving in 1988 for a brief stint with Don Dokken's band. He returned to King Diamond as a session player on Conspiracy (1989) before joining Motörhead in 1992. The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements, teaching Dee the discipline of consistent performance within complex arrangements. No fixed drum brand endorsement existed yet during this period — his Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
 
 - **Drums:** Various kits (no single fixed brand documented) — birch shells: 22" kick, 10"/12"/14"/16" toms (standard for professional touring drummers of the era; warm, powerful tone suited to King Diamond's melodic metal)
 - **Snare:** Stock birch snare 14"×5.5" (sharp, crisp cutting attack across theatrically varied arrangements)
@@ -99,10 +99,10 @@ The final and most refined chapter of Mikkey Dee's Motörhead tenure. Dee's setu
 
 ## Scorpions Era (2016–Present)
 
-**Albums:** Return to Forever (2015, contributed), Rock Believer (2022)
+**Albums:** Rock Believer (2022)
 **Tours:** Scorpions world tours 2016–present, farewell tour appearances, stadium and arena headline slots globally
 
-Following Lemmy's death and Motörhead's dissolution, Mikkey Dee joined Scorpions in 2016 — a natural fit given the German band's similar commitment to hard rock fundamentals and relentless touring. His current setup carries over the Sonor SQ2 / Paiste / Evans configuration established in Motörhead's final years, renewed for Scorpions, with a more dynamic snare approach suited to the band's broader dynamic range.
+Following Lemmy's death and Motörhead's dissolution, Mikkey Dee joined Scorpions in 2016 — a natural fit given the German band's similar commitment to hard rock fundamentals and relentless touring. He first played with the band in May 2016, filling in for James Kottak, and was announced as a permanent member in September 2016; his first studio album with Scorpions is Rock Believer (2022). His current setup carries over the Sonor SQ2 / Paiste / Evans configuration established in Motörhead's final years, renewed for Scorpions, with a more dynamic snare approach suited to the band's broader dynamic range.
 
 - **Drums:** Sonor SQ2 (continued) — maple/birch hybrid: 22"×18" kick, 8"/10"/12"/14"/16" toms (Sonor SQ2 partnership renewed joining Scorpions in 2016, now optimised for a wider dynamic range than Motörhead's all-out attack demanded)
 - **Snare:** Sonor SQ2 Mikkey Dee Signature Snare, 14"×7.25" birch *(continued signature snare, alternated with other Sonor SQ2 configurations depending on setlist demands — a more nuanced approach than the Motörhead years)*

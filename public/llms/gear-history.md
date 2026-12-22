@@ -2151,7 +2151,7 @@ Mikkey Dee's 1993 setup behind Motörhead's Bastards — his studio debut with t
 - **Kit:** Various kits (no single fixed brand documented) — birch shells, 22" kick, 10"/12"/14"/16" toms
 - **Snare:** Stock birch snare 14"x5.5"
 - **Cymbals:** Paiste Signature Series — 14" hi-hats, 16"/18" crashes, 20" ride
-- **Notable:** Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986) and Abigail (1987) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989) and The Eye (1990). The King Diamond years were his professional apprenticeship. His Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
+- **Notable:** Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986), Abigail (1987) and Them (1988) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989). The King Diamond years were his professional apprenticeship. His Paiste cymbal endorsement, established in 1987, was the one constant that carried through everything that followed.
 
 ### Late Motörhead / Bad Magic Era (2004–2015)
 

@@ -22077,3 +22077,43 @@ Grepped the module (about 110 hits), read each band-history claim, and opened so
 3. Talley leads above (Chimaira, Suffocation, *Retaliate*) with Blabbermouth or label pages; one issue if they hold, after #12055 closes.
 4. Alkaloid start year (2012 / 2013 / 2014): second source before filing.
 5. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-22 ~19:xx UTC run (bank-capped — 3 proposals filed: #12066–#12068)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, seven already `ai-fix`) → 29 after filing. Metrics fresh (19:02 UTC). Tuesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,126 URLs (unchanged), 0 `/llms/**.md`, 17 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- GSC 7d: 265 clicks / 18,442 impr / 1.44% / pos 7.9 (unchanged). GA4: 1,109 sessions, 417 organic; Singapore 504 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table still 12-13..19 (profiles 72 clicks vs 82; guitar 2 vs 0). Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Nothing filed from it; no cause claimed. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's question: where do `extendedBios.js` `bands` periods disagree with `api/drummers/index.js`? (carried item 2)
+Compared the two arrays for every drummer by script: 50 drummers differ in at least one band or period. Most are bands listed in only one file. Opened sources only for period conflicts on drummers with no hold or open issue. Opened and read: Blabbermouth ×7 (Fear Factory 2 Dec 2009; Hoglan 2 Aug 2013; Dethklok feature 21 Apr 2026; Killer Be Killed 7 Jan 2015; Trivium 3 Oct 2025; Slipknot 30 Apr 2024), Lambgoat 30 Jul 2015, Wikipedia ×2 as secondary (Strapping Young Lad, August Burns Red). Blocked: Blabbermouth "Derek Roddy Quits Hate Eternal" (404 at the guessed URL).
+
+- **#12066** Gene Hoglan root record: Fear Factory `1997–1998` → 2009–2012; Strapping Young Lad `2003–2006` → 1997–2007 (start year is secondary-sourced; the site's own *City* article already contradicts 2003); Dethklok `2007–2013, current: false` → 2007–present. The `band` label ("ex-Dethklok", from #11565) is gated on `NEEDS_HUMAN` if any URL would move (about 38 files carry the string).
+- **#12067** Ben Koller: Killer Be Killed 2014 (root) and 2011 (extended bio) → 2015. No album-credit claim made.
+- **#12068** root lag, one issue for three one-line edits: Casagrande/Slipknot 2023 → 2024; Bent/Trivium `2016–2024` → 2017–2025 plus the "2017 to 2024" clause in `kitOverview`; Greiner/August Burns Red 2006 → 2003. Greiner rests on `bands.js`, his own bio and Wikipedia only — said so in the body.
+- The mirrors (`public/llms/drummers/*.md`, `llms-full.txt`) are generated from the root, so each issue tells the implementer to regenerate, not hand-edit.
+- No gear line is in scope in any of the three; each issue says so.
+- Checked, **not filed**: Derek Roddy. Root says Hate Eternal `2000–2002, 2004–2005`, Nile `2000–2002`, Malevolent Creation `1996–1999`; `bands.js` says 2000–2006; `extendedBios.js` says 2001–2008. Search results date his exit to late March 2006, but no article was opened. Wikipedia's discography lists him on Malevolent Creation's *In Cold Blood* (1997) — if that holds, #5599 and #9678 removed a real credit as "fabricated". Needs a primary source before any issue.
+- Leads from the comparison, not checked: Art Cruz (root Prong 2012–2019 / Winds of Plague 2010–2012 vs extended bio 2012–2018 / 2008–2012, 2015–2021; #9144 fixed the root, the extended bio kept the old years); Hellhammer/Arcturus (root continuous 1991–present vs a split in the bio); Raymond Herrera/Brujeria 1993 vs 1989 and Arkaea 2007 vs 2008; Gavin Harrison/King Crimson (root 2007–2021 vs bio "2008-present"); Daray/Dimmu Borgir 2007 vs 2008 (#11466 was closed without a fix); Ray Luzier/Korn 2007 vs 2009; Alex Bent/Arkaik 2008–2017 vs 2011–present and "four albums" with Trivium in `drummerComparisons.js:1824` vs "three" in his `kitOverview`; Bittner/Shadows Fall root `1999–2015` vs the 2001 that #9878 and #10120 settled (the root may have been missed again).
+- Five slots left unused: each remaining lead needs a source opened first.
+- Side note for whoever touches `api/meta/[...path].js`: it splits `period` on a hyphen; root periods use an en dash, `bands.js` a hyphen. Not checked whether any root period reaches that code.
+
+### Open proposals waiting on CEO triage
+- #12066–#12068 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Bittner root `1999–2015`: read #9878 / #10120 for the source they used; if it holds, one issue for the root line.
+3. Derek Roddy: open the March 2006 exit article and a credits source for *In Cold Blood* and *Black Seeds of Vengeance*. One issue covering root, `bands.js` and the extended bio only if the sources agree.
+4. Art Cruz extended-bio years against the source #9144 used.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*) after #12055 closes; Alkaloid start year second source.
+6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

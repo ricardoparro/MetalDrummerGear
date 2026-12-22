@@ -7,7 +7,6 @@
 **Band / Album:** Deftones — *Diamond Eyes* (2010)
 **Genre:** Alternative Metal
 **Label:** Reprise Records
-**Studio:** Various, including Nick Raskulinecz studio
 **Producer:** Nick Raskulinecz
 
 ## Overview
@@ -135,4 +134,4 @@ A: No. Abe Cunningham is a documented single-kick player, and Diamond Eyes uses 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

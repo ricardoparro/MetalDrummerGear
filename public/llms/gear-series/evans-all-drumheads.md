@@ -31,7 +31,7 @@
 - **[Derek Roddy](https://metalforge.io/drummer/derek-roddy)** (Hate Eternal / Nile)
 - **[Dirk Verbeuren](https://metalforge.io/drummer/dirk-verbeuren)** (Megadeth)
 - **[Richard Christy](https://metalforge.io/drummer/richard-christy)** (ex-Death / ex-Iced Earth / Charred Walls of the Damned)
-- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Obscura / ex-Necrophagist / Alkaloid)
+- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Alkaloid / ex-Obscura / ex-Necrophagist)
 - **[Daray](https://metalforge.io/drummer/daray)** (Dimmu Borgir / Vader)
 - **[Jocke Wallgren](https://metalforge.io/drummer/jocke-wallgren)** (Amon Amarth)
 - **[Martin Axenrot](https://metalforge.io/drummer/martin-axenrot)** (ex-Opeth / Bloodbath)
@@ -61,4 +61,4 @@ A: MetalForge tracks all Evans drumheads used by professional metal drummers. Vi
 
 ---
 
-*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-12-12*
+*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-12-22*

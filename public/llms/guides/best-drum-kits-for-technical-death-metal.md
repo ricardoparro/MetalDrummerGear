@@ -120,7 +120,7 @@ The DW Collectors 14x5.5" Maple snare at the core of his setup is tuned for ghos
 - Thinner-shell character favors control over raw low-end weight
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — Crisp, controlled tone for classically-informed, odd-meter tech-death
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — Crisp, controlled tone for classically-informed, odd-meter tech-death
 
 **Verdict:** The precision choice for tech-death drummers who prioritize articulation and control over raw power.
 

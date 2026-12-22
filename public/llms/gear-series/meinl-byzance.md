@@ -18,7 +18,7 @@
 - **[Navene Koperweis](https://metalforge.io/drummer/navene-koperweis)** (Entheos / ex-Animals as Leaders) — 15" Dual Hi-Hats, 18" & 19" Extra Dry Medium Crashes, 21" Transition Ride, 18" Extra Dry China, 10" Splash
 - **[Chris Turner](https://metalforge.io/drummer/chris-turner)** (Oceans Ate Alaska) — 15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride, 18" Extra Dry China
 - **[Matt Garstka](https://metalforge.io/drummer/matt-garstka)** (Animals as Leaders) — 15" Dual Hi-Hats, 18" & 20" Extra Dry Medium Crashes, 22" Dual Ride
-- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Obscura / ex-Necrophagist / Alkaloid) — 14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride
+- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Alkaloid / ex-Obscura / ex-Necrophagist) — 14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride
 
 See all 7 drummers on the [Meinl Byzance gear page](https://metalforge.io/gear/meinl/byzance/drummers-using).
 
@@ -48,4 +48,4 @@ A: MetalForge tracks all Meinl series used by professional metal drummers. Visit
 
 ---
 
-*Source: [metalforge.io/gear/meinl/byzance/drummers-using](https://metalforge.io/gear/meinl/byzance/drummers-using) · Last updated: 2026-12-12*
+*Source: [metalforge.io/gear/meinl/byzance/drummers-using](https://metalforge.io/gear/meinl/byzance/drummers-using) · Last updated: 2026-12-22*

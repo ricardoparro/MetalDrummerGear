@@ -113,7 +113,7 @@ The setup reflects Grossmann's dual identity as a technical death metal drummer 
 - Less aggressive cut than a brighter-voiced alternative
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — Crisp, controlled tone for classically-informed, odd-meter phrasing
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — Crisp, controlled tone for classically-informed, odd-meter phrasing
 
 **Verdict:** The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.
 

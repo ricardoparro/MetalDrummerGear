@@ -120,7 +120,7 @@ DW's True-Pitch tensioning ensures precise, repeatable tuning under heavy use �
 - Thinner-shell character favors control over raw low-end weight
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — Crisp, controlled response for classically-informed, odd-meter tech-death
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — Crisp, controlled response for classically-informed, odd-meter tech-death
 
 **Verdict:** Best for drummers whose technical playing favors precise control over raw volume.
 

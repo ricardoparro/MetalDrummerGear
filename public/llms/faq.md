@@ -171,7 +171,7 @@ Daniel Erlandsson plays Pearl Reference Pure. The Arch Enemy drummer rounds out 
 Jaska Raatikainen plays Pearl Masters Premium Maple. The Children of Bodom drummer rounds out the kit with a Pearl Masters 14x5.5" Maple snare and Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 17" & 18" A Custom Crashes, 20" K Custom Ride) cymbals. [see /llms/drummers/jaska-raatikainen.md]
 
 ### What drums does Hannes Grossmann use?
-Hannes Grossmann plays DW Collectors Series. The Obscura / ex-Necrophagist / Alkaloid drummer rounds out the kit with a DW Collectors 14x5.5" Maple snare and Meinl Byzance Series (14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride) cymbals. [see /llms/drummers/hannes-grossmann.md]
+Hannes Grossmann plays DW Collectors Series. The Alkaloid / ex-Obscura / ex-Necrophagist drummer rounds out the kit with a DW Collectors 14x5.5" Maple snare and Meinl Byzance Series (14" Byzance Traditional Hi-Hats, 18" & 19" Byzance Brilliant Crashes, 21" Byzance Traditional Ride) cymbals. [see /llms/drummers/hannes-grossmann.md]
 
 ### What drums does Daray use?
 Daray plays Tama Starclassic Performer B/B, Piano Black. The Dimmu Borgir / Vader drummer rounds out the kit with a Tama S.L.P. Black Brass LBR1465 snare and Meinl Classics Custom Dark, all except the ride (2018; 15" main hi-hats plus a 14" pair on his right with Dimmu Borgir) cymbals. [see /llms/drummers/daray.md]

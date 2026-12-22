@@ -120,7 +120,7 @@ For the most compositionally complex corners of technical death metal, where pre
 - Higher price than a standard G2
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — Evans SST-ring heads for classically-informed, odd-meter precision
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — Evans SST-ring heads for classically-informed, odd-meter precision
 
 **Verdict:** The best choice for the genre's most compositionally complex, odd-meter-heavy corners.
 

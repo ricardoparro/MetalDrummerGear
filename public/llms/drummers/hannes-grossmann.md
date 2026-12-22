@@ -1,6 +1,6 @@
 ---
 name: "Hannes Grossmann"
-band: "Obscura / ex-Necrophagist / Alkaloid"
+band: "Alkaloid / ex-Obscura / ex-Necrophagist"
 genre: "Technical Death Metal"
 country: "Germany"
 primary_brand: "DW"
@@ -11,14 +11,14 @@ last_updated: "2026-12-22"
 
 # Hannes Grossmann — Drum Kit & Gear Setup
 
-Hannes Grossmann's drum kit and gear setup. Hannes Grossmann is a professional metal drummer best known for their work with Obscura / ex-Necrophagist / Alkaloid, a defining act in technical death metal.
+Hannes Grossmann's drum kit and gear setup. Hannes Grossmann is a professional metal drummer best known for their work with Alkaloid / ex-Obscura / ex-Necrophagist, a defining act in technical death metal.
 
 ## Quick Facts
 
 | Fact | Value |
 |---|---|
 | Name | Hannes Grossmann |
-| Band | Obscura / ex-Necrophagist / Alkaloid |
+| Band | Alkaloid / ex-Obscura / ex-Necrophagist |
 | All bands | Alkaloid, Hate Eternal, Obscura, Necrophagist |
 | Genre | Technical Death Metal |
 | Country | Germany |
@@ -91,7 +91,7 @@ Hannes Grossmann's drumming style is characterized by extraordinary precision, j
 
 - **Alkaloid** — 2013–present (current)
 - **Hate Eternal** — 2015–2018
-- **Obscura** — 2008–2014
+- **Obscura** — 2007–2014
 - **Necrophagist** — 2003–2007
 
 ## Gear

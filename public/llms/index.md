@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-20  
+> Last Updated: 2026-12-22  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -83,7 +83,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Matt Garstka | Animals as Leaders | Progressive Metal / Djent | [Profile](https://metalforge.io/drummer/matt-garstka) | [Markdown](https://metalforge.io/api/drummer/matt-garstka/markdown) |
 | Daniel Erlandsson | Arch Enemy | Melodic Death Metal | [Profile](https://metalforge.io/drummer/daniel-erlandsson) | [Markdown](https://metalforge.io/api/drummer/daniel-erlandsson/markdown) |
 | Jaska Raatikainen | Children of Bodom | Melodic Death Metal / Power Metal | [Profile](https://metalforge.io/drummer/jaska-raatikainen) | [Markdown](https://metalforge.io/api/drummer/jaska-raatikainen/markdown) |
-| Hannes Grossmann | Obscura / ex-Necrophagist / Alkaloid | Technical Death Metal | [Profile](https://metalforge.io/drummer/hannes-grossmann) | [Markdown](https://metalforge.io/api/drummer/hannes-grossmann/markdown) |
+| Hannes Grossmann | Alkaloid / ex-Obscura / ex-Necrophagist | Technical Death Metal | [Profile](https://metalforge.io/drummer/hannes-grossmann) | [Markdown](https://metalforge.io/api/drummer/hannes-grossmann/markdown) |
 | Daray | Dimmu Borgir / Vader | Black Metal / Death Metal | [Profile](https://metalforge.io/drummer/daray) | [Markdown](https://metalforge.io/api/drummer/daray/markdown) |
 | Jocke Wallgren | Amon Amarth | Melodic Death Metal / Viking Metal | [Profile](https://metalforge.io/drummer/jocke-wallgren) | [Markdown](https://metalforge.io/api/drummer/jocke-wallgren/markdown) |
 | Tim Yeung | As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal | Death Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/tim-yeung) | [Markdown](https://metalforge.io/api/drummer/tim-yeung/markdown) |

@@ -22,7 +22,7 @@
 - **[Ryan Van Poederooyen](https://metalforge.io/drummer/ryan-van-poederooyen)** (Devin Townsend Project) — standard configuration
 - **[Travis Orbin](https://metalforge.io/drummer/travis-orbin)** (Darkest Hour / ex-Periphery) — standard configuration
 - **[Scott Travis](https://metalforge.io/drummer/scott-travis)** (Judas Priest) — standard configuration
-- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Obscura / ex-Necrophagist / Alkaloid) — standard configuration
+- **[Hannes Grossmann](https://metalforge.io/drummer/hannes-grossmann)** (Alkaloid / ex-Obscura / ex-Necrophagist) — standard configuration
 - **[Jocke Wallgren](https://metalforge.io/drummer/jocke-wallgren)** (Amon Amarth) — standard configuration
 - **[Kevin Talley](https://metalforge.io/drummer/kevin-talley)** (Dying Fetus / Misery Index / Six Feet Under) — standard configuration
 
@@ -54,4 +54,4 @@ A: MetalForge tracks all Vic Firth series used by professional metal drummers. V
 
 ---
 
-*Source: [metalforge.io/gear/vic-firth/american-classic-5b/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using) · Last updated: 2026-11-23*
+*Source: [metalforge.io/gear/vic-firth/american-classic-5b/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using) · Last updated: 2026-12-22*

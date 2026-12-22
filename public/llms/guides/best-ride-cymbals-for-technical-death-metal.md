@@ -118,7 +118,7 @@ The hand-hammered B20 bronze construction favors control and articulation over s
 - Less raw cutting power than a brighter, more aggressive ride
 
 **Who uses it:**
-- Hannes Grossmann (Obscura / ex-Necrophagist / Alkaloid) — 21" Byzance Traditional Ride for classically-informed, odd-meter clarity
+- Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) — 21" Byzance Traditional Ride for classically-informed, odd-meter clarity
 
 **Verdict:** The precision choice for tech-death drummers prioritizing clarity in odd-meter, ghost-note-heavy writing.
 

@@ -1,6 +1,6 @@
 # What Pedals Does Hannes Grossmann Use? Full Setup
 
-**Band:** Obscura / ex-Necrophagist / Alkaloid | **Configuration:** double | **Drive Type:** chain
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist | **Configuration:** double | **Drive Type:** chain
 
 ---
 
@@ -38,4 +38,4 @@ A: Hannes Grossmann plays a DW 9000 Series double pedal (chain-drive).
 
 ---
 
-*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

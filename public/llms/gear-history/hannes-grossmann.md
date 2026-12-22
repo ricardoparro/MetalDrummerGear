@@ -1,7 +1,7 @@
 # Hannes Grossmann Drum Kit Gear History — Obscura
 
 **Drummer:** Hannes Grossmann
-**Band:** Obscura (2007–2014, rejoined 2020–present) / Alkaloid (2014–present)
+**Band:** Obscura (2007–2014) / Alkaloid (2014–present)
 **Active:** 2001–present (metal drumming career)
 **URL:** https://metalforge.io/drummers/hannes-grossmann/gear-history
 
@@ -11,7 +11,7 @@
 
 ## Gear Timeline
 
-### Co-founds Obscura (2007)
+### Joins Obscura (2007)
 
 - **Drums:** Tama Starclassic Maple — carried over from the Necrophagist era
 - **Snare:** Tama S.L.P. G-Maple 14"x6"
@@ -20,7 +20,7 @@
 - **Sticks:** Vic Firth American Classic 5B
 - **Heads:** Evans
 - **Estimated cost (2007):** ~$7,800
-- **Notable:** Departed Necrophagist and co-founded Obscura with Steffen Kummerer, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
+- **Notable:** Departed Necrophagist and joined Obscura in late 2007, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
 
 ### Cosmogenesis Era (2009)
 
@@ -45,7 +45,7 @@
 - **Estimated cost (2011):** ~$9,400
 - **Notable:** Carried the same Tama/Meinl configuration into Obscura's second album before leaving the band in 2014 to co-found Alkaloid and switching to a DW Collector's Series kit.
 
-### Return to Obscura & Alkaloid's Numen (2020–present)
+### Alkaloid's Numen (2020–present)
 
 - **Drums:** DW Collectors Series — unchanged configuration carried over from the Alkaloid years
 - **Snare:** DW Collectors 14"x5.5" Maple
@@ -54,17 +54,17 @@
 - **Sticks:** Vic Firth American Classic 5B
 - **Heads:** Evans/Remo mixed package
 - **Estimated cost (2020):** ~$10,500
-- **Notable:** Rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021) for Nuclear Blast, while continuing Alkaloid in parallel with "Numen" (2023). He now balances both bands on an unchanged DW Collectors / Meinl Byzance rig.
+- **Notable:** Continued Alkaloid with "Numen" (2023) on an unchanged DW Collectors / Meinl Byzance rig.
 
 ---
 
 ## Key Gear Changes
 
-- **2007:** Co-founds Obscura after departing Necrophagist, carrying forward the Tama Starclassic Maple / Meinl Byzance rig
+- **2007:** Joins Obscura after departing Necrophagist, carrying forward the Tama Starclassic Maple / Meinl Byzance rig
 - **2009:** Cosmogenesis recorded — full Tama Starclassic / Meinl Byzance setup documented in detail
 - **2011:** Same rig carries into Omnivium
 - **2014:** Leaves Obscura; switches to a DW Collector's Series kit while co-founding Alkaloid
-- **2020:** Rejoins Obscura after a six-year hiatus, recording "A Dying Wish" (2021), while continuing Alkaloid in parallel with "Numen" (2023)
+- **2023:** Alkaloid releases "Numen" with the DW Collectors / Meinl Byzance rig unchanged
 
 ---
 
@@ -80,7 +80,7 @@ A: Grossmann used an all-maple Tama Starclassic Maple 5-piece shell pack — a 2
 A: Grossmann used a Meinl Byzance setup — 14" Byzance Traditional Hi-Hats, 18" and 19" Byzance Brilliant Crashes, and a 21" Byzance Traditional Ride — for dark, complex overtones without piercing harshness at blast-beat tempos.
 
 **Q: Did Hannes Grossmann's gear change after leaving Obscura?**
-A: Grossmann's Tama Starclassic Maple / Meinl Byzance configuration remained his defining setup through his 2007–2014 Obscura tenure. After leaving in 2014, he switched to a DW Collector's Series kit while co-founding Alkaloid, keeping his Meinl Byzance cymbals unchanged. He rejoined Obscura in 2020 and now balances both bands on that same unchanged DW Collectors / Meinl Byzance rig.
+A: Grossmann's Tama Starclassic Maple / Meinl Byzance configuration remained his defining setup through his 2007–2014 Obscura tenure. After leaving in 2014, he switched to a DW Collector's Series kit while co-founding Alkaloid, keeping his Meinl Byzance cymbals unchanged. He continues Alkaloid on that same unchanged DW Collectors / Meinl Byzance rig.
 
 ---
 

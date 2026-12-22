@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 10, 2004 via Relapse Records, Necrophagist's "Epitaph" stands as one of the foundational technical death metal albums — a record that established the modern tech-death template and launched Hannes Grossmann's career as one of extreme metal's most respected drummers. Grossmann's performance on the album, particularly on tracks like "Stabwound," "Ignominious & Pale," and "Seven," became reference material for the entire next generation of technical death metal drumming.
+Released on August 3, 2004 via Relapse Records, Necrophagist's "Epitaph" stands as one of the foundational technical death metal albums — a record that established the modern tech-death template and launched Hannes Grossmann's career as one of extreme metal's most respected drummers. Grossmann's performance on the album, particularly on tracks like "Stabwound," "Ignominious & Pale," and "Seven," became reference material for the entire next generation of technical death metal drumming.
 
 The album was a long-awaited follow-up to Necrophagist's 1999 debut "Onset of Putrefaction" (which had been recorded almost entirely by founder Muhammed Suiçmez). Epitaph was the first Necrophagist record with a proper full-band lineup, and Grossmann's arrival as the drummer transformed the band's sonic possibilities. Where Onset of Putrefaction had used programmed drumming with intricate but mechanical results, Epitaph captured a human drummer at the absolute peak of technical capability — and the difference was decisive for the album's impact on the genre.
 
@@ -84,7 +84,7 @@ From Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onw
 
 ## Key Facts
 
-- Released August 10, 2004 via Relapse Records — foundational technical death metal album
+- Released August 3, 2004 via Relapse Records — foundational technical death metal album
 - Hannes Grossmann's debut on a Necrophagist studio album, transforming the band's sound
 - Self-produced by Necrophagist at studios in Germany
 - Tama Starclassic Performer or comparable high-end shells with double 22" kick configuration

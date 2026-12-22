@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-20 · 71 drummers covered
+> Last updated: 2026-12-22 · 71 drummers covered
 
 ---
 
@@ -1153,12 +1153,12 @@ George Kollias's 2005 setup behind Nile's Annihilation of the Wicked marks the s
 
 Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig that helped redefine technical death metal for a new generation — the album that established Obscura as heir apparent to Death's progressive legacy after Grossmann's earlier tenure in Necrophagist.
 
-### Co-founds Obscura (2007)
+### Joins Obscura (2007)
 
 - **Kit:** Tama Starclassic Maple — carried over from the Necrophagist era
 - **Snare:** Tama S.L.P. G-Maple 14"x6"
 - **Cymbals:** Meinl Byzance Series
-- **Notable:** Departed Necrophagist and co-founded Obscura with Steffen Kummerer, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
+- **Notable:** Departed Necrophagist and joined Obscura in late 2007, carrying forward the Tama Starclassic / Meinl Byzance rig that would define his most celebrated album run.
 
 ### Omnivium Era (2011)
 
@@ -1167,12 +1167,12 @@ Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig th
 - **Cymbals:** Meinl Byzance Series (same configuration)
 - **Notable:** Carried the same Tama/Meinl configuration into Obscura's second album before leaving the band in 2014 to co-found Alkaloid and switching to a DW Collector's Series kit.
 
-### Return to Obscura & Alkaloid's Numen (2020–present)
+### Alkaloid's Numen (2020–present)
 
 - **Kit:** DW Collectors Series — unchanged configuration carried over from the Alkaloid years
 - **Snare:** DW Collectors 14"x5.5" Maple
 - **Cymbals:** Meinl Byzance Series — same configuration
-- **Notable:** Rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021) for Nuclear Blast, while continuing Alkaloid in parallel with "Numen" (2023). He now balances both bands on an unchanged DW Collectors / Meinl Byzance rig.
+- **Notable:** Continued Alkaloid with "Numen" (2023) on an unchanged DW Collectors / Meinl Byzance rig.
 
 **Price Evolution:**
 - 2008: $7,800 (Co-founds Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band

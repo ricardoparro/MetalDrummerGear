@@ -18763,7 +18763,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Obscura',
     totalYearsActive: '2004-Present',
     profileImage: '/images/drummers/hannes-grossmann.webp',
-    summary: 'Hannes Grossmann brought classical percussion training and jazz-informed dynamics into technical death metal, first with Necrophagist\'s genre-defining "Epitaph" (2004), then as co-founder of Obscura, where "Cosmogenesis" (2009) and "Omnivium" (2011) established his open-handed, polyrhythmically sophisticated style. After co-founding the progressive death metal supergroup Alkaloid in 2014, he rejoined Obscura in 2020 while continuing Alkaloid, carrying the DW Collectors Series / Meinl Byzance rig documented across his current work.',
+    summary: 'Hannes Grossmann brought classical percussion training and jazz-informed dynamics into technical death metal, first with Necrophagist\'s genre-defining "Epitaph" (2004), then with Obscura, which he joined in late 2007 and where "Cosmogenesis" (2009) and "Omnivium" (2011) established his open-handed, polyrhythmically sophisticated style. He left Obscura in July 2014 and has continued with the progressive death metal supergroup Alkaloid, which he co-founded in 2014, carrying the DW Collectors Series / Meinl Byzance rig documented across his current work.',
 
     eras: [
       {
@@ -18834,12 +18834,12 @@ export const DRUMMER_EVOLUTION = {
 
       {
         id: 'hannes-grossmann-2007-obscura-blotted-science',
-        era: 'Obscura Founding, Cosmogenesis & Blotted Science',
+        era: 'Joining Obscura, Cosmogenesis & Blotted Science',
         years: '2007–2014',
         startYear: 2007,
         endYear: 2014,
-        description: 'Grossmann co-founded Obscura with Steffen Kummerer in 2007, the same year he joined Ron Jarzombek\'s instrumental project Blotted Science. Obscura\'s "Cosmogenesis" (2009) and "Omnivium" (2011) became critically acclaimed genre benchmarks, showcasing the open-handed technique — left hand leading on hi-hat or ride — that let him access voicings impossible with a traditional crossed-hands approach. Throughout this era he played the Tama Starclassic Maple / Meinl Byzance setup signed during the Necrophagist years, built for the articulate, note-for-note clarity his polyrhythmic compositions demanded.',
-        albums: ['Blotted Science: The Machinations of Dementia (2007)', 'Obscura: Cosmogenesis (2009)', 'Obscura: Omnivium (2011)'],
+        description: 'Grossmann joined Obscura in late 2007 as the band\'s new permanent drummer, and in 2011 played on "The Animation of Entomology", an EP by Ron Jarzombek\'s instrumental project Blotted Science. Obscura\'s "Cosmogenesis" (2009) and "Omnivium" (2011) became critically acclaimed genre benchmarks, showcasing the open-handed technique — left hand leading on hi-hat or ride — that let him access voicings impossible with a traditional crossed-hands approach. Throughout this era he played the Tama Starclassic Maple / Meinl Byzance setup signed during the Necrophagist years, built for the articulate, note-for-note clarity his polyrhythmic compositions demanded.',
+        albums: ['Obscura: Cosmogenesis (2009)', 'Obscura: Omnivium (2011)', 'Blotted Science: The Animation of Entomology (2011)'],
         tours: ['Summer Slaughter (multiple years)', 'European Tech Death Tours (2007–2014)'],
         image: null,
 
@@ -18889,8 +18889,8 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Co-founded Obscura with Steffen Kummerer (2007)',
-          'Joined Ron Jarzombek\'s Blotted Science project (2007)',
+          'Joined Obscura as its new permanent drummer (late 2007)',
+          'Played on Blotted Science\'s EP The Animation of Entomology (2011)',
           'Cosmogenesis (2009) and Omnivium (2011) established his open-handed technique as a genre benchmark',
           'Played the Tama Starclassic Maple / Meinl Byzance rig signed during the Necrophagist era through this entire span',
         ],
@@ -18966,20 +18966,20 @@ export const DRUMMER_EVOLUTION = {
 
       {
         id: 'hannes-grossmann-2020-return-to-obscura',
-        era: 'Return to Obscura & Alkaloid\'s Numen',
+        era: 'Alkaloid\'s Numen',
         years: '2020–Present',
         startYear: 2020,
         endYear: 2026,
-        description: 'Grossmann rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021) for Nuclear Blast, while continuing Alkaloid in parallel with "Numen" (2023) — described as his most ambitious and compositionally mature work, fully integrating jazz influence with extreme metal. He now balances both bands alongside his production career, with the DW Collectors / Meinl Byzance rig unchanged since the Obscura founding era.',
-        albums: ['Obscura: A Dying Wish (2021)', 'Alkaloid: Numen (2023)'],
-        tours: ['Obscura World Tours (2020–present)'],
+        description: 'Grossmann continued Alkaloid with "Numen" (2023) — described as his most ambitious and compositionally mature work, fully integrating jazz influence with extreme metal. He continues Alkaloid alongside his production career, with the DW Collectors / Meinl Byzance rig unchanged since the Obscura era.',
+        albums: ['Alkaloid: Numen (2023)'],
+        tours: [],
         image: null,
 
         gear: {
           drums: {
             item: 'DW Collectors Series',
             details: 'Unchanged configuration',
-            notes: 'No change — his settled, mature rig since co-founding Obscura in 2007.',
+            notes: 'No change — his settled, mature rig since joining Obscura in 2007.',
             change: null,
           },
           snare: {
@@ -19021,10 +19021,8 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Rejoined Obscura in 2020 after a six-year hiatus',
-          'Recorded A Dying Wish (2021) for Nuclear Blast',
           'Alkaloid\'s Numen (2023) called his most compositionally mature work',
-          'Now balances Obscura and Alkaloid on an unchanged DW Collectors / Meinl Byzance rig',
+          'Continues Alkaloid on an unchanged DW Collectors / Meinl Byzance rig',
         ],
 
         videos: [],
@@ -19034,7 +19032,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Hannes Grossmann use?',
-        a: 'Hannes Grossmann plays a DW Collectors Series kit with a DW Collectors 14"x5.5" Maple snare, Meinl Byzance cymbals, and a DW 9000 Series double pedal — a rig adopted in 2014 while co-founding Alkaloid and unchanged through his current Obscura and Alkaloid work. Earlier, during Necrophagist and Obscura\'s Cosmogenesis (2009) and Omnivium (2011), he played a Tama Starclassic Maple kit.',
+        a: 'Hannes Grossmann plays a DW Collectors Series kit with a DW Collectors 14"x5.5" Maple snare, Meinl Byzance cymbals, and a DW 9000 Series double pedal — a rig adopted in 2014 while co-founding Alkaloid and unchanged through his current Alkaloid work. Earlier, during Necrophagist and Obscura\'s Cosmogenesis (2009) and Omnivium (2011), he played a Tama Starclassic Maple kit.',
       },
       {
         q: 'What is Hannes Grossmann\'s open-handed drumming technique?',
@@ -19042,20 +19040,20 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What bands has Hannes Grossmann played in?',
-        a: 'Hannes Grossmann drummed for Necrophagist (2003–2007), co-founded Obscura (2007–2014, rejoined 2020–present) and Blotted Science (2007–2011), co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues alongside Obscura, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
+        a: 'Hannes Grossmann drummed for Necrophagist (2003–2007), was a member of Obscura (late 2007–July 2014), played on Blotted Science\'s 2011 EP The Animation of Entomology, co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues today, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
       },
       {
         q: 'Did Hannes Grossmann play on Necrophagist\'s Epitaph?',
         a: 'Yes — Grossmann joined Necrophagist in 2003 and recorded the drum tracks for "Epitaph," widely considered one of the most technically demanding recordings in death metal history.',
       },
       {
-        q: 'Why did Hannes Grossmann leave and rejoin Obscura?',
-        a: 'Grossmann left Obscura in 2014 to focus on the newly formed Alkaloid and his growing production career. He rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021), and now balances both bands.',
+        q: 'Why did Hannes Grossmann leave Obscura?',
+        a: 'Grossmann left Obscura in July 2014, at the same time as guitarist Christian Muenzner. He described the split as a musical issue rather than a personal one, and said he was leaving to record the songs he had written with his new band, Alkaloid.',
       },
     ],
 
     metaTitle: 'Hannes Grossmann Gear Evolution Timeline | Obscura Drum Kit History',
-    metaDescription: 'Explore Hannes Grossmann\'s complete drum gear evolution: from the undocumented Necrophagist Epitaph (2004) years through the Tama Starclassic Maple / Meinl Byzance rig behind Obscura\'s Cosmogenesis (2009), the 2014 switch to DW Collectors Series while co-founding Alkaloid, and his 2020 return to Obscura for A Dying Wish.',
+    metaDescription: 'Explore Hannes Grossmann\'s complete drum gear evolution: from the undocumented Necrophagist Epitaph (2004) years through the Tama Starclassic Maple / Meinl Byzance rig behind Obscura\'s Cosmogenesis (2009), and the 2014 switch to DW Collectors Series while co-founding Alkaloid.',
   },
 
   // ==========================================

@@ -7452,8 +7452,8 @@ export const DRUMMER_EVOLUTION = {
         years: '1985–1990',
         startYear: 1985,
         endYear: 1990,
-        description: 'Mikkey Dee joined King Diamond\'s band in 1985, recording Fatal Portrait (1986) and Abigail (1987) before the band\'s demanding theatrical touring schedule and lineup turmoil led him to leave in 1988 for a brief stint with Don Dokken\'s band. He returned to King Diamond as a session player on Conspiracy (1989) and The Eye (1990) before joining Motörhead in 1992. The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements, teaching Dee the discipline of consistent performance within complex arrangements. His Paiste endorsement, established during this period, was the foundation for the cymbal setup that followed; his Sonor Drums endorsement came later, in 2012.',
-        albums: ['Fatal Portrait (1986)', 'Abigail (1987)', 'Them (1988)', 'Conspiracy (1989)', 'The Eye (1990)'],
+        description: 'Mikkey Dee joined King Diamond\'s band in 1985, recording Fatal Portrait (1986), Abigail (1987) and Them (1988) before the band\'s demanding theatrical touring schedule and lineup turmoil led him to leave in 1988 for a brief stint with Don Dokken\'s band. He returned to King Diamond as a session player on Conspiracy (1989) before joining Motörhead in 1992. The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements, teaching Dee the discipline of consistent performance within complex arrangements. His Paiste endorsement, established during this period, was the foundation for the cymbal setup that followed; his Sonor Drums endorsement came later, in 2012.',
+        albums: ['Fatal Portrait (1986)', 'Abigail (1987)', 'Them (1988)', 'Conspiracy (1989)'],
         tours: ['King Diamond world tours 1986–1990', 'North American and European touring'],
         image: null,
 
@@ -7670,8 +7670,8 @@ export const DRUMMER_EVOLUTION = {
         years: '2016–Present',
         startYear: 2016,
         endYear: 2026,
-        description: 'Following Lemmy\'s death and Motörhead\'s dissolution, Mikkey Dee joined Scorpions in 2016 — a natural fit given the German band\'s similar commitment to hard rock fundamentals and relentless touring. He has appeared on Return to Forever (2015, which he contributed to before official joining), Crazy World Live (2019), and Rock Believer (2022). His current setup continues the Sonor SQ2 / Paiste Signature / Evans configuration developed across Motörhead\'s final years, now adapted for Scorpions\' more melodic hard rock context.',
-        albums: ['Return to Forever (2015, contributed)', 'Rock Believer (2022)'],
+        description: 'Following Lemmy\'s death and Motörhead\'s dissolution, Mikkey Dee joined Scorpions in 2016 — a natural fit given the German band\'s similar commitment to hard rock fundamentals and relentless touring. He first played with the band in May 2016, filling in for James Kottak, and was announced as a permanent member in September 2016; his first studio album with Scorpions is Rock Believer (2022). His current setup continues the Sonor SQ2 / Paiste Signature / Evans configuration developed across Motörhead\'s final years, now adapted for Scorpions\' more melodic hard rock context.',
+        albums: ['Rock Believer (2022)'],
         tours: ['Scorpions world tours 2016–present', 'Farewell tour appearances', 'Stadium and arena headline slots globally'],
         image: null,
 

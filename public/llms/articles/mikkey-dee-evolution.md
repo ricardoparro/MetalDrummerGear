@@ -23,13 +23,13 @@ What makes Dee's evolution significant is not radical change but extraordinary c
 **Pedals:** Standard cam-driven double pedal
 **Heads:** Remo Ambassador
 
-Mikkey Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986) and Abigail (1987) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989) and The Eye (1990). The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements that taught him the discipline of precise performance within complex arrangements.
+Mikkey Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986), Abigail (1987) and Them (1988) before a brief stint with Don Dokken's band in 1988, then returning as a session player on Conspiracy (1989). The King Diamond years were his professional apprenticeship: technically demanding melodic metal with theatrical staging requirements that taught him the discipline of precise performance within complex arrangements.
 
 Dee became a Paiste artist in 1987 — bright, cutting, durable cymbals that provided the projecting character needed to cut through King Diamond's elaborate stage productions, and the one constant that carried through everything that followed. No fixed drum brand endorsement existed yet during this period.
 
 Four albums and multiple world tours in five years gave Dee the professional foundation that made his Motörhead tenure possible.
 
-*Albums:* Fatal Portrait (1986) · Abigail (1987) · Conspiracy (1989) · The Eye (1990)
+*Albums:* Fatal Portrait (1986) · Abigail (1987) · Them (1988) · Conspiracy (1989)
 
 ## Era 2: Motörhead Era — Tama to Sonor (1993–2015)
 

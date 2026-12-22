@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-22/daily",
+  "window": "2026-12-22/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -467,6 +467,41 @@
     {
       "id": "Nz3igSwLByc",
       "slug": "dave-lombardo",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "pxlVpFPS8WE",
+      "slug": "eloy-casagrande",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "aypLGuUzR0I",
+      "slug": "gavin-harrison",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "vVlHfQZCJEQ",
+      "slug": "gavin-harrison",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "PyKR5sXbFCo",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "CBLvbcDVCCw",
+      "slug": null,
       "added": "2026-12-22",
       "checked": "2026-12-22",
       "status": "pending"

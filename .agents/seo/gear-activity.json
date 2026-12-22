@@ -229,5 +229,12 @@
     "slot": "daily",
     "slug": "dirk-verbeuren",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-22",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "kirk-hammett",
+    "result": "proposed"
   }
 ]

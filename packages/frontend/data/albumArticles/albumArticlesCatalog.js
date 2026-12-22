@@ -3688,7 +3688,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the complete drum kit, cymbals, and gear Hannes Grossmann used to record Obscura's landmark Cosmogenesis album — the prog-death masterpiece that redefined technical death metal.",
     "ogImage": "/images/albums/cosmogenesis-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-22",
     "isAlbumArticle": true,
     "label": "Relapse Records",
     "producer": "V. Santura"

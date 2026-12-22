@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on March 23, 2009 via Relapse Records, Obscura's "Cosmogenesis" arrived as one of the most ambitious technical death metal records of its era — a landmark album that pushed the boundaries of what extreme metal composition could achieve. Drummer Hannes Grossmann's performance on the record stands as a defining moment in modern progressive death metal: an articulate, mechanically precise, and musically expressive display that established him as one of the genre's most important practitioners.
+Released on February 17, 2009 via Relapse Records, Obscura's "Cosmogenesis" arrived as one of the most ambitious technical death metal records of its era — a landmark album that pushed the boundaries of what extreme metal composition could achieve. Drummer Hannes Grossmann's performance on the record stands as a defining moment in modern progressive death metal: an articulate, mechanically precise, and musically expressive display that established him as one of the genre's most important practitioners.
 
 The album was tracked at V. Santura's Woodshed Studios in Germany — the producer (also of Triptykon and Dark Fortress) bringing the engineering vision that would shape Obscura's signature sound. V. Santura's understanding of how to capture extreme metal drumming with both clarity and weight made Woodshed the ideal environment for Grossmann's nuanced playing. Every double-bass roll, every blast beat, every odd-time tom fill on Cosmogenesis sits in the mix with the kind of definition that became Obscura's sonic signature across the rest of their catalog.
 
@@ -85,7 +85,7 @@ From Necrophagist's Epitaph (2004) through Obscura's Cosmogenesis (2009) and onw
 ## Key Facts
 
 - Recorded at Woodshed Studios, Germany with producer V. Santura in 2008-2009
-- Released March 23, 2009 via Relapse Records — landmark technical death metal album
+- Released February 17, 2009 via Relapse Records — landmark technical death metal album
 - Tama Starclassic Maple shell pack with double 22" x 18" kick drums for sustained blast and double-bass work
 - Meinl Byzance cymbals — Grossmann is a Meinl artist and his Byzance setup defines his signature sound
 - Tama Iron Cobra double pedal delivering the high-velocity foot technique the material demands
@@ -139,4 +139,4 @@ A: Cosmogenesis is widely regarded as a landmark in technical death metal becaus
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

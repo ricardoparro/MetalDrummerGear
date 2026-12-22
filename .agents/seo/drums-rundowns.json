@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-22/early",
+  "window": "2026-12-22/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -432,6 +432,41 @@
     {
       "id": "hD0MDWRjjNk",
       "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "TjB0jSyriT8",
+      "slug": "dirk-verbeuren",
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "k6Stwx1vlmQ",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "KbB6Uft8cf8",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "vs59HV1QCrs",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-22",
+      "status": "pending"
+    },
+    {
+      "id": "Nz3igSwLByc",
+      "slug": "dave-lombardo",
       "added": "2026-12-22",
       "checked": "2026-12-22",
       "status": "pending"

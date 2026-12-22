@@ -222,5 +222,12 @@
     "slot": "daily",
     "slug": "gus-g",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-22",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "dirk-verbeuren",
+    "result": "proposed"
   }
 ]

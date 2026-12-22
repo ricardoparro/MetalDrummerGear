@@ -103,7 +103,7 @@ Kollias's co-designed Pearl Demon XR double pedal completes a rig built specific
 **Material:** Maple, 22"x18"  
 **Rating:** 4.8/5
 
-Hannes Grossmann — who recorded Necrophagist's genre-defining "Epitaph" (2004) before co-founding Obscura and later joining Alkaloid — plays a DW Collector's Series maple bass drum chosen for the crisp, controlled response his classically-informed, odd-meter compositions demand. Grossmann's dual identity as a technical death metal drummer and classically-trained composer shows in the shell's emphasis on control and articulation.
+Hannes Grossmann — who recorded Necrophagist's genre-defining "Epitaph" (2004) before joining Obscura and later co-founding Alkaloid — plays a DW Collector's Series maple bass drum chosen for the crisp, controlled response his classically-informed, odd-meter compositions demand. Grossmann's dual identity as a technical death metal drummer and classically-trained composer shows in the shell's emphasis on control and articulation.
 
 DW's True-Pitch tensioning ensures precise, repeatable tuning under heavy use — essential when a single track can shift through a dozen meter changes without ever settling into a predictable groove.
 

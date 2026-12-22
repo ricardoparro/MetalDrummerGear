@@ -2811,7 +2811,7 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.STICKS,
         from: null,
         to: 'Vic Firth',
-        notes: 'Settled on Vic Firth 5A/5B sticks while co-founding Obscura and recording Cosmogenesis (2009) and Omnivium (2011)',
+        notes: 'Settled on Vic Firth 5A/5B sticks while recording Cosmogenesis (2009) and Omnivium (2011) with Obscura',
       },
       {
         year: 2014,

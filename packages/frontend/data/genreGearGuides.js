@@ -97311,7 +97311,7 @@ Kollias's co-designed Pearl Demon XR double pedal and his 14x6.5" Pearl signatur
           tier: "pro",
           material: "Maple",
 
-          description: `Hannes Grossmann — who recorded Necrophagist's genre-defining "Epitaph" (2004) before co-founding Obscura and later joining Alkaloid — plays a DW Collector's Series maple shell pack chosen for the crisp, controlled crack his classically-informed, odd-meter compositions demand. Grossmann's dual identity as a technical death metal drummer and classically-trained composer shows in the kit's emphasis on control and articulation over sheer volume.
+          description: `Hannes Grossmann — who recorded Necrophagist's genre-defining "Epitaph" (2004) before joining Obscura and later co-founding Alkaloid — plays a DW Collector's Series maple shell pack chosen for the crisp, controlled crack his classically-informed, odd-meter compositions demand. Grossmann's dual identity as a technical death metal drummer and classically-trained composer shows in the kit's emphasis on control and articulation over sheer volume.
 
 The DW Collectors 14x5.5" Maple snare at the core of his setup is tuned for ghost notes and intricate phrasing to stay clearly separated, even inside Obscura and Alkaloid's densest, most rhythmically complex passages.`,
 

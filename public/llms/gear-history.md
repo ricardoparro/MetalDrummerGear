@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-20 · 71 drummers covered
+> Last updated: 2026-12-22 · 71 drummers covered
 
 ---
 
@@ -1175,7 +1175,7 @@ Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig th
 - **Notable:** Rejoined Obscura in 2020 after a six-year hiatus, recording "A Dying Wish" (2021) for Nuclear Blast, while continuing Alkaloid in parallel with "Numen" (2023). He now balances both bands on an unchanged DW Collectors / Meinl Byzance rig.
 
 **Price Evolution:**
-- 2008: $7,800 (Co-founds Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
+- 2008: $7,800 (Joins Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
 - 2009: $8,907 (Original Purchase) — Cosmogenesis recorded — full Tama Starclassic / Meinl Byzance rig documented
 - 2011: $9,315 (Omnivium era) — Same Tama / Meinl configuration carried into Obscura's second album
 - 2014: $9,315 (Departs Obscura) — Left the band; continues with Alkaloid, co-founded in 2014

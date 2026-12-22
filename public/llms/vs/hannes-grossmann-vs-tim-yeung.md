@@ -53,7 +53,7 @@ A: Both are elite technical death metal drummers with different strengths. Hanne
 A: Hannes Grossmann's signature is open-handed playing combined with classically informed polyrhythmic composition, most audible on Obscura's "Cosmogenesis" (2009). Tim Yeung's signature is sustained, gravity-blast-influenced double bass and blast beats delivered with unwavering consistency across grueling tour schedules.
 
 **Q: What bands have Hannes Grossmann and Tim Yeung played in?**
-A: Hannes Grossmann drummed for Necrophagist (2003-2007) and has drummed for Obscura (2007-2014, 2020-present), and co-founded Alkaloid and Blotted Science. Tim Yeung was a founding member of Hate Eternal (1997-2000), drummed for Morbid Angel (2010-2015), had stints with Vital Remains and Divine Heresy, and filled in for Nile in 2012.
+A: Hannes Grossmann drummed for Necrophagist (2003-2007), drummed for Obscura (2007-2014), co-founded Alkaloid, and joined Blotted Science for the 2011 EP The Animation of Entomology. Tim Yeung was a founding member of Hate Eternal (1997-2000), drummed for Morbid Angel (2010-2015), had stints with Vital Remains and Divine Heresy, and filled in for Nile in 2012.
 
 **Q: What gear do Hannes Grossmann and Tim Yeung use?**
 A: Hannes Grossmann plays a DW Collectors Series kit with a DW Collectors maple snare and Meinl Byzance Series cymbals, driven by a DW 9000 Series double pedal. Tim Yeung plays a Tama Starclassic Bubinga kit with a metal snare and Sabian AAX/HHX cymbals, driven by a Tama Speed Cobra 910 double pedal.
@@ -67,4 +67,4 @@ A: Hannes Grossmann plays a DW Collectors Series kit with a DW Collectors maple 
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

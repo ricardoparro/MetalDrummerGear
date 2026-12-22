@@ -43,7 +43,7 @@
 - **Drums:** Ludwig Standard / Club Date Series (continued) — added a 14" tom for more melodic fill options
 - **Snare:** Ludwig Supraphonic 14"x6.5" LM402 (unchanged, by now a signature element of the classic Sabbath sound)
 - **Cymbals:** Avedis Zildjian (continued)
-- **Notable:** Technical Ecstasy (1976) and Never Say Die! (1978) closed out Ward's original run with Black Sabbath, deepening the jazz vocabulary he'd carried since the beginning. Ward departed in 1980 amid personal struggles and internal band tensions, briefly returning for the Born Again tour (1983) and Ozzfest reunions (1997–2005).
+- **Notable:** Technical Ecstasy (1976) and Never Say Die! (1978) closed out Ward's original run with Black Sabbath, deepening the jazz vocabulary he'd carried since the beginning. Ward recorded Heaven and Hell (1980) and left during its tour in 1980 amid personal struggles. He returned to record Born Again (1983) but left before the tour; rejoined the original lineup in late 1997 for the Reunion shows and played later Ozzfest runs through 2005.
 
 ### Current Era — Ludwig Endorsement (Reunions)
 

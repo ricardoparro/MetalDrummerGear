@@ -1362,7 +1362,7 @@ A: Kevin Talley uses Remo drumheads across his Pearl Masters kit.
 
 **Q: What band is Kevin Talley in?**
 
-A: Kevin Talley has drummed for Dying Fetus (1996-2001, 2007-2008), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2017).
+A: Kevin Talley has drummed for Dying Fetus (1996-2001), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2013).
 
 **Q: Does Kevin Talley use trigger-assisted drums?**
 

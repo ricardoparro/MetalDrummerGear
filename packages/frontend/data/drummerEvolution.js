@@ -18089,7 +18089,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Dying Fetus / Misery Index / Six Feet Under',
     totalYearsActive: '1996-Present',
     profileImage: '/images/drummers/kevin-talley.webp',
-    summary: 'Kevin Talley\'s polyrhythmic double-kick patterns on Dying Fetus\'s "Destroy the Opposition" (2000) — shifting between straight and triplet groupings at 200+ BPM — became a reference point for extreme metal drummers, played on the Pearl Masters / Sabian AAX / Pearl Eliminator rig he signed with in 2000. Talley carried that same setup through Misery Index\'s "Retaliate" (2003) and back into Dying Fetus for "War of Attrition" (2007), then through his Six Feet Under years, renewing the same Pearl Masters Custom / Reference Series configuration on Jungle Rot\'s "Order Shall Prevail" (2015) and into his current setup. The one dated kit list from those years differs: filling in with Suffocation in New York City on 28 December 2013, he played a ddrum Reflux kit with Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks.',
+    summary: 'Kevin Talley\'s polyrhythmic double-kick patterns on Dying Fetus\'s "Destroy the Opposition" (2000) — shifting between straight and triplet groupings at 200+ BPM — became a reference point for extreme metal drummers, played on the Pearl Masters / Sabian AAX / Pearl Eliminator rig he signed with in 2000. Talley carried that same setup through Misery Index\'s "Retaliate" (2003), then through his Six Feet Under years, renewing the same Pearl Masters Custom / Reference Series configuration on Jungle Rot\'s "Order Shall Prevail" (2015) and into his current setup. The one dated kit list from those years differs: filling in with Suffocation in New York City on 28 December 2013, he played a ddrum Reflux kit with Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks.',
 
     eras: [
       {
@@ -18160,13 +18160,13 @@ export const DRUMMER_EVOLUTION = {
 
       {
         id: 'kevin-talley-2003-misery-index-war-of-attrition',
-        era: 'Misery Index & War of Attrition',
+        era: 'Misery Index',
         years: '2001–2008',
         startYear: 2001,
         endYear: 2008,
-        description: 'Talley co-founded Misery Index in 2001, carrying the same Pearl Masters / Sabian AAX / Pearl Eliminator rig through their debut "Retaliate" (2003), then returned to Dying Fetus for "War of Attrition" (2007), documented in his "full touring configuration" of a Pearl Masters Custom/Reference kit with a 14"x6.5" steel snare — his most technically complete recorded performance. This period represents the most documented touring configuration of Talley\'s Pearl era, spanning brutal death metal, grindcore-adjacent material with Misery Index, and a return to his original band.',
-        albums: ['Retaliate (2003)', 'War of Attrition (2007)'],
-        tours: ['Misery Index touring dates 2001–2003', 'Dying Fetus War of Attrition touring 2007–2008'],
+        description: 'Talley co-founded Misery Index in 2001, carrying the same Pearl Masters / Sabian AAX / Pearl Eliminator rig through their debut "Retaliate" (2003). The rows below show his "full touring configuration" of a Pearl Masters Custom/Reference kit with a 14"x6.5" steel snare, the most documented touring configuration of Talley\'s Pearl era.',
+        albums: ['Retaliate (2003)'],
+        tours: ['Misery Index touring dates 2001–2003'],
         image: null,
 
         gear: {
@@ -18216,7 +18216,6 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Co-founded Misery Index in 2001 and recorded Retaliate (2003) on the same Pearl/Sabian/Pearl Eliminator rig',
-          'Returned to Dying Fetus for War of Attrition (2007), renewing his Pearl endorsement in his "full touring configuration"',
           'Most documented touring configuration of Talley\'s Pearl era',
           'Continuous Pearl Masters / Sabian AAX / Pearl Eliminator setup across this stretch of his career',
         ],
@@ -18227,12 +18226,12 @@ export const DRUMMER_EVOLUTION = {
       {
         id: 'kevin-talley-2010-six-feet-under',
         era: 'Six Feet Under & Jungle Rot',
-        years: '2011–2017',
+        years: '2011–2013',
         startYear: 2011,
-        endYear: 2017,
-        description: 'Talley\'s 2011–2017 run with Six Feet Under, alongside session and touring work with Jungle Rot, carried the same Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator rig he had played since 2000 — renewed in this window on Jungle Rot\'s "Order Shall Prevail" (2015), adapting it to a more groove-oriented death metal context. The rows below carry no dated source; the one dated kit list from these years, for a Suffocation show on 28 December 2013, names different gear and has its own entry.',
-        albums: ['Six Feet Under studio and touring material (2011–2017)', 'Jungle Rot\'s "Order Shall Prevail" (2015)'],
-        tours: ['Six Feet Under touring dates 2011–2017', 'Jungle Rot session/touring dates'],
+        endYear: 2013,
+        description: 'Talley\'s 2011–2013 run with Six Feet Under carried the same Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator rig he had played since 2000 — renewed after he left that band on Jungle Rot\'s "Order Shall Prevail" (2015), adapting it to a more groove-oriented death metal context. The rows below carry no dated source; the one dated kit list from these years, for a Suffocation show on 28 December 2013, names different gear and has its own entry.',
+        albums: ['Six Feet Under studio and touring material (2011–2013)', 'Jungle Rot\'s "Order Shall Prevail" (2015)'],
+        tours: ['Six Feet Under touring dates 2011–2013', 'Jungle Rot session/touring dates'],
         image: null,
 
         gear: {
@@ -18281,7 +18280,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Six Feet Under (2011–2017), alongside session/touring work with Jungle Rot',
+          'Joined Six Feet Under (2011–2013); session/touring work with Jungle Rot followed',
           'Renewed his Pearl Masters Custom / Reference Series / Sabian AAX / Pearl Eliminator setup on Jungle Rot\'s "Order Shall Prevail" (2015)',
           'The one dated kit list inside this window — Suffocation in New York City, 28 December 2013 — names ddrum, Zildjian, Axis and Ahead gear instead; see the 2013 entry',
         ],
@@ -18295,7 +18294,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2013',
         startYear: 2013,
         endYear: 2013,
-        description: 'On 28 December 2013 Kevin Talley played a Suffocation show in New York City behind a ddrum Reflux kit: 8", 10" and 12" rack toms, a 16" floor tom, 22" kicks and a 14"x6.5" cast steel snare. He listed Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks with grip wrap, with both mics and triggers on the kicks. The list comes from Sick Drummer Magazine, which on 8 January 2014 published footage Talley sent of the show under the heading "Kevin\'s gear in the video", written in his first person ("on my right", "on my left"). In the accompanying Q&A he said he was filling in: "The band, and Dave, want me to fill in for now and we aren\'t sure what the future holds." Nothing here matches the Pearl, Sabian, Pearl Eliminator and Vic Firth rows shown for the surrounding 2011–2017 era; the list covers this one show only, names no drumheads, snare brand or trigger module, and does not say whether the kit was his own.',
+        description: 'On 28 December 2013 Kevin Talley played a Suffocation show in New York City behind a ddrum Reflux kit: 8", 10" and 12" rack toms, a 16" floor tom, 22" kicks and a 14"x6.5" cast steel snare. He listed Zildjian cymbals, Axis A longboard pedals and Ahead 5B sticks with grip wrap, with both mics and triggers on the kicks. The list comes from Sick Drummer Magazine, which on 8 January 2014 published footage Talley sent of the show under the heading "Kevin\'s gear in the video", written in his first person ("on my right", "on my left"). In the accompanying Q&A he said he was filling in: "The band, and Dave, want me to fill in for now and we aren\'t sure what the future holds." Nothing here matches the Pearl, Sabian, Pearl Eliminator and Vic Firth rows shown for the surrounding 2011–2013 era; the list covers this one show only, names no drumheads, snare brand or trigger module, and does not say whether the kit was his own.',
         albums: [],
         tours: ['Suffocation, New York City (28 December 2013)'],
         evidence: [
@@ -18364,7 +18363,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2020–Present',
         startYear: 2020,
         endYear: 2026,
-        description: 'Talley\'s current setup — a Pearl Masters Custom / Reference Series kit, Pearl steel 14"x6.5" snare, Sabian AAX cymbals, and a Pearl Eliminator double pedal — is the same rig he has played continuously since signing with Pearl in 2000, renewed on "War of Attrition" (2007) and Jungle Rot\'s "Order Shall Prevail" (2015).',
+        description: 'Talley\'s current setup — a Pearl Masters Custom / Reference Series kit, Pearl steel 14"x6.5" snare, Sabian AAX cymbals, and a Pearl Eliminator double pedal — is the same rig he has played continuously since signing with Pearl in 2000, renewed on Jungle Rot\'s "Order Shall Prevail" (2015).',
         albums: ['Ongoing session and touring work (2020s)'],
         tours: ['Dying Fetus and extreme metal session/touring dates (2020s)'],
         image: null,
@@ -18436,20 +18435,20 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Did Kevin Talley always play Pearl drums?',
-        a: 'Yes — Talley has played Pearl kits throughout his career, signing with Pearl in 2000 and carrying the same Pearl Masters Custom / Reference Series setup through his Destroy the Opposition-era Dying Fetus years, his 2011–2017 Six Feet Under run, and into his current setup.',
+        a: 'Yes — Talley has played Pearl kits throughout his career, signing with Pearl in 2000 and carrying the same Pearl Masters Custom / Reference Series setup through his Destroy the Opposition-era Dying Fetus years, his 2011–2013 Six Feet Under run, and into his current setup.',
       },
       {
         q: 'What bands has Kevin Talley played drums for?',
-        a: 'Kevin Talley has drummed for Dying Fetus (1996–2001, and a 2007–2008 reunion), Misery Index (2001–2003), Six Feet Under (2011–2017), and has done extensive session and touring work with other extreme metal acts including Jungle Rot and Chimaira.',
+        a: 'Kevin Talley has drummed for Dying Fetus (1996–2001), Misery Index (2001–2003), Six Feet Under (2011–2013), and has done extensive session and touring work with other extreme metal acts including Jungle Rot and Chimaira.',
       },
       {
         q: 'How much would Kevin Talley\'s Destroy the Opposition-era drum kit cost today?',
-        a: 'The original 2000 Pearl Masters setup cost approximately $2,846. Adjusted for inflation to 2026 dollars, that\'s roughly $5,414 — reflecting the same Pearl/Sabian/Pearl Eliminator rig Talley used on Dying Fetus\'s Destroy the Opposition, Misery Index\'s Retaliate, and Dying Fetus\'s War of Attrition.',
+        a: 'The original 2000 Pearl Masters setup cost approximately $2,846. Adjusted for inflation to 2026 dollars, that\'s roughly $5,414 — reflecting the same Pearl/Sabian/Pearl Eliminator rig Talley used on Dying Fetus\'s Destroy the Opposition and Misery Index\'s Retaliate.',
       },
     ],
 
     metaTitle: 'Kevin Talley Gear Evolution Timeline | Dying Fetus Drum Kit History',
-    metaDescription: 'Explore Kevin Talley\'s complete drum gear evolution: the Pearl Masters / Sabian AAX / Pearl Eliminator rig behind Dying Fetus\'s Destroy the Opposition (2000), the Misery Index and War of Attrition years, and the continuous setup carried into his current Pearl Masters Custom / Reference Series rig.',
+    metaDescription: 'Explore Kevin Talley\'s complete drum gear evolution: the Pearl Masters / Sabian AAX / Pearl Eliminator rig behind Dying Fetus\'s Destroy the Opposition (2000), the Misery Index years, and the continuous setup carried into his current Pearl Masters Custom / Reference Series rig.',
   },
 
   // ==========================================

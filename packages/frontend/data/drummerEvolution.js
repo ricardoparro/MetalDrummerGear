@@ -10408,8 +10408,8 @@ export const DRUMMER_EVOLUTION = {
           'Technical Ecstasy (1976) — Ward sings lead vocals on "It\'s Alright"',
           'Never Say Die! (1978) closes out the classic original-lineup era',
           'Jazz-informed heaviness reaches its fullest expression within Sabbath',
-          'Departed Black Sabbath in 1980 amid personal struggles and internal band tensions',
-          'Briefly reunited for the Born Again tour (1983) and multiple Ozzfest dates (1997-2005)',
+          'Recorded Heaven and Hell (1980) and left during its tour in 1980 amid personal struggles',
+          'Returned to record Born Again (1983) but left before the tour; rejoined the original lineup in late 1997 for the Reunion shows and played later Ozzfest runs through 2005',
         ],
 
         quote: {
@@ -10432,7 +10432,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Why did Bill Ward leave Black Sabbath?',
-        a: 'Bill Ward departed Black Sabbath in 1980 following Never Say Die! (1978), amid escalating alcoholism and internal band tensions during the period that also saw Ozzy Osbourne\'s exit. He briefly returned for the Born Again tour (1983) and multiple Ozzfest reunions with the original lineup between 1997 and 2005, but did not appear on the band\'s 2013 album "13" or its 2016-2017 farewell tour due to contract disputes.',
+        a: 'Bill Ward recorded Heaven and Hell (1980) and left Black Sabbath during that album\'s tour in 1980, amid escalating alcoholism. He returned to record Born Again (1983) but left again before its tour. He rejoined the original lineup in late 1997 for the Reunion shows and played Ozzfest runs through 2005, but did not appear on the band\'s 2013 album "13" or its 2016-2017 farewell tour due to contract disputes.',
       },
       {
         q: 'How did Bill Ward\'s drumming style change across his original Black Sabbath tenure?',

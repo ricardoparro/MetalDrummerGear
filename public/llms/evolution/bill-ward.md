@@ -57,10 +57,10 @@ A: On Sabotage (1975), Ward's playing reached its most technically and compositi
 **Albums:** Technical Ecstasy (1976), Never Say Die! (1978)
 **Style:** Deepened jazz vocabulary within the band's heaviest, most exploratory final original-lineup stretch
 
-Technical Ecstasy (1976) and Never Say Die! (1978) closed out Ward's original run with Black Sabbath, deepening the jazz vocabulary he'd carried since the beginning. Ward even sang lead on the ballad "It's Alright" from Technical Ecstasy. Mounting personal struggles and internal band tensions led to his departure in 1980, closing the original Ozzy-era lineup's defining chapter — but not before this era cemented jazz-informed heaviness as a core ingredient of metal drumming's DNA. He briefly returned for the Born Again tour (1983) and multiple Ozzfest reunions (1997–2005).
+Technical Ecstasy (1976) and Never Say Die! (1978) closed out Ward's original run with Black Sabbath, deepening the jazz vocabulary he'd carried since the beginning. Ward even sang lead on the ballad "It's Alright" from Technical Ecstasy. Mounting personal struggles and internal band tensions led to his departure in 1980, closing the original Ozzy-era lineup's defining chapter — but not before this era cemented jazz-informed heaviness as a core ingredient of metal drumming's DNA. He recorded Heaven and Hell (1980) and left during its tour in 1980. He returned to record Born Again (1983) but left before the tour; rejoined the original lineup in late 1997 for the Reunion shows and played later Ozzfest runs through 2005.
 
 **Q: Why did Bill Ward leave Black Sabbath?**
-A: Bill Ward departed Black Sabbath in 1980 following Never Say Die! (1978), amid escalating alcoholism and internal band tensions during the period that also saw Ozzy Osbourne's exit. He briefly returned for the Born Again tour (1983) and multiple Ozzfest reunions with the original lineup between 1997 and 2005, but did not appear on the band's 2013 album "13" or its 2016–2017 farewell tour due to contract disputes.
+A: Bill Ward recorded Heaven and Hell (1980) and left Black Sabbath during that album's tour in 1980, amid escalating alcoholism. He returned to record Born Again (1983) but left again before its tour. He rejoined the original lineup in late 1997 for the Reunion shows and played Ozzfest runs through 2005, but did not appear on the band's 2013 album "13" or its 2016–2017 farewell tour due to contract disputes.
 
 ---
 
@@ -87,7 +87,7 @@ A: Ward's style evolved from the loose, blues-rock-and-jazz foundation of the 19
 A: On the 1970 debut, Bill Ward played a Ludwig Super Classic with three-ply maple shells (20" kick, 12"/13" rack toms, 16" floor tom), a Ludwig Supraphonic 14"x5" aluminum snare, and Paiste Giant Beat cymbals (15" hi-hats, 18"/20" crashes, 22" ride).
 
 **Q: Did Bill Ward play on later Black Sabbath albums?**
-A: Bill Ward did not play on Black Sabbath's 2013 reunion album "13" or the band's 2016–2017 final tour due to contract disputes, despite being an original member. His last full studio album with the classic lineup was Never Say Die! (1978), though he rejoined for the Born Again tour (1983) and Ozzfest reunions between 1997 and 2005.
+A: Bill Ward did not play on Black Sabbath's 2013 reunion album "13" or the band's 2016–2017 final tour due to contract disputes, despite being an original member. His last full studio album with the classic lineup was Never Say Die! (1978), though he also recorded Heaven and Hell (1980) and Born Again (1983) with later lineups, and rejoined the original lineup in late 1997 for the Reunion shows and Ozzfest runs through 2005.
 
 ---
 

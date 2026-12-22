@@ -234,7 +234,7 @@ export const articles = {
           "cymbals": "Sabian AAX series",
           "pedals": "Pearl Eliminator double pedal"
         },
-        "notes": "Jungle Rot's groove-oriented death metal places different demands than Dying Fetus — heavier pocket emphasis, more rhythmic breathing space. Talley switched to Sabian AAX cymbals and a Pearl Eliminator double pedal during his 2011–2017 Six Feet Under period, and that setup carried into his continued Pearl/Sabian/Pearl-Eliminator rig across the technical and groove-oriented contexts."
+        "notes": "Jungle Rot's groove-oriented death metal places different demands than Dying Fetus — heavier pocket emphasis, more rhythmic breathing space. Talley switched to Sabian AAX cymbals and a Pearl Eliminator double pedal during his 2011–2013 Six Feet Under period, and that setup carried into his continued Pearl/Sabian/Pearl-Eliminator rig across the technical and groove-oriented contexts."
       }
     ],
     "faqItems": [
@@ -248,7 +248,7 @@ export const articles = {
       },
       {
         "question": "What double bass pedals does Kevin Talley use?",
-        "answer": "Kevin Talley uses a Pearl Eliminator double bass pedal for his extreme kick drum work, having moved toward it during his 2011–2017 run with Six Feet Under. The Eliminator's engineering — consistent cam action, balanced beater weighting, and reliable mechanical response across thousands of performance strokes — supports the specific technical demands of Talley's polyrhythmic kick patterns. His double-kick work is not simple alternating strokes at maximum tempo; it shifts between rhythmic subdivisions in patterns that require mechanical consistency from the pedal to remain precise. Any dead spots or inconsistent beater response introduce rhythmic drift that compounds across his complex kick runs, making pedal reliability a requirement rather than a preference. The Pearl Eliminator's reputation for consistency across extended touring use makes it the appropriate choice for his performance demands."
+        "answer": "Kevin Talley uses a Pearl Eliminator double bass pedal for his extreme kick drum work, having moved toward it during his 2011–2013 run with Six Feet Under. The Eliminator's engineering — consistent cam action, balanced beater weighting, and reliable mechanical response across thousands of performance strokes — supports the specific technical demands of Talley's polyrhythmic kick patterns. His double-kick work is not simple alternating strokes at maximum tempo; it shifts between rhythmic subdivisions in patterns that require mechanical consistency from the pedal to remain precise. Any dead spots or inconsistent beater response introduce rhythmic drift that compounds across his complex kick runs, making pedal reliability a requirement rather than a preference. The Pearl Eliminator's reputation for consistency across extended touring use makes it the appropriate choice for his performance demands."
       }
     ],
     "relatedAlbums": [
@@ -270,7 +270,7 @@ export const articles = {
       },
       {
         "question": "What cymbals does Kevin Talley use with Dying Fetus?",
-        "answer": "Kevin Talley plays Sabian AAX Series cymbals, having switched to the brand during his 2011–2017 run with Six Feet Under. His setup includes 14 inch AAX hi-hats, AAX crashes in 16 and 18 inch sizes, a 20 inch AAX Medium Ride for clear articulation at high speeds, and an 18 inch AAX China for aggressive accents during blast sections. The AAX series is known for its bright, cutting sound, which ensures individual hits remain defined even at extreme tempos."
+        "answer": "Kevin Talley plays Sabian AAX Series cymbals, having switched to the brand during his 2011–2013 run with Six Feet Under. His setup includes 14 inch AAX hi-hats, AAX crashes in 16 and 18 inch sizes, a 20 inch AAX Medium Ride for clear articulation at high speeds, and an 18 inch AAX China for aggressive accents during blast sections. The AAX series is known for its bright, cutting sound, which ensures individual hits remain defined even at extreme tempos."
       },
       {
         "question": "How much does Kevin Talley's Dying Fetus kit cost?",

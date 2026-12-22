@@ -93,7 +93,7 @@ A: Kevin Talley plays Pearl Masters Custom and Reference Series kits. His setup 
 
 **Q: What cymbals does Kevin Talley use with Dying Fetus?**
 
-A: Kevin Talley plays Sabian AAX Series cymbals, having switched to the brand during his 2011–2017 run with Six Feet Under. His setup includes 14 inch AAX hi-hats, AAX crashes in 16 and 18 inch sizes, a 20 inch AAX Medium Ride for clear articulation at high speeds, and an 18 inch AAX China for aggressive accents during blast sections. The AAX series is known for its bright, cutting sound, which ensures individual hits remain defined even at extreme tempos.
+A: Kevin Talley plays Sabian AAX Series cymbals, having switched to the brand during his 2011–2013 run with Six Feet Under. His setup includes 14 inch AAX hi-hats, AAX crashes in 16 and 18 inch sizes, a 20 inch AAX Medium Ride for clear articulation at high speeds, and an 18 inch AAX China for aggressive accents during blast sections. The AAX series is known for its bright, cutting sound, which ensures individual hits remain defined even at extreme tempos.
 
 **Q: How much does Kevin Talley's Dying Fetus kit cost?**
 
@@ -113,4 +113,4 @@ A: A Pearl Masters Custom or Reference Series shell pack in Kevin Talley's doubl
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

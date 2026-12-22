@@ -3530,11 +3530,11 @@ Yeung's drumming combines machine-like consistency with the brutal intensity dem
     drummerId: 60,
     name: 'Kevin Talley',
     bands: [
-      { slug: 'dying-fetus', period: '1996-2001, 2007-2008', role: 'Drummer' },
+      { slug: 'dying-fetus', period: '1996-2001', role: 'Drummer' },
       { slug: 'misery-index', period: '2001-2003', role: 'Drummer' },
       { slug: 'chimaira', period: '2009-2011', role: 'Drummer' },
       { slug: 'suffocation', period: '2005-2007', role: 'Drummer' },
-      { slug: 'six-feet-under', period: '2011-2017', role: 'Drummer' }
+      { slug: 'six-feet-under', period: '2011-2013', role: 'Drummer' }
     ],
     metaTitle: 'Kevin Talley Drum Kit & Gear Setup — Dying Fetus & Chimaira Drummer | MetalForge',
     metaDescription: 'See what drum kit Kevin Talley (Dying Fetus) plays — Pearl Masters Custom/Reference Series kit, Pearl Masters 14x6.5 Steel snare, Sabian AAX cymbals, and a Pearl Eliminator double pedal. Complete gear guide.',
@@ -3590,10 +3590,10 @@ Talley's drumming combines the technical demands of brutal death metal with the 
           { name: 'Six Feet Under - Crypt of the Devil', year: 2015, label: 'Metal Blade', note: 'Cannabis-themed death metal' }
         ],
         tours: [
-          { name: 'Dying Fetus Tours', year: '1996-2001, 2007-2008', note: 'Extensive brutal death metal touring' },
+          { name: 'Dying Fetus Tours', year: '1996-2001', note: 'Extensive brutal death metal touring' },
           { name: 'Suffocation World Tours', year: '2005-2007', note: 'Brutal death metal legends touring' },
           { name: 'Chimaira Tours', year: '2009-2011', note: 'Groove metal circuit' },
-          { name: 'Six Feet Under Tours', year: '2011-2017', note: 'Death metal touring' }
+          { name: 'Six Feet Under Tours', year: '2011-2013', note: 'Death metal touring' }
         ]
       },
       gearHighlights: {
@@ -3637,7 +3637,7 @@ Talley's drumming combines the technical demands of brutal death metal with the 
           { q: 'What sticks does Kevin Talley use?', a: 'Kevin Talley uses Vic Firth American Classic 5B drumsticks.' },
           { q: 'What bass drum pedal does Kevin Talley use?', a: 'Kevin Talley drives his renowned speed and endurance with a Pearl Eliminator double pedal.' },
           { q: 'What drumheads does Kevin Talley use?', a: 'Kevin Talley uses Remo drumheads across his Pearl Masters kit.' },
-          { q: 'What band is Kevin Talley in?', a: 'Kevin Talley has drummed for Dying Fetus (1996-2001, 2007-2008), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2017).' },
+          { q: 'What band is Kevin Talley in?', a: 'Kevin Talley has drummed for Dying Fetus (1996-2001), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2013).' },
           { q: 'Does Kevin Talley use trigger-assisted drums?', a: 'Kevin Talley uses trigger-assisted bass drums for consistency, part of a durable, road-ready performance setup optimized for both speed and groove across his relentless touring schedule spanning Dying Fetus, Suffocation, Chimaira, and Six Feet Under.' }
         ]
       },

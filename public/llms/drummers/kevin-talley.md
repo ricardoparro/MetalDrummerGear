@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/kevin-talley"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-22"
 ---
 
 # Kevin Talley — Drum Kit & Gear Setup
@@ -89,10 +89,10 @@ Kevin Talley's drumming style is characterized by extreme speed, technical preci
 
 **Tours:**
 
-- **Dying Fetus Tours** (1996-2001, 2007-2008) — Extensive brutal death metal touring
+- **Dying Fetus Tours** (1996-2001) — Extensive brutal death metal touring
 - **Suffocation World Tours** (2005-2007) — Brutal death metal legends touring
 - **Chimaira Tours** (2009-2011) — Groove metal circuit
-- **Six Feet Under Tours** (2011-2017) — Death metal touring
+- **Six Feet Under Tours** (2011-2013) — Death metal touring
 
 ## Band History
 
@@ -149,7 +149,7 @@ A: Kevin Talley uses Remo drumheads across his Pearl Masters kit.
 
 **Q: What band is Kevin Talley in?**
 
-A: Kevin Talley has drummed for Dying Fetus (1996-2001, 2007-2008), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2017).
+A: Kevin Talley has drummed for Dying Fetus (1996-2001), Misery Index (2001-2003), Suffocation (2005-2007), Chimaira (2009-2011), and Six Feet Under (2011-2013).
 
 **Q: Does Kevin Talley use trigger-assisted drums?**
 
@@ -230,4 +230,4 @@ Dated brand-endorsement timeline: [Kevin Talley's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

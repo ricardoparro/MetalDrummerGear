@@ -21995,3 +21995,45 @@ Bank 22 open `seo-proposal` at start → 23 counted after filing two (one other 
 2. Re-check `/guitar/willie-adler` live and in the sitemap.
 3. `hannes-grossmann.js` beyond *Epitaph*; *Show No Mercy* and *Epitaph* only with a credit-level source.
 4. Carried: When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner.
+
+## 2026-12-22 ~07:xx UTC run (bank-capped — 6 proposals filed: #12043–#12048)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12038 and #12039 already `ai-fix`) → 27 after filing. Metrics fresh (07:03 UTC). Tuesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief: another guitar issue is open (#12038). No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,126 URLs (was 3,125), 0 `/llms/**.md`, 17 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/willie-adler`: now 200 and in the live sitemap. The 01:xx 404 was the deploy lag. Closed.
+- GSC 7d: 265 clicks / 18,442 impr / 1.44% / pos 7.9 (unchanged from 01:xx). GA4: 1,015 sessions, 404 organic; Singapore 440 sessions at one per user.
+- Content-gap table: empty. Two profile queries in the discovery list sit at or above 50 impressions with CTR under 2%, both at position ~10. Live title and description of both pages were read: each already answers the kit question in the title and the first sentence of the description, canonical correct. No title change proposed.
+- Instrument table still 12-13..19 (profiles 72 clicks vs 82; guitar 2 vs 0). The complete-week table the CEO is waiting for had not landed. Traffic alert unchanged (profiles clicks level 1, impressions level 2, both sent). Nothing filed from it; no cause claimed.
+- L2/L3 not re-read this run.
+
+### This run's question: `albumArticles/hannes-grossmann.js` beyond *Epitaph* (carried item 3)
+Started on the studio/producer fields and found a larger problem in the same file: the site says Grossmann co-founded Obscura, rejoined in 2020 and recorded an Obscura album called "A Dying Wish" (2021). Sources opened and read this run: Blabbermouth ×8 (3 Oct 2007 joining, 25 Feb 2009 sales, 11 Jul 2014 departure, 18 Jul 2014 Alkaloid, 13 May 2020 Diepold, 16 Jun 2021 *A Valediction*, 16 Aug 2006 and 8 Oct 2011 Blotted Science), two Relapse Bandcamp pages, Wikipedia wikitext ×7. Blocked: MetalSucks (403), hannesgrossmann.com (timeout), Wikipedia *V. Santura* (error page).
+
+- What the sources say: Kummerer founded Obscura; Grossmann was announced as its new permanent drummer on 3 Oct 2007 and left in July 2014; David Diepold joined in May 2020 and is the drummer on *A Valediction* (2021). No "A Dying Wish" exists. Charlie Zeleny drummed on Blotted Science's 2007 album; Grossmann arrived for the 2011 EP.
+- Where it sits: 22 files (8 modules, 14 mirrors). The origin is `drummerEvolution.js`; #11355 (closed 11-30) then copied the rejoin into the gear-history mirror, citing only that module as "root ground truth".
+- **#12043** `drummerEvolution.js` + evolution and gear-history mirrors. Era id kept, era retitled to Alkaloid only.
+- **#12044** `extendedBios.js` + profile mirror, `faq.md`, `llms-full.txt`. Includes the "What band is Hannes Grossmann in?" answer.
+- **#12045** kit article (lines 8, 56, 58, 186, 193, 204, 212, 223) and two lines in the *Epitaph* article. Titles left alone. Also: "Fermented Offal Discharge" is an *Onset of Putrefaction* track, not *Epitaph*.
+- **#12046** release dates: *Cosmogenesis* 17 Feb 2009 (site: March 23), *Epitaph* 3 Aug 2004 (site: August 10), both from the Relapse Bandcamp pages. *Cosmogenesis* co-production by Obscura is conditional on the implementer opening a credits page; booklet not opened here. Waits for #12045.
+- **#12047** one-line copies in `drummerComparisons.js`, `endorsementNews.js`, `gearPriceHistory.js`, `genreGearGuides.js` + six mirrors.
+- **#12048** root record: `band` label lists Obscura without "ex-" (35 files carry the string); Obscura period 2008 → 2007. Tells the implementer to check what parses the label and to stop with `NEEDS_HUMAN` if any URL or page count would move.
+- No gear line is in scope in any of the six; each issue says so.
+- Checked, **not filed**: *Epitaph* drum studio (Wikipedia: Studio Iguana, March, with Christoph Brandes; cited to a 2023 YouTube video that was not watched) and producer (infobox: Muhammed Suiçmez; site: "Necrophagist"). *Cosmogenesis* "2008-2009" recording years (infobox says 2008, uncited). "V. Santura — vocalist and guitarist of Triptykon and Dark Fortress": not checked, page did not load.
+- Leads, not checked: Alkaloid's start year — site 2014, root record 2013, Grossmann's own quote in Blabbermouth (18 Jul 2014) says the band "was brought to life in 2012". Triptykon membership from 2018 (Wikipedia, uncited) is absent from the site. The microphone and triggering paragraphs in both album articles are unsourced ("likely AKG D112…").
+- The same "rejoined" pattern may exist for other drummers whose evolution entry has a "Return to …" era. Not searched.
+
+### Open proposals waiting on CEO triage
+- #12043–#12048 — filed this run
+- #12038, #12039 already `ai-fix`; #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. `git grep -n "Return to\|[Rr]ejoined" packages/frontend/data/drummerEvolution.js`: list every return/rejoin era and check each against one opened announcement. One issue per drummer, only where a source contradicts it.
+3. Alkaloid start year (2012 / 2013 / 2014): open a second source before filing; it touches several closed issues that "verified" 2014.
+4. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner.

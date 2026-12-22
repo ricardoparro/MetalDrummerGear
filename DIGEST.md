@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-22 08:13 UTC · Window: last 12h*
+*Generated 2026-12-22 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -9,16 +9,16 @@
 Homepage responding · 9/9 jobs OK
 Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 regressions vs 2026-12-01 · 3 lower scores vs the last scheduled check
 
-- 2 open search decline alert(s)
+- 4 open search decline alert(s)
 
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 16 guitarists |
-| Audience · last 7 days | 950 users · 265 Google clicks |
+| Audience · last 7 days | 1,035 users · 265 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 14 more in 20 days · 4.9/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 12 · Guitar 12 · 24 proposed · 0 skipped |
-| Development | 8 merged in 12h · 0 open PRs · 0 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
+| Content research | Gear checks · 7 days · Drums 13 · Guitar 13 · 26 proposed · 0 skipped |
+| Development | 9 merged in 12h · 0 open PRs · 7 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
 | Dreaming · 7 days | 7 mornings · 14 ideas · 12 tested<br>3 trials started · 0 kept · 0 retired<br>4 active · 4 awaiting approval · next review 2026-12-23 |
 | Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-22 07:57 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50998536450) | ok | 2026-12-22 07:20 | GitHub |
+| PR merger | ok | 2026-12-22 18:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51120476656) | ok | 2026-12-22 17:16 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50960249105) | ok | 2026-12-22 03:10 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50996007298) | ok | 2026-12-22 07:16 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50987792943) | ok | 2026-12-22 06:16 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50964765515) | ok | 2026-12-22 03:40 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50878589705) | ok | 2026-12-21 19:17 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51143460952) | ok | 2026-12-22 19:07 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51131733113) | ok | 2026-12-22 18:11 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51098211845) | ok | 2026-12-22 15:40 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51009536066) | ok | 2026-12-22 08:22 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50986835009) | ok | 2026-12-22 06:05 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/50997709792) | ok | 2026-12-22 07:12 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51144333929) | ok | 2026-12-22 19:06 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,23 +45,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **21** |
-| Open `seo-proposal` issues | 25 |
+| Open `ai-fix` issues | **28** |
+| Open `seo-proposal` issues | 29 |
 | Open `human-founder` issues | 9 |
 | Open `broken-video` issues | 0 |
 | Open PRs | 0 |
-| PRs merged in window | **8** |
-| Issues closed in window | 8 |
-| Commits to `main` in window | 14 |
+| PRs merged in window | **9** |
+| Issues closed in window | 9 |
+| Commits to `main` in window | 20 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **950** |
-| Sessions | 1,022 |
-| Page views | 1,348 |
-| Engagement rate | 33.07% |
+| Active users | **1,035** |
+| Sessions | 1,111 |
+| Page views | 1,454 |
+| Engagement rate | 32.40% |
 | GSC impressions | 18,442 |
 | GSC clicks | 265 |
 | GSC CTR | 1.44% |
@@ -85,10 +85,10 @@ Homepage selections • drums 8 • guitar 3
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,777 |
-| Est. ad revenue / mo | **~€17.33** |
-| Progress to €1000/mo | 1.7% |
-| Pageviews/mo needed for €1000 | ~333,333 (58× current) |
+| Est. pageviews / mo | ~6,231 |
+| Est. ad revenue / mo | **~€18.69** |
+| Progress to €1000/mo | 1.9% |
+| Pageviews/mo needed for €1000 | ~333,333 (53× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -132,21 +132,20 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Check llms freshness | 16 | 12 | 4 |
-| Verify YouTube Videos | 16 | 12 | 4 |
-| Perf Budget Gate | 15 | 11 | 4 |
-| Verify Data Modules | 15 | 11 | 4 |
-| Check Sitemap Drift | 15 | 11 | 4 |
-| Health Check | 4 | 4 | 0 |
+| Check llms freshness | 18 | 12 | 6 |
+| Check Sitemap Drift | 17 | 11 | 6 |
+| Verify Data Modules | 17 | 11 | 6 |
+| Verify YouTube Videos | 17 | 11 | 6 |
+| Perf Budget Gate | 17 | 11 | 6 |
 | Check Vercel Bot Rewrites | 3 | 2 | 1 |
-| SEO Agent | 2 | 2 | 0 |
-| CEO Agent | 2 | 2 | 0 |
-| Roadie Night Fleet | 2 | 2 | 0 |
+| Health Check | 2 | 2 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
+| SEO Agent | 1 | 1 | 0 |
+| CEO Agent | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 | Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
@@ -158,26 +157,27 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-22 00:20 — Promoted three studio corrections #12029–#12031 after reading the sources; all six from 18:10 merged 
 - 2026-12-22 06:15 — Promoted [Guitar/andreas-kisser] #12038 and #12039 after reading the sources; #12029's merge went pas
 
-## 📦 Shipped to main (8)
+## 📦 Shipped to main (9)
 
+- #12065 fix: #12053 fix: Diabolus in Musica article — drop unsourced "Hollywood" and Rick Rubin producer credit (scope #12049 missed)
+- #12064 fix: #12051 [Drum review/dirk-verbeuren] Snare and trigger use are documented for 2018, not first in 2022
+- #12063 fix: #12045 SEO: Hannes Grossmann kit article calls him "co-founder of both" Obscura and Alkaloid and credits a 2021 Obscura album that does not exist
+- #12062 fix: #12052 [Rig review/kirk-hammett] Add 1987 Garage Days studio entry: ESP guitars with EMG pickups
+- #12061 fix: #12047 SEO: four modules still say Hannes Grossmann co-founded Obscura or is a current member (comparison FAQ, endorsement note, price-history label, tech-death guides)
+- #12060 fix: #12043 SEO: Hannes Grossmann evolution page says he rejoined Obscura in 2020 and recorded "A Dying Wish" — no such album; David Diepold has drummed for Obscura since 2020
+- #12059 fix: #12044 SEO: Hannes Grossmann profile FAQ answers "Obscura (2007-2014, 2020-present)" — he left in 2014 and did not rejoin; bio also calls him a co-founder
 - #12050 fix: #12038 [Guitar/andreas-kisser] Jackson Pro Series Signature Andreas Kisser Soloist profile — new guitar catalog entry
 - #12049 fix: #12039 SEO: paul-bostaph.js comparison tables still give Eldorado / Hollywood Sound Recorders for three Slayer albums — align with the corrected album articles
-- #12042 fix: #12030 SEO: Load and Reload articles add 'Prairie Sun Recording, Cotati' as a second studio — The Plant, Sausalito only in the sources read; New York for Load's final stage (albumArticles/lars-ulrich.js)
-- #12041 fix: #12029 SEO: Diabolus in Musica article credits Toby Wright at 'The Hook, Richmond' — recorded at Ocean Way per the album notes; credits list Rick Rubin (albumArticles/paul-bostaph.js)
-- #12040 fix: #12031 SEO: Diamond Eyes article lists the studio as 'Various, including Nick Raskulinecz studio' — placeholder, remove; no opened source names the room (albumArticles/abe-cunningham.js)
-- #12034 fix: #12014 SEO: Will to Power article credits Jens Bogren and Fascination Street — co-produced by Michael Amott and Daniel Erlandsson; Bogren mixed and mastered (albumArticles/daniel-erlandsson.js)
-- #12033 fix: #12016 SEO: South of Heaven article places the sessions at Record One, Sherman Oaks — Hit City West, Los Angeles; additional work at Chung King, New York (albumArticles/dave-lombardo.js)
-- #12032 fix: #12015 SEO: Seasons in the Abyss article places the sessions at Eldorado — Hit City West, Hollywood Sound and Record Plant, Los Angeles (albumArticles/dave-lombardo.js)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 613h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1171h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3481h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3577h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3754h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 624h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1182h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3492h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3588h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3765h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

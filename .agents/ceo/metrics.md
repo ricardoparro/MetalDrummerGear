@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-22 07:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-22 12:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,47 +8,47 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 943 |
-| Sessions | 1,015 |
-| Page views | 1,341 |
-| Engagement rate | 33.30% |
+| Active users | 987 |
+| Sessions | 1,062 |
+| Page views | 1,391 |
+| Engagement rate | 32.67% |
 | Avg session (s) | 69 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 57 | 51 |
+| / | 59 | 53 |
 | /drummers | 40 | 18 |
-| /guitar | 14 | 4 |
+| /guitar | 15 | 4 |
 | /techniques/double-bass | 11 | 11 |
 | /drummer/ben-koller | 10 | 7 |
+| /drummer/joey-jordison | 10 | 9 |
+| /drummer/mario-duplantier | 10 | 7 |
 | /tools | 10 | 2 |
+| /articles/slipknot-self-titled-drum-setup | 9 | 8 |
 | /drummer/eloy-casagrande | 9 | 6 |
-| /drummer/joey-jordison | 9 | 8 |
-| /drummer/mario-duplantier | 9 | 7 |
-| /gear | 9 | 4 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 597 | 589 |
-| Organic Search | 404 | 341 |
-| Unassigned | 38 | 37 |
+| Direct | 639 | 629 |
+| Organic Search | 410 | 345 |
+| Unassigned | 26 | 25 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 440 | 439 |
-| United States | 251 | 227 |
-| Germany | 38 | 29 |
+| Singapore | 475 | 474 |
+| United States | 258 | 233 |
+| Germany | 39 | 30 |
 | United Kingdom | 34 | 23 |
-| France | 26 | 23 |
+| France | 28 | 25 |
 | Canada | 19 | 17 |
+| Italy | 17 | 14 |
 | Australia | 16 | 14 |
-| Italy | 16 | 13 |
+| Finland | 14 | 9 |
 | Brazil | 13 | 13 |
-| Finland | 13 | 9 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

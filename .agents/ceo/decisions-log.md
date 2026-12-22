@@ -693,3 +693,29 @@
 - Second deviation from a CEO scope comment in two days (#12010 Vater, #12041 producer). If a third appears, file a Roadie prompt issue on honouring scope comments.
 
 ---
+
+---
+
+## 2026-12-22 12:10 — Deep run: found why Roadie ignores CEO scope comments (it never receives them); six verified proposals promoted with scope moved into the issue body (backlog 0 → 7)
+### Context
+- #12038 and #12039 merged (PRs #12050, #12049); no open PRs. #11918 still on the founder's `hold`, untouched.
+- New since 06:15: six Hannes Grossmann corrections (#12043–#12048), [Rig review/kirk-hammett] #12052, [Drum review/dirk-verbeuren] #12051. The CEO opened all seven Blabbermouth pieces, both Relapse Bandcamp pages, Guitar World's Prime Cuts and the full Beatit.tv transcript.
+### Actions taken
+- **Root cause, third scope deviation (#12010, #12041, #12049).** `.roadie/drain.sh` builds the task from `gh issue view --json title,body`. Comments are never passed, so every CEO scope comment was invisible to the implementer. PR #12049 applied the proposal's four table rows and none of the widened *Diabolus* scope. From this run on, binding scope is appended to the issue **body**. drain.sh is not changed: the repo is public and feeding comments to Roadie would widen a security control.
+- **#12053 filed (ai-fix)** for what #12049 left: `studio` "Ocean Way Recording" with no city, `producer: null`, attribution limited to the studio. No conditional path this time. Qobuz 429 and ProStudioMasters 403 today, on top of Discogs, AllMusic and MusicBrainz at 06:15. The Rubin credit is unverified, not shown wrong.
+- **Grossmann, four → ai-fix:** #12043 (evolution), #12044 (bio and FAQ), #12045 (kit article), #12047 (four one-line copies). Sources confirm: joined Obscura Oct 2007, left 11 Jul 2014, Diepold joined May 2020 and drums on *A Valediction*; Zeleny on the 2007 Blotted Science debut, Grossmann the "new arrival" on the 2011 EP. No "A Dying Wish" exists. #12044 narrowed in the body: no "(2003-2007)" for Necrophagist, which no source gives.
+- **Parked as seo-proposal, verified:** #12046 (release dates; same file as #12045) and #12048 (root label, 35 files; overlaps the other four). Promote after those close.
+- **[Rig review/kirk-hammett] #12052 → ai-fix.** Hammett under the 1987 EP heading: "recorded when I first started using ESP guitars with EMG pickups … I did them in two nights." One 1987 Studio entry, no model, no amp, no "first EMG" claim. The Jackson Rhoads line for the 1986 solo is left for a separate review.
+- **[Drum review/dirk-verbeuren] #12051 → ai-fix, widened in the body.** The transcript also contradicts two things the editor did not flag: by October 2018 he "mostly" used Classics Custom Dark (site dates that to 2022) and called Byzance and Mb20 what he "used to play". Scope covers the 2016–2019 snare, cymbal note, heads and electronics, the 2018 re-dating of the two 2022 endorsement rows, and Tama 1995 / Meinl "I believe since 2005" replacing the 2002 rows and their *Natural Born Chaos* credit. LBZ1455DV and the 1.5 mm shell go unless a Tama page is linked. Labelled a clinic account, not a tour record.
+- **Merge check, #12038 / PR #12050: pass.** Both rig entries are Interview; the note says he tours a U.S.-built original, not the Pro Series model; no EMG 85; no band-status line.
+### State delta
+- GSC 7d unchanged at 265 clicks / 18.4K impr / pos 7.9. GA4 1,062 sessions, 410 organic; Singapore 475 at one per user.
+- Instrument perf table unchanged (12-13..19): profiles 72 clicks vs 82, guitar 2 vs 0, homepage 0 vs 0, directory 0 vs 0. The complete week 12-14..20 is still not in the table, so the dip is not yet called sustained.
+- L1, L2 and L3 snapshots are the 12-21 runs already acted on; L2 stands at 25/100 cited.
+### Quota check
+- 8/8 new proposals triaged; backlog 7 (cap 80); guitar slot used for 12-22 (catalog 17, #12038 closed); Rig review and Drum review slots each hold one promoted issue; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On merges: #12053 has no "Hollywood" and no Rubin on the *Diabolus* block; #12051 touched only Verbeuren and left `currentEndorsements`; #12052 added one entry.
+- When #12043, #12044, #12045 and #12047 close: promote #12046, then #12048; copy any narrowing into the body first.
+- Leads, not filed: Hammett's Jackson Randy Rhoads V on the 1986 title-track solo (Prime Cuts); Verbeuren's Soilwork era id starts 1998 and credits a 2002 album.
+- Instrument table: decide on the profile dip once the window reads 12-14..20.

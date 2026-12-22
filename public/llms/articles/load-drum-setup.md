@@ -7,7 +7,7 @@
 **Band / Album:** Metallica — *Load* (1996)
 **Genre:** Heavy Metal / Hard Rock
 **Label:** Elektra Records
-**Studio:** The Plant Studios, Sausalito, CA; Prairie Sun Recording, Cotati, CA
+**Studio:** The Plant Studios, Sausalito, CA
 **Producer:** Bob Rock & Metallica
 
 ## Overview
@@ -18,7 +18,7 @@ For Lars Ulrich, the Load sessions represented the third chapter in an ongoing e
 
 The gear shift that accompanied this evolution was equally significant. By 1995, when recording began at The Plant Studios in Sausalito, California, Lars had transitioned from the Tama Artist Maple kit used on the Black Album to the Tama Star Classic Maple — Tama's flagship series, built for greater projection, warmth, and resonance than the Artist line. Simultaneously, Lars's cymbal setup shifted from the Zildjian A series that had defined the Justice and Black Album eras to the newer A Custom series — a brighter, more articulate sound that matched the material's shift toward accessible hard rock and blues.
 
-Bob Rock returned for his third consecutive Metallica album, working with the band across extended sessions at The Plant Studios in Sausalito and Prairie Sun Recording in Cotati, California. Bob Rock's production approach for Load differed meaningfully from the Black Album: reduced gated reverb on the snare, more natural room acoustics, and a philosophy that let the Star Classic Maple's natural voice breathe rather than processing it into the cavernous ambience of 1991.
+Bob Rock returned for his third consecutive Metallica album, working with the band across extended sessions at The Plant Studios in Sausalito, California. Bob Rock's production approach for Load differed meaningfully from the Black Album: reduced gated reverb on the snare, more natural room acoustics, and a philosophy that let the Star Classic Maple's natural voice breathe rather than processing it into the cavernous ambience of 1991.
 
 This article covers the complete drum gear for Metallica's Load sessions: the Star Classic Maple kit that drove the recording, the Zildjian A Custom cymbal configuration that launched a new era in Lars's setup, the Tama hardware choices, and Bob Rock's recording approach at The Plant Studios. For the full arc of Lars's development, the [Lars Ulrich drummer profile](/drummer/lars-ulrich) covers the complete career timeline. For the preceding record, the [Black Album drum setup article](/articles/black-album-drum-setup) details the transition from birch Artstar II to the Artist Maple that bridges into the Load era. Load was followed by Reload (1997), which continued the same Tama Star Classic Maple and A Custom era setup.
 
@@ -39,7 +39,7 @@ The Star Classic's improved bearing edges and shell construction allowed the map
 
 The kit configuration followed Lars's Black Album template closely: a 22" bass drum driven by a double pedal, 10" and 12" rack toms, and 14" and 16" floor toms. This was Lars's standard configuration since 1991, and the continuity allowed him to focus on the gear's sonic qualities rather than relearning an unfamiliar setup. Tom tuning for Load was slightly lower and warmer than the Black Album — suiting the album's more laid-back, blues-influenced character — while retaining the presence the maple construction provided.
 
-Load's recording process was notably extended even by Metallica's standards. Sessions at The Plant Studios and Prairie Sun Recording stretched from early 1995 through early 1996, giving Lars more time with the Star Classic than any previous Metallica studio project. This extended familiarity is audible in the recordings: the drum performances on Load, while less technically complex than earlier albums, are exceptionally settled and confident, exploiting the Star Classic's natural acoustic qualities with the assurance that comes from months of studio time together.
+Load's recording process was notably extended even by Metallica's standards. Sessions that began at The Plant Studios in May 1995 ran into 1996, giving Lars more time with the Star Classic than any previous Metallica studio project. This extended familiarity is audible in the recordings: the drum performances on Load, while less technically complex than earlier albums, are exceptionally settled and confident, exploiting the Star Classic's natural acoustic qualities with the assurance that comes from months of studio time together.
 
 One historical note for researchers: the Tama Star Classic (mid-1990s era) predates the later product renamed Tama Starclassic (one word) — the naming conventions across the eras can cause confusion, but Load-era documentation consistently references the Star Classic Maple as Lars's primary recording kit during 1995–1996. The two lines share a philosophy of maple flagship construction but represent distinct product generations.
 
@@ -88,7 +88,7 @@ For the next chapter in Lars's gear evolution, Load was followed by Reload (1997
 - Producer Bob Rock's third consecutive Metallica album
 - Tama Star Classic Maple replaced the Black Album's Artist Maple
 - Zildjian A Custom cymbals — a significant generational upgrade from the Black Album's A series
-- Recorded at The Plant Studios, Sausalito CA and Prairie Sun Recording, Cotati CA
+- Recorded at The Plant Studios, Sausalito CA
 - Lars's most blues-influenced, groove-driven studio performance on any Metallica record
 - Tama Star Classic Maple — Tama's flagship series, above the Black Album's Artist Maple
 - Enhanced maple construction offered greater warmth, projection, and natural resonance
@@ -119,7 +119,7 @@ A: The Load drum sound differs from the Black Album in three primary ways. First
 
 **Q: Where was Metallica's Load recorded?**
 
-A: Load was recorded primarily at The Plant Studios in Sausalito, California, with additional sessions at Prairie Sun Recording in Cotati, California. The Plant Studios is a legendary Bay Area facility with a large tracking room that provided the natural acoustic environment Bob Rock wanted for Load's drum sound — spacious enough for genuine room ambience without uncontrolled reflections. Prairie Sun Recording, a residential-style studio north of Sausalito, offered a different acoustic character and contributed to the sonic variety across the album's 14 tracks. The recording sessions stretched from early 1995 through early 1996 — an extended process that gave Lars significant time to develop the Tama Star Classic Maple setup before the final tracking passes.
+A: Load was tracked at The Plant Studios in Sausalito, California. The Plant Studios is a legendary Bay Area facility with a large tracking room that provided the natural acoustic environment Bob Rock wanted for Load's drum sound — spacious enough for genuine room ambience without uncontrolled reflections. Tracking began there on May 1, 1995, and in March 1996 the band moved to Right Track Recording and Quad Recording in New York (Paul Brannigan, Metal Hammer) — an extended process that gave Lars significant time to develop the Tama Star Classic Maple setup before the final tracking passes.
 
 **Q: What happened to the Tama Artist Maple after the Black Album?**
 
@@ -143,4 +143,4 @@ A: Lars Ulrich used the Tama Artist Maple for the Black Album (1991) and the ext
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*

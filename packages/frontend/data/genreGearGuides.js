@@ -10679,7 +10679,7 @@ The K's ability to transition from aggressive closed chicks to rich, complex ope
             series: "K Zildjian"
           },
           usedBy: [
-            { name: "Jason Bittner", band: "Shadows Fall / Overkill", note: "Zildjian K Hi-Hats in his A/K Custom setup" }
+            { name: "Jason Bittner", band: "Shadows Fall / ex-Overkill", note: "Zildjian K Hi-Hats in his A/K Custom setup" }
           ],
           verdict: "Best for progressive and atmospheric metal. Dark, complex, and musical in ways the A Custom isn't.",
           rating: 4.5,

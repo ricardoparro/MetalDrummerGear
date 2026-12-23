@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 2020s — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2020s-metal-drummers)
+> **Last updated:** 2026-12-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2020s-metal-drummers)
 
 ---
 
@@ -90,9 +90,9 @@ Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drumm
 
 **Band:** Shadows Fall / Overkill / Category 7
 **Highlight:** A new thrash supergroup, decades into a Berklee-trained career
-**Why ranked here:** Jason Bittner joined newly-formed thrash band Category 7 in 2024 while continuing his Overkill tenure that began in 2017, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak.
+**Why ranked here:** Jason Bittner joined newly-formed thrash band Category 7 in 2024, the year his 2017–2024 Overkill tenure ended, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak.
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #8 for: a new thrash supergroup, decades into a berklee-trained career. Jason Bittner joined newly-formed thrash band Category 7 in 2024 while continuing his Overkill tenure that began in 2017, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak..
+Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #8 for: a new thrash supergroup, decades into a berklee-trained career. Jason Bittner joined newly-formed thrash band Category 7 in 2024, the year his 2017–2024 Overkill tenure ended, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak..
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
@@ -145,4 +145,4 @@ A: The most notable 2020s metal drumming releases so far include Megadeth's "The
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

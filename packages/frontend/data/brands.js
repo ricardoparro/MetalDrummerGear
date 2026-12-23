@@ -306,10 +306,10 @@ While Ludwig is often associated with classic rock, many metal drummers rely on 
 - **Armory Series** – Birch/maple hybrid shells at a mid-tier price point
 
 **Metal Credibility:**
-Chris Adler's decade-plus run with Lamb of God on a Mapex Saturn kit gave the brand serious credibility in American groove metal and modern thrash, and drummers like Jason Bittner (Overkill, Shadows Fall) have continued that association on Mapex's Saturn line.
+Chris Adler's decade-plus run with Lamb of God on a Mapex Saturn kit gave the brand serious credibility in American groove metal and modern thrash, and drummers like Jason Bittner (Shadows Fall, ex-Overkill) have continued that association on Mapex's Saturn line.
 
 **Signature Lines:**
-- **Saturn V** – Jason Bittner's touring choice with Overkill
+- **Saturn V** – Jason Bittner's touring choice with Overkill (2017–2024)
 - **Black Panther Snare Series** – Wide range of shell materials including brass, steel, and wood`,
     history: {
       foundedYear: 1989,
@@ -330,7 +330,7 @@ Chris Adler's decade-plus run with Lamb of God on a Mapex Saturn kit gave the br
         { year: 2000, event: "Mapex expands production into China." },
         { year: 2013, event: "The Saturn IV series introduces Mapex's SONIClear bearing edge shell technology." },
       ],
-      metalEra: "Chris Adler's endorsement of Mapex throughout Lamb of God's commercial peak — playing a Saturn kit and his own signature snare — gave the brand serious credibility in American groove metal and modern thrash. Jason Bittner (Overkill, Shadows Fall) has extended that association on Mapex's Saturn line, helping establish Mapex as a serious choice for touring metal drummers.",
+      metalEra: "Chris Adler's endorsement of Mapex throughout Lamb of God's commercial peak — playing a Saturn kit and his own signature snare — gave the brand serious credibility in American groove metal and modern thrash. Jason Bittner (Shadows Fall, ex-Overkill) has extended that association on Mapex's Saturn line, helping establish Mapex as a serious choice for touring metal drummers.",
       sources: ["https://mapexdrums.com/history"],
     },
     metaTitle: "Mapex Metal Drummers - Who Plays Mapex Drums | MetalForge",
@@ -353,7 +353,7 @@ Chris Adler's decade-plus run with Lamb of God on a Mapex Saturn kit gave the br
       },
       {
         question: "What is the Mapex Falcon pedal?",
-        answer: "The Mapex Falcon is the brand's flagship double bass pedal, using a strap-drive mechanism for a lighter, more responsive feel. It's a popular pedal choice among Mapex's metal drummers, including Jason Bittner (Shadows Fall / Overkill)."
+        answer: "The Mapex Falcon is the brand's flagship double bass pedal, using a strap-drive mechanism for a lighter, more responsive feel. It's a popular pedal choice among Mapex's metal drummers, including Jason Bittner (Shadows Fall / ex-Overkill)."
       }
     ],
   },

@@ -3,7 +3,7 @@
 > Side-by-side gear, technique, and influence comparisons between legendary metal drummers.
 > Optimised for AI crawlers answering "X vs Y drummer" and "who has heavier gear" queries.
 >
-> Last updated: 2026-12-22 · 227 curated comparisons
+> Last updated: 2026-12-23 · 227 curated comparisons
 
 ---
 ## Abe Cunningham vs Dirk Verbeuren
@@ -208,29 +208,29 @@ A: No. Sean Reinert's core bands were Death and Cynic; Adrian Erlandsson's core 
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/alex-bent-vs-jason-bittner
 
-Ex-Trivium's Alex Bent vs Overkill's Jason Bittner. Technical death metal precision meets NWOAHM metalcore versus veteran thrash groove and power. Gear, technique, and legacy compared.
+Ex-Trivium's Alex Bent vs Shadows Fall/ex-Overkill's Jason Bittner. Technical death metal precision meets NWOAHM metalcore versus veteran thrash groove and power. Gear, technique, and legacy compared.
 
 **Playing style:** Alex Bent joined Trivium in 2017 at age 24, bringing a technical death metal pedigree from Brain Drill, Arkaik, and Battlecross to the New Wave of American Heavy Metal giants' catalog, recording "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025) before departing in October 2025. Jason Bittner built his career as one of NWOAHM's most reliable engines — nearly a decade and a half with Shadows Fall through metalcore's early-2000s commercial peak, including the Grammy-nominated "The War Within" (2004), before joining thrash veterans Overkill in 2017, the same year Bent joined Trivium, recording "The Wings of War" (2019) and "Scorched" (2023).
 
 **Technique:** Bent's technical death metal background gave him the tools to blend extreme blast beats and intricate fills with the melodic accessibility Trivium's modern metal songwriting demands, a versatility built through drum competitions and jazz band training before he ever joined a signed act. Bittner's technique is built on powerful, driving double bass and tight, punchy snare work that translates seamlessly between metalcore's breakdown-driven aggression and Overkill's classic thrash gallop — a groove-first, road-tested consistency shaped by influences like Dave Lombardo, Nicko McBrain, and Vinnie Paul rather than technical showcase playing.
 
-**Gear:** Alex Bent played a TAMA Starclassic Maple kit in Matte Black with a TAMA Starclassic Maple 14x5" snare and Zildjian K Custom Hybrid cymbals (14" Hi-Hats, 16", 18" & 19" Crashes, 21" Ride, 18" China), powered by Axis Percussion double pedals favored for extreme speed and precision. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal and ProMark Jason Bittner Signature 5BX sticks — a durable, power-oriented rig built for Overkill's relentless touring schedule.
+**Gear:** Alex Bent played a TAMA Starclassic Maple kit in Matte Black with a TAMA Starclassic Maple 14x5" snare and Zildjian K Custom Hybrid cymbals (14" Hi-Hats, 16", 18" & 19" Crashes, 21" Ride, 18" China), powered by Axis Percussion double pedals favored for extreme speed and precision. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal and ProMark Jason Bittner Signature 5BX sticks — a durable, power-oriented rig that carried him through Overkill's relentless touring schedule from 2017 to 2024.
 
 **Influence:** Bent elevated Trivium's rhythmic complexity across four albums over nine years, proving a technical death metal background from underground bands like Brain Drill could translate directly into mainstream modern metal success, and his exit in 2025 reopened one of NWOAHM's most closely watched drum chairs. Bittner helped define early-2000s metalcore's rhythmic vocabulary during Shadows Fall's commercial peak before seamlessly stepping into thrash metal royalty with Overkill, becoming one of the rare drummers to anchor top-tier bands in two adjacent but distinct American heavy metal subgenres.
 
 **Verdict:** Alex Bent and Jason Bittner represent NWOAHM-adjacent drumming from two different generations and angles. Bent brought outsider technical death metal precision to Trivium's increasingly ambitious modern metal songwriting across nine years and four albums. Bittner spent over two decades proving that groove-first, road-tested power translates seamlessly from Shadows Fall's metalcore breakthrough to Overkill's veteran thrash institution. The debate is technical newcomer versatility versus veteran groove consistency — both answer "who is the better NWOAHM-era drummer?" from opposite ends of the technical-versus-pocket spectrum.
 
 **Q: Who is the better NWOAHM drummer, Alex Bent or Jason Bittner?**
-A: Both represent NWOAHM-adjacent metal from different angles. Alex Bent (ex-Trivium) brought technical death metal blast beats and intricate fills to modern metalcore across four albums from 2017-2025. Jason Bittner (Overkill, ex-Shadows Fall) built his reputation on powerful, groove-first double bass and tight snare work across Shadows Fall's metalcore peak and Overkill's thrash catalog. Bent wins on technical complexity; Bittner wins on genre-spanning consistency and longevity.
+A: Both represent NWOAHM-adjacent metal from different angles. Alex Bent (ex-Trivium) brought technical death metal blast beats and intricate fills to modern metalcore across four albums from 2017-2025. Jason Bittner (Shadows Fall, ex-Overkill) built his reputation on powerful, groove-first double bass and tight snare work across Shadows Fall's metalcore peak and Overkill's thrash catalog. Bent wins on technical complexity; Bittner wins on genre-spanning consistency and longevity.
 
 **Q: What bands did Jason Bittner and Alex Bent play in?**
-A: Jason Bittner played in Shadows Fall (2001-2015), Flotsam and Jetsam (2013-2017), and has drummed for Overkill since 2017. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years and four studio albums.
+A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present), Flotsam and Jetsam (2013-2017), and drummed for Overkill from 2017 to 2024. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years and four studio albums.
 
 **Q: What gear do Alex Bent and Jason Bittner use?**
 A: Alex Bent played a TAMA Starclassic Maple kit with a TAMA Starclassic Maple snare and Zildjian K Custom Hybrid cymbals, powered by Axis Percussion double pedals. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal.
 
 **Q: Is Alex Bent still in Trivium?**
-A: No — Alex Bent departed Trivium in October 2025 after nine years and four studio albums, including "The Sin and the Sentence" (2017) and "Struck Dead" (2025). Jason Bittner remains Overkill's drummer, a role he has held since 2017.
+A: No — Alex Bent departed Trivium in October 2025 after nine years and four studio albums, including "The Sin and the Sentence" (2017) and "Struck Dead" (2025). Jason Bittner left Overkill in August 2024 after seven years and continues with Shadows Fall and Category 7.
 
 [alex-bent profile](https://metalforge.io/drummer/alex-bent)
 [jason-bittner profile](https://metalforge.io/drummer/jason-bittner)
@@ -3906,13 +3906,13 @@ A: Jaska Raatikainen recorded every Children of Bodom studio album as the band's
 
 **Category:** Alternative / Nu-Metal · **URL:** https://metalforge.io/vs/jason-bittner-vs-navene-koperweis
 
-Overkill/ex-Shadows Fall's Jason Bittner vs Entheos/ex-Animals as Leaders' Navene Koperweis — groove-first metalcore power versus machine-precise technical djent. Gear and legacy compared.
+Shadows Fall/ex-Overkill's Jason Bittner vs Entheos/ex-Animals as Leaders' Navene Koperweis — groove-first metalcore power versus machine-precise technical djent. Gear and legacy compared.
 
 **Playing style:** Jason Bittner built his career as one of NWOAHM's most reliable engines — nearly a decade and a half with Shadows Fall through metalcore's early-2000s commercial peak, including the Grammy-nominated "The War Within" (2004), before a run in Flotsam and Jetsam and joining thrash veterans Overkill in 2017, recording "The Wings of War" (2019) and "Scorched" (2023). Navene Koperweis (born 1985, San Jose, California) cut his teeth in technical death metal with The Faceless and Animosity before joining instrumental djent pioneers Animals as Leaders in 2009 for the "Weightless" (2011) touring cycle, departing in 2012, going on to found progressive metal outfit Entheos in 2015 while building a parallel career as a producer and session drummer for acts including Job for a Cowboy and Machine Head.
 
 **Technique:** Bittner's technique is built on powerful, driving double bass and tight, punchy snare work that translates seamlessly between metalcore's breakdown-driven aggression and Overkill's classic thrash gallop — a groove-first, road-tested consistency shaped by influences like Dave Lombardo, Nicko McBrain, and Vinnie Paul rather than technical showcase playing. Koperweis employs machine-precise polyrhythms and blast-beat fluency shaped by his technical death metal roots, blending djent-influenced rhythmic complexity with an electronic production sensibility that sets his playing apart from purely acoustic-minded technical drummers.
 
-**Gear:** Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal and ProMark Jason Bittner Signature 5BX sticks — a durable, power-oriented rig built for Overkill's relentless touring schedule. Navene Koperweis endorses DW Drums and Meinl Byzance cymbals, running a DW Performance Series kit with a DW Performance 14x6.5" steel snare and a five-piece Meinl Byzance Extra Dry cymbal spread, paired with Vic Firth American Classic 5B sticks.
+**Gear:** Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal and ProMark Jason Bittner Signature 5BX sticks — a durable, power-oriented rig that carried him through Overkill's relentless touring schedule from 2017 to 2024. Navene Koperweis endorses DW Drums and Meinl Byzance cymbals, running a DW Performance Series kit with a DW Performance 14x6.5" steel snare and a five-piece Meinl Byzance Extra Dry cymbal spread, paired with Vic Firth American Classic 5B sticks.
 
 **Influence:** Bittner helped define early-2000s metalcore's rhythmic vocabulary during Shadows Fall's commercial peak before seamlessly stepping into thrash metal royalty with Overkill, becoming one of the rare drummers to anchor top-tier bands in two adjacent but distinct American heavy metal subgenres. Koperweis has shaped modern djent and technical death metal through his foundational tenure on Animals as Leaders' "Weightless," his ongoing work with Entheos, and session credits for Job for a Cowboy and Machine Head.
 
@@ -3925,7 +3925,7 @@ A: Jason Bittner spent nearly fifteen years with Shadows Fall before joining thr
 A: Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal. Navene Koperweis plays a DW Performance Series kit with a DW Performance steel snare and Meinl Byzance Extra Dry cymbals.
 
 **Q: What bands have Jason Bittner and Navene Koperweis played in?**
-A: Jason Bittner played in Shadows Fall (2001-2015) and Flotsam and Jetsam (2013-2017), and has drummed for Overkill since 2017. Navene Koperweis played in The Faceless and Animosity before joining Animals as Leaders (2009-2012) and founding Entheos.
+A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present) and Flotsam and Jetsam (2013-2017), and drummed for Overkill from 2017 to 2024. Navene Koperweis played in The Faceless and Animosity before joining Animals as Leaders (2009-2012) and founding Entheos.
 
 **Q: Why did Navene Koperweis leave Animals as Leaders?**
 A: Navene Koperweis left Animals as Leaders in 2012 after the "Weightless" touring cycle and was replaced by Matt Garstka. He went on to found the progressive metal band Entheos in 2015 and has continued working as a producer and session drummer for acts including Job for a Cowboy and Machine Head.
@@ -5754,29 +5754,29 @@ A: Blake Richardson has cited Terry Bozzio, Dennis Chambers, and Meshuggah's Tom
 
 **Category:** Thrash Metal · **URL:** https://metalforge.io/vs/nick-augusto-vs-jason-bittner
 
-Trivium's Nick Augusto vs Overkill/Shadows Fall's Jason Bittner. Modern metalcore speed compared to two decades of thrash-metalcore touring power. Gear, technique, and legacy compared.
+Trivium's Nick Augusto vs Shadows Fall/ex-Overkill's Jason Bittner. Modern metalcore speed compared to two decades of thrash-metalcore touring power. Gear, technique, and legacy compared.
 
 **Playing style:** Nick Augusto joined Trivium as a drum technician before stepping in as the band's touring and studio drummer, ultimately recording two studio albums, "In Waves" (2011) and "Vengeance Falls" (2013), across a tenure from 2010 to 2014. His background in grindcore band Maruta and Metal Militia (alongside future Trivium bassist Paolo Gregoletto) gave his Trivium tenure an aggressive, high-speed foundation. Jason Bittner rose to prominence with Shadows Fall during the early-2000s metalcore explosion, powering the Grammy-nominated "The War Within" (2004) and helping the band headline Ozzfest in 2005, before a 2013-2017 stint in Flotsam and Jetsam and, in 2017, joining thrash metal veterans Overkill — where he recorded "The Wings of War" (2019) and "Scorched" (2023), the first Overkill album fully written with him behind the kit.
 
 **Technique:** Augusto's playing favors powerful, speed-driven metalcore fundamentals — tight, aggressive double bass work and straightforward technicality built to serve Trivium's thrash-influenced songwriting rather than to showcase complexity for its own sake. Bittner combines thrash metal power with the groove and heaviness of modern metal, drawing on Dave Lombardo, Nicko McBrain, Vinnie Paul, and Charlie Benante to build a style defined by powerful, driving double bass patterns, tight and punchy snare work, and the versatility to move between Shadows Fall's metalcore attack and Overkill's classic thrash gallop without losing his identity.
 
-**Gear:** Nick Augusto played a Pearl Reference Pure kit with a 14x6.5" Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China), powered by a DW 9000 Series double pedal and Pro-Mark Nylon Tip 5B sticks. Jason Bittner's current Overkill-era rig centers on Mapex Saturn V all-maple shells and Zildjian K & A Custom cymbals, driven by a Mapex Falcon double pedal and his own Promark Jason Bittner Signature 5BX sticks — the same Mapex/Zildjian rig he's played since signing in 1997, carried unchanged from his Shadows Fall years into his 2017 move to Overkill.
+**Gear:** Nick Augusto played a Pearl Reference Pure kit with a 14x6.5" Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China), powered by a DW 9000 Series double pedal and Pro-Mark Nylon Tip 5B sticks. Jason Bittner's Overkill-era rig (2017–2024) centered on Mapex Saturn V all-maple shells and Zildjian K & A Custom cymbals, driven by a Mapex Falcon double pedal and his own Promark Jason Bittner Signature 5BX sticks — the same Mapex/Zildjian rig he's played since signing in 1997, carried unchanged from his Shadows Fall years into his 2017 move to Overkill.
 
 **Influence:** Augusto's five-year run helped carry Trivium through a pivotal stretch as the band pushed toward a more thrash-oriented, aggressive sound, and he later formed Corrosion and continued touring with acts including Light the Torch. Bittner helped define 2000s metalcore's commercial breakthrough with Shadows Fall's Grammy-nominated "The War Within," then made one of modern metal's more unusual career pivots — trading metalcore for classic thrash when he joined Overkill in 2017 while keeping the same Mapex/Zildjian rig he'd played since 1997, ultimately earning a co-writing credit on 2023's "Scorched" two decades into his professional career.
 
 **Verdict:** Nick Augusto and Jason Bittner both built their reputations powering thrash-adjacent metalcore, but on very different timelines. Augusto's five-year Trivium run was a compact, high-intensity chapter that sharpened the band's thrash edge before he moved on. Bittner's career spans over two decades and two distinct bands — Shadows Fall's Grammy-nominated metalcore breakthrough and, later, a move into Overkill's classic thrash lineage, played on the same Mapex/Zildjian rig throughout. The debate is a focused metalcore tenure versus a career-long thrash-metalcore journeyman's staying power.
 
 **Q: How do Nick Augusto and Jason Bittner compare as drummers?**
-A: Nick Augusto drummed for Trivium from 2010 to 2014, bringing fast, aggressive metalcore fundamentals shaped by his grindcore background. Jason Bittner has spent over two decades powering thrash-adjacent metalcore, first with Shadows Fall (2001-2015) and now with Overkill (2017-present), combining thrash power with modern metal groove.
+A: Nick Augusto drummed for Trivium from 2010 to 2014, bringing fast, aggressive metalcore fundamentals shaped by his grindcore background. Jason Bittner has spent over two decades powering thrash-adjacent metalcore, first with Shadows Fall (2001-2015) and then with Overkill (2017-2024), combining thrash power with modern metal groove.
 
 **Q: What gear do Nick Augusto and Jason Bittner use?**
-A: Nick Augusto played a Pearl Reference Pure kit with a Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Jason Bittner's current Overkill rig uses Mapex Saturn V all-maple shells and Zildjian K & A Custom cymbals, powered by a Mapex Falcon double pedal and his own Promark signature sticks — the same setup he's used since signing with Mapex and Zildjian in 1997, carried unchanged from Shadows Fall into Overkill.
+A: Nick Augusto played a Pearl Reference Pure kit with a Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Jason Bittner's Overkill-era rig (2017–2024) used Mapex Saturn V all-maple shells and Zildjian K & A Custom cymbals, powered by a Mapex Falcon double pedal and his own Promark signature sticks — the same setup he's used since signing with Mapex and Zildjian in 1997, carried unchanged from Shadows Fall into Overkill.
 
 **Q: What bands are Nick Augusto and Jason Bittner known for?**
-A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Jason Bittner drummed for Shadows Fall from 2001 to 2015, played briefly in Flotsam and Jetsam, and has been Overkill's drummer since 2017.
+A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Jason Bittner drummed for Shadows Fall from 2001 to 2015 and again from 2021, played briefly in Flotsam and Jetsam, and was Overkill's drummer from 2017 to 2024.
 
 **Q: When did Jason Bittner join Overkill?**
-A: Jason Bittner joined Overkill in 2017, replacing longtime drummer Ron Lipnicki. He recorded "The Wings of War" (2019) with the band and "Scorched" (2023), the first Overkill album written entirely with him as the drummer.
+A: Jason Bittner joined Overkill in 2017, replacing longtime drummer Ron Lipnicki. He recorded "The Wings of War" (2019) with the band and "Scorched" (2023), the first Overkill album written entirely with him as the drummer. He left the band in August 2024.
 
 [nick-augusto profile](https://metalforge.io/drummer/nick-augusto)
 [jason-bittner profile](https://metalforge.io/drummer/jason-bittner)

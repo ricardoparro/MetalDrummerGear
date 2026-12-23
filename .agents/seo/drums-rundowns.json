@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-23/daily",
+  "window": "2026-12-23/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -536,6 +536,41 @@
     },
     {
       "id": "qhE-EquxYx0",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "Z3wZda1WJCo",
+      "slug": "jay-weinberg",
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "s4aE-Ifp-5Y",
+      "slug": "jay-weinberg",
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "sxTITQu9WQA",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "JsYV83MCFW8",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "gEZLROQ2Wv4",
       "slug": null,
       "added": "2026-12-23",
       "checked": "2026-12-23",

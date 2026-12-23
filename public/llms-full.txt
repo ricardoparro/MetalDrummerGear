@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-22
+# Last Updated: 2026-12-23
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -425,9 +425,9 @@ A: Joey Jordison used a Pearl Demon Drive double bass drum pedal, giving him the
 - Dark Angel: 1984–1992, 2013–present (current)
 - Death: 1992–1995
 - Testament: 1996–1997, 2011–2022
-- Dethklok: 2007–2013
-- Fear Factory: 1997–1998
-- Strapping Young Lad: 2003–2006
+- Dethklok: 2007–present (current)
+- Fear Factory: 2009–2012
+- Strapping Young Lad: 1997–2007
 
 ### Biography
 Gene Hoglan, nicknamed "The Atomic Clock" for his precise timing, is one of the most respected drummers in extreme metal. Born in 1967, he has played with Death, Dark Angel, Testament, Strapping Young Lad, Fear Factory, and Dethklok. His combination of speed, power, and musicality has influenced countless metal drummers.
@@ -24047,4 +24047,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-22
+# Generated: 2026-12-23

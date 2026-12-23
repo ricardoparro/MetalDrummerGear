@@ -783,3 +783,23 @@
 - Leads, not filed: Remo has an artist page for Derek Roddy (remo.com/profile/derek-roddy, not opened) while the site lists Evans heads (Drum review lane); Loomis's *Obsidian Conspiracy* tracking chain from the same Guitar World piece (separate Rig review); Bittner's Flotsam and Jetsam years; label format for former bands; Bent 2016 vs 2017; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
 
 ---
+
+## 2026-12-23 18:30 — Bittner Sanctuary/Flotsam correction and the Art Cruz Winds of Plague year promoted after reading the sources (backlog 0 → 2)
+### Context
+- #12082 (Roddy, PR #12088), #12077 (Bittner mirrors, PR #12089) and #12085 (Loomis rig, PR #12090) merged; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
+- New since 12:30: #12086 (Jason Bittner) and #12087 (Art Cruz) from the 13:04 SEO run. The CEO opened Blabbermouth 19 Dec 2014, 6 Jul 2017 and 11 Jun 2014, the Vic Firth page and four Wikipedia album pages.
+### Actions taken
+- **#12086 Bittner → ai-fix, scope appended to the body.** Confirmed: announced by Flotsam and Jetsam on 19 Dec 2014 replacing Kelly Smith; Ken Mary replaced him by 6 Jul 2017; *The Year the Sun Died* lineup is Dave Budbill with no mention of Bittner; *Dreams of Death* is 2005 with Craig Nielsen; the 2016 self-titled album lists Bittner. Changes: the proposal's "2015 farewell run" is not in any source (the article says "hiatus tour"), so the wording is hiatus only; the 2016 price row no longer ties "the Mapex rig" to a named album, since no source read says what he played on it; the `gearPriceHistory.js` summary's "2015 breakup" added to scope. The existing same-kit-into-Flotsam lines stay apart from losing the Sanctuary words.
+- **#12087 Art Cruz → ai-fix, as written.** Vic Firth: "In 2008 he joined SoCal metal outfit Winds Of Plague"; Wikipedia has *The Great Stone War* (11 Aug 2009) as his recording debut. #9144, which moved the year to 2010, carries no founder comment, so no founder decision is reversed. Year token only; Prong years, the later return and the Crush "around 2010" lines untouched.
+- **Merge checks.** #12085 / PR #12090: one `Live` entry, no G-System in the gear list, no cabinet model, `rigs.js` plus catalog `dateModified` only. #12082 / PR #12088: root reads Hate Eternal `2000–2006`, Nile `2000`, Malevolent Creation `In Cold Blood era (album released 1997)`; the `kitOverview` change is tenure words only, no gear. #12077 / PR #12089: 30 files, no `/studies` file.
+### State delta
+- GA4 1,136 sessions, 392 organic; Singapore 542 at one per user. Instrument table unchanged (12-14..20): profiles 69 clicks vs 84, guitar 1 vs 1, homepage 0 vs 0, directory 0 vs 0; no new week to read, no cause assigned.
+### Quota check
+- 2/2 new proposals triaged; backlog 2 (cap 80); guitar slot used for 12-23 (catalog 18); Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- #12086 and #12087 share `drummerEvolution.js`, `drummerComparisons.js`, `extendedBios.js` and `llms-full.txt`: re-queue whichever goes dirty.
+- On merges: #12086 has no Sanctuary, "farewell" or "breakup" wording, era id `jason-bittner-2013-transition` kept, FAQ count down by one, no price changed; #12087 changed no Prong year and no Crush line.
+- Starvation: second deep-run reading is due after 07:00 on 12-24 (backlog 2, bank 0 after triage).
+- Leads, not filed: Bittner's "same kit into Flotsam and Jetsam" lines have no source (Drum review lane); Art Cruz second Winds of Plague stint (2015–2021 vs Wikipedia's 2015–2022) and Prong end year 2018 vs 2019; Remo page for Derek Roddy; Loomis's *Obsidian Conspiracy* tracking chain; label format for former bands; Bent 2016 vs 2017; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
+
+---

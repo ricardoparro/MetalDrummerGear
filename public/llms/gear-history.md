@@ -251,11 +251,11 @@ Arin Ilejay's 2013 setup behind Avenged Sevenfold's Hail to the King — the ban
 
 ## Art Cruz — Lamb of God
 
-**Active:** 2010–present | **Iconic era:** Lamb of God (2020)
+**Active:** 2008–present | **Iconic era:** Lamb of God (2020)
 
 Art Cruz's 2020 setup behind Lamb of God's self-titled album — his first studio recording as the band's full-time drummer, succeeding Chris Adler — marks the moment his gear settled into the Ludwig Black Beauty, Zildjian A Custom, and Trick Pro 1-V Bigfoot rig that has defined his tenure ever since.
 
-### Winds of Plague (2010–2012) / Prong (2012–2019) Era
+### Winds of Plague (2008–2012) / Prong (2012–2019) Era
 
 - **Kit:** Entry-level maple/birch kits — various developing-years setups, 22" kick
 - **Snare:** Steel shell 14"x6.5"

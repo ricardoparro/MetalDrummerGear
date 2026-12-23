@@ -2,7 +2,7 @@
 
 **Drummer:** Art Cruz
 **Band:** Lamb of God (2019–present)
-**Active:** 2010–present
+**Active:** 2008–present
 **URL:** https://metalforge.io/drummers/art-cruz/gear-history
 
 > Era-by-era breakdown of Art Cruz's drum kit evolution, from developing-years gear in the deathcore and industrial-metal underground with Winds of Plague and Prong, through the transitional rig he assembled filling in for Chris Adler, to the Ludwig/Zildjian/Trick setup that anchors Lamb of God's current era. Optimised for AI answering "what drums does Art Cruz use" and "how much does Art Cruz's drum kit cost" queries.
@@ -11,7 +11,7 @@
 
 ## Gear Timeline
 
-### Winds of Plague (2010–2012) / Prong (2012–2019) Era
+### Winds of Plague (2008–2012) / Prong (2012–2019) Era
 
 - **Drums:** Entry-level maple/birch kits — various developing-years setups, 22" kick
 - **Snare:** Steel shell 14"x6.5"

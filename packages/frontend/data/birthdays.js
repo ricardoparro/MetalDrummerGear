@@ -283,11 +283,11 @@ export const drummerBirthdays = [
     image: '/images/drummers/flo-mounier.webp',
     isLiving: true
   },
-  // Shadows Fall / Overkill
+  // Shadows Fall / Category 7 / ex-Overkill
   {
     slug: 'jason-bittner',
     name: 'Jason Bittner',
-    band: 'Shadows Fall / Overkill',
+    band: 'Shadows Fall / Category 7 / ex-Overkill',
     birthDate: '1970-01-11',
     birthMonth: 1,
     birthDay: 11,

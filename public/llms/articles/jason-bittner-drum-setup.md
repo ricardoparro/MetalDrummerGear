@@ -9,11 +9,11 @@
 
 ## Overview
 
-Jason Bittner is the drummer of Shadows Fall and, since 2017, the full-time sticksman for New Jersey thrash legends Overkill — a dual role that makes him one of the most versatile and prolific drummers in American heavy metal. Over two decades behind the kit with Shadows Fall, Bittner helped define the New Wave of American Heavy Metal: a genre that fused the groove and melody of metalcore with the technical velocity and aggression of classic thrash, resulting in the dense, precise drumming approach documented across Shadows Fall's definitive albums The Art of Balance (2002) and The War Within (2004).
+Jason Bittner is the drummer of Shadows Fall and, from 2017 to 2024, was the full-time sticksman for New Jersey thrash legends Overkill — a dual résumé that makes him one of the most versatile and prolific drummers in American heavy metal. Over two decades behind the kit with Shadows Fall, Bittner helped define the New Wave of American Heavy Metal: a genre that fused the groove and melody of metalcore with the technical velocity and aggression of classic thrash, resulting in the dense, precise drumming approach documented across Shadows Fall's definitive albums The Art of Balance (2002) and The War Within (2004).
 
 Where NWOAHM contemporaries like Killswitch Engage and Unearth prioritized groove and breakdown, Shadows Fall pushed the technical edge — and Bittner was the engine of that technical ambition. His double-bass work, polyrhythmic coordination, and facility for weaving thrash-tempo kick patterns beneath metalcore arrangements gave Shadows Fall their characteristic intensity. His playing drew equal influence from thrash pioneers like Charlie Benante and Dave Lombardo and from the accelerated metalcore vocabulary developing simultaneously in New England's metal underground.
 
-The Overkill appointment in 2017 confirmed what the metal community already knew: Bittner could play straight thrash at the highest level, replacing Ron Lipnicki behind the kit. His first album with Overkill, The Wings of War (2019), landed squarely in the band's top-tier catalog, demonstrating a facility for Bay Area-influenced thrash phrasing that complemented his NWOAHM background rather than contradicting it. Today Bittner holds both chairs simultaneously — Overkill's road and studio drummer while Shadows Fall remains active for reunion and touring activity.
+The Overkill appointment in 2017 confirmed what the metal community already knew: Bittner could play straight thrash at the highest level, replacing Ron Lipnicki behind the kit. His first album with Overkill, The Wings of War (2019), landed squarely in the band's top-tier catalog, demonstrating a facility for Bay Area-influenced thrash phrasing that complemented his NWOAHM background rather than contradicting it. Bittner left Overkill in August 2024, after seven years as the band's road and studio drummer, and continues with Shadows Fall and Category 7.
 
 His setup reflects the dual demand: a Mapex Saturn V (or Black Panther series) kit built for power and durability across high-tempo double-bass passages, Zildjian K and A Custom Series cymbals providing the tone and cut his dense rhythmic patterns require, and a Mapex Falcon double pedal tuned for the speed and consistency that both NWOAHM groove and thrash velocity demand.
 
@@ -56,14 +56,14 @@ The china cymbal's role in Bittner's setup is characteristically NWOAHM: it mark
 
 ## The NWOAHM/Thrash Dual Standard-Bearer
 
-Jason Bittner occupies a position in American metal drumming that no other drummer holds: active, full-time membership in both the defining band of the New Wave of American Heavy Metal and one of the founding institutions of American thrash. The Shadows Fall / Overkill dual role is not a compromise between two stylistic extremes — it is proof that the technical foundation underlying both genres is more similar than they superficially appear. NWOAHM and thrash both demand precision, velocity, and the ability to drive dense guitar arrangements from the rhythm section's bottom end. Bittner delivers both demands simultaneously.
+Jason Bittner occupies a position in American metal drumming that no other drummer holds: full-time tenures in both the defining band of the New Wave of American Heavy Metal and one of the founding institutions of American thrash. The Shadows Fall / Overkill pairing (he drummed for Overkill from 2017 to 2024) is not a compromise between two stylistic extremes — it is proof that the technical foundation underlying both genres is more similar than they superficially appear. NWOAHM and thrash both demand precision, velocity, and the ability to drive dense guitar arrangements from the rhythm section's bottom end. Bittner delivers both demands simultaneously.
 
 His gear reflects this dual requirement at every component:
 
 - **Mapex Saturn V (or Black Panther series)**: All-maple shells providing power and durability for thrash precision and tonal balance for NWOAHM dynamic range
 - **Zildjian K and A Custom cymbals**: Tone and cut through both Shadows Fall's layered NWOAHM arrangements and Overkill's thrash guitar density
 - **Mapex Falcon Double Pedal**: Road-worthy, adjustable action for the sustained double-kick passages both bands demand at high velocity
-- **ProMark Jason Bittner Signature 5BX sticks**: Weight and durability across two active bands' demanding touring schedules
+- **ProMark Jason Bittner Signature 5BX sticks**: Weight and durability across two bands' demanding touring schedules
 
 For drummers studying either NWOAHM or thrash, Bittner's career demonstrates a principle worth internalizing: the technical requirements of both genres are deeper than their surface stylistic differences. The double-bass precision needed to play Overkill's thrash is the same precision that makes Shadows Fall's polyrhythmic NWOAHM arrangements work. The dynamic control that makes The Art of Balance's quieter passages succeed is the same control that keeps Overkill's longer thrash arrangements from becoming monotonous. One drummer, two demanding full-time chairs — the same fundamental mastery serving both.
 
@@ -78,7 +78,7 @@ For deeper exploration:
 ## Key Facts
 
 - Shadows Fall drummer since 2001 — co-architect of the NWOAHM sound across five studio albums
-- Overkill drummer since 2017 — thrash metal's most demanding full-time drum chair
+- Overkill drummer from 2017 to 2024 — thrash metal's most demanding full-time drum chair
 - Mapex Saturn V (or Black Panther series) — long-time Mapex endorsement built for power and durability in dense metal contexts
 - Zildjian K and A Custom cymbals — tone and cut for projection through NWOAHM and thrash guitar density
 - Mapex Falcon double pedal — road-worthy engineering for the sustained double-kick patterns across both bands
@@ -106,7 +106,7 @@ A: Jason Bittner uses the Mapex Falcon double bass pedal. The Falcon's adjustabl
 
 **Q: What bands has Jason Bittner played with?**
 
-A: Jason Bittner is best known as the drummer for Shadows Fall, the New Wave of American Heavy Metal band he joined in 2001, and Overkill, the New Jersey thrash metal institution he has been the full-time drummer for since 2017, replacing Ron Lipnicki. With Shadows Fall, he recorded five studio albums including The Art of Balance (2002) and The War Within (2004) — the two records most commonly cited as NWOAHM's technical benchmark. With Overkill, he has recorded two studio albums, The Wings of War (2019) and Scorched (2023), establishing himself as a leading figure in modern thrash metal as well as the NWOAHM context he originally rose from. He runs both engagements simultaneously — Overkill's primary touring and studio drummer while maintaining activity with Shadows Fall for reunion and select touring work. Full career context: [Jason Bittner at MetalForge](/drummer/jason-bittner).
+A: Jason Bittner is best known as the drummer for Shadows Fall, the New Wave of American Heavy Metal band he joined in 2001, and Overkill, the New Jersey thrash metal institution he was the full-time drummer for from 2017 to 2024, having replaced Ron Lipnicki. With Shadows Fall, he recorded five studio albums including The Art of Balance (2002) and The War Within (2004) — the two records most commonly cited as NWOAHM's technical benchmark. With Overkill, he recorded two studio albums, The Wings of War (2019) and Scorched (2023), establishing himself as a leading figure in modern thrash metal as well as the NWOAHM context he originally rose from. He left Overkill in August 2024 and continues with Shadows Fall and Category 7. Full career context: [Jason Bittner at MetalForge](/drummer/jason-bittner).
 
 ## Related Articles
 
@@ -123,4 +123,4 @@ A: Jason Bittner is best known as the drummer for Shadows Fall, the New Wave of 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

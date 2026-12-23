@@ -2842,7 +2842,7 @@ export const ENDORSEMENT_TIMELINE = {
   'jason-bittner': {
     slug: 'jason-bittner',
     name: 'Jason Bittner',
-    band: 'ex-Shadows Fall / Overkill',
+    band: 'Shadows Fall / Category 7 / ex-Overkill',
     currentEndorsements: {
       drums: { brand: 'Mapex', model: 'Saturn V', since: '1997' },
       cymbals: { brand: 'Zildjian', model: 'K and A Custom Series', since: '1997' },

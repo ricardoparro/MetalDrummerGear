@@ -15423,10 +15423,10 @@ export const DRUMMER_EVOLUTION = {
   'jason-bittner': {
     slug: 'jason-bittner',
     name: 'Jason Bittner',
-    band: 'Overkill / ex-Shadows Fall',
+    band: 'Shadows Fall / Category 7 / ex-Overkill',
     totalYearsActive: '2001-Present',
     profileImage: '/images/drummers/jason-bittner.webp',
-    summary: 'A Connecticut-born, Berklee-trained drummer whose career spans four major metal bands across three decades — from Shadows Fall\'s NWOAHM breakthrough, through a Flotsam and Jetsam interlude and session work (including Sanctuary\'s 2014 comeback), to becoming Overkill\'s full-time thrash engine. Jason Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, the same setup that powered Shadows Fall\'s Grammy-nominated The War Within and has carried through his ongoing Overkill tenure.',
+    summary: 'A Connecticut-born, Berklee-trained drummer whose career spans four major metal bands across three decades — from Shadows Fall\'s NWOAHM breakthrough, through a Flotsam and Jetsam interlude and session work (including Sanctuary\'s 2014 comeback), to seven years as Overkill\'s full-time thrash engine (2017–2024). Jason Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, the same setup that powered Shadows Fall\'s Grammy-nominated The War Within and carried through his 2017–2024 Overkill tenure.',
 
     eras: [
       {
@@ -15646,12 +15646,15 @@ export const DRUMMER_EVOLUTION = {
       {
         id: 'jason-bittner-2017-overkill',
         era: 'Overkill Era',
-        years: '2017–Present',
+        years: '2017–2024',
         startYear: 2017,
-        endYear: 2026,
-        description: 'Bittner joined thrash institution Overkill in 2017, replacing Ron Lipnicki, and carried his long-standing Mapex and Zildjian rig — endorsed since 1997 — straight into the new chair. The Wings of War (2019) and Scorched (2023), the first Overkill album fully written with Bittner behind the kit, cemented him as one of thrash\'s most reliable modern engines.',
+        endYear: 2024,
+        description: 'Bittner joined thrash institution Overkill in 2017, replacing Ron Lipnicki, and carried his long-standing Mapex and Zildjian rig — endorsed since 1997 — straight into the new chair. The Wings of War (2019) and Scorched (2023), the first Overkill album fully written with Bittner behind the kit, cemented him as one of thrash\'s most reliable modern engines. He played his last Overkill show on August 1, 2024, at Vagos Metal Fest in Portugal.',
         albums: ['The Wings of War (2019)', 'Scorched (2023)'],
-        tours: ['Overkill World Tours 2017–Present'],
+        tours: ['Overkill World Tours 2017–2024'],
+        evidence: [
+          { label: 'Blabbermouth · Jason Bittner announces his exit from Overkill; last show August 1, 2024 at Vagos Metal Fest (news, August 2024)', url: 'https://blabbermouth.net/news/drummer-jason-bittner-exits-overkill' },
+        ],
         image: null,
 
         gear: {
@@ -15718,7 +15721,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What bands has Jason Bittner played in?',
-        a: 'Jason Bittner is best known for Shadows Fall (2001–2015), the NWOAHM pioneers he helped define with The Art of Balance (2002) and the Grammy-nominated The War Within (2004). During Shadows Fall\'s hiatus he joined Flotsam and Jetsam (2013–2017) and recorded session work for Sanctuary\'s 2014 comeback album The Year the Sun Died, before becoming Overkill\'s full-time drummer in 2017, replacing Ron Lipnicki.',
+        a: 'Jason Bittner is best known for Shadows Fall (2001–2015), the NWOAHM pioneers he helped define with The Art of Balance (2002) and the Grammy-nominated The War Within (2004). During Shadows Fall\'s hiatus he joined Flotsam and Jetsam (2013–2017) and recorded session work for Sanctuary\'s 2014 comeback album The Year the Sun Died, before becoming Overkill\'s full-time drummer in 2017, replacing Ron Lipnicki. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.',
       },
       {
         q: 'Who replaced Ron Lipnicki in Overkill?',
@@ -15726,7 +15729,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What gear does Jason Bittner use now?',
-        a: 'With Overkill, Jason Bittner plays a Mapex Saturn V all-maple kit centered on his Mapex Black Panther 14"x6.5" Brass snare, a Zildjian K & A Custom cymbal setup, a Mapex Falcon double pedal, and his own Promark Jason Bittner Signature 5BX sticks — the same Mapex/Zildjian rig he has endorsed since 1997, carried unchanged from his Shadows Fall years.',
+        a: 'The most recent rig documented here is from his Overkill years (2017–2024): Jason Bittner played a Mapex Saturn V all-maple kit centered on his Mapex Black Panther 14"x6.5" Brass snare, a Zildjian K & A Custom cymbal setup, a Mapex Falcon double pedal, and his own Promark Jason Bittner Signature 5BX sticks — the same Mapex/Zildjian rig he has endorsed since 1997, carried unchanged from his Shadows Fall years.',
       },
       {
         q: 'How did Jason Bittner\'s playing evolve across his career?',

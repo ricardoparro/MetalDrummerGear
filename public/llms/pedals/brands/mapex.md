@@ -1,6 +1,6 @@
 # Mapex Bass Drum Pedals for Metal
 
-> Mapex is a Taiwanese drum manufacturer launched in 1989 by KHS as a dedicated drum brand, and its Falcon double pedal — a strap-drive design built for a lighter, more responsive feel — is verified on the roster through Jason Bittner (Overkill; ex-Shadows Fall).
+> Mapex is a Taiwanese drum manufacturer launched in 1989 by KHS as a dedicated drum brand, and its Falcon double pedal — a strap-drive design built for a lighter, more responsive feel — is verified on the roster through Jason Bittner (Shadows Fall; ex-Overkill).
 
 ---
 
@@ -11,7 +11,7 @@
 
 ## Metal-Relevant Models
 
-- **Falcon:** Mapex's flagship strap-drive double pedal, verified on the roster through Jason Bittner (Overkill; ex-Shadows Fall).
+- **Falcon:** Mapex's flagship strap-drive double pedal, verified on the roster through Jason Bittner (Shadows Fall; ex-Overkill).
 
 ## Confirmed Metal Drummers (1)
 

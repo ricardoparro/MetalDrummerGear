@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-19 · Source: https://metalforge.io
+> Last updated: 2026-12-23 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -69,7 +69,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Adrian Erlandsson — At the Gates / Paradise Lost](https://metalforge.io/guides/how-to-sound-like-adrian-erlandsson) · Melodic Death Metal
 - [Navene Koperweis — Entheos](https://metalforge.io/guides/how-to-sound-like-navene-koperweis) · Progressive Metal / Djent / Technical Death Metal
 - [Daray — Dimmu Borgir](https://metalforge.io/guides/how-to-sound-like-daray) · Symphonic Black Metal
-- [Jason Bittner — ex-Shadows Fall / Overkill](https://metalforge.io/guides/how-to-sound-like-jason-bittner) · NWOAHM / Thrash Metal
+- [Jason Bittner — Shadows Fall / Category 7 / ex-Overkill](https://metalforge.io/guides/how-to-sound-like-jason-bittner) · NWOAHM / Thrash Metal
 - [Abe Cunningham — Deftones](https://metalforge.io/guides/how-to-sound-like-abe-cunningham) · Alternative Metal
 - [Ray Luzier — Korn](https://metalforge.io/guides/how-to-sound-like-ray-luzier) · Nu-Metal / Alternative Metal
 - [Arin Ilejay — Avenged Sevenfold](https://metalforge.io/guides/how-to-sound-like-arin-ilejay) · Heavy Metal
@@ -3150,23 +3150,23 @@ A: Daray's blast beats and double-kick endurance are advanced techniques, but hi
 
 ---
 
-## How to Sound Like Jason Bittner (ex-Shadows Fall / Overkill)
+## How to Sound Like Jason Bittner (Shadows Fall / Category 7 / ex-Overkill)
 
 **Genre:** NWOAHM / Thrash Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-jason-bittner](https://metalforge.io/guides/how-to-sound-like-jason-bittner)
 
-Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Overkill drummer's polyrhythmic double-bass grooves, built across his 1999-2015 run with Shadows Fall, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.
+Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Shadows Fall drummer's polyrhythmic double-bass grooves, built across his 2001-2015 run with the band and his 2017-2024 Overkill years, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.
 
 ### Style Overview
 
-Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he plays syncopated double-bass patterns that leave room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill, he switches to sustained, high-velocity even-stroke double bass that drives thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.
+Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he plays syncopated double-bass patterns that leave room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill (2017–2024), he switched to sustained, high-velocity even-stroke double bass that drove thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.
 
 **Grip:** Matched Grip — Bittner uses a matched grip with a firm wrist stroke, favoring durability and consistent attack over pure finesse — both bands require sustained power at high tempos across full sets, night after night.
 
 ### Signature Patterns
 
 - **NWOAHM Syncopated Double-Bass** (160-190 BPM, Advanced): Bittner locks syncopated kick patterns to accented guitar hits, leaving space for melodic lead lines above the rhythm section — the defining Shadows Fall approach heard on The War Within.
-- **Thrash Even-Stroke Double Bass** (180-210 BPM, Advanced): For Overkill, Bittner plays sustained, even 16th-note double bass at high velocity, providing continuous rhythmic momentum under thrash riff cycles rather than punctuating accents.
+- **Thrash Even-Stroke Double Bass** (180-210 BPM, Advanced): With Overkill (2017–2024), Bittner played sustained, even 16th-note double bass at high velocity, providing continuous rhythmic momentum under thrash riff cycles rather than punctuating accents.
 - **Dynamic Cymbal Shaping** (Variable, Intermediate): Bittner pulls back cymbal density and snare volume during melodic passages, then drives at full velocity through breakdowns and choruses — dynamic shaping rather than constant maximum intensity.
 
 ### Key Songs to Study
@@ -3188,10 +3188,10 @@ Bittner's technique is built on dynamic control across two distinct vocabularies
 A: Jason Bittner plays a Mapex Saturn V kit with all-maple shells, a double 22" x 18" bass drum configuration, and a 14" x 6.5" Mapex Black Panther Brass snare. His cymbals are Zildjian K and A Custom series, and he uses a Mapex Falcon Double Pedal.
 
 **Q: How does Jason Bittner combine NWOAHM groove with thrash drumming?**
-A: Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill, he plays sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking.
+A: Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill (2017–2024), he played sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking.
 
 **Q: What bands has Jason Bittner played in?**
-A: Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017, where he remains the band's drummer today.
+A: Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.
 
 **Q: Is Jason Bittner's style good for beginners?**
 A: Bittner's sustained double-bass endurance work and dynamic-shaping drills are approachable for intermediate players, while his syncopated NWOAHM riff-lock patterns and thrash-velocity double bass are advanced techniques worth building toward gradually.

@@ -1,6 +1,6 @@
 # Mapex Snares: Metal-Relevant Models & Which Drummers Use Them
 
-> Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (ex-Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill; ex-Shadows Fall).
+> Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (ex-Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Shadows Fall; ex-Overkill).
 
 ---
 
@@ -12,7 +12,7 @@
 ## Notable Models for Metal Drummers
 
 - **Chris Adler Signature:** A walnut/maple hybrid-shell snare co-designed with Chris Adler (ex-Lamb of God).
-- **Black Panther:** Mapex's brass-shell metal snare line, verified on the roster through Jason Bittner (Overkill; ex-Shadows Fall).
+- **Black Panther:** Mapex's brass-shell metal snare line, verified on the roster through Jason Bittner (Shadows Fall; ex-Overkill).
 
 ## Confirmed Metal Drummers (4)
 
@@ -30,7 +30,7 @@ Source: [Mapex — History](https://www.mapexdrums.com/history).
 ## FAQ
 
 **Q: What snares does Mapex make for metal drummers?**
-A: Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (ex-Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Overkill; ex-Shadows Fall).
+A: Mapex's snare presence on the verified metal roster covers both ends of its catalog: Chris Adler's walnut/maple signature model (ex-Lamb of God) and the brass-shell Black Panther series played by Jason Bittner (Shadows Fall; ex-Overkill).
 
 **Q: Which metal drummers play Mapex snares?**
 A: On our verified roster: Aquiles Priester, Chris Adler, Jason Bittner, Matt Greiner. See the table above for each drummer's exact snare.

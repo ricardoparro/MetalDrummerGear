@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-22 · 71 drummers tracked · 41 brands
+> Last updated: 2026-12-23 · 71 drummers tracked · 41 brands
 
 ---
 
@@ -78,7 +78,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Turner (Oceans Ate Alaska) — Drumheads — since 2017 — /drummer/chris-turner
 - Derek Roddy (Hate Eternal) — Drumheads — since 2001 — /drummer/derek-roddy
 - Hannes Grossmann (Alkaloid (ex-Obscura)) — Drumheads — since 2014 — /drummer/hannes-grossmann
-- Jason Bittner (ex-Shadows Fall / Overkill) — Drumheads — since 1997 — /drummer/jason-bittner
+- Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) — Drumheads — since 1997 — /drummer/jason-bittner
 - Jocke Wallgren (Amon Amarth) — Drumheads — since 2016 — /drummer/jocke-wallgren
 - Navene Koperweis (Entheos / ex-Animals as Leaders) — Drumheads — since 2015 — /drummer/navene-koperweis
 - Ray Luzier (Korn) — Drumheads — since 2010 — /drummer/ray-luzier
@@ -113,8 +113,8 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Chris Adler (ex-Lamb of God / Firstborne) — Drums — since 2010s (signature model) — /drummer/chris-adler
 - Matt Greiner (August Burns Red) — Drums — since 2016 — /drummer/matt-greiner
 - Aquiles Priester (Angra / W.A.S.P.) — Drums — since 2023 — /drummer/aquiles-priester
-- Jason Bittner (ex-Shadows Fall / Overkill) — Drums — since 1997 — /drummer/jason-bittner
-- Jason Bittner (ex-Shadows Fall / Overkill) — Hardware/Pedals — since 2002 — /drummer/jason-bittner
+- Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) — Drums — since 1997 — /drummer/jason-bittner
+- Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) — Hardware/Pedals — since 2002 — /drummer/jason-bittner
 
 ### Meinl
 
@@ -208,7 +208,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Gene Hoglan (Dark Angel (ex-Death / Testament / Dethklok)) — Drumsticks — since 2018 — /drummer/gene-hoglan
 - Aquiles Priester (Angra / W.A.S.P.) — Drumsticks — since 2023 (signature model) — /drummer/aquiles-priester
 - Daniel Erlandsson (Arch Enemy) — Drumsticks — since 2001 — /drummer/daniel-erlandsson
-- Jason Bittner (ex-Shadows Fall / Overkill) — Drumsticks — since 1997 (signature model) — /drummer/jason-bittner
+- Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) — Drumsticks — since 1997 (signature model) — /drummer/jason-bittner
 
 ### Promark
 
@@ -448,7 +448,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Abe Cunningham (Deftones) — Cymbals — since 2022 — /drummer/abe-cunningham
 - Travis Orbin (Periphery (ex) / Sky Harbor / Darkest Hour) — Cymbals — since 2010 — /drummer/travis-orbin
 - Arin Ilejay (Avenged Sevenfold (ex) / Confide) — Cymbals — since 2011 — /drummer/arin-ilejay
-- Jason Bittner (ex-Shadows Fall / Overkill) — Cymbals — since 1997 — /drummer/jason-bittner
+- Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) — Cymbals — since 1997 — /drummer/jason-bittner
 - Jocke Wallgren (Amon Amarth) — Cymbals — since 2005 — /drummer/jocke-wallgren
 - Raymond Herrera (Fear Factory (ex)) — Cymbals — since 1995 — /drummer/raymond-herrera
 - Martin Lopez (Soen) — Cymbals — since 2010 — /drummer/martin-lopez
@@ -939,7 +939,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2014** (Drumheads): Signed with Evans — Signed with Evans heads alongside the DW kit switch while co-founding Alkaloid
 - Profile: https://metalforge.io/drummer/hannes-grossmann
 
-### Jason Bittner (ex-Shadows Fall / Overkill)
+### Jason Bittner (Shadows Fall / Category 7 / ex-Overkill)
 
 - **1997** (Drums): Signed with Mapex — Signed with Mapex in Shadows Fall's formative years, settling on the Saturn V shell pack
 - **1997** (Cymbals): Signed with Zildjian — Began his Zildjian relationship alongside the Mapex deal, building the K and A Custom Series setup that still defines his sound
@@ -1214,4 +1214,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

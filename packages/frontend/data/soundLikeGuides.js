@@ -14977,11 +14977,11 @@ This guide breaks down Daray's technique, gear, and practice approach — essent
     slug: 'how-to-sound-like-jason-bittner',
     drummerId: 37,
     drummerName: 'Jason Bittner',
-    band: 'ex-Shadows Fall / Overkill',
+    band: 'Shadows Fall / Category 7 / ex-Overkill',
     genre: 'NWOAHM / Thrash Metal',
     priority: 58,
     title: "How to Sound Like Jason Bittner: Complete Gear & Technique Guide",
-    description: "Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Overkill drummer's polyrhythmic double-bass grooves, built across his 1999-2015 run with Shadows Fall, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.",
+    description: "Master Jason Bittner's hybrid NWOAHM/thrash drumming. Learn the Shadows Fall drummer's polyrhythmic double-bass grooves, built across his 2001-2015 run with the band and his 2017-2024 Overkill years, Mapex Saturn V setup, and the practice system behind two decades of dual-band precision.",
     seoKeywords: ['jason bittner drumming', 'how to sound like jason bittner', 'shadows fall drummer', 'overkill drummer', 'jason bittner technique', 'nwoahm drumming', 'jason bittner gear', 'jason bittner drum kit'],
     ogImage: '/images/guides/jason-bittner-guide.webp',
     datePublished: '2026-07-02',
@@ -14993,7 +14993,7 @@ This guide breaks down Daray's technique, gear, and practice approach — essent
       title: "Two Bands, One Unshakeable Groove",
       content: `Jason Bittner has spent over two decades proving that thrash-tempo velocity and metalcore groove aren't opposing skills — they're the same skill applied to different arrangements. As the drummer behind New England's Shadows Fall since 2001, Bittner helped architect the New Wave of American Heavy Metal (NWOAHM), a style that fused melodic metalcore songwriting with thrash-level technical drumming. His breakout performance on "The Light That Blinds" from the Grammy-nominated The War Within (2004) remains a masterclass in dynamic groove control, locking dense double-bass patterns beneath syncopated riffs without ever losing the pocket.
 
-In 2017, Bittner took on a second full-time chair, joining New Jersey thrash legends Overkill — one of the genre's most demanding and consistent drum seats. Rather than diluting his sound, holding both roles simultaneously sharpened it: Overkill's straight-ahead thrash velocity and Shadows Fall's polyrhythmic NWOAHM textures pull from the same technical foundation, executed with different dynamic intent.
+In 2017, Bittner took on a second major chair, joining New Jersey thrash legends Overkill — one of the genre's most demanding and consistent drum seats — which he held until August 2024. Rather than diluting his sound, working in both vocabularies sharpened it: Overkill's straight-ahead thrash velocity and Shadows Fall's polyrhythmic NWOAHM textures pull from the same technical foundation, executed with different dynamic intent.
 
 This guide breaks down Bittner's technique, gear, and practice approach — essential study for any drummer who wants to combine metalcore groove sensibility with thrash-metal drive.`,
       keyPoints: [
@@ -15005,7 +15005,7 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
     },
     technique: {
       title: "Bittner's NWOAHM/Thrash Hybrid Technique",
-      overview: `Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he plays syncopated double-bass patterns that leave room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill, he switches to sustained, high-velocity even-stroke double bass that drives thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.`,
+      overview: `Bittner's technique is built on dynamic control across two distinct vocabularies. In Shadows Fall, he plays syncopated double-bass patterns that leave room for melodic guitar lines, shifting cymbal density up and down to match the song's dynamics. In Overkill (2017–2024), he switched to sustained, high-velocity even-stroke double bass that drove thrash riffs at a constant, metronomic intensity. The through-line is precision: both approaches demand that the kick pattern lock exactly with the riff, whether the riff is syncopated or straight.`,
       stickGrip: {
         type: 'Matched Grip',
         description: "Bittner uses a matched grip with a firm wrist stroke, favoring durability and consistent attack over pure finesse — both bands require sustained power at high tempos across full sets, night after night.",
@@ -15025,7 +15025,7 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
         },
         {
           name: "Thrash Even-Stroke Double Bass",
-          description: "For Overkill, Bittner plays sustained, even 16th-note double bass at high velocity, providing continuous rhythmic momentum under thrash riff cycles rather than punctuating accents.",
+          description: "With Overkill (2017–2024), Bittner played sustained, even 16th-note double bass at high velocity, providing continuous rhythmic momentum under thrash riff cycles rather than punctuating accents.",
           tempo: "180-210 BPM",
           difficulty: "Advanced",
           practiceHint: "Play continuous double-bass 16th notes at a fixed tempo, focusing on identical stroke volume between the lead and slave pedal."
@@ -15180,7 +15180,7 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
         cymbals: "Full Zildjian K and A Custom selection ($1,200-2,000)",
         pedals: "Mapex Falcon Double Pedal ($600)",
         heads: "Full Evans setup ($150)",
-        notes: "Touring-ready setup matching Bittner's current Shadows Fall and Overkill rig."
+        notes: "Touring-ready setup matching Bittner's Overkill-era rig."
       }
     },
     faq: [
@@ -15190,11 +15190,11 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
       },
       {
         question: "How does Jason Bittner combine NWOAHM groove with thrash drumming?",
-        answer: "Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill, he plays sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking."
+        answer: "Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill (2017–2024), he played sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking."
       },
       {
         question: "What bands has Jason Bittner played in?",
-        answer: "Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017, where he remains the band's drummer today."
+        answer: "Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7."
       },
       {
         question: "Is Jason Bittner's style good for beginners?",

@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-22 · 71 drummers covered
+> Last updated: 2026-12-23 · 71 drummers covered
 
 ---
 
@@ -1390,7 +1390,7 @@ Jason Bittner's 2004 setup powered one of thrash-tinged metalcore's defining com
 - **Original setup cost (2004):** ~$5,500
 - **Inflation-adjusted to 2026:** ~$8,200
 
-### Overkill / Category 7 Era (2017–present)
+### Overkill (2017–2024) / Category 7 (2024–present) Era
 
 - **Kit:** Mapex Saturn V — all-maple shell pack, unchanged from the Shadows Fall years
 - **Snare:** Mapex Black Panther 14"x6.5" Brass

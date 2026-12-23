@@ -243,5 +243,12 @@
     "slot": "daily",
     "slug": "isaac-lamb",
     "result": "skipped"
+  },
+  {
+    "date": "2026-12-23",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "jeff-loomis",
+    "result": "proposed"
   }
 ]

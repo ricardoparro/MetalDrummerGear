@@ -53,5 +53,10 @@
     "date": "2026-12-19",
     "slot": "early",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/11883"
+  },
+  "jeff-loomis": {
+    "date": "2026-12-23",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12085"
   }
 }

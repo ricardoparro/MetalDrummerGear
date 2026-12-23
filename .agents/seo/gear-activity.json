@@ -236,5 +236,12 @@
     "slot": "daily",
     "slug": "kirk-hammett",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-23",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "isaac-lamb",
+    "result": "skipped"
   }
 ]

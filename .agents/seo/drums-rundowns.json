@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-23/early",
+  "window": "2026-12-23/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -529,6 +529,13 @@
     },
     {
       "id": "0Q8KN1vlU9s",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "qhE-EquxYx0",
       "slug": null,
       "added": "2026-12-23",
       "checked": "2026-12-23",

@@ -1526,7 +1526,7 @@ A: Derek Roddy uses Evans drumheads.
 
 **Q: What band is Derek Roddy in?**
 
-A: Derek Roddy is best known for his tenure in Hate Eternal (2001-2008), where he recorded albums including King of All Kings, and for a 2000 stint as Nile's live drummer. He also drummed for Aurora Borealis (1994-2000) and currently plays in Serpents Rise (2010-present).
+A: Derek Roddy is best known for his tenure in Hate Eternal (2000-2006), where he recorded King of All Kings (2002) and I, Monarch (2005), and for session drums on Nile's Black Seeds of Vengeance (2000). He also drummed for Aurora Borealis (1994-2000) and currently plays in Serpents Rise (2010-present).
 
 **Q: What hi-hats does Derek Roddy use?**
 

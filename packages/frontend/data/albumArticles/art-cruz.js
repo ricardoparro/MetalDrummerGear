@@ -410,7 +410,7 @@ export const articles = {
     "gearTimeline": [
       {
         "era": "Winds of Plague Era",
-        "years": "2010-2012",
+        "years": "2008-2012",
         "albums": [
           "The Great Stone War",
           "Against the World",

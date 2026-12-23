@@ -16,7 +16,7 @@ Bostaph's tenure with Slayer spans two separate periods: 1992-2001 and 2013-2019
 
 What makes Bostaph remarkable isn't that he tried to be Lombardo — it's that he didn't. While honoring the classic material, Bostaph brought his own approach: tighter, more metronomic, and incredibly consistent night after night. His technical precision became a different kind of weapon, proving that Slayer's music could devastate with surgical accuracy as well as primal fury.
 
-Beyond Slayer, Bostaph has played with Testament (1999-2001, 2024-present), Exodus (2005-2007), and his original band Forbidden. His return to Testament in 2024 proves he's still at the top of his game, bringing decades of experience to the Bay Area thrash legends.
+Beyond Slayer, Bostaph has played with Testament (2007-2011), Exodus (2005-2007), and his original band Forbidden.
 
 ## Gear Breakdown
 
@@ -129,4 +129,4 @@ A: Paul Bostaph's Pearl Masters Maple Complete shell pack is estimated at $3,000
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

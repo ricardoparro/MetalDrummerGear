@@ -16666,9 +16666,9 @@ export const DRUMMER_EVOLUTION = {
         years: '2013-Present',
         startYear: 2013,
         endYear: 2026,
-        description: 'Bostaph rejoined Slayer in 2013 after Dave Lombardo\'s second and final departure, recording Repentless (2015) — Slayer\'s twelfth and final studio album — on a Pearl Masters Maple Complete kit with Sabian AAX cymbals. He played every date of Slayer\'s Final World Tour, including the band\'s last-ever show at the Forum in Los Angeles in 2019, staying on that Pearl/Sabian rig through the tour before rejoining Testament in 2024.',
+        description: 'Bostaph rejoined Slayer in 2013 after Dave Lombardo\'s second and final departure, recording Repentless (2015) — Slayer\'s twelfth and final studio album — on a Pearl Masters Maple Complete kit with Sabian AAX cymbals. He played every date of Slayer\'s Final World Tour, including the band\'s last-ever show at the Forum in Los Angeles in 2019, staying on that Pearl/Sabian rig through the tour.',
         albums: ['Slayer - Repentless (2015)'],
-        tours: ['Slayer Final World Tour 2018-2019', 'Testament Touring 2024-Present'],
+        tours: ['Slayer Final World Tour 2018-2019'],
         image: null,
 
         gear: {
@@ -16721,7 +16721,6 @@ export const DRUMMER_EVOLUTION = {
           'Repentless (2015) debuted at #4 on the Billboard 200 — Slayer\'s highest US chart position ever',
           'Played Slayer\'s final-ever show at the Forum, Los Angeles, on November 30, 2019',
           'Repentless-era setup built around a Pearl Masters Maple Complete (MCX) kit, Sabian AAX cymbals, and Vater Power 5B sticks',
-          'Rejoined Testament in 2024',
         ],
 
         quote: {
@@ -16748,7 +16747,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What bands has Paul Bostaph played in besides Slayer?',
-        a: 'Beyond Slayer, Paul Bostaph has played with Forbidden (1987-1989), Testament (1999-2001 and 2024-present), and Exodus (2005-2007), recording Testament\'s The Formation of Damnation (2008) on a Pacific Drums LX Maple kit.',
+        a: 'Beyond Slayer, Paul Bostaph has played with Forbidden (1987-1989), Testament (2007-2011), and Exodus (2005-2007), recording Testament\'s The Formation of Damnation (2008) on a Pacific Drums LX Maple kit.',
       },
       {
         q: 'What is Paul Bostaph\'s current drum setup?',

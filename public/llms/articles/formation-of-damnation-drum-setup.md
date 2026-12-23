@@ -55,9 +55,9 @@ What the cymbals needed to do is clear enough from the material: cut through Sko
 
 The Formation of Damnation isn't a Paul Bostaph album in the way Divine Intervention or Repentless are — it's a Testament album that happened to need a drummer, and Bostaph happened to be the right Bay Area veteran in the right place when Nick Barker's visa fell through. But the gear he brought to Fantasy Studios in 2008 — the Pacific Drums LX kit, the DW Edge snare, the same Paiste cymbals that followed him through most of his career — documents a genuine, self-contained chapter that has nothing to do with Slayer's DW, Tama, or Pearl years.
 
-The album's real significance is bigger than any one drummer's equipment. It reunited Alex Skolnick and Greg Christian with Chuck Billy and Eric Peterson for the first time in over a decade, won Metal Hammer's Golden Gods Best Album award, and reopened the door for Testament's modern era — the run that would eventually lead to Gene Hoglan behind the kit on Dark Roots of Earth and Brotherhood of the Snake. Bostaph's own story didn't end there either: he returned to Slayer's final chapter with Repentless in 2015, and came back to Testament again in 2024.
+The album's real significance is bigger than any one drummer's equipment. It reunited Alex Skolnick and Greg Christian with Chuck Billy and Eric Peterson for the first time in over a decade, won Metal Hammer's Golden Gods Best Album award, and reopened the door for Testament's modern era — the run that would eventually lead to Gene Hoglan behind the kit on Dark Roots of Earth and Brotherhood of the Snake. Bostaph's own story didn't end there either: he returned to Slayer's final chapter with Repentless in 2015.
 
-For drummers studying Paul Bostaph's complete arc, The Formation of Damnation fills in a chapter the Slayer catalog can't tell on its own. See [What's In Paul Bostaph's Kit](/articles/whats-in-paul-bostaphs-kit) for his full gear history across both bands, the [Diabolus in Musica drum setup](/articles/diabolus-in-musica-drum-setup) for the Slayer-era DW/Zildjian chapter that preceded this one, and the [Paul Bostaph drummer profile](/drummer/paul-bostaph) for the complete career overview from Forbidden to Testament's 2024 reunion.
+For drummers studying Paul Bostaph's complete arc, The Formation of Damnation fills in a chapter the Slayer catalog can't tell on its own. See [What's In Paul Bostaph's Kit](/articles/whats-in-paul-bostaphs-kit) for his full gear history across both bands, the [Diabolus in Musica drum setup](/articles/diabolus-in-musica-drum-setup) for the Slayer-era DW/Zildjian chapter that preceded this one, and the [Paul Bostaph drummer profile](/drummer/paul-bostaph) for the complete career overview.
 
 ## Key Facts
 
@@ -114,4 +114,4 @@ A: It was Testament's first studio album in nine years, since 1999's The Gatheri
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

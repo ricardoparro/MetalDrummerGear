@@ -1,6 +1,6 @@
 # Jason Bittner — Signature Drum Licks & Patterns
 
-**Band:** ex-Shadows Fall / Overkill / Category 7 | **Genre:** Thrash Metal / Heavy Metal | **Lick Count:** 3
+**Band:** Shadows Fall / Category 7 / ex-Overkill | **Genre:** Thrash Metal / Heavy Metal | **Lick Count:** 3
 
 ---
 
@@ -111,4 +111,4 @@ Jason Bittner's style is defined by precision, timing, and genre-defining groove
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

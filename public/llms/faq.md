@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-22 · Source: https://metalforge.io
+> Last Updated: 2026-12-23 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -114,7 +114,7 @@ Ben Koller plays Tama Starclassic Performer B/B. The Converge / Mutoid Man / Kil
 Flo Mounier plays Tama Starclassic Maple. The Cryptopsy drummer rounds out the kit with Sabian AAX & HHX Series (14" HHX Stage Hi-Hats, 17" & 18" AAX X-Plosion Crashes, 21" HHX Raw Bell Dry Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/flo-mounier.md]
 
 ### What drums does Jason Bittner use?
-Jason Bittner plays Mapex Saturn V. The ex-Shadows Fall / Overkill / Category 7 drummer rounds out the kit with a Mapex Black Panther 14x6.5" Brass snare and Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) cymbals. [see /llms/drummers/jason-bittner.md]
+Jason Bittner plays Mapex Saturn V. The Shadows Fall / Category 7 / ex-Overkill drummer rounds out the kit with a Mapex Black Panther 14x6.5" Brass snare and Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) cymbals. [see /llms/drummers/jason-bittner.md]
 
 ### What drums does Martin Lopez use?
 Martin Lopez plays Noble & Cooley Walnut. The Soen / ex-Opeth drummer rounds out the kit with a Noble & Cooley Solid Shell 14x6" Maple snare and Zildjian K Dark Series (14" K Dark Thin Hi-Hats, 18" & 20" K Dark Medium Thin Crashes, 22" K Dark Light Ride, 18" K China) cymbals. [see /llms/drummers/martin-lopez.md]
@@ -2198,7 +2198,7 @@ A: Flo Mounier plays 14" Sabian HHX Stage Hi-Hats, chosen for the rapid response
 
 **Q: What drum kit does Jason Bittner use?**
 
-A: Jason Bittner's drum kit is a Mapex Saturn V build — the all-maple shell pack he has used since joining Overkill in 2017, after building his reputation on the same platform across more than a decade with Shadows Fall, including the band's Grammy-nominated The War Within (2004).
+A: Jason Bittner's drum kit is a Mapex Saturn V build — the all-maple shell pack he used through his 2017–2024 tenure with Overkill, after building his reputation on the same platform across more than a decade with Shadows Fall, including the band's Grammy-nominated The War Within (2004).
 
 **Q: What drum set does Jason Bittner use?**
 
@@ -2226,11 +2226,11 @@ A: Jason Bittner uses Evans drumheads across his Mapex Saturn V kit.
 
 **Q: What band is Jason Bittner in?**
 
-A: Jason Bittner has drummed for Overkill since 2017, and previously drummed for Shadows Fall (2001-2015) and Flotsam and Jetsam (2013-2017).
+A: Jason Bittner is the drummer for Shadows Fall (2001–2015, and again since the band's December 2021 reunion show) and Category 7. He drummed for Overkill from 2017 to August 2024.
 
 **Q: What hi-hats does Jason Bittner use?**
 
-A: Jason Bittner plays 14" Zildjian K Hi-Hats, part of the K and A Custom cymbal setup he has used across Shadows Fall's The War Within and his ongoing tenure with Overkill.
+A: Jason Bittner plays 14" Zildjian K Hi-Hats, part of the K and A Custom cymbal setup he has used across Shadows Fall's The War Within and his 2017–2024 tenure with Overkill.
 
 ### Martin Lopez
 

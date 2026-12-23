@@ -20,7 +20,7 @@
 |---------|------|-------|
 | [Aquiles Priester](https://metalforge.io/llms/drummers/aquiles-priester.md) | Angra / W.A.S.P. | Mapex Saturn Evolution All Maple 14x6.5" (signature kit) |
 | [Chris Adler](https://metalforge.io/llms/drummers/chris-adler.md) | ex-Lamb of God / Firstborne | Mapex Chris Adler Signature 14x5.5" Walnut/Maple |
-| [Jason Bittner](https://metalforge.io/llms/drummers/jason-bittner.md) | ex-Shadows Fall / Overkill / Category 7 | Mapex Black Panther 14x6.5" Brass |
+| [Jason Bittner](https://metalforge.io/llms/drummers/jason-bittner.md) | Shadows Fall / Category 7 / ex-Overkill | Mapex Black Panther 14x6.5" Brass |
 | [Matt Greiner](https://metalforge.io/llms/drummers/matt-greiner.md) | August Burns Red | Mapex Black Panther 14x5.5" Maple |
 
 These 4 entries are pulled directly from MetalForge's verified snares database, parsed from each drummer's roster gear record — never guessed from a photo or a forum post.
@@ -62,4 +62,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Mapex, see:
 
 ---
 
-*Last updated: 2026-12-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

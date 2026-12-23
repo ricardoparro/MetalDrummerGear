@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-bent"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-23"
 ---
 
 # Alex Bent — Drum Kit & Gear Setup
@@ -29,7 +29,7 @@ Alex Bent's drum kit and gear setup. Alex Bent is a professional metal drummer b
 
 ## Kit Overview
 
-Alex Bent plays a Tama Starclassic Maple drum kit — a setup built for the technical precision and cross-genre versatility he brought to Trivium from 2017 to 2024, after cutting his teeth in technical death metal outfits Arkaik and Brain Drill. The kit powered three Trivium albums, "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021), and continues to serve his work with Eric Peterson's Dragonlord.
+Alex Bent plays a Tama Starclassic Maple drum kit — a setup built for the technical precision and cross-genre versatility he brought to Trivium from 2017 to 2025, after cutting his teeth in technical death metal outfits Arkaik and Brain Drill. The kit powered three Trivium albums, "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021), and continues to serve his work with Eric Peterson's Dragonlord.
 
 The foundation of the Alex Bent drum kit is his Tama Starclassic Maple 14x5" snare, delivering the bright, cutting attack that drives Trivium's thrash-meets-technical-death-metal sound. Zildjian K Custom Hybrid cymbals define the setup: 14" K Custom Hybrid Hi-Hats for crisp articulation, 18" and 19" K Custom Hybrid Crashes for dark, trashy accents, and a 21" K Custom Hybrid Ride for a dry, complex wash, paired with an 18" A Custom China for aggressive punctuation. Bent's rapid double bass work is powered by Axis A Longboard double pedals, mounted on a Pearl D-3000 throne, with Vic Firth American Classic 5B sticks and Remo heads rounding out a rig built for speed and technicality.
 
@@ -94,7 +94,7 @@ Alex Bent's drumming style combines the extreme technicality of death metal with
 
 ## Band History
 
-- **Trivium** — 2016–2024
+- **Trivium** — 2016–2025
 - **Arkaik** — 2008–2017
 
 ## Gear
@@ -240,4 +240,4 @@ Dated brand-endorsement timeline: [Alex Bent's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

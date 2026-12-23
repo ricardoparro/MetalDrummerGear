@@ -7368,7 +7368,7 @@ Richardson's work on landmark albums like "Colors," "The Great Misdirect," and "
       { slug: 'converge', period: '1999-present', role: 'Drummer' },
       { slug: 'mutoid-man', period: '2012-present', role: 'Drummer, co-founder' },
       { slug: 'all-pigs-must-die', period: '2010-present', role: 'Drummer' },
-      { slug: 'killer-be-killed', period: '2011-present', role: 'Drums (studio)' }
+      { slug: 'killer-be-killed', period: '2015-present', role: 'Drums (studio)' }
     ],
     metaTitle: 'Ben Koller Drum Kit & Gear Setup — Converge Drummer | MetalForge',
     metaDescription: 'Ben Koller (Converge) plays a Tama Starclassic Performer B/B kit with Zildjian K Custom & A Custom Series cymbals and a Tama S.L.P. 14"x6" Brass snare. Full gear breakdown, career timeline since 1999, and Jane Doe/Mutoid Man history.',

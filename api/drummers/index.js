@@ -2147,7 +2147,7 @@ const drummers = [
     bands: [
       { name: 'Converge', period: '1999–present', current: true },
       { name: 'Mutoid Man', period: '2012–present', current: true },
-      { name: 'Killer Be Killed', period: '2014–present', current: true }
+      { name: 'Killer Be Killed', period: '2015–present', current: true }
     ],
     genre: 'Metalcore / Hardcore Punk / Grindcore',
     country: 'USA',

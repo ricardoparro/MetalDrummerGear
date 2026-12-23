@@ -4051,8 +4051,8 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
     drummerId: 21,
     name: 'Derek Roddy',
     bands: [
-      { slug: 'hate-eternal', period: '2001-2008', role: 'Drummer' },
-      { slug: 'nile', period: '2000', role: 'Live drummer' },
+      { slug: 'hate-eternal', period: '2000-2006', role: 'Drummer' },
+      { slug: 'nile', period: '2000', role: 'Session drummer' },
       { slug: 'aurora-borealis', period: '1994-2000', role: 'Drummer' },
       { slug: 'serpents-rise', period: '2010-present', role: 'Drummer' }
     ],
@@ -4064,18 +4064,18 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
         title: 'Overview',
         content: `Derek Roddy (born August 28, 1972, in Myrtle Beach, South Carolina) is an American drummer and educator who helped define modern extreme metal drumming. Best known for his work with Hate Eternal and his brief but influential stint with Nile, Roddy is renowned for his blazing speed, innovative blast beat techniques, and his significant contributions to metal drumming education.
 
-Roddy is considered one of the pioneers of modern extreme metal drumming, having developed techniques for sustained blast beats and double bass that influenced an entire generation of drummers. His instructional materials, particularly "The Evolution of Blast Beats" DVD, have become essential resources for aspiring extreme metal drummers.`
+Roddy is considered one of the pioneers of modern extreme metal drumming, having developed techniques for sustained blast beats and double bass that influenced an entire generation of drummers. His instructional materials, particularly "The Evolution of Blast Beats" book, have become essential resources for aspiring extreme metal drummers.`
       },
       careerHighlights: {
         title: 'Career Highlights',
         items: [
           { year: '1994', event: 'Joined Aurora Borealis; began developing extreme techniques' },
-          { year: '2000', event: 'Toured with Nile as live drummer' },
-          { year: '2001', event: 'Joined Hate Eternal with Erik Rutan' },
+          { year: '2000', event: 'Recorded most of the drum tracks on Nile\'s "Black Seeds of Vengeance" as a session drummer' },
+          { year: '2000', event: 'Joined Hate Eternal with Erik Rutan' },
           { year: '2002', event: 'Recorded "King of All Kings" with Hate Eternal' },
           { year: '2005', event: 'Released "I, Monarch" with Hate Eternal' },
-          { year: '2007', event: 'Released "The Evolution of Blast Beats" instructional DVD' },
-          { year: '2008', event: 'Departed Hate Eternal; focused on education' },
+          { year: '2006', event: 'Announced his departure from Hate Eternal (March 2006)' },
+          { year: '2007', event: 'Released "The Evolution of Blast Beats" instructional book' },
           { year: '2009', event: 'Published "The Drummer\'s Toolbox" workbook' },
           { year: '2010s', event: 'Continued session work and education' },
           { year: '2020s', event: 'Remains influential through online education and clinics' }
@@ -4102,14 +4102,13 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
         title: 'Notable Recordings & Tours',
         albums: [
           { name: 'Aurora Borealis - Northern Lights', year: 1999, label: 'JL America', note: 'Early extreme metal work' },
-          { name: 'Hate Eternal - King of All Kings', year: 2002, label: 'Earache', note: 'First Hate Eternal album' },
+          { name: 'Nile - Black Seeds of Vengeance', year: 2000, label: 'Relapse', note: 'Session drums on most tracks' },
+          { name: 'Hate Eternal - King of All Kings', year: 2002, label: 'Earache', note: 'His first album with Hate Eternal' },
           { name: 'Hate Eternal - I, Monarch', year: 2005, label: 'Earache', note: 'Technical death metal peak' },
-          { name: 'Hate Eternal - Fury & Flames', year: 2008, label: 'Metal Blade', note: 'Final album with band' },
           { name: 'The Evolution of Blast Beats', year: 2007, label: 'Hudson Music', note: 'Landmark instructional DVD' }
         ],
         tours: [
-          { name: 'Nile Live Tour', year: '2000', note: 'Live drummer stint' },
-          { name: 'Hate Eternal Tours', year: '2001-2008', note: 'Extensive death metal touring' },
+          { name: 'Hate Eternal Tours', year: '2000-2006', note: 'Extensive death metal touring' },
           { name: 'Educational Clinics', year: 'Ongoing', note: 'Worldwide drum education' }
         ]
       },
@@ -4134,7 +4133,7 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
       trivia: {
         title: 'Trivia & Notes',
         items: [
-          '"The Evolution of Blast Beats" DVD has educated thousands of extreme metal drummers',
+          '"The Evolution of Blast Beats" book has educated thousands of extreme metal drummers',
           'Pioneered the "freehand" blast beat technique for reduced fatigue',
           'Grew up in rural South Carolina—far from metal scenes',
           'Known for his scientific approach to drumming technique',
@@ -4155,7 +4154,7 @@ Roddy is considered one of the pioneers of modern extreme metal drumming, having
           { q: 'What sticks does Derek Roddy use?', a: 'Derek Roddy plays a standard Vater 5B, a dependable, off-the-shelf diameter he has used since 2001 — not a signature model.' },
           { q: 'What bass drum pedal does Derek Roddy use?', a: 'Derek Roddy drives his one-footed blast technique with a Tama Speed Cobra 910 double pedal.' },
           { q: 'What drumheads does Derek Roddy use?', a: 'Derek Roddy uses Evans drumheads.' },
-          { q: 'What band is Derek Roddy in?', a: 'Derek Roddy is best known for his tenure in Hate Eternal (2001-2008), where he recorded albums including King of All Kings, and for a 2000 stint as Nile\'s live drummer. He also drummed for Aurora Borealis (1994-2000) and currently plays in Serpents Rise (2010-present).' },
+          { q: 'What band is Derek Roddy in?', a: 'Derek Roddy is best known for his tenure in Hate Eternal (2000-2006), where he recorded King of All Kings (2002) and I, Monarch (2005), and for session drums on Nile\'s Black Seeds of Vengeance (2000). He also drummed for Aurora Borealis (1994-2000) and currently plays in Serpents Rise (2010-present).' },
           { q: 'What hi-hats does Derek Roddy use?', a: 'Derek Roddy plays 14" Meinl Byzance Heavy Hi-Hats, chosen for the cutting articulation needed to keep pace with his sustained one-footed blast beat technique.' }
         ]
       },

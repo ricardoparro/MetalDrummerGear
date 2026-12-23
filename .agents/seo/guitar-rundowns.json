@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-23/daily",
+  "window": "2026-12-23/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -488,6 +488,13 @@
     {
       "id": "0QjtjulYHDk",
       "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-23",
+      "status": "pending"
+    },
+    {
+      "id": "2ThqIK-KZrk",
+      "slug": "nita-strauss",
       "added": "2026-12-23",
       "checked": "2026-12-23",
       "status": "pending"

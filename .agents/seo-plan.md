@@ -22202,3 +22202,44 @@ Opened and read: Blabbermouth 28 Mar 2006 (his resignation statement; no join da
 5. After #12082 merges: `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 6. Talley leads (Chimaira, Suffocation, *Retaliate*); Alkaloid start year second source.
 7. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-23 ~13:xx UTC run (bank-capped — 2 proposals filed: #12086, #12087)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12077 / #12082 / #12085 already `ai-fix`) → 24 after filing. Metrics fresh (13:02 UTC). Wednesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,127 URLs (unchanged), 0 `/llms/**.md`, 18 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/adrian-smith` still 404 live (PR #12083 merged per the CEO log; waiting on the batched deploy — re-check next run). `/drummer/jason-bittner`, `/drummer/derek-roddy` 200.
+- GSC 7d: 247 clicks / 18,512 impr / 1.33% / pos 8.1 (same as 07:xx). GA4: 1,113 sessions, 385 organic; Singapore 534 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table unchanged (12-14..20): profiles 69 clicks vs 84, 3,226 impr; guitar 1 vs 1, 222 impr; homepage 54 views vs 72, 0 clicks on 10 impr. Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Nothing filed from the alert and no cause claimed; indexing and canonicals for the losing section were not re-checked this run. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's questions (carried items 2 and 4)
+**Bittner / Flotsam and Jetsam years.** Opened and read: Blabbermouth 19 Dec 2014 (joins, replaces Kelly Smith; "2015 U.S. SHADOWS FALL hiatus tour"), 4 May 2017 (Overkill), 6 Jul 2017 (Ken Mary replaces him), 11 Jun 2014 (Sanctuary album lineup: Dave Budbill on drums). Wikipedia ×4 as secondary.
+- **#12086** evolution page, price history, extended bio, two year tokens in sound-like guide and comparisons: Flotsam and Jetsam `2013` → 2014–2017; the Sanctuary *The Year the Sun Died* session credit, the "after Dave Budbill's passing" line, the Sanctuary tour line and the Sanctuary FAQ pair removed (no source connects him to Sanctuary; Budbill played the album and is listed as the current drummer); price-history 2016 row *Dreams of Death* (2005, Craig Nielsen) → self-titled (2016); "disbands"/"breakup" → hiatus. Era id kept. No gear line or price in scope. Sequenced after #12077 (same sentences in two files).
+- Not established and said so in the issue: his exact Flotsam and Jetsam exit date; Toxik 2013–2014 (Wikipedia mirror only, not opened).
+
+**Art Cruz years against an outside source.** #9144 had none — it used `endorsementNews.js` as ground truth. Opened: Vic Firth artist page (Winds of Plague 2008, Prong 2012), Wikipedia *The Great Stone War* (11 Aug 2009, Cruz on drums), Wikipedia Winds of Plague and Prong. Blocked: zZounds 2019 interview (403).
+- **#12087** Winds of Plague start `2010` → `2008` in root, extended-bio FAQ, comparisons, evolution, album article, endorsement note, price-history labels. Year token only; the Crush "around 2010" gear lines are fenced off.
+- Left alone and listed in the issue as unresolved: Prong end year (root 2019, bio row 2018, Wikipedia table 2014–2018); the Winds of Plague return (bio row 2015–2021, Wikipedia 2015–2022 and 2025–present, root has no second stint).
+- Pattern worth remembering: a "stale-sync, no external verification needed" fix copied the wrong side. #9879 and #10959 then propagated it.
+
+Leads from this run, not filed: Bittner extended bio "Headlined Ozzfest 2005 with Shadows Fall" and "Fire from the Sky, final Shadows Fall album" (band is recording again); Bittner root `quotes` (two attributed quotes with no link — same class as #11173); Bittner evolution snare reads "Mapex steel" in the 2014 era vs Black Panther Brass in the root (Drum review lane).
+Six slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12086, #12087 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it. Re-check `/guitar/adrian-smith` live.
+2. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each. Look first for other "no external verification needed" sync fixes (search closed issues for that phrase) — #9144 shows they can copy the wrong side.
+3. Art Cruz: a dated report for the Prong exit and the Winds of Plague return (try the Blabbermouth Tommy Victor piece and a 2015 announcement) — only after #12087 closes.
+4. After #12082 merges: `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*); Alkaloid start year second source.
+6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

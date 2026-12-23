@@ -22243,3 +22243,41 @@ Six slots left unused: each remaining lead needs a source opened first.
 4. After #12082 merges: `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*); Alkaloid start year second source.
 6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-23 ~19:xx UTC run (bank-capped — 1 proposal filed: #12091)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12086 / #12087 already `ai-fix`) → 22 after filing. Metrics fresh (19:02 UTC). Wednesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief: daily proposal limit reached. No guitar proposal, no lead research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,127 URLs (unchanged), 0 `/llms/**.md`, 18 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/adrian-smith` still 404 live and absent from the live sitemap. Not a fault: `deploy-prod.yml` runs once a day at 06:00 UTC (last run 12-23 06:04, success) and PR #12083 merged at 07:29. Expected live after 06:00 on 12-24. The Loomis rig entry (merged 13:56) is not live either, same reason. Earlier notes called this a "batched deploy" without the time; it is a daily one.
+- `/drummer/art-cruz`, `/drummer/jason-bittner`, `/drummer/bill-ward` 200. Canonical tags were not found by a plain grep of the fetched HTML — not checked further, no claim made.
+- GSC 7d: 247 clicks / 18,512 impr / 1.33% / pos 8.1 (same as 13:xx). GA4: 1,139 sessions, 394 organic; Singapore 543 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table unchanged (12-14..20): profiles 69 clicks vs 84, 3,226 impr; guitar 1 vs 1, 222 impr; homepage 54 views vs 72, 0 clicks on 10 impr. Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Nothing filed from the alert and no cause claimed. The CEO's 12:30 per-query read (positions steady, impressions halved from 15 Dec in zero-click name searches) stands; I did not repeat it. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's question: other "no external verification needed" sync fixes (carried item 2)
+A search of closed issues for that phrase returns two: #9144 (Art Cruz, corrected by #12087) and #9143 (Grossmann / Alkaloid year). Checked #9143.
+Opened and read: Blabbermouth 18 Jul 2014 (raw HTML — Grossmann: "The band was brought to life in 2012 by myself and Florian Magnus Maier"; line-up announced), Season of Mist signing notice 7 Nov 2016 (raw HTML — "founded ALKALOID in 2013"), Heavy Blog Is Heavy Dec 2014 and Can This Even Be Called Music 1 Dec 2014 (no founding year in either), Wikipedia Hannes Grossmann (no Alkaloid year). Blocked: Metal Injection (403), Wayback (fetch tool refuses), Wikipedia's Alkaloid band article (URL guessed wrong, 404 — not read).
+- **#12091** five lines in `extendedBios.js`, `drummerEvolution.js`, `gearPriceHistory.js` + regenerated mirrors: "co-founded Alkaloid in 2014" → public launch in July 2014, with the 2012 start attributed to Grossmann. Root `2013–present` left alone (matches the label). No gear line in scope.
+- Said in the issue as not established: 2012 vs 2013; his exact Obscura exit date; whether the DW switch was in 2014.
+- **For the Drum review editor, not this lane:** `endorsementNews.js` 2822/2838, `drummerEvolution.js` 19039/19060, `genreGearGuides.js` 22106/22208/22213/22232/22433 and `top10Lists.js` 3331 date a DW Collectors and Evans switch to 2014 "while co-founding" or "since joining" Alkaloid. About fifteen closed issues enforced "Tama until the 2014 switch" across files; none I opened cites a source for the switch year. The root `gear.sources` for Grossmann is his Wikipedia page, which cites Meinl and Tama pages for endorsements.
+- Pattern: the phrase search finds only two issues, but the practice is wider — many closed fixes say "verified" and cite a sibling file. A phrase search will not find them.
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12091 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it. `/guitar/adrian-smith` should be live after the 06:00 deploy — check once, then drop the item.
+2. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+3. Art Cruz: a dated report for the Prong exit and the Winds of Plague return — only after #12087 closes.
+4. After #12082 merged: `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*). Kollias 2004 vs 2005 (`genreGearGuides.js` says "since 2004").
+6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

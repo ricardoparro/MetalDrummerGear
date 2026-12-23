@@ -6,7 +6,7 @@ country: "Brazil"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/eloy-casagrande"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-23"
 ---
 
 # Eloy Casagrande — Drum Kit & Gear Setup
@@ -87,7 +87,7 @@ Eloy Casagrande's drumming style blends traditional thrash metal power with mode
 
 ## Band History
 
-- **Slipknot** — 2023–present (current)
+- **Slipknot** — 2024–present (current)
 - **Sepultura** — 2011–2024
 
 ## Gear
@@ -233,4 +233,4 @@ Dated brand-endorsement timeline: [Eloy Casagrande's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

@@ -15194,7 +15194,7 @@ This guide breaks down Bittner's technique, gear, and practice approach — esse
       },
       {
         question: "What bands has Jason Bittner played in?",
-        answer: "Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7."
+        answer: "Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2014-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7."
       },
       {
         question: "Is Jason Bittner's style good for beginners?",

@@ -50,7 +50,7 @@ Alex Bent and Jason Bittner represent NWOAHM-adjacent drumming from two differen
 A: Both represent NWOAHM-adjacent metal from different angles. Alex Bent (ex-Trivium) brought technical death metal blast beats and intricate fills to modern metalcore across four albums from 2017-2025. Jason Bittner (Shadows Fall, ex-Overkill) built his reputation on powerful, groove-first double bass and tight snare work across Shadows Fall's metalcore peak and Overkill's thrash catalog. Bent wins on technical complexity; Bittner wins on genre-spanning consistency and longevity.
 
 **Q: What bands did Jason Bittner and Alex Bent play in?**
-A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present), Flotsam and Jetsam (2013-2017), and drummed for Overkill from 2017 to 2024. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years and four studio albums.
+A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present), Flotsam and Jetsam (2014-2017), and drummed for Overkill from 2017 to 2024. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years and four studio albums.
 
 **Q: What gear do Alex Bent and Jason Bittner use?**
 A: Alex Bent played a TAMA Starclassic Maple kit with a TAMA Starclassic Maple snare and Zildjian K Custom Hybrid cymbals, powered by Axis Percussion double pedals. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal.

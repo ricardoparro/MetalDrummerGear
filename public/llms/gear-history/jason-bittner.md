@@ -31,7 +31,7 @@
 - **Pedals:** Mapex Falcon double pedal
 - **Sticks:** Promark Jason Bittner Signature 5BX
 - **Heads:** Evans G2 Coated / EMAD (kick)
-- **Notable:** After Shadows Fall's 2015 breakup and a 2013–2017 stretch with Flotsam and Jetsam (plus session work on Sanctuary's 2014 comeback The Year the Sun Died), Bittner joined Overkill in 2017, replacing Ron Lipnicki, carrying his long-standing Mapex/Zildjian rig unchanged into the new chair. That same rig has carried through his work in thrash supergroup Category 7 since 2024.
+- **Notable:** After Shadows Fall went on hiatus in 2015 and a 2014–2017 stretch with Flotsam and Jetsam, Bittner joined Overkill in 2017, replacing Ron Lipnicki, carrying his long-standing Mapex/Zildjian rig unchanged into the new chair. That same rig has carried through his work in thrash supergroup Category 7 since 2024.
 
 ---
 
@@ -41,7 +41,7 @@
 - **2001:** Joined Shadows Fall, bringing his existing Mapex/Zildjian endorsements
 - **2002:** Mapex Falcon double pedal endorsement begins, in place for The Art of Balance
 - **2004:** The War Within recorded — Shadows Fall's Grammy-nominated commercial breakthrough
-- **2015:** Shadows Fall disbands; Bittner carries the same Mapex/Zildjian rig into Flotsam and Jetsam
+- **2015:** Shadows Fall goes on hiatus; Bittner carries the same Mapex/Zildjian rig into Flotsam and Jetsam
 - **2017:** Joins Overkill, replacing Ron Lipnicki — carries the same Mapex/Zildjian rig into the new chair, no brand change
 - **2024:** Same Mapex/Zildjian rig carries into thrash supergroup Category 7
 - **Career-long constant:** A working touring drummer's approach — durability and consistency across grueling road schedules over rare or exotic materials, and a single unbroken Mapex/Zildjian endorsement since 1997
@@ -60,7 +60,7 @@ A: Jason Bittner currently plays a Mapex Saturn V all-maple kit with Zildjian K 
 A: The original 2004 Mapex Saturn V setup cost approximately $5,500. Adjusted for inflation to 2026 dollars, that's roughly $8,200 — reflecting the working touring drummer's rig Bittner used across Shadows Fall's The Art of Balance (2002), The War Within (2004), Threads of Life (2007), and Fire from the Sky (2012).
 
 **Q: Did Jason Bittner ever switch drum brands?**  
-A: No — Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, before he even joined Shadows Fall. The same setup carried through his Shadows Fall tenure, a 2013–2017 stretch with Flotsam and Jetsam, and into Overkill after he joined in 2017, with no brand change at any point.
+A: No — Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, before he even joined Shadows Fall. The same setup carried through his Shadows Fall tenure, a 2014–2017 stretch with Flotsam and Jetsam, and into Overkill after he joined in 2017, with no brand change at any point.
 
 ---
 

@@ -15426,7 +15426,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Shadows Fall / Category 7 / ex-Overkill',
     totalYearsActive: '2001-Present',
     profileImage: '/images/drummers/jason-bittner.webp',
-    summary: 'A Connecticut-born, Berklee-trained drummer whose career spans four major metal bands across three decades — from Shadows Fall\'s NWOAHM breakthrough, through a Flotsam and Jetsam interlude and session work (including Sanctuary\'s 2014 comeback), to seven years as Overkill\'s full-time thrash engine (2017–2024). Jason Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, the same setup that powered Shadows Fall\'s Grammy-nominated The War Within and carried through his 2017–2024 Overkill tenure.',
+    summary: 'A Connecticut-born, Berklee-trained drummer whose career spans four major metal bands across three decades — from Shadows Fall\'s NWOAHM breakthrough, through a Flotsam and Jetsam interlude (2014–2017), to seven years as Overkill\'s full-time thrash engine (2017–2024). Jason Bittner has played a continuous Mapex/Zildjian rig since signing with both brands in 1997, the same setup that powered Shadows Fall\'s Grammy-nominated The War Within and carried through his 2017–2024 Overkill tenure.',
 
     eras: [
       {
@@ -15574,26 +15574,29 @@ export const DRUMMER_EVOLUTION = {
 
       {
         id: 'jason-bittner-2013-transition',
-        era: 'Flotsam and Jetsam / Session Years',
-        years: '2013–2017',
-        startYear: 2013,
+        era: 'Flotsam and Jetsam Years',
+        years: '2014–2017',
+        startYear: 2014,
         endYear: 2017,
-        description: 'With Shadows Fall on hiatus, Bittner joined thrash veterans Flotsam and Jetsam in 2013 and took on session work across the thrash scene — including drumming on Sanctuary\'s 2014 comeback album The Year the Sun Died, recorded after original drummer Dave Budbill\'s passing. This transitional stretch kept his long-standing Mapex/Zildjian setup intact across every stop.',
-        albums: ['Flotsam and Jetsam - Flotsam and Jetsam (2016)', 'Sanctuary - The Year the Sun Died (2014, session)'],
-        tours: ['Flotsam and Jetsam touring lineup', 'Sanctuary reunion touring support'],
+        description: 'Bittner was announced as Flotsam and Jetsam\'s drummer on 19 December 2014, replacing Kelly Smith, ahead of Shadows Fall\'s 2015 hiatus, and played on the thrash veterans\' self-titled album (2016). This transitional stretch kept his long-standing Mapex/Zildjian setup intact across every stop.',
+        albums: ['Flotsam and Jetsam - Flotsam and Jetsam (2016)'],
+        tours: ['Flotsam and Jetsam touring lineup'],
+        evidence: [
+          { label: 'Blabbermouth · Flotsam and Jetsam announce Jason Bittner as drummer, replacing Kelly Smith (news, 19 December 2014)', url: 'https://blabbermouth.net/news/flotsam-and-jetsam-joined-by-shadows-fall-drummer-jason-bittner' },
+        ],
         image: null,
 
         gear: {
           drums: {
             item: 'Mapex Saturn V',
             details: 'Unchanged from the Shadows Fall peak years',
-            notes: 'Carried the same kit into Flotsam and Jetsam and his Sanctuary session work.',
+            notes: 'Carried the same kit into Flotsam and Jetsam.',
             change: null,
           },
           snare: {
             item: 'Mapex steel 14"x6.5"',
             details: 'Unchanged steel shell',
-            notes: 'Same snare across Shadows Fall, Flotsam and Jetsam, and session dates.',
+            notes: 'Same snare across Shadows Fall and Flotsam and Jetsam.',
             change: null,
           },
           cymbals: {
@@ -15605,13 +15608,13 @@ export const DRUMMER_EVOLUTION = {
           hardware: {
             item: 'Mapex Falcon Double Pedal',
             details: 'Unchanged cam-driven drive',
-            notes: 'Reliable pedal choice for session work across multiple thrash acts.',
+            notes: 'Reliable pedal choice, carried over from the Shadows Fall years.',
             change: null,
           },
           sticks: {
             item: 'ProMark 5BX',
             details: 'Unchanged hickory',
-            notes: 'ProMark endorsement, signed in 1997, carried through the session years.',
+            notes: 'ProMark endorsement, signed in 1997, carried through the Flotsam and Jetsam years.',
             change: null,
           },
           heads: {
@@ -15629,8 +15632,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Flotsam and Jetsam in 2013 during Shadows Fall\'s hiatus',
-          'Session work on Sanctuary\'s The Year the Sun Died (2014)',
+          'Announced as Flotsam and Jetsam\'s drummer on 19 December 2014, replacing Kelly Smith',
           'Maintained his Mapex/Zildjian setup through a period of high touring turnover',
           'Built the thrash-scene relationships that led to the Overkill opportunity',
         ],
@@ -15721,7 +15723,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What bands has Jason Bittner played in?',
-        a: 'Jason Bittner is best known for Shadows Fall (2001–2015), the NWOAHM pioneers he helped define with The Art of Balance (2002) and the Grammy-nominated The War Within (2004). During Shadows Fall\'s hiatus he joined Flotsam and Jetsam (2013–2017) and recorded session work for Sanctuary\'s 2014 comeback album The Year the Sun Died, before becoming Overkill\'s full-time drummer in 2017, replacing Ron Lipnicki. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.',
+        a: 'Jason Bittner is best known for Shadows Fall (2001–2015), the NWOAHM pioneers he helped define with The Art of Balance (2002) and the Grammy-nominated The War Within (2004). He was announced as Flotsam and Jetsam\'s drummer in December 2014 (2014–2017), before becoming Overkill\'s full-time drummer in 2017, replacing Ron Lipnicki. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.',
       },
       {
         q: 'Who replaced Ron Lipnicki in Overkill?',
@@ -15735,14 +15737,10 @@ export const DRUMMER_EVOLUTION = {
         q: 'How did Jason Bittner\'s playing evolve across his career?',
         a: 'Bittner developed his technical foundation in Shadows Fall, fusing metalcore groove with thrash-tempo double bass to help define NWOAHM. That precision transferred directly to Overkill\'s thrash context in 2017, proving that the underlying discipline mattered more than a change of band — his Mapex/Zildjian rig, endorsed since 1997, stayed exactly the same.',
       },
-      {
-        q: 'Did Jason Bittner play on any Sanctuary albums?',
-        a: 'Yes — during his 2013–2017 stretch with Flotsam and Jetsam, Bittner also contributed session drumming to Sanctuary\'s 2014 comeback album The Year the Sun Died, part of a broader run of thrash-scene session work between his Shadows Fall and Overkill tenures.',
-      },
     ],
 
     metaTitle: 'Jason Bittner Gear Evolution Timeline | Shadows Fall to Overkill Drum Kit History',
-    metaDescription: 'Explore Jason Bittner\'s complete drum gear evolution: the Mapex Saturn V and Zildjian K/A Custom rig, endorsed since 1997, on Shadows Fall\'s Grammy-nominated The War Within (2004) → Flotsam and Jetsam and Sanctuary session years → carried unchanged into Overkill after joining in 2017, replacing Ron Lipnicki. Nearly three decades, era by era.',
+    metaDescription: 'Explore Jason Bittner\'s complete drum gear evolution: the Mapex Saturn V and Zildjian K/A Custom rig, endorsed since 1997, on Shadows Fall\'s Grammy-nominated The War Within (2004) → Flotsam and Jetsam years (2014–2017) → carried unchanged into Overkill after joining in 2017, replacing Ron Lipnicki. Nearly three decades, era by era.',
   },
 
   // ==========================================

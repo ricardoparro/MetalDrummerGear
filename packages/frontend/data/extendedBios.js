@@ -6369,7 +6369,7 @@ His lightning-fast blast beats, complex polyrhythmic patterns, and jazz-influenc
     bands: [
       { slug: 'overkill', period: '2017-2024', role: 'Drummer' },
       { slug: 'shadows-fall', period: '2001-2015, 2021-present', role: 'Drummer' },
-      { slug: 'flotsam-and-jetsam', period: '2013-2017', role: 'Drummer' }
+      { slug: 'flotsam-and-jetsam', period: '2014-2017', role: 'Drummer' }
     ],
     metaTitle: 'Jason Bittner Drum Kit & Gear Setup — Overkill & Shadows Fall Drummer | MetalForge',
     metaDescription: 'See what drum kit Jason Bittner (Shadows Fall, ex-Overkill) plays — Mapex Saturn V/Black Panther kit, a Mapex Black Panther Brass 14x6.5" snare, Zildjian K and A Custom Series cymbals, and a Mapex Falcon double pedal. Complete gear guide.',
@@ -6391,7 +6391,7 @@ Bittner rose to prominence with Shadows Fall during the early 2000s metalcore ex
           { year: '2007', event: 'Released "Threads of Life," continued success' },
           { year: '2009', event: 'Released "Retribution" with Shadows Fall' },
           { year: '2012', event: 'Released "Fire from the Sky," final Shadows Fall album' },
-          { year: '2013', event: 'Joined Flotsam and Jetsam' },
+          { year: '2014', event: 'Joined Flotsam and Jetsam' },
           { year: '2017', event: 'Joined Overkill, replacing Ron Lipnicki' },
           { year: '2019', event: 'Released "The Wings of War" with Overkill' },
           { year: '2023', event: 'Released "Scorched" with Overkill, first album fully written with Bittner' },

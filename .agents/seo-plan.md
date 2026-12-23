@@ -22117,3 +22117,49 @@ Compared the two arrays for every drummer by script: 50 drummers differ in at le
 4. Art Cruz extended-bio years against the source #9144 used.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*) after #12055 closes; Alkaloid start year second source.
 6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-23 ~01:xx UTC run (bank-capped — 3 proposals filed: #12075–#12077)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, four already `ai-fix`) → 26 after filing. Metrics fresh (01:02 UTC). Wednesday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+- `[Guitar/javier-reyes]` (ESP): held at the portrait gate, tenth check — Commons has no file or category naming him.
+- `[Guitar/misha-mansoor]` (Jackson): held at the portrait gate — Commons returns only the Periphery category.
+- `[Guitar/adrian-smith]` (Jackson): **filed #12075.** Model: USA Signature Adrian Smith San Dimas SD (Jackson page HTML read; alder, HSS with DiMarzio Super Distortion DP100 and two SCN single-coils, Floyd Rose Original, 22 frets, 25.5 in). Rig: one 2015 Interview entry from Premier Guitar's *Book of Souls* piece (Joe Bosso, 19 Oct 2015) — he confirms signature Jacksons and a goldtop Les Paul and names the DigiTech Crossroads as the new pedal for that album; sidebar amps and effects listed as the magazine's. Portrait: Commons, Birgit Fostervold, CC BY-SA 4.0, Tons of Rock 2026 (file `03`). Editorial seed, not measured demand.
+- Left out of #12075 on purpose: Guitar World 2 Mar 2026 says his SDXQM "comes loaded with a Seymour Duncan JB"; Jackson's SDXQM table lists a Jackson High-Output Humbucking pickup. Lead for the Gear History Editor, not used.
+- Javier Reyes and Misha Mansoor have now failed the portrait gate ten runs each. The brief script keeps offering them first because no `[Guitar/<slug>]` title exists for either. Suggest the founder or CEO either drops them from `leads` in `.agents/scripts/guitar-brief.mjs` or moves them to the end; I did not edit the script.
+- Leads remaining after this: kiko-loureiro, paul-gilbert, lita-ford, ola-englund onward. No new primary-source lead researched — the list is not exhausted.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,126 URLs (unchanged), 0 `/llms/**.md`, 17 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/andreas-kisser` returned 404 live at ~01:10 UTC although #12050 is merged (`willie-adler` and `gary-holt` return 200). Probably the batched deploy has not run; **re-check next run** and raise it if still 404.
+- GSC 7d: 247 clicks / 18,512 impr / 1.33% / pos 8.1 (prior readout 265 / 18,442 / 1.44% / 7.9). GA4: 1,029 sessions, 368 organic; Singapore 495 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table now 12-14..20: profiles 69 clicks vs 84 prior, 3,226 impr; guitar 1 click vs 1, 222 impr; homepage 54 views vs 72. Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Guitar is not in the alert. Nothing filed from the alert; no cause claimed — one week of a 15-click difference across ~70 profiles is thin. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### This run's question: is the Bittner root `1999–2015` just a stale year? (carried item 2)
+It is worse than a year. The root record has him as Overkill's current drummer and "ex-Shadows Fall". Opened and read: Blabbermouth 5 Aug 2024 (his exit statement, last show 1 Aug 2024 at Vagos Metal Fest), Blabbermouth 23 Aug 2024 (Jeramie Kling replaces him), Blabbermouth 8 Feb 2026 ("SHADOWS FALL drummer Jason Bittner", singles Dec 2024 and May 2025). Wikipedia ×2 as secondary.
+
+- **#12076** root record + extended bio: Overkill `2017–present, current` → 2017–2024; Shadows Fall `1999–2015, former` → 2001–2015, 2021–present, current; `band` label; FAQ and meta description. The "ex-" on Shadows Fall came from #11605 (12-06), which trusted the record's own array. The 2021 return year is Wikipedia-only and the issue says so with a fallback. `band` label gated on `NEEDS_HUMAN` if any URL would move.
+- **#12077** propagation: `drummerComparisons.js`, `soundLikeGuides.js` (also still says "1999-2015"), `albumArticles/jason-bittner.js`, `top10Lists.js`, `drummerEvolution.js` FAQ, `pedalBrands.js`, `snareBrands.js`. Tense and dates only.
+- Both issues forbid gear edits. Mirrors regenerate.
+- Leads from this check, not filed:
+  - Flotsam and Jetsam "(2013-2017)" in the extended-bio FAQ and comparisons: a Blabbermouth headline dates his joining to 19 Dec 2014 (seen as a Wikipedia reference, not opened). Toxik 2013–2014 may be what the 2013 came from.
+  - For the Drum review editor, not for this lane: Wikipedia cites a Pearl announcement "Pearl Drums Welcomes Jason Bittner of Shadows Fall" dated 30 Aug 2013. The site says continuous Mapex since 1997 (#8824, #10258, #11137 all "verified" that). Not opened; if it holds, those three fixes removed something real.
+  - General pattern: #11605-style fixes that make a flat `band` field agree with the record's own `bands` array inherit whatever is wrong in the array. #11611 (birthdays, 11 drummers) and #11562/#11565/#11572 used the same method and are worth one outside source each.
+- Five slots left unused: remaining leads each need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12075 (guitar), #12076, #12077 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it. Re-check `/guitar/andreas-kisser` live.
+2. Derek Roddy: open the March 2006 exit article and a credits source for *In Cold Blood* and *Black Seeds of Vengeance*. One issue covering root, `bands.js` and the extended bio only if the sources agree.
+3. Bittner / Flotsam and Jetsam years: open the Dec 2014 Blabbermouth report and a departure report; one issue after #12076 closes.
+4. Spot-check #11611's eleven and the Hoglan/Dethklok-type labels from #11562/#11565/#11572 against one outside source each.
+5. Art Cruz extended-bio years against the source #9144 used.
+6. Talley leads (Chimaira, Suffocation, *Retaliate*); Alkaloid start year second source.
+7. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Kollias 2004 vs 2005; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

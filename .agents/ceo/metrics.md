@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-23 00:16 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-23 01:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 943 |
-| Sessions | 1,012 |
-| Page views | 1,306 |
-| Engagement rate | 30.73% |
+| Active users | 960 |
+| Sessions | 1,029 |
+| Page views | 1,324 |
+| Engagement rate | 30.52% |
 | Avg session (s) | 63 |
 
 ### Top pages (by page views, last 7d)
@@ -24,67 +24,67 @@
 | /drummer/ben-koller | 11 | 6 |
 | /guitar | 11 | 2 |
 | /techniques/double-bass | 11 | 11 |
+| /snares/tuning-for-metal | 10 | 10 |
 | /drummer/mario-duplantier | 9 | 7 |
-| /snares/tuning-for-metal | 9 | 9 |
 | /drummer/joey-jordison | 8 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 636 | 628 |
-| Organic Search | 363 | 303 |
-| Unassigned | 28 | 27 |
+| Direct | 648 | 640 |
+| Organic Search | 368 | 308 |
+| Unassigned | 35 | 34 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 485 | 484 |
-| United States | 243 | 217 |
+| Singapore | 495 | 494 |
+| United States | 245 | 219 |
+| United Kingdom | 31 | 23 |
 | Germany | 30 | 24 |
-| United Kingdom | 30 | 22 |
 | France | 22 | 20 |
+| Finland | 16 | 11 |
+| Canada | 15 | 14 |
 | Italy | 15 | 12 |
 | Australia | 14 | 12 |
-| Canada | 14 | 13 |
-| Finland | 14 | 9 |
 | Brazil | 12 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 15,293 |
-| Clicks | 204 |
+| Impressions | 18,512 |
+| Clicks | 247 |
 | CTR | 1.33% |
-| Avg position | 7.9 |
+| Avg position | 8.1 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
 | ben koller drum setup | 2 | 1 | 50.00% | 1.0 |
 | dave lombardo snare | 1 | 1 | 100.00% | 9.0 |
-| death metal drumming | 1 | 1 | 100.00% | 9.0 |
-| dream theater drum set | 10 | 1 | 10.00% | 7.4 |
-| eloy casagrande drum kit | 39 | 1 | 2.56% | 10.3 |
-| fastest double bass drummer | 9 | 1 | 11.11% | 4.4 |
-| fastest metal drummer | 5 | 1 | 20.00% | 7.4 |
+| death metal drumming | 3 | 1 | 33.33% | 6.7 |
+| dream theater drum set | 12 | 1 | 8.33% | 8.3 |
+| eloy casagrande drum kit | 45 | 1 | 2.22% | 10.1 |
+| fastest double bass drummer | 10 | 1 | 10.00% | 4.6 |
+| fastest metal drummer | 6 | 1 | 16.67% | 7.3 |
 | fastest metal drummers | 2 | 1 | 50.00% | 3.5 |
-| gojira drum kit | 3 | 1 | 33.33% | 6.3 |
-| heavy metal drum sticks | 1 | 1 | 100.00% | 12.0 |
+| flo mounier drum kit | 3 | 1 | 33.33% | 3.3 |
+| gojira drum kit | 4 | 1 | 25.00% | 8.0 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 4,928 | 72 | 1.46% | 8.5 |
-| deu | 508 | 17 | 3.35% | 8.4 |
-| gbr | 870 | 13 | 1.49% | 11.2 |
-| aus | 485 | 11 | 2.27% | 7.2 |
-| can | 681 | 9 | 1.32% | 7.5 |
-| fra | 221 | 9 | 4.07% | 6.7 |
-| ita | 217 | 7 | 3.23% | 6.8 |
-| fin | 178 | 6 | 3.37% | 6.2 |
-| swe | 233 | 6 | 2.58% | 7.2 |
-| svk | 64 | 4 | 6.25% | 7.5 |
+| usa | 5,938 | 85 | 1.43% | 8.6 |
+| deu | 613 | 21 | 3.43% | 8.7 |
+| gbr | 1,119 | 16 | 1.43% | 12.7 |
+| aus | 581 | 12 | 2.07% | 7.5 |
+| fra | 280 | 11 | 3.93% | 7.0 |
+| ita | 277 | 11 | 3.97% | 6.9 |
+| can | 835 | 10 | 1.20% | 7.5 |
+| fin | 224 | 9 | 4.02% | 6.5 |
+| swe | 297 | 7 | 2.36% | 7.0 |
+| svk | 78 | 5 | 6.41% | 7.5 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 _no significant gaps detected — all queries with traction have decent CTR_

@@ -1395,13 +1395,13 @@ Jason Bittner's 2004 setup powered one of thrash-tinged metalcore's defining com
 - **Kit:** Mapex Saturn V — all-maple shell pack, unchanged from the Shadows Fall years
 - **Snare:** Mapex Black Panther 14"x6.5" Brass
 - **Cymbals:** Zildjian K & A Custom Series — 14" K hi-hats, 18"/19" A Custom crashes, 21" K Custom ride, 18" K China
-- **Notable:** After Shadows Fall's 2015 breakup and a 2013–2017 stretch with Flotsam and Jetsam (plus session work on Sanctuary's 2014 comeback The Year the Sun Died), Bittner joined Overkill in 2017, replacing Ron Lipnicki, carrying his long-standing Mapex/Zildjian rig unchanged into the new chair. That same rig has carried through his work in thrash supergroup Category 7 since 2024.
+- **Notable:** After Shadows Fall went on hiatus in 2015 and a 2014–2017 stretch with Flotsam and Jetsam, Bittner joined Overkill in 2017, replacing Ron Lipnicki, carrying his long-standing Mapex/Zildjian rig unchanged into the new chair. That same rig has carried through his work in thrash supergroup Category 7 since 2024.
 
 **Price Evolution:**
 - 2002: $4,100 (The Art of Balance era) — Shadows Fall's Century Media breakthrough; establishes Mapex Saturn V and Zildjian K & A Custom rig
 - 2004: $4,773 (Original Purchase) — The War Within recorded — Shadows Fall's Grammy-nominated NWOAHM breakthrough
 - 2007: $5,600 (Threads of Life era) — Same Mapex/Zildjian rig carries through Shadows Fall's continued rise
-- 2016: $6,800 (Flotsam & Jetsam era) — Shadows Fall disbands (2015); Bittner brings the Mapex rig to Flotsam & Jetsam's Dreams of Death
+- 2016: $6,800 (Flotsam & Jetsam era) — Shadows Fall on hiatus (2015); Bittner records Flotsam and Jetsam's self-titled album (2016)
 - 2017: $7,200 (Overkill era) — Joins Overkill full-time, carrying the same Mapex Saturn V shells, Zildjian K & A Custom cymbals, and Mapex Falcon double pedal
 - 2024: $9,800 (Category 7 era) — Same Mapex/Zildjian rig carries into thrash supergroup Category 7
 - 2026: $8,278 (Current adjusted) — Inflation-adjusted value of original 2004 setup

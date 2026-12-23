@@ -3191,7 +3191,7 @@ A: Jason Bittner plays a Mapex Saturn V kit with all-maple shells, a double 22" 
 A: Bittner shifts between two vocabularies depending on the band: in Shadows Fall, he plays syncopated double-bass patterns with dynamic cymbal shaping that leaves room for melodic guitar lines; in Overkill (2017–2024), he played sustained, even-stroke double bass at high velocity to drive straight thrash riffs. Both rely on the same technical foundation of precise kick-to-riff locking.
 
 **Q: What bands has Jason Bittner played in?**
-A: Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2013-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.
+A: Jason Bittner has drummed for Shadows Fall since 2001, helping define the New Wave of American Heavy Metal sound across albums like The Art of Balance and The War Within. He also played in Flotsam and Jetsam (2014-2017) before joining thrash legends Overkill full-time in 2017. He left Overkill in August 2024 and continues with Shadows Fall and Category 7.
 
 **Q: Is Jason Bittner's style good for beginners?**
 A: Bittner's sustained double-bass endurance work and dynamic-shaping drills are approachable for intermediate players, while his syncopated NWOAHM riff-lock patterns and thrash-velocity double bass are advanced techniques worth building toward gradually.

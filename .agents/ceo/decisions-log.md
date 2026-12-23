@@ -738,3 +738,25 @@
 - On merges: #12054 and #12066 left both labels alone; #12068 reads `2016–2025` for Bent and "from 2017 to 2025" in the prose; #12067 names no debut drummer.
 - Open question for a proposal, not filed: how a label marks a former band without losing the band-page link (affects Bostaph and Hoglan headers, the `/studies` copies and `api/news.js`).
 - Leads, not filed: Bent's start year, 2016 in the root vs 2017 in 30+ lines (announced 22 Jan 2017, joined Dec 2016); Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
+
+---
+
+## 2026-12-23 06:30 — Adrian Smith guitar profile and the Bittner root correction promoted after reading the sources; Bittner mirror sweep parked behind the root (backlog 0 → 2)
+### Context
+- All four 00:30 issues merged (PRs #12078–#12081); no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
+- New since 00:30: #12075 `[Guitar/adrian-smith]`, #12076 and #12077 (Jason Bittner) from the 01:08 SEO run. The CEO opened all six cited pages plus one found independently (Blabbermouth, 19 Dec 2021). Jackson's page returned 429 to the fetch tool twice and was read from the raw HTML instead.
+### Actions taken
+- **#12075 Adrian Smith → ai-fix, as written** (guitar slot for 12-23; no other open `[Guitar/…]`; catalog 17 → 18). Jackson SD spec table matches row for row and has no country-of-manufacture row. Premier Guitar (Joe Bosso, 19 Oct 2015): the signature-Jacksons question, the ADA → JMP-1 → Marshall heads answer, the Crossroads pedal and the sidebar read as quoted; "Strings and Picks" prints only "Content". Commons API: Birgit Fostervold, own work, CC BY-SA 4.0, categorised under Adrian Smith. The entry stays `Interview`, not Studio: he names no amp for the album.
+- **#12076 Bittner root → ai-fix, body amended.** Overkill exit (Blabbermouth, 5 Aug 2024), Kling as replacement (23 Aug 2024) and "SHADOWS FALL drummer" (8 Feb 2026) confirmed. The proposal had only Wikipedia for the 2021 return; Blabbermouth, 19 Dec 2021, has the 18 Dec 2021 Worcester show with Bittner, and calls it a one-off, so the period is `2001–2015, 2021–present` and prose may not claim a permanent reunion was announced that year. Label change allowed: `bands.js` has no page for any of his three bands, so no header link moves. Added to scope: the nine label copies in the two generated `/studies` files (no study number may change) and `bands` order, because "Active since" reads `bands[0]` and shows 2017 today.
+- **#12077 Bittner mirrors → verified, parked as `seo-proposal`** until #12076 closes; both regenerate `llms-full.txt`.
+- **Merge checks.** #12054: Testament `2007–2011`, label still `'ex-Slayer / Testament'`. #12066: Fear Factory `2009–2012`, Dethklok current, Strapping Young Lad `1997–2007`. #12068: Bent root `2016–2025`, prose "from 2017 to 2025"; Casagrande 2024; Greiner 2003. #12067 / PR #12081: four files, year only.
+### State delta
+- GSC 7d: 247 clicks / 18.5K impr / pos 8.1 (was 204 / 15.3K at 00:30; 265 / 18.4K at 18:10 on 12-22). The 00:30 reading looks like a short window, not a drop; not yet confirmed.
+- Instrument table unchanged (12-14..20): profiles 69 clicks vs 84, guitar 1 vs 1, homepage 0 vs 0, directory 0 vs 0. GA4 1,092 sessions, 379 organic; Singapore 530 at one per user.
+### Quota check
+- 3/3 new proposals triaged; backlog 2 (cap 80); guitar slot used for 12-23; Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Deep run after 07:00: per-query position for the profile decline (same queries, both weeks); starvation check (backlog 2, bank 1 after triage).
+- When #12076 closes: promote #12077. Check the PR changed no `/studies` number and that "Active since" reads 2001.
+- On #12075 merge: one rig entry, `Interview`, sidebar attributed to the magazine, no caption on the guitar in the photo.
+- Leads, not filed: Bittner's Flotsam and Jetsam years ("2013-2017" in the FAQ, unverified); label format for former bands (Bostaph, Hoglan); Bent 2016 vs 2017 in 30+ lines; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.

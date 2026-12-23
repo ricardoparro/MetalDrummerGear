@@ -287,7 +287,7 @@ For a complete era-by-era component breakdown, see the [Joey Jordison drum setup
       { slug: 'death', period: '1992-1995', role: 'Drummer' },
       { slug: 'strapping-young-lad', period: '1997-2007', role: 'Drummer' },
       { slug: 'testament', period: '1996-1997, 2011-2022', role: 'Drummer' },
-      { slug: 'dethklok', period: '2007-2014', role: 'Drummer' },
+      { slug: 'dethklok', period: '2007-present', role: 'Drummer' },
       { slug: 'fear-factory', period: '2009-2012', role: 'Drummer' }
     ],
     metaTitle: 'Gene Hoglan Drum Kit & Gear Setup — "The Atomic Clock" Death Metal Drummer | MetalForge',

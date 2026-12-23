@@ -297,9 +297,9 @@ const drummers = [
       { name: 'Dark Angel', period: '1984–1992, 2013–present', current: true },
       { name: 'Death', period: '1992–1995', current: false },
       { name: 'Testament', period: '1996–1997, 2011–2022', current: false },
-      { name: 'Dethklok', period: '2007–2013', current: false },
-      { name: 'Fear Factory', period: '1997–1998', current: false },
-      { name: 'Strapping Young Lad', period: '2003–2006', current: false }
+      { name: 'Dethklok', period: '2007–present', current: true },
+      { name: 'Fear Factory', period: '2009–2012', current: false },
+      { name: 'Strapping Young Lad', period: '1997–2007', current: false }
     ],
     genre: 'Death Metal / Thrash Metal',
     country: 'USA',

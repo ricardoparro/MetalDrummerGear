@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-22  
+> Last Updated: 2026-12-23  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -64,7 +64,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 | Blake Richardson | Between the Buried and Me | Progressive Metal / Technical Death Metal | [Profile](https://metalforge.io/drummer/blake-richardson) | [Markdown](https://metalforge.io/api/drummer/blake-richardson/markdown) |
 | Ben Koller | Converge / Mutoid Man / Killer Be Killed | Metalcore / Hardcore Punk / Grindcore | [Profile](https://metalforge.io/drummer/ben-koller) | [Markdown](https://metalforge.io/api/drummer/ben-koller/markdown) |
 | Flo Mounier | Cryptopsy | Technical Death Metal / Brutal Death Metal | [Profile](https://metalforge.io/drummer/flo-mounier) | [Markdown](https://metalforge.io/api/drummer/flo-mounier/markdown) |
-| Jason Bittner | ex-Shadows Fall / Overkill / Category 7 | Thrash Metal / Heavy Metal | [Profile](https://metalforge.io/drummer/jason-bittner) | [Markdown](https://metalforge.io/api/drummer/jason-bittner/markdown) |
+| Jason Bittner | Shadows Fall / Category 7 / ex-Overkill | Thrash Metal / Heavy Metal | [Profile](https://metalforge.io/drummer/jason-bittner) | [Markdown](https://metalforge.io/api/drummer/jason-bittner/markdown) |
 | Martin Lopez | Soen / ex-Opeth | Progressive Metal / Progressive Death Metal | [Profile](https://metalforge.io/drummer/martin-lopez) | [Markdown](https://metalforge.io/api/drummer/martin-lopez/markdown) |
 | Travis Orbin | Darkest Hour / ex-Periphery | Thrash Metal / Progressive Metal / Djent | [Profile](https://metalforge.io/drummer/travis-orbin) | [Markdown](https://metalforge.io/api/drummer/travis-orbin/markdown) |
 | Ryan Van Poederooyen | Devin Townsend Project | Progressive Metal / Extreme Metal | [Profile](https://metalforge.io/drummer/ryan-van-poederooyen) | [Markdown](https://metalforge.io/api/drummer/ryan-van-poederooyen/markdown) |

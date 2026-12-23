@@ -490,7 +490,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "ex-Shadows Fall / Overkill / Category 7",
+              "band": "Shadows Fall / Category 7 / ex-Overkill",
               "configString": "Mapex Saturn V"
             },
             {
@@ -1033,7 +1033,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "ex-Shadows Fall / Overkill / Category 7",
+              "band": "Shadows Fall / Category 7 / ex-Overkill",
               "configString": "Mapex Black Panther 14x6.5\" Brass"
             }
           ]
@@ -1441,7 +1441,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "ex-Shadows Fall / Overkill / Category 7",
+              "band": "Shadows Fall / Category 7 / ex-Overkill",
               "configString": "Zildjian K & A Custom Series (14\" K Hi-Hats, 18\" & 19\" A Custom Crashes, 21\" K Custom Ride, 18\" K China)"
             },
             {
@@ -2073,7 +2073,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "ex-Shadows Fall / Overkill / Category 7",
+              "band": "Shadows Fall / Category 7 / ex-Overkill",
               "configString": "Promark Jason Bittner Signature 5BX"
             },
             {
@@ -2801,7 +2801,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "id": 37,
               "name": "Jason Bittner",
               "slug": "jason-bittner",
-              "band": "ex-Shadows Fall / Overkill / Category 7",
+              "band": "Shadows Fall / Category 7 / ex-Overkill",
               "configString": "Mapex Falcon Double Pedal"
             }
           ]

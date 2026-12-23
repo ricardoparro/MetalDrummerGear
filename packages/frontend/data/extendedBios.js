@@ -6368,19 +6368,19 @@ His lightning-fast blast beats, complex polyrhythmic patterns, and jazz-influenc
     slug: 'jason-bittner',
     name: 'Jason Bittner',
     bands: [
-      { slug: 'overkill', period: '2017-present', role: 'Drummer' },
-      { slug: 'shadows-fall', period: '2001-2015', role: 'Drummer' },
+      { slug: 'overkill', period: '2017-2024', role: 'Drummer' },
+      { slug: 'shadows-fall', period: '2001-2015, 2021-present', role: 'Drummer' },
       { slug: 'flotsam-and-jetsam', period: '2013-2017', role: 'Drummer' }
     ],
     metaTitle: 'Jason Bittner Drum Kit & Gear Setup — Overkill & Shadows Fall Drummer | MetalForge',
-    metaDescription: 'See what drum kit Jason Bittner (Overkill) plays — Mapex Saturn V/Black Panther kit, a Mapex Black Panther Brass 14x6.5" snare, Zildjian K and A Custom Series cymbals, and a Mapex Falcon double pedal. Complete gear guide.',
+    metaDescription: 'See what drum kit Jason Bittner (Shadows Fall, ex-Overkill) plays — Mapex Saturn V/Black Panther kit, a Mapex Black Panther Brass 14x6.5" snare, Zildjian K and A Custom Series cymbals, and a Mapex Falcon double pedal. Complete gear guide.',
     ogImage: '/images/drummers/jason-bittner.webp',
     sections: {
       overview: {
         title: 'Overview',
         content: `Jason Bittner (born January 11, 1970, in Niskayuna, New York) is an American drummer best known for his work with thrash metal legends Overkill and metalcore pioneers Shadows Fall. His powerful, versatile drumming has made him one of the most respected drummers in the American heavy metal scene.
 
-Bittner rose to prominence with Shadows Fall during the early 2000s metalcore explosion, contributing to Grammy-nominated albums. Following Shadows Fall's hiatus, he joined Flotsam and Jetsam before becoming Overkill's drummer in 2017, continuing the legacy of one of thrash metal's most enduring bands.`
+Bittner rose to prominence with Shadows Fall during the early 2000s metalcore explosion, contributing to Grammy-nominated albums. Following Shadows Fall's hiatus, he joined Flotsam and Jetsam before becoming Overkill's drummer in 2017. He played on "The Wings of War" (2019) and "Scorched" (2023) and left Overkill in August 2024, after a final show at Vagos Metal Fest in Portugal, to concentrate on Shadows Fall and his new band Category 7. Shadows Fall reunited for a show in December 2021 and has since released the songs "In The Grey" (December 2024) and "Souls Devoured" (May 2025).`
       },
       careerHighlights: {
         title: 'Career Highlights',
@@ -6395,7 +6395,8 @@ Bittner rose to prominence with Shadows Fall during the early 2000s metalcore ex
           { year: '2013', event: 'Joined Flotsam and Jetsam' },
           { year: '2017', event: 'Joined Overkill, replacing Ron Lipnicki' },
           { year: '2019', event: 'Released "The Wings of War" with Overkill' },
-          { year: '2023', event: 'Released "Scorched" with Overkill, first album fully written with Bittner' }
+          { year: '2023', event: 'Released "Scorched" with Overkill, first album fully written with Bittner' },
+          { year: '2024', event: 'Left Overkill after a final show at Vagos Metal Fest, Portugal, on August 1' }
         ]
       },
       styleAndInfluences: {
@@ -6429,7 +6430,7 @@ Bittner rose to prominence with Shadows Fall during the early 2000s metalcore ex
         tours: [
           { name: 'Ozzfest', year: '2005', note: 'Headlining with Shadows Fall' },
           { name: 'New England Metal Fest', year: 'Multiple years', note: 'Home region shows' },
-          { name: 'Overkill World Tours', year: '2017-Present', note: 'Thrash metal touring' }
+          { name: 'Overkill World Tours', year: '2017-2024', note: 'Thrash metal touring' }
         ]
       },
       gearHighlights: {
@@ -6467,15 +6468,15 @@ Bittner rose to prominence with Shadows Fall during the early 2000s metalcore ex
       faq: {
         title: 'Frequently Asked Questions',
         items: [
-          { q: 'What drum kit does Jason Bittner use?', a: 'Jason Bittner\'s drum kit is a Mapex Saturn V build — the all-maple shell pack he has used since joining Overkill in 2017, after building his reputation on the same platform across more than a decade with Shadows Fall, including the band\'s Grammy-nominated The War Within (2004).' },
+          { q: 'What drum kit does Jason Bittner use?', a: 'Jason Bittner\'s drum kit is a Mapex Saturn V build — the all-maple shell pack he used through his 2017–2024 tenure with Overkill, after building his reputation on the same platform across more than a decade with Shadows Fall, including the band\'s Grammy-nominated The War Within (2004).' },
           { q: 'What drum set does Jason Bittner use?', a: 'Jason Bittner\'s drum set centers on his Mapex Black Panther 14"x6.5" Brass snare, delivering the steel-edged crack that cuts through both Shadows Fall\'s metalcore arrangements and Overkill\'s dense thrash riffing, driven by a Mapex Falcon double pedal.' },
           { q: 'What cymbals does Jason Bittner play?', a: 'Jason Bittner plays Zildjian K and A Custom Series cymbals: 14" K Hi-Hats, 18" and 19" A Custom Crashes, a 21" K Custom Ride, and an 18" K China.' },
           { q: 'What snare does Jason Bittner use?', a: 'Jason Bittner\'s snare is a Mapex Black Panther 14"x6.5" Brass, delivering the steel-edged crack heard on The War Within (2004) and The Art of Balance (2002).' },
           { q: 'What sticks does Jason Bittner use?', a: 'Jason Bittner plays his own signature Promark Jason Bittner Signature 5BX drumsticks.' },
           { q: 'What bass drum pedal does Jason Bittner use?', a: 'Jason Bittner drives his sustained double-kick passages with a Mapex Falcon double pedal.' },
           { q: 'What drumheads does Jason Bittner use?', a: 'Jason Bittner uses Evans drumheads across his Mapex Saturn V kit.' },
-          { q: 'What band is Jason Bittner in?', a: 'Jason Bittner has drummed for Overkill since 2017, and previously drummed for Shadows Fall (2001-2015) and Flotsam and Jetsam (2013-2017).' },
-          { q: 'What hi-hats does Jason Bittner use?', a: 'Jason Bittner plays 14" Zildjian K Hi-Hats, part of the K and A Custom cymbal setup he has used across Shadows Fall\'s The War Within and his ongoing tenure with Overkill.' }
+          { q: 'What band is Jason Bittner in?', a: 'Jason Bittner is the drummer for Shadows Fall (2001–2015, and again since the band\'s December 2021 reunion show) and Category 7. He drummed for Overkill from 2017 to August 2024.' },
+          { q: 'What hi-hats does Jason Bittner use?', a: 'Jason Bittner plays 14" Zildjian K Hi-Hats, part of the K and A Custom cymbal setup he has used across Shadows Fall\'s The War Within and his 2017–2024 tenure with Overkill.' }
         ]
       },
       sources: {

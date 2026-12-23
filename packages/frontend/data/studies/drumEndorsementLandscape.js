@@ -749,7 +749,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 37,
           "name": "Jason Bittner",
           "slug": "jason-bittner",
-          "band": "ex-Shadows Fall / Overkill / Category 7",
+          "band": "Shadows Fall / Category 7 / ex-Overkill",
           "configString": "Zildjian K & A Custom Series (14\" K Hi-Hats, 18\" & 19\" A Custom Crashes, 21\" K Custom Ride, 18\" K China)"
         },
         {
@@ -1217,7 +1217,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 37,
           "name": "Jason Bittner",
           "slug": "jason-bittner",
-          "band": "ex-Shadows Fall / Overkill / Category 7",
+          "band": "Shadows Fall / Category 7 / ex-Overkill",
           "configString": "Promark Jason Bittner Signature 5BX"
         },
         {
@@ -1685,7 +1685,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "id": 37,
           "name": "Jason Bittner",
           "slug": "jason-bittner",
-          "band": "ex-Shadows Fall / Overkill / Category 7",
+          "band": "Shadows Fall / Category 7 / ex-Overkill",
           "configString": "Mapex Falcon Double Pedal"
         },
         {
@@ -1969,7 +1969,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
                 "id": 37,
                 "name": "Jason Bittner",
                 "slug": "jason-bittner",
-                "band": "ex-Shadows Fall / Overkill / Category 7",
+                "band": "Shadows Fall / Category 7 / ex-Overkill",
                 "genre": "Thrash Metal / Heavy Metal"
               }
             ]

@@ -29,7 +29,7 @@
 | [George Kollias](https://metalforge.io/cymbals/setups/george-kollias) | Nile | Zildjian A Custom Series |
 | [Igor Cavalera](https://metalforge.io/cymbals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Zildjian A Custom Series, adopted for the Cavalera Conspiracy era starting with "Inflikted" |
 | [Jaska Raatikainen](https://metalforge.io/cymbals/setups/jaska-raatikainen) | Children of Bodom | Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 17" & 18" A Custom Crashes, 20" K Custom Ride) |
-| [Jason Bittner](https://metalforge.io/cymbals/setups/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) |
+| [Jason Bittner](https://metalforge.io/cymbals/setups/jason-bittner) | Shadows Fall / Category 7 / ex-Overkill | Zildjian K & A Custom Series (14" K Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 18" K China) |
 | [Jay Weinberg](https://metalforge.io/cymbals/setups/jay-weinberg) | ex-Slipknot / Suicidal Tendencies | Zildjian (14" A New Beat Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 19" K China, 7" FX Break Bell) |
 | [Jocke Wallgren](https://metalforge.io/cymbals/setups/jocke-wallgren) | Amon Amarth | Zildjian A Custom & K Custom Series (14" A Custom Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride) |
 | [John Otto](https://metalforge.io/cymbals/setups/john-otto) | Limp Bizkit | Zildjian (13" A Custom Mastersound Hi-Hats, 16" & 17" A Custom Projection Crashes, 20" A Custom EFX, 20" FX Oriental Crash of Doom) |
@@ -78,4 +78,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Zildjian, 
 
 ---
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

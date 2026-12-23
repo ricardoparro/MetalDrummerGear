@@ -24,7 +24,7 @@
 - **[Blake Richardson](https://metalforge.io/drummer/blake-richardson)** (Between the Buried and Me)
 - **[Flo Mounier](https://metalforge.io/drummer/flo-mounier)** (Cryptopsy)
 - **[Ryan Van Poederooyen](https://metalforge.io/drummer/ryan-van-poederooyen)** (Devin Townsend Project)
-- **[Jason Bittner](https://metalforge.io/drummer/jason-bittner)** (ex-Shadows Fall / Overkill / Category 7)
+- **[Jason Bittner](https://metalforge.io/drummer/jason-bittner)** (Shadows Fall / Category 7 / ex-Overkill)
 - **[Travis Orbin](https://metalforge.io/drummer/travis-orbin)** (Darkest Hour / ex-Periphery)
 - **[Chris Turner](https://metalforge.io/drummer/chris-turner)** (Oceans Ate Alaska)
 - **[Mikkey Dee](https://metalforge.io/drummer/mikkey-dee)** (Scorpions / Motörhead)
@@ -61,4 +61,4 @@ A: MetalForge tracks all Evans drumheads used by professional metal drummers. Vi
 
 ---
 
-*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-12-22*
+*Source: [metalforge.io/gear/evans/all-drumheads/drummers-using](https://metalforge.io/gear/evans/all-drumheads/drummers-using) · Last updated: 2026-12-23*

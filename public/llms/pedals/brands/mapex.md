@@ -17,7 +17,7 @@
 
 | Drummer | Band | Pedal | Setup Page |
 |---------|------|-------|------------|
-| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
+| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | Shadows Fall / Category 7 / ex-Overkill | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
 
 Source: [Mapex — History](https://www.mapexdrums.com/history).
 
@@ -36,4 +36,4 @@ Source: [Mapex — History](https://www.mapexdrums.com/history).
 
 ---
 
-*Last updated: 2026-12-06 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*

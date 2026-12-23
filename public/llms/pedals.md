@@ -91,7 +91,7 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 | [Igor Cavalera](https://metalforge.io/pedals/setups/igor-cavalera) | Sepultura / Cavalera Conspiracy / Soulwax | Tama Iron Cobra | [Markdown](https://metalforge.io/llms/pedals/setups/igor-cavalera.md) |
 | [Inferno](https://metalforge.io/pedals/setups/inferno) | Behemoth | Monolit Czarcie Kopyto | [Markdown](https://metalforge.io/llms/pedals/setups/inferno.md) |
 | [Jaska Raatikainen](https://metalforge.io/pedals/setups/jaska-raatikainen) | Children of Bodom | Pearl Eliminator | [Markdown](https://metalforge.io/llms/pedals/setups/jaska-raatikainen.md) |
-| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | ex-Shadows Fall / Overkill / Category 7 | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
+| [Jason Bittner](https://metalforge.io/pedals/setups/jason-bittner) | Shadows Fall / Category 7 / ex-Overkill | Mapex Falcon | [Markdown](https://metalforge.io/llms/pedals/setups/jason-bittner.md) |
 | [Jay Weinberg](https://metalforge.io/pedals/setups/jay-weinberg) | ex-Slipknot / Suicidal Tendencies | DW 9000 Series | [Markdown](https://metalforge.io/llms/pedals/setups/jay-weinberg.md) |
 | [Jocke Wallgren](https://metalforge.io/pedals/setups/jocke-wallgren) | Amon Amarth | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/jocke-wallgren.md) |
 | [Joey Jordison](https://metalforge.io/pedals/setups/joey-jordison) | Slipknot | Pearl Demon Drive | [Markdown](https://metalforge.io/llms/pedals/setups/joey-jordison.md) |
@@ -127,4 +127,4 @@ A: For most metal styles, yes. Blast beats and constant sixteenth-note kick patt
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 - [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-12-22 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-23 · 55 drummers, 3 reference guides · Source: [MetalForge.io](https://metalforge.io)*

@@ -6,7 +6,7 @@ country: "Germany"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/hannes-grossmann"
 source: "https://metalforge.io"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # Hannes Grossmann — Drum Kit & Gear Setup
@@ -50,7 +50,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
 - **2007** — Joined Ron Jarzombek's Blotted Science project
 - **2009** — Released "Cosmogenesis" with Obscura, critical acclaim worldwide
 - **2011** — Released "Omnivium" with Obscura, solidifying the band's reputation
-- **2014** — Co-founded progressive death metal supergroup Alkaloid
+- **2014** — Publicly launched Alkaloid, the progressive death metal band he says he started with Morean in 2012
 - **2014** — Left Obscura to focus on Alkaloid and production work
 
 ## Style & Influences
@@ -147,7 +147,7 @@ A: Hannes Grossmann uses Evans drumheads across his DW Collectors kit.
 
 **Q: What band is Hannes Grossmann in?**
 
-A: Hannes Grossmann drums for Alkaloid (2014-present). He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).
+A: Hannes Grossmann drums for Alkaloid, which he started with Morean (in 2012 by his own account, 2013 according to the label Season of Mist) and launched publicly in July 2014. He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).
 
 **Q: What is Hannes Grossmann's musical background?**
 
@@ -225,4 +225,4 @@ Dated brand-endorsement timeline: [Hannes Grossmann's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-24 · Source: [MetalForge.io](https://metalforge.io)*

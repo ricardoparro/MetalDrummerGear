@@ -22355,3 +22355,44 @@ Seven slots left unused: each remaining lead needs a source opened first.
 4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*). Obscura start for Grossmann: root says 2008–2014, prose says late 2007 — open the Oct 2007 Blabbermouth announcement first.
 6. Carried list from the 01:xx entry, unchanged.
+
+## 2026-12-24 ~13:xx UTC run (bank-capped — 1 proposal filed: #12100)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12096/#12098/#12099 already `ai-fix`) → 23 after filing. Metrics fresh (13:02 UTC). Thursday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief (daily proposal limit reached). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,128 URLs (unchanged), 0 `/llms/**.md`, 19 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/drummer/art-cruz` (Googlebot UA): self-referencing canonical.
+- GSC 7d: 236 clicks / 18,679 impr / 1.26% / pos 8.3, unchanged. GA4: 1,138 sessions, 379 organic; Singapore 557 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR. The 49-impression guitar name row on `/guitar/synyster-gates` is unchanged and still under threshold.
+- Instrument table still 12-15..21: profiles 68 clicks vs 83, 2,769 impr; guitar 1 vs 1, 269 impr; homepage 57 views vs 72. Alert state unchanged (sitewide clicks/impressions level 1; profiles clicks level 1, impressions level 2). Same window as the last four entries; no cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### This run's question: Art Cruz's Prong and Winds of Plague years (carried lead 3)
+Opened and read: Blabbermouth 14 Jun 2021 (text pulled directly: "the 2018 departure of the band's drummer Art Cruz"; his first Prong show was the first Knotfest), Lambgoat 10 Dec 2015 ("Winds Of Plague rejoined by drummer Art Cruz"; item read through a summarizer, headline and date also on the Lambgoat band index), Loudwire 1 Aug 2012 (the split), Blabbermouth 9 Oct 2025 (2025 reunion shows with Cruz), Wikipedia Art Cruz and Prong (uncited on the points that matter; Prong's page gives both 2012 and 2014 for his start).
+- **#12100** Prong 2012–2019 → 2012–2018 in six data lines; the December 2015 Winds of Plague return added to two FAQ answers and the root band row. #9144 had moved these years to match an internal file; #12087 left them alone for lack of a source.
+- Said in the issue as not established: the end of the second Winds of Plague stint (2021 / 2022, both uncited — `extendedBios.js` already prints `2015-2021`, left as is); the month of the Prong exit; his replacement.
+- One error in my own issue body, corrected by comment: I listed a `gearPriceHistory.js` row without grepping it. The string is only in two `public/llms/gear-history` mirrors.
+- `public/llms/evolution/art-cruz.md` differs from its source (prints 2015–2021 and 2012–2018 where `drummerEvolution.js` has neither) — the mirror is hand-edited or stale. Noted in the issue; not filed separately.
+
+### Leads, not filed
+- The Art Cruz evolution era carries a quote sourced only as "Drum! Magazine Interview, 2021". Not searched. `drummerEvolution.js` has 75 quote sources of the form "… Interview, 20xx"; none checked. Related to founder-held #11173 (the /quotes feature) — a sample of five against real interviews is the next step before saying anything about the set.
+- Grossmann, Obscura: the search result for Blabbermouth "OBSCURA Announces New Drummer" gives 3 Oct 2007, starting with the Feb/Mar 2008 tour — article itself not opened. The repo says 2007 everywhere except `gearPriceHistory.js` ~7809, a price-timeline point labelled "Joins Obscura" at 2008 with "Departs Necrophagist" (he quit in March 2007, per #12096). One label on a price chart; not filed.
+
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12100 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Sample five `drummerEvolution.js` era quotes against the interview each one names.
+3. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*).
+6. Carried list from the 01:xx entry, unchanged.

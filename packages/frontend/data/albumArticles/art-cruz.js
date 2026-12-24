@@ -426,7 +426,7 @@ export const articles = {
       },
       {
         "era": "Prong Era",
-        "years": "2012-2019",
+        "years": "2012-2018",
         "albums": [
           "Songs from the Black Hole",
           "X – No Absolutes",

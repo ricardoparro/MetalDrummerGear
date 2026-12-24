@@ -11,7 +11,7 @@
 
 ## Gear Timeline
 
-### Winds of Plague (2008–2012) / Prong (2012–2019) Era
+### Winds of Plague (2008–2012) / Prong (2012–2018) Era
 
 - **Drums:** Entry-level maple/birch kits — various developing-years setups, 22" kick
 - **Snare:** Steel shell 14"x6.5"

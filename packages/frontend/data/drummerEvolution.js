@@ -11126,9 +11126,11 @@ export const DRUMMER_EVOLUTION = {
         endYear: 2019,
         description: 'Before Lamb of God, Art Cruz spent most of a decade in the deathcore and industrial-metal trenches. He powered Winds of Plague\'s symphonic deathcore assault through The Great Stone War, Against the World, and Blood of My Enemy, building the touring stamina and aggressive double-bass stamina that would later define his groove metal approach. A subsequent run with Tommy Victor\'s Prong (Songs from the Black Hole, X – No Absolutes, Zero Days) added industrial-metal precision and a different rhythmic vocabulary to his playing.',
         albums: ['The Great Stone War (2009)', 'Against the World (2011)', 'Zero Days (2017)'],
-        tours: ['Winds of Plague touring cycle 2008–2012', 'Prong club and festival dates 2012–2019'],
+        tours: ['Winds of Plague touring cycle 2008–2012', 'Prong club and festival dates 2012–2018'],
         evidence: [
           { label: 'zZounds · Art Cruz interview on his Crush kits and 13″×7″ snares (March 22, 2019)', url: 'https://blog.zzounds.com/2019/03/22/art-cruz-interview/' },
+          { label: 'Lambgoat · "Winds Of Plague rejoined by drummer Art Cruz" — joined 2008, left 2012, in Prong since, returning to Winds of Plague (December 10, 2015)', url: 'https://lambgoat.com/news/25813/winds-of-plague-rejoined-by-drummer-art-cruz/' },
+          { label: 'Blabbermouth · Tommy Victor on Art Cruz\'s 2018 departure from Prong for Lamb of God (June 14, 2021)', url: 'https://blabbermouth.net/news/prongs-tommy-victor-on-losing-drummer-art-cruz-to-lamb-of-god-it-was-a-dramatic-period' },
         ],
         image: null,
 
@@ -11180,7 +11182,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Winds of Plague (2008) — symphonic deathcore touring stamina built here',
           'The Great Stone War, Against the World, Blood of My Enemy — Winds of Plague catalog',
-          'Subsequent run in Tommy Victor\'s Prong (2012–2019) — Songs from the Black Hole, X – No Absolutes, Zero Days',
+          'Subsequent run in Tommy Victor\'s Prong (2012–2018) — Songs from the Black Hole, X – No Absolutes, Zero Days',
           'With Crush Drums since roughly 2010, by his own 2019 account — a Sublime maple kit at home and a 13"×7" hand-hammered brass snare',
         ],
 

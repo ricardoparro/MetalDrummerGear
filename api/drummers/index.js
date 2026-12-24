@@ -1561,8 +1561,8 @@ const drummers = [
     band: 'Lamb of God',
     bands: [
       { name: 'Lamb of God', period: '2019–present', current: true },
-      { name: 'Prong', period: '2012–2019', current: false },
-      { name: 'Winds of Plague', period: '2008–2012', current: false }
+      { name: 'Prong', period: '2012–2018', current: false },
+      { name: 'Winds of Plague', period: '2008–2012; rejoined 2015', current: false }
     ],
     genre: 'Groove Metal / Thrash Metal',
     country: 'USA',

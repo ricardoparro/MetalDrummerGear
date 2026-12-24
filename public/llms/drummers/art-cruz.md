@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/art-cruz"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-24"
 ---
 
 # Art Cruz — Drum Kit & Gear Setup
@@ -93,8 +93,8 @@ Art Cruz's drumming style combines powerful groove metal precision with the inte
 ## Band History
 
 - **Lamb of God** — 2019–present (current)
-- **Prong** — 2012–2019
-- **Winds of Plague** — 2008–2012
+- **Prong** — 2012–2018
+- **Winds of Plague** — 2008–2012; rejoined 2015
 
 ## Gear
 
@@ -152,7 +152,7 @@ A: Art Cruz uses Evans drumheads.
 
 **Q: What band is Art Cruz in?**
 
-A: Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2019) and Winds of Plague (2008-2012).
+A: Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2018) and Winds of Plague (2008-2012, rejoining in December 2015).
 
 **Q: How did Art Cruz join Lamb of God?**
 
@@ -241,4 +241,4 @@ Dated brand-endorsement timeline: [Art Cruz's endorsement history](https://metal
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-24 · Source: [MetalForge.io](https://metalforge.io)*

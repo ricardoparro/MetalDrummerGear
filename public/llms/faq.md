@@ -2602,7 +2602,7 @@ A: Art Cruz uses Evans drumheads.
 
 **Q: What band is Art Cruz in?**
 
-A: Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2019) and Winds of Plague (2008-2012).
+A: Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2018) and Winds of Plague (2008-2012, rejoining in December 2015).
 
 **Q: How did Art Cruz join Lamb of God?**
 

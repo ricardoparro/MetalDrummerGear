@@ -7737,7 +7737,7 @@ Before Lamb of God, Cruz built his reputation through extensive work with Winds 
           { q: 'What sticks does Art Cruz use?', a: 'Art Cruz uses Vic Firth American Classic 5B drumsticks.' },
           { q: 'What bass drum pedal does Art Cruz use?', a: 'Art Cruz drives his double bass patterns with a Trick Pro 1-V double pedal mounted on Gibraltar hardware.' },
           { q: 'What drumheads does Art Cruz use?', a: 'Art Cruz uses Evans drumheads.' },
-          { q: 'What band is Art Cruz in?', a: 'Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2019) and Winds of Plague (2008-2012).' },
+          { q: 'What band is Art Cruz in?', a: 'Art Cruz has been the drummer for Lamb of God since 2019, replacing Chris Adler; he previously played with Prong (2012-2018) and Winds of Plague (2008-2012, rejoining in December 2015).' },
           { q: 'How did Art Cruz join Lamb of God?', a: 'Art Cruz filled in for Chris Adler on Lamb of God\'s 2018 North American tour supporting Slayer\'s farewell run, a stint that led the band to make him their official drummer in 2019 after he learned Adler\'s notoriously complex catalog.' }
         ]
       },

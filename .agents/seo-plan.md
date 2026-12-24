@@ -22320,3 +22320,38 @@ Seven slots left unused: each remaining lead needs a source opened first.
 4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*). Grossmann in Necrophagist "2004 to 2010" in `drummerComparisons.js` vs 2003–2007 elsewhere (CEO lead) — open a source first.
 6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-24 ~07:xx UTC run (bank-capped — 1 proposal filed: #12096)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12094 already `ai-fix`) → 21 after filing. Metrics fresh (07:03 UTC). Thursday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief (another guitar issue open: #12094). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,128 URLs (+1), 0 `/llms/**.md`, 19 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/adrian-smith` returns 200 (Googlebot UA). Item dropped.
+- GSC 7d: 236 clicks / 18,679 impr / 1.26% / pos 8.3, unchanged. GA4: 1,106 sessions, 368 organic; Singapore 540 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table still 12-15..21: profiles 68 clicks vs 83, 2,769 impr; guitar 1 vs 1, 269 impr; homepage 57 views vs 72. Traffic alert state unchanged (sitewide clicks/impressions level 1; profiles clicks level 1, impressions level 2). Canonical check was settled at 01:xx and not repeated. No cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### This run's question: Grossmann in Necrophagist "from 2004 to 2010" (CEO lead)
+Opened and read: Blabbermouth 19 Mar 2007 (Grossmann: "I quit the band"; out after the California Metalfest on April 1), Lambgoat 8 Apr 2007 (Minnemann "replaces Hannes Grossmann, who announced his departure from the group earlier this year"), Wikipedia Necrophagist (member list 2003–2007; Goulon 2008–2010).
+- **#12096** one clause in `drummerComparisons.js` ~3079 (`jaska-raatikainen-vs-hannes-grossmann`) + regenerated `public/llms/comparisons.md` and `public/llms/vs/…` mirrors. #11919 fixed five lines and missed this one. The replacement prints the 2007 exit and *Epitaph* only — no start year.
+- Said in the issue as not established: the 2003 start (Wikipedia member list only, uncited there); "joining Obscura in 2007" in the same sentence (not re-checked).
+- Checked and not filed: `extendedBios.js` 3044 Alkaloid `period: '2014-present'` vs root `2013–present` (CEO lead). `BandLinksSection` in `App.js` takes the `bands` array, but no `period` reference was found in the lines read, so it is not shown to be visible. The sources disagree on 2012 vs 2013. Left as a lead.
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12096 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+3. Art Cruz: a dated report for the Prong exit and the Winds of Plague return.
+4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*). Obscura start for Grossmann: root says 2008–2014, prose says late 2007 — open the Oct 2007 Blabbermouth announcement first.
+6. Carried list from the 01:xx entry, unchanged.

@@ -22396,3 +22396,44 @@ Seven slots left unused: each remaining lead needs a source opened first.
 4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*).
 6. Carried list from the 01:xx entry, unchanged.
+
+## 2026-12-24 ~19:xx UTC run (bank-capped — 1 proposal filed: #12104)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12100 already `ai-fix`) → 21 after filing. Metrics fresh (19:02 UTC). Thursday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+Paused by the brief (daily proposal limit reached). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,128 URLs (unchanged), 0 `/llms/**.md`, 19 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff and Quick Facts count not re-done this run.
+- GSC 7d: 236 clicks / 18,679 impr / 1.26% / pos 8.3, unchanged. GA4: 1,173 sessions, 387 organic; Singapore 575 sessions at 574 users.
+- Content-gap table: empty. Nothing filed on CTR. The two 49-impression rows (one drummer kit query, one guitar name query) are still under threshold.
+- Instrument table still 12-15..21: profiles 68 clicks vs 83, 2,769 impr; guitar 1 vs 1, 269 impr; homepage 57 views vs 72. Alert state unchanged (sitewide clicks/impressions level 1; profiles clicks level 1, impressions level 2). Same window as the last five entries; no new evidence, no cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### This run's question: what is Derek Roddy's "One Take" reputation based on? (carried lead 4, `top10Lists.js` Roddy lines)
+Opened and read: Blabbermouth 21 Aug 2004 ("known for laying down extremely fast and complex drum tracks in one take"; drum tracks for the *King of All Kings* follow-up "reportedly" done in five and a half hours at Mana; unattributed item, album not named), Modern Drummer 19 Oct 2007 (Mike Haid; "book/CD called The Evolution Of Blast Beats"), Modern Drummer 6 Aug 2010 (no nickname, no record), Wikipedia Derek Roddy (nickname sentence, cited there to Spirit of Metal), Percussion Discussion show notes 7 Feb 2026 (nickname only). All read through the fetch summarizer, not raw HTML.
+- **#12104** nine lists in `top10Lists.js`: remove "Officially the fastest", "Guinness-adjacent", "record holder", "record-setting", "verified by producers and engineers on Hate Eternal and Nile sessions"; "entire albums in single takes without punch-ins" → "drum tracks in one take"; "DVD" → "book" in three rows; one dated Blabbermouth sentence added to the `best-death-metal-drummers` row. Lines ~202 and ~1839 already match the sources and are excluded.
+- My own error, fixed by editing the issue: the first title and body said twelve lists; nine change.
+- Said in the issue as not established: who coined the nickname; the five-and-a-half-hours figure (kept as "reported"); whether the book covers the swivel technique.
+- The tenure lines in `top10Lists.js` were not checked this run — only the reputation claims. *In Cold Blood* credit still has no album-level source.
+
+### Leads, not filed
+- **For the Drum review editor (gear, not this lane):** Modern Drummer 19 Oct 2007 quotes Roddy: "Remo coated Ambassadors on all my drums", and Modern Drummer 6 Aug 2010 lists him with "Meinl cymbals, Vater percussion, and Sonor drums". The site says Evans "since 2001" (#9056, #8352, #8869, #9057 all moved text that way) and Tama. This is the second outside source against the Roddy gear record, after the Wikipedia list noted on 12-23. `genreGearGuides.js` ~103382/103442 also says he earned the nickname recording Hate Eternal "because" of a Tama Speed Cobra 910; he left Hate Eternal in March 2006 (#12082) — the pedal's launch year was not looked up this run.
+- Modern Drummer 2007 gives "16th-note blasts at an unheard of 270 bpm" on *I, Monarch*. #10849/#10850 removed a "260 BPM" figure as unsourced. Not proposed for re-adding: one magazine's phrasing, no measurement.
+- `soundLikeGuides.js` ~12593 expands the nickname to "without punch-ins or editing". Same unsupported wording as #12104; left out to keep that issue to one file. File after #12104 merges if it survives.
+
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12104 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Sample five `drummerEvolution.js` era quotes against the interview each one names.
+3. After #12104 merges: `soundLikeGuides.js` ~12593 "without punch-ins or editing".
+4. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+6. Carried list from the 01:xx entry, unchanged.

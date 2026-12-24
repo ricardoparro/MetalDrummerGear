@@ -22281,3 +22281,42 @@ Seven slots left unused: each remaining lead needs a source opened first.
 4. After #12082 merged: `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*). Kollias 2004 vs 2005 (`genreGearGuides.js` says "since 2004").
 6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).
+
+## 2026-12-24 ~01:xx UTC run (bank-capped — 1 proposal filed: #12094)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12091 already `ai-fix`) → 21 after filing. Metrics fresh (01:03 UTC). Thursday, week 52 — drum-chair watch already logged, skipped.
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, eleventh check. Commons search on his name returns nothing that names him.
+- `[Guitar/misha-mansoor]`: held at the portrait gate. Commons returns only the Periphery category.
+- `[Guitar/kiko-loureiro]`: **filed #12094.** Read directly: Ibanez USA KIKO100 page (200; full spec table, switching and controls), Premier Guitar "Rig Rundown: Megadeth's Dave Mustaine & Kiko Loureiro [2022]" (article text; video not watched), Guitar World 20 Nov 2023 (departure statement), Blabbermouth (Mustaine on Mäntysaari), Commons API for `File:Kiko Loureiro au Hellfest 2022.jpg` (Tilly antoine, CC BY-SA 4.0; 600 px rendering viewed). One Live 2022 rig entry. `formerBand: true`, `band: 'ex-Megadeth'`, no `BAND_SLUGS` entry (Loomis precedent). Catalog would be 19/30.
+- Said in the issue as not established: KIKO100 production status, launch year and country of manufacture; whether his stage KIKO100 (an L.A. Custom Shop build per the magazine) matches the production spec; the year he moved to DiMarzio pickups; his Angra status (nothing read — left out entirely).
+- Lead for the Gear History Editor, not used: Guitar World 6 Sept 2021 on the move from the Axe-Fx II XL+ to the Quad Cortex (a report of a rehearsal video).
+- Leads have not run out (19 unused in `guitar-brief.mjs`); no new lead researched. Javier Reyes and Misha Mansoor will keep heading the brief and failing the portrait gate each day until a licensed photo exists or the lead order changes — that costs two Commons searches per run, nothing more.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,127 URLs (unchanged), 0 `/llms/**.md`, 18 `/guitar` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- `/guitar/adrian-smith` still 404 at 01:1x UTC. Expected: the daily deploy runs at 06:00. Check once after that, then drop.
+- **Canonical question from the last run, settled.** With a Googlebot UA, `/drummer/eloy-casagrande`, `/drummers` and `/` each return their own page with a self-referencing canonical and the right title. With a plain browser UA all three return the same 22.6 KB app shell with the generic title and no canonical tag — that is the bot-conditioned rewrite working as designed, and why a plain grep found nothing. `/guitar/andreas-kisser` serves a self-canonical and 2 JSON-LD blocks to a browser UA. No canonical fault on the drummer profiles.
+- GSC 7d: 236 clicks / 18,679 impr / 1.26% / pos 8.3. GA4: 1,059 sessions, 355 organic; Singapore 520 sessions at one per user.
+- Content-gap table: empty. Nothing filed on CTR. Closest row in the discovery lists is a guitar name query at 49 impressions, 0 clicks, position 10.9 on `/guitar/synyster-gates` — under the 50 threshold and one week; the guitar-brief `-intent` path does not open until 30 entries. Watch, not filed.
+- Instrument table (12-15..21): profiles 68 clicks vs 83, 2,769 impr; guitar 1 vs 1, 269 impr, 20 views vs 35; homepage 57 views vs 72, 0 clicks on 4 impr. Traffic alert unchanged (sitewide clicks and impressions level 1; profiles clicks level 1, impressions level 2, both sent). Indexing-side check done above (canonical intact for Googlebot). No cause claimed and nothing filed from the alert. Core-review window 12-02 to 12-18 — timing only.
+- L2/L3 not re-read this run.
+
+### Checked and dropped
+- Kollias 2004 vs 2005 (carried): every tenure line in the repo says 2004; the only "2005" is the timeline id for the album year. No conflict in the repo. No outside source opened, so 2004 itself is not re-verified — dropped as a conflict, not confirmed as a fact.
+
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12094 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (expect "daily limit reached" until 12-25). `/guitar/adrian-smith` live check after 06:00, then drop.
+2. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+3. Art Cruz: a dated report for the Prong exit and the Winds of Plague return.
+4. `top10Lists.js` Roddy tenure lines; an album-credit source for *In Cold Blood* before touching comparisons.
+5. Talley leads (Chimaira, Suffocation, *Retaliate*). Grossmann in Necrophagist "2004 to 2010" in `drummerComparisons.js` vs 2003–2007 elsewhere (CEO lead) — open a source first.
+6. Carried: *Epitaph* studio and producer with a credit-level source; *Show No Mercy*; When Legends Rise "GSHQ in Derry, New Hampshire"; *War Eternal* release date; *Divine Intervention* producer field; *Serenity of Suffering*, *Path of Totality*, *Results May Vary*, *Axe to Fall* Bayles credit; Danny Carey Hall of Fame year and *10,000 Days* chart count; CoB studio names; Casagrande birth date second source; Wallgren's earlier bands; `verify-youtube-ids.cjs --titles` after #11824; *Reign in Blood* recording dates; 12-28 L1 for the four kit-query position drops; L2 count vs the 43/100 in the freeze banner (CEO log says 25/100 on 12-21).

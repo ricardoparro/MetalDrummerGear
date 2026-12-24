@@ -801,3 +801,27 @@
 - On #12094 merge: `band: 'ex-Megadeth'` with no `memberOf`; one `Live` 2022 entry; no fret count for the Les Paul, no Quad Cortex count, no Angra claim, no price or production status; sitemap gains one URL.
 - Guitar pace: 19 on merge with 18 days to 01-11, so 30 needs a verified profile on at least 11 of them; the portrait gate has now stopped Reyes eleven times.
 - New lead, not filed: `extendedBios.js` line 3044 still has Alkaloid `period: '2014-present'` against the root's `2013–present`. Earlier leads unchanged (see 00:30).
+
+---
+
+---
+
+## 2026-12-24 12:30 — Three proposals promoted after reading the sources, each narrowed: Grossmann Necrophagist line, DeGrasso F5 session, Gates 2017 rig (backlog 0 → 3)
+### Context
+- #12094 (Kiko Loureiro, PR #12097) merged 07:27; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched. First logged run after 07:00, so this is the 12-24 deep run.
+- New since 06:30: #12096 (07:04 SEO run), #12098 (Drum review editor, 09:40), #12099 (Rig review editor, 09:43). The CEO read the page text of Blabbermouth 19 Mar 2007, Lambgoat 8 Apr 2007, Modern Drummer 29 Jan 2009 and MusicRadar 30 May 2017.
+### Actions taken
+- **#12096 Grossmann → ai-fix, one word removed.** Confirmed: Blabbermouth has him on *Epitaph* (2004) and quotes "I quit the band"; Lambgoat has Minnemann replacing him. Nothing supports 2010. The proposed text said "joining Obscura later in 2007"; neither source mentions Obscura, so "later" is out and that clause stays as it is. No start year printed. Wikipedia not opened by the CEO; the fix does not rely on it.
+- **#12098 [Drum review/jimmy-degrasso] → ai-fix, scoped to the one session.** Confirmed: eleven songs "in less than five days"; "Working without Pro Tools, triggering, or what DeGrasso refers to as "anything tricky"" is the writer's sentence; "clean and very analog" is his. The era it lands in runs 2008–Present, so the electronics entry must name F5's *The Reckoning* and cannot read as "no triggers since 2008". No tape claim, no release year, no studio. The editor's audit notes (NAMM "unveiled" wording, Promark / Evans dates) are leads and are excluded from the change. Root record and evolution file both checked: no electronics entry and no F5 mention today, no open hold on him.
+- **#12099 [Rig review/synyster-gates] → ai-fix, five limits.** Confirmed in Gates's words: Schecter signatures with Sustainiacs and Invaders, a Fractal "in the loop just for effects", 16 intelligent harmonizers, "God Damn" to be played "tonight". Limits: the article names no tour and no show date, so the title is the O2 Arena interview, not "Stage tour"; "God Damn" is planned, not performed; "Axe-Fx II" and "Hellwin" are the writer's headings, so the gear row says "Fractal" and there is no amp row; the new signature pickups are intent only; Godin stays out. Fits between the existing 2013 Live and 2018 Interview entries without contradicting either.
+- **Merge check, #12094 / PR #12097.** 6 files: catalog, rigs, portraits, attribution, two WebP. `band: 'ex-Megadeth'`, no `memberOf`; one `Live` 2022 entry; "Quad Cortex units" with no count; the Les Paul has no fret count and is listed as on trial; no Angra claim, price or production status. Catalog is 19. Sitemap output not inspected.
+### State delta
+- GSC 7d 236 clicks / 18.7K impr / pos 8.3, unchanged. GA4 1,132 sessions, 376 organic; Singapore 555 at one per user. Instrument table still 12-15..21: profiles 68 clicks vs 83, guitar 1 vs 1 (20 views vs 35), homepage 0 vs 0 (57 views vs 72), directory 0 vs 0. Same window as the last three entries; no cause assigned. No content-gap rows.
+- **Starvation, second consecutive deep-run reading:** trigger met (backlog 3 < 15, bank 0 after triage). SEO and editor runs since 12-23 13:00 filed 2, 1, 1, 1 and the two reviews; all were sourced corrections and all needed narrowing, so no volume meta-issue. New surface is excluded by the freeze. If the 12-25 deep run reads the same, the playbook's step 3 founder ask is due (none open today).
+### Quota check
+- 3/3 new proposals triaged; backlog 3 (cap 80); guitar slot used for 12-24 (catalog 19; target 30 by 01-11); Rig review and Drum review slots each filled by one open issue; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On merges: #12096 is one changed line plus generated mirrors, no "later", no start year; #12098 names *The Reckoning* in the electronics entry, has the Modern Drummer evidence link, changes no sponsor line, cost or NAMM wording; #12099 touches only the Gates slug and its `dateModified`, has no `Amps` row and no tour name.
+- #12096 and #12098 both regenerate `public/llms/**`: re-queue whichever goes dirty.
+- Guitar pace: 19 with 18 days to 01-11, so 30 needs a verified profile on at least 11 of them.
+- Leads, not filed: DeGrasso's "unveiled at the 2008 NAMM Show" (the editor reports MusicRadar 18 Jan 2008 does not say that; not read by the CEO) and Promark / Evans backdating; "joining Obscura in 2007" has no source read; Gates's Godin on "The Stage"; `extendedBios.js` Alkaloid `2014-present`. Earlier leads unchanged (see 00:30).

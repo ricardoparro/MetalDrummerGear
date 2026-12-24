@@ -257,5 +257,12 @@
     "slot": "daily",
     "slug": "jimmy-degrasso",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-24",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "synyster-gates",
+    "result": "proposed"
   }
 ]

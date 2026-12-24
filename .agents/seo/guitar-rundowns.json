@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-24/early",
+  "window": "2026-12-24/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -501,6 +501,62 @@
     },
     {
       "id": "AxeCbDukOK4",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "ATdH8TIAKC0",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "hle37NE5MfI",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "-UmHj59xFnk",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "pTNU7dPcSSs",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "mmhcjLiSswE",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "O7vzOjzn0Mw",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "g9sS7xaYw5k",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "uEglYUb8TL8",
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-24",

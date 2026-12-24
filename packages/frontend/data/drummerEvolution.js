@@ -21556,6 +21556,9 @@ export const DRUMMER_EVOLUTION = {
         description: 'Pearl unveiled DeGrasso\'s own JD1455 signature snare — a 14x5.5" hammered brass shell with gold-plated hardware, built for the cut and authority loud, amplified rock and metal demands — at the 2008 NAMM Show. He carried the snare and his existing Sabian, Promark, and Evans relationships through a second Alice Cooper stint (2008-2010) and later touring/recording work with Dokken, Black Star Riders, and Ratt.',
         albums: ['Session and touring work with Alice Cooper (2008-2010), Dokken, Black Star Riders, and Ratt — no single studio album defines this period'],
         tours: ['Alice Cooper touring lineup (2008-2010)', 'Dokken, Black Star Riders, and Ratt touring dates'],
+        evidence: [
+          { label: 'Modern Drummer · Jimmy DeGrasso on tracking F5’s The Reckoning (web feature, 29 January 2009)', url: 'https://www.moderndrummer.com/2009/01/jimmy-degrasso-2/' },
+        ],
         image: null,
 
         gear: {
@@ -21593,6 +21596,12 @@ export const DRUMMER_EVOLUTION = {
             item: 'Evans',
             details: 'Standard head package',
             notes: 'Unchanged from his Megadeth years.',
+            change: null,
+          },
+          electronics: {
+            item: 'No triggering on F5\'s "The Reckoning" (studio session, per Modern Drummer, January 2009)',
+            details: 'Modern Drummer reports he tracked the album\'s eleven songs in less than five days, working without Pro Tools or triggering',
+            notes: 'Applies to this one F5 studio session only, not to his live rigs or other records. The no-triggering wording is the magazine\'s; DeGrasso\'s own words are that he avoided "anything tricky" and that the drums are "clean and very analog". The article names no kit, snare, cymbals, heads, sticks or studio for the session.',
             change: null,
           },
         },

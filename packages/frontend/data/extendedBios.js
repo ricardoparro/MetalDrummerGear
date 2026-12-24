@@ -3065,7 +3065,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
           { year: '2007', event: 'Joined Ron Jarzombek\'s Blotted Science project' },
           { year: '2009', event: 'Released "Cosmogenesis" with Obscura, critical acclaim worldwide' },
           { year: '2011', event: 'Released "Omnivium" with Obscura, solidifying the band\'s reputation' },
-          { year: '2014', event: 'Co-founded progressive death metal supergroup Alkaloid' },
+          { year: '2014', event: 'Publicly launched Alkaloid, the progressive death metal band he says he started with Morean in 2012' },
           { year: '2014', event: 'Left Obscura to focus on Alkaloid and production work' }
         ]
       },
@@ -3141,7 +3141,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
           { q: 'What sticks does Hannes Grossmann use?', a: 'Hannes Grossmann uses Vic Firth American Classic 5B drumsticks.' },
           { q: 'What bass drum pedal does Hannes Grossmann use?', a: 'Hannes Grossmann drives his blast-beat and odd-subdivision bass drum patterns with a DW 9000 Series double pedal.' },
           { q: 'What drumheads does Hannes Grossmann use?', a: 'Hannes Grossmann uses Evans drumheads across his DW Collectors kit.' },
-          { q: 'What band is Hannes Grossmann in?', a: 'Hannes Grossmann drums for Alkaloid (2014-present). He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).' },
+          { q: 'What band is Hannes Grossmann in?', a: 'Hannes Grossmann drums for Alkaloid, which he started with Morean (in 2012 by his own account, 2013 according to the label Season of Mist) and launched publicly in July 2014. He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).' },
           { q: 'What is Hannes Grossmann\'s musical background?', a: 'Hannes Grossmann holds a degree in classical percussion and music theory, training that informs the jazz-influenced ghost notes and polyrhythmic precision he brings to technical death metal with Necrophagist, Obscura, and Alkaloid.' }
         ]
       },

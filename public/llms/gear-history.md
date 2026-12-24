@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-23 · 71 drummers covered
+> Last updated: 2026-12-24 · 71 drummers covered
 
 ---
 
@@ -1178,7 +1178,7 @@ Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig th
 - 2008: $7,800 (Joins Obscura) — Departs Necrophagist; establishes Tama Starclassic / Meinl Byzance rig with new band
 - 2009: $8,907 (Original Purchase) — Cosmogenesis recorded — full Tama Starclassic / Meinl Byzance rig documented
 - 2011: $9,315 (Omnivium era) — Same Tama / Meinl configuration carried into Obscura's second album
-- 2014: $9,315 (Departs Obscura) — Left the band; continues with Alkaloid, co-founded in 2014
+- 2014: $9,315 (Departs Obscura) — Left the band; continues with Alkaloid, announced publicly that July
 - 2026: $13,606 (Current adjusted) — Inflation-adjusted value of the 2009 Cosmogenesis-era setup
 
 **Sources:**

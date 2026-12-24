@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-23
+# Last Updated: 2026-12-24
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -8991,7 +8991,7 @@ Grossmann first gained international recognition as the drummer for Necrophagist
 - 2007: Joined Ron Jarzombek's Blotted Science project
 - 2009: Released "Cosmogenesis" with Obscura, critical acclaim worldwide
 - 2011: Released "Omnivium" with Obscura, solidifying the band's reputation
-- 2014: Co-founded progressive death metal supergroup Alkaloid
+- 2014: Publicly launched Alkaloid, the progressive death metal band he says he started with Morean in 2012
 - 2014: Left Obscura to focus on Alkaloid and production work
 
 ### Current Gear
@@ -9086,7 +9086,7 @@ A: Hannes Grossmann drives his blast-beat and odd-subdivision bass drum patterns
 A: Hannes Grossmann uses Evans drumheads across his DW Collectors kit.
 
 **Q: What band is Hannes Grossmann in?**
-A: Hannes Grossmann drums for Alkaloid (2014-present). He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).
+A: Hannes Grossmann drums for Alkaloid, which he started with Morean (in 2012 by his own account, 2013 according to the label Season of Mist) and launched publicly in July 2014. He previously drummed for Necrophagist, Obscura (2007-2014), Blotted Science and Hate Eternal (2015-2018, recording Upon Desolate Sands).
 
 **Q: What is Hannes Grossmann's musical background?**
 A: Hannes Grossmann holds a degree in classical percussion and music theory, training that informs the jazz-influenced ghost notes and polyrhythmic precision he brings to technical death metal with Necrophagist, Obscura, and Alkaloid.
@@ -24047,4 +24047,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-23
+# Generated: 2026-12-24

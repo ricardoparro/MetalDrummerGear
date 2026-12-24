@@ -26,7 +26,7 @@ Children of Bodom's Jaska Raatikainen vs Alkaloid's Hannes Grossmann — melodic
 
 ## Playing Style
 
-Jaska Raatikainen co-founded Finnish melodic death metal band Children of Bodom in 1993 and remained its sole drummer for the band's entire 26-year run, anchoring the neoclassical melodic death metal sound across albums from "Hatebreeder" (1999) through the band's 2019 farewell "Hexed." Hannes Grossmann built his reputation in German technical death metal, drumming for Necrophagist from 2004 to 2010, joining Obscura in 2007, and co-founding polyrhythm-heavy Alkaloid in 2014, bringing classical composition training into extreme metal's most mathematically demanding subgenre.
+Jaska Raatikainen co-founded Finnish melodic death metal band Children of Bodom in 1993 and remained its sole drummer for the band's entire 26-year run, anchoring the neoclassical melodic death metal sound across albums from "Hatebreeder" (1999) through the band's 2019 farewell "Hexed." Hannes Grossmann built his reputation in German technical death metal, drumming for Necrophagist from 2004 to 2010, joining Obscura in 2007, and co-founding polyrhythm-heavy Alkaloid (launched 2014), bringing classical composition training into extreme metal's most mathematically demanding subgenre.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: Hannes Grossmann plays with an open-handed setup and is known for clean, arti
 
 ---
 
-*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-24 · Source: [MetalForge.io](https://metalforge.io)*

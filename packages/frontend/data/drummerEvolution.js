@@ -18765,7 +18765,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Obscura',
     totalYearsActive: '2004-Present',
     profileImage: '/images/drummers/hannes-grossmann.webp',
-    summary: 'Hannes Grossmann brought classical percussion training and jazz-informed dynamics into technical death metal, first with Necrophagist\'s genre-defining "Epitaph" (2004), then with Obscura, which he joined in late 2007 and where "Cosmogenesis" (2009) and "Omnivium" (2011) established his open-handed, polyrhythmically sophisticated style. He left Obscura in July 2014 and has continued with the progressive death metal supergroup Alkaloid, which he co-founded in 2014, carrying the DW Collectors Series / Meinl Byzance rig documented across his current work.',
+    summary: 'Hannes Grossmann brought classical percussion training and jazz-informed dynamics into technical death metal, first with Necrophagist\'s genre-defining "Epitaph" (2004), then with Obscura, which he joined in late 2007 and where "Cosmogenesis" (2009) and "Omnivium" (2011) established his open-handed, polyrhythmically sophisticated style. He left Obscura in July 2014 and has continued with the progressive death metal supergroup Alkaloid, which he co-founded and launched publicly that month, carrying the DW Collectors Series / Meinl Byzance rig documented across his current work.',
 
     eras: [
       {
@@ -19042,7 +19042,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What bands has Hannes Grossmann played in?',
-        a: 'Hannes Grossmann drummed for Necrophagist (2003–2007), was a member of Obscura (late 2007–July 2014), played on Blotted Science\'s 2011 EP The Animation of Entomology, co-founded the progressive death metal supergroup Alkaloid in 2014, which he continues today, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
+        a: 'Hannes Grossmann drummed for Necrophagist (2003–2007), was a member of Obscura (late 2007–July 2014), played on Blotted Science\'s 2011 EP The Animation of Entomology, co-founded the progressive death metal supergroup Alkaloid (publicly launched in July 2014), which he continues today, and recorded Upon Desolate Sands (2018) with Hate Eternal (2015–2018).',
       },
       {
         q: 'Did Hannes Grossmann play on Necrophagist\'s Epitaph?',

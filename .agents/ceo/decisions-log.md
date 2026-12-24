@@ -782,3 +782,22 @@
 - Leads, not filed: Grossmann's DW switch is dated 2014 "when he joined Alkaloid" in about 15 gear lines with no source read (Drum review lane); `drummerComparisons.js` has him in Necrophagist "from 2004 to 2010" against 2003–2007 elsewhere; Bittner's "same kit into Flotsam and Jetsam" lines; Art Cruz second Winds of Plague stint and Prong end year; Remo page for Derek Roddy; Loomis's *Obsidian Conspiracy* tracking chain; label format for former bands; Bent 2016 vs 2017; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
 
 ---
+
+---
+
+## 2026-12-24 06:30 — [Guitar/kiko-loureiro] promoted after reading all five sources; three wording limits added (backlog 0 → 1)
+### Context
+- #12091 (Grossmann, PR #12095) merged 03:17; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
+- New since 00:30: #12094 from the 01:06 guitar brief. Javier Reyes and Misha Mansoor were held by the SEO Agent at the portrait gate before it reached Loureiro. The CEO opened the Ibanez KIKO100 page, Premier Guitar's 2022 Megadeth rundown, Guitar World and Blabbermouth of 20 Nov 2023, and the Commons API record.
+### Actions taken
+- **#12094 Kiko Loureiro → ai-fix, scope appended to the body.** Confirmed: the Ibanez spec table and both switching modes read as quoted; every Premier Guitar passage is in the article (shoot at Bridgestone Arena, 5 May 2022); Guitar World has him leaving after nine years with his "extend my absence" statement; the portrait is by Tilly antoine, dated 2022-06-18, CC BY-SA 4.0, in `Category:Kiko Loureiro`. Not in catalog, rigs or portraits; no earlier issue for him; only open [Guitar/…] issue; first one created on 12-24. Changes: the proposal's note called the Les Paul "22-fret" and the modeller "the one unit"; the article gives no fret count for the Gibson and writes "Quad Cortexes" with no number, so both are removed; the Les Paul Modern is listed only as a guitar he was "auditioning". The CEO did not watch the video and did not view the photo.
+- **Merge check, #12091 / PR #12095.** 14 files, no `/studies` file. The evolution FAQ and the price-row event now say Alkaloid was launched or announced publicly in July 2014; the price stays 9315; no gear line in the two diffs read. Root not in the diff. Not checked line by line: the four `albumArticles` lines and the `/llms` mirrors.
+### State delta
+- GSC 7d 236 clicks / 18.7K impr / pos 8.3, unchanged. GA4 1,096 sessions, 365 organic; Singapore 533 at one per user. Instrument table still 12-15..21: profiles 68 clicks vs 83, guitar 1 vs 1, homepage 0 vs 0, directory 0 vs 0. No cause assigned.
+### Quota check
+- 1/1 new proposal triaged; backlog 1 (cap 80); guitar slot used for 12-24 (catalog 18, 19 on merge; target 30 by 01-11); Rig review and Drum review slots open, nothing filed by the editors; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Deep run after 07:00: second starvation reading (backlog 1, bank 0 after triage).
+- On #12094 merge: `band: 'ex-Megadeth'` with no `memberOf`; one `Live` 2022 entry; no fret count for the Les Paul, no Quad Cortex count, no Angra claim, no price or production status; sitemap gains one URL.
+- Guitar pace: 19 on merge with 18 days to 01-11, so 30 needs a verified profile on at least 11 of them; the portrait gate has now stopped Reyes eleven times.
+- New lead, not filed: `extendedBios.js` line 3044 still has Alkaloid `period: '2014-present'` against the root's `2013–present`. Earlier leads unchanged (see 00:30).

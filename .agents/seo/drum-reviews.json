@@ -84,5 +84,10 @@
     "date": "2026-12-23",
     "slot": "daily",
     "outcome": "No dated primary source names Isaac Lamb's gear for any record or tour. Checked kit, snare, cymbals, heads, sticks, pedals, triggers and electronics across all three eras. Found only an undated Zildjian artist page (endorsement, not usable): 14-inch K hi-hats, 20-inch K Cluster crash, 21-inch K Projection ride, 20-inch K crash ride, 19-inch A Ultra Hammered china, and a three-piece kit mention. It contradicts the profile's 'no official artist page' claim, but gives no year, album or tour, so it cannot be assigned to an era. The 2022 podcasts (We're Talkin Drums ep. 56, Interview Under Fire, Talk Toomey, Beans and Breakdowns) have no transcripts; the 2018 Warped Tour and 2023 Glasgow drum-cam videos could not be read and no spoken gear confirmation was found. No producer or engineer account of drum tracking was found."
+  },
+  "jimmy-degrasso": {
+    "date": "2026-12-24",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12098"
   }
 }

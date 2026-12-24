@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-24/early",
+  "window": "2026-12-24/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -593,6 +593,13 @@
     {
       "id": "e5Ye2iY4X08",
       "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "xCQAQDsGyec",
+      "slug": "mario-duplantier",
       "added": "2026-12-24",
       "checked": "2026-12-24",
       "status": "pending"

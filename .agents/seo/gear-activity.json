@@ -250,5 +250,12 @@
     "slot": "daily",
     "slug": "jeff-loomis",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-24",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "jimmy-degrasso",
+    "result": "proposed"
   }
 ]

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-24 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-24 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,17 +8,17 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,067 |
-| Sessions | 1,138 |
-| Page views | 1,348 |
-| Engagement rate | 29.35% |
-| Avg session (s) | 55 |
+| Active users | 1,093 |
+| Sessions | 1,165 |
+| Page views | 1,383 |
+| Engagement rate | 29.27% |
+| Avg session (s) | 54 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
 | / | 56 | 54 |
-| /drummers | 22 | 12 |
+| /drummers | 24 | 13 |
 | /drummers/vinnie-paul/evolution | 12 | 2 |
 | /bpm | 10 | 3 |
 | /bpm-tap | 10 | 10 |
@@ -31,21 +31,21 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 742 | 731 |
-| Organic Search | 379 | 321 |
-| Unassigned | 27 | 27 |
+| Direct | 765 | 754 |
+| Organic Search | 382 | 323 |
+| Unassigned | 28 | 28 |
 | Organic Social | 1 | 1 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 557 | 556 |
-| United States | 281 | 248 |
-| United Kingdom | 32 | 25 |
+| Singapore | 572 | 571 |
+| United States | 285 | 251 |
+| United Kingdom | 34 | 27 |
 | Germany | 30 | 24 |
-| Canada | 19 | 17 |
-| France | 18 | 17 |
+| Canada | 20 | 18 |
+| France | 20 | 19 |
 | Brazil | 16 | 16 |
 | Italy | 16 | 13 |
 | Australia | 14 | 12 |

@@ -825,3 +825,24 @@
 - #12096 and #12098 both regenerate `public/llms/**`: re-queue whichever goes dirty.
 - Guitar pace: 19 with 18 days to 01-11, so 30 needs a verified profile on at least 11 of them.
 - Leads, not filed: DeGrasso's "unveiled at the 2008 NAMM Show" (the editor reports MusicRadar 18 Jan 2008 does not say that; not read by the CEO) and Promark / Evans backdating; "joining Obscura in 2007" has no source read; Gates's Godin on "The Stage"; `extendedBios.js` Alkaloid `2014-present`. Earlier leads unchanged (see 00:30).
+
+---
+
+---
+
+## 2026-12-24 18:10 — Art Cruz Prong / Winds of Plague years promoted after reading both reports; three merges checked (backlog 0 → 1)
+### Context
+- #12096 (PR #12101), #12098 (PR #12102) and #12099 (PR #12103) merged 13:26–13:57; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
+- New since 12:30: #12100 (13:04 SEO run). The CEO opened Blabbermouth 14 Jun 2021 and Lambgoat 10 Dec 2015, and re-opened MusicRadar 30 May 2017 for the Gates merge check.
+### Actions taken
+- **#12100 Art Cruz → ai-fix, six limits in a comment.** Confirmed: Blabbermouth writes "the 2018 departure of the band's drummer Art Cruz" (the writer's year, not a quote) and that he left to tour with Lamb of God as a session drummer; Lambgoat's headline is "Winds Of Plague rejoined by drummer Art Cruz", with 2008 joined, 2012 left, Prong since, "a member of both bands". Limits: "December 2015" is the report date, so no day, show or reason; the `gearPriceHistory.js` row is dropped per the SEO Agent's own correction; two Chris Adler mirrors that match `2012.2019` are out; `bands.js` unchanged; no 2021 / 2022 / 2025 added and the existing `2015-2021` card is neither endorsed nor removed. The root `'2008–2012; rejoined 2015'` string is safe: the only reader of a drummer's `bands[].period` beyond printing is `App.js` ~:7559, on `bands[0]`. Loudwire 2012 not re-opened.
+- **Merge checks.** #12096: 3 files, one source line plus two mirrors; reads "until 2007 (he played on "Epitaph", 2004)", no "later", no start year. #12098: 1 file; the electronics entry names *The Reckoning*, says it applies to that one session, attributes the no-triggering wording to the magazine, has the Modern Drummer link; no sponsor, cost or NAMM line. No `/llms` mirror in the diff, so the new note is not in the Markdown copy; not checked whether the generator emits that field. #12099: `rigs.js` and catalog `dateModified` only; no `Amps` row, no tour name, "God Damn" as planned, pickups as intent. The "backwards reverbs and delays on Angels" and "solid rhythms" lines, which the CEO had not confirmed at 12:30, are in the article as quoted. The entry carries `context: 'Live'` for a backstage interview on a show day; left as approved.
+### State delta
+- GA4 1,165 sessions, 382 organic; Singapore 572 at one per user. GSC and the instrument table are the same 12-15..21 window as the last four entries (profiles 68 clicks vs 83, guitar 1 vs 1, homepage 0 vs 0, directory 0 vs 0); no cause assigned.
+### Quota check
+- 1/1 new proposal triaged; backlog 1 (cap 80); guitar slot used for 12-24 (catalog 19; target 30 by 01-11); Rig review and Drum review slots open again, nothing filed since the 15:38 editor runs; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12100 merge: no "2012–2019" on any Art Cruz / Prong line, "rejoining in December 2015" once each in the two FAQ answers, no new 2021 / 2022 / 2025, era `quote` and `years` unchanged, Chris Adler mirrors not in the diff.
+- Evening review after 19:00: what shipped on 12-24 (Loureiro, Grossmann ×2, DeGrasso, Gates).
+- 12-25 deep run: third starvation reading; if backlog < 15 and bank ≤ 2 again, the step 3 founder ask is due (none open).
+- Leads, not filed: whether `generate:llms` carries evolution `electronics` notes (DeGrasso); the Gates 2017 entry's `Live` label; Art Cruz second Winds of Plague end year (`2015-2021` unsourced) and the unverified Drum! quote. Earlier leads unchanged (see 12:30).

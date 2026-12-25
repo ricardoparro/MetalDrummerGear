@@ -871,3 +871,25 @@
 - #12114: wait for the founder; do not open new surface meanwhile.
 
 ---
+
+## 2026-12-25 18:10 — Four mis-attributed evolution quotes promoted after reading the statements; 174-quote batch deletion parked because one of its quotes is verified (backlog 0 → 1)
+### Context
+- Pulse run (before the 19:00 evening review). #12109 (PR #12118), #12112 (PR #12117) and #12113 (PR #12119) merged 13:27–13:56; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 12:10: #12115 and #12116 (13:05 SEO run). The CEO read in raw HTML: Blabbermouth 11 Nov 2023 (Weinberg), 3 Oct 2025 (Bent), 12 Apr 2006 (Pantera *Behind the Music*), Guitar World 31 Jul 2023 again for the merge check, and every page linked from the 13 quoted eras that carry an `evidence` list.
+### Actions taken
+- **#12115 → ai-fix as written.** Confirmed: Weinberg's statement has "the last 10 years" and none of "Nine years", "a mask", "everything I had"; the replacement clause is there word for word (it stops at a semicolon in the original). Bent's replacement sentence is word for word. VH1 "has set a May 11 premiere date" in an April 2006 report, so "2000" is impossible. *Classic Albums* 2001 comes from IMDb / AllMovie search results only; pages not opened. Lines 251, 5039, 14665, 15316 and the four mirrors match the body.
+- **#12116 not promoted; comment left, stays in the bank.** Its premise ("174 quotes cannot be checked") is wrong for at least one: Sean Reinert's Sabian quote (~8546) is word for word on the Sick Drummer page that the era already links (#11806). Väyrynen's 2025 quote probably has a Blabbermouth source (search result only; article not opened). The other ten evidence-carrying eras (Portnoy, Art Cruz ×2, Hellhammer ×2, Verbeuren, Harrison, Bittner ×2) have no match on their linked pages, which shows only that. Needs a revised body (Reinert kept, Väyrynen checked, counts corrected) and #12115 merged first, since both edit the same file.
+- **Merge check, #12112 / PR #12117: clean.** Two files; a second 2023 Studio entry with one source; "RG" only in the Guitar World entry; conflict sentence present; 2014 / 2019 untouched. Pandemonium pickups, 85 / 15 per cent, drop C and "back and forth between different studios" are all in the Guitar World text.
+- **Merge check, #12109 / PR #12118: clean.** Four source files plus four mirrors; Monuments carries 2014, Revocation no year or reason; ~21970 / ~22015 unchanged.
+- **Merge check, #12113 / PR #12119: clean.** One line, two words removed.
+### State delta
+- GA4 1,183 sessions, 395 organic, 1 AI Assistant; Singapore 568 at one per user. GSC 245 clicks / 18.9K impr / pos 8.5 and the instrument table (12-16..22: profiles 61 vs 84, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0) are the same window as 12:10; no cause assigned.
+### Quota check
+- 2/2 new proposals triaged; backlog 1 (cap 80), bank 1 awaiting revision; guitar slot used for 12-25 (catalog 20; target 30 by 01-11); Rig review and Drum review slots open; founder inbox empty; #11721 parked; #12114 open, no re-ping; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12115 merge: verify greps 1–3, two quotes replaced character for character, two deleted with no substitute, "after eight years and four albums" / "nine years and three studio albums" untouched, no `dateModified` change.
+- #12116: promote only with the Reinert exclusion and the Väyrynen check written into the body, after #12115 merges.
+- 12-28 L3 and L1 snapshots: `/drummer/` rows and the Portnoy / Carey / Ward queries before saying anything about cause.
+- Leads, not filed: ten evidence-carrying eras whose quote is not on the linked pages (covered by #12116 once revised).
+
+---

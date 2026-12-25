@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-25 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-25 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,082 |
-| Sessions | 1,155 |
-| Page views | 1,369 |
-| Engagement rate | 29.96% |
-| Avg session (s) | 55 |
+| Active users | 1,109 |
+| Sessions | 1,183 |
+| Page views | 1,402 |
+| Engagement rate | 30.01% |
+| Avg session (s) | 54 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 59 | 57 |
+| / | 61 | 59 |
 | /drummers | 22 | 12 |
 | /drummers/vinnie-paul/evolution | 12 | 2 |
 | /articles/slipknot-self-titled-drum-setup | 10 | 9 |
@@ -31,24 +31,25 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 757 | 747 |
-| Organic Search | 383 | 321 |
-| Unassigned | 27 | 27 |
+| Direct | 772 | 762 |
+| Organic Search | 395 | 332 |
+| Unassigned | 30 | 30 |
+| AI Assistant | 1 | 1 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 560 | 559 |
-| United States | 294 | 257 |
-| United Kingdom | 34 | 26 |
-| Germany | 29 | 23 |
+| Singapore | 568 | 567 |
+| United States | 303 | 266 |
+| United Kingdom | 35 | 27 |
+| Germany | 32 | 26 |
 | Canada | 18 | 16 |
-| France | 17 | 15 |
-| Italy | 16 | 12 |
+| France | 18 | 16 |
+| Italy | 17 | 13 |
 | Brazil | 15 | 15 |
+| Netherlands | 15 | 13 |
 | Australia | 14 | 13 |
-| China | 13 | 13 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

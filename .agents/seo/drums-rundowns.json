@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-25/early",
+  "window": "2026-12-25/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -684,6 +684,34 @@
     {
       "id": "LaSVvlaZx-Y",
       "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "Pf6c7wn_4-4",
+      "slug": "navene-koperweis",
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "Gk6rVgDpyt0",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "uBgXS8E5q7o",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "l3xzD0ux-ig",
+      "slug": "jocke-wallgren",
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"

@@ -264,5 +264,12 @@
     "slot": "daily",
     "slug": "synyster-gates",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-25",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "jocke-wallgren",
+    "result": "skipped"
   }
 ]

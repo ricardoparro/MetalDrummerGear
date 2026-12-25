@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-24/late",
+  "window": "2026-12-25/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -651,6 +651,41 @@
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-24",
+      "status": "pending"
+    },
+    {
+      "id": "uvxjRt-yvLQ",
+      "slug": "mike-mangini",
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "H7UlBm-iuP8",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "hiGZfATHY30",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "4OLnIyz-SeE",
+      "slug": "mike-portnoy",
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "LaSVvlaZx-Y",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
       "status": "pending"
     }
   ]

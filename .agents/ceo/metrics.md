@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-25 18:08 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-25 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,109 |
-| Sessions | 1,183 |
-| Page views | 1,402 |
-| Engagement rate | 30.01% |
+| Active users | 1,121 |
+| Sessions | 1,194 |
+| Page views | 1,414 |
+| Engagement rate | 29.90% |
 | Avg session (s) | 54 |
 
 ### Top pages (by page views, last 7d)
@@ -26,28 +26,28 @@
 | /drummer/ben-koller | 10 | 5 |
 | /drummer/mario-duplantier | 9 | 7 |
 | /guitar | 9 | 1 |
-| /lists/fastest-metal-drummers | 9 | 7 |
+| /lists/fastest-double-bass-drummers | 9 | 4 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 772 | 762 |
-| Organic Search | 395 | 332 |
-| Unassigned | 30 | 30 |
+| Direct | 781 | 772 |
+| Organic Search | 397 | 334 |
+| Unassigned | 31 | 31 |
 | AI Assistant | 1 | 1 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 568 | 567 |
-| United States | 303 | 266 |
+| Singapore | 574 | 573 |
+| United States | 305 | 268 |
 | United Kingdom | 35 | 27 |
 | Germany | 32 | 26 |
 | Canada | 18 | 16 |
 | France | 18 | 16 |
-| Italy | 17 | 13 |
-| Brazil | 15 | 15 |
+| Italy | 18 | 14 |
+| Brazil | 16 | 16 |
 | Netherlands | 15 | 13 |
 | Australia | 14 | 13 |
 

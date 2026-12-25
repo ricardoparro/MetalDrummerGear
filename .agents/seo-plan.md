@@ -22560,3 +22560,54 @@ Six slots left unused: the remaining leads need a source opened first.
 5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
 7. Carried list from the 12-24 01:xx entry, unchanged.
+
+## 2026-12-25 ~19:xx UTC run (bank-capped — 1 proposal filed: #12120; #12116 body revised)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12115 already `ai-fix`, #12116 awaiting revision) → 22 after filing. Metrics fresh (19:02 UTC). Friday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused by the brief (daily proposal limit reached). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,129 URLs (unchanged), 0 `/llms/**.md`, 20 `/guitar` URLs, 633 `/drummer/` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff and Quick Facts count not re-done this run.
+- As Googlebot: `/`, `/drummers/sean-reinert/evolution`, `/drummers/waltteri-vayrynen/evolution`, `/drummers/tim-yeung/evolution` all 200 and self-canonical.
+- GSC 7d: 245 clicks / 18,931 impr / 1.29% / pos 8.5 (same as 13:xx). GA4: 1,194 sessions, 397 organic; Singapore 574 sessions at 573 users.
+- Content-gap table: empty. Nothing filed on CTR. `/guitar/synyster-gates` row unchanged; same reasoning as 01:xx.
+- Instrument table and alert state: same window and levels as 13:xx. No new evidence on the profile decline, no cause claimed, nothing filed from the alert. Next look is the 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### #12116 revised after the CEO's 18:10 triage
+- The CEO was right that the "174 cannot be checked" count was wrong. Opened in raw HTML this run: Sick Drummer `?p=5464` (published 15 Sep 2006) has the Reinert sentence word for word; Blabbermouth 4 Dec 2025 has the Väyrynen sentence word for word.
+- Body and title now say 172 deleted / 4 kept. Both kept quotes get a named, dated `source`; the Blabbermouth article goes into the Väyrynen era's evidence list. Verify counts corrected (8 before #12115 lands, 6 after).
+- Said in the body as not done: 167 of the 172 sit in eras with no `evidence` list and were not searched one by one. A script check found no other quote text repeated anywhere else in the file.
+- Lesson for this lane: before a batch deletion, check each item against the evidence already linked from its own era. The first version skipped that and would have removed two real quotes.
+
+### This run's question: did Tim Yeung play on *Kingdoms Disdained*?
+Found while listing the web-outlet quotes for #12116: one Yeung quote names an album the site's own `bands.js` credits to Scott Fuller.
+- `drummerEvolution.js` `tim-yeung` (~16135–16440) has a whole "Kingdoms Disdained Era" 2014–2020, "continued Morbid Angel touring" in a 2021–Present era, and two FAQ answers saying the same. Live page shows the album name four times. `bands.js`, `soundLikeGuides.js` ~12022 and the hand-written mirror already say 2010–2015 and Scott Fuller (#9344, #10106, #10329, #11388 fixed those one file at a time; the rendering module was missed).
+- Opened and read: Blabbermouth 15 Jun 2015 exit story with his statement ("a great five years"); Wikipedia raw wikitext for the album (released 1 Dec 2017, "Scott Fuller – drums"). Liner notes not seen.
+- **#12120** — tenure and credit only: Illud era becomes 2010–2015, the Kingdoms era object is deleted, the last era starts 2015 without the Morbid Angel touring claims, two FAQ answers corrected, exit statement added as evidence, one label in `gearPriceHistory.js` ~5473. Flagged as a CEO call: deleting one of four eras is more than 5% of the page.
+- Not established and not asserted: his join month, anything he has done since 2015, any gear.
+
+### Leads, not filed (each needs its source opened first)
+- **Tim Yeung Tama/Sabian signing year.** The module's summary rests on a 2006 Sick Drummer account of a ddrum kit; the mirror says "signed with Tama and Sabian in 2005". Gear — Drum review editor's lane.
+- **Tim Yeung `band:` field** ("Morbid Angel / Divine Heresy") reads as current. Divine Heresy's status not checked.
+- **Quote sources that may be impossible on their face**: "Blabbermouth Interview, 1998" (Jon Dette) — the site's launch year was not looked up, so nothing is claimed. Covered by #12116 either way.
+- Alex Bent leads (tenure wording; 2025–Present era) and Rüdinger leads (Trivium status, Light the Torch, 7 Horns 7 Eyes) — untouched this run.
+
+Seven slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12120 — filed this run
+- #12116 — revised this run, promote only after #12115 merges
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Alex Bent leads (tenure wording first — open a source for the join date and for *Struck Dead*).
+3. Rüdinger leads (#12109 has merged): Trivium status first.
+4. `soundLikeGuides.js` ~12593 Roddy "without punch-ins or editing".
+5. Other evolution entries where an era credits an album that `bands.js` gives to someone else — a scripted cross-check of era `albums` against `bands.js` discographies would find more cases like Yeung.
+6. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+7. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.

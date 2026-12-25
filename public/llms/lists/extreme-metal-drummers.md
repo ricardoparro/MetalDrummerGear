@@ -1,6 +1,6 @@
 # Top 10 Extreme Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/extreme-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/extreme-metal-drummers)
 
 ---
 
@@ -109,10 +109,10 @@ Full drummer profile: [Frost on MetalForge](https://metalforge.io/drummer/frost)
 ### 10. Derek Roddy
 
 **Band:** Hate Eternal / Nile
-**Highlight:** "One Take" extreme speed record holder
-**Why ranked here:** Derek Roddy's reputation for recording entire extreme albums in single takes without punch-ins, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown
+**Highlight:** Nicknamed "One Take" for his studio speed
+**Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown
 
-Derek Roddy (Hate Eternal / Nile) earns rank #10 for: "one take" extreme speed record holder. Derek Roddy's reputation for recording entire extreme albums in single takes without punch-ins, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown.
+Derek Roddy (Hate Eternal / Nile) earns rank #10 for: nicknamed "one take" for his studio speed. Derek Roddy's reputation for recording drum tracks in one take, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -121,7 +121,7 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 ## Frequently Asked Questions
 
 **Q: Who is the fastest extreme metal drummer?**
-A: George Kollias of Nile is one of extreme metal's most cited speed specialists, with verified blast beats at 240+ BPM sustained across full album recording sessions and a comprehensive instructional series "Intense Metal Drumming" that breaks down his technique. Derek Roddy is widely regarded for his swivel technique's extreme sustained speed and is famous for recording complete extreme albums in single takes without punch-ins. Flo Mounier of Cryptopsy pioneered the gravity blast technique on "None So Vile" and is widely considered the gold standard for sustained brutal death metal speed.
+A: George Kollias of Nile is one of extreme metal's most cited speed specialists, with verified blast beats at 240+ BPM sustained across full album recording sessions and a comprehensive instructional series "Intense Metal Drumming" that breaks down his technique. Derek Roddy is widely regarded for his swivel technique's extreme sustained speed and is famous for recording drum tracks in one take. Flo Mounier of Cryptopsy pioneered the gravity blast technique on "None So Vile" and is widely considered the gold standard for sustained brutal death metal speed.
 
 **Q: What is the difference between extreme metal and death metal drumming?**
 A: Death metal drumming is a specific subgenre of extreme metal focused on double bass gallops, blast beats, and rhythmic patterns that evolved directly from thrash metal's acceleration. Extreme metal is a broader category that encompasses death metal, black metal, brutal death metal, technical death metal, grindcore, and their various hybrids. All death metal drumming is extreme metal drumming, but extreme metal drumming also includes black metal's atmospheric rawness (Hellhammer, Frost), grindcore's grindcore-speed brevity (Kevin Talley), and technical death metal's surgical precision (Hannes Grossmann) — each with distinct rhythmic approaches beyond death metal's template.
@@ -141,4 +141,4 @@ A: Extreme metal drummers use several distinct blast beat techniques: (1) the tr
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

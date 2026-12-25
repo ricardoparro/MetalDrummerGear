@@ -1,6 +1,6 @@
 # Top 10 Most Underrated Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-underrated-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-underrated-metal-drummers)
 
 ---
 
@@ -110,9 +110,9 @@ Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drum
 
 **Band:** Hate Eternal / Nile
 **Highlight:** "One take" extreme metal discipline and swivel technique pioneer
-**Why ranked here:** Derek Roddy's reputation for recording entire death metal albums in single takes without punch-ins, combined with his swivel technique's extreme speed and educational contributions through Drumeo, make him one of extreme metal's most disciplined and overlooked practitioners
+**Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take, combined with his swivel technique's extreme speed and educational contributions through Drumeo, make him one of extreme metal's most disciplined and overlooked practitioners
 
-Derek Roddy (Hate Eternal / Nile) earns rank #10 for: "one take" extreme metal discipline and swivel technique pioneer. Derek Roddy's reputation for recording entire death metal albums in single takes without punch-ins, combined with his swivel technique's extreme speed and educational contributions through Drumeo, make him one of extreme metal's most disciplined and overlooked practitioners.
+Derek Roddy (Hate Eternal / Nile) earns rank #10 for: "one take" extreme metal discipline and swivel technique pioneer. Derek Roddy's reputation for recording drum tracks in one take, combined with his swivel technique's extreme speed and educational contributions through Drumeo, make him one of extreme metal's most disciplined and overlooked practitioners.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -132,4 +132,4 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

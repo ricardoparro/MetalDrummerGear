@@ -1,6 +1,6 @@
 # Top 10 Brutal Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/brutal-death-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/brutal-death-metal-drummers)
 
 ---
 
@@ -19,10 +19,10 @@ Ranked by documented performance records, genre-defining influence, and technica
 ### 1. Derek Roddy
 
 **Band:** Hate Eternal / Nile
-**Highlight:** Officially the fastest death metal drummer
-**Why ranked here:** Derek Roddy holds a Guinness-adjacent reputation for blast beat speed, his Hate Eternal and Nile work setting the technical and physical ceiling for brutal death metal drumming
+**Highlight:** Nicknamed "One Take" — blast beat speed with Hate Eternal
+**Why ranked here:** Derek Roddy is known for his blast beat speed, his Hate Eternal and Nile work setting the technical and physical ceiling for brutal death metal drumming
 
-Derek Roddy (Hate Eternal / Nile) earns rank #1 for: officially the fastest death metal drummer. Derek Roddy holds a Guinness-adjacent reputation for blast beat speed, his Hate Eternal and Nile work setting the technical and physical ceiling for brutal death metal drumming.
+Derek Roddy (Hate Eternal / Nile) earns rank #1 for: nicknamed "one take" — blast beat speed with hate eternal. Derek Roddy is known for his blast beat speed, his Hate Eternal and Nile work setting the technical and physical ceiling for brutal death metal drumming.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -124,7 +124,7 @@ Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drum
 A: Derek Roddy is widely considered the fastest brutal death metal drummer, with a reputation for sustaining blast beats at speeds that push the physical limits of human drumming. Tim Yeung and Flo Mounier are frequently cited alongside him — Flo Mounier's performance on Cryptopsy's "None So Vile" remains a benchmark recording for raw drumming speed. George Kollias's work with Nile is also commonly cited for sustained 240+ BPM blast beat endurance.
 
 **Q: Who is the best brutal death metal drummer of all time?**
-A: Derek Roddy is the most commonly cited answer, combining record-setting blast beat speed with the technical control to keep brutal death metal's chaos musically coherent across Hate Eternal and Nile. Paul Mazurkiewicz is the alternative answer for longevity and genre-defining consistency, having anchored Cannibal Corpse — brutal death metal's most commercially successful band — since 1988.
+A: Derek Roddy is the most commonly cited answer, combining blast beat speed with the technical control to keep brutal death metal's chaos musically coherent across Hate Eternal and Nile. Paul Mazurkiewicz is the alternative answer for longevity and genre-defining consistency, having anchored Cannibal Corpse — brutal death metal's most commercially successful band — since 1988.
 
 **Q: What makes drumming "brutal" death metal as opposed to regular death metal?**
 A: Brutal death metal drumming pushes death metal's already extreme demands further in three key ways: (1) sustained blast beat speed, often exceeding 250–280 BPM for entire songs rather than isolated sections; (2) machine-gun double bass patterns requiring exceptional leg stamina and consistency; and (3) technical pattern complexity executed at those speeds without losing precision. The genre prioritizes raw physical extremity and percussive brutality over the more dynamic, atmospheric, or melodic elements found in other death metal subgenres.
@@ -144,4 +144,4 @@ A: Brutal death metal drummers typically favor durable, high-performance kits bu
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

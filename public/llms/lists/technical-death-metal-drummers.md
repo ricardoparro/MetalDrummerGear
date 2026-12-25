@@ -1,6 +1,6 @@
 # Top 10 Technical Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-death-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-death-metal-drummers)
 
 ---
 
@@ -60,9 +60,9 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 **Band:** Hate Eternal / Nile
 **Highlight:** "One Take" discipline — Hate Eternal's recording precision
-**Why ranked here:** Derek Roddy's reputation for recording entire technical death metal albums in single takes without punch-ins represents the genre's most extreme discipline standard. His swivel technique, documented in "The Evolution of Blast Beats" DVD, pioneered extreme sustained speeds through a biomechanically distinct pathway
+**Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take represents the genre's most extreme discipline standard. His instructional book "The Evolution of Blast Beats" and his swivel technique pioneered extreme sustained speeds through a biomechanically distinct pathway
 
-Derek Roddy (Hate Eternal / Nile) earns rank #5 for: "one take" discipline — hate eternal's recording precision. Derek Roddy's reputation for recording entire technical death metal albums in single takes without punch-ins represents the genre's most extreme discipline standard. His swivel technique, documented in "The Evolution of Blast Beats" DVD, pioneered extreme sustained speeds through a biomechanically distinct pathway.
+Derek Roddy (Hate Eternal / Nile) earns rank #5 for: "one take" discipline — hate eternal's recording precision. Derek Roddy's reputation for recording drum tracks in one take represents the genre's most extreme discipline standard. His instructional book "The Evolution of Blast Beats" and his swivel technique pioneered extreme sustained speeds through a biomechanically distinct pathway.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -150,4 +150,4 @@ A: The canonical technical death metal drumming albums include Death's "Individu
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

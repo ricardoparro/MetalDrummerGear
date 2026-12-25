@@ -1,6 +1,6 @@
 # Top 10 Shred Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/shred-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/shred-metal-drummers)
 
 ---
 
@@ -90,9 +90,9 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 **Band:** Hate Eternal / Nile
 **Highlight:** Swivel technique pioneer and one-take recording discipline
-**Why ranked here:** Derek Roddy's swivel technique pushed extreme drumming to new sustained speeds through a biomechanically distinct pathway, and his reputation for recording entire technical death metal albums in single takes without punch-ins reflects shred culture's demand for flawless, unedited execution
+**Why ranked here:** Derek Roddy's swivel technique pushed extreme drumming to new sustained speeds through a biomechanically distinct pathway, and his reputation for recording drum tracks in one take reflects shred culture's demand for flawless, unedited execution
 
-Derek Roddy (Hate Eternal / Nile) earns rank #8 for: swivel technique pioneer and one-take recording discipline. Derek Roddy's swivel technique pushed extreme drumming to new sustained speeds through a biomechanically distinct pathway, and his reputation for recording entire technical death metal albums in single takes without punch-ins reflects shred culture's demand for flawless, unedited execution.
+Derek Roddy (Hate Eternal / Nile) earns rank #8 for: swivel technique pioneer and one-take recording discipline. Derek Roddy's swivel technique pushed extreme drumming to new sustained speeds through a biomechanically distinct pathway, and his reputation for recording drum tracks in one take reflects shred culture's demand for flawless, unedited execution.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -150,4 +150,4 @@ A: Shred metal drummers favor gear engineered for minimal-inertia speed and prec
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

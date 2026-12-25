@@ -1,6 +1,6 @@
 # 10 Best Death Metal Drummers of All Time — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-death-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-death-metal-drummers)
 
 ---
 
@@ -87,10 +87,10 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 ### 6. Derek Roddy
 
 **Band:** Hate Eternal / Nile
-**Highlight:** "One Take" — recording entire death metal albums without punch-ins
-**Why ranked here:** Derek Roddy built his reputation in the death metal drumming community on a single remarkable achievement: recording entire extreme metal albums in single takes without punch-ins or editing. This claim, verified by producers and engineers on Hate Eternal and Nile sessions, represents a level of sustained extreme drumming discipline that very few practitioners can match. His swivel technique, which rotates the ankle to alternate pedal strokes rather than the standard heel-toe approach, enabled him to sustain extreme speeds through a different biomechanical pathway than most competitors. His "Evolution of Blast Beats" instructional DVD became a foundational text for extreme drumming education, and his work with Hate Eternal on "King of All Kings" remains one of technical death metal's most demanding recorded performances.
+**Highlight:** "One Take" — known for recording drum tracks in a single take
+**Why ranked here:** Derek Roddy is nicknamed "One Take" for recording drum tracks in a single take. In August 2004 Blabbermouth reported that he completed the drum tracks for Hate Eternal's follow-up to "King of All Kings" in a reported five and a half hours at Mana Recording Studios in Tampa. His swivel technique, which rotates the ankle to alternate pedal strokes rather than the standard heel-toe approach, enabled him to sustain extreme speeds through a different biomechanical pathway than most competitors. His "The Evolution of Blast Beats" instructional book became a foundational text for extreme drumming education, and his work with Hate Eternal on "King of All Kings" remains one of technical death metal's most demanding recorded performances.
 
-Derek Roddy (Hate Eternal / Nile) earns rank #6 for: "one take" — recording entire death metal albums without punch-ins. Derek Roddy built his reputation in the death metal drumming community on a single remarkable achievement: recording entire extreme metal albums in single takes without punch-ins or editing. This claim, verified by producers and engineers on Hate Eternal and Nile sessions, represents a level of sustained extreme drumming discipline that very few practitioners can match. His swivel technique, which rotates the ankle to alternate pedal strokes rather than the standard heel-toe approach, enabled him to sustain extreme speeds through a different biomechanical pathway than most competitors. His "Evolution of Blast Beats" instructional DVD became a foundational text for extreme drumming education, and his work with Hate Eternal on "King of All Kings" remains one of technical death metal's most demanding recorded performances..
+Derek Roddy (Hate Eternal / Nile) earns rank #6 for: "one take" — known for recording drum tracks in a single take. Derek Roddy is nicknamed "One Take" for recording drum tracks in a single take. In August 2004 Blabbermouth reported that he completed the drum tracks for Hate Eternal's follow-up to "King of All Kings" in a reported five and a half hours at Mana Recording Studios in Tampa. His swivel technique, which rotates the ankle to alternate pedal strokes rather than the standard heel-toe approach, enabled him to sustain extreme speeds through a different biomechanical pathway than most competitors. His "The Evolution of Blast Beats" instructional book became a foundational text for extreme drumming education, and his work with Hate Eternal on "King of All Kings" remains one of technical death metal's most demanding recorded performances..
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -175,4 +175,4 @@ A: Death metal drummers typically operate in the 180–280 BPM range for blast b
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

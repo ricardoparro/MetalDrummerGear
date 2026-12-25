@@ -247,11 +247,6 @@ export const DRUMMER_EVOLUTION = {
           'Sound designed for arena/stadium tours',
         ],
         
-        quote: {
-          text: "The Black Album changed everything. We had to step up the production, and the drums had to be perfect.",
-          source: 'Classic Albums Documentary, 1991',
-        },
-        
         videos: [],
       },
       
@@ -5034,11 +5029,6 @@ export const DRUMMER_EVOLUTION = {
           'Four independent label albums released before major label signing',
           'Transitioned from glam/hard rock toward thrash influences late in the decade',
         ],
-
-        quote: {
-          text: "Dad always supported us. He bought us our first real gear and believed in what we were doing. That foundation made everything possible.",
-          source: 'VH1 Behind the Music — Pantera, 2000',
-        },
 
         videos: [],
       },
@@ -14662,8 +14652,8 @@ export const DRUMMER_EVOLUTION = {
         ],
 
         quote: {
-          text: "Nine years, three albums, a mask, and a legacy I tried to honor every single night. I gave that band everything I had.",
-          source: 'Statement following Slipknot departure, November 2023',
+          text: "I was heartbroken and blindsided to receive the phone call that I did on the morning of November 5th",
+          source: 'Jay Weinberg, statement on his dismissal from Slipknot, November 2023 (reproduced by Blabbermouth)',
         },
 
         videos: [],
@@ -15313,8 +15303,8 @@ export const DRUMMER_EVOLUTION = {
         ],
 
         quote: {
-          text: "Eight years, four albums — I gave this band everything I had, and I'm proud of every record we made together.",
-          source: 'Statement following Trivium departure, October 2025',
+          text: "I am beyond grateful for the incredible past nine years with TRIVIUM — filled with unforgettable moments, music, and friendships that I'll always carry with me.",
+          source: 'Alex Bent, statement released via Trivium\'s official social media, October 3, 2025 (reproduced by Blabbermouth)',
         },
 
         videos: [],

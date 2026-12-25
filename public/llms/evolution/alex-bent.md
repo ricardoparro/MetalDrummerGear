@@ -88,7 +88,7 @@ A: Bent's Tama and Zildjian setup matured across In the Court of the Dragon (202
 - Struck Dead (2025) became his final Trivium studio album
 - Departed Trivium in October 2025 after eight years and four albums
 
-> "Eight years, four albums — I gave this band everything I had, and I'm proud of every record we made together." — *Statement following Trivium departure, October 2025*
+> "I am beyond grateful for the incredible past nine years with TRIVIUM — filled with unforgettable moments, music, and friendships that I'll always carry with me." — *Alex Bent, statement released via Trivium's official social media, October 3, 2025 (reproduced by Blabbermouth)*
 
 ---
 

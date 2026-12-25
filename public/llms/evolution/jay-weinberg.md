@@ -115,7 +115,7 @@ A: The End, So Far (2022) — Slipknot's most genre-expanding studio record — 
 - Fired from Slipknot in November 2023 after nine years and three studio albums
 - Eloy Casagrande later confirmed as his replacement behind mask #1
 
-> "Nine years, three albums, a mask, and a legacy I tried to honor every single night. I gave that band everything I had." — *Statement following Slipknot departure, November 2023*
+> "I was heartbroken and blindsided to receive the phone call that I did on the morning of November 5th" — *Jay Weinberg, statement on his dismissal from Slipknot, November 2023 (reproduced by Blabbermouth)*
 
 ---
 

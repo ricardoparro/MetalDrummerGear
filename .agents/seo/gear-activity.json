@@ -271,5 +271,12 @@
     "slot": "daily",
     "slug": "jocke-wallgren",
     "result": "skipped"
+  },
+  {
+    "date": "2026-12-25",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "nita-strauss",
+    "result": "proposed"
   }
 ]

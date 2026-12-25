@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-25/early",
+  "window": "2026-12-25/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -564,6 +564,20 @@
     },
     {
       "id": "SBmYDKXt-Us",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "mPPhbcAm7Yc",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "SVmdgtirmBA",
       "slug": null,
       "added": "2026-12-25",
       "checked": "2026-12-25",

@@ -1,6 +1,6 @@
 # Top 10 Best Session Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-session-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-session-metal-drummers)
 
 ---
 
@@ -39,10 +39,10 @@ Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/ti
 ### 3. Derek Roddy
 
 **Band:** Hate Eternal / Nile
-**Highlight:** Guinness-level speed for hire across three bands at once
-**Why ranked here:** Derek Roddy split his early career across Malevolent Creation, Hate Eternal, and Nile in overlapping stints, a workload that only a genuine studio specialist could sustain — each band required its own extreme blast-beat vocabulary and none of them got a diminished performance. That reputation for showing up ready to deliver record-setting speed on short notice is exactly what makes a drummer valuable as a session player rather than just a full-time member. Roddy earns rank #3 for proving hired-gun reliability at the absolute technical extreme.
+**Highlight:** Blast beat speed for hire across three bands at once
+**Why ranked here:** Derek Roddy split his early career across Malevolent Creation, Hate Eternal, and Nile in overlapping stints, a workload that only a genuine studio specialist could sustain — each band required its own extreme blast-beat vocabulary and none of them got a diminished performance. That reputation for showing up ready to deliver extreme speed on short notice is exactly what makes a drummer valuable as a session player rather than just a full-time member. Roddy earns rank #3 for proving hired-gun reliability at the absolute technical extreme.
 
-Derek Roddy (Hate Eternal / Nile) earns rank #3 for: guinness-level speed for hire across three bands at once. Derek Roddy split his early career across Malevolent Creation, Hate Eternal, and Nile in overlapping stints, a workload that only a genuine studio specialist could sustain — each band required its own extreme blast-beat vocabulary and none of them got a diminished performance. That reputation for showing up ready to deliver record-setting speed on short notice is exactly what makes a drummer valuable as a session player rather than just a full-time member. Roddy earns rank #3 for proving hired-gun reliability at the absolute technical extreme..
+Derek Roddy (Hate Eternal / Nile) earns rank #3 for: blast beat speed for hire across three bands at once. Derek Roddy split his early career across Malevolent Creation, Hate Eternal, and Nile in overlapping stints, a workload that only a genuine studio specialist could sustain — each band required its own extreme blast-beat vocabulary and none of them got a diminished performance. That reputation for showing up ready to deliver extreme speed on short notice is exactly what makes a drummer valuable as a session player rather than just a full-time member. Roddy earns rank #3 for proving hired-gun reliability at the absolute technical extreme..
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -150,4 +150,4 @@ A: Yes — it happens regularly in metal. Ray Luzier's session work eventually l
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

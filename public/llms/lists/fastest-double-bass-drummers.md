@@ -1,6 +1,6 @@
 # Top 10 Fastest Double Bass Drummers in Metal History — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-double-bass-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-double-bass-drummers)
 
 ---
 
@@ -54,14 +54,14 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 **Band:** Hate Eternal / Nile
 **Highlight:** "One Take" precision at extreme speeds
-**Why ranked here:** Known for recording entire albums in single takes. His work with Hate Eternal and Nile set new standards for extreme drumming speed and accuracy.
+**Why ranked here:** Known for recording drum tracks in one take. His work with Hate Eternal and Nile set new standards for extreme drumming speed and accuracy.
 **Documented speed:** 260+ BPM
 **Technique:** Swivel technique pioneer — rotates ankle for alternating strokes
 **Key gear:** Tama Speed Cobra 910 Double Pedal with custom spring tension for speed
 
 **Notable facts:**
-- Famous for recording albums in single takes without punch-ins
-- Released "The Evolution of Blast Beats" instructional DVD
+- Nicknamed "One Take" for recording drum tracks in one take
+- Released "The Evolution of Blast Beats" instructional book
 - Developed the swivel technique now used by countless drummers
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
@@ -243,4 +243,4 @@ A: Lightweight, low-inertia pedals dominate: Axis Longboard (Derek Roddy), Pearl
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

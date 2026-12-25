@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers' Signature & Standout Pedal Lines — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-pedal-lines)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-pedal-lines)
 
 ---
 
@@ -32,9 +32,9 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 **Band:** Hate Eternal / Nile
 **Highlight:** Tama Speed Cobra 910 — built around an invented technique, not co-designed
-**Why ranked here:** Derek Roddy pairs the Tama Speed Cobra 910 Double Pedal with the swivel technique he developed himself, a combination that let him push blast beat speed to new extremes and record entire albums in single takes without punch-ins or editing across his Malevolent Creation, Hate Eternal, and Nile stints. The Speed Cobra 910 is an existing catalog model rather than a bespoke Roddy design, but the pairing of that specific pedal with his self-invented technique is as documented and identity-defining as any true signature product on this list. Roddy earns rank #2 for a pedal choice inseparable from a technique he personally invented.
+**Why ranked here:** Derek Roddy pairs the Tama Speed Cobra 910 Double Pedal with the swivel technique he developed himself, a combination that let him push blast beat speed to new extremes and record drum tracks in one take across his Malevolent Creation, Hate Eternal, and Nile stints. The Speed Cobra 910 is an existing catalog model rather than a bespoke Roddy design, but the pairing of that specific pedal with his self-invented technique is as documented and identity-defining as any true signature product on this list. Roddy earns rank #2 for a pedal choice inseparable from a technique he personally invented.
 
-Derek Roddy (Hate Eternal / Nile) earns rank #2 for: tama speed cobra 910 — built around an invented technique, not co-designed. Derek Roddy pairs the Tama Speed Cobra 910 Double Pedal with the swivel technique he developed himself, a combination that let him push blast beat speed to new extremes and record entire albums in single takes without punch-ins or editing across his Malevolent Creation, Hate Eternal, and Nile stints. The Speed Cobra 910 is an existing catalog model rather than a bespoke Roddy design, but the pairing of that specific pedal with his self-invented technique is as documented and identity-defining as any true signature product on this list. Roddy earns rank #2 for a pedal choice inseparable from a technique he personally invented..
+Derek Roddy (Hate Eternal / Nile) earns rank #2 for: tama speed cobra 910 — built around an invented technique, not co-designed. Derek Roddy pairs the Tama Speed Cobra 910 Double Pedal with the swivel technique he developed himself, a combination that let him push blast beat speed to new extremes and record drum tracks in one take across his Malevolent Creation, Hate Eternal, and Nile stints. The Speed Cobra 910 is an existing catalog model rather than a bespoke Roddy design, but the pairing of that specific pedal with his self-invented technique is as documented and identity-defining as any true signature product on this list. Roddy earns rank #2 for a pedal choice inseparable from a technique he personally invented..
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -152,4 +152,4 @@ A: Derek Roddy pairs a standard Tama Speed Cobra 910 Double Pedal with his own i
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

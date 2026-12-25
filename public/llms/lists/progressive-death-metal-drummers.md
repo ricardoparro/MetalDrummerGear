@@ -1,6 +1,6 @@
 # Top 10 Progressive Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-death-metal-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-death-metal-drummers)
 
 ---
 
@@ -110,9 +110,9 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 **Band:** Hate Eternal / Nile
 **Highlight:** "One Take" discipline — Hate Eternal's technical death precision
-**Why ranked here:** Derek Roddy's reputation for recording entire technical death metal albums in single takes places him among prog-death's most disciplined practitioners, his swivel technique enabling extreme sustained precision on compositionally demanding material
+**Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take places him among prog-death's most disciplined practitioners, his swivel technique enabling extreme sustained precision on compositionally demanding material
 
-Derek Roddy (Hate Eternal / Nile) earns rank #10 for: "one take" discipline — hate eternal's technical death precision. Derek Roddy's reputation for recording entire technical death metal albums in single takes places him among prog-death's most disciplined practitioners, his swivel technique enabling extreme sustained precision on compositionally demanding material.
+Derek Roddy (Hate Eternal / Nile) earns rank #10 for: "one take" discipline — hate eternal's technical death precision. Derek Roddy's reputation for recording drum tracks in one take places him among prog-death's most disciplined practitioners, his swivel technique enabling extreme sustained precision on compositionally demanding material.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -141,4 +141,4 @@ A: Progressive death metal drumming requires everything death metal demands — 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

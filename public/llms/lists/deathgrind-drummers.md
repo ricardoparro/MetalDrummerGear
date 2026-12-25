@@ -1,6 +1,6 @@
 # Top 10 Deathgrind Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathgrind-drummers)
+> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathgrind-drummers)
 
 ---
 
@@ -104,9 +104,9 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 **Band:** Hate Eternal / Nile
 **Highlight:** Hate Eternal — "One Take" deathgrind discipline and swivel technique mastery
-**Why ranked here:** Derek Roddy's reputation for recording entire extreme metal albums in single takes without punch-ins represents deathgrind's most extreme discipline standard — not just speed but flawless sustained performance of brutal material. His swivel technique, documented in "The Evolution of Blast Beats" instructional DVD, pioneered a biomechanically distinct extreme-speed pathway through heel-up bass drum mechanics that influenced a generation of deathgrind and extreme drummers. His Hate Eternal and Nile work demonstrates deathgrind's technical ceiling sustained across professional touring and recording standards
+**Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take represents deathgrind's most extreme discipline standard — not just speed but flawless sustained performance of brutal material. His instructional book "The Evolution of Blast Beats" and his swivel technique pioneered a biomechanically distinct extreme-speed pathway through heel-up bass drum mechanics that influenced a generation of deathgrind and extreme drummers. His Hate Eternal and Nile work demonstrates deathgrind's technical ceiling sustained across professional touring and recording standards
 
-Derek Roddy (Hate Eternal / Nile) earns rank #10 for: hate eternal — "one take" deathgrind discipline and swivel technique mastery. Derek Roddy's reputation for recording entire extreme metal albums in single takes without punch-ins represents deathgrind's most extreme discipline standard — not just speed but flawless sustained performance of brutal material. His swivel technique, documented in "The Evolution of Blast Beats" instructional DVD, pioneered a biomechanically distinct extreme-speed pathway through heel-up bass drum mechanics that influenced a generation of deathgrind and extreme drummers. His Hate Eternal and Nile work demonstrates deathgrind's technical ceiling sustained across professional touring and recording standards.
+Derek Roddy (Hate Eternal / Nile) earns rank #10 for: hate eternal — "one take" deathgrind discipline and swivel technique mastery. Derek Roddy's reputation for recording drum tracks in one take represents deathgrind's most extreme discipline standard — not just speed but flawless sustained performance of brutal material. His instructional book "The Evolution of Blast Beats" and his swivel technique pioneered a biomechanically distinct extreme-speed pathway through heel-up bass drum mechanics that influenced a generation of deathgrind and extreme drummers. His Hate Eternal and Nile work demonstrates deathgrind's technical ceiling sustained across professional touring and recording standards.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 
@@ -144,4 +144,4 @@ A: Deathgrind drumming's gear requirements prioritize extreme speed and enduranc
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-25/daily",
+  "window": "2026-12-25/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -579,6 +579,34 @@
     {
       "id": "SVmdgtirmBA",
       "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "lMmsPRl-a_w",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "W0F44AT6e_U",
+      "slug": "nita-strauss",
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "AbQ1dTOGM8k",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "k2fFgaUEyVQ",
+      "slug": "matt-heafy",
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"

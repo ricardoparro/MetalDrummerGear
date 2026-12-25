@@ -2,9 +2,6 @@
   "Sitewide/clicks": {
     "level": 1
   },
-  "Sitewide/impressions": {
-    "level": 1
-  },
   "Drummer profiles/clicks": {
     "level": 1,
     "detail": "sent"
@@ -12,5 +9,9 @@
   "Drummer profiles/impressions": {
     "level": 2,
     "detail": "sent"
+  },
+  "Sitewide/impressions": {
+    "level": 1,
+    "clearSince": "2026-12-23"
   }
 }

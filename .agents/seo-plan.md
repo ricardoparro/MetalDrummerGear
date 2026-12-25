@@ -22474,3 +22474,46 @@ No sitewide proposal filed. The carried leads each need a source opened first, a
 5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
 7. Carried list from the 12-24 01:xx entry, unchanged.
+
+## 2026-12-25 ~07:xx UTC run (bank-capped — 1 proposal filed: #12109)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12106 already `ai-fix`) → 21 after filing. Metrics fresh (07:03 UTC). Friday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused by the brief (another guitar issue open: #12106). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,129 URLs (+1), 0 `/llms/**.md`, 20 `/guitar` URLs. `/guitar/kiko-loureiro` is now 200 and in the sitemap — yesterday's recheck item closed. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff and Quick Facts count not re-done this run.
+- GSC 7d: 245 clicks / 18,931 impr / 1.29% / pos 8.5 (same as 01:xx). GA4: 1,127 sessions, 369 organic; Singapore 548 sessions at 547 users.
+- Content-gap table: empty. Nothing filed on CTR. The one guitar row over 50 impressions (`/guitar/synyster-gates`, 71 impr, 0 clicks, pos 12.0) is unchanged from 01:xx; same reasoning, no title change proposed.
+- Instrument table and alert state are the same window and levels as 01:xx (12-16..22; profiles 61 clicks vs 84). No new evidence on the decline; per-query position comparison was not done here (CEO deep run has it). No cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### This run's question: which bands did Alex Rüdinger record with, and which did he only tour with?
+Picked because `/drummer/alex-rudinger` is the second-largest profile row by impressions in the 12-16..22 table (a name search, 0 clicks, pos 14.4), and the claim is tenure/credits, not gear.
+Opened and read: Modern Drummer "Catching Up With… Good Tiger's Alex Rüdinger" (web 23 Feb 2017, intro only, paywalled; via fetch summarizer) — "has filled in on tours with Monuments and Revocation"; Lambgoat 10 Nov 2014 (via summarizer) — Rudinger replaces Mike Malyan on the Monuments tour with Devin Townsend and Animals As Leaders; Wikipedia raw wikitext — no Monuments or Revocation release in the discography; Blabbermouth 24 and 28 Oct 2025 on Trivium (via summarizer). Metal Injection's Revocation fill-in article and a MetalSucks item returned 403 and were **not** read; the Revocation year (2015) and reason (Dubois-Coyne's arm) come from search snippets only and are kept out of the proposed wording.
+- **#12109** five lines in four files (`api/drummers/index.js` ~3696; `extendedBios.js` ~8908, ~8968; `drummerEvolution.js` ~21969, ~22027; `soundLikeGuides.js` ~17504) move Monuments and Revocation from studio/recording credits to tour fill-ins, "2014" for Monuments only. `soundLikeGuides.js` ~17694/~17710 already say "session/touring" and are excluded. Mirrors regenerate.
+- Said in the issue as not established: Revocation year and reason; that he never recorded with either (the claim is removed, not denied).
+- Checked and found consistent with a source: Good Tiger exit June 2018 (Lambgoat/Metal Injection headlines via search, not opened).
+
+### Leads, not filed (each needs its source opened first)
+- **Trivium status.** Site says "touring/studio drummer" since 2025. Blabbermouth 24 Oct 2025 band statement: "will join us on tour starting next week and will be part of our writing sessions for the next TRIVIUM record"; Blabbermouth 28 Oct 2025 headline calls him "new TRIVIUM drummer". A Chaoszine headline ("announce new permanent drummer") and Wikipedia's 2026 album entry were seen but not read. If a 2026 band statement or album credit exists, the wording and `bands.js` history may be stale.
+- **Light the Torch.** Site says "live touring (2021)"; Wikipedia says he joined in 2021 and played on *You Will Be the Death of Me*, citing Ghost Cult 4 Jun 2021 (403, not read).
+- **7 Horns 7 Eyes.** Site says "member since 2018"; Wikipedia lists it under session/touring. No primary source opened.
+- `gearPriceHistory.js` ~9487 meta description gives $3,630/$3,702, matching its own `originalTotal`; closed #10310's title cites $4,800/$5,100 for the mirror. Not looked into — pricing is the Drum review editor's lane if it is a conflict at all.
+
+Seven slots left unused: each remaining lead needs a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12109 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Rüdinger leads above — Trivium status first (look for a 2026 band statement or album credit that can be opened).
+3. Sample five `drummerEvolution.js` era quotes against the interview each one names.
+4. `soundLikeGuides.js` ~12593 Roddy "without punch-ins or editing" — after #12108 merges, to avoid overlapping it.
+5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+7. Carried list from the 12-24 01:xx entry, unchanged.

@@ -21966,7 +21966,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2013-Present',
         startYear: 2013,
         endYear: 2026,
-        description: 'Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still active) and progressive metalcore band Good Tiger (2015-2018), then progressive band 7 Horns 7 Eyes in 2018 (still active), while building an extensive session resume — recording credits with Whitechapel ("Kin", 2021), Nonvector ("Ashen Time", 2024), Cognizance, Monuments, Revocation, and Intronaut, plus touring with Whitechapel (2019-2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium. This era is anchored by his official Tama Drums, Evans, and Meinl endorsements: a Tama Starclassic Performer B/B kit with a 20x16" bass drum and 14x6" STARPHONIC Brass snare (SLP Black Brass as an alternate), driven by Tama Speed Cobra pedals, Evans heads across the kit, and Meinl Byzance/MB20 cymbals.',
+        description: 'Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still active) and progressive metalcore band Good Tiger (2015-2018), then progressive band 7 Horns 7 Eyes in 2018 (still active), while building an extensive session resume — recording credits with Whitechapel ("Kin", 2021), Nonvector ("Ashen Time", 2024), Cognizance, and Intronaut, plus touring with Whitechapel (2019-2021) and Light the Torch (2021) and tour fill-ins with Monuments (2014) and Revocation. In 2025 he became the touring/studio drummer for Trivium. This era is anchored by his official Tama Drums, Evans, and Meinl endorsements: a Tama Starclassic Performer B/B kit with a 20x16" bass drum and 14x6" STARPHONIC Brass snare (SLP Black Brass as an alternate), driven by Tama Speed Cobra pedals, Evans heads across the kit, and Meinl Byzance/MB20 cymbals.',
         albums: ['Whitechapel - Kin (2021)', 'Nonvector - Ashen Time (2024)', 'Session/touring credits with Cognizance, Monuments, Revocation, and Intronaut'],
         tours: ['Whitechapel touring lineup (2019-2021)', 'Light the Torch touring dates (2021)', 'Trivium touring lineup (2025-present)'],
         image: null,
@@ -22024,7 +22024,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What bands has Alex Rüdinger played drums for?',
-        a: 'Alex Rüdinger has played with Threat Signal (2010-2012), The HAARP Machine (2012-2013), The Faceless (2013-2014), Conquering Dystopia (2013-present), Good Tiger (2015-2018), 7 Horns 7 Eyes (2018-present), and became the touring/studio drummer for Trivium in 2025. He has also recorded and toured with Whitechapel, Nonvector, Cognizance, Monuments, Revocation, and Intronaut.',
+        a: 'Alex Rüdinger has played with Threat Signal (2010-2012), The HAARP Machine (2012-2013), The Faceless (2013-2014), Conquering Dystopia (2013-present), Good Tiger (2015-2018), 7 Horns 7 Eyes (2018-present), and became the touring/studio drummer for Trivium in 2025. He has also recorded or toured with Whitechapel, Nonvector, Cognizance, and Intronaut, and filled in on tours with Monuments and Revocation.',
       },
       {
         q: 'What drum kit does Alex Rüdinger play?',

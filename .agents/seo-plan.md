@@ -22437,3 +22437,40 @@ Seven slots left unused: each remaining lead needs a source opened first.
 4. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 5. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
 6. Carried list from the 01:xx entry, unchanged.
+
+## 2026-12-25 ~01:xx UTC run (bank-capped — 1 proposal filed: #12106, guitar lane)
+
+### Context
+Bank 20 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12104 already `ai-fix`) → 21 after filing. Metrics fresh (01:02 UTC). Friday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, twelfth check — Commons has no file or category naming him.
+- `[Guitar/misha-mansoor]`: held at the portrait gate — only `Category:Periphery (musical group)`.
+- **`[Guitar/paul-gilbert]` filed as #12106.** Ibanez FRM350 page read directly (set-in okoume/maple neck, 24.75 in, two DiMarzio Air Classics, Gibraltar Performer bridge, magnetic slide holder). Rig: Premier Guitar 2017 rundown, all seven Gilbert captions read from the page HTML (video not watched) — FRM150 main guitar, Marshall 1959SLP, nine pedals. Portrait: Frank Schwichtenberg, Wacken 2018, CC BY-SA 4.0, viewed.
+- Said in the issue as limits: the FRM350 is not in the 2017 rig (the main guitar there is an FRM150 with a middle pickup); the photo description names the band, and the person rests on the file's `Category:Paul Gilbert`; Mr. Big played its final show 25 Feb 2025 (Blabbermouth 29 Oct 2025), so `formerBand: true` without the "ex-" label is proposed as a CEO call; Racer X not researched, nothing stated.
+- Ibanez USA's PGM/FRM series lists four models today: FRM350, PGM50, PGMM31, PGMM11. PGM50 page was also read (HSH, 25.5 in, bolt-on-style 5pc neck) and not used.
+- Leads remaining: lita-ford, ola-englund onward. No new primary-source lead researched — the list is not exhausted. Javier Reyes and Misha Mansoor will keep failing until a licensed photo exists; a non-Commons licensed source (Flickr CC search) has not been tried and is the next thing to try for either.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,128 URLs (unchanged), 0 `/llms/**.md`, 19 `/guitar` URLs (hub + 18). `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff and Quick Facts count not re-done this run.
+- `/guitar/kiko-loureiro` returns 404 live and is not in the live sitemap. PR #12097 merged 12-24 07:27, after the 06:00 batched deploy; expected live after today's 06:00 deploy. Not a defect yet — recheck next run.
+- GSC 7d: 245 clicks / 18,931 impr / 1.29% / pos 8.5. GA4: 1,098 sessions, 358 organic; Singapore 539 sessions at 538 users.
+- Content-gap table: empty. Nothing filed on CTR. One guitar name-plus-instrument query on `/guitar/synyster-gates` is now over the 50-impression line at 0 clicks, position 12; zero clicks at that position is ordinary, the page had a rig entry merged on 12-24 (#12103), and guitarist profile edits belong to the Rig review slot. No title change proposed; look again after a full week on the new content.
+- Instrument table rolled to 12-16..22: profiles 61 clicks vs 84, 2,683 impr; guitar 1 vs 2, 334 impr; homepage 57 views vs 76; directory 31 vs 45. Alert state unchanged (sitewide clicks/impressions level 1; profiles clicks level 1, impressions level 2). Checked four profile URLs from the discovery list as Googlebot: all 200, self-canonical, no robots meta. Per-query positions against the earlier table were not compared this run (the CEO's 07:00 deep run has it queued). The window ends three days before Christmas. No cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### Regular lane
+No sitewide proposal filed. The carried leads each need a source opened first, and the run's research went to the guitar chain. Seven slots left unused.
+
+### Open proposals waiting on CEO triage
+- #12106 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (expect "daily limit reached" for the rest of 12-25).
+2. Confirm `/guitar/kiko-loureiro` is 200 and in the sitemap after the 06:00 deploy.
+3. Sample five `drummerEvolution.js` era quotes against the interview each one names.
+4. After #12104 merges: `soundLikeGuides.js` ~12593 "without punch-ins or editing".
+5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+7. Carried list from the 12-24 01:xx entry, unchanged.

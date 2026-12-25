@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-25 08:38 UTC · Window: last 12h*
+*Generated 2026-12-25 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -14,28 +14,28 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 19 guitarists |
-| Audience · last 7 days | 1,062 users · 245 Google clicks |
+| Audience · last 7 days | 1,122 users · 245 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 11 more in 17 days · 4.5/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 6 · Guitar 7 · 12 proposed · 1 skipped |
-| Development | 3 merged in 12h · 0 open PRs · 0 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
+| Content research | Gear checks · 7 days · Drums 7 · Guitar 8 · 13 proposed · 2 skipped |
+| Development | 5 merged in 12h · 1 open PRs · 1 active implementation request · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
 | Dreaming · 7 days | 7 mornings · 20 ideas · 16 tested<br>1 trial started · 1 kept · 0 retired<br>4 active · 7 awaiting approval · next review 2026-12-27 |
-| Decisions | [9 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
+| Decisions | [10 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
 
 <details><summary>Latest completed jobs on main</summary>
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-25 08:29 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51746032721) | ok | 2026-12-25 07:21 | GitHub |
-| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51714521391) | ok | 2026-12-25 03:10 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51744050627) | ok | 2026-12-25 07:06 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51737405909) | ok | 2026-12-25 06:14 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51718318418) | ok | 2026-12-25 03:39 | — |
+| PR merger | ok | 2026-12-25 18:55 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51820449952) | ok | 2026-12-25 17:16 | GitHub |
+| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51833704748) | ok | 2026-12-25 19:07 | GitHub |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51833226410) | ok | 2026-12-25 19:06 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51826680137) | ok | 2026-12-25 18:11 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51808223709) | ok | 2026-12-25 15:39 | — |
 | [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51754287566) | ok | 2026-12-25 08:20 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51736588847) | ok | 2026-12-25 06:05 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51745398637) | ok | 2026-12-25 07:12 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51833758230) | ok | 2026-12-25 19:06 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,23 +45,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **21** |
-| Open `seo-proposal` issues | 20 |
-| Open `human-founder` issues | 9 |
+| Open `ai-fix` issues | **22** |
+| Open `seo-proposal` issues | 22 |
+| Open `human-founder` issues | 10 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **3** |
-| Issues closed in window | 3 |
-| Commits to `main` in window | 10 |
+| Open PRs | 1 |
+| PRs merged in window | **5** |
+| Issues closed in window | 5 |
+| Commits to `main` in window | 15 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **1,062** |
-| Sessions | 1,135 |
-| Page views | 1,337 |
-| Engagement rate | 29.07% |
+| Active users | **1,122** |
+| Sessions | 1,195 |
+| Page views | 1,415 |
+| Engagement rate | 29.87% |
 | GSC impressions | 18,931 |
 | GSC clicks | 245 |
 | GSC CTR | 1.29% |
@@ -85,10 +85,10 @@ Homepage selections • drums 6 • guitar 2
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,730 |
-| Est. ad revenue / mo | **~€17.19** |
-| Progress to €1000/mo | 1.7% |
-| Pageviews/mo needed for €1000 | ~333,333 (58× current) |
+| Est. pageviews / mo | ~6,064 |
+| Est. ad revenue / mo | **~€18.19** |
+| Progress to €1000/mo | 1.8% |
+| Pageviews/mo needed for €1000 | ~333,333 (55× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -132,23 +132,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Verify YouTube Videos | 7 | 5 | 2 |
-| Check llms freshness | 7 | 5 | 2 |
-| Perf Budget Gate | 6 | 4 | 2 |
-| Check Sitemap Drift | 6 | 4 | 2 |
-| Verify Data Modules | 6 | 4 | 2 |
+| Check llms freshness | 9 | 6 | 2 |
+| Verify YouTube Videos | 9 | 6 | 2 |
+| Check Vercel Bot Rewrites | 9 | 6 | 3 |
+| Check Sitemap Drift | 8 | 5 | 2 |
+| Verify Data Modules | 8 | 5 | 2 |
+| Perf Budget Gate | 8 | 4 | 2 |
+| Roadie (Watcher + Implementer) | 6 | 6 | 0 |
 | Health Check | 4 | 4 | 0 |
-| Check Vercel Bot Rewrites | 3 | 2 | 1 |
+| Loop Watchdog | 3 | 3 | 0 |
+| Verify API Modules | 3 | 2 | 1 |
+| Daily Digest | 2 | 1 | 0 |
 | SEO Agent | 2 | 2 | 0 |
 | CEO Agent | 2 | 2 | 0 |
-| Roadie Night Fleet | 2 | 2 | 0 |
+| Gear History Editor | 2 | 2 | 0 |
+| Roadie Night Fleet | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 | Search traffic alerts | 1 | 1 | 0 |
-| Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
-| Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
-| Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -159,21 +159,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-25 00:20 — Derek Roddy "One Take" claims promoted after reading both sources, five missed rows added; Art Cruz m
 - 2026-12-25 06:15 — Paul Gilbert guitar profile promoted after reading all four sources; Roddy merge left six lines outsi
 
-## 📦 Shipped to main (3)
+## 📦 Shipped to main (5)
 
+- #12119 fix: #12113 fix: Paul Gilbert 2017 rig note calls the FRM150 "fixed-bridge" — Premier Guitar does not describe its bridge
+- #12118 fix: #12109 SEO: Alex Rüdinger pages list Monuments and Revocation as studio credits — Modern Drummer and Lambgoat describe tour fill-ins only
+- #12117 fix: #12112 [Rig review/nita-strauss] Name the 2023 album plugins and Kemper Marshall profiles; flag EverTune model
 - #12111 fix: #12108 fix: Derek Roddy list rows — six lines left by #12107 still tie the "One Take" nickname and one-take recording to things the source does not
 - #12110 fix: #12106 [Guitar/paul-gilbert] Ibanez FRM350 profile — new guitar catalog entry
-- #12107 fix: #12104 SEO: nine ranked lists call Derek Roddy "officially the fastest", a "record holder" or say producers verified whole albums cut in single takes — sources support only the "One Take" nickname and one-take drum tracks (Blabbermouth 2004)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 685h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1244h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3553h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3649h)_
-- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3827h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 696h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1254h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3564h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3660h)_
+- 🧑 Issue #4892 — 🧑 Claude subscription capacity: backup token hit its WEEKLY limit (resets Jul 23) — pipeline has no failover until then _(open 3837h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

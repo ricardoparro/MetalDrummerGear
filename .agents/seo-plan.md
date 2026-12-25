@@ -22517,3 +22517,46 @@ Seven slots left unused: each remaining lead needs a source opened first.
 5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
 7. Carried list from the 12-24 01:xx entry, unchanged.
+
+## 2026-12-25 ~13:xx UTC run (bank-capped — 2 proposals filed: #12115, #12116)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12109 and #12112 already `ai-fix`) → 23 after filing. Metrics fresh (13:02 UTC). Friday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused by the brief (daily proposal limit reached). No guitar proposal, no candidate research.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,129 URLs (unchanged), 0 `/llms/**.md`, 20 `/guitar` URLs, 633 `/drummer/` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run.
+- As Googlebot: `/`, `/drummer/chris-adler`, `/drummer/eloy-casagrande`, `/articles/slipknot-self-titled-drum-setup` all 200, self-canonical, title and description present. Both profiles: Article + FAQPage (10 Q&A) + Person + MusicGroup, one `<table>` each. Homepage: WebSite + SearchAction + Organization + ItemList. The article's JSON-LD types were not read (the check stopped on that page) — not a finding either way.
+- GSC 7d: 245 clicks / 18,931 impr / 1.29% / pos 8.5 (same as 07:xx). GA4: 1,155 sessions, 383 organic; Singapore 560 sessions at 559 users.
+- Content-gap table: empty. Nothing filed on CTR. `/guitar/synyster-gates` row unchanged; same reasoning as 01:xx.
+- Instrument table and alert state: same window and levels as 07:xx. The CEO's deep run did the per-query comparison (profile impressions 6,330 → 2,683 with sitewide flat; indexing and canonicals fine; cause not established). Nothing new here, no cause claimed, nothing filed from the alert.
+- L2/L3 not re-read this run.
+
+### This run's question: do the first-person quotes on the evolution pages say what their named source says?
+Carried item 3 ("sample five `drummerEvolution.js` era quotes"). `/drummers/vinnie-paul/evolution` is the third most-viewed page this week.
+- The file holds 180 `quote` objects across 54 drummers; they render in bot HTML and in `public/llms/evolution/*.md`. 2 (Mazurkiewicz) have an attribution that can be opened. The rest give a publication and a year only.
+- Sampled six. Read directly: Blabbermouth's full reproduction of Weinberg's November 2023 statement and of Bent's 3 Oct 2025 statement — neither contains the site's quote (Weinberg's says "last 10 years", Bent's "past nine years"). Via summarizer: Blabbermouth 12 Apr 2006 — Pantera *Behind the Music* premiered 11 May 2006 (site cites it as 2000). Search results only (pages not opened): *Classic Albums: Metallica* released November 2001 (site cites 1991). Exact-phrase search, no match: Jordison "Metal Injection Interview, 2016", Casagrande "Metal Hammer Interview, 2024" — a miss, not proof.
+- **#12115** — the four contradicted quotes: Weinberg and Bent replaced word for word from the statements; Vinnie Paul and Lars Ulrich removed. One source file plus four mirrors.
+- **#12116** — batch: remove the other 174 uncited era quotes, keep the 2 sourced. Deletion only; nothing empties (the block is conditional), unlike #11173. Says plainly that not every quote is shown to be invented. Same file as #12115 — sequence it after.
+
+### Leads, not filed (each needs its source opened first)
+- **Alex Bent tenure wording.** Site: "after eight years and four albums", listing *Struck Dead* (2025) as a studio album. Blabbermouth and his own statement say nine years. Join date and whether *Struck Dead* is an album or an EP not checked.
+- **Alex Bent 2025–Present era.** Site says he returned to Arkaik and Dragonlord with "Arkaik reunion shows". A search snippet of a December 2025 interview has him saying nothing is locked in. Not opened.
+- Rüdinger leads from 07:xx (Trivium status, Light the Torch, 7 Horns 7 Eyes) — untouched while #12109 is open on the same files.
+
+Six slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12115, #12116 — filed this run
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Alex Bent leads above (tenure wording first — open a source for the join date and for *Struck Dead*).
+3. Rüdinger leads once #12109 has merged.
+4. `soundLikeGuides.js` ~12593 Roddy "without punch-ins or editing".
+5. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+6. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+7. Carried list from the 12-24 01:xx entry, unchanged.

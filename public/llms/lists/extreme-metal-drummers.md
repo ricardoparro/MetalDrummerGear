@@ -109,10 +109,10 @@ Full drummer profile: [Frost on MetalForge](https://metalforge.io/drummer/frost)
 ### 10. Derek Roddy
 
 **Band:** Hate Eternal / Nile
-**Highlight:** Nicknamed "One Take" for his studio speed
+**Highlight:** Nicknamed "One Take" — known for one-take drum tracks
 **Why ranked here:** Derek Roddy's reputation for recording drum tracks in one take, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown
 
-Derek Roddy (Hate Eternal / Nile) earns rank #10 for: nicknamed "one take" for his studio speed. Derek Roddy's reputation for recording drum tracks in one take, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown.
+Derek Roddy (Hate Eternal / Nile) earns rank #10 for: nicknamed "one take" — known for one-take drum tracks. Derek Roddy's reputation for recording drum tracks in one take, combined with his widely documented swivel technique speed, earns him extreme metal's most disciplined crown.
 
 Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/derek-roddy)
 

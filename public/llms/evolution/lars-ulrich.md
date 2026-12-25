@@ -87,8 +87,6 @@ Producer Bob Rock pushed Metallica toward a cleaner, more arena-ready sound. The
 - Smaller, more focused kit configuration for cleaner studio sound
 - Setup designed for arena and stadium touring at scale
 
-> "The Black Album changed everything. We had to step up the production, and the drums had to be perfect." — *Classic Albums Documentary, 1991*
-
 ---
 
 ## St. Anger / Death Magnetic Era (2001–2008)

@@ -37,8 +37,6 @@ The pre-groove metal years. Young Vinnie and Dimebag played hard rock and glam m
 - Four independent label albums released 1983–1988 before major label signing
 - Transitioned from glam/hard rock toward thrash and groove influences late in the decade
 
-> "Dad always supported us. He bought us our first real gear and believed in what we were doing. That foundation made everything possible." — *VH1 Behind the Music — Pantera, 2000*
-
 ---
 
 ## Cowboys from Hell Era (1990–1991)

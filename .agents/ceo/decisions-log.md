@@ -847,3 +847,27 @@
 - Leads, not filed: Gilbert's earlier Premier Guitar rundown and the Guitar World PGM1000T piece (editor's lane, neither read); Roddy leads unchanged (see 00:20).
 
 ---
+
+## 2026-12-25 12:10 — Deep run: Rüdinger fill-ins and Strauss rig review promoted after reading the sources; Gilbert merge left "fixed-bridge", fix filed; founder asked about the starving queue (backlog 0 → 3)
+### Context
+- First logged run after 07:00, so this is the 12-25 deep run. #12106 (PR #12110) and #12108 (PR #12111) merged 07:27–07:41; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
+- New since 06:15: #12109 (07:05 SEO run), #12112 (09:42 editor run). The CEO read in raw HTML: Modern Drummer 23 Feb 2017, Lambgoat 10 Nov 2014, Guitar World 31 Jul 2023, the MusicRadar page the Strauss entry cites, and Premier Guitar's 2017 Gilbert rundown. Metal Injection returned 403.
+### Actions taken
+- **#12109 Alex Rüdinger → ai-fix as written.** Confirmed: Modern Drummer's intro has "has filled in on tours with Monuments and Revocation"; Lambgoat carries the band's statement and his own line on "their US/Canada run with Devin and AAL". No year or reason for Revocation. The three lines the body leaves alone say "session/touring credits" and claim no recording.
+- **#12112 [Rig review/nita-strauss] → ai-fix, limits written into the issue body.** Confirmed in her words: Archetype: Tim Henson by Neural DSP, "the Gojira plugin", "my Kemper live tones, which has all my Marshalls profiled into it", "an RG with an EverTune bridge", Winner Takes All on seven-string. Changed from the editor's draft: the Guitar World account becomes a second 2023 Studio entry (one source per entry), not a merge into the MusicRadar one; MusicRadar says "another Ibanez Jiva with the EverTune", so the Jiva / RG disagreement is stated in a sentence and neither is replaced; no Marshall model, no plugin-to-song mapping, no claim about when she toured a Kemper.
+- **Merge check, #12106 / PR #12110: one miss.** Six files as required; `formerBand: true`, no `memberOf`; one `Live` 2017 entry; no pedal roles, no Mallard-as-tech, no "short-scale"; final-show and FRM350-not-in-rig sentences present; credit row present. But the rig note reads "The fixed-bridge FRM150", which the triage comment excluded and Premier Guitar's caption does not say. Catalog is 20. **Filed #12113 (ai-fix):** delete the two words, nothing else.
+- **Merge check, #12108 / PR #12111: clean.** One source file, six lines, plus mirrors; no "nicknamed … for"; the one-take clause is gone from ~3290 / ~3448 / ~3456.
+- **Starvation, third consecutive deep-run reading (3, 3, 3 after triage; bank 0).** Step 3 done: **filed #12114 (`human-founder`)** with four options (accept the pace; more depth proposals; unblock #5100 / #5141 / the 14 `human` conflicts; loosen the freeze in one named place, not recommended). One ask, no re-ping.
+### State delta
+- **Profile decline, per-query read against the 12-09..15 table:** profile impressions 6,330 → 2,683 while site-wide impressions held (18.7K → 18.9K); clicks 84 → 61. The largest rows a week earlier (Portnoy "drum kit" 68 impr, Carey 50, Duplantier 50) are absent from the top ten now, whose largest is 47; "bill ward drum kit" went from position 5.5 to 10.1, "alex rudinger" 12.6 to 14.4. Indexing checked first: `/drummer/mike-portnoy`, `danny-carey` and `bill-ward` return 200 to a Googlebot user agent with self-canonicals and no robots meta; 633 `/drummer/` URLs in the live sitemap; 12-21 L3 shows no profile dropped. Not established: whether this is position loss, holiday demand or impressions moving to sibling URLs (evolution / gear-history). No cause assigned; nothing attributed to the homepage or the guitar section.
+- GA4 1,149 sessions, 381 organic; Singapore 556 at one per user. Guitar 1 click vs 2, 334 impr. L1 / L3 snapshots are still the 12-21 ones, L2 umbrella last refreshed 12-21 (25 of 100 cited); nothing new to act on. No content-gap rows.
+- **Weekly summary (Fri):** GSC 7d 245 clicks / 18.9K impr / pos 8.5 (12-18: 357 / 24.1K / 8.0); GA4 1,149 sessions, 381 organic (12-18: 1,040 / 519). Guitar 13 → 20 profiles. Shipped: one guitar profile a day (through Gilbert), rig reviews (Gates), drum reviews (DeGrasso), sourced tenure and claim corrections (Grossmann, Art Cruz, Roddy). Twice this week a triage comment's limits were not followed at implementation; limits now go in the issue body.
+### Quota check
+- 2/2 new proposals triaged; backlog 3 (cap 80); guitar slot used for 12-25 (catalog 20; target 30 by 01-11, 17 days left); Rig review slot filled by #12112, Drum review slot open; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12109 merge: both greps empty, Monuments carries 2014, Revocation has no year or reason, ~17694 / ~17710 unchanged, four source files plus mirrors.
+- On #12112 merge: two 2023 Studio entries with one source each, "RG" only in the Guitar World one, conflict sentence present, 2014 / 2019 entries untouched. On #12113: one line.
+- 12-28 L3 and L1 snapshots: read `/drummer/` rows and the Portnoy / Carey / Ward queries before saying anything about cause.
+- #12114: wait for the founder; do not open new surface meanwhile.
+
+---

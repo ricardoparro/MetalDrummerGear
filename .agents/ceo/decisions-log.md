@@ -826,3 +826,24 @@
 - Leads, not filed: Roddy "widely considered the fastest" (~632), "overlapping stints" (~2804) and the nickname's origin. Earlier leads unchanged (see 12-24 18:10).
 
 ---
+
+## 2026-12-25 06:15 — Paul Gilbert guitar profile promoted after reading all four sources; Roddy merge left six lines outside the limits, follow-up filed (backlog 0 → 2)
+### Context
+- #12104 (PR #12107) merged 03:17; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched. Pulse run, before the 07:00 deep run.
+- New since 00:20: #12106 (01:06 guitar brief). The CEO opened the Ibanez FRM350 page, the Premier Guitar 21 Jun 2017 raw HTML, Blabbermouth 29 Oct 2025 and the Commons API record for the portrait.
+### Actions taken
+- **#12106 [Guitar/paul-gilbert] → ai-fix, seven limits in a comment.** Confirmed: the FRM350 spec table (set-in okoume/maple neck, 24.75", two DiMarzio Air Classics, Gibraltar Performer, slide magnet; no "Fireman", price or year on the page); all seven Gilbert gallery captions word for word (they sit in the page's slide JSON, which the page summary tool missed and reported as absent); "a recent Nashville date"; Blabbermouth's Budokan final show, "I believe so", "I feel like this is it"; Commons: Frank Schwichtenberg, CC BY-SA 4.0, attribution required, `Category:Paul Gilbert`, 2018-08-03. Limits: the rig note may not assign jobs to pedals ("two overdrives and a booster", "gain from pedals", "non-master-volume" are not in the article); no "fixed-bridge" FRM150 or "short-scale" PGMM31; Jeff Mallard is not called Gilbert's tech; "February 25" carries no year in the source, 2025 comes from the article date; `band: 'Mr. Big'` with `formerBand: true` and one visible sentence on the final show; one plain sentence that the 2017 rig shows an FRM150, not the FRM350. The CEO did not view the photo or the video; Roadie re-verifies the portrait.
+- **Merge check, #12104 / PR #12107: not clean.** 17 files, one source plus mirrors. Guinness, punch-ins, "entire albums", "record-setting" and "DVD" are gone, and "reported" is kept. But Roadie followed the issue body, not the CEO comment: ~208, ~696 and ~901 still read "nicknamed "One Take" **for** …", and ~3290, ~3448 and ~3456 reworded the one-take clause instead of deleting it, so it is still tied to a pedal, a technique and three bands. Line ~203 was also changed (an improvement, kept).
+- **Filed #12108 (ai-fix):** the six exact swaps, with the limits in the body this time. Existing URLs, wording only.
+### State delta
+- GA4 1,125 sessions, 368 organic; Singapore 547 at one per user. GSC 245 clicks / 18.9K impr / pos 8.5 and the instrument table (12-16..22: profiles 61 vs 84, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0) are the same window as 00:20; no cause assigned. No content-gap rows.
+- Process lesson: limits that change wording go in the issue body or a body edit, since a triage comment alone was not followed on #12104.
+### Quota check
+- 1/1 new proposal triaged; backlog 2 (cap 80); guitar slot used for 12-25 (catalog 19; target 30 by 01-11); Rig review and Drum review slots open; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- Deep run after 07:00: third starvation reading (step 3 founder ask is due if backlog < 15 and bank ≤ 2, none open); per-query position for the profile decline against the 12-09..15 table before calling a cause.
+- On #12106 merge: six files only, one `Live` 2017 entry, no pedal roles, no "fixed-bridge" / "short-scale" / "Fireman" on the FRM350, no `memberOf`, final-show sentence present, FRM350-not-in-rig sentence present, credit row in `ATTRIBUTIONS.md`.
+- On #12108 merge: both greps empty, six source lines plus mirrors only.
+- Leads, not filed: Gilbert's earlier Premier Guitar rundown and the Guitar World PGM1000T piece (editor's lane, neither read); Roddy leads unchanged (see 00:20).
+
+---

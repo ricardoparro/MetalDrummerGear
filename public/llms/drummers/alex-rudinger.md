@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-25"
 ---
 
 # Alex Rüdinger — Drum Kit & Gear Setup
@@ -34,11 +34,11 @@ Rüdinger is also a D'Addario/Evans artist: Evans' own artist page credits him w
 
 ## Biography
 
-Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012. He went on to join The HAARP Machine (2012–2013) and technical death metal band The Faceless (2013–2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, Monuments, Revocation, and Intronaut, and live touring with Whitechapel (2019–2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium.
+Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012. He went on to join The HAARP Machine (2012–2013) and technical death metal band The Faceless (2013–2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019–2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium.
 
 Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012.
 
-He went on to join The HAARP Machine (2012-2013) and technical death metal band The Faceless (2013-2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, Monuments, Revocation, and Intronaut, and live touring with Whitechapel (2019-2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium, bringing his technical drum set vocabulary to one of modern metal's most prominent bands.
+He went on to join The HAARP Machine (2012-2013) and technical death metal band The Faceless (2013-2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019-2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium, bringing his technical drum set vocabulary to one of modern metal's most prominent bands.
 
 ## Career Highlights
 
@@ -155,7 +155,8 @@ A: Alex Rüdinger uses Tama Roadpro stands and a Tama 1st Chair Ergo-Rider drum 
 ## Trivia
 
 - Received his first drum kit at age 12 and began his professional career at 18
-- Recorded studio sessions for Whitechapel, Nonvector, Cognizance, Monuments, Revocation, and Intronaut
+- Recorded studio sessions for Whitechapel, Nonvector, Cognizance, and Intronaut
+- Filled in on tours with Monuments (2014) and Revocation
 - Co-founded instrumental project Conquering Dystopia in 2013, still active as of this writing
 - Became Trivium's touring/studio drummer in 2025
 - Is an official Tama, Evans, and Meinl endorsed artist
@@ -196,4 +197,4 @@ Dated brand-endorsement timeline: [Alex Rüdinger's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*

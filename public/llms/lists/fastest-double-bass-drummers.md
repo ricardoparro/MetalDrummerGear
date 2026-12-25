@@ -60,7 +60,7 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 **Key gear:** Tama Speed Cobra 910 Double Pedal with custom spring tension for speed
 
 **Notable facts:**
-- Nicknamed "One Take" for recording drum tracks in one take
+- Nicknamed "One Take"; known for recording drum tracks in one take
 - Released "The Evolution of Blast Beats" instructional book
 - Developed the swivel technique now used by countless drummers
 

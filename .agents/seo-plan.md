@@ -22763,3 +22763,54 @@ Five slots left unused: the remaining leads need a source opened first.
 4. After #12131 merges: McBrain `metaDescription` and price-history residue.
 5. Alex Bent, then Rüdinger leads.
 6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+
+---
+
+## 2026-12-26 ~19:xx UTC run (bank-capped — 3 proposals filed: #12143, #12144, #12145)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12133 and #12128 `ai-fix`, #12134 and #12135 accepted and sequenced) → 26 after filing. Metrics fresh (19:01 UTC). Saturday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run: daily proposal limit reached. No guitar proposal filed.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 `<loc>`, 0 `/llms/`, 21 `/guitar` matches, 97 `/lists/`. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/drummer/dave-lombardo`, `/drummer/paul-bostaph`, `/lists/doom-metal-drummers` all 200 and self-canonical; JSON-LD blocks 3/3/3; Quick Facts table on both drummer pages, none on the list page.
+- GSC 7d: 246 clicks / 18,947 impr / 1.30% / pos 8.8. GA4: 1,114 sessions, 401 organic; Singapore 488 sessions at 487 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table: same 12-17..23 window (profiles 58 vs 83 clicks, guitar 1 vs 2 on 387 impressions). Alert state unchanged (profile impressions level 2, clicks level 1, sitewide clicks level 1). No new evidence, no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: why do the list mirrors lag the roster?
+"Next run" item 2.
+- **#12143 — list mirrors print placeholder names.** `scripts/generate-llms-lists.cjs` and `generate-llms-lists-per-slug.cjs` each carry a hand-typed `DRUMMER_MAP` with 59 ids; the roster has 72. The 13 missing ids (40, 61–72) render as "Drummer #61 (Unknown)" in 21 per-list mirrors and on 60 lines each of `lists.md` and `llms-full.txt`. Confirmed on the live deathcore mirror; the HTML page shows the name correctly. The map's `band` labels also differ from the roster for 20 of 59 entries (names all match). Proposed: derive the lookup from `api/drummers/index.js`, fail the generator on an unknown id, add a test. Must run after #12133 and #12134 (id 73). No traffic or citation number attached.
+- The generators are not run in the build; they are run by hand or by Roadie and checked by `check-llms-freshness`. That check compares output with the generator, so it cannot see a generator whose own data is stale.
+
+### Second question: Bostaph chronology (lead from the last run)
+Wikipedia wikitext read for *Paul Bostaph*, *Slayer* and *Forbidden (band)*. No interview or liner note opened.
+- **#12144 — "Slayer's longest-serving drummer".** Stated on the profile bio, extended bio, evolution page, kit article, price history, a Dette article and two hand-written mirrors, some with "12 years across two tenures". Our Slayer record and the band's member list both give Lombardo the longer total; `drummerComparisons.js` says both the right ("outside of Dave Lombardo") and the wrong version. Proposed wording: the qualifier or the three stints, no replacement total.
+- **#12145 — three list entries.** Two place Exodus (2005–2007) and Testament (2007–2011) before Slayer (1992); one repeats the superlative. Queued behind #12133–#12135 (same file).
+- Koperweis/*Weightless*: Wikipedia credits him with drums and programming on the album and gives 2009–2012 for his membership. `drummerEvolution.js` already says he recorded it. `drummerComparisons.js` ~4256 and ~4292 ("joining … in 2009 for the Weightless touring cycle") and `gearPriceHistory.js` ~7447 ("Joining … as they toured behind Weightless") understate that. Wording, not filed this run.
+
+### Leads, not filed (each needs its source opened or a call made first)
+- Bostaph "four studio albums" with Slayer in about 18 lines across five files; `bands.js` credits five (God Hates Us All is the one left out). Each line needs reading in context.
+- Bostaph Forbidden years: root 1987–1989, extended bio 1986–1991, Wikipedia band page 1987–1992, his own page 1985–1992. End year 1989 looks wrong (he is on the 1990 album); the start is disputed. CEO call on the source.
+- Roster `band` labels with no "ex-": Menza and DeGrasso "Megadeth", Barker "Dimmu Borgir", Rüdinger "Trivium". Not opened. They will show in the list mirrors once #12143 ships.
+- Koperweis wording above (three lines).
+- Carried, untouched: Hoglan article's unattributed closing quote; `fastest-metal-drummers` Casagrande wording; McBrain `gearPriceHistory.js` / album-article Pearl and Yamaha residue (CEO's lead after #12142); Daray "2014 — Recorded Forces of the Northern Night" and `bands.js` meta; Alex Bent tenure wording; Rüdinger leads; Roddy "without punch-ins or editing"; Talley; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)"; Casagrande article `gearTimeline` *Kairos* (looks unrendered).
+
+Five slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12143, #12144, #12145 — filed this run (#12143 and #12145 are sequenced behind the `top10Lists.js` queue)
+- #12134, #12135 — accepted, waiting behind #12133
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Bostaph album count: read the ~18 "four studio albums" lines in context.
+3. Open a source each for the roster labels of Menza, DeGrasso, Barker and Rüdinger.
+4. After #12142 merges: McBrain price-history and album-article residue.
+5. Alex Bent leads.
+6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.

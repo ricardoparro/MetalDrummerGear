@@ -34,9 +34,6 @@ Nicko McBrain endorses DW for hardware / pedals. They play the DW 9000 single pe
 
 ## Endorsement History
 
-- **1984** (Drums): Signed with Pearl — Pearl DLX kit used for the "Powerslave" world tour and "Live After Death"
-- **1984** (Hardware / Pedals): Signed with DW — Used a DW 5000 single pedal in this period
-- **1985** (Drums): Switched from Pearl to Yamaha — Moved to a Yamaha Recording Custom kit, used through 2010
 - **2010** (Drums): Switched from Yamaha to Sonor — Switched to the Sonor SQ2 signature kit, used until his 2019 British Drum Co. move
 - **2019** (Drums): Switched from Sonor to British Drum Co. — Became a British Drum Co. artist and toured with a Talisman snare in 2023
 - **2023** (Drumheads): Switched from Remo to Code — Code supplied custom snare and tom heads for The Future Past tour.
@@ -62,4 +59,4 @@ A: See the Endorsement History section above for a full timeline of Nicko McBrai
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

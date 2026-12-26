@@ -13473,50 +13473,53 @@ export const DRUMMER_EVOLUTION = {
     eras: [
       {
         id: 'nicko-mcbrain-1983-pearl-yamaha',
-        era: 'Pearl DLX / Yamaha Recording Custom Era',
+        era: 'Sonor Phonic Plus Concert Kit (1985 Live Setup)',
         years: '1983–1988',
         startYear: 1983,
         endYear: 1988,
-        description: 'Nicko McBrain joined Iron Maiden in 1982, replacing Clive Burr, and made his studio debut on Piece of Mind (1983). He signed with Pearl in 1984, playing a Pearl DLX kit for the Powerslave world tour and Live After Death — his most documented and photographed setup of the era — alongside a new DW 5000 single pedal. In 1985 he switched to a Yamaha Recording Custom kit, which carried him through Somewhere in Time (1986) and Seventh Son of a Seventh Son (1988). His famous single bass drum and single pedal — never a double kick — was already the defining technical signature of his playing.',
+        description: 'Nicko McBrain joined Iron Maiden in 1982, replacing Clive Burr, and made his studio debut on Piece of Mind (1983). The one setup this era documents is his 1985 stage kit. Speaking to Modern Drummer (December 1985 issue) before a Phoenix show on the World Slavery Tour, he said he played a nine-ply Sonor Phonic Plus concert kit with the bottom heads left off and a 24x18 bass drum, a Ludwig Super Sensitive snare he bought in 1974, a Ludwig Speed King pedal and no electronics. He went back to single-headed drums for live work because the white twin-headed kit Sonor built for him in 1984 was hard to mic under his low cymbals. That interview does not say which drums he used on Piece of Mind, Powerslave or the later studio albums listed here, so no studio kit is given for them.',
         albums: ['Piece of Mind (1983)', 'Powerslave (1984)', 'Somewhere in Time (1986)', 'Seventh Son of a Seventh Son (1988)'],
         tours: ['World Piece Tour 1983', 'World Slavery Tour 1984–1985', 'Somewhere on Tour 1986–1987', 'Seventh Tour of a Seventh Tour 1988'],
+        evidence: [
+          { label: 'Modern Drummer · December 1985 interview (1985 live kit)', url: 'https://www.moderndrummer.com/article/december-1985-nicko-mcbrain-heavy-metal-perfectionist/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl DLX → Yamaha Recording Custom',
-            details: 'Pearl DLX (1984, Powerslave world tour and Live After Death), Yamaha Recording Custom (from 1985, used on Somewhere in Time and Seventh Son of a Seventh Son)',
-            notes: 'Signed with Pearl in 1984 for the Powerslave era, then switched to Yamaha\'s Recording Custom kit in 1985 — the brand he would play for the next 25 years.',
+            item: 'Sonor Phonic Plus concert kit (9-ply, single-headed)',
+            details: '1985 live kit: bottom heads left off, 24x18 bass drum. While describing the setup he lists tom head sizes of 6, 8, 10, 12, 14, 16 and 18 inches',
+            notes: 'His own account in Modern Drummer, December 1985. He said he believed the shells were beech, and that he chose the concert kit because single-headed toms were easier to mic live than his white twin-headed 1984 Sonor kit, which he had never used in the studio. The tom sizes are as he lists them in the interview, not a measured spec. The interview does not cover the studio albums of this era.',
             change: CHANGE_TYPES.NEW,
           },
           snare: {
-            item: 'Ludwig Supraphonic LM400 14"x5" / Premier 2000 14"x6.5"',
-            details: 'Steel Supraphonic across most of this era, Premier 2000 on Somewhere in Time',
-            notes: 'The Supraphonic\'s steel crack defined Piece of Mind, Powerslave, and Seventh Son; the Premier 2000 was tuned low and dry, with minimal sustain, to match Somewhere in Time\'s flatter production.',
+            item: 'Ludwig Super Sensitive',
+            details: 'Bought at Manny\'s Music in 1974 and still his live snare in 1985',
+            notes: 'In 1985 he had owned the drum for 11 years. He also said Sonor was building him a free-floating snare at the time, after he tried a Pearl free-floating model and found the head wore out in one show.',
             change: CHANGE_TYPES.NEW,
           },
           cymbals: {
-            item: 'Paiste 2002 Series',
-            details: 'Standard hi-hat, crash, and ride spread',
-            notes: 'Paiste 2002 was the constant across this entire era regardless of drum brand — the cymbal relationship that has outlasted every drum endorsement change since.',
+            item: 'Paiste Rude, 2002, Sound Creation and Color Sound',
+            details: 'Drum roadie Steve Gadd\'s left-to-right list in the magazine: 17" 2002 crash/ride, 19" 2002 medium, 16" Rude crash/ride, 20" and 18" Color Sound, 22" Sound Creation, 20" Color Sound crash/ride, 20" Rude crash, 24" Novo China type, two 18" China crashes and a 40" gong',
+            notes: 'McBrain named the Rude, 2002 and Sound Creation lines himself and said the Color Sounds at the back were mostly for show. The size-by-size list is the roadie\'s, printed in brackets by Modern Drummer.',
             change: CHANGE_TYPES.NEW,
           },
           hardware: {
-            item: 'DW 5000 Single Pedal',
-            details: 'Single bass drum pedal throughout, adopted alongside the 1984 Pearl signing',
-            notes: 'Single pedal, single bass drum — the technical signature he has never abandoned, even as drum brands changed.',
+            item: 'Ludwig Speed King pedal / Sonor Signature Series hardware',
+            details: 'One Speed King on the 24x18 bass drum; Sonor Signature Series stands',
+            notes: 'He told Modern Drummer in 1985 that he had always used a Speed King and kept returning to it after trying other pedals. No electronics were used; the only processing he described was gating the toms.',
             change: CHANGE_TYPES.NEW,
           },
           sticks: {
-            item: 'Pro-Mark 5B',
-            details: 'Standard hickory',
-            notes: 'Pro-Mark 5B throughout this era, years before his Vic Firth signature model.',
+            item: 'Foote C',
+            details: 'Hickory',
+            notes: 'In the 1985 interview he said he had settled on the Foote C about 14 years earlier and bought his sticks himself.',
             change: null,
           },
           heads: {
-            item: 'Remo Ambassador Coated / Snare Side',
-            details: 'Standard configuration',
-            notes: 'Consistent Remo Ambassador heads across every album in this era.',
+            item: 'Ludwig Silver Dot Rockers',
+            details: 'Batter heads only on the toms, which had no bottom heads',
+            notes: 'Named in the 1985 Modern Drummer interview. He said Ludwig gave him a good price on heads but that they were not free.',
             change: null,
           },
         },
@@ -13529,10 +13532,11 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Joined Iron Maiden in 1982, replacing Clive Burr',
-          'Piece of Mind (1983) — studio debut, ahead of his first drum endorsement deal',
-          'Signed with Pearl in 1984 — Pearl DLX kit and new DW 5000 single pedal, used for Powerslave and Live After Death',
-          'Switched to Yamaha Recording Custom in 1985 — carried him through Somewhere in Time (1986) and Seventh Son of a Seventh Son (1988)',
-          'Single bass drum and single pedal already established as his career-defining technique',
+          'Piece of Mind (1983) — studio debut; the source read here does not document the kit on this or the other studio albums of the era',
+          '1985 live kit (World Slavery Tour): nine-ply Sonor Phonic Plus concert kit, single-headed toms, 24x18 bass drum',
+          'Chose single-headed toms for the stage because his white twin-headed 1984 Sonor kit was hard to mic',
+          'Ludwig Super Sensitive snare (bought 1974), Ludwig Speed King pedal, Ludwig Silver Dot Rockers heads, Foote C sticks',
+          'No electronics in 1985 — only the toms were gated',
         ],
 
         videos: [],
@@ -13544,7 +13548,7 @@ export const DRUMMER_EVOLUTION = {
         years: '1985–2010',
         startYear: 1985,
         endYear: 2010,
-        description: 'By Virtual XI (1998), McBrain was still playing the Yamaha Recording Custom kit he\'d switched to back in 1985 — paired with his first Premier signature snare and a full Paiste Signature cymbal setup, replacing the 2002s he\'d used since the early 1980s. The same Yamaha kit carried him through Bruce Dickinson and Adrian Smith\'s 2000 return on Brave New World, through Dance of Death (2003) and A Matter of Life and Death (2006) — the latter giving Iron Maiden its first UK #1 album since 1992 — and into The Final Frontier (2010), his final album on Yamaha before switching to Sonor. Across this stretch his snare evolved from the Premier Nicko McBrain Signature to the maple-shelled Premier Signia and back to an updated signature model, but the single bass drum pedal — unchanged since 1984 — never wavered.',
+        description: 'By Virtual XI (1998), McBrain was playing a Yamaha Recording Custom kit — paired with his first Premier signature snare and a full Paiste Signature cymbal setup, replacing the 2002s he\'d used since the early 1980s. The same Yamaha kit carried him through Bruce Dickinson and Adrian Smith\'s 2000 return on Brave New World, through Dance of Death (2003) and A Matter of Life and Death (2006) — the latter giving Iron Maiden its first UK #1 album since 1992 — and into The Final Frontier (2010), his final album on Yamaha before switching to Sonor. Across this stretch his snare evolved from the Premier Nicko McBrain Signature to the maple-shelled Premier Signia and back to an updated signature model, but the single bass drum pedal never wavered.',
         albums: ['Virtual XI (1998)', 'Brave New World (2000)', 'Dance of Death (2003)', 'A Matter of Life and Death (2006)', 'The Final Frontier (2010)'],
         tours: ['Virtual XI World Tour 1998', 'Brave New World Tour 2000–2001', 'Dance of Death World Tour 2003–2004', 'A Matter of the Beast Tour 2006–2007', 'The Final Frontier World Tour 2010–2011'],
         image: null,
@@ -13552,8 +13556,8 @@ export const DRUMMER_EVOLUTION = {
         gear: {
           drums: {
             item: 'Yamaha Recording Custom',
-            details: 'Same Yamaha Recording Custom kit adopted in 1985, played across all five studio albums of this era',
-            notes: 'No new drum-brand debut here — this is a continuation of the Yamaha Recording Custom kit he switched to in 1985, which he kept until moving to Sonor in 2010.',
+            details: 'Yamaha Recording Custom kit played across all five studio albums of this era',
+            notes: 'No new drum-brand debut here — he kept the Yamaha Recording Custom kit until moving to Sonor in 2010.',
             change: null,
           },
           snare: {
@@ -13570,8 +13574,8 @@ export const DRUMMER_EVOLUTION = {
           },
           hardware: {
             item: 'DW 5000 Single Pedal',
-            details: 'Unchanged since 1984 — one pedal, one bass drum',
-            notes: 'The same DW 5000 single pedal signed in 1984 — the single-pedal approach remained a point of pride through the entire reunion era.',
+            details: 'One pedal, one bass drum',
+            notes: 'DW 5000 single pedal — the single-pedal approach remained a point of pride through the entire reunion era.',
             change: null,
           },
           sticks: {
@@ -13595,11 +13599,11 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Virtual XI (1998) — still on the Yamaha Recording Custom kit adopted in 1985, debut of his first Premier signature snare',
+          'Virtual XI (1998) — on the Yamaha Recording Custom kit, debut of his first Premier signature snare',
           'Brave New World (2000) — Bruce Dickinson and Adrian Smith rejoin Iron Maiden',
           'A Matter of Life and Death (2006) — Iron Maiden\'s first UK #1 album since 1992',
           'Paiste 2002 replaced by Paiste Signature series across this era',
-          'Single bass drum pedal remained unchanged from 1984 throughout',
+          'Single bass drum pedal remained throughout',
         ],
 
         videos: [],
@@ -13686,11 +13690,11 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drums did Nicko McBrain use on Powerslave?',
-        a: 'For Powerslave (1984) and the Live After Death tour, Nicko McBrain played a Pearl DLX kit with a Ludwig Supraphonic LM400 14"x5" steel snare and Paiste 2002 cymbals — his most documented and photographed setup of the 1980s.',
+        a: 'The source read for this profile does not document the kit on the Powerslave (1984) sessions. For the tour that followed, McBrain told Modern Drummer (December 1985) that his live kit was a nine-ply Sonor Phonic Plus concert kit with single-headed toms and a 24x18 bass drum, played with a Ludwig Super Sensitive snare, a Ludwig Speed King pedal and no electronics.',
       },
       {
         q: 'Why did Nicko McBrain switch drum kits over his career?',
-        a: 'McBrain signed with Pearl in 1984 for a Pearl DLX kit (Powerslave, Live After Death), switched to Yamaha\'s Recording Custom kit in 1985 and stayed there for 25 years through Somewhere in Time, Seventh Son of a Seventh Son, and the reunion-era albums up to The Final Frontier (2010), then moved to Sonor\'s SQ1/SQ2 custom program for Senjutsu (recorded early 2019, released 2021), and in November 2019 to British Drum Co., his current drum brand — each move chasing a warmer, fuller tone while keeping his single-pedal technique unchanged.',
+        a: 'In 1985 McBrain told Modern Drummer he had gone back to a single-headed Sonor Phonic Plus concert kit for live shows because the white twin-headed Sonor kit built for him the year before was hard to mic. This profile then lists a Yamaha Recording Custom kit on the reunion-era albums up to The Final Frontier (2010), Sonor\'s SQ1/SQ2 custom program for Senjutsu (recorded early 2019, released 2021), and from November 2019 British Drum Co., his current drum brand.',
       },
       {
         q: 'What cymbals does Nicko McBrain use?',

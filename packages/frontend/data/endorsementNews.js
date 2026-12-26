@@ -1668,30 +1668,6 @@ export const ENDORSEMENT_TIMELINE = {
     },
     timeline: [
       {
-        year: 1984,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.DRUMS,
-        from: null,
-        to: 'Pearl',
-        notes: 'Pearl DLX kit used for the "Powerslave" world tour and "Live After Death"',
-      },
-      {
-        year: 1984,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.HARDWARE,
-        from: null,
-        to: 'DW',
-        notes: 'Used a DW 5000 single pedal in this period',
-      },
-      {
-        year: 1985,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
-        category: ENDORSEMENT_CATEGORIES.DRUMS,
-        from: 'Pearl',
-        to: 'Yamaha',
-        notes: 'Moved to a Yamaha Recording Custom kit, used through 2010',
-      },
-      {
         year: 2010,
         changeType: ENDORSEMENT_CHANGE_TYPES.SWITCHED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,

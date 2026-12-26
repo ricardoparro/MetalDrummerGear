@@ -1,6 +1,6 @@
 # Top 10 Viking Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/viking-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/viking-metal-drummers)
 
 ---
 
@@ -86,25 +86,25 @@ Inferno (Behemoth) earns rank #7 for: behemoth's blackened extremity. Inferno's 
 
 Full drummer profile: [Inferno on MetalForge](https://metalforge.io/drummer/inferno)
 
-### 8. Navene Koperweis
+### 8. Morgan Ågren
 
-**Band:** Entheos / ex-Animals as Leaders
+**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
 **Highlight:** Sweden's progressive extreme metal connection
 **Why ranked here:** Morgan Ågren, born in Umeå, Sweden, gained metal recognition for his work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within," placing him within the same Swedish extreme metal orbit that produced Viking metal's Gothenburg-adjacent scene
 
-Navene Koperweis (Entheos / ex-Animals as Leaders) earns rank #8 for: sweden's progressive extreme metal connection. Morgan Ågren, born in Umeå, Sweden, gained metal recognition for his work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within," placing him within the same Swedish extreme metal orbit that produced Viking metal's Gothenburg-adjacent scene.
+Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #8 for: sweden's progressive extreme metal connection. Morgan Ågren, born in Umeå, Sweden, gained metal recognition for his work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within," placing him within the same Swedish extreme metal orbit that produced Viking metal's Gothenburg-adjacent scene.
 
-Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/drummer/navene-koperweis)
+Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
-### 9. Alex Bent
+### 9. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's tribal folk-metal fusion parallel
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to Viking metal's own combination of Norse folk melody and black metal ferocity, even from outside the Nordic scene
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #9 for: sepultura's tribal folk-metal fusion parallel. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to Viking metal's own combination of Norse folk melody and black metal ferocity, even from outside the Nordic scene.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #9 for: sepultura's tribal folk-metal fusion parallel. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to Viking metal's own combination of Norse folk melody and black metal ferocity, even from outside the Nordic scene.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 10. Hannes Grossmann
 
@@ -150,4 +150,4 @@ A: Jocke Wallgren's Pearl Reference Pure kit with Zildjian A Custom and K Custom
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

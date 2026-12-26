@@ -1,6 +1,6 @@
 # Top 10 Gothic Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/gothic-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/gothic-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The most cinematic, atmospheric metal drummers and their closely related gothic-
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Daray, Inferno, Brann Dailor, Danny Carey, Igor Cavalera, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Daray, Inferno, Brann Dailor, Danny Carey, Richard Christy, and more.
 
 ### 1. Daray
 
@@ -56,15 +56,15 @@ Danny Carey (Tool) earns rank #4 for: tool's dark, hypnotic atmospheric architec
 
 Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/danny-carey)
 
-### 5. Igor Cavalera
+### 5. Richard Christy
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Death / Iced Earth
 **Highlight:** Control Denied's dark progressive death metal atmosphere
 **Why ranked here:** Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #5 for: control denied's dark progressive death metal atmosphere. Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing.
+Richard Christy (Death / Iced Earth) earns rank #5 for: control denied's dark progressive death metal atmosphere. Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing.
 
-Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
+Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 6. Mike Portnoy
 
@@ -150,4 +150,4 @@ A: Daray's Tama Starclassic Performer B/B kit with dark, theatrical Paiste RUDE 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

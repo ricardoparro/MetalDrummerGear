@@ -1,6 +1,6 @@
 # Top 10 Pagan Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/pagan-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/pagan-metal-drummers)
 
 ---
 
@@ -76,15 +76,15 @@ Jaska Raatikainen (Children of Bodom) earns rank #6 for: children of bodom's fin
 
 Full drummer profile: [Jaska Raatikainen on MetalForge](https://metalforge.io/drummer/jaska-raatikainen)
 
-### 7. Alex Bent
+### 7. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's tribal, indigenous folk-metal fusion parallel
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to pagan metal's own combination of pre-Christian folk identity and black metal ferocity, even from outside the Nordic and Slavic scenes
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #7 for: sepultura's tribal, indigenous folk-metal fusion parallel. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to pagan metal's own combination of pre-Christian folk identity and black metal ferocity, even from outside the Nordic and Slavic scenes.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #7 for: sepultura's tribal, indigenous folk-metal fusion parallel. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" fused Brazilian indigenous rhythms with thrash and death metal — a folk-and-extreme-metal fusion parallel to pagan metal's own combination of pre-Christian folk identity and black metal ferocity, even from outside the Nordic and Slavic scenes.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 8. George Kollias
 
@@ -150,4 +150,4 @@ A: Enslaved is widely credited as pagan metal's Norwegian pioneer, blending Viki
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

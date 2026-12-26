@@ -1,6 +1,6 @@
 # Top 10 Speed Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/speed-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/speed-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest speed metal drummers of all time. Lars Ulrich, Dave Lombardo, Scott
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Lars Ulrich, Dave Lombardo, Shannon Larkin, Gene Hoglan, Charlie Benante, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Lars Ulrich, Dave Lombardo, Scott Travis, Gene Hoglan, Charlie Benante, and more.
 
 ### 1. Lars Ulrich
 
@@ -36,15 +36,15 @@ Dave Lombardo (Slayer) earns rank #2 for: slayer's ferocious early speed metal f
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
-### 3. Shannon Larkin
+### 3. Scott Travis
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** Judas Priest
 **Highlight:** Judas Priest's "Painkiller" — speed metal's defining song
 **Why ranked here:** Scott Travis made his Judas Priest debut on 1990's "Painkiller," whose title track is widely considered speed metal's single most iconic recording, reinvigorating the veteran heavy metal band with an aggressive, high-tempo approach
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #3 for: judas priest's "painkiller" — speed metal's defining song. Scott Travis made his Judas Priest debut on 1990's "Painkiller," whose title track is widely considered speed metal's single most iconic recording, reinvigorating the veteran heavy metal band with an aggressive, high-tempo approach.
+Scott Travis (Judas Priest) earns rank #3 for: judas priest's "painkiller" — speed metal's defining song. Scott Travis made his Judas Priest debut on 1990's "Painkiller," whose title track is widely considered speed metal's single most iconic recording, reinvigorating the veteran heavy metal band with an aggressive, high-tempo approach.
 
-Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
+Full drummer profile: [Scott Travis on MetalForge](https://metalforge.io/drummer/scott-travis)
 
 ### 4. Gene Hoglan
 
@@ -66,25 +66,23 @@ Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: anthrax's east coast speed
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
-### 6. Raymond Herrera
+### 6. Drummer #63
 
-**Band:** Fear Factory / Brujeria
+**Band:** Unknown
 **Highlight:** Forbidden and Exodus — Bay Area speed metal scene
 **Why ranked here:** Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #6 for: forbidden and exodus — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
+Drummer #63 (Unknown) earns rank #6 for: forbidden and exodus — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
 
-Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
+### 7. Igor Cavalera
 
-### 7. Alex Bent
-
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's speed metal beginnings
 **Why ranked here:** Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #7 for: sepultura's speed metal beginnings. Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #7 for: sepultura's speed metal beginnings. Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 8. Eloy Casagrande
 
@@ -106,15 +104,15 @@ Vinnie Paul (Pantera / Damageplan / Hellyeah) earns rank #9 for: pantera's pre-g
 
 Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/vinnie-paul)
 
-### 10. Igor Cavalera
+### 10. Richard Christy
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Death / Iced Earth
 **Highlight:** Iced Earth's power/speed metal crossover
 **Why ranked here:** Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #10 for: iced earth's power/speed metal crossover. Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition.
+Richard Christy (Death / Iced Earth) earns rank #10 for: iced earth's power/speed metal crossover. Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition.
 
-Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
+Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ---
 
@@ -150,4 +148,4 @@ A: Speed metal's velocity-first demands favor large, punchy bass drums and stiff
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

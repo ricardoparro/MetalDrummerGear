@@ -1,6 +1,6 @@
 # Top 10 Groove Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/groove-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/groove-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest groove metal drummers of all time. Vinnie Paul, Chris Adler, Shanno
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Vinnie Paul, Chris Adler, Art Cruz, Igor Cavalera, Eloy Casagrande, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Vinnie Paul, Chris Adler, Shannon Larkin, Igor Cavalera, Eloy Casagrande, and more.
 
 ### 1. Vinnie Paul
 
@@ -36,15 +36,15 @@ Chris Adler (Lamb of God) earns rank #2 for: lamb of god's new wave of american 
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
-### 3. Art Cruz
+### 3. Shannon Larkin
 
-**Band:** Lamb of God
+**Band:** Godsmack / Ugly Kid Joe
 **Highlight:** Godsmack's mainstream groove metal breakthrough
 **Why ranked here:** Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience
 
-Art Cruz (Lamb of God) earns rank #3 for: godsmack's mainstream groove metal breakthrough. Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience.
+Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #3 for: godsmack's mainstream groove metal breakthrough. Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience.
 
-Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
+Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 4. Igor Cavalera
 
@@ -76,15 +76,15 @@ Charlie Benante (Anthrax / S.O.D.) earns rank #6 for: anthrax and pantera's shar
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
-### 7. Arin Ilejay
+### 7. Raymond Herrera
 
-**Band:** ex-Avenged Sevenfold
+**Band:** Fear Factory / Brujeria
 **Highlight:** Fear Factory's industrial-groove hybrid
 **Why ranked here:** Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory
 
-Arin Ilejay (ex-Avenged Sevenfold) earns rank #7 for: fear factory's industrial-groove hybrid. Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory.
+Raymond Herrera (Fear Factory / Brujeria) earns rank #7 for: fear factory's industrial-groove hybrid. Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory.
 
-Full drummer profile: [Arin Ilejay on MetalForge](https://metalforge.io/drummer/arin-ilejay)
+Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 8. Alex Bent
 
@@ -150,4 +150,4 @@ A: Pantera is universally credited as groove metal's founding band, with Vinnie 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

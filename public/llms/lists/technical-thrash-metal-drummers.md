@@ -1,6 +1,6 @@
 # Top 10 Technical Thrash Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-thrash-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-thrash-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The best technical thrash metal drummers ranked. Dave Lombardo, Charlie Benante,
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Dave Lombardo, Gene Hoglan, Raymond Herrera, Charlie Benante, Lars Ulrich, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Dave Lombardo, Gene Hoglan, Drummer #63, Charlie Benante, Lars Ulrich, and more.
 
 ### 1. Dave Lombardo
 
@@ -36,15 +36,13 @@ Gene Hoglan (Death / Testament / Dethklok) earns rank #2 for: dark angel's techn
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
-### 3. Raymond Herrera
+### 3. Drummer #63
 
-**Band:** Fear Factory / Brujeria
+**Band:** Unknown
 **Highlight:** Testament, Forbidden and Exodus — Bay Area technical thrash pedigree
 **Why ranked here:** Paul Bostaph built his technical reputation across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #3 for: testament, forbidden and exodus — bay area technical thrash pedigree. Paul Bostaph built his technical reputation across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand.
-
-Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
+Drummer #63 (Unknown) earns rank #3 for: testament, forbidden and exodus — bay area technical thrash pedigree. Paul Bostaph built his technical reputation across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand.
 
 ### 4. Charlie Benante
 
@@ -150,4 +148,4 @@ A: Technical thrash's demanding fill work and sustained double-bass precision fa
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

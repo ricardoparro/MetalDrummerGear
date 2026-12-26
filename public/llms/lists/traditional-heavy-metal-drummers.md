@@ -1,6 +1,6 @@
 # Top 10 Traditional Heavy Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/traditional-heavy-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/traditional-heavy-metal-drummers)
 
 ---
 
@@ -14,17 +14,17 @@ The best traditional heavy metal drummers, ranked. Scott Travis, Lars Ulrich, Da
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Shannon Larkin, Vinnie Paul, Lars Ulrich, Dave Lombardo, Charlie Benante, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Scott Travis, Vinnie Paul, Lars Ulrich, Dave Lombardo, Charlie Benante, and more.
 
-### 1. Shannon Larkin
+### 1. Scott Travis
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** Judas Priest
 **Highlight:** Judas Priest's traditional heavy metal torchbearer
 **Why ranked here:** The first non-British member of Judas Priest, Scott Travis made his galvanizing debut on 1990's "Painkiller" and has anchored the band's classic heavy metal sound for over three decades since — the most direct traditional heavy metal lineage drummer currently in MetalForge's database
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #1 for: judas priest's traditional heavy metal torchbearer. The first non-British member of Judas Priest, Scott Travis made his galvanizing debut on 1990's "Painkiller" and has anchored the band's classic heavy metal sound for over three decades since — the most direct traditional heavy metal lineage drummer currently in MetalForge's database.
+Scott Travis (Judas Priest) earns rank #1 for: judas priest's traditional heavy metal torchbearer. The first non-British member of Judas Priest, Scott Travis made his galvanizing debut on 1990's "Painkiller" and has anchored the band's classic heavy metal sound for over three decades since — the most direct traditional heavy metal lineage drummer currently in MetalForge's database.
 
-Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
+Full drummer profile: [Scott Travis on MetalForge](https://metalforge.io/drummer/scott-travis)
 
 ### 2. Vinnie Paul
 
@@ -66,15 +66,13 @@ Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: anthrax's east coast heavy
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
-### 6. Raymond Herrera
+### 6. Drummer #63
 
-**Band:** Fear Factory / Brujeria
+**Band:** Unknown
 **Highlight:** Slayer and Forbidden's traditional metal lineage
 **Why ranked here:** Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #6 for: slayer and forbidden's traditional metal lineage. Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records.
-
-Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
+Drummer #63 (Unknown) earns rank #6 for: slayer and forbidden's traditional metal lineage. Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records.
 
 ### 7. Gene Hoglan
 
@@ -86,25 +84,25 @@ Gene Hoglan (Death / Testament / Dethklok) earns rank #7 for: the atomic clock's
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
-### 8. Alex Bent
+### 8. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's traditional-metal-worshipping origins
 **Why ranked here:** Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #8 for: sepultura's traditional-metal-worshipping origins. Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #8 for: sepultura's traditional-metal-worshipping origins. Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
-### 9. Art Cruz
+### 9. Shannon Larkin
 
-**Band:** Lamb of God
+**Band:** Godsmack / Ugly Kid Joe
 **Highlight:** Hard rock's traditional metal throughline
 **Why ranked here:** Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier
 
-Art Cruz (Lamb of God) earns rank #9 for: hard rock's traditional metal throughline. Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier.
+Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #9 for: hard rock's traditional metal throughline. Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier.
 
-Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
+Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 10. Chris Adler
 
@@ -153,4 +151,4 @@ A: MetalForge's traditional heavy metal analogues favor kits built for power and
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

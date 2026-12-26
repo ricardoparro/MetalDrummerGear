@@ -1,6 +1,6 @@
 # Top 10 Industrial Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/industrial-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/industrial-metal-drummers)
 
 ---
 
@@ -14,17 +14,17 @@ The greatest industrial metal drummers and their closely related djent, groove m
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Arin Ilejay, Tomas Haake, Chris Adler, Matt Halpern, Joey Jordison, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Raymond Herrera, Tomas Haake, Chris Adler, Matt Halpern, Joey Jordison, and more.
 
-### 1. Arin Ilejay
+### 1. Raymond Herrera
 
-**Band:** ex-Avenged Sevenfold
+**Band:** Fear Factory / Brujeria
 **Highlight:** Fear Factory's genre-defining mechanical precision
 **Why ranked here:** Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary.
 
-Arin Ilejay (ex-Avenged Sevenfold) earns rank #1 for: fear factory's genre-defining mechanical precision. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary..
+Raymond Herrera (Fear Factory / Brujeria) earns rank #1 for: fear factory's genre-defining mechanical precision. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary..
 
-Full drummer profile: [Arin Ilejay on MetalForge](https://metalforge.io/drummer/arin-ilejay)
+Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 2. Tomas Haake
 
@@ -86,15 +86,15 @@ Ray Luzier (Korn) earns rank #7 for: korn's nu-metal industrial lineage. Ray Luz
 
 Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/ray-luzier)
 
-### 8. Art Cruz
+### 8. Shannon Larkin
 
-**Band:** Lamb of God
+**Band:** Godsmack / Ugly Kid Joe
 **Highlight:** Godsmack's industrial-tinged mainstream hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production.
 
-Art Cruz (Lamb of God) earns rank #8 for: godsmack's industrial-tinged mainstream hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production..
+Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #8 for: godsmack's industrial-tinged mainstream hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production..
 
-Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
+Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 9. George Kollias
 
@@ -150,4 +150,4 @@ A: Fear Factory's "Demanufacture" (1995, Raymond Herrera) is the genre's most wi
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

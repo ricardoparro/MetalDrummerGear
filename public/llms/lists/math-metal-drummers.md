@@ -1,6 +1,6 @@
 # Top 10 Math Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/math-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/math-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest math metal drummers and their closely related technical death metal
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Tomas Haake, Matt Garstka, Hannes Grossmann, George Kollias, Morgan Ågren, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Tomas Haake, Matt Garstka, Hannes Grossmann, George Kollias, Flo Mounier, and more.
 
 ### 1. Tomas Haake
 
@@ -56,25 +56,25 @@ George Kollias (Nile) earns rank #4 for: nile's extreme speed and technical prof
 
 Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drummer/george-kollias)
 
-### 5. Morgan Ågren
+### 5. Flo Mounier
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Cryptopsy
 **Highlight:** Cryptopsy's standard-setting technical extremity
 **Why ranked here:** Flo Mounier's drumming on Cryptopsy's "None So Vile" and "Whisper Supremacy" set new standards for extreme metal drumming, featuring incredibly fast blast beats, complex patterns, and inhuman stamina that established much of the technical vocabulary math metal's death-metal-adjacent wing draws from. Flo Mounier earns rank #5 as one of technical death metal's most influential and enduring rhythmic architects.
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #5 for: cryptopsy's standard-setting technical extremity. Flo Mounier's drumming on Cryptopsy's "None So Vile" and "Whisper Supremacy" set new standards for extreme metal drumming, featuring incredibly fast blast beats, complex patterns, and inhuman stamina that established much of the technical vocabulary math metal's death-metal-adjacent wing draws from. Flo Mounier earns rank #5 as one of technical death metal's most influential and enduring rhythmic architects..
+Flo Mounier (Cryptopsy) earns rank #5 for: cryptopsy's standard-setting technical extremity. Flo Mounier's drumming on Cryptopsy's "None So Vile" and "Whisper Supremacy" set new standards for extreme metal drumming, featuring incredibly fast blast beats, complex patterns, and inhuman stamina that established much of the technical vocabulary math metal's death-metal-adjacent wing draws from. Flo Mounier earns rank #5 as one of technical death metal's most influential and enduring rhythmic architects..
 
-Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
+Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/flo-mounier)
 
-### 6. Igor Cavalera
+### 6. Richard Christy
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Death / Iced Earth
 **Highlight:** Death and Control Denied's technical-progressive musicality
 **Why ranked here:** Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #6 for: death and control denied's technical-progressive musicality. Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone..
+Richard Christy (Death / Iced Earth) earns rank #6 for: death and control denied's technical-progressive musicality. Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone..
 
-Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
+Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 7. Mike Mangini
 
@@ -106,13 +106,15 @@ Matt Halpern (Periphery) earns rank #9 for: periphery's polyrhythmic modern prod
 
 Full drummer profile: [Matt Halpern on MetalForge](https://metalforge.io/drummer/matt-halpern)
 
-### 10. Drummer #62
+### 10. Matt Greiner
 
-**Band:** Unknown
+**Band:** August Burns Red
 **Highlight:** August Burns Red's jazz-informed technical metalcore
 **Why ranked here:** Matt Greiner's jazz-influenced dynamics and technical precision have driven metalcore band August Burns Red's Grammy-nominated catalog for over two decades, bringing math metal's rhythmic complexity into breakdown-driven, mathcore-adjacent metalcore songwriting. Matt Greiner earns rank #10 for carrying math metal's calculated rhythmic vocabulary into modern metalcore's mainstream audience.
 
-Drummer #62 (Unknown) earns rank #10 for: august burns red's jazz-informed technical metalcore. Matt Greiner's jazz-influenced dynamics and technical precision have driven metalcore band August Burns Red's Grammy-nominated catalog for over two decades, bringing math metal's rhythmic complexity into breakdown-driven, mathcore-adjacent metalcore songwriting. Matt Greiner earns rank #10 for carrying math metal's calculated rhythmic vocabulary into modern metalcore's mainstream audience..
+Matt Greiner (August Burns Red) earns rank #10 for: august burns red's jazz-informed technical metalcore. Matt Greiner's jazz-influenced dynamics and technical precision have driven metalcore band August Burns Red's Grammy-nominated catalog for over two decades, bringing math metal's rhythmic complexity into breakdown-driven, mathcore-adjacent metalcore songwriting. Matt Greiner earns rank #10 for carrying math metal's calculated rhythmic vocabulary into modern metalcore's mainstream audience..
+
+Full drummer profile: [Matt Greiner on MetalForge](https://metalforge.io/drummer/matt-greiner)
 
 ---
 
@@ -148,4 +150,4 @@ A: Dillinger Escape Plan and Botch are widely credited as mathcore's founding ba
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

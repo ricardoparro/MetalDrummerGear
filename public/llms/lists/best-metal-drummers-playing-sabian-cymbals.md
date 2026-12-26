@@ -1,6 +1,6 @@
 # Top 9 Metal Drummers Playing Sabian Cymbals — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-sabian-cymbals)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-sabian-cymbals)
 
 ---
 
@@ -96,15 +96,13 @@ Ray Luzier (Korn) earns rank #8 for: sabian aax — korn's versatile groove engi
 
 Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/ray-luzier)
 
-### 9. Raymond Herrera
+### 9. Drummer #63
 
-**Band:** Fear Factory / Brujeria
+**Band:** Unknown
 **Highlight:** Sabian AAX — the final chapter of Slayer's longest-serving drummer
 **Why ranked here:** Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #9 for: sabian aax — the final chapter of slayer's longest-serving drummer. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
-
-Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
+Drummer #63 (Unknown) earns rank #9 for: sabian aax — the final chapter of slayer's longest-serving drummer. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
 
 ---
 
@@ -137,4 +135,4 @@ A: Paul Bostaph played Paiste cymbals for most of his career across Slayer, Test
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

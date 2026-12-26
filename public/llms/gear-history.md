@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-24 · 71 drummers covered
+> Last updated: 2026-12-26 · 71 drummers covered
 
 ---
 
@@ -2904,7 +2904,7 @@ Tim Yeung's 2005 setup, assembled after signing with Tama and Sabian, documents 
 - 2005: $4,377 (Original Purchase) — Signs with Tama/Sabian — extreme double bass speed establishes the rig
 - 2008: $5,100 (Fury & Flames era) — Technical death metal peak; widely cited blast beat benchmark recording
 - 2011: $5,900 (Morbid Angel era) — Joins Morbid Angel for Illud Divinum Insanus, carrying the same Tama/Sabian rig
-- 2017: $6,900 (Kingdoms Disdained era) — Same Tama Starclassic Bubinga + Speed Cobra 910 rig established in 2005 still in use
+- 2017: $6,900 (After Morbid Angel) — Same Tama Starclassic Bubinga + Speed Cobra 910 rig established in 2005 still in use
 - 2026: $7,342 (Current adjusted) — Inflation-adjusted value of original 2005 setup
 
 **Sources:**

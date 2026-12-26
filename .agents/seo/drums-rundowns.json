@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-25/late",
+  "window": "2026-12-26/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -19,13 +19,6 @@
     {
       "id": "cZ7oqWdMvt8",
       "slug": "danny-carey",
-      "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
-    },
-    {
-      "id": "0fGDFKOCGAE",
-      "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-19",
       "status": "pending"
@@ -68,20 +61,6 @@
     {
       "id": "7eczLQDjoeU",
       "slug": "nicko-mcbrain",
-      "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
-    },
-    {
-      "id": "eTQ0JWOWoPo",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
-    },
-    {
-      "id": "hAZePHk9zvc",
-      "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-19",
       "status": "pending"
@@ -714,6 +693,27 @@
       "slug": "jocke-wallgren",
       "added": "2026-12-25",
       "checked": "2026-12-25",
+      "status": "pending"
+    },
+    {
+      "id": "0fGDFKOCGAE",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "eTQ0JWOWoPo",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "hAZePHk9zvc",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-26",
       "status": "pending"
     }
   ]

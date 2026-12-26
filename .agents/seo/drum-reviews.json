@@ -94,5 +94,10 @@
     "date": "2026-12-25",
     "slot": "daily",
     "outcome": "YouTube evidence needs transcript review."
+  },
+  "nicko-mcbrain": {
+    "date": "2026-12-26",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12131"
   }
 }

@@ -278,5 +278,12 @@
     "slot": "daily",
     "slug": "nita-strauss",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-26",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "nicko-mcbrain",
+    "result": "proposed"
   }
 ]

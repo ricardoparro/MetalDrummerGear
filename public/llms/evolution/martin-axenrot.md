@@ -37,8 +37,6 @@ Before Opeth, Martin Axenrot built his reputation on Sweden's extreme metal circ
 - Stepped in for Martin Lopez mid-tour on Opeth's "Ghost Reveries" cycle in 2006 after Lopez's health-related departure
 - Asked to stay on as Opeth's full-time drummer following the tour
 
-> "I came from a much heavier, faster background than what people expected from Opeth's drummer. I never wanted to erase what Martin Lopez built — I wanted to add my own attack on top of it." — *Terrorizer Magazine Interview, 2007*
-
 ---
 
 ## Watershed: Studio Debut (2006–2010)
@@ -62,8 +60,6 @@ A: Axenrot's studio debut with Opeth came on "Watershed" (2008), recorded with n
 - Debuted at #23 on the Billboard 200 — Opeth's highest US chart placement at the time
 - Introduced the twin-kick custom DW rig and SABIAN HHX/AAX cymbal setup — the cymbal relationship stayed unchanged for the rest of his Opeth tenure
 - Closed the death-metal-vocal era of Opeth before the full prog-rock turn on Heritage
-
-> "When I joined Opeth, the most important thing was to respect what Martin Lopez had built. The vocabulary, the dynamics, the way the drums sat in the songs — I didn't want to throw any of that out. I wanted to honor it and add my own voice on top." — *Modern Drummer Interview, 2009*
 
 ---
 
@@ -89,8 +85,6 @@ A: Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no d
 - Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at #1 in both Sweden and Norway
 - Dynamic range expanded to cover Sorceress's reintroduced heavier riff passages alongside Heritage's jazz-brush restraint
 
-> "It's a custom hand made DW drum kit with maple/gum shells that I think sounds fantastic. It sounded so good so I actually forced them to build one more kit, exactly the same that I'm gonna use on our US tour." — *MusicRadar Interview, 2016*
-
 ---
 
 ## In Cauda Venenum: Final Opeth Era (2019–2021)
@@ -114,8 +108,6 @@ A: In Cauda Venenum (2019) — Opeth's thirteenth studio album, released simulta
 - Final studio album of Axenrot's fifteen-year Opeth tenure
 - Kit shared sonic space with Dave Stewart's orchestral string arrangements on multiple tracks
 - Departed Opeth in 2021; Waltteri Väyrynen took over the drum chair in September 2022
-
-> "Thirteen years, six albums, a complete reinvention from Watershed to Heritage and back again. I'm proud of every version of the drummer I had to become for this band." — *Interview, 2020*
 
 ---
 

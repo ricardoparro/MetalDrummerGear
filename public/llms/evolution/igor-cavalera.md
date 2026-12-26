@@ -37,8 +37,6 @@ Igor Cavalera formed Sepultura with his brother Max in 1984 at age 13. Access to
 - *Schizophrenia* (1987) attracted international A&R attention
 - Raw tribal aggression defined the sound before any international gear access
 
-> "We didn't have money for good gear in Brazil. We had to be creative — and that creativity became our sound." — *Drum! Magazine Interview, 1993*
-
 ---
 
 ## Beneath the Remains / Arise Era (1989–1992)
@@ -62,8 +60,6 @@ Signing with Roadrunner Records transformed Sepultura's world — and Igor's gea
 - International touring begins — playing stadiums across Europe and the Americas
 - *Beneath the Remains* (1989) — the global breakthrough album
 - *Arise* (1991) — peak thrash metal ferocity, Clash of the Titans tour
-
-> "Getting the Tama deal was incredible. For the first time I had a real professional kit under me. It changed everything." — *Rhythm Magazine Interview, 1991*
 
 ---
 
@@ -89,8 +85,6 @@ Sepultura's commercial and artistic peak. Igor's switch from Tama to Pearl refle
 - *Chaos A.D.* (1993) — platinum-selling breakthrough into mainstream metal
 - *Roots* (1996) — recorded with Xavante indigenous tribe; reshaped Igor's rhythmic vocabulary
 
-> "Roots changed everything about how I thought about rhythm. Playing with indigenous tribes made me hear drumming in a completely different way." — *Modern Drummer Interview, 1996*
-
 ---
 
 ## Cavalera Conspiracy & Modern Era (2007–Present)
@@ -113,8 +107,6 @@ After leaving Sepultura in 2006 following 22 years, Igor reunited with his broth
 - Switched to Yamaha Absolute Hybrid Maple with Tama Iron Cobra hardware (August 2018)
 - Remo heads since 2006 for a controlled, modern sound
 - Return to Roots Anniversary Tour — performed entire *Roots* album live
-
-> "Playing with Max again is like going back to the source. Cavalera Conspiracy is what Sepultura was always meant to be." — *Metal Hammer Interview, 2008*
 
 ---
 

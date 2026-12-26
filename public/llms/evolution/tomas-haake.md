@@ -125,8 +125,6 @@ A 47-minute single composition. Haake's most metronomic performance demanded per
 - Full IEM click track system integrated for Haake's precision live approach
 - Catch 33 demonstrated the apex of Haake's metronomic control
 
-> "Catch 33 was one piece of music. Forty-seven minutes. Every bar was plotted. I had to be absolutely locked in the entire time." — *Metal Hammer, 2005*
-
 ---
 
 ## obZen Era (2008–2011)
@@ -155,8 +153,6 @@ The album that introduced Meshuggah to a new generation — built on the Sonor a
 | Sonor Tomas Haake Signature Snare | First signature |
 | Wincent sticks | Switch, pre-signature |
 
-> "The patterns on obZen pushed me further than anything before — but the kit itself had been dialed in for years by that point." — *Modern Drummer, 2008*
-
 ---
 
 ## Koloss / Violent Sleep of Reason Era (2012–2018)
@@ -180,8 +176,6 @@ Meshuggah's most groove-oriented period. The Violent Sleep of Reason was famousl
 - Roland SPD-SX added for expanded sample triggering
 - The Violent Sleep of Reason — fully live recorded, most demanding album logistically
 
-> "The Violent Sleep of Reason was recorded completely live as a band. No click track, no fixes. The kit had to sound perfect from the first note." — *Drum! Magazine, 2016*
-
 ---
 
 ## Immutable Era (2022–Present)
@@ -204,8 +198,6 @@ Haake's most refined setup — every element a long-term partnership, each piece
 - Two independent single pedals refined for technique
 - Most stable and refined career setup
 - Immutable world tour confirmed Sonor, Sabian, Wincent, and ddrum as long-term partnerships
-
-> "Everything in the setup has been field-tested over hundreds of shows. Nothing is accidental. Every piece is there for a reason." — *Sonor Artist Profile, 2022*
 
 ---
 

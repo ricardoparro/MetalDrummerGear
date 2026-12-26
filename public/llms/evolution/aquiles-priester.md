@@ -36,8 +36,6 @@ Born June 25, 1971, in Outjo, Namibia, Aquiles Priester founded power metal band
 - Developed the relaxation-based double-bass technique that became his career-long signature
 - Built the neoclassical speed foundation that led to his 2000 Angra audition
 
-> "Speed doesn't come from force, it comes from freedom. I spent years just learning to let my ankles relax before I ever chased tempo." — *Modern Drummer Brazil Interview, 1999*
-
 ---
 
 ## Angra Classic Era (2001–2008)
@@ -61,8 +59,6 @@ A: Priester joined Angra in 2001, replacing Ricardo Confessori, and drove the Br
 - Recorded Rebirth (2001) and Temple of Shadows (2004), regarded as one of the greatest power metal albums ever
 - Recorded Aurora Consurgens (2006), extending Angra's acclaimed studio run
 - Left Angra in 2008 after seven years, departing to focus on Hangar
-
-> "Temple of Shadows was the record where I felt Angra become something bigger than power metal. Every fill had to serve that orchestral scale, not just show off speed." — *Rock Brigade Interview, 2004*
 
 ---
 

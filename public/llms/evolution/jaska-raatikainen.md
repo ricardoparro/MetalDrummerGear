@@ -37,8 +37,6 @@ Raatikainen co-founded what became Children of Bodom with Alexi Laiho in 1993, a
 - "Hatebreeder" (1999) brought international recognition
 - Developing Pearl drums and Zildjian cymbals endorsements
 
-> "Hatebreeder was the album where people outside Finland started paying attention. We had to deliver live, and that meant the drumming had to be airtight." — *Terrorizer Magazine, 2000*
-
 ---
 
 ## Follow the Reaper / Hate Crew Deathroll Era (2000–2003)
@@ -61,8 +59,6 @@ Raatikainen co-founded what became Children of Bodom with Alexi Laiho in 1993, a
 - "Hate Crew Deathroll" (2003) — the band's commercial peak
 - Switched to an early Tama Starclassic kit for "Hatebreeder" (1999), carried through this era; Pearl Eliminator double pedal established as core gear
 - Vic Firth American Classic 5A sticks adopted
-
-> "Needled 24/7 and Sixpounder need a pedal that responds exactly the same way every single time. The Eliminator's cam system let me dial that in." — *Rhythm Magazine, 2001*
 
 ---
 
@@ -88,8 +84,6 @@ Raatikainen co-founded what became Children of Bodom with Alexi Laiho in 1993, a
 - "Blooddrunk" (2008) continued the band's evolution with a heavier sound
 - Full Zildjian A Custom/K Custom cymbal setup established
 
-> "Are You Dead Yet? had to work on rock radio without losing what made us Children of Bodom. The drums still had to hit like a freight train underneath the hooks." — *Metal Hammer, 2005*
-
 ---
 
 ## Halo of Blood / I Worship Chaos Era (2013–2019)
@@ -112,8 +106,6 @@ Raatikainen co-founded what became Children of Bodom with Alexi Laiho in 1993, a
 - "I Worship Chaos" (2015) — mature, compositionally focused direction
 - "Hexed" (2019) — final Children of Bodom album before the band's dissolution
 - "A Chapter Called Children of Bodom" farewell tour closed a 26-year career
-
-> "Twenty-six years with the same band, the same guys, mostly the same gear. When something works, you don't fix it — you refine it." — *Modern Drummer Magazine, 2019*
 
 ---
 

@@ -57,7 +57,7 @@ In September 2022, Väyrynen joined Swedish progressive metal band Opeth, replac
 - Announced to Wincent's artist roster in December 2022 with his own W-5BXL signature stick model
 - Continued his Pearl and Sabian endorsements from his Paradise Lost years
 
-> "I realized I never posted publicly this video that eventually got me the gig in Opeth." — *Blabbermouth.net, 2025*
+> "I realized I never posted publicly this video that eventually got me the gig in Opeth." — *Waltteri Väyrynen, in a message posted with his 2022 Opeth audition video on YouTube, as quoted by Blabbermouth.net, December 4, 2025*
 
 ---
 

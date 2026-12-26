@@ -37,8 +37,6 @@ Before Dream Theater, Mike Mangini built an unconventional resume: playing with 
 - Taught at Berklee College of Music, developing his mathematical "Rhythm Knowledge" framework
 - Established a long-term Sabian cymbal relationship that continued into Dream Theater
 
-> "I never learned drumming by feel alone — I broke it down like an engineer. The world record wasn't about talent, it was about optimizing the system." — *Modern Drummer Interview, 2006*
-
 ---
 
 ## Dream Theater Audition & A Dramatic Turn of Events (2010–2016)
@@ -62,8 +60,6 @@ A: When Dream Theater opened a historic, publicly documented audition in 2010 to
 - A Dramatic Turn of Events (2011) — rare co-production credit for a debuting drummer
 - The Astonishing (2016) — ambitious two-disc rock opera concept album
 - Debuted the Pearl Masterworks Maple custom shell pack and first Vater signature stick
-
-> "The audition wasn't about proving I could play fast. It was about proving I could think the way this band thinks — in odd meters, in layers, in structure." — *Rhythm Magazine Interview, 2011*
 
 ---
 
@@ -89,8 +85,6 @@ A: After The Astonishing's sprawling concept-album approach divided fans, Dream 
 - A View from the Top of the World (2021) — Dream Theater's first fully self-produced album
 - 20-minute title track stands among Mangini's most demanding extended performances
 
-> "Yonderbarn let me stop calculating for a minute and just play. That's rare in this band, and it's all over Distance Over Time." — *DRUM! Magazine Interview, 2019*
-
 ---
 
 ## Final Dream Theater Era (2021–2023)
@@ -114,8 +108,6 @@ A: Mangini's final documented Dream Theater configuration moved to the broader P
 - Switched from Pearl Eliminator Redline to Pearl Demon Drive double pedals
 - Replaced the Roland TD-50 module with a more compact Roland SPD-SX sampling pad
 - Mike Portnoy rejoined Dream Theater in 2023, ending Mangini's thirteen-year, five-album run as the band's drummer
-
-> "Thirteen years, five albums, a world record, and a Berklee classroom before any of it. I approached every night of this gig like it was the audition again." — *Interview, 2022*
 
 ---
 

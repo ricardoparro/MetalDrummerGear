@@ -37,8 +37,6 @@ Pete Sandoval joined Morbid Angel in 1988, replacing Mike Browning ahead of what
 - ddrum endorsement provided the platform for Florida death metal's most extreme drummer; specific kit series unconfirmed
 - Established blast beat as a compositional tool rather than a transitional effect
 
-> "When I joined Morbid Angel, I wanted to play faster than anyone had ever played. I didn't think about technique — I just played as fast as I could and figured out the rest later." — *Metal Maniacs Interview, 1990*
-
 ---
 
 ## Covenant / Speed Peak Era (1992–2000)
@@ -61,8 +59,6 @@ The peak of Pete Sandoval's physical capabilities. Covenant (1993, Giant/Earache
 - Covenant (1993) — widely cited as the apex of death metal blast beat speed
 - Kick triggers integrated for live consistency
 - Formulas Fatal to the Flesh (1998) — first signs of physical strain from extreme playing demands
-
-> "I felt like I had control I never had before. I could feel every beat, every subdivision. Covenant was us going to the absolute limit of what was possible." — *Modern Drummer, 1994*
 
 ---
 
@@ -88,8 +84,6 @@ The final chapter of Pete Sandoval's career as a working drummer — and its mos
 - Illud Divinum Insanus (2011) — final Morbid Angel album; final recording
 - Major back surgery (2011) — retired from drumming
 - Legacy: established blast beat as death metal's primary rhythmic language; influenced every extreme metal drummer who followed
-
-> "The body gives out before the mind does. I still hear the music perfectly. But after the surgery, I knew that part of my life was over. I have no regrets — I played as hard as any human being could." — *Terrorizer Magazine, 2012*
 
 ---
 

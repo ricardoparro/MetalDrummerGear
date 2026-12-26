@@ -36,8 +36,6 @@ Before Godsmack, Shannon Larkin built his career in Maryland's Wrathchild Americ
 - Released *Menace to Sobriety* with Ugly Kid Joe (1995)
 - Built the versatile, groove-oriented style that led to the Godsmack audition in 2002
 
-> "Before Godsmack I played in five or six bands across fifteen years. You learn to adapt fast — different rooms, different styles, different gear. It made me a much better drummer." — *Modern Drummer Interview, 2004*
-
 ---
 
 ## Faceless Era (2002–2007)
@@ -71,8 +69,6 @@ Larkin joined Godsmack in 2002, replacing Tommy Stewart, and immediately recorde
 | DW 9000 Series Double Pedal | New endorsement |
 | Evans G2 / EMAD | New endorsement |
 
-> "Joining Godsmack was the moment everything clicked. The ddrum Dios Series gave me the sound I'd been chasing — that punch and warmth is perfect for this music." — *Modern Drummer Interview, 2004*
-
 ---
 
 ## The Oracle / 1000hp Era (2009–2015)
@@ -95,8 +91,6 @@ Godsmack's commercial peak. *The Oracle* was the band's most ambitious album to 
 - Sabian HHX/AAX mix for a wider cymbal palette, Vic Firth and DW 9000 Series setup remains consistent
 - Evans EMAD2 upgrade for tighter, more focused kick attack on 1000hp
 - The Oracle World Tour — Godsmack's largest production to that point
-
-> "The ddrum kit just works. It breathes. When we were making The Oracle, I needed that warmth — it was a different kind of record, but the gear didn't need to change." — *Modern Drummer Interview, 2010*
 
 ---
 

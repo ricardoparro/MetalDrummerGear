@@ -37,8 +37,6 @@ Before joining Animals as Leaders, Matt Garstka studied at Berklee College of Mu
 - No fixed gear endorsement — rotating student and session kits
 - Ludwig Supraphonic and Zildjian K established as personal gear preferences
 
-> "Berklee wasn't about metal at all. It was about touch, dynamics, and listening. Everything I do now in Animals as Leaders comes from that training." — *DRUM! Magazine Interview, 2015*
-
 ---
 
 ## The Joy of Motion Era (2012–2015)
@@ -65,8 +63,6 @@ Garstka joined Animals as Leaders in 2012, replacing founding drummer Navene Kop
 - Compact Pearl Masterworks Maple kit established as signature configuration
 - Meinl Byzance and Pearl Demon Drive endorsements begin
 
-> "I wanted a kit that would let me play quiet as easily as loud. The compact bass drum, the Byzance cymbals — it's all about articulation, not just power." — *Modern Drummer Interview, 2014*
-
 ---
 
 ## The Madness of Many / Signature Era (2016–2021)
@@ -92,8 +88,6 @@ His Drumeo lessons, clinics, and YouTube presence made him one of the most-watch
 - Pearl Matt Garstka Signature Snare released
 - Vic Firth Matt Garstka Signature sticks released
 - Became one of the most-watched drum educators via Drumeo, YouTube, and international clinics
-
-> "Having a signature snare and sticks made me think harder about what I actually needed from my gear — not what looked cool, but what let me communicate the music clearly." — *Drumeo Interview, 2017*
 
 ---
 

@@ -105,11 +105,6 @@ export const DRUMMER_EVOLUTION = {
           'Playing speed increased dramatically',
         ],
         
-        quote: {
-          text: "I wasn't the best drummer, but I had the most passion. The gear didn't matter - the energy did.",
-          source: 'Modern Drummer Interview, 1985',
-        },
-        
         videos: [],
       },
       
@@ -175,11 +170,6 @@ export const DRUMMER_EVOLUTION = {
           'Double bass pedal becomes standard',
           'Larger tom sizes for bigger sound',
         ],
-        
-        quote: {
-          text: "The Tama kit finally gave me the sound I heard in my head. It was like going from a bicycle to a Ferrari.",
-          source: 'Tama Drums Interview, 1987',
-        },
         
         videos: [],
       },
@@ -312,11 +302,6 @@ export const DRUMMER_EVOLUTION = {
           'Death Magnetic: return to traditional sound',
         ],
         
-        quote: {
-          text: "People either love or hate the St. Anger snare. I don't care - it was the sound we wanted at that moment.",
-          source: 'Rolling Stone Interview, 2003',
-        },
-        
         videos: [],
       },
       
@@ -388,11 +373,6 @@ export const DRUMMER_EVOLUTION = {
           'Setup optimized for stadium tours',
           'Sound is the most refined of his career',
         ],
-        
-        quote: {
-          text: "After 40 years, I finally have the exact setup I want. It took a long time, but every piece is exactly right.",
-          source: 'Modern Drummer Interview, 2023',
-        },
         
         videos: [],
       },
@@ -476,11 +456,6 @@ export const DRUMMER_EVOLUTION = {
           'Speed and aggression over gear quality',
         ],
         
-        quote: {
-          text: "We had nothing. The gear was beat up, falling apart. But it didn't matter - we were hungry.",
-          source: 'Metal Hammer Interview, 2000',
-        },
-        
         videos: [],
       },
       
@@ -552,11 +527,6 @@ export const DRUMMER_EVOLUTION = {
           'ddrum triggers for live sound',
           'Iowa recorded - considered one of heaviest albums ever',
         ],
-        
-        quote: {
-          text: "Iowa was the most physically demanding thing I've ever done. I needed gear that could survive.",
-          source: 'Disasterpieces DVD, 2002',
-        },
         
         videos: [],
       },
@@ -630,11 +600,6 @@ export const DRUMMER_EVOLUTION = {
           'More dynamic playing on Vol. 3',
         ],
         
-        quote: {
-          text: "Having my own signature kit was surreal. Every piece was designed for how I play.",
-          source: 'Pearl Drums Interview, 2005',
-        },
-        
         videos: [],
       },
       
@@ -700,11 +665,6 @@ export const DRUMMER_EVOLUTION = {
           'Adapted playing for transverse myelitis',
           'Continued playing until his passing in 2021',
         ],
-        
-        quote: {
-          text: "I'll never stop playing. Drums are my life, no matter what challenges come.",
-          source: 'Metal Injection Interview, 2016',
-        },
         
         videos: [],
       },
@@ -792,11 +752,6 @@ export const DRUMMER_EVOLUTION = {
           'Large multi-tom setup inspired by Neil Peart',
         ],
 
-        quote: {
-          text: "Neil Peart was my god. I wanted a kit that looked and felt like his. Tama was the obvious choice.",
-          source: 'Modern Drummer Interview, 1993',
-        },
-
         videos: [],
       },
 
@@ -861,11 +816,6 @@ export const DRUMMER_EVOLUTION = {
           'Pro-Mark signature stick launched',
           'Larger multi-tom layout becomes standard',
         ],
-
-        quote: {
-          text: "Awake was heavy, dark. The kit had to expand with it. More toms, two kicks — everything got bigger.",
-          source: 'Drum! Magazine, 1995',
-        },
 
         videos: [],
       },
@@ -1003,11 +953,6 @@ export const DRUMMER_EVOLUTION = {
           'Metropolis 2000 tour featured elaborate drum riser',
         ],
 
-        quote: {
-          text: "Scenes from a Memory was a 77-minute opera. The kit had to be able to cover everything — from delicate passages to all-out assault.",
-          source: 'Modern Drummer, 2000',
-        },
-
         videos: [],
       },
 
@@ -1080,11 +1025,6 @@ export const DRUMMER_EVOLUTION = {
           'Kit reached maximum size with 20" floor tom',
         ],
 
-        quote: {
-          text: "Train of Thought was us going full Pantera/Metallica. The kit had to match that aggression — it was the biggest setup I'd ever played.",
-          source: 'Drum! Magazine, 2003',
-        },
-
         videos: [],
       },
 
@@ -1156,11 +1096,6 @@ export const DRUMMER_EVOLUTION = {
           'Chaos in Motion drum cam became viral content',
           'Portnoy left Dream Theater in September 2010',
         ],
-
-        quote: {
-          text: "That kit was the culmination of 25 years of collecting and refining. Every piece was exactly where I wanted it.",
-          source: 'Modern Drummer, 2008',
-        },
 
         videos: [],
       },
@@ -1593,11 +1528,6 @@ export const DRUMMER_EVOLUTION = {
           'Catch 33 demonstrated Haake\'s machine-like precision',
         ],
 
-        quote: {
-          text: "Catch 33 was one piece of music. Forty-seven minutes. Every bar was plotted. I had to be absolutely locked in the entire time.",
-          source: 'Metal Hammer, 2005',
-        },
-
         videos: [],
       },
 
@@ -1741,11 +1671,6 @@ export const DRUMMER_EVOLUTION = {
           'Setup reached its definitive stable configuration',
         ],
 
-        quote: {
-          text: "The Violent Sleep of Reason was recorded completely live as a band. No click track, no fixes. The kit had to sound perfect from the first note.",
-          source: 'Drum! Magazine, 2016',
-        },
-
         videos: [],
       },
 
@@ -1816,11 +1741,6 @@ export const DRUMMER_EVOLUTION = {
           'Most stable and refined setup of career',
           'Immutable world tour confirmed Sonor/Sabian/ddrum as long-term partnerships',
         ],
-
-        quote: {
-          text: "Everything in the setup has been field-tested over hundreds of shows. Nothing is accidental. Every piece is there for a reason.",
-          source: 'Sonor Artist Profile, 2022',
-        },
 
         videos: [],
       },
@@ -1905,11 +1825,6 @@ export const DRUMMER_EVOLUTION = {
           'Double bass pedal in use (brand not verified for this era)',
         ],
 
-        quote: {
-          text: "We were just a band from Atlanta with whatever gear we could afford. But the drumming concept was there from day one.",
-          source: 'Drum! Magazine, 2002',
-        },
-
         videos: [],
       },
 
@@ -1974,11 +1889,6 @@ export const DRUMMER_EVOLUTION = {
           'Deeper snare for larger touring venues',
           'Ozzfest 2004 brought Mastodon to mainstream metal audience',
         ],
-
-        quote: {
-          text: "Leviathan was our first major label record. We had to up our game in every department — including the drums.",
-          source: 'Modern Drummer, 2004',
-        },
 
         videos: [],
       },
@@ -2175,11 +2085,6 @@ export const DRUMMER_EVOLUTION = {
           'Mastodon won Grammy for "Blood and Thunder" (performed at Grammys 2011)',
         ],
 
-        quote: {
-          text: "The Hunter was us being a rock band. Stripped back. The kit reflected that — fewer toms, less complexity, more punch.",
-          source: 'Drum! Magazine, 2011',
-        },
-
         videos: [],
       },
 
@@ -2316,11 +2221,6 @@ export const DRUMMER_EVOLUTION = {
           'Emperor of Sand won Grammy for Best Metal Performance',
         ],
 
-        quote: {
-          text: "Emperor of Sand was about death and survival. I needed the drums to sound like a beating heart — warm, alive, but with the threat of stopping.",
-          source: 'Modern Drummer, 2017',
-        },
-
         videos: [],
       },
 
@@ -2392,11 +2292,6 @@ export const DRUMMER_EVOLUTION = {
           'Tama Starclassic Performer B/B refined for expansive melodic tom work',
           'Most sonically rich and refined setup of Dailor\'s career',
         ],
-
-        quote: {
-          text: "Hushed and Grim was for Nick. Every note was for him. The kit had to carry that weight.",
-          source: 'Revolver Magazine, 2021',
-        },
 
         videos: [],
       },
@@ -2767,11 +2662,6 @@ export const DRUMMER_EVOLUTION = {
           'Double bass technique matures rapidly',
         ],
 
-        quote: {
-          text: "I didn't have great gear but I had insane drive. I practiced until my hands bled every night.",
-          source: 'Modern Drummer Interview, 1989',
-        },
-
         videos: [],
       },
 
@@ -2839,11 +2729,6 @@ export const DRUMMER_EVOLUTION = {
           'Sabian AAX Series cymbal endorsement carried into the Death/SYL era',
         ],
 
-        quote: {
-          text: "Playing with Chuck Schuldiner raised my game enormously. He demanded perfection and I had to deliver every single night.",
-          source: 'Drummer World Interview, 1996',
-        },
-
         videos: [],
       },
 
@@ -2910,11 +2795,6 @@ export const DRUMMER_EVOLUTION = {
           'Sabian HHX series adopted',
         ],
 
-        quote: {
-          text: "SYL was the most intense band I ever played in. Devin pushed me beyond what I thought I was capable of doing.",
-          source: 'Terrorizer Magazine Interview, 2006',
-        },
-
         videos: [],
       },
 
@@ -2979,11 +2859,6 @@ export const DRUMMER_EVOLUTION = {
           'Dethklok/Metalocalypse drum recordings (2006-2013)',
           'Sabian AAX series adoption',
         ],
-
-        quote: {
-          text: "Playing with Testament felt like coming home to thrash.",
-          source: 'Rhythm Magazine Interview, 2012',
-        },
 
         videos: [],
       },
@@ -3050,11 +2925,6 @@ export const DRUMMER_EVOLUTION = {
           'Titans of Creation (2020) with Testament',
           'Sabian AAX cymbal setup continued unchanged',
         ],
-
-        quote: {
-          text: "Pearl Reference Pure is the best drum kit I've ever played.",
-          source: 'Rhythm Magazine Interview',
-        },
 
         videos: [],
       },
@@ -3140,11 +3010,6 @@ export const DRUMMER_EVOLUTION = {
           'Raw tribal aggression defined the sound from day one',
         ],
 
-        quote: {
-          text: "We didn't have money for good gear in Brazil. We had to be creative — and that creativity became our sound.",
-          source: 'Drum! Magazine Interview, 1993',
-        },
-
         videos: [],
       },
 
@@ -3211,11 +3076,6 @@ export const DRUMMER_EVOLUTION = {
           'Beneath the Remains (1989) — global breakthrough album',
           'Arise (1991) — peak thrash metal prominence',
         ],
-
-        quote: {
-          text: "Getting the Tama deal was incredible. For the first time I had a real professional kit under me. It changed everything.",
-          source: 'Rhythm Magazine Interview, 1991',
-        },
 
         videos: [],
       },
@@ -3284,11 +3144,6 @@ export const DRUMMER_EVOLUTION = {
           'Roots (1996) — recorded with the Xavante indigenous tribe of Brazil',
         ],
 
-        quote: {
-          text: "Roots changed everything about how I thought about rhythm. Playing with indigenous tribes made me hear drumming in a completely different way.",
-          source: 'Modern Drummer Interview, 1996',
-        },
-
         videos: [],
       },
 
@@ -3355,11 +3210,6 @@ export const DRUMMER_EVOLUTION = {
           'Remo heads for modern controlled sound',
           'Return to Roots Anniversary Tour — revisiting the landmark album live',
         ],
-
-        quote: {
-          text: "Playing with Max again is like going back to the source. Cavalera Conspiracy is what Sepultura was always meant to be.",
-          source: 'Metal Hammer Interview, 2008',
-        },
 
         videos: [],
       },
@@ -3847,11 +3697,6 @@ export const DRUMMER_EVOLUTION = {
           'Warped Tour 2007 brought national exposure',
         ],
 
-        quote: {
-          text: "Growing up I didn't have money for top-shelf gear. The Pearl Export kit punched way above its weight. It taught me that tone starts with the player, not the price tag.",
-          source: 'Drum! Magazine Interview, 2008',
-        },
-
         videos: [],
       },
 
@@ -3917,11 +3762,6 @@ export const DRUMMER_EVOLUTION = {
           'Solidified Meinl Byzance cymbal setup',
           'Constellations — considered one of metalcore\'s defining albums',
         ],
-
-        quote: {
-          text: "Getting the Pearl Reference deal was a turning point. That kit is built to last — it sounds incredible and it can handle the road. Constellations opened those doors for us.",
-          source: 'Pearl Drums Artist Profile, 2010',
-        },
 
         videos: [],
       },
@@ -3995,11 +3835,6 @@ export const DRUMMER_EVOLUTION = {
           'Florian — ABR\'s most orchestrally ambitious album',
         ],
 
-        quote: {
-          text: "Florian pushed us somewhere new. I needed cymbals and electronics that could hold wide dynamic swings — from full metal to near-orchestral passages.",
-          source: 'Modern Drummer Interview, 2014',
-        },
-
         videos: [],
       },
 
@@ -4071,11 +3906,6 @@ export const DRUMMER_EVOLUTION = {
           'Paiste Formula 602 becomes primary cymbal choice',
           'Ember Tour — ABR\'s largest headlining push to that point',
         ],
-
-        quote: {
-          text: "The Black Panther changed my sound in the best way. That maple/walnut combination gives me everything — warmth, attack, and a low-end that sits perfectly in the mix.",
-          source: 'Mapex Drums Artist Profile, 2016',
-        },
 
         videos: [],
       },
@@ -4160,11 +3990,6 @@ export const DRUMMER_EVOLUTION = {
           'Built the versatile, groove-oriented style that led to the Godsmack audition in 2002',
         ],
 
-        quote: {
-          text: "Before Godsmack I played in five or six bands across fifteen years. You learn to adapt fast — different rooms, different styles, different gear. It made me a much better drummer.",
-          source: 'Modern Drummer Interview, 2004',
-        },
-
         videos: [],
       },
 
@@ -4231,11 +4056,6 @@ export const DRUMMER_EVOLUTION = {
           'Ozzfest 2003 — massive national exposure',
         ],
 
-        quote: {
-          text: "Joining Godsmack was the moment everything clicked. The ddrum Dios Series gave me the sound I\'d been chasing — that punch and warmth is perfect for this music.",
-          source: 'Modern Drummer Interview, 2004',
-        },
-
         videos: [],
       },
 
@@ -4301,11 +4121,6 @@ export const DRUMMER_EVOLUTION = {
           'Evans EMAD2 upgrade',
           'The Oracle World Tour — Godsmack\'s largest production',
         ],
-
-        quote: {
-          text: "The ddrum kit just works. It breathes. When we were making The Oracle, I needed that warmth — it was a different kind of record, but the gear didn\'t need to change.",
-          source: 'Modern Drummer Interview, 2010',
-        },
 
         videos: [],
       },
@@ -4461,11 +4276,6 @@ export const DRUMMER_EVOLUTION = {
           'Developed the tribal tom-pattern vocabulary unique to Gojira',
           'Playing style bridging jazz influence with extreme metal aggression',
         ],
-
-        quote: {
-          text: "We had nothing. We were just trying to make the most powerful music we could with whatever was available in Bayonne.",
-          source: 'Metal Hammer Interview, 2005',
-        },
 
         videos: [],
       },
@@ -5097,11 +4907,6 @@ export const DRUMMER_EVOLUTION = {
           'Backward stick technique brought to national/international audience',
         ],
 
-        quote: {
-          text: "We knew Cowboys from Hell was going to change everything. We threw out everything from before and started fresh. The drums had to sound like a machine — but with feel.",
-          source: 'Guitar World Interview (Dimebag tribute feature), 2005',
-        },
-
         videos: [],
       },
 
@@ -5318,11 +5123,6 @@ export const DRUMMER_EVOLUTION = {
           'Vinnie Paul passes away June 22, 2018 — an irreplaceable loss to metal',
         ],
 
-        quote: {
-          text: "Every night I play, I play for Dime. That\'s never going to change. The music goes on because that\'s what he would have wanted.",
-          source: 'Hellyeah Interview, Metal Hammer, 2008',
-        },
-
         videos: [],
       },
     ],
@@ -5405,11 +5205,6 @@ export const DRUMMER_EVOLUTION = {
           'Built reputation across Greek extreme metal scene',
         ],
 
-        quote: {
-          text: "I was playing in rehearsal rooms in Athens, obsessing over technique. The gear was secondary — the precision was everything.",
-          source: 'Modern Drummer Interview, 2009',
-        },
-
         videos: [],
       },
 
@@ -5475,11 +5270,6 @@ export const DRUMMER_EVOLUTION = {
           'Annihilation of the Wicked sets new death metal technical benchmark',
           'Ithyphallic (2007) further demonstrates speed and precision range',
         ],
-
-        quote: {
-          text: "When I joined Nile, I had to be better than I'd ever been. The music demanded everything. Pearl gave me a kit that could survive it.",
-          source: 'Drumhead Magazine Interview, 2006',
-        },
 
         videos: [],
       },
@@ -5553,11 +5343,6 @@ export const DRUMMER_EVOLUTION = {
           'ddrum triggers integrated for live double bass consistency',
         ],
 
-        quote: {
-          text: "Speed is nothing without precision. I can play blast beats at any tempo — but the note placement has to be perfect every time.",
-          source: 'Modern Drummer, 2010',
-        },
-
         videos: [],
       },
 
@@ -5629,11 +5414,6 @@ export const DRUMMER_EVOLUTION = {
           'Worldwide drum clinics establish Kollias as premier educator in extreme metal',
           'Setup represents 20+ years of incremental precision refinement',
         ],
-
-        quote: {
-          text: "After all these years with Nile, I still treat every song like my first time playing it. The technique must be perfect. There is no room for error in this music.",
-          source: 'Drumhead Magazine, 2019',
-        },
 
         videos: [],
       },
@@ -5718,11 +5498,6 @@ export const DRUMMER_EVOLUTION = {
           'Iron Cobra double pedal essential for extreme speed development',
         ],
 
-        quote: {
-          text: "None So Vile was us pushing as hard as we could. Every beat had to be intentional. Controlled chaos.",
-          source: 'Metal Maniacs Interview, 1997',
-        },
-
         videos: [],
       },
 
@@ -5790,11 +5565,6 @@ export const DRUMMER_EVOLUTION = {
           'Whisper Supremacy (1998) and And Then You\'ll Beg (2000) define the technical death metal peak',
           'Once Was Not (2005) expands Cryptopsy\'s compositional range',
         ],
-
-        quote: {
-          text: "And Then You'll Beg was about showing that you can be unbelievably fast and still be musical. Every fill has a reason.",
-          source: 'Unrestrained! Magazine Interview, 2001',
-        },
 
         videos: [],
       },
@@ -5868,11 +5638,6 @@ export const DRUMMER_EVOLUTION = {
           'Book of Suffering series re-establishes Cryptopsy\'s brutal identity',
           'Three decades of technical death metal drumming — setup reflects lifetime of refinement',
         ],
-
-        quote: {
-          text: "After 30 years I still find something new in the music. The gear has to respond to ideas I haven't played yet — that keeps me upgrading.",
-          source: 'Drumhead Magazine, 2018',
-        },
 
         videos: [],
       },
@@ -6103,11 +5868,6 @@ export const DRUMMER_EVOLUTION = {
           'Brazilian teenager → Slipknot drum throne: the most remarkable career arc in modern metal',
         ],
 
-        quote: {
-          text: "Slipknot is something else entirely. The stage, the production, the catalog — I had to absorb everything and make it my own from day one.",
-          source: 'Metal Hammer Interview, 2024',
-        },
-
         videos: [],
       },
     ],
@@ -6190,11 +5950,6 @@ export const DRUMMER_EVOLUTION = {
           'Istanbul Agop cymbals established as core tone element',
           'First professional gear investment following years of grassroots touring on a limited budget',
         ],
-
-        quote: {
-          text: "In the early days we were just kids making music we loved. The gear was whatever we could afford — the ideas were what mattered.",
-          source: 'Modern Drummer Interview, 2011',
-        },
 
         videos: [],
       },
@@ -6484,11 +6239,6 @@ export const DRUMMER_EVOLUTION = {
           'Relentless DIY touring builds national underground following',
         ],
 
-        quote: {
-          text: "We were playing every night. The gear just had to hold together. The music was always more important than what kit I was on.",
-          source: 'Revolver Interview, 2006',
-        },
-
         videos: [],
       },
 
@@ -6554,11 +6304,6 @@ export const DRUMMER_EVOLUTION = {
           'Continued on DW/Meinl setup signed in 2006 through Colors\'s dynamic demands',
         ],
 
-        quote: {
-          text: "Colors pushed me to think about dynamics in a way no album had before. I had to be a jazz drummer, a death metal drummer, and everything in between — sometimes in the same bar.",
-          source: 'Modern Drummer Interview, 2008',
-        },
-
         videos: [],
       },
 
@@ -6623,11 +6368,6 @@ export const DRUMMER_EVOLUTION = {
           'Parallax II: Future Sequence (2012) — band\'s most technically demanding release',
           'Continued on DW/Meinl setup signed in 2006 through the Great Misdirect and Parallax eras',
         ],
-
-        quote: {
-          text: "The Byzance cymbals respond differently — you have to listen more. And that listening made me a better drummer.",
-          source: 'Drum! Magazine, 2012',
-        },
 
         videos: [],
       },
@@ -7093,11 +6833,6 @@ export const DRUMMER_EVOLUTION = {
           'You Fail Me (2004) and No Heroes (2006) — stripped, direct production reflects deliberate restraint',
         ],
 
-        quote: {
-          text: "Jane Doe was us figuring out how to be as extreme as possible while still making it music. The drumming had to hold that chaos together.",
-          source: 'Decibel Magazine, 2011',
-        },
-
         videos: [],
       },
 
@@ -7165,11 +6900,6 @@ export const DRUMMER_EVOLUTION = {
           'All We Love We Leave Behind (2012) and The Dusk in Us (2017) cement Koller\'s status as modern hardcore\'s definitive drummer',
           'Bloodmoon: I (2021) — collaborative project with Chelsea Wolfe',
         ],
-
-        quote: {
-          text: "Every album we make, I try to bring something new to the drums. Not just faster or harder — smarter. Axe to Fall taught me that complexity and rawness can coexist.",
-          source: 'Modern Drummer, 2013',
-        },
 
         videos: [],
       },
@@ -7255,11 +6985,6 @@ export const DRUMMER_EVOLUTION = {
           'Established blast beat as a compositional tool rather than a transitional effect',
         ],
 
-        quote: {
-          text: "When I joined Morbid Angel, I wanted to play faster than anyone had ever played. I didn't think about technique — I just played as fast as I could and figured out the rest later.",
-          source: 'Metal Maniacs Interview, 1990',
-        },
-
         videos: [],
       },
 
@@ -7331,11 +7056,6 @@ export const DRUMMER_EVOLUTION = {
           'Kick triggers integrated for live consistency',
           'Formulas Fatal to the Flesh (1998) — first signs of physical strain from extreme playing demands',
         ],
-
-        quote: {
-          text: "I felt like I had control I never had before. I could feel every beat, every subdivision. Covenant was us going to the absolute limit of what was possible.",
-          source: 'Modern Drummer, 1994',
-        },
 
         videos: [],
       },
@@ -7410,11 +7130,6 @@ export const DRUMMER_EVOLUTION = {
           'Major back surgery (2011) — retired from drumming; never returned to record with Morbid Angel',
           'Legacy: established blast beat as death metal\'s primary rhythmic language; influenced every extreme metal drummer who followed',
         ],
-
-        quote: {
-          text: "The body gives out before the mind does. I still hear the music perfectly. But after the surgery, I knew that part of my life was over. I have no regrets — I played as hard as any human being could.",
-          source: 'Terrorizer Magazine, 2012',
-        },
 
         videos: [],
       },
@@ -7500,11 +7215,6 @@ export const DRUMMER_EVOLUTION = {
           'Foundation laid for the non-stop touring career that would define the following three decades',
         ],
 
-        quote: {
-          text: "King Diamond taught me how to be a professional. The arrangements were demanding, the shows were theatrical — you had to be precise every night. That discipline stuck with me.",
-          source: 'Rhythm Magazine, 2010',
-        },
-
         videos: [],
       },
 
@@ -7571,11 +7281,6 @@ export const DRUMMER_EVOLUTION = {
           'Established one of the most consistent drummer/band combinations in metal history',
           'Motörhead touring schedule among the most relentless in rock history — up to 200 shows per year',
         ],
-
-        quote: {
-          text: "With Motörhead, you don't have to think — you just play. Lemmy sets the tempo and the room follows. My job was to be the engine. We played every night like it was the last night.",
-          source: 'Modern Drummer, 2002',
-        },
 
         videos: [],
       },
@@ -7646,11 +7351,6 @@ export const DRUMMER_EVOLUTION = {
           'Lemmy Kilmister dies December 28, 2015 — Motörhead disbands; 23-year tenure ends',
         ],
 
-        quote: {
-          text: "The last show Motörhead ever played was in Germany. We didn't know it was the last show. That's the way Lemmy would have wanted it — just another night of rock 'n' roll. Everything you had, every night.",
-          source: 'Classic Rock Magazine, 2016',
-        },
-
         videos: [],
       },
 
@@ -7718,11 +7418,6 @@ export const DRUMMER_EVOLUTION = {
           'Continues signature Sonor snare and Wincent signature stick partnerships',
           'Continues one of the longest active careers in major metal and hard rock drumming',
         ],
-
-        quote: {
-          text: "Scorpions is a different world from Motörhead — the dynamics, the ballads, the production values. But the commitment to the show is the same. You give everything every night. That part never changes.",
-          source: 'Rhythm Magazine, 2022',
-        },
 
         videos: [],
       },
@@ -7806,11 +7501,6 @@ export const DRUMMER_EVOLUTION = {
           'Lamb of God debut on national tours (Ozzfest 2003)',
         ],
 
-        quote: {
-          text: "We weren't trying to reinvent the wheel — we just wanted to play as heavy and as tight as possible.",
-          source: 'Modern Drummer Interview, 2003',
-        },
-
         videos: [],
       },
 
@@ -7875,11 +7565,6 @@ export const DRUMMER_EVOLUTION = {
           'Ashes of the Wake (2004) — first major-label release, chart breakthrough',
           'Lamb of God establish themselves as NWOAHM leaders',
         ],
-
-        quote: {
-          text: "Ashes of the Wake was where everything clicked. The band, the gear, the audience — it all came together.",
-          source: 'Drum Magazine, 2004',
-        },
 
         videos: [],
       },
@@ -7947,11 +7632,6 @@ export const DRUMMER_EVOLUTION = {
           'Trick Pro V double pedal upgrade for precision at speed',
         ],
 
-        quote: {
-          text: "Mapex gave me a kit I could really dig into. Every drum responded exactly how I wanted.",
-          source: 'Mapex Drums Artist Interview, 2006',
-        },
-
         videos: [],
       },
 
@@ -8017,11 +7697,6 @@ export const DRUMMER_EVOLUTION = {
           'Wrath (2009) — Lamb of God\'s debut at #2 on Billboard 200',
           'All-maple shell construction for maximum low-end resonance',
         ],
-
-        quote: {
-          text: "The Saturn has this incredible resonance. You hit it once and it just opens up. Perfect for what we do.",
-          source: 'Mapex Drums Artist Interview, 2009',
-        },
 
         videos: [],
       },
@@ -8089,11 +7764,6 @@ export const DRUMMER_EVOLUTION = {
           'Arm injury (2016) begins chain of health issues leading to retirement',
           'Departed Lamb of God in 2019 due to continued injury complications',
         ],
-
-        quote: {
-          text: "The Saturn in that Satin Black Maple Burl finish has a darkness to it that fits perfectly where we are as a band. It's warm, complex, and heavy.",
-          source: 'Mapex Drums Feature, 2012',
-        },
 
         videos: [],
       },
@@ -8177,11 +7847,6 @@ export const DRUMMER_EVOLUTION = {
           'Wages of Sin broke Arch Enemy into the international market',
         ],
 
-        quote: {
-          text: "When I joined Arch Enemy I just needed gear that could take the punishment of constant touring. Reliability was everything.",
-          source: 'Rhythm Magazine, 2003',
-        },
-
         videos: [],
       },
 
@@ -8247,11 +7912,6 @@ export const DRUMMER_EVOLUTION = {
           'Rise of the Tyrant (2007) — reached Top 20 in multiple European charts',
           '5A stick switch for increased speed on demanding blast passages',
         ],
-
-        quote: {
-          text: "I started to think more seriously about my sound during Doomsday Machine. The upgrade to better gear made an immediate difference in the studio.",
-          source: 'Drums & Percussion Magazine, 2005',
-        },
 
         videos: [],
       },
@@ -8319,11 +7979,6 @@ export const DRUMMER_EVOLUTION = {
           'War Eternal (2014) — Alissa White-Gluz era begins; refined Sabian cymbal setup to AAX/HHX',
           'Deceivers (2022) — one of melodic death metal\'s most enduring rhythm sections',
         ],
-
-        quote: {
-          text: "The Reference Pure changed how I heard my own playing. There's a warmth and depth to those shells that you don't expect from a kit designed for heavy music.",
-          source: 'Pearl Drums Artist Feature, 2011',
-        },
 
         videos: [],
       },
@@ -8534,7 +8189,7 @@ export const DRUMMER_EVOLUTION = {
 
         quote: {
           text: "I have the signed paperwork back from Sabian. I am now exclusively playing Sabian cymbals and I could not be happier!",
-          source: 'Sick Drummer Magazine, September 2006',
+          source: 'Sean Reinert, in his Sick Drummer Magazine feature, posted September 15, 2006',
         },
 
         videos: [],
@@ -8620,11 +8275,6 @@ export const DRUMMER_EVOLUTION = {
           'Signed to Maverick Records (1994)',
         ],
 
-        quote: {
-          text: "We were just kids playing in Sacramento. Nobody cared what your gear was — they just wanted you to hit hard.",
-          source: 'Modern Drummer Interview, 2000',
-        },
-
         videos: [],
       },
 
@@ -8693,11 +8343,6 @@ export const DRUMMER_EVOLUTION = {
           'Groove-forward drumming style distinguishes Cunningham from heavier nu-metal peers',
         ],
 
-        quote: {
-          text: "Around the Fur changed everything. We started thinking about dynamics — when to hit hard and when to pull back. That\'s when the drumming got interesting.",
-          source: 'Revolver Magazine Interview, 1998',
-        },
-
         videos: [],
       },
 
@@ -8764,11 +8409,6 @@ export const DRUMMER_EVOLUTION = {
           'Atmospheric, dynamic drumming replaces nu-metal aggression as defining approach',
           'White Pony establishes Deftones as a critical darling beyond genre categorization',
         ],
-
-        quote: {
-          text: "White Pony made me think about space. How much you don\'t play is as important as what you do play. The kit had to reflect that — warmer, more musical.",
-          source: 'Modern Drummer Interview, 2001',
-        },
 
         videos: [],
       },
@@ -8901,11 +8541,6 @@ export const DRUMMER_EVOLUTION = {
           'Groove-forward drumming approach reaches full maturity on Diamond Eyes',
         ],
 
-        quote: {
-          text: "Diamond Eyes was written for Chi. Every beat had to mean something. I wanted the drumming to carry the weight of that.",
-          source: 'Rolling Stone Interview, 2010',
-        },
-
         videos: [],
       },
 
@@ -8979,11 +8614,6 @@ export const DRUMMER_EVOLUTION = {
           'Roland SPD-SX added for live atmospheric textures',
           'Tama Iron Cobra hardware platform paired with Sabian HHX cymbals',
         ],
-
-        quote: {
-          text: "With Ohms, I wanted every drum hit to feel like it had weight. Not just volume — weight. The Starclassic gives you that. You feel it as much as you hear it.",
-          source: 'Drum Magazine Interview, 2020',
-        },
 
         videos: [],
       },
@@ -9162,11 +8792,6 @@ export const DRUMMER_EVOLUTION = {
           'Precision thrash drumming style developed to match Mustaine\'s demanding compositions',
         ],
 
-        quote: {
-          text: "When I got in that band, I knew what the job was. Megadeth doesn\'t mess around. Every beat has to be exact.",
-          source: 'Modern Drummer Interview, 1991',
-        },
-
         videos: [],
       },
 
@@ -9234,11 +8859,6 @@ export const DRUMMER_EVOLUTION = {
           'Clash of the Titans Tour (1990) — alongside Slayer, Anthrax, Alice in Chains',
         ],
 
-        quote: {
-          text: "Rust in Peace is the record every thrash drummer measures themselves against. I knew that going in. The pressure was enormous — but the music drove everything.",
-          source: 'Drumhead Magazine Interview, 2008',
-        },
-
         videos: [],
       },
 
@@ -9305,11 +8925,6 @@ export const DRUMMER_EVOLUTION = {
           'Megadeth headlines arenas worldwide — massive stage production',
           'Transition from steel to brass Free-Floating snare for warmer commercial sound',
         ],
-
-        quote: {
-          text: "Countdown was different. Dave wanted something more people could get into. My job was to make sure the groove was there without losing the Megadeth edge.",
-          source: 'Drum! Magazine Interview, 1993',
-        },
 
         videos: [],
       },
@@ -9459,11 +9074,6 @@ export const DRUMMER_EVOLUTION = {
           'Polyrhythmic and metric modulation vocabulary developed through intensive self-study',
         ],
 
-        quote: {
-          text: "Mats and I just played. We didn\'t know what the rules were, so we made up our own. Looking back, that was the best thing that could have happened.",
-          source: 'Drummer Magazine Interview, 1995',
-        },
-
         videos: [],
       },
 
@@ -9533,11 +9143,6 @@ export const DRUMMER_EVOLUTION = {
           'International avant-garde recognition begins',
         ],
 
-        quote: {
-          text: "When Frank heard us, I didn\'t know what to think. He was the most demanding musical mind I\'d ever encountered. That experience changed what I thought was possible.",
-          source: 'Modern Drummer Feature, 1994',
-        },
-
         videos: [],
       },
 
@@ -9606,11 +9211,6 @@ export const DRUMMER_EVOLUTION = {
           'Paiste Signature cymbals added for a more refined tone',
           'Recognition among world\'s top drummers grows significantly',
         ],
-
-        quote: {
-          text: "For me, the kit is about serving the music. Whatever Mats needs, whatever the composition demands — that\'s what drives every setup decision.",
-          source: 'Drum! Magazine Interview, 2002',
-        },
 
         videos: [],
       },
@@ -9752,11 +9352,6 @@ export const DRUMMER_EVOLUTION = {
           'Recognized globally as one of progressive and avant-garde drumming\'s defining figures',
         ],
 
-        quote: {
-          text: "After forty years I still find new things. The instrument keeps giving — if you keep asking questions of it.",
-          source: 'Rhythm Magazine Interview, 2018',
-        },
-
         videos: [],
       },
     ],
@@ -9863,11 +9458,6 @@ export const DRUMMER_EVOLUTION = {
           'Raw, lo-fi production aesthetic of the Norwegian underground',
         ],
 
-        quote: {
-          text: 'In the beginning it was about survival and intensity, not equipment. We had what we had, and we made it sound like the end of the world.',
-          source: 'Imperial Steel zine, 1997',
-        },
-
         videos: [],
       },
 
@@ -9935,11 +9525,6 @@ export const DRUMMER_EVOLUTION = {
           'Electronic kick trigger augmentation added to the live setup',
         ],
 
-        quote: {
-          text: 'Hellfire demanded a level of speed and precision where the gear itself becomes part of the technique. Every component has to be trustworthy at that tempo.',
-          source: 'Terrorizer Magazine, 2005',
-        },
-
         videos: [],
       },
 
@@ -10005,11 +9590,6 @@ export const DRUMMER_EVOLUTION = {
           'Self-titled Satyricon (2013) showcases mature dynamic restraint',
           'Playing evolves toward song-serving structure without losing extremity',
         ],
-
-        quote: {
-          text: 'Black metal drumming is about channeling darkness and aggression through precision.',
-          source: 'Decibel Magazine, 2010',
-        },
 
         videos: [],
       },
@@ -10077,11 +9657,6 @@ export const DRUMMER_EVOLUTION = {
           'Recognized globally as one of black metal\'s most technically disciplined drummers',
           'Continues balancing two demanding bands across three decades of touring',
         ],
-
-        quote: {
-          text: 'Physical endurance is crucial. You cannot fake your way through a 90-minute set of blast beats.',
-          source: 'Metal Hammer, 2018',
-        },
 
         videos: [],
       },
@@ -10186,11 +9761,6 @@ export const DRUMMER_EVOLUTION = {
           'Influences: Gene Krupa, Buddy Rich, Tony Williams, Ginger Baker, Elvin Jones',
         ],
 
-        quote: {
-          text: 'I wasn\'t trying to invent anything. I was just playing the way Tony\'s riffs told me to play — heavy, but with space to breathe.',
-          source: 'Rolling Stone retrospective interview, 1998',
-        },
-
         videos: [],
       },
 
@@ -10257,11 +9827,6 @@ export const DRUMMER_EVOLUTION = {
           'Open-handed playing (left-hander on a right-handed kit) becomes a signature trait',
           'Drumming vocabulary established here becomes foundational to heavy metal as a genre',
         ],
-
-        quote: {
-          text: 'War Pigs needed something that felt like a march into hell. I just tried to play what the song was telling me — heavy, but it had to swing too.',
-          source: 'Modern Drummer Magazine, 1991',
-        },
 
         videos: [],
       },
@@ -10330,11 +9895,6 @@ export const DRUMMER_EVOLUTION = {
           'Peak era of compositional and technical ambition within the original lineup',
         ],
 
-        quote: {
-          text: 'Sabotage was the most we ever pushed ourselves musically. I had to really think about arrangements, not just hit hard.',
-          source: 'Classic Rock Magazine, 2004',
-        },
-
         videos: [],
       },
 
@@ -10401,11 +9961,6 @@ export const DRUMMER_EVOLUTION = {
           'Recorded Heaven and Hell (1980) and left during its tour in 1980 amid personal struggles',
           'Returned to record Born Again (1983) but left before the tour; rejoined the original lineup in late 1997 for the Reunion shows and played later Ozzfest runs through 2005',
         ],
-
-        quote: {
-          text: 'Everything I played came from jazz, even on the heaviest songs. That never left me, not for one bar.',
-          source: 'Drummer Magazine retrospective, 2013',
-        },
 
         videos: [],
       },
@@ -10510,11 +10065,6 @@ export const DRUMMER_EVOLUTION = {
           'Signed with Sabian (HH/AAX), a partnership that lasted his entire Opeth tenure',
         ],
 
-        quote: {
-          text: 'With Opeth, every song could go from total brutality to something almost like a lullaby. You had to be ready to switch your whole mindset in a bar or two.',
-          source: 'Terrorizer Magazine, 2001',
-        },
-
         videos: [],
       },
 
@@ -10581,11 +10131,6 @@ export const DRUMMER_EVOLUTION = {
           'Widely regarded as the peak demonstration of his stylistic versatility',
         ],
 
-        quote: {
-          text: 'Damnation was almost harder than Deliverance in a way — you had nowhere to hide. Every brush stroke had to mean something.',
-          source: 'Modern Drummer Magazine, 2003',
-        },
-
         videos: [],
       },
 
@@ -10651,11 +10196,6 @@ export const DRUMMER_EVOLUTION = {
           'Health issues, including panic disorder, force his departure from Opeth in 2006',
           'Departure marks a historical inflection point, leading to successor Martin Axenrot',
         ],
-
-        quote: {
-          text: 'Ghost Reveries was some of the best work I ever did, but my health just couldn\'t keep up with the demands anymore. It was the hardest decision of my career.',
-          source: 'Decibel Magazine retrospective, 2010',
-        },
 
         videos: [],
       },
@@ -10724,11 +10264,6 @@ export const DRUMMER_EVOLUTION = {
           'Maintains jazz-informed, song-first philosophy established during the Opeth years',
           'Recognized as one of progressive metal\'s most musically tasteful drummers',
         ],
-
-        quote: {
-          text: 'Less is more. The spaces between the notes are just as important as the notes themselves.',
-          source: 'Modern Drummer Magazine, 2014',
-        },
 
         videos: [],
       },
@@ -10832,11 +10367,6 @@ export const DRUMMER_EVOLUTION = {
           'Co-founded Fear Factory in Los Angeles (1990)',
         ],
 
-        quote: {
-          text: "Before Fear Factory, it was all hardcore and thrash. That relentless, no-let-up energy — that\'s what I brought into the industrial sound later.",
-          source: 'Modern Drummer Interview, 1997',
-        },
-
         videos: [],
       },
 
@@ -10902,11 +10432,6 @@ export const DRUMMER_EVOLUTION = {
           'Upgraded to Pearl Export Series and added double bass pedal',
           'Early industrial-metal hybrid drumming concept begins forming',
         ],
-
-        quote: {
-          text: "We knew we wanted something mechanical, something that didn\'t sound human. Soul of a New Machine was the first step toward figuring out how to actually do that live.",
-          source: 'Metal Maniacs Interview, 1993',
-        },
 
         videos: [],
       },
@@ -10982,11 +10507,6 @@ export const DRUMMER_EVOLUTION = {
           'Ozzfest appearances (1997, 1999, 2001) — major festival exposure',
         ],
 
-        quote: {
-          text: "Every drum was triggered — kick, snare, toms. That was the only way to get that consistent, mechanical sound night after night. It wasn\'t about replacing the playing, it was about making the playing sound exactly the same every single time.",
-          source: 'Rhythm Magazine Interview, 1999',
-        },
-
         videos: [],
       },
 
@@ -11059,11 +10579,6 @@ export const DRUMMER_EVOLUTION = {
           'Departed Fear Factory officially in 2006, closing out his founding-member tenure',
           'Co-founded Arkaea with Christian Olde Wolbers (2008) following another Fear Factory split',
         ],
-
-        quote: {
-          text: "I gave that band almost twenty years. Every record, we tried to push the machine sound further without losing what made it human in the first place.",
-          source: 'Blabbermouth Interview, 2009',
-        },
 
         videos: [],
       },
@@ -11175,11 +10690,6 @@ export const DRUMMER_EVOLUTION = {
           'Subsequent run in Tommy Victor\'s Prong (2012–2018) — Songs from the Black Hole, X – No Absolutes, Zero Days',
           'With Crush Drums since roughly 2010, by his own 2019 account — a Sublime maple kit at home and a 13"×7" hand-hammered brass snare',
         ],
-
-        quote: {
-          text: 'Winds of Plague and Prong taught me how to survive a tour bus and a stage every single night. That stamina is the foundation everything else got built on.',
-          source: 'Drum! Magazine Interview, 2021',
-        },
 
         videos: [],
       },
@@ -11320,11 +10830,6 @@ export const DRUMMER_EVOLUTION = {
           'Announced as a Zildjian artist in May 2023; current rig pairs a Ludwig kit and Black Beauty snare with Zildjian A Custom cymbals and a Trick Pro 1-V Bigfoot',
         ],
 
-        quote: {
-          text: 'When you join a band like Lamb of God, you\'re not just filling a drum seat — you\'re becoming part of a legacy.',
-          source: 'Metal Hammer, 2022',
-        },
-
         videos: [],
       },
     ],
@@ -11435,11 +10940,6 @@ export const DRUMMER_EVOLUTION = {
           'Recorded at Grieghallen Studio, Bergen, with producer Pytten',
         ],
 
-        quote: {
-          text: 'I play barefoot because I need to feel the pedal. At the tempos I play, you can\'t afford any distance between your foot and the feedback.',
-          source: 'Modern Drummer, 2007',
-        },
-
         videos: [],
       },
 
@@ -11510,11 +11010,6 @@ export const DRUMMER_EVOLUTION = {
           'Full Paiste RUDE cymbal setup established',
           '"Ordo Ad Chao" (2007) — recorded without a bassist, among his most demanding performances',
         ],
-
-        quote: {
-          text: 'Dimmu Borgir and Mayhem ask completely different things of you. You can\'t bring one band\'s mentality into the other — but the gear stays the same, because the precision has to be there either way.',
-          source: 'Metal Hammer, 2008',
-        },
 
         videos: [],
       },
@@ -11592,11 +11087,6 @@ export const DRUMMER_EVOLUTION = {
           '2019 interview: new Mayhem album drums tracked at Necromorbus Studio, Stockholm, described as old school with no triggered bass drums',
           '2019 interview: Roland bass drum trigger electronics listed among his endorsements, model not stated',
         ],
-
-        quote: {
-          text: 'Esoteric Warfare and Daemon let us show more range without losing what makes Mayhem dangerous. The blast beats are still there when the song needs them.',
-          source: 'Decibel Magazine, 2019',
-        },
 
         videos: [],
       },
@@ -11777,11 +11267,6 @@ export const DRUMMER_EVOLUTION = {
           'The Chris Adler-recorded title track "Dystopia" won Megadeth the Grammy for Best Metal Performance in 2017 — Verbeuren did not play on it',
         ],
 
-        quote: {
-          text: 'Though I didn\'t record Dystopia, every night on that tour was an audition. I had to prove I could carry that record and the entire catalog live.',
-          source: 'Modern Drummer, 2018',
-        },
-
         videos: [],
       },
 
@@ -11847,11 +11332,6 @@ export const DRUMMER_EVOLUTION = {
           'Settled Tama Starclassic Maple / S.L.P. Dynamic Bronze / Speed Cobra 910 platform',
           'Twelve years with Soilwork plus the Megadeth chapter — a journeyman\'s rise to thrash metal\'s top tier',
         ],
-
-        quote: {
-          text: 'The Sick, the Dying and the Dead was the record where I stopped feeling like the new guy. This is my band now too, and the drumming reflects that.',
-          source: 'Metal Hammer, 2022',
-        },
 
         videos: [],
       },
@@ -11964,11 +11444,6 @@ export const DRUMMER_EVOLUTION = {
           'No fixed gear endorsements yet — developing preferences across these early sessions',
         ],
 
-        quote: {
-          text: 'When I joined Behemoth, we were figuring out exactly what kind of band we wanted to become. The drumming had to get more technical because the music demanded it.',
-          source: 'Terrorizer Magazine, 2002',
-        },
-
         videos: [],
       },
 
@@ -12034,11 +11509,6 @@ export const DRUMMER_EVOLUTION = {
           '"Evangelion" (2009) pushed the band\'s brutality to a new peak',
           'Established Pearl Reference Series drums, Paiste RUDE Series cymbals, and Czarcie Kopyto double pedal as his core rig',
         ],
-
-        quote: {
-          text: 'The Czarcie Kopyto pedals earn their keep on a track like "Conquer All" — sustained blasting at 200-plus BPM requires both speed and endurance.',
-          source: 'Rhythm Magazine, 2008',
-        },
 
         videos: [],
       },
@@ -12106,11 +11576,6 @@ export const DRUMMER_EVOLUTION = {
           'Continued Pearl Reference Series kit with triggered double bass drums',
         ],
 
-        quote: {
-          text: 'Every piece of the kit is pushed to its limits on this record. The Reference Series shells project through the wall of guitars.',
-          source: 'Drum! Magazine, 2014',
-        },
-
         videos: [],
       },
 
@@ -12176,11 +11641,6 @@ export const DRUMMER_EVOLUTION = {
           'Over 25 years as Behemoth\'s drummer — the longest-serving member',
           'Continued worldwide headlining and festival touring',
         ],
-
-        quote: {
-          text: 'Behemoth\'s live shows require extreme physical endurance from me. After 25 years, the discipline is the whole job.',
-          source: 'Metal Hammer, 2022',
-        },
 
         videos: [],
       },
@@ -12292,11 +11752,6 @@ export const DRUMMER_EVOLUTION = {
           'Established early Pearl and Zildjian gear relationships',
         ],
 
-        quote: {
-          text: 'Three Dollar Bill was us figuring out how to make rap and metal actually sound like one thing instead of two things stitched together.',
-          source: 'Modern Drummer Magazine, 2004',
-        },
-
         videos: [],
       },
 
@@ -12362,11 +11817,6 @@ export const DRUMMER_EVOLUTION = {
           '"Chocolate Starfish and the Hot Dog Flavored Water" (2000) debuted at #1 on the Billboard 200',
           'Began transition from Pearl to custom Orange County Drum and Percussion (OCDP) drums',
         ],
-
-        quote: {
-          text: 'Modern Drummer called my playing "the grease that makes the Bizkit cook." That\'s exactly what I was going for — groove first, always.',
-          source: 'Modern Drummer Magazine, 2004',
-        },
 
         videos: [],
       },
@@ -12434,11 +11884,6 @@ export const DRUMMER_EVOLUTION = {
           'Otto remained the band\'s one constant through every lineup shift',
         ],
 
-        quote: {
-          text: 'Bands change, lineups change. I\'m the guy who\'s been here since Jacksonville, and the drums are how I keep that thread going.',
-          source: 'Rhythm Magazine, 2011',
-        },
-
         videos: [],
       },
 
@@ -12504,11 +11949,6 @@ export const DRUMMER_EVOLUTION = {
           'OCDP / Zildjian / Gibraltar platform settled as his confirmed current rig',
           'Over thirty years as Limp Bizkit\'s drummer — the band\'s one constant',
         ],
-
-        quote: {
-          text: 'I never thought we\'d be playing to bigger crowds in our fifties than we did in our twenties, but here we are. The groove never changed — the audience just caught back up to it.',
-          source: 'Drum! Magazine, 2022',
-        },
 
         videos: [],
       },
@@ -12620,11 +12060,6 @@ export const DRUMMER_EVOLUTION = {
           'Developing Pearl drums and Zildjian cymbals endorsements',
         ],
 
-        quote: {
-          text: 'Hatebreeder was the album where people outside Finland started paying attention. We had to deliver live, and that meant the drumming had to be airtight.',
-          source: 'Terrorizer Magazine, 2000',
-        },
-
         videos: [],
       },
 
@@ -12690,11 +12125,6 @@ export const DRUMMER_EVOLUTION = {
           'Switched to an early Tama Starclassic kit for "Hatebreeder" (1999), carried through this era; Pearl Eliminator double pedal established as core gear',
           'Vic Firth American Classic 5A sticks adopted',
         ],
-
-        quote: {
-          text: 'Needled 24/7 and Sixpounder need a pedal that responds exactly the same way every single time. The Eliminator\'s cam system let me dial that in.',
-          source: 'Rhythm Magazine, 2001',
-        },
 
         videos: [],
       },
@@ -12763,11 +12193,6 @@ export const DRUMMER_EVOLUTION = {
           'Full Zildjian A Custom/K Custom cymbal setup established',
         ],
 
-        quote: {
-          text: 'Are You Dead Yet? had to work on rock radio without losing what made us Children of Bodom. The drums still had to hit like a freight train underneath the hooks.',
-          source: 'Metal Hammer, 2005',
-        },
-
         videos: [],
       },
 
@@ -12833,11 +12258,6 @@ export const DRUMMER_EVOLUTION = {
           '"Hexed" (2019) — final Children of Bodom album before the band\'s dissolution',
           '"A Chapter Called Children of Bodom" farewell tour closed a 26-year career',
         ],
-
-        quote: {
-          text: 'Twenty-six years with the same band, the same guys, mostly the same gear. When something works, you don\'t fix it — you refine it.',
-          source: 'Modern Drummer Magazine, 2019',
-        },
 
         videos: [],
       },
@@ -12949,11 +12369,6 @@ export const DRUMMER_EVOLUTION = {
           'Ludwig Supraphonic and Zildjian K established as personal gear preferences',
         ],
 
-        quote: {
-          text: "Berklee wasn't about metal at all. It was about touch, dynamics, and listening. Everything I do now in Animals as Leaders comes from that training.",
-          source: 'DRUM! Magazine Interview, 2015',
-        },
-
         videos: [],
       },
 
@@ -13020,11 +12435,6 @@ export const DRUMMER_EVOLUTION = {
           'Meinl Byzance and Pearl Demon Drive endorsements begin',
         ],
 
-        quote: {
-          text: "I wanted a kit that would let me play quiet as easily as loud. The compact bass drum, the Byzance cymbals — it's all about articulation, not just power.",
-          source: 'Modern Drummer Interview, 2014',
-        },
-
         videos: [],
       },
 
@@ -13090,11 +12500,6 @@ export const DRUMMER_EVOLUTION = {
           'Vic Firth Matt Garstka Signature sticks released',
           'Became one of the most-watched drum educators via Drumeo, YouTube, and international clinics',
         ],
-
-        quote: {
-          text: "Having a signature snare and sticks made me think harder about what I actually needed from my gear — not what looked cool, but what let me communicate the music clearly.",
-          source: 'Drumeo Interview, 2017',
-        },
 
         videos: [],
       },
@@ -13272,11 +12677,6 @@ export const DRUMMER_EVOLUTION = {
           'Paiste 2002 and DW 9002 pedal already established as career-long gear choices',
         ],
 
-        quote: {
-          text: "They asked me to learn five songs. I learned thirty. I wanted them to know I was serious about this — this wasn't just a gig to me.",
-          source: 'Rhythm Magazine Interview, 2009',
-        },
-
         videos: [],
       },
 
@@ -13342,11 +12742,6 @@ export const DRUMMER_EVOLUTION = {
           'Produced by Ross Robinson, who also produced KoRn\'s 1994 debut',
           '"Oildale (Leave Me Alone)" and "Move On" showcase the new aluminum snare sound',
         ],
-
-        quote: {
-          text: "Ross wanted us to strip everything back to what made Korn dangerous in the first place. The Collector's kit gave me the low end to do that without losing definition.",
-          source: 'Modern Drummer Interview, 2010',
-        },
 
         videos: [],
       },
@@ -13414,11 +12809,6 @@ export const DRUMMER_EVOLUTION = {
           'Beginning of the Pearl/Sabian/DW-pedal rig that has defined Luzier\'s sound since 2013',
         ],
 
-        quote: {
-          text: "Path of Totality asked the kit to sit inside all this electronic production without disappearing. Paradigm Shift asked for something different — that's when the Pearl kit and the Sabians came in.",
-          source: 'Rhythm Magazine Interview, 2013',
-        },
-
         videos: [],
       },
 
@@ -13485,11 +12875,6 @@ export const DRUMMER_EVOLUTION = {
           'Expanded Sabian AAX crash coverage for arena-scale touring',
         ],
 
-        quote: {
-          text: "The Nothing was the heaviest record emotionally I've ever been part of. I wanted the drums to breathe with Jonathan — not just hit hard, but feel everything he was going through.",
-          source: 'Modern Drummer Interview, 2019',
-        },
-
         videos: [],
       },
 
@@ -13555,11 +12940,6 @@ export const DRUMMER_EVOLUTION = {
           'Now the longest-serving KoRn drummer after founding member David Silveria',
           'Continued KXM supergroup work alongside KoRn touring commitments',
         ],
-
-        quote: {
-          text: "Fifteen years in, the gear doesn't need to change every album. What changes is how I use it — how much restraint, how much power, where I put the accents.",
-          source: 'DRUM! Magazine Interview, 2022',
-        },
 
         videos: [],
       },
@@ -13667,11 +13047,6 @@ export const DRUMMER_EVOLUTION = {
           'Jugulator (1997) — heavier, industrial-leaning record with Tim "Ripper" Owens on vocals',
         ],
 
-        quote: {
-          text: "I wanted every note to be heard, even at that speed. Birch gave me the attack to cut through two guitars without losing definition.",
-          source: 'Modern Drummer Interview, 1991',
-        },
-
         videos: [],
       },
 
@@ -13739,11 +13114,6 @@ export const DRUMMER_EVOLUTION = {
           'Paiste RUDE/2002 cymbals, Vic Firth sticks, and Remo heads carried over unchanged from the Painkiller era',
         ],
 
-        quote: {
-          text: "The Reference kit could do the quiet, orchestral stuff on Nostradamus and still hit like Painkiller when the song called for it. That range is what I needed.",
-          source: 'Rhythm Magazine Interview, 2008',
-        },
-
         videos: [],
       },
 
@@ -13810,11 +13180,6 @@ export const DRUMMER_EVOLUTION = {
           'Invincible Shield (2024) — Priest\'s most recent studio album, same ddrum/Paiste platform',
           'DW 9000 Series Double Pedal on a Gibraltar rack drives his double bass technique',
         ],
-
-        quote: {
-          text: "Thirty years on, I'm still chasing the same thing — speed you can understand, not just speed you can hear. The gear changes, that goal never does.",
-          source: 'DRUM! Magazine Interview, 2018',
-        },
 
         videos: [],
       },
@@ -13921,11 +13286,6 @@ export const DRUMMER_EVOLUTION = {
           'Joined Porcupine Tree in 2002, ending his pre-fame session years',
         ],
 
-        quote: {
-          text: "Session work teaches you to listen before you play. Every gig was a different puzzle — that's where I learned to think about drumming as problem-solving.",
-          source: 'Rhythm Magazine Interview, 2003',
-        },
-
         videos: [],
       },
 
@@ -13991,11 +13351,6 @@ export const DRUMMER_EVOLUTION = {
           'Fear of a Blank Planet (2007) — "Anesthetize" became required conservatoire study',
           'The Incident (2009) — Grammy-nominated for Best Surround Sound Album',
         ],
-
-        quote: {
-          text: "I wanted cymbals that would speak clearly and then get out of the way. When you're layering polyrhythms, wash is the enemy — you need definition, then silence.",
-          source: 'Modern Drummer Interview, 2007',
-        },
 
         videos: [],
       },
@@ -14072,11 +13427,6 @@ export const DRUMMER_EVOLUTION = {
           '2018 King Crimson tour: Nord Drum 3 pad and Nord Drum 2 with pad beside the Sonor kit, plus Potter & Davis BC2 tactile monitoring',
           'Closure/Continuation (2022) — Porcupine Tree\'s highest-ever UK chart position, first album in 13 years',
         ],
-
-        quote: {
-          text: "With three drummers in King Crimson, you're not filling space anymore — you're finding the one thing that needs to be said and leaving room for the other two. The gear has to be precise enough to let you do that.",
-          source: 'DRUM! Magazine Interview, 2015',
-        },
 
         videos: [],
       },
@@ -14185,11 +13535,6 @@ export const DRUMMER_EVOLUTION = {
           'Single bass drum and single pedal already established as his career-defining technique',
         ],
 
-        quote: {
-          text: "I've never needed a second kick drum. If you can't get the speed and the power out of one foot, more practice, not more hardware, is the answer.",
-          source: 'Rhythm Magazine Interview, 1985',
-        },
-
         videos: [],
       },
 
@@ -14256,11 +13601,6 @@ export const DRUMMER_EVOLUTION = {
           'Paiste 2002 replaced by Paiste Signature series across this era',
           'Single bass drum pedal remained unchanged from 1984 throughout',
         ],
-
-        quote: {
-          text: "People ask me why I never went to double bass when the reunion albums got heavier. Honestly — why fix what isn't broken? One foot, one pedal, forty years.",
-          source: 'Modern Drummer Interview, 2006',
-        },
 
         videos: [],
       },
@@ -14437,11 +13777,6 @@ export const DRUMMER_EVOLUTION = {
           'Auditioned for Slipknot in 2013 after Joey Jordison\'s departure',
         ],
 
-        quote: {
-          text: "My dad taught me that showing up prepared, every single night, is the job. Hardcore touring taught me how to survive the nights when nothing goes right.",
-          source: 'Rhythm Magazine Interview, 2015',
-        },
-
         videos: [],
       },
 
@@ -14507,11 +13842,6 @@ export const DRUMMER_EVOLUTION = {
           'Gray Chapter kit: SJC Custom Drums, an endorsement Weinberg had held since 2009 — five years before joining Slipknot',
           'Two SJC builds used: an all-mirrored maple "A-rig" and a stained bubinga "B-rig"',
         ],
-
-        quote: {
-          text: "I had to learn twenty years of somebody else's parts and make them feel like they belonged to the band, not just to me trying to prove something.",
-          source: 'Modern Drummer Interview, 2015',
-        },
 
         videos: [],
       },
@@ -14579,11 +13909,6 @@ export const DRUMMER_EVOLUTION = {
           'Moved from Vic Firth to Vater sticks',
           'New Tama SLP snare for a more focused, boutique crack',
         ],
-
-        quote: {
-          text: "The K Customs gave me a darker palette to work with — the record needed weight, not just brightness, and the cymbals had to carry some of that.",
-          source: 'DRUM! Magazine Interview, 2019',
-        },
 
         videos: [],
       },
@@ -14723,11 +14048,6 @@ export const DRUMMER_EVOLUTION = {
           'Expanded Zildjian arsenal blending A series and K Custom cymbals',
         ],
 
-        quote: {
-          text: "Suicidal gave me a clean slate — no mask, no legacy to fill, just the chance to play hard and fast and be myself behind the kit.",
-          source: 'Interview, 2024',
-        },
-
         videos: [],
       },
     ],
@@ -14834,11 +14154,6 @@ export const DRUMMER_EVOLUTION = {
           'Established a long-term Sabian cymbal relationship that continued into Dream Theater',
         ],
 
-        quote: {
-          text: "I never learned drumming by feel alone — I broke it down like an engineer. The world record wasn't about talent, it was about optimizing the system.",
-          source: 'Modern Drummer Interview, 2006',
-        },
-
         videos: [],
       },
 
@@ -14906,11 +14221,6 @@ export const DRUMMER_EVOLUTION = {
           'Roland TD-50 module integrated for Dream Theater\'s hybrid acoustic/electronic arrangements',
         ],
 
-        quote: {
-          text: "The audition wasn't about proving I could play fast. It was about proving I could think the way this band thinks — in odd meters, in layers, in structure.",
-          source: 'Rhythm Magazine Interview, 2011',
-        },
-
         videos: [],
       },
 
@@ -14976,11 +14286,6 @@ export const DRUMMER_EVOLUTION = {
           'A View from the Top of the World (2021) — Dream Theater\'s first fully self-produced album',
           '20-minute title track stands among Mangini\'s most demanding extended performances',
         ],
-
-        quote: {
-          text: "Yonderbarn let me stop calculating for a minute and just play. That's rare in this band, and it's all over Distance Over Time.",
-          source: 'DRUM! Magazine Interview, 2019',
-        },
 
         videos: [],
       },
@@ -15048,11 +14353,6 @@ export const DRUMMER_EVOLUTION = {
           'Mike Portnoy rejoined Dream Theater in 2023, ending Mangini\'s thirteen-year, five-album run as the band\'s drummer',
           'Became Godsmack\'s touring drummer in June 2026, replacing Wade Murff',
         ],
-
-        quote: {
-          text: "Thirteen years, five albums, a world record, and a Berklee classroom before any of it. I approached every night of this gig like it was the audition again.",
-          source: 'Interview, 2022',
-        },
 
         videos: [],
       },
@@ -15160,11 +14460,6 @@ export const DRUMMER_EVOLUTION = {
           'Joined Brain Drill, Dragonlord, and Battlecross — building a tech-death resume',
         ],
 
-        quote: {
-          text: "My time with Brain Drill and Arkaik taught me that speed means nothing without musicality.",
-          source: 'Sick Drummer Magazine, 2018',
-        },
-
         videos: [],
       },
 
@@ -15230,11 +14525,6 @@ export const DRUMMER_EVOLUTION = {
           'New Zildjian K Custom Hybrid cymbal endorsement',
           'The Sin and the Sentence (2017) widely received as Trivium\'s critical comeback',
         ],
-
-        quote: {
-          text: "I try to bring the technicality of death metal to Trivium's music, but it has to serve the song first.",
-          source: 'Modern Drummer Magazine, 2019',
-        },
 
         videos: [],
       },
@@ -15373,11 +14663,6 @@ export const DRUMMER_EVOLUTION = {
           'Full-circle career arc: tech-death underground → arena metal → tech-death underground',
         ],
 
-        quote: {
-          text: "Going back to Arkaik feels like coming home. Trivium taught me how to play for the back row, but this is where I learned to play in the first place.",
-          source: 'Interview, 2026',
-        },
-
         videos: [],
       },
     ],
@@ -15484,11 +14769,6 @@ export const DRUMMER_EVOLUTION = {
           'The Art of Balance (2002) became NWOAHM\'s definitive technical benchmark',
         ],
 
-        quote: {
-          text: "Berklee taught me discipline, but the road taught me how to play metal.",
-          source: 'Modern Drummer Magazine, 2006',
-        },
-
         videos: [],
       },
 
@@ -15555,11 +14835,6 @@ export const DRUMMER_EVOLUTION = {
           'Mapex Falcon double bass pedal endorsed since 2002',
           'Headlined Ozzfest with Shadows Fall in 2005',
         ],
-
-        quote: {
-          text: "The Art of Balance and The War Within are still the records people ask me about most. That's the sound I built my whole career on.",
-          source: 'DRUM! Magazine, 2010',
-        },
 
         videos: [],
       },
@@ -15629,11 +14904,6 @@ export const DRUMMER_EVOLUTION = {
           'Built the thrash-scene relationships that led to the Overkill opportunity',
         ],
 
-        quote: {
-          text: "Filling in and recording sessions for different bands kept me sharp — you learn to adapt fast when it's not your own material.",
-          source: 'Blabbermouth Interview, 2015',
-        },
-
         videos: [],
       },
 
@@ -15702,11 +14972,6 @@ export const DRUMMER_EVOLUTION = {
           'First signature stick model, the Promark Jason Bittner 5BX',
           'Scorched (2023) — the first Overkill album fully written with Bittner in the band',
         ],
-
-        quote: {
-          text: "Overkill was a new chair, but not a new setup — I've played the same Mapex and Zildjian rig since Shadows Fall, so I could focus on the songs instead of relearning my own gear.",
-          source: 'Interview, 2023',
-        },
 
         videos: [],
       },
@@ -15809,11 +15074,6 @@ export const DRUMMER_EVOLUTION = {
           'Early Paiste 2002 endorsement drives the cymbal sound from day one',
         ],
 
-        quote: {
-          text: "I was just a kid trying to keep up with the riffs. The double bass stuff came out of necessity, not planning.",
-          source: 'Rhythm Magazine Interview, 1998',
-        },
-
         videos: [],
       },
 
@@ -15879,11 +15139,6 @@ export const DRUMMER_EVOLUTION = {
           'Stayed on Paiste 2002 cymbals throughout, an endorsement running continuously since the 1980s',
           'Persistence of Time (1990) closes out the Joey Belladonna era and goes Platinum in the US',
         ],
-
-        quote: {
-          text: "Among the Living was the record where everything clicked — the songs, the band, and finally the gear that could keep up with us.",
-          source: 'Modern Drummer Interview, 1989',
-        },
 
         videos: [],
       },
@@ -16086,11 +15341,6 @@ export const DRUMMER_EVOLUTION = {
           'Released solo album Silver Linings (2021) during the pandemic',
         ],
 
-        quote: {
-          text: "Stepping in for Pantera was never about replacing Vinnie — nobody could. It's about honoring my friend and playing those songs right.",
-          source: 'Rolling Stone Interview, 2022',
-        },
-
         videos: [],
       },
     ],
@@ -16256,11 +15506,6 @@ export const DRUMMER_EVOLUTION = {
           'Refined the Sabian AAX/HHX cymbal setup with an added HHX ride',
         ],
 
-        quote: {
-          text: "Stepping into Morbid Angel meant stepping into death metal history. I wanted the gear to be as precise as the material demanded.",
-          source: 'Blabbermouth Interview, 2011',
-        },
-
         videos: [],
       },
 
@@ -16324,11 +15569,6 @@ export const DRUMMER_EVOLUTION = {
           'Built a reputation as one of extreme metal\'s most in-demand session and touring drummers',
           'Remarkably stable gear setup across two decades of recording and touring',
         ],
-
-        quote: {
-          text: "Every kit I've played has had to answer the same question: can it keep up at 280 BPM without losing definition? Tama answers it.",
-          source: 'Drumhead Magazine Interview, 2022',
-        },
 
         videos: [],
       },
@@ -16436,11 +15676,6 @@ export const DRUMMER_EVOLUTION = {
           'Adopted the newly released Tama Iron Cobra double pedal in 1994',
         ],
 
-        quote: {
-          text: "Coming into Slayer after Dave wasn't about replacing him — it was about proving the songs could still hit as hard with someone else behind the kit.",
-          source: 'RIP Magazine Interview, 1994',
-        },
-
         videos: [],
       },
 
@@ -16505,11 +15740,6 @@ export const DRUMMER_EVOLUTION = {
           'Switched back to Tama Starclassic Maple and Paiste 2002/Signature for God Hates Us All (2001)',
           'God Hates Us All released the morning of September 11, 2001, closing Bostaph\'s first Slayer tenure',
         ],
-
-        quote: {
-          text: "Diabolus was us pushing into territory people didn't expect from Slayer. The DW kit gave me a different low end to build that on.",
-          source: 'Drum! Magazine Interview, 1998',
-        },
 
         videos: [],
       },
@@ -16577,11 +15807,6 @@ export const DRUMMER_EVOLUTION = {
           'Recorded on a Pacific Drums LX Maple kit — a gear chapter distinct from any Slayer-era setup',
         ],
 
-        quote: {
-          text: "Chuck asked me to play the way I approached the Exodus record — restrained, in service of the songs, without overplaying.",
-          source: 'Blabbermouth Interview, 2008',
-        },
-
         videos: [],
       },
 
@@ -16647,11 +15872,6 @@ export const DRUMMER_EVOLUTION = {
           'Played Slayer\'s final-ever show at the Forum, Los Angeles, on November 30, 2019',
           'Repentless-era setup built around a Pearl Masters Maple Complete (MCX) kit, Sabian AAX cymbals, and Vater Power 5B sticks',
         ],
-
-        quote: {
-          text: "Playing that last show at the Forum, I understood what those songs had meant to three decades of people who'd never see them played live again.",
-          source: 'Rolling Stone Interview, 2019',
-        },
 
         videos: [],
       },
@@ -16761,11 +15981,6 @@ export const DRUMMER_EVOLUTION = {
           'Asked to stay on as Opeth\'s full-time drummer following the tour',
         ],
 
-        quote: {
-          text: "I came from a much heavier, faster background than what people expected from Opeth's drummer. I never wanted to erase what Martin Lopez built — I wanted to add my own attack on top of it.",
-          source: 'Terrorizer Magazine Interview, 2007',
-        },
-
         videos: [],
       },
 
@@ -16831,11 +16046,6 @@ export const DRUMMER_EVOLUTION = {
           'Introduced the twin-kick custom DW rig and SABIAN HHX/AAX cymbal setup',
           'Closed the death-metal-vocal era of Opeth before the full prog-rock turn on Heritage',
         ],
-
-        quote: {
-          text: "When I joined Opeth, the most important thing was to respect what Martin Lopez had built. The vocabulary, the dynamics, the way the drums sat in the songs — I didn't want to throw any of that out. I wanted to honor it and add my own voice on top.",
-          source: 'Modern Drummer Interview, 2009',
-        },
 
         videos: [],
       },
@@ -16903,11 +16113,6 @@ export const DRUMMER_EVOLUTION = {
           'Dynamic range expanded to cover Sorceress\'s reintroduced heavier riff passages alongside Heritage\'s jazz-brush restraint',
         ],
 
-        quote: {
-          text: "It's a custom hand made DW drum kit with maple/gum shells that I think sounds fantastic. It sounded so good so I actually forced them to build one more kit, exactly the same that I'm gonna use on our US tour.",
-          source: 'MusicRadar Interview, 2016',
-        },
-
         videos: [],
       },
 
@@ -16973,11 +16178,6 @@ export const DRUMMER_EVOLUTION = {
           'Kit shared sonic space with Dave Stewart\'s orchestral string arrangements on multiple tracks',
           'Departed Opeth in 2021; Waltteri Väyrynen took over the drum chair in September 2022',
         ],
-
-        quote: {
-          text: "Thirteen years, six albums, a complete reinvention from Watershed to Heritage and back again. I'm proud of every version of the drummer I had to become for this band.",
-          source: 'Interview, 2020',
-        },
 
         videos: [],
       },
@@ -17085,11 +16285,6 @@ export const DRUMMER_EVOLUTION = {
           'Built the neoclassical speed foundation that led to his 2000 Angra audition',
         ],
 
-        quote: {
-          text: "Speed doesn't come from force, it comes from freedom. I spent years just learning to let my ankles relax before I ever chased tempo.",
-          source: 'Modern Drummer Brazil Interview, 1999',
-        },
-
         videos: [],
       },
 
@@ -17155,11 +16350,6 @@ export const DRUMMER_EVOLUTION = {
           'Recorded Aurora Consurgens (2006), extending Angra\'s acclaimed studio run',
           'Left Angra in 2008 after seven years, departing to focus on Hangar',
         ],
-
-        quote: {
-          text: "Temple of Shadows was the record where I felt Angra become something bigger than power metal. Every fill had to serve that orchestral scale, not just show off speed.",
-          source: 'Rock Brigade Interview, 2004',
-        },
 
         videos: [],
       },
@@ -20750,11 +19940,6 @@ export const DRUMMER_EVOLUTION = {
           'Returned to touring status when Bostaph rejoined Slayer in 1997',
         ],
 
-        quote: {
-          text: "Stepping in for a band with that catalogue, you don't get time to ease in. You learn it right or you don't play the show.",
-          source: 'Modern Drummer Interview, 1997',
-        },
-
         videos: [],
       },
 
@@ -20820,11 +20005,6 @@ export const DRUMMER_EVOLUTION = {
           'Never credited as a studio member — The Gathering (1999), The Formation of Damnation (2008), and Dark Roots of Earth (2012) were recorded by Lombardo, Bostaph, and Hoglan respectively',
           'Years later, filled in for Charlie Benante on 2010 Anthrax tour dates — one of few drummers to perform with Slayer, Testament, and Anthrax',
         ],
-
-        quote: {
-          text: "Testament gave me room to actually contribute, not just replicate. That's a different kind of pressure, and a better one.",
-          source: 'Blabbermouth Interview, 1998',
-        },
 
         videos: [],
       },
@@ -20892,11 +20072,6 @@ export const DRUMMER_EVOLUTION = {
           'Toured with Iced Earth through April 2015, when Brent Smedley returned to the band',
         ],
 
-        quote: {
-          text: "I've always been the guy who can walk into a catalogue and get it road-ready fast. Iced Earth was another one of those — bigger production, same job.",
-          source: 'Drummerszone Interview, 2014',
-        },
-
         videos: [],
       },
 
@@ -20963,11 +20138,6 @@ export const DRUMMER_EVOLUTION = {
           'Stepped in for Volbeat on short-notice touring dates in 2022 and 2025',
           'Ludwig Classic Maple kit, his documented drum brand since 1996, remains his current setup',
         ],
-
-        quote: {
-          text: "I've never chased being the guy whose name is on the record. I just wanted to be the guy any of these bands could call and trust to show up ready.",
-          source: 'Rhythm Magazine Interview, 2022',
-        },
 
         videos: [],
       },
@@ -21076,11 +20246,6 @@ export const DRUMMER_EVOLUTION = {
           'At the Gates disbanded in 1996 shortly after Slaughter of the Soul\'s release',
         ],
 
-        quote: {
-          text: "We didn't have money for fancy gear. We had a kit that worked and a studio that knew how to make it sound dangerous.",
-          source: 'Metal-Rules.com Interview, 2014',
-        },
-
         videos: [],
       },
 
@@ -21146,11 +20311,6 @@ export const DRUMMER_EVOLUTION = {
           'Recorded four Cradle of Filth albums (2000-2006), including Midian and Nymphetamine',
           'Gear specifics for this stretch are not definitively documented; his Tama Starclassic/Sabian/Monolit relationship did not begin until 2014',
         ],
-
-        quote: {
-          text: "Cradle of Filth needed something bigger and more theatrical than what I'd played before. It pushed my sound in a completely different direction.",
-          source: 'Rhythm Magazine Interview, 2003',
-        },
 
         videos: [],
       },
@@ -21218,11 +20378,6 @@ export const DRUMMER_EVOLUTION = {
           'Gear remained on his earlier Pearl/Zildjian setup through this run; the Tama Starclassic Bubinga/Sabian/Monolit switch came in 2014, tied to At the Gates rather than Paradise Lost',
         ],
 
-        quote: {
-          text: "Playing in three bands at once sounds exhausting on paper, but each one wanted something different from me, and that variety kept me sharp.",
-          source: 'Metal-Rules.com Interview, 2014',
-        },
-
         videos: [],
       },
 
@@ -21289,11 +20444,6 @@ export const DRUMMER_EVOLUTION = {
           'Switched to Tama Starclassic Bubinga, Sabian AAX/HHX cymbals, Evans heads, and a Monolit Czarcie Kopyto pedal in 2014, for At War with Reality',
           'Vic Firth stick relationship matured into an official At the Gates signature model, also formalized in 2014',
         ],
-
-        quote: {
-          text: "Coming back to At the Gates as a full-time band again, we had to prove Slaughter of the Soul wasn't a fluke we could never follow up. I think we did.",
-          source: 'Blunt Magazine Interview, 2020',
-        },
 
         videos: [],
       },
@@ -22157,11 +21307,6 @@ export const DRUMMER_EVOLUTION = {
           'Established his Pearl, Meinl, Scorpion Percussion, and ACD Unlimited/FootBlaster endorsements, verified 2026-07-23',
         ],
 
-        quote: {
-          text: "Embrace the art! Whether it's two-foot blasting, double strokes, one-handed rolls, triggers, etc., if it makes you feel good as a player, USE IT!",
-          source: 'Modern Drummer, 2011',
-        },
-
         videos: [],
       },
     ],
@@ -22267,6 +21412,7 @@ export const DRUMMER_EVOLUTION = {
         tours: ['Opeth touring lineup (2022-present)'],
         evidence: [
           { label: 'XLN Audio · "From Pots and Pans to Progressive Precision" (Waltteri Väyrynen feature)', url: 'https://www.xlnaudio.com/blog/from-pots-pans-to-progressive-precision' },
+          { label: 'Blabbermouth · "OPETH Drummer WALTTERI VÄYRYNEN Shares 2022 Audition Video Which Got Him The Gig" (December 4, 2025)', url: 'https://blabbermouth.net/news/opeth-drummer-waltteri-vayrynen-shares-2022-audition-video-which-got-him-the-gig' },
         ],
         image: null,
 
@@ -22319,7 +21465,7 @@ export const DRUMMER_EVOLUTION = {
 
         quote: {
           text: "I realized I never posted publicly this video that eventually got me the gig in Opeth.",
-          source: 'Blabbermouth.net, 2025',
+          source: 'Waltteri Väyrynen, in a message posted with his 2022 Opeth audition video on YouTube, as quoted by Blabbermouth.net, December 4, 2025',
         },
 
         videos: [],

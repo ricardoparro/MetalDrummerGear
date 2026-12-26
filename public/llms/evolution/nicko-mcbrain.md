@@ -38,8 +38,6 @@ Nicko McBrain joined Iron Maiden in 1982, replacing Clive Burr, and made his stu
 - Switched to Yamaha Recording Custom in 1985 — carried him through Somewhere in Time (1986) and Seventh Son of a Seventh Son (1988)
 - Single bass drum and single pedal already established as his career-defining technique
 
-> "I've never needed a second kick drum. If you can't get the speed and the power out of one foot, more practice, not more hardware, is the answer." — *Rhythm Magazine Interview, 1985*
-
 ---
 
 ## Yamaha Recording Custom Era — Reunion Years (1985–2010)
@@ -64,8 +62,6 @@ A: By Virtual XI (1998), McBrain was still playing the Yamaha Recording Custom k
 - A Matter of Life and Death (2006) — Iron Maiden's first UK #1 album since 1992
 - Paiste 2002 replaced by Paiste Signature series across this era
 - Single bass drum pedal remained unchanged from 1984 throughout
-
-> "People ask me why I never went to double bass when the reunion albums got heavier. Honestly — why fix what isn't broken? One foot, one pedal, forty years." — *Modern Drummer Interview, 2006*
 
 ---
 
@@ -92,8 +88,6 @@ A: McBrain's post-Yamaha gear transition began with Sonor, first the SQ1 series 
 - Became a British Drum Co. artist in 2019, his current drum brand, while keeping the Sonor signature snare
 - Retired from touring in December 2024 following a 2023 stroke; remains an official/studio member, with Simon Dawson touring in his place since 2025
 - Single bass drum pedal remained unchanged throughout his touring career — the defining constant of his entire career
-
-> "Forty years, three drum brands, one pedal. The gear around it has to earn its place — but that one foot on that one pedal, that's the whole philosophy." — *DRUM! Magazine Interview, 2021*
 
 ---
 

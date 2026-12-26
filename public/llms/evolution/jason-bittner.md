@@ -37,8 +37,6 @@ Jason Bittner joined New England metalcore band Shadows Fall in 2001, helping de
 - Mapex Falcon double pedal endorsement began in 2002
 - The Art of Balance (2002) became NWOAHM's definitive technical benchmark
 
-> "Berklee taught me discipline, but the road taught me how to play metal." — *Modern Drummer Magazine, 2006*
-
 ---
 
 ## Shadows Fall Peak Era (2004–2012)
@@ -64,8 +62,6 @@ A: Bittner's career peak with Shadows Fall. The Mapex Saturn V — an all-maple 
 - Mapex Falcon double bass pedal endorsed since 2002
 - Headlined Ozzfest with Shadows Fall in 2005
 
-> "The Art of Balance and The War Within are still the records people ask me about most. That's the sound I built my whole career on." — *DRUM! Magazine, 2010*
-
 ---
 
 ## Flotsam and Jetsam Years (2014–2017)
@@ -87,8 +83,6 @@ Bittner was announced as Flotsam and Jetsam's drummer on 19 December 2014, repla
 - Announced as Flotsam and Jetsam's drummer on 19 December 2014, replacing Kelly Smith
 - Maintained his Mapex/Zildjian setup through a period of high touring turnover
 - Built the thrash-scene relationships that led to the Overkill opportunity
-
-> "Filling in and recording sessions for different bands kept me sharp — you learn to adapt fast when it's not your own material." — *Blabbermouth Interview, 2015*
 
 ---
 
@@ -113,8 +107,6 @@ A: Bittner joined thrash institution Overkill in 2017, replacing Ron Lipnicki, a
 - Carried his Mapex/Zildjian rig, endorsed since 1997, unchanged into the new chair
 - First signature stick model, the Promark Jason Bittner 5BX
 - Scorched (2023) — the first Overkill album fully written with Bittner in the band
-
-> "Overkill was a new chair, but not a new setup — I've played the same Mapex and Zildjian rig since Shadows Fall, so I could focus on the songs instead of relearning my own gear." — *Interview, 2023*
 
 ---
 

@@ -37,8 +37,6 @@ Erlandsson co-founded At the Gates in Gothenburg in 1990, drumming on four album
 - Recorded at Studio Fredman with producer Fredrik Nordström, establishing a dry, punchy drum sound that became a genre reference point
 - At the Gates disbanded in 1996 shortly after Slaughter of the Soul's release
 
-> "We didn't have money for fancy gear. We had a kit that worked and a studio that knew how to make it sound dangerous." — *Metal-Rules.com Interview, 2014*
-
 ---
 
 ## The Haunted & Cradle of Filth Years (1996-2006)
@@ -61,8 +59,6 @@ The day after At the Gates' first breakup, Erlandsson formed The Haunted with gu
 - Left The Haunted in 1999 to join British extreme/gothic metal act Cradle of Filth
 - Recorded four Cradle of Filth albums (2000-2006), including Midian and Nymphetamine
 - Stayed on the same Pearl Export / Zildjian A-Series setup from the At the Gates years throughout this era
-
-> "Cradle of Filth needed something bigger and more theatrical than what I'd played before. It pushed my sound in a completely different direction." — *Rhythm Magazine Interview, 2003*
 
 ---
 
@@ -87,8 +83,6 @@ On Jeff Walker's recommendation, Erlandsson joined British gothic metal pioneers
 - Juggled Paradise Lost alongside At the Gates' 2008 reformation and The Haunted's 2013 rejoin — three active bands at once
 - Carried the same Pearl Export / Zildjian A-Series setup through Draconian Times MMXI and Tragic Idol; the gear switch came in 2014 via At the Gates, not Paradise Lost
 
-> "Playing in three bands at once sounds exhausting on paper, but each one wanted something different from me, and that variety kept me sharp." — *Metal-Rules.com Interview, 2014*
-
 ---
 
 ## At the Gates Reunion & Present Day (2013-Present)
@@ -112,8 +106,6 @@ With At the Gates' 2008 reformation now a full-time commitment, Erlandsson retur
 - Recorded To Drink from the Night Itself (2018) and The Nightmare of Being (2021) with At the Gates
 - Rejoined The Haunted in 2013, recording Exit Wounds (2014) and Strength in Numbers (2017)
 - Vic Firth stick relationship matured into an official At the Gates signature model, formalized alongside the 2014 gear switch
-
-> "Coming back to At the Gates as a full-time band again, we had to prove Slaughter of the Soul wasn't a fluke we could never follow up. I think we did." — *Blunt Magazine Interview, 2020*
 
 ---
 

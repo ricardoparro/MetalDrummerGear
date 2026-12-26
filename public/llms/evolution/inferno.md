@@ -38,8 +38,6 @@ Inferno joined Behemoth in 1997, replacing Baal Ravenlock as the band transition
 - "Thelema.6" (2000) and "Zos Kia Cultus" (2002) refined the technical sound
 - No fixed gear endorsements yet — developing preferences across these early sessions
 
-> "When I joined Behemoth, we were figuring out exactly what kind of band we wanted to become. The drumming had to get more technical because the music demanded it." — *Terrorizer Magazine, 2002*
-
 ---
 
 ## International Breakthrough Era (2004–2009)
@@ -62,8 +60,6 @@ Inferno joined Behemoth in 1997, replacing Baal Ravenlock as the band transition
 - "The Apostasy" (2007) reached #149 on the Billboard 200
 - "Evangelion" (2009) pushed the band's brutality to a new peak
 - Established Pearl Reference Series, Paiste RUDE cymbals, and the Czarcie Kopyto pedal as his core rig
-
-> "The Czarcie Kopyto pedals earn their keep on a track like 'Conquer All' — sustained blasting at 200-plus BPM requires both speed and endurance." — *Rhythm Magazine, 2008*
 
 ---
 
@@ -88,8 +84,6 @@ Inferno joined Behemoth in 1997, replacing Baal Ravenlock as the band transition
 - "I Loved You at Your Darkest" (2018) earned a Grammy nomination
 - Continued on the Pearl Reference Series with triggered double bass drums
 
-> "Every piece of the kit is pushed to its limits on this record. The Reference shells project through the wall of guitars." — *Drum! Magazine, 2014*
-
 ---
 
 ## Modern Era (2022–Present)
@@ -112,8 +106,6 @@ Inferno joined Behemoth in 1997, replacing Baal Ravenlock as the band transition
 - Settled Pearl Reference Series / Paiste RUDE platform confirmed as long-term rig
 - Over 25 years as Behemoth's drummer — the longest-serving member
 - Continued worldwide headlining and festival touring
-
-> "Behemoth's live shows require extreme physical endurance from me. After 25 years, the discipline is the whole job." — *Metal Hammer, 2022*
 
 ---
 

@@ -38,8 +38,6 @@ Mikkey Dee joined King Diamond's band in 1985, recording Fatal Portrait (1986), 
 - Left for a brief stint with Don Dokken in 1988, returned as a session player on Conspiracy (1989)
 - Foundation laid for the non-stop touring career that would define the following three decades
 
-> "King Diamond taught me how to be a professional. The arrangements were demanding, the shows were theatrical — you had to be precise every night. That discipline stuck with me." — *Rhythm Magazine, 2010*
-
 ---
 
 ## Early Motörhead Era (1993–2004)
@@ -63,8 +61,6 @@ Mikkey Dee joined Motörhead in 1992, replacing Phil Taylor ahead of Bastards (1
 - Bastards (1993) debut with band; Overnight Sensation (1996) reaches new commercial peak
 - Established one of the most consistent drummer/band combinations in metal history
 - Motörhead touring schedule among the most relentless in rock history — up to 200 shows per year
-
-> "With Motörhead, you don't have to think — you just play. Lemmy sets the tempo and the room follows. My job was to be the engine. We played every night like it was the last night." — *Modern Drummer, 2002*
 
 ---
 
@@ -93,8 +89,6 @@ The final and most refined chapter of Mikkey Dee's Motörhead tenure. Dee's setu
 - Bad Magic (2015) — Grammy winner ("Thunder & Lightning") — Motörhead's only Grammy
 - Lemmy Kilmister dies December 28, 2015 — Motörhead disbands; 23-year tenure ends
 
-> "The last show Motörhead ever played was in Germany. We didn't know it was the last show. That's the way Lemmy would have wanted it — just another night of rock 'n' roll. Everything you had, every night." — *Classic Rock Magazine, 2016*
-
 ---
 
 ## Scorpions Era (2016–Present)
@@ -118,8 +112,6 @@ Following Lemmy's death and Motörhead's dissolution, Mikkey Dee joined Scorpion
 - Sonor SQ2 and Paiste Signature endorsements renewed joining Scorpions
 - Evans EMAD2 replaces EMAD for refined low-end
 - Continues one of the longest active careers in major metal and hard rock drumming
-
-> "Scorpions is a different world from Motörhead — the dynamics, the ballads, the production values. But the commitment to the show is the same. You give everything every night. That part never changes." — *Rhythm Magazine, 2022*
 
 ---
 

@@ -38,8 +38,6 @@ Derek Roddy built his reputation in Florida's death metal underground through th
 - Council of the Fallen debut (2002) introduces Roddy to wider extreme metal audience
 - Established early reputation as one of death metal's most technically precise drummers
 
-> "For me, blast beats were never just about speed. Every note has to mean something. The conceptual side came first — the technique followed." — *Drumhead Magazine Interview, 2003*
-
 ---
 
 ## Hate Eternal / Nile Era (2002–2008)
@@ -68,8 +66,6 @@ Playing with Hate Eternal under Erik Rutan's direction on I, Monarch (2005) plac
 - Pearl Demon Drive direct drive adopted for extreme-tempo precision
 - ddrum kick triggers integrated for live consistency
 - Hate Eternal I, Monarch (2005) — considered one of death metal's most demanding recordings
-
-> "Hate Eternal with Erik Rutan was the most demanding situation I'd ever been in. The music required absolute precision at extreme speeds. The Pearl Reference gave me the tone and power I needed." — *Modern Drummer Interview, 2006*
 
 ---
 
@@ -116,8 +112,6 @@ Derek Roddy's modern era. Now one of extreme metal's most respected elder states
 - Global clinic and online education reach expands year over year
 - Recognised as one of death metal's most influential educator-performers
 - Setup serves dual purpose: elite performance and technical educational demonstration
-
-> "After 30 years of playing, every piece of gear I own has a reason for being there. I've stripped away everything that wasn't serving the music or the teaching. What's left is exactly what I need." — *Drumhead Magazine Interview, 2022*
 
 ---
 

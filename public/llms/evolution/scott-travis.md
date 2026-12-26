@@ -37,8 +37,6 @@ Scott Travis joined Judas Priest in 1989, replacing Dave Holland, and immediatel
 - Double 22"x16" bass drums with independent pedals — no linked double pedal
 - Jugulator (1997) — heavier, industrial-leaning record with Tim "Ripper" Owens on vocals
 
-> "I wanted every note to be heard, even at that speed. Birch gave me the attack to cut through two guitars without losing definition." — *Modern Drummer Interview, 1991*
-
 ---
 
 ## Pearl Reference Era (2005–2018)
@@ -64,8 +62,6 @@ A: Travis made a gradual migration through the 2000s into Pearl's flagship Refer
 - Redeemer of Souls (2014) — Grammy-nominated "Halls of Valhalla," first album produced by Andy Sneap
 - Paiste RUDE/2002 cymbals, Vic Firth sticks, and Remo heads carried over unchanged from the Painkiller era
 
-> "The Reference kit could do the quiet, orchestral stuff on Nostradamus and still hit like Painkiller when the song called for it. That range is what I needed." — *Rhythm Magazine Interview, 2008*
-
 ---
 
 ## ddrum / Firepower Era (2018–Present)
@@ -90,8 +86,6 @@ A: Firepower (2018) marked Travis's thirty-year anniversary with Priest, with hi
 - Adopted a DW 9000 Series Double Pedal on a Gibraltar rack
 - Invincible Shield (2024) — Priest's most recent studio album, same ddrum Dominion Series platform
 - Paiste cymbals, Vic Firth sticks, and Remo heads carried over unchanged
-
-> "Thirty years on, I'm still chasing the same thing — speed you can understand, not just speed you can hear. The gear changes, that goal never does." — *DRUM! Magazine Interview, 2018*
 
 ---
 

@@ -37,8 +37,6 @@ The formative era. Playing on Tama kits with Sabian cymbals in early-1990s Montr
 - Tama Starclassic Performer birch/bubinga shells provide punchy articulation for Cryptopsy's extreme patterns
 - Sabian cymbal partnership established early in career
 
-> "None So Vile was us pushing as hard as we could. Every beat had to be intentional. Controlled chaos." — *Metal Maniacs Interview, 1997*
-
 ---
 
 ## Whisper Supremacy / And Then You'll Beg / Once Was Not Era (1998–2007)
@@ -62,8 +60,6 @@ Cryptopsy's most prolific creative period and Flo Mounier's technical apex. With
 - Sabian AAX upgrade delivers brighter, more professional cymbal presence
 - Whisper Supremacy (1998) and And Then You'll Beg (2000) define technical death metal composition at its peak
 - Once Was Not (2005) expands Cryptopsy's melodic and structural range
-
-> "And Then You'll Beg was about showing that you can be unbelievably fast and still be musical. Every fill has a reason." — *Unrestrained! Magazine Interview, 2001*
 
 ---
 
@@ -89,8 +85,6 @@ The controversial and then rehabilitative era. The Unspoken King (2008) divided 
 - Evans EC Reverse Dot heads adopted across the Tama kit in 2012
 - Book of Suffering series (2015, 2018) re-establishes Cryptopsy's brutal death metal credentials
 - Kick drum triggers integrated for consistent live bass drum impact
-
-> "After 30 years I still find something new in the music. The gear has to respond to ideas I haven't played yet — that keeps me upgrading." — *Drumhead Magazine, 2018*
 
 ---
 

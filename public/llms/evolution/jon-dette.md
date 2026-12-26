@@ -37,8 +37,6 @@ Dette stepped into Slayer's touring lineup in 1996 when Paul Bostaph was tempora
 - Ludwig Classic Maple kit gave a warmer, more open character than Dave Lombardo's Tama-based sound
 - Returned to touring status when Bostaph rejoined Slayer in 1997
 
-> "Stepping in for a band with that catalogue, you don't get time to ease in. You learn it right or you don't play the show." — *Modern Drummer Interview, 1997*
-
 ---
 
 ## Testament: Two Touring Stints (1994-1995, 1997-1998)
@@ -61,8 +59,6 @@ Dette's longest relationship outside Slayer was with Testament, across two touri
 - Returned in 1997 for a second stint, covering live dates for Demonic (1997, recorded by Gene Hoglan) before Dave Lombardo arrived to record The Gathering (1999)
 - Never credited as a studio member — The Gathering (1999), The Formation of Damnation (2008), and Dark Roots of Earth (2012) were recorded by Lombardo, Bostaph, and Hoglan respectively
 - Years later, filled in for Charlie Benante on 2010 Anthrax tour dates — one of few drummers to perform with Slayer, Testament, and Anthrax
-
-> "Testament gave me room to actually contribute, not just replicate. That's a different kind of pressure, and a better one." — *Blabbermouth Interview, 1998*
 
 ---
 
@@ -87,8 +83,6 @@ In late 2013 Dette joined Iced Earth as touring drummer, replacing Raphael Saini
 - Continued playing his longtime Ludwig Classic Maple kit and Tama Iron Cobra pedals, both documented since 1996
 - Toured with Iced Earth through April 2015, when Brent Smedley returned to the band
 
-> "I've always been the guy who can walk into a catalogue and get it road-ready fast. Iced Earth was another one of those — bigger production, same job." — *Drummerszone Interview, 2014*
-
 ---
 
 ## Present: Session Work & Continued Touring (2015-Present)
@@ -112,8 +106,6 @@ Since leaving Iced Earth, Dette has continued as one of metal's busiest session 
 - Continued fill-in duties for Charlie Benante with Anthrax through 2018
 - Stepped in for Volbeat on short-notice touring dates in 2022 and 2025
 - Ludwig Classic Maple kit, his documented drum brand since 1996, remains his current setup
-
-> "I've never chased being the guy whose name is on the record. I just wanted to be the guy any of these bands could call and trust to show up ready." — *Rhythm Magazine Interview, 2022*
 
 ---
 

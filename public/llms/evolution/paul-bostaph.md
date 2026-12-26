@@ -37,8 +37,6 @@ Bostaph came up through the Bay Area thrash scene with Forbidden, recording the 
 - Recorded Divine Intervention (1994) and Undisputed Attitude (1996)
 - Adopted the newly released Tama Iron Cobra double pedal in 1994
 
-> "Coming into Slayer after Dave wasn't about replacing him — it was about proving the songs could still hit as hard with someone else behind the kit." — *RIP Magazine Interview, 1994*
-
 ---
 
 ## Diabolus in Musica to God Hates Us All Era (1998–2001)
@@ -60,8 +58,6 @@ Diabolus in Musica (1998) brought a full switch to DW and Zildjian for Slayer's 
 - Full switch to DW Collector's Series and Zildjian A Custom for Diabolus in Musica (1998)
 - Switched back to Tama Starclassic Maple and Paiste 2002/Signature for God Hates Us All (2001)
 - God Hates Us All released the morning of September 11, 2001, closing Bostaph's first Slayer tenure
-
-> "Diabolus was us pushing into territory people didn't expect from Slayer. The DW kit gave me a different low end to build that on." — *Drum! Magazine Interview, 1998*
 
 ---
 
@@ -86,8 +82,6 @@ With Dave Lombardo back in Slayer's chair, Bostaph spent the 2000s across the Ba
 - The Formation of Damnation won Metal Hammer's Golden Gods Best Album award (2008)
 - Recorded on a Pacific Drums LX Maple kit — a gear chapter distinct from any Slayer-era setup
 
-> "Chuck asked me to play the way I approached the Exodus record — restrained, in service of the songs, without overplaying." — *Blabbermouth Interview, 2008*
-
 ---
 
 ## Slayer Return, Repentless & Present (2013–Present)
@@ -110,8 +104,6 @@ Bostaph rejoined Slayer in 2013 after Dave Lombardo's second and final departure
 - Repentless (2015) debuted at #4 on the Billboard 200 — Slayer's highest US chart position ever
 - Played Slayer's final-ever show at the Forum, Los Angeles, on November 30, 2019
 - Current setup (since 2015) continues the Pearl Masters Maple Complete kit, Sabian AAX cymbals, and Vater Power 5B sticks from Repentless
-
-> "Playing that last show at the Forum, I understood what those songs had meant to three decades of people who'd never see them played live again." — *Rolling Stone Interview, 2019*
 
 ---
 

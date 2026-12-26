@@ -36,8 +36,6 @@ Yeung signed with Tama and Sabian in 2005, establishing the Starclassic Bubinga/
 - Recorded Divine Heresy's Bleed the Fifth (2007) and Bringer of Plagues (2009)
 - Established the Tama/Sabian gear template that remained essentially unchanged for two decades
 
-> "I never think about speed as the goal. If you're relaxed and the rebound is doing the work, the speed just happens." — *Modern Drummer Interview, 2009*
-
 ---
 
 ## Morbid Angel — Illud Divinum Insanus Era (2010–2015)
@@ -60,8 +58,6 @@ Yeung joined Morbid Angel, one of death metal's founding bands, for the divisive
 - Held the Morbid Angel drum chair from 2010–2015, recording Illud Divinum Insanus only
 - Carried the same Tama Starclassic Bubinga/Sabian rig established in 2005 into his Morbid Angel work
 
-> "Stepping into Morbid Angel meant stepping into death metal history. I wanted the gear to be as precise as the material demanded." — *Blabbermouth Interview, 2011*
-
 ---
 
 ## Present — Touring & Session Work (2015–Present)
@@ -82,8 +78,6 @@ Since his Morbid Angel tenure ended in 2015, Yeung has built a reputation as one
 - Built a reputation as one of extreme metal's most in-demand session and touring drummers after his Morbid Angel tenure
 - Refined his Sabian cymbal selection (AAX Stage hi-hats, AAX X-Plosion crashes, HHX Raw Bell Dry ride) while keeping the same Tama/Sabian foundation
 - Maintained the Tama Starclassic Bubinga/Sabian rig established in 2005 without a brand switch
-
-> "Every kit I've played has had to answer the same question: can it keep up at 280 BPM without losing definition? Tama has answered it since day one." — *Drumhead Magazine Interview, 2022*
 
 ---
 

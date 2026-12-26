@@ -22711,3 +22711,55 @@ Five slots left unused: the remaining leads need a source opened first.
 3. Read the Casagrande/*Kairos*, Hoglan/*Sound of Perseverance* and Erlandsson/*Stigmata* contexts.
 4. Alex Bent, then Rüdinger leads.
 5. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+
+---
+
+## 2026-12-26 ~13:xx UTC run (bank-capped — 3 proposals filed: #12133, #12134, #12135)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, six `ai-fix`, #12128 accepted and sequenced) → 29 after filing. Metrics fresh (13:02 UTC). Saturday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run: daily proposal limit reached. No guitar proposal filed.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 `<loc>`, 0 `/llms/`, 21 `/guitar` matches, 97 `/lists/`. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/drummer/daray`, `/drummer/nicko-mcbrain`, `/guitar/synyster-gates` all 200 and self-canonical; JSON-LD blocks 3/3/2; Quick Facts table on both drummer pages.
+- GSC 7d: 246 clicks / 18,947 impr / 1.30% / pos 8.8. GA4: 1,085 sessions, 390 organic; Singapore 481 sessions at 480 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table: same 12-17..23 window (profiles 58 vs 83 clicks, guitar 1 vs 2 on 387 impressions). Alert state unchanged. No new evidence, no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: do the four unsegmented modules credit a drummer with someone else's album?
+"Next run" item 2. Script keyed each line to its owner (`drummerSlug`, guide key, comparison `drummers`, top-10 ranking id via `api/drummers/index.js`) and compared with `bands.js` `discography[].drummer`. 130 raw hits, read by hand. The id lookup exposed a larger problem than the album credits.
+- **#12133 — top-10 lists, wrong roster id.** 41 ranking entries in 21 lists sit under another drummer's id, so the page and mirror print e.g. "3. Alex Bent" above Igor Cavalera's write-up. Same family as #5147, #5648, #10591, #10819; these are the remainder. Fix is key-only, plus a test. The detection rule (own name absent, another roster name present) cannot see entries that name nobody, so 41 is a floor.
+- **#12134 — three lists with non-roster drummers.** Funeral-doom, post-black and deathgrind (from #3104) rank 12 people who have no roster entry, under ids that belong to others; id 73 does not exist. Removal proposed (freeze rules out adding them). One entry is also wrong on its face: Aesop Dekker credited with two Agalloch albums whose Wikipedia personnel list Haughm and Chris Greene. The other eleven write-ups were not fact-checked. Lists drop to 6/5/7 entries; title wording and a possible sitemap drop left as a CEO call, with no per-URL numbers claimed.
+- **#12135 — ten album-credit lines.** Hoglan with *The Sound of Perseverance* in six list lines (Christy) and with Testament's *Practice What You Preach* on a `/vs/` page (Clemente); Lopez's Opeth era starting at *Morningrise* (Nordin); Talley's "Destroying the Opus" (no such album; *Destroy the Opposition*); Verbeuren's decade "capped by" *Dystopia* (Adler). Six Wikipedia personnel sections read in wikitext; replacements taken from `bands.js`. No liner notes seen.
+- Read and cleared: Hoglan article's two *Sound of Perseverance* mentions (both credit Christy); Erlandsson/*Stigmata* (Wikipedia credits him on "Beast of Man", so listing the album is defensible; the timeline line "Released Stigmata" is loose but not wrong).
+- Casagrande/*Kairos*: `albumArticles/eloy-casagrande.js` `gearTimeline` lists *Kairos* under 2011–2015 (Dolabella recorded it, per our own Sepultura page). I found no component or generator that reads an article's `gearTimeline`, and the mirror does not carry it, so it looks like unrendered data. Not filed; worth a one-line removal if someone confirms it is dead.
+- `soundLikeGuides.js` and `signatureGear.js`: no new album-credit errors beyond what #12123 covers.
+- Limits: the three issues all edit `top10Lists.js` and must run one at a time (order suggested in comments). List pages have no rows in this run's metrics, so no traffic claim is attached to any of them.
+
+### Leads, not filed (each needs its source opened first)
+- `public/llms/lists/*.md` look stale against the roster (rank 8 of the post-black mirror prints "Drummer #72 (Unknown)" though id 72 now exists). Check whether the list generators run in the build or only by hand.
+- Bostaph entries say he built his reputation "across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer". The order looks wrong for Testament and Exodus; not opened.
+- Koperweis "joining Animals as Leaders in 2009 for the Weightless touring cycle" — he may be on the album; not opened.
+- Hoglan article closes with an unattributed quote ("I always tried to serve the song."). Same class as #11173/#12116; not opened.
+- `fastest-metal-drummers` still calls Casagrande "Sepultura's powerhouse" and several early lists carry no names at all — wording, low priority.
+- CEO's leads after #12131 merges: McBrain `metaDescription` and the `gearPriceHistory.js` "Pearl DLX Powerslave" entry; Daray `bands.js` meta "is Vader's drummer".
+- Carried, untouched: Daray "2014 — Recorded Forces of the Northern Night"; Alex Bent tenure wording; Rüdinger (Trivium status, Light the Torch, 7 Horns 7 Eyes); Roddy "without punch-ins or editing"; Talley; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)".
+
+Five slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12133, #12134, #12135 — filed this run
+- #12128 — accepted, waiting behind #12126
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Find out how the list mirrors are generated and why they lag the roster.
+3. Open sources for the Bostaph chronology and Koperweis/*Weightless* lines.
+4. After #12131 merges: McBrain `metaDescription` and price-history residue.
+5. Alex Bent, then Rüdinger leads.
+6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.

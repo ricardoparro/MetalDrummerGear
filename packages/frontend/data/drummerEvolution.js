@@ -6538,7 +6538,7 @@ export const DRUMMER_EVOLUTION = {
         startYear: 2002,
         endYear: 2008,
         description: 'Derek Roddy\'s highest-profile period. Playing with Hate Eternal (Erik Rutan\'s band after Morbid Angel) placed him at the centre of extreme metal drumming. This era opened with his 2000–2001 switch to Tama — Speed Cobra double pedals and a Starclassic Bubinga kit — alongside a new Vater stick endorsement, all landing just before Hate Eternal\'s highest-profile records. His Meinl cymbal endorsement, running continuously since 1994, carried through unchanged.',
-        albums: ['Hate Eternal: I, Monarch (2005)', 'Hate Eternal: Fury & Flames (2008)'],
+        albums: ['Hate Eternal: King of All Kings (2002)', 'Hate Eternal: I, Monarch (2005)'],
         tours: ['Hate Eternal World Tour', 'Summer Slaughter 2006', 'Various extreme metal festival dates'],
         image: null,
 

@@ -42,13 +42,13 @@ Derek Roddy built his reputation in Florida's death metal underground through th
 
 ## Hate Eternal / Nile Era (2002–2008)
 
-**Albums:** Hate Eternal: I, Monarch (2005), Hate Eternal: Fury & Flames (2008), Nile: Annihilation of the Wicked (2005)
+**Albums:** Hate Eternal: King of All Kings (2002), Hate Eternal: I, Monarch (2005)
 **Tours:** Hate Eternal World Tour, Summer Slaughter 2006, Various extreme metal festival dates
 
 **Q: What is the history of Derek Roddy's drum setup?**
 A: Roddy's setup history is particularly well-documented because of his educational work — he has published detailed accounts of his gear reasoning in instructional content and interviews. His Pearl Masters foundation gave way to the Pearl Reference (maple/birch hybrid) during the Hate Eternal era, when his profile demanded professional-grade equipment. His cymbal transition from Sabian to Zildjian K Custom marked a significant tonal shift toward a darker, drier sound suited to death metal's extreme low-end palette. The Pearl Demon Drive direct-drive double pedal was also adopted during this period for more precise extreme-tempo control.
 
-Playing with Hate Eternal under Erik Rutan's direction on I, Monarch (2005) placed Roddy at the center of death metal's technical elite. His work on the Nile recording during this era further established his range.
+Playing with Hate Eternal under Erik Rutan's direction on I, Monarch (2005) placed Roddy at the center of death metal's technical elite.
 
 - **Drums:** Pearl Reference Series — maple/birch hybrid shells: 22" kick, 10"/12"/14"/16" toms *(upgrade — more resonant maple/birch tone for nuanced I, Monarch arrangements)*
 - **Snare:** Pearl Free-Floating Steel 14"×6.5" *(upgrade — deeper shell for more crack and projection through Hate Eternal's dense guitar wall)*
@@ -157,7 +157,7 @@ A: Roddy plays Meinl Byzance and Mb20 Heavy Series cymbals, currently using Byza
 A: Roddy currently plays the Tama Speed Cobra 910 double pedal — adopted when he switched to Tama drums. Before the Tama era, he played the Pearl Demon Drive (direct-drive; used through the Hate Eternal years for extreme-tempo precision) and before that the Pearl Eliminator (used in his formative Florida career).
 
 **Q: What bands has Derek Roddy played with?**
-A: Derek Roddy has been active with Hate Eternal (Erik Rutan's band), Nile, and Council of the Fallen, among various other death metal projects. His most publicly documented work includes Hate Eternal's I, Monarch (2005) and Fury & Flames (2008). He has also contributed to Nile recordings and multiple session projects across a 30-year career.
+A: Derek Roddy has been active with Hate Eternal (Erik Rutan's band), Nile, and Council of the Fallen, among various other death metal projects. His most publicly documented work includes Hate Eternal's King of All Kings (2002) and I, Monarch (2005). He was also the session drummer on Nile's Black Seeds of Vengeance (2000) and multiple session projects across a 30-year career.
 
 **Q: What instructional content has Derek Roddy produced?**
 A: Derek Roddy is one of extreme metal's most prolific educators. His "The Progression of Rhythm" DVD instructional series is widely considered a foundational resource for advanced extreme metal drumming, covering his technical approach to blast beat precision, practice methodology, and musical application. He has also produced online lesson content and conducts drum clinics worldwide.

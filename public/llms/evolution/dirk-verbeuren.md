@@ -60,8 +60,6 @@ Megadeth recruited Verbeuren in 2016 to handle touring duties for "Dystopia" —
 - Switched to Tama Starclassic Maple and Tama S.L.P. Dynamic Bronze snare
 - The Chris Adler-recorded title track "Dystopia" won Megadeth the Grammy for Best Metal Performance in 2017 — Verbeuren did not play on it
 
-> "Though I didn't record Dystopia, every night on that tour was an audition. I had to prove I could carry that record and the entire catalog live." — *Modern Drummer, 2018*
-
 ---
 
 ## Full Megadeth Integration (2020–Present)
@@ -84,8 +82,6 @@ Verbeuren's first studio album as a full member, "The Sick, the Dying... and the
 - Complete integration into Megadeth's sound — technical precision plus classic thrash power
 - Settled Tama Starclassic Maple / S.L.P. Dynamic Bronze / Speed Cobra 910 platform
 - Twelve years with Soilwork plus the Megadeth chapter — a journeyman's rise to thrash metal's top tier
-
-> "The Sick, the Dying and the Dead was the record where I stopped feeling like the new guy. This is my band now too, and the drumming reflects that." — *Metal Hammer, 2022*
 
 ---
 

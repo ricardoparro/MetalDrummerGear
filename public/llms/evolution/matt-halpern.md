@@ -37,8 +37,6 @@ Matt Halpern joined Periphery in 2009, replacing Travis Orbin behind the kit, as
 - Periphery self-titled (2010) introduced the band to a global audience
 - Developed signature polyrhythmic approach within the djent framework
 
-> "In the early days we were just kids making music we loved. The gear was whatever we could afford — the ideas were what mattered." — *Modern Drummer Interview, 2011*
-
 ---
 
 ## Periphery II / Djent Breakthrough Era (2012–2014)

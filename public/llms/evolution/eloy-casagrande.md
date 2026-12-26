@@ -37,8 +37,6 @@ Eloy Casagrande joined Sepultura in 2011 at just 20 years old — one of the mos
 - Already a Paiste artist since 2005, six years before joining Sepultura
 - The Mediator Between Head and Hands (2013) announces his arrival as a world-class metal drummer
 
-> "Being in Sepultura at 20 was a dream. I had to grow up fast — the music and the touring demanded everything from me immediately." — *Modern Drummer, 2014*
-
 ---
 
 ## Machine Messiah / Quadra Era (2017–2022)
@@ -63,8 +61,6 @@ The era where Eloy Casagrande fully came into his own as a defining drummer of t
 - Evans kick heads introduced for more focused low-end punch
 - Roland SPD-SX integrated for live electronics during Quadra touring
 - Quadra (2020) widely recognised as the defining achievement of his Sepultura career
-
-> "Quadra gave me the chance to show every side of what I can do. Aggressive, melodic, dynamic — I had to be all of it." — *Revolver Magazine, 2020*
 
 ---
 
@@ -91,8 +87,6 @@ The most dramatic transition in recent metal drumming history. In 2024, Eloy Cas
 - Expanded Paiste cymbal configuration for Slipknot's catalog breadth
 - Roland TD module + SPD-SX for Slipknot's full hybrid production requirements
 - Stadium-scale debut at Knotfest events worldwide
-
-> "Slipknot is something else entirely. The stage, the production, the catalog — I had to absorb everything and make it my own from day one." — *Metal Hammer Interview, 2024*
 
 ---
 

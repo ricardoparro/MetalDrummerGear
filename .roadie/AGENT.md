@@ -14,6 +14,7 @@ Keep other eras and canonical URLs intact. Avoid generic FAQs or synthetic
 quotes. Check the rendered answer and source link. Regenerate
 affected reader and machine-readable references using the existing generators
 when required and verify their freshness. Never add Markdown to the sitemap.
+A `quote` in any data module needs an attribution a reader can open — publication, date and article or URL. No source, no quote.
 
 ## Approved [Drum review/…] content issues
 

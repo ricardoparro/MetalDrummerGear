@@ -60,8 +60,6 @@ The reinvention. *Cowboys from Hell* (1990) discarded everything from Pantera's 
 - Dual 24" kick drums become Vinnie's visual and sonic signature
 - *Cowboys from Hell* (1990) — groove metal's founding document, released on Atco/EastWest Records
 
-> "We knew Cowboys from Hell was going to change everything. We threw out everything from before and started fresh. The drums had to sound like a machine — but with feel." — *Guitar World Feature, 2005*
-
 ---
 
 ## Vulgar Display / Far Beyond Driven Era (1992–1995)
@@ -111,8 +109,6 @@ The final chapters. Vinnie moved from Tama to Pearl drums starting with *The Gre
 - Dimebag Darrell murdered on stage, December 8, 2004 — Vinnie witnessed it; Pantera effectively ended
 - Hellyeah formed 2006 — Vinnie returns to performing after unimaginable loss
 - Vinnie Paul passes away June 22, 2018, aged 54 — reunited with Dimebag and their mother in Arlington, Texas
-
-> "Every night I play, I play for Dime. That's never going to change. The music goes on because that's what he would have wanted." — *Hellyeah Interview, Metal Hammer, 2008*
 
 ---
 

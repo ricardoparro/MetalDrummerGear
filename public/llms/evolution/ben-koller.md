@@ -37,8 +37,6 @@ Ben Koller co-founded Converge in Salem, Massachusetts in 1990 as a high-school 
 - Petitioning the Empty Sky (1996) and When Forever Comes Crashing (1998) establish Converge in the underground
 - Raw, urgency-driven playing style developed under real-world constraint
 
-> "We were always just trying to get louder and faster. Whatever kit I could get my hands on, that was the kit." — *Revolver Magazine Interview, 2012*
-
 ---
 
 ## Jane Doe Breakthrough Era (2001–2008)
@@ -62,8 +60,6 @@ Jane Doe (2001, Hydra Head Records) was the record that redefined what hardcore 
 - Tama Iron Cobra Power Glide double pedal for improved extreme-tempo control
 - Zildjian A Series replaces budget brass
 - You Fail Me (2004) and No Heroes (2006) — stripped, direct production reflects deliberate restraint
-
-> "Jane Doe was us figuring out how to be as extreme as possible while still making it music. The drumming had to hold that chaos together." — *Decibel Magazine, 2011*
 
 ---
 
@@ -89,8 +85,6 @@ Axe to Fall (2009, Epitaph) marked Converge's most ambitious production to date 
 - Axe to Fall (2009) — Converge's most ambitious record; Epitaph debut
 - All We Love We Leave Behind (2012) and The Dusk in Us (2017) cement Koller's status as modern hardcore's definitive drummer
 - Bloodmoon: I (2021) — collaborative project with Chelsea Wolfe
-
-> "Every album we make, I try to bring something new to the drums. Not just faster or harder — smarter. Axe to Fall taught me that complexity and rawness can coexist." — *Modern Drummer, 2013*
 
 ---
 

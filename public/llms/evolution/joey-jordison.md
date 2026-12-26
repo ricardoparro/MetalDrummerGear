@@ -37,8 +37,6 @@ Slipknot had nothing in the beginning. Joey made a Pearl Export sound profession
 - Speed and aggression prioritized over gear quality
 - Paiste relationship begins with the 2002 series
 
-> "We had nothing. The gear was beat up, falling apart. But it didn't matter — we were hungry." — *Metal Hammer Interview, 2000*
-
 ---
 
 ## Iowa Era (2001–2004)
@@ -61,8 +59,6 @@ The Iowa album pushed Joey to the absolute limits of human endurance. He secured
 - Pearl endorsement secured (2001)
 - ddrum kick and snare triggers added for live sound consistency
 - Iowa (2001) recorded — widely regarded as one of the heaviest albums ever made
-
-> "Iowa was the most physically demanding thing I've ever done. I needed gear that could survive." — *Disasterpieces DVD, 2002*
 
 ---
 
@@ -89,8 +85,6 @@ Vol. 3 marked Slipknot's sonic expansion — melody alongside brutality. Joey's 
 - Rotating drum riser becomes a full production centerpiece
 - More dynamic and melodic playing on Vol. 3 showcases range beyond pure aggression
 
-> "Having my own signature kit was surreal. Every piece was designed for how I play." — *Pearl Drums Interview, 2005*
-
 ---
 
 ## Post-Slipknot Era (2013–2021)
@@ -114,8 +108,6 @@ Joey departed Slipknot in 2013. He continued playing his Pearl Reference Series 
 - Adapted playing style and hardware setup to manage transverse myelitis
 - Continued recording and live performance until 2021
 - Passed away July 26, 2021
-
-> "I'll never stop playing. Drums are my life, no matter what challenges come." — *Metal Injection Interview, 2016*
 
 ---
 

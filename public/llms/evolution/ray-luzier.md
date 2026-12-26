@@ -38,8 +38,6 @@ Ray Luzier joined KoRn as a touring replacement in 2007 after founding drummer D
 - Officially announced as full KoRn member (2009)
 - Paiste 2002 and DW 9002 pedal already established as career-long gear choices
 
-> "They asked me to learn five songs. I learned thirty. I wanted them to know I was serious about this — this wasn't just a gig to me." — *Rhythm Magazine Interview, 2009*
-
 ---
 
 ## Korn III: Remember Who You Are Era (2010)
@@ -63,8 +61,6 @@ A: Korn III: Remember Who You Are (2010), produced by Ross Robinson — the same
 - DW Collector's Series debut — maple/mahogany hybrid shells
 - Produced by Ross Robinson, who also produced KoRn's 1994 debut
 - "Oildale (Leave Me Alone)" and "Move On" showcase the new aluminum snare sound
-
-> "Ross wanted us to strip everything back to what made Korn dangerous in the first place. The Collector's kit gave me the low end to do that without losing definition." — *Modern Drummer Interview, 2010*
 
 ---
 
@@ -90,8 +86,6 @@ A: The Path of Totality (2011) — a dubstep-fusion experiment — continued Luz
 - Transitioned to a Pearl Reference Maple kit and Sabian AAX cymbals by The Paradigm Shift, retaining his DW double pedal
 - Beginning of the Pearl/Sabian/DW-pedal rig that has defined Luzier's sound since 2013
 
-> "Path of Totality asked the kit to sit inside all this electronic production without disappearing. Paradigm Shift asked for something different — that's when the Pearl kit and the Sabians came in." — *Rhythm Magazine Interview, 2013*
-
 ---
 
 ## The Serenity of Suffering / The Nothing Era (2016–2019)
@@ -116,8 +110,6 @@ A: By The Serenity of Suffering (2016), Luzier's rig had settled into the Pearl 
 - The Nothing (2019) — written during Jonathan Davis's grief following his wife's death
 - Expanded Sabian AAX crash coverage for arena-scale touring
 
-> "The Nothing was the heaviest record emotionally I've ever been part of. I wanted the drums to breathe with Jonathan — not just hit hard, but feel everything he was going through." — *Modern Drummer Interview, 2019*
-
 ---
 
 ## Requiem / Current Era (2022–Present)
@@ -141,8 +133,6 @@ A: Requiem (2022) — KoRn's 14th studio album — arrived as a tighter, more di
 - Pearl Reference Maple / Sabian AAX foundation unchanged since 2013; DW pedal unchanged since 2010
 - Now the longest-serving KoRn drummer after founding member David Silveria
 - Continued KXM supergroup work alongside KoRn touring commitments
-
-> "Fifteen years in, the gear doesn't need to change every album. What changes is how I use it — how much restraint, how much power, where I put the accents." — *DRUM! Magazine Interview, 2022*
 
 ---
 

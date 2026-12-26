@@ -37,8 +37,6 @@ Lars began with whatever he could afford. The Camco kit was famously unreliable 
 - Playing speed increased dramatically during this period
 - Single bass pedal — double bass came later
 
-> "I wasn't the best drummer, but I had the most passion. The gear didn't matter — the energy did." — *Modern Drummer Interview, 1985*
-
 ---
 
 ## Master of Puppets Era (1985–1988)
@@ -61,8 +59,6 @@ Lars secured his first Tama endorsement in 1985. The Tama Artstar II birch shell
 - Upgraded to professional-grade hardware for touring
 - Double bass pedal becomes a standard part of the rig
 - Larger tom sizes for a bigger, more arena-ready sound
-
-> "The Tama kit finally gave me the sound I heard in my head. It was like going from a bicycle to a Ferrari." — *Tama Drums Interview, 1987*
 
 ---
 
@@ -110,8 +106,6 @@ The most controversial era of Lars's career. The St. Anger snare — a borrowed 
 - Death Magnetic (2008) returns to the classic aggressive drum sound
 - Continued Iron Cobra loyalty throughout both albums
 
-> "People either love or hate the St. Anger snare. I don't care — it was the sound we wanted at that moment." — *Rolling Stone Interview, 2003*
-
 ---
 
 ## Modern Era (2016–Present)
@@ -135,8 +129,6 @@ After more than four decades behind the kit, Lars's current setup is the most re
 - Roland SPD-SX added for consistent live performance
 - Setup optimized for global stadium tours
 - Most sonically refined configuration of his entire career
-
-> "After 40 years, I finally have the exact setup I want. It took a long time, but every piece is exactly right." — *Modern Drummer Interview, 2023*
 
 ---
 

@@ -36,8 +36,6 @@ Before joining Nile, George Kollias honed his extreme technique in the Athens me
 - Tama Iron Cobra established as foundational pedal for extreme speed work
 - Built reputation across Athens metal scene with Sickening Horror and Nightfall
 
-> "I was playing in rehearsal rooms in Athens, obsessing over technique. The gear was secondary — the precision was everything." — *Modern Drummer Interview, 2009*
-
 ---
 
 ## Annihilation of the Wicked Era (2005–2008)
@@ -59,8 +57,6 @@ George Kollias joined Nile in 2004 and immediately delivered one of the most tec
 - Joined Nile (2004) — debut performance sets new technical benchmark for death metal
 - Pearl Reference endorsement begins — first major professional drum brand partnership
 - Ithyphallic (2007) further demonstrates his range across Nile's Egyptian-themed arrangements
-
-> "When I joined Nile, I had to be better than I'd ever been. The music demanded everything. Pearl gave me a kit that could survive it." — *Drumhead Magazine Interview, 2006*
 
 ---
 
@@ -86,8 +82,6 @@ George Kollias's technical and artistic peak. Those Whom the Gods Detest and At 
 - Solo album Invictus (2009) — demonstrates compositional range beyond pure speed
 - ddrum kick triggers integrated for live consistency across demanding international touring
 
-> "Speed is nothing without precision. I can play blast beats at any tempo — but the note placement has to be perfect every time." — *Modern Drummer, 2010*
-
 ---
 
 ## Vile Nilotic Rites Era (2015–Present)
@@ -111,8 +105,6 @@ In the modern era, Kollias has refined his setup to an elite standard that refle
 - Labyrinth of Chaos (2018) solo album expands compositional and technical range
 - Worldwide drum clinics establish Kollias as premier educator in extreme metal technique
 - Two decades of setup refinement converge in the most precise death metal rig ever assembled
-
-> "After all these years with Nile, I still treat every song like my first time playing it. The technique must be perfect. There is no room for error in this music." — *Drumhead Magazine, 2019*
 
 ---
 

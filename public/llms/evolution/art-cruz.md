@@ -37,8 +37,6 @@ Before Lamb of God, Art Cruz spent a decade in the deathcore and industrial-meta
 - Parallel run in Tommy Victor's Prong (2012–2018) — Songs from the Black Hole, X – No Absolutes, Zero Days
 - No fixed gear endorsements yet — developing preferences across both bands
 
-> "Winds of Plague and Prong taught me how to survive a tour bus and a stage every single night. That stamina is the foundation everything else got built on." — *Drum! Magazine, 2021*
-
 ---
 
 ## Lamb of God Fill-In Era (2018–2019)
@@ -62,8 +60,6 @@ When Chris Adler stepped back from touring in 2018, Lamb of God needed a drummer
 - Fill-in role became a permanent position in 2019
 - Zildjian cymbal and Trick pedal endorsements established during this transition
 
-> "I didn't want to be Chris Adler 2.0. I wanted to learn his parts with respect but bring my own energy to them." — *Modern Drummer, 2020*
-
 ---
 
 ## Lamb of God Era (2019–Present)
@@ -86,8 +82,6 @@ As Lamb of God's full-time drummer, Cruz anchored the band's 2020 self-titled al
 - Lamb of God (2020) — first studio album as a full member
 - Omens (2022) — proved full integration into the band's sound and identity
 - Settled on a Ludwig kit anchored by the Black Beauty snare, Zildjian A Custom, and Trick Pro 1-V Bigfoot as his signature rig
-
-> "When you join a band like Lamb of God, you're not just filling a drum seat — you're becoming part of a legacy." — *Metal Hammer, 2022*
 
 ---
 

@@ -37,8 +37,6 @@ Portnoy built Dream Theater's early reputation on a Tama Artstar II — the same
 - Large multi-tom Neil Peart-inspired configuration from day one
 - Single bass pedal era — double kick added later
 
-> "Neil Peart was my god. I wanted a kit that looked and felt like his. Tama was the obvious choice." — *Modern Drummer Interview, 1993*
-
 ---
 
 ## Awake Era (1994–1996)
@@ -60,8 +58,6 @@ Awake was Dream Theater's heaviest, darkest album. Portnoy expanded to a true do
 - Full double-kick configuration established
 - Pro-Mark signature drumstick launch
 - Bell Brass snare switches for more projection
-
-> "Awake was heavy, dark. The kit had to expand with it. More toms, two kicks — everything got bigger." — *Drum! Magazine, 1995*
 
 ---
 
@@ -107,8 +103,6 @@ Portnoy upgraded within Tama to the Starclassic Maple — and assembled the most
 - Roland Octapad debuts for live sample triggering
 - Metropolis 2000 tour featured elaborate drum riser
 
-> "Scenes from a Memory was a 77-minute opera. The kit had to be able to cover everything — from delicate passages to all-out assault." — *Modern Drummer, 2000*
-
 ---
 
 ## Train of Thought / Octavarium Era (2002–2006)
@@ -140,8 +134,6 @@ Dream Theater's heaviest period. Portnoy launched his Tama signature snare and S
 | Cymbals | Sabian MP Signature | First signature |
 | Heads | Evans G2 / EMAD | Brand switch |
 
-> "Train of Thought was us going full Pantera/Metallica. The kit had to match that aggression — it was the biggest setup I'd ever played." — *Drum! Magazine, 2003*
-
 ---
 
 ## Systematic Chaos Era (2007–2010)
@@ -164,8 +156,6 @@ Portnoy's final era with Dream Theater. The Chaos in Motion drum cam footage bec
 - Peak Dream Theater-era kit configuration
 - Full hybrid acoustic/electronic rig
 - Portnoy departed Dream Theater September 2010
-
-> "That kit was the culmination of 25 years of collecting and refining. Every piece was exactly where I wanted it." — *Modern Drummer, 2008*
 
 ---
 

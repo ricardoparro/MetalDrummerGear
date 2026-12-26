@@ -37,8 +37,6 @@ John Otto co-founded Limp Bizkit in Jacksonville, Florida in 1994 alongside Fred
 - Recommended to the band by bassist Sam Rivers
 - Established early Pearl and Zildjian gear relationships
 
-> "Three Dollar Bill was us figuring out how to make rap and metal actually sound like one thing instead of two things stitched together." — *Modern Drummer Magazine, 2004*
-
 ---
 
 ## Significant Other / Chocolate Starfish Era (1999–2001)
@@ -61,8 +59,6 @@ Limp Bizkit's commercial peak. "Significant Other" (1999) sold over 7 million co
 - Performed at Woodstock '99 — controversial but career-defining
 - "Chocolate Starfish and the Hot Dog Flavored Water" (2000) debuted at #1 on the Billboard 200
 - Began transition from Pearl to custom Orange County Drum and Percussion (OCDP) drums
-
-> "Modern Drummer called my playing 'the grease that makes the Bizkit cook.' That's exactly what I was going for — groove first, always." — *Modern Drummer Magazine, 2004*
 
 ---
 
@@ -87,8 +83,6 @@ Limp Bizkit weathered lineup changes — including Wes Borland's departure and r
 - OCDP custom kit and snare fully established as signature gear
 - Otto remained the band's one constant through every lineup shift
 
-> "Bands change, lineups change. I'm the guy who's been here since Jacksonville, and the drums are how I keep that thread going." — *Rhythm Magazine, 2011*
-
 ---
 
 ## Still Sucks / Revival Era (2021–Present)
@@ -111,8 +105,6 @@ Limp Bizkit weathered lineup changes — including Wes Borland's departure and r
 - 2024 touring cycle confirmed Limp Bizkit's nu-metal revival
 - OCDP / Zildjian / Gibraltar platform settled as his confirmed current rig
 - Over thirty years as Limp Bizkit's drummer — the band's one constant
-
-> "I never thought we'd be playing to bigger crowds in our fifties than we did in our twenties, but here we are. The groove never changed — the audience just caught back up to it." — *Drum! Magazine, 2022*
 
 ---
 

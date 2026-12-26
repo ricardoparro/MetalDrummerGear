@@ -36,8 +36,6 @@ Chris entered the national scene with a Mapex Pro M — a midrange workhorse map
 - Mapex Pro M maple shells delivered punchy, defined tone
 - Lamb of God debut on national tours (Ozzfest 2003)
 
-> "We weren't trying to reinvent the wheel — we just wanted to play as heavy and as tight as possible." — *Modern Drummer Interview, 2003*
-
 ---
 
 ## Ashes of the Wake Era (2004–2005)
@@ -59,8 +57,6 @@ Lamb of God's major-label breakthrough put Chris in front of far larger audience
 - Mapex Pro M kit carried the band through its major-label breakthrough
 - Ashes of the Wake (2004) — first major-label release, chart breakthrough
 - Lamb of God establish themselves as NWOAHM leaders
-
-> "Ashes of the Wake was where everything clicked. The band, the gear, the audience — it all came together." — *Drum Magazine, 2004*
 
 ---
 
@@ -85,8 +81,6 @@ Chris upgraded to the Mapex Saturn for Sacrament — one of 2006's most critical
 - Sacrament (2006) — Grammy nomination, highest-charting LoG album to that point
 - DW 9000 double pedal for improved precision at speed
 
-> "The Saturn gave me a kit I could really dig into. Every drum responded exactly how I wanted." — *Vic Firth Artist Interview, 2006*
-
 ---
 
 ## Wrath Era (2009–2011)
@@ -108,8 +102,6 @@ For Wrath — Lamb of God's heaviest album to that point — Chris continued wit
 - Mapex Saturn's all-maple shells carried into Lamb of God's heaviest album to that point
 - Wrath (2009) — Lamb of God's debut at #2 on Billboard 200
 - All-maple shell construction for maximum low-end resonance
-
-> "The Saturn has this incredible resonance. You hit it once and it just opens up. Perfect for what we do." — *Mapex Drums Artist Interview, 2009*
 
 ---
 
@@ -133,8 +125,6 @@ The Mapex partnership reaches signature level, and eventual retirement. Chris mo
 - Resolution (2012) — first #1 Billboard 200 debut for Lamb of God
 - VII: Sturm und Drang (2015) continued commercial success
 - Arm injury (2016) begins chain of health issues leading to 2019 retirement
-
-> "The Satin Black Maple Burl has a darkness to it that fits perfectly where we are as a band. It's warm, complex, and heavy." — *Mapex Drums Feature, 2012*
 
 ---
 

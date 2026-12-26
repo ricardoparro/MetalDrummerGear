@@ -37,8 +37,6 @@ Before Slipknot, Jay Weinberg built his chops on the hardcore and punk touring c
 - No fixed drum or cymbal endorsement — road gear only
 - Auditioned for Slipknot in 2013 after Joey Jordison's departure
 
-> "My dad taught me that showing up prepared, every single night, is the job. Hardcore touring taught me how to survive the nights when nothing goes right." — *Rhythm Magazine Interview, 2015*
-
 ---
 
 ## .5: The Gray Chapter Era (2013–2017)
@@ -63,8 +61,6 @@ A: Weinberg's identity as Slipknot's new drummer was kept secret for months whil
 - Debut kit: Pearl Reference Pure, a departure from earlier Slipknot drummers' heavily customized kits
 - First Vic Firth Jay Weinberg signature stick released
 
-> "I had to learn twenty years of somebody else's parts and make them feel like they belonged to the band, not just to me trying to prove something." — *Modern Drummer Interview, 2015*
-
 ---
 
 ## We Are Not Your Kind Era (2018–2020)
@@ -88,8 +84,6 @@ A: By We Are Not Your Kind (2019) — Slipknot's critically acclaimed, chart-top
 - We Are Not Your Kind (2019) debuted #1 in multiple countries, his most acclaimed Slipknot album
 - Cymbal shift from bright Zildjian A series to darker K Custom series
 - Moved from Vic Firth to Vater sticks; new Tama SLP snare
-
-> "The K Customs gave me a darker palette to work with — the record needed weight, not just brightness." — *DRUM! Magazine Interview, 2019*
 
 ---
 
@@ -140,8 +134,6 @@ A: Weinberg landed on his feet almost immediately, joining crossover thrash pion
 - Toured stadiums as support on Metallica's M72 World Stadium Tour
 - Debuted his first full signature snare, the SJC "The Crucible"
 - First Vater signature stick model, the Jay Weinberg 908
-
-> "Suicidal gave me a clean slate — no mask, no legacy to fill, just the chance to play hard and fast and be myself behind the kit." — *Interview, 2024*
 
 ---
 

@@ -36,8 +36,6 @@ Benante joined Anthrax in 1983 as a young drummer building the technical vocabul
 - Adopted the Tama HP35 Camco double pedal — first full album use on Spreading the Disease (1985)
 - Early Paiste 2002 endorsement drives the cymbal sound from day one
 
-> "I was just a kid trying to keep up with the riffs. The double bass stuff came out of necessity, not planning." — *Rhythm Magazine Interview, 1998*
-
 ---
 
 ## Among the Living to Persistence of Time Era (1987–1990)
@@ -60,8 +58,6 @@ Anthrax's commercial breakthrough. Among the Living (1987) placed Benante among 
 - Upgraded through Tama's Artstar II, Granstar, and Artstar Custom shell packs
 - Stayed on Paiste 2002 cymbals throughout, an endorsement running continuously since the 1980s
 - Persistence of Time (1990) closes out the Joey Belladonna era and goes Platinum in the US
-
-> "Among the Living was the record where everything clicked — the songs, the band, and finally the gear that could keep up with us." — *Modern Drummer Interview, 1989*
 
 ---
 
@@ -130,8 +126,6 @@ Worship Music (2011) reunited Anthrax's classic lineup with Joey Belladonna, fol
 - First signature gear: Tama Charlie Benante snare and Vic Firth signature sticks
 - Joined the reunited Pantera as touring drummer in 2022, honoring Vinnie Paul
 - Released solo album Silver Linings (2021) during the pandemic
-
-> "Stepping in for Pantera was never about replacing Vinnie — nobody could. It's about honoring my friend and playing those songs right." — *Rolling Stone Interview, 2022*
 
 ---
 

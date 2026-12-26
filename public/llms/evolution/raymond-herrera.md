@@ -37,8 +37,6 @@ Before co-founding Fear Factory, Raymond Herrera built his foundation in the Los
 - Single-kick, all-acoustic setup — no triggering yet
 - Co-founded Fear Factory in Los Angeles (1990)
 
-> "Before Fear Factory, it was all hardcore and thrash. That relentless, no-let-up energy — that's what I brought into the industrial sound later." — *Modern Drummer Interview, 1997*
-
 ---
 
 ## Soul of a New Machine Era (1990–1994)
@@ -61,8 +59,6 @@ Fear Factory's 1992 debut Soul of a New Machine introduced Herrera's emerging in
 - Soul of a New Machine (1992) — genre-defining debut
 - Upgraded to Pearl Export Series and added double bass pedal
 - Early industrial-metal hybrid drumming concept begins forming
-
-> "We knew we wanted something mechanical, something that didn't sound human. Soul of a New Machine was the first step toward figuring out how to actually do that live." — *Metal Maniacs Interview, 1993*
 
 ---
 
@@ -90,8 +86,6 @@ Demanufacture (1995) and Obsolete (1998) are the records that defined industrial
 - Switched to Zildjian Z Custom for durability and cutting power on extensive touring
 - Ozzfest appearances (1997, 1999, 2001) — major festival exposure
 
-> "Every drum was triggered — kick, snare, toms. That was the only way to get that consistent, mechanical sound night after night. It wasn't about replacing the playing, it was about making the playing sound exactly the same every single time." — *Rhythm Magazine Interview, 1999*
-
 ---
 
 ## Archetype / Transgression / Departure Era (2002–2006)
@@ -116,8 +110,6 @@ After Fear Factory's 2002 split and 2003 reunion, Herrera continued refining the
 - Transgression (2005) — final studio album of this era
 - Departed Fear Factory officially in 2006, closing out his founding-member tenure
 - Co-founded Arkaea with Christian Olde Wolbers (2008) after leaving Fear Factory
-
-> "I gave that band almost twenty years. Every record, we tried to push the machine sound further without losing what made it human in the first place." — *Blabbermouth Interview, 2009*
 
 ---
 

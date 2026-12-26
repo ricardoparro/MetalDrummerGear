@@ -37,8 +37,6 @@ Gene Hoglan joined Dark Angel at 16 with mid-range gear and developed the founda
 - Double bass technique matures steadily across the era
 - Playing speed and precision develop to match the title "Atomic Clock"
 
-> "I didn't have great gear but I had insane drive. I practiced until my hands bled every night." — *Modern Drummer Interview, 1989*
-
 ---
 
 ## Death & SYL Founding Era (1993–1999)
@@ -62,8 +60,6 @@ After Dark Angel's dissolution, Gene joined Death for two of the band's most acc
 - Co-founded Strapping Young Lad with Devin Townsend
 - Double bass now fully integrated as standard configuration
 - Sabian endorsement formalised
-
-> "Playing with Chuck Schuldiner raised my game enormously. He demanded perfection and I had to deliver every single night." — *Drummer World Interview, 1996*
 
 ---
 
@@ -89,8 +85,6 @@ Strapping Young Lad's most intense period produced Gene's most massive kit confi
 - Evans heads partnership begins
 - Sabian HHX series adopted for brighter, cutting projection
 
-> "SYL was the most intense band I ever played in. Devin pushed me beyond what I thought I was capable of doing." — *Terrorizer Magazine Interview, 2006*
-
 ---
 
 ## Testament & Multi-Band Era (2008–Present)
@@ -114,8 +108,6 @@ After SYL's dissolution, Gene entered the most prolific multi-band phase of his 
 - Pearl Reference Pure endorsement — career pinnacle gear
 - Sabian AAX series adopted for multi-genre versatility
 - Los Cabos signature sticks refined through multiple iterations
-
-> "Playing with Testament felt like coming home to thrash. Pearl Reference Pure is the best drum kit I've ever played." — *Rhythm Magazine Interview, 2012*
 
 ---
 

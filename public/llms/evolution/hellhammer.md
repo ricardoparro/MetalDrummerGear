@@ -37,8 +37,6 @@ Hellhammer joined Mayhem in 1988, replacing founding drummer Manheim and steppin
 - "De Mysteriis Dom Sathanas" (1994) — the benchmark black metal album and drum performance
 - Recorded at Grieghallen Studio, Bergen, with producer Pytten
 
-> "I play barefoot because I need to feel the pedal. At the tempos I play, you can't afford any distance between your foot and the feedback." — *Modern Drummer, 2007*
-
 ---
 
 ## Dimmu Borgir / Mayhem Dual Era (2005–2007)
@@ -62,8 +60,6 @@ Between 2005 and 2007, while remaining Mayhem's drummer, Hellhammer worked with 
 - Full Paiste RUDE Series cymbal setup established
 - "Ordo Ad Chao" (2007) — recorded without a bassist, among his most demanding performances
 
-> "Dimmu Borgir and Mayhem ask completely different things of you. You can't bring one band's mentality into the other — but the gear stays the same, because the precision has to be there either way." — *Metal Hammer, 2008*
-
 ---
 
 ## Modern Era (2014–Present)
@@ -86,8 +82,6 @@ Hellhammer's modern era refines rather than reinvents his platform — Sonor SQ2
 - Sonor SQ2 Heavy Beech and Axis Double Pedal confirmed as current setup
 - Full Paiste RUDE Series configuration maintained for darker, cutting tonal character
 - 35+ years as Mayhem's drummer — the longest tenure in the band's history
-
-> "Esoteric Warfare and Daemon let us show more range without losing what makes Mayhem dangerous. The blast beats are still there when the song needs them." — *Decibel Magazine, 2019*
 
 ---
 

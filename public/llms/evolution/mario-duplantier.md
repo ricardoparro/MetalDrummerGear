@@ -37,8 +37,6 @@ The formative years. Mario and Joe built Gojira from nothing in the French Basqu
 - Playing style bridges jazz influence with extreme metal aggression
 - Terra Incognita (2001) released on independent label Listenable Records
 
-> "We had nothing. We were just trying to make the most powerful music we could with whatever was available in Bayonne." — *Metal Hammer Interview, 2005*
-
 ---
 
 ## From Mars to Sirius Era (2005–2008)

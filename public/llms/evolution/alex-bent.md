@@ -36,8 +36,6 @@ Before Trivium, Alex Bent built his reputation entirely within the technical dea
 - Filled in for Gene Hoglan on Testament tour dates in 2015
 - Joined Brain Drill, Dragonlord, and Battlecross — building a tech-death resume
 
-> "My time with Brain Drill and Arkaik taught me that speed means nothing without musicality." — *Sick Drummer Magazine, 2018*
-
 ---
 
 ## Trivium Debut Era (2017–2020)
@@ -61,8 +59,6 @@ A: Producer Mark Lewis recommended the 24-year-old Bent to Trivium, and his 2017
 - Switched to Tama Starclassic Maple
 - New Zildjian K Custom Hybrid cymbal endorsement
 - The Sin and the Sentence (2017) widely received as Trivium's critical comeback
-
-> "I try to bring the technicality of death metal to Trivium's music, but it has to serve the song first." — *Modern Drummer Magazine, 2019*
 
 ---
 
@@ -113,8 +109,6 @@ A: Within months of leaving Trivium, Bent returned to the technical death metal 
 - Scaled setup back down for underground club and festival touring
 - Axis Percussion and Tama partnerships carried over from the Trivium era
 - Full-circle career arc: tech-death underground → arena metal → tech-death underground
-
-> "Going back to Arkaik feels like coming home. Trivium taught me how to play for the back row, but this is where I learned to play in the first place." — *Interview, 2026*
 
 ---
 

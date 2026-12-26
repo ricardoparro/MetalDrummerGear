@@ -36,8 +36,6 @@ Before Porcupine Tree, Gavin Harrison spent years as a UK session and touring dr
 - Developed the jazz-inflected, ghost-note-driven vocabulary that would define his later progressive work
 - Joined Porcupine Tree in 2002, ending his pre-fame session years
 
-> "Session work teaches you to listen before you play. Every gig was a different puzzle — that's where I learned to think about drumming as problem-solving." — *Rhythm Magazine Interview, 2003*
-
 ---
 
 ## Sonor SQ2 / Fear of a Blank Planet Era (2002–2010)
@@ -62,8 +60,6 @@ A: Harrison joined Porcupine Tree in 2002 for In Absentia, immediately establish
 - Fear of a Blank Planet (2007) — "Anesthetize" became required conservatoire study
 - The Incident (2009) — Grammy-nominated for Best Surround Sound Album
 
-> "I wanted cymbals that would speak clearly and then get out of the way. When you're layering polyrhythms, wash is the enemy — you need definition, then silence." — *Modern Drummer Interview, 2007*
-
 ---
 
 ## King Crimson / Dual-Snare Era (2010–Present)
@@ -87,8 +83,6 @@ A: Harrison joined King Crimson's revolutionary three-drummer lineup in 2008, al
 - Joined The Pineapple Thief (2016), adding a third active progressive project
 - Formalized the 12" Sonor Protean as a dedicated secondary snare voice
 - Closure/Continuation (2022) — Porcupine Tree's highest-ever UK chart position, first album in 13 years
-
-> "With three drummers in King Crimson, you're not filling space anymore — you're finding the one thing that needs to be said and leaving room for the other two. The gear has to be precise enough to let you do that." — *DRUM! Magazine Interview, 2015*
 
 ---
 

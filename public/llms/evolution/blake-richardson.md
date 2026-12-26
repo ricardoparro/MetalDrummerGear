@@ -36,8 +36,6 @@ Blake Richardson joined Between the Buried and Me in 2005, replacing Jason Roe, 
 - Alaska (2005) — first album with Richardson on drums, recorded on this entry-level Tama/Sabian starter kit; widely praised for its dynamic range and genre fluency
 - Signs with DW, Meinl, and Vic Firth in 2006, establishing the rig used through Colors, The Great Misdirect, the Parallax albums, and Coma Ecliptic
 
-> "We were playing every night. The gear just had to hold together. The music was always more important than what kit I was on." — *Revolver Interview, 2006*
-
 ---
 
 ## Colors Era (2007–2009)
@@ -63,8 +61,6 @@ Colors is widely considered BTBAM's masterpiece and one of progressive metal's g
 - Colors (2007) — career-defining album, widely considered a prog-metal masterpiece
 - Colors World Tour builds BTBAM's international fanbase
 
-> "Colors pushed me to think about dynamics in a way no album had before. I had to be a jazz drummer, a death metal drummer, and everything in between — sometimes in the same bar." — *Modern Drummer Interview, 2008*
-
 ---
 
 ## The Great Misdirect / Parallax Era (2009–2014)
@@ -88,8 +84,6 @@ A: Alaska (2005) was recorded on an entry-level Tama Rockstar / Sabian starter k
 - Added 10" Meinl splash for expanded textural range during the Parallax era
 - The Great Misdirect (2009) — ambitious concept album raises critical profile further
 - Parallax II: Future Sequence (2012) — band's most technically demanding release
-
-> "The Byzance cymbals opened up something in my playing. They respond differently — you have to listen more. And that listening made me a better drummer." — *Drum! Magazine, 2012*
 
 ---
 
@@ -117,8 +111,6 @@ Coma Ecliptic (2015) was still recorded on the original DW Collector's Series / 
 - 2018: Hardware switch from the linked DW 9002 to twin Tama Iron Cobra Power Glide single pedals
 - Automata I & II (2018) — science-fiction concept album in two parts
 - Colors II (2021) — sequel to the band's masterpiece; continues the Tama/Sabian setup
-
-> "The Starclassic Bubinga is the most musical kit I've played. Everything that comes out of it has this natural warmth. For Colors II, that was exactly what the music needed." — *Tama Drums Artist Profile, 2022*
 
 ---
 

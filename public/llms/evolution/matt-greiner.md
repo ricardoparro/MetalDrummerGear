@@ -37,8 +37,6 @@ August Burns Red's formative years. Greiner developed his technically demanding,
 - Technical melodic drumming style fully formed from the first record
 - Warped Tour 2007 brought national exposure
 
-> "Growing up I didn't have money for top-shelf gear. The Pearl Export kit punched way above its weight. It taught me that tone starts with the player, not the price tag." — *Drum! Magazine Interview, 2008*
-
 ---
 
 ## Constellations / Leveler Era (2009–2013)
@@ -69,8 +67,6 @@ August Burns Red's commercial and critical peak. *Constellations* and *Leveler* 
 | Meinl Byzance Series | Upgrade from developing Meinl endorsement |
 | Pearl Demon Drive | Upgrade — direct drive |
 
-> "Getting the Pearl Reference deal was a turning point. That kit is built to last — it sounds incredible and it can handle the road. Constellations opened those doors for us." — *Pearl Drums Artist Profile, 2010*
-
 ---
 
 ## Rescue & Restore / Florian Era (2013–2015)
@@ -94,8 +90,6 @@ August Burns Red's most creatively ambitious period. *Florian* in particular pus
 - Roland SPD-SX introduced — first electronics integration for ambient live sampling
 - Evans EMAD2 upgrade for tighter kick attack
 - *Florian* — ABR's most orchestrally ambitious album
-
-> "Florian pushed us somewhere new. I needed cymbals and electronics that could hold wide dynamic swings — from full metal to near-orchestral passages." — *Modern Drummer Interview, 2014*
 
 ---
 
@@ -128,8 +122,6 @@ Greiner's current and most praised era. The switch to Mapex Black Panther Design
 | Mapex Black Panther Snare | Brand switch |
 | Paiste Formula 602 primary | Switch |
 | DW 9000 pedal | Switch |
-
-> "The Black Panther changed my sound in the best way. That maple/walnut combination gives me everything — warmth, attack, and a low-end that sits perfectly in the mix." — *Mapex Drums Artist Profile, 2016*
 
 ---
 

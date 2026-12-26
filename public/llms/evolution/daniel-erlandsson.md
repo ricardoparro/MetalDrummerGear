@@ -36,8 +36,6 @@ Daniel joined Arch Enemy for Wages of Sin — the record that broke the band int
 - Established the precise blast beat / groove-death hybrid style
 - Wages of Sin broke Arch Enemy into the international melodic death metal market
 
-> "When I joined Arch Enemy I just needed gear that could take the punishment of constant touring. Reliability was everything." — *Rhythm Magazine, 2003*
-
 ---
 
 ## Doomsday Machine / Rise of the Tyrant Era (2005–2009)
@@ -60,8 +58,6 @@ As Arch Enemy's commercial profile grew, Daniel stepped up to professional-grade
 - Zildjian A Custom endorsement begins
 - Rise of the Tyrant (2007) — reached Top 20 in multiple European charts
 - Switched from 5B to 5A sticks for increased speed on demanding blast passages
-
-> "I started to think more seriously about my sound during Doomsday Machine. The upgrade to better gear made an immediate difference in the studio." — *Drums & Percussion Magazine, 2005*
 
 ---
 
@@ -86,8 +82,6 @@ The Pearl Reference Pure era. Daniel secured a full Pearl endorsement built arou
 - Khaos Legions (2011) — first #1 chart position in Sweden
 - War Eternal (2014) — Alissa White-Gluz era begins; continued world touring
 - Deceivers (2022) — one of melodic death metal's most enduring rhythm sections
-
-> "The Reference Pure changed how I heard my own playing. There's a warmth and depth to those shells that you don't expect from a kit designed for heavy music." — *Pearl Drums Artist Feature, 2011*
 
 ---
 

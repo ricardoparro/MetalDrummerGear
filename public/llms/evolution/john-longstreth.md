@@ -58,8 +58,6 @@ Longstreth rejoined Angelcorpse for its 2006–2007 reunion while restarting Ori
 - Filled in for Hannes Grossmann on Hate Eternal's November 2018 US tour
 - Established his Pearl, Meinl, Scorpion Percussion, and ACD Unlimited/FootBlaster endorsements, verified 2026-07-23
 
-> "Embrace the art! Whether it's two-foot blasting, double strokes, one-handed rolls, triggers, etc., if it makes you feel good as a player, USE IT!" — *Modern Drummer, 2011*
-
 ---
 
 ## Career Cost Overview

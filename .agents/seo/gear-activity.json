@@ -285,5 +285,12 @@
     "slot": "daily",
     "slug": "nicko-mcbrain",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-26",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "james-hetfield",
+    "result": "proposed"
   }
 ]

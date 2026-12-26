@@ -23,7 +23,7 @@ Death and Individual Thought Patterns:
 Hoglan joined Death for Individual Thought Patterns (1993) and Human's follow-up, recording some of the most technically advanced death metal drumming in the genre's history — still playing his Tama kit at the time. Chuck Schuldiner's compositions demanded a drummer who could navigate constant meter changes while keeping the music coherent, and Hoglan delivered with the same surgical precision that would later define his Pearl years.
 
 The Testament Years, From Tama to Pearl:
-During his extensive tenures with Testament — recording Formation of Damnation (2008), Dark Roots of Earth (2012), and Brotherhood of the Snake (2016) — Hoglan solidified his position as the essential thrash metal drummer of the modern era, playing a Tama kit throughout that run. He didn't move to Pearl's Reference Pure until 2018, after all three of those albums had already been recorded.
+During his extensive tenures with Testament — recording Dark Roots of Earth (2012) and Brotherhood of the Snake (2016) after rejoining in 2011 — Hoglan solidified his position as the essential thrash metal drummer of the modern era, playing a Tama kit throughout that run. He didn't move to Pearl's Reference Pure until 2018, after both of those albums had already been recorded.
 
 The Reference Pure Today:
 Pearl's Reference Pure remains the flagship of their acoustic drum line. It is chosen by players who need a kit that performs equally well in the recording studio and on large festival stages. For Gene Hoglan, whose career has spanned intimate club shows with Strapping Young Lad and headlining festival appearances with Testament, the kit's versatility across acoustic environments is as important as its tonal character.
@@ -65,4 +65,4 @@ Hoglan's setup is generally a relatively compact, ergonomic arrangement emphasiz
 
 ---
 
-*Last updated: 2026-12-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

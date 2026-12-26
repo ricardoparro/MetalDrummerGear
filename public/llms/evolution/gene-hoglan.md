@@ -89,10 +89,10 @@ Strapping Young Lad's most intense period produced Gene's most massive kit confi
 
 ## Testament & Multi-Band Era (2008–Present)
 
-**Albums:** The Formation of Damnation (2008), Dark Roots of Earth (2012), Brotherhood of the Snake (2016), Epicloud (2012)
-**Tours:** Testament World Tours, Dethklok/Metalocalypse Tour, Devin Townsend Project Tours
+**Albums:** Dark Roots of Earth (2012), Brotherhood of the Snake (2016)
+**Tours:** Testament World Tours, Dethklok/Metalocalypse Tour
 
-After SYL's dissolution, Gene entered the most prolific multi-band phase of his career — simultaneously recording and touring with Testament, providing drum performances for the animated series Metalocalypse (as the fictional Dethklok), and recording with the Devin Townsend Project. Pearl Reference Pure represents the pinnacle of his endorsement journey.
+After SYL's dissolution, Gene entered the most prolific multi-band phase of his career — providing drum performances for the animated series Metalocalypse (as the fictional Dethklok) and, from 2011, recording and touring with Testament again. Pearl Reference Pure represents the pinnacle of his endorsement journey.
 
 - **Drums:** Pearl Reference Pure (all-maple) — 22" kick (×2), 8"/10"/12"/14"/16" toms *(upgrade — Pearl's flagship, warmth and power combined)*
 - **Snare:** Pearl Free-Floating Steel 14"×6.5" *(upgrade — maximum flexibility for multiple bands)*
@@ -103,7 +103,7 @@ After SYL's dissolution, Gene entered the most prolific multi-band phase of his 
 - **Estimated kit cost (original):** ~$22,000
 
 **Key developments:**
-- Joined Testament (2010) — one of thrash metal's milestone partnerships
+- Rejoined Testament (2011) — he had played on *Demonic* (1997)
 - Dethklok/Metalocalypse drum recordings (2006–2013)
 - Pearl Reference Pure endorsement — career pinnacle gear
 - Sabian AAX series adopted for multi-genre versatility
@@ -151,7 +151,7 @@ A: The nickname refers to Hoglan's extraordinary metronomic precision — his ab
 A: Gene Hoglan has used the Pearl Eliminator double pedal since approximately 2000, when he adopted it during the Strapping Young Lad era. He currently plays the Pearl Eliminator Redline version — the updated iteration of the same model family.
 
 **Q: When did Gene Hoglan join Testament?**
-A: Gene Hoglan joined Testament in 2010, recording *The Formation of Damnation* (2008) was his first studio work with the band, followed by *Dark Roots of Earth* (2012) and *Brotherhood of the Snake* (2016). His partnership with Testament is considered one of the most successful late-career moves in thrash metal drumming history.
+A: Gene Hoglan first recorded with Testament on *Demonic* (1997). He rejoined the band in 2011 and recorded *Dark Roots of Earth* (2012) and *Brotherhood of the Snake* (2016).
 
 ---
 

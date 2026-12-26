@@ -2892,17 +2892,17 @@ Tim Yeung's 2005 setup, assembled after signing with Tama and Sabian, documents 
 - **Original setup cost (2006):** ~$3,500
 - **Inflation-adjusted to 2026:** ~$4,800
 
-### Current Setup (Morbid Angel era, 2011–present)
+### Morbid Angel Era Setup (2010–2015)
 
 - **Kit:** Tama Starclassic Bubinga
 - **Snare:** Tama S.L.P. Big Black Steel 14"x6.5"
 - **Cymbals:** Sabian AAX & HHX Series — 14" AAX Stage hi-hats, 18"/19" AAX X-Plosion crashes, 21" HHX Raw Bell Dry ride
-- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011) and returned the band to classic death metal form on Kingdoms Disdained (2017), carrying the same Tama Starclassic Bubinga/Sabian rig established in 2006 throughout.
+- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011), his only studio album with the band, carrying the same Tama Starclassic Bubinga/Sabian rig established in 2006 throughout.
 
 **Price Evolution:**
 - 1999: $3,200 (Conquering the Throne era) — Hate Eternal debut — Yeung's recording debut and technical death metal breakout
 - 2005: $4,377 (Original Purchase) — Signs with Tama/Sabian — extreme double bass speed establishes the rig
-- 2008: $5,100 (Fury & Flames era) — Technical death metal peak; widely cited blast beat benchmark recording
+- 2008: $5,100 (2008) — Three years into the Tama/Sabian rig
 - 2011: $5,900 (Morbid Angel era) — Joins Morbid Angel for Illud Divinum Insanus, carrying the same Tama/Sabian rig
 - 2017: $6,900 (After Morbid Angel) — Same Tama Starclassic Bubinga + Speed Cobra 910 rig established in 2005 still in use
 - 2026: $7,342 (Current adjusted) — Inflation-adjusted value of original 2005 setup

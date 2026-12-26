@@ -23,7 +23,7 @@
 - **Inflation-adjusted to 2026:** ~$4,800
 - **Notable:** Yeung's recording debut came on Hate Eternal's Conquering the Throne (1999, 1997-2000 tenure); by the time he co-founded Divine Heresy with Dino Cazares and signed with Tama and Sabian for Bringer of Plagues (2009), his relentless 200–280 BPM blast beats — sustained on relaxed, rebound-based footwork rather than tension-based power striking — had made him one of technical death metal's most studied drummers.
 
-### Current Setup (Morbid Angel era, 2011–present)
+### Morbid Angel Era Setup (2010–2015)
 
 - **Drums:** Tama Starclassic Bubinga
 - **Snare:** Tama S.L.P. Big Black Steel 14"x6.5"
@@ -31,7 +31,7 @@
 - **Pedals:** Tama Speed Cobra 910 double pedal
 - **Sticks:** Vic Firth 5B
 - **Heads:** Remo Powerstroke 3 / Emperor Coated
-- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011) and returned the band to classic death metal form on Kingdoms Disdained (2017), carrying the same Tama Starclassic Bubinga/Sabian rig established in 2006 throughout.
+- **Notable:** Yeung joined Morbid Angel for the divisive but drum-praised Illud Divinum Insanus (2011), his only studio album with the band, carrying the same Tama Starclassic Bubinga/Sabian rig established in 2006 throughout.
 
 ---
 
@@ -41,7 +41,6 @@
 - **2006:** Co-founds Divine Heresy — extreme double bass speed establishes the Tama/Sabian/Vic Firth/Remo rig
 - **2009:** Bringer of Plagues — signs with Tama and Sabian, cementing the gear template carried into Morbid Angel
 - **2011:** Joins Morbid Angel for Illud Divinum Insanus
-- **2017:** Kingdoms Disdained — Tama Starclassic Bubinga and Speed Cobra 910 current rig established
 - **Career-long constant:** Sabian cymbals and a relaxed, rebound-efficient double-bass technique across every era
 
 ---

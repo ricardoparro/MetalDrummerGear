@@ -2804,9 +2804,9 @@ export const DRUMMER_EVOLUTION = {
         years: '2008-2018',
         startYear: 2008,
         endYear: 2018,
-        description: 'Post-SYL renaissance — Gene simultaneously driving Testament, Dethklok, and Devin Townsend Project on his Tama kit, cementing his legacy as extreme metal\'s most in-demand drummer.',
-        albums: ['The Formation of Damnation (2008)', 'Dark Roots of Earth (2012)', 'Brotherhood of the Snake (2016)', 'Epicloud (2012)'],
-        tours: ['Testament World Tours', 'Dethklok/Metalocalypse Tour', 'Devin Townsend Project Tours'],
+        description: 'Post-SYL years on his Tama kit — Dethklok, and from 2011 Testament again, where he had first played on Demonic (1997).',
+        albums: ['Dark Roots of Earth (2012)', 'Brotherhood of the Snake (2016)'],
+        tours: ['Testament World Tours', 'Dethklok/Metalocalypse Tour'],
         image: null,
 
         gear: {
@@ -2855,7 +2855,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Joined Testament (2007) — career milestone',
+          'Rejoined Testament (2011) — he had played on Demonic (1997)',
           'Dethklok/Metalocalypse drum recordings (2006-2013)',
           'Sabian AAX series adoption',
         ],
@@ -2869,9 +2869,9 @@ export const DRUMMER_EVOLUTION = {
         years: '2018-Present',
         startYear: 2018,
         endYear: 2026,
-        description: 'Gene\'s 2018 switch to a Pearl Reference Pure kit — his current, fully evolved setup — across Testament, Dethklok, and Devin Townsend Project.',
+        description: 'Gene\'s 2018 switch to a Pearl Reference Pure kit, his setup through his last Testament years (he left in January 2022) and Dethklok.',
         albums: ['Titans of Creation (2020)'],
-        tours: ['Testament World Tours', 'Devin Townsend Project Tours'],
+        tours: ['Testament World Tours'],
         image: null,
 
         gear: {

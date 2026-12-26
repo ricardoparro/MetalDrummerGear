@@ -885,12 +885,12 @@ Death and Individual Thought Patterns:
 Hoglan joined Death for Individual Thought Patterns (1993) and Human's follow-up, recording some of the most technically advanced death metal drumming in the genre's history — still playing his Tama kit at the time. Chuck Schuldiner's compositions demanded a drummer who could navigate constant meter changes while keeping the music coherent, and Hoglan delivered with the same surgical precision that would later define his Pearl years.
 
 The Testament Years, From Tama to Pearl:
-During his extensive tenures with Testament — recording Formation of Damnation (2008), Dark Roots of Earth (2012), and Brotherhood of the Snake (2016) — Hoglan solidified his position as the essential thrash metal drummer of the modern era, playing a Tama kit throughout that run. He didn't move to Pearl's Reference Pure until 2018, after all three of those albums had already been recorded.
+During his extensive tenures with Testament — recording Dark Roots of Earth (2012) and Brotherhood of the Snake (2016) after rejoining in 2011 — Hoglan solidified his position as the essential thrash metal drummer of the modern era, playing a Tama kit throughout that run. He didn't move to Pearl's Reference Pure until 2018, after both of those albums had already been recorded.
 
 The Reference Pure Today:
 Pearl's Reference Pure remains the flagship of their acoustic drum line. It is chosen by players who need a kit that performs equally well in the recording studio and on large festival stages. For Gene Hoglan, whose career has spanned intimate club shows with Strapping Young Lad and headlining festival appearances with Testament, the kit's versatility across acoustic environments is as important as its tonal character.`,
       images: [
-        { src: 'https://upload.wikimedia.org/wikipedia/commons/6/60/Gene_Hoglan_-_Testament_%28cropped%29.jpg', alt: 'Gene Hoglan performing live with Testament', caption: 'Gene Hoglan with Testament on the Formation of Damnation tour — years before his 2018 move to Pearl' },
+        { src: 'https://upload.wikimedia.org/wikipedia/commons/6/60/Gene_Hoglan_-_Testament_%28cropped%29.jpg', alt: 'Gene Hoglan performing live with Testament', caption: 'Gene Hoglan with Testament at Tuska Open Air, 2013 — years before his 2018 move to Pearl' },
       ],
     },
 
@@ -950,8 +950,7 @@ Pearl's Reference Pure remains the flagship of their acoustic drum line. It is c
         {
           youtubeId: 'TnaKBKKW5CA',
           title: 'Gene Hoglan "Formation of Damnation" Drum Cam',
-          description: 'Official drum cam from GeneHoglanOfficial — Testament performance from his pre-2018 Tama era, a decade before his move to Pearl',
-          year: 2008,
+          description: 'Official drum cam from GeneHoglanOfficial.',
         },
         {
           youtubeId: 'eGope68pHf0',
@@ -961,7 +960,7 @@ Pearl's Reference Pure remains the flagship of their acoustic drum line. It is c
         },
       ],
       featuredTracks: [
-        { song: 'Formation of Damnation', album: 'Formation of Damnation (2008)', note: 'Drum cam footage available — Hoglan\'s Testament debut, played on his Tama kit years before his 2018 move to Pearl' },
+        { song: 'Formation of Damnation', album: 'Formation of Damnation (2008)', note: 'Drum cam of Hoglan playing the title track of the 2008 album, which Paul Bostaph recorded.' },
         { song: 'The Philosopher', album: 'Individual Thought Patterns (1993)', note: 'Complex Death metal arrangement with Hoglan\'s signature double bass precision' },
         { song: 'Crystal Mountain', album: 'Symbolic (1995)', note: 'Hoglan\'s most celebrated Death performance — powerful groove over complex changes' },
         { song: 'Low', album: 'Brotherhood of the Snake (2016)', note: 'Modern Testament recording, still within Hoglan\'s pre-2018 Tama era' },

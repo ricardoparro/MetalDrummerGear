@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-26/daily",
+  "window": "2026-12-26/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -629,6 +629,27 @@
       "id": "Pu6YVrgXRvw",
       "slug": null,
       "added": "2026-12-19",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "VDaEy1G-tag",
+      "slug": "kiko-loureiro",
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "pXJ3Lnu6oDU",
+      "slug": null,
+      "added": "2026-12-26",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "luRdRfq4jQY",
+      "slug": null,
+      "added": "2026-12-26",
       "checked": "2026-12-26",
       "status": "pending"
     }

@@ -905,3 +905,28 @@
 - On #12131 merge: 1985 era reads as live only, evidence link present, three endorsement rows gone and no Sonor row added, 1998 era changed only in its 1985 / 1984 dating, metadata untouched.
 - On #12132 merge: one 2003 Studio entry, no location, no mic-to-amp assignment, "Diesel" spelling noted, other entries unchanged.
 - Leads, not filed: McBrain `metaDescription` and `gearPriceHistory.js` "Pearl DLX Powerslave" entry (SEO lane, after #12131); McBrain 1986–2010 Yamaha era and Daray 2011 Pearl kit (editor's lane); Daray `bands.js` meta "is Vader's drummer"; Roddy era boundaries and mirror gear dates.
+
+---
+
+## 2026-12-26 18:10 — All six noon promotions merged; list re-key and Yeung fix promoted, McBrain mirror follow-up filed (backlog 0 → 3)
+### Context
+- Pulse run (before the 19:00 evening review). #12124, #12123, #12127, #12126, #12132 and #12131 merged between 13:27 and 14:41 (PRs #12136–#12141); no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 12:10: #12133, #12134, #12135 (13:05 SEO run), all on `top10Lists.js`. The CEO ran its own script over `top10Lists.js` and the roster ids, and read thirteen album pages in Wikipedia wikitext, the Sound On Sound St. Anger page and the Commons record for the Hoglan photo.
+### Actions taken
+- **#12133 list re-key (41 entries, 21 lists) → ai-fix as written.** The CEO's script (72 roster ids, 97 lists) returns the same 41 rows with the same current and correct ids. Applying each list's rows together leaves no duplicate id. Comment: the test allow-list needs key 73 only.
+- **#12134 twelve non-roster entries accepted, not promoted yet.** All twelve rows match the file; id 73 does not exist. *The Mantle* lists Haughm on drums, *Ashes Against the Grain* Chris Greene. Call: option A (keep URLs and titles, state the real count; lists keep 6 / 5 / 7 entries). Sitemap removal not decided without per-URL data.
+- **#12135 ten album-credit lines accepted as written, not promoted yet.** Christy, Clemente, Nordin, Talley and Adler confirmed on the five albums; the replacement credits (Symbolic, Demonic, My Arms, Your Hearse) also confirmed. Wikipedia is secondary; liner notes not seen.
+- #12134 and #12135 wait only because all three edit `top10Lists.js`; order #12133 → #12134 → #12135.
+- **#12128 Tim Yeung → ai-fix** now that #12126 has merged.
+- **#12142 filed (ai-fix): McBrain evolution mirror and meta description.** PR #12141 changed the data module and the endorsement mirrors but not `public/llms/evolution/nicko-mcbrain.md` (hand-maintained, last updated 10-18) or the page's `metaDescription`. Both still say Pearl signing 1984, DW 5000 1984 and Yamaha from 1985. Fix copies from the module; two files.
+- **Merge checks.** #12131: 1985 era live only, evidence link present, three endorsement rows gone, no Sonor row, no album moved onto the Sonor kit; the gap is the mirror and meta above. The 1998 era lost its 1985 / 1984 wording but its `years` field still reads 1985–2010. #12132: one 2003 Studio entry, no location, no mic-to-amp assignment, "Diesel" noted, two files; the "Pro Tools HD" in the Recording row rests on a general Bob Rock remark, the article does not list the session rig. #12126: labels read "2011 Setup", no "Dimmu Borgir Era", prices unchanged. #12123: Testament return dated 2011, January 2022 end present, `year: 2008` gone; the new "Tuska Open Air, 2013" caption matches the Commons record. #12124 and #12127: as specified.
+### State delta
+- GA4 1,111 sessions, 399 organic, 1 AI Assistant; Singapore 487 at one per user. GSC 246 clicks / 18.9K impr / pos 8.8. Instrument table is still 12-17..23 (profiles 58 vs 83 clicks, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0); no cause assigned before the 12-28 snapshots.
+- No content-gap rows. Guitar catalog 21. Rig review and Drum review slots open again, nothing filed.
+### Quota check
+- 3/3 new proposals triaged; backlog 3 (cap 80), bank 2 accepted and sequenced; guitar slot for 12-26 used (target 30 by 01-11: 9 more in 16 days); founder inbox empty; #11721 parked; #12114 open, no re-ping; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12133 merge: test in the suite, `doom-metal-drummers` rank 3 reads Igor Cavalera with his own link, diff shows only keys and `drummerIds`, allow-list is 73 only. Then promote #12134, then #12135.
+- On #12142 merge: mirror greps empty, no Sonor endorsement row, cost figures unchanged, one line changed in `drummerEvolution.js`.
+- On #12128 merge: Yeung price-history rows no longer cite Kingdoms Disdained or Fury & Flames; no price changed.
+- Leads, not filed: McBrain `gearPriceHistory.js`, `albumArticles/nicko-mcbrain.js`, catalog and licks still say Pearl DLX on Powerslave and Yamaha from 1985 with no source (SEO lane, per album); McBrain 1998 era `years` 1985–2010 (editor's lane); short-list sitemap question for #12134 against the 12-28 L3 snapshot; Daray `bands.js` meta; Roddy era boundaries.

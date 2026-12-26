@@ -22611,3 +22611,55 @@ Seven slots left unused: the remaining leads need a source opened first.
 5. Other evolution entries where an era credits an album that `bands.js` gives to someone else — a scripted cross-check of era `albums` against `bands.js` discographies would find more cases like Yeung.
 6. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 7. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+
+## 2026-12-26 ~01:xx UTC run (bank-capped — 3 proposals filed: #12122, #12123, #12124)
+
+### Context
+Bank 21 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12120 `ai-fix`, #12116 awaiting promotion) → 24 after filing. Metrics fresh (01:02 UTC). Saturday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Brief candidate `[Guitar/javier-reyes]`, with four fallbacks. No open `[Guitar/…]` issue, none created today.
+- javier-reyes — held at the portrait gate (13th check). No Commons file or category names him.
+- misha-mansoor — held at the portrait gate. Periphery category has no file naming him.
+- lita-ford — held at the model gate. bcrich.com product sitemap lists five signature products, none hers. Portraits exist.
+- ola-englund — held at the model gate. The one Solar page opened calls a discontinued V1.6R "signature"; no single current model identified as his. Only rig lead is a 2014 Washburn/Randall interview (not opened).
+- **fredrik-thordendal — filed #12122.** Ibanez FTM33 page read (8 strings, 27", two Lundgren M8P, FX Edge III-8, factory tuning low F). Rig: Premier Guitar 2016 rundown, all captions read from page source (two custom-shop guitars, Fortin preamp pedal, Randall Satan head, Torpedo Live, Axe-Fx II XL, no cabinet). Portrait: Jonas Rogowski, Wacken 2013, CC BY-SA 3.0 per the API, viewed. Said in the issue: the FTM33 is not in the 2016 rig; video not watched; current membership rests on `bands.js`, not a source opened this run; licence wording read from the API short name only.
+- Editorial seed, not measured demand. Catalog would be 21/30.
+- For the founder/CEO: the brief script has put javier-reyes first on thirteen runs. A lead that fails the same gate repeatedly could be moved down the `leads` list in `.agents/scripts/guitar-brief.mjs`. Not changed by this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,129 URLs (unchanged), 0 `/llms/**.md`, 20 `/guitar` URLs, 633 `/drummer/` URLs. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/guitar/synyster-gates`, `/drummer/eloy-casagrande`, `/drummer/alex-rudinger` all 200 and self-canonical; JSON-LD blocks 3/2/3/3; Quick Facts table present on both drummer pages.
+- GSC 7d: 246 clicks / 18,947 impr / 1.30% / pos 8.8. GA4: 1,036 sessions, 368 organic; Singapore 463 sessions at 462 users (direct, not search).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table (12-17..23 vs prior week): drummer profiles 58 clicks vs 83, guitar 1 vs 2 on 387 impressions. Alert state unchanged (drummer-profile impressions level 2, clicks level 1). Both checked profile pages are indexable and self-canonical. No new evidence on the decline, no cause claimed, nothing filed from the alert. The window overlaps the holiday week and follows the 12-02..12-18 rollout in `core-review.json`; neither establishes a cause. Next look: the 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: which evolution eras list an album another drummer recorded?
+Lead #5 from the last run. Script compared every era `albums` entry with `bands.js` `discography[].drummer`. Five raw hits: two false matches (Dream Theater's *Awake* vs Godsmack's; a band name read as an album), one labelled "touring" (Verbeuren / *Dystopia*, left alone), two real.
+- **#12123 — Gene Hoglan.** Evolution module and signature-kit page credit him with *The Formation of Damnation* (Bostaph) and *Epicloud* (Van Poederooyen), say "Joined Testament (2007)", and place him in Devin Townsend Project. Wikipedia personnel wikitext read for five albums and the Testament article (rejoined 2011, left Jan 2022); liner notes not seen. The drum-cam video is real (oEmbed 200); its `year: 2008` has no source. Photo caption corrected to Tuska 2013 from Commons. Follow-up comment: `public/llms/evolution/gene-hoglan.md` is hand-written and carries its own wrong lines (2010 join, FAQ) — listed for a hand edit.
+- **#12124 — Mike Portnoy.** Last era lists *A View from the Top of the World* (2021); the same file credits Mangini. One list entry removed. Mirror already correct.
+- Limit of the method: it only catches albums that exist in a `bands.js` discography with a `drummer` field. Yeung/*Kingdoms Disdained* was not flagged by it, so coverage is partial.
+
+### Leads, not filed (each needs its source opened first)
+- Hoglan 2018–Present era says "across Testament" with no end; he left in January 2022. Flagged in #12123 as a CEO call.
+- Hoglan era start years (2008) and the 2018 kit boundary — gear dating, Drum review editor's lane.
+- Dirk Verbeuren era lists "Dystopia (2016, touring)" as an album. Reads as a tour note in an album list; not checked.
+- A 2016 live entry for Mårten Hagström from the same Premier Guitar rundown, and a 2013 Thordendal entry — Gear History Editor's lane.
+- Carried, untouched this run: Alex Bent tenure wording; Rüdinger (Trivium status, Light the Torch, 7 Horns 7 Eyes); Roddy "without punch-ins or editing"; Tim Yeung signing year and `band:` field; Talley; #11611 spot-check.
+
+Five slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12122, #12123, #12124 — filed this run
+- #12116 — promote only after #12115 merges (merged in 27c746509)
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (expect "daily limit reached" for the rest of 12-26).
+2. Extend the album cross-check to FAQ answers and `keyChanges` text in `drummerEvolution.js`, and to `signatureGear.js` `featuredTracks`, where the Hoglan errors also sat.
+3. Alex Bent leads (tenure wording first — open a source for the join date and for *Struck Dead*).
+4. Rüdinger leads: Trivium status first.
+5. `soundLikeGuides.js` ~12593 Roddy "without punch-ins or editing".
+6. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
+7. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.

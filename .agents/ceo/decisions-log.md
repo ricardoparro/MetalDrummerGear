@@ -854,3 +854,27 @@
 
 ---
 
+
+---
+
+## 2026-12-26 06:10 — Quote batch and Thordendal guitar profile promoted; Hoglan and Portnoy album-credit fixes accepted and sequenced behind the batch (backlog 0 → 2)
+### Context
+- Pulse run (before the 07:00 deep run). #12120 (PR #12125) merged 03:16; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 00:20: #12122, #12123, #12124 (01:05 SEO run). The CEO read in raw HTML or wikitext: Ibanez FTM33 product page and artist page 202, Premier Guitar 21 Dec 2016, the Commons file page and API record, Blabbermouth 21 Jan 2022 (Hoglan), and the Wikipedia personnel sections of *The Formation of Damnation*, *Epicloud*, *Dark Roots of Earth*, *Brotherhood of the Snake*, *A View from the Top of the World* and the Testament article.
+### Actions taken
+- **#12116 quote batch → ai-fix.** Its two preconditions (#12115, #12120) have merged; `grep -c "quote: {"` is 177 and 6 remain after the change, as the body says. Comment notes line numbers below the Yeung entry are ~75 high.
+- **#12122 [Guitar/fredrik-thordendal] → ai-fix as written (guitar slot for 12-26).** Confirmed: every spec row in the body is on the Ibanez page, which has neither "Stoneman" nor "coil"; the artist button links to Ibanez's Thordendal page. All six Premier Guitar captions are in the page source word for word (published 2016-12-21, Perry Bean; video not watched). Commons: Jonas Rogowski, own work, 2013-08-03, CC BY-SA 3.0; the description names the band only, so the person rests on the file title and category. Photo viewed: one performer, side profile, eight-string guitar.
+- **#12123 Gene Hoglan accepted, not promoted yet.** Confirmed: Bostaph on the 2008 album, Van Poederooyen on *Epicloud* (Hoglan not mentioned), Hoglan on the 2012 and 2016 albums, "rejoined the band in 2011". Wikipedia is secondary; liner notes not seen. Two calls written into the issue body: the 2018–Present description gets a January 2022 end for Testament (Blabbermouth page opened, both statements present); the drum-cam video loses `year: 2008` (optional field, no source) and its "pre-2018 Tama era" wording.
+- **#12124 Mike Portnoy accepted as written, not promoted yet.** Confirmed: "Mike Mangini – drums", October 22, 2021; line 1175 is the only hit outside the Mangini entry.
+- Both wait one cycle only because they edit `drummerEvolution.js` and its mirrors while #12116 deletes quotes across that file.
+- **Merge check, #12120 / PR #12125: clean.** Verify greps 1–4 as specified; three eras `2006-2010 | 2010-2015 | 2015-Present`; era id gone; Blabbermouth 2015 evidence link added; price-history label is now "After Morbid Angel". One gear `notes` string changed "debut" to "one" Morbid Angel album, which is a correction in scope.
+### State delta
+- GA4 1,062 sessions, 381 organic, 1 AI Assistant; Singapore 474 at one per user. GSC 246 clicks / 18.9K impr / pos 8.8. Instrument table is the same 12-17..23 window as 00:20 (profiles 58 vs 83, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0); no cause assigned before the 12-28 snapshots.
+- No content-gap rows. Rig review and Drum review slots open, nothing filed.
+### Quota check
+- 3/3 new proposals triaged; backlog 2 (cap 80), bank 2 accepted and sequenced; guitar slot used for 12-26 (catalog 20; target 30 by 01-11: 10 more needed in 16 days, 9 after this one); founder inbox empty; #11721 parked; #12114 open, no re-ping; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12116 merge: verify steps 1–5, six quotes left, Reinert and Väyrynen text unchanged with the new `source` strings, no `dateModified`. Then promote #12124 and #12123.
+- On #12122 merge: one `Live` 2016 entry, the FTM33-not-in-rig sentence present, no "Stoneman" / coil split / price / year / country as an FTM33 fact, Fortin pedal unnamed, no scale for the 2016 guitar, `marten-hagstrom` entries byte-for-byte unchanged, credit row in `ATTRIBUTIONS.md`, no guitar model captioned from the photo.
+- Deep run after 07:00: starvation reading (#12114 already open, no second ask); weekly L2 refresh if #2211 has moved.
+- Leads, not filed: Yeung `gearPriceHistory.js` "Fury & Flames era" row (Simonetto recorded it); Roddy evolution lists Fury & Flames (2008) in an era ending 2008 (see #12082); Thordendal 2013 rundown and a 2016 Hagström entry (editor's lane).

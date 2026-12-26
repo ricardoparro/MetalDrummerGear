@@ -16127,7 +16127,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Morbid Angel / Divine Heresy',
     totalYearsActive: '2006-Present',
     profileImage: '/images/drummers/tim-yeung.webp',
-    summary: 'One of death metal\'s fastest and most technically consistent drummers, Tim Yeung built his reputation in Dino Cazares\' Divine Heresy before joining death metal originators Morbid Angel in 2011. His earliest dated gear account here is a Sick Drummer Magazine interview published August 28, 2006, in which he said he was playing a ddrum Dominion Ash acoustic kit and named Sabian as the cymbals he loves; sizes, snare, pedals, sticks and heads are not given there. The later eras below list a Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, Vic Firth 5B sticks, Remo Powerstroke 3 heads, and a Tama Speed Cobra double pedal.',
+    summary: 'One of death metal\'s fastest and most technically consistent drummers, Tim Yeung built his reputation in Dino Cazares\' Divine Heresy before joining death metal originators Morbid Angel in 2010. His earliest dated gear account here is a Sick Drummer Magazine interview published August 28, 2006, in which he said he was playing a ddrum Dominion Ash acoustic kit and named Sabian as the cymbals he loves; sizes, snare, pedals, sticks and heads are not given there. The later eras below list a Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, Vic Firth 5B sticks, Remo Powerstroke 3 heads, and a Tama Speed Cobra double pedal.',
 
     eras: [
       {
@@ -16194,19 +16194,22 @@ export const DRUMMER_EVOLUTION = {
       {
         id: 'tim-yeung-2011-illud',
         era: 'Morbid Angel - Illud Divinum Insanus Era',
-        years: '2011-2013',
-        startYear: 2011,
-        endYear: 2013,
+        years: '2010-2015',
+        startYear: 2010,
+        endYear: 2015,
         description: 'Yeung joined Morbid Angel, one of death metal\'s founding bands, for the divisive Illud Divinum Insanus (2011). While the album split the fanbase with its industrial detours, Yeung\'s drumming was universally praised, recorded on the same Tama Starclassic Bubinga kit he\'d used since Divine Heresy.',
         albums: ['Morbid Angel - Illud Divinum Insanus (2011)'],
         tours: ['Illud Divinum Insanus World Tour 2011-2012'],
+        evidence: [
+          { label: 'Blabbermouth · "It\'s Official: Drummer TIM YEUNG Exits MORBID ANGEL" (June 15, 2015)', url: 'https://blabbermouth.net/news/its-official-drummer-tim-yeung-exits-morbid-angel' },
+        ],
         image: null,
 
         gear: {
           drums: {
             item: 'Tama Starclassic Bubinga',
             details: 'Bubinga shells, dual 22"x18" kicks, 10"/12" racks, 16"/18" floors',
-            notes: 'Same Tama Starclassic Bubinga kit carried over from the Divine Heresy years, maintained for his debut Morbid Angel album.',
+            notes: 'Same Tama Starclassic Bubinga kit carried over from the Divine Heresy years, maintained for his one Morbid Angel album.',
             change: null,
           },
           snare: {
@@ -16262,84 +16265,14 @@ export const DRUMMER_EVOLUTION = {
       },
 
       {
-        id: 'tim-yeung-2014-kingdoms-disdained',
-        era: 'Morbid Angel - Kingdoms Disdained Era',
-        years: '2014-2020',
-        startYear: 2014,
-        endYear: 2020,
-        description: 'Kingdoms Disdained (2017) returned Morbid Angel to its classic death metal approach after Illud\'s experimental detour, giving Yeung his most complete Morbid Angel performance on the same Tama/Sabian rig, refined across years of touring.',
-        albums: ['Morbid Angel - Kingdoms Disdained (2017)'],
-        tours: ['Kingdoms Disdained World Tour 2017-2019'],
-        image: null,
-
-        gear: {
-          drums: {
-            item: 'Tama Starclassic Bubinga (current full configuration)',
-            details: 'Bubinga shells, dual 22"x18" kicks',
-            notes: 'Same core configuration as the Illud era, refined through years of touring.',
-            change: null,
-          },
-          snare: {
-            item: 'Tama Starclassic Bubinga 14"x6.5"',
-            details: 'Bright, focused tuning',
-            notes: 'Consistent snare choice through both Morbid Angel albums.',
-            change: null,
-          },
-          cymbals: {
-            item: 'Sabian AAX / HHX Series (full setup)',
-            details: '14" hi-hats, 16"/18" crashes, 20" HHX ride, 18" China',
-            notes: 'Full setup retained from the Illud era.',
-            change: null,
-          },
-          hardware: {
-            item: 'Tama Speed Cobra 910 Double Pedal',
-            details: 'Direct-drive',
-            notes: 'Same pedal carried through both albums for mechanical consistency.',
-            change: null,
-          },
-          sticks: {
-            item: 'Vic Firth 5B',
-            details: 'Hickory',
-            notes: 'Unchanged.',
-            change: null,
-          },
-          heads: {
-            item: 'Remo Powerstroke 3 / Emperor Coated',
-            details: 'Consistent Remo setup',
-            notes: 'No change from the Illud era.',
-            change: null,
-          },
-        },
-
-        estimatedCost: {
-          original: 5200,
-          inflationAdjusted: 6000,
-          currency: 'USD',
-        },
-
-        keyChanges: [
-          'Kingdoms Disdained (2017) returns Morbid Angel to its classic death metal sound',
-          'Widely considered Yeung\'s most complete Morbid Angel performance',
-          'Same Tama/Sabian rig carried through two full album cycles',
-        ],
-
-        quote: {
-          text: "Kingdoms Disdained felt like coming home to the sound that made me want to play this music in the first place.",
-          source: 'Metal Injection Interview, 2017',
-        },
-
-        videos: [],
-      },
-
-      {
         id: 'tim-yeung-2021-present',
         era: 'Present - Touring & Session Work',
-        years: '2021-Present',
-        startYear: 2021,
+        years: '2015-Present',
+        startYear: 2015,
         endYear: 2026,
-        description: 'Alongside continued Morbid Angel touring, Yeung has built a reputation as one of extreme metal\'s most in-demand session and touring drummers. His rig remains the same Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, and Tama Speed Cobra pedal he\'s used since Divine Heresy.',
+        description: 'Since leaving Morbid Angel in June 2015, Yeung has built a reputation as one of extreme metal\'s most in-demand session and touring drummers. His rig remains the same Tama Starclassic Bubinga kit, Sabian AAX/HHX cymbals, and Tama Speed Cobra pedal he\'s used since Divine Heresy.',
         albums: [],
-        tours: ['Morbid Angel Touring 2021-Present', 'Session & Guest Drumming Dates'],
+        tours: ['Session & Guest Drumming Dates'],
         image: null,
 
         gear: {
@@ -16388,7 +16321,6 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Continued touring with Morbid Angel on the same Tama/Sabian rig used since Divine Heresy',
           'Built a reputation as one of extreme metal\'s most in-demand session and touring drummers',
           'Remarkably stable gear setup across two decades of recording and touring',
         ],
@@ -16409,7 +16341,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What bands has Tim Yeung played with?',
-        a: 'Tim Yeung has recorded and toured with Hate Eternal (Conquering the Throne), Divine Heresy (Bringer of Plagues), and Morbid Angel (Illud Divinum Insanus, Kingdoms Disdained), and has built a career as an in-demand session and touring drummer across extreme metal.',
+        a: 'Tim Yeung has recorded and toured with Hate Eternal (Conquering the Throne), Divine Heresy (Bringer of Plagues), and Morbid Angel (Illud Divinum Insanus), and has built a career as an in-demand session and touring drummer across extreme metal.',
       },
       {
         q: 'What drum kit does Tim Yeung currently play?',
@@ -16417,7 +16349,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'When did Tim Yeung join Morbid Angel?',
-        a: 'Tim Yeung joined Morbid Angel for Illud Divinum Insanus (2011), one of death metal\'s founding bands, and remained the band\'s drummer through Kingdoms Disdained (2017) and its supporting tours.',
+        a: 'Tim Yeung joined Morbid Angel in 2010 as the replacement for Pete Sandoval and recorded Illud Divinum Insanus (2011), his only studio album with the band. He announced his exit on June 15, 2015. Morbid Angel\'s next album, Kingdoms Disdained (2017), has Scott Fuller on drums.',
       },
       {
         q: 'What pedal does Tim Yeung use for his double bass technique?',

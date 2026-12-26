@@ -5470,7 +5470,7 @@ export const GEAR_PRICE_HISTORY = {
       { year: 2005, price: 4377, label: 'Original Purchase', event: 'Signs with Tama/Sabian — extreme double bass speed establishes the rig' },
       { year: 2008, price: 5100, label: 'Fury & Flames era', event: 'Technical death metal peak; widely cited blast beat benchmark recording' },
       { year: 2011, price: 5900, label: 'Morbid Angel era', event: 'Joins Morbid Angel for Illud Divinum Insanus, carrying the same Tama/Sabian rig' },
-      { year: 2017, price: 6900, label: 'Kingdoms Disdained era', event: 'Same Tama Starclassic Bubinga + Speed Cobra 910 rig established in 2005 still in use' },
+      { year: 2017, price: 6900, label: 'After Morbid Angel', event: 'Same Tama Starclassic Bubinga + Speed Cobra 910 rig established in 2005 still in use' },
       { year: 2026, price: 7342, label: 'Current adjusted', event: 'Inflation-adjusted value of original 2005 setup' },
     ],
 

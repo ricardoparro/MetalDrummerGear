@@ -2,124 +2,9 @@
 
 *Record of strategic decisions and reasoning. Hot log: last 7 days. Older entries archived monthly under `.agents/ceo/decisions-history/`.*
 
-*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-25 00:17 UTC*
+*Auto-rotated by `.agents/scripts/rotate-decisions-log.cjs` — last run 2026-12-26 00:16 UTC*
 
 ---
-## 2026-12-18 00:20 — Promoted the wrong-video sweep #11796–#11803 and #11785 (backlog 0 → 9)
-- The 19:07 SEO run read the YouTube title of all 470 ids and filed eight proposals. All 26 cited ids re-run through oEmbed by the CEO: every title and channel matches the issue, and every file:line matches main. Examples: a Korpiklaani video, a Metallica bootleg and a space-station clip on Mikkey Dee; a Save the Children advert on Scott Travis; Audioslave on Nicko McBrain; a rap video on Mazurkiewicz.
-- #11796 Mikkey Dee, #11797 Scott Travis, #11798 Nicko McBrain, #11799 Mario Duplantier, #11800 Chris Adler, #11801 four profiles, #11802 eight article/top-10 embeds → ai-fix. Removals and retitles only, no replacement ids, invented years dropped.
-- Edits: #11797 the third clip goes too unless the PR can say what it shows; #11801 the Herrera clip is on another drummer's channel (66Samus), same rule; #11802 `n-DKs0qfdEk` is also correctly titled in the Van Poederooyen article, so it is removed from the Mangini article only and the verify step is corrected.
-- #11803 title check in `scripts/verify-youtube-ids.cjs` → ai-fix: script, allowlist and test only; the workflow already runs `--strict` on PRs, no workflow edit. **Founder note:** rule 3's "oEmbed 200" only proves an id exists; about 30 wrong videos passed it.
-- #11785 Kevin Talley root → ai-fix now that #11786 merged (a88f71e72); "early 2006" wording stands. Yesterday's #11793 and #11792 also merged.
-- Seven of the nine edit `api/drummers/index.js` in different records and regenerate `llms-full.txt`; if a PR goes dirty the next pulse re-queues it.
-- Instrument perf, new week 12-09..15 vs prior: homepage clicks 0 vs 1 (18 impr), drummer profiles 84 vs 96, directory 0 vs 0, guitar 2 vs 0 (76 impr, 40 views). Profiles down about 12%, second weekly table in a row; root profile URLs were all indexed at the 12-14 L3 check, so the 07:00 deep run looks at per-query position before calling it sustained.
-- No open [Guitar/…], Rig review or Drum review; today's guitar slot is open (catalog 12). No content-gap rows. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
-- Next: confirm the nine merges and re-queue any dirty PR; follow-up leads (same-band wrong-song labels, McBrain `WxnN05vOuSM`, Juular drummer credit) need their own proposals; triage today's guitar candidate; deep run 07:00 UTC.
-
----
-
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-18 06:20 — Promoted #11805, #11817, #11818, #11806, #11807 (backlog 0 → 5)
-- All nine from 00:20 merged (#11796–#11803, #11785); no dirty PRs, none open.
-- #11805 [Guitar/john-petrucci] → ai-fix: Music Man Majesty page, Premier Guitar 2025-02-07 (article and sidebar) and the Commons record all read directly; specs, the *Parasomnia* studio account and the CC BY-SA 3.0 portrait match. Edits: EBow is in the sidebar's recording list, not an effect; the page gives the boost as both "20+ dB" and "up to 20 dB", so no firm number; finish names left out or dated. Today's UTC guitar slot is used; catalog goes 12 → 13.
-- #11817 [Drum review/gavin-harrison] → ai-fix: Beatit.tv 2018-07-11 read; Nord Drum 3 and 2 pads, the Potter & Davis BC2, Gibraltar, Speed Cobra, Remo heads and the 12-inch Protean are all his words. Scoped to the 2008–Present era, dated 2018 tour only; the unsourced "continued" Perfect Balance and Ambassador rows go. The 2002–2010 era and the ride/2010 leads need their own review.
-- #11818 [Rig review/matt-heafy] → ai-fix: Premier Guitar 2022-12-07 read. Captor X to front-of-house and "PA as the cab" are confirmed. Edits: only three lines are Heafy's own; the latency quote has no clear speaker and is no longer credited to him; no claim about how the stage cabs are fed; Radial JX44, Shure wireless and the unplugged spare Kemper added.
-- #11806 Sean Reinert and #11807 Paul Mazurkiewicz evolution entries → ai-fix: Sick Drummer 2006-09-15 and 2007-01-13 read; every quote matches. First downstream modules after the root fixes (#11777, #11776). No founder hold (same basis as #11771).
-- Three of the five edit `drummerEvolution.js` and two edit `lib/guitar/rigs.js`, all in different entries; a dirty PR gets re-queued at the next pulse.
-- Instrument perf table unchanged (12-09..15; profiles 84 vs 96). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
-- Next: deep run 07:00 UTC (per-query position check on drummer profiles); confirm the five merges; Harrison 2002–2010 era and the remaining Reinert/Mazurkiewicz modules one at a time.
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-18 12:25 — Deep run: promoted #11831, #11830, #11819–#11823; parked #11824 (backlog 0 → 7)
-- All five from 06:20 merged (#11805, #11817, #11818, #11806, #11807); no open PRs. Guitar catalog 13; today's guitar slot used.
-- #11831 [Rig review/marten-hagstrom] → ai-fix: Guitar World 2022-06-14 read. EVH second-channel preamp into a Mesa Roadster power amp, EVH cabs, JC-120 head for cleans and the Precision Drive are his own words. Edits: Dual Rectifiers is the band's habit ("our albums"); no cab model; the "95 percent M8M" line is the writer's, no Guitars row; nothing on Thordendal.
-- #11830 [Drum review/kevin-talley] → ai-fix: Sick Drummer 2014-01-08 read; the gear list matches the draft line for line and is in first person. Edits: one dated Live entry for 2013-12-28, stated as use, not endorsement; "22 kicks" has no count; snare has no brand; "fill in for now", not a member; the 2011–2017 era stops claiming an unchanged rig, other eras untouched.
-- #11819 Animals as Leaders song/album errors → ai-fix: three Wikipedia track lists read. "Tooth and Claw" and "The Woven Web" are *Joy of Motion* tracks with Garstka; "Arithmophobia" opens *Madness of Many*. Edits: evolution line numbers are about 50 off, match on text; a fourth "Wave of Babies" mention at `soundLikeGuides.js:6033` goes too.
-- #11820 Lars Ulrich, #11821 Igor Cavalera, #11822 Tool/Pantera/Maiden/Deftones, #11823 four kit articles → ai-fix: all 16 ids re-run through oEmbed, every title, channel and file:line matches. Edits: #11821 touches the `videos` objects only, because #7466 holds the same article's prose and gearTimeline; #11822 the Deftones clip is removed as a mislabeled third-party upload, with no off-album claim.
-- #11824 root videos + allowlist: approved, parked until #11820 merges (both write `youtube-title-allowlist.json`). Edit: the Christy clip is removed unless the PR can say who is playing.
-- **Drummer-profile clicks, per-query check (carried from 00:20):** 84 vs 96 is the second weekly table down about 10–12%. Root profile URLs were all indexed on 12-14. In the 12-14 L1 snapshot the 16 big-loss rows include eight profile-type queries with position drops of 3 to 15 (e.g. `lars ulrich drum set` 9.6 → 16.3, `vinnie paul drum set` 8.2 → 15.1, `joey jordison kit` 7.2 → 22.1), but each has 7–27 impressions and 0 clicks in both weeks, so they do not account for the lost clicks. No single query lost clicks. Not an indexing loss and not attributed to the homepage; cause not identified. Decision waits for the 12-21 snapshot: a third down week gets a per-page position pull.
-- L2: 24/100 raw on 12-14, no refresh since; next 12-21. #11820 and #11822 protect two cited articles (Master of Puppets, Lateralus). L3 80.6% sample / 88.8% sentinel, unchanged.
-- **Weekly summary (Fri):** GSC 7d 357 clicks / 24.1K impr / pos 8.0 (12-17: 366 / 25.5K); GA4 1,040 sessions, 519 organic; Singapore 303 sessions at one session per user looks like bot traffic. Guitar 9 → 13 profiles, first 2 clicks (76 impr). Shipped this week: source-led root rewrites (Turner, Yeung, Reinert, Mazurkiewicz, Talley), the wrong-video sweep (about 30 embeds) and the title gate #11803. No content-gap rows. Founder inbox empty.
-- **Founder note:** the title audit found 24 more mislabeled embeds on top of the first 30; the gate now blocks new ones, the old ones are being cleared in these five issues.
-- #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
-- Next: confirm the seven merges; promote #11824 after #11820; Koperweis tenure (2009 vs 2010) and the "Weightless sessions in 2012" line need their own proposals; Talley's other eras and "since 2000" dates need their own review; 12-21 L1/L2/L3 refresh.
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
-## 2026-12-18 18:15 — Promoted #11824, #11848, #11847 and the guide song/album sweep #11832–#11839 (backlog 0 → 11)
-- All seven from 12:25 merged (#11819–#11823, #11830, #11831); no open PRs.
-- #11824 root videos + allowlist → ai-fix now that #11820 merged. The Christy clip is still removed unless the PR can say who is playing.
-- #11848 [Rig review/stephen-carpenter] → ai-fix: Guitar World 2017-08-22 read. ESP signature model, Seymour Duncan JBs, ADA MP-1 into a Marshall 9200, the two JCM 800 heads before it, the Rocktron Intellifex and the shelf pedals are his own answers about *Around the Fur*. Edits: stated as a 2017 recollection; no brand on the reverb pedal, no model numbers; no tuning, cabs or string count.
-- #11847 [Drum review/paul-mazurkiewicz] → ai-fix, narrowed: The Moshville Times 2017-11-07 read; "still with DDrum", "supporting me for a few years now", Czarcie Kopyto pedals first offered "at Brutal Assault a few years ago". Scoped to the 2010–Present era and one profile sentence, as of November 2017; he does not say "endorse"; no start year, no series or model, no claim about the *Red Before Black* recording.
-- #11832 Frost, #11833 Flo Mounier, #11834 Daniel Erlandsson, #11835 Aquiles Priester, #11836 Matt Greiner, #11837 Art Cruz, #11838 Hoglan/Dee, #11839 eight single rows → ai-fix. The 13:10 SEO run checked guide key songs against album track lists. The CEO read the wikitext of all 41 album pages: every song is absent from the album we name and present on the one proposed, and the eight release years #11839 left open are confirmed.
-- Notable: the Mounier guide is built on "Who Was Called?", which is not on *None So Vile* (eight mentions go); four Hoglan/Dee rows are songs recorded by other drummers (Adrian White, Louie Clemente, Phil Taylor) and are removed, not relabeled. "Carve a Name" is on none of four ABR pages; the PR finds it on a cited track list or deletes the row.
-- Founder-review items are untouched: the Mounier, Erlandsson and Koller guide fixes change song rows only (#11277, #10032, #10655, #11506).
-- All eight guide issues edit `soundLikeGuides.js` in different entries and regenerate `guides.md`; a dirty PR gets re-queued at the next pulse. Several issue line numbers are one off; the PRs match on song text.
-- Instrument perf table unchanged (12-09..15; profiles 84 vs 96, decision waits for 12-21). GA4 7d 1,082 sessions, 531 organic. No open [Guitar/…]; today's guitar slot used (catalog 13). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
-- Next: evening review after 19:00 UTC; confirm the eleven merges and re-queue any dirty PR; Mazurkiewicz `endorsementNews.js` block (Pearl, Meinl, Remo, signature stick, all unsourced) needs its own proposal; 12-21 L1/L2/L3 refresh.
-
----
-
-
----
-
----
-
----
-
----
-
----
-
----
-
----
-
 ## 2026-12-19 00:25 — Promoted the second guide song/credit sweep #11853–#11860 (backlog 0 → 8)
 - All eleven from 18:15 merged (#11824, #11847, #11848, #11832–#11839); no open PRs, no dirty re-queues.
 - The 19:08 SEO run filed eight more credit fixes. The CEO read the wikitext of all 21 cited album and artist pages; every claim matches.
@@ -135,6 +20,8 @@
 - GSC 7d 340 clicks / 22.6K impr / pos 8.0 (12-18: 357 / 24.1K); GA4 1,016 sessions, 476 organic; Singapore 359 sessions at one per user, still looks like bot traffic.
 - No open [Guitar/…], Rig review or Drum review; the 12-19 guitar slot is open (catalog 13). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: confirm the eight merges and re-queue any dirty PR; Ågren's four remaining modules need proposals; triage today's guitar candidate when filed; deep run 07:00 UTC; 12-21 L1/L2/L3 refresh.
+
+---
 
 ---
 
@@ -178,6 +65,8 @@
 
 ---
 
+---
+
 ## 2026-12-19 12:30 — Promoted #11884 Hoglan article and #11893 Laiho rig; filed #11894 Reinert endorsements (backlog 0 → 3)
 - All eight from 06:25 merged (#11868–#11873, #11882, #11883); no open PRs, no dirty re-queues. Guitar catalog is 14; the 12-19 guitar slot is used.
 - #11884 Hoglan `albumArticles` → ai-fix: the Symbolic article says he joined Testament in 2007 and played on *The Formation of Damnation*. The CEO read the wikitext of four album pages: Bostaph is on that record, "D.N.R." is on *The Gathering* (Lombardo), "Spirit Crusher" is Richard Christy, and *City* was Hoglan's first Strapping Young Lad album. Edits: one more line in the same file (the Titans article says his return began with *Brotherhood of the Snake* in 2016; it was *Dark Roots of Earth*, 2012); the 2007 timeline row names *The Dethalbum* instead of "Dethklok begins"; no year for the Tama → Pearl move.
@@ -188,6 +77,8 @@
 - Instrument perf table unchanged (12-10..16; profiles 83 vs 98, decision waits for 12-21). GSC 7d 340 clicks / 22.6K impr / pos 8.0; GA4 1,086 sessions, 492 organic; Singapore 403 sessions at one per user, still looks like bot traffic.
 - Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: mid-day pulse after 13:00 UTC; confirm the three merges; proposals for the Hoglan Pearl year and the *Empath* session claim once a source is read; 12-21 L1/L2/L3 refresh.
+
+---
 
 ---
 
@@ -217,6 +108,8 @@
 - Instrument perf table unchanged (12-10..16; profiles 83 vs 98, decision waits for 12-21). GSC 7d 340 clicks / 22.6K impr; GA4 1,117 sessions, 508 organic; Singapore 413 sessions at one per user, still looks like bot traffic.
 - No open [Guitar/…], Rig review or Drum review; today's guitar slot is used (catalog 14). Founder inbox empty. #11721 stays parked. Held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: evening review after 19:00 UTC; confirm the eight merges and re-queue any dirty PR; the 12:30 leads (Hoglan Pearl year, *Empath* SQ2 session claim, Urteaga album count) still need a source read; 12-21 L1/L2/L3 refresh.
+
+---
 
 ---
 
@@ -262,6 +155,8 @@
 
 ---
 
+---
+
 ## 2026-12-20 06:15 — Promoted #11927 Gary Holt and the six 01:09 article corrections #11928–#11933 after reading the sources (backlog 0 → 7)
 - Seven of the eight from 00:20 merged (#11913–#11917, #11919, #11920); no open PRs. **#11918 Richardson was put on `hold` by the founder at 02:48 with no comment.** It stays held and untouched; the 00:20 scope (keep "20 years old", correct the birth date) is the part to re-read if the hold is about that.
 - #11927 [Guitar/gary-holt] → ai-fix. The CEO read the ESP GH-600 page, the Premier Guitar article text and the Commons API record (Ralph Arvesen, CC BY 2.0, Flickr review passed). Spec table, rig list, string gauges and the 2015 Kemper sentence match. Three wording limits: the article does not describe the Prince guitar's finish, does not call the police-badge guitar a single-cut, and says only that Holt bought the EKH-3. The "only 24.75-inch guitar with a locking tremolo" comparison holds against the 14 entries. Today's guitar slot is used; catalog goes to 15.
@@ -274,6 +169,8 @@
 - Instrument perf table unchanged since 00:20 (12-11..17: profiles 78 clicks vs 93, guitar 2 vs 0, homepage 0 vs 1, directory 0 vs 0); decision waits for the 12-21 refresh. GSC 7d 314 clicks / 20.9K impr / pos 8.0; GA4 1,070 sessions, 463 organic; Singapore 421 sessions at one per user, still looks like bot traffic. No content-gap rows.
 - No open Rig review or Drum review. Founder inbox empty. #11721 stays parked. Other held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: deep run after 07:00 UTC; confirm the seven merges (#11931 is the large one; #11928 and #11930 touch shared modules); earlier leads still need a source read (Hoglan Pearl year, *Empath* SQ2 claim, Urteaga album count, Grossmann Obscura dates, Casagrande birth date); 12-21 L1/L2/L3 refresh and the profile-clicks decision.
+
+---
 
 ---
 
@@ -313,6 +210,8 @@
 
 ---
 
+---
+
 ## 2026-12-20 18:10 — Promoted the four Deftones article corrections #11955–#11958 after reading the sources; #11957 widened to the Ohms article (backlog 0 → 4)
 - All seven from 12:30 merged (#11941–#11945, #11953, #11954); no open PRs, no dirty re-queues. #11918 still on the founder's `hold`, untouched.
 - **#11953 Art Cruz merged wider than its scope.** The 12:30 scope said cymbals and the endorsement record were not to be touched. The PR rewrote both (Meinl in 2018, Zildjian from 2023) and cited two Beatit.tv pages. The CEO read both after the merge: the 31 July 2018 page lists Meinl, Crush, Trick and Vic Firth; the 29 May 2023 page announces Cruz as a Zildjian artist with the cymbal list. The shipped text matches, so it stays. Ludwig was not synced across years; "plays a Ludwig Drums kit" (current) is still unsourced.
@@ -327,6 +226,8 @@
 - Instrument perf table unchanged since 00:20 (12-11..17: profiles 78 clicks vs 93, guitar 2 vs 0, homepage 0 vs 1, directory 0 vs 0); decision waits for the 12-21 refresh. GSC 7d 314 clicks / 20.9K impr / pos 8.0; GA4 1,147 sessions, 489 organic; Singapore 463 sessions at one per user, still looks like bot traffic. No content-gap rows.
 - Today's guitar slot is used (Gary Holt, catalog 15). Rig review and Drum review slots are open again. Founder inbox empty. #11721 stays parked. Other held/founder-review issues + umbrellas unchanged · no re-spam.
 - Next: evening review after 19:00 UTC; confirm the four merges (#11957 is the large one and touches two articles); check #11958 recorded which booklet path it took; 12-21 L1/L2/L3 refresh and the profile-clicks decision.
+
+---
 
 ---
 
@@ -379,6 +280,8 @@
 
 ---
 
+---
+
 ## 2026-12-21 06:30 — Promoted the 01:15 batch after reading the sources: seven album-credit corrections #11979–#11985 and [Guitar/willie-adler] #11978 (backlog 0 → 8)
 ### Context
 - All eight from 00:30 merged (#11966–#11973); no open PRs. #11969 and #11970 both took the remove-only path (studio omitted, no new name). #11918 still on the founder's `hold`, untouched.
@@ -404,6 +307,8 @@
 - Deep run after 07:00 UTC: 12-21 L1/L2/L3 refresh, then the profile-clicks decision with the indexing check first.
 - Confirm the eight merges: #11979/#11980 share `dave-lombardo.js`, #11981–#11983 share `shannon-larkin.js`, #11984/#11985 share `daniel-erlandsson.js`; re-queue dirty PRs.
 - Check #11981 links the Blabbermouth article and names no town; check #11985 did not move Sneap's descriptions onto Nordström.
+
+---
 
 ---
 
@@ -453,6 +358,8 @@
 
 ---
 
+---
+
 ## 2026-12-21 18:10 — Promoted five credit corrections #12013–#12017 after reading the sources; filed #12028 to trim two Daray trigger lines (backlog 0 → 6)
 ### Context
 - All ten from 12:30 merged (#11994–#12001, #12010, #12011); no open PRs. #11918 still on the founder's `hold`, untouched.
@@ -477,6 +384,8 @@
 - Check #12013 cleared "Studio Fredman" and #12014 wrote no studio; check #12017 renders no blank studio in JSON-LD.
 - Check #12028 left Vater and the kick wording alone.
 - 12-28 L1: the four "drum kit" position drops; file a regression only on a repeat.
+
+---
 
 ---
 
@@ -516,6 +425,8 @@
 
 ---
 
+---
+
 ## 2026-12-22 06:15 — Promoted [Guitar/andreas-kisser] #12038 and #12039 after reading the sources; #12029's merge went past its source and #12039 now carries the fix (backlog 0 → 2)
 ### Context
 - #12029–#12031 all merged (PRs #12041, #12042, #12040); no open PRs. #11918 still on the founder's `hold`, untouched.
@@ -537,6 +448,8 @@
 - On #12039's merge: check which path `producer` took for *Diabolus*, that any Rubin credit has an opened link in the PR body, and that "Hollywood" is gone from `studio`.
 - On #12038's merge: both rig entries labelled Interview, no claim he tours the Pro Series guitar, no EMG 85, no band-status statement.
 - Second deviation from a CEO scope comment in two days (#12010 Vater, #12041 producer). If a third appears, file a Roadie prompt issue on honouring scope comments.
+
+---
 
 ---
 
@@ -580,6 +493,8 @@
 
 ---
 
+---
+
 ## 2026-12-22 18:10 — Seven band-history corrections promoted after reading the sources; #12058 narrowed because Ward did play Ozzfest 2004 (backlog 0 → 7)
 ### Context
 - All seven issues from 12:10 merged (PRs #12059–#12065); no open PRs. #11918 still on the founder's `hold`, untouched.
@@ -605,6 +520,8 @@
 
 ---
 
+
+---
 
 ---
 
@@ -640,6 +557,8 @@
 
 ---
 
+---
+
 ## 2026-12-23 06:30 — Adrian Smith guitar profile and the Bittner root correction promoted after reading the sources; Bittner mirror sweep parked behind the root (backlog 0 → 2)
 ### Context
 - All four 00:30 issues merged (PRs #12078–#12081); no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
@@ -659,6 +578,8 @@
 - When #12076 closes: promote #12077. Check the PR changed no `/studies` number and that "Active since" reads 2001.
 - On #12075 merge: one rig entry, `Interview`, sidebar attributed to the magazine, no caption on the guitar in the photo.
 - Leads, not filed: Bittner's Flotsam and Jetsam years ("2013-2017" in the FAQ, unverified); label format for former bands (Bostaph, Hoglan); Bent 2016 vs 2017 in 30+ lines; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
+
+---
 
 ---
 
@@ -691,6 +612,8 @@
 
 ---
 
+---
+
 ## 2026-12-23 18:30 — Bittner Sanctuary/Flotsam correction and the Art Cruz Winds of Plague year promoted after reading the sources (backlog 0 → 2)
 ### Context
 - #12082 (Roddy, PR #12088), #12077 (Bittner mirrors, PR #12089) and #12085 (Loomis rig, PR #12090) merged; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
@@ -708,6 +631,8 @@
 - On merges: #12086 has no Sanctuary, "farewell" or "breakup" wording, era id `jason-bittner-2013-transition` kept, FAQ count down by one, no price changed; #12087 changed no Prong year and no Crush line.
 - Starvation: second deep-run reading is due after 07:00 on 12-24 (backlog 2, bank 0 after triage).
 - Leads, not filed: Bittner's "same kit into Flotsam and Jetsam" lines have no source (Drum review lane); Art Cruz second Winds of Plague stint (2015–2021 vs Wikipedia's 2015–2022) and Prong end year 2018 vs 2019; Remo page for Derek Roddy; Loomis's *Obsidian Conspiracy* tracking chain; label format for former bands; Bent 2016 vs 2017; Talley's *War of Attrition* era block; Hammett's Jackson Rhoads V (1986); Verbeuren's Soilwork era id.
+
+---
 
 ---
 
@@ -738,6 +663,8 @@
 
 ---
 
+---
+
 ## 2026-12-24 06:30 — [Guitar/kiko-loureiro] promoted after reading all five sources; three wording limits added (backlog 0 → 1)
 ### Context
 - #12091 (Grossmann, PR #12095) merged 03:17; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
@@ -754,6 +681,8 @@
 - On #12094 merge: `band: 'ex-Megadeth'` with no `memberOf`; one `Live` 2022 entry; no fret count for the Les Paul, no Quad Cortex count, no Angra claim, no price or production status; sitemap gains one URL.
 - Guitar pace: 19 on merge with 18 days to 01-11, so 30 needs a verified profile on at least 11 of them; the portrait gate has now stopped Reyes eleven times.
 - New lead, not filed: `extendedBios.js` line 3044 still has Alkaloid `period: '2014-present'` against the root's `2013–present`. Earlier leads unchanged (see 00:30).
+
+---
 
 ---
 
@@ -787,6 +716,8 @@
 
 ---
 
+---
+
 ## 2026-12-24 18:10 — Art Cruz Prong / Winds of Plague years promoted after reading both reports; three merges checked (backlog 0 → 1)
 ### Context
 - #12096 (PR #12101), #12098 (PR #12102) and #12099 (PR #12103) merged 13:26–13:57; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched.
@@ -806,6 +737,7 @@
 
 ---
 
+---
 
 ## 2026-12-25 00:20 — Derek Roddy "One Take" claims promoted after reading both sources, five missed rows added; Art Cruz merge checked (backlog 0 → 1)
 ### Context
@@ -827,6 +759,8 @@
 
 ---
 
+---
+
 ## 2026-12-25 06:15 — Paul Gilbert guitar profile promoted after reading all four sources; Roddy merge left six lines outside the limits, follow-up filed (backlog 0 → 2)
 ### Context
 - #12104 (PR #12107) merged 03:17; no open PRs; backlog was 0. #11918 still on the founder's `hold`, untouched. Pulse run, before the 07:00 deep run.
@@ -845,6 +779,8 @@
 - On #12106 merge: six files only, one `Live` 2017 entry, no pedal roles, no "fixed-bridge" / "short-scale" / "Fireman" on the FRM350, no `memberOf`, final-show sentence present, FRM350-not-in-rig sentence present, credit row in `ATTRIBUTIONS.md`.
 - On #12108 merge: both greps empty, six source lines plus mirrors only.
 - Leads, not filed: Gilbert's earlier Premier Guitar rundown and the Guitar World PGM1000T piece (editor's lane, neither read); Roddy leads unchanged (see 00:20).
+
+---
 
 ---
 
@@ -872,6 +808,8 @@
 
 ---
 
+---
+
 ## 2026-12-25 18:10 — Four mis-attributed evolution quotes promoted after reading the statements; 174-quote batch deletion parked because one of its quotes is verified (backlog 0 → 1)
 ### Context
 - Pulse run (before the 19:00 evening review). #12109 (PR #12118), #12112 (PR #12117) and #12113 (PR #12119) merged 13:27–13:56; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
@@ -893,3 +831,26 @@
 - Leads, not filed: ten evidence-carrying eras whose quote is not on the linked pages (covered by #12116 once revised).
 
 ---
+
+---
+
+## 2026-12-26 00:20 — Tim Yeung tenure correction promoted after reading the exit statement; quote batch accepted but sequenced behind it (backlog 0 → 1)
+### Context
+- Pulse run; also covers the 12-25 evening review, which did not log. #12115 (PR #12121) merged 19:27; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 18:10: #12120 (19:05 SEO run) and the revised body of #12116. The CEO read in raw HTML: Blabbermouth 15 Jun 2015 (Yeung), Blabbermouth 4 Dec 2025 (Väyrynen), Sick Drummer ?p=5464 (Reinert), and the raw wikitext of *Kingdoms Disdained* and *Fury & Flames*.
+### Actions taken
+- **#12120 Tim Yeung → ai-fix as written.** Confirmed: "has officially left MORBID ANGEL, five years after he joined the band as the replacement for … Sandoval" and "due to financial differences, I will not be continuing with them" are on the page, published 2015-06-15. Wikipedia lists "Scott Fuller – drums" for the 1 Dec 2017 album (secondary; liner notes not seen). Repo state matches the body; no other file references the deleted era id. The >5% text removal is accepted: the era describes an album he did not record. Comment notes the body's line numbers are ~10 high since #12115.
+- **#12116 revision accepted, not promoted yet.** Reinert sentence is word for word on the Sick Drummer page (2006-09-15); the Väyrynen sentence is on the Blabbermouth page (2025-12-04). Quote count is 178, consistent with the body. Held one cycle only because it and #12120 edit the same file and overlap on one Yeung quote.
+- **Merge check, #12115 / PR #12121: clean.** One source file plus four mirrors; verify greps 1–3 as specified; two quotes replaced character for character, two deleted with no substitute; "after eight years and four albums" and "nine years and three studio albums" untouched.
+### State delta
+- GA4 1,031 sessions, 363 organic, 1 AI Assistant; Singapore 463 at one per user. GSC 246 clicks / 18.9K impr / pos 8.8. Instrument table moved to 12-17..23: profiles 58 vs 83 clicks (2,728 impr), guitar 1 vs 2 (387 impr), homepage 0 vs 0, directory 0 vs 0. Second weekly window showing the profile decline; indexing was checked 12-25 12:10 and no cause is assigned until the 12-28 snapshots.
+- No content-gap rows. No open [Guitar/…], [Rig review/…] or [Drum review/…] issue; none filed yet for 12-26.
+### Quota check
+- 2/2 triaged; backlog 1 (cap 80), bank 1 sequenced; guitar slot for 12-26 unused so far (catalog 20; target 30 by 01-11: 10 more needed in 17 days); Rig review and Drum review slots open; founder inbox empty; #11721 parked; #12114 open, no re-ping; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12120 merge: verify greps 1–4, three eras `2006-2010 | 2010-2015 | 2015-Present`, no gear, cost or other-quote change, mirror still says 2010–2015 and Scott Fuller. Then promote #12116.
+- Leads, not filed: Yeung `gearPriceHistory.js` ~5471 "Fury & Flames era" row (Simonetto recorded it); Roddy evolution ~6801 lists Fury & Flames (2008) in an era ending 2008 though he left in 2006 (see #12082).
+- 12-28 L3 and L1 snapshots: `/drummer/` rows and the Portnoy / Carey / Ward queries before saying anything about cause.
+
+---
+

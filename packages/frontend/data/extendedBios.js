@@ -3182,7 +3182,6 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
           { year: '2004', event: 'Joined Vader, Poland\'s most internationally recognized death metal band' },
           { year: '2008', event: 'Joined Dimmu Borgir, replacing Hellhammer' },
           { year: '2010', event: 'Recorded "Abrahadabra" with Dimmu Borgir and full orchestra' },
-          { year: '2011', event: 'Released "Welcome to the Morbid Reich" with Vader' },
           { year: '2014', event: 'Recorded "Forces of the Northern Night" live album with Dimmu Borgir' },
           { year: '2018', event: 'Released "Eonian" with Dimmu Borgir' },
           { year: '2023', event: 'Performed at major European festivals with Dimmu Borgir' }
@@ -3208,11 +3207,10 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
       notableRecordings: {
         title: 'Notable Recordings & Tours',
         albums: [
+          { name: 'Vader - Impressions in Blood', year: 2006, label: 'Regain', note: 'Second and last Vader studio album of new material with Daray' },
           { name: 'Vesania - Distractive Killusions', year: 2007, label: 'Napalm', note: 'Polish black metal' },
-          { name: 'Vader - XXV', year: 2008, label: 'Nuclear Blast', note: 'Anniversary album' },
+          { name: 'Vader - XXV', year: 2008, label: 'Regain', note: 'Anniversary album' },
           { name: 'Dimmu Borgir - Abrahadabra', year: 2010, label: 'Nuclear Blast', note: 'Full orchestra production' },
-          { name: 'Vader - Welcome to the Morbid Reich', year: 2011, label: 'Nuclear Blast', note: 'Thrash-influenced death metal' },
-          { name: 'Vader - Tibi et Igni', year: 2014, label: 'Nuclear Blast', note: 'Final album with Daray' },
           { name: 'Dimmu Borgir - Forces of the Northern Night', year: 2017, label: 'Nuclear Blast', note: 'Live with orchestra' },
           { name: 'Dimmu Borgir - Eonian', year: 2018, label: 'Nuclear Blast', note: 'Most recent studio album' }
         ],

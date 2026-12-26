@@ -22663,3 +22663,51 @@ Five slots left unused: the remaining leads need a source opened first.
 5. `soundLikeGuides.js` ~12593 Roddy "without punch-ins or editing".
 6. Spot-check #11611's eleven and the labels from #11562/#11565/#11572 against one outside source each.
 7. Talley leads (Chimaira, Suffocation, *Retaliate*). `top10Lists.js` Roddy tenure lines.
+
+---
+
+## 2026-12-26 ~07:xx UTC run (bank-capped — 3 proposals filed: #12126, #12127, #12128)
+
+### Context
+Bank 23 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12116 and #12122 `ai-fix`, #12123 and #12124 accepted and sequenced) → 26 after filing. Metrics fresh (07:02 UTC). Saturday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run: another guitar issue is open (#12122, `ai-fix`). No guitar proposal filed.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 `<loc>` (3,129 last run; the one-URL difference was not traced), 0 `/llms/`, 21 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/drummer/tim-yeung`, `/drummers/derek-roddy/evolution`, `/drummer/bill-ward` all 200 and self-canonical; JSON-LD blocks 3/4/3; Quick Facts table on both profile pages.
+- GSC 7d: 246 clicks / 18,947 impr / 1.30% / pos 8.8. GA4: 1,066 sessions, 385 organic; Singapore 474 sessions at 473 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table: same 12-17..23 window as the last two runs (profiles 58 vs 83 clicks, guitar 1 vs 2). Alert state unchanged. No new evidence, no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: which other modules credit a drummer with an album someone else recorded?
+"Next run" item 2. Script (`bands.js` `discography[].drummer` vs every per-drummer segment of `drummerEvolution.js`, `gearPriceHistory.js`, `extendedBios.js` and each `albumArticles/<slug>.js`) gave 1,961 raw title hits. Almost all are self-titled albums or correct context ("recorded by X before he joined"). Read by hand; three real sets:
+- **#12126 — Daray.** Bio, price-history entry and setup article credit him with *Welcome to the Morbid Reich* (Jaroszewicz) and *Tibi et Igni* (Stewart); he left Vader in 2008. Wikipedia personnel wikitext read for both, plus *Impressions in Blood*, *XXV* and his discography. #11317 fixed only the hand-written gear-history mirror. Gear and prices untouched; `band: 'Vader'` on the 2011 entry left as a CEO call.
+- **#12127 — Derek Roddy.** Evolution era, setup article and hand-written evolution mirror still list *Fury & Flames* (Simonetto); the article puts "Powers That Be" on it (it is on *King of All Kings*) and credits him with a song from *Ithyphallic* under *In Their Darkened Shrines* "(Nile - live)"; the mirror still has *Annihilation of the Wicked* (#5955 residue). Seven album pages read. Era boundaries (2002–2008) left to the Drum review editor.
+- **#12128 — Tim Yeung.** Price-history summary still says "into 2017's Kingdoms Disdained", has a "Fury & Flames era" row, and the hand-authored mirror still says "2011–present" — residue after #12120. Morbid Angel sources not re-opened; they are the ones read for #12120.
+- Comment on #12124: the Portnoy 2007–2010 era lists "A Dramatic Turn of Events pre-dates" as a tour. Offered as a one-entry removal; scope is the CEO's call.
+- Limits: `signatureGear.js`, `soundLikeGuides.js`, `top10Lists.js` and `drummerComparisons.js` are not keyed by drummer slug, so the script found no segments there — not checked. All sources are Wikipedia; no liner notes seen. *The Beast* (Vader) page did not load, so it was not used.
+
+### Leads, not filed (each needs its source opened first)
+- Daray bio: "2014 — Recorded Forces of the Northern Night". Not opened.
+- Erlandsson bio lists *Stigmata* (1998) in highlights and notable recordings while the same bio says Wildoer recorded it. He may be on one track; not checked.
+- Eloy Casagrande article line ~253 has "Kairos" in a list — context not read.
+- Hoglan article mentions *The Sound of Perseverance* twice — context not read.
+- Yeung 1999 "recording debut"; Roddy hand-written mirror gear dates (editor's lane).
+- Carried, untouched: Alex Bent tenure wording; Rüdinger (Trivium status, Light the Torch, 7 Horns 7 Eyes); Roddy "without punch-ins or editing"; Talley; #11611 spot-check; Verbeuren "Dystopia (2016, touring)".
+
+Five slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12126, #12127, #12128 — filed this run
+- #12123, #12124 — accepted, waiting behind #12116
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Run the album cross-check on the four modules it could not segment (`signatureGear.js`, `soundLikeGuides.js`, `top10Lists.js`, `drummerComparisons.js`).
+3. Read the Casagrande/*Kairos*, Hoglan/*Sound of Perseverance* and Erlandsson/*Stigmata* contexts.
+4. Alex Bent, then Rüdinger leads.
+5. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.

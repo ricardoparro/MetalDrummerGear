@@ -13703,7 +13703,7 @@ export const DRUMMER_EVOLUTION = {
     ],
 
     metaTitle: 'Nicko McBrain Gear Evolution Timeline | Iron Maiden Drum Kit History',
-    metaDescription: 'Explore Nicko McBrain\'s complete drum gear evolution: Pearl DLX on Powerslave (1984) → Yamaha Recording Custom from Somewhere in Time through The Final Frontier (1985-2010) → Sonor SQ1/SQ2 on Senjutsu (2021) → British Drum Co., his current kit. Four-plus decades with Iron Maiden, single pedal throughout, era by era.',
+    metaDescription: 'Explore Nicko McBrain\'s complete drum gear evolution: his 1985 live Sonor Phonic Plus kit (Modern Drummer) → Yamaha Recording Custom through The Final Frontier (2010) → Sonor SQ1/SQ2 on Senjutsu (2021) → British Drum Co., his current kit. Four-plus decades with Iron Maiden, single pedal throughout, era by era.',
   },
 
   // ==========================================

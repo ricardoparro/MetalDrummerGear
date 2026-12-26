@@ -197,13 +197,8 @@ export const articles = {
         },
         {
           "song": "Powers That Be",
-          "album": "Fury & Flames (Hate Eternal)",
-          "note": "Final Hate Eternal album, peak technique"
-        },
-        {
-          "song": "Papyrus Containing the Spell",
-          "album": "In Their Darkened Shrines (Nile - live)",
-          "note": "Demonstrating technique with Nile"
+          "album": "King of All Kings (Hate Eternal)",
+          "note": "From his first album with Hate Eternal"
         }
       ]
     },
@@ -228,24 +223,23 @@ export const articles = {
         "era": "Nile Period",
         "years": "2000",
         "albums": [
-          "Live performances"
+          "Black Seeds of Vengeance (2000)"
         ],
-        "description": "Brief but influential stint as Nile's live drummer.",
+        "description": "Session drummer on Nile's Black Seeds of Vengeance (2000).",
         "gear": {
           "drums": "Tour kit",
           "snare": "Various",
           "cymbals": "Meinl",
           "hardware": "Tama Speed Cobra double pedals"
         },
-        "notes": "Touring with one of death metal's most demanding bands proved Derek's abilities."
+        "notes": "Recording with one of death metal's most demanding bands proved Derek's abilities."
       },
       {
         "era": "Hate Eternal Peak",
         "years": "2000-2006",
         "albums": [
           "King of All Kings",
-          "I, Monarch",
-          "Fury & Flames"
+          "I, Monarch"
         ],
         "description": "Primary recording and touring period with Hate Eternal.",
         "gear": {

@@ -1107,7 +1107,7 @@ export const DRUMMER_EVOLUTION = {
         startYear: 2011,
         endYear: 2026,
         description: 'Post-Dream Theater renaissance. Portnoy has played with Adrenaline Mob, The Winery Dogs, Sons of Apollo, and eventually rejoined Dream Theater in 2023 — adapting his kit for each project.',
-        albums: ['The Winery Dogs (2013)', 'Hot Streak (2015)', 'A View from the Top of the World (Dream Theater, 2021)', 'Parasomnia (Dream Theater, 2025)'],
+        albums: ['The Winery Dogs (2013)', 'Hot Streak (2015)', 'Parasomnia (Dream Theater, 2025)'],
         tours: ['Winery Dogs World Tour', 'Sons of Apollo Tour', 'Dream Theater 2024 Tour'],
         evidence: [
           { label: 'MusicRadar · Mike Portnoy on his Sons Of Apollo live kit, Sabian and Tama history (interview, January 2019)', url: 'https://www.musicradar.com/features/mike-portnoys-apollonion-monster-live-kit-in-detail-i-love-that-quick-trashy-sound' },

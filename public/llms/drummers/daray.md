@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/daray"
 source: "https://metalforge.io"
-last_updated: "2026-12-21"
+last_updated: "2026-12-26"
 ---
 
 # Daray — Drum Kit & Gear Setup
@@ -46,7 +46,6 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
 - **2004** — Joined Vader, Poland's most internationally recognized death metal band
 - **2008** — Joined Dimmu Borgir, replacing Hellhammer
 - **2010** — Recorded "Abrahadabra" with Dimmu Borgir and full orchestra
-- **2011** — Released "Welcome to the Morbid Reich" with Vader
 - **2014** — Recorded "Forces of the Northern Night" live album with Dimmu Borgir
 - **2018** — Released "Eonian" with Dimmu Borgir
 - **2023** — Performed at major European festivals with Dimmu Borgir
@@ -72,11 +71,10 @@ Daray's drumming style combines the extreme speed and brutality of death metal w
 
 **Albums:**
 
+- **Vader - Impressions in Blood** (2006, Regain) — Second and last Vader studio album of new material with Daray
 - **Vesania - Distractive Killusions** (2007, Napalm) — Polish black metal
-- **Vader - XXV** (2008, Nuclear Blast) — Anniversary album
+- **Vader - XXV** (2008, Regain) — Anniversary album
 - **Dimmu Borgir - Abrahadabra** (2010, Nuclear Blast) — Full orchestra production
-- **Vader - Welcome to the Morbid Reich** (2011, Nuclear Blast) — Thrash-influenced death metal
-- **Vader - Tibi et Igni** (2014, Nuclear Blast) — Final album with Daray
 - **Dimmu Borgir - Forces of the Northern Night** (2017, Nuclear Blast) — Live with orchestra
 - **Dimmu Borgir - Eonian** (2018, Nuclear Blast) — Most recent studio album
 
@@ -222,4 +220,4 @@ Dated brand-endorsement timeline: [Daray's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

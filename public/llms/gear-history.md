@@ -708,9 +708,9 @@ Danny Carey's mid-1990s setup for Tool's defining Undertow and Aenima era — on
 
 ## Daray — Vader
 
-**Active:** 2004–present | **Iconic era:** Welcome to the Morbid Reich (2011)
+**Active:** 2004–present | **Iconic era:** 2011 setup (no album)
 
-Daray's 2011 setup behind Vader's Welcome to the Morbid Reich — recorded years after his four-year tenure (2004-2008) with Poland's most internationally recognized death metal band — documents the gear behind one of extreme metal's most technically demanding drummers.
+Daray's 2011 setup — three years after his four-year tenure (2004-2008) with Vader, Poland's most internationally recognized death metal band — documents the gear behind one of extreme metal's most technically demanding drummers.
 
 ### Vader Era Begins (2004)
 
@@ -735,10 +735,10 @@ Daray's 2011 setup behind Vader's Welcome to the Morbid Reich — recorded years
 
 **Price Evolution:**
 - 2004: $2,500 (Vader Era Begins) — Joined Vader, Poland's most internationally recognized death metal band
-- 2011: $6,143 (Original Purchase) — Welcome to the Morbid Reich recorded — Pearl Reference Pure / Paiste RUDE setup reaches its definitive Vader-era configuration
+- 2011: $6,143 (Original Purchase) — Pearl Reference Pure / Paiste RUDE setup, three years after leaving Vader
 - 2014: $6,800 (Kit Switch to Tama) — Switched from Pearl Reference Pure to a Tama Starclassic Performer B/B kit in Piano Black; Paiste cymbals and Pearl Demon Drive pedal carried forward unchanged
 - 2018: $7,200 (Eonian Era (Dimmu Borgir)) — Tama Starclassic Performer B/B kit powers full-time Dimmu Borgir tenure after leaving Vader in 2008
-- 2026: $8,948 (Current adjusted) — Inflation-adjusted value of the 2011 Welcome to the Morbid Reich-era Pearl Reference Pure setup (superseded by the Tama Starclassic Performer B/B kit Daray has played since 2014)
+- 2026: $8,948 (Current adjusted) — Inflation-adjusted value of the 2011 Pearl Reference Pure setup (superseded by the Tama Starclassic Performer B/B kit Daray has played since 2014)
 
 **Sources:**
 - Pearl Reference Pure Catalog (2011)
@@ -3099,7 +3099,7 @@ Waltteri Väyrynen's setup around Opeth's The Last Will and Testament (2024) —
 | Chris Turner | Hikari (2017) | $5,042 | ~$6,739 |
 | Daniel Erlandsson | Wages of Sin (2001) | $5,188 | ~$9,597 |
 | Danny Carey | Undertow (1993) / Aenima (1996) | $4,595 | ~$10,157 |
-| Daray | Welcome to the Morbid Reich (2011) | $6,143 | ~$8,948 |
+| Daray | 2011 setup (no album) | $6,143 | ~$8,948 |
 | Dave Lombardo | Reign in Blood (1986) | $4,836 | ~$14,455 |
 | Derek Roddy | Hate Eternal: I, Monarch (2005) | $10,000 | ~$16,774 |
 | Dirk Verbeuren | The Sick, the Dying... and the Dead! (2022) | $10,800 | ~$12,088 |

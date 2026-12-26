@@ -51,7 +51,7 @@ The 2002 China completes the setup with a trash-attack accent piece for aggressi
 
 ## Daray: Orchestral Precision Meets Extreme Metal Speed
 
-Daray occupies a rare position in extreme metal drumming: a player whose technique is validated at both ends of the spectrum — pure death metal speed and brutality in Vader, symphonic orchestral precision in Dimmu Borgir. The same physical toolkit that drove his work on Vader's Welcome to the Morbid Reich powers his performance on Dimmu Borgir's Abrahadabra alongside a full symphony orchestra and choir. That range is not accidental; it is the product of a technical foundation broad enough to handle whatever context demands.
+Daray occupies a rare position in extreme metal drumming: a player whose technique is validated at both ends of the spectrum — pure death metal speed and brutality in Vader, symphonic orchestral precision in Dimmu Borgir. The same physical toolkit that drove his work on Vader's Impressions in Blood (2006) powers his performance on Dimmu Borgir's Abrahadabra alongside a full symphony orchestra and choir. That range is not accidental; it is the product of a technical foundation broad enough to handle whatever context demands.
 
 His current gear reflects this dual requirement at every component:
 
@@ -63,7 +63,7 @@ His current gear reflects this dual requirement at every component:
 
 For drummers studying the intersection of technical extreme metal and theatrical spectacle, Daray's approach is the clearest example of what that intersection requires: not just the speed to play blast beats at death metal tempos, but the dynamic control and precision timing to lock with fixed orchestral arrangements while doing it. The Tama Starclassic Performer B/B and Paiste cymbal combination provides the sonic foundation; the Demon Drive pedal provides the double-kick engine; the technique and timing is entirely Daray.
 
-Study Abrahadabra's "Gateways" for the orchestral integration context — recorded on his earlier Pearl kit before the 2014 switch to Tama. Study Vader's Welcome to the Morbid Reich for the pure death metal application of the same physical technique. Study both to understand how a player at Daray's level builds a single technical foundation capable of serving radically different musical contexts.
+Study Abrahadabra's "Gateways" for the orchestral integration context — recorded on his earlier Pearl kit before the 2014 switch to Tama. Study Vader's Impressions in Blood (2006) for the pure death metal application of the same physical technique. Study both to understand how a player at Daray's level builds a single technical foundation capable of serving radically different musical contexts.
 
 For deeper exploration:
 - **Full drummer profile**: [Daray at MetalForge](/drummer/daray)
@@ -115,4 +115,4 @@ A: Daray joined Dimmu Borgir in 2008, replacing legendary Norwegian drummer Hell
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

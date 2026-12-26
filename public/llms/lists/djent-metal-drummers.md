@@ -1,6 +1,6 @@
 # Top 10 Djent Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/djent-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/djent-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest djent metal drummers of all time. Tomas Haake, Matt Halpern, Matt G
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Tomas Haake, Matt Halpern, Matt Garstka, Alex Bent, Drummer #62, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Tomas Haake, Matt Halpern, Matt Garstka, Alex Bent, Matt Greiner, and more.
 
 ### 1. Tomas Haake
 
@@ -56,13 +56,15 @@ Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #4 for: trivium's moder
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
-### 5. Drummer #62
+### 5. Matt Greiner
 
-**Band:** Unknown
+**Band:** August Burns Red
 **Highlight:** August Burns Red's jazz-informed djent metalcore
 **Why ranked here:** Matt Greiner's jazz-influenced dynamics and technical precision with August Burns Red place him at the metalcore end of djent's rhythmic spectrum, where breakdown-heavy songwriting meets syncopated, guitar-locked drumming
 
-Drummer #62 (Unknown) earns rank #5 for: august burns red's jazz-informed djent metalcore. Matt Greiner's jazz-influenced dynamics and technical precision with August Burns Red place him at the metalcore end of djent's rhythmic spectrum, where breakdown-heavy songwriting meets syncopated, guitar-locked drumming.
+Matt Greiner (August Burns Red) earns rank #5 for: august burns red's jazz-informed djent metalcore. Matt Greiner's jazz-influenced dynamics and technical precision with August Burns Red place him at the metalcore end of djent's rhythmic spectrum, where breakdown-heavy songwriting meets syncopated, guitar-locked drumming.
+
+Full drummer profile: [Matt Greiner on MetalForge](https://metalforge.io/drummer/matt-greiner)
 
 ### 6. Jay Weinberg
 
@@ -74,15 +76,15 @@ Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #6 for: slipknot and su
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
-### 7. Navene Koperweis
+### 7. Morgan Ågren
 
-**Band:** Entheos / ex-Animals as Leaders
+**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
 **Highlight:** Direct lineage to djent's guitar-tone originator
 **Why ranked here:** Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name
 
-Navene Koperweis (Entheos / ex-Animals as Leaders) earns rank #7 for: direct lineage to djent's guitar-tone originator. Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name.
+Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #7 for: direct lineage to djent's guitar-tone originator. Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name.
 
-Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/drummer/navene-koperweis)
+Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
 ### 8. Mario Duplantier
 
@@ -148,4 +150,4 @@ A: Djent drummers favor kits and cymbals that deliver clear articulation at comp
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

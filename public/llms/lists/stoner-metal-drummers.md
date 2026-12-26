@@ -1,6 +1,6 @@
 # Top 10 Stoner Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/stoner-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/stoner-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest stoner metal drummers and their closely related psychedelic, groove
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Danny Carey, Vinnie Paul, Ray Luzier, Art Cruz, Brann Dailor, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Danny Carey, Vinnie Paul, Ray Luzier, Shannon Larkin, Brann Dailor, and more.
 
 ### 1. Danny Carey
 
@@ -46,15 +46,15 @@ Ray Luzier (Korn) earns rank #3 for: session pedigree in blues-rock's stoner-adj
 
 Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/ray-luzier)
 
-### 4. Art Cruz
+### 4. Shannon Larkin
 
-**Band:** Lamb of God
+**Band:** Godsmack / Ugly Kid Joe
 **Highlight:** Godsmack's fuzzy, riff-first hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness.
 
-Art Cruz (Lamb of God) earns rank #4 for: godsmack's fuzzy, riff-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness..
+Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: godsmack's fuzzy, riff-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness..
 
-Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
+Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 5. Brann Dailor
 
@@ -66,15 +66,15 @@ Brann Dailor (Mastodon) earns rank #5 for: mastodon's early sludge-stoner founda
 
 Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer/brann-dailor)
 
-### 6. Alex Bent
+### 6. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's tribal, down-tuned groove
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins.
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #6 for: sepultura's tribal, down-tuned groove. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins..
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #6 for: sepultura's tribal, down-tuned groove. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins..
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 7. Gene Hoglan
 
@@ -150,4 +150,4 @@ A: Kyuss is universally credited as stoner metal's founding band, its Palm Deser
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

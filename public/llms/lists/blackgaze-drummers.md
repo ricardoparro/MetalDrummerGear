@@ -1,6 +1,6 @@
 # Top 10 Blackgaze Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackgaze-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackgaze-drummers)
 
 ---
 
@@ -96,13 +96,15 @@ Gavin Harrison (Porcupine Tree / King Crimson) earns rank #8 for: porcupine tree
 
 Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drummer/gavin-harrison)
 
-### 9. Drummer #40
+### 9. Ryan Van Poederooyen
 
-**Band:** Unknown
+**Band:** Devin Townsend Project
 **Highlight:** Devin Townsend Project — ambient-to-extreme dynamic mastery
 **Why ranked here:** Ryan Van Poederooyen's Devin Townsend Project drumming spans the full distance from ambient, near-silent passages to full-throttle extreme metal within Devin Townsend's famously expansive song structures, a dynamic range that mirrors blackgaze's own commitment to moving between hazy atmosphere and blast-beat ferocity without either mode feeling like a compromise. Ryan Van Poederooyen earns rank #9 for sustained dynamic range across extreme-to-ambient territory.
 
-Drummer #40 (Unknown) earns rank #9 for: devin townsend project — ambient-to-extreme dynamic mastery. Ryan Van Poederooyen's Devin Townsend Project drumming spans the full distance from ambient, near-silent passages to full-throttle extreme metal within Devin Townsend's famously expansive song structures, a dynamic range that mirrors blackgaze's own commitment to moving between hazy atmosphere and blast-beat ferocity without either mode feeling like a compromise. Ryan Van Poederooyen earns rank #9 for sustained dynamic range across extreme-to-ambient territory..
+Ryan Van Poederooyen (Devin Townsend Project) earns rank #9 for: devin townsend project — ambient-to-extreme dynamic mastery. Ryan Van Poederooyen's Devin Townsend Project drumming spans the full distance from ambient, near-silent passages to full-throttle extreme metal within Devin Townsend's famously expansive song structures, a dynamic range that mirrors blackgaze's own commitment to moving between hazy atmosphere and blast-beat ferocity without either mode feeling like a compromise. Ryan Van Poederooyen earns rank #9 for sustained dynamic range across extreme-to-ambient territory..
+
+Full drummer profile: [Ryan Van Poederooyen on MetalForge](https://metalforge.io/drummer/ryan-van-poederooyen)
 
 ### 10. Danny Carey
 
@@ -148,4 +150,4 @@ A: Alcest is widely credited as blackgaze's founding band, pioneering the fusion
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

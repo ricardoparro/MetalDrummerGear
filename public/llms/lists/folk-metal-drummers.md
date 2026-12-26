@@ -1,6 +1,6 @@
 # Top 10 Folk Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/folk-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/folk-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest folk metal drummers and their closely related Scandinavian melodic 
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Jocke Wallgren, Eloy Casagrande, Alex Bent, Danny Carey, Navene Koperweis, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Jocke Wallgren, Eloy Casagrande, Igor Cavalera, Danny Carey, Morgan Ågren, and more.
 
 ### 1. Jocke Wallgren
 
@@ -36,15 +36,15 @@ Eloy Casagrande (Sepultura / Slipknot) earns rank #2 for: sepultura's continuing
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
-### 3. Alex Bent
+### 3. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's founding tribal folk-metal fusion
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms and instrumentation with thrash and death metal, a folk-and-extreme-metal fusion that predates and parallels European folk metal's own combination of traditional instrumentation and metal aggression
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #3 for: sepultura's founding tribal folk-metal fusion. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms and instrumentation with thrash and death metal, a folk-and-extreme-metal fusion that predates and parallels European folk metal's own combination of traditional instrumentation and metal aggression.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #3 for: sepultura's founding tribal folk-metal fusion. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms and instrumentation with thrash and death metal, a folk-and-extreme-metal fusion that predates and parallels European folk metal's own combination of traditional instrumentation and metal aggression.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 4. Danny Carey
 
@@ -56,15 +56,15 @@ Danny Carey (Tool) earns rank #4 for: tool's world-music-informed polyrhythmic f
 
 Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/danny-carey)
 
-### 5. Navene Koperweis
+### 5. Morgan Ågren
 
-**Band:** Entheos / ex-Animals as Leaders
+**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
 **Highlight:** Sweden's folk-rock fusion lineage
 **Why ranked here:** Morgan Ågren's work with Swedish progressive rock band Kaipa — a group explicitly rooted in folk-influenced melodic songwriting — places him within the same Swedish folk-fusion musical tradition that produced folk metal's Nordic epicenter, bridging progressive rock's folk instincts and extreme metal's Gothenburg scene
 
-Navene Koperweis (Entheos / ex-Animals as Leaders) earns rank #5 for: sweden's folk-rock fusion lineage. Morgan Ågren's work with Swedish progressive rock band Kaipa — a group explicitly rooted in folk-influenced melodic songwriting — places him within the same Swedish folk-fusion musical tradition that produced folk metal's Nordic epicenter, bridging progressive rock's folk instincts and extreme metal's Gothenburg scene.
+Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #5 for: sweden's folk-rock fusion lineage. Morgan Ågren's work with Swedish progressive rock band Kaipa — a group explicitly rooted in folk-influenced melodic songwriting — places him within the same Swedish folk-fusion musical tradition that produced folk metal's Nordic epicenter, bridging progressive rock's folk instincts and extreme metal's Gothenburg scene.
 
-Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/drummer/navene-koperweis)
+Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
 ### 6. Daniel Erlandsson
 
@@ -150,4 +150,4 @@ A: Skyclad is widely credited as folk metal's British originator, fusing thrash 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

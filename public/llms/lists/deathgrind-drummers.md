@@ -1,6 +1,6 @@
 # Top 10 Deathgrind Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathgrind-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathgrind-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest deathgrind drummers of all time. Pete Sandoval, Kevin Talley, Danny
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Pete Sandoval, Kevin Talley, Drummer #68, Morgan Ågren, Paul Mazurkiewicz, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Pete Sandoval, Kevin Talley, Drummer #68, Flo Mounier, Paul Mazurkiewicz, and more.
 
 ### 1. Pete Sandoval
 
@@ -44,15 +44,15 @@ Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer
 
 Drummer #68 (Unknown) earns rank #3 for: napalm death — deathgrind's 30-year rhythmic evolution and the genre's most enduring partnership. Danny Herrera joined Napalm Death in 1991 and sustained the band through three decades of grindcore-to-deathgrind evolution — from "Utopia Banished" through "Apex Predator — Easy Meat" and "Throes of Joy in the Jaws of Defeatism," adapting the band's rhythmic vocabulary from pure grindcore brutality toward deathgrind's more compositionally developed hybrid. His 30+ year longevity serving grindcore's most famous band across the genre's entire deathgrind development is unique in extreme metal.
 
-### 4. Morgan Ågren
+### 4. Flo Mounier
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Cryptopsy
 **Highlight:** Cryptopsy — brutal deathgrind's technical ceiling and gravity blast innovation
 **Why ranked here:** Flo Mounier's Cryptopsy work on "None So Vile" (1996) pushed brutal deathgrind's technical ceiling higher than any contemporary — his gravity blast innovation executing blast beats through a one-handed stick-rebound technique at sustained extreme speeds, combined with the album's compositional sophistication, created deathgrind's most technically studied document. "None So Vile" remains required listening for any drummer approaching brutal deathgrind's technical demands, and Mounier's acoustic-only approach (no electronic triggers) remains a point of principle throughout his career
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #4 for: cryptopsy — brutal deathgrind's technical ceiling and gravity blast innovation. Flo Mounier's Cryptopsy work on "None So Vile" (1996) pushed brutal deathgrind's technical ceiling higher than any contemporary — his gravity blast innovation executing blast beats through a one-handed stick-rebound technique at sustained extreme speeds, combined with the album's compositional sophistication, created deathgrind's most technically studied document. "None So Vile" remains required listening for any drummer approaching brutal deathgrind's technical demands, and Mounier's acoustic-only approach (no electronic triggers) remains a point of principle throughout his career.
+Flo Mounier (Cryptopsy) earns rank #4 for: cryptopsy — brutal deathgrind's technical ceiling and gravity blast innovation. Flo Mounier's Cryptopsy work on "None So Vile" (1996) pushed brutal deathgrind's technical ceiling higher than any contemporary — his gravity blast innovation executing blast beats through a one-handed stick-rebound technique at sustained extreme speeds, combined with the album's compositional sophistication, created deathgrind's most technically studied document. "None So Vile" remains required listening for any drummer approaching brutal deathgrind's technical demands, and Mounier's acoustic-only approach (no electronic triggers) remains a point of principle throughout his career.
 
-Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
+Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/flo-mounier)
 
 ### 5. Paul Mazurkiewicz
 
@@ -144,4 +144,4 @@ A: Deathgrind drumming's gear requirements prioritize extreme speed and enduranc
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

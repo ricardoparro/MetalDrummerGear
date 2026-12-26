@@ -1,6 +1,6 @@
 # Top 10 Death-Doom Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-doom-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-doom-metal-drummers)
 
 ---
 
@@ -106,15 +106,15 @@ Kevin Talley (Dying Fetus / Misery Index) earns rank #9 for: six feet under's de
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
-### 10. Alex Bent
+### 10. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's tribal, down-tuned heaviness
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary.
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #10 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary..
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #10 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary..
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ---
 
@@ -150,4 +150,4 @@ A: Paradise Lost's "Gothic" (1991) and My Dying Bride's "Turn Loose the Swans" (
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

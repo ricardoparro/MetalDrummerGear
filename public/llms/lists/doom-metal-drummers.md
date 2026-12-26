@@ -1,6 +1,6 @@
 # Top 10 Doom Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/doom-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/doom-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest doom metal drummers and their closely related sludge, groove, and c
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Brann Dailor, Mario Duplantier, Alex Bent, Art Cruz, Vinnie Paul, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Brann Dailor, Mario Duplantier, Igor Cavalera, Shannon Larkin, Vinnie Paul, and more.
 
 ### 1. Brann Dailor
 
@@ -36,25 +36,25 @@ Mario Duplantier (Gojira) earns rank #2 for: gojira's crushing, earth-shaking we
 
 Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/drummer/mario-duplantier)
 
-### 3. Alex Bent
+### 3. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's tribal, down-tuned heaviness
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #3 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage.
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #3 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage.
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
-### 4. Art Cruz
+### 4. Shannon Larkin
 
-**Band:** Lamb of God
+**Band:** Godsmack / Ugly Kid Joe
 **Highlight:** Godsmack's sludgy, groove-first hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation
 
-Art Cruz (Lamb of God) earns rank #4 for: godsmack's sludgy, groove-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation.
+Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: godsmack's sludgy, groove-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation.
 
-Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
+Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 5. Vinnie Paul
 
@@ -96,15 +96,15 @@ Daray (Dimmu Borgir / Vader) earns rank #8 for: dimmu borgir's orchestral, doom-
 
 Full drummer profile: [Daray on MetalForge](https://metalforge.io/drummer/daray)
 
-### 9. Arin Ilejay
+### 9. Raymond Herrera
 
-**Band:** ex-Avenged Sevenfold
+**Band:** Fear Factory / Brujeria
 **Highlight:** Fear Factory's mechanical, industrial-doom crush
 **Why ranked here:** Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens
 
-Arin Ilejay (ex-Avenged Sevenfold) earns rank #9 for: fear factory's mechanical, industrial-doom crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens.
+Raymond Herrera (Fear Factory / Brujeria) earns rank #9 for: fear factory's mechanical, industrial-doom crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens.
 
-Full drummer profile: [Arin Ilejay on MetalForge](https://metalforge.io/drummer/arin-ilejay)
+Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 10. Danny Carey
 
@@ -150,4 +150,4 @@ A: Black Sabbath is universally credited as doom metal's founding band, with Bil
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

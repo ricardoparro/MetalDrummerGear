@@ -1,6 +1,6 @@
 # Top 10 Blackened Thrash Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackened-thrash-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackened-thrash-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest blackened thrash metal drummers and their closely related black met
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Hellhammer, Dave Lombardo, Inferno, Raymond Herrera, Daray, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Hellhammer, Dave Lombardo, Inferno, Drummer #63, Daray, and more.
 
 ### 1. Hellhammer
 
@@ -46,15 +46,13 @@ Inferno (Behemoth) earns rank #3 for: behemoth's blackened extremity and mechani
 
 Full drummer profile: [Inferno on MetalForge](https://metalforge.io/drummer/inferno)
 
-### 4. Raymond Herrera
+### 4. Drummer #63
 
-**Band:** Fear Factory / Brujeria
+**Band:** Unknown
 **Highlight:** Slayer and Testament's thrash velocity standard
 **Why ranked here:** Paul Bostaph's work across Slayer, Testament, Forbidden, and Exodus represents thrash metal's technical velocity standard at its most consistently ferocious — his precise, high-speed double bass on Slayer's "Divine Intervention" (1994) carries the same raw aggression and breakneck tempo that blackened thrash's thrash-descended half requires. Paul Bostaph earns rank #4 for a career spanning thrash metal's most extremity-focused bands.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #4 for: slayer and testament's thrash velocity standard. Paul Bostaph's work across Slayer, Testament, Forbidden, and Exodus represents thrash metal's technical velocity standard at its most consistently ferocious — his precise, high-speed double bass on Slayer's "Divine Intervention" (1994) carries the same raw aggression and breakneck tempo that blackened thrash's thrash-descended half requires. Paul Bostaph earns rank #4 for a career spanning thrash metal's most extremity-focused bands..
-
-Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
+Drummer #63 (Unknown) earns rank #4 for: slayer and testament's thrash velocity standard. Paul Bostaph's work across Slayer, Testament, Forbidden, and Exodus represents thrash metal's technical velocity standard at its most consistently ferocious — his precise, high-speed double bass on Slayer's "Divine Intervention" (1994) carries the same raw aggression and breakneck tempo that blackened thrash's thrash-descended half requires. Paul Bostaph earns rank #4 for a career spanning thrash metal's most extremity-focused bands..
 
 ### 5. Daray
 
@@ -86,15 +84,15 @@ Pete Sandoval (Morbid Angel) earns rank #7 for: terrorizer and morbid angel's gr
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
-### 8. Alex Bent
+### 8. Igor Cavalera
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** Sepultura / Cavalera Conspiracy
 **Highlight:** Sepultura's blackened thrash origins
 **Why ranked here:** Igor Cavalera co-founded Sepultura, and the band's earliest recordings — "Bestial Devastation" and "Morbid Visions" (1985–86) — are widely cited as foundational blackened thrash documents, fusing raw black metal atmosphere and Satanic imagery with thrash metal's breakneck velocity before the band evolved toward death and groove metal on later albums. Igor Cavalera earns rank #8 for drumming on some of blackened thrash's actual genre-founding recordings, not merely an adjacent lineage.
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #8 for: sepultura's blackened thrash origins. Igor Cavalera co-founded Sepultura, and the band's earliest recordings — "Bestial Devastation" and "Morbid Visions" (1985–86) — are widely cited as foundational blackened thrash documents, fusing raw black metal atmosphere and Satanic imagery with thrash metal's breakneck velocity before the band evolved toward death and groove metal on later albums. Igor Cavalera earns rank #8 for drumming on some of blackened thrash's actual genre-founding recordings, not merely an adjacent lineage..
+Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #8 for: sepultura's blackened thrash origins. Igor Cavalera co-founded Sepultura, and the band's earliest recordings — "Bestial Devastation" and "Morbid Visions" (1985–86) — are widely cited as foundational blackened thrash documents, fusing raw black metal atmosphere and Satanic imagery with thrash metal's breakneck velocity before the band evolved toward death and groove metal on later albums. Igor Cavalera earns rank #8 for drumming on some of blackened thrash's actual genre-founding recordings, not merely an adjacent lineage..
 
-Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
+Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 9. Lars Ulrich
 
@@ -150,4 +148,4 @@ A: Venom is universally credited as blackened thrash's founding band, its 1982 a
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

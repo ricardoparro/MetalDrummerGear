@@ -1,6 +1,6 @@
 # Top 10 Grindcore Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/grindcore-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/grindcore-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The fastest grindcore drummers of all time. Pete Sandoval, Flo Mounier, Kevin Ta
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Pete Sandoval, Morgan Ågren, Kevin Talley, Derek Roddy, George Kollias, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Pete Sandoval, Flo Mounier, Kevin Talley, Derek Roddy, George Kollias, and more.
 
 ### 1. Pete Sandoval
 
@@ -26,15 +26,15 @@ Pete Sandoval (Morbid Angel) earns rank #1 for: terrorizer and morbid angel's gr
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
-### 2. Morgan Ågren
+### 2. Flo Mounier
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Cryptopsy
 **Highlight:** Cryptopsy's gravity blast innovation
 **Why ranked here:** Flo Mounier's technical death metal work with Cryptopsy since 1992, especially on "None So Vile," pushed blast beat speed and complexity to levels grindcore drummers still measure themselves against, cementing him as one of extreme metal's most technically proficient percussionists
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #2 for: cryptopsy's gravity blast innovation. Flo Mounier's technical death metal work with Cryptopsy since 1992, especially on "None So Vile," pushed blast beat speed and complexity to levels grindcore drummers still measure themselves against, cementing him as one of extreme metal's most technically proficient percussionists.
+Flo Mounier (Cryptopsy) earns rank #2 for: cryptopsy's gravity blast innovation. Flo Mounier's technical death metal work with Cryptopsy since 1992, especially on "None So Vile," pushed blast beat speed and complexity to levels grindcore drummers still measure themselves against, cementing him as one of extreme metal's most technically proficient percussionists.
 
-Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
+Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/flo-mounier)
 
 ### 3. Kevin Talley
 
@@ -86,15 +86,15 @@ Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #7 for: cross
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
-### 8. Igor Cavalera
+### 8. Richard Christy
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Death / Iced Earth
 **Highlight:** Death and Charred Walls of the Damned technical extremity
 **Why ranked here:** Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #8 for: death and charred walls of the damned technical extremity. Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on.
+Richard Christy (Death / Iced Earth) earns rank #8 for: death and charred walls of the damned technical extremity. Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on.
 
-Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
+Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 9. Gene Hoglan
 
@@ -150,4 +150,4 @@ A: Grindcore's extreme tempos demand lightweight, direct-drive double pedals and
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

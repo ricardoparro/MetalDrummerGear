@@ -1,6 +1,6 @@
 # Top 10 War Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/war-metal-drummers)
+> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/war-metal-drummers)
 
 ---
 
@@ -106,15 +106,15 @@ Hannes Grossmann (Obscura / Necrophagist) earns rank #9 for: obscura's technical
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
-### 10. Morgan Ågren
+### 10. Flo Mounier
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Cryptopsy
 **Highlight:** Cryptopsy's "None So Vile" brutal extremity
 **Why ranked here:** Flo Mounier's technical death metal drumming on Cryptopsy's "None So Vile" pushed blast beat speed and chaotic brutality to levels that helped define what physically extreme drumming could sound like, a direct precursor to war metal's uncompromising velocity
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #10 for: cryptopsy's "none so vile" brutal extremity. Flo Mounier's technical death metal drumming on Cryptopsy's "None So Vile" pushed blast beat speed and chaotic brutality to levels that helped define what physically extreme drumming could sound like, a direct precursor to war metal's uncompromising velocity.
+Flo Mounier (Cryptopsy) earns rank #10 for: cryptopsy's "none so vile" brutal extremity. Flo Mounier's technical death metal drumming on Cryptopsy's "None So Vile" pushed blast beat speed and chaotic brutality to levels that helped define what physically extreme drumming could sound like, a direct precursor to war metal's uncompromising velocity.
 
-Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
+Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/flo-mounier)
 
 ---
 
@@ -150,4 +150,4 @@ A: War metal's closest analogues favor gear built for raw, punishing extremity. 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*

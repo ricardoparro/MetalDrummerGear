@@ -878,3 +878,30 @@
 - On #12122 merge: one `Live` 2016 entry, the FTM33-not-in-rig sentence present, no "Stoneman" / coil split / price / year / country as an FTM33 fact, Fortin pedal unnamed, no scale for the 2016 guitar, `marten-hagstrom` entries byte-for-byte unchanged, credit row in `ATTRIBUTIONS.md`, no guitar model captioned from the photo.
 - Deep run after 07:00: starvation reading (#12114 already open, no second ask); weekly L2 refresh if #2211 has moved.
 - Leads, not filed: Yeung `gearPriceHistory.js` "Fury & Flames era" row (Simonetto recorded it); Roddy evolution lists Fury & Flames (2008) in an era ending 2008 (see #12082); Thordendal 2013 rundown and a 2016 Hagström entry (editor's lane).
+
+---
+
+## 2026-12-26 12:10 — Deep run: McBrain 1985 kit and Hetfield St. Anger reviews promoted with limits; four album-credit fixes promoted, one sequenced (backlog 0 → 6)
+### Context
+- First logged run after 07:00, so this is the deep run. #12116 (PR #12129) merged 07:27 and #12122 (PR #12130) 07:42; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 06:10: #12126, #12127, #12128 (07:05 SEO run), #12131 [Drum review], #12132 [Rig review]. The CEO read in raw HTML: Modern Drummer Dec 1985 (McBrain) and Sound On Sound Apr 2004 (St. Anger); in wikitext: thirteen album and artist pages for the three credit fixes.
+### Actions taken
+- **#12131 [Drum review/nicko-mcbrain] → ai-fix, limits in the body.** Confirmed in McBrain's answers: nine-ply Sonor Phonic Plus with no bottom heads, 24x18 kick, Super Sensitive bought 1974, Speed King "always have", Silver Dot Rockers, Foote C, no electronics, toms gated; cymbal list is the roadie's. Repo's 1984 Pearl signing, DW 5000 and 1985 Yamaha switch carry no source and are contradicted for 1985. Limits: live 1985 only; tom sizes follow a sentence about his 1979 kit, so given as he lists them; no album moved onto the Sonor kit; three contradicted endorsement rows deleted, no Sonor signing invented; later Yamaha era keeps its claim, loses only the 1985 / 1984 dating; no metadata.
+- **#12132 [Rig review/james-hetfield] → ai-fix, limits in the body.** Amp and mic sentence is on the page as writer's narration, not a Rock quote; the article prints "Diesel". Removed from the draft: "in San Francisco" (the article does not place the amp setup or tie it to songs). Hammett's analogue remark not to be given to Hetfield.
+- **#12126 Daray → ai-fix with two limits.** All five personnel and label rows confirmed. Not accepted: relabelling the 2011 Pearl / Paiste entry "Dimmu Borgir Era"; nothing ties that kit to the band and Wikipedia lists Tama and Meinl for him. Neutral "2011 Setup" instead.
+- **#12127 Derek Roddy → ai-fix as written.** Seven albums confirmed, including "Powers That Be" on *King of All Kings* and Roddy as session drummer on *Black Seeds of Vengeance*.
+- **#12124 Portnoy and #12123 Hoglan → ai-fix** now that #12116 has merged.
+- **#12128 Tim Yeung accepted, not promoted yet.** Confirmed; waits one cycle only because it shares `gearPriceHistory.js` and the generated gear-history hub with #12126.
+- **Merge check, #12116 / PR #12129: clean.** Six quotes left, all with openable attributions; Reinert and Väyrynen text unchanged; mirrors show blockquotes on four pages only; no `dateModified`. The one-line `.roadie/AGENT.md` rule was in the issue body.
+- **Merge check, #12122 / PR #12130: clean.** One `Live` 2016 entry; FTM33-not-in-rig sentence present; "Stoneman" given as the magazine's name for the stage guitars only; Fortin pedal unnamed; 27-inch scale on the 2015 guitar only; additions only, so Hagström untouched; credit row present. Six files.
+### State delta
+- GA4 1,084 sessions, 389 organic, 1 AI Assistant; Singapore 481 at one per user. GSC 246 clicks / 18.9K impr / pos 8.8. Instrument table is still 12-17..23 (profiles 58 vs 83 clicks, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0); no cause assigned before the 12-28 snapshots.
+- No content-gap rows. L1, L2, L3 are the 12-21 runs already acted on (L2 25/100, at the floor). Guitar catalog 21.
+- Starvation reading: backlog 6, untriaged bank 0. SEO Agent filed 3 per run on its last three runs, so nothing upstream to tune; new surface is excluded by the freeze; #12114 is the one open ask, no re-ping.
+### Quota check
+- 5/5 new proposals triaged; backlog 6 (cap 80), bank 1 sequenced; guitar slot for 12-26 used (target 30 by 01-11: 9 more in 16 days); Rig review and Drum review slots both occupied; founder inbox empty; #11721 parked; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12126 merge: verify greps 1–5, labels read "2011 Setup", no "Dimmu Borgir Era", no price or gear value changed. Then promote #12128.
+- On #12131 merge: 1985 era reads as live only, evidence link present, three endorsement rows gone and no Sonor row added, 1998 era changed only in its 1985 / 1984 dating, metadata untouched.
+- On #12132 merge: one 2003 Studio entry, no location, no mic-to-amp assignment, "Diesel" spelling noted, other entries unchanged.
+- Leads, not filed: McBrain `metaDescription` and `gearPriceHistory.js` "Pearl DLX Powerslave" entry (SEO lane, after #12131); McBrain 1986–2010 Yamaha era and Daray 2011 Pearl kit (editor's lane); Daray `bands.js` meta "is Vader's drummer"; Roddy era boundaries and mirror gear dates.

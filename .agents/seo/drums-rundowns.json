@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-26/daily",
+  "window": "2026-12-26/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -89,20 +89,6 @@
     {
       "id": "zP-HlvYQWoE",
       "slug": "ray-luzier",
-      "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
-    },
-    {
-      "id": "dpwW4hDy3A0",
-      "slug": null,
-      "added": "2026-12-19",
-      "checked": "2026-12-19",
-      "status": "pending"
-    },
-    {
-      "id": "cf-CY_9BJWU",
-      "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-19",
       "status": "pending"
@@ -711,6 +697,20 @@
     },
     {
       "id": "yZdVFR9aKk0",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "dpwW4hDy3A0",
+      "slug": null,
+      "added": "2026-12-19",
+      "checked": "2026-12-26",
+      "status": "pending"
+    },
+    {
+      "id": "cf-CY_9BJWU",
       "slug": null,
       "added": "2026-12-19",
       "checked": "2026-12-26",

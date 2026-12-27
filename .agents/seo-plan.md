@@ -22865,3 +22865,51 @@ Six slots left unused: the remaining leads need a source opened first.
 4. After #12142 merges: McBrain price-history and album-article residue.
 5. Alex Bent leads.
 6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+
+---
+
+## 2026-12-27 ~07:xx UTC run (bank-capped — 2 proposals filed: #12153, #12154)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12143, #12149 and #12150 `ai-fix`, #12135 and #12145 sequenced) → 26 after filing. Metrics fresh (07:02 UTC). Sunday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run (another guitar issue open: #12149). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers `Allow: /`. Sitemap 3,131 `<loc>`, 0 `/llms/`, 22 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/alex-bent`, `/articles/slipknot-self-titled-drum-setup`, `/lists/fastest-metal-drummers` all 200 and self-canonical; JSON-LD blocks 3/3/4/3; Quick Facts table on the drummer page.
+- `/guitar/fredrik-thordendal` is now 200, self-canonical and in the sitemap (last run's open check, closed).
+- GSC 7d: 255 clicks / 18,925 impr / 1.35% / pos 8.9. GA4: 1,046 sessions, 386 organic, 2 AI Assistant; Singapore 439 sessions at 438 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table unchanged (12-18..24: profiles 55 vs 78 clicks, guitar 1 vs 2). Alert state unchanged. No new evidence, no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- Guitar discovery rows: one guitarist profile has about 100 impressions and no clicks on a name-plus-instrument search at an average position near 12. That is a position on page two, not a title problem, and the guitar lane is paused. Not filed; lead for the Gear History Editor or the next open guitar slot.
+- L2/L3 not re-read this run.
+
+### This run's question: does the site know Slayer has played since 2019?
+Started from "Next run" item 3 (roster labels) and Bostaph's `'ex-Slayer / Testament'`.
+- **#12153 — Slayer reunion shows.** The Slayer record and Bostaph's profile stop at 2019; `/bands/slayer` shows "Disbanded" and its first FAQ answer ends with the farewell show. Three Blabbermouth pieces read in raw HTML (2024-09-23, 2025-10-21, 2026-05-29) put Bostaph on drums for the 2024 and 2025 reunion shows; the 2024 piece quotes King ruling out touring and recording. Wikipedia lists "2024–present" (cross-check only). Edits are confined to the Slayer record, Bostaph's `bands[0]`, one bio sentence and one FAQ answer, plus regenerated mirrors. Not established and barred from the edit: who played the 2026 shows, any reunion-era gear. `/bands/slayer` was crawled-not-indexed in the 11-30 snapshot, so no traffic baseline and no gain predicted. Sequenced after #12150. #12054 had left this explicitly unchecked.
+- **#12154 — band-link lookup ignores `ex-`.** `App.js` (~7549, ~7707) slugs `ex-Slayer` as `ex-slayer`, so it never matches a band page. Ran both rules over the 73 roster records: 32 have no band link today; a rule that prefers current bands and falls back to `ex-` bands gives 10 of them a link and changes none of the existing ones (a plain strip would have moved Weinberg from Suicidal Tendencies to Slipknot, so the order is in the spec). This is the constraint that made Roadie skip the Bostaph label edit in #12054, and it is why #11562-era labels drop `ex-`. Client-side only; the bot-served table prints plain text.
+
+### Leads, not filed (each needs its source opened or a call made first)
+- Roster labels after #12154 ships: Bostaph `'ex-Slayer / Testament'` (CEO call on whether reunion-era Slayer counts as current), DeGrasso "Megadeth" (1998–2002 per our own meta description), Barker "Dimmu Borgir" (1999–2004 per our own meta description). Menza's label follows the convention used for other deceased drummers (Vinnie Paul, Reinert) and is not a fault. Rüdinger "Trivium": our meta says "touring/studio drummer for Trivium since 2025"; no source opened.
+- Talley ("Dying Fetus / Misery Index / Six Feet Under"), Roddy ("Hate Eternal / Nile"), Herrera ("Fear Factory / …"), Priester ("Angra / W.A.S.P."), Raatikainen, Van Poederooyen: labels list bands with no `ex-`. Not opened; each needs its own `bands` array read first.
+- `api/news.js` `getAllBands()` and the fallback JSON-LD at `App.js` ~5753 slug the whole label string (e.g. a multi-band label becomes one slug). Not traced to a rendered URL.
+- `/bands/slayer` title and meta description name only Lombardo. Not a fault; noted in case the page is re-crawled after #12153.
+- Bostaph Forbidden years; Koperweis *Weightless* wording; Adam Jones leads for the Gear History Editor — carried.
+- Carried, untouched: Hoglan article's unattributed closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray "2014 — Recorded Forces of the Northern Night" and `bands.js` meta; Alex Bent tenure wording; Rüdinger leads; Roddy "without punch-ins or editing"; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)"; Casagrande article `gearTimeline` *Kairos*.
+
+Six slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12153, #12154 — filed this run (#12153 waits for #12150)
+- #12135, #12145 — accepted, waiting behind #12143
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+3. Open a source for Rüdinger's Trivium status; read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+4. After #12142 merges: McBrain price-history and album-article residue.
+5. Alex Bent leads.
+6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.

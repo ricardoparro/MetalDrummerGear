@@ -7308,7 +7308,7 @@ The clearest example is "Disciple" from God Hates Us All (2001) — a mid-tempo 
 This guide covers Bostaph's groove-thrash technique, his Pearl Masters Maple Complete (MCX) and Sabian AAX setup from the Repentless era, and the practice approach needed to develop his style.`,
       keyPoints: [
         "Replaced Dave Lombardo in Slayer in 1992; returned 2013 until the band's final show in 2019",
-        "Recorded four Slayer studio albums: Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015)",
+        "Recorded five Slayer studio albums: Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015)",
         "His groove-based thrash approach is distinct from Lombardo's pure aggression",
         "'Disciple' from God Hates Us All won the Grammy for Best Metal Performance in 2002"
       ]

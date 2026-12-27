@@ -39,10 +39,10 @@ Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/
 ### 3. Paul Bostaph
 
 **Band:** ex-Slayer / Testament
-**Highlight:** Testament, Forbidden and Exodus — Bay Area technical thrash pedigree
-**Why ranked here:** Paul Bostaph built his technical reputation across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand
+**Highlight:** Forbidden to Slayer — Bay Area technical thrash pedigree
+**Why ranked here:** Paul Bostaph built his technical reputation with Forbidden before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand
 
-Paul Bostaph (ex-Slayer / Testament) earns rank #3 for: testament, forbidden and exodus — bay area technical thrash pedigree. Paul Bostaph built his technical reputation across Testament, Forbidden and Exodus before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand.
+Paul Bostaph (ex-Slayer / Testament) earns rank #3 for: forbidden to slayer — bay area technical thrash pedigree. Paul Bostaph built his technical reputation with Forbidden before replacing Dave Lombardo in Slayer, bringing a mechanically exact, highly technical approach to "Divine Intervention" and "Diabolus in Musica" that differed from Lombardo's groove-first style without sacrificing any of thrash's technical demand.
 
 Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 

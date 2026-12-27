@@ -8145,7 +8145,7 @@ export const ALBUM_ARTICLES_META = {
     "year": null,
     "genre": "Thrash Metal",
     "title": "What's In Paul Bostaph's Slayer Arsenal",
-    "description": "Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer used from Divine Intervention to the Final World Tour, plus his current Testament setup.",
+    "description": "Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer outside of Dave Lombardo used from Divine Intervention to the Final World Tour, plus his current Testament setup.",
     "ogImage": "/images/drummers/paul-bostaph.webp",
     "datePublished": "2026-03-23",
     "dateModified": "2026-12-22",

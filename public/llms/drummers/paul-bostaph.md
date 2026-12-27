@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/paul-bostaph"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-27"
 ---
 
 # Paul Bostaph — Drum Kit & Gear Setup
@@ -37,9 +37,9 @@ Earlier eras document a gear journey through nearly every major drum brand: a Ta
 
 ## Biography
 
-Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer's longest-serving drummer, holding the drum chair from 1992 to 2001 and again from 2013 until the band's farewell tour ended in 2019. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.
+Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer's longest-serving drummer outside of Dave Lombardo, holding the drum chair across three stints (1992–1996, 1997–2001 and 2013–2019), the last running until the band's farewell tour ended in 2019. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.
 
-Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer overall, having performed on four studio albums and was behind the kit for the band's final world tour and last show in 2019.
+Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer outside of Dave Lombardo, having performed on four studio albums and was behind the kit for the band's final world tour and last show in 2019.
 
 Before Slayer, Bostaph established his reputation in the Bay Area thrash scene with Forbidden and Testament. His powerful, precise drumming style built upon the foundation Dave Lombardo established while adding his own technical flair.
 
@@ -149,15 +149,15 @@ A: Paul Bostaph uses Remo Powerstroke 3, Emperor Coated, and Ambassador drumhead
 
 **Q: What band is Paul Bostaph in?**
 
-A: Paul Bostaph is Slayer's longest-serving drummer, playing with the band from 1992-2001 and 2013-2019. He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).
+A: Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).
 
 **Q: How long did Paul Bostaph play with Slayer?**
 
-A: Paul Bostaph is Slayer's longest-serving drummer, spanning 12 total years across two separate tenures — 1992-2001 and 2013-2019 — and appearing on four studio albums, including Repentless (2015) and the band's final show at the Forum in Los Angeles on November 30, 2019.
+A: Paul Bostaph played with Slayer across three stints — 1992-1996, 1997-2001 and 2013-2019 — making him the band's longest-serving drummer outside of Dave Lombardo, and appearing on four studio albums, including Repentless (2015) and the band's final show at the Forum in Los Angeles on November 30, 2019.
 
 ## Trivia
 
-- Slayer's longest-serving drummer by total years (12 years across two tenures)
+- Slayer's drummer across three stints (1992–1996, 1997–2001, 2013–2019)
 - Played Slayer's final show on November 30, 2019, at the Forum in Los Angeles
 - Only drummer other than Lombardo to record multiple Slayer studio albums
 - Grew up in the San Francisco Bay Area thrash scene
@@ -226,4 +226,4 @@ Dated brand-endorsement timeline: [Paul Bostaph's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

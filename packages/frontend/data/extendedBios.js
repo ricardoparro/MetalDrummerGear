@@ -1373,7 +1373,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
     sections: {
       overview: {
         title: 'Overview',
-        content: `Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer overall, having performed on four studio albums and was behind the kit for the band's final world tour and last show in 2019.
+        content: `Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer outside of Dave Lombardo, having performed on four studio albums and was behind the kit for the band's final world tour and last show in 2019.
 
 Before Slayer, Bostaph established his reputation in the Bay Area thrash scene with Forbidden and Testament. His powerful, precise drumming style built upon the foundation Dave Lombardo established while adding his own technical flair.`
       },
@@ -1439,7 +1439,7 @@ Before Slayer, Bostaph established his reputation in the Bay Area thrash scene w
       trivia: {
         title: 'Trivia & Notes',
         items: [
-          'Slayer\'s longest-serving drummer by total years (12 years across two tenures)',
+          'Slayer\'s drummer across three stints (1992–1996, 1997–2001, 2013–2019)',
           'Played Slayer\'s final show on November 30, 2019, at the Forum in Los Angeles',
           'Only drummer other than Lombardo to record multiple Slayer studio albums',
           'Grew up in the San Francisco Bay Area thrash scene',
@@ -1457,8 +1457,8 @@ Before Slayer, Bostaph established his reputation in the Bay Area thrash scene w
           { q: 'What sticks does Paul Bostaph use?', a: 'Paul Bostaph uses Vater Power 5B drumsticks.' },
           { q: 'What bass drum pedal does Paul Bostaph use?', a: 'Paul Bostaph drives his double bass patterns with a Pearl Eliminator double pedal.' },
           { q: 'What drumheads does Paul Bostaph use?', a: 'Paul Bostaph uses Remo Powerstroke 3, Emperor Coated, and Ambassador drumheads.' },
-          { q: 'What band is Paul Bostaph in?', a: 'Paul Bostaph is Slayer\'s longest-serving drummer, playing with the band from 1992-2001 and 2013-2019. He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).' },
-          { q: 'How long did Paul Bostaph play with Slayer?', a: 'Paul Bostaph is Slayer\'s longest-serving drummer, spanning 12 total years across two separate tenures — 1992-2001 and 2013-2019 — and appearing on four studio albums, including Repentless (2015) and the band\'s final show at the Forum in Los Angeles on November 30, 2019.' }
+          { q: 'What band is Paul Bostaph in?', a: 'Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).' },
+          { q: 'How long did Paul Bostaph play with Slayer?', a: 'Paul Bostaph played with Slayer across three stints — 1992-1996, 1997-2001 and 2013-2019 — making him the band\'s longest-serving drummer outside of Dave Lombardo, and appearing on four studio albums, including Repentless (2015) and the band\'s final show at the Forum in Los Angeles on November 30, 2019.' }
         ]
       },
       sources: {

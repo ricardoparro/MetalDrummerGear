@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-26 · 71 drummers covered
+> Last updated: 2026-12-27 · 71 drummers covered
 
 ---
 
@@ -2435,7 +2435,7 @@ Nicko McBrain's brief but commercially visible association with Pearl Drums coin
 
 **Active:** 1987-present | **Iconic era:** Repentless (2015)
 
-Paul Bostaph's 2015 setup behind Slayer's Repentless — the band's twelfth and final studio album, and Bostaph's first Slayer studio credit since God Hates Us All (2001) following his 2013 return after Dave Lombardo's second departure — captures the gear behind Slayer's longest-serving drummer by total years.
+Paul Bostaph's 2015 setup behind Slayer's Repentless — the band's twelfth and final studio album, and Bostaph's first Slayer studio credit since God Hates Us All (2001) following his 2013 return after Dave Lombardo's second departure — captures the gear behind Slayer's longest-serving drummer outside of Dave Lombardo.
 
 ### Divine Intervention Era (1994)
 

@@ -38,7 +38,7 @@ Paul Bostaph's final Slayer setup used Pearl Masters Maple Complete (MCX) drums 
 
 ## Influence & Legacy
 
-Bostaph is one of the most underrated drummers in thrash metal history — despite recording Slayer's "Divine Intervention," "Undisputed Attitude," "Diabolus in Musica," and "Repentless," and being Slayer's longest-serving drummer by total years (14 years across three stints), he operates permanently in Lombardo's shadow. His consistency and professionalism kept one of metal's most demanding catalogs alive for decades. Dette's contribution was as Testament's touring drummer across two stints rather than as a recording member — he never appeared on a studio album — but his reliability on the road earns him his own place in thrash history beyond his Slayer tenure.
+Bostaph is one of the most underrated drummers in thrash metal history — despite recording Slayer's "Divine Intervention," "Undisputed Attitude," "Diabolus in Musica," and "Repentless," and being Slayer's longest-serving drummer outside of Dave Lombardo (three stints: 1992–1996, 1997–2001, 2013–2019), he operates permanently in Lombardo's shadow. His consistency and professionalism kept one of metal's most demanding catalogs alive for decades. Dette's contribution was as Testament's touring drummer across two stints rather than as a recording member — he never appeared on a studio album — but his reliability on the road earns him his own place in thrash history beyond his Slayer tenure.
 
 ## Verdict
 
@@ -47,7 +47,7 @@ Paul Bostaph and Jon Dette are united by their shared role in one of metal's gre
 ## FAQ
 
 **Q: Who played drums for Slayer besides Dave Lombardo?**
-A: Two drummers replaced Dave Lombardo in Slayer: Paul Bostaph (1992–1996, 1997–2001, 2013–2019), who recorded four studio albums including "Divine Intervention" and "Repentless," and Jon Dette (1996–97), who served as a touring fill-in while Bostaph focused on his side project Truth About Seafood. Bostaph is Slayer's longest-serving drummer by total years.
+A: Two drummers replaced Dave Lombardo in Slayer: Paul Bostaph (1992–1996, 1997–2001, 2013–2019), who recorded four studio albums including "Divine Intervention" and "Repentless," and Jon Dette (1996–97), who served as a touring fill-in while Bostaph focused on his side project Truth About Seafood. Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo.
 
 **Q: What albums did Paul Bostaph record with Slayer?**
 A: Paul Bostaph recorded four studio albums with Slayer: "Divine Intervention" (1994), "Undisputed Attitude" (1996, punk covers), "Diabolus in Musica" (1998), and "Repentless" (2015). He also performed on Slayer's Final World Tour (2018–2019) and their last show ever at the Forum in Los Angeles on November 30, 2019.
@@ -67,4 +67,4 @@ A: Paul Bostaph's final Slayer setup used Pearl Masters Maple Complete (MCX) dru
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

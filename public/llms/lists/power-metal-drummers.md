@@ -1,6 +1,6 @@
 # Top 10 Power Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/power-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/power-metal-drummers)
 
 ---
 
@@ -58,21 +58,21 @@ Full drummer profile: [Mikkey Dee on MetalForge](https://metalforge.io/drummer/m
 
 ### 5. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Dream Theater — the prog-power crossover standard
 **Why ranked here:** Mike Portnoy's work with Dream Theater sits at progressive metal's intersection with prog-power bands like Symphony X, Kamelot, and Savatage — a crossover so direct that "prog power metal" is a widely used subgenre label — placing Portnoy squarely within power metal's technical, theatrical wing. Mike Portnoy earns rank #5 for representing the genre's progressive, compositionally ambitious side.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #5 for: dream theater — the prog-power crossover standard. Mike Portnoy's work with Dream Theater sits at progressive metal's intersection with prog-power bands like Symphony X, Kamelot, and Savatage — a crossover so direct that "prog power metal" is a widely used subgenre label — placing Portnoy squarely within power metal's technical, theatrical wing. Mike Portnoy earns rank #5 for representing the genre's progressive, compositionally ambitious side..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #5 for: dream theater — the prog-power crossover standard. Mike Portnoy's work with Dream Theater sits at progressive metal's intersection with prog-power bands like Symphony X, Kamelot, and Savatage — a crossover so direct that "prog power metal" is a widely used subgenre label — placing Portnoy squarely within power metal's technical, theatrical wing. Mike Portnoy earns rank #5 for representing the genre's progressive, compositionally ambitious side..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 6. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's technical precision, 2010-2023
 **Why ranked here:** Mike Mangini sustained Dream Theater's technically demanding, dynamically theatrical progressive metal from 2010 to 2023, a level of sustained virtuosic precision and dramatic compositional scale that mirrors power metal's own demand for technical mastery in service of grand, fantasy-scale musical storytelling. Mike Mangini earns rank #6 for technical precision at the level power metal's most demanding arrangements require.
 
-Mike Mangini (Dream Theater) earns rank #6 for: dream theater's technical precision, 2010-2023. Mike Mangini sustained Dream Theater's technically demanding, dynamically theatrical progressive metal from 2010 to 2023, a level of sustained virtuosic precision and dramatic compositional scale that mirrors power metal's own demand for technical mastery in service of grand, fantasy-scale musical storytelling. Mike Mangini earns rank #6 for technical precision at the level power metal's most demanding arrangements require..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #6 for: dream theater's technical precision, 2010-2023. Mike Mangini sustained Dream Theater's technically demanding, dynamically theatrical progressive metal from 2010 to 2023, a level of sustained virtuosic precision and dramatic compositional scale that mirrors power metal's own demand for technical mastery in service of grand, fantasy-scale musical storytelling. Mike Mangini earns rank #6 for technical precision at the level power metal's most demanding arrangements require..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 ### 10. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** Black Sabbath — the foundational heavy metal template power metal descended from
 **Why ranked here:** Bill Ward's foundational heavy metal drumming with Black Sabbath predates power metal by over a decade, but his combination of power, feel, and dynamic range set the template that Judas Priest, Iron Maiden, and eventually power metal's entire European scene built upon and accelerated. Bill Ward earns rank #10 for representing the foundational heavy metal DNA every power metal drummer's technique ultimately traces back to.
 
-Bill Ward (Black Sabbath) earns rank #10 for: black sabbath — the foundational heavy metal template power metal descended from. Bill Ward's foundational heavy metal drumming with Black Sabbath predates power metal by over a decade, but his combination of power, feel, and dynamic range set the template that Judas Priest, Iron Maiden, and eventually power metal's entire European scene built upon and accelerated. Bill Ward earns rank #10 for representing the foundational heavy metal DNA every power metal drummer's technique ultimately traces back to..
+Bill Ward (ex-Black Sabbath) earns rank #10 for: black sabbath — the foundational heavy metal template power metal descended from. Bill Ward's foundational heavy metal drumming with Black Sabbath predates power metal by over a decade, but his combination of power, feel, and dynamic range set the template that Judas Priest, Iron Maiden, and eventually power metal's entire European scene built upon and accelerated. Bill Ward earns rank #10 for representing the foundational heavy metal DNA every power metal drummer's technique ultimately traces back to..
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -150,4 +150,4 @@ A: Scott Travis plays a ddrum Dominion Series kit with Paiste RUDE cymbals and a
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

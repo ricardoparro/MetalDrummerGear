@@ -1,6 +1,6 @@
 # Top 10 Progressive Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** The progressive metal patriarch
 **Why ranked here:** Dream Theater's technical genius navigating 100+ time signature changes per performance
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #1 for: the progressive metal patriarch. Dream Theater's technical genius navigating 100+ time signature changes per performance.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #1 for: the progressive metal patriarch. Dream Theater's technical genius navigating 100+ time signature changes per performance.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -78,11 +78,11 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 ### 7. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** World-record speed meets prog complexity
 **Why ranked here:** Dream Theater's successor holds multiple drumming speed world records with prog sophistication
 
-Mike Mangini (Dream Theater) earns rank #7 for: world-record speed meets prog complexity. Dream Theater's successor holds multiple drumming speed world records with prog sophistication.
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #7 for: world-record speed meets prog complexity. Dream Theater's successor holds multiple drumming speed world records with prog sophistication.
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Avant-garde experimental virtuoso
 **Why ranked here:** Swedish jazz-metal fusion master with Frank Zappa-level compositional depth and creativity
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #9 for: avant-garde experimental virtuoso. Swedish jazz-metal fusion master with Frank Zappa-level compositional depth and creativity.
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #9 for: avant-garde experimental virtuoso. Swedish jazz-metal fusion master with Frank Zappa-level compositional depth and creativity.
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -132,4 +132,4 @@ Full drummer profile: [Martin Lopez on MetalForge](https://metalforge.io/drummer
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Fastest Double Bass Drummers in Metal History — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-double-bass-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-double-bass-drummers)
 
 ---
 
@@ -84,7 +84,7 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Death metal double bass pioneer
 **Why ranked here:** Pete Sandoval's drumming on Morbid Angel's "Altars of Madness" and "Blessed Are the Sick" invented the extreme double bass template that every death metal drummer follows.
 **Documented speed:** 240+ BPM
@@ -100,7 +100,7 @@ Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drumme
 
 ### 5. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock
 **Why ranked here:** Gene Hoglan earned his legendary nickname through inhuman precision at high speeds. His work with Death, Testament, and Dark Angel showcases both power and endurance.
 **Documented speed:** 230+ BPM
@@ -148,7 +148,7 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 8. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Industrial precision machine
 **Why ranked here:** Raymond Herrera's machine-gun double bass defined Fear Factory's sound. His triggered kick drum precision influenced countless industrial and groove metal drummers.
 **Documented speed:** 220+ BPM
@@ -164,7 +164,7 @@ Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drum
 
 ### 9. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Thrash double bass pioneer
 **Why ranked here:** Dave Lombardo's double bass work with Slayer on "Reign in Blood" was revolutionary. He proved double bass could be both fast AND musical, influencing generations.
 **Documented speed:** 210+ BPM
@@ -243,4 +243,4 @@ A: Lightweight, low-inertia pedals dominate: Axis Longboard (Derek Roddy), Pearl
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

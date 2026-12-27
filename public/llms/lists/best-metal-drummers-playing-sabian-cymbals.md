@@ -1,6 +1,6 @@
 # Top 9 Metal Drummers Playing Sabian Cymbals — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-sabian-cymbals)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-sabian-cymbals)
 
 ---
 
@@ -18,21 +18,21 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Sabian HHX MAX / AAX MAXX — Dream Theater's progressive metal standard
 **Why ranked here:** Mike Portnoy runs an elaborate Sabian HHX MAX / AAX MAXX Series setup — a 22" HHX MAX Ride, an 18" AAX X-Plosion crash, a 19" HHX X-Plosion crash, an 18" AAX O-Zone crash, 18" HHX and 19" Paragon Chinese cymbals, 7", 9", and 11" AAX MAXX splashes, and 6", 6.5", and 7" AA MAX chimes — the most elaborate cymbal rig documented anywhere in MetalForge's database, built for the complex progressive metal passages that define Dream Theater and his numerous side projects. Portnoy earns rank #1 for the most extensive and specific Sabian setup documented in MetalForge's database.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #1 for: sabian hhx max / aax maxx — dream theater's progressive metal standard. Mike Portnoy runs an elaborate Sabian HHX MAX / AAX MAXX Series setup — a 22" HHX MAX Ride, an 18" AAX X-Plosion crash, a 19" HHX X-Plosion crash, an 18" AAX O-Zone crash, 18" HHX and 19" Paragon Chinese cymbals, 7", 9", and 11" AAX MAXX splashes, and 6", 6.5", and 7" AA MAX chimes — the most elaborate cymbal rig documented anywhere in MetalForge's database, built for the complex progressive metal passages that define Dream Theater and his numerous side projects. Portnoy earns rank #1 for the most extensive and specific Sabian setup documented in MetalForge's database..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #1 for: sabian hhx max / aax maxx — dream theater's progressive metal standard. Mike Portnoy runs an elaborate Sabian HHX MAX / AAX MAXX Series setup — a 22" HHX MAX Ride, an 18" AAX X-Plosion crash, a 19" HHX X-Plosion crash, an 18" AAX O-Zone crash, 18" HHX and 19" Paragon Chinese cymbals, 7", 9", and 11" AAX MAXX splashes, and 6", 6.5", and 7" AA MAX chimes — the most elaborate cymbal rig documented anywhere in MetalForge's database, built for the complex progressive metal passages that define Dream Theater and his numerous side projects. Portnoy earns rank #1 for the most extensive and specific Sabian setup documented in MetalForge's database..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 2. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** "The Atomic Clock" — Sabian AAX across four decades and 20+ bands
 **Why ranked here:** Gene Hoglan has ridden a 22" Sabian AAX Ride and 18" and 20" Sabian AAX Crashes across Death, Testament, Dark Angel, and Dethklok for over two decades, along with a 20" Sabian AAX China that punctuates his work across more than 20 bands. That consistency across multiple extreme metal subgenres and four decades of touring makes Hoglan one of Sabian's longest-running metal artists. Hoglan earns rank #2 for the broadest cross-band Sabian documentation of any drummer on this list.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #2 for: "the atomic clock" — sabian aax across four decades and 20+ bands. Gene Hoglan has ridden a 22" Sabian AAX Ride and 18" and 20" Sabian AAX Crashes across Death, Testament, Dark Angel, and Dethklok for over two decades, along with a 20" Sabian AAX China that punctuates his work across more than 20 bands. That consistency across multiple extreme metal subgenres and four decades of touring makes Hoglan one of Sabian's longest-running metal artists. Hoglan earns rank #2 for the broadest cross-band Sabian documentation of any drummer on this list..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #2 for: "the atomic clock" — sabian aax across four decades and 20+ bands. Gene Hoglan has ridden a 22" Sabian AAX Ride and 18" and 20" Sabian AAX Crashes across Death, Testament, Dark Angel, and Dethklok for over two decades, along with a 20" Sabian AAX China that punctuates his work across more than 20 bands. That consistency across multiple extreme metal subgenres and four decades of touring makes Hoglan one of Sabian's longest-running metal artists. Hoglan earns rank #2 for the broadest cross-band Sabian documentation of any drummer on this list..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Sabian AAX — Godsmack's riff-locked groove
 **Why ranked here:** Shannon Larkin plays a Sabian AAX Series setup — 14" Stage hi-hats, 18" and 19" X-Plosion crashes, and a 21" Raw Bell Dry Ride — built for the slow-building, riff-locked grooves that carried Godsmack's patient heaviness into platinum-selling mainstream hard rock. Larkin earns rank #6 for showing how the same Sabian AAX line that powers extreme metal drummers on this list scales into groove-first, radio-friendly heaviness.
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #6 for: sabian aax — godsmack's riff-locked groove. Shannon Larkin plays a Sabian AAX Series setup — 14" Stage hi-hats, 18" and 19" X-Plosion crashes, and a 21" Raw Bell Dry Ride — built for the slow-building, riff-locked grooves that carried Godsmack's patient heaviness into platinum-selling mainstream hard rock. Larkin earns rank #6 for showing how the same Sabian AAX line that powers extreme metal drummers on this list scales into groove-first, radio-friendly heaviness..
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #6 for: sabian aax — godsmack's riff-locked groove. Shannon Larkin plays a Sabian AAX Series setup — 14" Stage hi-hats, 18" and 19" X-Plosion crashes, and a 21" Raw Bell Dry Ride — built for the slow-building, riff-locked grooves that carried Godsmack's patient heaviness into platinum-selling mainstream hard rock. Larkin earns rank #6 for showing how the same Sabian AAX line that powers extreme metal drummers on this list scales into groove-first, radio-friendly heaviness..
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 7. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Sabian HHX & AAX — Dream Theater's 2010-2023 virtuoso
 **Why ranked here:** Mike Mangini ran a Sabian HHX and AAX setup — 14" HHX Evolution hi-hats, 17", 18", and 19" HHX Evolution crashes, and a 21" HHX Raw Bell Dry Ride — supporting the complex polyrhythmic passages that defined his tenure as Dream Theater's drummer from 2010 to 2023. Mangini earns rank #7 for carrying the band's Sabian HHX lineage forward from Portnoy's original setup with his own crash configuration.
 
-Mike Mangini (Dream Theater) earns rank #7 for: sabian hhx & aax — dream theater's 2010-2023 virtuoso. Mike Mangini ran a Sabian HHX and AAX setup — 14" HHX Evolution hi-hats, 17", 18", and 19" HHX Evolution crashes, and a 21" HHX Raw Bell Dry Ride — supporting the complex polyrhythmic passages that defined his tenure as Dream Theater's drummer from 2010 to 2023. Mangini earns rank #7 for carrying the band's Sabian HHX lineage forward from Portnoy's original setup with his own crash configuration..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #7 for: sabian hhx & aax — dream theater's 2010-2023 virtuoso. Mike Mangini ran a Sabian HHX and AAX setup — 14" HHX Evolution hi-hats, 17", 18", and 19" HHX Evolution crashes, and a 21" HHX Raw Bell Dry Ride — supporting the complex polyrhythmic passages that defined his tenure as Dream Theater's drummer from 2010 to 2023. Mangini earns rank #7 for carrying the band's Sabian HHX lineage forward from Portnoy's original setup with his own crash configuration..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -96,13 +96,15 @@ Ray Luzier (Korn) earns rank #8 for: sabian aax — korn's versatile groove engi
 
 Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/ray-luzier)
 
-### 9. Drummer #63
+### 9. Paul Bostaph
 
-**Band:** Unknown
+**Band:** ex-Slayer / Testament
 **Highlight:** Sabian AAX — the final chapter of Slayer's longest-serving drummer
 **Why ranked here:** Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work.
 
-Drummer #63 (Unknown) earns rank #9 for: sabian aax — the final chapter of slayer's longest-serving drummer. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
+Paul Bostaph (ex-Slayer / Testament) earns rank #9 for: sabian aax — the final chapter of slayer's longest-serving drummer. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
+
+Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 
 ---
 
@@ -135,4 +137,4 @@ A: Paul Bostaph played Paiste cymbals for most of his career across Slayer, Test
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Who Also Produce & Engineer — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-who-produce-engineer)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-who-produce-engineer)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Metal's most decorated drummer, with a producer credit to match
 **Why ranked here:** Mike Portnoy is credited as a producer across his own extensive catalog, including Dream Theater's work and his numerous side projects — Liquid Tension Experiment, The Winery Dogs, Transatlantic, and Sons of Apollo — bands he co-founded and helped shape in the studio rather than simply drumming for. His production role extends naturally from his songwriting credit, since Portnoy has historically been involved in arrangement and sequencing decisions for the bands he leads, not just the drum parts within them. Portnoy earns rank #1 for the widest-reaching producer credit of any drummer on this list, spanning half a dozen active bands and side projects.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #1 for: metal's most decorated drummer, with a producer credit to match. Mike Portnoy is credited as a producer across his own extensive catalog, including Dream Theater's work and his numerous side projects — Liquid Tension Experiment, The Winery Dogs, Transatlantic, and Sons of Apollo — bands he co-founded and helped shape in the studio rather than simply drumming for. His production role extends naturally from his songwriting credit, since Portnoy has historically been involved in arrangement and sequencing decisions for the bands he leads, not just the drum parts within them. Portnoy earns rank #1 for the widest-reaching producer credit of any drummer on this list, spanning half a dozen active bands and side projects..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #1 for: metal's most decorated drummer, with a producer credit to match. Mike Portnoy is credited as a producer across his own extensive catalog, including Dream Theater's work and his numerous side projects — Liquid Tension Experiment, The Winery Dogs, Transatlantic, and Sons of Apollo — bands he co-founded and helped shape in the studio rather than simply drumming for. His production role extends naturally from his songwriting credit, since Portnoy has historically been involved in arrangement and sequencing decisions for the bands he leads, not just the drum parts within them. Portnoy earns rank #1 for the widest-reaching producer credit of any drummer on this list, spanning half a dozen active bands and side projects..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -38,21 +38,21 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 3. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Runs his own studio — production as a parallel career
 **Why ranked here:** Hannes Grossmann is a German drummer, composer, and producer who operates his own recording studio and has produced and mixed numerous metal albums for other artists between his own recording cycles with Obscura, Necrophagist, and Alkaloid. That producer's perspective directly informs his drumming: he has spoken about understanding how drum sounds interact with guitar tones and how cymbal frequency choices affect overall mix clarity, treating his own gear choices as production decisions rather than pure performance preferences. Grossmann earns rank #3 for the most fully integrated drummer-producer identity on this list, with his own studio as the throughline.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #3 for: runs his own studio — production as a parallel career. Hannes Grossmann is a German drummer, composer, and producer who operates his own recording studio and has produced and mixed numerous metal albums for other artists between his own recording cycles with Obscura, Necrophagist, and Alkaloid. That producer's perspective directly informs his drumming: he has spoken about understanding how drum sounds interact with guitar tones and how cymbal frequency choices affect overall mix clarity, treating his own gear choices as production decisions rather than pure performance preferences. Grossmann earns rank #3 for the most fully integrated drummer-producer identity on this list, with his own studio as the throughline..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #3 for: runs his own studio — production as a parallel career. Hannes Grossmann is a German drummer, composer, and producer who operates his own recording studio and has produced and mixed numerous metal albums for other artists between his own recording cycles with Obscura, Necrophagist, and Alkaloid. That producer's perspective directly informs his drumming: he has spoken about understanding how drum sounds interact with guitar tones and how cymbal frequency choices affect overall mix clarity, treating his own gear choices as production decisions rather than pure performance preferences. Grossmann earns rank #3 for the most fully integrated drummer-producer identity on this list, with his own studio as the throughline..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
 ### 4. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** From Sepultura's tribal thrash to electronic production with Mixhell
 **Why ranked here:** Igor Cavalera co-founded Sepultura in 1984 and, after leaving the band in 2006, expanded into electronic music as a DJ and producer through Mixhell, a project he has run since 2007. That transition from acoustic extreme metal drumming into electronic production represents one of the more unusual second-act pivots on this list — Cavalera didn't just add a production credit to his existing metal career, he built an entirely separate creative identity around DJ and production work in a different genre altogether. Cavalera earns rank #4 for the most complete genre pivot from performing drummer to working producer.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #4 for: from sepultura's tribal thrash to electronic production with mixhell. Igor Cavalera co-founded Sepultura in 1984 and, after leaving the band in 2006, expanded into electronic music as a DJ and producer through Mixhell, a project he has run since 2007. That transition from acoustic extreme metal drumming into electronic production represents one of the more unusual second-act pivots on this list — Cavalera didn't just add a production credit to his existing metal career, he built an entirely separate creative identity around DJ and production work in a different genre altogether. Cavalera earns rank #4 for the most complete genre pivot from performing drummer to working producer..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #4 for: from sepultura's tribal thrash to electronic production with mixhell. Igor Cavalera co-founded Sepultura in 1984 and, after leaving the band in 2006, expanded into electronic music as a DJ and producer through Mixhell, a project he has run since 2007. That transition from acoustic extreme metal drumming into electronic production represents one of the more unusual second-act pivots on this list — Cavalera didn't just add a production credit to his existing metal career, he built an entirely separate creative identity around DJ and production work in a different genre altogether. Cavalera earns rank #4 for the most complete genre pivot from performing drummer to working producer..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
@@ -78,11 +78,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 7. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** From Death's final album to a second career producing for radio
 **Why ranked here:** Richard Christy drummed on Death's "The Sound of Perseverance" (1998) and Iced Earth's "The Glorious Burden" (2004) before leaving metal drumming behind in 2007 for an entirely different production career: he is now widely known as a writer and producer for radio, most notably on The Howard Stern Show. That career pivot, from technical death metal's most demanding drumming to a full-time production role in broadcast media, is the most complete example on this list of a drummer's production skills carrying into a field outside music entirely. Christy earns rank #7 for the most unconventional producer career of any drummer in MetalForge's database.
 
-Richard Christy (Death / Iced Earth) earns rank #7 for: from death's final album to a second career producing for radio. Richard Christy drummed on Death's "The Sound of Perseverance" (1998) and Iced Earth's "The Glorious Burden" (2004) before leaving metal drumming behind in 2007 for an entirely different production career: he is now widely known as a writer and producer for radio, most notably on The Howard Stern Show. That career pivot, from technical death metal's most demanding drumming to a full-time production role in broadcast media, is the most complete example on this list of a drummer's production skills carrying into a field outside music entirely. Christy earns rank #7 for the most unconventional producer career of any drummer in MetalForge's database..
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #7 for: from death's final album to a second career producing for radio. Richard Christy drummed on Death's "The Sound of Perseverance" (1998) and Iced Earth's "The Glorious Burden" (2004) before leaving metal drumming behind in 2007 for an entirely different production career: he is now widely known as a writer and producer for radio, most notably on The Howard Stern Show. That career pivot, from technical death metal's most demanding drumming to a full-time production role in broadcast media, is the most complete example on this list of a drummer's production skills carrying into a field outside music entirely. Christy earns rank #7 for the most unconventional producer career of any drummer in MetalForge's database..
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -127,4 +127,4 @@ A: A drummer with a genuine production credit is directly involved in shaping a 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Melodic Black Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-black-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-black-metal-drummers)
 
 ---
 
@@ -96,13 +96,15 @@ Martin Lopez (Soen / ex-Opeth) earns rank #8 for: opeth's swedish melodic-death-
 
 Full drummer profile: [Martin Lopez on MetalForge](https://metalforge.io/drummer/martin-lopez)
 
-### 9. Drummer #62
+### 9. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Carrying Opeth's melodic extreme lineage forward
 **Why ranked here:** Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006, sustaining the band's melodically ambitious, black-metal-adjacent progressive death metal vocabulary across "Watershed" and "Heritage" while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #9 for continuing melodic extreme metal's harmonic sophistication into the 2010s.
 
-Drummer #62 (Unknown) earns rank #9 for: carrying opeth's melodic extreme lineage forward. Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006, sustaining the band's melodically ambitious, black-metal-adjacent progressive death metal vocabulary across "Watershed" and "Heritage" while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #9 for continuing melodic extreme metal's harmonic sophistication into the 2010s..
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #9 for: carrying opeth's melodic extreme lineage forward. Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006, sustaining the band's melodically ambitious, black-metal-adjacent progressive death metal vocabulary across "Watershed" and "Heritage" while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #9 for continuing melodic extreme metal's harmonic sophistication into the 2010s..
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ### 10. Brann Dailor
 
@@ -148,4 +150,4 @@ A: Emperor and Dissection are widely credited as melodic black metal's founding 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

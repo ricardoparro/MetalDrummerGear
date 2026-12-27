@@ -1,6 +1,6 @@
 # Top 10 Deathcore Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathcore-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/deathcore-drummers)
 
 ---
 
@@ -14,15 +14,17 @@ The greatest deathcore drummers and their genre-defining influences. Isaac Lamb,
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Drummer #61, Ben Koller, Tim Yeung, Flo Mounier, Kevin Talley, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Isaac Lamb, Ben Koller, Tim Yeung, Flo Mounier, Kevin Talley, and more.
 
-### 1. Drummer #61
+### 1. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Kublai Khan TX's beatdown hardcore breakdown architect
 **Why ranked here:** Isaac Lamb founded Kublai Khan TX in Sherman, Texas in 2009 and has been the band's only drummer ever since, developing a signature sound built on crushing breakdowns, heavy grooves, and aggressive intensity — the exact rhythmic vocabulary deathcore borrows most directly from beatdown hardcore
 
-Drummer #61 (Unknown) earns rank #1 for: kublai khan tx's beatdown hardcore breakdown architect. Isaac Lamb founded Kublai Khan TX in Sherman, Texas in 2009 and has been the band's only drummer ever since, developing a signature sound built on crushing breakdowns, heavy grooves, and aggressive intensity — the exact rhythmic vocabulary deathcore borrows most directly from beatdown hardcore.
+Isaac Lamb (Kublai Khan TX) earns rank #1 for: kublai khan tx's beatdown hardcore breakdown architect. Isaac Lamb founded Kublai Khan TX in Sherman, Texas in 2009 and has been the band's only drummer ever since, developing a signature sound built on crushing breakdowns, heavy grooves, and aggressive intensity — the exact rhythmic vocabulary deathcore borrows most directly from beatdown hardcore.
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 2. Ben Koller
 
@@ -36,11 +38,11 @@ Full drummer profile: [Ben Koller on MetalForge](https://metalforge.io/drummer/b
 
 ### 3. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Divine Heresy's deathcore-adjacent technical death metal speed
 **Why ranked here:** Tim Yeung's work across Hate Eternal, Morbid Angel, Vital Remains, and deathcore-leaning act Divine Heresy demonstrates the extreme speed, precision, and endurance that made him one of death metal's most in-demand drummers — directly bridging technical death metal and the modern deathcore scene
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #3 for: divine heresy's deathcore-adjacent technical death metal speed. Tim Yeung's work across Hate Eternal, Morbid Angel, Vital Remains, and deathcore-leaning act Divine Heresy demonstrates the extreme speed, precision, and endurance that made him one of death metal's most in-demand drummers — directly bridging technical death metal and the modern deathcore scene.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #3 for: divine heresy's deathcore-adjacent technical death metal speed. Tim Yeung's work across Hate Eternal, Morbid Angel, Vital Remains, and deathcore-leaning act Divine Heresy demonstrates the extreme speed, precision, and endurance that made him one of death metal's most in-demand drummers — directly bridging technical death metal and the modern deathcore scene.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
@@ -56,11 +58,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 5. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Brutal death metal and grindcore's crossover speed standard
 **Why ranked here:** Kevin Talley's incredibly fast, precise drumming across Dying Fetus, Misery Index, Six Feet Under, and metalcore-adjacent Chimaira helped define the brutal death metal sound deathcore draws its blast beat intensity from, while his Chimaira tenure connects directly to the metalcore side of the fusion
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #5 for: brutal death metal and grindcore's crossover speed standard. Kevin Talley's incredibly fast, precise drumming across Dying Fetus, Misery Index, Six Feet Under, and metalcore-adjacent Chimaira helped define the brutal death metal sound deathcore draws its blast beat intensity from, while his Chimaira tenure connects directly to the metalcore side of the fusion.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #5 for: brutal death metal and grindcore's crossover speed standard. Kevin Talley's incredibly fast, precise drumming across Dying Fetus, Misery Index, Six Feet Under, and metalcore-adjacent Chimaira helped define the brutal death metal sound deathcore draws its blast beat intensity from, while his Chimaira tenure connects directly to the metalcore side of the fusion.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -148,4 +150,4 @@ A: Deathcore drumming's gear demands mirror technical death metal's need for spe
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

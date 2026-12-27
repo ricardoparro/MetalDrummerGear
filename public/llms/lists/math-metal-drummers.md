@@ -1,6 +1,6 @@
 # Top 10 Math Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/math-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/math-metal-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Matt Garstka on MetalForge](https://metalforge.io/drummer
 
 ### 3. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's classically-trained technical precision
 **Why ranked here:** Hannes Grossmann's work with Obscura, Necrophagist, and Alkaloid combines classical music influences with extreme metal precision, delivering the kind of rigorously calculated, technically demanding drumming that math metal's mathcore-descended rhythmic complexity depends on. Hannes Grossmann earns rank #3 as widely regarded one of the most technically proficient drummers in death metal, translating classical rigor into math metal's rhythmic puzzle-solving.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #3 for: obscura's classically-trained technical precision. Hannes Grossmann's work with Obscura, Necrophagist, and Alkaloid combines classical music influences with extreme metal precision, delivering the kind of rigorously calculated, technically demanding drumming that math metal's mathcore-descended rhythmic complexity depends on. Hannes Grossmann earns rank #3 as widely regarded one of the most technically proficient drummers in death metal, translating classical rigor into math metal's rhythmic puzzle-solving..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #3 for: obscura's classically-trained technical precision. Hannes Grossmann's work with Obscura, Necrophagist, and Alkaloid combines classical music influences with extreme metal precision, delivering the kind of rigorously calculated, technically demanding drumming that math metal's mathcore-descended rhythmic complexity depends on. Hannes Grossmann earns rank #3 as widely regarded one of the most technically proficient drummers in death metal, translating classical rigor into math metal's rhythmic puzzle-solving..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death and Control Denied's technical-progressive musicality
 **Why ranked here:** Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone.
 
-Richard Christy (Death / Iced Earth) earns rank #6 for: death and control denied's technical-progressive musicality. Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone..
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #6 for: death and control denied's technical-progressive musicality. Richard Christy's drumming on Death's "The Sound of Perseverance" and Control Denied's "The Fragile Art of Existence" showcased exceptional technical ability paired with genuine musicality, bridging technical death metal's precision with progressive metal's compositional ambition — exactly the fusion math metal depends on. Richard Christy earns rank #6 for proving mathematically complex drumming can still serve melody and songwriting rather than technical display alone..
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 7. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's record-holding technical command
 **Why ranked here:** Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms into progressive metal's most demanding compositional structures. Mike Mangini earns rank #7 for an academic, deeply analytical approach to rhythmic complexity that mirrors math metal's own calculated precision.
 
-Mike Mangini (Dream Theater) earns rank #7 for: dream theater's record-holding technical command. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms into progressive metal's most demanding compositional structures. Mike Mangini earns rank #7 for an academic, deeply analytical approach to rhythmic complexity that mirrors math metal's own calculated precision..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #7 for: dream theater's record-holding technical command. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms into progressive metal's most demanding compositional structures. Mike Mangini earns rank #7 for an academic, deeply analytical approach to rhythmic complexity that mirrors math metal's own calculated precision..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -150,4 +150,4 @@ A: Dillinger Escape Plan and Botch are widely credited as mathcore's founding ba
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

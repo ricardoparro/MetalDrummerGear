@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 1990s — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/90s-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/90s-metal-drummers)
 
 ---
 
@@ -38,31 +38,31 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Death metal's peak speed and sustained brutality
 **Why ranked here:** Pete Sandoval's 90s peak with Morbid Angel — Covenant (1993), Domination (1995), Formulas Fatal to the Flesh (1998) — represents death metal drumming at its most extreme and sustained, defining a decade of brutal extremity
 
-Pete Sandoval (Morbid Angel) earns rank #3 for: death metal's peak speed and sustained brutality. Pete Sandoval's 90s peak with Morbid Angel — Covenant (1993), Domination (1995), Formulas Fatal to the Flesh (1998) — represents death metal drumming at its most extreme and sustained, defining a decade of brutal extremity.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #3 for: death metal's peak speed and sustained brutality. Pete Sandoval's 90s peak with Morbid Angel — Covenant (1993), Domination (1995), Formulas Fatal to the Flesh (1998) — represents death metal drumming at its most extreme and sustained, defining a decade of brutal extremity.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 4. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Tribal groove reinvention of thrash metal
 **Why ranked here:** Igor Cavalera's transformation on Chaos A.D. (1993) and Roots (1996) was one of metal's greatest stylistic pivots — from Brazilian thrash aggression to tribal groove incorporating indigenous Xavante rhythms that announced a new direction for heavy music
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #4 for: tribal groove reinvention of thrash metal. Igor Cavalera's transformation on Chaos A.D. (1993) and Roots (1996) was one of metal's greatest stylistic pivots — from Brazilian thrash aggression to tribal groove incorporating indigenous Xavante rhythms that announced a new direction for heavy music.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #4 for: tribal groove reinvention of thrash metal. Igor Cavalera's transformation on Chaos A.D. (1993) and Roots (1996) was one of metal's greatest stylistic pivots — from Brazilian thrash aggression to tribal groove incorporating indigenous Xavante rhythms that announced a new direction for heavy music.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 5. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Groove metal's defining rhythmic architect
 **Why ranked here:** Chris Adler's Burn the Priest (1999) established the precise double bass, half-time groove template that would define groove metal through the 2000s — a drummer whose late-90s work laid the foundations for Lamb of God's entire career
 
-Chris Adler (Lamb of God) earns rank #5 for: groove metal's defining rhythmic architect. Chris Adler's Burn the Priest (1999) established the precise double bass, half-time groove template that would define groove metal through the 2000s — a drummer whose late-90s work laid the foundations for Lamb of God's entire career.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #5 for: groove metal's defining rhythmic architect. Chris Adler's Burn the Priest (1999) established the precise double bass, half-time groove template that would define groove metal through the 2000s — a drummer whose late-90s work laid the foundations for Lamb of God's entire career.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -78,11 +78,11 @@ Full drummer profile: [John Otto on MetalForge](https://metalforge.io/drummer/jo
 
 ### 7. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Hard rock-metal crossover groove powerhouse
 **Why ranked here:** Shannon Larkin's Godsmack debut (1998) anchored one of the decade's most commercially successful metal acts — powerful, groove-focused drumming that bridged 90s alternative metal and mainstream hard rock with effortless authority
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #7 for: hard rock-metal crossover groove powerhouse. Shannon Larkin's Godsmack debut (1998) anchored one of the decade's most commercially successful metal acts — powerful, groove-focused drumming that bridged 90s alternative metal and mainstream hard rock with effortless authority.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #7 for: hard rock-metal crossover groove powerhouse. Shannon Larkin's Godsmack debut (1998) anchored one of the decade's most commercially successful metal acts — powerful, groove-focused drumming that bridged 90s alternative metal and mainstream hard rock with effortless authority.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -141,4 +141,4 @@ A: The defining 90s metal drumming albums include: Morbid Angel's Covenant (1993
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

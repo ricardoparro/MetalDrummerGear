@@ -1,6 +1,6 @@
 # Top 10 Ambient Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/ambient-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/ambient-metal-drummers)
 
 ---
 
@@ -78,21 +78,21 @@ Full drummer profile: [Matt Garstka on MetalForge](https://metalforge.io/drummer
 
 ### 7. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Dream Theater's narrative atmospheric scale
 **Why ranked here:** Mike Portnoy co-founded Dream Theater in 1985 and built a reputation for narrative-driven compositions that shift between delicate, atmospheric passages and crushing intensity, the same dynamic, soundscape-conscious songwriting instinct ambient metal's patient architecture shares
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #7 for: dream theater's narrative atmospheric scale. Mike Portnoy co-founded Dream Theater in 1985 and built a reputation for narrative-driven compositions that shift between delicate, atmospheric passages and crushing intensity, the same dynamic, soundscape-conscious songwriting instinct ambient metal's patient architecture shares.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #7 for: dream theater's narrative atmospheric scale. Mike Portnoy co-founded Dream Theater in 1985 and built a reputation for narrative-driven compositions that shift between delicate, atmospheric passages and crushing intensity, the same dynamic, soundscape-conscious songwriting instinct ambient metal's patient architecture shares.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 8. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's atmospheric precision, 2010-2023
 **Why ranked here:** Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same wide-dynamic-range, atmosphere-conscious playing that makes the band's catalog a close analogue to ambient metal's textural sensibility
 
-Mike Mangini (Dream Theater) earns rank #8 for: dream theater's atmospheric precision, 2010-2023. Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same wide-dynamic-range, atmosphere-conscious playing that makes the band's catalog a close analogue to ambient metal's textural sensibility.
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #8 for: dream theater's atmospheric precision, 2010-2023. Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same wide-dynamic-range, atmosphere-conscious playing that makes the band's catalog a close analogue to ambient metal's textural sensibility.
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -153,4 +153,4 @@ A: Ambient metal's closest analogues favor gear that performs across a wide dyna
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

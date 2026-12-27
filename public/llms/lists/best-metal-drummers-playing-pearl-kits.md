@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Playing Pearl Kits — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-pearl-kits)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-pearl-kits)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 2. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** "The Atomic Clock" — Pearl Reference Pure since 2018
 **Why ranked here:** Gene Hoglan is a Pearl Drums endorser, running a Pearl Reference Pure kit with a Pearl snare and Pearl Demon Drive double pedal, having moved to Pearl in 2018 after 35 years on Tama spanning his 1983 debut through Death, Testament, Dark Angel, and Dethklok. That cross-band history, spanning more bands and subgenres than almost any other drummer's brand history in MetalForge's database, is why Hoglan earns rank #2 on this Pearl list despite the endorsement itself being comparatively recent.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #2 for: "the atomic clock" — pearl reference pure since 2018. Gene Hoglan is a Pearl Drums endorser, running a Pearl Reference Pure kit with a Pearl snare and Pearl Demon Drive double pedal, having moved to Pearl in 2018 after 35 years on Tama spanning his 1983 debut through Death, Testament, Dark Angel, and Dethklok. That cross-band history, spanning more bands and subgenres than almost any other drummer's brand history in MetalForge's database, is why Hoglan earns rank #2 on this Pearl list despite the endorsement itself being comparatively recent..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #2 for: "the atomic clock" — pearl reference pure since 2018. Gene Hoglan is a Pearl Drums endorser, running a Pearl Reference Pure kit with a Pearl snare and Pearl Demon Drive double pedal, having moved to Pearl in 2018 after 35 years on Tama spanning his 1983 debut through Death, Testament, Dark Angel, and Dethklok. That cross-band history, spanning more bands and subgenres than almost any other drummer's brand history in MetalForge's database, is why Hoglan earns rank #2 on this Pearl list despite the endorsement itself being comparatively recent..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/r
 
 ### 4. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Pearl Masterworks Maple — Dream Theater's 2010-2019 technical virtuoso, later Reference Pure
 **Why ranked here:** Mike Mangini ran a massive Pearl Masterworks Maple kit in custom configuration, with multiple Pearl Reference snares (14"x5" and 14"x6.5"), a Pearl Eliminator Redline double pedal, a Pearl Roadster throne, and Roland TD-50 triggers for the polyrhythmic complexity that defined his tenure as Dream Theater's drummer from 2010 until switching to Pearl's single-species maple Reference Pure shells in 2019 for "Distance Over Time," carrying that setup through the rest of his Dream Theater tenure (2019-2023). Mangini earns rank #4 for one of the most electronically integrated Pearl setups documented in MetalForge's gear data.
 
-Mike Mangini (Dream Theater) earns rank #4 for: pearl masterworks maple — dream theater's 2010-2019 technical virtuoso, later reference pure. Mike Mangini ran a massive Pearl Masterworks Maple kit in custom configuration, with multiple Pearl Reference snares (14"x5" and 14"x6.5"), a Pearl Eliminator Redline double pedal, a Pearl Roadster throne, and Roland TD-50 triggers for the polyrhythmic complexity that defined his tenure as Dream Theater's drummer from 2010 until switching to Pearl's single-species maple Reference Pure shells in 2019 for "Distance Over Time," carrying that setup through the rest of his Dream Theater tenure (2019-2023). Mangini earns rank #4 for one of the most electronically integrated Pearl setups documented in MetalForge's gear data..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #4 for: pearl masterworks maple — dream theater's 2010-2019 technical virtuoso, later reference pure. Mike Mangini ran a massive Pearl Masterworks Maple kit in custom configuration, with multiple Pearl Reference snares (14"x5" and 14"x6.5"), a Pearl Eliminator Redline double pedal, a Pearl Roadster throne, and Roland TD-50 triggers for the polyrhythmic complexity that defined his tenure as Dream Theater's drummer from 2010 until switching to Pearl's single-species maple Reference Pure shells in 2019 for "Distance Over Time," carrying that setup through the rest of his Dream Theater tenure (2019-2023). Mangini earns rank #4 for one of the most electronically integrated Pearl setups documented in MetalForge's gear data..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -127,4 +127,4 @@ A: Yes. Gene Hoglan started on a Tama Superstar Classic kit during his Dark Ange
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

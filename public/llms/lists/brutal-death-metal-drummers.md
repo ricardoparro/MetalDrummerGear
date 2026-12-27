@@ -1,6 +1,6 @@
 # Top 10 Brutal Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/brutal-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/brutal-death-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Morbid Angel's relentless machine
 **Why ranked here:** Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision to keep brutal death metal's chaos musically coherent
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #2 for: morbid angel's relentless machine. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision to keep brutal death metal's chaos musically coherent.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #2 for: morbid angel's relentless machine. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision to keep brutal death metal's chaos musically coherent.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Brutal death metal's touring workhorse
 **Why ranked here:** Kevin Talley's drumming for Dying Fetus, Misery Index, and Six Feet Under helped define brutal death metal's incredibly fast and precise modern sound across multiple essential bands
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #4 for: brutal death metal's touring workhorse. Kevin Talley's drumming for Dying Fetus, Misery Index, and Six Feet Under helped define brutal death metal's incredibly fast and precise modern sound across multiple essential bands.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #4 for: brutal death metal's touring workhorse. Kevin Talley's drumming for Dying Fetus, Misery Index, and Six Feet Under helped define brutal death metal's incredibly fast and precise modern sound across multiple essential bands.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -78,41 +78,41 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 7. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** The original brutal death metal architect
 **Why ranked here:** Pete Sandoval's pioneering work with Morbid Angel in the late 1980s helped invent the blast beat vocabulary that every modern brutal death metal drummer still builds on
 
-Pete Sandoval (Morbid Angel) earns rank #7 for: the original brutal death metal architect. Pete Sandoval's pioneering work with Morbid Angel in the late 1980s helped invent the blast beat vocabulary that every modern brutal death metal drummer still builds on.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #7 for: the original brutal death metal architect. Pete Sandoval's pioneering work with Morbid Angel in the late 1980s helped invent the blast beat vocabulary that every modern brutal death metal drummer still builds on.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 8. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's brutal precision
 **Why ranked here:** Gene Hoglan's surgically precise blast beats with Death brought technical control to brutal death metal's extremity, proving speed and accuracy could coexist at the genre's outer limits
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #8 for: the atomic clock's brutal precision. Gene Hoglan's surgically precise blast beats with Death brought technical control to brutal death metal's extremity, proving speed and accuracy could coexist at the genre's outer limits.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #8 for: the atomic clock's brutal precision. Gene Hoglan's surgically precise blast beats with Death brought technical control to brutal death metal's extremity, proving speed and accuracy could coexist at the genre's outer limits.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 9. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Technical death metal's brutal edge
 **Why ranked here:** Hannes Grossmann's work with Obscura and Necrophagist applies conservatory-level technical precision to brutal death metal's punishing tempo and pattern demands
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #9 for: technical death metal's brutal edge. Hannes Grossmann's work with Obscura and Necrophagist applies conservatory-level technical precision to brutal death metal's punishing tempo and pattern demands.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #9 for: technical death metal's brutal edge. Hannes Grossmann's work with Obscura and Necrophagist applies conservatory-level technical precision to brutal death metal's punishing tempo and pattern demands.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
 ### 10. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death metal's technical foundation
 **Why ranked here:** Richard Christy's drumming for Death brought disciplined technical brutality to the genre, his work helping define the link between technical and brutal death metal extremity
 
-Richard Christy (Death / Iced Earth) earns rank #10 for: death metal's technical foundation. Richard Christy's drumming for Death brought disciplined technical brutality to the genre, his work helping define the link between technical and brutal death metal extremity.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #10 for: death metal's technical foundation. Richard Christy's drumming for Death brought disciplined technical brutality to the genre, his work helping define the link between technical and brutal death metal extremity.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -144,4 +144,4 @@ A: Brutal death metal drummers typically favor durable, high-performance kits bu
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

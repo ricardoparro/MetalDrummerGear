@@ -1,6 +1,6 @@
 # Top 10 Symphonic Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/symphonic-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/symphonic-metal-drummers)
 
 ---
 
@@ -108,11 +108,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 10. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Symphony X connections — prog metal's symphonic drumming architect
 **Why ranked here:** Mike Portnoy's collaborative history with Symphony X and his broader prog metal legacy established the blueprint for how drums can serve symphonic arrangements within heavy music — theatrical composition meeting extreme technical execution
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #10 for: symphony x connections — prog metal's symphonic drumming architect. Mike Portnoy's collaborative history with Symphony X and his broader prog metal legacy established the blueprint for how drums can serve symphonic arrangements within heavy music — theatrical composition meeting extreme technical execution.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #10 for: symphony x connections — prog metal's symphonic drumming architect. Mike Portnoy's collaborative history with Symphony X and his broader prog metal legacy established the blueprint for how drums can serve symphonic arrangements within heavy music — theatrical composition meeting extreme technical execution.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -141,4 +141,4 @@ A: Symphonic metal drummers favor large kits capable of delivering the power and
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

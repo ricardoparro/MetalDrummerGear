@@ -1,6 +1,6 @@
 # Top 10 Doom Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/doom-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/doom-metal-drummers)
 
 ---
 
@@ -38,21 +38,21 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 3. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's tribal, down-tuned heaviness
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #3 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #3 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove-and-thrash-derived heaviness, prioritizing tempo, repetition, and riff-locked weight over pure speed — a parallel philosophy to doom metal's own tonnage-first foundation, even from outside the genre's Sabbath-descended lineage.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 4. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Godsmack's sludgy, groove-first hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: godsmack's sludgy, groove-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #4 for: godsmack's sludgy, groove-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves over technical flash, carrying doom metal's tempo-disciplined heaviness into mainstream hard rock — the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Death's doom-death compositional discipline
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #6 for: death's doom-death compositional discipline. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #6 for: death's doom-death compositional discipline. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Daray on MetalForge](https://metalforge.io/drummer/daray)
 
 ### 9. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Fear Factory's mechanical, industrial-doom crush
 **Why ranked here:** Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #9 for: fear factory's mechanical, industrial-doom crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens.
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #9 for: fear factory's mechanical, industrial-doom crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness — slow, grinding passages on "Demanufacture" and "Obsolete" that trade doom metal's organic swing for machine-like repetition, arriving at the same crushing, tonnage-first destination through an industrial lens.
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -150,4 +150,4 @@ A: Black Sabbath is universally credited as doom metal's founding band, with Bil
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

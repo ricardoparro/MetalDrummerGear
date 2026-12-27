@@ -1,6 +1,6 @@
 # Top 10 Polyrhythmic Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/polyrhythmic-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/polyrhythmic-metal-drummers)
 
 ---
 
@@ -68,11 +68,11 @@ Full drummer profile: [Matt Halpern on MetalForge](https://metalforge.io/drummer
 
 ### 6. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Four decades of jazz-fusion polyrhythmic collaboration
 **Why ranked here:** Morgan Ågren has applied extraordinary polyrhythmic technique across the Mats/Morgan Band since 1981 and Kaipa since 2002, and recorded "Sol Niger Within" — a full-length collaboration with Meshuggah's own Fredrik Thordendal that pushes polyrhythmic precision into jazz-fusion extremity. Ågren earns rank #6 for the longest sustained polyrhythmic career on this list, spanning progressive rock, jazz fusion, and a metal collaboration directly connected to polyrhythmic metal's own founding lineage.
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #6 for: four decades of jazz-fusion polyrhythmic collaboration. Morgan Ågren has applied extraordinary polyrhythmic technique across the Mats/Morgan Band since 1981 and Kaipa since 2002, and recorded "Sol Niger Within" — a full-length collaboration with Meshuggah's own Fredrik Thordendal that pushes polyrhythmic precision into jazz-fusion extremity. Ågren earns rank #6 for the longest sustained polyrhythmic career on this list, spanning progressive rock, jazz fusion, and a metal collaboration directly connected to polyrhythmic metal's own founding lineage..
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #6 for: four decades of jazz-fusion polyrhythmic collaboration. Morgan Ågren has applied extraordinary polyrhythmic technique across the Mats/Morgan Band since 1981 and Kaipa since 2002, and recorded "Sol Niger Within" — a full-length collaboration with Meshuggah's own Fredrik Thordendal that pushes polyrhythmic precision into jazz-fusion extremity. Ågren earns rank #6 for the longest sustained polyrhythmic career on this list, spanning progressive rock, jazz fusion, and a metal collaboration directly connected to polyrhythmic metal's own founding lineage..
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -130,4 +130,4 @@ A: Tomas Haake and Danny Carey both play Sonor SQ2 kits, prized for the warm, co
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

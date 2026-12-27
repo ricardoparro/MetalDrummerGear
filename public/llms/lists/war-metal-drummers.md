@@ -1,6 +1,6 @@
 # Top 10 War Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/war-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/war-metal-drummers)
 
 ---
 
@@ -48,11 +48,11 @@ Full drummer profile: [Daray on MetalForge](https://metalforge.io/drummer/daray)
 
 ### 4. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Morbid Angel's bestial death metal genesis
 **Why ranked here:** Pete Sandoval helped pioneer the bestial, blasphemous strain of death metal with Morbid Angel that war metal's founders directly built upon, bringing chaotic, high-velocity blast beat aggression to some of extreme metal's most influential early recordings
 
-Pete Sandoval (Morbid Angel) earns rank #4 for: morbid angel's bestial death metal genesis. Pete Sandoval helped pioneer the bestial, blasphemous strain of death metal with Morbid Angel that war metal's founders directly built upon, bringing chaotic, high-velocity blast beat aggression to some of extreme metal's most influential early recordings.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #4 for: morbid angel's bestial death metal genesis. Pete Sandoval helped pioneer the bestial, blasphemous strain of death metal with Morbid Angel that war metal's founders directly built upon, bringing chaotic, high-velocity blast beat aggression to some of extreme metal's most influential early recordings.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -68,21 +68,21 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 6. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Morbid Angel and Hate Eternal's bestial extremity
 **Why ranked here:** Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains showcases the chaotic speed and bludgeoning power that defines bestial death metal's closest approach to war metal's uncompromising assault
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #6 for: morbid angel and hate eternal's bestial extremity. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains showcases the chaotic speed and bludgeoning power that defines bestial death metal's closest approach to war metal's uncompromising assault.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #6 for: morbid angel and hate eternal's bestial extremity. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains showcases the chaotic speed and bludgeoning power that defines bestial death metal's closest approach to war metal's uncompromising assault.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
 ### 7. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus and Misery Index's violent extremity
 **Why ranked here:** Kevin Talley's brutal death metal and grindcore work with Dying Fetus and Misery Index brings the same relentless, violent intensity that war metal's chaotic battlefield aesthetic demands, if channeled through a more structured death metal framework
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #7 for: dying fetus and misery index's violent extremity. Kevin Talley's brutal death metal and grindcore work with Dying Fetus and Misery Index brings the same relentless, violent intensity that war metal's chaotic battlefield aesthetic demands, if channeled through a more structured death metal framework.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #7 for: dying fetus and misery index's violent extremity. Kevin Talley's brutal death metal and grindcore work with Dying Fetus and Misery Index brings the same relentless, violent intensity that war metal's chaotic battlefield aesthetic demands, if channeled through a more structured death metal framework.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's technically extreme death metal assault
 **Why ranked here:** Hannes Grossmann's classically-informed technical death metal work with Obscura and Necrophagist demonstrates that extreme velocity and bestial intensity can coexist with compositional ambition, extending war metal's DNA into more technical territory
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #9 for: obscura's technically extreme death metal assault. Hannes Grossmann's classically-informed technical death metal work with Obscura and Necrophagist demonstrates that extreme velocity and bestial intensity can coexist with compositional ambition, extending war metal's DNA into more technical territory.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #9 for: obscura's technically extreme death metal assault. Hannes Grossmann's classically-informed technical death metal work with Obscura and Necrophagist demonstrates that extreme velocity and bestial intensity can coexist with compositional ambition, extending war metal's DNA into more technical territory.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -150,4 +150,4 @@ A: War metal's closest analogues favor gear built for raw, punishing extremity. 
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

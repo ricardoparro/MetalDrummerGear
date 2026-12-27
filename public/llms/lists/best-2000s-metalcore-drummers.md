@@ -1,6 +1,6 @@
 # Top 10 Best 2000s Metalcore Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-2000s-metalcore-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-2000s-metalcore-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Ben Koller on MetalForge](https://metalforge.io/drummer/b
 
 ### 3. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** A Grammy-nominated decade with Shadows Fall
 **Why ranked here:** Jason Bittner joined Shadows Fall in 2001 and powered the band's commercial breakthrough through the decade, including the Grammy-nominated "The War Within" (2004) and its follow-up "The Art of Balance" — albums that helped push metalcore's NWOAHM-adjacent wing into the mainstream. His technical precision and raw power earned him multiple "Best Metal Drummer" awards from Modern Drummer during exactly this stretch. Bittner earns rank #3 for a decade-defining, award-winning run at metalcore's commercial peak.
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #3 for: a grammy-nominated decade with shadows fall. Jason Bittner joined Shadows Fall in 2001 and powered the band's commercial breakthrough through the decade, including the Grammy-nominated "The War Within" (2004) and its follow-up "The Art of Balance" — albums that helped push metalcore's NWOAHM-adjacent wing into the mainstream. His technical precision and raw power earned him multiple "Best Metal Drummer" awards from Modern Drummer during exactly this stretch. Bittner earns rank #3 for a decade-defining, award-winning run at metalcore's commercial peak..
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #3 for: a grammy-nominated decade with shadows fall. Jason Bittner joined Shadows Fall in 2001 and powered the band's commercial breakthrough through the decade, including the Grammy-nominated "The War Within" (2004) and its follow-up "The Art of Balance" — albums that helped push metalcore's NWOAHM-adjacent wing into the mainstream. His technical precision and raw power earned him multiple "Best Metal Drummer" awards from Modern Drummer during exactly this stretch. Bittner earns rank #3 for a decade-defining, award-winning run at metalcore's commercial peak..
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
@@ -68,31 +68,33 @@ Full drummer profile: [Matt Halpern on MetalForge](https://metalforge.io/drummer
 
 ### 6. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Groove-metal crossover that shaped the metalcore scene's sound
 **Why ranked here:** Chris Adler's Lamb of God, though rooted in groove metal, released "Ashes of the Wake" (2004) and "Sacrament" (2006) at the height of the 2000s heavy music boom, touring alongside and directly influencing the era's metalcore bands with machine-gun double bass and crushing precision. His crossover appeal made Lamb of God a constant presence on the same festival bills and mixtapes as the decade's core metalcore acts. Adler earns rank #6 for a genre-adjacent influence that shaped the sound surrounding 2000s metalcore.
 
-Chris Adler (Lamb of God) earns rank #6 for: groove-metal crossover that shaped the metalcore scene's sound. Chris Adler's Lamb of God, though rooted in groove metal, released "Ashes of the Wake" (2004) and "Sacrament" (2006) at the height of the 2000s heavy music boom, touring alongside and directly influencing the era's metalcore bands with machine-gun double bass and crushing precision. His crossover appeal made Lamb of God a constant presence on the same festival bills and mixtapes as the decade's core metalcore acts. Adler earns rank #6 for a genre-adjacent influence that shaped the sound surrounding 2000s metalcore..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #6 for: groove-metal crossover that shaped the metalcore scene's sound. Chris Adler's Lamb of God, though rooted in groove metal, released "Ashes of the Wake" (2004) and "Sacrament" (2006) at the height of the 2000s heavy music boom, touring alongside and directly influencing the era's metalcore bands with machine-gun double bass and crushing precision. His crossover appeal made Lamb of God a constant presence on the same festival bills and mixtapes as the decade's core metalcore acts. Adler earns rank #6 for a genre-adjacent influence that shaped the sound surrounding 2000s metalcore..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
 ### 7. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Industrial breakdowns that shaped metalcore's vocabulary
 **Why ranked here:** Raymond Herrera's work with Fear Factory on "Archetype" (2004) and "Transgression" (2005) brought mechanically precise, breakdown-heavy industrial metal into the same decade metalcore was building its own breakdown vocabulary — and the two sounds cross-pollinated on shared festival bills throughout the 2000s. His rigid, machine-like double bass patterns influenced how a generation of metalcore drummers approached the genre's signature half-time breakdown. Herrera earns rank #7 for an industrial-metal influence embedded in metalcore's 2000s development.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #7 for: industrial breakdowns that shaped metalcore's vocabulary. Raymond Herrera's work with Fear Factory on "Archetype" (2004) and "Transgression" (2005) brought mechanically precise, breakdown-heavy industrial metal into the same decade metalcore was building its own breakdown vocabulary — and the two sounds cross-pollinated on shared festival bills throughout the 2000s. His rigid, machine-like double bass patterns influenced how a generation of metalcore drummers approached the genre's signature half-time breakdown. Herrera earns rank #7 for an industrial-metal influence embedded in metalcore's 2000s development..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #7 for: industrial breakdowns that shaped metalcore's vocabulary. Raymond Herrera's work with Fear Factory on "Archetype" (2004) and "Transgression" (2005) brought mechanically precise, breakdown-heavy industrial metal into the same decade metalcore was building its own breakdown vocabulary — and the two sounds cross-pollinated on shared festival bills throughout the 2000s. His rigid, machine-like double bass patterns influenced how a generation of metalcore drummers approached the genre's signature half-time breakdown. Herrera earns rank #7 for an industrial-metal influence embedded in metalcore's 2000s development..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
-### 8. Drummer #61
+### 8. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Beatdown hardcore founded right as the decade closed
 **Why ranked here:** Isaac Lamb co-founded Kublai Khan TX in 2009 in Sherman, Texas, launching the beatdown hardcore/metalcore band right at the close of the decade metalcore built its identity in. His crushing breakdowns and heavy groove carried the 2000s metalcore movement's breakdown-centric philosophy directly into the genre's next era. Lamb earns rank #8 for founding a band that bridges the decade's ending to metalcore's ongoing breakdown lineage.
 
-Drummer #61 (Unknown) earns rank #8 for: beatdown hardcore founded right as the decade closed. Isaac Lamb co-founded Kublai Khan TX in 2009 in Sherman, Texas, launching the beatdown hardcore/metalcore band right at the close of the decade metalcore built its identity in. His crushing breakdowns and heavy groove carried the 2000s metalcore movement's breakdown-centric philosophy directly into the genre's next era. Lamb earns rank #8 for founding a band that bridges the decade's ending to metalcore's ongoing breakdown lineage..
+Isaac Lamb (Kublai Khan TX) earns rank #8 for: beatdown hardcore founded right as the decade closed. Isaac Lamb co-founded Kublai Khan TX in 2009 in Sherman, Texas, launching the beatdown hardcore/metalcore band right at the close of the decade metalcore built its identity in. His crushing breakdowns and heavy groove carried the 2000s metalcore movement's breakdown-centric philosophy directly into the genre's next era. Lamb earns rank #8 for founding a band that bridges the decade's ending to metalcore's ongoing breakdown lineage..
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 9. Nick Augusto
 
@@ -148,4 +150,4 @@ A: Several drummers who built their reputations in the 2000s carried metalcore's
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

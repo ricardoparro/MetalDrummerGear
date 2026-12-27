@@ -1,6 +1,6 @@
 # Top 10 Avant-Garde Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/avant-garde-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/avant-garde-metal-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 3. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Frank Zappa of metal drumming
 **Why ranked here:** Swedish avant-garde genius whose work with Mats/Morgan and Fredrik Thordendal's Special Defects crosses jazz, metal, and experimental music with virtuosic wit
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #3 for: frank zappa of metal drumming. Swedish avant-garde genius whose work with Mats/Morgan and Fredrik Thordendal's Special Defects crosses jazz, metal, and experimental music with virtuosic wit.
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #3 for: frank zappa of metal drumming. Swedish avant-garde genius whose work with Mats/Morgan and Fredrik Thordendal's Special Defects crosses jazz, metal, and experimental music with virtuosic wit.
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -58,11 +58,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 5. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Avant-garde thrash multigenre master
 **Why ranked here:** Beyond Slayer's thrash roots, Dave Lombardo's work with Mr. Bungle, Fantômas, and Dead Cross puts him at the intersection of metal, free jazz, and experimental noise
 
-Dave Lombardo (Slayer) earns rank #5 for: avant-garde thrash multigenre master. Beyond Slayer's thrash roots, Dave Lombardo's work with Mr. Bungle, Fantômas, and Dead Cross puts him at the intersection of metal, free jazz, and experimental noise.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #5 for: avant-garde thrash multigenre master. Beyond Slayer's thrash roots, Dave Lombardo's work with Mr. Bungle, Fantômas, and Dead Cross puts him at the intersection of metal, free jazz, and experimental noise.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Matt Halpern on MetalForge](https://metalforge.io/drummer
 
 ### 10. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal theatrical visionary
 **Why ranked here:** Mike Portnoy's theatrical epic compositions, time signature marathons, and conceptual album drumming pushed progressive metal into operatic avant-garde territory
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #10 for: progressive metal theatrical visionary. Mike Portnoy's theatrical epic compositions, time signature marathons, and conceptual album drumming pushed progressive metal into operatic avant-garde territory.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #10 for: progressive metal theatrical visionary. Mike Portnoy's theatrical epic compositions, time signature marathons, and conceptual album drumming pushed progressive metal into operatic avant-garde territory.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -141,4 +141,4 @@ A: Avant-garde metal and progressive metal overlap significantly but have differ
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

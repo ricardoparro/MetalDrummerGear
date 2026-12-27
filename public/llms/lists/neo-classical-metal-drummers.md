@@ -1,6 +1,6 @@
 # Top 10 Neo-Classical Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/neo-classical-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/neo-classical-metal-drummers)
 
 ---
 
@@ -48,11 +48,11 @@ Full drummer profile: [Daniel Erlandsson on MetalForge](https://metalforge.io/dr
 
 ### 4. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Dream Theater's conservatory-caliber technical foundation
 **Why ranked here:** Mike Portnoy's work with Dream Theater and Liquid Tension Experiment channels classical music's compositional complexity — extended suites, time signature architecture, and thematic development — into progressive metal's most technically ambitious framework, a direct descendant of neo-classical metal's fusion of conservatory technique and heavy music
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #4 for: dream theater's conservatory-caliber technical foundation. Mike Portnoy's work with Dream Theater and Liquid Tension Experiment channels classical music's compositional complexity — extended suites, time signature architecture, and thematic development — into progressive metal's most technically ambitious framework, a direct descendant of neo-classical metal's fusion of conservatory technique and heavy music.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #4 for: dream theater's conservatory-caliber technical foundation. Mike Portnoy's work with Dream Theater and Liquid Tension Experiment channels classical music's compositional complexity — extended suites, time signature architecture, and thematic development — into progressive metal's most technically ambitious framework, a direct descendant of neo-classical metal's fusion of conservatory technique and heavy music.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -66,13 +66,15 @@ Blake Richardson (Between the Buried and Me) earns rank #5 for: between the buri
 
 Full drummer profile: [Blake Richardson on MetalForge](https://metalforge.io/drummer/blake-richardson)
 
-### 6. Drummer #62
+### 6. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Opeth's progressive death metal dynamic precision
 **Why ranked here:** Martin Axenrot's tenure in Opeth navigates Mikael Åkerfeldt's classical- and folk-influenced compositions, moving between delicate acoustic passages and crushing extremity with a dynamic control that mirrors classical music's expressive range
 
-Drummer #62 (Unknown) earns rank #6 for: opeth's progressive death metal dynamic precision. Martin Axenrot's tenure in Opeth navigates Mikael Åkerfeldt's classical- and folk-influenced compositions, moving between delicate acoustic passages and crushing extremity with a dynamic control that mirrors classical music's expressive range.
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #6 for: opeth's progressive death metal dynamic precision. Martin Axenrot's tenure in Opeth navigates Mikael Åkerfeldt's classical- and folk-influenced compositions, moving between delicate acoustic passages and crushing extremity with a dynamic control that mirrors classical music's expressive range.
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ### 7. Navene Koperweis
 
@@ -86,21 +88,21 @@ Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/dru
 
 ### 8. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** World-record technical precision from Dream Theater's Berklee-trained virtuoso
 **Why ranked here:** Mike Mangini's Dream Theater tenure and prior work with Steve Vai's instrumental virtuoso rock showcase the same conservatory-grade technical command that defines neo-classical playing — a former Berklee College of Music professor whose multiple drumming speed world records reflect academic rigor applied to extreme technical execution
 
-Mike Mangini (Dream Theater) earns rank #8 for: world-record technical precision from dream theater's berklee-trained virtuoso. Mike Mangini's Dream Theater tenure and prior work with Steve Vai's instrumental virtuoso rock showcase the same conservatory-grade technical command that defines neo-classical playing — a former Berklee College of Music professor whose multiple drumming speed world records reflect academic rigor applied to extreme technical execution.
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #8 for: world-record technical precision from dream theater's berklee-trained virtuoso. Mike Mangini's Dream Theater tenure and prior work with Steve Vai's instrumental virtuoso rock showcase the same conservatory-grade technical command that defines neo-classical playing — a former Berklee College of Music professor whose multiple drumming speed world records reflect academic rigor applied to extreme technical execution.
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
 ### 9. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death and Iced Earth's technical progressive-power metal precision
 **Why ranked here:** Richard Christy's work with Chuck Schuldiner's Death showcased complex, compositionally demanding progressive death metal technique, while his Iced Earth tenure applied that same technical rigor to power-thrash's neo-classical-adjacent riffing
 
-Richard Christy (Death / Iced Earth) earns rank #9 for: death and iced earth's technical progressive-power metal precision. Richard Christy's work with Chuck Schuldiner's Death showcased complex, compositionally demanding progressive death metal technique, while his Iced Earth tenure applied that same technical rigor to power-thrash's neo-classical-adjacent riffing.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #9 for: death and iced earth's technical progressive-power metal precision. Richard Christy's work with Chuck Schuldiner's Death showcased complex, compositionally demanding progressive death metal technique, while his Iced Earth tenure applied that same technical rigor to power-thrash's neo-classical-adjacent riffing.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -148,4 +150,4 @@ A: Neo-classical metal drummers favor gear built for both technical precision an
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

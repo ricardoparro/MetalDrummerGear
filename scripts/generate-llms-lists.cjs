@@ -30,93 +30,12 @@ try {
   process.exit(1);
 }
 
-// Frontend drummer ID → {name, band, slug} lookup table.
-// Source: api/sitemap.js (canonical mapping used by the frontend).
-const DRUMMER_MAP = {
-  1:  { name: 'Lars Ulrich',        band: 'Metallica',                              slug: 'lars-ulrich' },
-  2:  { name: 'Joey Jordison',       band: 'Slipknot',                               slug: 'joey-jordison' },
-  3:  { name: 'Gene Hoglan',         band: 'Death / Testament / Dethklok',           slug: 'gene-hoglan' },
-  4:  { name: 'Dave Lombardo',       band: 'Slayer',                                 slug: 'dave-lombardo' },
-  5:  { name: 'Tomas Haake',         band: 'Meshuggah',                              slug: 'tomas-haake' },
-  6:  { name: 'George Kollias',      band: 'Nile',                                   slug: 'george-kollias' },
-  7:  { name: 'Eloy Casagrande',     band: 'Sepultura / Slipknot',                   slug: 'eloy-casagrande' },
-  8:  { name: 'Ray Luzier',          band: 'Korn',                                   slug: 'ray-luzier' },
-  9:  { name: 'John Otto',           band: 'Limp Bizkit',                            slug: 'john-otto' },
-  10: { name: 'Jay Weinberg',        band: 'Slipknot / Suicidal Tendencies',         slug: 'jay-weinberg' },
-  11: { name: 'Vinnie Paul',         band: 'Pantera / Damageplan / Hellyeah',        slug: 'vinnie-paul' },
-  12: { name: 'Charlie Benante',     band: 'Anthrax / S.O.D.',                       slug: 'charlie-benante' },
-  13: { name: 'Mike Portnoy',        band: 'Dream Theater / The Winery Dogs',        slug: 'mike-portnoy' },
-  14: { name: 'Danny Carey',         band: 'Tool',                                   slug: 'danny-carey' },
-  15: { name: 'Mario Duplantier',    band: 'Gojira',                                 slug: 'mario-duplantier' },
-  16: { name: 'Brann Dailor',        band: 'Mastodon',                               slug: 'brann-dailor' },
-  17: { name: 'Chris Adler',         band: 'Lamb of God',                            slug: 'chris-adler' },
-  18: { name: 'Matt Halpern',        band: 'Periphery',                              slug: 'matt-halpern' },
-  19: { name: 'Inferno',             band: 'Behemoth',                               slug: 'inferno' },
-  20: { name: 'Hellhammer',          band: 'Mayhem',                                 slug: 'hellhammer' },
-  21: { name: 'Pete Sandoval',       band: 'Morbid Angel',                           slug: 'pete-sandoval' },
-  22: { name: 'Art Cruz',            band: 'Lamb of God',                            slug: 'art-cruz' },
-  23: { name: 'Arin Ilejay',         band: 'ex-Avenged Sevenfold',                   slug: 'arin-ilejay' },
-  24: { name: 'Navene Koperweis',    band: 'Entheos / ex-Animals as Leaders',        slug: 'navene-koperweis' },
-  25: { name: 'Alex Bent',           band: 'ex-Trivium / Arkaík / Dragonlord',       slug: 'alex-bent' },
-  26: { name: 'Shannon Larkin',      band: 'Godsmack / Ugly Kid Joe',                slug: 'shannon-larkin' },
-  27: { name: 'Raymond Herrera',     band: 'Fear Factory / Brujeria',                slug: 'raymond-herrera' },
-  28: { name: 'Morgan Ågren',        band: "Mats/Morgan Band / Fredrik Thordendal's Special Defects", slug: 'morgan-agren' },
-  29: { name: 'Igor Cavalera',       band: 'Sepultura / Cavalera Conspiracy',        slug: 'igor-cavalera' },
-  30: { name: 'Bill Ward',           band: 'Black Sabbath',                          slug: 'bill-ward' },
-  35: { name: 'Flo Mounier',         band: 'Cryptopsy',                              slug: 'flo-mounier' },
-  41: { name: 'Nicko McBrain',       band: 'Iron Maiden',                            slug: 'nicko-mcbrain' },
-  43: { name: 'Mikkey Dee',          band: 'Scorpions / Motörhead',                  slug: 'mikkey-dee' },
-  44: { name: 'Derek Roddy',         band: 'Hate Eternal / Nile',                    slug: 'derek-roddy' },
-  47: { name: 'Gavin Harrison',      band: 'Porcupine Tree / King Crimson',          slug: 'gavin-harrison' },
-  52: { name: 'Mike Mangini',        band: 'Dream Theater',                          slug: 'mike-mangini' },
-  // Issue #3837: ids used by the Tama/Pearl/DW kit-brand lists that fall outside
-  // this map's original 1-30/52 range. Only added where every existing list in
-  // TOP_10_LISTS already uses the id for the same drummer (verified via a full
-  // scan of top10Lists.js) — id 62 is deliberately NOT added here because it's
-  // used inconsistently across existing lists (Martin Axenrot in most, Matt
-  // Greiner in a couple), so filling it in would mis-attribute the others.
-  51: { name: 'Paul Mazurkiewicz',   band: 'Cannibal Corpse',                        slug: 'paul-mazurkiewicz' },
-  54: { name: 'Daniel Erlandsson',   band: 'Arch Enemy',                             slug: 'daniel-erlandsson' },
-  55: { name: 'Jaska Raatikainen',   band: 'Children of Bodom',                      slug: 'jaska-raatikainen' },
-  56: { name: 'Hannes Grossmann',    band: 'Obscura / Necrophagist',                 slug: 'hannes-grossmann' },
-  60: { name: 'Kevin Talley',        band: 'Dying Fetus / Misery Index',             slug: 'kevin-talley' },
-  // Issue #4207: ids verified against api/drummers/index.js as live profiles that
-  // are used consistently (same drummer) across every TOP_10_LISTS entry that
-  // references them. Ids NOT added here (e.g. 40, 61, 62, 63+) either have no live
-  // profile or are used inconsistently for different drummers across lists, so
-  // adding them would mis-attribute a link rather than just leave it missing.
-  31: { name: 'Nick Augusto',        band: 'ex-Trivium',                             slug: 'nick-augusto' },
-  32: { name: 'Matt Greiner',        band: 'August Burns Red',                       slug: 'matt-greiner' },
-  33: { name: 'Blake Richardson',    band: 'Between the Buried and Me',              slug: 'blake-richardson' },
-  34: { name: 'Ben Koller',          band: 'Converge / Mutoid Man / Killer Be Killed', slug: 'ben-koller' },
-  36: { name: 'Ryan Van Poederooyen', band: 'Devin Townsend Project',                slug: 'ryan-van-poederooyen' },
-  37: { name: 'Jason Bittner',       band: 'Shadows Fall / Overkill / Category 7',   slug: 'jason-bittner' },
-  38: { name: 'Martin Lopez',        band: 'Soen / ex-Opeth',                        slug: 'martin-lopez' },
-  39: { name: 'Travis Orbin',        band: 'Darkest Hour / ex-Periphery',            slug: 'travis-orbin' },
-  42: { name: 'Scott Travis',        band: 'Judas Priest',                           slug: 'scott-travis' },
-  45: { name: 'Dirk Verbeuren',      band: 'Megadeth',                               slug: 'dirk-verbeuren' },
-  46: { name: 'Frost',               band: 'Satyricon / 1349',                       slug: 'frost' },
-  48: { name: 'Abe Cunningham',      band: 'Deftones',                               slug: 'abe-cunningham' },
-  49: { name: 'Richard Christy',     band: 'Death / Iced Earth',                     slug: 'richard-christy' },
-  50: { name: 'Aquiles Priester',    band: 'Angra / W.A.S.P.',                       slug: 'aquiles-priester' },
-  53: { name: 'Matt Garstka',        band: 'Animals as Leaders',                     slug: 'matt-garstka' },
-  57: { name: 'Daray',               band: 'Dimmu Borgir / Vader',                   slug: 'daray' },
-  58: { name: 'Jocke Wallgren',      band: 'Amon Amarth',                            slug: 'jocke-wallgren' },
-  59: { name: 'Tim Yeung',           band: 'Morbid Angel / Hate Eternal / Vital Remains', slug: 'tim-yeung' },
-};
+// Drummer id → {name, band, slug}, derived from api/drummers/index.js (the one
+// roster module) — issue #12143. A list id that is not on the roster makes this
+// call exit non-zero with the list slug and id; there is no placeholder fallback.
+const getDrummer = require('./lib/roster-lookup.cjs').createListRoster(TOP_10_LISTS);
 
 const today = new Date().toISOString().split('T')[0];
-
-// Issue #4207: unmapped ids must never render a link — DRUMMER_MAP has no
-// synthetic fallback slug to point to, so callers check hasProfile(id) before
-// emitting the "Full profile" line rather than guessing a drummer-${id} URL.
-function getDrummer(id) {
-  return DRUMMER_MAP[id] || { name: `Drummer #${id}`, band: 'Unknown', slug: null };
-}
-
-function hasProfile(id) {
-  return Boolean(DRUMMER_MAP[id]);
-}
 
 function renderEntry(id, ranking) {
   const d = getDrummer(id);
@@ -154,10 +73,8 @@ function renderEntry(id, ranking) {
     lines.push(`${d.name} (${d.band}) earns rank #${rank} for: ${highlight.toLowerCase()}. ${reason}.`);
   }
 
-  if (hasProfile(id)) {
-    lines.push('');
-    lines.push(`Full profile: https://metalforge.io/drummer/${d.slug}`);
-  }
+  lines.push('');
+  lines.push(`Full profile: https://metalforge.io/drummer/${d.slug}`);
   lines.push('');
 
   return lines.join('\n');

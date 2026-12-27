@@ -1,6 +1,6 @@
 # Top 10 Progressive Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-death-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock — Death's compositional backbone
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" set the gold standard for progressive death metal drumming — metronomic precision at extreme speeds combined with compositional intelligence that elevated the entire genre
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #1 for: the atomic clock — death's compositional backbone. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" set the gold standard for progressive death metal drumming — metronomic precision at extreme speeds combined with compositional intelligence that elevated the entire genre.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #1 for: the atomic clock — death's compositional backbone. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" set the gold standard for progressive death metal drumming — metronomic precision at extreme speeds combined with compositional intelligence that elevated the entire genre.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -88,11 +88,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 8. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal patriarch — DT's technical foundation
 **Why ranked here:** Mike Portnoy's Dream Theater work established the template for progressive metal drumming that prog-death bands built upon — 100+ time signature changes per song and the blueprint for complex arrangement drumming in heavy music
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #8 for: progressive metal patriarch — dt's technical foundation. Mike Portnoy's Dream Theater work established the template for progressive metal drumming that prog-death bands built upon — 100+ time signature changes per song and the blueprint for complex arrangement drumming in heavy music.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #8 for: progressive metal patriarch — dt's technical foundation. Mike Portnoy's Dream Theater work established the template for progressive metal drumming that prog-death bands built upon — 100+ time signature changes per song and the blueprint for complex arrangement drumming in heavy music.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -141,4 +141,4 @@ A: Progressive death metal drumming requires everything death metal demands — 
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

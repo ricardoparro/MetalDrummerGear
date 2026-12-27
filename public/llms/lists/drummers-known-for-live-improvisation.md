@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Known for Live Improvisation — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/drummers-known-for-live-improvisation)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/drummers-known-for-live-improvisation)
 
 ---
 
@@ -44,31 +44,31 @@ Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** A career built on jam-based composition
 **Why ranked here:** Mike Portnoy co-founded the explicitly improvisation-driven instrumental supergroup Liquid Tension Experiment in 1997, a project built around musicians jamming compositions into existence rather than arranging them beforehand. That same appetite for reinterpreting material on the fly carried into Dream Theater's live shows, which built a reputation around extended drum solos and fan-voted setlists reworked in real time.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #2 for: a career built on jam-based composition. Mike Portnoy co-founded the explicitly improvisation-driven instrumental supergroup Liquid Tension Experiment in 1997, a project built around musicians jamming compositions into existence rather than arranging them beforehand. That same appetite for reinterpreting material on the fly carried into Dream Theater's live shows, which built a reputation around extended drum solos and fan-voted setlists reworked in real time..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #2 for: a career built on jam-based composition. Mike Portnoy co-founded the explicitly improvisation-driven instrumental supergroup Liquid Tension Experiment in 1997, a project built around musicians jamming compositions into existence rather than arranging them beforehand. That same appetite for reinterpreting material on the fly carried into Dream Theater's live shows, which built a reputation around extended drum solos and fan-voted setlists reworked in real time..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 3. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** From Slayer's precision to free-jazz-adjacent chaos
 **Why ranked here:** Dave Lombardo's side-project catalog — Mr. Bungle, Fantômas, and Dead Cross — pulls him from thrash metal's rehearsed precision into avant-garde, free-jazz-adjacent experimentation, genres built around exactly the kind of in-the-moment unpredictability Slayer's tightly arranged material never called for.
 
-Dave Lombardo (Slayer) earns rank #3 for: from slayer's precision to free-jazz-adjacent chaos. Dave Lombardo's side-project catalog — Mr. Bungle, Fantômas, and Dead Cross — pulls him from thrash metal's rehearsed precision into avant-garde, free-jazz-adjacent experimentation, genres built around exactly the kind of in-the-moment unpredictability Slayer's tightly arranged material never called for..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #3 for: from slayer's precision to free-jazz-adjacent chaos. Dave Lombardo's side-project catalog — Mr. Bungle, Fantômas, and Dead Cross — pulls him from thrash metal's rehearsed precision into avant-garde, free-jazz-adjacent experimentation, genres built around exactly the kind of in-the-moment unpredictability Slayer's tightly arranged material never called for..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 4. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Zappa's handpicked prodigy
 **Why ranked here:** Morgan Ågren was personally recruited by Frank Zappa at age 17 to join a scene built around demanding, virtuosic live improvisation from its musicians, and his ongoing work with the Mats/Morgan Band carries that same improvisational, jazz-fusion sensibility across some of the most rhythmically unpredictable recordings in any genre.
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #4 for: zappa's handpicked prodigy. Morgan Ågren was personally recruited by Frank Zappa at age 17 to join a scene built around demanding, virtuosic live improvisation from its musicians, and his ongoing work with the Mats/Morgan Band carries that same improvisational, jazz-fusion sensibility across some of the most rhythmically unpredictable recordings in any genre..
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #4 for: zappa's handpicked prodigy. Morgan Ågren was personally recruited by Frank Zappa at age 17 to join a scene built around demanding, virtuosic live improvisation from its musicians, and his ongoing work with the Mats/Morgan Band carries that same improvisational, jazz-fusion sensibility across some of the most rhythmically unpredictable recordings in any genre..
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -124,11 +124,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 10. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** From tribal metal pioneer to real-time electronic performer
 **Why ranked here:** Igor Cavalera's post-Sepultura career includes Mixhell, an electronic music project where he performs as a DJ and producer — a live format built entirely around real-time mixing decisions, a genuinely different kind of improvisation than the tribal-influenced metal drumming that made his name on Sepultura's "Roots" (1996).
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #10 for: from tribal metal pioneer to real-time electronic performer. Igor Cavalera's post-Sepultura career includes Mixhell, an electronic music project where he performs as a DJ and producer — a live format built entirely around real-time mixing decisions, a genuinely different kind of improvisation than the tribal-influenced metal drumming that made his name on Sepultura's "Roots" (1996)..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #10 for: from tribal metal pioneer to real-time electronic performer. Igor Cavalera's post-Sepultura career includes Mixhell, an electronic music project where he performs as a DJ and producer — a live format built entirely around real-time mixing decisions, a genuinely different kind of improvisation than the tribal-influenced metal drumming that made his name on Sepultura's "Roots" (1996)..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
@@ -172,4 +172,4 @@ A: Often, yes. Danny Carey's Volto! and Mike Portnoy's Liquid Tension Experiment
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

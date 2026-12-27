@@ -1,6 +1,6 @@
 # Top 10 Djent Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/djent-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/djent-metal-drummers)
 
 ---
 
@@ -48,11 +48,11 @@ Full drummer profile: [Matt Garstka on MetalForge](https://metalforge.io/drummer
 
 ### 4. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Trivium's modern djent-metalcore crossover
 **Why ranked here:** Alex Bent brought technical death metal precision into Trivium's increasingly djent-influenced modern metal sound, demonstrating how the genre's polyrhythmic vocabulary has spread into mainstream metalcore
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #4 for: trivium's modern djent-metalcore crossover. Alex Bent brought technical death metal precision into Trivium's increasingly djent-influenced modern metal sound, demonstrating how the genre's polyrhythmic vocabulary has spread into mainstream metalcore.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #4 for: trivium's modern djent-metalcore crossover. Alex Bent brought technical death metal precision into Trivium's increasingly djent-influenced modern metal sound, demonstrating how the genre's polyrhythmic vocabulary has spread into mainstream metalcore.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Matt Greiner on MetalForge](https://metalforge.io/drummer
 
 ### 6. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Slipknot and Suicidal Tendencies' djent-adjacent aggression
 **Why ranked here:** Jay Weinberg's work spanning Slipknot's modern metal aggression and Suicidal Tendencies' crossover thrash reflects djent's influence bleeding into nu-metal and hardcore-adjacent scenes
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #6 for: slipknot and suicidal tendencies' djent-adjacent aggression. Jay Weinberg's work spanning Slipknot's modern metal aggression and Suicidal Tendencies' crossover thrash reflects djent's influence bleeding into nu-metal and hardcore-adjacent scenes.
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #6 for: slipknot and suicidal tendencies' djent-adjacent aggression. Jay Weinberg's work spanning Slipknot's modern metal aggression and Suicidal Tendencies' crossover thrash reflects djent's influence bleeding into nu-metal and hardcore-adjacent scenes.
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
 ### 7. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Direct lineage to djent's guitar-tone originator
 **Why ranked here:** Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #7 for: direct lineage to djent's guitar-tone originator. Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name.
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #7 for: direct lineage to djent's guitar-tone originator. Morgan Ågren's work on Meshuggah guitarist Fredrik Thordendal's solo album "Sol Niger Within" places him in direct collaboration with the musician whose guitar tone gave the djent genre its name.
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -150,4 +150,4 @@ A: Djent drummers favor kits and cymbals that deliver clear articulation at comp
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

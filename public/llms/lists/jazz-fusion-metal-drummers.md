@@ -1,6 +1,6 @@
 # Top 10 Jazz Fusion Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/jazz-fusion-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/jazz-fusion-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Matt Garstka on MetalForge](https://metalforge.io/drummer
 
 ### 2. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** A career built inside jazz fusion proper
 **Why ranked here:** Morgan Ågren's genre tag reads Progressive Rock / Progressive Metal / Jazz Fusion for a reason — his work with Mats/Morgan Band, Kaipa, and Meshuggah guitarist Fredrik Thordendal's Special Defects places him inside jazz fusion's own scene rather than merely borrowing its vocabulary for metal. Morgan Ågren earns rank #2 as the drummer whose career most directly straddles jazz fusion and progressive metal as equal, native disciplines.
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #2 for: a career built inside jazz fusion proper. Morgan Ågren's genre tag reads Progressive Rock / Progressive Metal / Jazz Fusion for a reason — his work with Mats/Morgan Band, Kaipa, and Meshuggah guitarist Fredrik Thordendal's Special Defects places him inside jazz fusion's own scene rather than merely borrowing its vocabulary for metal. Morgan Ågren earns rank #2 as the drummer whose career most directly straddles jazz fusion and progressive metal as equal, native disciplines..
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #2 for: a career built inside jazz fusion proper. Morgan Ågren's genre tag reads Progressive Rock / Progressive Metal / Jazz Fusion for a reason — his work with Mats/Morgan Band, Kaipa, and Meshuggah guitarist Fredrik Thordendal's Special Defects places him inside jazz fusion's own scene rather than merely borrowing its vocabulary for metal. Morgan Ågren earns rank #2 as the drummer whose career most directly straddles jazz fusion and progressive metal as equal, native disciplines..
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 4. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Dream Theater's jazz-fusion-informed founding drummer
 **Why ranked here:** Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year drumming style that explicitly combines jazz fusion influences with heavy metal power, intricate double bass patterns, and complex time signatures across the band's defining progressive metal catalog. Mike Portnoy earns rank #4 as one of the most influential drummers to bring jazz fusion vocabulary into mainstream progressive metal.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #4 for: dream theater's jazz-fusion-informed founding drummer. Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year drumming style that explicitly combines jazz fusion influences with heavy metal power, intricate double bass patterns, and complex time signatures across the band's defining progressive metal catalog. Mike Portnoy earns rank #4 as one of the most influential drummers to bring jazz fusion vocabulary into mainstream progressive metal..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #4 for: dream theater's jazz-fusion-informed founding drummer. Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year drumming style that explicitly combines jazz fusion influences with heavy metal power, intricate double bass patterns, and complex time signatures across the band's defining progressive metal catalog. Mike Portnoy earns rank #4 as one of the most influential drummers to bring jazz fusion vocabulary into mainstream progressive metal..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -98,21 +98,23 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 ### 9. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's Berklee-trained technical command
 **Why ranked here:** Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms built on a jazz-conservatory foundation into progressive metal's most demanding compositions. Mike Mangini earns rank #9 for an academic, jazz-informed approach to rhythmic complexity.
 
-Mike Mangini (Dream Theater) earns rank #9 for: dream theater's berklee-trained technical command. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms built on a jazz-conservatory foundation into progressive metal's most demanding compositions. Mike Mangini earns rank #9 for an academic, jazz-informed approach to rhythmic complexity..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #9 for: dream theater's berklee-trained technical command. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and incorporates odd time signatures and complex polyrhythms built on a jazz-conservatory foundation into progressive metal's most demanding compositions. Mike Mangini earns rank #9 for an academic, jazz-informed approach to rhythmic complexity..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
-### 10. Drummer #62
+### 10. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Carrying Opeth's jazz-informed vocabulary forward
 **Why ranked here:** Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006 and has honored the progressive, jazz-informed vocabulary Lopez established across "Watershed" (2008), "Heritage" (2011), and "Pale Communion" (2014), even while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #10 for sustaining jazz fusion metal's melodic sensibility inside one of progressive death metal's most demanding drum chairs.
 
-Drummer #62 (Unknown) earns rank #10 for: carrying opeth's jazz-informed vocabulary forward. Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006 and has honored the progressive, jazz-informed vocabulary Lopez established across "Watershed" (2008), "Heritage" (2011), and "Pale Communion" (2014), even while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #10 for sustaining jazz fusion metal's melodic sensibility inside one of progressive death metal's most demanding drum chairs..
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #10 for: carrying opeth's jazz-informed vocabulary forward. Martin Axenrot replaced Martin Lopez in Opeth's drum chair in 2006 and has honored the progressive, jazz-informed vocabulary Lopez established across "Watershed" (2008), "Heritage" (2011), and "Pale Communion" (2014), even while bringing a heavier attack from his Bloodbath and Witchery background. Martin Axenrot earns rank #10 for sustaining jazz fusion metal's melodic sensibility inside one of progressive death metal's most demanding drum chairs..
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ---
 
@@ -148,4 +150,4 @@ A: Cynic is widely credited as jazz fusion metal's defining band, Sean Reinert's
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

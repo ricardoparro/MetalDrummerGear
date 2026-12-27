@@ -1,6 +1,6 @@
 # Top 10 Most Underrated Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-underrated-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-underrated-metal-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Frank Zappa's handpicked prodigy and Sweden's secret weapon
 **Why ranked here:** Morgan Ågren was personally recruited by Frank Zappa at age 17 and has produced some of the most rhythmically complex recordings in any genre — his work with the Mats/Morgan Band crosses jazz, avant-garde, and metal with virtuosity that places him among the world's greatest living drummers
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #3 for: frank zappa's handpicked prodigy and sweden's secret weapon. Morgan Ågren was personally recruited by Frank Zappa at age 17 and has produced some of the most rhythmically complex recordings in any genre — his work with the Mats/Morgan Band crosses jazz, avant-garde, and metal with virtuosity that places him among the world's greatest living drummers.
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #3 for: frank zappa's handpicked prodigy and sweden's secret weapon. Morgan Ågren was personally recruited by Frank Zappa at age 17 and has produced some of the most rhythmically complex recordings in any genre — his work with the Mats/Morgan Band crosses jazz, avant-garde, and metal with virtuosity that places him among the world's greatest living drummers.
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Martin Lopez on MetalForge](https://metalforge.io/drummer
 
 ### 6. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Grindcore precision meets brutal death metal groove
 **Why ranked here:** Kevin Talley's work with Dying Fetus and Misery Index represents extreme metal drumming at its most punishing and grooviest simultaneously — a combination most drummers can't manage at half the speed, yet he operates largely under the mainstream radar
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #6 for: grindcore precision meets brutal death metal groove. Kevin Talley's work with Dying Fetus and Misery Index represents extreme metal drumming at its most punishing and grooviest simultaneously — a combination most drummers can't manage at half the speed, yet he operates largely under the mainstream radar.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #6 for: grindcore precision meets brutal death metal groove. Kevin Talley's work with Dying Fetus and Misery Index represents extreme metal drumming at its most punishing and grooviest simultaneously — a combination most drummers can't manage at half the speed, yet he operates largely under the mainstream radar.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Blake Richardson on MetalForge](https://metalforge.io/dru
 
 ### 9. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** The final recordings with Chuck Schuldiner — perfection
 **Why ranked here:** Richard Christy's drumming on Death's The Sound of Perseverance — Chuck Schuldiner's final album — is widely considered the apex of technical death metal drum performance, yet his name rarely surfaces in conversations about the genre's greatest practitioners
 
-Richard Christy (Death / Iced Earth) earns rank #9 for: the final recordings with chuck schuldiner — perfection. Richard Christy's drumming on Death's The Sound of Perseverance — Chuck Schuldiner's final album — is widely considered the apex of technical death metal drum performance, yet his name rarely surfaces in conversations about the genre's greatest practitioners.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #9 for: the final recordings with chuck schuldiner — perfection. Richard Christy's drumming on Death's The Sound of Perseverance — Chuck Schuldiner's final album — is widely considered the apex of technical death metal drum performance, yet his name rarely surfaces in conversations about the genre's greatest practitioners.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -132,4 +132,4 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

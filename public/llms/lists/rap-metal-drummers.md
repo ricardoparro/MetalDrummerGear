@@ -1,6 +1,6 @@
 # Top 10 Rap-Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/rap-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/rap-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [John Otto on MetalForge](https://metalforge.io/drummer/jo
 
 ### 2. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax and Public Enemy's pioneering crossover
 **Why ranked here:** Charlie Benante has drummed for Anthrax since 1983 and appeared on all 11 of the band's studio albums, primarily within thrash metal. But Anthrax's 1991 cover of Public Enemy's "Bring the Noise," recorded with Chuck D and released on "Attack of the Killer B's," alongside the two bands' shared touring, is widely cited as one of rap-metal's founding crossover statements — predating Rage Against the Machine and Limp Bizkit by several years. Benante earns rank #2 for a genuine, historically significant rap-metal credit even though his main catalog sits in thrash metal.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #2 for: anthrax and public enemy's pioneering crossover. Charlie Benante has drummed for Anthrax since 1983 and appeared on all 11 of the band's studio albums, primarily within thrash metal. But Anthrax's 1991 cover of Public Enemy's "Bring the Noise," recorded with Chuck D and released on "Attack of the Killer B's," alongside the two bands' shared touring, is widely cited as one of rap-metal's founding crossover statements — predating Rage Against the Machine and Limp Bizkit by several years. Benante earns rank #2 for a genuine, historically significant rap-metal credit even though his main catalog sits in thrash metal..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #2 for: anthrax and public enemy's pioneering crossover. Charlie Benante has drummed for Anthrax since 1983 and appeared on all 11 of the band's studio albums, primarily within thrash metal. But Anthrax's 1991 cover of Public Enemy's "Bring the Noise," recorded with Chuck D and released on "Attack of the Killer B's," alongside the two bands' shared touring, is widely cited as one of rap-metal's founding crossover statements — predating Rage Against the Machine and Limp Bizkit by several years. Benante earns rank #2 for a genuine, historically significant rap-metal credit even though his main catalog sits in thrash metal..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -80,4 +80,4 @@ A: Rap-metal specifically pairs rapped or rap-cadence vocals with metal instrume
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

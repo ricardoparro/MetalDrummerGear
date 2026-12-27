@@ -1,6 +1,6 @@
 # Top 10 Most Expensive Metal Drum Setups — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-expensive-drum-setups)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-expensive-drum-setups)
 
 ---
 
@@ -74,7 +74,7 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 ### 7. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Est. €8,000+ setup
 **Why ranked here:** Pearl Reference + extensive Roland electronics + Sabian HHX Evolution
 **Estimated kit value:** €8,000+
@@ -83,7 +83,7 @@ Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer
 
 ### 8. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Est. €7,500+ setup
 **Why ranked here:** Tama Starclassic + Sabian HHX series
 **Estimated kit value:** €7,500+
@@ -135,4 +135,4 @@ A: At that price point, you're paying for custom shell specifications, exotic wo
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

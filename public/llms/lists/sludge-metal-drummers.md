@@ -1,6 +1,6 @@
 # Top 10 Sludge Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/sludge-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/sludge-metal-drummers)
 
 ---
 
@@ -28,21 +28,21 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 2. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's Chaos A.D. sludge-adjacent tribal weight
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) built a grinding, down-tuned heaviness that parallels sludge metal's own tonnage-first, repetition-driven foundation, fusing Brazilian indigenous rhythm with the same crushing weight New Orleans sludge bands built their sound around. Igor Cavalera earns rank #2 for a rhythmic vocabulary that arrives at sludge metal's crushing destination through an entirely different regional lineage.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #2 for: sepultura's chaos a.d. sludge-adjacent tribal weight. Igor Cavalera's tribal-influenced drumming on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) built a grinding, down-tuned heaviness that parallels sludge metal's own tonnage-first, repetition-driven foundation, fusing Brazilian indigenous rhythm with the same crushing weight New Orleans sludge bands built their sound around. Igor Cavalera earns rank #2 for a rhythmic vocabulary that arrives at sludge metal's crushing destination through an entirely different regional lineage..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #2 for: sepultura's chaos a.d. sludge-adjacent tribal weight. Igor Cavalera's tribal-influenced drumming on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) built a grinding, down-tuned heaviness that parallels sludge metal's own tonnage-first, repetition-driven foundation, fusing Brazilian indigenous rhythm with the same crushing weight New Orleans sludge bands built their sound around. Igor Cavalera earns rank #2 for a rhythmic vocabulary that arrives at sludge metal's crushing destination through an entirely different regional lineage..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 3. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Godsmack's sludgy, riff-locked hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves that carry sludge metal's tempo-disciplined heaviness into mainstream hard rock, the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation. Shannon Larkin earns rank #3 for demonstrating sludge metal's crushing template could translate into platinum-selling commercial hard rock.
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #3 for: godsmack's sludgy, riff-locked hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves that carry sludge metal's tempo-disciplined heaviness into mainstream hard rock, the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation. Shannon Larkin earns rank #3 for demonstrating sludge metal's crushing template could translate into platinum-selling commercial hard rock..
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #3 for: godsmack's sludgy, riff-locked hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors slow-building, riff-locked grooves that carry sludge metal's tempo-disciplined heaviness into mainstream hard rock, the same patient, weight-over-speed philosophy that defines the genre's rhythmic foundation. Shannon Larkin earns rank #3 for demonstrating sludge metal's crushing template could translate into platinum-selling commercial hard rock..
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -58,11 +58,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 5. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Fear Factory's mechanical, industrial-sludge crush
 **Why ranked here:** Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness on "Demanufacture" (1995) and "Obsolete" — slow, grinding passages that trade sludge metal's organic murk for machine-like repetition while arriving at the same crushing destination. Raymond Herrera earns rank #5 for an industrial lens on sludge metal's tonnage-first, tempo-locked philosophy.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #5 for: fear factory's mechanical, industrial-sludge crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness on "Demanufacture" (1995) and "Obsolete" — slow, grinding passages that trade sludge metal's organic murk for machine-like repetition while arriving at the same crushing destination. Raymond Herrera earns rank #5 for an industrial lens on sludge metal's tonnage-first, tempo-locked philosophy..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #5 for: fear factory's mechanical, industrial-sludge crush. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's mechanical, tempo-locked heaviness on "Demanufacture" (1995) and "Obsolete" — slow, grinding passages that trade sludge metal's organic murk for machine-like repetition while arriving at the same crushing destination. Raymond Herrera earns rank #5 for an industrial lens on sludge metal's tonnage-first, tempo-locked philosophy..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -78,21 +78,21 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 ### 7. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Doom-death compositional discipline sludge's slower passages require
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #7 for: doom-death compositional discipline sludge's slower passages require. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death compositional discipline sludge's slower passages require. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 8. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Lamb of God's groove-sludge hybrid aggression
 **Why ranked here:** Chris Adler's precision double bass drumming and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004) blend New Wave of American Heavy Metal aggression with sludge-adjacent breakdown weight, a hybrid that reflects sludge metal's influence spreading into 2000s American metalcore. Chris Adler earns rank #8 for carrying sludge metal's crushing, riff-locked DNA into groove metal's more technically precise wing.
 
-Chris Adler (Lamb of God) earns rank #8 for: lamb of god's groove-sludge hybrid aggression. Chris Adler's precision double bass drumming and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004) blend New Wave of American Heavy Metal aggression with sludge-adjacent breakdown weight, a hybrid that reflects sludge metal's influence spreading into 2000s American metalcore. Chris Adler earns rank #8 for carrying sludge metal's crushing, riff-locked DNA into groove metal's more technically precise wing..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #8 for: lamb of god's groove-sludge hybrid aggression. Chris Adler's precision double bass drumming and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004) blend New Wave of American Heavy Metal aggression with sludge-adjacent breakdown weight, a hybrid that reflects sludge metal's influence spreading into 2000s American metalcore. Chris Adler earns rank #8 for carrying sludge metal's crushing, riff-locked DNA into groove metal's more technically precise wing..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -150,4 +150,4 @@ A: Eyehategod is widely credited as sludge metal's most influential band, its fe
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

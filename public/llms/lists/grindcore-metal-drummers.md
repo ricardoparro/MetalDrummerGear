@@ -1,6 +1,6 @@
 # Top 10 Grindcore Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/grindcore-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/grindcore-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Terrorizer and Morbid Angel's grindcore-to-death-metal bridge
 **Why ranked here:** Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their landmark 1989 album "World Downfall," one of the genre's most influential records, before bringing that same blast beat mastery to Morbid Angel — a direct link between grindcore's founding generation and death metal's biggest stage
 
-Pete Sandoval (Morbid Angel) earns rank #1 for: terrorizer and morbid angel's grindcore-to-death-metal bridge. Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their landmark 1989 album "World Downfall," one of the genre's most influential records, before bringing that same blast beat mastery to Morbid Angel — a direct link between grindcore's founding generation and death metal's biggest stage.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #1 for: terrorizer and morbid angel's grindcore-to-death-metal bridge. Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their landmark 1989 album "World Downfall," one of the genre's most influential records, before bringing that same blast beat mastery to Morbid Angel — a direct link between grindcore's founding generation and death metal's biggest stage.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -38,11 +38,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus and Misery Index's grindcore-caliber speed
 **Why ranked here:** Kevin Talley's work spans brutal death metal and grindcore directly — Dying Fetus, Misery Index, and Six Feet Under all showcase the incredibly fast, precise drumming that helped define brutal death metal's grindcore-adjacent extremity
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #3 for: dying fetus and misery index's grindcore-caliber speed. Kevin Talley's work spans brutal death metal and grindcore directly — Dying Fetus, Misery Index, and Six Feet Under all showcase the incredibly fast, precise drumming that helped define brutal death metal's grindcore-adjacent extremity.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #3 for: dying fetus and misery index's grindcore-caliber speed. Kevin Talley's work spans brutal death metal and grindcore directly — Dying Fetus, Misery Index, and Six Feet Under all showcase the incredibly fast, precise drumming that helped define brutal death metal's grindcore-adjacent extremity.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -78,41 +78,41 @@ Full drummer profile: [Hellhammer on MetalForge](https://metalforge.io/drummer/h
 
 ### 7. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Cross-genre extreme speed for hire
 **Why ranked here:** Tim Yeung's work with Hate Eternal, Morbid Angel, Vital Remains, and Divine Heresy showcases the incredible speed, precision, and endurance that made him one of the most sought-after drummers in death metal — the same attributes grindcore drumming demands at its most extreme
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #7 for: cross-genre extreme speed for hire. Tim Yeung's work with Hate Eternal, Morbid Angel, Vital Remains, and Divine Heresy showcases the incredible speed, precision, and endurance that made him one of the most sought-after drummers in death metal — the same attributes grindcore drumming demands at its most extreme.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #7 for: cross-genre extreme speed for hire. Tim Yeung's work with Hate Eternal, Morbid Angel, Vital Remains, and Divine Heresy showcases the incredible speed, precision, and endurance that made him one of the most sought-after drummers in death metal — the same attributes grindcore drumming demands at its most extreme.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
 ### 8. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death and Charred Walls of the Damned technical extremity
 **Why ranked here:** Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on
 
-Richard Christy (Death / Iced Earth) earns rank #8 for: death and charred walls of the damned technical extremity. Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #8 for: death and charred walls of the damned technical extremity. Richard Christy's technical ability and musicality on Death's "The Sound of Perseverance" and his own extreme metal project Charred Walls of the Damned demonstrate the blast beat speed and precision that grindcore's technical wing depends on.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 9. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's precision at speed
 **Why ranked here:** Gene Hoglan's nickname "The Atomic Clock" reflects decades of metronomic precision at extreme tempos across Death, Dark Angel, Testament, and Strapping Young Lad — the combination of speed, power, and control that grindcore drumming's blast beat foundation is built on
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #9 for: the atomic clock's precision at speed. Gene Hoglan's nickname "The Atomic Clock" reflects decades of metronomic precision at extreme tempos across Death, Dark Angel, Testament, and Strapping Young Lad — the combination of speed, power, and control that grindcore drumming's blast beat foundation is built on.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #9 for: the atomic clock's precision at speed. Gene Hoglan's nickname "The Atomic Clock" reflects decades of metronomic precision at extreme tempos across Death, Dark Angel, Testament, and Strapping Young Lad — the combination of speed, power, and control that grindcore drumming's blast beat foundation is built on.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 10. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's classically-trained extreme speed
 **Why ranked here:** Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal precision, extending grindcore's blast beat vocabulary into technically demanding, compositionally ambitious territory
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #10 for: obscura's classically-trained extreme speed. Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal precision, extending grindcore's blast beat vocabulary into technically demanding, compositionally ambitious territory.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #10 for: obscura's classically-trained extreme speed. Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal precision, extending grindcore's blast beat vocabulary into technically demanding, compositionally ambitious territory.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -150,4 +150,4 @@ A: Grindcore's extreme tempos demand lightweight, direct-drive double pedals and
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

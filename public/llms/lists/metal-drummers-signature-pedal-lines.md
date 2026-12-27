@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers' Signature & Standout Pedal Lines — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-pedal-lines)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-pedal-lines)
 
 ---
 
@@ -40,11 +40,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Thrash's double-bass pioneer — no named signature pedal, but an undisputed legacy
 **Why ranked here:** Dave Lombardo is the drummer most credited with popularizing double bass drumming in thrash metal, powering the relentless kick patterns behind landmark Slayer recordings like "Reign in Blood." MetalForge's verified gear record does not document a specific current pedal model for him, so this entry rounds out the list on the strength of the double-bass tradition itself rather than a named product. Lombardo earns rank #3 for pioneering the technique that every other pedal story on this list ultimately serves.
 
-Dave Lombardo (Slayer) earns rank #3 for: thrash's double-bass pioneer — no named signature pedal, but an undisputed legacy. Dave Lombardo is the drummer most credited with popularizing double bass drumming in thrash metal, powering the relentless kick patterns behind landmark Slayer recordings like "Reign in Blood." MetalForge's verified gear record does not document a specific current pedal model for him, so this entry rounds out the list on the strength of the double-bass tradition itself rather than a named product. Lombardo earns rank #3 for pioneering the technique that every other pedal story on this list ultimately serves..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #3 for: thrash's double-bass pioneer — no named signature pedal, but an undisputed legacy. Dave Lombardo is the drummer most credited with popularizing double bass drumming in thrash metal, powering the relentless kick patterns behind landmark Slayer recordings like "Reign in Blood." MetalForge's verified gear record does not document a specific current pedal model for him, so this entry rounds out the list on the strength of the double-bass tradition itself rather than a named product. Lombardo earns rank #3 for pioneering the technique that every other pedal story on this list ultimately serves..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -80,11 +80,11 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 7. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** Ludwig Speed King — the pedal that carried heavy metal's birth
 **Why ranked here:** Bill Ward relied entirely on a single Ludwig Speed King pedal throughout his entire Black Sabbath tenure, never adopting a double kick even as he built the swinging, jazz-rooted foot patterns that anchored "Iron Man" and "War Pigs." As the drummer most credited with inventing heavy metal drumming itself, Ward's choice to build that foundational vocabulary on a single named pedal model — rather than the double-pedal setups that would later become common in the genre he founded — makes the Speed King the oldest documented pedal story in MetalForge's database. Ward earns rank #7 as the historical starting point for every single-pedal drummer who followed him.
 
-Bill Ward (Black Sabbath) earns rank #7 for: ludwig speed king — the pedal that carried heavy metal's birth. Bill Ward relied entirely on a single Ludwig Speed King pedal throughout his entire Black Sabbath tenure, never adopting a double kick even as he built the swinging, jazz-rooted foot patterns that anchored "Iron Man" and "War Pigs." As the drummer most credited with inventing heavy metal drumming itself, Ward's choice to build that foundational vocabulary on a single named pedal model — rather than the double-pedal setups that would later become common in the genre he founded — makes the Speed King the oldest documented pedal story in MetalForge's database. Ward earns rank #7 as the historical starting point for every single-pedal drummer who followed him..
+Bill Ward (ex-Black Sabbath) earns rank #7 for: ludwig speed king — the pedal that carried heavy metal's birth. Bill Ward relied entirely on a single Ludwig Speed King pedal throughout his entire Black Sabbath tenure, never adopting a double kick even as he built the swinging, jazz-rooted foot patterns that anchored "Iron Man" and "War Pigs." As the drummer most credited with inventing heavy metal drumming itself, Ward's choice to build that foundational vocabulary on a single named pedal model — rather than the double-pedal setups that would later become common in the genre he founded — makes the Speed King the oldest documented pedal story in MetalForge's database. Ward earns rank #7 as the historical starting point for every single-pedal drummer who followed him..
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -100,21 +100,21 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Tama Speed Cobra — thrash precision for an unconventional technique
 **Why ranked here:** Charlie Benante drives Anthrax's skank-beat-driven thrash patterns on a Tama Speed Cobra double pedal, whose lightweight, rapid-response action suits his unconventional left-handed-on-a-right-handed-kit technique. Benante earns rank #9 for a pedal setup built around that distinctive playing style.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #9 for: tama speed cobra — thrash precision for an unconventional technique. Charlie Benante drives Anthrax's skank-beat-driven thrash patterns on a Tama Speed Cobra double pedal, whose lightweight, rapid-response action suits his unconventional left-handed-on-a-right-handed-kit technique. Benante earns rank #9 for a pedal setup built around that distinctive playing style..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #9 for: tama speed cobra — thrash precision for an unconventional technique. Charlie Benante drives Anthrax's skank-beat-driven thrash patterns on a Tama Speed Cobra double pedal, whose lightweight, rapid-response action suits his unconventional left-handed-on-a-right-handed-kit technique. Benante earns rank #9 for a pedal setup built around that distinctive playing style..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 10. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Trick Pro1-V Bigfoot — Lamb of God's syncopated, riff-locking double bass engine
 **Why ranked here:** Chris Adler drives Lamb of God's syncopated, riff-locking grooves on a Trick Pro1-V Bigfoot double pedal, the mechanical foundation beneath the machine-gun double bass work that powered Grammy-nominated albums like "Ashes of the Wake" and "Sacrament." The Pro1-V's role in Adler's setup, alongside his Mapex Chris Adler Signature snare, reflects a pedal chosen for precise, syncopated attack rather than the pure top-end speed that defines several other entries on this list. Adler earns rank #10 for a pedal engineered around groove-metal syncopation rather than blast-beat velocity.
 
-Chris Adler (Lamb of God) earns rank #10 for: trick pro1-v bigfoot — lamb of god's syncopated, riff-locking double bass engine. Chris Adler drives Lamb of God's syncopated, riff-locking grooves on a Trick Pro1-V Bigfoot double pedal, the mechanical foundation beneath the machine-gun double bass work that powered Grammy-nominated albums like "Ashes of the Wake" and "Sacrament." The Pro1-V's role in Adler's setup, alongside his Mapex Chris Adler Signature snare, reflects a pedal chosen for precise, syncopated attack rather than the pure top-end speed that defines several other entries on this list. Adler earns rank #10 for a pedal engineered around groove-metal syncopation rather than blast-beat velocity..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #10 for: trick pro1-v bigfoot — lamb of god's syncopated, riff-locking double bass engine. Chris Adler drives Lamb of God's syncopated, riff-locking grooves on a Trick Pro1-V Bigfoot double pedal, the mechanical foundation beneath the machine-gun double bass work that powered Grammy-nominated albums like "Ashes of the Wake" and "Sacrament." The Pro1-V's role in Adler's setup, alongside his Mapex Chris Adler Signature snare, reflects a pedal chosen for precise, syncopated attack rather than the pure top-end speed that defines several other entries on this list. Adler earns rank #10 for a pedal engineered around groove-metal syncopation rather than blast-beat velocity..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -152,4 +152,4 @@ A: Derek Roddy pairs a standard Tama Speed Cobra 910 Double Pedal with his own i
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

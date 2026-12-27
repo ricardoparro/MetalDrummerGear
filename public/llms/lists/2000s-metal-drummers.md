@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 2000s — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2000s-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2000s-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 2. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Groove metal's defining rhythmic architect comes into full bloom
 **Why ranked here:** Chris Adler's machine-gun double bass and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004), "Sacrament" (2006), and "Wrath" (2009) built the definitive 2000s groove metal template, helping carry the New Wave of American Heavy Metal from underground scene to Grammy-nominated, platinum-selling mainstream metal act.
 
-Chris Adler (Lamb of God) earns rank #2 for: groove metal's defining rhythmic architect comes into full bloom. Chris Adler's machine-gun double bass and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004), "Sacrament" (2006), and "Wrath" (2009) built the definitive 2000s groove metal template, helping carry the New Wave of American Heavy Metal from underground scene to Grammy-nominated, platinum-selling mainstream metal act..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #2 for: groove metal's defining rhythmic architect comes into full bloom. Chris Adler's machine-gun double bass and innovative groove patterns on Lamb of God's "Ashes of the Wake" (2004), "Sacrament" (2006), and "Wrath" (2009) built the definitive 2000s groove metal template, helping carry the New Wave of American Heavy Metal from underground scene to Grammy-nominated, platinum-selling mainstream metal act..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal's technical patriarch at his most prolific
 **Why ranked here:** Mike Portnoy anchored Dream Theater through the most prolific studio stretch of his 25-year tenure (1985–2010) while simultaneously co-running Liquid Tension Experiment, cementing progressive metal's commercial and technical high-water mark and extending his record-setting run of consecutive Modern Drummer Readers Poll wins deep into the decade.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #4 for: progressive metal's technical patriarch at his most prolific. Mike Portnoy anchored Dream Theater through the most prolific studio stretch of his 25-year tenure (1985–2010) while simultaneously co-running Liquid Tension Experiment, cementing progressive metal's commercial and technical high-water mark and extending his record-setting run of consecutive Modern Drummer Readers Poll wins deep into the decade..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #4 for: progressive metal's technical patriarch at his most prolific. Mike Portnoy anchored Dream Theater through the most prolific studio stretch of his 25-year tenure (1985–2010) while simultaneously co-running Liquid Tension Experiment, cementing progressive metal's commercial and technical high-water mark and extending his record-setting run of consecutive Modern Drummer Readers Poll wins deep into the decade..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -147,4 +147,4 @@ A: The most influential 2000s metal drumming albums include: Slipknot's "Iowa" (
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 2010s — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2010s-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2010s-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's record-holding technical command arrives
 **Why ranked here:** Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and powered the band's technically ambitious, dynamically dramatic progressive metal — including "A Dramatic Turn of Events" (2011) and the band's self-titled 2013 record — through the decade that followed his arrival.
 
-Mike Mangini (Dream Theater) earns rank #1 for: dream theater's record-holding technical command arrives. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and powered the band's technically ambitious, dynamically dramatic progressive metal — including "A Dramatic Turn of Events" (2011) and the band's self-titled 2013 record — through the decade that followed his arrival..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #1 for: dream theater's record-holding technical command arrives. Mike Mangini, a former Berklee College of Music professor who holds multiple world records for drumming speed, joined Dream Theater in 2010 and powered the band's technically ambitious, dynamically dramatic progressive metal — including "A Dramatic Turn of Events" (2011) and the band's self-titled 2013 record — through the decade that followed his arrival..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -66,13 +66,15 @@ Blake Richardson (Between the Buried and Me) earns rank #5 for: progressive meta
 
 Full drummer profile: [Blake Richardson on MetalForge](https://metalforge.io/drummer/blake-richardson)
 
-### 6. Drummer #62
+### 6. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Opeth's dynamic-precision legacy carried through a genre pivot
 **Why ranked here:** Martin Axenrot sustained Opeth's dynamic, atmosphere-driven progressive death metal through the band's full pivot away from death growls, powering "Heritage" (2011) and "Pale Communion" (2014) with the same wide-dynamic-range playing the band's more retro-progressive direction demanded.
 
-Drummer #62 (Unknown) earns rank #6 for: opeth's dynamic-precision legacy carried through a genre pivot. Martin Axenrot sustained Opeth's dynamic, atmosphere-driven progressive death metal through the band's full pivot away from death growls, powering "Heritage" (2011) and "Pale Communion" (2014) with the same wide-dynamic-range playing the band's more retro-progressive direction demanded..
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #6 for: opeth's dynamic-precision legacy carried through a genre pivot. Martin Axenrot sustained Opeth's dynamic, atmosphere-driven progressive death metal through the band's full pivot away from death growls, powering "Heritage" (2011) and "Pale Communion" (2014) with the same wide-dynamic-range playing the band's more retro-progressive direction demanded..
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ### 7. Frost
 
@@ -86,11 +88,11 @@ Full drummer profile: [Frost on MetalForge](https://metalforge.io/drummer/frost)
 
 ### 8. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Sepultura's successful generational handoff
 **Why ranked here:** Eloy Casagrande joined Sepultura in 2011 and sustained the band's Brazilian thrash-death standard across "Kosmos" (2013) and "The Mediator Between Head and Hands Must Be the Heart" (2017), demonstrating on record that Sepultura's sound could continue evolving without losing its essential character after Igor Cavalera's departure.
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #8 for: sepultura's successful generational handoff. Eloy Casagrande joined Sepultura in 2011 and sustained the band's Brazilian thrash-death standard across "Kosmos" (2013) and "The Mediator Between Head and Hands Must Be the Heart" (2017), demonstrating on record that Sepultura's sound could continue evolving without losing its essential character after Igor Cavalera's departure..
+Eloy Casagrande (Slipknot) earns rank #8 for: sepultura's successful generational handoff. Eloy Casagrande joined Sepultura in 2011 and sustained the band's Brazilian thrash-death standard across "Kosmos" (2013) and "The Mediator Between Head and Hands Must Be the Heart" (2017), demonstrating on record that Sepultura's sound could continue evolving without losing its essential character after Igor Cavalera's departure..
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
@@ -145,4 +147,4 @@ A: The most influential 2010s metal drumming albums include: Animals as Leaders'
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

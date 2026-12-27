@@ -1,6 +1,6 @@
 # Top 10 Goregrind Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/goregrind-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/goregrind-drummers)
 
 ---
 
@@ -38,21 +38,21 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 ### 3. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus and Misery Index's blast-into-groove tempo shifts
 **Why ranked here:** Kevin Talley's drumming across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation is tagged directly with grindcore in MetalForge's own genre data, and his signature move — snapping between blast-beat verses and slower, groove-locked breakdown sections — is the same structural DNA goregrind is built on. Dying Fetus in particular popularized exactly that blast-into-groove songwriting approach for a generation of 2000s extreme metal bands, goregrind's own modern practitioners included. Talley earns rank #3 for a drumming vocabulary that translates almost directly into goregrind's tempo-shifting demands, even without a goregrind-specific band credit.
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #3 for: dying fetus and misery index's blast-into-groove tempo shifts. Kevin Talley's drumming across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation is tagged directly with grindcore in MetalForge's own genre data, and his signature move — snapping between blast-beat verses and slower, groove-locked breakdown sections — is the same structural DNA goregrind is built on. Dying Fetus in particular popularized exactly that blast-into-groove songwriting approach for a generation of 2000s extreme metal bands, goregrind's own modern practitioners included. Talley earns rank #3 for a drumming vocabulary that translates almost directly into goregrind's tempo-shifting demands, even without a goregrind-specific band credit..
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #3 for: dying fetus and misery index's blast-into-groove tempo shifts. Kevin Talley's drumming across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation is tagged directly with grindcore in MetalForge's own genre data, and his signature move — snapping between blast-beat verses and slower, groove-locked breakdown sections — is the same structural DNA goregrind is built on. Dying Fetus in particular popularized exactly that blast-into-groove songwriting approach for a generation of 2000s extreme metal bands, goregrind's own modern practitioners included. Talley earns rank #3 for a drumming vocabulary that translates almost directly into goregrind's tempo-shifting demands, even without a goregrind-specific band credit..
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
 ### 4. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Terrorizer's blast beat template every goregrind drummer builds on
 **Why ranked here:** Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their 1989 album "World Downfall," inventing the blast beat vocabulary that every subsequent grindcore-descended subgenre, goregrind included, still builds its verse sections on. His later Morbid Angel work refined that same technique into death metal's speed standard. Sandoval earns rank #4 as the technical originator of the blast beat foundation goregrind drumming depends on, even though Terrorizer's lyrical focus was political rather than gore-obsessed.
 
-Pete Sandoval (Morbid Angel) earns rank #4 for: terrorizer's blast beat template every goregrind drummer builds on. Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their 1989 album "World Downfall," inventing the blast beat vocabulary that every subsequent grindcore-descended subgenre, goregrind included, still builds its verse sections on. His later Morbid Angel work refined that same technique into death metal's speed standard. Sandoval earns rank #4 as the technical originator of the blast beat foundation goregrind drumming depends on, even though Terrorizer's lyrical focus was political rather than gore-obsessed..
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #4 for: terrorizer's blast beat template every goregrind drummer builds on. Pete Sandoval co-founded grindcore pioneers Terrorizer and drove their 1989 album "World Downfall," inventing the blast beat vocabulary that every subsequent grindcore-descended subgenre, goregrind included, still builds its verse sections on. His later Morbid Angel work refined that same technique into death metal's speed standard. Sandoval earns rank #4 as the technical originator of the blast beat foundation goregrind drumming depends on, even though Terrorizer's lyrical focus was political rather than gore-obsessed..
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -110,4 +110,4 @@ A: Carcass founded goregrind with "Reek of Putrefaction" (1988) and "Symphonies 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

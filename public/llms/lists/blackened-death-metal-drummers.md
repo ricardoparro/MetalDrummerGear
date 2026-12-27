@@ -1,6 +1,6 @@
 # Top 10 Blackened Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackened-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/blackened-death-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Inferno on MetalForge](https://metalforge.io/drummer/infe
 
 ### 2. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** The death metal double bass pioneer — Morbid Angel's founding extreme template
 **Why ranked here:** Pete Sandoval's Morbid Angel work invented the extreme double bass template that all blackened death metal builds upon. "Altars of Madness" established what sustained extreme drumming at death metal tempos sounded like — no other musician contributed more foundationally to blackened death metal's rhythmic vocabulary
 
-Pete Sandoval (Morbid Angel) earns rank #2 for: the death metal double bass pioneer — morbid angel's founding extreme template. Pete Sandoval's Morbid Angel work invented the extreme double bass template that all blackened death metal builds upon. "Altars of Madness" established what sustained extreme drumming at death metal tempos sounded like — no other musician contributed more foundationally to blackened death metal's rhythmic vocabulary.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #2 for: the death metal double bass pioneer — morbid angel's founding extreme template. Pete Sandoval's Morbid Angel work invented the extreme double bass template that all blackened death metal builds upon. "Altars of Madness" established what sustained extreme drumming at death metal tempos sounded like — no other musician contributed more foundationally to blackened death metal's rhythmic vocabulary.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock — Death's compositional blackened death precision
 **Why ranked here:** Gene Hoglan's work with Death brought technical precision to the extreme blackened death metal space — his "Atomic Clock" nickname reflects the metronomic accuracy that made Death's "Symbolic" and "Individual Thought Patterns" technical benchmarks for the entire blackened death genre
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #9 for: the atomic clock — death's compositional blackened death precision. Gene Hoglan's work with Death brought technical precision to the extreme blackened death metal space — his "Atomic Clock" nickname reflects the metronomic accuracy that made Death's "Symbolic" and "Individual Thought Patterns" technical benchmarks for the entire blackened death genre.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #9 for: the atomic clock — death's compositional blackened death precision. Gene Hoglan's work with Death brought technical precision to the extreme blackened death metal space — his "Atomic Clock" nickname reflects the metronomic accuracy that made Death's "Symbolic" and "Individual Thought Patterns" technical benchmarks for the entire blackened death genre.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -141,4 +141,4 @@ A: Blackened death metal drummers require equipment built for sustained extreme 
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 9 Metal Drummers' Signature & Notable Drumhead Models — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-drumhead-models)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-drumhead-models)
 
 ---
 
@@ -60,21 +60,21 @@ Full drummer profile: [Gavin Harrison on MetalForge](https://metalforge.io/drumm
 
 ### 5. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Attack Drumheads — the one drummer on this list who skips Evans and Remo entirely
 **Why ranked here:** Raymond Herrera runs Attack Drumheads, a specialist manufacturer distinct from the Evans and Remo models that dominate the rest of this list, as part of the hybrid acoustic/electronic rig he built for Fear Factory's mechanical, industrial-precision drum sound on albums like "Demanufacture" (1995). That choice of a smaller, less ubiquitous drumhead brand mirrors Herrera's broader reputation as a gear innovator who pioneered a full Roland/ddrum trigger rack years before triggered drumming became common in metal. Herrera earns rank #5 for the only non-Evans, non-Remo drumhead brand documented on this list.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #5 for: attack drumheads — the one drummer on this list who skips evans and remo entirely. Raymond Herrera runs Attack Drumheads, a specialist manufacturer distinct from the Evans and Remo models that dominate the rest of this list, as part of the hybrid acoustic/electronic rig he built for Fear Factory's mechanical, industrial-precision drum sound on albums like "Demanufacture" (1995). That choice of a smaller, less ubiquitous drumhead brand mirrors Herrera's broader reputation as a gear innovator who pioneered a full Roland/ddrum trigger rack years before triggered drumming became common in metal. Herrera earns rank #5 for the only non-Evans, non-Remo drumhead brand documented on this list..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #5 for: attack drumheads — the one drummer on this list who skips evans and remo entirely. Raymond Herrera runs Attack Drumheads, a specialist manufacturer distinct from the Evans and Remo models that dominate the rest of this list, as part of the hybrid acoustic/electronic rig he built for Fear Factory's mechanical, industrial-precision drum sound on albums like "Demanufacture" (1995). That choice of a smaller, less ubiquitous drumhead brand mirrors Herrera's broader reputation as a gear innovator who pioneered a full Roland/ddrum trigger rack years before triggered drumming became common in metal. Herrera earns rank #5 for the only non-Evans, non-Remo drumhead brand documented on this list..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 6. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Evans Black Chrome — Slipknot's modern engine room, up close
 **Why ranked here:** Jay Weinberg runs Evans Black Chrome heads, a coated, black-finished model built for a darker, more focused attack that matches the aggressive, percussive tone his SJC "The Crucible" signature snare is voiced for across Slipknot and his current work with Suicidal Tendencies. Weinberg earns rank #6 for a documented drumhead model that debuted alongside one of modern metal's highest-profile drum-chair arrivals in 2014.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #6 for: evans black chrome — slipknot's modern engine room, up close. Jay Weinberg runs Evans Black Chrome heads, a coated, black-finished model built for a darker, more focused attack that matches the aggressive, percussive tone his SJC "The Crucible" signature snare is voiced for across Slipknot and his current work with Suicidal Tendencies. Weinberg earns rank #6 for a documented drumhead model that debuted alongside one of modern metal's highest-profile drum-chair arrivals in 2014..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #6 for: evans black chrome — slipknot's modern engine room, up close. Jay Weinberg runs Evans Black Chrome heads, a coated, black-finished model built for a darker, more focused attack that matches the aggressive, percussive tone his SJC "The Crucible" signature snare is voiced for across Slipknot and his current work with Suicidal Tendencies. Weinberg earns rank #6 for a documented drumhead model that debuted alongside one of modern metal's highest-profile drum-chair arrivals in 2014..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -100,11 +100,11 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 9. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Evans heads reinforcing "The Atomic Clock"'s naturally even attack
 **Why ranked here:** Gene Hoglan runs Evans drumheads across his Pearl Reference Pure kit, a brand-level choice that supports the naturally even, precisely-timed attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. Hoglan's own recording philosophy prefers heads and tuning that let his technique do the work rather than relying on a specialized head model to manufacture consistency. Hoglan earns rank #9 for a documented Evans relationship spanning three of extreme metal's most influential bands.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #9 for: evans heads reinforcing "the atomic clock"'s naturally even attack. Gene Hoglan runs Evans drumheads across his Pearl Reference Pure kit, a brand-level choice that supports the naturally even, precisely-timed attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. Hoglan's own recording philosophy prefers heads and tuning that let his technique do the work rather than relying on a specialized head model to manufacture consistency. Hoglan earns rank #9 for a documented Evans relationship spanning three of extreme metal's most influential bands..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #9 for: evans heads reinforcing "the atomic clock"'s naturally even attack. Gene Hoglan runs Evans drumheads across his Pearl Reference Pure kit, a brand-level choice that supports the naturally even, precisely-timed attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. Hoglan's own recording philosophy prefers heads and tuning that let his technique do the work rather than relying on a specialized head model to manufacture consistency. Hoglan earns rank #9 for a documented Evans relationship spanning three of extreme metal's most influential bands..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -142,4 +142,4 @@ A: At blast-beat and 200+ BPM tempos, a head that loses tension or wears unevenl
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

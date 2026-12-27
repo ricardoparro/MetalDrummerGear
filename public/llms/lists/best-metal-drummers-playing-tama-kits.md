@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Playing Tama Kits — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-tama-kits)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-tama-kits)
 
 ---
 
@@ -28,31 +28,31 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Tama Starclassic Walnut/Birch — Slayer's founding drummer's modern rig
 **Why ranked here:** Dave Lombardo has been a Tama endorser for most of his career, running a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. 14"x6.5" G-Maple snare and Tama Iron Cobra 900 double pedal in his current work with Dead Cross and Mr. Bungle. Lombardo earns rank #2 as one of thrash metal's most influential drummers and a documented Tama artist across multiple bands and decades.
 
-Dave Lombardo (Slayer) earns rank #2 for: tama starclassic walnut/birch — slayer's founding drummer's modern rig. Dave Lombardo has been a Tama endorser for most of his career, running a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. 14"x6.5" G-Maple snare and Tama Iron Cobra 900 double pedal in his current work with Dead Cross and Mr. Bungle. Lombardo earns rank #2 as one of thrash metal's most influential drummers and a documented Tama artist across multiple bands and decades..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #2 for: tama starclassic walnut/birch — slayer's founding drummer's modern rig. Dave Lombardo has been a Tama endorser for most of his career, running a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. 14"x6.5" G-Maple snare and Tama Iron Cobra 900 double pedal in his current work with Dead Cross and Mr. Bungle. Lombardo earns rank #2 as one of thrash metal's most influential drummers and a documented Tama artist across multiple bands and decades..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 3. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Tama Starclassic Maple + Bubinga ("Dream Monster") — one of metal's longest-running Tama endorsements
 **Why ranked here:** Mike Portnoy has been a Tama endorser continuously since Dream Theater's earliest years in 1985 — one of the longest-running Tama endorsements in metal — starting on a Tama Artstar II 8-piece custom kit for 1992's "Images and Words" and carrying the same Tama Starclassic Maple + Bubinga ("Dream Monster") kit, paired with his signature Tama Mike Portnoy Melody Master 14"x5.5" snare and Tama Iron Cobra Power Glide double pedal, through his 2023 return to Dream Theater after thirteen years away. Portnoy earns rank #3 for the longest continuously documented Tama relationship on this list.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #3 for: tama starclassic maple + bubinga ("dream monster") — one of metal's longest-running tama endorsements. Mike Portnoy has been a Tama endorser continuously since Dream Theater's earliest years in 1985 — one of the longest-running Tama endorsements in metal — starting on a Tama Artstar II 8-piece custom kit for 1992's "Images and Words" and carrying the same Tama Starclassic Maple + Bubinga ("Dream Monster") kit, paired with his signature Tama Mike Portnoy Melody Master 14"x5.5" snare and Tama Iron Cobra Power Glide double pedal, through his 2023 return to Dream Theater after thirteen years away. Portnoy earns rank #3 for the longest continuously documented Tama relationship on this list..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #3 for: tama starclassic maple + bubinga ("dream monster") — one of metal's longest-running tama endorsements. Mike Portnoy has been a Tama endorser continuously since Dream Theater's earliest years in 1985 — one of the longest-running Tama endorsements in metal — starting on a Tama Artstar II 8-piece custom kit for 1992's "Images and Words" and carrying the same Tama Starclassic Maple + Bubinga ("Dream Monster") kit, paired with his signature Tama Mike Portnoy Melody Master 14"x5.5" snare and Tama Iron Cobra Power Glide double pedal, through his 2023 return to Dream Theater after thirteen years away. Portnoy earns rank #3 for the longest continuously documented Tama relationship on this list..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 4. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Tama Starclassic Maple — Anthrax's Big Four foundation
 **Why ranked here:** Charlie Benante has endorsed Tama drums and hardware since Anthrax's late-1980s rise, running a Tama Artstar II for 1987's "Among the Living" before settling into his current Tama Starclassic Maple kit with a Tama Charlie Benante signature snare. He also switched from a vintage Camco-style pedal to the Tama Speed Cobra in 2013, one of the longest single-pedal tenures documented in MetalForge's gear data. Benante earns rank #4 as one of the Big Four's two Tama-endorsing drummers.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #4 for: tama starclassic maple — anthrax's big four foundation. Charlie Benante has endorsed Tama drums and hardware since Anthrax's late-1980s rise, running a Tama Artstar II for 1987's "Among the Living" before settling into his current Tama Starclassic Maple kit with a Tama Charlie Benante signature snare. He also switched from a vintage Camco-style pedal to the Tama Speed Cobra in 2013, one of the longest single-pedal tenures documented in MetalForge's gear data. Benante earns rank #4 as one of the Big Four's two Tama-endorsing drummers..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #4 for: tama starclassic maple — anthrax's big four foundation. Charlie Benante has endorsed Tama drums and hardware since Anthrax's late-1980s rise, running a Tama Artstar II for 1987's "Among the Living" before settling into his current Tama Starclassic Maple kit with a Tama Charlie Benante signature snare. He also switched from a vintage Camco-style pedal to the Tama Speed Cobra in 2013, one of the longest single-pedal tenures documented in MetalForge's gear data. Benante earns rank #4 as one of the Big Four's two Tama-endorsing drummers..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -68,31 +68,31 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 6. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Tama Starclassic Bubinga — Slipknot's new drum chair
 **Why ranked here:** Eloy Casagrande is a Tama Drums and Paiste Cymbals endorser, running a dual-bass Tama Starclassic Bubinga kit (22"x16" and 24"x14") with a Tama Bell Brass 14"x5.5" snare and Tama Iron Cobra double pedal, a setup built across his Sepultura years and carried into his move to Slipknot's drum chair. Casagrande earns rank #6 for bringing a fully-documented Tama rig into one of metal's highest-profile touring bands.
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #6 for: tama starclassic bubinga — slipknot's new drum chair. Eloy Casagrande is a Tama Drums and Paiste Cymbals endorser, running a dual-bass Tama Starclassic Bubinga kit (22"x16" and 24"x14") with a Tama Bell Brass 14"x5.5" snare and Tama Iron Cobra double pedal, a setup built across his Sepultura years and carried into his move to Slipknot's drum chair. Casagrande earns rank #6 for bringing a fully-documented Tama rig into one of metal's highest-profile touring bands..
+Eloy Casagrande (Slipknot) earns rank #6 for: tama starclassic bubinga — slipknot's new drum chair. Eloy Casagrande is a Tama Drums and Paiste Cymbals endorser, running a dual-bass Tama Starclassic Bubinga kit (22"x16" and 24"x14") with a Tama Bell Brass 14"x5.5" snare and Tama Iron Cobra double pedal, a setup built across his Sepultura years and carried into his move to Slipknot's drum chair. Casagrande earns rank #6 for bringing a fully-documented Tama rig into one of metal's highest-profile touring bands..
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
 ### 7. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Tama Superstar Classic — a formative decade before Pearl
 **Why ranked here:** Gene Hoglan played a Tama Superstar Classic kit through his early Dark Angel and Death years from 1983 to 1993, years before he became the long-time Pearl Reference Pure endorser known as "The Atomic Clock." Hoglan earns rank #7 for a well-documented early Tama chapter that predates one of extreme metal's most recognizable drumming careers.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #7 for: tama superstar classic — a formative decade before pearl. Gene Hoglan played a Tama Superstar Classic kit through his early Dark Angel and Death years from 1983 to 1993, years before he became the long-time Pearl Reference Pure endorser known as "The Atomic Clock." Hoglan earns rank #7 for a well-documented early Tama chapter that predates one of extreme metal's most recognizable drumming careers..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: tama superstar classic — a formative decade before pearl. Gene Hoglan played a Tama Superstar Classic kit through his early Dark Angel and Death years from 1983 to 1993, years before he became the long-time Pearl Reference Pure endorser known as "The Atomic Clock." Hoglan earns rank #7 for a well-documented early Tama chapter that predates one of extreme metal's most recognizable drumming careers..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 8. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Tama Starclassic Maple — a 7-year chapter through Obscura's "Cosmogenesis" before DW
 **Why ranked here:** Hannes Grossmann built a Tama Starclassic Maple kit with a Tama S.L.P. 14"x6" G-Maple snare and Tama Iron Cobra 900 Power Glide double pedal from 2007, the setup he played on Obscura's 2009 breakthrough "Cosmogenesis," before moving to a DW Collector's Series kit in 2014 for his current work with Alkaloid. Grossmann earns rank #8 for a documented seven-year Tama chapter behind one of technical death metal's most acclaimed albums.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #8 for: tama starclassic maple — a 7-year chapter through obscura's "cosmogenesis" before dw. Hannes Grossmann built a Tama Starclassic Maple kit with a Tama S.L.P. 14"x6" G-Maple snare and Tama Iron Cobra 900 Power Glide double pedal from 2007, the setup he played on Obscura's 2009 breakthrough "Cosmogenesis," before moving to a DW Collector's Series kit in 2014 for his current work with Alkaloid. Grossmann earns rank #8 for a documented seven-year Tama chapter behind one of technical death metal's most acclaimed albums..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #8 for: tama starclassic maple — a 7-year chapter through obscura's "cosmogenesis" before dw. Hannes Grossmann built a Tama Starclassic Maple kit with a Tama S.L.P. 14"x6" G-Maple snare and Tama Iron Cobra 900 Power Glide double pedal from 2007, the setup he played on Obscura's 2009 breakthrough "Cosmogenesis," before moving to a DW Collector's Series kit in 2014 for his current work with Alkaloid. Grossmann earns rank #8 for a documented seven-year Tama chapter behind one of technical death metal's most acclaimed albums..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -137,4 +137,4 @@ A: Hannes Grossmann is the clearest example: he built a Tama Starclassic Maple k
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

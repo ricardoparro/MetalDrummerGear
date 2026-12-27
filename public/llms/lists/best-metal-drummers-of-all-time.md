@@ -1,6 +1,6 @@
 # Top 10 Best Metal Drummers of All Time — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-of-all-time)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-of-all-time)
 
 ---
 
@@ -28,21 +28,21 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** The thrash drumming standard-bearer
 **Why ranked here:** Dave Lombardo's work on Slayer's Reign in Blood redefined what was possible in metal drumming — his Latin-influenced double bass fury combined technical innovation with pure aggression that has never been surpassed in thrash metal
 
-Dave Lombardo (Slayer) earns rank #2 for: the thrash drumming standard-bearer. Dave Lombardo's work on Slayer's Reign in Blood redefined what was possible in metal drumming — his Latin-influenced double bass fury combined technical innovation with pure aggression that has never been surpassed in thrash metal.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #2 for: the thrash drumming standard-bearer. Dave Lombardo's work on Slayer's Reign in Blood redefined what was possible in metal drumming — his Latin-influenced double bass fury combined technical innovation with pure aggression that has never been surpassed in thrash metal.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 3. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock — precision without equal
 **Why ranked here:** Gene Hoglan's nickname says everything. Death, Dark Angel, Testament, Dethklok — he brought metronomic perfection at extreme speeds to every project, and his body of work spans more influential metal recordings than almost any drummer alive
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #3 for: the atomic clock — precision without equal. Gene Hoglan's nickname says everything. Death, Dark Angel, Testament, Dethklok — he brought metronomic perfection at extreme speeds to every project, and his body of work spans more influential metal recordings than almost any drummer alive.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #3 for: the atomic clock — precision without equal. Gene Hoglan's nickname says everything. Death, Dark Angel, Testament, Dethklok — he brought metronomic perfection at extreme speeds to every project, and his body of work spans more influential metal recordings than almost any drummer alive.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal's technical patriarch
 **Why ranked here:** Mike Portnoy built progressive metal's drumming vocabulary across 25 years with Dream Theater, winning 30+ consecutive Modern Drummer awards and demonstrating that technical complexity and emotional power are not mutually exclusive
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #6 for: progressive metal's technical patriarch. Mike Portnoy built progressive metal's drumming vocabulary across 25 years with Dream Theater, winning 30+ consecutive Modern Drummer awards and demonstrating that technical complexity and emotional power are not mutually exclusive.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #6 for: progressive metal's technical patriarch. Mike Portnoy built progressive metal's drumming vocabulary across 25 years with Dream Theater, winning 30+ consecutive Modern Drummer awards and demonstrating that technical complexity and emotional power are not mutually exclusive.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 10. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** The original heavy metal drummer
 **Why ranked here:** Bill Ward didn't just play in the band that invented heavy metal — he helped invent it. Black Sabbath's lurching, jazz-influenced rhythms under Iommi's riffs created the genre's DNA, and Ward's swing-meets-doom approach has never been successfully replicated
 
-Bill Ward (Black Sabbath) earns rank #10 for: the original heavy metal drummer. Bill Ward didn't just play in the band that invented heavy metal — he helped invent it. Black Sabbath's lurching, jazz-influenced rhythms under Iommi's riffs created the genre's DNA, and Ward's swing-meets-doom approach has never been successfully replicated.
+Bill Ward (ex-Black Sabbath) earns rank #10 for: the original heavy metal drummer. Bill Ward didn't just play in the band that invented heavy metal — he helped invent it. Black Sabbath's lurching, jazz-influenced rhythms under Iommi's riffs created the genre's DNA, and Ward's swing-meets-doom approach has never been successfully replicated.
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -132,4 +132,4 @@ Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bi
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

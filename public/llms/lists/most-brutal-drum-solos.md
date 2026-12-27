@@ -1,6 +1,6 @@
 # Top 10 Most Brutal Drum Solos in Metal History — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-brutal-drum-solos)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-brutal-drum-solos)
 
 ---
 
@@ -70,7 +70,7 @@ Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** The Dance of Eternity / Instrumedley Marathon
 **Why ranked here:** Mike Portnoy's extended solo passages during Dream Theater's "Instrumedley" and "The Dance of Eternity" showcases represent progressive metal drumming at its peak. Navigating over 100 time signature changes, incorporating theatrical elements, and maintaining musical integrity through 15+ minute pieces, Portnoy redefined what a drum solo could be — an epic journey rather than a simple showcase.
 **Technique:** Progressive time signatures, theatrical choreography
@@ -87,7 +87,7 @@ Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer
 
 ### 4. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Reign in Blood Era Fury
 **Why ranked here:** Dave Lombardo's drum solos during Slayer's Reign in Blood era defined thrash metal aggression. His combination of Latin-influenced grooves with relentless double bass created a template that every thrash drummer has followed since. The controlled chaos of his live solos — particularly the War Ensemble breakdown — represents pure metal fury.
 **Technique:** Latin/Cuban influenced patterns fused with thrash speed
@@ -121,7 +121,7 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock Precision
 **Why ranked here:** Gene Hoglan's nickname "The Atomic Clock" comes from his metronomic precision at extreme speeds. His solos with Death, Testament, and Dethklok showcase technical death metal drumming at its finest. The ability to maintain perfect timing while executing complex patterns at 230+ BPM makes his performances legendary among drum enthusiasts.
 **Technique:** Gravity blast variations, metronomic precision, power with finesse
@@ -255,4 +255,4 @@ A: Metal drum solos range from 3–4 minute stand-alone pieces (Joey Jordison's 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

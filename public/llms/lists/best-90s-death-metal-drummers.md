@@ -1,6 +1,6 @@
 # Top 10 Best 90s Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-90s-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-90s-death-metal-drummers)
 
 ---
 
@@ -20,11 +20,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Death metal's peak speed and sustained brutality, 1989-1998
 **Why ranked here:** Pete Sandoval's work across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), "Covenant" (1993), and "Domination" (1995) represents death metal drumming at its most extreme and sustained through the entire decade, pioneering and perfecting the "hyper blast" technique that became a genre standard. Sandoval earns rank #1 as the drummer whose 90s output most directly defined death metal's speed ceiling for the entire decade.
 
-Pete Sandoval (Morbid Angel) earns rank #1 for: death metal's peak speed and sustained brutality, 1989-1998. Pete Sandoval's work across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), "Covenant" (1993), and "Domination" (1995) represents death metal drumming at its most extreme and sustained through the entire decade, pioneering and perfecting the "hyper blast" technique that became a genre standard. Sandoval earns rank #1 as the drummer whose 90s output most directly defined death metal's speed ceiling for the entire decade..
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #1 for: death metal's peak speed and sustained brutality, 1989-1998. Pete Sandoval's work across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), "Covenant" (1993), and "Domination" (1995) represents death metal drumming at its most extreme and sustained through the entire decade, pioneering and perfecting the "hyper blast" technique that became a genre standard. Sandoval earns rank #1 as the drummer whose 90s output most directly defined death metal's speed ceiling for the entire decade..
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -40,11 +40,11 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 ### 3. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** "The Atomic Clock" powering Death's most musically ambitious 90s albums
 **Why ranked here:** Gene Hoglan drummed on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995), two albums widely credited with pushing technical death metal's musicality and complexity forward during the decade, a combination of speed, power, and musicality that influenced countless metal drummers who followed. Hoglan earns rank #3 for a 90s death metal contribution that helped define the genre's technical, musically ambitious wing.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #3 for: "the atomic clock" powering death's most musically ambitious 90s albums. Gene Hoglan drummed on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995), two albums widely credited with pushing technical death metal's musicality and complexity forward during the decade, a combination of speed, power, and musicality that influenced countless metal drummers who followed. Hoglan earns rank #3 for a 90s death metal contribution that helped define the genre's technical, musically ambitious wing..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #3 for: "the atomic clock" powering death's most musically ambitious 90s albums. Gene Hoglan drummed on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995), two albums widely credited with pushing technical death metal's musicality and complexity forward during the decade, a combination of speed, power, and musicality that influenced countless metal drummers who followed. Hoglan earns rank #3 for a 90s death metal contribution that helped define the genre's technical, musically ambitious wing..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -60,11 +60,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 5. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Closing out Death's catalog on "The Sound of Perseverance" (1998)
 **Why ranked here:** Richard Christy recorded Death's final studio album, "The Sound of Perseverance" (1998), and its accompanying live album "Live in L.A.," working directly with Chuck Schuldiner to showcase the incredible technical abilities and musicality that closed out one of death metal's most important catalogs. Christy earns rank #5 for a 90s contribution that bookended the decade's most influential death metal band's entire studio output.
 
-Richard Christy (Death / Iced Earth) earns rank #5 for: closing out death's catalog on "the sound of perseverance" (1998). Richard Christy recorded Death's final studio album, "The Sound of Perseverance" (1998), and its accompanying live album "Live in L.A.," working directly with Chuck Schuldiner to showcase the incredible technical abilities and musicality that closed out one of death metal's most important catalogs. Christy earns rank #5 for a 90s contribution that bookended the decade's most influential death metal band's entire studio output..
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #5 for: closing out death's catalog on "the sound of perseverance" (1998). Richard Christy recorded Death's final studio album, "The Sound of Perseverance" (1998), and its accompanying live album "Live in L.A.," working directly with Chuck Schuldiner to showcase the incredible technical abilities and musicality that closed out one of death metal's most important catalogs. Christy earns rank #5 for a 90s contribution that bookended the decade's most influential death metal band's entire studio output..
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -90,11 +90,11 @@ Full drummer profile: [Inferno on MetalForge](https://metalforge.io/drummer/infe
 
 ### 8. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Industrial death metal's "stop-go" double bass pioneer
 **Why ranked here:** Raymond Herrera's innovative "stop-go" double bass technique, a deliberate break from the traditional sustained blast approach, defined Fear Factory's mechanical, industrial death metal sound across "Soul of a New Machine" (1992), "Demanufacture" (1995), and "Obsolete" (1998). Herrera earns rank #8 for pioneering an entire industrial death metal subgenre approach within the decade's broader death metal explosion.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #8 for: industrial death metal's "stop-go" double bass pioneer. Raymond Herrera's innovative "stop-go" double bass technique, a deliberate break from the traditional sustained blast approach, defined Fear Factory's mechanical, industrial death metal sound across "Soul of a New Machine" (1992), "Demanufacture" (1995), and "Obsolete" (1998). Herrera earns rank #8 for pioneering an entire industrial death metal subgenre approach within the decade's broader death metal explosion..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #8 for: industrial death metal's "stop-go" double bass pioneer. Raymond Herrera's innovative "stop-go" double bass technique, a deliberate break from the traditional sustained blast approach, defined Fear Factory's mechanical, industrial death metal sound across "Soul of a New Machine" (1992), "Demanufacture" (1995), and "Obsolete" (1998). Herrera earns rank #8 for pioneering an entire industrial death metal subgenre approach within the decade's broader death metal explosion..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -152,4 +152,4 @@ A: Derek Roddy carried the technical vocabulary he built during his 90s Malevole
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

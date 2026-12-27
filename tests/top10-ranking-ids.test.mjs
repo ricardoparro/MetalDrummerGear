@@ -11,11 +11,8 @@ import { TOP_10_LISTS } from '../packages/frontend/data/top10Lists.js';
 const nameById = new Map(drummers.map(d => [d.id, d.name]));
 
 // Ids used by a list that are not on the roster (api/drummers/index.js).
-// Tracked in #12134 (removal of the non-roster entries, not a re-key).
-// Empty this allow-list when #12134 ships.
-const NON_ROSTER_ALLOWED = new Set([
-  'post-black-metal-drummers:73',
-]);
+// Emptied by #12134 (the non-roster entries were removed, not re-keyed).
+const NON_ROSTER_ALLOWED = new Set([]);
 
 const lists = Object.entries(TOP_10_LISTS);
 

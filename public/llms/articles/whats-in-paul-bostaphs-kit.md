@@ -65,7 +65,7 @@ Paul's cymbal placement and selection remained consistent through Slayer's Final
 
 ## The Unsung Hero of Thrash Metal
 
-Paul Bostaph may be the most underrated drummer in thrash metal history. Spending twelve years with Slayer — more than any other drummer — recording five studio albums, and playing the band's final show, his contributions to metal deserve recognition beyond "the guy who replaced Lombardo."
+Paul Bostaph may be the most underrated drummer in thrash metal history. Across three stints with Slayer (1992–1996, 1997–2001, 2013–2019), recording five studio albums, and playing the farewell tour's final show, his contributions to metal deserve recognition beyond "the guy who replaced Lombardo."
 
 What makes Bostaph special isn't that he copied Dave Lombardo — it's that he didn't try to. He brought his own approach: tighter, more controlled, relentlessly consistent. His precision became a different kind of weapon, proving that Slayer's music could devastate through surgical accuracy as well as primal fury.
 
@@ -86,7 +86,7 @@ Playing Slayer's final note at the Forum was the culmination of Paul Bostaph's r
 ## Key Facts
 
 - Slayer's drummer across three stints (1992–1996, 1997–2001, 2013–2019)
-- Recorded four Slayer studio albums: Divine Intervention, Undisputed Attitude, Diabolus in Musica, Repentless
+- Recorded five Slayer studio albums: Divine Intervention, Undisputed Attitude, Diabolus in Musica, God Hates Us All, Repentless
 - Played Slayer's final show ever at the Forum, Los Angeles (November 30, 2019)
 - Bay Area thrash veteran with Forbidden, Testament, and Exodus
 - Known for precision and consistency in replicating classic Slayer material

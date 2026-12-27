@@ -1373,7 +1373,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
     sections: {
       overview: {
         title: 'Overview',
-        content: `Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer outside of Dave Lombardo, having performed on five studio albums and was behind the kit for the band's final world tour and last show in 2019.
+        content: `Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his three stints with thrash metal legends Slayer. He is Slayer's longest-serving drummer outside of Dave Lombardo, having performed on five studio albums and was behind the kit for the band's final world tour and last show in 2019.
 
 Before Slayer, Bostaph established his reputation in the Bay Area thrash scene with Forbidden and Testament. His powerful, precise drumming style built upon the foundation Dave Lombardo established while adding his own technical flair.`
       },

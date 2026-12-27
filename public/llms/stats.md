@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-12-21 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-27 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -15,9 +15,9 @@ Based on 72 drummers with verified kit data (100% of roster).
 **Most popular:** Tama (19/72 drummers, 26%)
 
 - **Tama:** 26% (19/72 drummers) █████
-- **Pearl:** 26% (19/72 drummers) █████
+- **Pearl:** 25% (18/72 drummers) █████
 - **DW:** 14% (10/72 drummers) ███
-- **Sonor:** 10% (7/72 drummers) ██
+- **Sonor:** 11% (8/72 drummers) ██
 - **ddrum:** 8% (6/72 drummers) ██
 - **Mapex:** 6% (4/72 drummers) █
 - **Ludwig:** 4% (3/72 drummers) █
@@ -43,7 +43,7 @@ Based on 71 drummers with verified cymbal data (99% of roster).
 
 Based on 68 drummers with verified hardware/pedal data (94% of roster).
 
-**Double bass setup:** 47/72 drummers (65%) use a double bass pedal setup.
+**Double bass setup:** 46/72 drummers (64%) use a double bass pedal setup.
 
 **Most popular hardware brand:** Tama (23/72 drummers, 32%)
 
@@ -52,7 +52,7 @@ Based on 68 drummers with verified hardware/pedal data (94% of roster).
 - **Pearl:** 22% (16/72 drummers) ████
 - **Axis:** 8% (6/72 drummers) ██
 - **Gibraltar:** 6% (4/72 drummers) █
-- **Trick:** 3% (2/72 drummers) █
+- **Trick:** 4% (3/72 drummers) █
 
 **Key insight:** Tama Iron Cobra and Pearl Demon Drive are the two most-cited individual pedal models in the database. DW 9000 and 9002 series rank third.
 
@@ -63,9 +63,9 @@ Based on 64 drummers with verified snare data (89% of roster).
 **Most popular snare brand:** Tama (18/72 drummers, 25%)
 
 - **Tama:** 25% (18/72 drummers) █████
-- **Pearl:** 21% (15/72 drummers) ████
+- **Pearl:** 19% (14/72 drummers) ████
 - **DW:** 10% (7/72 drummers) ██
-- **Sonor:** 8% (6/72 drummers) ██
+- **Sonor:** 10% (7/72 drummers) ██
 - **ddrum:** 7% (5/72 drummers) █
 - **Mapex:** 4% (3/72 drummers) █
 - **Ludwig:** 3% (2/72 drummers) █
@@ -75,15 +75,16 @@ Based on 64 drummers with verified snare data (89% of roster).
 
 Based on 69 drummers with verified stick data (96% of roster).
 
-**Most popular:** Vic Firth (32/72 drummers, 44%)
+**Most popular:** Vic Firth (31/72 drummers, 43%)
 
-- **Vic Firth:** 44% (32/72 drummers) █████████
+- **Vic Firth:** 43% (31/72 drummers) █████████
 - **Promark:** 18% (13/72 drummers) ████
 - **Vater:** 13% (9/72 drummers) ███
 - **Ahead:** 3% (2/72 drummers) █
 - **Zildjian:** 1% (1/72 drummers) █
+- **Regal Tip:** 1% (1/72 drummers) █
 
-**Key insight:** Vic Firth dominates at 44% — no other stick brand comes close. Promark is the clear second choice at 18%.
+**Key insight:** Vic Firth dominates at 43% — no other stick brand comes close. Promark is the clear second choice at 18%.
 
 ## Drumhead Brands
 
@@ -98,12 +99,12 @@ Based on 55 drummers with verified drumhead data (76% of roster).
 ## Key Facts
 
 - **Total drummers in database:** 72
-- **Double bass pedal setups:** 47/72 (65%)
+- **Double bass pedal setups:** 46/72 (64%)
 - **#1 drum kit brand:** Tama (26% of roster)
 - **#1 cymbal brand:** Zildjian (32% of roster)
 - **#1 pedal/hardware brand:** Tama (32% of roster)
-- **#1 drumstick brand:** Vic Firth (44% of roster)
-- **Biggest drumstick gap:** Vic Firth leads Promark by 26 percentage points
+- **#1 drumstick brand:** Vic Firth (43% of roster)
+- **Biggest drumstick gap:** Vic Firth leads Promark by 25 percentage points
 - **Cymbal diversity:** Metal drummers split nearly evenly across Zildjian (32%), Sabian (32%), Paiste (18%), Meinl (15%)
 
 ## Gear Preferences by Genre

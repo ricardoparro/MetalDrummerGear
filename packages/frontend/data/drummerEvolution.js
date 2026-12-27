@@ -18668,7 +18668,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Devin Townsend Project',
     totalYearsActive: '2002-Present',
     profileImage: '/images/drummers/ryan-van-poederooyen.webp',
-    summary: 'Recommended to Devin Townsend by longtime drummer Gene Hoglan in 2002, Ryan Van Poederooyen spent 16 years as Townsend\'s primary drummer across the Devin Townsend Band and Devin Townsend Project, building the Pearl Reference Series / Sabian HHX & AAX rig that carried him from "Accelerated Evolution" (2003) through "Transcendence" (2016) and into his current Montreal session and teaching career.',
+    summary: 'Recommended to Devin Townsend by longtime drummer Gene Hoglan in 2002, Ryan Van Poederooyen spent 16 years as Townsend\'s primary drummer across the Devin Townsend Band and Devin Townsend Project, from "Accelerated Evolution" (2003) through "Transcendence" (2016). By September 2020, when he itemised his rig for Riff Relevant as the drummer of Imonolith, he was playing a Sonor SQ2 kit with Sabian cymbals, Trick Pro 1-V Bigfoot pedals, Evans heads and Regal Tip 2BX sticks.',
 
     eras: [
       {
@@ -18809,46 +18809,49 @@ export const DRUMMER_EVOLUTION = {
         years: '2018–Present',
         startYear: 2018,
         endYear: 2026,
-        description: 'Since Devin Townsend Project\'s 2018 hiatus announcement, Van Poederooyen has continued as a session drummer and drum instructor in the Montreal area, carrying his Pearl Reference Series / Sabian HHX & AAX rig — verified current as of February 2026 via Pearl and Sabian\'s own artist pages — into ongoing session and teaching work while remaining available for future Devin Townsend collaborations.',
+        description: 'In 2020, Ryan Van Poederooyen listed his live setup as a Sonor SQ2 kit: two 22x18 bass drums, five toms (8x8, 10x8, 12x8, 14x14 and 16x16), and two 14x6 snares, an SQ2 Maple and a Sonor Artist Bronze. He paired it with Sabian cymbals, Trick Pro 1-V Bigfoot pedals, Evans heads and Regal Tip 2BX sticks, and said he uses the same gear in the studio as on stage. The rundown comes from his own answers in Riff Relevant\'s Gear Assembly Series #19, published September 9, 2020, where he appears as the drummer of Imonolith, the band he started in 2018 with Devin Townsend Project bandmate Brian Waddell. It replaces the Pearl Reference / Demon Drive / Vic Firth rig previously shown here for these years: the only Pearl item on his 2020 list is a customized DR-503C rack. He singled out the Artist Bronze snare as the most important piece of the setup. The interview does not say when he moved to Sonor, Trick or Regal Tip, does not tie the list to a particular tour or album, and names Alesis only as a sponsor without listing any triggers or modules, so those details are left out. Nothing here documents his rig after 2020.',
         albums: ['Session and teaching work (ongoing)'],
-        tours: ['Montreal-area session and drum instruction (2018–present)'],
+        tours: ['Session work and drum instruction in Vancouver, BC (per the 2020 interview)'],
+        evidence: [
+          { label: 'Riff Relevant · Gear Assembly Series #19: Ryan Van Poederooyen itemises his live gear and says he uses the same gear in the studio (interview, September 9, 2020)', url: 'https://www.riffrelevant.com/2020/09/09/gear-assembly-series-19-imonolith-dtp-ryan-van-poederooyen/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl Reference Series',
-            details: 'Unchanged configuration',
-            notes: 'No change — the rig established during the Devin Townsend Project years remains his documented setup.',
-            change: null,
+            item: 'Sonor SQ2',
+            details: 'Two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16',
+            notes: 'Listed by Van Poederooyen in September 2020 as his live kit, which he said he also uses in the studio. The year he moved to Sonor is not documented.',
+            change: CHANGE_TYPES.SWITCH,
           },
           snare: {
-            item: 'Pearl snare (specific model not independently verified)',
-            details: 'Unchanged',
-            notes: 'No change from the Devin Townsend Project era.',
-            change: null,
+            item: 'Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6',
+            details: 'Two 14x6 snares on his 2020 list',
+            notes: 'He named the Artist Bronze as the most important piece of his setup, citing its crack and consistent tone at high, mid or low tunings.',
+            change: CHANGE_TYPES.SWITCH,
           },
           cymbals: {
-            item: 'Sabian HHX & AAX Series',
-            details: 'Same configuration',
-            notes: 'No change from the Devin Townsend Project era.',
-            change: null,
+            item: 'Sabian HHX, HH, AA & Paragon',
+            details: '14" HHX Evolution Hats; 18" HHX Xplosion, 18" HHX Xtreme, 18" HHX O-Zone and 20" HHX Xplosion Crashes; 21" HH Custom Power Bell Ride; 21" AA Holy China; 19" Paragon Chinese; 14" HHX Evolution Chinese; 10" and 12" HHX Evolution Splashes; 7" and 9" HH Radia Cup Chimes',
+            notes: 'Full cymbal list from the September 2020 rundown. Still Sabian, but the models differ from the set listed for the Devin Townsend Project era.',
+            change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
-            item: 'Pearl Demon Drive Double Pedal, Pearl D-3000 Throne',
-            details: 'Unchanged',
-            notes: 'No change from the previous era.',
-            change: null,
+            item: 'Trick Pro 1-V Bigfoot pedals, Sonor 600 Series stands, Pearl DR-503C rack',
+            details: 'Sonor 600 Series two-leg hi-hat stand, snare stand and cymbal boom arms mounted on a customized Pearl DR-503C drum rack',
+            notes: 'The rack is the only Pearl item on his 2020 list. No throne is named.',
+            change: CHANGE_TYPES.SWITCH,
           },
           sticks: {
-            item: 'Vic Firth American Classic 5B',
-            details: 'Unchanged',
-            notes: 'No change from the previous era.',
-            change: null,
+            item: 'Regal Tip Imonolith/RVP 2BX',
+            details: 'Listed as "Imonolith/RVP 2BX Sticks"',
+            notes: 'Regal Tip is the stick brand on both his 2020 gear list and his sponsor list.',
+            change: CHANGE_TYPES.SWITCH,
           },
           heads: {
             item: 'Evans',
-            details: 'Consistent configuration',
-            notes: 'No significant change from the previous era.',
+            details: 'ST Dry on snare, EMAD2 on bass drums, G2 Clear tom batters, Evans resonant tom heads',
+            notes: 'Head models as itemised in the September 2020 rundown.',
             change: null,
           },
         },
@@ -18861,9 +18864,9 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Devin Townsend Project entered an indefinite hiatus in 2018',
-          'Continued as a session drummer and drum instructor in Montreal',
-          'Pearl/Sabian rig verified current as of February 2026',
-          'Remains available for future Devin Townsend collaborations',
+          'Started Imonolith in 2018 with DTP bandmate Brian Waddell',
+          'By September 2020: Sonor SQ2 kit, Trick Pro 1-V Bigfoot pedals and Regal Tip 2BX sticks in place of the earlier Pearl / Vic Firth listing',
+          'Uses the same gear in the studio as live, by his own 2020 account',
         ],
 
         videos: [],
@@ -18873,7 +18876,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'What drum kit does Ryan Van Poederooyen play?',
-        a: 'Ryan Van Poederooyen plays a Pearl Reference Series kit with a Pearl snare (the specific model has not been independently verified), Sabian HHX & AAX cymbals, and a Pearl Demon Drive double pedal — a rig established during the Devin Townsend Project years and verified current as of February 2026.',
+        a: 'In a September 2020 Riff Relevant gear interview, Ryan Van Poederooyen listed a Sonor SQ2 kit with two 22x18 bass drums, five toms and 14x6 SQ2 Maple and Artist Bronze snares, plus Sabian cymbals, Trick Pro 1-V Bigfoot pedals, Evans heads and Regal Tip 2BX sticks. He said he uses the same gear in the studio. The Pearl Reference Series kit belongs to the earlier Devin Townsend Project listing.',
       },
       {
         q: 'How did Ryan Van Poederooyen join Devin Townsend\'s band?',
@@ -18885,7 +18888,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Is Ryan Van Poederooyen still drumming for Devin Townsend?',
-        a: 'Devin Townsend Project has been on an indefinite hiatus since 2018. Van Poederooyen has continued as a session drummer and drum instructor in Montreal since then, while remaining available for future collaborations with Townsend.',
+        a: 'Devin Townsend Project has been on an indefinite hiatus since 2018. Van Poederooyen started the band Imonolith that year with DTP bandmate Brian Waddell and, per a 2020 Riff Relevant interview, also works as a live and studio session drummer and teaches drums in Vancouver, BC.',
       },
       {
         q: 'What bands has Ryan Van Poederooyen played in?',

@@ -53,7 +53,7 @@ A: It depends on the criteria. Dave Lombardo is Slayer's founding drummer and is
 A: Dave Lombardo recorded "Show No Mercy" (1983), "Hell Awaits" (1985), "Reign in Blood" (1986), "South of Heaven" (1988), "Seasons in the Abyss" (1990), "Christ Illusion" (2006), and "World Painted Blood" (2009) across his three tenures as Slayer's founding drummer.
 
 **Q: What albums did Paul Bostaph record with Slayer?**
-A: Paul Bostaph recorded four studio albums with Slayer: "Divine Intervention" (1994), "Undisputed Attitude" (1996, a punk covers album), "Diabolus in Musica" (1998), and "Repentless" (2015). He also played Slayer's final-ever show in Los Angeles in November 2019.
+A: Paul Bostaph recorded five studio albums with Slayer: "Divine Intervention" (1994), "Undisputed Attitude" (1996, a punk covers album), "Diabolus in Musica" (1998), "God Hates Us All" (2001), and "Repentless" (2015). He also played Slayer's final-ever show in Los Angeles in November 2019.
 
 **Q: What gear do Paul Bostaph and Dave Lombardo use?**
 A: Dave Lombardo plays a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. G-Maple snare and Paiste RUDE & 2002 Series cymbals, using Promark Dave Lombardo Signature 2Bx sticks. Paul Bostaph played a Pearl Masters Maple Complete (MCX) kit with a Pearl Masters Steel snare and Sabian AAX Series cymbals on Repentless (2015), using Vater Power 5B sticks.

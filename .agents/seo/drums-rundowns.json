@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-27/early",
+  "window": "2026-12-27/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -124,27 +124,6 @@
     {
       "id": "2zlxLkfwn1s",
       "slug": "shannon-larkin",
-      "added": "2026-12-20",
-      "checked": "2026-12-20",
-      "status": "pending"
-    },
-    {
-      "id": "Hwv2Bq8YOv0",
-      "slug": null,
-      "added": "2026-12-20",
-      "checked": "2026-12-20",
-      "status": "pending"
-    },
-    {
-      "id": "MkwwmOtQzLI",
-      "slug": null,
-      "added": "2026-12-20",
-      "checked": "2026-12-20",
-      "status": "pending"
-    },
-    {
-      "id": "BcumIplfccw",
-      "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-20",
       "status": "pending"
@@ -711,6 +690,41 @@
     },
     {
       "id": "VCte3ZsD-xc",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "g6cbLSMgUIM",
+      "slug": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "iMaWCT7OOU0",
+      "slug": null,
+      "added": "2026-12-27",
+      "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "Hwv2Bq8YOv0",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "MkwwmOtQzLI",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "BcumIplfccw",
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-27",

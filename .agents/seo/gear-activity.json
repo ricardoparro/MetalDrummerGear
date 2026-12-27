@@ -292,5 +292,12 @@
     "slot": "daily",
     "slug": "james-hetfield",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-27",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "ryan-van-poederooyen",
+    "result": "proposed"
   }
 ]

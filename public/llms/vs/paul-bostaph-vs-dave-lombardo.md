@@ -38,7 +38,7 @@ Dave Lombardo plays a Tama Starclassic Walnut/Birch kit with a Tama S.L.P. 14x6.
 
 ## Influence & Legacy
 
-Lombardo is routinely cited as one of the most influential drummers in metal history — his pioneering double bass work on "Reign in Blood" shaped the entire death metal and grindcore genres that followed, and he remains Slayer's original architect. Bostaph is one of thrash metal's most underrated players — despite anchoring four Slayer studio albums and being the band's longest-serving drummer outside of Dave Lombardo, he has spent his career operating in Lombardo's shadow, even as his consistency kept Slayer's catalog alive through two separate eras.
+Lombardo is routinely cited as one of the most influential drummers in metal history — his pioneering double bass work on "Reign in Blood" shaped the entire death metal and grindcore genres that followed, and he remains Slayer's original architect. Bostaph is one of thrash metal's most underrated players — despite anchoring five Slayer studio albums and being the band's longest-serving drummer outside of Dave Lombardo, he has spent his career operating in Lombardo's shadow, even as his consistency kept Slayer's catalog alive through two separate eras.
 
 ## Verdict
 

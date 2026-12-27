@@ -53,12 +53,23 @@ function formatStatus(status) {
   return status.charAt(0).toUpperCase() + status.slice(1);
 }
 
-// The "current" drummer is the last drummerHistory entry whose period
-// mentions "present"; falls back to the last entry in the list.
+// The "current" drummer is whichever drummerHistory entry's period covers
+// the latest year ("present" counts as later than any explicit year) —
+// drummerHistory isn't always in chronological order (Issue #12171: Slayer
+// lists Jon Dette's 1996-1997 fill-in stint after Paul Bostaph's entry, which
+// broke the old last-entry-wins fallback once Bostaph's period dropped its
+// "present" marker).
+function latestYear(period) {
+  if (!period) return -Infinity;
+  if (period.includes('present')) return Infinity;
+  const years = (period.match(/\d{4}/g) || []).map(Number);
+  return years.length ? Math.max(...years) : -Infinity;
+}
 function currentDrummer(band) {
   if (!Array.isArray(band.drummerHistory) || band.drummerHistory.length === 0) return null;
-  const present = [...band.drummerHistory].reverse().find(h => h.period && h.period.includes('present'));
-  return present || band.drummerHistory[band.drummerHistory.length - 1];
+  return band.drummerHistory.reduce((best, h) =>
+    latestYear(h.period) >= latestYear(best.period) ? h : best
+  );
 }
 
 function buildMarkdown(band) {

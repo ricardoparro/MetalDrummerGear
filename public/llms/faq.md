@@ -2994,7 +2994,7 @@ A: Alex Rüdinger drives his kit with Tama Speed Cobra bass drum pedals and a Ta
 
 **Q: Is Alex Rüdinger the drummer for Trivium?**
 
-A: Alex Rüdinger became Trivium's touring/studio drummer in 2025.
+A: Yes. Alex Rüdinger has been Trivium's drummer since October 2025. He played his first show with the band on October 31, 2025, and "Crown in the Grave" (November 20, 2026) is his first album with them.
 
 **Q: What bands has Alex Rüdinger played drums for?**
 

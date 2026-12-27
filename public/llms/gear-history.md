@@ -135,7 +135,7 @@ Alex Bent's 2017 arrival behind Trivium's kit on The Sin and the Sentence marked
 
 **Active:** 2010–present | **Iconic era:** Trivium Touring Rig (2025-present)
 
-Alex Rüdinger's current setup, in use as he became Trivium's touring/studio drummer in 2025, documents the rig behind a drummer who built his reputation on technical precision across The Faceless, Whitechapel session work, and instrumental project Conquering Dystopia.
+Alex Rüdinger's current setup, in use as he joined Trivium in October 2025, documents the rig behind a drummer who built his reputation on technical precision across The Faceless, Whitechapel session work, and instrumental project Conquering Dystopia.
 
 ### Trivium Touring Era (2025)
 
@@ -147,7 +147,7 @@ Alex Rüdinger's current setup, in use as he became Trivium's touring/studio dru
 
 **Price Evolution:**
 - 2013: $1,800 (Joins The Faceless) — Becomes touring/session member of The Faceless, his breakout technical death metal association
-- 2025: $3,630 (Original Purchase) — Joins Trivium as touring/studio drummer — Tama Starclassic Performer B/B, Evans, and Meinl rig documented via each brand's own artist pages
+- 2025: $3,630 (Original Purchase) — Joins Trivium as drummer — Tama Starclassic Performer B/B, Evans, and Meinl rig documented via each brand's own artist pages
 - 2026: $3,702 (Current adjusted) — Inflation-adjusted value of the 2025 Trivium-era Tama setup
 
 **Sources:**

@@ -5,12 +5,12 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 evolution_url: "https://metalforge.io/drummers/alex-rudinger/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-10-15"
+last_updated: "2026-12-27"
 ---
 
 # Alex Rüdinger Drum Kit Evolution — Complete Timeline
 
-Alex Rüdinger built his reputation on technical precision, moving from a fill-in stint with Threat Signal at 18 through The HAARP Machine and The Faceless before becoming one of progressive and technical death metal's busiest session drummers — and, in 2025, the touring/studio drummer for Trivium. His current rig centers on a Tama Starclassic Performer B/B kit, Evans heads, and Meinl cymbals.
+Alex Rüdinger built his reputation on technical precision, moving from a fill-in stint with Threat Signal at 18 through The HAARP Machine and The Faceless before becoming one of progressive and technical death metal's busiest session drummers — and, since October 2025, the drummer for Trivium. His current rig centers on a Tama Starclassic Performer B/B kit, Evans heads, and Meinl cymbals.
 
 See also: [Alex Rüdinger drummer profile](/llms/drummers/alex-rudinger.md)
 
@@ -42,7 +42,7 @@ Rüdinger began his professional career at 18, filling in for Threat Signal and 
 **Albums:** Whitechapel - Kin (2021); Nonvector - Ashen Time (2024); session/touring credits with Cognizance, Monuments, Revocation, and Intronaut
 **Tours:** Whitechapel touring lineup (2019–2021); Light the Torch touring dates (2021); Trivium touring lineup (2025–present)
 
-Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still active) and progressive metalcore band Good Tiger (2015–2018), then progressive band 7 Horns 7 Eyes in 2018 (still active), while building an extensive session resume — recording credits with Whitechapel ("Kin", 2021), Nonvector ("Ashen Time", 2024), Cognizance, and Intronaut, plus touring with Whitechapel (2019–2021) and Light the Torch (2021) and tour fill-ins with Monuments (2014) and Revocation. In 2025 he became the touring/studio drummer for Trivium. This era is anchored by his official Tama Drums, Evans, and Meinl endorsements: a Tama Starclassic Performer B/B kit with a 20x16" bass drum and 14x6" STARPHONIC Brass snare (SLP Black Brass as an alternate), driven by Tama Speed Cobra pedals, Evans heads across the kit, and Meinl Byzance/MB20 cymbals.
+Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still active) and progressive metalcore band Good Tiger (2015–2018), then progressive band 7 Horns 7 Eyes in 2018 (still active), while building an extensive session resume — recording credits with Whitechapel ("Kin", 2021), Nonvector ("Ashen Time", 2024), Cognizance, and Intronaut, plus touring with Whitechapel (2019–2021) and Light the Torch (2021) and tour fill-ins with Monuments (2014) and Revocation. He joined Trivium in October 2025, replacing Alex Bent. This era is anchored by his official Tama Drums, Evans, and Meinl endorsements: a Tama Starclassic Performer B/B kit with a 20x16" bass drum and 14x6" STARPHONIC Brass snare (SLP Black Brass as an alternate), driven by Tama Speed Cobra pedals, Evans heads across the kit, and Meinl Byzance/MB20 cymbals.
 
 - **Drums:** Tama Starclassic Performer B/B — 20x16" bass drum, 8x7"/10x7" rack toms, 14x12"/16x14" floor toms *(signature setup, per Tama's own artist page)*
 - **Snare:** Tama STARPHONIC Brass 14x6" (SLP Black Brass alternate) — brass shell, listed on Tama's own artist page as his primary snare
@@ -55,7 +55,7 @@ Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still act
 - Joined Conquering Dystopia (2013–present) and, later, 7 Horns 7 Eyes (2018–present)
 - Extensive session/touring credits: Whitechapel ("Kin", 2021), Nonvector ("Ashen Time", 2024), Cognizance, Monuments, Revocation, Intronaut
 - Established official Tama Drums, Evans, and Meinl Cymbals endorsements, verified 2026-07-23
-- Became the touring/studio drummer for Trivium in 2025
+- Joined Trivium in October 2025, replacing Alex Bent
 
 ---
 
@@ -83,10 +83,10 @@ Rüdinger joined the instrumental project Conquering Dystopia in 2013 (still act
 A: Alex Rüdinger plays a Tama Starclassic Performer B/B kit with a 20x16" bass drum and 14x6" STARPHONIC Brass snare (SLP Black Brass as a documented alternate), driven by Tama Speed Cobra pedals — per Tama's own artist page.
 
 **Q: What bands has Alex Rüdinger played drums for?**
-A: Alex Rüdinger has played with Threat Signal (2010–2012), The HAARP Machine (2012–2013), The Faceless (2013–2014), Conquering Dystopia (2013–present), Good Tiger (2015–2018), 7 Horns 7 Eyes (2018–present), and became the touring/studio drummer for Trivium in 2025. He has also recorded or toured with Whitechapel, Nonvector, Cognizance, and Intronaut, and filled in on tours with Monuments and Revocation.
+A: Alex Rüdinger has played with Threat Signal (2010–2012), The HAARP Machine (2012–2013), The Faceless (2013–2014), Conquering Dystopia (2013–present), Good Tiger (2015–2018), 7 Horns 7 Eyes (2018–present), and joined Trivium in October 2025. He has also recorded or toured with Whitechapel, Nonvector, Cognizance, and Intronaut, and filled in on tours with Monuments and Revocation.
 
 **Q: Is Alex Rüdinger in Trivium now?**
-A: Yes — Alex Rüdinger became Trivium's touring/studio drummer in 2025, alongside his ongoing work with Conquering Dystopia and 7 Horns 7 Eyes.
+A: Yes — Alex Rüdinger has been Trivium's drummer since October 2025, alongside his ongoing work with Conquering Dystopia and 7 Horns 7 Eyes.
 
 **Q: What cymbals does Alex Rüdinger use?**
 A: Alex Rüdinger is a longtime Meinl Cymbals artist, endorsing Meinl's Byzance and MB20 lines. Meinl does not publish an itemized model-by-model spec sheet for him, so this profile lists the endorsed series rather than guessing individual sizes.

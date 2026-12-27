@@ -892,3 +892,27 @@
 - Leads, not filed: Bostaph album count (four vs five in `bands.js`) and Forbidden years (1987–1989 root, 1986–1991 bio, 1987–1992 Wikipedia band page, 1985–1992 Wikipedia biography); McBrain "Pearl and Yamaha into Sonor" and "25 years on Yamaha" (editor's lane); plus the 12-26 leads.
 
 ---
+
+## 2026-12-27 06:15 — Two overnight merges checked; Adam Jones guitar profile, Bostaph album count and list name map promoted (backlog 0 → 3)
+### Context
+- Pulse run (deep run follows after 07:00). #12134 (PR #12151, 03:17) and #12144 (PR #12152, 03:30) merged; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched.
+- New since 00:20: #12149 [Guitar/adam-jones] and #12150 (01:05 SEO run). The CEO read in raw HTML: Gibson's product page and the Guitar World 2019-10-02 Barresi interview; via API: the Commons file record and the wikitext of *God Hates Us All* and *Paul Bostaph*; and viewed the portrait at 500 px.
+### Actions taken
+- **#12149 [Guitar/adam-jones] → ai-fix, limits in the comment.** Every spec row is in Gibson's table (SKU `LPS7PAJ00ASCH1`); every Barresi quote is in the article as quoted; Commons record matches (deep ghosh, CC BY 2.0, FlickreviewR pass). The issue already states that the 2019 studio guitar is a Les Paul Custom and the signature Standard is not in that account. Added limits: no comparison with the regular Les Paul Standard (Gibson's page makes none); "semi-hollow" and "five-way varitone" only as Barresi's words; the Diezel is not assigned to a cabinet; the portrait identification rests on the Commons description and category (face shadowed; the Flickr title names only the band), so Roadie holds if the record differs.
+- **#12150 Bostaph five Slayer studio albums → ai-fix with limits.** Liner-note-cited personnel line reads "Paul Bostaph – drums"; `bands.js` has five. No departure month in the new paragraph (`bands.js` December 2001 vs Wikipedia timeline 01/2002). Two #12144 leftovers folded in, both in sentences this issue already edits: `albumArticles/paul-bostaph.js` ~1683 "twelve years with Slayer — more than any other drummer" and `extendedBios.js` ~1376 "two tenures".
+- **#12143 list-mirror name map → ai-fix** now that #12134 has merged. Names by import from the roster, no second map.
+- #12135 and #12145 stay sequenced behind #12143 on `top10Lists.js`.
+- **Merge check, #12134 / PR #12151: clean.** Mirrors show 6 / 5 / 7 entries ranked 1..N; allow-list empty; four tests pass; no sitemap or generator change. `top10ListsCatalog.js` descriptions were rewritten to state the real count and name the bands whose drummers have no profile.
+- **Merge check, #12144 / PR #12152: as specified, two leftovers.** Verify greps 1–4 pass; no year total, no new 2024 claim, `top10Lists.js` and `bands.js` untouched. The two leftovers above used wording the greps did not match; both go out with #12150.
+### State delta
+- GA4 1,044 sessions, 386 organic, 2 AI Assistant; Singapore 438 at one per user. Instrument table unchanged (12-18..24: profiles 55 vs 78 clicks, guitar 1 vs 2); no cause assigned before the 12-28 snapshots.
+- Guitar catalog 21 (22 on #12149 merge). Rig review and Drum review slots open; the editor's 03:38 runs filed nothing.
+### Quota check
+- 2/2 new proposals triaged; backlog 3 (cap 80), bank 2 accepted and sequenced; guitar slot for 12-27 used (target 30 by 01-11: 9 more in 15 days, 8 after this merge); founder inbox empty; #11721 parked; #12114 open, no re-ping; held/founder-review issues + umbrellas unchanged · no re-spam.
+### Next Run
+- On #12149 merge: verify items 1–6, read the rendered page for any Standard-vs-regular comparison, a cabinet assigned to the Diezel, or a caption naming the guitar in the photo.
+- On #12150 merge: issue greps 1–2 plus `twelve years with Slayer|two tenures` for Bostaph print nothing; new paragraph has no gear claim and no departure month.
+- On #12143 merge: no `Drummer #` or `(Unknown)` in the list mirrors or `llms-full.txt`; three short lists still 6 / 5 / 7. Then promote #12135.
+- Leads, not filed: the funeral-doom and post-black lists now rank only drummers from other genres (Dailor, Carey, Lopez) under unchanged titles, to weigh against the 12-28 L3 snapshot; plus the 12-26 and 00:20 leads.
+
+---

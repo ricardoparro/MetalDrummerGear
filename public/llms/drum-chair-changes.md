@@ -3,7 +3,7 @@
 > Every documented drum-chair change (one drummer handing off to the next) across MetalForge's tracked metal bands, most recent first.
 > Optimised for queries like 'who is the new drummer for <band>', 'who replaced <drummer>'.
 
-> Last updated: 2026-12-12 · 123 changes across 47 bands
+> Last updated: 2026-12-27 · 123 changes across 47 bands
 
 ---
 
@@ -100,7 +100,7 @@
 - **1997** — [Behemoth](https://metalforge.io/bands/behemoth): Baal Ravenlock → Inferno — Zbigniew Promiński; briefly left around the release of Satanica (1999), returned early 2000; took paternity leave July 2017 with Jan "the Charn" Rice filling in on tour
 - **1997** — [Arch Enemy](https://metalforge.io/bands/arch-enemy): Daniel Erlandsson → Peter Wildoer — Filled in during Erlandsson's absence; primary drummer credited on Stigmata (1998)
 - **1997** — [Godsmack](https://metalforge.io/bands/godsmack): Tommy Stewart → Joe D Arco — Interim drummer while Stewart was out; no studio album recorded during this tenure
-- **1996** — [Slayer](https://metalforge.io/bands/slayer): Paul Bostaph → Jon Dette — Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the band's last show.
+- **1996** — [Slayer](https://metalforge.io/bands/slayer): Paul Bostaph → Jon Dette — Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the farewell tour's last show.
 - **1996** — [Suicidal Tendencies](https://metalforge.io/bands/suicidal-tendencies): Jimmy Degrasso → Brooks Wackerman — Rejoined from Infectious Grooves during reformation
 - **1996** — [Testament](https://metalforge.io/bands/testament): Jon Dette → Gene Hoglan — First stint; recorded Demonic
 - **1996** — [Amon Amarth](https://metalforge.io/bands/amon-amarth): Niko Kaukinen → Martin Lopez — Recorded debut album Once Sent from the Golden Hall (1998); left to join Opeth
@@ -108,7 +108,7 @@
 - **1993** — [Deftones](https://metalforge.io/bands/deftones): John Taylor → Abe Cunningham — Returned in 1993; has drummed on every studio album from Adrenaline (1995) onward with no further gaps
 - **1993** — [Testament](https://metalforge.io/bands/testament): Paul Bostaph → John Tempesta — Recorded Low, then left to join White Zombie
 - **1993** — [Angra](https://metalforge.io/bands/angra): Marco Antunes → Ricardo Confessori — First stint; recorded Holy Land (1996) and Fireworks (1998); left in 2000 with André Matos and Luís Mariutti to form Shaman
-- **1992** — [Slayer](https://metalforge.io/bands/slayer): Dave Lombardo → Paul Bostaph — Three separate stints; played Slayer's final show, November 30, 2019
+- **1992** — [Slayer](https://metalforge.io/bands/slayer): Dave Lombardo → Paul Bostaph — Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago
 - **1992** — [Death](https://metalforge.io/bands/death): Sean Reinert → Gene Hoglan — Joined December 1992; recorded Individual Thought Patterns (1993) and Symbolic (1995)
 - **1992** — [Suicidal Tendencies](https://metalforge.io/bands/suicidal-tendencies): Josh Freese → Jimmy Degrasso — Took over full-time after The Art of Rebellion tour
 - **1992** — [Testament](https://metalforge.io/bands/testament): Louie Clemente → Paul Bostaph — Interim touring drummer for The Ritual tour before John Tempesta joined; no studio album from this stint
@@ -152,4 +152,4 @@
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

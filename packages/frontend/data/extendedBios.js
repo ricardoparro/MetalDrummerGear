@@ -1457,7 +1457,7 @@ Before Slayer, Bostaph established his reputation in the Bay Area thrash scene w
           { q: 'What sticks does Paul Bostaph use?', a: 'Paul Bostaph uses Vater Power 5B drumsticks.' },
           { q: 'What bass drum pedal does Paul Bostaph use?', a: 'Paul Bostaph drives his double bass patterns with a Pearl Eliminator double pedal.' },
           { q: 'What drumheads does Paul Bostaph use?', a: 'Paul Bostaph uses Remo Powerstroke 3, Emperor Coated, and Ambassador drumheads.' },
-          { q: 'What band is Paul Bostaph in?', a: 'Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).' },
+          { q: 'What band is Paul Bostaph in?', a: 'Paul Bostaph is the drummer in Kerry King\'s solo band (since 2024) and has played Slayer\'s reunion shows since September 2024. He is Slayer\'s longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).' },
           { q: 'How long did Paul Bostaph play with Slayer?', a: 'Paul Bostaph played with Slayer across three stints — 1992-1996, 1997-2001 and 2013-2019 — making him the band\'s longest-serving drummer outside of Dave Lombardo, and appearing on five studio albums, including Repentless (2015) and the band\'s final show at the Forum in Los Angeles on November 30, 2019.' }
         ]
       },

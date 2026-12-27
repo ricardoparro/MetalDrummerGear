@@ -3403,7 +3403,7 @@ const drummers = [
     name: 'Paul Bostaph',
     band: 'ex-Slayer / Testament',
     bands: [
-      { name: 'Slayer', period: '1992–1996, 1997–2001, 2013–2019', current: false },
+      { name: 'Slayer', period: '1992–1996, 1997–2001, 2013–2019, 2024–present (reunion shows)', current: false },
       { name: 'Testament', period: '2007–2011', current: false },
       { name: 'Exodus', period: '2005–2007', current: false },
       { name: 'Forbidden', period: '1987–1989', current: false }
@@ -3411,7 +3411,7 @@ const drummers = [
     genre: 'Thrash Metal',
     country: 'USA',
     image: '/images/drummers/paul-bostaph.webp',
-    bio: 'Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer\'s longest-serving drummer outside of Dave Lombardo, holding the drum chair across three stints (1992–1996, 1997–2001 and 2013–2019), the last running until the band\'s farewell tour ended in 2019. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.',
+    bio: 'Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer\'s longest-serving drummer outside of Dave Lombardo, holding the drum chair across three stints (1992–1996, 1997–2001 and 2013–2019), the last running until the band\'s farewell tour ended in 2019. He has played Slayer\'s reunion shows since September 2024 and has been the drummer in Kerry King\'s solo band since 2024. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.',
     kitOverview: 'Paul Bostaph\'s setup during Slayer\'s final chapter centered on a Pearl Masters Maple Complete shell pack — an all-maple, double-bass configuration producer Terry Date brought in for 2015\'s Repentless, the band\'s twelfth and final studio album and the first without guitarist Jeff Hanneman. The Paul Bostaph drum set anchors on a 14x6.5" Pearl Masters steel snare tuned for a sharp, cutting crack that projects through Kerry King and Gary Holt\'s dense guitar work, driven by a Pearl Eliminator double pedal built for the machine-like consistency Bostaph brought to Slayer\'s catalog across two separate tenures.\n\nSabian\'s AAX Series cymbals rounded out the Repentless-era rig — one of only two points in Bostaph\'s career where his cymbal choice broke from the Paiste cymbals he otherwise favored: 14" AAX Stage Hi-Hats, 17" and 19" AAX X-Plosion Crashes, a 21" AAX Stage Ride, and an 18" AAXtreme China for aggressive punctuation. Bostaph carried this Pearl/Sabian configuration through Slayer\'s Final World Tour, including the band\'s last-ever show at the Forum in Los Angeles on November 30, 2019.\n\nEarlier eras document a gear journey through nearly every major drum brand: a Tama Artstar II and Paiste RUDE cymbals on his Slayer debut Divine Intervention (1994); a DW Collector\'s Series Maple kit and Zildjian A Custom cymbals on Diabolus in Musica (1998); and a Tama Starclassic Maple kit with Paiste 2002 cymbals on God Hates Us All (2001), recorded during his stints with Forbidden, Testament, and Exodus. Vater Power 5B sticks and Remo heads have remained constants across every configuration, chosen for the durability his relentless double-bass attack demands.',
     sameAs: [
       'https://en.wikipedia.org/wiki/Paul_Bostaph',

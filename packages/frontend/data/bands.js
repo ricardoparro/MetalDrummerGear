@@ -333,13 +333,13 @@ export const bands = {
       { name: "Jeff Hanneman", role: "guitar", period: "1981-2013", notes: "Founding member; died May 2, 2013" },
       { name: "Gary Holt", role: "guitar", period: "2011, 2013-2019", notes: "Ex-Exodus; filled in for ailing Jeff Hanneman starting 2011, became permanent member in 2013" },
       { name: "Dave Lombardo", role: "drums", period: "1981-1986, 1987-1992, 2001-2013", notes: "Co-founder; three separate stints; fired February 2013 amid a pay/contract dispute" },
-      { name: "Paul Bostaph", role: "drums", period: "1992-1996, 1997-2001, 2013-2019", notes: "Replaced Lombardo in 1992; played the band's final show November 30, 2019 at The Forum, Los Angeles" },
+      { name: "Paul Bostaph", role: "drums", period: "1992-1996, 1997-2001, 2013-2019", notes: "Replaced Lombardo in 1992; played the farewell tour's final show November 30, 2019 at The Forum, Los Angeles; drummer for the reunion shows since September 2024" },
       { name: "Jon Dette", role: "drums", period: "1996-1997", notes: "Ex-Testament; filled in between Bostaph's first and second stints" }
     ],
     drummerHistory: [
       { drummer: "dave-lombardo", period: "1981-1986, 1987-1992, 2001-2013", notes: "Co-founder, pioneered extreme thrash drumming" },
-      { drummer: "paul-bostaph", period: "1992-1996, 1997-2001, 2013-2019", notes: "Three separate stints; played Slayer's final show, November 30, 2019" },
-      { drummer: "jon-dette", period: "1996-1997", notes: "Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the band's last show." }
+      { drummer: "paul-bostaph", period: "1992-1996, 1997-2001, 2013-2019, 2024-present (reunion shows)", notes: "Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago" },
+      { drummer: "jon-dette", period: "1996-1997", notes: "Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the farewell tour's last show." }
     ],
     discography: [
       { title: "Show No Mercy", year: 1983, drummer: "dave-lombardo", notes: "Debut album" },
@@ -360,7 +360,7 @@ export const bands = {
     history: {
       story: [
         "Slayer formed in Huntington Park, California in 1981, founded by guitarists Kerry King and Jeff Hanneman alongside vocalist/bassist Tom Araya and drummer Dave Lombardo. From their earliest releases, Show No Mercy (1983) and Hell Awaits (1985), the band pushed thrash metal toward faster tempos, more explicit violence, and starker production than contemporaries like Metallica and Megadeth.",
-        "1986's Reign in Blood, produced by Rick Rubin, is widely considered one of the most important thrash metal albums ever made, opening with the roughly 4-minute blast of \"Angel of Death\" and setting a new ceiling for speed and aggression in the genre. Dave Lombardo's tenure was interrupted three times — 1986, 1992, and 2013 — with Paul Bostaph filling in for the bulk of the 1990s and again from 2013 until Slayer's final show in November 2019 at The Forum in Los Angeles.",
+        "1986's Reign in Blood, produced by Rick Rubin, is widely considered one of the most important thrash metal albums ever made, opening with the roughly 4-minute blast of \"Angel of Death\" and setting a new ceiling for speed and aggression in the genre. Dave Lombardo's tenure was interrupted three times — 1986, 1992, and 2013 — with Paul Bostaph filling in for the bulk of the 1990s and again from 2013 until the farewell tour's final show in November 2019 at The Forum in Los Angeles. The 2013–2019 lineup, Bostaph included, returned for reunion shows starting at Riot Fest in Chicago on September 22, 2024.",
         "Slayer never softened its sound across a three-decade career, releasing consistently aggressive albums through South of Heaven (1988) and Seasons in the Abyss (1990), and later Christ Illusion (2006) and World Painted Blood (2009) after Lombardo's 2001 return. Alongside Metallica, Megadeth, and Anthrax, Slayer is considered one of thrash metal's \"Big Four,\" and its refusal to pursue commercial crossover cemented its reputation as the genre's most extreme major act.",
       ],
       metalEra: "Dave Lombardo is widely credited with popularizing the modern double-bass \"blast beat\" in extreme metal, playing at tempos and with a relentlessness that directly shaped death metal and grindcore drumming that followed. His pioneering speed and precision on Reign in Blood is still used as a technical benchmark for aspiring metal drummers, and Paul Bostaph's ability to seamlessly continue that standard across three separate stints showed how central the drum chair was to Slayer's identity — the band's music does not function without extreme, high-tempo drumming driving it.",
@@ -373,7 +373,7 @@ export const bands = {
       "https://www.wikidata.org/wiki/Q188859"
     ],
     faq: [
-      { q: "Who is the drummer for Slayer?", a: "Slayer's last drummer before the band stopped touring was Paul Bostaph (2013-2019), who played the final show on November 30, 2019, at The Forum in Los Angeles. Founding drummer Dave Lombardo had departed in 2013." },
+      { q: "Who is the drummer for Slayer?", a: "Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Slayer has not toured or recorded since 2019; Kerry King has said the band will do neither. Founding drummer Dave Lombardo left in 2013." },
       { q: "Did Jon Dette drum for Slayer during the 2019 farewell tour?", a: "No. Jon Dette's Slayer tenure was 1996-1997, filling in between Paul Bostaph's first and second stints. Bostaph took over full-time from 2013 onward and remained through the entire farewell tour, including the final show in 2019." },
       { q: "How many times did Dave Lombardo leave and rejoin Slayer?", a: "Three stints: 1981-1986 (founding period), 1987-1992 (returned, then left in 1992), and 2001-2013 (rejoined for the band's 2000s-era albums, then was fired in February 2013 amid a pay/contract dispute)." },
       { q: "Who replaced Dave Lombardo when he first left Slayer in 1992?", a: "Paul Bostaph, formerly of Forbidden, replaced Lombardo directly in 1992, with no documented interim fill-in drummer. Bostaph debuted with Slayer at the 1992 Monsters of Rock festival at Castle Donington." }
@@ -382,7 +382,9 @@ export const bands = {
       "https://en.wikipedia.org/wiki/Slayer",
       "https://en.wikipedia.org/wiki/Slayer_discography",
       "https://en.wikipedia.org/wiki/Paul_Bostaph",
-      "https://en.wikipedia.org/wiki/Dave_Lombardo"
+      "https://en.wikipedia.org/wiki/Dave_Lombardo",
+      "https://blabbermouth.net/news/watch-slayer-returns-to-live-stage-for-first-time-in-five-years",
+      "https://blabbermouth.net/news/slayer-to-celebrate-40th-anniversary-of-reign-in-blood-at-inaugural-sick-new-world-texas-in-october-2026"
     ],
   },
   meshuggah: {

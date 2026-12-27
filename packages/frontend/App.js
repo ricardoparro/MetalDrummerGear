@@ -7534,6 +7534,16 @@ function DrummerComparisonsCTA({ drummerSlug, drummerName, allDrummers, theme })
   );
 }
 
+// Issue #12154: first band in the label that has a band page. Current bands win;
+// an "ex-" band is used only when no current band has a page.
+function primaryBandSlugFromLabel(label) {
+  if (!label) return null;
+  const parts = label.split(' / ').map(p => p.trim());
+  const current = parts.filter(p => !/^ex-/i.test(p)).map(toSlug).find(hasBand);
+  if (current) return current;
+  return parts.filter(p => /^ex-/i.test(p)).map(p => toSlug(p.replace(/^ex-/i, ''))).find(hasBand) || null;
+}
+
 /**
  * Build the ordered list of Quick Facts rows for a drummer (Issue #872).
  * Only includes facts that are present in the data — never fabricates a row.
@@ -7546,9 +7556,7 @@ function buildQuickFacts(drummer) {
   const rows = [];
   if (drummer.band) {
     // Issue #1186: find the first band in the string that has a band page
-    const bandSlug = drummer.band.split(' / ')
-      .map(b => toSlug(b.trim()))
-      .find(slug => hasBand(slug)) || null;
+    const bandSlug = primaryBandSlugFromLabel(drummer.band);
     rows.push({ label: 'Band', value: drummer.band, bandSlug });
   }
   if (drummer.genre) rows.push({ label: 'Genre', value: drummer.genre });
@@ -7703,9 +7711,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
   const drummerSlug = toSlug(drummer.name);
   const wideProfile = width >= 980;
   // Issue #1186: primary band slug for linking header band name to band page
-  const primaryBandSlug = drummer.band
-    ? drummer.band.split(' / ').map(b => toSlug(b.trim())).find(slug => hasBand(slug)) || null
-    : null;
+  const primaryBandSlug = primaryBandSlugFromLabel(drummer.band);
 
   // Fix for Issue #640: Wait for extended bios module to load before checking
   // Similar fix as #541 - prevents race condition where module isn't loaded yet

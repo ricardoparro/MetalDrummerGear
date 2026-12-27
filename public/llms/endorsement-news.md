@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-26 · 71 drummers tracked · 41 brands
+> Last updated: 2026-12-27 · 71 drummers tracked · 42 brands
 
 ---
 
@@ -186,8 +186,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Mazurkiewicz (Cannibal Corpse) — Hardware/Pedals — since 1990s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drums — since 2013 — /drummer/ray-luzier
 - Richard Christy (Charred Walls of the Damned (ex-Death)) — Drums — since 1998 — /drummer/richard-christy
-- Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2009 — /drummer/ryan-van-poederooyen
-- Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2009 — /drummer/ryan-van-poederooyen
 - Kevin Talley (Dying Fetus) — Drums — since 2000 — /drummer/kevin-talley
 - Kevin Talley (Dying Fetus) — Hardware/Pedals — since 2000 — /drummer/kevin-talley
 - Nick Menza (Megadeth) — Drums — since 1997 — /drummer/nick-menza
@@ -228,6 +226,10 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Promark or Vic Firth
 
 - Pete Sandoval (Terrorizer (ex-Morbid Angel)) — Drumsticks — since 1989 — /drummer/pete-sandoval
+
+### Regal Tip
+
+- Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2020 — /drummer/ryan-van-poederooyen
 
 ### Remo
 
@@ -321,6 +323,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Hellhammer (Mayhem / Dimmu Borgir) — Drums — since 1999 — /drummer/hellhammer
 - Morgan Ågren (Mats/Morgan Band) — Drums — since 2012 — /drummer/morgan-agren
 - Morgan Ågren (Mats/Morgan Band) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
+- Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2020 — /drummer/ryan-van-poederooyen
 - Nick Barker (Dimmu Borgir (ex)) — Drums — since 1990s — /drummer/nick-barker
 
 ### Spaun
@@ -372,6 +375,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Trick
 
 - Chris Adler (ex-Lamb of God / Firstborne) — Hardware/Pedals — since 2010s — /drummer/chris-adler
+- Ryan Van Poederooyen (Devin Townsend Project) — Hardware/Pedals — since 2020 — /drummer/ryan-van-poederooyen
 - Art Cruz (Lamb of God) — Hardware/Pedals — since 2018 — /drummer/art-cruz
 
 ### Vater
@@ -412,7 +416,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Paul Mazurkiewicz (Cannibal Corpse) — Drumsticks — since 2000s — /drummer/paul-mazurkiewicz
 - Ray Luzier (Korn) — Drumsticks — since 2013 — /drummer/ray-luzier
 - Richard Christy (Charred Walls of the Damned (ex-Death)) — Drumsticks — since 1998 — /drummer/richard-christy
-- Ryan Van Poederooyen (Devin Townsend Project) — Drumsticks — since 2009 — /drummer/ryan-van-poederooyen
 - Tim Yeung (Morbid Angel) — Drumsticks — since 2005 — /drummer/tim-yeung
 - Kevin Talley (Dying Fetus) — Drumsticks — since 2000 — /drummer/kevin-talley
 - Martin Lopez (Soen) — Drumsticks — since 1997 — /drummer/martin-lopez
@@ -1046,6 +1049,9 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - **2009** (Drumheads): Signed with Evans / Remo — Rounded out the Pearl/Sabian rig with Evans and Remo heads starting with "Addicted" (2009), unchanged through the Devin Townsend Project catalogue (2009–2018)
 - **2009** (Hardware/Pedals): Signed with Pearl — First documented Pearl Demon Drive double bass pedal endorsement, starting with "Addicted" (2009)
 - **2011** (Hardware/Pedals): Renewed Pearl deal — Carried the Pearl Demon Drive double bass pedal across "Deconstruction" and "Ghost" (both 2011), released the same day and recorded on the same physical kit
+- **2020** (Drums): Switched from Pearl to Sonor — Named Sonor Drums as a sponsor and listed a Sonor SQ2 kit as his live and studio setup in a Riff Relevant interview published September 9, 2020. The interview does not date the move from Pearl, so 2020 is the year it is documented, not the year it happened.
+- **2020** (Drumsticks): Switched from Vic Firth to Regal Tip — Named Regal Tip Drumsticks as a sponsor and listed Imonolith/RVP 2BX sticks in the September 9, 2020 Riff Relevant interview. The switch year itself is not documented.
+- **2020** (Hardware/Pedals): Switched from Pearl to Trick — Named Trick Pedals as a sponsor and listed Trick Pro 1-V Bigfoot pedals in the September 9, 2020 Riff Relevant interview; a customized Pearl DR-503C rack remained in the setup. The switch year itself is not documented.
 - Profile: https://metalforge.io/drummer/ryan-van-poederooyen
 
 ### Tim Yeung (Morbid Angel)
@@ -1211,4 +1217,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

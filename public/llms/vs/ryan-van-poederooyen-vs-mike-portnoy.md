@@ -10,11 +10,11 @@ Devin Townsend Project's Ryan Van Poederooyen vs Dream Theater's Mike Portnoy �
 
 ## Ryan Van Poederooyen Setup
 
-- **Drums:** Pearl Reference Series
-- **Cymbals:** Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China)
-- **Snare:** Pearl (specific model not independently verified)
-- **Pedals/Hardware:** Pearl Demon Drive Double Pedal, Pearl D-3000 Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit
+- **Cymbals:** Sabian HHX, HH & AA (14" HHX Evolution Hats, 18" & 20" HHX Xplosion Crashes, 18" HHX Xtreme Crash, 18" HHX O-Zone Crash, 21" HH Custom Power Bell Ride, 21" AA Holy China, 19" Paragon Chinese)
+- **Snare:** Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6
+- **Pedals/Hardware:** Trick Pro 1-V Bigfoot pedals, Sonor 600 Series stands, customized Pearl DR-503C rack
+- **Sticks:** Regal Tip Imonolith/RVP 2BX
 
 ## Mike Portnoy Setup
 
@@ -67,4 +67,4 @@ A: Ryan Van Poederooyen plays a Pearl Reference Series kit with a Pearl snare (t
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

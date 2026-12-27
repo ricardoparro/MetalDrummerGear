@@ -2386,31 +2386,32 @@ const drummers = [
     genre: 'Progressive Metal / Extreme Metal',
     country: 'Canada',
     image: '/images/drummers/ryan-van-poederooyen.webp',
-    bio: 'Ryan Van Poederooyen is a Canadian drummer best known for his longtime collaboration with Devin Townsend in the Devin Townsend Band and Devin Townsend Project. A Montreal native, Van Poederooyen\'s powerful yet dynamic drumming style has been central to Townsend\'s music since the early 2000s. His ability to navigate Townsend\'s complex, genre-defying compositions—from ambient passages to crushing metal sections—showcases his versatility. Key albums include "Accelerated Evolution," "Synchestra," "Addicted," "Deconstruction," and "Transcendence." Van Poederooyen combines heavy metal power with prog-rock finesse, featuring creative tom patterns, tasteful cymbal work, and thunderous double bass. He has also worked as a session drummer and drum teacher in the Montreal area.',
-    kitOverview: 'Ryan Van Poederooyen\'s rig centers on a Pearl Reference Series shell pack, the workhorse setup behind his role as Devin Townsend\'s primary drummer across two decades of genre-hopping albums, from ambient soundscapes to full-throttle metal assaults. The cornerstone of the Ryan Van Poederooyen drum kit is a Pearl snare (the specific model has not been independently verified), delivering the cutting attack needed to punch through Townsend\'s dense, layered guitar walls on records like Accelerated Evolution, Synchestra, and Transcendence.\n\nSabian\'s HHX and AAX lines shape the kit\'s cymbal voice: 14" HHX Evolution Hi-Hats for tight, articulate timekeeping through Townsend\'s odd-meter passages; 18" and 20" HHX Evolution Crashes for dynamic accents; a 21" HHX Raw Bell Dry Ride for dry, controlled ride work; and a 19" AAXtreme China for aggressive punctuation on the heavier sections. A Pearl Demon Drive double pedal supplies the thunderous double bass that anchors Townsend\'s crushing riffs, while a Pearl D-3000 throne provides the stability needed across marathon live sets. Vic Firth American Classic 5B sticks and Evans heads round out a versatile rig capable of moving between ambient restraint and full metal power within a single song.',
+    bio: 'Ryan Van Poederooyen is a Canadian drummer best known for his longtime collaboration with Devin Townsend in the Devin Townsend Band and Devin Townsend Project. Based in Vancouver, British Columbia, Van Poederooyen\'s powerful yet dynamic drumming style has been central to Townsend\'s music since the early 2000s. His ability to navigate Townsend\'s complex, genre-defying compositions—from ambient passages to crushing metal sections—showcases his versatility. Key albums include "Accelerated Evolution," "Synchestra," "Addicted," "Deconstruction," and "Transcendence." Van Poederooyen combines heavy metal power with prog-rock finesse, featuring creative tom patterns, tasteful cymbal work, and thunderous double bass. He has also worked as a session drummer and drum teacher in Vancouver.',
+    kitOverview: 'In September 2020, Ryan Van Poederooyen listed his live rig for Riff Relevant as a Sonor SQ2 kit: two 22x18 bass drums, toms in 8x8, 10x8, 12x8, 14x14 and 16x16, and two 14x6 snares, an SQ2 Maple and a Sonor Artist Bronze. He called the Artist Bronze the most important piece of the setup, and said he uses the same gear in the studio as on stage.\n\nThe cymbals are Sabian: 14" HHX Evolution hats, 18" and 20" HHX Xplosion crashes, 18" HHX Xtreme and O-Zone crashes, a 21" HH Custom Power Bell Ride, a 21" AA Holy China and a 19" Paragon Chinese, with HHX Evolution splashes and HH Radia cup chimes. He plays Trick Pro 1-V Bigfoot pedals and Regal Tip 2BX sticks, with Evans ST Dry, EMAD2 and G2 Clear heads. Sonor 600 Series stands and boom arms sit on a customized Pearl DR-503C rack. The interview does not date his move to Sonor, and nothing here documents his rig after 2020.',
     sameAs: [
       'https://www.instagram.com/ryanvanp/',
       'https://www.discogs.com/artist/407628-Ryan-Van-Poederooyen'
     ],
     gear: {
-      drums: 'Pearl Reference Series',
-      snare: 'Pearl (specific model not independently verified)',
-      cymbals: 'Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China)',
-      hardware: 'Pearl Demon Drive Double Pedal, Pearl D-3000 Throne',
-      sticks: 'Vic Firth American Classic 5B',
-      heads: 'Evans',
-      verified: false,
-      notes: 'Pearl and Sabian endorsements confirmed; the specific snare model is not independently verified — sources are generic artist-roster pages that do not name a snare model.',
-      sources: ['https://pearldrum.com/en/artists', 'https://sabian.com/artists']
+      drums: 'Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit',
+      snare: 'Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6',
+      cymbals: 'Sabian HHX, HH & AA (14" HHX Evolution Hats, 18" & 20" HHX Xplosion Crashes, 18" HHX Xtreme Crash, 18" HHX O-Zone Crash, 21" HH Custom Power Bell Ride, 21" AA Holy China, 19" Paragon Chinese)',
+      hardware: 'Trick Pro 1-V Bigfoot pedals, Sonor 600 Series stands, customized Pearl DR-503C rack',
+      sticks: 'Regal Tip Imonolith/RVP 2BX',
+      heads: 'Evans (ST Dry snare, EMAD2 bass drums, G2 Clear toms)',
+      verified: true,
+      notes: 'Rig as itemised by Van Poederooyen himself in a Riff Relevant interview published September 9, 2020; he said he uses the same gear in the studio. The year he moved to Sonor is not documented, and no later rig has been verified.',
+      sources: ['https://www.riffrelevant.com/2020/09/09/gear-assembly-series-19-imonolith-dtp-ryan-van-poederooyen/']
     },
     photos: [
       '/images/drummers/ryan-van-poederooyen.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/e/e1/Devin_Townsend_Project_%E2%80%93_Wacken_Open_Air_2014_03.jpg
     ],
     endorsements: [
-      { name: 'Pearl Drums', url: 'https://pearldrum.com' },
+      { name: 'Sonor Drums', url: 'https://www.sonor.com' },
       { name: 'Sabian Cymbals', url: 'https://www.sabian.com' },
-      { name: 'Vic Firth Sticks', url: 'https://vicfirth.zildjian.com' },
-      { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' }
+      { name: 'Regal Tip Drumsticks', url: 'https://regaltip.com' },
+      { name: 'Evans Drumheads', url: 'https://www.daddario.com/evans' },
+      { name: 'Trick Drums', url: 'https://trickdrums.com' }
     ],
     videos: [
       { title: 'Regulator - Barcelona Drum Cam', youtubeId: 'M2wHrzRkq5U', year: 2017 },

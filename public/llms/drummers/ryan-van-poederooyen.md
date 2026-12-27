@@ -3,10 +3,10 @@ name: "Ryan Van Poederooyen"
 band: "Devin Townsend Project"
 genre: "Progressive Metal / Extreme Metal"
 country: "Canada"
-primary_brand: "Pearl"
+primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/ryan-van-poederooyen"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-27"
 ---
 
 # Ryan Van Poederooyen — Drum Kit & Gear Setup
@@ -21,20 +21,20 @@ Ryan Van Poederooyen's drum kit and gear setup. Ryan Van Poederooyen is a profes
 | Band | Devin Townsend Project |
 | Genre | Progressive Metal / Extreme Metal |
 | Country | Canada |
-| Primary brand | Pearl |
-| Drum kit | Pearl Reference Series |
-| Signature snare | Pearl (specific model not independently verified) |
-| Sticks | Vic Firth American Classic 5B |
+| Primary brand | Sonor |
+| Drum kit | Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit |
+| Signature snare | Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6 |
+| Sticks | Regal Tip Imonolith/RVP 2BX |
 
 ## Kit Overview
 
-Ryan Van Poederooyen's rig centers on a Pearl Reference Series shell pack, the workhorse setup behind his role as Devin Townsend's primary drummer across two decades of genre-hopping albums, from ambient soundscapes to full-throttle metal assaults. The cornerstone of the Ryan Van Poederooyen drum kit is a Pearl snare (the specific model has not been independently verified), delivering the cutting attack needed to punch through Townsend's dense, layered guitar walls on records like Accelerated Evolution, Synchestra, and Transcendence.
+In September 2020, Ryan Van Poederooyen listed his live rig for Riff Relevant as a Sonor SQ2 kit: two 22x18 bass drums, toms in 8x8, 10x8, 12x8, 14x14 and 16x16, and two 14x6 snares, an SQ2 Maple and a Sonor Artist Bronze. He called the Artist Bronze the most important piece of the setup, and said he uses the same gear in the studio as on stage.
 
-Sabian's HHX and AAX lines shape the kit's cymbal voice: 14" HHX Evolution Hi-Hats for tight, articulate timekeeping through Townsend's odd-meter passages; 18" and 20" HHX Evolution Crashes for dynamic accents; a 21" HHX Raw Bell Dry Ride for dry, controlled ride work; and a 19" AAXtreme China for aggressive punctuation on the heavier sections. A Pearl Demon Drive double pedal supplies the thunderous double bass that anchors Townsend's crushing riffs, while a Pearl D-3000 throne provides the stability needed across marathon live sets. Vic Firth American Classic 5B sticks and Evans heads round out a versatile rig capable of moving between ambient restraint and full metal power within a single song.
+The cymbals are Sabian: 14" HHX Evolution hats, 18" and 20" HHX Xplosion crashes, 18" HHX Xtreme and O-Zone crashes, a 21" HH Custom Power Bell Ride, a 21" AA Holy China and a 19" Paragon Chinese, with HHX Evolution splashes and HH Radia cup chimes. He plays Trick Pro 1-V Bigfoot pedals and Regal Tip 2BX sticks, with Evans ST Dry, EMAD2 and G2 Clear heads. Sonor 600 Series stands and boom arms sit on a customized Pearl DR-503C rack. The interview does not date his move to Sonor, and nothing here documents his rig after 2020.
 
 ## Biography
 
-Ryan Van Poederooyen is a Canadian drummer best known for his longtime collaboration with Devin Townsend in the Devin Townsend Band and Devin Townsend Project. A Montreal native, Van Poederooyen's powerful yet dynamic drumming style has been central to Townsend's music since the early 2000s. His ability to navigate Townsend's complex, genre-defying compositions—from ambient passages to crushing metal sections—showcases his versatility. Key albums include "Accelerated Evolution," "Synchestra," "Addicted," "Deconstruction," and "Transcendence." Van Poederooyen combines heavy metal power with prog-rock finesse, featuring creative tom patterns, tasteful cymbal work, and thunderous double bass. He has also worked as a session drummer and drum teacher in the Montreal area.
+Ryan Van Poederooyen is a Canadian drummer best known for his longtime collaboration with Devin Townsend in the Devin Townsend Band and Devin Townsend Project. Based in Vancouver, British Columbia, Van Poederooyen's powerful yet dynamic drumming style has been central to Townsend's music since the early 2000s. His ability to navigate Townsend's complex, genre-defying compositions—from ambient passages to crushing metal sections—showcases his versatility. Key albums include "Accelerated Evolution," "Synchestra," "Addicted," "Deconstruction," and "Transcendence." Van Poederooyen combines heavy metal power with prog-rock finesse, featuring creative tom patterns, tasteful cymbal work, and thunderous double bass. He has also worked as a session drummer and drum teacher in Vancouver.
 
 Ryan Van Poederooyen is a Canadian drummer who was the primary drummer for Devin Townsend and his various projects from 2002 to 2018, when Townsend recruited him on the recommendation of longtime collaborator Gene Hoglan. His 16-year collaboration with Townsend made him one of the most consistent drummer-artist partnerships in progressive metal history.
 
@@ -91,19 +91,20 @@ Ryan Van Poederooyen's drumming style is characterized by power, precision, and 
 
 ## Gear
 
-- **Drums:** Pearl Reference Series
-- **Snare:** Pearl (specific model not independently verified)
-- **Cymbals:** Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China)
-- **Hardware:** Pearl Demon Drive Double Pedal, Pearl D-3000 Throne
-- **Sticks:** Vic Firth American Classic 5B
-- **Heads:** Evans
+- **Drums:** Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit
+- **Snare:** Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6
+- **Cymbals:** Sabian HHX, HH & AA (14" HHX Evolution Hats, 18" & 20" HHX Xplosion Crashes, 18" HHX Xtreme Crash, 18" HHX O-Zone Crash, 21" HH Custom Power Bell Ride, 21" AA Holy China, 19" Paragon Chinese)
+- **Hardware:** Trick Pro 1-V Bigfoot pedals, Sonor 600 Series stands, customized Pearl DR-503C rack
+- **Sticks:** Regal Tip Imonolith/RVP 2BX
+- **Heads:** Evans (ST Dry snare, EMAD2 bass drums, G2 Clear toms)
 
 ## Endorsements
 
-- [Pearl Drums](https://pearldrum.com)
+- [Sonor Drums](https://www.sonor.com)
 - [Sabian Cymbals](https://www.sabian.com)
-- [Vic Firth Sticks](https://vicfirth.zildjian.com)
+- [Regal Tip Drumsticks](https://regaltip.com)
 - [Evans Drumheads](https://www.daddario.com/evans)
+- [Trick Drums](https://trickdrums.com)
 
 ## Notable Performances
 
@@ -234,4 +235,4 @@ Dated brand-endorsement timeline: [Ryan Van Poederooyen's endorsement history](h
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

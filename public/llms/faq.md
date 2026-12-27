@@ -123,7 +123,7 @@ Martin Lopez plays Noble & Cooley Walnut. The Soen / ex-Opeth drummer rounds out
 Travis Orbin plays SJC Custom Drums. The Darkest Hour / ex-Periphery drummer rounds out the kit with a SJC Custom 14x6.5" Maple snare and Zildjian K Custom Series (14" K Custom Dark Hi-Hats, 18" & 19" K Custom Dark Crashes, 21" K Custom Ride, 18" K Custom China) cymbals. [see /llms/drummers/travis-orbin.md]
 
 ### What drums does Ryan Van Poederooyen use?
-Ryan Van Poederooyen plays Pearl Reference Series. The Devin Townsend Project drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian HHX & AAX Series (14" HHX Evolution Hi-Hats, 18" & 20" HHX Evolution Crashes, 21" HHX Raw Bell Dry Ride, 19" AAXtreme China) cymbals. [see /llms/drummers/ryan-van-poederooyen.md]
+Ryan Van Poederooyen plays Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit. The Devin Townsend Project drummer rounds out the kit with a Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6 snare and Sabian HHX, HH & AA (14" HHX Evolution Hats, 18" & 20" HHX Xplosion Crashes, 18" HHX Xtreme Crash, 18" HHX O-Zone Crash, 21" HH Custom Power Bell Ride, 21" AA Holy China, 19" Paragon Chinese) cymbals. [see /llms/drummers/ryan-van-poederooyen.md]
 
 ### What drums does Nicko McBrain use?
 Nicko McBrain plays British Drum Co. Icarus (2023 tour). The Iron Maiden drummer rounds out the kit with a British Drum Co. Talisman snare and Paiste Signature, RUDE and 602 with 22″ Powerslave ride cymbals. [see /llms/drummers/nicko-mcbrain.md]

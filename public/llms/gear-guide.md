@@ -1,5 +1,5 @@
 # MetalForge — Metal Drum Gear Guide
-> Last Updated: 2026-12-21 · Source: https://metalforge.io
+> Last Updated: 2026-12-27 · Source: https://metalforge.io
 
 A brand-by-brand guide to the drums, cymbals, pedals, and sticks used by the world's legendary metal drummers. Each brand lists the roster drummers who play it; follow the brand link for the full breakdown.
 
@@ -15,7 +15,7 @@ Used by 19 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Dave 
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)
 
-Used by 19 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Richard Christy](/llms/drummers/richard-christy.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jimmy DeGrasso](/llms/drummers/jimmy-degrasso.md), [John Longstreth](/llms/drummers/john-longstreth.md), [Waltteri Väyrynen](/llms/drummers/waltteri-vayrynen.md).
+Used by 18 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Richard Christy](/llms/drummers/richard-christy.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jimmy DeGrasso](/llms/drummers/jimmy-degrasso.md), [John Longstreth](/llms/drummers/john-longstreth.md), [Waltteri Väyrynen](/llms/drummers/waltteri-vayrynen.md).
 
 ### DW
 Brand page: [/brands/dw](https://metalforge.io/brands/dw)
@@ -30,7 +30,7 @@ Used by 3 roster drummers: [Art Cruz](/llms/drummers/art-cruz.md), [Bill Ward](/
 ### Sonor
 Brand page: [/brands/sonor](https://metalforge.io/brands/sonor)
 
-Used by 7 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Nick Barker](/llms/drummers/nick-barker.md).
+Used by 8 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Nick Barker](/llms/drummers/nick-barker.md).
 
 ### Mapex
 Brand page: [/brands/mapex](https://metalforge.io/brands/mapex)
@@ -88,7 +88,7 @@ Used by 6 roster drummers: [Hellhammer](/llms/drummers/hellhammer.md), [Alex Ben
 ### Trick
 Brand page: [/brands/trick](https://metalforge.io/brands/trick)
 
-Used by 2 roster drummers: [Chris Adler](/llms/drummers/chris-adler.md), [Art Cruz](/llms/drummers/art-cruz.md).
+Used by 3 roster drummers: [Chris Adler](/llms/drummers/chris-adler.md), [Art Cruz](/llms/drummers/art-cruz.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md).
 
 ### Gibraltar
 Brand page: [/brands/gibraltar](https://metalforge.io/brands/gibraltar)
@@ -102,7 +102,7 @@ Stick brands favored for the durability and rebound metal demands.
 ### Vic Firth
 Brand page: [/brands/vic-firth](https://metalforge.io/brands/vic-firth)
 
-Used by 32 roster drummers: [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Vinnie Paul](/llms/drummers/vinnie-paul.md), [Charlie Benante](/llms/drummers/charlie-benante.md), [Danny Carey](/llms/drummers/danny-carey.md), [Inferno](/llms/drummers/inferno.md), [Hellhammer](/llms/drummers/hellhammer.md), [Art Cruz](/llms/drummers/art-cruz.md), [Navene Koperweis](/llms/drummers/navene-koperweis.md), [Alex Bent](/llms/drummers/alex-bent.md), [Shannon Larkin](/llms/drummers/shannon-larkin.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Chris Turner](/llms/drummers/chris-turner.md), [Matt Greiner](/llms/drummers/matt-greiner.md), [Blake Richardson](/llms/drummers/blake-richardson.md), [Ben Koller](/llms/drummers/ben-koller.md), [Flo Mounier](/llms/drummers/flo-mounier.md), [Martin Lopez](/llms/drummers/martin-lopez.md), [Travis Orbin](/llms/drummers/travis-orbin.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Nicko McBrain](/llms/drummers/nicko-mcbrain.md), [Scott Travis](/llms/drummers/scott-travis.md), [Frost](/llms/drummers/frost.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Richard Christy](/llms/drummers/richard-christy.md), [Paul Mazurkiewicz](/llms/drummers/paul-mazurkiewicz.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Hannes Grossmann](/llms/drummers/hannes-grossmann.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Adrian Erlandsson](/llms/drummers/adrian-erlandsson.md).
+Used by 31 roster drummers: [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Vinnie Paul](/llms/drummers/vinnie-paul.md), [Charlie Benante](/llms/drummers/charlie-benante.md), [Danny Carey](/llms/drummers/danny-carey.md), [Inferno](/llms/drummers/inferno.md), [Hellhammer](/llms/drummers/hellhammer.md), [Art Cruz](/llms/drummers/art-cruz.md), [Navene Koperweis](/llms/drummers/navene-koperweis.md), [Alex Bent](/llms/drummers/alex-bent.md), [Shannon Larkin](/llms/drummers/shannon-larkin.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Igor Cavalera](/llms/drummers/igor-cavalera.md), [Chris Turner](/llms/drummers/chris-turner.md), [Matt Greiner](/llms/drummers/matt-greiner.md), [Blake Richardson](/llms/drummers/blake-richardson.md), [Ben Koller](/llms/drummers/ben-koller.md), [Flo Mounier](/llms/drummers/flo-mounier.md), [Martin Lopez](/llms/drummers/martin-lopez.md), [Travis Orbin](/llms/drummers/travis-orbin.md), [Nicko McBrain](/llms/drummers/nicko-mcbrain.md), [Scott Travis](/llms/drummers/scott-travis.md), [Frost](/llms/drummers/frost.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md), [Richard Christy](/llms/drummers/richard-christy.md), [Paul Mazurkiewicz](/llms/drummers/paul-mazurkiewicz.md), [Matt Garstka](/llms/drummers/matt-garstka.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Hannes Grossmann](/llms/drummers/hannes-grossmann.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Adrian Erlandsson](/llms/drummers/adrian-erlandsson.md).
 
 ### Vater
 Brand page: [/brands/vater](https://metalforge.io/brands/vater)
@@ -136,12 +136,12 @@ Used by 18 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Dave 
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)
 
-Used by 15 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Richard Christy](/llms/drummers/richard-christy.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jimmy DeGrasso](/llms/drummers/jimmy-degrasso.md).
+Used by 14 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Richard Christy](/llms/drummers/richard-christy.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Nick Menza](/llms/drummers/nick-menza.md), [Jimmy DeGrasso](/llms/drummers/jimmy-degrasso.md).
 
 ### Sonor
 Brand page: [/brands/sonor](https://metalforge.io/brands/sonor)
 
-Used by 6 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md).
+Used by 7 roster drummers: [Tomas Haake](/llms/drummers/tomas-haake.md), [Danny Carey](/llms/drummers/danny-carey.md), [Hellhammer](/llms/drummers/hellhammer.md), [Morgan Ågren](/llms/drummers/morgan-agren.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Mikkey Dee](/llms/drummers/mikkey-dee.md), [Gavin Harrison](/llms/drummers/gavin-harrison.md).
 
 ### Ludwig
 Brand page: [/brands/ludwig](https://metalforge.io/brands/ludwig)
@@ -439,10 +439,11 @@ Official brand endorsement deals documented for roster drummers.
 - DW Hardware: https://www.dwdrums.com
 
 ### Ryan Van Poederooyen
-- Pearl Drums: https://pearldrum.com
+- Sonor Drums: https://www.sonor.com
 - Sabian Cymbals: https://www.sabian.com
-- Vic Firth Sticks: https://vicfirth.zildjian.com
+- Regal Tip Drumsticks: https://regaltip.com
 - Evans Drumheads: https://www.daddario.com/evans
+- Trick Drums: https://trickdrums.com
 
 ### Nicko McBrain
 - British Drum Co.: https://www.britishdrumco.com/artists/nicko-mcbrain

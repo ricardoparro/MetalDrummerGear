@@ -100,9 +100,9 @@ Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drum
 
 **Band:** Megadeth
 **Highlight:** From Soilwork's melodic death metal to Megadeth's thrash throne
-**Why ranked here:** Dirk Verbeuren spent the first half of the decade anchoring Soilwork's melodic death metal on "The Living Infinite" (2013) before joining Big Four thrash legends Megadeth in 2016, a genre-spanning transition capped by the technically demanding "Dystopia" (2016) that closed out his decade.
+**Why ranked here:** Dirk Verbeuren spent the first half of the decade anchoring Soilwork's melodic death metal on "The Living Infinite" (2013) before joining Big Four thrash legends Megadeth in 2016.
 
-Dirk Verbeuren (Megadeth) earns rank #9 for: from soilwork's melodic death metal to megadeth's thrash throne. Dirk Verbeuren spent the first half of the decade anchoring Soilwork's melodic death metal on "The Living Infinite" (2013) before joining Big Four thrash legends Megadeth in 2016, a genre-spanning transition capped by the technically demanding "Dystopia" (2016) that closed out his decade..
+Dirk Verbeuren (Megadeth) earns rank #9 for: from soilwork's melodic death metal to megadeth's thrash throne. Dirk Verbeuren spent the first half of the decade anchoring Soilwork's melodic death metal on "The Living Infinite" (2013) before joining Big Four thrash legends Megadeth in 2016..
 
 Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drummer/dirk-verbeuren)
 

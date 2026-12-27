@@ -26,7 +26,7 @@ Gene Hoglan (Dark Angel/Death/Testament) vs Eloy Casagrande (Slipknot/Sepultura)
 
 ## Playing Style
 
-Gene Hoglan earned "The Atomic Clock" nickname playing on some of extreme metal's most important records — Dark Angel's *Darkness Descends*, Death's *Individual Thought Patterns*, and Testament's *Practice What You Preach*. His style fuses metronomic precision with devastating power, setting technical benchmarks that still stand 40 years later. Eloy Casagrande emerged through Sepultura's modern era before joining Slipknot in 2024, bringing razor-sharp groove, thunderous double bass, and a thrash-meets-modern-metal authority that positions him as the most high-profile young thrash drummer of his generation.
+Gene Hoglan earned "The Atomic Clock" nickname playing on some of extreme metal's most important records — Dark Angel's *Darkness Descends*, Death's *Individual Thought Patterns*, and Testament's *Demonic*. His style fuses metronomic precision with devastating power, setting technical benchmarks that still stand 40 years later. Eloy Casagrande emerged through Sepultura's modern era before joining Slipknot in 2024, bringing razor-sharp groove, thunderous double bass, and a thrash-meets-modern-metal authority that positions him as the most high-profile young thrash drummer of his generation.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: Eloy Casagrande joined Slipknot in 2024 after departing Sepultura. His combin
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

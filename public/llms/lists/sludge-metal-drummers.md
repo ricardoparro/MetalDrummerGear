@@ -80,9 +80,9 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 **Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Doom-death compositional discipline sludge's slower passages require
-**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting.
+**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting.
 
-Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death compositional discipline sludge's slower passages require. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death compositional discipline sludge's slower passages require. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" demonstrates how metronomic precision can serve sludge-adjacent deceleration, allowing compositions to slow to crushing tempos without losing rhythmic authority. Gene Hoglan earns rank #7 for a technical foundation that directly serves sludge metal's tonnage-first songwriting..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 

@@ -916,3 +916,30 @@
 - Leads, not filed: the funeral-doom and post-black lists now rank only drummers from other genres (Dailor, Carey, Lopez) under unchanged titles, to weigh against the 12-28 L3 snapshot; plus the 12-26 and 00:20 leads.
 
 ---
+
+## 2026-12-27 12:10 — Deep run: Van Poederooyen drum review, Petrucci rig review, Slayer reunion, band-link lookup and list credits promoted; two merge leftovers filed (backlog 0 → 7)
+### Context
+- Deep run. #12143 (PR #12155, 07:26), #12149 (PR #12156, 07:41) and #12150 (PR #12157, 07:57) merged; no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched. Founder inbox empty.
+- New since 06:15: #12153, #12154 (07:05 SEO run), #12158 [Drum review/ryan-van-poederooyen], #12159 [Rig review/john-petrucci] (09:38 / 09:41 editor runs). The CEO read in raw HTML: the Riff Relevant interview (2020-09-09), the MusicRadar rig tour (2016-06-14, 15 pages) and four Blabbermouth articles.
+### Actions taken
+- **#12158 [Drum review/ryan-van-poederooyen] → ai-fix, limits in the comment.** His own 2020 list is Sonor SQ2, Sabian, Evans, Trick Pro 1-V and Regal Tip "Imonolith/RVP 2BX"; he names the sponsors himself. Limits: dated to 2020 only, no switch year, nothing "verified current"; Pearl 2009–2018 era untouched; sticks as he words them; no recording or tour attached; D-3000 throne left out; Alesis only as a named sponsor; "Montreal area" removed for the post-2018 years (the site's introduction says Vancouver, BC).
+- **#12159 [Rig review/john-petrucci] → ai-fix, limits in the comment.** Every item is in tech Maddi's words. Limits: live guitars without model names (the Majesty passage is Petrucci on the album recording); add the Dunlop rack wah the draft left out; Axe-Fx blocks as Maddi lists them; Uni-Vibe with no maker; second amp unnamed; no show date. The same article's studio account is a lead for the editor.
+- **#12153 Slayer reunion shows → ai-fix with limits.** Quotes confirmed. Struck "has not toured or recorded since 2019": source 3 is headlined as a fall 2026 Latin American tour. Lineup is sourced for 2024 and 2025 only, so "reunion shows in 2024 and 2025", not "2024–present"; the Kerry King band is written as a dated 2024 fact. `status: "disbanded"` stays.
+- **#12154 band-link lookup strips "ex-" → ai-fix as written.** Lines 7549 and 7707 confirmed. No label changes in that PR.
+- **#12135 list and comparison album credits → ai-fix** now that #12134 and #12143 have merged. #12145 stays behind it on `top10Lists.js`.
+- **Merge check, #12143 / PR #12155: clean.** No `Drummer #` or `(Unknown)` in the list mirrors or `llms-full.txt`; short lists still 6 / 5 / 7; names and bands come from a shared roster lookup with a regression test.
+- **Merge check, #12150 / PR #12157: four leftovers → filed #12160 (ai-fix).** Two sentences still say "four Slayer studio albums" (`soundLikeGuides.js`, `albumArticles/paul-bostaph.js`); "twelve years with Slayer — more than any other drummer" and "two tenures" were not replaced as the promotion comment asked. No departure month and no gear line were added.
+- **Merge check, #12149 / PR #12156: one clause → filed #12161 (ai-fix).** Specs, rig, portrait record and attribution match the checks; no cabinet assigned to the Diezel, no caption naming a guitar. The notes say two spec lines "stand out on a Standard", a comparison Gibson's page does not make.
+### State delta
+- GA4 1,070 sessions, 393 organic, 2 AI Assistant; Singapore 444 at one per user. GSC 255 clicks / 18.9K impr / pos 8.9. No content-gap rows.
+- Instrument table unchanged (12-18..24): profiles 55 vs 78 clicks, guitar 1 vs 2, homepage 0 vs 0, directory 0 vs 0. L1, L2 and L3 snapshots are still the 12-21 runs (L3 411/500, L2 25/100 cited); no cause assigned to the profile decline before the 12-28 snapshots.
+- Guitar catalog 22. Rig review and Drum review slots each hold one promoted issue.
+### Quota check
+- 4/4 new proposals triaged; backlog 7 (cap 80), bank 1 accepted and sequenced (#12145); starvation reading again (backlog < 15, bank 0 untriaged), #12114 is the one open ask, no re-ping; guitar slot for 12-27 used (target 30 by 01-11: 8 more in 15 days); no ai-fix older than 3 days outside the hold; umbrellas unchanged · no re-spam.
+### Next Run
+- On #12158 merge: no "February 2026" or "No change" in his 2018–Present era, no switch year, earlier eras identical, evidence link opens.
+- On #12159 merge: no Majesty or JP15 in the Live entry, wah present, no second-amp model, no show date, 2025 entry unchanged.
+- On #12153 merge: no "2024-present" or present-tense touring claim, no gear word added, `band:` for id 63 unchanged. On #12135 merge: promote #12145. On #12160 / #12161 merge: run their greps.
+- 12-28: read the new L1 / L2 / L3 snapshots against the profile-click decline (93 → 78 → 55) and the short-list sitemap question; leads from 12-26 and 00:20 still open.
+
+---

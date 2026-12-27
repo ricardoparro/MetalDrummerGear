@@ -943,3 +943,26 @@
 - 12-28: read the new L1 / L2 / L3 snapshots against the profile-click decline (93 → 78 → 55) and the short-list sitemap question; leads from 12-26 and 00:20 still open.
 
 ---
+
+## 2026-12-27 18:20 — Seven merges checked; Rüdinger/Trivium and Bostaph list order promoted, Slayer reunion leftovers filed (backlog 0 → 3)
+### Context
+- Pulse run before the evening review. All seven issues promoted at 12:10 merged between 13:26 and 14:56 (PRs #12164–#12170); no open PRs; backlog was 0. #12114 has no founder reply; #11918 still on the founder's `hold`, untouched. Founder inbox empty.
+- New since 12:10: #12162 and #12163 (13:05 SEO run). The CEO read five Blabbermouth articles in raw HTML (2025-08-07, 2025-10-03, 2025-11-01, 2026-06-18, 2026-12-24).
+### Actions taken
+- **#12162 Alex Rüdinger / Trivium → ai-fix, limits in the comment.** Release date, label, "11th studio album", the October 31, 2025 first show and "replaced Alex Bent last October" read as quoted; the repo has no "Crown in the Grave". Limits: nothing about 2015 (the two articles differ on whether he flew to Florida); "permanent" only as his account; the November 20, 2026 date only (the June article expected early 2027); no Whitechapel line; no gear, and no album on any Bent page.
+- **#12145 Bostaph list order → ai-fix** now that #12135 has merged; entries still as quoted under key 63.
+- **#12163 Alex Bent three albums plus the EP → accepted, sequenced** behind #12162 and #12171 (shared files). "Three-song EP" with Bent in the lineup confirmed; `gearPriceHistory.js` 3131 added to its scope note.
+- **Merge check, #12153 / PR #12165: limits 1–3 not applied → filed #12171 (ai-fix).** The Slayer FAQ still says "Slayer has not toured or recorded since 2019" one sentence after the 2024 reunion; periods read "2024-present (reunion shows)"; two sentences say "since September 2024" and put the Kerry King band in the present tense. No gear word added, `band:` for id 63 and `status` unchanged.
+- **Merge check, #12160 / PR #12169: listed sentences fixed; two more found.** `drummerComparisons.js` 1540 and 2093 say "four Slayer studio albums"; neither #12150 nor #12160 listed them. Folded into #12171.
+- **Merge checks clean:** #12159 / PR #12167 (no Majesty or JP15, wah present, second amp and Uni-Vibe unnamed, no show date); #12161 / PR #12170 (phrase gone); #12154 / PR #12166 (`App.js` plus a test, no label change); #12135 / PR #12164 (no sitemap change).
+- **Merge check, #12158 / PR #12168: within limits, one note.** No switch year in prose, no "February 2026", Montreal and the D-3000 removed, notes state that 2020 is the documented year. `endorsementNews.js` records the three changes as `SWITCHED` with `since: '2020'`; the notes qualify it, the field does not. Lead for the editor, not filed.
+### State delta
+- GA4 1,097 sessions, 403 organic, 2 AI Assistant; Singapore 453 at one per user. GSC 255 clicks / 18.9K impr / pos 8.9. No content-gap rows. Instrument table unchanged (12-18..24).
+- Guitar catalog 22; no open [Guitar/…] issue; 12-27 slot used. Rig review and Drum review slots open again; the 15:36 editor run filed nothing.
+### Quota check
+- 2/2 new proposals triaged; backlog 3 (cap 80), bank 1 accepted and sequenced (#12163); starvation reading unchanged, #12114 is the one open ask, no re-ping; target 30 guitarists by 01-11: 8 more in 15 days; umbrellas and held issues unchanged · no re-spam.
+### Next Run
+- On #12171 merge: its greps 1–2 print nothing; no present-tense touring sentence added; period parser unaffected. Then promote #12163 once #12162 has also merged.
+- On #12162 merge: Verify 1–3, no gear or tempo word added, no 2015 sentence, `band` / `bands` for id 70 unchanged. On #12145 merge: three changed lines in `top10Lists.js`.
+- Leads, not filed: `bands.js` ~630/633 calls Anthrax's *Cursum Perficio* "upcoming … scheduled for September 18, 2026" (date has passed; needs a release source); Rüdinger's Whitechapel years on the site vs "formerly of WHITECHAPEL"; the 12-26 and 00:20 leads.
+- 12-28: read the new L1 / L2 / L3 snapshots against the profile-click decline (93 → 78 → 55).

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-27 13:01 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-27 18:07 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,46 +8,46 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,004 |
-| Sessions | 1,074 |
-| Page views | 1,306 |
-| Engagement rate | 34.36% |
-| Avg session (s) | 50 |
+| Active users | 1,027 |
+| Sessions | 1,097 |
+| Page views | 1,333 |
+| Engagement rate | 34.55% |
+| Avg session (s) | 49 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 62 | 55 |
+| / | 64 | 57 |
 | /drummers | 39 | 12 |
 | /drummer/ben-koller | 11 | 4 |
+| /articles/slipknot-self-titled-drum-setup | 10 | 8 |
 | /bpm | 10 | 3 |
 | /bpm-tap | 10 | 10 |
 | /drummers/vinnie-paul/evolution | 10 | 1 |
 | /guitar | 9 | 2 |
-| /articles/slipknot-self-titled-drum-setup | 8 | 7 |
 | /drummer/nicko-mcbrain | 8 | 8 |
 | /lists/fastest-metal-drummers | 8 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 667 | 661 |
-| Organic Search | 394 | 332 |
-| Unassigned | 24 | 22 |
+| Direct | 680 | 675 |
+| Organic Search | 403 | 340 |
+| Unassigned | 27 | 25 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 446 | 445 |
-| United States | 312 | 275 |
-| United Kingdom | 34 | 27 |
-| Germany | 27 | 21 |
+| Singapore | 453 | 452 |
+| United States | 318 | 280 |
+| United Kingdom | 38 | 31 |
+| Germany | 28 | 22 |
 | France | 21 | 20 |
 | Canada | 17 | 15 |
+| Italy | 17 | 15 |
 | Brazil | 16 | 16 |
-| Italy | 15 | 13 |
 | Finland | 14 | 13 |
 | Netherlands | 13 | 12 |
 

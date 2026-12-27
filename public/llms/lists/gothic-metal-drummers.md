@@ -1,6 +1,6 @@
 # Top 10 Gothic Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/gothic-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/gothic-metal-drummers)
 
 ---
 
@@ -58,31 +58,31 @@ Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/
 
 ### 5. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Control Denied's dark progressive death metal atmosphere
 **Why ranked here:** Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing
 
-Richard Christy (Death / Iced Earth) earns rank #5 for: control denied's dark progressive death metal atmosphere. Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #5 for: control denied's dark progressive death metal atmosphere. Richard Christy's work on Control Denied's "The Fragile Art of Existence" showcased dark, technically ambitious progressive death metal songwriting that leans into atmosphere and dynamic contrast much like gothic metal's theatrical wing.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 6. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Dream Theater's cinematic progressive storytelling
 **Why ranked here:** Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year reputation for theatrical live performances and complex, narrative-driven compositions — the same cinematic, dynamically dramatic songwriting instinct gothic metal's dark theatricality shares
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #6 for: dream theater's cinematic progressive storytelling. Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year reputation for theatrical live performances and complex, narrative-driven compositions — the same cinematic, dynamically dramatic songwriting instinct gothic metal's dark theatricality shares.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #6 for: dream theater's cinematic progressive storytelling. Mike Portnoy co-founded Dream Theater in 1985 and built a 25-year reputation for theatrical live performances and complex, narrative-driven compositions — the same cinematic, dynamically dramatic songwriting instinct gothic metal's dark theatricality shares.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 7. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Dream Theater's theatrical precision, 2010-2023
 **Why ranked here:** Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same cinematic scale and precision that makes the band's catalog a close analogue to gothic metal's theatrical drumming instincts
 
-Mike Mangini (Dream Theater) earns rank #7 for: dream theater's theatrical precision, 2010-2023. Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same cinematic scale and precision that makes the band's catalog a close analogue to gothic metal's theatrical drumming instincts.
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #7 for: dream theater's theatrical precision, 2010-2023. Mike Mangini drove Dream Theater's technically ambitious, dynamically dramatic progressive metal from 2010 to 2023, sustaining the same cinematic scale and precision that makes the band's catalog a close analogue to gothic metal's theatrical drumming instincts.
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 9. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Dethklok's cinematic dark theatricality
 **Why ranked here:** Gene Hoglan's "Atomic Clock" precision across Death, Testament, and the theatrically staged animated band Dethklok demonstrates dark technical death metal drumming delivered with genuinely cinematic, larger-than-life production scale
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #9 for: dethklok's cinematic dark theatricality. Gene Hoglan's "Atomic Clock" precision across Death, Testament, and the theatrically staged animated band Dethklok demonstrates dark technical death metal drumming delivered with genuinely cinematic, larger-than-life production scale.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #9 for: dethklok's cinematic dark theatricality. Gene Hoglan's "Atomic Clock" precision across Death, Testament, and the theatrically staged animated band Dethklok demonstrates dark technical death metal drumming delivered with genuinely cinematic, larger-than-life production scale.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -150,4 +150,4 @@ A: Daray's Tama Starclassic Performer B/B kit with dark, theatrical Paiste RUDE 
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

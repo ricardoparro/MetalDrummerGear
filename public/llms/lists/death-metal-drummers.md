@@ -1,6 +1,6 @@
 # Top 10 Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-metal-drummers)
 
 ---
 
@@ -28,21 +28,21 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 2. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock
 **Why ranked here:** Death and Dark Angel legend with surgical precision
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #2 for: the atomic clock. Death and Dark Angel legend with surgical precision.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #2 for: the atomic clock. Death and Dark Angel legend with surgical precision.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 3. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Morbid Angel pioneer
 **Why ranked here:** Defined the death metal drum sound in the late 80s
 
-Pete Sandoval (Morbid Angel) earns rank #3 for: morbid angel pioneer. Defined the death metal drum sound in the late 80s.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #3 for: morbid angel pioneer. Defined the death metal drum sound in the late 80s.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -88,31 +88,31 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 8. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Groove-death hybrid master
 **Why ranked here:** Lamb of God's signature sound architect
 
-Chris Adler (Lamb of God) earns rank #8 for: groove-death hybrid master. Lamb of God's signature sound architect.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #8 for: groove-death hybrid master. Lamb of God's signature sound architect.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
 ### 9. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Brazilian death/thrash fusion
 **Why ranked here:** Sepultura's intense and technical approach
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #9 for: brazilian death/thrash fusion. Sepultura's intense and technical approach.
+Eloy Casagrande (Slipknot) earns rank #9 for: brazilian death/thrash fusion. Sepultura's intense and technical approach.
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
 ### 10. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Modern technical death
 **Why ranked here:** Trivium's death metal influences shine through
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #10 for: modern technical death. Trivium's death metal influences shine through.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #10 for: modern technical death. Trivium's death metal influences shine through.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -143,4 +143,4 @@ A: Begin by building solid double-bass endurance at moderate tempos (120–160 B
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

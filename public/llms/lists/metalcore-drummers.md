@@ -1,6 +1,6 @@
 # Top 10 Metalcore Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metalcore-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metalcore-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The greatest metalcore drummers of all time. Matt Greiner, Ben Koller, Blake Ric
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Matt Greiner, Ben Koller, Nick Augusto, Drummer #61, Blake Richardson, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Matt Greiner, Ben Koller, Nick Augusto, Isaac Lamb, Blake Richardson, and more.
 
 ### 1. Matt Greiner
 
@@ -46,13 +46,15 @@ Nick Augusto (ex-Trivium) earns rank #3 for: metalcore precision and thrash powe
 
 Full drummer profile: [Nick Augusto on MetalForge](https://metalforge.io/drummer/nick-augusto)
 
-### 4. Drummer #61
+### 4. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Beatdown metalcore powerhouse
 **Why ranked here:** Kublai Khan TX's Isaac Lamb represents modern metalcore's heaviest direction — crushing breakdowns and pit-ready groove make him the genre's most physically imposing drummer
 
-Drummer #61 (Unknown) earns rank #4 for: beatdown metalcore powerhouse. Kublai Khan TX's Isaac Lamb represents modern metalcore's heaviest direction — crushing breakdowns and pit-ready groove make him the genre's most physically imposing drummer.
+Isaac Lamb (Kublai Khan TX) earns rank #4 for: beatdown metalcore powerhouse. Kublai Khan TX's Isaac Lamb represents modern metalcore's heaviest direction — crushing breakdowns and pit-ready groove make him the genre's most physically imposing drummer.
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 5. Blake Richardson
 
@@ -66,11 +68,11 @@ Full drummer profile: [Blake Richardson on MetalForge](https://metalforge.io/dru
 
 ### 6. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Hardcore crossover ferocity
 **Why ranked here:** Jay Weinberg's background in hardcore and thrash gave Slipknot's metalcore-adjacent intensity a new dimension, proving metalcore drumming's crossover power
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #6 for: hardcore crossover ferocity. Jay Weinberg's background in hardcore and thrash gave Slipknot's metalcore-adjacent intensity a new dimension, proving metalcore drumming's crossover power.
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #6 for: hardcore crossover ferocity. Jay Weinberg's background in hardcore and thrash gave Slipknot's metalcore-adjacent intensity a new dimension, proving metalcore drumming's crossover power.
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -86,11 +88,11 @@ Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art
 
 ### 8. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** New Wave metalcore pioneer
 **Why ranked here:** Shadows Fall's Jason Bittner was instrumental in the New Wave of American Heavy Metal explosion — his explosive energy bridged thrash and metalcore for an entire generation
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #8 for: new wave metalcore pioneer. Shadows Fall's Jason Bittner was instrumental in the New Wave of American Heavy Metal explosion — his explosive energy bridged thrash and metalcore for an entire generation.
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #8 for: new wave metalcore pioneer. Shadows Fall's Jason Bittner was instrumental in the New Wave of American Heavy Metal explosion — his explosive energy bridged thrash and metalcore for an entire generation.
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
@@ -106,11 +108,11 @@ Full drummer profile: [Travis Orbin on MetalForge](https://metalforge.io/drummer
 
 ### 10. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Technical metalcore all-rounder
 **Why ranked here:** Alex Bent's work with Trivium showcases metalcore's technical ceiling — death metal chops, thrash speed, and metalcore groove in one complete package
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #10 for: technical metalcore all-rounder. Alex Bent's work with Trivium showcases metalcore's technical ceiling — death metal chops, thrash speed, and metalcore groove in one complete package.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #10 for: technical metalcore all-rounder. Alex Bent's work with Trivium showcases metalcore's technical ceiling — death metal chops, thrash speed, and metalcore groove in one complete package.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -142,4 +144,4 @@ A: Metalcore remains one of heavy music's most commercially successful genres. A
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Who Use Electronic Triggers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-who-use-electronic-triggers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-who-use-electronic-triggers)
 
 ---
 
@@ -18,21 +18,21 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Pioneered the trigger rack — a full Roland/ddrum rig on "Demanufacture" (1995)
 **Why ranked here:** Raymond Herrera pioneered a hybrid acoustic/electronic setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His heavily triggered kick drum precision became industrial metal's template, influencing countless groove and industrial metal drummers who followed.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #1 for: pioneered the trigger rack — a full roland/ddrum rig on "demanufacture" (1995). Raymond Herrera pioneered a hybrid acoustic/electronic setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His heavily triggered kick drum precision became industrial metal's template, influencing countless groove and industrial metal drummers who followed..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #1 for: pioneered the trigger rack — a full roland/ddrum rig on "demanufacture" (1995). Raymond Herrera pioneered a hybrid acoustic/electronic setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His heavily triggered kick drum precision became industrial metal's template, influencing countless groove and industrial metal drummers who followed..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 2. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** Roland TD-50 triggers plus SPD-SX — Dream Theater's 2010-2016 hybrid virtuoso
 **Why ranked here:** Mike Mangini integrated Roland TD-50 triggers directly into his acoustic Pearl Masterworks Maple kit from 2010 to 2016, using the combination to trigger samples and reinforce the polyrhythmic complexity of Dream Theater's A Dramatic Turn of Events, Dream Theater, and The Astonishing. After switching shells to Pearl Reference Pure/Series in 2019, Mangini carried a Roland SPD-SX Sampling Pad through the remainder of his tenure as the band's drummer, which ran 2010 to 2023. MetalForge's own drum-module guide ranks the SPD-SX its #2 pick specifically because of Mangini's proven live use of it alongside a fully acoustic kit.
 
-Mike Mangini (Dream Theater) earns rank #2 for: roland td-50 triggers plus spd-sx — dream theater's 2010-2016 hybrid virtuoso. Mike Mangini integrated Roland TD-50 triggers directly into his acoustic Pearl Masterworks Maple kit from 2010 to 2016, using the combination to trigger samples and reinforce the polyrhythmic complexity of Dream Theater's A Dramatic Turn of Events, Dream Theater, and The Astonishing. After switching shells to Pearl Reference Pure/Series in 2019, Mangini carried a Roland SPD-SX Sampling Pad through the remainder of his tenure as the band's drummer, which ran 2010 to 2023. MetalForge's own drum-module guide ranks the SPD-SX its #2 pick specifically because of Mangini's proven live use of it alongside a fully acoustic kit..
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #2 for: roland td-50 triggers plus spd-sx — dream theater's 2010-2016 hybrid virtuoso. Mike Mangini integrated Roland TD-50 triggers directly into his acoustic Pearl Masterworks Maple kit from 2010 to 2016, using the combination to trigger samples and reinforce the polyrhythmic complexity of Dream Theater's A Dramatic Turn of Events, Dream Theater, and The Astonishing. After switching shells to Pearl Reference Pure/Series in 2019, Mangini carried a Roland SPD-SX Sampling Pad through the remainder of his tenure as the band's drummer, which ran 2010 to 2023. MetalForge's own drum-module guide ranks the SPD-SX its #2 pick specifically because of Mangini's proven live use of it alongside a fully acoustic kit..
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
@@ -88,11 +88,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 8. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Triggers used to enhance, not replace, "The Atomic Clock"'s natural attack
 **Why ranked here:** Gene Hoglan's recording philosophy prefers acoustic drum tones enhanced, rather than replaced, by triggers and samples, using them selectively while his own technique produces the naturally even attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. MetalForge's triggered-drums technique guide lists Hoglan among the technique's masters for maintaining dynamic feel while still incorporating triggers into his live and studio setup.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #8 for: triggers used to enhance, not replace, "the atomic clock"'s natural attack. Gene Hoglan's recording philosophy prefers acoustic drum tones enhanced, rather than replaced, by triggers and samples, using them selectively while his own technique produces the naturally even attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. MetalForge's triggered-drums technique guide lists Hoglan among the technique's masters for maintaining dynamic feel while still incorporating triggers into his live and studio setup..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #8 for: triggers used to enhance, not replace, "the atomic clock"'s natural attack. Gene Hoglan's recording philosophy prefers acoustic drum tones enhanced, rather than replaced, by triggers and samples, using them selectively while his own technique produces the naturally even attack that earned him the nickname "The Atomic Clock" across Death, Testament, and Dark Angel. MetalForge's triggered-drums technique guide lists Hoglan among the technique's masters for maintaining dynamic feel while still incorporating triggers into his live and studio setup..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -141,4 +141,4 @@ A: A trigger is a clip-on sensor — typically a piezo pickup — mounted to an 
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

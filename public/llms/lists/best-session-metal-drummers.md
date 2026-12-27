@@ -1,6 +1,6 @@
 # Top 10 Best Session Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-session-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-session-metal-drummers)
 
 ---
 
@@ -18,21 +18,21 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Metal's ultimate hired gun, "The Atomic Clock"
 **Why ranked here:** Gene Hoglan has drummed across more than 20 bands over four decades — Dark Angel, Death, Testament, Dethklok, Strapping Young Lad, and Fear Factory among them — with a metronomic precision so reliable it earned him his nickname. Few drummers in any genre have been trusted by so many different bandleaders to walk in and deliver a studio-ready performance. Hoglan earns rank #1 for the widest, longest-running session and guest-drumming résumé in metal.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #1 for: metal's ultimate hired gun, "the atomic clock". Gene Hoglan has drummed across more than 20 bands over four decades — Dark Angel, Death, Testament, Dethklok, Strapping Young Lad, and Fear Factory among them — with a metronomic precision so reliable it earned him his nickname. Few drummers in any genre have been trusted by so many different bandleaders to walk in and deliver a studio-ready performance. Hoglan earns rank #1 for the widest, longest-running session and guest-drumming résumé in metal..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #1 for: metal's ultimate hired gun, "the atomic clock". Gene Hoglan has drummed across more than 20 bands over four decades — Dark Angel, Death, Testament, Dethklok, Strapping Young Lad, and Fear Factory among them — with a metronomic precision so reliable it earned him his nickname. Few drummers in any genre have been trusted by so many different bandleaders to walk in and deliver a studio-ready performance. Hoglan earns rank #1 for the widest, longest-running session and guest-drumming résumé in metal..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 2. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Death metal's most in-demand studio specialist
 **Why ranked here:** Tim Yeung has recorded and toured across Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile, building a reputation as one of extreme metal's most reliable session players for bands needing blast-beat speed and stamina on a deadline. His ability to slot into wildly different death metal projects without losing the technical ceiling each one demands makes him the genre's go-to call. Yeung earns rank #2 for session versatility across some of death metal's most demanding camps.
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #2 for: death metal's most in-demand studio specialist. Tim Yeung has recorded and toured across Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile, building a reputation as one of extreme metal's most reliable session players for bands needing blast-beat speed and stamina on a deadline. His ability to slot into wildly different death metal projects without losing the technical ceiling each one demands makes him the genre's go-to call. Yeung earns rank #2 for session versatility across some of death metal's most demanding camps..
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #2 for: death metal's most in-demand studio specialist. Tim Yeung has recorded and toured across Hate Eternal, Morbid Angel, Vital Remains, Divine Heresy, and Nile, building a reputation as one of extreme metal's most reliable session players for bands needing blast-beat speed and stamina on a deadline. His ability to slot into wildly different death metal projects without losing the technical ceiling each one demands makes him the genre's go-to call. Yeung earns rank #2 for session versatility across some of death metal's most demanding camps..
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Brutal death metal's touring and studio workhorse
 **Why ranked here:** Kevin Talley's résumé across Dying Fetus, Misery Index, and Six Feet Under reads like a session drummer's career map — each stint lasted a few years before he moved to the next band that needed his speed and precision. That pattern of short, high-output tenures across multiple brutal death metal camps is the clearest evidence of a player valued specifically for what he can deliver in a limited window, not just long-term band chemistry. Talley earns rank #4 for a session-style career built entirely within extreme metal's most demanding subgenre.
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #4 for: brutal death metal's touring and studio workhorse. Kevin Talley's résumé across Dying Fetus, Misery Index, and Six Feet Under reads like a session drummer's career map — each stint lasted a few years before he moved to the next band that needed his speed and precision. That pattern of short, high-output tenures across multiple brutal death metal camps is the clearest evidence of a player valued specifically for what he can deliver in a limited window, not just long-term band chemistry. Talley earns rank #4 for a session-style career built entirely within extreme metal's most demanding subgenre..
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #4 for: brutal death metal's touring and studio workhorse. Kevin Talley's résumé across Dying Fetus, Misery Index, and Six Feet Under reads like a session drummer's career map — each stint lasted a few years before he moved to the next band that needed his speed and precision. That pattern of short, high-output tenures across multiple brutal death metal camps is the clearest evidence of a player valued specifically for what he can deliver in a limited window, not just long-term band chemistry. Talley earns rank #4 for a session-style career built entirely within extreme metal's most demanding subgenre..
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Ryan Van Poederooyen on MetalForge](https://metalforge.io
 
 ### 10. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Filled in for Gene Hoglan himself on tour
 **Why ranked here:** Alex Bent filled in for Gene Hoglan — this list's #1 entry — on Testament tours before joining Trivium in 2017, a credit that puts him in the rare position of having covered metal's most prolific hired gun. His technical death metal background with Arkaik and Brain Drill made him a credible stand-in for one of the genre's most demanding drum chairs on short notice. Bent earns rank #10 for a fill-in credit that closes the loop with the session-drumming legend at the top of this list.
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #10 for: filled in for gene hoglan himself on tour. Alex Bent filled in for Gene Hoglan — this list's #1 entry — on Testament tours before joining Trivium in 2017, a credit that puts him in the rare position of having covered metal's most prolific hired gun. His technical death metal background with Arkaik and Brain Drill made him a credible stand-in for one of the genre's most demanding drum chairs on short notice. Bent earns rank #10 for a fill-in credit that closes the loop with the session-drumming legend at the top of this list..
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #10 for: filled in for gene hoglan himself on tour. Alex Bent filled in for Gene Hoglan — this list's #1 entry — on Testament tours before joining Trivium in 2017, a credit that puts him in the rare position of having covered metal's most prolific hired gun. His technical death metal background with Arkaik and Brain Drill made him a credible stand-in for one of the genre's most demanding drum chairs on short notice. Bent earns rank #10 for a fill-in credit that closes the loop with the session-drumming legend at the top of this list..
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -150,4 +150,4 @@ A: Yes — it happens regularly in metal. Ray Luzier's session work eventually l
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

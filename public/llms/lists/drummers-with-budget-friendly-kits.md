@@ -1,6 +1,6 @@
 # Top 10 Pro Drummers with Budget-Friendly Setups — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/drummers-with-budget-friendly-kits)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/drummers-with-budget-friendly-kits)
 
 ---
 
@@ -48,21 +48,21 @@ Full drummer profile: [Arin Ilejay on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Rock-solid basics
 **Why ranked here:** Godsmack's no-frills powerful approach
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: rock-solid basics. Godsmack's no-frills powerful approach.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #4 for: rock-solid basics. Godsmack's no-frills powerful approach.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 5. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Industrial efficiency
 **Why ranked here:** Fear Factory's precision on modest gear
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #5 for: industrial efficiency. Fear Factory's precision on modest gear.
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #5 for: industrial efficiency. Fear Factory's precision on modest gear.
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -98,21 +98,21 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** East Coast thrift
 **Why ranked here:** Anthrax power with sensible equipment
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #9 for: east coast thrift. Anthrax power with sensible equipment.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #9 for: east coast thrift. Anthrax power with sensible equipment.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 10. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Modern metal value
 **Why ranked here:** Slipknot impact with smart gear choices
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #10 for: modern metal value. Slipknot impact with smart gear choices.
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #10 for: modern metal value. Slipknot impact with smart gear choices.
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -143,4 +143,4 @@ A: The bass drum pedal is the single most impactful upgrade — a quality double
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Nu-Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/nu-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/nu-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 2. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Slipknot's relentless successor
 **Why ranked here:** Maintained and evolved Slipknot's crushing drum legacy through their heaviest modern era
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #2 for: slipknot's relentless successor. Maintained and evolved Slipknot's crushing drum legacy through their heaviest modern era.
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #2 for: slipknot's relentless successor. Maintained and evolved Slipknot's crushing drum legacy through their heaviest modern era.
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/r
 
 ### 6. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Hard rock-metal crossover power
 **Why ranked here:** Godsmack's arena-filling grooves bridged nu-metal and mainstream hard rock perfectly
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #6 for: hard rock-metal crossover power. Godsmack's arena-filling grooves bridged nu-metal and mainstream hard rock perfectly.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #6 for: hard rock-metal crossover power. Godsmack's arena-filling grooves bridged nu-metal and mainstream hard rock perfectly.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 7. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Roots era tribal groove pioneer
 **Why ranked here:** Sepultura's Roots album fused tribal rhythms with metal to create genre-defining nu-metal grooves
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #7 for: roots era tribal groove pioneer. Sepultura's Roots album fused tribal rhythms with metal to create genre-defining nu-metal grooves.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #7 for: roots era tribal groove pioneer. Sepultura's Roots album fused tribal rhythms with metal to create genre-defining nu-metal grooves.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 10. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** NWOAHM groove architect
 **Why ranked here:** Lamb of God's precision and power defined the nu-metal era's technical evolution and legacy
 
-Chris Adler (Lamb of God) earns rank #10 for: nwoahm groove architect. Lamb of God's precision and power defined the nu-metal era's technical evolution and legacy.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #10 for: nwoahm groove architect. Lamb of God's precision and power defined the nu-metal era's technical evolution and legacy.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -132,4 +132,4 @@ Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

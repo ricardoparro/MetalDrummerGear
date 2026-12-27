@@ -1,6 +1,6 @@
 # Top 7 Metal Drummers Playing Zildjian Cymbals — Complete Ranked Guide
 
-> **Last updated:** 2026-12-07 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-zildjian-cymbals)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-zildjian-cymbals)
 
 ---
 
@@ -48,21 +48,21 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 4. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Zildjian A Custom & K Custom — Slipknot's modern engine room
 **Why ranked here:** Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #4 for: zildjian a custom & k custom — slipknot's modern engine room. Jay Weinberg ran a dual-series Zildjian setup during his 2014-2023 run as Slipknot's drummer — 14" A New Beat hi-hats, 18" and 19" A Custom crashes, a 21" K Custom ride, and a 19" K China — mixing the brighter A Custom line for cutting crash articulation with the darker K Custom line for a ride that held up under Slipknot's nine-piece wall of sound. Weinberg earns rank #4 for maintaining Slipknot's Zildjian lineage across his tenure in the drum chair..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
 ### 5. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** From triggered Z Custom pioneer to a modern Z Custom rig
 **Why ranked here:** Raymond Herrera pioneered a hybrid acoustic/electronic Zildjian setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His current setup has consolidated onto Tama Starclassic shells with Zildjian Z Custom cymbals, dropping the dedicated trigger rack as modern triggering technology became more compact. Herrera earns rank #5 for a Zildjian relationship documented across three decades of gear evolution.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #5 for: from triggered z custom pioneer to a modern z custom rig. Raymond Herrera pioneered a hybrid acoustic/electronic Zildjian setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His current setup has consolidated onto Tama Starclassic shells with Zildjian Z Custom cymbals, dropping the dedicated trigger rack as modern triggering technology became more compact. Herrera earns rank #5 for a Zildjian relationship documented across three decades of gear evolution..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #5 for: from triggered z custom pioneer to a modern z custom rig. Raymond Herrera pioneered a hybrid acoustic/electronic Zildjian setup on Fear Factory's "Demanufacture" (1995), pairing Zildjian Z Custom cymbals with a full Roland/ddrum trigger rack in a rig that cost roughly $5,200 at the time and helped define industrial metal's mechanical drum sound. His current setup has consolidated onto Tama Starclassic shells with Zildjian Z Custom cymbals, dropping the dedicated trigger rack as modern triggering technology became more compact. Herrera earns rank #5 for a Zildjian relationship documented across three decades of gear evolution..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -117,4 +117,4 @@ A: Every entry on this list requires a Zildjian relationship that's independentl
 
 ---
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

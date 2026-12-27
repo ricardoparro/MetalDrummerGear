@@ -1,6 +1,6 @@
 # Top 10 Fastest Blast Beat Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-blast-beat-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-blast-beat-drummers)
 
 ---
 
@@ -20,11 +20,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Pioneer and perfecter of the "hyper blast"
 **Why ranked here:** Pete Sandoval is credited with pioneering and perfecting the hyper blast, an even faster variant of the traditional blast beat, across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), and "Covenant" (1993) — three albums MetalForge's own blast-beat technique guide cites as setting the standard for death metal drumming speed. His ddrum kit, model unconfirmed, was built to survive the extreme velocities his gravity blasts and blast beats demand across more than three decades of death metal drumming. Sandoval earns rank #1 as the technique's founding figure and the drummer every other name on this list builds from.
 
-Pete Sandoval (Morbid Angel) earns rank #1 for: pioneer and perfecter of the "hyper blast". Pete Sandoval is credited with pioneering and perfecting the hyper blast, an even faster variant of the traditional blast beat, across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), and "Covenant" (1993) — three albums MetalForge's own blast-beat technique guide cites as setting the standard for death metal drumming speed. His ddrum kit, model unconfirmed, was built to survive the extreme velocities his gravity blasts and blast beats demand across more than three decades of death metal drumming. Sandoval earns rank #1 as the technique's founding figure and the drummer every other name on this list builds from..
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #1 for: pioneer and perfecter of the "hyper blast". Pete Sandoval is credited with pioneering and perfecting the hyper blast, an even faster variant of the traditional blast beat, across Morbid Angel's "Altars of Madness" (1989), "Blessed Are the Sick" (1991), and "Covenant" (1993) — three albums MetalForge's own blast-beat technique guide cites as setting the standard for death metal drumming speed. His ddrum kit, model unconfirmed, was built to survive the extreme velocities his gravity blasts and blast beats demand across more than three decades of death metal drumming. Sandoval earns rank #1 as the technique's founding figure and the drummer every other name on this list builds from..
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -90,31 +90,31 @@ Full drummer profile: [Frost on MetalForge](https://metalforge.io/drummer/frost)
 
 ### 8. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Technical precision in blast patterns across three extreme-metal decades
 **Why ranked here:** Gene Hoglan, nicknamed "The Atomic Clock" for his precise timing, has applied technically precise blast-beat patterns across Death, Dark Angel, Testament, and Dethklok, a combination of speed, power, and musicality MetalForge's blast-beat guide cites directly alongside Pete Sandoval and George Kollias. His Pearl Reference Pure kit was chosen for tonal clarity and projection at the extreme tempos he maintains across death metal, thrash metal, and progressive metal. Hoglan earns rank #8 for blast-beat precision proven across more extreme-metal decades than any other drummer on this list.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #8 for: technical precision in blast patterns across three extreme-metal decades. Gene Hoglan, nicknamed "The Atomic Clock" for his precise timing, has applied technically precise blast-beat patterns across Death, Dark Angel, Testament, and Dethklok, a combination of speed, power, and musicality MetalForge's blast-beat guide cites directly alongside Pete Sandoval and George Kollias. His Pearl Reference Pure kit was chosen for tonal clarity and projection at the extreme tempos he maintains across death metal, thrash metal, and progressive metal. Hoglan earns rank #8 for blast-beat precision proven across more extreme-metal decades than any other drummer on this list..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #8 for: technical precision in blast patterns across three extreme-metal decades. Gene Hoglan, nicknamed "The Atomic Clock" for his precise timing, has applied technically precise blast-beat patterns across Death, Dark Angel, Testament, and Dethklok, a combination of speed, power, and musicality MetalForge's blast-beat guide cites directly alongside Pete Sandoval and George Kollias. His Pearl Reference Pure kit was chosen for tonal clarity and projection at the extreme tempos he maintains across death metal, thrash metal, and progressive metal. Hoglan earns rank #8 for blast-beat precision proven across more extreme-metal decades than any other drummer on this list..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 9. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Brutal death metal blast-beat endurance across five-plus bands
 **Why ranked here:** Kevin Talley's incredibly fast and precise drumming helped define the brutal death metal sound across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation, a Pearl Masters Premium Legend kit chosen specifically for the touring reliability his relentless multi-band schedule has demanded for over two decades. Talley earns rank #9 for sustaining blast-beat-driven brutal death metal across more concurrent and sequential bands than any other drummer on this list.
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #9 for: brutal death metal blast-beat endurance across five-plus bands. Kevin Talley's incredibly fast and precise drumming helped define the brutal death metal sound across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation, a Pearl Masters Premium Legend kit chosen specifically for the touring reliability his relentless multi-band schedule has demanded for over two decades. Talley earns rank #9 for sustaining blast-beat-driven brutal death metal across more concurrent and sequential bands than any other drummer on this list..
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #9 for: brutal death metal blast-beat endurance across five-plus bands. Kevin Talley's incredibly fast and precise drumming helped define the brutal death metal sound across Dying Fetus, Misery Index, Six Feet Under, Chimaira, and Suffocation, a Pearl Masters Premium Legend kit chosen specifically for the touring reliability his relentless multi-band schedule has demanded for over two decades. Talley earns rank #9 for sustaining blast-beat-driven brutal death metal across more concurrent and sequential bands than any other drummer on this list..
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
 ### 10. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Session-drummer blast-beat versatility across three extreme metal bands
 **Why ranked here:** Tim Yeung's incredible speed, precision, and endurance have made him one of the most sought-after session drummers in death metal, his blast-beat-driven playing carrying him across Hate Eternal, Morbid Angel, and Vital Remains. His Tama Starclassic Bubinga kit, the same dense, bass-heavy shell pack Derek Roddy also favors, was chosen for the low-end weight and fast attack his blast-beat work demands across three decades of extreme metal touring and session work. Yeung earns rank #10 for the most in-demand blast-beat session career on this list.
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #10 for: session-drummer blast-beat versatility across three extreme metal bands. Tim Yeung's incredible speed, precision, and endurance have made him one of the most sought-after session drummers in death metal, his blast-beat-driven playing carrying him across Hate Eternal, Morbid Angel, and Vital Remains. His Tama Starclassic Bubinga kit, the same dense, bass-heavy shell pack Derek Roddy also favors, was chosen for the low-end weight and fast attack his blast-beat work demands across three decades of extreme metal touring and session work. Yeung earns rank #10 for the most in-demand blast-beat session career on this list..
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #10 for: session-drummer blast-beat versatility across three extreme metal bands. Tim Yeung's incredible speed, precision, and endurance have made him one of the most sought-after session drummers in death metal, his blast-beat-driven playing carrying him across Hate Eternal, Morbid Angel, and Vital Remains. His Tama Starclassic Bubinga kit, the same dense, bass-heavy shell pack Derek Roddy also favors, was chosen for the low-end weight and fast attack his blast-beat work demands across three decades of extreme metal touring and session work. Yeung earns rank #10 for the most in-demand blast-beat session career on this list..
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
@@ -152,4 +152,4 @@ A: Death metal (Pete Sandoval, George Kollias, Flo Mounier, Gene Hoglan, Kevin T
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

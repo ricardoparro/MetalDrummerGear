@@ -1,6 +1,6 @@
 # Top 10 Stoner Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/stoner-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/stoner-metal-drummers)
 
 ---
 
@@ -48,11 +48,11 @@ Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/r
 
 ### 4. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Godsmack's fuzzy, riff-first hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness.
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: godsmack's fuzzy, riff-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness..
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #4 for: godsmack's fuzzy, riff-first hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" favors thick, riff-locked grooves and a loose, behind-the-beat swing over technical flash, the same blues-rock-descended feel that stoner metal's hard-rock-adjacent wing depends on. Shannon Larkin earns rank #4 for carrying that groove-first, riff-driven sensibility into mainstream hard rock without losing the genre's inherent heaviness..
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 6. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's tribal, down-tuned groove
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #6 for: sepultura's tribal, down-tuned groove. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #6 for: sepultura's tribal, down-tuned groove. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) built a repetitive, hypnotic groove out of Brazilian indigenous rhythms fused with down-tuned heaviness — a trance-inducing, riff-first approach that parallels stoner metal's own commitment to repetition as a compositional tool. Igor Cavalera earns rank #6 for demonstrating that stoner metal's hypnotic philosophy could be built from an entirely different rhythmic vocabulary outside the genre's Californian and British origins..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 7. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Doom-death tempo discipline stoner metal's slower wing depends on
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #7 for: doom-death tempo discipline stoner metal's slower wing depends on. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death tempo discipline stoner metal's slower wing depends on. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -98,21 +98,21 @@ Full drummer profile: [John Otto on MetalForge](https://metalforge.io/drummer/jo
 
 ### 9. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Thrash-to-groove crossover lineage
 **Why ranked here:** Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and his 2022 stint filling in for the late Vinnie Paul in the reunited Pantera connects him directly to the doom-and-blues-rock-descended groove lineage stoner metal grew alongside. Charlie Benante earns rank #9 for a career that bridges thrash's speed and groove metal's riff-first, blues-rock-descended foundation.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #9 for: thrash-to-groove crossover lineage. Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and his 2022 stint filling in for the late Vinnie Paul in the reunited Pantera connects him directly to the doom-and-blues-rock-descended groove lineage stoner metal grew alongside. Charlie Benante earns rank #9 for a career that bridges thrash's speed and groove metal's riff-first, blues-rock-descended foundation..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #9 for: thrash-to-groove crossover lineage. Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and his 2022 stint filling in for the late Vinnie Paul in the reunited Pantera connects him directly to the doom-and-blues-rock-descended groove lineage stoner metal grew alongside. Charlie Benante earns rank #9 for a career that bridges thrash's speed and groove metal's riff-first, blues-rock-descended foundation..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 10. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Sepultura's continuing tribal-groove tradition
 **Why ranked here:** Eloy Casagrande carried forward Sepultura's fusion of tribal rhythm and down-tuned heaviness through the 2010s, sustaining the same hypnotic, repetition-driven groove philosophy Igor Cavalera established — a modern continuation of the rhythmic lineage stoner metal's genre-blending spirit shares. Eloy Casagrande earns rank #10 for keeping that groove-first, riff-locked tradition alive in 21st-century extreme metal.
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #10 for: sepultura's continuing tribal-groove tradition. Eloy Casagrande carried forward Sepultura's fusion of tribal rhythm and down-tuned heaviness through the 2010s, sustaining the same hypnotic, repetition-driven groove philosophy Igor Cavalera established — a modern continuation of the rhythmic lineage stoner metal's genre-blending spirit shares. Eloy Casagrande earns rank #10 for keeping that groove-first, riff-locked tradition alive in 21st-century extreme metal..
+Eloy Casagrande (Slipknot) earns rank #10 for: sepultura's continuing tribal-groove tradition. Eloy Casagrande carried forward Sepultura's fusion of tribal rhythm and down-tuned heaviness through the 2010s, sustaining the same hypnotic, repetition-driven groove philosophy Igor Cavalera established — a modern continuation of the rhythmic lineage stoner metal's genre-blending spirit shares. Eloy Casagrande earns rank #10 for keeping that groove-first, riff-locked tradition alive in 21st-century extreme metal..
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
@@ -150,4 +150,4 @@ A: Kyuss is universally credited as stoner metal's founding band, its Palm Deser
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

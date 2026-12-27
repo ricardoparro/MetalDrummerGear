@@ -1,6 +1,6 @@
 # Top 10 Technical Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/technical-death-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 2. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock — Death's compositional backbone
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" defined technical death metal's compositional ceiling — metronomic precision at extreme speeds serving arrangements of unprecedented sophistication for the genre. His "Atomic Clock" nickname reflects the accuracy that made every Chuck Schuldiner composition feel architecturally inevitable
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #2 for: the atomic clock — death's compositional backbone. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" defined technical death metal's compositional ceiling — metronomic precision at extreme speeds serving arrangements of unprecedented sophistication for the genre. His "Atomic Clock" nickname reflects the accuracy that made every Chuck Schuldiner composition feel architecturally inevitable.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #2 for: the atomic clock — death's compositional backbone. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" defined technical death metal's compositional ceiling — metronomic precision at extreme speeds serving arrangements of unprecedented sophistication for the genre. His "Atomic Clock" nickname reflects the accuracy that made every Chuck Schuldiner composition feel architecturally inevitable.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -68,51 +68,51 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura — European technical death metal's compositional standard
 **Why ranked here:** Hannes Grossmann's Obscura and Blotted Science work represents the European technical death metal tradition at its most sophisticated — combining Cynic-influenced jazz vocabulary with precision and compositional ambition that distinguishes the European school from the American brutal death metal approach
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #6 for: obscura — european technical death metal's compositional standard. Hannes Grossmann's Obscura and Blotted Science work represents the European technical death metal tradition at its most sophisticated — combining Cynic-influenced jazz vocabulary with precision and compositional ambition that distinguishes the European school from the American brutal death metal approach.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #6 for: obscura — european technical death metal's compositional standard. Hannes Grossmann's Obscura and Blotted Science work represents the European technical death metal tradition at its most sophisticated — combining Cynic-influenced jazz vocabulary with precision and compositional ambition that distinguishes the European school from the American brutal death metal approach.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
 ### 7. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Morbid Angel — the foundational technical death metal template
 **Why ranked here:** Pete Sandoval invented the extreme double bass vocabulary that all technical death metal builds upon. "Altars of Madness" and "Blessed Are the Sick" established the speed and precision benchmarks that the genre's subsequent development measured against
 
-Pete Sandoval (Morbid Angel) earns rank #7 for: morbid angel — the foundational technical death metal template. Pete Sandoval invented the extreme double bass vocabulary that all technical death metal builds upon. "Altars of Madness" and "Blessed Are the Sick" established the speed and precision benchmarks that the genre's subsequent development measured against.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #7 for: morbid angel — the foundational technical death metal template. Pete Sandoval invented the extreme double bass vocabulary that all technical death metal builds upon. "Altars of Madness" and "Blessed Are the Sick" established the speed and precision benchmarks that the genre's subsequent development measured against.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 8. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death and Iced Earth — technical precision across extreme metal's broadest range
 **Why ranked here:** Richard Christy's work with Death's final lineup and Iced Earth demonstrates technical death metal's drumming vocabulary applied across extreme metal's widest range — from Chuck Schuldiner's compositionally demanding prog-death to Iced Earth's power-thrash hybrid, bringing consistent technical precision to each context
 
-Richard Christy (Death / Iced Earth) earns rank #8 for: death and iced earth — technical precision across extreme metal's broadest range. Richard Christy's work with Death's final lineup and Iced Earth demonstrates technical death metal's drumming vocabulary applied across extreme metal's widest range — from Chuck Schuldiner's compositionally demanding prog-death to Iced Earth's power-thrash hybrid, bringing consistent technical precision to each context.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #8 for: death and iced earth — technical precision across extreme metal's broadest range. Richard Christy's work with Death's final lineup and Iced Earth demonstrates technical death metal's drumming vocabulary applied across extreme metal's widest range — from Chuck Schuldiner's compositionally demanding prog-death to Iced Earth's power-thrash hybrid, bringing consistent technical precision to each context.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
 ### 9. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Morbid Angel and Divine Heresy — technical death metal's modern dimension
 **Why ranked here:** Tim Yeung's work with Morbid Angel, All Shall Perish, and Divine Heresy represents technical death metal's modern generation, demonstrating that the genre's extreme precision demands can be sustained at professional standards across multiple major projects simultaneously
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #9 for: morbid angel and divine heresy — technical death metal's modern dimension. Tim Yeung's work with Morbid Angel, All Shall Perish, and Divine Heresy represents technical death metal's modern generation, demonstrating that the genre's extreme precision demands can be sustained at professional standards across multiple major projects simultaneously.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #9 for: morbid angel and divine heresy — technical death metal's modern dimension. Tim Yeung's work with Morbid Angel, All Shall Perish, and Divine Heresy represents technical death metal's modern generation, demonstrating that the genre's extreme precision demands can be sustained at professional standards across multiple major projects simultaneously.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
 ### 10. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus and Misery Index — brutal technical death metal's grinding standard
 **Why ranked here:** Kevin Talley's Dying Fetus and Misery Index work represents the brutal side of technical death metal — grinding precision at extreme speeds combined with complex polyrhythmic patterns that distinguish technical brutal death metal from straight brutality
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #10 for: dying fetus and misery index — brutal technical death metal's grinding standard. Kevin Talley's Dying Fetus and Misery Index work represents the brutal side of technical death metal — grinding precision at extreme speeds combined with complex polyrhythmic patterns that distinguish technical brutal death metal from straight brutality.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #10 for: dying fetus and misery index — brutal technical death metal's grinding standard. Kevin Talley's Dying Fetus and Misery Index work represents the brutal side of technical death metal — grinding precision at extreme speeds combined with complex polyrhythmic patterns that distinguish technical brutal death metal from straight brutality.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -150,4 +150,4 @@ A: The canonical technical death metal drumming albums include Death's "Individu
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

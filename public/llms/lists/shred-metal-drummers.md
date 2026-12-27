@@ -1,6 +1,6 @@
 # Top 10 Shred Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/shred-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/shred-metal-drummers)
 
 ---
 
@@ -48,21 +48,21 @@ Full drummer profile: [Scott Travis on MetalForge](https://metalforge.io/drummer
 
 ### 4. Mike Mangini
 
-**Band:** Dream Theater
+**Band:** Godsmack (2026-present); Dream Theater (2010-2023)
 **Highlight:** World-record-holding speed and precision
 **Why ranked here:** Mike Mangini holds multiple documented drumming speed records and honed his technical command touring with Steve Vai's instrumental virtuoso rock band before joining Dream Theater — a résumé built entirely around shred-caliber technical execution
 
-Mike Mangini (Dream Theater) earns rank #4 for: world-record-holding speed and precision. Mike Mangini holds multiple documented drumming speed records and honed his technical command touring with Steve Vai's instrumental virtuoso rock band before joining Dream Theater — a résumé built entirely around shred-caliber technical execution.
+Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023)) earns rank #4 for: world-record-holding speed and precision. Mike Mangini holds multiple documented drumming speed records and honed his technical command touring with Steve Vai's instrumental virtuoso rock band before joining Dream Theater — a résumé built entirely around shred-caliber technical execution.
 
 Full drummer profile: [Mike Mangini on MetalForge](https://metalforge.io/drummer/mike-mangini)
 
 ### 5. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura and Necrophagist's European technical extremity standard
 **Why ranked here:** Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most shred-adjacent extreme — cosmic, through-composed songs demanding the same flawless high-speed execution guitar shred culture prizes, translated into blast beats and complex fills
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #5 for: obscura and necrophagist's european technical extremity standard. Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most shred-adjacent extreme — cosmic, through-composed songs demanding the same flawless high-speed execution guitar shred culture prizes, translated into blast beats and complex fills.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #5 for: obscura and necrophagist's european technical extremity standard. Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most shred-adjacent extreme — cosmic, through-composed songs demanding the same flawless high-speed execution guitar shred culture prizes, translated into blast beats and complex fills.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Multi-band extreme technical session virtuoso
 **Why ranked here:** Tim Yeung's simultaneous work across Morbid Angel, Hate Eternal, Divine Heresy, and Vital Remains demonstrates shred-level technical command sustained across multiple demanding projects — speed, precision, and endurance in constant professional demand
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #9 for: multi-band extreme technical session virtuoso. Tim Yeung's simultaneous work across Morbid Angel, Hate Eternal, Divine Heresy, and Vital Remains demonstrates shred-level technical command sustained across multiple demanding projects — speed, precision, and endurance in constant professional demand.
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #9 for: multi-band extreme technical session virtuoso. Tim Yeung's simultaneous work across Morbid Angel, Hate Eternal, Divine Heresy, and Vital Remains demonstrates shred-level technical command sustained across multiple demanding projects — speed, precision, and endurance in constant professional demand.
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
@@ -150,4 +150,4 @@ A: Shred metal drummers favor gear engineered for minimal-inertia speed and prec
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

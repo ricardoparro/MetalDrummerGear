@@ -1,6 +1,6 @@
 # Top 10 Most Innovative Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-innovative-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-innovative-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal architect
 **Why ranked here:** Mike Portnoy's 25-year run co-founding and driving Dream Theater, plus a record 30+ Modern Drummer Readers' Poll wins, established the technical vocabulary progressive metal drumming still measures itself against.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #3 for: progressive metal architect. Mike Portnoy's 25-year run co-founding and driving Dream Theater, plus a record 30+ Modern Drummer Readers' Poll wins, established the technical vocabulary progressive metal drumming still measures itself against..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #3 for: progressive metal architect. Mike Portnoy's 25-year run co-founding and driving Dream Theater, plus a record 30+ Modern Drummer Readers' Poll wins, established the technical vocabulary progressive metal drumming still measures itself against..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -58,11 +58,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 5. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Technical precision pioneer
 **Why ranked here:** Nicknamed "The Atomic Clock," Gene Hoglan proved technical death metal could be both extreme and compositionally sophisticated on Death's "Individual Thought Patterns" and "Symbolic," raising the genre's ambitions beyond raw speed.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #5 for: technical precision pioneer. Nicknamed "The Atomic Clock," Gene Hoglan proved technical death metal could be both extreme and compositionally sophisticated on Death's "Individual Thought Patterns" and "Symbolic," raising the genre's ambitions beyond raw speed..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #5 for: technical precision pioneer. Nicknamed "The Atomic Clock," Gene Hoglan proved technical death metal could be both extreme and compositionally sophisticated on Death's "Individual Thought Patterns" and "Symbolic," raising the genre's ambitions beyond raw speed..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -78,11 +78,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 7. Morgan Ågren
 
-**Band:** Mats/Morgan Band / Fredrik Thordendal's Special Defects
+**Band:** Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects
 **Highlight:** Jazz-metal fusion master
 **Why ranked here:** Recruited into Frank Zappa's orbit as a teenager and later recording "Sol Niger Within" with Meshuggah's Fredrik Thordendal, Morgan Ågren's rhythmic vocabulary dissolves the boundary between jazz, avant-garde, and metal entirely.
 
-Morgan Ågren (Mats/Morgan Band / Fredrik Thordendal's Special Defects) earns rank #7 for: jazz-metal fusion master. Recruited into Frank Zappa's orbit as a teenager and later recording "Sol Niger Within" with Meshuggah's Fredrik Thordendal, Morgan Ågren's rhythmic vocabulary dissolves the boundary between jazz, avant-garde, and metal entirely..
+Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects) earns rank #7 for: jazz-metal fusion master. Recruited into Frank Zappa's orbit as a teenager and later recording "Sol Niger Within" with Meshuggah's Fredrik Thordendal, Morgan Ågren's rhythmic vocabulary dissolves the boundary between jazz, avant-garde, and metal entirely..
 
 Full drummer profile: [Morgan Ågren on MetalForge](https://metalforge.io/drummer/morgan-agren)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Matt Halpern on MetalForge](https://metalforge.io/drummer
 
 ### 10. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Groove metal evolution
 **Why ranked here:** Chris Adler's precision double bass and groove-forward patterns on Lamb of God's "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's rhythmic identity.
 
-Chris Adler (Lamb of God) earns rank #10 for: groove metal evolution. Chris Adler's precision double bass and groove-forward patterns on Lamb of God's "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's rhythmic identity..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #10 for: groove metal evolution. Chris Adler's precision double bass and groove-forward patterns on Lamb of God's "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's rhythmic identity..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -149,4 +149,4 @@ A: True originality comes from combining recognizable genre elements with an unm
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

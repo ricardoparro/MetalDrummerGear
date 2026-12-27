@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers Playing Meinl Cymbals — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-meinl-cymbals)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-metal-drummers-playing-meinl-cymbals)
 
 ---
 
@@ -30,11 +30,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 2. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Meinl Byzance Dark — groove metal's cutting, controlled attack
 **Why ranked here:** Chris Adler runs a fully dark Meinl Byzance setup — 14" dark hi-hats, 18" and 19" dark crashes, a 21" Transition Ride, and an 18" Extra Dry China — built for the precise, riff-locked groove metal patterns that define Lamb of God's sound. The Transition Ride splits the difference between a bright, cutting stick attack and a darker wash, giving Adler's ride work clarity without the harshness a brighter cymbal line would add under Lamb of God's downtuned guitars. Adler earns rank #2 for one of groove metal's most influential and consistent Meinl setups.
 
-Chris Adler (Lamb of God) earns rank #2 for: meinl byzance dark — groove metal's cutting, controlled attack. Chris Adler runs a fully dark Meinl Byzance setup — 14" dark hi-hats, 18" and 19" dark crashes, a 21" Transition Ride, and an 18" Extra Dry China — built for the precise, riff-locked groove metal patterns that define Lamb of God's sound. The Transition Ride splits the difference between a bright, cutting stick attack and a darker wash, giving Adler's ride work clarity without the harshness a brighter cymbal line would add under Lamb of God's downtuned guitars. Adler earns rank #2 for one of groove metal's most influential and consistent Meinl setups..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #2 for: meinl byzance dark — groove metal's cutting, controlled attack. Chris Adler runs a fully dark Meinl Byzance setup — 14" dark hi-hats, 18" and 19" dark crashes, a 21" Transition Ride, and an 18" Extra Dry China — built for the precise, riff-locked groove metal patterns that define Lamb of God's sound. The Transition Ride splits the difference between a bright, cutting stick attack and a darker wash, giving Adler's ride work clarity without the harshness a brighter cymbal line would add under Lamb of God's downtuned guitars. Adler earns rank #2 for one of groove metal's most influential and consistent Meinl setups..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -70,11 +70,11 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Meinl Byzance Traditional — technical death metal's controlled clarity
 **Why ranked here:** Hannes Grossmann runs a lean, three-piece Byzance Traditional setup — 14" Byzance Traditional hi-hats, 18" and 19" Byzance Brilliant crashes, and a 21" Byzance Traditional Ride — built for the tightly articulated, classically-informed technical death metal he plays across Obscura, Necrophagist, and Alkaloid. The Traditional finish trades some of Byzance's darker complexity for a slightly brighter, more controlled voice that stays legible through his intricate, ghost-note-laced fills. Grossmann earns rank #6 for one of the most precisely tailored Meinl setups on this list.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #6 for: meinl byzance traditional — technical death metal's controlled clarity. Hannes Grossmann runs a lean, three-piece Byzance Traditional setup — 14" Byzance Traditional hi-hats, 18" and 19" Byzance Brilliant crashes, and a 21" Byzance Traditional Ride — built for the tightly articulated, classically-informed technical death metal he plays across Obscura, Necrophagist, and Alkaloid. The Traditional finish trades some of Byzance's darker complexity for a slightly brighter, more controlled voice that stays legible through his intricate, ghost-note-laced fills. Grossmann earns rank #6 for one of the most precisely tailored Meinl setups on this list..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #6 for: meinl byzance traditional — technical death metal's controlled clarity. Hannes Grossmann runs a lean, three-piece Byzance Traditional setup — 14" Byzance Traditional hi-hats, 18" and 19" Byzance Brilliant crashes, and a 21" Byzance Traditional Ride — built for the tightly articulated, classically-informed technical death metal he plays across Obscura, Necrophagist, and Alkaloid. The Traditional finish trades some of Byzance's darker complexity for a slightly brighter, more controlled voice that stays legible through his intricate, ghost-note-laced fills. Grossmann earns rank #6 for one of the most precisely tailored Meinl setups on this list..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -88,13 +88,15 @@ Navene Koperweis (Entheos / ex-Animals as Leaders) earns rank #7 for: meinl byza
 
 Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/drummer/navene-koperweis)
 
-### 8. Drummer #40
+### 8. Chris Turner
 
-**Band:** Unknown
+**Band:** Oceans Ate Alaska
 **Highlight:** Meinl Byzance Series — progressive metalcore's dual-ride setup
 **Why ranked here:** Chris Turner runs a Meinl Byzance setup — 15" dual hi-hats, 18" and 20" Extra Dry Medium crashes, and a 22" dual ride, with an 18" Extra Dry China — built for Oceans Ate Alaska's progressive metalcore, where the dual ride gives him two distinct stick-response zones for switching between driving verse patterns and more textured breakdown sections. Turner earns rank #8 for a Meinl setup that mirrors the dual-hi-hat, dual-ride template several other progressive-leaning drummers on this list also favor.
 
-Drummer #40 (Unknown) earns rank #8 for: meinl byzance series — progressive metalcore's dual-ride setup. Chris Turner runs a Meinl Byzance setup — 15" dual hi-hats, 18" and 20" Extra Dry Medium crashes, and a 22" dual ride, with an 18" Extra Dry China — built for Oceans Ate Alaska's progressive metalcore, where the dual ride gives him two distinct stick-response zones for switching between driving verse patterns and more textured breakdown sections. Turner earns rank #8 for a Meinl setup that mirrors the dual-hi-hat, dual-ride template several other progressive-leaning drummers on this list also favor..
+Chris Turner (Oceans Ate Alaska) earns rank #8 for: meinl byzance series — progressive metalcore's dual-ride setup. Chris Turner runs a Meinl Byzance setup — 15" dual hi-hats, 18" and 20" Extra Dry Medium crashes, and a 22" dual ride, with an 18" Extra Dry China — built for Oceans Ate Alaska's progressive metalcore, where the dual ride gives him two distinct stick-response zones for switching between driving verse patterns and more textured breakdown sections. Turner earns rank #8 for a Meinl setup that mirrors the dual-hi-hat, dual-ride template several other progressive-leaning drummers on this list also favor..
+
+Full drummer profile: [Chris Turner on MetalForge](https://metalforge.io/drummer/chris-turner)
 
 ### 9. Matt Garstka
 
@@ -137,4 +139,4 @@ A: Derek Roddy pairs Meinl's nuanced Byzance line (hi-hats and china) with the l
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

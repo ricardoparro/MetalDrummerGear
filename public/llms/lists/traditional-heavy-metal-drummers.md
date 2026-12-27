@@ -1,6 +1,6 @@
 # Top 10 Traditional Heavy Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/traditional-heavy-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/traditional-heavy-metal-drummers)
 
 ---
 
@@ -48,69 +48,71 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Slayer's traditional-metal-rooted fury
 **Why ranked here:** Dave Lombardo's earliest Slayer recordings grew directly out of the same NWOBHM and first-wave heavy metal records that built the traditional metal canon, before his pioneering double bass work pushed the sound toward thrash's outer limits
 
-Dave Lombardo (Slayer) earns rank #4 for: slayer's traditional-metal-rooted fury. Dave Lombardo's earliest Slayer recordings grew directly out of the same NWOBHM and first-wave heavy metal records that built the traditional metal canon, before his pioneering double bass work pushed the sound toward thrash's outer limits.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #4 for: slayer's traditional-metal-rooted fury. Dave Lombardo's earliest Slayer recordings grew directly out of the same NWOBHM and first-wave heavy metal records that built the traditional metal canon, before his pioneering double bass work pushed the sound toward thrash's outer limits.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 5. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax's East Coast heavy metal foundation
 **Why ranked here:** Charlie Benante's four decades with Anthrax carry traditional heavy metal's riff-driving power and galloping rhythms into thrash's East Coast scene, a lineage he has repeatedly traced back to the NWOBHM bands of his youth
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: anthrax's east coast heavy metal foundation. Charlie Benante's four decades with Anthrax carry traditional heavy metal's riff-driving power and galloping rhythms into thrash's East Coast scene, a lineage he has repeatedly traced back to the NWOBHM bands of his youth.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #5 for: anthrax's east coast heavy metal foundation. Charlie Benante's four decades with Anthrax carry traditional heavy metal's riff-driving power and galloping rhythms into thrash's East Coast scene, a lineage he has repeatedly traced back to the NWOBHM bands of his youth.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
-### 6. Drummer #63
+### 6. Paul Bostaph
 
-**Band:** Unknown
+**Band:** ex-Slayer / Testament
 **Highlight:** Slayer and Forbidden's traditional metal lineage
 **Why ranked here:** Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records
 
-Drummer #63 (Unknown) earns rank #6 for: slayer and forbidden's traditional metal lineage. Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records.
+Paul Bostaph (ex-Slayer / Testament) earns rank #6 for: slayer and forbidden's traditional metal lineage. Paul Bostaph built his technical foundation in the Bay Area thrash scene before replacing Dave Lombardo in Slayer, bringing the same traditional-heavy-metal-rooted discipline that powered Forbidden's earliest, more classically structured metal records.
+
+Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 
 ### 7. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's traditional metal roots
 **Why ranked here:** Gene Hoglan came of age on the traditional heavy metal records of the late 1970s and early 1980s, a foundation of disciplined power still audible beneath the extreme speed that later earned him the "Atomic Clock" nickname
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #7 for: the atomic clock's traditional metal roots. Gene Hoglan came of age on the traditional heavy metal records of the late 1970s and early 1980s, a foundation of disciplined power still audible beneath the extreme speed that later earned him the "Atomic Clock" nickname.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: the atomic clock's traditional metal roots. Gene Hoglan came of age on the traditional heavy metal records of the late 1970s and early 1980s, a foundation of disciplined power still audible beneath the extreme speed that later earned him the "Atomic Clock" nickname.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 8. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's traditional-metal-worshipping origins
 **Why ranked here:** Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #8 for: sepultura's traditional-metal-worshipping origins. Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #8 for: sepultura's traditional-metal-worshipping origins. Sepultura's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw metal records rooted in traditional heavy metal and NWOBHM influences before Igor Cavalera pushed the band toward thrash and death metal.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 9. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Hard rock's traditional metal throughline
 **Why ranked here:** Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #9 for: hard rock's traditional metal throughline. Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #9 for: hard rock's traditional metal throughline. Shannon Larkin's arena-filling, groove-first drumming with Godsmack carries the same classic-rock-adjacent heaviness that traditional heavy metal pioneers like Deep Purple and Rainbow built their sound around decades earlier.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 10. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** New Wave of American Heavy Metal's namesake link
 **Why ranked here:** Chris Adler's Lamb of God drumming helped define the New Wave of American Heavy Metal — a genre name deliberately echoing NWOBHM, the movement that produced traditional heavy metal's most influential drummers
 
-Chris Adler (Lamb of God) earns rank #10 for: new wave of american heavy metal's namesake link. Chris Adler's Lamb of God drumming helped define the New Wave of American Heavy Metal — a genre name deliberately echoing NWOBHM, the movement that produced traditional heavy metal's most influential drummers.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #10 for: new wave of american heavy metal's namesake link. Chris Adler's Lamb of God drumming helped define the New Wave of American Heavy Metal — a genre name deliberately echoing NWOBHM, the movement that produced traditional heavy metal's most influential drummers.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -151,4 +153,4 @@ A: MetalForge's traditional heavy metal analogues favor kits built for power and
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

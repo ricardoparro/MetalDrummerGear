@@ -1,6 +1,6 @@
 # Top 10 Extreme Metal Drummers with the Best Groove — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-extreme-metal-drummers-with-groove)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-extreme-metal-drummers-with-groove)
 
 ---
 
@@ -48,21 +48,21 @@ Full drummer profile: [Frost on MetalForge](https://metalforge.io/drummer/frost)
 
 ### 4. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Tribal groove that redefined thrash-death crossover
 **Why ranked here:** Igor Cavalera's work on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) fused punishing thrash-death riffing with Brazilian tribal percussion influences — atabaques, caixas, surdos — creating a groove vocabulary that extreme metal had never incorporated at that scale before. That tribal-groove hybrid became one of the most influential rhythmic innovations to come out of 1990s extreme metal. Cavalera earns rank #4 for a groove innovation still cited as a genre-crossing landmark.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #4 for: tribal groove that redefined thrash-death crossover. Igor Cavalera's work on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) fused punishing thrash-death riffing with Brazilian tribal percussion influences — atabaques, caixas, surdos — creating a groove vocabulary that extreme metal had never incorporated at that scale before. That tribal-groove hybrid became one of the most influential rhythmic innovations to come out of 1990s extreme metal. Cavalera earns rank #4 for a groove innovation still cited as a genre-crossing landmark..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #4 for: tribal groove that redefined thrash-death crossover. Igor Cavalera's work on Sepultura's "Chaos A.D." (1993) and "Roots" (1996) fused punishing thrash-death riffing with Brazilian tribal percussion influences — atabaques, caixas, surdos — creating a groove vocabulary that extreme metal had never incorporated at that scale before. That tribal-groove hybrid became one of the most influential rhythmic innovations to come out of 1990s extreme metal. Cavalera earns rank #4 for a groove innovation still cited as a genre-crossing landmark..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 5. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** The groove-metal architect with an extreme metal edge
 **Why ranked here:** Chris Adler's work on Lamb of God's "Ashes of the Wake" (2004) and "Sacrament" (2006) pushed groove metal's double bass and precision into territory heavy and technical enough to draw extreme metal listeners who'd never touch traditional groove metal. His machine-gun kick patterns combined with an unmistakable rhythmic pocket became the genre's signature sound. Adler earns rank #5 for a groove-extreme hybrid that expanded groove metal's audience into extreme metal territory.
 
-Chris Adler (Lamb of God) earns rank #5 for: the groove-metal architect with an extreme metal edge. Chris Adler's work on Lamb of God's "Ashes of the Wake" (2004) and "Sacrament" (2006) pushed groove metal's double bass and precision into territory heavy and technical enough to draw extreme metal listeners who'd never touch traditional groove metal. His machine-gun kick patterns combined with an unmistakable rhythmic pocket became the genre's signature sound. Adler earns rank #5 for a groove-extreme hybrid that expanded groove metal's audience into extreme metal territory..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #5 for: the groove-metal architect with an extreme metal edge. Chris Adler's work on Lamb of God's "Ashes of the Wake" (2004) and "Sacrament" (2006) pushed groove metal's double bass and precision into territory heavy and technical enough to draw extreme metal listeners who'd never touch traditional groove metal. His machine-gun kick patterns combined with an unmistakable rhythmic pocket became the genre's signature sound. Adler earns rank #5 for a groove-extreme hybrid that expanded groove metal's audience into extreme metal territory..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -96,13 +96,15 @@ Jocke Wallgren (Amon Amarth) earns rank #8 for: viking metal's crowd-moving groo
 
 Full drummer profile: [Jocke Wallgren on MetalForge](https://metalforge.io/drummer/jocke-wallgren)
 
-### 9. Drummer #62
+### 9. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Extreme-to-groove dynamic shifts inside Opeth
 **Why ranked here:** Martin Axenrot has anchored Opeth's drum chair since 2006, navigating the band's dramatic shifts between extreme death metal intensity and slower, groove-laden progressive passages across "Watershed" (2008) and beyond. That ability to pivot from blast beats into a settled, deliberate pocket within the same song is a rhythmic skill distinct from pure extreme metal speed. Axenrot earns rank #9 for mastering the transition between extreme aggression and groove within a single band's catalog.
 
-Drummer #62 (Unknown) earns rank #9 for: extreme-to-groove dynamic shifts inside opeth. Martin Axenrot has anchored Opeth's drum chair since 2006, navigating the band's dramatic shifts between extreme death metal intensity and slower, groove-laden progressive passages across "Watershed" (2008) and beyond. That ability to pivot from blast beats into a settled, deliberate pocket within the same song is a rhythmic skill distinct from pure extreme metal speed. Axenrot earns rank #9 for mastering the transition between extreme aggression and groove within a single band's catalog..
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #9 for: extreme-to-groove dynamic shifts inside opeth. Martin Axenrot has anchored Opeth's drum chair since 2006, navigating the band's dramatic shifts between extreme death metal intensity and slower, groove-laden progressive passages across "Watershed" (2008) and beyond. That ability to pivot from blast beats into a settled, deliberate pocket within the same song is a rhythmic skill distinct from pure extreme metal speed. Axenrot earns rank #9 for mastering the transition between extreme aggression and groove within a single band's catalog..
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ### 10. Brann Dailor
 
@@ -148,4 +150,4 @@ A: Gojira is the clearest modern example, fusing progressive death metal technic
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

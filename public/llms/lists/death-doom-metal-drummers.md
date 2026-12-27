@@ -1,6 +1,6 @@
 # Top 10 Death-Doom Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-doom-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/death-doom-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Death's tempo-shifting "Atomic Clock" precision
 **Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" (1993) and "The Sound of Perseverance" (1998) demonstrates the exact skill death-doom drumming demands most: metronomic control that allows a composition to decelerate from blast-beat velocity into crushing, doom-tempo passages without losing rhythmic authority. His "Atomic Clock" nickname reflects a precision that translates directly into death-doom's dual-extremity songwriting, where a single track can move from 220 BPM aggression to 60 BPM tonnage and back. Gene Hoglan earns rank #1 as the technical foundation death-doom's tempo-shifting arrangements require.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #1 for: death's tempo-shifting "atomic clock" precision. Gene Hoglan's work on Death's "Individual Thought Patterns" (1993) and "The Sound of Perseverance" (1998) demonstrates the exact skill death-doom drumming demands most: metronomic control that allows a composition to decelerate from blast-beat velocity into crushing, doom-tempo passages without losing rhythmic authority. His "Atomic Clock" nickname reflects a precision that translates directly into death-doom's dual-extremity songwriting, where a single track can move from 220 BPM aggression to 60 BPM tonnage and back. Gene Hoglan earns rank #1 as the technical foundation death-doom's tempo-shifting arrangements require..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #1 for: death's tempo-shifting "atomic clock" precision. Gene Hoglan's work on Death's "Individual Thought Patterns" (1993) and "The Sound of Perseverance" (1998) demonstrates the exact skill death-doom drumming demands most: metronomic control that allows a composition to decelerate from blast-beat velocity into crushing, doom-tempo passages without losing rhythmic authority. His "Atomic Clock" nickname reflects a precision that translates directly into death-doom's dual-extremity songwriting, where a single track can move from 220 BPM aggression to 60 BPM tonnage and back. Gene Hoglan earns rank #1 as the technical foundation death-doom's tempo-shifting arrangements require..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -58,11 +58,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 5. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Morbid Angel's foundational doom-tempo death metal sections
 **Why ranked here:** Pete Sandoval invented the extreme double bass vocabulary that death metal's fastest wing builds upon, but Morbid Angel's "Blessed Are the Sick" (1991) and its instrumental "Doom" section demonstrate he was equally capable of the crushing, deliberate half-time playing death-doom requires — proof that the same drummer who set speed records could also serve genuinely doom-tempo, atmosphere-first passages. Pete Sandoval earns rank #5 for a catalog that moves fluidly between death metal's fastest extreme and doom's most deliberate crawl.
 
-Pete Sandoval (Morbid Angel) earns rank #5 for: morbid angel's foundational doom-tempo death metal sections. Pete Sandoval invented the extreme double bass vocabulary that death metal's fastest wing builds upon, but Morbid Angel's "Blessed Are the Sick" (1991) and its instrumental "Doom" section demonstrate he was equally capable of the crushing, deliberate half-time playing death-doom requires — proof that the same drummer who set speed records could also serve genuinely doom-tempo, atmosphere-first passages. Pete Sandoval earns rank #5 for a catalog that moves fluidly between death metal's fastest extreme and doom's most deliberate crawl..
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #5 for: morbid angel's foundational doom-tempo death metal sections. Pete Sandoval invented the extreme double bass vocabulary that death metal's fastest wing builds upon, but Morbid Angel's "Blessed Are the Sick" (1991) and its instrumental "Doom" section demonstrate he was equally capable of the crushing, deliberate half-time playing death-doom requires — proof that the same drummer who set speed records could also serve genuinely doom-tempo, atmosphere-first passages. Pete Sandoval earns rank #5 for a catalog that moves fluidly between death metal's fastest extreme and doom's most deliberate crawl..
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -88,31 +88,31 @@ Full drummer profile: [Derek Roddy on MetalForge](https://metalforge.io/drummer/
 
 ### 8. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's classically-trained deceleration control
 **Why ranked here:** Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal's technical demands, delivering the kind of rigorously calculated playing that death-doom's tempo transitions require — his ability to maintain compositional intent through sudden shifts from blast-beat velocity to crushing, doom-adjacent half-time sections reflects a classically-trained sense of structure rare in extreme metal. Hannes Grossmann earns rank #8 for a technical foundation built on the same disciplined control death-doom's dual-extremity songwriting demands.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #8 for: obscura's classically-trained deceleration control. Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal's technical demands, delivering the kind of rigorously calculated playing that death-doom's tempo transitions require — his ability to maintain compositional intent through sudden shifts from blast-beat velocity to crushing, doom-adjacent half-time sections reflects a classically-trained sense of structure rare in extreme metal. Hannes Grossmann earns rank #8 for a technical foundation built on the same disciplined control death-doom's dual-extremity songwriting demands..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #8 for: obscura's classically-trained deceleration control. Hannes Grossmann's work with Obscura and Necrophagist combines classical music training with extreme metal's technical demands, delivering the kind of rigorously calculated playing that death-doom's tempo transitions require — his ability to maintain compositional intent through sudden shifts from blast-beat velocity to crushing, doom-adjacent half-time sections reflects a classically-trained sense of structure rare in extreme metal. Hannes Grossmann earns rank #8 for a technical foundation built on the same disciplined control death-doom's dual-extremity songwriting demands..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
 ### 9. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Six Feet Under's death-doom-adjacent groove
 **Why ranked here:** Kevin Talley's work with Six Feet Under put him inside one of American death metal's most explicitly doom-and-groove-indebted bands — Chris Barnes's post-Cannibal Corpse project traded blast-beat density for slower, crushing tempos that sit closer to death-doom's tonnage-first philosophy than most brutal death metal. Talley's additional work with Dying Fetus and Misery Index brings grindcore-level speed to contrast against that deliberate Six Feet Under pacing. Kevin Talley earns rank #9 for a career that spans both ends of death-doom's tempo spectrum.
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #9 for: six feet under's death-doom-adjacent groove. Kevin Talley's work with Six Feet Under put him inside one of American death metal's most explicitly doom-and-groove-indebted bands — Chris Barnes's post-Cannibal Corpse project traded blast-beat density for slower, crushing tempos that sit closer to death-doom's tonnage-first philosophy than most brutal death metal. Talley's additional work with Dying Fetus and Misery Index brings grindcore-level speed to contrast against that deliberate Six Feet Under pacing. Kevin Talley earns rank #9 for a career that spans both ends of death-doom's tempo spectrum..
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #9 for: six feet under's death-doom-adjacent groove. Kevin Talley's work with Six Feet Under put him inside one of American death metal's most explicitly doom-and-groove-indebted bands — Chris Barnes's post-Cannibal Corpse project traded blast-beat density for slower, crushing tempos that sit closer to death-doom's tonnage-first philosophy than most brutal death metal. Talley's additional work with Dying Fetus and Misery Index brings grindcore-level speed to contrast against that deliberate Six Feet Under pacing. Kevin Talley earns rank #9 for a career that spans both ends of death-doom's tempo spectrum..
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
 ### 10. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's tribal, down-tuned heaviness
 **Why ranked here:** Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary.
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #10 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary..
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #10 for: sepultura's tribal, down-tuned heaviness. Igor Cavalera's tribal-influenced drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with down-tuned, repetition-driven heaviness — a hypnotic, tonnage-first approach that parallels death-doom's own commitment to weight and deliberate pacing, even though it arrives there from an entirely different regional and rhythmic tradition than the genre's British and American founders. Igor Cavalera earns rank #10 for demonstrating that death-doom's crushing philosophy can be built from a completely different rhythmic vocabulary..
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
@@ -150,4 +150,4 @@ A: Paradise Lost's "Gothic" (1991) and My Dying Bride's "Turn Loose the Swans" (
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

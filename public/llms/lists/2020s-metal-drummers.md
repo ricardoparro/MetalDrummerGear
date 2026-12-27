@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 2020s — Complete Ranked Guide
 
-> **Last updated:** 2026-12-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2020s-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/2020s-metal-drummers)
 
 ---
 
@@ -18,51 +18,51 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** A 13-year absence ends with a triumphant return
 **Why ranked here:** Mike Portnoy rejoined Dream Theater in 2023 after leaving in 2010, reuniting with the band he co-founded in 1985 for one of progressive metal's most anticipated reunions of the decade, while continuing to run The Winery Dogs, Sons of Apollo, and Transatlantic simultaneously.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #1 for: a 13-year absence ends with a triumphant return. Mike Portnoy rejoined Dream Theater in 2023 after leaving in 2010, reuniting with the band he co-founded in 1985 for one of progressive metal's most anticipated reunions of the decade, while continuing to run The Winery Dogs, Sons of Apollo, and Transatlantic simultaneously..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #1 for: a 13-year absence ends with a triumphant return. Mike Portnoy rejoined Dream Theater in 2023 after leaving in 2010, reuniting with the band he co-founded in 1985 for one of progressive metal's most anticipated reunions of the decade, while continuing to run The Winery Dogs, Sons of Apollo, and Transatlantic simultaneously..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
 ### 2. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Four decades into Anthrax, a legendary reunion arrives
 **Why ranked here:** Charlie Benante joined Pantera's 2022 reunion touring lineup — decades into an Anthrax career that began in 1983 — taking on one of groove metal's most legendary drum chairs while continuing to record and tour with his flagship thrash band.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #2 for: four decades into anthrax, a legendary reunion arrives. Charlie Benante joined Pantera's 2022 reunion touring lineup — decades into an Anthrax career that began in 1983 — taking on one of groove metal's most legendary drum chairs while continuing to record and tour with his flagship thrash band..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #2 for: four decades into anthrax, a legendary reunion arrives. Charlie Benante joined Pantera's 2022 reunion touring lineup — decades into an Anthrax career that began in 1983 — taking on one of groove metal's most legendary drum chairs while continuing to record and tour with his flagship thrash band..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 3. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** A generational handoff from one masked band to a hardcore legend
 **Why ranked here:** Jay Weinberg drummed for Slipknot from 2014 through 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" (2022) before moving to Suicidal Tendencies in 2023, carrying his hardcore-punk-influenced technicality into a new decade.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #3 for: a generational handoff from one masked band to a hardcore legend. Jay Weinberg drummed for Slipknot from 2014 through 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" (2022) before moving to Suicidal Tendencies in 2023, carrying his hardcore-punk-influenced technicality into a new decade..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #3 for: a generational handoff from one masked band to a hardcore legend. Jay Weinberg drummed for Slipknot from 2014 through 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" (2022) before moving to Suicidal Tendencies in 2023, carrying his hardcore-punk-influenced technicality into a new decade..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
 ### 4. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Sepultura to Slipknot — a rare cross-legacy leap
 **Why ranked here:** Eloy Casagrande spent 2011–2024 anchoring Sepultura's Brazilian thrash-death standard before joining Slipknot in 2024, an unusual mid-career jump between two of extreme metal's most demanding drum chairs that confirmed his status as one of the decade's most in-demand percussionists.
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #4 for: sepultura to slipknot — a rare cross-legacy leap. Eloy Casagrande spent 2011–2024 anchoring Sepultura's Brazilian thrash-death standard before joining Slipknot in 2024, an unusual mid-career jump between two of extreme metal's most demanding drum chairs that confirmed his status as one of the decade's most in-demand percussionists..
+Eloy Casagrande (Slipknot) earns rank #4 for: sepultura to slipknot — a rare cross-legacy leap. Eloy Casagrande spent 2011–2024 anchoring Sepultura's Brazilian thrash-death standard before joining Slipknot in 2024, an unusual mid-career jump between two of extreme metal's most demanding drum chairs that confirmed his status as one of the decade's most in-demand percussionists..
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
 ### 5. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** A thrash legend still expanding his range in his sixties
 **Why ranked here:** Dave Lombardo continues splitting his 2020s output across Suicidal Tendencies (2016–present), Dead Cross (2017–present), and Mr. Bungle (2019–present), a genre-spanning workload — thrash, hardcore, and avant-garde experimentation — that few drummers half his experience attempt simultaneously.
 
-Dave Lombardo (Slayer) earns rank #5 for: a thrash legend still expanding his range in his sixties. Dave Lombardo continues splitting his 2020s output across Suicidal Tendencies (2016–present), Dead Cross (2017–present), and Mr. Bungle (2019–present), a genre-spanning workload — thrash, hardcore, and avant-garde experimentation — that few drummers half his experience attempt simultaneously..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #5 for: a thrash legend still expanding his range in his sixties. Dave Lombardo continues splitting his 2020s output across Suicidal Tendencies (2016–present), Dead Cross (2017–present), and Mr. Bungle (2019–present), a genre-spanning workload — thrash, hardcore, and avant-garde experimentation — that few drummers half his experience attempt simultaneously..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -88,21 +88,23 @@ Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drumm
 
 ### 8. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** A new thrash supergroup, decades into a Berklee-trained career
 **Why ranked here:** Jason Bittner joined newly-formed thrash band Category 7 in 2024, the year his 2017–2024 Overkill tenure ended, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak.
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #8 for: a new thrash supergroup, decades into a berklee-trained career. Jason Bittner joined newly-formed thrash band Category 7 in 2024, the year his 2017–2024 Overkill tenure ended, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak..
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #8 for: a new thrash supergroup, decades into a berklee-trained career. Jason Bittner joined newly-formed thrash band Category 7 in 2024, the year his 2017–2024 Overkill tenure ended, adding a fresh creative outlet to a career already spanning Shadows Fall's 2000s commercial peak..
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
-### 9. Drummer #61
+### 9. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Beatdown hardcore's continuing breakdown-driven torchbearer
 **Why ranked here:** Isaac Lamb has continued fronting Kublai Khan TX's crushing beatdown hardcore/metalcore sound into the 2020s, sustaining the band he co-founded in 2009 well into its second decade of existence.
 
-Drummer #61 (Unknown) earns rank #9 for: beatdown hardcore's continuing breakdown-driven torchbearer. Isaac Lamb has continued fronting Kublai Khan TX's crushing beatdown hardcore/metalcore sound into the 2020s, sustaining the band he co-founded in 2009 well into its second decade of existence..
+Isaac Lamb (Kublai Khan TX) earns rank #9 for: beatdown hardcore's continuing breakdown-driven torchbearer. Isaac Lamb has continued fronting Kublai Khan TX's crushing beatdown hardcore/metalcore sound into the 2020s, sustaining the band he co-founded in 2009 well into its second decade of existence..
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 10. Navene Koperweis
 
@@ -145,4 +147,4 @@ A: The most notable 2020s metal drumming releases so far include Megadeth's "The
 
 ---
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

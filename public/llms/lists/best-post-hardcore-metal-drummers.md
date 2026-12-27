@@ -1,6 +1,6 @@
 # 10 Best Post-Hardcore Metal Drummers of All Time — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-post-hardcore-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-post-hardcore-metal-drummers)
 
 ---
 
@@ -54,11 +54,11 @@ Full drummer profile: [Blake Richardson on MetalForge](https://metalforge.io/dru
 
 ### 3. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Hardcore-punk roots bring raw edge to Slipknot's modern era
 **Why ranked here:** Jay Weinberg's background playing hardcore punk, including his work with the genre-defining Suicidal Tendencies, gave him a rhythmic vocabulary distinct from Slipknot's nu-metal origins when he joined the band in 2014. His drumming brought a harder, more directly hardcore-influenced edge to Slipknot's post-2014 material, proving that post-hardcore's raw urgency could be integrated into one of metal's biggest commercial acts without softening either the band's aggression or Weinberg's hardcore pedigree.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #3 for: hardcore-punk roots bring raw edge to slipknot's modern era. Jay Weinberg's background playing hardcore punk, including his work with the genre-defining Suicidal Tendencies, gave him a rhythmic vocabulary distinct from Slipknot's nu-metal origins when he joined the band in 2014. His drumming brought a harder, more directly hardcore-influenced edge to Slipknot's post-2014 material, proving that post-hardcore's raw urgency could be integrated into one of metal's biggest commercial acts without softening either the band's aggression or Weinberg's hardcore pedigree..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #3 for: hardcore-punk roots bring raw edge to slipknot's modern era. Jay Weinberg's background playing hardcore punk, including his work with the genre-defining Suicidal Tendencies, gave him a rhythmic vocabulary distinct from Slipknot's nu-metal origins when he joined the band in 2014. His drumming brought a harder, more directly hardcore-influenced edge to Slipknot's post-2014 material, proving that post-hardcore's raw urgency could be integrated into one of metal's biggest commercial acts without softening either the band's aggression or Weinberg's hardcore pedigree..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -102,13 +102,15 @@ Matt Greiner (August Burns Red) earns rank #7 for: melodic post-hardcore's techn
 
 Full drummer profile: [Matt Greiner on MetalForge](https://metalforge.io/drummer/matt-greiner)
 
-### 8. Drummer #61
+### 8. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Beatdown hardcore's heaviest modern post-hardcore voice
 **Why ranked here:** Isaac Lamb represents post-hardcore metal's heaviest contemporary direction with Kublai Khan TX — crushing breakdowns and pit-ready groove rooted directly in hardcore's beatdown tradition, fused with metal's technical weight. His drumming demonstrates how post-hardcore's hardcore-punk DNA continues to evolve in the genre's modern underground, prioritizing physical, crowd-driven intensity over technical display.
 
-Drummer #61 (Unknown) earns rank #8 for: beatdown hardcore's heaviest modern post-hardcore voice. Isaac Lamb represents post-hardcore metal's heaviest contemporary direction with Kublai Khan TX — crushing breakdowns and pit-ready groove rooted directly in hardcore's beatdown tradition, fused with metal's technical weight. His drumming demonstrates how post-hardcore's hardcore-punk DNA continues to evolve in the genre's modern underground, prioritizing physical, crowd-driven intensity over technical display..
+Isaac Lamb (Kublai Khan TX) earns rank #8 for: beatdown hardcore's heaviest modern post-hardcore voice. Isaac Lamb represents post-hardcore metal's heaviest contemporary direction with Kublai Khan TX — crushing breakdowns and pit-ready groove rooted directly in hardcore's beatdown tradition, fused with metal's technical weight. His drumming demonstrates how post-hardcore's hardcore-punk DNA continues to evolve in the genre's modern underground, prioritizing physical, crowd-driven intensity over technical display..
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 9. Nick Augusto
 
@@ -122,11 +124,11 @@ Full drummer profile: [Nick Augusto on MetalForge](https://metalforge.io/drummer
 
 ### 10. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** New Wave post-hardcore pioneer
 **Why ranked here:** Jason Bittner's work with Shadows Fall was instrumental in the New Wave of American Heavy Metal explosion of the early 2000s, a movement deeply rooted in post-hardcore and metalcore's hardcore-punk lineage. His explosive energy and technical command bridged thrash metal and post-hardcore for an entire generation of bands, helping establish the template that countless post-hardcore metal drummers have built upon since.
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #10 for: new wave post-hardcore pioneer. Jason Bittner's work with Shadows Fall was instrumental in the New Wave of American Heavy Metal explosion of the early 2000s, a movement deeply rooted in post-hardcore and metalcore's hardcore-punk lineage. His explosive energy and technical command bridged thrash metal and post-hardcore for an entire generation of bands, helping establish the template that countless post-hardcore metal drummers have built upon since..
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #10 for: new wave post-hardcore pioneer. Jason Bittner's work with Shadows Fall was instrumental in the New Wave of American Heavy Metal explosion of the early 2000s, a movement deeply rooted in post-hardcore and metalcore's hardcore-punk lineage. His explosive energy and technical command bridged thrash metal and post-hardcore for an entire generation of bands, helping establish the template that countless post-hardcore metal drummers have built upon since..
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
@@ -170,4 +172,4 @@ A: Post-hardcore metal drummers favor durable, road-tested kits built to withsta
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

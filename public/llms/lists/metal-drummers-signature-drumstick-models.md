@@ -1,6 +1,6 @@
 # Top 9 Metal Drummers' Signature Drumstick Models — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-drumstick-models)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-drumstick-models)
 
 ---
 
@@ -30,11 +30,11 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Promark 2Bx — the deepest signature-stick engineering story in metal
 **Why ranked here:** The Promark Dave Lombardo Signature 2Bx is a heavier-than-standard 2B-weight stick with an extra-long taper and a heavier oval tip, built specifically to survive the abuse of sustaining sixteenth notes above 200 BPM night after night without the tip wearing out faster than a lighter stick would. Lombardo has described the design brief directly: control and speed at the same time, without extra effort — a specification that documents exactly what thrash's inventor needed from a stick the standard catalog couldn't provide. Lombardo earns rank #2 for the most thoroughly documented signature-stick design story in MetalForge's database.
 
-Dave Lombardo (Slayer) earns rank #2 for: promark 2bx — the deepest signature-stick engineering story in metal. The Promark Dave Lombardo Signature 2Bx is a heavier-than-standard 2B-weight stick with an extra-long taper and a heavier oval tip, built specifically to survive the abuse of sustaining sixteenth notes above 200 BPM night after night without the tip wearing out faster than a lighter stick would. Lombardo has described the design brief directly: control and speed at the same time, without extra effort — a specification that documents exactly what thrash's inventor needed from a stick the standard catalog couldn't provide. Lombardo earns rank #2 for the most thoroughly documented signature-stick design story in MetalForge's database..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #2 for: promark 2bx — the deepest signature-stick engineering story in metal. The Promark Dave Lombardo Signature 2Bx is a heavier-than-standard 2B-weight stick with an extra-long taper and a heavier oval tip, built specifically to survive the abuse of sustaining sixteenth notes above 200 BPM night after night without the tip wearing out faster than a lighter stick would. Lombardo has described the design brief directly: control and speed at the same time, without extra effort — a specification that documents exactly what thrash's inventor needed from a stick the standard catalog couldn't provide. Lombardo earns rank #2 for the most thoroughly documented signature-stick design story in MetalForge's database..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -60,11 +60,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 5. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Vic Firth Charlie Benante Signature — thrash's precision-built stick
 **Why ranked here:** Charlie Benante's Vic Firth signature sticks are voiced for the precise, cutting articulation his skank-beat-driven Anthrax thrash patterns require, a natural extension of the left-handed-on-a-right-handed-kit technique that has defined his career-long approach to the instrument. Paired with his own Tama signature snare, the stick documents one of thrash metal's longest-running drummer-manufacturer relationships. Benante earns rank #5 for a signature stick built specifically around thrash's demand for both speed and controlled precision.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: vic firth charlie benante signature — thrash's precision-built stick. Charlie Benante's Vic Firth signature sticks are voiced for the precise, cutting articulation his skank-beat-driven Anthrax thrash patterns require, a natural extension of the left-handed-on-a-right-handed-kit technique that has defined his career-long approach to the instrument. Paired with his own Tama signature snare, the stick documents one of thrash metal's longest-running drummer-manufacturer relationships. Benante earns rank #5 for a signature stick built specifically around thrash's demand for both speed and controlled precision..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #5 for: vic firth charlie benante signature — thrash's precision-built stick. Charlie Benante's Vic Firth signature sticks are voiced for the precise, cutting articulation his skank-beat-driven Anthrax thrash patterns require, a natural extension of the left-handed-on-a-right-handed-kit technique that has defined his career-long approach to the instrument. Paired with his own Tama signature snare, the stick documents one of thrash metal's longest-running drummer-manufacturer relationships. Benante earns rank #5 for a signature stick built specifically around thrash's demand for both speed and controlled precision..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -90,21 +90,21 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 8. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Promark TX5AXW — a modified 5AX profile for Lamb of God's syncopated attack
 **Why ranked here:** Chris Adler has played a Promark TX5AXW Chris Adler Signature stick since signing with Promark in 2008, built on a modified 5AX profile rather than a standard catalog taper, while staying on Mapex Saturn drums throughout Lamb of God's catalog. That single, long-running signature-stick partnership has carried his entire recorded output with the band, from "Ashes of the Wake" through "Wrath." Adler earns rank #8 for a signature stick whose modified-profile design has anchored one drummer-manufacturer relationship for well over a decade.
 
-Chris Adler (Lamb of God) earns rank #8 for: promark tx5axw — a modified 5ax profile for lamb of god's syncopated attack. Chris Adler has played a Promark TX5AXW Chris Adler Signature stick since signing with Promark in 2008, built on a modified 5AX profile rather than a standard catalog taper, while staying on Mapex Saturn drums throughout Lamb of God's catalog. That single, long-running signature-stick partnership has carried his entire recorded output with the band, from "Ashes of the Wake" through "Wrath." Adler earns rank #8 for a signature stick whose modified-profile design has anchored one drummer-manufacturer relationship for well over a decade..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #8 for: promark tx5axw — a modified 5ax profile for lamb of god's syncopated attack. Chris Adler has played a Promark TX5AXW Chris Adler Signature stick since signing with Promark in 2008, built on a modified 5AX profile rather than a standard catalog taper, while staying on Mapex Saturn drums throughout Lamb of God's catalog. That single, long-running signature-stick partnership has carried his entire recorded output with the band, from "Ashes of the Wake" through "Wrath." Adler earns rank #8 for a signature stick whose modified-profile design has anchored one drummer-manufacturer relationship for well over a decade..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
 ### 9. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Vater Jay Weinberg 908 — Slipknot's modern signature stick
 **Why ranked here:** Jay Weinberg's Vater Jay Weinberg 908 signature sticks launched around his 2014 arrival as Slipknot's drummer #1, giving him a personalized model from day one of a high-visibility drum chair rather than years into an established career. He has carried the model forward into his post-Slipknot chapter with Suicidal Tendencies, making it one of the newer signature sticks on this list still in active use. Weinberg earns rank #9 for a signature stick that debuted alongside one of modern metal's highest-profile drum-chair arrivals.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #9 for: vater jay weinberg 908 — slipknot's modern signature stick. Jay Weinberg's Vater Jay Weinberg 908 signature sticks launched around his 2014 arrival as Slipknot's drummer #1, giving him a personalized model from day one of a high-visibility drum chair rather than years into an established career. He has carried the model forward into his post-Slipknot chapter with Suicidal Tendencies, making it one of the newer signature sticks on this list still in active use. Weinberg earns rank #9 for a signature stick that debuted alongside one of modern metal's highest-profile drum-chair arrivals..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #9 for: vater jay weinberg 908 — slipknot's modern signature stick. Jay Weinberg's Vater Jay Weinberg 908 signature sticks launched around his 2014 arrival as Slipknot's drummer #1, giving him a personalized model from day one of a high-visibility drum chair rather than years into an established career. He has carried the model forward into his post-Slipknot chapter with Suicidal Tendencies, making it one of the newer signature sticks on this list still in active use. Weinberg earns rank #9 for a signature stick that debuted alongside one of modern metal's highest-profile drum-chair arrivals..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -142,4 +142,4 @@ A: No — Tomas Haake's signature stick comes from Wincent, a Swedish boutique p
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

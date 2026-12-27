@@ -1,6 +1,6 @@
 # 10 Best Live Metal Drummers of All Time — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-live-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/best-live-metal-drummers)
 
 ---
 
@@ -44,11 +44,11 @@ Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Marathon setlists and fan-curated live spectacle
 **Why ranked here:** Mike Portnoy built his reputation on live endurance and generosity toward the audience, anchoring Dream Theater sets that regularly stretched past three hours, including entire fan-voted setlists and full album performances played start to finish from memory. His extended live drum solos and willingness to reinterpret material on the fly across decades of touring with Dream Theater, Liquid Tension Experiment, and The Winery Dogs established him as progressive metal's definitive live workhorse.
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #2 for: marathon setlists and fan-curated live spectacle. Mike Portnoy built his reputation on live endurance and generosity toward the audience, anchoring Dream Theater sets that regularly stretched past three hours, including entire fan-voted setlists and full album performances played start to finish from memory. His extended live drum solos and willingness to reinterpret material on the fly across decades of touring with Dream Theater, Liquid Tension Experiment, and The Winery Dogs established him as progressive metal's definitive live workhorse..
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #2 for: marathon setlists and fan-curated live spectacle. Mike Portnoy built his reputation on live endurance and generosity toward the audience, anchoring Dream Theater sets that regularly stretched past three hours, including entire fan-voted setlists and full album performances played start to finish from memory. His extended live drum solos and willingness to reinterpret material on the fly across decades of touring with Dream Theater, Liquid Tension Experiment, and The Winery Dogs established him as progressive metal's definitive live workhorse..
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -74,21 +74,21 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 5. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Slayer's raw, pit-igniting live intensity
 **Why ranked here:** Dave Lombardo's live performances with Slayer carried a raw physical intensity that studio recordings only partially captured — his thrash-defining speed and aggression translated directly into some of metal's most notoriously chaotic live crowds and mosh pits. Across Slayer's classic lineup era and reunion tours, Lombardo's ability to sustain blistering tempos while feeding off crowd energy helped define what an unrelentingly intense thrash metal live show should feel like.
 
-Dave Lombardo (Slayer) earns rank #5 for: slayer's raw, pit-igniting live intensity. Dave Lombardo's live performances with Slayer carried a raw physical intensity that studio recordings only partially captured — his thrash-defining speed and aggression translated directly into some of metal's most notoriously chaotic live crowds and mosh pits. Across Slayer's classic lineup era and reunion tours, Lombardo's ability to sustain blistering tempos while feeding off crowd energy helped define what an unrelentingly intense thrash metal live show should feel like..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #5 for: slayer's raw, pit-igniting live intensity. Dave Lombardo's live performances with Slayer carried a raw physical intensity that studio recordings only partially captured — his thrash-defining speed and aggression translated directly into some of metal's most notoriously chaotic live crowds and mosh pits. Across Slayer's classic lineup era and reunion tours, Lombardo's ability to sustain blistering tempos while feeding off crowd energy helped define what an unrelentingly intense thrash metal live show should feel like..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 6. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's unerring live precision
 **Why ranked here:** Gene Hoglan earned the nickname "The Atomic Clock" for a live consistency so exact it's frequently compared to a metronome, sustaining extreme metal's demanding tempos across decades of touring with Dark Angel, Death, Testament, and Dethklok. That reputation for metronomic reliability under the physical strain of touring makes him a benchmark for what live precision means in extreme metal specifically.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #6 for: the atomic clock's unerring live precision. Gene Hoglan earned the nickname "The Atomic Clock" for a live consistency so exact it's frequently compared to a metronome, sustaining extreme metal's demanding tempos across decades of touring with Dark Angel, Death, Testament, and Dethklok. That reputation for metronomic reliability under the physical strain of touring makes him a benchmark for what live precision means in extreme metal specifically..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #6 for: the atomic clock's unerring live precision. Gene Hoglan earned the nickname "The Atomic Clock" for a live consistency so exact it's frequently compared to a metronome, sustaining extreme metal's demanding tempos across decades of touring with Dark Angel, Death, Testament, and Dethklok. That reputation for metronomic reliability under the physical strain of touring makes him a benchmark for what live precision means in extreme metal specifically..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -124,11 +124,11 @@ Full drummer profile: [Mikkey Dee on MetalForge](https://metalforge.io/drummer/m
 
 ### 10. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax's high-energy Big Four-era live presence
 **Why ranked here:** Charlie Benante's energetic, engaging live presence with Anthrax across the thrash-defining "Big Four" touring era paired technical thrash drumming with genuine stage charisma, helping Anthrax hold its own alongside Metallica, Slayer, and Megadeth on some of metal's largest live bills. His sustained touring energy across four decades with Anthrax underscores live stamina as a defining trait alongside technical skill.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #10 for: anthrax's high-energy big four-era live presence. Charlie Benante's energetic, engaging live presence with Anthrax across the thrash-defining "Big Four" touring era paired technical thrash drumming with genuine stage charisma, helping Anthrax hold its own alongside Metallica, Slayer, and Megadeth on some of metal's largest live bills. His sustained touring energy across four decades with Anthrax underscores live stamina as a defining trait alongside technical skill..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #10 for: anthrax's high-energy big four-era live presence. Charlie Benante's energetic, engaging live presence with Anthrax across the thrash-defining "Big Four" touring era paired technical thrash drumming with genuine stage charisma, helping Anthrax hold its own alongside Metallica, Slayer, and Megadeth on some of metal's largest live bills. His sustained touring energy across four decades with Anthrax underscores live stamina as a defining trait alongside technical skill..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -172,4 +172,4 @@ A: Nicko McBrain (Iron Maiden) and Mikkey Dee (Motörhead/Scorpions) are frequen
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Post-Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/post-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/post-metal-drummers)
 
 ---
 
@@ -14,7 +14,7 @@ The most important post-metal drummers and closely related atmospheric percussio
 
 ## Rankings
 
-Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Brann Dailor, Martin Lopez, Drummer #62, Mario Duplantier, Tomas Haake, and more.
+Ranked by documented performance records, genre-defining influence, and technical contribution. Top entries: Brann Dailor, Martin Lopez, Martin Axenrot, Mario Duplantier, Tomas Haake, and more.
 
 ### 1. Brann Dailor
 
@@ -36,13 +36,15 @@ Martin Lopez (Soen / ex-Opeth) earns rank #2 for: opeth's progressive death meta
 
 Full drummer profile: [Martin Lopez on MetalForge](https://metalforge.io/drummer/martin-lopez)
 
-### 3. Drummer #62
+### 3. Martin Axenrot
 
-**Band:** Unknown
+**Band:** ex-Opeth / Bloodbath
 **Highlight:** Opeth's continued dynamic-precision legacy since 2006
 **Why ranked here:** Martin Axenrot has driven Opeth since replacing Martin Lopez mid-tour in 2006, sustaining the band's dynamic, atmosphere-driven progressive death metal through "Watershed," "Heritage," and "Pale Communion" — the same wide-dynamic-range playing post-metal's slow-building compositions require
 
-Drummer #62 (Unknown) earns rank #3 for: opeth's continued dynamic-precision legacy since 2006. Martin Axenrot has driven Opeth since replacing Martin Lopez mid-tour in 2006, sustaining the band's dynamic, atmosphere-driven progressive death metal through "Watershed," "Heritage," and "Pale Communion" — the same wide-dynamic-range playing post-metal's slow-building compositions require.
+Martin Axenrot (ex-Opeth / Bloodbath) earns rank #3 for: opeth's continued dynamic-precision legacy since 2006. Martin Axenrot has driven Opeth since replacing Martin Lopez mid-tour in 2006, sustaining the band's dynamic, atmosphere-driven progressive death metal through "Watershed," "Heritage," and "Pale Communion" — the same wide-dynamic-range playing post-metal's slow-building compositions require.
+
+Full drummer profile: [Martin Axenrot on MetalForge](https://metalforge.io/drummer/martin-axenrot)
 
 ### 4. Mario Duplantier
 
@@ -148,4 +150,4 @@ A: Post-metal drummers need gear that performs across an unusually wide dynamic 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

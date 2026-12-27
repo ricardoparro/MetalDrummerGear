@@ -1,6 +1,6 @@
 # Top 10 Melodic Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-19 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/melodic-death-metal-drummers)
 
 ---
 
@@ -58,11 +58,11 @@ Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drumm
 
 ### 5. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's technical-melodic death metal precision
 **Why ranked here:** Hannes Grossmann's work with Obscura and Necrophagist brings conservatory-grade technical proficiency to death metal's melodic, compositionally ambitious wing — classical music influences combined with extreme metal precision that expands what melodic death metal drumming can technically achieve
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #5 for: obscura's technical-melodic death metal precision. Hannes Grossmann's work with Obscura and Necrophagist brings conservatory-grade technical proficiency to death metal's melodic, compositionally ambitious wing — classical music influences combined with extreme metal precision that expands what melodic death metal drumming can technically achieve.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #5 for: obscura's technical-melodic death metal precision. Hannes Grossmann's work with Obscura and Necrophagist brings conservatory-grade technical proficiency to death metal's melodic, compositionally ambitious wing — classical music influences combined with extreme metal precision that expands what melodic death metal drumming can technically achieve.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -78,11 +78,11 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 7. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Lamb of God's groove-death hybrid architect
 **Why ranked here:** Chris Adler's precision double bass drumming and innovative groove patterns on "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's groove-death hybrid — a distinctly American answer to Gothenburg melodic death metal's riff-driven rhythmic vocabulary
 
-Chris Adler (Lamb of God) earns rank #7 for: lamb of god's groove-death hybrid architect. Chris Adler's precision double bass drumming and innovative groove patterns on "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's groove-death hybrid — a distinctly American answer to Gothenburg melodic death metal's riff-driven rhythmic vocabulary.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #7 for: lamb of god's groove-death hybrid architect. Chris Adler's precision double bass drumming and innovative groove patterns on "Ashes of the Wake" and "Sacrament" helped define the New Wave of American Heavy Metal's groove-death hybrid — a distinctly American answer to Gothenburg melodic death metal's riff-driven rhythmic vocabulary.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -98,11 +98,11 @@ Full drummer profile: [George Kollias on MetalForge](https://metalforge.io/drumm
 
 ### 9. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's foundational death metal precision
 **Why ranked here:** Gene Hoglan's metronomic timing across Death, Testament, and Dethklok established the technical, compositionally disciplined death metal drumming standard that melodic death metal's Scandinavian pioneers built their own riff-locked precision on top of
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #9 for: the atomic clock's foundational death metal precision. Gene Hoglan's metronomic timing across Death, Testament, and Dethklok established the technical, compositionally disciplined death metal drumming standard that melodic death metal's Scandinavian pioneers built their own riff-locked precision on top of.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #9 for: the atomic clock's foundational death metal precision. Gene Hoglan's metronomic timing across Death, Testament, and Dethklok established the technical, compositionally disciplined death metal drumming standard that melodic death metal's Scandinavian pioneers built their own riff-locked precision on top of.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -150,4 +150,4 @@ A: Melodic death metal drummers favor gear built for both riff-locked precision 
 
 ---
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

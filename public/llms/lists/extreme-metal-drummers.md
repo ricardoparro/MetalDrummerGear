@@ -1,6 +1,6 @@
 # Top 10 Extreme Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-25 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/extreme-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/extreme-metal-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** The death metal double bass originator
 **Why ranked here:** Pete Sandoval's Morbid Angel work on "Altars of Madness" invented the extreme metal double bass template — every death and black metal drummer who followed owes a direct debt to his pioneering fury
 
-Pete Sandoval (Morbid Angel) earns rank #3 for: the death metal double bass originator. Pete Sandoval's Morbid Angel work on "Altars of Madness" invented the extreme metal double bass template — every death and black metal drummer who followed owes a direct debt to his pioneering fury.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #3 for: the death metal double bass originator. Pete Sandoval's Morbid Angel work on "Altars of Madness" invented the extreme metal double bass template — every death and black metal drummer who followed owes a direct debt to his pioneering fury.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -78,21 +78,21 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 ### 7. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Brutal death metal and grindcore fury
 **Why ranked here:** Kevin Talley's work with Dying Fetus and Misery Index represents brutal death metal at its most punishing — his ability to sustain extreme grindcore tempos while maintaining groove is unmatched in the underground
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #7 for: brutal death metal and grindcore fury. Kevin Talley's work with Dying Fetus and Misery Index represents brutal death metal at its most punishing — his ability to sustain extreme grindcore tempos while maintaining groove is unmatched in the underground.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #7 for: brutal death metal and grindcore fury. Kevin Talley's work with Dying Fetus and Misery Index represents brutal death metal at its most punishing — his ability to sustain extreme grindcore tempos while maintaining groove is unmatched in the underground.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
 ### 8. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Technical death metal's surgical architect
 **Why ranked here:** Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most precise extreme drumming — surgical note placement at extreme speeds is his hallmark
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #8 for: technical death metal's surgical architect. Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most precise extreme drumming — surgical note placement at extreme speeds is his hallmark.
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #8 for: technical death metal's surgical architect. Hannes Grossmann's work with Necrophagist and Obscura represents technical death metal's most precise extreme drumming — surgical note placement at extreme speeds is his hallmark.
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
@@ -141,4 +141,4 @@ A: Extreme metal drummers use several distinct blast beat techniques: (1) the tr
 
 ---
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

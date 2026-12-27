@@ -1,6 +1,6 @@
 # Top 10 Slam Death Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/slam-death-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/slam-death-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus's groove-and-blast breakdown architect
 **Why ranked here:** Kevin Talley's 1998–2002 tenure in Dying Fetus helped forge the groove-heavy, breakdown-driven template — chugging palm-mutes exploding into sudden blast-beat bursts — that slam death metal's modern generation builds on, a lineage he extended through later stints in Six Feet Under and Suffocation. Kevin Talley earns rank #1 as the genre's most direct working credit currently in MetalForge's database.
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #1 for: dying fetus's groove-and-blast breakdown architect. Kevin Talley's 1998–2002 tenure in Dying Fetus helped forge the groove-heavy, breakdown-driven template — chugging palm-mutes exploding into sudden blast-beat bursts — that slam death metal's modern generation builds on, a lineage he extended through later stints in Six Feet Under and Suffocation. Kevin Talley earns rank #1 as the genre's most direct working credit currently in MetalForge's database..
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #1 for: dying fetus's groove-and-blast breakdown architect. Kevin Talley's 1998–2002 tenure in Dying Fetus helped forge the groove-heavy, breakdown-driven template — chugging palm-mutes exploding into sudden blast-beat bursts — that slam death metal's modern generation builds on, a lineage he extended through later stints in Six Feet Under and Suffocation. Kevin Talley earns rank #1 as the genre's most direct working credit currently in MetalForge's database..
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -68,41 +68,43 @@ Full drummer profile: [Flo Mounier on MetalForge](https://metalforge.io/drummer/
 
 ### 6. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Blast beat vocabulary's founding architect
 **Why ranked here:** Pete Sandoval pioneered and perfected the gravity blast technique with Morbid Angel in the late 1980s, inventing the blast beat vocabulary that every modern slam death metal drummer still deploys between breakdown sections. Pete Sandoval earns rank #6 as the foundational figure whose technique underpins the entire extreme death metal drumming lineage slam grew out of.
 
-Pete Sandoval (Morbid Angel) earns rank #6 for: blast beat vocabulary's founding architect. Pete Sandoval pioneered and perfected the gravity blast technique with Morbid Angel in the late 1980s, inventing the blast beat vocabulary that every modern slam death metal drummer still deploys between breakdown sections. Pete Sandoval earns rank #6 as the foundational figure whose technique underpins the entire extreme death metal drumming lineage slam grew out of..
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #6 for: blast beat vocabulary's founding architect. Pete Sandoval pioneered and perfected the gravity blast technique with Morbid Angel in the late 1980s, inventing the blast beat vocabulary that every modern slam death metal drummer still deploys between breakdown sections. Pete Sandoval earns rank #6 as the foundational figure whose technique underpins the entire extreme death metal drumming lineage slam grew out of..
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 7. Tim Yeung
 
-**Band:** Morbid Angel / Hate Eternal / Vital Remains
+**Band:** As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal
 **Highlight:** Morbid Angel and Hate Eternal's relentless extremity
 **Why ranked here:** Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision needed to snap cleanly into slower, groove-locked sections — the same speed-to-groove control slam death metal's breakdown-driven songwriting demands. Tim Yeung earns rank #7 for extreme death metal versatility across three of the genre's most technically demanding bands.
 
-Tim Yeung (Morbid Angel / Hate Eternal / Vital Remains) earns rank #7 for: morbid angel and hate eternal's relentless extremity. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision needed to snap cleanly into slower, groove-locked sections — the same speed-to-groove control slam death metal's breakdown-driven songwriting demands. Tim Yeung earns rank #7 for extreme death metal versatility across three of the genre's most technically demanding bands..
+Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal) earns rank #7 for: morbid angel and hate eternal's relentless extremity. Tim Yeung's work across Morbid Angel, Hate Eternal, and Vital Remains combines blistering blast beat endurance with the precision needed to snap cleanly into slower, groove-locked sections — the same speed-to-groove control slam death metal's breakdown-driven songwriting demands. Tim Yeung earns rank #7 for extreme death metal versatility across three of the genre's most technically demanding bands..
 
 Full drummer profile: [Tim Yeung on MetalForge](https://metalforge.io/drummer/tim-yeung)
 
 ### 8. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock's metronomic breakdown discipline
 **Why ranked here:** Gene Hoglan's nickname, "The Atomic Clock," reflects a metronomic precision on Death's catalog that lets tempo changes — including sudden drops into crushing, tom-driven grooves — land with mechanical accuracy, a discipline slam death metal's breakdown transitions depend on. Gene Hoglan earns rank #8 for a technical foundation that directly serves slam's groove-and-blast songwriting structure.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #8 for: the atomic clock's metronomic breakdown discipline. Gene Hoglan's nickname, "The Atomic Clock," reflects a metronomic precision on Death's catalog that lets tempo changes — including sudden drops into crushing, tom-driven grooves — land with mechanical accuracy, a discipline slam death metal's breakdown transitions depend on. Gene Hoglan earns rank #8 for a technical foundation that directly serves slam's groove-and-blast songwriting structure..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #8 for: the atomic clock's metronomic breakdown discipline. Gene Hoglan's nickname, "The Atomic Clock," reflects a metronomic precision on Death's catalog that lets tempo changes — including sudden drops into crushing, tom-driven grooves — land with mechanical accuracy, a discipline slam death metal's breakdown transitions depend on. Gene Hoglan earns rank #8 for a technical foundation that directly serves slam's groove-and-blast songwriting structure..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
-### 9. Drummer #61
+### 9. Isaac Lamb
 
-**Band:** Unknown
+**Band:** Kublai Khan TX
 **Highlight:** Beatdown hardcore's breakdown-first groove philosophy
 **Why ranked here:** Isaac Lamb has powered beatdown hardcore band Kublai Khan TX since 2009, his crushing breakdowns and devastating groove-first timing built around the same principle slam death metal drumming depends on: the breakdown, not the blast beat, is the genre's emotional payoff. Isaac Lamb earns rank #9 for demonstrating slam's breakdown-first philosophy translates directly into hardcore's own groove-and-mosh vocabulary.
 
-Drummer #61 (Unknown) earns rank #9 for: beatdown hardcore's breakdown-first groove philosophy. Isaac Lamb has powered beatdown hardcore band Kublai Khan TX since 2009, his crushing breakdowns and devastating groove-first timing built around the same principle slam death metal drumming depends on: the breakdown, not the blast beat, is the genre's emotional payoff. Isaac Lamb earns rank #9 for demonstrating slam's breakdown-first philosophy translates directly into hardcore's own groove-and-mosh vocabulary..
+Isaac Lamb (Kublai Khan TX) earns rank #9 for: beatdown hardcore's breakdown-first groove philosophy. Isaac Lamb has powered beatdown hardcore band Kublai Khan TX since 2009, his crushing breakdowns and devastating groove-first timing built around the same principle slam death metal drumming depends on: the breakdown, not the blast beat, is the genre's emotional payoff. Isaac Lamb earns rank #9 for demonstrating slam's breakdown-first philosophy translates directly into hardcore's own groove-and-mosh vocabulary..
+
+Full drummer profile: [Isaac Lamb on MetalForge](https://metalforge.io/drummer/isaac-lamb)
 
 ### 10. Daray
 
@@ -148,4 +150,4 @@ A: Suffocation is widely credited as slam death metal's founding influence, its 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers of the 1980s — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/80s-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/80s-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** The definitive thrash drumming standard-bearer
 **Why ranked here:** Dave Lombardo's Reign in Blood (1986) remains the most influential 80s metal drumming document — his Latin-infused double bass fury set a benchmark that every thrash drummer since has measured against
 
-Dave Lombardo (Slayer) earns rank #2 for: the definitive thrash drumming standard-bearer. Dave Lombardo's Reign in Blood (1986) remains the most influential 80s metal drumming document — his Latin-infused double bass fury set a benchmark that every thrash drummer since has measured against.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #2 for: the definitive thrash drumming standard-bearer. Dave Lombardo's Reign in Blood (1986) remains the most influential 80s metal drumming document — his Latin-infused double bass fury set a benchmark that every thrash drummer since has measured against.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -48,41 +48,41 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 4. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** The Atomic Clock — Dark Angel's technical hammer
 **Why ranked here:** Gene Hoglan's performance on Dark Angel's Darkness Descends (1986) set a new technical ceiling for thrash drumming, earning the "Atomic Clock" nickname through metronomic precision at speeds most drummers couldn't approach
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #4 for: the atomic clock — dark angel's technical hammer. Gene Hoglan's performance on Dark Angel's Darkness Descends (1986) set a new technical ceiling for thrash drumming, earning the "Atomic Clock" nickname through metronomic precision at speeds most drummers couldn't approach.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #4 for: the atomic clock — dark angel's technical hammer. Gene Hoglan's performance on Dark Angel's Darkness Descends (1986) set a new technical ceiling for thrash drumming, earning the "Atomic Clock" nickname through metronomic precision at speeds most drummers couldn't approach.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 5. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** East Coast thrash's founding architect
 **Why ranked here:** Charlie Benante defined East Coast thrash through Fistful of Metal, Spreading the Disease, Among the Living, and State of Euphoria — Anthrax's signature blend of speed and punk energy starts and ends with his kit
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: east coast thrash's founding architect. Charlie Benante defined East Coast thrash through Fistful of Metal, Spreading the Disease, Among the Living, and State of Euphoria — Anthrax's signature blend of speed and punk energy starts and ends with his kit.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #5 for: east coast thrash's founding architect. Charlie Benante defined East Coast thrash through Fistful of Metal, Spreading the Disease, Among the Living, and State of Euphoria — Anthrax's signature blend of speed and punk energy starts and ends with his kit.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 6. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Death metal double bass pioneer
 **Why ranked here:** Pete Sandoval's debut on Morbid Angel's Altars of Madness (1989) invented the extreme death metal double bass template — a drummer who had never played double bass before joining the band, then redefined what was possible
 
-Pete Sandoval (Morbid Angel) earns rank #6 for: death metal double bass pioneer. Pete Sandoval's debut on Morbid Angel's Altars of Madness (1989) invented the extreme death metal double bass template — a drummer who had never played double bass before joining the band, then redefined what was possible.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #6 for: death metal double bass pioneer. Pete Sandoval's debut on Morbid Angel's Altars of Madness (1989) invented the extreme death metal double bass template — a drummer who had never played double bass before joining the band, then redefined what was possible.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 7. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** Heavy metal's founding father
 **Why ranked here:** Bill Ward's jazz-influenced, doom-laden rhythms on Black Sabbath's 80s work set the gravitational centre around which all metal drumming orbited — a swing-meets-doom combination no drummer has successfully replicated
 
-Bill Ward (Black Sabbath) earns rank #7 for: heavy metal's founding father. Bill Ward's jazz-influenced, doom-laden rhythms on Black Sabbath's 80s work set the gravitational centre around which all metal drumming orbited — a swing-meets-doom combination no drummer has successfully replicated.
+Bill Ward (ex-Black Sabbath) earns rank #7 for: heavy metal's founding father. Bill Ward's jazz-influenced, doom-laden rhythms on Black Sabbath's 80s work set the gravitational centre around which all metal drumming orbited — a swing-meets-doom combination no drummer has successfully replicated.
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -98,21 +98,21 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Brazilian thrash's explosive emergence
 **Why ranked here:** Igor Cavalera powered Sepultura's savage ascent through Morbid Visions, Schizophrenia, and Beneath the Remains — introducing a raw, aggressive thrash-death hybrid that announced Brazil's arrival on the global extreme metal stage
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #9 for: brazilian thrash's explosive emergence. Igor Cavalera powered Sepultura's savage ascent through Morbid Visions, Schizophrenia, and Beneath the Remains — introducing a raw, aggressive thrash-death hybrid that announced Brazil's arrival on the global extreme metal stage.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #9 for: brazilian thrash's explosive emergence. Igor Cavalera powered Sepultura's savage ascent through Morbid Visions, Schizophrenia, and Beneath the Remains — introducing a raw, aggressive thrash-death hybrid that announced Brazil's arrival on the global extreme metal stage.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 10. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** Progressive metal's technical dawn
 **Why ranked here:** Mike Portnoy's Dream Theater debut on When Dream and Day Unite (1989) announced prog metal's arrival with time-signature complexity and technical ambition that would define the genre for the next two decades
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #10 for: progressive metal's technical dawn. Mike Portnoy's Dream Theater debut on When Dream and Day Unite (1989) announced prog metal's arrival with time-signature complexity and technical ambition that would define the genre for the next two decades.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #10 for: progressive metal's technical dawn. Mike Portnoy's Dream Theater debut on When Dream and Day Unite (1989) announced prog metal's arrival with time-signature complexity and technical ambition that would define the genre for the next two decades.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -141,4 +141,4 @@ A: The most influential 80s metal drumming albums include: Metallica's Master of
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

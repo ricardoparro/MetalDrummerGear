@@ -1,6 +1,6 @@
 # Top 10 Fastest Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/fastest-metal-drummers)
 
 ---
 
@@ -38,11 +38,11 @@ Full drummer profile: [Inferno on MetalForge](https://metalforge.io/drummer/infe
 
 ### 3. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Pioneer of hyper-speed drumming
 **Why ranked here:** Set the standard for death metal speed in the 80s
 
-Pete Sandoval (Morbid Angel) earns rank #3 for: pioneer of hyper-speed drumming. Set the standard for death metal speed in the 80s.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #3 for: pioneer of hyper-speed drumming. Set the standard for death metal speed in the 80s.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
@@ -68,21 +68,21 @@ Full drummer profile: [Mario Duplantier on MetalForge](https://metalforge.io/dru
 
 ### 6. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Modern speed king
 **Why ranked here:** Sepultura's powerhouse with incredible stamina
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #6 for: modern speed king. Sepultura's powerhouse with incredible stamina.
+Eloy Casagrande (Slipknot) earns rank #6 for: modern speed king. Sepultura's powerhouse with incredible stamina.
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
 ### 7. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Technical death metal precision
 **Why ranked here:** Lamb of God's groove with bursts of speed
 
-Chris Adler (Lamb of God) earns rank #7 for: technical death metal precision. Lamb of God's groove with bursts of speed.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #7 for: technical death metal precision. Lamb of God's groove with bursts of speed.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Hellhammer on MetalForge](https://metalforge.io/drummer/h
 
 ### 9. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Progressive speed machine
 **Why ranked here:** Trivium's technical prowess and speed
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #9 for: progressive speed machine. Trivium's technical prowess and speed.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #9 for: progressive speed machine. Trivium's technical prowess and speed.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -116,13 +116,15 @@ Art Cruz (Lamb of God) earns rank #10 for: thrash revival speed. Lamb of God's n
 
 Full drummer profile: [Art Cruz on MetalForge](https://metalforge.io/drummer/art-cruz)
 
-### 11. Drummer #71
+### 11. John Longstreth
 
-**Band:** Unknown
+**Band:** Origin
 **Highlight:** Pioneered double-stroke bass drum technique
 **Why ranked here:** Origin/Angelcorpse speed specialist credited with the one-handed drum roll
 
-Drummer #71 (Unknown) earns rank #11 for: pioneered double-stroke bass drum technique. Origin/Angelcorpse speed specialist credited with the one-handed drum roll.
+John Longstreth (Origin) earns rank #11 for: pioneered double-stroke bass drum technique. Origin/Angelcorpse speed specialist credited with the one-handed drum roll.
+
+Full drummer profile: [John Longstreth on MetalForge](https://metalforge.io/drummer/john-longstreth)
 
 ---
 
@@ -151,4 +153,4 @@ A: Most top-speed drummers rely on lightweight double-bass pedals (Pearl Demon D
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

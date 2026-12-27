@@ -1,6 +1,6 @@
 # Top 10 NWOAHM Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/nwoahm-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/nwoahm-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** NWOAHM's definitive drummer
 **Why ranked here:** Chris Adler's two decades behind Lamb of God's kit defined the New Wave of American Heavy Metal's machine-gun double bass and groove-thrash precision more than any other drummer
 
-Chris Adler (Lamb of God) earns rank #1 for: nwoahm's definitive drummer. Chris Adler's two decades behind Lamb of God's kit defined the New Wave of American Heavy Metal's machine-gun double bass and groove-thrash precision more than any other drummer.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #1 for: nwoahm's definitive drummer. Chris Adler's two decades behind Lamb of God's kit defined the New Wave of American Heavy Metal's machine-gun double bass and groove-thrash precision more than any other drummer.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 4. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Alternative-groove crossover power
 **Why ranked here:** Shannon Larkin's Godsmack grooves gave the New Wave of American Heavy Metal its radio-ready commercial muscle without sacrificing double bass aggression
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #4 for: alternative-groove crossover power. Shannon Larkin's Godsmack grooves gave the New Wave of American Heavy Metal its radio-ready commercial muscle without sacrificing double bass aggression.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #4 for: alternative-groove crossover power. Shannon Larkin's Godsmack grooves gave the New Wave of American Heavy Metal its radio-ready commercial muscle without sacrificing double bass aggression.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Brann Dailor on MetalForge](https://metalforge.io/drummer
 
 ### 6. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** Shadows Fall's NWOAHM engine
 **Why ranked here:** Jason Bittner's explosive energy and precise double bass with Shadows Fall made them one of the New Wave of American Heavy Metal's most influential bridge bands between thrash and metalcore
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #6 for: shadows fall's nwoahm engine. Jason Bittner's explosive energy and precise double bass with Shadows Fall made them one of the New Wave of American Heavy Metal's most influential bridge bands between thrash and metalcore.
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #6 for: shadows fall's nwoahm engine. Jason Bittner's explosive energy and precise double bass with Shadows Fall made them one of the New Wave of American Heavy Metal's most influential bridge bands between thrash and metalcore.
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
@@ -88,11 +88,11 @@ Full drummer profile: [Travis Orbin on MetalForge](https://metalforge.io/drummer
 
 ### 8. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Trivium's technical NWOAHM showcase
 **Why ranked here:** Alex Bent brought technical death metal precision to Trivium's NWOAHM-adjacent thrash-metalcore sound, demonstrating the movement's technical ceiling
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #8 for: trivium's technical nwoahm showcase. Alex Bent brought technical death metal precision to Trivium's NWOAHM-adjacent thrash-metalcore sound, demonstrating the movement's technical ceiling.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #8 for: trivium's technical nwoahm showcase. Alex Bent brought technical death metal precision to Trivium's NWOAHM-adjacent thrash-metalcore sound, demonstrating the movement's technical ceiling.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -108,11 +108,11 @@ Full drummer profile: [Nick Augusto on MetalForge](https://metalforge.io/drummer
 
 ### 10. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** The thrash veteran who bridged eras
 **Why ranked here:** Charlie Benante's Anthrax pedigree and later Pantera reunion stint connect classic thrash metal directly to the groove-driven sound NWOAHM bands built their identity on
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #10 for: the thrash veteran who bridged eras. Charlie Benante's Anthrax pedigree and later Pantera reunion stint connect classic thrash metal directly to the groove-driven sound NWOAHM bands built their identity on.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #10 for: the thrash veteran who bridged eras. Charlie Benante's Anthrax pedigree and later Pantera reunion stint connect classic thrash metal directly to the groove-driven sound NWOAHM bands built their identity on.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -144,4 +144,4 @@ A: NWOAHM drumming leans more heavily on thrash metal speed and groove metal wei
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

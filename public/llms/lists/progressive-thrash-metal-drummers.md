@@ -1,6 +1,6 @@
 # Top 10 Progressive Thrash Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-thrash-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/progressive-thrash-metal-drummers)
 
 ---
 
@@ -18,21 +18,21 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Death's pivot from death metal into progressive thrash-death
 **Why ranked here:** Gene Hoglan's drumming on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995) helped pivot the band from straightforward death metal into progressive thrash-death territory — odd-time signatures, jazz-informed fills, and compositional ambition layered over thrash-derived speed. Gene Hoglan earns rank #1 for helping define progressive thrash's death-metal-adjacent wing at its most influential.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #1 for: death's pivot from death metal into progressive thrash-death. Gene Hoglan's drumming on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995) helped pivot the band from straightforward death metal into progressive thrash-death territory — odd-time signatures, jazz-informed fills, and compositional ambition layered over thrash-derived speed. Gene Hoglan earns rank #1 for helping define progressive thrash's death-metal-adjacent wing at its most influential..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #1 for: death's pivot from death metal into progressive thrash-death. Gene Hoglan's drumming on Death's "Individual Thought Patterns" (1993) and "Symbolic" (1995) helped pivot the band from straightforward death metal into progressive thrash-death territory — odd-time signatures, jazz-informed fills, and compositional ambition layered over thrash-derived speed. Gene Hoglan earns rank #1 for helping define progressive thrash's death-metal-adjacent wing at its most influential..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 2. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Death and Control Denied's progressive thrash peak
 **Why ranked here:** Richard Christy's work on Death's "The Sound of Perseverance" (1998) and Control Denied's "The Fragile Art of Existence" pushed progressive thrash-death songwriting toward its most compositionally demanding extreme, combining thrash-rooted aggression with prog metal's structural complexity. Richard Christy earns rank #2 for closing out Chuck Schuldiner's progressive thrash-death catalog at its technical peak.
 
-Richard Christy (Death / Iced Earth) earns rank #2 for: death and control denied's progressive thrash peak. Richard Christy's work on Death's "The Sound of Perseverance" (1998) and Control Denied's "The Fragile Art of Existence" pushed progressive thrash-death songwriting toward its most compositionally demanding extreme, combining thrash-rooted aggression with prog metal's structural complexity. Richard Christy earns rank #2 for closing out Chuck Schuldiner's progressive thrash-death catalog at its technical peak..
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #2 for: death and control denied's progressive thrash peak. Richard Christy's work on Death's "The Sound of Perseverance" (1998) and Control Denied's "The Fragile Art of Existence" pushed progressive thrash-death songwriting toward its most compositionally demanding extreme, combining thrash-rooted aggression with prog metal's structural complexity. Richard Christy earns rank #2 for closing out Chuck Schuldiner's progressive thrash-death catalog at its technical peak..
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Dirk Verbeuren on MetalForge](https://metalforge.io/drumm
 
 ### 4. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax's syncopated, structurally complex thrash
 **Why ranked here:** Charlie Benante's Anthrax drumming on "Persistence of Time" (1990) incorporates unusual syncopation and structurally complex arrangements beyond straight-ahead thrash aggression, part of the East Coast thrash scene's own push toward compositional ambition that paralleled progressive thrash's West Coast and European developments. Charlie Benante earns rank #4 for New York thrash's most technically progressive songwriting.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #4 for: anthrax's syncopated, structurally complex thrash. Charlie Benante's Anthrax drumming on "Persistence of Time" (1990) incorporates unusual syncopation and structurally complex arrangements beyond straight-ahead thrash aggression, part of the East Coast thrash scene's own push toward compositional ambition that paralleled progressive thrash's West Coast and European developments. Charlie Benante earns rank #4 for New York thrash's most technically progressive songwriting..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #4 for: anthrax's syncopated, structurally complex thrash. Charlie Benante's Anthrax drumming on "Persistence of Time" (1990) incorporates unusual syncopation and structurally complex arrangements beyond straight-ahead thrash aggression, part of the East Coast thrash scene's own push toward compositional ambition that paralleled progressive thrash's West Coast and European developments. Charlie Benante earns rank #4 for New York thrash's most technically progressive songwriting..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -78,41 +78,41 @@ Full drummer profile: [Navene Koperweis on MetalForge](https://metalforge.io/dru
 
 ### 7. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Trivium, Arkaik and Dragonlord — technical thrash-death hybrid
 **Why ranked here:** Alex Bent's work across Trivium, Arkaik, and Dragonlord blends technical death metal precision with thrash and progressive metal influences, the same genre-crossing technicality progressive thrash's modern revival bands build their sound from. Alex Bent earns rank #7 for a versatile technical foundation spanning thrash's progressive and death-metal-adjacent wings.
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #7 for: trivium, arkaik and dragonlord — technical thrash-death hybrid. Alex Bent's work across Trivium, Arkaik, and Dragonlord blends technical death metal precision with thrash and progressive metal influences, the same genre-crossing technicality progressive thrash's modern revival bands build their sound from. Alex Bent earns rank #7 for a versatile technical foundation spanning thrash's progressive and death-metal-adjacent wings..
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #7 for: trivium, arkaik and dragonlord — technical thrash-death hybrid. Alex Bent's work across Trivium, Arkaik, and Dragonlord blends technical death metal precision with thrash and progressive metal influences, the same genre-crossing technicality progressive thrash's modern revival bands build their sound from. Alex Bent earns rank #7 for a versatile technical foundation spanning thrash's progressive and death-metal-adjacent wings..
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
 ### 8. Jason Bittner
 
-**Band:** Shadows Fall / Overkill / Category 7
+**Band:** Shadows Fall / Category 7 / ex-Overkill
 **Highlight:** Shadows Fall and modern Overkill's technical thrash veteran pedigree
 **Why ranked here:** Jason Bittner's career spanning Shadows Fall's melodic-technical thrash-metalcore and, from 2017 to 2024, modern Overkill thrash demonstrates the compositional range progressive thrash demands — veteran thrash chops applied to increasingly structurally ambitious material. Jason Bittner earns rank #8 for bridging old-school thrash technicality with modern progressive songwriting instincts.
 
-Jason Bittner (Shadows Fall / Overkill / Category 7) earns rank #8 for: shadows fall and modern overkill's technical thrash veteran pedigree. Jason Bittner's career spanning Shadows Fall's melodic-technical thrash-metalcore and, from 2017 to 2024, modern Overkill thrash demonstrates the compositional range progressive thrash demands — veteran thrash chops applied to increasingly structurally ambitious material. Jason Bittner earns rank #8 for bridging old-school thrash technicality with modern progressive songwriting instincts..
+Jason Bittner (Shadows Fall / Category 7 / ex-Overkill) earns rank #8 for: shadows fall and modern overkill's technical thrash veteran pedigree. Jason Bittner's career spanning Shadows Fall's melodic-technical thrash-metalcore and, from 2017 to 2024, modern Overkill thrash demonstrates the compositional range progressive thrash demands — veteran thrash chops applied to increasingly structurally ambitious material. Jason Bittner earns rank #8 for bridging old-school thrash technicality with modern progressive songwriting instincts..
 
 Full drummer profile: [Jason Bittner on MetalForge](https://metalforge.io/drummer/jason-bittner)
 
 ### 9. Hannes Grossmann
 
-**Band:** Obscura / Necrophagist
+**Band:** Alkaloid / ex-Obscura / ex-Necrophagist
 **Highlight:** Obscura's classically-trained progressive extremity
 **Why ranked here:** Hannes Grossmann's classical training and technical death metal precision with Obscura and ex-Necrophagist extend progressive thrash's odd-meter, compositionally ambitious vocabulary into technical death metal's own progressive wing, the same virtuosic standard bands like Watchtower and Vektor apply to thrash tempos. Hannes Grossmann earns rank #9 for classically-informed progressive extreme metal precision.
 
-Hannes Grossmann (Obscura / Necrophagist) earns rank #9 for: obscura's classically-trained progressive extremity. Hannes Grossmann's classical training and technical death metal precision with Obscura and ex-Necrophagist extend progressive thrash's odd-meter, compositionally ambitious vocabulary into technical death metal's own progressive wing, the same virtuosic standard bands like Watchtower and Vektor apply to thrash tempos. Hannes Grossmann earns rank #9 for classically-informed progressive extreme metal precision..
+Hannes Grossmann (Alkaloid / ex-Obscura / ex-Necrophagist) earns rank #9 for: obscura's classically-trained progressive extremity. Hannes Grossmann's classical training and technical death metal precision with Obscura and ex-Necrophagist extend progressive thrash's odd-meter, compositionally ambitious vocabulary into technical death metal's own progressive wing, the same virtuosic standard bands like Watchtower and Vektor apply to thrash tempos. Hannes Grossmann earns rank #9 for classically-informed progressive extreme metal precision..
 
 Full drummer profile: [Hannes Grossmann on MetalForge](https://metalforge.io/drummer/hannes-grossmann)
 
 ### 10. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Slayer's technical foundation progressive thrash builds from
 **Why ranked here:** Dave Lombardo's Latin-Cuban-informed double bass technique on Slayer's "Reign in Blood" (1986) set a technical and rhythmic sophistication ceiling that progressive thrash's forward-thinking drummers — from Watchtower's early work through Vektor's modern revival — measure their own compositional ambitions against. Dave Lombardo earns rank #10 as the technical foundation progressive thrash's entire lineage builds from.
 
-Dave Lombardo (Slayer) earns rank #10 for: slayer's technical foundation progressive thrash builds from. Dave Lombardo's Latin-Cuban-informed double bass technique on Slayer's "Reign in Blood" (1986) set a technical and rhythmic sophistication ceiling that progressive thrash's forward-thinking drummers — from Watchtower's early work through Vektor's modern revival — measure their own compositional ambitions against. Dave Lombardo earns rank #10 as the technical foundation progressive thrash's entire lineage builds from..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #10 for: slayer's technical foundation progressive thrash builds from. Dave Lombardo's Latin-Cuban-informed double bass technique on Slayer's "Reign in Blood" (1986) set a technical and rhythmic sophistication ceiling that progressive thrash's forward-thinking drummers — from Watchtower's early work through Vektor's modern revival — measure their own compositional ambitions against. Dave Lombardo earns rank #10 as the technical foundation progressive thrash's entire lineage builds from..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -150,4 +150,4 @@ A: Watchtower is widely credited as progressive thrash's founding band, its mid-
 
 ---
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Speed Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/speed-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/speed-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Slayer's ferocious early speed metal ferocity
 **Why ranked here:** Dave Lombardo's pioneering double bass work on Slayer's "Show No Mercy" and "Haunting the Chapel" established a raw, relentless speed metal ferocity that pushed straight past the genre's tempo ceiling into what became thrash metal
 
-Dave Lombardo (Slayer) earns rank #2 for: slayer's ferocious early speed metal ferocity. Dave Lombardo's pioneering double bass work on Slayer's "Show No Mercy" and "Haunting the Chapel" established a raw, relentless speed metal ferocity that pushed straight past the genre's tempo ceiling into what became thrash metal.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #2 for: slayer's ferocious early speed metal ferocity. Dave Lombardo's pioneering double bass work on Slayer's "Show No Mercy" and "Haunting the Chapel" established a raw, relentless speed metal ferocity that pushed straight past the genre's tempo ceiling into what became thrash metal.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
@@ -48,49 +48,51 @@ Full drummer profile: [Scott Travis on MetalForge](https://metalforge.io/drummer
 
 ### 4. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Dark Angel — "The Fastest Band Alive"
 **Why ranked here:** Gene Hoglan earned his "Atomic Clock" nickname partly through his tenure with Dark Angel, a band billed as "The Fastest Band Alive" that chased speed metal's tempo ceiling to its most extreme conclusion in the mid-to-late 1980s
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #4 for: dark angel — "the fastest band alive". Gene Hoglan earned his "Atomic Clock" nickname partly through his tenure with Dark Angel, a band billed as "The Fastest Band Alive" that chased speed metal's tempo ceiling to its most extreme conclusion in the mid-to-late 1980s.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #4 for: dark angel — "the fastest band alive". Gene Hoglan earned his "Atomic Clock" nickname partly through his tenure with Dark Angel, a band billed as "The Fastest Band Alive" that chased speed metal's tempo ceiling to its most extreme conclusion in the mid-to-late 1980s.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
 ### 5. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax's East Coast speed metal energy
 **Why ranked here:** Charlie Benante joined Anthrax in 1983 and helped define the East Coast's take on speed metal's high-tempo aggression, channeling New York hardcore energy into some of the era's fastest, most technically precise drumming
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #5 for: anthrax's east coast speed metal energy. Charlie Benante joined Anthrax in 1983 and helped define the East Coast's take on speed metal's high-tempo aggression, channeling New York hardcore energy into some of the era's fastest, most technically precise drumming.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #5 for: anthrax's east coast speed metal energy. Charlie Benante joined Anthrax in 1983 and helped define the East Coast's take on speed metal's high-tempo aggression, channeling New York hardcore energy into some of the era's fastest, most technically precise drumming.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
-### 6. Drummer #63
+### 6. Paul Bostaph
 
-**Band:** Unknown
+**Band:** ex-Slayer / Testament
 **Highlight:** Forbidden and Exodus — Bay Area speed metal scene
 **Why ranked here:** Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands
 
-Drummer #63 (Unknown) earns rank #6 for: forbidden and exodus — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
+Paul Bostaph (ex-Slayer / Testament) earns rank #6 for: forbidden and exodus — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
+
+Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 
 ### 7. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's speed metal beginnings
 **Why ranked here:** Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #7 for: sepultura's speed metal beginnings. Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #7 for: sepultura's speed metal beginnings. Igor Cavalera co-founded Sepultura in 1984, and the band's earliest releases, "Bestial Devastation" and "Morbid Visions," were raw speed metal records before Sepultura evolved into one of death-thrash's most influential bands.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 8. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Sepultura's modern speed metal inheritance
 **Why ranked here:** Eloy Casagrande's explosive speed and technical precision since joining Sepultura in 2011 continued the band's speed-metal-rooted legacy, proving the genre's velocity-first DNA remains alive in modern Brazilian thrash
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #8 for: sepultura's modern speed metal inheritance. Eloy Casagrande's explosive speed and technical precision since joining Sepultura in 2011 continued the band's speed-metal-rooted legacy, proving the genre's velocity-first DNA remains alive in modern Brazilian thrash.
+Eloy Casagrande (Slipknot) earns rank #8 for: sepultura's modern speed metal inheritance. Eloy Casagrande's explosive speed and technical precision since joining Sepultura in 2011 continued the band's speed-metal-rooted legacy, proving the genre's velocity-first DNA remains alive in modern Brazilian thrash.
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
@@ -106,11 +108,11 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 10. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Iced Earth's power/speed metal crossover
 **Why ranked here:** Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition
 
-Richard Christy (Death / Iced Earth) earns rank #10 for: iced earth's power/speed metal crossover. Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition.
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #10 for: iced earth's power/speed metal crossover. Richard Christy's work with Iced Earth sits at the crossover between US power metal and speed metal, bringing technical, high-tempo precision to a band whose riffing draws directly on speed metal's velocity-first tradition.
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -148,4 +150,4 @@ A: Speed metal's velocity-first demands favor large, punchy bass drums and stiff
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

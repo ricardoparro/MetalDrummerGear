@@ -1,6 +1,6 @@
 # Top 10 Industrial Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/industrial-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/industrial-metal-drummers)
 
 ---
 
@@ -18,11 +18,11 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Fear Factory's genre-defining mechanical precision
 **Why ranked here:** Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary.
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #1 for: fear factory's genre-defining mechanical precision. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary..
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #1 for: fear factory's genre-defining mechanical precision. Raymond Herrera's programmed-precision drumming with Fear Factory built industrial metal's foundational mechanical template on "Demanufacture" (1995) and "Obsolete" (1998) — click-track-tight blast beats and tempo-locked grooves engineered to sound machine-generated even when performed live, fusing death metal's blast-beat extremity with industrial music's factory-floor rigidity. Raymond Herrera earns rank #1 as the drummer most directly and explicitly associated with industrial metal's mechanical drumming vocabulary..
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
@@ -38,11 +38,11 @@ Full drummer profile: [Tomas Haake on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Lamb of God's precise, mechanically tight double bass
 **Why ranked here:** Chris Adler's drumming on Lamb of God's "Ashes of the Wake" (2004) combines groove metal's syncopated pocket with a tempo-locked, almost surgical double bass precision that shares industrial metal's commitment to mechanical tightness over organic swing. His click-track-level consistency at high tempos gave Lamb of God's New Wave of American Heavy Metal sound a machine-precise foundation that industrial metal's mechanical drumming philosophy directly informed. Chris Adler earns rank #3 for bringing that programmed-feeling rigidity into groove metal's more organic rhythmic vocabulary.
 
-Chris Adler (Lamb of God) earns rank #3 for: lamb of god's precise, mechanically tight double bass. Chris Adler's drumming on Lamb of God's "Ashes of the Wake" (2004) combines groove metal's syncopated pocket with a tempo-locked, almost surgical double bass precision that shares industrial metal's commitment to mechanical tightness over organic swing. His click-track-level consistency at high tempos gave Lamb of God's New Wave of American Heavy Metal sound a machine-precise foundation that industrial metal's mechanical drumming philosophy directly informed. Chris Adler earns rank #3 for bringing that programmed-feeling rigidity into groove metal's more organic rhythmic vocabulary..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #3 for: lamb of god's precise, mechanically tight double bass. Chris Adler's drumming on Lamb of God's "Ashes of the Wake" (2004) combines groove metal's syncopated pocket with a tempo-locked, almost surgical double bass precision that shares industrial metal's commitment to mechanical tightness over organic swing. His click-track-level consistency at high tempos gave Lamb of God's New Wave of American Heavy Metal sound a machine-precise foundation that industrial metal's mechanical drumming philosophy directly informed. Chris Adler earns rank #3 for bringing that programmed-feeling rigidity into groove metal's more organic rhythmic vocabulary..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 6. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Slipknot's continued industrial-tinged precision
 **Why ranked here:** Jay Weinberg inherited Slipknot's drum chair in 2014 and sustained the band's percussion-arsenal, industrial-tinged sound across "We Are Not Your Kind" (2019), bringing his own technically precise, high-energy playing to a rhythmic tradition built on mechanical tightness and factory-floor aggression. His work demonstrates industrial metal's mechanical drumming philosophy continuing to shape 21st-century extreme metal's mainstream wing. Jay Weinberg earns rank #6 for carrying Slipknot's industrial-adjacent percussion tradition into a new generation.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #6 for: slipknot's continued industrial-tinged precision. Jay Weinberg inherited Slipknot's drum chair in 2014 and sustained the band's percussion-arsenal, industrial-tinged sound across "We Are Not Your Kind" (2019), bringing his own technically precise, high-energy playing to a rhythmic tradition built on mechanical tightness and factory-floor aggression. His work demonstrates industrial metal's mechanical drumming philosophy continuing to shape 21st-century extreme metal's mainstream wing. Jay Weinberg earns rank #6 for carrying Slipknot's industrial-adjacent percussion tradition into a new generation..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #6 for: slipknot's continued industrial-tinged precision. Jay Weinberg inherited Slipknot's drum chair in 2014 and sustained the band's percussion-arsenal, industrial-tinged sound across "We Are Not Your Kind" (2019), bringing his own technically precise, high-energy playing to a rhythmic tradition built on mechanical tightness and factory-floor aggression. His work demonstrates industrial metal's mechanical drumming philosophy continuing to shape 21st-century extreme metal's mainstream wing. Jay Weinberg earns rank #6 for carrying Slipknot's industrial-adjacent percussion tradition into a new generation..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -88,11 +88,11 @@ Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/r
 
 ### 8. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Godsmack's industrial-tinged mainstream hard rock weight
 **Why ranked here:** Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production.
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #8 for: godsmack's industrial-tinged mainstream hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production..
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #8 for: godsmack's industrial-tinged mainstream hard rock weight. Shannon Larkin's arena-filling drumming with Godsmack across "Faceless" and "IV" carries a riff-locked, mechanically tight groove that echoes industrial metal's tempo-disciplined foundation, translated into platinum-selling mainstream hard rock. His precise, repetition-driven playing demonstrates industrial metal's machine-precise philosophy reaching commercial audiences well outside the genre's underground origins. Shannon Larkin earns rank #8 for carrying that mechanical tightness into arena-scale rock production..
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
@@ -150,4 +150,4 @@ A: Fear Factory's "Demanufacture" (1995, Raymond Herrera) is the genre's most wi
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

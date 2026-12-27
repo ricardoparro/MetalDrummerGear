@@ -1,6 +1,6 @@
 # Top 10 Metal Drummers with the Longest Active Tenure — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/longest-active-tenure-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/longest-active-tenure-metal-drummers)
 
 ---
 
@@ -54,11 +54,11 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 3. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Every Anthrax studio album for 43 straight years
 **Why ranked here:** Charlie Benante joined Anthrax in 1983 and has appeared on all of the band's studio albums since, a 43-year unbroken tenure that has made him one of thrash metal's most consistent presences even as he added a separate Pantera reunion commitment in 2022 on top of it.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #3 for: every anthrax studio album for 43 straight years. Charlie Benante joined Anthrax in 1983 and has appeared on all of the band's studio albums since, a 43-year unbroken tenure that has made him one of thrash metal's most consistent presences even as he added a separate Pantera reunion commitment in 2022 on top of it..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #3 for: every anthrax studio album for 43 straight years. Charlie Benante joined Anthrax in 1983 and has appeared on all of the band's studio albums since, a 43-year unbroken tenure that has made him one of thrash metal's most consistent presences even as he added a separate Pantera reunion commitment in 2022 on top of it..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -172,4 +172,4 @@ A: Several bands on this list have never changed drummers since forming: Meshugg
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

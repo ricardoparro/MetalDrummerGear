@@ -1,6 +1,6 @@
 # Top 10 Most Decorated Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-decorated-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/most-decorated-metal-drummers)
 
 ---
 
@@ -38,21 +38,21 @@ Full drummer profile: [Danny Carey on MetalForge](https://metalforge.io/drummer/
 
 ### 3. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Grammy winner — "Eyes of the Insane" with Slayer (2007)
 **Why ranked here:** Dave Lombardo drummed on Slayer's Christ Illusion (2006), which won Best Metal Performance at the 2007 Grammy Awards for "Eyes of the Insane" — adding a Grammy to a career already recognised as the definitive thrash drumming standard across four decades
 
-Dave Lombardo (Slayer) earns rank #3 for: grammy winner — "eyes of the insane" with slayer (2007). Dave Lombardo drummed on Slayer's Christ Illusion (2006), which won Best Metal Performance at the 2007 Grammy Awards for "Eyes of the Insane" — adding a Grammy to a career already recognised as the definitive thrash drumming standard across four decades.
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #3 for: grammy winner — "eyes of the insane" with slayer (2007). Dave Lombardo drummed on Slayer's Christ Illusion (2006), which won Best Metal Performance at the 2007 Grammy Awards for "Eyes of the Insane" — adding a Grammy to a career already recognised as the definitive thrash drumming standard across four decades.
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 4. Mike Portnoy
 
-**Band:** Dream Theater / The Winery Dogs
+**Band:** Dream Theater / Liquid Tension Experiment / The Winery Dogs
 **Highlight:** 30+ consecutive Modern Drummer Readers Poll wins
 **Why ranked here:** Mike Portnoy won Modern Drummer's Readers Poll for Best Drummer in a Rock/Pop Setting for over 30 consecutive years — an unmatched industry record that reflects both peer and fan recognition for the most technically decorated career in progressive metal drumming history
 
-Mike Portnoy (Dream Theater / The Winery Dogs) earns rank #4 for: 30+ consecutive modern drummer readers poll wins. Mike Portnoy won Modern Drummer's Readers Poll for Best Drummer in a Rock/Pop Setting for over 30 consecutive years — an unmatched industry record that reflects both peer and fan recognition for the most technically decorated career in progressive metal drumming history.
+Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs) earns rank #4 for: 30+ consecutive modern drummer readers poll wins. Mike Portnoy won Modern Drummer's Readers Poll for Best Drummer in a Rock/Pop Setting for over 30 consecutive years — an unmatched industry record that reflects both peer and fan recognition for the most technically decorated career in progressive metal drumming history.
 
 Full drummer profile: [Mike Portnoy on MetalForge](https://metalforge.io/drummer/mike-portnoy)
 
@@ -68,11 +68,11 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 6. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Grammy nominations across three decades with Death, Testament, and Dethklok
 **Why ranked here:** Gene Hoglan has appeared on Grammy-nominated recordings with Death, Testament, and Dethklok across three separate decades — a cross-genre stamp of sustained excellence that no other extreme metal drummer can match and that earned the "Atomic Clock" his legendary reputation
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #6 for: grammy nominations across three decades with death, testament, and dethklok. Gene Hoglan has appeared on Grammy-nominated recordings with Death, Testament, and Dethklok across three separate decades — a cross-genre stamp of sustained excellence that no other extreme metal drummer can match and that earned the "Atomic Clock" his legendary reputation.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #6 for: grammy nominations across three decades with death, testament, and dethklok. Gene Hoglan has appeared on Grammy-nominated recordings with Death, Testament, and Dethklok across three separate decades — a cross-genre stamp of sustained excellence that no other extreme metal drummer can match and that earned the "Atomic Clock" his legendary reputation.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 9. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Metal Hall of Fame inductee and multiple Grammy nominations with Anthrax
 **Why ranked here:** Charlie Benante and Anthrax earned Grammy nominations and multiple platinum certifications across four decades. Anthrax's induction into the Metal Hall of Fame recognises Charlie's role as East Coast thrash's founding architect — one of the most institutionally respected drummers in Big Four metal history
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #9 for: metal hall of fame inductee and multiple grammy nominations with anthrax. Charlie Benante and Anthrax earned Grammy nominations and multiple platinum certifications across four decades. Anthrax's induction into the Metal Hall of Fame recognises Charlie's role as East Coast thrash's founding architect — one of the most institutionally respected drummers in Big Four metal history.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #9 for: metal hall of fame inductee and multiple grammy nominations with anthrax. Charlie Benante and Anthrax earned Grammy nominations and multiple platinum certifications across four decades. Anthrax's induction into the Metal Hall of Fame recognises Charlie's role as East Coast thrash's founding architect — one of the most institutionally respected drummers in Big Four metal history.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -141,4 +141,4 @@ A: The Modern Drummer Readers Poll is considered the most prestigious peer-based
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

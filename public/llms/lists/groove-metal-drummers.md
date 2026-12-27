@@ -1,6 +1,6 @@
 # Top 10 Groove Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-12-26 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/groove-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/groove-metal-drummers)
 
 ---
 
@@ -28,71 +28,71 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 ### 2. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Lamb of God's New Wave of American Heavy Metal groove
 **Why ranked here:** Chris Adler drove Lamb of God's classic era — "Ashes of the Wake" (2004) and "Sacrament" (2006) — helping define the New Wave of American Heavy Metal movement that carried Pantera's groove metal template into 2000s American metal, combining technical precision with the syncopated pocket groove metal demands
 
-Chris Adler (Lamb of God) earns rank #2 for: lamb of god's new wave of american heavy metal groove. Chris Adler drove Lamb of God's classic era — "Ashes of the Wake" (2004) and "Sacrament" (2006) — helping define the New Wave of American Heavy Metal movement that carried Pantera's groove metal template into 2000s American metal, combining technical precision with the syncopated pocket groove metal demands.
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #2 for: lamb of god's new wave of american heavy metal groove. Chris Adler drove Lamb of God's classic era — "Ashes of the Wake" (2004) and "Sacrament" (2006) — helping define the New Wave of American Heavy Metal movement that carried Pantera's groove metal template into 2000s American metal, combining technical precision with the syncopated pocket groove metal demands.
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
 ### 3. Shannon Larkin
 
-**Band:** Godsmack / Ugly Kid Joe
+**Band:** ex-Godsmack / Ugly Kid Joe / Wrathchild America
 **Highlight:** Godsmack's mainstream groove metal breakthrough
 **Why ranked here:** Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience
 
-Shannon Larkin (Godsmack / Ugly Kid Joe) earns rank #3 for: godsmack's mainstream groove metal breakthrough. Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience.
+Shannon Larkin (ex-Godsmack / Ugly Kid Joe / Wrathchild America) earns rank #3 for: godsmack's mainstream groove metal breakthrough. Shannon Larkin's arena-filling drumming powered Godsmack's six studio albums, including "Faceless" and "IV," carrying groove metal's syncopated, riff-locked pocket into platinum-selling mainstream hard rock — proof the genre's rhythmic template could headline arenas well outside metal's traditional audience.
 
 Full drummer profile: [Shannon Larkin on MetalForge](https://metalforge.io/drummer/shannon-larkin)
 
 ### 4. Igor Cavalera
 
-**Band:** Sepultura / Cavalera Conspiracy
+**Band:** Sepultura / Cavalera Conspiracy / Soulwax
 **Highlight:** Sepultura's groove metal turn on "Roots"
 **Why ranked here:** Igor Cavalera's tribal-infused drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove metal's syncopated heaviness, expanding the genre beyond its Texas origins and demonstrating how groove metal's pocket-first philosophy could absorb entirely new rhythmic vocabularies
 
-Igor Cavalera (Sepultura / Cavalera Conspiracy) earns rank #4 for: sepultura's groove metal turn on "roots". Igor Cavalera's tribal-infused drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove metal's syncopated heaviness, expanding the genre beyond its Texas origins and demonstrating how groove metal's pocket-first philosophy could absorb entirely new rhythmic vocabularies.
+Igor Cavalera (Sepultura / Cavalera Conspiracy / Soulwax) earns rank #4 for: sepultura's groove metal turn on "roots". Igor Cavalera's tribal-infused drumming on Sepultura's "Roots" (1996) fused Brazilian indigenous rhythms with groove metal's syncopated heaviness, expanding the genre beyond its Texas origins and demonstrating how groove metal's pocket-first philosophy could absorb entirely new rhythmic vocabularies.
 
 Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drummer/igor-cavalera)
 
 ### 5. Eloy Casagrande
 
-**Band:** Sepultura / Slipknot
+**Band:** Slipknot
 **Highlight:** Sepultura's modern groove metal continuation
 **Why ranked here:** Eloy Casagrande carried Sepultura's groove-and-thrash hybrid forward through the 2010s before joining Slipknot, his technically precise, high-energy drumming proving groove metal's syncopated foundation remains a launching pad for modern extreme metal careers
 
-Eloy Casagrande (Sepultura / Slipknot) earns rank #5 for: sepultura's modern groove metal continuation. Eloy Casagrande carried Sepultura's groove-and-thrash hybrid forward through the 2010s before joining Slipknot, his technically precise, high-energy drumming proving groove metal's syncopated foundation remains a launching pad for modern extreme metal careers.
+Eloy Casagrande (Slipknot) earns rank #5 for: sepultura's modern groove metal continuation. Eloy Casagrande carried Sepultura's groove-and-thrash hybrid forward through the 2010s before joining Slipknot, his technically precise, high-energy drumming proving groove metal's syncopated foundation remains a launching pad for modern extreme metal careers.
 
 Full drummer profile: [Eloy Casagrande on MetalForge](https://metalforge.io/drummer/eloy-casagrande)
 
 ### 6. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax and Pantera's shared groove lineage
 **Why ranked here:** Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and in 2022 he stepped in to drum for the reunited Pantera, filling the seat of his late friend Vinnie Paul and bringing groove metal's founding catalog full circle through the genre's East Coast thrash lineage
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #6 for: anthrax and pantera's shared groove lineage. Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and in 2022 he stepped in to drum for the reunited Pantera, filling the seat of his late friend Vinnie Paul and bringing groove metal's founding catalog full circle through the genre's East Coast thrash lineage.
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #6 for: anthrax and pantera's shared groove lineage. Charlie Benante's decades with Anthrax carry thrash metal's speed alongside groove-adjacent riffing, and in 2022 he stepped in to drum for the reunited Pantera, filling the seat of his late friend Vinnie Paul and bringing groove metal's founding catalog full circle through the genre's East Coast thrash lineage.
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 7. Raymond Herrera
 
-**Band:** Fear Factory / Brujeria
+**Band:** Fear Factory / Arkaea / Brujeria
 **Highlight:** Fear Factory's industrial-groove hybrid
 **Why ranked here:** Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory
 
-Raymond Herrera (Fear Factory / Brujeria) earns rank #7 for: fear factory's industrial-groove hybrid. Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory.
+Raymond Herrera (Fear Factory / Arkaea / Brujeria) earns rank #7 for: fear factory's industrial-groove hybrid. Raymond Herrera's mechanically precise drumming with Fear Factory fused groove metal's syncopated pocket with industrial metal's programmed rigidity on "Demanufacture" (1995), building a hybrid sound that expanded groove metal's rhythmic vocabulary into machine-like territory.
 
 Full drummer profile: [Raymond Herrera on MetalForge](https://metalforge.io/drummer/raymond-herrera)
 
 ### 8. Alex Bent
 
-**Band:** ex-Trivium / Arkaík / Dragonlord
+**Band:** ex-Trivium / Arkaik / Dragonlord
 **Highlight:** Trivium's modern groove-thrash synthesis
 **Why ranked here:** Alex Bent's work with Trivium blends technical death metal precision with groove metal's syncopated riff-locking, representing how the genre's 1990s vocabulary continues shaping 21st-century metal drummers raised on Pantera and Lamb of God in equal measure
 
-Alex Bent (ex-Trivium / Arkaík / Dragonlord) earns rank #8 for: trivium's modern groove-thrash synthesis. Alex Bent's work with Trivium blends technical death metal precision with groove metal's syncopated riff-locking, representing how the genre's 1990s vocabulary continues shaping 21st-century metal drummers raised on Pantera and Lamb of God in equal measure.
+Alex Bent (ex-Trivium / Arkaik / Dragonlord) earns rank #8 for: trivium's modern groove-thrash synthesis. Alex Bent's work with Trivium blends technical death metal precision with groove metal's syncopated riff-locking, representing how the genre's 1990s vocabulary continues shaping 21st-century metal drummers raised on Pantera and Lamb of God in equal measure.
 
 Full drummer profile: [Alex Bent on MetalForge](https://metalforge.io/drummer/alex-bent)
 
@@ -150,4 +150,4 @@ A: Pantera is universally credited as groove metal's founding band, with Vinnie 
 
 ---
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

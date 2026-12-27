@@ -18,21 +18,21 @@ Ranked by documented performance records, genre-defining influence, and technica
 
 ### 1. Pete Sandoval
 
-**Band:** Morbid Angel
+**Band:** Terrorizer (ex-Morbid Angel)
 **Highlight:** Terrorizer — deathgrind's founding document and Sandoval's genre-inventing double bass precision
 **Why ranked here:** Pete Sandoval's Terrorizer "World Downfall" (1989) recording is deathgrind's founding document — the first album that synthesized death metal's chromatic brutality with grindcore's extreme velocity in a form recognizably distinct from either parent genre. His double bass precision at grindcore tempos carried Morbid Angel's technical death metal clarity into Terrorizer's politically raw context, defining what deathgrind drumming sounds like. His simultaneous Morbid Angel "Altars of Madness" work confirmed his dominance across death metal and deathgrind simultaneously
 
-Pete Sandoval (Morbid Angel) earns rank #1 for: terrorizer — deathgrind's founding document and sandoval's genre-inventing double bass precision. Pete Sandoval's Terrorizer "World Downfall" (1989) recording is deathgrind's founding document — the first album that synthesized death metal's chromatic brutality with grindcore's extreme velocity in a form recognizably distinct from either parent genre. His double bass precision at grindcore tempos carried Morbid Angel's technical death metal clarity into Terrorizer's politically raw context, defining what deathgrind drumming sounds like. His simultaneous Morbid Angel "Altars of Madness" work confirmed his dominance across death metal and deathgrind simultaneously.
+Pete Sandoval (Terrorizer (ex-Morbid Angel)) earns rank #1 for: terrorizer — deathgrind's founding document and sandoval's genre-inventing double bass precision. Pete Sandoval's Terrorizer "World Downfall" (1989) recording is deathgrind's founding document — the first album that synthesized death metal's chromatic brutality with grindcore's extreme velocity in a form recognizably distinct from either parent genre. His double bass precision at grindcore tempos carried Morbid Angel's technical death metal clarity into Terrorizer's politically raw context, defining what deathgrind drumming sounds like. His simultaneous Morbid Angel "Altars of Madness" work confirmed his dominance across death metal and deathgrind simultaneously.
 
 Full drummer profile: [Pete Sandoval on MetalForge](https://metalforge.io/drummer/pete-sandoval)
 
 ### 2. Kevin Talley
 
-**Band:** Dying Fetus / Misery Index
+**Band:** Dying Fetus / Misery Index / Six Feet Under
 **Highlight:** Dying Fetus — deathgrind's modern technical and brutal standard
 **Why ranked here:** Kevin Talley's Dying Fetus work on "Killing on Adrenaline" and "Destroying the Opus" represents deathgrind's modern standard — brutal, groovy, technically precise at extreme speeds, with a characteristic integration of groove into brutality that distinguishes the best deathgrind from straight brutality without compositional intelligence. His Misery Index tenure extended his deathgrind credentials through one of the genre's most consistently excellent American bands. His Pearl kit and double bass precision serve deathgrind's demand for simultaneous savagery and rhythmic coherence
 
-Kevin Talley (Dying Fetus / Misery Index) earns rank #2 for: dying fetus — deathgrind's modern technical and brutal standard. Kevin Talley's Dying Fetus work on "Killing on Adrenaline" and "Destroying the Opus" represents deathgrind's modern standard — brutal, groovy, technically precise at extreme speeds, with a characteristic integration of groove into brutality that distinguishes the best deathgrind from straight brutality without compositional intelligence. His Misery Index tenure extended his deathgrind credentials through one of the genre's most consistently excellent American bands. His Pearl kit and double bass precision serve deathgrind's demand for simultaneous savagery and rhythmic coherence.
+Kevin Talley (Dying Fetus / Misery Index / Six Feet Under) earns rank #2 for: dying fetus — deathgrind's modern technical and brutal standard. Kevin Talley's Dying Fetus work on "Killing on Adrenaline" and "Destroying the Opus" represents deathgrind's modern standard — brutal, groovy, technically precise at extreme speeds, with a characteristic integration of groove into brutality that distinguishes the best deathgrind from straight brutality without compositional intelligence. His Misery Index tenure extended his deathgrind credentials through one of the genre's most consistently excellent American bands. His Pearl kit and double bass precision serve deathgrind's demand for simultaneous savagery and rhythmic coherence.
 
 Full drummer profile: [Kevin Talley on MetalForge](https://metalforge.io/drummer/kevin-talley)
 
@@ -58,11 +58,11 @@ Full drummer profile: [Paul Mazurkiewicz on MetalForge](https://metalforge.io/dr
 
 ### 5. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Dark Angel — the proto-deathgrind speed and "Atomic Clock" precision template
 **Why ranked here:** Gene Hoglan's Dark Angel "Darkness Descends" (1986) is proto-deathgrind's most important document — his metronomic precision at velocities that defined the ceiling for 1980s thrash/death drumming directly influenced the deathgrind bands that followed. His "Atomic Clock" nickname reflects the time-keeping precision that makes extreme speed drumming technically viable rather than chaotic. His Death work on "Individual Thought Patterns" demonstrated how that precision could serve compositional intelligence — the template for deathgrind's most ambitious direction
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #5 for: dark angel — the proto-deathgrind speed and "atomic clock" precision template. Gene Hoglan's Dark Angel "Darkness Descends" (1986) is proto-deathgrind's most important document — his metronomic precision at velocities that defined the ceiling for 1980s thrash/death drumming directly influenced the deathgrind bands that followed. His "Atomic Clock" nickname reflects the time-keeping precision that makes extreme speed drumming technically viable rather than chaotic. His Death work on "Individual Thought Patterns" demonstrated how that precision could serve compositional intelligence — the template for deathgrind's most ambitious direction.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #5 for: dark angel — the proto-deathgrind speed and "atomic clock" precision template. Gene Hoglan's Dark Angel "Darkness Descends" (1986) is proto-deathgrind's most important document — his metronomic precision at velocities that defined the ceiling for 1980s thrash/death drumming directly influenced the deathgrind bands that followed. His "Atomic Clock" nickname reflects the time-keeping precision that makes extreme speed drumming technically viable rather than chaotic. His Death work on "Individual Thought Patterns" demonstrated how that precision could serve compositional intelligence — the template for deathgrind's most ambitious direction.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 

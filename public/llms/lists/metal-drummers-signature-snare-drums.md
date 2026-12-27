@@ -1,6 +1,6 @@
 # Top 9 Metal Drummers' Signature Snare Drums — Complete Ranked Guide
 
-> **Last updated:** 2026-11-23 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-snare-drums)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/metal-drummers-signature-snare-drums)
 
 ---
 
@@ -78,21 +78,21 @@ Full drummer profile: [Nicko McBrain on MetalForge](https://metalforge.io/drumme
 
 ### 7. Chris Adler
 
-**Band:** Lamb of God
+**Band:** ex-Lamb of God / Firstborne
 **Highlight:** Mapex 14x5.5" Walnut/Maple — Lamb of God's syncopated punch
 **Why ranked here:** The Mapex Chris Adler Signature is a 14x5.5" walnut/maple hybrid shell, a shallow, articulate design that punches through dense guitar walls with the precise crack Lamb of God's syncopated, riff-locking grooves require. The walnut/maple combination — walnut for focused attack, maple for tonal warmth — reflects a level of shell-material customization few metal signature snares attempt, and the model became the tonal foundation for Adler's Grammy-nominated work on "Ashes of the Wake," "Sacrament," and "Wrath." Adler earns rank #7 for a signature snare whose hybrid shell material was itself a genuine engineering innovation.
 
-Chris Adler (Lamb of God) earns rank #7 for: mapex 14x5.5" walnut/maple — lamb of god's syncopated punch. The Mapex Chris Adler Signature is a 14x5.5" walnut/maple hybrid shell, a shallow, articulate design that punches through dense guitar walls with the precise crack Lamb of God's syncopated, riff-locking grooves require. The walnut/maple combination — walnut for focused attack, maple for tonal warmth — reflects a level of shell-material customization few metal signature snares attempt, and the model became the tonal foundation for Adler's Grammy-nominated work on "Ashes of the Wake," "Sacrament," and "Wrath." Adler earns rank #7 for a signature snare whose hybrid shell material was itself a genuine engineering innovation..
+Chris Adler (ex-Lamb of God / Firstborne) earns rank #7 for: mapex 14x5.5" walnut/maple — lamb of god's syncopated punch. The Mapex Chris Adler Signature is a 14x5.5" walnut/maple hybrid shell, a shallow, articulate design that punches through dense guitar walls with the precise crack Lamb of God's syncopated, riff-locking grooves require. The walnut/maple combination — walnut for focused attack, maple for tonal warmth — reflects a level of shell-material customization few metal signature snares attempt, and the model became the tonal foundation for Adler's Grammy-nominated work on "Ashes of the Wake," "Sacrament," and "Wrath." Adler earns rank #7 for a signature snare whose hybrid shell material was itself a genuine engineering innovation..
 
 Full drummer profile: [Chris Adler on MetalForge](https://metalforge.io/drummer/chris-adler)
 
 ### 8. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Tama 14x6.5" — thrash metal's double-kick-era standard
 **Why ranked here:** The Tama Charlie Benante Signature is a 14x6.5" model — the same diameter and depth as Lars Ulrich's and Nicko McBrain's signature shells — tuned for the maximum cut Benante needs to drive Anthrax's blast-beat-pioneering, double-kick-heavy thrash from "Spreading the Disease" (1985) through "For All Kings" (2016) and into his current Pantera reunion stint. Benante earns rank #8 for a signature snare built around the same cutting, mid-tempo-thrash dimensions that anchor metal's other classic-era signature shells.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #8 for: tama 14x6.5" — thrash metal's double-kick-era standard. The Tama Charlie Benante Signature is a 14x6.5" model — the same diameter and depth as Lars Ulrich's and Nicko McBrain's signature shells — tuned for the maximum cut Benante needs to drive Anthrax's blast-beat-pioneering, double-kick-heavy thrash from "Spreading the Disease" (1985) through "For All Kings" (2016) and into his current Pantera reunion stint. Benante earns rank #8 for a signature snare built around the same cutting, mid-tempo-thrash dimensions that anchor metal's other classic-era signature shells..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #8 for: tama 14x6.5" — thrash metal's double-kick-era standard. The Tama Charlie Benante Signature is a 14x6.5" model — the same diameter and depth as Lars Ulrich's and Nicko McBrain's signature shells — tuned for the maximum cut Benante needs to drive Anthrax's blast-beat-pioneering, double-kick-heavy thrash from "Spreading the Disease" (1985) through "For All Kings" (2016) and into his current Pantera reunion stint. Benante earns rank #8 for a signature snare built around the same cutting, mid-tempo-thrash dimensions that anchor metal's other classic-era signature shells..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
@@ -137,4 +137,4 @@ A: A signature snare's dimensions are chosen to solve a specific problem the sta
 
 ---
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Glam Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/glam-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/glam-metal-drummers)
 
 ---
 
@@ -68,11 +68,11 @@ Full drummer profile: [Scott Travis on MetalForge](https://metalforge.io/drummer
 
 ### 6. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** Black Sabbath — the arena hard rock template
 **Why ranked here:** Bill Ward's foundational Black Sabbath drumming established the arena hard rock scale and showmanship that glam metal's Sunset Strip bands built their own, poppier version of a decade later, even though Sabbath's doom-laden sound shares little of glam's hook-driven commercial polish. Bill Ward earns rank #6 for representing the arena rock foundation glam metal's spectacle grew out of.
 
-Bill Ward (Black Sabbath) earns rank #6 for: black sabbath — the arena hard rock template. Bill Ward's foundational Black Sabbath drumming established the arena hard rock scale and showmanship that glam metal's Sunset Strip bands built their own, poppier version of a decade later, even though Sabbath's doom-laden sound shares little of glam's hook-driven commercial polish. Bill Ward earns rank #6 for representing the arena rock foundation glam metal's spectacle grew out of..
+Bill Ward (ex-Black Sabbath) earns rank #6 for: black sabbath — the arena hard rock template. Bill Ward's foundational Black Sabbath drumming established the arena hard rock scale and showmanship that glam metal's Sunset Strip bands built their own, poppier version of a decade later, even though Sabbath's doom-laden sound shares little of glam's hook-driven commercial polish. Bill Ward earns rank #6 for representing the arena rock foundation glam metal's spectacle grew out of..
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -88,31 +88,31 @@ Full drummer profile: [Lars Ulrich on MetalForge](https://metalforge.io/drummer/
 
 ### 8. Dave Lombardo
 
-**Band:** Slayer
+**Band:** ex-Slayer / Dead Cross / Mr. Bungle
 **Highlight:** Slayer — Los Angeles metal's extreme counterpoint
 **Why ranked here:** Dave Lombardo's Slayer emerged from the same early-1980s Los Angeles metal underground that produced glam metal's Sunset Strip scene, even as Slayer's uncompromising extremity became the genre's most direct commercial and aesthetic opposite. Dave Lombardo earns rank #8 for representing Los Angeles metal's other, harder-edged 1980s trajectory.
 
-Dave Lombardo (Slayer) earns rank #8 for: slayer — los angeles metal's extreme counterpoint. Dave Lombardo's Slayer emerged from the same early-1980s Los Angeles metal underground that produced glam metal's Sunset Strip scene, even as Slayer's uncompromising extremity became the genre's most direct commercial and aesthetic opposite. Dave Lombardo earns rank #8 for representing Los Angeles metal's other, harder-edged 1980s trajectory..
+Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle) earns rank #8 for: slayer — los angeles metal's extreme counterpoint. Dave Lombardo's Slayer emerged from the same early-1980s Los Angeles metal underground that produced glam metal's Sunset Strip scene, even as Slayer's uncompromising extremity became the genre's most direct commercial and aesthetic opposite. Dave Lombardo earns rank #8 for representing Los Angeles metal's other, harder-edged 1980s trajectory..
 
 Full drummer profile: [Dave Lombardo on MetalForge](https://metalforge.io/drummer/dave-lombardo)
 
 ### 9. Charlie Benante
 
-**Band:** Anthrax / S.O.D.
+**Band:** Anthrax / S.O.D. / Pantera
 **Highlight:** Anthrax — MTV-era crossover touring circuit
 **Why ranked here:** Charlie Benante's Anthrax shared MTV airtime, festival bills, and touring circuits with glam metal's biggest acts throughout the mid-to-late 1980s, part of the same major-label heavy metal boom even as Anthrax's thrash sound and baseball-jersey image diverged sharply from glam's spandex-and-hairspray aesthetic. Charlie Benante earns rank #9 for commercial-era proximity to glam metal's MTV dominance.
 
-Charlie Benante (Anthrax / S.O.D.) earns rank #9 for: anthrax — mtv-era crossover touring circuit. Charlie Benante's Anthrax shared MTV airtime, festival bills, and touring circuits with glam metal's biggest acts throughout the mid-to-late 1980s, part of the same major-label heavy metal boom even as Anthrax's thrash sound and baseball-jersey image diverged sharply from glam's spandex-and-hairspray aesthetic. Charlie Benante earns rank #9 for commercial-era proximity to glam metal's MTV dominance..
+Charlie Benante (Anthrax / S.O.D. / Pantera) earns rank #9 for: anthrax — mtv-era crossover touring circuit. Charlie Benante's Anthrax shared MTV airtime, festival bills, and touring circuits with glam metal's biggest acts throughout the mid-to-late 1980s, part of the same major-label heavy metal boom even as Anthrax's thrash sound and baseball-jersey image diverged sharply from glam's spandex-and-hairspray aesthetic. Charlie Benante earns rank #9 for commercial-era proximity to glam metal's MTV dominance..
 
 Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drummer/charlie-benante)
 
 ### 10. Gene Hoglan
 
-**Band:** Death / Testament / Dethklok
+**Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Dark Angel — the underground extreme to glam's mainstream excess
 **Why ranked here:** Gene Hoglan's work with Dark Angel represents 1980s Los Angeles metal's underground extreme-speed counterpoint to glam metal's mainstream chart success, the same city and decade producing two of heavy metal's most opposite commercial and stylistic trajectories simultaneously. Gene Hoglan earns rank #10 for illustrating the full range of 1980s Los Angeles metal that glam dominated commercially.
 
-Gene Hoglan (Death / Testament / Dethklok) earns rank #10 for: dark angel — the underground extreme to glam's mainstream excess. Gene Hoglan's work with Dark Angel represents 1980s Los Angeles metal's underground extreme-speed counterpoint to glam metal's mainstream chart success, the same city and decade producing two of heavy metal's most opposite commercial and stylistic trajectories simultaneously. Gene Hoglan earns rank #10 for illustrating the full range of 1980s Los Angeles metal that glam dominated commercially..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #10 for: dark angel — the underground extreme to glam's mainstream excess. Gene Hoglan's work with Dark Angel represents 1980s Los Angeles metal's underground extreme-speed counterpoint to glam metal's mainstream chart success, the same city and decade producing two of heavy metal's most opposite commercial and stylistic trajectories simultaneously. Gene Hoglan earns rank #10 for illustrating the full range of 1980s Los Angeles metal that glam dominated commercially..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 
@@ -150,4 +150,4 @@ A: Mötley Crüe is widely credited as glam metal's defining band, "Shout at the
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Top 10 Horror Metal Drummers — Complete Ranked Guide
 
-> **Last updated:** 2026-11-14 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/horror-metal-drummers)
+> **Last updated:** 2026-12-27 · **Source:** [MetalForge.io](https://metalforge.io) · [View full list →](https://metalforge.io/lists/horror-metal-drummers)
 
 ---
 
@@ -28,11 +28,11 @@ Full drummer profile: [Joey Jordison on MetalForge](https://metalforge.io/drumme
 
 ### 2. Bill Ward
 
-**Band:** Black Sabbath
+**Band:** ex-Black Sabbath
 **Highlight:** Black Sabbath — horror rock's founding rhythm
 **Why ranked here:** Bill Ward co-founded Black Sabbath in 1968, a band explicitly named after a 1963 Boris Karloff horror film, and his doom-laden, occult-tinged drumming on Black Sabbath's self-titled 1970 debut established the dread-driven, horror-adjacent rhythmic template that every subsequent horror metal act has built on. Bill Ward earns rank #2 as horror-influenced metal's founding rhythmic architect.
 
-Bill Ward (Black Sabbath) earns rank #2 for: black sabbath — horror rock's founding rhythm. Bill Ward co-founded Black Sabbath in 1968, a band explicitly named after a 1963 Boris Karloff horror film, and his doom-laden, occult-tinged drumming on Black Sabbath's self-titled 1970 debut established the dread-driven, horror-adjacent rhythmic template that every subsequent horror metal act has built on. Bill Ward earns rank #2 as horror-influenced metal's founding rhythmic architect..
+Bill Ward (ex-Black Sabbath) earns rank #2 for: black sabbath — horror rock's founding rhythm. Bill Ward co-founded Black Sabbath in 1968, a band explicitly named after a 1963 Boris Karloff horror film, and his doom-laden, occult-tinged drumming on Black Sabbath's self-titled 1970 debut established the dread-driven, horror-adjacent rhythmic template that every subsequent horror metal act has built on. Bill Ward earns rank #2 as horror-influenced metal's founding rhythmic architect..
 
 Full drummer profile: [Bill Ward on MetalForge](https://metalforge.io/drummer/bill-ward)
 
@@ -48,11 +48,11 @@ Full drummer profile: [Aquiles Priester on MetalForge](https://metalforge.io/dru
 
 ### 4. Richard Christy
 
-**Band:** Death / Iced Earth
+**Band:** ex-Death / ex-Iced Earth / Charred Walls of the Damned
 **Highlight:** Iced Earth's horror-concept-album drumming
 **Why ranked here:** Richard Christy's work with Iced Earth powered some of metal's most explicit horror-concept songwriting — Dracula, werewolves, and zombie-apocalypse narratives across "The Dark Saga" and "Something Wicked This Way Comes" — demanding the dramatic tempo control and narrative-driven arrangement sense horror metal's concept-album wing depends on. Richard Christy earns rank #4 for the genre's most literal horror-movie-referencing drum catalog.
 
-Richard Christy (Death / Iced Earth) earns rank #4 for: iced earth's horror-concept-album drumming. Richard Christy's work with Iced Earth powered some of metal's most explicit horror-concept songwriting — Dracula, werewolves, and zombie-apocalypse narratives across "The Dark Saga" and "Something Wicked This Way Comes" — demanding the dramatic tempo control and narrative-driven arrangement sense horror metal's concept-album wing depends on. Richard Christy earns rank #4 for the genre's most literal horror-movie-referencing drum catalog..
+Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned) earns rank #4 for: iced earth's horror-concept-album drumming. Richard Christy's work with Iced Earth powered some of metal's most explicit horror-concept songwriting — Dracula, werewolves, and zombie-apocalypse narratives across "The Dark Saga" and "Something Wicked This Way Comes" — demanding the dramatic tempo control and narrative-driven arrangement sense horror metal's concept-album wing depends on. Richard Christy earns rank #4 for the genre's most literal horror-movie-referencing drum catalog..
 
 Full drummer profile: [Richard Christy on MetalForge](https://metalforge.io/drummer/richard-christy)
 
@@ -98,11 +98,11 @@ Full drummer profile: [Daray on MetalForge](https://metalforge.io/drummer/daray)
 
 ### 9. Jay Weinberg
 
-**Band:** Slipknot / Suicidal Tendencies
+**Band:** ex-Slipknot / Suicidal Tendencies
 **Highlight:** Suicidal Tendencies' Slipknot-lineage horror inheritance
 **Why ranked here:** Jay Weinberg played in Slipknot from 2014 to 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" before moving to Suicidal Tendencies, carrying the masked, theatrical horror aggression Joey Jordison established into a new generation. Jay Weinberg earns rank #9 for continuing horror metal's most visible masked lineage.
 
-Jay Weinberg (Slipknot / Suicidal Tendencies) earns rank #9 for: suicidal tendencies' slipknot-lineage horror inheritance. Jay Weinberg played in Slipknot from 2014 to 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" before moving to Suicidal Tendencies, carrying the masked, theatrical horror aggression Joey Jordison established into a new generation. Jay Weinberg earns rank #9 for continuing horror metal's most visible masked lineage..
+Jay Weinberg (ex-Slipknot / Suicidal Tendencies) earns rank #9 for: suicidal tendencies' slipknot-lineage horror inheritance. Jay Weinberg played in Slipknot from 2014 to 2023, sustaining the band's masked horror-metal legacy through "The End, So Far" before moving to Suicidal Tendencies, carrying the masked, theatrical horror aggression Joey Jordison established into a new generation. Jay Weinberg earns rank #9 for continuing horror metal's most visible masked lineage..
 
 Full drummer profile: [Jay Weinberg on MetalForge](https://metalforge.io/drummer/jay-weinberg)
 
@@ -150,4 +150,4 @@ A: Black Sabbath is horror metal's foundational influence, its 1970 self-titled 
 
 ---
 
-*Last updated: 2026-11-14 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

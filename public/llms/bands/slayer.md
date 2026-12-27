@@ -5,7 +5,7 @@
 
 ## Band Overview
 
-- **Drummer:** Paul Bostaph (1992-1996, 1997-2001, 2013-2019, 2024-present (reunion shows))
+- **Drummer:** Paul Bostaph (1992-1996, 1997-2001, 2013-2019; reunion shows 2024-2025)
 - **Genre:** Thrash Metal, Speed Metal
 - **Status:** Disbanded
 - **Formed:** 1981
@@ -18,7 +18,7 @@ Slayer, formed in 1981, defined extreme thrash metal with aggressive drumming.
 ## Drummer History
 
 - **Dave Lombardo** — 1981-1986, 1987-1992, 2001-2013 (Co-founder, pioneered extreme thrash drumming)
-- **Paul Bostaph** — 1992-1996, 1997-2001, 2013-2019, 2024-present (reunion shows) (Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago)
+- **Paul Bostaph** — 1992-1996, 1997-2001, 2013-2019; reunion shows 2024-2025 (Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago)
 - **Jon Dette** — 1996-1997 (Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the farewell tour's last show.)
 
 [Paul Bostaph full profile →](https://metalforge.io/drummer/paul-bostaph) · [LLM markdown](https://metalforge.io/llms/drummers/paul-bostaph.md)
@@ -42,7 +42,7 @@ Dave Lombardo is widely credited with popularizing the modern double-bass "blast
 - **Jeff Hanneman** — guitar — 1981-2013 (Founding member; died May 2, 2013)
 - **Gary Holt** — guitar — 2011, 2013-2019 (Ex-Exodus; filled in for ailing Jeff Hanneman starting 2011, became permanent member in 2013)
 - **Dave Lombardo** — drums — 1981-1986, 1987-1992, 2001-2013 (Co-founder; three separate stints; fired February 2013 amid a pay/contract dispute)
-- **Paul Bostaph** — drums — 1992-1996, 1997-2001, 2013-2019 (Replaced Lombardo in 1992; played the farewell tour's final show November 30, 2019 at The Forum, Los Angeles; drummer for the reunion shows since September 2024)
+- **Paul Bostaph** — drums — 1992-1996, 1997-2001, 2013-2019 (Replaced Lombardo in 1992; played the farewell tour's final show November 30, 2019 at The Forum, Los Angeles; played the reunion shows in 2024 and 2025)
 - **Jon Dette** — drums — 1996-1997 (Ex-Testament; filled in between Bostaph's first and second stints)
 
 ## Discography
@@ -72,7 +72,7 @@ Dave Lombardo is widely credited with popularizing the modern double-bass "blast
 ## FAQ
 
 **Q: Who is the drummer for Slayer?**
-A: Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Slayer has not toured or recorded since 2019; Kerry King has said the band will do neither. Founding drummer Dave Lombardo left in 2013.
+A: Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Founding drummer Dave Lombardo left in 2013.
 
 **Q: Did Jon Dette drum for Slayer during the 2019 farewell tour?**
 A: No. Jon Dette's Slayer tenure was 1996-1997, filling in between Paul Bostaph's first and second stints. Bostaph took over full-time from 2013 onward and remained through the entire farewell tour, including the final show in 2019.

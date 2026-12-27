@@ -987,7 +987,7 @@ Slayer, formed in 1981, defined extreme thrash metal with aggressive drumming.
 
 **Drummer history:**
 - Dave Lombardo — 1981-1986, 1987-1992, 2001-2013 (Co-founder, pioneered extreme thrash drumming)
-- Paul Bostaph — 1992-1996, 1997-2001, 2013-2019, 2024-present (reunion shows) (Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago)
+- Paul Bostaph — 1992-1996, 1997-2001, 2013-2019; reunion shows 2024-2025 (Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago)
 - Jon Dette — 1996-1997 (Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the farewell tour's last show.)
 
 Slayer formed in Huntington Park, California in 1981, founded by guitarists Kerry King and Jeff Hanneman alongside vocalist/bassist Tom Araya and drummer Dave Lombardo. From their earliest releases, Show No Mercy (1983) and Hell Awaits (1985), the band pushed thrash metal toward faster tempos, more explicit violence, and starker production than contemporaries like Metallica and Megadeth.
@@ -1002,7 +1002,7 @@ Dave Lombardo is widely credited with popularizing the modern double-bass "blast
 **Key releases:** Show No Mercy (1983), Hell Awaits (1985), Reign in Blood (1986), South of Heaven (1988), Seasons in the Abyss (1990), Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), Christ Illusion (2006), World Painted Blood (2009), Repentless (2015)
 
 **FAQ:**
-- **Who is the drummer for Slayer?** Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Slayer has not toured or recorded since 2019; Kerry King has said the band will do neither. Founding drummer Dave Lombardo left in 2013.
+- **Who is the drummer for Slayer?** Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Founding drummer Dave Lombardo left in 2013.
 - **Did Jon Dette drum for Slayer during the 2019 farewell tour?** No. Jon Dette's Slayer tenure was 1996-1997, filling in between Paul Bostaph's first and second stints. Bostaph took over full-time from 2013 onward and remained through the entire farewell tour, including the final show in 2019.
 - **How many times did Dave Lombardo leave and rejoin Slayer?** Three stints: 1981-1986 (founding period), 1987-1992 (returned, then left in 1992), and 2001-2013 (rejoined for the band's 2000s-era albums, then was fired in February 2013 amid a pay/contract dispute).
 - **Who replaced Dave Lombardo when he first left Slayer in 1992?** Paul Bostaph, formerly of Forbidden, replaced Lombardo directly in 1992, with no documented interim fill-in drummer. Bostaph debuted with Slayer at the 1992 Monsters of Rock festival at Castle Donington.

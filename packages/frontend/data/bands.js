@@ -333,12 +333,12 @@ export const bands = {
       { name: "Jeff Hanneman", role: "guitar", period: "1981-2013", notes: "Founding member; died May 2, 2013" },
       { name: "Gary Holt", role: "guitar", period: "2011, 2013-2019", notes: "Ex-Exodus; filled in for ailing Jeff Hanneman starting 2011, became permanent member in 2013" },
       { name: "Dave Lombardo", role: "drums", period: "1981-1986, 1987-1992, 2001-2013", notes: "Co-founder; three separate stints; fired February 2013 amid a pay/contract dispute" },
-      { name: "Paul Bostaph", role: "drums", period: "1992-1996, 1997-2001, 2013-2019", notes: "Replaced Lombardo in 1992; played the farewell tour's final show November 30, 2019 at The Forum, Los Angeles; drummer for the reunion shows since September 2024" },
+      { name: "Paul Bostaph", role: "drums", period: "1992-1996, 1997-2001, 2013-2019", notes: "Replaced Lombardo in 1992; played the farewell tour's final show November 30, 2019 at The Forum, Los Angeles; played the reunion shows in 2024 and 2025" },
       { name: "Jon Dette", role: "drums", period: "1996-1997", notes: "Ex-Testament; filled in between Bostaph's first and second stints" }
     ],
     drummerHistory: [
       { drummer: "dave-lombardo", period: "1981-1986, 1987-1992, 2001-2013", notes: "Co-founder, pioneered extreme thrash drumming" },
-      { drummer: "paul-bostaph", period: "1992-1996, 1997-2001, 2013-2019, 2024-present (reunion shows)", notes: "Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago" },
+      { drummer: "paul-bostaph", period: "1992-1996, 1997-2001, 2013-2019; reunion shows 2024-2025", notes: "Three stints through the farewell tour's last show on November 30, 2019; back on drums for the reunion shows that began September 22, 2024 at Riot Fest, Chicago" },
       { drummer: "jon-dette", period: "1996-1997", notes: "Ex-Testament; filled in between Bostaph's first and second stints. No verified fill-in drummer exists for the 1992 Lombardo-to-Bostaph transition or for the 2019 farewell-tour finale; Bostaph played through to the farewell tour's last show." }
     ],
     discography: [
@@ -373,7 +373,7 @@ export const bands = {
       "https://www.wikidata.org/wiki/Q188859"
     ],
     faq: [
-      { q: "Who is the drummer for Slayer?", a: "Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Slayer has not toured or recorded since 2019; Kerry King has said the band will do neither. Founding drummer Dave Lombardo left in 2013." },
+      { q: "Who is the drummer for Slayer?", a: "Paul Bostaph. He was Slayer's drummer from 2013 until the farewell tour ended on November 30, 2019, at The Forum in Los Angeles, and he returned with Tom Araya, Kerry King and Gary Holt when the band began playing reunion shows in September 2024. Founding drummer Dave Lombardo left in 2013." },
       { q: "Did Jon Dette drum for Slayer during the 2019 farewell tour?", a: "No. Jon Dette's Slayer tenure was 1996-1997, filling in between Paul Bostaph's first and second stints. Bostaph took over full-time from 2013 onward and remained through the entire farewell tour, including the final show in 2019." },
       { q: "How many times did Dave Lombardo leave and rejoin Slayer?", a: "Three stints: 1981-1986 (founding period), 1987-1992 (returned, then left in 1992), and 2001-2013 (rejoined for the band's 2000s-era albums, then was fired in February 2013 amid a pay/contract dispute)." },
       { q: "Who replaced Dave Lombardo when he first left Slayer in 1992?", a: "Paul Bostaph, formerly of Forbidden, replaced Lombardo directly in 1992, with no documented interim fill-in drummer. Bostaph debuted with Slayer at the 1992 Monsters of Rock festival at Castle Donington." }

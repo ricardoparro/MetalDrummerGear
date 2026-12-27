@@ -8,11 +8,11 @@
 
 ## Overview
 
-When people discuss legendary Slayer drummers, Dave Lombardo's name rightfully dominates the conversation. But there's another drummer who recorded four studio albums with the band and played the final note of their legendary career: Paul Bostaph.
+When people discuss legendary Slayer drummers, Dave Lombardo's name rightfully dominates the conversation. But there's another drummer who recorded five studio albums with the band and played the final note of their legendary career: Paul Bostaph.
 
 Born March 4, 1964, in San Francisco, California, Bostaph came up through the Bay Area thrash scene that birthed Metallica, Exodus, and Testament. His first major gig was with Forbidden, where he recorded the thrash classic "Twisted Into Form" (1990). But it was his 1992 recruitment to Slayer — filling Dave Lombardo's massive shoes — that would define his career.
 
-Bostaph's tenure with Slayer spans three stints: 1992-1996, 1997-2001 and 2013-2019. Across these stints (making him Slayer's longest-serving drummer outside of Dave Lombardo), he recorded four studio albums: "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), and "Repentless" (2015). He also performed on Slayer's historic Final World Tour, playing the band's last-ever show at the Forum in Los Angeles on November 30, 2019.
+Bostaph's tenure with Slayer spans three stints: 1992-1996, 1997-2001 and 2013-2019. Across these stints (making him Slayer's longest-serving drummer outside of Dave Lombardo), he recorded five studio albums: "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), "God Hates Us All" (2001), and "Repentless" (2015). He also performed on Slayer's historic Final World Tour, playing the band's last-ever show at the Forum in Los Angeles on November 30, 2019.
 
 What makes Bostaph remarkable isn't that he tried to be Lombardo — it's that he didn't. While honoring the classic material, Bostaph brought his own approach: tighter, more metronomic, and incredibly consistent night after night. His technical precision became a different kind of weapon, proving that Slayer's music could devastate with surgical accuracy as well as primal fury.
 
@@ -65,7 +65,7 @@ Paul's cymbal placement and selection remained consistent through Slayer's Final
 
 ## The Unsung Hero of Thrash Metal
 
-Paul Bostaph may be the most underrated drummer in thrash metal history. Spending twelve years with Slayer — more than any other drummer — recording four studio albums, and playing the band's final show, his contributions to metal deserve recognition beyond "the guy who replaced Lombardo."
+Paul Bostaph may be the most underrated drummer in thrash metal history. Spending twelve years with Slayer — more than any other drummer — recording five studio albums, and playing the band's final show, his contributions to metal deserve recognition beyond "the guy who replaced Lombardo."
 
 What makes Bostaph special isn't that he copied Dave Lombardo — it's that he didn't try to. He brought his own approach: tighter, more controlled, relentlessly consistent. His precision became a different kind of weapon, proving that Slayer's music could devastate through surgical accuracy as well as primal fury.
 

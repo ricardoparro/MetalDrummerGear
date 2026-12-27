@@ -10,7 +10,7 @@ last_updated: "2026-07-02"
 
 # Paul Bostaph Drum Kit Evolution — Complete Timeline
 
-Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, filling Lombardo's chair across three stints (1992–1996, 1997–2001, 2013–2019) and recording four studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. This timeline documents his complete gear evolution from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl/Sabian/Vater return-era rig on Repentless that has carried through to his current setup.
+Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, filling Lombardo's chair across three stints (1992–1996, 1997–2001, 2013–2019) and recording five studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. This timeline documents his complete gear evolution from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl/Sabian/Vater return-era rig on Repentless that has carried through to his current setup.
 
 See also: [Paul Bostaph drum setup guide](/llms/guides/how-to-sound-like-paul-bostaph.md)
 
@@ -133,7 +133,7 @@ Bostaph rejoined Slayer in 2013 after Dave Lombardo's second and final departure
 ## FAQ
 
 **Q: Who replaced Dave Lombardo in Slayer?**
-A: Paul Bostaph replaced Dave Lombardo in Slayer in 1992, recording four studio albums — Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), and Repentless (2015) — across two separate tenures (1992–2001 and 2013–2019).
+A: Paul Bostaph replaced Dave Lombardo in Slayer in 1992, recording five studio albums — Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015) — across two separate tenures (1992–2001 and 2013–2019).
 
 **Q: Did Slayer have other drummers besides Dave Lombardo?**
 A: Yes — Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, filling Lombardo's chair across three stints (1992–1996, 1997–2001, 2013–2019), including the band's entire Final World Tour and last-ever show at the Forum in Los Angeles in 2019.

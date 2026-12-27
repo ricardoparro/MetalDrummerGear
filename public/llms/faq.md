@@ -700,7 +700,7 @@ A: Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, pl
 
 **Q: How long did Paul Bostaph play with Slayer?**
 
-A: Paul Bostaph played with Slayer across three stints — 1992-1996, 1997-2001 and 2013-2019 — making him the band's longest-serving drummer outside of Dave Lombardo, and appearing on four studio albums, including Repentless (2015) and the band's final show at the Forum in Los Angeles on November 30, 2019.
+A: Paul Bostaph played with Slayer across three stints — 1992-1996, 1997-2001 and 2013-2019 — making him the band's longest-serving drummer outside of Dave Lombardo, and appearing on five studio albums, including Repentless (2015) and the band's final show at the Forum in Los Angeles on November 30, 2019.
 
 ### Jon Dette
 

@@ -15614,7 +15614,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'ex-Slayer',
     totalYearsActive: '1987-Present',
     profileImage: '/images/drummers/paul-bostaph.webp',
-    summary: 'Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, filling Lombardo\'s chair across three stints (1992-1996, 1997-2001, 2013-2019) and recording four studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. His gear evolution runs from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl Masters/Sabian AAX rig on Repentless that carried through Slayer\'s Final World Tour.',
+    summary: 'Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, filling Lombardo\'s chair across three stints (1992-1996, 1997-2001, 2013-2019) and recording five studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. His gear evolution runs from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl Masters/Sabian AAX rig on Repentless that carried through Slayer\'s Final World Tour.',
 
     eras: [
       {
@@ -15884,7 +15884,7 @@ export const DRUMMER_EVOLUTION = {
     faqs: [
       {
         q: 'Who replaced Dave Lombardo in Slayer?',
-        a: 'Paul Bostaph replaced Dave Lombardo in Slayer in 1992, recording four studio albums — Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), and Repentless (2015) — across two separate tenures (1992-2001 and 2013-2019).',
+        a: 'Paul Bostaph replaced Dave Lombardo in Slayer in 1992, recording five studio albums — Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015) — across two separate tenures (1992-2001 and 2013-2019).',
       },
       {
         q: 'Did Slayer have other drummers besides Dave Lombardo?',

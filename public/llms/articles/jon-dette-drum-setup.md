@@ -67,7 +67,7 @@ Dette's two Testament touring stints (1994-1995, 1997-1998) came before and betw
 
 For the complete Slayer drummer cluster — three different perspectives on the same foundational thrash catalogue:
 - **Dave Lombardo**: [Full profile and Tama setup](/drummers/dave-lombardo) — the founding Slayer drummer who defined the recorded classics
-- **Paul Bostaph**: [Full profile and Pearl setup](/drummers/paul-bostaph) — the longest-serving Slayer drummer across four studio albums and the Final World Tour
+- **Paul Bostaph**: [Full profile and Pearl setup](/drummers/paul-bostaph) — the longest-serving Slayer drummer across five studio albums and the Final World Tour
 - **Jon Dette**: This article — the touring specialist who applied Ludwig precision to Slayer's most demanding live setlists
 
 ## Key Facts
@@ -122,4 +122,4 @@ A: Yes. In 2010, Jon Dette filled in for Charlie Benante on Anthrax tour dates. 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

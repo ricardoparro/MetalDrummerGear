@@ -69,10 +69,10 @@ Full drummer profile: [Charlie Benante on MetalForge](https://metalforge.io/drum
 ### 6. Paul Bostaph
 
 **Band:** ex-Slayer / Testament
-**Highlight:** Forbidden and Exodus — Bay Area speed metal scene
-**Why ranked here:** Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands
+**Highlight:** Forbidden — Bay Area speed metal scene
+**Why ranked here:** Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands
 
-Paul Bostaph (ex-Slayer / Testament) earns rank #6 for: forbidden and exodus — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden and Exodus before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
+Paul Bostaph (ex-Slayer / Testament) earns rank #6 for: forbidden — bay area speed metal scene. Paul Bostaph cut his teeth in the Bay Area speed metal and thrash scene with Forbidden before joining Slayer in 1992, carrying that scene's velocity-first ethos into one of thrash's most influential bands.
 
 Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 

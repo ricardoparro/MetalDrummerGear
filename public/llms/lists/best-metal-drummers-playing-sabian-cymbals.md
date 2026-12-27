@@ -99,10 +99,10 @@ Full drummer profile: [Ray Luzier on MetalForge](https://metalforge.io/drummer/r
 ### 9. Paul Bostaph
 
 **Band:** ex-Slayer / Testament
-**Highlight:** Sabian AAX — the final chapter of Slayer's longest-serving drummer
+**Highlight:** Sabian AAX — Slayer's final studio album
 **Why ranked here:** Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work.
 
-Paul Bostaph (ex-Slayer / Testament) earns rank #9 for: sabian aax — the final chapter of slayer's longest-serving drummer. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
+Paul Bostaph (ex-Slayer / Testament) earns rank #9 for: sabian aax — slayer's final studio album. Paul Bostaph spent most of his career on Paiste cymbals, but for "Repentless" (2015) — Slayer's twelfth and final studio album — producer Terry Date moved him onto a Sabian AAX setup alongside a Pearl Masters Maple kit, breaking from the Paiste line that had followed him since 1994's "Divine Intervention." Bostaph earns rank #9 for closing out Slayer's four-decade recording career, and his own longest single-band tenure, on Sabian rather than the brand that defined most of his earlier work..
 
 Full drummer profile: [Paul Bostaph on MetalForge](https://metalforge.io/drummer/paul-bostaph)
 

@@ -70,9 +70,9 @@ Full drummer profile: [Vinnie Paul on MetalForge](https://metalforge.io/drummer/
 
 **Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Death's doom-death compositional discipline
-**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require
+**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require
 
-Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #6 for: death's doom-death compositional discipline. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require.
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #6 for: death's doom-death compositional discipline. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" demonstrates how metronomic precision can serve doom-adjacent deceleration — his "Atomic Clock" discipline allows compositions to slow to doom-death tempos without losing rhythmic authority, the same technical foundation doom-death hybrids require.
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 

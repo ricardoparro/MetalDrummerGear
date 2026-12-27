@@ -80,9 +80,9 @@ Full drummer profile: [Igor Cavalera on MetalForge](https://metalforge.io/drumme
 
 **Band:** ex-Death / ex-Testament / ex-Dethklok / Dark Angel
 **Highlight:** Doom-death tempo discipline stoner metal's slower wing depends on
-**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing.
+**Why ranked here:** Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing.
 
-Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death tempo discipline stoner metal's slower wing depends on. Gene Hoglan's work on Death's "Individual Thought Patterns" and "The Sound of Perseverance" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing..
+Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel) earns rank #7 for: doom-death tempo discipline stoner metal's slower wing depends on. Gene Hoglan's work on Death's "Individual Thought Patterns" and "Symbolic" shows how metronomic control allows a band to slow to stoner and doom-adjacent tempos without losing rhythmic authority, the same tempo discipline the genre's slower, Sleep-influenced wing requires. Gene Hoglan earns rank #7 for a technical foundation that translates directly into stoner metal's patient, riff-locked pacing..
 
 Full drummer profile: [Gene Hoglan on MetalForge](https://metalforge.io/drummer/gene-hoglan)
 

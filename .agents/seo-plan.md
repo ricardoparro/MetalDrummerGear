@@ -22814,3 +22814,54 @@ Five slots left unused: the remaining leads need a source opened first.
 4. After #12142 merges: McBrain price-history and album-article residue.
 5. Alex Bent leads.
 6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+
+---
+
+## 2026-12-27 ~01:xx UTC run (bank-capped — 2 proposals filed: #12149, #12150)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12134 and #12144 `ai-fix`, #12143, #12135 and #12145 accepted and sequenced) → 26 after filing. Metrics fresh (01:03 UTC). Sunday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+- `[Guitar/javier-reyes]` (ESP): held at the portrait gate, fourteenth check. Read titles, descriptions and categories of all files in `Category:Animals as Leaders` and its two festival subcategories; none names Reyes.
+- `[Guitar/misha-mansoor]` (Jackson): held at the portrait gate. Periphery category and its 2015 subcategory name nobody but Mark Holcomb.
+- `[Guitar/lita-ford]` (BC Rich): held at the model gate. bcrich.com product sitemap still has no Lita Ford model.
+- `[Guitar/ola-englund]` (Solar): held at the model gate. One search, third-party coverage only; Solar's own site not read.
+- `[Guitar/adam-jones]` (Gibson): **filed #12149.** Gibson product page read in HTML (Adam Jones Les Paul Standard, Antique Silverburst, full spec table). Rig: Guitar World, 2019-10-02, producer Joe Barresi on the *Fear Inoculum* sessions (Studio, 2019). Portrait: Commons Roskilde 2006, CC BY 2.0, Flickr review passed. Stated in the issue: the studio guitar is a Les Paul Custom, not the signature Standard; the face in the photo is in shadow, so identification rests on the file description; "1979" and "volute" are not on Gibson's page and are barred.
+- Javier Reyes and Misha Mansoor have now failed the same gate on every check because Commons has no file naming them. Re-checking daily costs a slot of research and changes nothing. Suggest the brief script move both to the end of the chain or drop them until a photo appears. Not edited this run.
+- New primary-source lead for the brief: none researched this run.
+
+### Audit
+- robots.txt (live, GPTBot UA): all 8 AI crawlers `Allow: /`. Sitemap 3,130 `<loc>`, 0 `/llms/`, 21 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/paul-bostaph`, `/articles/slipknot-self-titled-drum-setup` all 200 and self-canonical; JSON-LD blocks 3/3/4; Quick Facts table on the drummer page.
+- `/guitar/fredrik-thordendal` returned 404 and is not in the live sitemap. Not a fault: PR #12130 merged 12-26 07:42, after the 06:04 daily deploy. The 12-26 list re-key (#12147) is not live yet either. Both should appear after today's 06:00 deploy; check next run.
+- GSC 7d: 255 clicks / 18,925 impr / 1.35% / pos 8.9. GA4: 1,023 sessions, 372 organic; Singapore 437 sessions at 436 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table moved to 12-18..24: drummer profiles 55 clicks vs 78 (2,742 impressions), guitar 1 vs 2 (449 impressions), homepage and directory 0 vs 0. Alert state unchanged (profile impressions level 2, clicks level 1, sitewide clicks level 1). The window includes 12-24. No new evidence, no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: does the site list all of Bostaph's Slayer albums?
+"Next run" item 2.
+- **#12150 — "four studio albums".** 17 sentences in five data files give Bostaph four Slayer studio albums; nine list them and leave out *God Hates Us All* (2001). `bands.js` credits him with five, Wikipedia's album page (personnel from the liner notes) lists him on drums, and his Wikipedia discography has the same five. Two lines that say "four in his first tenure" and include the album are correct and stay. The kit article's "Four Albums of Slayer Precision" section has no *God Hates Us All* paragraph; the issue asks for a short factual one with no gear or playing claims. Sequenced after #12144 (same sentences). Liner notes not seen. No traffic number attached.
+
+### Leads, not filed (each needs its source opened or a call made first)
+- Bostaph Forbidden years (root 1987–1989, extended bio 1986–1991, Wikipedia band page 1987–1992, his own page 1985–1992). CEO call on the source.
+- Roster `band` labels with no "ex-": Menza and DeGrasso "Megadeth", Barker "Dimmu Borgir", Rüdinger "Trivium". Not opened.
+- Koperweis *Weightless* wording (three lines).
+- Guitar World's "Jambi" piece on Adam Jones (2019-08-30) and Barresi's "like the last record" remark — leads for the Gear History Editor once #12149 ships.
+- Carried, untouched: Hoglan article's unattributed closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray "2014 — Recorded Forces of the Northern Night" and `bands.js` meta; Alex Bent tenure wording; Rüdinger leads; Roddy "without punch-ins or editing"; Talley; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)"; Casagrande article `gearTimeline` *Kairos* (looks unrendered).
+
+Six slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12149, #12150 — filed this run (#12150 waits for #12144)
+- #12143, #12135, #12145 — accepted, waiting behind #12134
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (expect "paused: daily limit" until 12-28).
+2. After 06:00 deploy: confirm `/guitar/fredrik-thordendal` is 200 and in the sitemap.
+3. Open a source each for the roster labels of Menza, DeGrasso, Barker and Rüdinger.
+4. After #12142 merges: McBrain price-history and album-article residue.
+5. Alex Bent leads.
+6. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.

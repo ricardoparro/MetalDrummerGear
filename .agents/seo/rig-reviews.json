@@ -58,5 +58,10 @@
     "date": "2026-12-23",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12085"
+  },
+  "john-petrucci": {
+    "date": "2026-12-27",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12159"
   }
 }

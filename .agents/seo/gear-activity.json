@@ -299,5 +299,12 @@
     "slot": "daily",
     "slug": "ryan-van-poederooyen",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-27",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "john-petrucci",
+    "result": "proposed"
   }
 ]

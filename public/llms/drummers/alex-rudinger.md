@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 source: "https://metalforge.io"
-last_updated: "2026-12-25"
+last_updated: "2026-12-27"
 ---
 
 # Alex Rüdinger — Drum Kit & Gear Setup
@@ -34,11 +34,11 @@ Rüdinger is also a D'Addario/Evans artist: Evans' own artist page credits him w
 
 ## Biography
 
-Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012. He went on to join The HAARP Machine (2012–2013) and technical death metal band The Faceless (2013–2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019–2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium.
+Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012. He went on to join The HAARP Machine (2012–2013) and technical death metal band The Faceless (2013–2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019–2021) and Light the Torch (2021). He joined Trivium in October 2025, replacing Alex Bent, played his first show with the band on October 31, 2025, and made his recording debut with them on "Crown in the Grave" (2026).
 
 Alex Rüdinger (born November 18, 1991, in Frederick, Maryland) is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012.
 
-He went on to join The HAARP Machine (2012-2013) and technical death metal band The Faceless (2013-2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019-2021) and Light the Torch (2021). In 2025 he became the touring/studio drummer for Trivium, bringing his technical drum set vocabulary to one of modern metal's most prominent bands.
+He went on to join The HAARP Machine (2012-2013) and technical death metal band The Faceless (2013-2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in the progressive metalcore band Good Tiger from 2015 to 2018. Beyond his studio bands, Rüdinger has done extensive session and touring work, including studio credits with Whitechapel (Kin, 2021), Nonvector (Ashen Time, 2024), Cognizance, and Intronaut, tour fill-ins with Monuments (2014) and Revocation, and live touring with Whitechapel (2019-2021) and Light the Torch (2021). He joined Trivium in October 2025, replacing Alex Bent, and played his first show with the band on October 31, 2025, at the House of Blues in North Myrtle Beach, South Carolina. His first album with Trivium, Crown in the Grave — the band's eleventh studio album — was released on November 20, 2026, via Roadrunner Records. In a December 2026 interview on The Downbeat podcast, Rüdinger said the band wrote most of the album together in a room.
 
 ## Career Highlights
 
@@ -51,7 +51,8 @@ He went on to join The HAARP Machine (2012-2013) and technical death metal band 
 - **2019** — Began touring with Whitechapel
 - **2021** — Recorded Kin with Whitechapel; toured with Light the Torch
 - **2024** — Recorded Ashen Time with Nonvector
-- **2025** — Became touring/studio drummer for Trivium
+- **2025** — Joined Trivium in October, replacing Alex Bent; played his first show with the band on October 31 at the House of Blues in North Myrtle Beach, South Carolina
+- **2026** — Made his recording debut with Trivium on Crown in the Grave, released November 20 via Roadrunner Records
 
 ## Style & Influences
 
@@ -73,12 +74,13 @@ Alex Rüdinger's drumming is defined by technical precision and rhythmic complex
 - **Threat Signal - Threat Signal** (2011, Independent) — Rüdinger's recording debut
 - **Whitechapel - Kin** (2021, Metal Blade Records) — Studio session credit
 - **Nonvector - Ashen Time** (2024, Independent) — Studio session credit
+- **Trivium - Crown in the Grave** (2026, Roadrunner Records) — First Trivium album with Rüdinger on drums
 
 **Tours:**
 
 - **Whitechapel Touring** (2019-2021) — Live touring drummer
 - **Light the Torch Touring** (2021) — Touring drummer
-- **Trivium Touring** (2025-present) — Touring/studio drummer
+- **Trivium Touring** (2025-present) — Drummer; first show October 31, 2025, House of Blues, North Myrtle Beach, South Carolina
 
 ## Band History
 
@@ -138,7 +140,7 @@ A: Alex Rüdinger drives his kit with Tama Speed Cobra bass drum pedals and a Ta
 
 **Q: Is Alex Rüdinger the drummer for Trivium?**
 
-A: Alex Rüdinger became Trivium's touring/studio drummer in 2025.
+A: Yes. Alex Rüdinger has been Trivium's drummer since October 2025. He played his first show with the band on October 31, 2025, and "Crown in the Grave" (November 20, 2026) is his first album with them.
 
 **Q: What bands has Alex Rüdinger played drums for?**
 
@@ -158,7 +160,7 @@ A: Alex Rüdinger uses Tama Roadpro stands and a Tama 1st Chair Ergo-Rider drum 
 - Recorded studio sessions for Whitechapel, Nonvector, Cognizance, and Intronaut
 - Filled in on tours with Monuments (2014) and Revocation
 - Co-founded instrumental project Conquering Dystopia in 2013, still active as of this writing
-- Became Trivium's touring/studio drummer in 2025
+- Joined Trivium in October 2025, replacing Alex Bent; Crown in the Grave (November 20, 2026) is his first album with the band
 - Is an official Tama, Evans, and Meinl endorsed artist
 
 ## Signature Licks on MetalForge
@@ -190,6 +192,9 @@ Dated brand-endorsement timeline: [Alex Rüdinger's endorsement history](https:/
 - [Wikipedia: Alex Rüdinger](https://en.wikipedia.org/wiki/Alex_R%C3%BCdinger)
 - [Tama Drums Artist Page — Alex Rüdinger](https://www.tama.com/usa/artists/detail/975.html)
 - [D'Addario Artist Page — Alex Rüdinger (Evans Drumheads)](https://www.daddario.com/artists/evans-drumheads/alex_rudinger/)
+- [Blabbermouth (2025-11-01): Trivium plays first show with new drummer Alex Rüdinger](https://blabbermouth.net/news/watch-trivium-plays-first-show-with-new-drummer-alex-rudinger)
+- [Blabbermouth (2026-06-18): Paolo Gregoletto on new drummer Alex Rüdinger](https://blabbermouth.net/news/triviums-paolo-gregoletto-on-new-drummer-alex-rudinger-hes-a-machine)
+- [Blabbermouth (2026-12-24): Alex Rüdinger on joining Trivium and Crown in the Grave](https://blabbermouth.net/news/trivium-drummer-alex-rudinger-opens-up-about-joining-band-a-decade-after-passing-on-gig-and-helping-shape-crown-in-the-grave)
 
 ---
 
@@ -197,4 +202,4 @@ Dated brand-endorsement timeline: [Alex Rüdinger's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-25 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

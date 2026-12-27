@@ -9,7 +9,7 @@
 
 Alex Rüdinger received his first drum kit at age 12 and began his professional career at 18, filling in for Threat Signal and appearing on the band's self-titled album (2011) before departing in April 2012. He went on to join The HAARP Machine (2012-2013) and technical death metal band The Faceless (2013-2014), and has been a member of the instrumental project Conquering Dystopia since 2013 and progressive band 7 Horns 7 Eyes since 2018. He also drummed in progressive metalcore band Good Tiger from 2015 to 2018.
 
-Beyond his studio bands, Rüdinger has built one of modern metal's busiest session résumés: studio credits with Whitechapel ("Kin," 2021), Nonvector ("Ashen Time," 2024), Cognizance, and Intronaut, plus live touring with Whitechapel (2019-2021) and Light the Torch (2021) and tour fill-ins with Monuments (2014) and Revocation. In 2025 he became the touring and studio drummer for Trivium — his highest-profile gig to date, built entirely on a reputation for precision and adaptability across an unusually wide range of metal subgenres.
+Beyond his studio bands, Rüdinger has built one of modern metal's busiest session résumés: studio credits with Whitechapel ("Kin," 2021), Nonvector ("Ashen Time," 2024), Cognizance, and Intronaut, plus live touring with Whitechapel (2019-2021) and Light the Torch (2021) and tour fill-ins with Monuments (2014) and Revocation. He joined Trivium in October 2025, replacing Alex Bent, and made his recording debut with the band on "Crown in the Grave" (November 20, 2026) — his highest-profile gig to date, built entirely on a reputation for precision and adaptability across an unusually wide range of metal subgenres.
 
 This guide breaks down the technique and gear approach behind Rüdinger's sound — from his Tama Starclassic Performer B/B kit and Evans head setup to the odd-meter precision that's made him one of technical death metal's most in-demand players.
 
@@ -70,7 +70,7 @@ Rüdinger's reputation rests on technical precision applied across an unusually 
 ## FAQ
 
 **Q: Who is Alex Rüdinger and why is he significant in technical death metal?**  
-A: Alex Rüdinger is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He's played in Threat Signal, The HAARP Machine, The Faceless, Conquering Dystopia, and 7 Horns 7 Eyes, and built an extensive session résumé with Whitechapel, Intronaut, Monuments, and Revocation before becoming Trivium's touring/studio drummer in 2025.
+A: Alex Rüdinger is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He's played in Threat Signal, The HAARP Machine, The Faceless, Conquering Dystopia, and 7 Horns 7 Eyes, and built an extensive session résumé with Whitechapel, Intronaut, Monuments, and Revocation before joining Trivium in October 2025; "Crown in the Grave" (November 20, 2026) is his first album with the band.
 
 **Q: What gear should I use to sound like Alex Rüdinger?**  
 A: Rüdinger plays a Tama Starclassic Performer B/B kit with a 20" x 16" bass drum, Tama STARPHONIC Brass 14" x 6" snare, Tama Speed Cobra pedals and hardware, a documented Evans head setup, and Meinl Byzance/MB20 cymbals. A budget setup can approximate this with any Tama kit, a brass-shell snare, and a smooth double pedal.
@@ -79,7 +79,7 @@ A: Rüdinger plays a Tama Starclassic Performer B/B kit with a 20" x 16" bass dr
 A: Practice across a wide range, from mid-tempo odd-meter grooves around 140 BPM up to high-speed technical passages near 240 BPM — the point is building comfort across tempos and time signatures, not locking to one specific speed.
 
 **Q: What other bands has Alex Rüdinger played with?**  
-A: Beyond The Faceless, Rüdinger has been a member of Conquering Dystopia since 2013, 7 Horns 7 Eyes since 2018, and previously Threat Signal, The HAARP Machine, and Good Tiger. His session and touring credits include Whitechapel, Intronaut, Monuments, Revocation, Cognizance, Nonvector, and Light the Torch, and he became Trivium's touring/studio drummer in 2025.
+A: Beyond The Faceless, Rüdinger has been a member of Conquering Dystopia since 2013, 7 Horns 7 Eyes since 2018, and previously Threat Signal, The HAARP Machine, and Good Tiger. His session and touring credits include Whitechapel, Intronaut, Monuments, Revocation, Cognizance, Nonvector, and Light the Torch, and he has been Trivium's drummer since October 2025, replacing Alex Bent.
 
 ---
 

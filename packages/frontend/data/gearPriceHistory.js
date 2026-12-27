@@ -9399,7 +9399,7 @@ export const GEAR_PRICE_HISTORY = {
     albumReference: 'Trivium Touring Rig (2025-present)',
     profileImage: '/images/drummers/alex-rudinger.webp',
 
-    summary: "Alex Rüdinger's current setup, in use as he became Trivium's touring/studio drummer in 2025, documents the rig behind a drummer who built his reputation on technical precision across The Faceless, Whitechapel session work, and instrumental project Conquering Dystopia. His Tama Starclassic Performer B/B kit, Tama STARPHONIC Brass snare, and full Evans head selection are itemized directly on Tama's and Evans' own artist pages. The rig cost approximately $3,630 at 2025 retail, equivalent to roughly $3,702 today after inflation. Rüdinger is also a longtime Meinl Cymbals artist (Byzance and MB20 lines), though Meinl doesn't publish a component-level spec sheet as detailed as Tama's and Evans', so this entry omits a cymbal price rather than guessing models.",
+    summary: "Alex Rüdinger's current setup, in use as he joined Trivium in October 2025, documents the rig behind a drummer who built his reputation on technical precision across The Faceless, Whitechapel session work, and instrumental project Conquering Dystopia. His Tama Starclassic Performer B/B kit, Tama STARPHONIC Brass snare, and full Evans head selection are itemized directly on Tama's and Evans' own artist pages. The rig cost approximately $3,630 at 2025 retail, equivalent to roughly $3,702 today after inflation. Rüdinger is also a longtime Meinl Cymbals artist (Byzance and MB20 lines), though Meinl doesn't publish a component-level spec sheet as detailed as Tama's and Evans', so this entry omits a cymbal price rather than guessing models.",
 
     setup: {
       drums: {
@@ -9473,7 +9473,7 @@ export const GEAR_PRICE_HISTORY = {
 
     priceEvolution: [
       { year: 2013, price: 1800, label: 'Joins The Faceless', event: 'Becomes touring/session member of The Faceless, his breakout technical death metal association' },
-      { year: 2025, price: 3630, label: 'Original Purchase', event: "Joins Trivium as touring/studio drummer — Tama Starclassic Performer B/B, Evans, and Meinl rig documented via each brand's own artist pages" },
+      { year: 2025, price: 3630, label: 'Original Purchase', event: "Joins Trivium as drummer — Tama Starclassic Performer B/B, Evans, and Meinl rig documented via each brand's own artist pages" },
       { year: 2026, price: 3702, label: 'Current adjusted', event: 'Inflation-adjusted value of the 2025 Trivium-era Tama setup' },
     ],
 

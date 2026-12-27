@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-23 · Source: https://metalforge.io
+> Last updated: 2026-12-27 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -79,7 +79,7 @@ MetalForge publishes two categories of drummer guides: **how-to-sound-like** sty
 - [Martin Axenrot — Bloodbath (ex-Opeth)](https://metalforge.io/guides/how-to-sound-like-martin-axenrot) · Progressive Metal / Progressive Death Metal
 - [Jimmy DeGrasso — Megadeth](https://metalforge.io/guides/how-to-sound-like-jimmy-degrasso) · Thrash Metal
 - [Nick Barker — Dimmu Borgir](https://metalforge.io/guides/how-to-sound-like-nick-barker) · Black Metal / Death Metal
-- [Alex Rüdinger — Former The Faceless / Trivium](https://metalforge.io/guides/how-to-sound-like-alex-rudinger) · Technical Death Metal / Progressive Metal
+- [Alex Rüdinger — Trivium / ex-The Faceless](https://metalforge.io/guides/how-to-sound-like-alex-rudinger) · Technical Death Metal / Progressive Metal
 - [John Longstreth — Origin](https://metalforge.io/guides/how-to-sound-like-john-longstreth) · Technical Death Metal / Brutal Death Metal
 - [Waltteri Väyrynen — Opeth](https://metalforge.io/guides/how-to-sound-like-waltteri-vayrynen) · Progressive Metal / Gothic Doom Metal
 
@@ -3663,7 +3663,7 @@ A: Beyond Cradle of Filth and Dimmu Borgir, Barker has been a member of grindcor
 
 ---
 
-## How to Sound Like Alex Rüdinger (Former The Faceless / Trivium)
+## How to Sound Like Alex Rüdinger (Trivium / ex-The Faceless)
 
 **Genre:** Technical Death Metal / Progressive Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-alex-rudinger](https://metalforge.io/guides/how-to-sound-like-alex-rudinger)
@@ -3698,7 +3698,7 @@ Rüdinger's reputation rests on technical precision applied across an unusually 
 ### Frequently Asked Questions
 
 **Q: Who is Alex Rüdinger and why is he significant in technical death metal?**
-A: Alex Rüdinger is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He's played in Threat Signal, The HAARP Machine, The Faceless, Conquering Dystopia, and 7 Horns 7 Eyes, and built an extensive session résumé with Whitechapel, Intronaut, Monuments, and Revocation before becoming Trivium's touring/studio drummer in 2025.
+A: Alex Rüdinger is an American drummer known for his technical, high-precision playing across progressive and technical death metal. He's played in Threat Signal, The HAARP Machine, The Faceless, Conquering Dystopia, and 7 Horns 7 Eyes, and built an extensive session résumé with Whitechapel, Intronaut, Monuments, and Revocation before joining Trivium in October 2025; "Crown in the Grave" (November 20, 2026) is his first album with the band.
 
 **Q: What gear should I use to sound like Alex Rüdinger?**
 A: Rüdinger plays a Tama Starclassic Performer B/B kit with a 20" x 16" bass drum, Tama STARPHONIC Brass 14" x 6" snare, Tama Speed Cobra pedals and hardware, a documented Evans head setup, and Meinl Byzance/MB20 cymbals. A budget setup can approximate this with any Tama kit, a brass-shell snare, and a smooth double pedal.
@@ -3710,7 +3710,7 @@ A: Practice across a wide range, from mid-tempo odd-meter grooves around 140 BPM
 A: Three things define Rüdinger's style: fluent navigation of odd time signatures with musical, high-density fills; rapid adaptation of feel and pocket across contrasting genre contexts; and dense, evenly-spaced linear fills that stay clean at high tempo.
 
 **Q: What other bands has Alex Rüdinger played with?**
-A: Beyond The Faceless, Rüdinger has been a member of Conquering Dystopia since 2013, 7 Horns 7 Eyes since 2018, and previously Threat Signal, The HAARP Machine, and Good Tiger. His session and touring credits include Whitechapel, Intronaut, Monuments, Revocation, Cognizance, Nonvector, and Light the Torch, and he became Trivium's touring/studio drummer in 2025.
+A: Beyond The Faceless, Rüdinger has been a member of Conquering Dystopia since 2013, 7 Horns 7 Eyes since 2018, and previously Threat Signal, The HAARP Machine, and Good Tiger. His session and touring credits include Whitechapel, Intronaut, Monuments, Revocation, Cognizance, Nonvector, and Light the Torch, and he has been Trivium's drummer since October 2025, replacing Alex Bent.
 
 ---
 

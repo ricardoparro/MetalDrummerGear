@@ -1,6 +1,6 @@
 # What's In Paul Bostaph's Slayer Arsenal
 
-> Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer used from Divine Intervention to the Final World Tour, plus his current Testament setup.
+> Complete breakdown of Paul Bostaph's drum kit setup. Discover the gear Slayer's longest-serving drummer outside of Dave Lombardo used from Divine Intervention to the Final World Tour, plus his current Testament setup.
 
 **Type:** Kit Breakdown
 **Drummer(s):** [Paul Bostaph](/llms/drummers/paul-bostaph.md)
@@ -8,11 +8,11 @@
 
 ## Overview
 
-When people discuss legendary Slayer drummers, Dave Lombardo's name rightfully dominates the conversation. But there's another drummer who spent more total years behind Slayer's kit, recorded four studio albums with the band, and played the final note of their legendary career: Paul Bostaph.
+When people discuss legendary Slayer drummers, Dave Lombardo's name rightfully dominates the conversation. But there's another drummer who recorded four studio albums with the band and played the final note of their legendary career: Paul Bostaph.
 
 Born March 4, 1964, in San Francisco, California, Bostaph came up through the Bay Area thrash scene that birthed Metallica, Exodus, and Testament. His first major gig was with Forbidden, where he recorded the thrash classic "Twisted Into Form" (1990). But it was his 1992 recruitment to Slayer — filling Dave Lombardo's massive shoes — that would define his career.
 
-Bostaph's tenure with Slayer spans two separate periods: 1992-2001 and 2013-2019. Across these twelve combined years (making him Slayer's longest-serving drummer by total time), he recorded four studio albums: "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), and "Repentless" (2015). He also performed on Slayer's historic Final World Tour, playing the band's last-ever show at the Forum in Los Angeles on November 30, 2019.
+Bostaph's tenure with Slayer spans three stints: 1992-1996, 1997-2001 and 2013-2019. Across these stints (making him Slayer's longest-serving drummer outside of Dave Lombardo), he recorded four studio albums: "Divine Intervention" (1994), "Undisputed Attitude" (1996), "Diabolus in Musica" (1998), and "Repentless" (2015). He also performed on Slayer's historic Final World Tour, playing the band's last-ever show at the Forum in Los Angeles on November 30, 2019.
 
 What makes Bostaph remarkable isn't that he tried to be Lombardo — it's that he didn't. While honoring the classic material, Bostaph brought his own approach: tighter, more metronomic, and incredibly consistent night after night. His technical precision became a different kind of weapon, proving that Slayer's music could devastate with surgical accuracy as well as primal fury.
 
@@ -85,7 +85,7 @@ Playing Slayer's final note at the Forum was the culmination of Paul Bostaph's r
 
 ## Key Facts
 
-- Slayer's longest-serving drummer by total years (12 years across two tenures)
+- Slayer's drummer across three stints (1992–1996, 1997–2001, 2013–2019)
 - Recorded four Slayer studio albums: Divine Intervention, Undisputed Attitude, Diabolus in Musica, Repentless
 - Played Slayer's final show ever at the Forum, Los Angeles (November 30, 2019)
 - Bay Area thrash veteran with Forbidden, Testament, and Exodus
@@ -129,4 +129,4 @@ A: Paul Bostaph's Pearl Masters Maple Complete shell pack is estimated at $3,000
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

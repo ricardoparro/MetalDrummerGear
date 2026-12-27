@@ -15614,7 +15614,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'ex-Slayer',
     totalYearsActive: '1987-Present',
     profileImage: '/images/drummers/paul-bostaph.webp',
-    summary: 'Paul Bostaph is Slayer\'s longest-serving drummer by total years, filling Dave Lombardo\'s chair across two separate tenures (1992-2001, 2013-2019) and recording four studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. His gear evolution runs from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl Masters/Sabian AAX rig on Repentless that carried through Slayer\'s Final World Tour.',
+    summary: 'Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, filling Lombardo\'s chair across three stints (1992-1996, 1997-2001, 2013-2019) and recording four studio albums. Between and around those Slayer stints he built a parallel Bay Area thrash career with Forbidden, Testament, and Exodus. His gear evolution runs from an early Tama/Paiste Slayer rig through a mid-career DW-to-Tama switch on Diabolus in Musica and God Hates Us All, a Pacific Drums interim during his Exodus/Testament years, and a Pearl Masters/Sabian AAX rig on Repentless that carried through Slayer\'s Final World Tour.',
 
     eras: [
       {
@@ -15888,7 +15888,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Did Slayer have other drummers besides Dave Lombardo?',
-        a: 'Yes — Paul Bostaph is Slayer\'s longest-serving drummer by total years, filling in for Dave Lombardo from 1992-2001 and again from 2013-2019, including the band\'s entire Final World Tour and last-ever show at the Forum in Los Angeles in 2019.',
+        a: 'Yes — Paul Bostaph is Slayer\'s longest-serving drummer outside of Dave Lombardo, filling Lombardo\'s chair across three stints (1992-1996, 1997-2001, 2013-2019), including the band\'s entire Final World Tour and last-ever show at the Forum in Los Angeles in 2019.',
       },
       {
         q: 'What drum kit did Paul Bostaph use on Repentless?',

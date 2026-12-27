@@ -11,7 +11,7 @@ Paul Bostaph (born March 4, 1964, in San Francisco, California) stepped into one
 
 The key distinction between Bostaph and Lombardo is feel. Lombardo's aggression is pure attack — every hit is an assault. Bostaph's playing has groove at its core: his double-bass runs have a pocket, his blasts are locked into the guitar riff, and his fills land with a sense of inevitability rather than chaos. This doesn't make him "less" than Lombardo — it makes him a different drummer who served Slayer's songwriting in a different era.
 
-The clearest example is "Disciple" from God Hates Us All (2001) — a mid-tempo thrash groove where Bostaph's double bass anchors a heavy, locked-in pocket rather than blasting at maximum speed. The track won a Grammy for Best Metal Performance in 2002, demonstrating that his groove-based approach is not a compromise but a strength. He is Slayer's longest-serving drummer overall, having recorded five studio albums with the band: Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015).
+The clearest example is "Disciple" from God Hates Us All (2001) — a mid-tempo thrash groove where Bostaph's double bass anchors a heavy, locked-in pocket rather than blasting at maximum speed. The track won a Grammy for Best Metal Performance in 2002, demonstrating that his groove-based approach is not a compromise but a strength. He is Slayer's longest-serving drummer outside of Dave Lombardo, having recorded five studio albums with the band: Divine Intervention (1994), Undisputed Attitude (1996), Diabolus in Musica (1998), God Hates Us All (2001), and Repentless (2015).
 
 ## Kit Setup
 

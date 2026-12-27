@@ -73,8 +73,8 @@ A: Bostaph played a Pearl Masters Maple Complete (MCX) kit on Repentless — an 
 **Q: What drums has Paul Bostaph used throughout his career?**
 A: Bostaph's gear has moved through four distinct chapters: Tama Artstar II on Divine Intervention (1994) and Undisputed Attitude (1996), DW Collector's Series Maple on Diabolus in Musica (1998), Tama Starclassic Maple on God Hates Us All (2001), and Pearl Masters Maple Complete on Repentless (2015). Paiste cymbals were the constant throughline across nearly all of these eras.
 
-**Q: Why is Paul Bostaph considered Slayer's longest-serving drummer?**
-A: Bostaph played three separate stints with Slayer (1992-1996, 1997-2001, and 2013-2019, with Jon Dette filling in between the first two) totaling more combined years than any other drummer in the band's history, including founding drummer Dave Lombardo. He recorded five studio albums and played Slayer's final-ever show at the Forum in Los Angeles on November 30, 2019.
+**Q: How long did Paul Bostaph play with Slayer?**
+A: Bostaph played three separate stints with Slayer: 1992-1996, 1997-2001, and 2013-2019, with Jon Dette filling in during the 1996-1997 interim between the first two. He recorded five studio albums and played Slayer's final-ever show at the Forum in Los Angeles on November 30, 2019.
 
 **Q: What was significant about the Repentless recording sessions?**
 A: Repentless was the first and only Slayer studio album made without guitarist Jeff Hanneman, who died in 2013 from necrotizing fasciitis; Gary Holt of Exodus filled his touring and recording role. It was also Bostaph's first Slayer studio credit since God Hates Us All (2001), following his 2013 return after Dave Lombardo's second and final departure from the band.

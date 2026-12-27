@@ -38,7 +38,7 @@ Dirk Verbeuren plays Tama Starclassic Maple drums with a Tama S.L.P. Dynamic Bro
 
 ## Influence & Legacy
 
-Verbeuren's 12-year tenure with Soilwork established him as one of the most versatile and technically respected drummers in modern metal, and his seamless transition into one of thrash's "Big Four" bands proved his adaptability across metal's spectrum. Bostaph operates permanently in Lombardo's shadow despite recording four Slayer studio albums and being the band's longest-serving drummer by total years — his consistency and professionalism kept one of metal's most demanding catalogs alive across two separate eras and the band's entire farewell touring cycle.
+Verbeuren's 12-year tenure with Soilwork established him as one of the most versatile and technically respected drummers in modern metal, and his seamless transition into one of thrash's "Big Four" bands proved his adaptability across metal's spectrum. Bostaph operates permanently in Lombardo's shadow despite recording four Slayer studio albums and being the band's longest-serving drummer outside of Dave Lombardo — his consistency and professionalism kept one of metal's most demanding catalogs alive across two separate eras and the band's entire farewell touring cycle.
 
 ## Verdict
 
@@ -67,4 +67,4 @@ A: Paul Bostaph recorded four studio albums with Slayer: "Divine Intervention" (
 
 ---
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*

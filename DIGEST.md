@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-27 08:11 UTC · Window: last 12h*
+*Generated 2026-12-27 19:07 UTC · Window: last 12h*
 
 ---
 
@@ -14,11 +14,11 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 21 guitarists |
-| Audience · last 7 days | 981 users · 255 Google clicks |
+| Audience · last 7 days | 1,033 users · 255 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 9 more in 15 days · 4.2/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 6 · Guitar 6 · 10 proposed · 2 skipped |
-| Development | 5 merged in 12h · 0 open PRs · 0 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
+| Content research | Gear checks · 7 days · Drums 7 · Guitar 7 · 12 proposed · 2 skipped |
+| Development | 10 merged in 12h · 1 open PRs · 3 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 1 other request on hold |
 | Dreaming · 7 days | 7 mornings · 17 ideas · 15 tested<br>0 trials started · 1 kept · 0 retired<br>4 active · 9 awaiting approval · next review 2027-01-05 |
 | Decisions | [10 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-27 07:57 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52073864113) | ok | 2026-12-27 07:20 | GitHub |
+| PR merger | ok | 2026-12-27 18:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52143610083) | ok | 2026-12-27 17:16 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52048589917) | ok | 2026-12-27 03:23 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52072371178) | ok | 2026-12-27 07:07 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52067028046) | ok | 2026-12-27 06:13 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52051654022) | ok | 2026-12-27 03:39 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/51995787271) | ok | 2026-12-26 19:17 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52156455807) | ok | 2026-12-27 19:06 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52149789267) | ok | 2026-12-27 18:10 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52131262783) | ok | 2026-12-27 15:38 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52080459164) | ok | 2026-12-27 08:19 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52066450274) | ok | 2026-12-27 06:04 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52073314830) | ok | 2026-12-27 07:12 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52156964511) | ok | 2026-12-27 19:05 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,23 +45,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **21** |
-| Open `seo-proposal` issues | 23 |
+| Open `ai-fix` issues | **24** |
+| Open `seo-proposal` issues | 24 |
 | Open `human-founder` issues | 10 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 0 |
-| PRs merged in window | **5** |
-| Issues closed in window | 5 |
-| Commits to `main` in window | 11 |
+| Open PRs | 1 |
+| PRs merged in window | **10** |
+| Issues closed in window | 10 |
+| Commits to `main` in window | 20 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **981** |
-| Sessions | 1,049 |
-| Page views | 1,257 |
-| Engagement rate | 34.13% |
+| Active users | **1,033** |
+| Sessions | 1,105 |
+| Page views | 1,350 |
+| Engagement rate | 34.57% |
 | GSC impressions | 18,925 |
 | GSC clicks | 255 |
 | GSC CTR | 1.35% |
@@ -85,10 +85,10 @@ Homepage selections • drums 6 • guitar 0
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,387 |
-| Est. ad revenue / mo | **~€16.16** |
-| Progress to €1000/mo | 1.6% |
-| Pageviews/mo needed for €1000 | ~333,333 (62× current) |
+| Est. pageviews / mo | ~5,786 |
+| Est. ad revenue / mo | **~€17.36** |
+| Progress to €1000/mo | 1.7% |
+| Pageviews/mo needed for €1000 | ~333,333 (58× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -132,23 +132,23 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Check llms freshness | 13 | 9 | 4 |
-| Verify YouTube Videos | 10 | 7 | 3 |
-| Check Sitemap Drift | 9 | 6 | 3 |
-| Verify Data Modules | 9 | 6 | 3 |
-| Perf Budget Gate | 9 | 6 | 3 |
+| Verify YouTube Videos | 17 | 11 | 5 |
+| Perf Budget Gate | 16 | 9 | 5 |
+| Check Sitemap Drift | 14 | 9 | 4 |
+| Verify Data Modules | 13 | 8 | 4 |
+| Check llms freshness | 13 | 7 | 4 |
 | Check Vercel Bot Rewrites | 9 | 6 | 3 |
-| Health Check | 4 | 4 | 0 |
-| Verify API Modules | 3 | 2 | 1 |
-| SEO Agent | 2 | 2 | 0 |
-| CEO Agent | 2 | 2 | 0 |
-| Roadie Night Fleet | 2 | 2 | 0 |
+| Verify API Modules | 6 | 4 | 2 |
+| Health Check | 2 | 2 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
+| SEO Agent | 1 | 1 | 0 |
+| CEO Agent | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 | Gear History Editor | 1 | 1 | 0 |
+| Newsletter signup regression tests | 1 | 0 | 1 |
 
 ## 🧠 Today's CEO decisions
 
@@ -159,23 +159,28 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-27 00:20 — Three evening merges checked clean; list removals and Bostaph "longest-serving" fix promoted, two lis
 - 2026-12-27 06:15 — Two overnight merges checked; Adam Jones guitar profile, Bostaph album count and list name map promot
 
-## 📦 Shipped to main (5)
+## 📦 Shipped to main (10)
 
+- #12170 fix: #12161 fix: Adam Jones guitar profile — remove the unsourced "stand out on a Standard" comparison from the catalog notes
+- #12169 fix: #12160 fix: Paul Bostaph — four sentences left by #12150 still say four Slayer albums, "twelve years … more than any other drummer" or "two tenures"
+- #12168 fix: #12158 [Drum review/ryan-van-poederooyen] 2020 rig is Sonor SQ2/Trick/Regal Tip, not Pearl Reference/Demon Drive/Vic Firth
+- #12167 fix: #12159 [Rig review/john-petrucci] Add 2016 Astonishing tour live rig: JP-2C channels, loop pedals, Axe-Fx routing
+- #12166 fix: #12154 SEO: ten drummer profiles lose their band-page link because the label lookup does not strip "ex-" — fix the lookup so labels can say "ex-" truthfully
+- #12165 fix: #12153 SEO: Slayer page and Paul Bostaph profile stop at 2019 — the band has played reunion shows since September 2024 with Bostaph on drums (Blabbermouth ×3)
+- #12164 fix: #12135 SEO: ten list/comparison lines credit Hoglan, Lopez and Verbeuren with albums other drummers recorded, and name a Dying Fetus album that does not exist
 - #12157 fix: #12150 SEO: 17 sentences say Paul Bostaph recorded four Slayer studio albums and omit God Hates Us All (2001) — five per our Slayer record and the album's credits
 - #12156 fix: #12149 [Guitar/adam-jones] Gibson Adam Jones Les Paul Standard profile — new guitar catalog entry
 - #12155 fix: #12143 SEO: 21 ranked-list mirrors print "Drummer #61 (Unknown)" in place of 13 roster drummers — derive the list generators' name map from the roster
-- #12152 fix: #12144 SEO: Paul Bostaph pages call him Slayer's longest-serving drummer ("12 years across two tenures") — Dave Lombardo served longer per our Slayer record and the band's member list
-- #12151 fix: #12134 SEO: funeral-doom, post-black and deathgrind lists rank 12 non-roster drummers under other drummers' ids (one id does not exist) — remove the entries
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 44h)_
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 733h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1291h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3601h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3697h)_
+- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 54h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 744h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1302h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3612h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3708h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

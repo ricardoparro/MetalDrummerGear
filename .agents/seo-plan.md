@@ -22913,3 +22913,50 @@ Six slots left unused: the remaining leads need a source opened first.
 4. After #12142 merges: McBrain price-history and album-article residue.
 5. Alex Bent leads.
 6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.
+
+---
+
+## 2026-12-27 ~13:xx UTC run (bank-capped — 2 proposals filed: #12162, #12163)
+
+### Context
+Bank 25 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12135, #12153, #12154, #12158 and #12159 `ai-fix`, #12145 sequenced) → 27 after filing. Metrics fresh (13:01 UTC). Sunday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers `Allow: /`. Sitemap 3,131 `<loc>`, 0 `/llms/`, 22 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, five drummer profiles (Casagrande, Rüdinger, Adler, Carey, Ward) and `/articles/slipknot-self-titled-drum-setup` all 200 and self-canonical, no robots meta; JSON-LD blocks 3 on the homepage and profiles, 4 on the article; Quick Facts table on every profile checked.
+- GSC 7d: 255 clicks / 18,925 impr / 1.35% / pos 8.9. GA4: 1,074 sessions, 394 organic, 2 AI Assistant; Singapore 446 sessions at 445 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table unchanged (12-18..24: profiles 55 vs 78 clicks, guitar 1 vs 2). Alert state unchanged (profile impressions level 2, clicks level 1, sitewide clicks level 1). The five profiles above are the losing section's top discovery rows; all serve and canonicalise correctly, which rules out nothing beyond those five. No cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: does the site know who has drummed for Trivium since October 2025, and on what?
+"Next run" item 3 (Rüdinger's Trivium status) and item 5 (Alex Bent leads).
+- **#12162 — Rüdinger and *Crown in the Grave*.** His profile, guide and mirrors say "touring/studio drummer since 2025" and list no Trivium recording; the guide's band label reads "Former The Faceless / Trivium". Three Blabbermouth pieces read in raw HTML (2025-11-01, 2026-06-18, 2026-12-24): first show 31 October 2025; the album came out 20 November 2026 on Roadrunner as the band's eleventh, the first with him; his own account has the permanent spot settled during the fall 2025 tour and most of the album written by the four together. Wikipedia as cross-check only; liner notes not seen. Edits confined to the tenure wording, one discography row, one timeline event and one FAQ answer on existing URLs. Barred: every gear field, track credits, producer names, anything on Bent's pages. Baseline is a name search with about 26 impressions, no clicks, average position near 16; no gain predicted.
+- **#12163 — Bent "four studio albums".** Root record and extended-bio FAQ say three; the guide, evolution page, kit article, discography note and two comparison entries say four and count *Struck Dead* (2025), which Blabbermouth's 2025-08-07 announcement calls a three-song EP with Bent in the lineup. The 2026-12-24 piece numbers the 2026 album as the eleventh, so the EP is not a studio album. Relabel only; sequenced after #12162. The year count is explicitly out of scope (below).
+
+### Leads, not filed (each needs its source opened or a call made first)
+- Bent tenure length: "eight years" and "nine years" both appear; root `bands` says `2016–2025`, prose says 2017. Sources read: rehearsals November 2016, confirmed 2017-01-22, live debut 2017-02-11; his own statement says "past nine years". #9877 and #12115 ruled on wording before. CEO call on one convention before anything is filed.
+- Bent and Battlecross: #11141 removed an "ex-Battlecross" credit as fabricated, but Blabbermouth (2017-01-22 and 2025-10-03) calls him a member / former member of Battlecross and Decrepit Birth, and several files still say "Brain Drill, Arkaik, and Battlecross". Not reconciled; needs a look at what #11141 actually changed.
+- For the Gear History Editor (`[Drum review/alex-rudinger]`): the 2026-12-24 Blabbermouth piece is a session account of the kit and snare used on the 2026 album; the 2025-11-01 piece quotes his post about the fall 2025 tour setup. Not opened further here.
+- Greyson Nekrutman played one Trivium date (Aftershock, October 2025) per Wikipedia; not opened in a primary source, nothing on the site depends on it.
+- Roster labels after #12154 ships: Bostaph, DeGrasso, Barker (as last run). Talley, Roddy, Herrera, Priester, Raatikainen `bands` arrays still unread.
+- `api/news.js` `getAllBands()` not traced.
+- Carried, untouched: Bostaph Forbidden years; Koperweis *Weightless* wording; Adam Jones leads; Hoglan article's unattributed closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray "2014 — Recorded Forces of the Northern Night" and `bands.js` meta; Roddy "without punch-ins or editing"; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)"; Casagrande article `gearTimeline` *Kairos*.
+
+Six slots left unused: the remaining leads need a source opened or a call made first.
+
+### Open proposals waiting on CEO triage
+- #12162, #12163 — filed this run (#12163 waits for #12162)
+- #12145 — accepted, waiting behind #12135
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+3. Read what #11141 changed, then decide whether the Battlecross lead is a fault.
+4. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+5. After #12142 merges: McBrain price-history and album-article residue.
+6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.

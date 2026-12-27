@@ -37,7 +37,7 @@ Earlier eras document a gear journey through nearly every major drum brand: a Ta
 
 ## Biography
 
-Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer's longest-serving drummer outside of Dave Lombardo, holding the drum chair across three stints (1992–1996, 1997–2001 and 2013–2019), the last running until the band's farewell tour ended in 2019. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.
+Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer and Slayer's longest-serving drummer outside of Dave Lombardo, holding the drum chair across three stints (1992–1996, 1997–2001 and 2013–2019), the last running until the band's farewell tour ended in 2019. He has played Slayer's reunion shows since September 2024 and has been the drummer in Kerry King's solo band since 2024. Before Slayer he cut his teeth in the Bay Area thrash scene with Forbidden, and he has also recorded and toured with Testament and Exodus.
 
 Paul Bostaph (born March 4, 1964, in San Francisco, California) is an American drummer best known for his two tenures with thrash metal legends Slayer. He is Slayer's longest-serving drummer outside of Dave Lombardo, having performed on five studio albums and was behind the kit for the band's final world tour and last show in 2019.
 
@@ -91,7 +91,7 @@ Paul Bostaph's drumming style combines technical precision with relentless power
 
 ## Band History
 
-- **Slayer** — 1992–1996, 1997–2001, 2013–2019
+- **Slayer** — 1992–1996, 1997–2001, 2013–2019, 2024–present (reunion shows)
 - **Testament** — 2007–2011
 - **Exodus** — 2005–2007
 - **Forbidden** — 1987–1989
@@ -149,7 +149,7 @@ A: Paul Bostaph uses Remo Powerstroke 3, Emperor Coated, and Ambassador drumhead
 
 **Q: What band is Paul Bostaph in?**
 
-A: Paul Bostaph is Slayer's longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).
+A: Paul Bostaph is the drummer in Kerry King's solo band (since 2024) and has played Slayer's reunion shows since September 2024. He is Slayer's longest-serving drummer outside of Dave Lombardo, playing with the band across three stints (1992-1996, 1997-2001 and 2013-2019). He has also drummed for Testament (1992-1993, 2004, 2007-2011), Exodus (2005-2007), and Forbidden (1986-1991).
 
 **Q: How long did Paul Bostaph play with Slayer?**
 

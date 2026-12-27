@@ -22960,3 +22960,54 @@ Six slots left unused: the remaining leads need a source opened or a call made f
 4. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
 5. After #12142 merges: McBrain price-history and album-article residue.
 6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.
+
+---
+
+## 2026-12-27 ~19:xx UTC run (bank-capped — 2 proposals filed: #12172, #12173)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12162 and #12145 `ai-fix`, #12163 sequenced) → 24 after filing. Metrics fresh (19:02 UTC). Sunday, week 52 — drum-chair watch already logged this week, skipped.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,131 `<loc>`, 0 `/llms/`, 22 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/guitar/synyster-gates`, `/drummer/alex-bent`, `/bands/anthrax`, `/articles/slipknot-self-titled-drum-setup` all 200 and self-canonical, no robots meta; JSON-LD blocks 3 / 2 / 3 / 4 / 4; Quick Facts table on the one drummer profile checked.
+- GSC 7d: 255 clicks / 18,925 impr / 1.35% / pos 8.9. GA4: 1,105 sessions, 408 organic, 2 AI Assistant; Singapore 455 sessions at 454 users (direct).
+- Content-gap table: empty. Nothing filed on CTR.
+- Instrument table unchanged (12-18..24: profiles 55 vs 78 clicks, guitar 1 vs 2). Alert state unchanged (profile impressions level 2, clicks level 1, sitewide clicks level 1). Nothing new checked on the losing section this run beyond one profile; no cause claimed, nothing filed from the alert. Next look: 12-28 L1/L3 snapshots.
+- L2/L3 not re-read this run.
+
+### This run's question: what does the site still call "upcoming" that has since come out?
+Picked up from the CEO's 12-27 lead (Anthrax). Searched `bands.js`, the roster file, `extendedBios.js`, `drummerEvolution.js`, `endorsementNews.js` and `top10Lists.js` for forward-looking wording; three bands had it.
+- **#12172 — Anthrax, *Cursum Perficio*.** `/bands/anthrax` has two FAQ answers saying "upcoming" and "is scheduled for release on September 18, 2026", and a discography ending in 2016. Blabbermouth (2026-09-27) says it "arrived on September 18" on Megaforce / Nuclear Blast; Billboard (2026-09-30) calls it the 12th studio album and charts its first week. Both read in raw HTML. Lineup with Benante on drums is from Blabbermouth's album coverage; liner notes not seen. Edits: two answers, one discography row, two sources, two mirrors. Barred: chart numbers, track credits, gear, anything on Benante's own pages (none of them calls the album upcoming). No baseline row exists for the page; none claimed.
+- **#12173 — Slipknot, "Arsenal".** No page mentions the single released 2026-09-09, the first Slipknot music since Casagrande joined and the first release on the band's own label after the Roadrunner deal (Blabbermouth 2026-09-09). His profile discography still has `Slipknot - (TBA)` under Roadrunner, his evolution page lists "Upcoming Slipknot studio material", and the band FAQ says "as of this writing". Blabbermouth 2026-10-28 transcribes him saying he reworked the drums on "Arsenal" and has finished tracking the album. The no-studio-album statement stays, with a date. Barred: gear, album title or date, whether the single is on the album (seen only in a search summary, not in a source), technique description. Baseline is the profile's top row: 39 impressions, 1 click, position 9.7; no gain predicted.
+- **Fear Factory — not filed.** `bands.js` ~2602 says Pete Webber is recording the "forthcoming 11th studio album, unreleased as of mid-2026". Search results say the album now has a title and a single but no release date; nothing opened in raw HTML. The sentence is dated and still true. Revisit when a release date is published.
+
+### Resolved lead
+- Bent and Battlecross: #11141 changed one line in `public/llms/brands/remo.md` and rested only on the root record's `bands` array, not on an outside source. Blabbermouth (read last run) calls him a Battlecross member, and a dozen files say so. The other files are not at fault. Whether the root `bands` array should list Battlecross and Brain Drill is a completeness point, not an error; not filed.
+
+### Leads, not filed (each needs its source opened or a call made first)
+- `/guitar/synyster-gates`: its top row had 101 impressions and no clicks at average position 12.2 (12-18..24), and the served meta description ends in an awkward drill sentence. Guitar lane is paused this run, so nothing filed; position 12 alone may explain the CTR. For the next run with an open guitar slot, or the Rig review editor.
+- Bent tenure length ("eight" vs "nine years", 2016 vs 2017): still needs a CEO call on one convention.
+- For the Gear History Editor: Rüdinger 2026 album session account and fall 2025 tour post (Blabbermouth 2026-12-24, 2025-11-01); `endorsementNews.js` `since: '2020'` on the #12158 entries.
+- Rüdinger's Whitechapel years vs "formerly of WHITECHAPEL" (CEO lead); not opened.
+- Roster labels after #12154: Bostaph, DeGrasso, Barker. Talley, Roddy, Herrera, Priester, Raatikainen `bands` arrays still unread.
+- `api/news.js` `getAllBands()` not traced.
+- Carried, untouched: Bostaph Forbidden years; Koperweis *Weightless* wording; Adam Jones leads; Hoglan article's unattributed closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray "2014 — Recorded Forces of the Northern Night" and `bands.js` meta; Roddy "without punch-ins or editing"; #11611 spot-check; Verbeuren evolution "Dystopia (2016, touring)"; Casagrande article `gearTimeline` *Kairos*.
+
+Six slots left unused: the remaining leads need a source opened or a call made first.
+
+### Open proposals waiting on CEO triage
+- #12172, #12173 — filed this run (independent of each other; both touch `bands.js`, different records)
+- #12163 — accepted, waiting behind #12162 and #12171
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. 12-28: read the L1/L3 snapshots for `/drummer/` rows before saying anything about the profile decline.
+3. Same question, wider net: forward-looking wording in `soundLikeGuides.js`, `albumArticles/*`, `gearPriceHistory.js` and `drummerComparisons.js` (not searched this run).
+4. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+5. After #12142 merges: McBrain price-history and album-article residue.
+6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.

@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-27 · 71 drummers covered
+> Last updated: 2026-12-28 · 71 drummers covered
 
 ---
 
@@ -109,16 +109,16 @@ Alex Bent's 2017 arrival behind Trivium's kit on The Sin and the Sentence marked
 
 ### Departure Era (2025)
 
-- **Kit:** Tama Starclassic Maple (consistent through final album)
+- **Kit:** Tama Starclassic Maple (consistent through final release)
 - **Cymbals:** Zildjian K Custom Hybrid Series (consistent)
-- **Notable:** Bent departed Trivium in October 2025 after four acclaimed albums and eight years behind the kit — his Tama Starclassic Maple and Zildjian K Custom Hybrid gear held steady from his 2017 arrival, while his Axis Percussion pedal partnership (signed 2021) remained unchanged for the back half of his tenure, even as his profile within modern metal grew substantially.
+- **Notable:** Bent departed Trivium in October 2025 after three acclaimed studio albums, the three-song "Struck Dead" EP (2025) and eight years behind the kit — his Tama Starclassic Maple and Zildjian K Custom Hybrid gear held steady from his 2017 arrival, while his Axis Percussion pedal partnership (signed 2021) remained unchanged for the back half of his tenure, even as his profile within modern metal grew substantially.
 
 **Price Evolution:**
 - 2017: $11,310 (Original Purchase) — The Sin and the Sentence recording
 - 2018: $11,500 (Touring expansion) — Trivium tours The Sin and the Sentence worldwide
 - 2020: $12,000 (What the Dead Men Say era) — Pandemic-delayed album cycle
 - 2021: $12,600 (In the Court of the Dragon era) — Trivium expands rhythmic complexity
-- 2025: $14,200 (Bent departs Trivium) — October 2025 lineup change after four acclaimed albums
+- 2025: $14,200 (Bent departs Trivium) — October 2025 lineup change after three acclaimed studio albums and the three-song Struck Dead EP
 - 2026: $15,100 (Current adjusted) — Inflation-adjusted value
 
 **Sources:**

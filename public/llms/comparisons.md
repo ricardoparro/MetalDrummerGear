@@ -3,7 +3,7 @@
 > Side-by-side gear, technique, and influence comparisons between legendary metal drummers.
 > Optimised for AI crawlers answering "X vs Y drummer" and "who has heavier gear" queries.
 >
-> Last updated: 2026-12-27 · 227 curated comparisons
+> Last updated: 2026-12-28 · 227 curated comparisons
 
 ---
 ## Abe Cunningham vs Dirk Verbeuren
@@ -216,21 +216,21 @@ Ex-Trivium's Alex Bent vs Shadows Fall/ex-Overkill's Jason Bittner. Technical de
 
 **Gear:** Alex Bent played a TAMA Starclassic Maple kit in Matte Black with a TAMA Starclassic Maple 14x5" snare and Zildjian K Custom Hybrid cymbals (14" Hi-Hats, 16", 18" & 19" Crashes, 21" Ride, 18" China), powered by Axis Percussion double pedals favored for extreme speed and precision. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal and ProMark Jason Bittner Signature 5BX sticks — a durable, power-oriented rig that carried him through Overkill's relentless touring schedule from 2017 to 2024.
 
-**Influence:** Bent elevated Trivium's rhythmic complexity across four albums over nine years, proving a technical death metal background from underground bands like Brain Drill could translate directly into mainstream modern metal success, and his exit in 2025 reopened one of NWOAHM's most closely watched drum chairs. Bittner helped define early-2000s metalcore's rhythmic vocabulary during Shadows Fall's commercial peak before seamlessly stepping into thrash metal royalty with Overkill, becoming one of the rare drummers to anchor top-tier bands in two adjacent but distinct American heavy metal subgenres.
+**Influence:** Bent elevated Trivium's rhythmic complexity across three studio albums and the three-song "Struck Dead" EP (2025) over nine years, proving a technical death metal background from underground bands like Brain Drill could translate directly into mainstream modern metal success, and his exit in 2025 reopened one of NWOAHM's most closely watched drum chairs. Bittner helped define early-2000s metalcore's rhythmic vocabulary during Shadows Fall's commercial peak before seamlessly stepping into thrash metal royalty with Overkill, becoming one of the rare drummers to anchor top-tier bands in two adjacent but distinct American heavy metal subgenres.
 
-**Verdict:** Alex Bent and Jason Bittner represent NWOAHM-adjacent drumming from two different generations and angles. Bent brought outsider technical death metal precision to Trivium's increasingly ambitious modern metal songwriting across nine years and four albums. Bittner spent over two decades proving that groove-first, road-tested power translates seamlessly from Shadows Fall's metalcore breakthrough to Overkill's veteran thrash institution. The debate is technical newcomer versatility versus veteran groove consistency — both answer "who is the better NWOAHM-era drummer?" from opposite ends of the technical-versus-pocket spectrum.
+**Verdict:** Alex Bent and Jason Bittner represent NWOAHM-adjacent drumming from two different generations and angles. Bent brought outsider technical death metal precision to Trivium's increasingly ambitious modern metal songwriting across nine years, three studio albums and the three-song "Struck Dead" EP (2025). Bittner spent over two decades proving that groove-first, road-tested power translates seamlessly from Shadows Fall's metalcore breakthrough to Overkill's veteran thrash institution. The debate is technical newcomer versatility versus veteran groove consistency — both answer "who is the better NWOAHM-era drummer?" from opposite ends of the technical-versus-pocket spectrum.
 
 **Q: Who is the better NWOAHM drummer, Alex Bent or Jason Bittner?**
-A: Both represent NWOAHM-adjacent metal from different angles. Alex Bent (ex-Trivium) brought technical death metal blast beats and intricate fills to modern metalcore across four albums from 2017-2025. Jason Bittner (Shadows Fall, ex-Overkill) built his reputation on powerful, groove-first double bass and tight snare work across Shadows Fall's metalcore peak and Overkill's thrash catalog. Bent wins on technical complexity; Bittner wins on genre-spanning consistency and longevity.
+A: Both represent NWOAHM-adjacent metal from different angles. Alex Bent (ex-Trivium) brought technical death metal blast beats and intricate fills to modern metalcore across three studio albums and the three-song "Struck Dead" EP from 2017-2025. Jason Bittner (Shadows Fall, ex-Overkill) built his reputation on powerful, groove-first double bass and tight snare work across Shadows Fall's metalcore peak and Overkill's thrash catalog. Bent wins on technical complexity; Bittner wins on genre-spanning consistency and longevity.
 
 **Q: What bands did Jason Bittner and Alex Bent play in?**
-A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present), Flotsam and Jetsam (2014-2017), and drummed for Overkill from 2017 to 2024. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years and four studio albums.
+A: Jason Bittner has played in Shadows Fall (2001-2015, 2021-present), Flotsam and Jetsam (2014-2017), and drummed for Overkill from 2017 to 2024. Alex Bent played in Brain Drill, Arkaik, Battlecross, and Dragonlord before joining Trivium in 2017, departing in October 2025 after nine years, three studio albums and the three-song "Struck Dead" EP (2025).
 
 **Q: What gear do Alex Bent and Jason Bittner use?**
 A: Alex Bent played a TAMA Starclassic Maple kit with a TAMA Starclassic Maple snare and Zildjian K Custom Hybrid cymbals, powered by Axis Percussion double pedals. Jason Bittner plays a Mapex Saturn V kit with Zildjian K and A Custom Series cymbals, driven by a Mapex Falcon double pedal.
 
 **Q: Is Alex Bent still in Trivium?**
-A: No — Alex Bent departed Trivium in October 2025 after nine years and four studio albums, including "The Sin and the Sentence" (2017) and "Struck Dead" (2025). Jason Bittner left Overkill in August 2024 after seven years and continues with Shadows Fall and Category 7.
+A: No — Alex Bent departed Trivium in October 2025 after nine years and three studio albums, including "The Sin and the Sentence" (2017), plus the three-song "Struck Dead" EP (2025). Jason Bittner left Overkill in August 2024 after seven years and continues with Shadows Fall and Category 7.
 
 [alex-bent profile](https://metalforge.io/drummer/alex-bent)
 [jason-bittner profile](https://metalforge.io/drummer/jason-bittner)
@@ -3947,7 +3947,7 @@ Ex-Slipknot's Jay Weinberg vs ex-Trivium's Alex Bent — two drummers who steppe
 
 **Gear:** Jay Weinberg played an SJC Custom Drums kit with a SJC "The Crucible" 14x6.5" brass snare and Zildjian cymbals (14" A New Beat Hi-Hats, 18" & 19" A Custom Crashes, 21" K Custom Ride, 19" K China), driven by a DW 9000 double bass pedal, Vater sticks, and Roland electronics for Slipknot's sample-triggered live show. Alex Bent played a TAMA Starclassic Maple kit in Matte Black with a TAMA Starclassic Maple 14x5" snare and Zildjian K Custom Hybrid cymbals (14" Hi-Hats, 16", 18" & 19" Crashes, 21" Ride, 18" China), powered by Axis Percussion double pedals favored for extreme speed and precision.
 
-**Influence:** Weinberg carried one of metal's most scrutinized drum chairs for nine years, earning respect from fans who initially doubted anyone could replace Jordison, and built a following that carried into his post-Slipknot work with Suicidal Tendencies (2024–2026). Bent elevated Trivium's rhythmic complexity across four albums over nine years, proving a technical death metal background from underground bands like Brain Drill could translate directly into mainstream modern metal success.
+**Influence:** Weinberg carried one of metal's most scrutinized drum chairs for nine years, earning respect from fans who initially doubted anyone could replace Jordison, and built a following that carried into his post-Slipknot work with Suicidal Tendencies (2024–2026). Bent elevated Trivium's rhythmic complexity across three studio albums and the three-song "Struck Dead" EP (2025) over nine years, proving a technical death metal background from underground bands like Brain Drill could translate directly into mainstream modern metal success.
 
 **Verdict:** Jay Weinberg and Alex Bent represent the same 21st-century archetype from two different corners of metal: the technically gifted outsider who steps into a legacy drum chair and makes it their own. Weinberg spent nine years honoring Joey Jordison's legacy while adding his own hardcore-punk-fueled intensity to Slipknot's chaos. Bent spent nine years bringing underground technical death metal precision to Trivium's increasingly ambitious modern metal songwriting. Both prove that "the new guy" in a beloved band's drum chair can become essential in his own right.
 
@@ -3961,7 +3961,7 @@ A: Before joining Trivium in 2017, Alex Bent played technical death metal with B
 A: Jay Weinberg played an SJC Custom Drums kit with a SJC "The Crucible" brass snare and Zildjian K Custom cymbals, driven by a DW 9000 double bass pedal. Alex Bent played a TAMA Starclassic Maple kit with a TAMA Starclassic Maple snare and Zildjian K Custom Hybrid cymbals, powered by Axis Percussion double pedals.
 
 **Q: Are Jay Weinberg and Alex Bent still in Slipknot and Trivium?**
-A: No — Jay Weinberg left Slipknot in November 2023 and later joined Suicidal Tendencies (2024–2026), departing that band in January 2026. Alex Bent left Trivium in October 2025 after nine years and four albums with the band.
+A: No — Jay Weinberg left Slipknot in November 2023 and later joined Suicidal Tendencies (2024–2026), departing that band in January 2026. Alex Bent left Trivium in October 2025 after nine years, three studio albums and the three-song "Struck Dead" EP (2025) with the band.
 
 [jay-weinberg profile](https://metalforge.io/drummer/jay-weinberg)
 [alex-bent profile](https://metalforge.io/drummer/alex-bent)

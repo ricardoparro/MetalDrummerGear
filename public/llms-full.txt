@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-27
+# Last Updated: 2026-12-28
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -4162,7 +4162,7 @@ Alex Bent's drumming style combines the extreme technicality of death metal with
 - Trivium - The Sin and the Sentence (2017, Roadrunner): Critical comeback
 - Trivium - What the Dead Men Say (2020, Roadrunner): Pandemic-era release
 - Trivium - In the Court of the Dragon (2021, Roadrunner): Progressive evolution
-- Trivium - Struck Dead (2025, Roadrunner): Final album with Trivium
+- Trivium - Struck Dead (2025, Roadrunner): Three-song EP; final release with Trivium
 
 **Notable Tours**
 - Testament Fill-In Dates (2015): Filling in for Gene Hoglan
@@ -23992,4 +23992,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-27
+# Generated: 2026-12-28

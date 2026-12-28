@@ -7,7 +7,7 @@
 
 ## Overview
 
-Alex Bent served as Trivium's drummer from 2017 to 2025, stepping into the band's demanding drum chair at producer Mark Lewis's recommendation after building his reputation in the technical death metal underground with Brain Drill, Arkaik, and Battlecross. Over four studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025) — Bent elevated Trivium's rhythmic complexity while keeping the band's melodic metal accessibility intact.
+Alex Bent served as Trivium's drummer from 2017 to 2025, stepping into the band's demanding drum chair at producer Mark Lewis's recommendation after building his reputation in the technical death metal underground with Brain Drill, Arkaik, and Battlecross. Over three studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021) — and the three-song "Struck Dead" EP (2025), Bent elevated Trivium's rhythmic complexity while keeping the band's melodic metal accessibility intact.
 
 What separates Bent from a pure technical death metal drummer is restraint. He can execute blast beats and intricate fills with extreme metal clarity, but he never loses sight of the song — blending riff-locked precision with arena-ready groove.
 
@@ -68,7 +68,7 @@ Bent plays **matched grip** with a compact, controlled stroke honed in technical
 ## FAQ
 
 **Q: How long was Alex Bent Trivium's drummer?**  
-A: Alex Bent was Trivium's drummer from 2017 to 2025, recording four studio albums: "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025).
+A: Alex Bent was Trivium's drummer from 2017 to 2025, recording three studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021) — and the three-song "Struck Dead" EP (2025).
 
 **Q: What gear does Alex Bent use?**  
 A: Bent plays a TAMA Starclassic Maple kit with a 14" x 5" maple snare, Zildjian K Custom Hybrid cymbals, an Axis A Longboard double pedal (endorsed since 2021; his earlier 2017-2021 Trivium years predate this deal), and Vic Firth 5B sticks.

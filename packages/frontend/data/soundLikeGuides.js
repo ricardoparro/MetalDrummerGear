@@ -13532,13 +13532,13 @@ This guide breaks down the technique, gear, and practice approach behind Cruz's 
     readingTime: '9 min',
     intro: {
       title: "Technical Death Metal Precision Meets Modern Metal",
-      content: `Alex Bent served as Trivium's drummer from 2017 to 2025, stepping into the band's demanding drum chair at producer Mark Lewis's recommendation after building his reputation in the technical death metal underground with Brain Drill, Arkaik, and Battlecross. Over four studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025) — Bent elevated Trivium's rhythmic complexity while keeping the band's melodic metal accessibility intact.
+      content: `Alex Bent served as Trivium's drummer from 2017 to 2025, stepping into the band's demanding drum chair at producer Mark Lewis's recommendation after building his reputation in the technical death metal underground with Brain Drill, Arkaik, and Battlecross. Over three studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021) — and the three-song "Struck Dead" EP (2025), Bent elevated Trivium's rhythmic complexity while keeping the band's melodic metal accessibility intact.
 
 What separates Bent from a pure technical death metal drummer is restraint. He can execute blast beats and intricate fills with extreme metal clarity, but he never loses sight of the song. Listen to "The Sin and the Sentence" or "In the Court of the Dragon" and you'll hear a drummer capable of blistering speed who still locks tightly into Trivium's riff-driven songwriting rather than showing off for its own sake.
 
 This guide breaks down the technique, gear, and practice system behind Bent's sound — from his TAMA Starclassic Maple kit and Zildjian K Custom Hybrid cymbals to the blast-beat control that defined Trivium's most technically ambitious era.`,
       keyPoints: [
-        "Trivium drummer from 2017 to 2025 across four studio albums",
+        "Trivium drummer from 2017 to 2025 across three studio albums and the three-song \"Struck Dead\" EP (2025)",
         "Technical death metal background with Brain Drill, Arkaik, and Battlecross",
         "Blends extreme metal blast beat clarity with modern metal accessibility",
         "Filled in for Gene Hoglan on Testament tour dates before joining Trivium"
@@ -13583,7 +13583,7 @@ This guide breaks down the technique, gear, and practice system behind Bent's so
         { song: "The Sin and the Sentence", album: "The Sin and the Sentence", year: 2017, why: "Bent's studio debut with Trivium showcases his blast beat clarity and riff-lock precision" },
         { song: "Betrayer", album: "The Sin and the Sentence", year: 2017, why: "Demonstrates his ability to shift between technical passages and arena-ready groove" },
         { song: "In the Court of the Dragon", album: "In the Court of the Dragon", year: 2021, why: "Progressive song structures highlight his song-serving fill approach" },
-        { song: "Struck Dead", album: "Struck Dead", year: 2025, why: "His final album with Trivium, capturing eight years of rhythmic development" }
+        { song: "Struck Dead", album: "Struck Dead", year: 2025, why: "His final release with Trivium, capturing eight years of rhythmic development" }
       ]
     },
     gear: {
@@ -13729,7 +13729,7 @@ This guide breaks down the technique, gear, and practice system behind Bent's so
     faq: [
       {
         question: "How long was Alex Bent Trivium's drummer?",
-        answer: "Alex Bent was Trivium's drummer from 2017 to 2025, recording four studio albums: \"The Sin and the Sentence\" (2017), \"What the Dead Men Say\" (2020), \"In the Court of the Dragon\" (2021), and \"Struck Dead\" (2025)."
+        answer: "Alex Bent was Trivium's drummer from 2017 to 2025, recording three studio albums — \"The Sin and the Sentence\" (2017), \"What the Dead Men Say\" (2020), and \"In the Court of the Dragon\" (2021) — and the three-song \"Struck Dead\" EP (2025)."
       },
       {
         question: "What gear does Alex Bent use?",

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-bent"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-28"
 ---
 
 # Alex Bent — Drum Kit & Gear Setup
@@ -83,7 +83,7 @@ Alex Bent's drumming style combines the extreme technicality of death metal with
 - **Trivium - The Sin and the Sentence** (2017, Roadrunner) — Critical comeback
 - **Trivium - What the Dead Men Say** (2020, Roadrunner) — Pandemic-era release
 - **Trivium - In the Court of the Dragon** (2021, Roadrunner) — Progressive evolution
-- **Trivium - Struck Dead** (2025, Roadrunner) — Final album with Trivium
+- **Trivium - Struck Dead** (2025, Roadrunner) — Three-song EP; final release with Trivium
 
 **Tours:**
 
@@ -240,4 +240,4 @@ Dated brand-endorsement timeline: [Alex Bent's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

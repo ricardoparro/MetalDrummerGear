@@ -8072,7 +8072,7 @@ Bent's background in technical death metal—with bands like Brain Drill, Arkaik
           { name: 'Trivium - The Sin and the Sentence', year: 2017, label: 'Roadrunner', note: 'Critical comeback' },
           { name: 'Trivium - What the Dead Men Say', year: 2020, label: 'Roadrunner', note: 'Pandemic-era release' },
           { name: 'Trivium - In the Court of the Dragon', year: 2021, label: 'Roadrunner', note: 'Progressive evolution' },
-          { name: 'Trivium - Struck Dead', year: 2025, label: 'Roadrunner', note: 'Final album with Trivium' }
+          { name: 'Trivium - Struck Dead', year: 2025, label: 'Roadrunner', note: 'Three-song EP; final release with Trivium' }
         ],
         tours: [
           { name: 'Testament Fill-In Dates', year: '2015', note: 'Filling in for Gene Hoglan' },

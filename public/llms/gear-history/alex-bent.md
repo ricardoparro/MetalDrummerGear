@@ -32,10 +32,10 @@
 
 ### Departure Era (2025)
 
-- **Drums:** Tama Starclassic Maple (consistent through final album)
+- **Drums:** Tama Starclassic Maple (consistent through final release)
 - **Cymbals:** Zildjian K Custom Hybrid Series (consistent)
 - **Pedal:** Axis A21 Longboard (signed 2021, consistent since)
-- **Notable:** Bent departed Trivium in October 2025 after four acclaimed albums and eight years behind the kit — his Tama Starclassic Maple and Zildjian K Custom Hybrid gear held steady from his 2017 arrival, while his Axis Percussion pedal partnership (signed 2021) remained unchanged for the back half of his tenure, even as his profile within modern metal grew substantially.
+- **Notable:** Bent departed Trivium in October 2025 after three acclaimed studio albums, the three-song "Struck Dead" EP (2025) and eight years behind the kit — his Tama Starclassic Maple and Zildjian K Custom Hybrid gear held steady from his 2017 arrival, while his Axis Percussion pedal partnership (signed 2021) remained unchanged for the back half of his tenure, even as his profile within modern metal grew substantially.
 
 ---
 
@@ -63,7 +63,7 @@ A: Alex Bent doesn't have a personal signature product line, but he is an Axis P
 A: Alex Bent uses Zildjian K Custom Hybrid series cymbals, including a 14" K Custom Hybrid Hi-Hats, K Custom Hybrid Crashes from 16" to 19", a 21" K Custom Hybrid Ride, an 18" K Custom Hybrid China, and a 10" K Custom Hybrid Splash. The K Custom Hybrid line gives his setup extra shimmer and projection for Trivium's polished production style.
 
 **Q: Why did Alex Bent leave Trivium?**  
-A: Alex Bent departed Trivium in October 2025 after eight years and four albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025). His gear setup remained consistent (Tama Starclassic Maple, Zildjian K Custom Hybrid, and — from 2021 — Axis A21 Longboard pedals) throughout his tenure with the band.
+A: Alex Bent departed Trivium in October 2025 after eight years, three studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021) — and the three-song "Struck Dead" EP (2025). His gear setup remained consistent (Tama Starclassic Maple, Zildjian K Custom Hybrid, and — from 2021 — Axis A21 Longboard pedals) throughout his tenure with the band.
 
 ---
 

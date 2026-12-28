@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-27 · Source: https://metalforge.io
+> Last updated: 2026-12-28 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -2814,7 +2814,7 @@ Bent plays matched grip with a clean, controlled stroke honed in technical death
 - *The Sin and the Sentence* (The Sin and the Sentence, 2017) — Bent's studio debut with Trivium showcases his blast beat clarity and riff-lock precision
 - *Betrayer* (The Sin and the Sentence, 2017) — Demonstrates his ability to shift between technical passages and arena-ready groove
 - *In the Court of the Dragon* (In the Court of the Dragon, 2021) — Progressive song structures highlight his song-serving fill approach
-- *Struck Dead* (Struck Dead, 2025) — His final album with Trivium, capturing eight years of rhythmic development
+- *Struck Dead* (Struck Dead, 2025) — His final release with Trivium, capturing eight years of rhythmic development
 
 ### Gear Setup
 
@@ -2826,7 +2826,7 @@ Bent plays matched grip with a clean, controlled stroke honed in technical death
 ### Frequently Asked Questions
 
 **Q: How long was Alex Bent Trivium's drummer?**
-A: Alex Bent was Trivium's drummer from 2017 to 2025, recording four studio albums: "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025).
+A: Alex Bent was Trivium's drummer from 2017 to 2025, recording three studio albums — "The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021) — and the three-song "Struck Dead" EP (2025).
 
 **Q: What gear does Alex Bent use?**
 A: Bent plays a TAMA Starclassic Maple kit with a 14" x 5" maple snare, Zildjian K Custom Hybrid cymbals, an Axis A Longboard double pedal (endorsed since 2021; his earlier 2017-2021 Trivium years predate this deal), and Vic Firth 5B sticks.

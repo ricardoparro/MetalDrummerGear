@@ -10,7 +10,7 @@ last_updated: "2026-07-01"
 
 # Alex Bent Drum Kit Evolution — Complete Timeline
 
-Alex Bent is a technical death metal prodigy from Oakland, California, who cut his teeth in the underground with Arkaik and Brain Drill before producer Mark Lewis recommended him to Trivium in 2017. This timeline documents his complete gear evolution from the touring-grade tech-death kits of his pre-Trivium years, through the Tama Starclassic Maple rig that carried four Trivium albums, to his return to the underground with Arkaik and Dragonlord after his October 2025 departure from the band.
+Alex Bent is a technical death metal prodigy from Oakland, California, who cut his teeth in the underground with Arkaik and Brain Drill before producer Mark Lewis recommended him to Trivium in 2017. This timeline documents his complete gear evolution from the touring-grade tech-death kits of his pre-Trivium years, through the Tama Starclassic Maple rig that carried three Trivium studio albums and the three-song Struck Dead EP (2025), to his return to the underground with Arkaik and Dragonlord after his October 2025 departure from the band.
 
 See also: [Alex Bent drummer profile](/llms/drummers/alex-bent.md)
 
@@ -68,7 +68,7 @@ A: Producer Mark Lewis recommended the 24-year-old Bent to Trivium, and his 2017
 **Tours:** In the Court of the Dragon World Tour 2021–2022, Struck Dead Tour 2025
 
 **Q: Why did Alex Bent leave Trivium?**
-A: Bent's Tama and Zildjian setup matured across In the Court of the Dragon (2021) and Struck Dead (2025), expanding to a seven-piece K Custom Hybrid cymbal arsenal with a splash added for quick accent work. After eight years and four albums, Trivium announced Bent's departure in October 2025 — ending one of modern metal's most technically accomplished drum chairs.
+A: Bent's Tama and Zildjian setup matured across In the Court of the Dragon (2021) and Struck Dead (2025), expanding to a seven-piece K Custom Hybrid cymbal arsenal with a splash added for quick accent work. After eight years, three studio albums and the three-song Struck Dead EP, Trivium announced Bent's departure in October 2025 — ending one of modern metal's most technically accomplished drum chairs.
 
 - **Drums:** Tama Starclassic Maple — unchanged double bass configuration
 - **Snare:** Tama Starclassic Maple 14x5" — unchanged
@@ -81,8 +81,8 @@ A: Bent's Tama and Zildjian setup matured across In the Court of the Dragon (202
 **Key developments:**
 - In the Court of the Dragon (2021) showcased his most progressive Trivium drum parts
 - Expanded K Custom Hybrid cymbal setup to seven pieces
-- Struck Dead (2025) became his final Trivium studio album
-- Departed Trivium in October 2025 after eight years and four albums
+- The three-song Struck Dead EP (2025) became his final Trivium release
+- Departed Trivium in October 2025 after eight years, three studio albums and the Struck Dead EP
 
 > "I am beyond grateful for the incredible past nine years with TRIVIUM — filled with unforgettable moments, music, and friendships that I'll always carry with me." — *Alex Bent, statement released via Trivium's official social media, October 3, 2025 (reproduced by Blabbermouth)*
 
@@ -137,7 +137,7 @@ A: Within months of leaving Trivium, Bent returned to the technical death metal 
 ## FAQ
 
 **Q: Why did Alex Bent leave Trivium?**
-A: Trivium announced Alex Bent's departure in October 2025 after eight years and four studio albums — The Sin and the Sentence (2017), What the Dead Men Say (2020), In the Court of the Dragon (2021), and Struck Dead (2025). Bent returned to his technical death metal roots with Arkaik and Dragonlord shortly after.
+A: Trivium announced Alex Bent's departure in October 2025 after eight years, three studio albums — The Sin and the Sentence (2017), What the Dead Men Say (2020), and In the Court of the Dragon (2021) — and the three-song Struck Dead EP (2025). Bent returned to his technical death metal roots with Arkaik and Dragonlord shortly after.
 
 **Q: How did Alex Bent get into Trivium?**
 A: Producer Mark Lewis recommended Alex Bent to Trivium after working with him, and Bent joined in 2017 at age 24. His technical death metal background — Arkaik, Brain Drill, Dragonlord, and Battlecross, plus filling in for Gene Hoglan on Testament tour dates — gave him the precision Trivium needed for The Sin and the Sentence.
@@ -146,7 +146,7 @@ A: Producer Mark Lewis recommended Alex Bent to Trivium after working with him, 
 A: Since leaving Trivium, Alex Bent has continued playing a scaled-down Tama Starclassic Maple kit with his Tama Starclassic Maple 14x5" snare, a compact Zildjian K Custom Hybrid cymbal setup, and his long-running Axis A Longboard double pedal — the same core partnerships that carried his entire Trivium tenure, now sized for underground touring with Arkaik and Dragonlord.
 
 **Q: How did Alex Bent's drumming style evolve?**
-A: Bent's style formed in the technical death metal underground with Arkaik and Brain Drill, built on extreme pedal speed and technical precision. Joining Trivium in 2017 required him to adapt that technicality to serve accessible, arena-ready songwriting — a balance he maintained across four albums before returning to the tech-death scene that shaped him.
+A: Bent's style formed in the technical death metal underground with Arkaik and Brain Drill, built on extreme pedal speed and technical precision. Joining Trivium in 2017 required him to adapt that technicality to serve accessible, arena-ready songwriting — a balance he maintained across three studio albums and the three-song Struck Dead EP before returning to the tech-death scene that shaped him.
 
 **Q: What drum kit did Alex Bent use with Trivium?**
 A: Alex Bent played a Tama Starclassic Maple kit throughout his Trivium tenure, paired with a Tama Starclassic Maple 14x5" snare and an expanding Zildjian K Custom Hybrid cymbal setup.

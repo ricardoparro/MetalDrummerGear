@@ -32,13 +32,13 @@ export const articles = {
     "ogImage": "/images/drummers/alex-bent.webp",
     "intro": {
       "title": "From Tech Death Underground to Metal's Main Stage",
-      "content": "When Trivium announced Alex Bent as their new drummer in early 2017, many fans wondered: who is this guy? The answer came crushing down the moment they heard \"The Sin and the Sentence.\" Here was a drummer who could execute the most demanding technical death metal patterns while never losing sight of the groove—a perfect fit for a band that had always pushed metal's boundaries.\n\nBorn January 31, 1993, in Oakland, California, Alex Bent was only 24 when he joined Trivium. But his resume was already stacked with tech-death credentials: Brain Drill, Arkaik, Battlecross, and even filling in for the legendary Gene Hoglan on Testament tour dates. Producer Mark Lewis recommended him to Trivium, and the rest is history.\n\nOver eight years and four albums—\"The Sin and the Sentence\" (2017), \"What the Dead Men Say\" (2020), \"In the Court of the Dragon\" (2021), and \"Struck Dead\" (2025)—Bent elevated Trivium's rhythmic complexity while maintaining the accessibility that made them one of metal's biggest acts. His departure in October 2025 marked the end of an era.\n\nThis article breaks down the gear that powered Alex Bent's Trivium years: the drums, cymbals, pedals, and techniques that allowed a technical death metal prodigy to dominate festival stages and arenas worldwide.",
+      "content": "When Trivium announced Alex Bent as their new drummer in early 2017, many fans wondered: who is this guy? The answer came crushing down the moment they heard \"The Sin and the Sentence.\" Here was a drummer who could execute the most demanding technical death metal patterns while never losing sight of the groove—a perfect fit for a band that had always pushed metal's boundaries.\n\nBorn January 31, 1993, in Oakland, California, Alex Bent was only 24 when he joined Trivium. But his resume was already stacked with tech-death credentials: Brain Drill, Arkaik, Battlecross, and even filling in for the legendary Gene Hoglan on Testament tour dates. Producer Mark Lewis recommended him to Trivium, and the rest is history.\n\nOver eight years, three studio albums—\"The Sin and the Sentence\" (2017), \"What the Dead Men Say\" (2020), and \"In the Court of the Dragon\" (2021)—and the three-song \"Struck Dead\" EP (2025), Bent elevated Trivium's rhythmic complexity while maintaining the accessibility that made them one of metal's biggest acts. His departure in October 2025 marked the end of an era.\n\nThis article breaks down the gear that powered Alex Bent's Trivium years: the drums, cymbals, pedals, and techniques that allowed a technical death metal prodigy to dominate festival stages and arenas worldwide.",
       "keyPoints": [
         "Joined Trivium in 2017 at producer Mark Lewis's recommendation",
         "Technical death metal background (Brain Drill, Arkaik, Battlecross)",
         "Filled in for Gene Hoglan on Testament dates before Trivium",
         "Axis Percussion endorser—known for extreme pedal speed",
-        "Departed Trivium in October 2025 after four acclaimed albums"
+        "Departed Trivium in October 2025 after three acclaimed studio albums and the three-song \"Struck Dead\" EP (2025)"
       ]
     },
     "drumKit": {
@@ -199,7 +199,7 @@ export const articles = {
           "cymbals": "Zildjian K Custom Hybrid Series",
           "hardware": "Axis A21 Longboard, Pearl hi-hat stand/throne"
         },
-        "notes": "Bent departed Trivium in October 2025 after four acclaimed albums."
+        "notes": "Bent departed Trivium in October 2025 after three acclaimed studio albums and the three-song \"Struck Dead\" EP (2025)."
       }
     ],
     "videos": [],

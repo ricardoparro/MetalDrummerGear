@@ -13,7 +13,7 @@ When Trivium announced Alex Bent as their new drummer in early 2017, many fans w
 
 Born January 31, 1993, in Oakland, California, Alex Bent was only 24 when he joined Trivium. But his resume was already stacked with tech-death credentials: Brain Drill, Arkaik, Battlecross, and even filling in for the legendary Gene Hoglan on Testament tour dates. Producer Mark Lewis recommended him to Trivium, and the rest is history.
 
-Over eight years and four albums—"The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), "In the Court of the Dragon" (2021), and "Struck Dead" (2025)—Bent elevated Trivium's rhythmic complexity while maintaining the accessibility that made them one of metal's biggest acts. His departure in October 2025 marked the end of an era.
+Over eight years, three studio albums—"The Sin and the Sentence" (2017), "What the Dead Men Say" (2020), and "In the Court of the Dragon" (2021)—and the three-song "Struck Dead" EP (2025), Bent elevated Trivium's rhythmic complexity while maintaining the accessibility that made them one of metal's biggest acts. His departure in October 2025 marked the end of an era.
 
 This article breaks down the gear that powered Alex Bent's Trivium years: the drums, cymbals, pedals, and techniques that allowed a technical death metal prodigy to dominate festival stages and arenas worldwide.
 
@@ -68,7 +68,7 @@ With Bent's departure from Trivium in October 2025, a new chapter begins. His te
 - Technical death metal background (Brain Drill, Arkaik, Battlecross)
 - Filled in for Gene Hoglan on Testament dates before Trivium
 - Axis Percussion endorser—known for extreme pedal speed
-- Departed Trivium in October 2025 after four acclaimed albums
+- Departed Trivium in October 2025 after three acclaimed studio albums and the three-song "Struck Dead" EP (2025)
 - Double bass drum setup for acoustic power + trigger consistency
 - Minimalist tom configuration for efficient movement
 - Starclassic Maple shells chosen for warmth and sustain across Trivium's dynamic range
@@ -105,4 +105,4 @@ A: Alex Bent's Tama Starclassic Maple shell pack in a double bass setup is estim
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

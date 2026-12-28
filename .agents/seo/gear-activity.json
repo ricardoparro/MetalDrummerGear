@@ -306,5 +306,12 @@
     "slot": "daily",
     "slug": "john-petrucci",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-28",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "scott-travis",
+    "result": "proposed"
   }
 ]

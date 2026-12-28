@@ -104,5 +104,10 @@
     "date": "2026-12-27",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12158"
+  },
+  "scott-travis": {
+    "date": "2026-12-28",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12196"
   }
 }

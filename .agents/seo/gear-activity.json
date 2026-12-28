@@ -313,5 +313,12 @@
     "slot": "daily",
     "slug": "scott-travis",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-28",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "marten-hagstrom",
+    "result": "proposed"
   }
 ]

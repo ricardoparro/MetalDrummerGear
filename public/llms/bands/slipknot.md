@@ -19,7 +19,7 @@ Slipknot, formed in 1995 in Des Moines, pioneered the masked nu-metal movement.
 
 - **Joey Jordison** — 1995-2013 (Founding member, iconic masked drummer; dismissed December 12, 2013)
 - **Jay Weinberg** — 2014-2023 (Son of Max Weinberg; joined 2014, parted ways with band November 5, 2023)
-- **Eloy Casagrande** — 2024-present (Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. Has not yet recorded a Slipknot studio album.)
+- **Eloy Casagrande** — 2024-present (Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. First released recording with the band: the single "Arsenal" (September 9, 2026). No Slipknot studio album with him had been released as of December 2026.)
 
 [Eloy Casagrande full profile →](https://metalforge.io/drummer/eloy-casagrande) · [LLM markdown](https://metalforge.io/llms/drummers/eloy-casagrande.md)
 
@@ -44,7 +44,7 @@ Joey Jordison is widely regarded as one of the most influential metal drummers o
 - **Jim Root** — guitar — 1999-present
 - **Alessandro Venturella** — bass, keyboards — 2014-present (Joined as touring replacement for Donnie Steele during .5: The Gray Chapter sessions; became full member)
 - **Michael "Tortilla Man" Pfaff** — percussion, keyboards, backing vocals — 2019-present (Replaced Chris Fehn as touring member in 2019; became official member during The End, So Far recording sessions (2021-2022))
-- **Eloy Casagrande** — drums — 2024-present (Former Sepultura drummer; officially confirmed May 1, 2024; first live appearance April 25, 2024. Has not yet recorded on a released Slipknot studio album.)
+- **Eloy Casagrande** — drums — 2024-present (Former Sepultura drummer; officially confirmed May 1, 2024; first live appearance April 25, 2024. Has not yet recorded on a released Slipknot studio album as of December 2026; first released recording: "Arsenal" (single, September 2026).)
 
 ## Former Members
 
@@ -66,7 +66,7 @@ Joey Jordison is widely regarded as one of the most influential metal drummers o
 | All Hope Is Gone | 2008 | Joey Jordison |  |
 | .5: The Gray Chapter | 2014 | Jay Weinberg | Weinberg's first album; Jordison was dismissed in Dec 2013 before recording began and did not contribute; also first album without Paul Gray |
 | We Are Not Your Kind | 2019 | Jay Weinberg |  |
-| The End, So Far | 2022 | Jay Weinberg | Weinberg's final studio album with the band before his November 2023 departure. Most recent Slipknot studio album as of this writing; Eloy Casagrande has not yet recorded on a studio album. |
+| The End, So Far | 2022 | Jay Weinberg | Weinberg's final studio album with the band before his November 2023 departure. Most recent Slipknot studio album as of December 2026; Eloy Casagrande has not yet recorded on a studio album. |
 
 ## Related Bands
 
@@ -76,7 +76,7 @@ Joey Jordison is widely regarded as one of the most influential metal drummers o
 ## FAQ
 
 **Q: Who is the drummer for Slipknot?**
-A: As of 2024, Slipknot's drummer is Eloy Casagrande, the former Sepultura drummer who officially joined the band, first performing live on April 25, 2024. As of this writing he has not yet appeared on a released Slipknot studio album; the band's most recent album, The End, So Far (2022), was recorded by previous drummer Jay Weinberg.
+A: Slipknot's drummer is Eloy Casagrande, the former Sepultura drummer who officially joined in 2024 and first performed live with the band on April 25, 2024. His first released recording with Slipknot is the single "Arsenal" (September 9, 2026). As of December 2026 he had not appeared on a released Slipknot studio album; the band's most recent album, The End, So Far (2022), was recorded by previous drummer Jay Weinberg. In an October 2026 interview Casagrande said his drum tracks for the next album were finished.
 
 **Q: What happened in Slipknot's transition from Joey Jordison to Jay Weinberg?**
 A: Founding drummer Joey Jordison was dismissed from Slipknot on December 12, 2013, after 18 years in the band; the band cited "personal reasons," though Jordison said he was fired. It later emerged he had been diagnosed with acute transverse myelitis, a neurological condition affecting his drumming. Jay Weinberg, son of E Street Band drummer Max Weinberg, was brought in and recorded the band's next album, .5: The Gray Chapter (2014), as the new masked drummer.
@@ -93,6 +93,8 @@ A: Founding bassist Paul Gray died on May 24, 2010; his cause of death was confi
 - https://en.wikipedia.org/wiki/List_of_Slipknot_band_members
 - https://en.wikipedia.org/wiki/.5:_The_Gray_Chapter
 - https://en.wikipedia.org/wiki/The_End,_So_Far
+- https://blabbermouth.net/news/slipknot-surprise-releases-new-single-arsenal
+- https://blabbermouth.net/news/eloy-casagrande-reveals-he-has-finished-recording-his-parts-for-new-slipknot-album-the-drum-tracks-are-done
 
 ---
 
@@ -102,4 +104,4 @@ A: Founding bassist Paul Gray died on May 24, 2010; his cause of death was confi
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

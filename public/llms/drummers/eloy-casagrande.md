@@ -6,7 +6,7 @@ country: "Brazil"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/eloy-casagrande"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-28"
 ---
 
 # Eloy Casagrande — Drum Kit & Gear Setup
@@ -77,7 +77,7 @@ Eloy Casagrande's drumming style blends traditional thrash metal power with mode
 - **Sepultura - The Mediator...** (2013, Nuclear Blast) — First studio album with band
 - **Sepultura - Machine Messiah** (2017, Nuclear Blast) — Critical acclaim
 - **Sepultura - Quadra** (2020, Nuclear Blast) — Concept album success
-- **Slipknot - (TBA)** (2024+, Roadrunner) — New chapter begins
+- **Slipknot - "Arsenal" (single)** (2026, (sic)est Records) — First released Slipknot recording with Casagrande on drums (September 9, 2026)
 
 **Tours:**
 
@@ -233,4 +233,4 @@ Dated brand-endorsement timeline: [Eloy Casagrande's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

@@ -883,7 +883,7 @@ Starting drums at age 7 and joining Sepultura at just 20, Casagrande represented
           { name: 'Sepultura - The Mediator...', year: 2013, label: 'Nuclear Blast', note: 'First studio album with band' },
           { name: 'Sepultura - Machine Messiah', year: 2017, label: 'Nuclear Blast', note: 'Critical acclaim' },
           { name: 'Sepultura - Quadra', year: 2020, label: 'Nuclear Blast', note: 'Concept album success' },
-          { name: 'Slipknot - (TBA)', year: '2024+', label: 'Roadrunner', note: 'New chapter begins' }
+          { name: 'Slipknot - "Arsenal" (single)', year: 2026, label: '(sic)est Records', note: 'First released Slipknot recording with Casagrande on drums (September 9, 2026)' }
         ],
         tours: [
           { name: 'Rock in Rio', year: '2022', note: 'Massive Brazilian festival performance' },

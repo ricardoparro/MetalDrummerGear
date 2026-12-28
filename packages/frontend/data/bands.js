@@ -259,7 +259,7 @@ export const bands = {
       { name: "Jim Root", role: "guitar", period: "1999-present", notes: "" },
       { name: "Alessandro Venturella", role: "bass, keyboards", period: "2014-present", notes: "Joined as touring replacement for Donnie Steele during .5: The Gray Chapter sessions; became full member" },
       { name: "Michael \"Tortilla Man\" Pfaff", role: "percussion, keyboards, backing vocals", period: "2019-present", notes: "Replaced Chris Fehn as touring member in 2019; became official member during The End, So Far recording sessions (2021-2022)" },
-      { name: "Eloy Casagrande", role: "drums", period: "2024-present", notes: "Former Sepultura drummer; officially confirmed May 1, 2024; first live appearance April 25, 2024. Has not yet recorded on a released Slipknot studio album." }
+      { name: "Eloy Casagrande", role: "drums", period: "2024-present", notes: "Former Sepultura drummer; officially confirmed May 1, 2024; first live appearance April 25, 2024. Has not yet recorded on a released Slipknot studio album as of December 2026; first released recording: \"Arsenal\" (single, September 2026)." }
     ],
     formerMembers: [
       { name: "Joey Jordison", role: "drums", period: "1995-2013", notes: "Founding member; dismissed December 12, 2013; later revealed to have been diagnosed with acute transverse myelitis; died July 26, 2021 at age 46" },
@@ -273,7 +273,7 @@ export const bands = {
     drummerHistory: [
       { drummer: "joey-jordison", period: "1995-2013", notes: "Founding member, iconic masked drummer; dismissed December 12, 2013" },
       { drummer: "jay-weinberg", period: "2014-2023", notes: "Son of Max Weinberg; joined 2014, parted ways with band November 5, 2023" },
-      { drummer: "eloy-casagrande", period: "2024-present", notes: "Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. Has not yet recorded a Slipknot studio album." }
+      { drummer: "eloy-casagrande", period: "2024-present", notes: "Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. First released recording with the band: the single \"Arsenal\" (September 9, 2026). No Slipknot studio album with him had been released as of December 2026." }
     ],
     discography: [
       { title: "Slipknot", year: 1999, drummer: "joey-jordison" },
@@ -282,7 +282,7 @@ export const bands = {
       { title: "All Hope Is Gone", year: 2008, drummer: "joey-jordison" },
       { title: ".5: The Gray Chapter", year: 2014, drummer: "jay-weinberg", notes: "Weinberg's first album; Jordison was dismissed in Dec 2013 before recording began and did not contribute; also first album without Paul Gray" },
       { title: "We Are Not Your Kind", year: 2019, drummer: "jay-weinberg" },
-      { title: "The End, So Far", year: 2022, drummer: "jay-weinberg", notes: "Weinberg's final studio album with the band before his November 2023 departure. Most recent Slipknot studio album as of this writing; Eloy Casagrande has not yet recorded on a studio album." }
+      { title: "The End, So Far", year: 2022, drummer: "jay-weinberg", notes: "Weinberg's final studio album with the band before his November 2023 departure. Most recent Slipknot studio album as of December 2026; Eloy Casagrande has not yet recorded on a studio album." }
     ],
     // Issue #7138: L3 flagged /bands/slipknot crawled-not-indexed for thin
     // bot-served content (~380 words vs 600+ on drummer pages). This prose
@@ -304,7 +304,7 @@ export const bands = {
       "https://www.wikidata.org/wiki/Q188840"
     ],
     faq: [
-      { q: "Who is the drummer for Slipknot?", a: "As of 2024, Slipknot's drummer is Eloy Casagrande, the former Sepultura drummer who officially joined the band, first performing live on April 25, 2024. As of this writing he has not yet appeared on a released Slipknot studio album; the band's most recent album, The End, So Far (2022), was recorded by previous drummer Jay Weinberg." },
+      { q: "Who is the drummer for Slipknot?", a: "Slipknot's drummer is Eloy Casagrande, the former Sepultura drummer who officially joined in 2024 and first performed live with the band on April 25, 2024. His first released recording with Slipknot is the single \"Arsenal\" (September 9, 2026). As of December 2026 he had not appeared on a released Slipknot studio album; the band's most recent album, The End, So Far (2022), was recorded by previous drummer Jay Weinberg. In an October 2026 interview Casagrande said his drum tracks for the next album were finished." },
       { q: "What happened in Slipknot's transition from Joey Jordison to Jay Weinberg?", a: "Founding drummer Joey Jordison was dismissed from Slipknot on December 12, 2013, after 18 years in the band; the band cited \"personal reasons,\" though Jordison said he was fired. It later emerged he had been diagnosed with acute transverse myelitis, a neurological condition affecting his drumming. Jay Weinberg, son of E Street Band drummer Max Weinberg, was brought in and recorded the band's next album, .5: The Gray Chapter (2014), as the new masked drummer." },
       { q: "Why did Jay Weinberg leave Slipknot, and how did Eloy Casagrande replace him?", a: "Slipknot announced on November 5, 2023, that they were parting ways with Jay Weinberg, describing it as a \"creative decision.\" Several months later, former Sepultura drummer Eloy Casagrande, who auditioned in Palm Springs, CA in January 2024, was confirmed as the new drummer, debuting live on April 25, 2024, and officially announced by the band on May 1, 2024." },
       { q: "How did Paul Gray's death affect Slipknot's lineup?", a: "Founding bassist Paul Gray died on May 24, 2010; his cause of death was confirmed as an accidental overdose of morphine and fentanyl. The band's following studio album, .5: The Gray Chapter (2014), is dedicated to his memory and was also the first Slipknot album made without Joey Jordison, who was dismissed in December 2013." }
@@ -313,7 +313,9 @@ export const bands = {
       "https://en.wikipedia.org/wiki/Slipknot_(band)",
       "https://en.wikipedia.org/wiki/List_of_Slipknot_band_members",
       "https://en.wikipedia.org/wiki/.5:_The_Gray_Chapter",
-      "https://en.wikipedia.org/wiki/The_End,_So_Far"
+      "https://en.wikipedia.org/wiki/The_End,_So_Far",
+      "https://blabbermouth.net/news/slipknot-surprise-releases-new-single-arsenal",
+      "https://blabbermouth.net/news/eloy-casagrande-reveals-he-has-finished-recording-his-parts-for-new-slipknot-album-the-drum-tracks-are-done"
     ],
   },
   slayer: {

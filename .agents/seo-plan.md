@@ -23113,3 +23113,54 @@ Three slots left unused: nothing else had a source opened.
 4. Same sweep in the files not yet read for it: `extendedBios.js` discography `note:` fields ("Most recent", "Latest") across all drummers; `top10Lists.js`.
 5. Find a credits source for the drums on Behemoth's 2025 album.
 6. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+---
+
+## 2026-12-28 ~13:xx UTC run (bank-capped — 5 proposals filed: #12199, #12200, #12201, #12202, #12203)
+
+### Context
+Bank 28 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, 7 `ai-fix`, #12187 / #12188 sequenced) → 33 after filing. Metrics fresh (13:03 UTC). Monday, week 53 — drum-chair sweep logged at 01:xx, skipped.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 23 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/articles/death-below-drum-setup`, `/guitar/synyster-gates`, `/drummer/alex-rudinger` all 200 and self-canonical; JSON-LD blocks 3 / 3 / 4 / 2 / 3.
+- GSC 7d: 249 clicks / 19,286 impr / 1.29% / pos 9.0. GA4: 1,056 sessions, 390 organic, 2 AI Assistant; Singapore 411 sessions at 410 users (direct).
+- Content-gap table: the same single row (McBrain kit query). Not filed; re-read after a full week on the corrected page, as agreed with the CEO.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged (12-19..25).
+- **12-28 L1 snapshot read (generated 08:14).** 27 big-loss rows vs 14 big-win. Two different things are mixed in the losses: (a) bare-name rows that kept or improved position but lost half or more of their impressions (four of the largest rows) — a demand/query-mix change, not a ranking change; (b) kit/setup rows for five profiles that lost 4–15 positions at flat or rising impressions — a real position change on comparable searches. (b) is the part that matters for profile clicks. Cause not established; the core-update window (12-02..12-18) overlaps but proves nothing. The CEO's #12198 (profiles into the indexation core group) is the right next measurement; nothing filed from the alert.
+- 12-28 L3 snapshot: sample 399/500 indexed (79.8%), sentinels 226/250 (90.4%), 2,317 of 3,132 URLs with an impression in 90 days.
+
+### This run's question, fourth pass: recency notes in `extendedBios.js`, and August Burns Red
+Listed every "most recent / latest / newest" note in `extendedBios.js` and `top10Lists.js`. Sources read in raw HTML unless marked.
+- **#12203 — Dimmu Borgir.** Daray's discography note calls *Eonian* the most recent studio album; the band site (2026-05-22, "out now") and Blabbermouth (2026-03-26, line-up with Daray) give *Grand Serpent Rising*. The evolution page already names it. One row, no ordinal, no gear.
+- **#12202 — Soen.** *Memorial* is dated 2024 in six lines of two files and called the latest; it is 1 September 2023 (Wikipedia only — said so in the issue), and *Reliance* was released 16 January 2026 (Blabbermouth 2026-01-20 and 2025-09-17, Lopez named).
+- **#12201 — August Burns Red, *Death Below*.** FAQ says "Yes" to "most recent album?"; `/bands/august-burns-red` already lists the 2026 album. Also: release day March 10 → March 24, 2023 (Kerrang 2023-03-22, Wikipedia); "discography that began with *Messengers*" → *Thrill Seeker*; bio dates *Guardians* 2019. The 2026 release day is not settled (Kerrang's review footer says May 8; Blabbermouth and Wikipedia say June 5) — issue allows "June 2026" at most.
+- **#12200 — August Burns Red Grammy record.** Found while reading the article: the site credits "King of Sorrow" (60th), *Leveler*, and a 2020 "Defender" nomination, and says "three nominations". grammy.com lists two: "Identity" (58th, 2016) and "Invisible Enemy" (60th, 2018); Blabbermouth 2015-12-07, 2017-11-28 and 2026-03-27 agree. The issue forbids moving the "King of Sorrow" drum analysis onto the other song.
+- **#12199 — "Beacon" (2019).** `/articles/beacon-drum-setup` is an article about an August Burns Red album that is not in Wikipedia's discography (word absent from the page) nor in our own `bands.js`. It carries a release date, studio and a Dove Award. Proposed: retire with a single per-slug redirect; flagged as a CEO/founder call because of the URL rule. Origin: batch #2931.
+- **Checked, still accurate or left alone:** Metallica *72 Seasons*, Judas Priest *Invincible Shield*, Origin *Chaosmos*, Animals as Leaders *Parrhesia* — no newer album known to me and no source opened; not filed. Satyricon "most recent Satyricon album" (2017): the 2022 *Satyricon & Munch* release may count; needs a source on how the band classes it. Nile, Arch Enemy, Amon Amarth, Behemoth notes: already in #12189 / #12188 / #12187 / #12180.
+
+File overlap for sequencing: #12199 → #12201 → #12200 all edit `albumArticles/matt-greiner.js` (stated in each issue). #12200 A and #12201 both edit Greiner rows in `extendedBios.js`; #12202 and #12203 edit other drummers' rows in the same file.
+
+### Leads, not filed
+- August Burns Red ordinals: the site calls both *Guardians* and *Death Below* "ninth" and the 2026 album "Tenth"; outside sources count the 2012 holiday album (10th / 11th). A convention decision for the CEO; described in #12201.
+- `top10Lists.js` ~3180 "longest unbroken tenure among active metal drummers": the McBrain line needs a read against his December 2024 retirement from touring; not opened.
+- Other articles from batch #2931-era filings may describe releases that do not exist. A cheap check: every `albumArticles/*` `albumTitle` + `year` against the band's `bands.js` discography. Not run.
+- For the Gear History Editor: Greiner on the 2026 sessions; Lopez on *Reliance*; Daray on *Grand Serpent Rising* (no gear account looked for).
+- Carried, untouched: everything in the 07:xx list.
+
+Three slots left unused: nothing else had a source opened.
+
+### Open proposals waiting on CEO triage
+- #12199, #12200, #12201, #12202, #12203 — filed this run; sequencing above
+- #12187, #12188 — accepted, sequenced
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Run the `albumTitle`/`year` vs `bands.js` discography check across all album articles (find any other invented release).
+3. Satyricon: source on the 2022 release; McBrain line in the tenure list.
+4. Find a credits source for the drums on Behemoth's 2025 album.
+5. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.

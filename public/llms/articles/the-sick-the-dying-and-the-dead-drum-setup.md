@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released September 2, 2022 on Dave Mustaine's own Tradecraft label via Universal Music Enterprises, "The Sick, the Dying... and the Dead!" is Megadeth's sixteenth studio album — and, as of 2026, remains the band's newest full-length release. It is also Dirk Verbeuren's actual studio debut with Megadeth: he joined the band in 2016 during the touring cycle for "Dystopia," whose drum parts were recorded entirely by Chris Adler (Lamb of God), but "The Sick, the Dying... and the Dead!" is the first Megadeth album Verbeuren played on in the studio, and the first built around him from day one — pre-production began in Franklin, Tennessee in May 2019, with the bulk of tracking carried out over the following two years at Dave Mustaine's home studio in Nashville alongside longtime co-producer Chris Rakestraw.
+Released September 2, 2022 on Dave Mustaine's own Tradecraft label via Universal Music Enterprises, "The Sick, the Dying... and the Dead!" is Megadeth's sixteenth studio album. It was followed in January 2026 by the self-titled "Megadeth," announced as the band's final album. It is also Dirk Verbeuren's actual studio debut with Megadeth: he joined the band in 2016 during the touring cycle for "Dystopia," whose drum parts were recorded entirely by Chris Adler (Lamb of God), but "The Sick, the Dying... and the Dead!" is the first Megadeth album Verbeuren played on in the studio, and the first built around him from day one — pre-production began in Franklin, Tennessee in May 2019, with the bulk of tracking carried out over the following two years at Dave Mustaine's home studio in Nashville alongside longtime co-producer Chris Rakestraw.
 
 That extended timeline let Verbeuren dig in as a contributor rather than just a performer: he earned his first Megadeth songwriting credits on the album, co-writing two of its tracks. The result is a record where his rhythmic fingerprint — precision double bass, jazz-informed dynamics inherited from his Soilwork years, and an ear for arrangement — is woven into the songs themselves, not just the performances of them.
 
@@ -68,7 +68,7 @@ The move to twin bass drums, an expanded cymbal setup spanning two Meinl lines, 
 
 ## Key Facts
 
-- Megadeth's sixteenth studio album and, as of 2026, the band's most recent studio release
+- Megadeth's sixteenth studio album, followed by the self-titled "Megadeth" (January 2026)
 - Dirk Verbeuren's first Megadeth album built from the ground up, including his first songwriting credits (two co-writes)
 - Debuted at #3 on the Billboard 200 — Megadeth's eighth top-10 album
 - Lead single "We'll Be Back" nominated for Grammy Award for Best Metal Performance (65th Grammy Awards, 2023)
@@ -85,7 +85,7 @@ The move to twin bass drums, an expanded cymbal setup spanning two Meinl lines, 
 
 **Q: What is Megadeth's newest album?**
 
-A: As of 2026, Megadeth's most recent studio album is "The Sick, the Dying... and the Dead!", released September 2, 2022 on Dave Mustaine's Tradecraft label via Universal Music Enterprises. It is the band's sixteenth studio album and the first to be built from the ground up around drummer Dirk Verbeuren, who joined in 2016 during the touring cycle for "Dystopia" — an album whose drum parts were recorded entirely by Chris Adler, not Verbeuren. The album debuted at #3 on the Billboard 200, Megadeth's eighth top-10 album.
+A: Megadeth's newest album is the self-titled "Megadeth," released in January 2026 on Dave Mustaine's Tradecraft imprint via BLKIIBLK and announced as the band's final album. It is the follow-up to "The Sick, the Dying... and the Dead!", released September 2, 2022 on Tradecraft via Universal Music Enterprises. That 2022 record is the band's sixteenth studio album and the first to be built from the ground up around drummer Dirk Verbeuren, who joined in 2016 during the touring cycle for "Dystopia" — an album whose drum parts were recorded entirely by Chris Adler, not Verbeuren. The 2022 album debuted at #3 on the Billboard 200, Megadeth's eighth top-10 album.
 
 **Q: Did Megadeth win a Grammy for "We'll Be Back"?**
 
@@ -121,4 +121,4 @@ A: The album was produced by Dave Mustaine and longtime Megadeth collaborator Ch
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

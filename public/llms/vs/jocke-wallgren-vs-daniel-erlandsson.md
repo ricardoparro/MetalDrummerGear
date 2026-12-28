@@ -26,7 +26,7 @@ Amon Amarth's Jocke Wallgren vs Arch Enemy's Daniel Erlandsson — two Swedish m
 
 ## Playing Style
 
-Jocke Wallgren joined Amon Amarth as touring drummer in 2016, replacing longtime drummer Fredrik Andersson, and has anchored the band's viking-metal identity across his studio albums "Berserker" (2019) and the Grammis-nominated "The Great Heathen Army" (2022) — two albums built around anthemic, riff-locked arrangements and the driving double-bass "gallop" that defines the band's sound. Daniel Erlandsson co-founded Arch Enemy in 1995 and has held the drum chair across ten studio albums, from the raw "Black Earth" (1996) through "Deceivers" (2022), emerging from the same Gothenburg melodic death metal scene that produced At The Gates — where his brother Adrian Erlandsson famously drummed on "Slaughter of the Soul" (1995). Both drummers work within Swedish melodic death metal, but Wallgren serves epic, folk-inflected narrative songwriting while Erlandsson serves Michael Amott's guitar-forward, blast-beat-driven compositions.
+Jocke Wallgren joined Amon Amarth as touring drummer in 2016, replacing longtime drummer Fredrik Andersson, and has anchored the band's viking-metal identity across his first two studio albums, "Berserker" (2019) and the Grammis-nominated "The Great Heathen Army" (2022) — two albums built around anthemic, riff-locked arrangements and the driving double-bass "gallop" that defines the band's sound. Daniel Erlandsson co-founded Arch Enemy in 1995 and has held the drum chair across ten studio albums, from the raw "Black Earth" (1996) through "Deceivers" (2022), emerging from the same Gothenburg melodic death metal scene that produced At The Gates — where his brother Adrian Erlandsson famously drummed on "Slaughter of the Soul" (1995). Both drummers work within Swedish melodic death metal, but Wallgren serves epic, folk-inflected narrative songwriting while Erlandsson serves Michael Amott's guitar-forward, blast-beat-driven compositions.
 
 ## Technique
 
@@ -67,4 +67,4 @@ A: The gallop is Amon Amarth's signature double-bass rhythmic figure — two rap
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

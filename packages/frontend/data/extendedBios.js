@@ -3328,12 +3328,13 @@ Before Amon Amarth, Wallgren was known for his work with Swedish bands including
         title: 'Notable Recordings & Tours',
         albums: [
           { name: 'Amon Amarth - Berserker', year: 2019, label: 'Metal Blade', note: 'Studio debut with Amon Amarth' },
-          { name: 'Amon Amarth - The Great Heathen Army', year: 2022, label: 'Metal Blade', note: 'Most recent studio album' }
+          { name: 'Amon Amarth - The Great Heathen Army', year: 2022, label: 'Metal Blade' },
+          { name: 'Amon Amarth - The Allfather Awakens', year: 2026, label: 'Metal Blade' }
         ],
         tours: [
           { name: 'Jomsviking World Tour', year: '2016-2017', note: 'First major touring cycle with Amon Amarth' },
           { name: 'Berserker World Tour', year: '2019-2020', note: 'Extensive international touring' },
-          { name: 'The Great Heathen Army Tour', year: '2022-2023', note: 'Current touring cycle' },
+          { name: 'The Great Heathen Army Tour', year: '2022-2023' },
           { name: 'Major Festivals', year: '2016-present', note: 'Wacken, Download, Hellfest appearances' }
         ]
       },

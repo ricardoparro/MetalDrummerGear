@@ -19869,7 +19869,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What albums has Jocke Wallgren recorded with Amon Amarth?',
-        a: 'Wallgren has recorded Berserker (2019) and The Great Heathen Army (2022) with Amon Amarth. Jomsviking (2016) was recorded by session drummer Tobias Gustafsson before Wallgren joined.',
+        a: 'Wallgren has recorded Berserker (2019), The Great Heathen Army (2022) and The Allfather Awakens (2026) with Amon Amarth. Jomsviking (2016) was recorded by session drummer Tobias Gustafsson before Wallgren joined.',
       },
       {
         q: 'What cymbals does Jocke Wallgren use?',

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-28/daily",
+  "window": "2026-12-28/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -173,27 +173,6 @@
     {
       "id": "Nf8m72yiBPg",
       "slug": "art-cruz",
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "SrChjsNFT0E",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "5tmyGX3aalw",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "gJR5772HHGs",
-      "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",
       "status": "pending"
@@ -746,6 +725,55 @@
     },
     {
       "id": "Om_iIFINgfg",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "ThxcGC9f2Y4",
+      "slug": "eloy-casagrande",
+      "added": "2026-12-28",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "uUPu_GXHqCA",
+      "slug": "eloy-casagrande",
+      "added": "2026-12-28",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "fxshkD-jAew",
+      "slug": "gavin-harrison",
+      "added": "2026-12-28",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "ORb2t0KZZQg",
+      "slug": null,
+      "added": "2026-12-28",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "SrChjsNFT0E",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "5tmyGX3aalw",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "gJR5772HHGs",
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-28",

@@ -3,7 +3,7 @@
 > Every documented drum-chair change (one drummer handing off to the next) across MetalForge's tracked metal bands, most recent first.
 > Optimised for queries like 'who is the new drummer for <band>', 'who replaced <drummer>'.
 
-> Last updated: 2026-12-27 · 123 changes across 47 bands
+> Last updated: 2026-12-28 · 123 changes across 47 bands
 
 ---
 
@@ -15,7 +15,7 @@
 - **2025** — [Cynic](https://metalforge.io/bands/cynic): Matt Lynch → Michel Belanger — Also drummer for Gorguts; joined May 2025
 - **2025** — [Iron Maiden](https://metalforge.io/bands/iron-maiden): Nicko Mcbrain → Simon Dawson — Touring-only successor to McBrain, not a formal lineup change
 - **2024** — [Sepultura](https://metalforge.io/bands/sepultura): Eloy Casagrande → Greyson Nekrutman — Joined on short notice after Casagrande's departure for the band's farewell-tour era
-- **2024** — [Slipknot](https://metalforge.io/bands/slipknot): Jay Weinberg → Eloy Casagrande — Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. Has not yet recorded a Slipknot studio album.
+- **2024** — [Slipknot](https://metalforge.io/bands/slipknot): Jay Weinberg → Eloy Casagrande — Former Sepultura drummer; joined 2024, first live show April 25, 2024. No documented interim/stand-in drummer filled the Nov 2023-Apr 2024 gap. First released recording with the band: the single "Arsenal" (September 9, 2026). No Slipknot studio album with him had been released as of December 2026.
 - **2024** — [Suicidal Tendencies](https://metalforge.io/bands/suicidal-tendencies): Greyson Nekrutman → Jay Weinberg — Former Slipknot drummer; departed January 2026
 - **2023** — [Dream Theater](https://metalforge.io/bands/dream-theater): Mike Mangini → Mike Portnoy — Rejoined the band October 2023; returned to the studio for Parasomnia (2025)
 - **2023** — [Suicidal Tendencies](https://metalforge.io/bands/suicidal-tendencies): Brandon Pertzborn → Greyson Nekrutman — Replaced Pertzborn; later joined Sepultura
@@ -152,4 +152,4 @@
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

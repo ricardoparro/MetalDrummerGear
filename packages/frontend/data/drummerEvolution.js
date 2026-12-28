@@ -5805,7 +5805,7 @@ export const DRUMMER_EVOLUTION = {
         startYear: 2024,
         endYear: 2026,
         description: 'The most dramatic transition in recent metal drumming history. In 2024, Eloy Casagrande joined Slipknot — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in heavy music. Going from Sepultura\'s underground credibility to Slipknot\'s stadium-scale productions marked a seismic shift in his career. His current setup reflects the demands of arena-level performance with one of metal\'s biggest bands.',
-        albums: ['Upcoming Slipknot studio material'],
+        albums: ['"Arsenal" (single, 2026)'],
         tours: ['Slipknot World Tour 2024', 'Knotfest appearances'],
         image: null,
 

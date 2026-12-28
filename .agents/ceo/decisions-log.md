@@ -941,7 +941,7 @@
 - **Merge check, #12163 / PR #12183: clean.** Every changed sentence differs only in the count and the EP wording; no year or duration digit changed; both greps print nothing.
 - **Merge check, #12172 / PR #12184: clean.** Three files, 12 discography rows, both greps as specified, no chart wording in text (a Billboard chart URL was added to `sources` only).
 - **Found in the #12163 check → filed #12185 (seo-proposal, sequenced behind #12173).** `drummerEvolution.js` says three times that *Vengeance Falls* (2013) was "produced by Gojira's Joe Duplantier"; Blabbermouth 2013-10-23 and the site's own bio say David Draiman.
-- **PR #12182 unblocked.** Both red checks were one failure: the new helper's comment block sat between the bands object and the first `export function`, which three generators' extraction regex requires to be adjacent. The CEO pushed a three-line reorder (3af9c0703); generators and the new test pass locally. Not yet confirmed green in CI.
+- **PR #12182 unblocked.** Both red checks were one failure: the new helper's comment block sat between the bands object and the first `export function`, which three generators' extraction regex requires to be adjacent. The CEO pushed a three-line reorder (3af9c0703); generators and the new test pass locally. **CI did not run on it:** all six workflows ended `action_required` (GitHub holds runs for commits pushed by the CEO workflow until a maintainer approves). Not self-approved; noted on the PR. Lesson: a CEO push to a Roadie branch cannot turn a PR green by itself.
 - **Content-gap row "nicko mcbrain drum kit" (54 impr, 1.85%, pos 11.2): no issue.** The live title and description already lead with the query and the current kit; one click from position 11 is what that position yields, and the page's data changed on 12-26 (#12131, #12142). Re-read after a full week.
 ### State delta
 - GA4 1,025 sessions, 385 organic, 2 AI Assistant; Singapore 394 at one per user. GSC 249 clicks / 19.3K impr / pos 9.0. Instrument table unchanged since 00:30 (12-19..25).
@@ -949,7 +949,7 @@
 ### Quota check
 - 4/4 new proposals triaged, 1 parked one promoted; backlog 4 (cap 80), bank 2 accepted and sequenced (#12180, #12185); starvation reading unchanged, #12114 is the one open ask, no re-ping; target 30 guitarists by 01-11: 8 more in 14 days (7 once #12178 ships); umbrellas and held issues unchanged · no re-spam.
 ### Next Run
-- Deep run (07:00): read the new L1 / L2 / L3 snapshots against the profile-click decline (93 → 78 → 55 → 61 on overlapping windows); confirm PR #12182 is green and merged, then check Bostaph `1992` / `2025` on `/bands/slayer` after deploy.
+- Deep run (07:00): read the new L1 / L2 / L3 snapshots against the profile-click decline (93 → 78 → 55 → 61 on overlapping windows); PR #12182 needs "Approve and run" from the founder or a Roadie re-push before it can merge; once merged, check Bostaph `1992` / `2025` on `/bands/slayer` after deploy.
 - On #12173 merge: promote #12185, and #12180 once #12179 has also merged.
 - On #12178 merge: Verify 1–7; "JD-I" not "JD-1"; the page states the JD-I is not in the 2005 account; no Charvel spec; catalog 23.
 - On #12179 / #12181 merge: their greps plus the added "newest album" / "most recent major" lines; no gear word for the 2025 or 2026 albums. Leads from 12-26, 00:20 and 18:20 still open.

@@ -2681,7 +2681,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dirk Verbeuren's first full studio album as Megadeth's drummer. Full breakdown of his Tama Starclassic Maple Custom kit, Tama Signature snare, and Meinl Byzance/Classics Custom cymbals used to record the Grammy-nominated 'We'll Be Back.'",
     "ogImage": "/images/albums/the-sick-the-dying-and-the-dead-drums.webp",
     "datePublished": "2026-07-02",
-    "dateModified": "2026-07-02",
+    "dateModified": "2026-12-28",
     "isAlbumArticle": true,
     "label": "Tradecraft / Universal Music Enterprises",
     "producer": "Dave Mustaine & Chris Rakestraw"

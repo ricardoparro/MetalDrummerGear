@@ -748,7 +748,7 @@ Megadeth, formed in 1983 in Los Angeles by Dave Mustaine, is one of the 'Big Fou
 - Chris Adler — 2015-2016 (Recorded Dystopia but did not tour with the band)
 - Dirk Verbeuren — 2016-present (Former Soilwork drummer; took over touring duties in 2016 and was made permanent)
 
-**Key releases:** Killing Is My Business...and Business Is Good! (1985), Peace Sells...but Who's Buying? (1986), So Far, So Good...So What! (1988), Rust in Peace (1990), Countdown to Extinction (1992), Youthanasia (1994), Cryptic Writings (1997), Risk (1999), The World Needs a Hero (2001), The System Has Failed (2004), United Abominations (2007), Endgame (2009), Th1rt3en (2011), Super Collider (2013), Dystopia (2016), The Sick, the Dying...and the Dead! (2022)
+**Key releases:** Killing Is My Business...and Business Is Good! (1985), Peace Sells...but Who's Buying? (1986), So Far, So Good...So What! (1988), Rust in Peace (1990), Countdown to Extinction (1992), Youthanasia (1994), Cryptic Writings (1997), Risk (1999), The World Needs a Hero (2001), The System Has Failed (2004), United Abominations (2007), Endgame (2009), Th1rt3en (2011), Super Collider (2013), Dystopia (2016), The Sick, the Dying...and the Dead! (2022), Megadeth (2026)
 
 **FAQ:**
 - **Who is the drummer for Megadeth?** Dirk Verbeuren, formerly of Soilwork, has been Megadeth's drummer since 2016, and recorded The Sick, the Dying...and the Dead! (2022).

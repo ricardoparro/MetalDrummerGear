@@ -69,6 +69,7 @@ Megadeth, formed in 1983 in Los Angeles by Dave Mustaine, is one of the 'Big Fou
 | Super Collider | 2013 | Shawn Drover |  |
 | Dystopia | 2016 | Chris Adler | Adler recorded the album but did not tour it; Verbeuren took over live duties |
 | The Sick, the Dying...and the Dead! | 2022 | Dirk Verbeuren |  |
+| Megadeth | 2026 | Dirk Verbeuren | Self-titled; announced as the band's final album |
 
 ## Related Bands
 
@@ -97,6 +98,8 @@ A: Nick Menza drummed on both Rust in Peace (1990) and Countdown to Extinction (
 - https://en.wikipedia.org/wiki/List_of_Megadeth_band_members
 - https://en.wikipedia.org/wiki/The_World_Needs_a_Hero
 - https://en.wikipedia.org/wiki/The_System_Has_Failed
+- https://blabbermouth.net/news/megadeth-lands-first-ever-no-1-in-u-s-with-final-album
+- https://blabbermouth.net/news/megadeths-dirk-verbeuren-shares-official-drum-playthrough-video-for-tipping-point
 
 ---
 
@@ -106,4 +109,4 @@ A: Nick Menza drummed on both Rust in Peace (1990) and Countdown to Extinction (
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

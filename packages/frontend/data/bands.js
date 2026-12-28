@@ -1253,7 +1253,8 @@ export const bands = {
       { title: "Th1rt3en", year: 2011, drummer: "shawn-drover" },
       { title: "Super Collider", year: 2013, drummer: "shawn-drover" },
       { title: "Dystopia", year: 2016, drummer: "chris-adler", notes: "Adler recorded the album but did not tour it; Verbeuren took over live duties" },
-      { title: "The Sick, the Dying...and the Dead!", year: 2022, drummer: "dirk-verbeuren" }
+      { title: "The Sick, the Dying...and the Dead!", year: 2022, drummer: "dirk-verbeuren" },
+      { title: "Megadeth", year: 2026, drummer: "dirk-verbeuren", notes: "Self-titled; announced as the band's final album" }
     ],
     relatedBands: ["metallica", "slayer", "anthrax", "testament"],
     sameAs: [
@@ -1270,7 +1271,9 @@ export const bands = {
       "https://en.wikipedia.org/wiki/Megadeth",
       "https://en.wikipedia.org/wiki/List_of_Megadeth_band_members",
       "https://en.wikipedia.org/wiki/The_World_Needs_a_Hero",
-      "https://en.wikipedia.org/wiki/The_System_Has_Failed"
+      "https://en.wikipedia.org/wiki/The_System_Has_Failed",
+      "https://blabbermouth.net/news/megadeth-lands-first-ever-no-1-in-u-s-with-final-album",
+      "https://blabbermouth.net/news/megadeths-dirk-verbeuren-shares-official-drum-playthrough-video-for-tipping-point"
     ],
   },
   testament: {

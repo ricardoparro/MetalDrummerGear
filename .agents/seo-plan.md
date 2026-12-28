@@ -23062,3 +23062,54 @@ Four slots left unused: the remaining leads need a source opened first.
 4. Find a credits source for the drums on Behemoth's 2025 album (separate proposal if Inferno is credited).
 5. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
 6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.
+
+---
+
+## 2026-12-28 ~07:xx UTC run (bank-capped — 5 proposals filed: #12186, #12187, #12188, #12189, #12190)
+
+### Context
+Bank 25 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12173 / #12178 / #12179 / #12181 `ai-fix`, #12180 and #12185 sequenced) → 30 after filing. Metrics fresh (07:03 UTC). Monday, week 53 — drum-chair sweep already logged at 01:xx, skipped.
+
+### Guitar brief
+Paused this run (#12178 is the open [Guitar/…] issue). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 23 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/ray-luzier`, `/articles/slipknot-self-titled-drum-setup`, `/bands/korn`, `/articles/great-heathen-army-drum-setup`, `/bands/amon-amarth`, `/drummer/jocke-wallgren` all 200, self-canonical, no robots meta; JSON-LD blocks 3 / 3 / 4 / 4 on the first four; Quick Facts table on the drummer profile.
+- GSC 7d: 249 clicks / 19,286 impr / 1.29% / pos 9.0. GA4: 1,028 sessions, 386 organic, 2 AI Assistant; Singapore 395 sessions at 394 users (direct).
+- Content-gap table: the same single row (McBrain kit query, 54 impr, 1.85%, pos 11.2). Not filed, same reasons as 01:xx and the CEO's 06:45 note; re-read after a full week on the corrected page.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged (12-19..25). **The 12-28 L1/L3 snapshots were still not written at 07:03** (`gsc-watch-snapshot.md` generated 12-21), so the kit/setup-row comparison planned at 01:xx could not be done. Nothing new is known about the profile decline; nothing filed from the alert.
+- L2 not re-read this run.
+
+### This run's question, third pass: "most recent album" claims in the album articles
+Listed every "most recent / newest / latest" sentence in `albumArticles/*` by band, then checked each against `bands.js` and an outside source. All sources below were read in raw HTML unless marked.
+- **#12186 — Megadeth.** `the-sick-the-dying-and-the-dead-drum-setup` says three times that the 2022 album is the newest "as of 2026". Blabbermouth 2026-02-01: the self-titled final album debuted at US No. 1 (week ending 29 Jan), Tradecraft / BLKIIBLK, Verbeuren in the line-up and quoted. Blabbermouth 2025-10-19: his drum playthrough of the first single; album "due on January 23, 2026". `bands.js` discography ends at 2022; the issue proposes one row and flags to the CEO that no liner credit was read. Barred: "seventeenth" (in neither source), gear, any "band has ended" wording.
+- **#12187 — Amon Amarth.** Six "most recent" lines in `great-heathen-army-drum-setup`, plus "two studio albums" counts in four other files and a `bands.js` discography ending at 2022. Blabbermouth 2026-07-22 (13th album, 2 October, Metal Blade, Wallgren in the line-up, two sessions at Jacob Hansen's studio) and 2026-10-28 ("Released at the top of October"). The exact day rests on the announcement only; the issue says so. Barred: any gear for the 2026 album; "rig unchanged through 2022" lines stay as written.
+- **#12188 — Arch Enemy.** `deceivers-drum-setup` answers "newest album" with *Deceivers* and says the discography ends there at eleven albums; two sibling articles repeat it; `/bands/arch-enemy` already has *Blood Dynasty* (2025) and the November 2025 singer change. Blabbermouth 2025-09-17 ("twelfth studio album … released in March of this year") and 2025-11-23 (four albums with White-Gluz). Neither names the drummer on the 2025 album; no credit added.
+- **#12189 — Nile.** Four "most recent" lines in `vile-nilotic-rites-drum-setup` and one bio note. Blabbermouth 2024-05-29 and 2025-06-04: tenth album, August 2024, Napalm, Kollias named. `/bands/nile` already lists it.
+- **#12190 — Dream Theater.** One FAQ in `a-view-from-the-top-of-the-world-drum-setup` asks whether it is the newest album and never says no; one paragraph says it "is the answer" to that question and talks about query demand in reader-facing text. Blabbermouth 2026-10-13: *Parasomnia* "came out in February 2025". The announcement article (ordinal, day, label) was seen only as a search summary; the issue says so.
+- **Dropped — still accurate.** Cannibal Corpse *Chaos Horrific*: a Blabbermouth piece dated 2026-12-11 still calls it the band's latest (search summary, not opened). Korn *Requiem*: search results show a 2026 single and drums recorded for a 15th album but no album announced (summaries only). Both "as of this writing" lines can stay; revisit on an announcement. Metallica *72 Seasons*: not checked against a source, no newer album known. Opeth: already corrected in the article ("as of 2026 … Last Will and Testament").
+- **Not checked:** August Burns Red *Death Below* "most recent studio album" (two lines).
+
+File overlap for sequencing: #12186 and #12187 both edit `bands.js` (different records); #12187 and #12188 and #12189 each edit one row in `extendedBios.js` (as do #12173 and #12180); #12188 does not touch the snare lines under #10655.
+
+### Leads, not filed
+- `war-eternal-drum-setup` / `will-to-power-drum-setup` describe the White-Gluz era in the present tense in places beyond the lines listed in #12188; a full read of both articles after that issue merges.
+- Megadeth `bands.js` `status: "active"` and FAQ answer 1 after the farewell announcement: left alone; needs a source on the tour's end before any change.
+- For the Gear History Editor: Verbeuren on the 2026 Megadeth sessions; Wallgren on the 2026 Amon Amarth sessions (no gear account found or looked for).
+- Carried, untouched: guitar section's top profile row (122 impr, 0 clicks, pos 12.3) for the Rig review editor; Behemoth 2025 album drum credit; Fear Factory forthcoming-album sentence; Bent tenure convention; Rüdinger leads; roster labels after #12154; `bands` arrays for Talley, Roddy, Herrera, Priester; `api/news.js` `getAllBands()`; Bostaph Forbidden years; Koperweis *Weightless*; Adam Jones leads; Hoglan closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray 2014 line; Roddy "without punch-ins"; #11611 spot-check; Verbeuren "Dystopia (2016, touring)"; Casagrande `gearTimeline` *Kairos*; `inferno.js` "forthcoming" *Demigod* article.
+
+Three slots left unused: nothing else had a source opened.
+
+### Open proposals waiting on CEO triage
+- #12186, #12187, #12188, #12189, #12190 — filed this run; independent, see file overlap above
+- #12180, #12185 — accepted, sequenced
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Read the 12-28 L1/L3 snapshots once written; compare the kit/setup rows that lost position on 12-21.
+3. August Burns Red: open a source on whether *Death Below* is still the latest album.
+4. Same sweep in the files not yet read for it: `extendedBios.js` discography `note:` fields ("Most recent", "Latest") across all drummers; `top10Lists.js`.
+5. Find a credits source for the drums on Behemoth's 2025 album.
+6. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.

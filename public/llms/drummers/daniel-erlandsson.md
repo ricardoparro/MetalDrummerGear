@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/daniel-erlandsson"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-28"
 ---
 
 # Daniel Erlandsson — Drum Kit & Gear Setup
@@ -87,7 +87,7 @@ Daniel Erlandsson's drumming embodies the Swedish melodic death metal approach�
 - **Arch Enemy - Rise of the Tyrant** (2007, Century Media) — Critical acclaim
 - **Arch Enemy - War Eternal** (2014, Century Media) — First with Alissa White-Gluz
 - **Arch Enemy - Will to Power** (2017, Century Media) — Commercial peak
-- **Arch Enemy - Deceivers** (2022, Century Media) — Most recent
+- **Arch Enemy - Deceivers** (2022, Century Media)
 
 **Tours:**
 
@@ -229,4 +229,4 @@ Dated brand-endorsement timeline: [Daniel Erlandsson's endorsement history](http
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released June 9, 2014 on Century Media Records, Arch Enemy's ninth studio album War Eternal is the arc-opening record of the band's most recent era — the first Arch Enemy album with vocalist Alissa White-Gluz, who joined after Angela Gossow's retirement from performing following the Khaos Legions world tour. War Eternal is Arch Enemy's most-streamed album on Spotify, anchored by the title track 'War Eternal' — the band's most-played song on the platform and the track that introduced White-Gluz's voice to a global audience simultaneously discovering Arch Enemy for the first time and long-term fans absorbing the vocalist transition.
+Released June 9, 2014 on Century Media Records, Arch Enemy's ninth studio album War Eternal is the arc-opening record of the White-Gluz era (2014–2025) — the first Arch Enemy album with vocalist Alissa White-Gluz, who joined after Angela Gossow's retirement from performing following the Khaos Legions world tour. War Eternal is Arch Enemy's most-streamed album on Spotify, anchored by the title track 'War Eternal' — the band's most-played song on the platform and the track that introduced White-Gluz's voice to a global audience simultaneously discovering Arch Enemy for the first time and long-term fans absorbing the vocalist transition.
 
 Behind the kit, Daniel Erlandsson delivered a performance that maintained the precision and compositional intelligence that had defined his playing through the entire Gossow era, now within arrangements shaped for White-Gluz's different vocal approach. Arch Enemy produced War Eternal themselves. In a [Blabbermouth report published March 4, 2014](https://blabbermouth.net/news/arch-enemy-to-release-war-eternal-in-june), Michael Amott said the band had been producing the album itself, without outside producers, and tracking at a few different studios in Sweden — the drums at Fascination Street Studio — with the mix and mastering handled by Jens Bogren at his Fascination Street facility in Örebro. The same report identifies Bogren by his work with Opeth, Paradise Lost, and Kreator.
 
@@ -51,14 +51,14 @@ The Traditional hi-hats anchor Erlandsson's rhythmic work with warm, complex art
 
 ## War Eternal: The Album That Launched Arch Enemy's Modern Chapter
 
-War Eternal (June 9, 2014) is the record at which Arch Enemy began its most recent era — the White-Gluz chapter that now spans a decade of headlining tours, festival slots, and three studio albums. The album's success as both a creative statement and a commercial record confirmed that the band's core musical identity — Daniel Erlandsson's precision drumming, Michael Amott's melodic guitar architecture, the Gothenburg melodic death metal vocabulary applied at the highest professional level — was bigger than any single vocalist configuration.
+War Eternal (June 9, 2014) is the record at which Arch Enemy began the White-Gluz era (2014–2025) — a chapter that spanned more than a decade of headlining tours, festival slots, and four studio albums before ending with her departure in November 2025. The album's success as both a creative statement and a commercial record confirmed that the band's core musical identity — Daniel Erlandsson's precision drumming, Michael Amott's melodic guitar architecture, the Gothenburg melodic death metal vocabulary applied at the highest professional level — was bigger than any single vocalist configuration.
 
 Erlandsson's performance on War Eternal holds the album's rhythm section together through the transition. His Pearl Reference Pure / Sabian AAX/HHX / Pearl Eliminator setup, tracked at Fascination Street Studio on an album the band [produced themselves](https://blabbermouth.net/news/arch-enemy-to-release-war-eternal-in-june) and Jens Bogren mixed and mastered, carried the Gossow-era formula into the new line-up without abandoning its foundation — a performance that maintained the precision and compositional intelligence that had defined Erlandsson's playing through all nine studio albums.
 
 **Explore related content at MetalForge:**
 - [Khaos Legions drum setup (2011)](/articles/khaos-legions-drum-setup) — the closing Gossow-era album
 - [Will to Power drum setup (2017)](/articles/will-to-power-drum-setup) — White-Gluz era continuation
-- [Deceivers drum setup (2022)](/articles/deceivers-drum-setup) — the most recent Arch Enemy studio album
+- [Deceivers drum setup (2022)](/articles/deceivers-drum-setup) — the 2022 studio album
 - [Daniel Erlandsson drum setup](/articles/daniel-erlandsson-drum-setup) — full career gear profile
 - [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson) — full career context
 
@@ -115,4 +115,4 @@ A: War Eternal (June 9, 2014) is significant as the arc-opening record of Arch E
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

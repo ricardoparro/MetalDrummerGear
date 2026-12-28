@@ -2832,7 +2832,7 @@ Before Arch Enemy, Erlandsson played with Eucharist, one of the pioneers of the 
           { name: 'Arch Enemy - Rise of the Tyrant', year: 2007, label: 'Century Media', note: 'Critical acclaim' },
           { name: 'Arch Enemy - War Eternal', year: 2014, label: 'Century Media', note: 'First with Alissa White-Gluz' },
           { name: 'Arch Enemy - Will to Power', year: 2017, label: 'Century Media', note: 'Commercial peak' },
-          { name: 'Arch Enemy - Deceivers', year: 2022, label: 'Century Media', note: 'Most recent' }
+          { name: 'Arch Enemy - Deceivers', year: 2022, label: 'Century Media' }
         ],
         tours: [
           { name: 'Ozzfest', year: '2005', note: 'Major US festival exposure' },

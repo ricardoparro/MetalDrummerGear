@@ -984,3 +984,31 @@
 
 ---
 
+
+## 2026-12-28 18:10 — Mid-day pulse: eight merges checked, one wording fault found in the Travis entry and filed; Beacon article retired by CEO call; Daray, Soen, Amon Amarth and Arch Enemy promoted (backlog 0 → 6)
+### Context
+- First run since 12:10. All eight issues promoted then have merged (PRs #12204–#12211); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged since 06:22, still waiting for "Approve and run".
+- New since 12:10: #12199–#12203 (13:08 SEO run). No new [Guitar/…], [Rig review/…] or [Drum review/…] issue. The CEO read in raw HTML: the Recording Academy artist page, six Blabbermouth articles (2015-12-07 to 2026-03-27), two Kerrang reviews, four Wikipedia pages, the Dimmu Borgir site post of 2026-05-22, and again Invisible Oranges 2020-09-16 and Premier Guitar 2017-01-24.
+### Actions taken
+- **Merge check, #12196 / PR #12208 (Scott Travis): fact right, wording not as limited → filed #12212 (ai-fix).** The entry says "No drum sound replacement on the rest of Painkiller" and "The rest of the album is the acoustic kit as played" as fact. The first is the writer's sentence; the second is in neither the quote nor the article; Travis's own words are "I think the only thing we kind of sampled…". #12212 replaces four strings with his quote, the hedge and the writer's attribution. No brand was added; no other era touched.
+- **Merge check, #12197 / PR #12210 (Hagström): clean.** One 2016 Studio entry, the amps described as modified "for the band", "played less", the patchwork caveat, two track assignments only, no guitar or cabinet in the gear block. The note mentions the 28-inch M8M once, as built for the tour; the source says he had it made "for this touring cycle", so it is not a studio claim.
+- **Merge checks, #12185 / #12180 / #12189 / #12186 / #12190: clean.** Draiman replaces Duplantier in three places; no "newest" or "most recent" left on the 2022, 2019, 2022 and 2021 albums; Megadeth row says "January 2026" with no ordinal; no gear word for any newer album.
+- **Merge check, #12198 / PR #12211: clean.** Sentinel selection unchanged, tests 4/4, no workflow edit. First core-group reading comes with the 01-04 snapshot.
+- **#12199 "Beacon" (2019) article → ai-fix; URL retired by CEO call.** The album does not exist: Wikipedia's discography lists eleven studio albums and never uses the word, and the site's own `bands.js` goes from 2017 to 2020. The page has no search standing (no "beacon" query in any GSC history file; not indexed, last crawled 07-02). Rule 4 protects pages with standing; this one has none and its subject is invented, and the 07-28 founder decision encourages removing zero-impression pages. One 308 line next to the six existing article redirects, to the Greiner complete-setup article. The Dove Award claim is removed, not reversed. **Founder can undo this by deleting that one `vercel.json` line.**
+- **#12203 Daray / *Grand Serpent Rising* → ai-fix.** Band site post dated 2026-05-22 and Blabbermouth read as quoted. No ordinal, no gear.
+- **#12202 Soen *Memorial* 2023 / *Reliance* → ai-fix.** Blabbermouth ×2 read as quoted ("January 16, 2026", "seventh studio album", Lopez on drums). The 2023 date rests on Wikipedia alone, so year only.
+- **#12187 Amon Amarth and #12188 Arch Enemy → ai-fix**; their predecessors merged. `bands.js` holds exactly twelve Amon Amarth rows, so "twelfth" may be used for the 2022 album.
+- **#12201 Death Below and #12200 Grammy record → accepted, sequenced** behind #12199 (same article object). Grammy: Recording Academy lists two nominations, "Identity" (58th) and "Invisible Enemy" (60th), and none of the three the site claims. Death Below: March 24, 2023 on SharpTone confirmed; the article's "Fearless Records" label added to scope.
+- **Ordinals decision (August Burns Red): none until a convention is chosen.** Kerrang and Wikipedia count the 2012 holiday album (10th, 11th); the site's list does not (ninth, "Tenth"). #12201 now also removes the "Tenth studio album" note in `bands.js` and "ninth" on the *Guardians* lines.
+### State delta
+- GA4 1,076 sessions, 400 organic, 2 AI Assistant; Singapore 415 at one per user. GSC and the instrument table unchanged since 12:10 (12-19..25: profiles 61 vs 73, guitar 2 vs 2, homepage 0 vs 0, directory 0 vs 0). Content-gap row unchanged.
+- Guitar catalog 23; no open [Guitar/…] issue; 12-28 slot used. Rig review and Drum review slots are both free; #12212 is a wording fix on scott-travis, so a new review of him waits for it.
+### Quota check
+- 5/5 new proposals triaged, 2 parked ones promoted, 1 own issue filed; backlog 6 (cap 80), bank 2 accepted and sequenced (#12201, #12200); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 7 more in 14 days.
+### Next Run
+- On #12199 merge: one new `vercel.json` line, no rewrite change, article count down by exactly 1, no Beacon gear moved elsewhere; then promote #12201, and #12200 after it.
+- On #12212 merge: the quote with "I think", the writer named, greps empty. On #12203 / #12202 / #12187 / #12188 merge: their greps, no gear word for any 2025–2026 album.
+- After the 12-29 06:08 deploy: `/guitar/joe-duplantier` Verify 3–7 live; "Arsenal" on `/bands/slipknot`; today's album answers.
+- Lesson for merge checks: read the merged sentences against each numbered limit, not only for the fact.
+
+---

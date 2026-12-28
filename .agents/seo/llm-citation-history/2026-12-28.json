@@ -1,0 +1,3346 @@
+{
+  "generatedAt": "2026-12-28T07:37:15.242Z",
+  "targetsFile": ".agents/llm-citation-targets.json",
+  "providers": [
+    "perplexity"
+  ],
+  "providersSkipped": [],
+  "queriesTotal": 100,
+  "queriesCitedAny": 20,
+  "queriesNotCitedAny": 80,
+  "queriesErrored": 0,
+  "curatedQueriesTotal": 49,
+  "curatedQueriesCitedAny": 17,
+  "competitorsTracked": [
+    "drumeo.com",
+    "moderndrummer.com",
+    "drummerworld.com",
+    "vintagedrumguide.com",
+    "drumsetbuying.com",
+    "drummagazine.com",
+    "loudwire.com",
+    "blabbermouth.net",
+    "drumhead.com",
+    "premier-guitar.com"
+  ],
+  "results": [
+    {
+      "q": "joey jordison drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:joey-jordison",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://drummagazine.com/joey-jordison/"
+          ],
+          "allCitations": [
+            "https://blog.redison.com/joey-jordison-the-number-one/",
+            "https://pearldrum.com/en/artist/joey-jordison",
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://www.musicradar.com/news/joey-jordison-metal-drummer-death-tribute",
+            "https://drumfaster.com/drummers/joey-jordison/",
+            "https://www.musicradar.com/news/drums/slipknots-joey-jordisons-drum-setup-in-pictures-375412",
+            "https://drumfaster.com/rigs/joey-jordison/",
+            "https://drummagazine.com/joey-jordison/",
+            "https://equipboard.com/pros/joey-jordison",
+            "https://equipboard.com/items/ocdp-joey-jordison-iowa-drum-kit"
+          ],
+          "bodyExcerpt": "Joey Jordison was best known for a large **Pearl Reference Series** kit, typically configured with:\n\n- Two \\(22 \\times 18\\) bass drums\n- Rack toms: \\(8 \\times 7\\), \\(10 \\times 8\\), \\(12 \\times 9\\), and \\(14 \\times 10\\)\n- Floor toms: \\(16 \\times 16\\) and \\(18 \\times 16\\)\n- \\(20 \\times 14\\) gong drum\n- \\(14 \\times 6.5\\) Pearl Reference snare\n- Four auxiliary “rocket” or quarter toms: \\(6 \\times 12\\)"
+        }
+      }
+    },
+    {
+      "q": "what cymbals does joey jordison use",
+      "intent": "long-tail-informational",
+      "target_entity": "drummer:joey-jordison",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://www.paiste.com/en/musicians/joey-jordison",
+            "https://equipboard.com/pros/joey-jordison",
+            "https://blog.redison.com/joey-jordison-the-number-one/",
+            "https://www.musicradar.com/news/joey-jordison-slipknot-interview",
+            "https://www.musicradar.com/news/joey-jordison-metal-drummer-death-tribute",
+            "https://drumnet.ru/articles.php?lng=en&id=42",
+            "https://www.changeyourstrings.com/drummers/joey-jordison",
+            "https://en.wikipedia.org/wiki/Joey_Jordison",
+            "https://drumfaster.com/rigs/joey-jordison/"
+          ],
+          "bodyExcerpt": "Joey Jordison primarily used **Paiste cymbals**, especially the **RUDE, 2002, and Signature series**. His documented setups included:\n\n- **14\" Paiste 2002 Wild Hats**\n- **13\" Paiste Signature Heavy Hi-Hats**\n- **17\", 18\", and 19\" Paiste RUDE Crash/Rides**\n- **20\" Paiste 2002 Power Ride**\n- **18\" Paiste RUDE China**\n- **15\", 19\", and 21\" Paiste 2002 Wild Chinas**\n- **6\", 8\", and 10\" Paiste Signatur"
+        }
+      }
+    },
+    {
+      "q": "lars ulrich drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:lars-ulrich",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/consequence-news/2024/11/metallica-lars-ulrich-40th-anniversary-tama-drum-kit/",
+            "https://www.drumeo.com/beat/6-reasons-to-love-lars-ulrich/",
+            "https://www.moderndrummer.com/article/tama-lars-ulrich-signature-kit/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Lars_Ulrich",
+            "https://www.gear4music.com/blog/lars-ulrichs-drum-sets/",
+            "https://www.uberproaudio.com/who-plays-what/90-metallica-lars-ulrichs-drum-kit-and-drum-gear-equipment",
+            "https://equipboard.com/pros/lars-ulrich",
+            "https://www.tama.com/eu/news/detail/20240821155344.html",
+            "https://www.moderndrummer.com/consequence-news/2024/11/metallica-lars-ulrich-40th-anniversary-tama-drum-kit/",
+            "https://www.drumeo.com/beat/6-reasons-to-love-lars-ulrich/",
+            "https://www.tama.com/usa/artists/detail/98.html",
+            "https://www.tama.com/usa/news/detail/20250917155111.html",
+            "https://www.moderndrummer.com/article/tama-lars-ulrich-signature-kit/"
+          ],
+          "bodyExcerpt": "Lars Ulrich currently plays a **TAMA Starclassic Maple** kit, best known for its bright yellow finish and black hardware on Metallica’s *M72 World Tour*.[1][5]\n\n**Current setup:**\n- Two 22″ × 16″ bass drums\n- 10″ × 8″ rack tom\n- 12″ × 10″ rack tom\n- 16″ × 14″ floor tom\n- 16″ × 16″ floor tom\n- 14″ × 6.5″ TAMA LU1465 signature snare\n- Zildjian cymbals\n- Remo drumheads\n- Ahead signature drumsticks[5]"
+        }
+      }
+    },
+    {
+      "q": "lars ulrich cymbals",
+      "intent": "long-tail-informational",
+      "target_entity": "drummer:lars-ulrich",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/6-reasons-to-love-lars-ulrich/"
+          ],
+          "allCitations": [
+            "https://www.drummers-gear.com/lars-ulrich-cymbals/",
+            "https://equipboard.com/pros/lars-ulrich",
+            "https://en.wikipedia.org/wiki/Lars_Ulrich",
+            "https://www.gear4music.com/blog/lars-ulrichs-drum-sets/",
+            "https://truerecs.com/guides/lars-ulrich-gear",
+            "https://cymbal.wiki/wiki/Zildjian_Lars_Ulrich",
+            "https://equipboard.com/albums/metallica-and-justice-for-all-remastered",
+            "https://metallica.fandom.com/wiki/Lars_Ulrich",
+            "https://www.drumeo.com/beat/6-reasons-to-love-lars-ulrich/",
+            "https://www.radioswisspop.ch/en/music-database/musician/3698834b60378446db4905e7ec7511e3de254/biography"
+          ],
+          "bodyExcerpt": "Lars Ulrich primarily uses **Zildjian cymbals**. His commonly reported setup includes:\n\n- **14\" Z Custom Dyno Beat hi-hats**\n- **17\", 18\", and 19\" A Custom Projection crashes**\n- **18\" Oriental China Trash**\n- **20\" Oriental China Trash**\n- Occasionally a **22\" A Custom Ping Ride**[1]\n\nHis setup has varied by era: he has also used Zildjian A, Z Custom, K, and Sabian HH cymbals. Ulrich is especiall"
+        }
+      }
+    },
+    {
+      "q": "dave lombardo drum setup",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:dave-lombardo",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/dave-lombardo"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.drummers-gear.com/dave-lombardo-drum-kit/",
+            "https://truerecs.com/guides/dave-lombardo-gear",
+            "https://www.tama.com/usa/artists/detail/1044.html",
+            "https://www.paiste.com/en/musicians/dave-lombardo",
+            "http://heavymetaldrummer.web.fc2.com/drummers/DaveLombardo.html",
+            "https://equipboard.com/pros/dave-lombardo",
+            "https://www.davelombardo.com/about-dave",
+            "https://metalforge.io/drummer/dave-lombardo",
+            "https://raw.githubusercontent.com/ricardoparro/MetalDrummerGear/main/public/llms/articles/the-gathering-drum-setup.md",
+            "https://www.drummingpassion.com/dave-lombardo"
+          ],
+          "bodyExcerpt": "Dave Lombardo’s setup has changed over the years, but his current Tama configuration is broadly:\n\n- **Drums:** Tama Starclassic Bubinga, Custom Red Burst\n- **Bass drums:** Two 24\" × 18\"\n- **Rack toms:** 10\" × 8\", 12\" × 9\", 13\" × 10\", 14\" × 11\"\n- **Floor tom:** 18\" × 16\"\n- **Snare:** Tama 14\" × 5.5\" hammered-bronze\n- **Pedals:** Tama Iron Cobra Power Glide\n- **Hi-hats:** Paiste RUDE Sound Edge, gen"
+        }
+      }
+    },
+    {
+      "q": "gene hoglan drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:gene-hoglan",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/gene-hoglan"
+          ],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/gene-hoglans-drum-kit/",
+            "https://drummagazine.com/gene-hoglan-on-tracking-dethkloks-new-album/"
+          ],
+          "allCitations": [
+            "https://www.drumeo.com/beat/gene-hoglans-drum-kit/",
+            "https://en.wikipedia.org/wiki/Gene_Hoglan",
+            "https://pearldrum.com/en/artist/gene-hoglan",
+            "https://www.musicconnection.com/into-the-kit/",
+            "https://equipboard.com/pros/gene-hoglan",
+            "https://www.changeyourstrings.com/drummers/gene-hoglan",
+            "https://metalforge.io/drummer/gene-hoglan",
+            "https://metalinjection.net/news/gene-hoglan-to-auction-off-his-drum-kit-used-with-strapping-young-lad-for-charity",
+            "https://drummagazine.com/gene-hoglan-on-tracking-dethkloks-new-album/",
+            "https://www.metalsucks.net/2017/05/22/gene-hoglan-auctioning-strapping-young-lad-alien-drum-kit-for-charity/"
+          ],
+          "bodyExcerpt": "Gene Hoglan’s **current touring kit** is a large Pearl Reference One setup:\n\n- **Drums:** Pearl Reference One, matte black with black-nickel hardware\n- **Bass drums:** two 24×16-inch kicks\n- **Toms:** 10×9, 12×10, 14×11/12, and 18×16-inch floor tom\n- **Snares:** commonly listed as 14×8-inch Pearl models\n- **Cymbals:** Sabian, including AAX crashes/hi-hats and HH Power Bell rides\n- **Heads:** Evans"
+        }
+      }
+    },
+    {
+      "q": "george kollias drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:george-kollias",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/george-kollias",
+            "https://metalforge.io/articles/george-kollias-nile-annihilation-drum-setup"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.georgekollias.com/setup/",
+            "https://drumfaster.com/drummers/george-kollias/",
+            "https://zildjian.com/blogs/artist/george-kollias",
+            "https://www.edgepedia.org/george-kollias-greek-drummer",
+            "https://equipboard.com/pros/george-kollias",
+            "https://metalforge.io/drummer/george-kollias",
+            "https://metalforge.io/articles/george-kollias-nile-annihilation-drum-setup",
+            "https://en.beatit.tv/drum-fest-2017-george-kollias-interview/",
+            "https://en.wikipedia.org/wiki/George_Kollias_(drummer)",
+            "https://www.lemon8-app.com/@digitaltourbus/7460356195459662378?region=us"
+          ],
+          "bodyExcerpt": "George Kollias currently uses a **Pearl Masterworks kit** in piano black with gold hardware. His main metal setup includes:[1]\n\n- **Bass drums:** 22\" × 18\" and 16\" × 14\"\n- **Toms:** 8\" × 7\", 10\" × 8\", 12\" × 9\", 13\" × 10\", and 14\" × 12\" side tom\n- **Floor toms:** 14\" × 14\" and 16\" × 16\"\n- **Snares:** 14\" × 6.5\" Nile-graphics snare and 12\" × 5\" snare\n- **Cymbals:** Zildjian, including K Custom, A Cu"
+        }
+      }
+    },
+    {
+      "q": "tomas haake drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:tomas-haake",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.drummers-gear.com/tomas-haake-drum-kit/",
+            "https://en.wikipedia.org/wiki/Tomas_Haake",
+            "https://drumfaster.com/rigs/tomas-haake/",
+            "https://drumfaster.com/drummers/tomas-haake/",
+            "https://www.changeyourstrings.com/drummers/tomas-haake",
+            "https://www.sonor.com/de/drums/kuenstler/kuenstler-detail/tomas-haake",
+            "https://equipboard.com/pros/tomas-haake",
+            "https://www.last.fm/music/Tomas+Haake/+wiki",
+            "https://remo.com/profile/tomas-haake",
+            "https://truerecs.com/guides/meshuggah-gear"
+          ],
+          "bodyExcerpt": "Tomas Haake plays a **custom Sonor SQ2 kit**, typically finished in Macassar ebony, with **twin 22″ × 18″ bass drums**, 12″ and 14″ rack toms, 15″ and 18″ floor toms, and a **14″ × 6″ Sonor Artist bronze snare**.[3][4]\n\nHis broader setup commonly includes:\n\n- **Cymbals:** Sabian HH, AAX, HHX, Paragon and related models.[10]\n- **Drumheads:** Remo, including Emperor and Ambassador models.[9]\n- **Har"
+        }
+      }
+    },
+    {
+      "q": "danny carey drum setup",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:danny-carey",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/danny-carey-genius/"
+          ],
+          "allCitations": [
+            "https://drumspy.com/danny-carey-drum-set-gear/",
+            "https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby",
+            "https://www.drumeo.com/beat/danny-carey-genius/",
+            "https://www.paiste.com/en/musicians/danny-carey",
+            "https://www.candccustomdrums.com/danny-carey-drum-set/",
+            "https://drumfaster.com/rigs/danny-carey/",
+            "https://drumhelper.com/drums/danny-careys-drum-set-and-gear/",
+            "https://equipboard.com/pros/danny-carey",
+            "https://drumfaster.com/drummers/danny-carey/",
+            "https://www.uberproaudio.com/who-plays-what/189-tool-danny-carey-drum-kit-gear-and-drum-set-equipment"
+          ],
+          "bodyExcerpt": "Danny Carey’s **modern Tool setup** is a large hybrid acoustic/electronic kit:\n\n- **Drums:** Custom Sonor SQ2 shells\n  - 24-inch bass drum, with some setups using a 26-inch kick\n  - 8\", 10\", and 12\" rack toms\n  - 14\" and 16\" floor toms\n  - 14\" × 8\" bronze snare\n  - 15\" × 22\" gong drum\n  - Often a 14\" RotoTom[1][2][7]\n- **Cymbals:** Primarily Paiste, including 2002 Cup Chimes, Novo China, Signature"
+        }
+      }
+    },
+    {
+      "q": "mike portnoy drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:mike-portnoy",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://www.moderndrummer.com/drum-videos/mike-portnoy-tour-kit-rundown-2023/"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/mike-portnoy-gear",
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://drumfaster.com/rigs/mike-portnoy/",
+            "https://equipboard.com/pros/mike-portnoy",
+            "https://www.tama.com/usa/artists/detail/152.html",
+            "https://drumfaster.com/drummers/mike-portnoy/",
+            "https://www.musicradar.com/features/mike-portnoys-apollonion-monster-live-kit-in-detail-i-love-that-quick-trashy-sound",
+            "https://en.beatit.tv/mike-portnoys-dream-monster-kit/",
+            "https://en.beatit.tv/mike-portnoys-sons-of-apollo-live-drum-kit/",
+            "https://www.moderndrummer.com/drum-videos/mike-portnoy-tour-kit-rundown-2023/"
+          ],
+          "bodyExcerpt": "Mike Portnoy currently plays a massive custom **Tama “Dream Monster”** kit, created for Dream Theater’s 40th Anniversary touring era. It combines **Starclassic Maple and Bubinga** drums in a purple-to-white sparkle fade finish.[1][3]\n\nKey components include:\n\n- Two **22″ × 18″ bass drums**\n- One **20″ × 18″ bass drum**\n- 8″, 10″ and 12″ rack toms\n- Multiple floor toms and single-headed concert tom"
+        }
+      }
+    },
+    {
+      "q": "what drums did lars ulrich use on master of puppets",
+      "intent": "album-specific",
+      "target_entity": "article:master-of-puppets-drum-setup",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.encyclopedia-metallica.com/equipment/larseq.shtml",
+            "https://equipboard.com/albums/metallica-master-of-puppets-remastered",
+            "https://www.altomusic.com/blogs/news/blast-from-the-past-40-years-of-master-of-puppets",
+            "https://en.wikipedia.org/wiki/Master_of_Puppets",
+            "https://www.encyclopedia-metallica.com/equipment/lhiseq.shtml",
+            "https://www.gear4music.com/blog/lars-ulrichs-drum-sets/",
+            "https://drumfaster.com/rigs/lars-ulrich/",
+            "https://mixdownmag.com.au/features/rig-rundown-lars-ulrich-of-metallica/",
+            "https://www.kerrang.com/features/metallica-the-inside-story-of-master-of-puppets/",
+            "https://riffology.co/posts/metallica-master-of-puppets/"
+          ],
+          "bodyExcerpt": "For the **recording of *Master of Puppets***, Lars Ulrich used a **Tama drum kit**, with a **Ludwig Black Beauty snare** borrowed from Def Leppard’s Rick Allen.[3][4]\n\nThe kit is generally identified as a **Tama Superstar birch kit**, featuring two large **24-inch bass drums**, multiple toms, Remo heads, and Zildjian cymbals.[1][6][8] The **Tama Imperialstar** is also associated with the *Master o"
+        }
+      }
+    },
+    {
+      "q": "what drums did dave lombardo use on reign in blood",
+      "intent": "album-specific",
+      "target_entity": "article:reign-in-blood-drum-setup",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/articles/reign-in-blood-drum-setup",
+            "https://metalforge.io/articles/reign-in-blood-anniversary",
+            "https://metalforge.io/drummer/dave-lombardo"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://veryfriendlymusic.com/blogs/news/reign-in-blood-at-40-slayer-and-rick-rubins-1986-masterpiece",
+            "https://cymbal.wiki/wiki/Paiste_Dave_Lombardo",
+            "https://mixdownmag.com.au/features/gear-rundown-slayers-reign-in-blood/",
+            "https://metalforge.io/articles/reign-in-blood-drum-setup",
+            "https://arrowlordsofmetal.nl/lombardo-reflects-on-making-raining-blood/",
+            "https://metalforge.io/articles/reign-in-blood-anniversary",
+            "https://alchetron.com/Dave-Lombardo",
+            "https://metalforge.io/drummer/dave-lombardo",
+            "https://stereogum.com/2222323/dave-lombardo-solo-album/interviews",
+            "https://equipboard.com/pros/dave-lombardo"
+          ],
+          "bodyExcerpt": "Dave Lombardo appears to have used a **Tama kit with Paiste RUDE cymbals** on *Reign in Blood* (1986). The prominent ride was a **22-inch Paiste RUDE Power Ride**, later inspiring Paiste’s “Reign Ride” signature model.[1][2]\n\nThe exact drum-shell configuration is disputed: some gear accounts identify a **Pearl Maxwin kit with twin 22-inch bass drums and a Tama Superstar Steel snare**, while other "
+        }
+      }
+    },
+    {
+      "q": "what drum kit on iowa album",
+      "intent": "album-specific",
+      "target_entity": "article:iowa-drum-setup",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/articles/iowa-anniversary"
+          ],
+          "competitorCitations": [
+            "https://www.drummerworld.com/forums/index.php?threads/joey-jordisons-iowa-gear.139835/"
+          ],
+          "allCitations": [
+            "https://equipboard.com/albums/slipknot-iowa",
+            "https://equipboard.com/items/ocdp-joey-jordison-iowa-drum-kit",
+            "https://metalforge.io/articles/iowa-anniversary",
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://www.drummerworld.com/forums/index.php?threads/joey-jordisons-iowa-gear.139835/",
+            "https://www.reddit.com/r/Slipknot/comments/16pycgn/joey_jordison_disasterpiece_kit/",
+            "https://www.reddit.com/r/drums/comments/1bwxksr/what_kind_of_drum_setup_would_sound_the_most_like/",
+            "https://theriffreport.co.uk/%F0%9F%A5%81-13-rock-metal-drummers-known-for-their-ridiculously-massive-drum-kits-and-what-was-in-them/",
+            "https://www.scribd.com/document/257266017/DRUM-JoeyJordison-1008",
+            "https://equipboard.com/pros/joey-jordison?gear=drumsticks"
+          ],
+          "bodyExcerpt": "Joey Jordison primarily used an **Orange County Drum & Percussion (OCDP) kit** during the *Iowa* era. The touring setup featured two 22-inch bass drums, multiple toms, and an OCDP snare.[1][2]\n\nFor the **studio recording**, some sources report that Jordison used a **Pearl Masterworks kit**, along with a Pearl signature snare and Paiste cymbals, so the exact recording setup may have differed from t"
+        }
+      }
+    },
+    {
+      "q": "danny carey gear lateralus",
+      "intent": "album-specific",
+      "target_entity": "article:lateralus-drum-setup",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/articles/lateralus-drum-setup",
+            "https://metalforge.io/llms/evolution/danny-carey.md"
+          ],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/danny-carey-genius/"
+          ],
+          "allCitations": [
+            "https://metalforge.io/articles/lateralus-drum-setup",
+            "https://www.reddit.com/r/ToolBand/comments/i9t3yv/on_lateralus_it_isnt_spiral_out_that_is_so_amazing/",
+            "https://en.wikipedia.org/wiki/Danny_Carey",
+            "https://www.reddit.com/r/copypasta/comments/guqxxj/pitchforks_review_of_tools_lateralus/",
+            "https://www.drumeo.com/beat/danny-carey-genius/",
+            "https://drumhelper.com/drums/danny-careys-drum-set-and-gear/",
+            "https://www.changeyourstrings.com/drummers/danny-carey",
+            "https://metalforge.io/llms/evolution/danny-carey.md",
+            "https://www.changeyourstrings.com/bands/tool",
+            "https://www.reddit.com/r/ToolBand/comments/8gg9uo/does_anyone_know_what_drum_gear_tool_used_back_in/"
+          ],
+          "bodyExcerpt": "Danny Carey’s **Lateralus-era gear** was centered on a large Sonor kit, Paiste cymbals, and extensive electronic percussion.\n\n- **Drums:** Sonor Designer Series, bubinga shells  \n- **Bass drums:** Two 18×24\" kicks  \n- **Snare:** 8×14\" bronze snare  \n- **Toms:** 8×8\", 10×10\", 16×14\", and 18×16\" floor tom  \n- **Cymbals:** Mainly Paiste Signature and Traditional models  \n- **Electronics:** Simmons SD"
+        }
+      }
+    },
+    {
+      "q": "fastest metal drummer",
+      "intent": "comparative",
+      "target_entity": "lists:fastest-metal-drummers",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://drummagazine.com/best-metal-drummers/"
+          ],
+          "allCitations": [
+            "https://drumthat.com/best-metal-drummers/",
+            "https://katsfm.com/10-stupidly-fast-drummers-in-metal/",
+            "https://en.wikipedia.org/wiki/Tim_Yeung",
+            "https://www.thetoptens.com/music/extreme-metal-drummers/",
+            "https://www.thetoptens.com/metal/best-thrash-drummers/",
+            "https://www.deathwishcoffee.com/pages/fueled-by-death-cast-ep-23-john-longstreth",
+            "https://consequence.net/2026/04/riccardo-merlini-soundgarden-rusty-cage-first-time/",
+            "https://www.reddit.com/r/InMetalWeTrust/comments/128iiw8/who_is_the_fastest_drummer_in_metal_music_history/",
+            "https://en.wikipedia.org/wiki/Kjetil-Vidar_Haraldstad",
+            "https://drummagazine.com/best-metal-drummers/"
+          ],
+          "bodyExcerpt": "**George Kollias of Nile** is the most commonly cited answer for the fastest metal drummer, particularly for sustained double-kick speed exceeding 250 BPM.[1]\n\nIf measuring official hand-speed records rather than metal performance, **Mike Mangini** and **Riccardo Merlini** are major contenders; Merlini has been measured at roughly 400 BPM single-stroke rolls.[2][7]"
+        }
+      }
+    },
+    {
+      "q": "best death metal drummer",
+      "intent": "comparative",
+      "target_entity": "lists:death-metal-drummers",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/lists/best-death-metal-drummers"
+          ],
+          "competitorCitations": [
+            "https://loudwire.com/best-death-metal-drummers-the-black-dahlia-murder-alan-cassidy/",
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/"
+          ],
+          "allCitations": [
+            "https://loudwire.com/best-death-metal-drummers-the-black-dahlia-murder-alan-cassidy/",
+            "https://metalforge.io/lists/best-death-metal-drummers",
+            "https://consequence.net/2024/09/favorite-drummers-survey-drum-week/18/",
+            "https://www.reddit.com/r/Deathmetal/comments/5i665q/best_death_metal_drummers/",
+            "https://www.thetoptens.com/metal/best-death-metal-drummers/",
+            "https://www.gear4music.com/blog/best-metal-drummers/",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1lo5xg0/who_are_your_top_4_death_metal_drummers/",
+            "https://drumthat.com/best-metal-drummers/",
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/",
+            "https://www.reddit.com/r/Deathcore/comments/t96dwc/best_drummers_in_death_metal/"
+          ],
+          "bodyExcerpt": "If one name has to be chosen: **George Kollias of Nile**—especially for extreme speed, blast-beat precision, and endurance. He is frequently cited as the leading all-around death-metal drummer, with documented speeds exceeding 240 BPM.[1][2]\n\nOther strong contenders, depending on what matters most:\n\n- **Gene Hoglan** — versatility, groove, and influential work with Death and Dark Angel.[2][3]\n- **"
+        }
+      }
+    },
+    {
+      "q": "most innovative metal drummers",
+      "intent": "comparative",
+      "target_entity": "lists:most-innovative-drummers",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/",
+            "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations"
+          ],
+          "allCitations": [
+            "https://metalinjection.net/lists/the-10-metal-drummers-that-are-almost-impossible-to-replicate",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1i0vrri/who_are_the_best_metal_drummers/m717dbj/",
+            "https://consequence.net/2024/09/favorite-drummers-survey-drum-week/15/",
+            "https://metalinjection.net/lists/5-insane-death-metal-drummers",
+            "https://drumthat.com/best-metal-drummers/",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1erra43/name_the_most_game_changing_metal_drummers_ill_go/",
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/",
+            "https://metaldevastationradio.com/thebeast/blog/26930/the-thunder-gods-a-look-at-metals-most-influential-drummers",
+            "https://blabbermouth.net/news/mayhem-drummer-jan-axel-hellhammer-blomberg-reflects-on-genre-shaping-career-and-pioneering-blast-beat-innovations",
+            "https://www.gear4music.com/blog/best-metal-drummers/"
+          ],
+          "bodyExcerpt": "Some of the **most innovative metal drummers**, judged by originality, influence, and how much they expanded the instrument, are:\n\n- **Tomas Haake — Meshuggah:** Made polyrhythmic, “djent”-style drumming central to modern metal, layering independent rhythms over repeating guitar patterns.[1][5]\n- **Dave Lombardo — Slayer:** Reimagined thrash drumming through explosive double bass, aggressive accen"
+        }
+      }
+    },
+    {
+      "q": "how fast does george kollias play",
+      "intent": "fact-lookup",
+      "target_entity": "drummer:george-kollias",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/articles/george-kollias-nile-annihilation-drum-setup",
+            "https://metalforge.io/drummer/george-kollias"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.edgepedia.org/george-kollias-greek-drummer",
+            "https://metalforge.io/articles/george-kollias-nile-annihilation-drum-setup",
+            "https://metalforge.io/drummer/george-kollias",
+            "https://www.drumchat.com/showthread.php/22989-George-Kollias",
+            "http://mikedolbear.com/interviews/george-kollias/",
+            "https://www.reddit.com/r/drums/comments/23497a/hey_guys_george_kollias_here_ask_me_anything/",
+            "https://note.com/guitar_drum_repo/n/nb431a346ca09?hl=en",
+            "https://zildjian.com/blogs/artist/george-kollias",
+            "https://professional-program.com/en/drums-george-kollias/",
+            "https://en.beatit.tv/drum-fest-2017-george-kollias-interview/"
+          ],
+          "bodyExcerpt": "George Kollias can play blast beats at roughly **260–290 BPM**, including reported one-foot passages around **280 BPM**.[1][5] In practical terms, at 280 BPM, sixteenth notes equal about **18.7 drum hits per second**. His sustained performance speed is often described as **240+ BPM**.[3]\n\nThe exact maximum depends on the technique and whether the tempo is sustained, but his defining abilities are "
+        }
+      }
+    },
+    {
+      "q": "how to play double bass like joey jordison",
+      "intent": "how-to",
+      "target_entity": "technique:double-bass",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drummerworld.com/forums/index.php?threads/double-pedal-skill-technique-issue-help.182671/",
+            "https://www.drumeo.com/beat/a-drummers-guide-to-metal/"
+          ],
+          "allCitations": [
+            "https://www.youtube.com/watch?v=CBbmxjryuio",
+            "https://www.drummerworld.com/forums/index.php?threads/double-pedal-skill-technique-issue-help.182671/",
+            "https://www.reddit.com/r/edrums/comments/1jafbp0/got_inspired_to_learn_this_playstyle/",
+            "https://www.reddit.com/r/Drumming/comments/1ckb3jb/what_should_i_learn_as_a_self_taught_intermediate/",
+            "https://www.youtube.com/watch?v=7OL56NoXxMk",
+            "https://www.scribd.com/document/282166964/Double-Bass-Tips",
+            "https://www.reddit.com/r/drums/comments/19cnqek/best_spring_tension_for_fast_heeldown_double_bass/",
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://www.drumeo.com/beat/a-drummers-guide-to-metal/",
+            "https://www.reddit.com/r/Slipknot/comments/l8lhi8/still_very_sloppy_but_ive_never_been_able_to_even/"
+          ],
+          "bodyExcerpt": "To play double bass like **Joey Jordison**, focus less on immediately reaching extreme speed and more on **clean alternating strokes, tight timing, stamina, and hand–foot coordination**. Joey’s style heavily used fast single strokes, linear fills, and powerful, controlled footwork.[1][5]\n\n## Technique\n\n- Sit high enough that your thighs slope slightly downward from your hips to your knees.\n- Keep "
+        }
+      }
+    },
+    {
+      "q": "blast beat technique metal drummers",
+      "intent": "how-to",
+      "target_entity": "technique:blast-beat",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/charlie-benante-on-evolution-of-blast-beat-now-youve-got-little-kids-and-their-mothers-doing-it"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Blast_beat",
+            "https://drumbeatsonline.com/blog/how-to-play-a-blast-beat-the-extreme-metal-technique-every-drummer-should-know",
+            "https://postprogmetal.rocks/craft/blast-beats-explained/",
+            "https://www.drumdesk.net/technique/blast-beats-explained/",
+            "https://strahmusic.com/blackletter/blast-beat-history-hardcore-grindcore-metal/",
+            "https://www.candccustomdrums.com/blast-beats-footwork/",
+            "https://blabbermouth.net/news/charlie-benante-on-evolution-of-blast-beat-now-youve-got-little-kids-and-their-mothers-doing-it",
+            "https://www.loudstakk.com/blogs/news/blast-beat-types-explained",
+            "https://asidehouse.com/encore/the-blast-beat/",
+            "https://www.ubisoft.com/en-au/game/rocksmith/plus/news-updates/6sjLIE1Fp55vU9RE7L04F6/bloodbaths-fathomless-mastery-of-blast-beats"
+          ],
+          "bodyExcerpt": "A **blast beat** is a high-speed metal drum pattern in which the kick and snare alternate rapidly while the other hand maintains a steady cymbal pulse. The traditional pattern is:\n\n```text\nCount: 1e&a 2e&a 3e&a 4e&a\nKick:  K . K . K . K .\nSnare: . S . S . S . S\nCym.:  C . C . C . C .\n```\n\nThis creates the characteristic continuous wall of sound used in black metal, death metal, grindcore, and rela"
+        }
+      }
+    },
+    {
+      "q": "what is a blast beat",
+      "intent": "fact-lookup",
+      "target_entity": "technique:blast-beat",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/glossary/blast-beat/",
+            "https://blabbermouth.net/news/charlie-benante-on-evolution-of-blast-beat-now-youve-got-little-kids-and-their-mothers-doing-it"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Blast_beat",
+            "https://en.wikipedia.org/wiki/Grindcore",
+            "https://www.drumdesk.net/technique/blast-beats-explained/",
+            "https://drumbeatsonline.com/blog/how-to-play-a-blast-beat-the-extreme-metal-technique-every-drummer-should-know",
+            "https://kickdrum.io/patterns/blast-beat",
+            "https://strahmusic.com/blackletter/blast-beat-history-hardcore-grindcore-metal/",
+            "https://www.drumeo.com/beat/glossary/blast-beat/",
+            "https://www.loudstakk.com/blogs/news/blast-beat-types-explained",
+            "https://blabbermouth.net/news/charlie-benante-on-evolution-of-blast-beat-now-youve-got-little-kids-and-their-mothers-doing-it",
+            "https://www.ubisoft.com/en-au/game/rocksmith/plus/news-updates/6sjLIE1Fp55vU9RE7L04F6/bloodbaths-fathomless-mastery-of-blast-beats"
+          ],
+          "bodyExcerpt": "A **blast beat** is an extremely fast drumming pattern commonly used in grindcore, black metal, death metal, and other extreme-metal styles. It typically alternates rapid hits between the **kick drum and snare**, while the drummer plays a cymbal—usually the hi-hat or ride—in sync with the kick, creating a continuous “wall of sound.”[1][4]\n\nA simplified pattern is:\n\n```text\nCymbal:  X - X - X - X -"
+        }
+      }
+    },
+    {
+      "q": "types of blast beats",
+      "intent": "fact-lookup",
+      "target_entity": "technique:blast-beat",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Blast_beat",
+            "https://www.loudstakk.com/blogs/news/blast-beat-types-explained",
+            "https://postprogmetal.rocks/craft/blast-beats-explained/",
+            "https://artofsoulburn.com/music/articles/blastbeats.htm",
+            "https://drumdesk.net/technique/blast-beats-explained/",
+            "https://www.drumming.com/drum-lesson/blast-beats-the-extreme-art-of-drumset-speed",
+            "https://www.electronicdrumadvisor.com/blast-beat/",
+            "https://www.drummate.net/en/blog/how-to-play-blast-beat/",
+            "https://www.invisibleoranges.com/blastbeats-101/",
+            "https://www.candccustomdrums.com/blast-beats-footwork/"
+          ],
+          "bodyExcerpt": "The main types of blast beats are:\n\n- **Traditional blast** — Kick and snare alternate in rapid subdivisions: **K–S–K–S**. It has a fast, rolling or “polka-like” feel.[1]\n- **Hammer blast** — Kick and snare strike together, usually on straight eighth notes, producing a heavy, machine-gun-like sound.[1]\n- **Bomb blast** — The kick plays continuous double-bass sixteenths while the snare plays slower"
+        }
+      }
+    },
+    {
+      "q": "what is a gravity blast",
+      "intent": "fact-lookup",
+      "target_entity": "technique:gravity-blast",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Blast_beat",
+            "https://www.loudstakk.com/blogs/news/blast-beat-types-explained",
+            "https://drumbeatsonline.com/blog/how-to-play-a-blast-beat-the-extreme-metal-technique-every-drummer-should-know",
+            "https://www.metaltrivia.com/en/d/drums/knowledge/the-gravity-blast",
+            "https://drumdesk.net/technique/blast-beats-explained/",
+            "https://www.theguardian.com/lifeandstyle/2010/oct/14/gravity-blast",
+            "https://en-academic.com/dic.nsf/enwiki/894343https://en-academic.com/dic.nsf/enwiki/1470778",
+            "https://drum.town/lessons/metal-gravity-rolls/",
+            "https://www.furious.com/perfect/heavymetaldrumblasts.html",
+            "https://note.com/guitar_drum_repo/n/nb431a346ca09?hl=en"
+          ],
+          "bodyExcerpt": "A **gravity blast** is an extreme-metal drumming technique in which one hand produces very fast snare hits—often two strokes per up-and-down motion—by pivoting the drumstick against the snare rim as a fulcrum.[1][2]\n\nThe other hand typically plays the cymbal while the feet play the bass-drum pattern, creating the dense, rapid sound associated with blast beats. It is also called a **freehand blast*"
+        }
+      }
+    },
+    {
+      "q": "metalforge",
+      "intent": "brand",
+      "target_entity": "site:home",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metalforge.co/",
+            "https://metalforge.app/",
+            "https://metalforge.xyz/",
+            "https://www.metalforge.net/",
+            "https://janmirkobenz.gumroad.com/l/MetalForge",
+            "https://www.metalforge.com.au/about",
+            "https://fxfactory.com/info/metalforge/",
+            "https://crates.io/crates/metalforge",
+            "https://www.nseindia.com/get-quotes/equity?symbol=METALFORGE",
+            "https://www.linkedin.com/company/metalforgeinc"
+          ],
+          "bodyExcerpt": "“MetalForge” can refer to several products or companies, including:\n\n- **MetalForge engineering consultancy** — supports aerospace, defense, and industrial manufacturers with process engineering, supplier development, and production recovery.[1]\n- **MetalForge bare-metal automation** — automates deployment of ESXi, Windows Server, and Linux on physical servers through Redfish BMC.[2]\n- **MetalForg"
+        }
+      }
+    },
+    {
+      "q": "metalforge drummer database",
+      "intent": "brand",
+      "target_entity": "site:home",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/",
+            "https://metalforge.io/llms.txt",
+            "https://metalforge.io/vs",
+            "https://metalforge.io/lists/metal-drummers-signature-pedal-lines",
+            "https://metalforge.io/drummer/mikkey-dee/bio",
+            "https://metalforge.io/drummer/matt-halpern",
+            "https://metalforge.io/drummer/daray",
+            "https://metalforge.io/drummer/frost",
+            "https://metalforge.io/llms/articles/breakdown-beat-guide.md"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metalforge.io/",
+            "https://metalforge.io/llms.txt",
+            "https://github.com/ricardoparro/MetalDrummerGear",
+            "https://metalforge.io/vs",
+            "https://metalforge.io/lists/metal-drummers-signature-pedal-lines",
+            "https://metalforge.io/drummer/mikkey-dee/bio",
+            "https://metalforge.io/drummer/matt-halpern",
+            "https://metalforge.io/drummer/daray",
+            "https://metalforge.io/drummer/frost",
+            "https://metalforge.io/llms/articles/breakdown-beat-guide.md"
+          ],
+          "bodyExcerpt": "MetalForge is a database of professional metal drummers and their equipment, including drum kits, cymbals, hardware, sticks, biographies, techniques, and performance data.[1]\n\nIt currently lists dozens of drummers—including Lars Ulrich, Dave Lombardo, Joey Jordison, George Kollias, Frost, Daray, and Matt Halpern—and supports browsing by drummer, band, genre, and gear setup.[1][2][3]"
+        }
+      }
+    },
+    {
+      "q": "metal drummer gear database",
+      "intent": "category",
+      "target_entity": "site:home",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/",
+            "https://metalforge.io/llms.txt",
+            "https://metalforge.io/vs",
+            "https://metalforge.io/compare"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metalforge.io/",
+            "https://drumfaster.com/rigs/",
+            "https://www.changeyourstrings.com/drummers",
+            "https://github.com/ricardoparro/MetalDrummerGear",
+            "https://metalforge.io/llms.txt",
+            "https://metalforge.io/vs",
+            "https://thedrumatlas.com/",
+            "https://metalforge.io/compare",
+            "https://drumfaster.com/gear/item/",
+            "https://drumfaster.com/drummers/"
+          ],
+          "bodyExcerpt": "Here are the strongest options for a **metal drummer gear database**:\n\n- **MetalForge** — Dedicated database of professional metal drummers, covering kits, cymbals, hardware, sticks, endorsements, and comparisons. It lists roughly 70+ drummers, including Lars Ulrich, Joey Jordison, Dave Lombardo, George Kollias, and Flo Mounier.[1][6]\n- **Drum Faster Rig Vault** — Useful for tracking a drummer’s s"
+        }
+      }
+    },
+    {
+      "q": "joey jordison vs gene hoglan",
+      "intent": "comparative",
+      "target_entity": "vs:joey-jordison-vs-gene-hoglan",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drummerworld.com/forums/index.php?threads/gene-hoglan.25084/"
+          ],
+          "allCitations": [
+            "https://metalinjection.net/lists/the-10-metal-drummers-that-are-almost-impossible-to-replicate",
+            "https://metalshout.com/best-metal-drummers/",
+            "https://www.loudersound.com/features/top-10-best-drummers-in-metal-right-now",
+            "https://www.reddit.com/r/drums/comments/115o42r/in_your_opinion_who_is_the_best_heavy_metal/",
+            "https://loadedradio.com/best-metal-drummers/",
+            "http://www.metalunderground.com/news/details.cfm?newsid=58162",
+            "https://www.drummerworld.com/forums/index.php?threads/gene-hoglan.25084/",
+            "https://www.reddit.com/r/drums/comments/3qlrw5/did_anyone_else_watch_this_video_of_joey_jordison/",
+            "https://www.thetoptens.com/metal/best-metal-drummers/",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1i0vrri/who_are_the_best_metal_drummers/"
+          ],
+          "bodyExcerpt": "**Gene Hoglan wins on technical depth; Joey Jordison wins on impact, speed, and iconic performance.**\n\n| Category | Edge | Why |\n|---|---|---|\n| Technical precision | **Gene Hoglan** | “The Atomic Clock” is renowned for exceptionally steady timing, complex arrangements, and controlled blast beats.[1][3] |\n| Speed and double bass | **Slight edge: Hoglan** | Both were extremely fast, but Hoglan’s pr"
+        }
+      }
+    },
+    {
+      "q": "thrash metal drummers ranked",
+      "intent": "comparative",
+      "target_entity": "lists:thrash-metal-drummers",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/lists/best-thrash-metal-drummers"
+          ],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/"
+          ],
+          "allCitations": [
+            "https://rottingcorpsethrash.com/articles/best-thrash-metal-drummers",
+            "https://kaosmetal.com/magazine/essentials/best-thrash-metal-drummers",
+            "https://www.thetoptens.com/metal/best-thrash-drummers/",
+            "https://metalforge.io/lists/best-thrash-metal-drummers",
+            "https://loadedradio.com/best-metal-drummers/",
+            "https://metalshout.com/best-metal-drummers/",
+            "https://www.drumeo.com/beat/ash-pearsons-top-50-metal-drummers/",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1e9323x/whos_the_best_drummer_in_thrash_metal/",
+            "https://top40weekly.com/best-drummers-of-all-time/",
+            "https://consequence.net/list/100-best-drummers-of-all-time/max-roach/"
+          ],
+          "bodyExcerpt": "A reasonable **all-time ranking of thrash-metal drummers**—balancing technique, influence, feel, songwriting, and landmark recordings—is:\n\n1. **Dave Lombardo — Slayer**  \n   The genre’s most explosive drummer; *Reign in Blood* and *South of Heaven* remain benchmarks for speed, precision, and aggression.[1][2]\n\n2. **Charlie Benante — Anthrax**  \n   Exceptional power and groove, with highly influent"
+        }
+      }
+    },
+    {
+      "q": "what pedals does george kollias use",
+      "intent": "long-tail-informational",
+      "target_entity": "drummer:george-kollias",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/george-kollias"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.georgekollias.com/setup/",
+            "https://drumfaster.com/drummers/george-kollias/",
+            "https://hudsonmusic.com/george-kollias/",
+            "https://drummerszone.com/artists/george-kollias/6436/profile/",
+            "https://www.reddit.com/r/drums/comments/23497a/hey_guys_george_kollias_here_ask_me_anything/",
+            "https://metalforge.io/drummer/george-kollias",
+            "https://drumfaster.com/hardware/axis-pedals/",
+            "https://www.mydrumbook.com/product-category/author-drummer/george-kollias/",
+            "https://www.drummingnewsnetwork.com/george-kollias-switches-from-axis-pedals-and-helps-to-develop-the-new-pearl-demon-xr-pedal/",
+            "https://www.edgepedia.org/george-kollias-greek-drummer"
+          ],
+          "bodyExcerpt": "George Kollias currently uses **Pearl Demon XR pedals**, which he helped develop with Pearl. His current metal-kit setup lists:\n\n- **Two Pearl Demon XR single pedals** on the kick drums\n- **One Pearl Demon XR double pedal** on a 16-inch kick\n- **One Demon XR single pedal** on the foot snare\n- **One Demon XR single pedal** on the ribbon crasher[1]\n\nPreviously, he was best known for the **Axis Georg"
+        }
+      }
+    },
+    {
+      "q": "who is the drummer of slipknot",
+      "intent": "fact-lookup",
+      "target_entity": "band:slipknot",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/slipknots-new-drummer-eloy-casagrande/",
+            "https://loudwire.com/eloy-casagrande-finish-drums-slipknot-album/",
+            "https://blabbermouth.net/news/eloy-casagrande-reveals-he-has-finished-recording-his-parts-for-new-slipknot-album-the-drum-tracks-are-done",
+            "https://blabbermouth.net/news/watch-slipknots-eloy-casagrande-performs-at-2026-europe-drum-show"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Eloy_Casagrande",
+            "https://en.wikipedia.org/wiki/List_of_Slipknot_band_members",
+            "https://www.musictimes.com/articles/112579/20260817/whos-slipknot-now-lineup-after-sid-wilsons-exit.htm",
+            "https://www.drumeo.com/beat/slipknots-new-drummer-eloy-casagrande/",
+            "https://loadedradio.com/slipknot-members-current-lineup/",
+            "https://loudwire.com/eloy-casagrande-finish-drums-slipknot-album/",
+            "https://blabbermouth.net/news/eloy-casagrande-reveals-he-has-finished-recording-his-parts-for-new-slipknot-album-the-drum-tracks-are-done",
+            "https://www.loudersound.com/news/slipknot-name-new-drummer-2024-eloy-casagrande",
+            "https://simple.wikipedia.org/wiki/List_of_Slipknot_band_members",
+            "https://blabbermouth.net/news/watch-slipknots-eloy-casagrande-performs-at-2026-europe-drum-show"
+          ],
+          "bodyExcerpt": "Slipknot’s current drummer is **Eloy Casagrande**, who joined the band in 2024 after previously playing with Sepultura.[1][2]"
+        }
+      }
+    },
+    {
+      "q": "who is the drummer of tool",
+      "intent": "fact-lookup",
+      "target_entity": "band:tool",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/consequence-news/2025/02/tool-danny-carey-drum-bike/",
+            "https://www.drumeo.com/beat/danny-carey-genius/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Danny_Carey",
+            "https://simple.wikipedia.org/wiki/Danny_Carey",
+            "https://en.wikipedia.org/wiki/Tool_(band)",
+            "https://wrat.com/2026/08/06/drummer-commitments-fuel-new-tool-album-and-sphere-residency-speculation/",
+            "https://drumfaster.com/drummers/danny-carey/",
+            "https://consequence.net/artist/danny-carey/",
+            "https://lambgoat.com/news/54173/tool-drummer-danny-careys-schedule-might-have-revealed-the-band-may-be-working-on-a-new-album/",
+            "https://dannycarey.com/",
+            "https://www.moderndrummer.com/consequence-news/2025/02/tool-danny-carey-drum-bike/",
+            "https://www.drumeo.com/beat/danny-carey-genius/"
+          ],
+          "bodyExcerpt": "Danny Carey is the drummer of Tool. He has been the band’s drummer since its formation in 1990.[1][3]"
+        }
+      }
+    },
+    {
+      "q": "who is the drummer of gojira",
+      "intent": "fact-lookup",
+      "target_entity": "band:gojira",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/gojira-plays-first-show-with-paleface-swiss-drummer-luigi-paraventi-video"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Mario_Duplantier",
+            "https://www.gamespot.com/page/135/?post_type=articles&;p=1920591&jw_start=seek_to_second_number",
+            "https://blabbermouth.net/news/gojira-plays-first-show-with-paleface-swiss-drummer-luigi-paraventi-video",
+            "https://www.metal-archives.com/bands/Gojira/18351",
+            "https://consequence.net/2026/07/gojira-temporarily-replace-mario-with-luigi/",
+            "https://www.revolvermag.com/news/gojira-enlist-paleface-swiss-drummer-for-u-s-fest-shows/",
+            "https://www.nme.com/news/music/gojira-drummer-mario-pulls-out-of-us-tour-due-to-visa-issues-replaced-with-man-named-luigi-3957623",
+            "https://lambgoat.com/news/56088/gojira-drummer-mario-duplantier-reveal-latest-drum-solo-in-limbo/",
+            "https://genius.com/artists/Mario-duplantier",
+            "https://drumfaster.com/drummers/mario-duplantier/"
+          ],
+          "bodyExcerpt": "Gojira’s drummer is **Mario Duplantier**, a founding member of the French metal band. Luigi Paraventi has occasionally filled in for live shows. [1][3]"
+        }
+      }
+    },
+    {
+      "q": "who is the drummer of mastodon",
+      "intent": "fact-lookup",
+      "target_entity": "band:mastodon",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/mastodon-drummer-brann-dailor-undergoes-life-saving-open-heart-surgery-to-repair-5-2-centimeter-aortic-aneurysm"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Brann_Dailor",
+            "https://en.wikipedia.org/wiki/Mastodon_(band)",
+            "https://www.pastemagazine.com/music/mastodon/mastodon-drummer-brann-dailor-shares-open-heart-surgery-update",
+            "https://www.the-independent.com/arts-entertainment/music/news/mastodon-brann-dailor-health-heart-surgery-tour-b3093711.html",
+            "https://consequence.net/2026/11/brann-dailor-mastodon-heart-surgery/",
+            "https://www.billboard.com/music/rock/mastodon-brann-dailor-heart-surgery-recovery-1236390645/",
+            "https://www.guitarplayer.com/music/mastodons-brann-dailor-reveals-life-threatening-heart-condition-it-could-have-taken-me-onstage",
+            "https://www.loudersound.com/news/mastodon-drummer-underwent-elective-heart-surgery-didnt-want-to-die-onstage-2026",
+            "https://rollingstoneindia.com/mastodon-drummer-brann-dailor-recovering-after-open-heart-surgery/",
+            "https://blabbermouth.net/news/mastodon-drummer-brann-dailor-undergoes-life-saving-open-heart-surgery-to-repair-5-2-centimeter-aortic-aneurysm"
+          ],
+          "bodyExcerpt": "Brann Dailor is the drummer and a vocalist for Mastodon.[1]"
+        }
+      }
+    },
+    {
+      "q": "who is the drummer of pantera",
+      "intent": "fact-lookup",
+      "target_entity": "band:pantera",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/panteras-charlie-benante-drum-kit-rundown-for-2025-north-american-tour",
+            "https://www.moderndrummer.com/consequence-news/2024/04/charlie-benante-pantera-walk-drums/",
+            "https://blabbermouth.net/news/charlie-benante-on-how-he-landed-pantera-gig-it-was-always-me-that-they-wanted-to-do-this",
+            "https://blabbermouth.net/news/charlie-benante-shares-front-drum-cam-video-of-panteras-soldier-field-performance"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Charlie_Benante",
+            "https://en.wikipedia.org/wiki/Vinnie_Paul",
+            "https://blabbermouth.net/news/panteras-charlie-benante-drum-kit-rundown-for-2025-north-american-tour",
+            "https://www.moderndrummer.com/consequence-news/2024/04/charlie-benante-pantera-walk-drums/",
+            "https://blabbermouth.net/news/charlie-benante-on-how-he-landed-pantera-gig-it-was-always-me-that-they-wanted-to-do-this",
+            "https://en.wikipedia.org/wiki/Pantera",
+            "https://blabbermouth.net/news/charlie-benante-shares-front-drum-cam-video-of-panteras-soldier-field-performance",
+            "https://www.metal-archives.com/bands/pantera/77",
+            "https://www.allmusic.com/artist/pantera-mn0000005441",
+            "https://consequence.net/artist/charlie-benante/"
+          ],
+          "bodyExcerpt": "Pantera’s **current touring drummer is Charlie Benante**, who joined the reunited band in 2022. The band’s classic drummer was **Vinnie Paul**, who died in 2018.[1][2]"
+        }
+      }
+    },
+    {
+      "q": "most used drum brand in metal",
+      "intent": "fact-lookup",
+      "target_entity": "studies:most-used-gear-brands-metal",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/studies/most-used-gear-brands-metal"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metalforge.io/studies/most-used-gear-brands-metal",
+            "https://drumhelper.com/drums/best-drum-sets-for-metal/",
+            "https://drumstrive.com/best-drum-brands/",
+            "https://drumhelper.com/drums/best-snare-drums-for-metal/",
+            "https://thedrumninja.com/best-drum-sets-for-metal/",
+            "https://producerhive.com/buyer-guides/drums/tama-vs-pearl-vs-mapex/",
+            "https://www.reddit.com/r/drums/comments/2k6cd7/how_do_major_drum_brands_compare_to_each_other/",
+            "https://drumfaster.com/acoustic-drums/tama-drums-guide/",
+            "https://musicstrive.com/best-drum-sets-for-metal/",
+            "https://www.gear4music.com/blog/best-drum-set-brands/"
+          ],
+          "bodyExcerpt": "**Tama** is generally considered the most-used drum brand in metal. In a 2026 analysis of 72 documented metal drummers, Tama ranked first, appearing in 21 kits—about 29% of the sample.[1]\n\nPearl, Mapex, DW, Sonor, and Yamaha are also common choices, but Tama is especially associated with metal because of its powerful sound, durable hardware, and strong double-bass-pedal lineup.[2][6]"
+        }
+      }
+    },
+    {
+      "q": "how fast is death metal bpm",
+      "intent": "fact-lookup",
+      "target_entity": "studies:metal-tempo-by-subgenre",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/studies/metal-tempo-by-subgenre"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://tunableapp.com/bpm/",
+            "https://tunableapp.com/bpm/192/",
+            "https://metalforge.io/studies/metal-tempo-by-subgenre",
+            "https://www.chosic.com/bpm-by-genre-list/",
+            "https://bpmcalc.com/genres/metal/",
+            "https://thesoundatlas.org/discover/death-metal",
+            "https://www.melodigging.com/genre/death-metal",
+            "https://greengomusic.com/blog/bpm-chart-tempo-ranges-every-music-genre.html",
+            "https://www.june.kim/jamdojo/learn/genre/metal/",
+            "https://genre-ai.app/genre/death-metal"
+          ],
+          "bodyExcerpt": "Death metal typically runs around **160–250 BPM**, with many songs averaging roughly **175–180 BPM**.[3][7] Blast-beat sections can exceed **200 BPM**, while breakdowns and slower passages may drop below **100 BPM**.[5][7]\n\nFor writing or practicing death metal, try:\n- **140–160 BPM:** slower, groove-oriented death metal\n- **170–200 BPM:** classic fast death metal\n- **210–250+ BPM:** technical or "
+        }
+      }
+    },
+    {
+      "q": "do metal drummers use double bass or double pedal",
+      "intent": "fact-lookup",
+      "target_entity": "studies:metal-kit-configurations",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/studies/metal-kit-configurations"
+          ],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/a-drummers-guide-to-metal/"
+          ],
+          "allCitations": [
+            "https://metalforge.io/studies/metal-kit-configurations",
+            "https://en.wikipedia.org/wiki/Heavy_metal_drumming",
+            "https://drumhelper.com/drums/best-drum-sets-for-metal/",
+            "https://www.drumeo.com/beat/a-drummers-guide-to-metal/",
+            "https://drumbeatsonline.com/blog/metal-drum-beats-essential-patterns-every-drummer-should-know",
+            "https://en.wikipedia.org/wiki/Bass_drum",
+            "https://drumnetwork.com/drum-tips/single-versus-double-bass-pedals",
+            "https://www.reddit.com/r/drums/comments/1ammq38/metal_drummers_space_issue_aside_would_u_guys/",
+            "https://www.metaltrivia.com/en/d/drums/knowledge/double-bass-and-the-blast-beat",
+            "http://www.englishgratis.com/1/wikibooks/musicinstruments/bassdrum.htm"
+          ],
+          "bodyExcerpt": "Most metal drummers use a **double pedal on one bass drum** rather than two separate bass drums. It provides the same basic two-foot technique, while being cheaper, easier to transport, and quicker to set up.[1][3][4]\n\nSome drummers—especially players influenced by classic heavy metal—use **two bass drums with one single pedal on each**. This can offer a different feel, visual appearance, and pote"
+        }
+      }
+    },
+    {
+      "q": "what bpm is master of puppets",
+      "intent": "fact-lookup",
+      "target_entity": "songs:master-of-puppets",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://songbpm.com/@trivium/master-of-puppets",
+            "https://www.loudersound.com/features/metallicas-fastest-songs-ranked-by-bpm",
+            "https://songbpm.com/@metallica/master-of-puppets-cCVebINm43",
+            "https://lakshpro.com/metronome/master-of-puppets-metallica-bpm",
+            "https://songbpm.com/@metallica/master-of-puppets-Rvk8_lDtDu",
+            "https://en.wikipedia.org/wiki/Master_of_Puppets",
+            "https://songbpm.com/@chords-of-chaos/master-of-puppets",
+            "https://getsongbpm.com/album/master-of-puppets/OEBp",
+            "https://www.guitar-pro.com/blog/p/10108-legendary-riff-master-of-puppets-metallica",
+            "https://songbpm.com/@the-holocaust/master-of-puppets-made-famous-by-metallica"
+          ],
+          "bodyExcerpt": "Metallica’s **“Master of Puppets” is generally played at about 212 BPM** for its main fast sections. Some sources list it around **105–106 BPM** because they count it in half-time. [2][4][6]"
+        }
+      }
+    },
+    {
+      "q": "fastest metal song",
+      "intent": "comparative",
+      "target_entity": "songs:fastest-metal-songs",
+      "priority": "high",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/songs/fastest-metal-songs"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metalforge.io/songs/fastest-metal-songs",
+            "https://www.loudersound.com/features/metallicas-fastest-songs-ranked-by-bpm",
+            "https://www.reddit.com/r/Metal/comments/3ogt2p/what_is_the_fastest_metal_song_you_know/",
+            "https://kaosmetal.com/magazine/essentials/fastest-thrash-metal-songs",
+            "https://www.songfacts.com/facts/accept/fast-as-a-shark",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1b33tyy/what_is_the_fastest_metal_song_you_know/",
+            "https://www.reddit.com/r/MetalForTheMasses/comments/1twf3wz/what_is_the_fastest_metal_song_you_know/",
+            "https://metalinjection.net/hot-take/avatar-singer-johannes-eckerstrom-says-this-is-the-heaviest-song-ever-recorded",
+            "https://kaosmetal.com/magazine/essentials/fastest-power-metal-songs",
+            "https://www.msn.com/en-us/entertainment/music/5-heavy-metal-songs-that-changed-music-forever/ar-AA2k5E8W"
+          ],
+          "bodyExcerpt": "A strong contender for the **fastest metal song** is Nile’s **“Papyrus Containing the Spell to Preserve its Possessor Against Attacks From He Who is In the Water,”** measured at about **271 BPM**, featuring drummer George Kollias.[1]\n\nOther extreme-speed picks include:\n\n- **Archspire — “A.U.M.”**: often cited around 400 BPM for parts of the song.[7]\n- **Slayer — “Necrophobic”**: approximately 250 "
+        }
+      }
+    },
+    {
+      "q": "what bpm is raining blood",
+      "intent": "fact-lookup",
+      "target_entity": "songs:raining-blood",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metronome.enyotechnologies.com/songs/raining-blood-slayer/",
+            "https://getsongbpm.com/song/raining-blood/nxo9E",
+            "https://songbpm.com/@slayer/raining-blood-3jOjhWpm93",
+            "https://songbpm.com/@slayer/raining-blood",
+            "https://songs.klang.io/en/s/Slayer/Raining%20Blood/d3-ITn0e00U",
+            "https://musicstax.com/track/raining-blood/4fiOTntQKr24p07FvQDHZE",
+            "https://cs.uwaterloo.ca/~dtompkin/music/track/DTRANDOM_018/DTRANDOM_018-05.html",
+            "https://www.musicnotes.com/sheetmusic/slayer/raining-blood/MN0058356",
+            "https://www.tencymusic.com/music-licensing/slayer/raining-blood.html",
+            "https://www.songlyrics.com/slayer/raining-blood-lyrics/"
+          ],
+          "bodyExcerpt": "Slayer’s **“Raining Blood”** is commonly listed at about **220 BPM**. Depending on how the tempo is counted, sources report roughly **207–220 BPM**; some databases list the half-time feel as **87–90 BPM**.[1][2][3]"
+        }
+      }
+    },
+    {
+      "q": "who played drums on angel of death slayer",
+      "intent": "fact-lookup",
+      "target_entity": "songs:angel-of-death",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Angel_of_Death_(Slayer_song)",
+            "https://www.songfacts.com/facts/slayer/angel-of-death",
+            "https://music.apple.com/us/song/angel-of-death/1733769074",
+            "https://music.apple.com/us/song/angel-of-death/1415201090",
+            "https://music.apple.com/us/song/angel-of-death/1423308353",
+            "https://music.apple.com/au/song/angel-of-death/1440821043",
+            "https://en.wikipedia.org/wiki/Reign_in_Blood",
+            "https://genius.com/Slayer-angel-of-death-lyrics",
+            "https://www.rocklists.com/artists/slayer/angel-of-death/",
+            "https://www.shazam.com/song/1733769074/angel-of-death"
+          ],
+          "bodyExcerpt": "Dave Lombardo played drums on Slayer’s “Angel of Death,” from the 1986 album *Reign in Blood*.[1][3]"
+        }
+      }
+    },
+    {
+      "q": "jimmy degrasso drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:jimmy-degrasso",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/david-ellefson-jimmy-degrasso-on-megadeth-parenting-and-touring"
+          ],
+          "allCitations": [
+            "https://equipboard.com/pros/jimmy-degrasso",
+            "https://equipboard.com/items/pearl-reference-series",
+            "https://remo.com/profile/jimmy-degrasso",
+            "https://worleygig.com/2009/01/15/an-interview-with-jimmy-degrasso-of-f5/",
+            "https://www.musicradar.com/news/drums/drum-kits-of-the-pros-stars-live-and-studio-drum-setups-in-pictures-428337",
+            "https://archive.org/stream/modern-drummer-issue-244/md244cs_djvu.txt",
+            "https://www.reddit.com/r/drums/comments/1k8xxh4/how_much_is_my_dads_drum_kit/",
+            "https://en.wikipedia.org/wiki/Jimmy_DeGrasso",
+            "https://blabbermouth.net/news/david-ellefson-jimmy-degrasso-on-megadeth-parenting-and-touring",
+            "https://archive.org/stream/md300cs_202410/md195cs_djvu.txt"
+          ],
+          "bodyExcerpt": "Jimmy DeGrasso has used several **Pearl drum kits**, depending on the band and tour:\n\n- **Pearl Reference Series touring kit with Alice Cooper:** two 24×15-inch bass drums, 8×7, 10×8, 12×8, and 13×9 rack toms, 15×13 and 16×14 floor toms, plus a 20×14 gong drum.[1]\n- **Pearl kit used with F5:** two 18×22-inch bass drums, 10-, 12-, and 13-inch rack toms, 14- and 16-inch floor toms, and his 14×5½-inc"
+        }
+      }
+    },
+    {
+      "q": "nick barker drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:nick-barker",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.youtube.com/watch?v=vo3uE0v73_c",
+            "https://podcasts.apple.com/podcast/id1498399898?i=1000797781878",
+            "https://sickdrummermagazine.com/news/latest-news/nick-barker-original-pearl-masterworks-kit-for-sale/",
+            "https://equipboard.com/items/superior-drummer-metal-machinery-expansion",
+            "https://en.wikipedia.org/wiki/Nick_Barker_(drummer)",
+            "https://www.youtube.com/watch?v=uJw4EE6qpPk",
+            "https://www.youtube.com/watch?v=wsDyElj1bDs",
+            "https://www.loudersound.com/music/albums/the-story-of-her-ghost-in-the-fog-cradle-of-filth",
+            "https://www.youtube.com/watch?v=wwSmTAtnwrs",
+            "https://www.youtube.com/watch?v=rdytxCjVNz8"
+          ],
+          "bodyExcerpt": "Nick Barker’s best-documented kit was a custom **Pearl Masterworks** set:\n\n- 10\", 12\", 13\", 14\" rack toms\n- 16\" floor tom\n- Two 20\" × 18\" bass drums\n- 14\" × 3.5\" free-floating piccolo snare\n- 10-ply, 100% maple shells\n- Pearl Icon curved rack\n- Custom black Paiste cymbals\n- Red finish with gold hardware on the kit associated with his Cradle of Filth period[3][6][7]\n\nBarker clarified that footage s"
+        }
+      }
+    },
+    {
+      "q": "alex rudinger drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:alex-rudinger",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/trivium-drummer-alex-rudinger-opens-up-about-joining-band-a-decade-after-passing-on-gig-and-helping-shape-crown-in-the-grave"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/alex-rudinger-gear",
+            "https://alexrudinger.com/pages/gear",
+            "https://www.tama.com/usa/artists/detail/975.html",
+            "https://en.wikipedia.org/wiki/Alex_R%C3%BCdinger",
+            "https://drumfaster.com/drummers/alex-rudinger-drummer/",
+            "https://drumfaster.com/rigs/alex-rudinger-drummer/",
+            "https://equipboard.com/pros/alex-rudinger",
+            "https://www.drummingpassion.com/alex-rudinger",
+            "https://blabbermouth.net/news/trivium-drummer-alex-rudinger-opens-up-about-joining-band-a-decade-after-passing-on-gig-and-helping-shape-crown-in-the-grave",
+            "https://equipboard.com/items/tama-starclassic-b-b-smokey-indigo-burst"
+          ],
+          "bodyExcerpt": "Alex Rüdinger’s current primary kit is a **Tama Star Maple** in Smoky Black:\n\n- **Toms:** 10×6.5\", 12×7\", 14×11\", 16×13\", and 18×15\"\n- **Bass drums:** Two 20×16\"\n- **Snare:** 14×6\" Tama Starphonic Bell Brass, sometimes a Tama SLP Black Brass\n- **Cymbals:** Mainly Meinl Byzance, Classics Custom Dark, MB20, and signature stack models\n- **Heads:** Evans G2 Clear tom batters, G1 Clear resonants, UV2 C"
+        }
+      }
+    },
+    {
+      "q": "john longstreth drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:john-longstreth",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/john-longstreth/bio"
+          ],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/wp-content/uploads/2019/10/MD-481-Dec-19.pdf",
+            "https://www.drummerworld.com/articles/news/john-longstreth-drumming-of-a-madman/"
+          ],
+          "allCitations": [
+            "https://pearldrum.com/en/artist/john-longstreth",
+            "https://metalforge.io/drummer/john-longstreth/bio",
+            "https://eternal-terror.com/2007/07/21/john-longstreth-fighting-a-combination-of-anxiety-and-boredom/",
+            "https://scorpionpercussion.com/pages/john-longstreth-signature-artist",
+            "https://www.moderndrummer.com/wp-content/uploads/2019/10/MD-481-Dec-19.pdf",
+            "https://www.drummerworld.com/articles/news/john-longstreth-drumming-of-a-madman/",
+            "https://www.youtube.com/watch?v=W8Dou-y-hLc",
+            "https://reversedrecords.com/john-longstreth/",
+            "https://soundcollective.com/courses/pad-and-kit/",
+            "https://en.wikipedia.org/wiki/The_Red_Chord"
+          ],
+          "bodyExcerpt": "John Longstreth’s documented **Pearl touring kit** is:\n\n- **Bass drums:** 2 × 20×14\"\n- **Toms:** 8×7\", 10×7\", 12×8\", 14×14\", 16×16\"\n- **Snare:** 14×6.5\"\n- **Series/finish:** Pearl Session Studio Select, Black Mirror Chrome[1]\n\nA separate Pearl Reference setup lists a 20×18\" bass drum, 8×7\" and 10×8\" toms, 12×8\" and 14×14\" floor toms, plus 14×5\" and 10×6\" snares.[1]\n\nHis broader setup has also incl"
+        }
+      }
+    },
+    {
+      "q": "waltteri vayrynen drum kit",
+      "intent": "drummer-head-term",
+      "target_entity": "drummer:waltteri-vayrynen",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.xlnaudio.com/index.php/blog/from-pots-pans-to-progressive-precision",
+            "https://pearldrum.com/en/artist/waltteri-vayrynen/14246",
+            "https://truerecs.com/guides/opeth-gear",
+            "https://www.xlnaudio.com/products/addictive_drums_2/adpak/progressive_metal",
+            "https://audiodeluxe.com/products/xln-audio-progressive-metal-adpak",
+            "https://www.bestservice.com/en/addictive_drums_2_progressive_metal_adpak.html",
+            "https://sonicstate.com/news/2026/04/29/progressive-metal-drums/",
+            "https://digitaldrummermag.com/2026/05/06/addictive-drums-2-gets-metal-expansion/",
+            "https://thebeatcommunity.com/2026/04/29/xln-audio-release-progressive-metal-for-addictive-drums-2/",
+            "https://rekkerd.org/xln-audio-launches-progressive-metal-adpak-and-progressive-heavy-collection/"
+          ],
+          "bodyExcerpt": "Waltteri Väyrynen’s current drum kit is a **Pearl Reference Pure** setup, used notably on Opeth’s *The Last Will and Testament*.[1]\n\n- **Kicks:** Two 22″ × 18″ Pearl Reference Pure bass drums  \n- **Rack toms:** 10″ × 8″ and 12″ × 9″  \n- **Floor toms:** 14″ × 14″, 16″ × 16″, and 18″ × 16″  \n- **Gong drum:** 20″ × 14″  \n- **Snares:** 14″ × 6.5″ Pearl Reference steel, brass, and Reference Pure snares"
+        }
+      }
+    },
+    {
+      "q": "what pickups are in the James Hetfield ESP Snakebyte",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:james-hetfield",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.espguitars.com/products/17032-esp-snakebyte",
+            "https://www.espguitars.com/products/17476-ltd-snakebyte-lh",
+            "https://espguitars.co.jp/artists/7329/",
+            "https://www.groundguitar.com/james-hetfield-guitars-and-gear/james-hetfields-esp-snakebyte/",
+            "https://www.guitarcenter.com/ESP/LTD-James-Hetfield-Snakebyte-Electric-Guitar-Snow-White-1290447864272.gc",
+            "https://www.musicradar.com/reviews/guitars/esp-ltd-snakebyte-498788",
+            "https://www.espguitars.com/pages/snakebyte-special-edition-baritone",
+            "https://www.musicstore.com/en_GB/GBP/ESP-LTD-Snakebyte-Black-Satin-James-Hetfield-Signature/art-GIT0039923-000",
+            "https://www.thomann.de/be/esp_snakebyte_camo.htm",
+            "https://www.espguitars.com/products/27456-esp-snakebyte-camo"
+          ],
+          "bodyExcerpt": "The **ESP James Hetfield Snakebyte** uses **EMG JH “Het” Set active humbuckers**:\n\n- **Neck:** EMG JH-N  \n- **Bridge:** EMG JH-B  \n\nThey’re James Hetfield’s signature pickup set, with separate volume controls and a three-way selector. Older Snakebyte versions may have come with the **EMG 81/60 set** instead.[1][4]"
+        }
+      }
+    },
+    {
+      "q": "Stephen Carpenter SCT-607 baritone scale length",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:stephen-carpenter",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.espguitars.com/products/33487-sct-607-baritone",
+            "https://masablikito.com/en/stephen-carpenter-gear/",
+            "https://www.sweetwater.com/store/detail/SCT607BBkV2--esp-ltd-sct-607b-stephen-carpenter-signature-7-string-baritone-electric-guitar-black?serial=W25041490",
+            "https://www.espguitars.com/products/34334-sc-607-baritone",
+            "https://www.musicstore.com/en_US/USD/ESP-LTD-SCT-607-Baritone-Green-Sparkle-Stephen-Carpenter-Signature/art-GIT0049051-000",
+            "https://www.guitarcenter.com/ESP/LTD-Stef-Carpenter-SCT-607-Baritone-Electric-Guitar-Green-1500000206264.gc",
+            "https://findmyguitar.com/reviews/ESP-LTD-SCT-607-Baritone-review.php",
+            "https://www.premierguitar.com/news/esp-guitars-signature-series-namm-2023",
+            "https://equipboard.com/items/esp-ltd-sct-607b-7-string-baritone-electric-guitar",
+            "https://www.guitarguitar.co.uk/product/230418404056008--esp-ltd-sct-607b-baritone-stephen-carpenter-signature-black"
+          ],
+          "bodyExcerpt": "The **Stephen Carpenter ESP/LTD SCT-607 Baritone** has a **27-inch (686 mm) scale length**.[1]"
+        }
+      }
+    },
+    {
+      "q": "Jim Root Telecaster pickups",
+      "intent": "guitar-gear",
+      "target_entity": "guitar:jim-root",
+      "priority": "medium",
+      "_source": "curated",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Jim_Root_Telecaster",
+            "https://uk.fender.com/products/jim-root-telecaster",
+            "https://www.thomannmusic.com/fender_jim_root_telecaster_eb_shg.htm",
+            "https://www.thomannmusic.com/fender_jim_root_telecaster_flat_white.htm",
+            "https://shop.haggertysmusic.com/shop/c/p/Fender-Limited-Edition-Jim-Root-Telecaster-Electric-Guitar---Shoreline-Gold-with-Hardshell-Case-x102719132.htm",
+            "https://en.wikipedia.org/wiki/Jim_Root",
+            "https://www.adorama.com/fender-jim-root-telecaster-electric-guitar/p/fe0134444744",
+            "https://www.sweetwater.com/store/detail/TeleJRSG--fender-limited-jim-root-telecaster-electric-guitar-shoreline-gold?serial=MX26111876",
+            "https://www.fender.com/en-CH/electric-guitars/telecaster/jim-root-telecaster/0134444780.html",
+            "https://www.guitarcenter.com/Fender/Jim-Root-Artist-Series-Telecaster-Electric-Guitar-Black-1273888000213.gc"
+          ],
+          "bodyExcerpt": "The **Fender Jim Root Telecaster** uses a pair of active EMG humbuckers:\n\n- **Bridge:** EMG 81 — high-output, tight, aggressive attack\n- **Neck:** EMG 60 — fuller, smoother sound with clear cleans and leads\n- **Configuration:** HH with a 3-way selector and one master volume control[2]\n\nSome newer Jim Root guitars use his **EMG Daemonum** signature pickups, but the Jim Root Telecaster’s standard an"
+        }
+      }
+    },
+    {
+      "q": "abe cunningham",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 211,
+        "position": 9.985781990521327,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/deftones-receive-key-to-the-city-of-sacramento",
+            "https://www.moderndrummer.com/2010/06/abe-cunningham-3/",
+            "http://www.drummerworld.com/drummers/Abe_Cunningham.html"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Abe_Cunningham",
+            "https://www.imdb.com/name/nm0192224/",
+            "https://www.sacbee.com/entertainment/article318586827.html",
+            "https://www.imdb.com/name/nm0192224/bio/",
+            "https://blabbermouth.net/news/deftones-receive-key-to-the-city-of-sacramento",
+            "https://www.moderndrummer.com/2010/06/abe-cunningham-3/",
+            "http://www.drummerworld.com/drummers/Abe_Cunningham.html",
+            "https://remo.com/profile/abe-cunningham",
+            "https://www.miamiherald.com/entertainment/article318605030.html",
+            "https://www.wikidata.org/wiki/Q920892"
+          ],
+          "bodyExcerpt": "Abe Cunningham is an American drummer best known as a founding member of the alternative-metal band **Deftones**. Born Abraham Benjamin Cunningham on July 27, 1973, he grew up in Sacramento, California, and has been active with Deftones since the band formed in 1988.[1][6]\n\nHis drumming is known for precise, heavy rhythms and dynamic tempo changes. He has also performed with bands including Phallu"
+        }
+      }
+    },
+    {
+      "q": "tim yeung",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 189,
+        "position": 9.052910052910052,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Tim_Yeung",
+            "https://dblp.org/pers/y/Yeung:Tim.html",
+            "https://dl.acm.org/profile/99661589297",
+            "https://axispdc.com/blogs/artist-roster/tim-yeung",
+            "https://www.linkedin.com/in/tswyeung",
+            "https://remo.com/profile/tim-yeung",
+            "https://orcid.org/0009-0001-4335-105X",
+            "https://theorg.com/org/benevity-inc/org-chart/tim-yeung",
+            "https://www.collierscanada.com/en-ca/experts/tim-yeung",
+            "https://lga.global/experts/tim-yeung/"
+          ],
+          "bodyExcerpt": "“Tim Yeung” most commonly refers to **Tim Yeung (born November 27, 1978)**, an American extreme-metal drummer known for playing with **Hate Eternal, Divine Heresy, Morbid Angel, Vital Remains, Nile, Decrepit Birth**, and **As I Lay Dying**.[1] He also won the 2006 “Fastest Feet” title after recording 872 bass-drum hits in one minute.[6]\n\nThe name also belongs to several other professionals, includ"
+        }
+      }
+    },
+    {
+      "q": "gavin harrison",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 156,
+        "position": 13.025641025641026,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/drummers/gavin-harrison-2/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Gavin_Harrison",
+            "https://www.musicradar.com/artists/porcupine-tree-is-still-an-ongoing-concern-we-are-writing-another-album-gavin-harrison-on-the-future-of-porcupine-tree-and-king-crimson-plus-his-tips-for-miking-drums-and-getting-through-17-minute-songs-without-collapsing",
+            "https://dgmlive.com/biographies/gavin-harrison",
+            "https://www.musicradar.com/artists/i-said-this-could-be-an-interesting-riff-it-turned-out-in-21-8-but-its-not-like-oh-how-many-notes-could-we-fit-together-and-make-a-crazy-time-signature-elite-drummer-gavin-harrison-on-how-the-pineapple-thief-create-their-progressive-art-rock",
+            "https://www.moderndrummer.com/drummers/gavin-harrison-2/",
+            "https://www.loudersound.com/bands-artists/gavin-harrison-king-crimson-porcupine-tree-iggy-pop-kevin-ayers",
+            "https://www.sonor.com/drums/artists/artists-detail/gavin-harrison",
+            "https://music.apple.com/us/artist/gavin-harrison/89238473",
+            "https://www.discogs.com/artist/386961-Gavin-Harrison",
+            "https://x.com/harrisongavin"
+          ],
+          "bodyExcerpt": "Gavin Harrison is an English progressive-rock drummer, composer, and author, born May 28, 1963, in Harrow, England. He is best known for playing with **Porcupine Tree**, **King Crimson**, and **The Pineapple Thief**.[1][3]\n\n- **Porcupine Tree:** joined in 2002 and returned when the band reunited in 2021.[1]\n- **King Crimson:** performed with the band from 2008 and again from 2014–2021, as one of i"
+        }
+      }
+    },
+    {
+      "q": "daniel erlandsson",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 142,
+        "position": 8.816901408450704,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Daniel_Erlandsson",
+            "https://ratings.fide.com/profile/1551345",
+            "https://sabian.com/artist/daniel-erlandsson/",
+            "https://www.metal-archives.com/artists/Daniel_Erlandsson/2882",
+            "https://directoroffootball.com/coaches/daniel-erlandsson/",
+            "https://www.discogs.com/artist/352695-Daniel-Erlandsson",
+            "https://www.metalkingdom.net/band/daniel-erlandsson-27436",
+            "https://directoroffootball.com/moves/daniel-erlandsson-if-brommapojkarna-head-coach-2026/",
+            "https://www.imdb.com/name/nm3486073/",
+            "https://pantheon.world/profile/person/Daniel_Erlandsson"
+          ],
+          "bodyExcerpt": "Daniel Erlandsson most commonly refers to **Daniel John Erlandsson**, a Swedish extreme-metal drummer born on May 22, 1976, in Malmö. He is best known as the drummer of **Arch Enemy**, and has also performed with **Carcass, Brujeria, In Flames, Eucharist, Armageddon**, and other bands.[1][3]\n\nHe is the younger brother of drummer **Adrian Erlandsson**. Daniel has been active since 1990 and has cont"
+        }
+      }
+    },
+    {
+      "q": "best drum set 2026",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 97,
+        "position": 4.68041237113402,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://reviews.chicagotribune.com/music/percussion-instruments/best-drum-sets",
+            "https://drumcenternh.com/blogs/news/best-drum-sets-of-2026",
+            "https://www.sweetwater.com/insync/best-drum-sets/",
+            "https://www.candccustomdrums.com/best-drum-sets/",
+            "https://secretmessagelink.com/best-drum-set-brands/",
+            "https://www.slowhum.com/category/drums-and-percussion",
+            "https://audiofu.com/best/drum-shell-sets",
+            "https://www.technobezz.com/best/best-electronic-drum-sets-g6k",
+            "https://middermusic.com/best-drum-sets/",
+            "https://drumspy.com/gear-guides/best-electronic-drum-set/"
+          ],
+          "bodyExcerpt": "The **best drum set of 2026 depends on your needs**:\n\n- **Best overall acoustic kit:** **Sonor SQ2 Beech** — premium build, excellent feel, and extensive customization; it was ranked the top overall kit by Drum Center of Portsmouth.[2]\n- **Best beginner acoustic kit:** **Pearl Roadshow RS525SC/C** — a complete five-piece package with cymbals and hardware, making it a strong ready-to-play choice.[1"
+        }
+      }
+    },
+    {
+      "q": "matt garstka",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 97,
+        "position": 9.43298969072165,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Matt_Garstka",
+            "https://www.somardrummers.org/MattGarstka",
+            "https://remo.com/profile/matt-garstka",
+            "https://www.linkedin.com/in/matt-garstka-697b4532a",
+            "https://matt-garstka.myshopify.com/",
+            "https://memphisdrumshop.com/pages/matt-garstka",
+            "https://www.linkedin.com/in/matt-garstka-768272238",
+            "https://pas.org/pasic/artist/matt-garstka-2/",
+            "https://drumfaster.com/drummers/matt-garstka/",
+            "https://pas.org/publication-articles/identity-through-rhythm-a-conversation-with-matt-garstka/"
+          ],
+          "bodyExcerpt": "Matt Garstka is an American drummer best known as the drummer for the instrumental progressive-metal band **Animals as Leaders**. He joined the group in 2012 after moving to Los Angeles and is known for combining gospel, jazz, funk, Latin, and fusion influences with complex polyrhythms and metric modulation.[1][3]\n\n- **Born:** April 27, 1989, in Hopewell, Virginia[1]\n- **Education:** Berklee Colle"
+        }
+      }
+    },
+    {
+      "q": "paul mazurkiewicz",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 96,
+        "position": 6.552083333333333,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-admits-touring-is-not-as-exciting-as-it-once-was-the-older-we-get-the-harder-it-is",
+            "https://blabbermouth.net/news/cannibal-corpse-drummer-paul-mazurkiewicz-and-art-collaborator-vince-locke-to-take-part-in-fan-qa-panel-at-spooky-empire-horror-convention",
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-am-i-gonna-be-able-to-do-what-i-do-right-now-in-10-years-i-dont-know",
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-sets-record-straight-i-am-not-doing-standup-comedy"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Paul_Mazurkiewicz",
+            "https://www.colorado.edu/ucec/dr-paul-mazurkiewicz",
+            "https://genius.com/artists/Paul-mazurkiewicz",
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-admits-touring-is-not-as-exciting-as-it-once-was-the-older-we-get-the-harder-it-is",
+            "https://www.linkedin.com/in/paul-mazurkiewicz-1547a391",
+            "https://blabbermouth.net/news/cannibal-corpse-drummer-paul-mazurkiewicz-and-art-collaborator-vince-locke-to-take-part-in-fan-qa-panel-at-spooky-empire-horror-convention",
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-am-i-gonna-be-able-to-do-what-i-do-right-now-in-10-years-i-dont-know",
+            "https://www.imdb.com/name/nm0563419/",
+            "http://www.hp.com/global/hpinfo/newsroom/BIOS/PaulMazurkiewicz_Bio.pdf",
+            "https://blabbermouth.net/news/cannibal-corpses-paul-mazurkiewicz-sets-record-straight-i-am-not-doing-standup-comedy"
+          ],
+          "bodyExcerpt": "Paul Mazurkiewicz is an American death-metal drummer best known as a founding member of **Cannibal Corpse**, which he joined in 1988. Born September 8, 1968, he remains one of the band’s two original members, alongside bassist Alex Webster.[1]\n\nHe also co-founded the hard-rock group **Umbilicus** in 2022 and performs with the crossover-thrash project **Heaven’s Gate**.[1] Mazurkiewicz has discusse"
+        }
+      }
+    },
+    {
+      "q": "mike portnoy drum set",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 86,
+        "position": 10.883720930232558,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/mike-portnoy"
+          ],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://www.drumeo.com/beat/gear-breakdown-max-portnoy-learns/"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/mike-portnoy-gear",
+            "https://drumfaster.com/rigs/mike-portnoy/",
+            "https://www.tama.com/usa/artists/detail/152.html",
+            "https://en.beatit.tv/mike-portnoys-dream-monster-kit/",
+            "https://equipboard.com/pros/mike-portnoy",
+            "https://www.musicradar.com/features/mike-portnoys-apollonion-monster-live-kit-in-detail-i-love-that-quick-trashy-sound",
+            "https://metalforge.io/drummer/mike-portnoy",
+            "https://dreamtheater.fandom.com/wiki/Mike_Portnoy",
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://www.drumeo.com/beat/gear-breakdown-max-portnoy-learns/"
+          ],
+          "bodyExcerpt": "Mike Portnoy’s current **Dream Monster** setup is a large, custom **Tama Starclassic** kit combining Maple and Bubinga shells in a purple-to-white finish.[2][4]\n\nKey components include:\n\n- Two \\(22\"\\times18\"\\) bass drums and a \\(20\"\\times14\"\\) gong bass drum[3][4]\n- Tama Melody Master signature snares: \\(14\"\\times5.5\"\\) and \\(12\"\\times5\"\\)[3]\n- Rack toms, floor toms, and multiple low-pitched Octob"
+        }
+      }
+    },
+    {
+      "q": "charlie benante",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 83,
+        "position": 9.891566265060241,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour",
+            "https://blabbermouth.net/news/anthraxs-charlie-benante-admits-playing-obscure-catalog-cuts-live-can-be-rough-it-just-goes-over-their-heads"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Charlie_Benante",
+            "https://www.imdb.com/name/nm1175023/",
+            "https://www.allmusic.com/artist/charlie-benante-mn0000168308",
+            "https://blabbermouth.net/news/anthrax-drummer-charlie-benante-details-debilitating-vertigo-scare-recovery-and-live-stamina-ahead-of-2027-tour",
+            "https://www.imdb.com/name/nm1175023/bio/",
+            "https://snapshot.apple.com/us/person/6621256598",
+            "https://blabbermouth.net/news/anthraxs-charlie-benante-admits-playing-obscure-catalog-cuts-live-can-be-rough-it-just-goes-over-their-heads",
+            "https://www.rottentomatoes.com/celebrity/charlie_benante",
+            "https://parade.com/news/80s-metal-icon-sidelined-amid-2026-tour",
+            "https://music.apple.com/us/artist/charlie-benante/34782629"
+          ],
+          "bodyExcerpt": "Charlie Benante is an American drummer, songwriter, and producer best known as the longtime drummer and principal songwriter of the thrash-metal band **Anthrax**. He was born in the Bronx on November 27, 1962, and has also played with **Stormtroopers of Death (S.O.D.)** and touring **Pantera** since 2022.[1][3]\n\nHe released the solo album *Silver Linings* in 2021.[1] In 2026, Benante continued per"
+        }
+      }
+    },
+    {
+      "q": "mikkey dee",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 83,
+        "position": 11.80722891566265,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/mikkey-dee-looks-back-on-his-battle-with-sepsis-my-whole-body-was-shutting-down-on-me",
+            "https://blabbermouth.net/news/mikkey-dees-advice-to-young-musicians-stay-the-f-away-from-a-i",
+            "https://blabbermouth.net/news/mikkey-dee-reflects-on-his-battle-with-sepsis-from-the-beginning-it-was-a-struggle-for-my-life"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Mikkey_Dee",
+            "https://www.metal-archives.com/artists/Mikkey_Dee/295",
+            "https://www.imdb.com/name/nm4214397/bio/",
+            "https://www.sonor.com/drums/artists/artists-detail/mikkey-dee",
+            "https://www.the-scorpions.com/member/mikkey-dee/",
+            "https://music.apple.com/us/artist/mikkey-dee/40027369",
+            "https://blabbermouth.net/news/mikkey-dee-looks-back-on-his-battle-with-sepsis-my-whole-body-was-shutting-down-on-me",
+            "https://blabbermouth.net/news/mikkey-dees-advice-to-young-musicians-stay-the-f-away-from-a-i",
+            "https://blabbermouth.net/news/mikkey-dee-reflects-on-his-battle-with-sepsis-from-the-beginning-it-was-a-struggle-for-my-life",
+            "https://www.wikidata.org/wiki/Q282094"
+          ],
+          "bodyExcerpt": "Mikkey Dee (born Micael Kiriakos Delaoglou on October 31, 1963, in Gothenburg, Sweden) is a Swedish drummer of Greek descent.[1][2]\n\nHe is best known for:\n\n- **Motörhead:** Drummer from 1992 until the band ended following Lemmy Kilmister’s death in 2015.[1][7]\n- **Scorpions:** Joined the German rock band in 2016 and remains its drummer.[1][5]\n- **King Diamond:** Played with the band beginning in 1"
+        }
+      }
+    },
+    {
+      "q": "art cruz",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 59,
+        "position": 10.864406779661017,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/lamb-of-gods-art-cruz-on-into-oblivion-album-this-my-first-record-sober",
+            "https://www.moderndrummer.com/article/lamb-of-gods-art-cruz-learning-and-listening-musical-moments-and-healthy-obsessions/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Art_Cruz",
+            "https://www.theartcruz.com/",
+            "https://www.theartcruz.com/about",
+            "https://www.sweetwater.com/insync/art-cruz-artist-profile/",
+            "https://www.allmusic.com/artist/art-cruz-mn0002796073",
+            "https://connselmer.com/artists/art-cruz",
+            "https://blabbermouth.net/news/lamb-of-gods-art-cruz-on-into-oblivion-album-this-my-first-record-sober",
+            "https://www.moderndrummer.com/article/lamb-of-gods-art-cruz-learning-and-listening-musical-moments-and-healthy-obsessions/",
+            "https://www.daddario.com/pages/artists/art-cruz",
+            "https://zildjian.com/blogs/artist/art-cruz"
+          ],
+          "bodyExcerpt": "Art Cruz is an American heavy-metal drummer best known as the drummer of **Lamb of God**. Born May 27, 1988, in Downey, California, he previously played with **Winds of Plague** and **Prong** before officially replacing Chris Adler in Lamb of God in 2019.[1][3]\n\nCruz joined Lamb of God after filling in during the band’s 2018 touring cycle and has since recorded multiple albums with them, including"
+        }
+      }
+    },
+    {
+      "q": "gene hoglan",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 57,
+        "position": 10.508771929824562,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/gene-hoglan-opens-up-about-self-management-rising-touring-costs-and-devastating-career-low-point-now-im-happier-than-ive-ever-been",
+            "https://blabbermouth.net/news/gene-hoglan-explains-how-he-balances-staying-faithful-to-deaths-past-drummers-with-putting-his-own-stamp-on-classic-tracks",
+            "https://blabbermouth.net/news/gene-hoglan-i-am-o-g-thrash-metal-i-was-there-from-the-very-very-inception-of-it",
+            "https://www.moderndrummer.com/article/gene-hoglan/",
+            "https://blabbermouth.net/news/gene-hoglan-ive-always-tried-to-bring-new-concepts-to-drumming"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Gene_Hoglan",
+            "https://www.imdb.com/name/nm2061219/",
+            "https://blabbermouth.net/news/gene-hoglan-opens-up-about-self-management-rising-touring-costs-and-devastating-career-low-point-now-im-happier-than-ive-ever-been",
+            "https://blabbermouth.net/news/gene-hoglan-explains-how-he-balances-staying-faithful-to-deaths-past-drummers-with-putting-his-own-stamp-on-classic-tracks",
+            "https://blabbermouth.net/news/gene-hoglan-i-am-o-g-thrash-metal-i-was-there-from-the-very-very-inception-of-it",
+            "https://drummerszone.com/artists/gene-hoglan/4104/profile/",
+            "https://www.imdb.com/name/nm2061219/bio/",
+            "https://www.moderndrummer.com/article/gene-hoglan/",
+            "https://blabbermouth.net/news/gene-hoglan-ive-always-tried-to-bring-new-concepts-to-drumming",
+            "https://pearldrum.com/en/artist/gene-hoglan"
+          ],
+          "bodyExcerpt": "Gene Hoglan is an American extreme-metal drummer, born August 31, 1967, in Dallas, Texas. Nicknamed **“The Atomic Clock”** and **“The Human Drum Machine,”** he is known for highly precise double-kick playing, creative arrangements, and extreme-tempo accuracy.[1][8]\n\nHe is best known for playing with:\n\n- **Dark Angel**\n- **Death** and **Death to All**\n- **Strapping Young Lad**\n- **Dethklok**\n- **Te"
+        }
+      }
+    },
+    {
+      "q": "alex bent",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 56,
+        "position": 7.410714285714286,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://loudwire.com/trivium-drummer-alex-bent-statements-issued-replacement-announced/",
+            "https://blabbermouth.net/news/former-trivium-drummer-alex-bent-on-his-exit-from-the-band-were-just-keeping-it-all-positive"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Alex_Bent",
+            "https://www.alexbentdrums.com/",
+            "https://loadedradio.com/trivium-drummer-alex-bent-exits-band/",
+            "https://loudwire.com/trivium-drummer-alex-bent-statements-issued-replacement-announced/",
+            "https://consequence.net/2025/10/drummer-alex-bent-parts-ways-with-trivium/",
+            "https://www.nme.com/news/music/drummer-alex-bent-announces-departure-from-trivium-this-is-by-no-means-the-end-of-my-path-as-a-musician-3897219",
+            "https://www.loudersound.com/bands-artists/trivium-abruptly-part-ways-with-drummer-alex-bent",
+            "https://blabbermouth.net/news/former-trivium-drummer-alex-bent-on-his-exit-from-the-band-were-just-keeping-it-all-positive",
+            "https://therockrevival.com/rock-news/trivium-drummer-alex-bent-leaves-the-band-after-nine-years/",
+            "https://www.forbes.com/sites/quentinsinger/2025/10/06/everything-to-know-about-triviums-new-drummer/"
+          ],
+          "bodyExcerpt": "Alex Bent is an American heavy-metal drummer, born January 31, 1993, in Oakland, California.[1] He is best known for playing with **Trivium** from 2016 until his departure in October 2025, appearing on *The Sin and the Sentence* (2017), *What the Dead Men Say* (2020), and *In the Court of the Dragon* (2021).[2][3]\n\nBefore and alongside Trivium, Bent performed with **Battlecross, Brain Drill, Decre"
+        }
+      }
+    },
+    {
+      "q": "matt halpern",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 54,
+        "position": 6.388888888888889,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/drummers/matt-halpern/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Matt_Halpern",
+            "https://www.smith-howard.com/team/matt-halpern/",
+            "https://www.heinemann.com/authors/101212.aspx",
+            "https://www.moderndrummer.com/drummers/matt-halpern/",
+            "https://www.heinemann.com/blog/sharing-the-pen-how-interactive-writing-builds-confidence-in-our-youngest-writers",
+            "https://drumfaster.com/drummers/matt-halpern/",
+            "https://pearldrum.com/en/artist/matt-halpern",
+            "https://www.creativelive.com/instructors/matt-halpern",
+            "https://www.guitarcenter.com/riffs/news/drums/matt-halpern-drum-workshop-at-guitar-center-hollywood",
+            "https://lambgoat.com/news/50017/periphery-drummer-matt-halpern-sitting-out-bands-fall-tour-with-spiritbox/"
+          ],
+          "bodyExcerpt": "Matt Halpern is an American drummer best known as a founding member of the progressive metal band **Periphery**, which he joined in 2009.[1] He also co-founded **GetGood Drums**, a company producing drum-sampling software, with Misha Mansoor and Adam “Nolly” Getgood.[4][7]\n\nBorn June 21, 1983, in Baltimore, Maryland, Halpern has also worked as a drum educator and clinician, receiving Modern Drumme"
+        }
+      }
+    },
+    {
+      "q": "mario duplantier drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 49,
+        "position": 8.63265306122449,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.native-instruments.com/products/gojira-mario-duplantier",
+            "https://drumfaster.com/drummers/mario-duplantier/",
+            "https://drumfaster.com/rigs/mario-duplantier/",
+            "https://www.tama.com/usa/artists/detail/190.html",
+            "https://equipboard.com/pros/mario-duplantier",
+            "https://truerecs.com/guides/gojira-gear",
+            "https://mix-ready.com/products/mixwave-mario-duplantier-gojira-kit",
+            "https://en.wikipedia.org/wiki/Mario_Duplantier",
+            "https://mixwave.com/products/gojira-mario-duplantier-ii",
+            "https://zildjian.com/blogs/artist/mario-duplantier"
+          ],
+          "bodyExcerpt": "Mario Duplantier of Gojira primarily uses a **Tama Starclassic Bubinga** kit in White Pearl with Diamond Inlay and black nickel hardware.[4]\n\n**Main setup:**\n- 2 × 22\" × 18\" bass drums\n- 12\" × 9\" and 13\" × 10\" rack toms\n- 16\" × 16\" floor tom\n- 14\" × 6.5\" Tama snare\n- Tama Speed Cobra double pedal\n- Zildjian cymbals, including a 21\" Z Custom Mega Bell Ride[3][4]\n\nHis more recent MixWave signature v"
+        }
+      }
+    },
+    {
+      "q": "mike portnoy",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 49,
+        "position": 14.877551020408163,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://blabbermouth.net/news/mike-portnoy-touring-with-dream-theater-again-after-14-years-has-been-incredible"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Mike_Portnoy",
+            "https://mikeportnoy.com/",
+            "https://www.loudersound.com/bands-artists/interviews/i-made-my-bed-by-leaving-the-band-in-2010-the-prog-metal-master-who-links-dream-theater-avenged-sevenfold-and-the-beatles-but-not-rush",
+            "https://dreamtheater.net/band-member/mike-portnoy/",
+            "https://sabian.com/artist/mike-portnoy/",
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://www.loudersound.com/news/mike-portnoy-hurt-dream-theater-bandmates-exit-2025",
+            "https://tidal.com/artist/mike-portnoy/3888186",
+            "https://tv.apple.com/gb/person/mike-portnoy/umc.cpc.hd3qz45ni6cicfdoyvabc1rr",
+            "https://blabbermouth.net/news/mike-portnoy-touring-with-dream-theater-again-after-14-years-has-been-incredible"
+          ],
+          "bodyExcerpt": "Mike Portnoy is an American drummer, songwriter, and co-founder of the progressive-metal band **Dream Theater**. Born April 20, 1967, he is known for technical playing, complex rhythms, backing vocals, and major roles in songwriting and production.[1][4]\n\nHe left Dream Theater in 2010 after 25 years, then played with groups including **The Winery Dogs, Transatlantic, Flying Colors, Avenged Sevenfo"
+        }
+      }
+    },
+    {
+      "q": "igor cavalera",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 47,
+        "position": 9.212765957446809,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://loudwire.com/igor-cavalera-sepultura-final-concert/",
+            "https://blabbermouth.net/news/igor-cavalera-on-sepulturas-final-concert-i-dont-think-its-the-end-i-think-its-the-end-of-that-version-of-sepultura"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Igor_Cavalera",
+            "https://loudwire.com/igor-cavalera-sepultura-final-concert/",
+            "https://www.imdb.com/name/nm0146746/",
+            "https://www.imdb.com/name/nm0146746/bio/",
+            "https://www.metal-archives.com/artists/Igor_Cavalera/4511",
+            "https://www.allmusic.com/artist/igor-cavalera-mn0000091521",
+            "https://blabbermouth.net/news/igor-cavalera-on-sepulturas-final-concert-i-dont-think-its-the-end-i-think-its-the-end-of-that-version-of-sepultura",
+            "https://music.apple.com/us/artist/igor-cavalera/27397799",
+            "https://en.wikipedia.org/wiki/Cavalera_Conspiracy",
+            "https://www.wikidata.org/wiki/Q201459"
+          ],
+          "bodyExcerpt": "Igor Cavalera (born September 4, 1970, in Belo Horizonte, Brazil) is a Brazilian drummer best known for co-founding **Sepultura** with his brother Max Cavalera in 1984.[1]\n\nHe played on influential albums including *Beneath the Remains*, *Arise*, *Chaos A.D.*, and *Roots*, then left Sepultura in 2006.[2] Igor later reunited with Max in **Cavalera Conspiracy**, now performing as **Cavalera**, and h"
+        }
+      }
+    },
+    {
+      "q": "derek roddy",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 46,
+        "position": 10.73913043478261,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/anthrax-recruits-drummer-derek-roddy-for-mexico-city-concert-as-support-act-for-iron-maiden-video",
+            "https://www.moderndrummer.com/2010/08/derek-roddy-2/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Derek_Roddy",
+            "https://remo.com/profile/derek-roddy",
+            "https://blabbermouth.net/news/anthrax-recruits-drummer-derek-roddy-for-mexico-city-concert-as-support-act-for-iron-maiden-video",
+            "https://www.derekroddylive.com/about.html",
+            "https://www.linkedin.com/in/derekroddy",
+            "https://themetallist.com/en/news/2026/10/anthrax-derek-roddy-fills-in-mexico-city-iron-maiden/",
+            "https://drummerszone.com/artists/derek-roddy/4741/profile/",
+            "https://samsontech.com/artists/derek-roddy/",
+            "https://www.x8drums.com/blog/artist-profile-derek-roddy/",
+            "https://www.moderndrummer.com/2010/08/derek-roddy-2/"
+          ],
+          "bodyExcerpt": "Derek Roddy is an American extreme-metal drummer, born August 28, 1972, in Myrtle Beach, South Carolina. He is known for his exceptionally fast blast beats and one-take recording ability, earning the nickname “One Take.”[1]\n\nHe has performed with **Hate Eternal, Nile, Malevolent Creation, Divine Empire, Today Is the Day, Aurora Borealis**, and other projects. He has also released instructional mat"
+        }
+      }
+    },
+    {
+      "q": "evans vs remo for metal",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 45,
+        "position": 9.933333333333334,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://drumfaster.com/advice-for-drummers/buying-guides/best-drum-head-brands/",
+            "https://www.reddit.com/r/drums/comments/7wbm5l/evans_vs_remo_for_metal_drumming/",
+            "https://www.reddit.com/r/drums/comments/11hmdk4/remo_vs_evans_drumheads/",
+            "https://www.changeyourstrings.com/gear/evans-emad-2",
+            "https://producerhive.com/buyer-guides/drums/remo-vs-evans-drum-heads/",
+            "https://bestmusictool.com/evans-vs-remo-drum-heads/",
+            "https://www.andertons.co.uk/drums-and-percussion-buyers-guides/drum-skins-drum-heads-guide",
+            "https://drumfaster.com/drum-heads/evans-drum-heads-guide/",
+            "https://drumhelper.com/accessories/remo-vs-evans-drumheads/",
+            "https://drumcenternh.com/blogs/news/7-best-drumheads-for-metal-reviewed"
+          ],
+          "bodyExcerpt": "For **metal, Evans has a slight edge** if you want a tight, modern, punchy sound and durable heads; Remo is better if you prefer a more open, resonant, classic tone. The construction matters more than the brand.[1][5]\n\n### Recommended setups\n\n| Drum | Evans | Remo |\n|---|---|---|\n| Toms | **EC2S Clear** for controlled attack and short sustain | **Pinstripe Clear** for a fat, darker sound |\n| More "
+        }
+      }
+    },
+    {
+      "q": "eloy casagrande drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 39,
+        "position": 10.076923076923077,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/sepultura-drummer-eloy-casagrande-brazilian-metal/"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/eloy-casagrande-gear",
+            "https://bogrendigital.com/products/eloy-drums",
+            "https://www.daddario.com/blogs/percussion/eloy-casagrande-drum-kit-guide-drumheads-signature-sticks-setup",
+            "https://www.tama.com/usa/artists/detail/913.html",
+            "https://equipboard.com/pros/eloy-casagrande",
+            "https://drumfaster.com/rigs/eloy-casagrande/",
+            "https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/",
+            "https://www.drumeo.com/beat/sepultura-drummer-eloy-casagrande-brazilian-metal/",
+            "https://drumfaster.com/drummers/eloy-casagrande/",
+            "https://www.native-instruments.com/products/eloy-drums"
+          ],
+          "bodyExcerpt": "Eloy Casagrande’s current Slipknot setup is primarily a **Tama Starclassic Bubinga** kit in a white finish, paired with Paiste cymbals, Evans heads, ProMark sticks, and Yamaha electronic pads.[4][7]\n\n### Main drum setup\n\n- **Bass drums:** 2 × 22\" × 16\" and 2 × 24\" × 14\" Tama bass drums; the exact number used can vary by tour.[4][9]\n- **Rack toms:** 10\" × 7\", 12\" × 8\", and 13\" × 9\".[4]\n- **Floor to"
+        }
+      }
+    },
+    {
+      "q": "mike portnoy drumset",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 35,
+        "position": 9.628571428571428,
+        "clicks": 1,
+        "ctr": 0.02857142857142857
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drumeo.com/beat/mike-portnoy/"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/mike-portnoy-gear",
+            "https://drumfaster.com/rigs/mike-portnoy/",
+            "https://www.drummers-gear.com/mike-portnoy-drum-kit/",
+            "https://en.wikipedia.org/wiki/Mike_Portnoy",
+            "https://www.tama.com/usa/artists/detail/152.html",
+            "https://equipboard.com/pros/mike-portnoy",
+            "https://drumfaster.com/drummers/mike-portnoy/",
+            "https://en.beatit.tv/mike-portnoys-dream-monster-kit/",
+            "https://www.drumeo.com/beat/mike-portnoy/",
+            "https://en.beatit.tv/mike-portnoys-sons-of-apollo-live-drum-kit/"
+          ],
+          "bodyExcerpt": "Mike Portnoy’s current Dream Theater setup is the **Tama “Dream Monster”**: a custom, 20-piece kit combining Tama Starclassic Maple and Bubinga drums in a purple-to-white finish.[1][2]\n\n**Main configuration:**\n- Two 22″ × 18″ bass drums\n- One 20″ × 18″ bass drum\n- 8″, 10″ and 12″ rack toms\n- 13″ single-headed concert tom\n- 14″, 16″ and additional floor toms\n- 20″ × 14″ gong bass drum\n- Low-pitched"
+        }
+      }
+    },
+    {
+      "q": "vinnie paul drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 34,
+        "position": 10.352941176470589,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/article/vinnie-paul-replica-pearl-damage-plan-kit/"
+          ],
+          "allCitations": [
+            "https://www.uberproaudio.com/who-plays-what/150-vinnie-pauls-drum-kit-gear-and-equipment",
+            "https://www.changeyourstrings.com/drummers/vinnie-paul",
+            "https://equipboard.com/pros/vinnie-paul",
+            "https://www.musicradar.com/news/drums/how-to-play-vinnie-pauls-biggest-beats-604584",
+            "https://www.moderndrummer.com/article/vinnie-paul-replica-pearl-damage-plan-kit/",
+            "https://www.drummingpassion.com/vinnie-paul",
+            "https://www.changeyourstrings.com/bands/pantera",
+            "https://www.edgepedia.org/vinnie-paul",
+            "https://maubrecht.wordpress.com/2018/06/",
+            "https://en.wikipedia.org/wiki/Vinnie_Paul"
+          ],
+          "bodyExcerpt": "Vinnie Paul’s best-known late-career kit was the **ddrum Vinnie Paul Signature Series**:\n\n- **Bass drums:** two 24×24-inch kicks  \n- **Rack toms:** 14×14 and 15×15 inches  \n- **Floor tom:** 18×18 inches  \n- **Snare:** 14×8-inch signature snare  \n- **Cymbals:** mainly Sabian, including AA/AAX crashes, Chinese cymbals, an Ice Bell, and a 22-inch Power Bell ride  \n- **Heads and accessories:** Evans h"
+        }
+      }
+    },
+    {
+      "q": "ben koller",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 30,
+        "position": 11.266666666666667,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Ben_Koller",
+            "https://www.syracuse.com/entertainment/2025/12/popular-metal-drummer-recovering-after-serious-hit-and-run-accident-lucky-to-be-alive.html",
+            "https://chaoszine.net/ben-koller-of-converge-was-involved-in-a-hit-and-run",
+            "https://lambgoat.com/news/50812/converge-drummer-ben-koller-t-boned-in-hit-and-run-driver-leaves-license-plate-behind/",
+            "https://remo.com/profile/ben-koller",
+            "https://newnoisemagazine.com/news-ben-koller-of-converge-involved-in-a-hit-and-run/",
+            "https://music.mxdwn.com/2025/12/09/news/converge-drummer-ben-koller-survives-severe-car-accident/",
+            "https://newnoisemagazine.com/news-ben-koller-and-dan-hegarty-launch-heavy-music-collective-a-royalty-collecting-service-with-metallica-as-lead-investor/",
+            "https://www.metalsucks.net/2025/12/08/converges-ben-koller-pretty-lucky-to-be-alive-after-scary-hit-and-run/",
+            "https://www.allmusic.com/artist/ben-koller-mn0000242773"
+          ],
+          "bodyExcerpt": "Ben Koller (born July 29, 1980) is an American metal drummer best known as a longtime member of **Converge**. He has also played with **Mutoid Man, All Pigs Must Die, Killer Be Killed**, and **High on Fire**.[1][5]\n\nIn September 2025, Koller co-founded the **Heavy Music Collective**, a royalty-collection and publishing-administration service for heavy-music artists.[8] In December 2025, he survive"
+        }
+      }
+    },
+    {
+      "q": "matt greiner",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 29,
+        "position": 7.241379310344827,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Matt_Greiner",
+            "https://en.wikipedia.org/wiki/Matthew_Greiner",
+            "https://www.49ers.com/team/front-office-roster/matthew-greiner",
+            "https://www.changeyourstrings.com/drummers/matt-greiner",
+            "https://www.discogs.com/artist/824684-Matt-Greiner",
+            "https://ballotpedia.org/Matt_Greiner",
+            "https://www.drummingnewsnetwork.com/matt-greiners-zildjian-blast-bell-now-available-on-his-website/",
+            "https://permacolumn.com/pro-spotlight/pro-builder-greiner-buildings.html",
+            "https://www.racctrusted.com/c/matt-greiner/biography/",
+            "https://zildjian.com/blogs/artist/matt-greiner"
+          ],
+          "bodyExcerpt": "Matt Greiner most commonly refers to **Matthew Wilson Greiner**, an American drummer and founding member of the Christian metalcore band **August Burns Red**. He co-founded the band in 2003 and is known for his technical double-bass drumming.[1][4]\n\nHe was born October 28, 1985, in Manheim, Pennsylvania, and has also co-founded the drum company **Greiner & Kilmer** and created online drumming less"
+        }
+      }
+    },
+    {
+      "q": "alex rudinger",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 27,
+        "position": 14.074074074074074,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/trivium-drummer-alex-rudinger-opens-up-about-joining-band-a-decade-after-passing-on-gig-and-helping-shape-crown-in-the-grave",
+            "https://loudwire.com/whitechapel-alex-rudinger-full-time-drummer/",
+            "https://blabbermouth.net/news/new-trivium-drummer-alex-rudinger-on-his-addition-to-the-band-its-a-second-chance-at-something-that-i-always-wanted"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Alex_R%C3%BCdinger",
+            "https://www.linkedin.com/in/alex-rudinger",
+            "https://blabbermouth.net/news/trivium-drummer-alex-rudinger-opens-up-about-joining-band-a-decade-after-passing-on-gig-and-helping-shape-crown-in-the-grave",
+            "https://music.apple.com/us/artist/alex-rudinger/468037060",
+            "https://loudwire.com/whitechapel-alex-rudinger-full-time-drummer/",
+            "https://chaoszine.net/trivium-alex-rudinger-second-chance-crown-in-the-grave/",
+            "https://blabbermouth.net/news/new-trivium-drummer-alex-rudinger-on-his-addition-to-the-band-its-a-second-chance-at-something-that-i-always-wanted",
+            "https://www.daddario.com/pages/artists/alex-rudinger",
+            "https://drummerszone.com/artists/alex-rudinger/13693/profile/",
+            "https://genius.com/artists/Alex-rudinger"
+          ],
+          "bodyExcerpt": "Alex Rüdinger is an American metal drummer from Frederick, Maryland, born November 18, 1991.[1] He is known for work with **Trivium**, **Whitechapel**, **The Faceless**, **Threat Signal**, **Good Tiger**, **Light the Torch**, and **Conquering Dystopia**, as well as extensive session and touring work.[1][8]\n\nAs of late 2026, Rüdinger is Trivium’s drummer, having joined in October 2025 after Alex Be"
+        }
+      }
+    },
+    {
+      "q": "paul bostaph",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 26,
+        "position": 14.115384615384615,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/features/slayers-paul-bostaph-is-still-trying-to-prove-hes-more-than-just-a-thrash-metal-drummer",
+            "https://blabbermouth.net/news/paul-bostaph-on-joining-slayer-more-than-three-decades-ago-i-didnt-have-to-try-to-be-dave-lombardo"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Paul_Bostaph",
+            "https://www.metal-archives.com/artists/Paul_Bostaph/278",
+            "https://www.yamaha.com/artists/paulbostaph.html",
+            "https://www.imdb.com/name/nm1322331/",
+            "https://asia-oceania.yamaha.com/en/musical-instruments/drums/artists/p/paul-bostaph.html",
+            "https://www.imdb.com/name/nm1322331/bio/",
+            "https://blabbermouth.net/features/slayers-paul-bostaph-is-still-trying-to-prove-hes-more-than-just-a-thrash-metal-drummer",
+            "https://blabbermouth.net/news/paul-bostaph-on-joining-slayer-more-than-three-decades-ago-i-didnt-have-to-try-to-be-dave-lombardo",
+            "https://www.allmusic.com/artist/paul-bostaph-mn0000012029",
+            "https://simple.wikipedia.org/wiki/Paul_Bostaph"
+          ],
+          "bodyExcerpt": "Paul Bostaph is an American thrash-metal drummer best known for his work with **Slayer**. Born in 1964, he first joined Slayer in 1992, replacing Dave Lombardo, and played on albums including *Divine Intervention*, *Diabolus in Musica*, *God Hates Us All*, and *Repentless*.[1][8]\n\nHe has also played with **Forbidden, Exodus, Testament, and Systematic**.[3][5] Bostaph rejoined Slayer in 2013 and re"
+        }
+      }
+    },
+    {
+      "q": "pete sandoval",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 25,
+        "position": 10.4,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/pete-sandoval-exits-i-am-morbid-i-havent-been-feeling-the-same-connection-with-these-songs-anymore",
+            "https://blabbermouth.net/news/ex-morbid-angel-drummer-pete-sandoval-says-he-has-finally-been-properly-diagnosed-as-autistic-it-explains-so-much"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Pete_Sandoval",
+            "https://blabbermouth.net/news/pete-sandoval-exits-i-am-morbid-i-havent-been-feeling-the-same-connection-with-these-songs-anymore",
+            "https://bluntmag.com.au/news/pete-sandoval-leaves-i-am-morbid-says-terrorizer-will-continue-without-david-vincent/",
+            "https://www.metal-archives.com/artists/Pete_Sandoval/8",
+            "https://blabbermouth.net/news/ex-morbid-angel-drummer-pete-sandoval-says-he-has-finally-been-properly-diagnosed-as-autistic-it-explains-so-much",
+            "https://arrowlordsofmetal.nl/pete-sandoval-and-david-vincent-end-partnerships/",
+            "https://www.krgv.com/videos/burial-services-set-for-valley-veteran-who-died-of-covid",
+            "https://metalinjection.net/news/pete-sandoval-i-am-morbid-ex-morbid-angel-opens-up-about-autism-diagnosis-at-61",
+            "https://ghostcultmag.com/pete-sandoval-quits-i-am-morbid-david-vincent-terrorizer-2026/",
+            "https://lambgoat.com/news/55802/pete-sandoval-ex-morbid-angel-etc-offers-update-regarding-recent-onstage-injury/"
+          ],
+          "bodyExcerpt": "Pete “Commando” Sandoval is a Salvadoran-born American extreme-metal drummer, best known for his work with **Morbid Angel** and **Terrorizer**. Born May 21, 1964, he is widely associated with pioneering and popularizing the death-metal blast beat.[1][4]\n\n- He played on major Morbid Angel albums including *Altars of Madness*, *Blessed Are the Sick*, *Covenant*, and *Domination*.[1][4]\n- He left **I"
+        }
+      }
+    },
+    {
+      "q": "sean reinert",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 24,
+        "position": 10.958333333333334,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/former-death-and-cynic-drummer-sean-reinert-dead-at-48",
+            "https://www.moderndrummer.com/article/sean-reinert-1971-2020/",
+            "https://loudwire.com/sean-reinert-death/",
+            "https://blabbermouth.net/news/gene-hoglan-sean-reinert-absolutely-was-a-genre-changing-very-inspiring-drummer"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Sean_Reinert",
+            "https://variety.com/2020/music/news/sean-reinert-dead-death-cynic-drummer-1203480299/",
+            "https://blabbermouth.net/news/former-death-and-cynic-drummer-sean-reinert-dead-at-48",
+            "https://www.moderndrummer.com/article/sean-reinert-1971-2020/",
+            "https://loudwire.com/sean-reinert-death/",
+            "https://www.imdb.com/name/nm10876655/",
+            "https://www.kerrang.com/the-news/cynic-ex-death-drummer-sean-reinert-dead-at-48/",
+            "https://www.sonicperspectives.com/news/former-death-cynic-and-perfect-beings-drummer-sean-reiniert-found-dead-at-his-apartment/",
+            "https://outburn.com/all-features/sean-reinert-metal-drumming-master/",
+            "https://blabbermouth.net/news/gene-hoglan-sean-reinert-absolutely-was-a-genre-changing-very-inspiring-drummer"
+          ],
+          "bodyExcerpt": "Sean Reinert (May 27, 1971–January 24, 2020) was an influential American drummer best known as a cofounder of the progressive metal band **Cynic** and for performing on Death’s landmark 1991 album *Human*.[1][3]\n\nHe also played with **Æon Spoke, Gordian Knot, Aghora,** and **Perfect Beings**. Reinert was celebrated for blending jazz-influenced technique with technical and death-metal drumming.[1]["
+        }
+      }
+    },
+    {
+      "q": "synyster gates guitar",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 23,
+        "position": 11.434782608695652,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Schecter_Synyster_Custom-S",
+            "https://store.synner.com/collections/guitars",
+            "https://en.wikipedia.org/wiki/Synyster_Gates",
+            "https://guitar.com/artists/synyster-gates/",
+            "https://www.guitarlobby.com/synyster-gates-guitars-and-gear/",
+            "https://www.guitarcenter.com/Synyster-Gates-Gear.gc",
+            "https://www.schecterguitars.com/product/8793",
+            "https://www.guitarcenter.com/Schecter-Guitar-Research/Synyster-Gates-Standard-Electric-Guitar-Gloss-Black-with-Silver-Pinstripes-1500000206782.gc",
+            "https://www.musicarts.com/schecter-guitar-research-synyster-gates-3701-acoustic-electric-guitar-main0273048",
+            "https://www.schecterguitars.com/product/17420"
+          ],
+          "bodyExcerpt": "Synyster Gates primarily plays **Schecter signature guitars**, especially the **Synyster Custom-S** and newer **Custom-6/Custom-7 TR headless models**. His guitars are designed for metal and typically feature mahogany construction, ebony fretboards, 24 jumbo frets, high-output Synyster Gates humbuckers, and distinctive Avenger-style bodies.[1][6][10]\n\nPopular models include:\n\n- **Schecter Synyster"
+        }
+      }
+    },
+    {
+      "q": "danny carey",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 8.619047619047619,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Danny_Carey",
+            "https://www.paiste.com/en/musicians/danny-carey",
+            "https://www.billboard.com/music/rock/danny-carey-tool-hopefully-release-new-music-2027-1236182101/",
+            "https://simple.wikipedia.org/wiki/Danny_Carey",
+            "https://dannycarey.com/news/",
+            "https://www.rottentomatoes.com/celebrity/danny_carey",
+            "https://consequence.net/artist/danny-carey/",
+            "https://www.sonor.com/drums/artists/artists-detail/danny-carey",
+            "https://genius.com/artists/Danny-carey",
+            "https://www.imdb.com/name/nm0136927/bio/"
+          ],
+          "bodyExcerpt": "Danny Carey is an American drummer best known as a founding member of the progressive-metal band **Tool**. Born Daniel Edwin Carey on May 10, 1961, in Lawrence, Kansas, he is recognized for complex polyrhythms, odd time signatures, and incorporating percussion, jazz, and geometric concepts into his playing.[1][2]\n\nHe has also performed with or contributed to projects including **Volto!**, **Pigmy "
+        }
+      }
+    },
+    {
+      "q": "joey jordison drum set",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 11.619047619047619,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://drummagazine.com/joey-jordison/"
+          ],
+          "allCitations": [
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://blog.redison.com/joey-jordison-the-number-one/",
+            "https://drumfaster.com/rigs/joey-jordison/",
+            "https://equipboard.com/pros/joey-jordison",
+            "https://pearldrum.com/en/artist/joey-jordison",
+            "https://drummagazine.com/joey-jordison/",
+            "https://drumfaster.com/drummers/joey-jordison/",
+            "https://www.paiste.com/en/musicians/joey-jordison",
+            "https://www.guitarcenter.com/Pearl/Joey-Jordison-Signature-8-piece-Shell-Pack-1300744181555.gc",
+            "https://www.uberproaudio.com/forum/requests-and-research/163-joey-jordison"
+          ],
+          "bodyExcerpt": "Joey Jordison was best known for a large **Pearl double-bass drum set**, often configured as follows:\n\n- **Bass drums:** 2 × 22\" × 18\"\n- **Rack toms:** 8\" × 7\", 10\" × 8\", 12\" × 9\", and 13\" × 9\"/10\"\n- **Floor toms:** 14\", 16\" × 16\", and 18\" × 16\"\n- **Snare:** Pearl Joey Jordison Signature, 13\" × 6.5\"\n- **Gong drum:** 20\" × 14\"\n- **Extra drums:** rocket/quarter toms on some later touring kits\n- **Ha"
+        }
+      }
+    },
+    {
+      "q": "left handed drummers",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 18.61904761904762,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drummerworld.com/forums/index.php?threads/famous-left-handed-drummers.60324/",
+            "https://www.drummerworld.com/articles/news/famous-left-handed-drummers/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/List_of_musicians_who_play_left-handed",
+            "https://mixdownmag.com.au/features/five-drummers-who-coped-with-being-left-handed/",
+            "https://lefthanded.io/greatest-left-handed-drummers/",
+            "https://www.listchallenges.com/left-handed-drummers",
+            "https://leftiesrights.com/blogs/left-handed-people/iconic-left-handed-drummers",
+            "https://www.candccustomdrums.com/left-handed-drummers/",
+            "https://www.electronicdrumadvisor.com/left-handed-drumming/",
+            "https://www.drummerworld.com/forums/index.php?threads/famous-left-handed-drummers.60324/",
+            "https://www.drummerworld.com/articles/news/famous-left-handed-drummers/",
+            "https://www.siriusxm.com/blog/left-handed-musicians"
+          ],
+          "bodyExcerpt": "Notable **left-handed drummers** include:\n\n- **Phil Collins** — Genesis and solo career; plays a left-handed setup.[1][10]\n- **Ian Paice** — Deep Purple.[2][3]\n- **Ringo Starr** — The Beatles; left-handed but plays a conventional right-handed kit.[2][3]\n- **Stewart Copeland** — The Police; left-handed, but plays right-handed.[2][3]\n- **Travis Barker** — Blink-182; commonly identified as left-hande"
+        }
+      }
+    },
+    {
+      "q": "nicholas barker",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 13.428571428571429,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Nick_Barker_(drummer)",
+            "https://www.birmingham.ac.uk/staff/profiles/gov/barker-nicholas",
+            "https://find-and-update.company-information.service.gov.uk/officers/BUJ1X-vL2x_48Q40VZeuHJl9oFQ/appointments",
+            "https://alchetron.com/Nicholas-Barker",
+            "https://www.linkedin.com/in/nicholasbarker",
+            "https://en.wikipedia.org/wiki/Nick_Barker_(Australian_musician)",
+            "https://www.westfieldin.gov/Blog.aspx?IID=21",
+            "https://genius.com/artists/Nicholas-barker",
+            "https://www.elac.ox.ac.uk/people/nicholas-barker/",
+            "https://find-and-update.company-information.service.gov.uk/officers/xih8TW4y1JYBufiClMJ4wI1TUTM/appointments"
+          ],
+          "bodyExcerpt": "“Nicholas Barker” may refer to several people:\n\n- **Nicholas Howard Barker** — English extreme-metal drummer, known for playing with Cradle of Filth, Dimmu Borgir, Brujeria, and other bands.[1]\n- **Dr Nicholas Barker** — political scientist at the University of Birmingham researching armed conflict, secessionist wars, and post-war transitions in the Caucasus and Balkans.[2]\n- **Nicholas Paul Barke"
+        }
+      }
+    },
+    {
+      "q": "paiste",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 7.9523809523809526,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Paiste",
+            "https://www.paiste.com/",
+            "https://www.paiste.com/en/about/background/history",
+            "https://www.sweetwater.com/brand/paiste",
+            "https://www.thomannmusic.com/paiste.html",
+            "https://www.cymbal.wiki/wiki/Paiste_general_history_and_cymbal_production_timeline:_1900_-_1986",
+            "https://www.musicstore.com/en_GB/GBP/brands/paiste",
+            "https://alchetron.com/Paiste",
+            "https://www.paiste.com/en/about/stories/all",
+            "https://www.wikidata.org/wiki/Q660322"
+          ],
+          "bodyExcerpt": "**Paiste** is a Swiss musical-instrument manufacturer best known for cymbals, gongs, and other metal percussion instruments. The family business traces its origins to 1901 in St. Petersburg and is headquartered in Nottwil, Switzerland.[1][3]\n\nNotable Paiste cymbal lines include **2002**, **Formula 602**, **Signature**, **Rude**, **Giant Beat**, and **PST** series.[2][3] The company is pronounced r"
+        }
+      }
+    },
+    {
+      "q": "synyster gates",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 21,
+        "position": 7.380952380952381,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Synyster_Gates",
+            "https://www.imdb.com/name/nm3143814",
+            "https://store.synner.com/products/synyster-gates-signature-set-traditional-black",
+            "https://en.wikipedia.org/wiki/Schecter_Synyster_Custom-S",
+            "https://www.allmusic.com/artist/synyster-gates-mn0000941662",
+            "https://guitar.com/artists/synyster-gates/",
+            "https://dreamtheater.club/people/synyster-gates/",
+            "https://musicbrainz.org/artist/1a514796-a056-4b62-b54e-363f6fa39ce5",
+            "https://www.guitarguitar.co.uk/schecter/synyster-gates/",
+            "https://www.guitarcenter.com/Synyster-Gates-Gear.gc"
+          ],
+          "bodyExcerpt": "Synyster Gates is the stage name of **Brian Elwin Haner Jr.**, an American guitarist best known as the lead guitarist of **Avenged Sevenfold**. He was born July 7, 1981, and is also known for his work with the experimental metal band **Pinkly Smooth**.[1]\n\nHe is recognized for fast, melodic solos and harmonized guitar parts, and has received awards including *Total Guitar*’s Best Metal Guitarist a"
+        }
+      }
+    },
+    {
+      "q": "bill ward drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 20,
+        "position": 8.95,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://truerecs.com/guides/bill-ward-gear",
+            "https://en.wikipedia.org/wiki/Bill_Ward_(musician)",
+            "https://www.billward.com/2005/10/bill-wards-2005-drum-kit-revealed/",
+            "https://drumfaster.com/drummers/bill-ward/",
+            "https://drumfaster.com/rigs/bill-ward/",
+            "https://www.reddit.com/r/blacksabbath/comments/1s08buo/what_drum_set_did_bill_ward_use/",
+            "https://equipboard.com/pros/bill-ward",
+            "https://simple.wikipedia.org/wiki/Bill_Ward",
+            "https://www.reddit.com/r/drums/comments/1lwv9be/bill_ward_2025_rig_run_down_help/",
+            "https://www.changeyourstrings.com/drummers/bill-ward"
+          ],
+          "bodyExcerpt": "Bill Ward has used several drum kits throughout his career:\n\n- **Early Black Sabbath:** Ludwig kit in Black Oyster finish, typically with a 22-inch bass drum, Ludwig 400 5×14 snare, toms, Super Zyn cymbals, and a Ludwig Speed King pedal.[1]\n- **Mid-1970s:** He expanded to a large **Slingerland double-bass kit**, reportedly using twin 26-inch bass drums and multiple toms and snares.[4][5]\n- **2005 "
+        }
+      }
+    },
+    {
+      "q": "martin lopez",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 18,
+        "position": 10.722222222222221,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Martin_Lopez",
+            "https://newsroom.heart.org/local-news/president-of-construction-and-co-owner-leads-year-round-campaign-to-improve-health-in-southern-arizona",
+            "https://alchetron.com/Martin-Lopez",
+            "https://www.espn.com.au/football/player/_/id/290433/martin-lopez",
+            "https://www.marketscreener.com/insider/MARTIN-LOPEZ-A16K2V/",
+            "https://www.espn.co.uk/football/player/_/id/405255/martin-lopez",
+            "https://www.tapology.com/fightcenter/fighters/491284-martin-lopez",
+            "https://en.wikipedia.org/wiki/Harold_Mart%C3%ADn_L%C3%B3pez",
+            "https://orcid.org/0009-0002-7652-2385",
+            "https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%ADn_L%C3%B3pez_Cisneros"
+          ],
+          "bodyExcerpt": "“Martin Lopez” is ambiguous. The most prominent match is **Martín Walter López Cardozo**, a Swedish-Uruguayan drummer born in 1978, known for playing with **Opeth** and **Amon Amarth** and for co-founding progressive-metal band **Soen**.[1]\n\nOther notable matches include:\n\n- **Martín López**, an Argentine football defender who plays for Flandria.[4]\n- **Martin L. Lopez**, chairman of ABS-CBN Corpo"
+        }
+      }
+    },
+    {
+      "q": "nick menza drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 18,
+        "position": 4.5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/megadeth-drum-kit-used-by-nick-menza-shawn-drover-being-auctioned"
+          ],
+          "allCitations": [
+            "https://equipboard.com/pros/nick-menza",
+            "https://en.wikipedia.org/wiki/Nick_Menza",
+            "https://bravewords.com/news/watch-late-megadeth-drummer-nick-menzas-drum-kit-rundown-from-2012/",
+            "https://www.edgepedia.org/nick-menza",
+            "https://blabbermouth.net/news/megadeth-drum-kit-used-by-nick-menza-shawn-drover-being-auctioned",
+            "https://drummerszone.com/artists/nick-menza/2257/profile/",
+            "https://coloradomusic.org/memoriam-nick-menza-drummer-thomas-fekete-guitarist/",
+            "https://alchetron.com/Nick-Menza",
+            "https://doms2cents.com/nick-menza-cause-of-death-natural-causes-coroner-says/",
+            "https://www.rollingstone.com/music/music-news/nick-menza-former-megadeth-drummer-dead-at-51-60991/"
+          ],
+          "bodyExcerpt": "Nick Menza used several kits during his career, but his signature **Megadeth-era setup** was a large double-bass kit built around the **Greg Voelker Rack System**. It placed the toms on a lower chrome rack and the crash cymbals on a higher rack behind him.[2]\n\nA documented later **DC California** setup included:\n\n- Two 24-inch bass drums\n- 14×8-inch brass snare\n- 14×13, 16×14, and 18×18-inch rack/"
+        }
+      }
+    },
+    {
+      "q": "ray luzier drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 18,
+        "position": 10.833333333333334,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/article/november-2013-korns-ray-luzier/"
+          ],
+          "allCitations": [
+            "https://drumfaster.com/rigs/ray-luzier/",
+            "https://pearldrum.com/en/artist/ray-luzier",
+            "https://truerecs.com/guides/ray-luzier-gear",
+            "https://en.wikipedia.org/wiki/Ray_Luzier",
+            "https://drumfaster.com/drummers/ray-luzier/",
+            "https://equipboard.com/pros/ray-luzier",
+            "https://www.edgepedia.org/ray-luzier",
+            "https://www.moderndrummer.com/article/november-2013-korns-ray-luzier/",
+            "https://korn.fandom.com/wiki/Ray_Luzier",
+            "https://alchetron.com/Ray-Luzier"
+          ],
+          "bodyExcerpt": "Ray Luzier’s current Korn touring setup is a **custom Pearl Reference One kit**:\n\n- Two **24×18-inch bass drums**\n- **12×8** and **13×9-inch rack toms**\n- **16×16** and **18×16-inch floor toms**\n- **20×14-inch gong drum**\n- Pearl snare drum\n- Sabian cymbals, including **19- and 21-inch AA Holy Chinas**, a **19-inch AAX X-Plosion crash**, a **21-inch AA MantaRay Chinese**, and a **20-inch HHX Compl"
+        }
+      }
+    },
+    {
+      "q": "abe cunningham drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 16,
+        "position": 12.6875,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/drummer/abe-cunningham"
+          ],
+          "competitorCitations": [
+            "https://drummagazine.com/video-tour-of-abe-cunninghams-drum-kit/"
+          ],
+          "allCitations": [
+            "https://truerecs.com/guides/abe-cunningham-gear",
+            "https://equipboard.com/pros/abe-cunningham",
+            "https://www.tama.com/usa/artists/detail/21.html",
+            "https://truerecs.com/guides/deftones-gear",
+            "https://metalforge.io/drummer/abe-cunningham",
+            "https://www.deftonesworld.com/abe-cunningham/",
+            "https://drummagazine.com/video-tour-of-abe-cunninghams-drum-kit/",
+            "https://www.musicradar.com/news/drums/deftones-drum-setup-abe-cunninghams-kit-in-pictures-363436",
+            "https://www.drummingpassion.com/abe-cunningham",
+            "https://www.drumchat.com/showthread.php/24085-Abe-Cunningham"
+          ],
+          "bodyExcerpt": "Abe Cunningham of the Deftones primarily plays a **Tama Starclassic** kit, especially the **Starclassic Bubinga** series. Tama’s listed setup includes:[3]\n\n- **Bass drum:** 20″ × 18″\n- **Rack toms:** 8″ × 7″, 10″ × 8″, 12″ × 9″\n- **Floor toms:** 16″ × 15″ and 18″ × 16″\n- **Snare:** 14″ × 6″ Tama Starphonic brass\n- **Hardware:** Tama Iron Cobra Power Glide double pedal and Lever Glide hi-hat stand\n"
+        }
+      }
+    },
+    {
+      "q": "mike portnoy drummer",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 16,
+        "position": 19.25,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.moderndrummer.com/consequence-news/2023/10/dream-theater-welcome-back-mike-portnoy/"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Mike_Portnoy",
+            "https://mikeportnoy.com/",
+            "https://dreamtheater.net/band-member/mike-portnoy/",
+            "https://www.loudersound.com/bands-artists/interviews/i-made-my-bed-by-leaving-the-band-in-2010-the-prog-metal-master-who-links-dream-theater-avenged-sevenfold-and-the-beatles-but-not-rush",
+            "https://dreamtheater.net/band/",
+            "https://en.wikipedia.org/wiki/The_Winery_Dogs",
+            "https://tidal.com/artist/mike-portnoy/3888186",
+            "https://www.moderndrummer.com/consequence-news/2023/10/dream-theater-welcome-back-mike-portnoy/",
+            "https://www.imdb.com/name/nm1763780/",
+            "https://starmus.com/person/mike-portnoy/"
+          ],
+          "bodyExcerpt": "Mike Portnoy is an American drummer, songwriter, and producer best known as a founding member of progressive-metal band **Dream Theater**. He played with the band from 1985–2010 and rejoined in 2023; he currently handles drums and backing vocals.[2][3]\n\nHe has also performed with **The Winery Dogs, Transatlantic, Flying Colors, Liquid Tension Experiment, Sons of Apollo, Metal Allegiance**, and the"
+        }
+      }
+    },
+    {
+      "q": "painkiller bpm",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 16,
+        "position": 9.5,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://metronome.enyotechnologies.com/songs/painkiller-judas-priest/",
+            "https://songbpm.com/@judas-priest/painkiller",
+            "https://songbpm.com/@ruel/painkiller",
+            "https://songiq.co/tools/painkiller-judas-priest-key-bpm",
+            "https://getsongbpm.com/song/painkiller/kZXXK",
+            "https://drumfaster.com/songs/painkiller/",
+            "https://getsongbpm.com/song/painkiller/lO00V",
+            "https://tunebat.com/Info/Painkiller-Three-Days-Grace/6OMO6WdRhSfjMPAiPT94wH",
+            "https://songbpm.com/@three-days-grace/painkiller",
+            "https://www.hooktheory.com/theorytab/view/judas-priest/painkiller"
+          ],
+          "bodyExcerpt": "If you mean **“Painkiller” by Judas Priest**, it’s typically listed at **206–209 BPM** in 4/4 time; **208 BPM** is a practical setting. [1][6]"
+        }
+      }
+    },
+    {
+      "q": "who is the fastest drummer in metal",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 16,
+        "position": 5.75,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://drumthat.com/best-metal-drummers/",
+            "https://www.loudersound.com/features/metallicas-fastest-songs-ranked-by-bpm",
+            "https://consequence.net/2026/04/riccardo-merlini-soundgarden-rusty-cage-first-time/",
+            "https://www.reddit.com/r/InMetalWeTrust/comments/128iiw8/who_is_the_fastest_drummer_in_metal_music_history/",
+            "https://www.thetoptens.com/music/extreme-metal-drummers/",
+            "https://katsfm.com/10-stupidly-fast-drummers-in-metal/",
+            "https://wcsx.com/2026/04/10/speed-drummer-riccardo-merlini-tackles-soundgarden-track-earns-matt-camerons-approval/",
+            "https://en.wikipedia.org/wiki/World's_Fastest_Drummer",
+            "https://www.deathwishcoffee.com/pages/fueled-by-death-cast-ep-23-john-longstreth",
+            "https://en.wikipedia.org/wiki/Pete_Sandoval"
+          ],
+          "bodyExcerpt": "**George Kollias of Nile** is the most commonly cited answer for the fastest drummer in metal, particularly for sustained double-bass and blast-beat speed. He is known for maintaining patterns above 250 BPM and demonstrating single-foot speeds approaching 295 BPM.[1][5]\n\nThere is no universally accepted “fastest” title because speed can mean hands, feet, blast beats, or sustained musical performan"
+        }
+      }
+    },
+    {
+      "q": "aquiles priester",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 15,
+        "position": 6,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/w-a-s-p-drummer-aquiles-priester-teams-up-with-slaughter-sisters-isa-nielsen-and-livia-lee-for-sarcofago-tribute"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Aquiles_Priester",
+            "https://aquilespriester.com/site/biography/",
+            "https://www.paiste.com/en/musicians/aquiles-priester",
+            "https://mapexdrums.com/mapex-international/artists/aquiles-priester",
+            "https://www.imdb.com/name/nm2318553/",
+            "https://www.melbay.com/Author/Default.aspx?AuthorId=37994",
+            "https://blabbermouth.net/news/w-a-s-p-drummer-aquiles-priester-teams-up-with-slaughter-sisters-isa-nielsen-and-livia-lee-for-sarcofago-tribute",
+            "https://lacm.edu/facultystaff/aquiles-priester/",
+            "https://www.wikimetal.com.br/en/aquiles-priester-converts-to-christianity-and-shows-his-baptism/",
+            "https://music.apple.com/jp/artist/aquiles-priester/716762799"
+          ],
+          "bodyExcerpt": "Aquiles Priester is a Brazilian heavy-metal drummer, educator, and producer, born in South Africa on June 25, 1971. He is best known for playing with **Angra**, **Hangar**, and **W.A.S.P.**, as well as touring with artists including Tony MacAlpine, Vinnie Moore, Paul Di’Anno, and DragonForce.[1][2]\n\n- He joined **Angra** in 2001 and recorded *Rebirth*, *Temple of Shadows*, and *Aurora Consurgens*."
+        }
+      }
+    },
+    {
+      "q": "chris adler drum kit",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 15,
+        "position": 8.8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://drummagazine.com/chris-adler-the-irresistible-force/"
+          ],
+          "allCitations": [
+            "https://chrisadler.com/gear/",
+            "https://equipboard.com/pros/chris-adler",
+            "https://alchetron.com/Chris-Adler",
+            "https://www.toontrack.com/product/drums-of-destruction-ezx/",
+            "https://everything.explained.today/Chris_Adler_(drummer)/",
+            "https://megadeth.fandom.com/wiki/Chris_Adler",
+            "https://www.x8drums.com/blog/meinl-cymbals-artist-chris-adler-from-lamb-of-god/",
+            "https://sonicscoop.com/recording-metal-drums-lamb-of-gods-chris-adler-tracks-resolution-nyc-style/",
+            "https://drummagazine.com/chris-adler-the-irresistible-force/",
+            "https://musicfeeds.com.au/news/chris-adler-lost-his-megadeth-drum-kit-in-betraying-the-martyrs-van-fire/"
+          ],
+          "bodyExcerpt": "Chris Adler’s best-known touring setup is a **Mapex Saturn kit** with a large double-bass configuration:\n\n- **Drums:** Mapex Saturn, walnut shells\n- **Toms:** 10″×9″, 12″×10″, 16″×16″, 18″×16″\n- **Bass drums:** Two 22″×18″ drums\n- **Snare:** 12″×5.5″ Mapex Black Panther Warbird signature snare\n- **Cymbals:** Meinl, including a 24″ MB20 Pure Metal Ride signature model\n- **Hardware:** Gibraltar rack"
+        }
+      }
+    },
+    {
+      "q": "waltteri väyrynen",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 15,
+        "position": 12.133333333333333,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/opeth-drummer-waltteri-vayrynen-shares-2022-audition-video-which-got-him-the-gig"
+          ],
+          "allCitations": [
+            "https://en.wikipedia.org/wiki/Waltteri_V%C3%A4yrynen",
+            "https://prog-atlas.com/progressive-rock-musicians/waltteri-vayrynen/",
+            "https://www.metal-archives.com/artists/Waltteri_V%C3%A4yrynen/82676",
+            "https://sabian.com/artist/waltteri-vayrynen/",
+            "https://blabbermouth.net/news/opeth-drummer-waltteri-vayrynen-shares-2022-audition-video-which-got-him-the-gig",
+            "https://metalstorm.net/bands/bandmember.php?member_id=55910",
+            "https://arrowlordsofmetal.nl/opeth-enlists-ex-paradise-lost-drummer-waltteri-vayrynen/",
+            "https://pearldrum.com/en/artist/waltteri-vayrynen/14246",
+            "https://lambgoat.com/news/50783/opeth-drummer-waltteri-vayrynen-shares-audition-video-for-the-band/",
+            "https://www.wikidata.org/wiki/Q33524365"
+          ],
+          "bodyExcerpt": "Waltteri Väyrynen is a Finnish metal drummer, born on July 5, 1994. He is best known as the drummer of Swedish progressive-metal band **Opeth**, which he joined in 2022.[1][8]\n\nBefore Opeth, Väyrynen was a member of **Paradise Lost** and also performed with **Bloodbath**, **Bodom After Midnight**, **Abhorrence**, and other projects.[5][8] He played drums, percussion, and backing vocals on Opeth’s "
+        }
+      }
+    },
+    {
+      "q": "fastest double bass drummer",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 14,
+        "position": 4.214285714285714,
+        "clicks": 2,
+        "ctr": 0.14285714285714285
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://www.drummerworld.com/articles/news/drummers-who-broke-world-records/",
+            "https://www.drummerworld.com/forums/index.php?threads/fastest-double-bass-player.209/page-19"
+          ],
+          "allCitations": [
+            "https://ca.yamaha.com/en/musical-instruments/drums/artists/m/mike-mallais.html",
+            "https://metal-stop.com/charlie-benante-credits-accepts-fast-as-a-shark-for-his-double-bass-style-and-it-won-him-the-anthrax-gig/",
+            "https://www.reddit.com/r/MetalDrums/comments/15bk9pj/who_is_the_fastest_double_bass_drummer_in_metal/",
+            "https://www.reddit.com/r/drums/comments/23497a/hey_guys_george_kollias_here_ask_me_anything/",
+            "https://mapexdrums.com/mapex-international/artists/tim-waterson",
+            "https://www.drumchat.com/showthread.php/22989-George-Kollias",
+            "https://www.reddit.com/r/drums/comments/5swmnl/favorite_extreme_metal_drummersblast_beat_beasts/",
+            "https://www.drummerworld.com/articles/news/drummers-who-broke-world-records/",
+            "https://www.drummerworld.com/forums/index.php?threads/fastest-double-bass-player.209/page-19",
+            "https://www.voicesfromthedarkside.de/interview/deicide-2/"
+          ],
+          "bodyExcerpt": "The **fastest officially recorded double-bass drummer is generally credited as Mike “Machine” Mallais**, who recorded **1,407 double-bass strokes in one minute** and set three World Fastest Drummer records in 2007.[1][8]\n\nFor sustained extreme-metal playing, **George Kollias** is also widely regarded as one of the fastest, reportedly reaching around **300 BPM** in recorded performances.[4]"
+        }
+      }
+    },
+    {
+      "q": "joey jordison cymbals",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 14,
+        "position": 8.714285714285715,
+        "clicks": 1,
+        "ctr": 0.07142857142857142
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": true,
+          "bodyMentionsUs": false,
+          "usCitations": [
+            "https://metalforge.io/cymbals/setups/joey-jordison"
+          ],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://www.paiste.com/en/musicians/joey-jordison",
+            "https://equipboard.com/pros/joey-jordison",
+            "https://www.cymbal.wiki/wiki/Paiste_Joey_Jordison",
+            "https://www.candccustomdrums.com/joey-jordisons-drum-setup/",
+            "https://blog.redison.com/joey-jordison-the-number-one/",
+            "https://metalforge.io/cymbals/setups/joey-jordison",
+            "https://www.musicradar.com/news/drums/paiste-makes-slipknots-joey-jordison-black-cymbals-163260",
+            "https://www.musicradar.com/rhythm/paiste-launch-joey-jordison-slipknot-edition-cymbals-247049",
+            "https://www.musicradar.com/reviews/drums/paiste-black-alpha-hyper-cymbals-569506",
+            "https://www.musicradar.com/news/joey-jordison-metal-drummer-death-tribute"
+          ],
+          "bodyExcerpt": "Joey Jordison primarily used **Paiste cymbals**, especially the **2002** and **RUDE** series. His commonly documented setup included:\n\n- **14\" 2002 Sound Edge or Wild Hats**\n- **16\", 17\", 18\" and 19\" crashes**, including 2002 Power Crashes and RUDE Crash/Rides\n- **20\" 2002 Power Ride**\n- **18\"–21\" RUDE or 2002 Wild Chinas**\n- **6\", 8\" and 10\" Signature Splashes**\n- **13\" Signature Mega Cup Chime**"
+        }
+      }
+    },
+    {
+      "q": "arin ilejay",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 14,
+        "position": 11.142857142857142,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [
+            "https://blabbermouth.net/news/avenged-sevenfold-parts-ways-with-drummer-arin-iiejay",
+            "https://blabbermouth.net/news/drummer-arin-ilejay-was-shocked-and-scared-after-being-fired-by-avenged-sevenfold"
+          ],
+          "allCitations": [
+            "https://www.allmusic.com/artist/arin-ilejay-mn0003159215",
+            "https://drummerszone.com/artists/arin-ilejay/12262/profile/",
+            "https://drumfaster.com/drummers/arin-ilejay/",
+            "https://www.wikidata.org/wiki/Q2636051",
+            "https://www.famousbirthdays.com/people/arin-ilejay.html",
+            "https://www.nme.com/news/music/avenged-sevenfold-1227040",
+            "https://genius.com/artists/Arin-ilejay",
+            "https://blabbermouth.net/news/avenged-sevenfold-parts-ways-with-drummer-arin-iiejay",
+            "https://blabbermouth.net/news/drummer-arin-ilejay-was-shocked-and-scared-after-being-fired-by-avenged-sevenfold",
+            "https://en.wikipedia.org/wiki/Avenged_Sevenfold"
+          ],
+          "bodyExcerpt": "Arin Ilejay is an American drummer, born Richard Arin Ilejay on February 17, 1988, in Palmdale, California.[3][4] He is best known for playing with **Confide**, **Avenged Sevenfold**, and later **Islander**.[1][3]\n\n- He joined Avenged Sevenfold in 2011, initially replacing touring drummer Mike Portnoy.[2]\n- He played on the band’s 2013 album *Hail to the King*.[1][8]\n- Avenged Sevenfold announced "
+        }
+      }
+    },
+    {
+      "q": "best cymbal set for rock",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 14,
+        "position": 8.571428571428571,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://thedrumninja.com/best-cymbals-for-rock/",
+            "https://drumthat.com/best-cymbals-for-rock/",
+            "https://thedrumninja.com/best-zildjian-cymbals/",
+            "https://allthingsgear.com/best-cymbal-packs/",
+            "https://drumfaster.com/advice-for-drummers/buying-guides/best-cymbal-brands/",
+            "https://drumcenternh.com/blogs/news/best-cymbal-packs-under-1500",
+            "https://drumhelper.com/cymbals/best-paiste-cymbal-packs/",
+            "https://allthingsgear.com/the-best-cymbals-for-drums/",
+            "https://thedrumninja.com/best-cymbals-for-recording-in-studio/",
+            "https://www.electronicdrumadvisor.com/best-cymbal-packs/"
+          ],
+          "bodyExcerpt": "The **best all-around cymbal set for rock is the Zildjian A Custom Rock Pack**. It delivers a bright, cutting sound that projects through loud guitars, with 14\" hi-hats, 16\" and 18\" crashes, and a 21\" ride.[1][2]\n\n**Strong alternatives:**\n\n- **Best value:** **Sabian AAX Performance Set** — bright, powerful, and versatile; typically includes 14\" hats, 16\" and 18\" crashes, and a 21\" ride.[2][4]\n- **"
+        }
+      }
+    },
+    {
+      "q": "best expensive drum set",
+      "intent": "gsc-derived",
+      "target_entity": "",
+      "priority": "medium",
+      "_gsc": {
+        "impressions": 14,
+        "position": 9.357142857142858,
+        "clicks": 0,
+        "ctr": 0
+      },
+      "_source": "gsc",
+      "providers": {
+        "perplexity": {
+          "cited": false,
+          "bodyMentionsUs": false,
+          "usCitations": [],
+          "competitorCitations": [],
+          "allCitations": [
+            "https://audiofu.com/best/premium-drum-kits",
+            "https://audiofu.com/best/premium-drum-kits/for-professional",
+            "https://www.drumforum.org/threads/15-of-the-most-expensive-drum-sets-in-the-world.193308/",
+            "https://allthingsgear.com/best-drum-kits-over-1000/",
+            "https://audiofu.com/best/premium-drum-kits/dw",
+            "https://drumfaster.com/advice-for-drummers/buying-guides/best-drum-brands/",
+            "https://thedrumninja.com/the-most-expensive-drum-sets-in-the-world/",
+            "https://faroutmagazine.co.uk/what-is-most-expensive-drum-kit-ever-sold/",
+            "https://thedrumninja.com/best-drum-sets/",
+            "https://drumspy.com/gear-guides/best-electronic-drum-set/"
+          ],
+          "bodyExcerpt": "If you want the **best expensive acoustic drum set**, choose the **DW Collector’s Series Purpleheart**. It offers exotic purpleheart shells, extensive customization, and a premium professional sound; current guides place it above $7,000.[1]\n\nOther excellent high-end choices:\n\n- **DW Exotic Royal Natural to Black** — top luxury pick, listed around **$12,832**; ideal for a fully custom, statement-le"
+        }
+      }
+    }
+  ]
+}

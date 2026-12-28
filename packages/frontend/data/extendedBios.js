@@ -6003,7 +6003,7 @@ Inferno's drumming combines blistering speed with surgical precision, delivering
           { year: '2009', event: 'Released "Evangelion," charting in multiple countries' },
           { year: '2014', event: 'Released "The Satanist," widely considered Behemoth\'s masterpiece' },
           { year: '2018', event: 'Released "I Loved You at Your Darkest," continuing success' },
-          { year: '2022', event: 'Released "Opvs Contra Natvram," latest studio album' },
+          { year: '2022', event: 'Released "Opvs Contra Natvram"' },
           { year: '2024', event: 'Continues as extreme metal\'s elite drummer' }
         ]
       },
@@ -6035,7 +6035,7 @@ Inferno's drumming combines blistering speed with surgical precision, delivering
           { name: 'Behemoth - Evangelion', year: 2009, label: 'Nuclear Blast', note: 'Chart success' },
           { name: 'Behemoth - The Satanist', year: 2014, label: 'Nuclear Blast', note: 'Masterpiece' },
           { name: 'Behemoth - I Loved You at Your Darkest', year: 2018, label: 'Nuclear Blast', note: 'Continued evolution' },
-          { name: 'Behemoth - Opvs Contra Natvram', year: 2022, label: 'Nuclear Blast', note: 'Latest album' }
+          { name: 'Behemoth - Opvs Contra Natvram', year: 2022, label: 'Nuclear Blast', note: 'Twelfth studio album' }
         ],
         tours: [
           { name: 'Ozzfest', year: '2007', note: 'US mainstream exposure' },

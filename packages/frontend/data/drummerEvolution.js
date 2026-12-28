@@ -16672,7 +16672,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2012–2014',
         startYear: 2012,
         endYear: 2014,
-        description: 'Augusto carried the same Pearl Reference Pure / Sabian AAX / Evans configuration into "Vengeance Falls" (2013), his second and final studio album with Trivium, produced by Gojira\'s Joe Duplantier. The consistency of the rig across both albums reflected Augusto\'s road-tested approach to gear — built for speed and power rather than studio experimentation. He departed Trivium in 2014 citing creative differences and was replaced by Mat Madiro.',
+        description: 'Augusto carried the same Pearl Reference Pure / Sabian AAX / Evans configuration into "Vengeance Falls" (2013), his second and final studio album with Trivium, produced by David Draiman (Disturbed). The consistency of the rig across both albums reflected Augusto\'s road-tested approach to gear — built for speed and power rather than studio experimentation. He departed Trivium in 2014 citing creative differences and was replaced by Mat Madiro.',
         albums: ['Vengeance Falls (2013)'],
         tours: ['Vengeance Falls World Tour 2013–2014'],
         image: null,
@@ -16723,7 +16723,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
-          'Vengeance Falls (2013) — produced by Gojira\'s Joe Duplantier, Augusto\'s second and final Trivium album',
+          'Vengeance Falls (2013) — produced by David Draiman (Disturbed), Augusto\'s second and final Trivium album',
           'Carried the same Pearl Reference Pure / Sabian AAX rig unchanged from In Waves',
           'Departed Trivium in 2014, citing creative differences',
           'Replaced by Mat Madiro on drums',
@@ -16806,7 +16806,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What albums did Nick Augusto record with Trivium?',
-        a: 'Nick Augusto recorded two studio albums with Trivium: "In Waves" (2011), his studio debut, and "Vengeance Falls" (2013), produced by Gojira\'s Joe Duplantier, before departing the band in 2014.',
+        a: 'Nick Augusto recorded two studio albums with Trivium: "In Waves" (2011), his studio debut, and "Vengeance Falls" (2013), produced by David Draiman (Disturbed), before departing the band in 2014.',
       },
       {
         q: 'What drum kit did Nick Augusto use in Trivium?',

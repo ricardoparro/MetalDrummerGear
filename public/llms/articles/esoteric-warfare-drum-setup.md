@@ -104,7 +104,7 @@ A: Esoteric Warfare (2014) is generally regarded as a leaner, more traditionally
 - [Top 10 Black Metal Drummers](https://metalforge.io/lists/black-metal-drummers)
 - [Ordo Ad Chao Drum Setup: Hellhammer's Most Demanding Mayhem Session](https://metalforge.io/articles/ordo-ad-chao-drum-setup)
 - [Hellhammer Drum Kit & Gear Setup — Mayhem Black Metal Legend](https://metalforge.io/articles/hellhammer-drum-setup)
-- [Daemon Drum Setup: Hellhammer's Most Recent Mayhem Statement](https://metalforge.io/articles/daemon-drum-setup)
+- [Daemon Drum Setup: Hellhammer's Gear on Mayhem's 2019 Album](https://metalforge.io/articles/daemon-drum-setup)
 - [Chimera Drum Setup: Hellhammer's 2004 Return-to-Form Mayhem Session](https://metalforge.io/articles/chimera-drum-setup)
 
 ## Related Drummers
@@ -117,4 +117,4 @@ A: Esoteric Warfare (2014) is generally regarded as a leaner, more traditionally
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

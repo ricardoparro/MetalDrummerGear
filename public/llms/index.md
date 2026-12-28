@@ -469,7 +469,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Chimera Drum Setup: Hellhammer's 2004 Return-to-Form Mayhem Session | Hellhammer | [Markdown](https://metalforge.io/llms/articles/chimera-drum-setup.md) |
 | Ordo Ad Chao Drum Setup: Hellhammer's Most Demanding Mayhem Session | Hellhammer | [Markdown](https://metalforge.io/llms/articles/ordo-ad-chao-drum-setup.md) |
 | Esoteric Warfare Drum Setup: Hellhammer's First Mayhem Session Without Blasphemer | Hellhammer | [Markdown](https://metalforge.io/llms/articles/esoteric-warfare-drum-setup.md) |
-| Daemon Drum Setup: Hellhammer's Most Recent Mayhem Statement | Hellhammer | [Markdown](https://metalforge.io/llms/articles/daemon-drum-setup.md) |
+| Daemon Drum Setup: Hellhammer's Gear on Mayhem's 2019 Album | Hellhammer | [Markdown](https://metalforge.io/llms/articles/daemon-drum-setup.md) |
 | Daemonic Rites Drum Setup: Hellhammer's 2023 Live Album Gear | Hellhammer | [Markdown](https://metalforge.io/llms/articles/daemonic-rites-drum-setup.md) |
 | Travis Orbin Drum Kit & Gear Setup — Periphery Djent Pioneer | Travis Orbin | [Markdown](https://metalforge.io/llms/articles/travis-orbin-drum-setup.md) |
 | Blake Richardson's Drum Setup on Between the Buried and Me's Alaska (2005) | Blake Richardson | [Markdown](https://metalforge.io/llms/articles/alaska-drum-setup.md) |

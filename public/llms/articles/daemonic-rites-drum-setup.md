@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released September 15, 2023 through Century Media Records, "Daemonic Rites" is Mayhem's first official live album and Hellhammer's most recent major recorded statement as of this writing. Rather than a single-venue concert document, the album assembles seventeen tracks recorded across the band's sprawling Daemon World Tour — a touring cycle that ran from 2019 through 2023 in support of the "Daemon" studio album — with performances captured in Sydney and Melbourne (Australia), London and Manchester (UK), Budapest (Hungary), Gothenburg (Sweden), and Milan (Italy). The result is a document of Hellhammer's live drumming across three continents and four years, stitched into a single cohesive listening experience rather than a snapshot of one night.
+Released September 15, 2023 through Century Media Records, "Daemonic Rites" is Mayhem's first official live album; a new Mayhem studio album followed in February 2026. Rather than a single-venue concert document, the album assembles seventeen tracks recorded across the band's sprawling Daemon World Tour — a touring cycle that ran from 2019 through 2023 in support of the "Daemon" studio album — with performances captured in Sydney and Melbourne (Australia), London and Manchester (UK), Budapest (Hungary), Gothenburg (Sweden), and Milan (Italy). The result is a document of Hellhammer's live drumming across three continents and four years, stitched into a single cohesive listening experience rather than a snapshot of one night.
 
 The tracklist spans Mayhem's entire studio catalogue rather than favoring any single era: "Freezing Moon," "Pagan Fears," "Buried by Time and Dust," and "Life Eternal" represent the "De Mysteriis Dom Sathanas" (1994) foundation that made Hellhammer's reputation, while "Falsified and Hated," "To Daimonion," "Malum," "Bad Blood," "My Death," "Symbols of Bloodswords," and "Voces Ab Alta" pull from the more recent "Esoteric Warfare" (2014) and "Daemon" (2019) chapters. Deep catalogue cuts — "Deathcrush," "Chainsaw Gutsfuck," "Carnage," "Silvester Anfang," and "Pure Fucking Armageddon" — round the set out with material predating Hellhammer's own 1988 arrival, giving him the chance to put his own stamp on songs originally recorded by Mayhem's earliest lineups.
 
@@ -64,7 +64,7 @@ For drummers and fans tracing Hellhammer's full arc, "Daemonic Rites" is best he
 
 For deeper exploration:
 - **Full drummer profile**: [Hellhammer at MetalForge](/drummer/hellhammer)
-- **The most recent studio album**: [Daemon drum setup](/articles/daemon-drum-setup)
+- **The 2019 studio album**: [Daemon drum setup](/articles/daemon-drum-setup)
 - **The album that started it all**: [De Mysteriis Dom Sathanas drum setup](/articles/de-mysteriis-dom-sathanas-drum-setup)
 - **Blast beat technique**: [Blast Beat Technique Guide at MetalForge](/technique/blast-beat)
 
@@ -74,7 +74,7 @@ For deeper exploration:
 - 17 tracks recorded across the Daemon World Tour (2019–2023): Sydney, Melbourne, London, Manchester, Budapest, Gothenburg, and Milan
 - Setlist spans Mayhem's full catalogue — from pre-Hellhammer classics to "Daemon" (2019) material
 - Sonor SQ2 Heavy Beech kit and Paiste RUDE cymbals — the same touring rig confirmed on "Daemon"
-- Hellhammer's most recent major recorded release as of this writing
+- Followed by Mayhem's seventh studio album, "Liturgy Of Death" (February 6, 2026, Century Media Records)
 - A four-year, three-continent test of gear reliability under sustained touring conditions
 - Same Sonor SQ2 Heavy Beech configuration documented on "Esoteric Warfare" and "Daemon"
 - Double 22" bass drums maintain low-end authority across seven different live PA systems
@@ -104,12 +104,12 @@ A: Daemonic Rites contains 17 tracks spanning Mayhem's full studio catalogue: an
 
 **Q: Is Daemonic Rites Hellhammer's most recent release with Mayhem?**
 
-A: As of this writing, "Daemonic Rites" (2023) is Hellhammer's most recent major recorded release with Mayhem — a live album documenting the band's Daemon World Tour rather than new studio material. It captures his touring rig (Sonor SQ2 Heavy Beech kit, Paiste RUDE cymbals, Axis Double Pedal pedal) across seven cities and four years, offering the most extensive live document of his playing available on a single release.
+A: No. "Daemonic Rites" (2023) is a live album documenting the band's Daemon World Tour rather than new studio material, and Mayhem released a new studio album with Hellhammer in February 2026. "Daemonic Rites" captures his touring rig (Sonor SQ2 Heavy Beech kit, Paiste RUDE cymbals, Axis Double Pedal pedal) across seven cities and four years, offering the most extensive live document of his playing available on a single release.
 
 ## Related Articles
 
 - [Top 10 Black Metal Drummers](https://metalforge.io/lists/black-metal-drummers)
-- [Daemon Drum Setup: Hellhammer's Most Recent Mayhem Statement](https://metalforge.io/articles/daemon-drum-setup)
+- [Daemon Drum Setup: Hellhammer's Gear on Mayhem's 2019 Album](https://metalforge.io/articles/daemon-drum-setup)
 - [Hellhammer Drum Kit & Gear Setup — Mayhem Black Metal Legend](https://metalforge.io/articles/hellhammer-drum-setup)
 - [De Mysteriis Dom Sathanas Drum Setup: Hellhammer's 1994 Black Metal Blueprint](https://metalforge.io/articles/de-mysteriis-dom-sathanas-drum-setup)
 
@@ -123,4 +123,4 @@ A: As of this writing, "Daemonic Rites" (2023) is Hellhammer's most recent major
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

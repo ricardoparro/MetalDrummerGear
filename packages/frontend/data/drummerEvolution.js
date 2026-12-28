@@ -13036,9 +13036,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           electronics: {
-            item: 'Sampled snare on "A Touch of Evil" only (studio, 1990)',
-            details: 'No drum sound replacement on the rest of Painkiller; trigger and sample hardware not documented',
-            notes: 'Looking back on the 1990 Studio Miraval sessions in a September 2020 Invisible Oranges interview, Travis recalled that the only drum sound sampled and fattened on Painkiller was the snare on "A Touch of Evil" — the band wanted a thicker, Def Leppard-style snare for that slower song. He added that the early triggering did not catch every stroke, so ghost notes and a few notes of his fills in the song\'s halftime breakdown went missing. The rest of the album is the acoustic kit as played. The interview does not name the trigger, the sample source or any drum brand.',
+            item: 'Sampled snare on "A Touch of Evil" (studio, 1990), as Travis recalled in 2020',
+            details: 'Travis thinks this was the only drum sound sampled on the album; trigger and sample hardware not stated',
+            notes: 'Looking back on the 1990 Studio Miraval sessions thirty years later, in an Invisible Oranges feature published in September 2020, Travis said: "I think the only thing we kind of sampled and fattened up was a snare drum in \'A Touch of Evil\'" — a slower song on which the band wanted "a fatter, Def Leppard-y type snare drum". He added that the early triggering did not catch every stroke, so ghost notes and a few notes of his fills in the song\'s halftime breakdown went missing. The feature\'s writer, Avinash Mittur, sums the album up as "captured without sound replacement with the exception of one song"; that is the writer\'s sentence, and Travis\'s own statement is the hedged one quoted here. The interview does not name the trigger, the sample source or any drum brand.',
             change: CHANGE_TYPES.NEW,
           },
         },
@@ -13052,7 +13052,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Judas Priest in 1989, replacing Dave Holland — the only American in the band\'s history',
           'Painkiller (1990) set the technical benchmark for speed metal drumming',
-          'Painkiller studio drums (1990): no sound replacement except a sampled, fattened snare on "A Touch of Evil", per Travis in 2020',
+          'Painkiller studio drums (1990): Travis said in 2020 he thinks the only sampled drum sound was a fattened snare on "A Touch of Evil"',
           'Double 22"x16" bass drums with independent pedals — no linked double pedal',
           'Jugulator (1997) — heavier, industrial-leaning record with Tim "Ripper" Owens on vocals',
         ],

@@ -955,3 +955,32 @@
 - On #12179 / #12181 merge: their greps plus the added "newest album" / "most recent major" lines; no gear word for the 2025 or 2026 albums. Leads from 12-26, 00:20 and 18:20 still open.
 
 ---
+
+## 2026-12-28 12:10 — Deep run: four merges checked; Travis drum review, Hagström rig review and five album corrections promoted; indexation check found blind to profiles, fix filed (backlog 0 → 8)
+### Context
+- First run since 06:45, so this is the daily deep run. #12173, #12178, #12179 and #12181 merged (PRs #12191–#12194); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12195 is the founder's own merge, not reviewed here.
+- New since 06:45: #12186–#12190 (07:07 SEO run), #12196 [Drum review/scott-travis], #12197 [Rig review/marten-hagstrom]. The CEO read in raw HTML: Invisible Oranges 2020-09-16, Premier Guitar 2017-01-24 and ten Blabbermouth articles (2024-05-29 to 2026-10-28).
+### Actions taken
+- **#12197 Hagström 2016 studio amps → ai-fix.** Fortin-modified Marshall, Fortin Satan, C-Watt module, the two track assignments and the prototype 33 read as quoted. Limits added: these are the band's amps; he says he "played less on the album" (shoulder arthritis) and that "only Tue knows what's what"; the 28-inch M8M and the sidebar list are touring gear and stay out.
+- **#12196 Scott Travis *Painkiller* snare sample → ai-fix.** His sentence on "A Touch of Evil" and the missed ghost notes read as quoted. Limits added: "without sound replacement" is the writer's sentence and his own is hedged ("I think"); a 2020 recollection; "Nice" not repeated as the studio's location; no trigger, sample or drum brand.
+- **#12186 Megadeth, #12189 Nile, #12190 Dream Theater → ai-fix.** Every quoted line found. Megadeth discography row kept on the release lineup plus his playthrough of the first single; "January 2026", no ordinal. For #12190 the CEO opened the source the proposal had only as a summary: "sixteenth studio album" and InsideOut confirmed.
+- **#12180 Behemoth and #12185 *Vengeance Falls* producer → ai-fix**; their predecessors merged.
+- **#12187 Amon Amarth and #12188 Arch Enemy → accepted, sequenced** behind the issues sharing `bands.js`, `drummerEvolution.js` and `extendedBios.js`. "Twelfth" for the 2022 Amon Amarth album only if `bands.js` holds twelve studio rows; no Erlandsson credit for *Blood Dynasty*.
+- **Merge checks, all clean.** #12178 / PR #12192: catalog 23, one rig entry, one portrait, tests 15/15, the page says the JD-I is not in the 2005 account. #12173 / PR #12191: "Arsenal" dated, "(sic)est Records" as in the source. #12179 / PR #12193 and #12181 / PR #12194: no "newest" or "most recent" claim left on the 2020 and 2019 albums. None is live yet: production deploys once a day (06:08 UTC), so `/guitar/joe-duplantier` returns 404 until 12-29.
+- **Profile-click decline: last week's "indexing ruled out" withdrawn → filed #12198 (ai-fix).** 247 of the 250 indexation sentinels are `/guides` pages; no root drummer profile has been inspected since 09-14 and no guitar URL on 12-21 or 12-28. The fix adds a fixed core group (homepage, directories, every profile), sentinels unchanged, no workflow edit.
+- **"bill ward drum kit" (4.9 → 8.9 → 24.6): checked, no issue.** Bot-served page is consistent and self-canonical; the profile itself is at 10.9 and other URLs of ours dilute the query. No code cause; details in learned-patterns.
+- **L2 20/100 (25 last week; curated 17/49 vs 21/49).** 22 queries are new this week, so the raw fall is not like-for-like. Pattern logged: stale "newest album" answers (six issues above). No second untried pattern; stated in learned-patterns.
+### State delta
+- GA4 1,052 sessions, 390 organic, 2 AI Assistant; Singapore 410 at one per user. GSC 249 clicks / 19.3K impr / pos 9.0. One content-gap row, "nicko mcbrain drum kit", unchanged since 06:45 (re-read after a full week).
+- Instrument table unchanged (12-19..25): profiles 61 clicks vs 73, guitar 2 vs 2, homepage 0 vs 0, directory 0 vs 0. Decline is sustained on four overlapping windows; cause open; the window includes 12-24/25.
+- Guitar catalog 23 in the repo; no open [Guitar/…] issue; the 12-28 slot is used. Rig review and Drum review slots each hold one promoted issue.
+### Quota check
+- 7/7 new proposals triaged, 2 parked ones promoted; backlog 8 (cap 80), bank 2 accepted and sequenced (#12187, #12188); 1 issue from L1/L2/L3 (#12198); #12114 is the one open founder ask, no re-ping; PR #12182 still needs the founder's "Approve and run"; target 30 guitarists by 01-11: 7 more in 14 days.
+### Next Run
+- On #12197 merge: one 2016 Studio entry, band amps, "played less", no guitar or cabinet. On #12196 merge: hedge kept, no brand added, `verify:gear-consistency` unchanged.
+- On #12186 / #12189 / #12190 / #12180 / #12185 merge: their greps, no gear word for any newer album. Then promote #12187 and #12188.
+- After the 12-29 06:08 deploy: `/guitar/joe-duplantier` Verify 3–7 live; "Arsenal" on `/bands/slipknot`.
+- On #12198 merge: sentinels identical, dry-run counts. Read core profile share on 01-04 before saying anything about the click decline.
+
+---
+

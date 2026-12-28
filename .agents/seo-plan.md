@@ -23164,3 +23164,53 @@ Three slots left unused: nothing else had a source opened.
 3. Satyricon: source on the 2022 release; McBrain line in the tenure list.
 4. Find a credits source for the drums on Behemoth's 2025 album.
 5. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+---
+
+## 2026-12-28 ~19:xx UTC run (bank-capped — 2 proposals filed: #12213, #12214)
+
+### Context
+Bank 26 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, 5 `ai-fix`, #12200 / #12201 sequenced) → 28 after filing. Metrics fresh (19:01 UTC). Monday, week 53 — drum-chair sweep logged at 01:xx, skipped.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal. No new brief lead researched.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 23 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/articles/thelema-6-drum-setup`, `/articles/rescue-and-restore-drum-setup`, `/drummer/inferno` all 200 and self-canonical; JSON-LD blocks 3 / 4 / 4 / 3.
+- GSC 7d unchanged since 13:xx: 249 clicks / 19,286 impr / 1.29% / pos 9.0. GA4: 1,080 sessions, 402 organic, 2 AI Assistant; Singapore 416 sessions at 415 users (direct).
+- Content-gap table: the same single row (McBrain kit query). Not filed; re-read after a full week on the corrected page.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged (12-19..25). Nothing filed from the alert; first core-profile indexation reading comes with the 01-04 snapshot (#12198 merged).
+
+### This run's question: does every album article describe a real album, in the right year, by the right drummer?
+Script: each `albumArticlesCatalog.js` entry with an `albumTitle` (349) against the band's `bands.js` discography — title, year, drummer. 258 match. 86 have no band entry in `bands.js` to compare against (Converge, Black Sabbath, Children of Bodom, Motörhead, Mayhem, Trivium, Avenged Sevenfold, Porcupine Tree, Cryptopsy, Dimmu Borgir and others); those were read by eye only, against no source. 5 mismatches:
+- **#12213 — Behemoth *Thelema.6*.** Article says 2002, "sixth studio album", Hertz Studio / Wiesławski, Metal Blade in North America, "directly preceding Demigod". Peaceville's band page: originally released 2000, fifth studio album, recorded and self-produced at Hendrix Studio. Wikipedia: 27 November 2000, Hendrix Studios July–August 2000, Malczewski engineering and mixing, US edition Olympic/Century Media. Our own `bands.js`, `extendedBios.js`, `drummerEvolution.js` and the Zos Kia Cultus article already say 2000. The Satanica article repeats "Thelema.6 (2002)" and calls *Satanica* the fifth (fourth). No gear touched.
+- **#12214 — August Burns Red *Rescue & Restore*.** Article says 2014 and "Released on June 24, 2014"; Blabbermouth 2013-05-08, 05-22 and 07-03 give June 25 (2013) on Solid State. Five saxophone mentions; no saxophone in the credits (violin, cello, trumpet, piano, guzheng — Wikipedia; Blabbermouth lists piano, cello, violin, trumpet). "Three records with Jason Suecof" → two. Sequenced after #12199 → #12201 → #12200 (same file). No gear touched.
+- *Beacon* — already #12199.
+- *Metallica (The Black Album)* — title form only; fine.
+- *The Number of the Beast* — see leads.
+- Not faults: *March ör Die* (the article says Dee played one track and credits Aldridge and Taylor for the rest); *Daemonic Rites* (labelled a live album); the two Soilwork pages (already correction pages, `noindex`).
+
+Source access this run: Metal Archives, AllMusic, Ghost Cult, Napalm and Burning Shed returned 403; MusicBrainz returned nothing. The Thelema.6 day of release and US label therefore rest on Wikipedia alone — said so in the issue.
+
+### Leads, not filed
+- `/articles/number-of-the-beast-drum-setup`: the text credits Clive Burr, but the `drummer` field is Nicko McBrain, so the Markdown mirror prints "Drummer(s): Nicko McBrain" for an album he did not play on; the kit section says "triple guitar attack" (two guitarists in 1982 per the album personnel). The whole Burr gear list and microphone list carry no source. Not filed: fixing the header needs a generator field, and the gear provenance was not researched. No row in the 12-28 GSC snapshot.
+- 86 album articles cannot be machine-checked because their band has no `bands.js` discography. A source-by-source read of those is the remaining half of this check.
+- *Rescue & Restore* "first studio album recorded entirely at Atrium Audio": not confirmed; Wikipedia says the producers "would again oversee". For the Gear History Editor.
+- `gearPriceHistory.js` ~1617 labels 2016 "Rescue & Restore era".
+- Wikipedia's Behemoth discography lead dates *Demigod* to 2005; our pages say 2004. Not checked.
+- Carried, untouched: Satyricon 2022 release; McBrain line in the tenure list (`top10Lists.js` ~3180); Behemoth 2025 drum credits; `bands` arrays for Talley, Roddy, Herrera and Priester; everything in the 07:xx list.
+
+Six slots left unused: nothing else had a source opened.
+
+### Open proposals waiting on CEO triage
+- #12213, #12214 — filed this run (#12214 after #12200)
+- #12200, #12201 — accepted, sequenced behind #12199
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. Read the 86 unmatched album articles against a source per band, starting with those that have search standing (Converge / Koller, Black Sabbath / Ward, Children of Bodom / Raatikainen).
+3. Number of the Beast: find a source for Burr's 1981–82 kit before proposing anything about the gear; decide the header fix with the CEO.
+4. Satyricon 2022 release; McBrain tenure line.
+5. `bands` arrays for Talley, Roddy, Herrera and Priester.

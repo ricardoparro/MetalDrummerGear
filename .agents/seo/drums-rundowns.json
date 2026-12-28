@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-27/late",
+  "window": "2026-12-28/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -136,13 +136,6 @@
       "status": "pending"
     },
     {
-      "id": "hEEa6RCS898",
-      "slug": null,
-      "added": "2026-12-20",
-      "checked": "2026-12-20",
-      "status": "pending"
-    },
-    {
       "id": "kyv96WBOE6A",
       "slug": "abe-cunningham",
       "added": "2026-12-21",
@@ -157,22 +150,8 @@
       "status": "pending"
     },
     {
-      "id": "lTrnbX4CCIY",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
       "id": "h98mVc8Fa0M",
       "slug": "alex-rudinger",
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "r1FHD5DvUKY",
-      "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",
       "status": "pending"
@@ -742,6 +721,34 @@
       "slug": null,
       "added": "2026-12-20",
       "checked": "2026-12-27",
+      "status": "pending"
+    },
+    {
+      "id": "Bb5siEiAYKs",
+      "slug": null,
+      "added": "2026-12-28",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "hEEa6RCS898",
+      "slug": null,
+      "added": "2026-12-20",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "lTrnbX4CCIY",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "r1FHD5DvUKY",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
       "status": "pending"
     }
   ]

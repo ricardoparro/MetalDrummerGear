@@ -1,4 +1,4 @@
-# Daemon Drum Setup: Hellhammer's Most Recent Mayhem Statement
+# Daemon Drum Setup: Hellhammer's Gear on Mayhem's 2019 Album
 
 > Hellhammer's drum gear on Mayhem's Daemon (2019) — the Sonor SQ2 Heavy Beech kit and Paiste cymbals behind Mayhem's most melodically ambitious recent album, tracked across four studios in Sweden and the Netherlands and released on Century Media.
 
@@ -47,9 +47,9 @@ The Paiste RUDE cymbal configuration on "Daemon" matches the setup explicitly co
 
 On tracks like "Falsified and Hated" and the closing "Invoke the Oath," the crash and ride work marks the transitions between the album's aggressive and atmospheric modes with the same structural precision Hellhammer has applied throughout his career, regardless of which studio or producer captured the performance.
 
-## Daemon: The Circle Closes, For Now
+## Daemon: An Echo of De Mysteriis, Twenty-Five Years On
 
-"Daemon" gives Hellhammer's studio discography with Mayhem a kind of narrative closure, at least as of this writing: a record widely heard as a conscious echo of "De Mysteriis Dom Sathanas," arriving twenty-five years after that album first established him as black metal's defining drummer. The blast beat velocity is still there. So is the dynamic subtlety. What has changed is the surrounding infrastructure — four studios across two countries, a new label in Century Media, a new production partnership in Teloch and Tore Stjerna — while Hellhammer's own technique remains the throughline connecting Grieghallen 1993 to a scattered, multi-country production twenty-six years later.
+"Daemon" is a record widely heard as a conscious echo of "De Mysteriis Dom Sathanas," arriving twenty-five years after that album first established him as black metal's defining drummer. The blast beat velocity is still there. So is the dynamic subtlety. What has changed is the surrounding infrastructure — four studios across two countries, a new label in Century Media, a new production partnership in Teloch and Tore Stjerna — while Hellhammer's own technique remains the throughline connecting Grieghallen 1993 to a scattered, multi-country production twenty-six years later.
 
 The gear tells the same story of continuity: Sonor SQ2 Heavy Beech kit, Paiste RUDE cymbals, Axis Double Pedal pedals — explicitly confirmed as his current setup through this era, unchanged from the equipment that carried him through "Chimera," "Ordo Ad Chao," and "Esoteric Warfare" before it.
 
@@ -68,7 +68,7 @@ For deeper exploration:
 - Recorded across four studios: NBS Studio (Stockholm), Lupercal Studio (Oslo), Chamber Studios (Netherlands), SBM Studio (Oslo)
 - Produced by guitarist Teloch and engineer Tore Stjerna
 - Widely compared by critics to De Mysteriis Dom Sathanas for its cold, melodic, atmospheric approach
-- Hellhammer's most recent major Mayhem studio statement, balancing extreme velocity with dynamic restraint
+- Hellhammer's 2019 Mayhem studio statement, balancing extreme velocity with dynamic restraint
 - Sonor SQ2 Heavy Beech — explicitly confirmed as Hellhammer's current configuration in the modern era of his documented equipment record
 - Double 22" bass drums and five-tom spread supporting the album's wide range between extremity and melodic restraint
 - Recorded across four studios in Sweden, Norway, and the Netherlands
@@ -97,7 +97,7 @@ A: Hellhammer used Paiste RUDE cymbals on Daemon — 14" RUDE Hi-Hats, 17" and 1
 
 **Q: Is Daemon Hellhammer's most recent Mayhem album?**
 
-A: As of this writing, Daemon (2019) is Hellhammer's most recent full-length Mayhem studio statement — described in his own documented career record as representing his most recent major Mayhem album, balancing raw black metal aggression with surprising melodic and textural range across the record.
+A: No. Daemon (2019) is Mayhem's sixth studio album, balancing raw black metal aggression with surprising melodic and textural range across the record. Mayhem followed it with a seventh studio album, "Liturgy Of Death," released February 6, 2026 on Century Media Records with Hellhammer in the line-up.
 
 ## Related Articles
 
@@ -117,4 +117,4 @@ A: As of this writing, Daemon (2019) is Hellhammer's most recent full-length May
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

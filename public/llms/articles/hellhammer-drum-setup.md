@@ -46,7 +46,7 @@ In black metal production — particularly the rawer, more atmospheric productio
 
 Hellhammer tunes in the medium-bright range — high enough to cut through guitars without EQ, low enough to retain the body that gives each stroke musical weight.
 
-For "Daemon" (2019), Mayhem's most recent full-length, the snare sits prominently in the mix — its crack defining the rhythmic center of a record that balances raw black metal aggression with surprising melodic and textural range. The Sonor SQ2 snare is the mechanical foundation of that balance.
+For "Daemon" (2019), Mayhem's sixth studio album, the snare sits prominently in the mix — its crack defining the rhythmic center of a record that balances raw black metal aggression with surprising melodic and textural range. The Sonor SQ2 snare is the mechanical foundation of that balance.
 
 ### Paiste RUDE: Raw Cut for Black Metal
 
@@ -140,4 +140,4 @@ A: Hellhammer drives his extreme-tempo double bass playing with an Axis double p
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

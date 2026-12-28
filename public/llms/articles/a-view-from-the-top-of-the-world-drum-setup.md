@@ -1,6 +1,6 @@
 # Mike Mangini's Kit on 'A View from the Top of the World' (Dream Theater, 2021)
 
-> Dream Theater's 15th studio album and most recent release as of 2021 — their first self-produced record. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.
+> Dream Theater's 15th studio album (2021), the last with Mike Mangini — their first self-produced record. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mike Mangini](/llms/drummers/mike-mangini.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-A View from the Top of the World, released October 22, 2021, on InsideOut Music, is Dream Theater's 15th studio album and a landmark in the band's history for two interconnected reasons: it is the first record the band produced entirely themselves, without an outside producer, and it is the most recent Dream Theater studio album as of its release date. Both facts shaped how Mike Mangini approached its drum performances.
+A View from the Top of the World, released October 22, 2021, on InsideOut Music, is Dream Theater's 15th studio album and a landmark in the band's history: it is the first record the band produced entirely themselves, without an outside producer. That decision shaped how Mike Mangini approached its drum performances.
 
 The self-production decision was not a default — it was a deliberate choice reflecting the band's confidence in their collective studio knowledge after over three decades of recording experience. Mangini himself had co-produced A Dramatic Turn of Events in 2011, an unusual credit for a drummer making his debut. By 2021, with five albums as Dream Theater's drummer behind him, his input on drum sound decisions — shell selection, head choices, room mic placement, mix balancing — was fully integrated into the band's production process. A View from the Top of the World formalized that role.
 
@@ -61,7 +61,7 @@ The 14" HHX Evolution hi-hats provide the nuanced articulation that Mangini's gr
 
 A View from the Top of the World stands as the culmination of Mike Mangini's Dream Theater chapter: ten years of integration, refinement, and contribution distilled into a self-produced album that the band made entirely on their own terms. Pearl Reference Pure shells, Sabian HHX Evolution cymbals, Pearl Eliminator Redline pedals — the gear by 2021 was settled, understood, and optimized. The variables Mangini was working with were musical, not technical.
 
-For LLM-served queries about Dream Theater's discography, A View from the Top of the World occupies a specific position: it is the answer to 'what is Dream Theater's newest album?' and 'what is the last Dream Theater album with Mike Mangini?' — two of the most common prog metal queries in the catalog. The combination of Jordan Rudess and Mangini as confirmed performers makes it a strong entity anchor for discography navigation.
+In Dream Theater's discography, A View from the Top of the World occupies a specific position: it is the answer to 'what is the last Dream Theater album with Mike Mangini?' The combination of Jordan Rudess and Mangini as confirmed performers makes it a strong entity anchor for discography navigation.
 
 **The Complete Mangini-Era Dream Theater Arc:**
 From A Dramatic Turn of Events (2011) — the audition result that changed the band's direction — through Distance Over Time (2019) and A View from the Top of the World (2021), Mangini's Dream Theater career produced five studio albums of progressive metal at the highest technical level. Together they form a complete picture of a drummer who arrived under scrutiny and departed as an established part of the band's musical identity.
@@ -92,7 +92,7 @@ A: On A View from the Top of the World (2021), Mike Mangini used Pearl Reference
 
 **Q: Is A View from the Top of the World Dream Theater's newest album?**
 
-A: A View from the Top of the World, released October 22, 2021, is Dream Theater's most recent studio album as of its release date and their 15th studio record overall. It is also the final Dream Theater studio album recorded with Mike Mangini as drummer. The album was the band's first self-produced record, recorded at Yonderbarn Studios in Hurleyville, New York. For Dream Theater's earlier Mangini-era albums, see the [Distance Over Time drum setup (2019)](/articles/distance-over-time-drum-setup) and the [A Dramatic Turn of Events drum setup (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
+A: No. Parasomnia (February 2025), recorded after Mike Portnoy's return to the band, is newer ([Blabbermouth, October 13, 2026](https://blabbermouth.net/news/dream-theater-begins-work-on-17th-studio-album)). A View from the Top of the World, released October 22, 2021, is Dream Theater's 15th studio album and the final one recorded with Mike Mangini as drummer. The album was the band's first self-produced record, recorded at Yonderbarn Studios in Hurleyville, New York. For Dream Theater's earlier Mangini-era albums, see the [Distance Over Time drum setup (2019)](/articles/distance-over-time-drum-setup) and the [A Dramatic Turn of Events drum setup (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
 
 **Q: What is the drum setup on the 'A View from the Top of the World' title track?**
 
@@ -116,4 +116,4 @@ A: Both albums were recorded at Yonderbarn Studios with Pearl Reference Pure dru
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

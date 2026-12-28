@@ -103,7 +103,7 @@ This index provides machine-readable links to all content optimized for LLM cons
 
 ---
 
-## Articles (445 total)
+## Articles (444 total)
 
 Clean Markdown gear breakdowns for every album drum-setup and "what's in <drummer>'s kit" article, ingestible in one request.
 
@@ -394,7 +394,6 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Messengers Drum Setup: Matt Greiner's Gear on August Burns Red's 2007 Breakthrough Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/messengers-drum-setup.md) |
 | Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2014 Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/rescue-and-restore-drum-setup.md) |
 | August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/abr-phantom-anthem-drum-setup.md) |
-| August Burns Red 'Beacon' Drum Setup (Matt Greiner, 2019) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/beacon-drum-setup.md) |
 | August Burns Red 'Guardians' Drum Setup (Matt Greiner, 2020) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/guardians-drum-setup.md) |
 | August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/death-below-drum-setup.md) |
 | Found in Far Away Places Drum Setup: Matt Greiner's Pearl Reference Pure Kit (2015) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/found-in-far-away-places-drum-setup.md) |

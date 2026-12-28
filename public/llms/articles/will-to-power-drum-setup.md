@@ -56,7 +56,7 @@ Erlandsson's Pearl Reference Pure setup on Will to Power — the same all-maple 
 
 **Explore related content at MetalForge:**
 - [War Eternal drum setup (2014)](/articles/war-eternal-drum-setup) — arc-opening White-Gluz era album
-- [Deceivers drum setup (2022)](/articles/deceivers-drum-setup) — the most recent Arch Enemy studio album
+- [Deceivers drum setup (2022)](/articles/deceivers-drum-setup) — the 2022 studio album
 - [Khaos Legions drum setup (2011)](/articles/khaos-legions-drum-setup) — the closing Gossow-era album
 - [Daniel Erlandsson drum setup](/articles/daniel-erlandsson-drum-setup) — full career gear profile
 - [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson) — full career context
@@ -85,7 +85,7 @@ A: Daniel Erlandsson played drums on Arch Enemy's Will to Power (2017), as he ha
 
 **Q: What are Arch Enemy's biggest albums since 2014?**
 
-A: Arch Enemy's biggest albums since 2014 — the start of the Alissa White-Gluz era — are War Eternal (2014), Will to Power (2017), and Deceivers (2022). Of these, Will to Power is the highest-charting: it reached #3 in Germany and Sweden, #4 in Austria, and charted across more than twenty countries, making it one of the highest-charting melodic death metal albums of the 2010s. War Eternal (2014) introduced White-Gluz and is Arch Enemy's most-streamed album on Spotify, anchored by the title track. Deceivers (2022) is the band's most recent studio album. All three feature drummer Daniel Erlandsson on Pearl Reference Pure drums. For individual album breakdowns: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Deceivers (2022)](/articles/deceivers-drum-setup).
+A: Arch Enemy's biggest albums since 2014 — the start of the Alissa White-Gluz era — are War Eternal (2014), Will to Power (2017), and Deceivers (2022). Of these, Will to Power is the highest-charting: it reached #3 in Germany and Sweden, #4 in Austria, and charted across more than twenty countries, making it one of the highest-charting melodic death metal albums of the 2010s. War Eternal (2014) introduced White-Gluz and is Arch Enemy's most-streamed album on Spotify, anchored by the title track. Deceivers (2022) is the third of the four studio albums Arch Enemy made with White-Gluz; Blood Dynasty followed in March 2025. All three albums listed here feature drummer Daniel Erlandsson on Pearl Reference Pure drums. For individual album breakdowns: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Deceivers (2022)](/articles/deceivers-drum-setup).
 
 **Q: What drum kit did Daniel Erlandsson use on Will to Power?**
 
@@ -97,7 +97,7 @@ A: Will to Power was co-produced by guitarist Michael Amott and drummer Daniel E
 
 **Q: How does Will to Power fit in Arch Enemy's discography?**
 
-A: Will to Power (September 8, 2017) is the second album of Arch Enemy's Alissa White-Gluz era and the band's highest-charting release in that period — #3 in Germany and Sweden, #4 in Austria. It follows War Eternal (2014, the arc-opening White-Gluz debut) and precedes Deceivers (2022, the most recent Arch Enemy studio album). In terms of the band's overall discography, Will to Power sits at the commercial peak: Khaos Legions (2011) charted at #4 in Sweden as the Gossow-era high point, and Will to Power surpassed or matched that performance across multiple markets simultaneously. Drummer Daniel Erlandsson's tenth studio album with Arch Enemy is the band's most globally successful single-release chart performance. Full discography context: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Deceivers (2022)](/articles/deceivers-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
+A: Will to Power (September 8, 2017) is the second album of Arch Enemy's Alissa White-Gluz era and the band's highest-charting release in that period — #3 in Germany and Sweden, #4 in Austria. It follows War Eternal (2014, the arc-opening White-Gluz debut) and precedes Deceivers (2022). In terms of the band's overall discography, Will to Power sits at the commercial peak: Khaos Legions (2011) charted at #4 in Sweden as the Gossow-era high point, and Will to Power surpassed or matched that performance across multiple markets simultaneously. Drummer Daniel Erlandsson's tenth studio album with Arch Enemy is the band's most globally successful single-release chart performance. Full discography context: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Deceivers (2022)](/articles/deceivers-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
 
 ## Related Articles
 
@@ -114,4 +114,4 @@ A: Will to Power (September 8, 2017) is the second album of Arch Enemy's Alissa 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

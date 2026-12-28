@@ -1,6 +1,6 @@
 # Daniel Erlandsson's Drum Setup on Arch Enemy's Deceivers (2022)
 
-> Daniel Erlandsson's drum setup on Arch Enemy's Deceivers (2022) — Arch Enemy's newest studio album, produced by Jacob Hansen at Hansen Studios in Denmark. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the final chapter of the Alissa White-Gluz era arc.
+> Daniel Erlandsson's drum setup on Arch Enemy's Deceivers (2022) — Arch Enemy's eleventh studio album, produced by Jacob Hansen at Hansen Studios in Denmark. Pearl Reference Pure, Sabian AAX/HHX, Pearl Eliminator, and the third of four Alissa White-Gluz era albums.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released August 12, 2022 on Century Media Records, Arch Enemy's eleventh studio album Deceivers is the band's most recent studio recording — the current endpoint of a discography that stretches from Black Earth (1996) to the present day. It is the third and most recent album of the Alissa White-Gluz era, following War Eternal (2014) and Will to Power (2017). It was produced by Jacob Hansen at Hansen Studios in Denmark.
+Released August 12, 2022 on Century Media Records, Arch Enemy's eleventh studio album Deceivers was followed by Blood Dynasty (March 2025, Century Media Records), the band's twelfth. It is the third of four albums of the Alissa White-Gluz era, following War Eternal (2014) and Will to Power (2017). It was produced by Jacob Hansen at Hansen Studios in Denmark.
 
 Deceivers arrived after a five-year gap following Will to Power — the extended recording period shaped in part by the COVID-19 pandemic's impact on the music industry — and the album reflects an Arch Enemy that had spent that time developing material without the pressure of immediate follow-through. The songwriting is dense and ambitious, featuring some of the band's most compositionally varied material: aggressive intensity peaks alongside melodic passages that push the White-Gluz era's melodic ambitions further than previous albums.
 
@@ -49,9 +49,9 @@ Deceivers' compositional variety places the cymbal setup's full range in play ac
 
 ## Deceivers: The Current Arc Closer of Arch Enemy's Studio Discography
 
-Deceivers (August 12, 2022) is where the Arch Enemy studio discography currently ends — the most recent chapter of a career that began in 1995 and has produced eleven studio albums of Gothenburg melodic death metal at consistently high professional level. Daniel Erlandsson's performance on the album is the product of 27 years playing Arch Enemy material: the physical efficiency, compositional intelligence, and technical precision accumulated across that entire span is present in every track, from the full-intensity blast passages of 'Handshake with Hell' through the more measured dynamics of 'One Last Time.'
+Deceivers (August 12, 2022) is no longer where the Arch Enemy studio discography ends — it is the eleventh chapter of a career that began in 1995 and has produced twelve studio albums of Gothenburg melodic death metal at consistently high professional level. Daniel Erlandsson's performance on the album is the product of 27 years playing Arch Enemy material: the physical efficiency, compositional intelligence, and technical precision accumulated across that entire span is present in every track, from the full-intensity blast passages of 'Handshake with Hell' through the more measured dynamics of 'One Last Time.'
 
-The album's compositional range, its tonal sophistication, and the quality of Erlandsson's performance make it the strongest single artistic statement of the White-Gluz era to date.
+The album's compositional range, its tonal sophistication, and the quality of Erlandsson's performance make it the strongest single artistic statement of the White-Gluz era's first three albums.
 
 **Key takeaways for drummers studying this album:**
 - Pearl Reference Pure's 17-year arc as Erlandsson's configuration — stability as a professional philosophy
@@ -68,8 +68,8 @@ The album's compositional range, its tonal sophistication, and the quality of Er
 
 ## Key Facts
 
-- Released August 12, 2022 on Century Media Records — Arch Enemy's most recent studio album
-- Third and final chapter of the Alissa White-Gluz era arc (War Eternal 2014 → Will to Power 2017 → Deceivers 2022)
+- Released August 12, 2022 on Century Media Records — Arch Enemy's eleventh studio album, followed by Blood Dynasty (March 2025)
+- Third of four Alissa White-Gluz era albums (War Eternal 2014 → Will to Power 2017 → Deceivers 2022)
 - Produced by Jacob Hansen at Hansen Studios, Denmark
 - Pearl Reference Pure kit — Daniel Erlandsson's 27-year-established Pearl configuration
 - Sabian AAX/HHX multi-series cymbals
@@ -85,11 +85,11 @@ The album's compositional range, its tonal sophistication, and the quality of Er
 
 **Q: Who played drums on Arch Enemy's Deceivers (2022)?**
 
-A: Daniel Erlandsson played drums on Arch Enemy's Deceivers (2022), as he has on every Arch Enemy studio album since co-founding the band in 1995, except Stigmata (1998), which was recorded by Peter Wildoer during Erlandsson's brief absence. Deceivers was Erlandsson's eleventh studio album with Arch Enemy — the current endpoint of a discography stretching from Black Earth (1996) to the present day. His setup maintained the White-Gluz era configuration that had defined the previous two albums: Pearl Reference Pure kit, Pearl Daniel Erlandsson Signature snare (14" x 5.5"), Sabian AAX/HHX multi-series cymbals, Pearl Eliminator double bass pedal. For Erlandsson's full career gear context: [Daniel Erlandsson drum setup at MetalForge](/articles/daniel-erlandsson-drum-setup) and [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
+A: Daniel Erlandsson played drums on Arch Enemy's Deceivers (2022), as he has on every Arch Enemy studio album since co-founding the band in 1995, except Stigmata (1998), which was recorded by Peter Wildoer during Erlandsson's brief absence. Deceivers is Arch Enemy's eleventh studio album, in a discography that began with Black Earth (1996). His setup maintained the White-Gluz era configuration that had defined the previous two albums: Pearl Reference Pure kit, Pearl Daniel Erlandsson Signature snare (14" x 5.5"), Sabian AAX/HHX multi-series cymbals, Pearl Eliminator double bass pedal. For Erlandsson's full career gear context: [Daniel Erlandsson drum setup at MetalForge](/articles/daniel-erlandsson-drum-setup) and [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
 
 **Q: What is Arch Enemy's newest album?**
 
-A: Arch Enemy's newest album is Deceivers, released August 12, 2022 on Century Media Records. It is the band's eleventh studio album and the third and most recent release of the Alissa White-Gluz era, following War Eternal (2014) and Will to Power (2017). Deceivers was produced by Jacob Hansen at Hansen Studios in Denmark. Drummer Daniel Erlandsson recorded the album on his Pearl Reference Pure kit with Sabian AAX/HHX cymbals and Pearl Eliminator double bass pedal. For the album-by-album White-Gluz era breakdown: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
+A: Arch Enemy's newest album is Blood Dynasty, the band's twelfth studio album, released in March 2025 on Century Media Records. Deceivers, released August 12, 2022 on Century Media Records, is the eleventh studio album and the third of four with Alissa White-Gluz, following War Eternal (2014) and Will to Power (2017). Deceivers was produced by Jacob Hansen at Hansen Studios in Denmark. Drummer Daniel Erlandsson recorded Deceivers on his Pearl Reference Pure kit with Sabian AAX/HHX cymbals and Pearl Eliminator double bass pedal. For the album-by-album White-Gluz era breakdown: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
 
 **Q: What drum kit did Daniel Erlandsson use on Deceivers?**
 
@@ -99,9 +99,9 @@ A: Daniel Erlandsson used his Pearl Reference Pure kit on Deceivers (2022) — t
 
 A: Deceivers (2022) is the most compositionally mature and tonally sophisticated of the three Alissa White-Gluz era Arch Enemy albums. War Eternal (2014) introduced Alissa White-Gluz, with 'War Eternal' becoming the band's most-streamed Spotify track. Will to Power (2017) was the commercial peak — Top 5 in Germany, Sweden, and Austria. Deceivers arrived five years later, after extended development time, and the songwriting reflects it: denser, more varied compositional material with Daniel Erlandsson's most compositionally aware studio performance. The production is the most nuanced of the three. For individual breakdowns: [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
 
-**Q: What is the significance of Deceivers closing the White-Gluz era arc?**
+**Q: What is the significance of Deceivers in the White-Gluz era arc?**
 
-A: Deceivers (August 12, 2022) closes the Alissa White-Gluz era arc that began with War Eternal (2014) — an eight-year, three-album span during which Arch Enemy maintained its global headlining status and continued the trajectory of one of melodic death metal's most sustained commercial careers. For Daniel Erlandsson, Deceivers represents the current endpoint of a 27-year run as Arch Enemy's drummer: eleven studio albums, from the raw Gothenburg death metal of Black Earth (1996) through the polished modern production of Deceivers, across multiple vocalist configurations and multiple shifts in the band's global profile. The arc from Khaos Legions (2011) through Deceivers (2022) documents a full decade of the White-Gluz era: [Khaos Legions](/articles/khaos-legions-drum-setup) · [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
+A: Deceivers (August 12, 2022) is the third of four albums in the Alissa White-Gluz era arc that began with War Eternal (2014) — an eight-year, three-album span to that point, before Blood Dynasty followed in March 2025, during which Arch Enemy maintained its global headlining status and continued the trajectory of one of melodic death metal's most sustained commercial careers. For Daniel Erlandsson, Deceivers came 27 years into his run as Arch Enemy's drummer: a discography running from the raw Gothenburg death metal of Black Earth (1996) through the polished modern production of Deceivers, across multiple vocalist configurations and multiple shifts in the band's global profile. The arc from Khaos Legions (2011) through Deceivers (2022) documents a full decade of the White-Gluz era: [Khaos Legions](/articles/khaos-legions-drum-setup) · [War Eternal (2014)](/articles/war-eternal-drum-setup) · [Will to Power (2017)](/articles/will-to-power-drum-setup) · [Daniel Erlandsson drummer profile](/drummer/daniel-erlandsson).
 
 ## Related Articles
 
@@ -118,4 +118,4 @@ A: Deceivers (August 12, 2022) closes the Alissa White-Gluz era arc that began w
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

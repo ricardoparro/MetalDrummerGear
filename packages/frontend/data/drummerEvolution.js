@@ -12993,6 +12993,9 @@ export const DRUMMER_EVOLUTION = {
         description: 'Scott Travis joined Judas Priest in 1989, replacing Dave Holland, and immediately transformed the band\'s sound. Within months he was in the studio recording Painkiller (1990), an album so fast and technically demanding that it redefined what heavy metal drumming could be. His Tama Artstar II kit — birch shells chosen for aggressive attack and focused tone — cut through Priest\'s wall of guitars at speeds that seemed beyond human capability. The double 22"x16" bass drums, tuned tight and punchy, produced the machine-gun articulation that made the Painkiller title track arguably metal\'s greatest drum intro. He carried the same Tama rig through Jugulator (1997), Priest\'s heavier, more industrial-leaning experiment with Tim "Ripper" Owens on vocals.',
         albums: ['Painkiller (1990)', 'Jugulator (1997)'],
         tours: ['Painkiller World Tour 1990–1991', 'Jugulator Tour 1997–1998'],
+        evidence: [
+          { label: 'Invisible Oranges · Scott Travis on recording Painkiller at Studio Miraval and the one sampled snare (interview by Avinash Mittur, September 2020)', url: 'https://www.invisibleoranges.com/the-making-of-judas-priest-painkiller/' },
+        ],
         image: null,
 
         gear: {
@@ -13032,6 +13035,12 @@ export const DRUMMER_EVOLUTION = {
             notes: 'Standard Remo configuration for touring durability and attack.',
             change: null,
           },
+          electronics: {
+            item: 'Sampled snare on "A Touch of Evil" only (studio, 1990)',
+            details: 'No drum sound replacement on the rest of Painkiller; trigger and sample hardware not documented',
+            notes: 'Looking back on the 1990 Studio Miraval sessions in a September 2020 Invisible Oranges interview, Travis recalled that the only drum sound sampled and fattened on Painkiller was the snare on "A Touch of Evil" — the band wanted a thicker, Def Leppard-style snare for that slower song. He added that the early triggering did not catch every stroke, so ghost notes and a few notes of his fills in the song\'s halftime breakdown went missing. The rest of the album is the acoustic kit as played. The interview does not name the trigger, the sample source or any drum brand.',
+            change: CHANGE_TYPES.NEW,
+          },
         },
 
         estimatedCost: {
@@ -13043,6 +13052,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Joined Judas Priest in 1989, replacing Dave Holland — the only American in the band\'s history',
           'Painkiller (1990) set the technical benchmark for speed metal drumming',
+          'Painkiller studio drums (1990): no sound replacement except a sampled, fattened snare on "A Touch of Evil", per Travis in 2020',
           'Double 22"x16" bass drums with independent pedals — no linked double pedal',
           'Jugulator (1997) — heavier, industrial-leaning record with Tim "Ripper" Owens on vocals',
         ],

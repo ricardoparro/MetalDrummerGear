@@ -1,6 +1,6 @@
 # Amon Amarth "The Great Heathen Army" Drum Setup (Jocke Wallgren, 2022)
 
-> Complete breakdown of Jocke Wallgren's drum performance on Amon Amarth's Grammis-nominated The Great Heathen Army (2022). Pearl Reference Pure, Zildjian A Custom & K Custom cymbals, and the refined double-bass-and-groove hybrid behind the band's most recent studio album.
+> Complete breakdown of Jocke Wallgren's drum performance on Amon Amarth's Grammis-nominated The Great Heathen Army (2022). Pearl Reference Pure, Zildjian A Custom & K Custom cymbals, and the refined double-bass-and-groove hybrid behind the band's twelfth studio album.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Jocke Wallgren](/llms/drummers/jocke-wallgren.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released August 5, 2022 on Metal Blade Records, "The Great Heathen Army" is Amon Amarth's most recent studio album and, as of this writing, the current end point of Jocke Wallgren's studio discography with the band, which began with his debut on Berserker (2019) — Jomsviking (2016) was recorded by session drummer Tobias Gustafsson before Wallgren joined the band that year. Produced by Andy Sneap at Backstage Productions in Derbyshire, England, the album debuted at #1 in Germany and reached #2 on the UK Rock & Metal Albums Chart, among the strongest chart showings of the band's career.
+Released August 5, 2022 on Metal Blade Records, "The Great Heathen Army" is Amon Amarth's twelfth studio album and the second chapter of Jocke Wallgren's studio discography with the band, which began with his debut on Berserker (2019) — Jomsviking (2016) was recorded by session drummer Tobias Gustafsson before Wallgren joined the band that year. It was followed by The Allfather Awakens (October 2026, Metal Blade Records), also recorded with Wallgren on drums. Produced by Andy Sneap at Backstage Productions in Derbyshire, England, the album debuted at #1 in Germany and reached #2 on the UK Rock & Metal Albums Chart, among the strongest chart showings of the band's career.
 
 Where Berserker pushed toward extended blast-beat extremity in its title track, The Great Heathen Army pulls back toward a more refined hybrid of driving double-bass work and pure groove — Kerrang! described the record as "a step back towards their melodic death metal origins," and that shift is audible directly in Wallgren's playing. The gallop patterns are tighter and more controlled, the dynamic contrast between verse and chorus is sharper, and the blast-beat sections that do appear are used more surgically than on the prior record.
 
@@ -51,11 +51,11 @@ The hi-hat work carries particular importance on tracks like "Get in the Ring," 
 
 ## The Great Heathen Army: Closing the Arc on Wallgren's Most Composed Performance
 
-The Great Heathen Army closes out — as of this writing — Jocke Wallgren's studio discography with Amon Amarth, an arc that runs from his studio debut on Berserker (2019) to this, the band's most recent and most chart-successful record (Jomsviking (2016) predates his tenure, recorded by session drummer Tobias Gustafsson before Wallgren joined as touring drummer that year). Where Berserker showcased Wallgren's capacity for blast-beat extremity, The Great Heathen Army shows the other half of his range: composed, precisely controlled groove built on half a decade of experience in Amon Amarth's drum chair.
+The Great Heathen Army closes the first arc of Jocke Wallgren's studio discography with Amon Amarth, one that runs from his studio debut on Berserker (2019) to this record (Jomsviking (2016) predates his tenure, recorded by session drummer Tobias Gustafsson before Wallgren joined as touring drummer that year). It was followed by The Allfather Awakens (October 2026, Metal Blade Records), also recorded with Wallgren on drums. Where Berserker showcased Wallgren's capacity for blast-beat extremity, The Great Heathen Army shows the other half of his range: composed, precisely controlled groove built on half a decade of experience in Amon Amarth's drum chair.
 
 The gear tells the same story of refinement rather than reinvention:
 
-- **Pearl Reference Pure**: Unchanged across both Wallgren-era studio albums, now played with a more surgical, composed touch
+- **Pearl Reference Pure**: Unchanged across Berserker and The Great Heathen Army, now played with a more surgical, composed touch
 - **Zildjian A Custom & K Custom**: The same established hybrid cymbal setup carried through from Berserker — matching the album's pull back toward Amon Amarth's melodic core
 - **Pearl Demon Drive Double Pedal**: The same pedal that carried Berserker's blast-beat sections, here supporting tighter, riff-locked double-kick bursts instead
 
@@ -69,14 +69,14 @@ For deeper exploration:
 
 ## Key Facts
 
-- Amon Amarth's most recent studio album, released August 5, 2022 on Metal Blade Records
-- Closes out Jocke Wallgren's studio discography arc: Berserker → The Great Heathen Army (he joined during the Jomsviking touring cycle in 2016)
+- Amon Amarth's twelfth studio album, released August 5, 2022 on Metal Blade Records — followed by The Allfather Awakens (October 2026)
+- Second album of Jocke Wallgren's studio discography with the band: Berserker → The Great Heathen Army → The Allfather Awakens (he joined during the Jomsviking touring cycle in 2016)
 - Produced by Andy Sneap at Backstage Productions, Derbyshire, England
 - Debuted #1 in Germany; peaked #2 on the UK Rock & Metal Albums Chart
 - Nominated for a 2023 Grammis Award (Sweden's Grammy equivalent) — Hard Rock/Metal Of The Year
 - Refined double-bass-and-groove hybrid replaces Berserker's extended blast-beat extremity
 - Pearl Reference Pure kit and Zildjian A Custom & K Custom cymbals — Wallgren's most evolved touring configuration
-- Same Pearl Reference Pure configuration across both Wallgren-era studio albums
+- Same Pearl Reference Pure configuration across Berserker and The Great Heathen Army
 - Double 22" x 18" bass drums used for tighter, more surgical double-kick work than Berserker's extended blasts
 - Maple shell construction balances gallop-section attack with warmth for the album's more melodic verses
 - Four-tom fills more deliberately placed, reflecting the record's pull toward composed restraint
@@ -91,7 +91,7 @@ A: Jocke Wallgren recorded The Great Heathen Army (2022) on the same Pearl Refer
 
 **Q: Was The Great Heathen Army nominated for a Grammy?**
 
-A: The Great Heathen Army was nominated for a 2023 Grammis Award — Sweden's own award show, widely described as the country's equivalent of the Grammy Awards — in the Hard Rock/Metal Of The Year category. It is not a nomination in the US Grammy Awards' Best Metal Performance category, but it is a significant mainstream recognition for a melodic death metal record and underscores the album's critical standing as Amon Amarth's most recent studio release.
+A: The Great Heathen Army was nominated for a 2023 Grammis Award — Sweden's own award show, widely described as the country's equivalent of the Grammy Awards — in the Hard Rock/Metal Of The Year category. It is not a nomination in the US Grammy Awards' Best Metal Performance category, but it is a significant mainstream recognition for a melodic death metal record and underscores the album's critical standing. Amon Amarth have since released The Allfather Awakens (October 2026, Metal Blade Records), also with Wallgren.
 
 **Q: What cymbals does Jocke Wallgren play on The Great Heathen Army?**
 
@@ -114,4 +114,4 @@ A: Where Berserker's title track pushed into extended blast-beat extremity, The 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

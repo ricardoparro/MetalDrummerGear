@@ -11055,7 +11055,7 @@ This guide breaks down the technique, gear, and practice approach behind Wallgre
       },
       {
         question: "When did Jocke Wallgren join Amon Amarth?",
-        answer: "Wallgren joined Amon Amarth as touring drummer in 2016, replacing longtime drummer Fredrik Andersson; session drummer Tobias Gustafsson recorded Jomsviking (2016) just before Wallgren joined. Wallgren made his studio debut on Berserker (2019) and has since recorded The Great Heathen Army (2022) with the band."
+        answer: "Wallgren joined Amon Amarth as touring drummer in 2016, replacing longtime drummer Fredrik Andersson; session drummer Tobias Gustafsson recorded Jomsviking (2016) just before Wallgren joined. Wallgren made his studio debut on Berserker (2019) and has since recorded The Great Heathen Army (2022) and The Allfather Awakens (2026) with the band."
       },
       {
         question: "What Amon Amarth albums should I study for drumming?",

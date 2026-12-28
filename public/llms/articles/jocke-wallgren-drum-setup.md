@@ -76,7 +76,7 @@ For deeper exploration:
 
 ## Key Facts
 
-- Amon Amarth drummer since 2016 — joined ahead of the Jomsviking tour, two studio albums in (studio debut: Berserker, 2019)
+- Amon Amarth drummer since 2016 — joined ahead of the Jomsviking tour, three studio albums in (studio debut: Berserker, 2019)
 - Pearl Reference Pure kit — maple shell construction for attack, clarity, and power at arena volumes
 - Zildjian A Custom & K Custom cymbals throughout his Amon Amarth tenure — bright attack paired with dark, complex overtones for melodic death metal
 - Pearl Demon Drive double bass pedal — adjustable-cam chain-drive action for sustained gallop and blast patterns across full live sets
@@ -125,4 +125,4 @@ A: Amon Amarth's drum style is built on the double-bass gallop — a three-note 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

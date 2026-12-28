@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/jocke-wallgren"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-28"
 ---
 
 # Jocke Wallgren — Drum Kit & Gear Setup
@@ -71,13 +71,14 @@ Jocke Wallgren's drumming style emphasizes power, groove, and consistency. His a
 **Albums:**
 
 - **Amon Amarth - Berserker** (2019, Metal Blade) — Studio debut with Amon Amarth
-- **Amon Amarth - The Great Heathen Army** (2022, Metal Blade) — Most recent studio album
+- **Amon Amarth - The Great Heathen Army** (2022, Metal Blade)
+- **Amon Amarth - The Allfather Awakens** (2026, Metal Blade)
 
 **Tours:**
 
 - **Jomsviking World Tour** (2016-2017) — First major touring cycle with Amon Amarth
 - **Berserker World Tour** (2019-2020) — Extensive international touring
-- **The Great Heathen Army Tour** (2022-2023) — Current touring cycle
+- **The Great Heathen Army Tour** (2022-2023)
 - **Major Festivals** (2016-present) — Wacken, Download, Hellfest appearances
 
 ## Band History
@@ -216,4 +217,4 @@ Dated brand-endorsement timeline: [Jocke Wallgren's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

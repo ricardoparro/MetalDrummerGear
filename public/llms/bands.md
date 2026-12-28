@@ -19,7 +19,7 @@ Amon Amarth, formed in 1992 in Tumba, Sweden, is one of the most successful melo
 - Tobias Gustafsson — 2015-2016 (Session drummer only; recorded Jomsviking (2016) but never became a full member)
 - Jocke Wallgren — 2016-present (Joined as touring drummer in 2016, made a permanent member that September)
 
-**Key releases:** Once Sent from the Golden Hall (1998), The Avenger (1999), The Crusher (2001), Versus the World (2002), Fate of Norns (2004), With Oden on Our Side (2006), Twilight of the Thunder God (2008), Surtur Rising (2011), Deceiver of the Gods (2013), Jomsviking (2016), Berserker (2019), The Great Heathen Army (2022)
+**Key releases:** Once Sent from the Golden Hall (1998), The Avenger (1999), The Crusher (2001), Versus the World (2002), Fate of Norns (2004), With Oden on Our Side (2006), Twilight of the Thunder God (2008), Surtur Rising (2011), Deceiver of the Gods (2013), Jomsviking (2016), Berserker (2019), The Great Heathen Army (2022), The Allfather Awakens (2026)
 
 **FAQ:**
 - **Who is the drummer for Amon Amarth?** Jocke Wallgren has been Amon Amarth's drummer since 2016, becoming a permanent member that September.

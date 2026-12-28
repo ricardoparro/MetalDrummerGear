@@ -2203,7 +2203,8 @@ export const bands = {
       { title: "Deceiver of the Gods", year: 2013, drummer: "fredrik-andersson" },
       { title: "Jomsviking", year: 2016, drummer: "tobias-gustafsson", notes: "Session drummer; Andersson had departed and Wallgren had not yet joined" },
       { title: "Berserker", year: 2019, drummer: "jocke-wallgren" },
-      { title: "The Great Heathen Army", year: 2022, drummer: "jocke-wallgren" }
+      { title: "The Great Heathen Army", year: 2022, drummer: "jocke-wallgren" },
+      { title: "The Allfather Awakens", year: 2026, drummer: "jocke-wallgren" }
     ],
     relatedBands: ["opeth"],
     sameAs: [
@@ -2221,7 +2222,9 @@ export const bands = {
       "https://en.wikipedia.org/wiki/Amon_Amarth",
       "https://en.wikipedia.org/wiki/Amon_Amarth_discography",
       "https://en.wikipedia.org/wiki/Martin_Lopez",
-      "https://en.wikipedia.org/wiki/Jomsviking_(album)"
+      "https://en.wikipedia.org/wiki/Jomsviking_(album)",
+      "https://blabbermouth.net/news/amon-amarth-announces-new-album-the-allfather-awakens-shares-gjallarhorn-single",
+      "https://blabbermouth.net/news/amon-amarths-new-album-the-allfather-awakens-lands-on-global-charts"
     ],
   },
   angra: {

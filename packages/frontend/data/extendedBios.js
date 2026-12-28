@@ -3213,7 +3213,8 @@ Daray's drumming combines extreme speed and technical precision with theatrical 
           { name: 'Vader - XXV', year: 2008, label: 'Regain', note: 'Anniversary album' },
           { name: 'Dimmu Borgir - Abrahadabra', year: 2010, label: 'Nuclear Blast', note: 'Full orchestra production' },
           { name: 'Dimmu Borgir - Forces of the Northern Night', year: 2017, label: 'Nuclear Blast', note: 'Live with orchestra' },
-          { name: 'Dimmu Borgir - Eonian', year: 2018, label: 'Nuclear Blast', note: 'Most recent studio album' }
+          { name: 'Dimmu Borgir - Eonian', year: 2018, label: 'Nuclear Blast', note: 'Studio album' },
+          { name: 'Dimmu Borgir - Grand Serpent Rising', year: 2026, label: 'Nuclear Blast', note: 'Released 22 May 2026' }
         ],
         tours: [
           { name: 'Wacken Open Air', year: 'Multiple years', note: 'Major European festival appearances' },

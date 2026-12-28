@@ -617,7 +617,8 @@ export const bands = {
       { title: "Volume 8: The Threat Is Real", year: 1998, drummer: "charlie-benante" },
       { title: "We've Come for You All", year: 2003, drummer: "charlie-benante" },
       { title: "Worship Music", year: 2011, drummer: "charlie-benante", notes: "First album with Joey Belladonna since 1990's Persistence of Time" },
-      { title: "For All Kings", year: 2016, drummer: "charlie-benante" }
+      { title: "For All Kings", year: 2016, drummer: "charlie-benante" },
+      { title: "Cursum Perficio", year: 2026, drummer: "charlie-benante", notes: "Twelfth studio album; first since For All Kings (2016)" }
     ],
     relatedBands: ["metallica", "slayer", "megadeth", "pantera"],
     sameAs: [
@@ -627,16 +628,18 @@ export const bands = {
       "https://www.wikidata.org/wiki/Q188836"
     ],
     faq: [
-      { q: "Who is the drummer for Anthrax?", a: "Charlie Benante has been Anthrax's drummer since September 1983, appearing on every album from Fistful of Metal (1984) to the present, including the upcoming Cursum Perficio (2026)." },
+      { q: "Who is the drummer for Anthrax?", a: "Charlie Benante has been Anthrax's drummer since September 1983, appearing on every album from Fistful of Metal (1984) to the present, through Cursum Perficio (2026)." },
       { q: "Who played drums for Anthrax before Charlie Benante?", a: "Before Benante joined in 1983, Anthrax had two earlier drummers during the band's 1981-1983 formative period: original drummer Dave Weiss, followed by Greg D'Angelo, who appeared on the 'Soldiers of Metal' single." },
       { q: "Why did Anthrax have two different eras with different singers?", a: "Joey Belladonna fronted Anthrax's classic thrash lineup from 1984 until being fired in 1992. He was replaced by John Bush of Armored Saint, who sang on the band's 1990s and early-2000s albums. Belladonna returned for touring in 2005 and rejoined permanently in 2010, singing on Worship Music (2011) onward." },
-      { q: "Is Anthrax releasing new music in 2026?", a: "Yes. Anthrax's twelfth studio album, Cursum Perficio, is scheduled for release on September 18, 2026 — its first new album in a decade, following For All Kings (2016)." }
+      { q: "Is Anthrax releasing new music in 2026?", a: "Yes. Anthrax's twelfth studio album, Cursum Perficio, was released on September 18, 2026, on Megaforce in the U.S. and Nuclear Blast in Europe. It is the band's first studio album since For All Kings (2016)." }
     ],
     sources: [
       "https://en.wikipedia.org/wiki/Anthrax_(American_band)",
       "https://en.wikipedia.org/wiki/List_of_Anthrax_members",
       "https://en.wikipedia.org/wiki/Stomp_442",
-      "https://ultimateclassicrock.com/anthrax-new-album-new-song-2026/"
+      "https://ultimateclassicrock.com/anthrax-new-album-new-song-2026/",
+      "https://blabbermouth.net/news/watch-anthrax-plays-intimate-club-show-at-west-hollywoods-roxy",
+      "https://www.billboard.com/pro/anthrax-cursum-perficio-number-1-top-hard-rock-albums/"
     ],
   },
   korn: {

@@ -54,13 +54,13 @@ A: Martin Lopez departed Opeth in 2006 due to health issues, including panic dis
 
 ## Soen Era / Progressive Metal Reinvention (2010–Present)
 
-**Albums:** Soen — Cognitive (2012), Lykaia (2017), Memorial (2024)
+**Albums:** Soen — Cognitive (2012), Lykaia (2017), Memorial (2023)
 **Style:** Mature, song-first philosophy built around a boutique Noble & Cooley kit; continued jazz-informed musicality
 
-After several years away from recording, Lopez returned in 2010 to co-found Soen alongside bassist Steve Di Giorgio, creating a new vehicle for his progressive vision. Across Cognitive (2012), Lykaia (2017), and subsequent albums through Memorial (2024), he has continued to showcase the dynamic, jazz-informed musicality that distinguished his Opeth work, now built around a boutique Noble & Cooley kit and a mature, song-first philosophy that prioritizes feel over technical display.
+After several years away from recording, Lopez returned in 2010 to co-found Soen alongside bassist Steve Di Giorgio, creating a new vehicle for his progressive vision. Across Cognitive (2012), Lykaia (2017), and subsequent albums through Memorial (2023), he has continued to showcase the dynamic, jazz-informed musicality that distinguished his Opeth work, now built around a boutique Noble & Cooley kit and a mature, song-first philosophy that prioritizes feel over technical display.
 
 **Q: What did Martin Lopez do after leaving Opeth?**
-A: After several years away from recording, Martin Lopez returned in 2010 to co-found the progressive metal band Soen alongside bassist Steve Di Giorgio. Soen has released albums including Cognitive (2012), Lykaia (2017), and Memorial (2024), continuing Lopez's dynamic, jazz-informed approach in a new musical context.
+A: After several years away from recording, Martin Lopez returned in 2010 to co-found the progressive metal band Soen alongside bassist Steve Di Giorgio. Soen has released albums including Cognitive (2012), Lykaia (2017), and Memorial (2023), continuing Lopez's dynamic, jazz-informed approach in a new musical context.
 
 ---
 

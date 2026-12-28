@@ -10206,8 +10206,8 @@ export const DRUMMER_EVOLUTION = {
         years: '2010-Present',
         startYear: 2010,
         endYear: 2026,
-        description: 'After several years away from recording, Lopez returned in 2010 to co-found Soen alongside bassist Steve Di Giorgio, creating a new vehicle for his progressive vision. Across Cognitive (2012), Lykaia (2017), and subsequent albums through Memorial (2024), Lopez has continued to showcase the dynamic, jazz-informed musicality that distinguished his Opeth work, now built around a Noble & Cooley kit and a mature, song-first philosophy that prioritizes feel over technical display.',
-        albums: ['Soen: Cognitive (2012)', 'Soen: Lykaia (2017)', 'Soen: Memorial (2024)'],
+        description: 'After several years away from recording, Lopez returned in 2010 to co-found Soen alongside bassist Steve Di Giorgio, creating a new vehicle for his progressive vision. Across Cognitive (2012), Lykaia (2017), and subsequent albums through Memorial (2023), Lopez has continued to showcase the dynamic, jazz-informed musicality that distinguished his Opeth work, now built around a Noble & Cooley kit and a mature, song-first philosophy that prioritizes feel over technical display.',
+        albums: ['Soen: Cognitive (2012)', 'Soen: Lykaia (2017)', 'Soen: Memorial (2023)'],
         tours: ['Soen World Tours 2012-Present'],
         image: null,
 
@@ -10260,7 +10260,7 @@ export const DRUMMER_EVOLUTION = {
           'Co-founded Soen (2010) with bassist Steve Di Giorgio after recovering from health issues',
           'Switched to Noble & Cooley — a boutique American kit reflecting his mature aesthetic',
           'Switched to Zildjian K Series cymbals for a darker, more complex tone, ending his Sabian endorsement from the Opeth years',
-          'Cognitive (2012) through Memorial (2024) showcase continued progressive evolution',
+          'Cognitive (2012) through Memorial (2023) showcase continued progressive evolution',
           'Maintains jazz-informed, song-first philosophy established during the Opeth years',
           'Recognized as one of progressive metal\'s most musically tasteful drummers',
         ],
@@ -10284,7 +10284,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What did Martin Lopez do after leaving Opeth?',
-        a: 'After several years away from recording, Martin Lopez returned in 2010 to co-found the progressive metal band Soen alongside bassist Steve Di Giorgio. Soen has released albums including Cognitive (2012), Lykaia (2017), and Memorial (2024), continuing Lopez\'s dynamic, jazz-informed approach in a new musical context.',
+        a: 'After several years away from recording, Martin Lopez returned in 2010 to co-found the progressive metal band Soen alongside bassist Steve Di Giorgio. Soen has released albums including Cognitive (2012), Lykaia (2017), and Memorial (2023), continuing Lopez\'s dynamic, jazz-informed approach in a new musical context.',
       },
     ],
 

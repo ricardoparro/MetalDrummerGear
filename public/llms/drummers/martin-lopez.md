@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Noble"
 profile_url: "https://metalforge.io/drummer/martin-lopez"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-28"
 ---
 
 # Martin Lopez — Drum Kit & Gear Setup
@@ -56,7 +56,8 @@ Lopez's tenure with Opeth spanned some of the band's most critically acclaimed a
 - **2012** — Released "Cognitive" with Soen, debut album
 - **2017** — Released "Lykaia" with Soen, critical acclaim
 - **2021** — Released "Imperial" with Soen, continued evolution
-- **2024** — Released "Memorial" with Soen, latest album
+- **2023** — Released "Memorial" with Soen
+- **2026** — Released "Reliance" with Soen (16 January 2026)
 
 ## Style & Influences
 
@@ -90,7 +91,8 @@ Martin Lopez's drumming style is characterized by exceptional dynamics, jazz-inf
 - **Soen - Lykaia** (2017, UDR) — Critical acclaim
 - **Soen - Lotus** (2019, Silver Lining) — Continued evolution
 - **Soen - Imperial** (2021, Silver Lining) — Mature sound
-- **Soen - Memorial** (2024, Silver Lining) — Latest release
+- **Soen - Memorial** (2023, Silver Lining) — Sixth studio album
+- **Soen - Reliance** (2026, Silver Lining) — Seventh studio album
 
 **Tours:**
 
@@ -253,4 +255,4 @@ Dated brand-endorsement timeline: [Martin Lopez's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

@@ -6521,7 +6521,8 @@ Lopez's tenure with Opeth spanned some of the band's most critically acclaimed a
           { year: '2012', event: 'Released "Cognitive" with Soen, debut album' },
           { year: '2017', event: 'Released "Lykaia" with Soen, critical acclaim' },
           { year: '2021', event: 'Released "Imperial" with Soen, continued evolution' },
-          { year: '2024', event: 'Released "Memorial" with Soen, latest album' }
+          { year: '2023', event: 'Released "Memorial" with Soen' },
+          { year: '2026', event: 'Released "Reliance" with Soen (16 January 2026)' }
         ]
       },
       styleAndInfluences: {
@@ -6555,7 +6556,8 @@ Lopez's tenure with Opeth spanned some of the band's most critically acclaimed a
           { name: 'Soen - Lykaia', year: 2017, label: 'UDR', note: 'Critical acclaim' },
           { name: 'Soen - Lotus', year: 2019, label: 'Silver Lining', note: 'Continued evolution' },
           { name: 'Soen - Imperial', year: 2021, label: 'Silver Lining', note: 'Mature sound' },
-          { name: 'Soen - Memorial', year: 2024, label: 'Silver Lining', note: 'Latest release' }
+          { name: 'Soen - Memorial', year: 2023, label: 'Silver Lining', note: 'Sixth studio album' },
+          { name: 'Soen - Reliance', year: 2026, label: 'Silver Lining', note: 'Seventh studio album' }
         ],
         tours: [
           { name: 'Opeth World Tours', year: '1997-2006', note: 'Extensive touring during Opeth era' },

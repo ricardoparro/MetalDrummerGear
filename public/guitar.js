@@ -65,15 +65,55 @@ document.addEventListener('DOMContentLoaded', () => {
   const cards = [...container.children];
   const genres = [...document.querySelectorAll('.chips button')];
   const fold = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  // Freeze each original haystack before adding a visible match. A previous
+  // result must never make a subsequent search match the label itself.
+  const entries = cards.map(card => {
+    const keywords = card.dataset.keywords;
+    const text = fold(card.textContent + ' ' + keywords);
+    const genre = card.querySelector('em');
+    const tags = genre.textContent.split(' / ');
+    const hint = document.createElement('small');
+    hint.className = 'rig-match';
+    hint.hidden = true;
+    genre.after(hint);
+    let fields = [];
+    try {
+      // Slice before folding. Normalization can change character offsets.
+      const spans = JSON.parse(card.dataset.rigSpans || '[]');
+      fields = spans.map(([start, end, label]) => {
+        if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 ||
+            start >= end || end > keywords.length || typeof label !== 'string') {
+          throw new Error('Invalid gear span');
+        }
+        return { text: fold(keywords.slice(start, end)), label };
+      });
+    } catch {
+      // An older card can still be searched without a hint.
+    }
+    return { card, text, tags, fields, hint };
+  });
+  function matchLabel(text, fields, term, at) {
+    // A conservative cue only. Ambiguous, numeric and partial matches
+    // retain the same search results without singling out one setup.
+    if (term.length < 3 || !/\p{L}/u.test(term) || text.indexOf(term, at + 1) !== -1) return '';
+    const field = fields.find(f => f.text.includes(term));
+    if (!field) return '';
+    const inside = /[\p{L}\p{N}_+#-]/u;
+    if (inside.test(text.charAt(at - 1)) || inside.test(text.charAt(at + term.length))) return '';
+    return 'Match in ' + field.label;
+  }
   let selected = '';
   function filter() {
     const term = fold(search.value);
     let count = 0;
-    for (const card of cards) {
-      const match = fold(card.textContent + ' ' + card.dataset.keywords).includes(term);
-      const tags = card.querySelector('em').textContent.split(' / ');
+    for (const { card, text, tags, fields, hint } of entries) {
+      const at = text.indexOf(term);
+      const match = at !== -1;
       card.hidden = !match || !!(strings.value && card.dataset.strings !== strings.value)
         || !!(selected && !tags.includes(selected));
+      const label = card.hidden ? '' : matchLabel(text, fields, term, at);
+      hint.hidden = !label;
+      if (hint.textContent !== label) hint.textContent = label;
       if (!card.hidden) count++;
     }
     for (const chip of genres) chip.setAttribute('aria-pressed', String(chip.textContent === selected));

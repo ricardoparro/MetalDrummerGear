@@ -25,10 +25,30 @@ function portrait(g, large = false) {
   </span>`;
 }
 
-function card(g) {
-  const history = rigs[g.slug].flatMap(r => [r.year, r.title, ...Object.values(r.gear)]);
+function card(g, searchable = false) {
+  // Index only the dated equipment spans within the existing keywords.
+  // Titles, years and signature specs still match but carry no gear label.
+  const history = [];
+  const spans = [];
+  let offset = 0;
+  function add(value, label) {
+    const text = String(value ?? '');
+    history.push(text);
+    if (searchable && label && text) spans.push([offset, offset + text.length, label]);
+    offset += text.length + 1;
+  }
+  for (const { year, title, context, gear } of rigs[g.slug]) {
+    add(year);
+    add(title);
+    const dated = Number.isInteger(year) && year >= 1900 && year < 2100
+      && ['Studio', 'Live', 'Interview'].includes(context);
+    for (const [group, value] of Object.entries(gear)) {
+      add(value, dated && group ? `${year} · ${context} · ${group}` : null);
+    }
+  }
   const keywords = [...history, g.model, g.pickups, g.focus, g.lesson, g.strings + ' strings', g.scale + '″'].join(' ');
-  return `<a class="card" href="${href(g)}" data-strings="${g.strings}" data-keywords="${escape(keywords)}">
+  const index = searchable ? ` data-rig-spans="${escape(JSON.stringify(spans))}"` : '';
+  return `<a class="card" href="${href(g)}" data-strings="${g.strings}" data-keywords="${escape(keywords)}"${index}>
     ${portrait(g)}
     <div><h2>${escape(g.name)}</h2>
       <span class="band">${escape(g.band)}</span>
@@ -68,7 +88,7 @@ function directory() {
     </div>
     <div class="count"><span role="status">Showing ${artists.length} guitarists</span>
       <button id="clear" hidden>Clear filters</button><a href="#compare">Compare guitars ↓</a></div>
-    <div class="cards">${artists.map(card).join('')}</div>
+    <div class="cards">${artists.map(g => card(g, true)).join('')}</div>
     </section>
     <section class="panel" id="compare"><h2>Compare guitars</h2>
     <p>Longer scales increase string tension at the same tuning and gauge. Compare signature models and pickup layouts side by side.</p>
@@ -124,7 +144,7 @@ function profile(g, ssrLinks) {
       <a href="/bpm">Open the BPM tool →</a></section>
     </div></div>
     </article>
-    <section><h2>More guitarists</h2><div class="cards">${others.map(card).join('')}</div>
+    <section><h2>More guitarists</h2><div class="cards">${others.map(other => card(other)).join('')}</div>
       <a href="/guitar#compare">Compare all guitars →</a>
     </section>${credits([g, ...others])}`;
 }
@@ -166,13 +186,13 @@ export function renderGuitar(g) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>${escape(title)}</title><meta name="description" content="${escape(description)}">
-    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=4">
+    <link rel="canonical" href="${url}"><link rel="stylesheet" href="/guitar.css?v=5">
     <meta property="og:url" content="${url}"><meta property="og:type" content="website">
     <meta property="og:title" content="${escape(title)}"><meta property="og:description" content="${escape(description)}">
     <meta property="og:image" content="${image}">
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>${speakable}
-    ${ga}<script src="/guitar.js?v=3"></script></head><body>
+    ${ga}<script src="/guitar.js?v=4"></script></head><body>
     <header><nav aria-label="Primary navigation">
       <a class="logo" href="/" aria-label="MetalForge home">METAL<span>FORGE</span></a>
       <a class="find" href="${g ? '/guitar' : ''}#search" aria-label="Find a guitarist">🔍 <span>Search guitarists…</span></a>

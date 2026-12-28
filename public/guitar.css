@@ -74,6 +74,10 @@ select { background: var(--surface); padding-right: 4px }
 .card { padding: 16px; min-height: 96px; line-height: 1.25 }
 .card:hover, .back:hover, .chips button:hover, select:hover { border-color: var(--hover); text-decoration: none }
 .card h2 { font-size: 18px; margin: 0 0 3px }
+.card .rig-match {
+  display: block; margin-top: 6px; color: var(--muted);
+  font-size: 13px; font-weight: 500; line-height: 1.35; overflow-wrap: anywhere;
+}
 .band { display: block; color: var(--muted) }
 em { display: block; color: var(--accent); margin-top: 1px; font-size: 14px }
 .portrait {

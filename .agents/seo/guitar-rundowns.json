@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-28/daily",
+  "window": "2026-12-28/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -161,27 +161,6 @@
       "slug": "gus-g",
       "added": "2026-12-20",
       "checked": "2026-12-20",
-      "status": "pending"
-    },
-    {
-      "id": "Ot-zal0DAu4",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "V9HFvtJ69bw",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "QFlyWCuA9BM",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
       "status": "pending"
     },
     {
@@ -690,6 +669,27 @@
     },
     {
       "id": "1jwkdGktP54",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "Ot-zal0DAu4",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "V9HFvtJ69bw",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "QFlyWCuA9BM",
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-28",

@@ -15,9 +15,20 @@
  * This loop surfaces exactly which URLs are in purgatory so the CEO can
  * triage (improve content vs. internal-link boost vs. remove from sitemap).
  *
+ * Three fixed/derived groups are inspected each run (see `selectUrls`):
+ *   - sentinel: the top-priority URLs in the sitemap (currently the
+ *     `/guides` family + homepage/bpm/guess-the-kit) — same set every run,
+ *     so the week-over-week share stays trend-comparable.
+ *   - core: homepage, `/drummers`, `/guitar`, and every `/drummer/<slug>`
+ *     and `/guitar/<slug>` — selected by URL pattern, not priority, so the
+ *     CEO can always answer "are the profiles indexed?" A URL that is both
+ *     sentinel and core (the homepage) is inspected once but counted in
+ *     both tallies.
+ *   - rotating: whatever budget is left cycles through every other URL so
+ *     the full sitemap gets covered over several runs.
+ *
  * Quota: GSC URL Inspection API is 2000/day per property. We cap each run
- * at 500 by default and rotate the priority list so the whole sitemap gets
- * covered over ~7 weeks. Tunable via --max-urls.
+ * at 500 by default. Tunable via --max-urls.
  *
  * Pure: no GitHub calls. Reads previous-run JSON if present; writes a new
  * one + the report JSON.
@@ -29,6 +40,9 @@
  *     --history-dir .agents/seo/indexation-history \
  *     --max-urls 500 \
  *     --out /tmp/indexation.json
+ *
+ * `--dry-run` fetches and parses the sitemap, runs the selection, prints
+ * group counts and exits — no credentials needed, no inspection performed.
  *
  * Exit codes:
  *   0 — completed
@@ -52,6 +66,7 @@ const SENTINEL_COUNT = parseInt(argv('sentinels', '250'), 10);
 const SITEMAP_URL = argv('sitemap', 'https://metalforge.io/sitemap.xml');
 const CONCURRENCY = parseInt(argv('concurrency', '4'), 10);
 const PER_REQUEST_TIMEOUT_MS = parseInt(argv('timeout', '30000'), 10);
+const DRY_RUN = process.argv.includes('--dry-run');
 
 function log(msg) { process.stderr.write(`[indexation] ${msg}\n`); }
 function isoToday() { return new Date().toISOString().split('T')[0]; }
@@ -78,6 +93,57 @@ function parseSitemap(xml) {
     out.push({ url: loc, priority });
   }
   return out;
+}
+
+// The "core" group: profile pages the CEO must always be able to ask
+// "indexed or not?" about. Selected by URL pattern, never by priority or
+// a hard-coded list — it's derived from the sitemap every run.
+const CORE_EXACT_PATHS = new Set(['/', '/drummers', '/guitar']);
+const CORE_DRUMMER_RE = /^\/drummer\/[^/]+$/;
+const CORE_GUITAR_RE = /^\/guitar\/[^/]+$/;
+
+function pathOf(url) {
+  try { return new URL(url).pathname; } catch { return url; }
+}
+
+function isCorePath(pathname) {
+  if (CORE_EXACT_PATHS.has(pathname)) return true;
+  if (CORE_DRUMMER_RE.test(pathname)) return true;
+  if (CORE_GUITAR_RE.test(pathname)) return true;
+  return false;
+}
+
+// Pure selection, no I/O: sitemap URLs + rotation cursor in, the three
+// inspection groups + next cursor out.
+//   - sentinels: top `sentinelCount` URLs by priority desc, url asc — fixed,
+//     same set every run (WoW-comparable trend). Unaffected by `core` below.
+//   - coreAll: every URL matching `isCorePath`, regardless of sentinel
+//     overlap — this is the full set the core indexed-share is measured
+//     against. `core` is the subset of those not already a sentinel (so
+//     nothing is inspected twice); the sentinel/core overlap (the homepage)
+//     stays `group: 'sentinel'` but is still counted in `coreAll`.
+//   - rotating: remaining budget (maxUrls - sentinels - coreAll, floored at
+//     0) cycling through every URL that is neither sentinel nor core, so
+//     the rest of the sitemap gets covered over several runs.
+function selectUrls({ urls, cursor = 0, maxUrls, sentinelCount }) {
+  const sorted = urls.slice().sort((a, b) => b.priority - a.priority || a.url.localeCompare(b.url));
+  const sentinels = sorted.slice(0, Math.min(sentinelCount, maxUrls));
+  const sentinelSet = new Set(sentinels.map(u => u.url));
+
+  const coreAll = sorted.filter(u => isCorePath(pathOf(u.url)));
+  const coreSet = new Set(coreAll.map(u => u.url));
+  const core = coreAll.filter(u => !sentinelSet.has(u.url));
+
+  const rest = sorted.filter(u => !sentinelSet.has(u.url) && !coreSet.has(u.url));
+
+  const rotBudget = Math.max(0, maxUrls - sentinels.length - coreAll.length);
+  const startCursor = rest.length ? ((cursor % rest.length) + rest.length) % rest.length : 0;
+  const rotating = [];
+  for (let k = 0; k < Math.min(rotBudget, rest.length); k++) rotating.push(rest[(startCursor + k) % rest.length]);
+  const nextCursor = rest.length ? (startCursor + rotating.length) % rest.length : 0;
+  const cycleRuns = rotating.length ? Math.ceil(rest.length / rotating.length) : 0;
+
+  return { sentinels, coreAll, core, rest, rotating, nextCursor, cycleRuns };
 }
 
 async function getGSCClient() {
@@ -163,10 +229,12 @@ async function pool(items, n, worker) {
   return out;
 }
 
-(async () => {
-  let gsc;
-  try { gsc = await getGSCClient(); }
-  catch (e) { log(`FATAL: ${e.message}`); process.exit(1); }
+async function main() {
+  let gsc = null;
+  if (!DRY_RUN) {
+    try { gsc = await getGSCClient(); }
+    catch (e) { log(`FATAL: ${e.message}`); process.exit(1); }
+  }
 
   log(`fetching sitemap ${SITEMAP_URL}`);
   let urls;
@@ -179,31 +247,38 @@ async function pool(items, n, worker) {
   }
   log(`sitemap: ${urls.length} URLs`);
 
-  // Selection = 250 fixed SENTINELS (highest priority, same set every run so
-  // week-over-week deltas stay apples-to-apples) + the remaining budget
-  // ROTATING through the rest of the sitemap, cursor persisted in the newest
-  // history JSON, so every URL gets inspected at least once per cycle.
-  // (The original implementation promised rotation in its header comment but
-  // shipped a fixed top-500 slice — 90%+ of the sitemap was never inspected.)
-  urls.sort((a, b) => b.priority - a.priority || a.url.localeCompare(b.url));
-  const sentinels = urls.slice(0, Math.min(SENTINEL_COUNT, MAX_URLS));
-  const rest = urls.slice(sentinels.length);
-  const rotBudget = Math.max(0, MAX_URLS - sentinels.length);
+  // Three groups every run (see `selectUrls`): SENTINELS (highest priority,
+  // same set every run so week-over-week deltas stay apples-to-apples), CORE
+  // (homepage/directories/every drummer & guitar profile, by URL pattern —
+  // the CEO's "are the profiles indexed?" question), and the remaining
+  // budget ROTATING through the rest of the sitemap, cursor persisted in the
+  // newest history JSON, so every other URL gets inspected at least once per
+  // cycle.
   let cursor = 0;
   try {
     const hist = fs.readdirSync(HISTORY_DIR).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
     if (hist.length) cursor = JSON.parse(fs.readFileSync(path.join(HISTORY_DIR, hist[hist.length - 1]), 'utf8')).rotationCursor || 0;
   } catch { /* first run / unreadable history — start at 0 */ }
-  cursor = rest.length ? cursor % rest.length : 0;
-  const rotating = [];
-  for (let k = 0; k < Math.min(rotBudget, rest.length); k++) rotating.push(rest[(cursor + k) % rest.length]);
-  const nextCursor = rest.length ? (cursor + rotating.length) % rest.length : 0;
-  const cycleWeeks = rotating.length ? Math.ceil(rest.length / rotating.length) : 0;
+
+  const { sentinels, coreAll, core, rest, rotating, nextCursor, cycleRuns } =
+    selectUrls({ urls, cursor, maxUrls: MAX_URLS, sentinelCount: SENTINEL_COUNT });
+
+  if (DRY_RUN) {
+    log(`DRY RUN — sitemap ${urls.length} URLs · sentinels ${sentinels.length} · `
+      + `core ${coreAll.length} (${core.length} not already a sentinel) · `
+      + `rotating ${rotating.length} · remaining pool ${rest.length} · cycle ≈ ${cycleRuns} runs`);
+    process.exit(0);
+  }
+
+  const coreUrlSet = new Set(coreAll.map(u => u.url));
   const slice = [
     ...sentinels.map(u => ({ ...u, group: 'sentinel' })),
+    ...core.map(u => ({ ...u, group: 'core' })),
     ...rotating.map(u => ({ ...u, group: 'rotating' })),
   ];
-  log(`inspecting ${sentinels.length} sentinels + ${rotating.length} rotating (cursor ${cursor}→${nextCursor} of ${rest.length}; full cycle ≈ ${cycleWeeks} runs)`);
+  log(`inspecting ${sentinels.length} sentinels + ${core.length} core + ${rotating.length} rotating `
+    + `(core total incl. sentinel overlap: ${coreAll.length}; cursor ${cursor}→${nextCursor} of ${rest.length}; `
+    + `full cycle ≈ ${cycleRuns} runs)`);
 
   const results = await pool(slice, CONCURRENCY, async ({ url, priority, group }) => {
     const ins = await inspect(gsc, url);
@@ -256,6 +331,7 @@ async function pool(items, n, worker) {
     sitemapUrlCount: urls.length,
     inspectedCount: slice.length,
     sentinelCount: sentinels.length,
+    coreCount: coreAll.length,
     rotationCursor: nextCursor,
     earningPages,
     byUrl: {},
@@ -269,25 +345,34 @@ async function pool(items, n, worker) {
 
   // Diff vs previous (if any).
   let regressions = [];
+  let coreClassChanges = [];
   const prevFiles = fs.readdirSync(HISTORY_DIR)
     .filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f !== path.basename(historyFile))
     .sort();
   if (prevFiles.length > 0) {
     const prevFile = prevFiles[prevFiles.length - 1];
     const prev = JSON.parse(fs.readFileSync(path.join(HISTORY_DIR, prevFile), 'utf8'));
+    const prevHasCoreRows = Object.values(prev.byUrl || {}).some(v => v.group === 'core');
     for (const r of results) {
       if (r._error) continue;
       const wasIndexed = prev.byUrl?.[r.url]?.class === 'indexed';
       const nowIndexed = r.class === 'indexed';
       if (wasIndexed && !nowIndexed) regressions.push({ url: r.url, prev: prev.byUrl[r.url].class, curr: r.class });
+      if (prevHasCoreRows && coreUrlSet.has(r.url)) {
+        const prevClass = prev.byUrl?.[r.url]?.class;
+        if (prevClass && prevClass !== r.class) coreClassChanges.push({ url: r.url, prev: prevClass, curr: r.class });
+      }
     }
-    log(`compared against ${prevFile}: ${regressions.length} regressions (was indexed -> now not)`);
+    log(`compared against ${prevFile}: ${regressions.length} regressions (was indexed -> now not), `
+      + `${coreClassChanges.length} core class changes`);
   }
 
   const sentinelCounts = {};
+  const coreCounts = {};
   for (const r of results) {
-    if (r._error || r.group !== 'sentinel') continue;
-    sentinelCounts[r.class] = (sentinelCounts[r.class] || 0) + 1;
+    if (r._error) continue;
+    if (r.group === 'sentinel') sentinelCounts[r.class] = (sentinelCounts[r.class] || 0) + 1;
+    if (coreUrlSet.has(r.url)) coreCounts[r.class] = (coreCounts[r.class] || 0) + 1;
   }
 
   const report = {
@@ -298,21 +383,30 @@ async function pool(items, n, worker) {
     inspectedCount: slice.length,
     inspectionCap: MAX_URLS,
     sentinelCount: sentinels.length,
+    coreCount: coreAll.length,
     rotatingCount: rotating.length,
     rotationCursor: nextCursor,
-    rotationCycleRuns: cycleWeeks,
+    rotationCycleRuns: cycleRuns,
     earningPages,
     prevHistoryFile: prevFiles.length > 0 ? prevFiles[prevFiles.length - 1] : null,
     counts,
     sentinelCounts,
+    coreCounts,
     regressions,
+    coreClassChanges,
     results,
   };
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(report, null, 2));
   log(`wrote ${OUT}`);
   log(`summary: ${Object.entries(counts).map(([k, v]) => `${k}=${v}`).join(' · ')}`);
-})().catch(e => {
-  log(`FATAL: ${e.stack || e.message || e}`);
-  process.exit(1);
-});
+}
+
+module.exports = { parseSitemap, classifyCoverage, selectUrls, isCorePath, pathOf };
+
+if (require.main === module) {
+  main().catch(e => {
+    log(`FATAL: ${e.stack || e.message || e}`);
+    process.exit(1);
+  });
+}

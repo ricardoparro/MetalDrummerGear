@@ -7,6 +7,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { isCorePath, pathOf } = require('./check-indexation.cjs');
 
 function argv(name, fallback) {
   const i = process.argv.indexOf(`--${name}`);
@@ -58,7 +59,7 @@ function header(lines) {
   lines.push(`**Site:** ${report.site || '—'}`);
   lines.push(`**Sitemap URLs total:** ${report.sitemapUrlCount} · **Inspected this run:** ${report.inspectedCount} (cap ${report.inspectionCap})`);
   if (report.sentinelCount) {
-    lines.push(`**Selection:** ${report.sentinelCount} fixed sentinels (top priority, same every run — trend-comparable) + ${report.rotatingCount} rotating (full sitemap covered every ~${report.rotationCycleRuns} runs; cursor now ${report.rotationCursor})`);
+    lines.push(`**Selection:** ${report.sentinelCount} fixed sentinels (top-priority sitemap URLs — currently the \`/guides\` family plus homepage/bpm/guess-the-kit — same every run, trend-comparable) + ${report.coreCount || 0} core (homepage, directories, every drummer & guitar profile — selected by URL pattern) + ${report.rotatingCount} rotating (full sitemap covered every ~${report.rotationCycleRuns} runs; cursor now ${report.rotationCursor})`);
   }
   lines.push(`**Compared against:** ${report.prevHistoryFile || '_(first run — no prior week, no regressions detected yet)_'}`);
   lines.push('');
@@ -71,6 +72,10 @@ function header(lines) {
     if (report.sentinelCounts && report.sentinelCount) {
       const si = (report.sentinelCounts.indexed || 0) + (report.sentinelCounts['indexed-with-issues'] || 0) + (report.sentinelCounts['indexed-not-in-sitemap'] || 0);
       lines.push(`**Sentinel indexed share (week-over-week comparable):** ${si} / ${report.sentinelCount} = **${(100 * si / report.sentinelCount).toFixed(1)}%**`);
+    }
+    if (report.coreCounts && report.coreCount) {
+      const ci = (report.coreCounts.indexed || 0) + (report.coreCounts['indexed-with-issues'] || 0) + (report.coreCounts['indexed-not-in-sitemap'] || 0);
+      lines.push(`**Core profile indexed share (homepage, directories, every drummer and guitar profile):** ${ci} / ${report.coreCount} = **${(100 * ci / report.coreCount).toFixed(1)}%**`);
     }
     if (report.earningPages) {
       lines.push(`**Full-site proxy:** ${report.earningPages.inSitemap} of ${report.earningPages.sitemapUrlCount} sitemap URLs earned ≥1 Google impression in the last ${report.earningPages.windowDays}d (a page with impressions is indexed by definition; the inverse is not guaranteed)`);
@@ -156,6 +161,17 @@ snapshotLines.push('*Auto-written by `.github/workflows/check-indexation.yml`. C
 snapshotLines.push('');
 header(snapshotLines);
 classRules(snapshotLines);
+
+const CORE_CHANGES = (report.coreClassChanges || []).filter(c => isCorePath(pathOf(c.url)));
+if (CORE_CHANGES.length > 0) {
+  snapshotLines.push(`## Core profile class changes since last run (${CORE_CHANGES.length})`);
+  snapshotLines.push('');
+  snapshotLines.push('| URL | Last week | This week |');
+  snapshotLines.push('| --- | --- | --- |');
+  for (const c of CORE_CHANGES) snapshotLines.push(`| ${fmtUrl(c.url)} | \`${c.prev}\` | \`${c.curr}\` |`);
+  snapshotLines.push('');
+}
+
 snapshotLines.push('## All inspected URLs, grouped by class');
 snapshotLines.push('');
 

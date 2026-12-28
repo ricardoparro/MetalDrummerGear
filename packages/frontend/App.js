@@ -1306,6 +1306,7 @@ function getCurrentDrummer(band) { return _bandsModule?.getCurrentDrummer(band) 
 function generateMusicGroupSchemaFromDrummer(drummer) { return _bandsModule?.generateMusicGroupSchemaFromDrummer(drummer) || null; }
 function generateAllMusicGroupSchemasFromDrummer(drummer) { return _bandsModule?.generateAllMusicGroupSchemasFromDrummer(drummer) || []; }
 function generateMemberOfFromDrummer(drummer) { return _bandsModule?.generateMemberOfFromDrummer(drummer) || []; }
+function periodToSchemaDates(period) { return _bandsModule?.periodToSchemaDates(period) || {}; }
 
 // Genre data for landing pages (Issue #340)
 // Lazy loaded for TBT optimization (#537)
@@ -14019,8 +14020,7 @@ function BandDetailPage({ bandSlug, drummers, onBack, onSelectDrummer, theme }) 
             "name": h.drummer.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
           },
           "roleName": "Drummer",
-          "startDate": h.period.split('-')[0],
-          "endDate": h.period.includes('present') ? undefined : h.period.split('-')[1]
+          ...periodToSchemaDates(h.period)
         }))
       };
 

@@ -753,8 +753,9 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
           { name: 'Nile - Those Whom the Gods Detest', year: 2009, label: 'Nuclear Blast', note: 'Critical acclaim' },
           { name: 'Nile - At the Gate of Sethu', year: 2012, label: 'Nuclear Blast', note: 'Technical evolution' },
           { name: 'Nile - What Should Not Be Unearthed', year: 2015, label: 'Nuclear Blast', note: 'Return to brutality' },
-          { name: 'Nile - Vile Nilotic Rites', year: 2019, label: 'Nuclear Blast', note: 'Most recent album' },
-          { name: 'Solo - Invictus', year: 2020, label: 'Season of Mist', note: 'Solo instrumental album' }
+          { name: 'Nile - Vile Nilotic Rites', year: 2019, label: 'Nuclear Blast' },
+          { name: 'Solo - Invictus', year: 2020, label: 'Season of Mist', note: 'Solo instrumental album' },
+          { name: 'Nile - The Underworld Awaits Us All', year: 2024, label: 'Napalm Records' }
         ],
         tours: [
           { name: 'Summer Slaughter', year: 'Multiple years', note: 'Premier US extreme metal festival tour' },

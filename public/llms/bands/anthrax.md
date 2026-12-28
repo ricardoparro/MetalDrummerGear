@@ -56,6 +56,7 @@ Anthrax, formed in 1981, is one of the Big Four of thrash metal.
 | We've Come for You All | 2003 | Charlie Benante |  |
 | Worship Music | 2011 | Charlie Benante | First album with Joey Belladonna since 1990's Persistence of Time |
 | For All Kings | 2016 | Charlie Benante |  |
+| Cursum Perficio | 2026 | Charlie Benante | Twelfth studio album; first since For All Kings (2016) |
 
 ## Related Bands
 
@@ -67,7 +68,7 @@ Anthrax, formed in 1981, is one of the Big Four of thrash metal.
 ## FAQ
 
 **Q: Who is the drummer for Anthrax?**
-A: Charlie Benante has been Anthrax's drummer since September 1983, appearing on every album from Fistful of Metal (1984) to the present, including the upcoming Cursum Perficio (2026).
+A: Charlie Benante has been Anthrax's drummer since September 1983, appearing on every album from Fistful of Metal (1984) to the present, through Cursum Perficio (2026).
 
 **Q: Who played drums for Anthrax before Charlie Benante?**
 A: Before Benante joined in 1983, Anthrax had two earlier drummers during the band's 1981-1983 formative period: original drummer Dave Weiss, followed by Greg D'Angelo, who appeared on the 'Soldiers of Metal' single.
@@ -76,7 +77,7 @@ A: Before Benante joined in 1983, Anthrax had two earlier drummers during the ba
 A: Joey Belladonna fronted Anthrax's classic thrash lineup from 1984 until being fired in 1992. He was replaced by John Bush of Armored Saint, who sang on the band's 1990s and early-2000s albums. Belladonna returned for touring in 2005 and rejoined permanently in 2010, singing on Worship Music (2011) onward.
 
 **Q: Is Anthrax releasing new music in 2026?**
-A: Yes. Anthrax's twelfth studio album, Cursum Perficio, is scheduled for release on September 18, 2026 — its first new album in a decade, following For All Kings (2016).
+A: Yes. Anthrax's twelfth studio album, Cursum Perficio, was released on September 18, 2026, on Megaforce in the U.S. and Nuclear Blast in Europe. It is the band's first studio album since For All Kings (2016).
 
 ## Sources
 
@@ -84,6 +85,8 @@ A: Yes. Anthrax's twelfth studio album, Cursum Perficio, is scheduled for releas
 - https://en.wikipedia.org/wiki/List_of_Anthrax_members
 - https://en.wikipedia.org/wiki/Stomp_442
 - https://ultimateclassicrock.com/anthrax-new-album-new-song-2026/
+- https://blabbermouth.net/news/watch-anthrax-plays-intimate-club-show-at-west-hollywoods-roxy
+- https://www.billboard.com/pro/anthrax-cursum-perficio-number-1-top-hard-rock-albums/
 
 ---
 
@@ -93,4 +96,4 @@ A: Yes. Anthrax's twelfth studio album, Cursum Perficio, is scheduled for releas
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

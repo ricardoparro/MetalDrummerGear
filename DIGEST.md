@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-28 08:14 UTC · Window: last 12h*
+*Generated 2026-12-28 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -14,11 +14,11 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 | Area | Current status |
 |---|---|
 | Live catalog | 72 drummers · 22 guitarists |
-| Audience · last 7 days | 957 users · 249 Google clicks |
+| Audience · last 7 days | 1,003 users · 249 Google clicks |
 | Guitar target · 30 by Jan 11, 2027 | 8 more in 14 days · 4.0/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 6 · Guitar 6 · 10 proposed · 2 skipped |
-| Development | 4 merged in 12h · 3 open PRs · 2 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
+| Content research | Gear checks · 7 days · Drums 7 · Guitar 7 · 12 proposed · 2 skipped |
+| Development | 13 merged in 12h · 5 open PRs · 6 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
 | Dreaming · 7 days | 7 mornings · 14 ideas · 13 tested<br>1 trial started · 1 kept · 0 retired<br>5 active · 10 awaiting approval · next review 2027-01-04 |
 | Decisions | [10 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-28 07:57 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52246972163) | ok | 2026-12-28 07:27 | GitHub |
+| PR merger | ok | 2026-12-28 18:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52345513912) | ok | 2026-12-28 17:16 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52214664161) | ok | 2026-12-28 03:14 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52244485624) | ok | 2026-12-28 07:08 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52237922339) | ok | 2026-12-28 06:23 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52218501511) | ok | 2026-12-28 03:41 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52158410470) | ok | 2026-12-27 19:17 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52363945539) | ok | 2026-12-28 19:08 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52354500459) | ok | 2026-12-28 18:12 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52327757485) | ok | 2026-12-28 15:39 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52256111593) | ok | 2026-12-28 08:24 | — |
 | [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52236810761) | ok | 2026-12-28 06:07 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52246121874) | ok | 2026-12-28 07:15 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52364794883) | ok | 2026-12-28 19:06 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,23 +45,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **24** |
+| Open `ai-fix` issues | **28** |
 | Open `seo-proposal` issues | 28 |
 | Open `human-founder` issues | 10 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 3 |
-| PRs merged in window | **4** |
-| Issues closed in window | 4 |
-| Commits to `main` in window | 14 |
+| Open PRs | 5 |
+| PRs merged in window | **13** |
+| Issues closed in window | 12 |
+| Commits to `main` in window | 28 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **957** |
-| Sessions | 1,033 |
-| Page views | 1,260 |
-| Engagement rate | 34.95% |
+| Active users | **1,003** |
+| Sessions | 1,084 |
+| Page views | 1,313 |
+| Engagement rate | 35.52% |
 | GSC impressions | 19,286 |
 | GSC clicks | 249 |
 | GSC CTR | 1.29% |
@@ -85,18 +85,18 @@ Homepage selections • drums 5 • guitar 1
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,400 |
-| Est. ad revenue / mo | **~€16.20** |
-| Progress to €1000/mo | 1.6% |
-| Pageviews/mo needed for €1000 | ~333,333 (62× current) |
+| Est. pageviews / mo | ~5,627 |
+| Est. ad revenue / mo | **~€16.88** |
+| Progress to €1000/mo | 1.7% |
+| Pageviews/mo needed for €1000 | ~333,333 (59× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
 | Loop | Now | Trend |
 | --- | --- | --- |
-| **L1 organic** (GSC, 1277 tracked queries) | 40 clicks · 5549 impr · CTR 0.7% · avg pos 11.4 | clicks (−8) · impr (−3504) · pos (+1.0) _(pos ↓ = better)_ |
+| **L1 organic** (GSC, 1375 tracked queries) | 29 clicks · 5389 impr · CTR 0.5% · avg pos 13.7 | clicks (−11) · impr (−160) · pos (+2.3) _(pos ↓ = better)_ |
 | **L2 AI citations** (#2211) | **20/100** queries cite metalforge.io | _refreshed weekly_ |
-| **L3 indexation** | sentinels (fixed top-249, trend-comparable): 225/249 indexed (+3) · rotating sample: 186/249 indexed · **full site: 2310 of 3125 sitemap URLs earned impressions (90d)** | 70 rejected-quality · 3 never-crawled |
+| **L3 indexation** | sentinels (fixed top-250, trend-comparable): 226/250 indexed (+1) · rotating sample: 173/250 indexed · **full site: 2317 of 3132 sitemap URLs earned impressions (90d)** | 68 rejected-quality · 7 never-crawled |
 | **L4 performance** (6 URLs, live site) | homepage 78 perf · TBT 925ms · no URL below the absolute bar | homepage score (+18) · TBT (+347)ms · chronic (−3) _(TBT/chronic ↓ = better)_ |
 
 > _L1 and L3 compare weeks. L2 tracks weekly citations. The [L4 recheck](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/49555694823) uses 2026-12-01 for regression alerts. The table compares the last scheduled check with the recheck._
@@ -132,27 +132,20 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Check llms freshness | 16 | 9 | 3 |
-| Verify YouTube Videos | 16 | 9 | 3 |
-| Perf Budget Gate | 15 | 8 | 3 |
-| Verify Data Modules | 15 | 8 | 3 |
-| Check Sitemap Drift | 14 | 8 | 3 |
-| Check Vercel Bot Rewrites | 5 | 2 | 1 |
-| Verify API Modules | 2 | 0 | 0 |
-| Check Video SEO | 2 | 0 | 0 |
-| Newsletter signup regression tests | 2 | 0 | 0 |
+| Verify YouTube Videos | 17 | 9 | 2 |
+| Check llms freshness | 17 | 9 | 2 |
+| Perf Budget Gate | 16 | 7 | 1 |
+| Verify Data Modules | 16 | 9 | 1 |
+| Check Sitemap Drift | 15 | 9 | 1 |
+| Check Vercel Bot Rewrites | 8 | 4 | 2 |
+| Health Check | 2 | 2 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
-| Check GSC watched queries | 1 | 1 | 0 |
-| Check backlink signal | 1 | 1 | 0 |
-| Check LLM citations | 1 | 1 | 0 |
-| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
 | SEO Agent | 1 | 1 | 0 |
-| Prune Proposals | 1 | 1 | 0 |
-| Check broken images | 1 | 1 | 0 |
-| Health Check | 1 | 1 | 0 |
 | CEO Agent | 1 | 1 | 0 |
-| Deploy to Production (batched) | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
 | Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
@@ -164,22 +157,31 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-28 00:30 — Three evening merges checked; Anthrax album and Bent album count promoted, band schema date fix filed
 - 2026-12-28 06:45 — Two night merges checked; Duplantier guitar profile, Deftones, Mayhem and Slipknot "Arsenal" promoted
 
-## 📦 Shipped to main (4)
+## 📦 Shipped to main (13)
 
+- #12211 fix: #12198 fix(l3): indexation check has not inspected a /drummer/<slug> or /guitar/<slug> profile since 2026-09-14 — 247 of the 250 sentinels are /guides pages
+- #12210 fix: #12197 [Rig review/marten-hagstrom] Add 2016 Violent Sleep of Reason studio amps: Fortin-modified Marshall, Satan, C-Watt
+- #12209 fix: #12190 SEO: A View from the Top of the World article dodges its own FAQ "newest Dream Theater album?" — Parasomnia came out in February 2025 (Blabbermouth)
+- #12208 fix: #12196 [Drum review/scott-travis] Add 1990 Painkiller studio electronics: snare sampled only on A Touch of Evil
+- #12207 fix: #12186 SEO: The Sick, the Dying… article answers "Megadeth's newest album" with the 2022 record "as of 2026" — the self-titled Megadeth came out in January 2026 (Blabbermouth ×2)
+- #12206 fix: #12189 SEO: Vile Nilotic Rites article and Kollias bio call the 2019 album Nile's most recent — The Underworld Awaits Us All came out in August 2024 (Blabbermouth ×2)
+- #12205 fix: #12180 SEO: Opvs Contra Natvram article and Inferno bio call the 2022 album Behemoth's "newest" and "latest" — The Shit Ov God followed in 2025 (Blabbermouth ×2)
+- #12204 fix: #12185 SEO: Nick Augusto evolution page says Vengeance Falls (2013) was produced by Gojira's Joe Duplantier — it was David Draiman, as the site's own bio says (Blabbermouth)
+- #12195 Show the rig year, context and category on unique guitar gear matches
+- #12194 fix: #12181 SEO: four Hellhammer articles call Daemon (2019) and Daemonic Rites (2023) Mayhem's most recent — Liturgy Of Death was released 6 February 2026 (Blabbermouth)
+- #12193 fix: #12179 SEO: Ohms article answers "newest Deftones album" with Ohms (2020) — Private Music came out in August 2025 and /bands/deftones already lists it (Billboard, Blabbermouth)
 - #12192 fix: #12178 [Guitar/joe-duplantier] ESP LTD JD-I profile — new guitar catalog entry
 - #12191 fix: #12173 SEO: Slipknot and Casagrande pages say nothing of "Arsenal" (9 Sept 2026), his first released Slipknot recording, and still file his Slipknot work under Roadrunner "TBA" (Blabbermouth ×2)
-- #12184 fix: #12172 SEO: /bands/anthrax still calls Cursum Perficio "upcoming" and "scheduled" — it was released 18 September 2026 and is missing from the discography (Blabbermouth, Billboard)
-- #12183 fix: #12163 SEO: five Alex Bent pages count four Trivium studio albums — Struck Dead (2025) is a three-song EP, and the profile already says three
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 68h)_
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 757h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1315h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3625h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3721h)_
+- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 78h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 768h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1326h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3636h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3732h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

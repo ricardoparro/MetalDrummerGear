@@ -6429,28 +6429,6 @@ export const ALBUM_ARTICLES_META = {
     "label": "Fearless Records",
     "producer": "Carson Slovak and Grant McFarland"
   },
-  "beacon-drum-setup": {
-    "moduleFile": "matt-greiner",
-    "slug": "beacon-drum-setup",
-    "albumTitle": "Beacon",
-    "artist": "August Burns Red",
-    "drummer": "Matt Greiner",
-    "drummerId": 32,
-    "relatedDrummerSlug": "matt-greiner",
-    "relatedDrummers": [
-      32
-    ],
-    "year": 2019,
-    "genre": "Metalcore / Christian Metal",
-    "title": "August Burns Red 'Beacon' Drum Setup (Matt Greiner, 2019)",
-    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Dove Award-winning Beacon (2019). Mapex Black Panther Design Lab kit, Meinl Byzance Extra Dry cymbals, DW 9000 Series double pedal — and the Christian metal crossover that earned the Dove Award for Rock Contemporary Inspirational Album.",
-    "ogImage": "/images/albums/beacon-drums.webp",
-    "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
-    "isAlbumArticle": true,
-    "label": "Fearless Records",
-    "producer": "Carson Slovak and Grant McFarland"
-  },
   "guardians-drum-setup": {
     "moduleFile": "matt-greiner",
     "slug": "guardians-drum-setup",

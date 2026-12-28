@@ -275,7 +275,6 @@ export const ALBUM_ARTICLE_SLUG_TO_MODULE = {
   "messengers-drum-setup": "matt-greiner",
   "rescue-and-restore-drum-setup": "matt-greiner",
   "abr-phantom-anthem-drum-setup": "matt-greiner",
-  "beacon-drum-setup": "matt-greiner",
   "guardians-drum-setup": "matt-greiner",
   "death-below-drum-setup": "matt-greiner",
   "found-in-far-away-places-drum-setup": "matt-greiner",

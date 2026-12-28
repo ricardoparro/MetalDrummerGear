@@ -2899,6 +2899,9 @@ export const bands = {
     ],
   },
 };
+export function getBand(slug) { return bands[slug] || null; }
+export function getAllBandSlugs() { return Object.keys(bands); }
+export function getAllBands() { return Object.values(bands); }
 /**
  * Convert a free-text `period` string (e.g. "1992-1996, 1997-2001, 2013-2019;
  * reunion shows 2024-2025", "early 2000s-present", "1989/1990-2006") into
@@ -2922,9 +2925,6 @@ export function periodToSchemaDates(period) {
   }
   return result;
 }
-export function getBand(slug) { return bands[slug] || null; }
-export function getAllBandSlugs() { return Object.keys(bands); }
-export function getAllBands() { return Object.values(bands); }
 export function hasBand(slug) { return slug in bands; }
 export function hasFaq(slug) { const band = bands[slug]; return band && Array.isArray(band.faq) && band.faq.length > 0; }
 export function getBandFaq(slug) { const band = bands[slug]; return band?.faq || null; }

@@ -1,6 +1,6 @@
-# Ohms Drum Setup: Abe Cunningham's Gear on Deftones' Newest Album (2020)
+# Ohms Drum Setup: Abe Cunningham's Gear on Deftones' Ninth Album (2020)
 
-> Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Ohms album — their most recent studio release. Complete breakdown of the 2020 record featuring 'Ceremony' and Terry Date's reunion production.
+> Discover the exact drums, cymbals, and gear Abe Cunningham used to record Deftones' Ohms album — their ninth studio album (2020). Complete breakdown of the 2020 record featuring 'Ceremony' and Terry Date's reunion production.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Abe Cunningham](/llms/drummers/abe-cunningham.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on September 25, 2020, "Ohms" is Deftones' ninth studio album and, as of this writing, their most recent release. It arrives with a weight of anticipation that few bands can still generate after three decades in existence: Deftones had not put out new music since the critically acclaimed "Gore" in 2016, the pandemic had made live touring impossible, and fans were hungry for proof that the band remained vital.
+Released on September 25, 2020, "Ohms" is Deftones' ninth studio album; it was followed in August 2025 by the band's tenth, "Private Music". It arrives with a weight of anticipation that few bands can still generate after three decades in existence: Deftones had not put out new music since the critically acclaimed "Gore" in 2016, the pandemic had made live touring impossible, and fans were hungry for proof that the band remained vital.
 
 "Ohms" delivered emphatically. Critically acclaimed and broadly beloved by the Deftones faithful, the record reunites the band with producer Terry Date — their most celebrated collaborator — making it the first Deftones album he has produced since the self-titled album (2003). The reunion feels earned and significant: Date's return brings the atmospheric, dynamic sensibility that defined White Pony and Around the Fur back into alignment with the mature, refined Deftones sound that the Diamond Eyes and Koi No Yokan era had developed.
 
@@ -20,7 +20,7 @@ The album's nine tracks are measured, atmospheric, and heavy in equal measure. "
 
 For Abe Cunningham, Ohms represents the most refined expression of the kit and approach he has developed over three and a half decades. His Tama Starclassic Bubinga setup — the same core instruments that defined the Diamond Eyes and Koi No Yokan eras — is captured here with the most sophisticated production of his career. Terry Date's return brings his unmatched ability to preserve natural dynamics while delivering the impact the music demands.
 
-This is the end of the Abe Cunningham arc as it currently stands — and it's one of the most complete, artistically mature expressions of his musical vision that has ever been committed to tape.
+This is where the Abe Cunningham arc stood in 2020 — and it's one of the most complete, artistically mature expressions of his musical vision that has ever been committed to tape.
 
 ## Gear Breakdown
 
@@ -67,9 +67,9 @@ The HHX crashes in 18" and 20" punctuate Ohms' dynamic peaks with dark, fast att
 
 The 19" HHX China appears sparingly — perhaps more so than on any previous Deftones album. When it does appear, its effect is all the greater for its rarity.
 
-## The Newest Album, the Complete Arc
+## The Ninth Album, the Complete Arc
 
-Ohms is Abe Cunningham at his most complete — and Deftones at their most mature. After thirty-five years, nine studio albums, and one of the most improbable and inspiring career arcs in heavy music, the band's most recent record finds them operating at the peak of their powers.
+Ohms is Abe Cunningham at his most complete — and Deftones at their most mature. More than three decades and nine studio albums into one of the most improbable and inspiring career arcs in heavy music, the 2020 record finds them operating at the peak of their powers.
 
 **What Makes Abe's Ohms Performance Special:**
 
@@ -87,7 +87,7 @@ Explore the full [Abe Cunningham gear profile](/drummer/abe-cunningham) and the 
 
 ## Key Facts
 
-- Released September 25, 2020 — Deftones' most recent studio album
+- Released September 25, 2020 — Deftones' ninth studio album
 - Produced by Terry Date — the first Deftones album he produced since the self-titled album (2003)
 - Recorded at Henson Recording Studios, Hollywood, CA
 - Key tracks: 'Ceremony', 'Urantia', 'Pompeji', 'Genesis', 'Headless'
@@ -105,7 +105,7 @@ Explore the full [Abe Cunningham gear profile](/drummer/abe-cunningham) and the 
 
 **Q: What is Deftones' newest album?**
 
-A: Deftones' newest studio album is Ohms, released on September 25, 2020. It is their ninth studio album, produced by Terry Date — the first Deftones album he produced since the self-titled album (2003). Ohms features Abe Cunningham on drums with his signature Tama Starclassic Bubinga kit and Sabian HHX cymbals, and includes the tracks 'Ceremony', 'Urantia', 'Pompeji', and 'Genesis'.
+A: Deftones' newest studio album is Private Music, released in August 2025 — their tenth. Ohms, released on September 25, 2020, is their ninth studio album, produced by Terry Date — the first Deftones album he produced since the self-titled album (2003). Ohms features Abe Cunningham on drums with his signature Tama Starclassic Bubinga kit and Sabian HHX cymbals, and includes the tracks 'Ceremony', 'Urantia', 'Pompeji', and 'Genesis'.
 
 **Q: What drum kit did Abe Cunningham use on Ohms?**
 
@@ -135,4 +135,4 @@ A: Abe Cunningham used a Tama S.L.P. Big Black Steel 14x8-inch snare on Ohms. Th
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

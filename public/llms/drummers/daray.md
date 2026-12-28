@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/daray"
 source: "https://metalforge.io"
-last_updated: "2026-12-26"
+last_updated: "2026-12-28"
 ---
 
 # Daray — Drum Kit & Gear Setup
@@ -76,7 +76,8 @@ Daray's drumming style combines the extreme speed and brutality of death metal w
 - **Vader - XXV** (2008, Regain) — Anniversary album
 - **Dimmu Borgir - Abrahadabra** (2010, Nuclear Blast) — Full orchestra production
 - **Dimmu Borgir - Forces of the Northern Night** (2017, Nuclear Blast) — Live with orchestra
-- **Dimmu Borgir - Eonian** (2018, Nuclear Blast) — Most recent studio album
+- **Dimmu Borgir - Eonian** (2018, Nuclear Blast) — Studio album
+- **Dimmu Borgir - Grand Serpent Rising** (2026, Nuclear Blast) — Released 22 May 2026
 
 **Tours:**
 
@@ -220,4 +221,4 @@ Dated brand-endorsement timeline: [Daray's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-26 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

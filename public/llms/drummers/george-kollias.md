@@ -6,7 +6,7 @@ country: "Greece"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/george-kollias"
 source: "https://metalforge.io"
-last_updated: "2026-12-15"
+last_updated: "2026-12-28"
 ---
 
 # George Kollias — Drum Kit & Gear Setup
@@ -81,8 +81,9 @@ George Kollias's drumming style combines extreme speed with remarkable endurance
 - **Nile - Those Whom the Gods Detest** (2009, Nuclear Blast) — Critical acclaim
 - **Nile - At the Gate of Sethu** (2012, Nuclear Blast) — Technical evolution
 - **Nile - What Should Not Be Unearthed** (2015, Nuclear Blast) — Return to brutality
-- **Nile - Vile Nilotic Rites** (2019, Nuclear Blast) — Most recent album
+- **Nile - Vile Nilotic Rites** (2019, Nuclear Blast)
 - **Solo - Invictus** (2020, Season of Mist) — Solo instrumental album
+- **Nile - The Underworld Awaits Us All** (2024, Napalm Records)
 
 **Tours:**
 
@@ -228,4 +229,4 @@ Dated brand-endorsement timeline: [George Kollias's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

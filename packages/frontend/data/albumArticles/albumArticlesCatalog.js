@@ -3615,7 +3615,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and pedals George Kollias used on Nile's 'Vile Nilotic Rites' (2019) — the album where his Pearl Masterworks Stadium Exotic kit and the first Zildjian pieces entered his rig.",
     "ogImage": "/images/drummers/george-kollias.webp",
     "datePublished": "2026-07-05",
-    "dateModified": "2026-07-05",
+    "dateModified": "2026-12-28",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Karl Sanders"

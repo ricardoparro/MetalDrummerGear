@@ -1758,7 +1758,7 @@ export const articles = {
     "producer": "Karl Sanders",
     "isAlbumArticle": true,
     "datePublished": "2026-07-05",
-    "dateModified": "2026-07-05",
+    "dateModified": "2026-12-28",
     "author": "MetalForge Editorial",
     "title": "George Kollias Drum Setup: Nile's 'Vile Nilotic Rites' (2019) Gear Breakdown",
     "description": "Discover the exact drum kit, cymbals, and pedals George Kollias used on Nile's 'Vile Nilotic Rites' (2019) — the album where his Pearl Masterworks Stadium Exotic kit and the first Zildjian pieces entered his rig.",
@@ -1775,8 +1775,8 @@ export const articles = {
     ],
     "ogImage": "/images/drummers/george-kollias.webp",
     "intro": {
-      "title": "Nile's Most Recent Studio Statement — and Kollias's Modern Rig Arrives",
-      "content": "Released November 1, 2019, on Nuclear Blast Records, \"Vile Nilotic Rites\" is Nile's ninth studio album and, notably, the first Nile record produced entirely by guitarist Karl Sanders rather than longtime producer Neil Kernon. Main tracking took place at Sanders's own Serpent Headed Studios in Greenville, South Carolina, while George Kollias's drum tracks were recorded separately at Esoteron Music Studio in Athens, Greece — Kollias's home country — a logistical arrangement that reflects how thoroughly established his home-turf recording relationships had become by this point in his career.\n\nFor Kollias's gear history, \"Vile Nilotic Rites\" is a pivotal transition album. The Pearl Reference Maple kit that had served him since 2009 gave way here to the Pearl Masterworks Stadium Exotic — the shell package that remains his flagship kit today. Just as significantly, this is the album where the first Zildjian cymbals entered his setup, appearing alongside his long-standing Meinl Byzance pieces rather than replacing them outright — the beginning of the transition that would eventually produce his current all-Zildjian cymbal voice.\n\nTracks like the title cut \"Vile Nilotic Rites,\" the sprawling \"The Oxford Handbook of Savage Genocidal Warfare,\" and \"Seven Horns of War\" showcase a drummer operating at the far end of a fifteen-year Nile tenure, executing with a precision that only comes from that much accumulated stage time. \"Seven Horns of War\" in particular has become a frequently cited reference for Kollias's blast beat consistency at extreme tempo.\n\nThis article breaks down every piece of gear George Kollias used during the \"Vile Nilotic Rites\" sessions, the mid-album cymbal transition captured for the first time on record, and why this album — Nile's most recent studio full-length — completes the arc of Kollias's evolving equipment history.",
+      "title": "Nile's 2019 Studio Statement — and Kollias's Modern Rig Arrives",
+      "content": "Released November 1, 2019, on Nuclear Blast Records, \"Vile Nilotic Rites\" is Nile's ninth studio album and, notably, the first Nile record produced entirely by guitarist Karl Sanders rather than longtime producer Neil Kernon. Main tracking took place at Sanders's own Serpent Headed Studios in Greenville, South Carolina, while George Kollias's drum tracks were recorded separately at Esoteron Music Studio in Athens, Greece — Kollias's home country — a logistical arrangement that reflects how thoroughly established his home-turf recording relationships had become by this point in his career.\n\nFor Kollias's gear history, \"Vile Nilotic Rites\" is a pivotal transition album. The Pearl Reference Maple kit that had served him since 2009 gave way here to the Pearl Masterworks Stadium Exotic — the shell package that remains his flagship kit today. Just as significantly, this is the album where the first Zildjian cymbals entered his setup, appearing alongside his long-standing Meinl Byzance pieces rather than replacing them outright — the beginning of the transition that would eventually produce his current all-Zildjian cymbal voice.\n\nTracks like the title cut \"Vile Nilotic Rites,\" the sprawling \"The Oxford Handbook of Savage Genocidal Warfare,\" and \"Seven Horns of War\" showcase a drummer operating at the far end of a fifteen-year Nile tenure, executing with a precision that only comes from that much accumulated stage time. \"Seven Horns of War\" in particular has become a frequently cited reference for Kollias's blast beat consistency at extreme tempo.\n\nThis article breaks down every piece of gear George Kollias used during the \"Vile Nilotic Rites\" sessions, the mid-album cymbal transition captured for the first time on record, and why this album completes the six-album arc documented on this site (2005–2019) of Kollias's evolving equipment history.",
       "keyPoints": [
         "Nile's ninth studio album, released November 1, 2019 on Nuclear Blast Records",
         "First Nile album produced entirely by guitarist Karl Sanders rather than Neil Kernon",
@@ -1974,7 +1974,7 @@ export const articles = {
       },
       {
         "question": "Why is Vile Nilotic Rites significant in George Kollias's gear history?",
-        "answer": "'Vile Nilotic Rites' (Nile, 2019) marks George Kollias's transition to the Pearl Masterworks Stadium Exotic kit that remains his current flagship setup, and documents the first Zildjian cymbals entering his rig alongside his long-standing Meinl Byzance pieces. Produced by guitarist Karl Sanders with drums tracked in Kollias's native Athens, Greece, it is Nile's most recent studio album and completes a 6-album Nile drum-setup arc spanning 'Annihilation of the Wicked' (2005) through 2019. See the complete arc: [Ithyphallic drum setup (2007)](/articles/ithyphallic-drum-setup), [At the Gate of Sethu drum setup (2012)](/articles/at-the-gate-of-sethu-drum-setup), and [What Should Not Be Unearthed drum setup (2015)](/articles/what-should-not-be-unearthed-drum-setup)."
+        "answer": "'Vile Nilotic Rites' (Nile, 2019) marks George Kollias's transition to the Pearl Masterworks Stadium Exotic kit that remains his current flagship setup, and documents the first Zildjian cymbals entering his rig alongside his long-standing Meinl Byzance pieces. Produced by guitarist Karl Sanders with drums tracked in Kollias's native Athens, Greece, it completes a 6-album Nile drum-setup arc spanning 'Annihilation of the Wicked' (2005) through 2019. Nile followed it with 'The Underworld Awaits Us All' (August 2024, Napalm Records). See the complete arc: [Ithyphallic drum setup (2007)](/articles/ithyphallic-drum-setup), [At the Gate of Sethu drum setup (2012)](/articles/at-the-gate-of-sethu-drum-setup), and [What Should Not Be Unearthed drum setup (2015)](/articles/what-should-not-be-unearthed-drum-setup)."
       }
     ],
     "relatedAlbums": [
@@ -2009,7 +2009,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-05",
-          "dateModified": "2026-07-05"
+          "dateModified": "2026-12-28"
         },
         {
           "@type": "BreadcrumbList",
@@ -2143,7 +2143,7 @@ export const articles = {
               "name": "Why is Vile Nilotic Rites significant in George Kollias's gear history?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "'Vile Nilotic Rites' (2019) marks George Kollias's transition to the Pearl Masterworks Stadium Exotic kit and the first Zildjian cymbals in his setup, completing a 6-album Nile drum-setup arc from 'Annihilation of the Wicked' (2005) through this, Nile's most recent studio album."
+                "text": "'Vile Nilotic Rites' (2019) marks George Kollias's transition to the Pearl Masterworks Stadium Exotic kit and the first Zildjian cymbals in his setup, completing a 6-album Nile drum-setup arc from 'Annihilation of the Wicked' (2005) through this 2019 album."
               }
             }
           ]

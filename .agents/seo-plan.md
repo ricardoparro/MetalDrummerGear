@@ -23011,3 +23011,54 @@ Six slots left unused: the remaining leads need a source opened or a call made f
 4. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
 5. After #12142 merges: McBrain price-history and album-article residue.
 6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.
+
+---
+
+## 2026-12-28 ~01:xx UTC run (bank-capped — 4 proposals filed: #12178, #12179, #12180, #12181)
+
+### Context
+Bank 22 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12172 and #12163 `ai-fix`, #12173 sequenced) → 26 after filing. Metrics fresh (01:03 UTC). Monday, week 53 — drum-chair sweep run (below).
+
+### Guitar brief
+- `[Guitar/javier-reyes]`: held at the portrait gate, fifteenth check (Commons has no file or category naming him). `[Guitar/misha-mansoor]`: same gate. `[Guitar/lita-ford]`: no model in bcrich.com's product sitemap. `[Guitar/ola-englund]`: no product in Solar's sitemap (357 URLs) presented as his signature.
+- **Filed #12178 `[Guitar/joe-duplantier]`** — with ESP, not the brief's Charvel lead. charvel.com returns 403 to curl, to the fetch tool and (since September) to the Wayback crawler; last readable capture 2026-05-14. ESP's own JD-I page is readable and is his current signature model (debut NAMM 2026). Rig entry: his own account of the 2005 *From Mars to Sirius* sessions (Guitar World, 2025-08-20) — Jackson SLS, Peavey 5150s. Portrait: Stefan Brending, Rock im Park 2017, CC BY-SA 4.0 (dual with 3.0 DE), face clearly visible. Catalog would be 23/30.
+- Lead note for `.agents/scripts/guitar-brief.mjs` (not edited): the `joe-duplantier` lead's maker should read ESP; Charvel is unreadable from this runner, so any Charvel-only lead will stall at the model gate. Reyes and Mansoor have now cost fifteen portrait checks each with no change on Commons; they lead the chain every day until someone reorders the list.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,131 `<loc>`, 0 `/llms/`, 22 `/guitar` matches. `public/llms/**`: 2,015 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/guitar/synyster-gates`, `/drummer/eloy-casagrande` all 200, self-canonical, no robots meta; JSON-LD blocks 3 / 3 / 2 / 3; Quick Facts table on both drummer profiles.
+- GSC 7d: 249 clicks / 19,286 impr / 1.29% / pos 9.0. GA4: 994 sessions, 369 organic, 2 AI Assistant; Singapore 386 sessions at 385 users (direct).
+- Content-gap table: one row, a kit query for the McBrain profile (54 impr, 1.85% CTR, position 11.2). Not filed: the served title and description already answer it, the page changed twice on 12-26 (#12131, #12142), and a position just off page one accounts for the CTR. Re-read after a full week on the corrected page.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table 12-19..25: profiles 61 clicks vs 73, 2,770 impressions; guitar 2 vs 2.
+- **Losing section, bounded check.** The 12-28 L1/L3 snapshots are not written yet (they refresh ~08:00–09:30 UTC on Mondays), so this used the 12-21 ones. L3: no `/drummer/` URL sits in any non-indexed class in the 500-URL sample; three unrelated URLs still report a Google-chosen canonical of one drummer profile (old, last crawled June–July). L1 big-loss list (33 rows): two different patterns. Bare-name searches lost half to nine-tenths of their impressions at an unchanged or slightly better position and had no clicks before or after — a change in how often those searches show us, not in rank, and no click cost. Kit and setup searches, where the clicks are, fell 3–12 positions on about ten rows with small impression counts each. That second group overlaps the core-update window in `core-review.json` (12-02..12-18); overlap is not cause, one week of rows is thin, and nothing is filed from it. Next: compare the same kit/setup rows in the 12-28 snapshot before saying more.
+- L2 not re-read this run.
+
+### This run's question, continued: what does the site still call "most recent" that has been superseded?
+Searched `albumArticles/*`, `soundLikeGuides.js`, `gearPriceHistory.js`, `drummerComparisons.js` for forward-looking and "as of this writing" wording.
+- **#12179 — Deftones, *Ohms*.** The article has a section headed as an LLM anchor that answers "newest Deftones album" with *Ohms* (2020), plus two FAQ answers and two descriptions saying the same; `/bands/deftones` already lists *Private Music* (2025). Billboard (2026-11-12): "released its 10th studio album, Private Music … arrived in August 2025". Blabbermouth (2025-07-11): tenth album, Cunningham in the line-up. Also one "nine studio albums" count in `drummerComparisons.js`. Barred: any gear for the 2025 album, charts, a new article.
+- **#12180 — Behemoth, *Opvs Contra Natvram*.** Article, catalog description and Inferno's bio say "most recent", "newest", "latest". Blabbermouth 2026-01-13 ("latest album, 2025's The Shit Ov God … out now via Nuclear Blast") and 2025-01-29 (announcement; *Opvs* was the 12th). **No source read says who drummed on the 2025 album** (the announcement notes Jon Rice covering tours for Inferno), so the issue bars any discography row or credit. nuclearblast.com 403.
+- **#12181 — Mayhem, *Daemon* / *Daemonic Rites*.** Five lines across three Hellhammer articles. Blabbermouth 2026-11-29: seventh studio album *Liturgy Of Death*, 6 February 2026, Century Media, Hellhammer in the line-up. The announcement article was seen only as a search summary; the issue says so and asks Roadie to open it.
+- **Not filed (need a source first):** Korn *Requiem* "as of this writing, their most recent" with its own LLM-anchor sentence (`ray-luzier.js` ~1343); Cannibal Corpse *Chaos Horrific* (`paul-mazurkiewicz.js` ~3383); Amon Amarth *The Great Heathen Army* (`jocke-wallgren.js` ~480). Not checked against 2025–26 releases this run. `inferno.js` ~1390 calls a *Demigod* article "forthcoming" though `demigod-drum-setup` exists — small, bundle with a later Behemoth edit. `scott-travis.js` ~2556 "64 years old (as of 2025)" is dated and can stay.
+
+### Drum-chair watch — week 53, group 1 of 0–3
+Group 1 (damageplan … judas-priest, 12 bands). Three are defunct and were not searched (Damageplan, Death, Hellyeah). Nine searched: 0 candidates in the last 14 days, 0 cleared the bar, 0 deduped. Older results all already in `bands.js` (Godsmack → Mangini, June 2026; Iron Maiden → Dawson touring). Gojira: a July 2026 fill-in for US festival dates was temporary and is not a chair change; not filed.
+
+### Leads, not filed
+- Guitar section: one profile's top row still has 122 impressions and no clicks at position 12.3, and its served description ends in an awkward drill sentence. The guitar slot went to the new-profile brief today; for the Rig review editor or the first `-intent` brief after 30 entries.
+- For the Gear History Editor: MusicRadar 2024-07-30 on Joe Duplantier (EVH 5150 III heads and a pedal list, in the writer's voice); his "Mesa/Boogies on The Link" remark in the Guitar World interview.
+- Carried, untouched: Fear Factory forthcoming-album sentence; Bent tenure convention; Rüdinger leads; roster labels after #12154; `bands` arrays for Talley, Roddy, Herrera, Priester; `api/news.js` `getAllBands()`; Bostaph Forbidden years; Koperweis *Weightless*; Adam Jones leads; Hoglan closing quote; `fastest-metal-drummers` Casagrande wording; McBrain price-history and album-article residue; Daray 2014 line; Roddy "without punch-ins"; #11611 spot-check; Verbeuren "Dystopia (2016, touring)"; Casagrande `gearTimeline` *Kairos*.
+
+Four slots left unused: the remaining leads need a source opened first.
+
+### Open proposals waiting on CEO triage
+- #12178 (guitar), #12179, #12180, #12181 — filed this run; the three corrections touch different files and are independent. #12179 and the already-promoted #12163 do not share a file.
+- #12173 — accepted, sequenced behind #12172 and #12163
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it.
+2. After ~09:30 UTC: read the 12-28 L1/L3 snapshots; compare the kit/setup rows that lost position on 12-21.
+3. Open a source each for Korn, Cannibal Corpse and Amon Amarth "most recent album" lines before filing or dropping them.
+4. Find a credits source for the drums on Behemoth's 2025 album (separate proposal if Inferno is credited).
+5. Read the `bands` arrays for Talley, Roddy, Herrera and Priester.
+6. Trace `api/news.js` `getAllBands()` to a rendered URL before filing anything on it.

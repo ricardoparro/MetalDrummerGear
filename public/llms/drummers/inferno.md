@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/inferno"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-28"
 ---
 
 # Inferno — Drum Kit & Gear Setup
@@ -50,7 +50,7 @@ Inferno's drumming combines blistering speed with surgical precision, delivering
 - **2009** — Released "Evangelion," charting in multiple countries
 - **2014** — Released "The Satanist," widely considered Behemoth's masterpiece
 - **2018** — Released "I Loved You at Your Darkest," continuing success
-- **2022** — Released "Opvs Contra Natvram," latest studio album
+- **2022** — Released "Opvs Contra Natvram"
 - **2024** — Continues as extreme metal's elite drummer
 
 ## Style & Influences
@@ -82,7 +82,7 @@ Inferno's drumming is characterized by relentless intensity, metronomic precisio
 - **Behemoth - Evangelion** (2009, Nuclear Blast) — Chart success
 - **Behemoth - The Satanist** (2014, Nuclear Blast) — Masterpiece
 - **Behemoth - I Loved You at Your Darkest** (2018, Nuclear Blast) — Continued evolution
-- **Behemoth - Opvs Contra Natvram** (2022, Nuclear Blast) — Latest album
+- **Behemoth - Opvs Contra Natvram** (2022, Nuclear Blast) — Twelfth studio album
 
 **Tours:**
 
@@ -242,4 +242,4 @@ Dated brand-endorsement timeline: [Inferno's endorsement history](https://metalf
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

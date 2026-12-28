@@ -4349,10 +4349,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2022,
     "genre": "Blackened Death Metal",
     "title": "Opvs Contra Natvram Drum Setup: Inferno's Arsenal on Behemoth's 2022 Album",
-    "description": "Complete breakdown of Inferno's drum setup for Behemoth's Opvs Contra Natvram (2022), the band's most recent studio album. Discover the Pearl Masters MCX kit, Pork Pie snare, and Paiste 2002 Black cymbals behind Neo-Spartacvs and Versvs Christvs.",
+    "description": "Complete breakdown of Inferno's drum setup for Behemoth's Opvs Contra Natvram (2022), the band's twelfth studio album. Discover the Pearl Masters MCX kit, Pork Pie snare, and Paiste 2002 Black cymbals behind Neo-Spartacvs and Versvs Christvs.",
     "ogImage": "/images/albums/opvs-contra-natvram-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-28",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Behemoth, engineered by Daniel Bergstrand, mixed by Joe Barresi, mastered by Bob Ludwig"

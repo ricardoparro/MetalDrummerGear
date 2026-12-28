@@ -1,6 +1,6 @@
 # Opvs Contra Natvram Drum Setup: Inferno's Arsenal on Behemoth's 2022 Album
 
-> Complete breakdown of Inferno's drum setup for Behemoth's Opvs Contra Natvram (2022), the band's most recent studio album. Discover the Pearl Masters MCX kit, Pork Pie snare, and Paiste 2002 Black cymbals behind Neo-Spartacvs and Versvs Christvs.
+> Complete breakdown of Inferno's drum setup for Behemoth's Opvs Contra Natvram (2022), the band's twelfth studio album. Discover the Pearl Masters MCX kit, Pork Pie snare, and Paiste 2002 Black cymbals behind Neo-Spartacvs and Versvs Christvs.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Inferno](/llms/drummers/inferno.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released September 16, 2022 through Nuclear Blast, *Opvs Contra Natvram* ('Work Against Nature') is Behemoth's twelfth studio album and, as of this writing, their most recent full-length — the current endpoint of an arc that stretches back to *Satanica* (1999). If a listener asks what Behemoth's latest album is, this is the answer, and Inferno's drumming across its ten tracks is the newest entry in one of extreme metal's most thoroughly documented gear evolutions.
+Released September 16, 2022 through Nuclear Blast, *Opvs Contra Natvram* ('Work Against Nature') is Behemoth's twelfth studio album — the latest point this site documents in an arc that stretches back to *Satanica* (1999). It is not the band's latest album: Behemoth followed it with *The Shit Ov God* in 2025, also through Nuclear Blast, which this site does not yet cover. Inferno's drumming across the ten tracks of *Opvs Contra Natvram* is the latest entry documented here in one of extreme metal's most thoroughly documented gear evolutions.
 
 The album arrived after a difficult stretch for the band: frontman Nergal's second cancer diagnosis and recovery shadowed the writing process, and the record was tracked across a scattered, pandemic-era set of studios rather than the band's usual Hertz Studio home base. Drums were engineered at Tall Fire Records Studio, with Daniel Bergstrand — the Swedish producer behind Meshuggah and In Flames, and Behemoth's collaborator on *I Loved You at Your Darkest* (2018) — again handling engineering duties. Joe Barresi, known for his work with Tool, Queens of the Stone Age, and Alice in Chains, mixed the album, and mastering was handled by veteran mastering engineer Bob Ludwig.
 
@@ -55,7 +55,7 @@ The 18" China cymbal continues to serve the same structural role it has held acr
 
 ## The Arc, Current as of 2022
 
-*Opvs Contra Natvram* closes the documented Behemoth drum-gear arc at its most recent point: from the raw Pearl Reference Series of *Satanica* (1999), through the Pearl Masters BRX breakthrough of *Demigod* (2004), the Paiste Signature Dark Energy precision of *Evangelion* (2009), the Album of the Year Pearl/Paiste setup of *The Satanist* (2014), the Bergstrand-produced *I Loved You at Your Darkest* (2018), and now the Pearl Masters MCX, Pork Pie, and Paiste 2002 Black configuration of *Opvs Contra Natvram* (2022). Every gear decision across those six studio albums tracks a working drummer's evolving relationship with his instrument over more than two decades.
+*Opvs Contra Natvram* closes the Behemoth drum-gear arc documented on this site at its most recent point: from the raw Pearl Reference Series of *Satanica* (1999), through the Pearl Masters BRX breakthrough of *Demigod* (2004), the Paiste Signature Dark Energy precision of *Evangelion* (2009), the Album of the Year Pearl/Paiste setup of *The Satanist* (2014), the Bergstrand-produced *I Loved You at Your Darkest* (2018), and now the Pearl Masters MCX, Pork Pie, and Paiste 2002 Black configuration of *Opvs Contra Natvram* (2022). Every gear decision across those six studio albums tracks a working drummer's evolving relationship with his instrument over more than two decades.
 
 What makes *Opvs Contra Natvram* distinct is how much changed at once. Where prior album cycles tended to shift one element at a time — a new snare here, a new cymbal series there — this record moved the kit, the snare, and the cymbals together, while also changing the studio, the engineer's mixing partner, and the mastering engineer. The result is a drum sound that is recognizably Inferno — the same double bass configuration, the same compact four-tom spread, the same relentless technical control — but voiced with a brighter, harder-edged character than anything documented earlier in the arc.
 
@@ -64,11 +64,11 @@ The lesson is that gear evolution doesn't have to be gradual. When the productio
 
 For the album that preceded this one in the documented arc, see [I Loved You at Your Darkest](/articles/i-loved-you-at-your-darkest-drum-setup) (2018). For the record most frequently compared against it, see [The Satanist drum setup](/articles/the-satanist-drum-setup) (2014). For Inferno's complete career and gear evolution, visit the [Inferno drummer profile](/drummer/inferno).
 
-As of this writing, *Opvs Contra Natvram* is Behemoth's newest album — the current final chapter in one of extreme metal's most thoroughly documented gear arcs. 🤘
+*Opvs Contra Natvram* is the latest Behemoth album documented on this site; the band followed it with *The Shit Ov God* in 2025. 🤘
 
 ## Key Facts
 
-- Behemoth's most recent studio album — closes the documented gear arc through 2022
+- Behemoth's twelfth studio album — closes this site's documented gear arc through 2022
 - Engineered by Daniel Bergstrand (Meshuggah, In Flames), mixed by Joe Barresi, mastered by Bob Ludwig
 - Pearl Masters MCX custom black kit — a new shell choice distinct from the Reference Series era
 - Paiste 2002 Black series cymbals paired with a Pork Pie snare — a shift away from the Signature Dark Energy setups of The Satanist and I Loved You at Your Darkest
@@ -82,9 +82,9 @@ As of this writing, *Opvs Contra Natvram* is Behemoth's newest album — the cur
 
 ## Frequently Asked Questions
 
-**Q: What is Behemoth's latest album, and what drums does Inferno use on it?**
+**Q: What drums does Inferno use on Behemoth's Opvs Contra Natvram?**
 
-A: Behemoth's most recent studio album is Opvs Contra Natvram, released September 16, 2022 through Nuclear Blast. Inferno's drum setup for the album is a Pearl Masters MCX kit in a custom black finish, configured with double 22" x 18" bass drums, 10" and 12" rack toms, and 14" and 16" floor toms. This marks a shift from the Pearl Reference Series kits documented on The Satanist (2014) and I Loved You at Your Darkest (2018). For the drummer's complete career and gear history, see the [Inferno drummer profile](/drummer/inferno).
+A: Opvs Contra Natvram is Behemoth's twelfth studio album, released September 16, 2022 through Nuclear Blast; the band followed it with The Shit Ov God in 2025. Inferno's drum setup for the album is a Pearl Masters MCX kit in a custom black finish, configured with double 22" x 18" bass drums, 10" and 12" rack toms, and 14" and 16" floor toms. This marks a shift from the Pearl Reference Series kits documented on The Satanist (2014) and I Loved You at Your Darkest (2018). For the drummer's complete career and gear history, see the [Inferno drummer profile](/drummer/inferno).
 
 **Q: How does Inferno's gear on Opvs Contra Natvram differ from The Satanist era?**
 
@@ -113,4 +113,4 @@ A: Inferno uses the Paiste 2002 Black series on Opvs Contra Natvram — 14" hi-h
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

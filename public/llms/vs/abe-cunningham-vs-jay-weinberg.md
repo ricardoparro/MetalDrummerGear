@@ -56,7 +56,7 @@ A: Jay Weinberg's Slipknot drumming is built around raw power and sustained extr
 A: Abe Cunningham plays a Tama Starclassic Bubinga kit with a snare matching his Tama Starclassic Bubinga shell pack (no separate model publicly documented) and Zildjian cymbals, driven by a Tama Iron Cobra double pedal. Jay Weinberg played an SJC Custom Drums kit with a SJC "The Crucible" brass snare and Zildjian cymbals, driven by a DW 9000 double bass pedal and Roland electronics.
 
 **Q: What bands did each play for?**
-A: Abe Cunningham co-founded Deftones in 1988, left briefly in 1990, and has been the band's drummer continuously since returning in 1993, spanning nine studio albums including "White Pony" (2000) and "Ohms" (2020). Jay Weinberg drummed for Slipknot from 2014 to 2023, recorded three studio albums, and later joined Suicidal Tendencies in 2024, departing that band in January 2026.
+A: Abe Cunningham co-founded Deftones in 1988, left briefly in 1990, and has been the band's drummer continuously since returning in 1993, spanning ten studio albums including "White Pony" (2000) and "Ohms" (2020). Jay Weinberg drummed for Slipknot from 2014 to 2023, recorded three studio albums, and later joined Suicidal Tendencies in 2024, departing that band in January 2026.
 
 ---
 
@@ -67,4 +67,4 @@ A: Abe Cunningham co-founded Deftones in 1988, left briefly in 1990, and has bee
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*

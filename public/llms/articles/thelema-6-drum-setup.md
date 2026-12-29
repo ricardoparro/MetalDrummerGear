@@ -75,7 +75,7 @@ For the full arc of what this transitional technique became, the [Evangelion dru
 - Double 22" x 18" bass drums — independent control during evolving kick technique
 - Focused two-rack, two-floor tom configuration matching blast-primary album approach
 - Pearl Masters Premium preceded Inferno's later Pearl Reference Series studio preference
-- Estimated kit value: $2,500–4,000 (Pearl Masters Premium, new 2002 pricing); $1,200–2,500 (current used market)
+- Estimated kit value: $2,500–4,000 (Pearl Masters Premium); $1,200–2,500 (current used market)
 - Estimated snare value: $400–700 (Pearl premium snare, this era)
 
 ## Frequently Asked Questions

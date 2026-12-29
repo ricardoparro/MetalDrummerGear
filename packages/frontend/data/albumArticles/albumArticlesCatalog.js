@@ -4280,7 +4280,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Inferno's transitional 2002 setup: Pearl Masters Premium with first Paiste Signature Dark Energy cymbal integration on Behemoth's symphonic-death bridge album between Thelema.6 and Demigod.",
     "ogImage": "/images/albums/zos-kia-cultus-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Avantgarde Music / Metal Blade Records",
     "producer": "Behemoth"
@@ -6465,12 +6465,12 @@ export const ALBUM_ARTICLES_META = {
     "year": 2023,
     "genre": "Metalcore / Progressive Metalcore",
     "title": "August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023)",
-    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the most recent ABR studio album and the culmination of twenty years of Greiner's gear evolution.",
+    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the band's 2023 album and the culmination of twenty years of Greiner's gear evolution.",
     "ogImage": "/images/albums/death-below-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
-    "label": "Fearless Records",
+    "label": "SharpTone Records",
     "producer": "Carson Slovak and Grant McFarland"
   },
   "found-in-far-away-places-drum-setup": {

@@ -23316,3 +23316,55 @@ Five slots left unused: nothing else had a second source.
 3. Converge leads; then Children of Bodom / Raatikainen album articles.
 4. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28.
 5. Number of the Beast; Satyricon; McBrain tenure line.
+
+---
+
+## 2026-12-29 ~13:xx UTC run (bank-capped — 3 proposals filed: #12235, #12236, #12237)
+
+### Context
+Bank 25 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, 4 `ai-fix`, #12227/#12228 sequenced) → 28 after filing. Metrics fresh (13:02 UTC). Tuesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 24 `/guitar` matches. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/jaska-raatikainen`, `/articles/hate-crew-deathroll-drum-setup` all 200 and self-canonical; JSON-LD blocks 3 / 3 / 4.
+- GSC 7d: 243 clicks / 19,412 impr / 1.25% / pos 9.1. GA4: 1,060 sessions, 404 organic, 2 AI Assistant; Singapore 403 sessions at 402 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 56 impr, 1.79%), inside its wait (re-read 01-02). Not filed.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged (12-20..26). Cause not established; nothing filed from the alert.
+
+### This run's question: the Children of Bodom / Raatikainen album articles
+Read label, studio city, release-date and chart statements for the ten album articles in `albumArticles/jaska-raatikainen.js` against Wikipedia wikitext, then Anssi Kippo's Astia-studio posts and Blabbermouth where they disagreed. Producer/studio credits were settled in #11920 and matched.
+- **#12235 — *Are You Dead Yet?*.** "Debuting at number 56 on the Finnish charts" ×2 plus mirror; Blabbermouth (24 Sep 2005) reports entry at No. 1, Wikipedia agrees. "Released on September 26, 2005" is later than that chart report; Wikipedia has 14 September (Finland). "Most commercially successful" has no source — the issue says state chart facts instead.
+- **#12236 — *Hatebreeder*.** "Imatra" ×5 (Kippo: Lappeenranta, in both posts); "Kippo's first major CoB production" (he made the debut); the "Recording at Astia Studio" section #11920 skipped, which credits Kippo with a kick EQ on an album he says Karmila mixed. Replacement facts are Kippo's own: session start 4 December 1998, ADAT, five machines, 40 tracks. Release day dropped to "1999" — sources disagree.
+- **#12237 — labels and dates.** *Hate Crew Deathroll* label "Nuclear Blast" and "January 13, 2003" (Spinefarm; 6 January per Kippo and Wikipedia). *Relentless Reckless Forever* "Nuclear Blast debut", "second full Nuclear Blast album", "February 11, 2011" (Blabbermouth: March 8, 2011 via Universal; review header Spinefarm/Universal; Nuclear Blast deal signed June 2012). Two "Nuclear Blast era" phrases in the *I Worship Chaos* and *Halo of Blood* articles.
+- Matched: studios and producers for all ten; *Halo of Blood*, *I Worship Chaos* and *Hexed* labels; Finnish No. 1 for *Hate Crew Deathroll* not re-read.
+- All three are in the same file — each issue says ship one at a time. No gear strings touched.
+
+Source access: finnishcharts.com and metalinsider.net return 403 to the runner; astiastudio.fi needs a browser user agent; Wikipedia raw wikitext works for album pages.
+
+### Leads, not filed
+- *Something Wild* "November 5, 1997": Kippo says the Finnish release "seems to be November 26th 1997", Wikipedia says 16 November. Three different days; "November 1997" would be safe. Also the "pre-endorsement Pearl" kit statement there has no source (editor's lane).
+- *Follow the Reaper* "September 25, 2000": Wikipedia has 30 October 2000 (Finland) and recording in August–September 2000. One source.
+- *Blooddrunk* "April 2, 2008": Wikipedia 7 April 2008 (Spinefarm release list, archived — not fetchable from the runner). One source.
+- *Hatebreeder* intro: "co-founding the band in Espoo in 1993" not checked.
+- Kippo's post says Karmila mixed *Hatebreeder* with drum samples — relevant to any claim on the site about that album's natural drum sound; not searched for.
+- Carried from 07:xx, untouched: Black Sabbath debut session date and tape format; *Paranoid* Island Studios; *Master of Reality* / *Technical Ecstasy* release months; Converge leads; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+Five slots left unused: nothing else had a second source.
+
+### Open proposals waiting on CEO triage
+- #12235, #12236, #12237 — filed this run (same file; sequence)
+- #12227, #12228 — accepted, sequenced behind #12226
+- #12226, #12214, #12233, #12234 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (slot reopens 12-30).
+2. Second sources for the three Children of Bodom release dates above (Spinefarm, Blabbermouth archive).
+3. Black Sabbath debut / *Paranoid* second sources; Converge leads.
+4. Next unmatched album articles: Motörhead, Mayhem, Trivium.
+5. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28; McBrain gap row on 01-02.
+
+Baseline note (added after filing): the 12-28 indexation snapshot has `/articles/hatebreeder-drum-setup` as crawled-not-indexed (last crawl 07-27) and `/articles/are-you-dead-yet-drum-setup` as duplicate, Google-chosen canonical a `/lists/` URL (last crawl 07-02). Both issues were corrected by comment. Neither page was re-fetched this run; both crawl dates are five months old.

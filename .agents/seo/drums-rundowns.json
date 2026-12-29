@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-29/daily",
+  "window": "2026-12-29/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -182,27 +182,6 @@
       "slug": "charlie-benante",
       "added": "2026-12-21",
       "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "teMaTRUJWAo",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "VCVgkkriatk",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "HoITD46WiAM",
-      "slug": null,
-      "added": "2026-12-22",
-      "checked": "2026-12-22",
       "status": "pending"
     },
     {
@@ -790,6 +769,27 @@
       "id": "yw7-cSwtXtw",
       "slug": null,
       "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "teMaTRUJWAo",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "VCVgkkriatk",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "HoITD46WiAM",
+      "slug": null,
+      "added": "2026-12-22",
       "checked": "2026-12-29",
       "status": "pending"
     }

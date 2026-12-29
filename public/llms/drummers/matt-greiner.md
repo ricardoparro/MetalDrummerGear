@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Mapex"
 profile_url: "https://metalforge.io/drummer/matt-greiner"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-29"
 ---
 
 # Matt Greiner — Drum Kit & Gear Setup
@@ -49,7 +49,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
 - **2011** — Released "Leveler," reaching #11 on Billboard 200
 - **2015** — Released "Found in Far Away Places," Grammy-nominated
 - **2017** — Received Pearl Drums Matt Greiner Signature Snare
-- **2019** — Released "Guardians," reaching #9 on Billboard 200
+- **2020** — Released "Guardians," reaching #9 on Billboard 200
 - **2020** — Grammy nomination for Best Metal Performance ("Defender")
 - **2023** — Released "Death Below" to critical acclaim
 
@@ -82,7 +82,8 @@ Matt Greiner's drumming style is characterized by powerful, precise playing with
 - **August Burns Red - Found in Far Away Places** (2015, Fearless) — Grammy nominated
 - **August Burns Red - Phantom Anthem** (2017, Fearless) — #10 Billboard 200
 - **August Burns Red - Guardians** (2020, Fearless) — Grammy nominated
-- **August Burns Red - Death Below** (2023, SharpTone) — Most recent release
+- **August Burns Red - Death Below** (2023, SharpTone)
+- **August Burns Red - Season of Surrender** (2026, Fearless)
 
 **Tours:**
 
@@ -252,4 +253,4 @@ Dated brand-endorsement timeline: [Matt Greiner's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

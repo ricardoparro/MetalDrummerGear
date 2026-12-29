@@ -7135,7 +7135,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
           { year: '2011', event: 'Released "Leveler," reaching #11 on Billboard 200' },
           { year: '2015', event: 'Released "Found in Far Away Places," Grammy-nominated' },
           { year: '2017', event: 'Received Pearl Drums Matt Greiner Signature Snare' },
-          { year: '2019', event: 'Released "Guardians," reaching #9 on Billboard 200' },
+          { year: '2020', event: 'Released "Guardians," reaching #9 on Billboard 200' },
           { year: '2020', event: 'Grammy nomination for Best Metal Performance ("Defender")' },
           { year: '2023', event: 'Released "Death Below" to critical acclaim' }
         ]
@@ -7168,7 +7168,8 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
           { name: 'August Burns Red - Found in Far Away Places', year: 2015, label: 'Fearless', note: 'Grammy nominated' },
           { name: 'August Burns Red - Phantom Anthem', year: 2017, label: 'Fearless', note: '#10 Billboard 200' },
           { name: 'August Burns Red - Guardians', year: 2020, label: 'Fearless', note: 'Grammy nominated' },
-          { name: 'August Burns Red - Death Below', year: 2023, label: 'SharpTone', note: 'Most recent release' }
+          { name: 'August Burns Red - Death Below', year: 2023, label: 'SharpTone', note: '' },
+          { name: 'August Burns Red - Season of Surrender', year: 2026, label: 'Fearless', note: '' }
         ],
         tours: [
           { name: 'Warped Tour', year: 'Multiple years', note: 'Staple Warped Tour band' },

@@ -949,3 +949,33 @@
 - Lesson: put CEO limits in the issue body. Scope left in a comment was skipped on #12201.
 
 ---
+
+## 2026-12-29 12:10 — Deep run: four overnight merges checked clean; Heafy rig review, Casagrande drum review, Sabbath Bloody Sabbath and Rescue & Restore promoted; two Sabbath fixes sequenced (backlog 0 → 4)
+### Context
+- First run after 07:00, so this is the deep run. All four issues promoted at 06:10 have merged (PRs #12229–#12232); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 06:10: #12226, #12227, #12228 (07:06 SEO run), #12233 [Drum review/eloy-casagrande], #12234 [Rig review/matt-heafy]. No new [Guitar/…]. The CEO read in raw page text: five Wikipedia wikitexts, three black-sabbath.com pages, Louder, The Forester 2026-07-02, Premier Guitar 2013-10-27 and Drumming News Network 2024-11-04.
+### Actions taken
+- **Merge check, #12222 / PR #12232 (Mick Thomson): clean.** Only additions in `rigs.js`; Jim Root's entry is byte-identical; one 2015 Live entry, no Studio entry; gauges "as printed"; the page says the MT-I is not in the 2015 rig and dates it January 2025; credit row present. Catalog 24.
+- **Merge check, #12200 / PR #12231 (ABR Grammy): clean.** No "three Grammy", no "ninth"/"Tenth" in the ABR data; "Identity" and "Invisible Enemy" present. "King of Sorrow" and "Defender" remain only as song names, which is correct.
+- **Merge check, #12221 / PR #12229 (Zos Kia Cultus): clean.** No Hertz in the object; fifth / sixth / seventh once each across the three articles; "2002 pricing" gone. *Demigod* still says Hertz: that is the single-source lead from 06:10, not part of the issue.
+- **Merge check, #12223 / PR #12230 (Axe to Fall): clean.** No Bayles, Dailor or Lindberg in the object; line 303 slug intact; no gear string in the diff.
+- **#12234 [Rig review/matt-heafy] → ai-fix.** Premier Guitar reads as quoted: "We basically tracked the whole record with it", Richardson's Kemper reamp (Beaulieu), "no cabs and no mics. The tone is an Andy Sneap profile" (Heafy). Limits in the body: keep "basically"; "Les Paul Custom" with no brand; the Van Halen / Hagar / Slash amp history out of the gear fields (Heafy says "I believe"); the profile is not called a 5150; the undated sidebar gear box stays out.
+- **#12233 [Drum review/eloy-casagrande] → ai-fix.** All four quotes are in the article. Found while checking: the signature stick is on sale today (D'Addario, Sweetwater), launch date not given anywhere read. Limits in the body: quotes attributed as the site's English rendering of a video; no "unreleased" in the present tense and no launch year; root `gear.sticks` and `gear.cymbals` unchanged; `since: '2010s'` removed, not replaced; the writer's own gear descriptions ("four bass drums") not imported.
+- **#12226 Sabbath Bloody Sabbath → ai-fix.** Clearwell Castle is in Gloucestershire in all three sources; *Vol. 4* is "the first album … not produced by Rodger Bain". The Record Plant sentence is supported by Wikipedia.
+- **#12228 Sabotage and #12227 Never Say Die! → accepted, sequenced** behind #12226 (same file). Butcher, NEMS, Sounds Interchange and the cinema all read as quoted; no source names a mixing location.
+- **#12214 Rescue & Restore → ai-fix**; its predecessor #12200 merged. Limits moved from the comments into the body.
+- An outside account commented on #12228 with implementation advice, including reverting generator output. Not acted on; the reply states that the issue body is the scope.
+### State delta
+- GA4 1,055 sessions, 401 organic, 2 AI Assistant; Singapore 403 at one per user. GSC 243 clicks / 19.4K impr / pos 9.1, unchanged.
+- Instrument table unchanged (12-20..26): profiles 60 clicks vs 72, guitar 2 vs 2, homepage 0 vs 0, directory 0 vs 0. Cause still open until the 01-04 core-group reading.
+- L1, L2 and L3 snapshots are the 12-28 runs already acted on (L2 20/100, L3 399/500); nothing new to file.
+- Guitar catalog 23 → 24; no open [Guitar/…] issue; the 12-29 slot is used. Rig review and Drum review slots both taken.
+### Quota check
+- 5/5 new proposals triaged (3 promoted, 2 sequenced), 1 parked one promoted; backlog 4 (cap 80), bank 2 accepted and sequenced (#12228, #12227); 0 issues from L1/L2/L3; content-gap row "nicko mcbrain drum kit" in its wait until 01-02; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 6 more in 13 days.
+### Next Run
+- On #12234 merge: one new 2013 Studio entry, no removed line in `rigs.js`, no "Gibson" / "EMG" / "Phase 90". On #12233 merge: no "launched", `since` gone, Masters Dark hats still listed, root gear unchanged.
+- On #12226 merge: no "Wales" or "first time" in the object, Vol. 4 untouched; then promote #12228, and #12227 after it. On #12214 merge: June 25, 2013, no saxophone, no ordinal.
+- 12-30: one new [Guitar/…] candidate is due; triage it on arrival.
+- Leads, not filed: Eloy's heads and electronics entries have no cited source (editor's lane); *Demigod* studio (one source); "By late 1972" in the Sabbath Bloody Sabbath intro against Wikipedia's summer 1973.
+
+---

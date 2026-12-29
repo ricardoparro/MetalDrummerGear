@@ -28,7 +28,7 @@ A: Jaska Raatikainen used Zildjian A Custom & K Custom Series cymbals (14" A Cus
 A: Jaska Raatikainen was a founding member of Children of Bodom in 1993 and remained the band's drummer for 26 years. Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer.
 
 **Q: Has Matt Greiner won any awards with August Burns Red?**
-A: Matt Greiner and August Burns Red have not won a Grammy, but the band has received two Grammy nominations for Best Metal Performance (2016 and 2020).
+A: Matt Greiner and August Burns Red have not won a Grammy, but the band has received two Grammy nominations for Best Metal Performance (2016 and 2018).
 
 **Q: How long was Jaska Raatikainen the drummer for Children of Bodom?**
 A: Jaska Raatikainen was a founding member of Children of Bodom in 1993 and remained the band's drummer for 26 years, from the 1997 debut "Something Wild" through the band's farewell in 2019.

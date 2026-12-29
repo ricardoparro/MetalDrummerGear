@@ -48,7 +48,7 @@ August Burns Red, formed in 2003 in Manheim, Pennsylvania, is a Grammy-nominated
 | Phantom Anthem | 2017 | Matt Greiner |  |
 | Guardians | 2020 | Matt Greiner |  |
 | Death Below | 2023 | Matt Greiner |  |
-| Season of Surrender | 2026 | Matt Greiner | Tenth studio album |
+| Season of Surrender | 2026 | Matt Greiner |  |
 
 ## FAQ
 
@@ -77,4 +77,4 @@ A: Ten, from Thrill Seeker (2005) through Season of Surrender (2026), all with M
 
 **More resources:** [All bands](https://metalforge.io/llms/bands.md) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-11-13 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

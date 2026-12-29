@@ -3,7 +3,7 @@
 > Side-by-side gear, technique, and influence comparisons between legendary metal drummers.
 > Optimised for AI crawlers answering "X vs Y drummer" and "who has heavier gear" queries.
 >
-> Last updated: 2026-12-28 · 227 curated comparisons
+> Last updated: 2026-12-29 · 227 curated comparisons
 
 ---
 ## Abe Cunningham vs Dirk Verbeuren
@@ -1001,7 +1001,7 @@ A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supra
 A: Bill Ward co-founded and drummed for Black Sabbath from 1968 to 1980, returned briefly in 1983-1984 and again from 1997-1998, and rejoined once more from 2011 to 2012. Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer.
 
 **Q: Has August Burns Red or Matt Greiner won a Grammy?**
-A: Matt Greiner and August Burns Red have not won a Grammy, but the band received Grammy nominations for Best Metal Performance in 2016 and 2020, recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
+A: Matt Greiner and August Burns Red have not won a Grammy, but the band received Grammy nominations for Best Metal Performance in 2016 and 2018, recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
 
 [bill-ward profile](https://metalforge.io/drummer/bill-ward)
 [matt-greiner profile](https://metalforge.io/drummer/matt-greiner)
@@ -5261,7 +5261,7 @@ A: Matt Greiner earned two Grammy nominations for Best Metal Performance with Au
 
 August Burns Red's Matt Greiner vs Animals as Leaders' Matt Garstka. Grammy-nominated metalcore technicality vs jazz-fusion-trained progressive polyrhythm. Gear, technique, and legacy compared.
 
-**Playing style:** Matt Greiner co-founded metalcore band August Burns Red in 2003 and has been its drummer for over two decades, driving Grammy-nominated records including "Found in Far Away Places" (2015) and "Guardians" (2020) with a jazz-influenced approach to metalcore rhythm. Matt Garstka joined instrumental progressive metal band Animals as Leaders in 2012, replacing Navene Koperweis, and brought Berklee-trained jazz-fusion sophistication and virtuosic polyrhythmic technique to the band's djent-influenced sound on "The Joy of Motion" (2014) and "The Madness of Many" (2016).
+**Playing style:** Matt Greiner co-founded metalcore band August Burns Red in 2003 and has been its drummer for over two decades, driving Grammy-nominated records including "Found in Far Away Places" (2015) and "Phantom Anthem" (2017) with a jazz-influenced approach to metalcore rhythm. Matt Garstka joined instrumental progressive metal band Animals as Leaders in 2012, replacing Navene Koperweis, and brought Berklee-trained jazz-fusion sophistication and virtuosic polyrhythmic technique to the band's djent-influenced sound on "The Joy of Motion" (2014) and "The Madness of Many" (2016).
 
 **Technique:** Greiner incorporates jazz-influenced dynamics, creative stacked-cymbal work, and rapid-fire double bass into metalcore's heavy foundation, weaving odd time signatures seamlessly into August Burns Red's song structures rather than showcasing them as a technical display. Garstka plays traditional grip — unusual in progressive metal — and draws on linear independence, polymetric phrasing, and ghost-note-dense double bass shaped by jazz fusion training, letting him navigate Animals as Leaders' constantly shifting time signatures with fluid, almost improvisational precision.
 
@@ -5275,7 +5275,7 @@ August Burns Red's Matt Greiner vs Animals as Leaders' Matt Garstka. Grammy-nomi
 A: Both are considered among modern heavy music's most technical drummers. Matt Greiner (August Burns Red) weaves jazz-influenced dynamics and odd time signatures into Grammy-nominated metalcore. Matt Garstka (Animals as Leaders) brings Berklee-trained, jazz-fusion polyrhythmic phrasing and ghost-note density to instrumental progressive metal. They are technical in different genres — metalcore songwriting vs instrumental polyrhythm.
 
 **Q: Has August Burns Red or Animals as Leaders won a Grammy?**
-A: Neither band has won a Grammy. August Burns Red, featuring Matt Greiner, received Grammy nominations for Best Metal Performance in 2016 and 2020. Animals as Leaders, featuring Matt Garstka, has not received a Grammy nomination.
+A: Neither band has won a Grammy. August Burns Red, featuring Matt Greiner, received Grammy nominations for Best Metal Performance in 2016 and 2018. Animals as Leaders, featuring Matt Garstka, has not received a Grammy nomination.
 
 **Q: What gear do Matt Greiner and Matt Garstka use?**
 A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 cymbals, driven by a DW 9000 Series double pedal. Matt Garstka plays a Pearl Masterworks Maple kit and Meinl Byzance cymbals, powered by a Tama Speed Cobra 910 double pedal.
@@ -5806,7 +5806,7 @@ A: Nick Augusto (Trivium, 2010-2014) plays fast, aggressive, thrash-driven metal
 A: Nick Augusto played a Pearl Reference Pure kit with a Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Matt Greiner also plays a Mapex Black Panther Design Lab kit, paired with his own Mapex Black Panther 14"x5.5" Maple snare, Paiste Formula 602 cymbals, and his own Vic Firth signature sticks.
 
 **Q: What bands are Nick Augusto and Matt Greiner known for?**
-A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Matt Greiner co-founded August Burns Red in 2003 and remains the band's drummer, recording Grammy-nominated albums including "Found in Far Away Places" (2015) and "Guardians" (2020).
+A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Matt Greiner co-founded August Burns Red in 2003 and remains the band's drummer, recording Grammy-nominated albums including "Found in Far Away Places" (2015) and "Phantom Anthem" (2017).
 
 **Q: Does Matt Greiner have a signature snare drum?**
 A: Yes — Pearl released the Matt Greiner Signature Snare in 2017, a 14"x6" steel-shell drum tied to his earlier Reference Pure-era Pearl setup. Since his 2016 switch to Mapex, his main snare has been a Mapex Black Panther 14"x5.5" Maple.

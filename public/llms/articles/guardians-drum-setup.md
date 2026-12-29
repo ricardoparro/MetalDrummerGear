@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on April 3, 2020, on Fearless Records, *Guardians* is August Burns Red's ninth studio album and one of the band's strongest commercial performances — debuting at #53 on the Billboard 200 and topping the Billboard Christian Albums chart. Produced once again by Carson Slovak and Grant McFarland at Think Loud Studios in York, Pennsylvania, *Guardians* arrived preceded by three singles — "Defender," "Bones," and "Paramount" — that gave fans an early look at Matt Greiner's playing on a record built around dense, riff-driven arrangements and some of the band's heaviest material in years.
+Released on April 3, 2020, on Fearless Records, *Guardians* is August Burns Red's 2020 album and one of the band's strongest commercial performances — debuting at #53 on the Billboard 200 and topping the Billboard Christian Albums chart. Produced once again by Carson Slovak and Grant McFarland at Think Loud Studios in York, Pennsylvania, *Guardians* arrived preceded by three singles — "Defender," "Bones," and "Paramount" — that gave fans an early look at Matt Greiner's playing on a record built around dense, riff-driven arrangements and some of the band's heaviest material in years.
 
 *Guardians* sits at a pivotal point in the ABR discography documented in this archive: it arrives after *Phantom Anthem* (2017) established the Zildjian/Sabian cymbal detour and after the Mapex Black Panther Design Lab kit — adopted in Greiner's 2016 switch from Pearl — had fully settled as his foundation, and it precedes *Death Below* (2023) by three years. On *Guardians*, Greiner's cymbal setup returns decisively to Meinl Byzance — specifically the Extra Dry and Dual series that would carry through, unchanged, into *Death Below*. That continuity makes *Guardians* the clearest evidence of when Greiner's modern, still-current cymbal identity actually locked into place.
 
@@ -64,7 +64,7 @@ For the record that immediately preceded this gear configuration, see the [Phant
 
 ## Key Facts
 
-- Released April 3, 2020 on Fearless Records — August Burns Red's ninth studio album, debuting at #53 on the Billboard 200 and #1 on Billboard Christian Albums
+- Released April 3, 2020 on Fearless Records, debuting at #53 on the Billboard 200 and #1 on Billboard Christian Albums
 - Produced by Carson Slovak and Grant McFarland at Think Loud Studios, York, Pennsylvania — the same producing team behind Phantom Anthem and Death Below
 - Matt Greiner's cymbal setup locks into Meinl Byzance Extra Dry and Dual series — the same configuration carried forward unchanged into Death Below (2023)
 - Three pre-release singles — 'Defender,' 'Bones,' and 'Paramount' — previewed some of the band's heaviest material since Leveler (2011)
@@ -107,4 +107,4 @@ A: *Guardians* (2020) sits between *Phantom Anthem* (2017) and *Death Below* (20
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

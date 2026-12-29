@@ -1,6 +1,6 @@
 # Leveler Drum Setup: Matt Greiner's Gear on August Burns Red's 2011 Album
 
-> Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Grammy-nominated Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.
+> Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Matt Greiner](/llms/drummers/matt-greiner.md)
@@ -12,13 +12,13 @@
 
 ## Overview
 
-Released on August 30, 2011, August Burns Red's *Leveler* is widely regarded as the band's defining artistic statement — a Grammy-nominated album that demonstrated metalcore could be progressive, melodic, and technically ferocious without sacrificing the aggressive core that defines the genre. At the rhythmic center of every track was Matt Greiner, whose drumming on *Leveler* set a new benchmark for what metalcore percussion could achieve.
+Released on August 30, 2011, August Burns Red's *Leveler* is widely regarded as the band's defining artistic statement — an album that demonstrated metalcore could be progressive, melodic, and technically ferocious without sacrificing the aggressive core that defines the genre. At the rhythmic center of every track was Matt Greiner, whose drumming on *Leveler* set a new benchmark for what metalcore percussion could achieve.
 
 Greiner brought a jazz-informed musicality to an aggressive context. Where many metalcore drummers treat the kit as a velocity-delivery system, Greiner used odd-meter patterns, complex polyrhythmic fills, and dynamic ghost note layering to create drum parts that function as composition — not just time-keeping. Tracks like "Empire" (a nearly eight-minute progressive epic) and the album's title track demand the kind of sustained technical execution and creative vision that separates great drummers from technical ones.
 
 For *Leveler*, Greiner recorded with a Pearl Reference kit — an upgrade from the Export/Vision setup of the band's earlier records, and a choice that defined the album's more refined drum tone. Around this same period, his longtime developing Meinl cymbal endorsement solidified into the named Byzance series. That refined character, combined with the darker, more controlled cut of his newly-named Byzance cymbal setup, gave *Leveler* its distinctive sound: aggressive but musical, heavy but never blunt.
 
-The album earned August Burns Red a Grammy nomination for Best Metal Performance — recognition that reflected both the band's songwriting ambition and Greiner's extraordinary playing. This article examines the gear behind that performance: every shell, cymbal, and pedal that Matt Greiner used to make *Leveler* the landmark album it became.
+This article examines the gear behind that performance: every shell, cymbal, and pedal that Matt Greiner used to make *Leveler* the landmark album it became.
 
 ## Gear Breakdown
 
@@ -76,7 +76,6 @@ For Matt Greiner's current gear — the Pearl Reference Pure and Meinl Byzance s
 ## Key Facts
 
 - Released August 30, 2011 on Metal Blade Records — ABR's most acclaimed studio album
-- Grammy nomination for Best Metal Performance recognized the album's technical and artistic achievement
 - Matt Greiner used a Pearl Reference kit — an upgrade from the Export/Vision setup of the band's earlier records
 - His Meinl cymbal endorsement solidified into the named Byzance series around this album
 - Odd-meter patterns and polyrhythmic fills across the album opened a new technical frontier for metalcore drumming
@@ -99,7 +98,7 @@ A: Matt Greiner is known for three interconnected technical qualities that are u
 
 **Q: What makes the drumming on Leveler unique?**
 
-A: *Leveler*'s drumming stands apart from metalcore contemporaries for its compositional ambition. Greiner doesn't simply support the songs — he co-writes them rhythmically. On tracks like "Empire" (nearly eight minutes, multiple time signature shifts) and "Pangaea," Greiner's drum parts function as independent musical statements that engage in dialogue with JB Brubaker's guitar work rather than simply driving beneath it. The jazz-informed dynamic range — ghost notes in heavy sections, explosive crashes placed at compositional high points rather than on every phrase — gives the album a musical sophistication that pure metalcore albums typically lack. The Grammy nomination for Best Metal Performance recognized what genre fans already knew: *Leveler* raised the bar. For the broader context of Greiner's approach, see the [metalcore drumming techniques guide](/techniques/metalcore-drumming) and his [full drummer profile](/drummer/matt-greiner).
+A: *Leveler*'s drumming stands apart from metalcore contemporaries for its compositional ambition. Greiner doesn't simply support the songs — he co-writes them rhythmically. On tracks like "Empire" (nearly eight minutes, multiple time signature shifts) and "Pangaea," Greiner's drum parts function as independent musical statements that engage in dialogue with JB Brubaker's guitar work rather than simply driving beneath it. The jazz-informed dynamic range — ghost notes in heavy sections, explosive crashes placed at compositional high points rather than on every phrase — gives the album a musical sophistication that pure metalcore albums typically lack. For the broader context of Greiner's approach, see the [metalcore drumming techniques guide](/techniques/metalcore-drumming) and his [full drummer profile](/drummer/matt-greiner).
 
 **Q: What cymbals did Matt Greiner use on Leveler?**
 
@@ -117,4 +116,4 @@ A: During the *Leveler* (2011) sessions, Matt Greiner's long-developing Meinl cy
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

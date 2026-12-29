@@ -6314,7 +6314,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Matt Greiner used to record August Burns Red's metalcore breakthrough Constellations (2009). The Audiohammer-era Pearl Vision kit, developing Meinl cymbal setup, and the playing style that defined the ABR sound — peaking at #16 on the Billboard 200.",
     "ogImage": "/images/albums/constellations-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Solid State Records",
     "producer": "Jason Suecof"
@@ -6333,10 +6333,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2011,
     "genre": "Metalcore / Progressive Metal",
     "title": "Leveler Drum Setup: Matt Greiner's Gear on August Burns Red's 2011 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Grammy-nominated Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.",
+    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.",
     "ogImage": "/images/albums/leveler-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Metal Blade Records",
     "producer": "Jason Suecof"
@@ -6380,7 +6380,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Messengers (2007). Complete breakdown of the Pearl Export/Vision kit, his still-developing Meinl cymbal setup, and the double-pedal foundation — an early chapter of one of metalcore's most influential drum setups.",
     "ogImage": "/images/albums/messengers-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Solid State Records",
     "producer": "Jason Suecof"
@@ -6402,7 +6402,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Rescue & Restore (2014). Complete breakdown of the Pearl Reference Pure kit, Meinl Byzance cymbals, Pearl Demon Drive pedals, and the modern, hometown-recorded sound of metalcore's most musical drummer.",
     "ogImage": "/images/albums/rescue-and-restore-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Solid State Records",
     "producer": "Carson Slovak & Grant McFarland"
@@ -6421,10 +6421,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2017,
     "genre": "Metalcore",
     "title": "August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017)",
-    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals, and the drumming that earned a Best Metal Performance nomination for 'King of Sorrow' at the 2018 Grammy Awards.",
+    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals. 'Invisible Enemy' was nominated for Best Metal Performance at the 60th Grammy Awards (2018).",
     "ogImage": "/images/albums/phantom-anthem-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Fearless Records",
     "producer": "Carson Slovak and Grant McFarland"
@@ -6446,7 +6446,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Guardians (2020). Mapex Black Panther Design Lab kit, Meinl Byzance Extra Dry cymbals, DW 9000 Series double pedal — the record that filled the gap between Phantom Anthem and Death Below in ABR's discography.",
     "ogImage": "/images/albums/guardians-drums.webp",
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Fearless Records",
     "producer": "Carson Slovak and Grant McFarland"
@@ -6490,7 +6490,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Gold-certified Found in Far Away Places (2015). Complete breakdown of the Pearl Reference Pure kit, Meinl Byzance cymbals, Pearl Demon Drive pedal, and the polyrhythmic technique behind ABR's most commercially successful album.",
     "ogImage": "/images/albums/found-in-far-away-places-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Fearless Records",
     "producer": "Carson Slovak and Grant McFarland"

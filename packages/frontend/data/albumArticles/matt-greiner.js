@@ -308,7 +308,7 @@ export const articles = {
     "producer": "Jason Suecof",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Matt Greiner's Drum Setup on August Burns Red's Constellations (2009)",
     "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Matt Greiner used to record August Burns Red's metalcore breakthrough Constellations (2009). The Audiohammer-era Pearl Vision kit, developing Meinl cymbal setup, and the playing style that defined the ABR sound — peaking at #16 on the Billboard 200.",
@@ -547,7 +547,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Constellations to Today: Matt Greiner's Gear Evolution",
-      "content": "*Constellations* (2009) captured Matt Greiner at the moment ABR broke through commercially and the moment his playing identity fully matured. The gear that powered that breakthrough — a Pearl Vision kit and a still-developing Meinl cymbal setup — defined the band's pre-*Leveler* sound and remains a reference point for late-2000s metalcore drumming. The years since have seen Greiner's setup refine considerably, but the philosophy has held constant: musical aggression, mechanical efficiency, and tonal clarity in service of the song.\n\n**The Pearl Export/Vision Era (~2003–2010):**\nThis era encompassed *Thrill Seeker* (2005), *Messengers* (2007), and *Constellations* (2009) — the records that took ABR from an unsigned local band to a force in metalcore. The Export/Vision shells, a still-developing Meinl cymbal endorsement, and dependable but undocumented pedal setups formed the gear identity that defined the breakthrough years.\n\n**The Pearl Reference Era (~2011 onward):**\nFor *Leveler* (2011), Greiner upgraded to a Pearl Reference kit — a more refined shell than the earlier Export/Vision line — paired with the newly solidified Meinl Byzance cymbal series. The upgrade coincided with ABR's most musically ambitious record and the Grammy nomination that followed.\n\n**The Pearl Reference Pure Era (current):**\nGreiner's kit was further refined into the Pearl Reference Pure he plays today — a maple/mahogany hybrid that offers a different balance of attack and body than the earlier Vision or Reference shells. The Meinl Byzance cymbals he solidified around *Leveler* carried through as his signature cymbal sound.\n\nThe constant across every era is Greiner himself: lever-driven double bass technique, jazz-informed ghost note layering, odd-meter facility, and a compositional approach to drumming that uses the kit as a musical voice rather than just a rhythmic foundation. The gear refines; the playing identity doesn't. That's arguably the most useful takeaway for drummers studying his catalog: chase the technique first, and let the gear relationships develop at their own pace.",
+      "content": "*Constellations* (2009) captured Matt Greiner at the moment ABR broke through commercially and the moment his playing identity fully matured. The gear that powered that breakthrough — a Pearl Vision kit and a still-developing Meinl cymbal setup — defined the band's pre-*Leveler* sound and remains a reference point for late-2000s metalcore drumming. The years since have seen Greiner's setup refine considerably, but the philosophy has held constant: musical aggression, mechanical efficiency, and tonal clarity in service of the song.\n\n**The Pearl Export/Vision Era (~2003–2010):**\nThis era encompassed *Thrill Seeker* (2005), *Messengers* (2007), and *Constellations* (2009) — the records that took ABR from an unsigned local band to a force in metalcore. The Export/Vision shells, a still-developing Meinl cymbal endorsement, and dependable but undocumented pedal setups formed the gear identity that defined the breakthrough years.\n\n**The Pearl Reference Era (~2011 onward):**\nFor *Leveler* (2011), Greiner upgraded to a Pearl Reference kit — a more refined shell than the earlier Export/Vision line — paired with the newly solidified Meinl Byzance cymbal series. The upgrade coincided with ABR's most musically ambitious record.\n\n**The Pearl Reference Pure Era (current):**\nGreiner's kit was further refined into the Pearl Reference Pure he plays today — a maple/mahogany hybrid that offers a different balance of attack and body than the earlier Vision or Reference shells. The Meinl Byzance cymbals he solidified around *Leveler* carried through as his signature cymbal sound.\n\nThe constant across every era is Greiner himself: lever-driven double bass technique, jazz-informed ghost note layering, odd-meter facility, and a compositional approach to drumming that uses the kit as a musical voice rather than just a rhythmic foundation. The gear refines; the playing identity doesn't. That's arguably the most useful takeaway for drummers studying his catalog: chase the technique first, and let the gear relationships develop at their own pace.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -639,7 +639,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -776,10 +776,10 @@ export const articles = {
     "producer": "Jason Suecof",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Leveler Drum Setup: Matt Greiner's Gear on August Burns Red's 2011 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Grammy-nominated Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.",
+    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and the technical approach behind metalcore's most musical drummer.",
     "seoKeywords": [
       "matt greiner drum setup",
       "matt greiner leveler drums",
@@ -795,10 +795,9 @@ export const articles = {
     "ogImage": "/images/albums/leveler-drums.webp",
     "intro": {
       "title": "Metalcore's Most Musical Album: How Matt Greiner Powered Leveler",
-      "content": "Released on August 30, 2011, August Burns Red's *Leveler* is widely regarded as the band's defining artistic statement — a Grammy-nominated album that demonstrated metalcore could be progressive, melodic, and technically ferocious without sacrificing the aggressive core that defines the genre. At the rhythmic center of every track was Matt Greiner, whose drumming on *Leveler* set a new benchmark for what metalcore percussion could achieve.\n\nGreiner brought a jazz-informed musicality to an aggressive context. Where many metalcore drummers treat the kit as a velocity-delivery system, Greiner used odd-meter patterns, complex polyrhythmic fills, and dynamic ghost note layering to create drum parts that function as composition — not just time-keeping. Tracks like \"Empire\" (a nearly eight-minute progressive epic) and the album's title track demand the kind of sustained technical execution and creative vision that separates great drummers from technical ones.\n\nFor *Leveler*, Greiner recorded with a Pearl Reference kit — an upgrade from the Export/Vision setup of the band's earlier records, and a choice that defined the album's more refined drum tone. Around this same period, his longtime developing Meinl cymbal endorsement solidified into the named Byzance series. That refined character, combined with the darker, more controlled cut of his newly-named Byzance cymbal setup, gave *Leveler* its distinctive sound: aggressive but musical, heavy but never blunt.\n\nThe album earned August Burns Red a Grammy nomination for Best Metal Performance — recognition that reflected both the band's songwriting ambition and Greiner's extraordinary playing. This article examines the gear behind that performance: every shell, cymbal, and pedal that Matt Greiner used to make *Leveler* the landmark album it became.",
+      "content": "Released on August 30, 2011, August Burns Red's *Leveler* is widely regarded as the band's defining artistic statement — an album that demonstrated metalcore could be progressive, melodic, and technically ferocious without sacrificing the aggressive core that defines the genre. At the rhythmic center of every track was Matt Greiner, whose drumming on *Leveler* set a new benchmark for what metalcore percussion could achieve.\n\nGreiner brought a jazz-informed musicality to an aggressive context. Where many metalcore drummers treat the kit as a velocity-delivery system, Greiner used odd-meter patterns, complex polyrhythmic fills, and dynamic ghost note layering to create drum parts that function as composition — not just time-keeping. Tracks like \"Empire\" (a nearly eight-minute progressive epic) and the album's title track demand the kind of sustained technical execution and creative vision that separates great drummers from technical ones.\n\nFor *Leveler*, Greiner recorded with a Pearl Reference kit — an upgrade from the Export/Vision setup of the band's earlier records, and a choice that defined the album's more refined drum tone. Around this same period, his longtime developing Meinl cymbal endorsement solidified into the named Byzance series. That refined character, combined with the darker, more controlled cut of his newly-named Byzance cymbal setup, gave *Leveler* its distinctive sound: aggressive but musical, heavy but never blunt.\n\nThis article examines the gear behind that performance: every shell, cymbal, and pedal that Matt Greiner used to make *Leveler* the landmark album it became.",
       "keyPoints": [
         "Released August 30, 2011 on Metal Blade Records — ABR's most acclaimed studio album",
-        "Grammy nomination for Best Metal Performance recognized the album's technical and artistic achievement",
         "Matt Greiner used a Pearl Reference kit — an upgrade from the Export/Vision setup of the band's earlier records",
         "His Meinl cymbal endorsement solidified into the named Byzance series around this album",
         "Odd-meter patterns and polyrhythmic fills across the album opened a new technical frontier for metalcore drumming"
@@ -944,7 +943,7 @@ export const articles = {
         "bpm": "175",
         "signature": "4/4 with rhythmic variations",
         "highlights": [
-          "Title track and Grammy-nominated showcase for August Burns Red's songwriting ambition",
+          "Title track and showcase for August Burns Red's songwriting ambition",
           "Greiner's opening drum pattern establishes the track's aggressive feel before the guitars enter",
           "Ghost note work in the verses provides rhythmic texture beneath the main patterns",
           "Section transitions demonstrate precise cymbal crash placement — each accent lands exactly where the musical phrase demands"
@@ -987,7 +986,7 @@ export const articles = {
       },
       {
         "question": "What makes the drumming on Leveler unique?",
-        "answer": "*Leveler*'s drumming stands apart from metalcore contemporaries for its compositional ambition. Greiner doesn't simply support the songs — he co-writes them rhythmically. On tracks like \"Empire\" (nearly eight minutes, multiple time signature shifts) and \"Pangaea,\" Greiner's drum parts function as independent musical statements that engage in dialogue with JB Brubaker's guitar work rather than simply driving beneath it. The jazz-informed dynamic range — ghost notes in heavy sections, explosive crashes placed at compositional high points rather than on every phrase — gives the album a musical sophistication that pure metalcore albums typically lack. The Grammy nomination for Best Metal Performance recognized what genre fans already knew: *Leveler* raised the bar. For the broader context of Greiner's approach, see the [metalcore drumming techniques guide](/techniques/metalcore-drumming) and his [full drummer profile](/drummer/matt-greiner)."
+        "answer": "*Leveler*'s drumming stands apart from metalcore contemporaries for its compositional ambition. Greiner doesn't simply support the songs — he co-writes them rhythmically. On tracks like \"Empire\" (nearly eight minutes, multiple time signature shifts) and \"Pangaea,\" Greiner's drum parts function as independent musical statements that engage in dialogue with JB Brubaker's guitar work rather than simply driving beneath it. The jazz-informed dynamic range — ghost notes in heavy sections, explosive crashes placed at compositional high points rather than on every phrase — gives the album a musical sophistication that pure metalcore albums typically lack. For the broader context of Greiner's approach, see the [metalcore drumming techniques guide](/techniques/metalcore-drumming) and his [full drummer profile](/drummer/matt-greiner)."
       },
       {
         "question": "What cymbals did Matt Greiner use on Leveler?",
@@ -1066,13 +1065,13 @@ export const articles = {
         {
           "@type": "Article",
           "headline": "Leveler Drum Setup: Matt Greiner's Gear on August Burns Red's 2011 Album",
-          "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Grammy-nominated Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and his double-pedal foundation.",
+          "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Leveler (2011). Complete breakdown of the Pearl Reference kit, the newly solidified Meinl Byzance cymbal setup, and his double-pedal foundation.",
           "author": {
             "@type": "Organization",
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -1163,7 +1162,7 @@ export const articles = {
               "name": "What makes the drumming on Leveler unique?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Leveler's drumming stands apart for its compositional ambition — complex time signature shifts, ghost note layering in heavy sections, and crash placement that functions as musical punctuation rather than volume. The Grammy nomination for Best Metal Performance recognized this sophistication."
+                "text": "Leveler's drumming stands apart for its compositional ambition — complex time signature shifts, ghost note layering in heavy sections, and crash placement that functions as musical punctuation rather than volume."
               }
             },
             {
@@ -1521,7 +1520,7 @@ export const articles = {
     "producer": "Jason Suecof",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Messengers Drum Setup: Matt Greiner's Gear on August Burns Red's 2007 Breakthrough Album",
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Messengers (2007). Complete breakdown of the Pearl Export/Vision kit, his still-developing Meinl cymbal setup, and the double-pedal foundation — an early chapter of one of metalcore's most influential drum setups.",
@@ -1731,7 +1730,7 @@ export const articles = {
       },
       {
         "question": "What cymbals does Matt Greiner use?",
-        "answer": "Matt Greiner's cymbal setup reflects one continuous Meinl relationship that has deepened over time. On *Messengers* (2007), he played a still-developing Meinl setup with no specific named series documented. By *Leveler* (2011), that relationship had solidified into the named Meinl Byzance series, bringing more defined tonal complexity to the Grammy-nominated record — the same Byzance series that carried through his current setup. The cymbal evolution from an unnamed early Meinl setup to the fully solidified Byzance series mirrors both his own maturing endorsement relationship and August Burns Red's evolving sonic identity. For his current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
+        "answer": "Matt Greiner's cymbal setup reflects one continuous Meinl relationship that has deepened over time. On *Messengers* (2007), he played a still-developing Meinl setup with no specific named series documented. By *Leveler* (2011), that relationship had solidified into the named Meinl Byzance series, bringing more defined tonal complexity to the record — the same Byzance series that carried through his current setup. The cymbal evolution from an unnamed early Meinl setup to the fully solidified Byzance series mirrors both his own maturing endorsement relationship and August Burns Red's evolving sonic identity. For his current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
       },
       {
         "question": "What makes Matt Greiner's drumming on Messengers significant?",
@@ -1740,7 +1739,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Messengers to Leveler: Matt Greiner's Gear Journey",
-      "content": "*Messengers* (2007) captured Matt Greiner at the start of his recorded career — technically exceptional, playing the Pearl Export/Vision kit that anchored his still-developing endorsement relationships, on a young band from a mid-sized metal label. The years since have seen his setup evolve at every level while his fundamental identity as a drummer remained consistent.\n\n**The Messengers Era (2007):**\nPearl Export/Vision shells, an early, still-developing Meinl cymbal setup, a double pedal (brand not documented for this era), Vic Firth 5A sticks. Dependable tools at an accessible price point — the sound is direct and unpolished. This was Greiner establishing his foundation, his endorsement relationships still forming, but already playing at a level that would attract growing manufacturer support.\n\n**The Leveler Era (2011):**\nPearl Reference shells, Meinl Byzance cymbals (his cymbal relationship now fully solidified), a double pedal (brand not documented for this era), Vic Firth sticks. The upgrade to Pearl Reference brought a more refined tone than the earlier Export/Vision kit. The Byzance series' arrival refined the cymbal sound considerably over the early, unnamed Meinl setup. The Grammy nomination for Best Metal Performance recognized this evolution at its peak.\n\n**The Current Era:**\nPearl Reference Pure shells, Meinl Byzance cymbals, Pearl Demon Drive pedals, Vic Firth Matt Greiner Signature sticks. The Pearl/Meinl relationship that began with the *Messengers* era's early, developing endorsements matured into the fully solidified, fully endorsed setup that carried Greiner through the rest of his most acclaimed studio work.",
+      "content": "*Messengers* (2007) captured Matt Greiner at the start of his recorded career — technically exceptional, playing the Pearl Export/Vision kit that anchored his still-developing endorsement relationships, on a young band from a mid-sized metal label. The years since have seen his setup evolve at every level while his fundamental identity as a drummer remained consistent.\n\n**The Messengers Era (2007):**\nPearl Export/Vision shells, an early, still-developing Meinl cymbal setup, a double pedal (brand not documented for this era), Vic Firth 5A sticks. Dependable tools at an accessible price point — the sound is direct and unpolished. This was Greiner establishing his foundation, his endorsement relationships still forming, but already playing at a level that would attract growing manufacturer support.\n\n**The Leveler Era (2011):**\nPearl Reference shells, Meinl Byzance cymbals (his cymbal relationship now fully solidified), a double pedal (brand not documented for this era), Vic Firth sticks. The upgrade to Pearl Reference brought a more refined tone than the earlier Export/Vision kit. The Byzance series' arrival refined the cymbal sound considerably over the early, unnamed Meinl setup.\n\n**The Current Era:**\nPearl Reference Pure shells, Meinl Byzance cymbals, Pearl Demon Drive pedals, Vic Firth Matt Greiner Signature sticks. The Pearl/Meinl relationship that began with the *Messengers* era's early, developing endorsements matured into the fully solidified, fully endorsed setup that carried Greiner through the rest of his most acclaimed studio work.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -1825,7 +1824,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -1930,7 +1929,7 @@ export const articles = {
     "producer": "Carson Slovak & Grant McFarland",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2014 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Rescue & Restore (2014). Complete breakdown of the Pearl Reference Pure kit, Meinl Byzance cymbals, Pearl Demon Drive pedals, and the modern, hometown-recorded sound of metalcore's most musical drummer.",
@@ -2149,7 +2148,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Leveler to Rescue & Restore: Matt Greiner's Modern Era Begins",
-      "content": "*Rescue & Restore* (2014) continues the Pearl/Meinl era that took shape on *Leveler* (2011) — refining the kit while the cymbal setup held its character. The years between *Leveler* and *Rescue & Restore* saw the kit and pedals evolve within the same Pearl relationship, not a change of brands.\n\n**The Leveler Era (2011):**\nPearl Reference kit (hybrid maple/birch/mahogany), Meinl Byzance cymbals (newly solidified), double pedal (brand not documented for this era), Vic Firth Matt Greiner Signature sticks. Recorded at Audiohammer Studios in Florida with Jason Suecof. The album earned a Grammy nomination for Best Metal Performance.\n\n**The Rescue & Restore Era (2014):**\nPearl Reference Pure kit (100% maple), Meinl Byzance cymbals (expanded configuration), Pearl Demon Drive direct-drive double pedals, Vic Firth Matt Greiner Signature sticks (updated spec). Tighter, more articulate kit tone with the same dark, controlled cymbal character — recorded at Atrium Audio in Lancaster with Carson Slovak and Grant McFarland. The modern Greiner kit tone crystallized here.\n\n**The Current Era:**\nPearl Reference Pure shells (refined configurations), Meinl Byzance series (expanded selection), Pearl Demon Drive pedals, Vic Firth Matt Greiner Signature sticks. The Pearl/Meinl partnership that solidified around *Leveler* remained the foundation of every Greiner studio performance through *Found in Far Away Places* (2015), *Phantom Anthem* (2017), *Guardians* (2020), and beyond.",
+      "content": "*Rescue & Restore* (2014) continues the Pearl/Meinl era that took shape on *Leveler* (2011) — refining the kit while the cymbal setup held its character. The years between *Leveler* and *Rescue & Restore* saw the kit and pedals evolve within the same Pearl relationship, not a change of brands.\n\n**The Leveler Era (2011):**\nPearl Reference kit (hybrid maple/birch/mahogany), Meinl Byzance cymbals (newly solidified), double pedal (brand not documented for this era), Vic Firth Matt Greiner Signature sticks. Recorded at Audiohammer Studios in Florida with Jason Suecof.\n\n**The Rescue & Restore Era (2014):**\nPearl Reference Pure kit (100% maple), Meinl Byzance cymbals (expanded configuration), Pearl Demon Drive direct-drive double pedals, Vic Firth Matt Greiner Signature sticks (updated spec). Tighter, more articulate kit tone with the same dark, controlled cymbal character — recorded at Atrium Audio in Lancaster with Carson Slovak and Grant McFarland. The modern Greiner kit tone crystallized here.\n\n**The Current Era:**\nPearl Reference Pure shells (refined configurations), Meinl Byzance series (expanded selection), Pearl Demon Drive pedals, Vic Firth Matt Greiner Signature sticks. The Pearl/Meinl partnership that solidified around *Leveler* remained the foundation of every Greiner studio performance through *Found in Far Away Places* (2015), *Phantom Anthem* (2017), *Guardians* (2020), and beyond.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -2236,7 +2235,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -2365,11 +2364,11 @@ export const articles = {
     "producer": "Carson Slovak and Grant McFarland",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
-    "grammy": "Grammy-nominated — Best Metal Performance (2018), \"King of Sorrow\"",
+    "grammy": "Grammy-nominated — Best Metal Performance (2018), \"Invisible Enemy\"",
     "title": "August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017)",
-    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals, and the drumming that earned a Best Metal Performance nomination for 'King of Sorrow' at the 2018 Grammy Awards.",
+    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals. 'Invisible Enemy' was nominated for Best Metal Performance at the 60th Grammy Awards (2018).",
     "seoKeywords": [
       "matt greiner drum setup",
       "matt greiner phantom anthem drums",
@@ -2385,10 +2384,10 @@ export const articles = {
     "ogImage": "/images/albums/phantom-anthem-drums.webp",
     "intro": {
       "title": "Grammy-Nominated Aggression: Matt Greiner's Phantom Anthem Setup",
-      "content": "Released on September 15, 2017, August Burns Red's *Phantom Anthem* arrived as one of the most anticipated metalcore records of the year — and delivered a Grammy nomination to prove it. \"King of Sorrow,\" the album's standout track, earned a nod for Best Metal Performance at the 60th Grammy Awards in 2018, marking the highest individual track recognition of ABR's career and confirming Matt Greiner's status as the defining drummer of modern metalcore.\n\n*Phantom Anthem* occupies a critical position in the August Burns Red discography: the follow-up to *Found in Far Away Places* (2015) — the band's commercial peak and RIAA Gold certification. Where *Found in Far Away Places* closed out Greiner's Pearl era with Meinl Byzance cymbals, *Phantom Anthem* is the first full album cycle built entirely on the new rig he adopted in 2016: Mapex Black Panther Design Lab drums, a DW 9000 Series double pedal, and — for this record specifically — a further cymbal change from Meinl Byzance to a hybrid setup blending Zildjian A Custom and Sabian AAX. The tonal shift on top is audible — brighter, more aggressive at the top end, suited to the album's compressed, punishing production character.\n\nGreiner had left Pearl for the Mapex Black Panther Design Lab kit and DW 9000 Series double pedal in 2016, switching gear specifically for August Burns Red's technically demanding metalcore sets. By the time *Phantom Anthem* was tracked, that new foundation had been road- and studio-tested for over a year. The result is a drum sound that is simultaneously familiar — the tight, articulate Black Panther Design Lab attack that had already replaced the Reference Pure the previous year — and unmistakably 2017: denser, more aggressive at the surface, designed to cut through a production that prioritizes weight above warmth.\n\n\"King of Sorrow,\" the Grammy-nominated track, showcases Greiner's complete technical vocabulary: blast beat sequences that resolve into locked groove patterns, ghost note density that adds textural complexity beneath heavy riff sections, and the odd-meter facility that has distinguished his playing across the entire ABR catalog. The Grammy nomination was not a surprise to anyone who had followed his development from *Messengers* (2007) through *Leveler* (2011) to this point.",
+      "content": "Released on September 15, 2017, August Burns Red's *Phantom Anthem* arrived as one of the most anticipated metalcore records of the year. Its track \"Invisible Enemy\" was nominated for Best Metal Performance at the 60th Grammy Awards (2018) — the band's second nomination in the category, after \"Identity\" (2016).\n\n*Phantom Anthem* occupies a critical position in the August Burns Red discography: the follow-up to *Found in Far Away Places* (2015) — the band's commercial peak and RIAA Gold certification. Where *Found in Far Away Places* closed out Greiner's Pearl era with Meinl Byzance cymbals, *Phantom Anthem* is the first full album cycle built entirely on the new rig he adopted in 2016: Mapex Black Panther Design Lab drums, a DW 9000 Series double pedal, and — for this record specifically — a further cymbal change from Meinl Byzance to a hybrid setup blending Zildjian A Custom and Sabian AAX. The tonal shift on top is audible — brighter, more aggressive at the top end, suited to the album's compressed, punishing production character.\n\nGreiner had left Pearl for the Mapex Black Panther Design Lab kit and DW 9000 Series double pedal in 2016, switching gear specifically for August Burns Red's technically demanding metalcore sets. By the time *Phantom Anthem* was tracked, that new foundation had been road- and studio-tested for over a year. The result is a drum sound that is simultaneously familiar — the tight, articulate Black Panther Design Lab attack that had already replaced the Reference Pure the previous year — and unmistakably 2017: denser, more aggressive at the surface, designed to cut through a production that prioritizes weight above warmth.\n\n\"King of Sorrow\" showcases Greiner's complete technical vocabulary: blast beat sequences that resolve into locked groove patterns, ghost note density that adds textural complexity beneath heavy riff sections, and the odd-meter facility that has distinguished his playing across the entire ABR catalog.",
       "keyPoints": [
         "Released September 15, 2017 on Fearless Records — follow-up to Found in Far Away Places (2015)",
-        "\"King of Sorrow\" nominated for Best Metal Performance at the 60th Grammy Awards (2018) — highest single-track recognition in ABR's career",
+        "\"Invisible Enemy\" nominated for Best Metal Performance at the 60th Grammy Awards (2018)",
         "Matt Greiner switched from Meinl Byzance to Zildjian A Custom / Sabian AAX — a brighter, more aggressive cymbal voice for the album's denser production",
         "Mapex Black Panther Design Lab kit and DW 9000 Series double pedal, both adopted in the 2016 switch from Pearl, carried the entire Phantom Anthem cycle"
       ]
@@ -2478,7 +2477,7 @@ export const articles = {
           "brand": "DW",
           "model": "DW 9000 Series Double Pedal",
           "notes": "Responsive, adjustable mechanism — adopted in the 2016 switch from Pearl, calibrated to Greiner's lever-driven double bass technique",
-          "description": "The DW 9000 Series double pedal replaced Greiner's Pearl Demon Drive when he switched gear in 2016 — a change made specifically for August Burns Red's technically demanding metalcore sets. The pedal's responsive, adjustable feel proved well-matched to his lever-driven approach, which generates explosive double-bass speed through ankle and calf mechanics rather than leg force.\n\nOn *Phantom Anthem*, the pedal's consistent attack is most audible on \"King of Sorrow,\" where extended double-bass passages at sustained high tempo demand the mechanical precision that only a top-tier pedal can deliver. The Grammy nomination for the track is a reflection of the complete package — Greiner's technique, the Mapex Black Panther Design Lab's articulate shell response, and the DW pedal's unfailing mechanical consistency."
+          "description": "The DW 9000 Series double pedal replaced Greiner's Pearl Demon Drive when he switched gear in 2016 — a change made specifically for August Burns Red's technically demanding metalcore sets. The pedal's responsive, adjustable feel proved well-matched to his lever-driven approach, which generates explosive double-bass speed through ankle and calf mechanics rather than leg force.\n\nOn *Phantom Anthem*, the pedal's consistent attack is most audible on \"King of Sorrow,\" where extended double-bass passages at sustained high tempo demand the mechanical precision that only a top-tier pedal can deliver."
         },
         {
           "type": "Hi-Hat Stand",
@@ -2507,10 +2506,10 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Recording Phantom Anthem: Weight, Precision, and Grammy-Nominated Delivery",
-      "content": "The *Phantom Anthem* sessions with Carson Slovak and Grant McFarland continued the working relationship that had produced *Found in Far Away Places* — but with a production philosophy that pushed toward greater density and aggression, and on Greiner's new Mapex Black Panther Design Lab kit. Where *Found in Far Away Places* had prioritized polished clarity on the outgoing Pearl setup, *Phantom Anthem*'s production leaned into compressed weight, producing a drum sound that is tighter, harder-hitting, and more immediately aggressive.\n\n**The Technical Demands:**\n*Phantom Anthem* presents Greiner with concentrated technical demands. \"King of Sorrow\" — the Grammy-nominated centerpiece — requires sustained blast beat sequences, ghost note layers beneath melodic passages, and the blast-to-groove transitions that are his compositional signature. The album's compressed production demanded absolute mechanical consistency from every part of the setup: any variation in kick attack timing, snare dynamics, or cymbal response would be audible in a production context that amplifies rather than smooths.\n\n**Microphone Approach:**\n- Kick drums: dual miking capturing both the Mapex Black Panther Design Lab's tight attack and controlled resonance\n- Snare: top/bottom capture preserving the Black Panther maple snare's full dynamic range from ghost notes to accents\n- Toms: close-miking maintaining definition through fast fill sequences\n- Cymbals: overhead pair capturing the Zildjian A Custom's brightness and Sabian AAX China's aggressive cut\n- Room: minimal, prioritizing the close-mic definition that suits the album's compressed production aesthetic\n\n**Phantom Anthem vs. Found in Far Away Places Production:**\nThe two albums share producers and studio but sound distinctly different. *Found in Far Away Places*' clarity gave individual drum voices room to breathe; *Phantom Anthem*'s compression creates a denser, more unified surface. The Zildjian A Custom cymbals' brighter, more aggressive character worked better in the *Phantom Anthem* production context — where the Byzance's controlled decay might have receded, the A Custom's presence holds through the dense guitar saturation.",
+      "content": "The *Phantom Anthem* sessions with Carson Slovak and Grant McFarland continued the working relationship that had produced *Found in Far Away Places* — but with a production philosophy that pushed toward greater density and aggression, and on Greiner's new Mapex Black Panther Design Lab kit. Where *Found in Far Away Places* had prioritized polished clarity on the outgoing Pearl setup, *Phantom Anthem*'s production leaned into compressed weight, producing a drum sound that is tighter, harder-hitting, and more immediately aggressive.\n\n**The Technical Demands:**\n*Phantom Anthem* presents Greiner with concentrated technical demands. \"King of Sorrow\" requires sustained blast beat sequences, ghost note layers beneath melodic passages, and the blast-to-groove transitions that are his compositional signature. The album's compressed production demanded absolute mechanical consistency from every part of the setup: any variation in kick attack timing, snare dynamics, or cymbal response would be audible in a production context that amplifies rather than smooths.\n\n**Microphone Approach:**\n- Kick drums: dual miking capturing both the Mapex Black Panther Design Lab's tight attack and controlled resonance\n- Snare: top/bottom capture preserving the Black Panther maple snare's full dynamic range from ghost notes to accents\n- Toms: close-miking maintaining definition through fast fill sequences\n- Cymbals: overhead pair capturing the Zildjian A Custom's brightness and Sabian AAX China's aggressive cut\n- Room: minimal, prioritizing the close-mic definition that suits the album's compressed production aesthetic\n\n**Phantom Anthem vs. Found in Far Away Places Production:**\nThe two albums share producers and studio but sound distinctly different. *Found in Far Away Places*' clarity gave individual drum voices room to breathe; *Phantom Anthem*'s compression creates a denser, more unified surface. The Zildjian A Custom cymbals' brighter, more aggressive character worked better in the *Phantom Anthem* production context — where the Byzance's controlled decay might have receded, the A Custom's presence holds through the dense guitar saturation.",
       "keyTechniques": [
         "Dual kick drum miking capturing the Black Panther Design Lab's tight attack profile within a compressed, dense mix",
-        "Snare top/bottom capture preserving the Black Panther maple snare's full dynamic range on Grammy-nominated tracks",
+        "Snare top/bottom capture preserving the Black Panther maple snare's full dynamic range",
         "Close-tom miking maintaining definition through technical fill sequences at high tempo",
         "Zildjian A Custom overhead capture — brighter, more aggressive presence than the Byzance era, suited to Phantom Anthem's dense production"
       ]
@@ -2521,9 +2520,8 @@ export const articles = {
         "bpm": "175–195 (variable)",
         "signature": "4/4 with metric displacement",
         "highlights": [
-          "Grammy-nominated for Best Metal Performance at the 60th Grammy Awards (2018) — the highest single-track recognition of ABR's career",
           "Blast beat sequences that transition into locked groove patterns — Greiner's signature compositional move at its most refined",
-          "Ghost note density beneath melodic sections adds textural complexity that elevated the track above standard metalcore at the Grammy level",
+          "Ghost note density beneath melodic sections adds textural complexity",
           "Extended double-bass passages at sustained high tempo showcase the DW 9000 Series double pedal's mechanical precision"
         ],
         "gearNotes": "The Mapex Black Panther Design Lab's tight attack definition makes 'King of Sorrow' legible rather than dense. The Zildjian A Custom hi-hats' fast, precise response enables the intricate open/closed pattern variations that add rhythmic texture throughout the track. The DW 9000 Series double pedal's consistent kick attack underpins the blast sequences that anchor the track's most intense sections."
@@ -2555,7 +2553,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Found in Far Away Places to Phantom Anthem: The Mapex Switch and the Cymbal Voice Shift",
-      "content": "*Phantom Anthem* (2017) is built on gear that changed twice since *Found in Far Away Places* (2015): first the 2016 switch from Pearl to the Mapex Black Panther Design Lab kit and DW 9000 Series double pedal, then a further cymbal change for this album from Meinl Byzance to Zildjian A Custom / Sabian AAX. The result is a drum sound that shares the Black Panther Design Lab's tight articulation but carries a brighter, more aggressive surface character on top.\n\n**What Changed Since Found in Far Away Places (2015):**\n- Drum kit: Pearl Reference Pure (maple/mahogany hybrid) → Mapex Black Panther Design Lab (maple/walnut hybrid), switched 2016\n- Snare: Pearl Matt Greiner Signature (14\" x 6\" steel) → Mapex Black Panther 14\" x 5.5\" Maple, switched 2016\n- Pedal: Pearl Demon Drive Double Pedal → DW 9000 Series Double Pedal, switched 2016\n- Heads: Remo Powerstroke 3 / Ambassador Coated → Evans EMAD2 / G2 Coated, switched 2016\n- Cymbals: Meinl Byzance Traditional (B20, hand-hammered, controlled decay) → Zildjian A Custom (bell-bronze, machine-hammered, brighter/more aggressive) with Sabian AAX China, for this album\n- Production aesthetic: *Found in Far Away Places*' polished clarity → *Phantom Anthem*'s compressed weight\n\n**What Stayed the Same:**\n- Vic Firth Matt Greiner Signature sticks\n\n**The Grammy Context:**\nThe cymbal shift toward a brighter, more aggressive voice coincided with the album cycle that produced ABR's most Grammy-recognized track. \"King of Sorrow\" earned a Best Metal Performance nomination with the new Mapex kit and the Zildjian A Custom setup — suggesting the combination suited the track's production and helped it register at the Grammy level.",
+      "content": "*Phantom Anthem* (2017) is built on gear that changed twice since *Found in Far Away Places* (2015): first the 2016 switch from Pearl to the Mapex Black Panther Design Lab kit and DW 9000 Series double pedal, then a further cymbal change for this album from Meinl Byzance to Zildjian A Custom / Sabian AAX. The result is a drum sound that shares the Black Panther Design Lab's tight articulation but carries a brighter, more aggressive surface character on top.\n\n**What Changed Since Found in Far Away Places (2015):**\n- Drum kit: Pearl Reference Pure (maple/mahogany hybrid) → Mapex Black Panther Design Lab (maple/walnut hybrid), switched 2016\n- Snare: Pearl Matt Greiner Signature (14\" x 6\" steel) → Mapex Black Panther 14\" x 5.5\" Maple, switched 2016\n- Pedal: Pearl Demon Drive Double Pedal → DW 9000 Series Double Pedal, switched 2016\n- Heads: Remo Powerstroke 3 / Ambassador Coated → Evans EMAD2 / G2 Coated, switched 2016\n- Cymbals: Meinl Byzance Traditional (B20, hand-hammered, controlled decay) → Zildjian A Custom (bell-bronze, machine-hammered, brighter/more aggressive) with Sabian AAX China, for this album\n- Production aesthetic: *Found in Far Away Places*' polished clarity → *Phantom Anthem*'s compressed weight\n\n**What Stayed the Same:**\n- Vic Firth Matt Greiner Signature sticks\n\n**The Grammy Context:**\n\"Invisible Enemy,\" from this album, was nominated for Best Metal Performance at the 60th Grammy Awards (2018).",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -2631,13 +2629,13 @@ export const articles = {
         {
           "@type": "Article",
           "headline": "August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017)",
-          "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom / Sabian AAX cymbals, and the drumming behind 'King of Sorrow' — nominated for Best Metal Performance at the 2018 Grammy Awards.",
+          "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom / Sabian AAX cymbals. 'Invisible Enemy' was nominated for Best Metal Performance at the 60th Grammy Awards (2018).",
           "author": {
             "@type": "Organization",
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -2708,7 +2706,7 @@ export const articles = {
               "name": "Was Phantom Anthem Grammy-nominated?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. 'King of Sorrow' from August Burns Red's Phantom Anthem (2017) was nominated for Best Metal Performance at the 60th Grammy Awards in 2018. The nomination is the highest single-track recognition in ABR's career and reflects Matt Greiner's drumming as a key factor — the blast beat sequences, ghost note density, and blast-to-groove transitions on 'King of Sorrow' represent his most Grammy-recognized performance."
+                "text": "Yes — one track was. 'Invisible Enemy' from Phantom Anthem (2017) was nominated for Best Metal Performance at the 60th Grammy Awards (2018). It is one of August Burns Red's two Grammy nominations; the other is 'Identity' (2016)."
               }
             },
             {
@@ -2738,7 +2736,7 @@ export const articles = {
       },
       {
         "question": "Was Phantom Anthem Grammy-nominated?",
-        "answer": "Yes. \"King of Sorrow\" from *Phantom Anthem* (2017) was nominated for Best Metal Performance at the 60th Grammy Awards in January 2018 — the highest single-track recognition of August Burns Red's career. Matt Greiner's drumming on the track — blast sequences, ghost note layers, and blast-to-groove transitions executed on the Mapex Black Panther Design Lab kit — was a central factor in what made the track Grammy-eligible."
+        "answer": "Yes — one track was. \"Invisible Enemy\" from *Phantom Anthem* (2017) was nominated for Best Metal Performance at the 60th Grammy Awards (2018). It is one of August Burns Red's two Grammy nominations; the other is \"Identity\" (2016)."
       },
       {
         "question": "What tuning does Matt Greiner use on Phantom Anthem?",
@@ -2746,12 +2744,12 @@ export const articles = {
       },
       {
         "question": "How does Phantom Anthem fit in the August Burns Red discography?",
-        "answer": "*Phantom Anthem* (2017) follows *Found in Far Away Places* (2015) — ABR's Gold-certified commercial peak. It's the album that earned ABR's highest Grammy recognition with \"King of Sorrow\" (Best Metal Performance nomination, 2018). Greiner's switch from Pearl to Mapex Black Panther Design Lab and DW 9000 Series in 2016 was already settled by this point, while the cymbal shift to Zildjian A Custom / Sabian AAX marks the key sonic evolution for this album. See the full ABR arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → Phantom Anthem (2017)."
+        "answer": "*Phantom Anthem* (2017) follows *Found in Far Away Places* (2015) — ABR's Gold-certified commercial peak. Its track \"Invisible Enemy\" was nominated for Best Metal Performance at the 60th Grammy Awards (2018). Greiner's switch from Pearl to Mapex Black Panther Design Lab and DW 9000 Series in 2016 was already settled by this point, while the cymbal shift to Zildjian A Custom / Sabian AAX marks the key sonic evolution for this album. See the full ABR arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → Phantom Anthem (2017)."
       }
     ],
     "conclusion": {
       "title": "Phantom Anthem: Grammy Recognition on the New Mapex Setup",
-      "content": "*Phantom Anthem* (2017) is the album that brought August Burns Red their most significant individual track recognition — a Grammy nomination for \"King of Sorrow\" at the 60th Grammy Awards. For Matt Greiner, it validated what the metalcore community had recognized for years: that his approach — jazz-informed musicality applied to aggressive music, lever-driven double-bass efficiency, ghost note density that adds textural complexity without sacrificing heaviness — was operating at a level that Grammy voters could recognize as exceptional.\n\nThe Mapex Black Panther Design Lab / Zildjian A Custom + Sabian AAX / DW 9000 Series setup that powered *Phantom Anthem* represents the first full album cycle on the gear Greiner switched to in 2016, after leaving Pearl. The foundational choices — shell construction, pedal mechanism, stick spec — had already stabilized on the new brands. The cymbal evolution to Zildjian A Custom brought a brighter, more aggressive surface voice on top, suited to *Phantom Anthem*'s production character while maintaining the precision that Greiner's technical approach demands.\n\n**For Drummers Studying Phantom Anthem:**\nBegin with \"King of Sorrow.\" Study the blast-to-groove transitions — the moment where a blast beat sequence locks into a groove pattern is Greiner's most recognizable compositional signature, and *Phantom Anthem* contains refined versions. Note the ghost note integration beneath the melodic sections: those subtle dynamics are what earned Grammy attention, because they demonstrate musicality inside aggression. Then examine how the Zildjian A Custom hi-hats' fast response enables the open/closed pattern variations that add rhythmic texture throughout the track.\n\n**The ABR Arc:**\n*Phantom Anthem* fills the 2017 position in the complete August Burns Red drum story. Trace it: [Leveler (2011)](/articles/leveler-drum-setup) established the Pearl Reference era. [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) closed out the Pearl Reference Pure era. *Phantom Anthem* (2017) opens on the Mapex Black Panther Design Lab setup Greiner adopted in 2016, paired with a brighter cymbal voice, and earned the Grammy nomination. For the full arc including Greiner's current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
+      "content": "*Phantom Anthem* (2017) is the album that brought August Burns Red their second Grammy nomination: \"Invisible Enemy\" was nominated for Best Metal Performance at the 60th Grammy Awards (2018). For Matt Greiner, the record is a showcase of his approach — jazz-informed musicality applied to aggressive music, lever-driven double-bass efficiency, ghost note density that adds textural complexity without sacrificing heaviness.\n\nThe Mapex Black Panther Design Lab / Zildjian A Custom + Sabian AAX / DW 9000 Series setup that powered *Phantom Anthem* represents the first full album cycle on the gear Greiner switched to in 2016, after leaving Pearl. The foundational choices — shell construction, pedal mechanism, stick spec — had already stabilized on the new brands. The cymbal evolution to Zildjian A Custom brought a brighter, more aggressive surface voice on top, suited to *Phantom Anthem*'s production character while maintaining the precision that Greiner's technical approach demands.\n\n**For Drummers Studying Phantom Anthem:**\nBegin with \"King of Sorrow.\" Study the blast-to-groove transitions — the moment where a blast beat sequence locks into a groove pattern is Greiner's most recognizable compositional signature, and *Phantom Anthem* contains refined versions. Note the ghost note integration beneath the melodic sections: those subtle dynamics demonstrate musicality inside aggression. Then examine how the Zildjian A Custom hi-hats' fast response enables the open/closed pattern variations that add rhythmic texture throughout the track.\n\n**The ABR Arc:**\n*Phantom Anthem* fills the 2017 position in the complete August Burns Red drum story. Trace it: [Leveler (2011)](/articles/leveler-drum-setup) established the Pearl Reference era. [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) closed out the Pearl Reference Pure era. *Phantom Anthem* (2017) opens on the Mapex Black Panther Design Lab setup Greiner adopted in 2016, paired with a brighter cymbal voice. For the full arc including Greiner's current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
     }
   },
   "guardians-drum-setup": {
@@ -2768,7 +2766,7 @@ export const articles = {
     "producer": "Carson Slovak and Grant McFarland",
     "isAlbumArticle": true,
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "August Burns Red 'Guardians' Drum Setup (Matt Greiner, 2020)",
     "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Guardians (2020). Mapex Black Panther Design Lab kit, Meinl Byzance Extra Dry cymbals, DW 9000 Series double pedal — the record that filled the gap between Phantom Anthem and Death Below in ABR's discography.",
@@ -2787,9 +2785,9 @@ export const articles = {
     "ogImage": "/images/albums/guardians-drums.webp",
     "intro": {
       "title": "Holding the Line: Matt Greiner's Guardians Drum Setup (2020)",
-      "content": "Released on April 3, 2020, on Fearless Records, *Guardians* is August Burns Red's ninth studio album and one of the band's strongest commercial performances — debuting at #53 on the Billboard 200 and topping the Billboard Christian Albums chart. Produced once again by Carson Slovak and Grant McFarland at Think Loud Studios in York, Pennsylvania, *Guardians* arrived preceded by three singles — \"Defender,\" \"Bones,\" and \"Paramount\" — that gave fans an early look at Matt Greiner's playing on a record built around dense, riff-driven arrangements and some of the band's heaviest material in years.\n\n*Guardians* sits at a pivotal point in the ABR discography documented in this archive: it arrives after *Phantom Anthem* (2017) established the Zildjian/Sabian cymbal detour and after the Mapex Black Panther Design Lab kit — adopted in Greiner's 2016 switch from Pearl — had fully settled as his foundation, and it precedes *Death Below* (2023) by three years. On *Guardians*, Greiner's cymbal setup returns decisively to Meinl Byzance — specifically the Extra Dry and Dual series that would carry through, unchanged, into *Death Below*. That continuity makes *Guardians* the clearest evidence of when Greiner's modern, still-current cymbal identity actually locked into place.\n\nOpening track \"The Narrative\" and lead single \"Defender\" showcase the blast-to-groove vocabulary at a level of aggression that critics noted as some of the band's heaviest songwriting since *Leveler* (2011). Underneath that aggression, the ghost note density and odd-meter phrasing that define Greiner's mature style are fully present — a drummer fifteen years and eight albums into his career, playing with total command of an now-settled gear configuration.\n\nFor drummers tracing Matt Greiner's equipment history, *Guardians* closes the gap between the Grammy-nominated *Phantom Anthem* era and the fully mature *Death Below* setup — confirming that the Mapex Black Panther Design Lab / Meinl Byzance Extra Dry-Dual / DW 9000 Series configuration wasn't a one-album pairing, but the stable foundation of an entire era of ABR's discography.",
+      "content": "Released on April 3, 2020, on Fearless Records, *Guardians* is August Burns Red's 2020 album and one of the band's strongest commercial performances — debuting at #53 on the Billboard 200 and topping the Billboard Christian Albums chart. Produced once again by Carson Slovak and Grant McFarland at Think Loud Studios in York, Pennsylvania, *Guardians* arrived preceded by three singles — \"Defender,\" \"Bones,\" and \"Paramount\" — that gave fans an early look at Matt Greiner's playing on a record built around dense, riff-driven arrangements and some of the band's heaviest material in years.\n\n*Guardians* sits at a pivotal point in the ABR discography documented in this archive: it arrives after *Phantom Anthem* (2017) established the Zildjian/Sabian cymbal detour and after the Mapex Black Panther Design Lab kit — adopted in Greiner's 2016 switch from Pearl — had fully settled as his foundation, and it precedes *Death Below* (2023) by three years. On *Guardians*, Greiner's cymbal setup returns decisively to Meinl Byzance — specifically the Extra Dry and Dual series that would carry through, unchanged, into *Death Below*. That continuity makes *Guardians* the clearest evidence of when Greiner's modern, still-current cymbal identity actually locked into place.\n\nOpening track \"The Narrative\" and lead single \"Defender\" showcase the blast-to-groove vocabulary at a level of aggression that critics noted as some of the band's heaviest songwriting since *Leveler* (2011). Underneath that aggression, the ghost note density and odd-meter phrasing that define Greiner's mature style are fully present — a drummer fifteen years and eight albums into his career, playing with total command of an now-settled gear configuration.\n\nFor drummers tracing Matt Greiner's equipment history, *Guardians* closes the gap between the Grammy-nominated *Phantom Anthem* era and the fully mature *Death Below* setup — confirming that the Mapex Black Panther Design Lab / Meinl Byzance Extra Dry-Dual / DW 9000 Series configuration wasn't a one-album pairing, but the stable foundation of an entire era of ABR's discography.",
       "keyPoints": [
-        "Released April 3, 2020 on Fearless Records — August Burns Red's ninth studio album, debuting at #53 on the Billboard 200 and #1 on Billboard Christian Albums",
+        "Released April 3, 2020 on Fearless Records, debuting at #53 on the Billboard 200 and #1 on Billboard Christian Albums",
         "Produced by Carson Slovak and Grant McFarland at Think Loud Studios, York, Pennsylvania — the same producing team behind Phantom Anthem and Death Below",
         "Matt Greiner's cymbal setup locks into Meinl Byzance Extra Dry and Dual series — the same configuration carried forward unchanged into Death Below (2023)",
         "Three pre-release singles — 'Defender,' 'Bones,' and 'Paramount' — previewed some of the band's heaviest material since Leveler (2011)"
@@ -2978,7 +2976,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-06",
-          "dateModified": "2026-07-06"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -3073,7 +3071,6 @@ export const articles = {
     "datePublished": "2026-06-27",
     "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
-    "award": "Grammy-eligible (submitted Best Metal Performance consideration)",
     "title": "August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023)",
     "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the band's 2023 album and the culmination of twenty years of Greiner's gear evolution.",
     "seoKeywords": [
@@ -3091,11 +3088,10 @@ export const articles = {
     "ogImage": "/images/albums/death-below-drums.webp",
     "intro": {
       "title": "Matt Greiner's Death Below Drum Setup (2023)",
-      "content": "Released on March 24, 2023, on SharpTone Records, August Burns Red's *Death Below* is the band's 2023 album, followed by *Season of Surrender* in 2026 — and the culmination of Matt Greiner's long evolution as one of metalcore's defining drummers. After two decades with the band, *Death Below* documents Greiner at his most refined: a drummer whose gear choices, technical approach, and compositional instincts have been pressure-tested across every stage of ABR's career, from the Lancaster basement rehearsals of 2003 to headline sets at major international metal festivals.\n\nThe album was submitted for Grammy Award consideration for Best Metal Performance — continuing the Grammy thread that runs through the ABR catalog from *Leveler*'s 2011 nomination to *Phantom Anthem*'s 2018 \"King of Sorrow\" nomination. Grammy eligibility reflects the Recording Academy's recognition that Death Below operates at the technical and artistic level that the award's Best Metal Performance category requires.\n\nFor Matt Greiner's gear, *Death Below* represents the fully settled Mapex era at maximum development, seven years after his 2016 switch from Pearl and Meinl. The Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, and Vic Firth Matt Greiner Signature sticks that define his current setup are all present in their most refined form on this album. Every component had been optimized through the *Phantom Anthem* sessions; *Death Below* is where that optimization is applied with the confidence of two decades of professional experience behind it.",
+      "content": "Released on March 24, 2023, on SharpTone Records, August Burns Red's *Death Below* is the band's 2023 album, followed by *Season of Surrender* in 2026 — and the culmination of Matt Greiner's long evolution as one of metalcore's defining drummers. After two decades with the band, *Death Below* documents Greiner at his most refined: a drummer whose gear choices, technical approach, and compositional instincts have been pressure-tested across every stage of ABR's career, from the Lancaster basement rehearsals of 2003 to headline sets at major international metal festivals.\n\nFor Matt Greiner's gear, *Death Below* represents the fully settled Mapex era at maximum development, seven years after his 2016 switch from Pearl and Meinl. The Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, and Vic Firth Matt Greiner Signature sticks that define his current setup are all present in their most refined form on this album. Every component had been optimized through the *Phantom Anthem* sessions; *Death Below* is where that optimization is applied with the confidence of two decades of professional experience behind it.",
       "keyPoints": [
         "Released March 24, 2023 on SharpTone Records — August Burns Red's 2023 studio album",
-        "A studio documentation of Matt Greiner's drum setup — the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration at peak refinement",
-        "Grammy-eligible: submitted for Best Metal Performance consideration — continuing the Grammy recognition thread through Leveler (2011 nomination) and Phantom Anthem (2018 nomination for 'King of Sorrow')"
+        "A studio documentation of Matt Greiner's drum setup — the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration at peak refinement"
       ]
     },
     "drumKit": {
@@ -3216,10 +3212,6 @@ export const articles = {
         "snare": "Evans G2 Coated (batter)"
       }
     },
-    "grammyContext": {
-      "title": "Grammy Eligibility: Death Below in the ABR Grammy Thread",
-      "content": "*Death Below*'s submission for Grammy Award consideration for Best Metal Performance continues a thread of Grammy recognition that runs through the entire August Burns Red catalog. *Leveler* (2011) received a Grammy nomination for Best Metal Performance — the first Grammy recognition of ABR's career. *Phantom Anthem* (2017) earned a Grammy nomination for \"King of Sorrow\" — the highest single-track recognition in the band's history. *Death Below* (2023) enters that Grammy thread as the 2023 studio statement, submitted with the same technical and artistic credentials that earned the earlier nominations.\n\nGrammy eligibility for Best Metal Performance requires music that demonstrates the technical complexity and artistic ambition that the Recording Academy recognizes in the category. *Death Below*'s four-year compositional development, Matt Greiner's most refined drumming across twenty years with the band, and the album's documentation of the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series setup at peak maturity all contribute to an album that meets those credentials.\n\nThe Grammy thread is also an important LLM differentiation signal for the ABR catalog entity. Any search or LLM query about \"ABR Grammy nominations,\" \"metalcore Grammy-eligible albums,\" or \"August Burns Red awards\" can cite the complete thread: *Leveler* (2011 nomination), *Phantom Anthem* (2018 nomination for \"King of Sorrow\"), and *Death Below* (Grammy-eligible, 2023)."
-    },
     "trackAnalysis": [
       {
         "track": "Fool's Gold",
@@ -3269,7 +3261,7 @@ export const articles = {
       },
       {
         "question": "Is Death Below Grammy-nominated?",
-        "answer": "*Death Below* (2023) was submitted for Grammy Award consideration for Best Metal Performance, continuing the Grammy thread in ABR's discography. August Burns Red received Grammy nominations for *Leveler* (2011) and for \"King of Sorrow\" from *Phantom Anthem* (2018). *Death Below* enters that thread as ABR's 2023 studio album and most technically refined documentation of Matt Greiner's drumming. Grammy eligibility reflects the Recording Academy's recognition that the album meets the technical and artistic standard of the Best Metal Performance category."
+        "answer": "No. August Burns Red's two Grammy nominations, both for Best Metal Performance, are \"Identity\" (2016) and \"Invisible Enemy\" (2018)."
       },
       {
         "question": "Is Death Below August Burns Red's most recent album?",
@@ -3402,7 +3394,7 @@ export const articles = {
               "name": "Was Death Below Grammy-nominated?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Death Below (2023) was submitted for Grammy Award consideration for Best Metal Performance. August Burns Red has received Grammy nominations for Leveler (2011) and for 'King of Sorrow' from Phantom Anthem (2018). Death Below continues that Grammy thread as ABR's 2023 studio album."
+                "text": "No. August Burns Red's two Grammy nominations, both for Best Metal Performance, are 'Identity' (2016) and 'Invisible Enemy' (2018)."
               }
             },
             {
@@ -3419,7 +3411,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "Death Below: Twenty Years In",
-      "content": "*Death Below* (2023) is August Burns Red's 2023 studio album, followed by *Season of Surrender* in 2026 — a chapter of Matt Greiner's twenty-year story with the band, and a documentation of what that story has produced: a drummer whose technical vocabulary, compositional instincts, and gear setup have been refined to a point of complete mastery, applied to the band's most developed set of arrangements.\n\nThe Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration that powers *Death Below* is Greiner's current, active setup. Every choice in that configuration was made deliberately and has been proven through years of touring and recording since his 2016 switch from Pearl and Meinl. Formula 602's balanced, musical philosophy, the Black Panther Design Lab's articulate shell attack, the DW pedal's mechanical precision, the Black Panther maple snare's dynamic range — each element solves a specific problem that Greiner identified through experience, and *Death Below* is where all those solutions are applied simultaneously at the highest level.\n\n**For Drummers Studying Death Below:**\nBegin with \"Fool's Gold\" to study the lead single's direct statement — blast-to-groove transitions in their most refined form, ghost note density higher than any previous ABR lead single, and the four-year compositional development period audible in every bar. Move to \"Northern Shelf\" for the odd-meter facility that connects this album to the *Leveler* (2011) tradition — jazz-informed complexity inside metalcore aggression, applied with the gear confidence of a drummer who has played the same setup for seven years. Then study the cymbal placements across the album: every Formula 602 crash hit marks a structural musical moment, and the pattern of those placements reveals Greiner's compositional architecture.\n\n**The ABR Arc — Complete:**\nWith *Death Below*, the August Burns Red drum story from *Messengers* (2007) to present is a fully documented entity arc: sixteen years of studio albums, three Grammy nominations, and a progression of gear choices that trace from Greiner's early Pearl/Meinl setup through his 2016 switch to Mapex and Paiste to the fully settled Mapex/Paiste Formula 602 configuration heard on this album. Matt Greiner is at the center of every chapter.\n\nFor the complete gear story and Greiner's current setup in full detail, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).\n\n🥁 *\"Every note has to serve the song.\"* — Matt Greiner, twenty years in. 🤘"
+      "content": "*Death Below* (2023) is August Burns Red's 2023 studio album, followed by *Season of Surrender* in 2026 — a chapter of Matt Greiner's twenty-year story with the band, and a documentation of what that story has produced: a drummer whose technical vocabulary, compositional instincts, and gear setup have been refined to a point of complete mastery, applied to the band's most developed set of arrangements.\n\nThe Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration that powers *Death Below* is Greiner's current, active setup. Every choice in that configuration was made deliberately and has been proven through years of touring and recording since his 2016 switch from Pearl and Meinl. Formula 602's balanced, musical philosophy, the Black Panther Design Lab's articulate shell attack, the DW pedal's mechanical precision, the Black Panther maple snare's dynamic range — each element solves a specific problem that Greiner identified through experience, and *Death Below* is where all those solutions are applied simultaneously at the highest level.\n\n**For Drummers Studying Death Below:**\nBegin with \"Fool's Gold\" to study the lead single's direct statement — blast-to-groove transitions in their most refined form, ghost note density higher than any previous ABR lead single, and the four-year compositional development period audible in every bar. Move to \"Northern Shelf\" for the odd-meter facility that connects this album to the *Leveler* (2011) tradition — jazz-informed complexity inside metalcore aggression, applied with the gear confidence of a drummer who has played the same setup for seven years. Then study the cymbal placements across the album: every Formula 602 crash hit marks a structural musical moment, and the pattern of those placements reveals Greiner's compositional architecture.\n\n**The ABR Arc — Complete:**\nWith *Death Below*, the August Burns Red drum story from *Messengers* (2007) to present is a fully documented entity arc: sixteen years of studio albums, two Grammy nominations, and a progression of gear choices that trace from Greiner's early Pearl/Meinl setup through his 2016 switch to Mapex and Paiste to the fully settled Mapex/Paiste Formula 602 configuration heard on this album. Matt Greiner is at the center of every chapter.\n\nFor the complete gear story and Greiner's current setup in full detail, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).\n\n🥁 *\"Every note has to serve the song.\"* — Matt Greiner, twenty years in. 🤘"
     }
   },
   "found-in-far-away-places-drum-setup": {
@@ -3436,7 +3428,7 @@ export const articles = {
     "producer": "Carson Slovak and Grant McFarland",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "certification": "Gold (RIAA)",
     "title": "Found in Far Away Places Drum Setup: Matt Greiner's Pearl Reference Pure Kit (2015)",
@@ -3638,7 +3630,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "From Leveler to Found in Far Away Places: The Pearl Reference Pure Era Arrives",
-      "content": "*Found in Far Away Places* (2015) documents Matt Greiner four years after the *Leveler* Grammy nomination, with a setup that has been refined through thousands of hours of touring, clinic work, and studio sessions. The contrast with *Leveler* (2011) is instructive: the kit sharpened in articulation while the cymbal voice held steady.\n\n**The Leveler Era (2011):**\nThe Pearl Reference / Meinl Byzance combination that powered *Leveler* — with a double pedal whose brand isn't documented for this era — paired a hybrid maple/birch/mahogany kit with the newly solidified Byzance cymbal line. The Reference's hybrid shells delivered tonal richness rather than maximum articulation. That setup was right for what *Leveler* needed — a Grammy-nominated progressive metalcore record that valued sophistication.\n\n**The Pearl Reference Pure Refinement (Constellations through FIAFAP):**\nGreiner's kit refined — from the Pearl Vision of *Constellations* (2009), through the Pearl Reference of *Leveler* (2011), culminating in the Pearl Reference Pure he plays on *Found in Far Away Places* — brought a more modern, articulate character. The Reference Pure's maple/mahogany hybrid shells tighten the attack profile; his Meinl Byzance cymbals, unchanged since *Leveler*, continued to deliver the same controlled precision. The Pearl Demon Drive replaced the DW 9000, offering a different mechanical feel. The overall effect is a setup calibrated for precision over warmth.\n\n**What Stayed Constant:**\nThrough all the changes, Greiner's fundamental approach remained identical: jazz-informed musicality applied to aggressive music, lever-driven kick mechanics generating speed through efficiency, ghost note integration creating textural depth that most metalcore drummers eliminate. The gear evolved; the philosophy didn't.",
+      "content": "*Found in Far Away Places* (2015) documents Matt Greiner four years after *Leveler*, with a setup that has been refined through thousands of hours of touring, clinic work, and studio sessions. The contrast with *Leveler* (2011) is instructive: the kit sharpened in articulation while the cymbal voice held steady.\n\n**The Leveler Era (2011):**\nThe Pearl Reference / Meinl Byzance combination that powered *Leveler* — with a double pedal whose brand isn't documented for this era — paired a hybrid maple/birch/mahogany kit with the newly solidified Byzance cymbal line. The Reference's hybrid shells delivered tonal richness rather than maximum articulation. That setup was right for what *Leveler* needed — a progressive metalcore record that valued sophistication.\n\n**The Pearl Reference Pure Refinement (Constellations through FIAFAP):**\nGreiner's kit refined — from the Pearl Vision of *Constellations* (2009), through the Pearl Reference of *Leveler* (2011), culminating in the Pearl Reference Pure he plays on *Found in Far Away Places* — brought a more modern, articulate character. The Reference Pure's maple/mahogany hybrid shells tighten the attack profile; his Meinl Byzance cymbals, unchanged since *Leveler*, continued to deliver the same controlled precision. The Pearl Demon Drive replaced the DW 9000, offering a different mechanical feel. The overall effect is a setup calibrated for precision over warmth.\n\n**What Stayed Constant:**\nThrough all the changes, Greiner's fundamental approach remained identical: jazz-informed musicality applied to aggressive music, lever-driven kick mechanics generating speed through efficiency, ghost note integration creating textural depth that most metalcore drummers eliminate. The gear evolved; the philosophy didn't.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -3720,7 +3712,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-06-26"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",

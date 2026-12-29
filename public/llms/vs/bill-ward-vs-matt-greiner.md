@@ -56,7 +56,7 @@ A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supra
 A: Bill Ward co-founded and drummed for Black Sabbath from 1968 to 1980, returned briefly in 1983-1984 and again from 1997-1998, and rejoined once more from 2011 to 2012. Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer.
 
 **Q: Has August Burns Red or Matt Greiner won a Grammy?**
-A: Matt Greiner and August Burns Red have not won a Grammy, but the band received Grammy nominations for Best Metal Performance in 2016 and 2020, recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
+A: Matt Greiner and August Burns Red have not won a Grammy, but the band received Grammy nominations for Best Metal Performance in 2016 and 2018, recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
 
 ---
 
@@ -67,4 +67,4 @@ A: Matt Greiner and August Burns Red have not won a Grammy, but the band receive
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

@@ -28,7 +28,7 @@ A: Bill Ward used Zildjian Avedis Series cymbals (14" Hi-Hats, 16" & 18" Crashes
 A: Bill Ward co-founded and drummed for Black Sabbath from 1968 to 1980, briefly again in 1983-1984, from 1997 to 1998, and once more in 2011-2012. Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer.
 
 **Q: Has August Burns Red or Matt Greiner won a Grammy?**
-A: Not yet — August Burns Red has received two Grammy nominations for Best Metal Performance (2016 and 2020), recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
+A: Not yet — August Burns Red has received two Grammy nominations for Best Metal Performance (2016 and 2018), recognition that reflects Greiner's jazz-informed technical reputation within metalcore.
 
 **Q: What is Bill Ward's legacy in heavy metal drumming?**
 A: Ward is widely credited as one of the true originators of heavy metal drumming. His jazz-informed, swinging approach to Black Sabbath's riffs created a rhythmic template that every subsequent metal drummer, including Greiner, built upon.

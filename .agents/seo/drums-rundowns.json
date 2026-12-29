@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-28/late",
+  "window": "2026-12-29/early",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -173,27 +173,6 @@
     {
       "id": "Nf8m72yiBPg",
       "slug": "art-cruz",
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "XGR1KBgSbLM",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "_vcQVjyzdnA",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "owgFKcWXp4s",
-      "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",
       "status": "pending"
@@ -777,6 +756,41 @@
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "L2zvtq9PlWI",
+      "slug": null,
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "QqZ-IZAx3qI",
+      "slug": "hannes-grossmann",
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "XGR1KBgSbLM",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "_vcQVjyzdnA",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "owgFKcWXp4s",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "pending"
     }
   ]

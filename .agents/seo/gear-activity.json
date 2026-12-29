@@ -327,5 +327,12 @@
     "slot": "daily",
     "slug": "eloy-casagrande",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-29",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "matt-heafy",
+    "result": "proposed"
   }
 ]

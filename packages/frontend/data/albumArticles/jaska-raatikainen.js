@@ -1994,10 +1994,10 @@ export const articles = {
     "producer": "Mikko Karmila",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Are You Dead Yet? Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2005 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's most commercially successful album.",
+    "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's 2005 album.",
     "seoKeywords": [
       "are you dead yet drums",
       "jaska raatikainen are you dead yet drum setup",
@@ -2010,11 +2010,11 @@ export const articles = {
     ],
     "ogImage": "/images/albums/are-you-dead-yet-drums.webp",
     "intro": {
-      "title": "The Commercial Peak: The Drum Kit Behind Are You Dead Yet?",
-      "content": "Released on September 26, 2005, *Are You Dead Yet?* is Children of Bodom's fifth full-length album and their most commercially successful record — debuting at number 56 on the Finnish charts and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.\n\nAt the center of this evolution was Jaska Raatikainen's gear transition — the move from the Tama Starclassic era of *Hate Crew Deathroll* (2003) to a Pearl Masters Premium Maple setup, paired with a switch from the Zildjian A Series he had used since *Hatebreeder* to Zildjian A Custom / K Custom cymbals and Pearl Eliminator double pedals. This was the beginning of the Pearl endorsement relationship that would define Raatikainen's setup for the remainder of Children of Bodom's career, and the combination produced a different tonal character: Pearl's more focused attack and Zildjian A Custom's multi-stage lathing bringing a brighter, more defined sound than the Tama/A Series combination.\n\n*Are You Dead Yet?* sits at the mid-point of the Jaska Raatikainen discovery arc: it fills the gear transition gap between the Tama Starclassic era (*Hate Crew Deathroll*, 2003) and the established Pearl Masters years (*Blooddrunk*, 2008). This article breaks down every component of Raatikainen's setup on *Are You Dead Yet?* — the Pearl Masters Premium Maple shells, the Zildjian A Custom cymbal selection, the Pearl Eliminator double pedal, and the adjusted stylistic approach behind CoB's most commercially successful record.",
+      "title": "A No. 1 in Finland: The Drum Kit Behind Are You Dead Yet?",
+      "content": "Released in Finland in September 2005 (U.S. release October 25, 2005), *Are You Dead Yet?* is Children of Bodom's fifth full-length album — entering the Finnish album chart at No. 1 and marking the point where the band's sound evolved toward broader accessibility without abandoning the technical foundation that defined their earlier work. Produced, recorded and mixed by Mikko Karmila at Finnvox and Hästfittan Studios, the album documented a deliberate shift in approach: more mid-paced grooves, shorter song structures, and a streamlined production that brought CoB's sound to a wider audience.\n\nAt the center of this evolution was Jaska Raatikainen's gear transition — the move from the Tama Starclassic era of *Hate Crew Deathroll* (2003) to a Pearl Masters Premium Maple setup, paired with a switch from the Zildjian A Series he had used since *Hatebreeder* to Zildjian A Custom / K Custom cymbals and Pearl Eliminator double pedals. This was the beginning of the Pearl endorsement relationship that would define Raatikainen's setup for the remainder of Children of Bodom's career, and the combination produced a different tonal character: Pearl's more focused attack and Zildjian A Custom's multi-stage lathing bringing a brighter, more defined sound than the Tama/A Series combination.\n\n*Are You Dead Yet?* sits at the mid-point of the Jaska Raatikainen discovery arc: it fills the gear transition gap between the Tama Starclassic era (*Hate Crew Deathroll*, 2003) and the established Pearl Masters years (*Blooddrunk*, 2008). This article breaks down every component of Raatikainen's setup on *Are You Dead Yet?* — the Pearl Masters Premium Maple shells, the Zildjian A Custom cymbal selection, the Pearl Eliminator double pedal, and the adjusted stylistic approach behind CoB's most commercially successful record.",
       "keyPoints": [
-        "Released September 26, 2005 — Children of Bodom's fifth album and most commercially successful",
-        "Debuted at #56 on Finnish charts — CoB's commercial peak at the time",
+        "Released in Finland in September 2005 — Children of Bodom's fifth album",
+        "Entered the Finnish album chart at No. 1",
         "Jaska Raatikainen's debut on Pearl Masters Premium Maple — beginning of the Pearl endorsement era",
         "Zildjian A Custom / K Custom cymbals — switch from the Zildjian A Series used since Hatebreeder through Hate Crew Deathroll",
         "Pearl Eliminator double pedal — replaces the Tama Iron Cobra of the Tama era",
@@ -2205,7 +2205,7 @@ export const articles = {
       },
       {
         "question": "Why is Are You Dead Yet? different from earlier CoB albums?",
-        "answer": "*Are You Dead Yet?* (2005) represented a deliberate shift in Children of Bodom's approach toward more accessible, groove-centred arrangements — shorter song structures, more mid-paced tempos, and a streamlined production that brought their sound to a wider audience. The album's #56 Finnish chart debut was their commercial peak at the time. For Jaska Raatikainen, this meant adapting his drumming style to serve groove-oriented tracks alongside the high-velocity passages that defined *Follow the Reaper* (2000) and *Hate Crew Deathroll* (2003). The Pearl Masters and Pearl Eliminator setup suited this more varied approach — different tonal character and adjustable cam response compared to the Tama era. See the [Hate Crew Deathroll drum setup article](/articles/hate-crew-deathroll-drum-setup) for comparison."
+        "answer": "*Are You Dead Yet?* (2005) represented a deliberate shift in Children of Bodom's approach toward more accessible, groove-centred arrangements — shorter song structures, more mid-paced tempos, and a streamlined production that brought their sound to a wider audience. The album entered the Finnish album chart at No. 1. For Jaska Raatikainen, this meant adapting his drumming style to serve groove-oriented tracks alongside the high-velocity passages that defined *Follow the Reaper* (2000) and *Hate Crew Deathroll* (2003). The Pearl Masters and Pearl Eliminator setup suited this more varied approach — different tonal character and adjustable cam response compared to the Tama era. See the [Hate Crew Deathroll drum setup article](/articles/hate-crew-deathroll-drum-setup) for comparison."
       }
     ],
     "evolution": {
@@ -2298,7 +2298,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -2307,7 +2307,7 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Children of Bodom"
           },
-          "datePublished": "2005-09-26",
+          "datePublished": "2005-09",
           "genre": "Melodic Death Metal",
           "recordLabel": {
             "@type": "Organization",
@@ -2390,10 +2390,10 @@ export const articles = {
             },
             {
               "@type": "Question",
-              "name": "Is Are You Dead Yet? CoB's most commercially successful album?",
+              "name": "How did Are You Dead Yet? chart?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Are You Dead Yet? (2005) was Children of Bodom's most commercially successful album at the time of release, debuting at #56 on the Finnish charts. The album's more accessible, groove-oriented approach compared to Follow the Reaper (2000) and Hate Crew Deathroll (2003) broadened CoB's audience while maintaining the technical foundation that defined their earlier work."
+                "text": "The album entered the Finnish album chart at No. 1. Blabbermouth reported the No. 1 entry on September 24, 2005, ahead of the album's U.S. release on October 25, 2005. Per Wikipedia's chart table, it also reached No. 16 in Germany and No. 195 on the Billboard 200."
               }
             }
           ]

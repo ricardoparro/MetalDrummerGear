@@ -711,13 +711,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2009,
     "genre": "Mathcore / Metalcore",
     "title": "Ben Koller's Drum Setup on Converge's Axe to Fall (2009)",
-    "description": "Inside Ben Koller's drum setup for Converge's Axe to Fall (2009) — the all-star collaboration record with members of Mastodon, Cave In, and Genghis Tron. Tama drums, Sabian cymbals, Tama Iron Cobra pedals, Vic Firth sticks, and a more progressive arrangement palette than Jane Doe.",
+    "description": "Inside Ben Koller's drum setup for Converge's Axe to Fall (2009) — the all-star collaboration record with members of Cave In, Genghis Tron and Neurosis. Tama drums, Sabian cymbals, Tama Iron Cobra pedals, Vic Firth sticks, and a more progressive arrangement palette than Jane Doe.",
     "ogImage": "/images/albums/axe-to-fall-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Epitaph Records",
-    "producer": "Kurt Ballou, Matt Bayles"
+    "producer": "Kurt Ballou"
   },
   "bloodmoon-i-drum-setup": {
     "moduleFile": "ben-koller",
@@ -6465,12 +6465,12 @@ export const ALBUM_ARTICLES_META = {
     "year": 2023,
     "genre": "Metalcore / Progressive Metalcore",
     "title": "August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023)",
-    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the most recent ABR studio album and the culmination of twenty years of Greiner's gear evolution.",
+    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the band's 2023 album and the culmination of twenty years of Greiner's gear evolution.",
     "ogImage": "/images/albums/death-below-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
-    "label": "Fearless Records",
+    "label": "SharpTone Records",
     "producer": "Carson Slovak and Grant McFarland"
   },
   "found-in-far-away-places-drum-setup": {

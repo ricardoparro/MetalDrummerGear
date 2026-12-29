@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/bill-ward"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-29"
 ---
 
 # Bill Ward — Drum Kit & Gear Setup
@@ -82,7 +82,7 @@ Bill Ward's drumming style is characterized by jazz-influenced swing, dynamic ra
 - **Master of Reality** (1971, Vertigo) — Heavier production
 - **Vol. 4** (1972, Vertigo) — Expanded musical range
 - **Sabbath Bloody Sabbath** (1973, Vertigo) — Progressive elements
-- **Sabotage** (1975, Vertigo) — Complex arrangements
+- **Sabotage** (1975, NEMS) — Complex arrangements
 - **Technical Ecstasy** (1976, Vertigo) — Experimental era
 - **Never Say Die!** (1978, Vertigo) — Final original era album
 - **Bill Ward - Ward One: Along the Way** (1990, Chameleon) — Solo debut
@@ -284,4 +284,4 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

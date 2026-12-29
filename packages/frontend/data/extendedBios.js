@@ -2292,7 +2292,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
           { name: 'Master of Reality', year: 1971, label: 'Vertigo', note: 'Heavier production' },
           { name: 'Vol. 4', year: 1972, label: 'Vertigo', note: 'Expanded musical range' },
           { name: 'Sabbath Bloody Sabbath', year: 1973, label: 'Vertigo', note: 'Progressive elements' },
-          { name: 'Sabotage', year: 1975, label: 'Vertigo', note: 'Complex arrangements' },
+          { name: 'Sabotage', year: 1975, label: 'NEMS', note: 'Complex arrangements' },
           { name: 'Technical Ecstasy', year: 1976, label: 'Vertigo', note: 'Experimental era' },
           { name: 'Never Say Die!', year: 1978, label: 'Vertigo', note: 'Final original era album' },
           { name: 'Bill Ward - Ward One: Along the Way', year: 1990, label: 'Chameleon', note: 'Solo debut' }

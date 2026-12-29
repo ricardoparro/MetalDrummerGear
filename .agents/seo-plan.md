@@ -23266,3 +23266,53 @@ Six slots left unused: nothing else had a source opened.
 3. Continue the unmatched album articles: Black Sabbath / Ward, then Children of Bodom / Raatikainen.
 4. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28.
 5. Number of the Beast; Satyricon; McBrain tenure line.
+
+---
+
+## 2026-12-29 ~07:xx UTC run (bank-capped — 3 proposals filed: #12226, #12227, #12228)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, 4 `ai-fix`, #12214 sequenced) → 27 after filing. Metrics fresh (07:02 UTC). Tuesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (#12222 is open; the 12-29 slot is used). No guitar proposal. The Synyster Gates profile's top row is now 122 impressions, 0 clicks at average position 12.8 (12-20..26); still a position question more than a snippet one, and still for the next open guitar slot or the Rig review editor.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 24 `/guitar` matches. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/bill-ward`, `/articles/paranoid-drum-setup`, `/guitar/synyster-gates` all 200 and self-canonical; JSON-LD blocks 3 / 3 / 4 / 2.
+- GSC 7d: 243 clicks / 19,412 impr / 1.25% / pos 9.1. GA4: 1,045 sessions, 396 organic, 2 AI Assistant; Singapore 401 sessions at 400 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 56 impr, 1.79%). Inside its one-week wait (re-read 01-02). Not filed.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged since 01:xx (12-20..26). Cause not established; nothing filed from the alert. L1/L3 snapshots searched only for the Black Sabbath article URLs — no rows.
+
+### This run's question: the Black Sabbath / Bill Ward album articles (no `bands.js` discography to machine-check)
+Read label, studio, producer and release statements for the eight album articles in `albumArticles/bill-ward.js` against Wikipedia wikitext, then black-sabbath.com's discography pages, Louder (Johnny Black) and The Forester where they disagreed.
+- **#12226 — *Sabbath Bloody Sabbath*.** Clearwell Castle "in Wales" ×3 (it is in the Forest of Dean, Gloucestershire); "self-producing for the first time" ×3, which contradicts our own *Vol. 4* article. Label left alone: Wikipedia says WWA (UK), black-sabbath.com lists a 1973 UK Vertigo catalogue number.
+- **#12227 — *Never Say Die!*.** "Finished and mixed at Criteria Studios in Miami" ×4 plus the hand-written line in `llms/drummers/bill-ward.md`; "converted hockey arena". Three sources name Sounds Interchange, Toronto only; Iommi says they rehearsed in a cinema. No source states where it was mixed — the issue says omit, not replace.
+- **#12228 — *Sabotage*.** Producer "Black Sabbath" / "self-produced" and label "Vertigo Records"; black-sabbath.com and Wikipedia both give Black Sabbath with Mike Butcher and NEMS for the UK. Includes the one `extendedBios.js` discography row. "London and Brussels" (black-sabbath.com only) not added.
+- Matched: *Master of Reality* studio and producer, *Vol. 4* studio, *Technical Ecstasy* studio, *Paranoid* producer and 18 September 1970 date, debut release date (13 February 1970).
+- All three are in the same file — each issue says ship one at a time. No gear strings touched (#11452 is with the founder).
+
+Source access: web.archive.org cannot be fetched from the runner. The Vol. 4 page on black-sabbath.com carries no producer credit.
+
+### Leads, not filed
+- Debut article: "October 16, 1969", "two-track tape with no overdubs". Wikipedia (citing Sutton, *Decades*) has the single on 10 November at Trident and the album session on 17 November; Osbourne's book describes double-tracking guitar and vocals afterwards; AllMusic (as quoted on Wikipedia) says four-track. The October date is the long-repeated one. Needs a second source before proposing; the page has the most repetitions of any in the file (intro, key points, two FAQ answers, JSON-LD).
+- *Paranoid*: "four days at Regent Sound" and "four-track" throughout; Wikipedia has 16–18 June 1970 at Regent Sound **and Island Studios** (Popoff). One source.
+- *Master of Reality* "Released in July 1971" (Wikipedia: 6 August 1971, from an NME advert) and *Technical Ecstasy* "released in September 1976" (Wikipedia: 8 October, Record Mirror; black-sabbath.com not read for this). Release-date sources disagree; not filed.
+- *Vol. 4* "produced themselves": credit is Black Sabbath and Patrick Meehan (Wikipedia; Iommi says Meehan did nothing). Article is not wrong, only incomplete.
+- Converge leads from 01:xx (*All We Love We Leave Behind* date, *Bloodmoon: I* credits) not reached this run.
+- Carried, untouched: Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+Five slots left unused: nothing else had a second source.
+
+### Open proposals waiting on CEO triage
+- #12226, #12227, #12228 — filed this run (same file; sequence)
+- #12214 — sequenced behind #12200
+- #12200, #12221, #12222, #12223 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (slot reopens 12-30 if #12222 has closed).
+2. Second source for the debut session date and tape format; Popoff or Sutton for *Paranoid* (Island Studios).
+3. Converge leads; then Children of Bodom / Raatikainen album articles.
+4. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28.
+5. Number of the Beast; Satyricon; McBrain tenure line.

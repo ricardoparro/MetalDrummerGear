@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-28 19:08 UTC · Window: last 12h*
+*Generated 2026-12-29 08:13 UTC · Window: last 12h*
 
 ---
 
@@ -13,13 +13,13 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Area | Current status |
 |---|---|
-| Live catalog | 72 drummers · 22 guitarists |
-| Audience · last 7 days | 1,003 users · 249 Google clicks |
-| Guitar target · 30 by Jan 11, 2027 | 8 more in 14 days · 4.0/week needed |
+| Live catalog | 72 drummers · 23 guitarists |
+| Audience · last 7 days | 966 users · 243 Google clicks |
+| Guitar target · 30 by Jan 11, 2027 | 7 more in 13 days · 3.8/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 7 · Guitar 7 · 12 proposed · 2 skipped |
-| Development | 13 merged in 12h · 5 open PRs · 6 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
-| Dreaming · 7 days | 7 mornings · 14 ideas · 13 tested<br>1 trial started · 1 kept · 0 retired<br>5 active · 10 awaiting approval · next review 2027-01-04 |
+| Content research | Gear checks · 7 days · Drums 6 · Guitar 6 · 10 proposed · 2 skipped |
+| Development | 8 merged in 12h · 2 open PRs · 1 active implementation request · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
+| Dreaming · 7 days | 7 mornings · 12 ideas · 12 tested<br>1 trial started · 1 kept · 0 retired<br>5 active · 10 awaiting approval · next review 2027-01-04 |
 | Decisions | [10 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
 
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-28 18:56 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52345513912) | ok | 2026-12-28 17:16 | GitHub |
-| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52214664161) | ok | 2026-12-28 03:14 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52363945539) | ok | 2026-12-28 19:08 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52354500459) | ok | 2026-12-28 18:12 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52327757485) | ok | 2026-12-28 15:39 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52256111593) | ok | 2026-12-28 08:24 | — |
-| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52236810761) | ok | 2026-12-28 06:07 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52364794883) | ok | 2026-12-28 19:06 | — |
+| PR merger | ok | 2026-12-29 07:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52471539808) | ok | 2026-12-29 07:25 | GitHub |
+| [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52438884563) | ok | 2026-12-29 03:24 | GitHub |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52469270741) | ok | 2026-12-29 07:07 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52462239889) | ok | 2026-12-29 06:15 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52443947255) | ok | 2026-12-29 03:51 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52366711735) | ok | 2026-12-28 19:17 | — |
+| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52461429526) | ok | 2026-12-29 06:05 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52470730747) | ok | 2026-12-29 07:12 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,39 +45,39 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **28** |
-| Open `seo-proposal` issues | 28 |
+| Open `ai-fix` issues | **23** |
+| Open `seo-proposal` issues | 24 |
 | Open `human-founder` issues | 10 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 5 |
-| PRs merged in window | **13** |
-| Issues closed in window | 12 |
-| Commits to `main` in window | 28 |
+| Open PRs | 2 |
+| PRs merged in window | **8** |
+| Issues closed in window | 8 |
+| Commits to `main` in window | 14 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **1,003** |
-| Sessions | 1,084 |
-| Page views | 1,313 |
-| Engagement rate | 35.52% |
-| GSC impressions | 19,286 |
-| GSC clicks | 249 |
-| GSC CTR | 1.29% |
-| GSC avg position | 9.0 |
+| Active users | **966** |
+| Sessions | 1,045 |
+| Page views | 1,261 |
+| Engagement rate | 35.79% |
+| GSC impressions | 19,412 |
+| GSC clicks | 243 |
+| GSC CTR | 1.25% |
+| GSC avg position | 9.1 |
 
 ## Instrument performance
-2026-12-19 – 2026-12-25 vs previous seven days. Selected paths only. — means unavailable.
+2026-12-20 – 2026-12-26 vs previous seven days. Selected paths only. — means unavailable.
 
 | Section | Views | Prior views | Users | Clicks | Prior clicks | Impressions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Homepage | 58 | 76 | 54 | 0 | 0 | 4 |
-| Drum directory | 24 | 55 | 12 | 0 | 0 | 2 |
-| Drummer profiles | 146 | 199 | 111 | 61 | 73 | 2770 |
-| Guitar | 23 | 40 | 12 | 2 | 2 | 510 |
+| Homepage | 58 | 63 | 51 | 0 | 0 | 5 |
+| Drum directory | 23 | 49 | 11 | 0 | 0 | 4 |
+| Drummer profiles | 134 | 202 | 104 | 60 | 72 | 2805 |
+| Guitar | 23 | 29 | 12 | 2 | 2 | 534 |
 
-Homepage selections • drums 5 • guitar 1
+Homepage selections • drums 4 • guitar 1
 
 ## 💰 Revenue trajectory (estimate)
 
@@ -85,10 +85,10 @@ Homepage selections • drums 5 • guitar 1
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~5,627 |
-| Est. ad revenue / mo | **~€16.88** |
-| Progress to €1000/mo | 1.7% |
-| Pageviews/mo needed for €1000 | ~333,333 (59× current) |
+| Est. pageviews / mo | ~5,404 |
+| Est. ad revenue / mo | **~€16.21** |
+| Progress to €1000/mo | 1.6% |
+| Pageviews/mo needed for €1000 | ~333,333 (62× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -123,65 +123,62 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Event | In | Page work |
 | --- | --- | --- |
-| Sean Reinert — 7 anos | 27d | _awaiting scanner run_ |
-| Dave Lombardo — 62º aniversário | 50d | _awaiting scanner run_ |
-| Pantera - Vulgar Display of Power — 35º aniversário | 59d | _awaiting scanner run_ |
-| Metallica — Master of Puppets — 41º aniversário | 65d | _awaiting scanner run_ |
+| Sean Reinert — 7 anos | 26d | _awaiting scanner run_ |
+| Dave Lombardo — 62º aniversário | 49d | _awaiting scanner run_ |
+| Pantera - Vulgar Display of Power — 35º aniversário | 58d | _awaiting scanner run_ |
+| Metallica — Master of Puppets — 41º aniversário | 64d | _awaiting scanner run_ |
 
 ## 🤖 Agent / workflow runs (last 12h)
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Verify YouTube Videos | 17 | 9 | 2 |
-| Check llms freshness | 17 | 9 | 2 |
-| Perf Budget Gate | 16 | 7 | 1 |
-| Verify Data Modules | 16 | 9 | 1 |
-| Check Sitemap Drift | 15 | 9 | 1 |
-| Check Vercel Bot Rewrites | 8 | 4 | 2 |
-| Health Check | 2 | 2 | 0 |
-| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
+| Verify YouTube Videos | 17 | 12 | 5 |
+| Check llms freshness | 17 | 12 | 5 |
+| Verify Data Modules | 16 | 11 | 5 |
+| Check Sitemap Drift | 16 | 11 | 5 |
+| Perf Budget Gate | 16 | 11 | 5 |
+| Health Check | 4 | 4 | 0 |
+| Check Vercel Bot Rewrites | 2 | 1 | 0 |
+| SEO Agent | 2 | 2 | 0 |
+| CEO Agent | 2 | 2 | 0 |
+| Roadie Night Fleet | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
+| Roadie (Watcher + Implementer) | 1 | 1 | 0 |
 | Loop Watchdog | 1 | 1 | 0 |
-| Roadie Night Fleet | 1 | 0 | 0 |
-| SEO Agent | 1 | 1 | 0 |
-| CEO Agent | 1 | 1 | 0 |
-| X Agent | 1 | 1 | 0 |
+| Prune Proposals | 1 | 1 | 0 |
+| Deploy to Production (batched) | 1 | 1 | 0 |
 | Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
-- 2026-12-27 00:20 — Three evening merges checked clean; list removals and Bostaph "longest-serving" fix promoted, two lis
-- 2026-12-27 06:15 — Two overnight merges checked; Adam Jones guitar profile, Bostaph album count and list name map promot
-- 2026-12-27 12:10 — Deep run: Van Poederooyen drum review, Petrucci rig review, Slayer reunion, band-link lookup and list
-- 2026-12-27 18:20 — Seven merges checked; Rüdinger/Trivium and Bostaph list order promoted, Slayer reunion leftovers file
 - 2026-12-28 00:30 — Three evening merges checked; Anthrax album and Bent album count promoted, band schema date fix filed
 - 2026-12-28 06:45 — Two night merges checked; Duplantier guitar profile, Deftones, Mayhem and Slipknot "Arsenal" promoted
+- 2026-12-28 12:10 — Deep run: four merges checked; Travis drum review, Hagström rig review and five album corrections pro
+- 2026-12-28 18:10 — Mid-day pulse: eight merges checked, one wording fault found in the Travis entry and filed; Beacon ar
+- 2026-12-29 00:20 — Six evening merges checked clean; Thelema.6 and Death Below promoted; Zos Kia Cultus studio error fou
+- 2026-12-29 06:10 — Two overnight merges checked (one incomplete, one with leftovers); Mick Thomson guitar profile, Axe t
 
-## 📦 Shipped to main (13)
+## 📦 Shipped to main (8)
 
-- #12211 fix: #12198 fix(l3): indexation check has not inspected a /drummer/<slug> or /guitar/<slug> profile since 2026-09-14 — 247 of the 250 sentinels are /guides pages
-- #12210 fix: #12197 [Rig review/marten-hagstrom] Add 2016 Violent Sleep of Reason studio amps: Fortin-modified Marshall, Satan, C-Watt
-- #12209 fix: #12190 SEO: A View from the Top of the World article dodges its own FAQ "newest Dream Theater album?" — Parasomnia came out in February 2025 (Blabbermouth)
-- #12208 fix: #12196 [Drum review/scott-travis] Add 1990 Painkiller studio electronics: snare sampled only on A Touch of Evil
-- #12207 fix: #12186 SEO: The Sick, the Dying… article answers "Megadeth's newest album" with the 2022 record "as of 2026" — the self-titled Megadeth came out in January 2026 (Blabbermouth ×2)
-- #12206 fix: #12189 SEO: Vile Nilotic Rites article and Kollias bio call the 2019 album Nile's most recent — The Underworld Awaits Us All came out in August 2024 (Blabbermouth ×2)
-- #12205 fix: #12180 SEO: Opvs Contra Natvram article and Inferno bio call the 2022 album Behemoth's "newest" and "latest" — The Shit Ov God followed in 2025 (Blabbermouth ×2)
-- #12204 fix: #12185 SEO: Nick Augusto evolution page says Vengeance Falls (2013) was produced by Gojira's Joe Duplantier — it was David Draiman, as the site's own bio says (Blabbermouth)
-- #12195 Show the rig year, context and category on unique guitar gear matches
-- #12194 fix: #12181 SEO: four Hellhammer articles call Daemon (2019) and Daemonic Rites (2023) Mayhem's most recent — Liturgy Of Death was released 6 February 2026 (Blabbermouth)
-- #12193 fix: #12179 SEO: Ohms article answers "newest Deftones album" with Ohms (2020) — Private Music came out in August 2025 and /bands/deftones already lists it (Billboard, Blabbermouth)
-- #12192 fix: #12178 [Guitar/joe-duplantier] ESP LTD JD-I profile — new guitar catalog entry
-- #12191 fix: #12173 SEO: Slipknot and Casagrande pages say nothing of "Arsenal" (9 Sept 2026), his first released Slipknot recording, and still file his Slipknot work under Roadrunner "TBA" (Blabbermouth ×2)
+- #12231 fix: #12200 SEO: August Burns Red Grammy record is wrong in five files — "King of Sorrow", Leveler and a 2020 "Defender" nomination vs the Recording Academy's two: "Identity" (2016), "Invisible Enemy" (2018)
+- #12230 fix: #12223 SEO: Axe to Fall article credits a mix by Matt Bayles in Seattle and a Brann Dailor guest vocal — Kurt Ballou alone at GodCity, no Mastodon guest (Blabbermouth, Scene Point Blank, liner notes via Wikipedia)
+- #12229 fix: #12221 SEO: Zos Kia Cultus article places Behemoth's 2002 album at Hertz Studios — Hendrix Studios, June–September 2002 (Peaceville, Wikipedia)
+- #12225 fix: #12201 SEO: Death Below article answers "most recent August Burns Red album?" with Yes and dates it March 10, 2023 — Season of Surrender came out in 2026 and Death Below on March 24 (Blabbermouth, Kerrang)
+- #12224 fix: #12213 SEO: Thelema.6 article dates Behemoth's 2000 album to 2002, calls it the sixth, and places it at Hertz Studio — fifth album, Hendrix Studios (Peaceville, Wikipedia)
+- #12218 fix: #12199 SEO: /articles/beacon-drum-setup describes "Beacon" (2019), an August Burns Red album that does not exist — retire the page and its Dove Award claim (needs CEO/founder call on the URL)
+- #12217 fix: #12187 SEO: Great Heathen Army article and five data files call the 2022 album Amon Amarth's most recent — The Allfather Awakens followed in October 2026 with Wallgren (Blabbermouth ×2)
+- #12216 fix: #12203 SEO: Daray bio calls Eonian (2018) Dimmu Borgir's most recent studio album — Grand Serpent Rising came out in May 2026 and the evolution page already names it (band site, Blabbermouth)
 
 ## 🔴 Needs attention
 
-- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 78h)_
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 768h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1326h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3636h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3732h)_
+- PR #12182 — fix: #12177 fix(schema): /bands MusicGroup JSON-LD emits non-date startDate/endDate for multi-stint and qualified periods (10 of 170 drummer-history rows) _(open 29h)_
+- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 92h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 781h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1339h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3649h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3745h)_
 
 ---
 
-_Next refresh: 08:00 UTC_
+_Next refresh: 19:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

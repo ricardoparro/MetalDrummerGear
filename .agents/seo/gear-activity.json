@@ -320,5 +320,12 @@
     "slot": "daily",
     "slug": "marten-hagstrom",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-29",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "eloy-casagrande",
+    "result": "proposed"
   }
 ]

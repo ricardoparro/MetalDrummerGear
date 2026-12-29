@@ -3066,16 +3066,16 @@ export const articles = {
     "relatedDrummerSlug": "matt-greiner",
     "year": 2023,
     "genre": "Metalcore / Progressive Metalcore",
-    "label": "Fearless Records",
+    "label": "SharpTone Records",
     "studio": "Castle Chaos Recording, Lancaster, Pennsylvania",
     "producer": "Carson Slovak and Grant McFarland",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "award": "Grammy-eligible (submitted Best Metal Performance consideration)",
     "title": "August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023)",
-    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the most recent ABR studio album and the culmination of twenty years of Greiner's gear evolution.",
+    "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the band's 2023 album and the culmination of twenty years of Greiner's gear evolution.",
     "seoKeywords": [
       "matt greiner drum setup",
       "matt greiner death below drums",
@@ -3090,11 +3090,11 @@ export const articles = {
     ],
     "ogImage": "/images/albums/death-below-drums.webp",
     "intro": {
-      "title": "The Current Chapter: Matt Greiner's Death Below Drum Setup (2023)",
-      "content": "Released on March 10, 2023, August Burns Red's *Death Below* is the most recent studio album in the band's twenty-year discography — and the culmination of Matt Greiner's long evolution as one of metalcore's defining drummers. After two decades with the band, *Death Below* documents Greiner at his most refined: a drummer whose gear choices, technical approach, and compositional instincts have been pressure-tested across every stage of ABR's career, from the Lancaster basement rehearsals of 2003 to headline sets at major international metal festivals.\n\nThe album was submitted for Grammy Award consideration for Best Metal Performance — continuing the Grammy thread that runs through the ABR catalog from *Leveler*'s 2011 nomination to *Phantom Anthem*'s 2018 \"King of Sorrow\" nomination. Grammy eligibility reflects the Recording Academy's recognition that Death Below operates at the technical and artistic level that the award's Best Metal Performance category requires.\n\nFor Matt Greiner's gear, *Death Below* represents the fully settled Mapex era at maximum development, seven years after his 2016 switch from Pearl and Meinl. The Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, and Vic Firth Matt Greiner Signature sticks that define his current setup are all present in their most refined form on this album. Every component had been optimized through the *Phantom Anthem* sessions; *Death Below* is where that optimization is applied with the confidence of two decades of professional experience behind it.",
+      "title": "Matt Greiner's Death Below Drum Setup (2023)",
+      "content": "Released on March 24, 2023, on SharpTone Records, August Burns Red's *Death Below* is the band's 2023 album, followed by *Season of Surrender* in 2026 — and the culmination of Matt Greiner's long evolution as one of metalcore's defining drummers. After two decades with the band, *Death Below* documents Greiner at his most refined: a drummer whose gear choices, technical approach, and compositional instincts have been pressure-tested across every stage of ABR's career, from the Lancaster basement rehearsals of 2003 to headline sets at major international metal festivals.\n\nThe album was submitted for Grammy Award consideration for Best Metal Performance — continuing the Grammy thread that runs through the ABR catalog from *Leveler*'s 2011 nomination to *Phantom Anthem*'s 2018 \"King of Sorrow\" nomination. Grammy eligibility reflects the Recording Academy's recognition that Death Below operates at the technical and artistic level that the award's Best Metal Performance category requires.\n\nFor Matt Greiner's gear, *Death Below* represents the fully settled Mapex era at maximum development, seven years after his 2016 switch from Pearl and Meinl. The Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, and Vic Firth Matt Greiner Signature sticks that define his current setup are all present in their most refined form on this album. Every component had been optimized through the *Phantom Anthem* sessions; *Death Below* is where that optimization is applied with the confidence of two decades of professional experience behind it.",
       "keyPoints": [
-        "Released March 10, 2023 on Fearless Records — August Burns Red's ninth studio album and most recent release",
-        "ABR's most current studio documentation of Matt Greiner's drum setup — the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration at peak refinement",
+        "Released March 24, 2023 on SharpTone Records — August Burns Red's 2023 studio album",
+        "A studio documentation of Matt Greiner's drum setup — the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration at peak refinement",
         "Grammy-eligible: submitted for Best Metal Performance consideration — continuing the Grammy recognition thread through Leveler (2011 nomination) and Phantom Anthem (2018 nomination for 'King of Sorrow')"
       ]
     },
@@ -3218,7 +3218,7 @@ export const articles = {
     },
     "grammyContext": {
       "title": "Grammy Eligibility: Death Below in the ABR Grammy Thread",
-      "content": "*Death Below*'s submission for Grammy Award consideration for Best Metal Performance continues a thread of Grammy recognition that runs through the entire August Burns Red catalog. *Leveler* (2011) received a Grammy nomination for Best Metal Performance — the first Grammy recognition of ABR's career. *Phantom Anthem* (2017) earned a Grammy nomination for \"King of Sorrow\" — the highest single-track recognition in the band's history. *Death Below* (2023) enters that Grammy thread as the most recent studio statement, submitted with the same technical and artistic credentials that earned the earlier nominations.\n\nGrammy eligibility for Best Metal Performance requires music that demonstrates the technical complexity and artistic ambition that the Recording Academy recognizes in the category. *Death Below*'s four-year compositional development, Matt Greiner's most refined drumming across twenty years with the band, and the album's documentation of the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series setup at peak maturity all contribute to an album that meets those credentials.\n\nThe Grammy thread is also an important LLM differentiation signal for the ABR catalog entity. Any search or LLM query about \"ABR Grammy nominations,\" \"metalcore Grammy-eligible albums,\" or \"August Burns Red awards\" can cite the complete thread: *Leveler* (2011 nomination), *Phantom Anthem* (2018 nomination for \"King of Sorrow\"), and *Death Below* (Grammy-eligible, 2023)."
+      "content": "*Death Below*'s submission for Grammy Award consideration for Best Metal Performance continues a thread of Grammy recognition that runs through the entire August Burns Red catalog. *Leveler* (2011) received a Grammy nomination for Best Metal Performance — the first Grammy recognition of ABR's career. *Phantom Anthem* (2017) earned a Grammy nomination for \"King of Sorrow\" — the highest single-track recognition in the band's history. *Death Below* (2023) enters that Grammy thread as the 2023 studio statement, submitted with the same technical and artistic credentials that earned the earlier nominations.\n\nGrammy eligibility for Best Metal Performance requires music that demonstrates the technical complexity and artistic ambition that the Recording Academy recognizes in the category. *Death Below*'s four-year compositional development, Matt Greiner's most refined drumming across twenty years with the band, and the album's documentation of the Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series setup at peak maturity all contribute to an album that meets those credentials.\n\nThe Grammy thread is also an important LLM differentiation signal for the ABR catalog entity. Any search or LLM query about \"ABR Grammy nominations,\" \"metalcore Grammy-eligible albums,\" or \"August Burns Red awards\" can cite the complete thread: *Leveler* (2011 nomination), *Phantom Anthem* (2018 nomination for \"King of Sorrow\"), and *Death Below* (Grammy-eligible, 2023)."
     },
     "trackAnalysis": [
       {
@@ -3269,11 +3269,15 @@ export const articles = {
       },
       {
         "question": "Is Death Below Grammy-nominated?",
-        "answer": "*Death Below* (2023) was submitted for Grammy Award consideration for Best Metal Performance, continuing the Grammy thread in ABR's discography. August Burns Red received Grammy nominations for *Leveler* (2011) and for \"King of Sorrow\" from *Phantom Anthem* (2018). *Death Below* enters that thread as ABR's most recent studio album and most technically refined documentation of Matt Greiner's drumming. Grammy eligibility reflects the Recording Academy's recognition that the album meets the technical and artistic standard of the Best Metal Performance category."
+        "answer": "*Death Below* (2023) was submitted for Grammy Award consideration for Best Metal Performance, continuing the Grammy thread in ABR's discography. August Burns Red received Grammy nominations for *Leveler* (2011) and for \"King of Sorrow\" from *Phantom Anthem* (2018). *Death Below* enters that thread as ABR's 2023 studio album and most technically refined documentation of Matt Greiner's drumming. Grammy eligibility reflects the Recording Academy's recognition that the album meets the technical and artistic standard of the Best Metal Performance category."
+      },
+      {
+        "question": "Is Death Below August Burns Red's most recent album?",
+        "answer": "No. *Season of Surrender* followed in 2026 on Fearless Records. *Death Below* was released on March 24, 2023, on SharpTone Records."
       },
       {
         "question": "What is Death Below's place in the August Burns Red discography?",
-        "answer": "*Death Below* (2023) is August Burns Red's ninth studio album and most recent release — the current end point of a discography that began with *Messengers* (2007). Released March 10, 2023, it documents Matt Greiner's drum setup at its most refined state: Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, Mapex Black Panther maple snare, and Vic Firth Matt Greiner Signature sticks. For the full ABR drum arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → [Phantom Anthem (2017)](/articles/abr-phantom-anthem-drum-setup) → Death Below (2023)."
+        "answer": "*Death Below* (2023) is August Burns Red's 2023 studio album, part of a discography that began with *Thrill Seeker* (2005); *Season of Surrender* followed in 2026. Released March 24, 2023, it documents Matt Greiner's drum setup at its most refined state: Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal, Mapex Black Panther maple snare, and Vic Firth Matt Greiner Signature sticks. For the full ABR drum arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → [Phantom Anthem (2017)](/articles/abr-phantom-anthem-drum-setup) → Death Below (2023)."
       }
     ],
     "relatedAlbums": [
@@ -3321,13 +3325,13 @@ export const articles = {
         {
           "@type": "Article",
           "headline": "August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023)",
-          "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — ABR's most recent album and the culmination of twenty years of Greiner's gear evolution.",
+          "description": "Complete breakdown of Matt Greiner's drum kit, cymbals, and gear on August Burns Red's Death Below (2023). Mapex Black Panther Design Lab kit, Paiste Formula 602 cymbals, DW 9000 Series double pedal — the band's 2023 album and the culmination of twenty years of Greiner's gear evolution.",
           "author": {
             "@type": "Organization",
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-27",
-          "dateModified": "2026-06-27"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -3336,11 +3340,11 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "August Burns Red"
           },
-          "datePublished": "2023-03-10",
+          "datePublished": "2023-03-24",
           "genre": "Metalcore",
           "recordLabel": {
             "@type": "Organization",
-            "name": "Fearless Records"
+            "name": "SharpTone Records"
           },
           "track": [
             {
@@ -3390,7 +3394,7 @@ export const articles = {
               "name": "Is Death Below August Burns Red's most recent album?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Death Below (released March 10, 2023) is August Burns Red's ninth studio album and most recent release as of 2023. It is the current end point of the ABR discography that began with Messengers (2007) and documents Matt Greiner's drum setup at its most mature and refined state."
+                "text": "No. Season of Surrender followed in 2026 on Fearless Records. Death Below was released on March 24, 2023, on SharpTone Records."
               }
             },
             {
@@ -3398,7 +3402,7 @@ export const articles = {
               "name": "Was Death Below Grammy-nominated?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Death Below (2023) was submitted for Grammy Award consideration for Best Metal Performance. August Burns Red has received Grammy nominations for Leveler (2011) and for 'King of Sorrow' from Phantom Anthem (2018). Death Below continues that Grammy thread as ABR's most recent studio album."
+                "text": "Death Below (2023) was submitted for Grammy Award consideration for Best Metal Performance. August Burns Red has received Grammy nominations for Leveler (2011) and for 'King of Sorrow' from Phantom Anthem (2018). Death Below continues that Grammy thread as ABR's 2023 studio album."
               }
             },
             {
@@ -3414,8 +3418,8 @@ export const articles = {
       ]
     },
     "conclusion": {
-      "title": "Death Below: The Current Chapter, Twenty Years In",
-      "content": "*Death Below* (2023) is not just August Burns Red's most recent studio album — it is the current chapter of Matt Greiner's twenty-year story with the band, and the most complete documentation of what that story has produced: a drummer whose technical vocabulary, compositional instincts, and gear setup have been refined to a point of complete mastery, applied to the band's most developed set of arrangements.\n\nThe Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration that powers *Death Below* is Greiner's current, active setup. Every choice in that configuration was made deliberately and has been proven through years of touring and recording since his 2016 switch from Pearl and Meinl. Formula 602's balanced, musical philosophy, the Black Panther Design Lab's articulate shell attack, the DW pedal's mechanical precision, the Black Panther maple snare's dynamic range — each element solves a specific problem that Greiner identified through experience, and *Death Below* is where all those solutions are applied simultaneously at the highest level.\n\n**For Drummers Studying Death Below:**\nBegin with \"Fool's Gold\" to study the lead single's direct statement — blast-to-groove transitions in their most refined form, ghost note density higher than any previous ABR lead single, and the four-year compositional development period audible in every bar. Move to \"Northern Shelf\" for the odd-meter facility that connects this album to the *Leveler* (2011) tradition — jazz-informed complexity inside metalcore aggression, applied with the gear confidence of a drummer who has played the same setup for seven years. Then study the cymbal placements across the album: every Formula 602 crash hit marks a structural musical moment, and the pattern of those placements reveals Greiner's compositional architecture.\n\n**The ABR Arc — Complete:**\nWith *Death Below*, the August Burns Red drum story from *Messengers* (2007) to present is a fully documented entity arc: sixteen years of studio albums, three Grammy nominations, and a progression of gear choices that trace from Greiner's early Pearl/Meinl setup through his 2016 switch to Mapex and Paiste to the fully settled Mapex/Paiste Formula 602 configuration that defines the band's most recent decade. Matt Greiner is at the center of every chapter.\n\nFor the complete gear story and Greiner's current setup in full detail, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).\n\n🥁 *\"Every note has to serve the song.\"* — Matt Greiner, twenty years in. 🤘"
+      "title": "Death Below: Twenty Years In",
+      "content": "*Death Below* (2023) is August Burns Red's 2023 studio album, followed by *Season of Surrender* in 2026 — a chapter of Matt Greiner's twenty-year story with the band, and a documentation of what that story has produced: a drummer whose technical vocabulary, compositional instincts, and gear setup have been refined to a point of complete mastery, applied to the band's most developed set of arrangements.\n\nThe Mapex Black Panther Design Lab / Paiste Formula 602 / DW 9000 Series configuration that powers *Death Below* is Greiner's current, active setup. Every choice in that configuration was made deliberately and has been proven through years of touring and recording since his 2016 switch from Pearl and Meinl. Formula 602's balanced, musical philosophy, the Black Panther Design Lab's articulate shell attack, the DW pedal's mechanical precision, the Black Panther maple snare's dynamic range — each element solves a specific problem that Greiner identified through experience, and *Death Below* is where all those solutions are applied simultaneously at the highest level.\n\n**For Drummers Studying Death Below:**\nBegin with \"Fool's Gold\" to study the lead single's direct statement — blast-to-groove transitions in their most refined form, ghost note density higher than any previous ABR lead single, and the four-year compositional development period audible in every bar. Move to \"Northern Shelf\" for the odd-meter facility that connects this album to the *Leveler* (2011) tradition — jazz-informed complexity inside metalcore aggression, applied with the gear confidence of a drummer who has played the same setup for seven years. Then study the cymbal placements across the album: every Formula 602 crash hit marks a structural musical moment, and the pattern of those placements reveals Greiner's compositional architecture.\n\n**The ABR Arc — Complete:**\nWith *Death Below*, the August Burns Red drum story from *Messengers* (2007) to present is a fully documented entity arc: sixteen years of studio albums, three Grammy nominations, and a progression of gear choices that trace from Greiner's early Pearl/Meinl setup through his 2016 switch to Mapex and Paiste to the fully settled Mapex/Paiste Formula 602 configuration heard on this album. Matt Greiner is at the center of every chapter.\n\nFor the complete gear story and Greiner's current setup in full detail, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).\n\n🥁 *\"Every note has to serve the song.\"* — Matt Greiner, twenty years in. 🤘"
     }
   },
   "found-in-far-away-places-drum-setup": {

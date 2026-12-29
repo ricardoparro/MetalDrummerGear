@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-28
+# Last Updated: 2026-12-29
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -5338,7 +5338,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
 - 2011: Released "Leveler," reaching #11 on Billboard 200
 - 2015: Released "Found in Far Away Places," Grammy-nominated
 - 2017: Received Pearl Drums Matt Greiner Signature Snare
-- 2019: Released "Guardians," reaching #9 on Billboard 200
+- 2020: Released "Guardians," reaching #9 on Billboard 200
 - 2020: Grammy nomination for Best Metal Performance ("Defender")
 - 2023: Released "Death Below" to critical acclaim
 
@@ -5391,7 +5391,8 @@ Matt Greiner's drumming style is characterized by powerful, precise playing with
 - August Burns Red - Found in Far Away Places (2015, Fearless): Grammy nominated
 - August Burns Red - Phantom Anthem (2017, Fearless): #10 Billboard 200
 - August Burns Red - Guardians (2020, Fearless): Grammy nominated
-- August Burns Red - Death Below (2023, SharpTone): Most recent release
+- August Burns Red - Death Below (2023, SharpTone)
+- August Burns Red - Season of Surrender (2026, Fearless)
 
 **Notable Tours**
 - Warped Tour (Multiple years): Staple Warped Tour band
@@ -23997,4 +23998,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-28
+# Generated: 2026-12-29

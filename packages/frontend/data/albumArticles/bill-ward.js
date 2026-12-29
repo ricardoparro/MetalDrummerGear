@@ -974,12 +974,12 @@ export const articles = {
     "relatedDrummerSlug": "bill-ward",
     "year": 1975,
     "genre": "Heavy Metal / Progressive Metal",
-    "label": "Vertigo Records",
+    "label": "NEMS (UK) / Warner Bros. (US)",
     "studio": "Morgan Studios, London",
-    "producer": "Black Sabbath",
+    "producer": "Black Sabbath and Mike Butcher",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Sabotage (1975)",
     "description": "Bill Ward's drum setup for Sabotage (1975) — the Ludwig kit and Zildjian cymbals behind \"Symptom of the Universe,\" Black Sabbath's most technically demanding album of the original era.",
@@ -993,9 +993,9 @@ export const articles = {
     "ogImage": "/images/albums/sabotage-drums.webp",
     "intro": {
       "title": "Black Sabbath's Most Technically Demanding Album",
-      "content": "Recorded during a period of mounting legal turmoil — the album's title is a direct reference to the lawsuits the band was fighting with former management — *Sabotage* (1975) is widely regarded as the last great Black Sabbath album of the original lineup's most progressive stretch. Self-produced at Morgan Studios in London, it pushed the band's arrangements further than *Vol. 4* or *Sabbath Bloody Sabbath* had, layering multi-part song structures, orchestral overdubs, and tempo shifts onto material that still hit as hard as anything on *Paranoid*.\n\nNo track demanded more from Bill Ward than \"Symptom of the Universe.\" Often cited as a direct ancestor of thrash metal, the song pairs a galloping, palm-muted riff with a driving, syncopated groove before dissolving into an extended acoustic jam — a structural and technical leap that required Ward to shift between aggressive, riff-locked playing and loose, jazz-informed feel within a single track. Bassist Geezer Butler later called the *Sabotage* sessions the most the band ever pushed itself musically, and Ward's drumming across the record backs that up: this is his most technically ambitious performance in a Black Sabbath album.\n\nThis article breaks down the Ludwig kit and expanded Zildjian cymbal setup Ward used to record *Sabotage* — the same Avedis Zildjian bronze heard on *Paranoid* and *Master of Reality*, now widened with a China cymbal for the album's more progressive arrangements.",
+      "content": "Recorded during a period of mounting legal turmoil — the album's title is a direct reference to the lawsuits the band was fighting with former management — *Sabotage* (1975) is widely regarded as the last great Black Sabbath album of the original lineup's most progressive stretch. Produced by the band with co-producer and engineer Mike Butcher at Morgan Studios in London, it pushed the band's arrangements further than *Vol. 4* or *Sabbath Bloody Sabbath* had, layering multi-part song structures, orchestral overdubs, and tempo shifts onto material that still hit as hard as anything on *Paranoid*.\n\nNo track demanded more from Bill Ward than \"Symptom of the Universe.\" Often cited as a direct ancestor of thrash metal, the song pairs a galloping, palm-muted riff with a driving, syncopated groove before dissolving into an extended acoustic jam — a structural and technical leap that required Ward to shift between aggressive, riff-locked playing and loose, jazz-informed feel within a single track. Bassist Geezer Butler later called the *Sabotage* sessions the most the band ever pushed itself musically, and Ward's drumming across the record backs that up: this is his most technically ambitious performance in a Black Sabbath album.\n\nThis article breaks down the Ludwig kit and expanded Zildjian cymbal setup Ward used to record *Sabotage* — the same Avedis Zildjian bronze heard on *Paranoid* and *Master of Reality*, now widened with a China cymbal for the album's more progressive arrangements.",
       "keyPoints": [
-        "Recorded at Morgan Studios, London, and self-produced by the band during a period of legal disputes with former management",
+        "Recorded at Morgan Studios, London, and produced by the band with Mike Butcher during a period of legal disputes with former management",
         "\"Symptom of the Universe\" is frequently cited as a direct precursor to thrash metal",
         "Bill Ward's most technically and dynamically demanding performance of Black Sabbath's original run",
         "Existing Avedis Zildjian cymbal setup expanded with a China cymbal for the first time"
@@ -1019,12 +1019,12 @@ export const articles = {
         ],
         "shells": "Natural maple shells, vintage 1970s construction"
       },
-      "description": "For *Sabotage*, Ward moved back to a 22\" bass drum after the brief jump to 24\" on *Sabbath Bloody Sabbath*, but expanded his tom configuration with an added 14\" rack tom — giving him three toms in total for the first time in his Sabbath tenure. That extra voice mattered on a record built around multi-part songs like \"Megalomania\" and \"Symptom of the Universe,\" where Ward needed a wider tonal palette to punctuate the shifts between sections rather than just driving a single riff.\n\nThe kit kept the natural maple shells that had carried through the previous two albums — a choice suited to the more nuanced, dynamically varied playing *Sabotage*'s progressive arrangements demanded. Where \"Hole in the Sky\" opens the album with the same riff-locked aggression heard on earlier records, \"Symptom of the Universe\" pushes the kit into genuinely new territory: a fast, palm-muted gallop in the verses that anticipates thrash metal, followed by an extended acoustic jam that calls for a completely different touch from the same setup.\n\nSelf-producing for a second consecutive album gave the band more studio time than the four-day sprint that produced *Paranoid*, and Ward used that time to record some of his most structurally complex drum parts — particularly on \"Supertzar,\" where the kit sits underneath a full choir arrangement.",
+      "description": "For *Sabotage*, Ward moved back to a 22\" bass drum after the brief jump to 24\" on *Sabbath Bloody Sabbath*, but expanded his tom configuration with an added 14\" rack tom — giving him three toms in total for the first time in his Sabbath tenure. That extra voice mattered on a record built around multi-part songs like \"Megalomania\" and \"Symptom of the Universe,\" where Ward needed a wider tonal palette to punctuate the shifts between sections rather than just driving a single riff.\n\nThe kit kept the natural maple shells that had carried through the previous two albums — a choice suited to the more nuanced, dynamically varied playing *Sabotage*'s progressive arrangements demanded. Where \"Hole in the Sky\" opens the album with the same riff-locked aggression heard on earlier records, \"Symptom of the Universe\" pushes the kit into genuinely new territory: a fast, palm-muted gallop in the verses that anticipates thrash metal, followed by an extended acoustic jam that calls for a completely different touch from the same setup.\n\nProducing the album themselves, with Mike Butcher, gave the band more studio time than the four-day sprint that produced *Paranoid*, and Ward used that time to record some of his most structurally complex drum parts — particularly on \"Supertzar,\" where the kit sits underneath a full choir arrangement.",
       "notes": [
         "Bass drum back to 22\" after the 24\" used on Sabbath Bloody Sabbath",
         "Third tom (14\") added — Ward's widest tom configuration to date",
         "Natural maple shells retained from Sabbath Bloody Sabbath",
-        "Extended studio time (self-produced, second consecutive album) allowed for more structurally complex parts"
+        "Extended studio time (produced by the band, with Mike Butcher) allowed for more structurally complex parts"
       ],
       "estimatedValue": "$1,100–1,900 (1975) / $6,500–16,000 (vintage today)"
     },
@@ -1247,7 +1247,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-01",
-          "dateModified": "2026-07-01"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",
@@ -1260,7 +1260,7 @@ export const articles = {
           "genre": "Heavy Metal",
           "recordLabel": {
             "@type": "Organization",
-            "name": "Vertigo Records"
+            "name": "NEMS"
           },
           "track": [
             { "@type": "MusicRecording", "name": "Hole in the Sky" },

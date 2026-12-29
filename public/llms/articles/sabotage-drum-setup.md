@@ -6,13 +6,13 @@
 **Drummer(s):** [Bill Ward](/llms/drummers/bill-ward.md)
 **Band / Album:** Black Sabbath — *Sabotage* (1975)
 **Genre:** Heavy Metal / Progressive Metal
-**Label:** Vertigo Records
+**Label:** NEMS (UK) / Warner Bros. (US)
 **Studio:** Morgan Studios, London
-**Producer:** Black Sabbath
+**Producer:** Black Sabbath and Mike Butcher
 
 ## Overview
 
-Recorded during a period of mounting legal turmoil — the album's title is a direct reference to the lawsuits the band was fighting with former management — *Sabotage* (1975) is widely regarded as the last great Black Sabbath album of the original lineup's most progressive stretch. Self-produced at Morgan Studios in London, it pushed the band's arrangements further than *Vol. 4* or *Sabbath Bloody Sabbath* had, layering multi-part song structures, orchestral overdubs, and tempo shifts onto material that still hit as hard as anything on *Paranoid*.
+Recorded during a period of mounting legal turmoil — the album's title is a direct reference to the lawsuits the band was fighting with former management — *Sabotage* (1975) is widely regarded as the last great Black Sabbath album of the original lineup's most progressive stretch. Produced by the band with co-producer and engineer Mike Butcher at Morgan Studios in London, it pushed the band's arrangements further than *Vol. 4* or *Sabbath Bloody Sabbath* had, layering multi-part song structures, orchestral overdubs, and tempo shifts onto material that still hit as hard as anything on *Paranoid*.
 
 No track demanded more from Bill Ward than "Symptom of the Universe." Often cited as a direct ancestor of thrash metal, the song pairs a galloping, palm-muted riff with a driving, syncopated groove before dissolving into an extended acoustic jam — a structural and technical leap that required Ward to shift between aggressive, riff-locked playing and loose, jazz-informed feel within a single track. Bassist Geezer Butler later called the *Sabotage* sessions the most the band ever pushed itself musically, and Ward's drumming across the record backs that up: this is his most technically ambitious performance in a Black Sabbath album.
 
@@ -33,7 +33,7 @@ For *Sabotage*, Ward moved back to a 22" bass drum after the brief jump to 24" o
 
 The kit kept the natural maple shells that had carried through the previous two albums — a choice suited to the more nuanced, dynamically varied playing *Sabotage*'s progressive arrangements demanded. Where "Hole in the Sky" opens the album with the same riff-locked aggression heard on earlier records, "Symptom of the Universe" pushes the kit into genuinely new territory: a fast, palm-muted gallop in the verses that anticipates thrash metal, followed by an extended acoustic jam that calls for a completely different touch from the same setup.
 
-Self-producing for a second consecutive album gave the band more studio time than the four-day sprint that produced *Paranoid*, and Ward used that time to record some of his most structurally complex drum parts — particularly on "Supertzar," where the kit sits underneath a full choir arrangement.
+Producing the album themselves, with Mike Butcher, gave the band more studio time than the four-day sprint that produced *Paranoid*, and Ward used that time to record some of his most structurally complex drum parts — particularly on "Supertzar," where the kit sits underneath a full choir arrangement.
 
 ### Ludwig Supraphonic: Unchanged Because It Didn't Need to Change
 
@@ -59,14 +59,14 @@ For the rest of Ward's gear evolution through Black Sabbath's catalog, see the [
 
 ## Key Facts
 
-- Recorded at Morgan Studios, London, and self-produced by the band during a period of legal disputes with former management
+- Recorded at Morgan Studios, London, and produced by the band with Mike Butcher during a period of legal disputes with former management
 - "Symptom of the Universe" is frequently cited as a direct precursor to thrash metal
 - Bill Ward's most technically and dynamically demanding performance of Black Sabbath's original run
 - Existing Avedis Zildjian cymbal setup expanded with a China cymbal for the first time
 - Bass drum back to 22" after the 24" used on Sabbath Bloody Sabbath
 - Third tom (14") added — Ward's widest tom configuration to date
 - Natural maple shells retained from Sabbath Bloody Sabbath
-- Extended studio time (self-produced, second consecutive album) allowed for more structurally complex parts
+- Extended studio time (produced by the band, with Mike Butcher) allowed for more structurally complex parts
 - Estimated kit value: $1,100–1,900 (1975) / $6,500–16,000 (vintage today)
 - Estimated snare value: $75–120 (1975) / $200–450 (vintage today)
 
@@ -103,4 +103,4 @@ A: Bill Ward's Ludwig kit on *Sabotage* — a 22" bass drum, three toms, and a f
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1721,30 +1721,29 @@ export const articles = {
     "genre": "Mathcore / Metalcore",
     "label": "Epitaph Records",
     "studio": "GodCity Studio, Salem, Massachusetts",
-    "producer": "Kurt Ballou, Matt Bayles",
+    "producer": "Kurt Ballou",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Ben Koller's Drum Setup on Converge's Axe to Fall (2009)",
-    "description": "Inside Ben Koller's drum setup for Converge's Axe to Fall (2009) — the all-star collaboration record with members of Mastodon, Cave In, and Genghis Tron. Tama drums, Sabian cymbals, Tama Iron Cobra pedals, Vic Firth sticks, and a more progressive arrangement palette than Jane Doe.",
+    "description": "Inside Ben Koller's drum setup for Converge's Axe to Fall (2009) — the all-star collaboration record with members of Cave In, Genghis Tron and Neurosis. Tama drums, Sabian cymbals, Tama Iron Cobra pedals, Vic Firth sticks, and a more progressive arrangement palette than Jane Doe.",
     "seoKeywords": [
       "axe to fall drum setup",
       "ben koller axe to fall",
       "converge axe to fall drums",
       "kurt ballou godcity",
-      "matt bayles",
       "converge epitaph records",
       "ben koller 2009 kit"
     ],
     "ogImage": "/images/albums/axe-to-fall-drums.webp",
     "intro": {
       "title": "The All-Star Collaboration Record",
-      "content": "Released on October 20, 2009 on Epitaph Records, Converge's Axe to Fall stands as one of the most ambitious and collaborative records in the band's catalog. Where 2001's Jane Doe established a vocabulary of mathcore chaos, Axe to Fall expanded that vocabulary outward — incorporating guest performances from members of Mastodon, Cave In, Genghis Tron, Disfear, Neurosis, and more into a more progressive, dynamically varied set of arrangements.\n\nTracked at Kurt Ballou's GodCity Studio in Salem, Massachusetts and mixed by Matt Bayles (Mastodon, Isis, Botch), Axe to Fall captures Ben Koller in peak form. By 2009 Koller had been Converge's drummer for a decade, and the playing on tracks like \"Dark Horse,\" \"Reap What You Sow,\" \"Effigy,\" and the title track shows a drummer who has fully integrated the blast-and-breakdown vocabulary of Jane Doe with a wider rhythmic and dynamic palette.\n\nThe Axe to Fall guest list is unprecedented for a hardcore record. Brann Dailor (Mastodon) sings on \"Worms Will Feed / Rats Will Feast.\" Members of Cave In, Genghis Tron, Neurosis, and Disfear contribute throughout. Koller's job on these tracks isn't just to deliver Converge intensity — it's to make room for the textures these collaborators bring, then drive the band back into full-throttle hardcore when the song demands it.\n\nBen Koller's Axe to Fall drum setup remained centered on Tama drums, Sabian cymbals, Tama Iron Cobra pedals, and Vic Firth American Classic 5B sticks — the same core rig as Jane Doe, refined over eight more years of touring. This article breaks down the gear and examines how Koller's playing serves Axe to Fall's expanded ambition.",
+      "content": "Released on October 20, 2009 on Epitaph Records, Converge's Axe to Fall stands as one of the most ambitious and collaborative records in the band's catalog. Where 2001's Jane Doe established a vocabulary of mathcore chaos, Axe to Fall expanded that vocabulary outward — incorporating guest performances from members of Cave In, Genghis Tron, Disfear, Neurosis, and more into a more progressive, dynamically varied set of arrangements.\n\nProduced and engineered by guitarist Kurt Ballou at his GodCity Studio in Salem, Massachusetts, Axe to Fall captures Ben Koller in peak form. By 2009 Koller had been Converge's drummer for a decade, and the playing on tracks like \"Dark Horse,\" \"Reap What You Sow,\" \"Effigy,\" and the title track shows a drummer who has fully integrated the blast-and-breakdown vocabulary of Jane Doe with a wider rhythmic and dynamic palette.\n\nThe Axe to Fall guest list is unprecedented for a hardcore record. Steve Brodsky, Adam McGrath and J.R. Connors of Cave In, the members of Genghis Tron, Steve Von Till of Neurosis, Uffe Cederlund of Disfear, John Pettibone, George Hirsch of Blacklisted and Brad Fickeisen of The Red Chord all appear. Koller's job on these tracks isn't just to deliver Converge intensity — it's to make room for the textures these collaborators bring, then drive the band back into full-throttle hardcore when the song demands it.\n\nBen Koller's Axe to Fall drum setup remained centered on Tama drums, Sabian cymbals, Tama Iron Cobra pedals, and Vic Firth American Classic 5B sticks — the same core rig as Jane Doe, refined over eight more years of touring. This article breaks down the gear and examines how Koller's playing serves Axe to Fall's expanded ambition.",
       "keyPoints": [
         "Released October 20, 2009 on Epitaph Records",
-        "Produced by Kurt Ballou at GodCity Studio; mixed by Matt Bayles",
-        "Features guests from Mastodon, Cave In, Genghis Tron, Neurosis, Disfear, and more",
+        "Produced and engineered by Kurt Ballou at GodCity Studio in Salem, Massachusetts",
+        "Features guests from Cave In, Genghis Tron, Neurosis, Disfear, and more",
         "More dynamically varied and progressive than Jane Doe"
       ]
     },
@@ -1782,7 +1781,7 @@ export const articles = {
       "model": "Tama Bell Brass / Starphonic Brass (era-appropriate)",
       "size": "14\" x 6.5\"",
       "shell": "Brass shell — bright cut with sustain",
-      "description": "Ben Koller's Axe to Fall snare followed the same approach as Jane Doe: a brass-shell 14\" x 6.5\" Tama snare, tuned bright for cut through Converge's dense guitar mix. Brass produces a brighter attack than steel or wood, with strong fundamental and fast decay — the right voice for a drummer whose primary backbeat stroke is a rimshot.\n\nThe 6.5\" depth gives the drum extra body and projection. On Axe to Fall's hardest sections — the breakdowns in \"Dark Horse,\" the half-time sections of \"Effigy\" — the snare lands as a single decisive crack rather than a thin slap, even with Matt Bayles' final mix sitting the drums tight against the guitars.\n\nMatt Bayles, mixing the record, has a long history with bands that need drums to register through dense, heavy arrangements — Mastodon, Isis, Botch. His approach on Axe to Fall pulls the snare slightly forward in the mix without losing the dry, immediate character of Kurt Ballou's tracking.\n\nKoller tuned the snare medium-high for cut, with snare wires tight to eliminate excessive buzz under sustained guitar wash.",
+      "description": "Ben Koller's Axe to Fall snare followed the same approach as Jane Doe: a brass-shell 14\" x 6.5\" Tama snare, tuned bright for cut through Converge's dense guitar mix. Brass produces a brighter attack than steel or wood, with strong fundamental and fast decay — the right voice for a drummer whose primary backbeat stroke is a rimshot.\n\nThe 6.5\" depth gives the drum extra body and projection. On Axe to Fall's hardest sections — the breakdowns in \"Dark Horse,\" the half-time sections of \"Effigy\" — the snare lands as a single decisive crack rather than a thin slap.\n\nKoller tuned the snare medium-high for cut, with snare wires tight to eliminate excessive buzz under sustained guitar wash.",
       "tuningSetting": "Medium-high tension for cut through guitar mix",
       "heads": "Evans G1 Coated batter; Evans 300 snare-side resonant",
       "estimatedValue": "$500-700 (2009)"
@@ -1868,12 +1867,11 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "GodCity + Matt Bayles: The Production Team",
-      "content": "Axe to Fall was tracked by Kurt Ballou at GodCity Studio in Salem, Massachusetts and mixed by Matt Bayles (Mastodon, Isis, Botch, Pearl Jam) at his Red Room Recording in Seattle. The two-stage production gave the album its distinctive character — Ballou's immediate, close-miked tracking captured the band's live energy, while Bayles' mix sat the drums tight against the dense guitar layers and accommodated the wide range of guest contributions.\n\n**Microphone Setup (Tracking at GodCity):**\n- Kick drum: Shure Beta 52 inside, AKG D112 outside\n- Snare: Shure SM57 top, condenser bottom\n- Toms: Sennheiser MD421 on each tom\n- Hi-hat: AKG C451 small-diaphragm condenser\n- Overheads: Two AKG C414 large-diaphragm condensers\n- Room mics: Ribbon mics for natural room ambience\n\n**Studio Environment:**\nGodCity by 2009 was a more developed studio than the Jane Doe-era room — same close-miked philosophy, more refined acoustics, and a wider mic locker. The result is a slightly fuller drum sound than Jane Doe, while preserving the immediacy of Ballou's tracking approach.\n\n**Mix Approach (Bayles at Red Room):**\nMatt Bayles is known for sitting drums tight against the guitars without losing transient detail. His Axe to Fall mix keeps Koller's snare and kick forward in the arrangement, with the toms clearly differentiated for the album's many fill-heavy moments. The guest contributions — vocals, additional guitars, electronics — are layered around the rhythm section without crowding the kit.\n\n**Performance Approach:**\nKoller tracked Axe to Fall in mostly live takes, the same approach used on Jane Doe. The collaborative tracks were built around scratch performances, with guest contributions overdubbed afterward.",
+      "title": "GodCity: Recorded and Mixed In-House",
+      "content": "Axe to Fall was produced and engineered by Converge guitarist Kurt Ballou at his GodCity Studio in Salem, Massachusetts, where the album was recorded between May and July 2009. Per the album's liner notes, Ballou also mixed the record at GodCity.\n\n**Microphone Setup (Tracking at GodCity):**\n- Kick drum: Shure Beta 52 inside, AKG D112 outside\n- Snare: Shure SM57 top, condenser bottom\n- Toms: Sennheiser MD421 on each tom\n- Hi-hat: AKG C451 small-diaphragm condenser\n- Overheads: Two AKG C414 large-diaphragm condensers\n- Room mics: Ribbon mics for natural room ambience\n\n**Studio Environment:**\nGodCity by 2009 was a more developed studio than the Jane Doe-era room — same close-miked philosophy, more refined acoustics, and a wider mic locker. The result is a slightly fuller drum sound than Jane Doe, while preserving the immediacy of Ballou's tracking approach.\n\n**Performance Approach:**\nKoller tracked Axe to Fall in mostly live takes, the same approach used on Jane Doe. The collaborative tracks were built around scratch performances, with guest contributions overdubbed afterward.",
       "keyTechniques": [
-        "Two-stage production: Ballou tracks at GodCity, Bayles mixes at Red Room",
+        "Produced, engineered and mixed by Kurt Ballou at GodCity (mixing credit per the album's liner notes)",
         "Close-miked drums with minimal effects processing",
-        "Drums sit tight against guitars without losing transient detail",
         "Live tracking preserved Koller's performance energy"
       ]
     },
@@ -1978,16 +1976,16 @@ export const articles = {
       },
       {
         "question": "Who produced Converge's Axe to Fall?",
-        "answer": "Axe to Fall was tracked by Converge guitarist Kurt Ballou at his GodCity Studio in Salem, Massachusetts and mixed by Matt Bayles (Mastodon, Isis, Botch) at his Red Room Recording in Seattle. The two-stage production gave the album Ballou's immediate, close-miked drum tracking and Bayles' tight, guitar-forward mix character."
+        "answer": "Axe to Fall was produced and engineered by Converge guitarist Kurt Ballou at his GodCity Studio in Salem, Massachusetts, where it was recorded between May and July 2009. Per the album's liner notes, Ballou also mixed the record there."
       },
       {
         "question": "Which guests appear on Axe to Fall?",
-        "answer": "Axe to Fall features guest contributions from members of Mastodon (Brann Dailor), Cave In (Stephen Brodsky), Genghis Tron, Neurosis (Steve Von Till), Disfear (Tomas Lindberg), and more. The collaborative spirit of the album is one of its defining qualities — Koller's drumming has to support a much wider range of textures than a typical Converge record."
+        "answer": "Axe to Fall features guest contributions from Steve Brodsky, Adam McGrath and J.R. Connors (Cave In), the members of Genghis Tron, Steve Von Till (Neurosis), Uffe Cederlund (Disfear), John Pettibone, George Hirsch (Blacklisted) and Brad Fickeisen (The Red Chord). Per the liner notes as transcribed on Wikipedia, Hirsch appears on \"Axe to Fall,\" the three Cave In members on \"Effigy,\" Cederlund on \"Wishing Well,\" Pettibone on \"Cutter,\" Von Till on \"Cruel Bloom,\" and Fickeisen and the Genghis Tron members on \"Wretched World.\" The collaborative spirit of the album is one of its defining qualities — Koller's drumming has to support a much wider range of textures than a typical Converge record."
       }
     ],
     "conclusion": {
       "title": "The All-Star Hardcore Statement",
-      "content": "Axe to Fall sits as one of the most ambitious records in Converge's catalog — an unprecedented all-star collaboration that pulled members of Mastodon, Cave In, Genghis Tron, Neurosis, and Disfear into a single set of mathcore-rooted compositions. Ben Koller's drum setup on the album is the same core rig that powered Jane Doe eight years earlier, refined and expanded for the more progressive arrangements.\n\nFor drummers building an Axe to Fall-inspired rig, the principles are continuity and refinement:\n- **Tama Starclassic / Bubinga shells**: Focused attack with deep fundamental\n- **Single 22\" bass drum**: Trust your foot\n- **Brass-shell 14\"x6.5\" snare**: Bright, cutting, tuned medium-high\n- **Sabian HHX / AAX**: Complementary dark and bright voices, expanded with splash and X-Plosion\n- **Tama Iron Cobra single pedal**: Smooth, consistent single-foot feel\n\nAxe to Fall demonstrates that a great drum setup doesn't have to change every album. Koller's Jane Doe setup, refined over eight more years of touring and recording, served Axe to Fall's expanded ambition without compromise. The blast-and-breakdown vocabulary was already locked in. The collaborators brought new textures. Koller's job was to drive the band through every shift in feel — and his Tama / Sabian / Iron Cobra / Vic Firth rig was built for exactly that."
+      "content": "Axe to Fall sits as one of the most ambitious records in Converge's catalog — an unprecedented all-star collaboration that pulled members of Cave In, Genghis Tron, Neurosis, and Disfear into a single set of mathcore-rooted compositions. Ben Koller's drum setup on the album is the same core rig that powered Jane Doe eight years earlier, refined and expanded for the more progressive arrangements.\n\nFor drummers building an Axe to Fall-inspired rig, the principles are continuity and refinement:\n- **Tama Starclassic / Bubinga shells**: Focused attack with deep fundamental\n- **Single 22\" bass drum**: Trust your foot\n- **Brass-shell 14\"x6.5\" snare**: Bright, cutting, tuned medium-high\n- **Sabian HHX / AAX**: Complementary dark and bright voices, expanded with splash and X-Plosion\n- **Tama Iron Cobra single pedal**: Smooth, consistent single-foot feel\n\nAxe to Fall demonstrates that a great drum setup doesn't have to change every album. Koller's Jane Doe setup, refined over eight more years of touring and recording, served Axe to Fall's expanded ambition without compromise. The blast-and-breakdown vocabulary was already locked in. The collaborators brought new textures. Koller's job was to drive the band through every shift in feel — and his Tama / Sabian / Iron Cobra / Vic Firth rig was built for exactly that."
     }
   },
   "bloodmoon-i-drum-setup": {

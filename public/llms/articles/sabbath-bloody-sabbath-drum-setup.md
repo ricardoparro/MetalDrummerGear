@@ -7,12 +7,12 @@
 **Band / Album:** Black Sabbath — *Sabbath Bloody Sabbath* (1973)
 **Genre:** Heavy Metal
 **Label:** Vertigo Records
-**Studio:** Morgan Studios, London (sessions began at Clearwell Castle, Wales)
+**Studio:** Morgan Studios, London (writing and rehearsals at Clearwell Castle, Gloucestershire)
 **Producer:** Black Sabbath
 
 ## Overview
 
-By late 1972, Black Sabbath were burned out and creatively stuck. Self-producing for the first time, the band initially tried writing at Clearwell Castle in Wales — a reportedly haunted location they hoped would shake loose new material — before finishing the album at Morgan Studios in London. Whatever happened at the castle worked: *Sabbath Bloody Sabbath* (1973) is widely regarded as one of the band's most ambitious and best-produced records.
+By late 1972, Black Sabbath were burned out and creatively stuck. Producing themselves for the second album running, the band first tried the Record Plant in Los Angeles again, then moved to Clearwell Castle in the Forest of Dean, Gloucestershire — a reportedly haunted location they hoped would shake loose new material — before finishing the album at Morgan Studios in London. Whatever happened at the castle worked: *Sabbath Bloody Sabbath* (1973) is widely regarded as one of the band's most ambitious and best-produced records.
 
 It's also a record of firsts. "Sabbra Cadabra" features guest keyboardist Rick Wakeman (of Yes) on piano and synthesizer — the first time synthesizers appeared on a Black Sabbath album, opening the door to the more layered, progressive arrangements of the band's mid-1970s work.
 
@@ -31,7 +31,7 @@ Bill Ward's drumming had to carry that added complexity. The title track's trito
 
 By 1973, Bill Ward's kit had grown again — up to a 24" bass drum from the 22" he used on *Master of Reality*, with a second floor tom (18") added to give him more tonal range across the kit. The expansion tracked with Black Sabbath's growing arena-sized ambitions and the more layered arrangements on *Sabbath Bloody Sabbath*, which needed a drummer who could shift between driving riff-rock and more textured, progressive passages.
 
-The title track's iconic tritone riff and stop-start structure required tight, controlled bass drum work, while "A National Acrobat"'s irregular phrasing pushed Ward into more rhythmically complex territory than earlier Sabbath material had asked of him. The bigger bass drum gave him a fuller low end to match the album's denser production, recorded largely live at Morgan Studios with the band self-producing for the first time.
+The title track's iconic tritone riff and stop-start structure required tight, controlled bass drum work, while "A National Acrobat"'s irregular phrasing pushed Ward into more rhythmically complex territory than earlier Sabbath material had asked of him. The bigger bass drum gave him a fuller low end to match the album's denser production, recorded largely live at Morgan Studios with the band producing themselves.
 
 The two-floor-tom setup also opened up new options for fills, audible on "Killing Yourself to Live" and the extended instrumental passages of "Spiral Architect," where Ward moves across a wider tonal range than the compact *Paranoid*-era kit allowed.
 
@@ -59,9 +59,9 @@ For the rest of Ward's gear evolution through Black Sabbath's catalog, see the [
 
 ## Key Facts
 
-- Writing sessions began at Clearwell Castle, Wales, before recording finished at Morgan Studios, London
+- Writing sessions took place at Clearwell Castle in the Forest of Dean, Gloucestershire, before the album was recorded at Morgan Studios, London
 - First Black Sabbath album to feature synthesizers, via guest keyboardist Rick Wakeman on "Sabbra Cadabra"
-- Black Sabbath self-produced for the first time
+- Produced by Black Sabbath — their second album without Rodger Bain
 - Bill Ward's kit continued growing in size and his playing grew more dynamically varied
 - Bass drum sized up again — from 22" (Master of Reality) to 24" — for a fuller, arena-ready low end
 - Second floor tom (18") added, expanding Ward's fill vocabulary
@@ -103,4 +103,4 @@ A: Bill Ward's expanded Ludwig kit on *Sabbath Bloody Sabbath* — a 24" bass dr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

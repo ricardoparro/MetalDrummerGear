@@ -650,11 +650,11 @@ export const articles = {
     "year": 1973,
     "genre": "Heavy Metal",
     "label": "Vertigo Records",
-    "studio": "Morgan Studios, London (sessions began at Clearwell Castle, Wales)",
+    "studio": "Morgan Studios, London (writing and rehearsals at Clearwell Castle, Gloucestershire)",
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Sabbath Bloody Sabbath (1973)",
     "description": "Bill Ward's drum setup for Sabbath Bloody Sabbath (1973) — the Ludwig kit and Zildjian cymbals on the album where Black Sabbath first used synthesizers.",
@@ -668,11 +668,11 @@ export const articles = {
     "ogImage": "/images/albums/sabbath-bloody-sabbath-drums.webp",
     "intro": {
       "title": "Reinvention at Clearwell Castle",
-      "content": "By late 1972, Black Sabbath were burned out and creatively stuck. Self-producing for the first time, the band initially tried writing at Clearwell Castle in Wales — a reportedly haunted location they hoped would shake loose new material — before finishing the album at Morgan Studios in London. Whatever happened at the castle worked: *Sabbath Bloody Sabbath* (1973) is widely regarded as one of the band's most ambitious and best-produced records.\n\nIt's also a record of firsts. \"Sabbra Cadabra\" features guest keyboardist Rick Wakeman (of Yes) on piano and synthesizer — the first time synthesizers appeared on a Black Sabbath album, opening the door to the more layered, progressive arrangements of the band's mid-1970s work.\n\nBill Ward's drumming had to carry that added complexity. The title track's tritone-riffed intro, \"A National Acrobat\"'s shifting time feel, and the more textured arrangements throughout demanded a drummer comfortable supporting denser material — and Ward, with his jazz background and increasingly confident technique, was more than ready. This article covers the Ludwig kit and Zildjian cymbal setup behind one of Sabbath's most musically adventurous records.",
+      "content": "By late 1972, Black Sabbath were burned out and creatively stuck. Producing themselves for the second album running, the band first tried the Record Plant in Los Angeles again, then moved to Clearwell Castle in the Forest of Dean, Gloucestershire — a reportedly haunted location they hoped would shake loose new material — before finishing the album at Morgan Studios in London. Whatever happened at the castle worked: *Sabbath Bloody Sabbath* (1973) is widely regarded as one of the band's most ambitious and best-produced records.\n\nIt's also a record of firsts. \"Sabbra Cadabra\" features guest keyboardist Rick Wakeman (of Yes) on piano and synthesizer — the first time synthesizers appeared on a Black Sabbath album, opening the door to the more layered, progressive arrangements of the band's mid-1970s work.\n\nBill Ward's drumming had to carry that added complexity. The title track's tritone-riffed intro, \"A National Acrobat\"'s shifting time feel, and the more textured arrangements throughout demanded a drummer comfortable supporting denser material — and Ward, with his jazz background and increasingly confident technique, was more than ready. This article covers the Ludwig kit and Zildjian cymbal setup behind one of Sabbath's most musically adventurous records.",
       "keyPoints": [
-        "Writing sessions began at Clearwell Castle, Wales, before recording finished at Morgan Studios, London",
+        "Writing sessions took place at Clearwell Castle in the Forest of Dean, Gloucestershire, before the album was recorded at Morgan Studios, London",
         "First Black Sabbath album to feature synthesizers, via guest keyboardist Rick Wakeman on \"Sabbra Cadabra\"",
-        "Black Sabbath self-produced for the first time",
+        "Produced by Black Sabbath — their second album without Rodger Bain",
         "Bill Ward's kit continued growing in size and his playing grew more dynamically varied"
       ]
     },
@@ -695,7 +695,7 @@ export const articles = {
         ],
         "shells": "Maple shells, vintage 1960s–70s construction"
       },
-      "description": "By 1973, Bill Ward's kit had grown again — up to a 24\" bass drum from the 22\" he used on *Master of Reality*, with a second floor tom (18\") added to give him more tonal range across the kit. The expansion tracked with Black Sabbath's growing arena-sized ambitions and the more layered arrangements on *Sabbath Bloody Sabbath*, which needed a drummer who could shift between driving riff-rock and more textured, progressive passages.\n\nThe title track's iconic tritone riff and stop-start structure required tight, controlled bass drum work, while \"A National Acrobat\"'s irregular phrasing pushed Ward into more rhythmically complex territory than earlier Sabbath material had asked of him. The bigger bass drum gave him a fuller low end to match the album's denser production, recorded largely live at Morgan Studios with the band self-producing for the first time.\n\nThe two-floor-tom setup also opened up new options for fills, audible on \"Killing Yourself to Live\" and the extended instrumental passages of \"Spiral Architect,\" where Ward moves across a wider tonal range than the compact *Paranoid*-era kit allowed.",
+      "description": "By 1973, Bill Ward's kit had grown again — up to a 24\" bass drum from the 22\" he used on *Master of Reality*, with a second floor tom (18\") added to give him more tonal range across the kit. The expansion tracked with Black Sabbath's growing arena-sized ambitions and the more layered arrangements on *Sabbath Bloody Sabbath*, which needed a drummer who could shift between driving riff-rock and more textured, progressive passages.\n\nThe title track's iconic tritone riff and stop-start structure required tight, controlled bass drum work, while \"A National Acrobat\"'s irregular phrasing pushed Ward into more rhythmically complex territory than earlier Sabbath material had asked of him. The bigger bass drum gave him a fuller low end to match the album's denser production, recorded largely live at Morgan Studios with the band producing themselves.\n\nThe two-floor-tom setup also opened up new options for fills, audible on \"Killing Yourself to Live\" and the extended instrumental passages of \"Spiral Architect,\" where Ward moves across a wider tonal range than the compact *Paranoid*-era kit allowed.",
       "notes": [
         "Bass drum sized up again — from 22\" (Master of Reality) to 24\" — for a fuller, arena-ready low end",
         "Second floor tom (18\") added, expanding Ward's fill vocabulary",
@@ -923,7 +923,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-30",
-          "dateModified": "2026-06-30"
+          "dateModified": "2026-12-29"
         },
         {
           "@type": "MusicAlbum",

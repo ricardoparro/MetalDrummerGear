@@ -18,7 +18,7 @@ Eloy Casagrande endorses Paiste for cymbals. They play the Paiste 2002, Formula 
 
 ### Drumsticks: Promark
 
-Eloy Casagrande endorses Promark for drumsticks. They play the Promark Eloy Casagrande Signature. This partnership began in 2010s. Eloy Casagrande has a co-designed signature product with Promark.
+Eloy Casagrande endorses Promark for drumsticks. They play the Promark Eloy Casagrande Signature. Eloy Casagrande has a co-designed signature product with Promark.
 
 ### Drumheads: Evans
 
@@ -56,4 +56,4 @@ A: See the Endorsement History section above for a full timeline of Eloy Casagra
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

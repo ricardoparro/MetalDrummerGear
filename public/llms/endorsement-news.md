@@ -2,7 +2,7 @@
 
 Brand endorsement changes for professional metal drummers. See https://metalforge.io/endorsement-news
 
-> Last updated: 2026-12-27 · 71 drummers tracked · 42 brands
+> Last updated: 2026-12-29 · 71 drummers tracked · 42 brands
 
 ---
 
@@ -212,7 +212,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 - Joey Jordison (Slipknot) — Drumsticks — since 2008 (signature model) — /drummer/joey-jordison
 - Dave Lombardo (Slayer / Dead Cross) — Drumsticks (signature model) — /drummer/dave-lombardo
-- Eloy Casagrande (Slipknot) — Drumsticks — since 2010s (signature model) — /drummer/eloy-casagrande
+- Eloy Casagrande (Slipknot) — Drumsticks (signature model) — /drummer/eloy-casagrande
 - Mike Portnoy (Dream Theater) — Drumsticks — since 2000s — /drummer/mike-portnoy
 - Chris Adler (ex-Lamb of God / Firstborne) — Drumsticks — since 2000s (signature model) — /drummer/chris-adler
 - Matt Halpern (Periphery) — Drumsticks — since 2015 (signature model) — /drummer/matt-halpern
@@ -1217,4 +1217,4 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 - [Gear News](https://metalforge.io/llms/gear-news.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

@@ -5825,7 +5825,7 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Paiste',
             details: '15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20"x2 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong',
-            notes: 'Full Paiste setup to cover the dynamic range of Slipknot\'s diverse catalog from .5: The Gray Chapter to present.',
+            notes: 'The model list above is the May 2024 tour-start kit as listed by beatit.tv, with 15" Masters Dark Hi-Hats. A later, separately dated statement: in November 2024, after Knotfest Brazil, Casagrande said "Now I\'m using a 602 Modern Essentials 15” by Vinnie Colaiuta" — 15" Paiste 602 Modern Essentials hi-hats — and praised the Novo China\'s "very short sustain" (as quoted in English by Drumming News Network, November 4, 2024, from his interview with the Brazilian channel Braba). Which pair of hi-hats he has used since then is not documented here.',
             change: CHANGE_TYPES.UPGRADE,
           },
           hardware: {
@@ -5836,8 +5836,8 @@ export const DRUMMER_EVOLUTION = {
           },
           sticks: {
             item: 'Promark Eloy Casagrande Signature',
-            details: 'Custom signature spec for stadium performance',
-            notes: 'Signature drumstick launched to coincide with the Slipknot chapter.',
+            details: 'Signature model with Promark; release date not documented here',
+            notes: 'In November 2024 Casagrande said of this stick: "Soon we will launch my signature model. It\'s in development with Promark now" (as quoted in English by Drumming News Network, November 4, 2024, from his interview with the Brazilian channel Braba). The model\'s release date is not documented here, and the stick he toured with in 2024 is not documented.',
             change: CHANGE_TYPES.SIGNATURE,
           },
           heads: {
@@ -5862,10 +5862,18 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Joined Slipknot (2024) — replaced Jay Weinberg in one of metal\'s biggest bands',
-          'Promark Eloy Casagrande signature sticks launched',
+          'November 2024: said his Promark signature stick was still in development (as quoted in English by Drumming News Network, November 4, 2024); release date and his 2024 touring stick are not documented here',
+          'Hi-hats: 15" Masters Dark Hi-Hats in the May 2024 tour-start listing; by November 2024 he said he was using 15" 602 Modern Essentials hi-hats',
           'Expanded electronics for Slipknot\'s arena productions',
           'Stadium-scale performance debut at Knotfest events worldwide',
           'Brazilian teenager → Slipknot drum throne: the most remarkable career arc in modern metal',
+        ],
+
+        evidence: [
+          {
+            label: 'Drumming News Network (November 4, 2024) — English write-up of Eloy Casagrande\'s post-Knotfest Brazil interview with the Braba channel: signature stick in development with Promark, 15" 602 Modern Essentials hi-hats',
+            url: 'https://www.drummingnewsnetwork.com/the-devil-inthe-details-slipknots-eloy-casagrande-talks-setup-signature-gear-and-joey-jordison-in-exclusive-interview/',
+          },
         ],
 
         videos: [],

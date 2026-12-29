@@ -1043,7 +1043,7 @@ export const articles = {
     "producer": "Nergal / Behemoth",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
     "title": "Satanica Drum Setup: Inferno's Pearl Reference Series Kit — Behemoth's 1999 Blackened Death Metal Origin",
     "description": "Complete breakdown of Inferno's Pearl Reference Series kit on Behemoth's Satanica (1999). Discover the gear that marks the origin of Inferno's industrial/tribal blast beat approach and opens the arc to Thelema.6 and Demigod.",
@@ -1062,11 +1062,11 @@ export const articles = {
     "ogImage": "/images/albums/satanica-drums.webp",
     "intro": {
       "title": "The Arc's Origin: Inferno at the Dawn of Behemoth's Classic Era",
-      "content": "*Satanica* (1999) is the fifth studio album by Behemoth, and it marks the moment Inferno — Zbigniew Robert Promiński — fully asserted himself as one of extreme metal's most technically formidable drummers. Released through Avantgarde Music, *Satanica* represents Behemoth's decisive pivot from the raw black metal of their earliest records toward the blackened death metal approach that would make them one of the most important bands in extreme music.\n\nThis album is the arc's origin. The documented gear evolution from *Satanica* (1999) through *Thelema.6* (2002), *Demigod* (2004), *Evangelion* (2009), and *The Satanist* (2014) begins here. Understanding what Inferno played on *Satanica* is prerequisite context for the entire arc of his development as a drummer.\n\nInferno's drumming on *Satanica* carries the industrial and tribal kit character that became his signature throughout the early Behemoth years. Tracks like 'Decade of Therion', 'Ceremony of Shiva', and 'Inauguration of the Scorpio Flame' showcase the precision and controlled aggression that define his approach to blast beats — not mere velocity for its own sake, but blast beats deployed as compositional elements with rhythmic purpose. The album established the sonic template for everything that followed.\n\nThe kit Inferno used for these sessions was a Pearl Reference Series — Pearl's flagship maple shell production line, introduced in the mid-1990s and a staple of serious professional drumming by 1999. Paired with early Paiste Signature Dark Energy cymbals and Pearl's Eliminator pedals, the configuration established the gear vocabulary Inferno would refine across the subsequent decade. Where the Pearl Masters Premium would come later for *Thelema.6* (2002), the Pearl Reference Series was Inferno's instrument of record at this crucial starting point.",
+      "content": "*Satanica* (1999) is the fourth studio album by Behemoth, and it marks the moment Inferno — Zbigniew Robert Promiński — fully asserted himself as one of extreme metal's most technically formidable drummers. Released through Avantgarde Music, *Satanica* represents Behemoth's decisive pivot from the raw black metal of their earliest records toward the blackened death metal approach that would make them one of the most important bands in extreme music.\n\nThis album is the arc's origin. The documented gear evolution from *Satanica* (1999) through *Thelema.6* (2000), *Demigod* (2004), *Evangelion* (2009), and *The Satanist* (2014) begins here. Understanding what Inferno played on *Satanica* is prerequisite context for the entire arc of his development as a drummer.\n\nInferno's drumming on *Satanica* carries the industrial and tribal kit character that became his signature throughout the early Behemoth years. Tracks like 'Decade of Therion', 'Ceremony of Shiva', and 'Inauguration of the Scorpio Flame' showcase the precision and controlled aggression that define his approach to blast beats — not mere velocity for its own sake, but blast beats deployed as compositional elements with rhythmic purpose. The album established the sonic template for everything that followed.\n\nThe kit Inferno used for these sessions was a Pearl Reference Series — Pearl's flagship maple shell production line, introduced in the mid-1990s and a staple of serious professional drumming by 1999. Paired with early Paiste Signature Dark Energy cymbals and Pearl's Eliminator pedals, the configuration established the gear vocabulary Inferno would refine across the subsequent decade. Where the Pearl Masters Premium would come later for *Thelema.6* (2000), the Pearl Reference Series was Inferno's instrument of record at this crucial starting point.",
       "keyPoints": [
         "Pearl Reference Series — Inferno's early Behemoth studio kit at the blackened death metal origin point",
         "Genre: early blackened death metal — industrial/tribal approach emerging from black metal foundations",
-        "The arc's origin: precedes Thelema.6 (2002), Demigod (2004), Evangelion (2009), and The Satanist (2014)",
+        "The arc's origin: precedes Thelema.6 (2000), Demigod (2004), Evangelion (2009), and The Satanist (2014)",
         "Paiste Signature Dark Energy early configuration — pre-Classics Custom Dark era cymbal setup",
         "Pearl Eliminator double pedal — kick control at the formative stage of Inferno's extreme metal technique",
         "Label: Avantgarde Music"
@@ -1097,7 +1097,7 @@ export const articles = {
         "6-ply all-maple construction for focused attack and warm fundamental",
         "Double 22\" x 18\" bass drums — independent control during formative blast beat technique",
         "Four-tom configuration supporting Satanica's blast-primary arrangements",
-        "Precedes the Pearl Masters Premium of the Thelema.6 (2002) era"
+        "Precedes the Pearl Masters Premium of the Thelema.6 (2000) era"
       ],
       "estimatedValue": "$2,200–3,800 (Pearl Reference Series, new 1999 pricing); $900–2,000 (current used market)"
     },
@@ -1220,11 +1220,11 @@ export const articles = {
     "faq": [
       {
         "question": "What drums did Inferno use on Satanica?",
-        "answer": "For Satanica (1999), Inferno used a Pearl Reference Series kit — Pearl's flagship maple production shell line, configured with double 22\" x 18\" bass drums, two rack toms, and two floor toms. He paired the kit with a Pearl Reference Series snare and Paiste Signature Dark Energy cymbals in early configuration, using Pearl Eliminator double pedals for kick control. This setup predates the Pearl Masters Premium he would use for Thelema.6 (2002). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno)."
+        "answer": "For Satanica (1999), Inferno used a Pearl Reference Series kit — Pearl's flagship maple production shell line, configured with double 22\" x 18\" bass drums, two rack toms, and two floor toms. He paired the kit with a Pearl Reference Series snare and Paiste Signature Dark Energy cymbals in early configuration, using Pearl Eliminator double pedals for kick control. This setup predates the Pearl Masters Premium he would use for Thelema.6 (2000). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno)."
       },
       {
         "question": "How does Satanica compare to Thelema.6 in Inferno's development?",
-        "answer": "Satanica (1999) is the arc's origin point — the album where Inferno's approach to blackened death metal drumming first reached its mature form. Thelema.6 (2002), which followed three years later, documents the next stage of the evolution: Inferno's deliberate move toward the polyrhythmic death metal complexity that would define Demigod (2004). On Satanica, Inferno's blast beat approach is more rooted in the black metal tradition — direct, relentless, focused on driving intensity. Thelema.6 introduces more compositional variation in kick patterns and rhythmic architecture. Gear-wise, Inferno shifted from the Pearl Reference Series of Satanica to a Pearl Masters Premium for Thelema.6. See the full arc at the [Thelema.6 drum setup](/articles/thelema-6-drum-setup) and [Demigod drum setup](/articles/demigod-drum-setup)."
+        "answer": "Satanica (1999) is the arc's origin point — the album where Inferno's approach to blackened death metal drumming first reached its mature form. Thelema.6 (2000), which followed a year later, documents the next stage of the evolution: Inferno's deliberate move toward the polyrhythmic death metal complexity that would define Demigod (2004). On Satanica, Inferno's blast beat approach is more rooted in the black metal tradition — direct, relentless, focused on driving intensity. Thelema.6 introduces more compositional variation in kick patterns and rhythmic architecture. Gear-wise, Inferno shifted from the Pearl Reference Series of Satanica to a Pearl Masters Premium for Thelema.6. See the full arc at the [Thelema.6 drum setup](/articles/thelema-6-drum-setup) and [Demigod drum setup](/articles/demigod-drum-setup)."
       },
       {
         "question": "What tempo are the blast beats on Satanica?",
@@ -1328,7 +1328,7 @@ export const articles = {
               "name": "How does Satanica compare to Thelema.6 in Inferno's development?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Satanica (1999) is the arc's origin point — Inferno's blast beat approach rooted in the black metal tradition: direct, relentless, focused on driving intensity. Thelema.6 (2002) documents the next evolution: more compositional variation in kick patterns and a shift to Pearl Masters Premium shells. Satanica's Pearl Reference Series represents the foundational gear configuration before the transition toward the death metal approach defining Demigod (2004) and beyond."
+                "text": "Satanica (1999) is the arc's origin point — Inferno's blast beat approach rooted in the black metal tradition: direct, relentless, focused on driving intensity. Thelema.6 (2000) documents the next evolution: more compositional variation in kick patterns and a shift to Pearl Masters Premium shells. Satanica's Pearl Reference Series represents the foundational gear configuration before the transition toward the death metal approach defining Demigod (2004) and beyond."
               }
             },
             {
@@ -1353,7 +1353,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "Satanica: The Arc's Origin",
-      "content": "*Satanica* is not merely the fifth entry in Behemoth's studio discography. It is the album that established the gear vocabulary, the technique baseline, and the sonic identity that Inferno would refine across the next two decades. Every subsequent Behemoth studio record — *Thelema.6*, *Demigod*, *Evangelion*, *The Satanist* — can be traced back to the choices made on this record: the Pearl Reference Series's warm, punchy shell construction; the early Paiste Signature Dark Energy cymbal configuration that prefigures decades of endorsement; the Eliminator double pedal control that gives *Satanica*'s blast beats their distinctive mechanical authority.\n\nWhat distinguishes *Satanica* from Behemoth's earlier catalog is precisely the quality of intention on display. Where the band's first albums were raw documents of black metal ferocity, *Satanica* represents a conscious upgrade: better gear, better studio environment, better compositional architecture. Inferno's drumming reflects that upgrade at every level. The blast beats are faster and more precise; the kick drum patterns more varied; the hi-hat articulation more controlled. None of these qualities emerged by accident — they required the right instrument (Pearl Reference Series), the right pedal mechanism (Eliminator), and the right cymbal construction (early Paiste Signature Dark Energy) to capture in a studio context.\n\nFor collectors, historians, and students of extreme metal drumming, *Satanica* deserves its position as the arc's origin. Studying Inferno's performance on this album — before the Pearl Masters Premium of *Thelema.6*, before the Pearl Reference Series returned for *Evangelion* and *The Satanist*, before the Grammy nomination and global recognition — is to encounter the source material. Everything that made Inferno one of extreme metal's most respected drummers is present here in formative form.\n\nFor the next chapter — the blast beat technique expanding and the gear evolving — the [Thelema.6 drum setup breakdown](/articles/thelema-6-drum-setup) documents the 2002 transition album. The [Demigod drum setup](/articles/demigod-drum-setup) documents the full arrival of the blackened death metal approach. And the [Inferno drummer profile](/drummer/inferno) maps the complete career from *Satanica* through today."
+      "content": "*Satanica* is not merely the fourth entry in Behemoth's studio discography. It is the album that established the gear vocabulary, the technique baseline, and the sonic identity that Inferno would refine across the next two decades. Every subsequent Behemoth studio record — *Thelema.6*, *Demigod*, *Evangelion*, *The Satanist* — can be traced back to the choices made on this record: the Pearl Reference Series's warm, punchy shell construction; the early Paiste Signature Dark Energy cymbal configuration that prefigures decades of endorsement; the Eliminator double pedal control that gives *Satanica*'s blast beats their distinctive mechanical authority.\n\nWhat distinguishes *Satanica* from Behemoth's earlier catalog is precisely the quality of intention on display. Where the band's first albums were raw documents of black metal ferocity, *Satanica* represents a conscious upgrade: better gear, better studio environment, better compositional architecture. Inferno's drumming reflects that upgrade at every level. The blast beats are faster and more precise; the kick drum patterns more varied; the hi-hat articulation more controlled. None of these qualities emerged by accident — they required the right instrument (Pearl Reference Series), the right pedal mechanism (Eliminator), and the right cymbal construction (early Paiste Signature Dark Energy) to capture in a studio context.\n\nFor collectors, historians, and students of extreme metal drumming, *Satanica* deserves its position as the arc's origin. Studying Inferno's performance on this album — before the Pearl Masters Premium of *Thelema.6*, before the Pearl Reference Series returned for *Evangelion* and *The Satanist*, before the Grammy nomination and global recognition — is to encounter the source material. Everything that made Inferno one of extreme metal's most respected drummers is present here in formative form.\n\nFor the next chapter — the blast beat technique expanding and the gear evolving — the [Thelema.6 drum setup breakdown](/articles/thelema-6-drum-setup) documents the 2000 transition album. The [Demigod drum setup](/articles/demigod-drum-setup) documents the full arrival of the blackened death metal approach. And the [Inferno drummer profile](/drummer/inferno) maps the complete career from *Satanica* through today."
     }
   },
   "thelema-6-drum-setup": {
@@ -1363,38 +1363,38 @@ export const articles = {
     "drummer": "Inferno",
     "drummerId": 19,
     "relatedDrummerSlug": "inferno",
-    "year": 2002,
+    "year": 2000,
     "genre": "Blackened Death Metal",
-    "label": "Avantgarde Music / Metal Blade Records",
-    "studio": "Hertz Studio, Białystok, Poland",
-    "producer": "Behemoth / Arkadiusz \"Malta\" Malczewski",
+    "label": "Avantgarde Music",
+    "studio": "Hendrix Studios, Poland",
+    "producer": "Behemoth (self-produced); engineered and mixed by Arkadiusz \"Malta\" Malczewski",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-29",
     "author": "MetalForge Editorial",
-    "title": "Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2002 Death Metal Pivot",
-    "description": "Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2002). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.",
+    "title": "Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2000 Death Metal Pivot",
+    "description": "Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2000). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.",
     "seoKeywords": [
-      "inferno behemoth drum kit 2002",
+      "inferno behemoth drum kit 2000",
       "thelema 6 drums",
       "behemoth early era drummer",
       "behemoth thelema 6 drum setup",
-      "inferno pearl masters 2002",
-      "behemoth 2002 drums",
+      "inferno pearl masters 2000",
+      "behemoth 2000 drums",
       "inferno black metal death metal transition",
       "behemoth thelema drums inferno"
     ],
     "ogImage": "/images/albums/thelema-6-drums.webp",
     "intro": {
       "title": "The Arc's Missing Piece: Inferno at the Style Crossroads",
-      "content": "*Thelema.6* (2002) is the sixth studio album by Behemoth, and it sits at one of the most pivotal junctures in the Polish band's catalog. Released through Avantgarde Music and distributed in North America via Metal Blade Records, the album finds Inferno — Zbigniew Robert Promiński — navigating a deliberate stylistic evolution: from the raw, Norwegian-influenced blast-beat violence of Behemoth's early catalog toward the technically demanding, polyrhythmic death metal approach that would define *Demigod* (2004) and the records that followed.\n\nThe gap this album fills in Behemoth's documented history is significant. Between the *Evangelion* (2009) and *The Satanist* (2014) articles already on this site and the forthcoming *Demigod* (2004) breakdown, *Thelema.6* represents the critical gear-and-technique inflection point: the album where Inferno's drumming began the deliberate shift that culminates in the suffocating precision of his later work.\n\nInferno's drumming on *Thelema.6* reflects that transitional identity precisely. The black metal roots remain audible — the blast beat architecture, the relentless tempo, the abrasive sonic character inherited from Behemoth's earliest albums. But *Thelema.6* introduces rhythmic complexity and compositional sophistication that anticipates the full death metal turn completed on *Demigod*. Listening carefully to Inferno's performance across this record is to hear a master drummer refining his technique in real time: expanding his polyrhythmic vocabulary, introducing more varied kick patterns, and beginning to prioritize rhythmic precision over raw velocity.\n\nThe kit Inferno deployed for these sessions was a Pearl Masters Premium — Pearl's flagship production drum shell of the early 2000s, chosen for its all-maple Super Shell Technology construction and consistent response across the extreme tempos that define Behemoth's approach. Where the Pearl Reference Series would become his studio instrument of choice for *Evangelion* and *The Satanist*, the Pearl Masters Premium was Inferno's instrument of record during these crucial transitional years. Understanding this kit and this album is prerequisite context for mapping the full arc of his development.",
+      "content": "*Thelema.6* (2000) is the fifth studio album by Behemoth, and it sits at one of the most pivotal junctures in the Polish band's catalog. Released through Avantgarde Music, the album finds Inferno — Zbigniew Robert Promiński — navigating a deliberate stylistic evolution: from the raw, Norwegian-influenced blast-beat violence of Behemoth's early catalog toward the technically demanding, polyrhythmic death metal approach that would define *Demigod* (2004) and the records that followed.\n\nThe gap this album fills in Behemoth's documented history is significant. Between the *Evangelion* (2009) and *The Satanist* (2014) articles already on this site and the forthcoming *Demigod* (2004) breakdown, *Thelema.6* represents the critical gear-and-technique inflection point: the album where Inferno's drumming began the deliberate shift that culminates in the suffocating precision of his later work.\n\nInferno's drumming on *Thelema.6* reflects that transitional identity precisely. The black metal roots remain audible — the blast beat architecture, the relentless tempo, the abrasive sonic character inherited from Behemoth's earliest albums. But *Thelema.6* introduces rhythmic complexity and compositional sophistication that anticipates the full death metal turn completed on *Demigod*. Listening carefully to Inferno's performance across this record is to hear a master drummer refining his technique in real time: expanding his polyrhythmic vocabulary, introducing more varied kick patterns, and beginning to prioritize rhythmic precision over raw velocity.\n\nThe kit Inferno deployed for these sessions was a Pearl Masters Premium — Pearl's flagship production drum shell of the early 2000s, chosen for its all-maple Super Shell Technology construction and consistent response across the extreme tempos that define Behemoth's approach. Where the Pearl Reference Series would become his studio instrument of choice for *Evangelion* and *The Satanist*, the Pearl Masters Premium was Inferno's instrument of record during these crucial transitional years. Understanding this kit and this album is prerequisite context for mapping the full arc of his development.",
       "keyPoints": [
         "Pearl Masters Premium — Inferno's flagship studio kit during the style-transition era",
         "Genre: transitional blackened death metal — black metal blast roots with emerging death metal complexity",
-        "The album directly preceding Demigod (2004): the gear and technique inflection point",
+        "Two albums before Demigod (2004); Zos Kia Cultus (2002) came between",
         "Inferno's polyrhythmic kick vocabulary expands significantly across Thelema.6",
-        "Recorded at Hertz Studio, Białystok — establishing the long-term Behemoth / Wiesławski partnership",
-        "Label: Avantgarde Music (Europe) / Metal Blade Records (North America)"
+        "Recorded and mixed at Hendrix Studios, Poland, in July–August 2000",
+        "Label: Avantgarde Music"
       ]
     },
     "drumKit": {
@@ -1416,7 +1416,7 @@ export const articles = {
         ],
         "shells": "6-ply maple shells — Pearl Masters Super Shell Technology (SST)"
       },
-      "description": "The Pearl Masters Premium was Pearl's highest-specification production shell line at the time of *Thelema.6*'s recording. Its Super Shell Technology (SST) construction — 6-ply master-grade maple with hand-selected raw materials — delivered the warm, focused fundamental that defines the best all-maple studio drums. For Inferno, recording in the controlled environment of Hertz Studio in Białystok, the Pearl Masters Premium's acoustic characteristics provided a crucial foundation during the technical evolution this album documents.\n\nThe double 22\" x 18\" bass drum configuration was already standard for Inferno's Behemoth setup by this era. Two independent kick drums gave him the mechanical independence critical for the shifting patterns that distinguish *Thelema.6*'s rhythmic architecture from pure black metal blast. As his death metal vocabulary expanded, the independence of two separate bass drums allowed more expressive phrasing between his feet — not merely the sustained alternating eighth-note patterns of classic blast metal, but varied kick groupings that complement the album's increasingly complex riff structures.\n\nThe focused rack tom configuration — two rack toms alongside two floor toms — reflects the album's stylistic balance point. *Thelema.6* is not an album of elaborate tom choreography; its rhythmic identity remains rooted in blast-beat-forward extreme metal. The tom complement served the transitional material without over-expanding into territory Behemoth had not yet fully explored. The Pearl Masters Premium shells' warm maple voice is most audible in the album's midtempo passages — moments where the arrangement breathes before the next blast section arrives.",
+      "description": "The Pearl Masters Premium was Pearl's highest-specification production shell line at the time of *Thelema.6*'s recording. Its Super Shell Technology (SST) construction — 6-ply master-grade maple with hand-selected raw materials — delivered the warm, focused fundamental that defines the best all-maple studio drums. For Inferno, recording at Hendrix Studios, the Pearl Masters Premium's acoustic characteristics provided a crucial foundation during the technical evolution this album documents.\n\nThe double 22\" x 18\" bass drum configuration was already standard for Inferno's Behemoth setup by this era. Two independent kick drums gave him the mechanical independence critical for the shifting patterns that distinguish *Thelema.6*'s rhythmic architecture from pure black metal blast. As his death metal vocabulary expanded, the independence of two separate bass drums allowed more expressive phrasing between his feet — not merely the sustained alternating eighth-note patterns of classic blast metal, but varied kick groupings that complement the album's increasingly complex riff structures.\n\nThe focused rack tom configuration — two rack toms alongside two floor toms — reflects the album's stylistic balance point. *Thelema.6* is not an album of elaborate tom choreography; its rhythmic identity remains rooted in blast-beat-forward extreme metal. The tom complement served the transitional material without over-expanding into territory Behemoth had not yet fully explored. The Pearl Masters Premium shells' warm maple voice is most audible in the album's midtempo passages — moments where the arrangement breathes before the next blast section arrives.",
       "notes": [
         "Pearl Masters Premium: Pearl's flagship SST maple construction, pre-Reference era",
         "All-maple 6-ply construction for studio warmth and tonal definition",
@@ -1544,11 +1544,11 @@ export const articles = {
     "faq": [
       {
         "question": "What drum kit did Inferno use on Thelema.6?",
-        "answer": "For Thelema.6 (2002), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22\" x 18\" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals. This setup predates the Pearl Reference Series he would use for later Behemoth studio sessions including Evangelion (2009) and The Satanist (2014). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno)."
+        "answer": "For Thelema.6 (2000), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22\" x 18\" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals. This setup predates the Pearl Reference Series he would use for later Behemoth studio sessions including Evangelion (2009) and The Satanist (2014). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno)."
       },
       {
         "question": "How does Thelema.6 represent the transition from black metal to death metal in Inferno's drumming?",
-        "answer": "Thelema.6 (2002) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach to arrangement and rhythm: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004). The Pearl Masters Premium kit of this era supported that expansion — its all-maple construction provided tonal warmth that suits both the raw black metal blast and the more measured death metal passages beginning to emerge. Compare to the fully evolved technique on the [Evangelion drum setup](/articles/evangelion-drum-setup) and [The Satanist drum setup](/articles/the-satanist-drum-setup)."
+        "answer": "Thelema.6 (2000) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach to arrangement and rhythm: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004). The Pearl Masters Premium kit of this era supported that expansion — its all-maple construction provided tonal warmth that suits both the raw black metal blast and the more measured death metal passages beginning to emerge. Compare to the fully evolved technique on the [Evangelion drum setup](/articles/evangelion-drum-setup) and [The Satanist drum setup](/articles/the-satanist-drum-setup)."
       },
       {
         "question": "What is the estimated cost of Inferno's Thelema.6 Pearl Masters Premium kit?",
@@ -1556,7 +1556,7 @@ export const articles = {
       },
       {
         "question": "Where was Thelema.6 recorded and who produced it?",
-        "answer": "Thelema.6 was recorded at Hertz Studio in Białystok, Poland — the facility that would become Behemoth's long-term recording home. The studio is operated by brothers Wojtek and Sławek Wiesławski, who have engineered and produced major records for Vader, Decapitated, Hate, and other Polish extreme metal acts. The album was produced by Behemoth with Arkadiusz 'Malta' Malczewski. This session helped establish the ongoing Wiesławski production relationship that would yield Evangelion (2009) and The Satanist (2014). For the complete story of how Hertz Studio shaped Behemoth's recorded sound, see the [Inferno drummer profile](/drummer/inferno)."
+        "answer": "Thelema.6 was recorded and mixed at Hendrix Studios, Poland, in July–August 2000. Behemoth produced the album themselves; Arkadiusz 'Malta' Malczewski handled sound engineering and mixing, and the record was mastered at High-End Studio in Warsaw. For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno)."
       }
     ],
     "videos": [],
@@ -1585,16 +1585,12 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Behemoth"
           },
-          "datePublished": "2002-01-01",
+          "datePublished": "2000-11-27",
           "genre": "Blackened Death Metal",
           "recordLabel": [
             {
               "@type": "Organization",
               "name": "Avantgarde Music"
-            },
-            {
-              "@type": "Organization",
-              "name": "Metal Blade Records"
             }
           ],
           "track": [
@@ -1647,7 +1643,7 @@ export const articles = {
               "name": "What drum kit did Inferno use on Thelema.6?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "For Thelema.6 (2002), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22\" x 18\" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals."
+                "text": "For Thelema.6 (2000), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22\" x 18\" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals."
               }
             },
             {
@@ -1655,7 +1651,7 @@ export const articles = {
               "name": "How does Thelema.6 represent the transition from black metal to death metal in Inferno's drumming?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Thelema.6 (2002) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004)."
+                "text": "Thelema.6 (2000) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004)."
               }
             },
             {
@@ -1671,7 +1667,7 @@ export const articles = {
               "name": "Where was Thelema.6 recorded and who produced it?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Thelema.6 was recorded at Hertz Studio in Białystok, Poland — the facility that would become Behemoth's long-term recording home, operated by brothers Wojtek and Sławek Wiesławski. The album was produced by Behemoth with Arkadiusz \"Malta\" Malczewski, establishing the ongoing Wiesławski production relationship that would yield Evangelion (2009) and The Satanist (2014)."
+                "text": "Thelema.6 was recorded and mixed at Hendrix Studios, Poland, in July–August 2000. Behemoth produced the album themselves; Arkadiusz \"Malta\" Malczewski handled sound engineering and mixing, and the record was mastered at High-End Studio in Warsaw."
               }
             }
           ]

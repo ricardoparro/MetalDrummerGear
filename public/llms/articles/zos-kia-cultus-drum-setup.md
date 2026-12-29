@@ -102,7 +102,7 @@ A: Zos Kia Cultus (2002) is significant in Inferno's gear history primarily beca
 
 ## Related Articles
 
-- [Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2002 Death Metal Pivot](https://metalforge.io/articles/thelema-6-drum-setup)
+- [Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2000 Death Metal Pivot](https://metalforge.io/articles/thelema-6-drum-setup)
 - [Demigod Drum Setup: Inferno's Pearl Masters BRX — Behemoth's International Breakthrough (2004)](https://metalforge.io/articles/demigod-drum-setup)
 - [What's In Inferno's Behemoth Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-infernos-kit)
 
@@ -116,4 +116,4 @@ A: Zos Kia Cultus (2002) is significant in Inferno's gear history primarily beca
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

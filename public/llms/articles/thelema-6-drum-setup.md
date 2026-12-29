@@ -1,18 +1,18 @@
-# Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2002 Death Metal Pivot
+# Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2000 Death Metal Pivot
 
-> Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2002). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.
+> Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2000). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Inferno](/llms/drummers/inferno.md)
-**Band / Album:** Behemoth — *Thelema.6* (2002)
+**Band / Album:** Behemoth — *Thelema.6* (2000)
 **Genre:** Blackened Death Metal
-**Label:** Avantgarde Music / Metal Blade Records
-**Studio:** Hertz Studio, Białystok, Poland
-**Producer:** Behemoth / Arkadiusz "Malta" Malczewski
+**Label:** Avantgarde Music
+**Studio:** Hendrix Studios, Poland
+**Producer:** Behemoth (self-produced); engineered and mixed by Arkadiusz "Malta" Malczewski
 
 ## Overview
 
-*Thelema.6* (2002) is the sixth studio album by Behemoth, and it sits at one of the most pivotal junctures in the Polish band's catalog. Released through Avantgarde Music and distributed in North America via Metal Blade Records, the album finds Inferno — Zbigniew Robert Promiński — navigating a deliberate stylistic evolution: from the raw, Norwegian-influenced blast-beat violence of Behemoth's early catalog toward the technically demanding, polyrhythmic death metal approach that would define *Demigod* (2004) and the records that followed.
+*Thelema.6* (2000) is the fifth studio album by Behemoth, and it sits at one of the most pivotal junctures in the Polish band's catalog. Released through Avantgarde Music, the album finds Inferno — Zbigniew Robert Promiński — navigating a deliberate stylistic evolution: from the raw, Norwegian-influenced blast-beat violence of Behemoth's early catalog toward the technically demanding, polyrhythmic death metal approach that would define *Demigod* (2004) and the records that followed.
 
 The gap this album fills in Behemoth's documented history is significant. Between the *Evangelion* (2009) and *The Satanist* (2014) articles already on this site and the forthcoming *Demigod* (2004) breakdown, *Thelema.6* represents the critical gear-and-technique inflection point: the album where Inferno's drumming began the deliberate shift that culminates in the suffocating precision of his later work.
 
@@ -30,7 +30,7 @@ The kit Inferno deployed for these sessions was a Pearl Masters Premium — Pear
 
 ### Inferno's Pearl Masters Premium: The Transition Era Configuration
 
-The Pearl Masters Premium was Pearl's highest-specification production shell line at the time of *Thelema.6*'s recording. Its Super Shell Technology (SST) construction — 6-ply master-grade maple with hand-selected raw materials — delivered the warm, focused fundamental that defines the best all-maple studio drums. For Inferno, recording in the controlled environment of Hertz Studio in Białystok, the Pearl Masters Premium's acoustic characteristics provided a crucial foundation during the technical evolution this album documents.
+The Pearl Masters Premium was Pearl's highest-specification production shell line at the time of *Thelema.6*'s recording. Its Super Shell Technology (SST) construction — 6-ply master-grade maple with hand-selected raw materials — delivered the warm, focused fundamental that defines the best all-maple studio drums. For Inferno, recording at Hendrix Studios, the Pearl Masters Premium's acoustic characteristics provided a crucial foundation during the technical evolution this album documents.
 
 The double 22" x 18" bass drum configuration was already standard for Inferno's Behemoth setup by this era. Two independent kick drums gave him the mechanical independence critical for the shifting patterns that distinguish *Thelema.6*'s rhythmic architecture from pure black metal blast. As his death metal vocabulary expanded, the independence of two separate bass drums allowed more expressive phrasing between his feet — not merely the sustained alternating eighth-note patterns of classic blast metal, but varied kick groupings that complement the album's increasingly complex riff structures.
 
@@ -66,10 +66,10 @@ For the full arc of what this transitional technique became, the [Evangelion dru
 
 - Pearl Masters Premium — Inferno's flagship studio kit during the style-transition era
 - Genre: transitional blackened death metal — black metal blast roots with emerging death metal complexity
-- The album directly preceding Demigod (2004): the gear and technique inflection point
+- Two albums before Demigod (2004); Zos Kia Cultus (2002) came between
 - Inferno's polyrhythmic kick vocabulary expands significantly across Thelema.6
-- Recorded at Hertz Studio, Białystok — establishing the long-term Behemoth / Wiesławski partnership
-- Label: Avantgarde Music (Europe) / Metal Blade Records (North America)
+- Recorded and mixed at Hendrix Studios, Poland, in July–August 2000
+- Label: Avantgarde Music
 - Pearl Masters Premium: Pearl's flagship SST maple construction, pre-Reference era
 - All-maple 6-ply construction for studio warmth and tonal definition
 - Double 22" x 18" bass drums — independent control during evolving kick technique
@@ -82,11 +82,11 @@ For the full arc of what this transitional technique became, the [Evangelion dru
 
 **Q: What drum kit did Inferno use on Thelema.6?**
 
-A: For Thelema.6 (2002), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22" x 18" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals. This setup predates the Pearl Reference Series he would use for later Behemoth studio sessions including Evangelion (2009) and The Satanist (2014). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno).
+A: For Thelema.6 (2000), Inferno used a Pearl Masters Premium kit — Pearl's flagship production shell line of the early 2000s, built with 6-ply master-grade maple using Pearl's Super Shell Technology (SST) construction. The configuration included double 22" x 18" bass drums, two rack toms, and two floor toms, paired with a Pearl snare and Paiste cymbals. This setup predates the Pearl Reference Series he would use for later Behemoth studio sessions including Evangelion (2009) and The Satanist (2014). For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno).
 
 **Q: How does Thelema.6 represent the transition from black metal to death metal in Inferno's drumming?**
 
-A: Thelema.6 (2002) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach to arrangement and rhythm: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004). The Pearl Masters Premium kit of this era supported that expansion — its all-maple construction provided tonal warmth that suits both the raw black metal blast and the more measured death metal passages beginning to emerge. Compare to the fully evolved technique on the [Evangelion drum setup](/articles/evangelion-drum-setup) and [The Satanist drum setup](/articles/the-satanist-drum-setup).
+A: Thelema.6 (2000) is the key transitional document in Inferno's recorded career. The album retains the blast beat-forward, Norwegian-influenced black metal character of Behemoth's earliest work, but introduces a more compositionally structured approach to arrangement and rhythm: varying kick drum groupings rather than pure alternating blast eighths, more deliberate crash and tom placement, and passages of controlled midtempo playing that preview the polyrhythmic death metal style fully realized on Demigod (2004). The Pearl Masters Premium kit of this era supported that expansion — its all-maple construction provided tonal warmth that suits both the raw black metal blast and the more measured death metal passages beginning to emerge. Compare to the fully evolved technique on the [Evangelion drum setup](/articles/evangelion-drum-setup) and [The Satanist drum setup](/articles/the-satanist-drum-setup).
 
 **Q: What is the estimated cost of Inferno's Thelema.6 Pearl Masters Premium kit?**
 
@@ -94,7 +94,7 @@ A: A Pearl Masters Premium kit comparable to Inferno's Thelema.6 configuration (
 
 **Q: Where was Thelema.6 recorded and who produced it?**
 
-A: Thelema.6 was recorded at Hertz Studio in Białystok, Poland — the facility that would become Behemoth's long-term recording home. The studio is operated by brothers Wojtek and Sławek Wiesławski, who have engineered and produced major records for Vader, Decapitated, Hate, and other Polish extreme metal acts. The album was produced by Behemoth with Arkadiusz 'Malta' Malczewski. This session helped establish the ongoing Wiesławski production relationship that would yield Evangelion (2009) and The Satanist (2014). For the complete story of how Hertz Studio shaped Behemoth's recorded sound, see the [Inferno drummer profile](/drummer/inferno).
+A: Thelema.6 was recorded and mixed at Hendrix Studios, Poland, in July–August 2000. Behemoth produced the album themselves; Arkadiusz 'Malta' Malczewski handled sound engineering and mixing, and the record was mastered at High-End Studio in Warsaw. For the full arc of Inferno's kit evolution, see the [Inferno drummer profile](/drummer/inferno).
 
 ## Related Articles
 
@@ -111,4 +111,4 @@ A: Thelema.6 was recorded at Hertz Studio in Białystok, Poland — the facility
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

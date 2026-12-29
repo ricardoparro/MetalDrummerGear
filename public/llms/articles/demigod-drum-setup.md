@@ -105,7 +105,7 @@ A: Demigod was recorded at Hertz Studio in Białystok, Poland — the studio tha
 ## Related Articles
 
 - [Zos Kia Cultus — Behemoth Drum Setup (Inferno, 2002)](https://metalforge.io/articles/zos-kia-cultus-drum-setup)
-- [Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2002 Death Metal Pivot](https://metalforge.io/articles/thelema-6-drum-setup)
+- [Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2000 Death Metal Pivot](https://metalforge.io/articles/thelema-6-drum-setup)
 - [What Drums Did Inferno Use on The Apostasy?](https://metalforge.io/articles/the-apostasy-drum-setup)
 - [Evangelion — Behemoth Drum Setup (Inferno, 2009)](https://metalforge.io/articles/evangelion-drum-setup)
 - [What's In Inferno's Behemoth Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-infernos-kit)
@@ -120,4 +120,4 @@ A: Demigod was recorded at Hertz Studio in Białystok, Poland — the studio tha
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

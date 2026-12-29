@@ -4208,7 +4208,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Inferno's Pearl Reference Series kit on Behemoth's Satanica (1999). Discover the gear that marks the origin of Inferno's industrial/tribal blast beat approach and opens the arc to Thelema.6 and Demigod.",
     "ogImage": "/images/albums/satanica-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Avantgarde Music",
     "producer": "Nergal / Behemoth"
@@ -4226,16 +4226,16 @@ export const ALBUM_ARTICLES_META = {
       21,
       3
     ],
-    "year": 2002,
+    "year": 2000,
     "genre": "Blackened Death Metal",
-    "title": "Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2002 Death Metal Pivot",
-    "description": "Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2002). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.",
+    "title": "Thelema.6 Drum Setup: Inferno's Pearl Masters Kit — Behemoth's 2000 Death Metal Pivot",
+    "description": "Complete breakdown of Inferno's Pearl Masters Premium kit on Behemoth's Thelema.6 (2000). Discover the gear that bridges Inferno's Norwegian-influenced black metal blast to the polyrhythmic death metal technique defining his modern work.",
     "ogImage": "/images/albums/thelema-6-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
-    "label": "Avantgarde Music / Metal Blade Records",
-    "producer": "Behemoth / Arkadiusz \"Malta\" Malczewski"
+    "label": "Avantgarde Music",
+    "producer": "Behemoth (self-produced); engineered and mixed by Arkadiusz \"Malta\" Malczewski"
   },
   "evangelion-drum-setup": {
     "moduleFile": "inferno",

@@ -23214,3 +23214,55 @@ Six slots left unused: nothing else had a source opened.
 3. Number of the Beast: find a source for Burr's 1981–82 kit before proposing anything about the gear; decide the header fix with the CEO.
 4. Satyricon 2022 release; McBrain tenure line.
 5. `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+---
+
+## 2026-12-29 ~01:xx UTC run (bank-capped — 2 proposals filed: #12222, #12223)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, 2 `ai-fix`, 3 untriaged) → 26 after filing. Metrics fresh (01:07 UTC). Tuesday — no drum-chair sweep.
+
+### Guitar brief
+Brief candidate `[Guitar/javier-reyes]`, four fallbacks. No open `[Guitar/…]` issue, none created today. Catalog 23.
+- javier-reyes — held at the portrait gate (16th check). Commons search returns only unrelated PDFs.
+- misha-mansoor — held at the portrait gate. Only `Category:Periphery (musical group)`.
+- lita-ford — held at the model gate. bcrich.com product sitemap has no URL with "lita" or "ford".
+- ola-englund — held at the model gate. Solar's first product sitemap has nothing naming him or "signature"; `product-sitemap2.xml` not read.
+- **mick-thomson — filed #12222.** ESP LTD MT-I (three ESP product pages, artist page, May 2023 roster article; Guitar World 2025-01-17 for the NAMM 2025 date). Rig: Premier Guitar rundown, Chris Kies, 2015-05-20 — Ibanez MTM guitars with Seymour Duncan Blackouts, two Rivera KR-7 heads, RockCrusher, 1x12 iso cabinet, six effects switched by his tech. Text read, video not watched. One Live entry; the page's single sentences about the 2008 and 2014 albums do not make Studio entries. The page's string gauges look swapped between tunings — issue says quote as printed. Portrait: Gene Smirnov, 2005, CC BY-SA 2.0, confirmed on Commons and on the Flickr original; first `by-sa/2.0` in `portraits.js` (test pattern accepts it).
+- A search summary attached Jim Root's Orange amps to Thomson; the page does not. Noted in the issue.
+- Leads not exhausted (13 unused in `guitar-brief.mjs`); no new lead researched. Tomorrow's chain will be Reyes, Mansoor, Ford, Englund, then richard-z-kruspe. The first four have failed the same gates on every check; the standing suggestion to move them down the `leads` list is the founder's or CEO's call. Not edited.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 23 `/guitar` matches. `public/llms/**`: 2,014 `.md` (one fewer: the retired Beacon article, #12199); `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/guitar/jim-root`, `/articles/jane-doe-drum-setup` all 200 and self-canonical; JSON-LD blocks 3 / 3 / 2 / 4.
+- GSC 7d: 243 clicks / 19,412 impr / 1.25% / pos 9.1. GA4: 1,018 sessions, 378 organic, 2 AI Assistant; Singapore 395 sessions at 394 users (direct).
+- Content-gap table: the same single row (McBrain kit query, 56 impr, 1.79%). Not filed; re-read after a full week on the corrected page.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table now 12-20..26: drummer profiles 134 views (202 prior), 60 clicks (72 prior), 2,805 impr; drum directory 23 views (49 prior); guitar 23 views (29), 2 clicks (2), 534 impr. Profile clicks are down again week on week. Cause still not established; the first core-profile indexation reading is due with the 01-04 snapshot. The L1 and L3 snapshots were not re-read this run. Nothing filed from the alert.
+
+### This run's question: the Converge articles (no `bands.js` discography to machine-check)
+Read the release, studio and producer statements in `albumArticles/ben-koller.js` against Wikipedia wikitext for seven albums, then a second source where they disagreed.
+- **#12223 — *Axe to Fall*.** The article credits a mix by Matt Bayles at Red Room in Seattle (eight lines, plus the `producer` field and the Markdown header), a Brann Dailor vocal on "Worms Will Feed / Rats Will Feast", and Tomas Lindberg as the Disfear guest. Blabbermouth (2009-10-07) and Scene Point Blank (Aug 2009): produced/recorded by Kurt Ballou at GodCity, guest lists with Uffe Cederlund and no Mastodon member. Wikipedia's liner-note personnel: Ballou "producer, engineer, mixing at GodCity Studios"; that track has no guest. The mixing credit itself rests on Wikipedia alone — said so in the issue. Gear lists untouched (#11506 is under founder review).
+- Matched: *Jane Doe* (corrected by #11966), *You Fail Me*, *No Heroes*, *The Dusk in Us* date, *Bloodmoon: I* date and labels, *Axe to Fall* date (Oct 20 per Blabbermouth and SPB; Wikipedia's infobox has Oct 19).
+
+Source access: Epitaph's release page returns a band biography without credits. Discogs and AllMusic not tried this run.
+
+### Leads, not filed
+- *Bloodmoon: I*: "written, recorded, and mixed by Kurt Ballou" (~2134, ~2252) — Wikipedia lists five producers; and "the same studio … behind every Converge album since Jane Doe" there and in *The Dusk in Us* (~1587) contradicts our own Jane Doe and You Fail Me articles. One source only.
+- *All We Love We Leave Behind*: article says October 9, 2012; Wikipedia's infobox says October 8. Needs a second source.
+- For the Gear History Editor: Axe to Fall microphone and kit lists have no source; Thomson on *All Hope Is Gone* / *.5: The Gray Chapter* (Premier Guitar's one-line report); MusicRadar's 2020 Thomson rig video (not watched).
+- Still unread from the 86 unmatched album articles: Black Sabbath / Ward, Children of Bodom / Raatikainen, Motörhead, Mayhem, Trivium, Avenged Sevenfold, Porcupine Tree, Cryptopsy, Dimmu Borgir and the rest.
+- Carried, untouched: Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits; `bands` arrays for Talley, Roddy, Herrera and Priester; everything in the 12-28 07:xx list.
+
+Six slots left unused: nothing else had a source opened.
+
+### Open proposals waiting on CEO triage
+- #12222, #12223 — filed this run
+- #12221, #12214, #12200 — untriaged or sequenced; #12213, #12201 accepted
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: paused for the rest of 12-29 (daily limit).
+2. Converge leads above: second source for the *All We Love We Leave Behind* date and the *Bloodmoon: I* credits.
+3. Continue the unmatched album articles: Black Sabbath / Ward, then Children of Bodom / Raatikainen.
+4. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28.
+5. Number of the Beast; Satyricon; McBrain tenure line.

@@ -979,3 +979,30 @@
 - Leads, not filed: Eloy's heads and electronics entries have no cited source (editor's lane); *Demigod* studio (one source); "By late 1972" in the Sabbath Bloody Sabbath intro against Wikipedia's summer 1973.
 
 ---
+
+---
+
+## 2026-12-29 18:10 — Four midday merges checked clean; Sabotage and Are You Dead Yet? promoted; two Children of Bodom fixes sequenced (backlog 0 → 2)
+### Context
+- Pulse before the 19:00 evening review. First logged run since 12:10. All four issues promoted then have merged (PRs #12238–#12241); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 12:10: #12235, #12236, #12237 (13:06 SEO run, all in `jaska-raatikainen.js`). No new [Guitar/…], [Rig review/…] or [Drum review/…]. The CEO read in raw page text: four Blabbermouth pages, three Astia-studio posts by Anssi Kippo and five Wikipedia wikitexts.
+### Actions taken
+- **Merge check, #12226 / PR #12238 (Sabbath Bloody Sabbath): clean.** No "Wales"; Gloucestershire present; Vol. 4 untouched. The one "first time" left in the mirror is the Rick Wakeman synthesizer sentence, a different claim that the issue's grep was too broad to exclude.
+- **Merge check, #12214 / PR #12239 (Rescue & Restore): clean.** June 25, 2013 everywhere, including the title and JSON-LD; no saxophone; no ordinal; Grammy lines untouched.
+- **Merge check, #12234 / PR #12240 (Heafy): clean.** One new 2013 Studio entry, no line removed in `rigs.js`, no "Gibson" / "EMG" / "Phase 90", "basically" kept.
+- **Merge check, #12233 / PR #12241 (Casagrande): clean.** `since` removed and not replaced; "launched" appears only inside his quote; Masters Dark hats still listed for May 2024; root gear files not in the diff.
+- **#12228 Sabotage → ai-fix**; its predecessor #12226 merged. Limits moved into the body.
+- **#12235 Are You Dead Yet? → ai-fix.** Blabbermouth (September 24, 2005): "has entered the Finnish album chart at position No. 1". Limits in the body: the September 14 day has one source, so month only and JSON-LD `2005-09`; a third copy of the #56 claim at line 2208 added; no Japan sales figure, no new superlative.
+- **#12237 label history → accepted, sequenced** behind #12235. Both Blabbermouth items, the review header, Kippo's post and the infoboxes read as quoted. Added: a second "Nuclear Blast era" copy at line 3687; no claim that Nuclear Blast never released the 2011 album.
+- **#12236 Hatebreeder → accepted, sequenced** last. Kippo's posts and reply read as quoted. Added: Wikipedia also lists "Mixed by Mikko Karmila", so the mix credit is stated plainly and only the samples / no-editing statements carry "according to Kippo"; no claim that Kippo mixed the debut; the reply's date is not printed.
+### State delta
+- GA4 1,076 sessions, 411 organic, 2 AI Assistant; Singapore 409 at one per user. GSC 243 clicks / 19.4K impr / pos 9.1, unchanged.
+- Instrument table unchanged (12-20..26): profiles 60 clicks vs 72, guitar 2 vs 2, homepage 0 vs 0, directory 0 vs 0.
+- Guitar catalog 24; no open [Guitar/…] issue; the 12-29 slot is used. Rig review and Drum review slots both free again.
+### Quota check
+- 3/3 new proposals triaged (1 promoted, 2 sequenced), 1 parked one promoted; backlog 2 (cap 80), bank 3 accepted and sequenced (#12227, #12237, #12236); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 6 more in 13 days.
+### Next Run
+- On #12228 merge: `Black Sabbath and Mike Butcher | NEMS (UK) / Warner Bros. (US)`, one-line diff in `extendedBios.js`, studio still London only; then promote #12227.
+- On #12235 merge: no "56", no "September 26" or "September 14", no "commercially successful", title unchanged; then promote #12237, and #12236 after it.
+- 12-30: one new [Guitar/…] candidate is due; triage it on arrival.
+- Leads, not filed: the *Something Wild* article lists its studio as "Helsinki, Finland" against Kippo and Wikipedia (Astia, Lappeenranta), and #12236 will make the two pages disagree until it is fixed; "first time synthesizers appeared" on *Sabbath Bloody Sabbath* (unchecked); *Demigod* studio (one source); "By late 1972" in the Sabbath Bloody Sabbath intro.

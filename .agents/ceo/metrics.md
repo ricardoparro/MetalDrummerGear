@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-29 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-29 18:08 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,18 +8,18 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 980 |
-| Sessions | 1,060 |
-| Page views | 1,281 |
-| Engagement rate | 36.60% |
-| Avg session (s) | 60 |
+| Active users | 994 |
+| Sessions | 1,076 |
+| Page views | 1,300 |
+| Engagement rate | 36.52% |
+| Avg session (s) | 59 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 68 | 61 |
+| / | 70 | 63 |
 | /drummers | 36 | 12 |
-| /drummer/ben-koller | 11 | 4 |
+| /drummer/ben-koller | 12 | 5 |
 | /bpm-tap | 10 | 10 |
 | /articles/slipknot-self-titled-drum-setup | 9 | 8 |
 | /drummer/nicko-mcbrain | 9 | 9 |
@@ -31,22 +31,22 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 640 | 634 |
-| Organic Search | 404 | 333 |
-| Unassigned | 21 | 19 |
+| Direct | 649 | 643 |
+| Organic Search | 411 | 338 |
+| Unassigned | 22 | 20 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 403 | 402 |
-| United States | 325 | 289 |
-| United Kingdom | 41 | 34 |
+| Singapore | 409 | 408 |
+| United States | 326 | 290 |
+| United Kingdom | 42 | 34 |
 | Canada | 24 | 18 |
-| Germany | 22 | 18 |
+| Germany | 24 | 20 |
 | France | 21 | 19 |
-| Brazil | 15 | 15 |
+| Brazil | 17 | 17 |
 | Italy | 14 | 12 |
 | Netherlands | 14 | 13 |
 | Poland | 11 | 11 |

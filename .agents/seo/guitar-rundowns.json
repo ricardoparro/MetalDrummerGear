@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-28/late",
+  "window": "2026-12-29/early",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -164,29 +164,8 @@
       "status": "pending"
     },
     {
-      "id": "PWyVvcCl4po",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
       "id": "eqAktjrvIuo",
       "slug": "john-petrucci",
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "J92RP-fFO_g",
-      "slug": null,
-      "added": "2026-12-21",
-      "checked": "2026-12-21",
-      "status": "pending"
-    },
-    {
-      "id": "QzK_BfbaIIk",
-      "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-21",
       "status": "pending"
@@ -693,6 +672,41 @@
       "slug": null,
       "added": "2026-12-21",
       "checked": "2026-12-28",
+      "status": "pending"
+    },
+    {
+      "id": "4Lcs8RVXWws",
+      "slug": null,
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "guCdFJyD-X8",
+      "slug": null,
+      "added": "2026-12-29",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "PWyVvcCl4po",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "J92RP-fFO_g",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "QzK_BfbaIIk",
+      "slug": null,
+      "added": "2026-12-21",
+      "checked": "2026-12-29",
       "status": "pending"
     }
   ]

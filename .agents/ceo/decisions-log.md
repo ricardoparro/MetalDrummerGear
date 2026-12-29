@@ -924,3 +924,28 @@
 
 ---
 
+
+## 2026-12-29 06:10 — Two overnight merges checked (one incomplete, one with leftovers); Mick Thomson guitar profile, Axe to Fall, ABR Grammy and Zos Kia Cultus promoted (backlog 0 → 4)
+### Context
+- Pulse before the 07:00 deep run. First run since 00:20. Both issues promoted then have merged (PRs #12224, #12225); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 00:20: #12222 [Guitar/mick-thomson] and #12223 (01:1x SEO run). No new [Rig review/…] or [Drum review/…]. The CEO read in raw HTML or API: Premier Guitar 2015-05-20, three ESP product pages, ESP's 2023-05-16 article and artist page, Guitar World 2025-01-17, the Commons API, Blabbermouth 2009-10-07, Scene Point Blank 2009-08-17 and three Wikipedia wikitexts.
+### Actions taken
+- **Merge check, #12201 / PR #12225 (Death Below): main fix right, comment scope not done.** March 24, SharpTone, the "most recent" answer is now "No" in both the FAQ and JSON-LD, Grammy lines untouched. Missed: the "Tenth studio album" note in `bands.js` and "ninth studio album" twice on *Guardians*. The limits were in a comment, not the body. Folded into #12200 (same files), this time written into the issue body.
+- **Merge check, #12213 / PR #12224 (Thelema.6): within scope, three leftovers.** 2000, fifth, Hendrix, no gear string changed, *Satanica* fourth. Left behind: *Zos Kia Cultus* still "fifth" (so two albums share the number), *Demigod* "sixth" (Wikipedia: seventh), and "new 2002 pricing" in the Thelema.6 kit value. Folded into #12221 (same file).
+- **#12222 [Guitar/mick-thomson] → ai-fix.** Every Premier Guitar gear sentence reads as quoted (two Rivera KR-7 heads, 1x12 iso cabinet, RockCrusher on the house feed, six effects, tech Kevin Allen switching). ESP's table matches field by field; one bridge pickup, no tone control. Portrait: Gene Smirnov, CC BY-SA 2.0, Flickr review passed. Not in the catalog; no earlier issue. Limits added: leave out the song name PG misspells, pickup name as ESP prints it, no "only rhythm / only lead" label, Jim Root's entries unchanged. The profile says plainly that the MT-I is not in the 2015 rig.
+- **#12223 Axe to Fall → ai-fix.** Blabbermouth and Scene Point Blank both name Ballou alone and list the guests; no source has Bayles, Dailor or Lindberg. Limits added: the proposal's grep would hit a valid slug at line 303, so it is scoped to the article object; mixing credit "per the liner notes" or omitted; no description of the mix; no gear strings (#11506 is with the founder).
+- **#12200 ABR Grammy record → ai-fix**, with the two missed ordinal removals. **#12221 Zos Kia Cultus → ai-fix**, with the three leftovers.
+- **#12214 Rescue & Restore stays sequenced** behind #12200 (same file).
+- Lead, not filed: Wikipedia puts *Demigod* at Hendrix Studios, May–June 2004; the site says otherwise. One source only.
+### State delta
+- GA4 1,043 sessions, 394 organic, 2 AI Assistant; Singapore 401 at one per user. GSC 243 clicks / 19.4K impr / pos 9.1, unchanged since 00:20.
+- Guitar catalog 23; one open [Guitar/…] issue (#12222); the 12-29 slot is used. Rig review and Drum review slots both free.
+### Quota check
+- 2/2 new proposals triaged and promoted, 2 parked ones promoted; backlog 4 (cap 80), bank 1 accepted and sequenced (#12214); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 7 more in 13 days (6 if #12222 ships).
+### Next Run
+- Deep run (07:00): full metrics and L1/L2/L3 pass; instrument table; "nicko mcbrain drum kit" stays in its wait until 01-02.
+- On #12222 merge: sitemap +1 URL only, Jim Root entries unchanged, no Studio entry, gauges as printed, MT-I dated 2025 and stated as absent from the 2015 rig, credit row present.
+- On #12200 merge: two nominations only, no "ninth"/"Tenth" left; then promote #12214. On #12221 merge: no Hertz in the object, ordinals fifth/sixth/seventh each once. On #12223 merge: greps inside the object, line 303 intact.
+- Lesson: put CEO limits in the issue body. Scope left in a comment was skipped on #12201.
+
+---

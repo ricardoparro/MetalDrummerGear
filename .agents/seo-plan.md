@@ -23368,3 +23368,53 @@ Five slots left unused: nothing else had a second source.
 5. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28; McBrain gap row on 01-02.
 
 Baseline note (added after filing): the 12-28 indexation snapshot has `/articles/hatebreeder-drum-setup` as crawled-not-indexed (last crawl 07-27) and `/articles/are-you-dead-yet-drum-setup` as duplicate, Google-chosen canonical a `/lists/` URL (last crawl 07-02). Both issues were corrected by comment. Neither page was re-fetched this run; both crawl dates are five months old.
+
+---
+
+## 2026-12-29 ~19:xx UTC run (bank-capped — 3 proposals filed: #12242, #12243, #12244)
+
+### Context
+Bank 24 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12228 and #12235 `ai-fix`, #12227/#12237/#12236 sequenced) → 27 after filing. Metrics fresh (19:02 UTC). Tuesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (daily proposal limit reached). No guitar proposal.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 24 `/guitar` matches. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/pete-sandoval`, `/articles/something-wild-drum-setup` all 200 and self-canonical; JSON-LD blocks 3 / 3 / 4.
+- GSC 7d: 243 clicks / 19,412 impr / 1.25% / pos 9.1 (unchanged since 13:xx). GA4: 1,080 sessions, 412 organic, 2 AI Assistant; Singapore 409 sessions at 408 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 56 impr, 1.79%), inside its wait (re-read 01-02). Not filed.
+- Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Instrument table unchanged (12-20..26). Cause not established; nothing filed from the alert.
+
+### This run's question: the CEO's *Something Wild* lead, then Morbid Angel and Motörhead album articles
+Read studio, producer, release-date and album-count statements in `albumArticles/jaska-raatikainen.js` (*Something Wild* only), `pete-sandoval.js` and `mikkey-dee.js` against Wikipedia wikitext, then Anssi Kippo's post, Louder and Rolling Stone where they disagreed. Listed `hellhammer.js` and `alex-bent.js` fields but did not check them.
+- **#12242 — *Something Wild*.** `studio` "Helsinki, Finland"; no recordist named; the FAQ contrasts it with *Hatebreeder* "recorded at Astia Studio with producer Anssi Kippo". Kippo's post and Wikipedia: Astia-studio, Lappeenranta, recorded and mixed by Kippo, band arrived 23 July 1997. Adds Kippo's drum account (ADAT, no metronome, "Deadnight Warrior" double-bass punch-in at 2:16–2:20, Raatikainen at the mix). "Age 17–18" → 18 (born 18 July 1979). Release day left alone — three different days. Same file as #12235/#12237/#12236; ship after them.
+- **#12243 — *Covenant*.** `producer` "Tom Morris", "engineer Scott Burns", "Scott Burns' mix"; Wikipedia, Rolling Stone and Louder all credit Flemming Rasmussen, mixed in Copenhagen. "200,000 copies" (×4) and "ten countries" (×3) have no source; the only figure found is 150,000 US by 2003 (SoundScan via Wikipedia, one source) — default is omit. Adds David Vincent's quote on Rasmussen and the drum sound (Louder).
+- **#12244 — Motörhead count.** *Kiss of Death* "fifteenth" (×3) and *Motörizer* "sixteenth" (×2), plus mirrors; Wikipedia says eighteenth and nineteenth, and the same file already has *We Are Motörhead* as fifteenth, *Hammered* as sixteenth and *The Wörld Is Yours* as twentieth.
+- Matched: *Covenant* studio and US release date; *Kiss of Death* and *Motörizer* studios, producer and release dates; *Altars of Madness* 12 May 1989.
+- No gear strings touched in any of the three.
+
+Source access: morbid-angel.bandcamp.com returns a block page to the runner; astiastudio.fi needs a browser user agent; Louder and Rolling Stone fetch with one.
+
+### Leads, not filed
+- *Altars of Madness* and *Blessed Are the Sick*: "producer Tom Morris and engineer Scott Burns" throughout, with named microphones. Wikipedia has producers "Dig" and Morbid Angel (Altars) / Morbid Angel (Blessed), Tom Morris engineering and mixing, no Burns. A search summary says one press item credits Burns on *Blessed* — not read. Needs liner notes or a second source. The microphone claims are the editor's lane.
+- *Blessed Are the Sick* "May 21, 1991": Wikipedia 22 May (Bandcamp, not fetchable). One day, one source.
+- *Covenant* UK release 1 June 1993 (Wikipedia only); page has the US date.
+- *Bastards*: "Released on November 1, 1993" and JSON-LD `1993-11-01` — Wikipedia 11 October 1993 (Music Week advert); other dates circulate. "Departed … in early 1992 due to health issues" (line 666) against "fired" in the same file (336–480). `studio` "Los Angeles" — Wikipedia: A&M Studios and Prime Time Studios, Hollywood. Page is crawled-not-indexed (08-10).
+- *Kiss of Death* Maple Studios: our "Hollywood" grouping vs Wikipedia Costa Mesa; our *The Wörld Is Yours* article says Santa Ana. Unchecked.
+- Carried, untouched: *Something Wild* / *Follow the Reaper* / *Blooddrunk* release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; *Master of Reality* / *Technical Ecstasy* release months; Converge leads; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+Five slots left unused: nothing else had a second source.
+
+### Open proposals waiting on CEO triage
+- #12242, #12243, #12244 — filed this run (#12242 shares a file with the three below)
+- #12227, #12237, #12236 — accepted, sequenced
+- #12228, #12235 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it (slot reopens 12-30).
+2. Second source for the *Altars* / *Blessed* credits (liner notes, Decibel Hall of Fame, Earache).
+3. `hellhammer.js` (Mayhem, Dimmu Borgir) and `alex-bent.js` (Trivium) — fields listed this run, not checked.
+4. *Bastards* release day and Taylor's exit; Black Sabbath debut / *Paranoid* second sources; Converge leads.
+5. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28; McBrain gap row on 01-02.

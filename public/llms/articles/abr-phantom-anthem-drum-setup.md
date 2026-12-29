@@ -1,6 +1,6 @@
 # August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017)
 
-> Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals, and the drumming that earned a Best Metal Performance nomination for 'King of Sorrow' at the 2018 Grammy Awards.
+> Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Grammy-nominated Phantom Anthem (2017). Complete breakdown of the Mapex Black Panther Design Lab kit, Zildjian A Custom and Sabian AAX cymbals. 'Invisible Enemy' was nominated for Best Metal Performance at the 60th Grammy Awards (2018).
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Matt Greiner](/llms/drummers/matt-greiner.md)
@@ -12,13 +12,13 @@
 
 ## Overview
 
-Released on September 15, 2017, August Burns Red's *Phantom Anthem* arrived as one of the most anticipated metalcore records of the year — and delivered a Grammy nomination to prove it. "King of Sorrow," the album's standout track, earned a nod for Best Metal Performance at the 60th Grammy Awards in 2018, marking the highest individual track recognition of ABR's career and confirming Matt Greiner's status as the defining drummer of modern metalcore.
+Released on September 15, 2017, August Burns Red's *Phantom Anthem* arrived as one of the most anticipated metalcore records of the year. Its track "Invisible Enemy" was nominated for Best Metal Performance at the 60th Grammy Awards (2018) — the band's second nomination in the category, after "Identity" (2016).
 
 *Phantom Anthem* occupies a critical position in the August Burns Red discography: the follow-up to *Found in Far Away Places* (2015) — the band's commercial peak and RIAA Gold certification. Where *Found in Far Away Places* closed out Greiner's Pearl era with Meinl Byzance cymbals, *Phantom Anthem* is the first full album cycle built entirely on the new rig he adopted in 2016: Mapex Black Panther Design Lab drums, a DW 9000 Series double pedal, and — for this record specifically — a further cymbal change from Meinl Byzance to a hybrid setup blending Zildjian A Custom and Sabian AAX. The tonal shift on top is audible — brighter, more aggressive at the top end, suited to the album's compressed, punishing production character.
 
 Greiner had left Pearl for the Mapex Black Panther Design Lab kit and DW 9000 Series double pedal in 2016, switching gear specifically for August Burns Red's technically demanding metalcore sets. By the time *Phantom Anthem* was tracked, that new foundation had been road- and studio-tested for over a year. The result is a drum sound that is simultaneously familiar — the tight, articulate Black Panther Design Lab attack that had already replaced the Reference Pure the previous year — and unmistakably 2017: denser, more aggressive at the surface, designed to cut through a production that prioritizes weight above warmth.
 
-"King of Sorrow," the Grammy-nominated track, showcases Greiner's complete technical vocabulary: blast beat sequences that resolve into locked groove patterns, ghost note density that adds textural complexity beneath heavy riff sections, and the odd-meter facility that has distinguished his playing across the entire ABR catalog. The Grammy nomination was not a surprise to anyone who had followed his development from *Messengers* (2007) through *Leveler* (2011) to this point.
+"King of Sorrow" showcases Greiner's complete technical vocabulary: blast beat sequences that resolve into locked groove patterns, ghost note density that adds textural complexity beneath heavy riff sections, and the odd-meter facility that has distinguished his playing across the entire ABR catalog.
 
 ## Gear Breakdown
 
@@ -59,20 +59,20 @@ The overall cymbal shift from Byzance to Zildjian A Custom / Sabian AAX reflects
 
 ## Phantom Anthem: Grammy Recognition on the New Mapex Setup
 
-*Phantom Anthem* (2017) is the album that brought August Burns Red their most significant individual track recognition — a Grammy nomination for "King of Sorrow" at the 60th Grammy Awards. For Matt Greiner, it validated what the metalcore community had recognized for years: that his approach — jazz-informed musicality applied to aggressive music, lever-driven double-bass efficiency, ghost note density that adds textural complexity without sacrificing heaviness — was operating at a level that Grammy voters could recognize as exceptional.
+*Phantom Anthem* (2017) is the album that brought August Burns Red their second Grammy nomination: "Invisible Enemy" was nominated for Best Metal Performance at the 60th Grammy Awards (2018). For Matt Greiner, the record is a showcase of his approach — jazz-informed musicality applied to aggressive music, lever-driven double-bass efficiency, ghost note density that adds textural complexity without sacrificing heaviness.
 
 The Mapex Black Panther Design Lab / Zildjian A Custom + Sabian AAX / DW 9000 Series setup that powered *Phantom Anthem* represents the first full album cycle on the gear Greiner switched to in 2016, after leaving Pearl. The foundational choices — shell construction, pedal mechanism, stick spec — had already stabilized on the new brands. The cymbal evolution to Zildjian A Custom brought a brighter, more aggressive surface voice on top, suited to *Phantom Anthem*'s production character while maintaining the precision that Greiner's technical approach demands.
 
 **For Drummers Studying Phantom Anthem:**
-Begin with "King of Sorrow." Study the blast-to-groove transitions — the moment where a blast beat sequence locks into a groove pattern is Greiner's most recognizable compositional signature, and *Phantom Anthem* contains refined versions. Note the ghost note integration beneath the melodic sections: those subtle dynamics are what earned Grammy attention, because they demonstrate musicality inside aggression. Then examine how the Zildjian A Custom hi-hats' fast response enables the open/closed pattern variations that add rhythmic texture throughout the track.
+Begin with "King of Sorrow." Study the blast-to-groove transitions — the moment where a blast beat sequence locks into a groove pattern is Greiner's most recognizable compositional signature, and *Phantom Anthem* contains refined versions. Note the ghost note integration beneath the melodic sections: those subtle dynamics demonstrate musicality inside aggression. Then examine how the Zildjian A Custom hi-hats' fast response enables the open/closed pattern variations that add rhythmic texture throughout the track.
 
 **The ABR Arc:**
-*Phantom Anthem* fills the 2017 position in the complete August Burns Red drum story. Trace it: [Leveler (2011)](/articles/leveler-drum-setup) established the Pearl Reference era. [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) closed out the Pearl Reference Pure era. *Phantom Anthem* (2017) opens on the Mapex Black Panther Design Lab setup Greiner adopted in 2016, paired with a brighter cymbal voice, and earned the Grammy nomination. For the full arc including Greiner's current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
+*Phantom Anthem* fills the 2017 position in the complete August Burns Red drum story. Trace it: [Leveler (2011)](/articles/leveler-drum-setup) established the Pearl Reference era. [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) closed out the Pearl Reference Pure era. *Phantom Anthem* (2017) opens on the Mapex Black Panther Design Lab setup Greiner adopted in 2016, paired with a brighter cymbal voice. For the full arc including Greiner's current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
 
 ## Key Facts
 
 - Released September 15, 2017 on Fearless Records — follow-up to Found in Far Away Places (2015)
-- "King of Sorrow" nominated for Best Metal Performance at the 60th Grammy Awards (2018) — highest single-track recognition in ABR's career
+- "Invisible Enemy" nominated for Best Metal Performance at the 60th Grammy Awards (2018)
 - Matt Greiner switched from Meinl Byzance to Zildjian A Custom / Sabian AAX — a brighter, more aggressive cymbal voice for the album's denser production
 - Mapex Black Panther Design Lab kit and DW 9000 Series double pedal, both adopted in the 2016 switch from Pearl, carried the entire Phantom Anthem cycle
 - Mapex Black Panther Design Lab — the kit Greiner switched to in 2016 after leaving Pearl, now settled as his foundational shell choice
@@ -90,7 +90,7 @@ A: On *Phantom Anthem* (2017), Matt Greiner switched from Meinl Byzance to a hyb
 
 **Q: Was Phantom Anthem Grammy-nominated?**
 
-A: Yes. "King of Sorrow" from *Phantom Anthem* (2017) was nominated for Best Metal Performance at the 60th Grammy Awards in January 2018 — the highest single-track recognition of August Burns Red's career. Matt Greiner's drumming on the track — blast sequences, ghost note layers, and blast-to-groove transitions executed on the Mapex Black Panther Design Lab kit — was a central factor in what made the track Grammy-eligible.
+A: Yes — one track was. "Invisible Enemy" from *Phantom Anthem* (2017) was nominated for Best Metal Performance at the 60th Grammy Awards (2018). It is one of August Burns Red's two Grammy nominations; the other is "Identity" (2016).
 
 **Q: What tuning does Matt Greiner use on Phantom Anthem?**
 
@@ -98,7 +98,7 @@ A: Greiner tunes his Mapex Black Panther maple snare at medium tension — warmt
 
 **Q: How does Phantom Anthem fit in the August Burns Red discography?**
 
-A: *Phantom Anthem* (2017) follows *Found in Far Away Places* (2015) — ABR's Gold-certified commercial peak. It's the album that earned ABR's highest Grammy recognition with "King of Sorrow" (Best Metal Performance nomination, 2018). Greiner's switch from Pearl to Mapex Black Panther Design Lab and DW 9000 Series in 2016 was already settled by this point, while the cymbal shift to Zildjian A Custom / Sabian AAX marks the key sonic evolution for this album. See the full ABR arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → Phantom Anthem (2017).
+A: *Phantom Anthem* (2017) follows *Found in Far Away Places* (2015) — ABR's Gold-certified commercial peak. Its track "Invisible Enemy" was nominated for Best Metal Performance at the 60th Grammy Awards (2018). Greiner's switch from Pearl to Mapex Black Panther Design Lab and DW 9000 Series in 2016 was already settled by this point, while the cymbal shift to Zildjian A Custom / Sabian AAX marks the key sonic evolution for this album. See the full ABR arc: [Leveler (2011)](/articles/leveler-drum-setup) → [Found in Far Away Places (2015)](/articles/found-in-far-away-places-drum-setup) → Phantom Anthem (2017).
 
 ## Related Articles
 
@@ -114,4 +114,4 @@ A: *Phantom Anthem* (2017) follows *Found in Far Away Places* (2015) — ABR's G
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7123,7 +7123,7 @@ In his Sabian artist profile Turner names **Chris Coleman** and **Jojo Mayer** a
         title: 'Overview',
         content: `Matt Greiner (born October 28, 1985, in Lancaster, Pennsylvania) is an American drummer and founding member of metalcore band August Burns Red. Since the band's formation in 2003, Greiner has established himself as one of the most innovative and influential drummers in the metalcore genre, known for his complex patterns, powerful playing, and creative use of dynamics.
 
-His work with August Burns Red has earned a Grammy nomination and widespread critical acclaim. Greiner is also known for his Pearl signature snare drum and his contributions to drum education through clinics and social media content. His approach combines technical proficiency with musicality, influencing countless drummers in the heavy music scene.`
+His work with August Burns Red has earned two Grammy nominations and widespread critical acclaim. Greiner is also known for his Pearl signature snare drum and his contributions to drum education through clinics and social media content. His approach combines technical proficiency with musicality, influencing countless drummers in the heavy music scene.`
       },
       careerHighlights: {
         title: 'Career Highlights',
@@ -7133,10 +7133,10 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
           { year: '2007', event: 'Released "Messengers," establishing ABR as metalcore leaders' },
           { year: '2009', event: 'Released "Constellations," reaching #24 on Billboard 200' },
           { year: '2011', event: 'Released "Leveler," reaching #11 on Billboard 200' },
-          { year: '2015', event: 'Released "Found in Far Away Places," Grammy-nominated' },
+          { year: '2015', event: 'Released "Found in Far Away Places"; "Identity" later nominated for Best Metal Performance (58th Grammy Awards, 2016)' },
           { year: '2017', event: 'Received Pearl Drums Matt Greiner Signature Snare' },
+          { year: '2018', event: '"Invisible Enemy" nominated for Best Metal Performance (60th Grammy Awards)' },
           { year: '2020', event: 'Released "Guardians," reaching #9 on Billboard 200' },
-          { year: '2020', event: 'Grammy nomination for Best Metal Performance ("Defender")' },
           { year: '2023', event: 'Released "Death Below" to critical acclaim' }
         ]
       },
@@ -7166,8 +7166,8 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
           { name: 'August Burns Red - Leveler', year: 2011, label: 'Solid State', note: '#11 Billboard 200' },
           { name: 'August Burns Red - Rescue & Restore', year: 2013, label: 'Solid State', note: '#9 Billboard 200' },
           { name: 'August Burns Red - Found in Far Away Places', year: 2015, label: 'Fearless', note: 'Grammy nominated' },
-          { name: 'August Burns Red - Phantom Anthem', year: 2017, label: 'Fearless', note: '#10 Billboard 200' },
-          { name: 'August Burns Red - Guardians', year: 2020, label: 'Fearless', note: 'Grammy nominated' },
+          { name: 'August Burns Red - Phantom Anthem', year: 2017, label: 'Fearless', note: '#10 Billboard 200; "Invisible Enemy" Grammy nominated' },
+          { name: 'August Burns Red - Guardians', year: 2020, label: 'Fearless' },
           { name: 'August Burns Red - Death Below', year: 2023, label: 'SharpTone', note: '' },
           { name: 'August Burns Red - Season of Surrender', year: 2026, label: 'Fearless', note: '' }
         ],
@@ -7199,7 +7199,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
         items: [
           'Born and raised in Lancaster, Pennsylvania (Amish Country)',
           'August Burns Red is known for their elaborate Christmas albums and shows',
-          'Grammy nomination for Best Metal Performance for "Defender" (2020)',
+          'Two Grammy nominations for Best Metal Performance: "Identity" (2016) and "Invisible Enemy" (2018)',
           'The band has released multiple critically acclaimed Christmas albums',
           'Known for his Christian faith, which influences the band\'s lyrics',
           'Before his 2016 switch to Mapex, his Pearl signature snare was designed for cutting through dense guitar mixes',
@@ -7218,7 +7218,7 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
           { q: 'What sticks does Matt Greiner use?', a: 'Matt Greiner plays his own Vic Firth Matt Greiner Signature drumsticks.' },
           { q: 'What bass drum pedal does Matt Greiner use?', a: 'Greiner drives August Burns Red\'s double bass lines with a DW 9000 Series double pedal.' },
           { q: 'What drumheads does Matt Greiner use?', a: 'Matt Greiner uses Evans G2 and EMAD2 drumheads.' },
-          { q: 'Has August Burns Red won a Grammy?', a: 'August Burns Red has received multiple Grammy nominations but has not yet won. They were nominated for Best Metal Performance in 2016 and 2020.' },
+          { q: 'Has August Burns Red won a Grammy?', a: 'No. August Burns Red has two nominations for Best Metal Performance — "Identity" (2016) and "Invisible Enemy" (2018) — and no win.' },
           { q: 'How long has Matt Greiner been in August Burns Red?', a: 'Matt Greiner co-founded August Burns Red in 2003 and has been their drummer for over 20 years.' }
         ]
       },

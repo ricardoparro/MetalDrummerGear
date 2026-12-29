@@ -26,7 +26,7 @@ August Burns Red's Matt Greiner vs Animals as Leaders' Matt Garstka. Grammy-nomi
 
 ## Playing Style
 
-Matt Greiner co-founded metalcore band August Burns Red in 2003 and has been its drummer for over two decades, driving Grammy-nominated records including "Found in Far Away Places" (2015) and "Guardians" (2020) with a jazz-influenced approach to metalcore rhythm. Matt Garstka joined instrumental progressive metal band Animals as Leaders in 2012, replacing Navene Koperweis, and brought Berklee-trained jazz-fusion sophistication and virtuosic polyrhythmic technique to the band's djent-influenced sound on "The Joy of Motion" (2014) and "The Madness of Many" (2016).
+Matt Greiner co-founded metalcore band August Burns Red in 2003 and has been its drummer for over two decades, driving Grammy-nominated records including "Found in Far Away Places" (2015) and "Phantom Anthem" (2017) with a jazz-influenced approach to metalcore rhythm. Matt Garstka joined instrumental progressive metal band Animals as Leaders in 2012, replacing Navene Koperweis, and brought Berklee-trained jazz-fusion sophistication and virtuosic polyrhythmic technique to the band's djent-influenced sound on "The Joy of Motion" (2014) and "The Madness of Many" (2016).
 
 ## Technique
 
@@ -50,7 +50,7 @@ Matt Greiner and Matt Garstka are the two defining polyrhythm voices of their re
 A: Both are considered among modern heavy music's most technical drummers. Matt Greiner (August Burns Red) weaves jazz-influenced dynamics and odd time signatures into Grammy-nominated metalcore. Matt Garstka (Animals as Leaders) brings Berklee-trained, jazz-fusion polyrhythmic phrasing and ghost-note density to instrumental progressive metal. They are technical in different genres — metalcore songwriting vs instrumental polyrhythm.
 
 **Q: Has August Burns Red or Animals as Leaders won a Grammy?**
-A: Neither band has won a Grammy. August Burns Red, featuring Matt Greiner, received Grammy nominations for Best Metal Performance in 2016 and 2020. Animals as Leaders, featuring Matt Garstka, has not received a Grammy nomination.
+A: Neither band has won a Grammy. August Burns Red, featuring Matt Greiner, received Grammy nominations for Best Metal Performance in 2016 and 2018. Animals as Leaders, featuring Matt Garstka, has not received a Grammy nomination.
 
 **Q: What gear do Matt Greiner and Matt Garstka use?**
 A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 cymbals, driven by a DW 9000 Series double pedal. Matt Garstka plays a Pearl Masterworks Maple kit and Meinl Byzance cymbals, powered by a Tama Speed Cobra 910 double pedal.
@@ -67,4 +67,4 @@ A: Matt Greiner co-founded and has drummed for metalcore band August Burns Red s
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

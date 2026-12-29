@@ -53,7 +53,7 @@ A: Nick Augusto (Trivium, 2010-2014) plays fast, aggressive, thrash-driven metal
 A: Nick Augusto played a Pearl Reference Pure kit with a Pearl snare (specific model not independently verified) and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal. Matt Greiner also plays a Mapex Black Panther Design Lab kit, paired with his own Mapex Black Panther 14"x5.5" Maple snare, Paiste Formula 602 cymbals, and his own Vic Firth signature sticks.
 
 **Q: What bands are Nick Augusto and Matt Greiner known for?**
-A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Matt Greiner co-founded August Burns Red in 2003 and remains the band's drummer, recording Grammy-nominated albums including "Found in Far Away Places" (2015) and "Guardians" (2020).
+A: Nick Augusto drummed for Trivium from 2010 to 2014, recording "In Waves" (2011) and "Vengeance Falls" (2013). Matt Greiner co-founded August Burns Red in 2003 and remains the band's drummer, recording Grammy-nominated albums including "Found in Far Away Places" (2015) and "Phantom Anthem" (2017).
 
 **Q: Does Matt Greiner have a signature snare drum?**
 A: Yes — Pearl released the Matt Greiner Signature Snare in 2017, a 14"x6" steel-shell drum tied to his earlier Reference Pure-era Pearl setup. Since his 2016 switch to Mapex, his main snare has been a Mapex Black Panther 14"x5.5" Maple.
@@ -67,4 +67,4 @@ A: Yes — Pearl released the Matt Greiner Signature Snare in 2017, a 14"x6" ste
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

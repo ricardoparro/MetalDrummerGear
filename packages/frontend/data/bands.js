@@ -2443,7 +2443,7 @@ export const bands = {
       { title: "Phantom Anthem", year: 2017, drummer: "matt-greiner" },
       { title: "Guardians", year: 2020, drummer: "matt-greiner" },
       { title: "Death Below", year: 2023, drummer: "matt-greiner" },
-      { title: "Season of Surrender", year: 2026, drummer: "matt-greiner", notes: "Tenth studio album" }
+      { title: "Season of Surrender", year: 2026, drummer: "matt-greiner" }
     ],
     relatedBands: [],
     sameAs: [

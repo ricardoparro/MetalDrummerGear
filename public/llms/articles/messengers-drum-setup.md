@@ -98,7 +98,7 @@ A: Matt Greiner's setup evolved gradually between *Messengers* (2007) and *Level
 
 **Q: What cymbals does Matt Greiner use?**
 
-A: Matt Greiner's cymbal setup reflects one continuous Meinl relationship that has deepened over time. On *Messengers* (2007), he played a still-developing Meinl setup with no specific named series documented. By *Leveler* (2011), that relationship had solidified into the named Meinl Byzance series, bringing more defined tonal complexity to the Grammy-nominated record — the same Byzance series that carried through his current setup. The cymbal evolution from an unnamed early Meinl setup to the fully solidified Byzance series mirrors both his own maturing endorsement relationship and August Burns Red's evolving sonic identity. For his current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
+A: Matt Greiner's cymbal setup reflects one continuous Meinl relationship that has deepened over time. On *Messengers* (2007), he played a still-developing Meinl setup with no specific named series documented. By *Leveler* (2011), that relationship had solidified into the named Meinl Byzance series, bringing more defined tonal complexity to the record — the same Byzance series that carried through his current setup. The cymbal evolution from an unnamed early Meinl setup to the fully solidified Byzance series mirrors both his own maturing endorsement relationship and August Burns Red's evolving sonic identity. For his current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
 
 **Q: What makes Matt Greiner's drumming on Messengers significant?**
 
@@ -118,4 +118,4 @@ A: *Messengers* (2007) was the record that introduced Matt Greiner's blast-to-gr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*

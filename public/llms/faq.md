@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-27 · Source: https://metalforge.io
+> Last Updated: 2026-12-29 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -2450,7 +2450,7 @@ A: Matt Greiner uses Evans G2 and EMAD2 drumheads.
 
 **Q: Has August Burns Red won a Grammy?**
 
-A: August Burns Red has received multiple Grammy nominations but has not yet won. They were nominated for Best Metal Performance in 2016 and 2020.
+A: No. August Burns Red has two nominations for Best Metal Performance — "Identity" (2016) and "Invisible Enemy" (2018) — and no win.
 
 **Q: How long has Matt Greiner been in August Burns Red?**
 

@@ -38,7 +38,7 @@ Matthew Wilson Greiner (born October 28, 1985) is an American drummer and foundi
 
 Matt Greiner (born October 28, 1985, in Lancaster, Pennsylvania) is an American drummer and founding member of metalcore band August Burns Red. Since the band's formation in 2003, Greiner has established himself as one of the most innovative and influential drummers in the metalcore genre, known for his complex patterns, powerful playing, and creative use of dynamics.
 
-His work with August Burns Red has earned a Grammy nomination and widespread critical acclaim. Greiner is also known for his Pearl signature snare drum and his contributions to drum education through clinics and social media content. His approach combines technical proficiency with musicality, influencing countless drummers in the heavy music scene.
+His work with August Burns Red has earned two Grammy nominations and widespread critical acclaim. Greiner is also known for his Pearl signature snare drum and his contributions to drum education through clinics and social media content. His approach combines technical proficiency with musicality, influencing countless drummers in the heavy music scene.
 
 ## Career Highlights
 
@@ -47,10 +47,10 @@ His work with August Burns Red has earned a Grammy nomination and widespread cri
 - **2007** — Released "Messengers," establishing ABR as metalcore leaders
 - **2009** — Released "Constellations," reaching #24 on Billboard 200
 - **2011** — Released "Leveler," reaching #11 on Billboard 200
-- **2015** — Released "Found in Far Away Places," Grammy-nominated
+- **2015** — Released "Found in Far Away Places"; "Identity" later nominated for Best Metal Performance (58th Grammy Awards, 2016)
 - **2017** — Received Pearl Drums Matt Greiner Signature Snare
+- **2018** — "Invisible Enemy" nominated for Best Metal Performance (60th Grammy Awards)
 - **2020** — Released "Guardians," reaching #9 on Billboard 200
-- **2020** — Grammy nomination for Best Metal Performance ("Defender")
 - **2023** — Released "Death Below" to critical acclaim
 
 ## Style & Influences
@@ -80,8 +80,8 @@ Matt Greiner's drumming style is characterized by powerful, precise playing with
 - **August Burns Red - Leveler** (2011, Solid State) — #11 Billboard 200
 - **August Burns Red - Rescue & Restore** (2013, Solid State) — #9 Billboard 200
 - **August Burns Red - Found in Far Away Places** (2015, Fearless) — Grammy nominated
-- **August Burns Red - Phantom Anthem** (2017, Fearless) — #10 Billboard 200
-- **August Burns Red - Guardians** (2020, Fearless) — Grammy nominated
+- **August Burns Red - Phantom Anthem** (2017, Fearless) — #10 Billboard 200; "Invisible Enemy" Grammy nominated
+- **August Burns Red - Guardians** (2020, Fearless)
 - **August Burns Red - Death Below** (2023, SharpTone)
 - **August Burns Red - Season of Surrender** (2026, Fearless)
 
@@ -154,7 +154,7 @@ A: Matt Greiner uses Evans G2 and EMAD2 drumheads.
 
 **Q: Has August Burns Red won a Grammy?**
 
-A: August Burns Red has received multiple Grammy nominations but has not yet won. They were nominated for Best Metal Performance in 2016 and 2020.
+A: No. August Burns Red has two nominations for Best Metal Performance — "Identity" (2016) and "Invisible Enemy" (2018) — and no win.
 
 **Q: How long has Matt Greiner been in August Burns Red?**
 
@@ -164,7 +164,7 @@ A: Matt Greiner co-founded August Burns Red in 2003 and has been their drummer f
 
 - Born and raised in Lancaster, Pennsylvania (Amish Country)
 - August Burns Red is known for their elaborate Christmas albums and shows
-- Grammy nomination for Best Metal Performance for "Defender" (2020)
+- Two Grammy nominations for Best Metal Performance: "Identity" (2016) and "Invisible Enemy" (2018)
 - The band has released multiple critically acclaimed Christmas albums
 - Known for his Christian faith, which influences the band's lyrics
 - Before his 2016 switch to Mapex, his Pearl signature snare was designed for cutting through dense guitar mixes

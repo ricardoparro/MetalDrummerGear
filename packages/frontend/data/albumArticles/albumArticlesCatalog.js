@@ -6396,10 +6396,10 @@ export const ALBUM_ARTICLES_META = {
     "relatedDrummers": [
       32
     ],
-    "year": 2014,
+    "year": 2013,
     "genre": "Metalcore",
-    "title": "Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2014 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Rescue & Restore (2014). Complete breakdown of the Pearl Reference Pure kit, Meinl Byzance cymbals, Pearl Demon Drive pedals, and the modern, hometown-recorded sound of metalcore's most musical drummer.",
+    "title": "Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2013 Album",
+    "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used to record August Burns Red's Rescue & Restore (2013). Complete breakdown of the Pearl Reference Pure kit, Meinl Byzance cymbals, Pearl Demon Drive pedals, and the modern, hometown-recorded sound of metalcore's most musical drummer.",
     "ogImage": "/images/albums/rescue-and-restore-drums.webp",
     "datePublished": "2026-06-26",
     "dateModified": "2026-12-29",

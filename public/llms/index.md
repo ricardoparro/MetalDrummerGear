@@ -392,7 +392,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Leveler Drum Setup: Matt Greiner's Gear on August Burns Red's 2011 Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/leveler-drum-setup.md) |
 | Thrill Seeker Drum Setup: Matt Greiner's Gear on August Burns Red's 2005 Debut | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/thrill-seeker-drum-setup.md) |
 | Messengers Drum Setup: Matt Greiner's Gear on August Burns Red's 2007 Breakthrough Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/messengers-drum-setup.md) |
-| Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2014 Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/rescue-and-restore-drum-setup.md) |
+| Rescue & Restore Drum Setup: Matt Greiner's Gear on August Burns Red's 2013 Album | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/rescue-and-restore-drum-setup.md) |
 | August Burns Red 'Phantom Anthem' Drum Setup (Matt Greiner, 2017) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/abr-phantom-anthem-drum-setup.md) |
 | August Burns Red 'Guardians' Drum Setup (Matt Greiner, 2020) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/guardians-drum-setup.md) |
 | August Burns Red 'Death Below' Drum Setup (Matt Greiner, 2023) | Matt Greiner | [Markdown](https://metalforge.io/llms/articles/death-below-drum-setup.md) |

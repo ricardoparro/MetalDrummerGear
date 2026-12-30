@@ -9579,7 +9579,7 @@ export const ALBUM_ARTICLES_META = {
     "year": 2005,
     "genre": "Heavy Metal / Metalcore",
     "title": "City of Evil Drum Setup — The Rev's Pearl Masters MCX on A7X's Breakthrough Album (2005)",
-    "description": "Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the Grammy-nominated technical drumming that defined The Rev's legacy.",
+    "description": "Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the technical drumming that defined The Rev's legacy.",
     "ogImage": "/images/albums/city-of-evil-drums.webp",
     "datePublished": "2026-06-27",
     "dateModified": "2026-12-30",

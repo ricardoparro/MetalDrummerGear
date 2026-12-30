@@ -1,6 +1,6 @@
 # City of Evil Drum Setup — The Rev's Pearl Masters MCX on A7X's Breakthrough Album (2005)
 
-> Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the Grammy-nominated technical drumming that defined The Rev's legacy.
+> Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the technical drumming that defined The Rev's legacy.
 
 **Type:** Album Drum Setup
 **Drummer(s):** The Rev
@@ -16,7 +16,7 @@ Released on June 7, 2005, *City of Evil* is Avenged Sevenfold's third studio alb
 
 The Rev's approach on *City of Evil* is singular. He fused jazz-influenced fill vocabulary — unexpected rhythmic placements, melodic tom patterns, unconventional accent structures — with the physical demands of heavy metal at arena-caliber production values. Songs like "Beast and the Harlot," "Bat Country," "Seize the Day," and "M.I.A." require a drummer who can switch between technical complexity and anthemic drive within a single arrangement, sustaining both registers with equal conviction. The Rev delivered that across every track on the album.
 
-*City of Evil* debuted at #30 on the Billboard 200, then climbed steadily via touring to achieve Platinum certification in the United States. The Grammy-nominated single "Beast and the Harlot" received a nomination for Best Hard Rock Performance at the 48th Grammy Awards (2006) — a mainstream recognition that confirmed the album's cultural reach. In the UK, the album peaked at #63.
+*City of Evil* debuted at #30 on the Billboard 200, then climbed steadily via touring to achieve Platinum certification in the United States. In the UK, the album peaked at #63.
 
 The Rev's gear for *City of Evil* centered on a **Pearl Masters MCX** shell kit — his signature setup during this period — paired with **Zildjian A Custom** cymbals, a combination he would use throughout A7X's peak creative era. This article documents every component of that setup, the recording context at The Hobby Shop in Los Angeles and Ocean Way in Hollywood, and what The Rev's performance on *City of Evil* means in the broader story of modern heavy metal drumming.
 
@@ -65,14 +65,13 @@ His crash configuration — 16", 18", and 19" A Custom crashes — gave him a gr
 
 *City of Evil* is the album where The Rev stepped fully into the mainstream spotlight — and it remains the most important document of his artistry as a drummer, songwriter, and musician. The Pearl Masters MCX kit, the Zildjian A Custom cymbals, and the jazz-influenced vocabulary he deployed across ten tracks of arena-scale hard rock represent one of the most distinctive drumming identities in modern heavy metal.
 
-The Grammy nomination for "Beast and the Harlot," the Platinum certification, the UK charting, and the sustained cultural presence of the album in the years since The Rev's death in December 2009 are all evidence of *City of Evil*'s significance. But the more important evidence is in the music itself: the precision and musicality of The Rev's playing, the way his fills function as composed melodic events rather than reflexive technical exercises, and the ease with which he moved between the album's various registers — from the technical aggression of "M.I.A." to the restrained emotion of "Seize the Day."
+The Platinum certification, the UK charting, and the sustained cultural presence of the album in the years since The Rev's death in December 2009 are all evidence of *City of Evil*'s significance. But the more important evidence is in the music itself: the precision and musicality of The Rev's playing, the way his fills function as composed melodic events rather than reflexive technical exercises, and the ease with which he moved between the album's various registers — from the technical aggression of "M.I.A." to the restrained emotion of "Seize the Day."
 
 For the full A7X drummer arc — from The Rev's era through Mike Portnoy's tribute on *Nightmare* to Arin Ilejay's *Hail to the King* — see the [Nightmare drum setup article](/articles/nightmare-drum-setup) and the [Hail to the King drum setup article](/articles/hail-to-the-king-drum-setup). For The Rev's earlier work before the mainstream breakthrough, see the [Avenged Sevenfold band page at MetalForge](/bands/avenged-sevenfold).
 
 ## Key Facts
 
 - A7X's mainstream breakthrough album — US #30 debut, climbed to Platinum via touring; UK #63
-- "Beast and the Harlot" nominated for Grammy Best Hard Rock Performance (48th Grammy Awards, 2006)
 - The Rev's signature Pearl Masters MCX kit + Zildjian A Custom cymbals — his defining gear era
 - The Rev co-wrote most tracks and sang backing/lead vocals throughout — not just a drummer
 - Jazz-influenced fill vocabulary within hard rock/metalcore: what set The Rev apart from contemporaries
@@ -95,10 +94,6 @@ A: The Rev used a Pearl Masters MCX kit on Avenged Sevenfold's City of Evil (200
 **Q: Who played drums on Avenged Sevenfold's City of Evil?**
 
 A: The Rev — Jimmy "The Rev" Sullivan (James Owen Sullivan, 1981–2009) — played drums on Avenged Sevenfold's City of Evil (2005). He was the founding drummer and co-songwriter of Avenged Sevenfold, and City of Evil was his mainstream breakthrough album. The Rev also sang backing and lead vocals throughout the album and contributed to the songwriting on most tracks. He was one of the most technically gifted drummers in mainstream heavy metal — known for jazz-influenced fills, unconventional accent placements, and melodic tom vocabulary unusual for the genre. He died on December 28, 2009, at age 28.
-
-**Q: Was City of Evil Grammy-nominated?**
-
-A: Yes. "Beast and the Harlot" from Avenged Sevenfold's City of Evil (2005) received a Grammy nomination for Best Hard Rock Performance at the 48th Grammy Awards in 2006. It was A7X's first Grammy nomination and confirmed the album's mainstream cultural reach. City of Evil debuted at #30 on the Billboard 200 and achieved Platinum certification in the United States. It peaked at #63 in the UK.
 
 **Q: What cymbals did The Rev play on City of Evil?**
 

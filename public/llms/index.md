@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-29  
+> Last Updated: 2026-12-30  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -326,7 +326,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | What's In Alex Bent's Trivium Arsenal: Complete Gear Breakdown | Alex Bent | [Markdown](https://metalforge.io/llms/articles/whats-in-alex-bents-kit.md) |
 | The Sin and the Sentence Drum Setup: Alex Bent's Trivium Debut (2017) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-sin-and-the-sentence-drum-setup.md) |
 | What the Dead Men Say Drum Setup: Alex Bent's Pandemic-Era Trivium Album (2020) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-what-the-dead-men-say-drum-setup.md) |
-| In the Court of the Dragon Drum Setup: Alex Bent's UK Top-5 Trivium Album (2021) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-in-the-court-of-the-dragon-drum-setup.md) |
+| In the Court of the Dragon Drum Setup: Alex Bent's Third Trivium Album (2021) | Alex Bent | [Markdown](https://metalforge.io/llms/articles/trivium-in-the-court-of-the-dragon-drum-setup.md) |
 | My Arms, Your Hearse Drum Setup: Martin Lopez's Opeth Debut (1998) | Martin Lopez | [Markdown](https://metalforge.io/llms/articles/my-arms-your-hearse-drum-setup.md) |
 | Still Life Drum Setup: Martin Lopez Establishes His Opeth Voice | Martin Lopez | [Markdown](https://metalforge.io/llms/articles/still-life-drum-setup.md) |
 | Blackwater Park Drum Setup: Martin Lopez's Opeth Masterpiece | Martin Lopez | [Markdown](https://metalforge.io/llms/articles/blackwater-park-drum-setup.md) |

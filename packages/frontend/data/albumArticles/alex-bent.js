@@ -670,10 +670,10 @@ export const articles = {
     "producer": "Josh Wilbur",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
-    "title": "In the Court of the Dragon Drum Setup: Alex Bent's UK Top-5 Trivium Album (2021)",
-    "description": "Complete gear breakdown for Alex Bent's drum setup on Trivium's In the Court of the Dragon (2021). Tama Starclassic Maple kit, Zildjian K Custom Hybrid cymbals, and the progressive songwriting behind the band's UK #4 studio album.",
+    "title": "In the Court of the Dragon Drum Setup: Alex Bent's Third Trivium Album (2021)",
+    "description": "Complete gear breakdown for Alex Bent's drum setup on Trivium's In the Court of the Dragon (2021). Tama Starclassic Maple kit, Zildjian K Custom Hybrid cymbals, and the progressive songwriting behind Trivium's tenth studio album.",
     "seoKeywords": [
       "trivium in the court of the dragon drum setup",
       "alex bent drum kit 2021",
@@ -684,12 +684,12 @@ export const articles = {
     "ogImage": "/images/drummers/alex-bent.webp",
     "intro": {
       "title": "Trivium's Most Progressive Statement Yet",
-      "content": "\"In the Court of the Dragon,\" released October 8, 2021 on Roadrunner Records, is Trivium's tenth studio album and Alex Bent's third full recording with the band. Produced once again by Josh Wilbur and recorded at Full Sail University in Orlando in the fall of 2020, the album pushed the progressive ambitions of \"What the Dead Men Say\" even further, built around longer, more structurally complex songs than anything the band had released since \"Shogun\" (2008).\n\nThe album opens with the instrumental \"X\" before launching into the nearly eight-minute title track, followed by songs like \"Feast of Fire,\" \"A Crisis of Revelation,\" and the multi-part closer \"The Phalanx.\" Commercially, it was one of Trivium's strongest chart performances in years, peaking at #4 on the UK Albums Chart — the band's best UK showing since \"Shogun\" in 2008.\n\nFor Bent, the album's structural ambition demanded the widest dynamic and technical range of his Trivium tenure to that point: extended instrumental builds, tempo shifts within songs, and the kind of compositional complexity that echoed the progressive death metal he'd come from before joining the band. His gear, by contrast, stayed almost entirely unchanged — the same Tama Starclassic Maple and Zildjian K Custom Hybrid setup he'd used since his 2017 debut, proof that a stable rig can still deliver a drummer's most demanding performance.\n\nThis article breaks down the drum setup behind Trivium's most progressive record in over a decade.",
+      "content": "\"In the Court of the Dragon,\" released October 8, 2021 on Roadrunner Records, is Trivium's tenth studio album and Alex Bent's third full recording with the band. Produced once again by Josh Wilbur and recorded at Full Sail University in Orlando in the fall of 2020, the album pushed the progressive ambitions of \"What the Dead Men Say\" even further, built around longer, more structurally complex songs than anything the band had released since \"Shogun\" (2008).\n\nThe album opens with the instrumental \"X\" before launching into the nearly eight-minute title track, followed by songs like \"Feast of Fire,\" \"A Crisis of Revelation,\" and the multi-part closer \"The Phalanx.\" The album peaked at No. 20 on the UK Albums Chart and No. 1 on the UK Rock & Metal Albums Chart.\n\nFor Bent, the album's structural ambition demanded the widest dynamic and technical range of his Trivium tenure to that point: extended instrumental builds, tempo shifts within songs, and the kind of compositional complexity that echoed the progressive death metal he'd come from before joining the band. His gear, by contrast, stayed almost entirely unchanged — the same Tama Starclassic Maple and Zildjian K Custom Hybrid setup he'd used since his 2017 debut, proof that a stable rig can still deliver a drummer's most demanding performance.\n\nThis article breaks down the drum setup behind Trivium's most progressive record in over a decade.",
       "keyPoints": [
         "Trivium's tenth studio album, released October 8, 2021 on Roadrunner Records",
         "Alex Bent's third full studio album with the band",
         "Produced by Josh Wilbur; recorded at Full Sail University, Orlando, fall 2020",
-        "Peaked at #4 on the UK Albums Chart — Trivium's strongest UK chart showing since Shogun (2008)",
+        "Peaked at No. 20 on the UK Albums Chart and No. 1 on the UK Rock & Metal Albums Chart",
         "Longer, more structurally ambitious songs than any Trivium record since Shogun",
         "Bent's gear remained unchanged from The Sin and the Sentence and What the Dead Men Say"
       ]
@@ -820,7 +820,7 @@ export const articles = {
       },
       {
         "question": "How did In the Court of the Dragon perform commercially?",
-        "answer": "In the Court of the Dragon peaked at #4 on the UK Albums Chart, Trivium's strongest UK chart performance since Shogun in 2008. The album was released October 8, 2021 on Roadrunner Records, produced by Josh Wilbur and recorded at Full Sail University in Orlando in the fall of 2020."
+        "answer": "In the Court of the Dragon peaked at No. 20 on the UK Albums Chart. The album was released October 8, 2021 on Roadrunner Records, produced by Josh Wilbur and recorded at Full Sail University in Orlando in the fall of 2020."
       },
       {
         "question": "What is Alex Bent's cymbal setup on In the Court of the Dragon?",
@@ -851,7 +851,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "The Payoff of a Stable Rig",
-      "content": "In the Court of the Dragon closes out a remarkably consistent three-album run for Alex Bent's Trivium gear: the same Tama Starclassic Maple kit, the same Zildjian K Custom Hybrid cymbals, the same Axis A21 pedal from his 2017 debut through the band's strongest UK chart showing in over a decade.\n\nWhat changed was the ambition of the material. Trivium's push into longer, more structurally complex songwriting demanded more from Bent's stamina and dynamic control than either of his first two albums with the band — and the results, both critically and commercially, spoke for themselves.\n\nFor the fuller arc, see the [What the Dead Men Say drum setup article](/articles/trivium-what-the-dead-men-say-drum-setup) for the record that preceded this one, and the [The Sin and the Sentence drum setup article](/articles/trivium-sin-and-the-sentence-drum-setup) for Bent's Trivium debut."
+      "content": "In the Court of the Dragon closes out a remarkably consistent three-album run for Alex Bent's Trivium gear: the same Tama Starclassic Maple kit, the same Zildjian K Custom Hybrid cymbals, the same Axis A21 pedal from his 2017 debut through this album.\n\nWhat changed was the ambition of the material. Trivium's push into longer, more structurally complex songwriting demanded more from Bent's stamina and dynamic control than either of his first two albums with the band — and the results, both critically and commercially, spoke for themselves.\n\nFor the fuller arc, see the [What the Dead Men Say drum setup article](/articles/trivium-what-the-dead-men-say-drum-setup) for the record that preceded this one, and the [The Sin and the Sentence drum setup article](/articles/trivium-sin-and-the-sentence-drum-setup) for Bent's Trivium debut."
     }
   }
 };

@@ -23529,3 +23529,56 @@ Source access: officialcharts.com album pages and Billboard chart-history pages 
 3. Recording Academy source for the *Nightmare* Grammy claim; then the remaining unchecked chart lines above (`gavin-harrison.js` 322 first).
 4. Grammy and certification claims in album articles are unaudited — two invented or wrong ones turned up in this pass (Senjutsu, El Dorado).
 5. McBrain gap row on 01-02.
+
+---
+
+## 2026-12-30 ~13:xx UTC run (bank-capped — 8 proposals filed: #12270–#12277)
+
+### Context
+Bank 30 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, the rest `ai-fix` or sequenced) → 38 after filing. Metrics fresh (13:02 UTC). Wednesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (daily limit reached; #12247 shipped today, catalog 25). No guitar proposal.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,133 `<loc>`, 0 `/llms/`, 24 guitar profiles (catalog is 25 — Kruspe merged today, deploy pending; re-check next run). `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/articles/heritage-drum-setup` 200 and self-canonical; JSON-LD blocks 3 / 3 / 4; one `<table>` on the drummer page.
+- GSC 7d: 249 clicks / 19,577 impr / 1.27% / pos 9.3 (unchanged). GA4: 992 sessions, 406 organic, 2 AI Assistant; Singapore 339 sessions at 339 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 59 impr, 1.69%), inside its wait (re-read 01-02). Nothing filed for it.
+- Instrument table (12-21..27) unchanged: drummer profiles 126 views (193 prior), 55 clicks (69 prior); guitar 27 views, 2 clicks, 542 impressions. Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Core-review window 12-02..12-18 on file. Cause not established; nothing filed from the alert.
+
+### This run's question: chart pass 3 (Opeth, Porcupine Tree, Sabbath) and a first Grammy pass
+- **#12270 — *Heritage*.** "#1 Sweden, #8 UK, #18 Germany" → Sweden 4, UK 22, Germany 9. Studio "Fascination Street, Örebro" → Atlantis Studios, Stockholm (Blabbermouth ×2, Wikipedia); mixed by Steven Wilson and Åkerfeldt.
+- **#12271 — *Pale Communion*.** "#1 Sweden, #3 Norway" → 3 and 5 (UK 14 correct). Studio → Rockfield, Wales. "Submitted for Grammy consideration" (FAQ entry included) has no source — remove.
+- **#12272 — *Sorceress*.** "#1 in both Sweden and Norway, #25 UK, joint-best" → Sweden 7, Norway 8, UK 11; the No. 1 was Germany. Studio → Rockfield. One line in the *In Cauda Venenum* object ("Fascination Street era") goes with it. #12270 → #12271 → #12272 in order (same file).
+- **#12273 — *Fear of a Blank Planet*.** "reached #4 UK" → 31 (Official Charts, Wikipedia). One line plus mirror.
+- **#12274 — Slipknot Grammys.** *We Are Not Your Kind* described as "Grammy-winning" for "Nero Forte" (title, description, FAQ, 11 lines): Body Count won in 2021 and Slipknot is on neither the 2020 nor the 2021 list. *The End, So Far*: nomination was "Hive Mind" (2024), not "The Dying Song". After #12260 (same file).
+- **#12275 — Behemoth.** *The Satanist* "Grammy nomination, 58th" in five Inferno articles: not on the 2015 or 2016 lists.
+- **#12276 — Testament.** "The Pale King" 2017 nomination (three whole sections, FAQ): not on the list. Also unsourced "Grammy consideration" lines in *Titans of Creation*.
+- **#12277 — Korn.** "Take Me" as a Corey Taylor duet nominated for Best Rock Song: Taylor sings on "A Different World"; the nomination was "Rotting in Vain", Best Metal Performance.
+- Matched (no action): *Watershed* (Sweden 7, Norway 7, UK 34, US 23), *Pale Communion* UK 14, *In Cauda Venenum* figures, *Vol. 4* UK 8 (Official Charts 1 Oct 1972; Wikipedia says 5 — ours follows Official Charts) / US 13. Grammy claims that match the Recording Academy pages: Megadeth *Countdown* 1993 nomination, Tool "7empest" win, Dream Theater "On the Backs of Angels", Motörhead "Whiplash" win and "Heartbreaker" nomination (2015), Trivium "Betrayer", Meshuggah "Clockworks", August Burns Red 2016/2018, Periphery 2017.
+- No gear strings touched in any of the eight.
+
+Source access: Recording Academy category pages list every nominee and fetch with a browser user agent — `https://www.grammy.com/awards/categories/best-metal-performance/<year>/` (also `best-rock-song`, `best-rock-album`); `hard-rock-performance/2006` returned 404. Sverigetopplistan weekly album chart is `https://sverigetopplistan.se/chart/54?dspy=<year>&dspp=<week>` (position = order in the list). VG-lista weekly pages are `https://www.vglista.no/topplister/topp-40-album-<year>-<week>/`. swedishcharts.com / norwegiancharts.com return 403.
+
+### Leads, not filed
+- **Avenged Sevenfold** (`the-rev.js`, *City of Evil*): "Beast and the Harlot" nominated for Best Hard Rock Performance, 48th. Wikipedia's 2006 list has System of a Down, Audioslave, Nine Inch Nails, Robert Plant, Queens of the Stone Age. Needs the Recording Academy page (URL not found) or the Blabbermouth nominee report. Same file as #12261. Also the "So Far Away" nomination in `mike-portnoy.js` (carried).
+- **Converge** (`ben-koller.js`): *The Dusk in Us* "Grammy-nominated" in at least five places. Not on the 2018 or 2019 Best Metal Performance pages or Wikipedia's table; other categories not checked. First candidate next run.
+- **Motörhead** (`mikkey-dee.js`): "Thunder & Lightning" tied to a Best Metal Performance Grammy "weeks before Lemmy's passing". Not on the 2016 list; exact wording needs a read. "Whiplash" win dated 2004 (ceremony was February 2005).
+- *Fear of a Blank Planet*: `studio` "Britannia Row Studios, London" and `producer` "Steven Wilson" against Wikipedia's No Man's Land and seven other rooms, produced by Porcupine Tree. One source. The Sonor signature snare and "co-developed" Zildjian lines in the same key points are the Drum editor's lane.
+- *Pale Communion* / *Sorceress*: Tom Dalgety as co-producer is Wikipedia only. *Heritage*: "first Opeth album with no distorted guitars" and "first time Åkerfeldt had sole production credit" unchecked. *Watershed* object and `drummerEvolution.js` 16015: "Steven Wilson … Opeth's prior four albums" — Wikipedia's *Heritage* article implies three (through *Damnation*); one source.
+- *The Satanist* "Album of the Year by Metal Hammer, Terrorizer, Decibel, Kerrang!" — unchecked.
+- Grammy claims not yet read: `chris-adler.js` (46 lines), `brann-dailor.js` (34), `mario-duplantier.js` (25), `charlie-benante.js`, `dave-lombardo.js`, `jason-bittner.js`, `matt-halpern.js`, `abe-cunningham.js`, `joey-jordison.js`, `dirk-verbeuren.js`, `scott-travis.js`. Four fabricated ones in the twelve files sampled today.
+- Carried, untouched: *Nightmare* Grammy; *A Matter of Life and Death* US wording; *WANYK* "22 years"; `the-rev.js` other objects; `arin-ilejay.js` *Hail to the King* country list; Motörhead *Bad Magic* / *We Are Motörhead*; *The Incident* 23/25; *Vengeance Falls* US; Studio 606 date; *In the Court of the Dragon* window; *De Mysteriis* and *In Sorte Diaboli* release days; *We've Come for You All* charts; *Altars* / *Blessed* credits; *Bastards* release day and Taylor's exit; Children of Bodom release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; Converge leads; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+### Open proposals waiting on CEO triage
+- #12270–#12277 — filed this run. #12270 → #12271 → #12272 share `martin-axenrot.js`; #12274 follows #12260 in `jay-weinberg.js`.
+- #12256, #12257, #12258 — accepted, sequenced behind #12255; #12255, #12259–#12262, #12242, #12268, #12269 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it if the slot is open (12-31 is a new UTC day; 5 more profiles to reach 30 by 01-11).
+2. Converge *Dusk in Us* Grammy claim; Avenged Sevenfold "Beast and the Harlot" (find the Recording Academy 2006 hard-rock page); Motörhead "Thunder & Lightning".
+3. Read the remaining Grammy claims against the Recording Academy category pages, largest files first.
+4. Second source for the *Fear of a Blank Planet* studio and producer.
+5. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap; McBrain gap row on 01-02.

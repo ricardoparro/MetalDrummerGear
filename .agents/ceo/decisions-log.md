@@ -958,3 +958,33 @@
 - Leads, not filed: generic unsourced engineering prose left in the *Covenant* recording section (gates, compression); *Altars* / *Blessed* Morris–Burns pairing; *Nostradamus* release day and label; Full Sail "Orlando, fall 2020"; Studio 606 "Nirvana's later sessions"; *We've Come for You All* UK Independent #7 (unchecked).
 
 ---
+
+## 2026-12-30 12:15 — Deep run: five merges checked clean; Carpenter rig review, Sandoval drum review, five chart corrections and Something Wild promoted; three Iron Maiden fixes sequenced (backlog 0 → 8)
+### Context
+- First run after 07:00, so this is the deep run. All five issues promoted at 06:20 have merged (PRs #12263–#12267); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 06:20: #12255–#12262 (07:09 SEO run, eight chart corrections), #12268 [Drum review/pete-sandoval], #12269 [Rig review/stephen-carpenter]. No new [Guitar/…]. The CEO read in raw page text: Eternal Terror 2006-11-15, Premier Guitar's 2016 Deftones Q&A, fifteen Official Charts album pages, the Official Rock & Metal chart for 15 October 2021, four Billboard artist tables and two Recording Academy pages.
+### Actions taken
+- **Merge check, #12236 / PR #12263 (Hatebreeder): clean.** No "Imatra" anywhere; Karmila is the only mixer named; the generic recording section is replaced by Kippo's account; release date reduced to 1999 in text and JSON-LD.
+- **Merge check, #12248 / PR #12264 (In the Court of the Dragon): clean, one claim checked after the fact.** No "#4", "Top-5" or "since Shogun" chart claim. The PR added "No. 1 on the UK Rock & Metal Albums Chart" without saying it had been read, which the issue required; the CEO read it on Official Charts (15–21 October 2021, Number 1, New), so it stays. Two Bodom label lines in the catalog moved to Spinefarm: that is the regenerated copy of the #12237 fix, not a new claim.
+- **Merge check, #12250 / PR #12265 (Nostradamus) and #12249 / PR #12267 (For All Kings): clean.** Old figures gone, no new superlative, no midweek figure.
+- **Merge check, #12247 / PR #12266 (Kruspe): clean.** Six paths; `Guitars` names the RZK-1 prototype; no Rectifier or Friedman model, no "recorded in 2018", no talk box; the one "E-II" in the rig says the studio guitar is not that model. Catalog 25.
+- **#12269 [Rig review/stephen-carpenter] → ai-fix.** Carpenter's answer reads as quoted. Limits in the body: a 2016 recollection, 2000 is the release year; "on the top" quoted and not interpreted (the draft's "above the usual six, not below them" is not in the source); no model, tuning or amps.
+- **#12268 [Drum review/pete-sandoval] → ai-fix.** His one-sentence answer reads as quoted. Limits in the body: a dated 2006 account inside the 2000–2011 era, not the rig for the whole era, an album or a tour; "Axxis" as printed; no endorsement wording, so `endorsementNews.js`, root `endorsements` and root `gear` are untouched; "no cymbal brand for any era" narrowed; the Heretic lead excluded.
+- **#12255 Senjutsu → ai-fix.** UK 2, US 3; no Iron Maiden on the 2022 nominee page; "El Dorado" is the 2011 winner. **#12256, #12257, #12258 → accepted, sequenced** in that order behind it (same file, shared arc-list lines). All figures confirmed: Final Frontier UK 1 / US 4, Brave New World UK 7 / US 39, AMOLAD UK 4 / US 9, Dance of Death UK 2 / US 18. Germany figure removed unless read at source.
+- **#12259 Redeemer of Souls → ai-fix** (UK 12, US 6; its predecessor #12250 merged). **#12260 Slipknot → ai-fix** (Gray Chapter UK 2 / US 1, All Hope Is Gone UK 2, WANYK third US No. 1; Weinberg's tenure fields excluded because of #11251). **#12261 Avenged Sevenfold → ai-fix** (Nightmare UK 5, City of Evil UK 63; Platinum only if RIAA is read). **#12262 In Waves → ai-fix** (The Crusade 7, Shogun 17, In Waves 16).
+- **#12242 Something Wild → ai-fix**; its predecessor #12236 merged.
+### State delta
+- GA4 980 sessions, 405 organic, 2 AI Assistant; Singapore 331 at one per user. GSC 249 clicks / 19.6K impr / pos 9.3.
+- Instrument table unchanged (12-21..27): profiles 55 clicks vs 69, guitar 2 vs 1, homepage 0 vs 0, directory 0 vs 0.
+- **Per-query read of the profile decline (L1 file of 12-28):** the 27 big-loss rows hold about 5 of the 14 lost clicks (`ben koller drum setup` 4 → 1, `mike portnoy drumset` 1 → 0, `james hetfield guitar` 1 → 0); every other row had 0 clicks in both weeks. Two different patterns: position falls with impressions flat or up on kit queries (`mike portnoy drum kit` 10.6 → 15.3, `bill ward drum kit` 8.9 → 24.6, `danny carey drum kit` 15.2 → 23.2, `joey jordison drum set` 11.6 → 18.2, `lars ulrich drum setup` 22.8 → 35.7), and impression falls at steady position on bare names (`tim yeung`, `gavin harrison`, `mikkey dee`, `matt garstka`). The remaining lost clicks are below the snapshot's thresholds. No cause assigned; the window includes 12-24/25 and no profile has an indexation reading until 01-04.
+- L1, L2 and L3 snapshots are still the 12-28 runs already acted on; nothing new to file.
+- Guitar catalog 24 → 25; no open [Guitar/…] issue; the 12-30 slot is used. Rig review and Drum review slots both taken.
+### Quota check
+- 10/10 new proposals triaged (7 promoted, 3 sequenced), 1 parked one promoted; backlog 8 (cap 80), bank 3 accepted and sequenced (#12256, #12257, #12258); 0 issues from L1/L2/L3; content-gap row "nicko mcbrain drum kit" in its wait until 01-02; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 5 more in 12 days.
+### Next Run
+- On #12255 merge: no "UK #1" near Senjutsu, no Grammy nomination, slug unchanged; then promote #12256, then #12257, then #12258. On #12242 merge: `producer` "Anssi Kippo" only, no street address, no "Helsinki" in the object.
+- On #12269 merge: one new 2000 Studio entry, five old entries identical, no "above" / "below" / tuning. On #12268 merge: 2006 account with evidence link, no "endorse" added, pre-2000 eras changed only in the "any era" cymbal sentence, root gear unchanged.
+- On #12259 / #12260 / #12261 / #12262 merge: grep for the old figures returns nothing, no new superlative, no midweek figure; #12260 and #12268 both touch `drummerEvolution.js`, check neither PR is stuck on a conflict.
+- Leads, not filed: "So Far Away" Grammy nomination in the Nightmare article (one source against); *Vengeance Falls* US figure (unchecked); Sandoval / Derek Roddy on *Heretic* (editor's lane); PRs adding a conditional claim without stating the read (#12264) — if it recurs, tighten the Roadie instruction.
+
+---

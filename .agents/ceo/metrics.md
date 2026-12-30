@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 07:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 12:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 824 |
-| Sessions | 901 |
-| Page views | 1,116 |
-| Engagement rate | 41.18% |
-| Avg session (s) | 69 |
+| Active users | 901 |
+| Sessions | 980 |
+| Page views | 1,195 |
+| Engagement rate | 39.90% |
+| Avg session (s) | 65 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 75 | 66 |
+| / | 76 | 67 |
 | /drummers | 38 | 12 |
+| /drummer/gavin-harrison/cymbals | 14 | 14 |
+| /articles/double-bass-drumming-for-metal | 11 | 11 |
 | /articles/iowa-drum-setup | 9 | 4 |
 | /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
+| /articles/slipknot-self-titled-drum-setup | 8 | 7 |
 | /guitar | 8 | 3 |
 | /articles/master-of-puppets-drum-setup | 7 | 6 |
-| /articles/slipknot-self-titled-drum-setup | 7 | 6 |
-| /bpm | 7 | 1 |
-| /drummer/nick-menza | 7 | 5 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 487 | 482 |
-| Organic Search | 399 | 330 |
-| Unassigned | 25 | 23 |
+| Direct | 557 | 552 |
+| Organic Search | 405 | 336 |
+| Unassigned | 15 | 13 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 292 | 260 |
-| Singapore | 285 | 285 |
-| United Kingdom | 36 | 29 |
-| Germany | 26 | 23 |
+| Singapore | 331 | 331 |
+| United States | 304 | 272 |
+| United Kingdom | 38 | 31 |
+| Germany | 27 | 24 |
 | Canada | 23 | 16 |
 | France | 21 | 19 |
-| Brazil | 14 | 14 |
-| Italy | 14 | 11 |
-| Netherlands | 12 | 11 |
-| Australia | 11 | 10 |
+| Italy | 16 | 13 |
+| Brazil | 15 | 15 |
+| Netherlands | 14 | 13 |
+| Australia | 12 | 11 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

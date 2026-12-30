@@ -3912,5 +3912,14 @@ export default function handler(req, res) {
   })));
 }
 
+// Use the same profile URL for HTML, Markdown and article validation.
+export function drummerSlug(name) {
+  return name.toLowerCase()
+    .replace(/[åä]/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u')
+    .replace(/é|è|ê|ë/g, 'e').replace(/í|ì|î|ï/g, 'i').replace(/ó|ò|ô/g, 'o')
+    .replace(/ú|ù|û/g, 'u').replace(/ñ/g, 'n').replace(/ß/g, 'ss')
+    .replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
+}
+
 // Export drummers array for use in combined API endpoints
 export { drummers };

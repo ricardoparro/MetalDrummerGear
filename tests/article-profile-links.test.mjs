@@ -61,3 +61,33 @@ test('hand-tuned articles, lessons and retired notices keep their individual rou
   assert.equal(getMetaForPath('/articles/vinnie-paul-pantera-arsenal').redirect,
     '/articles/whats-in-vinnie-pauls-kit');
 });
+
+test('Markdown resolves the same artist and article links by canonical ID and profile slug', async () => {
+  const { default: handler } = await import('../api/drummer/[id]/markdown.js');
+  const read = async id => {
+    const response = {
+      setHeader() {},
+      status(code) { this.code = code; return this; },
+      send(body) { this.body = body; },
+    };
+    await handler({ query: { id } }, response);
+    return response;
+  };
+  for (const artist of drummers) {
+    const key = slug(artist);
+    const byId = await read(String(artist.id));
+    const byName = await read(key);
+    assert.equal(byId.code, 200);
+    assert.equal(byName.code, 200);
+    assert.equal(byId.body.split('\n')[0], '# ' + artist.name);
+    assert.equal(byName.body, byId.body);
+    assert.ok(byId.body.includes('https://metalforge.io/drummer/' + key + ')'));
+    const articles = active.filter(a => a.drummer === artist.name).slice(0, 3);
+    const links = Array.from(byId.body.matchAll(/\]\(https:\/\/metalforge\.io\/articles\/([a-z0-9-]+)\)/g), m => m[1]);
+    assert.deepEqual(links.slice(0, articles.length), articles.map(a => a.slug), key);
+  }
+  assert.equal((await read('26')).body.split('\n')[0], '# Shannon Larkin');
+  assert.equal((await read('42')).body.split('\n')[0], '# Scott Travis');
+  assert.equal((await read('missing-drummer')).code, 404);
+  assert.equal((await read(undefined)).code, 400);
+});

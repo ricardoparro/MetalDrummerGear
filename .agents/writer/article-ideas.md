@@ -390,7 +390,7 @@
 **Type:** album-breakdown
 **SEO Keywords:** roots album drums, igor cavalera drum setup, sepultura roots gear, tribal metal drums
 **Search Volume:** High
-**Data Available:** Yes (drummerId: 21)
+**Data Available:** Yes (drummerId: 29)
 **Priority:** 4
 
 **Status:** PUBLISHED (2026-03-25) — /articles/roots-drum-setup
@@ -662,7 +662,7 @@
 **Type:** drummer-kit
 **SEO Keywords:** bill ward drum kit, black sabbath drummer gear, bill ward setup, sabbath drums
 **Search Volume:** High (Black Sabbath legendary status)
-**Data Available:** Yes (drummerId: 22)
+**Data Available:** Yes (drummerId: 30)
 **Priority:** 5
 
 **Outline:**
@@ -786,7 +786,7 @@
 **Type:** drummer-kit
 **SEO Keywords:** paul bostaph drum kit, slayer drummer, paul bostaph setup, testament drums
 **Search Volume:** High (Slayer + Testament drummer!)
-**Data Available:** Yes (drummerId: 16)
+**Data Available:** Yes (drummerId: 63)
 **Priority:** 4
 
 **Outline:**

@@ -10,7 +10,7 @@ import { guitarists, guitarMeta } from '../../lib/guitar/catalog.js';
  * Used via vercel.json rewrites for crawler user agents.
  */
 
-import { drummers } from '../drummers/index.js';
+import { drummers, drummerSlug as _normalizeDrummerSlug } from '../drummers/index.js';
 // Issue #4611: bot-facing FAQPage JSON-LD for /drummer/:slug must reflect the
 // real per-drummer FAQ depth authored in extendedBios.js, not a hardcoded
 // 3-question template — otherwise L2 FAQ-depth fixes never reach the crawl.
@@ -438,15 +438,6 @@ const ARTICLE_METADATA = {
     keywords: ['jay weinberg drum kit', 'slipknot drummer gear', 'nu metal drums'],
   },
 };
-
-// Helper: Get drummer by slug
-function _normalizeDrummerSlug(name) {
-  return name.toLowerCase()
-    .replace(/[åä]/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u')
-    .replace(/é|è|ê|ë/g, 'e').replace(/í|ì|î|ï/g, 'i').replace(/ó|ò|ô/g, 'o')
-    .replace(/ú|ù|û/g, 'u').replace(/ñ/g, 'n').replace(/ß/g, 'ss')
-    .replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
-}
 
 function getDrummerBySlug(slug) {
   const normalizedSlug = slug.toLowerCase().replace(/[^a-z0-9-]/g, '');

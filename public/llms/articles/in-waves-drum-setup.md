@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 9, 2011 on Roadrunner Records, "In Waves" marked a deliberate pivot for Trivium — away from the sprawling, progressive ambition of "Shogun" (2008) and back toward direct, riff-forward songwriting. The gamble paid off commercially: the album debuted at #13 on the Billboard 200, Trivium's best chart placement to that point, and gave the band their first UK top-20 entry.
+Released on August 9, 2011 on Roadrunner Records, "In Waves" marked a deliberate pivot for Trivium — away from the sprawling, progressive ambition of "Shogun" (2008) and back toward direct, riff-forward songwriting. The gamble paid off commercially: the album debuted at #13 on the Billboard 200, Trivium's best chart placement to that point, and reached #16 on the UK Albums Chart.
 
 Nick Augusto joined Trivium in 2010 following the departure of Travis Smith, and In Waves was his studio debut with the band. The album needed tight, aggressive, radio-ready drumming that still carried a thrash-metal edge, and tracks like "In Waves," "Built to Fall," and "Watch the World Burn" showcase Augusto stamping his own technical, thrash-rooted identity on the band's sound from his first record forward.
 
@@ -56,7 +56,7 @@ In Waves is the record that introduced Nick Augusto as Trivium's drummer — his
 - **Pearl Reference 14"x6.5" Brass Snare**: A bright, cutting crack tuned for direct, riff-forward songwriting rather than orchestrated dynamics
 - **Sabian AAX Cymbals**: The bright, cutting cymbal voice Augusto relied on throughout his Trivium tenure, built for cutting through a heavier, more compressed mix
 
-The result was Trivium's best chart performance to that point — a #13 Billboard 200 debut and the band's first UK top-20 entry — and set the stage for the even bigger commercial success of Vengeance Falls two years later.
+The result was a #13 Billboard 200 debut — Trivium's best placement on that chart to that point — and a #16 peak on the UK Albums Chart, which set the stage for the even bigger commercial success of Vengeance Falls two years later.
 
 For deeper exploration:
 - **Full drummer profile**: [Nick Augusto at MetalForge](/drummer/nick-augusto)
@@ -66,7 +66,7 @@ For deeper exploration:
 ## Key Facts
 
 - In Waves (2011) debuted at #13 on the Billboard 200 — Trivium's best chart result at the time
-- First Trivium album to reach the UK Albums Chart top 20
+- Peaked at #16 on the UK Albums Chart
 - In Waves was Nick Augusto's studio debut with Trivium, following his 2010 arrival in the band
 - Recorded at Audiohammer Studios with producers Jason Suecof and Mark Lewis
 - Bridges Augusto's 2010 arrival and Vengeance Falls (2013) in his two-album run with Trivium
@@ -94,7 +94,7 @@ A: Nick Augusto's core setup across his Trivium tenure (2010–2014) centered on
 
 **Q: How did In Waves perform commercially for Trivium?**
 
-A: In Waves debuted at #13 on the Billboard 200 upon its August 2011 release — Trivium's best chart placement at the time — and gave the band their first entry into the UK Albums Chart top 20. It served as the commercial bridge between the more progressive, critically acclaimed Shogun (2008) and the even bigger chart success of Vengeance Falls (2013), which reached #15 on the Billboard 200 and cracked the top 10 in Germany and Finland.
+A: In Waves debuted at #13 on the Billboard 200 upon its August 2011 release — Trivium's best chart placement at the time — and reached #16 on the UK Albums Chart. It served as the commercial bridge between the more progressive, critically acclaimed Shogun (2008) and the even bigger chart success of Vengeance Falls (2013), which reached #15 on the Billboard 200 and cracked the top 10 in Germany and Finland.
 
 ## Related Articles
 
@@ -111,4 +111,4 @@ A: In Waves debuted at #13 on the Billboard 200 upon its August 2011 release —
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

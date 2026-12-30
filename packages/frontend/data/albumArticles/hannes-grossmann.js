@@ -4,6 +4,7 @@ export const articles = {
     "slug": "hannes-grossmann-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Hannes Grossmann",
+    "drummerId": 56,
     "relatedDrummerSlug": "hannes-grossmann",
     "band": "Alkaloid / ex-Obscura / ex-Necrophagist",
     "bands": [

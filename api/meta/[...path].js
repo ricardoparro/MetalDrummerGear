@@ -660,6 +660,22 @@ function documentedEndorsementFaqs(drummer) {
 // URL still resolves, but they are left out of every listing and link rail.
 const LISTED_ALBUM_ARTICLES = Object.values(ALBUM_ARTICLES).filter(a => !a.noindex);
 
+// The hand-tuned title and the standard article template must both link
+// the credited artist. A related lick is never a substitute for that credit.
+function articleGearLinks(article) {
+  if (!article || article.noindex) return [];
+  const links = [];
+  const slug = article.relatedDrummerSlug;
+  const drummer = slug && getDrummerBySlug(slug);
+  if (drummer && drummer.name === article.drummer) {
+    links.push({ href: `/drummer/${slug}`, label: `${drummer.name} — Complete Gear Setup` });
+  }
+  for (const lick of article.relatedLicks || []) {
+    links.push({ href: `/drummers/${lick.drummerSlug}/licks/${lick.lickSlug}`, label: lick.label });
+  }
+  return links;
+}
+
 // A drummer's own articles must outrank articles that merely mention them.
 // The old filter took the first three matches in object order, so e.g. Joey
 // Jordison's profile linked three Lars Ulrich articles (which list him under
@@ -2688,10 +2704,12 @@ export function getMetaForPath(pathname) {
     }
 
     const articleMeta = ARTICLE_METADATA[articleSlug];
+    const album = ALBUM_ARTICLES[articleSlug];
 
-    if (articleMeta) {
+    if (articleMeta && !album?.noindex) {
       return {
         title: `${articleMeta.headline} | ${SITE_NAME}`,
+        ssrLinks: articleGearLinks(album),
         description: articleMeta.description,
         image: articleMeta.image || DEFAULT_IMAGE,
         type: 'article',
@@ -2719,7 +2737,6 @@ export function getMetaForPath(pathname) {
     // Issue #1064: derive unique title + description + Article schema from the 60
     // ALBUM_ARTICLES entries. ARTICLE_METADATA above wins on conflict (hand-tuned
     // overrides); this only fires for slugs not in that 8-entry map.
-    const album = ALBUM_ARTICLES[articleSlug];
     // Issue #11901: retired article — serve the short correction notice only,
     // noindex, with no Article/FAQ schema and no gear lead.
     if (album && album.noindex) {
@@ -2853,21 +2870,7 @@ export function getMetaForPath(pathname) {
           { name: album.title, url: `${BASE_URL}/articles/${articleSlug}` },
         ],
         faqSchema: Array.isArray(album.faq) && album.faq.length > 0 ? album.faq : null,
-        // Issue #1585: emit crawler-visible links to lick pages when relatedLicks is present.
-        // Issue #4749: 318 entries have no relatedLicks; most carry relatedDrummerSlug —
-        // fall back to a single drummer-profile link, but only when that slug resolves to
-        // a real roster entry (e.g. 'the-rev' has no /drummer page — deceased, no profile).
-        ssrLinks: Array.isArray(album.relatedLicks) && album.relatedLicks.length > 0
-          ? album.relatedLicks.map(l => ({
-              href: `/drummers/${l.drummerSlug}/licks/${l.lickSlug}`,
-              label: l.label,
-            }))
-          : (album.relatedDrummerSlug && getDrummerBySlug(album.relatedDrummerSlug)
-              ? [{
-                  href: `/drummer/${album.relatedDrummerSlug}`,
-                  label: `${album.drummer || album.artist || 'Drummer'} — Complete Gear Setup`,
-                }]
-              : null),
+        ssrLinks: articleGearLinks(album),
         speakableSchema: true,
       };
     }

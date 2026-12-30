@@ -4,6 +4,7 @@ export const articles = {
     "slug": "jon-dette-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Jon Dette",
+    "drummerId": 67,
     "relatedDrummerSlug": "jon-dette",
     "band": "Slayer",
     "bands": [

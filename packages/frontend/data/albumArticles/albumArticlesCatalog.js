@@ -7,6 +7,7 @@ export const ALBUM_ARTICLES_META = {
     "slug": "whats-in-abe-cunninghams-kit",
     "drummer": "Abe Cunningham",
     "drummerId": 48,
+    "relatedDrummerSlug": "abe-cunningham",
     "relatedDrummers": [
       2,
       15,
@@ -33,6 +34,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Deftones",
     "drummer": "Abe Cunningham",
     "drummerId": 48,
+    "relatedDrummerSlug": "abe-cunningham",
     "relatedDrummers": [
       14,
       47,
@@ -226,6 +228,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Slaughter of the Soul",
     "artist": "At the Gates",
     "drummer": "Adrian Erlandsson",
+    "drummerId": 66,
+    "relatedDrummerSlug": "adrian-erlandsson",
     "relatedDrummers": [],
     "year": 1995,
     "genre": "Melodic Death Metal",
@@ -244,6 +248,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "At War with Reality",
     "artist": "At the Gates",
     "drummer": "Adrian Erlandsson",
+    "drummerId": 66,
+    "relatedDrummerSlug": "adrian-erlandsson",
     "relatedDrummers": [],
     "year": 2014,
     "genre": "Melodic Death Metal",
@@ -262,6 +268,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "To Drink from the Night Itself",
     "artist": "At the Gates",
     "drummer": "Adrian Erlandsson",
+    "drummerId": 66,
+    "relatedDrummerSlug": "adrian-erlandsson",
     "relatedDrummers": [],
     "year": 2018,
     "genre": "Melodic Death Metal",
@@ -278,7 +286,8 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "alex-bent",
     "slug": "whats-in-alex-bents-kit",
     "drummer": "Alex Bent",
-    "drummerId": 22,
+    "drummerId": 25,
+    "relatedDrummerSlug": "alex-bent",
     "relatedDrummers": [
       3,
       6,
@@ -308,7 +317,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Sin and the Sentence",
     "artist": "Trivium",
     "drummer": "Alex Bent",
-    "drummerId": 22,
+    "drummerId": 25,
     "relatedDrummerSlug": "alex-bent",
     "relatedDrummers": [
       3,
@@ -332,7 +341,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "What the Dead Men Say",
     "artist": "Trivium",
     "drummer": "Alex Bent",
-    "drummerId": 22,
+    "drummerId": 25,
     "relatedDrummerSlug": "alex-bent",
     "relatedDrummers": [
       3,
@@ -356,7 +365,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "In the Court of the Dragon",
     "artist": "Trivium",
     "drummer": "Alex Bent",
-    "drummerId": 22,
+    "drummerId": 25,
     "relatedDrummerSlug": "alex-bent",
     "relatedDrummers": [
       3,
@@ -379,6 +388,7 @@ export const ALBUM_ARTICLES_META = {
     "slug": "aquiles-priester-drum-kit-guide",
     "drummer": "Aquiles Priester",
     "drummerId": 50,
+    "relatedDrummerSlug": "aquiles-priester",
     "relatedDrummers": [
       13,
       14,
@@ -431,6 +441,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "arin-ilejay",
     "slug": "arin-ilejay-drum-setup",
     "drummer": "Arin Ilejay",
+    "drummerId": 23,
     "relatedDrummerSlug": "arin-ilejay",
     "relatedDrummers": [
       "arin-ilejay",
@@ -481,7 +492,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Lamb of God",
     "artist": "Lamb of God",
     "drummer": "Art Cruz",
-    "drummerId": 19,
+    "drummerId": 22,
     "relatedDrummerSlug": "art-cruz",
     "relatedDrummers": [
       8,
@@ -504,7 +515,8 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "art-cruz",
     "slug": "whats-in-art-cruzs-kit",
     "drummer": "Art Cruz",
-    "drummerId": 19,
+    "drummerId": 22,
+    "relatedDrummerSlug": "art-cruz",
     "relatedDrummers": [
       8,
       4,
@@ -532,7 +544,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Omens",
     "artist": "Lamb of God",
     "drummer": "Art Cruz",
-    "drummerId": 19,
+    "drummerId": 22,
     "relatedDrummerSlug": "art-cruz",
     "relatedDrummers": [
       17
@@ -553,6 +565,7 @@ export const ALBUM_ARTICLES_META = {
     "slug": "ben-koller-drum-setup",
     "drummer": "Ben Koller",
     "drummerId": 34,
+    "relatedDrummerSlug": "ben-koller",
     "relatedDrummers": [
       4,
       16,
@@ -891,7 +904,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "bill-ward",
     "slug": "whats-in-bill-wards-kit",
     "drummer": "Bill Ward",
-    "drummerId": 22,
+    "drummerId": 30,
     "relatedDrummerSlug": "bill-ward",
     "relatedDrummers": [
       1,
@@ -966,7 +979,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Alaska",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2005,
     "genre": "Progressive Metal / Technical Metal",
@@ -985,7 +998,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Parallax II: Future Sequence",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2012,
     "genre": "Progressive Metal",
@@ -1004,7 +1017,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Coma Ecliptic",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2015,
     "genre": "Progressive Metal / Progressive Rock",
@@ -1023,7 +1036,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Colors",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2007,
     "genre": "Progressive Metal",
@@ -1042,7 +1055,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Great Misdirect",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2009,
     "genre": "Progressive Metal",
@@ -1061,7 +1074,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Automata I",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2018,
     "genre": "Progressive Metal",
@@ -1080,7 +1093,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Automata II",
     "artist": "Between the Buried and Me",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "year": 2018,
     "genre": "Progressive Metal",
@@ -1097,7 +1110,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "blake-richardson",
     "slug": "blake-richardson-drum-setup",
     "drummer": "Blake Richardson",
-    "drummerId": 29,
+    "drummerId": 33,
     "relatedDrummerSlug": "blake-richardson",
     "relatedDrummers": [
       39,
@@ -1122,7 +1135,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "brann-dailor",
     "slug": "whats-in-brann-dailors-kit",
     "drummer": "Brann Dailor",
-    "drummerId": 50,
+    "drummerId": 16,
     "relatedDrummerSlug": "brann-dailor",
     "relatedDrummers": [
       14,
@@ -1364,7 +1377,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "charlie-benante",
     "slug": "whats-in-charlie-benantes-kit",
     "drummer": "Charlie Benante",
-    "drummerId": 22,
+    "drummerId": 12,
     "relatedDrummerSlug": "charlie-benante",
     "genre": "Thrash Metal / Crossover",
     "title": "What's In Charlie Benante's Anthrax Kit: The Big Four's Technical Pioneer",
@@ -1412,7 +1425,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Sound of White Noise",
     "artist": "Anthrax",
     "drummer": "Charlie Benante",
-    "drummerId": 21,
+    "drummerId": 12,
     "relatedDrummerSlug": "charlie-benante",
     "relatedDrummers": [
       4,
@@ -1556,7 +1569,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Stomp 442",
     "artist": "Anthrax",
     "drummer": "Charlie Benante",
-    "drummerId": 21,
+    "drummerId": 12,
     "relatedDrummerSlug": "charlie-benante",
     "relatedDrummers": [
       4,
@@ -1580,7 +1593,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Volume 8: The Threat Is Real",
     "artist": "Anthrax",
     "drummer": "Charlie Benante",
-    "drummerId": 21,
+    "drummerId": 12,
     "relatedDrummerSlug": "charlie-benante",
     "relatedDrummers": [
       4,
@@ -1898,6 +1911,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "daniel-erlandsson",
     "slug": "daniel-erlandsson-drum-setup",
     "drummer": "Daniel Erlandsson",
+    "drummerId": 54,
     "relatedDrummerSlug": "daniel-erlandsson",
     "relatedDrummers": [
       "daniel-erlandsson",
@@ -2246,6 +2260,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "daray",
     "slug": "daray-drum-setup",
     "drummer": "Daray",
+    "drummerId": 57,
     "relatedDrummerSlug": "daray",
     "relatedDrummers": [
       "daray",
@@ -2558,7 +2573,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "derek-roddy",
     "slug": "whats-in-derek-roddys-kit",
     "drummer": "Derek Roddy",
-    "drummerId": 21,
+    "drummerId": 44,
     "relatedDrummerSlug": "derek-roddy",
     "relatedDrummers": [
       6,
@@ -2612,6 +2627,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "derek-roddy",
     "slug": "derek-roddy-hate-eternal-drum-setup",
     "drummer": "Derek Roddy",
+    "drummerId": 44,
     "relatedDrummerSlug": "derek-roddy",
     "relatedDrummers": [
       "derek-roddy",
@@ -2639,7 +2655,8 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "dirk-verbeuren",
     "slug": "whats-in-dirk-verbeurens-kit",
     "drummer": "Dirk Verbeuren",
-    "drummerId": 22,
+    "drummerId": 45,
+    "relatedDrummerSlug": "dirk-verbeuren",
     "relatedDrummers": [
       1,
       4,
@@ -2668,7 +2685,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Sick, the Dying... and the Dead!",
     "artist": "Megadeth",
     "drummer": "Dirk Verbeuren",
-    "drummerId": 22,
+    "drummerId": 45,
     "relatedDrummerSlug": "dirk-verbeuren",
     "relatedDrummers": [
       22,
@@ -2692,7 +2709,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Stabbing the Drama",
     "artist": "Soilwork",
     "drummer": "Dirk Verbeuren",
-    "drummerId": 22,
+    "drummerId": 45,
     "relatedDrummerSlug": "dirk-verbeuren",
     "relatedDrummers": [
       22,
@@ -2840,7 +2857,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "flo-mounier",
     "slug": "whats-in-flo-mouniers-kit",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -2867,7 +2884,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "None So Vile",
     "artist": "Cryptopsy",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -2891,7 +2908,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Whisper Supremacy",
     "artist": "Cryptopsy",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -2915,7 +2932,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "And Then You'll Beg",
     "artist": "Cryptopsy",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -2939,7 +2956,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Once Was Not",
     "artist": "Cryptopsy",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -2963,7 +2980,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Unspoken King",
     "artist": "Cryptopsy",
     "drummer": "Flo Mounier",
-    "drummerId": 18,
+    "drummerId": 35,
     "relatedDrummerSlug": "flo-mounier",
     "relatedDrummers": [
       3,
@@ -3041,6 +3058,7 @@ export const ALBUM_ARTICLES_META = {
     "slug": "whats-in-gavin-harrisons-kit",
     "drummer": "Gavin Harrison",
     "drummerId": 47,
+    "relatedDrummerSlug": "gavin-harrison",
     "relatedDrummers": [
       14,
       5,
@@ -3248,6 +3266,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Death",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       2,
@@ -3271,6 +3290,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Dark Angel",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3294,6 +3314,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Death",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3317,6 +3338,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Testament",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3416,6 +3438,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Testament",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3439,6 +3462,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Dark Angel",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3462,6 +3486,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Dark Angel",
     "drummer": "Gene Hoglan",
     "drummerId": 3,
+    "relatedDrummerSlug": "gene-hoglan",
     "relatedDrummers": [
       4,
       6,
@@ -3648,6 +3673,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "hannes-grossmann",
     "slug": "hannes-grossmann-drum-setup",
     "drummer": "Hannes Grossmann",
+    "drummerId": 56,
     "relatedDrummerSlug": "hannes-grossmann",
     "relatedDrummers": [
       "hannes-grossmann"
@@ -3721,7 +3747,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "hellhammer",
     "slug": "hellhammer-drum-setup",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3751,7 +3777,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "De Mysteriis Dom Sathanas",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3776,7 +3802,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "In Sorte Diaboli",
     "artist": "Dimmu Borgir",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3799,7 +3825,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Chimera",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3824,7 +3850,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Ordo Ad Chao",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3849,7 +3875,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Esoteric Warfare",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3874,7 +3900,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Daemon",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3899,7 +3925,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Daemonic Rites",
     "artist": "Mayhem",
     "drummer": "Hellhammer",
-    "drummerId": 22,
+    "drummerId": 20,
     "relatedDrummerSlug": "hellhammer",
     "relatedDrummers": [
       22,
@@ -3924,7 +3950,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Roots",
     "artist": "Sepultura",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       7,
@@ -3946,7 +3972,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "igor-cavalera",
     "slug": "whats-in-igor-cavaleras-kit",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       4,
@@ -3976,7 +4002,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Schizophrenia",
     "artist": "Sepultura",
     "drummer": "Igor Cavalera",
-    "drummerId": 22,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       4,
@@ -4000,7 +4026,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Beneath the Remains",
     "artist": "Sepultura",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       4,
@@ -4024,7 +4050,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Arise",
     "artist": "Sepultura",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       4,
@@ -4048,7 +4074,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Chaos A.D.",
     "artist": "Sepultura",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       4,
@@ -4073,7 +4099,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Inflikted",
     "artist": "Cavalera Conspiracy",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       21,
@@ -4097,7 +4123,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Blunt Force Trauma",
     "artist": "Cavalera Conspiracy",
     "drummer": "Igor Cavalera",
-    "drummerId": 21,
+    "drummerId": 29,
     "relatedDrummerSlug": "igor-cavalera",
     "relatedDrummers": [
       21,
@@ -4666,6 +4692,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "jason-bittner",
     "slug": "jason-bittner-drum-setup",
     "drummer": "Jason Bittner",
+    "drummerId": 37,
     "relatedDrummerSlug": "jason-bittner",
     "relatedDrummers": [
       "jason-bittner",
@@ -4692,6 +4719,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The War Within",
     "artist": "Shadows Fall",
     "drummer": "Jason Bittner",
+    "drummerId": 37,
     "relatedDrummerSlug": "jason-bittner",
     "relatedDrummers": [
       "jason-bittner",
@@ -4714,6 +4742,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Art of Balance",
     "artist": "Shadows Fall",
     "drummer": "Jason Bittner",
+    "drummerId": 37,
     "relatedDrummerSlug": "jason-bittner",
     "relatedDrummers": [
       "jason-bittner",
@@ -4736,6 +4765,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Threads of Life",
     "artist": "Shadows Fall",
     "drummer": "Jason Bittner",
+    "drummerId": 37,
     "relatedDrummerSlug": "jason-bittner",
     "relatedDrummers": [
       "jason-bittner",
@@ -4756,7 +4786,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "jay-weinberg",
     "slug": "jay-weinberg-complete-drum-setup",
     "drummer": "Jay Weinberg",
-    "drummerId": 20,
+    "drummerId": 10,
     "relatedDrummerSlug": "jay-weinberg",
     "relatedDrummers": [
       2,
@@ -4786,7 +4816,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": ".5: The Gray Chapter",
     "artist": "Slipknot",
     "drummer": "Jay Weinberg",
-    "drummerId": 20,
+    "drummerId": 10,
     "relatedDrummerSlug": "jay-weinberg",
     "relatedDrummers": [
       2,
@@ -4811,7 +4841,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "We Are Not Your Kind",
     "artist": "Slipknot",
     "drummer": "Jay Weinberg",
-    "drummerId": 20,
+    "drummerId": 10,
     "relatedDrummerSlug": "jay-weinberg",
     "relatedDrummers": [
       2,
@@ -4836,7 +4866,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The End, So Far",
     "artist": "Slipknot",
     "drummer": "Jay Weinberg",
-    "drummerId": 20,
+    "drummerId": 10,
     "relatedDrummerSlug": "jay-weinberg",
     "relatedDrummers": [
       20,
@@ -4859,6 +4889,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "jocke-wallgren",
     "slug": "jocke-wallgren-drum-setup",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "relatedDrummerSlug": "jocke-wallgren",
     "relatedDrummers": [
       "jocke-wallgren",
@@ -4885,6 +4916,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Berserker",
     "artist": "Amon Amarth",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "relatedDrummerSlug": "jocke-wallgren",
     "relatedDrummers": [
       "jocke-wallgren"
@@ -4907,6 +4939,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Great Heathen Army",
     "artist": "Amon Amarth",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "relatedDrummerSlug": "jocke-wallgren",
     "relatedDrummers": [
       "jocke-wallgren"
@@ -5148,7 +5181,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "john-otto",
     "slug": "john-otto-drum-setup",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       "john-otto",
@@ -5175,7 +5208,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Significant Other",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5199,7 +5232,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Chocolate Starfish and the Hot Dog Flavored Water",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5223,7 +5256,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Three Dollar Bill, Y'all$",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5248,7 +5281,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Results May Vary",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5273,7 +5306,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Gold Cobra",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5298,7 +5331,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Still Sucks",
     "artist": "Limp Bizkit",
     "drummer": "John Otto",
-    "drummerId": 19,
+    "drummerId": 9,
     "relatedDrummerSlug": "john-otto",
     "relatedDrummers": [
       2,
@@ -5321,6 +5354,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "jon-dette",
     "slug": "jon-dette-drum-setup",
     "drummer": "Jon Dette",
+    "drummerId": 67,
     "relatedDrummerSlug": "jon-dette",
     "relatedDrummers": [
       "dave-lombardo",
@@ -5347,6 +5381,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "kevin-talley",
     "slug": "kevin-talley-drum-setup",
     "drummer": "Kevin Talley",
+    "drummerId": 60,
     "relatedDrummerSlug": "kevin-talley",
     "relatedDrummers": [
       "kevin-talley"
@@ -5373,6 +5408,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Destroy the Opposition",
     "artist": "Dying Fetus",
     "drummer": "Kevin Talley",
+    "drummerId": 60,
     "relatedDrummerSlug": "kevin-talley",
     "relatedDrummers": [
       6,
@@ -5900,7 +5936,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Watershed",
     "artist": "Opeth",
     "drummer": "Martin Axenrot",
-    "drummerId": null,
+    "drummerId": 62,
     "relatedDrummerSlug": "martin-axenrot",
     "relatedDrummers": [
       14,
@@ -5924,7 +5960,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Heritage",
     "artist": "Opeth",
     "drummer": "Martin Axenrot",
-    "drummerId": null,
+    "drummerId": 62,
     "relatedDrummerSlug": "martin-axenrot",
     "relatedDrummers": [
       14,
@@ -5948,7 +5984,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Pale Communion",
     "artist": "Opeth",
     "drummer": "Martin Axenrot",
-    "drummerId": null,
+    "drummerId": 62,
     "relatedDrummerSlug": "martin-axenrot",
     "relatedDrummers": [
       14,
@@ -5972,7 +6008,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Sorceress",
     "artist": "Opeth",
     "drummer": "Martin Axenrot",
-    "drummerId": null,
+    "drummerId": 62,
     "relatedDrummerSlug": "martin-axenrot",
     "relatedDrummers": [
       14,
@@ -5996,7 +6032,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "In Cauda Venenum",
     "artist": "Opeth",
     "drummer": "Martin Axenrot",
-    "drummerId": null,
+    "drummerId": 62,
     "relatedDrummerSlug": "martin-axenrot",
     "relatedDrummers": [
       14,
@@ -6020,7 +6056,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "My Arms, Your Hearse",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
+    "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
       5,
@@ -6043,7 +6080,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Still Life",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
+    "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
       5,
@@ -6066,7 +6104,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Blackwater Park",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
+    "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
       5,
@@ -6089,7 +6128,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Deliverance",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
+    "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
       5,
@@ -6112,7 +6152,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Ghost Reveries",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
     "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
@@ -6134,7 +6174,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "martin-lopez",
     "slug": "martin-lopez-drum-setup",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
     "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [
       14,
@@ -6162,7 +6202,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Damnation",
     "artist": "Opeth",
     "drummer": "Martin Lopez",
-    "drummerId": null,
+    "drummerId": 38,
     "relatedDrummerSlug": "martin-lopez",
     "relatedDrummers": [],
     "year": 2003,
@@ -6279,6 +6319,7 @@ export const ALBUM_ARTICLES_META = {
     "slug": "matt-greiner-complete-drum-setup",
     "drummer": "Matt Greiner",
     "drummerId": 32,
+    "relatedDrummerSlug": "matt-greiner",
     "relatedDrummers": [
       18,
       5,
@@ -7027,7 +7068,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "mikkey-dee",
     "slug": "whats-in-mikkey-dees-kit",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       4,
@@ -7057,7 +7098,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "March ör Die",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7081,7 +7122,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Bastards",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7105,7 +7146,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Sacrifice",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7129,7 +7170,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Overnight Sensation",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7153,7 +7194,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Snake Bite Love",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7177,7 +7218,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "We Are Motörhead",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7201,7 +7242,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Hammered",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7225,7 +7266,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Bad Magic",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7249,7 +7290,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Inferno",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7273,7 +7314,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Kiss of Death",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7297,7 +7338,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Motörizer",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7321,7 +7362,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Wörld Is Yours",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7345,7 +7386,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Aftershock",
     "artist": "Motörhead",
     "drummer": "Mikkey Dee",
-    "drummerId": 20,
+    "drummerId": 43,
     "relatedDrummerSlug": "mikkey-dee",
     "relatedDrummers": [
       20,
@@ -7477,7 +7518,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Vengeance Falls",
     "artist": "Trivium",
     "drummer": "Nick Augusto",
-    "drummerId": 26,
+    "drummerId": 31,
     "relatedDrummerSlug": "nick-augusto",
     "relatedDrummers": [
       "nick-augusto"
@@ -7499,7 +7540,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "In Waves",
     "artist": "Trivium",
     "drummer": "Nick Augusto",
-    "drummerId": 26,
+    "drummerId": 31,
     "relatedDrummerSlug": "nick-augusto",
     "relatedDrummers": [
       "nick-augusto"
@@ -7521,7 +7562,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Rust in Peace",
     "artist": "Megadeth",
     "drummer": "Nick Menza",
-    "drummerId": null,
+    "drummerId": 65,
+    "relatedDrummerSlug": "nick-menza",
     "relatedDrummers": [
       1,
       4,
@@ -7544,7 +7586,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Countdown to Extinction",
     "artist": "Megadeth",
     "drummer": "Nick Menza",
-    "drummerId": null,
+    "drummerId": 65,
     "relatedDrummerSlug": "nick-menza",
     "relatedDrummers": [
       1,
@@ -7565,7 +7607,8 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "nick-menza",
     "slug": "nick-menza-drum-setup",
     "drummer": "Nick Menza",
-    "drummerId": null,
+    "drummerId": 65,
+    "relatedDrummerSlug": "nick-menza",
     "relatedDrummers": [
       1,
       3,
@@ -7592,7 +7635,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Cryptic Writings",
     "artist": "Megadeth",
     "drummer": "Nick Menza",
-    "drummerId": null,
+    "drummerId": 65,
     "relatedDrummerSlug": "nick-menza",
     "relatedDrummers": [
       1,
@@ -7616,7 +7659,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Youthanasia",
     "artist": "Megadeth",
     "drummer": "Nick Menza",
-    "drummerId": null,
+    "drummerId": 65,
     "relatedDrummerSlug": "nick-menza",
     "relatedDrummers": [
       1,
@@ -7641,6 +7684,7 @@ export const ALBUM_ARTICLES_META = {
     "artist": "Iron Maiden",
     "drummer": "Nicko McBrain",
     "drummerId": 41,
+    "relatedDrummerSlug": "nicko-mcbrain",
     "relatedDrummers": [
       1,
       4,
@@ -7807,7 +7851,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": null,
     "artist": "Iron Maiden",
     "drummer": "Nicko McBrain",
-    "drummerId": 18,
+    "drummerId": 41,
+    "relatedDrummerSlug": "nicko-mcbrain",
     "relatedDrummers": [
       1,
       19,
@@ -7998,7 +8043,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Divine Intervention",
     "artist": "Slayer",
     "drummer": "Paul Bostaph",
-    "drummerId": 27,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       27,
@@ -8021,7 +8066,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Diabolus in Musica",
     "artist": "Slayer",
     "drummer": "Paul Bostaph",
-    "drummerId": 16,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       16,
@@ -8044,7 +8089,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "God Hates Us All",
     "artist": "Slayer",
     "drummer": "Paul Bostaph",
-    "drummerId": 4,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       1,
@@ -8068,7 +8113,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Repentless",
     "artist": "Slayer",
     "drummer": "Paul Bostaph",
-    "drummerId": 16,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       16,
@@ -8091,7 +8136,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Formation of Damnation",
     "artist": "Testament",
     "drummer": "Paul Bostaph",
-    "drummerId": 27,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       27,
@@ -8114,7 +8159,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": null,
     "artist": "Slayer / Testament",
     "drummer": "Paul Bostaph",
-    "drummerId": 16,
+    "drummerId": 63,
     "relatedDrummerSlug": "paul-bostaph",
     "relatedDrummers": [
       4,
@@ -8136,6 +8181,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "paul-mazurkiewicz",
     "slug": "paul-mazurkiewicz-drum-setup",
     "drummer": "Paul Mazurkiewicz",
+    "drummerId": 51,
     "relatedDrummerSlug": "paul-mazurkiewicz",
     "genre": "Death Metal",
     "title": "Paul Mazurkiewicz Drum Setup — Cannibal Corpse Gear Guide",
@@ -8852,6 +8898,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "raymond-herrera",
     "slug": "raymond-herrera-drum-setup",
     "drummer": "Raymond Herrera",
+    "drummerId": 27,
     "relatedDrummerSlug": "raymond-herrera",
     "relatedDrummers": [
       "raymond-herrera",
@@ -8879,6 +8926,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Demanufacture",
     "artist": "Fear Factory",
     "drummer": "Raymond Herrera",
+    "drummerId": 27,
     "relatedDrummerSlug": "raymond-herrera",
     "relatedDrummers": [
       "raymond-herrera"
@@ -8900,6 +8948,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Obsolete",
     "artist": "Fear Factory",
     "drummer": "Raymond Herrera",
+    "drummerId": 27,
     "relatedDrummerSlug": "raymond-herrera",
     "relatedDrummers": [
       "raymond-herrera"
@@ -8921,6 +8970,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Digimortal",
     "artist": "Fear Factory",
     "drummer": "Raymond Herrera",
+    "drummerId": 27,
     "relatedDrummerSlug": "raymond-herrera",
     "relatedDrummers": [
       "raymond-herrera"
@@ -8989,6 +9039,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "ryan-van-poederooyen",
     "slug": "ryan-van-poederooyen-drum-setup",
     "drummer": "Ryan Van Poederooyen",
+    "drummerId": 36,
     "relatedDrummerSlug": "ryan-van-poederooyen",
     "relatedDrummers": [
       "ryan-van-poederooyen"
@@ -9014,6 +9065,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Deconstruction",
     "artist": "Devin Townsend Project",
     "drummer": "Ryan Van Poederooyen",
+    "drummerId": 36,
     "relatedDrummerSlug": "ryan-van-poederooyen",
     "relatedDrummers": [
       "ryan-van-poederooyen",
@@ -9042,7 +9094,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Painkiller",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       4,
@@ -9067,7 +9119,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Jugulator",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9089,7 +9141,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Demolition",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9111,7 +9163,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Firepower",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       4,
@@ -9136,7 +9188,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Angel of Retribution",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9158,7 +9210,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Nostradamus",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9180,7 +9232,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Redeemer of Souls",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9202,7 +9254,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Invincible Shield",
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       26
@@ -9224,7 +9276,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": null,
     "artist": "Judas Priest",
     "drummer": "Scott Travis",
-    "drummerId": 26,
+    "drummerId": 42,
     "relatedDrummerSlug": "scott-travis",
     "relatedDrummers": [
       1,
@@ -9267,7 +9319,8 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Human",
     "artist": "Death",
     "drummer": "Sean Reinert",
-    "drummerId": null,
+    "drummerId": 64,
+    "relatedDrummerSlug": "sean-reinert",
     "relatedDrummers": [
       3,
       6,
@@ -9288,7 +9341,8 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "sean-reinert",
     "slug": "whats-in-sean-reinerts-kit",
     "drummer": "Sean Reinert",
-    "drummerId": null,
+    "drummerId": 64,
+    "relatedDrummerSlug": "sean-reinert",
     "relatedDrummers": [
       3,
       46,
@@ -9317,7 +9371,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Traced in Air",
     "artist": "Cynic",
     "drummer": "Sean Reinert",
-    "drummerId": null,
+    "drummerId": 64,
     "relatedDrummerSlug": "sean-reinert",
     "relatedDrummers": [
       3,
@@ -9340,7 +9394,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Focus",
     "artist": "Cynic",
     "drummer": "Sean Reinert",
-    "drummerId": null,
+    "drummerId": 64,
     "relatedDrummerSlug": "sean-reinert",
     "relatedDrummers": [
       3,
@@ -9381,7 +9435,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "shannon-larkin",
     "slug": "shannon-larkin-drum-setup",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       8,
@@ -9411,7 +9465,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Faceless",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       8,
@@ -9435,7 +9489,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "IV",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       8,
@@ -9459,7 +9513,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "When Legends Rise",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       18
@@ -9481,7 +9535,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "1000hp",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       18,
@@ -9505,7 +9559,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "The Oracle",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       8,
@@ -9529,7 +9583,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Lighting Up the Sky",
     "artist": "Godsmack",
     "drummer": "Shannon Larkin",
-    "drummerId": 18,
+    "drummerId": 26,
     "relatedDrummerSlug": "shannon-larkin",
     "relatedDrummers": [
       8,
@@ -9591,6 +9645,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "tim-yeung",
     "slug": "tim-yeung-drum-setup",
     "drummer": "Tim Yeung",
+    "drummerId": 59,
     "relatedDrummerSlug": "tim-yeung",
     "relatedDrummers": [
       "paul-mazurkiewicz",
@@ -9618,6 +9673,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Bleed the Fifth",
     "artist": "Divine Heresy",
     "drummer": "Tim Yeung",
+    "drummerId": 59,
     "relatedDrummerSlug": "tim-yeung",
     "relatedDrummers": [
       51,
@@ -9901,7 +9957,7 @@ export const ALBUM_ARTICLES_META = {
     "moduleFile": "travis-orbin",
     "slug": "travis-orbin-drum-setup",
     "drummer": "Travis Orbin",
-    "drummerId": 21,
+    "drummerId": 39,
     "relatedDrummerSlug": "travis-orbin",
     "relatedDrummers": [
       18,
@@ -10039,7 +10095,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": null,
     "artist": "Pantera / Damageplan / Hellyeah",
     "drummer": "Vinnie Paul",
-    "drummerId": 21,
+    "drummerId": 11,
     "relatedDrummerSlug": "vinnie-paul",
     "relatedDrummers": [
       4,
@@ -10063,7 +10119,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Cowboys from Hell",
     "artist": "Pantera",
     "drummer": "Vinnie Paul",
-    "drummerId": 21,
+    "drummerId": 11,
     "relatedDrummerSlug": "vinnie-paul",
     "relatedDrummers": [
       4,
@@ -10087,7 +10143,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Far Beyond Driven",
     "artist": "Pantera",
     "drummer": "Vinnie Paul",
-    "drummerId": 21,
+    "drummerId": 11,
     "relatedDrummerSlug": "vinnie-paul",
     "relatedDrummers": [
       4,
@@ -10159,7 +10215,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "I Am the Night",
     "artist": "Pantera",
     "drummer": "Vinnie Paul",
-    "drummerId": 21,
+    "drummerId": 11,
     "relatedDrummerSlug": "vinnie-paul",
     "relatedDrummers": [
       4,
@@ -10183,7 +10239,7 @@ export const ALBUM_ARTICLES_META = {
     "albumTitle": "Power Metal",
     "artist": "Pantera",
     "drummer": "Vinnie Paul",
-    "drummerId": 21,
+    "drummerId": 11,
     "relatedDrummerSlug": "vinnie-paul",
     "relatedDrummers": [
       4,

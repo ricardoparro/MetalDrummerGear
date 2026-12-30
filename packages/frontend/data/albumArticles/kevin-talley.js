@@ -4,6 +4,7 @@ export const articles = {
     "slug": "kevin-talley-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Kevin Talley",
+    "drummerId": 60,
     "relatedDrummerSlug": "kevin-talley",
     "band": "Dying Fetus",
     "bands": [
@@ -287,6 +288,7 @@ export const articles = {
     "albumTitle": "Destroy the Opposition",
     "artist": "Dying Fetus",
     "drummer": "Kevin Talley",
+    "drummerId": 60,
     "relatedDrummerSlug": "kevin-talley",
     "band": "Dying Fetus",
     "year": 2000,

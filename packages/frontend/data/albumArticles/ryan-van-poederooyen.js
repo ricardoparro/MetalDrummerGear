@@ -4,6 +4,7 @@ export const articles = {
     "slug": "ryan-van-poederooyen-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Ryan Van Poederooyen",
+    "drummerId": 36,
     "relatedDrummerSlug": "ryan-van-poederooyen",
     "band": "Devin Townsend Project",
     "bands": [
@@ -269,6 +270,7 @@ export const articles = {
     "albumTitle": "Deconstruction",
     "artist": "Devin Townsend Project",
     "drummer": "Ryan Van Poederooyen",
+    "drummerId": 36,
     "relatedDrummerSlug": "ryan-van-poederooyen",
     "band": "Devin Townsend Project",
     "bands": [

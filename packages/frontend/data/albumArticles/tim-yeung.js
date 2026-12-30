@@ -4,6 +4,7 @@ export const articles = {
     "slug": "tim-yeung-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Tim Yeung",
+    "drummerId": 59,
     "relatedDrummerSlug": "tim-yeung",
     "band": "Morbid Angel",
     "bands": [
@@ -265,6 +266,7 @@ export const articles = {
     "albumTitle": "Bleed the Fifth",
     "artist": "Divine Heresy",
     "drummer": "Tim Yeung",
+    "drummerId": 59,
     "relatedDrummerSlug": "tim-yeung",
     "band": "Divine Heresy",
     "year": 2007,

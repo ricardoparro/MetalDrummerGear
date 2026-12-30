@@ -4,6 +4,7 @@ export const articles = {
     "slug": "arin-ilejay-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Arin Ilejay",
+    "drummerId": 23,
     "drummerSlug": "arin-ilejay",
     "relatedDrummerSlug": "arin-ilejay",
     "band": "Avenged Sevenfold",

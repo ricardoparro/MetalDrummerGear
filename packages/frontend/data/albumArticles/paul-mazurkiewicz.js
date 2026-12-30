@@ -4,6 +4,7 @@ export const articles = {
     "slug": "paul-mazurkiewicz-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Paul Mazurkiewicz",
+    "drummerId": 51,
     "relatedDrummerSlug": "paul-mazurkiewicz",
     "band": "Cannibal Corpse",
     "bands": [

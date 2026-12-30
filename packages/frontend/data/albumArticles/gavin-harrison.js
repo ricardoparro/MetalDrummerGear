@@ -5,6 +5,7 @@ export const articles = {
     "articleType": "drummer-kit",
     "drummer": "Gavin Harrison",
     "drummerId": 47,
+    "relatedDrummerSlug": "gavin-harrison",
     "band": "Porcupine Tree",
     "bands": [
       "Porcupine Tree",

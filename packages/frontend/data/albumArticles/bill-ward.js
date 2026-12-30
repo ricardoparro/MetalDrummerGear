@@ -1942,7 +1942,7 @@ export const articles = {
     "slug": "whats-in-bill-wards-kit",
     "articleType": "drummer-kit",
     "drummer": "Bill Ward",
-    "drummerId": 22,
+    "drummerId": 30,
     "relatedDrummerSlug": "bill-ward",
     "band": "Black Sabbath",
     "bands": [

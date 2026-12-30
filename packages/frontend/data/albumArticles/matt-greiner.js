@@ -5,6 +5,7 @@ export const articles = {
     "articleType": "drummer-kit",
     "drummer": "Matt Greiner",
     "drummerId": 32,
+    "relatedDrummerSlug": "matt-greiner",
     "band": "August Burns Red",
     "bands": [
       "August Burns Red"

@@ -5,6 +5,7 @@ export const articles = {
     "articleType": "drummer-kit",
     "drummer": "Ben Koller",
     "drummerId": 34,
+    "relatedDrummerSlug": "ben-koller",
     "band": "Converge",
     "bands": [
       "Converge",

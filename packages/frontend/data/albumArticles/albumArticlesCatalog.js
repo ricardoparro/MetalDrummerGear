@@ -5937,7 +5937,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit, cymbals, and gear Martin Axenrot used on Opeth's Heritage (2011). Complete breakdown of Axenrot's custom DW setup, jazz brush work, and how the first fully prog-rock Opeth album reshaped his drumming vocabulary — no distorted guitars, maximum restraint.",
     "ogImage": "/images/albums/heritage-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Mikael Åkerfeldt"

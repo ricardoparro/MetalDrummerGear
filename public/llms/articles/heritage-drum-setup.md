@@ -7,7 +7,7 @@
 **Band / Album:** Opeth — *Heritage* (2011)
 **Genre:** Progressive Rock / Art Rock
 **Label:** Roadrunner Records
-**Studio:** Fascination Street Studios, Örebro, Sweden
+**Studio:** Atlantis Studios, Stockholm, Sweden
 **Producer:** Mikael Åkerfeldt
 
 ## Overview
@@ -18,7 +18,7 @@ For Axenrot, Heritage was the biggest challenge of his Opeth tenure. Watershed h
 
 Gear-wise, Heritage saw no change from the custom hand-made DW kit and SABIAN HHX/AAX cymbals Axenrot had used since joining Opeth in 2006 — the reinvention on Heritage was entirely in his playing, not his equipment. The same twin-kick DW setup that had powered Watershed's extreme metal passages proved just as capable of the restraint, ghost notes, and brush technique the prog-rock direction demanded.
 
-Produced entirely by Mikael Åkerfeldt at Fascination Street Studios in Örebro, Heritage peaked at #1 in Sweden and #8 in the UK — commercial proof that the prog-rock pivot had an audience, however divisive the critical reception. The album split Opeth's fanbase sharply: longtime death metal listeners who wanted Ghost Reveries Part 2 were baffled, while prog-rock audiences who had never heard of Opeth discovered a band doing something genuinely adventurous. For Axenrot, it was the album that proved he was a complete drummer, not just a metal technician.
+Produced entirely by Mikael Åkerfeldt at Atlantis Studios in Stockholm and mixed by Steven Wilson and Åkerfeldt, Heritage peaked at No. 4 in Sweden and No. 22 in the UK, however divisive the critical reception. The album split Opeth's fanbase sharply: longtime death metal listeners who wanted Ghost Reveries Part 2 were baffled, while prog-rock audiences who had never heard of Opeth discovered a band doing something genuinely adventurous. For Axenrot, it was the album that proved he was a complete drummer, not just a metal technician.
 
 ## Gear Breakdown
 
@@ -68,8 +68,8 @@ For the prog-era arc: [Watershed drum setup](/articles/watershed-drum-setup) —
 - First Opeth album with no distorted guitars — full prog-rock commitment, no compromise
 - Same custom DW kit as Watershed — the reinvention was in the playing, not the gear
 - Jazz brushes used extensively — first time in the Opeth catalog for sustained brush technique
-- Self-produced by Mikael Åkerfeldt at Fascination Street Studios, Örebro, Sweden
-- Peaked at #1 in Sweden and #8 in the UK — commercial validation of the prog-rock pivot
+- Self-produced by Mikael Åkerfeldt at Atlantis Studios, Stockholm, Sweden
+- Peaked at No. 4 in Sweden and No. 22 in the UK
 - Same custom hand-made DW kit as Watershed — no gear change for Opeth's biggest stylistic pivot
 - Maple/gum shells deliver the same warmth and resonance carried over from Watershed
 - Twin 22" bass drums retained but used with unprecedented prog-rock restraint
@@ -82,7 +82,7 @@ For the prog-era arc: [Watershed drum setup](/articles/watershed-drum-setup) —
 
 **Q: What drum kit did Martin Axenrot use on Opeth's Heritage?**
 
-A: Martin Axenrot recorded Opeth's Heritage (2011) using the same custom hand-made DW drum kit he had used on Watershed — no gear change accompanied the band's stylistic pivot to prog rock. Configuration: twin 22"x18" bass drums, 10" and 12" rack toms, 14" and 16" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. The kit was tracked at Fascination Street Studios in Örebro, Sweden, produced by Mikael Åkerfeldt.
+A: Martin Axenrot recorded Opeth's Heritage (2011) using the same custom hand-made DW drum kit he had used on Watershed — no gear change accompanied the band's stylistic pivot to prog rock. Configuration: twin 22"x18" bass drums, 10" and 12" rack toms, 14" and 16" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. The kit was tracked at Atlantis Studios in Stockholm, Sweden, produced by Mikael Åkerfeldt.
 
 **Q: Why did Opeth go prog on Heritage?**
 
@@ -115,4 +115,4 @@ A: Heritage (2011) sits between Watershed (2008) and Pale Communion (2014) as th
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

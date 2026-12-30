@@ -571,13 +571,13 @@ export const articles = {
     "year": 2011,
     "genre": "Progressive Rock / Art Rock",
     "label": "Roadrunner Records",
-    "studio": "Fascination Street Studios, Örebro, Sweden",
+    "studio": "Atlantis Studios, Stockholm, Sweden",
     "producer": "Mikael Åkerfeldt",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
-    "peakChart": "#1 Sweden, #8 UK, #18 Germany",
+    "peakChart": "#4 Sweden, #9 Germany, #22 UK",
     "title": "Martin Axenrot's Drum Setup on Opeth's Heritage (2011)",
     "description": "Discover the drum kit, cymbals, and gear Martin Axenrot used on Opeth's Heritage (2011). Complete breakdown of Axenrot's custom DW setup, jazz brush work, and how the first fully prog-rock Opeth album reshaped his drumming vocabulary — no distorted guitars, maximum restraint.",
     "seoKeywords": [
@@ -593,13 +593,13 @@ export const articles = {
     "ogImage": "/images/albums/heritage-drums.webp",
     "intro": {
       "title": "The Album Where Opeth Stopped Playing Metal",
-      "content": "Released on September 20, 2011 through Roadrunner Records, Heritage is the Opeth album that answered the question Watershed had been building toward: what happens when a progressive death metal band fully commits to progressive rock? The answer was Heritage — Mikael Åkerfeldt's self-produced statement of artistic intent, an album with no distorted guitars, no death metal vocals, and a drumming vocabulary that demanded Martin Axenrot reinvent himself in real time.\n\nFor Axenrot, Heritage was the biggest challenge of his Opeth tenure. Watershed had asked him to honor the Lopez vocabulary while bringing his extreme metal background to bear. Heritage asked something categorically different: dial back every instinct from Bloodbath and Witchery, pick up brushes, and serve a 1970s prog-rock aesthetic that owed more to Jethro Tull, ELP, and early Genesis than to any metal precedent. The result is the most jazz-influenced drumming of Axenrot's career — sparse, dynamic, texture-conscious, built around ride cymbals and brushwork rather than twin-kick double bass and China cymbal accents.\n\nGear-wise, Heritage saw no change from the custom hand-made DW kit and SABIAN HHX/AAX cymbals Axenrot had used since joining Opeth in 2006 — the reinvention on Heritage was entirely in his playing, not his equipment. The same twin-kick DW setup that had powered Watershed's extreme metal passages proved just as capable of the restraint, ghost notes, and brush technique the prog-rock direction demanded.\n\nProduced entirely by Mikael Åkerfeldt at Fascination Street Studios in Örebro, Heritage peaked at #1 in Sweden and #8 in the UK — commercial proof that the prog-rock pivot had an audience, however divisive the critical reception. The album split Opeth's fanbase sharply: longtime death metal listeners who wanted Ghost Reveries Part 2 were baffled, while prog-rock audiences who had never heard of Opeth discovered a band doing something genuinely adventurous. For Axenrot, it was the album that proved he was a complete drummer, not just a metal technician.",
+      "content": "Released on September 20, 2011 through Roadrunner Records, Heritage is the Opeth album that answered the question Watershed had been building toward: what happens when a progressive death metal band fully commits to progressive rock? The answer was Heritage — Mikael Åkerfeldt's self-produced statement of artistic intent, an album with no distorted guitars, no death metal vocals, and a drumming vocabulary that demanded Martin Axenrot reinvent himself in real time.\n\nFor Axenrot, Heritage was the biggest challenge of his Opeth tenure. Watershed had asked him to honor the Lopez vocabulary while bringing his extreme metal background to bear. Heritage asked something categorically different: dial back every instinct from Bloodbath and Witchery, pick up brushes, and serve a 1970s prog-rock aesthetic that owed more to Jethro Tull, ELP, and early Genesis than to any metal precedent. The result is the most jazz-influenced drumming of Axenrot's career — sparse, dynamic, texture-conscious, built around ride cymbals and brushwork rather than twin-kick double bass and China cymbal accents.\n\nGear-wise, Heritage saw no change from the custom hand-made DW kit and SABIAN HHX/AAX cymbals Axenrot had used since joining Opeth in 2006 — the reinvention on Heritage was entirely in his playing, not his equipment. The same twin-kick DW setup that had powered Watershed's extreme metal passages proved just as capable of the restraint, ghost notes, and brush technique the prog-rock direction demanded.\n\nProduced entirely by Mikael Åkerfeldt at Atlantis Studios in Stockholm and mixed by Steven Wilson and Åkerfeldt, Heritage peaked at No. 4 in Sweden and No. 22 in the UK, however divisive the critical reception. The album split Opeth's fanbase sharply: longtime death metal listeners who wanted Ghost Reveries Part 2 were baffled, while prog-rock audiences who had never heard of Opeth discovered a band doing something genuinely adventurous. For Axenrot, it was the album that proved he was a complete drummer, not just a metal technician.",
       "keyPoints": [
         "First Opeth album with no distorted guitars — full prog-rock commitment, no compromise",
         "Same custom DW kit as Watershed — the reinvention was in the playing, not the gear",
         "Jazz brushes used extensively — first time in the Opeth catalog for sustained brush technique",
-        "Self-produced by Mikael Åkerfeldt at Fascination Street Studios, Örebro, Sweden",
-        "Peaked at #1 in Sweden and #8 in the UK — commercial validation of the prog-rock pivot"
+        "Self-produced by Mikael Åkerfeldt at Atlantis Studios, Stockholm, Sweden",
+        "Peaked at No. 4 in Sweden and No. 22 in the UK"
       ]
     },
     "drumKit": {
@@ -677,7 +677,7 @@ export const articles = {
           "type": "Throne",
           "brand": "Roc-N-Soc",
           "model": "Roc-N-Soc Nitro",
-          "notes": "Ergonomic support for long Fascination Street studio sessions"
+          "notes": "Ergonomic support for long Atlantis Studios sessions"
         },
         {
           "type": "Sticks",
@@ -699,8 +699,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Self-Produced at Fascination Street: Åkerfeldt Takes the Chair",
-      "content": "Heritage was produced entirely by Mikael Åkerfeldt at Fascination Street Studios in Örebro — the first time Åkerfeldt had sole production credit on an Opeth record. The absence of an outside producer (Jens Bogren had produced Watershed; Steven Wilson had produced four albums before that) gave Åkerfeldt complete creative control and shaped every aspect of the drum sound. The production direction was explicitly 70s prog-rock: open, warm, and dynamic, with room ambience that suited the album's vintage aesthetic.\n\n**Production Direction:**\nÅkerfeldt's production on Heritage emphasized the drum kit's natural resonance and the room's ambience rather than the close-miked density of Bogren's Watershed approach. The kick drums sit back in the mix rather than dominating it. The snare has warmth and body rather than aggressive crack. The cymbals — especially the HHX Legacy Ride, which carries so much of the album — have long, complex sustain rather than tight, defined attack. This is a 70s prog-rock drum production in spirit, even if the actual microphone setup remained broadly similar to Watershed.\n\n**Brush Technique:**\nHeritage was the first Opeth album to feature sustained jazz brush technique. Axenrot's brush work appears on several tracks, adding the sweep-and-circle texture that jazz drumming requires. The Fascination Street room captured this technique naturally — the DW custom snare and the SABIAN HHX hi-hats responded well to the softer attack of wire brushes, and the room's ambient sound added the natural reverb that brush technique benefits from.\n\n**No Triggers, No Metal:**\nFollowing the Opeth tradition, Heritage was recorded without drum triggers. Axenrot's performances are entirely natural — which made the restraint his responsibility. The ambient room capture reinforced the vintage aesthetic Åkerfeldt was pursuing.",
+      "title": "Self-Produced at Atlantis Studios: Åkerfeldt Takes the Chair",
+      "content": "Heritage was produced entirely by Mikael Åkerfeldt at Atlantis Studios in Stockholm — the first time Åkerfeldt had sole production credit on an Opeth record. The absence of an outside producer (Jens Bogren had produced Watershed) gave Åkerfeldt complete creative control and shaped every aspect of the drum sound. The production direction was explicitly 70s prog-rock: open, warm, and dynamic, with room ambience that suited the album's vintage aesthetic.\n\n**Production Direction:**\nÅkerfeldt's production on Heritage emphasized the drum kit's natural resonance and the room's ambience rather than the close-miked density of Bogren's Watershed approach. The kick drums sit back in the mix rather than dominating it. The snare has warmth and body rather than aggressive crack. The cymbals — especially the HHX Legacy Ride, which carries so much of the album — have long, complex sustain rather than tight, defined attack. This is a 70s prog-rock drum production in spirit, even if the actual microphone setup remained broadly similar to Watershed.\n\n**Brush Technique:**\nHeritage was the first Opeth album to feature sustained jazz brush technique. Axenrot's brush work appears on several tracks, adding the sweep-and-circle texture that jazz drumming requires. The brush parts were tracked at Atlantis Studios in Stockholm on the same DW custom snare and SABIAN HHX hi-hats used across the rest of the album.\n\n**No Triggers, No Metal:**\nFollowing the Opeth tradition, Heritage was recorded without drum triggers. Axenrot's performances are entirely natural — which made the restraint his responsibility. The ambient room capture reinforced the vintage aesthetic Åkerfeldt was pursuing.",
       "keyTechniques": [
         "Åkerfeldt's first sole production credit — 70s prog-rock aesthetic shapes every drum production choice",
         "Room ambience prioritized over close-miked density — opposite of Bogren's Watershed approach",
@@ -762,7 +762,7 @@ export const articles = {
     "faq": [
       {
         "question": "What drum kit did Martin Axenrot use on Opeth's Heritage?",
-        "answer": "Martin Axenrot recorded Opeth's Heritage (2011) using the same custom hand-made DW drum kit he had used on Watershed — no gear change accompanied the band's stylistic pivot to prog rock. Configuration: twin 22\"x18\" bass drums, 10\" and 12\" rack toms, 14\" and 16\" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. The kit was tracked at Fascination Street Studios in Örebro, Sweden, produced by Mikael Åkerfeldt."
+        "answer": "Martin Axenrot recorded Opeth's Heritage (2011) using the same custom hand-made DW drum kit he had used on Watershed — no gear change accompanied the band's stylistic pivot to prog rock. Configuration: twin 22\"x18\" bass drums, 10\" and 12\" rack toms, 14\" and 16\" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. The kit was tracked at Atlantis Studios in Stockholm, Sweden, produced by Mikael Åkerfeldt."
       },
       {
         "question": "Why did Opeth go prog on Heritage?",
@@ -797,7 +797,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-27",
-          "dateModified": "2026-06-27"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",
@@ -830,7 +830,7 @@ export const articles = {
               "name": "What drum kit did Martin Axenrot use on Opeth's Heritage?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Martin Axenrot recorded Opeth's Heritage in 2011 using the same custom hand-made DW drum kit he played on Watershed, with twin 22 inch bass drums, 10 and 12 inch rack toms, and 14 and 16 inch floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. Recorded at Fascination Street Studios in Orebro, Sweden, produced by Mikael Akerfeldt."
+                "text": "Martin Axenrot recorded Opeth's Heritage in 2011 using the same custom hand-made DW drum kit he played on Watershed, with twin 22 inch bass drums, 10 and 12 inch rack toms, and 14 and 16 inch floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals. Recorded at Atlantis Studios in Stockholm, Sweden, produced by Mikael Akerfeldt."
               }
             },
             {

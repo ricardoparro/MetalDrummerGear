@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 26, 2008 (September 1 in the UK and Europe), *Motörizer* is Motörhead's sixteenth studio album and the third consecutive record produced by Cameron Webb, following *Inferno* (2004) and *Kiss of Death* (2006). Notably, Mikkey Dee's drums for the album were tracked at Studio 606 — Dave Grohl's Foo Fighters recording facility in Northridge, California — with additional sessions and mixing handled at Sage and Sound in Los Angeles.
+Released on August 26, 2008 (September 1 in the UK and Europe), *Motörizer* is Motörhead's nineteenth studio album and the third consecutive record produced by Cameron Webb, following *Inferno* (2004) and *Kiss of Death* (2006). Notably, Mikkey Dee's drums for the album were tracked at Studio 606 — Dave Grohl's Foo Fighters recording facility in Northridge, California — with additional sessions and mixing handled at Sage and Sound in Los Angeles.
 
 The album became a genuine commercial milestone for a band nearly 35 years into its career: *Motörizer* reached #32 on the UK Albums Chart, Motörhead's highest UK chart position since *1916* in 1991, alongside #5 in Germany, #9 in Finland, and #2 on the UK's dedicated Rock & Metal Chart, plus a Billboard 200 appearance at #82 in the United States. Recording stretched from late 2007 into June 2008, with the bulk of tracking taking place across the spring — a comparatively tight window for a band with Motörhead's road schedule.
 
@@ -71,7 +71,7 @@ The Sonor SQ2 configuration refined here carried Dee through *The Wörld Is Your
 
 ## Key Facts
 
-- Released August 26, 2008 (September 1 UK/Europe) — Motörhead's sixteenth studio album
+- Released August 26, 2008 (September 1 UK/Europe) — Motörhead's nineteenth studio album
 - Drums recorded at Studio 606, Dave Grohl's Foo Fighters facility in Northridge, California
 - Reached #32 on the UK Albums Chart — Motörhead's highest UK position since 1916 (1991)
 - "Rock Out" served as the theme for WWE's Unforgiven pay-per-view event
@@ -117,4 +117,4 @@ A: By *Motörizer*, Mikkey Dee's cymbal setup had shifted almost entirely to the
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

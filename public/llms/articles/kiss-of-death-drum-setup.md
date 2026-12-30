@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 29, 2006, *Kiss of Death* is Motörhead's fifteenth studio album — and the record where Mikkey Dee's gear underwent its most significant change since joining the band in 1992. After more than a decade on Tama drums, Dee switched to a Sonor SQ2 kit for these sessions, beginning a setup he would refine and rely on for nearly the next ten years, all the way through *Bad Magic* (2015).
+Released on August 29, 2006, *Kiss of Death* is Motörhead's eighteenth studio album — and the record where Mikkey Dee's gear underwent its most significant change since joining the band in 1992. After more than a decade on Tama drums, Dee switched to a Sonor SQ2 kit for these sessions, beginning a setup he would refine and rely on for nearly the next ten years, all the way through *Bad Magic* (2015).
 
 Recorded across Paramount Recording Studios, NRG Studios, and Maple Studios in the Hollywood area, *Kiss of Death* reunited the band with producer Cameron Webb, who had steered *Inferno* two years earlier. The album became Motörhead's ninth release for Steamhammer/SPV and, notably, charted at #4 in Germany — the band's highest German chart position up to that point in its career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82.
 
@@ -71,7 +71,7 @@ The Sonor SQ2 introduced here would carry Dee through *Motörizer* (2008) and be
 
 ## Key Facts
 
-- Released August 29, 2006 — Motörhead's fifteenth studio album and ninth for Steamhammer/SPV
+- Released August 29, 2006 — Motörhead's eighteenth studio album and ninth for Steamhammer/SPV
 - Mikkey Dee switched from Tama to a Sonor SQ2 kit for these sessions
 - Charted at #4 in Germany — the band's highest German chart position to that date
 - Features guest contributions from C.C. DeVille (Poison), Mike Inez (Alice in Chains), and Zoltán Téglás (Ignite)
@@ -99,7 +99,7 @@ A: *Kiss of Death* (2006) features several notable guest contributions: Poison g
 
 **Q: How did Kiss of Death perform commercially?**
 
-A: *Kiss of Death* charted at #4 in Germany — Motörhead's highest German chart position up to that point in the band's career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82 in the United States. It was Motörhead's ninth album released through Steamhammer/SPV and the fifteenth studio album of the band's career overall.
+A: *Kiss of Death* charted at #4 in Germany — Motörhead's highest German chart position up to that point in the band's career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82 in the United States. It was Motörhead's ninth album released through Steamhammer/SPV and the eighteenth studio album of the band's career overall.
 
 ## Related Articles
 
@@ -118,4 +118,4 @@ A: *Kiss of Death* charted at #4 in Germany — Motörhead's highest German char
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -3709,7 +3709,7 @@ export const articles = {
     "producer": "Cameron Webb",
     "isAlbumArticle": true,
     "datePublished": "2026-07-08",
-    "dateModified": "2026-07-08",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Kiss of Death Drum Setup: Mikkey Dee's Gear on Motörhead's 2006 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Kiss of Death (2006) — the album where he switched from Tama to Sonor SQ2 drums. Complete breakdown of the new Sonor SQ2 kit, Paiste cymbals, and the band's highest German chart entry to date.",
@@ -3726,9 +3726,9 @@ export const articles = {
     "ogImage": "/images/albums/kiss-of-death-drums.webp",
     "intro": {
       "title": "A New Kit for a New Chapter: Mikkey Dee Switches to Sonor SQ2",
-      "content": "Released on August 29, 2006, *Kiss of Death* is Motörhead's fifteenth studio album — and the record where Mikkey Dee's gear underwent its most significant change since joining the band in 1992. After more than a decade on Tama drums, Dee switched to a Sonor SQ2 kit for these sessions, beginning a setup he would refine and rely on for nearly the next ten years, all the way through *Bad Magic* (2015).\n\nRecorded across Paramount Recording Studios, NRG Studios, and Maple Studios in the Hollywood area, *Kiss of Death* reunited the band with producer Cameron Webb, who had steered *Inferno* two years earlier. The album became Motörhead's ninth release for Steamhammer/SPV and, notably, charted at #4 in Germany — the band's highest German chart position up to that point in its career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82.\n\nThe album's thirteen tracks (twelve originals plus a 2006 re-recording of the fan-favorite \"R.A.M.O.N.E.S\") also brought a notable cast of guest musicians into the studio: Poison guitarist C.C. DeVille contributed a guitar solo, Alice in Chains bassist Mike Inez added additional bass work, and Ignite/H2O vocalist Zoltán Téglás lent backing vocals. For an album featuring that much outside talent, Dee's drumming remained the connective tissue holding everything together — the same economical, powerhouse pocket playing that had defined his Motörhead tenure since *Bastards*, and one of the reasons the band could absorb so many outside voices without losing its identity.\n\nCritically, *Kiss of Death* was also the last Motörhead album to feature original cover artwork from longtime band artist Joe Petagno in its initial design generation, closing out an era of the band's visual identity alongside Dee's gear transition. Fittingly, a record defined by change on multiple fronts — new producer relationship deepening, new guest collaborators, new album artwork chapter — also marked the moment Dee's core instrument changed for the first time in fourteen years. This article breaks down the new Sonor SQ2 kit, the continuing Paiste cymbal setup, and the hardware behind one of the most transitional records of Dee's career.",
+      "content": "Released on August 29, 2006, *Kiss of Death* is Motörhead's eighteenth studio album — and the record where Mikkey Dee's gear underwent its most significant change since joining the band in 1992. After more than a decade on Tama drums, Dee switched to a Sonor SQ2 kit for these sessions, beginning a setup he would refine and rely on for nearly the next ten years, all the way through *Bad Magic* (2015).\n\nRecorded across Paramount Recording Studios, NRG Studios, and Maple Studios in the Hollywood area, *Kiss of Death* reunited the band with producer Cameron Webb, who had steered *Inferno* two years earlier. The album became Motörhead's ninth release for Steamhammer/SPV and, notably, charted at #4 in Germany — the band's highest German chart position up to that point in its career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82.\n\nThe album's thirteen tracks (twelve originals plus a 2006 re-recording of the fan-favorite \"R.A.M.O.N.E.S\") also brought a notable cast of guest musicians into the studio: Poison guitarist C.C. DeVille contributed a guitar solo, Alice in Chains bassist Mike Inez added additional bass work, and Ignite/H2O vocalist Zoltán Téglás lent backing vocals. For an album featuring that much outside talent, Dee's drumming remained the connective tissue holding everything together — the same economical, powerhouse pocket playing that had defined his Motörhead tenure since *Bastards*, and one of the reasons the band could absorb so many outside voices without losing its identity.\n\nCritically, *Kiss of Death* was also the last Motörhead album to feature original cover artwork from longtime band artist Joe Petagno in its initial design generation, closing out an era of the band's visual identity alongside Dee's gear transition. Fittingly, a record defined by change on multiple fronts — new producer relationship deepening, new guest collaborators, new album artwork chapter — also marked the moment Dee's core instrument changed for the first time in fourteen years. This article breaks down the new Sonor SQ2 kit, the continuing Paiste cymbal setup, and the hardware behind one of the most transitional records of Dee's career.",
       "keyPoints": [
-        "Released August 29, 2006 — Motörhead's fifteenth studio album and ninth for Steamhammer/SPV",
+        "Released August 29, 2006 — Motörhead's eighteenth studio album and ninth for Steamhammer/SPV",
         "Mikkey Dee switched from Tama to a Sonor SQ2 kit for these sessions",
         "Charted at #4 in Germany — the band's highest German chart position to that date",
         "Features guest contributions from C.C. DeVille (Poison), Mike Inez (Alice in Chains), and Zoltán Téglás (Ignite)",
@@ -3911,7 +3911,7 @@ export const articles = {
       },
       {
         "question": "How did Kiss of Death perform commercially?",
-        "answer": "*Kiss of Death* charted at #4 in Germany — Motörhead's highest German chart position up to that point in the band's career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82 in the United States. It was Motörhead's ninth album released through Steamhammer/SPV and the fifteenth studio album of the band's career overall."
+        "answer": "*Kiss of Death* charted at #4 in Germany — Motörhead's highest German chart position up to that point in the band's career — alongside a UK entry at #45, a Switzerland entry at #26, and a Billboard 200 appearance at #82 in the United States. It was Motörhead's ninth album released through Steamhammer/SPV and the eighteenth studio album of the band's career overall."
       }
     ],
     "evolution": {
@@ -3995,7 +3995,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-08",
-          "dateModified": "2026-07-08"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",
@@ -4085,7 +4085,7 @@ export const articles = {
     "producer": "Cameron Webb",
     "isAlbumArticle": true,
     "datePublished": "2026-07-08",
-    "dateModified": "2026-07-08",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Motörizer Drum Setup: Mikkey Dee's Gear on Motörhead's 2008 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Motörizer (2008) — recorded at Dave Grohl's Studio 606 and the band's highest-charting UK album since 1991. Complete breakdown of the refined Sonor SQ2 kit and Paiste cymbal setup.",
@@ -4102,9 +4102,9 @@ export const articles = {
     "ogImage": "/images/albums/motorizer-drums.webp",
     "intro": {
       "title": "Recording at Dave Grohl's Studio 606: Motörhead's Highest UK Chart Entry in Years",
-      "content": "Released on August 26, 2008 (September 1 in the UK and Europe), *Motörizer* is Motörhead's sixteenth studio album and the third consecutive record produced by Cameron Webb, following *Inferno* (2004) and *Kiss of Death* (2006). Notably, Mikkey Dee's drums for the album were tracked at Studio 606 — Dave Grohl's Foo Fighters recording facility in Northridge, California — with additional sessions and mixing handled at Sage and Sound in Los Angeles.\n\nThe album became a genuine commercial milestone for a band nearly 35 years into its career: *Motörizer* reached #32 on the UK Albums Chart, Motörhead's highest UK chart position since *1916* in 1991, alongside #5 in Germany, #9 in Finland, and #2 on the UK's dedicated Rock & Metal Chart, plus a Billboard 200 appearance at #82 in the United States. Recording stretched from late 2007 into June 2008, with the bulk of tracking taking place across the spring — a comparatively tight window for a band with Motörhead's road schedule.\n\nEleven tracks make up *Motörizer*, running a lean 39 minutes — among the tightest, most economical Motörhead records of the 2000s. The track \"Rock Out\" gained additional visibility as the theme song for WWE's Unforgiven pay-per-view event, putting Mikkey Dee's drumming in front of an audience well outside metal's traditional fanbase. The album also features a guest slide guitar contribution from Wesley Mishener on the bluesy \"English Rose,\" echoing the acoustic detours Dee had navigated on earlier records like *Inferno*'s \"Whorehouse Blues.\"\n\nBy 2008, Dee's Sonor SQ2 kit — introduced two years earlier on *Kiss of Death* — had been refined into a more confident, settled setup, expanded with an extra rack tom and road-tested through two full years of touring. This article breaks down the drum kit, cymbals, and hardware behind one of the most commercially successful late-period Motörhead records, and the unusual circumstance of recording drums in a studio built by one of rock's most famous former drummers.",
+      "content": "Released on August 26, 2008 (September 1 in the UK and Europe), *Motörizer* is Motörhead's nineteenth studio album and the third consecutive record produced by Cameron Webb, following *Inferno* (2004) and *Kiss of Death* (2006). Notably, Mikkey Dee's drums for the album were tracked at Studio 606 — Dave Grohl's Foo Fighters recording facility in Northridge, California — with additional sessions and mixing handled at Sage and Sound in Los Angeles.\n\nThe album became a genuine commercial milestone for a band nearly 35 years into its career: *Motörizer* reached #32 on the UK Albums Chart, Motörhead's highest UK chart position since *1916* in 1991, alongside #5 in Germany, #9 in Finland, and #2 on the UK's dedicated Rock & Metal Chart, plus a Billboard 200 appearance at #82 in the United States. Recording stretched from late 2007 into June 2008, with the bulk of tracking taking place across the spring — a comparatively tight window for a band with Motörhead's road schedule.\n\nEleven tracks make up *Motörizer*, running a lean 39 minutes — among the tightest, most economical Motörhead records of the 2000s. The track \"Rock Out\" gained additional visibility as the theme song for WWE's Unforgiven pay-per-view event, putting Mikkey Dee's drumming in front of an audience well outside metal's traditional fanbase. The album also features a guest slide guitar contribution from Wesley Mishener on the bluesy \"English Rose,\" echoing the acoustic detours Dee had navigated on earlier records like *Inferno*'s \"Whorehouse Blues.\"\n\nBy 2008, Dee's Sonor SQ2 kit — introduced two years earlier on *Kiss of Death* — had been refined into a more confident, settled setup, expanded with an extra rack tom and road-tested through two full years of touring. This article breaks down the drum kit, cymbals, and hardware behind one of the most commercially successful late-period Motörhead records, and the unusual circumstance of recording drums in a studio built by one of rock's most famous former drummers.",
       "keyPoints": [
-        "Released August 26, 2008 (September 1 UK/Europe) — Motörhead's sixteenth studio album",
+        "Released August 26, 2008 (September 1 UK/Europe) — Motörhead's nineteenth studio album",
         "Drums recorded at Studio 606, Dave Grohl's Foo Fighters facility in Northridge, California",
         "Reached #32 on the UK Albums Chart — Motörhead's highest UK position since 1916 (1991)",
         "\"Rock Out\" served as the theme for WWE's Unforgiven pay-per-view event",
@@ -4372,7 +4372,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-08",
-          "dateModified": "2026-07-08"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",

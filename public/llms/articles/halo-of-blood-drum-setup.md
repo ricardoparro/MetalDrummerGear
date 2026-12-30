@@ -14,7 +14,7 @@
 
 Released on June 7, 2013, Halo of Blood is Children of Bodom's eighth full-length album and, in hindsight, the closing chapter of Jaska Raatikainen's ten-year Pearl Masters relationship. Produced by Mikko Karmila, with vocal production by Peter Tägtgren, and recorded at Danger Johnny Studios in Helsinki and Petrax Studios in Hollola, the album arrived two years after Relentless Reckless Forever (2011) and delivered a drum performance built on total familiarity with every piece of hardware in Raatikainen's rig.
 
-For Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Nuclear Blast era.
+For Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Pearl era.
 
 Opener "Waste of Skin" throws the full Pearl Eliminator authority at the listener from the first bar, while the title track "Halo of Blood" balances that aggression with the melodic tom phrasing that has defined Raatikainen's playing since Hatebreeder (1999). This article breaks down every component of Raatikainen's setup on Halo of Blood — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that carried the settled Pearl Masters decade into I Worship Chaos (2015) and beyond.
 
@@ -47,7 +47,7 @@ The K Custom 20" ride continued its role as the warmer counterpoint to the brigh
 
 ## Consolidation, Not Change: Halo of Blood and the End of the Pearl Era
 
-Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Nuclear Blast era.
+Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Pearl era.
 
 What makes Halo of Blood worth studying is exactly this absence of drama: "Waste of Skin" delivers the Pearl Eliminator at total command from the album's opening bar, and the title track balances that aggression with the melodic tom language Raatikainen had been refining since Hatebreeder (1999). Neither track needed to reintroduce the listener to new gear — every component was already a known quantity.
 
@@ -104,4 +104,4 @@ A: Halo of Blood (2013) carries the Pearl Masters MCX kit and the exact gear con
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

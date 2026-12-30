@@ -1,6 +1,6 @@
 # Scott Travis's Drum Setup on Judas Priest's Nostradamus (2008)
 
-> Inside Scott Travis's Pearl Reference Series drum rig on Nostradamus — Judas Priest's ambitious 2008 double concept album about the 16th-century French prophet. UK #7, US #15. The most orchestrated and dynamically demanding album of Travis's career, spanning two discs and over two hours of music.
+> Inside Scott Travis's Pearl Reference Series drum rig on Nostradamus — Judas Priest's ambitious 2008 double concept album about the 16th-century French prophet. No. 30 on the UK Albums Chart, No. 11 on the Billboard 200. The most orchestrated and dynamically demanding album of Travis's career, spanning two discs and over two hours of music.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Scott Travis](/llms/drummers/scott-travis.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on June 13, 2008 through Epic Records and Sony BMG, Judas Priest's seventeenth studio album *Nostradamus* stands as one of the most ambitious projects in the band's fifty-year history. A double concept album spanning over two hours of music across 23 tracks, *Nostradamus* tells the story of the 16th-century French prophet Michel de Nostredame through a combination of heavy metal, orchestral passages, synthesizers, and spoken-word interludes. It charted at #7 in the UK and #15 in the US — a credible chart performance for an album this unconventional.
+Released on June 13, 2008 through Epic Records and Sony BMG, Judas Priest's seventeenth studio album *Nostradamus* stands as one of the most ambitious projects in the band's fifty-year history. A double concept album spanning over two hours of music across 23 tracks, *Nostradamus* tells the story of the 16th-century French prophet Michel de Nostredame through a combination of heavy metal, orchestral passages, synthesizers, and spoken-word interludes. It charted at No. 30 on the UK Albums Chart and No. 11 on the Billboard 200 — a credible chart performance for an album this unconventional.
 
 For Scott Travis — who had anchored the band through the reunion record *Angel of Retribution* (2005) just three years prior — *Nostradamus* represented an entirely different kind of challenge. Where *Painkiller* (1990) demanded speed and *Angel of Retribution* demanded restraint, *Nostradamus* demanded range. The album moves from full-throttle metal to orchestral balladry to atmospheric interludes within single discs, and Travis's drumming had to service all of it.
 
@@ -70,7 +70,7 @@ The concept album that asked heavy metal's most in-demand speed drummer to slow 
 ## Key Facts
 
 - Double concept album spanning 23 tracks and over two hours — Judas Priest's most ambitious studio project
-- UK #7, US #15 — credible chart performance for an unconventional concept double album
+- No. 30 on the UK Albums Chart, No. 11 on the Billboard 200 — credible chart performance for an unconventional concept double album
 - Produced by Glenn Tipton and K. K. Downing
 - Travis's most dynamically demanding Priest album — full-power metal to orchestral ballads within single discs
 - Bridges the arc from Angel of Retribution (2005) to Redeemer of Souls (2014) and Firepower (2018)
@@ -90,7 +90,7 @@ A: On Judas Priest's Nostradamus (2008), Scott Travis played the Pearl Reference
 
 **Q: What was Judas Priest's concept album about Nostradamus?**
 
-A: Judas Priest's 2008 double album Nostradamus tells the story of Michel de Nostredame — the 16th-century French physician and reputed prophet — across 23 tracks and over two hours of music. It is the most ambitious studio project in the band's history, combining heavy metal with orchestral arrangements, choir vocals, synthesizers, and spoken-word interludes. The album chronicles Nostradamus's life chronologically, from his birth and early studies through the Black Death, his prophetic visions, and his death in 1566. It charted at number 7 in the UK and number 15 in the US — creditable figures for a project this unconventional. Scott Travis's drumming adapted to the format by playing architecturally rather than continuously, entering and exiting across the album's 23 tracks in service of the narrative rather than the rhythm.
+A: Judas Priest's 2008 double album Nostradamus tells the story of Michel de Nostredame — the 16th-century French physician and reputed prophet — across 23 tracks and over two hours of music. It is the most ambitious studio project in the band's history, combining heavy metal with orchestral arrangements, choir vocals, synthesizers, and spoken-word interludes. The album chronicles Nostradamus's life chronologically, from his birth and early studies through the Black Death, his prophetic visions, and his death in 1566. It charted at No. 30 on the UK Albums Chart and No. 11 on the Billboard 200 — creditable figures for a project this unconventional. Scott Travis's drumming adapted to the format by playing architecturally rather than continuously, entering and exiting across the album's 23 tracks in service of the narrative rather than the rhythm.
 
 **Q: How does Nostradamus fit in Scott Travis's career with Judas Priest?**
 

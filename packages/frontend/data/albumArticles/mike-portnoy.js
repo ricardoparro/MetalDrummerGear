@@ -3957,7 +3957,7 @@ export const articles = {
     "producer": "Mike Elizondo",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Nightmare Drum Setup — Mike Portnoy's Tribute Performance for Avenged Sevenfold (2010)",
     "description": "Complete breakdown of Mike Portnoy's drum gear on Avenged Sevenfold's Nightmare (2010). Tama Starclassic Maple kit, Sabian HHX Evolution cymbals — the story of how Dream Theater's drummer stepped in as tribute fill-in after The Rev's death.",
@@ -3975,7 +3975,7 @@ export const articles = {
     "ogImage": "/images/albums/nightmare-drums.webp",
     "intro": {
       "title": "The Tribute Album: Mike Portnoy Steps In for The Rev",
-      "content": "Released on July 27, 2010, *Nightmare* is the fifth studio album from Avenged Sevenfold and one of the most emotionally charged records in modern heavy metal history. It was recorded in the aftermath of a tragedy: founding drummer Jimmy \"The Rev\" Sullivan died on December 28, 2009, at age 28. The Rev had already composed drum parts for most of the album before his death. The band, determined to complete the record as a tribute, reached out to Mike Portnoy — then Dream Theater's drummer and a close friend of The Rev — to record those parts in his honor.\n\nPortnoy's role on *Nightmare* is unique in the MetalForge catalog and in modern metal history: a guest fill-in who was not auditioning for the position, not joining the band, and not trying to impose his own identity on the recording. His task was to learn The Rev's compositions as faithfully as possible and deliver them with the technical authority and emotional weight the tribute demanded. It is one of the most selfless performances in contemporary heavy metal drumming.\n\nThe result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and went Multi-Platinum in the United States. The single \"So Far Away,\" a ballad dedicated directly to The Rev, received a **Grammy nomination**. The album reached the UK Top 3 and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.\n\nFor the drum gear, Portnoy brought his 2010 touring configuration: a **Tama Starclassic Maple** kit and a **Sabian HHX Evolution cymbal rig** — equipment refined across years of high-demand Dream Theater touring. He was in peak physical and technical form, having just completed the *Black Clouds & Silver Linings* (2009) cycle. The Nightmare sessions put that form in service of someone else's music, which makes the performances all the more remarkable.\n\nThis article documents the gear Mike Portnoy used on *Nightmare*, the context of his guest appearance, and what this recording means in both his career arc and the broader A7X drummer narrative.",
+      "content": "Released on July 27, 2010, *Nightmare* is the fifth studio album from Avenged Sevenfold and one of the most emotionally charged records in modern heavy metal history. It was recorded in the aftermath of a tragedy: founding drummer Jimmy \"The Rev\" Sullivan died on December 28, 2009, at age 28. The Rev had already composed drum parts for most of the album before his death. The band, determined to complete the record as a tribute, reached out to Mike Portnoy — then Dream Theater's drummer and a close friend of The Rev — to record those parts in his honor.\n\nPortnoy's role on *Nightmare* is unique in the MetalForge catalog and in modern metal history: a guest fill-in who was not auditioning for the position, not joining the band, and not trying to impose his own identity on the recording. His task was to learn The Rev's compositions as faithfully as possible and deliver them with the technical authority and emotional weight the tribute demanded. It is one of the most selfless performances in contemporary heavy metal drumming.\n\nThe result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and was certified Platinum in the United States. The single \"So Far Away,\" a ballad dedicated directly to The Rev, received a **Grammy nomination**. The album reached No. 5 on the UK Albums Chart and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.\n\nFor the drum gear, Portnoy brought his 2010 touring configuration: a **Tama Starclassic Maple** kit and a **Sabian HHX Evolution cymbal rig** — equipment refined across years of high-demand Dream Theater touring. He was in peak physical and technical form, having just completed the *Black Clouds & Silver Linings* (2009) cycle. The Nightmare sessions put that form in service of someone else's music, which makes the performances all the more remarkable.\n\nThis article documents the gear Mike Portnoy used on *Nightmare*, the context of his guest appearance, and what this recording means in both his career arc and the broader A7X drummer narrative.",
       "keyPoints": [
         "Mike Portnoy served as a tribute guest fill-in — not an official A7X member — recording The Rev's own drum compositions",
         "The Rev (Jimmy Sullivan) died December 28, 2009 at age 28; Portnoy was personally close to Sullivan and accepted out of respect",
@@ -4236,7 +4236,7 @@ export const articles = {
       },
       {
         "question": "Was Avenged Sevenfold's Nightmare Grammy-nominated?",
-        "answer": "\"So Far Away\" — the Grammy-nominated tribute ballad from Nightmare — received Academy recognition for its emotional power and craft. The album debuted at #1 on the Billboard 200, went Multi-Platinum in the United States, and reached the UK Top 3. Nightmare is Avenged Sevenfold's highest-charting album and one of the most commercially successful heavy metal records of 2010."
+        "answer": "\"So Far Away\" — the Grammy-nominated tribute ballad from Nightmare — received Academy recognition for its emotional power and craft. The album debuted at #1 on the Billboard 200, was certified Platinum in the United States, and reached No. 5 on the UK Albums Chart. Nightmare is Avenged Sevenfold's highest-charting album and one of the most commercially successful heavy metal records of 2010."
       }
     ],
     "conclusion": {
@@ -4254,7 +4254,7 @@ export const articles = {
           "name": "MetalForge Editorial"
         },
         "datePublished": "2026-06-27",
-        "dateModified": "2026-06-27"
+        "dateModified": "2026-12-30"
       },
       {
         "@context": "https://schema.org",

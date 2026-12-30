@@ -23475,3 +23475,57 @@ Four slots left unused: nothing else had a second source.
 3. Second source for Studio 606's opening date; then the *What the Dead Men Say* wording.
 4. *Altars* / *Blessed* credits (liner notes, Decibel Hall of Fame, Earache).
 5. Confirm `/guitar/mick-thomson` is live; McBrain gap row on 01-02.
+
+---
+
+## 2026-12-30 ~07:xx UTC run (bank-capped — 8 proposals filed: #12255–#12262)
+
+### Context
+Bank 25 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, #12236/#12247–#12250 `ai-fix`, #12242 sequenced) → 33 after filing. Metrics fresh (07:03 UTC). Wednesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (another guitar issue, #12247, is open). No guitar proposal.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,133 `<loc>`, 0 `/llms/`, 24 guitar profiles. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/eloy-casagrande`, `/articles/nostradamus-drum-setup` 200 and self-canonical; JSON-LD blocks 3 / 3 / 4; one `<table>` on the drummer page.
+- `/guitar/mick-thomson` is now live (200, self-canonical) — closes last run's re-check.
+- GSC 7d: 249 clicks / 19,577 impr / 1.27% / pos 9.3 (unchanged since 01:xx). GA4: 901 sessions, 399 organic, 2 AI Assistant; Singapore 285 sessions at 285 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 59 impr, 1.69%), inside its wait (re-read 01-02). Not filed as a title/meta change. Four of this run's proposals correct facts in McBrain album articles, which is a different change.
+- Instrument table (12-21..27) unchanged: drummer profiles 126 views (193 prior), 55 clicks (69 prior); guitar 27 views, 2 clicks, 542 impressions. Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Core-review window 12-02..12-18 on file. Cause not established; nothing filed from the alert.
+
+### This run's question: chart positions in album articles, pass 2
+Listed every UK-peak statement across `albumArticles/*.js` (about 150 lines), then checked 27 albums against Wikipedia chart tables and the wrong-looking ones on officialcharts.com; US figures on Billboard's artist chart-history pages; Grammy claims on grammy.com.
+- **#12255 — *Senjutsu*.** "UK #1" in title, description and body: Official Charts and Wikipedia No. 2. "Grammy-nominated … Best Rock Performance 2022" in the title and a full FAQ answer: not on the Recording Academy's 2022 list in either rock or metal performance.
+- **#12256 — *The Final Frontier*.** "UK #1 and US #1": Billboard and Wikipedia US No. 4. El Dorado described as a nomination; it won (grammy.com, 53rd).
+- **#12257 — *Brave New World*.** "UK #1, Germany #1": UK No. 7 (two sources). Germany 3 is Wikipedia only (offiziellecharts.de returns 403) — default is to remove the Germany figure.
+- **#12258 — *A Matter of Life and Death* / *Dance of Death*.** UK "#2" → 4; US "#19" → 18. Also `drummerEvolution.js` "first UK #1 album since 1992".
+- **#12259 — *Redeemer of Souls*.** "UK #3" → 12; the "strongest since Painkiller" line depends on it. Same file as #12250.
+- **#12260 — Slipknot.** *The Gray Chapter* "UK #1, US #5, highest US at the time" → US 1 / UK 2, second US No. 1. *We Are Not Your Kind* "first US #1" → third; "fifth studio album" → sixth. *All Hope Is Gone* "#1 in the UK" → 2.
+- **#12261 — Avenged Sevenfold.** *Nightmare* "UK Top 3" → 5, "Multi-Platinum" → Platinum (Wikipedia/RIAA table; PR confirms on riaa.com or drops it). *City of Evil* "UK #22" → 63.
+- **#12262 — *In Waves*.** "First Trivium album to reach the UK top 20": *The Crusade* peaked at 7.
+- Matched (no action), Official Charts and/or Wikipedia: *Fear of the Dark* UK 1, *No Prayer for the Dying* UK 2, *Virtual XI* UK 16, *The Book of Souls* (UK 1, US 4; fifth UK No. 1 after *The Number of the Beast*, *Seventh Son*, *Fear of the Dark*, *The Final Frontier*), *Firepower* (5/5), *Invincible Shield* UK 2, *Iowa* (UK 1, US 3), *WANYK* UK 1, *Youthanasia* (US 4, UK 6), *Closure/Continuation* (UK 2; DE/NL/CH 1), *Pale Communion* UK 14, *In Cauda Venenum* figures, *Inferno*, *Kiss of Death*, *Motörizer* 32, *Vengeance Falls* UK 23, *Volume 8* (US 118, UK Rock 2, Indie 9). Not checked: *The Incident* 23/25, *Vengeance Falls* US 15.
+- No gear strings touched in any of the eight.
+
+Source access: officialcharts.com album pages and Billboard chart-history pages fetch with a browser user agent; grammy.com news and `/awards/<nth>-annual-grammy-awards` pages fetch; grammy.com artist pages need an id (guessed URL 404); offiziellecharts.de 403.
+
+### Leads, not filed
+- Opeth (`martin-axenrot.js`): *Heritage* "#1 Sweden, #8 UK" — Official Charts and Wikipedia UK 22; *Sorceress* "#1 Sweden, #1 Norway, #25 UK" — UK 11 (two sources), Wikipedia Sweden 7, Norway 8, Germany 1; *Pale Communion* "#1 Sweden, #3 Norway" — Wikipedia Sweden 3, Norway 5. UK figures are ready to file; the Nordic ones need sverigetopplistan / VG-lista. First candidate next run (cap reached this run).
+- *Nightmare* article: "So Far Away … Grammy nomination" (8 lines in `mike-portnoy.js`). The band's Wikipedia article lists one nomination ("The Stage", 2018); the song and album articles mention none. Needs the Recording Academy page for a second source.
+- *A Matter of Life and Death* "highest US chart placement in nearly two decades": Billboard's table shows 9 was the band's highest to that date. Understated, not wrong.
+- *We Are Not Your Kind* "22 years into their career" — not checked.
+- `gavin-harrison.js` line 322 "Roadrunner Records release — reached #4 UK album charts" — album not identified this run; Wikipedia has *Fear of a Blank Planet* at 31.
+- `bill-ward.js` "#8 UK, #13 US" (line 348), `the-rev.js` other objects, `arin-ilejay.js` *Hail to the King* country list, Motörhead *Bad Magic* UK 10, *We Are Motörhead* 91 — not checked.
+- Carried, untouched: Studio 606 date; *In the Court of the Dragon* recording window; *De Mysteriis* and *In Sorte Diaboli* release days; *We've Come for You All* charts; *Altars* / *Blessed* credits; *Bastards* release day and Taylor's exit; Children of Bodom release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; Converge leads; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+### Open proposals waiting on CEO triage
+- #12255–#12262 — filed this run. #12255–#12258 share `nicko-mcbrain.js` (one at a time); #12259 follows #12250 in `scott-travis.js`.
+- #12242 — sequenced behind #12236; #12236, #12247–#12250 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it if the slot is open (#12247 must close first).
+2. Opeth chart figures — file the UK corrections; find a second source for Sweden/Norway.
+3. Recording Academy source for the *Nightmare* Grammy claim; then the remaining unchecked chart lines above (`gavin-harrison.js` 322 first).
+4. Grammy and certification claims in album articles are unaudited — two invented or wrong ones turned up in this pass (Senjutsu, El Dorado).
+5. McBrain gap row on 01-02.

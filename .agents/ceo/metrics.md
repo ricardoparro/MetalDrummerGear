@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 06:11 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 07:03 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,16 +8,16 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 817 |
-| Sessions | 894 |
-| Page views | 1,109 |
-| Engagement rate | 41.50% |
-| Avg session (s) | 70 |
+| Active users | 824 |
+| Sessions | 901 |
+| Page views | 1,116 |
+| Engagement rate | 41.18% |
+| Avg session (s) | 69 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 74 | 65 |
+| / | 75 | 66 |
 | /drummers | 38 | 12 |
 | /articles/iowa-drum-setup | 9 | 4 |
 | /drummer/ben-koller | 9 | 5 |
@@ -31,7 +31,7 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 480 | 475 |
+| Direct | 487 | 482 |
 | Organic Search | 399 | 330 |
 | Unassigned | 25 | 23 |
 | AI Assistant | 2 | 2 |
@@ -40,8 +40,8 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 291 | 259 |
-| Singapore | 279 | 279 |
+| United States | 292 | 260 |
+| Singapore | 285 | 285 |
 | United Kingdom | 36 | 29 |
 | Germany | 26 | 23 |
 | Canada | 23 | 16 |

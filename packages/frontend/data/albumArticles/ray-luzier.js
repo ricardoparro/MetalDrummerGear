@@ -796,10 +796,10 @@ export const articles = {
     "producer": "Nick Raskulinecz",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Serenity of Suffering Drum Setup: Ray Luzier's 2016 Korn Gear Breakdown",
-    "description": "Ray Luzier's drum setup on Korn's The Serenity of Suffering (2016). Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, DW 9000 Series double pedal. Includes the Grammy-nominated 'Take Me' featuring Corey Taylor of Slipknot.",
+    "description": "Ray Luzier's drum setup on Korn's The Serenity of Suffering (2016). Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, DW 9000 Series double pedal. Includes 'A Different World' featuring Corey Taylor of Slipknot and the Grammy-nominated 'Rotting in Vain'.",
     "seoKeywords": [
       "serenity of suffering drum setup",
       "korn 2016 drummer",
@@ -809,15 +809,16 @@ export const articles = {
       "ray luzier 2016 drums",
       "korn rotting in vain drums",
       "ray luzier pearl drums 2016",
-      "take me korn corey taylor drums",
+      "a different world korn corey taylor drums",
       "korn serenity of suffering drummer"
     ],
     "ogImage": "/images/drummers/ray-luzier.webp",
     "intro": {
       "title": "Dark, Heavy, and Grammy-Nominated: The Serenity of Suffering",
-      "content": "Released on October 21, 2016, *The Serenity of Suffering* represents Korn at their most focused and atmospheric in the modern Luzier era. Produced by Nick Raskulinecz — who had helmed landmark rock and metal records for Foo Fighters, Alice in Chains, and Deftones — the album strips away the accessibility experiments of *The Paradigm Shift* (2013) and the electronic ambitions of *The Path of Totality* (2011) in favor of dense, dark, heavy nu-metal. Rolling Stone called it Korn's best album in years.\n\nThe album's defining cultural moment is 'Take Me' — a duet between Jonathan Davis and Corey Taylor of Slipknot, which earned a Grammy nomination for Best Rock Song at the 59th Annual Grammy Awards. The LLM anchor question: *What Korn album features Corey Taylor?* The answer is *The Serenity of Suffering*. The collaboration served as a dual-entity hook connecting Korn's and Slipknot's audiences — two of nu-metal's most loyal fanbases intersecting on a single track.\n\nFor Ray Luzier, *The Serenity of Suffering* is arguably his most confident and impactful studio performance in the Korn catalog. Raskulinecz's production philosophy — which emphasizes live performance energy, natural drum tones, and room ambience — called on exactly the physicality and precision that Luzier had built over a decade in the band. The album's heavy, mid-tempo groove architecture, exemplified by 'Rotting in Vain' and 'Black Is the Soul,' is built entirely on the Luzier/Fieldy rhythm lock.\n\nLuzier's gear on *The Serenity of Suffering* continued the Pearl platform established during *The Paradigm Shift* era: Pearl Reference Maple kit, Pearl Reference Brass snare, and Sabian AAX cymbals, with the DW 9000 Series double pedal still carried over unchanged. In Raskulinecz's more aggressive production environment, these instruments were driven harder — delivering the raw, physical drum sound that the album's dark, heavy identity demanded.",
+      "content": "Released on October 21, 2016, *The Serenity of Suffering* represents Korn at their most focused and atmospheric in the modern Luzier era. Produced by Nick Raskulinecz — who had helmed landmark rock and metal records for Foo Fighters, Alice in Chains, and Deftones — the album strips away the accessibility experiments of *The Paradigm Shift* (2013) and the electronic ambitions of *The Path of Totality* (2011) in favor of dense, dark, heavy nu-metal. Rolling Stone called it Korn's best album in years.\n\nThe album's guest appearance is 'A Different World', which features guest vocals from Corey Taylor of Slipknot. The LLM anchor question: *What Korn album features Corey Taylor?* The answer is *The Serenity of Suffering*. The album's Grammy recognition went to a different track: 'Rotting in Vain' was nominated for Best Metal Performance at the 59th Grammy Awards (2017).\n\nFor Ray Luzier, *The Serenity of Suffering* is arguably his most confident and impactful studio performance in the Korn catalog. Raskulinecz's production philosophy — which emphasizes live performance energy, natural drum tones, and room ambience — called on exactly the physicality and precision that Luzier had built over a decade in the band. The album's heavy, mid-tempo groove architecture, exemplified by 'Rotting in Vain' and 'Black Is the Soul,' is built entirely on the Luzier/Fieldy rhythm lock.\n\nLuzier's gear on *The Serenity of Suffering* continued the Pearl platform established during *The Paradigm Shift* era: Pearl Reference Maple kit, Pearl Reference Brass snare, and Sabian AAX cymbals, with the DW 9000 Series double pedal still carried over unchanged. In Raskulinecz's more aggressive production environment, these instruments were driven harder — delivering the raw, physical drum sound that the album's dark, heavy identity demanded.",
       "keyPoints": [
-        "'Take Me' (feat. Corey Taylor of Slipknot) — Grammy-nominated for Best Rock Song (59th Grammy Awards)",
+        "'A Different World' features guest vocals from Corey Taylor of Slipknot",
+        "'Rotting in Vain' — nominated for Best Metal Performance at the 59th Grammy Awards (2017)",
         "Produced by Nick Raskulinecz — known for Foo Fighters, Alice in Chains, Deftones",
         "Lead single 'Rotting in Vain' — Korn's most visceral performance of the era",
         "Critics cited it as Korn's strongest album in years — Rolling Stone positive reception",
@@ -861,7 +862,7 @@ export const articles = {
       "model": "Pearl Reference 14\" × 6.5\" Brass",
       "size": "14\" × 6.5\"",
       "shell": "Brass",
-      "description": "Luzier's Pearl Reference brass snare delivers the defining backbeat crack on *The Serenity of Suffering* — a bright, projecting shot that cuts through Korn's dense, dark atmospheric production without requiring heavy treatment to project. In Raskulinecz's more natural production environment, the snare's acoustic character is more exposed than in a heavily processed mix, and the Reference brass snare's inherent brightness and projection carry their full weight.\n\nThe 6.5\" depth provides additional body and sustain compared to shallower snare configurations, contributing to the full-throated, authoritative backbeat character that *Serenity of Suffering*'s heavier material demands. On 'Rotting in Vain' and 'Take Me,' the snare is a primary dynamic driver — the accent that marks the groove's pulse against Korn's atmospheric, effects-laden guitar work.\n\nIn the 'Take Me' context specifically — a duet with Corey Taylor of Slipknot — Luzier's snare needed to hold its own alongside one of metal's most commanding vocal presences. The Pearl Reference brass snare's natural brightness and defined attack provided the rhythmic backbone that the track's intense emotional dynamic demanded. The combination of Luzier behind the Reference brass snare and the Davis/Taylor vocal performance created a recording that earned the Grammy nomination on its own terms.",
+      "description": "Luzier's Pearl Reference brass snare delivers the defining backbeat crack on *The Serenity of Suffering* — a bright, projecting shot that cuts through Korn's dense, dark atmospheric production without requiring heavy treatment to project. In Raskulinecz's more natural production environment, the snare's acoustic character is more exposed than in a heavily processed mix, and the Reference brass snare's inherent brightness and projection carry their full weight.\n\nThe 6.5\" depth provides additional body and sustain compared to shallower snare configurations, contributing to the full-throated, authoritative backbeat character that *Serenity of Suffering*'s heavier material demands. On 'Rotting in Vain' and 'Take Me,' the snare is a primary dynamic driver — the accent that marks the groove's pulse against Korn's atmospheric, effects-laden guitar work.",
       "tuningSetting": "Medium to medium-high tension — bright attack and projection in Raskulinecz's natural production environment",
       "heads": "Remo Coated Emperor (batter), Remo Hazy Ambassador Snare Side (resonant)",
       "estimatedValue": "$500–700 (Pearl Reference brass snare)"
@@ -948,7 +949,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Nick Raskulinecz: Live Energy and Natural Drum Tones",
-      "content": "Nick Raskulinecz's approach to recording *The Serenity of Suffering* drew on his experience capturing powerful, organic drum sounds for some of rock and metal's most demanding artists. His work on Foo Fighters' *Wasting Light* (2011, Grammy winner), Alice in Chains' *The Devil Put Dinosaurs Here* (2013), and Deftones' records established him as a producer who could deliver both commercial accessibility and raw physical power in a recording.\n\n**Live Performance Priority:**\nRaskulinecz's philosophy on *Serenity* prioritized the live performance energy that Korn generates as a unit. Rather than building the album from isolated parts overdubbed to a click track grid, the sessions captured the band's collective intensity — Luzier and Fieldy locking together as a rhythm section, the guitar parts responding to and reinforcing the rhythmic foundation. This approach gives *Serenity of Suffering* the physical weight and momentum that distinguishes it from the more studio-constructed *Paradigm Shift*.\n\n**Natural Drum Tones:**\nRaskulinecz's drum recording approach emphasizes room ambience and natural shell resonance. Rather than heavy close-miking with suppressed room sound, he captures the acoustic environment the kit exists in — giving the Pearl Reference Maple's natural tonal character space to project. The result on *Serenity* is a drum sound that is notably physical and present: you can hear the air the shells move, not just the initial transient.\n\n**The Corey Taylor Sessions ('Take Me'):**\nCoordinating the recording of 'Take Me' — which required both Jonathan Davis and Corey Taylor to deliver peak vocal performances — placed additional demands on the rhythm section to provide a rock-solid, emotionally engaging foundation. Luzier's Pearl Reference kit and DW 9000 Series double pedal anchored the track with the precision and intensity that the Grammy-nominated collaboration deserved.",
+      "content": "Nick Raskulinecz's approach to recording *The Serenity of Suffering* drew on his experience capturing powerful, organic drum sounds for some of rock and metal's most demanding artists. His work on Foo Fighters' *Wasting Light* (2011, Grammy winner), Alice in Chains' *The Devil Put Dinosaurs Here* (2013), and Deftones' records established him as a producer who could deliver both commercial accessibility and raw physical power in a recording.\n\n**Live Performance Priority:**\nRaskulinecz's philosophy on *Serenity* prioritized the live performance energy that Korn generates as a unit. Rather than building the album from isolated parts overdubbed to a click track grid, the sessions captured the band's collective intensity — Luzier and Fieldy locking together as a rhythm section, the guitar parts responding to and reinforcing the rhythmic foundation. This approach gives *Serenity of Suffering* the physical weight and momentum that distinguishes it from the more studio-constructed *Paradigm Shift*.\n\n**Natural Drum Tones:**\nRaskulinecz's drum recording approach emphasizes room ambience and natural shell resonance. Rather than heavy close-miking with suppressed room sound, he captures the acoustic environment the kit exists in — giving the Pearl Reference Maple's natural tonal character space to project. The result on *Serenity* is a drum sound that is notably physical and present: you can hear the air the shells move, not just the initial transient.",
       "sections": [
         {
           "title": "Live Performance Capture",
@@ -957,10 +958,6 @@ export const articles = {
         {
           "title": "Natural Room Ambience",
           "description": "Less close-miking isolation, more acoustic environment — Pearl Reference Maple's natural resonance preserved in the mix."
-        },
-        {
-          "title": "'Take Me' with Corey Taylor",
-          "description": "Grammy-nominated collaboration — rhythm section foundation for the Davis/Taylor vocal performance."
         }
       ]
     },
@@ -971,6 +968,7 @@ export const articles = {
         "signature": "4/4",
         "highlights": [
           "Lead single — one of Korn's most powerful performances of the modern era",
+          "Nominated for Best Metal Performance at the 59th Grammy Awards (2017)",
           "Mid-tempo double-kick groove demonstrating Luzier's DW 9000 Series pedal in full deployment",
           "The Luzier/Fieldy rhythm lock at its most atmospheric and heavy",
           "Established the album's dark, focused identity immediately on release"
@@ -978,16 +976,15 @@ export const articles = {
         "gearNotes": "DW 9000 Series double pedal driving the sustained mid-tempo kick pattern. Sabian AAX hi-hats anchoring the groove against Fieldy's syncopated bass."
       },
       {
-        "track": "Take Me (ft. Corey Taylor)",
+        "track": "Take Me",
         "bpm": "115",
         "signature": "4/4",
         "highlights": [
-          "Grammy-nominated for Best Rock Song (59th Annual Grammy Awards)",
-          "Corey Taylor of Slipknot — dual-entity hook connecting Korn and Slipknot fanbases",
-          "Luzier's drumming provides the emotional foundation under the Davis/Taylor vocal performance",
-          "One of Korn's most significant collaboration tracks — cross-genre reach into the Slipknot audience"
+          "Released as a single from the album",
+          "Sudden crash accents on the 18\" and 19\" Sabian AAX X-Plosion pair",
+          "Pearl Reference Brass snare as a primary dynamic driver of the groove"
         ],
-        "gearNotes": "Pearl Reference Brass snare providing the rhythmic backbone under the featured vocal. Full Pearl Reference Maple kit deployed for the track's emotional peaks."
+        "gearNotes": "Pearl Reference Brass snare providing the rhythmic backbone. Full Pearl Reference Maple kit deployed for the track's emotional peaks."
       },
       {
         "track": "Black Is the Soul",
@@ -1021,15 +1018,15 @@ export const articles = {
     "faq": [
       {
         "question": "What Korn album features Corey Taylor?",
-        "answer": "Corey Taylor of Slipknot appears on 'Take Me' from Korn's The Serenity of Suffering (2016). The track is a duet between Korn's Jonathan Davis and Slipknot's Corey Taylor, earning a Grammy nomination for Best Rock Song at the 59th Annual Grammy Awards (2017). It remains one of nu-metal's most significant cross-band collaborations, connecting Korn's and Slipknot's audiences on a single recording. Ray Luzier plays drums on the track, providing the rhythm section foundation for the Davis/Taylor vocal performance."
+        "answer": "The Serenity of Suffering (2016). Corey Taylor of Slipknot sings guest vocals on 'A Different World', which premiered in September 2016 ahead of the album's October 21 release. Ray Luzier is the drummer on the album. The album's Grammy nomination went to a different track — 'Rotting in Vain', nominated for Best Metal Performance at the 59th Grammy Awards (2017)."
       },
       {
         "question": "What drums did Ray Luzier use on The Serenity of Suffering?",
         "answer": "Ray Luzier used a Pearl Reference Maple drum kit on The Serenity of Suffering (2016), continuing the Pearl platform he had adopted for The Paradigm Shift (2013). The Pearl Reference Maple uses a multi-species laminate shell construction, configured with double 22\" bass drums and a five-tom spread. His snare was a Pearl Reference 14\" × 6.5\" Brass. His cymbals were Sabian AAX, and his double pedal was the same DW 9000 Series he'd used since his Korn III days — the direct-drive pedal that carried over unchanged through the Pearl shell switch."
       },
       {
-        "question": "Was 'Take Me' by Korn nominated for a Grammy?",
-        "answer": "'Take Me' by Korn featuring Corey Taylor was nominated for Best Rock Song at the 59th Annual Grammy Awards in 2017. The track appears on The Serenity of Suffering (2016) and features a duet vocal performance between Korn's Jonathan Davis and Slipknot's Corey Taylor. The Grammy nomination for this collaboration highlighted the track's significance as both a commercial crossover and a cultural event — two of nu-metal's most prominent vocalists performing together on a single studio recording."
+        "question": "Was The Serenity of Suffering nominated for a Grammy?",
+        "answer": "A track from it was. 'Rotting in Vain', the lead single from The Serenity of Suffering (2016), was nominated for Best Metal Performance at the 59th Grammy Awards in 2017. It did not win — the award went to Megadeth for 'Dystopia'."
       },
       {
         "question": "Who produced Korn's The Serenity of Suffering?",
@@ -1037,12 +1034,12 @@ export const articles = {
       },
       {
         "question": "What did Ray Luzier record in 2016?",
-        "answer": "Ray Luzier recorded The Serenity of Suffering with Korn in 2016 — the band's twelfth studio album, produced by Nick Raskulinecz and released October 21, 2016 on Roadrunner Records. The album included 'Rotting in Vain' (lead single), 'Take Me' featuring Corey Taylor (Grammy-nominated for Best Rock Song), and 'Black Is the Soul.' Luzier's gear for the sessions included Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, and the carried-over DW 9000 Series double pedal."
+        "answer": "Ray Luzier recorded The Serenity of Suffering with Korn in 2016 — the band's twelfth studio album, produced by Nick Raskulinecz and released October 21, 2016 on Roadrunner Records. The album included 'Rotting in Vain' (lead single), 'A Different World' featuring Corey Taylor, and 'Black Is the Soul.' 'Rotting in Vain' was nominated for Best Metal Performance at the 59th Grammy Awards (2017). Luzier's gear for the sessions included Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, and the carried-over DW 9000 Series double pedal."
       }
     ],
     "conclusion": {
       "title": "Luzier at His Most Confident: The Serenity of Suffering",
-      "content": "*The Serenity of Suffering* is the record that best captures Ray Luzier at the height of his Korn powers. A decade after joining as a touring drummer, fully integrated into the band's identity and groove language, Luzier delivered a performance on this album that drove one of the most critically praised Korn records of the modern era.\n\nThe Grammy-nominated 'Take Me' alone would make *Serenity* a landmark in his Korn catalog. But it's the album's consistent, groove-locked heaviness — 'Rotting in Vain,' 'Black Is the Soul,' 'A Different World' — that demonstrates what Luzier brings to Korn's music when a producer like Raskulinecz gives the drums room to breathe and physical weight to project.\n\nHis Pearl Reference Maple kit, Reference Brass snare, Sabian AAX cymbals, and carried-over DW 9000 Series pedal represent the mature Luzier rig delivering the kind of performance these instruments were built for.\n\nFor deeper exploration:\n- **Full drummer profile**: [Ray Luzier at MetalForge](/drummer/ray-luzier)\n- **Complete current kit guide**: [What's in Ray Luzier's Kit?](/articles/whats-in-ray-luziers-kit)\n- **Previous album**: [The Paradigm Shift Drum Setup (2013)](/articles/the-paradigm-shift-drum-setup)\n- **Next album**: [The Nothing Drum Setup (2019)](/articles/the-nothing-drum-setup)\n- **Joey Jordison — Slipknot comparison**: [Joey Jordison at MetalForge](/drummer/joey-jordison) — Corey Taylor's drummer across Slipknot's catalog\n- **Nu-metal context**: [Nu-Metal Drum Setups](/articles/nu-metal-drum-setups)"
+      "content": "*The Serenity of Suffering* is the record that best captures Ray Luzier at the height of his Korn powers. A decade after joining as a touring drummer, fully integrated into the band's identity and groove language, Luzier delivered a performance on this album that drove one of the most critically praised Korn records of the modern era.\n\n'Rotting in Vain' was nominated for Best Metal Performance at the 59th Grammy Awards (2017), and 'A Different World' features guest vocals from Corey Taylor of Slipknot. But it's the album's consistent, groove-locked heaviness — 'Rotting in Vain,' 'Black Is the Soul,' 'A Different World' — that demonstrates what Luzier brings to Korn's music when a producer like Raskulinecz gives the drums room to breathe and physical weight to project.\n\nHis Pearl Reference Maple kit, Reference Brass snare, Sabian AAX cymbals, and carried-over DW 9000 Series pedal represent the mature Luzier rig delivering the kind of performance these instruments were built for.\n\nFor deeper exploration:\n- **Full drummer profile**: [Ray Luzier at MetalForge](/drummer/ray-luzier)\n- **Complete current kit guide**: [What's in Ray Luzier's Kit?](/articles/whats-in-ray-luziers-kit)\n- **Previous album**: [The Paradigm Shift Drum Setup (2013)](/articles/the-paradigm-shift-drum-setup)\n- **Next album**: [The Nothing Drum Setup (2019)](/articles/the-nothing-drum-setup)\n- **Joey Jordison — Slipknot comparison**: [Joey Jordison at MetalForge](/drummer/joey-jordison) — Corey Taylor's drummer across Slipknot's catalog\n- **Nu-metal context**: [Nu-Metal Drum Setups](/articles/nu-metal-drum-setups)"
     }
   },
   "the-nothing-drum-setup": {

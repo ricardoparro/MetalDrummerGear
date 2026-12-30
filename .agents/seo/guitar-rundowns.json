@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-29/late",
+  "window": "2026-12-30/early",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -171,29 +171,8 @@
       "status": "pending"
     },
     {
-      "id": "KrA7ubp1T7g",
-      "slug": null,
-      "added": "2026-12-22",
-      "checked": "2026-12-22",
-      "status": "pending"
-    },
-    {
-      "id": "GH_ZuJe44qk",
-      "slug": null,
-      "added": "2026-12-22",
-      "checked": "2026-12-22",
-      "status": "pending"
-    },
-    {
       "id": "AXJcypmxp9g",
       "slug": "dave-mustaine",
-      "added": "2026-12-22",
-      "checked": "2026-12-22",
-      "status": "pending"
-    },
-    {
-      "id": "b9fhbRW8z6M",
-      "slug": null,
       "added": "2026-12-22",
       "checked": "2026-12-22",
       "status": "pending"
@@ -721,6 +700,27 @@
       "slug": null,
       "added": "2026-12-22",
       "checked": "2026-12-29",
+      "status": "pending"
+    },
+    {
+      "id": "KrA7ubp1T7g",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-30",
+      "status": "pending"
+    },
+    {
+      "id": "GH_ZuJe44qk",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-30",
+      "status": "pending"
+    },
+    {
+      "id": "b9fhbRW8z6M",
+      "slug": null,
+      "added": "2026-12-22",
+      "checked": "2026-12-30",
       "status": "pending"
     }
   ]

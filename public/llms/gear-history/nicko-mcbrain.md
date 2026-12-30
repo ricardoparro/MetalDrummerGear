@@ -111,7 +111,7 @@
 - **Heads:** Remo Powerstroke 3 Clear / Ambassador Coated
 - **Original setup cost (2019):** ~$11,000
 - **Inflation-adjusted to 2026:** ~$12,500
-- **Notable:** McBrain became a British Drum Co. artist in 2019 while keeping his Sonor signature snare. Kevin Shirley's Guillaume Tell sessions for Senjutsu (2021) — Iron Maiden's first UK #1 album since A Matter of Life and Death, recorded when McBrain was 67 — captured this kit. McBrain retired from touring in December 2024 following a 2023 stroke; he remains an official/studio member of Iron Maiden, with Simon Dawson serving as touring drummer since 2025.
+- **Notable:** McBrain became a British Drum Co. artist in 2019 while keeping his Sonor signature snare. Kevin Shirley's Guillaume Tell sessions for Senjutsu (2021) — recorded when McBrain was 67 — captured this kit. McBrain retired from touring in December 2024 following a 2023 stroke; he remains an official/studio member of Iron Maiden, with Simon Dawson serving as touring drummer since 2025.
 
 ---
 

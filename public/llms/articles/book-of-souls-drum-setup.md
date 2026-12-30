@@ -109,7 +109,7 @@ A: The Book of Souls (2015) is Iron Maiden's first studio double album, running 
 - [Top 10 Thrash Metal Drummers](https://metalforge.io/lists/thrash-metal-drummers)
 - [Top 10 Most Innovative Metal Drummers](https://metalforge.io/lists/most-innovative-drummers)
 - [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
-- [Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Grammy-Nominated 2021 Album](https://metalforge.io/articles/senjutsu-drum-setup)
+- [Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2021 Double Album](https://metalforge.io/articles/senjutsu-drum-setup)
 - [Brave New World Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2000 Reunion Masterpiece](https://metalforge.io/articles/brave-new-world-drum-setup)
 
 ## Related Drummers
@@ -122,4 +122,4 @@ A: The Book of Souls (2015) is Iron Maiden's first studio double album, running 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

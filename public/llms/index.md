@@ -158,7 +158,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/final-frontier-drum-setup.md) |
 | The Book of Souls Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Double Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/book-of-souls-drum-setup.md) |
 | Virtual XI Drum Setup: Nicko McBrain's Gear on Iron Maiden's Blaze Bayley-Era Final Album (1998) | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/virtual-xi-drum-setup.md) |
-| Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Grammy-Nominated 2021 Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/senjutsu-drum-setup.md) |
+| Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2021 Double Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/senjutsu-drum-setup.md) |
 | Dance of Death Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2003 Gothic Epic | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/dance-of-death-drum-setup.md) |
 | A Matter of Life and Death Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2006 Concept Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/a-matter-of-life-and-death-drum-setup.md) |
 | Slipknot Self-Titled Drum Setup: Joey Jordison's 1999 Debut Gear Breakdown | Joey Jordison | [Markdown](https://metalforge.io/llms/articles/slipknot-self-titled-drum-setup.md) |

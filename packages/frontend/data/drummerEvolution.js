@@ -16134,7 +16134,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Kept the custom DW rig and SABIAN HHX/AAX cymbal setup through Heritage\'s prog-rock reinvention',
-          'Heritage (2011) — first Opeth album with no distorted guitars, peaked at #1 in Sweden and #8 in the UK',
+          'Heritage (2011) — first Opeth album with no distorted guitars, peaked at No. 4 in Sweden and No. 22 in the UK',
           'Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at #1 in both Sweden and Norway',
           'Dynamic range expanded to cover Sorceress\'s reintroduced heavier riff passages alongside Heritage\'s jazz-brush restraint',
         ],

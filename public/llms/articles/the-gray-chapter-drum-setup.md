@@ -71,7 +71,7 @@ What the Gray Chapter drum performances demonstrate is the foundation that would
 
 For drummers studying the Gray Chapter, the lessons are in the details — the ghost notes in the verse sections, the controlled restraint on "Killpop," the locked groove on "Custer." The gear made the performances possible; the musicianship made them memorable.
 
-See [We Are Not Your Kind drum setup](/articles/we-are-not-your-kind-drum-setup) for the evolution of Weinberg's setup on his second Slipknot studio album — the Grammy-winning follow-up that many consider the peak of his work with the band. For the complete career overview, see the [Jay Weinberg complete drum setup guide](/articles/jay-weinberg-complete-drum-setup).
+See [We Are Not Your Kind drum setup](/articles/we-are-not-your-kind-drum-setup) for the evolution of Weinberg's setup on his second Slipknot studio album — the follow-up that many consider the peak of his work with the band. For the complete career overview, see the [Jay Weinberg complete drum setup guide](/articles/jay-weinberg-complete-drum-setup).
 
 ## Key Facts
 

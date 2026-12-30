@@ -1,6 +1,6 @@
 # The End, So Far — Slipknot Drum Setup (Jay Weinberg, 2022)
 
-> Jay Weinberg's farewell Slipknot album (2022): mature SJC Custom Drums kit, Tama SLP snare, Zildjian cymbals. Grammy-nominated 'The Dying Song'. Complete TESF drum setup breakdown.
+> Jay Weinberg's farewell Slipknot album (2022): mature SJC Custom Drums kit, Tama SLP snare, Zildjian cymbals. Grammy-nominated 'Hive Mind' (2024 ceremony). Complete TESF drum setup breakdown.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Jay Weinberg](/llms/drummers/jay-weinberg.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-*The End, So Far*, released September 30, 2022, is the third and final Slipknot studio album featuring Jay Weinberg — his farewell record with the band before his departure in late 2023. It is also the first Slipknot album to reach #1 on the Billboard Alternative Albums chart, and earned a Grammy nomination for Best Metal Performance for the track "The Dying Song (T.H.I.S.)."
+*The End, So Far*, released September 30, 2022, is the third and final Slipknot studio album featuring Jay Weinberg — his farewell record with the band before his departure in late 2023. It is also the first Slipknot album to reach #1 on the Billboard Alternative Albums chart, and its track "Hive Mind" was nominated for the Grammy Award for Best Metal Performance at the 2024 ceremony.
 
 Produced by Joe Barresi — known for his work with Tool and Queens of the Stone Age — *The End, So Far* represents a significant sonic shift from Weinberg's previous two Slipknot records. Where *We Are Not Your Kind* (2019) pushed the band toward darker atmospherics and dense polyrhythmic layering, TESF pursues a rawer, more dynamic approach that gave Weinberg space to demonstrate range across a broader emotional palette. The record alternates between controlled, atmospheric passages and full-throttle aggression in a way that highlighted the full scope of his development as a studio drummer.
 
@@ -63,7 +63,7 @@ The A 18" China remained unchanged from WANYK: maximum attack and aggression, th
 
 The gear that made these recordings possible reflects that journey. The SJC Custom Drums shell pack and Tama SLP snare Weinberg brought into TESF weren't new tools — they were the same boutique platform he'd switched to for We Are Not Your Kind, refined further through another album cycle of touring and recording. The maple SJC shells, the Tama SLP's focused crack, the Zildjian hybrid cymbal approach carried forward from WANYK — each was a known quantity by TESF, dialed in rather than replaced.
 
-The record's achievements speak to that maturity. A Grammy nomination for Best Metal Performance. The first Slipknot album to reach #1 on the Billboard Alternative Albums chart. A performance across 12 tracks that demonstrated full command of dynamic range, from the whispered atmospherics of "Yen" to the sustained aggression of "Adderall." These are the achievements of a player who had arrived.
+The record's achievements speak to that maturity. A Grammy nomination for Best Metal Performance for "Hive Mind" at the 2024 ceremony. The first Slipknot album to reach #1 on the Billboard Alternative Albums chart. A performance across 12 tracks that demonstrated full command of dynamic range, from the whispered atmospherics of "Yen" to the sustained aggression of "Adderall." These are the achievements of a player who had arrived.
 
 For drummers studying Weinberg's TESF setup, the rewards are in the details: how the same SJC kit and Tama SLP snare that suited Fidelman's denser WANYK production also served Barresi's rawer, more immediate TESF mix. The consistency is itself instructive — the sound of a drummer who had found his tools years earlier and used them to serve two very different records.
 
@@ -71,7 +71,7 @@ For the full picture of Jay Weinberg's Slipknot drum journey, see [We Are Not Yo
 
 ## Key Facts
 
-- Grammy nomination — Best Metal Performance for "The Dying Song (T.H.I.S.)"
+- Grammy nomination — Best Metal Performance for "Hive Mind" (2024 ceremony)
 - First Slipknot album to hit #1 on the Billboard Alternative Albums chart
 - SJC Custom Drums kit carried forward from WANYK, refined tuning for TESF sessions
 - Tama SLP snare unchanged from WANYK — no gear switch for the farewell album
@@ -98,7 +98,7 @@ A: Jay Weinberg continued playing the Tama SLP (Sound Lab Project) snare on The 
 
 **Q: Was Jay Weinberg Grammy nominated for The End, So Far?**
 
-A: Yes — Slipknot received a Grammy nomination for Best Metal Performance for "The Dying Song (T.H.I.S.)," the lead single from The End, So Far (2022). This followed the band's Grammy win in the same category for "Nero Forte" from We Are Not Your Kind in 2021. The Dying Song nomination recognised Weinberg's high-impact drumming on the track — direct, aggressive, and sustained, with the Tama SLP snare crack prominent throughout.
+A: A track from the album was nominated: "Hive Mind," from The End, So Far (2022) — the last Slipknot album Jay Weinberg recorded — received a Grammy nomination for Best Metal Performance at the 2024 ceremony. Slipknot did not win the award that year.
 
 **Q: How does Jay Weinberg's setup differ between We Are Not Your Kind and The End, So Far?**
 
@@ -119,4 +119,4 @@ A: Jay Weinberg's core kit and snare did not change between WANYK (2019) and TES
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

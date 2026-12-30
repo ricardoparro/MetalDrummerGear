@@ -9165,10 +9165,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2008,
     "genre": "Heavy Metal / Concept Metal",
     "title": "Scott Travis's Drum Setup on Judas Priest's Nostradamus (2008)",
-    "description": "Inside Scott Travis's Pearl Reference Series drum rig on Nostradamus — Judas Priest's ambitious 2008 double concept album about the 16th-century French prophet. UK #7, US #15. The most orchestrated and dynamically demanding album of Travis's career, spanning two discs and over two hours of music.",
+    "description": "Inside Scott Travis's Pearl Reference Series drum rig on Nostradamus — Judas Priest's ambitious 2008 double concept album about the 16th-century French prophet. No. 30 on the UK Albums Chart, No. 11 on the Billboard 200. The most orchestrated and dynamically demanding album of Travis's career, spanning two discs and over two hours of music.",
     "ogImage": "/images/albums/nostradamus-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Epic Records / Sony BMG",
     "producer": "Glenn Tipton & K. K. Downing"

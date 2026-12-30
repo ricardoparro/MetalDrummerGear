@@ -1,6 +1,6 @@
 # We Are Not Your Kind — Slipknot Drum Setup (Jay Weinberg, 2019)
 
-> Grammy-winning WANYK (2019): Jay Weinberg's switch to SJC Custom Drums and Tama SLP snare, Zildjian A+K Custom hybrid cymbals, DW 9000 double pedal. Complete drum setup breakdown for Slipknot's #1 US/UK album.
+> WANYK (2019): Jay Weinberg's switch to SJC Custom Drums and Tama SLP snare, Zildjian A+K Custom hybrid cymbals, DW 9000 double pedal. Complete drum setup breakdown for Slipknot's #1 US/UK album.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Jay Weinberg](/llms/drummers/jay-weinberg.md)
@@ -12,11 +12,11 @@
 
 ## Overview
 
-*We Are Not Your Kind*, released August 9, 2019, is the artistic peak of Jay Weinberg's nine-year tenure with Slipknot — a Grammy-winning #1 album in both the United States and the United Kingdom that showcased the full development of his studio drumming since his debut on *.5: The Gray Chapter* five years earlier.
+*We Are Not Your Kind*, released August 9, 2019, is the artistic peak of Jay Weinberg's nine-year tenure with Slipknot — a #1 album in both the United States and the United Kingdom that showcased the full development of his studio drumming since his debut on *.5: The Gray Chapter* five years earlier.
 
 Produced again by Greg Fidelman, WANYK is a denser, more compositionally ambitious record than its predecessor. Where the Gray Chapter introduced Weinberg as a capable replacement who could handle the established Slipknot template, We Are Not Your Kind found him as a co-author of a new chapter — one that expanded the band's sonic palette with atmospheric passages, heavier polyrhythmic writing, and a production darkness that matched the record's lyrical subject matter.
 
-The album won the Grammy Award for Best Metal Performance in 2021, with the track "Nero Forte" taking the honor — one of the most technically demanding drum performances Weinberg committed to tape, featuring rapid polyrhythmic patterns across a complex, shifting arrangement.
+The track "Nero Forte" is one of the most technically demanding drum performances Weinberg committed to tape, featuring rapid polyrhythmic patterns across a complex, shifting arrangement.
 
 The commercial response was equally emphatic: WANYK debuted at #1 on the US Billboard 200 and at #1 in the UK — the band's third consecutive US chart-topper and their first UK #1 since *Iowa* (2001). For a band recording their sixth studio album 22 years into their career, it represented a remarkable second wind — driven in no small part by the energy Weinberg brought to the rhythm section.
 
@@ -59,13 +59,13 @@ The K Custom series produces tones that are fundamentally different from the A s
 
 Weinberg's hybrid approach was deliberate: he retained A series elements (the 14" hi-hats and 18" China) where brightness and attack were non-negotiable, while substituting K Custom Dark cymbals in the crash and ride positions where the production's darker palette was best served by warmer, more complex overtones. The A hi-hats provide the articulation needed for rapid, precise patterns; the K Custom crashes deliver weight and sustain when the heavier sections demand it.
 
-The K Custom 20" ride gave Weinberg a riding sound with genuine complexity — the bell still defined and usable, but surrounded by a wash of overtones that integrate into WANYK's dense, layered mix rather than sitting on top of it. On "Nero Forte," the Grammy-winning track, this ride character is audible in the verses, providing rhythmic foundation without dominating the track's atmospheric elements.
+The K Custom 20" ride gave Weinberg a riding sound with genuine complexity — the bell still defined and usable, but surrounded by a wash of overtones that integrate into WANYK's dense, layered mix rather than sitting on top of it. On "Nero Forte," this ride character is audible in the verses, providing rhythmic foundation without dominating the track's atmospheric elements.
 
 This hybrid cymbal philosophy — mixing series within the same brand to achieve a target sound — is sophisticated gear thinking that reflects five years of professional development. The Gray Chapter setup was a drummer finding his tools; the WANYK setup was a drummer who knew exactly why each choice served the record.
 
 ## We Are Not Your Kind: Jay Weinberg at the Peak of His Slipknot Career
 
-*We Are Not Your Kind* is the definitive Jay Weinberg Slipknot record — the album where his voice as a drummer is fully present, fully developed, and fully recognized. A #1 album in the United States and the United Kingdom. A Grammy Award for Best Metal Performance. A drum performance on "Nero Forte" that earned co-writing credit and global critical recognition. These are not the achievements of a replacement; they are the achievements of a musician who had made the role his own.
+*We Are Not Your Kind* is the definitive Jay Weinberg Slipknot record — the album where his voice as a drummer is fully present, fully developed, and fully recognized. A #1 album in the United States and the United Kingdom. A drum performance on "Nero Forte" built on polyrhythmic verse patterns against a driving 4/4 chorus. These are not the achievements of a replacement; they are the achievements of a musician who had made the role his own.
 
 The equipment that made these recordings possible — the reconfigured SJC Custom Drums shell pack, the new Tama SLP snare, the Zildjian A + K Custom hybrid cymbal setup, the DW 9000 double pedal, the Pearl Demon Drive triggers, the Evans EMAD2 heads, the Vater sticks — represents a drummer who understood exactly why each piece of gear served the music. The hybrid cymbal approach in particular reflects sophisticated tonal thinking: mixing series to achieve a target sound, not selecting endorsement products by default.
 
@@ -77,7 +77,6 @@ For the full picture of Jay Weinberg's Slipknot drum journey, see [The Gray Chap
 
 ## Key Facts
 
-- Grammy Award for Best Metal Performance 2021 — "Nero Forte"
 - #1 US Billboard 200 and #1 UK — third straight US #1, first UK #1 since Iowa
 - Continued the SJC Custom Drums platform played since 2009 — no kit switch, reconfigured and refinished for WANYK
 - New Tama SLP snare replacing the SJC snare used on the debut
@@ -101,7 +100,7 @@ A: Jay Weinberg continued playing his SJC Custom Drums shell pack on We Are Not 
 
 **Q: Did Jay Weinberg win a Grammy for We Are Not Your Kind?**
 
-A: Yes — Slipknot won the Grammy Award for Best Metal Performance in 2021 for "Nero Forte," a track from We Are Not Your Kind. The award recognised one of the most technically demanding drum performances on the album: a track featuring complex polyrhythmic patterns in the verses against a driving 4/4 chorus, which Weinberg also co-wrote. It was Slipknot's first Grammy win and came 22 years into the band's career.
+A: No. No track from We Are Not Your Kind appears among the Grammy nominees for Best Metal Performance at the 2020 or 2021 ceremonies. Slipknot won the Grammy for Best Metal Performance in 2006 for "Before I Forget," before Weinberg joined the band. Two tracks he played on were nominated in the same category: "The Negative One" (2015) and "Custer" (2016). "Hive Mind," a track from The End, So Far — the last Slipknot album he recorded — was nominated at the 2024 ceremony.
 
 **Q: How does Jay Weinberg's setup differ between The Gray Chapter and We Are Not Your Kind?**
 

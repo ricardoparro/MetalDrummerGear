@@ -1,6 +1,6 @@
 # Scott Travis's Drum Setup on Judas Priest's Redeemer of Souls (2014)
 
-> Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #12, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).
+> Complete breakdown of Scott Travis's drum setup on Judas Priest's Redeemer of Souls (2014) — UK #12, US #6. The first JP album with Richie Faulkner replacing KK Downing, produced by Mike Exeter and Glenn Tipton. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Scott Travis](/llms/drummers/scott-travis.md)
@@ -8,15 +8,15 @@
 **Genre:** Heavy Metal / Power Metal
 **Label:** Epic Records
 **Studio:** Winfield Sound, Westlake Village, CA & Stage 2 Studio, England
-**Producer:** Andy Sneap, Judas Priest
+**Producer:** Mike Exeter, Glenn Tipton
 
 ## Overview
 
-Released on July 8, 2014 through Epic Records, Judas Priest's eighteenth studio album *Redeemer of Souls* arrived under circumstances that would have sunk many bands. Founding guitarist K.K. Downing had departed in 2011 after 40 years with the band, replaced by Richie Faulkner — a British guitarist twenty-seven years Downing's junior. The metal world watched skeptically. When *Redeemer of Souls* landed at #12 in the UK and #6 in the US, the skeptics were silenced. The album's lead single, "Halls of Valhalla," earned a Grammy nomination for Best Metal Performance at the 2015 ceremony — Judas Priest's first major award nomination in years.
+Released on July 8, 2014 through Epic Records, Judas Priest's eighteenth studio album *Redeemer of Souls* arrived under circumstances that would have sunk many bands. Founding guitarist K.K. Downing had departed in 2011 after 40 years with the band, replaced by Richie Faulkner — a British guitarist twenty-seven years Downing's junior. The metal world watched skeptically. When *Redeemer of Souls* landed at #12 in the UK and #6 in the US, the skeptics were silenced.
 
-For Scott Travis, *Redeemer of Souls* represented his return to straightforward Priest metal after the orchestral complexity of *Nostradamus* (2008). The album is direct and unambiguous: 13 tracks of traditional heavy metal and power metal structured around strong riffs, Rob Halford's undimmed voice, and Travis's dependable engine room. The concept album experiments were behind him. The task on *Redeemer of Souls* was to make Judas Priest sound vital, powerful, and relevant in 2014 — and the Grammy nomination confirmed the mission accomplished.
+For Scott Travis, *Redeemer of Souls* represented his return to straightforward Priest metal after the orchestral complexity of *Nostradamus* (2008). The album is direct and unambiguous: 13 tracks of traditional heavy metal and power metal structured around strong riffs, Rob Halford's undimmed voice, and Travis's dependable engine room. The concept album experiments were behind him. The task on *Redeemer of Souls* was to make Judas Priest sound vital, powerful, and relevant in 2014.
 
-Produced by Andy Sneap — his first Priest production credit, and a preview of the *Firepower* (2018) collaboration that would follow — *Redeemer of Souls* marked the beginning of the modern Sneap-era Priest sound. Where Roy Z's production on *Angel of Retribution* had favored a warmer, more mid-range-focused drum sound, Sneap's approach was drier, more precise, and more present in the upper register. Travis's Pearl Reference Series kit — his platform since the 2005 Halford reunion — responded well to that treatment, and the album's drum sound is among the clearest in his Priest catalogue.
+Produced by Mike Exeter and Glenn Tipton, *Redeemer of Souls* marked a return to an in-house production approach for Priest. Travis's Pearl Reference Series kit — his platform since the 2005 Halford reunion — carried over unchanged into the sessions.
 
 The Faulkner era began here, but the rhythmic foundation was unchanged. Travis's double-kick authority, his precise snare backbeats, and his arrangement-conscious fill vocabulary are the continuity between the K.K. Downing era and everything that followed.
 
@@ -27,51 +27,45 @@ The Faulkner era began here, but the rhythmic foundation was unchanged. Travis's
 - **Cymbals:** Paiste — Paiste RUDE / 2002 Series
 - **Hardware / Pedals:** Pearl Demon Drive (x2 independent pedals); Pearl Eliminator Hi-Hat Stand; Pearl Roadster Throne, round seat; Vic Firth American Classic 5B
 - **Heads:** Evans HD Dry (batter), Evans 300 Snare Side (resonant)
-- **Snare tuning:** Medium-high tension, tight snare wires — Sneap's dry production favors maximum snap
+- **Snare tuning:** Medium-high tension, tight snare wires for maximum snap
 
 ### The Pearl Reference Series: The 2014 Configuration
 
-By 2014, Scott Travis had been on the Pearl Reference Series for nine years — the same platform established on *Angel of Retribution* (2005) and carried through the *Nostradamus* (2008) sessions, replacing the Tama Artstar II he used through *Painkiller* and *Jugulator*. The Reference Series remained his primary recording kit for *Redeemer of Souls*, and its focused, controllable hybrid shell pack proved well matched to Andy Sneap's production approach.
-
-Sneap's drum sound on *Redeemer of Souls* is drier and more present than the Roy Z production on *Angel of Retribution*. The Reference Series shell pack's focused resonance translates well to Sneap's tight, upfront production philosophy. The kick drums sit forward and punchy, the toms are clear and percussive, the snare cuts without ringing excessively.
+By 2014, Scott Travis had been on the Pearl Reference Series for nine years — the same platform established on *Angel of Retribution* (2005) and carried through the *Nostradamus* (2008) sessions, replacing the Tama Artstar II he used through *Painkiller* and *Jugulator*. The Reference Series remained his primary recording kit for *Redeemer of Souls*.
 
 The 22"x18" bass drum configuration — two independent kick drums, no double-pedal linkage — is the same Travis had used since the *Angel of Retribution* era. For an album like *Redeemer of Souls*, which returns to traditional Priest power metal with strong double-kick passages on tracks like "Halls of Valhalla," "Redeemer of Souls," and "Dragonfire," that extra two inches of depth compared to the *Painkiller*-era 22"x16" kicks provides the low-end authority the songs demand.
 
 The compact four-tom layout (10/12 rack, 14/16 floor) is identical to the *Nostradamus* configuration — consistent with Travis's mid-career preference for a tighter, more deliberate fill vocabulary rather than the sprawling tom array a speed-metal showcase might favor.
 
-### The Grammy-Nominated Crack
+### The Pearl Reference Brass Crack
 
-Travis's Pearl Reference Brass snare — 14"x6.5" beaded brass with die-cast hoops — provided the backbone for *Redeemer of Souls*'s most significant moment: the Grammy-nominated single "Halls of Valhalla." On that track, the snare backbeat is the central rhythmic anchor, cutting through Richie Faulkner's driving riff and Rob Halford's commanding vocal with the kind of authority the track needed to earn a Best Metal Performance nomination.
+Travis's Pearl Reference Brass snare — 14"x6.5" beaded brass with die-cast hoops — provided the backbone for *Redeemer of Souls*'s standout track, "Halls of Valhalla." On that track, the snare backbeat is the central rhythmic anchor, cutting through Richie Faulkner's driving riff and Rob Halford's commanding vocal.
 
-Andy Sneap's mix on *Redeemer of Souls* is among the tightest in Travis's Priest catalogue — the snare is right in the listener's face, positioned aggressively in the mix to match the album's no-nonsense approach.
-
-Tuned medium-high with tight snare wires, the brass snare on *Redeemer of Souls* is audibly snappier and more present than the same drum's contribution to *Nostradamus* (2008), where it needed to coexist with orchestral arrangements. Free from that context, Sneap was able to push the snare forward into a more dominant mix position — an approach that foreshadowed the even more prominent snare sound he'd achieve with Travis on *Firepower* (2018).
+Tuned medium-high with tight snare wires, the brass snare on *Redeemer of Souls* is audibly snappier and more present than the same drum's contribution to *Nostradamus* (2008), where it needed to coexist with orchestral arrangements.
 
 ### Paiste RUDE/2002: Still the Same Rig Nine Years On
 
-By 2014, Scott Travis's cymbal setup was exactly what it had been on *Angel of Retribution* and *Nostradamus* — the same Paiste RUDE/2002 rig he's played since joining Judas Priest in 1989, through the Tama years and the entire Pearl era alike. The 2002 crashes are engineered for fast attack and controlled decay, which suits Andy Sneap's tight, dry production philosophy well. Where a washy, sustaining crash would cloud *Redeemer of Souls*'s dense guitar arrangements, they speak immediately and clear out of the mix quickly. Travis uses them as rhythmic punctuation rather than ambient sound — a practical match for Sneap's engineering approach.
+By 2014, Scott Travis's cymbal setup was exactly what it had been on *Angel of Retribution* and *Nostradamus* — the same Paiste RUDE/2002 rig he's played since joining Judas Priest in 1989, through the Tama years and the entire Pearl era alike. The 2002 crashes are engineered for fast attack and controlled decay. Where a washy, sustaining crash would cloud *Redeemer of Souls*'s dense guitar arrangements, they speak immediately and clear out of the mix quickly. Travis uses them as rhythmic punctuation rather than ambient sound.
 
 The RUDE Power Ride is dry and defined, with a pronounced bell that cuts through the mix during ride passages. The 18" RUDE China provides the trashy accent voice in the aggressive moments.
 
-## The Grammy Nomination That Confirmed the Faulkner Era
+## The Album That Confirmed the Faulkner Era
 
-When K.K. Downing departed in 2011, the unspoken question in the metal world was whether Judas Priest could survive the loss of a founding member who had defined the band's guitar voice for forty years. *Redeemer of Souls* answered that question definitively. A Grammy nomination for "Halls of Valhalla" and a #6 US showing — these were not the numbers of a band coasting on nostalgia. They were the numbers of a band that had found new energy.
+When K.K. Downing departed in 2011, the unspoken question in the metal world was whether Judas Priest could survive the loss of a founding member who had defined the band's guitar voice for forty years. *Redeemer of Souls* answered that question definitively. A #12 UK and #6 US chart showing — these were not the numbers of a band coasting on nostalgia. They were the numbers of a band that had found new energy.
 
 For Scott Travis, *Redeemer of Souls* was the album where his role in Judas Priest was most clearly defined. He was not a founding member. He was not a guitar hero. He was the engine room — the constant, reliable, authoritative rhythmic foundation that made every lineup configuration work. Through the Tim Owens years, through the Rob Halford reunion, through the orchestral concept album detour of *Nostradamus*, through K.K. Downing's departure and Richie Faulkner's arrival: the engine room didn't change.
 
-Andy Sneap's dry, present production on *Redeemer of Souls* gave Travis the clearest drum sound of his Priest career to that point — a preview of what they'd build together on *Firepower* (2018). The Pearl Reference Brass snare sits at the center of "Halls of Valhalla" the way a snare has sat at the center of every Priest track Travis has anchored since joining the band in 1989. Precise, powerful, and exactly where it needs to be.
+The Pearl Reference Brass snare sits at the center of "Halls of Valhalla" the way a snare has sat at the center of every Priest track Travis has anchored since joining the band in 1989. Precise, powerful, and exactly where it needs to be.
 
-For drummers studying the Grammy nomination, the lesson isn't about flash or complexity. "Halls of Valhalla" earned Best Metal Performance consideration because the rhythm section made the song feel inevitable — every backbeat landing at exactly the right moment, every double-kick flourish deployed for impact rather than display. That is Scott Travis's career in miniature: not the most flamboyant drummer in metal, but perhaps the most dependable. The Redeemer of Souls Grammy nomination says so.
+For drummers studying *Redeemer of Souls*, the lesson isn't about flash or complexity. "Halls of Valhalla" works because the rhythm section makes the song feel inevitable — every backbeat landing at exactly the right moment, every double-kick flourish deployed for impact rather than display. That is Scott Travis's career in miniature: not the most flamboyant drummer in metal, but perhaps the most dependable.
 
 ## Key Facts
 
-- Grammy nomination — 'Halls of Valhalla' up for Best Metal Performance, 57th Grammy Awards (2015)
 - UK #12, US #6 — No. 6 on the Billboard 200 was the band's highest US peak until Firepower (No. 5) in 2018
 - First Judas Priest album with Richie Faulkner replacing founding guitarist K.K. Downing
-- First Priest production credit for Andy Sneap — preview of the Firepower (2018) partnership
+- Produced by Mike Exeter and Glenn Tipton
 - Return to direct, unambiguous Priest metal after Nostradamus's orchestral concept album ambitions
 - Same Pearl Reference Series shell pack — same platform as Angel of Retribution (2005) and Nostradamus (2008)
-- Andy Sneap's dry, precise production suited the Reference Series's focused resonance
 - 22"x18" bass drums (x2 independent) — two inches deeper than the Painkiller-era 22"x16"
 - Four-tom layout consistent with the 2005-2014 configuration
 - Piano Black finish — same as every Pearl-era Travis kit
@@ -82,7 +76,7 @@ For drummers studying the Grammy nomination, the lesson isn't about flash or com
 
 **Q: Was Redeemer of Souls Grammy nominated?**
 
-A: Yes. Judas Priest's Redeemer of Souls (2014) earned a Grammy nomination for Best Metal Performance at the 57th Grammy Awards in 2015. The nominated track was 'Halls of Valhalla,' the album's driving lead single featuring Scott Travis's double-kick-propelled rhythm section. The album charted at number 12 in the UK and number 6 in the US — No. 6 on the Billboard 200 was the band's highest US peak until Firepower (No. 5) in 2018. The Grammy nomination confirmed the album's commercial significance and established producer Andy Sneap's production template for the subsequent Firepower sessions.
+A: No. Judas Priest's 'Halls of Valhalla' was not nominated for the Grammy Award for Best Metal Performance at the 57th Grammy Awards in 2015; that year's nominees were Tenacious D (winner), Anthrax, Mastodon, Motörhead, and Slipknot. The album itself charted at number 12 in the UK and number 6 in the US — No. 6 on the Billboard 200 was the band's highest US peak until Firepower (No. 5) in 2018.
 
 **Q: What drum kit did Scott Travis use on Redeemer of Souls?**
 
@@ -94,7 +88,7 @@ A: Richie Faulkner replaced founding guitarist K.K. Downing on Redeemer of Souls
 
 **Q: How does Scott Travis's Redeemer of Souls setup compare to Firepower?**
 
-A: Redeemer of Souls (2014) and Firepower (2018) are both Andy Sneap-produced Judas Priest albums, but Travis's drum kit changed between them: Redeemer of Souls was recorded on the Pearl Reference Series kit, the Pearl Reference Brass 14"x6.5" snare, and the Pearl Demon Drive double pedal, while Firepower marked a switch to an entirely different drum brand (ddrum). His Paiste RUDE/2002 cymbal setup, however, carried across both albums unchanged — it's the one piece of gear that never switched. Redeemer of Souls is in many ways the proof-of-concept for Andy Sneap's production approach, with Sneap refining his engineering on the last album of Travis's Pearl era before the drum kit changed again.
+A: Redeemer of Souls (2014) was produced by Mike Exeter and Glenn Tipton, while Firepower (2018) had a different production team. Travis's drum kit changed between them: Redeemer of Souls was recorded on the Pearl Reference Series kit, the Pearl Reference Brass 14"x6.5" snare, and the Pearl Demon Drive double pedal, while Firepower marked a switch to an entirely different drum brand (ddrum). His Paiste RUDE/2002 cymbal setup, however, carried across both albums unchanged — it's the one piece of gear that never switched.
 
 ## Related Articles
 

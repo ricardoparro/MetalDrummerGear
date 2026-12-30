@@ -1,6 +1,6 @@
 # Scott Travis's Drum Setup on Judas Priest's Firepower (2018)
 
-> Complete breakdown of Scott Travis's drum setup on Judas Priest's Firepower (2018) — the Grammy-nominated, UK Gold-certified album that paired Andy Sneap's modern production with classic-Priest producer Tom Allom's return for the first time since 1988's Ram It Down. Scott Travis's long-standing ddrum kit, Paiste RUDE/2002 cymbals, and DW 9000 Series pedal on the strongest Priest chart performance since Painkiller.
+> Complete breakdown of Scott Travis's drum setup on Judas Priest's Firepower (2018) — the UK Gold-certified album that paired Andy Sneap's modern production with classic-Priest producer Tom Allom's return for the first time since 1988's Ram It Down. Scott Travis's long-standing ddrum kit, Paiste RUDE/2002 cymbals, and DW 9000 Series pedal on the strongest Priest chart performance since Painkiller.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Scott Travis](/llms/drummers/scott-travis.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on March 9, 2018 via Epic Records, Judas Priest's eighteenth studio album *Firepower* delivered the band's strongest commercial performance since 1990's *Painkiller*. It hit #5 on both the UK and US album charts, earned UK Gold certification, and saw the single "Lightning Strike" nominated for a 2019 Grammy Award for Best Metal Performance. For Scott Travis — the American drummer who joined Priest in 1989 and powered *Painkiller* the following year — *Firepower* marked his thirty-year anniversary milestone with the band and his first studio Priest album since 2008's *Nostradamus*.
+Released on March 9, 2018 via Epic Records, Judas Priest's eighteenth studio album *Firepower* delivered the band's strongest commercial performance since 1990's *Painkiller*. It hit #5 on both the UK and US album charts and earned UK Gold certification. For Scott Travis — the American drummer who joined Priest in 1989 and powered *Painkiller* the following year — *Firepower* marked his thirty-year anniversary milestone with the band and his first studio Priest album since 2008's *Nostradamus*.
 
 The album's production team was a deliberate, unusual pairing. Andy Sneap — producer to the modern metal generation (Accept, Exodus, Testament) and a guitarist himself — handled the contemporary production at his own Old Mill Recording Studios. Alongside him was Tom Allom, the producer behind every classic Priest studio album from *British Steel* (1980) through *Ram It Down* (1988). Allom's return marked his first Priest production credit in thirty years, and the dual-producer chemistry — Sneap's modern clarity matched with Allom's classic-Priest perspective on song dynamics and arrangement — gave *Firepower* a sound that felt both contemporary and unmistakably Priest.
 
@@ -47,7 +47,7 @@ For *Firepower*, Travis paired the Dominion Series kit with his ddrum Scott Trav
 
 The result is a snare that cuts through Andy Sneap's dense, layered guitar production while retaining enough body to feel substantial in the mix. Travis tunes it medium-high with tight snare wires — the same tuning philosophy he has used since *Painkiller*, refined for a more modern target sound.
 
-The die-cast hoops continue from the *Painkiller* era as well, adding to the drum's overall projection and giving Travis the rim-shot clarity he uses for accents and cross-stick work across the album. On "Lightning Strike," the Grammy-nominated single, every backbeat needs to lock against Sneap's tight kick-and-guitar production — the Signature snare delivers that anchor with the authority Priest's heaviest material demands.
+The die-cast hoops continue from the *Painkiller* era as well, adding to the drum's overall projection and giving Travis the rim-shot clarity he uses for accents and cross-stick work across the album. On "Lightning Strike," every backbeat needs to lock against Sneap's tight kick-and-guitar production — the Signature snare delivers that anchor with the authority Priest's heaviest material demands.
 
 ### Paiste RUDE and 2002: The Travis Arsenal
 
@@ -63,7 +63,7 @@ The 18" RUDE China provides the trashy accent role it has filled since *Painkill
 
 ## The Engine Room at Thirty Years In
 
-*Firepower* arrived in March 2018 as a celebration of Judas Priest's longevity and a vindication of the band's modern-era lineup. The Grammy nomination, the UK Gold certification, the #5 chart positions on both sides of the Atlantic — these were not nostalgia metrics. They were earned by the album's actual quality, and a meaningful share of that quality was Scott Travis's drumming.
+*Firepower* arrived in March 2018 as a celebration of Judas Priest's longevity and a vindication of the band's modern-era lineup. The UK Gold certification and the #5 chart positions on both sides of the Atlantic were not nostalgia metrics. They were earned by the album's actual quality, and a meaningful share of that quality was Scott Travis's drumming.
 
 For Travis, *Firepower* marked his thirty-year tenure milestone. The kid from Norfolk, Virginia who had cut his teeth with Racer X and replaced Dave Holland in 1989 was now the longest-serving non-founding member of one of metal's most important bands. Eighteen studio Priest albums had passed since *Painkiller* — and yet Travis was still bringing the same combination of speed, power, precision, and musicality that earned him the job in the first place.
 
@@ -77,7 +77,6 @@ Andy Sneap's modern production gave Travis's playing the contemporary clarity it
 
 ## Key Facts
 
-- Grammy nomination — "Lightning Strike" up for Best Metal Performance, 2019
 - UK #5, US #5, certified Gold UK — strongest Priest chart performance since Painkiller (1990)
 - Historic dual-producer pairing: Andy Sneap (modern) + Tom Allom (classic Priest, first credit since 1988)
 - Scott Travis's 30-year milestone — first Priest studio album since Nostradamus (2008)
@@ -98,7 +97,7 @@ A: On Judas Priest's Firepower (2018), Scott Travis played the ddrum Dominion Se
 
 **Q: Was Firepower Grammy-nominated?**
 
-A: Yes. Firepower's single "Lightning Strike" was nominated for the 2019 Grammy Award for Best Metal Performance. The album itself debuted at #5 on both the UK and US Billboard 200 charts, earned Gold certification in the UK, and represented Judas Priest's strongest commercial chart performance since Painkiller in 1990 — twenty-eight years earlier. The Grammy nomination was the band's first since 2010's "Dissident Aggressor" win from Best Metal Performance in 2010.
+A: No. Judas Priest's "Lightning Strike" was not nominated for the 2019 Grammy Award for Best Metal Performance; that year's nominees were High on Fire (winner), Between the Buried and Me, Deafheaven, Trivium, and Underoath. The album itself debuted at #5 on both the UK and US Billboard 200 charts, earned Gold certification in the UK, and represented Judas Priest's strongest commercial chart performance since Painkiller in 1990 — twenty-eight years earlier.
 
 **Q: Who produced Firepower?**
 
@@ -125,4 +124,4 @@ A: Scott Travis has been a long-time endorser of ddrum, Paiste Cymbals, DW Pedal
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

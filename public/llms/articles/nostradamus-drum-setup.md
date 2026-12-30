@@ -94,7 +94,7 @@ A: Judas Priest's 2008 double album Nostradamus tells the story of Michel de Nos
 
 **Q: How does Nostradamus fit in Scott Travis's career with Judas Priest?**
 
-A: Nostradamus (2008) sits between Angel of Retribution (2005) and Redeemer of Souls (2014) on the Judas Priest timeline, and between Redeemer and Firepower (2018) — the Grammy-nominated comeback that became Travis's thirty-year milestone with the band. Of all the albums on that arc, Nostradamus demanded the most dynamic range from Travis. Painkiller (1990) required sustained speed. Angel of Retribution required restraint at mid-tempos. Nostradamus required both simultaneously within a single album, across 23 tracks that move from orchestral ballads to speed metal within single discs. It is the album that most fully documents Travis's evolution from the one-dimensional speed-metal phenom of Painkiller into a drummer capable of long-form arrangement thinking.
+A: Nostradamus (2008) sits between Angel of Retribution (2005) and Redeemer of Souls (2014) on the Judas Priest timeline, and between Redeemer and Firepower (2018) — the comeback that became Travis's thirty-year milestone with the band. Of all the albums on that arc, Nostradamus demanded the most dynamic range from Travis. Painkiller (1990) required sustained speed. Angel of Retribution required restraint at mid-tempos. Nostradamus required both simultaneously within a single album, across 23 tracks that move from orchestral ballads to speed metal within single discs. It is the album that most fully documents Travis's evolution from the one-dimensional speed-metal phenom of Painkiller into a drummer capable of long-form arrangement thinking.
 
 **Q: What cymbals did Scott Travis use on Nostradamus?**
 
@@ -117,4 +117,4 @@ A: Scott Travis used Paiste RUDE and 2002 series cymbals on Nostradamus — the 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

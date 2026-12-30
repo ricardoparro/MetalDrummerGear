@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on March 8, 2024 through Epic Records (Columbia in Japan two days earlier), *Invincible Shield* is Judas Priest's nineteenth studio album and Scott Travis's first Priest studio record since 2018's *Firepower*. It debuted at #2 on the UK Albums Chart — the highest chart position Judas Priest has ever reached in their home country — and opened at #18 on the Billboard 200 while topping Billboard's Top Hard Rock Albums chart. The album's centerpiece single, "Crown of Horns," earned Judas Priest a nomination for the Grammy Award for Best Metal Performance in 2025, extending a run of Grammy recognition that now spans *Redeemer of Souls* (2014), *Firepower* (2018), and *Invincible Shield* (2024).
+Released on March 8, 2024 through Epic Records (Columbia in Japan two days earlier), *Invincible Shield* is Judas Priest's nineteenth studio album and Scott Travis's first Priest studio record since 2018's *Firepower*. It debuted at #2 on the UK Albums Chart — the highest chart position Judas Priest has ever reached in their home country — and opened at #18 on the Billboard 200 while topping Billboard's Top Hard Rock Albums chart. The album's centerpiece single, "Crown of Horns," earned Judas Priest a nomination for the Grammy Award for Best Metal Performance in 2025.
 
 For a band fifty-plus years into its existence, and for a drummer thirty-five years into his tenure, *Invincible Shield* is a remarkable outlier: not a victory lap, but the highest-charting album of the band's career. Scott Travis — who joined Priest in 1989 and redefined the band's drumming vocabulary on *Painkiller* the following year — remains the connective tissue across every era this arc represents, from the speed-metal explosion of 1990 through the reunion record *Angel of Retribution* (2005) to this 2024 high-water mark.
 
@@ -55,7 +55,7 @@ The 22" RUDE Power Ride anchors the album's more mid-tempo, groove-driven tracks
 
 ## The Highest Peak, Thirty-Five Years In
 
-*Invincible Shield* arrived in March 2024 as proof that Judas Priest's creative and commercial ceiling hadn't been reached decades ago. A #2 UK chart debut — the band's best ever — a Grammy nomination for "Crown of Horns," and the third consecutive Priest album to earn major awards recognition: these are not the metrics of a legacy act coasting on nostalgia.
+*Invincible Shield* arrived in March 2024 as proof that Judas Priest's creative and commercial ceiling hadn't been reached decades ago. A #2 UK chart debut — the band's best ever — and a Grammy nomination for "Crown of Horns": these are not the metrics of a legacy act coasting on nostalgia.
 
 For Scott Travis, *Invincible Shield* closes a remarkable arc. From the ddrum Dominion Series shell pack that powered *Painkiller*'s speed-metal revolution in 1990, through *Angel of Retribution*, *Nostradamus*, *Redeemer of Souls*, and *Firepower*, to the same setup documented here on *Invincible Shield* — the same long-standing ddrum and Paiste rig anchors every chapter of Priest's history Travis has played on.
 
@@ -86,7 +86,7 @@ A: On Judas Priest's Invincible Shield (2024), Scott Travis plays the ddrum Domi
 
 **Q: Was Invincible Shield Grammy-nominated?**
 
-A: Yes. Invincible Shield's track "Crown of Horns" was nominated for the Grammy Award for Best Metal Performance in 2025. It's the third consecutive Judas Priest studio album to earn Grammy recognition, following Redeemer of Souls (2014, "Halls of Valhalla") and Firepower (2018, "Lightning Strike") — both also nominated for Best Metal Performance. The album itself debuted at #2 on the UK Albums Chart, the highest position in the band's history, and reached #18 on the Billboard 200 while topping Billboard's Top Hard Rock Albums chart.
+A: Yes. Invincible Shield's track "Crown of Horns" was nominated for the Grammy Award for Best Metal Performance in 2025. The album itself debuted at #2 on the UK Albums Chart, the highest position in the band's history, and reached #18 on the Billboard 200 while topping Billboard's Top Hard Rock Albums chart.
 
 **Q: What cymbals does Scott Travis use in 2024?**
 
@@ -112,4 +112,4 @@ A: Invincible Shield was recorded with the band members in different locations r
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

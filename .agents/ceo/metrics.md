@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 00:17 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 01:03 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,31 +8,31 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 795 |
-| Sessions | 869 |
-| Page views | 1,078 |
-| Engagement rate | 41.89% |
+| Active users | 800 |
+| Sessions | 875 |
+| Page views | 1,084 |
+| Engagement rate | 41.94% |
 | Avg session (s) | 71 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 69 | 62 |
+| / | 70 | 63 |
 | /drummers | 38 | 12 |
 | /articles/iowa-drum-setup | 9 | 4 |
 | /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
 | /articles/master-of-puppets-drum-setup | 7 | 6 |
+| /articles/slipknot-self-titled-drum-setup | 7 | 6 |
 | /bpm | 7 | 1 |
 | /drummer/nick-menza | 7 | 5 |
 | /drumsticks/sizes | 7 | 7 |
-| /guitar | 7 | 2 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 472 | 467 |
-| Organic Search | 382 | 316 |
+| Direct | 474 | 469 |
+| Organic Search | 386 | 319 |
 | Unassigned | 23 | 21 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
@@ -40,12 +40,12 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 285 | 255 |
-| Singapore | 273 | 273 |
+| United States | 287 | 256 |
+| Singapore | 274 | 274 |
 | United Kingdom | 35 | 28 |
+| Germany | 23 | 20 |
 | Canada | 22 | 16 |
-| Germany | 21 | 18 |
-| France | 20 | 18 |
+| France | 21 | 19 |
 | Brazil | 14 | 14 |
 | Italy | 14 | 11 |
 | Netherlands | 12 | 11 |
@@ -54,43 +54,43 @@
 ## Search Console — Search performance
 | Metric | Last 7d |
 | --- | --- |
-| Impressions | 16,191 |
-| Clicks | 211 |
-| CTR | 1.30% |
-| Avg position | 9.2 |
+| Impressions | 19,577 |
+| Clicks | 249 |
+| CTR | 1.27% |
+| Avg position | 9.3 |
 
 ### Top queries
 | Query | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
 | lars ulrich biography | 2 | 2 | 100.00% | 18.0 |
-| nick menza drum kit | 19 | 2 | 10.53% | 3.9 |
-| shannon larkin drum kit | 4 | 2 | 50.00% | 3.8 |
+| nick menza drum kit | 20 | 2 | 10.00% | 4.0 |
+| shannon larkin drum kit | 7 | 2 | 28.57% | 4.6 |
 | black metal drum kit | 4 | 1 | 25.00% | 8.8 |
-| chris adler drum set | 1 | 1 | 100.00% | 6.0 |
+| chris adler drum set | 2 | 1 | 50.00% | 8.0 |
 | danny carey cymbals | 4 | 1 | 25.00% | 6.5 |
-| death metal drum kit | 5 | 1 | 20.00% | 6.4 |
-| drum kit mike portnoy | 8 | 1 | 12.50% | 46.0 |
-| fastest drummers of all time | 5 | 1 | 20.00% | 7.4 |
-| fastest metal drummers | 6 | 1 | 16.67% | 4.5 |
+| death metal drum kit | 7 | 1 | 14.29% | 7.0 |
+| drum kit mike portnoy | 13 | 1 | 7.69% | 46.0 |
+| fastest drummers of all time | 7 | 1 | 14.29% | 7.6 |
+| fastest metal drummers | 8 | 1 | 12.50% | 5.9 |
 
 ### Top countries (impressions, last 7d)
 | Country | Impr | Clicks | CTR | Pos |
 | --- | --- | --- | --- | --- |
-| usa | 5,575 | 69 | 1.24% | 10.5 |
-| gbr | 834 | 20 | 2.40% | 9.5 |
-| can | 750 | 10 | 1.33% | 11.3 |
-| deu | 560 | 10 | 1.79% | 8.1 |
-| fra | 233 | 9 | 3.86% | 8.2 |
-| ita | 248 | 7 | 2.82% | 9.3 |
-| nld | 223 | 7 | 3.14% | 7.6 |
-| aus | 485 | 5 | 1.03% | 8.4 |
-| fin | 193 | 5 | 2.59% | 6.7 |
-| idn | 303 | 5 | 1.65% | 7.6 |
+| usa | 6,820 | 85 | 1.25% | 10.9 |
+| gbr | 1,022 | 22 | 2.15% | 9.7 |
+| can | 891 | 12 | 1.35% | 10.8 |
+| deu | 659 | 11 | 1.67% | 8.4 |
+| fra | 276 | 10 | 3.62% | 8.1 |
+| ita | 305 | 8 | 2.62% | 9.9 |
+| nld | 256 | 7 | 2.73% | 7.4 |
+| pol | 295 | 6 | 2.03% | 8.5 |
+| aus | 599 | 5 | 0.83% | 9.1 |
+| fin | 217 | 5 | 2.30% | 6.6 |
 
 ### 🎯 Content-gap queries (impr ≥50, CTR <2%) — CEO MUST address
 | Query | Impr | CTR | Pos | Action |
 | --- | --- | --- | --- | --- |
-| nicko mcbrain drum kit | 52 | 1.92% | 11.1 | open issue to answer better |
+| nicko mcbrain drum kit | 59 | 1.69% | 10.7 | open issue to answer better |
 
 ## Instrument performance
 2026-12-21 – 2026-12-27 vs previous seven days. Selected paths only. — means unavailable.

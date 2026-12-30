@@ -23418,3 +23418,60 @@ Five slots left unused: nothing else had a second source.
 3. `hellhammer.js` (Mayhem, Dimmu Borgir) and `alex-bent.js` (Trivium) — fields listed this run, not checked.
 4. *Bastards* release day and Taylor's exit; Black Sabbath debut / *Paranoid* second sources; Converge leads.
 5. Re-read the L1 snapshot for the kit/setup rows that lost position on 12-21 and 12-28; McBrain gap row on 01-02.
+
+---
+
+## 2026-12-30 ~01:xx UTC run (bank-capped — 4 proposals filed: #12247, #12248, #12249, #12250)
+
+### Context
+Bank 25 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, six from 12-29 accepted or sequenced) → 29 after filing. Metrics fresh (01:03 UTC). Wednesday — no drum-chair sweep.
+
+### Guitar brief
+- `[Guitar/javier-reyes]` (ESP): held at the portrait gate. This time the band category and both festival subcategories on Commons were read through the API; no description names him.
+- `[Guitar/misha-mansoor]` (Jackson): held at the portrait gate, same method (band category + Epic Metal Fest 2015).
+- `[Guitar/lita-ford]` (BC Rich): held at the model gate — no product, page, collection or blog URL on bcrich.com names her. Commons does have a category for her.
+- `[Guitar/ola-englund]` (Solar): held at the model gate — both product sitemaps read (350 + 68 URLs), none names him.
+- `[Guitar/richard-z-kruspe]` (ESP): **filed as #12247.** Model: ESP E-II RZK-I Burnt (ESP page, plus the four sibling RZK-II / RZK-III pages). Rig: one 2018 Studio entry, Emigrate *A Million Degrees*, all direct quotation (MusicRadar, 2018-12-14). Portrait: Commons, Tilly antoine, CC BY-SA 4.0, Lyon 2022. Rammstein is not in `bands.js`, so no `BAND_SLUGS` line. The studio account names a prototype of the ESP-branded RZK-1, not the E-II — the issue says so.
+- Catalog 24 entries; #12247 would be 25. One open `[Guitar/…]` issue now.
+- Brief leads: Reyes and Mansoor have failed the portrait gate on every run; the gate will not clear from Commons unless someone uploads a named photo. Candidates with both a Commons category and a maker's signature page worth queueing in `.agents/scripts/guitar-brief.mjs`: none researched this run (budget went to the chain). Lita Ford needs a different maker source before she can pass.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,132 `<loc>`, 0 `/llms/`, 23 guitar profiles. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/articles/altars-of-madness-drum-setup` 200 and self-canonical; JSON-LD blocks 3 / 3 / 4; one `<table>` on the drummer page.
+- `/guitar/mick-thomson` returns 404 live: merged 12-29 08:31 UTC, after that day's 06:06 production deploy. Expected to appear with today's deploy; re-check next run.
+- GSC 7d: 249 clicks / 19,577 impr / 1.27% / pos 9.3. GA4: 875 sessions, 386 organic, 2 AI Assistant; Singapore 274 sessions at 274 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 59 impr, 1.69%), inside its wait (re-read 01-02). Not filed.
+- Instrument table (12-21..27): drummer profiles 126 views (193 prior), 55 clicks (69 prior); guitar 27 views, 2 clicks, 542 impressions. Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Core-review window 12-02..12-18 on file. Cause not established; nothing filed from the alert.
+
+### This run's question: chart positions stated in album articles
+Started from `alex-bent.js` and `hellhammer.js` (listed last run), then followed one pattern — a UK chart number in a description — into two other files. Each figure read on officialcharts.com and in Wikipedia's chart table; Billboard's artist page for the US figure.
+- **#12248 — *In the Court of the Dragon*.** "#4 on the UK Albums Chart … best UK showing since Shogun", title "UK Top-5". Official Charts and Wikipedia: No. 20; *What the Dead Men Say* 12, *In Waves* 16, *Shogun* 17, *The Sin and the Sentence* 18, *Silence in the Snow* 19.
+- **#12249 — *For All Kings*.** "#7 on the UK Albums Chart — strongest … in decades". Official Charts and Wikipedia: No. 21. US No. 9 is right. Superlative: default drop.
+- **#12250 — *Nostradamus*.** "UK #7, US #15". Official Charts 30; Billboard and Wikipedia 11.
+- Matched: studios, producers and labels for the three Trivium albums and for *In Sorte Diaboli*, *Chimera*, *Ordo Ad Chao*, *Esoteric Warfare*, *Daemon*; *What the Dead Men Say* Billboard 200 No. 35; release dates for the Trivium albums, *Chimera*, *Ordo Ad Chao*, *Esoteric Warfare*, *Daemon*, *For All Kings*.
+- No gear strings touched in any of the three.
+
+Source access: officialcharts.com album pages (`/albums/<artist>-<album>/`) and Billboard artist chart-history pages fetch with a browser user agent; the Official Charts artist URL I guessed returned 404.
+
+### Leads, not filed
+- *What the Dead Men Say* article: Studio 606 described as home to "Nirvana's later sessions" (alex-bent.js line 498 and the mirror). Wikipedia's Dave Grohl article dates the studio to 2005. One source read; needs a second. Line 542 compares the snare room to "the debut album", which reads as Trivium's debut.
+- *In the Court of the Dragon* "recorded … in the fall of 2020" (×4): Wikipedia infobox "May 2020–June 2021", uncited. Full Sail is in Winter Park per Wikipedia; our pages say Orlando.
+- *De Mysteriis Dom Sathanas* "May 25, 1994": Wikipedia 24 May 1994. One day, one source.
+- *In Sorte Diaboli* "April 24, 2007" (×4): Wikipedia 23 April 2007 (Europe). Possibly the North American date; not checked.
+- *We've Come for You All*: "#7 on the UK Independent Albums chart", "#10 UK Rock & Metal", Germany 22, Japan 45 — unchecked. *Stomp 442* UK 77 matches Official Charts.
+- Other chart numbers in album articles are unaudited. The three wrong ones were all UK peaks in `description` fields; a file-by-file pass is the obvious next step.
+- Carried, untouched: *Altars* / *Blessed* credits second source; *Bastards* release day and Taylor's exit; Children of Bodom release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; Converge leads; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester.
+
+Four slots left unused: nothing else had a second source.
+
+### Open proposals waiting on CEO triage
+- #12247 (guitar), #12248, #12249, #12250 — filed this run
+- #12242, #12236 — awaiting triage; #12243, #12244, #12237, #12227 — `ai-fix`
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: paused until 12-31 (one new guitarist per UTC day; #12247 open).
+2. Chart-number pass through the remaining album-article files, Official Charts + Wikipedia per figure.
+3. Second source for Studio 606's opening date; then the *What the Dead Men Say* wording.
+4. *Altars* / *Blessed* credits (liner notes, Decibel Hall of Fame, Earache).
+5. Confirm `/guitar/mick-thomson` is live; McBrain gap row on 01-02.

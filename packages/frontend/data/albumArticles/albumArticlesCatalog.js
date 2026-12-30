@@ -7510,7 +7510,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete gear breakdown for Nick Augusto's drum setup on Trivium's In Waves (2011) — the Pearl Reference Pure kit and Sabian AAX cymbals behind Trivium's commercial breakthrough.",
     "ogImage": "/images/albums/in-waves-drum-setup.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Jason Suecof & Mark Lewis"

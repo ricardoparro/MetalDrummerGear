@@ -251,7 +251,7 @@ export const articles = {
     "producer": "Jason Suecof & Mark Lewis",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "In Waves Drum Setup: Nick Augusto's Breakthrough Kit (Trivium, 2011)",
     "metaTitle": "Trivium In Waves Drum Setup — Nick Augusto Kit & Gear Guide | MetalForge",
@@ -269,10 +269,10 @@ export const articles = {
     "ogImage": "/images/albums/in-waves-drum-setup.webp",
     "intro": {
       "title": "The Album That Broke Trivium Wide Open",
-      "content": "Released on August 9, 2011 on Roadrunner Records, \"In Waves\" marked a deliberate pivot for Trivium — away from the sprawling, progressive ambition of \"Shogun\" (2008) and back toward direct, riff-forward songwriting. The gamble paid off commercially: the album debuted at #13 on the Billboard 200, Trivium's best chart placement to that point, and gave the band their first UK top-20 entry.\n\nNick Augusto joined Trivium in 2010 following the departure of Travis Smith, and In Waves was his studio debut with the band. The album needed tight, aggressive, radio-ready drumming that still carried a thrash-metal edge, and tracks like \"In Waves,\" \"Built to Fall,\" and \"Watch the World Burn\" showcase Augusto stamping his own technical, thrash-rooted identity on the band's sound from his first record forward.\n\nRecorded at Audiohammer Studios in Sanford, Florida with producers Jason Suecof and Mark Lewis, the sessions produced Trivium's heaviest-sounding record since \"The Crusade.\" Augusto's relentless double-bass work and punchy snare attack became the rhythmic backbone of the band's commercial breakthrough, setting up the even bigger chart success of \"Vengeance Falls\" two years later.\n\nThis article breaks down the specific gear Nick Augusto used on In Waves — his Pearl Reference Pure kit and Sabian AAX cymbal setup.",
+      "content": "Released on August 9, 2011 on Roadrunner Records, \"In Waves\" marked a deliberate pivot for Trivium — away from the sprawling, progressive ambition of \"Shogun\" (2008) and back toward direct, riff-forward songwriting. The gamble paid off commercially: the album debuted at #13 on the Billboard 200, Trivium's best chart placement to that point, and reached #16 on the UK Albums Chart.\n\nNick Augusto joined Trivium in 2010 following the departure of Travis Smith, and In Waves was his studio debut with the band. The album needed tight, aggressive, radio-ready drumming that still carried a thrash-metal edge, and tracks like \"In Waves,\" \"Built to Fall,\" and \"Watch the World Burn\" showcase Augusto stamping his own technical, thrash-rooted identity on the band's sound from his first record forward.\n\nRecorded at Audiohammer Studios in Sanford, Florida with producers Jason Suecof and Mark Lewis, the sessions produced Trivium's heaviest-sounding record since \"The Crusade.\" Augusto's relentless double-bass work and punchy snare attack became the rhythmic backbone of the band's commercial breakthrough, setting up the even bigger chart success of \"Vengeance Falls\" two years later.\n\nThis article breaks down the specific gear Nick Augusto used on In Waves — his Pearl Reference Pure kit and Sabian AAX cymbal setup.",
       "keyPoints": [
         "In Waves (2011) debuted at #13 on the Billboard 200 — Trivium's best chart result at the time",
-        "First Trivium album to reach the UK Albums Chart top 20",
+        "Peaked at #16 on the UK Albums Chart",
         "In Waves was Nick Augusto's studio debut with Trivium, following his 2010 arrival in the band",
         "Recorded at Audiohammer Studios with producers Jason Suecof and Mark Lewis",
         "Bridges Augusto's 2010 arrival and Vengeance Falls (2013) in his two-album run with Trivium",
@@ -411,7 +411,7 @@ export const articles = {
       },
       {
         "question": "How did In Waves perform commercially for Trivium?",
-        "answer": "In Waves debuted at #13 on the Billboard 200 upon its August 2011 release — Trivium's best chart placement at the time — and gave the band their first entry into the UK Albums Chart top 20. It served as the commercial bridge between the more progressive, critically acclaimed Shogun (2008) and the even bigger chart success of Vengeance Falls (2013), which reached #15 on the Billboard 200 and cracked the top 10 in Germany and Finland."
+        "answer": "In Waves debuted at #13 on the Billboard 200 upon its August 2011 release — Trivium's best chart placement at the time — and reached #16 on the UK Albums Chart. It served as the commercial bridge between the more progressive, critically acclaimed Shogun (2008) and the even bigger chart success of Vengeance Falls (2013), which reached #15 on the Billboard 200 and cracked the top 10 in Germany and Finland."
       }
     ],
     "relatedAlbums": [
@@ -451,7 +451,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-01",
-          "dateModified": "2026-07-01"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "BreadcrumbList",
@@ -547,7 +547,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "In Waves: The Sound of Trivium's Breakthrough",
-      "content": "In Waves is the record that introduced Nick Augusto as Trivium's drummer — his studio debut with the band after joining in 2010. The gear tells the story of that debut:\n\n- **Pearl Reference Pure**: A compact four-piece configuration built for tight, punchy attack on In Waves' direct, riff-forward songwriting\n- **Pearl Reference 14\"x6.5\" Brass Snare**: A bright, cutting crack tuned for direct, riff-forward songwriting rather than orchestrated dynamics\n- **Sabian AAX Cymbals**: The bright, cutting cymbal voice Augusto relied on throughout his Trivium tenure, built for cutting through a heavier, more compressed mix\n\nThe result was Trivium's best chart performance to that point — a #13 Billboard 200 debut and the band's first UK top-20 entry — and set the stage for the even bigger commercial success of Vengeance Falls two years later.\n\nFor deeper exploration:\n- **Full drummer profile**: [Nick Augusto at MetalForge](/drummer/nick-augusto)\n- **Next album**: [Vengeance Falls Drum Setup at MetalForge](/articles/vengeance-falls-drum-setup)\n- **Genre overview**: [Thrash metal drummers at MetalForge](/genre/thrash-metal)"
+      "content": "In Waves is the record that introduced Nick Augusto as Trivium's drummer — his studio debut with the band after joining in 2010. The gear tells the story of that debut:\n\n- **Pearl Reference Pure**: A compact four-piece configuration built for tight, punchy attack on In Waves' direct, riff-forward songwriting\n- **Pearl Reference 14\"x6.5\" Brass Snare**: A bright, cutting crack tuned for direct, riff-forward songwriting rather than orchestrated dynamics\n- **Sabian AAX Cymbals**: The bright, cutting cymbal voice Augusto relied on throughout his Trivium tenure, built for cutting through a heavier, more compressed mix\n\nThe result was a #13 Billboard 200 debut — Trivium's best placement on that chart to that point — and a #16 peak on the UK Albums Chart, which set the stage for the even bigger commercial success of Vengeance Falls two years later.\n\nFor deeper exploration:\n- **Full drummer profile**: [Nick Augusto at MetalForge](/drummer/nick-augusto)\n- **Next album**: [Vengeance Falls Drum Setup at MetalForge](/articles/vengeance-falls-drum-setup)\n- **Genre overview**: [Thrash metal drummers at MetalForge](/genre/thrash-metal)"
     }
   }
 };

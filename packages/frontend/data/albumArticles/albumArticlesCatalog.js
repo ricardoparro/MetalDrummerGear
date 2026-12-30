@@ -3076,7 +3076,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit and gear Gavin Harrison used to record Porcupine Tree's Fear of a Blank Planet — featuring complex polyrhythmic drumming and metric modulation across 6 epic progressive tracks.",
     "ogImage": "/images/drummers/gavin-harrison.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Steven Wilson"

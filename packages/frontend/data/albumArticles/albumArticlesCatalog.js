@@ -1542,10 +1542,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2016,
     "genre": "Thrash Metal",
     "title": "Charlie Benante's Drum Setup on Anthrax's For All Kings (2016)",
-    "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's For All Kings (2016) — the Grammy-nominated album that debuted at #9 US and #7 UK, closing the modern Anthrax arc. Tama Starclassic Maple, Speed Cobra pedals, and the refined thrash configuration behind 'Evil Twin' and 'Zero Tolerance.'",
+    "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's For All Kings (2016) — the Grammy-nominated album that debuted at #9 US and No. 21 UK, closing the modern Anthrax arc. Tama Starclassic Maple, Speed Cobra pedals, and the refined thrash configuration behind 'Evil Twin' and 'Zero Tolerance.'",
     "ogImage": "/images/albums/for-all-kings-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Megaforce Records",
     "producer": "Jay Ruston"

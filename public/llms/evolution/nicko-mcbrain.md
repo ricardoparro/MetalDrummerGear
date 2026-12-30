@@ -5,7 +5,7 @@ page_type: "gear_evolution"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 evolution_url: "https://metalforge.io/drummers/nicko-mcbrain/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-12-26"
+last_updated: "2026-12-30"
 ---
 
 # Nicko McBrain Drum Kit Evolution — Complete Timeline
@@ -74,7 +74,7 @@ A: By Virtual XI (1998), McBrain was playing a Yamaha Recording Custom kit — p
 **Tours:** Legacy of the Beast Tour 2018–2023, The Future Past Tour 2023–2025
 
 **Q: What is Nicko McBrain's current drum setup, and is he still touring?**
-A: McBrain's post-Yamaha gear transition began with Sonor, first the SQ1 series and then the SQ2, with Kevin Shirley's Guillaume Tell recording sessions for Senjutsu (2021) capturing the kit with unusual naturalness. Senjutsu — Iron Maiden's first UK #1 album since A Matter of Life and Death, an 81-minute double album recorded when McBrain was 67 — represents the culmination of a gear evolution that ran from Pearl and Yamaha into Sonor, with his three-rack-tom configuration giving him the melodic fill vocabulary the album's long-form tracks demand. McBrain moved his drums to British Drum Co. — his current brand — in 2019, while keeping the Sonor Nicko McBrain Signature snare and Paiste cymbals that have defined his sound for decades. In December 2024, following a 2023 stroke, McBrain retired from touring; he remains an official/studio member of Iron Maiden, and Simon Dawson has served as the band's touring-only drummer since 2025. His Paiste cymbal voice and single bass drum pedal remain the two constants across every era of his career.
+A: McBrain's post-Yamaha gear transition began with Sonor, first the SQ1 series and then the SQ2, with Kevin Shirley's Guillaume Tell recording sessions for Senjutsu (2021) capturing the kit with unusual naturalness. Senjutsu — an 81-minute double album recorded when McBrain was 67 — represents the culmination of a gear evolution that ran from Pearl and Yamaha into Sonor, with his three-rack-tom configuration giving him the melodic fill vocabulary the album's long-form tracks demand. McBrain moved his drums to British Drum Co. — his current brand — in 2019, while keeping the Sonor Nicko McBrain Signature snare and Paiste cymbals that have defined his sound for decades. In December 2024, following a 2023 stroke, McBrain retired from touring; he remains an official/studio member of Iron Maiden, and Simon Dawson has served as the band's touring-only drummer since 2025. His Paiste cymbal voice and single bass drum pedal remain the two constants across every era of his career.
 
 - **Drums:** British Drum Co. — current kit since 2019; single bass drum, three rack toms, two floor toms in his standard touring configuration *(switch from Sonor SQ1/SQ2, which he used from 2010 through Senjutsu in 2021)*
 - **Snare:** Sonor Nicko McBrain Signature 14"x6.5" *(signature — new Sonor-built model, retained within the British Drum Co. kit)*
@@ -86,8 +86,7 @@ A: McBrain's post-Yamaha gear transition began with Sonor, first the SQ1 series 
 
 **Key developments:**
 - Moved to Sonor SQ1/SQ2 custom drums in 2010, ending 25 years on Yamaha Recording Custom
-- Senjutsu (2021) — UK #1 album, 81-minute double album recorded at age 67
-- Grammy nomination for "The Writing on the Wall" (Best Rock Performance, 2022)
+- Senjutsu (2021) — UK #2 album, 81-minute double album recorded at age 67
 - Became a British Drum Co. artist in 2019, his current drum brand, while keeping the Sonor signature snare
 - Retired from touring in December 2024 following a 2023 stroke; remains an official/studio member, with Simon Dawson touring in his place since 2025
 - Single bass drum pedal remained unchanged throughout his touring career — the defining constant of his entire career

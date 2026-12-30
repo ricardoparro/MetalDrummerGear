@@ -117,7 +117,7 @@ A: Bruce Dickinson left Iron Maiden in January 1993 to pursue a solo career, cit
 - [Seventh Son of a Seventh Son Drum Setup: Nicko McBrain's Most Dynamic Pre-90s Performance (1988)](https://metalforge.io/articles/seventh-son-drum-setup)
 - [Brave New World Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2000 Reunion Masterpiece](https://metalforge.io/articles/brave-new-world-drum-setup)
 - [Number of the Beast Drum Setup: The Gear Behind Clive Burr's Performance (& Nicko's Legacy)](https://metalforge.io/articles/number-of-the-beast-drum-setup)
-- [Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Grammy-Nominated 2021 Album](https://metalforge.io/articles/senjutsu-drum-setup)
+- [Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2021 Double Album](https://metalforge.io/articles/senjutsu-drum-setup)
 
 ## Related Drummers
 
@@ -129,4 +129,4 @@ A: Bruce Dickinson left Iron Maiden in January 1993 to pursue a solo career, cit
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

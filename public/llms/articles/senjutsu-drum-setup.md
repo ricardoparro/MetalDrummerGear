@@ -1,6 +1,6 @@
-# Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Grammy-Nominated 2021 Album
+# Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2021 Double Album
 
-> The complete gear breakdown for Iron Maiden's Senjutsu (2021) — their UK #1, US #3 double album, Grammy-nominated for Best Rock Performance. Discover the British Drum Co. drums, Paiste Signature cymbals, and single bass drum technique behind Nicko McBrain's performance on 'The Parchment,' 'Hell on Earth,' and 'The Writing on the Wall.'
+> The complete gear breakdown for Iron Maiden's Senjutsu (2021) — their UK #2, US #3 double album. Discover the British Drum Co. drums, Paiste Signature cymbals, and single bass drum technique behind Nicko McBrain's performance on 'The Parchment,' 'Hell on Earth,' and 'The Writing on the Wall.'
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Nicko McBrain](/llms/drummers/nicko-mcbrain.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on September 3, 2021, Senjutsu is Iron Maiden's seventeenth studio album — and one of the most significant releases of their career in the 21st century. Debuting at number one in the UK charts and number three on the US Billboard 200, with 'The Writing on the Wall' earning a Grammy nomination for Best Rock Performance 2022, Senjutsu arrived as confirmation that Iron Maiden at their most ambitious could still command global attention.
+Released on September 3, 2021, Senjutsu is Iron Maiden's seventeenth studio album — and one of the most significant releases of their career in the 21st century. Peaking at number two on the UK Official Albums Chart and number three on the US Billboard 200, Senjutsu arrived as confirmation that Iron Maiden at their most ambitious could still command global attention.
 
 Recorded across three weeks in August 2019 at Guillaume Tell Studio in Paris — before the pandemic delayed its release by nearly two years — Senjutsu is a double album of 81 minutes across ten tracks. Six songs exceed seven minutes; 'The Parchment' runs 12:40 and 'Hell on Earth' runs 11:20. This is Iron Maiden at their most expansive: progressive, epic, and demanding the same stamina from Nicko McBrain that 'Rime of the Ancient Mariner' demanded in 1984.
 
@@ -45,7 +45,7 @@ Nicko McBrain's Sonor Nicko McBrain Signature Snare — the one Sonor component 
 
 The 6.5" depth gives substantial body to the snare sound: more shell, more resonance, more projection than the shallower 5" Supraphonics of his 1980s recordings. In Kevin Shirley's production environment at Guillaume Tell, this translated into a snare that sat prominently in the mix without requiring heavy treatment — natural, aggressive, and defined.
 
-'Stratego' opens with a driving snare-forward groove that immediately establishes the snare's character on the album: punchy, direct, with a crack that cuts through the guitars. 'The Writing on the Wall' — the Grammy-nominated single — featured Nicko's snare in a more restrained, melodic context, demonstrating the drum's versatility across the album's dynamic range.
+'Stratego' opens with a driving snare-forward groove that immediately establishes the snare's character on the album: punchy, direct, with a crack that cuts through the guitars. 'The Writing on the Wall' featured Nicko's snare in a more restrained, melodic context, demonstrating the drum's versatility across the album's dynamic range.
 
 The signature model reflects decades of refinement: Nicko's exact preferences for bearing edge, lug depth, and head tension worked into a factory specification. The result is a snare that reproduces his sound reliably across studio and live contexts.
 
@@ -59,9 +59,9 @@ The three-crash setup (16", 18", 19") gave Nicko graduated options for different
 
 The 22" Power Ride was central to Senjutsu's most demanding tracks. 'The Parchment' (12:40) and 'Hell on Earth' (11:20) both feature extended ride passages where Nicko needed a projecting, defined stick sound that drove the arrangement forward without washing. The Signature Power Ride's focused bow tone and cutting bell provided exactly that across the album's longest and most progressive compositions.
 
-## The UK #1 Album Made With One Foot
+## The Double Album Made With One Foot
 
-Senjutsu debuted at number one in the UK, number three in the United States, and generated Iron Maiden's first Grammy nomination for Best Rock Performance. The album was recorded in three weeks in Paris in 2019 by a band in their sixth decade of existence — and the drumming across all 81 minutes was delivered by Nicko McBrain, at 67 years old, with a single bass drum pedal.
+Senjutsu peaked at number two in the UK and number three in the United States. The album was recorded in three weeks in Paris in 2019 by a band in their sixth decade of existence — and the drumming across all 81 minutes was delivered by Nicko McBrain, at 67 years old, with a single bass drum pedal.
 
 That is not a footnote. That is the story.
 
@@ -69,21 +69,18 @@ The British Drum Co. kit, Paiste Signature cymbals, and Vic Firth signature stic
 
 For drummers studying Senjutsu today, the technical demands are real: six tracks over seven minutes, two over eleven, one at nearly thirteen. These required complete single-take performances from beginning to end, navigating enormous dynamic ranges with the precision and musicality that have defined Nicko McBrain's career since he opened Iron Maiden's Piece of Mind with the 'Where Eagles Dare' drum intro.
 
-The Grammy nomination for 'The Writing on the Wall' brought external recognition that the drumming community had long understood: Nicko McBrain remains one of heavy metal's most significant drummers, and Senjutsu is the proof that 38 years into his Iron Maiden career, the standard had not dropped.
-
-One kit. One foot. One number-one album. Nicko McBrain, 2021.
+One kit. One foot. One double album. Nicko McBrain, 2021.
 
 ## Key Facts
 
-- UK #1, US #3 — Iron Maiden's highest US chart position in decades
-- Grammy nomination: 'The Writing on the Wall,' Best Rock Performance 2022
+- UK #2, US #3 — Iron Maiden's highest Billboard 200 peak
 - 81-minute double album, 10 tracks — most expansive studio record since The Final Frontier
 - Recorded August 2019 at Guillaume Tell Studio, Paris — released after a pandemic delay
 - British Drum Co. drums and Paiste Signature cymbals — Nicko's fully evolved modern setup
 - Six songs exceed seven minutes — Nicko's most demanding long-form session since 2010
 - British Drum Co. — Nicko's kit brand since 2019, carrying over his refined Sonor SQ2 specifications
 - Three rack toms (10", 12", 13") for the expansive melodic fill vocabulary of long-form tracks
-- 22"x17" single bass drum — no double pedal on the UK #1 album
+- 22"x17" single bass drum — no double pedal on the UK #2 album
 - Birch shell character complemented Kevin Shirley's natural, dynamic production approach
 - Estimated kit value: $8,000-15,000 (British Drum Co. configuration)
 - Estimated snare value: $500-750 (Sonor Nicko McBrain Signature)
@@ -92,7 +89,7 @@ One kit. One foot. One number-one album. Nicko McBrain, 2021.
 
 **Q: What drums does Nicko McBrain use on Senjutsu?**
 
-A: Nicko McBrain recorded Senjutsu (2021) on a British Drum Co. drum kit — the brand he moved to in 2019, and his professional studio and touring configuration for the modern era. The setup featured a single 22"x17" bass drum (no double bass), three rack toms (10", 12", 13"), and two floor toms (16" and 18"). Shells are birch. His snare was the Sonor Nicko McBrain Signature, 14"x6.5", retained from his prior Sonor endorsement. The album was recorded at Guillaume Tell Studio in Paris in August 2019 and debuted at UK #1 on its September 2021 release. See the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain) for his complete gear history.
+A: Nicko McBrain recorded Senjutsu (2021) on a British Drum Co. drum kit — the brand he moved to in 2019, and his professional studio and touring configuration for the modern era. The setup featured a single 22"x17" bass drum (no double bass), three rack toms (10", 12", 13"), and two floor toms (16" and 18"). Shells are birch. His snare was the Sonor Nicko McBrain Signature, 14"x6.5", retained from his prior Sonor endorsement. The album was recorded at Guillaume Tell Studio in Paris in August 2019 and peaked at UK #2 after its September 2021 release. See the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain) for his complete gear history.
 
 **Q: What is Senjutsu's drum setup?**
 
@@ -100,7 +97,7 @@ A: Senjutsu (Iron Maiden, 2021) was recorded using Nicko McBrain's British Drum 
 
 **Q: Was Senjutsu nominated for a Grammy?**
 
-A: Yes. Iron Maiden's 'The Writing on the Wall' — a track from Senjutsu — was nominated for Best Rock Performance at the 2022 Grammy Awards (64th Grammy Awards). The nomination recognized the track's outstanding achievement in rock performance. Nicko McBrain played drums on the recording, making Senjutsu the first Iron Maiden album to generate a Grammy nomination in this category. The award ultimately went to another nominee, but the nomination placed Iron Maiden and Nicko McBrain's performance in the context of the year's most recognized rock recordings.
+A: No. 'The Writing on the Wall' was not among the nominees at the 64th Grammy Awards (2022). Iron Maiden's Grammy win is Best Metal Performance for 'El Dorado' at the 53rd Grammy Awards (2011).
 
 **Q: What cymbals did Nicko McBrain use on Senjutsu?**
 
@@ -127,4 +124,4 @@ A: On Senjutsu, Nicko McBrain used Paiste Signature series cymbals: 15" Sound Ed
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

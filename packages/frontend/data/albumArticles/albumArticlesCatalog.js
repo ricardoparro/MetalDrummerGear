@@ -7017,7 +7017,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Avenged Sevenfold's Nightmare (2010). Tama Starclassic Maple kit, Sabian HHX Evolution cymbals — the story of how Dream Theater's drummer stepped in as tribute fill-in after The Rev's death.",
     "ogImage": "/images/albums/nightmare-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Warner Bros. Records",
     "producer": "Mike Elizondo"
@@ -9581,7 +9581,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the Grammy-nominated technical drumming that defined The Rev's legacy.",
     "ogImage": "/images/albums/city-of-evil-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Warner Bros. Records",
     "producer": "Mudrock & Avenged Sevenfold"

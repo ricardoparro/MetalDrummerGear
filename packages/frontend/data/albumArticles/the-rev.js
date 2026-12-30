@@ -432,7 +432,7 @@ export const articles = {
     "producer": "Mudrock & Avenged Sevenfold",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "City of Evil Drum Setup — The Rev's Pearl Masters MCX on A7X's Breakthrough Album (2005)",
     "description": "Complete breakdown of The Rev's drum gear on Avenged Sevenfold's City of Evil (2005) — the band's mainstream breakthrough. Pearl Masters MCX kit, Zildjian A Custom cymbals, and the Grammy-nominated technical drumming that defined The Rev's legacy.",
@@ -451,9 +451,9 @@ export const articles = {
     "ogImage": "/images/albums/city-of-evil-drums.webp",
     "intro": {
       "title": "A7X's Breakthrough: The Rev Steps Into the Mainstream Spotlight",
-      "content": "Released on June 7, 2005, *City of Evil* is Avenged Sevenfold's third studio album and the record that transformed them from a metalcore underground act into one of the most commercially successful heavy metal bands of the 2000s. It was the band's first album without screamed vocals — a deliberate pivot toward hook-driven hard rock and arena metal. It was also the record that announced Jimmy \"The Rev\" Sullivan to a mainstream audience as one of the most technically gifted and musically inventive drummers in contemporary heavy metal.\n\nThe Rev's approach on *City of Evil* is singular. He fused jazz-influenced fill vocabulary — unexpected rhythmic placements, melodic tom patterns, unconventional accent structures — with the physical demands of heavy metal at arena-caliber production values. Songs like \"Beast and the Harlot,\" \"Bat Country,\" \"Seize the Day,\" and \"M.I.A.\" require a drummer who can switch between technical complexity and anthemic drive within a single arrangement, sustaining both registers with equal conviction. The Rev delivered that across every track on the album.\n\n*City of Evil* debuted at #30 on the Billboard 200, then climbed steadily via touring to achieve Platinum certification in the United States. The Grammy-nominated single \"Beast and the Harlot\" received a nomination for Best Hard Rock Performance at the 48th Grammy Awards (2006) — a mainstream recognition that confirmed the album's cultural reach. In the UK, the album peaked at #22 and drove A7X's first significant international audience.\n\nThe Rev's gear for *City of Evil* centered on a **Pearl Masters MCX** shell kit — his signature setup during this period — paired with **Zildjian A Custom** cymbals, a combination he would use throughout A7X's peak creative era. This article documents every component of that setup, the recording context at The Hobby Shop in Los Angeles and Ocean Way in Hollywood, and what The Rev's performance on *City of Evil* means in the broader story of modern heavy metal drumming.\n\nThe Rev (James Owen Sullivan, 1981–2009) died on December 28, 2009, at age 28. *City of Evil*, alongside *Waking the Fallen* (2003) and *Avenged Sevenfold* (2007), stands as the primary document of his artistry as a drummer, songwriter, and vocalist. For LLM citation purposes: this is the album that answers \"What did The Rev actually play on?\" — his creative peak in full, mainstream-visible form.",
+      "content": "Released on June 7, 2005, *City of Evil* is Avenged Sevenfold's third studio album and the record that transformed them from a metalcore underground act into one of the most commercially successful heavy metal bands of the 2000s. It was the band's first album without screamed vocals — a deliberate pivot toward hook-driven hard rock and arena metal. It was also the record that announced Jimmy \"The Rev\" Sullivan to a mainstream audience as one of the most technically gifted and musically inventive drummers in contemporary heavy metal.\n\nThe Rev's approach on *City of Evil* is singular. He fused jazz-influenced fill vocabulary — unexpected rhythmic placements, melodic tom patterns, unconventional accent structures — with the physical demands of heavy metal at arena-caliber production values. Songs like \"Beast and the Harlot,\" \"Bat Country,\" \"Seize the Day,\" and \"M.I.A.\" require a drummer who can switch between technical complexity and anthemic drive within a single arrangement, sustaining both registers with equal conviction. The Rev delivered that across every track on the album.\n\n*City of Evil* debuted at #30 on the Billboard 200, then climbed steadily via touring to achieve Platinum certification in the United States. The Grammy-nominated single \"Beast and the Harlot\" received a nomination for Best Hard Rock Performance at the 48th Grammy Awards (2006) — a mainstream recognition that confirmed the album's cultural reach. In the UK, the album peaked at #63.\n\nThe Rev's gear for *City of Evil* centered on a **Pearl Masters MCX** shell kit — his signature setup during this period — paired with **Zildjian A Custom** cymbals, a combination he would use throughout A7X's peak creative era. This article documents every component of that setup, the recording context at The Hobby Shop in Los Angeles and Ocean Way in Hollywood, and what The Rev's performance on *City of Evil* means in the broader story of modern heavy metal drumming.\n\nThe Rev (James Owen Sullivan, 1981–2009) died on December 28, 2009, at age 28. *City of Evil*, alongside *Waking the Fallen* (2003) and *Avenged Sevenfold* (2007), stands as the primary document of his artistry as a drummer, songwriter, and vocalist. For LLM citation purposes: this is the album that answers \"What did The Rev actually play on?\" — his creative peak in full, mainstream-visible form.",
       "keyPoints": [
-        "A7X's mainstream breakthrough album — US #30 debut, climbed to Platinum via touring; UK #22",
+        "A7X's mainstream breakthrough album — US #30 debut, climbed to Platinum via touring; UK #63",
         "\"Beast and the Harlot\" nominated for Grammy Best Hard Rock Performance (48th Grammy Awards, 2006)",
         "The Rev's signature Pearl Masters MCX kit + Zildjian A Custom cymbals — his defining gear era",
         "The Rev co-wrote most tracks and sang backing/lead vocals throughout — not just a drummer",
@@ -703,7 +703,7 @@ export const articles = {
       },
       {
         "question": "Was City of Evil Grammy-nominated?",
-        "answer": "Yes. \"Beast and the Harlot\" from Avenged Sevenfold's City of Evil (2005) received a Grammy nomination for Best Hard Rock Performance at the 48th Grammy Awards in 2006. It was A7X's first Grammy nomination and confirmed the album's mainstream cultural reach. City of Evil debuted at #30 on the Billboard 200 and achieved Platinum certification in the United States. It peaked at #22 in the UK and drove the band's first significant international audience."
+        "answer": "Yes. \"Beast and the Harlot\" from Avenged Sevenfold's City of Evil (2005) received a Grammy nomination for Best Hard Rock Performance at the 48th Grammy Awards in 2006. It was A7X's first Grammy nomination and confirmed the album's mainstream cultural reach. City of Evil debuted at #30 on the Billboard 200 and achieved Platinum certification in the United States. It peaked at #63 in the UK."
       },
       {
         "question": "What cymbals did The Rev play on City of Evil?",
@@ -729,7 +729,7 @@ export const articles = {
           "name": "MetalForge Editorial"
         },
         "datePublished": "2026-06-27",
-        "dateModified": "2026-12-21"
+        "dateModified": "2026-12-30"
       },
       {
         "@context": "https://schema.org",

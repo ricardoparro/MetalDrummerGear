@@ -16,7 +16,7 @@ Released on July 27, 2010, *Nightmare* is the fifth studio album from Avenged Se
 
 Portnoy's role on *Nightmare* is unique in the MetalForge catalog and in modern metal history: a guest fill-in who was not auditioning for the position, not joining the band, and not trying to impose his own identity on the recording. His task was to learn The Rev's compositions as faithfully as possible and deliver them with the technical authority and emotional weight the tribute demanded. It is one of the most selfless performances in contemporary heavy metal drumming.
 
-The result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and went Multi-Platinum in the United States. The single "So Far Away," a ballad dedicated directly to The Rev, received a **Grammy nomination**. The album reached the UK Top 3 and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.
+The result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and was certified Platinum in the United States. The single "So Far Away," a ballad dedicated directly to The Rev, received a **Grammy nomination**. The album reached No. 5 on the UK Albums Chart and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.
 
 For the drum gear, Portnoy brought his 2010 touring configuration: a **Tama Starclassic Maple** kit and a **Sabian HHX Evolution cymbal rig** — equipment refined across years of high-demand Dream Theater touring. He was in peak physical and technical form, having just completed the *Black Clouds & Silver Linings* (2009) cycle. The Nightmare sessions put that form in service of someone else's music, which makes the performances all the more remarkable.
 
@@ -106,7 +106,7 @@ A: Mike Portnoy used a Tama Starclassic Maple kit for the Nightmare (2010) sessi
 
 **Q: Was Avenged Sevenfold's Nightmare Grammy-nominated?**
 
-A: "So Far Away" — the Grammy-nominated tribute ballad from Nightmare — received Academy recognition for its emotional power and craft. The album debuted at #1 on the Billboard 200, went Multi-Platinum in the United States, and reached the UK Top 3. Nightmare is Avenged Sevenfold's highest-charting album and one of the most commercially successful heavy metal records of 2010.
+A: "So Far Away" — the Grammy-nominated tribute ballad from Nightmare — received Academy recognition for its emotional power and craft. The album debuted at #1 on the Billboard 200, was certified Platinum in the United States, and reached No. 5 on the UK Albums Chart. Nightmare is Avenged Sevenfold's highest-charting album and one of the most commercially successful heavy metal records of 2010.
 
 ## Related Articles
 
@@ -125,4 +125,4 @@ A: "So Far Away" — the Grammy-nominated tribute ballad from Nightmare — rece
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

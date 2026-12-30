@@ -1128,12 +1128,12 @@ export const articles = {
     "relatedDrummerSlug": "jaska-raatikainen",
     "year": 2003,
     "genre": "Melodic Death Metal",
-    "label": "Nuclear Blast",
+    "label": "Spinefarm Records",
     "studio": "Astia-Studios",
     "producer": "Anssi Kippo",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Hate Crew Deathroll Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2003 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hate Crew Deathroll (2003). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Iron Cobra double pedals behind CoB's commercial and critical peak.",
@@ -1150,7 +1150,7 @@ export const articles = {
     "ogImage": "/images/albums/hate-crew-deathroll-drums.webp",
     "intro": {
       "title": "Finland's Finest: The Drum Kit Behind Hate Crew Deathroll",
-      "content": "Released on January 13, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.\n\nAt the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. The album was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.\n\nFor *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Janne Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.\n\nThis article breaks down every component of Jaska Raatikainen's drum setup on *Hate Crew Deathroll*: the Tama Starclassic Maple shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this album a landmark in melodic death metal drumming.",
+      "content": "Released on January 6, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.\n\nAt the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. The album was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.\n\nFor *Hate Crew Deathroll*, Raatikainen played a Tama Starclassic Maple kit — a departure from his later Pearl endorsement era and a setup that gave the album its distinctive drum character. Paired with the same Zildjian A Series cymbals he had used since *Hatebreeder* and Tama Iron Cobra double pedals, the combination delivered both the velocity required for the album's fastest passages and the musical sensitivity needed to serve Janne Wirman's keyboard countermelodies and Alexi Laiho's neoclassical guitar runs.\n\nThis article breaks down every component of Jaska Raatikainen's drum setup on *Hate Crew Deathroll*: the Tama Starclassic Maple shells, the Zildjian A Series cymbal selection, the Iron Cobra double pedal, and the stylistic approach that made this album a landmark in melodic death metal drumming.",
       "keyPoints": [
         "Debuted at #1 on Finnish charts — Children of Bodom's commercial and critical peak",
         "Produced and recorded by Anssi Kippo at Astia-Studios — mixed by Mikko Karmila",
@@ -1448,7 +1448,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",
@@ -1457,11 +1457,11 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Children of Bodom"
           },
-          "datePublished": "2003-01-13",
+          "datePublished": "2003-01-06",
           "genre": "Melodic Death Metal",
           "recordLabel": {
             "@type": "Organization",
-            "name": "Nuclear Blast"
+            "name": "Spinefarm Records"
           },
           "track": [
             {
@@ -2834,12 +2834,12 @@ export const articles = {
     "relatedDrummerSlug": "jaska-raatikainen",
     "year": 2011,
     "genre": "Melodic Death Metal",
-    "label": "Nuclear Blast",
+    "label": "Spinefarm Records",
     "studio": "Petrax Studio and Hydeaway Studio",
     "producer": "Matt Hyde, Children of Bodom",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Relentless Reckless Forever Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2011 Album",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Relentless Reckless Forever (2011). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's seventh studio album.",
@@ -2856,9 +2856,9 @@ export const articles = {
     "ogImage": "/images/albums/relentless-reckless-forever-drums.webp",
     "intro": {
       "title": "Pearl Masters MCX Refined: The Drum Kit Behind Relentless Reckless Forever",
-      "content": "Released on February 11, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the record that completed the band's commercial Nuclear Blast era with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Produced by Matt Hyde with the band and recorded at Petrax Studio and Hydeaway Studio, the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.\n\nFor Jaska Raatikainen, *Relentless Reckless Forever* represented the Pearl Masters era in its most refined state. The Pearl Masters MCX shells — an evolution from the Premium Maple configuration that had debuted on *Are You Dead Yet?* (2005) and been consolidated through *Blooddrunk* — brought a refined shell construction to the settled Zildjian A Custom and K Custom cymbal setup and the familiar Pearl Eliminator double pedal. The result is the most polished and controlled Pearl-era drum sound in CoB's catalog: every component understood, every performance deliberate.\n\nTracks like \"Shovel Knockout\" demonstrate the double-kick authority that Raatikainen had developed across six years of the Pearl endorsement, while \"Was It Worth It?\" showcases the dynamic intelligence behind the technical ferocity — melodic fill work that tracks the keyboard countermelodies with the precision that defines CoB's compositional approach. This article breaks down every component of Raatikainen's setup on *Relentless Reckless Forever* — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator, and the production credits behind the seventh CoB album.",
+      "content": "Released on March 8, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the band's last album for Spinefarm, with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Produced by Matt Hyde with the band and recorded at Petrax Studio and Hydeaway Studio, the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.\n\nFor Jaska Raatikainen, *Relentless Reckless Forever* represented the Pearl Masters era in its most refined state. The Pearl Masters MCX shells — an evolution from the Premium Maple configuration that had debuted on *Are You Dead Yet?* (2005) and been consolidated through *Blooddrunk* — brought a refined shell construction to the settled Zildjian A Custom and K Custom cymbal setup and the familiar Pearl Eliminator double pedal. The result is the most polished and controlled Pearl-era drum sound in CoB's catalog: every component understood, every performance deliberate.\n\nTracks like \"Shovel Knockout\" demonstrate the double-kick authority that Raatikainen had developed across six years of the Pearl endorsement, while \"Was It Worth It?\" showcases the dynamic intelligence behind the technical ferocity — melodic fill work that tracks the keyboard countermelodies with the precision that defines CoB's compositional approach. This article breaks down every component of Raatikainen's setup on *Relentless Reckless Forever* — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator, and the production credits behind the seventh CoB album.",
       "keyPoints": [
-        "Released February 11, 2011 — Nuclear Blast debut, seventh CoB studio album",
+        "Released March 8, 2011 — seventh CoB studio album, the last before the band's 2012 Nuclear Blast deal",
         "Produced by Matt Hyde and Children of Bodom — recorded at Petrax Studio and Hydeaway Studio",
         "Pearl Masters MCX kit — evolved shell construction from the Premium Maple of earlier Pearl era",
         "Zildjian A Custom and K Custom cymbals — settled, refined configuration of the Pearl endorsement peak",
@@ -3025,7 +3025,7 @@ export const articles = {
       },
       {
         "question": "How does Relentless Reckless Forever fit in the Children of Bodom drum setup arc?",
-        "answer": "*Relentless Reckless Forever* (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows *Blooddrunk* (2008) as the second full Nuclear Blast album and precedes *Halo of Blood* (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on *Are You Dead Yet?*, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen) and the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) for the full CoB arc."
+        "answer": "*Relentless Reckless Forever* (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows *Blooddrunk* (2008) and precedes *Halo of Blood* (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on *Are You Dead Yet?*, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen) and the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) for the full CoB arc."
       }
     ],
     "evolution": {
@@ -3130,7 +3130,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",
@@ -3139,11 +3139,11 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Children of Bodom"
           },
-          "datePublished": "2011-02-11",
+          "datePublished": "2011-03-08",
           "genre": "Melodic Death Metal",
           "recordLabel": {
             "@type": "Organization",
-            "name": "Nuclear Blast"
+            "name": "Spinefarm Records"
           },
           "track": [
             {
@@ -3225,7 +3225,7 @@ export const articles = {
               "name": "How does Relentless Reckless Forever fit in the Children of Bodom drum setup arc?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Relentless Reckless Forever (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows Blooddrunk (2008) as the second full Nuclear Blast album and precedes Halo of Blood (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on Are You Dead Yet?, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the Jaska Raatikainen drummer profile and the Follow the Reaper drum setup for the full CoB arc."
+                "text": "Relentless Reckless Forever (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows Blooddrunk (2008) and precedes Halo of Blood (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on Are You Dead Yet?, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the Jaska Raatikainen drummer profile and the Follow the Reaper drum setup for the full CoB arc."
               }
             }
           ]
@@ -3443,7 +3443,7 @@ export const articles = {
     ],
     "evolution": {
       "title": "A Settled Pearl Kit: I Worship Chaos in the CoB Gear Arc",
-      "content": "*I Worship Chaos* (2015) continues Jaska Raatikainen's Pearl Masters Premium Maple configuration into a second decade of use.\n\n**The Pearl Masters Decade (2005–2015):**\nFrom *Are You Dead Yet?* (2005) through *Halo of Blood* (2013) and now *I Worship Chaos* (2015), Raatikainen's Pearl Masters Premium Maple kit defined CoB's drum sound across the band's Nuclear Blast era. The Pearl Eliminator double pedal anchored the double-kick work; the Zildjian A Custom and K Custom cymbals provided the bright, articulate cymbal voice across all these albums.\n\n**Production (2015):**\n*I Worship Chaos* was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki. The Pearl Masters kit, the Zildjian cymbal configuration, and the Pearl Eliminator pedal were all retained exactly as they had been on *Halo of Blood*.\n\n**The Final CoB Chapter:**\n*I Worship Chaos* was followed by *Hexed* (2019) — CoB's final studio album before Alexi Laiho's passing in December 2020 brought the band to an end. The same Pearl Masters setup that carried through *I Worship Chaos* continued through that final chapter of the band's recording history.",
+      "content": "*I Worship Chaos* (2015) continues Jaska Raatikainen's Pearl Masters Premium Maple configuration into a second decade of use.\n\n**The Pearl Masters Decade (2005–2015):**\nFrom *Are You Dead Yet?* (2005) through *Halo of Blood* (2013) and now *I Worship Chaos* (2015), Raatikainen's Pearl Masters Premium Maple kit defined CoB's drum sound across a decade of albums. The Pearl Eliminator double pedal anchored the double-kick work; the Zildjian A Custom and K Custom cymbals provided the bright, articulate cymbal voice across all these albums.\n\n**Production (2015):**\n*I Worship Chaos* was produced by Mikko Karmila and recorded at Danger Johnny Studios in Helsinki. The Pearl Masters kit, the Zildjian cymbal configuration, and the Pearl Eliminator pedal were all retained exactly as they had been on *Halo of Blood*.\n\n**The Final CoB Chapter:**\n*I Worship Chaos* was followed by *Hexed* (2019) — CoB's final studio album before Alexi Laiho's passing in December 2020 brought the band to an end. The same Pearl Masters setup that carried through *I Worship Chaos* continued through that final chapter of the band's recording history.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -3684,7 +3684,7 @@ export const articles = {
     "ogImage": "/images/albums/halo-of-blood-drums.webp",
     "intro": {
       "title": "The Pearl Era's Final Word: The Drum Kit Behind Halo of Blood",
-      "content": "Released on June 7, 2013, Halo of Blood is Children of Bodom's eighth full-length album and, in hindsight, the closing chapter of Jaska Raatikainen's ten-year Pearl Masters relationship. Produced by Mikko Karmila, with vocal production by Peter Tägtgren, and recorded at Danger Johnny Studios in Helsinki and Petrax Studios in Hollola, the album arrived two years after Relentless Reckless Forever (2011) and delivered a drum performance built on total familiarity with every piece of hardware in Raatikainen's rig.\n\nFor Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Nuclear Blast era.\n\nOpener \"Waste of Skin\" throws the full Pearl Eliminator authority at the listener from the first bar, while the title track \"Halo of Blood\" balances that aggression with the melodic tom phrasing that has defined Raatikainen's playing since Hatebreeder (1999). This article breaks down every component of Raatikainen's setup on Halo of Blood — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that carried the settled Pearl Masters decade into I Worship Chaos (2015) and beyond.",
+      "content": "Released on June 7, 2013, Halo of Blood is Children of Bodom's eighth full-length album and, in hindsight, the closing chapter of Jaska Raatikainen's ten-year Pearl Masters relationship. Produced by Mikko Karmila, with vocal production by Peter Tägtgren, and recorded at Danger Johnny Studios in Helsinki and Petrax Studios in Hollola, the album arrived two years after Relentless Reckless Forever (2011) and delivered a drum performance built on total familiarity with every piece of hardware in Raatikainen's rig.\n\nFor Jaska Raatikainen, Halo of Blood meant no gear changes at all — a rare stretch of stability in a catalog otherwise marked by steady equipment evolution. The Pearl Masters MCX shells that had reached their refined form on Relentless Reckless Forever carried over unchanged, paired with the same settled Zildjian A Custom and K Custom cymbal configuration and the same Pearl Eliminator double pedal that had anchored his double-kick work since Are You Dead Yet? (2005). Where earlier albums documented transition or refinement, Halo of Blood documents pure consolidation: eight years of Pearl ownership distilled into the tightest, most economical drum performance of the band's Pearl era.\n\nOpener \"Waste of Skin\" throws the full Pearl Eliminator authority at the listener from the first bar, while the title track \"Halo of Blood\" balances that aggression with the melodic tom phrasing that has defined Raatikainen's playing since Hatebreeder (1999). This article breaks down every component of Raatikainen's setup on Halo of Blood — the Pearl Masters MCX shells, the Zildjian cymbal configuration, the Pearl Eliminator double pedal, and the production credits for the album that carried the settled Pearl Masters decade into I Worship Chaos (2015) and beyond.",
       "keyPoints": [
         "Released June 7, 2013 — Children of Bodom's eighth studio album on Nuclear Blast",
         "Produced by Mikko Karmila, with vocal production by Peter Tägtgren — recorded at Danger Johnny Studios, Helsinki, and Petrax Studios, Hollola",
@@ -4058,7 +4058,7 @@ export const articles = {
     },
     "conclusion": {
       "title": "Consolidation, Not Change: Halo of Blood and the End of the Pearl Era",
-      "content": "Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Nuclear Blast era.\n\nWhat makes Halo of Blood worth studying is exactly this absence of drama: \"Waste of Skin\" delivers the Pearl Eliminator at total command from the album's opening bar, and the title track balances that aggression with the melodic tom language Raatikainen had been refining since Hatebreeder (1999). Neither track needed to reintroduce the listener to new gear — every component was already a known quantity.\n\nFor Drummers Studying Halo of Blood: Start with \"Waste of Skin\" for the Pearl Eliminator at its most assured, then compare directly to \"Shovel Knockout\" from Relentless Reckless Forever to hear how little changed between the two albums — deliberately so. Then listen to the title track for the MCX kit's melodic side, tracking Janne Wirman's keyboard lines with the same compositional precision found throughout the Pearl era.\n\nFor the complete picture of Jaska Raatikainen's gear arc — including what came immediately after this album — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Relentless Reckless Forever drum setup](/articles/relentless-reckless-forever-drum-setup), and the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), which documents the same Pearl Masters kit continuing on the next album."
+      "content": "Halo of Blood (2013) is the rare Jaska Raatikainen album that introduces nothing new — no shell upgrade, no cymbal swap, no pedal change. Instead, it captures eight years of Pearl Masters, Zildjian, and Eliminator familiarity distilled into the most confident, economical drum performance of CoB's Pearl era.\n\nWhat makes Halo of Blood worth studying is exactly this absence of drama: \"Waste of Skin\" delivers the Pearl Eliminator at total command from the album's opening bar, and the title track balances that aggression with the melodic tom language Raatikainen had been refining since Hatebreeder (1999). Neither track needed to reintroduce the listener to new gear — every component was already a known quantity.\n\nFor Drummers Studying Halo of Blood: Start with \"Waste of Skin\" for the Pearl Eliminator at its most assured, then compare directly to \"Shovel Knockout\" from Relentless Reckless Forever to hear how little changed between the two albums — deliberately so. Then listen to the title track for the MCX kit's melodic side, tracking Janne Wirman's keyboard lines with the same compositional precision found throughout the Pearl era.\n\nFor the complete picture of Jaska Raatikainen's gear arc — including what came immediately after this album — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Relentless Reckless Forever drum setup](/articles/relentless-reckless-forever-drum-setup), and the [I Worship Chaos drum setup](/articles/i-worship-chaos-drum-setup), which documents the same Pearl Masters kit continuing on the next album."
     }
   },
   "hexed-drum-setup": {

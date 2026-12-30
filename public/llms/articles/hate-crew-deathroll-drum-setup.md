@@ -6,13 +6,13 @@
 **Drummer(s):** [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md)
 **Band / Album:** Children of Bodom — *Hate Crew Deathroll* (2003)
 **Genre:** Melodic Death Metal
-**Label:** Nuclear Blast
+**Label:** Spinefarm Records
 **Studio:** Astia-Studios
 **Producer:** Anssi Kippo
 
 ## Overview
 
-Released on January 13, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.
+Released on January 6, 2003, *Hate Crew Deathroll* is widely regarded as Children of Bodom's commercial and critical peak — the album that brought Finnish melodic death metal to a global audience. Debuting at number one on the Finnish charts and charting across Europe, it demonstrated that the neoclassical-meets-death-metal fusion Alexi Laiho and Jaska Raatikainen had been developing since the mid-1990s could cross over without compromise.
 
 At the center of the album's relentless momentum was Jaska Raatikainen, co-founder and drummer since the band's formation. The album was produced and recorded by Anssi Kippo at Astia-Studios and mixed by Mikko Karmila.
 
@@ -121,4 +121,4 @@ A: On *Hate Crew Deathroll* (2003), Jaska Raatikainen used Zildjian A Series cym
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

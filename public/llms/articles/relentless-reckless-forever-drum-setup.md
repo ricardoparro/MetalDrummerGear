@@ -6,13 +6,13 @@
 **Drummer(s):** [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md)
 **Band / Album:** Children of Bodom — *Relentless Reckless Forever* (2011)
 **Genre:** Melodic Death Metal
-**Label:** Nuclear Blast
+**Label:** Spinefarm Records
 **Studio:** Petrax Studio and Hydeaway Studio
 **Producer:** Matt Hyde, Children of Bodom
 
 ## Overview
 
-Released on February 11, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the record that completed the band's commercial Nuclear Blast era with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Produced by Matt Hyde with the band and recorded at Petrax Studio and Hydeaway Studio, the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.
+Released on March 8, 2011, *Relentless Reckless Forever* is Children of Bodom's seventh full-length album and the band's last album for Spinefarm, with a signature blend of melodic aggression and keyboard-driven neoclassical songwriting. Produced by Matt Hyde with the band and recorded at Petrax Studio and Hydeaway Studio, the album delivered one of the most focused and confident drum performances of Jaska Raatikainen's studio career.
 
 For Jaska Raatikainen, *Relentless Reckless Forever* represented the Pearl Masters era in its most refined state. The Pearl Masters MCX shells — an evolution from the Premium Maple configuration that had debuted on *Are You Dead Yet?* (2005) and been consolidated through *Blooddrunk* — brought a refined shell construction to the settled Zildjian A Custom and K Custom cymbal setup and the familiar Pearl Eliminator double pedal. The result is the most polished and controlled Pearl-era drum sound in CoB's catalog: every component understood, every performance deliberate.
 
@@ -66,7 +66,7 @@ For the complete picture of Jaska Raatikainen's gear arc — from the Tama Starc
 
 ## Key Facts
 
-- Released February 11, 2011 — Nuclear Blast debut, seventh CoB studio album
+- Released March 8, 2011 — seventh CoB studio album, the last before the band's 2012 Nuclear Blast deal
 - Produced by Matt Hyde and Children of Bodom — recorded at Petrax Studio and Hydeaway Studio
 - Pearl Masters MCX kit — evolved shell construction from the Premium Maple of earlier Pearl era
 - Zildjian A Custom and K Custom cymbals — settled, refined configuration of the Pearl endorsement peak
@@ -95,7 +95,7 @@ A: On *Relentless Reckless Forever* (2011), Jaska Raatikainen used Zildjian A Cu
 
 **Q: How does Relentless Reckless Forever fit in the Children of Bodom drum setup arc?**
 
-A: *Relentless Reckless Forever* (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows *Blooddrunk* (2008) as the second full Nuclear Blast album and precedes *Halo of Blood* (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on *Are You Dead Yet?*, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen) and the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) for the full CoB arc.
+A: *Relentless Reckless Forever* (2011) represents the Pearl Masters era at peak refinement — the most settled and confident Pearl-era recording in CoB's catalog before Jaska Raatikainen's later gear developments. It follows *Blooddrunk* (2008) and precedes *Halo of Blood* (2013). The gear is continuous with the settled Pearl / Zildjian / Eliminator configuration that began on *Are You Dead Yet?*, but the MCX shell construction and six years of accumulated familiarity produce the most controlled Pearl-era drum sound. See the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen) and the [Follow the Reaper drum setup](/articles/follow-the-reaper-drum-setup) for the full CoB arc.
 
 ## Related Articles
 
@@ -113,4 +113,4 @@ A: *Relentless Reckless Forever* (2011) represents the Pearl Masters era at peak
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

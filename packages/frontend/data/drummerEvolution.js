@@ -6956,7 +6956,7 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Not publicly documented',
             details: 'No confirmed cymbal brand or model for Sandoval',
-            notes: 'Sandoval\'s cymbal setup has never been publicly documented — no brand or model is confirmed for this or any era of his career.',
+            notes: 'No cymbal brand or model is confirmed for this era. The only cymbal brand Sandoval has named in a dated source is Sabian, in a 2006 written interview that says nothing about earlier years.',
             change: null,
           },
           hardware: {
@@ -7023,7 +7023,7 @@ export const DRUMMER_EVOLUTION = {
           cymbals: {
             item: 'Not publicly documented',
             details: 'No confirmed cymbal brand or model for Sandoval',
-            notes: 'Sandoval\'s cymbal setup has never been publicly documented — no brand or model is confirmed for this or any era of his career.',
+            notes: 'No cymbal brand or model is confirmed for this era. The only cymbal brand Sandoval has named in a dated source is Sabian, in a 2006 written interview that says nothing about earlier years.',
             change: null,
           },
           hardware: {
@@ -7074,53 +7074,56 @@ export const DRUMMER_EVOLUTION = {
         years: '2000–2011',
         startYear: 2000,
         endYear: 2011,
-        description: 'The final chapter of Pete Sandoval\'s career as a working drummer — and its most humanly significant. Years of playing at extreme tempos with extreme physical force had taken a severe toll on his spine. He missed recording sessions for Heretic (2003), replaced by Derek Roddy, before returning to tour behind it. Gateways to Annihilation (2000) remains his last studio album as a recording drummer. In early 2010, Sandoval underwent back surgery for a disc problem and was sidelined for the recording of what became Illud Divinum Insanus (2011); Tim Yeung stepped in for those sessions (Zero Tolerance, 2010-04-01). Sandoval never returned to the recording lineup, and the surgery effectively ended his time as Morbid Angel\'s drummer. His ddrum endorsement (kit specifics unconfirmed) remained consistent through the end — Sandoval changed very little in his later configuration, as the focus shifted from optimisation to survival.',
+        description: 'The final chapter of Pete Sandoval\'s career as a working drummer — and its most humanly significant. Years of playing at extreme tempos with extreme physical force had taken a severe toll on his spine. He missed recording sessions for Heretic (2003), replaced by Derek Roddy, before returning to tour behind it. Gateways to Annihilation (2000) remains his last studio album as a recording drummer. In early 2010, Sandoval underwent back surgery for a disc problem and was sidelined for the recording of what became Illud Divinum Insanus (2011); Tim Yeung stepped in for those sessions (Zero Tolerance, 2010-04-01). Sandoval never returned to the recording lineup, and the surgery effectively ended his time as Morbid Angel\'s drummer. The one dated equipment account from these years is his own. Asked in a written Q&A for Eternal Terror\'s Blast Beast series, posted 15 November 2006, what equipment he used, Sandoval answered in a single sentence: Pearl drums, Sabian cymbals, Promark sticks, "Axxis" (as printed) pedals, Ddrum4, Danmar kick pads, Attack heads, Gibraltar Percussion and Korg. In that list ddrum appears only as the Ddrum4 product, named apart from the Pearl drums. He gave no sizes, series, snare or models, did not say what the Korg item was for, and tied the list to no album or tour — so it is a 2006 account, not the rig for the whole of 2000–2011. What he played in the other years of this era is not documented.',
         albums: ['Gateways to Annihilation (2000)', 'Heretic (2003, partial — Derek Roddy recorded)'],
         tours: ['Final Morbid Angel touring dates 2000–2010', 'Selective festival appearances only as health permitted'],
+        evidence: [
+          { label: 'Eternal Terror · Pete Sandoval written Q&A, Blast Beast series (15 November 2006): his own equipment list', url: 'https://eternal-terror.com/2006/11/15/pete-sandoval-no-one-plays-like-me-period/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'ddrum (specific kit series unconfirmed)',
-            details: 'Continued ddrum endorsement through the final era',
-            notes: 'Sandoval maintained his ddrum endorsement through the end of his career — stability and familiarity were priorities as health constraints began limiting his ability to adapt to new setups, though no source confirms a specific kit series.',
+            item: 'Pearl (series and sizes not stated) — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'Brand only: Sandoval wrote "I use Pearl drums" and gave no series or sizes. A single 2006 account, not tied to any album or tour; the other years of this era are undocumented.',
             change: null,
           },
           snare: {
             item: 'Not publicly documented',
             details: 'No dated source specifies a snare model for this era',
-            notes: 'No confirmed snare model exists for Sandoval during his final touring years.',
+            notes: 'His 2006 equipment answer does not name a snare, and no other dated source does for these years.',
             change: null,
           },
           cymbals: {
-            item: 'Not publicly documented',
-            details: 'No confirmed cymbal brand or model for Sandoval',
-            notes: 'Sandoval\'s cymbal setup has never been publicly documented — no brand or model is confirmed for this or any era of his career.',
+            item: 'Sabian (models not stated) — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'Brand only; he named no cymbal models or sizes. Cymbals for the other years of this era are undocumented.',
             change: null,
           },
           hardware: {
-            item: 'ddrum (specific model unconfirmed)',
-            details: 'Continued ddrum hardware; specific pedal model not publicly documented',
-            notes: 'Pedal settings were reportedly modified to reduce the physical impact of blast beat playing on his declining spine, though the specific ddrum hardware model is unconfirmed.',
+            item: '"Axxis" (as printed) pedals, model not stated; Gibraltar — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'The answer lists the pedal brand and "Gibraltar Percussion" without models. He also listed Danmar kick pads. Hardware for the other years of this era is undocumented.',
             change: null,
           },
           sticks: {
-            item: 'Vic Firth 5B',
-            details: 'Maintained heavier hickory through retirement',
-            notes: 'Consistent stick preference to the end — no concession in stick weight despite physical limitations.',
+            item: 'Promark (model not stated) — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'Brand only; no stick model is named. Sticks for the other years of this era are undocumented.',
             change: null,
           },
           heads: {
-            item: 'Remo Emperor / Powerstroke 3',
-            details: 'Same durable configuration',
-            notes: 'Double-ply configuration maintained through the final albums.',
+            item: 'Attack (models not stated) — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'Brand only; no head models are named. Heads for the other years of this era are undocumented.',
             change: null,
           },
           electronics: {
-            item: 'ddrum Acoustic Pro Triggers',
-            details: 'Upgraded kick triggers for live reliability',
-            notes: 'More sophisticated triggers for the final touring period — at reduced physical output, consistent electronic reinforcement became more important for maintaining the Morbid Angel sound.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Ddrum4; Korg (use not stated) — in 2006',
+            details: 'Per his own written answer to Eternal Terror, 15 November 2006',
+            notes: 'Ddrum4 is the only ddrum item in his 2006 list, named separately from the Pearl drums. He listed Korg without saying what it was or how he used it. No trigger model is documented for this era.',
+            change: null,
           },
         },
 
@@ -7131,6 +7134,7 @@ export const DRUMMER_EVOLUTION = {
         },
 
         keyChanges: [
+          'In a written 2006 interview (Eternal Terror, 15 November 2006) Sandoval listed Pearl drums, Sabian cymbals, Promark sticks, Attack heads, Gibraltar, Ddrum4, Danmar kick pads and Korg — a single-date account, not tied to an album or tour',
           'Back injuries begin limiting live appearances and recording sessions',
           'Derek Roddy replaced Sandoval on Heretic (2003) recording',
           'Gateways to Annihilation (2000) — final studio album Sandoval actually recorded',

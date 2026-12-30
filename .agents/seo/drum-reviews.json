@@ -114,5 +114,10 @@
     "date": "2026-12-29",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12233"
+  },
+  "pete-sandoval": {
+    "date": "2026-12-30",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12268"
   }
 }

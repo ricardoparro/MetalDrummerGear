@@ -334,5 +334,12 @@
     "slot": "daily",
     "slug": "matt-heafy",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-30",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "pete-sandoval",
+    "result": "proposed"
   }
 ]

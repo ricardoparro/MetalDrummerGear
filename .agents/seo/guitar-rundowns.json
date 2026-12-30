@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-30/daily",
+  "window": "2026-12-30/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -208,13 +208,6 @@
     {
       "id": "7S9LD3lKjZs",
       "slug": "matt-heafy",
-      "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "0QjtjulYHDk",
-      "slug": null,
       "added": "2026-12-23",
       "checked": "2026-12-23",
       "status": "pending"
@@ -725,6 +718,20 @@
     },
     {
       "id": "6VU26vY5aJg",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-30",
+      "status": "pending"
+    },
+    {
+      "id": "0oM64iQte1w",
+      "slug": null,
+      "added": "2026-12-30",
+      "checked": "2026-12-30",
+      "status": "pending"
+    },
+    {
+      "id": "0QjtjulYHDk",
       "slug": null,
       "added": "2026-12-23",
       "checked": "2026-12-30",

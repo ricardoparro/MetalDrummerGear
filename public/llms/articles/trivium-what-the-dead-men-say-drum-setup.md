@@ -90,7 +90,7 @@ A: What the Dead Men Say (2020) leans further into progressive song structures t
 
 - [Top 10 Technical Death Metal Drummers](https://metalforge.io/lists/technical-death-metal-drummers)
 - [The Sin and the Sentence Drum Setup: Alex Bent's Trivium Debut (2017)](https://metalforge.io/articles/trivium-sin-and-the-sentence-drum-setup)
-- [In the Court of the Dragon Drum Setup: Alex Bent's UK Top-5 Trivium Album (2021)](https://metalforge.io/articles/trivium-in-the-court-of-the-dragon-drum-setup)
+- [In the Court of the Dragon Drum Setup: Alex Bent's Third Trivium Album (2021)](https://metalforge.io/articles/trivium-in-the-court-of-the-dragon-drum-setup)
 - [What's In Alex Bent's Trivium Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-alex-bents-kit)
 
 ## Related Drummers
@@ -103,4 +103,4 @@ A: What the Dead Men Say (2020) leans further into progressive song structures t
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

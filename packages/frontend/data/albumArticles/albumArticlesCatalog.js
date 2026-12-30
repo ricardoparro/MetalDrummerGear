@@ -365,11 +365,11 @@ export const ALBUM_ARTICLES_META = {
     ],
     "year": 2021,
     "genre": "Progressive Metal / Metalcore",
-    "title": "In the Court of the Dragon Drum Setup: Alex Bent's UK Top-5 Trivium Album (2021)",
-    "description": "Complete gear breakdown for Alex Bent's drum setup on Trivium's In the Court of the Dragon (2021). Tama Starclassic Maple kit, Zildjian K Custom Hybrid cymbals, and the progressive songwriting behind the band's UK #4 studio album.",
+    "title": "In the Court of the Dragon Drum Setup: Alex Bent's Third Trivium Album (2021)",
+    "description": "Complete gear breakdown for Alex Bent's drum setup on Trivium's In the Court of the Dragon (2021). Tama Starclassic Maple kit, Zildjian K Custom Hybrid cymbals, and the progressive songwriting behind Trivium's tenth studio album.",
     "ogImage": "/images/drummers/alex-bent.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Josh Wilbur"
@@ -882,7 +882,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
     "ogImage": "/images/albums/never-say-die-drums.webp",
     "datePublished": "2026-07-02",
-    "dateModified": "2026-07-02",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Vertigo Records",
     "producer": "Black Sabbath"
@@ -4492,9 +4492,9 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hate Crew Deathroll (2003). Complete breakdown of the Tama Starclassic Maple kit, Zildjian A Series cymbals, and Iron Cobra double pedals behind CoB's commercial and critical peak.",
     "ogImage": "/images/albums/hate-crew-deathroll-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
-    "label": "Nuclear Blast",
+    "label": "Spinefarm Records",
     "producer": "Anssi Kippo"
   },
   "follow-the-reaper-drum-setup": {
@@ -4580,9 +4580,9 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Relentless Reckless Forever (2011). Complete breakdown of the Pearl Masters MCX kit, Zildjian A Custom and K Custom cymbals, and Pearl Eliminator double pedal behind CoB's seventh studio album.",
     "ogImage": "/images/albums/relentless-reckless-forever-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
-    "label": "Nuclear Blast",
+    "label": "Spinefarm Records",
     "producer": "Matt Hyde, Children of Bodom"
   },
   "i-worship-chaos-drum-setup": {
@@ -7285,7 +7285,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Kiss of Death (2006) — the album where he switched from Tama to Sonor SQ2 drums. Complete breakdown of the new Sonor SQ2 kit, Paiste cymbals, and the band's highest German chart entry to date.",
     "ogImage": "/images/albums/kiss-of-death-drums.webp",
     "datePublished": "2026-07-08",
-    "dateModified": "2026-07-08",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Steamhammer/SPV (Sanctuary Records in North America)",
     "producer": "Cameron Webb"
@@ -7309,7 +7309,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Motörizer (2008) — recorded at Dave Grohl's Studio 606 and the band's highest-charting UK album since 1991. Complete breakdown of the refined Sonor SQ2 kit and Paiste cymbal setup.",
     "ogImage": "/images/albums/motorizer-drums.webp",
     "datePublished": "2026-07-08",
-    "dateModified": "2026-07-08",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Steamhammer/SPV",
     "producer": "Cameron Webb"

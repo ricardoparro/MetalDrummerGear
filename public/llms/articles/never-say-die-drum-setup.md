@@ -7,12 +7,12 @@
 **Band / Album:** Black Sabbath — *Never Say Die!* (1978)
 **Genre:** Heavy Metal / Hard Rock / Jazz Rock
 **Label:** Vertigo Records
-**Studio:** Sounds Interchange Studios, Toronto (mixed at Criteria Studios, Miami)
+**Studio:** Sounds Interchange Studios, Toronto
 **Producer:** Black Sabbath
 
 ## Overview
 
-Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, a demanding rehearsal schedule at a converted hockey arena, and mounting personal and creative tensions within the band. The record was finished and mixed at the more familiar surroundings of Criteria Studios in Miami, where the band had recorded *Technical Ecstasy* two years earlier.
+Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, morning rehearsals in an unheated cinema followed by night-time recording, and mounting personal and creative tensions within the band.
 
 *Never Say Die!*, released in September 1978, would be Bill Ward's last studio album with Black Sabbath's original lineup. He stayed on for *Heaven and Hell* (1980), the first album with Ronnie James Dio, then left during its 1980 tour and was replaced by Vinny Appice — closing out a run that began with the band's self-titled 1970 debut. Fittingly, the album gave Ward a second turn at the microphone, singing lead vocals on the jazz-inflected closer "Swinging the Chain," echoing the vocal spotlight he'd had on *Technical Ecstasy*'s "It's Alright."
 
@@ -59,7 +59,7 @@ For the rest of Ward's gear evolution through Black Sabbath's catalog, see the [
 
 ## Key Facts
 
-- Recording began at Sounds Interchange Studios in Toronto during a famously difficult winter, finishing at Criteria Studios in Miami
+- Recorded at Sounds Interchange Studios in Toronto during a famously difficult winter
 - Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he played one more, Heaven and Hell (1980), before Vinny Appice replaced him on tour
 - Ward sings lead vocals on the closing track, "Swinging the Chain"
 - "Breakout" adds a horn section, the most overt jazz-rock detour of the band's original run
@@ -103,4 +103,4 @@ A: Black Sabbath's original lineup of Ozzy Osbourne, Tony Iommi, Geezer Butler, 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -155,7 +155,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Fear of the Dark Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Album (1992) | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/fear-of-the-dark-drum-setup.md) |
 | What's In Nicko McBrain's Iron Maiden Arsenal | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/whats-in-nicko-mcbrains-kit.md) |
 | Brave New World Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2000 Reunion Masterpiece | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/brave-new-world-drum-setup.md) |
-| The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/final-frontier-drum-setup.md) |
+| The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Winning 2010 Epic | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/final-frontier-drum-setup.md) |
 | The Book of Souls Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Double Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/book-of-souls-drum-setup.md) |
 | Virtual XI Drum Setup: Nicko McBrain's Gear on Iron Maiden's Blaze Bayley-Era Final Album (1998) | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/virtual-xi-drum-setup.md) |
 | Senjutsu Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2021 Double Album | Nicko McBrain | [Markdown](https://metalforge.io/llms/articles/senjutsu-drum-setup.md) |

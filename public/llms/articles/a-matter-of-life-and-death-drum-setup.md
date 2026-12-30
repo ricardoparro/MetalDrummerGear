@@ -103,7 +103,7 @@ A: Yes — Iron Maiden performed A Matter of Life and Death in its entirety, in 
 - [Top 10 Thrash Metal Drummers](https://metalforge.io/lists/thrash-metal-drummers)
 - [Top 10 Most Innovative Metal Drummers](https://metalforge.io/lists/most-innovative-drummers)
 - [Dance of Death Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2003 Gothic Epic](https://metalforge.io/articles/dance-of-death-drum-setup)
-- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
+- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Winning 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
 
 ## Related Drummers
 
@@ -115,4 +115,4 @@ A: Yes — Iron Maiden performed A Matter of Life and Death in its entirety, in 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

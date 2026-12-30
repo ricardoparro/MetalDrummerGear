@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/martin-axenrot"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-30"
 ---
 
 # Martin Axenrot — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Martin Axenrot's drum kit and gear setup. Martin Axenrot is a professional metal
 | Country | Sweden |
 | Primary brand | DW |
 | Drum kit | DW (Drum Workshop) — custom, maple/gum shells |
-| Signature snare | DW custom (specific model unverified) |
+| Snare | DW custom (specific model unverified) |
 | Sticks | Pro-Mark |
 
 ## Kit Overview
@@ -218,4 +218,4 @@ Dated brand-endorsement timeline: [Martin Axenrot's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

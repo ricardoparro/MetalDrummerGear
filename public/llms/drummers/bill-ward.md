@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/bill-ward"
 source: "https://metalforge.io"
-last_updated: "2026-12-29"
+last_updated: "2026-12-30"
 ---
 
 # Bill Ward — Drum Kit & Gear Setup
@@ -23,14 +23,17 @@ Bill Ward's drum kit and gear setup. Bill Ward is a professional metal drummer b
 | Country | UK |
 | Primary brand | Ludwig |
 | Drum kit | Ludwig Standard / Club Date Series |
-| Signature snare | Ludwig Supraphonic 14x6.5" LM402 |
+| Snare | Ludwig Supraphonic 14x6.5" LM402 |
 | Sticks | Pro-Mark Standard 5A/5B equivalent |
 
 ## Kit Overview
 
-Bill Ward played Ludwig drum kits through Black Sabbath's classic era — the foundational setup behind some of the heaviest records of the 1970s. On landmark albums like Paranoid (1970), Vol. 4 (1972), and Sabotage (1975), Ward used a Ludwig Standard / Club Date Series drum kit paired with Zildjian Avedis cymbals, favoring a raw, swinging feel that defined early heavy metal's rhythmic DNA. His Ludwig Supraphonic 14x6.5" LM402 snare delivered the sharp crack anchoring tracks like "Iron Man," "War Pigs," and "Symptom of the Universe."
+Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.
 
-The Bill Ward drum set typically centered on a 22" bass drum, 13" and 16" toms, driven by a Ludwig Speed King pedal that powered his jazz-influenced feel. Ward's open playing style, shaped by heroes Gene Krupa and Buddy Rich, emphasized swing over technical precision, rounded out by Pro-Mark sticks. As of Never Say Die! (1978), Ward's Ludwig drum kit and Zildjian Avedis cymbal setup remained the defining sound of Black Sabbath's classic lineup.
+The 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.
+
+- [MusicRadar · Ward on his first kit](https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward)
+- [Reverb · Bill Ward archive, 2017](https://reverb.com/news/bill-ward-artist-shop-preview)
 
 ## Biography
 
@@ -284,4 +287,4 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

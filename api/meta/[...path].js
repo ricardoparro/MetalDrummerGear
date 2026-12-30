@@ -355,11 +355,6 @@ const DRUMMER_META_OVERRIDES = {
     // as the already-shipped #8294 songs fix).
     extraRelatedArticles: ['joey-jordison-legacy'],
   },
-  'eloy-casagrande': {
-    title: `Eloy Casagrande Drum Kit & Setup — Tama Starclassic | ${SITE_NAME}`,
-    description:
-      "What drum kit does Eloy Casagrande use? The Slipknot drummer's Tama Starclassic Bubinga shells, Bell Brass snare, and full Paiste cymbal breakdown.",
-  },
   'inferno': {
     title: `Inferno Drum Kit & Setup — Behemoth Gear Breakdown | ${SITE_NAME}`,
     description:
@@ -376,13 +371,6 @@ const DRUMMER_META_OVERRIDES = {
     title: `Mike Portnoy Drum Set & Kit — Dream Theater Gear | ${SITE_NAME}`,
     description:
       "What drum set does Mike Portnoy play? The Dream Theater drummer's Tama Starclassic Maple + Starclassic Bubinga \"Dream Monster\" drum set, Sabian HHX cymbals — full gear breakdown & prices.",
-  },
-  // Issue #4739: "danny carey drum set" (71 impr, 1.41% CTR, pos 11.3) — extendedBios
-  // metaTitle/metaDescription said "Drum Kit" and generic bio copy, never "drum set".
-  'danny-carey': {
-    title: `Danny Carey Drum Kit & Drum Set — Tool's Gear Setup | ${SITE_NAME}`,
-    description:
-      "See Danny Carey's full drum set: Sonor SQ2 Heavy Beech kit, Paiste cymbals, Mandala electronic pads — Tool's polyrhythm-defining setup, piece by piece.",
   },
 };
 
@@ -619,6 +607,13 @@ function renderBioParagraphs(content) {
     .filter(Boolean)
     .map(para => `<p>${para}</p>`)
     .join('');
+}
+
+function renderSetupNote(note) {
+  if (!note?.text) return '';
+  const links = note.sources.filter(source => source.url.startsWith('https://'))
+    .map(({ label, url }) => `<li><a href="${escapeHtml(url)}">${escapeHtml(label)}</a></li>`);
+  return `<section><h2>${escapeHtml(note.heading)}</h2>${renderBioParagraphs(note.text)}<ul>${links.join('')}</ul></section>`;
 }
 
 // Helper: Extract an 11-char YouTube video ID from a watch/short URL (techniques.js
@@ -2821,6 +2816,7 @@ export function getMetaForPath(pathname) {
       return {
         title: `${album.title} | ${SITE_NAME}`,
         description: truncate(album.description, 160),
+        setupNote: album.setupNote,
         leadFact,
         image: album.ogImage ? `${BASE_URL}${album.ogImage}` : DEFAULT_IMAGE,
         type: 'article',
@@ -4322,7 +4318,7 @@ export function getMetaForPath(pathname) {
       const brandsText = brands.length > 0 ? brands.join(', ') : 'pro gear';
       // Issue #1140: prefer a query-matched override (e.g. Joey Jordison) when one
       // exists; otherwise use the generic per-drummer template.
-      const override = DRUMMER_META_OVERRIDES[slug];
+      const override = drummer.kitEvidence || DRUMMER_META_OVERRIDES[slug];
       // Issue #4614: hand-authored extendedBios metaTitle/metaDescription sit between
       // the query-tuned override and the generic template.
       const extBio = getExtendedBio(slug);
@@ -4398,6 +4394,7 @@ export function getMetaForPath(pathname) {
         // "<drummer> drum kit/set/setup" head term in the server-rendered markup,
         // mirroring the on-page <h2> tagline added under the name H1 in DrummerDetail.
         subheading: `${drummer.name} Drum Kit, Gear & Setup`,
+        setupNote: drummer.kitEvidence && { ...drummer.kitEvidence, text: drummer.kitOverview },
         image: `${BASE_URL}/api/card/${slug}?format=twitter`,
         type: 'profile',
         url: `${BASE_URL}/${slug}`,
@@ -6412,7 +6409,7 @@ export function getMetaForPath(pathname) {
     if (drummer) {
       const brands = getPrimaryBrands(drummer.gear);
       const brandsText = brands.length > 0 ? brands.join(', ') : 'pro gear';
-      const override = DRUMMER_META_OVERRIDES[slug];
+      const override = drummer.kitEvidence || DRUMMER_META_OVERRIDES[slug];
       // Issue #4614: hand-authored extendedBios metaTitle/metaDescription sit between
       // the query-tuned override and the generic template.
       const extBio = getExtendedBio(slug);
@@ -6497,6 +6494,7 @@ export function getMetaForPath(pathname) {
           160
         ),
         subheading: `${drummer.name} Drum Kit, Gear & Setup`,
+        setupNote: drummer.kitEvidence && { ...drummer.kitEvidence, text: drummer.kitOverview },
         image: `${BASE_URL}/api/card/${slug}?format=twitter`,
         type: 'profile',
         url: `${BASE_URL}/drummer/${slug}`,
@@ -8687,6 +8685,7 @@ export function generateMetaHtml(meta, originalUrl) {
       allowfullscreen></iframe>` : ''}
     ${meta.subheading ? `<h2>${meta.subheading}</h2>` : ''}
     <p>${meta.description}</p>
+    ${renderSetupNote(meta.setupNote)}
     ${meta.quickFacts && meta.quickFacts.length > 0 ? `
     <section itemScope itemType="https://schema.org/Person">
       <meta itemProp="name" content="${escapeHtml(meta.quickFactsName || '')}">

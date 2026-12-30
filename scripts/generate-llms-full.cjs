@@ -9,6 +9,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const kitSources = require('./kit-sources.cjs');
 
 // Read the drummers index.js file and extract the array
 const drummersPath = path.join(__dirname, '../api/drummers/index.js');
@@ -103,7 +104,7 @@ ${drummer.bio}
   // Kit Overview prose (mirrors profile page "Complete Drum Kit Overview" section, Issue #2212)
   if (drummer.kitOverview) {
     output += `### Complete Drum Kit Overview
-${drummer.kitOverview}
+${drummer.kitOverview}${kitSources(drummer.kitEvidence)}
 
 `;
   }

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/jon-dette"
 source: "https://metalforge.io"
-last_updated: "2026-12-05"
+last_updated: "2026-12-30"
 ---
 
 # Jon Dette — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Jon Dette's drum kit and gear setup. Jon Dette is a professional metal drummer b
 | Country | USA |
 | Primary brand | Ludwig |
 | Drum kit | Ludwig Classic Maple |
-| Signature snare | 14x6.5" Metal or Maple Snare |
+| Snare | 14x6.5" Metal or Maple Snare |
 | Sticks | Promark / Vater 5B |
 
 ## Kit Overview
@@ -207,4 +207,4 @@ Dated brand-endorsement timeline: [Jon Dette's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

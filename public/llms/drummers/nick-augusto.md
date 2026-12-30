@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/nick-augusto"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Nick Augusto — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Nick Augusto's drum kit and gear setup. Nick Augusto is a professional metal dru
 | Country | USA |
 | Primary brand | Pearl |
 | Drum kit | Pearl Reference Pure |
-| Signature snare | Pearl (specific model not independently verified) |
+| Snare | Pearl (specific model not independently verified) |
 | Sticks | Pro-Mark Nylon Tip 5B |
 
 ## Kit Overview
@@ -194,4 +194,4 @@ Dated brand-endorsement timeline: [Nick Augusto's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

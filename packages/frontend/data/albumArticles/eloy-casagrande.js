@@ -16,10 +16,10 @@ export const articles = {
     "country": "Brazil",
     "isAlbumArticle": true,
     "datePublished": "2026-03-15",
-    "dateModified": "2026-03-15",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
-    "title": "What's In Eloy Casagrande's Kit in 2026: From Sepultura to Slipknot",
-    "description": "Discover the exact drums, cymbals, and gear behind Slipknot's new drummer Eloy Casagrande. Complete breakdown of his Tama Starclassic setup, Paiste cymbals, and how the Brazilian prodigy adapted to metal's biggest stage.",
+    "title": "Eloy Casagrande’s Slipknot Drum Kit and 2024 Tour Setup",
+    "description": "Compare Eloy Casagrande’s four-kick Slipknot kit, the 2024 tour snare and Paiste cymbals with the equipment in TAMA’s artist diagram.",
     "seoKeywords": [
       "eloy casagrande drum kit",
       "eloy casagrande setup",
@@ -31,6 +31,20 @@ export const articles = {
       "brazilian metal drummer"
     ],
     "ogImage": "/images/drummers/eloy-casagrande.webp",
+    "setupNote": {
+      "heading": "How the tour kit compares with TAMA’s diagram",
+      "text": "The two sources agree on the sizes of all four bass drums. Beatit reported a 5.5-inch-deep Bell Brass snare on Slipknot’s 2024 anniversary tour. TAMA lists two deeper snares on its artist page. Both lists describe Slipknot gear. Earlier Sepultura recordings need their own session evidence.",
+      "sources": [
+        {
+          "label": "Beatit · 2024 tour equipment",
+          "url": "https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/"
+        },
+        {
+          "label": "TAMA · Casagrande’s kit diagram",
+          "url": "https://www.tama.com/usa/artists/detail/913.html"
+        }
+      ]
+    },
     "intro": {
       "title": "The Brazilian Prodigy Takes Metal's Biggest Stage",
       "content": "When Slipknot needed a new drummer in 2024, they didn't just need someone who could play — they needed someone who could fill the massive shoes left by Joey Jordison and Jay Weinberg. They found their answer in a 33-year-old Brazilian phenomenon who had spent 13 years powering one of thrash metal's most legendary bands: Eloy Casagrande.\n\nBorn August 25, 1991, in São Paulo, Brazil, Eloy started drumming at age 7 and joined Sepultura — yes, THE Sepultura — at just 20 years old. For over a decade, he proved himself against some of the most demanding drum parts in thrash metal, from \"Arise\" to \"Roots\" to the band's modern material. When the Modern Drummer 2024 Readers' Poll named him the #1 metal drummer in the world, it wasn't a surprise to anyone who had been paying attention.\n\nNow, in 2026, Eloy stands behind a completely redesigned kit, bringing his explosive Brazilian energy to Slipknot's theatrical chaos. It's a role that demands everything: the speed of Joey's classic work, the groove of Jay's tenure, and the endurance to deliver it all while wearing a mask in stadium-sized venues night after night.\n\nThis article breaks down every piece of gear Eloy is using with Slipknot, how his setup evolved from Sepultura, and what makes him the perfect drummer for metal's most extreme live show.",
@@ -40,112 +54,79 @@ export const articles = {
         "Former Sepultura drummer (2011-2024)",
         "Tama Drums and Paiste Cymbals endorser",
         "Brazilian heritage brings unique rhythmic sensibility",
-        "Only 33 years old — still ascending"
+        "Four bass drums on the white Slipknot kit in 2024"
       ]
     },
     "drumKit": {
       "title": "Eloy's Slipknot Tama Starclassic Rig",
       "brand": "Tama",
       "model": "Tama Starclassic Bubinga",
-      "finish": "Custom Slipknot Black/Red Tribal (exclusive)",
+      "finish": "Piano White (2024 tour)",
       "config": {
         "bassdrums": [
-          "22\" x 18\" Bass Drum (x2)"
+          "22\" x 16\" Bass Drum (x2)",
+          "24\" x 14\" Bass Drum (x2)"
         ],
         "toms": [
-          "10\" x 8\" Rack Tom",
-          "12\" x 9\" Rack Tom",
-          "13\" x 10\" Rack Tom"
+          "10\" x 7\" Rack Tom",
+          "12\" x 8\" Rack Tom",
+          "13\" x 9\" Rack Tom"
         ],
         "floorToms": [
-          "14\" x 14\" Floor Tom",
-          "16\" x 16\" Floor Tom"
+          "16\" x 14\" Floor Tom",
+          "18\" x 16\" Floor Tom"
         ],
-        "shells": "Bubinga/Birch hybrid shells"
+        "shells": "Starclassic Bubinga"
       },
-      "description": "For Slipknot, Eloy upgraded to Tama's flagship Starclassic Bubinga series — the same shells trusted by metal drummers worldwide for their combination of attack, projection, and controlled low-end.\n\nThe Bubinga/Birch hybrid construction offers the best of both worlds: Bubinga's exotic warmth and powerful low frequencies paired with Birch's focused attack and cut. This combination is essential for Slipknot's dense sonic landscape, where drums must punch through nine-member chaos without getting lost.\n\nEloy's Slipknot configuration is more expansive than his Sepultura setup, featuring double 22\" bass drums and five toms (three rack, two floor). The additional rack tom gives him more melodic options during the complex fills Slipknot material demands.\n\nThe custom finish — a striking black with red tribal accents — was designed specifically for Slipknot's visual aesthetic. Each kit is built to withstand the punishment of Slipknot's explosive live shows, where drums must survive not just aggressive playing but the physical intensity of masked performance in hot stage conditions.\n\nNotably, Eloy's dual 22\" bass drums are driven by a single Tama Iron Cobra Double Pedal rather than two independent pedals, one per drum. This double-pedal configuration, common among extreme metal drummers, delivers the speed and power his double-bass patterns require through one mechanical unit.",
+      "description": "The two larger kicks are also the shallower pair. The 24-inch bass drums measure 14 inches deep, while the 22-inch drums measure 16 inches deep. Three rack toms and two floor toms range from 10 to 18 inches.",
       "notes": [
-        "Double 22\"x18\" bass drums for maximum low-end attack",
-        "Bubinga/Birch hybrid for warmth + cut balance",
-        "Five toms for expanded melodic possibilities",
-        "Custom Slipknot tribal finish exclusive to Eloy",
-        "Built for touring durability in extreme conditions"
-      ],
-      "estimatedValue": "$6,000-9,000 (Starclassic Bubinga custom configuration)"
+        "Two bass drums of each size",
+        "Three rack toms and two floor toms",
+        "Piano White finish on the 2024 anniversary tour"
+      ]
     },
     "snare": {
-      "title": "The Crack That Cuts Through Chaos",
+      "title": "The tour snare and the two TAMA listings",
       "brand": "Tama",
-      "model": "Tama Bell Brass (BB146) 14\"x5.5\"",
+      "model": "Bell Brass (2024 tour)",
       "size": "14\" x 5.5\"",
-      "shell": "Brass (BB146)",
-      "description": "For Slipknot's massive sound, Eloy relies on Tama's Bell Brass BB146 — a cast bell-brass shell that delivers the explosive crack needed to cut through nine musicians playing at stadium volume.\n\nBrass shells vibrate more freely than heavier wood alternatives, producing a brighter, more sensitive tone that responds to Eloy's dynamic playing. This sensitivity is crucial for the ghost notes and subtle touches that separate good drummers from great ones.\n\nAt 14\" x 5.5\", it's a standard depth that balances crack with body. Eloy tunes it on the higher side for maximum cut, essential when competing with Slipknot's wall of distorted guitars, samples, and percussion.\n\nThe Bell Brass line represents Tama's premium metal-shell snare offering. The BB146's cast construction delivers projection that rivals much heavier drums while maintaining playability for fast, technical passages.\n\nFor Slipknot's outdoor festival appearances, the brass snare's projection is invaluable. Where wood snares might get lost in open-air venues, the Bell Brass's metallic cut ensures every backbeat lands with authority.",
-      "tuningSetting": "Medium-high for maximum cut and crack",
-      "heads": "Evans (batter and resonant)",
-      "estimatedValue": "$400-550 (Bell Brass BB146)"
+      "description": "Beatit gives a 5.5-inch depth for the 2024 tour snare. TAMA lists the PBB146 at 6 inches deep and the BB156 at 6.5 inches. All three are 14 inches across. Neither listing ties a specific model to a particular song."
     },
     "cymbals": {
-      "title": "Paiste Arsenal: RUDE Power for Stadium Sound",
+      "title": "Paiste cymbals on the 2024 tour",
       "brand": "Paiste",
-      "series": "Paiste RUDE / PST X / 2002",
+      "series": "Masters, 602, RUDE and 2002",
       "setup": [
         {
-          "type": "Hi-Hats",
-          "model": "Paiste RUDE 14\" Hi-Hats",
-          "position": "Left side",
-          "notes": "Heavy, cutting hi-hats that don't wash out"
+          "type": "Hi-hats",
+          "model": "15-inch Masters Dark Hi-Hat"
         },
         {
-          "type": "Crash",
-          "model": "Paiste RUDE 17\" Wild Crash",
-          "position": "Far left",
-          "notes": "Explosive attack for accents"
+          "type": "Rides",
+          "model": "20-inch Masters Dark Ride and 20-inch 2002 Heavy Ride"
         },
         {
-          "type": "Crash",
-          "model": "Paiste RUDE 19\" Wild Crash",
-          "position": "Left of hi-hats",
-          "notes": "Primary crash position"
-        },
-        {
-          "type": "Crash",
-          "model": "Paiste RUDE 20\" Crash/Ride",
-          "position": "Right side",
-          "notes": "Versatile crash/ride hybrid"
-        },
-        {
-          "type": "Ride",
-          "model": "Paiste 2002 22\" Power Ride",
-          "position": "Far right",
-          "notes": "Heavy ride for stadium projection"
-        },
-        {
-          "type": "China",
-          "model": "Paiste RUDE 18\" Wild China",
-          "position": "Left side, high",
-          "notes": "Trashy, aggressive accent"
-        },
-        {
-          "type": "China",
-          "model": "Paiste RUDE 20\" Wild China",
-          "position": "Right side, high",
-          "notes": "Larger China for variety"
+          "type": "Crashes",
+          "model": "Two 20-inch 602 crashes and a 20-inch Masters Dark Crash"
         },
         {
           "type": "Splash",
-          "model": "Paiste PST X 10\" Splash",
-          "position": "Between hi-hat and crash",
-          "notes": "Quick, bright accents"
+          "model": "10-inch RUDE Splash"
         },
         {
-          "type": "Stack",
-          "model": "Paiste RUDE 10\" Splash + 12\" Hi-Hat Bottom",
-          "position": "Various",
-          "notes": "Custom stacks for effect hits"
+          "type": "China",
+          "model": "20-inch 2002 Novo China"
+        },
+        {
+          "type": "Bell",
+          "model": "10-inch 2002 Mega Bell"
+        },
+        {
+          "type": "Gong",
+          "model": "Symphonic Gong"
         }
       ],
-      "description": "Eloy's cymbal setup centers on Paiste's RUDE series — purpose-built for heavy hitters who need durability and projection without sacrificing musicality.\n\nThe RUDE series was literally designed for aggressive playing. The \"Wild\" designation indicates unlathed bells and bright, cutting overtones that slice through any mix. For Slipknot's dense soundstage, these characteristics are essential.\n\nThe 14\" RUDE hi-hats are heavier than standard, providing stability during Eloy's aggressive playing while delivering a defined \"chick\" that won't get lost. Many drummers step up to 15\" hi-hats for volume, but Eloy prefers the faster response of 14s.\n\nFor crashes, Eloy uses a range from 17\" to 20\" — giving him tonal variety for different intensity levels. The smaller crashes respond quickly for rapid accents; the larger ones provide wash and sustain for section endings.\n\nThe dual China setup is pure thrash metal DNA. These aggressive, trashy cymbals punctuate riffs and signal transitions — a technique Eloy perfected during his Sepultura years that translates perfectly to Slipknot's rhythmic complexity.\n\nCustom stacks (combining different cymbals for unique sounds) add texture for specific moments. This experimental approach reflects Slipknot's \"anything goes\" sonic philosophy.",
-      "estimatedValue": "$3,500-5,000 total (RUDE/2002/PST X mixed setup)"
+      "description": "The anniversary kit combined two rides of the same diameter from different Paiste series. The 10-inch splash and bell sat at the opposite end of the size range from the 20-inch crashes, rides and China."
     },
     "hardware": {
       "title": "Iron Foundation: Tama's Premier Hardware",
@@ -154,8 +135,8 @@ export const articles = {
           "type": "Bass Drum Pedals",
           "brand": "Tama",
           "model": "Tama Iron Cobra Double Pedal",
-          "notes": "Cam-driven power and speed across both bass drums",
-          "description": "Eloy drives his dual bass drums with a single Tama Iron Cobra Double Pedal. The Iron Cobra's cam-driven design and sturdy footboard deliver the reliable speed needed for Slipknot's demanding double-bass passages."
+          "notes": "Listed in the 2024 tour rundown",
+          "description": "Beatit identifies a Tama Iron Cobra double pedal. The rundown leaves the pedal routing between the four bass drums unspecified."
         },
         {
           "type": "Hi-Hat Stand",
@@ -256,7 +237,7 @@ export const articles = {
         "description": "Joining Sepultura at 20, earning pro-level gear.",
         "gear": {
           "drums": "Tama Starclassic Bubinga",
-          "snare": "Tama Bell Brass (BB146)",
+          "snare": "Exact snare unconfirmed for this period",
           "cymbals": "Paiste RUDE/2002",
           "hardware": "Tama Iron Cobra"
         },
@@ -272,7 +253,7 @@ export const articles = {
         "description": "Establishing himself as one of metal's elite drummers.",
         "gear": {
           "drums": "Tama Starclassic Bubinga (expanded)",
-          "snare": "Tama Bell Brass (BB146)",
+          "snare": "Exact snare unconfirmed for this period",
           "cymbals": "Full Paiste RUDE arsenal",
           "hardware": "Tama Iron Cobra"
         },
@@ -280,23 +261,20 @@ export const articles = {
       },
       {
         "era": "Slipknot Era",
-        "years": "2024-present",
-        "albums": [
-          "TBA"
-        ],
-        "description": "The biggest stage in metal demands the biggest sound.",
+        "years": "2024",
+        "description": "Slipknot’s 25th anniversary tour",
         "gear": {
-          "drums": "Tama Starclassic Bubinga (custom Slipknot finish)",
-          "snare": "Tama Bell Brass (BB146) 14\"x5.5\"",
-          "cymbals": "Paiste RUDE/2002/PST X expanded",
-          "hardware": "Tama Iron Cobra Double Pedal, full Iron Cobra rack"
+          "drums": "Tama Starclassic Bubinga in Piano White",
+          "snare": "14 × 5.5-inch Bell Brass, according to Beatit",
+          "cymbals": "Paiste Masters, 602, RUDE and 2002",
+          "hardware": "Iron Cobra double pedal and Yamaha pads"
         },
-        "notes": "Custom everything for Slipknot's stadium-level demands. Kit expanded to match the show's scale."
+        "notes": "Tour configuration documented by Beatit in 2024."
       }
     ],
     "techniques": {
       "title": "The Casagrande Method: Speed Meets Groove",
-      "content": "What makes Eloy Casagrande special isn't just speed — it's speed that feels good. His technical approach combines traditional grip power with matched grip speed, Brazilian rhythmic sensibility, and the stamina developed over 13 years with Sepultura.\n\n**Double Bass Foundation:**\nEloy drives his dual bass drums with a single Tama double pedal. His speed comes from ankle technique at high velocities, switching to full leg motion for power passages, built on the bilateral foot control the double pedal demands.\n\n**Blast Beat Precision:**\nWhile not a pure death metal drummer, Eloy can deliver blast beats when needed. His approach emphasizes clarity over pure speed — each hit distinct, not a wash of noise. This clarity comes from years of live performance where muddy blasts get lost.\n\n**Groove Mastery:**\nBeneath the technical fireworks, Eloy maintains pocket. His Sepultura work on tracks like \"Refuse/Resist\" and \"Territory\" required locking in with the riff while adding complexity. This skill translates perfectly to Slipknot's groove-heavy material.\n\n**Stamina and Conditioning:**\nSlipknot shows run 90+ minutes in demanding conditions (masks, heat, physical movement). Eloy's conditioning allows him to maintain performance quality throughout. This isn't just about drumming practice — it's about athletic preparation.",
+      "content": "What makes Eloy Casagrande special isn't just speed — it's speed that feels good. His technical approach combines traditional grip power with matched grip speed, Brazilian rhythmic sensibility, and the stamina developed over 13 years with Sepultura.\n\n**Double Bass Foundation:**\nThe 2024 tour setup included a Tama Iron Cobra double pedal. His speed comes from ankle technique at high velocities, switching to full leg motion for power passages, built on the bilateral foot control the double pedal demands.\n\n**Blast Beat Precision:**\nWhile not a pure death metal drummer, Eloy can deliver blast beats when needed. His approach emphasizes clarity over pure speed — each hit distinct, not a wash of noise. This clarity comes from years of live performance where muddy blasts get lost.\n\n**Groove Mastery:**\nBeneath the technical fireworks, Eloy maintains pocket. His Sepultura work on tracks like \"Refuse/Resist\" and \"Territory\" required locking in with the riff while adding complexity. This skill translates perfectly to Slipknot's groove-heavy material.\n\n**Stamina and Conditioning:**\nSlipknot shows run 90+ minutes in demanding conditions (masks, heat, physical movement). Eloy's conditioning allows him to maintain performance quality throughout. This isn't just about drumming practice — it's about athletic preparation.",
       "keyTechniques": [
         "Double pedal technique for maximum bilateral foot control",
         "Ankle technique for speed, leg motion for power accents",
@@ -342,81 +320,47 @@ export const articles = {
       "brazilian-metal-drummers"
     ],
     "currentGear": {
-      "title": "Eloy Casagrande's Current Slipknot Setup",
+      "title": "Slipknot anniversary tour, 2024",
       "items": [
         {
-          "item": "Tama Starclassic Bubinga (Custom Slipknot Finish)",
-          "available": true,
-          "priceRange": "$6,000-9,000",
-          "notes": "Custom configuration; standard Bubinga finish available"
+          "item": "Tama Starclassic Bubinga",
+          "notes": "Piano White with four bass drums"
         },
         {
-          "item": "Tama Bell Brass (BB146) 14\" x 5.5\"",
-          "available": true,
-          "priceRange": "$400-550",
-          "notes": "Bright, cutting brass snare"
+          "item": "14 × 5.5-inch Bell Brass",
+          "notes": "As reported by Beatit for this tour"
         },
         {
-          "item": "Paiste RUDE 14\" Hi-Hats",
-          "available": true,
-          "priceRange": "$400-500",
-          "notes": "Heavy, durable hi-hats"
+          "item": "Paiste cymbals",
+          "notes": "Masters, 602, RUDE and 2002"
         },
         {
-          "item": "Paiste RUDE Wild Crashes (17\", 19\", 20\")",
-          "available": true,
-          "priceRange": "$250-400 each",
-          "notes": "Bright, explosive crashes"
+          "item": "Tama Iron Cobra double pedal",
+          "notes": "Listed alongside Yamaha electronic pads"
         },
         {
-          "item": "Paiste 2002 22\" Power Ride",
-          "available": true,
-          "priceRange": "$450-550",
-          "notes": "Heavy, projecting ride cymbal"
-        },
-        {
-          "item": "Paiste RUDE Wild China (18\", 20\")",
-          "available": true,
-          "priceRange": "$300-400 each",
-          "notes": "Aggressive accent cymbals"
-        },
-        {
-          "item": "Tama Iron Cobra Double Pedal",
-          "available": true,
-          "priceRange": "$250-300",
-          "notes": "Cam-driven power and speed"
-        },
-        {
-          "item": "Promark Drumsticks",
-          "available": true,
-          "priceRange": "$12-15",
-          "notes": "Eloy's long-running stick endorsement"
-        },
-        {
-          "item": "Evans Drumheads",
-          "available": true,
-          "priceRange": "$15-30 each",
-          "notes": "Industry standard for attack and tone"
+          "item": "Evans heads",
+          "notes": "Reported for the 2024 setup"
         }
       ]
     },
     "faq": [
       {
         "question": "What drum kit does Eloy Casagrande use?",
-        "answer": "Eloy Casagrande plays a Tama Starclassic Bubinga kit with bubinga and birch hybrid shells. His setup features dual 22x18 inch bass drums, three rack toms at 10, 12, and 13 inches, and 14 and 16 inch floor toms. The Starclassic Bubinga is prized for its warm low end and cutting midrange attack, qualities that serve Casagrande well across his work with Sepultura and now Slipknot."
+        "answer": "The 2024 Slipknot touring kit was a white Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch kicks, three rack toms and two floor toms."
       },
       {
         "question": "What cymbals does Eloy Casagrande use?",
-        "answer": "Eloy Casagrande uses a mix of Paiste RUDE, PST X, and 2002 series cymbals. His setup includes Paiste RUDE 14 inch Hi-Hats, RUDE Wild Crashes from 17 to 20 inches, a Paiste 2002 22 inch Power Ride, RUDE Wild Chinas at 18 and 20 inches, and a PST X 10 inch Splash. The RUDE series in particular delivers the aggressive, raw tone that defines his high-energy playing."
+        "answer": "The 2024 tour rundown lists Paiste Masters Dark hats, ride and crash, two 602 crashes, a RUDE splash, a 2002 Heavy Ride, Novo China and Mega Bell, and a Symphonic Gong."
       },
       {
-        "question": "How much does Eloy Casagrande's drum kit cost?",
-        "answer": "A Tama Starclassic Bubinga kit matching Casagrande's configuration currently costs between $6,000 and $9,000. His Tama Bell Brass (BB146) snare adds approximately $400 to $550. A comparable Paiste RUDE and 2002 cymbal setup will run an additional $2,000 to $3,500. Total investment to approximate his full setup is in the range of $8,400 to $13,000."
+        "question": "What snare did Eloy Casagrande take on Slipknot’s anniversary tour?",
+        "answer": "Beatit listed a 14 × 5.5-inch Bell Brass in 2024. The TAMA artist diagram separately lists the PBB146 and BB156. It gives no date for when those snares entered the setup."
       }
     ],
     "conclusion": {
-      "title": "The Right Drummer at the Right Time",
-      "content": "When Slipknot announced Eloy Casagrande as their new drummer in 2024, some fans wondered if anyone could fill the legacy left by Joey Jordison and Jay Weinberg. After two years of touring, the answer is clear: Eloy isn't just filling those shoes — he's walking his own path while honoring those who came before.\n\nHis gear choices reflect his philosophy: professional equipment built for reliability and projection, not exotic choices for their own sake. Tama Starclassic Bubinga drums because they deliver the attack and warmth needed for Slipknot's dense mix. Paiste RUDE cymbals because they're literally designed for aggressive, heavy hitting. Promark sticks because he knows exactly what he needs.\n\nBut gear is just tools. What makes Eloy the right choice for Slipknot is harder to quantify:\n\n- **The pedigree**: 13 years with Sepultura proved he could handle legendary material\n- **The recognition**: Modern Drummer's #1 metal drummer ranking validates his peers' respect\n- **The adaptability**: He plays Joey's and Jay's parts with respect while adding his own flavor\n- **The hunger**: At 33, he's still ascending, still improving, still hungry\n- **The soul**: That Brazilian swing makes technical playing feel musical\n\nFor drummers studying Eloy's work, the lessons extend beyond gear specs:\n\n1. **Respect your predecessors**: Learn the original parts before adding your touch\n2. **Groove over flash**: Technical ability means nothing without feel\n3. **Conditioning matters**: Stadium shows require athletic preparation\n4. **Stay humble**: Even as #1 ranked, keep learning and growing\n5. **Bring yourself**: Your background and influences make you unique\n\nEloy Casagrande's journey from São Paulo to Slipknot's stage represents what's possible when talent meets opportunity meets preparation. He didn't just join one of metal's biggest bands — he proved he belongs there.\n\n🤘 *\"The mask doesn't change who you are — it reveals who you've always been.\"* 🤘"
+      "title": "Reading a touring kit list",
+      "content": "The four bass drums are visible on stage and documented by both sources. To identify a snare, start with the date of the performance. Even with the same 14-inch diameter, the tour report and manufacturer diagram describe three different depths."
     }
   },
   "machine-messiah-drum-setup": {

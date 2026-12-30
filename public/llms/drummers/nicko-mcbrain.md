@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "British"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-30"
 ---
 
 # Nicko McBrain — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Nicko McBrain's drum kit and gear setup. Nicko McBrain is a professional metal d
 | Country | UK |
 | Primary brand | British |
 | Drum kit | British Drum Co. Icarus (2023 tour) |
-| Signature snare | British Drum Co. Talisman |
+| Snare | British Drum Co. Talisman |
 | Sticks | Vic Firth Nicko McBrain Boomer |
 
 ## Kit Overview
@@ -248,4 +248,4 @@ Dated brand-endorsement timeline: [Nicko McBrain's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

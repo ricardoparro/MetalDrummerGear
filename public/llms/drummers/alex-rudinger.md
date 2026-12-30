@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-rudinger"
 source: "https://metalforge.io"
-last_updated: "2026-12-27"
+last_updated: "2026-12-30"
 ---
 
 # Alex Rüdinger — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Alex Rüdinger's drum kit and gear setup. Alex Rüdinger is a professional metal
 | Country | USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B |
-| Signature snare | Tama STARPHONIC Brass 14x6" (or SLP Black Brass alternate) |
+| Snare | Tama STARPHONIC Brass 14x6" (or SLP Black Brass alternate) |
 
 ## Kit Overview
 
@@ -202,4 +202,4 @@ Dated brand-endorsement timeline: [Alex Rüdinger's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

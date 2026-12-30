@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-29 · Source: https://metalforge.io
+> Last Updated: 2026-12-30 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -24,7 +24,7 @@ Tomas Haake plays Sonor SQ2 Heavy Beech (24"x18" Bass, 10"x8", 12"x9", 13"x10", 
 George Kollias plays Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware). The Nile drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Zildjian A Custom Series cymbals. [see /llms/drummers/george-kollias.md]
 
 ### What drums does Eloy Casagrande use?
-Eloy Casagrande plays Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms). The Slipknot drummer rounds out the kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong) cymbals. [see /llms/drummers/eloy-casagrande.md]
+Eloy Casagrande plays Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms). The Slipknot drummer rounds out the kit with a Tama PBB146 (14×6 in) and BB156 (14×6.5 in) snare and Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong) cymbals. [see /llms/drummers/eloy-casagrande.md]
 
 ### What drums does Ray Luzier use?
 Ray Luzier plays Pearl Reference Series. The Korn drummer rounds out the kit with a Pearl (specific model not independently verified) snare and Sabian AAX Series (14" Stage Hi-Hats, 18" & 19" X-Plosion Crashes, 21" Stage Ride, 18" AAXtreme China) cymbals. [see /llms/drummers/ray-luzier.md]
@@ -512,11 +512,11 @@ A: Eloy was named #1 metal drummer in the Modern Drummer 2024 Readers' Poll.
 
 **Q: What drum set does Eloy Casagrande use?**
 
-A: Eloy Casagrande's drum set is a Tama Starclassic Bubinga configuration with dual bass drums — a 22"x16" and a 24"x14". It's paired with a Tama Bell Brass 14"x5.5" (BB146) snare, Paiste cymbals, and Yamaha DTX electronic pads for Slipknot's hybrid electronic-acoustic sound.
+A: TAMA lists four bass drums in Eloy Casagrande’s Slipknot setup. Two measure 22 × 16 inches and the other two measure 24 × 14 inches.
 
 **Q: What drum kit does Eloy Casagrande use?**
 
-A: Eloy Casagrande's drum kit centers on Tama Starclassic Bubinga shells with dual 22"x16" and 24"x14" bass drums, a Tama Bell Brass 14"x5.5" snare, and a Tama Iron Cobra double pedal. Paiste cymbals and Yamaha DTX electronic pads round out the setup he uses across both Sepultura and Slipknot material.
+A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with Slipknot. His rack toms measure 10, 12 and 13 inches across, with 16 and 18-inch floor toms.
 
 **Q: What cymbals does Eloy Casagrande use?**
 
@@ -524,11 +524,11 @@ A: Eloy Casagrande uses Paiste cymbals: 15" Masters Dark Hi-Hats, 602 and 2002 s
 
 **Q: What snare drum does Eloy Casagrande use?**
 
-A: Eloy Casagrande plays a Tama Bell Brass 14"x5.5" snare (model BB146), chosen for its bright, cutting crack on Slipknot and Sepultura's dense guitar arrangements.
+A: TAMA lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156. Beatit reported a 14 × 5.5-inch Bell Brass for Slipknot’s 2024 anniversary tour.
 
 **Q: What pedals does Eloy Casagrande use?**
 
-A: Eloy Casagrande drives his dual-bass-drum setup with a Tama Iron Cobra double pedal.
+A: Casagrande has used a Tama Iron Cobra double pedal. The four bass drums visible on stage do not establish which drums he operates with each foot.
 
 ### Mike Portnoy
 

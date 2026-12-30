@@ -13,6 +13,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const kitSources = require('./kit-sources.cjs');
 const { pathToFileURL } = require('url');
 
 // --- Load drummers (same regex+eval extraction as generate-llms-full.cjs) ---------
@@ -367,7 +368,10 @@ function buildMarkdown(drummer) {
   if (drummer.country) quickFacts += `| Country | ${drummer.country} |\n`;
   if (primaryBrand) quickFacts += `| Primary brand | ${primaryBrand} |\n`;
   if (drummer.gear && drummer.gear.drums) quickFacts += `| Drum kit | ${drummer.gear.drums} |\n`;
-  if (drummer.gear && drummer.gear.snare) quickFacts += `| Signature snare | ${drummer.gear.snare} |\n`;
+  if (drummer.gear?.snare) {
+    const label = /signature/i.test(drummer.gear.snare) ? 'Signature snare' : 'Snare';
+    quickFacts += `| ${label} | ${drummer.gear.snare} |\n`;
+  }
   if (drummer.gear && drummer.gear.sticks) quickFacts += `| Sticks | ${drummer.gear.sticks} |\n`;
   sections.push({ header: 'Quick Facts', body: quickFacts });
 
@@ -375,7 +379,7 @@ function buildMarkdown(drummer) {
   // Sourced verbatim from drummer.kitOverview — omit when the drummer has none
   // rather than fabricating gear prose.
   if (drummer.kitOverview) {
-    sections.push({ header: 'Kit Overview', body: drummer.kitOverview });
+    sections.push({ header: 'Kit Overview', body: drummer.kitOverview + kitSources(drummer.kitEvidence) });
   }
 
   // --- Biography ---------------------------------------------------------------

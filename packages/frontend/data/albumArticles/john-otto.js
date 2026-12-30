@@ -14,11 +14,25 @@ export const articles = {
     "country": "USA",
     "isAlbumArticle": true,
     "datePublished": "2026-06-19",
-    "dateModified": "2026-06-19",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "John Otto's Drum Setup — Limp Bizkit's Complete Drum Kit Guide",
     "metaTitle": "John Otto Drum Kit & Gear Setup — Limp Bizkit | MetalForge",
-    "description": "Complete gear breakdown for John Otto of Limp Bizkit. Drum kit, cymbal setup, and the nu-metal/rock drumming approach behind Significant Other and Chocolate Starfish.",
+    "description": "John Otto’s Limp Bizkit kit combines Orange County drums, Zildjian cymbals and Remo heads. Explore his touring setup and choice of snare-side head.",
+    "setupNote": {
+      "heading": "John Otto’s drumheads and touring gear",
+      "text": "Remo lists Emperor Clear heads and an Ambassador Hazy snare-side head for John Otto. The snare-side head sits underneath the drum, against the wires. His profile also identifies Orange County drums, Zildjian cymbals and sticks, and Gibraltar hardware. For a look at his stage setup, Modern Drummer visited Otto on Limp Bizkit’s 2024 Loserville tour.",
+      "sources": [
+        {
+          "label": "Remo · John Otto’s equipment",
+          "url": "https://remo.com/profile/john-otto"
+        },
+        {
+          "label": "Modern Drummer · Loserville tour, 2024",
+          "url": "https://www.moderndrummer.com/2024/10/john-otto-limp-bizkit-modern-drummer-podcast-with-david-frangioni-16/"
+        }
+      ]
+    },
     "seoKeywords": [
       "john otto drum setup",
       "limp bizkit drummer",

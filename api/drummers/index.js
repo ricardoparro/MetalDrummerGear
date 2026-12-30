@@ -709,7 +709,17 @@ const drummers = [
     country: 'Brazil',
     image: '/images/drummers/eloy-casagrande.webp',
     bio: 'Eloy Casagrande, born in 1991, is a Brazilian drummer who became Sepultura\'s drummer in 2011 and joined Slipknot in 2024 as their new drummer. Named the No. 1 metal drummer in Modern Drummer magazine\'s 2024 Readers\' Poll, he is known for his explosive speed, technical prowess, and energetic performances. His drumming style combines traditional metal with modern technical elements, making him one of the most exciting drummers in contemporary metal.',
-    kitOverview: 'Eloy Casagrande plays a Tama Starclassic Bubinga drum kit — a massive, dual-bass-drum configuration built for the extreme dynamics of both his 13 years with Sepultura and his current role as Slipknot\'s drummer. Named Modern Drummer\'s No. 1 Metal Drummer in their 2024 Readers\' Poll, Casagrande has assembled one of the most formidable drum sets in contemporary metal, balancing explosive speed with controlled musical precision.\n\nThe centerpiece of the Eloy Casagrande drum kit is his Tama Bell Brass snare drum (14×5.5"), chosen for its bright, cutting attack that slices through dense metal arrangements. The Eloy Casagrande drum set features Paiste cymbals throughout: 15" Masters Dark Hi-Hats for a dark, nuanced feel; 20" 602 and Masters Dark Crashes for explosive dynamic accents; a 20" 2002 Power Ride for cutting rhythmic clarity; and a 20" 2002 Novo China for aggressive punctuation. A Tama Iron Cobra double pedal powers the explosive double bass passages that defined Sepultura\'s Roots and Machine Messiah eras, as well as the relentless intensity Casagrande brings to Slipknot\'s live performances. Promark Eloy Casagrande Signature sticks complete the rig.',
+    kitOverview: "At Slipknot’s April 2024 show in Pioneertown, California, Eloy Casagrande sat behind a white Tama Starclassic with four bass drums. TAMA lists two 22 × 16-inch and two 24 × 14-inch kicks for his Slipknot setup, with 10, 12 and 13-inch rack toms and 16 and 18-inch floor toms.\n\nSnare depth depends on the source. Beatit reported a 14 × 5.5-inch Bell Brass on the 2024 anniversary tour. TAMA’s diagram lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156. The snare at Pioneertown remains unconfirmed.",
+    kitEvidence: {
+      heading: "The four bass drums on Casagrande’s Slipknot kit",
+      title: "Eloy Casagrande Drum Kit & Setup — Tama Starclassic | MetalForge",
+      description: "Eloy Casagrande’s Slipknot kit has four Tama Starclassic Bubinga bass drums. Compare the two kick sizes and the PBB146 and BB156 snares listed by TAMA.",
+      sources: [
+        { label: "MusicRadar · Pioneertown show, April 2024", url: "https://www.musicradar.com/news/slipknot-new-drummer-first-show-eloy-casagrande" },
+        { label: "Beatit · 2024 anniversary tour", url: "https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/" },
+        { label: "TAMA · Casagrande’s Slipknot setup", url: "https://www.tama.com/usa/artists/detail/913.html" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Eloy_Casagrande',
       'https://www.instagram.com/eloycasagrande/',
@@ -717,15 +727,15 @@ const drummers = [
       'https://www.allmusic.com/artist/eloy-casagrande-mn0002596379'
     ],
     gear: {
-      drums: 'Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
-      snare: 'Tama Bell Brass 14x5.5" (BB146)',
+      drums: 'Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
+      snare: 'Tama PBB146 (14×6 in) and BB156 (14×6.5 in)',
       cymbals: 'Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)',
       hardware: 'Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads',
       sticks: 'Promark Eloy Casagrande Signature',
       heads: 'Evans',
       verified: true,
       verifiedAt: '2026-02-01',
-      sources: ['https://www.tama.com/usa/artists/', 'https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/', 'https://www.paiste.com/en/musicians']
+      sources: ['https://www.tama.com/usa/artists/detail/913.html', 'https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/', 'https://www.paiste.com/en/musicians']
     },
     photos: [
       '/images/drummers/eloy-casagrande.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/8/86/Sepultura_-_2023219214143_2023-08-07_Sepultura_-_Sven_-_1D_X_MK_II_-_0650_-_AK8I2527.jpg
@@ -1036,6 +1046,15 @@ const drummers = [
     image: '/images/drummers/danny-carey.webp',
     bio: 'Danny Carey, born in 1961 in Lawrence, Kansas, is widely regarded as one of the greatest drummers in rock and metal history. As the drummer for Tool since the band\'s formation in 1990, he has developed a unique style that blends complex polyrhythmic patterns with influences from jazz, world music, and progressive rock. His technical proficiency and creative approach to rhythm have earned him numerous accolades, including being voted the best drummer by readers of Modern Drummer magazine. Carey\'s drumming incorporates unusual time signatures, intricate subdivisions, and the use of electronic percussion. Beyond Tool, he has collaborated with artists like Pigface, Zaum, and Volto! His towering presence behind his massive Sonor kit and his dedication to expanding the boundaries of rock drumming have made him an icon in the drumming community.',
     kitOverview: 'Danny Carey’s drum kit on Tool’s 2023 tour used Sonor SQ2 shells of different thicknesses. Carey explained that his small toms needed thicker shells to cut through the guitars. He preferred thinner shells on his floor toms and bass drums for a lower resonant pitch. His setup also included a 14-inch RotoTom.\n\nDrum tech Joe Slaby showed three 14 × 8-inch snare options for that tour leg. Two were bronze, one with ten lugs and one with twelve. The ten-lug beech snare kept the same dimensions while changing the shell material.\n\nAround the acoustic drums, Slaby pointed out a purple 22-inch Paiste Dry Heavy Ride called the Monad and a pair of 12-inch Stewart Copeland Signature hi-hats in the center of the kit. Carey could trigger different samples by striking different zones of a Mandala pad. Slaby traced those sounds to Native Instruments Battery running on a computer with a Universal Audio Apollo x6 interface.',
+    kitEvidence: {
+      heading: "How Danny Carey tuned his sound on Tool’s 2023 tour",
+      title: "Danny Carey Drum Kit & Drum Set — Tool's Gear Setup | MetalForge",
+      description: "Danny Carey’s 2023 Tool kit paired Sonor SQ2 shells with Mandala pads. See why he varied shell thickness and which three 14 × 8-inch snares he took on tour.",
+      sources: [
+        { label: "MusicRadar · Carey and Joe Slaby, 2023", url: "https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby" },
+        { label: "Modern Drummer · Slaby’s Tool kit walkthrough", url: "https://www.moderndrummer.com/drum-videos/danny-carey-tool-tour-kit-rundown/" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Danny_Carey',
       'https://www.instagram.com/dannycareyofficial/',
@@ -1185,7 +1204,16 @@ const drummers = [
     country: 'France',
     image: '/images/drummers/mario-duplantier.webp',
     bio: 'Mario Duplantier, born in 1981 in Bayonne, France, is the drummer and co-founder of the critically acclaimed progressive death metal band Gojira, which he formed with his brother Joe Duplantier in 1996. Known for his powerful, precise, and incredibly intense drumming style, Mario combines crushing double bass patterns with complex rhythmic structures that complement Gojira\'s unique blend of death metal and progressive elements. His drumming on albums like "From Mars to Sirius," "The Way of All Flesh," and "Magma" has been praised for its technical excellence and raw energy. Beyond his drumming prowess, Mario is also a talented visual artist who has created artwork for Gojira\'s albums and merchandise. His approach to drumming emphasizes dynamics, groove, and an almost tribal quality that has helped define Gojira\'s distinctive sound.',
-    kitOverview: 'Mario Duplantier plays a Tama Starclassic Bubinga drum kit with dual 22"×18" bass drums — forgoing the double pedal approach for a more organic, powerful feel that has defined Gojira\'s progressive death metal sound since From Mars to Sirius. The centerpiece of the Mario Duplantier drum set is the Tama S.L.P. 14×6.5" G-Maple snare, tuned for the punishing crack that cuts through Gojira\'s layered guitar walls on Magma and Fortitude.\n\nZildjian cymbals form a sprawling array across the Mario Duplantier drum kit: 14" K Sweet Hi-Hats and 14" A Custom Hi-Hats for flexible hi-hat textures; 18" K Custom Hybrid Crash, 19" A Custom Crash, and 20" K Sweet Crash for rapid accent layering; a 21" Z Custom Mega Bell Ride for powerful, cutting rhythmic articulation; and dual 18" and 20" Chinas for tribal, aggressive punctuation. Remo Emperor heads on toms and Remo Powerstroke 3 on bass drums deliver the full, resonant tone heard across Gojira\'s Grammy-nominated catalog. Twin Tama Iron Cobra 900 Power Glide single pedals and Tama Mario Duplantier Signature sticks complete the rig — the configuration carried from Magma (2016) through Fortitude (2021) and beyond.',
+    kitOverview: "In a 2016 interview about Magma, Mario Duplantier said he brought his live Tama Starclassic Bubinga kit and Zildjian cymbals into the studio. He tried seven snares while looking for the right sound for Gojira.\n\nTAMA’s kit diagram shows two 22 × 18-inch bass drums, 12 × 9 and 13 × 10-inch rack toms and a 16 × 16-inch floor tom. The diagram gives the snare size as 14 × 6.5 inches. The interview leaves the final studio snare model open.",
+    kitEvidence: {
+      heading: "From Gojira’s stage to the Magma sessions",
+      title: "Mario Duplantier Drum Kit & Gear Setup — Gojira Drummer | MetalForge",
+      description: "Mario Duplantier took his live Tama Starclassic Bubinga kit into the studio for Gojira’s Magma. Compare the kick, tom and snare sizes in TAMA’s diagram.",
+      sources: [
+        { label: "MusicRadar · Magma interview, 2016", url: "https://www.musicradar.com/news/drums/gojiras-mario-duplantier-talks-magma-programmed-beats-and-chasing-lars-sound-638730" },
+        { label: "TAMA · Duplantier’s kit diagram", url: "https://www.tama.com/usa/artists/detail/190.html" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Mario_Duplantier',
       'https://www.instagram.com/mario_duplantier/',
@@ -1200,7 +1228,7 @@ const drummers = [
       sticks: 'Tama Mario Duplantier Signature',
       heads: 'Remo Emperor (toms), Remo Powerstroke 3 (bass drums)',
       verified: true,
-      sources: ['https://www.tama.com/usa/artists/detail/13.html', 'https://zildjian.com/artists/mario-duplantier', 'https://www.drumeo.com/beat/mario-duplantier-gojira/']
+      sources: ['https://www.tama.com/usa/artists/detail/190.html', 'https://zildjian.com/artists/mario-duplantier', 'https://www.drumeo.com/beat/mario-duplantier-gojira/']
     },
     photos: [
       '/images/drummers/mario-duplantier.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/8/83/2017_RiP_-_Gojira_-_Mario_Duplantier_-_by_2eight_-_8SC9168.jpg
@@ -1880,7 +1908,16 @@ const drummers = [
     country: 'Brazil',
     image: '/images/drummers/igor-cavalera.webp',
     bio: 'Igor Cavalera (born September 4, 1970), also known as Iggor Cavalera, is a Brazilian drummer who co-founded the legendary metal band Sepultura with his brother Max in 1984. His drumming evolved from pure thrash metal speed to incorporating tribal and world music influences, particularly on groundbreaking albums like Chaos A.D. (1993) and Roots (1996). Known as a hard-hitting drummer with impeccable timing, he left Sepultura in 2006 and reunited with Max in Cavalera Conspiracy. He has since expanded into electronic music with DJ duo Mixhell and became one of three drummers in Soulwax. His influences include Dave Lombardo, Bill Ward, and Stewart Copeland.',
-    kitOverview: 'Igor Cavalera plays a Yamaha Absolute Hybrid Maple drum kit since 2018 — the powerful, resonant configuration that followed his decades on Tama across Sepultura\'s transformation from thrash metal aggression to tribal groove metal on landmark albums like Chaos A.D. (1993) and Roots (1996). The Absolute Hybrid Maple\'s warm, focused tone supports both the punishing metal foundation and the tribal percussion vocabulary — atabaques, caixas, surdos — that made Roots a landmark fusion of metal and Brazilian percussion.\n\nZildjian A Custom Series cymbals, played since 2006, define the sonic character of the Igor Cavalera drum kit, driving groove metal riffs on "Refuse/Resist" and "Roots Bloody Roots." A Tama Iron Cobra double pedal powers his double bass drive, while Vic Firth American Classic 5B sticks and Remo heads complete this drum set forged across four decades with Sepultura and Cavalera Conspiracy.',
+    kitOverview: "In a 2011 interview about Cavalera Conspiracy’s Blunt Force Trauma, Igor Cavalera described mounting his floor toms. An 18-inch drum sat in the middle, a 16-inch drum to his right and a 10-inch tom to his left. Underneath were two 20-inch bass drums.\n\nThe 20-inch diameter turns up again in the 2018 announcement of his move to Yamaha. That later setup used Absolute Hybrid Maple shells with 20 × 16-inch kicks in Pink Champagne Sparkle.",
+    kitEvidence: {
+      heading: "The mounted floor toms on Blunt Force Trauma",
+      title: "Igor Cavalera Drum Kit & Gear — Cavalera Conspiracy | MetalForge",
+      description: "Igor Cavalera used two 20-inch kicks and an 18-inch center tom on Blunt Force Trauma. See how the 2011 setup compares with his 2018 Yamaha kit.",
+      sources: [
+        { label: "MusicRadar · Cavalera on the 2011 sessions", url: "https://www.musicradar.com/rhythm/igor-cavalera-drum-fills-are-an-addiction-410636" },
+        { label: "Beatit · Yamaha setup, 2018", url: "https://en.beatit.tv/iggor-cavalera-joins-yamaha-family/" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Igor_Cavalera',
       'https://www.instagram.com/igloocavalera/',
@@ -1924,7 +1961,16 @@ const drummers = [
     country: 'UK',
     image: '/images/drummers/bill-ward.webp',
     bio: 'Bill Ward (born May 5, 1948) is an English drummer and co-founder of Black Sabbath, one of the most influential bands in heavy metal history. Alongside Ozzy Osbourne, Tony Iommi, and Geezer Butler, Ward helped create the template for heavy metal drumming. His jazz-influenced style, combining swing with power, set him apart from other rock drummers of the era. He played on all eight classic Ozzy-era Sabbath albums, including groundbreaking records like Paranoid (1970) and Master of Reality (1971). Ward\'s influences include jazz greats Gene Krupa, Buddy Rich, and John Bonham. He also sang lead on the ballad "It\'s Alright" from Technical Ecstasy.',
-    kitOverview: 'Bill Ward played Ludwig drum kits through Black Sabbath\'s classic era — the foundational setup behind some of the heaviest records of the 1970s. On landmark albums like Paranoid (1970), Vol. 4 (1972), and Sabotage (1975), Ward used a Ludwig Standard / Club Date Series drum kit paired with Zildjian Avedis cymbals, favoring a raw, swinging feel that defined early heavy metal\'s rhythmic DNA. His Ludwig Supraphonic 14x6.5" LM402 snare delivered the sharp crack anchoring tracks like "Iron Man," "War Pigs," and "Symptom of the Universe."\n\nThe Bill Ward drum set typically centered on a 22" bass drum, 13" and 16" toms, driven by a Ludwig Speed King pedal that powered his jazz-influenced feel. Ward\'s open playing style, shaped by heroes Gene Krupa and Buddy Rich, emphasized swing over technical precision, rounded out by Pro-Mark sticks. As of Never Say Die! (1978), Ward\'s Ludwig drum kit and Zildjian Avedis cymbal setup remained the defining sound of Black Sabbath\'s classic lineup.',
+    kitOverview: "Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.\n\nThe 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.",
+    kitEvidence: {
+      heading: "The cymbals Bill Ward used on War Pigs",
+      title: "Bill Ward Drum Kit & Gear Setup — Black Sabbath Drummer | MetalForge",
+      description: "Bill Ward used Super Zyn cymbals on Black Sabbath’s War Pigs. Trace his early Premier kit and the Ludwig Speed King pedal he used in the 1970s.",
+      sources: [
+        { label: "MusicRadar · Ward on his first kit", url: "https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward" },
+        { label: "Reverb · Bill Ward archive, 2017", url: "https://reverb.com/news/bill-ward-artist-shop-preview" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Bill_Ward_(musician)',
       'https://www.discogs.com/artist/255466-Bill-Ward',
@@ -2568,7 +2614,15 @@ const drummers = [
     country: 'USA',
     image: '/images/drummers/derek-roddy.webp',
     bio: 'Derek Roddy (born 1972) is an American drummer renowned for his extreme speed, technical proficiency, and endurance. He is considered one of the pioneers of modern extreme metal drumming. Roddy has performed with Hate Eternal, Nile, Aurora Borealis, Council of the Fallen, and Serpents Rise. His blast beats, one-footed bass drum techniques, and overall precision have influenced countless metal drummers. Beyond performing, Derek is a respected educator, having written instructional books and produced educational DVDs on extreme metal drumming techniques.',
-    kitOverview: 'Derek Roddy plays a Tama Starclassic Bubinga drum kit — a dense, bass-heavy shell pack built to handle the blistering blast beats and one-footed bass drum technique that made him one of the most respected extreme metal drummers of his generation. The Tama SLP Black Brass 14x6.5" snare at the core of the Derek Roddy drum set delivers a sharp, cutting crack engineered to stay audible through the technical density of his work with Hate Eternal, Nile, and Malevolent Creation.\n\nMeinl\'s Byzance and Mb20 Heavy cymbals define the Derek Roddy drum kit: 14" Byzance Heavy Hi-Hats for tight, controlled chops at extreme tempos; 18" and 19" Mb20 Heavy Crashes for explosive accents; a 21" Mb20 Heavy Ride for cutting through relentless double-kick runs; and an 18" Byzance China for abrupt punctuation. A Tama Speed Cobra 910 double pedal anchors the low end, giving Roddy the speed and stability behind his signature one-footed blast technique — a method he later taught through his own instructional books and DVDs.\n\nVater 5B sticks and Evans heads complete the setup, chosen for durability under his relentless attack. The Derek Roddy drum set has remained anchored to this Tama/Meinl configuration throughout his years with Hate Eternal (2000–2006), his 2000 session for Nile, and Aurora Borealis.',
+    kitOverview: "For Faced With Strife on Serpents Rise 2 (2012), Derek Roddy used DW Collector’s drums with 20 × 16-inch kicks and five toms ranging from 8 to 16 inches. He paired a 14 × 6-inch bronze snare with a 12 × 5-inch auxiliary snare and played a 21-inch Meinl Serpents ride.\n\nRoddy described a shortcut in the studio. He sampled his own kick and recorded that sound through an Alesis DM Pro while tracking, saving a separate sampling step later.",
+    kitEvidence: {
+      heading: "Inside the Faced With Strife recording",
+      title: "Derek Roddy Drum Kit & Gear Setup — Extreme Metal Drummer | MetalForge",
+      description: "Derek Roddy recorded Faced With Strife with DW Collector’s drums, two snares and a Meinl Serpents ride. See the sizes and how he captured the kick sound.",
+      sources: [
+        { label: "Sick Drummer · Roddy on tracking Faced With Strife", url: "https://sickdrummermagazine.com/news/isolating-the-throne-raw-drum-tracks/derek-roddy-serpents-rise-2-faced-with-strife-isolating-the-throne/" },
+      ],
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Derek_Roddy',
       'https://www.instagram.com/derekroddy/',

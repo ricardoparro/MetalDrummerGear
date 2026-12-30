@@ -10,9 +10,9 @@ Sepultura/Slipknot's Eloy Casagrande vs Megadeth's Dirk Verbeuren — two modern
 
 ## Eloy Casagrande Setup
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Pedals/Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
 
@@ -34,7 +34,7 @@ Casagrande's technique is built for modern extreme dynamics — explosive double
 
 ## Key Differences
 
-Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell), powered by a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14x5.5" snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals, powered by a Tama Speed Cobra 910 double pedal and his own Tama signature sticks. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed and technically dense fills delivered with blast beats that stay notably even and articulate rather than smeared, a hallmark of Sepultura's tribal-thrash legacy. Verbeuren applies his Soilwork-trained technical metal vocabulary to Megadeth's thrash framework, seamlessly shifting from groove thrash to blast-beat-driven extreme speed within the same song.
+Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14x5.5" snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals, powered by a Tama Speed Cobra 910 double pedal and his own Tama signature sticks. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed and technically dense fills delivered with blast beats that stay notably even and articulate rather than smeared, a hallmark of Sepultura's tribal-thrash legacy. Verbeuren applies his Soilwork-trained technical metal vocabulary to Megadeth's thrash framework, seamlessly shifting from groove thrash to blast-beat-driven extreme speed within the same song.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Eloy Casagrande and Dirk Verbeuren both carried thrash metal's founding-era band
 A: Eloy Casagrande drove Sepultura's modern thrash era from 2011 to 2024 with explosive speed before joining Slipknot. Dirk Verbeuren joined Megadeth in 2016 after twelve years with Soilwork, bringing melodic death metal precision to the band's classic thrash framework.
 
 **Q: What gear do Eloy Casagrande and Dirk Verbeuren use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals.
 
 **Q: What bands are Eloy Casagrande and Dirk Verbeuren known for?**
 A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Dirk Verbeuren drummed for Soilwork from 2004 to 2016 before joining Megadeth.
@@ -67,4 +67,4 @@ A: Megadeth's "Dystopia" (2016) won the Grammy for Best Metal Performance, but i
 
 ---
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

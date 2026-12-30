@@ -6,7 +6,7 @@ country: "Finland"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/waltteri-vayrynen"
 source: "https://metalforge.io"
-last_updated: "2026-12-15"
+last_updated: "2026-12-30"
 ---
 
 # Waltteri Väyrynen — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Waltteri Väyrynen's drum kit and gear setup. Waltteri Väyrynen is a profession
 | Country | Finland |
 | Primary brand | Pearl |
 | Drum kit | Pearl Reference Pure (Opeth era, per XLN Audio's feature on his kit: two separate 22" kicks tuned slightly apart, acquired just before tracking "The Last Will and Testament" (2024); Paradise Lost-era kit model/shell sizes remain not independently documented — omitted rather than guessed) |
-| Signature snare | Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit) |
+| Snare | Steel snare, specific model unconfirmed (praised for sensitivity per XLN Audio's feature on his kit) |
 | Sticks | Wincent W-5BXL |
 
 ## Kit Overview
@@ -200,4 +200,4 @@ Dated brand-endorsement timeline: [Waltteri Väyrynen's endorsement history](htt
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

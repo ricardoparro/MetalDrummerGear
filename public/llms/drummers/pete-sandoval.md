@@ -24,7 +24,7 @@ Pete Sandoval's drum kit and gear setup. Pete Sandoval is a professional metal d
 | Country | USA |
 | Primary brand | ddrum |
 | Drum kit | ddrum (specific series unconfirmed) |
-| Signature snare | ddrum (specific model unconfirmed) |
+| Snare | ddrum (specific model unconfirmed) |
 | Sticks | Pro-Mark (historical endorsement — current sticks unverified) |
 
 ## Kit Overview

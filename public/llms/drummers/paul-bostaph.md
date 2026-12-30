@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/paul-bostaph"
 source: "https://metalforge.io"
-last_updated: "2026-12-27"
+last_updated: "2026-12-30"
 ---
 
 # Paul Bostaph — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Paul Bostaph's drum kit and gear setup. Paul Bostaph is a professional metal dru
 | Country | USA |
 | Primary brand | Pearl |
 | Drum kit | Pearl Masters Maple Complete (MCX) |
-| Signature snare | Pearl Masters Steel 14x6.5" |
+| Snare | Pearl Masters Steel 14x6.5" |
 | Sticks | Vater Power 5B |
 
 ## Kit Overview
@@ -226,4 +226,4 @@ Dated brand-endorsement timeline: [Paul Bostaph's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

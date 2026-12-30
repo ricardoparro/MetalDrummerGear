@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/navene-koperweis"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Navene Koperweis — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Navene Koperweis's drum kit and gear setup. Navene Koperweis is a professional m
 | Country | USA |
 | Primary brand | DW |
 | Drum kit | DW Drums Performance Series |
-| Signature snare | DW Performance 14x6.5" Steel |
+| Snare | DW Performance 14x6.5" Steel |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -241,4 +241,4 @@ Dated brand-endorsement timeline: [Navene Koperweis's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

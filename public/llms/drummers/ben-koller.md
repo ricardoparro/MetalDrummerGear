@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/ben-koller"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 ---
 
 # Ben Koller — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Ben Koller's drum kit and gear setup. Ben Koller is a professional metal drummer
 | Country | USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B |
-| Signature snare | Tama S.L.P. 14x6" Brass |
+| Snare | Tama S.L.P. 14x6" Brass |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -235,4 +235,4 @@ Dated brand-endorsement timeline: [Ben Koller's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -15,6 +15,10 @@
 
 Tornado of Souls is one of the most celebrated songs in the thrash metal canon, and Nick Menza's drumming on it represents his artistry at its most refined and musical. Built around Marty Friedman's legendary guitar solo and Dave Mustaine's driving riff architecture, the track demands a drummer who can sustain precision and groove simultaneously at extreme thrash tempos. Menza rises to that challenge with a performance that is both physically impressive and fundamentally musical. The main groove operates at relentless pace, with Menza locking in to the rhythmic contour of the main riff with characteristic exactitude. What distinguishes his approach is the articulation he maintains at high velocity: each kick drum hit is distinct and punchy, the snare cracks with authority on beats 2 and 4, and the hi-hat work holds the pulse without cluttering the arrangement. Many thrash drummers at this tempo lose dynamic differentiation — everything compresses into a uniform wall of speed. Menza avoids this entirely, shaping the groove so that the song's melodic character breathes through the percussion rather than being buried beneath it. His fills are placed at structurally significant moments — riff transitions, solo entry points — and they are fast, clean, and immediately resolved, never disrupting the momentum that makes the track so relentlessly forward-moving. The Tornado of Souls groove is also a study in riff-lock technique: Menza tracks the rhythmic contour of Mustaine's guitar riff with his kick patterns in a way that amplifies the riff's power without simply doubling every note. This is a sophisticated compositional skill that requires deep listening and rhythmic intelligence, and it is one of the reasons the Rust in Peace rhythm section feels so cohesive. For drummers, learning this groove builds high-tempo thrash precision, riff-lock coordination, and the dynamic control that separates technically capable drummers from genuinely musical ones. It is an essential study in thrash drumming.
 
+## Album
+
+Full drum-setup breakdown: [Rust in Peace Drum Setup: Nick Menza's Gear Breakdown](https://metalforge.io/articles/rust-in-peace-drum-setup)
+
 ## Video
 
 [Megadeth - Tornado Of Souls (Drum Cover)](https://www.youtube.com/watch?v=nQXnWXdsaNc)
@@ -46,4 +50,4 @@ tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cr
 
 **More resources:** [Metal Songs Database](https://metalforge.io/songs) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

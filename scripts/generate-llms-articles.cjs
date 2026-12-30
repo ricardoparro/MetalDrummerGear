@@ -16,6 +16,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const kitSources = require('./kit-sources.cjs');
 
 const today = new Date().toISOString().split('T')[0];
 const BASE = 'https://metalforge.io';
@@ -119,6 +120,11 @@ function buildMarkdown(article) {
   // --- Overview (full intro prose — the bulk of the word count) -----------------
   if (article.intro && article.intro.content) {
     md += `## Overview\n\n${article.intro.content}\n\n`;
+  }
+
+  if (article.setupNote) {
+    const note = article.setupNote;
+    md += `## ${note.heading}\n\n${note.text}${kitSources(note)}\n\n`;
   }
 
   // --- Gear Breakdown (bullets + supporting prose) -----------------------------

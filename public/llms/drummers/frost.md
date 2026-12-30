@@ -6,7 +6,7 @@ country: "Norway"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/frost"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Frost — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Frost's drum kit and gear setup. Frost is a professional metal drummer best know
 | Country | Norway |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Bubinga |
-| Signature snare | Tama Starclassic Bubinga 14x5.5" |
+| Snare | Tama Starclassic Bubinga 14x5.5" |
 | Sticks | Vic Firth American Classic Extreme 5B |
 
 ## Kit Overview
@@ -244,4 +244,4 @@ Dated brand-endorsement timeline: [Frost's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

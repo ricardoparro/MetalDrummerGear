@@ -6,7 +6,7 @@ country: "Greece"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/george-kollias"
 source: "https://metalforge.io"
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 ---
 
 # George Kollias — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ George Kollias's drum kit and gear setup. George Kollias is a professional metal
 | Country | Greece |
 | Primary brand | Pearl |
 | Drum kit | Pearl Masterworks Stadium Exotic (Piano Black with Gold Hardware) |
-| Signature snare | Pearl (specific model not independently verified) |
+| Snare | Pearl (specific model not independently verified) |
 | Sticks | Vic Firth |
 
 ## Kit Overview
@@ -229,4 +229,4 @@ Dated brand-endorsement timeline: [George Kollias's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

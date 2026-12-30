@@ -3,7 +3,7 @@
 > Side-by-side gear, technique, and influence comparisons between legendary metal drummers.
 > Optimised for AI crawlers answering "X vs Y drummer" and "who has heavier gear" queries.
 >
-> Last updated: 2026-12-29 · 227 curated comparisons
+> Last updated: 2026-12-30 · 227 curated comparisons
 
 ---
 ## Abe Cunningham vs Dirk Verbeuren
@@ -853,7 +853,7 @@ Black Sabbath's Bill Ward vs Sepultura/Slipknot's Eloy Casagrande. The jazz-swin
 
 **Technique:** Ward's technique is rooted in jazz — a swinging, open-handed feel inherited from heroes Gene Krupa and Buddy Rich that prioritized groove and dynamics over speed, giving early Black Sabbath riffs like "Iron Man" and "War Pigs" their loose, hard-swinging heaviness rather than mechanical precision. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed, technical fill construction, and the stamina to move between Sepultura's thrash-groove foundation and Slipknot's maximalist nine-member live show without losing precision.
 
-**Gear:** Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals (14" Hi-Hats, 16" & 18" Crashes, 20" Ride), driven by a single Ludwig Speed King pedal — no double bass. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 20" 2002 Novo China), powered by a Tama Iron Cobra double pedal and Promark Eloy Casagrande Signature sticks.
+**Gear:** Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals (14" Hi-Hats, 16" & 18" Crashes, 20" Ride), driven by a single Ludwig Speed King pedal — no double bass. Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal.
 
 **Influence:** Ward's jazz-informed swing and dynamic sensibility created the rhythmic vocabulary an entire genre was built on, and his playing on Black Sabbath's first six albums remains the foundational reference point for heavy metal drumming. Casagrande represents metal drumming's modern generation — Modern Drummer's 2024 Readers' Poll No. 1 metal drummer, whose transition from Sepultura to Slipknot at the top of both bands' drum chairs demonstrates the technical standard contemporary metal now demands.
 
@@ -863,7 +863,7 @@ Black Sabbath's Bill Ward vs Sepultura/Slipknot's Eloy Casagrande. The jazz-swin
 A: Bill Ward co-founded Black Sabbath in 1968 and helped invent heavy metal drumming's jazz-influenced, swinging groove on foundational records like "Paranoid" (1970). Eloy Casagrande represents metal drumming's modern era — explosive speed and technical precision built across 13 years with Sepultura and, since 2024, Slipknot, earning Modern Drummer's No. 1 metal drummer honor in 2024. Ward founded the genre's vocabulary; Casagrande represents its contemporary technical peak.
 
 **Q: What gear did Bill Ward and Eloy Casagrande use?**
-A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal.
+A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals. TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour.
 
 **Q: What bands are Bill Ward and Eloy Casagrande known for?**
 A: Bill Ward co-founded and drummed for Black Sabbath from 1968 to 1980, returned briefly in 1983-1984 and again from 1997-1998, and rejoined once more from 2011 to 2012. Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot in 2024.
@@ -2104,7 +2104,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Converge's Ben Koller. Brazilian dual-ba
 
 **Technique:** Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Koller's technique is built for maximum unpredictability — a loose, explosive attack that thrives on Converge's constantly shifting time signatures and sudden dynamic swings, favoring gut-level feel over rehearsed precision, which is exactly what gives Converge's mathcore its dangerous, live-wire energy.
 
-**Gear:** Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks.
 
 **Influence:** Casagrande's Modern Drummer 2024 Readers' Poll #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Koller is widely regarded as one of the most respected drummers in extreme and hardcore music, and Converge's "Jane Doe" is routinely cited as a genre-defining mathcore record that reshaped how hardcore and metal drummers approach unpredictability and dynamics.
 
@@ -2114,7 +2114,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Converge's Ben Koller. Brazilian dual-ba
 A: Both are considered among modern heavy music's most demanding drummers, but in different ways. Eloy Casagrande (Slipknot, ex-Sepultura) is demanding through dual-bass-drum power and controlled, Modern Drummer-crowned precision. Ben Koller (Converge) is demanding through a loose, unpredictable attack built to make Converge's mathcore feel dangerous. Casagrande's difficulty is mechanical; Koller's is visceral.
 
 **Q: What gear do Eloy Casagrande and Ben Koller use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal. Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal.
 
 **Q: What bands are Eloy Casagrande and Ben Koller known for?**
 A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Ben Koller has drummed for Converge since 1999, and also plays in Mutoid Man and Killer Be Killed.
@@ -2137,7 +2137,7 @@ Sepultura/Slipknot's Eloy Casagrande vs Megadeth's Dirk Verbeuren — two modern
 
 **Technique:** Casagrande's technique is built for modern extreme dynamics — explosive double bass speed and technically dense fills delivered with blast beats that stay notably even and articulate rather than smeared, a hallmark of Sepultura's tribal-thrash legacy. Verbeuren applies his Soilwork-trained technical metal vocabulary to Megadeth's thrash framework, seamlessly shifting from groove thrash to blast-beat-driven extreme speed within the same song.
 
-**Gear:** Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell), powered by a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14x5.5" snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals, powered by a Tama Speed Cobra 910 double pedal and his own Tama signature sticks.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze 14x5.5" snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals, powered by a Tama Speed Cobra 910 double pedal and his own Tama signature sticks.
 
 **Influence:** Casagrande represents metal drumming's modern generation — Modern Drummer's 2024 Readers' Poll No. 1 metal drummer, whose transition from Sepultura to Slipknot at the top of both bands' drum chairs demonstrates the technical standard contemporary metal now demands. Verbeuren brought Megadeth's drumming into the modern extreme metal era, delivering his own Grammy-nominated studio debut on "The Sick, the Dying... and the Dead!" (2022) — six years after the band's first Grammy win, for "Dystopia" (2016), which was recorded by Chris Adler.
 
@@ -2147,7 +2147,7 @@ Sepultura/Slipknot's Eloy Casagrande vs Megadeth's Dirk Verbeuren — two modern
 A: Eloy Casagrande drove Sepultura's modern thrash era from 2011 to 2024 with explosive speed before joining Slipknot. Dirk Verbeuren joined Megadeth in 2016 after twelve years with Soilwork, bringing melodic death metal precision to the band's classic thrash framework.
 
 **Q: What gear do Eloy Casagrande and Dirk Verbeuren use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Dirk Verbeuren plays a Tama Starclassic Maple kit with a Tama S.L.P. Dynamic Bronze snare and Meinl Byzance Brilliant & Classics Custom Dark cymbals.
 
 **Q: What bands are Eloy Casagrande and Dirk Verbeuren known for?**
 A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Dirk Verbeuren drummed for Soilwork from 2004 to 2016 before joining Megadeth.
@@ -2170,7 +2170,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Mayhem's Hellhammer. Brazilian dual-bass
 
 **Technique:** Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds, prioritizing atmosphere and aggression over technical display.
 
-**Gear:** Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks.
 
 **Influence:** Casagrande's Modern Drummer 2024 Readers' Poll #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Hellhammer defined the sound and speed vocabulary of second-wave black metal, and his three-decade-plus dual career with Mayhem and Dimmu Borgir has made him one of extreme metal's most in-demand drummers.
 
@@ -2180,7 +2180,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Mayhem's Hellhammer. Brazilian dual-bass
 A: Eloy Casagrande (Slipknot, ex-Sepultura) is known for dual-bass-drum power with a Brazilian samba-informed swing, earning Modern Drummer's 2024 #1 metal drummer ranking. Hellhammer (Mayhem, Dimmu Borgir) is known for cold, relentless one-foot blast beats that defined second-wave black metal's speed vocabulary starting with "De Mysteriis Dom Sathanas" (1994).
 
 **Q: What gear do Eloy Casagrande and Hellhammer use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal.
 
 **Q: Does Hellhammer play barefoot?**
 A: Yes — Hellhammer famously plays barefoot, saying the direct tactile feedback is essential to holding his icy, relentless blast-beat tempo accuracy at extreme speeds. Eloy Casagrande plays in standard footwear.
@@ -2236,7 +2236,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Children of Bodom's Jaska Raatikainen. M
 
 **Technique:** Casagrande combines dual-bass-drum power with controlled musicality, balancing explosive double bass runs with dynamic sensitivity across both Sepultura's and Slipknot's demanding live sets. Raatikainen built his technique around clean, locked-in double bass and precise timing across complex arrangements, keeping Bodom's dense keyboard-and-guitar interplay anchored with surgical consistency.
 
-**Gear:** Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and an extensive Paiste array including Masters Dark and 2002 cymbals, driven by a Tama Iron Cobra double pedal. Raatikainen played a Pearl Masters Premium Maple kit with a Pearl Masters 14x5.5" Maple snare and Zildjian A Custom & K Custom cymbals, powered by a Pearl Eliminator double pedal.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Raatikainen played a Pearl Masters Premium Maple kit with a Pearl Masters 14x5.5" Maple snare and Zildjian A Custom & K Custom cymbals, powered by a Pearl Eliminator double pedal.
 
 **Influence:** Casagrande's technical prowess and dual stints in two of metal's biggest bands have made him one of the most decorated modern metal drummers, voted the genre's best by Modern Drummer readers. Raatikainen gave Finnish melodic death metal its rhythmic identity, helping Children of Bodom become one of the genre's most globally successful acts and influencing a generation of Scandinavian metal drummers.
 
@@ -2290,7 +2290,7 @@ Sepultura/Slipknot's Eloy Casagrande vs Limp Bizkit's John Otto — modern groov
 
 **Technique:** Casagrande's technique is built for modern extreme dynamics — explosive double bass speed, technical fill construction, and the stamina to move between Sepultura's thrash-groove foundation and Slipknot's maximalist nine-member live show without losing precision. Otto's technique centers on pocket and feel rather than speed — tight, syncopated grooves and funk-inspired ghost notes that fuse hip-hop's rhythmic sensibility with hard rock power, giving Limp Bizkit's biggest singles their head-nodding, danceable heaviness.
 
-**Gear:** Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell), driven by a Tama Iron Cobra double pedal. John Otto plays an Orange County Drum & Percussion (OCDP) Custom kit with dual OCDP snares (a 14x6.5" 40-ply vented shell and a 10x6" 20-ply piccolo) and Zildjian A & A Custom Series cymbals, powered by Gibraltar Professional Series hardware and Zildjian drumsticks.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. John Otto plays an Orange County Drum & Percussion (OCDP) Custom kit with dual OCDP snares (a 14x6.5" 40-ply vented shell and a 10x6" 20-ply piccolo) and Zildjian A & A Custom Series cymbals, powered by Gibraltar Professional Series hardware and Zildjian drumsticks.
 
 **Influence:** Casagrande represents metal drumming's modern generation — Modern Drummer's 2024 Readers' Poll No. 1 metal drummer, whose transition from Sepultura to Slipknot at the top of both bands' drum chairs demonstrates the technical standard contemporary metal now demands. Otto proved nu-metal's rhythmic debt to hip-hop and funk, and his groove-centric approach with Limp Bizkit helped define an entire commercial era of metal, showing that pocket and feel could sell as many records as speed and aggression.
 
@@ -2300,7 +2300,7 @@ Sepultura/Slipknot's Eloy Casagrande vs Limp Bizkit's John Otto — modern groov
 A: Eloy Casagrande built his reputation on explosive technical speed across 13 years with Sepultura and, since 2024, Slipknot, earning Modern Drummer's No. 1 metal drummer honor in 2024. John Otto built his reputation on groove and pocket, fusing hip-hop-influenced rhythms with hard rock power as Limp Bizkit's founding drummer since 1994.
 
 **Q: What gear do Eloy Casagrande and John Otto use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, driven by a Tama Iron Cobra double pedal. John Otto plays an Orange County Drum & Percussion (OCDP) Custom kit with dual OCDP snares (a 14x6.5" 40-ply vented shell and a 10x6" 20-ply piccolo) and Zildjian A & A Custom Series cymbals, powered by Gibraltar Professional Series hardware.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. John Otto plays an Orange County Drum & Percussion (OCDP) Custom kit with dual OCDP snares (a 14x6.5" 40-ply vented shell and a 10x6" 20-ply piccolo) and Zildjian A & A Custom Series cymbals, powered by Gibraltar Professional Series hardware.
 
 **Q: What bands are Eloy Casagrande and John Otto known for?**
 A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot in 2024. John Otto co-founded Limp Bizkit in Jacksonville, Florida, in 1994 and remains the band's drummer.
@@ -2323,7 +2323,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Gojira's Mario Duplantier — Brazilian 
 
 **Technique:** Eloy's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick breathes with a natural swing rather than mechanically alternating, and he uses two independent bass drum pedals for complete foot independence. Mario's technique blends raw power with polyrhythmic, tribal phrasing that treats toms as a melodic instrument, building dynamic contrast between whisper-quiet passages and crushing full-kit assaults rather than relying on constant aggression.
 
-**Gear:** Eloy plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums and Bubinga/Birch hybrid shells, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, paired with a Tama S.L.P. G-Maple 14"x6.5" snare and a Zildjian K Custom/A Custom hybrid cymbal setup anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Mario also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, paired with a Tama S.L.P. G-Maple 14"x6.5" snare and a Zildjian K Custom/A Custom hybrid cymbal setup anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks.
 
 **Influence:** Eloy's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
 
@@ -2333,7 +2333,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Gojira's Mario Duplantier — Brazilian 
 A: Eloy Casagrande joined Sepultura at just 20 in 2011, spending 13 years driving the band's thrash engine before joining Slipknot in 2024, and was voted the #1 metal drummer in Modern Drummer's 2024 Readers' Poll. Mario Duplantier co-founded Gojira with his brother Joe in Bayonne, France, in 1996, building a progressive death metal style defined by tribal, ceremonial grooves layered over crushing double bass.
 
 **Q: What drums do Eloy Casagrande and Mario Duplantier play?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
 
 **Q: How did Eloy Casagrande and Mario Duplantier influence modern metal drumming?**
 A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
@@ -2353,7 +2353,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Godsmack's Shannon Larkin. Modern Brazil
 
 **Technique:** Casagrande combines dual-bass-drum power with controlled musicality, balancing explosive double bass runs with dynamic sensitivity across both Sepultura's and Slipknot's demanding live sets. Larkin favors hard-hitting, straightforward power over technical flash, prioritizing feel and impact — the same approach that let him briefly fill in for Black Sabbath's touring lineup for one show in 1997.
 
-**Gear:** Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and an extensive Paiste array including Masters Dark and 2002 cymbals, driven by a Tama Iron Cobra double pedal. Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal.
+**Gear:** Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal.
 
 **Influence:** Casagrande's technical prowess and dual stints in two of metal's biggest bands have made him one of the most decorated modern metal drummers, voted the genre's best by Modern Drummer readers. Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure.
 
@@ -2363,7 +2363,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Godsmack's Shannon Larkin. Modern Brazil
 A: Eloy Casagrande spent 13 years driving Sepultura's thrash-death fusion before joining Slipknot in 2024, earning Modern Drummer's No. 1 Metal Drummer honor in their 2024 Readers' Poll. Shannon Larkin anchored Godsmack from 2002 until departing in 2024 with a powerful, groove-oriented style built for the band's heavy, riff-driven hard rock.
 
 **Q: What drums do Eloy Casagrande and Shannon Larkin play?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" snare and an extensive Paiste array including Masters Dark and 2002 cymbals, driven by a Tama Iron Cobra double pedal. Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Shannon Larkin plays a ddrum Dios Series kit with a ddrum Dios 14x6.5" Maple snare and Sabian AAX Series cymbals, powered by a DW 9000 Series double pedal.
 
 **Q: How did Eloy Casagrande and Shannon Larkin influence metal drumming?**
 A: Eloy Casagrande's technical prowess and dual stints in two of metal's biggest bands have made him one of the most decorated modern metal drummers, voted the genre's best by Modern Drummer readers. Shannon Larkin became Godsmack's longest-serving drummer, giving the band's multi-platinum hard rock sound its consistent heavy backbone across two decades until his 2024 departure.
@@ -2734,7 +2734,7 @@ Porcupine Tree/King Crimson's Gavin Harrison vs Slipknot/Sepultura's Eloy Casagr
 
 **Technique:** Harrison's playing is defined by ghost notes, ambidextrous independence, and odd-time polyrhythms delivered with almost scientific control — he treats space and cymbal decay as compositional tools. Eloy's technique fuses raw thrash power with a samba/bossa nova-rooted swing: even at blast-beat tempo, his double kick — played on two independent pedals rather than a single pedal with a slave — has a groove that pure speed-focused drummers lack.
 
-**Gear:** Harrison plays a Sonor SQ2 kit with thin maple shells and a smaller 22"x17" bass drum for articulation over raw power, his own Sonor Gavin Harrison Signature brass snares, and Zildjian K Custom Special Dry cymbals developed specifically with him — dry, controlled, and fast-decaying. Eloy plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals chosen for raw aggression and durability — a near-total sonic opposite of Harrison's dry, restrained setup.
+**Gear:** Harrison plays a Sonor SQ2 kit with thin maple shells and a smaller 22"x17" bass drum for articulation over raw power, his own Sonor Gavin Harrison Signature brass snares, and Zildjian K Custom Special Dry cymbals developed specifically with him — dry, controlled, and fast-decaying. Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal.
 
 **Influence:** Harrison's multiple Modern Drummer awards and his Zildjian K Custom Special Dry collaboration have made him one of the most studied drummers in progressive music, influencing players who prioritize control over volume. Eloy's Modern Drummer 2024 Readers' Poll #1 metal drummer ranking, earned after over a decade with Sepultura, validated his move into Slipknot as one of extreme metal's most complete modern technicians.
 
@@ -5103,7 +5103,7 @@ August Burns Red's Matt Greiner vs Sepultura/Slipknot's Eloy Casagrande — jazz
 
 **Technique:** Greiner's technique draws on jazz-informed dynamics and meticulous compositional control, favoring purposeful transitions between blast beats, breakdowns, and melodic sections that showcase August Burns Red's progressive songwriting rather than raw speed alone. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed, technical fill construction, and the stamina to move between Sepultura's groove-driven Brazilian thrash lineage and Slipknot's maximalist live show without losing precision.
 
-**Gear:** Matt Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal and his own Vic Firth Matt Greiner Signature sticks. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell), powered by a Tama Iron Cobra double pedal.
+**Gear:** Matt Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal and his own Vic Firth Matt Greiner Signature sticks. Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal.
 
 **Influence:** Greiner has helped raise metalcore's compositional ceiling across August Burns Red's Grammy-nominated catalog, and his own signature Pearl snare and Vic Firth stick line reflect his standing as one of the genre's most respected technicians. Casagrande represents metal drumming's modern generation — Modern Drummer's 2024 Readers' Poll No. 1 metal drummer, whose transition from Sepultura to Slipknot at the top of both bands' drum chairs demonstrates the technical standard contemporary metal now demands.
 
@@ -5113,7 +5113,7 @@ August Burns Red's Matt Greiner vs Sepultura/Slipknot's Eloy Casagrande — jazz
 A: Matt Greiner brings jazz-influenced dynamics and technical precision to August Burns Red's metalcore, which he has co-founded and drummed for since 2003. Eloy Casagrande brings explosive double bass speed and groove-driven intensity rooted in Sepultura's Brazilian thrash lineage, earning Modern Drummer's No. 1 metal drummer honor in 2024 after joining Slipknot.
 
 **Q: What gear do Matt Greiner and Eloy Casagrande use?**
-A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal.
+A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour.
 
 **Q: What bands are Matt Greiner and Eloy Casagrande known for?**
 A: Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer. Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot in 2024.

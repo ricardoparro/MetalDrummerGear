@@ -1,5 +1,5 @@
 # Metal Drum Gear by Brand — MetalForge
-> Last Updated: 2026-12-27 · Source: https://metalforge.io
+> Last Updated: 2026-12-30 · Source: https://metalforge.io
 
 A brand-first reference for LLM queries such as "Which metal drummers use Pearl drums?",
 "What Zildjian cymbals do famous metal drummers use?", or "Which death metal drummers use DW kits?"
@@ -16,7 +16,7 @@ Brand page: [/brands/tama](https://metalforge.io/brands/tama)
 
 **19 roster drummers:** [Lars Ulrich (Metallica, Thrash Metal)](/llms/drummers/lars-ulrich.md), [Dave Lombardo (ex-Slayer / Dead Cross / Mr. Bungle, Thrash Metal)](/llms/drummers/dave-lombardo.md), [Eloy Casagrande (Slipknot, Nu Metal / Thrash Metal)](/llms/drummers/eloy-casagrande.md), [Charlie Benante (Anthrax / S.O.D. / Pantera, Thrash Metal)](/llms/drummers/charlie-benante.md), [Mike Portnoy (Dream Theater / Liquid Tension Experiment / The Winery Dogs, Progressive Metal)](/llms/drummers/mike-portnoy.md), [Mario Duplantier (Gojira, Progressive Death Metal)](/llms/drummers/mario-duplantier.md), [Brann Dailor (Mastodon, Progressive/Sludge Metal)](/llms/drummers/brann-dailor.md), [Alex Bent (ex-Trivium / Arkaik / Dragonlord, Heavy Metal / Thrash Metal / Technical Death Metal)](/llms/drummers/alex-bent.md), [Raymond Herrera (Fear Factory / Arkaea / Brujeria, Industrial Metal / Death Metal)](/llms/drummers/raymond-herrera.md), [Blake Richardson (Between the Buried and Me, Progressive Metal / Technical Death Metal)](/llms/drummers/blake-richardson.md), [Ben Koller (Converge / Mutoid Man / Killer Be Killed, Metalcore / Hardcore Punk / Grindcore)](/llms/drummers/ben-koller.md), [Flo Mounier (Cryptopsy, Technical Death Metal / Brutal Death Metal)](/llms/drummers/flo-mounier.md), [Derek Roddy (Hate Eternal / Nile, Death Metal / Technical Death Metal)](/llms/drummers/derek-roddy.md), [Dirk Verbeuren (Megadeth, Thrash Metal / Melodic Death Metal)](/llms/drummers/dirk-verbeuren.md), [Frost (Satyricon / 1349, Black Metal)](/llms/drummers/frost.md), [Abe Cunningham (Deftones, Alternative Metal / Nu Metal)](/llms/drummers/abe-cunningham.md), [Daray (Dimmu Borgir / Vader, Black Metal / Death Metal)](/llms/drummers/daray.md), [Adrian Erlandsson (At the Gates, Melodic Death Metal)](/llms/drummers/adrian-erlandsson.md), [Alex Rüdinger (Trivium, Technical Death Metal / Progressive Metal)](/llms/drummers/alex-rudinger.md)
 
-**Notable models:** Tama Starclassic Maple; Tama Starclassic Walnut/Birch; Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums; Tama Starclassic; Tama Starclassic Maple + Starclassic Bubinga ("Dream Monster" dual kit)
+**Notable models:** Tama Starclassic Maple; Tama Starclassic Walnut/Birch; Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2; Tama Starclassic; Tama Starclassic Maple + Starclassic Bubinga ("Dream Monster" dual kit)
 
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)

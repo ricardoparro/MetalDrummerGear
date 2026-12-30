@@ -6,7 +6,7 @@ country: "Cuba/USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/dave-lombardo"
 source: "https://metalforge.io"
-last_updated: "2026-12-05"
+last_updated: "2026-12-30"
 ---
 
 # Dave Lombardo — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Dave Lombardo's drum kit and gear setup. Dave Lombardo is a professional metal d
 | Country | Cuba/USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Walnut/Birch |
-| Signature snare | Tama S.L.P. 14x6.5" |
+| Snare | Tama S.L.P. 14x6.5" |
 | Sticks | Promark Dave Lombardo Signature 2Bx |
 
 ## Kit Overview
@@ -258,4 +258,4 @@ Dated brand-endorsement timeline: [Dave Lombardo's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-05 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

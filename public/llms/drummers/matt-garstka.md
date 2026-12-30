@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/matt-garstka"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-30"
 ---
 
 # Matt Garstka — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Matt Garstka's drum kit and gear setup. Matt Garstka is a professional metal dru
 | Country | USA |
 | Primary brand | DW |
 | Drum kit | DW Collector's Series |
-| Signature snare | DW Collector's Series Purpleheart |
+| Snare | DW Collector's Series Purpleheart |
 | Sticks | Vic Firth Matt Garstka Signature |
 
 ## Kit Overview
@@ -232,4 +232,4 @@ Dated brand-endorsement timeline: [Matt Garstka's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

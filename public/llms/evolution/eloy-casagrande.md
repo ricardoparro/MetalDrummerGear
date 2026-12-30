@@ -2,10 +2,10 @@
 name: "Eloy Casagrande"
 band: "Slipknot"
 page_type: "gear_evolution"
-profile_url: "https://metalforge.io/drummers/eloy-casagrande"
+profile_url: "https://metalforge.io/drummer/eloy-casagrande"
 evolution_url: "https://metalforge.io/drummers/eloy-casagrande/evolution"
 source: "https://metalforge.io"
-last_updated: "2026-06-26"
+last_updated: "2026-12-30"
 ---
 
 # Eloy Casagrande Drum Kit Evolution — Complete Timeline
@@ -24,7 +24,7 @@ See also: [Eloy Casagrande drummer profile](/llms/drummers/eloy-casagrande.md)
 Eloy Casagrande joined Sepultura in 2011 at just 20 years old — one of the most remarkable early-career signings in metal history. A teenager stepping into a band with a 25-year legacy and a catalog including Chaos A.D. and Roots demanded immediate professional-grade performance. His Tama endorsement began with the band, giving him the reliable foundation needed for his first years of sustained international touring — and he was already a Paiste artist, having signed with the cymbal brand in 2005 at age 17.
 
 - **Drums:** Tama Starclassic Bubinga — 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — bright, cutting attack for Sepultura's thrash/groove metal material
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
 - **Hardware:** Tama Iron Cobra Double Pedal (chain-drive for controlled aggression)
 - **Sticks:** Promark hickory (standard, early endorsement period)
@@ -47,7 +47,7 @@ Eloy Casagrande joined Sepultura in 2011 at just 20 years old — one of the mos
 The era where Eloy Casagrande fully came into his own as a defining drummer of the modern metal generation. Machine Messiah (2017) showcased a dramatically more sophisticated musical palette — combining Sepultura's Brazilian rhythmic identity with progressive metal structures. Quadra (2020) — a conceptual double album exploring Jungian psychology — is considered the high-water mark of his Sepultura work: technically demanding, dynamically varied, and musically ambitious. His setup expanded significantly to match these compositional ambitions.
 
 - **Drums:** Tama Starclassic Bubinga — 22" kick, 8"/10"/12"/14"/16" toms *(upgrade — expanded configuration for broader tonal palette across Quadra's varied dynamics from acoustic passages to full brutality)*
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) *(continued — consistent snare choice across entire Sepultura tenure)*
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — 14" hi-hats, 16"/18"/19" crashes, 21" ride, 18" China *(upgrade — expanded setup for Quadra's dynamic range)*
 - **Hardware:** Tama Iron Cobra Double Pedal *(continued — proven double bass performance for the album's technical demands)*
 - **Sticks:** Promark hickory
@@ -71,8 +71,8 @@ The era where Eloy Casagrande fully came into his own as a defining drummer of t
 
 The most dramatic transition in recent metal drumming history. In 2024, Eloy Casagrande joined Slipknot — replacing Jay Weinberg and stepping into one of the most high-profile drum roles in all of heavy music. The move from Sepultura's underground credibility to Slipknot's stadium-scale productions represents a seismic shift, but Eloy maintained his existing endorsements rather than switching brands: his current setup still runs Tama drums, Paiste cymbals, and Evans heads, now scaled for the demands of performing in front of tens of thousands.
 
-- **Drums:** Tama Starclassic Bubinga (dual bass drum configuration) — 22"×16" & 24"×14" bass drums, 10", 12", 13" toms, 16" & 18" floor toms *(upgrade — expanded dual-kick setup for stadium-level dynamics)*
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) *(continued — the snare that has followed Eloy from Sepultura to Slipknot)*
+- **Drums:** Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
+- **Snare:** [Beatit’s May 2024 tour report](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/) lists a 14 × 5.5-inch Bell Brass. [TAMA’s kit diagram](https://www.tama.com/usa/artists/detail/913.html) lists the 14 × 6-inch PBB146 and 14 × 6.5-inch BB156.
 - **Cymbals:** Paiste (expanded configuration) — 15" Masters Dark hi-hats, 20" Masters Dark ride, dual 20" 602 crashes, 10" Rude splash, 20" Masters Dark crash, 20" 2002 Heavy ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong *(upgrade — expanded to cover the full dynamic range of Slipknot's catalog)*
 - **Hardware:** Tama Iron Cobra Double Pedal *(continued — absolute reliability required for Slipknot's production scale)*
 - **Sticks:** Promark Eloy Casagrande Signature *(signature — custom model launched to coincide with the Slipknot chapter)*
@@ -103,7 +103,7 @@ The most dramatic transition in recent metal drumming history. In 2024, Eloy Cas
 ## Gear Brand Partnerships Timeline
 
 - **Tama Starclassic Bubinga** — 2011–present (consistent drum partnership across entire career)
-- **Tama Bell Brass Snare (BB146)** — 2011–present (consistent across entire career)
+- **Slipknot snares** — [Beatit’s May 2024 tour report](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/) lists a 14 × 5.5-inch Bell Brass. [TAMA’s kit diagram](https://www.tama.com/usa/artists/detail/913.html) lists the 14 × 6-inch PBB146 and 14 × 6.5-inch BB156.
 - **Tama Iron Cobra** — 2011–present (consistent double pedal choice)
 - **Paiste Cymbals** — 2005–present (signed as a Paiste artist at 17, six years before joining Sepultura; full career cymbal partnership)
 - **Evans Heads** — 2011–present (consistent head preference)
@@ -116,13 +116,13 @@ The most dramatic transition in recent metal drumming history. In 2024, Eloy Cas
 ## FAQ
 
 **Q: What drum kit does Eloy Casagrande use with Slipknot?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with Slipknot — a dual bass drum configuration with 22"×16" and 24"×14" bass drums, 10", 12", 13" toms and 16" and 18" floor toms. He continues his long-standing Tama endorsement from his Sepultura years, with the dual-kick setup representing an upgrade to match Slipknot's stadium productions.
+A: The 2024 Slipknot kit was a Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
 
 **Q: When did Eloy Casagrande join Slipknot?**
 A: Eloy Casagrande joined Slipknot in 2024, replacing Jay Weinberg as the band's drummer. He made his first live appearances with Slipknot on their 2024 world tour and at Knotfest events, becoming the band's first non-American drummer in a core lineup role.
 
 **Q: What kit did Eloy Casagrande use with Sepultura?**
-A: During his Sepultura tenure (2011–2022), Eloy played a Tama Starclassic Bubinga kit, expanding the configuration over the years to suit increasingly dynamic material like Quadra (2020). He used a Tama Bell Brass snare and Paiste cymbals throughout, with the Tama Iron Cobra double pedal across the entire tenure.
+A: Casagrande played Tama drums and Paiste cymbals during his time with Sepultura from 2011 to 2024. The exact snare model on each recording remains unconfirmed.
 
 **Q: What cymbals does Eloy Casagrande use?**
 A: Eloy Casagrande has been a Paiste cymbal artist since 2005 — six years before even joining Sepultura — and has carried the partnership through his entire Sepultura and Slipknot career. His current Slipknot setup includes an expanded Paiste configuration covering Masters Dark and 2002 series cymbals, hi-hats, multiple crashes, two rides, China, splash, and a symphonic gong to cover the full dynamic range of the band's catalog.

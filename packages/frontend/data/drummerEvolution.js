@@ -5678,9 +5678,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           snare: {
-            item: 'Tama Bell Brass 14"×5.5" (BB146)',
-            details: 'Bell brass shell for a bright, cutting attack',
-            notes: 'Sharp, explosive snare response suited to Sepultura\'s fast, aggressive material.',
+            item: 'Snare model unconfirmed',
+            details: 'Exact dimensions unknown for this period',
+            notes: 'The available Slipknot kit listings cover a later period. A Sepultura session or tour source is needed for a model credit.',
             change: null,
           },
           cymbals: {
@@ -5744,9 +5744,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
-            item: 'Tama Bell Brass 14"×5.5" (BB146)',
-            details: 'Continued Bell Brass preference',
-            notes: 'Consistent snare choice across the entire Sepultura tenure.',
+            item: 'Snare model unconfirmed',
+            details: 'Exact dimensions unknown for this period',
+            notes: 'The available Slipknot kit listings cover a later period. A Sepultura session or tour source is needed for a model credit.',
             change: null,
           },
           cymbals: {
@@ -5812,15 +5812,15 @@ export const DRUMMER_EVOLUTION = {
         gear: {
           drums: {
             item: 'Tama Starclassic Bubinga',
-            details: 'Dual bass drum config: 22"x16" & 24"x14" bass drums, 10", 12", 13" toms, 16" & 18" floor toms',
-            notes: 'Massive dual-bass-drum Starclassic Bubinga setup built for the extreme dynamics of both his Sepultura years and the Slipknot chair.',
+            details: 'Two 22 × 16-inch and two 24 × 14-inch kicks, 10, 12 and 13-inch toms, 16 and 18-inch floor toms',
+            notes: 'The 2024 anniversary tour report and TAMA’s diagram agree on the sizes of all four bass drums.',
             change: CHANGE_TYPES.UPGRADE,
           },
           snare: {
-            item: 'Tama Bell Brass 14"x5.5" (BB146)',
-            details: 'Bell brass shell for a bright, cutting attack',
-            notes: 'Centerpiece snare chosen to cut through Slipknot\'s dense arena mix.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Tama Bell Brass 14 × 5.5 inches (May 2024)',
+            details: 'Beatit reported a 5.5-inch depth for the anniversary tour.',
+            notes: 'TAMA lists two 14-inch snares on its artist page, a 6-inch-deep PBB146 and a 6.5-inch-deep BB156. The diagram gives no date for those models.',
+            change: null,
           },
           cymbals: {
             item: 'Paiste',
@@ -5870,6 +5870,8 @@ export const DRUMMER_EVOLUTION = {
         ],
 
         evidence: [
+          { label: 'Beatit · 2024 anniversary tour', url: 'https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/' },
+          { label: 'TAMA · Casagrande’s Slipknot kit', url: 'https://www.tama.com/usa/artists/detail/913.html' },
           {
             label: 'Drumming News Network (November 4, 2024) — English write-up of Eloy Casagrande\'s post-Knotfest Brazil interview with the Braba channel: signature stick in development with Promark, 15" 602 Modern Essentials hi-hats',
             url: 'https://www.drummingnewsnetwork.com/the-devil-inthe-details-slipknots-eloy-casagrande-talks-setup-signature-gear-and-joey-jordison-in-exclusive-interview/',

@@ -1,6 +1,6 @@
 # Nick Menza Drum Kit & Gear Setup — Megadeth Complete Guide
 
-> Complete breakdown of Nick Menza's drum kit and gear with Megadeth. Pearl Masters kit, Zildjian cymbals, Tama Iron Cobra pedals — the full gear guide for thrash metal's most musical drummer across Rust in Peace, Countdown to Extinction, and Youthanasia.
+> Trace Nick Menza’s Megadeth drum gear, including the eight-piece Pearl kit he used in early pre-production for The System Has Failed.
 
 **Type:** Kit Breakdown
 **Drummer(s):** [Nick Menza](/llms/drummers/nick-menza.md)
@@ -18,6 +18,12 @@ Menza joined Megadeth in 1989 as drum tech, then transitioned to the drum chair 
 Menza was fired from Megadeth in 1998 following a knee surgery and subsequent recovery concerns. He played with various projects in subsequent years, including his jazz-fusion band OHM, before rejoining Megadeth for the 2004 reunion and attempting further reunions in the following decade. Tragically, Nick Menza collapsed on stage and died in May 2016 at age 51 while performing with OHM in Los Angeles — a loss that robbed metal of one of its most creative rhythmic voices.
 
 This article covers Nick Menza's complete drum gear across his Megadeth career: the Pearl Masters kit, the Zildjian cymbal setup, the Tama Iron Cobra pedals, and how each piece of gear contributed to the iconic thrash recordings that define his legacy.
+
+## Where Menza’s eight-piece Pearl kit went next
+
+A 2007 Megadeth auction traced one eight-piece Pearl kit from Nick Menza to Shawn Drover. Dave Mustaine owned it. Menza used it in early pre-production for The System Has Failed, and Drover later took it on tour. The listing documents rehearsals and touring, leaving the drum configuration on the finished record a separate question.
+
+- [Blabbermouth · Megadeth auction, 2007](https://blabbermouth.net/news/megadeth-drum-kit-used-by-nick-menza-shawn-drover-being-auctioned/)
 
 ## Gear Breakdown
 
@@ -136,4 +142,4 @@ A: Nick Menza's jazz education — he was the son of jazz saxophonist Don Menza 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

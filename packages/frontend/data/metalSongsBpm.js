@@ -314,8 +314,8 @@ export const metalSongs = [
   { id: 214, slug: "messe-noire", song: "Messe Noire", band: "Behemoth", album: "The Satanist", year: 2014, bpm: 165, genre: "blackened-death-metal", drummer: "inferno", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
   { id: 215, slug: "fear-and-loathing", song: "Fear and Loathing", band: "Dimmu Borgir", album: "Puritanical Euphoric Misanthropia", year: 2001, bpm: 175, genre: "symphonic-black-metal", drummer: "nick-barker", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
   { id: 216, slug: "the-grand-conjuration", song: "The Grand Conjuration", band: "Opeth", album: "Ghost Reveries", year: 2005, bpm: 145, genre: "progressive-death-metal", drummer: "martin-lopez", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
-  { id: 217, slug: "bleak", song: "Bleak", band: "Opeth", album: "Still Life", year: 1999, bpm: 100, genre: "progressive-death-metal", drummer: "martin-lopez", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
-  { id: 218, slug: "dead-embryonic-cells", song: "Dead Embryonic Cells", band: "Sepultura", album: "Chaos A.D.", year: 1993, bpm: 140, genre: "groove-metal", drummer: "igor-cavalera", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
+  { id: 217, slug: "bleak", song: "Bleak", band: "Opeth", album: "Blackwater Park", year: 2001, bpm: 100, genre: "progressive-death-metal", drummer: "martin-lopez", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
+  { id: 218, slug: "dead-embryonic-cells", song: "Dead Embryonic Cells", band: "Sepultura", album: "Arise", year: 1991, bpm: 140, genre: "groove-metal", drummer: "igor-cavalera", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
   { id: 219, slug: "beneath-the-remains", song: "Beneath the Remains", band: "Sepultura", album: "Beneath the Remains", year: 1989, bpm: 200, genre: "thrash-metal", drummer: "igor-cavalera", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
   { id: 220, slug: "prison-song", song: "Prison Song", band: "System of a Down", album: "Toxicity", year: 2001, bpm: 140, genre: "nu-metal", drummer: "john-dolmayan", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
   { id: 221, slug: "suite-pee", song: "Suite-Pee", band: "System of a Down", album: "System of a Down", year: 1998, bpm: 165, genre: "nu-metal", drummer: "john-dolmayan", source: "tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cross-checked against the recording" },
@@ -610,6 +610,10 @@ function _findLickForSong(song) {
 /** Minimum number of richness criteria (of 4) a roster song must clear to earn a /songs/<slug> page. */
 export const SONG_PAGE_MIN_CRITERIA = 2;
 
+// Correcting the parent album’s artist link can satisfy a second signal.
+// These previously unlisted pages still need individual editorial review.
+const pendingSongReviews = new Set(['blackwater-park', 'bleak', 'symbolic']);
+
 /**
  * Content-richness gate for a single song (epic #4758 binding rule 4 /
  * issue #4761): a song only qualifies for a /songs/<slug> page if its
@@ -656,7 +660,7 @@ export function getSongPageGate(song, albumArticlesList = []) {
     video,
     notableFact,
     criteriaCount,
-    qualifies: inRoster && criteriaCount >= SONG_PAGE_MIN_CRITERIA,
+    qualifies: inRoster && criteriaCount >= SONG_PAGE_MIN_CRITERIA && !pendingSongReviews.has(song.slug),
   };
 }
 

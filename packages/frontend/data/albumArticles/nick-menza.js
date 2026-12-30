@@ -642,10 +642,20 @@ export const articles = {
     "country": "USA",
     "isAlbumArticle": true,
     "datePublished": "2026-06-19",
-    "dateModified": "2026-06-19",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Nick Menza Drum Kit & Gear Setup — Megadeth Complete Guide",
-    "description": "Complete breakdown of Nick Menza's drum kit and gear with Megadeth. Pearl Masters kit, Zildjian cymbals, Tama Iron Cobra pedals — the full gear guide for thrash metal's most musical drummer across Rust in Peace, Countdown to Extinction, and Youthanasia.",
+    "description": "Trace Nick Menza’s Megadeth drum gear, including the eight-piece Pearl kit he used in early pre-production for The System Has Failed.",
+    "setupNote": {
+      "heading": "Where Menza’s eight-piece Pearl kit went next",
+      "text": "A 2007 Megadeth auction traced one eight-piece Pearl kit from Nick Menza to Shawn Drover. Dave Mustaine owned it. Menza used it in early pre-production for The System Has Failed, and Drover later took it on tour. The listing documents rehearsals and touring, leaving the drum configuration on the finished record a separate question.",
+      "sources": [
+        {
+          "label": "Blabbermouth · Megadeth auction, 2007",
+          "url": "https://blabbermouth.net/news/megadeth-drum-kit-used-by-nick-menza-shawn-drover-being-auctioned/"
+        }
+      ]
+    },
     "seoKeywords": [
       "nick menza drum setup",
       "nick menza drum kit",

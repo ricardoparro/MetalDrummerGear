@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/alex-bent"
 source: "https://metalforge.io"
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 ---
 
 # Alex Bent — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Alex Bent's drum kit and gear setup. Alex Bent is a professional metal drummer b
 | Country | USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Maple |
-| Signature snare | Tama Starclassic Maple 14x5" |
+| Snare | Tama Starclassic Maple 14x5" |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -240,4 +240,4 @@ Dated brand-endorsement timeline: [Alex Bent's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

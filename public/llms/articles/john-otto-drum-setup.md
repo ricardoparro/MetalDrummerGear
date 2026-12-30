@@ -1,6 +1,6 @@
 # John Otto's Drum Setup — Limp Bizkit's Complete Drum Kit Guide
 
-> Complete gear breakdown for John Otto of Limp Bizkit. Drum kit, cymbal setup, and the nu-metal/rock drumming approach behind Significant Other and Chocolate Starfish.
+> John Otto’s Limp Bizkit kit combines Orange County drums, Zildjian cymbals and Remo heads. Explore his touring setup and choice of snare-side head.
 
 **Type:** Kit Breakdown
 **Drummer(s):** [John Otto](/llms/drummers/john-otto.md)
@@ -16,6 +16,13 @@ What separates Otto from other nu-metal drummers is his formal jazz background. 
 The results are audible on Limp Bizkit's most celebrated records. *Significant Other* (1999) — which sold over seven million copies in the United States alone — showcases Otto's ability to lock a hip-hop groove into metal-weight riffing, producing the rhythmic tension that made tracks like "Nookie," "Break Stuff," and "N 2 Gether Now" radio-dominant while still feeling aggressive live. *Chocolate Starfish and the Hot Dog Flavored Water* (2000), which debuted at #1 on the Billboard 200, pushed the template further — Otto holding together an album that opened at the top of the charts worldwide.
 
 Limp Bizkit's 2024 reunion touring and 2021's *Still Sucks* album demonstrated that the band's audience is substantial and growing again, bringing Otto's groove-centered nu-metal drumming back into mainstream visibility. This article covers every major component of his setup: the OCDP kit, the Zildjian cymbal selection, Gibraltar hardware, and the technique behind the sound.
+
+## John Otto’s drumheads and touring gear
+
+Remo lists Emperor Clear heads and an Ambassador Hazy snare-side head for John Otto. The snare-side head sits underneath the drum, against the wires. His profile also identifies Orange County drums, Zildjian cymbals and sticks, and Gibraltar hardware. For a look at his stage setup, Modern Drummer visited Otto on Limp Bizkit’s 2024 Loserville tour.
+
+- [Remo · John Otto’s equipment](https://remo.com/profile/john-otto)
+- [Modern Drummer · Loserville tour, 2024](https://www.moderndrummer.com/2024/10/john-otto-limp-bizkit-modern-drummer-podcast-with-david-frangioni-16/)
 
 ## Gear Breakdown
 
@@ -131,4 +138,4 @@ A: John Otto has drummed on every Limp Bizkit studio album — Three Dollar Bill
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

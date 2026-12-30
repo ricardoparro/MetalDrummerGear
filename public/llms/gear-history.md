@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-28 · 71 drummers covered
+> Last updated: 2026-12-30 · 71 drummers covered
 
 ---
 
@@ -886,7 +886,7 @@ Eloy Casagrande's 2017 Sepultura setup from Machine Messiah — the album that c
 ### Sepultura Debut Era (2011–2016)
 
 - **Kit:** Tama Starclassic Bubinga — 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — bright, cutting attack
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
 - **Original setup cost (2011):** ~$8,000
 - **Inflation-adjusted to 2026:** ~$12,000
@@ -894,18 +894,18 @@ Eloy Casagrande's 2017 Sepultura setup from Machine Messiah — the album that c
 ### Machine Messiah / Quadra Era (2017–2022)
 
 - **Kit:** Tama Starclassic Bubinga — expanded configuration; 22" kick, 8"/10"/12"/14"/16" toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — consistent across the entire Sepultura tenure
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — expanded setup; 14" hi-hats, 16"/18"/19" crashes, 21" ride, 18" China
 - **Original setup cost (2017):** ~$14,000
 - **Inflation-adjusted to 2026:** ~$16,000
 
 ### Slipknot Era (2024–present)
 
-- **Kit:** Tama Starclassic Bubinga — dual bass drum configuration; 22"×16" & 24"×14" bass drums, 10", 12", 13" toms, 16" and 18" floor toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — the snare that has followed Eloy from Sepultura to Slipknot
+- **Kit:** Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
+- **Snare:** [Beatit’s May 2024 tour report](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/) lists a 14 × 5.5-inch Bell Brass. [TAMA’s kit diagram](https://www.tama.com/usa/artists/detail/913.html) lists the 14 × 6-inch PBB146 and 14 × 6.5-inch BB156.
 - **Cymbals:** Paiste — expanded ~10-piece setup upgraded from his Sepultura configuration; 15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20"x2 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong
 - **Original setup cost (2024):** ~$25,000
-- **Notable:** Casagrande left Sepultura in February 2024 and was announced as Slipknot's new drummer, officially confirmed May 1, 2024, replacing Jay Weinberg. Rather than switching brands for the new chair, he maintained his existing Tama, Paiste, and Evans endorsements — continuing with the Tama Starclassic Bubinga kit (now in a dual bass drum configuration) and expanding his Paiste cymbal setup from the six-piece array he used throughout his Sepultura tenure to a roughly ten-piece setup for Slipknot's stadium-scale productions.
+- **Notable:** Casagrande took a white Starclassic Bubinga kit on the 2024 anniversary tour.
 
 **Price Evolution:**
 - 2017: $4,124 (Original Purchase) — Machine Messiah recording

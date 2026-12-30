@@ -210,7 +210,7 @@ A: "Dirty Women" is the closing track on *Technical Ecstasy* (1976), Black Sabba
 
 ## Never Say Die! (1978)
 
-Sessions for *Never Say Die!* began in the winter of 1977–78 at Sounds Interchange Studios in Toronto — a famously difficult stretch for the band — before finishing at Criteria Studios in Miami. Released in September 1978, it was Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he stayed on for *Heaven and Hell* (1980) with Ronnie James Dio, then left during its tour and was replaced by Vinny Appice. Ward's gear stayed the same Ludwig kit and Paiste 2002 cymbals used on *Technical Ecstasy* and *Sabotage*, and he sang lead vocals again on the closing track, "Swinging the Chain."
+Sessions for *Never Say Die!* began in the winter of 1977–78 at Sounds Interchange Studios in Toronto — a famously difficult stretch for the band. Released in September 1978, it was Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he stayed on for *Heaven and Hell* (1980) with Ronnie James Dio, then left during its tour and was replaced by Vinny Appice. Ward's gear stayed the same Ludwig kit and Paiste 2002 cymbals used on *Technical Ecstasy* and *Sabotage*, and he sang lead vocals again on the closing track, "Swinging the Chain."
 
 **Q: What was Bill Ward's last studio album with Black Sabbath before he left?**
 

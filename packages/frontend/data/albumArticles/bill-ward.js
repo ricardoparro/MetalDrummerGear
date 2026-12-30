@@ -1623,11 +1623,11 @@ export const articles = {
     "year": 1978,
     "genre": "Heavy Metal / Hard Rock / Jazz Rock",
     "label": "Vertigo Records",
-    "studio": "Sounds Interchange Studios, Toronto (mixed at Criteria Studios, Miami)",
+    "studio": "Sounds Interchange Studios, Toronto",
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-07-02",
-    "dateModified": "2026-07-02",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's 'Never Say Die!' (1978)",
     "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
@@ -1641,9 +1641,9 @@ export const articles = {
     "ogImage": "/images/albums/never-say-die-drums.webp",
     "intro": {
       "title": "A Difficult Toronto Winter and the End of an Era",
-      "content": "Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, a demanding rehearsal schedule at a converted hockey arena, and mounting personal and creative tensions within the band. The record was finished and mixed at the more familiar surroundings of Criteria Studios in Miami, where the band had recorded *Technical Ecstasy* two years earlier.\n\n*Never Say Die!*, released in September 1978, would be Bill Ward's last studio album with Black Sabbath's original lineup. He stayed on for *Heaven and Hell* (1980), the first album with Ronnie James Dio, then left during its 1980 tour and was replaced by Vinny Appice — closing out a run that began with the band's self-titled 1970 debut. Fittingly, the album gave Ward a second turn at the microphone, singing lead vocals on the jazz-inflected closer \"Swinging the Chain,\" echoing the vocal spotlight he'd had on *Technical Ecstasy*'s \"It's Alright.\"\n\nThis article covers the Ludwig kit and Zildjian cymbal setup Ward used across his final album with the classic Ozzy-era lineup — gear that stayed remarkably consistent even as the band's sound stretched toward jazz-rock textures and, on \"Breakout,\" a horn section.",
+      "content": "Black Sabbath began work on *Never Say Die!* in the winter of 1977–78 at Sounds Interchange Studios in Toronto, Canada — sessions remembered as some of the most difficult of the band's career, hampered by freezing weather, morning rehearsals in an unheated cinema followed by night-time recording, and mounting personal and creative tensions within the band.\n\n*Never Say Die!*, released in September 1978, would be Bill Ward's last studio album with Black Sabbath's original lineup. He stayed on for *Heaven and Hell* (1980), the first album with Ronnie James Dio, then left during its 1980 tour and was replaced by Vinny Appice — closing out a run that began with the band's self-titled 1970 debut. Fittingly, the album gave Ward a second turn at the microphone, singing lead vocals on the jazz-inflected closer \"Swinging the Chain,\" echoing the vocal spotlight he'd had on *Technical Ecstasy*'s \"It's Alright.\"\n\nThis article covers the Ludwig kit and Zildjian cymbal setup Ward used across his final album with the classic Ozzy-era lineup — gear that stayed remarkably consistent even as the band's sound stretched toward jazz-rock textures and, on \"Breakout,\" a horn section.",
       "keyPoints": [
-        "Recording began at Sounds Interchange Studios in Toronto during a famously difficult winter, finishing at Criteria Studios in Miami",
+        "Recorded at Sounds Interchange Studios in Toronto during a famously difficult winter",
         "Bill Ward's last studio album with Black Sabbath's original Ozzy-era lineup; he played one more, Heaven and Hell (1980), before Vinny Appice replaced him on tour",
         "Ward sings lead vocals on the closing track, \"Swinging the Chain\"",
         "\"Breakout\" adds a horn section, the most overt jazz-rock detour of the band's original run"
@@ -1895,7 +1895,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-02",
-          "dateModified": "2026-07-02"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",

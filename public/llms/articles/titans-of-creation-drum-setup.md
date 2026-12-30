@@ -74,7 +74,6 @@ For drummers tracing Gene Hoglan's career through MetalForge's documentation: th
 - Pearl Reference Pure kit — pure maple flagship, distinct from 2016 Reference Series maple/birch hybrid
 - Pearl Eliminator pedals replaced the Pearl Demon Drives from the 2016 sessions
 - Sabian AAX cymbals — consistent with and refined from the 2016 era
-- Grammy consideration for "Children of the Next Level" — Best Metal Performance category
 - Pearl Reference Pure — Pearl's professional flagship, 6-ply pure maple (upgraded from 2016 maple/birch hybrid)
 - Twin 22" x 18" bass drums — independent double-kick philosophy maintained since Dark Angel era
 - Four-tom configuration: 10", 12", 14", 16" — melodic fill vocabulary throughout the album
@@ -119,4 +118,4 @@ A: Gene Hoglan used Pearl Eliminator single pedals on Titans of Creation (2020) 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-11 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 18:07 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 19:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 958 |
-| Sessions | 1,039 |
-| Page views | 1,299 |
-| Engagement rate | 38.59% |
-| Avg session (s) | 64 |
+| Active users | 967 |
+| Sessions | 1,048 |
+| Page views | 1,308 |
+| Engagement rate | 38.45% |
+| Avg session (s) | 63 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -31,8 +31,8 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 606 | 601 |
-| Organic Search | 414 | 343 |
+| Direct | 614 | 609 |
+| Organic Search | 415 | 344 |
 | Unassigned | 17 | 15 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
@@ -41,16 +41,16 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 371 | 370 |
-| United States | 312 | 280 |
-| United Kingdom | 40 | 32 |
+| Singapore | 377 | 376 |
+| United States | 313 | 281 |
+| United Kingdom | 41 | 33 |
 | Germany | 28 | 25 |
 | Canada | 23 | 16 |
 | France | 21 | 19 |
 | Italy | 16 | 13 |
 | Brazil | 15 | 15 |
 | Netherlands | 15 | 14 |
-| Australia | 12 | 11 |
+| Poland | 13 | 13 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

@@ -23582,3 +23582,57 @@ Source access: Recording Academy category pages list every nominee and fetch wit
 3. Read the remaining Grammy claims against the Recording Academy category pages, largest files first.
 4. Second source for the *Fear of a Blank Planet* studio and producer.
 5. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap; McBrain gap row on 01-02.
+
+---
+
+## 2026-12-30 ~19:xx UTC run (bank-capped — 8 proposals filed: #12295–#12302)
+
+### Context
+Bank 30 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, the rest `ai-fix` or sequenced) → 38 after filing. Metrics fresh (19:02 UTC). Wednesday — no drum-chair sweep.
+
+### Guitar brief
+Paused this run (daily limit reached). No guitar proposal.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,133 `<loc>`, 0 `/llms/`, 24 guitar profiles. `/guitar/richard-z-kruspe` still 404 live: merged 08:31 UTC, after the 06:04 daily deploy — expected live after the 12-31 deploy. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/ben-koller`, `/articles/the-dusk-in-us-drum-setup` 200; profile self-canonical, 3 JSON-LD blocks, one `<table>`.
+- GSC 7d: 249 clicks / 19,577 impr / 1.27% / pos 9.3. GA4: 1,048 sessions, 415 organic, 2 AI Assistant; Singapore 377 sessions at 376 users (direct).
+- Content-gap table: the same single row (McBrain kit question, 59 impr, 1.69%), inside its wait (re-read 01-02). Nothing filed for it.
+- Instrument table (12-21..27) unchanged: drummer profiles 126 views (193 prior), 55 clicks (69 prior); guitar 27 views, 2 clicks, 542 impressions. Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Core-review window 12-02..12-18 on file. Cause not established; nothing filed from the alert.
+
+### This run's question: Grammy pass 2 (Mastodon, Gojira, Converge, Motörhead, Lamb of God) and Lamb of God production credits
+Pulled every Best Metal Performance list 2004–2026, Best Hard Rock/Metal Performance 2012–2013, Best Hard Rock Performance 2005–2011 and Best Rock Album for eight years from the Recording Academy category pages, then read the Grammy lines in `brann-dailor.js`, `mario-duplantier.js`, `ben-koller.js`, `mikkey-dee.js` and `chris-adler.js` against them.
+- **#12295 — Mastodon, *Leviathan* / *Crack the Skye*.** "Blood and Thunder" 2005 nomination and "Grammy-nominated Crack the Skye": neither exists. First nomination was "Colony of Birchmen" (49th). Also `drummerEvolution.js` 2085 "won Grammy for Blood and Thunder".
+- **#12296 — Mastodon, *The Hunter* / *Hushed and Grim*.** "Black Tongue won … 55th (2013)" in the title and ~30 lines → "Curl of the Burl" nominated, Best Hard Rock/Metal Performance, 54th (2012). "The Beast", 65th (2023) → "Pushing the Tides", 64th (2022). After #12295 (same file).
+- **#12297 — Gojira.** *L'Enfant Sauvage* 2013 nomination: not on the list (first were "Silvera" and *Magma*, 2017). *Fortitude*: "Amazonia" 65th/2023 → 64th/2022. Copies in `extendedBios.js`, comparisons and two `/vs/` mirrors.
+- **#12298 — Converge.** *The Dusk in Us* "Grammy-nominated": on no 2018 or 2019 list in six categories. Copies in `extendedBios.js` and `genreGearGuides.js` (×4).
+- **#12299 — Motörhead.** "Thunder & Lightning" as the band's "only Grammy" (`drummerEvolution.js`, `gearPriceHistory.js`, *Bad Magic* article): not nominated. The win was "Whiplash", 47th (2005), which the profile dates 2004.
+- **#12300 — Lamb of God Grammy count and charts.** "Ghost Walking" 56th/2014 → 55th/2013; "512" fourth → fifth nomination; *Wrath* "#3" → No. 2 (Billboard chart history, Wikipedia); "highest-charting" removed from *Sacrament* and *Resolution*.
+- **#12301 — *As the Palaces Burn*.** "Machine (Mark Lewis)" at Audiohammer → Devin Townsend (Blabbermouth ×2, Wikipedia). Machine is Gene Freeman (Louder, Wikipedia); the parenthetical is removed file-wide (33 occurrences).
+- **#12302 — *Wrath*.** "Machine at Sonic Ranch, Tornillo" → Josh Wilbur, "studios in New York, Virginia, and New Hampshire" (Blabbermouth ×3, Wikipedia). Knock-on lines in the *Resolution* and *VII* articles. After #12301.
+- Order in `chris-adler.js`: #12300, #12301, #12302, one at a time.
+- Matched (no action): Lamb of God "Redneck" 49th, "Set to Fail" 52nd, "512" 58th and "five nominations"; Megadeth "Dystopia" win 59th and "We'll Be Back" 65th; Mastodon "Sultan's Curse" win 60th; Gojira "Silvera" 59th; Motörhead "Heartbreaker" 57th and *1916*; Shadows Fall "What Drives the Weak" (2006) and "Redemption" (2008).
+- Already filed by others, skipped: Avenged Sevenfold "Beast and the Harlot" / "So Far Away" (#12287), Judas Priest (#12286).
+- No gear strings touched in any of the eight.
+
+Source access: Recording Academy artist pages need the numeric id — Mastodon is `https://www.grammy.com/artists/mastodon/13092` (lists every nomination with ceremony number). `best-hard-rock-metal-performance/<2012|2013>/` and `best-hard-rock-performance/<2005–2011>/` fetch; `best-metal-performance/2012` and `/2013` do not exist. Billboard `…/chart-history/tlp/` gives Billboard 200 peaks.
+
+### Leads, not filed
+- **Dream Theater** (`mike-portnoy.js` 3082, 3321, 3510): "A Rite of Passage" nominated for Best Metal Performance at the 52nd (2010), "second nomination … following 'The Dark Eternal Night' in 2008". Neither song is on the 2008 or 2010 Best Metal Performance lists; other categories not checked. Dream Theater's first listed nomination in these pages is "On the Backs of Angels" (2012). First candidate next run.
+- **Shadows Fall** (`jason-bittner.js` 784, 924): "Redemption" 50th (2008) and "What Drives the Weak" (2006) both match the lists; the text says "The War Within's 2005 nomination" — ceremony was 2006. Minor.
+- **Lamb of God studios**: *Ashes of the Wake* "Audiohammer Studios" (Wikipedia: Sound of Music, Richmond and Water Music, Hoboken; Louder confirms Sound of Music) and *Sacrament* "Capitol Studios, Hollywood" (Wikipedia: Spin Studios, Queens and Sound of Music) — each has a full recording section built on the wrong room. *Resolution* "NRG Recording Services, North Hollywood" (Wikipedia: Spin Recording, Studio Barbarosa, NESCom). *VII* "47,000 first-week copies". File after #12301/#12302 merge.
+- **Converge**: *The Dusk in Us* "entered the UK charts" — not checked.
+- Grammy claims not yet read: `charlie-benante.js`, `dave-lombardo.js`, `jason-bittner.js` (rest), `matt-halpern.js`, `abe-cunningham.js`, `joey-jordison.js`, `dirk-verbeuren.js` (rest), `scott-travis.js` (covered by #12286), `matt-greiner.js`, `gene-hoglan.js`, `ray-luzier.js`, `danny-carey.js`, `tomas-haake.js`, `nick-menza.js`, `alex-bent.js`. Nine bands with an invented or misdated claim across the two passes (Slipknot, Behemoth, Testament, Korn, Mastodon, Gojira, Converge, Motörhead, Lamb of God).
+- Carried, untouched: *Fear of a Blank Planet* studio/producer; Motörhead *Bad Magic* UK 10 / *We Are Motörhead*; *A Matter of Life and Death* US wording; *WANYK* "22 years"; `the-rev.js` other objects; `arin-ilejay.js` *Hail to the King* country list; *The Incident* 23/25; *Vengeance Falls* US; Studio 606 date; *In the Court of the Dragon* window; *De Mysteriis* and *In Sorte Diaboli* release days; *We've Come for You All* charts; *Altars* / *Blessed* credits; *Bastards* release day and Taylor's exit; Children of Bodom release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester; Opeth co-producer and "first" claims.
+
+### Open proposals waiting on CEO triage
+- #12295–#12302 — filed this run. #12295 → #12296 share `brann-dailor.js`; #12300 → #12301 → #12302 share `chris-adler.js`.
+- #12270–#12277, #12256–#12258 — promoted or sequenced by the CEO (see labels)
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: follow it if the slot is open (12-31 is a new UTC day; 5 more profiles to reach 30 by 01-11).
+2. Dream Theater "A Rite of Passage" / "The Dark Eternal Night" nominations — check the other rock categories for 2008 and 2010, then file.
+3. Remaining unread Grammy claims, largest files first (`charlie-benante.js`, `dave-lombardo.js`, `joey-jordison.js`).
+4. Lamb of God studio sections (*Ashes*, *Sacrament*, *Resolution*) once #12301/#12302 are in.
+5. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap; McBrain gap row on 01-02.

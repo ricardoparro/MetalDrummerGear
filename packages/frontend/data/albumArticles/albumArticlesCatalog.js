@@ -9187,10 +9187,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2014,
     "genre": "Heavy Metal / Power Metal",
     "title": "Scott Travis's Drum Setup on Judas Priest's Redeemer of Souls (2014)",
-    "description": "Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #3, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).",
+    "description": "Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #12, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).",
     "ogImage": "/images/albums/redeemer-of-souls-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Epic Records",
     "producer": "Andy Sneap, Judas Priest"

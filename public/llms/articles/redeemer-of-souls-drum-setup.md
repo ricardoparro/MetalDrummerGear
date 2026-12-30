@@ -1,6 +1,6 @@
 # Scott Travis's Drum Setup on Judas Priest's Redeemer of Souls (2014)
 
-> Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #3, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).
+> Complete breakdown of Scott Travis's drum setup on Judas Priest's Grammy-nominated Redeemer of Souls (2014) — UK #12, US #6, 'Halls of Valhalla' nominated Best Metal Performance 2015. The first JP album with Richie Faulkner replacing KK Downing, produced by Andy Sneap. Scott Travis's Pearl Reference Series kit bridging the arc from Nostradamus (2008) to Firepower (2018).
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Scott Travis](/llms/drummers/scott-travis.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on July 8, 2014 through Epic Records, Judas Priest's eighteenth studio album *Redeemer of Souls* arrived under circumstances that would have sunk many bands. Founding guitarist K.K. Downing had departed in 2011 after 40 years with the band, replaced by Richie Faulkner — a British guitarist twenty-seven years Downing's junior. The metal world watched skeptically. When *Redeemer of Souls* landed at #3 in the UK and #6 in the US, the skeptics were silenced. The album's lead single, "Halls of Valhalla," earned a Grammy nomination for Best Metal Performance at the 2015 ceremony — Judas Priest's first major award nomination in years.
+Released on July 8, 2014 through Epic Records, Judas Priest's eighteenth studio album *Redeemer of Souls* arrived under circumstances that would have sunk many bands. Founding guitarist K.K. Downing had departed in 2011 after 40 years with the band, replaced by Richie Faulkner — a British guitarist twenty-seven years Downing's junior. The metal world watched skeptically. When *Redeemer of Souls* landed at #12 in the UK and #6 in the US, the skeptics were silenced. The album's lead single, "Halls of Valhalla," earned a Grammy nomination for Best Metal Performance at the 2015 ceremony — Judas Priest's first major award nomination in years.
 
 For Scott Travis, *Redeemer of Souls* represented his return to straightforward Priest metal after the orchestral complexity of *Nostradamus* (2008). The album is direct and unambiguous: 13 tracks of traditional heavy metal and power metal structured around strong riffs, Rob Halford's undimmed voice, and Travis's dependable engine room. The concept album experiments were behind him. The task on *Redeemer of Souls* was to make Judas Priest sound vital, powerful, and relevant in 2014 — and the Grammy nomination confirmed the mission accomplished.
 
@@ -55,7 +55,7 @@ The RUDE Power Ride is dry and defined, with a pronounced bell that cuts through
 
 ## The Grammy Nomination That Confirmed the Faulkner Era
 
-When K.K. Downing departed in 2011, the unspoken question in the metal world was whether Judas Priest could survive the loss of a founding member who had defined the band's guitar voice for forty years. *Redeemer of Souls* answered that question definitively. A Grammy nomination for "Halls of Valhalla," a #3 UK chart position, and a #6 US showing — these were not the numbers of a band coasting on nostalgia. They were the numbers of a band that had found new energy.
+When K.K. Downing departed in 2011, the unspoken question in the metal world was whether Judas Priest could survive the loss of a founding member who had defined the band's guitar voice for forty years. *Redeemer of Souls* answered that question definitively. A Grammy nomination for "Halls of Valhalla" and a #6 US showing — these were not the numbers of a band coasting on nostalgia. They were the numbers of a band that had found new energy.
 
 For Scott Travis, *Redeemer of Souls* was the album where his role in Judas Priest was most clearly defined. He was not a founding member. He was not a guitar hero. He was the engine room — the constant, reliable, authoritative rhythmic foundation that made every lineup configuration work. Through the Tim Owens years, through the Rob Halford reunion, through the orchestral concept album detour of *Nostradamus*, through K.K. Downing's departure and Richie Faulkner's arrival: the engine room didn't change.
 
@@ -66,7 +66,7 @@ For drummers studying the Grammy nomination, the lesson isn't about flash or com
 ## Key Facts
 
 - Grammy nomination — 'Halls of Valhalla' up for Best Metal Performance, 57th Grammy Awards (2015)
-- UK #3, US #6 — Priest's strongest chart performance since Painkiller until Firepower (2018) eclipsed it
+- UK #12, US #6 — No. 6 on the Billboard 200 was the band's highest US peak until Firepower (No. 5) in 2018
 - First Judas Priest album with Richie Faulkner replacing founding guitarist K.K. Downing
 - First Priest production credit for Andy Sneap — preview of the Firepower (2018) partnership
 - Return to direct, unambiguous Priest metal after Nostradamus's orchestral concept album ambitions
@@ -82,7 +82,7 @@ For drummers studying the Grammy nomination, the lesson isn't about flash or com
 
 **Q: Was Redeemer of Souls Grammy nominated?**
 
-A: Yes. Judas Priest's Redeemer of Souls (2014) earned a Grammy nomination for Best Metal Performance at the 57th Grammy Awards in 2015. The nominated track was 'Halls of Valhalla,' the album's driving lead single featuring Scott Travis's double-kick-propelled rhythm section. The album charted at number 3 in the UK and number 6 in the US — Priest's strongest chart performance since Painkiller (1990) until Firepower (2018) eclipsed it at number 5 on both charts. The Grammy nomination confirmed the album's commercial significance and established producer Andy Sneap's production template for the subsequent Firepower sessions.
+A: Yes. Judas Priest's Redeemer of Souls (2014) earned a Grammy nomination for Best Metal Performance at the 57th Grammy Awards in 2015. The nominated track was 'Halls of Valhalla,' the album's driving lead single featuring Scott Travis's double-kick-propelled rhythm section. The album charted at number 12 in the UK and number 6 in the US — No. 6 on the Billboard 200 was the band's highest US peak until Firepower (No. 5) in 2018. The Grammy nomination confirmed the album's commercial significance and established producer Andy Sneap's production template for the subsequent Firepower sessions.
 
 **Q: What drum kit did Scott Travis use on Redeemer of Souls?**
 
@@ -113,4 +113,4 @@ A: Redeemer of Souls (2014) and Firepower (2018) are both Andy Sneap-produced Ju
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-21 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

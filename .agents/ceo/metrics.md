@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 01:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 06:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 800 |
-| Sessions | 875 |
-| Page views | 1,084 |
-| Engagement rate | 41.94% |
-| Avg session (s) | 71 |
+| Active users | 817 |
+| Sessions | 894 |
+| Page views | 1,109 |
+| Engagement rate | 41.50% |
+| Avg session (s) | 70 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 70 | 63 |
+| / | 74 | 65 |
 | /drummers | 38 | 12 |
 | /articles/iowa-drum-setup | 9 | 4 |
 | /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
+| /guitar | 8 | 3 |
 | /articles/master-of-puppets-drum-setup | 7 | 6 |
 | /articles/slipknot-self-titled-drum-setup | 7 | 6 |
 | /bpm | 7 | 1 |
 | /drummer/nick-menza | 7 | 5 |
-| /drumsticks/sizes | 7 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 474 | 469 |
-| Organic Search | 386 | 319 |
-| Unassigned | 23 | 21 |
+| Direct | 480 | 475 |
+| Organic Search | 399 | 330 |
+| Unassigned | 25 | 23 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| United States | 287 | 256 |
-| Singapore | 274 | 274 |
-| United Kingdom | 35 | 28 |
-| Germany | 23 | 20 |
-| Canada | 22 | 16 |
+| United States | 291 | 259 |
+| Singapore | 279 | 279 |
+| United Kingdom | 36 | 29 |
+| Germany | 26 | 23 |
+| Canada | 23 | 16 |
 | France | 21 | 19 |
 | Brazil | 14 | 14 |
 | Italy | 14 | 11 |
 | Netherlands | 12 | 11 |
-| Denmark | 11 | 5 |
+| Australia | 11 | 10 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

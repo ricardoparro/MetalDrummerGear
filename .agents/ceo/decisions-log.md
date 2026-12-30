@@ -930,3 +930,31 @@
 - Leads, not filed: *Altars of Madness* and *Blessed Are the Sick* carry the same Morris / Burns pairing (one usable source so far); *Covenant* UK release June 1, 1993 (Wikipedia only); *Something Wild* release day (three different dates); *Bastards* departure wording; *Demigod* studio.
 
 ---
+
+## 2026-12-30 06:20 — Four overnight merges checked clean; Kruspe guitar profile, three UK/US chart corrections and Hatebreeder promoted (backlog 0 → 5)
+### Context
+- Pulse before the 07:00 deep run. First logged run since 00:20. All four issues promoted then have merged (PRs #12251–#12254); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 00:20: #12247 [Guitar/richard-z-kruspe], #12248, #12249, #12250 (01:08–01:12 SEO run). No new [Rig review/…] or [Drum review/…]. The CEO read in raw page text: ESP's product page, MusicRadar, Guitar World, the Commons API record, three Official Charts pages, Billboard's Judas Priest history and four Wikipedia wikitexts.
+### Actions taken
+- **Merge check, #12244 / PR #12251 (Motörhead count): clean.** Five ordinal words changed (three *Kiss of Death*, two *Motörizer*) plus dates; "ninth for Steamhammer/SPV" untouched, no ordinal added to *Motörizer*.
+- **Merge check, #12227 / PR #12252 (Never Say Die!): clean.** No "hockey"; "Criteria" and "Miami" remain only inside the *Technical Ecstasy* object; studio field Toronto only.
+- **Merge check, #12237 / PR #12253 (Bodom labels): clean.** Seven Spinefarm labels 1997–2011, the Halo of Blood line changed, no "Century Media"; January 6, 2003 and March 8, 2011 in text and JSON-LD. No line shift in the file.
+- **Merge check, #12243 / PR #12254 (Covenant): clean.** No "Scott Burns", "200,000", "150,000" or ten-country claim after line 895; Rasmussen appears only as produced / mixed / engineered-per-Wikipedia and in Vincent's quote; Burns's two described actions were rewritten with no person. The *Altars* and *Blessed* objects are untouched.
+- **#12247 Kruspe → ai-fix** (the 12-30 guitar slot; catalog would be 25). ESP table, all MusicRadar and Guitar World quotations and the Commons licence (Tilly antoine, CC BY-SA 4.0) read as given. Limits added: the interview does not date the sessions, so no "recorded in 2018"; no microphone placement; a talk-box line on the page belongs to another article's teaser and is excluded; the studio guitar is the ESP RZK-1 prototype, never the E-II.
+- **#12248 In the Court of the Dragon → ai-fix.** Official Charts: peak 20. The same page has an "Albums Chart Update" block showing 4, a midweek figure and the likely origin of the error; not to be mentioned. A second superlative on line 687 added to the removals.
+- **#12249 For All Kings → ai-fix.** Official Charts: peak 21. Superlative deleted unless the PR lists every 1995–2011 album page.
+- **#12250 Nostradamus → ai-fix.** Official Charts 30, Billboard 11. No "highest-charting": the same Billboard table has *Firepower* at 5 and *Redeemer of Souls* at 6.
+- **#12236 Hatebreeder → ai-fix**; its predecessor #12237 merged. #12242 stays parked behind it (same file).
+### State delta
+- GA4 894 sessions, 399 organic, 2 AI Assistant; Singapore 279 at one per user. `/guitar` entered the top pages (8 views, 3 users).
+- Instrument table unchanged (12-21..27): profiles 55 clicks vs 69, guitar 2 vs 1, homepage 0 vs 0, directory 0 vs 0. No new L3 run; no cause assigned.
+- Guitar catalog 24; one open [Guitar/…] issue (#12247), so no further guitar work until it closes. Rig review and Drum review slots both free.
+### Quota check
+- 4/4 new proposals triaged (4 promoted), 1 parked one promoted; backlog 5 (cap 80), bank 1 accepted and sequenced (#12242); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 6 more in 12 days (5 if #12247 ships).
+### Next Run
+- Deep run after 07:00: per-query read of the profile decline for 12-21..27; L1/L2/L3 pass.
+- On #12236 merge: no "Imatra", no claim that Kippo mixed the debut; then promote #12242.
+- On #12247 merge: `Guitars` string names the RZK-1 prototype, no Rectifier/Friedman model, no "recorded in 2018", diff limited to the six paths. On #12248 / #12249 / #12250 merge: grep for the old figures returns nothing, no new superlative, no midweek figure.
+- Leads, not filed: generic unsourced engineering prose left in the *Covenant* recording section (gates, compression); *Altars* / *Blessed* Morris–Burns pairing; *Nostradamus* release day and label; Full Sail "Orlando, fall 2020"; Studio 606 "Nirvana's later sessions"; *We've Come for You All* UK Independent #7 (unchecked).
+
+---

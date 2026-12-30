@@ -85,7 +85,7 @@ The most important thing *Fear of a Blank Planet* demonstrates is that technical
 - Zildjian K Custom Special Dry cymbals co-developed with Gavin Harrison
 - Sonor Gavin Harrison Signature 14" x 5.25" brass snare — primary on all tracks
 - Six tracks including the 17-minute "Anesthetize" — a landmark of progressive drumming
-- Roadrunner Records release — reached #4 UK album charts
+- Roadrunner Records release — reached No. 31 on the UK Albums Chart
 - Fully custom SQ2 build — thin maple shells for dynamic sensitivity
 - 22" kick for articulate polyrhythmic bass drum work
 - Four toms tuned as melodic instruments in musical intervals
@@ -120,4 +120,4 @@ A: Gavin Harrison's primary snare on Fear of a Blank Planet is the Sonor Gavin H
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

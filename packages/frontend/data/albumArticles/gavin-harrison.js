@@ -295,7 +295,7 @@ export const articles = {
     "producer": "Steven Wilson",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Porcupine Tree Fear of a Blank Planet Drum Setup: Gavin Harrison's 2007 Gear",
     "description": "Discover the drum kit and gear Gavin Harrison used to record Porcupine Tree's Fear of a Blank Planet — featuring complex polyrhythmic drumming and metric modulation across 6 epic progressive tracks.",
@@ -319,7 +319,7 @@ export const articles = {
         "Zildjian K Custom Special Dry cymbals co-developed with Gavin Harrison",
         "Sonor Gavin Harrison Signature 14\" x 5.25\" brass snare — primary on all tracks",
         "Six tracks including the 17-minute \"Anesthetize\" — a landmark of progressive drumming",
-        "Roadrunner Records release — reached #4 UK album charts"
+        "Roadrunner Records release — reached No. 31 on the UK Albums Chart"
       ]
     },
     "drumKit": {

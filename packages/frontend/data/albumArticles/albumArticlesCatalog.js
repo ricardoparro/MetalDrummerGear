@@ -810,7 +810,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Bill Ward's drum setup for Sabbath Bloody Sabbath (1973) — the Ludwig kit and Zildjian cymbals on the album where Black Sabbath first used synthesizers.",
     "ogImage": "/images/albums/sabbath-bloody-sabbath-drums.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Vertigo Records",
     "producer": "Black Sabbath"
@@ -834,10 +834,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Bill Ward's drum setup for Sabotage (1975) — the Ludwig kit and Zildjian cymbals behind \"Symptom of the Universe,\" Black Sabbath's most technically demanding album of the original era.",
     "ogImage": "/images/albums/sabotage-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
-    "label": "Vertigo Records",
-    "producer": "Black Sabbath"
+    "label": "NEMS (UK) / Warner Bros. (US)",
+    "producer": "Black Sabbath and Mike Butcher"
   },
   "technical-ecstasy-drum-setup": {
     "moduleFile": "bill-ward",
@@ -4533,10 +4533,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2005,
     "genre": "Melodic Death Metal",
     "title": "Are You Dead Yet? Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 2005 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's most commercially successful album.",
+    "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Are You Dead Yet? (2005). Complete breakdown of the Pearl Masters Premium Maple kit, Zildjian A Custom cymbals, and Pearl Eliminator double pedal behind CoB's 2005 album.",
     "ogImage": "/images/albums/are-you-dead-yet-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-29",
     "isAlbumArticle": true,
     "label": "Spinefarm Records",
     "producer": "Mikko Karmila"
@@ -8674,10 +8674,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Morbid Angel's Covenant. Discover Pete Sandoval's 1993 ddrum kit, 230+ BPM double-bass technique, and the death metal record that charted worldwide.",
     "ogImage": "/images/albums/altars-of-madness-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Giant Records / Earache Records",
-    "producer": "Tom Morris"
+    "producer": "Morbid Angel and Flemming Rasmussen"
   },
   "korn-iii-drum-setup": {
     "moduleFile": "ray-luzier",

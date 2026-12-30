@@ -8,17 +8,17 @@
 **Genre:** Death Metal
 **Label:** Giant Records / Earache Records
 **Studio:** Morrisound Recording, Tampa, Florida
-**Producer:** Tom Morris
+**Producer:** Morbid Angel and Flemming Rasmussen
 
 ## Overview
 
-When Morbid Angel released *Covenant* on June 22, 1993, they accomplished something no death metal band had done before: they charted internationally while playing faster and heavier than ever. The album debuted in ten countries, sold over 200,000 copies, and dragged death metal into mainstream metal consciousness — all on the back of Pete Sandoval's most refined and devastating performance to date.
+When Morbid Angel released *Covenant* on June 22, 1993, they were playing faster and heavier than ever. The album dragged death metal into mainstream metal consciousness — all on the back of Pete Sandoval's most refined and devastating performance to date.
 
 *Covenant* is the culmination of the Morbid Angel trilogy that began with *Altars of Madness* (1989) and evolved through *Blessed Are the Sick* (1991). Where *Altars* was raw aggression and *Blessed Are the Sick* was expansive and experimental, *Covenant* found the perfect balance: brutality with precision, speed with intent, atmosphere without sacrificing the blast.
 
 For Pete Sandoval, this album continued his ddrum kit endorsement (the specific series remains unconfirmed across his career; his cymbal brand has never been publicly documented). The technique reached a new benchmark too: by 1993, Pete's double-bass pedal independence at 230+ BPM had become the standard against which all death metal drummers measured themselves.
 
-Recorded again at Morrisound Recording in Tampa with producer Tom Morris and engineer Scott Burns, *Covenant* captured a drummer who had absorbed the lessons of *Blessed Are the Sick* — the dynamic range, the rhythmic vocabulary, the patience — and deployed them with newfound confidence. "Pain Divine," "Rapture," "Angel of Disease," and the slow-burning "God of Emptiness" showcase a drummer who could do everything at the highest level.
+Recorded again at Morrisound Recording in Tampa, produced by the band with Flemming Rasmussen and mixed by Rasmussen in Copenhagen, *Covenant* captured a drummer who had absorbed the lessons of *Blessed Are the Sick* — the dynamic range, the rhythmic vocabulary, the patience — and deployed them with newfound confidence. "Pain Divine," "Rapture," "Angel of Disease," and the slow-burning "God of Emptiness" showcase a drummer who could do everything at the highest level.
 
 This article breaks down every piece of gear Pete Sandoval used on *Covenant*, explores the technique that made his double-bass work the defining benchmark of death metal drumming, and examines why this 1993 album remains the peak of the early Morbid Angel trilogy.
 
@@ -37,7 +37,7 @@ Pete Sandoval's ddrum endorsement continued for *Covenant* — the specific seri
 
 The dual 22" x 18" bass drums represent the most significant single-instrument change from the *Blessed Are the Sick* configuration. The added depth (18" vs. the earlier 16") produced a lower fundamental frequency and longer decay — giving Pete's signature 230+ BPM double-bass patterns an almost subsonic weight. "Pain Divine" opens the album with this new bass drum voice, and the impact is immediate.
 
-The three-rack-tom configuration carried over from *Blessed Are the Sick*. Scott Burns adapted his Morrisound approach for the new recording context, preserving the close-mic directness that defined his work.
+The three-rack-tom configuration carried over from *Blessed Are the Sick*.
 
 This was the kit that cemented Pete Sandoval's reputation as the standard-bearer for death metal double bass. Every drummer who picked up a death metal album in 1993 was measuring their footwork against what they heard on *Covenant*.
 
@@ -47,7 +47,7 @@ Pete's ddrum snare endorsement continued through *Covenant* — the specific mod
 
 At 230+ BPM blast beats, response speed matters: each stroke needs to decay quickly enough to allow the next stroke its own sonic space, keeping Pete's fastest passages cleanly articulated rather than blurring into a sustained roar.
 
-On "Rapture" and "Pain Divine," the snare crack sits prominently in Scott Burns' mix — a pinpoint impact that anchors each beat despite the surrounding sonic chaos. On "God of Emptiness," the same snare transforms entirely: tuned down slightly and played with controlled authority, it marks time in the album's most atmospheric passage with almost ceremonial weight.
+On "Rapture" and "Pain Divine," the snare crack sits prominently in the mix — a pinpoint impact that anchors each beat despite the surrounding sonic chaos. On "God of Emptiness," the same snare transforms entirely: tuned down slightly and played with controlled authority, it marks time in the album's most atmospheric passage with almost ceremonial weight.
 
 The 14" x 6.5" dimensions remained Pete's preferred configuration throughout the trilogy. At this size, the snare carries enough body for musical dynamics while delivering the cut needed in a death metal mix.
 
@@ -59,7 +59,7 @@ Pete Sandoval's cymbal choice for *Covenant* has not been publicly documented. N
 
 *Covenant* closes the early Morbid Angel trilogy by achieving what neither predecessor could alone: it brought death metal's most uncompromising drumming to a mainstream audience without softening it.
 
-The gear story is one of deliberate evolution. Deeper 22x18" bass drums replaced the earlier 22x16" setup — more mass, more resonance, more authority. The Morrisound infrastructure remained constant, and Scott Burns maintained the direct, close-miked clarity that had defined the previous two albums.
+The gear story is one of deliberate evolution. Deeper 22x18" bass drums replaced the earlier 22x16" setup — more mass, more resonance, more authority. The Morrisound infrastructure remained constant, and the drum sound keeps the direct, close-miked clarity of the previous two albums.
 
 Pete Sandoval in 1993 was the complete death metal drummer. Fast enough to define the genre's upper velocity limit. Patient enough to anchor "God of Emptiness" with ceremonial restraint. Precise enough to record 230+ BPM double bass in a way that the next 30 years of drummers are still studying.
 
@@ -78,12 +78,10 @@ Thirty years on, "Pain Divine" still sounds like it was recorded yesterday — b
 ## Key Facts
 
 - Third Morbid Angel album — completes the Altars → Blessed Are the Sick → Covenant trilogy
-- First death metal album to chart in 10 countries simultaneously
 - Pete Sandoval's double-bass pedal independence reaches its career peak
 - Double-bass pedal independence at 230+ BPM — the death metal benchmark
-- Recorded at Morrisound with Tom Morris and Scott Burns
+- Recorded at Morrisound; produced by Morbid Angel and Flemming Rasmussen, who mixed it in Copenhagen
 - "God of Emptiness" slow dirge contrasts with peak-velocity blast tracks
-- Sold 200,000+ copies — Morbid Angel's commercial breakthrough
 - ddrum endorser continuing from earlier albums (specific series unconfirmed)
 - 22x18" bass drums replace 22x16" for deeper, heavier low-end
 - Three rack toms retained from Blessed Are the Sick configuration
@@ -111,7 +109,7 @@ A: Pete Sandoval's cymbal brand for *Covenant* has not been publicly documented.
 
 **Q: Why is Covenant considered Morbid Angel's commercial breakthrough?**
 
-A: *Covenant* (1993) was the first death metal album to chart in 10 countries simultaneously, selling over 200,000 copies — unprecedented commercial numbers for the genre. Released on Giant Records in the US (in addition to Earache in Europe), the album had mainstream distribution that bypassed the underground-only channels of its predecessors. The songwriting balanced extreme brutality with more accessible song structures, and producer Tom Morris's *Covenant* drum sound — built around Pete Sandoval's deeper 22x18" bass drums — had a weight and authority that connected with mainstream metal audiences without compromising the extremity that death metal fans expected.
+A: *Covenant* (1993) was released on Giant Records in the US (in addition to Earache in Europe), which gave the album mainstream distribution that bypassed the underground-only channels of its predecessors. The songwriting balanced extreme brutality with more accessible song structures, and the *Covenant* drum sound — produced by Morbid Angel and Flemming Rasmussen, mixed by Rasmussen in Copenhagen, and built around Pete Sandoval's deeper 22x18" bass drums — had a weight and authority that connected with mainstream metal audiences without compromising the extremity that death metal fans expected.
 
 ## Related Articles
 
@@ -129,4 +127,4 @@ A: *Covenant* (1993) was the first death metal album to chart in 10 countries si
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

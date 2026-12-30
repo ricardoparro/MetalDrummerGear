@@ -83,7 +83,6 @@ Whether you're building an extreme metal setup or just appreciating the craft, I
 - Paiste Cymbals — RUDE series
 - Pearl Demon Drive pedals for maximum speed and control
 - Over 27 years with Behemoth — the longest-serving member
-- Grammy-nominated performances on "I Loved You at Your Darkest"
 - Double bass drums for visual impact and independent tonal control
 - Reference Series series for maximum clarity at extreme speeds
 - Triggered bass drums for consistent attack during blasts
@@ -121,4 +120,4 @@ A: Inferno's Pearl Reference Series shell pack is estimated at $5,000 to $8,000 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

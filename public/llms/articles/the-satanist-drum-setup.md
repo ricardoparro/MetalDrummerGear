@@ -14,7 +14,7 @@
 
 When Behemoth entered Hertz Studio in Białystok, Poland in 2013, they were recording under extraordinary circumstances. Frontman Nergal had recently survived leukemia, emerging from the experience with an album that would redefine what blackened death metal could achieve. At the rhythmic core of that vision was Inferno — Zbigniew Robert Promiński — delivering one of the most precise and powerful drumming performances of his career.
 
-Released on February 3, 2014 through Metal Blade Records, *The Satanist* became Behemoth's 10th studio album and their most critically acclaimed work. By year's end it had been named Album of the Year by Metal Hammer, Terrorizer, Decibel, Kerrang!, and dozens of international publications. It received a Grammy nomination for Best Metal Performance at the 58th Grammy Awards. The album permanently elevated Behemoth from underground favorites to the front rank of extreme metal.
+Released on February 3, 2014 through Metal Blade Records, *The Satanist* became Behemoth's 10th studio album and their most critically acclaimed work. By year's end it had been named Album of the Year by Metal Hammer, Terrorizer, Decibel, Kerrang!, and dozens of international publications. The album permanently elevated Behemoth from underground favorites to the front rank of extreme metal.
 
 Inferno's contribution to that achievement was immense. Across nine tracks of blackened death metal operating at 180–220 BPM, his drumming was surgically precise yet organically brutal — the rare combination that separates iconic recordings from merely competent ones. The studio setup he used for these sessions differed significantly from his established live electronic hybrid rig: for *The Satanist*, the approach was primarily acoustic, centered on a Pearl Reference Series kit, Pearl Reference Series snare, and his signature Paiste cymbal selection.
 
@@ -61,7 +61,7 @@ The Byzance series addition — represented by the 19" Extra Dry Thin Crash — 
 
 ## The Definitive Document
 
-*The Satanist* is not simply Behemoth's best album — it is the album that proved blackened death metal could be both artistically uncompromising and universally recognized as great. Named Album of the Year across the metal press, nominated for a Grammy, and widely discussed outside the genre's traditional audience, it remains the standard against which subsequent Behemoth records are measured.
+*The Satanist* is not simply Behemoth's best album — it is the album that proved blackened death metal could be both artistically uncompromising and universally recognized as great. Named Album of the Year across the metal press and widely discussed outside the genre's traditional audience, it remains the standard against which subsequent Behemoth records are measured.
 
 Inferno's drumming on *The Satanist* is inseparable from that achievement. Recording with the same Pearl Reference Series kit he plays live was a deliberate decision in service of the album's sonic vision — consistency the Wiesławski brothers could then capture with studio-grade room acoustics and microphone placement. The maple/birch hybrid shell construction brought warmth and resonance to the recording that the album's nine tracks required. The Pearl Reference Series snare delivered the precision and articulation that sustained blast beat performance at 180–220 BPM demands. The Paiste Signature Dark Energy cymbal selection created a unified tonal character — darker, more controlled, more complex — that matched the record's ambition.
 
@@ -81,7 +81,6 @@ One of extreme metal's most celebrated drummers, on extreme metal's most celebra
 - Pearl Reference Series snare for precision articulation across 9 demanding tracks
 - Paiste cymbals — Classics Custom Dark series for controlled, dark tonal character
 - Album of the Year 2014 across major metal publications worldwide
-- Grammy nomination: Best Metal Performance, 58th Grammy Awards
 - Pearl Reference Series — the same platform Inferno uses live, captured under studio conditions
 - Maple/birch hybrid shells for warm resonance in controlled recording environment
 - Double 22" x 18" bass drums for independent control at extreme tempos
@@ -95,10 +94,6 @@ One of extreme metal's most celebrated drummers, on extreme metal's most celebra
 **Q: What drum kit did Inferno use to record The Satanist?**
 
 A: For The Satanist (2014) studio sessions at Hertz Studio in Białystok, Poland, Inferno used the same Pearl Reference Series kit he relies on for Behemoth's live performances. The Reference Series's maple/birch hybrid shell construction delivers warm resonance and tonal depth that benefited the album's recording environment. He paired the kit with a Pearl Reference Series snare and Paiste Signature Dark Energy cymbals. For Inferno's current live touring gear, see the [What's In Inferno's Kit article](/articles/whats-in-infernos-kit).
-
-**Q: Was The Satanist nominated for a Grammy?**
-
-A: Yes — Behemoth received a Grammy nomination for Best Metal Performance at the 58th Grammy Awards (2016) for their work in the album cycle surrounding The Satanist. The album was released in February 2014 and became one of the most critically acclaimed extreme metal records of the decade, named Album of the Year by Metal Hammer, Terrorizer, Decibel, Kerrang!, and numerous other publications. The Grammy nomination reflected the album's crossover into mainstream critical recognition — an unusual achievement for a blackened death metal record. For the full story of Inferno's career and drumming evolution, visit the [Inferno drummer profile](/drummer/inferno).
 
 **Q: How fast are the blast beats on The Satanist?**
 
@@ -124,4 +119,4 @@ A: Inferno used Paiste Signature Dark Energy cymbals as his primary cymbal selec
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

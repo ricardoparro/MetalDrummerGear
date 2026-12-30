@@ -13808,7 +13808,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2013–2017',
         startYear: 2013,
         endYear: 2017,
-        description: 'Weinberg\'s identity as Slipknot\'s new drummer was kept secret for months while he learned two decades of Joey Jordison\'s catalog and recorded .5: The Gray Chapter (2014) at Shangri-La Studios in Malibu with producer Greg Fidelman. He had already been an SJC Custom Drums artist since 2009, five years before joining Slipknot, and his Gray Chapter touring/recording kit was built by SJC as two rigs — an all-mirrored maple "A-rig" and a stained bubinga "B-rig" — paired with Zildjian A series cymbals and a DW 9000 double pedal continuing the double-bass tradition Jordison established. The album debuted at #5 on the Billboard 200, Slipknot\'s highest US chart position at the time, with Weinberg endorsing Vater sticks throughout.',
+        description: 'Weinberg\'s identity as Slipknot\'s new drummer was kept secret for months while he learned two decades of Joey Jordison\'s catalog and recorded .5: The Gray Chapter (2014) at Shangri-La Studios in Malibu with producer Greg Fidelman. He had already been an SJC Custom Drums artist since 2009, five years before joining Slipknot, and his Gray Chapter touring/recording kit was built by SJC as two rigs — an all-mirrored maple "A-rig" and a stained bubinga "B-rig" — paired with Zildjian A series cymbals and a DW 9000 double pedal continuing the double-bass tradition Jordison established. The album debuted at #1 on the Billboard 200 — Slipknot\'s second US chart-topper — and at #2 in the UK, with Weinberg endorsing Vater sticks throughout.',
         albums: ['.5: The Gray Chapter (2014)'],
         tours: ['Prepare for Hell Tour 2014–2015', 'Summer\'s Last Stand Tour 2016'],
         image: null,
@@ -13860,7 +13860,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Joined Slipknot in 2013, replacing founding drummer Joey Jordison at age 22',
-          '.5: The Gray Chapter (2014) debuted at #1 UK, #5 US — Slipknot\'s highest US chart position at the time',
+          '.5: The Gray Chapter (2014) debuted at #1 US, #2 UK — Slipknot\'s second US #1',
           'Gray Chapter kit: SJC Custom Drums, an endorsement Weinberg had held since 2009 — five years before joining Slipknot',
           'Two SJC builds used: an all-mirrored maple "A-rig" and a stained bubinga "B-rig"',
         ],

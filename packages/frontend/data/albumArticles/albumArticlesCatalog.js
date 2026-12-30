@@ -4449,9 +4449,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Something Wild (1997). Complete breakdown of the pre-endorsement Pearl configuration, Zildjian A Series cymbals, and double pedal setup behind CoB's debut.",
     "ogImage": "/images/albums/something-wild-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
-    "label": "Spinefarm Records"
+    "label": "Spinefarm Records",
+    "producer": "Anssi Kippo"
   },
   "hatebreeder-drum-setup": {
     "moduleFile": "jaska-raatikainen",
@@ -4470,7 +4471,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hatebreeder (1999). Complete breakdown of the early Tama configuration, Zildjian A Series cymbals, and Pearl Eliminator double pedal behind CoB's neo-classical death metal debut.",
     "ogImage": "/images/albums/hatebreeder-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Spinefarm Records",
     "producer": "Anssi Kippo"

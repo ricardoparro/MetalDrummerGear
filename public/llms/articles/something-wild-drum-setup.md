@@ -7,11 +7,12 @@
 **Band / Album:** Children of Bodom — *Something Wild* (1997)
 **Genre:** Melodic Death Metal
 **Label:** Spinefarm Records
-**Studio:** Helsinki, Finland
+**Studio:** Astia-studio, Lappeenranta, Finland
+**Producer:** Anssi Kippo
 
 ## Overview
 
-Released on November 5, 1997, *Something Wild* is Children of Bodom's debut full-length album — and the record that introduced Jaska Raatikainen's drumming to the world. The band had only just renamed from Inearthed to Children of Bodom that same year, and *Something Wild* captures Raatikainen at his youngest and most raw: 17 or 18 years old, equipped with a pre-endorsement Pearl configuration, Zildjian A Series cymbals, and Pearl bass drum pedals, playing the melodic death metal vocabulary that he and Alexi Laiho had been developing since co-founding the band in Espoo in 1993.
+Released on November 5, 1997, *Something Wild* is Children of Bodom's debut full-length album — and the record that introduced Jaska Raatikainen's drumming to the world. The band had only just renamed from Inearthed to Children of Bodom that same year, and *Something Wild* captures Raatikainen at his youngest and most raw: 18 years old, equipped with a pre-endorsement Pearl configuration, Zildjian A Series cymbals, and Pearl bass drum pedals, playing the melodic death metal vocabulary that he and Alexi Laiho had been developing since co-founding the band in Espoo in 1993.
 
 The debut's significance in the Children of Bodom arc is hard to overstate. *Something Wild* introduced the essential CoB formula — Janne Wirman's neo-classical keyboard countermelodies layered over Alexi Laiho's shredding guitar runs, underpinned by Raatikainen's relentless but musically aware drumming — before Spinefarm Records had the international distribution network to bring it to audiences outside Finland. 'Lake Bodom,' 'Deadnight Warrior,' and 'Red Light in My Eyes' established the compositional DNA that *Hatebreeder* (1999) would refine and *Follow the Reaper* (2000) would take global.
 
@@ -56,7 +57,7 @@ The 14" A hi-hats provided the articulation foundation for Raatikainen's rhythmi
 
 What makes *Something Wild* worth studying as a drum record is its pre-refinement authenticity. The drumming vocabulary that would drive *Hatebreeder*, *Follow the Reaper*, and *Hate Crew Deathroll* is fully present on this debut — the sustained double-kick approach, the melody-following fill language, the compositional awareness that distinguishes CoB's drumming from purely aggressive death metal. But on *Something Wild*, that vocabulary is expressed without the studio control and gear endorsement infrastructure that later productions would add.
 
-'Lake Bodom' alone justifies the study. One of Children of Bodom's most iconic songs appears on the debut, performed by a 17-year-old Raatikainen on a pre-endorsement Pearl kit, and it holds up against every subsequent CoB recording as a complete musical statement. The gear is simpler; the performance is not.
+'Lake Bodom' alone justifies the study. One of Children of Bodom's most iconic songs appears on the debut, performed by an 18-year-old Raatikainen on a pre-endorsement Pearl kit, and it holds up against every subsequent CoB recording as a complete musical statement. The gear is simpler; the performance is not.
 
 For Jaska Raatikainen's complete gear evolution — from this pre-endorsement debut through the Tama Starclassic years and into the Pearl Masters decade — see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen), the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup), and the [full kit guide](/articles/jaska-raatikainen-drum-setup).
 
@@ -64,7 +65,7 @@ For Jaska Raatikainen's complete gear evolution — from this pre-endorsement de
 
 - Children of Bodom debut album — first studio recording under the CoB name (formerly Inearthed)
 - Released November 5, 1997 on Spinefarm Records
-- Jaska Raatikainen, age 17–18 — pre-endorsement Pearl configuration
+- Jaska Raatikainen, age 18 — pre-endorsement Pearl configuration
 - Zildjian A Series cymbals throughout — pre-commercial-relationship selection
 - Features 'Lake Bodom,' one of CoB's most iconic songs
 - Origin point of the complete Children of Bodom arc that runs through Hexed (2019)
@@ -88,7 +89,7 @@ A: Children of Bodom's debut album *Something Wild* was released on Spinefarm Re
 
 **Q: How does Something Wild compare to Hatebreeder in terms of drum sound?**
 
-A: *Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 17–18 years old on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance, recorded at Astia Studio with producer Anssi Kippo. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison.
+A: *Something Wild* (1997) and *Hatebreeder* (1999) represent the two ends of CoB's debut-era drum sound. *Something Wild* is rawer and more direct — Raatikainen at 18 on a pre-endorsement Pearl configuration, with the Zildjian A Series cymbals providing natural brightness without post-production polish. *Hatebreeder* has more refined production and a more controlled studio performance. Both albums were recorded at Astia-studio in Lappeenranta with Anssi Kippo. Both records demonstrate the same fundamental drumming vocabulary, but *Something Wild*'s pre-endorsement immediacy gives it a distinct character that no subsequent CoB album replicates. See the [Hatebreeder drum setup article](/articles/hatebreeder-drum-setup) for the direct comparison.
 
 **Q: What cymbals did Jaska Raatikainen use on Something Wild?**
 
@@ -108,4 +109,4 @@ A: On *Something Wild* (1997), Jaska Raatikainen used Zildjian A Series cymbals 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

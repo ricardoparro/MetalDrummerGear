@@ -8768,10 +8768,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2016,
     "genre": "Nu-Metal",
     "title": "Serenity of Suffering Drum Setup: Ray Luzier's 2016 Korn Gear Breakdown",
-    "description": "Ray Luzier's drum setup on Korn's The Serenity of Suffering (2016). Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, DW 9000 Series double pedal. Includes the Grammy-nominated 'Take Me' featuring Corey Taylor of Slipknot.",
+    "description": "Ray Luzier's drum setup on Korn's The Serenity of Suffering (2016). Pearl Reference Maple drums, Pearl Reference Brass snare, Sabian AAX cymbals, DW 9000 Series double pedal. Includes 'A Different World' featuring Corey Taylor of Slipknot and the Grammy-nominated 'Rotting in Vain'.",
     "ogImage": "/images/drummers/ray-luzier.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Nick Raskulinecz"

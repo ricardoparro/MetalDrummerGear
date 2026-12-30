@@ -341,5 +341,12 @@
     "slot": "daily",
     "slug": "pete-sandoval",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-30",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "stephen-carpenter",
+    "result": "proposed"
   }
 ]

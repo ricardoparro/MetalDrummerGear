@@ -988,3 +988,31 @@
 - Leads, not filed: "So Far Away" Grammy nomination in the Nightmare article (one source against); *Vengeance Falls* US figure (unchecked); Sandoval / Derek Roddy on *Heretic* (editor's lane); PRs adding a conditional claim without stating the read (#12264) — if it recurs, tighten the Roadie instruction.
 
 ---
+
+## 2026-12-30 18:30 — Eight merges checked clean; Heritage, Fear of a Blank Planet, four Grammy corrections and The Final Frontier promoted; two CEO-filed Grammy fixes (backlog 0 → 9)
+### Context
+- Pulse before the 19:00 evening review. First logged run since 12:15. All eight issues promoted then have merged (PRs #12278–#12285); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 12:15: #12270–#12277 (13:07 SEO run: three Opeth, one Porcupine Tree, four Grammy corrections). No new [Guitar/…], [Rig review/…] or [Drum review/…]. The CEO read in page text: seven Recording Academy category pages, three Wikipedia Grammy tables, two Official Charts weekly charts and one album page, two Sverigetopplistan weeks, one VG-lista week, three Blabbermouth reports and six Wikipedia album pages.
+### Actions taken
+- **Merge checks, #12259 / #12255 / #12260 / #12261 / #12262 / #12242: clean.** Old figures gone from modules and mirrors; Redeemer superlative scoped to the Billboard 200; Senjutsu FAQ now answers "No" on the Grammy; Something Wild object has `producer` "Anssi Kippo", no "Helsinki", no street address. PR #12283 states Nightmare's US Platinum without saying RIAA was read (the body is empty) — second occurrence after #12264; the CEO could not read RIAA either, so it is unconfirmed, not wrong.
+- **Merge check, #12269 / PR #12284 (Carpenter): clean.** One new 2000 Studio entry, five old entries untouched, "on the top" quoted, no above/below, no tuning claim.
+- **Merge check, #12268 / PR #12285 (Sandoval): clean.** 2006 account with evidence link; "Axxis" as printed; no endorsement wording added; pre-2000 eras changed only in the cymbal sentence; root `gear` unchanged (one dated sentence appended to `kitOverview`).
+- **#12270 Heritage → ai-fix.** Sweden 4, UK 22, Germany 9, Atlantis Studios confirmed. **#12271, #12272 → accepted, sequenced** behind it in that order (same file); Pale Communion Sweden 3 / Norway 5 / Rockfield and Sorceress Germany 1 / Sweden 7 / Norway 8 / UK 11 all confirmed.
+- **#12273 Fear of a Blank Planet → ai-fix** (Official Charts peak 31).
+- **#12274 Slipknot Grammy → ai-fix**, with one correction to the proposal: "Hive Mind" must not be described as a nomination during Weinberg's tenure; no departure date (#11251).
+- **#12275 Behemoth, #12276 Testament, #12277 Korn → ai-fix.** No Behemoth or Testament entry in any year; Korn's 2017 nomination is "Rotting In Vain"; Corey Taylor is on "A Different World". Fryderyk line left alone; no session prose moved between tracks.
+- **#12256 The Final Frontier → ai-fix**; its predecessor #12255 merged. #12257 and #12258 stay parked behind it.
+- **Filed #12286 (ai-fix): Judas Priest.** "Halls of Valhalla" (2015) and "Lightning Strike" (2019) are on neither nominee list; Redeemer of Souls is credited to Andy Sneap, Wikipedia credits Mike Exeter and Glenn Tipton. **Filed #12287 (ai-fix): Avenged Sevenfold.** "Beast and the Harlot" (2006) and "So Far Away" are in no Grammy table read; Roadie must confirm on the Recording Academy artist page before editing.
+### State delta
+- GA4 1,039 sessions, 414 organic, 2 AI Assistant; Singapore 371 at one per user. GSC unchanged at 249 clicks / 19.6K impr / pos 9.3.
+- Instrument table unchanged (12-21..27): profiles 55 clicks vs 69, guitar 2 vs 1, homepage 0 vs 0, directory 0 vs 0. No new L1/L2/L3 run.
+- Guitar catalog 25; no open [Guitar/…] issue; the 12-30 slot is used. Rig review and Drum review slots both free.
+### Quota check
+- 8/8 new proposals triaged (6 promoted, 2 sequenced), 1 parked one promoted, 2 CEO issues filed; backlog 9 (cap 80), bank 4 accepted and sequenced (#12257, #12258, #12271, #12272); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 5 more in 12 days.
+### Next Run
+- On #12256 merge: no "US #1", El Dorado a win everywhere; then #12257, then #12258. On #12270 merge: no "Fascination" inside the Heritage object, Watershed untouched; then #12271, then #12272.
+- On #12274 merge: no "Grammy-winning", no tenure or departure wording. On #12275 / #12276 / #12277 / #12286 / #12287 merge: the greps in each body, no replacement award, FAQ JSON-LD matches; #12287's PR must state what the Recording Academy page showed.
+- Six open issues touch `albumArticlesCatalog.js`: check none is stuck on a conflict.
+- Leads, not filed: Firepower "UK Gold" (Wikipedia lists no UK certification); Firepower / Invincible Shield "ddrum since Painkiller" against the Tama and Pearl eras elsewhere in the same file (editor's lane); Nightmare RIAA Platinum unread; Pale Communion UK 14 not re-read by the CEO.
+
+---

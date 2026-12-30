@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-30 18:07 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,32 +8,32 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 912 |
-| Sessions | 992 |
-| Page views | 1,209 |
-| Engagement rate | 39.62% |
-| Avg session (s) | 65 |
+| Active users | 958 |
+| Sessions | 1,039 |
+| Page views | 1,299 |
+| Engagement rate | 38.59% |
+| Avg session (s) | 64 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 76 | 67 |
-| /drummers | 38 | 12 |
+| / | 80 | 71 |
+| /drummers | 39 | 13 |
 | /drummer/gavin-harrison/cymbals | 14 | 14 |
-| /articles/double-bass-drumming-for-metal | 11 | 11 |
-| /articles/iowa-drum-setup | 9 | 4 |
+| /articles/double-bass-drumming-for-metal | 12 | 12 |
+| /articles/iowa-drum-setup | 10 | 4 |
+| /bpm | 9 | 2 |
 | /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
+| /articles/master-of-puppets-drum-setup | 8 | 7 |
 | /articles/slipknot-self-titled-drum-setup | 8 | 7 |
-| /guitar | 8 | 3 |
-| /articles/master-of-puppets-drum-setup | 7 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 567 | 562 |
-| Organic Search | 406 | 336 |
-| Unassigned | 16 | 14 |
+| Direct | 606 | 601 |
+| Organic Search | 414 | 343 |
+| Unassigned | 17 | 15 |
 | AI Assistant | 2 | 2 |
 | Organic Social | 1 | 1 |
 | Referral | 1 | 1 |
@@ -41,15 +41,15 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 339 | 339 |
-| United States | 305 | 273 |
-| United Kingdom | 39 | 31 |
+| Singapore | 371 | 370 |
+| United States | 312 | 280 |
+| United Kingdom | 40 | 32 |
 | Germany | 28 | 25 |
 | Canada | 23 | 16 |
 | France | 21 | 19 |
 | Italy | 16 | 13 |
 | Brazil | 15 | 15 |
-| Netherlands | 14 | 13 |
+| Netherlands | 15 | 14 |
 | Australia | 12 | 11 |
 
 ## Search Console — Search performance

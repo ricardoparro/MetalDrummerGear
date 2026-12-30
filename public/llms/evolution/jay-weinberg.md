@@ -45,7 +45,7 @@ Before Slipknot, Jay Weinberg built his chops on the hardcore and punk touring c
 **Tours:** Prepare for Hell Tour 2014–2015, Summer's Last Stand Tour 2016
 
 **Q: What drums did Jay Weinberg use on The Gray Chapter?**
-A: Weinberg's identity as Slipknot's new drummer was kept secret for months while he learned two decades of Joey Jordison's catalog and recorded .5: The Gray Chapter (2014) at Shangri-La Studios in Malibu with producer Greg Fidelman. His debut kit was a natural-finish Pearl Reference Pure — a maple/birch hybrid shell pack chosen for focused attack and tonal clarity — paired with Zildjian A series cymbals and a DW 9000 double pedal continuing the double-bass tradition Jordison established. The album debuted at #5 on the Billboard 200, Slipknot's highest US chart position at the time.
+A: Weinberg's identity as Slipknot's new drummer was kept secret for months while he learned two decades of Joey Jordison's catalog and recorded .5: The Gray Chapter (2014) at Shangri-La Studios in Malibu with producer Greg Fidelman. His debut kit was a natural-finish Pearl Reference Pure — a maple/birch hybrid shell pack chosen for focused attack and tonal clarity — paired with Zildjian A series cymbals and a DW 9000 double pedal continuing the double-bass tradition Jordison established. The album debuted at #1 on the Billboard 200 — Slipknot's second US chart-topper — and at #2 in the UK.
 
 - **Drums:** Pearl Reference Pure — natural finish, maple/birch hybrid shells; double 22" bass drums, 8"/10"/12"/14" rack toms, 16" floor tom
 - **Snare:** Pearl Reference Pure 14"x6.5" — maple/birch hybrid
@@ -57,7 +57,7 @@ A: Weinberg's identity as Slipknot's new drummer was kept secret for months whil
 
 **Key developments:**
 - Joined Slipknot in 2013, replacing founding drummer Joey Jordison at age 22
-- .5: The Gray Chapter (2014) debuted #1 UK, #5 US — Slipknot's highest US chart position at the time
+- .5: The Gray Chapter (2014) debuted #1 US, #2 UK — Slipknot's second US #1
 - Debut kit: Pearl Reference Pure, a departure from earlier Slipknot drummers' heavily customized kits
 - First Vic Firth Jay Weinberg signature stick released
 

@@ -18,7 +18,7 @@ Produced again by Greg Fidelman, WANYK is a denser, more compositionally ambitio
 
 The album won the Grammy Award for Best Metal Performance in 2021, with the track "Nero Forte" taking the honor — one of the most technically demanding drum performances Weinberg committed to tape, featuring rapid polyrhythmic patterns across a complex, shifting arrangement.
 
-The commercial response was equally emphatic: WANYK debuted at #1 on the US Billboard 200 and at #1 in the UK, making it Slipknot's first album to top the American chart. For a band recording their fifth studio album 22 years into their career, it represented a remarkable second wind — driven in no small part by the energy Weinberg brought to the rhythm section.
+The commercial response was equally emphatic: WANYK debuted at #1 on the US Billboard 200 and at #1 in the UK — the band's third consecutive US chart-topper and their first UK #1 since *Iowa* (2001). For a band recording their sixth studio album 22 years into their career, it represented a remarkable second wind — driven in no small part by the energy Weinberg brought to the rhythm section.
 
 This article covers the drum gear Jay Weinberg used on *We Are Not Your Kind*: his SJC Custom Drums kit — the same endorsement he'd held since 2009 — reconfigured and refinished with a new Tama SLP snare, his hybrid Zildjian A and K Custom cymbal setup, DW 9000 double pedal with Pearl Demon Drive triggers, Evans heads, and Vater sticks. For his Gray Chapter setup, see [The Gray Chapter drum setup](/articles/the-gray-chapter-drum-setup). For the complete career overview, see the [Jay Weinberg complete drum setup guide](/articles/jay-weinberg-complete-drum-setup).
 
@@ -78,7 +78,7 @@ For the full picture of Jay Weinberg's Slipknot drum journey, see [The Gray Chap
 ## Key Facts
 
 - Grammy Award for Best Metal Performance 2021 — "Nero Forte"
-- #1 US Billboard 200 and #1 UK — Slipknot's first US #1 album
+- #1 US Billboard 200 and #1 UK — third straight US #1, first UK #1 since Iowa
 - Continued the SJC Custom Drums platform played since 2009 — no kit switch, reconfigured and refinished for WANYK
 - New Tama SLP snare replacing the SJC snare used on the debut
 - Hybrid Zildjian A + K Custom cymbal approach for darker tonal character
@@ -127,4 +127,4 @@ A: Jay Weinberg used a hybrid Zildjian A and K Custom setup on We Are Not Your K
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

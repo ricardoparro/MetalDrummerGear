@@ -14,7 +14,7 @@
 
 When Slipknot announced Jay Weinberg as their new drummer in early 2014 — replacing the departing Joey Jordison — the metal world held its breath. Weinberg was 22 years old, the son of Max Weinberg (Bruce Springsteen's E Street Band drummer), and had spent years cutting his teeth in hardcore and punk circuits with Against Me!, Madball, and other touring outfits. The task ahead of him was enormous: learn 15 years of Slipknot's catalog, master the extreme double-kick demands of Jordison's parts, and record a new studio album under maximum scrutiny.
 
-The result was *.5: The Gray Chapter*, released October 17, 2014 on Roadrunner Records. Produced by Greg Fidelman at Shangri-La Studios in Malibu, the album debuted at #1 in the UK and at #5 on the US Billboard 200 — making it Slipknot's highest-charting album in the United States at the time. For a band recording without their founding drummer for the first time, it was a remarkable commercial and artistic statement.
+The result was *.5: The Gray Chapter*, released October 17, 2014 on Roadrunner Records. Produced by Greg Fidelman at Shangri-La Studios in Malibu, the album debuted at #1 on the US Billboard 200 — Slipknot's second US chart-topper — and at #2 in the UK. For a band recording without their founding drummer for the first time, it was a remarkable commercial and artistic statement.
 
 Weinberg's debut on record is assured, precise, and relentlessly physical. Tracks like "The Devil in I," "Custer," and "Killpop" demonstrate his ability to serve Slipknot's arrangements — groove-locked verses, explosive choruses, and the kind of full-kit dynamics the band demands — while establishing his own muscular voice behind the kit.
 
@@ -63,7 +63,7 @@ The A series 18" China cymbal continued the nu-metal tradition established by Jo
 
 ## The Gray Chapter: A Confident Debut in the Most Scrutinised Drum Seat in Metal
 
-*.5: The Gray Chapter* stands as one of the more remarkable debut recordings in recent metal history. Jay Weinberg entered Slipknot at 22, replaced a founding member under intense scrutiny, and delivered an album that debuted at #1 in the UK and established his credibility with one of the world's most demanding metal audiences.
+*.5: The Gray Chapter* stands as one of the more remarkable debut recordings in recent metal history. Jay Weinberg entered Slipknot at 22, replaced a founding member under intense scrutiny, and delivered an album that debuted at #1 in the US and established his credibility with one of the world's most demanding metal audiences.
 
 The SJC Custom Drums kit, DW 9000 double pedal, Zildjian A series cymbals, and Evans heads were not exotic or experimental choices — they were the right professional tools for a drummer who needed reliability and consistency in high-pressure sessions. Weinberg's SJC endorsement predated Slipknot itself by five years, and his gear selection for the Gray Chapter reflects a musician focused on the performance, not the spectacle.
 
@@ -77,7 +77,7 @@ See [We Are Not Your Kind drum setup](/articles/we-are-not-your-kind-drum-setup)
 
 - Jay Weinberg joined Slipknot in 2014, replacing Joey Jordison at age 22
 - Recorded at Shangri-La Studios, Malibu with producer Greg Fidelman
-- Album debuted #1 UK, #5 US — Slipknot's highest US chart position at the time
+- Album debuted #1 US, #2 UK — Slipknot's second US #1
 - SJC Custom Drums kit — an endorsement Weinberg had held since 2009, five years before joining Slipknot
 - DW 9000 double pedal for Slipknot's extreme double-kick demands
 - Evans heads and Zildjian A series cymbals across the recording
@@ -123,4 +123,4 @@ A: Jay Weinberg uses the DW 9000 Series double bass pedal for Slipknot, includin
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

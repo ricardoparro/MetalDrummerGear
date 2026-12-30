@@ -30,7 +30,7 @@
 - **Heads:** Evans EC2 (toms), EMAD (kick)
 - **Original setup cost (2014):** ~$4,530
 - **Inflation-adjusted to 2026:** ~$6,270
-- **Notable:** Weinberg's identity as Slipknot's new drummer was kept secret for months while he learned two decades of Joey Jordison's catalog and recorded .5: The Gray Chapter, which debuted at #5 on the Billboard 200 — Slipknot's highest US chart position at the time.
+- **Notable:** Weinberg's identity as Slipknot's new drummer was kept secret for months while he learned two decades of Joey Jordison's catalog and recorded .5: The Gray Chapter, which debuted at #1 on the Billboard 200 — Slipknot's second US chart-topper — and at #2 in the UK.
 
 ### We Are Not Your Kind Era (2018–2020)
 

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 26, 2008, *All Hope Is Gone* is Slipknot's fourth studio album — and, though no one knew it at the time, Joey Jordison's last studio record with the band that defined his career. Recorded with producer Dave Fortman at Sound Farm Studios outside Des Moines, Iowa — the first Slipknot album recorded in the band's home state — *All Hope Is Gone* debuted at #1 on the Billboard 200, hit #1 in the UK and Australia, and was certified Gold within months. The single "Psychosocial" earned Slipknot a Grammy nomination for Best Metal Performance, becoming one of the most recognisable songs in the band's catalogue.
+Released on August 26, 2008, *All Hope Is Gone* is Slipknot's fourth studio album — and, though no one knew it at the time, Joey Jordison's last studio record with the band that defined his career. Recorded with producer Dave Fortman at Sound Farm Studios outside Des Moines, Iowa — the first Slipknot album recorded in the band's home state — *All Hope Is Gone* debuted at #1 on the Billboard 200, hit #1 in Australia and #2 in the UK, and was certified Gold within months. The single "Psychosocial" earned Slipknot a Grammy nomination for Best Metal Performance, becoming one of the most recognisable songs in the band's catalogue.
 
 By 2008, Joey Jordison had become one of the most decorated metal drummers in the world. Voted #1 in Roadrunner's "Greatest Drummers of the Last 25 Years" poll the following year, he entered the *All Hope Is Gone* sessions with the full weight of his reputation behind him — and a gear setup that reflected his evolution from the ddrum kit of 1999, through the Pearl Masterworks of Iowa, to the Pearl Reference Series that became his late-career flagship kit. The Reference Series' maple/birch hybrid shell construction gave Joey a tonal palette better suited to the more refined, melody-conscious arrangements that Fortman's production foregrounded. Where Ross Robinson's Iowa sessions had buried the kit in a wall of noise, and Rick Rubin's Vol. 3 had exposed every dynamic detail, Fortman's *All Hope Is Gone* recordings strike a middle path: clarity in the service of brutality.
 
@@ -136,4 +136,4 @@ A: All Hope Is Gone was recorded at Sound Farm Studios in Jamaica, Iowa, just ov
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

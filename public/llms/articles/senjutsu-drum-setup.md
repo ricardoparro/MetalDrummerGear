@@ -108,7 +108,7 @@ A: On Senjutsu, Nicko McBrain used Paiste Signature series cymbals: 15" Sound Ed
 - [Top 10 Thrash Metal Drummers](https://metalforge.io/lists/thrash-metal-drummers)
 - [Top 10 Most Innovative Metal Drummers](https://metalforge.io/lists/most-innovative-drummers)
 - [The Book of Souls Drum Setup: Nicko McBrain's Gear on Iron Maiden's UK #1 Double Album](https://metalforge.io/articles/book-of-souls-drum-setup)
-- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
+- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Winning 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
 - [Brave New World Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2000 Reunion Masterpiece](https://metalforge.io/articles/brave-new-world-drum-setup)
 - [Seventh Son of a Seventh Son Drum Setup: Nicko McBrain's Most Dynamic Pre-90s Performance (1988)](https://metalforge.io/articles/seventh-son-drum-setup)
 - [Virtual XI Drum Setup: Nicko McBrain's Gear on Iron Maiden's Blaze Bayley-Era Final Album (1998)](https://metalforge.io/articles/virtual-xi-drum-setup)

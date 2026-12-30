@@ -106,7 +106,7 @@ A: Nicko McBrain's Yamaha Recording Custom kit in the Brave New World era would 
 
 - [Top 10 Thrash Metal Drummers](https://metalforge.io/lists/thrash-metal-drummers)
 - [Top 10 Most Innovative Metal Drummers](https://metalforge.io/lists/most-innovative-drummers)
-- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Nominated 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
+- [The Final Frontier Drum Setup: Nicko McBrain's Gear on Iron Maiden's Grammy-Winning 2010 Epic](https://metalforge.io/articles/final-frontier-drum-setup)
 - [Dance of Death Drum Setup: Nicko McBrain's Gear on Iron Maiden's 2003 Gothic Epic](https://metalforge.io/articles/dance-of-death-drum-setup)
 
 ## Related Drummers
@@ -119,4 +119,4 @@ A: Nicko McBrain's Yamaha Recording Custom kit in the Brave New World era would 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

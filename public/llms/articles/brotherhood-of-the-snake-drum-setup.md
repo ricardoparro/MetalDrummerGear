@@ -1,6 +1,6 @@
 # Brotherhood of the Snake Drum Setup: Gene Hoglan Returns to Testament (2016)
 
-> Gene Hoglan's return to Testament after 22 years — Brotherhood of the Snake (2016) drum setup breakdown. Tama drums, Sabian AAX cymbals, Tama Iron Cobra pedals, and the Grammy-nominated comeback album that cemented The Atomic Clock's legacy.
+> Gene Hoglan's return to Testament after 22 years — Brotherhood of the Snake (2016) drum setup breakdown. Tama drums, Sabian AAX cymbals, Tama Iron Cobra pedals, and the comeback album that cemented The Atomic Clock's legacy.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Gene Hoglan](/llms/drummers/gene-hoglan.md)
@@ -14,11 +14,11 @@
 
 When Testament released "Brotherhood of the Snake" on October 28, 2016, it marked the second studio album of Gene Hoglan's second Testament stint — a comeback that had begun five years earlier when he rejoined the band in 2011, 14 years after his first stint ended with "Demonic" (1997). Now, reunited with Chuck Billy, Eric Peterson, and Alex Skolnick, he delivered what many critics called the defining Testament album of the modern era.
 
-"Brotherhood of the Snake" was recorded at Sharkbite Studios in Oakland, California, with producer Juan Urteaga — the same producer Testament had used for "Dark Roots of Earth" (2012) and "Titans of Creation" (2020). The album debuted at #14 on the Billboard 200, their highest chart position in decades, and produced "The Pale King" — a track nominated for Best Metal Performance at the 2017 Grammy Awards.
+"Brotherhood of the Snake" was recorded at Sharkbite Studios in Oakland, California, with producer Juan Urteaga — the same producer Testament had used for "Dark Roots of Earth" (2012) and "Titans of Creation" (2020). The album debuted at #14 on the Billboard 200, their highest chart position in decades.
 
 For Hoglan, the reunion represented a return to his thrash roots. His gear choices reflected the long-running Tama setup he'd carried since his Dark Angel days: the 2016 sessions found him still two years out from his eventual 2018 move to Pearl, playing the Tama kit and Tama Iron Cobra hardware that anchored his sound through the 1990s Testament and Death work and into this comeback. The Tama kit, Sabian AAX cymbals, and Tama Iron Cobra pedals combine into what drummers have called his definitive pre-Pearl setup.
 
-This article breaks down every piece of gear Gene Hoglan used on "Brotherhood of the Snake," explains why this album matters in his catalog, and examines how "The Pale King" became the Grammy-nominated track that introduced a new generation of metal fans to The Atomic Clock. For his complete career gear evolution, see the [gene-hoglan-drum-setup](https://metalforge.io/articles/gene-hoglan-drum-setup) overview and the earlier Death work documented in [symbolic-drum-setup](https://metalforge.io/articles/symbolic-drum-setup) and [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup).
+This article breaks down every piece of gear Gene Hoglan used on "Brotherhood of the Snake" and explains why this album matters in his catalog. For his complete career gear evolution, see the [gene-hoglan-drum-setup](https://metalforge.io/articles/gene-hoglan-drum-setup) overview and the earlier Death work documented in [symbolic-drum-setup](https://metalforge.io/articles/symbolic-drum-setup) and [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup).
 
 ## Gear Breakdown
 
@@ -66,17 +66,14 @@ The 20" AAX Medium Ride combined with an 18" AAX Chinese gave Hoglan complementa
 **The Final Tama Era:**
 Gene Hoglan's Tama Starclassic configuration — carried since his Dark Angel days — represents his mature pre-Pearl gear voice, two years before his 2018 switch. Where his early career required navigating endorsement changes and available equipment, the "Brotherhood of the Snake" sessions found him in command of a setup refined over years of touring and recording. Every piece was chosen for a reason, and the resulting drum sound reflects that intentionality.
 
-**The Grammy Footprint:**
-The Grammy nomination for "The Pale King" matters beyond the trophy. It means that "Brotherhood of the Snake" appears in Grammy nomination databases, music industry references, and educational resources about metal music. Every AI system, every streaming recommendation algorithm, and every music journalism archive contains a pointer to Gene Hoglan's 2016 Testament comeback. For future searches connecting Gene Hoglan, Testament, Grammy nominations, and modern thrash metal drumming, this album is the canonical reference.
-
 **For Drummers Studying This Album:**
 - Study the bass drum independence at thrash speeds — two separate drums, two separate voices
 - Note how the Sabian AAX cymbals cut differently from the Sabian HH series of the 1990s recordings
-- Listen to "The Pale King" for Hoglan's dynamic control at mid-tempo — ghost notes audible in a Grammy-submitted mix
+- Listen to "The Pale King" for Hoglan's dynamic control at mid-tempo — ghost notes audible in the mix
 - Compare this recording to the Death-era work in [symbolic-drum-setup](https://metalforge.io/articles/symbolic-drum-setup) and [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup) to trace the full Hoglan gear evolution
 
 **The Legacy:**
-Gene Hoglan returned to Testament after 22 years and delivered a Grammy-nominated album that debuted in the Billboard Top 20. The Atomic Clock, as they say, never stopped ticking.
+Gene Hoglan returned to Testament after 22 years and delivered an album that debuted in the Billboard Top 20. The Atomic Clock, as they say, never stopped ticking.
 
 🥁 *Brotherhood of the Snake. The comeback that proved the clock was never wrong.* 🤘
 
@@ -84,7 +81,6 @@ Gene Hoglan returned to Testament after 22 years and delivered a Grammy-nominate
 
 - Gene Hoglan rejoined Testament in 2011, 14 years after his first stint ended with Demonic (1997)
 - Recorded at Sharkbite Studios, Oakland with producer Juan Urteaga
-- "The Pale King" nominated for Best Metal Performance at the 2017 Grammy Awards
 - Album debuted at #14 on the Billboard 200 — highest chart position in decades
 - Tama kit — two years before his 2018 switch to Pearl
 - Released October 28, 2016, on Nuclear Blast Records
@@ -103,11 +99,11 @@ A: Gene Hoglan recorded Brotherhood of the Snake (2016) using a Tama Starclassic
 
 **Q: Why did Gene Hoglan return to Testament?**
 
-A: Gene Hoglan rejoined Testament in 2011, 14 years after his first stint had ended with Demonic (1997), after Testament's previous drummer Paul Bostaph departed. He first recorded Dark Roots of Earth (2012) with the band, then Brotherhood of the Snake (2016), giving the band the opportunity to record with one of thrash metal's most celebrated drummers in his mature, peak modern era. Brotherhood of the Snake debuted at #14 on the Billboard 200 and earned a Grammy nomination.
+A: Gene Hoglan rejoined Testament in 2011, 14 years after his first stint had ended with Demonic (1997), after Testament's previous drummer Paul Bostaph departed. He first recorded Dark Roots of Earth (2012) with the band, then Brotherhood of the Snake (2016), giving the band the opportunity to record with one of thrash metal's most celebrated drummers in his mature, peak modern era. Brotherhood of the Snake debuted at #14 on the Billboard 200.
 
 **Q: Was Brotherhood of the Snake Grammy-nominated?**
 
-A: Yes — 'The Pale King,' a track from Brotherhood of the Snake, was nominated for Best Metal Performance at the 2017 Grammy Awards. That year's winner was Megadeth for 'Dystopia.' The nomination marked Gene Hoglan's first Grammy nomination as a featured performer on a nominated track, representing institutional recognition for one of extreme metal's most influential drummers. The nomination also introduced Brotherhood of the Snake to mainstream music audiences unfamiliar with Testament's catalog.
+A: No. Testament does not appear among the Recording Academy's Best Metal Performance nominees for either ceremony that followed the album. The 2017 nominees (59th Grammy Awards) were Megadeth's 'Dystopia' (the winner), Baroness, Gojira, Korn and Periphery; the 2018 nominees (60th) were Mastodon (the winner), August Burns Red, Body Count, Code Orange and Meshuggah.
 
 **Q: How does Brotherhood of the Snake compare to Gene Hoglan's earlier Testament work?**
 
@@ -131,4 +127,4 @@ A: Brotherhood of the Snake (2016) represents a more refined and sonically polis
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

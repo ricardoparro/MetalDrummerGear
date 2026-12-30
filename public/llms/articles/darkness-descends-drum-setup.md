@@ -12,7 +12,7 @@
 
 ## Overview
 
-When Dark Angel released "Darkness Descends" on October 6, 1986 on Combat Records, Gene Hoglan was 19 years old. The album's opening title track opened at 247 BPM — widely documented as the fastest recorded drum performance in thrash metal at the time. Before his work with Death, before Strapping Young Lad, before the Grammy-nominated Testament reunion, there was this: a teenager in North Hollywood laying down the album that would define extreme metal drumming for the next decade.
+When Dark Angel released "Darkness Descends" on October 6, 1986 on Combat Records, Gene Hoglan was 19 years old. The album's opening title track opened at 247 BPM — widely documented as the fastest recorded drum performance in thrash metal at the time. Before his work with Death, before Strapping Young Lad, before the Testament reunion, there was this: a teenager in North Hollywood laying down the album that would define extreme metal drumming for the next decade.
 
 "Darkness Descends" was recorded at Track Record Studios in North Hollywood with producer Bill Metoyer, who had already worked with Slayer on their early Combat releases. Metoyer understood extreme metal drum production — the close-mic technique, the compressed attack, the tight snare character that made underground thrash legible at speed. What he captured on Darkness Descends was something neither he nor Hoglan could have fully anticipated: a foundational document of what extreme metal drumming could be.
 
@@ -64,7 +64,7 @@ The 20" A Medium Ride, used primarily for bell accents and mid-tempo groove sect
 "Darkness Descends" is not a historical curiosity — it is an active document. Forty years after its release, drummers still study Hoglan's kick patterns on the title track, engineers still reference Metoyer's production as a model for extreme metal drum capture, and historians still cite 247 BPM as a marker on the timeline of what was possible.
 
 **The Nineteen-Year-Old Who Changed Everything:**
-Gene Hoglan in 1986 had no endorsement deals, no profile outside Southern California's extreme metal underground, and a mid-range Tama kit. What he had was a method — architectural, compositional, metronomically precise — that would prove itself resilient enough to anchor Grammy-nominated albums, landmark death metal recordings, and one of extreme metal's most celebrated career trajectories. All of that started here.
+Gene Hoglan in 1986 had no endorsement deals, no profile outside Southern California's extreme metal underground, and a mid-range Tama kit. What he had was a method — architectural, compositional, metronomically precise — that would prove itself resilient enough to anchor landmark death metal recordings, and one of extreme metal's most celebrated career trajectories. All of that started here.
 
 **The Gear in Context:**
 The Tama Imperialstar and Ludwig Acrolite were workmanlike tools. They did not limit what Hoglan could do; they revealed what Hoglan could do without the advantage of professional endorsements or premium equipment. If anything, the gap between the available gear and the resulting performance is the point. Darkness Descends is what happens when a great drummer plays great drums parts on adequate drums, and the parts win.
@@ -122,4 +122,4 @@ A: Gene Hoglan served as Dark Angel's drummer from the band's formation in the e
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

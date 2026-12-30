@@ -697,11 +697,11 @@ export const articles = {
     "year": 1999,
     "genre": "Melodic Death Metal",
     "label": "Spinefarm Records",
-    "studio": "Astia Studio, Imatra, Finland",
+    "studio": "Astia-Studios, Lappeenranta, Finland",
     "producer": "Anssi Kippo",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "Hatebreeder Drum Setup: Jaska Raatikainen's Gear on Children of Bodom's 1999 Debut",
     "description": "Discover the exact drum kit, cymbals, and gear Jaska Raatikainen used on Children of Bodom's Hatebreeder (1999). Complete breakdown of the early Tama configuration, Zildjian A Series cymbals, and Pearl Eliminator double pedal behind CoB's neo-classical death metal debut.",
@@ -718,9 +718,9 @@ export const articles = {
     "ogImage": "/images/albums/hatebreeder-drums.webp",
     "intro": {
       "title": "Finland's Debut: The Drum Kit Behind Hatebreeder",
-      "content": "Released on February 1, 1999, *Hatebreeder* is Children of Bodom's second full-length album and the record that established their signature neo-classical death metal sound on the global stage. Recorded at Astia Studio in Imatra, Finland — the home studio of producer Anssi Kippo, who would go on to engineer many of the most important Finnish metal records of the era — it introduced the fully-realized version of the fusion Alexi Laiho and Jaska Raatikainen had been developing since co-founding the band in Espoo in 1993.\n\nAt the center of *Hatebreeder*'s relentless momentum was Raatikainen, 19 years old at the sessions and already demonstrating the technical vocabulary that would make him one of melodic death metal's most respected drummers. His early Tama kit, paired with Zildjian A Series cymbals and Pearl Eliminator double pedals, delivered both the velocity required for the album's most aggressive passages and the musical sensitivity needed to track Janne Wirman's neo-classical keyboard countermelodies and Alexi Laiho's guitar runs.\n\n*Hatebreeder* sits at the origin point of the Children of Bodom discovery cluster: it is the entry album for any listener tracing Jaska Raatikainen's career, the debut record that established the CoB sound, and the session that launched one of Finnish metal's most distinctive drummer-gear combinations. This article breaks down every component of Raatikainen's setup on *Hatebreeder* — the early Tama shells, the Zildjian A Series cymbal selection, the Pearl Eliminator double pedal, and the stylistic approach that launched a career.",
+      "content": "Released in 1999, *Hatebreeder* is Children of Bodom's second full-length album and the record that established their signature neo-classical death metal sound on the global stage. Recorded at Astia Studio in Lappeenranta, Finland — the home studio of producer Anssi Kippo, who would go on to engineer many of the most important Finnish metal records of the era — it introduced the fully-realized version of the fusion Alexi Laiho and Jaska Raatikainen had been developing since co-founding the band in Espoo in 1993.\n\nAt the center of *Hatebreeder*'s relentless momentum was Raatikainen, 19 years old at the sessions and already demonstrating the technical vocabulary that would make him one of melodic death metal's most respected drummers. His early Tama kit, paired with Zildjian A Series cymbals and Pearl Eliminator double pedals, delivered both the velocity required for the album's most aggressive passages and the musical sensitivity needed to track Janne Wirman's neo-classical keyboard countermelodies and Alexi Laiho's guitar runs.\n\n*Hatebreeder* sits at the origin point of the Children of Bodom discovery cluster: it is the entry album for any listener tracing Jaska Raatikainen's career, the second record, where the CoB sound was established, and the session that launched one of Finnish metal's most distinctive drummer-gear combinations. This article breaks down every component of Raatikainen's setup on *Hatebreeder* — the early Tama shells, the Zildjian A Series cymbal selection, the Pearl Eliminator double pedal, and the stylistic approach that launched a career.",
       "keyPoints": [
-        "Recorded at Astia Studio, Imatra — Anssi Kippo's first major CoB production",
+        "Recorded at Astia-Studios, Lappeenranta — produced and recorded by Anssi Kippo, who also produced and recorded the debut",
         "Jaska Raatikainen, age 19 — early Tama configuration before the Starclassic era",
         "Zildjian A Series cymbals throughout — pre-endorsement, continuing through Follow the Reaper and Hate Crew Deathroll",
         "Pearl Eliminator double pedal — cam-driven foundation for the neo-classical double-kick approach",
@@ -844,14 +844,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording at Astia Studio: Capturing the CoB Sound at Its Origin",
-      "content": "Astia Studio in Imatra, Finland was Anssi Kippo's production base, and it became the defining recording environment for the early Children of Bodom sound. The studio's capabilities and Kippo's engineering approach established a template for Finnish melodic death metal production that influenced numerous subsequent records.\n\n**Drum Isolation and Shell Capture:**\nRaatikainen's Tama kit was recorded with close miking on each shell, capturing the attack and definition that the maple construction produced naturally. Room mics provided controlled ambience without washing out the precision of the double-kick work — a balance critical for an album where every note of Raatikainen's playing needed to be heard against dense keyboard and guitar layers.\n\n**Kick Drum Treatment:**\nThe double bass configuration presented the same mix challenge it would on every subsequent CoB record: two 22\" kick drums producing sustained low-frequency information across fast patterns risked muddying the mix. Kippo's approach focused kick EQ on the upper attack transient rather than sub-bass frequencies, keeping the double-bass patterns audible as rhythmic information rather than sonic weight. The result on *Hatebreeder* established the kick drum sound that defined the early CoB template.\n\n**Cymbal Balance in a Keyboard-Dense Mix:**\nJanne Wirman's keyboards occupied substantial harmonic space on every track. The Zildjian A Series' natural brightness and cut allowed cymbal tracks to sit in the mix without competing directly with keyboard harmonics — a tonal advantage of the A Series' lathing profile in dense, layered arrangements.\n\n**Performance Approach:**\nThe *Hatebreeder* sessions prioritized complete takes. Raatikainen's ability to maintain consistent feel and accuracy across full-song performances at extreme tempos — demonstrated here for the first time in a major studio context — was a foundational characteristic of his contribution to Children of Bodom's sound.",
-      "keyTechniques": [
-        "Close miking of Tama shells for attack definition through keyboard-heavy arrangements",
-        "Kick EQ focused on upper attack transient to maintain intelligibility in double-bass passages",
-        "Zildjian A Series natural brightness reduced post-processing needed to balance against keyboards",
-        "Full-song performance takes preserved feel and momentum — first major CoB studio context for Raatikainen"
-      ]
+      "title": "Recording at Astia-Studios",
+      "content": "*Hatebreeder* was produced and recorded by Anssi Kippo at Astia-studio and mixed by Mikko Karmila. The session details here come from Kippo's own account on the Astia-studio blog (astiastudio.fi), \"5 interesting facts that you haven't heard before about Children Of Bodom's Hatebreeder album\".\n\nKippo writes that, as with the debut, the band recorded at Astia-studio, which was then in the centre of Lappeenranta, Finland, and that they arrived to start the session on 4 December 1998. He recorded to ADAT — S-VHS tapes carrying 8 tracks each — on five machines, for 40 tracks in total.\n\nAccording to Kippo, in a reply under his post, Karmila used drum samples in the mix, and because the album was recorded to ADAT tape there was no editing: \"everything you hear is played by the band.\""
     },
     "trackAnalysis": [
       {
@@ -906,7 +900,7 @@ export const articles = {
     "faq": [
       {
         "question": "What drums did Jaska Raatikainen use on Hatebreeder?",
-        "answer": "On *Hatebreeder* (1999), Jaska Raatikainen played an early Tama configuration — maple shells in a 6-piece double-kick setup with twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"). This was the pre-Starclassic era, distinct from the Tama Starclassic Maple setup documented on *Hate Crew Deathroll* (2003) and the Pearl Masters endorsement that followed. Recorded at Astia Studio in Imatra with producer Anssi Kippo, the early Tama configuration delivered the attack definition and melodic sustain that Children of Bodom's neo-classical death metal arrangements required. For Raatikainen's complete gear history across CoB's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen)."
+        "answer": "On *Hatebreeder* (1999), Jaska Raatikainen played an early Tama configuration — maple shells in a 6-piece double-kick setup with twin 22\" x 18\" bass drums, rack toms (10\" and 12\"), and floor toms (14\" and 16\"). This was the pre-Starclassic era, distinct from the Tama Starclassic Maple setup documented on *Hate Crew Deathroll* (2003) and the Pearl Masters endorsement that followed. Recorded at Astia Studio in Lappeenranta with producer Anssi Kippo, the early Tama configuration delivered the attack definition and melodic sustain that Children of Bodom's neo-classical death metal arrangements required. For Raatikainen's complete gear history across CoB's career, see the [Jaska Raatikainen drummer profile](/drummer/jaska-raatikainen)."
       },
       {
         "question": "What pedals did Jaska Raatikainen use on Hatebreeder?",
@@ -1012,7 +1006,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-30"
         },
         {
           "@type": "MusicAlbum",
@@ -1021,7 +1015,7 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Children of Bodom"
           },
-          "datePublished": "1999-02-01",
+          "datePublished": "1999",
           "genre": "Melodic Death Metal",
           "recordLabel": {
             "@type": "Organization",

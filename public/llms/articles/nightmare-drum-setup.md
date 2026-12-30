@@ -16,7 +16,7 @@ Released on July 27, 2010, *Nightmare* is the fifth studio album from Avenged Se
 
 Portnoy's role on *Nightmare* is unique in the MetalForge catalog and in modern metal history: a guest fill-in who was not auditioning for the position, not joining the band, and not trying to impose his own identity on the recording. His task was to learn The Rev's compositions as faithfully as possible and deliver them with the technical authority and emotional weight the tribute demanded. It is one of the most selfless performances in contemporary heavy metal drumming.
 
-The result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and was certified Platinum in the United States. The single "So Far Away," a ballad dedicated directly to The Rev, received a **Grammy nomination**. The album reached No. 5 on the UK Albums Chart and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.
+The result debuted at #1 on the Billboard 200 — Avenged Sevenfold's first chart-topper — and was certified Platinum in the United States. The single "So Far Away" is a ballad dedicated directly to The Rev. The album reached No. 5 on the UK Albums Chart and became a landmark in A7X's commercial and artistic trajectory, serving as the bridge between The Rev era and the Arin Ilejay era that followed.
 
 For the drum gear, Portnoy brought his 2010 touring configuration: a **Tama Starclassic Maple** kit and a **Sabian HHX Evolution cymbal rig** — equipment refined across years of high-demand Dream Theater touring. He was in peak physical and technical form, having just completed the *Black Clouds & Silver Linings* (2009) cycle. The Nightmare sessions put that form in service of someone else's music, which makes the performances all the more remarkable.
 
@@ -35,7 +35,7 @@ This article documents the gear Mike Portnoy used on *Nightmare*, the context of
 
 For the *Nightmare* sessions, Mike Portnoy brought a Tama Starclassic Maple kit — the shell platform that had defined much of his mid-period career and remained in his arsenal for guest and touring contexts alongside the Starclassic Bubinga he used for Dream Theater's studio work.
 
-The Starclassic Maple's character suited the *Nightmare* material well. Where bubinga delivers sharper attack and faster decay — ideal for the technical complexity of Dream Theater's *Systematic Chaos* — maple shells produce a warmer, more resonant fundamental tone that supports the emotional weight of A7X's arrangements. "So Far Away," the album's Grammy-nominated tribute ballad to The Rev, required a kit that could hold space rather than cut through it. The maple shells' sustain and warmth delivered that.
+The Starclassic Maple's character suited the *Nightmare* material well. Where bubinga delivers sharper attack and faster decay — ideal for the technical complexity of Dream Theater's *Systematic Chaos* — maple shells produce a warmer, more resonant fundamental tone that supports the emotional weight of A7X's arrangements. "So Far Away," the album's tribute ballad to The Rev, required a kit that could hold space rather than cut through it. The maple shells' sustain and warmth delivered that.
 
 Portnoy's configuration was his established large-format touring setup: double 22"x18" bass drums, five rack toms (8" through 14"), and three floor toms (14", 16", 18"). The Rev had been a drummer who used an expansive kit — multiple toms, complex cymbal arrangements — so Portnoy's large touring rig was well-suited to covering The Rev's original drum parts without compromise.
 
@@ -65,7 +65,7 @@ For an album recorded under significant emotional and time pressure — the band
 
 The gear he brought — Tama Starclassic Maple kit and Sabian HHX Evolution cymbals — was the equipment of a drummer at the peak of his technical and creative powers. But the performance required something beyond technical command: the discipline to disappear entirely into The Rev's compositions, to serve another drummer's vision with complete fidelity, and to do so under the emotional weight of grief, time pressure, and the scrutiny of one of metal's most devoted fan communities.
 
-That *Nightmare* debuted at #1, received a Grammy nomination for "So Far Away," and is still regularly cited by A7X fans as one of the band's most important records says everything about the quality of that service. Portnoy gave the A7X community The Rev's album. That is the most accurate description of what happened on *Nightmare* — and it is a remarkable thing to have done.
+That *Nightmare* debuted at #1 and is still regularly cited by A7X fans as one of the band's most important records says everything about the quality of that service. Portnoy gave the A7X community The Rev's album. That is the most accurate description of what happened on *Nightmare* — and it is a remarkable thing to have done.
 
 For the Dream Theater arc that preceded this, see the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) and the [Mike Portnoy drummer profile](/drummer/mike-portnoy). For what came next in the A7X drummer story, see the [Hail to the King drum setup article](/articles/hail-to-the-king-drum-setup) and the [Arin Ilejay drum setup guide](/articles/arin-ilejay-drum-setup).
 
@@ -74,7 +74,7 @@ For the Dream Theater arc that preceded this, see the [Systematic Chaos drum set
 - Mike Portnoy served as a tribute guest fill-in — not an official A7X member — recording The Rev's own drum compositions
 - The Rev (Jimmy Sullivan) died December 28, 2009 at age 28; Portnoy was personally close to Sullivan and accepted out of respect
 - Nightmare debuted at #1 on the Billboard 200 — Avenged Sevenfold's first US #1
-- "So Far Away" received a Grammy nomination — the album's defining tribute ballad
+- "So Far Away" — the album's defining tribute ballad
 - Tama Starclassic Maple kit + Sabian HHX Evolution cymbal rig — Portnoy's 2010 touring configuration
 - Fills the A7X drummer arc: [The Rev era] → Nightmare (Portnoy 2010) → Hail to the King (Ilejay 2013)
 - Portnoy left Dream Theater in September 2010; Nightmare was recorded before his DT departure
@@ -103,10 +103,6 @@ A: Nightmare (2010) is the last Avenged Sevenfold album associated with The Rev 
 **Q: What drums did Mike Portnoy use on the Nightmare album?**
 
 A: Mike Portnoy used a Tama Starclassic Maple kit for the Nightmare (2010) sessions — his 2010 touring configuration featuring double 22"x18" bass drums, five rack toms (8" through 14"), and three floor toms (14", 16", 18"). His cymbal rig was Sabian HHX Evolution, carried over from the Black Clouds & Silver Linings touring setup — crashes, ride, chinese, and splash. He played his Promark Mike Portnoy TXMP420XW-AG Signature sticks throughout the sessions. For the full Mike Portnoy gear story, see the [Mike Portnoy kit guide](/articles/whats-in-mike-portnoys-kit).
-
-**Q: Was Avenged Sevenfold's Nightmare Grammy-nominated?**
-
-A: "So Far Away" — the Grammy-nominated tribute ballad from Nightmare — received Academy recognition for its emotional power and craft. The album debuted at #1 on the Billboard 200, was certified Platinum in the United States, and reached No. 5 on the UK Albums Chart. Nightmare is Avenged Sevenfold's highest-charting album and one of the most commercially successful heavy metal records of 2010.
 
 ## Related Articles
 

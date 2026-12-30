@@ -12,7 +12,7 @@
 
 ## Overview
 
-When Behemoth set out to follow *The Satanist* — the 2014 album that had been named Album of the Year by virtually every major metal publication and earned a Grammy nomination — they faced a creative challenge of the highest order. How does a band follow the most celebrated record of its career without either repeating itself or losing the audience the previous album had won? The answer arrived on October 5, 2018: *I Loved You at Your Darkest*, the eleventh studio album from the Polish blackened death metal pioneers.
+When Behemoth set out to follow *The Satanist* — the 2014 album that had been named Album of the Year by virtually every major metal publication — they faced a creative challenge of the highest order. How does a band follow the most celebrated record of its career without either repeating itself or losing the audience the previous album had won? The answer arrived on October 5, 2018: *I Loved You at Your Darkest*, the eleventh studio album from the Polish blackened death metal pioneers.
 
 Released through Metal Blade Records in North America, Nuclear Blast in mainland Europe, and Mystic Production in Poland, the album debuted at number one on the Polish OLiS chart and reached number 65 on the US Billboard 200 — Behemoth's highest US chart position to that point. It also marked a deliberate sonic evolution. Where *The Satanist* had emphasized depth, darkness, and ceremonial gravity, *I Loved You at Your Darkest* introduced experimental choral textures, child-vocal samples on the opening "Solve" instrumental and the closing track "We Are the Next 1000 Years," and a broader palette of arrangement decisions designed to push Behemoth's sound forward rather than retread comfortable territory.
 
@@ -128,4 +128,4 @@ A: I Loved You at Your Darkest debuted at number one on the Polish OLiS chart �
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

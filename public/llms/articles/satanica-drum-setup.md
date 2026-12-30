@@ -58,7 +58,7 @@ The two-crash spread — 16" and 18" Byzance — provided the accent vocabulary 
 
 What distinguishes *Satanica* from Behemoth's earlier catalog is precisely the quality of intention on display. Where the band's first albums were raw documents of black metal ferocity, *Satanica* represents a conscious upgrade: better gear, better studio environment, better compositional architecture. Inferno's drumming reflects that upgrade at every level. The blast beats are faster and more precise; the kick drum patterns more varied; the hi-hat articulation more controlled. None of these qualities emerged by accident — they required the right instrument (Pearl Reference Series), the right pedal mechanism (Eliminator), and the right cymbal construction (early Paiste Signature Dark Energy) to capture in a studio context.
 
-For collectors, historians, and students of extreme metal drumming, *Satanica* deserves its position as the arc's origin. Studying Inferno's performance on this album — before the Pearl Masters Premium of *Thelema.6*, before the Pearl Reference Series returned for *Evangelion* and *The Satanist*, before the Grammy nomination and global recognition — is to encounter the source material. Everything that made Inferno one of extreme metal's most respected drummers is present here in formative form.
+For collectors, historians, and students of extreme metal drumming, *Satanica* deserves its position as the arc's origin. Studying Inferno's performance on this album — before the Pearl Masters Premium of *Thelema.6*, before the Pearl Reference Series returned for *Evangelion* and *The Satanist*, before the global recognition — is to encounter the source material. Everything that made Inferno one of extreme metal's most respected drummers is present here in formative form.
 
 For the next chapter — the blast beat technique expanding and the gear evolving — the [Thelema.6 drum setup breakdown](/articles/thelema-6-drum-setup) documents the 2000 transition album. The [Demigod drum setup](/articles/demigod-drum-setup) documents the full arrival of the blackened death metal approach. And the [Inferno drummer profile](/drummer/inferno) maps the complete career from *Satanica* through today.
 
@@ -112,4 +112,4 @@ A: For Satanica (1999), Inferno used Paiste Signature Dark Energy cymbals in ear
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

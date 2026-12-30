@@ -4160,7 +4160,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Inferno's drum setup for Behemoth's The Satanist (2014). Discover the Pearl Reference Series kit, Pearl Reference Series snare, and Paiste cymbals that powered extreme metal's Album of the Year.",
     "ogImage": "/images/albums/the-satanist-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-30",
     "isAlbumArticle": true,
     "label": "Metal Blade Records",
     "producer": "Behemoth / Wojtek & Sławek Wiesławski"

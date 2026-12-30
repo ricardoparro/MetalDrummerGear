@@ -70,7 +70,7 @@ For Inferno, *The Apostasy* represented a decisive step beyond the *Demigod* blu
 **For Drummers Studying The Apostasy:**
 The primary lesson is scale. Inferno's technical vocabulary on this album is not fundamentally different from *Demigod* — the blast beats, the kick patterns, the snare precision are all continuous from that record. What changes is the production context: the tympani layer, the grandiose ambition, the cinematic scope. Learning to play within that larger sonic canvas — to let the production work with you rather than around you — is the skill *The Apostasy* demonstrates.
 
-For the albums that frame this one, see the [Demigod drum setup](/articles/demigod-drum-setup) (2004) and the [Evangelion drum setup](/articles/evangelion-drum-setup) (2009). For Inferno's complete career gear evolution, the [What's In Inferno's Kit breakdown](/articles/whats-in-infernos-kit) and the [Inferno drummer profile](/drummer/inferno) cover the full picture from raw black metal origins to the Grammy-nominated present.
+For the albums that frame this one, see the [Demigod drum setup](/articles/demigod-drum-setup) (2004) and the [Evangelion drum setup](/articles/evangelion-drum-setup) (2009). For Inferno's complete career gear evolution, the [What's In Inferno's Kit breakdown](/articles/whats-in-infernos-kit) and the [Inferno drummer profile](/drummer/inferno) cover the full picture from raw black metal origins to the present.
 
 ## Key Facts
 
@@ -127,4 +127,4 @@ A: "At the Left Hand ov God" is the most-streamed Behemoth track from the blacke
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

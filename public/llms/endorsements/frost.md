@@ -30,7 +30,7 @@ Frost endorses Tama for hardware / pedals. They play the Tama Iron Cobra Power G
 
 ## Endorsement History
 
-- **1996** (Drums): Signed with Pearl — Recorded Satyricon's "Nemesis Divina" on a Pearl Export kit, the entry-level setup behind Norwegian black metal's defining blast-beat record
+- **1993** (Drums): Signed with Pearl — A purchase, not an endorsement signing: Frost bought the Pearl kit of Mayhem's Hellhammer when Hellhammer changed kits in 1993 and used it on many recordings, as he told RMP Magazine in an interview published 1 August 2016 (https://rock-metal-punk.org/satyricon/)
 - **1996** (Cymbals): Signed with Paiste — Paired his Pearl kit with Paiste 2002 series cymbals, the icy, aggressive voice of the early-1990s Norwegian black metal scene
 - **1996** (Drumsticks): Signed with Vic Firth — Settled on Vic Firth 5B sticks for the single-pedal blast-beat work that built his reputation on "Nemesis Divina"
 - **1999** (Drumsticks): Switched from Vic Firth 5B to Vic Firth American Classic Extreme 5B — Upgraded to the reinforced American Classic Extreme 5B model to survive the punishing physical demands of touring Satyricon and the newly formed 1349 simultaneously
@@ -59,4 +59,4 @@ A: See the Endorsement History section above for a full timeline of Frost's bran
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

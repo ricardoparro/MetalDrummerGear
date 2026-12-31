@@ -22,6 +22,7 @@ test('full generation includes every family once, before its consumers', () => {
   const ordered = generatorOrder(names);
   assert.deepEqual([...ordered].sort(), names.sort());
   const before = (producer, consumer) => assert.ok(ordered.indexOf(`generate-llms-${producer}.cjs`) < ordered.indexOf(`generate-llms-${consumer}.cjs`));
+  before('lists', 'full');
   before('endorsements', 'drummers');
   before('drummers', 'articles');
   before('drummers', 'genre-gear-guides');

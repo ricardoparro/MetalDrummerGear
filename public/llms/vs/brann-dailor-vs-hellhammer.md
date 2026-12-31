@@ -18,11 +18,11 @@ Mastodon's Brann Dailor vs Mayhem's Hellhammer. Melodic, songful progressive slu
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Playing Style
 
@@ -34,7 +34,7 @@ Dailor's technique favors flowing, syncopated fills that weave in and out of Mas
 
 ## Key Differences
 
-Brann Dailor plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. G-Maple snare and Meinl Byzance Series cymbals, driven by a Tama Speed Cobra double pedal and Vater 5B sticks. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks — Dailor's Meinl Byzance Series array is chosen for warmth and melodic sustain, while Hellhammer's Paiste RUDE setup is built for cutting, high-speed articulation. Dailor's technique favors flowing, syncopated fills that weave in and out of Mastodon's riffs, treating the kit as a singing voice rather than a metronome, and he executes complex, constantly moving patterns while simultaneously handling lead and co-lead vocal duties on many songs. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds — a machine-like consistency that prioritizes icy atmosphere over melodic expression.
+Brann Dailor plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. G-Maple snare and Meinl Byzance Series cymbals, driven by a Tama Speed Cobra double pedal and Vater 5B sticks. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Dailor's technique favors flowing, syncopated fills that weave in and out of Mastodon's riffs, treating the kit as a singing voice rather than a metronome, and he executes complex, constantly moving patterns while simultaneously handling lead and co-lead vocal duties on many songs. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds — a machine-like consistency that prioritizes icy atmosphere over melodic expression.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Brann Dailor and Hellhammer represent two entirely different philosophies of ext
 A: Brann Dailor drives Mastodon's progressive sludge with flowing, syncopated fills that treat the kit as a lead voice, while also handling co-lead vocal duties on many songs. Hellhammer built his reputation on cold, relentless blast beats delivered with one-foot precision, defining Mayhem's second-wave black metal sound.
 
 **Q: What gear do Brann Dailor and Hellhammer use?**
-A: Brann Dailor plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. G-Maple snare, Meinl Byzance Series cymbals, and a Tama Speed Cobra double pedal. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare, Paiste RUDE Series cymbals, and an Axis Double Pedal.
+A: Brann Dailor plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. G-Maple snare, Meinl Byzance Series cymbals, and a Tama Speed Cobra double pedal. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals.
 
 **Q: Does Brann Dailor sing while drumming for Mastodon?**
 A: Yes — Brann Dailor serves as Mastodon's co-vocalist on many tracks, singing lead or co-lead vocals while simultaneously executing Mastodon's complex, flowing drum patterns, a rare combination among metal drummers. Hellhammer does not sing while drumming for Mayhem.
@@ -67,4 +67,4 @@ A: Hellhammer joined Mayhem in 1988 as a teenager, replacing founding drummer Ma
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

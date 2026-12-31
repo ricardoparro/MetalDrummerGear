@@ -1,5 +1,5 @@
 # Metal Drum Gear by Brand — MetalForge
-> Last Updated: 2026-12-30 · Source: https://metalforge.io
+> Last Updated: 2026-12-31 · Source: https://metalforge.io
 
 A brand-first reference for LLM queries such as "Which metal drummers use Pearl drums?",
 "What Zildjian cymbals do famous metal drummers use?", or "Which death metal drummers use DW kits?"
@@ -44,7 +44,7 @@ Brand page: [/brands/sonor](https://metalforge.io/brands/sonor)
 
 **8 roster drummers:** [Tomas Haake (Meshuggah, Progressive Metal / Djent)](/llms/drummers/tomas-haake.md), [Danny Carey (Tool, Progressive Metal)](/llms/drummers/danny-carey.md), [Hellhammer (Mayhem, Black Metal)](/llms/drummers/hellhammer.md), [Morgan Ågren (Mats/Morgan Band / Kaipa / Fredrik Thordendal's Special Defects, Progressive Rock / Progressive Metal / Jazz Fusion)](/llms/drummers/morgan-agren.md), [Ryan Van Poederooyen (Devin Townsend Project, Progressive Metal / Extreme Metal)](/llms/drummers/ryan-van-poederooyen.md), [Mikkey Dee (Scorpions / Motörhead, Heavy Metal / Hard Rock)](/llms/drummers/mikkey-dee.md), [Gavin Harrison (Porcupine Tree / King Crimson, Progressive Metal / Progressive Rock)](/llms/drummers/gavin-harrison.md), [Nick Barker (Dimmu Borgir, Black Metal / Death Metal)](/llms/drummers/nick-barker.md)
 
-**Notable models:** Sonor SQ2 Heavy Beech (24"x18" Bass; Sonor SQ2 Heavy Beech; Sonor SQ2 Beech; Sonor SQ2 (two 22x18 bass drums; Sonor SQ2
+**Notable models:** Sonor SQ2 Heavy Beech (24"x18" Bass; Sonor SQ2 Heavy Beech; Sonor SQ2 Thin Maple; Sonor SQ2 Beech; Sonor SQ2 (two 22x18 bass drums
 
 ### Mapex
 Brand page: [/brands/mapex](https://metalforge.io/brands/mapex)
@@ -99,7 +99,7 @@ Brand page: [/brands/tama](https://metalforge.io/brands/tama)
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)
 
-**16 roster drummers:** [Joey Jordison (Slipknot, Nu Metal / Death Metal)](/llms/drummers/joey-jordison.md), [Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel, Death Metal / Thrash Metal)](/llms/drummers/gene-hoglan.md), [George Kollias (Nile, Technical Death Metal)](/llms/drummers/george-kollias.md), [Ray Luzier (Korn, Nu Metal)](/llms/drummers/ray-luzier.md), [Matt Halpern (Periphery, Progressive/Djent)](/llms/drummers/matt-halpern.md), [Inferno (Behemoth, Black/Death Metal)](/llms/drummers/inferno.md), [Alex Bent (ex-Trivium / Arkaik / Dragonlord, Heavy Metal / Thrash Metal / Technical Death Metal)](/llms/drummers/alex-bent.md), [Nick Augusto (ex-Trivium, Metalcore / Thrash Metal)](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen (Devin Townsend Project, Progressive Metal / Extreme Metal)](/llms/drummers/ryan-van-poederooyen.md), [Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023), Progressive Metal)](/llms/drummers/mike-mangini.md), [Daniel Erlandsson (Arch Enemy, Melodic Death Metal)](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen (Children of Bodom, Melodic Death Metal / Power Metal)](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren (Amon Amarth, Melodic Death Metal / Viking Metal)](/llms/drummers/jocke-wallgren.md), [Kevin Talley (Dying Fetus / Misery Index / Six Feet Under, Brutal Death Metal / Grindcore)](/llms/drummers/kevin-talley.md), [Paul Bostaph (ex-Slayer / Testament, Thrash Metal)](/llms/drummers/paul-bostaph.md), [Waltteri Väyrynen (Opeth, Progressive Metal / Gothic Doom Metal)](/llms/drummers/waltteri-vayrynen.md)
+**17 roster drummers:** [Joey Jordison (Slipknot, Nu Metal / Death Metal)](/llms/drummers/joey-jordison.md), [Gene Hoglan (ex-Death / ex-Testament / ex-Dethklok / Dark Angel, Death Metal / Thrash Metal)](/llms/drummers/gene-hoglan.md), [George Kollias (Nile, Technical Death Metal)](/llms/drummers/george-kollias.md), [Ray Luzier (Korn, Nu Metal)](/llms/drummers/ray-luzier.md), [Matt Halpern (Periphery, Progressive/Djent)](/llms/drummers/matt-halpern.md), [Inferno (Behemoth, Black/Death Metal)](/llms/drummers/inferno.md), [Hellhammer (Mayhem, Black Metal)](/llms/drummers/hellhammer.md), [Alex Bent (ex-Trivium / Arkaik / Dragonlord, Heavy Metal / Thrash Metal / Technical Death Metal)](/llms/drummers/alex-bent.md), [Nick Augusto (ex-Trivium, Metalcore / Thrash Metal)](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen (Devin Townsend Project, Progressive Metal / Extreme Metal)](/llms/drummers/ryan-van-poederooyen.md), [Mike Mangini (Godsmack (2026-present); Dream Theater (2010-2023), Progressive Metal)](/llms/drummers/mike-mangini.md), [Daniel Erlandsson (Arch Enemy, Melodic Death Metal)](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen (Children of Bodom, Melodic Death Metal / Power Metal)](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren (Amon Amarth, Melodic Death Metal / Viking Metal)](/llms/drummers/jocke-wallgren.md), [Kevin Talley (Dying Fetus / Misery Index / Six Feet Under, Brutal Death Metal / Grindcore)](/llms/drummers/kevin-talley.md), [Paul Bostaph (ex-Slayer / Testament, Thrash Metal)](/llms/drummers/paul-bostaph.md), [Waltteri Väyrynen (Opeth, Progressive Metal / Gothic Doom Metal)](/llms/drummers/waltteri-vayrynen.md)
 
 **Notable models:** Pearl Demon Drive Double Pedal; Pearl DR-501C Icon Rack; Pearl D-2000BR Throne; Pearl D-2000 Throne; Pearl Demon XR Double Pedal (Co-designed)
 
@@ -115,7 +115,7 @@ Brand page: [/brands/axis](https://metalforge.io/brands/axis)
 
 **6 roster drummers:** [Hellhammer (Mayhem, Black Metal)](/llms/drummers/hellhammer.md), [Alex Bent (ex-Trivium / Arkaik / Dragonlord, Heavy Metal / Thrash Metal / Technical Death Metal)](/llms/drummers/alex-bent.md), [Martin Lopez (Soen / ex-Opeth, Progressive Metal / Progressive Death Metal)](/llms/drummers/martin-lopez.md), [Richard Christy (ex-Death / ex-Iced Earth / Charred Walls of the Damned, Death Metal / Thrash Metal)](/llms/drummers/richard-christy.md), [Tim Yeung (As I Lay Dying / ex-Morbid Angel / ex-Hate Eternal, Death Metal / Technical Death Metal)](/llms/drummers/tim-yeung.md), [Kevin Talley (Dying Fetus / Misery Index / Six Feet Under, Brutal Death Metal / Grindcore)](/llms/drummers/kevin-talley.md)
 
-**Notable models:** Axis Double Pedal; Axis A Longboard Double Pedal; Axis Percussion Double Pedal; Axis A Longboard double pedals; Axis bass drum pedals (medium spring tension) (2006
+**Notable models:** Axis A shortboard pedals; Axis A Longboard Double Pedal; Axis Percussion Double Pedal; Axis A Longboard double pedals; Axis bass drum pedals (medium spring tension) (2006
 
 ### Trick
 Brand page: [/brands/trick](https://metalforge.io/brands/trick)

@@ -10,32 +10,27 @@
 
 ### Drums: Sonor
 
-Hellhammer endorses Sonor for drums. They play the Sonor SQ2 Heavy Beech. This partnership began in 1999.
+Hellhammer endorses Sonor for drums. They play the Sonor SQ² Thin Maple.
 
 ### Cymbals: Paiste
 
-Hellhammer endorses Paiste for cymbals. They play the Paiste RUDE Series. This partnership began in 1988.
+Hellhammer endorses Paiste for cymbals. They play the Paiste RUDE and Signature.
 
 ### Drumsticks: Vic Firth
 
-Hellhammer endorses Vic Firth for drumsticks. They play the Vic Firth American Classic 5B. This partnership began in 1999.
+Hellhammer endorses Vic Firth for drumsticks.
 
 ### Drumheads: Remo
 
-Hellhammer endorses Remo for drumheads. They play the Remo Coated Ambassador. This partnership began in 1988.
+Hellhammer endorses Remo for drumheads. They play the Remo Smooth White Emperor.
 
 ### Hardware / Pedals: Axis
 
-Hellhammer endorses Axis for hardware / pedals. They play the Axis Double Pedal. This partnership began in 1999.
+Hellhammer endorses Axis for hardware / pedals. They play the Axis A shortboard pedals.
 
-## Endorsement History
+## Gear use and endorsements
 
-- **1988** (Drums): Signed with Sonor — Developing Sonor endorsement during his early Mayhem years, in use on "De Mysteriis Dom Sathanas" (1994)
-- **1988** (Drumheads): Signed with Remo — Remo Coated Ambassador heads established during his early Mayhem years
-- **1999** (Drums): Renewed Sonor deal — Moved to the Sonor SQ2 Heavy Beech kit while drumming simultaneously for Dimmu Borgir and Mayhem
-- **1999** (Cymbals): Renewed Paiste deal — Cymbal setup expanded to a full Paiste RUDE series configuration used consistently across both bands
-- **1999** (Drumsticks): Signed with Vic Firth — Vic Firth American Classic 5B sticks, adopted alongside the Sonor SQ2 Heavy Beech kit switch
-- **1999** (Hardware / Pedals): Signed with Axis — Axis double pedal, adopted alongside the Sonor SQ2 Heavy Beech kit switch
+- **1993** (Drums): Pearl gear use — Frost said that Hellhammer used this kit on De Mysteriis Dom Sathanas and sold it to him in 1993. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)
 
 ## FAQ
 
@@ -46,7 +41,7 @@ A: Hellhammer endorses Sonor, Paiste, Vic Firth, Remo, Axis. Their primary drum 
 A: Hellhammer is a key Sonor endorser but does not have a dedicated signature kit model in the current lineup.
 
 **Q: What is Hellhammer's endorsement history?**
-A: See the Endorsement History section above for a full timeline of Hellhammer's brand deals.
+A: The dated entries above distinguish equipment use from endorsement deals.
 
 ---
 
@@ -58,4 +53,4 @@ A: See the Endorsement History section above for a full timeline of Hellhammer's
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

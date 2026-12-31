@@ -25,7 +25,7 @@ This article breaks down the Ludwig-based kit Ward used, his Super Zyn cymbal se
 - **Drums:** Ludwig Ludwig Standard / Club Date Series (Silver Sparkle finish)
 - **Snare:** Ludwig Ludwig Acrolite, 14" x 5"
 - **Cymbals:** Super Zyn — Super Zyn
-- **Hardware / Pedals:** Ludwig Speed King; Ludwig Atlas Hi-Hat Stand; Ludwig Standard Throne; Pro-Mark Standard (5A or 5B equivalent)
+- **Hardware / Pedals:** Ludwig Speed King; Ludwig Atlas Hi-Hat Stand; Ludwig Standard Throne; Drumsticks (model unconfirmed)
 - **Heads:** Remo Ambassador Coated (batter), Remo Ambassador Snare Side (resonant)
 - **Snare tuning:** Medium-high tension for crack and projection
 
@@ -121,4 +121,4 @@ A: A vintage Ludwig drum kit from the late 1960s to early 1970s — similar to w
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

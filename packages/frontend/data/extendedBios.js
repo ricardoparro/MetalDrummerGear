@@ -2315,7 +2315,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
 - **Snare**: Ludwig Supraphonic 14"x6.5" (400 series)
 - **Cymbals**: Super Zyn (1968-1971, debut through Paranoid), then Zildjian (1971-1978, Master of Reality through Never Say Die!)
 - **Hardware**: Ludwig hardware (Speed King Pedal, stands, throne)
-- **Sticks**: Various 2B or 5B sizes
+- **Sticks**: Brand and size unconfirmed for these sessions
 - **Heads**: Remo (Ambassador/Emperor)
 
 **Notable Gear Choices:**
@@ -2346,7 +2346,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
           { q: 'What drum set does Bill Ward use?', a: 'Bill Ward\'s drum set typically centered on a 24" bass drum and 13" and 16" toms in Ludwig Standard / Club Date Series shells, driven by a single Ludwig Speed King Pedal and Ludwig throne, with a 20" Zildjian Ride anchoring the kit from Master of Reality onward.' },
           { q: 'What cymbals does Bill Ward play?', a: 'Bill Ward played Super Zyn cymbals from Black Sabbath\'s 1970 debut through Paranoid (1968-1971), then switched to Avedis Zildjian — 14" hi-hats, a 20" ride, and 16"-18" crashes — for Master of Reality (1971) through Never Say Die! (1978).' },
           { q: 'What snare does Bill Ward use?', a: 'Bill Ward\'s snare is a Ludwig Supraphonic 14"x6.5" LM402, the same model behind the crack heard on Sabbath staples like "War Pigs" and "Iron Man."' },
-          { q: 'What sticks does Bill Ward use?', a: 'Bill Ward uses Pro-Mark Standard 5A/5B equivalent drumsticks.' },
+          { q: 'What sticks does Bill Ward use?', a: 'On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.' },
           { q: 'What bass drum pedal does Bill Ward use?', a: 'Bill Ward uses a single Ludwig Speed King Pedal mounted with Ludwig hardware, including a Ludwig throne.' },
           { q: 'What drumheads does Bill Ward use?', a: 'Bill Ward uses Remo drumheads.' },
           { q: 'What band is Bill Ward in?', a: 'Bill Ward is a co-founder and drummer of Black Sabbath, playing with the band 1968-1980, briefly in 1983-1984, again in 1997-1998, and once more in 2011-2012 amid a lineup dispute.' },
@@ -2359,6 +2359,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
           { name: 'Rock and Roll Hall of Fame', url: 'https://www.rockhall.com/inductees/black-sabbath' },
           { name: 'Ludwig Drums', url: 'https://www.ludwig-drums.com' },
           { name: 'Modern Drummer Magazine', url: 'https://www.moderndrummer.com' },
+          { name: 'Bill Ward on his drumsticks, April 21, 2005', url: 'https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/' },
           { name: 'Wikipedia: Bill Ward', url: 'https://en.wikipedia.org/wiki/Bill_Ward_(musician)' }
         ]
       }
@@ -6120,7 +6121,7 @@ Inferno's drumming combines blistering speed with surgical precision, delivering
       { slug: 'shining', period: '2005-present', role: 'Session drummer' }
     ],
     metaTitle: 'Hellhammer Drum Kit & Gear Setup — Mayhem Drummer | MetalForge',
-    metaDescription: 'See what drum kit Hellhammer (Mayhem) plays — Sonor SQ2 Heavy Beech kit, 14x5.5 Maple snare, Paiste RUDE cymbals, and an Axis double pedal. Complete gear guide.',
+    metaDescription: 'Explore Hellhammer’s Sonor SQ² drum sizes, beech snare and Axis pedals. Read Frost’s account of the Pearl kit used on Mayhem’s De Mysteriis Dom Sathanas.',
     ogImage: '/images/drummers/hellhammer.webp',
     sections: {
       overview: {
@@ -6185,13 +6186,13 @@ Hellhammer joined Mayhem in 1988, becoming their most enduring member and the rh
         title: 'Gear Highlights',
         content: `Hellhammer uses Sonor Drums and Paiste cymbals. His setup balances raw power with the ability to execute complex patterns.
 
-**Current Setup:**
-- **Drums**: Sonor SQ2 Heavy Beech
-- **Snare**: Sonor SQ2 14"x5.5" Maple
-- **Cymbals**: Paiste RUDE series
-- **Hardware**: Axis double pedal
-- **Sticks**: Vic Firth American Classic 5B
-- **Heads**: Remo
+**Published setup:**
+- **Drums**: Sonor SQ2 Thin Maple
+- **Snare**: Sonor SQ2 13" x 4.25" Heavy Beech
+- **Cymbals**: Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Hardware**: Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks**: Vic Firth (model unspecified)
+- **Heads**: Remo Smooth White Emperor
 
 **Setup Philosophy:**
 - Favors resonant, powerful drum tones unlike typical black metal thin sound
@@ -6216,20 +6217,23 @@ Hellhammer joined Mayhem in 1988, becoming their most enduring member and the rh
         title: 'Frequently Asked Questions',
         items: [
           { q: 'What band does Hellhammer play drums for?', a: 'Hellhammer (Jan Axel Blomberg) has been the drummer for Mayhem since 1988, and also drums for Arcturus and does session work for Shining.' },
-          { q: 'What drums does Hellhammer play?', a: 'Hellhammer plays a Sonor SQ2 Heavy Beech drum kit.' },
-          { q: 'What drum kit does Hellhammer play?', a: 'Hellhammer\'s drum kit is a Sonor SQ2 Heavy Beech shell pack, built around a Sonor SQ2 14"x5.5" maple snare drum.' },
-          { q: 'What drum set does Hellhammer play?', a: 'Hellhammer\'s drum set pairs Sonor SQ2 Heavy Beech shells and his 14"x5.5" maple snare with Paiste RUDE cymbals and an Axis double pedal, plus Roland electronics for triggered sounds.' },
-          { q: 'What cymbals does Hellhammer use?', a: 'Hellhammer uses Paiste RUDE cymbals, including 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 20" RUDE Ride, and an 18" RUDE China.' },
-          { q: 'What hi-hats does Hellhammer use?', a: 'Hellhammer plays 14" Paiste RUDE Hi-Hats, chosen for the harsh, cutting articulation that powers Mayhem\'s extreme-tempo black metal rhythms.' },
-          { q: 'What snare drum does Hellhammer use?', a: 'Hellhammer\'s primary snare is the Sonor SQ2, a 14"x5.5" maple shell.' },
-          { q: 'What pedals does Hellhammer use?', a: 'Hellhammer drives his extreme-tempo double bass playing with an Axis double pedal, seated on a Sonor drummer\'s throne.' },
-          { q: 'What drumsticks does Hellhammer use?', a: 'Hellhammer plays Vic Firth American Classic 5B drumsticks.' },
-          { q: 'What drumheads does Hellhammer use?', a: 'Hellhammer uses Remo drumheads across his Sonor SQ2 Heavy Beech drum kit and drum set.' }
+          { q: 'What drums does Hellhammer play?', a: "Hellhammer lists a Sonor SQ² kit with thin maple shells." },
+          { q: 'What drum kit does Hellhammer play?', a: "Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals." },
+          { q: 'What drum set does Hellhammer play?', a: "The Sonor kit has a 13 × 4.25-inch heavy beech snare. Frost describes an earlier Pearl kit on the first Mayhem studio album." },
+          { q: 'What cymbals does Hellhammer use?', a: "His list includes Paiste RUDE splashes, crashes, hi-hats and rides, a 14-inch Blast China and a 20-inch Signature heavy bell ride." },
+          { q: 'What hi-hats does Hellhammer use?', a: "His official list includes both 13-inch and 14-inch Paiste RUDE SE hi-hats." },
+          { q: 'What snare drum does Hellhammer use?', a: "His setup page lists a 13 × 4.25-inch heavy beech snare. The maple specifications apply to the rest of the kit." },
+          { q: 'What pedals does Hellhammer use?', a: "His equipment list names Axis A shortboard pedals and a Pearl BR 2000 throne." },
+          { q: 'What drumsticks does Hellhammer use?', a: "Hellhammer lists Vic Firth drumsticks without a model or size." },
+          { q: 'What drumheads does Hellhammer use?', a: "Hellhammer lists Remo Smooth White Emperor heads." }
         ]
       },
       sources: {
         title: 'Sources',
         items: [
+          { name: "Hellhammer · Official gear and setup", url: "https://www.hellhammerdrummer.com/gear-and-setup/" },
+          { name: "RMP Magazine · Frost on the Pearl kit, August 2016", url: "https://rock-metal-punk.org/satyricon/" },
+          { name: "Eternal Terror · Hellhammer interview, July 2019", url: "https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/" },
           { name: 'Sonor Drums', url: 'https://www.sonor.com' },
           { name: 'Mayhem Official', url: 'https://thetruemayhem.com' },
           { name: 'Metal Archives', url: 'https://www.metal-archives.com' },

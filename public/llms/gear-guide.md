@@ -1,5 +1,5 @@
 # MetalForge — Metal Drum Gear Guide
-> Last Updated: 2026-12-27 · Source: https://metalforge.io
+> Last Updated: 2026-12-31 · Source: https://metalforge.io
 
 A brand-by-brand guide to the drums, cymbals, pedals, and sticks used by the world's legendary metal drummers. Each brand lists the roster drummers who play it; follow the brand link for the full breakdown.
 
@@ -73,7 +73,7 @@ Used by 23 roster drummers: [Lars Ulrich](/llms/drummers/lars-ulrich.md), [Dave 
 ### Pearl
 Brand page: [/brands/pearl](https://metalforge.io/brands/pearl)
 
-Used by 16 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Alex Bent](/llms/drummers/alex-bent.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Waltteri Väyrynen](/llms/drummers/waltteri-vayrynen.md).
+Used by 17 roster drummers: [Joey Jordison](/llms/drummers/joey-jordison.md), [Gene Hoglan](/llms/drummers/gene-hoglan.md), [George Kollias](/llms/drummers/george-kollias.md), [Ray Luzier](/llms/drummers/ray-luzier.md), [Matt Halpern](/llms/drummers/matt-halpern.md), [Inferno](/llms/drummers/inferno.md), [Hellhammer](/llms/drummers/hellhammer.md), [Alex Bent](/llms/drummers/alex-bent.md), [Nick Augusto](/llms/drummers/nick-augusto.md), [Ryan Van Poederooyen](/llms/drummers/ryan-van-poederooyen.md), [Mike Mangini](/llms/drummers/mike-mangini.md), [Daniel Erlandsson](/llms/drummers/daniel-erlandsson.md), [Jaska Raatikainen](/llms/drummers/jaska-raatikainen.md), [Jocke Wallgren](/llms/drummers/jocke-wallgren.md), [Kevin Talley](/llms/drummers/kevin-talley.md), [Paul Bostaph](/llms/drummers/paul-bostaph.md), [Waltteri Väyrynen](/llms/drummers/waltteri-vayrynen.md).
 
 ### DW
 Brand page: [/brands/dw](https://metalforge.io/brands/dw)
@@ -377,7 +377,6 @@ Official brand endorsement deals documented for roster drummers.
 ### Bill Ward
 - Ludwig Drums: https://www.ludwig-drums.com
 - Zildjian Cymbals: https://zildjian.com
-- ProMark Sticks: https://www.daddario.com/promark
 - Remo Drumheads: https://remo.com
 
 ### Nick Augusto

@@ -3,7 +3,7 @@ name: "Bill Ward"
 band: "Black Sabbath"
 page_type: "drumming_evolution"
 profile_url: "https://metalforge.io/drummer/bill-ward"
-evolution_url: "https://metalforge.io/drummers/bill-ward/evolution"
+evolution_url: "https://metalforge.io/drummer/bill-ward/evolution"
 source: "https://metalforge.io"
 last_updated: "2026-06-30"
 ---
@@ -12,7 +12,7 @@ last_updated: "2026-06-30"
 
 Bill Ward (born William Thomas Ward, May 5, 1948, in Aston, Birmingham, England) co-founded Black Sabbath in 1968 alongside Tony Iommi, Geezer Butler, and Ozzy Osbourne — and in doing so, helped invent heavy metal drumming. His 1968–1979 arc with the band's original lineup traces the genre's birth: a blues-rock and jazz foundation gave way to proto-metal invention on Paranoid, progressive ambition on Sabotage, and a final, jazz-informed heaviness before his 1980 departure. This timeline documents how his drumming style — and the gear behind it — evolved era by era across that foundational decade.
 
-See also: [Bill Ward drummer profile](/llms/drummers/bill-ward.md)
+See also: [Bill Ward drummer profile](/llms/drummer/bill-ward.md)
 
 ---
 
@@ -21,7 +21,7 @@ See also: [Bill Ward drummer profile](/llms/drummers/bill-ward.md)
 **Albums:** Black Sabbath (1970)
 **Style:** Jazz- and blues-derived swing applied directly to proto-metal riffs; loose, space-conscious playing
 
-Bill Ward co-founded Black Sabbath (originally Earth) in Birmingham in 1968. His background in jazz and blues — Gene Krupa, Buddy Rich, big-band swing — went directly into the band's self-titled debut, recorded in roughly twelve hours with no click track and no overdubs. Released February 13, 1970, Black Sabbath is widely recognized as the first heavy metal album, and Ward's loose, swinging, space-conscious playing on a Ludwig Super Classic kit with Paiste Giant Beat cymbals is foundational to why it sounds the way it does.
+Bill Ward co-founded Black Sabbath (originally Earth) in Birmingham in 1968. His background in jazz and blues — Gene Krupa, Buddy Rich, big-band swing — went directly into the band's self-titled debut, recorded in roughly twelve hours with no click track and no overdubs. Released February 13, 1970, Black Sabbath is widely recognized as the first heavy metal album, and Ward's loose, swinging, space-conscious playing on a Ludwig Super Classic kit is foundational to why it sounds the way it does.
 
 **Q: How did Bill Ward invent heavy metal drumming?**
 A: Bill Ward co-founded Black Sabbath in 1968 and, with no genre template to follow, applied his jazz training directly to Tony Iommi's heavy, downtuned riffs. The result — recorded on the band's 1970 debut in roughly 12 hours with no click track — combined swing, dynamic restraint, and space with unprecedented heaviness, creating the drumming vocabulary that became the foundation of heavy metal.
@@ -68,7 +68,7 @@ A: Bill Ward recorded Heaven and Hell (1980) and left Black Sabbath during that 
 
 | Era | Years | Drums | Cymbals |
 |---|---|---|---|
-| Founding Black Sabbath | 1968–1970 | Ludwig Super Classic | Paiste Giant Beat |
+| Founding Black Sabbath | 1968–1970 | Ludwig Super Classic | Session models unconfirmed |
 | Paranoid / Proto-Metal | 1970–1971 | Ludwig Standard/Club Date (maple) | Zildjian |
 | Progressive Era | 1972–1975 | Ludwig Standard Maple | Zildjian (expanded, China added) |
 | Jazz-Informed Heaviness | 1976–1979 | Ludwig Standard Maple (continued) | Zildjian (continued) |
@@ -84,7 +84,7 @@ A: Bill Ward co-founded Black Sabbath in 1968 and applied his jazz training (Gen
 A: Ward's style evolved from the loose, blues-rock-and-jazz foundation of the 1970 debut through the proto-metal invention of Paranoid and Master of Reality (1970–1971), into the progressive ambition of Vol. 4, Sabbath Bloody Sabbath, and Sabotage (1972–1975), and finally into the jazz-informed heaviness of Technical Ecstasy and Never Say Die! (1976–1979). His jazz vocabulary — dynamics, swing, and space — remained the constant thread.
 
 **Q: What drum kit did Bill Ward use on Black Sabbath's debut album?**
-A: On the 1970 debut, Bill Ward played a Ludwig Super Classic with three-ply maple shells (20" kick, 12"/13" rack toms, 16" floor tom), a Ludwig Supraphonic 14"x5" aluminum snare, and Paiste Giant Beat cymbals (15" hi-hats, 18"/20" crashes, 22" ride).
+A: On the 1970 debut, Bill Ward played a Ludwig Super Classic with three-ply maple shells (20" kick, 12"/13" rack toms, 16" floor tom) and a Ludwig Supraphonic 14"x5" aluminum snare. The cymbal models for those sessions remain unconfirmed.
 
 **Q: Did Bill Ward play on later Black Sabbath albums?**
 A: Bill Ward did not play on Black Sabbath's 2013 reunion album "13" or the band's 2016–2017 final tour due to contract disputes, despite being an original member. His last full studio album with the classic lineup was Never Say Die! (1978), though he also recorded Heaven and Hell (1980) and Born Again (1983) with later lineups, and rejoined the original lineup in late 1997 for the Reunion shows and Ozzfest runs through 2005.
@@ -93,7 +93,7 @@ A: Bill Ward did not play on Black Sabbath's 2013 reunion album "13" or the band
 
 ## Related Pages
 
-- [Bill Ward Drummer Profile](/llms/drummers/bill-ward.md)
+- [Bill Ward Drummer Profile](/llms/drummer/bill-ward.md)
 - [Black Sabbath Drum Setup Article](/llms/articles/black-sabbath-drum-setup.md)
 - [Paranoid Drum Setup Article](/llms/articles/paranoid-drum-setup.md)
 - [What's in Bill Ward's Kit](/llms/articles/whats-in-bill-wards-kit.md)

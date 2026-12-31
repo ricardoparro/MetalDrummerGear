@@ -1,18 +1,17 @@
 # Vic Firth American Classic 5B — Drumsticks | MetalForge
 
-> The Vic Firth American Classic 5B is a pro-grade drumsticks choice used by 13 metal drummers in the MetalForge database.
+> The Vic Firth American Classic 5B is a pro-grade drumsticks choice used by 12 metal drummers in the MetalForge database.
 
 **Brand:** Vic Firth  
 **Series:** American Classic 5B  
 **Category:** Drumsticks  
 **Estimated Price:** $10–$30 per pair  
-**Drummers Using It:** 13  
+**Drummers Using It:** 12  
 
 ---
 
 ## Metal Drummers Who Use the Vic Firth American Classic 5B
 
-- **[Hellhammer](https://metalforge.io/drummer/hellhammer)** (Mayhem) — standard configuration
 - **[Art Cruz](https://metalforge.io/drummer/art-cruz)** (Lamb of God) — standard configuration
 - **[Navene Koperweis](https://metalforge.io/drummer/navene-koperweis)** (Entheos / ex-Animals as Leaders) — standard configuration
 - **[Alex Bent](https://metalforge.io/drummer/alex-bent)** (ex-Trivium / Arkaik / Dragonlord) — standard configuration
@@ -26,7 +25,7 @@
 - **[Jocke Wallgren](https://metalforge.io/drummer/jocke-wallgren)** (Amon Amarth) — standard configuration
 - **[Kevin Talley](https://metalforge.io/drummer/kevin-talley)** (Dying Fetus / Misery Index / Six Feet Under) — standard configuration
 
-See all 13 drummers on the [Vic Firth American Classic 5B gear page](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using).
+See all 12 drummers on the [Vic Firth American Classic 5B gear page](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using).
 
 ## Gear Specifications
 
@@ -36,15 +35,15 @@ See all 13 drummers on the [Vic Firth American Classic 5B gear page](https://met
 
 ## Why Metal Drummers Choose the Vic Firth American Classic 5B
 
-The Vic Firth American Classic 5B is a staple for metal drummers who need durability and consistent feel at high velocities. Pros like Hellhammer (Mayhem), Art Cruz (Lamb of God), Navene Koperweis (Entheos / ex-Animals as Leaders) rely on the balanced weight and rebound profile of American hickory construction to execute rapid double-stroke rolls, blast beats, and heavy accents without fatigue. The American Classic 5B model is particularly favored in live metal settings where power and articulation are equally important.
+The Vic Firth American Classic 5B is a staple for metal drummers who need durability and consistent feel at high velocities. Pros like Art Cruz (Lamb of God), Navene Koperweis (Entheos / ex-Animals as Leaders), Alex Bent (ex-Trivium / Arkaik / Dragonlord) rely on the balanced weight and rebound profile of American hickory construction to execute rapid double-stroke rolls, blast beats, and heavy accents without fatigue. The American Classic 5B model is particularly favored in live metal settings where power and articulation are equally important.
 
 ## Frequently Asked Questions
 
 **Q: Which metal drummers use the Vic Firth American Classic 5B?**
-A: 13 metal drummers in the MetalForge database play the Vic Firth American Classic 5B: Hellhammer, Art Cruz, Navene Koperweis, Alex Bent, Shannon Larkin, Igor Cavalera, Ben Koller, Ryan Van Poederooyen, Travis Orbin, Scott Travis, Hannes Grossmann, Jocke Wallgren, and Kevin Talley. Each profile includes their exact setup and full kit configuration.
+A: 12 metal drummers in the MetalForge database play the Vic Firth American Classic 5B: Art Cruz, Navene Koperweis, Alex Bent, Shannon Larkin, Igor Cavalera, Ben Koller, Ryan Van Poederooyen, Travis Orbin, Scott Travis, Hannes Grossmann, Jocke Wallgren, and Kevin Talley. Each profile includes their exact setup and full kit configuration.
 
 **Q: Is the Vic Firth American Classic 5B good for metal drumming?**
-A: Yes — the Vic Firth American Classic 5B is a proven metal choice, endorsed by 13 professional drummers across death, thrash, progressive, and groove metal. Hellhammer of Mayhem is among the signature players relying on this drumsticks for high-intensity performance.
+A: Yes — the Vic Firth American Classic 5B is a proven metal choice, endorsed by 12 professional drummers across death, thrash, progressive, and groove metal. Art Cruz of Lamb of God is among the signature players relying on this drumsticks for high-intensity performance.
 
 **Q: How much does the Vic Firth American Classic 5B cost?**
 A: The Vic Firth American Classic 5B is estimated at $10–$30 per pair street price. Actual pricing varies by retailer, finish, and configuration. Check Thomann (EU) or Sweetwater (US) for current deals.
@@ -54,4 +53,4 @@ A: MetalForge tracks all Vic Firth series used by professional metal drummers. V
 
 ---
 
-*Source: [metalforge.io/gear/vic-firth/american-classic-5b/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using) · Last updated: 2026-12-22*
+*Source: [metalforge.io/gear/vic-firth/american-classic-5b/drummers-using](https://metalforge.io/gear/vic-firth/american-classic-5b/drummers-using) · Last updated: 2026-12-31*

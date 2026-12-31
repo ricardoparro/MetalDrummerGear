@@ -1,6 +1,6 @@
 # MetalForge Drummer Style Guides
 
-> Last updated: 2026-12-28 · Source: https://metalforge.io
+> Last updated: 2026-12-31 · Source: https://metalforge.io
 
 MetalForge publishes two categories of drummer guides: **how-to-sound-like** style breakdowns for metal legends, and **beginner gear guides** for drummers building their first kit. All guides cover drumming technique, exact gear setups, tuning, and practice methods.
 
@@ -1907,7 +1907,7 @@ A: Start with 'Bodom Beach Terror' from Follow the Reaper (2000) for hi-hat powe
 **Genre:** Black Metal  
 **Guide URL:** [https://metalforge.io/guides/how-to-sound-like-hellhammer](https://metalforge.io/guides/how-to-sound-like-hellhammer)
 
-Master Hellhammer's black metal drumming. Learn his hyper-blast technique, Mayhem and Dimmu Borgir precision, Sonor setup, and the practice system behind the most influential black metal drum sound.
+Learn Hellhammer’s Mayhem drum parts with a guide to his Sonor SQ² maple kit, beech snare, Axis A shortboard pedals and Paiste cymbals.
 
 ### Style Overview
 
@@ -1931,10 +1931,10 @@ Hellhammer plays matched grip with a wrist-and-finger driven approach optimized 
 
 ### Gear Setup
 
-- Drums: Sonor Sonor (custom black metal configuration) (Heavy Beech shells)
-- Snare: Sonor Sonor SQ2 Maple Snare
-- Cymbals: Paiste Paiste RUDE Series
-- Pedals: Axis Axis Longboard Double Pedal
+- Drums: Sonor Sonor SQ2 (Thin maple shells)
+- Snare: Sonor Heavy beech snare
+- Cymbals: Paiste RUDE and Signature
+- Pedals: Axis Axis A shortboards
 
 ### Frequently Asked Questions
 
@@ -1945,10 +1945,10 @@ A: Hellhammer is best known for Mayhem's De Mysteriis Dom Sathanas (1994), the d
 A: Hellhammer's blasts emphasize a bright, cymbal-riding texture and serve atmosphere rather than pure technical density. Black metal blasts are often faster single-stroke 'hyper-blasts' locked to tremolo guitars, whereas death metal blasts tend to be heavier and groove-anchored. Hellhammer's evenness and clarity are his defining traits.
 
 **Q: What pedals did Hellhammer use?**
-A: Hellhammer favored fast, responsive double pedals such as Axis longboards to sustain extreme single-stroke double bass with minimal fatigue. The light, direct action suits the sustained speed black metal demands.
+A: His published gear list names Axis A shortboard pedals. It does not specify the pedals used on Mayhem’s debut.
 
 **Q: How do I get the De Mysteriis Dom Sathanas drum sound?**
-A: Tune the kick for click and attack with heavy muffling, crank a maple snare medium-bright for a warm-but-cutting crack, and keep toms tuned high for fast rebound. The raw, cutting tone comes from prioritizing attack and clarity over warmth so every note reads through dense tremolo guitars.
+A: Start with clear snare accents against a steady cymbal pulse. Frost identified a Pearl kit, but the original snare model, heads and tuning remain unconfirmed.
 
 **Q: Which Hellhammer songs should I study first?**
 A: Start with 'Freezing Moon' for the definitive blast and dynamic structure, then 'Funeral Fog' for sustained hyper-blast technique. For his Dimmu Borgir era, study 'The Sinister Awakening' to hear his precision within orchestral arrangements.

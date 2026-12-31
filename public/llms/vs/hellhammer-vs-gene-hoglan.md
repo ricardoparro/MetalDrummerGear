@@ -10,11 +10,11 @@ Mayhem's Hellhammer vs "The Atomic Clock" Gene Hoglan. Raw black metal blast bea
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Gene Hoglan Setup
 
@@ -34,7 +34,7 @@ Hellhammer's technique is built around cold, relentless blast beats delivered wi
 
 ## Key Differences
 
-Hellhammer's classic "De Mysteriis Dom Sathanas" rig was a developing-endorsement Sonor 5-piece shell pack (22"x16" kick, 10"x9" and 12"x10" racks, 16"x16" floor tom) with a Sonor 14"x5.5" steel snare tuned bright for maximum crack — a stripped-down, unpolished setup that suited early Norwegian black metal's raw production values. His modern rig has been a Sonor SQ2 Heavy Beech kit since 1999 for his Dimmu Borgir symphonic work. Gene Hoglan plays a Pearl Reference Pure kit (a maple/mahogany hybrid shell chosen for tonal clarity at extreme tempos) with a Pearl snare (the specific model has not been independently verified), Sabian AAX Series cymbals (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China), a Pearl Demon Drive double pedal, and Promark 5B sticks. Hellhammer's technique is built around cold, relentless blast beats delivered with an icy one-foot precision that became the template for second-wave black metal drumming — speed in service of atmosphere and aggression rather than technical display. Gene pioneered the "gravity blast," a blast-beat variation that harnesses the stick's own rebound momentum instead of pure muscular force, letting him sustain extreme tempos across full albums and tours with far less fatigue. Where Hellhammer's blasts feel like a blizzard, Gene's feel like a machine calibrated for endurance — both approaches reshaped how extreme metal drummers think about sustainable speed.
+Frost recalls Hellhammer using a Pearl kit on De Mysteriis Dom Sathanas. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Gene Hoglan plays a Pearl Reference Pure kit (a maple/mahogany hybrid shell chosen for tonal clarity at extreme tempos) with a Pearl snare (the specific model has not been independently verified), Sabian AAX Series cymbals (15" Hi-Hats, 18" & 20" Crashes, 22" Ride, 20" China), a Pearl Demon Drive double pedal, and Promark 5B sticks. Hellhammer's technique is built around cold, relentless blast beats delivered with an icy one-foot precision that became the template for second-wave black metal drumming — speed in service of atmosphere and aggression rather than technical display. Gene pioneered the "gravity blast," a blast-beat variation that harnesses the stick's own rebound momentum instead of pure muscular force, letting him sustain extreme tempos across full albums and tours with far less fatigue. Where Hellhammer's blasts feel like a blizzard, Gene's feel like a machine calibrated for endurance — both approaches reshaped how extreme metal drummers think about sustainable speed.
 
 ## Influence & Legacy
 
@@ -53,7 +53,7 @@ A: Both are considered among metal's fastest drummers, but in different discipli
 A: Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007, alongside stints in Arcturus and Shining. Gene Hoglan has drummed in over 20 bands across four decades, including Dark Angel, Death, Testament, Strapping Young Lad, and Fear Factory.
 
 **Q: What drums do Hellhammer and Gene Hoglan play?**
-A: Hellhammer played a Sonor 5-piece shell pack with a Sonor 14"x5.5" steel snare on "De Mysteriis Dom Sathanas," later moving to the Sonor SQ2 Heavy Beech kit in 1999. Gene Hoglan plays a Pearl Reference Pure kit with a Pearl snare (the specific model has not been independently verified) and Sabian AAX cymbals.
+A: Frost recalls Hellhammer using a Pearl kit on De Mysteriis Dom Sathanas. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Gene Hoglan plays a Pearl Reference Pure kit with a Pearl snare (the specific model has not been independently verified) and Sabian AAX cymbals.
 
 **Q: What is Gene Hoglan's "gravity blast" technique?**
 A: The gravity blast is a blast-beat variation Gene Hoglan pioneered that uses the stick's own gravitational momentum rather than pure muscular force, allowing sustained extreme speeds with less fatigue. It became a foundational technique studied by extreme metal drummers, including many who followed Hellhammer's black metal blast-beat tradition.
@@ -67,4 +67,4 @@ A: The gravity blast is a blast-beat variation Gene Hoglan pioneered that uses t
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

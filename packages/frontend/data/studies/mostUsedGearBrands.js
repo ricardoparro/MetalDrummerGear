@@ -400,7 +400,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Hellhammer",
               "slug": "hellhammer",
               "band": "Mayhem",
-              "configString": "Sonor SQ2 Heavy Beech"
+              "configString": "Sonor SQ2 Thin Maple"
             },
             {
               "id": 28,
@@ -950,7 +950,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Hellhammer",
               "slug": "hellhammer",
               "band": "Mayhem",
-              "configString": "Sonor SQ2 14x5.5\" Maple"
+              "configString": "Sonor SQ2 13\" x 4.25\" Heavy Beech"
             },
             {
               "id": 28,
@@ -1561,7 +1561,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Hellhammer",
               "slug": "hellhammer",
               "band": "Mayhem",
-              "configString": "Paiste (14\" RUDE Hi-Hats, 18\" & 19\" RUDE Crashes, 20\" RUDE Ride, 18\" RUDE China)"
+              "configString": "Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride"
             },
             {
               "id": 28,
@@ -1773,7 +1773,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Hellhammer",
               "slug": "hellhammer",
               "band": "Mayhem",
-              "configString": "Vic Firth American Classic 5B"
+              "configString": "Vic Firth (model unspecified)"
             },
             {
               "id": 22,
@@ -1982,8 +1982,8 @@ export const MOST_USED_GEAR_BRANDS = {
         },
         {
           "brand": "Promark",
-          "count": 19,
-          "percent": 26.4,
+          "count": 18,
+          "percent": 25,
           "drummers": [
             {
               "id": 2,
@@ -2054,13 +2054,6 @@ export const MOST_USED_GEAR_BRANDS = {
               "slug": "raymond-herrera",
               "band": "Fear Factory / Arkaea / Brujeria",
               "configString": "Pro-Mark 5A Oak Nylon Tip"
-            },
-            {
-              "id": 30,
-              "name": "Bill Ward",
-              "slug": "bill-ward",
-              "band": "ex-Black Sabbath",
-              "configString": "Pro-Mark Standard 5A/5B equivalent"
             },
             {
               "id": 31,
@@ -2254,7 +2247,7 @@ export const MOST_USED_GEAR_BRANDS = {
           ]
         }
       ],
-      "skippedCount": 4,
+      "skippedCount": 5,
       "skipped": [
         {
           "slug": "isaac-lamb",
@@ -2275,6 +2268,11 @@ export const MOST_USED_GEAR_BRANDS = {
           "slug": "john-longstreth",
           "name": "John Longstreth",
           "raw": "Scorpion Percussion \"Wee Heavy\" Signature Drumsticks"
+        },
+        {
+          "slug": "bill-ward",
+          "name": "Bill Ward",
+          "raw": "Current brand and model unconfirmed"
         }
       ]
     },
@@ -2662,7 +2660,7 @@ export const MOST_USED_GEAR_BRANDS = {
               "name": "Hellhammer",
               "slug": "hellhammer",
               "band": "Mayhem",
-              "configString": "Axis Double Pedal"
+              "configString": "Axis A shortboard pedals"
             },
             {
               "id": 25,

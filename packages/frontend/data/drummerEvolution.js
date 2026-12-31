@@ -9728,6 +9728,7 @@ export const DRUMMER_EVOLUTION = {
         endYear: 1970,
         description: 'Bill Ward co-founded Black Sabbath (originally Earth) in Birmingham in 1968 alongside Tony Iommi, Geezer Butler, and Ozzy Osbourne. His drumming background was rooted in jazz and blues — Gene Krupa, Buddy Rich, and big-band swing — and he brought that vocabulary directly into the band\'s self-titled debut, recorded in roughly twelve hours with no click track and no overdubs. The result, released February 13, 1970, is widely recognized as the first heavy metal album, and Ward\'s loose, swinging, space-conscious playing is foundational to why it sounds the way it does.',
         albums: ['Black Sabbath (1970)'],
+        evidence: [{ label: 'Bill Ward on his own sticks in 2005', url: 'https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/' }],
         tours: ['Early Birmingham club circuit 1968-1969'],
         image: null,
 
@@ -9757,9 +9758,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Ludwig 2B Hickory',
-            details: 'Heavy hickory sticks',
-            notes: 'A heavier stick model that let Ward\'s jazz-trained hands generate real power on the proto-metal material.',
+            item: 'Drumsticks',
+            details: 'Brand and size unconfirmed',
+            notes: 'Ward identified Vic Firth as his stick maker in 2005. His statement does not identify the sticks on the debut album.',
             change: null,
           },
           heads: {
@@ -9824,9 +9825,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Ludwig 2B Hickory',
-            details: 'Consistent heavy sticks',
-            notes: 'Maintained from the debut era.',
+            item: 'Drumsticks',
+            details: 'Brand and size unconfirmed',
+            notes: 'The sticks used on Paranoid remain unconfirmed.',
             change: null,
           },
           heads: {
@@ -9891,9 +9892,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Ludwig 2B Hickory',
-            details: 'Consistent heavy sticks',
-            notes: 'Maintained career-long preference.',
+            item: 'Drumsticks',
+            details: 'Brand and size unconfirmed',
+            notes: 'A particular stick weight or wood cannot be established for these sessions.',
             change: null,
           },
           heads: {
@@ -9958,9 +9959,9 @@ export const DRUMMER_EVOLUTION = {
             change: null,
           },
           sticks: {
-            item: 'Ludwig 2B Hickory',
-            details: 'Career-long stick choice',
-            notes: 'Maintained throughout his entire original-era Sabbath tenure.',
+            item: 'Drumsticks',
+            details: 'Brand and size unconfirmed',
+            notes: 'The 2005 statement does not establish a continuous stick choice during the 1970s.',
             change: null,
           },
           heads: {
@@ -10897,7 +10898,7 @@ export const DRUMMER_EVOLUTION = {
     band: 'Mayhem / Dimmu Borgir',
     totalYearsActive: '1988-Present',
     profileImage: '/images/drummers/hellhammer.webp',
-    summary: 'Jan Axel "Hellhammer" Blomberg joined Mayhem in 1988 and became the architect of Norwegian black metal drumming, setting the blast-beat standard on "De Mysteriis Dom Sathanas" before adding a second, simultaneous career drumming for Dimmu Borgir\'s symphonic black metal. His gear evolution spans a developing Sonor/Paiste setup in his early years before settling on the Sonor SQ2/Axis rig that powers both bands today.',
+    summary: "Hellhammer joined Mayhem in 1988. Frost remembers the Pearl kit behind De Mysteriis Dom Sathanas. Hellhammer’s own gear page documents a different Sonor SQ² setup.",
 
     eras: [
       {
@@ -10906,46 +10907,47 @@ export const DRUMMER_EVOLUTION = {
         years: '1988–1994',
         startYear: 1988,
         endYear: 1994,
-        description: 'Hellhammer joined Mayhem in 1988, stepping behind the kit during the band\'s most turbulent and mythologized period. The 1993 live recordings (later released as "Live in Leipzig") document him establishing the blast-beat template that "De Mysteriis Dom Sathanas" (1994) would codify into the benchmark black metal drum performance — raw, fast, and precise from the very beginning, recorded at Grieghallen Studio under producer Pytten.',
+        description: "Frost described using the kit while Mayhem and Satyricon shared a rehearsal space. In his account, the same Pearl kit went from Mayhem’s debut sessions to his own recordings.",
         albums: ['Live in Leipzig (1993)', 'De Mysteriis Dom Sathanas (1994)'],
         tours: ['Early Mayhem European underground dates 1988–1993'],
         image: null,
+        evidence: [{"label": "RMP Magazine · Frost on the Pearl kit, August 2016", "url": "https://rock-metal-punk.org/satyricon/"}],
 
         gear: {
           drums: {
-            item: 'Sonor (developing endorsement)',
-            details: 'Raw, unpolished production-era setup',
-            notes: 'Developing Sonor relationship during the formative period — durable shells suited to the raw production aesthetic of early Norwegian black metal, in use on "De Mysteriis Dom Sathanas" (1994).',
+            item: "Pearl kit on De Mysteriis Dom Sathanas",
+            details: "The interviewer identifies it as the Super-Pro GLX",
+            notes: "Frost told RMP Magazine in 2016 that Hellhammer recorded Mayhem’s De Mysteriis Dom Sathanas with a Pearl kit. Frost bought it from him in 1993. The interviewer calls it a Super-Pro GLX, nicknamed the Black Monster.",
             change: null,
           },
           snare: {
-            item: 'Sonor models, tuned bright',
-            details: 'Tuned for maximum crack in raw production',
-            notes: 'Bright tuning essential for cutting through "De Mysteriis Dom Sathanas"\'s cold, layered guitar mix.',
+            item: "Session snare unconfirmed",
+            details: "Make, shell and size unknown",
+            notes: "The interview does not identify the session snare or list the drum sizes.",
             change: null,
           },
           cymbals: {
-            item: 'Paiste RUDE Series (developing setup)',
-            details: 'Early RUDE Series configuration during this period',
-            notes: 'The dark, cutting character he would refine across the next three decades begins here, serving Euronymous and Blackthorn\'s guitar tones.',
+            item: "Cymbals unconfirmed",
+            details: "De Mysteriis Dom Sathanas sessions",
+            notes: "Frost’s account identifies the kit. It does not specify these parts.",
             change: null,
           },
           hardware: {
-            item: 'Double bass pedal (pre-Axis, unconfirmed model)',
-            details: 'Chain-drive double pedal',
-            notes: 'Early pedal platform supporting the blast-beat foundation he was building — predates his confirmed 1999 switch to Axis.',
+            item: "Hardware unconfirmed",
+            details: "De Mysteriis Dom Sathanas sessions",
+            notes: "Frost’s account identifies the kit. It does not specify these parts.",
             change: null,
           },
           sticks: {
-            item: 'Vic Firth American Classic 5B',
-            details: 'Standard hickory',
-            notes: 'Stick choice that would remain constant across his entire career.',
+            item: "Sticks unconfirmed",
+            details: "De Mysteriis Dom Sathanas sessions",
+            notes: "Frost’s account identifies the kit. It does not specify these parts.",
             change: null,
           },
           heads: {
-            item: 'Remo Ambassador',
-            details: 'Standard coated/clear configuration',
-            notes: 'Basic, durable heads typical of the raw early-1990s black metal underground.',
+            item: "Heads unconfirmed",
+            details: "De Mysteriis Dom Sathanas sessions",
+            notes: "Frost’s account identifies the kit. It does not specify these parts.",
             change: null,
           },
         },
@@ -10984,16 +10986,16 @@ export const DRUMMER_EVOLUTION = {
 
         gear: {
           drums: {
-            item: 'Sonor SQ2 Heavy Beech',
-            details: 'Heavy beech shells for dual-band schedule',
-            notes: 'Moved to the Sonor SQ2 Heavy Beech kit to meet the demands of touring and recording with two bands simultaneously.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Shell pack unconfirmed',
+            details: '2005–2007 sessions and shows',
+            notes: 'The undated setup page cannot establish the exact model for these shows or sessions.',
+            change: null,
           },
           snare: {
-            item: 'Sonor matching SQ2 snare',
-            details: 'Consistent across both bands\' production contexts',
-            notes: 'Same snare voice serving Mayhem\'s raw attack and Dimmu Borgir\'s orchestrated approach.',
-            change: CHANGE_TYPES.UPGRADE,
+            item: 'Snare unconfirmed',
+            details: '2005–2007 sessions and shows',
+            notes: 'The undated setup page cannot establish the exact model for these shows or sessions.',
+            change: null,
           },
           cymbals: {
             item: 'Paiste RUDE',
@@ -11008,9 +11010,9 @@ export const DRUMMER_EVOLUTION = {
             change: CHANGE_TYPES.SWITCH,
           },
           sticks: {
-            item: 'Vic Firth 5B',
-            details: 'Continued hickory choice',
-            notes: 'Unchanged stick preference through the dual-band era.',
+            item: 'Drumsticks unconfirmed',
+            details: '2005–2007 sessions and shows',
+            notes: 'The undated setup page cannot establish the exact model for these shows or sessions.',
             change: null,
           },
           heads: {
@@ -11029,7 +11031,6 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Recorded "Stormblåst MMV" (2005) and "In Sorte Diaboli" (2007) with Dimmu Borgir as a session drummer while remaining Mayhem\'s drummer',
-          'Moved to Sonor SQ2 Heavy Beech kit and Axis direct-drive double pedal',
           'Full Paiste RUDE cymbal setup established',
           '"Ordo Ad Chao" (2007) — recorded without a bassist, among his most demanding performances',
         ],
@@ -11043,49 +11044,50 @@ export const DRUMMER_EVOLUTION = {
         years: '2014–Present',
         startYear: 2014,
         endYear: 2026,
-        description: 'Hellhammer\'s modern era refines rather than reinvents his platform — Sonor SQ2 Heavy Beech and an Axis double bass pedal remain his confirmed current setup. Mayhem\'s "Esoteric Warfare" (2014) and "Daemon" (2019) balance the band\'s black metal identity with surprising melodic and textural range, and his performances continue to combine extreme blast-beat velocity with dynamic subtlety. He remains famous for playing barefoot, citing the direct tactile feedback through the pedal as essential to his tempo accuracy at 200+ BPM. In a July 2019 Eternal Terror interview, Hellhammer said he had recorded the drums for Mayhem\'s then-unreleased album three weeks earlier at Necromorbus Studio in Stockholm, and that the drumming would be all old school, with lots of De Mysteriis-inspired sounds and no triggered bass drums. Asked in the same interview about his endorsements, he listed Sonor drums, Paiste cymbals, Axis pedals, Vic Firth sticks, Remo heads and Roland electronics to trigger the bass drums. The Roland listing is an endorsement only: the interview gives no model, does not say where he uses the triggers, and does not name the album.',
+        description: "Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals. The official list is undated. In July 2019 Hellhammer said that the new Mayhem album would have no bass drum triggers, even though he also listed Roland electronics among his endorsements.",
         albums: ['Esoteric Warfare (2014)', 'Daemon (2019)'],
-        tours: ['Mayhem world tours 2014–present', 'Dimmu Borgir festival dates 2014–present'],
+        tours: ['Mayhem world tours 2014–present'],
         evidence: [
+          {"label": "Hellhammer · Official gear and setup", "url": "https://www.hellhammerdrummer.com/gear-and-setup/"},
           { label: 'Eternal Terror · Hellhammer interview on the new Mayhem album and his endorsements (July 2019)', url: 'https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/' },
         ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Sonor SQ2 Heavy Beech (confirmed current configuration)',
-            details: 'Premium beech-shell configuration for dense, focused attack',
-            notes: 'Same proven Sonor SQ2 platform carried forward — confirmed current setup across both bands.',
+            item: "Sonor SQ2 Thin Maple",
+            details: "20 × 20-inch kicks",
+            notes: "His official page lists four toms plus a 14 × 18 floor tom.",
             change: null,
           },
           snare: {
-            item: 'Sonor SQ2 14"×5.5" Maple Snare',
-            details: 'Tuned for sharp, cutting crack',
-            notes: 'Unchanged snare voice — the consistent crack underpinning his blast beats.',
+            item: "Sonor SQ2 13\" x 4.25\" Heavy Beech",
+            details: "Heavy beech shell",
+            notes: "The snare uses a different wood from the thin maple kit.",
             change: null,
           },
           cymbals: {
-            item: 'Paiste RUDE Series — 14" Hi-Hats, 18" & 19" Crashes, 20" Ride, 18" China',
-            details: 'Full Paiste RUDE setup',
-            notes: 'RUDE Series cymbals defining the sonic character of the modern rig — dark articulation and brutal punctuation for the band\'s more atmospheric modern material.',
+            item: "Paiste RUDE and Signature",
+            details: "13-inch and 14-inch RUDE SE hi-hats",
+            notes: "Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride.",
             change: null,
           },
           hardware: {
-            item: 'Axis double bass pedal',
-            details: 'Fast rebound, played barefoot',
-            notes: 'Played without shoes — direct tactile feedback through the pedal that he cites as essential to tempo accuracy at extreme speeds.',
+            item: "Axis A shortboard pedals",
+            details: "Pearl hardware and BR 2000 throne",
+            notes: "His list also names Sonor 600 series tom holders.",
             change: null,
           },
           sticks: {
-            item: 'Vic Firth American Classic 5B',
-            details: 'Continued from his earliest Mayhem years',
-            notes: 'The one constant across 35+ years behind the kit.',
+            item: "Vic Firth",
+            details: "Model and size unconfirmed",
+            notes: "Hellhammer named the brand again in July 2019.",
             change: null,
           },
           heads: {
-            item: 'Remo Ambassador / Pinstripe',
-            details: 'Durable configuration for sustained touring',
-            notes: 'Reliable head choice maintained through the modern touring era.',
+            item: "Remo Smooth White Emperor",
+            details: "Official gear list",
+            notes: "The page does not specify the head on each drum.",
             change: null,
           },
           electronics: {
@@ -11104,7 +11106,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           '"Esoteric Warfare" (2014) and "Daemon" (2019) — modern Mayhem statements',
-          'Sonor SQ2 and Axis double pedal confirmed as current setup',
+          'Sonor SQ² and Axis A shortboard pedals on his official gear list',
           'Paiste RUDE Series cymbals define the modern rig\'s sonic character',
           '35+ years as Mayhem\'s drummer — the longest tenure in the band\'s history',
           '2019 interview: new Mayhem album drums tracked at Necromorbus Studio, Stockholm, described as old school with no triggered bass drums',
@@ -11122,7 +11124,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drum kit does Hellhammer play?',
-        a: 'Hellhammer currently plays a Sonor SQ2 Heavy Beech drum kit, anchored by a Sonor SQ2 14"×5.5" maple snare — his confirmed current configuration. He has been building his Sonor endorsement since developing-era kits in the late 1980s.',
+        a: "Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals.",
       },
       {
         q: 'Why does Hellhammer play barefoot?',
@@ -11143,7 +11145,7 @@ export const DRUMMER_EVOLUTION = {
     ],
 
     metaTitle: 'Hellhammer Gear Evolution Timeline | Mayhem & Dimmu Borgir Drum Kit History',
-    metaDescription: 'Explore Hellhammer\'s 35+ year drum gear evolution: raw developing-era Sonor/Paiste beginnings on "De Mysteriis Dom Sathanas" → the Sonor SQ2/Paiste RUDE/Axis rig that powers Mayhem and Dimmu Borgir today. Black metal\'s most enduring drummer, era by era.',
+    metaDescription: "Follow Hellhammer from the Pearl kit on Mayhem’s debut to his listed Sonor SQ² maple drums, heavy beech snare and Axis A pedals.",
   },
 
   // ==========================================

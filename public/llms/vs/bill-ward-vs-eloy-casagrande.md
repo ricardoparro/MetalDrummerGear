@@ -14,7 +14,7 @@ Black Sabbath's Bill Ward vs Sepultura/Slipknot's Eloy Casagrande. The jazz-swin
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## Eloy Casagrande Setup
 
@@ -67,4 +67,4 @@ A: Yes — Eloy Casagrande was named the No. 1 metal drummer in Modern Drummer m
 
 ---
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -23,7 +23,7 @@
 | [Daray](https://metalforge.io/cymbals/setups/daray) | Dimmu Borgir / Vader | Paiste RUDE & 2002 Series (14" RUDE Hi-Hats, 17" & 18" RUDE Crashes, 22" RUDE Power Ride) |
 | [Dave Lombardo](https://metalforge.io/cymbals/setups/dave-lombardo) | ex-Slayer / Dead Cross / Mr. Bungle | Paiste RUDE & 2002 Series (15" Sound Edge Hi-Hats, 18" & 19" Crashes, 22" Reign Power Ride, 18" China) |
 | [Eloy Casagrande](https://metalforge.io/cymbals/setups/eloy-casagrande) | Slipknot | Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong) |
-| [Hellhammer](https://metalforge.io/cymbals/setups/hellhammer) | Mayhem | Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China) |
+| [Hellhammer](https://metalforge.io/cymbals/setups/hellhammer) | Mayhem | Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride |
 | [Inferno](https://metalforge.io/cymbals/setups/inferno) | Behemoth | Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China) |
 | [Joey Jordison](https://metalforge.io/cymbals/setups/joey-jordison) | Slipknot | Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride) |
 | [Matt Greiner](https://metalforge.io/cymbals/setups/matt-greiner) | August Burns Red | Paiste Formula 602 (14" Hi-Hats, 16", 17" & 18" Crashes, 22" Ride, 18" China, 10" Splash) |
@@ -68,4 +68,4 @@ MetalForge tracks 4 cymbal brands relevant to metal drummers. Besides Paiste, se
 
 ---
 
-*Last updated: 2026-12-07 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -20,7 +20,7 @@ const gearItems = [
     },
     priceEur: 450,
     priceUsd: 486,
-    drummerCount: 6
+    drummerCount: 5
   },
   {
     id: 2,
@@ -39,7 +39,7 @@ const gearItems = [
     },
     priceEur: 2400,
     priceUsd: 2592,
-    drummerCount: 5
+    drummerCount: 3
   },
   {
     id: 3,
@@ -58,7 +58,7 @@ const gearItems = [
     },
     priceEur: 2000,
     priceUsd: 2160,
-    drummerCount: 4
+    drummerCount: 5
   },
   {
     id: 4,
@@ -96,7 +96,7 @@ const gearItems = [
     },
     priceEur: 12,
     priceUsd: 13,
-    drummerCount: 4
+    drummerCount: 3
   },
   {
     id: 6,
@@ -134,7 +134,7 @@ const gearItems = [
     },
     priceEur: 3800,
     priceUsd: 4104,
-    drummerCount: 3
+    drummerCount: 2
   },
   {
     id: 8,
@@ -172,7 +172,7 @@ const gearItems = [
     },
     priceEur: 5500,
     priceUsd: 5940,
-    drummerCount: 3
+    drummerCount: 2
   },
   {
     id: 10,

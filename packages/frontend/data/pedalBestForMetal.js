@@ -54,7 +54,7 @@ export const BEST_FOR_METAL_PAGE = {
       style: 'Extreme, blast-beat-driven metal (black, death, brutal tech-death)',
       driveType: 'Direct drive',
       budgetTier: 'Pro / flagship',
-      example: 'Hellhammer (Mayhem) — Axis double pedal, direct drive',
+      example: 'Hellhammer (Mayhem) — Axis A shortboard pedals, direct drive',
     },
   ],
   budgetTiers: [

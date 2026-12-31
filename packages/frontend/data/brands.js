@@ -1202,7 +1202,7 @@ Axis's direct-drive design has made it a favorite among extreme metal drummers c
         { year: 1990, event: "Darrell Johnston founds Axis Percussion in Southern California, developing the first direct-drive bass drum pedal prototypes." },
         { year: 1991, event: "The AXiS direct-drive pedal debuts publicly at the NAMM trade show." },
       ],
-      metalEra: "Axis's rigid, zero-lag direct-drive feel has made it an extreme-metal staple: Jan Axel \"Hellhammer\" Blomberg (Mayhem) plays an Axis double pedal, Alex Bent (Trivium) uses the Axis A Longboard double pedal, and Martin Lopez (ex-Opeth, Soen) has built his setup around an Axis Percussion double pedal.",
+      metalEra: "Axis's rigid, zero-lag direct-drive feel has made it an extreme-metal staple: Jan Axel \"Hellhammer\" Blomberg (Mayhem) lists Axis A shortboard pedals, Alex Bent (Trivium) uses the Axis A Longboard double pedal, and Martin Lopez (ex-Opeth, Soen) has built his setup around an Axis Percussion double pedal.",
       sources: ["https://axispdc.com/pages/about-axis"],
     },
     themeLinks: [
@@ -1220,7 +1220,7 @@ Axis's direct-drive design has made it a favorite among extreme metal drummers c
     faq: [
       {
         question: "What Axis pedal do metal drummers use?",
-        answer: "Jan Axel \"Hellhammer\" Blomberg (Mayhem) plays an Axis double pedal, Alex Bent (Trivium) uses the Axis A Longboard, and Martin Lopez (ex-Opeth, Soen) has built his kit around an Axis Percussion double pedal."
+        answer: "Jan Axel \"Hellhammer\" Blomberg (Mayhem) lists Axis A shortboard pedals, Alex Bent (Trivium) uses the Axis A Longboard, and Martin Lopez (ex-Opeth, Soen) has built his kit around an Axis Percussion double pedal."
       },
       {
         question: "Why do extreme metal drummers use Axis pedals?",

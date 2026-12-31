@@ -3,6 +3,13 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { register } from 'node:module';
 import { drummers } from '../api/drummers/index.js';
+import { gearItems } from '../api/gear/[slug].js';
+import { gearItems as categoryItems } from '../api/gear/category/[category].js';
+import { extendedBios } from '../packages/frontend/data/extendedBios.js';
+import { DRUMMER_EVOLUTION } from '../packages/frontend/data/drummerEvolution.js';
+import {
+  ENDORSEMENT_TIMELINE, ENDORSEMENT_CHANGE_TYPES, getChangeTypeLabel,
+} from '../packages/frontend/data/endorsementNews.js';
 import { ALBUM_ARTICLES } from '../packages/frontend/data/albumArticles.js';
 import { ALBUM_ARTICLES_META } from '../packages/frontend/data/albumArticles/albumArticlesCatalog.js';
 import { getSnareForDrummer } from '../packages/frontend/data/snares.js';
@@ -10,8 +17,9 @@ import { getSnareForDrummer } from '../packages/frontend/data/snares.js';
 register('../scripts/_ext-resolve-hook.mjs', import.meta.url);
 const { getMetaForPath, generateMetaHtml } = await import('../api/meta/[...path].js');
 const { getSongBySlug, getSongPageData, getSongPageSlugs } = await import('../packages/frontend/data/metalSongsBpm.js');
-const profiles = ['mario-duplantier', 'eloy-casagrande', 'danny-carey', 'derek-roddy', 'bill-ward', 'igor-cavalera'];
-const guides = ['whats-in-eloy-casagrandes-kit', 'whats-in-joey-jordisons-kit', 'john-otto-drum-setup', 'nick-menza-drum-setup'];
+const profiles = ['mario-duplantier', 'eloy-casagrande', 'danny-carey', 'derek-roddy', 'bill-ward', 'igor-cavalera', 'hellhammer'];
+const guides = ['whats-in-eloy-casagrandes-kit', 'whats-in-joey-jordisons-kit', 'john-otto-drum-setup', 'nick-menza-drum-setup',
+  'hellhammer-drum-setup', 'de-mysteriis-dom-sathanas-drum-setup'];
 const markdown = (dir, slug) => readFileSync(new URL('../public/llms/' + dir + '/' + slug + '.md', import.meta.url), 'utf8');
 
 test('kit notes, source links, full descriptions and canonical URLs agree across formats', () => {
@@ -105,5 +113,76 @@ test('the 2024 tour snare stays separate from TAMA’s current options on compar
     assert.match(md, /BB156/);
     assert.match(md, /Beatit.*2024.*5\.5-inch/);
     assert.doesNotMatch(md, /\bBB146\b/);
+  }
+});
+
+test('a dated statement on personal sticks or a secondhand kit is evidence of use, not a deal', () => {
+  for (const [slug, year, brand, source] of [
+    ['bill-ward', 2005, 'Vic Firth', 'https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/'],
+    ['hellhammer', 1993, 'Pearl', 'https://rock-metal-punk.org/satyricon/'],
+    ['frost', 1993, 'Pearl', 'https://rock-metal-punk.org/satyricon/'],
+  ]) {
+    const records = ENDORSEMENT_TIMELINE[slug].timeline.filter(r => r.year === year && r.brand === brand);
+    assert.equal(records.length, 1, slug);
+    assert.equal(records[0].changeType, ENDORSEMENT_CHANGE_TYPES.USED);
+    assert.equal(getChangeTypeLabel(records[0].changeType), 'Gear use');
+    assert.ok(records[0].notes.includes(source));
+    const entry = markdown('endorsements', slug).split('\n').find(line =>
+      line.includes('**' + year + '**') && line.includes(brand));
+    assert.ok(entry?.includes(brand + ' gear use') && entry.includes(source), slug);
+  }
+});
+
+test('Ward’s 2005 statement does not identify a size, current deal or Sabbath session sticks', () => {
+  const profile = drummers.find(d => d.name === 'Bill Ward');
+  assert.match(profile.kitOverview, /2005/);
+  assert.match(profile.kitOverview, /Vic Firth/);
+  assert.equal(ENDORSEMENT_TIMELINE['bill-ward'].currentEndorsements.sticks, undefined);
+  const items = Object.values(ALBUM_ARTICLES).filter(a => a.drummerId === profile.id);
+  assert.ok(items.length >= 9);
+  for (const record of [profile.gear, DRUMMER_EVOLUTION['bill-ward'], ...items]) {
+    assert.doesNotMatch(JSON.stringify(record), /Ludwig (?:Standard )?2B|Pro-?Mark Standard 5[AB]/i);
+  }
+});
+
+test('the Mayhem Pearl recording kit stays distinct from Hellhammer’s listed Sonor setup', () => {
+  const profile = drummers.find(d => d.name === 'Hellhammer');
+  const eras = DRUMMER_EVOLUTION.hellhammer.eras;
+  assert.equal(extendedBios.hellhammer.metaDescription, profile.kitEvidence.description);
+  assert.match(eras[0].gear.drums.item, /Pearl.*De Mysteriis/);
+  assert.match(eras[0].gear.snare.item, /unconfirmed/i);
+  assert.equal(eras.at(-1).gear.drums.item, profile.gear.drums);
+  assert.equal(eras.at(-1).gear.snare.item, profile.gear.snare);
+  assert.match(profile.gear.drums, /thin maple/i);
+  assert.match(profile.gear.snare, /heavy beech/i);
+  assert.match(profile.gear.hardware, /Axis A shortboard/i);
+  assert.equal(getSnareForDrummer('hellhammer').summary, profile.gear.snare);
+});
+
+test('product pages, category counts and Markdown agree on the credited players', () => {
+  for (const { slug, drummerIds } of gearItems) {
+    const categoryItem = categoryItems.find(item => item.slug === slug);
+    assert.equal(categoryItem?.drummerCount, drummerIds.length, slug);
+    assert.equal(new Set(drummerIds).size, drummerIds.length);
+    assert.ok(drummerIds.every(id => drummers.some(d => d.id === id)), slug);
+  }
+
+  // Check only the reviewed associations. An artist's brand alone cannot establish a model.
+  for (const [slug, name, supported] of [
+    ['tama-iron-cobra-900-double-pedal', 'Mario Duplantier', false],
+    ['tama-starclassic-walnut-birch-drums', 'Mario Duplantier', false],
+    ['meinl-byzance-series-cymbals', 'Mario Duplantier', false],
+    ['meinl-byzance-series-cymbals', 'Hellhammer', false],
+    ['vic-firth-american-classic-5b', 'Hellhammer', false],
+    ['sonor-sq2-heavy-beech-drums', 'Hellhammer', false],
+    ['paiste-rude-series-cymbals', 'Hellhammer', true],
+  ]) {
+    const { drummerIds } = gearItems.find(item => item.slug === slug);
+    const { id } = drummers.find(d => d.name === name);
+    const meta = getMetaForPath('/gear/item/' + slug);
+    const md = markdown('gear/item', slug);
+    assert.equal(drummerIds.includes(id), supported, slug);
+    assert.equal(meta.ssrDrummerLinks.some(link => link.label.startsWith(name + ' (')), supported, slug);
+    assert.equal(md.includes('[' + name + ']('), supported, slug);
   }
 });

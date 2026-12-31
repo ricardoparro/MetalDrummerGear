@@ -21,7 +21,7 @@ const gearItems = [
     },
     priceEur: 450,
     priceUsd: 486,
-    drummerIds: [1, 3, 7, 15, 16, 13]
+    drummerIds: [1, 3, 7, 16, 13]
   },
   {
     id: 2,
@@ -39,7 +39,7 @@ const gearItems = [
     },
     priceEur: 2400,
     priceUsd: 2592,
-    drummerIds: [15, 16, 17, 18, 20]
+    drummerIds: [16, 17, 18]
   },
   {
     id: 3,
@@ -57,7 +57,7 @@ const gearItems = [
     },
     priceEur: 2000,
     priceUsd: 2160,
-    drummerIds: [2, 4, 12, 19]
+    drummerIds: [2, 4, 12, 19, 20]
   },
   {
     id: 4,
@@ -93,7 +93,7 @@ const gearItems = [
     },
     priceEur: 12,
     priceUsd: 13,
-    drummerIds: [3, 4, 11, 20]
+    drummerIds: [3, 4, 11]
   },
   {
     id: 6,
@@ -129,7 +129,7 @@ const gearItems = [
     },
     priceEur: 3800,
     priceUsd: 4104,
-    drummerIds: [3, 15, 16]
+    drummerIds: [3, 16]
   },
   {
     id: 8,
@@ -165,7 +165,7 @@ const gearItems = [
     },
     priceEur: 5500,
     priceUsd: 5940,
-    drummerIds: [5, 14, 20]
+    drummerIds: [5, 14]
   },
   {
     id: 10,

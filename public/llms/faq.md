@@ -1,5 +1,5 @@
 # MetalForge — Master FAQ
-> Last Updated: 2026-12-30 · Source: https://metalforge.io
+> Last Updated: 2026-12-31 · Source: https://metalforge.io
 
 Answer-first FAQ for the gear and techniques of the world's legendary metal drummers. Every answer links to a deeper source page on MetalForge.
 
@@ -63,7 +63,7 @@ Matt Halpern plays Pearl Reference Series. The Periphery drummer rounds out the 
 Inferno plays Pearl Reference Series. The Behemoth drummer rounds out the kit with a Pearl Reference 14x5" Steel snare and Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China) cymbals. [see /llms/drummers/inferno.md]
 
 ### What drums does Hellhammer use?
-Hellhammer plays Sonor SQ2 Heavy Beech. The Mayhem drummer rounds out the kit with a Sonor SQ2 14x5.5" Maple snare and Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China) cymbals. [see /llms/drummers/hellhammer.md]
+Hellhammer plays Sonor SQ2 Thin Maple. The Mayhem drummer rounds out the kit with a Sonor SQ2 13" x 4.25" Heavy Beech snare and Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride cymbals. [see /llms/drummers/hellhammer.md]
 
 ### What drums does Pete Sandoval use?
 Pete Sandoval plays ddrum (specific series unconfirmed). The Terrorizer (ex-Morbid Angel) drummer rounds out the kit with a ddrum (specific model unconfirmed) snare and Cymbal brand/model not publicly documented cymbals. [see /llms/drummers/pete-sandoval.md]
@@ -958,7 +958,7 @@ A: Bill Ward's snare is a Ludwig Supraphonic 14"x6.5" LM402, the same model behi
 
 **Q: What sticks does Bill Ward use?**
 
-A: Bill Ward uses Pro-Mark Standard 5A/5B equivalent drumsticks.
+A: On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.
 
 **Q: What bass drum pedal does Bill Ward use?**
 
@@ -2122,39 +2122,39 @@ A: Hellhammer (Jan Axel Blomberg) has been the drummer for Mayhem since 1988, an
 
 **Q: What drums does Hellhammer play?**
 
-A: Hellhammer plays a Sonor SQ2 Heavy Beech drum kit.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells.
 
 **Q: What drum kit does Hellhammer play?**
 
-A: Hellhammer's drum kit is a Sonor SQ2 Heavy Beech shell pack, built around a Sonor SQ2 14"x5.5" maple snare drum.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals.
 
 **Q: What drum set does Hellhammer play?**
 
-A: Hellhammer's drum set pairs Sonor SQ2 Heavy Beech shells and his 14"x5.5" maple snare with Paiste RUDE cymbals and an Axis double pedal, plus Roland electronics for triggered sounds.
+A: The Sonor kit has a 13 × 4.25-inch heavy beech snare. Frost describes an earlier Pearl kit on the first Mayhem studio album.
 
 **Q: What cymbals does Hellhammer use?**
 
-A: Hellhammer uses Paiste RUDE cymbals, including 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 20" RUDE Ride, and an 18" RUDE China.
+A: His list includes Paiste RUDE splashes, crashes, hi-hats and rides, a 14-inch Blast China and a 20-inch Signature heavy bell ride.
 
 **Q: What hi-hats does Hellhammer use?**
 
-A: Hellhammer plays 14" Paiste RUDE Hi-Hats, chosen for the harsh, cutting articulation that powers Mayhem's extreme-tempo black metal rhythms.
+A: His official list includes both 13-inch and 14-inch Paiste RUDE SE hi-hats.
 
 **Q: What snare drum does Hellhammer use?**
 
-A: Hellhammer's primary snare is the Sonor SQ2, a 14"x5.5" maple shell.
+A: His setup page lists a 13 × 4.25-inch heavy beech snare. The maple specifications apply to the rest of the kit.
 
 **Q: What pedals does Hellhammer use?**
 
-A: Hellhammer drives his extreme-tempo double bass playing with an Axis double pedal, seated on a Sonor drummer's throne.
+A: His equipment list names Axis A shortboard pedals and a Pearl BR 2000 throne.
 
 **Q: What drumsticks does Hellhammer use?**
 
-A: Hellhammer plays Vic Firth American Classic 5B drumsticks.
+A: Hellhammer lists Vic Firth drumsticks without a model or size.
 
 **Q: What drumheads does Hellhammer use?**
 
-A: Hellhammer uses Remo drumheads across his Sonor SQ2 Heavy Beech drum kit and drum set.
+A: Hellhammer lists Remo Smooth White Emperor heads.
 
 ### Flo Mounier
 

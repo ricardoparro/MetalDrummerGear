@@ -1512,20 +1512,39 @@ const drummers = [
     country: 'Norway',
     image: '/images/drummers/hellhammer.webp',
     bio: 'Jan Axel Blomberg, known as Hellhammer, born in 1969, is a Norwegian drummer best known for his work with black metal pioneers Mayhem. He joined Mayhem in 1988 and has been a constant presence through the band\'s turbulent history. Hellhammer is credited with helping define the black metal drumming style, characterized by fast blast beats and raw, aggressive playing. Beyond Mayhem, he has played with numerous projects including Arcturus, Dimmu Borgir, and Shining. His influence on extreme metal drumming is immeasurable.',
-    kitOverview: 'Hellhammer plays a Sonor SQ2 Heavy Beech drum kit — a premium beech-shell configuration chosen for its dense, focused attack at the extreme blast beat tempos defining Mayhem\'s black metal sound. The Hellhammer drum set is anchored by a Sonor SQ2 14×5.5" Maple snare tuned for the sharp, cutting crack that cuts through Mayhem\'s raw guitar tone on De Mysteriis Dom Sathanas and the band\'s live catalog. An Axis double bass pedal drives the kick, providing the precision and fast rebound his relentless blast beat patterns demand.\n\nPaiste RUDE Series cymbals define the sonic character of the Hellhammer drum kit: 14" RUDE Hi-Hats for fast open and closed patterns; 18" and 19" RUDE Crashes for explosive accents; a 20" RUDE Ride for dark articulation; and an 18" RUDE China for brutal punctuation. Vic Firth American Classic 5B sticks complete the rig. Hellhammer joined Mayhem in 1988 and has remained a constant presence through the band\'s turbulent history — appearing on every official release from De Mysteriis Dom Sathanas (1994) through Daemon (2019). His Sonor SQ2 drum set is built for durability across Mayhem\'s relentless touring schedule. In a July 2019 Eternal Terror interview he listed Roland electronics for triggering the bass drums among his endorsements, without naming a model, while saying the Mayhem album he had just tracked at Necromorbus Studio in Stockholm would be old school with no triggered bass drums.',
+    kitOverview: "Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom, Remo Smooth White Emperor heads and Axis A shortboard pedals.\n\nFrost told RMP Magazine in 2016 that Hellhammer recorded Mayhem’s De Mysteriis Dom Sathanas with a Pearl kit. Frost bought it from him in 1993. The interviewer calls it a Super-Pro GLX, nicknamed the Black Monster. The interview does not identify the session snare or list the drum sizes.",
+    kitEvidence: {
+      "heading": "From Mayhem’s Pearl kit to Hellhammer’s Sonor SQ²",
+      "title": "Hellhammer Drum Kit & Gear Setup — Mayhem Drummer | MetalForge",
+      "description": "Explore Hellhammer’s Sonor SQ² drum sizes, beech snare and Axis pedals. Read Frost’s account of the Pearl kit used on Mayhem’s De Mysteriis Dom Sathanas.",
+      "sources": [
+        {
+          "label": "Hellhammer · Official gear and setup",
+          "url": "https://www.hellhammerdrummer.com/gear-and-setup/"
+        },
+        {
+          "label": "RMP Magazine · Frost on the Pearl kit, August 2016",
+          "url": "https://rock-metal-punk.org/satyricon/"
+        },
+        {
+          "label": "Eternal Terror · Hellhammer interview, July 2019",
+          "url": "https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/"
+        }
+      ]
+    },
     sameAs: [
       'https://en.wikipedia.org/wiki/Hellhammer_(musician)',
       'https://www.discogs.com/artist/288798-Hellhammer-2',
       'https://www.allmusic.com/artist/hellhammer-mn0001545752'
     ],
     gear: {
-      drums: 'Sonor SQ2 Heavy Beech',
-      snare: 'Sonor SQ2 14x5.5" Maple',
-      cymbals: 'Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)',
-      hardware: 'Axis Double Pedal, Sonor Drummer Throne',
-      sticks: 'Vic Firth American Classic 5B',
+      drums: "Sonor SQ2 Thin Maple",
+      snare: "Sonor SQ2 13\" x 4.25\" Heavy Beech",
+      cymbals: "Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride",
+      hardware: "Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders",
+      sticks: "Vic Firth (model unspecified)",
       verified: true,
-      sources: ['https://www.hellhammerdrummer.com/gear-and-setup/', 'https://www.paiste.com/en/musicians']
+      sources: ["https://www.hellhammerdrummer.com/gear-and-setup/", "https://rock-metal-punk.org/satyricon/", "https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/"]
     },
     photos: [
       '/images/drummers/hellhammer.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/5/58/Mayhem_-_Jalometalli_2008_-_Hellhammer_01_crop.JPG
@@ -1961,7 +1980,7 @@ const drummers = [
     country: 'UK',
     image: '/images/drummers/bill-ward.webp',
     bio: 'Bill Ward (born May 5, 1948) is an English drummer and co-founder of Black Sabbath, one of the most influential bands in heavy metal history. Alongside Ozzy Osbourne, Tony Iommi, and Geezer Butler, Ward helped create the template for heavy metal drumming. His jazz-influenced style, combining swing with power, set him apart from other rock drummers of the era. He played on all eight classic Ozzy-era Sabbath albums, including groundbreaking records like Paranoid (1970) and Master of Reality (1971). Ward\'s influences include jazz greats Gene Krupa, Buddy Rich, and John Bonham. He also sang lead on the ballad "It\'s Alright" from Technical Ecstasy.',
-    kitOverview: "Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.\n\nThe 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.",
+    kitOverview: "Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.\n\nThe 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.\n\nOn April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.",
     kitEvidence: {
       heading: "The cymbals Bill Ward used on War Pigs",
       title: "Bill Ward Drum Kit & Gear Setup — Black Sabbath Drummer | MetalForge",
@@ -1969,6 +1988,7 @@ const drummers = [
       sources: [
         { label: "MusicRadar · Ward on his first kit", url: "https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward" },
         { label: "Reverb · Bill Ward archive, 2017", url: "https://reverb.com/news/bill-ward-artist-shop-preview" },
+        { label: "Bill Ward · His drumsticks, April 2005", url: "https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/" },
       ],
     },
     sameAs: [
@@ -1981,11 +2001,11 @@ const drummers = [
       snare: 'Ludwig Supraphonic 14x6.5" LM402',
       cymbals: 'Zildjian Avedis Series',
       hardware: 'Ludwig Speed King Pedal',
-      sticks: 'Pro-Mark Standard 5A/5B equivalent',
+      sticks: 'Current brand and model unconfirmed',
       heads: 'Remo',
       verified: true,
       verifiedAt: '2026-02-02',
-      sources: ['https://en.wikipedia.org/wiki/Bill_Ward_(musician)']
+      sources: ['https://en.wikipedia.org/wiki/Bill_Ward_(musician)', 'https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/']
     },
     photos: [
       '/images/drummers/bill-ward.webp' // Original: https://upload.wikimedia.org/wikipedia/commons/7/7d/Black_Sabbath_%281970%29_%28cropped%29.jpg
@@ -1993,7 +2013,6 @@ const drummers = [
     endorsements: [
       { name: 'Ludwig Drums', url: 'https://www.ludwig-drums.com' },
       { name: 'Zildjian Cymbals', url: 'https://zildjian.com' },
-      { name: 'ProMark Sticks', url: 'https://www.daddario.com/promark' },
       { name: 'Remo Drumheads', url: 'https://remo.com' }
     ],
     videos: [

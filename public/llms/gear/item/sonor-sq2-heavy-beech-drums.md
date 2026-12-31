@@ -22,7 +22,6 @@ Sonor SQ2 drums with Heavy Beech shells are custom-built in Germany. The dense b
 
 - [Tomas Haake](https://metalforge.io/drummer/tomas-haake) (Meshuggah)
 - [Danny Carey](https://metalforge.io/drummer/danny-carey) (Tool)
-- [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem)
 
 ## FAQ
 
@@ -30,7 +29,7 @@ Sonor SQ2 drums with Heavy Beech shells are custom-built in Germany. The dense b
 A: Sonor SQ2 drums with Heavy Beech shells are custom-built in Germany. The dense beech wood delivers powerful projection and sustain, making them ideal for heavy music. The SQ2 system allows complete customization of shell configurations.
 
 **Q: Which metal drummers use the Sonor SQ2 Heavy Beech Drums?**
-A: Tomas Haake, Danny Carey, Hellhammer use the Sonor SQ2 Heavy Beech Drums.
+A: Tomas Haake, Danny Carey use the Sonor SQ2 Heavy Beech Drums.
 
 ## More Resources
 
@@ -40,4 +39,4 @@ A: Tomas Haake, Danny Carey, Hellhammer use the Sonor SQ2 Heavy Beech Drums.
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

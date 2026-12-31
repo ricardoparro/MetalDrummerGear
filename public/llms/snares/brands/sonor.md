@@ -19,7 +19,7 @@
 | Drummer | Band | Snare |
 |---------|------|-------|
 | [Gavin Harrison](https://metalforge.io/llms/drummers/gavin-harrison.md) | Porcupine Tree / King Crimson | Sonor Gavin Harrison Signature 12x5" & 14x5.25" |
-| [Hellhammer](https://metalforge.io/llms/drummers/hellhammer.md) | Mayhem | Sonor SQ2 14x5.5" Maple |
+| [Hellhammer](https://metalforge.io/llms/drummers/hellhammer.md) | Mayhem | Sonor SQ2 13" x 4.25" Heavy Beech |
 | [Mikkey Dee](https://metalforge.io/llms/drummers/mikkey-dee.md) | Scorpions / Motörhead | Sonor Mikkey Dee Signature 14x7.25" Birch |
 | [Nicko McBrain](https://metalforge.io/llms/drummers/nicko-mcbrain.md) | Iron Maiden | Sonor Nicko McBrain Signature 14x6.5" |
 | [Tomas Haake](https://metalforge.io/llms/drummers/tomas-haake.md) | Meshuggah | Sonor Tomas Haake Signature 14x6.5" & Artist Series Bronze |
@@ -63,4 +63,4 @@ MetalForge tracks 6 snare brands relevant to metal drummers. Besides Sonor, see:
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

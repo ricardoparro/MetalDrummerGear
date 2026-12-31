@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/bill-ward"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 ---
 
 # Bill Ward — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Bill Ward's drum kit and gear setup. Bill Ward is a professional metal drummer b
 | Primary brand | Ludwig |
 | Drum kit | Ludwig Standard / Club Date Series |
 | Snare | Ludwig Supraphonic 14x6.5" LM402 |
-| Sticks | Pro-Mark Standard 5A/5B equivalent |
+| Sticks | Current brand and model unconfirmed |
 
 ## Kit Overview
 
@@ -32,8 +32,11 @@ Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass 
 
 The 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.
 
+On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.
+
 - [MusicRadar · Ward on his first kit](https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward)
 - [Reverb · Bill Ward archive, 2017](https://reverb.com/news/bill-ward-artist-shop-preview)
+- [Bill Ward · His drumsticks, April 2005](https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
 
 ## Biography
 
@@ -107,14 +110,13 @@ Bill Ward's drumming style is characterized by jazz-influenced swing, dynamic ra
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Cymbals:** Zildjian Avedis Series
 - **Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 - **Heads:** Remo
 
 ## Endorsements
 
 - [Ludwig Drums](https://www.ludwig-drums.com)
 - [Zildjian Cymbals](https://zildjian.com)
-- [ProMark Sticks](https://www.daddario.com/promark)
 - [Remo Drumheads](https://remo.com)
 
 ## Notable Performances
@@ -142,7 +144,7 @@ A: Bill Ward's snare is a Ludwig Supraphonic 14"x6.5" LM402, the same model behi
 
 **Q: What sticks does Bill Ward use?**
 
-A: Bill Ward uses Pro-Mark Standard 5A/5B equivalent drumsticks.
+A: On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.
 
 **Q: What bass drum pedal does Bill Ward use?**
 
@@ -175,13 +177,13 @@ A: Bill Ward played 14" Avedis Zildjian hi-hats from Master of Reality (1971) on
 
 ## Black Sabbath (1970) — Debut Album
 
-On October 16, 1969, Black Sabbath recorded their self-titled debut album at Regent Sound Studios, London, in approximately 12 hours on a budget of £500. Released February 13, 1970 on Vertigo Records, *Black Sabbath* is widely recognized as the first heavy metal album. Bill Ward was 21 years old, playing a Ludwig Super Classic kit with Paiste Giant Beat cymbals — his first endorsement relationship. The session had no click track and no overdubs: what the band played in those 12 hours is what appeared on the record.
+On October 16, 1969, Black Sabbath recorded their self-titled debut album at Regent Sound Studios, London, in approximately 12 hours on a budget of £500. Released February 13, 1970 on Vertigo Records, *Black Sabbath* is widely recognized as the first heavy metal album. Bill Ward was 21 years old, playing a Ludwig Super Classic kit. The session had no click track and no overdubs: what the band played in those 12 hours is what appeared on the record.
 
 Standout tracks for drummers: **"Black Sabbath"** (doom groove, shifts between 4/4 and 6/4, Ward's use of silence is as important as his playing), **"N.I.B."** (swing feel, bass guitar and kick drum locked in tight rhythmic relationship), **"The Wizard"** (shuffle feel drawn from R&B and soul — Ward's jazz background is most audible here).
 
 **Q: What drum kit did Bill Ward use on Black Sabbath (1970)?**
 
-A: Bill Ward recorded Black Sabbath's debut on a Ludwig Super Classic — a 20" bass drum, 12" and 13" rack toms, and a 16" floor tom with three-ply maple shells. Snare: Ludwig Supra Phonic 14" x 5" aluminum. Cymbals: Paiste Giant Beat (15" hi-hats, 18" and 20" crashes, 22" ride). Pedal: Ludwig Speed King single. Sticks: Ludwig 2B Hickory.
+A: Bill Ward recorded Black Sabbath's debut on a Ludwig Super Classic — a 20" bass drum, 12" and 13" rack toms, and a 16" floor tom with three-ply maple shells. Snare: Ludwig Supra Phonic 14" x 5" aluminum. Pedal: Ludwig Speed King single. The session stick model is unconfirmed.
 
 **Q: What year did Black Sabbath release their first album?**
 
@@ -279,6 +281,7 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 - [Rock and Roll Hall of Fame](https://www.rockhall.com/inductees/black-sabbath)
 - [Ludwig Drums](https://www.ludwig-drums.com)
 - [Modern Drummer Magazine](https://www.moderndrummer.com)
+- [Bill Ward on his drumsticks, April 21, 2005](https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
 - [Wikipedia: Bill Ward](https://en.wikipedia.org/wiki/Bill_Ward_(musician))
 
 ---
@@ -287,4 +290,4 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -18,6 +18,7 @@ export const ENDORSEMENT_CATEGORIES = {
  * Change type for highlighting what happened
  */
 export const ENDORSEMENT_CHANGE_TYPES = {
+  USED: 'used',             // A documented use or purchase does not establish a deal
   SIGNED: 'signed',         // New endorsement deal signed
   RENEWED: 'renewed',       // Existing deal renewed
   SWITCHED: 'switched',     // Switched from one brand to another
@@ -30,6 +31,8 @@ export const ENDORSEMENT_CHANGE_TYPES = {
  */
 export function getChangeTypeEmoji(changeType) {
   switch (changeType) {
+    case ENDORSEMENT_CHANGE_TYPES.USED:
+      return '🥁';
     case ENDORSEMENT_CHANGE_TYPES.SIGNED:
       return '✍️';
     case ENDORSEMENT_CHANGE_TYPES.RENEWED:
@@ -50,6 +53,8 @@ export function getChangeTypeEmoji(changeType) {
  */
 export function getChangeTypeLabel(changeType) {
   switch (changeType) {
+    case ENDORSEMENT_CHANGE_TYPES.USED:
+      return 'Gear use';
     case ENDORSEMENT_CHANGE_TYPES.SIGNED:
       return 'New Deal';
     case ENDORSEMENT_CHANGE_TYPES.RENEWED:
@@ -1050,11 +1055,17 @@ export const ENDORSEMENT_TIMELINE = {
     currentEndorsements: {
       drums: { brand: 'Ludwig', model: 'Standard / Club Date Series', since: '1968' },
       cymbals: { brand: 'Zildjian', model: 'Avedis Series', since: '1971' },
-      sticks: { brand: 'Ludwig', model: '2B Hickory', since: '1968' },
       heads: { brand: 'Remo', model: 'Ambassador Coated', since: '1970' },
       hardware: { brand: 'Ludwig', model: 'Speed King Pedal', since: '1970' },
     },
     timeline: [
+      {
+        year: 2005,
+        changeType: ENDORSEMENT_CHANGE_TYPES.USED,
+        category: ENDORSEMENT_CATEGORIES.STICKS,
+        brand: 'Vic Firth',
+        notes: "Ward identified the maker of his personal sticks. He disclaimed the licensed Black Sabbath pair and specified no size. April 21, 2005 (https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)",
+      },
       {
         year: 1968,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
@@ -1085,14 +1096,6 @@ export const ENDORSEMENT_TIMELINE = {
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         brand: 'Ludwig',
         notes: 'Upgraded to a 22" Ludwig bass drum (from the 20" used on "Paranoid") to match Tony Iommi\'s down-tuned riffs on "Master of Reality"',
-      },
-      {
-        year: 1968,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.STICKS,
-        from: null,
-        to: 'Ludwig',
-        notes: 'Played Ludwig 2B Hickory sticks from Black Sabbath\'s formation onward, maintained as a career-long preference',
       },
       {
         year: 1970,
@@ -1444,59 +1447,22 @@ export const ENDORSEMENT_TIMELINE = {
     slug: 'hellhammer',
     name: 'Hellhammer',
     band: 'Mayhem / Dimmu Borgir',
+    // Confirmed by the 2019 interview. The signing dates are unknown.
+    // https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/
     currentEndorsements: {
-      drums: { brand: 'Sonor', model: 'SQ2 Heavy Beech', since: '1999' },
-      cymbals: { brand: 'Paiste', model: 'RUDE Series', since: '1988' },
-      sticks: { brand: 'Vic Firth', model: 'American Classic 5B', since: '1999' },
-      heads: { brand: 'Remo', model: 'Coated Ambassador', since: '1988' },
-      hardware: { brand: 'Axis', model: 'Double Pedal', since: '1999' },
+      drums: { brand: 'Sonor', model: 'SQ² Thin Maple' },
+      cymbals: { brand: 'Paiste', model: 'RUDE and Signature' },
+      sticks: { brand: 'Vic Firth' },
+      heads: { brand: 'Remo', model: 'Smooth White Emperor' },
+      hardware: { brand: 'Axis', model: 'A shortboard pedals' },
     },
     timeline: [
       {
-        year: 1988,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
+        year: 1993,
+        changeType: ENDORSEMENT_CHANGE_TYPES.USED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
-        from: null,
-        to: 'Sonor',
-        notes: 'Developing Sonor endorsement during his early Mayhem years, in use on "De Mysteriis Dom Sathanas" (1994)',
-      },
-      {
-        year: 1999,
-        changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
-        category: ENDORSEMENT_CATEGORIES.DRUMS,
-        brand: 'Sonor',
-        notes: 'Moved to the Sonor SQ2 Heavy Beech kit while drumming simultaneously for Dimmu Borgir and Mayhem',
-      },
-      {
-        year: 1999,
-        changeType: ENDORSEMENT_CHANGE_TYPES.RENEWED,
-        category: ENDORSEMENT_CATEGORIES.CYMBALS,
-        brand: 'Paiste',
-        notes: 'Cymbal setup expanded to a full Paiste RUDE series configuration used consistently across both bands',
-      },
-      {
-        year: 1988,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.HEADS,
-        from: null,
-        to: 'Remo',
-        notes: 'Remo Coated Ambassador heads established during his early Mayhem years',
-      },
-      {
-        year: 1999,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.STICKS,
-        from: null,
-        to: 'Vic Firth',
-        notes: 'Vic Firth American Classic 5B sticks, adopted alongside the Sonor SQ2 Heavy Beech kit switch',
-      },
-      {
-        year: 1999,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
-        category: ENDORSEMENT_CATEGORIES.HARDWARE,
-        from: null,
-        to: 'Axis',
-        notes: 'Axis double pedal, adopted alongside the Sonor SQ2 Heavy Beech kit switch',
+        brand: 'Pearl',
+        notes: "Frost said that Hellhammer used this kit on De Mysteriis Dom Sathanas and sold it to him in 1993. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)",
       },
     ],
   },
@@ -2144,11 +2110,10 @@ export const ENDORSEMENT_TIMELINE = {
     timeline: [
       {
         year: 1993,
-        changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
+        changeType: ENDORSEMENT_CHANGE_TYPES.USED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
-        from: null,
-        to: 'Pearl',
-        notes: 'A purchase, not an endorsement signing: Frost bought the Pearl kit of Mayhem\'s Hellhammer when Hellhammer changed kits in 1993 and used it on many recordings, as he told RMP Magazine in an interview published 1 August 2016 (https://rock-metal-punk.org/satyricon/)',
+        brand: 'Pearl',
+        notes: "Frost bought Hellhammer’s Pearl kit in 1993 and used it on many recordings. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)",
       },
       {
         year: 1996,

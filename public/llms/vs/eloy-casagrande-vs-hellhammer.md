@@ -18,11 +18,11 @@ Slipknot/Sepultura's Eloy Casagrande vs Mayhem's Hellhammer. Brazilian dual-bass
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Playing Style
 
@@ -34,7 +34,7 @@ Casagrande's São Paulo upbringing brought samba and bossa nova influences into 
 
 ## Key Differences
 
-Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks. Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds, prioritizing atmosphere and aggression over technical display.
+Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds, prioritizing atmosphere and aggression over technical display.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Eloy Casagrande and Hellhammer both operate at extreme metal's technical ceiling
 A: Eloy Casagrande (Slipknot, ex-Sepultura) is known for dual-bass-drum power with a Brazilian samba-informed swing, earning Modern Drummer's 2024 #1 metal drummer ranking. Hellhammer (Mayhem, Dimmu Borgir) is known for cold, relentless one-foot blast beats that defined second-wave black metal's speed vocabulary starting with "De Mysteriis Dom Sathanas" (1994).
 
 **Q: What gear do Eloy Casagrande and Hellhammer use?**
-A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals.
 
 **Q: Does Hellhammer play barefoot?**
 A: Yes — Hellhammer famously plays barefoot, saying the direct tactile feedback is essential to holding his icy, relentless blast-beat tempo accuracy at extreme speeds. Eloy Casagrande plays in standard footwear.
@@ -67,4 +67,4 @@ A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipkn
 
 ---
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

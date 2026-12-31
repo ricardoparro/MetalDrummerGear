@@ -21,6 +21,7 @@ const dataContent = fs.readFileSync(dataPath, 'utf-8');
 // Replace constant refs with string values so eval works standalone
 function replaceConstants(str) {
   return str
+    .replace(/ENDORSEMENT_CHANGE_TYPES\.USED/g, "'used'")
     .replace(/ENDORSEMENT_CHANGE_TYPES\.SIGNED/g, "'signed'")
     .replace(/ENDORSEMENT_CHANGE_TYPES\.RENEWED/g, "'renewed'")
     .replace(/ENDORSEMENT_CHANGE_TYPES\.SWITCHED/g, "'switched'")
@@ -175,6 +176,9 @@ for (const drummer of Object.values(ENDORSEMENT_TIMELINE)) {
     for (const ev of chronological) {
       let action;
       switch (ev.changeType) {
+        case 'used':
+          action = ev.brand + " gear use";
+          break;
         case 'signed':
           action = ev.to ? `Signed with ${ev.to}` : `Signed (${ev.brand || ''})`;
           break;

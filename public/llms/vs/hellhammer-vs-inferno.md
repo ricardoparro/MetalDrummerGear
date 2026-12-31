@@ -10,11 +10,11 @@ Mayhem's Hellhammer vs Behemoth's Inferno. Black metal blast beats, speed, and e
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Inferno Setup
 
@@ -47,16 +47,16 @@ Hellhammer is the blueprint for black metal drumming. Inferno evolved it with de
 ## FAQ
 
 **Q: What are the main differences between Hellhammer's and Inferno's drum kits?**
-A: Hellhammer — Drums: Sonor SQ2 Heavy Beech. Cymbals: Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China). Inferno — Drums: Pearl Reference Series. Cymbals: Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer plays Sonor drums with focus on power. Inferno uses Pearl with emphasis on speed and projection.
+A: Hellhammer — Drums: Sonor SQ2 Thin Maple. Cymbals: Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride. Inferno — Drums: Pearl Reference Series. Cymbals: Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer plays Sonor drums with focus on power. Inferno uses Pearl with emphasis on speed and projection.
 
 **Q: What drums does Hellhammer play vs Inferno?**
-A: Hellhammer plays Sonor SQ2 Heavy Beech. Inferno plays Pearl Reference Series.
+A: Hellhammer plays Sonor SQ2 Thin Maple. Inferno plays Pearl Reference Series.
 
 **Q: Who is the better extreme / death / black metal drummer, Hellhammer or Inferno?**
 A: Both are legends in their own right. Hellhammer is the blueprint for black metal drumming. See the full analysis at [metalforge.io/vs/hellhammer-vs-inferno](https://metalforge.io/vs/hellhammer-vs-inferno).
 
 **Q: What cymbals do Hellhammer and Inferno use?**
-A: Hellhammer uses Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China). Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China).
+A: Hellhammer uses Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride. Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China).
 
 ---
 
@@ -67,4 +67,4 @@ A: Hellhammer uses Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ri
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

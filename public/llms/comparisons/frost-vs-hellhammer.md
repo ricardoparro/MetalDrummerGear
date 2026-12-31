@@ -19,10 +19,10 @@ A: Frost (Satyricon, 1349) and Hellhammer (Mayhem) are widely regarded as two of
 A: Frost drives Satyricon's increasingly sophisticated compositions with surgical, metronomically consistent blast beats built for endurance and control. Hellhammer defines the raw, primitive ferocity that gave the second wave of Norwegian black metal its iconic sound, emphasizing power and relentless forward drive over technical complexity.
 
 **Q: What drums does Frost play?**
-A: Frost plays a Sonor SQ2 Series kit with a Sonor SQ2 14"x6" Maple snare, driven by a Sonor Perfect Balance single pedal, Vic Firth American Classic Extreme 5B sticks, and Remo heads.
+A: Frost played a Pearl kit that he bought from Hellhammer in 1993. He discussed it with [RMP Magazine](https://rock-metal-punk.org/satyricon/) in 2016.
 
 **Q: What drums does Hellhammer play?**
-A: Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14"x5.5" Maple snare, driven by an Axis double pedal and Vic Firth American Classic 5B sticks.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals. [Equipment list](https://www.hellhammerdrummer.com/gear-and-setup/)
 
 **Q: What cymbals do Frost and Hellhammer use?**
 A: Frost uses Zildjian A Series cymbals. Hellhammer uses Paiste cymbals (14" RUDE Hi-Hats, 18"/19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China).
@@ -45,4 +45,4 @@ A: Frost and Hellhammer represent two philosophical approaches to Norwegian blac
 
 ---
 
-*Last updated: 2026-07-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

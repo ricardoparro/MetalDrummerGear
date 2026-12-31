@@ -834,28 +834,13 @@ const cymbalSizeByGenre = [...cymbalSizeByGenreMap.entries()]
 // entries additionally spell out every shell size in parentheses — those are pulled
 // out here verbatim rather than invented for the rest of the roster.
 //
-// Parsing: every `<n>"` or `<n>"x<n>"` token in the parenthetical is one shell size.
-// The bass-drum size(s) are whichever tokens appear before the word "Bass" (its own
-// comma segment may additionally say "x2", meaning that one size is doubled — see
-// Mario Duplantier below, whose two physical kicks share a single size). Every
-// remaining token (toms + floor toms) is counted as one shell each.
-const SHELL_CONFIG_RE = /\((?=[^)]*bass)(?=[^)]*(tom|floor))[^)]*\)/i;
-const SIZE_TOKEN_RE = /\d+"(?:x\d+"?)?/g;
-function countSizeTokens(str) {
-  return (str.match(SIZE_TOKEN_RE) || []).length;
-}
+const { explicitShellCounts } = require('./explicit-shell-counts.cjs');
 const explicitShellConfigs = [];
 for (const d of drummers) {
   const drumsText = d.gear?.drums || '';
-  const match = drumsText.match(SHELL_CONFIG_RE);
-  if (!match) continue;
-  const detail = match[0];
-  const bassIdx = detail.search(/bass/i);
-  const rawBassTokenCount = countSizeTokens(detail.slice(0, bassIdx));
-  const bassSegmentEnd = detail.indexOf(',', bassIdx);
-  const bassSegment = detail.slice(bassIdx, bassSegmentEnd === -1 ? undefined : bassSegmentEnd);
-  const bassCount = rawBassTokenCount * (/x\s*2/i.test(bassSegment) ? 2 : 1);
-  const tomCount = Math.max(countSizeTokens(detail) - rawBassTokenCount, 0);
+  const counts = explicitShellCounts(drumsText);
+  if (!counts) continue;
+  const { bassCount, tomCount } = counts;
   explicitShellConfigs.push({
     drummerName: d.name,
     drummerSlug: drummerSlug(d.name),

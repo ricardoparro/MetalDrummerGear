@@ -24,6 +24,7 @@ Paiste RUDE cymbals are designed specifically for heavy hitting drummers. Made f
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (ex-Slayer / Dead Cross / Mr. Bungle)
 - [Charlie Benante](https://metalforge.io/drummer/charlie-benante) (Anthrax / S.O.D. / Pantera)
 - [Inferno](https://metalforge.io/drummer/inferno) (Behemoth)
+- [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem)
 
 ## FAQ
 
@@ -31,7 +32,7 @@ Paiste RUDE cymbals are designed specifically for heavy hitting drummers. Made f
 A: Paiste RUDE cymbals are designed specifically for heavy hitting drummers. Made from CuSn8 bronze (2002 Bronze), they deliver cutting, aggressive tones that cut through the loudest stage volumes. A staple in thrash and death metal drumming since the 1980s.
 
 **Q: Which metal drummers use the Paiste RUDE Series Cymbals?**
-A: Joey Jordison, Dave Lombardo, Charlie Benante, Inferno use the Paiste RUDE Series Cymbals.
+A: Joey Jordison, Dave Lombardo, Charlie Benante, Inferno, Hellhammer use the Paiste RUDE Series Cymbals.
 
 ## More Resources
 
@@ -41,4 +42,4 @@ A: Joey Jordison, Dave Lombardo, Charlie Benante, Inferno use the Paiste RUDE Se
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

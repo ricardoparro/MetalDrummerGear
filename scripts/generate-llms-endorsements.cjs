@@ -35,6 +35,7 @@ if (!timelineMatch) {
 
 // Replace constant references with their string values so eval works standalone
 const objStr = timelineMatch[1]
+  .replace(/ENDORSEMENT_CHANGE_TYPES\.USED/g, "'used'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.SIGNED/g, "'signed'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.RENEWED/g, "'renewed'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.SWITCHED/g, "'switched'")
@@ -154,12 +155,15 @@ function buildMarkdown(drummer) {
 
   // Endorsement History
   if (Array.isArray(timeline) && timeline.length > 0) {
-    parts.push('## Endorsement History');
+    parts.push(timeline.some(ev => ev.changeType === 'used') ? '## Gear use and endorsements' : '## Endorsement History');
     parts.push('');
     const sorted = [...timeline].sort((a, b) => (parseInt(a.year, 10) || 0) - (parseInt(b.year, 10) || 0));
     for (const ev of sorted) {
       let action;
       switch (ev.changeType) {
+        case 'used':
+          action = ev.brand + " gear use";
+          break;
         case 'signed':
           action = ev.to ? `Signed with ${ev.to}` : `Signed (${ev.brand || ''})`;
           break;
@@ -204,7 +208,9 @@ function buildMarkdown(drummer) {
   parts.push(`A: ${sigAnswer}`);
   parts.push('');
 
-  const historyNote = (Array.isArray(timeline) && timeline.length > 0)
+  const historyNote = timeline?.some(ev => ev.changeType === 'used')
+    ? 'The dated entries above distinguish equipment use from endorsement deals.'
+    : (Array.isArray(timeline) && timeline.length > 0)
     ? `See the Endorsement History section above for a full timeline of ${name}'s brand deals.`
     : `${name} has maintained a stable roster of endorsements throughout their career with ${drumBrand}.`;
   parts.push(`**Q: What is ${name}'s endorsement history?**`);

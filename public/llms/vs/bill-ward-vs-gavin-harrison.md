@@ -14,7 +14,7 @@ Black Sabbath's Bill Ward vs Porcupine Tree/King Crimson's Gavin Harrison — th
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## Gavin Harrison Setup
 
@@ -67,4 +67,4 @@ A: Yes — Gavin Harrison has won multiple Modern Drummer Reader Poll awards and
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -6,7 +6,7 @@ country: "Norway"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/hellhammer"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2026-12-31"
 ---
 
 # Hellhammer — Drum Kit & Gear Setup
@@ -23,15 +23,19 @@ Hellhammer's drum kit and gear setup. Hellhammer is a professional metal drummer
 | Genre | Black Metal |
 | Country | Norway |
 | Primary brand | Sonor |
-| Drum kit | Sonor SQ2 Heavy Beech |
-| Snare | Sonor SQ2 14x5.5" Maple |
-| Sticks | Vic Firth American Classic 5B |
+| Drum kit | Sonor SQ2 Thin Maple |
+| Snare | Sonor SQ2 13" x 4.25" Heavy Beech |
+| Sticks | Vic Firth (model unspecified) |
 
 ## Kit Overview
 
-Hellhammer plays a Sonor SQ2 Heavy Beech drum kit — a premium beech-shell configuration chosen for its dense, focused attack at the extreme blast beat tempos defining Mayhem's black metal sound. The Hellhammer drum set is anchored by a Sonor SQ2 14×5.5" Maple snare tuned for the sharp, cutting crack that cuts through Mayhem's raw guitar tone on De Mysteriis Dom Sathanas and the band's live catalog. An Axis double bass pedal drives the kick, providing the precision and fast rebound his relentless blast beat patterns demand.
+Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom, Remo Smooth White Emperor heads and Axis A shortboard pedals.
 
-Paiste RUDE Series cymbals define the sonic character of the Hellhammer drum kit: 14" RUDE Hi-Hats for fast open and closed patterns; 18" and 19" RUDE Crashes for explosive accents; a 20" RUDE Ride for dark articulation; and an 18" RUDE China for brutal punctuation. Vic Firth American Classic 5B sticks complete the rig. Hellhammer joined Mayhem in 1988 and has remained a constant presence through the band's turbulent history — appearing on every official release from De Mysteriis Dom Sathanas (1994) through Daemon (2019). His Sonor SQ2 drum set is built for durability across Mayhem's relentless touring schedule. In a July 2019 Eternal Terror interview he listed Roland electronics for triggering the bass drums among his endorsements, without naming a model, while saying the Mayhem album he had just tracked at Necromorbus Studio in Stockholm would be old school with no triggered bass drums.
+Frost told RMP Magazine in 2016 that Hellhammer recorded Mayhem’s De Mysteriis Dom Sathanas with a Pearl kit. Frost bought it from him in 1993. The interviewer calls it a Super-Pro GLX, nicknamed the Black Monster. The interview does not identify the session snare or list the drum sizes.
+
+- [Hellhammer · Official gear and setup](https://www.hellhammerdrummer.com/gear-and-setup/)
+- [RMP Magazine · Frost on the Pearl kit, August 2016](https://rock-metal-punk.org/satyricon/)
+- [Eternal Terror · Hellhammer interview, July 2019](https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/)
 
 ## Biography
 
@@ -100,11 +104,11 @@ Hellhammer's drumming defined the black metal drum template while incorporating 
 
 ## Gear
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Endorsements
 
@@ -127,39 +131,39 @@ A: Hellhammer (Jan Axel Blomberg) has been the drummer for Mayhem since 1988, an
 
 **Q: What drums does Hellhammer play?**
 
-A: Hellhammer plays a Sonor SQ2 Heavy Beech drum kit.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells.
 
 **Q: What drum kit does Hellhammer play?**
 
-A: Hellhammer's drum kit is a Sonor SQ2 Heavy Beech shell pack, built around a Sonor SQ2 14"x5.5" maple snare drum.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals.
 
 **Q: What drum set does Hellhammer play?**
 
-A: Hellhammer's drum set pairs Sonor SQ2 Heavy Beech shells and his 14"x5.5" maple snare with Paiste RUDE cymbals and an Axis double pedal, plus Roland electronics for triggered sounds.
+A: The Sonor kit has a 13 × 4.25-inch heavy beech snare. Frost describes an earlier Pearl kit on the first Mayhem studio album.
 
 **Q: What cymbals does Hellhammer use?**
 
-A: Hellhammer uses Paiste RUDE cymbals, including 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 20" RUDE Ride, and an 18" RUDE China.
+A: His list includes Paiste RUDE splashes, crashes, hi-hats and rides, a 14-inch Blast China and a 20-inch Signature heavy bell ride.
 
 **Q: What hi-hats does Hellhammer use?**
 
-A: Hellhammer plays 14" Paiste RUDE Hi-Hats, chosen for the harsh, cutting articulation that powers Mayhem's extreme-tempo black metal rhythms.
+A: His official list includes both 13-inch and 14-inch Paiste RUDE SE hi-hats.
 
 **Q: What snare drum does Hellhammer use?**
 
-A: Hellhammer's primary snare is the Sonor SQ2, a 14"x5.5" maple shell.
+A: His setup page lists a 13 × 4.25-inch heavy beech snare. The maple specifications apply to the rest of the kit.
 
 **Q: What pedals does Hellhammer use?**
 
-A: Hellhammer drives his extreme-tempo double bass playing with an Axis double pedal, seated on a Sonor drummer's throne.
+A: His equipment list names Axis A shortboard pedals and a Pearl BR 2000 throne.
 
 **Q: What drumsticks does Hellhammer use?**
 
-A: Hellhammer plays Vic Firth American Classic 5B drumsticks.
+A: Hellhammer lists Vic Firth drumsticks without a model or size.
 
 **Q: What drumheads does Hellhammer use?**
 
-A: Hellhammer uses Remo drumheads across his Sonor SQ2 Heavy Beech drum kit and drum set.
+A: Hellhammer lists Remo Smooth White Emperor heads.
 
 ## Trivia
 
@@ -185,25 +189,32 @@ Each lick page includes a video demonstration, HowTo breakdown, and gear notes.
 
 ## Snare
 
-Hellhammer's snare: Sonor SQ2 14x5.5" Maple. See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
+Hellhammer's snare: Sonor SQ2 13" x 4.25" Heavy Beech. See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
 
 ## Cymbal Setup
 
-Hellhammer's cymbals: Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China).
+Hellhammer's cymbals: Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride.
 
 | Piece | Size | Series | Model |
 |---|---|---|---|
-| hi-hat | 14" | RUDE | Hi-Hats |
-| crash | 18" | RUDE | Crash |
-| crash | 19" | RUDE | Crash |
-| ride | 20" | RUDE | Ride |
-| china | 18" | RUDE | China |
+| hi-hat | 13" | RUDE | SE Hi-Hats |
+| hi-hat | 14" | RUDE | SE Hi-Hats |
+| splash | 8" | RUDE | Splash prototype |
+| splash | 10" | RUDE | Splash |
+| china | 14" | RUDE | Blast China |
+| crash | 16" | RUDE | Crash/Ride |
+| crash | 17" | RUDE | Crash/Ride |
+| crash | 18" | RUDE | Crash/Ride |
+| ride | 20" | RUDE | Ride/Crash |
+| ride | 22" | RUDE | Power Ride prototype |
+| ride | 20" | RUDE | Power Ride |
+| ride | 20" | Signature | Heavy Bell Ride |
 
 Full breakdown: [Hellhammer's cymbal setup](https://metalforge.io/cymbals/setups/hellhammer).
 
 ## Pedal
 
-Hellhammer plays an Axis double pedal (direct-drive).
+Hellhammer plays an Axis A shortboard pedal (direct-drive).
 
 Full breakdown: [Hellhammer's pedal setup](https://metalforge.io/pedals/setups/hellhammer).
 
@@ -226,6 +237,9 @@ Dated brand-endorsement timeline: [Hellhammer's endorsement history](https://met
 
 ## Sources
 
+- [Hellhammer · Official gear and setup](https://www.hellhammerdrummer.com/gear-and-setup/)
+- [RMP Magazine · Frost on the Pearl kit, August 2016](https://rock-metal-punk.org/satyricon/)
+- [Eternal Terror · Hellhammer interview, July 2019](https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/)
 - [Sonor Drums](https://www.sonor.com)
 - [Mayhem Official](https://thetruemayhem.com)
 - [Metal Archives](https://www.metal-archives.com)
@@ -237,4 +251,4 @@ Dated brand-endorsement timeline: [Hellhammer's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -357,12 +357,12 @@ Bill Ward's 1970 setup behind Black Sabbath's self-titled debut — the album wi
 - **Cymbals:** Avedis Zildjian (expanded) — 14" hi-hats, 20" ride, 16"/18" crash, added an 18" China for textured accents
 - **Notable:** Vol. 4 (1972), Sabbath Bloody Sabbath (1973), and Sabotage (1975) saw Black Sabbath embrace progressive ambition — odd meters, multi-part structures, orchestral arrangements. Ward added a third tom and a China cymbal to his established Ludwig/Zildjian setup for a wider tonal palette, representing the peak of his technical and compositional ambition within the original lineup.
 
-### Current Era — Ludwig Endorsement (Reunions)
+### Reunion years
 
 - **Kit:** Ludwig Standard / Club Date Series
 - **Snare:** Ludwig Supraphonic 14"x6.5" LM402
 - **Cymbals:** Avedis Zildjian
-- **Notable:** Ward's modern verified setup carries forward the Ludwig/Zildjian/Ludwig 2B Hickory lineup that defined his original Black Sabbath tenure — a continuity rare among drummers from heavy metal's founding generation.
+- **Drumstick identification.** On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size. [Ward’s statement](https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
 
 **Price Evolution:**
 - 1970: $906 (Original Purchase) — Black Sabbath debut recording
@@ -1195,38 +1195,34 @@ Hannes Grossmann's 2009 setup behind Obscura's Cosmogenesis documents the rig th
 
 **Active:** 1988–present | **Iconic era:** De Mysteriis Dom Sathanas (1994)
 
-Hellhammer's 1994 setup behind Mayhem's De Mysteriis Dom Sathanas — the benchmark black metal album and the raw, developing-endorsement Sonor kit that set the template for blast-beat drumming.
+This historical price comparison uses estimates for a Pearl kit and representative accessories. Frost linked the kit to De Mysteriis Dom Sathanas in a 2016 interview. The prices do not establish what Hellhammer paid or identify individual session pieces.
 
-### De Mysteriis Dom Sathanas Era (1988–1994)
+### De Mysteriis Dom Sathanas (released in 1994)
 
-- **Kit:** Sonor Kit (developing endorsement) — 5-piece; 22"x16" kick, 10"x9"/12"x10" racks, 16"x16" floor
-- **Snare:** Sonor steel snare 14"x5.5", tuned bright
-- **Cymbals:** Paiste (developing setup) — 14" hi-hats, 16"/18" crash, 20" ride
-- **Original setup cost (1994):** ~$2,068
-- **Inflation-adjusted to 2026:** ~$4,571
+- **Kit:** Pearl kit, identified by Frost in a [2016 interview](https://rock-metal-punk.org/satyricon/)
+- **Snare:** Session model unconfirmed
+- **Notable:** Frost told RMP Magazine in 2016 that Hellhammer recorded Mayhem’s De Mysteriis Dom Sathanas with a Pearl kit. Frost bought it from him in 1993. The interviewer calls it a Super-Pro GLX, nicknamed the Black Monster. The interview does not identify the session snare or list the drum sizes.
 
-### Ordo Ad Chao Era (2007)
+### Mayhem in 2019
 
-- **Kit:** Sonor SQ2 Heavy Beech (continued)
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x5.5" (continued)
-- **Cymbals:** Paiste RUDE Series (continued)
-- **Notable:** Mayhem's Ordo Ad Chao (2007), recorded without a bassist, is among Hellhammer's most demanding studio performances — the drums and guitars alone carry the structural weight of the record.
+- **Kit:** Sonor endorsement
+- **Notable:** In [July 2019](https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/), Hellhammer listed Roland electronics among his endorsements and said the new album would have no bass drum triggers.
 
-### Daemon Era (2014–present)
+### Official equipment list (undated)
 
-- **Kit:** Sonor SQ2 Heavy Beech (confirmed current configuration) — flagship beech shells, dual 22" kick configuration
-- **Snare:** Sonor SQ2 Heavy Beech Snare 14"x5.5" (continued)
-- **Cymbals:** Paiste RUDE hi-hats (14"), RUDE crashes (18", 19"), RUDE ride (20"), RUDE china (18")
-- **Notable:** Esoteric Warfare (2014) and Daemon (2019) balance Mayhem's black metal identity with unexpected melodic range. Hellhammer's full Paiste RUDE cymbal setup remains confirmed as his current configuration, and he remains famous for playing barefoot, citing direct tactile feedback through the pedal as essential to his tempo accuracy above 200 BPM.
+- **Kit:** Sonor SQ² with thin maple shells and 20 × 20-inch kicks
+- **Snare:** 13 × 4.25 inches, heavy beech
+- **Cymbals:** Paiste RUDE and Signature
 
 **Price Evolution:**
-- 1994: $2,068 (Original Purchase) — De Mysteriis Dom Sathanas recorded at Grieghallen Studio
-- 1999: $5,500 (Dimmu Borgir dual-era begins) — Upgrade to Sonor SQ2 Heavy Beech; joins Dimmu Borgir while remaining Mayhem's drummer
+- 1994: $2,068 (Estimated value) — Release of De Mysteriis Dom Sathanas
+- 1999: $5,500 (Price comparison) — Illustrative kit estimate
 - 2007: $8,000 (Ordo Ad Chao era) — Ordo Ad Chao era — Mayhem records without a bassist, Axis double pedal (adopted 1999) in continued use
-- 2019: $9,200 (Daemon era) — Paiste RUDE setup expanded; Sonor SQ2/Axis confirmed as current rig
+- 2019: $9,200 (Daemon era) — Hellhammer names Sonor and Axis among his endorsements
 - 2026: $4,571 (Current adjusted) — Inflation-adjusted value of original 1994 setup
 
 **Sources:**
+- RMP Magazine · Frost on Hellhammer’s Pearl kit (2016)
 - Sonor Percussion Catalog Archive (1994)
 - Modern Drummer — Hellhammer Feature (2007)
 - Metal Hammer — Mayhem Ordo Ad Chao Rundown (2008)

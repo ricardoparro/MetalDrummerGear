@@ -1,6 +1,6 @@
 # Most-Used Drum & Cymbal Brands in Metal
 
-> **Last updated:** 2026-12-16 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/most-used-gear-brands-metal)
+> **Last updated:** 2026-12-31 · **Source:** [MetalForge.io](https://metalforge.io) · [View full study →](https://metalforge.io/studies/most-used-gear-brands-metal)
 
 ---
 
@@ -50,7 +50,7 @@ Pearl is the most-used drum kit brand in metal, played by 20 of the 72 drummers 
 | Rank | Brand | Drummers | % of 72 | Example |
 | --- | --- | --- | --- | --- |
 | 1 | Vic Firth | 36 | 50% | George Kollias |
-| 2 | Promark | 19 | 26.4% | Joey Jordison |
+| 2 | Promark | 18 | 25% | Joey Jordison |
 | 3 | Vater | 7 | 9.7% | Jay Weinberg |
 | 4 | Wincent | 3 | 4.2% | Tomas Haake |
 | 5 | Tama | 2 | 2.8% | Mario Duplantier |
@@ -80,4 +80,4 @@ Dataset: 72 verified drummer profiles documented on MetalForge, snapshot dated 2
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

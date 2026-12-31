@@ -14,7 +14,7 @@ Black Sabbath's Bill Ward vs Limp Bizkit's John Otto. The jazz-swing foundation 
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## John Otto Setup
 
@@ -67,4 +67,4 @@ A: John Otto has been Limp Bizkit's drummer since the band's founding in 1994, m
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

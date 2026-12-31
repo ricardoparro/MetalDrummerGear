@@ -69,7 +69,7 @@ A: Axenrot's studio debut with Opeth came on "Watershed" (2008), recorded with n
 **Tours:** Heritage World Tour 2011–2012, Pale Communion Tour 2014–2015, Sorceress Tour 2016–2017
 
 **Q: Did Martin Axenrot change gear for Opeth's prog-rock pivot?**
-A: Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no death metal vocals, and a 1970s prog-rock aesthetic built around brushes and ride-cymbal restraint rather than twin-kick double bass. He kept his custom hand-made DW kit and SABIAN HHX/AAX cymbals unchanged through the reinvention. The same setup carried through Pale Communion (2014) and Sorceress (2016), Opeth's first album on Nuclear Blast Records, which debuted at #1 in both Sweden and Norway — a setup he described directly in a 2016 MusicRadar interview around the Sorceress cycle.
+A: Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no death metal vocals, and a 1970s prog-rock aesthetic built around brushes and ride-cymbal restraint rather than twin-kick double bass. He kept his custom hand-made DW kit and SABIAN HHX/AAX cymbals unchanged through the reinvention. The same setup carried through Pale Communion (2014) and Sorceress (2016), Opeth's first album on Nuclear Blast Records, which debuted at No. 1 in Germany — a setup he described directly in a 2016 MusicRadar interview around the Sorceress cycle.
 
 - **Drums:** DW (Drum Workshop) — custom, maple/gum shells; twin 22"x18" bass drums *(unchanged from Watershed)*
 - **Snare:** DW custom (specific model unverified) — maple/gum shell *(unchanged)*
@@ -82,7 +82,7 @@ A: Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no d
 **Key developments:**
 - Kept the custom DW rig and SABIAN HHX/AAX cymbal setup through Heritage's prog-rock reinvention
 - Heritage (2011) — first Opeth album with no distorted guitars, peaked at No. 4 in Sweden and No. 22 in the UK
-- Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at #1 in both Sweden and Norway
+- Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at No. 1 in Germany
 - Dynamic range expanded to cover Sorceress's reintroduced heavier riff passages alongside Heritage's jazz-brush restraint
 
 ---

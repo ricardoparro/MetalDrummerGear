@@ -29,7 +29,7 @@
 - **Snare:** Pearl Reference Snare 14"x6.5" — maple shell
 - **Cymbals:** Sabian HHX/AAX Series — 14" HHX Evolution Hi-Hats, 16"–19" Evolution Crashes, 21" HHX Evolution Ride, 18" AAX Chinese, 10" AAX Splash
 - **Pedals:** Pearl Eliminator Redline double pedal, Pearl H-2050 hi-hat stand, Pearl BC-830 boom stands, Pearl Roadster D-790 throne
-- **Notable:** Starting with Distance Over Time (2019), Mangini switched his shells to 100% maple Pearl Reference Pure; the Sabian HHX/AAX cymbals and Pearl Eliminator Redline hardware he'd used since joining the band in 2011 carried through unchanged. The same rig continued through A View from the Top of the World (2021), Dream Theater's first fully self-produced album.
+- **Notable:** Starting with Distance Over Time (2019), Mangini switched his shells to 100% maple Pearl Reference Pure; the Sabian HHX/AAX cymbals and Pearl Eliminator Redline hardware he'd used since joining the band in 2011 carried through unchanged. The same rig continued through A View from the Top of the World (2021), recorded at DTHQ (Dream Theater Headquarters) on Long Island and produced by John Petrucci.
 
 ### Final Dream Theater Era (2021–2023)
 

@@ -6719,14 +6719,14 @@ export const ALBUM_ARTICLES_META = {
     "year": 2021,
     "genre": "Progressive Metal",
     "title": "Mike Mangini's Kit on 'A View from the Top of the World' (Dream Theater, 2021)",
-    "description": "Dream Theater's 15th studio album (2021), the last with Mike Mangini — their first self-produced record. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.",
+    "description": "Dream Theater's 15th studio album (2021), the last with Mike Mangini — recorded at DTHQ and produced by John Petrucci. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.",
     "ogImage": "/images/albums/a-view-from-the-top-of-the-world-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-28",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "band": "Dream Theater",
     "label": "InsideOut Music",
-    "producer": "Dream Theater"
+    "producer": "John Petrucci"
   },
   "dream-theater-self-titled-drum-setup": {
     "moduleFile": "mike-mangini",

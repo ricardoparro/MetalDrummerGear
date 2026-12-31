@@ -85,7 +85,7 @@ The most important thing Brann Dailor teaches is not what he plays — it's why 
 - Meinl cymbals for complex, warm, musical tones
 - Vater drumsticks across touring and studio work
 - Vocalist as well as drummer — rare dual role at the highest level
-- Four Grammy nominations with Mastodon; jazz-influenced melodic approach in a sludge/prog metal context
+- Seven Grammy nominations and one win with Mastodon; jazz-influenced melodic approach in a sludge/prog metal context
 - Known for constant flowing fills, ghost notes, and treating toms as melodic instruments
 - Tama Starclassic Maple — 100% maple shells for warmth and melodic resonance
 - Single 22" bass drum — creative single-pedal patterns over double-bass speed
@@ -138,4 +138,4 @@ A: No — Brann Dailor plays a single bass drum with a single pedal, one of his 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # Crack the Skye Drum Setup: Brann Dailor's Gear on Mastodon's Masterpiece
 
-> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.
+> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A Grammy-nominated concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.
+Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.
 
 The album was recorded at Doppler Studios in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.
 
@@ -72,7 +72,7 @@ For the complete picture of Brann Dailor's gear across Mastodon's career, visit 
 ## Key Facts
 
 - Recorded at Doppler Studios, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)
-- Grammy-nominated; Rolling Stone Top 100 Albums of the 2000s
+- Rolling Stone Top 100 Albums of the 2000s
 - Tama Starclassic Maple shells — natural finish, warm and resonant for melodic playing
 - Meinl Byzance cymbals — dark, complex, Turkish-forged bronze for musical atmosphere
 - Tama Iron Cobra Power Glide double pedal — Brann's era-specific double bass choice before switching to single kick
@@ -124,4 +124,4 @@ A: Crack the Skye was recorded at Doppler Studios in Atlanta, Georgia — Mastod
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

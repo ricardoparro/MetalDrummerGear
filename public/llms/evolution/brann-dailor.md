@@ -119,7 +119,6 @@ Mastodon's most accessible, rock-oriented album. Dailor streamlined his kit to a
 **Key developments:**
 - Streamlined 4-tom kit for more concise rock arrangements
 - Shallower snare returns for punchier, brighter attack
-- Mastodon performed at the Grammy Awards 2011 (for "Blood and Thunder")
 
 ---
 
@@ -228,7 +227,7 @@ A: Dailor joined the Tama family during the Remission era, around the release of
 A: Dailor plays the Tama Speed Cobra double pedal, part of his Tama hardware endorsement that began in the 2010s. The pedal brand used in his earliest (Remission-era) years is not documented.
 
 **Q: Did Brann Dailor win a Grammy?**
-A: Yes — Mastodon won the Grammy Award for Best Metal Performance at the 2018 Grammy Awards for "Sultan's Curse" from Emperor of Sand (2017). Mastodon also performed "Blood and Thunder" at the 2011 Grammy Awards alongside Slash and Esperanza Spalding.
+A: Yes — Mastodon won the Grammy Award for Best Metal Performance at the 2018 Grammy Awards for "Sultan's Curse" from Emperor of Sand (2017).
 
 ---
 

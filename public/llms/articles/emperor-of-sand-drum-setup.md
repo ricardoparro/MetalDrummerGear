@@ -101,7 +101,7 @@ A: On Emperor of Sand (2017), Brann Dailor used Meinl Byzance cymbals across mul
 
 **Q: Did Mastodon win a Grammy for Emperor of Sand?**
 
-A: Yes. Mastodon won the Grammy Award for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand. This was Mastodon's first Grammy win — previous albums including Crack the Skye (2009) had received Grammy nominations without winning. The Grammy confirmed what critics had already recognised: Emperor of Sand represents a peak moment in the band's artistic evolution, with Brann Dailor's drumming and vocal contributions central to the album's emotional impact.
+A: Yes. Mastodon won the Grammy Award for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand. This was Mastodon's first Grammy win — earlier nominations were for 'Colony of Birchmen' (2007), 'Curl of the Burl' (2012) and 'High Road' (2015). The Grammy confirmed what critics had already recognised: Emperor of Sand represents a peak moment in the band's artistic evolution, with Brann Dailor's drumming and vocal contributions central to the album's emotional impact.
 
 **Q: How does Emperor of Sand differ from earlier Mastodon albums in terms of drumming?**
 
@@ -128,4 +128,4 @@ A: On Emperor of Sand (2017), Brann Dailor used a Tama Iron Cobra single bass dr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

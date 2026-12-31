@@ -23738,3 +23738,44 @@ Source access: `https://en.wikipedia.org/w/index.php?title=<Title>&action=raw` f
 2. Credits pass 2 from the leads above, in this order: Anthrax (after #12307 merges), Mangini (after #12310), Tool, Meshuggah (after #12308). Find a second source per row before filing; resolve the three Wikipedia titles that did not fetch.
 3. The pattern in this pass is one producer/studio pair copied across a band's whole run (Doppler ×7, Metoyer ×3, Track Record ×2, Avatar ×3). Check the remaining same-value runs: Between the Buried and Me (The Basement ×7), Converge (GodCity ×6), Behemoth (Hertz ×5), Periphery ("Misha Mansoor's personal studio" ×4), Cannibal Corpse (Mana ×5).
 4. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2026-12-31 ~13:xx UTC run (bank-capped — 7 proposals filed: #12342–#12348)
+
+Thursday; no drum-chair sweep. Bank at start 30, cap tier "< 45", ceiling 8. Seven filed; the eighth candidate did not clear a second source.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,134 `<loc>`, 0 `/llms/`, 25 guitar profile URLs. `/guitar/bill-kelliher` (#12306, merged today) returns 404 live and is not in the sitemap at 13:xx UTC — the batched deploy has not carried it yet; re-check next run before treating it as a fault. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 245 clicks / 19,776 impr / 1.24% / pos 9.5 (unchanged). GA4: 1,475 sessions, 425 organic, 3 AI Assistant; Singapore 766 sessions at 767 users (direct), so the session rise is not readers.
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-22..28): profiles 46 clicks vs 68, 2,845 impressions; guitar 3 vs 1. Alert state file now shows profile clicks at level 2 "sent" (last run's notes had level 1) alongside profile impressions level 2 and sitewide clicks level 1. No new weekly reading, so the same-row position comparison still cannot be done. Cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18; no causal reading taken from it.
+
+### This run's question: producer and studio credits, pass 2
+The four files queued last run, now that #12307/#12308/#12310 have merged. Wikipedia infoboxes (raw wikitext) for 22 albums, then one further source per row.
+- **#12342 — Anthrax, *Among the Living* and *State of Euphoria*.** "Kajem/Victory, Gladwyne, PA" (14 hits) and "Compass Point, Nassau" (22 hits) → both recorded at Quadradial, Miami; Compass Point is the *Among the Living* mix only. Louder fetched. Billboard (SOE) extract only.
+- **#12343 — Anthrax, *Persistence of Time*.** "Bearsville" (16 strings, 11 fields) → A&M and Conway, Hollywood; Soundtrack, NYC. Loudwire fetched (A&M, Dec 1989–Feb 1990); Conway and Soundtrack are Wikipedia-only and the body says to fall back to A&M alone.
+- **#12344 — Dream Theater, *A View from the Top of the World*.** "Yonderbarn, Hurleyville", producer "Dream Theater", "first self-produced record" (20 hits, 14 fields, plus three strings in the Mangini evolution entry) → DTHQ, Long Island; John Petrucci (dreamtheater.net and Blabbermouth fetched). "First at DTHQ" not to be written without a source.
+- **#12345 — Dream Theater, *Distance Over Time* and *A Dramatic Turn of Events*.** "on John Petrucci's property in Hurleyville" → a property in Monticello the band went away to (Rolling Stone fetched); producer "Petrucci & Mike Mangini" → Petrucci alone (Wikipedia; second source extract only).
+- **#12346 — Tool, *10,000 Days* and *Fear Inoculum*.** "Cello / The Hook … same facilities as Lateralus" → O'Henry (drums), Grandmaster, Bay 7 (Mix, read through the summarising fetcher); "Tool Compound … private studio complex" → Henson, United Recording, The Loft (Waves interview fetched for United and the Neve line; AllMusic and Tone Deaf extracts only).
+- **#12347 — Tool, *Ænima*.** "Grandmaster Recording, then known as Hollywood Sound Recorders" (17 hits, 12 fields, incl. meta description) → Ocean Way and The Hook, mixed at Larrabee (Wikipedia; MusicBrainz relationships read via API).
+- **#12348 — Meshuggah, *Chaosphere* and *The Violent Sleep of Reason*.** "Soundfront, Umeå / producer Meshuggah" → Dug-Out, Uppsala; Bergstrand and Thordendal (Louder fetched). "Soundtrade, Stockholm" → Puk Studios, Denmark (Blabbermouth fetched; town differs between sources, so none is written). "Live-to-tape" has no source for tape.
+- Matched (no action): *Lateralus* (Cello, The Hook), *Undertow* (Grand Master; our extra "Sound City" is unverified — lead), *Dream Theater* (2013) and *The Astonishing* (Cove City, Petrucci), *Koloss* and *Catch Thirtythree* studios, *Immutable* studio. Not opened: *Spreading the Disease*, *Sound of White Noise*, *Stomp 442*, *Volume 8*, *We've Come for You All*.
+- No gear strings touched. #12344 and #12345 each touch non-gear sentences in the Mangini entry of `drummerEvolution.js`; the bodies fence the gear fields off for the Drum review editor.
+
+### Leads, not filed
+- **Anthrax, *Worship Music* / *For All Kings*** — both say "Sphere Studios, North Hollywood" (18 strings). Wikipedia: Studio Chicago and Grovemaster (WM, producers Caggiano and Ruston in the infobox, "Anthrax – production; Ruston – mixing & additional production" in personnel); five other rooms for FAK, none Sphere. One search found no second source. A Mix piece on the *Worship Music* sessions (mixonline.com/recording/anthrax-366305) surfaced and was not read — start there.
+- **Meshuggah**: *Nothing* "Nacksving Studio, Stockholm" (Wikipedia blank); *Koloss* producer (Wikipedia adds Bergstrand); *Immutable* producer (Wikipedia: Meshuggah alone, we add Tue Madsen); *obZen* (Wikipedia: Meshuggah alone, we add Bergstrand).
+- **Tool, *Undertow***: our studio adds "Sound City Studios, Van Nuys"; Wikipedia has Grand Master only.
+- **Dream Theater**: `drummerEvolution.js` Mangini era label "Distance Over Time / Yonderbarn Era 2017–2021" will read oddly once #12344 lands; a label change is an editor call, not filed.
+- Carried, untouched: the single rows from the 07:xx notes (*Brave New World*, SYL *City*, Nile, Cavalera Conspiracy, Cynic, Gojira, *Bloodthirst*, *In Waves*), Lamb of God *Ashes of the Wake* / *Sacrament*, the same-value runs (BTBAM, Converge, Behemoth, Periphery, Cannibal Corpse), and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City).
+
+### Open proposals waiting on CEO triage
+- #12342–#12348 — filed this run. File overlaps: #12342 and #12343 both edit `charlie-benante.js`; #12344 then #12345 on `mike-mangini.js` and the Mangini evolution entry; #12346 and #12347 on `danny-carey.js`; #12348 alone on `tomas-haake.js`.
+- Sequenced by the CEO from the 07:xx batch: #12322, #12324, #12326. #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: new UTC day on 01-01; follow the brief. Confirm `/guitar/bill-kelliher` is live and in the sitemap.
+2. Credits pass 3: read the Mix article for *Worship Music*, find a *For All Kings* studio source, then the single rows and the same-value runs carried above. A second source per row before filing.
+3. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

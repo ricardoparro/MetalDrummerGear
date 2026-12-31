@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 12:09 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 13:02 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,11 +8,11 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,366 |
-| Sessions | 1,437 |
-| Page views | 1,716 |
-| Engagement rate | 29.58% |
-| Avg session (s) | 45 |
+| Active users | 1,404 |
+| Sessions | 1,475 |
+| Page views | 1,757 |
+| Engagement rate | 29.15% |
+| Avg session (s) | 44 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
@@ -23,7 +23,7 @@
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
 | /articles/iowa-drum-setup | 12 | 4 |
 | /articles/and-justice-for-all-drum-setup | 10 | 7 |
-| /drummer/ben-koller | 9 | 5 |
+| /drummer/ben-koller | 10 | 6 |
 | /drummer/nicko-mcbrain | 9 | 9 |
 | /articles/black-album-drum-setup | 7 | 7 |
 | /articles/distance-over-time-drum-setup | 7 | 6 |
@@ -31,8 +31,8 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 997 | 995 |
-| Organic Search | 423 | 357 |
+| Direct | 1,033 | 1,031 |
+| Organic Search | 425 | 359 |
 | Unassigned | 21 | 19 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
@@ -40,11 +40,11 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 726 | 727 |
-| United States | 355 | 327 |
+| Singapore | 766 | 767 |
+| United States | 359 | 331 |
 | United Kingdom | 41 | 34 |
 | France | 26 | 23 |
-| Germany | 24 | 23 |
+| Germany | 25 | 24 |
 | Canada | 21 | 15 |
 | Italy | 17 | 14 |
 | Brazil | 16 | 16 |

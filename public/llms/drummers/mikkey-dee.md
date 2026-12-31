@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/mikkey-dee"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-31"
 ---
 
 # Mikkey Dee — Drum Kit & Gear Setup
@@ -50,7 +50,7 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
 - **1992** — Joined Motörhead, replacing Phil "Philthy Animal" Taylor
 - **1994** — First Motörhead album: "Bastards"
 - **1996** — Released "Overnight Sensation," commercial success
-- **2004** — Won Grammy for "Whiplash" (Best Metal Performance)
+- **2005** — Won Grammy for "Whiplash" (Best Metal Performance)
 - **2008** — Released "Motörizer," continuing Motörhead's consistency
 - **2015** — Released "Bad Magic," Motörhead's final album; Lemmy passed away
 - **2016** — Joined Scorpions, replacing James Kottak
@@ -158,7 +158,7 @@ A: Mikkey Dee uses Evans drumheads across his Sonor SQ2 drum kit and drum set.
 ## Trivia
 
 - Was with Motörhead for 23 years—longer than any other drummer
-- Won a Grammy with Motörhead for "Whiplash" (2004)
+- Won a Grammy with Motörhead for "Whiplash" (2005)
 - Born in Sweden to a Greek immigrant father
 - Lemmy specifically requested Mikkey Dee after hearing his King Diamond work
 - Known for his blistering drum solos during Motörhead shows
@@ -241,4 +241,4 @@ Dated brand-endorsement timeline: [Mikkey Dee's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -158,14 +158,13 @@ The genre's galloping tempo feel traces its lineage straight back to McBrain's N
 **Type:** CuSn8 Bronze, Bright  
 **Rating:** 4.4/5
 
-Mikkey Dee's 22" Paiste 2002 Ride has carried him through 23 years with Motörhead and his current tenure with Scorpions, representing the European hard rock power and touring endurance that power metal's festival-circuit bands have built their live reputations on. Bad Magic (2015) won Motörhead's only Grammy for Best Metal Performance weeks before Lemmy Kilmister's death, with Dee's Paiste 2002 setup fully dialed in for the recording.
+Mikkey Dee's 22" Paiste 2002 Ride has carried him through 23 years with Motörhead and his current tenure with Scorpions, representing the European hard rock power and touring endurance that power metal's festival-circuit bands have built their live reputations on. Dee's Paiste 2002 setup was fully dialed in for Bad Magic (2015), Motörhead's final studio album.
 
 While Dee's catalog sits closer to hard rock than power metal's fantasy-themed wing, his Paiste 2002 Ride's cutting power and arena-level projection represent the touring stamina power metal's biggest festival-headlining bands demand night after night.
 
 **Pros:**
 - Mikkey Dee's setup — proven across 23+ years of relentless Motörhead and Scorpions touring
 - Paiste 2002's cutting power and projection suited to loud arena and festival settings
-- Grammy-winning pedigree (Motörhead's "Thunder & Lightning," 2015)
 - A more affordable entry into the Paiste family than the Signature Series
 
 **Cons:**

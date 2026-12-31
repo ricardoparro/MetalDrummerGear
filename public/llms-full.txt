@@ -1,6 +1,6 @@
 # MetalForge Complete Database
 # Metal Drummer Gear Database - Full Content Dump for LLMs
-# Last Updated: 2026-12-30
+# Last Updated: 2026-12-31
 # Source: https://metalforge.io
 # Total Drummers: 72
 #
@@ -6933,7 +6933,7 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
 - 1992: Joined Motörhead, replacing Phil "Philthy Animal" Taylor
 - 1994: First Motörhead album: "Bastards"
 - 1996: Released "Overnight Sensation," commercial success
-- 2004: Won Grammy for "Whiplash" (Best Metal Performance)
+- 2005: Won Grammy for "Whiplash" (Best Metal Performance)
 - 2008: Released "Motörizer," continuing Motörhead's consistency
 - 2015: Released "Bad Magic," Motörhead's final album; Lemmy passed away
 - 2016: Joined Scorpions, replacing James Kottak
@@ -7011,7 +7011,7 @@ Mikkey Dee has been a Sonor Drums endorser since 2012, playing their SQ2 custom-
 
 ### Trivia & Fun Facts
 - Was with Motörhead for 23 years—longer than any other drummer
-- Won a Grammy with Motörhead for "Whiplash" (2004)
+- Won a Grammy with Motörhead for "Whiplash" (2005)
 - Born in Sweden to a Greek immigrant father
 - Lemmy specifically requested Mikkey Dee after hearing his King Diamond work
 - Known for his blistering drum solos during Motörhead shows
@@ -23998,4 +23998,4 @@ All gear information is researched from:
 
 ================================================================================
 # End of MetalForge Complete Database
-# Generated: 2026-12-30
+# Generated: 2026-12-31

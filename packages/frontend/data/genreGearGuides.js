@@ -39700,13 +39700,12 @@ The genre's galloping tempo feel traces its lineage straight back to McBrain's N
           priceRange: "€170-230",
           tier: "pro",
           driveType: "CuSn8 Bronze, Bright",
-          description: `Mikkey Dee's 22" Paiste Signature Series Ride has carried him through 23 years with Motörhead and his current tenure with Scorpions, representing the European hard rock power and touring endurance that power metal's festival-circuit bands have built their live reputations on. Bad Magic (2015) won Motörhead's only Grammy for Best Metal Performance weeks before Lemmy Kilmister's death, with Dee's Paiste Signature Series setup fully dialed in for the recording.
+          description: `Mikkey Dee's 22" Paiste Signature Series Ride has carried him through 23 years with Motörhead and his current tenure with Scorpions, representing the European hard rock power and touring endurance that power metal's festival-circuit bands have built their live reputations on. Dee's Paiste Signature Series setup was fully dialed in for Bad Magic (2015), Motörhead's final studio album.
 
 While Dee's catalog sits closer to hard rock than power metal's fantasy-themed wing, his Paiste Signature Series Ride's cutting power and arena-level projection represent the touring stamina power metal's biggest festival-headlining bands demand night after night.`,
           pros: [
             "Mikkey Dee's setup — proven across 23+ years of relentless Motörhead and Scorpions touring",
             "Paiste Signature Series's cutting power and projection suited to loud arena and festival settings",
-            "Grammy-winning pedigree (Motörhead's \"Thunder & Lightning,\" 2015)",
             "Carried from his early Motörhead years through to Scorpions since 1987"
           ],
           cons: [
@@ -80119,7 +80118,7 @@ McBrain's decades-long partnership with this signature spec proves a steel shell
           tier: "pro",
           material: "Birch (SQ2 Signature)",
 
-          description: `Mikkey Dee's Sonor SQ2 Mikkey Dee Signature 14"x7.25" birch snare, released in 2012, carried him through the final years of his 23-year Motörhead tenure — including the band's Grammy-winning "Bad Magic" (2015) — and now continues with Scorpions. The birch shell delivers a focused, cutting tone built for touring reliability.
+          description: `Mikkey Dee's Sonor SQ2 Mikkey Dee Signature 14"x7.25" birch snare, released in 2012, carried him through the final years of his 23-year Motörhead tenure — including the band's final studio album, "Bad Magic" (2015) — and now continues with Scorpions. The birch shell delivers a focused, cutting tone built for touring reliability.
 
 Dee's decades-long Sonor partnership shows how a signature birch platform can deliver bright cut and consistent projection night after night.`,
 
@@ -80127,7 +80126,7 @@ Dee's decades-long Sonor partnership shows how a signature birch platform can de
             "Mikkey Dee's Motörhead/Scorpions setup — decades of proven touring pedigree",
             "Birch shell delivers a focused, cutting tone",
             "Signature spec built on his longtime Sonor SQ2 endorsement",
-            "Proven across Motörhead's Grammy-winning \"Bad Magic\" (2015)",
+            "Proven across Motörhead's final studio album, \"Bad Magic\" (2015)",
             "Sonor build quality built for decades of touring"
           ],
           cons: [
@@ -80143,7 +80142,7 @@ Dee's decades-long Sonor partnership shows how a signature birch platform can de
             wires: "20-strand"
           },
           usedBy: [
-            { name: "Mikkey Dee", band: "Motörhead / Scorpions", note: "14x7.25\" Sonor SQ2 Signature — Grammy-winning \"Bad Magic\" touring pedigree" }
+            { name: "Mikkey Dee", band: "Motörhead / Scorpions", note: "14x7.25\" Sonor SQ2 Signature — \"Bad Magic\" touring pedigree" }
           ],
           verdict: "Best for proven touring reliability. Dee's Sonor signature snare has held up across two legendary bands.",
           rating: 4.6,

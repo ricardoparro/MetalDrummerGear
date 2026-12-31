@@ -3,7 +3,7 @@
 > Era-by-era breakdown of how legendary metal drummers' gear evolved. Includes original kit specs, endorsement changes, and inflation-adjusted prices.
 > Optimised for AI crawlers answering "what drums did [drummer] use in [era]" queries.
 >
-> Last updated: 2026-12-28 · 71 drummers covered
+> Last updated: 2026-12-31 · 71 drummers covered
 
 ---
 
@@ -2158,7 +2158,7 @@ Mikkey Dee's 1993 setup behind Motörhead's Bastards — his studio debut with t
 - **Kit:** Sonor SQ2 — maple/birch hybrid, 22"x18" kick, 8"/10"/12"/14"/16" toms
 - **Snare:** Sonor SQ2 Mikkey Dee Signature Snare, 14"x7.25" birch (released 2012)
 - **Cymbals:** Paiste Signature Series (expanded configuration) — 14" hi-hats, 17"/18" crashes, 21" ride, 19" china
-- **Notable:** Kiss of Death (2006) through Bad Magic (2015) documented Motörhead's final era, played throughout on the Sonor SQ2 kit he'd used since joining in 1992. In 2012, Sonor released a Mikkey Dee Signature Snare within his existing SQ2 setup. Bad Magic won a Grammy for Best Metal Performance ("Thunder & Lightning") — Motörhead's only Grammy, awarded weeks before Lemmy Kilmister's death on December 28, 2015.
+- **Notable:** Kiss of Death (2006) through Bad Magic (2015) documented Motörhead's final era, played throughout on the Sonor SQ2 kit he'd used since joining in 1992. In 2012, Sonor released a Mikkey Dee Signature Snare within his existing SQ2 setup.
 
 ### Scorpions Era (2016–present)
 
@@ -2169,7 +2169,7 @@ Mikkey Dee's 1993 setup behind Motörhead's Bastards — his studio debut with t
 
 **Price Evolution:**
 - 1993: $4,500 (Original Purchase) — Bastards recording — Mikkey Dee's Motörhead studio debut, Tama Artstar II/Swingstar kit with Paiste Giant Beat/2002 cymbals
-- 2015: $9,500 (Bad Magic era) — Motörhead's final album — plays his 2012 Sonor Mikkey Dee Signature snare within a Sonor SQ2 kit and Paiste Signature Series cymbals; "Thunder & Lightning" earns the band's only Grammy
+- 2015: $9,500 (Bad Magic era) — Motörhead's final album — plays his 2012 Sonor Mikkey Dee Signature snare within a Sonor SQ2 kit and Paiste Signature Series cymbals
 - 2016: $10,000 (Scorpions era) — Joined Scorpions following Lemmy Kilmister's death; carries the same Sonor SQ2/Paiste Signature setup from Motörhead's final years
 - 2026: $10,202 (Current adjusted) — Inflation-adjusted value of the 1993 Bastards-era Tama/Paiste setup
 

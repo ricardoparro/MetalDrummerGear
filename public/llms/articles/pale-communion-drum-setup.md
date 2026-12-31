@@ -7,7 +7,7 @@
 **Band / Album:** Opeth — *Pale Communion* (2014)
 **Genre:** Progressive Rock / Art Rock
 **Label:** Roadrunner Records
-**Studio:** Fascination Street Studios, Örebro, Sweden
+**Studio:** Rockfield Studios, Monmouth, Wales
 **Producer:** Mikael Åkerfeldt
 
 ## Overview
@@ -16,7 +16,7 @@ Released on August 26, 2014 through Roadrunner Records, Pale Communion is widely
 
 The album's 70s prog aesthetic was served by the same custom hand-made DW kit and SABIAN HHX/AAX cymbals Axenrot had played since Watershed, deployed with even greater compositional intention. "Eternal Rains Will Come" — the album's opening track and Axenrot's signature moment in the prog era — features an extended drum breakdown that showcases the full vocabulary of his setup: melodic tom phrasing, ride cymbal lead voice, and the kind of dynamic storytelling that Axenrot had been developing since taking the Opeth chair in 2006. It is the track that most clearly demonstrates the distance he had traveled from his Bloodbath and Witchery roots.
 
-Pale Communion peaked at #1 in Sweden and #3 in Norway — both higher than Heritage — validating the artistic direction commercially while the album's Grammy consideration (it was submitted for Grammy nomination consideration in 2015) gave Opeth the critical recognition that Heritage's divisiveness had partly denied them. Produced again by Mikael Åkerfeldt at Fascination Street Studios, with mixing by Steven Wilson — returning the Wilson-Opeth connection that had defined Blackwater Park through Ghost Reveries — Pale Communion is one of the most carefully crafted Opeth records in the catalog.
+Pale Communion peaked at No. 3 in Sweden and No. 5 in Norway — both higher than Heritage — validating the artistic direction commercially. Produced again by Mikael Åkerfeldt and recorded at Rockfield Studios in Wales with Tom Dalgety, with mixing by Steven Wilson, Pale Communion is one of the most carefully crafted Opeth records in the catalog.
 
 For drummers, Pale Communion is the tutorial in how extreme metal chops and jazz-influenced restraint can coexist in a 70s prog-rock context. Axenrot's performance across the album's six tracks demonstrates a vocabulary that few metal drummers have attempted: soft, complex, and compositionally aware throughout, with the occasional flash of the extreme metal background that makes the dynamic contrast land.
 
@@ -65,7 +65,7 @@ For the complete Axenrot prog-era arc: [Watershed drum setup](/articles/watershe
 - Same custom hand-made DW kit and SABIAN HHX/AAX cymbals from Watershed and Heritage — unchanged
 - "Eternal Rains Will Come" features the extended drum breakdown that defines Axenrot's prog-era career
 - Produced by Mikael Åkerfeldt; mixed by Steven Wilson — returning the Wilson-Opeth production connection
-- Peaked at #1 Sweden, #3 Norway, #14 UK; submitted for Grammy consideration in 2015
+- Peaked at #3 Sweden, #5 Norway, #14 UK
 - Same custom DW kit as Watershed and Heritage — three years of touring had given Axenrot complete fluency
 - Twin 22" bass drums retained but used with prog-rock restraint rather than metal aggression
 - Four-tom layout more melodically ambitious on Pale Communion than Heritage
@@ -78,7 +78,7 @@ For the complete Axenrot prog-era arc: [Watershed drum setup](/articles/watershe
 
 **Q: What drum kit did Martin Axenrot use on Opeth's Pale Communion?**
 
-A: Martin Axenrot recorded Opeth's Pale Communion (2014) using the same custom hand-made DW kit he had played since Watershed (2008) and Heritage (2011): twin 22"x18" bass drums, 10" and 12" rack toms, 14" and 16" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals — the same setup used on every album of his Opeth tenure. Tracked at Fascination Street Studios in Örebro, Sweden, produced by Mikael Åkerfeldt and mixed by Steven Wilson.
+A: Martin Axenrot recorded Opeth's Pale Communion (2014) using the same custom hand-made DW kit he had played since Watershed (2008) and Heritage (2011): twin 22"x18" bass drums, 10" and 12" rack toms, 14" and 16" floor toms. He paired the DW kit with SABIAN HHX/AAX cymbals — the same setup used on every album of his Opeth tenure. Tracked at Rockfield Studios in Wales, produced by Mikael Åkerfeldt and mixed by Steven Wilson.
 
 **Q: What happens on the drum breakdown in 'Eternal Rains Will Come'?**
 
@@ -87,10 +87,6 @@ A: The extended drum breakdown in "Eternal Rains Will Come" is the defining drum
 **Q: How does Pale Communion compare to Heritage in terms of drumming?**
 
 A: Pale Communion is a refinement of Heritage's approach rather than a departure from it. Both albums use the same custom DW kit and SABIAN HHX/AAX cymbals in a 70s prog-rock context, with ride-cymbal-forward phrasing and jazz-influenced restraint. The differences are in execution and production: Pale Communion is more compositionally ambitious in its drum phrasing — the "Eternal Rains Will Come" breakdown has no equivalent on Heritage — and Steven Wilson's mix brings the drum kit more clarity and separation than Åkerfeldt's Heritage production delivered. Pale Communion is also slightly heavier at its peaks ("Cusp of Eternity" gets closer to the Watershed vocabulary than anything on Heritage), demonstrating greater dynamic range across the album.
-
-**Q: Why was Pale Communion submitted for Grammy consideration?**
-
-A: Pale Communion was submitted for Grammy nomination consideration in 2015 in the Best Rock Album category — a reflection of the album's commercial success (#1 in Sweden, #3 Norway, #14 UK) and critical reception, which was warmer than Heritage's divisive debut. The Grammy submission recognized what many critics identified as the peak of Opeth's prog-rock era: an album that demonstrated full creative mastery of the 1970s progressive rock aesthetic without mere pastiche. Axenrot's drumming — the restrained, compositionally sophisticated performance on "Eternal Rains Will Come" and across the album — was an integral part of what made Pale Communion the album it was.
 
 **Q: How does Pale Communion connect to Heritage and Sorceress in the Axenrot discography?**
 
@@ -111,4 +107,4 @@ A: Pale Communion (2014) sits at the center of Opeth's prog trilogy: following H
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

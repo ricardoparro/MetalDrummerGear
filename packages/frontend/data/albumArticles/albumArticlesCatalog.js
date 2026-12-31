@@ -5961,7 +5961,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit, cymbals, and gear Martin Axenrot used on Opeth's Pale Communion (2014). Complete breakdown of Axenrot's custom DW setup, the extended drum breakdown on 'Eternal Rains Will Come', and how Opeth's 70s prog peak became Axenrot's most refined progressive performance.",
     "ogImage": "/images/albums/pale-communion-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Mikael Åkerfeldt"

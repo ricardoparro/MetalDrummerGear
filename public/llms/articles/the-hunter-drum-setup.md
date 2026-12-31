@@ -1,6 +1,6 @@
-# The Hunter Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2011 Album
+# The Hunter Drum Setup: Brann Dailor's Kit on Mastodon's 2011 Album
 
-> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-winning The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and the groove-forward single-kick approach behind Mastodon's most commercially accessible album.
+> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and the groove-forward single-kick approach behind Mastodon's most commercially accessible album.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)
@@ -16,7 +16,7 @@ Released on September 27, 2011, Mastodon's *The Hunter* marked a deliberate comm
 
 For [Brann Dailor](/drummer/brann-dailor), *The Hunter* represented a creative reorientation. After the sprawling double-kick polyrhythmic architecture of [Crack the Skye](/articles/crack-the-skye-drum-setup), the new album demanded a different kind of drumming — groove-centred, song-serving, and melodically direct. Dailor's fills remained characteristically flowing and melodic, but the context shifted from concept-album complexity to radio-ready momentum. The album opened the chapter that would reach its fullest expression on [Emperor of Sand](/articles/emperor-of-sand-drum-setup) six years later.
 
-*The Hunter* also earned Mastodon their first Grammy Award: **"Black Tongue" won Best Metal Performance at the 55th Grammy Awards (2013)**, confirming that the commercial pivot had not come at the cost of critical credibility. The win also demonstrated that Dailor's groove-forward approach — less technically ostentatious than *Crack the Skye* but equally sophisticated in its musical intelligence — resonated with the wider music community.
+*The Hunter* also earned Mastodon a Grammy nomination: **"Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012)**. Foo Fighters' "White Limo" won the category.
 
 Mike Elizondo's production brought a tighter, punchier drum sound to *The Hunter* compared to Brendan O'Brien's more open, atmospheric work on *Crack the Skye*. The kit sits in the mix with more definition and less ambient bloom — a choice that suited the album's shorter, punchier songs and its commercial ambitions. This article breaks down every piece of gear Dailor used during *The Hunter* sessions: the Tama Starclassic Maple kit that became his defining instrument, the Meinl Byzance cymbals that bridged the *Crack the Skye* and *Emperor of Sand* eras, and the hardware that drove one of Mastodon's most commercially significant performances.
 
@@ -43,7 +43,7 @@ The single bass drum configuration continued from the transition Dailor was maki
 
 On *The Hunter*, the snare drum had to fulfil a more commercially direct brief than on the previous two Mastodon albums. Mike Elizondo's production style — shaped by years of crafting punchy, well-defined drum sounds in hip-hop contexts — demanded a snare with sharp attack and clean definition. Dailor's Tama snare on this album delivers: full crack with enough body to sit in the mix assertively, enough sensitivity for the ghost note work that runs beneath even *The Hunter*'s most direct songs.
 
-The 14" x 6.5" configuration provides the depth for a full, authoritative backbeat — important when the album's songs were being designed with FM radio in mind. On tracks like "Curl of the Burl" and "Black Tongue" (the Grammy-winning Best Metal Performance), the snare needed to lock in the groove with the same conviction it provided on the more complex passages of *Crack the Skye*, but in a more direct rhythmic context.
+The 14" x 6.5" configuration provides the depth for a full, authoritative backbeat — important when the album's songs were being designed with FM radio in mind. On tracks like "Curl of the Burl" and "Black Tongue", the snare needed to lock in the groove with the same conviction it provided on the more complex passages of *Crack the Skye*, but in a more direct rhythmic context.
 
 Ghost notes remain a central element of Dailor's playing even on *The Hunter*'s more straightforward material. The snare's medium-high tension tuning allows those ghost notes to register as intentional rhythmic texture rather than disappearing into the mix. The combination of Elizondo's punch-forward production philosophy and Dailor's sensitivity-aware tuning approach produced a snare sound that is both commercially assertive and musically nuanced. For the full evolution of Dailor's snare approach across Mastodon's catalogue, see the [Brann Dailor drummer profile](/drummer/brann-dailor).
 
@@ -57,19 +57,19 @@ The 14" Traditional hi-hats — Dailor's long-time choice — produce the intric
 
 The ride cymbal's washy body and complex bell worked well for the album's more expansive passages — moments where Dailor moved from groove-oriented playing to the melodic, atmospheric drumming that had defined *Crack the Skye*. Even on a more commercially focused album, those passages benefit from a ride that adds textural colour rather than simply marking time. See the [Mastodon band page](/bands/mastodon) for the complete discography context.
 
-## The Hunter: Grammy-Winning Pivot and the Bridge to Dailor's Mature Era
+## The Hunter: The Pivot and the Bridge to Dailor's Mature Era
 
-*The Hunter* is the album that proved Brann Dailor's musical intelligence could operate effectively across format boundaries — from the progressive concept album complexity of *Crack the Skye* to the commercial accessibility of radio-ready heavy rock. The Grammy Award for "Black Tongue" was the external confirmation of what the album's musical content had already demonstrated: melodic drumming philosophy does not require conceptual complexity to succeed. It requires musical intelligence, and that transfers across contexts.
+*The Hunter* is the album that proved Brann Dailor's musical intelligence could operate effectively across format boundaries — from the progressive concept album complexity of *Crack the Skye* to the commercial accessibility of radio-ready heavy rock. The Grammy nomination for "Curl of the Burl" (Best Hard Rock/Metal Performance, 54th Grammy Awards, 2012) came alongside what the album's musical content had already demonstrated: melodic drumming philosophy does not require conceptual complexity to succeed. It requires musical intelligence, and that transfers across contexts.
 
 The gear choices for *The Hunter* reflect the album's character precisely. The Tama Starclassic Maple kit, with its warm maple shells and single-kick configuration, provided the groove-forward foundation that shorter, more direct songs demanded. The expanded tom configuration gave Dailor the wider melodic palette his characteristic cascading fills required. The Meinl Byzance cymbal palette carried forward from *Crack the Skye* provided musical warmth and tonal complexity within Mike Elizondo's more commercially defined production context.
 
 For drummers building setups influenced by *The Hunter*, the lesson is the same one that runs through all of Dailor's best work: the right kit is the one that serves the music. The *Hunter* setup is defined not by what it does aggressively but by what it does musically — how the warm maple shells, dark Byzance cymbals, and controlled single kick combine to create drum sounds that groove with conviction and sing with melodic intelligence.
 
-For the complete picture of Brann Dailor's gear across Mastodon's career, visit the [Brann Dailor drummer profile](/drummer/brann-dailor) and the related album breakdowns for [Crack the Skye](/articles/crack-the-skye-drum-setup) and [Emperor of Sand](/articles/emperor-of-sand-drum-setup). For context on The Hunter's Grammy win and Mastodon's complete discography, see the [Mastodon band page](/bands/mastodon).
+For the complete picture of Brann Dailor's gear across Mastodon's career, visit the [Brann Dailor drummer profile](/drummer/brann-dailor) and the related album breakdowns for [Crack the Skye](/articles/crack-the-skye-drum-setup) and [Emperor of Sand](/articles/emperor-of-sand-drum-setup). For context on The Hunter's Grammy nomination and Mastodon's complete discography, see the [Mastodon band page](/bands/mastodon).
 
 ## Key Facts
 
-- "Black Tongue" won Best Metal Performance at the 55th Grammy Awards (2013) — Mastodon's first Grammy win
+- "Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012)
 - Produced by Mike Elizondo — a departure from Brendan O'Brien, bringing hip-hop production sensibility
 - First Reprise Records album with a deliberately commercial, accessible direction
 - Tama Starclassic Maple shells — warm, resonant single-kick configuration
@@ -99,7 +99,7 @@ A: On The Hunter (2011), Brann Dailor used Meinl Byzance cymbals, carrying forwa
 
 **Q: Did Mastodon win a Grammy for The Hunter?**
 
-A: Yes. Mastodon won the Grammy Award for Best Metal Performance at the 55th Grammy Awards (2013) for "Black Tongue" from The Hunter. This was Mastodon's first Grammy win. The award confirmed the commercial and critical success of The Hunter's more accessible direction and recognised Brann Dailor's groove-forward drumming on "Black Tongue" as among the year's best metal performances.
+A: No — "Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012); Foo Fighters' "White Limo" won. Mastodon's first win came in 2018 for "Sultan's Curse".
 
 **Q: How does The Hunter differ from Crack the Skye in terms of drumming?**
 
@@ -107,7 +107,7 @@ A: The Hunter (2011) marks a significant transition in Brann Dailor's drumming c
 
 **Q: Who produced The Hunter by Mastodon?**
 
-A: The Hunter (2011) was produced by Mike Elizondo, a departure from Brendan O'Brien who had produced Crack the Skye (2009). Elizondo is primarily known for his hip-hop production work with Dr. Dre and Eminem, bringing a different sonic sensibility to Mastodon — punchier, more defined drum sounds, tighter commercial arrangements, and a production polish that suited the album's more accessible direction. The collaboration resulted in Mastodon's most commercially successful album to that point, and the Grammy-winning 'Black Tongue.'
+A: The Hunter (2011) was produced by Mike Elizondo, a departure from Brendan O'Brien who had produced Crack the Skye (2009). Elizondo is primarily known for his hip-hop production work with Dr. Dre and Eminem, bringing a different sonic sensibility to Mastodon — punchier, more defined drum sounds, tighter commercial arrangements, and a production polish that suited the album's more accessible direction. The collaboration resulted in Mastodon's most commercially successful album to that point, and the Grammy-nominated 'Curl of the Burl.'
 
 ## Related Articles
 
@@ -127,4 +127,4 @@ A: The Hunter (2011) was produced by Mike Elizondo, a departure from Brendan O'B
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

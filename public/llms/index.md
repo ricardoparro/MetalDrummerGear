@@ -234,7 +234,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Brann Dailor Drum Setup — Mastodon Gear Guide | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/brann-dailor-mastodon-drum-setup.md) |
 | Brann Dailor's Drum Setup on Mastodon's Leviathan (2004) | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/leviathan-drum-setup.md) |
 | Crack the Skye Drum Setup: Brann Dailor's Gear on Mastodon's Masterpiece | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/crack-the-skye-drum-setup.md) |
-| The Hunter Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2011 Album | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/the-hunter-drum-setup.md) |
+| The Hunter Drum Setup: Brann Dailor's Kit on Mastodon's 2011 Album | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/the-hunter-drum-setup.md) |
 | What Drums Did Brann Dailor Use on Once More 'Round the Sun? | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/once-more-round-the-sun-drum-setup.md) |
 | Emperor of Sand Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2017 Masterpiece | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/emperor-of-sand-drum-setup.md) |
 | Blood Mountain Drum Setup: Brann Dailor's Gear on Mastodon's Breakthrough | Brann Dailor | [Markdown](https://metalforge.io/llms/articles/blood-mountain-drum-setup.md) |

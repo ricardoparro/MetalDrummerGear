@@ -113,7 +113,7 @@ A: Once More 'Round the Sun (2014) is the transitional album between The Hunter'
 ## Related Articles
 
 - [Top 10 Progressive Metal Drummers](https://metalforge.io/lists/progressive-metal-drummers)
-- [The Hunter Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2011 Album](https://metalforge.io/articles/the-hunter-drum-setup)
+- [The Hunter Drum Setup: Brann Dailor's Kit on Mastodon's 2011 Album](https://metalforge.io/articles/the-hunter-drum-setup)
 - [Emperor of Sand Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2017 Masterpiece](https://metalforge.io/articles/emperor-of-sand-drum-setup)
 - [Hushed and Grim Drum Setup: Brann Dailor's Grammy-Nominated Kit on Mastodon's 2021 Double Album](https://metalforge.io/articles/hushed-and-grim-drum-setup)
 - [Crack the Skye Drum Setup: Brann Dailor's Gear on Mastodon's Masterpiece](https://metalforge.io/articles/crack-the-skye-drum-setup)
@@ -128,4 +128,4 @@ A: Once More 'Round the Sun (2014) is the transitional album between The Hunter'
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

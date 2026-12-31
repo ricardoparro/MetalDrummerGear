@@ -1,6 +1,6 @@
 # Lamb of God 'Wrath' Drum Setup — Chris Adler's Grammy-Nominated 2009 Kit
 
-> Discover Chris Adler's drum setup on Lamb of God's Grammy-nominated Wrath (2009) — Mapex Saturn kit, Zildjian A Custom cymbals, #3 Billboard 200 debut.
+> Discover Chris Adler's drum setup on Lamb of God's Grammy-nominated Wrath (2009) — Mapex Saturn kit, Zildjian A Custom cymbals, #2 Billboard 200 debut.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Chris Adler](/llms/drummers/chris-adler.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on February 24, 2009, Lamb of God's "Wrath" arrived as the band's most commercially potent statement yet — debuting at #3 on the Billboard 200 and landing a Grammy nomination for Best Metal Performance for the track "Set to Fail." Where Sacrament (2006) had proven Lamb of God could cross over to mainstream metal audiences, Wrath confirmed they could do it at the very top of the charts without compromising a single note of their groove-metal brutality.
+Released on February 24, 2009, Lamb of God's "Wrath" arrived as the band's most commercially potent statement yet — debuting at #2 on the Billboard 200 and landing a Grammy nomination for Best Metal Performance for the track "Set to Fail." Where Sacrament (2006) had proven Lamb of God could cross over to mainstream metal audiences, Wrath confirmed they could do it at the very top of the charts without compromising a single note of their groove-metal brutality.
 
 At the kit for this landmark record was Chris Adler at the peak of his technical and artistic refinement. Wrath represents the culmination of his Sacrament-era evolution — a drummer who had spent three years on relentless touring cycles distilling his technique until it was impossibly tight, impossibly heavy, and completely instinctual. The Grammy nomination for "Set to Fail" made Adler a two-time Grammy-nominated metal drummer, cementing his place among the most celebrated drummers in modern heavy music.
 
@@ -63,7 +63,7 @@ The 18" A Custom China remained Adler's signature accent cymbal. On Wrath, it ma
 
 ## Wrath's Legacy: Adler at the Commercial and Technical Peak
 
-Wrath (2009) stands as one of the most commercially successful and critically respected heavy metal albums of its era — debuting at #3 on the Billboard 200, earning a Grammy nomination for "Set to Fail," and delivering a drum performance that represents Chris Adler at the absolute height of his powers.
+Wrath (2009) stands as one of the most commercially successful and critically respected heavy metal albums of its era — debuting at #2 on the Billboard 200, earning a Grammy nomination for "Set to Fail," and delivering a drum performance that represents Chris Adler at the absolute height of his powers.
 
 The Mapex Saturn kit was the right tool at the right time. Machine's production pushed it toward a warmer, denser tone that matched Wrath's heavier character perfectly, and the Warbird snare gave Adler a voice that sits distinctly between Sacrament's tight crack and the more open sound his technique demanded for this material. Three years of refining the Zildjian A Custom cymbal relationship meant every accent on Wrath sits exactly where it should — no cymbal moment sounds uncertain or overcrowded.
 
@@ -71,11 +71,11 @@ What Wrath ultimately demonstrates is the cumulative effect of Adler's career-lo
 
 The [Chris Adler drummer profile](/drummer/chris-adler) provides the full career context for understanding where Wrath sits in his arc. The [Sacrament drum setup article](/articles/sacrament-drum-setup) documents the 2006 sessions that preceded it, and the [Ashes of the Wake setup article](/articles/ashes-of-the-wake-drum-setup) traces the origins of the A Custom cymbal language and Machine collaboration that made Wrath possible. Together, the three articles tell the complete story of groove metal drumming's most important three-album run.
 
-🤘 *#3 Billboard 200. Grammy-nominated. Adler's Mapex sound at its heaviest.* 🤘
+🤘 *#2 Billboard 200. Grammy-nominated. Adler's Mapex sound at its heaviest.* 🤘
 
 ## Key Facts
 
-- Billboard 200 debut at #3 — commercial peak for Lamb of God
+- Billboard 200 debut at #2 — commercial peak for Lamb of God
 - Grammy nomination for Best Metal Performance ("Set to Fail")
 - Recorded at Sonic Ranch, Tornillo, Texas with producer Machine
 - Chris Adler's Mapex Saturn kit driving Wrath's heavier low end
@@ -106,7 +106,7 @@ A: The primary difference between Wrath (2009) and Sacrament (2006) isn't a gear
 
 **Q: Why was "Set to Fail" Grammy-nominated?**
 
-A: "Set to Fail" from Lamb of God's Wrath (2009) was nominated for the Grammy Award for Best Metal Performance at the 52nd Grammy Awards (2010). The track showcases Chris Adler driving Lamb of God's heaviest groove-metal assault at 178 BPM with complete control — the Grammy nomination recognized both the song's compositional quality and the performance's technical excellence. It was Lamb of God's second Grammy nomination after "Redneck" from Sacrament (2006), confirming Chris Adler as one of modern metal's most Grammy-recognized drummers.
+A: "Set to Fail" from Lamb of God's Wrath (2009) was nominated for the Grammy Award for Best Metal Performance at the 52nd Grammy Awards (2010). The track showcases Chris Adler driving Lamb of God's heaviest groove-metal assault at 178 BPM with complete control — the Grammy nomination recognized both the song's compositional quality and the performance's technical excellence. It was Lamb of God's second Grammy nomination after "Redneck" from Sacrament (2006), confirming Chris Adler as one of modern metal's most Grammy-recognized drummers. "In Your Words," also from Wrath, was nominated in the same category a year later, at the 53rd Grammy Awards (2011).
 
 **Q: Where was Lamb of God Wrath recorded?**
 
@@ -135,4 +135,4 @@ A: The Mapex Saturn is Mapex's professional-grade drum line, built with all-mapl
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

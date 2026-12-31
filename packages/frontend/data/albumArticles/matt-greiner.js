@@ -308,7 +308,7 @@ export const articles = {
     "producer": "Jason Suecof",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Matt Greiner's Drum Setup on August Burns Red's Constellations (2009)",
     "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Matt Greiner used to record August Burns Red's metalcore breakthrough Constellations (2009). The Audiohammer-era Pearl Vision kit, developing Meinl cymbal setup, and the playing style that defined the ABR sound — peaking at #16 on the Billboard 200.",
@@ -327,7 +327,7 @@ export const articles = {
     "ogImage": "/images/albums/constellations-drums.webp",
     "intro": {
       "title": "The Metalcore Breakthrough: How Matt Greiner Powered Constellations",
-      "content": "Released on July 14, 2009 through Solid State Records, August Burns Red's *Constellations* was the album that broke ABR through to the mainstream metal audience — debuting at #16 on the Billboard 200, named top metalcore album of the year by multiple outlets, and cementing the Lancaster, Pennsylvania quintet as one of the most important bands in the genre. Behind the kit, Matt Greiner delivered a performance that established the technical-but-musical drumming vocabulary the band would expand on for the next decade.\n\n*Constellations* arrived two years after *Messengers* (2007), and the leap in both songwriting maturity and production polish is audible from the first measure. Working again with producer Jason Suecof at his Audiohammer Studios in Sanford, Florida — by 2009 already one of the most in-demand metal producers in the world thanks to his work with Trivium, The Black Dahlia Murder, and Whitechapel — ABR sharpened their attack while expanding their compositional range. Tracks like \"Marianas Trench\" and \"The Escape Artist\" became signature singles, with Greiner's drumming functioning as the structural backbone for songs that pivoted between blistering double-bass passages, half-time breakdowns, and the melodic guitar work that distinguished ABR from their genre peers.\n\nFor Greiner, *Constellations* was the album that fully revealed the playing identity he had been developing through the band's earlier records. The lever-driven double bass technique was already in place. The jazz-informed ghost note layering and odd-meter facility that would later define *Leveler* (2011) were emerging in tracks like \"Indonesia\" and \"Marianas Trench.\" But what *Constellations* added was confidence: Greiner was no longer just keeping up with the band's ambitious songwriting — he was actively shaping it, using the drums as a compositional voice rather than just a rhythmic foundation.\n\nThe gear that powered this performance reflected Greiner's longtime endorsement relationship with Pearl, signed when the band was founded in 2003. The Pearl Vision kit — a step up from the Export-tier setup of the band's earliest records — delivered the combination of attack and warmth that the Audiohammer production demanded. Paired with a still-developing Meinl cymbal setup and a double pedal, the setup was dependable and direct rather than flashy. This article maps every element of that kit and the playing that brought it to life on the album that launched ABR's career into its defining decade.",
+      "content": "Released on July 14, 2009 through Solid State Records, August Burns Red's *Constellations* was the album that broke ABR through to the mainstream metal audience — debuting at #16 on the Billboard 200, named top metalcore album of the year by multiple outlets, and cementing the Lancaster, Pennsylvania quintet as one of the most important bands in the genre. Behind the kit, Matt Greiner delivered a performance that established the technical-but-musical drumming vocabulary the band would expand on for the next decade.\n\n*Constellations* arrived two years after *Messengers* (2007), and the leap in both songwriting maturity and production polish is audible from the first measure. Working for the first time with producer Jason Suecof at his Audiohammer Studios in Sanford, Florida — by 2009 already one of the most in-demand metal producers in the world thanks to his work with Trivium, The Black Dahlia Murder, and Whitechapel — ABR sharpened their attack while expanding their compositional range. Tracks like \"Marianas Trench\" and \"The Escape Artist\" became signature singles, with Greiner's drumming functioning as the structural backbone for songs that pivoted between blistering double-bass passages, half-time breakdowns, and the melodic guitar work that distinguished ABR from their genre peers.\n\nFor Greiner, *Constellations* was the album that fully revealed the playing identity he had been developing through the band's earlier records. The lever-driven double bass technique was already in place. The jazz-informed ghost note layering and odd-meter facility that would later define *Leveler* (2011) were emerging in tracks like \"Indonesia\" and \"Marianas Trench.\" But what *Constellations* added was confidence: Greiner was no longer just keeping up with the band's ambitious songwriting — he was actively shaping it, using the drums as a compositional voice rather than just a rhythmic foundation.\n\nThe gear that powered this performance reflected Greiner's longtime endorsement relationship with Pearl, signed when the band was founded in 2003. The Pearl Vision kit — a step up from the Export-tier setup of the band's earliest records — delivered the combination of attack and warmth that the Audiohammer production demanded. Paired with a still-developing Meinl cymbal setup and a double pedal, the setup was dependable and direct rather than flashy. This article maps every element of that kit and the playing that brought it to life on the album that launched ABR's career into its defining decade.",
       "keyPoints": [
         "Released July 14, 2009 on Solid State Records — ABR's metalcore breakthrough album",
         "Debuted at #16 on the Billboard 200 and named top metalcore album of the year by multiple outlets",
@@ -639,7 +639,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-12-29"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -1516,11 +1516,11 @@ export const articles = {
     "year": 2007,
     "genre": "Metalcore / Melodic Death Metal",
     "label": "Solid State Records",
-    "studio": "Audiohammer Studios, Sanford, Florida",
-    "producer": "Jason Suecof",
+    "studio": "Rebel Waltz Studio and Sound Kitchen, Franklin, Tennessee",
+    "producer": "Tue Madsen and August Burns Red",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Messengers Drum Setup: Matt Greiner's Gear on August Burns Red's 2007 Breakthrough Album",
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Messengers (2007). Complete breakdown of the Pearl Export/Vision kit, his still-developing Meinl cymbal setup, and the double-pedal foundation — an early chapter of one of metalcore's most influential drum setups.",
@@ -1660,8 +1660,8 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Recording Messengers: Raw Power at Audiohammer Studios",
-      "content": "The *Messengers* sessions at Audiohammer Studios with producer Jason Suecof captured August Burns Red at a formative moment: technically advanced enough to execute demanding arrangements, but still raw enough in their delivery that the performances carry a visceral, unpolished energy. Suecof — already developing the reputation for technical metal production that would define his career — understood how to translate that energy to record without sanitizing it.\n\n**The Production Approach:**\nUnlike the more refined, sonically complex approach Suecof would bring to *Leveler* (2011), *Messengers* was produced with directness as a priority. The Pearl Export/Vision shells were captured with close microphone placement that emphasized attack and impact over room ambience. The still-developing Meinl cymbal setup's functional, cutting character was preserved rather than smoothed over — a direct sound that fitted the album's identity.\n\n**Microphone Approach:**\n- Kick drums: close-miking with inside capsule for sharp attack focus\n- Snare: top and bottom capture, emphasizing the steel shell's cutting crack\n- Toms: tight close-miking for definition and punch in the metalcore mix\n- Cymbals: overheads in X/Y or spaced pair, capturing the early Meinl setup's direct character\n- Minimal room ambience — dry, direct drum sound suited to 2007 metalcore production\n\n**The Click Track:**\nEven at *Messengers*, Greiner's technical discipline demanded a reliable click track foundation. His blast-to-groove transitions — the technique that became a signature element of ABR's approach — required absolute metric precision. The groove had to land exactly where the riff changed, which meant Greiner was already playing to click with the interpretive commitment that would characterize his entire career.\n\n**Pearl Export/Vision Capture:**\nThe shells' natural warmth required less remedial EQ than the brighter, more aggressive kits common in 2007 metalcore production. Suecof captured the toms with their natural sustain intact — the decay curves of the Pearl shells give *Messengers*' drum sound its distinctive character even within the compressed, dense production context.",
+      "title": "Recording Messengers",
+      "content": "The *Messengers* sessions — produced by Tue Madsen with the band and recorded at Rebel Waltz Studio and Sound Kitchen in Franklin, Tennessee — captured August Burns Red at a formative moment: technically advanced enough to execute demanding arrangements, but still raw enough in their delivery that the performances carry a visceral, unpolished energy.\n\n**The Production Approach:**\nThe Pearl Export/Vision shells were captured with close microphone placement that emphasized attack and impact over room ambience. The still-developing Meinl cymbal setup's functional, cutting character was preserved rather than smoothed over — a direct sound that fitted the album's identity.\n\n**Microphone Approach:**\n- Kick drums: close-miking with inside capsule for sharp attack focus\n- Snare: top and bottom capture, emphasizing the steel shell's cutting crack\n- Toms: tight close-miking for definition and punch in the metalcore mix\n- Cymbals: overheads in X/Y or spaced pair, capturing the early Meinl setup's direct character\n- Minimal room ambience — dry, direct drum sound suited to 2007 metalcore production\n\n**The Click Track:**\nEven at *Messengers*, Greiner's technical discipline demanded a reliable click track foundation. His blast-to-groove transitions — the technique that became a signature element of ABR's approach — required absolute metric precision. The groove had to land exactly where the riff changed, which meant Greiner was already playing to click with the interpretive commitment that would characterize his entire career.\n\n**Pearl Export/Vision Capture:**\nThe shells' natural warmth required less remedial EQ than the brighter, more aggressive kits common in 2007 metalcore production. The toms keep their natural sustain — the decay curves of the Pearl shells give *Messengers*' drum sound its distinctive character even within the compressed, dense production context.",
       "keyTechniques": [
         "Close-miking approach emphasizing attack and directness over room ambience",
         "Steel snare captured with top/bottom pair for maximum crack and wire response",
@@ -1722,7 +1722,7 @@ export const articles = {
     "faq": [
       {
         "question": "What gear did Matt Greiner use on Messengers?",
-        "answer": "On *Messengers* (2007), Matt Greiner played a Pearl Export/Vision drum kit — a continuation of the Pearl relationship he signed when August Burns Red was founded in 2003. The configuration centered on dual 22\" bass drums, two rack toms (10\", 12\"), and a 16\" floor tom, essentially the same footprint he'd carry for years afterward. For cymbals, he used a still-developing Meinl setup — no specific series is documented for this era, years before the named Byzance line became his signature cymbal sound. No specific pedal brand is documented for this era, and he played Vic Firth 5A sticks. The album was produced by Jason Suecof at Audiohammer Studios in Sanford, Florida. For his complete current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
+        "answer": "On *Messengers* (2007), Matt Greiner played a Pearl Export/Vision drum kit — a continuation of the Pearl relationship he signed when August Burns Red was founded in 2003. The configuration centered on dual 22\" bass drums, two rack toms (10\", 12\"), and a 16\" floor tom, essentially the same footprint he'd carry for years afterward. For cymbals, he used a still-developing Meinl setup — no specific series is documented for this era, years before the named Byzance line became his signature cymbal sound. No specific pedal brand is documented for this era, and he played Vic Firth 5A sticks. The album was produced by Tue Madsen with the band and recorded in Franklin, Tennessee. For his complete current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup)."
       },
       {
         "question": "How did Matt Greiner's kit evolve from Messengers to Leveler?",
@@ -1824,7 +1824,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-26",
-          "dateModified": "2026-12-29"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -1887,7 +1887,7 @@ export const articles = {
               "name": "What gear did Matt Greiner use on Messengers?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Messengers (2007), Matt Greiner played a Pearl Export/Vision drum kit with a still-developing Meinl cymbal setup, a double pedal (specific brand not documented for this era), and Vic Firth 5A sticks. This early-endorsement setup was recorded at Audiohammer Studios with producer Jason Suecof."
+                "text": "On Messengers (2007), Matt Greiner played a Pearl Export/Vision drum kit with a still-developing Meinl cymbal setup, a double pedal (specific brand not documented for this era), and Vic Firth 5A sticks. The album was produced by Tue Madsen with the band and recorded in Franklin, Tennessee."
               }
             },
             {

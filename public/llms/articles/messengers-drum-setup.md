@@ -7,8 +7,8 @@
 **Band / Album:** August Burns Red — *Messengers* (2007)
 **Genre:** Metalcore / Melodic Death Metal
 **Label:** Solid State Records
-**Studio:** Audiohammer Studios, Sanford, Florida
-**Producer:** Jason Suecof
+**Studio:** Rebel Waltz Studio and Sound Kitchen, Franklin, Tennessee
+**Producer:** Tue Madsen and August Burns Red
 
 ## Overview
 
@@ -90,7 +90,7 @@ For Matt Greiner's current gear and the full story of his evolution from *Messen
 
 **Q: What gear did Matt Greiner use on Messengers?**
 
-A: On *Messengers* (2007), Matt Greiner played a Pearl Export/Vision drum kit — a continuation of the Pearl relationship he signed when August Burns Red was founded in 2003. The configuration centered on dual 22" bass drums, two rack toms (10", 12"), and a 16" floor tom, essentially the same footprint he'd carry for years afterward. For cymbals, he used a still-developing Meinl setup — no specific series is documented for this era, years before the named Byzance line became his signature cymbal sound. No specific pedal brand is documented for this era, and he played Vic Firth 5A sticks. The album was produced by Jason Suecof at Audiohammer Studios in Sanford, Florida. For his complete current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
+A: On *Messengers* (2007), Matt Greiner played a Pearl Export/Vision drum kit — a continuation of the Pearl relationship he signed when August Burns Red was founded in 2003. The configuration centered on dual 22" bass drums, two rack toms (10", 12"), and a 16" floor tom, essentially the same footprint he'd carry for years afterward. For cymbals, he used a still-developing Meinl setup — no specific series is documented for this era, years before the named Byzance line became his signature cymbal sound. No specific pedal brand is documented for this era, and he played Vic Firth 5A sticks. The album was produced by Tue Madsen with the band and recorded in Franklin, Tennessee. For his complete current setup, see the [Matt Greiner complete drum setup guide](/articles/matt-greiner-complete-drum-setup).
 
 **Q: How did Matt Greiner's kit evolve from Messengers to Leveler?**
 
@@ -118,4 +118,4 @@ A: *Messengers* (2007) was the record that introduced Matt Greiner's blast-to-gr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

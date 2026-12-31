@@ -6315,7 +6315,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Matt Greiner used to record August Burns Red's metalcore breakthrough Constellations (2009). The Audiohammer-era Pearl Vision kit, developing Meinl cymbal setup, and the playing style that defined the ABR sound — peaking at #16 on the Billboard 200.",
     "ogImage": "/images/albums/constellations-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Solid State Records",
     "producer": "Jason Suecof"
@@ -6381,10 +6381,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Matt Greiner used on August Burns Red's Messengers (2007). Complete breakdown of the Pearl Export/Vision kit, his still-developing Meinl cymbal setup, and the double-pedal foundation — an early chapter of one of metalcore's most influential drum setups.",
     "ogImage": "/images/albums/messengers-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Solid State Records",
-    "producer": "Jason Suecof"
+    "producer": "Tue Madsen and August Burns Red"
   },
   "rescue-and-restore-drum-setup": {
     "moduleFile": "matt-greiner",

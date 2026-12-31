@@ -7,8 +7,8 @@
 **Band / Album:** Dream Theater — *Falling into Infinity* (1997)
 **Genre:** Progressive Metal
 **Label:** Elektra Records
-**Studio:** BearTracks Studios, Suffern, New York
-**Producer:** Kevin Shirley & John Petrucci
+**Studio:** Avatar Studios (The Power Station), New York City
+**Producer:** Kevin Shirley
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released on September 23, 1997, *Falling into Infinity* occupies a uniquely comp
 
 Between *Awake* (1994) and *Metropolis Pt. 2: Scenes from a Memory* (1999), *Falling into Infinity* is the essential middle chapter — the album where Portnoy, John Petrucci, and Kevin Moore's departure-replacement Derek Sherinian navigated label politics without abandoning the musical identity that made Dream Theater matter. For Portnoy specifically, the album demanded a different kind of excellence: restraint, melodicism, and the discipline to serve songs that were shorter and more direct than anything Dream Theater had attempted since *When Dream and Day Unite* (1989).
 
-The sessions at BearTracks Studios in Suffern, New York — the same facility where *Metropolis Pt. 2* would later be recorded — placed Portnoy behind a Tama Starclassic Maple 10-ply kit with Sabian HH and HHX cymbals, a setup that represented a pivotal transition in his gear history. The Starclassic Maple's warmth and resonance suited the album's tonal palette — more melodic, more atmospheric, more openly emotional than the Artstar II birch kit of the *Awake* era.
+The sessions at Avatar Studios (the former Power Station) in New York City, which began on June 2, 1997, placed Portnoy behind a Tama Starclassic Maple 10-ply kit with Sabian HH and HHX cymbals, a setup that represented a pivotal transition in his gear history. The Starclassic Maple's warmth and resonance suited the album's tonal palette — more melodic, more atmospheric, more openly emotional than the Artstar II birch kit of the *Awake* era.
 
 This article documents exactly what Mike Portnoy played on *Falling into Infinity*, track by track, piece by piece — and why the album's behind-the-scenes turmoil makes it one of the most revealing windows into how great drummers adapt to difficult creative circumstances.
 
@@ -78,7 +78,7 @@ For the album that preceded this, see the [Scenes from a Memory drum setup artic
 ## Key Facts
 
 - Debuted at number 52 on the Billboard 200
-- Recorded at BearTracks Studios, Suffern NY — same room as Metropolis Pt. 2
+- Recorded at Avatar Studios (The Power Station), New York City
 - Elektra Records demanded shorter songs and external co-writers (Desmond Child)
 - Tama Starclassic Maple 10-ply — transitional kit between Artstar II and later Starclassic configs
 - Sabian HH / HHX cymbals — darker, more complex than Awake-era setup
@@ -88,7 +88,6 @@ For the album that preceded this, see the [Scenes from a Memory drum setup artic
 - Double 22"x18" bass drums for maximum low-end presence
 - Six-tom layout (8" to 16") maintained full melodic vocabulary despite shorter songs
 - Star-Cast mounting preserved shell resonance
-- Same studio room (BearTracks) later used for Metropolis Pt. 2
 - Estimated kit value: $3,500-5,500 (1997) / $4,500-7,500 (vintage today)
 - Estimated snare value: $350-500 (1997) / $450-650 (vintage today)
 
@@ -130,4 +129,4 @@ A: Mike Portnoy used Tama Iron Cobra double pedals on Falling into Infinity — 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

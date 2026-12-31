@@ -7,7 +7,7 @@
 **Band / Album:** Dream Theater — *Octavarium* (2005)
 **Genre:** Progressive Metal
 **Label:** Roadrunner Records
-**Studio:** Avatar Studios (The Power Station), New York
+**Studio:** The Hit Factory, New York City
 **Producer:** John Petrucci & Mike Portnoy
 
 ## Overview
@@ -79,7 +79,7 @@ For the heavy chapter that preceded this, see the [Train of Thought drum setup a
 ## Key Facts
 
 - Dream Theater's eighth studio album — released June 7, 2005 on Roadrunner Records
-- Recorded at Avatar Studios (The Power Station), New York — self-produced by Petrucci & Portnoy
+- Recorded at The Hit Factory, New York City — self-produced by Petrucci & Portnoy
 - "Octavarium" title track: 24 minutes — longest DT studio track to that point, Portnoy's most ambitious single performance
 - Tama Starclassic Maple kit — continuation of the Train of Thought platform, redeployed for orchestral prog
 - Sabian AAX cymbals — same series as Train of Thought, now serving far wider dynamic contexts

@@ -7,7 +7,7 @@
 **Band / Album:** Dream Theater — *Black Clouds & Silver Linings* (2009)
 **Genre:** Progressive Metal
 **Label:** Roadrunner Records
-**Studio:** Cove City Sound Studios, Glen Cove, NY
+**Studio:** Avatar Studios, New York City
 **Producer:** John Petrucci & Mike Portnoy
 
 ## Overview
@@ -18,7 +18,7 @@ The album is an extraordinary artistic statement in retrospect: a 77-minute reco
 
 Gear-wise, *Black Clouds & Silver Linings* continued the platform Portnoy had established on *Systematic Chaos* (2007): Tama Starclassic **Bubinga** shells and Sabian **HHX Evolution** cymbals. After the significant transitions of the mid-decade, this was Portnoy in a period of gear consolidation. Two years of touring *Systematic Chaos* had proven every component, and the *Black Clouds* sessions reflect a drummer completely comfortable with his entire rig.
 
-The sessions took place at Cove City Sound Studios in Glen Cove, New York — a change from the Avatar Studios environment of *Train of Thought* and *Systematic Chaos*. John Petrucci and Portnoy self-produced again, with the goal of capturing drum performances capable of ranging from the aggressive double-bass assault of "A Rite of Passage" to the intimate, emotionally raw dynamics of "Wither" and "The Best of Times."
+The sessions took place at Avatar Studios in New York City, where the band had recorded *Systematic Chaos*. John Petrucci and Portnoy self-produced again, with the goal of capturing drum performances capable of ranging from the aggressive double-bass assault of "A Rite of Passage" to the intimate, emotionally raw dynamics of "Wither" and "The Best of Times."
 
 This is a complete breakdown of every piece of drum gear Mike Portnoy used to record what would become — though no one knew it yet — his farewell to Dream Theater.
 
@@ -75,7 +75,7 @@ For the album that preceded this and established the gear platform, see the [Sys
 
 - Mike Portnoy's final Dream Theater studio album — he departed in September 2010
 - Debuted at #6 Billboard 200, #1 Billboard Top Rock Albums — best-charting DT record in years
-- Recorded at Cove City Sound Studios, Glen Cove, NY — self-produced by Petrucci & Portnoy
+- Recorded at Avatar Studios, New York City — self-produced by Petrucci & Portnoy
 - Tama Starclassic Bubinga shells — same proven platform as Systematic Chaos, refined over two years of touring
 - Sabian HHX Evolution cymbals — continued and consolidated from the 2007 era
 - 'The Best of Times' — written for his dying father; Portnoy's most emotionally demanding performance
@@ -107,7 +107,7 @@ A: No. Dream Theater's first Grammy nomination came in 2012, for 'On the Backs o
 
 **Q: How does the Black Clouds kit differ from Systematic Chaos?**
 
-A: The two setups are closely related — Black Clouds & Silver Linings continued the Tama Starclassic Bubinga / Sabian HHX Evolution platform that Portnoy had established on Systematic Chaos (2007). The primary differences were contextual rather than gear-based: the Black Clouds kit arrived at the sessions with two years of touring experience behind it, and the recording environment shifted from Avatar Studios (Systematic Chaos) to Cove City Sound Studios in Glen Cove, NY. Musically, the same gear served a far wider emotional range on Black Clouds — from the sustained aggression of 'A Rite of Passage' to the intimate restraint of 'The Best of Times' and 'Wither.' See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the full 2007 comparison.
+A: The two setups are closely related — Black Clouds & Silver Linings continued the Tama Starclassic Bubinga / Sabian HHX Evolution platform that Portnoy had established on Systematic Chaos (2007). The primary differences were contextual rather than gear-based: the Black Clouds kit arrived at the sessions with two years of touring experience behind it, while the studio was the same — both albums were recorded at Avatar Studios in New York City. Musically, the same gear served a far wider emotional range on Black Clouds — from the sustained aggression of 'A Rite of Passage' to the intimate restraint of 'The Best of Times' and 'Wither.' See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the full 2007 comparison.
 
 ## Related Articles
 

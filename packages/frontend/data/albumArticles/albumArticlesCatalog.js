@@ -7843,7 +7843,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Brave New World (2000). Discover the Yamaha Recording Custom kit, Paiste cymbals, and single bass drum technique behind 'The Wicker Man' and Nicko McBrain's reunion-era drumming.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "EMI Records",
     "producer": "Kevin Shirley / Steve Harris"

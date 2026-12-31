@@ -7,7 +7,7 @@
 **Band / Album:** Mastodon — *Emperor of Sand* (2017)
 **Genre:** Progressive Sludge Metal
 **Label:** Reprise Records
-**Studio:** Doppler Studios, Atlanta, Georgia
+**Studio:** The Quarry Recording, Kennesaw, Georgia; Henson Recording Studios, Los Angeles
 **Producer:** Brendan O'Brien
 
 ## Overview

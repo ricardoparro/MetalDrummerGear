@@ -7,7 +7,7 @@
 **Band / Album:** Mastodon — *Once More 'Round the Sun* (2014)
 **Genre:** Progressive Sludge Metal / Hard Rock
 **Label:** Reprise Records
-**Studio:** Doppler Studios, Atlanta, Georgia
+**Studio:** Rock Falcon Studio, Franklin, Tennessee
 **Producer:** Nick Raskulinecz
 
 ## Overview
@@ -71,7 +71,7 @@ For the complete Brann Dailor arc, visit the [Brann Dailor drummer profile](/dru
 
 - Debuted at #6 on the Billboard 200 — Mastodon's highest-charting album at time of release
 - "High Road" is Mastodon's most-streamed track on streaming platforms
-- Produced by Nick Raskulinecz (Rush, Foo Fighters, Alice in Chains) at Doppler Studios, Atlanta
+- Produced by Nick Raskulinecz (Rush, Foo Fighters, Alice in Chains) at Rock Falcon Studio, Franklin, Tennessee
 - Brann's half-time groove approach reaches its most refined expression across the album
 - Tama Starclassic Maple kit continued from The Hunter era, single-kick configuration
 - Meinl Byzance cymbal palette carried forward, bridging to the Emperor of Sand era
@@ -100,7 +100,7 @@ A: On Once More 'Round the Sun (2014), Brann Dailor used Meinl Byzance cymbals �
 
 **Q: Who produced Once More 'Round the Sun by Mastodon?**
 
-A: Once More 'Round the Sun (2014) was produced by Nick Raskulinecz, known for his work with Rush (Snakes and Arrows), Foo Fighters (Wasting Light), and Alice in Chains (Black Gives Way to Blue). Raskulinecz brought a more open, naturally ambient drum production approach compared to the tightly defined sound Mike Elizondo had created on The Hunter (2011). The sessions were recorded at Doppler Studios in Atlanta, Georgia.
+A: Once More 'Round the Sun (2014) was produced by Nick Raskulinecz, known for his work with Rush (Snakes and Arrows), Foo Fighters (Wasting Light), and Alice in Chains (Black Gives Way to Blue). Raskulinecz brought a more open, naturally ambient drum production approach compared to the tightly defined sound Mike Elizondo had created on The Hunter (2011). The sessions were recorded at Rock Falcon Studio in Franklin, Tennessee.
 
 **Q: What is Mastodon's most streamed song?**
 

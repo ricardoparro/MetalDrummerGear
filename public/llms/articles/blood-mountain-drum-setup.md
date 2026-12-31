@@ -6,13 +6,13 @@
 **Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)
 **Band / Album:** Mastodon — *Blood Mountain* (2006)
 **Genre:** Progressive Sludge Metal
-**Label:** Atlantic Records
-**Studio:** Doppler Studios, Atlanta, Georgia
+**Label:** Reprise Records
+**Studio:** Studio Litho and other Seattle studios, Washington
 **Producer:** Matt Bayles
 
 ## Overview
 
-Released on October 3, 2006, Mastodon's *Blood Mountain* was the album that introduced [Brann Dailor](/drummer/brann-dailor)'s melodic drumming philosophy to a mainstream audience. The band's first record for Atlantic Records debuted at #28 on the US Billboard 200 — a commercial breakthrough for a band that had built its reputation on the underground metal circuit. The album arrived as a creative step forward from the rawer, more abrasive *Leviathan* (2004), with Dailor's fills becoming more prominent, more melodic, and more obviously central to Mastodon's compositional identity.
+Released on September 12, 2006, Mastodon's *Blood Mountain* was the album that introduced [Brann Dailor](/drummer/brann-dailor)'s melodic drumming philosophy to a mainstream audience. The band's major-label debut, on Reprise Records, was a commercial breakthrough for a band that had built its reputation on the underground metal circuit. The album arrived as a creative step forward from the rawer, more abrasive *Leviathan* (2004), with Dailor's fills becoming more prominent, more melodic, and more obviously central to Mastodon's compositional identity.
 
 *Blood Mountain* is a concept album built around creature mythology — a man's journey up a mountain, encountering fantastical beings and forces at each stage. The narrative ambition matched the musical ambition: Brann's drumming on this record functions not as rhythmic support but as a melodic narrator, his fills weaving through the music like an additional voice commenting on the story's progression. This approach — fills as lead instrument — would reach its peak refinement on [Crack the Skye](/articles/crack-the-skye-drum-setup) three years later, but *Blood Mountain* is where the philosophy became unmistakable.
 
@@ -49,7 +49,7 @@ Ghost notes are woven throughout *Blood Mountain*, most prominently on the album
 
 ### Zildjian: The Bright, Cutting Voice of Blood Mountain
 
-Brann Dailor's Zildjian cymbal setup on *Blood Mountain* reflects the sonic priorities of this specific era in his career. Where later Mastodon records would see him move toward the darker, more complex tones of Meinl Byzance — a change most audible on [Crack the Skye](/articles/crack-the-skye-drum-setup) — the Zildjian A and K series cymbals on *Blood Mountain* bring brightness, attack, and cutting power to a record that needed to assert itself on Atlantic Records' mainstream rock radio landscape.
+Brann Dailor's Zildjian cymbal setup on *Blood Mountain* reflects the sonic priorities of this specific era in his career. Where later Mastodon records would see him move toward the darker, more complex tones of Meinl Byzance — a change most audible on [Crack the Skye](/articles/crack-the-skye-drum-setup) — the Zildjian A and K series cymbals on *Blood Mountain* bring brightness, attack, and cutting power to a record that needed to assert itself on the mainstream rock radio landscape.
 
 The Zildjian A Series hi-hats provide a clear, responsive top-end that sits well in dense, multi-layered arrangements. Where the album's guitar tones are thick and saturated, the bright Zildjian hi-hats cut through with definition, marking Dailor's intricate patterns without competing with the frequency range of the guitars.
 
@@ -67,8 +67,8 @@ For the complete arc of Brann Dailor's gear evolution, see the [Brann Dailor dru
 
 ## Key Facts
 
-- Recorded at Doppler Studios, Atlanta with producer Matt Bayles
-- Mastodon's Atlantic Records debut — US Billboard 200 #28, mainstream breakthrough
+- Recorded in Seattle, Washington with producer Matt Bayles
+- Mastodon's major-label debut, on Reprise Records — mainstream breakthrough
 - Tama Starclassic Maple shells — warm resonance for fills-as-melody approach
 - Zildjian cymbals — bright, cutting top-end that defined Brann's pre-Meinl era
 - Tama Iron Cobra Power Glide double pedal — foundation for the album's complex rhythmic architecture
@@ -92,7 +92,7 @@ A: On Blood Mountain (2006), Brann Dailor used Zildjian A and K Series cymbals. 
 
 **Q: What makes Brann Dailor's drumming unique on Blood Mountain?**
 
-A: On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Rather than using fills as rhythmic transitions between groove sections, Dailor constructs fills as melodic phrases — tom patterns with harmonic intention that comment on the song's structure. The Tama Starclassic Maple shells give these fills musical pitch and warmth. Blood Mountain was Mastodon's Atlantic Records debut and the album where this compositional approach became unmistakable to a wider listening public.
+A: On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Rather than using fills as rhythmic transitions between groove sections, Dailor constructs fills as melodic phrases — tom patterns with harmonic intention that comment on the song's structure. The Tama Starclassic Maple shells give these fills musical pitch and warmth. Blood Mountain was Mastodon's major-label debut, on Reprise Records, and the album where this compositional approach became unmistakable to a wider listening public.
 
 **Q: What double pedal does Brann Dailor use on Blood Mountain?**
 
@@ -100,7 +100,7 @@ A: On Blood Mountain (2006), Brann Dailor used a Tama Iron Cobra Power Glide dou
 
 **Q: Where was Blood Mountain recorded?**
 
-A: Blood Mountain was recorded at Doppler Studios in Atlanta, Georgia, and produced by Matt Bayles, who also produced Mastodon's previous album Leviathan (2004). The album was released on October 3, 2006 on Atlantic Records in the United States, debuting at number 28 on the US Billboard 200 — Mastodon's mainstream commercial breakthrough.
+A: Blood Mountain was recorded in Seattle, Washington — at Studio Litho and other Seattle studios — and produced by Matt Bayles, who also produced Mastodon's previous album Leviathan (2004). The album was released on September 12, 2006 on Reprise Records in the United States — Mastodon's major-label debut.
 
 ## Related Articles
 
@@ -117,4 +117,4 @@ A: Blood Mountain was recorded at Doppler Studios in Atlanta, Georgia, and produ
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

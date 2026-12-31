@@ -7,7 +7,7 @@
 **Band / Album:** Mastodon — *Hushed and Grim* (2021)
 **Genre:** Progressive Sludge Metal
 **Label:** Reprise Records
-**Studio:** Doppler Studios, Atlanta, Georgia
+**Studio:** West End Sound, Atlanta, Georgia
 **Producer:** David Bottrill
 
 ## Overview

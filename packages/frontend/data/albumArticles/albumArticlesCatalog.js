@@ -1276,7 +1276,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Explore the drum kit Brann Dailor played on Mastodon's Once More 'Round the Sun (2014) — the Billboard #6 album featuring High Road. Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and Brann's signature half-time groove approach.",
     "ogImage": "/images/albums/once-more-round-the-sun-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Nick Raskulinecz"
@@ -1300,7 +1300,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-winning Emperor of Sand (2017). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Iron Cobra single pedal, and the melodic single-kick approach behind progressive metal's most emotionally resonant album.",
     "ogImage": "/images/albums/emperor-of-sand-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Brendan O'Brien"
@@ -1322,9 +1322,9 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's mainstream breakthrough Blood Mountain (2006). Full breakdown of the Tama Starclassic Maple kit, Zildjian cymbals, Tama Iron Cobra Power Glide double pedal, and the fills-as-lead-instrument approach behind one of progressive metal's most inventive drummers.",
     "ogImage": "/images/albums/blood-mountain-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
-    "label": "Atlantic Records",
+    "label": "Reprise Records",
     "producer": "Matt Bayles"
   },
   "remission-drum-setup": {

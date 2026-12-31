@@ -18,6 +18,8 @@ No click tracks. No overdubs on rhythm tracks. No piecemeal recording. Every tak
 
 For the drum setup, this meant Haake stuck with the road-tested rig he already trusted rather than reaching for a heavily engineered studio-only configuration. He kept his long-standing Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals — the same two-independent-single-pedal Tama Speed Cobra setup he'd relied on since the obZen era — trusting the rig to deliver the raw, focused attack needed to lock in with four other musicians playing simultaneously in the same room.
 
+The album also brought the band its one Grammy nod: "Clockworks" was nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018), the band's only Grammy nomination to date; Mastodon's "Sultan's Curse" won.
+
 This breakdown covers every piece of gear Tomas used on *The Violent Sleep of Reason*, explores the production decisions that shaped the album's sound, and examines how the live-in-studio approach changed what was possible — and impossible — for the Atomic Clock.
 
 ## Gear Breakdown
@@ -77,6 +79,7 @@ For drummers studying the Meshuggah catalog, *The Violent Sleep of Reason* is es
 - Two independent Tama Speed Cobra single pedals — no double pedal, even under live-room pressure
 - Same touring-tested rig used for the studio session — reliability over one-off studio configurations
 - Recorded at Soundtrade Studios, Stockholm with producer Tue Madsen
+- "Clockworks" nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018) — Meshuggah's only Grammy nomination to date; Mastodon's "Sultan's Curse" won
 - Sonor SQ2 Heavy Beech carried over unchanged from the obZen/Koloss era
 - Heavy Beech shells — thicker construction for attack and projection under live-room pressure
 - Same 24" bass drum configuration as obZen era
@@ -107,6 +110,10 @@ A: Tomas Haake used his established Sabian HHX and AAX cymbal setup on The Viole
 
 A: Tomas Haake used two separate Tama Speed Cobra single pedals on The Violent Sleep of Reason — never a connected double pedal, consistent with his entire career approach. Each foot operates with complete mechanical independence, essential for the polyrhythmic patterns where his feet play different subdivisions simultaneously. The Speed Cobra's smooth, fast action held up under the sustained demands of a live-room recording session.
 
+**Q: Was The Violent Sleep of Reason nominated for a Grammy?**
+
+A: The album itself was not nominated, but its opening track was: "Clockworks" was nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018), the band's only Grammy nomination to date; Mastodon's "Sultan's Curse" won. The Recording Academy lists it as Meshuggah's only Grammy nomination to date.
+
 ## Related Articles
 
 - [What's In Tomas Haake's Polyrhythmic Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-tomas-haakes-kit)
@@ -124,4 +131,4 @@ A: Tomas Haake used two separate Tama Speed Cobra single pedals on The Violent S
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

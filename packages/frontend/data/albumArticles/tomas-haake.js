@@ -37,7 +37,7 @@ export const articles = {
         "Signature snare and Wincent sticks available",
         "Porter & Davies BC2 throne for tactile bass drum monitoring",
         "\"Bleed\" took 6 months of daily practice to play consistently live",
-        "Grammy-nominated with Meshuggah's \"Immutable\" (2023)"
+        "Grammy-nominated with Meshuggah for \"Clockworks\" (2018)"
       ]
     },
     "drumKit": {
@@ -264,7 +264,7 @@ export const articles = {
           "cymbals": "Sabian HHX/AAX (latest iterations)",
           "hardware": "Tama Speed Cobra, Porter & Davies BC2, Wincent sticks"
         },
-        "notes": "\"Violent Sleep\" recorded live in studio. \"Immutable\" earns Grammy nomination."
+        "notes": "\"Violent Sleep\" recorded live in studio; its track \"Clockworks\" earns a Grammy nomination (2018)."
       }
     ],
     "videos": [
@@ -1116,7 +1116,7 @@ export const articles = {
     },
     "evolution": {
       "title": "From obZen to Immutable: Tomas's Continuing Evolution",
-      "content": "obZen represented a peak moment for Tomas Haake and Meshuggah, but the journey didn't stop there. The album's influence extended far beyond the band, essentially creating the djent genre that would dominate progressive metal in the 2010s.\n\n**Immediate Impact:**\nFollowing obZen's release, \"Bleed\" became a phenomenon. YouTube filled with cover attempts (most unsuccessful), drum magazines featured analysis pieces, and a new generation of drummers began incorporating polyrhythmic concepts into their playing.\n\n**The Djent Generation:**\nBands like Periphery, Animals as Leaders, TesseracT, and dozens of others cite obZen as foundational to their sound. The combination of polyrhythmic precision, massive low-end, and technical drumming became a template that spawned an entire subgenre.\n\n**Subsequent Albums:**\n- **Koloss (2012)**: Heavier, more groove-focused, still polyrhythmic\n- **The Violent Sleep of Reason (2016)**: Recorded entirely live in studio — remarkable given the precision required\n- **Immutable (2022)**: Grammy-nominated, proving Meshuggah's continued relevance\n\n**Gear Evolution:**\nTomas transitioned from Sonor Designer Series to the SQ2 series, eventually receiving signature snare and hardware. He remains with Sabian cymbals and has developed a relationship with Porter & Davies thrones.\n\n**Teaching and Influence:**\nTomas has participated in numerous clinic tours and educational content, helping demystify polyrhythmic drumming. His approach — emphasizing feel and groove beneath the complexity — has influenced how the next generation approaches technical playing.",
+      "content": "obZen represented a peak moment for Tomas Haake and Meshuggah, but the journey didn't stop there. The album's influence extended far beyond the band, essentially creating the djent genre that would dominate progressive metal in the 2010s.\n\n**Immediate Impact:**\nFollowing obZen's release, \"Bleed\" became a phenomenon. YouTube filled with cover attempts (most unsuccessful), drum magazines featured analysis pieces, and a new generation of drummers began incorporating polyrhythmic concepts into their playing.\n\n**The Djent Generation:**\nBands like Periphery, Animals as Leaders, TesseracT, and dozens of others cite obZen as foundational to their sound. The combination of polyrhythmic precision, massive low-end, and technical drumming became a template that spawned an entire subgenre.\n\n**Subsequent Albums:**\n- **Koloss (2012)**: Heavier, more groove-focused, still polyrhythmic\n- **The Violent Sleep of Reason (2016)**: Recorded entirely live in studio — remarkable given the precision required; \"Clockworks\" Grammy-nominated, 2018\n- **Immutable (2022)**: Proving Meshuggah's continued relevance\n\n**Gear Evolution:**\nTomas transitioned from Sonor Designer Series to the SQ2 series, eventually receiving signature snare and hardware. He remains with Sabian cymbals and has developed a relationship with Porter & Davies thrones.\n\n**Teaching and Influence:**\nTomas has participated in numerous clinic tours and educational content, helping demystify polyrhythmic drumming. His approach — emphasizing feel and groove beneath the complexity — has influenced how the next generation approaches technical playing.",
       "thenVsNow": [
         {
           "category": "Kit",
@@ -1210,7 +1210,7 @@ export const articles = {
     "producer": "Meshuggah",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Koloss Drum Setup: Tomas Haake's Most Groove-Focused Meshuggah Performance (2012)",
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Koloss (2012). Discover the gear behind 'Do Not Look Down' — Haake's most-cited single groove — and how Koloss balanced extreme heaviness with refined polyrhythmic accessibility.",
@@ -1234,7 +1234,7 @@ export const articles = {
         "Haake transitioning from Sonor Designer Series to Sonor SQ2 during this period",
         "\"Do Not Look Down\" — most-cited single Haake groove from the Koloss sessions",
         "Sabian AAX / AA cymbals maintained from the obZen era",
-        "Grammy nomination for Best Metal Performance — continued relevance a decade after Nothing"
+        "Continued relevance a decade after Nothing"
       ]
     },
     "drumKit": {
@@ -1420,7 +1420,7 @@ export const articles = {
       },
       {
         "question": "Where does Koloss fit in Meshuggah's discography?",
-        "answer": "Koloss (2012) is Meshuggah's seventh studio album, sitting between obZen (2008) and The Violent Sleep of Reason (2016). It followed the experimental arc of the obZen/Catch 33 period with a deliberate return to riff-based, groove-heavy structures — a recalibration that made Meshuggah's polyrhythmic approach more immediately crushing. The album received a Grammy nomination for Best Metal Performance, confirming the band's continued relevance more than a decade after Nothing established the djent blueprint. For Tomas Haake, Koloss represents the groove-focused midpoint between obZen's technical peak and VSÖR's live-in-studio challenge."
+        "answer": "Koloss (2012) is Meshuggah's seventh studio album, sitting between obZen (2008) and The Violent Sleep of Reason (2016). It followed the experimental arc of the obZen/Catch 33 period with a deliberate return to riff-based, groove-heavy structures — a recalibration that made Meshuggah's polyrhythmic approach more immediately crushing. The album confirmed the band's continued relevance more than a decade after Nothing established the djent blueprint. For Tomas Haake, Koloss represents the groove-focused midpoint between obZen's technical peak and VSÖR's live-in-studio challenge."
       }
     ],
     "conclusion": {
@@ -1459,7 +1459,7 @@ export const articles = {
     "producer": "Meshuggah & Tue Madsen",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)",
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live-to-tape changed everything about this album's drum sound.",
@@ -1476,14 +1476,15 @@ export const articles = {
     "ogImage": "/images/albums/violent-sleep-of-reason-drums.webp",
     "intro": {
       "title": "Live-to-Tape: The Raw Power Behind The Violent Sleep of Reason",
-      "content": "Released on October 7, 2016, Meshuggah's eighth studio album *The Violent Sleep of Reason* arrived with a production story unlike anything in the band's catalog. After years of meticulously engineered studio recordings — and one entirely programmed album in *Catch 33* — Meshuggah made a radical decision: record the entire album live in the studio with all five members playing simultaneously.\n\nNo click tracks. No overdubs on rhythm tracks. No piecemeal recording. Every take captured the band performing together in real time, feeding off each other's energy the way a live performance demands. The result is the most viscerally immediate-sounding Meshuggah record since their early recordings — and the most demanding test of Tomas Haake's abilities to date.\n\nFor the drum setup, this meant Haake stuck with the road-tested rig he already trusted rather than reaching for a heavily engineered studio-only configuration. He kept his long-standing Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals — the same two-independent-single-pedal Tama Speed Cobra setup he'd relied on since the obZen era — trusting the rig to deliver the raw, focused attack needed to lock in with four other musicians playing simultaneously in the same room.\n\nThis breakdown covers every piece of gear Tomas used on *The Violent Sleep of Reason*, explores the production decisions that shaped the album's sound, and examines how the live-in-studio approach changed what was possible — and impossible — for the Atomic Clock.",
+      "content": "Released on October 7, 2016, Meshuggah's eighth studio album *The Violent Sleep of Reason* arrived with a production story unlike anything in the band's catalog. After years of meticulously engineered studio recordings — and one entirely programmed album in *Catch 33* — Meshuggah made a radical decision: record the entire album live in the studio with all five members playing simultaneously.\n\nNo click tracks. No overdubs on rhythm tracks. No piecemeal recording. Every take captured the band performing together in real time, feeding off each other's energy the way a live performance demands. The result is the most viscerally immediate-sounding Meshuggah record since their early recordings — and the most demanding test of Tomas Haake's abilities to date.\n\nFor the drum setup, this meant Haake stuck with the road-tested rig he already trusted rather than reaching for a heavily engineered studio-only configuration. He kept his long-standing Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals — the same two-independent-single-pedal Tama Speed Cobra setup he'd relied on since the obZen era — trusting the rig to deliver the raw, focused attack needed to lock in with four other musicians playing simultaneously in the same room.\n\nThe album also brought the band its one Grammy nod: \"Clockworks\" was nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018), the band's only Grammy nomination to date; Mastodon's \"Sultan's Curse\" won.\n\nThis breakdown covers every piece of gear Tomas used on *The Violent Sleep of Reason*, explores the production decisions that shaped the album's sound, and examines how the live-in-studio approach changed what was possible — and impossible — for the Atomic Clock.",
       "keyPoints": [
         "Entire album recorded live-to-tape — all five members simultaneously",
         "No click track on rhythm tracks — pure human locking-in",
         "Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals carried over unchanged from the obZen/Koloss era",
         "Two independent Tama Speed Cobra single pedals — no double pedal, even under live-room pressure",
         "Same touring-tested rig used for the studio session — reliability over one-off studio configurations",
-        "Recorded at Soundtrade Studios, Stockholm with producer Tue Madsen"
+        "Recorded at Soundtrade Studios, Stockholm with producer Tue Madsen",
+        "\"Clockworks\" nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018) — Meshuggah's only Grammy nomination to date; Mastodon's \"Sultan's Curse\" won"
       ]
     },
     "drumKit": {
@@ -1708,6 +1709,10 @@ export const articles = {
       {
         "question": "What pedals did Tomas Haake use on The Violent Sleep of Reason?",
         "answer": "Tomas Haake used two separate Tama Speed Cobra single pedals on The Violent Sleep of Reason — never a connected double pedal, consistent with his entire career approach. Each foot operates with complete mechanical independence, essential for the polyrhythmic patterns where his feet play different subdivisions simultaneously. The Speed Cobra's smooth, fast action held up under the sustained demands of a live-room recording session."
+      },
+      {
+        "question": "Was The Violent Sleep of Reason nominated for a Grammy?",
+        "answer": "The album itself was not nominated, but its opening track was: \"Clockworks\" was nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018), the band's only Grammy nomination to date; Mastodon's \"Sultan's Curse\" won. The Recording Academy lists it as Meshuggah's only Grammy nomination to date."
       }
     ],
     "conclusion": {
@@ -1750,7 +1755,7 @@ export const articles = {
     "producer": "Meshuggah & Tue Madsen",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Immutable Drum Setup: Tomas Haake's 2022 Sonor SQ2 Kit Breakdown",
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Immutable (2022). Discover the Sonor SQ2 Heavy Beech kit, two independent Tama Speed Cobra single pedals, Sabian HHX/AAX cymbals, and how COVID-delayed production shaped his most refined modern setup.",
@@ -1767,14 +1772,13 @@ export const articles = {
     "ogImage": "/images/albums/immutable-drums.webp",
     "intro": {
       "title": "Closing the Arc: Meshuggah's Most Refined Modern Setup",
-      "content": "Released on April 1, 2022 on Atomic Fire Records, Meshuggah's tenth studio album *Immutable* arrived after a six-year gap that included a global pandemic, a record-label change, and an extended period of settling into a road-tested rig for Tomas Haake. The COVID-enforced delay — originally scheduled for 2020 — gave the band, and Haake specifically, more time than any previous album cycle to finesse every detail of the recording setup.\n\nThe result is Meshuggah's most sonically precise modern album and the clearest snapshot of Tomas Haake's current drum rig. Where *The Violent Sleep of Reason* (2016) showcased a raw live-in-studio energy, *Immutable* returns to meticulous studio construction — with the same Sonor SQ2 Heavy Beech platform, Sabian HHX/AAX cymbals, and two independent Tama Speed Cobra single pedals that have defined Haake's sound since the obZen/Koloss era.\n\n*Immutable* earned Meshuggah a Grammy nomination for Best Metal Performance (\"The Abysmal Eye\"), their first since 2013. It also marked their debut on Atomic Fire Records after decades with Nuclear Blast. For drummers and gear enthusiasts, it represents the most current and authoritative reference point for Haake's kit — the present-day answer to \"what does Tomas Haake play?\"\n\nThis breakdown covers every piece of gear Tomas used on *Immutable*, how the pandemic refinement period shaped the setup, and why this album closes the Meshuggah studio arc with Haake's most settled configuration to date.",
+      "content": "Released on April 1, 2022 on Atomic Fire Records, Meshuggah's tenth studio album *Immutable* arrived after a six-year gap that included a global pandemic, a record-label change, and an extended period of settling into a road-tested rig for Tomas Haake. The COVID-enforced delay — originally scheduled for 2020 — gave the band, and Haake specifically, more time than any previous album cycle to finesse every detail of the recording setup.\n\nThe result is Meshuggah's most sonically precise modern album and the clearest snapshot of Tomas Haake's current drum rig. Where *The Violent Sleep of Reason* (2016) showcased a raw live-in-studio energy, *Immutable* returns to meticulous studio construction — with the same Sonor SQ2 Heavy Beech platform, Sabian HHX/AAX cymbals, and two independent Tama Speed Cobra single pedals that have defined Haake's sound since the obZen/Koloss era.\n\n*Immutable* marked their debut on Atomic Fire Records after decades with Nuclear Blast. For drummers and gear enthusiasts, it represents the most current and authoritative reference point for Haake's kit — the present-day answer to \"what does Tomas Haake play?\"\n\nThis breakdown covers every piece of gear Tomas used on *Immutable*, how the pandemic refinement period shaped the setup, and why this album closes the Meshuggah studio arc with Haake's most settled configuration to date.",
       "keyPoints": [
         "Recorded at Sweetspot Studios, Halmstad, Sweden with producer Tue Madsen",
         "COVID delay gave Haake extra time to further dial in an already-established rig",
         "Sonor SQ2 Heavy Beech — same platform carried forward from the obZen/Koloss/VSÖR eras",
         "Two independent Tama Speed Cobra single pedals maintained — still no double pedal",
-        "Sabian HHX/AAX cymbals, including his signature HHX Compression Hi-Hats",
-        "Grammy-nominated for Best Metal Performance (\"The Abysmal Eye\") in 2023"
+        "Sabian HHX/AAX cymbals, including his signature HHX Compression Hi-Hats"
       ]
     },
     "drumKit": {
@@ -1921,7 +1925,6 @@ export const articles = {
         "bpm": "100",
         "signature": "4/4 with extended polyrhythmic cycles",
         "highlights": [
-          "Grammy-nominated track — best Metal Performance 2023",
           "Slower tempo reveals the groove beneath the polyrhythm",
           "Extended rhythmic cycle before resolution",
           "K Custom Dark crash adds bloom to structural accent points"
@@ -1960,7 +1963,7 @@ export const articles = {
       },
       {
         "question": "What album is Immutable on and when was it released?",
-        "answer": "Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Atomic Fire Records — their first album on the label after decades with Nuclear Blast. The album was originally planned for release around 2020 but was delayed by the COVID-19 pandemic, which inadvertently gave Tomas Haake additional time to refine his drum setup and integrate new hardware. The album earned a Grammy nomination for Best Metal Performance for the track \"The Abysmal Eye\" at the 2023 Grammy Awards."
+        "answer": "Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Atomic Fire Records — their first album on the label after decades with Nuclear Blast. The album was originally planned for release around 2020 but was delayed by the COVID-19 pandemic, which inadvertently gave Tomas Haake additional time to refine his drum setup and integrate new hardware."
       }
     ],
     "conclusion": {

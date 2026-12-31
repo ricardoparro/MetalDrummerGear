@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/tomas-haake"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-31"
 ---
 
 # Tomas Haake — Drum Kit & Gear Setup
@@ -48,8 +48,8 @@ Haake's approach to drumming involves complex polyrhythmic patterns that create 
 - **2008** — Released "obZen" featuring "Bleed," one of the most challenging drum tracks ever recorded
 - **2012** — Released "Koloss," topping metal charts worldwide
 - **2016** — Released "The Violent Sleep of Reason," recorded live in studio
+- **2018** — Grammy nomination for "Clockworks" (Best Metal Performance, 60th Annual Grammy Awards)
 - **2022** — Released "Immutable," continuing Meshuggah's evolution
-- **2023** — Received Grammy nomination for "Immutable"
 
 ## Style & Influences
 
@@ -78,8 +78,8 @@ Tomas Haake's drumming style is defined by complex polyrhythmic patterns layered
 - **Catch Thirtythree** (2005, Nuclear Blast) — Experimental single track
 - **obZen** (2008, Nuclear Blast) — Contains legendary "Bleed"
 - **Koloss** (2012, Nuclear Blast) — Groove-focused evolution
-- **The Violent Sleep of Reason** (2016, Nuclear Blast) — Live-recorded intensity
-- **Immutable** (2022, Atomic Fire) — Grammy-nominated
+- **The Violent Sleep of Reason** (2016, Nuclear Blast) — Live-recorded intensity; "Clockworks" Grammy-nominated
+- **Immutable** (2022, Atomic Fire)
 
 **Tours:**
 
@@ -250,4 +250,4 @@ Dated brand-endorsement timeline: [Tomas Haake's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

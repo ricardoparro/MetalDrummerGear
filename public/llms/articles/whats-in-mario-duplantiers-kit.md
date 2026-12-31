@@ -89,7 +89,7 @@ The flying whales rise because Mario Duplantier carries them.
 - Visual artist who creates all Gojira artwork
 - Known for tribal-influenced progressive death metal drumming
 - Uses dual bass drums for visual and sonic impact
-- Grammy-nominated performances on "Amazonia" and "Fortitude"
+- Grammy-nominated performance on "Amazonia" (from Fortitude)
 - Bubinga shells provide exceptional density and projection
 - Dual bass drums for visual impact and independent resonance
 - Lower tuning for maximum weight while maintaining articulation
@@ -129,4 +129,4 @@ A: A Tama Starclassic Bubinga kit matching Duplantier's configuration currently 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

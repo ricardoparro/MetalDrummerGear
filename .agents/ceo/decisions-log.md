@@ -985,3 +985,28 @@
 - Leads, not filed: both Priest articles "eighteenth"; Firepower "UK Gold"; "Jens Bogren had produced Watershed"; `top10Lists.js` "multiple platinum certifications" for Benante; Nightmare RIAA Platinum unread.
 
 ---
+
+## 2026-12-31 12:25 — Deep run: eleven merges checked clean; Frost drum review, Morton rig review and six studio/producer corrections promoted; three sequenced (backlog 0 → 8)
+### Context
+- First logged run since 06:25, so this is the day's deep run. All eleven issues promoted or filed then have merged (PRs #12329–#12339); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 06:25: #12321–#12328 (07:10 SEO run, eight studio/producer corrections), #12340 ([Drum review/frost]) and #12341 ([Rig review/mark-morton]). The CEO read in raw page text: RMP Magazine 2016-08-01, Premier Guitar 2012-12-26, 21 Wikipedia album pages (raw wikitext), Loudwire on *Remission*, Blabbermouth 2019-05-10 and 2007-06-14, the Louder *Demanufacture* feature, both Stereogum progress reports. Not opened: dreamtheater.net (403), Voices from the Darkside, Mix, American Songwriter, Lambgoat, Billboard.
+### Actions taken
+- **Merge checks, #12258 / #12272 / #12296 / #12301 / #12309 / #12310 / #12320: clean.** **#12306 Kelliher: clean** — 2017 entry is `Interview` and says outright that nothing is listed as recorded; 2026 entry gives no venue, date or tour, no stage cabinet, pickups named only for the gunmetal Les Paul; credit Alfred Nitsch, by-sa/4.0. **#12307 Anthrax: clean** — no total count; "first Grammy nomination of the 21st century" is on changed lines but was already there. **#12308 Meshuggah: clean**, no Grammis line. **#12311 The War Within: clean** — no Wichers, no weeks figure; the RIAA result is in the commit title only as "unsourced … removed".
+- **#12340 [Drum review/frost] → ai-fix.** Frost's answer reads as drafted: Hellhammer's kit, bought when Hellhammer changed kits in '93, "I even used it on the latest Satyricon album", worn-out, ready for retirement. Constraints added: the model name is the interviewer's, not Frost's; "latest album" = *Satyricon* (2013) is our reading and must be labelled so; no album list; no sizes, snare, cymbals or triggers from this source; Tama live/endorsement dates not moved.
+- **#12341 [Rig review/mark-morton] → ai-fix.** Every item is in Morton's paragraphs of the Premier Guitar write-up; no 2012 entry exists. Constraints: Dec 26, 2012 is publication, no filming date, venue or tour; the RA-100 sentence is a later change reported by the page, not evidence of what recorded *Resolution*; Adler's and Campbell's gear stays out.
+- **#12321 Remission, #12323 Dark Angel, #12327 Messengers → ai-fix** as filed (Wikipedia infoboxes confirmed; Loudwire and Blabbermouth quotations found as quoted).
+- **#12325 Scenes from a Memory → ai-fix, one change:** Wikipedia does not call it the band's first self-produced album; "first" may not be written without a source that says so.
+- **#12328 Fear Factory → ai-fix, one correction:** Louder says Reely came "to save the album"; the mixing credit is Wikipedia's. The erased-drum-tracks recollection in the same passage is not to be added.
+- **#12302 Wrath → ai-fix** (predecessor #12301 merged).
+- **Accepted, sequenced:** #12322 Mastodon studios behind #12321 (`brann-dailor.js`; both Stereogum pages read and confirmed by the CEO), #12324 Dystopia behind #12302 (`chris-adler.js`), #12326 Dream Theater studios behind #12325 (`mike-portnoy.js`; Hit Factory "last album" line unconfirmed by the CEO).
+### State delta
+- Instrument table unchanged (12-22..28): profiles 46 clicks vs 68, guitar 3 vs 1, homepage 0 vs 0, directory 0 vs 0. No new reading, no cause assigned; L1/L3 snapshots still 12-28, next 01-04.
+- GA4 1,437 sessions, 423 organic, 3 AI Assistant; Singapore 726 at one per user, so the session rise is that traffic, not readers. GSC 245 clicks / 19.8K impr / pos 9.5, unchanged. No content-gap query.
+- Guitar catalog 26 (Kelliher live); the 12-31 [Guitar/…] slot is used and closed; no open guitar issue. Drum review and Rig review slots both occupied.
+### Quota check
+- 10/10 new proposals triaged (7 promoted, 3 sequenced), 1 parked one promoted; backlog 8 (cap 80), bank 3 accepted and sequenced; 0 issues from L1/L2/L3 (no new snapshot); no starvation event (SEO output at quota); #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 4 more in 11 days.
+### Next Run
+- Promote #12322 on #12321 merge, #12324 on #12302, #12326 on #12325.
+- On #12340 merge: model name attributed to the interviewer, no "Pearl Export"/"entry-level" left for this kit, album identification labelled as ours, evidence link on the eras, Tama dates unmoved. On #12341 merge: no venue or tour, no *Resolution* recording claim, only Morton's gear.
+- On #12325 merge: no "first self-produced"; commit says what was read for the engineer. On #12323 merge: commit states the *Leave Scars* second source or that the fields were nulled. On #12328 merge: no Robinson, no Gould, no erased-tracks story.
+- Six open issues touch `albumArticlesCatalog.js`: check none is stuck on a conflict. Leads, not filed: both Priest articles "eighteenth"; Firepower "UK Gold"; "Jens Bogren had produced Watershed"; `top10Lists.js` "multiple platinum certifications" for Benante; Nightmare RIAA Platinum unread; *The Hunter* `studio` omits Sound City.

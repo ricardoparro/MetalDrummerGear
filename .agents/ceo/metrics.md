@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 07:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 12:09 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 1,030 |
-| Sessions | 1,102 |
-| Page views | 1,357 |
-| Engagement rate | 36.12% |
-| Avg session (s) | 55 |
+| Active users | 1,366 |
+| Sessions | 1,437 |
+| Page views | 1,716 |
+| Engagement rate | 29.58% |
+| Avg session (s) | 45 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 74 | 66 |
+| / | 77 | 69 |
 | /drummers | 39 | 13 |
-| /drummer/gavin-harrison/cymbals | 14 | 14 |
+| /drummer/gavin-harrison/cymbals | 15 | 15 |
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
 | /articles/iowa-drum-setup | 12 | 4 |
+| /articles/and-justice-for-all-drum-setup | 10 | 7 |
 | /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
-| /articles/and-justice-for-all-drum-setup | 8 | 6 |
 | /articles/black-album-drum-setup | 7 | 7 |
 | /articles/distance-over-time-drum-setup | 7 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 671 | 668 |
-| Organic Search | 412 | 348 |
-| Unassigned | 30 | 28 |
+| Direct | 997 | 995 |
+| Organic Search | 423 | 357 |
+| Unassigned | 21 | 19 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 437 | 437 |
-| United States | 310 | 285 |
-| United Kingdom | 40 | 33 |
+| Singapore | 726 | 727 |
+| United States | 355 | 327 |
+| United Kingdom | 41 | 34 |
+| France | 26 | 23 |
 | Germany | 24 | 23 |
-| France | 23 | 21 |
 | Canada | 21 | 15 |
 | Italy | 17 | 14 |
-| Brazil | 15 | 15 |
+| Brazil | 16 | 16 |
 | Denmark | 15 | 5 |
-| Australia | 13 | 12 |
+| Australia | 14 | 13 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

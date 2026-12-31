@@ -72,7 +72,7 @@ For drummers working through the Meshuggah catalog in chronological order, *Kolo
 - Haake transitioning from Sonor Designer Series to Sonor SQ2 during this period
 - "Do Not Look Down" — most-cited single Haake groove from the Koloss sessions
 - Sabian AAX / AA cymbals maintained from the obZen era
-- Grammy nomination for Best Metal Performance — continued relevance a decade after Nothing
+- Continued relevance a decade after Nothing
 - Transitioning from Sonor Designer Series (obZen era) to Sonor SQ2 by this period
 - SQ2 offers professional custom-order shell specification — enhanced customization over Designer
 - Same 22x18 bass drum configuration maintained from obZen era
@@ -101,7 +101,7 @@ A: Koloss (2012) is an excellent starting point for studying Tomas Haake, partic
 
 **Q: Where does Koloss fit in Meshuggah's discography?**
 
-A: Koloss (2012) is Meshuggah's seventh studio album, sitting between obZen (2008) and The Violent Sleep of Reason (2016). It followed the experimental arc of the obZen/Catch 33 period with a deliberate return to riff-based, groove-heavy structures — a recalibration that made Meshuggah's polyrhythmic approach more immediately crushing. The album received a Grammy nomination for Best Metal Performance, confirming the band's continued relevance more than a decade after Nothing established the djent blueprint. For Tomas Haake, Koloss represents the groove-focused midpoint between obZen's technical peak and VSÖR's live-in-studio challenge.
+A: Koloss (2012) is Meshuggah's seventh studio album, sitting between obZen (2008) and The Violent Sleep of Reason (2016). It followed the experimental arc of the obZen/Catch 33 period with a deliberate return to riff-based, groove-heavy structures — a recalibration that made Meshuggah's polyrhythmic approach more immediately crushing. The album confirmed the band's continued relevance more than a decade after Nothing established the djent blueprint. For Tomas Haake, Koloss represents the groove-focused midpoint between obZen's technical peak and VSÖR's live-in-studio challenge.
 
 ## Related Articles
 
@@ -120,4 +120,4 @@ A: Koloss (2012) is Meshuggah's seventh studio album, sitting between obZen (200
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

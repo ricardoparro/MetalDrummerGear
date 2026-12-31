@@ -589,8 +589,8 @@ Haake's approach to drumming involves complex polyrhythmic patterns that create 
           { year: '2008', event: 'Released "obZen" featuring "Bleed," one of the most challenging drum tracks ever recorded' },
           { year: '2012', event: 'Released "Koloss," topping metal charts worldwide' },
           { year: '2016', event: 'Released "The Violent Sleep of Reason," recorded live in studio' },
-          { year: '2022', event: 'Released "Immutable," continuing Meshuggah\'s evolution' },
-          { year: '2023', event: 'Received Grammy nomination for "Immutable"' }
+          { year: '2018', event: 'Grammy nomination for "Clockworks" (Best Metal Performance, 60th Annual Grammy Awards)' },
+          { year: '2022', event: 'Released "Immutable," continuing Meshuggah\'s evolution' }
         ]
       },
       styleAndInfluences: {
@@ -619,8 +619,8 @@ Haake's approach to drumming involves complex polyrhythmic patterns that create 
           { name: 'Catch Thirtythree', year: 2005, label: 'Nuclear Blast', note: 'Experimental single track' },
           { name: 'obZen', year: 2008, label: 'Nuclear Blast', note: 'Contains legendary "Bleed"' },
           { name: 'Koloss', year: 2012, label: 'Nuclear Blast', note: 'Groove-focused evolution' },
-          { name: 'The Violent Sleep of Reason', year: 2016, label: 'Nuclear Blast', note: 'Live-recorded intensity' },
-          { name: 'Immutable', year: 2022, label: 'Atomic Fire', note: 'Grammy-nominated' }
+          { name: 'The Violent Sleep of Reason', year: 2016, label: 'Nuclear Blast', note: 'Live-recorded intensity; "Clockworks" Grammy-nominated' },
+          { name: 'Immutable', year: 2022, label: 'Atomic Fire' }
         ],
         tours: [
           { name: 'obZen World Tour', year: '2008-2009', note: 'Supporting the acclaimed album' },

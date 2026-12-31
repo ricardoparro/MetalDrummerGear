@@ -84,7 +84,7 @@ That's the Tomas Haake way: complexity in service of groove, technique in servic
 - Signature snare and Wincent sticks available
 - Porter & Davies BC2 throne for tactile bass drum monitoring
 - "Bleed" took 6 months of daily practice to play consistently live
-- Grammy-nominated with Meshuggah's "Immutable" (2023)
+- Grammy-nominated with Meshuggah for "Clockworks" (2018)
 - Single 24" bass drum — uses two separate single pedals
 - Heavy Beech variant for increased attack and projection
 - Configuration refined over 20+ years with Sonor
@@ -121,4 +121,4 @@ A: Tomas Haake's Sonor SQ2 Heavy Beech setup is a high-end custom instrument, wi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

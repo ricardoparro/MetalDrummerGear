@@ -16,7 +16,7 @@ Released on April 1, 2022 on Atomic Fire Records, Meshuggah's tenth studio album
 
 The result is Meshuggah's most sonically precise modern album and the clearest snapshot of Tomas Haake's current drum rig. Where *The Violent Sleep of Reason* (2016) showcased a raw live-in-studio energy, *Immutable* returns to meticulous studio construction — with the same Sonor SQ2 Heavy Beech platform, Sabian HHX/AAX cymbals, and two independent Tama Speed Cobra single pedals that have defined Haake's sound since the obZen/Koloss era.
 
-*Immutable* earned Meshuggah a Grammy nomination for Best Metal Performance ("The Abysmal Eye"), their first since 2013. It also marked their debut on Atomic Fire Records after decades with Nuclear Blast. For drummers and gear enthusiasts, it represents the most current and authoritative reference point for Haake's kit — the present-day answer to "what does Tomas Haake play?"
+*Immutable* marked their debut on Atomic Fire Records after decades with Nuclear Blast. For drummers and gear enthusiasts, it represents the most current and authoritative reference point for Haake's kit — the present-day answer to "what does Tomas Haake play?"
 
 This breakdown covers every piece of gear Tomas used on *Immutable*, how the pandemic refinement period shaped the setup, and why this album closes the Meshuggah studio arc with Haake's most settled configuration to date.
 
@@ -76,7 +76,6 @@ Tomas Haake on *Immutable*: the Atomic Clock, still running.
 - Sonor SQ2 Heavy Beech — same platform carried forward from the obZen/Koloss/VSÖR eras
 - Two independent Tama Speed Cobra single pedals maintained — still no double pedal
 - Sabian HHX/AAX cymbals, including his signature HHX Compression Hi-Hats
-- Grammy-nominated for Best Metal Performance ("The Abysmal Eye") in 2023
 - Heavy Beech shells deliver harder attack than standard-thickness shells
 - Same shell configuration as the VSÖR/Koloss/obZen era — refined, not replaced
 - Custom Matte Black finish — functional, not decorative
@@ -105,7 +104,7 @@ A: No — Immutable continues Haake's long-standing pedal philosophy. For his en
 
 **Q: What album is Immutable on and when was it released?**
 
-A: Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Atomic Fire Records — their first album on the label after decades with Nuclear Blast. The album was originally planned for release around 2020 but was delayed by the COVID-19 pandemic, which inadvertently gave Tomas Haake additional time to refine his drum setup and integrate new hardware. The album earned a Grammy nomination for Best Metal Performance for the track "The Abysmal Eye" at the 2023 Grammy Awards.
+A: Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Atomic Fire Records — their first album on the label after decades with Nuclear Blast. The album was originally planned for release around 2020 but was delayed by the COVID-19 pandemic, which inadvertently gave Tomas Haake additional time to refine his drum setup and integrate new hardware.
 
 ## Related Articles
 
@@ -123,4 +122,4 @@ A: Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Ato
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

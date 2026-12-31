@@ -11,7 +11,7 @@
 
 Raymond Herrera is the original drummer of Fear Factory, the Los Angeles industrial metal band he co-founded in 1990. Over nearly two decades — through landmark albums Demanufacture (1995), Obsolete (1998), and Digimortal (2001) — Herrera developed a drumming approach that became the template for industrial metal percussion: acoustic drums fused with electronic triggers to produce the mechanical, processed sound that defined Fear Factory's identity.
 
-Where most metal drummers of the early 1990s were playing purely acoustic setups, Herrera's hybrid kit blended the physical impact of acoustic drums with the sonic precision of triggered electronic samples. Every kick, snare, and tom could be routed through a module, allowing producer Ross Robinson and later Rhys Fulber to sculpt a drum sound that was simultaneously visceral and machine-like. The result — most audibly on Demanufacture's title track and "Replica" — is a drum sound that feels inhuman in its consistency while retaining the dynamic power of live performance.
+Where most metal drummers of the early 1990s were playing purely acoustic setups, Herrera's hybrid kit blended the physical impact of acoustic drums with the sonic precision of triggered electronic samples. Every kick, snare, and tom could be routed through a module, allowing the band's producers to sculpt a drum sound that was simultaneously visceral and machine-like. The result — most audibly on Demanufacture's title track and "Replica" — is a drum sound that feels inhuman in its consistency while retaining the dynamic power of live performance.
 
 His setup was centered on Tama Starclassic drums with extensive ddrum and Roland triggering throughout, Zildjian Z Custom cymbals chosen for their durability and cutting power, and DW 5000 Series double bass pedals that drove his machine-gun double-kick patterns. This article breaks down every component of that hybrid system and explains why each piece was essential to Fear Factory's defining sound.
 
@@ -36,7 +36,7 @@ The tom configuration — two rack toms and two floor toms, all triggered — co
 
 In Fear Factory's sonic environment — guitars processed through heavy distortion and industrial effects, low tuning creating massive mid-bass frequency density — the snare drum must cut through with explosive, defined authority. Herrera's Tama 14" x 6.5" Brass snare with integral trigger accomplishes this through two complementary mechanisms: the acoustic shell's crack on impact and the triggered sample reinforcing that crack with an electronically processed accent.
 
-The trigger on the snare was particularly critical to Fear Factory's production aesthetic. Producers Ross Robinson (Demanufacture) and Rhys Fulber (Obsolete) used the triggered snare signal to layer a processed, mechanical sample over the acoustic hit — the combination creating a snare sound that is simultaneously raw and robotic. Listeners hear the natural acoustic attack of Herrera hitting the head with his Pro-Mark 5A Oak Nylon Tip sticks, but beneath and around that attack is the electronically sculpted snap that made Fear Factory's drum sound immediately recognizable.
+The trigger on the snare was particularly critical to Fear Factory's production aesthetic. Fear Factory's producers used the triggered snare signal to layer a processed, mechanical sample over the acoustic hit — the combination creating a snare sound that is simultaneously raw and robotic. Listeners hear the natural acoustic attack of Herrera hitting the head with his Pro-Mark 5A Oak Nylon Tip sticks, but beneath and around that attack is the electronically sculpted snap that made Fear Factory's drum sound immediately recognizable.
 
 At the tempos of "Demanufacture" and "Replica," the snare fires at rates that would blur many setups. The 6.5" depth and steel shell combination keeps the response fast — shorter sustain, faster decay — ensuring each snare stroke articulates distinctly even in passages where Herrera's snare patterns interlock tightly with the kick drum grid.
 
@@ -52,7 +52,7 @@ For touring durability, the Z Custom's thick construction and machine-hammered s
 
 Raymond Herrera occupies a unique position in metal drumming history: the architect of the hybrid acoustic/electronic kit approach that gave industrial metal its defining drum sound. His Tama Starclassic setup — fully triggered with ddrum and Roland sensors — was not a gimmick or a crutch but a genuine innovation in how drums could be used in a metal context. The trigger system extended what his acoustic playing achieved by adding electronic precision to physical power, creating a dual-layer drum sound that was simultaneously human and machine.
 
-The legacy of that approach is measured in influence. The Demanufacture drum sound — produced with Ross Robinson and documented across tracks like "Replica," "Zero Signal," and the title track — became the reference point for industrial metal drummers in the mid-1990s and remains a benchmark today. Fear Factory's albums established that triggered drums in metal were not a compromise of acoustic authenticity but an expansion of sonic possibility.
+The legacy of that approach is measured in influence. The Demanufacture drum sound — documented across tracks like "Replica," "Zero Signal," and the title track — became the reference point for industrial metal drummers in the mid-1990s and remains a benchmark today. Fear Factory's albums established that triggered drums in metal were not a compromise of acoustic authenticity but an expansion of sonic possibility.
 
 His gear reflects this philosophy at every component:
 
@@ -95,7 +95,7 @@ A: Raymond Herrera played a Tama Starclassic drum kit, built around a double bas
 
 **Q: Does Raymond Herrera use electronic triggers?**
 
-A: Yes — electronic triggers were the defining feature of Raymond Herrera's drum setup and the most important element of Fear Factory's drum sound. He ran ddrum and Roland triggers on every drum: both kick drums, the snare, and all toms. Each trigger sends an electronic signal to a drum module on impact, which fires a processed sample layered over the acoustic drum sound. This hybrid approach — acoustic drums plus electronic samples simultaneously — produces the mechanical, industrial drum sound heard on Demanufacture, Obsolete, and Digimortal. Producers Ross Robinson and Rhys Fulber used the triggered signals extensively in Fear Factory's studio work to create drum sounds that matched the band's themes about machine dehumanization and industrial precision. The trigger system is not replacing Herrera's acoustic performance — it is amplifying its mechanical characteristics.
+A: Yes — electronic triggers were the defining feature of Raymond Herrera's drum setup and the most important element of Fear Factory's drum sound. He ran ddrum and Roland triggers on every drum: both kick drums, the snare, and all toms. Each trigger sends an electronic signal to a drum module on impact, which fires a processed sample layered over the acoustic drum sound. This hybrid approach — acoustic drums plus electronic samples simultaneously — produces the mechanical, industrial drum sound heard on Demanufacture, Obsolete, and Digimortal. Fear Factory's producers used the triggered signals extensively in Fear Factory's studio work to create drum sounds that matched the band's themes about machine dehumanization and industrial precision. The trigger system is not replacing Herrera's acoustic performance — it is amplifying its mechanical characteristics.
 
 **Q: What made Raymond Herrera's Fear Factory drum sound unique?**
 
@@ -124,4 +124,4 @@ A: Raymond Herrera played Zildjian Z Custom cymbals. His setup included Z Custom
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-08 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

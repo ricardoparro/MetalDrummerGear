@@ -8862,7 +8862,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Raymond Herrera's complete drum setup for Fear Factory — hybrid electronic/acoustic kit, triggers, double bass pedals, and the gear behind Demanufacture and Obsolete.",
     "ogImage": "/images/drummers/raymond-herrera.webp",
     "datePublished": "2026-06-19",
-    "dateModified": "2026-06-19",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "articleType": "drummer-kit",
     "band": "Fear Factory",
@@ -8889,10 +8889,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Raymond Herrera's drum gear on Fear Factory's Demanufacture (1995) — the album that defined industrial metal drumming. Tama Starclassic triggered kit, Zildjian Z Custom cymbals, DW 5000 Series pedals, and the machine-gun double bass behind 'Replica' and the title track.",
     "ogImage": "/images/drummers/raymond-herrera.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Colin Richardson & Rhys Fulber (after aborted initial sessions with Ross Robinson)"
+    "producer": "Colin Richardson, Rhys Fulber and Fear Factory"
   },
   "obsolete-drum-setup": {
     "moduleFile": "raymond-herrera",
@@ -8910,10 +8910,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Raymond Herrera's drum gear on Fear Factory's Obsolete (1998). Discover the Tama Starclassic triggered kit, Zildjian Z Custom cymbals, DW 5000 Series pedals, and how 'Edgecrusher' and 'Resurrection' were recorded.",
     "ogImage": "/images/drummers/raymond-herrera.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Rhys Fulber & Bill Gould"
+    "producer": "Fear Factory, Rhys Fulber and Greg Reely"
   },
   "digimortal-drum-setup": {
     "moduleFile": "raymond-herrera",
@@ -8931,7 +8931,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Raymond Herrera's drum gear on Fear Factory's Digimortal (2001) — the closing album of the band's unbroken 1995-2001 run before the 2002 split and 2003 reunion — Tama Starclassic triggered kit, heavier double-kick approach, and how 'Linchpin' and 'What Will Become?' were recorded.",
     "ogImage": "/images/drummers/raymond-herrera.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Rhys Fulber"

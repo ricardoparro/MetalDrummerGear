@@ -23636,3 +23636,57 @@ Source access: Recording Academy artist pages need the numeric id — Mastodon i
 3. Remaining unread Grammy claims, largest files first (`charlie-benante.js`, `dave-lombardo.js`, `joey-jordison.js`).
 4. Lamb of God studio sections (*Ashes*, *Sacrament*, *Resolution*) once #12301/#12302 are in.
 5. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap; McBrain gap row on 01-02.
+
+---
+
+## 2026-12-31 ~01:xx UTC run (bank-capped — 6 proposals filed: #12306–#12311)
+
+### Context
+Bank 31 open `seo-proposal` at start (14 founder-review holds, 3 umbrellas, #11721 parked, #11918 on `hold`, the rest `ai-fix` or sequenced) → 37 after filing. Metrics fresh (01:03 UTC). Thursday — no drum-chair sweep.
+
+### Guitar brief
+Followed. Chain: Javier Reyes and Misha Mansoor held at the portrait gate again (Commons search: no file or category for Reyes; only the band category for Mansoor). Lita Ford and Ola Englund held at the model gate again (bcrich.com sitemaps: 101 product URLs, none with "lita"/"ford"; solar-guitars.com: 353 + 65 product URLs, none with "englund"). Fallback 4 Bill Kelliher verified and filed as **#12306** `[Guitar/bill-kelliher]`: ESP LTD Sparrowhawk (espguitars.com spec table), two rig entries from Premier Guitar (2017 interview; 2026 rig rundown, Memphis), portrait by Alfred Nitsch, CC BY-SA 4.0 (Nova Rock 2017). The 2017 entry is `Interview`, not `Studio`: nothing in it says what was recorded on *Emperor of Sand*. Editorial seed, not measured demand. Catalog 25 → 26 if shipped; 4 more to reach 30 by 01-11.
+- The same four blocked leads will head the next brief. ESP does list JR-608/JR-208 for Reyes, so his only gap is a licensed photo. The fifth name in tomorrow's chain should be Brent Hinds via Epiphone (lead list in `guitar-brief.mjs` is not exhausted; no script change made).
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,133 `<loc>`, 0 `/llms/`, 24 guitar profiles. `/guitar/richard-z-kruspe` still 404 live at 01:05 (merged 12-30 08:31, after that day's deploy) — re-check after the 12-31 deploy. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- As Googlebot: `/`, `/drummer/nicko-mcbrain`, `/articles/black-clouds-and-silver-linings-drum-setup` 200 and self-canonical; JSON-LD blocks 3 / 3 / 4; one `<table>` on the drummer page.
+- GSC 7d: 245 clicks / 19,776 impr / 1.24% / pos 9.5. GA4: 1,016 sessions, 392 organic, 3 AI Assistant; Singapore 387 sessions at 386 users (direct).
+- Content-gap table: empty this refresh (the McBrain kit row is now 58 impr at 3.45%, above the 2% line). Nothing to file from it.
+- Instrument table now 12-22..28: drummer profiles 119 views (178 prior), 46 clicks (68 prior), 2,845 impressions; guitar 26 views (20 prior), 3 clicks (1 prior), 528 impressions; homepage 64 views (57 prior). Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). Core-review window 12-02..12-18 on file. Profile clicks fell again week on week; this table does not separate query mix from position, and the week includes 12-24..26. Cause not established; nothing filed from the alert.
+
+### This run's question: Grammy pass 3 (Anthrax, Meshuggah, Porcupine Tree, Shadows Fall, Dream Theater/Mangini)
+Read the Grammy lines in `charlie-benante.js`, `dave-lombardo.js`, `joey-jordison.js`, `tomas-haake.js`, `jason-bittner.js`, `matt-halpern.js`, `abe-cunningham.js`, `danny-carey.js`, `nick-menza.js`, `alex-bent.js`, `lars-ulrich.js`, `mike-mangini.js`, `dirk-verbeuren.js`, `gavin-harrison.js`, `jocke-wallgren.js`, `paul-bostaph.js`, `hellhammer.js`, `gene-hoglan.js` against every Best Metal Performance page 1990–2026 and the 2012–2013 Hard Rock/Metal pages.
+- **#12307 — Anthrax.** *Worship Music* "In the End", 54th/2012 → "I'm Alive", Best Hard Rock/Metal Performance, 55th/2013. *For All Kings* "Evil Twin", 59th/2017, "second consecutive" → no nomination (FAQ answer becomes No). Copies in the catalog and `extendedBios.js` 5517.
+- **#12308 — Meshuggah.** *Immutable* "The Abysmal Eye" 2023 and a *Koloss* nomination → neither exists. The one nomination is "Clockworks", 60th/2018 (Recording Academy artist page: "one Grammy nomination"), and the *Violent Sleep of Reason* article does not mention it. Copies in `extendedBios.js` 593/623 and four mirrors. Possible Grammis confusion not verified; no Grammis claim to be added.
+- **#12309 — Porcupine Tree.** *The Incident* surround nomination dated 2010 → 53rd, 2011. Two lines plus mirror.
+- **#12310 — Mangini.** "The Count of Tuscany" listed as a 2011 album track (it is on *Black Clouds & Silver Linings*, Portnoy); "earned Grammy nominations" → one.
+- **#12311 — Shadows Fall, *The War Within*.** Producer "Peter Wichers" at "Zing Studios" (13 mentions) → Zeuss and the band at Planet Z, Hadley (Blabbermouth 2004-06-02, Wikipedia); "#43" → No. 20 (Billboard chart history); "RIAA Gold" has no source (implementer checks the RIAA database, default removal); Grammy "47th (2005)" → 48th (2006); release September 14 → 21, 2004. Knock-on lines in the *Threads of Life* article.
+- Matched (no action): Slayer "Eyes of the Insane" win 49th and first win; Slipknot "Wait and Bleed" 43rd, "Left Behind" 44th, "My Plague" 45th, "Duality" (Best Hard Rock Performance, 47th), "Before I Forget" win 48th, "Psychosocial" 51st; Deftones "Elite" win 43rd; Periphery "The Price Is Wrong" 59th; Megadeth *Countdown* 35th (Nine Inch Nails won) and "We'll Be Back" 65th; Trivium "Betrayer" 61st (High on Fire won); Metallica "Better Than You" 41st; Tool "Schism" 44th and "Ænema" 40th; Shadows Fall "Redemption" 50th; August Burns Red "Invisible Enemy" 60th; Dream Theater "On the Backs of Angels" 54th; Porcupine Tree *Fear of a Blank Planet* surround nomination 50th; Amon Amarth and Mayhem lines are Grammis/Spellemannprisen and say so; Testament articles already answer No.
+- Already filed by others, skipped: Dream Theater "A Rite of Passage" / "The Dark Eternal Night" (#12305).
+- No gear strings touched in any of the five corrections.
+
+Source access: `https://www.grammy.com/awards/categories/best-surround-sound-album/<year>/` and `best-hard-rock-performance/2005/` fetch; `best-metal-performance/1994` returns 404. Meshuggah artist page is `https://www.grammy.com/artists/meshuggah/189126`. Billboard `…/artist/shadows-fall/chart-history/tlp/` fetches. riaa.com Gold & Platinum search was not attempted from the runner.
+
+### Leads, not filed
+- **Periphery** (`matt-halpern.js` 529, 692): "the first Grammy nomination for any djent-identified artist" — unsourced superlative; not checked.
+- **Tool** (`danny-carey.js` 35, 39): "Four Grammy Awards" / "Four-time Grammy Award winner with Tool" — three band wins are on the metal pages (40th, 44th, 62nd); the fourth is Best Recording Package (49th), which goes to the art director. Wording, not a wrong count; needs the Recording Academy artist page.
+- **Anthrax** (`top10Lists.js` 812): "multiple platinum certifications" — not checked.
+- **Slipknot** (`joey-jordison.js`): *Vol. 3* "No. 5 UK" and "Platinum", *All Hope Is Gone* "certified Gold within months" — not checked this run (#12260 covered other Slipknot chart lines).
+- **Shadows Fall**: *The Art of Balance* and *Retribution* chart and credit lines in `jason-bittner.js` — not read. The wrong producer in *The War Within* suggests the file's other production sections need a pass.
+- **Lamb of God studios** (*Ashes of the Wake*, *Sacrament*, *Resolution*) — still waiting on #12301/#12302.
+- Not yet read for Grammy claims: `matt-greiner.js` beyond the 60th line (covered by #12200), `ray-luzier.js` (covered by #12277), `nicko-mcbrain.js` rest, `scott-travis.js` rest.
+- Carried, untouched: *Fear of a Blank Planet* studio/producer; Motörhead *Bad Magic* UK 10 / *We Are Motörhead*; *A Matter of Life and Death* US wording; *WANYK* "22 years"; `the-rev.js` other objects; `arin-ilejay.js` *Hail to the King* country list; *The Incident* 23/25 (Wikipedia: "top 25 on both"); *Vengeance Falls* US; Studio 606 date; *In the Court of the Dragon* window; *De Mysteriis* and *In Sorte Diaboli* release days; *We've Come for You All* charts; *Altars* / *Blessed* credits; *Bastards* release day and Taylor's exit; Children of Bodom release days; Black Sabbath debut session date and tape format; *Paranoid* Island Studios; Number of the Beast header and Burr gear; Satyricon 2022 release; McBrain tenure line (`top10Lists.js` ~3180); Behemoth 2025 drum credits and *Demigod* studio; `bands` arrays for Talley, Roddy, Herrera and Priester; Opeth co-producer and "first" claims.
+
+### Open proposals waiting on CEO triage
+- #12306 — `[Guitar/bill-kelliher]`, filed this run.
+- #12307–#12311 — filed this run. #12307 touches `charlie-benante.js`; #12311 touches `jason-bittner.js`; #12309 follows #12273 in `gavin-harrison.js` if that is still open; #12310 is independent of #12305 (different file).
+- #12295–#12302, #12271, #12272, #12257, #12258 — filed 12-30; see labels for CEO state. #12305 filed by another agent.
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged
+
+### Next run
+1. Guitar brief: paused for the rest of 12-31 UTC (daily limit; #12306 open).
+2. Producer and studio credits are the next unaudited field: start with the rest of `jason-bittner.js`, then sample ten other articles' `producer`/`studio` fields against Wikipedia infoboxes and a Blabbermouth report.
+3. Lamb of God studio sections once #12301/#12302 are in.
+4. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap after the 12-31 deploy.
+5. Instrument table: profile clicks 68 → 46. On the next refresh, compare the same name-plus-kit rows in the discovery list (McBrain, Menza, Adler, Casagrande) for position before reading anything into the total.

@@ -11,7 +11,7 @@
 
 Mikkey Dee holds one of the longest unbroken tenures in metal drumming history: 23 years as Motörhead's drummer, from Bastards (1993) to Lemmy Kilmister's death in December 2015. In that time he appeared on eleven studio albums, toured relentlessly across every major market, and became the sonic engine behind what many consider the definitive version of Motörhead's classic lineup.
 
-His gear evolution spans three phases: a King Diamond apprenticeship that built professional discipline with no fixed drum brand, a long Motörhead era on Tama drums that reached its climax with the Grammy-winning Bad Magic (2015) after a 2012 switch to Sonor, and an ongoing Scorpions chapter that continues today. Paiste cymbals, unbroken since 1987, and Evans heads for the final decade — the progression is steady rather than dramatic, reflecting a drummer who found what worked and refined rather than reinvented.
+His gear evolution spans three phases: a King Diamond apprenticeship that built professional discipline with no fixed drum brand, a long Motörhead era on Tama drums that reached its climax with Bad Magic (2015) after a 2012 switch to Sonor, and an ongoing Scorpions chapter that continues today. Paiste cymbals, unbroken since 1987, and Evans heads for the final decade — the progression is steady rather than dramatic, reflecting a drummer who found what worked and refined rather than reinvented.
 
 What makes Dee's evolution significant is not radical change but extraordinary consistency maintained across four decades of professional touring. Every upgrade was driven by the demands of an ever-larger stage, not by fashion or endorsement convenience.
 
@@ -46,7 +46,7 @@ The Tama steel snare's deep, walloping crack became Dee's signature sound across
 
 In 2012, with Kiss of Death (2006), Motörizer (2008), The Wörld Is Yours (2010), and Aftershock (2013) behind him and Motörhead's stages larger than ever, Dee signed with Sonor, switching to a Sonor SQ2 kit and releasing a Mikkey Dee Signature Snare as part of the deal. Evans heads — G2 on toms, EMAD on kick — had already replaced Remo in 2004 for warmer resonance and focused low-end at arena volumes. The Wincent Mikkey Dee signature sticks reflected his consolidated status as one of hard rock's most recognised drummers.
 
-Bad Magic (2015) won a Grammy Award for Best Metal Performance for "Thunder & Lightning" — Motörhead's first and only Grammy. Lemmy Kilmister died on December 28, 2015, 23 days after receiving his cancer diagnosis. Motörhead disbanded. Dee's 23-year tenure — the longest in the band's history — ended.
+Lemmy Kilmister died on December 28, 2015, 23 days after receiving his cancer diagnosis. Motörhead disbanded. Dee's 23-year tenure — the longest in the band's history — ended.
 
 *Albums:* [Bastards (1993) drum setup](/articles/bastards-drum-setup) · We Are Motörhead (2000) · [Kiss of Death (2006) drum setup](/articles/kiss-of-death-drum-setup) · [Bad Magic (2015) drum setup](/articles/bad-magic-drum-setup)
 
@@ -78,7 +78,7 @@ Mikkey Dee played a Tama steel snare in 14"×6.5" throughout the early Motörhea
 Mikkey Dee has played Paiste Signature Series cymbals throughout his entire career — an endorsement unbroken since 1987, through King Diamond, the full Motörhead era, and his current Scorpions tenure. The configuration expanded from a King Diamond-era 14"/16"/18"/20" setup to a broader 14"/17"/18"/21"/19" configuration from 2012 onward to fill larger arena and festival stages.
 
 **Q: Did Motörhead ever win a Grammy?**
-Yes — Bad Magic (2015) won the Grammy Award for Best Metal Performance for the track "Thunder & Lightning." It was Motörhead's first and only Grammy. Lemmy Kilmister died on December 28, 2015, just weeks after the award was announced. Mikkey Dee was the drummer on Bad Magic — making him part of the band's only Grammy-winning recording in their entire 40-year career.
+Yes — Motörhead's one Grammy win was Best Metal Performance for "Whiplash" at the 47th Grammy Awards (2005). Bad Magic (2015) and "Thunder & Lightning" were not nominated; "Heartbreaker," from Aftershock, was nominated in 2015.
 
 **Q: What band is Mikkey Dee in now?**
 Since Motörhead's dissolution following Lemmy Kilmister's death in December 2015, Mikkey Dee has been the drummer for Scorpions. He joined in 2016 and appeared on Rock Believer (2022) — his first full studio album with the band. He continues to tour with Scorpions on their ongoing world tour schedule.
@@ -136,7 +136,7 @@ Since Motörhead's dissolution following Lemmy Kilmister's death in December 201
 - [Mikkey Dee drummer profile](/drummer/mikkey-dee) — Career overview, technique, and complete gear breakdown
 - [Bastards drum setup](/articles/bastards-drum-setup) — Dee's Motörhead debut; Tama Artstar II/Swingstar era begins
 - [Kiss of Death drum setup](/articles/kiss-of-death-drum-setup) — Late Tama era, final years before the 2012 Sonor switch
-- [Bad Magic drum setup](/articles/bad-magic-drum-setup) — Final Motörhead album; Grammy winner; Sonor SQ2 at its most refined
+- [Bad Magic drum setup](/articles/bad-magic-drum-setup) — Final Motörhead album; Sonor SQ2 at its most refined
 
 **Source:** https://metalforge.io/drummers/mikkey-dee/evolution
 

@@ -39,7 +39,7 @@ export const articles = {
       "keyPoints": [
         "Motörhead's longest-serving drummer: 23 years (1992-2015)",
         "Replaced the legendary Phil \"Philthy Animal\" Taylor",
-        "Grammy winner: Best Metal Performance 2004 (Whiplash)",
+        "Grammy winner: Best Metal Performance 2005 (Whiplash)",
         "Recorded 12 studio albums with Motörhead",
         "Joined Scorpions in 2016 — still touring at 62",
         "Previous work with King Diamond showcased technical range"
@@ -193,7 +193,7 @@ export const articles = {
           "event": "\"Overnight Sensation\" — commercial resurgence for Motörhead"
         },
         {
-          "year": "2004",
+          "year": "2005",
           "event": "Won Grammy for \"Whiplash\" (Best Metal Performance)"
         },
         {
@@ -2884,7 +2884,7 @@ export const articles = {
     "producer": "Cameron Webb",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bad Magic Drum Setup: Mikkey Dee's Gear on Motörhead's Final Album",
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Bad Magic (2015) — the band's final studio album, released four months before Lemmy Kilmister's death. Complete breakdown of the Sonor SQ2 kit, Paiste Signature cymbals, and the closing chapter of a 23-year partnership.",
@@ -2896,18 +2896,16 @@ export const articles = {
       "motorhead final album drummer",
       "bad magic 2015 drums",
       "mikkey dee sonor",
-      "mikkey dee paiste",
-      "thunder and lightning grammy"
+      "mikkey dee paiste"
     ],
     "ogImage": "/images/albums/bad-magic-drums.webp",
     "intro": {
       "title": "The Final Statement: Mikkey Dee's Last Studio Album With Motörhead",
-      "content": "Released on August 28, 2015, *Bad Magic* is Motörhead's twenty-second and final studio album of new material — the closing chapter of Mikkey Dee's 23-year run behind the kit for rock's loudest band. Lemmy Kilmister died on December 28, 2015, just four months after the album reached shelves, making *Bad Magic* the definitive answer to one of the most-asked questions in hard rock history: what was Motörhead's last album?\n\nRecorded at NRG Studios in North Hollywood with longtime producer Cameron Webb — who had shaped the band's sound since *Kiss of Death* (2006) — *Bad Magic* found Motörhead writing and tracking material with unusual immediacy. Dee later described the sessions as more live-feeling than prior records: the band worked out arrangements and captured takes close together, rather than laboring over parts in isolation.\n\nThe album carried real commercial weight for a band 40 years into its career, charting at UK #10 and debuting on the Billboard 200 in the US. \"Thunder & Lightning\" became closely associated with a Grammy Award for Best Metal Performance — recognition that arrived only weeks before Lemmy's passing and closed out the Dee/Motörhead partnership on its highest note.\n\nThis article breaks down the Sonor SQ2 kit, Paiste Signature cymbals, and Vic Firth signature sticks that powered Dee's performance on Motörhead's swan song — the gear behind the final entry in one of metal's most storied drummer/band relationships.",
+      "content": "Released on August 28, 2015, *Bad Magic* is Motörhead's twenty-second and final studio album of new material — the closing chapter of Mikkey Dee's 23-year run behind the kit for rock's loudest band. Lemmy Kilmister died on December 28, 2015, just four months after the album reached shelves, making *Bad Magic* the definitive answer to one of the most-asked questions in hard rock history: what was Motörhead's last album?\n\nRecorded at NRG Studios in North Hollywood with longtime producer Cameron Webb — who had shaped the band's sound since *Kiss of Death* (2006) — *Bad Magic* found Motörhead writing and tracking material with unusual immediacy. Dee later described the sessions as more live-feeling than prior records: the band worked out arrangements and captured takes close together, rather than laboring over parts in isolation.\n\nThe album carried real commercial weight for a band 40 years into its career, charting at UK #10 and debuting on the Billboard 200 in the US.\n\nThis article breaks down the Sonor SQ2 kit, Paiste Signature cymbals, and Vic Firth signature sticks that powered Dee's performance on Motörhead's swan song — the gear behind the final entry in one of metal's most storied drummer/band relationships.",
       "keyPoints": [
         "Motörhead's twenty-second and final studio album, released August 28, 2015",
         "Lemmy Kilmister died December 28, 2015 — four months after release",
-        "Closes Mikkey Dee's 23-year Motörhead tenure, which began on *Bastards* (1993)",
-        "\"Thunder & Lightning\" — closely tied to a Best Metal Performance Grammy recognition for the band"
+        "Closes Mikkey Dee's 23-year Motörhead tenure, which began on *Bastards* (1993)"
       ]
     },
     "drumKit": {
@@ -3052,7 +3050,7 @@ export const articles = {
         "bpm": "165",
         "signature": "4/4",
         "highlights": [
-          "One of the album's fastest, most aggressive tracks — became closely associated with the band's Grammy recognition",
+          "One of the album's fastest, most aggressive tracks",
           "Sustained double-time hi-hat work throughout the verses",
           "Crash accents land exactly on the vocal hook for maximum impact",
           "Demonstrates Dee's ability to maintain full power at high tempo late in his career"
@@ -3083,7 +3081,7 @@ export const articles = {
       },
       {
         "question": "Did Motörhead win a Grammy for Bad Magic?",
-        "answer": "\"Thunder & Lightning,\" from *Bad Magic*, is closely associated with a Grammy Award for Best Metal Performance recognition for Motörhead — a distinction that arrived only weeks before Lemmy Kilmister's death on December 28, 2015. It capped a 23-year run for Mikkey Dee behind the kit with the band's biggest single moment of mainstream recognition, closing out the Bastards-to-Bad Magic arc on its highest note."
+        "answer": "No. \"Thunder & Lightning\" and *Bad Magic* were not nominated. Motörhead's one Grammy win was Best Metal Performance for \"Whiplash\" at the 47th Grammy Awards (2005); \"Heartbreaker,\" from *Aftershock*, was nominated in 2015."
       },
       {
         "question": "How did Mikkey Dee's gear change between Bastards (1993) and Bad Magic (2015)?",
@@ -3195,7 +3193,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-01",
-          "dateModified": "2026-07-01"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -3299,7 +3297,7 @@ export const articles = {
               "name": "Did Motörhead win a Grammy for Bad Magic?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "\"Thunder & Lightning\" from Bad Magic is closely associated with a Grammy Award for Best Metal Performance recognition for Motörhead, arriving weeks before Lemmy Kilmister's death."
+                "text": "No. \"Thunder & Lightning\" and Bad Magic were not nominated. Motörhead's one Grammy win was Best Metal Performance for \"Whiplash\" at the 47th Grammy Awards (2005); \"Heartbreaker,\" from Aftershock, was nominated in 2015."
               }
             },
             {
@@ -4852,7 +4850,7 @@ export const articles = {
     "ogImage": "/images/albums/aftershock-drums.webp",
     "intro": {
       "title": "The Gear Turning Point: A New Signature Snare and a Grammy Nomination",
-      "content": "Released October 18, 2013 in Germany, October 21 across the rest of Europe, and October 22 in North America and worldwide, *Aftershock* is Motörhead's twenty-first studio album — and, for Mikkey Dee, the record where his gear made its most significant shift since the 2006 switch from Tama to Sonor SQ2. Cameron Webb returned for his fifth consecutive Motörhead production, again anchored at NRG Studios in Hollywood, with additional sessions at Sound Factory, Sunset Sound, and Maple Studios.\n\n*Aftershock* marked the fourth album released under the UDR GmbH / Motörhead Music partnership, this time distributed by ADA rather than EMI Label Services — a further label transition following *The Wörld Is Yours* (2010). Commercially, it delivered the band's best-ever US chart performance: *Aftershock* debuted at #22 on the Billboard 200 on first-week sales of roughly 11,000 copies, Motörhead's highest Billboard 200 position to date, alongside #3 on the Top Hard Rock Albums chart and top-five debuts in Germany and Finland. The album was later certified Gold in Germany.\n\nCritically, *Aftershock* was among the best-reviewed Motörhead records of the band's later years — New Noise Magazine's Brandon Ringo called it the best Motörhead album in twenty years, and Mojo's Phil Alexander singled out \"End of Time,\" \"Death Machine,\" and \"Queen of the Damned\" as evidence that \"you will not hear a louder, more defiant rock 'n' roll album this year.\" The album's biggest recognition arrived a year later: \"Heartbreaker\" earned Motörhead a nomination for Best Metal Performance at the 57th Annual Grammy Awards (February 8, 2015), losing to Tenacious D's cover of Dio's \"The Last in Line\" — but marking the band's first Grammy nomination since *Inferno*'s follow-up era, and a genuine mainstream recognition for a band 36 years into its recording career.\n\nFor Mikkey Dee, *Aftershock* is the pivot point of his late-career gear story. One year after Sonor released his own signature birch snare, he brought it into the studio for these sessions, retiring the plain steel SQ2 snare he'd used since *Kiss of Death* — while his Paiste Signature Series cymbal setup, an endorsement dating back to 1987, expanded to a fuller configuration that would carry, unchanged, into *Bad Magic* two years later. This article breaks down that gear shift in full.",
+      "content": "Released October 18, 2013 in Germany, October 21 across the rest of Europe, and October 22 in North America and worldwide, *Aftershock* is Motörhead's twenty-first studio album — and, for Mikkey Dee, the record where his gear made its most significant shift since the 2006 switch from Tama to Sonor SQ2. Cameron Webb returned for his fifth consecutive Motörhead production, again anchored at NRG Studios in Hollywood, with additional sessions at Sound Factory, Sunset Sound, and Maple Studios.\n\n*Aftershock* marked the fourth album released under the UDR GmbH / Motörhead Music partnership, this time distributed by ADA rather than EMI Label Services — a further label transition following *The Wörld Is Yours* (2010). Commercially, it delivered the band's best-ever US chart performance: *Aftershock* debuted at #22 on the Billboard 200 on first-week sales of roughly 11,000 copies, Motörhead's highest Billboard 200 position to date, alongside #3 on the Top Hard Rock Albums chart and top-five debuts in Germany and Finland. The album was later certified Gold in Germany.\n\nCritically, *Aftershock* was among the best-reviewed Motörhead records of the band's later years — New Noise Magazine's Brandon Ringo called it the best Motörhead album in twenty years, and Mojo's Phil Alexander singled out \"End of Time,\" \"Death Machine,\" and \"Queen of the Damned\" as evidence that \"you will not hear a louder, more defiant rock 'n' roll album this year.\" The album's biggest recognition arrived a year later: \"Heartbreaker\" earned Motörhead a nomination for Best Metal Performance at the 57th Annual Grammy Awards (February 8, 2015), losing to Tenacious D's cover of Dio's \"The Last in Line\" — but marking the band's first Grammy nomination since the 2005 win for \"Whiplash\", and a genuine mainstream recognition for a band 36 years into its recording career.\n\nFor Mikkey Dee, *Aftershock* is the pivot point of his late-career gear story. One year after Sonor released his own signature birch snare, he brought it into the studio for these sessions, retiring the plain steel SQ2 snare he'd used since *Kiss of Death* — while his Paiste Signature Series cymbal setup, an endorsement dating back to 1987, expanded to a fuller configuration that would carry, unchanged, into *Bad Magic* two years later. This article breaks down that gear shift in full.",
       "keyPoints": [
         "Motörhead's twenty-first studio album, released October 18–22, 2013 across territories",
         "Debuted at #22 on the Billboard 200 — Motörhead's highest US chart position to date",

@@ -3944,7 +3944,7 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
           { year: '1992', event: 'Joined Motörhead, replacing Phil "Philthy Animal" Taylor' },
           { year: '1994', event: 'First Motörhead album: "Bastards"' },
           { year: '1996', event: 'Released "Overnight Sensation," commercial success' },
-          { year: '2004', event: 'Won Grammy for "Whiplash" (Best Metal Performance)' },
+          { year: '2005', event: 'Won Grammy for "Whiplash" (Best Metal Performance)' },
           { year: '2008', event: 'Released "Motörizer," continuing Motörhead\'s consistency' },
           { year: '2015', event: 'Released "Bad Magic," Motörhead\'s final album; Lemmy passed away' },
           { year: '2016', event: 'Joined Scorpions, replacing James Kottak' },
@@ -4007,7 +4007,7 @@ Dee's powerful, hard-hitting style perfectly complemented Lemmy's raw, loud appr
         title: 'Trivia & Notes',
         items: [
           'Was with Motörhead for 23 years—longer than any other drummer',
-          'Won a Grammy with Motörhead for "Whiplash" (2004)',
+          'Won a Grammy with Motörhead for "Whiplash" (2005)',
           'Born in Sweden to a Greek immigrant father',
           'Lemmy specifically requested Mikkey Dee after hearing his King Diamond work',
           'Known for his blistering drum solos during Motörhead shows',

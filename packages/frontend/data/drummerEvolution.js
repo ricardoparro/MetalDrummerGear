@@ -7303,7 +7303,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2004–2015',
         startYear: 2004,
         endYear: 2015,
-        description: 'The final and most refined chapter of Mikkey Dee\'s Motörhead tenure. Kiss of Death (2006), Motörizer (2008), The Wörld Is Yours (2010), Aftershock (2013), and Bad Magic (2015) documented the band in full command of their identity — older, louder, and more themselves than ever. Dee\'s setup reached its most polished form during this period: continued Sonor SQ2 and Paiste Signature endorsements — including his own Sonor signature snare, released in 2012 — a full Evans head partnership, and the expanded cymbal configuration needed to fill increasingly large arenas and festival stages. Bad Magic won a Grammy for Best Metal Performance ("Thunder & Lightning") — Motörhead\'s only Grammy, awarded weeks before Lemmy\'s death on December 28, 2015.',
+        description: 'The final and most refined chapter of Mikkey Dee\'s Motörhead tenure. Kiss of Death (2006), Motörizer (2008), The Wörld Is Yours (2010), Aftershock (2013), and Bad Magic (2015) documented the band in full command of their identity — older, louder, and more themselves than ever. Dee\'s setup reached its most polished form during this period: continued Sonor SQ2 and Paiste Signature endorsements — including his own Sonor signature snare, released in 2012 — a full Evans head partnership, and the expanded cymbal configuration needed to fill increasingly large arenas and festival stages.',
         albums: ['Kiss of Death (2006)', 'Motörizer (2008)', 'The Wörld Is Yours (2010)', 'Aftershock (2013)', 'Bad Magic (2015)'],
         tours: ['Motörhead world tours 2004–2015', 'Download, Wacken, Hellfest headline slots', 'Final Motörhead touring cycle 2015'],
         image: null,
@@ -7359,7 +7359,7 @@ export const DRUMMER_EVOLUTION = {
           'DW 5000 Series double pedal adopted',
           'Wincent Mikkey Dee signature sticks launched',
           'Expanded cymbal setup for arena and festival stages',
-          'Bad Magic (2015) — Grammy winner ("Thunder & Lightning") — Motörhead\'s only Grammy',
+          'Bad Magic (2015) — Motörhead\'s final studio album',
           'Lemmy Kilmister dies December 28, 2015 — Motörhead disbands; 23-year tenure ends',
         ],
 

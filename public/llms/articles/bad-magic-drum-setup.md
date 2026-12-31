@@ -16,7 +16,7 @@ Released on August 28, 2015, *Bad Magic* is Motörhead's twenty-second and final
 
 Recorded at NRG Studios in North Hollywood with longtime producer Cameron Webb — who had shaped the band's sound since *Kiss of Death* (2006) — *Bad Magic* found Motörhead writing and tracking material with unusual immediacy. Dee later described the sessions as more live-feeling than prior records: the band worked out arrangements and captured takes close together, rather than laboring over parts in isolation.
 
-The album carried real commercial weight for a band 40 years into its career, charting at UK #10 and debuting on the Billboard 200 in the US. "Thunder & Lightning" became closely associated with a Grammy Award for Best Metal Performance — recognition that arrived only weeks before Lemmy's passing and closed out the Dee/Motörhead partnership on its highest note.
+The album carried real commercial weight for a band 40 years into its career, charting at UK #10 and debuting on the Billboard 200 in the US.
 
 This article breaks down the Sonor SQ2 kit, Paiste Signature cymbals, and Vic Firth signature sticks that powered Dee's performance on Motörhead's swan song — the gear behind the final entry in one of metal's most storied drummer/band relationships.
 
@@ -77,7 +77,6 @@ With [*The Wörld Is Yours*](/articles/the-world-is-yours-drum-setup) (2010) and
 - Motörhead's twenty-second and final studio album, released August 28, 2015
 - Lemmy Kilmister died December 28, 2015 — four months after release
 - Closes Mikkey Dee's 23-year Motörhead tenure, which began on *Bastards* (1993)
-- "Thunder & Lightning" — closely tied to a Best Metal Performance Grammy recognition for the band
 - Sonor SQ2 remained Dee's kit throughout the late-Motörhead era — a setup he switched to from Tama in 2006
 - 22" x 18" bass drum kept the same focused punch as his 1993 Tama setup
 - Added 8" rack tom gave more fill options on the band's final record
@@ -97,7 +96,7 @@ A: On *Bad Magic* (2015), Mikkey Dee used a Sonor SQ2 kit with a 22" x 18" bass 
 
 **Q: Did Motörhead win a Grammy for Bad Magic?**
 
-A: "Thunder & Lightning," from *Bad Magic*, is closely associated with a Grammy Award for Best Metal Performance recognition for Motörhead — a distinction that arrived only weeks before Lemmy Kilmister's death on December 28, 2015. It capped a 23-year run for Mikkey Dee behind the kit with the band's biggest single moment of mainstream recognition, closing out the Bastards-to-Bad Magic arc on its highest note.
+A: No. "Thunder & Lightning" and *Bad Magic* were not nominated. Motörhead's one Grammy win was Best Metal Performance for "Whiplash" at the 47th Grammy Awards (2005); "Heartbreaker," from *Aftershock*, was nominated in 2015.
 
 **Q: How did Mikkey Dee's gear change between Bastards (1993) and Bad Magic (2015)?**
 
@@ -124,4 +123,4 @@ A: Mikkey Dee's Motörhead studio discography runs, in order: [*Bastards*](/arti
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

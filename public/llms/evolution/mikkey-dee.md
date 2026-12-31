@@ -69,7 +69,7 @@ Mikkey Dee joined Motörhead in 1992, replacing Phil Taylor ahead of Bastards (1
 **Albums:** Kiss of Death (2006), Motörizer (2008), The Wörld Is Yours (2010), Aftershock (2013), Bad Magic (2015)
 **Tours:** Motörhead world tours 2004–2015, Download/Wacken/Hellfest headline slots, final Motörhead touring cycle 2015
 
-The final and most refined chapter of Mikkey Dee's Motörhead tenure. Dee's setup reached its most polished form during this period: his existing Sonor SQ2 partnership was formalized into a signature endorsement in 2012, complete with a Mikkey Dee Signature Snare, a full Evans head partnership, and an expanded Paiste cymbal configuration needed to fill increasingly large arenas and festival stages. Bad Magic won a Grammy for Best Metal Performance ("Thunder & Lightning") — Motörhead's only Grammy, awarded weeks before Lemmy's death on December 28, 2015.
+The final and most refined chapter of Mikkey Dee's Motörhead tenure. Dee's setup reached its most polished form during this period: his existing Sonor SQ2 partnership was formalized into a signature endorsement in 2012, complete with a Mikkey Dee Signature Snare, a full Evans head partnership, and an expanded Paiste cymbal configuration needed to fill increasingly large arenas and festival stages.
 
 - **Drums:** Sonor SQ2 — maple/birch hybrid: 22"×18" kick, 8"/10"/12"/14"/16" toms *(continued the Sonor SQ2 partnership; fuller, more resonant tone for the arena and festival stages Motörhead now regularly headlined)*
 - **Snare:** Sonor SQ2 Mikkey Dee Signature Snare, 14"×7.25" birch *(signature — released alongside the 2012 Sonor SQ2 endorsement; explosive crack remained his defining sound)*
@@ -86,7 +86,7 @@ The final and most refined chapter of Mikkey Dee's Motörhead tenure. Dee's setu
 - DW 5000 Series Double Pedal continued
 - Wincent Mikkey Dee signature sticks launched
 - Expanded Paiste cymbal setup for arena and festival stages
-- Bad Magic (2015) — Grammy winner ("Thunder & Lightning") — Motörhead's only Grammy
+- Bad Magic (2015) — Motörhead's final studio album
 - Lemmy Kilmister dies December 28, 2015 — Motörhead disbands; 23-year tenure ends
 
 ---
@@ -141,7 +141,7 @@ Following Lemmy's death and Motörhead's dissolution, Mikkey Dee joined Scorpion
 ## FAQ
 
 **Q: What drum kit did Mikkey Dee use in Motörhead?**
-A: Mikkey Dee joined Motörhead in 1992 on a Sonor SQ2 kit, a partnership he carried throughout his entire 23-year tenure. The 2012 milestone was the formal Sonor Drums signature endorsement — including a Mikkey Dee Signature Snare — not a change of kit, and the setup carried through the band's final tours and their 2015 Grammy win.
+A: Mikkey Dee joined Motörhead in 1992 on a Sonor SQ2 kit, a partnership he carried throughout his entire 23-year tenure. The 2012 milestone was the formal Sonor Drums signature endorsement — including a Mikkey Dee Signature Snare — not a change of kit, and the setup carried through the band's final tours.
 
 **Q: What drum kit does Mikkey Dee use today?**
 A: Mikkey Dee currently plays a Sonor SQ2 kit with Scorpions — a maple/birch hybrid configuration with a 22"×18" kick and 8"/10"/12"/14"/16" toms, alongside Paiste Signature Series cymbals and the DW 5000 Series Double Pedal.
@@ -153,7 +153,7 @@ A: Mikkey Dee plays the Wincent Mikkey Dee Signature model to reflect his status
 A: Mikkey Dee joined Scorpions in 2016 following Lemmy Kilmister's death in December 2015 and Motörhead's subsequent dissolution. Scorpions' commitment to hard rock fundamentals and relentless touring made it a natural fit for Dee's playing style.
 
 **Q: Did Mikkey Dee win a Grammy with Motörhead?**
-A: Yes — Bad Magic (2015) won the Grammy for Best Metal Performance ("Thunder & Lightning"), Motörhead's only Grammy award, given just weeks before Lemmy Kilmister's death on December 28, 2015, which ended the band's run.
+A: Yes — Motörhead's one Grammy win was Best Metal Performance for "Whiplash" at the 47th Grammy Awards (2005). Bad Magic (2015) and "Thunder & Lightning" were not nominated; "Heartbreaker," from Aftershock, was nominated in 2015.
 
 **Q: How long was Mikkey Dee Motörhead's drummer?**
 A: Mikkey Dee was Motörhead's drummer for 23 years, from Bastards (1993) — his recording debut with the band, after joining in 1992 to replace Phil Taylor — until the band's dissolution following Lemmy Kilmister's death in December 2015.

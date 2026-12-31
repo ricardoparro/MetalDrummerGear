@@ -132,7 +132,7 @@ McBrain's decades-long partnership with this signature spec proves a steel shell
 **Material:** Steel/Maple (Free-Floating, alternating)  
 **Rating:** 4.6/5
 
-Mikkey Dee's Pearl Free-Floating 14"x6.5" snare, alternating between steel and maple shells depending on the material, carried him through 23 years with Motörhead — including the band's Grammy-winning "Bad Magic" (2015) — and now continues with Scorpions. The free-floating design isolates the shell from the rim and hardware, maximizing resonance and sensitivity.
+Mikkey Dee's Pearl Free-Floating 14"x6.5" snare, alternating between steel and maple shells depending on the material, carried him through 23 years with Motörhead — including the band's final studio album, "Bad Magic" (2015) — and now continues with Scorpions. The free-floating design isolates the shell from the rim and hardware, maximizing resonance and sensitivity.
 
 Dee's alternating-shell approach shows how a versatile free-floating platform can flex between steel's bright cut and maple's warmer body depending on a track's specific needs.
 
@@ -140,7 +140,7 @@ Dee's alternating-shell approach shows how a versatile free-floating platform ca
 - Mikkey Dee's Motörhead/Scorpions setup — 23 years of proven touring pedigree
 - Free-floating design maximizes resonance and sensitivity
 - Alternating steel/maple shells offer tonal flexibility
-- Proven across Motörhead's Grammy-winning "Bad Magic" (2015)
+- Proven across Motörhead's final studio album, "Bad Magic" (2015)
 - Isolation mounting reduces unwanted overtone bleed from hardware
 
 **Cons:**

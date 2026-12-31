@@ -41,7 +41,7 @@
 - **Sticks:** Wincent Mikkey Dee Signature
 - **Heads:** Evans G2 (toms), EMAD (kick)
 - **Estimated cost (2015):** ~$18,000
-- **Notable:** Kiss of Death (2006) through Bad Magic (2015) documented Motörhead's final era, played throughout on the Sonor SQ2 kit he'd used since joining in 1992. In 2012, Sonor released a Mikkey Dee Signature Snare within his existing SQ2 setup. Bad Magic won a Grammy for Best Metal Performance ("Thunder & Lightning") — Motörhead's only Grammy, awarded weeks before Lemmy Kilmister's death on December 28, 2015.
+- **Notable:** Kiss of Death (2006) through Bad Magic (2015) documented Motörhead's final era, played throughout on the Sonor SQ2 kit he'd used since joining in 1992. In 2012, Sonor released a Mikkey Dee Signature Snare within his existing SQ2 setup.
 
 ### Scorpions Era (2016–present)
 
@@ -61,7 +61,7 @@
 - **1987:** Signs with Paiste for cymbals — the one endorsement that carries unbroken through King Diamond, Motörhead, and Scorpions
 - **1992:** Joins Motörhead, playing a Sonor SQ2 kit carried over from his King Diamond years, with Paiste cymbals carried over; first heard on "March ör Die" and his studio debut Bastards (1993)
 - **2012:** Sonor releases a Mikkey Dee Signature Snare (14"x7.25" birch) within his existing Sonor SQ2 setup for the final Motörhead era
-- **2015:** Sonor SQ2, DW 5000 Series double pedal, and Wincent Mikkey Dee signature sticks close out Bad Magic — Motörhead's final album and only Grammy win
+- **2015:** Sonor SQ2, DW 5000 Series double pedal, and Wincent Mikkey Dee signature sticks close out Bad Magic — Motörhead's final album
 - **2016:** Joins Scorpions, continuing the Sonor SQ2/Paiste/Evans configuration
 - **Career constant:** Sonor SQ2 drums (since 1992) and Paiste cymbals (since 1987), both unbroken through Motörhead and into Scorpions
 

@@ -123,7 +123,7 @@ Born to play. Born to raise hell. Born to drive the locomotive.
 
 - Motörhead's longest-serving drummer: 23 years (1992-2015)
 - Replaced the legendary Phil "Philthy Animal" Taylor
-- Grammy winner: Best Metal Performance 2004 (Whiplash)
+- Grammy winner: Best Metal Performance 2005 (Whiplash)
 - Recorded 12 studio albums with Motörhead
 - Joined Scorpions in 2016 — still touring at 62
 - Previous work with King Diamond showcased technical range
@@ -165,4 +165,4 @@ A: A Sonor SQ2 custom-build shell pack in Mikkey Dee's configuration currently r
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

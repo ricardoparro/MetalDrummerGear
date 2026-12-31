@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-31/daily",
+  "window": "2026-12-31/late",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -217,27 +217,6 @@
       "slug": "nita-strauss",
       "added": "2026-12-23",
       "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "O7vzOjzn0Mw",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "g9sS7xaYw5k",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "uEglYUb8TL8",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
       "status": "pending"
     },
     {
@@ -781,6 +760,41 @@
     },
     {
       "id": "mmhcjLiSswE",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "7XtD4LlsChw",
+      "slug": null,
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "e7_CDuLMxkM",
+      "slug": "mick-thomson",
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "O7vzOjzn0Mw",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "g9sS7xaYw5k",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "uEglYUb8TL8",
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-31",

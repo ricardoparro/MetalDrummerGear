@@ -381,11 +381,11 @@ export const articles = {
     "year": 2019,
     "genre": "Progressive Metal",
     "label": "RCA Records / Tool Dissectional",
-    "studio": "Tool Compound, Los Angeles",
+    "studio": "Henson Recording Studios, Hollywood; United Recording, Los Angeles; The Loft, Los Angeles",
     "producer": "Tool",
     "isAlbumArticle": true,
     "datePublished": "2026-03-16",
-    "dateModified": "2026-03-16",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Fear Inoculum Drum Setup: Danny Carey's Grammy-Winning Sound",
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's Fear Inoculum. Discover the Sonor SQ2 kit, Mandala pads, Paiste cymbals, and the recording techniques behind the viral 'Pneuma' performance.",
@@ -403,7 +403,7 @@ export const articles = {
       "content": "On August 30, 2019, Tool released \"Fear Inoculum\" — their first album in 13 years. The wait was worth it. Debuting at #1 on the Billboard 200 and winning the Grammy for Best Metal Performance, the album showcased Danny Carey at the absolute peak of his powers.\n\nThe extended absence wasn't due to creative drought. Legal battles with their former label consumed years, while the band meticulously crafted an album that would justify the extraordinary anticipation. For Danny Carey, this meant pushing his already-legendary drumming into new territory — longer form compositions, more intricate polyrhythms, and deeper integration of electronic elements.\n\nWhat emerged was Tool's most ambitious work. Songs averaging over 10 minutes each. Time signatures that defy easy analysis. Performances that blend acoustic drum power with electronic textures in ways no metal band had attempted. And at the center of it all, Carey's massive Sonor kit and Mandala pad array, creating sounds that are uniquely Tool.\n\nThe \"Pneuma\" drum cam video, released alongside the album, went viral with over 25 million views — not because of flashy showmanship, but because viewers recognized they were witnessing a master at work. This article breaks down every piece of gear Danny used to create this Grammy-winning sound.",
       "keyPoints": [
         "First Tool album in 13 years — won Grammy for Best Metal Performance",
-        "Self-produced at the Tool Compound in Los Angeles",
+        "Self-produced; recorded at Henson, United Recording and The Loft in Los Angeles (March 2018 – January 2019)",
         "Features extensive Mandala pad integration alongside acoustic drums",
         "The \"Pneuma\" drum cam became one of the most-watched drum videos ever"
       ]
@@ -550,10 +550,10 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "The Tool Compound Sessions",
-      "content": "Fear Inoculum was recorded at the Tool Compound — the band's private studio complex in Los Angeles. This facility, built specifically for Tool's needs, allowed unlimited time for experimentation and the meticulous approach that defines the band's work.\n\n**Studio Configuration:**\nThe Compound's drum room was designed around Danny's kit. The room dimensions and acoustic treatment were tailored to capture his sound — warm but punchy, massive but controlled. Unlike commercial studios where bands must compromise, this space exists solely for Tool's sonic vision.\n\n**Microphone Setup:**\n- Kick drum: AKG D112 inside, Neumann U47 FET outside\n- Snare: Shure SM57 top, AKG C451 bottom, Neumann KM84 side\n- Toms: Sennheiser MD421 on each tom, plus Neumann KM84 overheads\n- Hi-hat: AKG C451\n- Overheads: Two Neumann U87s in spaced configuration\n- Room mics: Multiple pairs at varying distances for ambience control\n- Mandala pads: Direct DI plus amp simulation\n\n**The Mandala Integration:**\nRecording the Mandala pads alongside the acoustic kit required careful planning. The electronic signals were tracked separately for maximum mix flexibility, but Danny performed with both systems simultaneously. This preserved the interplay between acoustic and electronic elements that defines Fear Inoculum's unique sound.\n\n**Self-Production Philosophy:**\nWith no outside producer, Tool controlled every aspect of the recording. Danny could spend as much time as needed perfecting takes, experimenting with sounds, and finding the exact performances that matched the band's vision. Some tracks required numerous full takes; others captured magic on early attempts.\n\n**Mix Approach:**\nJoe Barresi mixed the album, working closely with the band to preserve the live, organic feel while maintaining modern clarity. The drums sit prominently in the mix — not for ego, but because the polyrhythmic patterns require clarity for the listener to follow. Compression is minimal, allowing Danny's natural dynamics to shine.",
+      "title": "The Fear Inoculum Sessions",
+      "content": "Fear Inoculum was recorded between March 2018 and January 2019. The album credits, as listed on Wikipedia, name three studios: Henson Recording Studios in Hollywood, United Recording in Los Angeles and The Loft in Los Angeles. Engineer and mixer Joe Barresi told Waves (\"In the Studio with Tool and 'Evil' Joe Barresi\", November 7, 2019, waves.com/in-the-studio-with-tool-and-evil-joe-barresi): \"Danny [Carey]'s drums were recorded this time through Neves and not APIs.\"\n\n**Microphone Setup:**\n- Kick drum: AKG D112 inside, Neumann U47 FET outside\n- Snare: Shure SM57 top, AKG C451 bottom, Neumann KM84 side\n- Toms: Sennheiser MD421 on each tom, plus Neumann KM84 overheads\n- Hi-hat: AKG C451\n- Overheads: Two Neumann U87s in spaced configuration\n- Room mics: Multiple pairs at varying distances for ambience control\n- Mandala pads: Direct DI plus amp simulation\n\n**The Mandala Integration:**\nRecording the Mandala pads alongside the acoustic kit required careful planning. The electronic signals were tracked separately for maximum mix flexibility, but Danny performed with both systems simultaneously. This preserved the interplay between acoustic and electronic elements that defines Fear Inoculum's unique sound.\n\n**Self-Production Philosophy:**\nWith no outside producer, Tool controlled every aspect of the recording. Danny could spend as much time as needed perfecting takes, experimenting with sounds, and finding the exact performances that matched the band's vision. Some tracks required numerous full takes; others captured magic on early attempts.\n\n**Mix Approach:**\nJoe Barresi mixed the album, working closely with the band to preserve the live, organic feel while maintaining modern clarity. The drums sit prominently in the mix — not for ego, but because the polyrhythmic patterns require clarity for the listener to follow. Compression is minimal, allowing Danny's natural dynamics to shine.",
       "keyTechniques": [
-        "Custom studio designed around Danny's massive kit",
+        "Drums recorded through Neves rather than APIs (Joe Barresi, Waves, 2019)",
         "Multiple room mic pairs for ambience control",
         "Simultaneous acoustic and electronic performance tracking",
         "Self-production allowed unlimited time for perfection",
@@ -1093,11 +1093,11 @@ export const articles = {
     "year": 2006,
     "genre": "Progressive Metal",
     "label": "Tool Dissectional / Volcano Records",
-    "studio": "Cello Studios / The Hook, Los Angeles",
+    "studio": "O'Henry Sound Studios, Burbank; Grandmaster Recorders, Hollywood (mixed at Bay 7, Valley Village)",
     "producer": "Tool",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "10,000 Days Drum Setup: Danny Carey's Polyrhythmic Pinnacle (2006)",
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's 10,000 Days — Grammy Best Recording Package winner (2007). Explore his Sonor SQ2 kit, Paiste 2002 cymbals, Roland SPD-S integration, and the odd-time mastery behind Vicarious and Jambi.",
@@ -1120,7 +1120,7 @@ export const articles = {
         "Won Grammy Award for Best Recording Package (49th Grammy Awards, 2007)",
         "Vicarious features Danny's signature 7/8 polyrhythmic groove",
         "First substantial integration of Roland SPD-S electronic pads",
-        "Recorded at Cello Studios and The Hook, Los Angeles"
+        "Drums tracked at O'Henry Studios, Burbank; mixed at Bay 7, Valley Village (Mix, July 2006)"
       ]
     },
     "drumKit": {
@@ -1267,9 +1267,9 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "The 10,000 Days Sessions",
-      "content": "\"10,000 Days\" was recorded primarily at Cello Studios (now EastWest) in Hollywood and The Hook in North Hollywood — the same facilities used for Lateralus. Tool's decision to return to familiar studios reflected a desire for continuity and the comfort of known acoustic environments.\n\n**Self-Production:**\nFollowing the successful self-production approach, Tool handled the majority of production duties themselves with mixing by Joe Barresi. This gave Danny the freedom to experiment extensively — the Roland SPD-S integration required careful setup, and self-production allowed unlimited time to dial in the electronic elements alongside the acoustic setup.\n\n**Microphone Setup:**\n- Kick drum: AKG D112 inside, Neumann FET 47 outside for the subsonic depth\n- Snare: Shure SM57 top, AKG C451 bottom for crack definition\n- Toms: Sennheiser MD421 on each tom, preserving the Heavy Beech's warmth\n- Hi-hat: AKG C451 for clear pattern articulation\n- Overheads: Neumann U87 stereo pair for the full kit image\n- Room mics: Multiple Neumann U47s at varying distances\n- SPD-S: Direct signal routed through Pro Tools for mixing flexibility\n\n**The 7/8 Challenge:**\nRecording \"Vicarious\" required particular focus on the 7/8 groove. Danny recorded without a click track — his internal pulse drove the tempo. This organic approach preserved the subtle push-and-pull that gives the song its hypnotic quality. The snare's bronze warmth sat perfectly in the mid-frequency space that Adam Jones's guitar left open.\n\n**Jambi's Drone Integration:**\n\"Jambi\" presented unique challenges. The song opens with a whammy pedal drone, and Danny needed to establish his polyrhythmic pattern against a non-standard reference pitch. His drumming locks into the drone rather than fighting it — a testament to his musical ear and his kit's tonal relationship with the guitars.",
+      "content": "The drums for \"10,000 Days\" were tracked at O'Henry Studios in Burbank, California. Mix magazine (\"Making Tool's 10,000 Days\", July 1, 2006, mixonline.com/recording/making-tools-10000-days-365657) reports that engineer Joe Barresi \"tracked Carey's extensive drum kit at the now-defunct O'Henry using the studio's massive API console.\" According to the same article, the band \"returned to Grandmaster Recorders in Hollywood to track guitars, bass and vocals,\" and Barresi mixed the album on the SSL G+ console at Bay 7 in Valley Village, California. Wikipedia's album credits also list The Loft in Hollywood, which the Mix article does not mention, and date the recording to August–December 2005.\n\n**Self-Production:**\nFollowing the successful self-production approach, Tool handled the majority of production duties themselves with mixing by Joe Barresi. This gave Danny the freedom to experiment extensively — the Roland SPD-S integration required careful setup, and self-production allowed unlimited time to dial in the electronic elements alongside the acoustic setup.\n\n**Microphone Setup:**\n- Kick drum: AKG D112 inside, Neumann FET 47 outside for the subsonic depth\n- Snare: Shure SM57 top, AKG C451 bottom for crack definition\n- Toms: Sennheiser MD421 on each tom, preserving the Heavy Beech's warmth\n- Hi-hat: AKG C451 for clear pattern articulation\n- Overheads: Neumann U87 stereo pair for the full kit image\n- Room mics: Multiple Neumann U47s at varying distances\n- SPD-S: Direct signal routed through Pro Tools for mixing flexibility\n\n**The 7/8 Challenge:**\nRecording \"Vicarious\" required particular focus on the 7/8 groove. Danny recorded without a click track — his internal pulse drove the tempo. This organic approach preserved the subtle push-and-pull that gives the song its hypnotic quality. The snare's bronze warmth sat perfectly in the mid-frequency space that Adam Jones's guitar left open.\n\n**Jambi's Drone Integration:**\n\"Jambi\" presented unique challenges. The song opens with a whammy pedal drone, and Danny needed to establish his polyrhythmic pattern against a non-standard reference pitch. His drumming locks into the drone rather than fighting it — a testament to his musical ear and his kit's tonal relationship with the guitars.",
       "keyTechniques": [
-        "Self-produced at familiar Cello Studios for consistent acoustic environment",
+        "Drums tracked on the API console at O'Henry Studios, Burbank (Mix, July 2006)",
         "Roland SPD-S signals tracked directly for maximum mix flexibility",
         "No click track — Danny's internal pulse drove complex time signatures",
         "Multiple room mic pairs captured the SQ2's natural decay",

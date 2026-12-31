@@ -2155,7 +2155,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's Fear Inoculum. Discover the Sonor SQ2 kit, Mandala pads, Paiste cymbals, and the recording techniques behind the viral 'Pneuma' performance.",
     "ogImage": "/images/albums/fear-inoculum-drums.webp",
     "datePublished": "2026-03-16",
-    "dateModified": "2026-03-16",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "RCA Records / Tool Dissectional",
     "producer": "Tool"
@@ -2203,7 +2203,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Danny Carey's drum gear on Tool's 10,000 Days — Grammy Best Recording Package winner (2007). Explore his Sonor SQ2 kit, Paiste 2002 cymbals, Roland SPD-S integration, and the odd-time mastery behind Vicarious and Jambi.",
     "ogImage": "/images/albums/10000-days-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Tool Dissectional / Volcano Records",
     "producer": "Tool"

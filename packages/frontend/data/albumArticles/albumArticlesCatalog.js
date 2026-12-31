@@ -1235,11 +1235,11 @@ export const ALBUM_ARTICLES_META = {
     ],
     "year": 2011,
     "genre": "Progressive Metal / Hard Rock",
-    "title": "The Hunter Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2011 Album",
-    "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-winning The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and the groove-forward single-kick approach behind Mastodon's most commercially accessible album.",
+    "title": "The Hunter Drum Setup: Brann Dailor's Kit on Mastodon's 2011 Album",
+    "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and the groove-forward single-kick approach behind Mastodon's most commercially accessible album.",
     "ogImage": "/images/albums/hunter-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "Mike Elizondo"
@@ -1355,7 +1355,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated Hushed and Grim (2021). Full breakdown of the Tama Starclassic Performer B/B kit, Meinl Byzance cymbals, and the single-kick configuration behind progressive metal's most ambitious double album.",
     "ogImage": "/images/albums/hushed-and-grim-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Reprise Records",
     "producer": "David Bottrill"

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on October 29, 2021, Mastodon's *Hushed and Grim* is the most expansive record the band has produced — a double album spanning 15 tracks and 86 minutes that draws on three decades of progressive metal, sludge, and psychedelic rock to deliver Mastodon's most complete artistic statement. Grammy-nominated for **Best Metal Performance** at the 65th Grammy Awards (2023) for the track "The Beast," the album peaked at #11 on the US Billboard 200, confirming that progressive ambition and commercial reach are not mutually exclusive.
+Released on October 29, 2021, Mastodon's *Hushed and Grim* is the most expansive record the band has produced — a double album spanning 15 tracks and 86 minutes that draws on three decades of progressive metal, sludge, and psychedelic rock to deliver Mastodon's most complete artistic statement. Grammy-nominated for **Best Metal Performance** at the 64th Grammy Awards (2022) for "Pushing the Tides," the album peaked at #11 on the US Billboard 200, confirming that progressive ambition and commercial reach are not mutually exclusive.
 
 For [Brann Dailor](/drummer/brann-dailor), *Hushed and Grim* closes the arc that began with *Remission* in 2002. Every element of his drumming — the melodic tom language, the ghost-note-dense groove work, the simultaneous vocalist-drummer demands — arrives at its fullest expression across these 15 tracks. The album was written in the wake of Mastodon bassist and vocalist Troy Sanders losing his mother, and that grief suffuses the record's emotional core. Dailor's drumming reflects this: where *Emperor of Sand* (2017) demonstrated compositional restraint, *Hushed and Grim* demands both restraint and full orchestral power, sometimes within the same song.
 
@@ -65,7 +65,7 @@ For drummers studying this palette across Mastodon's catalogue, the key observat
 
 *Hushed and Grim* is the record that proved Mastodon — and Brann Dailor — had not exhausted the possibilities of progressive sludge metal after two decades. A 15-track, 86-minute double album that absorbed the band's grief and ambition in equal measure, it represents the fullest expression of everything Dailor has developed since *Remission* in 2002: the melodic tom language, the ghost-note density, the compositional restraint, the vocalist-drummer integration, and the technical precision of a Tama Starclassic Performer B/B kit and Meinl cymbal palette that has served him unchanged since the 2000s.
 
-The Grammy nomination for "The Beast" at the 65th Grammy Awards confirmed the album's standing. But the nomination — following the win for *Emperor of Sand* — says something larger: that the kind of drumming Dailor has spent twenty years developing, where toms tell stories and cymbals carry emotional colour, is recognisable as exceptional even within the Grammy-evaluated framework that has historically undervalued progressive complexity.
+The Grammy nomination for "Pushing the Tides" at the 64th Grammy Awards confirmed the album's standing. But the nomination — following the win for *Emperor of Sand* — says something larger: that the kind of drumming Dailor has spent twenty years developing, where toms tell stories and cymbals carry emotional colour, is recognisable as exceptional even within the Grammy-evaluated framework that has historically undervalued progressive complexity.
 
 For drummers building setups influenced by this album, the central lesson is that a trusted rig doesn't need to change to serve new musical demands. The same Tama Starclassic Performer B/B kit, the same Meinl Byzance cymbals, the same 22" single-kick bass drum that anchored *Emperor of Sand* anchored *Hushed and Grim* too — proof that consistency, not novelty, can carry a drummer through a band's most ambitious release.
 
@@ -73,7 +73,7 @@ For the complete picture of Brann Dailor's gear across Mastodon's career, visit 
 
 ## Key Facts
 
-- Grammy-nominated Best Metal Performance at the 65th Grammy Awards (2023) for "The Beast"
+- Grammy-nominated Best Metal Performance at the 64th Grammy Awards (2022) for "Pushing the Tides"
 - Double album — 15 tracks, 86 minutes — Mastodon's most expansive and ambitious record
 - Tama Starclassic Performer B/B kit — the same rig that has anchored Dailor's sound since the 2000s
 - Meinl Byzance cymbals — continued dark, dynamic palette from the Emperor of Sand era
@@ -103,7 +103,7 @@ A: Brann Dailor's Hushed and Grim (2021) setup is unchanged from his Emperor of 
 
 **Q: Was Hushed and Grim nominated for a Grammy?**
 
-A: Yes. Mastodon received a Grammy nomination for Best Metal Performance at the 65th Grammy Awards (2023) for 'The Beast' from Hushed and Grim. The nomination recognised the album's technical and compositional quality — Mastodon's most ambitious release, a 15-track double album running 86 minutes. While the band had previously won the Grammy for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand, the Hushed and Grim nomination confirmed that their commitment to progressive ambition on a double-album scale continued to be recognised at the industry's highest level.
+A: Yes. Mastodon received a Grammy nomination for Best Metal Performance at the 64th Grammy Awards (2022) for 'Pushing the Tides' from Hushed and Grim. The nomination recognised the album's technical and compositional quality — Mastodon's most ambitious release, a 15-track double album running 86 minutes. While the band had previously won the Grammy for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand, the Hushed and Grim nomination confirmed that their commitment to progressive ambition on a double-album scale continued to be recognised at the industry's highest level.
 
 **Q: What size bass drum does Brann Dailor use on Hushed and Grim?**
 
@@ -129,4 +129,4 @@ A: Mastodon's Hushed and Grim (2021) is a 15-track double album: 1. Pain with an
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # The Hunter Drum Setup: Brann Dailor's Kit on Mastodon's 2011 Album
 
-> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-winning The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Iron Cobra single pedal, and the groove-forward approach behind Mastodon's most commercially accessible album.
+> Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated The Hunter (2011). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Iron Cobra single pedal, and the groove-forward approach behind Mastodon's most commercially accessible album.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)
@@ -11,7 +11,7 @@
 
 Released on September 27, 2011, Mastodon's *The Hunter* was the album that introduced the band's music to its widest mainstream audience. Produced by Mike Elizondo — known primarily for his work with Dr. Dre and Eminem — the album marked a deliberate pivot from the sprawling concept-album architecture of [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009) toward shorter, more direct song structures with accessible hooks and commercial production polish.
 
-For [Brann Dailor](/drummer/brann-dailor), *The Hunter* represented the beginning of his groove-era: single-kick, direct, song-serving drumming that redirected the melodic intelligence developed on *Crack the Skye* into a more commercially accessible context. The album won Mastodon their first Grammy Award — **"Black Tongue" took Best Metal Performance at the 55th Grammy Awards (2013)** — confirming that the commercial pivot had not come at the cost of quality. Dailor's drumming on "Black Tongue" is a masterclass in groove-focused performance within a radio-ready metal context.
+For [Brann Dailor](/drummer/brann-dailor), *The Hunter* represented the beginning of his groove-era: single-kick, direct, song-serving drumming that redirected the melodic intelligence developed on *Crack the Skye* into a more commercially accessible context. The album earned Mastodon a Grammy nomination — **"Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012)**; Foo Fighters' "White Limo" won the category. Dailor's drumming on "Black Tongue" is a masterclass in groove-focused performance within a radio-ready metal context.
 
 The album bridges two significant chapters of Mastodon's career: the progressive complexity of [Crack the Skye](/articles/crack-the-skye-drum-setup) and the emotionally sophisticated groove approach of [Emperor of Sand](/articles/emperor-of-sand-drum-setup). Understanding *The Hunter* is essential for understanding how Dailor's playing style evolved from polyrhythmic architecture to musical storytelling.
 
@@ -36,7 +36,7 @@ The single bass drum configuration continued the transition away from the double
 
 Mike Elizondo's hip-hop production background shaped a punchier, more defined drum sound than Mastodon's previous records. The Tama snare on *The Hunter* — 14" x 6.5", tuned to medium-high tension — delivers sharp attack and clean definition alongside the sensitivity that Dailor's ghost note-dense playing requires.
 
-The 6.5" shell depth provides a full, authoritative backbeat suitable for the album's commercial context. On Grammy-winning "Black Tongue" and lead single "Curl of the Burl," the snare locks in the groove with commercial conviction. Ghost notes remain woven through even *The Hunter*'s most direct material — the medium-high tension tuning allows them to register as intentional rhythmic texture rather than disappearing into the mix.
+The 6.5" shell depth provides a full, authoritative backbeat suitable for the album's commercial context. On "Black Tongue" and lead single "Curl of the Burl," the snare locks in the groove with commercial conviction. Ghost notes remain woven through even *The Hunter*'s most direct material — the medium-high tension tuning allows them to register as intentional rhythmic texture rather than disappearing into the mix.
 
 Tama's snare construction — steel or aluminium shell, matched to the Starclassic aesthetic — provided the combination of authority and sensitivity that bridged Elizondo's punchy production approach and Dailor's musicality-first tuning philosophy.
 
@@ -58,7 +58,7 @@ The crashes bloom rather than slash — important in the context of shorter song
 
 ## Key Facts
 
-- Grammy Award for Best Metal Performance at the 55th Grammy Awards (2013) for "Black Tongue" — Mastodon's first Grammy win
+- "Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012)
 - Produced by Mike Elizondo — hip-hop production sensibility (Dr. Dre, Eminem) applied to progressive metal
 - First Reprise Records album with deliberately commercial, accessible direction
 - Tama Starclassic Maple — 100% maple shells, Star-Cast mounting system, expanded tom configuration
@@ -77,7 +77,7 @@ The crashes bloom rather than slash — important in the context of shorter song
 A: Brann Dailor recorded The Hunter (2011) using a Tama Starclassic Maple kit with a single 22" bass drum, three rack toms at 10", 12", and 13", plus an expanded floor tom configuration. The Tama Starclassic Maple's 100% maple shells produce the warm, resonant tone that gives Dailor's melodic tom patterns their musical character.
 
 **Q: Did Mastodon win a Grammy for The Hunter?**
-A: Yes. "Black Tongue" from The Hunter won Grammy Award for Best Metal Performance at the 55th Grammy Awards (2013). This was Mastodon's first Grammy win, confirming the commercial and critical success of the album's more accessible direction.
+A: No — "Curl of the Burl" was nominated for Best Hard Rock/Metal Performance at the 54th Grammy Awards (2012); Foo Fighters' "White Limo" won. Mastodon's first win came in 2018 for "Sultan's Curse".
 
 **Q: How does The Hunter differ from Crack the Skye in terms of drumming?**
 A: The Hunter transitions from Crack the Skye's double-kick polyrhythmic complexity to a single-kick groove approach. Shorter song structures demanded directness over extended polyrhythmic development. Mike Elizondo's hip-hop-influenced production created a punchier, more defined drum sound versus Brendan O'Brien's atmospheric approach on Crack the Skye.

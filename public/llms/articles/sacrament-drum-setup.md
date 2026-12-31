@@ -8,7 +8,7 @@
 **Genre:** Groove Metal / New Wave of American Heavy Metal
 **Label:** Epic Records
 **Studio:** Capitol Studios, Hollywood, California
-**Producer:** Machine (Mark Lewis)
+**Producer:** Machine
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released on August 22, 2006, Lamb of God's "Sacrament" was the band's defining m
 
 At the center of this Grammy-era assault was Chris Adler, whose drumming on Sacrament refined everything he had developed on Ashes of the Wake into something tighter, heavier, and more sonically polished. Where Ashes was a statement of intent, Sacrament was mastery — the sound of a drummer who had spent two years on the road cementing his technique until every groove was instinctual.
 
-Recorded at Capitol Studios in Hollywood, California, with producer Machine (Mark Lewis) at the controls, Sacrament captured Lamb of God in transition: from underground sensation to legitimate arena headliners. Machine's production elevated the drum sound to a new level — the kick drums hit harder, the snare crack was sharper, and Adler's cymbal work sat perfectly in the mix with a clarity that would become the template for mainstream groove metal.
+Recorded at Capitol Studios in Hollywood, California, with producer Machine at the controls, Sacrament captured Lamb of God in transition: from underground sensation to legitimate arena headliners. Machine's production elevated the drum sound to a new level — the kick drums hit harder, the snare crack was sharper, and Adler's cymbal work sat perfectly in the mix with a clarity that would become the template for mainstream groove metal.
 
 The album's tracks — "Redneck," "Walk with Me in Hell," "Blacken the Cursed Sun," "Pathetic," "Again We Rise" — became concert staples that defined a generation of metal fans. Each one showcases Adler's core philosophy: make the riff feel heavier by making the groove feel undeniable. The syncopated right-hand/kick interplay that runs through "Walk with Me in Hell" is among the most analyzed patterns in modern metal drumming.
 
@@ -85,7 +85,7 @@ For any drummer seeking to master groove metal, Sacrament is required listening.
 
 - Billboard 200 debut at #8 — Lamb of God's first top-ten album
 - Grammy nomination for Best Metal Performance ("Redneck")
-- Recorded at Capitol Studios with producer Machine (Mark Lewis)
+- Recorded at Capitol Studios with producer Machine
 - Chris Adler's Mapex Saturn kit powers the Grammy-era sound
 - Transition from Meinl Byzance to Zildjian A Custom cymbals
 - Defined the NWOAHM mainstream crossover sound
@@ -110,7 +110,7 @@ A: For Sacrament, Chris Adler transitioned from Meinl Byzance to Zildjian A Cust
 
 **Q: Where was Lamb of God's Sacrament recorded?**
 
-A: Sacrament was recorded at Capitol Studios in Hollywood, California, with producer Machine (Mark Lewis). Capitol Studios — one of America's most storied recording facilities — provided a naturally reverberant room environment that gave Sacrament's drum sound a bigger, more spacious quality than the drier Audiohammer Studios sound of Ashes of the Wake. Machine blended the natural room ambience with close-mic capture and selective sample reinforcement.
+A: Sacrament was recorded at Capitol Studios in Hollywood, California, with producer Machine. Capitol Studios — one of America's most storied recording facilities — provided a naturally reverberant room environment that gave Sacrament's drum sound a bigger, more spacious quality than the drier Audiohammer Studios sound of Ashes of the Wake. Machine blended the natural room ambience with close-mic capture and selective sample reinforcement.
 
 **Q: What is the "Walk with Me in Hell" drum groove?**
 

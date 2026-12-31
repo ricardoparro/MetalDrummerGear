@@ -8,7 +8,7 @@
 **Genre:** Groove Metal / New Wave of American Heavy Metal
 **Label:** Roadrunner Records
 **Studio:** Sonic Ranch, Tornillo, Texas
-**Producer:** Machine (Mark Lewis)
+**Producer:** Machine
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released on February 24, 2009, Lamb of God's "Wrath" arrived as the band's most 
 
 At the kit for this landmark record was Chris Adler at the peak of his technical and artistic refinement. Wrath represents the culmination of his Sacrament-era evolution — a drummer who had spent three years on relentless touring cycles distilling his technique until it was impossibly tight, impossibly heavy, and completely instinctual. The Grammy nomination for "Set to Fail" made Adler a two-time Grammy-nominated metal drummer, cementing his place among the most celebrated drummers in modern heavy music.
 
-Recorded at Sonic Ranch in Tornillo, Texas, with producer Machine (Mark Lewis) returning for their third collaboration, Wrath captured a band at the height of their powers in a sprawling studio complex known for its isolation and acoustic versatility. Machine's production on Wrath is arguably his finest work with the band — the drum sound hits harder and sits deeper in the mix than either Ashes or Sacrament, reflecting both the studio's capabilities and Adler's evolved setup.
+Recorded at Sonic Ranch in Tornillo, Texas, with producer Machine returning for their third collaboration, Wrath captured a band at the height of their powers in a sprawling studio complex known for its isolation and acoustic versatility. Machine's production on Wrath is arguably his finest work with the band — the drum sound hits harder and sits deeper in the mix than either Ashes or Sacrament, reflecting both the studio's capabilities and Adler's evolved setup.
 
 Adler's setup on Wrath continued the Mapex Saturn platform he'd refined on Sacrament, with Machine's production pushing the kit's low end denser and heavier than anything Lamb of God had recorded before. Mapex's SONIClear bearing edges kept the tone punchy and well-defined even as the mix leaned into more low-mid weight — a sonic choice that matched Wrath's character: denser, heavier, and more visceral than Sacrament.
 
@@ -110,7 +110,7 @@ A: "Set to Fail" from Lamb of God's Wrath (2009) was nominated for the Grammy Aw
 
 **Q: Where was Lamb of God Wrath recorded?**
 
-A: Wrath was recorded at Sonic Ranch in Tornillo, Texas, with producer Machine (Mark Lewis) — their third consecutive collaboration following Ashes of the Wake (2004) and Sacrament (2006). Sonic Ranch's remote desert location, multiple tracking spaces, and natural acoustic isolation gave Wrath's drums a more ambient, spacious quality than Capitol Studios' drier Hollywood environment on Sacrament.
+A: Wrath was recorded at Sonic Ranch in Tornillo, Texas, with producer Machine — their third consecutive collaboration following Ashes of the Wake (2004) and Sacrament (2006). Sonic Ranch's remote desert location, multiple tracking spaces, and natural acoustic isolation gave Wrath's drums a more ambient, spacious quality than Capitol Studios' drier Hollywood environment on Sacrament.
 
 **Q: What is the Mapex Saturn drum kit?**
 

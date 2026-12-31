@@ -16,7 +16,7 @@ Released on January 24, 2012, Lamb of God's "Resolution" debuted at #3 on the Bi
 
 At the center of this record is "Ghost Walking," nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 55th Grammy Awards (2013). The track encapsulates everything Adler had developed since Ashes of the Wake: explosive China cymbal accents, left-foot hi-hat pivot dynamics, intricate ghost-note density, and a double-bass engine locked into the riff with physical precision. "Desolation," meanwhile, showcases Adler's most complex polyrhythmic patterns on any Lamb of God record — staggered kick placement against syncopated right-hand work that demands repeated listening to fully unravel.
 
-Recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur — a departure from Machine (Mark Lewis) for the first time since Ashes of the Wake — Resolution marks Adler's return to the Mapex Black Panther Velvetone kit and Meinl Byzance cymbals. The switch back to Mapex and Meinl coincided with the rollout of Adler's full Mapex signature setup: the Black Panther Velvetone shells and his signature Warbird snare, developed around the specific tonal response his groove metal technique demands.
+Recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur — a departure from Machine for the first time since Ashes of the Wake — Resolution marks Adler's return to the Mapex Black Panther Velvetone kit and Meinl Byzance cymbals. The switch back to Mapex and Meinl coincided with the rollout of Adler's full Mapex signature setup: the Black Panther Velvetone shells and his signature Warbird snare, developed around the specific tonal response his groove metal technique demands.
 
 Wilbur's production on Resolution is the most dynamic of any Lamb of God record. The drums breathe with more low-end space than the Sacrament or Wrath mixes, the snare has a sharper, crisper attack, and the Meinl Byzance cymbals' dark, complex character is prominently present in the top end — a contrast to the brighter Zildjian A Custom era of 2006–2009.
 
@@ -113,7 +113,7 @@ A: Lamb of God's "Ghost Walking," from Resolution (2012), was nominated for the 
 
 **Q: How does Resolution differ from the Wrath drum setup?**
 
-A: Resolution (2012) represents a complete gear reversal from Wrath (2009). The Pearl Reference Pure kit was replaced with the Mapex Black Panther Velvetone (maple/walnut vs maple/mahogany shells). The snare changed — from a Pearl Free-Floating 14"×6.5" to Adler's signature Mapex Warbird at 14"×5.5", trading depth for speed and crack-focus. Cymbals returned to Meinl Byzance from Zildjian A Custom, giving Resolution a darker, more complex top end. Producer Josh Wilbur replaced Machine (Mark Lewis), bringing a more open, dynamic approach to the drum sound.
+A: Resolution (2012) represents a complete gear reversal from Wrath (2009). The Pearl Reference Pure kit was replaced with the Mapex Black Panther Velvetone (maple/walnut vs maple/mahogany shells). The snare changed — from a Pearl Free-Floating 14"×6.5" to Adler's signature Mapex Warbird at 14"×5.5", trading depth for speed and crack-focus. Cymbals returned to Meinl Byzance from Zildjian A Custom, giving Resolution a darker, more complex top end. Producer Josh Wilbur replaced Machine, bringing a more open, dynamic approach to the drum sound.
 
 **Q: What are Chris Adler's polyrhythmic techniques on Desolation?**
 

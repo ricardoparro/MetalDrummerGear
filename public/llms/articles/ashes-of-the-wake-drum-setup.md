@@ -8,7 +8,7 @@
 **Genre:** Groove Metal / New Wave of American Heavy Metal
 **Label:** Epic Records
 **Studio:** Audiohammer Studios, Sanford, Florida
-**Producer:** Machine (Mark Lewis)
+**Producer:** Machine
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released on August 31, 2004, Lamb of God's "Ashes of the Wake" wasn't just anoth
 
 At the heart of this sonic assault was Chris Adler, whose drumming on Ashes of the Wake became the blueprint for a generation of groove metal drummers. His ability to blend thrash metal's aggression with Pantera's swing created something that felt both fresh and timeless — patterns that made audiences headbang instinctively because they grooved authentically.
 
-Recorded at Audiohammer Studios in Sanford, Florida, with producer Machine (Mark Lewis), the album captured Lamb of God at their creative and technical peak. Songs like "Laid to Rest," "Now You've Got Something to Die For," and "Omerta" showcased Adler's revolutionary approach: precision without sterility, power without monotony, complexity without pretension.
+Recorded at Audiohammer Studios in Sanford, Florida, with producer Machine, the album captured Lamb of God at their creative and technical peak. Songs like "Laid to Rest," "Now You've Got Something to Die For," and "Omerta" showcased Adler's revolutionary approach: precision without sterility, power without monotony, complexity without pretension.
 
 The album's political themes (tackling the Iraq War, American imperialism, and media manipulation) demanded drumming that was equally uncompromising. Adler delivered — his performance is relentless, intelligent, and impossibly groovy. Every China cymbal accent lands with surgical precision. Every groove breathes with space and dynamics that make the heaviness hit harder.
 
@@ -134,4 +134,4 @@ A: At the time of recording in 2004, the Mapex Pro M Series kit was priced at ap
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 01:03 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2026-12-31 06:11 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 946 |
-| Sessions | 1,016 |
-| Page views | 1,258 |
-| Engagement rate | 37.60% |
-| Avg session (s) | 55 |
+| Active users | 1,006 |
+| Sessions | 1,078 |
+| Page views | 1,333 |
+| Engagement rate | 36.83% |
+| Avg session (s) | 56 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 70 | 62 |
-| /drummers | 34 | 11 |
+| / | 74 | 66 |
+| /drummers | 39 | 13 |
 | /drummer/gavin-harrison/cymbals | 14 | 14 |
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
 | /articles/iowa-drum-setup | 12 | 4 |
+| /drummer/ben-koller | 9 | 5 |
 | /drummer/nicko-mcbrain | 9 | 9 |
+| /articles/and-justice-for-all-drum-setup | 8 | 6 |
 | /articles/black-album-drum-setup | 7 | 7 |
 | /articles/distance-over-time-drum-setup | 7 | 6 |
-| /articles/master-of-puppets-drum-setup | 7 | 6 |
-| /articles/slipknot-self-titled-drum-setup | 7 | 6 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 605 | 602 |
-| Organic Search | 392 | 330 |
-| Unassigned | 23 | 21 |
+| Direct | 648 | 644 |
+| Organic Search | 412 | 348 |
+| Unassigned | 29 | 27 |
 | AI Assistant | 3 | 3 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 387 | 386 |
-| United States | 282 | 259 |
+| Singapore | 419 | 418 |
+| United States | 305 | 280 |
 | United Kingdom | 40 | 33 |
-| Germany | 23 | 22 |
-| France | 22 | 20 |
+| Germany | 24 | 23 |
+| France | 23 | 21 |
 | Canada | 21 | 15 |
 | Italy | 17 | 14 |
 | Brazil | 15 | 15 |
 | Denmark | 15 | 5 |
-| Poland | 13 | 13 |
+| Australia | 13 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

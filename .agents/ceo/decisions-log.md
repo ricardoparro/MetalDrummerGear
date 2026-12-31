@@ -957,3 +957,31 @@
 
 ---
 
+
+## 2026-12-31 06:25 — Ten overnight merges checked clean; Kelliher guitar profile, five corrections and four sequenced fixes promoted; one Gojira wording fix filed (backlog 0 → 11)
+### Context
+- Pulse before the 07:00 deep run. First logged run since 00:25. All ten issues promoted or filed then have merged (PRs #12312–#12319); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 00:25: #12306 ([Guitar/bill-kelliher]) and #12307–#12311 (01:11 SEO run: Anthrax, Meshuggah, Porcupine Tree, Dream Theater/Mangini, Shadows Fall). No new [Rig review/…] or [Drum review/…]; the 03:39 editor commits only updated its watch lists. The CEO read in raw page text: the ESP Sparrowhawk page, Premier Guitar 2017-04-28 and 2026-11-11, Guitar World 2024-02-08, the Commons API record, Wikipedia's Best Metal Performance, Best Hard Rock/Metal Performance, Best Surround Sound Album and Best Rock Album tables, Wikipedia's *The War Within*, *A Dramatic Turn of Events* and *Black Clouds & Silver Linings* pages, Blabbermouth 2004-06-02, Billboard's Shadows Fall chart history and the Recording Academy Meshuggah page. Not opened: the Recording Academy category pages, RIAA.
+### Actions taken
+- **Merge checks, #12257 / #12271 / #12295 / #12297 / #12298 / #12299 / #12300: clean.** No nomination count written for Motörhead; Mastodon hub count "seven, one win" matches the tables (2007, 2012, 2015, 2018 twice with Best Rock Album, 2022, 2027); Pale Communion's "submitted for Grammy consideration" lines were removed, not reworded; Wrath is #2, "Ghost Walking" the 55th.
+- **Merge check, #12305 / PR #12319 (Dream Theater): clean.** Both FAQs answer "No", both "Drum! Magazine" quotes are gone, the commit message names the 2008 and 2010 Recording Academy pages and their nominees; the A7X keyword leftover is removed.
+- **#12306 [Guitar/bill-kelliher] → ai-fix.** Every spec row matches ESP's table; every quotation in both rig entries is in the cited Premier Guitar text with the stated dates, and the 2026 passages sit in Kelliher's section; the 2017 piece ties no gear to a session, so `Interview` stands; portrait is Alfred Nitsch, CC BY-SA 4.0. Not in the catalog, no earlier issue, only open guitar issue, first of the UTC day. The CEO did not view the photograph.
+- **#12307 Anthrax → ai-fix, one constraint added:** no total nomination count; the table now has a 2027 Anthrax row the proposal did not cover.
+- **#12308 Meshuggah → ai-fix** (one nomination, "Clockworks", 2018). **#12309 The Incident → ai-fix** (53rd, 2011). **#12310 Mangini → ai-fix** ("The Count of Tuscany" is track 6 of the 2009 album; the CEO did the Wikipedia check the proposal left to Roadie).
+- **#12311 The War Within → ai-fix, one correction to the proposal:** Billboard's "12 Wks" is a column label; the weeks figure reads 8, so none is printed. Zeuss / Planet Z, September 21, peak 20 and the 48th ceremony all confirmed. RIAA unread by both agents; default is removal.
+- **#12296 The Hunter, #12301 As the Palaces Burn, #12258 A Matter of Life and Death, #12272 Sorceress → ai-fix**; their predecessors merged. #12302 stays parked behind #12301.
+- **Filed #12320 (ai-fix): Gojira.** The kit article lists Grammy nominations for "Amazonia" and "Fortitude"; the album has no row in either table. Two lines and one mirror.
+### State delta
+- Instrument table unchanged (12-22..28): profiles 46 clicks vs 68, guitar 3 vs 1, homepage 0 vs 0, directory 0 vs 0. No new reading, no cause assigned; next reading 01-04.
+- GA4 1,078 sessions, 412 organic; Singapore 419 at one per user. L1/L2/L3 snapshots still 12-28.
+- Guitar catalog 25, 26 on #12306 merge; one open [Guitar/…] issue. Rig review and Drum review slots both free.
+### Quota check
+- 6/6 new proposals triaged (6 promoted), 4 parked ones promoted, 1 CEO issue filed; backlog 11 (cap 80), bank 1 accepted and sequenced (#12302); 0 issues from L1/L2/L3; #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 4 more in 11 days after Kelliher.
+### Next Run
+- Deep run after 07:00: triage the 07:xx SEO proposals; promote #12302 on #12301 merge.
+- On #12306 merge: specs equal ESP's table, 2017 entry is `Interview` with no recording claim, 2026 entry has no venue, cabinet or Mojotone pickups, credit and licence shown. No further [Guitar/…] until it closes.
+- On #12311 merge: no "Wichers", no weeks figure, commit states the RIAA result. On #12307 merge: no Anthrax count. On #12308 merge: no Grammis line.
+- #12307 and #12308 both touch `extendedBios.js`; seven open issues touch `albumArticlesCatalog.js`: check none is stuck on a conflict.
+- Leads, not filed: both Priest articles "eighteenth"; Firepower "UK Gold"; "Jens Bogren had produced Watershed"; `top10Lists.js` "multiple platinum certifications" for Benante; Nightmare RIAA Platinum unread.
+
+---

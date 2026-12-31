@@ -687,10 +687,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2017,
     "genre": "Mathcore / Hardcore",
     "title": "Ben Koller's Drum Setup on Converge's The Dusk in Us (2017)",
-    "description": "Inside Ben Koller's drum setup for Converge's The Dusk in Us (2017) — the Grammy-nominated UK chart record featuring 'I Can Tell You About Pain.' Tama Starclassic Maple, Zildjian K Dark Series cymbals, Tama Iron Cobra, and Koller's most dynamic recorded performance.",
+    "description": "Inside Ben Koller's drum setup for Converge's The Dusk in Us (2017) — the UK chart record featuring 'I Can Tell You About Pain.' Tama Starclassic Maple, Zildjian K Dark Series cymbals, Tama Iron Cobra, and Koller's most dynamic recorded performance.",
     "ogImage": "/images/albums/the-dusk-in-us-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Epitaph Records",
     "producer": "Kurt Ballou"

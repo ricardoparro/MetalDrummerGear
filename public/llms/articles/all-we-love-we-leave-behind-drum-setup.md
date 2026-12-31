@@ -69,7 +69,7 @@ For the complete Converge drumming arc:
 - [Ben Koller — Full Drummer Profile](/drummer/ben-koller)
 - [Jane Doe Drum Setup (2001)](/articles/jane-doe-drum-setup) — the mathcore landmark
 - [Axe to Fall Drum Setup (2009)](/articles/axe-to-fall-drum-setup) — the all-star expansion
-- [The Dusk in Us Drum Setup (2017)](/articles/the-dusk-in-us-drum-setup) — the Grammy-nominated evolution
+- [The Dusk in Us Drum Setup (2017)](/articles/the-dusk-in-us-drum-setup) — the 2017 follow-up
 
 All We Love We Leave Behind is the middle chapter of a story that began with Jane Doe's controlled chaos and continues to unfold. Ben Koller's drum setup tells that story from behind the kit — the same reliable Tama, the same Vic Firth hickory, the same relentless forward momentum.
 
@@ -126,4 +126,4 @@ A: All We Love We Leave Behind (2012) is considered Converge's most melodically 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

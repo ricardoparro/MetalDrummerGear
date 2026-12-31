@@ -1,6 +1,6 @@
 # Ben Koller's Drum Setup on Converge's The Dusk in Us (2017)
 
-> Inside Ben Koller's drum setup for Converge's The Dusk in Us (2017) — the Grammy-nominated UK chart record featuring 'I Can Tell You About Pain.' Tama Starclassic Maple, Zildjian K Dark Series cymbals, Tama Iron Cobra, and Koller's most dynamic recorded performance.
+> Inside Ben Koller's drum setup for Converge's The Dusk in Us (2017) — the UK chart record featuring 'I Can Tell You About Pain.' Tama Starclassic Maple, Zildjian K Dark Series cymbals, Tama Iron Cobra, and Koller's most dynamic recorded performance.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Ben Koller](/llms/drummers/ben-koller.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on November 3, 2017 on Epitaph Records, Converge's The Dusk in Us arrived five years after All We Love We Leave Behind — and proved that the band's evolution toward dynamic sophistication had continued without pause. The album entered the UK charts, earned a Grammy Award nomination for Best Metal Performance, and produced "I Can Tell You About Pain" as its defining single. For a band that began in the basement of hardcore, these achievements were a measure of how far Converge had carried their uncompromising approach into mainstream critical consciousness.
+Released on November 3, 2017 on Epitaph Records, Converge's The Dusk in Us arrived five years after All We Love We Leave Behind — and proved that the band's evolution toward dynamic sophistication had continued without pause. The album entered the UK charts and produced "I Can Tell You About Pain" as its defining single. For a band that began in the basement of hardcore, these achievements were a measure of how far Converge had carried their uncompromising approach into mainstream critical consciousness.
 
 Ben Koller's drum setup on The Dusk in Us represents the fully settled form of the rig he had been developing since the early 2010s. The Tama Starclassic Maple — with its all-maple shells — is his established kit. The Zildjian K Dark Series cymbal configuration is locked in. The Vic Firth American Classic 5B sticks, the Tama Iron Cobra, the Evans heads — all are now the standard rather than the in-progress choice.
 
@@ -59,9 +59,9 @@ The K Custom Ride 21" has more extended use on The Dusk in Us than on earlier Co
 
 The K China 18" and K Splash 10" serve their established accent functions, with the China marking the most violent transitions and the Splash punctuating syncopated figures throughout.
 
-## The Grammy-Nominated Peak of the Converge Drumming Arc
+## The Peak of the Converge Drumming Arc
 
-The Dusk in Us is where the Ben Koller / Converge story reaches its critical apex — a Grammy-nominated, UK-charting record that demonstrated a hardcore band could achieve the highest level of mainstream recognition without compromising a single element of what made them great. For drummers studying Koller's approach, it is the most complete document of his playing: the full dynamic range, the settled gear, the mastery of the blast-and-breakdown vocabulary applied to the most sophisticated Converge songwriting yet.
+The Dusk in Us is where the Ben Koller / Converge story reaches its critical apex — a UK-charting record that demonstrated a hardcore band could reach a wider audience without compromising a single element of what made them great. For drummers studying Koller's approach, it is the most complete document of his playing: the full dynamic range, the settled gear, the mastery of the blast-and-breakdown vocabulary applied to the most sophisticated Converge songwriting yet.
 
 Every element of the setup earns its place:
 - **Tama Starclassic Maple**: All-maple versatility for the album's widest dynamic range
@@ -77,13 +77,12 @@ The complete Converge arc that The Dusk in Us completes:
 - [Axe to Fall Drum Setup (2009)](/articles/axe-to-fall-drum-setup) — the all-star expansion
 - [All We Love We Leave Behind Drum Setup (2012)](/articles/all-we-love-we-leave-behind-drum-setup) — the melodic turning point
 
-Twenty years of Converge drumming culminated in this record. Same drummer, same Iron Cobra, same relentless commitment — now carrying a Grammy nomination and a place in the mainstream critical conversation. Ben Koller's drum setup on The Dusk in Us is the definitive evidence that hardcore drumming, done with this level of care and musicality, can go anywhere.
+Twenty years of Converge drumming culminated in this record. Same drummer, same Iron Cobra, same relentless commitment. Ben Koller's drum setup on The Dusk in Us is the definitive evidence that hardcore drumming, done with this level of care and musicality, can go anywhere.
 
 ## Key Facts
 
 - Released November 3, 2017 on Epitaph Records
 - Produced by Kurt Ballou at GodCity Studio
-- Grammy nomination for Best Metal Performance
 - UK chart entry — broad critical reach
 - Koller's fully settled Tama Starclassic Maple era
 - Most dynamic recorded Converge performance
@@ -112,10 +111,6 @@ A: Ben Koller uses Zildjian K Dark Series cymbals on The Dusk in Us. His full se
 
 A: Ben Koller's complete drum setup on The Dusk in Us (2017): Tama Starclassic Maple (all-maple shells) with single 22" bass drum; Tama S.L.P. 14" x 6" Brass snare; Zildjian K Dark Series Hi-Hats (14"), K Dark Series Crashes (18" and 19"), K Custom Ride (21"), K China (18"), K Splash (10"); Tama Iron Cobra single pedal; Vic Firth American Classic 5B sticks; Evans heads (G2 Coated on tom batters, G1 Coated on snare batter, EMAD on bass). Produced by Kurt Ballou at GodCity Studio in Salem, Massachusetts.
 
-**Q: Was The Dusk in Us Grammy nominated?**
-
-A: Yes. The Dusk in Us (2017) by Converge received a Grammy Award nomination for Best Metal Performance — a milestone for one of hardcore's most uncompromising bands. The album also entered the UK charts, signaling the broadest mainstream critical reception Converge had achieved to that point. Ben Koller's drumming on the record — his most dynamically sophisticated Converge performance — was central to the album's critical success.
-
 ## Related Articles
 
 - [Ben Koller's Complete Drum Setup — Converge Gear Guide](https://metalforge.io/articles/ben-koller-drum-setup)
@@ -133,4 +128,4 @@ A: Yes. The Dusk in Us (2017) by Converge received a Grammy Award nomination for
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/ben-koller"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-31"
 ---
 
 # Ben Koller — Drum Kit & Gear Setup
@@ -51,7 +51,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
 - **2010** — Formed All Pigs Must Die with members of Hope Conspiracy
 - **2012** — Co-founded Mutoid Man with Stephen Brodsky (Cave In)
 - **2012** — Released "All We Love We Leave Behind" with Converge
-- **2017** — Released "The Dusk in Us" with Converge, Grammy-nominated
+- **2017** — Released "The Dusk in Us" with Converge
 - **2021** — Released "Bloodmoon: I" with Converge featuring Chelsea Wolfe
 - **2024** — Continued touring and recording with multiple projects
 
@@ -81,7 +81,7 @@ Ben Koller's drumming style is characterized by relentless intensity, creative c
 - **Converge - No Heroes** (2006, Epitaph) — Return to aggression
 - **Converge - Axe to Fall** (2009, Epitaph) — Guest-heavy collaboration
 - **Converge - All We Love We Leave Behind** (2012, Epitaph) — Critical acclaim
-- **Converge - The Dusk in Us** (2017, Epitaph) — Grammy-nominated
+- **Converge - The Dusk in Us** (2017, Epitaph)
 - **Converge - Bloodmoon: I** (2021, Epitaph) — With Chelsea Wolfe
 - **Mutoid Man - Bleeder** (2015, Sargent House) — Heavy rock project
 - **Mutoid Man - War Moans** (2017, Sargent House) — Rock evolution
@@ -235,4 +235,4 @@ Dated brand-endorsement timeline: [Ben Koller's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

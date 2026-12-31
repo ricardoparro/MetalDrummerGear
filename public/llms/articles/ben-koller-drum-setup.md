@@ -58,7 +58,7 @@ The K China 18" is Koller's exclamation point — trashy, aggressive, fast-decay
 
 ## Twenty-Five Years in the Pit
 
-Ben Koller has spent over 25 years as the engine of Converge — one of the most uncompromising, consistently excellent bands in heavy music. From the landmark chaos of "Jane Doe" to the Grammy-nominated "The Dusk in Us" and the collaborative ambition of "Bloodmoon: I," his drum setup has been the physical foundation of every performance and recording.
+Ben Koller has spent over 25 years as the engine of Converge — one of the most uncompromising, consistently excellent bands in heavy music. From the landmark chaos of "Jane Doe" to "The Dusk in Us" and the collaborative ambition of "Bloodmoon: I," his drum setup has been the physical foundation of every performance and recording.
 
 His gear philosophy reflects Converge's broader ethos: nothing unnecessary, everything purposeful, total commitment to the song above technical showmanship. The Tama Starclassic Maple doesn't have the flagship price tag of Tama's top-tier kits — but it has the shell quality, hardware durability, and tonal character that 250-show touring years demand. The Zildjian K Dark Series setup isn't chosen for brand prestige — it's chosen because its controlled darkness and the brighter K Custom Ride cover every expressive need Converge's music places on his cymbal work.
 
@@ -140,4 +140,4 @@ A: Ben Koller's current Converge drum setup is built around a Tama Starclassic M
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

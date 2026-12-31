@@ -22,7 +22,7 @@ Mangini, born April 18, 1963, in Newton, Massachusetts, arrived as a double cred
 
 "A Dramatic Turn of Events," released September 13, 2011, on Roadrunner Records, was the direct product of this transition. Recorded at Cove City Sound Studios in Glen Cove, New York, the album was co-produced by John Petrucci and Mike Mangini himself — a remarkable degree of trust for a debut appearance. Tracks like "On the Backs of Angels," "Build Me Up Break Me Down," and "Lost Not Forgotten" challenged Mangini to serve compositions he had not shaped from scratch, while "Bridges in the Sky" and "Breaking All Illusions" gave him room to demonstrate the full complexity of his arsenal.
 
-The album debuted at number eight on the Billboard 200 and earned Grammy nominations. More importantly, it answered the central question: Dream Theater not only survived the transition, it found a drummer whose technical capabilities arguably exceeded even those of his legendary predecessor. This article breaks down every piece of gear Mike Mangini used to deliver that performance.
+The album debuted at number eight on the Billboard 200 and earned the band its first Grammy nomination, for "On the Backs of Angels". More importantly, it answered the central question: Dream Theater not only survived the transition, it found a drummer whose technical capabilities arguably exceeded even those of his legendary predecessor. This article breaks down every piece of gear Mike Mangini used to deliver that performance.
 
 ## Gear Breakdown
 
@@ -124,4 +124,4 @@ A: The two Mikes represent distinctly different but equally valid approaches to 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -343,11 +343,6 @@ export const articles = {
         "youtubeId": "TsdIO8RHMTc",
         "title": "Blood and Thunder - Official Music Video",
         "description": "Official video for the Leviathan single"
-      },
-      {
-        "youtubeId": "wNFyE2FlWjo",
-        "title": "Brann Dailor (Mastodon) - Hearts Alive (Drum Cam)",
-        "description": "Close-up view of flowing technique"
       }
     ],
     "buyingGuide": {

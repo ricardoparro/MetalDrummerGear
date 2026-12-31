@@ -1983,11 +1983,6 @@ This guide explores how to develop Brann's flowing style while maintaining the g
     },
     videos: [
       {
-        title: "Brann Dailor (Mastodon) - Hearts Alive (Drum Cam)",
-        url: "https://www.youtube.com/watch?v=wNFyE2FlWjo",
-        description: "Watch Brann's flowing style on a prog metal masterpiece"
-      },
-      {
         title: "Brann Dailor (Mastodon) - Blood and Thunder",
         url: "https://www.youtube.com/watch?v=q8B4mSW5e88",
         description: "Raw power and creativity in one performance"

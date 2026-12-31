@@ -1,22 +1,20 @@
 # Mike Mangini's Kit on 'A View from the Top of the World' (Dream Theater, 2021)
 
-> Dream Theater's 15th studio album (2021), the last with Mike Mangini — their first self-produced record. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.
+> Dream Theater's 15th studio album (2021), the last with Mike Mangini — recorded at DTHQ and produced by John Petrucci. Full breakdown of Mike Mangini's Pearl Reference Pure drums, Sabian HHX cymbals, and the drum setup on Dream Theater's A View from the Top of the World.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mike Mangini](/llms/drummers/mike-mangini.md)
 **Band / Album:** Dream Theater — *A View from the Top of the World* (2021)
 **Genre:** Progressive Metal
 **Label:** InsideOut Music
-**Studio:** Yonderbarn Studios, Hurleyville, New York
-**Producer:** Dream Theater
+**Studio:** DTHQ (Dream Theater Headquarters), Long Island, New York
+**Producer:** John Petrucci
 
 ## Overview
 
-A View from the Top of the World, released October 22, 2021, on InsideOut Music, is Dream Theater's 15th studio album and a landmark in the band's history: it is the first record the band produced entirely themselves, without an outside producer. That decision shaped how Mike Mangini approached its drum performances.
+A View from the Top of the World, released October 22, 2021, on InsideOut Music, is Dream Theater's 15th studio album and the last recorded with Mike Mangini on drums.
 
-The self-production decision was not a default — it was a deliberate choice reflecting the band's confidence in their collective studio knowledge after over three decades of recording experience. Mangini himself had co-produced A Dramatic Turn of Events in 2011, an unusual credit for a drummer making his debut. By 2021, with five albums as Dream Theater's drummer behind him, his input on drum sound decisions — shell selection, head choices, room mic placement, mix balancing — was fully integrated into the band's production process. A View from the Top of the World formalized that role.
-
-The album was recorded at Yonderbarn Studios in Hurleyville, New York, the same facility used for Distance Over Time (2019). The return to a familiar environment let the band build on the organic approach they had developed in the 2019 sessions while adding the refinements that two additional years of touring and performing those arrangements had produced.
+The album was recorded at DTHQ (Dream Theater Headquarters), the band's newly built headquarters on Long Island, New York — in the band's words, "a combination live recording studio, rehearsal space, control room, equipment storage, and creative hive" ([dreamtheater.net](https://dreamtheater.net/discography-item/a-view-from-the-top-of-the-world/)). It was produced by guitarist John Petrucci, with engineering and additional production by James "Jimmy T" Meslin and mixing and mastering by Andy Sneap ([Blabbermouth](https://blabbermouth.net/news/dream-theater-announces-a-view-from-the-top-of-the-world-album-u-s-tour)).
 
 The album's centerpiece is its closing title track — a 20-minute progressive epic that draws on every element of Dream Theater's compositional history. For Mangini, sustaining the dynamic range, technical precision, and musical expression across 20 unbroken minutes is a different challenge from track-by-track studio work. His performance on 'A View from the Top of the World' stands as one of the most demanding extended drum performances in modern progressive metal.
 
@@ -35,8 +33,6 @@ Mangini continued with the Pearl Reference Pure shells for A View from the Top o
 
 The configuration reflects Mangini's established extended setup: four rack toms (8" through 13"), two floor toms (16"x14" and 16"x16"), and a single 22" bass drum with Pearl Eliminator Redline double pedals. This is the same fundamental architecture Mangini has used since his integration into Dream Theater, refined over a decade of touring and recording to ergonomically optimal placement.
 
-For A View from the Top of the World specifically, the consistency of equipment was an asset. The album's self-production model meant that the band was making all mix decisions themselves — having established, well-understood drum tones reduced variables in an already complex production process. Mangini knew exactly how the Reference Pure shells behaved in the Yonderbarn space; the band knew what to expect from the drum sound at every stage of tracking and mixing.
-
 The 20-minute title track is where the kit's full range is deployed most comprehensively. Extended progressive compositions require a drum setup that can deliver both intimate passages and full-intensity metal across an unbroken performance. The Reference Pure's dynamic sensitivity handles quiet sections; its maple warmth and natural projection handle the climactic sequences without requiring different instruments mid-piece.
 
 ### Pearl Reference Snare: Precision Across 20 Minutes
@@ -44,8 +40,6 @@ The 20-minute title track is where the kit's full range is deployed most compreh
 Mangini's Pearl Reference 14" x 6.5" maple snare continued as his primary snare for A View from the Top of the World. The drum's balanced response — warm tone from the maple shell, precise articulation at both light and heavy dynamics — matched the demands of an album that asked the snare to perform across 20-minute compositions.
 
 The title track alone requires the snare to serve multiple musical functions: driving the heavy riff sections with authoritative crack, providing subtle ghost note texture in the atmospheric passages, and maintaining consistency across a performance that continues long past the point where fatigue might affect less-prepared drummers. The Pearl Reference's design supports all of these demands: the 6.5" depth provides the body needed for projection, while the maple shell's natural sensitivity preserves ghost note detail.
-
-For the album's self-production context, Mangini's established familiarity with this snare's sound was also pragmatic — when the band is making its own mix decisions, having well-understood instruments reduces guesswork at every stage.
 
 ### Sabian HHX Evolution: Musical Depth for DT's Most Ambitious Record
 
@@ -59,7 +53,7 @@ The 14" HHX Evolution hi-hats provide the nuanced articulation that Mangini's gr
 
 ## The Final Chapter of the Mangini Era
 
-A View from the Top of the World stands as the culmination of Mike Mangini's Dream Theater chapter: ten years of integration, refinement, and contribution distilled into a self-produced album that the band made entirely on their own terms. Pearl Reference Pure shells, Sabian HHX Evolution cymbals, Pearl Eliminator Redline pedals — the gear by 2021 was settled, understood, and optimized. The variables Mangini was working with were musical, not technical.
+A View from the Top of the World stands as the culmination of Mike Mangini's Dream Theater chapter: ten years of integration, refinement, and contribution distilled into an album recorded at DTHQ, the band's own headquarters, and produced by John Petrucci. Pearl Reference Pure shells, Sabian HHX Evolution cymbals, Pearl Eliminator Redline pedals — the gear by 2021 was settled, understood, and optimized. The variables Mangini was working with were musical, not technical.
 
 In Dream Theater's discography, A View from the Top of the World occupies a specific position: it is the answer to 'what is the last Dream Theater album with Mike Mangini?' The combination of Jordan Rudess and Mangini as confirmed performers makes it a strong entity anchor for discography navigation.
 
@@ -71,13 +65,12 @@ For the complete Mangini gear history, visit the [Mike Mangini drummer profile](
 ## Key Facts
 
 - Dream Theater's 15th studio album, released October 22, 2021
-- First album self-produced by Dream Theater — no outside producer
-- Recorded at Yonderbarn Studios, Hurleyville, New York
+- Produced by John Petrucci
+- Recorded at DTHQ (Dream Theater Headquarters), Long Island, New York
 - Most recent Dream Theater studio album as of 2021
 - Contains the 20-minute title track — Mangini's most extended single-piece performance
 - Jordan Rudess and Mike Mangini confirmed lineup — strong prog metal entity anchor pair
 - Pearl Reference Pure — single-species maple, consistent with Distance Over Time era
-- Well-established setup reduced production variables in self-produced context
 - Extended tom configuration used across the 20-minute title track performance
 - Single 22" bass drum with Pearl Eliminator Redline double pedal
 - Same fundamental architecture Mangini developed across a decade with Dream Theater
@@ -92,7 +85,7 @@ A: On A View from the Top of the World (2021), Mike Mangini used Pearl Reference
 
 **Q: Is A View from the Top of the World Dream Theater's newest album?**
 
-A: No. Parasomnia (February 2025), recorded after Mike Portnoy's return to the band, is newer ([Blabbermouth, October 13, 2026](https://blabbermouth.net/news/dream-theater-begins-work-on-17th-studio-album)). A View from the Top of the World, released October 22, 2021, is Dream Theater's 15th studio album and the final one recorded with Mike Mangini as drummer. The album was the band's first self-produced record, recorded at Yonderbarn Studios in Hurleyville, New York. For Dream Theater's earlier Mangini-era albums, see the [Distance Over Time drum setup (2019)](/articles/distance-over-time-drum-setup) and the [A Dramatic Turn of Events drum setup (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
+A: No. Parasomnia (February 2025), recorded after Mike Portnoy's return to the band, is newer ([Blabbermouth, October 13, 2026](https://blabbermouth.net/news/dream-theater-begins-work-on-17th-studio-album)). A View from the Top of the World, released October 22, 2021, is Dream Theater's 15th studio album and the final one recorded with Mike Mangini as drummer. The album was recorded at DTHQ (Dream Theater Headquarters), the band's newly built headquarters on Long Island, New York, and produced by John Petrucci ([Blabbermouth](https://blabbermouth.net/news/dream-theater-announces-a-view-from-the-top-of-the-world-album-u-s-tour)). For Dream Theater's earlier Mangini-era albums, see the [Distance Over Time drum setup (2019)](/articles/distance-over-time-drum-setup) and the [A Dramatic Turn of Events drum setup (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
 
 **Q: What is the drum setup on the 'A View from the Top of the World' title track?**
 
@@ -100,7 +93,7 @@ A: The closing title track is a 20-minute progressive epic that deploys Mangini'
 
 **Q: How is A View from the Top of the World different from Distance Over Time?**
 
-A: Both albums were recorded at Yonderbarn Studios with Pearl Reference Pure drums and Sabian HHX/AAX cymbals, but A View from the Top of the World introduced one key structural change: it was the first Dream Theater album produced entirely by the band themselves, without an outside producer. Where Distance Over Time was produced by John Petrucci in his role as producer/guitarist, AVFTTOTW gave the full band — including Mangini — direct control over all production decisions. The album is also compositionally more ambitious in scope, anchored by its 20-minute title track. Both Distance Over Time and AVFTTOTW are cross-linked in the [Distance Over Time drum setup article](/articles/distance-over-time-drum-setup). For Mangini's debut with Dream Theater, see [A Dramatic Turn of Events (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
+A: Both albums were recorded with Pearl Reference Pure drums and Sabian HHX/AAX cymbals and produced by John Petrucci, but not in the same place: A View from the Top of the World was recorded at DTHQ (Dream Theater Headquarters), the band's newly built headquarters on Long Island, New York, rather than at the studio used for Distance Over Time. The album is also compositionally more ambitious in scope, anchored by its 20-minute title track. Both Distance Over Time and AVFTTOTW are cross-linked in the [Distance Over Time drum setup article](/articles/distance-over-time-drum-setup). For Mangini's debut with Dream Theater, see [A Dramatic Turn of Events (2011)](/articles/a-dramatic-turn-of-events-drum-setup).
 
 ## Related Articles
 
@@ -116,4 +109,4 @@ A: Both albums were recorded at Yonderbarn Studios with Pearl Reference Pure dru
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

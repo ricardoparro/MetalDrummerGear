@@ -10,7 +10,7 @@ last_updated: "2026-07-01"
 
 # Mike Mangini Drum Kit Evolution — Complete Timeline
 
-Mike Mangini, a Guinness World Record holder for drumming speed and former Berklee College of Music professor, won Dream Theater's brutal, internationally documented 2010 open audition against six other world-class drummers to replace founding member Mike Portnoy — one of the most publicly scrutinized drum-seat transitions in progressive metal history. This timeline documents his complete gear evolution from the session and world-record years with Steve Vai, Extreme, and Annihilator, through the Pearl Masterworks Maple setup that introduced him on A Dramatic Turn of Events, into the Pearl Reference Pure rig recorded at Yonderbarn Studios for Distance Over Time and A View from the Top of the World, and the Pearl Reference Series configuration that carried him through Dream Theater's 2023 lineup change.
+Mike Mangini, a Guinness World Record holder for drumming speed and former Berklee College of Music professor, won Dream Theater's brutal, internationally documented 2010 open audition against six other world-class drummers to replace founding member Mike Portnoy — one of the most publicly scrutinized drum-seat transitions in progressive metal history. This timeline documents his complete gear evolution from the session and world-record years with Steve Vai, Extreme, and Annihilator, through the Pearl Masterworks Maple setup that introduced him on A Dramatic Turn of Events, into the Pearl Reference Pure rig recorded at Yonderbarn Studios for Distance Over Time and at DTHQ (Dream Theater Headquarters) for A View from the Top of the World, and the Pearl Reference Series configuration that carried him through Dream Theater's 2023 lineup change.
 
 See also: [Mike Mangini drummer profile](/llms/drummers/mike-mangini.md)
 
@@ -69,7 +69,7 @@ A: When Dream Theater opened a historic, publicly documented audition in 2010 to
 **Tours:** Distance Over Time Tour 2019, 20th Anniversary Tour 2021–2022
 
 **Q: What drums did Mike Mangini use on Distance Over Time?**
-A: After The Astonishing's sprawling concept-album approach divided fans, Dream Theater stripped back for Distance Over Time (2019), written and recorded at Yonderbarn Studios — John Petrucci's residential facility in Hurleyville, New York — in a live-in-the-room process that produced Mangini's most natural, spontaneous studio performances. He switched to a Pearl Reference Pure shell pack, a 100% maple kit whose organic warmth suited Yonderbarn's acoustics, while keeping his Sabian cymbals, Pearl Eliminator Redline pedals, and Vater signature sticks unchanged. The same setup carried through A View from the Top of the World (2021), Dream Theater's first fully self-produced album.
+A: After The Astonishing's sprawling concept-album approach divided fans, Dream Theater stripped back for Distance Over Time (2019), written and recorded at Yonderbarn Studios — John Petrucci's residential facility in Hurleyville, New York — in a live-in-the-room process that produced Mangini's most natural, spontaneous studio performances. He switched to a Pearl Reference Pure shell pack, a 100% maple kit whose organic warmth suited Yonderbarn's acoustics, while keeping his Sabian cymbals, Pearl Eliminator Redline pedals, and Vater signature sticks unchanged. The same setup carried through A View from the Top of the World (2021), recorded at DTHQ (Dream Theater Headquarters) on Long Island and produced by John Petrucci.
 
 - **Drums:** Pearl Reference Pure — 100% maple shells; single 22" bass drum, four rack toms (8"–13"), two floor toms (16"x14", 16"x16") *(switch from hybrid Masterworks Maple)*
 - **Snare:** Pearl Reference Snare 14"x6.5" — maple shell *(switch)*
@@ -82,7 +82,7 @@ A: After The Astonishing's sprawling concept-album approach divided fans, Dream 
 **Key developments:**
 - Switched from Pearl Masterworks Maple to 100% maple Pearl Reference Pure shells
 - Distance Over Time (2019) — recorded live-in-room at Yonderbarn Studios, debuted at #7 Billboard 200
-- A View from the Top of the World (2021) — Dream Theater's first fully self-produced album
+- A View from the Top of the World (2021) — recorded at DTHQ (Dream Theater Headquarters), Long Island, produced by John Petrucci
 - 20-minute title track stands among Mangini's most demanding extended performances
 
 ---

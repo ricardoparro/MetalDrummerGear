@@ -1521,7 +1521,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's Worship Music (2011) — the Joey Belladonna reunion album that debuted at #12 on the Billboard 200 and yielded the Grammy-nominated 'I'm Alive.' Tama Starclassic Maple, his original chain-drive pedal setup, and the modern thrash configuration behind 'In the End' and 'The Devil You Know.'",
     "ogImage": "/images/albums/worship-music-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Megaforce Records",
     "producer": "Jay Ruston"
@@ -1545,7 +1545,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's For All Kings (2016) — the album that debuted at #9 US and No. 21 UK, closing the modern Anthrax arc. Tama Starclassic Maple, Speed Cobra pedals, and the refined thrash configuration behind 'Evil Twin' and 'Zero Tolerance.'",
     "ogImage": "/images/albums/for-all-kings-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-12-30",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Megaforce Records",
     "producer": "Jay Ruston"
@@ -1765,7 +1765,7 @@ export const ALBUM_ARTICLES_META = {
     "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Machine"
+    "producer": "Josh Wilbur"
   },
   "resolution-drum-setup": {
     "moduleFile": "chris-adler",
@@ -3147,7 +3147,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Gavin Harrison's kit on Porcupine Tree's double-disc concept album The Incident (2009) — Sonor SQ2 drums and Zildjian K Custom Special Dry cymbals on PT's most ambitious record.",
     "ogImage": "/images/drummers/gavin-harrison.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "articleType": "drummer-kit",
     "band": "Porcupine Tree",
@@ -9752,7 +9752,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Koloss (2012). Discover the gear behind 'Do Not Look Down' — Haake's most-cited single groove — and how Koloss balanced extreme heaviness with refined polyrhythmic accessibility.",
     "ogImage": "/images/albums/koloss-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Meshuggah"
@@ -9776,7 +9776,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live-to-tape changed everything about this album's drum sound.",
     "ogImage": "/images/albums/violent-sleep-of-reason-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Meshuggah & Tue Madsen"
@@ -9800,7 +9800,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Immutable (2022). Discover the Sonor SQ2 Heavy Beech kit, two independent Tama Speed Cobra single pedals, Sabian HHX/AAX cymbals, and how COVID-delayed production shaped his most refined modern setup.",
     "ogImage": "/images/albums/immutable-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Atomic Fire Records",
     "producer": "Meshuggah & Tue Madsen"

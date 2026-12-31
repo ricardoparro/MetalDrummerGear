@@ -31,7 +31,7 @@ Recorded at NRG Recording Studios in North Hollywood and Suburban Soul Studios i
 
 ### The Mapex Black Panther Velvetone: Adler's Signature Setup, Fully Matured
 
-By VII: Sturm und Drang, Chris Adler had spent three full years touring and recording on the Mapex Black Panther Velvetone platform he'd returned to on Resolution (2012), and the kit shows up on this record as a fully settled, road-tested tool rather than a fresh gear decision. The maple/walnut hybrid shell formula — walnut plies adding low-mid body and sustain to maple's natural attack — remained unchanged, but Josh Wilbur's second consecutive production with the band meant the mic placement and drum tuning had already been dialed in during the Resolution sessions.
+By VII: Sturm und Drang, Chris Adler had spent three full years touring and recording on the Mapex Black Panther Velvetone platform he'd returned to on Resolution (2012), and the kit shows up on this record as a fully settled, road-tested tool rather than a fresh gear decision. The maple/walnut hybrid shell formula — walnut plies adding low-mid body and sustain to maple's natural attack — remained unchanged, but Josh Wilbur's third consecutive production with the band meant the mic placement and drum tuning had already been dialed in during the Resolution sessions.
 
 The dual 22" x 18" bass drum configuration carried through from every album since Ashes of the Wake. Two independent kick drums, rather than a single shell with a double pedal, gave Adler consistent tonal separation between feet and the visual presence Lamb of God's stage shows demanded. On VII, the kick tone sits slightly looser and more open than Resolution's tighter attack — a byproduct of both the album's more atmospheric songwriting on tracks like "Footprints" and "Anthropoid," and Adler's more relaxed, groove-first approach to this material.
 
@@ -109,7 +109,7 @@ A: VII: Sturm und Drang was the first Lamb of God album written and recorded aft
 
 **Q: Where was VII: Sturm und Drang recorded?**
 
-A: VII: Sturm und Drang was recorded at NRG Recording Studios in North Hollywood, California, and Suburban Soul Studios in Torrance, California, with producer Josh Wilbur — his second consecutive Lamb of God album after Resolution (2012). It was released July 24, 2015 through Epic Records in North America and Nuclear Blast internationally.
+A: VII: Sturm und Drang was recorded at NRG Recording Studios in North Hollywood, California, and Suburban Soul Studios in Torrance, California, with producer Josh Wilbur — his third consecutive Lamb of God album after Wrath (2009) and Resolution (2012). It was released July 24, 2015 through Epic Records in North America and Nuclear Blast internationally.
 
 ## Related Articles
 

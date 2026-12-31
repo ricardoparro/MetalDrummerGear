@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-31/early",
+  "window": "2026-12-31/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -217,27 +217,6 @@
       "slug": "nita-strauss",
       "added": "2026-12-23",
       "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "-UmHj59xFnk",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "pTNU7dPcSSs",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "mmhcjLiSswE",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
       "status": "pending"
     },
     {
@@ -767,6 +746,41 @@
     },
     {
       "id": "hle37NE5MfI",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "aNsvDpyGo6E",
+      "slug": null,
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "AFE2YKMjs2U",
+      "slug": "paul-gilbert",
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "-UmHj59xFnk",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "pTNU7dPcSSs",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "mmhcjLiSswE",
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-31",

@@ -355,5 +355,12 @@
     "slot": "daily",
     "slug": "frost",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-31",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "mark-morton",
+    "result": "proposed"
   }
 ]

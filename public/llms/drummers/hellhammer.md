@@ -6,7 +6,7 @@ country: "Norway"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/hellhammer"
 source: "https://metalforge.io"
-last_updated: "2026-12-20"
+last_updated: "2026-12-30"
 ---
 
 # Hellhammer — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Hellhammer's drum kit and gear setup. Hellhammer is a professional metal drummer
 | Country | Norway |
 | Primary brand | Sonor |
 | Drum kit | Sonor SQ2 Heavy Beech |
-| Signature snare | Sonor SQ2 14x5.5" Maple |
+| Snare | Sonor SQ2 14x5.5" Maple |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -237,4 +237,4 @@ Dated brand-endorsement timeline: [Hellhammer's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

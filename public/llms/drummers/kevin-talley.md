@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/kevin-talley"
 source: "https://metalforge.io"
-last_updated: "2026-12-22"
+last_updated: "2026-12-30"
 ---
 
 # Kevin Talley — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Kevin Talley's drum kit and gear setup. Kevin Talley is a professional metal dru
 | Country | USA |
 | Primary brand | Pearl |
 | Drum kit | Pearl Masters Custom, Red Wine finish (2006, Chimaira era): 9x10, 10x12, 12x14 rack toms, 16x16 floor tom, 16x22 kick drum |
-| Signature snare | 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era) |
+| Snare | 6½x14 maple free-floating snare (or brass shell) (2006, Chimaira era) |
 | Sticks | Ahead 5B (2006, Chimaira era) |
 
 ## Kit Overview
@@ -230,4 +230,4 @@ Dated brand-endorsement timeline: [Kevin Talley's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-22 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

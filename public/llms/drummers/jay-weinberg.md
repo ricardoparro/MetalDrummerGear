@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "SJC"
 profile_url: "https://metalforge.io/drummer/jay-weinberg"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-30"
 ---
 
 # Jay Weinberg — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Jay Weinberg's drum kit and gear setup. Jay Weinberg is a professional metal dru
 | Country | USA |
 | Primary brand | SJC |
 | Drum kit | SJC Custom Drums (OBEY x ST Collaboration Kit) |
-| Signature snare | SJC Jay Weinberg "The Crucible" 14x6.5" 48-ply Brass |
+| Snare | SJC Jay Weinberg "The Crucible" 14x6.5" 48-ply Brass |
 | Sticks | Vater Jay Weinberg 908 Signature |
 
 ## Kit Overview
@@ -231,4 +231,4 @@ Dated brand-endorsement timeline: [Jay Weinberg's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

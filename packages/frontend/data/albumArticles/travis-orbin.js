@@ -4,7 +4,7 @@ export const articles = {
     "slug": "travis-orbin-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Travis Orbin",
-    "drummerId": 21,
+    "drummerId": 39,
     "relatedDrummerSlug": "travis-orbin",
     "band": "Periphery",
     "bands": [

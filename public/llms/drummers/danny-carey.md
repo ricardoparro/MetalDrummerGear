@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/danny-carey"
 source: "https://metalforge.io"
-last_updated: "2026-12-15"
+last_updated: "2026-12-30"
 ---
 
 # Danny Carey — Drum Kit & Gear Setup
@@ -34,6 +34,9 @@ Danny Carey’s drum kit on Tool’s 2023 tour used Sonor SQ2 shells of differen
 Drum tech Joe Slaby showed three 14 × 8-inch snare options for that tour leg. Two were bronze, one with ten lugs and one with twelve. The ten-lug beech snare kept the same dimensions while changing the shell material.
 
 Around the acoustic drums, Slaby pointed out a purple 22-inch Paiste Dry Heavy Ride called the Monad and a pair of 12-inch Stewart Copeland Signature hi-hats in the center of the kit. Carey could trigger different samples by striking different zones of a Mandala pad. Slaby traced those sounds to Native Instruments Battery running on a computer with a Universal Audio Apollo x6 interface.
+
+- [MusicRadar · Carey and Joe Slaby, 2023](https://www.musicradar.com/news/tool-danny-carey-drum-kit-tour-joe-slaby)
+- [Modern Drummer · Slaby’s Tool kit walkthrough](https://www.moderndrummer.com/drum-videos/danny-carey-tool-tour-kit-rundown/)
 
 ## Biography
 
@@ -242,4 +245,4 @@ Dated brand-endorsement timeline: [Danny Carey's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

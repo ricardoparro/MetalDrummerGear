@@ -101,8 +101,8 @@ const drummers = [
     genre: 'Nu Metal / Thrash Metal',
     image: '/images/drummers/eloy-casagrande.webp',
     gear: {
-      drums: 'Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
-      snare: 'Tama Bell Brass 14x5.5" (BB146)',
+      drums: 'Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
+      snare: 'Tama PBB146 (14×6 in) and BB156 (14×6.5 in)',
       cymbals: 'Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)',
       hardware: 'Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads',
       sticks: 'Promark Eloy Casagrande Signature',

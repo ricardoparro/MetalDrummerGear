@@ -4,7 +4,7 @@ export const articles = {
     "slug": "whats-in-brann-dailors-kit",
     "articleType": "drummer-kit",
     "drummer": "Brann Dailor",
-    "drummerId": 50,
+    "drummerId": 16,
     "relatedDrummerSlug": "brann-dailor",
     "band": "Mastodon",
     "bands": [

@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/arin-ilejay"
 source: "https://metalforge.io"
-last_updated: "2026-12-16"
+last_updated: "2026-12-30"
 ---
 
 # Arin Ilejay — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Arin Ilejay's drum kit and gear setup. Arin Ilejay is a professional metal drumm
 | Country | USA |
 | Primary brand | DW |
 | Drum kit | DW Collector's Series |
-| Signature snare | DW Collector's Series |
+| Snare | DW Collector's Series |
 | Sticks | Promark 5B |
 
 ## Kit Overview
@@ -200,4 +200,4 @@ Dated brand-endorsement timeline: [Arin Ilejay's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -4,6 +4,7 @@ export const articles = {
     "slug": "daray-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Daray",
+    "drummerId": 57,
     "relatedDrummerSlug": "daray",
     "band": "Dimmu Borgir",
     "bands": [

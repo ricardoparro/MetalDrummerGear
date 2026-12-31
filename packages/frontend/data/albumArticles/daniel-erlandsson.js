@@ -4,6 +4,7 @@ export const articles = {
     "slug": "daniel-erlandsson-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Daniel Erlandsson",
+    "drummerId": 54,
     "relatedDrummerSlug": "daniel-erlandsson",
     "band": "Arch Enemy",
     "bands": [

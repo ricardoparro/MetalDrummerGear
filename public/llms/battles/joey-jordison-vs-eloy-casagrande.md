@@ -32,9 +32,9 @@ Eloy Casagrande, born in 1991, is a Brazilian drummer who became Sepultura's dru
 **Band:** Slipknot  
 **Career:** Slipknot, Sepultura  
 **Genre:** Nu Metal / Thrash Metal  
-**Current Kit:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)  
+**Current Kit:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)  
 **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)  
-**Key Gear:** Tama Bell Brass 14x5.5" (BB146), Tama Iron Cobra Double Pedal, Promark Eloy Casagrande Signature  
+**Key Gear:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in), Tama Iron Cobra Double Pedal, Promark Eloy Casagrande Signature  
 
 **Watch:**
 
@@ -46,9 +46,9 @@ Eloy Casagrande, born in 1991, is a Brazilian drummer who became Sepultura's dru
 
 | Category | Joey Jordison | Eloy Casagrande |
 |----------|---------------|-----------------|
-| Drum Kit | Pearl Reference Series | Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms) |
+| Drum Kit | Pearl Reference Series | Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms) |
 | Cymbals | Paiste | Paiste |
-| Snare | Pearl Joey Jordison Signature 13x6.5" | Tama Bell Brass 14x5.5" (BB146) |
+| Snare | Pearl Joey Jordison Signature 13x6.5" | Tama PBB146 (14×6 in) and BB156 (14×6.5 in) |
 | Pedals | Pearl Demon Drive Double Pedal | Tama Iron Cobra Double Pedal |
 
 ## FAQ
@@ -57,13 +57,13 @@ Eloy Casagrande, born in 1991, is a Brazilian drummer who became Sepultura's dru
 A: Joey Jordison's Pearl Reference Series + Paiste RUDE & 2002 is estimated at $9,000–$14,000, while Eloy Casagrande's Tama Starclassic Bubinga + Paiste Masters/RUDE runs approximately $12,000–$18,000. See the full battle for the documented setups.
 
 **Q: What are the main gear differences between Joey Jordison and Eloy Casagrande?**  
-A: Joey Jordison plays Pearl Reference Series paired with Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride). Eloy Casagrande opts for Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms) with Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/joey-jordison-vs-eloy-casagrande](https://metalforge.io/battles/joey-jordison-vs-eloy-casagrande).
+A: Joey Jordison plays Pearl Reference Series paired with Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride). Eloy Casagrande opts for Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms) with Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/joey-jordison-vs-eloy-casagrande](https://metalforge.io/battles/joey-jordison-vs-eloy-casagrande).
 
 **Q: Who wins the drum kit battle, Joey Jordison or Eloy Casagrande?**  
 A: The winner is decided by community votes on MetalForge. Joey Jordison (Slipknot) and Eloy Casagrande (Slipknot) both bring world-class rigs. Cast your vote at [metalforge.io/battles/joey-jordison-vs-eloy-casagrande](https://metalforge.io/battles/joey-jordison-vs-eloy-casagrande).
 
 **Q: What drum kits do Joey Jordison and Eloy Casagrande play?**  
-A: Joey Jordison plays Pearl Reference Series. Eloy Casagrande plays Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms).
+A: Joey Jordison plays Pearl Reference Series. Eloy Casagrande plays Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms).
 
 **Q: What cymbals do Joey Jordison and Eloy Casagrande use?**  
 A: Joey Jordison uses Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18", 19" Power Crashes, 20" & 22" Wild Chinas, 22" Power Ride). Eloy Casagrande uses Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong).
@@ -76,4 +76,4 @@ A: Joey Jordison uses Paiste RUDE & 2002 Series (14" Wild Hi-Hats, 16", 17", 18"
 
 ---
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -18,9 +18,9 @@ August Burns Red's Matt Greiner vs Sepultura/Slipknot's Eloy Casagrande — jazz
 
 ## Eloy Casagrande Setup
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Pedals/Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
 
@@ -34,7 +34,7 @@ Greiner's technique draws on jazz-informed dynamics and meticulous compositional
 
 ## Key Differences
 
-Matt Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal and his own Vic Firth Matt Greiner Signature sticks. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell), powered by a Tama Iron Cobra double pedal. Greiner's technique draws on jazz-informed dynamics and meticulous compositional control, favoring purposeful transitions between blast beats, breakdowns, and melodic sections that showcase August Burns Red's progressive songwriting rather than raw speed alone. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed, technical fill construction, and the stamina to move between Sepultura's groove-driven Brazilian thrash lineage and Slipknot's maximalist live show without losing precision.
+Matt Greiner plays a Mapex Black Panther Design Lab kit with his own Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal and his own Vic Firth Matt Greiner Signature sticks. Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Greiner's technique draws on jazz-informed dynamics and meticulous compositional control, favoring purposeful transitions between blast beats, breakdowns, and melodic sections that showcase August Burns Red's progressive songwriting rather than raw speed alone. Casagrande's technique is built for modern extreme dynamics — explosive double bass speed, technical fill construction, and the stamina to move between Sepultura's groove-driven Brazilian thrash lineage and Slipknot's maximalist live show without losing precision.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Matt Greiner and Eloy Casagrande both represent technical excellence at the top 
 A: Matt Greiner brings jazz-influenced dynamics and technical precision to August Burns Red's metalcore, which he has co-founded and drummed for since 2003. Eloy Casagrande brings explosive double bass speed and groove-driven intensity rooted in Sepultura's Brazilian thrash lineage, earning Modern Drummer's No. 1 metal drummer honor in 2024 after joining Slipknot.
 
 **Q: What gear do Matt Greiner and Eloy Casagrande use?**
-A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste cymbals, powered by a Tama Iron Cobra double pedal.
+A: Matt Greiner plays a Mapex Black Panther Design Lab kit with his Mapex Black Panther 14"x5.5" Maple snare and Paiste Formula 602 Series cymbals, driven by a DW 9000 Series double pedal. TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour.
 
 **Q: What bands are Matt Greiner and Eloy Casagrande known for?**
 A: Matt Greiner co-founded metalcore band August Burns Red in 2003 and remains the band's drummer. Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot in 2024.
@@ -67,4 +67,4 @@ A: Yes — Pearl released a Matt Greiner signature 14x6" steel snare drum in 201
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
 # What's In Joey Jordison's Legendary Kit: Complete Gear Breakdown
 
-> A tribute to Joey Jordison (1975-2021). Discover the exact drums, cymbals, and gear that made him one of metal's greatest drummers. Complete breakdown of his Pearl setup, Paiste cymbals, and signature equipment.
+> See Joey Jordison’s Pearl Reference setup with Slipknot, including twin 22-inch kicks, four rack toms, two floor toms and a 20-inch gong drum.
 
 **Type:** Kit Breakdown
 **Drummer(s):** [Joey Jordison](/llms/drummers/joey-jordison.md)
@@ -16,6 +16,12 @@ Born Nathan Jonas Jordison on April 26, 1975, in Des Moines, Iowa, Joey began dr
 His passing on July 26, 2021, at age 46 sent shockwaves through the metal community. But Joey's legacy lives on in every blast beat, every double bass pattern, and every drummer who picked up sticks because they saw him play.
 
 This article is a tribute to Joey Jordison — a deep dive into the gear that helped him create some of metal's most iconic drum performances. From his signature Pearl kit to his punishing Paiste cymbals, we'll explore every piece of equipment that made Joey's sound unmistakable.
+
+## A closer look at Jordison’s Pearl Reference kit
+
+MusicRadar’s 2011 photo guide shows Joey Jordison’s Slipknot setup with two 22 × 18-inch Pearl Reference kicks. Four rack toms run from 8 to 14 inches in two-inch steps. A 16-inch and an 18-inch floor tom extend the range, followed by a 20 × 14-inch gong drum. The guide identifies a 14 × 6.5-inch Reference snare on this kit.
+
+- [MusicRadar · Jordison’s kit in pictures, 2011](https://www.musicradar.com/news/drums/slipknots-joey-jordisons-drum-setup-in-pictures-375412)
 
 ## Gear Breakdown
 
@@ -117,4 +123,4 @@ A: Joey Jordison's Pearl Reference Series custom configuration typically runs be
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

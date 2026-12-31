@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/tim-yeung"
 source: "https://metalforge.io"
-last_updated: "2026-12-17"
+last_updated: "2026-12-30"
 ---
 
 # Tim Yeung — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Tim Yeung's drum kit and gear setup. Tim Yeung is a professional metal drummer b
 | Country | USA |
 | Primary brand | ddrum |
 | Drum kit | ddrum (Dominion series documented on his own gear page, 2016) |
-| Signature snare | ddrum 14x6.5" (2016 gear page; model not documented) |
+| Snare | ddrum 14x6.5" (2016 gear page; model not documented) |
 | Sticks | Vater Xtreme Design 5B Nylon |
 
 ## Kit Overview
@@ -223,4 +223,4 @@ Dated brand-endorsement timeline: [Tim Yeung's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-17 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

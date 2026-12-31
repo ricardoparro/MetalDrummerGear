@@ -97,7 +97,7 @@ A: Between The Mediator (2013) and Machine Messiah (2017), Eloy's setup evolved 
 
 ## Related Articles
 
-- [What's In Eloy Casagrande's Kit in 2026: From Sepultura to Slipknot](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
+- [Eloy Casagrande’s Slipknot Drum Kit and 2024 Tour Setup](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
 - [Sepultura "Machine Messiah" Drum Setup: Eloy Casagrande's 2017 Debut with Sepultura](https://metalforge.io/articles/machine-messiah-drum-setup)
 - [Sepultura "Quadra" Drum Setup: Eloy Casagrande's 2020 Peak](https://metalforge.io/articles/quadra-drum-setup)
 
@@ -109,4 +109,4 @@ A: Between The Mediator (2013) and Machine Messiah (2017), Eloy's setup evolved 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

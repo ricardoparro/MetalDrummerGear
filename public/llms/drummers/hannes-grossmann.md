@@ -6,7 +6,7 @@ country: "Germany"
 primary_brand: "DW"
 profile_url: "https://metalforge.io/drummer/hannes-grossmann"
 source: "https://metalforge.io"
-last_updated: "2026-12-24"
+last_updated: "2026-12-30"
 ---
 
 # Hannes Grossmann — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Hannes Grossmann's drum kit and gear setup. Hannes Grossmann is a professional m
 | Country | Germany |
 | Primary brand | DW |
 | Drum kit | DW Collectors Series |
-| Signature snare | DW Collectors 14x5.5" Maple |
+| Snare | DW Collectors 14x5.5" Maple |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -225,4 +225,4 @@ Dated brand-endorsement timeline: [Hannes Grossmann's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-24 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

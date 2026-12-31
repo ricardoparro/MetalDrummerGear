@@ -24,7 +24,7 @@ Ben Koller's drum kit and gear setup. Ben Koller is a professional metal drummer
 | Country | USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B |
-| Signature snare | Tama S.L.P. 14x6" Brass |
+| Snare | Tama S.L.P. 14x6" Brass |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview

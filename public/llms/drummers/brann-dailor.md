@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/brann-dailor"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Brann Dailor — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Brann Dailor's drum kit and gear setup. Brann Dailor is a professional metal dru
 | Country | USA |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B |
-| Signature snare | Tama S.L.P. 14x6.5" G-Maple |
+| Snare | Tama S.L.P. 14x6.5" G-Maple |
 | Sticks | Vater 5B |
 
 ## Kit Overview
@@ -211,4 +211,4 @@ Dated brand-endorsement timeline: [Brann Dailor's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

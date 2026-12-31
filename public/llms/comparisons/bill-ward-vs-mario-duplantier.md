@@ -16,7 +16,7 @@ A: Mario Duplantier (born 1981 in Bayonne, France) co-founded progressive death 
 A: Ward's technique is rooted in jazz — a swinging, open-handed feel inherited from Gene Krupa and Buddy Rich that prioritized groove and dynamics over speed, giving early Black Sabbath riffs like "Iron Man" and "War Pigs" their loose, hard-swinging heaviness. Duplantier's technique blends raw power with polyrhythmic complexity and an unmistakable tribal sensibility, often locking into Gojira's tuned, resonant guitar tones with explosive fills and odd-meter grooves that feel organic rather than mechanical.
 
 **Q: What drums does Bill Ward play?**
-A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14"x6.5" LM402 snare, driven by a single Ludwig Speed King Pedal, Pro-Mark Standard 5A/5B equivalent sticks, and Remo heads.
+A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14"x6.5" LM402 snare, driven by a single Ludwig Speed King Pedal and Remo heads.
 
 **Q: What drums does Mario Duplantier play?**
 A: Mario Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums — forgoing a double pedal for a more organic feel — and a Tama S.L.P. 14"x6.5" G-Maple snare, powered by a Tama Iron Cobra 900 Power Glide double pedal and Tama Mario Duplantier Signature sticks.
@@ -45,4 +45,4 @@ A: Bill Ward and Mario Duplantier occupy opposite ends of heavy metal's evolutio
 
 ---
 
-*Last updated: 2026-07-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

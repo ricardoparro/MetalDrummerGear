@@ -18,9 +18,9 @@ Gene Hoglan (Dark Angel/Death/Testament) vs Eloy Casagrande (Slipknot/Sepultura)
 
 ## Eloy Casagrande Setup
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Pedals/Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
 
@@ -67,4 +67,4 @@ A: Eloy Casagrande joined Slipknot in 2024 after departing Sepultura. His combin
 
 ---
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

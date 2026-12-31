@@ -101,7 +101,7 @@ A: "Phantom Self" (the lead single) is the primary showcase of Eloy's blast-beat
 
 ## Related Articles
 
-- [What's In Eloy Casagrande's Kit in 2026: From Sepultura to Slipknot](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
+- [Eloy Casagrande’s Slipknot Drum Kit and 2024 Tour Setup](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
 - [Sepultura "The Mediator Between Head and Hands Must Be the Heart" Drum Setup: Eloy Casagrande's 2013 Debut](https://metalforge.io/articles/the-mediator-between-head-and-hands-drum-setup)
 - [Sepultura "Quadra" Drum Setup: Eloy Casagrande's 2020 Peak](https://metalforge.io/articles/quadra-drum-setup)
 
@@ -113,4 +113,4 @@ A: "Phantom Self" (the lead single) is the primary showcase of Eloy's blast-beat
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

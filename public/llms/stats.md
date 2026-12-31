@@ -1,5 +1,5 @@
 # Metal Drummer Gear Statistics — MetalForge
-> Last Updated: 2026-12-27 · Source: https://metalforge.io/stats/gear-insights
+> Last Updated: 2026-12-31 · Source: https://metalforge.io/stats/gear-insights
 
 Gear-brand popularity data aggregated from 72 professional metal drummers in the MetalForge database. All percentages are calculated from verified gear records.
 
@@ -43,13 +43,13 @@ Based on 71 drummers with verified cymbal data (99% of roster).
 
 Based on 68 drummers with verified hardware/pedal data (94% of roster).
 
-**Double bass setup:** 46/72 drummers (64%) use a double bass pedal setup.
+**Double bass setup:** 45/72 drummers (63%) use a double bass pedal setup.
 
 **Most popular hardware brand:** Tama (23/72 drummers, 32%)
 
 - **Tama:** 32% (23/72 drummers) ██████
 - **DW:** 31% (22/72 drummers) ██████
-- **Pearl:** 22% (16/72 drummers) ████
+- **Pearl:** 24% (17/72 drummers) █████
 - **Axis:** 8% (6/72 drummers) ██
 - **Gibraltar:** 6% (4/72 drummers) █
 - **Trick:** 4% (3/72 drummers) █
@@ -99,7 +99,7 @@ Based on 55 drummers with verified drumhead data (76% of roster).
 ## Key Facts
 
 - **Total drummers in database:** 72
-- **Double bass pedal setups:** 46/72 (64%)
+- **Double bass pedal setups:** 45/72 (63%)
 - **#1 drum kit brand:** Tama (26% of roster)
 - **#1 cymbal brand:** Zildjian (32% of roster)
 - **#1 pedal/hardware brand:** Tama (32% of roster)

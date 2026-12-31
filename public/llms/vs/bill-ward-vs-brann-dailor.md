@@ -14,7 +14,7 @@ Black Sabbath's Bill Ward vs Mastodon's Brann Dailor — the jazz-swing originat
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## Brann Dailor Setup
 
@@ -67,4 +67,4 @@ A: Bill Ward uses Zildjian Avedis Series. Brann Dailor uses Meinl Byzance Series
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

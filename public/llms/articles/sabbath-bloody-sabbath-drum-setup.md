@@ -23,7 +23,7 @@ Bill Ward's drumming had to carry that added complexity. The title track's trito
 - **Drums:** Ludwig Ludwig Standard / Club Date Series (Silver Sparkle finish)
 - **Snare:** Ludwig Ludwig Supraphonic 400, 14" x 6.5"
 - **Cymbals:** Zildjian — Avedis Zildjian
-- **Hardware / Pedals:** Ludwig Speed King; Ludwig Atlas Hi-Hat Stand; Ludwig Standard Throne; Pro-Mark Standard (5A or 5B equivalent)
+- **Hardware / Pedals:** Ludwig Speed King; Ludwig Atlas Hi-Hat Stand; Ludwig Standard Throne; Drumsticks (model unconfirmed)
 - **Heads:** Remo Ambassador Coated (batter), Remo Ambassador Snare Side (resonant)
 - **Snare tuning:** Medium tension — slightly looser than the Acrolite-era crack, for more body
 
@@ -103,4 +103,4 @@ A: Bill Ward's expanded Ludwig kit on *Sabbath Bloody Sabbath* — a 24" bass dr
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

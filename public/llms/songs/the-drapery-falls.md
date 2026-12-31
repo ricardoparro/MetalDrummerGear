@@ -21,6 +21,10 @@ This track also demonstrates Lopez's approach to fills and decoration in a progr
 
 For students, "The Drapery Falls" is an advanced study in dynamic control, acoustic-to-electric drumming transitions, and compositional fill placement. The official audio on Opeth's VEVO channel preserves the original studio recording's dynamic detail, making it possible to study exactly how Lopez adjusts his touch across the song's many contrasting passages. Learning even a portion of it teaches you to hear the difference between levels of musical pressure and to understand how a drum part can serve a progressive metal epic without dominating it or merely providing timekeeping. It is one of the most musically ambitious drum performances in heavy metal and remains a benchmark for anyone interested in playing with both power and genuine finesse.
 
+## Album
+
+Full drum-setup breakdown: [Blackwater Park Drum Setup: Martin Lopez's Opeth Masterpiece](https://metalforge.io/articles/blackwater-park-drum-setup)
+
 ## Video
 
 [Opeth - The Drapery Falls (Official Audio)](https://www.youtube.com/watch?v=HWZzPaKYges)
@@ -51,4 +55,4 @@ tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cr
 
 **More resources:** [Metal Songs Database](https://metalforge.io/songs) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

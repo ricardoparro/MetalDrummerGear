@@ -10,11 +10,11 @@ Mayhem's Hellhammer vs Limp Bizkit's John Otto. Cold, relentless second-wave bla
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## John Otto Setup
 
@@ -34,7 +34,7 @@ Hellhammer's blast beats are built on cold, relentless one-foot precision, and h
 
 ## Key Differences
 
-Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks. John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares and Zildjian A Custom cymbals, driven by Gibraltar Professional Series pedals — the two run entirely different cymbal setups despite operating at opposite ends of metal's tempo and intensity spectrum. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds. Otto studied jazz at the Douglas Anderson School of the Arts, using syncopated patterns and funky ghost notes over a single-pedal setup to give Limp Bizkit's grooves their distinctive pocket — a groove-first, song-serving discipline that has nothing in common with Hellhammer's machine-like speed.
+Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares and Zildjian A Custom cymbals, driven by Gibraltar Professional Series pedals — the two run entirely different cymbal setups despite operating at opposite ends of metal's tempo and intensity spectrum. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds. Otto studied jazz at the Douglas Anderson School of the Arts, using syncopated patterns and funky ghost notes over a single-pedal setup to give Limp Bizkit's grooves their distinctive pocket — a groove-first, song-serving discipline that has nothing in common with Hellhammer's machine-like speed.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Hellhammer and John Otto sit at opposite ends of heavy music's rhythmic spectrum
 A: Hellhammer (Mayhem, Dimmu Borgir) is known for cold, relentless blast beats delivered with icy one-foot precision, defining second-wave black metal's speed vocabulary. John Otto (Limp Bizkit) is known for disciplined, jazz-and-funk-informed grooves built around a tight single-pedal pocket. Hellhammer represents extreme metal speed; Otto represents nu-metal groove and restraint.
 
 **Q: What gear do Hellhammer and John Otto use?**
-A: Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal. John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares, Zildjian A Custom cymbals, and Gibraltar Professional Series pedals.
+A: Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. John Otto plays an Orange County Drum & Percussion (OCDP) Custom Type 5 Acrylic kit with dual signature OCDP snares, Zildjian A Custom cymbals, and Gibraltar Professional Series pedals.
 
 **Q: What bands are Hellhammer and John Otto known for?**
 A: Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007, alongside co-founding Arcturus. John Otto has been Limp Bizkit's drummer and founding member since 1994.
@@ -67,4 +67,4 @@ A: Yes — Hellhammer famously plays barefoot, saying the direct tactile feedbac
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -2,7 +2,7 @@
 
 This page indexes every verified snare catalogued in MetalForge's snares database — 52 entries, each parsed from the drummer's roster gear record and cross-referenced to their profile.
 
-> Last Updated: 2026-12-23 · Source: https://metalforge.io
+> Last Updated: 2026-12-31 · Source: https://metalforge.io
 
 For shell material, size, and tuning reference pages see the Reference Guides section below. For a buying guide anchored on the verified signature snares see [https://metalforge.io/snares/best-for-metal](https://metalforge.io/snares/best-for-metal).
 
@@ -60,13 +60,13 @@ A: 14x6.5" is the most common "workhorse" size across the verified metal roster,
 - Joey Jordison — [Pearl Joey Jordison Signature 13x6.5"](https://metalforge.io/drummer/joey-jordison)
 - Dave Lombardo — [Tama S.L.P. 14x6.5" G-Maple](https://metalforge.io/drummer/dave-lombardo)
 - Tomas Haake — [Sonor Tomas Haake Signature 14x6.5" & Artist Series Bronze](https://metalforge.io/drummer/tomas-haake)
-- Eloy Casagrande — [Tama Bell Brass 14x5.5" (BB146)](https://metalforge.io/drummer/eloy-casagrande)
+- Eloy Casagrande — [Tama PBB146 (14×6 in) and BB156 (14×6.5 in)](https://metalforge.io/drummer/eloy-casagrande)
 - John Otto — [OCDP 14x6.5" 40-ply Vented, OCDP 10x6" 20-ply](https://metalforge.io/drummer/john-otto)
 - Jay Weinberg — [SJC Jay Weinberg "The Crucible" 14x6.5" 48-ply Brass](https://metalforge.io/drummer/jay-weinberg)
 - Mario Duplantier — [Tama S.L.P. 14x6.5" G-Maple](https://metalforge.io/drummer/mario-duplantier)
 - Chris Adler — [Mapex Chris Adler Signature 14x5.5" Walnut/Maple](https://metalforge.io/drummer/chris-adler)
 - Inferno — [Pearl Reference 14x5" Steel](https://metalforge.io/drummer/inferno)
-- Hellhammer — [Sonor SQ2 14x5.5" Maple](https://metalforge.io/drummer/hellhammer)
+- Hellhammer — [Sonor SQ2 13" x 4.25" Heavy Beech](https://metalforge.io/drummer/hellhammer)
 - Art Cruz — [Ludwig 14x6.5" Black Beauty](https://metalforge.io/drummer/art-cruz)
 - Navene Koperweis — [DW Performance 14x6.5" Steel](https://metalforge.io/drummer/navene-koperweis)
 - Alex Bent — [Tama Starclassic Maple 14x5" (approx.)](https://metalforge.io/drummer/alex-bent)

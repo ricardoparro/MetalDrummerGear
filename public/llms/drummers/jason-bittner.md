@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Mapex"
 profile_url: "https://metalforge.io/drummer/jason-bittner"
 source: "https://metalforge.io"
-last_updated: "2026-12-23"
+last_updated: "2026-12-30"
 ---
 
 # Jason Bittner — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Jason Bittner's drum kit and gear setup. Jason Bittner is a professional metal d
 | Country | USA |
 | Primary brand | Mapex |
 | Drum kit | Mapex Saturn V |
-| Signature snare | Mapex Black Panther 14x6.5" Brass |
+| Snare | Mapex Black Panther 14x6.5" Brass |
 | Sticks | Promark Jason Bittner Signature 5BX |
 
 ## Kit Overview
@@ -237,4 +237,4 @@ Dated brand-endorsement timeline: [Jason Bittner's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

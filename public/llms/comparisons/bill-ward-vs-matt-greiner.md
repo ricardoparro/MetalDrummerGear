@@ -16,7 +16,7 @@ A: Matthew Wilson Greiner (born October 28, 1985) is an American drummer and fou
 A: Ward's technique is rooted in open, swinging jazz feel rather than technical precision — his loose grip and behind-the-beat phrasing gave early Sabbath riffs like "Iron Man" and "War Pigs" a heavy, rolling groove. Greiner channels that same jazz vocabulary into modern metalcore, weaving odd time signatures seamlessly into August Burns Red's song structures and using creative stacked-cymbal work and rapid double bass rather than showcasing complexity as pure technical display.
 
 **Q: What drums does Bill Ward play?**
-A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14"x6.5" LM402 snare, driven by a single Ludwig Speed King Pedal, Pro-Mark Standard 5A/5B equivalent sticks, and Remo heads.
+A: Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14"x6.5" LM402 snare, driven by a single Ludwig Speed King Pedal and Remo heads.
 
 **Q: What drums does Matt Greiner play?**
 A: Matt Greiner plays a Mapex Black Panther Design Lab kit with a Mapex Black Panther 14"x5.5" Maple snare, driven by a DW 9000 Series double pedal, Vic Firth Matt Greiner Signature sticks, and Evans heads.
@@ -45,4 +45,4 @@ A: Bill Ward and Matt Greiner represent two foundational, cross-era pillars of m
 
 ---
 
-*Last updated: 2026-07-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

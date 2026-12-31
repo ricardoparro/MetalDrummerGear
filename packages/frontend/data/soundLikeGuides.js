@@ -1983,11 +1983,6 @@ This guide explores how to develop Brann's flowing style while maintaining the g
     },
     videos: [
       {
-        title: "Brann Dailor (Mastodon) - Hearts Alive (Drum Cam)",
-        url: "https://www.youtube.com/watch?v=wNFyE2FlWjo",
-        description: "Watch Brann's flowing style on a prog metal masterpiece"
-      },
-      {
         title: "Brann Dailor (Mastodon) - Blood and Thunder",
         url: "https://www.youtube.com/watch?v=q8B4mSW5e88",
         description: "Raw power and creativity in one performance"
@@ -9356,7 +9351,7 @@ Raatikainen's signature approach involves power stroke hi-hat work, guitar-synch
     genre: 'Black Metal',
     priority: 35,
     title: "How to Sound Like Hellhammer: Complete Gear & Technique Guide",
-    description: "Master Hellhammer's black metal drumming. Learn his hyper-blast technique, Mayhem and Dimmu Borgir precision, Sonor setup, and the practice system behind the most influential black metal drum sound.",
+    description: "Learn Hellhammer’s Mayhem drum parts with a guide to his Sonor SQ² maple kit, beech snare, Axis A shortboard pedals and Paiste cymbals.",
     seoKeywords: ['hellhammer drumming', 'how to sound like hellhammer', 'mayhem drummer', 'hellhammer technique', 'black metal blast beats', 'hellhammer gear', 'dimmu borgir drums'],
     ogImage: '/images/guides/hellhammer-guide.webp',
     datePublished: '2026-06-26',
@@ -9425,56 +9420,47 @@ This guide breaks down the technique, gear, and practice approach behind Hellham
       title: "Hellhammer's Gear Setup",
       drumKit: {
         brand: 'Sonor',
-        model: 'Sonor (custom black metal configuration)',
-        shells: 'Heavy Beech',
-        finish: 'Gloss Black',
+        model: 'Sonor SQ2',
+        shells: 'Thin maple',
+        finish: 'White Marine Pearl',
         config: {
-          kick: '22" x 18" Bass Drums (x2)',
-          snare: '14" x 5.5" Maple Snare',
-          toms: ['10" x 8" Rack Tom', '12" x 9" Rack Tom'],
-          floorToms: ['16" x 16" Floor Tom', '18" x 16" Floor Tom']
+          kick: '20 × 20 inches',
+          snare: '13 × 4.25-inch heavy beech snare',
+          toms: ['8 × 10', '10 × 11', '12 × 13', '13 × 14 inches'],
+          floorToms: ['14 × 18 inches']
         },
-        description: "Hellhammer favored kits with fast, articulate shells that could keep up with extreme tempos while cutting through dense, distorted guitars. The configuration prioritizes attack and clarity over warmth — the kick and snare need to speak instantly at blast tempos.",
-        affiliateNote: "Sonor AQ2, Pearl Export, or Tama Superstar provide similar articulate attack for black metal."
+        description: 'These sizes follow the order on Hellhammer’s official equipment page. His kit has black nickel hardware and a Blue Strata interior.'
       },
       snare: {
         brand: 'Sonor',
-        model: 'Sonor SQ2 Maple Snare',
-        size: '14" x 5.5"',
-        shell: 'Maple',
-        description: "A warm-but-cutting maple snare, tuned medium-bright for projection. In black metal production the snare must penetrate a wall of tremolo guitars, so body and definition matter as much as raw volume.",
-        alternative: "Pearl Reference or Ludwig Supraphonic for similar warm cut"
+        model: 'Heavy beech snare',
+        size: '13 × 4.25 inches',
+        shell: 'Heavy beech',
+        description: 'The shallow beech snare differs from the thin maple shells of the other drums. Start by playing alternating accents and taps. Listen for whether the softer notes stay clear.'
       },
       cymbals: {
         brand: 'Paiste',
-        series: 'Paiste RUDE Series',
+        series: 'RUDE and Signature',
         setup: [
-          { type: 'Hi-Hats', model: 'Paiste 14" Heavy Hi-Hats', notes: 'Bright, tight, blast-friendly' },
-          { type: 'Crash', model: 'Paiste 18" Rude Crash', notes: 'Fast, explosive accents' },
-          { type: 'Crash', model: 'Paiste 19" Rude Crash/Ride', notes: 'Aggressive and cutting' },
-          { type: 'Ride', model: 'Paiste 20" Rude Ride', notes: 'Defined bell for blast riding' },
-          { type: 'China', model: 'Paiste 18" Rude China', notes: 'Trashy accent for transitions' }
+          { type: 'Hi-Hats', model: '13-inch and 14-inch RUDE SE' },
+          { type: 'Crash', model: '16, 17 and 18-inch RUDE crash/rides' },
+          { type: 'Ride', model: '20-inch RUDE power ride and Signature heavy bell ride' },
+          { type: 'China', model: '14-inch RUDE Blast China' }
         ],
-        description: "Hellhammer rides his blasts as often on cymbal as on snare, so bright, articulate cymbals with a defined bell are essential. The setup is built to cut cleanly through dense black metal production."
+        description: 'Try the same phrase on the ride bow and bell. Compare how easily the attack comes through alongside the snare.'
       },
       pedals: {
         brand: 'Axis',
-        model: 'Axis Longboard Double Pedal',
-        description: "Hellhammer used fast, responsive double pedals to sustain extreme single-stroke double bass. Light, direct-feeling pedals reduce fatigue across long blast passages.",
-        alternative: "Tama Speed Cobra or Pearl Demon Drive for similar fast response"
+        model: 'Axis A shortboards',
+        description: 'Hellhammer specifies shortboards. Find a comfortable foot position on your own pedals before building speed.'
       },
       sticks: {
         brand: 'Vic Firth',
-        model: 'Vic Firth American Classic 5B',
-        specs: 'Standard hickory, medium taper',
-        description: "Standard hickory sticks balance the speed needed for blasts with the durability to survive aggressive playing. Nothing exotic — control and consistency matter more than the stick.",
-        alternative: "Promark 5B or Vater Power 5B"
+        model: 'Model unconfirmed',
+        description: 'Hellhammer lists Vic Firth without giving a size. Try different weights at a steady tempo and listen for even strokes.'
       },
       heads: {
-        kick: 'Remo Powerstroke P3 Clear',
-        snare: 'Remo Ambassador X Coated',
-        toms: 'Remo Emperor Clear',
-        resonant: 'Remo Ambassador Clear'
+        kick: 'Remo Smooth White Emperor listed for the kit. Placement unconfirmed.'
       }
     },
     tuning: {
@@ -9555,7 +9541,7 @@ This guide breaks down the technique, gear, and practice approach behind Hellham
         label: "Professional Setup",
         kit: "Sonor SQ2 or Pearl Reference ($3,000+)",
         cymbals: "Full Paiste RUDE selection ($1,800+)",
-        pedals: "Axis Longboard Double ($500)",
+        pedals: "Axis shortboard pedals (check current prices)",
         heads: "Full Remo setup ($150)",
         notes: "Recording and touring-ready setup matching Hellhammer's blast clarity."
       }
@@ -9571,11 +9557,11 @@ This guide breaks down the technique, gear, and practice approach behind Hellham
       },
       {
         question: "What pedals did Hellhammer use?",
-        answer: "Hellhammer favored fast, responsive double pedals such as Axis longboards to sustain extreme single-stroke double bass with minimal fatigue. The light, direct action suits the sustained speed black metal demands."
+        answer: "His published gear list names Axis A shortboard pedals. It does not specify the pedals used on Mayhem’s debut."
       },
       {
         question: "How do I get the De Mysteriis Dom Sathanas drum sound?",
-        answer: "Tune the kick for click and attack with heavy muffling, crank a maple snare medium-bright for a warm-but-cutting crack, and keep toms tuned high for fast rebound. The raw, cutting tone comes from prioritizing attack and clarity over warmth so every note reads through dense tremolo guitars."
+        answer: "Start with clear snare accents against a steady cymbal pulse. Frost identified a Pearl kit, but the original snare model, heads and tuning remain unconfirmed."
       },
       {
         question: "Which Hellhammer songs should I study first?",
@@ -12169,7 +12155,7 @@ This guide breaks down the technique, gear, and practice approach behind Ward's 
         model: 'Standard hickory drumsticks, medium weight',
         specs: 'Wood tip, medium weight',
         description: "Ward's era predates modern signature stick endorsements — a standard medium-weight hickory stick with a wood tip suits both his swung cymbal work and his triplet-heavy fills.",
-        alternative: "Pro-Mark Standard 5A or 5B depending on desired weight and rebound."
+        alternative: "Try a 5A and a 5B for feel. Ward did not specify a model or size in his 2005 statement."
       },
       heads: {
         kick: 'Remo Ambassador Coated',

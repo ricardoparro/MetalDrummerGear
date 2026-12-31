@@ -43,7 +43,9 @@ function generatorOrder(names) {
   // consumers after their producers, including when new entities are added.
   // generate-llms-txt.cjs counts nearly every public/llms/** directory, so it
   // runs last of all — after every producer it depends on has finished.
-  const last = ['generate-llms-drummers.cjs', 'generate-llms-articles.cjs',
+  // The full dump embeds lists.md. Read the freshly generated list, even
+  // on the first build after a ranking or its FAQ has changed.
+  const last = ['generate-llms-full.cjs', 'generate-llms-drummers.cjs', 'generate-llms-articles.cjs',
     'generate-llms-genre-gear-guides.cjs', 'generate-llms-index.cjs',
     'generate-llms-txt.cjs'];
   return [...names.filter(name => !last.includes(name)).sort(),

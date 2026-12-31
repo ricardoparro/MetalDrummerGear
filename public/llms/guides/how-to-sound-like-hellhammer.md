@@ -11,17 +11,14 @@ Hellhammer (Jan Axel Blomberg) is the most influential drummer in black metal hi
 
 ## Kit Setup
 
-Hellhammer plays articulate, fast-responding kits engineered to cut through dense tremolo guitars:
+The following setup comes from [Hellhammer’s equipment list](https://www.hellhammerdrummer.com/gear-and-setup/).
 
-- **Kick Drums:** 22" x 18" (x2) with a fast double pedal (Axis Longboard or similar)
-- **Snare:** 14" x 5.5" Maple (Sonor SQ2 Maple Snare) — warm-but-cutting, tuned medium-bright
-- **Rack Toms:** 10" x 8", 12" x 9"
-- **Floor Toms:** 16" x 16", 18" x 16"
-- **Shells:** Heavy Beech
-- **Cymbals:** Paiste RUDE Series — bright, articulate, defined bell for blast riding
-- **Pedals:** Axis Longboard Double Pedal (fast, light, direct)
-- **Sticks:** Vic Firth American Classic 5B
-- **Heads:** Remo Powerstroke P3 Clear (kick), Remo Ambassador X Coated (snare), Remo Emperor Clear (toms)
+- **Drums:** Sonor SQ² thin maple, 20 × 20-inch kicks
+- **Snare:** 13 × 4.25-inch heavy beech
+- **Cymbals:** Paiste RUDE and Signature
+- **Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne and Sonor 600 series tom holders
+- **Sticks:** Vic Firth, size unspecified
+- **Heads:** Remo Smooth White Emperor
 
 ## Tuning & Setup
 
@@ -47,12 +44,12 @@ Hellhammer plays **matched grip** with a relaxed, rebound-driven approach optimi
 
 | Item | Hellhammer's Spec | Budget Alternative |
 |------|-------------------|--------------------|
-| Drum Kit | Sonor (custom config) | Pearl Export Series (~$700) |
-| Snare | Maple 14" x 5.5" (Sonor SQ2 Maple) | Pearl Reference or Ludwig Supraphonic |
-| Cymbals | Paiste RUDE Series | Paiste PST 5 / Sabian B8X (~$250) |
-| Pedal | Axis Longboard Double | Pearl P930 Double (~$130) |
-| Sticks | Vic Firth American Classic 5B | Promark 5B or Vater Power 5B |
-| Kick Head | Remo Powerstroke P3 Clear | Evans EMAD Clear |
+| Drum kit | Sonor SQ² thin maple | Use a kit you can tune evenly |
+| Snare | 13 × 4.25-inch heavy beech | Try a shallow snare |
+| Cymbals | Paiste RUDE and Signature | Start with a clear ride |
+| Pedals | Axis A shortboard | Choose a board that fits your foot |
+| Sticks | Vic Firth, model unspecified | Compare weights at a steady tempo |
+| Heads | Remo Smooth White Emperor | Start with fresh heads |
 
 **Starter budget path (~$1,000):** Pearl Export + Paiste PST 5 + Pearl P930. See [/brands/sonor](https://metalforge.io/brands/sonor) and [/brands/paiste](https://metalforge.io/brands/paiste).
 
@@ -73,10 +70,10 @@ A: He is best known for Mayhem's De Mysteriis Dom Sathanas (1994), the defining 
 A: Hellhammer's blasts emphasize a bright, cymbal-riding texture and serve atmosphere, often as fast single-stroke hyper-blasts locked to tremolo guitars. Death metal blasts tend to be heavier and groove-anchored. His evenness and clarity are his defining traits.
 
 **Q: What pedals did Hellhammer use?**  
-A: He favored fast, light double pedals such as Axis longboards to sustain extreme single-stroke double bass with minimal fatigue.
+A: Hellhammer lists Axis A shortboard pedals on his official gear page.
 
 **Q: How do I get the De Mysteriis Dom Sathanas drum sound?**  
-A: Tune the kick for click with heavy muffling, crank a maple snare medium-bright for a warm-but-cutting crack, and keep toms high for fast rebound — prioritize attack and clarity over warmth so every note reads through dense guitars.
+A: Frost told RMP Magazine in 2016 that Hellhammer recorded Mayhem’s De Mysteriis Dom Sathanas with a Pearl kit. Frost bought it from him in 1993. The interviewer calls it a Super-Pro GLX, nicknamed the Black Monster. The interview does not identify the session snare or list the drum sizes. Try a short, controlled kick sound and keep snare accents audible above the cymbal wash.
 
 **Q: Which Hellhammer songs should I study first?**  
 A: Start with 'Freezing Moon' for the definitive blast and dynamics, then 'Funeral Fog' for sustained hyper-blast technique, and 'The Sinister Awakening' (In Sorte Diaboli) for his Dimmu Borgir precision.
@@ -85,7 +82,7 @@ A: Start with 'Freezing Moon' for the definitive blast and dynamics, then 'Funer
 
 **Full interactive guide:** [https://metalforge.io/guides/how-to-sound-like-hellhammer](https://metalforge.io/guides/how-to-sound-like-hellhammer)  
 **Drummer profile:** [https://metalforge.io/drummer/hellhammer](https://metalforge.io/drummer/hellhammer)  
-**Licks & patterns:** [https://metalforge.io/drummers/hellhammer/licks](https://metalforge.io/drummers/hellhammer/licks)  
+**Licks & patterns:** [https://metalforge.io/drummer/hellhammer/licks](https://metalforge.io/drummer/hellhammer/licks)  
 **Related guides:** [Pete Sandoval](https://metalforge.io/llms/guides/how-to-sound-like-pete-sandoval.md) · [George Kollias](https://metalforge.io/llms/guides/how-to-sound-like-george-kollias.md)
 
-*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-06-26*
+*Source: [MetalForge.io](https://metalforge.io) · Last updated: 2026-12-31*

@@ -16,10 +16,6 @@ Bill Ward endorses Ludwig for drums. They play the Ludwig Standard / Club Date S
 
 Bill Ward endorses Zildjian for cymbals. They play the Zildjian Avedis Series. This partnership began in 1971.
 
-### Drumsticks: Ludwig
-
-Bill Ward endorses Ludwig for drumsticks. They play the Ludwig 2B Hickory. This partnership began in 1968.
-
 ### Drumheads: Remo
 
 Bill Ward endorses Remo for drumheads. They play the Remo Ambassador Coated. This partnership began in 1970.
@@ -28,15 +24,15 @@ Bill Ward endorses Remo for drumheads. They play the Remo Ambassador Coated. Thi
 
 Bill Ward endorses Ludwig for hardware / pedals. They play the Ludwig Speed King Pedal. This partnership began in 1970.
 
-## Endorsement History
+## Gear use and endorsements
 
 - **1968** (Drums): Signed with Ludwig — Played a Ludwig kit from Black Sabbath's formation in Birmingham through the "Paranoid" and "Master of Reality" sessions
 - **1968** (Cymbals): Signed with Super Zyn — Used Super Zyn cymbals from Black Sabbath's 1968 formation through the debut album and "Paranoid" (1970)
-- **1968** (Drumsticks): Signed with Ludwig — Played Ludwig 2B Hickory sticks from Black Sabbath's formation onward, maintained as a career-long preference
 - **1970** (Drumheads): Signed with Remo — Used Remo Ambassador Coated heads from around the "Paranoid" era onward
 - **1970** (Hardware / Pedals): Signed with Ludwig — Used a Ludwig Speed King Pedal from around the "Paranoid" era onward
 - **1971** (Cymbals): Signed with Zildjian — Switched to Avedis Zildjian hi-hats, ride, and crash starting with "Master of Reality", continuing through "Never Say Die!" (1978)
 - **1971** (Drums): Renewed Ludwig deal — Upgraded to a 22" Ludwig bass drum (from the 20" used on "Paranoid") to match Tony Iommi's down-tuned riffs on "Master of Reality"
+- **2005** (Drumsticks): Vic Firth gear use — Ward identified the maker of his personal sticks. He disclaimed the licensed Black Sabbath pair and specified no size. April 21, 2005 (https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
 
 ## FAQ
 
@@ -47,7 +43,7 @@ A: Bill Ward endorses Ludwig, Zildjian, Remo. Their primary drum endorsement is 
 A: Bill Ward is a key Ludwig endorser but does not have a dedicated signature kit model in the current lineup.
 
 **Q: What is Bill Ward's endorsement history?**
-A: See the Endorsement History section above for a full timeline of Bill Ward's brand deals.
+A: The dated entries above distinguish equipment use from endorsement deals.
 
 ---
 
@@ -59,4 +55,4 @@ A: See the Endorsement History section above for a full timeline of Bill Ward's 
 - [Gear by Brand](https://metalforge.io/llms/gear-by-brand.md)
 - [All LLM Resources](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-02 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

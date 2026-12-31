@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/ray-luzier"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Ray Luzier — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Ray Luzier's drum kit and gear setup. Ray Luzier is a professional metal drummer
 | Country | USA |
 | Primary brand | Pearl |
 | Drum kit | Pearl Reference Series |
-| Signature snare | Pearl (specific model not independently verified) |
+| Snare | Pearl (specific model not independently verified) |
 | Sticks | Vic Firth Ray Luzier Signature |
 
 ## Kit Overview
@@ -211,4 +211,4 @@ Dated brand-endorsement timeline: [Ray Luzier's endorsement history](https://met
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

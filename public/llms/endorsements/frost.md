@@ -28,9 +28,9 @@ Frost endorses Remo for drumheads. They play the Remo Ambassador / Controlled So
 
 Frost endorses Tama for hardware / pedals. They play the Tama Iron Cobra Power Glide Pedal + Iron Cobra Lever Glide Hi-Hat Stand. This partnership began in 2013.
 
-## Endorsement History
+## Gear use and endorsements
 
-- **1993** (Drums): Signed with Pearl — A purchase, not an endorsement signing: Frost bought the Pearl kit of Mayhem's Hellhammer when Hellhammer changed kits in 1993 and used it on many recordings, as he told RMP Magazine in an interview published 1 August 2016 (https://rock-metal-punk.org/satyricon/)
+- **1993** (Drums): Pearl gear use — Frost bought Hellhammer’s Pearl kit in 1993 and used it on many recordings. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)
 - **1996** (Cymbals): Signed with Paiste — Paired his Pearl kit with Paiste 2002 series cymbals, the icy, aggressive voice of the early-1990s Norwegian black metal scene
 - **1996** (Drumsticks): Signed with Vic Firth — Settled on Vic Firth 5B sticks for the single-pedal blast-beat work that built his reputation on "Nemesis Divina"
 - **1999** (Drumsticks): Switched from Vic Firth 5B to Vic Firth American Classic Extreme 5B — Upgraded to the reinforced American Classic Extreme 5B model to survive the punishing physical demands of touring Satyricon and the newly formed 1349 simultaneously
@@ -47,7 +47,7 @@ A: Frost endorses Tama, Zildjian, Vic Firth, Remo. Their primary drum endorsemen
 A: Frost is a key Tama endorser but does not have a dedicated signature kit model in the current lineup.
 
 **Q: What is Frost's endorsement history?**
-A: See the Endorsement History section above for a full timeline of Frost's brand deals.
+A: The dated entries above distinguish equipment use from endorsement deals.
 
 ---
 

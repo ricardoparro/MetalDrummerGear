@@ -32,9 +32,9 @@ Jan Axel Blomberg, known as Hellhammer, born in 1969, is a Norwegian drummer bes
 **Band:** Mayhem  
 **Career:** Mayhem, Arcturus, Dimmu Borgir  
 **Genre:** Black Metal  
-**Current Kit:** Sonor SQ2 Heavy Beech  
-**Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)  
-**Key Gear:** Sonor SQ2 14x5.5" Maple, Axis Double Pedal, Vic Firth American Classic 5B  
+**Current Kit:** Sonor SQ2 Thin Maple  
+**Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride  
+**Key Gear:** Sonor SQ2 13" x 4.25" Heavy Beech, Axis A shortboard pedals, Vic Firth (model unspecified)  
 
 **Watch:**
 
@@ -46,27 +46,27 @@ Jan Axel Blomberg, known as Hellhammer, born in 1969, is a Norwegian drummer bes
 
 | Category | Inferno | Hellhammer |
 |----------|---------|------------|
-| Drum Kit | Pearl Reference Series | Sonor SQ2 Heavy Beech |
+| Drum Kit | Pearl Reference Series | Sonor SQ2 Thin Maple |
 | Cymbals | Paiste | Paiste |
-| Snare | Pearl Reference 14x5" Steel | Sonor SQ2 14x5.5" Maple |
-| Pedals | Czarcie Kopyto (Devil's Hoof) Double Pedal | Axis Double Pedal |
+| Snare | Pearl Reference 14x5" Steel | Sonor SQ2 13" x 4.25" Heavy Beech |
+| Pedals | Czarcie Kopyto (Devil's Hoof) Double Pedal | Axis A shortboard pedals |
 
 ## FAQ
 
 **Q: Who has the more expensive drum kit, Inferno or Hellhammer?**  
-A: Inferno's Pearl Reference Series + Paiste RUDE is estimated at $14,000–$20,000, while Hellhammer's Sonor SQ2 Heavy Beech + Paiste RUDE runs approximately $12,000–$18,000. See the full battle for the documented setups.
+A: Inferno's Pearl Reference Series + Paiste RUDE is estimated at $14,000–$20,000, while Hellhammer's Sonor SQ2 Thin Maple + Paiste RUDE runs approximately $12,000–$18,000. See the full battle for the documented setups.
 
 **Q: What are the main gear differences between Inferno and Hellhammer?**  
-A: Inferno plays Pearl Reference Series paired with Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer opts for Sonor SQ2 Heavy Beech with Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China). The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/inferno-vs-hellhammer](https://metalforge.io/battles/inferno-vs-hellhammer).
+A: Inferno plays Pearl Reference Series paired with Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer opts for Sonor SQ2 Thin Maple with Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride. The brand choice reflects their distinct tonal identities — see the full battle breakdown at [metalforge.io/battles/inferno-vs-hellhammer](https://metalforge.io/battles/inferno-vs-hellhammer).
 
 **Q: Who wins the drum kit battle, Inferno or Hellhammer?**  
 A: The winner is decided by community votes on MetalForge. Inferno (Behemoth) and Hellhammer (Mayhem) both bring world-class rigs. Cast your vote at [metalforge.io/battles/inferno-vs-hellhammer](https://metalforge.io/battles/inferno-vs-hellhammer).
 
 **Q: What drum kits do Inferno and Hellhammer play?**  
-A: Inferno plays Pearl Reference Series. Hellhammer plays Sonor SQ2 Heavy Beech.
+A: Inferno plays Pearl Reference Series. Hellhammer plays Sonor SQ2 Thin Maple.
 
 **Q: What cymbals do Inferno and Hellhammer use?**  
-A: Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer uses Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China).
+A: Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Crashes, 24" Mega Power Ride, 18" China). Hellhammer uses Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride.
 
 ---
 *Source: [MetalForge Battles](https://metalforge.io/battles/inferno-vs-hellhammer)*
@@ -76,4 +76,4 @@ A: Inferno uses Paiste RUDE Series (14" Hi-Hats, 14" Blast China, 18" & 19" Cras
 
 ---
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

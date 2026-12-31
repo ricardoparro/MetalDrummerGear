@@ -18,11 +18,11 @@ Converge's Ben Koller vs Mayhem's Hellhammer. Raw, unpredictable hardcore intens
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Playing Style
 
@@ -34,7 +34,7 @@ Koller's technique is built for maximum unpredictability — a loose, explosive 
 
 ## Key Differences
 
-Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks — both drummers share a Vic Firth 5B stick preference despite their opposite genres. Koller's technique is built for maximum unpredictability — a loose, explosive attack that thrives on Converge's constantly shifting time signatures and sudden dynamic swings, favoring gut-level feel over rehearsed precision, which is exactly what gives Converge's mathcore its dangerous, live-wire energy. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds — a machine-like consistency that is the polar opposite of Koller's deliberately loose feel.
+Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Koller's technique is built for maximum unpredictability — a loose, explosive attack that thrives on Converge's constantly shifting time signatures and sudden dynamic swings, favoring gut-level feel over rehearsed precision, which is exactly what gives Converge's mathcore its dangerous, live-wire energy. Hellhammer's blast beats are built on cold, relentless one-foot precision, and he famously plays barefoot for the direct tactile feedback he says is essential to holding tempo accuracy at extreme speeds — a machine-like consistency that is the polar opposite of Koller's deliberately loose feel.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Ben Koller and Hellhammer both built their reputations on extreme speed and inte
 A: Both are considered elite in extreme drumming, but in different contexts. Hellhammer's cold, relentless blast beats on Mayhem's "De Mysteriis Dom Sathanas" set the benchmark for second-wave black metal speed and precision. Ben Koller's speed is deployed unpredictably within Converge's constantly shifting mathcore structures, making his intensity feel more chaotic and less sustained than Hellhammer's machine-like consistency.
 
 **Q: What gear do Ben Koller and Hellhammer use?**
-A: Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal. Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal. Both use Vic Firth American Classic 5B sticks.
+A: Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals.
 
 **Q: What bands are Ben Koller and Hellhammer known for?**
 A: Ben Koller has drummed for Converge since 1999, and also plays in Mutoid Man and Killer Be Killed. Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007, along with co-founding Arcturus.
@@ -67,4 +67,4 @@ A: Yes — Hellhammer famously plays barefoot, saying the direct tactile feedbac
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

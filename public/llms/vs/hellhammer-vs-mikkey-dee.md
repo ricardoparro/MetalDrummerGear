@@ -10,11 +10,11 @@ Mayhem's Hellhammer vs Motörhead/Scorpions' Mikkey Dee — cold Norwegian black
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Mikkey Dee Setup
 
@@ -34,7 +34,7 @@ Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosph
 
 ## Key Differences
 
-Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal and Vic Firth American Classic 5B sticks. Mikkey Dee plays a Sonor SQ2 kit built around a single 18"x22" bass drum with a Sonor Mikkey Dee Signature 14"x7.25" Birch snare, and Paiste Signature Series cymbals (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China), driven by a DW 5000 Series double pedal and Wincent Mikkey Dee Signature sticks. Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosphere and aggression over technical display, and he plays barefoot for direct tactile feedback at extreme tempos. Dee's technique blends jazz-trained precision from his King Diamond years with pure rock power — a single massive 18"x22" bass drum rather than a compact double-kick setup delivers the chest-thumping low end that defined Motörhead's live sound, with explosive drum solos and a heavy backbeat built to cut through Lemmy's legendary stage volume.
+Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Mikkey Dee plays a Sonor SQ2 kit built around a single 18"x22" bass drum with a Sonor Mikkey Dee Signature 14"x7.25" Birch snare, and Paiste Signature Series cymbals (14" Sound Edge Hi-Hats, 19" & 20" Power Crashes, 22" Power Ride, 18" Heavy China), driven by a DW 5000 Series double pedal and Wincent Mikkey Dee Signature sticks. Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosphere and aggression over technical display, and he plays barefoot for direct tactile feedback at extreme tempos. Dee's technique blends jazz-trained precision from his King Diamond years with pure rock power — a single massive 18"x22" bass drum rather than a compact double-kick setup delivers the chest-thumping low end that defined Motörhead's live sound, with explosive drum solos and a heavy backbeat built to cut through Lemmy's legendary stage volume.
 
 ## Influence & Legacy
 
@@ -53,7 +53,7 @@ A: Hellhammer has anchored Mayhem's black metal since 1988, delivering genre-def
 A: Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007. Mikkey Dee played with King Diamond in the 1980s, drummed for Motörhead from 1992 to 2015, and has been Scorpions' drummer since 2016.
 
 **Q: What gear do Hellhammer and Mikkey Dee use?**
-A: Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14×5.5" Maple snare and Paiste RUDE Series cymbals, driven by an Axis Double Pedal. Mikkey Dee plays Sonor drums built around a single 18"x22" bass drum, with a Sonor Mikkey Dee Signature snare and Paiste Signature Series cymbals.
+A: Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Mikkey Dee plays Sonor drums built around a single 18"x22" bass drum, with a Sonor Mikkey Dee Signature snare and Paiste Signature Series cymbals.
 
 **Q: Why does Mikkey Dee use a single 18"x22" bass drum instead of double bass?**
 A: Mikkey Dee prioritizes the massive, chest-thumping low end a large single kick provides over the speed of a compact double-bass setup, even though he has used a double pedal on occasion — the resonance and power of one large drum suited Motörhead's thunderous live sound better than two smaller ones.
@@ -67,4 +67,4 @@ A: Mikkey Dee prioritizes the massive, chest-thumping low end a large single kic
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

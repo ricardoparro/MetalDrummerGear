@@ -19,7 +19,7 @@ A: Duplantier forgoes a double pedal in favor of dual bass drums for a more orga
 A: Mario Duplantier plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14"x6.5" G-Maple snare, powered by a Tama Iron Cobra 900 Power Glide double pedal and Tama Mario Duplantier Signature sticks.
 
 **Q: What drums does Hellhammer play?**
-A: Hellhammer plays a Sonor SQ2 Heavy Beech kit with a Sonor SQ2 14"x5.5" Maple snare, driven by an Axis double pedal and Vic Firth American Classic 5B sticks.
+A: Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals. [Equipment list](https://www.hellhammerdrummer.com/gear-and-setup/)
 
 **Q: What cymbals do Mario Duplantier and Hellhammer use?**
 A: Mario Duplantier uses a sprawling Zildjian array (14" K Sweet & A Custom Hi-Hats, 18" K Custom Hybrid Crash, 19" A Custom Crash, 20" K Sweet Crash, a 21" Z Custom Mega Bell Ride, and 18"/20" Chinas). Hellhammer uses Paiste RUDE Series cymbals (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China).
@@ -45,4 +45,4 @@ A: Mario Duplantier and Hellhammer represent two entirely different philosophies
 
 ---
 
-*Last updated: 2026-07-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -101,8 +101,8 @@ const drummers = [
     genre: 'Nu Metal / Thrash Metal',
     image: '/images/drummers/eloy-casagrande.webp',
     gear: {
-      drums: 'Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
-      snare: 'Tama Bell Brass 14x5.5" (BB146)',
+      drums: 'Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)',
+      snare: 'Tama PBB146 (14×6 in) and BB156 (14×6.5 in)',
       cymbals: 'Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)',
       hardware: 'Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads',
       sticks: 'Promark Eloy Casagrande Signature',
@@ -286,11 +286,11 @@ const drummers = [
     genre: 'Black Metal',
     image: '/images/drummers/hellhammer.webp',
     gear: {
-      drums: 'Sonor SQ2 Heavy Beech',
-      snare: 'Sonor SQ2 14x5.5" Maple',
-      cymbals: 'Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)',
-      hardware: 'Axis Double Pedal, Sonor Drummer Throne',
-      sticks: 'Vic Firth American Classic 5B'
+      drums: "Sonor SQ2 Thin Maple",
+      snare: "Sonor SQ2 13\" x 4.25\" Heavy Beech",
+      cymbals: "Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride",
+      hardware: "Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders",
+      sticks: "Vic Firth (model unspecified)"
     }
   },
   {
@@ -437,7 +437,7 @@ const drummers = [
       snare: 'Ludwig Supraphonic 14x6.5" LM402',
       cymbals: 'Zildjian Avedis Series',
       hardware: 'Ludwig Atlas Pro Double Pedal, Ludwig Throne',
-      sticks: 'Pro-Mark Standard 5A/5B equivalent',
+      sticks: 'Current brand and model unconfirmed',
       heads: 'Remo'
     }
   },

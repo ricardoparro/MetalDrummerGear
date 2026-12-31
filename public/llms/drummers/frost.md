@@ -24,7 +24,7 @@ Frost's drum kit and gear setup. Frost is a professional metal drummer best know
 | Country | Norway |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Bubinga |
-| Signature snare | Tama Starclassic Bubinga 14x5.5" |
+| Snare | Tama Starclassic Bubinga 14x5.5" |
 | Sticks | Vic Firth American Classic Extreme 5B |
 
 ## Kit Overview

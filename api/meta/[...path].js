@@ -10,7 +10,7 @@ import { guitarists, guitarMeta } from '../../lib/guitar/catalog.js';
  * Used via vercel.json rewrites for crawler user agents.
  */
 
-import { drummers } from '../drummers/index.js';
+import { drummers, drummerSlug as _normalizeDrummerSlug } from '../drummers/index.js';
 // Issue #4611: bot-facing FAQPage JSON-LD for /drummer/:slug must reflect the
 // real per-drummer FAQ depth authored in extendedBios.js, not a hardcoded
 // 3-question template — otherwise L2 FAQ-depth fixes never reach the crawl.
@@ -355,11 +355,6 @@ const DRUMMER_META_OVERRIDES = {
     // as the already-shipped #8294 songs fix).
     extraRelatedArticles: ['joey-jordison-legacy'],
   },
-  'eloy-casagrande': {
-    title: `Eloy Casagrande Drum Kit & Setup — Tama Starclassic | ${SITE_NAME}`,
-    description:
-      "What drum kit does Eloy Casagrande use? The Slipknot drummer's Tama Starclassic Bubinga shells, Bell Brass snare, and full Paiste cymbal breakdown.",
-  },
   'inferno': {
     title: `Inferno Drum Kit & Setup — Behemoth Gear Breakdown | ${SITE_NAME}`,
     description:
@@ -376,13 +371,6 @@ const DRUMMER_META_OVERRIDES = {
     title: `Mike Portnoy Drum Set & Kit — Dream Theater Gear | ${SITE_NAME}`,
     description:
       "What drum set does Mike Portnoy play? The Dream Theater drummer's Tama Starclassic Maple + Starclassic Bubinga \"Dream Monster\" drum set, Sabian HHX cymbals — full gear breakdown & prices.",
-  },
-  // Issue #4739: "danny carey drum set" (71 impr, 1.41% CTR, pos 11.3) — extendedBios
-  // metaTitle/metaDescription said "Drum Kit" and generic bio copy, never "drum set".
-  'danny-carey': {
-    title: `Danny Carey Drum Kit & Drum Set — Tool's Gear Setup | ${SITE_NAME}`,
-    description:
-      "See Danny Carey's full drum set: Sonor SQ2 Heavy Beech kit, Paiste cymbals, Mandala electronic pads — Tool's polyrhythm-defining setup, piece by piece.",
   },
 };
 
@@ -450,15 +438,6 @@ const ARTICLE_METADATA = {
     keywords: ['jay weinberg drum kit', 'slipknot drummer gear', 'nu metal drums'],
   },
 };
-
-// Helper: Get drummer by slug
-function _normalizeDrummerSlug(name) {
-  return name.toLowerCase()
-    .replace(/[åä]/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u')
-    .replace(/é|è|ê|ë/g, 'e').replace(/í|ì|î|ï/g, 'i').replace(/ó|ò|ô/g, 'o')
-    .replace(/ú|ù|û/g, 'u').replace(/ñ/g, 'n').replace(/ß/g, 'ss')
-    .replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '');
-}
 
 function getDrummerBySlug(slug) {
   const normalizedSlug = slug.toLowerCase().replace(/[^a-z0-9-]/g, '');
@@ -621,6 +600,13 @@ function renderBioParagraphs(content) {
     .join('');
 }
 
+function renderSetupNote(note) {
+  if (!note?.text) return '';
+  const links = note.sources.filter(source => source.url.startsWith('https://'))
+    .map(({ label, url }) => `<li><a href="${escapeHtml(url)}">${escapeHtml(label)}</a></li>`);
+  return `<section><h2>${escapeHtml(note.heading)}</h2>${renderBioParagraphs(note.text)}<ul>${links.join('')}</ul></section>`;
+}
+
 // Helper: Extract an 11-char YouTube video ID from a watch/short URL (techniques.js
 // stores full URLs, unlike the lick data which stores youtubeId directly).
 function extractYouTubeId(url) {
@@ -659,6 +645,22 @@ function documentedEndorsementFaqs(drummer) {
 // Issue #11901: articles flagged `noindex` are retired correction notices. The
 // URL still resolves, but they are left out of every listing and link rail.
 const LISTED_ALBUM_ARTICLES = Object.values(ALBUM_ARTICLES).filter(a => !a.noindex);
+
+// The hand-tuned title and the standard article template must both link
+// the credited artist. A related lick is never a substitute for that credit.
+function articleGearLinks(article) {
+  if (!article || article.noindex) return [];
+  const links = [];
+  const slug = article.relatedDrummerSlug;
+  const drummer = slug && getDrummerBySlug(slug);
+  if (drummer && drummer.name === article.drummer) {
+    links.push({ href: `/drummer/${slug}`, label: `${drummer.name} — Complete Gear Setup` });
+  }
+  for (const lick of article.relatedLicks || []) {
+    links.push({ href: `/drummers/${lick.drummerSlug}/licks/${lick.lickSlug}`, label: lick.label });
+  }
+  return links;
+}
 
 // A drummer's own articles must outrank articles that merely mention them.
 // The old filter took the first three matches in object order, so e.g. Joey
@@ -2688,10 +2690,12 @@ export function getMetaForPath(pathname) {
     }
 
     const articleMeta = ARTICLE_METADATA[articleSlug];
+    const album = ALBUM_ARTICLES[articleSlug];
 
-    if (articleMeta) {
+    if (articleMeta && !album?.noindex) {
       return {
         title: `${articleMeta.headline} | ${SITE_NAME}`,
+        ssrLinks: articleGearLinks(album),
         description: articleMeta.description,
         image: articleMeta.image || DEFAULT_IMAGE,
         type: 'article',
@@ -2719,7 +2723,6 @@ export function getMetaForPath(pathname) {
     // Issue #1064: derive unique title + description + Article schema from the 60
     // ALBUM_ARTICLES entries. ARTICLE_METADATA above wins on conflict (hand-tuned
     // overrides); this only fires for slugs not in that 8-entry map.
-    const album = ALBUM_ARTICLES[articleSlug];
     // Issue #11901: retired article — serve the short correction notice only,
     // noindex, with no Article/FAQ schema and no gear lead.
     if (album && album.noindex) {
@@ -2804,6 +2807,7 @@ export function getMetaForPath(pathname) {
       return {
         title: `${album.title} | ${SITE_NAME}`,
         description: truncate(album.description, 160),
+        setupNote: album.setupNote,
         leadFact,
         image: album.ogImage ? `${BASE_URL}${album.ogImage}` : DEFAULT_IMAGE,
         type: 'article',
@@ -2853,21 +2857,7 @@ export function getMetaForPath(pathname) {
           { name: album.title, url: `${BASE_URL}/articles/${articleSlug}` },
         ],
         faqSchema: Array.isArray(album.faq) && album.faq.length > 0 ? album.faq : null,
-        // Issue #1585: emit crawler-visible links to lick pages when relatedLicks is present.
-        // Issue #4749: 318 entries have no relatedLicks; most carry relatedDrummerSlug —
-        // fall back to a single drummer-profile link, but only when that slug resolves to
-        // a real roster entry (e.g. 'the-rev' has no /drummer page — deceased, no profile).
-        ssrLinks: Array.isArray(album.relatedLicks) && album.relatedLicks.length > 0
-          ? album.relatedLicks.map(l => ({
-              href: `/drummers/${l.drummerSlug}/licks/${l.lickSlug}`,
-              label: l.label,
-            }))
-          : (album.relatedDrummerSlug && getDrummerBySlug(album.relatedDrummerSlug)
-              ? [{
-                  href: `/drummer/${album.relatedDrummerSlug}`,
-                  label: `${album.drummer || album.artist || 'Drummer'} — Complete Gear Setup`,
-                }]
-              : null),
+        ssrLinks: articleGearLinks(album),
         speakableSchema: true,
       };
     }
@@ -4319,7 +4309,7 @@ export function getMetaForPath(pathname) {
       const brandsText = brands.length > 0 ? brands.join(', ') : 'pro gear';
       // Issue #1140: prefer a query-matched override (e.g. Joey Jordison) when one
       // exists; otherwise use the generic per-drummer template.
-      const override = DRUMMER_META_OVERRIDES[slug];
+      const override = drummer.kitEvidence || DRUMMER_META_OVERRIDES[slug];
       // Issue #4614: hand-authored extendedBios metaTitle/metaDescription sit between
       // the query-tuned override and the generic template.
       const extBio = getExtendedBio(slug);
@@ -4395,6 +4385,7 @@ export function getMetaForPath(pathname) {
         // "<drummer> drum kit/set/setup" head term in the server-rendered markup,
         // mirroring the on-page <h2> tagline added under the name H1 in DrummerDetail.
         subheading: `${drummer.name} Drum Kit, Gear & Setup`,
+        setupNote: drummer.kitEvidence && { ...drummer.kitEvidence, text: drummer.kitOverview },
         image: `${BASE_URL}/api/card/${slug}?format=twitter`,
         type: 'profile',
         url: `${BASE_URL}/${slug}`,
@@ -6409,7 +6400,7 @@ export function getMetaForPath(pathname) {
     if (drummer) {
       const brands = getPrimaryBrands(drummer.gear);
       const brandsText = brands.length > 0 ? brands.join(', ') : 'pro gear';
-      const override = DRUMMER_META_OVERRIDES[slug];
+      const override = drummer.kitEvidence || DRUMMER_META_OVERRIDES[slug];
       // Issue #4614: hand-authored extendedBios metaTitle/metaDescription sit between
       // the query-tuned override and the generic template.
       const extBio = getExtendedBio(slug);
@@ -6494,6 +6485,7 @@ export function getMetaForPath(pathname) {
           160
         ),
         subheading: `${drummer.name} Drum Kit, Gear & Setup`,
+        setupNote: drummer.kitEvidence && { ...drummer.kitEvidence, text: drummer.kitOverview },
         image: `${BASE_URL}/api/card/${slug}?format=twitter`,
         type: 'profile',
         url: `${BASE_URL}/drummer/${slug}`,
@@ -8684,6 +8676,7 @@ export function generateMetaHtml(meta, originalUrl) {
       allowfullscreen></iframe>` : ''}
     ${meta.subheading ? `<h2>${meta.subheading}</h2>` : ''}
     <p>${meta.description}</p>
+    ${renderSetupNote(meta.setupNote)}
     ${meta.quickFacts && meta.quickFacts.length > 0 ? `
     <section itemScope itemType="https://schema.org/Person">
       <meta itemProp="name" content="${escapeHtml(meta.quickFactsName || '')}">

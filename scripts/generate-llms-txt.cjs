@@ -52,6 +52,7 @@ if (!timelineMatch) {
   process.exit(1);
 }
 const endorsementObjStr = timelineMatch[1]
+  .replace(/ENDORSEMENT_CHANGE_TYPES\.USED/g, "'used'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.SIGNED/g, "'signed'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.RENEWED/g, "'renewed'")
   .replace(/ENDORSEMENT_CHANGE_TYPES\.SWITCHED/g, "'switched'")

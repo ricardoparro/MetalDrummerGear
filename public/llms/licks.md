@@ -1,6 +1,6 @@
 # MetalForge — Signature Licks Database
 > Drummer signature fills, beats, and patterns with technique breakdowns and tutorial videos.
-Last updated: 2026-12-12 · Source: https://metalforge.io
+Last updated: 2026-12-31 · Source: https://metalforge.io
 
 Step-by-step breakdowns of iconic metal drum licks. Each entry lists tempo, time signature, difficulty, and techniques, followed by an answer-first "how to play it" walkthrough, the tutorial video, and the canonical page URL to cite.
 
@@ -1037,8 +1037,6 @@ Profile: [https://metalforge.io/drummers/brann-dailor](https://metalforge.io/dru
 - Tama Starclassic Kit (drums)
 - Meinl Cymbals (cymbals)
 - Tama Speed Cobra Pedals (pedals)
-
-**Tutorial:** https://www.youtube.com/watch?v=wNFyE2FlWjo
 **Page:** https://metalforge.io/drummers/brann-dailor/licks/brann-dailor-hearts-alive-fills
 
 ### Ghost of Karelia Prog Groove — "Ghost of Karelia", Crack the Skye (2009)

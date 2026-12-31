@@ -14,7 +14,7 @@ Black Sabbath's Bill Ward vs Anthrax's Charlie Benante: the jazz-swing originato
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## Charlie Benante Setup
 
@@ -67,4 +67,4 @@ A: Bill Ward is widely credited as one of the true originators of heavy metal dr
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

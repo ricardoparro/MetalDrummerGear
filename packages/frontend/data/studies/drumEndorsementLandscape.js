@@ -86,7 +86,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Hellhammer",
           "slug": "hellhammer",
           "band": "Mayhem",
-          "configString": "Vic Firth American Classic 5B"
+          "configString": "Vic Firth (model unspecified)"
         },
         {
           "id": 22,
@@ -1123,8 +1123,8 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
     },
     {
       "brand": "Promark",
-      "count": 19,
-      "percent": 26.4,
+      "count": 18,
+      "percent": 25,
       "categories": [
         "sticks"
       ],
@@ -1198,13 +1198,6 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "slug": "raymond-herrera",
           "band": "Fear Factory / Arkaea / Brujeria",
           "configString": "Pro-Mark 5A Oak Nylon Tip"
-        },
-        {
-          "id": 30,
-          "name": "Bill Ward",
-          "slug": "bill-ward",
-          "band": "ex-Black Sabbath",
-          "configString": "Pro-Mark Standard 5A/5B equivalent"
         },
         {
           "id": 31,
@@ -1319,7 +1312,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Hellhammer",
           "slug": "hellhammer",
           "band": "Mayhem",
-          "configString": "Paiste (14\" RUDE Hi-Hats, 18\" & 19\" RUDE Crashes, 20\" RUDE Ride, 18\" RUDE China)"
+          "configString": "Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride"
         },
         {
           "id": 28,
@@ -1488,7 +1481,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Hellhammer",
           "slug": "hellhammer",
           "band": "Mayhem",
-          "configString": "Sonor SQ2 14x5.5\" Maple"
+          "configString": "Sonor SQ2 13\" x 4.25\" Heavy Beech"
         },
         {
           "id": 28,
@@ -1592,7 +1585,7 @@ export const DRUM_ENDORSEMENT_LANDSCAPE = {
           "name": "Hellhammer",
           "slug": "hellhammer",
           "band": "Mayhem",
-          "configString": "Axis Double Pedal"
+          "configString": "Axis A shortboard pedals"
         },
         {
           "id": 25,

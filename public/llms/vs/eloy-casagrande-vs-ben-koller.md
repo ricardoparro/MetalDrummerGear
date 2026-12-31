@@ -10,9 +10,9 @@ Slipknot/Sepultura's Eloy Casagrande vs Converge's Ben Koller. Brazilian dual-ba
 
 ## Eloy Casagrande Setup
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Pedals/Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
 
@@ -34,7 +34,7 @@ Casagrande's São Paulo upbringing brought samba and bossa nova influences into 
 
 ## Key Differences
 
-Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks. Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Koller's technique is built for maximum unpredictability — a loose, explosive attack that thrives on Converge's constantly shifting time signatures and sudden dynamic swings, favoring gut-level feel over rehearsed precision, which is exactly what gives Converge's mathcore its dangerous, live-wire energy.
+Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal and Vic Firth American Classic 5B sticks. Casagrande's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick, driven by a Tama Iron Cobra double pedal, breathes with a natural swing rather than mechanically alternating. Koller's technique is built for maximum unpredictability — a loose, explosive attack that thrives on Converge's constantly shifting time signatures and sudden dynamic swings, favoring gut-level feel over rehearsed precision, which is exactly what gives Converge's mathcore its dangerous, live-wire energy.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Eloy Casagrande and Ben Koller both build extreme technical reputations, but fro
 A: Both are considered among modern heavy music's most demanding drummers, but in different ways. Eloy Casagrande (Slipknot, ex-Sepultura) is demanding through dual-bass-drum power and controlled, Modern Drummer-crowned precision. Ben Koller (Converge) is demanding through a loose, unpredictable attack built to make Converge's mathcore feel dangerous. Casagrande's difficulty is mechanical; Koller's is visceral.
 
 **Q: What gear do Eloy Casagrande and Ben Koller use?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal. Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Ben Koller plays a Tama Starclassic Performer B/B kit with a Tama S.L.P. 14x6" Brass snare and Zildjian K Custom & A Custom Series cymbals, driven by a Tama Iron Cobra Double Pedal.
 
 **Q: What bands are Eloy Casagrande and Ben Koller known for?**
 A: Eloy Casagrande drummed for Sepultura from 2011 to 2024 before joining Slipknot. Ben Koller has drummed for Converge since 1999, and also plays in Mutoid Man and Killer Be Killed.
@@ -67,4 +67,4 @@ A: Yes — Eloy Casagrande was voted the #1 metal drummer in Modern Drummer's 20
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

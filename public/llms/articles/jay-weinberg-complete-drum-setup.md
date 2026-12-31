@@ -126,7 +126,7 @@ A: Jay Weinberg plays DW 9000 series double bass drum pedals — the same pedal 
 
 ## Related Articles
 
-- [What's In Eloy Casagrande's Kit in 2026: From Sepultura to Slipknot](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
+- [Eloy Casagrande’s Slipknot Drum Kit and 2024 Tour Setup](https://metalforge.io/articles/whats-in-eloy-casagrandes-kit)
 - [Cowboys from Hell Drum Setup: Vinnie Paul's Breakthrough Gear](https://metalforge.io/articles/cowboys-from-hell-drum-setup)
 - [Joey Jordison Drum Setup: Slipknot Drummer Kit & Gear Breakdown](https://metalforge.io/articles/joey-jordison-drum-setup)
 
@@ -140,4 +140,4 @@ A: Jay Weinberg plays DW 9000 series double bass drum pedals — the same pedal 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -22,7 +22,7 @@ Iron Maiden's Nicko McBrain vs Black Sabbath's Bill Ward: the galloping single-p
 - **Cymbals:** Zildjian Avedis Series
 - **Snare:** Ludwig Supraphonic 14x6.5" LM402
 - **Pedals/Hardware:** Ludwig Speed King Pedal
-- **Sticks:** Pro-Mark Standard 5A/5B equivalent
+- **Sticks:** Current brand and model unconfirmed
 
 ## Playing Style
 
@@ -34,7 +34,7 @@ Ward's technique is rooted in open, swinging jazz feel rather than rock power �
 
 ## Key Differences
 
-Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals (14" Hi-Hats, 16" & 18" Crashes, 20" Ride), driven by a single Ludwig Speed King pedal and Pro-Mark sticks — no double bass, relying entirely on foot technique for Sabbath's doom-laden grooves. Nicko McBrain plays a British Drum Co. kit with a Sonor Nicko McBrain Signature 14x6.5" snare and Paiste 2002 & Signature Series cymbals (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China), driven by a single bass drum pedal and Vic Firth Nicko McBrain Signature sticks. Ward's technique is rooted in open, swinging jazz feel rather than rock power — his loose grip and behind-the-beat phrasing gave early Sabbath riffs like "Iron Man" and "War Pigs" a heavy, rolling groove that no other rock drummer of the era was playing, prioritizing feel over precision. McBrain's technique centers on a single bass drum pedal he has never abandoned — his galloping triplet patterns, rapid hi-hat accents, and famously theatrical live presence achieve a driving intensity most modern metal drummers need double bass to match.
+Bill Ward played a Ludwig Standard / Club Date Series kit with a Ludwig Supraphonic 14x6.5" LM402 snare and Zildjian Avedis Series cymbals (14" Hi-Hats, 16" & 18" Crashes, 20" Ride), driven by a single Ludwig Speed King pedal — no double bass, relying entirely on foot technique for Sabbath's doom-laden grooves. Nicko McBrain plays a British Drum Co. kit with a Sonor Nicko McBrain Signature 14x6.5" snare and Paiste 2002 & Signature Series cymbals (14" Sound Edge Hi-Hats, 16" & 18" Power Crashes, 22" Power Ride, 20" China), driven by a single bass drum pedal and Vic Firth Nicko McBrain Signature sticks. Ward's technique is rooted in open, swinging jazz feel rather than rock power — his loose grip and behind-the-beat phrasing gave early Sabbath riffs like "Iron Man" and "War Pigs" a heavy, rolling groove that no other rock drummer of the era was playing, prioritizing feel over precision. McBrain's technique centers on a single bass drum pedal he has never abandoned — his galloping triplet patterns, rapid hi-hat accents, and famously theatrical live presence achieve a driving intensity most modern metal drummers need double bass to match.
 
 ## Influence & Legacy
 
@@ -67,4 +67,4 @@ A: Both are considered foundational to classic heavy metal drumming, but for dif
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

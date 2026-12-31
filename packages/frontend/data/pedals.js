@@ -191,12 +191,12 @@ export const PEDALS = [
   {
     id: 'axis-hellhammer',
     drummerSlug: 'hellhammer',
-    summary: 'Axis Double Pedal',
+    summary: 'Axis A shortboard pedals',
     brand: 'Axis',
-    model: null,
-    configuration: 'double',
+    model: 'A shortboard',
+    configuration: 'unknown',
     driveType: 'direct',
-    source: 'roster gear.hardware (verified: true; sources on the drummer record)',
+    source: 'https://www.hellhammerdrummer.com/gear-and-setup/',
     retailerUrls: {},
   },
   {

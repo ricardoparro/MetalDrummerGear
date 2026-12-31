@@ -6,7 +6,7 @@ country: "Brazil"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/eloy-casagrande"
 source: "https://metalforge.io"
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 ---
 
 # Eloy Casagrande — Drum Kit & Gear Setup
@@ -23,15 +23,19 @@ Eloy Casagrande's drum kit and gear setup. Eloy Casagrande is a professional met
 | Genre | Nu Metal / Thrash Metal |
 | Country | Brazil |
 | Primary brand | Tama |
-| Drum kit | Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms) |
-| Signature snare | Tama Bell Brass 14x5.5" (BB146) |
+| Drum kit | Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms) |
+| Snare | Tama PBB146 (14×6 in) and BB156 (14×6.5 in) |
 | Sticks | Promark Eloy Casagrande Signature |
 
 ## Kit Overview
 
-Eloy Casagrande plays a Tama Starclassic Bubinga drum kit — a massive, dual-bass-drum configuration built for the extreme dynamics of both his 13 years with Sepultura and his current role as Slipknot's drummer. Named Modern Drummer's No. 1 Metal Drummer in their 2024 Readers' Poll, Casagrande has assembled one of the most formidable drum sets in contemporary metal, balancing explosive speed with controlled musical precision.
+At Slipknot’s April 2024 show in Pioneertown, California, Eloy Casagrande sat behind a white Tama Starclassic with four bass drums. TAMA lists two 22 × 16-inch and two 24 × 14-inch kicks for his Slipknot setup, with 10, 12 and 13-inch rack toms and 16 and 18-inch floor toms.
 
-The centerpiece of the Eloy Casagrande drum kit is his Tama Bell Brass snare drum (14×5.5"), chosen for its bright, cutting attack that slices through dense metal arrangements. The Eloy Casagrande drum set features Paiste cymbals throughout: 15" Masters Dark Hi-Hats for a dark, nuanced feel; 20" 602 and Masters Dark Crashes for explosive dynamic accents; a 20" 2002 Power Ride for cutting rhythmic clarity; and a 20" 2002 Novo China for aggressive punctuation. A Tama Iron Cobra double pedal powers the explosive double bass passages that defined Sepultura's Roots and Machine Messiah eras, as well as the relentless intensity Casagrande brings to Slipknot's live performances. Promark Eloy Casagrande Signature sticks complete the rig.
+Snare depth depends on the source. Beatit reported a 14 × 5.5-inch Bell Brass on the 2024 anniversary tour. TAMA’s diagram lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156. The snare at Pioneertown remains unconfirmed.
+
+- [MusicRadar · Pioneertown show, April 2024](https://www.musicradar.com/news/slipknot-new-drummer-first-show-eloy-casagrande)
+- [Beatit · 2024 anniversary tour](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/)
+- [TAMA · Casagrande’s Slipknot setup](https://www.tama.com/usa/artists/detail/913.html)
 
 ## Biography
 
@@ -92,8 +96,8 @@ Eloy Casagrande's drumming style blends traditional thrash metal power with mode
 
 ## Gear
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
 - **Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
@@ -136,11 +140,11 @@ A: Eloy was named #1 metal drummer in the Modern Drummer 2024 Readers' Poll.
 
 **Q: What drum set does Eloy Casagrande use?**
 
-A: Eloy Casagrande's drum set is a Tama Starclassic Bubinga configuration with dual bass drums — a 22"x16" and a 24"x14". It's paired with a Tama Bell Brass 14"x5.5" (BB146) snare, Paiste cymbals, and Yamaha DTX electronic pads for Slipknot's hybrid electronic-acoustic sound.
+A: TAMA lists four bass drums in Eloy Casagrande’s Slipknot setup. Two measure 22 × 16 inches and the other two measure 24 × 14 inches.
 
 **Q: What drum kit does Eloy Casagrande use?**
 
-A: Eloy Casagrande's drum kit centers on Tama Starclassic Bubinga shells with dual 22"x16" and 24"x14" bass drums, a Tama Bell Brass 14"x5.5" snare, and a Tama Iron Cobra double pedal. Paiste cymbals and Yamaha DTX electronic pads round out the setup he uses across both Sepultura and Slipknot material.
+A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with Slipknot. His rack toms measure 10, 12 and 13 inches across, with 16 and 18-inch floor toms.
 
 **Q: What cymbals does Eloy Casagrande use?**
 
@@ -148,11 +152,11 @@ A: Eloy Casagrande uses Paiste cymbals: 15" Masters Dark Hi-Hats, 602 and 2002 s
 
 **Q: What snare drum does Eloy Casagrande use?**
 
-A: Eloy Casagrande plays a Tama Bell Brass 14"x5.5" snare (model BB146), chosen for its bright, cutting crack on Slipknot and Sepultura's dense guitar arrangements.
+A: TAMA lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156. Beatit reported a 14 × 5.5-inch Bell Brass for Slipknot’s 2024 anniversary tour.
 
 **Q: What pedals does Eloy Casagrande use?**
 
-A: Eloy Casagrande drives his dual-bass-drum setup with a Tama Iron Cobra double pedal.
+A: Casagrande has used a Tama Iron Cobra double pedal. The four bass drums visible on stage do not establish which drums he operates with each foot.
 
 ## Trivia
 
@@ -178,7 +182,7 @@ Each lick page includes a video demonstration, HowTo breakdown, and gear notes.
 
 ## Snare
 
-Eloy Casagrande's snare: Tama Bell Brass 14x5.5" (BB146). See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
+Eloy Casagrande's snare: Tama PBB146 (14×6 in) and BB156 (14×6.5 in). See the [snares guide](https://metalforge.io/snares) for shell, size, and tuning background.
 
 ## Cymbal Setup
 
@@ -222,7 +226,9 @@ Dated brand-endorsement timeline: [Eloy Casagrande's endorsement history](https:
 
 ## Sources
 
-- [Tama Drums](https://www.tama.com/usa/artists/)
+- [Beatit — Slipknot tour, 2024](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/)
+- [TAMA — Eloy Casagrande](https://www.tama.com/usa/artists/detail/913.html)
+- [MusicRadar — Pioneertown, April 2024](https://www.musicradar.com/news/slipknot-new-drummer-first-show-eloy-casagrande)
 - [Paiste](https://www.paiste.com/en/musicians)
 - [Modern Drummer Magazine](https://www.moderndrummer.com)
 - [Wikipedia: Eloy Casagrande](https://en.wikipedia.org/wiki/Eloy_Casagrande)
@@ -233,4 +239,4 @@ Dated brand-endorsement timeline: [Eloy Casagrande's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

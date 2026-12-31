@@ -1487,10 +1487,20 @@ export const articles = {
     "country": "USA",
     "isAlbumArticle": true,
     "datePublished": "2026-03-12",
-    "dateModified": "2026-03-12",
+    "dateModified": "2026-12-30",
     "author": "MetalForge Editorial",
     "title": "What's In Joey Jordison's Legendary Kit: Complete Gear Breakdown",
-    "description": "A tribute to Joey Jordison (1975-2021). Discover the exact drums, cymbals, and gear that made him one of metal's greatest drummers. Complete breakdown of his Pearl setup, Paiste cymbals, and signature equipment.",
+    "description": "See Joey Jordison’s Pearl Reference setup with Slipknot, including twin 22-inch kicks, four rack toms, two floor toms and a 20-inch gong drum.",
+    "setupNote": {
+      "heading": "A closer look at Jordison’s Pearl Reference kit",
+      "text": "MusicRadar’s 2011 photo guide shows Joey Jordison’s Slipknot setup with two 22 × 18-inch Pearl Reference kicks. Four rack toms run from 8 to 14 inches in two-inch steps. A 16-inch and an 18-inch floor tom extend the range, followed by a 20 × 14-inch gong drum. The guide identifies a 14 × 6.5-inch Reference snare on this kit.",
+      "sources": [
+        {
+          "label": "MusicRadar · Jordison’s kit in pictures, 2011",
+          "url": "https://www.musicradar.com/news/drums/slipknots-joey-jordisons-drum-setup-in-pictures-375412"
+        }
+      ]
+    },
     "seoKeywords": [
       "joey jordison drum kit",
       "joey jordison setup",

@@ -105,12 +105,7 @@ export const licks = {
       "Pull the dynamics right back in the spacious middle sections to let the guitars breathe",
       "Build cascading fills into the climax, surging forward without rushing the pulse"
     ],
-    "tutorial": {
-      "youtubeId": "wNFyE2FlWjo",
-      "startTime": 0,
-      "title": "Brann Dailor (Mastodon) - Hearts Alive (Drum Cam)",
-      "description": "Brann Dailor drum cam of Hearts Alive"
-    },
+    "tutorial": null,
     "gearUsed": [
       {
         "name": "Tama Starclassic Kit",

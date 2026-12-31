@@ -18,11 +18,11 @@ Satyricon's Frost vs Mayhem's Hellhammer. Two Norwegian black metal legends comp
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## Playing Style
 
@@ -34,7 +34,7 @@ Frost developed a refined single-stroke blast beat technique that prioritizes co
 
 ## Key Differences
 
-Frost endorses Tama Starclassic Bubinga Series drums with Zildjian A Series cymbals — a setup he's used since 2013, after switching from his earlier entry-level kit. Hellhammer plays Sonor SQ2 Heavy Beech drums with Paiste RUDE Series cymbals — endorsements dating back to 1999 and 1988 respectively, decades of gear loyalty from two of Norwegian black metal's defining drummers. Frost developed a refined single-stroke blast beat technique that prioritizes consistency and endurance across full-length compositions, maintaining metronomic precision at extreme tempos without sacrificing the dark atmosphere black metal demands. Hellhammer pioneered the classic black metal one-foot blast beat approach — a technique that became the genre's rhythmic foundation — emphasizing power and relentless forward drive over technical complexity, making him one of the most influential drummers in extreme metal history.
+Frost endorses Tama Starclassic Bubinga Series drums with Zildjian A Series cymbals — a setup he's used since 2013, after playing the Pearl kit he bought from Hellhammer. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. Frost developed a refined single-stroke blast beat technique that prioritizes consistency and endurance across full-length compositions, maintaining metronomic precision at extreme tempos without sacrificing the dark atmosphere black metal demands. Hellhammer pioneered the classic black metal one-foot blast beat approach — a technique that became the genre's rhythmic foundation — emphasizing power and relentless forward drive over technical complexity, making him one of the most influential drummers in extreme metal history.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Frost and Hellhammer represent two philosophical approaches to Norwegian black m
 A: Both are legends of Norwegian black metal but in different ways. Frost (Satyricon) is known for technical precision and control; Hellhammer (Mayhem) is known for raw, primitive power and is one of the most recorded drummers in metal history. Style preference determines the winner.
 
 **Q: What gear does Frost use vs Hellhammer?**
-A: Frost plays Tama Starclassic Bubinga Series drums with Zildjian A Series cymbals, a setup since 2013. Hellhammer plays Sonor SQ2 Heavy Beech drums with Paiste RUDE Series cymbals, endorsements dating back to 1999 and 1988 respectively.
+A: Frost plays Tama Starclassic Bubinga Series drums with Zildjian A Series cymbals, a setup since 2013. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals.
 
 **Q: What bands are Frost and Hellhammer known for?**
 A: Frost is best known as the drummer for Satyricon. Hellhammer (Jan Axel Blomberg) is best known as the drummer for Mayhem and has contributed to hundreds of recordings including Winds, Arcturus, Kovenant, and Dimmu Borgir.
@@ -67,4 +67,4 @@ A: Frost uses a single-stroke blast beat technique emphasizing precision and end
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

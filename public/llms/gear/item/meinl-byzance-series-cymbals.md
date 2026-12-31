@@ -20,11 +20,9 @@ Meinl Byzance cymbals are hand-hammered in Turkey using traditional B20 bronze a
 
 ## Drummers Who Use This
 
-- [Mario Duplantier](https://metalforge.io/drummer/mario-duplantier) (Gojira)
 - [Brann Dailor](https://metalforge.io/drummer/brann-dailor) (Mastodon)
 - [Chris Adler](https://metalforge.io/drummer/chris-adler) (ex-Lamb of God / Firstborne)
 - [Matt Halpern](https://metalforge.io/drummer/matt-halpern) (Periphery)
-- [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem)
 
 ## FAQ
 
@@ -32,7 +30,7 @@ Meinl Byzance cymbals are hand-hammered in Turkey using traditional B20 bronze a
 A: Meinl Byzance cymbals are hand-hammered in Turkey using traditional B20 bronze alloy. The series offers a wide range of sounds from dark and trashy to bright and cutting. Popular with progressive and extreme metal drummers for their complex overtones and dynamic response.
 
 **Q: Which metal drummers use the Meinl Byzance Series Cymbals?**
-A: Mario Duplantier, Brann Dailor, Chris Adler, Matt Halpern, Hellhammer use the Meinl Byzance Series Cymbals.
+A: Brann Dailor, Chris Adler, Matt Halpern use the Meinl Byzance Series Cymbals.
 
 ## More Resources
 
@@ -42,4 +40,4 @@ A: Mario Duplantier, Brann Dailor, Chris Adler, Matt Halpern, Hellhammer use the
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

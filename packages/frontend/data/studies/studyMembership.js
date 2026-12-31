@@ -153,7 +153,7 @@ export const STUDY_MEMBERSHIP = {
           },
           {
             "brand": "Promark",
-            "percent": 26.4
+            "percent": 25
           },
           {
             "brand": "Vater",
@@ -315,7 +315,7 @@ export const STUDY_MEMBERSHIP = {
       },
       {
         "brand": "Promark",
-        "percent": 26.4
+        "percent": 25
       },
       {
         "brand": "Paiste",

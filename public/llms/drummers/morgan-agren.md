@@ -6,7 +6,7 @@ country: "Sweden"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/morgan-agren"
 source: "https://metalforge.io"
-last_updated: "2026-12-19"
+last_updated: "2026-12-30"
 ---
 
 # Morgan Ågren — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Morgan Ågren's drum kit and gear setup. Morgan Ågren is a professional metal d
 | Country | Sweden |
 | Primary brand | Sonor |
 | Drum kit | Sonor SQ2 Beech |
-| Signature snare | Sonor SQ2 Beech 14x5.5" Maple |
+| Snare | Sonor SQ2 Beech 14x5.5" Maple |
 | Sticks | Vic Firth American Classic 5A |
 
 ## Kit Overview
@@ -222,4 +222,4 @@ Dated brand-endorsement timeline: [Morgan Ågren's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-19 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

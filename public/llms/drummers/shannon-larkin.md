@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/shannon-larkin"
 source: "https://metalforge.io"
-last_updated: "2026-11-23"
+last_updated: "2026-12-30"
 ---
 
 # Shannon Larkin — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Shannon Larkin's drum kit and gear setup. Shannon Larkin is a professional metal
 | Country | USA |
 | Primary brand | ddrum |
 | Drum kit | ddrum Dios Series |
-| Signature snare | ddrum Dios 14x6.5" Maple |
+| Snare | ddrum Dios 14x6.5" Maple |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -242,4 +242,4 @@ Dated brand-endorsement timeline: [Shannon Larkin's endorsement history](https:/
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-23 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

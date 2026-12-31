@@ -403,12 +403,6 @@ export const GEAR_INDEX = {
         "name": "Danny Carey",
         "slug": "danny-carey",
         "configString": "Sonor SQ2 Heavy Beech"
-      },
-      {
-        "id": 20,
-        "name": "Hellhammer",
-        "slug": "hellhammer",
-        "configString": "Sonor SQ2 Heavy Beech"
       }
     ]
   },
@@ -640,12 +634,6 @@ export const GEAR_INDEX = {
       }
     ],
     "American Classic 5B": [
-      {
-        "id": 20,
-        "name": "Hellhammer",
-        "slug": "hellhammer",
-        "configString": "Vic Firth American Classic 5B"
-      },
       {
         "id": 22,
         "name": "Art Cruz",

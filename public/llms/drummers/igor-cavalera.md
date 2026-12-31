@@ -6,7 +6,7 @@ country: "Brazil"
 primary_brand: "Yamaha"
 profile_url: "https://metalforge.io/drummer/igor-cavalera"
 source: "https://metalforge.io"
-last_updated: "2026-12-12"
+last_updated: "2026-12-30"
 ---
 
 # Igor Cavalera — Drum Kit & Gear Setup
@@ -24,14 +24,17 @@ Igor Cavalera's drum kit and gear setup. Igor Cavalera is a professional metal d
 | Country | Brazil |
 | Primary brand | Yamaha |
 | Drum kit | Yamaha Absolute Hybrid Maple |
-| Signature snare | Yamaha |
+| Snare | Yamaha |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
 
-Igor Cavalera plays a Yamaha Absolute Hybrid Maple drum kit since 2018 — the powerful, resonant configuration that followed his decades on Tama across Sepultura's transformation from thrash metal aggression to tribal groove metal on landmark albums like Chaos A.D. (1993) and Roots (1996). The Absolute Hybrid Maple's warm, focused tone supports both the punishing metal foundation and the tribal percussion vocabulary — atabaques, caixas, surdos — that made Roots a landmark fusion of metal and Brazilian percussion.
+In a 2011 interview about Cavalera Conspiracy’s Blunt Force Trauma, Igor Cavalera described mounting his floor toms. An 18-inch drum sat in the middle, a 16-inch drum to his right and a 10-inch tom to his left. Underneath were two 20-inch bass drums.
 
-Zildjian A Custom Series cymbals, played since 2006, define the sonic character of the Igor Cavalera drum kit, driving groove metal riffs on "Refuse/Resist" and "Roots Bloody Roots." A Tama Iron Cobra double pedal powers his double bass drive, while Vic Firth American Classic 5B sticks and Remo heads complete this drum set forged across four decades with Sepultura and Cavalera Conspiracy.
+The 20-inch diameter turns up again in the 2018 announcement of his move to Yamaha. That later setup used Absolute Hybrid Maple shells with 20 × 16-inch kicks in Pink Champagne Sparkle.
+
+- [MusicRadar · Cavalera on the 2011 sessions](https://www.musicradar.com/rhythm/igor-cavalera-drum-fills-are-an-addiction-410636)
+- [Beatit · Yamaha setup, 2018](https://en.beatit.tv/iggor-cavalera-joins-yamaha-family/)
 
 ## Biography
 
@@ -236,4 +239,4 @@ Dated brand-endorsement timeline: [Igor Cavalera's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -482,11 +482,11 @@ export function DrummerEndorsementPage({ drummer, theme, onBack, onNavigateToDru
         {timeline?.timeline && timeline.timeline.length > 0 && (
           <View style={[timelineStyles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
             <Text style={[timelineStyles.sectionTitle, { color: theme.text }]}>
-              📅 Endorsement Timeline
+              📅 {timeline.timeline.some(event => event.changeType === 'used') ? 'Gear use and endorsements' : 'Endorsement Timeline'}
             </Text>
             
             <View style={timelineStyles.timeline}>
-              {timeline.timeline
+              {[...timeline.timeline]
                 .sort((a, b) => b.year - a.year)
                 .map((event, index) => (
                   <View 

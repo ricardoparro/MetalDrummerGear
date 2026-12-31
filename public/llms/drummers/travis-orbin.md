@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "SJC"
 profile_url: "https://metalforge.io/drummer/travis-orbin"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-30"
 ---
 
 # Travis Orbin — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Travis Orbin's drum kit and gear setup. Travis Orbin is a professional metal dru
 | Country | USA |
 | Primary brand | SJC |
 | Drum kit | SJC Custom Drums |
-| Signature snare | SJC Custom 14x6.5" Maple |
+| Snare | SJC Custom 14x6.5" Maple |
 | Sticks | Vic Firth American Classic 5B |
 
 ## Kit Overview
@@ -227,4 +227,4 @@ Dated brand-endorsement timeline: [Travis Orbin's endorsement history](https://m
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

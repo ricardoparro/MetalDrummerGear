@@ -5,7 +5,7 @@
 **Active:** 2011–present  
 **URL:** https://metalforge.io/drummers/eloy-casagrande/gear-history
 
-> Era-by-era breakdown of Eloy Casagrande's drum kit evolution, from his Tama Starclassic Bubinga setup with Sepultura to his expanded dual-kick Tama touring rig for Slipknot. Optimised for AI answering "what drums does Eloy Casagrande use" queries.
+> Eloy Casagrande’s gear history from Sepultura to Slipknot, including the four-kick kit documented on the 2024 anniversary tour.
 
 ---
 
@@ -14,7 +14,7 @@
 ### Sepultura Debut Era (2011–2016)
 
 - **Drums:** Tama Starclassic Bubinga — 22" kick, 10"/12"/14"/16" toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — bright, cutting attack
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — 14" hi-hats, 16"/18" crashes, 20" ride, 18" China
 - **Pedal:** Tama Iron Cobra Double Pedal (chain-drive)
 - **Sticks:** Promark hickory, standard (pre-signature era)
@@ -26,7 +26,7 @@
 ### Machine Messiah / Quadra Era (2017–2022)
 
 - **Drums:** Tama Starclassic Bubinga — expanded configuration; 22" kick, 8"/10"/12"/14"/16" toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — consistent across the entire Sepultura tenure
+- **Snare:** Exact model unconfirmed for this Sepultura period.
 - **Cymbals:** Paiste — expanded setup; 14" hi-hats, 16"/18"/19" crashes, 21" ride, 18" China
 - **Pedal:** Tama Iron Cobra Double Pedal (consistent)
 - **Sticks:** Promark hickory
@@ -38,15 +38,15 @@
 
 ### Slipknot Era (2024–present)
 
-- **Drums:** Tama Starclassic Bubinga — dual bass drum configuration; 22"×16" & 24"×14" bass drums, 10", 12", 13" toms, 16" and 18" floor toms
-- **Snare:** Tama Bell Brass 14"×5.5" (BB146) — the snare that has followed Eloy from Sepultura to Slipknot
+- **Drums:** Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
+- **Snare:** [Beatit’s May 2024 tour report](https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/) lists a 14 × 5.5-inch Bell Brass. [TAMA’s kit diagram](https://www.tama.com/usa/artists/detail/913.html) lists the 14 × 6-inch PBB146 and 14 × 6.5-inch BB156.
 - **Cymbals:** Paiste — expanded ~10-piece setup upgraded from his Sepultura configuration; 15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20"x2 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong
 - **Pedal:** Tama Iron Cobra Double Pedal (consistent)
 - **Sticks:** Promark Eloy Casagrande Signature — custom model launched to coincide with the Slipknot chapter
 - **Heads:** Evans on toms, Evans on kick
 - **Electronics:** Roland TD module + SPD-SX — full hybrid setup for Slipknot's layered production
 - **Original setup cost (2024):** ~$25,000
-- **Notable:** Casagrande left Sepultura in February 2024 and was announced as Slipknot's new drummer, officially confirmed May 1, 2024, replacing Jay Weinberg. Rather than switching brands for the new chair, he maintained his existing Tama, Paiste, and Evans endorsements — continuing with the Tama Starclassic Bubinga kit (now in a dual bass drum configuration) and expanding his Paiste cymbal setup from the six-piece array he used throughout his Sepultura tenure to a roughly ten-piece setup for Slipknot's stadium-scale productions.
+- **Notable:** Casagrande took a white Starclassic Bubinga kit on the 2024 anniversary tour.
 
 ---
 
@@ -57,36 +57,36 @@
 - **2017–2022:** Tama Starclassic Bubinga and Paiste cymbal configurations both expanded for Machine Messiah and Quadra's broader dynamic range
 - **~2020:** Roland SPD-SX sampling pad added for Quadra-era live electronics
 - **2024:** Promark Eloy Casagrande Signature sticks launched, coinciding with the Slipknot chapter — replacing standard Promark hickory
-- **2024:** Tama Starclassic Bubinga expanded to a dual bass drum configuration for Slipknot's stadium-scale productions; Paiste cymbal setup expanded from six pieces to roughly ten pieces
-- **Consistency:** Tama drums, Tama Bell Brass snare, Tama Iron Cobra pedal, Paiste cymbals, and Evans heads have run unbroken across his entire career — Sepultura and Slipknot alike
+- **2024** — Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
+- **Snare history** — The documented tour snare differs in depth from both models on TAMA’s kit diagram.
 
 ---
 
 ## FAQ
 
 **Q: How much does Eloy Casagrande's drum kit cost?**  
-A: Eloy Casagrande's current Slipknot-era Tama Starclassic Bubinga setup is estimated at approximately $25,000, reflecting the dual bass drum configuration needed for stadium-scale touring and his expanded ~10-piece Paiste cymbal array. His original 2017 Machine Messiah-era setup cost approximately $14,000 — equivalent to about $16,000 adjusted for 2026 inflation.
+A: The $25,000 figure is an estimate for a complete rig. The tour and manufacturer listings give specifications without an itemized invoice.
 
 **Q: What drum kit does Eloy Casagrande use?**  
-A: Eloy Casagrande plays a Tama Starclassic Bubinga drum kit — an endorsement that has run unbroken since he joined Sepultura in 2011 and continues with Slipknot today. His Slipknot rig uses a dual bass drum configuration, paired with a Tama Bell Brass snare, Paiste cymbals, and a Tama Iron Cobra double pedal.
+A: On the 2024 Slipknot tour he played a Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums, 10, 12 and 13-inch rack toms, and 16 and 18-inch floor toms.
 
 **Q: What brand does Eloy Casagrande endorse?**  
 A: Eloy Casagrande endorses Tama drums (since 2011), Paiste cymbals (since 2005 — his longest-running partnership), Promark sticks (signature model since 2024), and Evans drumheads. All four endorsements have carried consistently from his Sepultura tenure into his current Slipknot role.
 
 **Q: What is Eloy Casagrande's most expensive piece of gear?**  
-A: Eloy Casagrande's most expensive piece of gear is his Tama Starclassic Bubinga dual-kick drum kit for Slipknot, part of a complete touring rig estimated at approximately $25,000 including his expanded ~10-piece Paiste cymbal setup and Roland electronics.
+A: The sources give no itemized prices, so the costliest piece remains unconfirmed.
 
 **Q: Why did Eloy Casagrande keep the same gear brands after joining Slipknot?**  
-A: Eloy Casagrande maintained his existing Tama, Paiste, and Evans endorsements after joining Slipknot in 2024 rather than switching brands — a sign of how strong those relationships were after over a decade with Sepultura. His drum kit was scaled up to meet Slipknot's stadium and arena touring demands with a dual bass drum Tama configuration, and his Paiste cymbal setup was likewise expanded from six pieces to roughly ten pieces.
+A: The 2024 tour report identifies Tama, Paiste and Evans. It gives no reason for the choice of brands.
 
 **Q: What drums did Eloy Casagrande use on Machine Messiah?**  
-A: Eloy Casagrande used a Tama Starclassic Bubinga kit on Sepultura's Machine Messiah (2017), paired with a Tama Bell Brass snare (14"×5.5"), Paiste cymbals, a Tama Iron Cobra double pedal, Promark hickory sticks, and Evans drumheads. The original setup cost approximately $14,000 in 2017 — equivalent to about $16,000 adjusted for 2026 inflation.
+A: The 2024 tour specifications cannot establish the exact drum and snare models used on the 2017 recording.
 
 ---
 
 ## Related
 
-- [Eloy Casagrande drummer profile](https://metalforge.io/drummers/eloy-casagrande)
+- [Eloy Casagrande drummer profile](https://metalforge.io/drummer/eloy-casagrande)
 - [Full gear history page](https://metalforge.io/drummers/eloy-casagrande/gear-history)
 - [Eloy Casagrande gear evolution timeline](https://metalforge.io/drummers/eloy-casagrande/evolution)
 - [Sepultura articles](https://metalforge.io/bands/sepultura)

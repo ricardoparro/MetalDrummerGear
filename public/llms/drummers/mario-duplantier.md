@@ -23,14 +23,17 @@ Mario Duplantier's drum kit and gear setup. Mario Duplantier is a professional m
 | Country | France |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Bubinga (22"x18" Bass Drums x2, 12"x9" & 13"x10" Toms, 16"x16" Floor Tom) |
-| Signature snare | Tama S.L.P. 14x6.5" G-Maple |
+| Snare | Tama S.L.P. 14x6.5" G-Maple |
 | Sticks | Tama Mario Duplantier Signature |
 
 ## Kit Overview
 
-Mario Duplantier plays a Tama Starclassic Bubinga drum kit with dual 22"×18" bass drums — forgoing the double pedal approach for a more organic, powerful feel that has defined Gojira's progressive death metal sound since From Mars to Sirius. The centerpiece of the Mario Duplantier drum set is the Tama S.L.P. 14×6.5" G-Maple snare, tuned for the punishing crack that cuts through Gojira's layered guitar walls on Magma and Fortitude.
+In a 2016 interview about Magma, Mario Duplantier said he brought his live Tama Starclassic Bubinga kit and Zildjian cymbals into the studio. He tried seven snares while looking for the right sound for Gojira.
 
-Zildjian cymbals form a sprawling array across the Mario Duplantier drum kit: 14" K Sweet Hi-Hats and 14" A Custom Hi-Hats for flexible hi-hat textures; 18" K Custom Hybrid Crash, 19" A Custom Crash, and 20" K Sweet Crash for rapid accent layering; a 21" Z Custom Mega Bell Ride for powerful, cutting rhythmic articulation; and dual 18" and 20" Chinas for tribal, aggressive punctuation. Remo Emperor heads on toms and Remo Powerstroke 3 on bass drums deliver the full, resonant tone heard across Gojira's Grammy-nominated catalog. Twin Tama Iron Cobra 900 Power Glide single pedals and Tama Mario Duplantier Signature sticks complete the rig — the configuration carried from Magma (2016) through Fortitude (2021) and beyond.
+TAMA’s kit diagram shows two 22 × 18-inch bass drums, 12 × 9 and 13 × 10-inch rack toms and a 16 × 16-inch floor tom. The diagram gives the snare size as 14 × 6.5 inches. The interview leaves the final studio snare model open.
+
+- [MusicRadar · Magma interview, 2016](https://www.musicradar.com/news/drums/gojiras-mario-duplantier-talks-magma-programmed-beats-and-chasing-lars-sound-638730)
+- [TAMA · Duplantier’s kit diagram](https://www.tama.com/usa/artists/detail/190.html)
 
 ## Biography
 

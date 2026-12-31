@@ -3142,6 +3142,34 @@ function AlbumArticlesSection({ theme }) {
   );
 }
 
+// Profiles and kit guides use the same source links as the crawlable page.
+function SetupNote({ note, theme, style }) {
+  if (!note?.text) return null;
+  return (
+    <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }, style]}>
+      <Text accessibilityRole="header" aria-level={2} style={[styles.sectionTitle, { color: theme.text, fontSize: 21 }]}>
+        {note.heading}
+      </Text>
+      <Text style={[styles.bioText, { color: theme.secondaryText, fontSize: 16, lineHeight: 24 }]}>{note.text}</Text>
+      <View style={{ marginTop: 12, gap: 8 }}>
+        {note.sources.filter(source => source.url.startsWith('https://')).map(({ label, url }) => (
+          Platform.OS === 'web' ? (
+            <a key={url} href={url} target="_blank" rel="noopener noreferrer"
+              style={{ color: theme.artistLink, fontSize: 15, lineHeight: 1.5, textUnderlineOffset: 3 }}>
+              {label}
+            </a>
+          ) : (
+            <Text key={url} accessibilityRole="link" onPress={() => Linking.openURL(url)}
+              style={{ color: theme.artistLink, fontSize: 15, lineHeight: 22, textDecorationLine: 'underline' }}>
+              {label}
+            </Text>
+          )
+        ))}
+      </View>
+    </View>
+  );
+}
+
 // ==========================================
 // TOP LIST PAGE - Individual list view
 // ==========================================
@@ -3850,6 +3878,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
 
         {/* Do not flash the footer or related links before the body is available. */}
         {list.previewOnly ? <ActivityIndicator color={theme.primary} /> : <>
+        <SetupNote theme={theme} note={list.setupNote} style={{ marginHorizontal: 20 }} />
         {/* Intro Section */}
         {list.intro && (
           <View style={[styles.articleIntroSection, { backgroundColor: theme.card, borderColor: theme.border, marginHorizontal: 20 }]}>
@@ -4509,6 +4538,7 @@ function TopListPage({ theme, onBack, drummers, onSelectDrummer, listSlug, isArt
       </View>
 
       {list.previewOnly ? <ActivityIndicator color={theme.primary} /> : <>
+      {isArticle && <SetupNote theme={theme} note={list.setupNote} />}
       {/* Article Intro Section (Issue #634) */}
       {isArticle && list.intro && (
         <View style={[styles.articleIntroSection, { backgroundColor: theme.card, borderColor: theme.border }]}>
@@ -5604,13 +5634,6 @@ const DRUMMER_PAGE_META_OVERRIDES = {
     title: 'Joey Jordison Drum Set, Kit & Instruments | MetalForge',
     description: "What instruments did Joey Jordison play? Slipknot's drummer (and Murderdolls guitarist) built his kit on a Pearl Reference Series shell pack, signature 13×6.5\" snare, and Paiste RUDE cymbals — complete instrument & kit breakdown.",
   },
-  'eloy-casagrande': {
-    // Issue #3282: CTR-gap fix — pos 9.2, 24 impr, 0% CTR for "eloy casagrande drum kit".
-    // Title already carried the exact-match phrase; description now adds the
-    // 2024 Slipknot join year and a clearer "full breakdown" value prop.
-    title: 'Eloy Casagrande Drum Kit & Setup — Tama Starclassic | MetalForge',
-    description: "What drum kit does Eloy Casagrande use? Slipknot drummer plays Tama Starclassic Bubinga, Bell Brass snare, Paiste cymbals — full 2024 gear breakdown.",
-  },
   'inferno': {
     title: 'Inferno Drum Kit & Setup — Behemoth Gear Breakdown | MetalForge',
     description: "What drum kit does Inferno use? The Behemoth drummer's Pearl Reference Series kit, Paiste RUDE cymbals, and Czarcie Kopyto double pedal — complete setup.",
@@ -5662,7 +5685,7 @@ function updateDocumentMeta(drummer, drummers = [], filters = {}) {
 
   // Issue #2544: use per-drummer overrides when available (high-volume GSC clusters)
   const drummerSlug = drummer ? toSlug(drummer.name) : null;
-  const drummerOverride = drummerSlug ? DRUMMER_PAGE_META_OVERRIDES[drummerSlug] : null;
+  const drummerOverride = drummer?.kitEvidence || (drummerSlug ? DRUMMER_PAGE_META_OVERRIDES[drummerSlug] : null);
 
   const title = drummer
     ? (drummerOverride?.title || `${drummer.name} Drum Kit & Gear | Metal Drummer Gear`)
@@ -7876,6 +7899,9 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
           </View>
         </View>
 
+        {drummer.kitEvidence && (
+          <SetupNote theme={theme} note={{ ...drummer.kitEvidence, text: drummer.kitOverview }} />
+        )}
         <View style={wideProfile && styles.profileOverview}>
           <View style={wideProfile && { flex: 1 }}>
             <DrummerQuickFacts drummer={drummer} theme={theme} isMobile={isMobile} />
@@ -8137,7 +8163,7 @@ function DrummerDetail({ drummer, theme, onBack, onSelectGear, onCompareYourKit,
       )}
 
       {/* Kit Overview prose section — LLM head-term citation (Issue #2212) */}
-      {drummer.kitOverview && (
+      {drummer.kitOverview && !drummer.kitEvidence && (
         <View style={[styles.section, { backgroundColor: theme.card, borderColor: theme.border }]}>
           <Text style={[styles.sectionTitle, { color: theme.text }]} accessibilityRole="header" aria-level={2}>
             Complete Drum Kit Overview

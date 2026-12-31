@@ -23,7 +23,6 @@ The Vic Firth American Classic 5B is one of the most popular drumstick models in
 - [Gene Hoglan](https://metalforge.io/drummer/gene-hoglan) (ex-Death / ex-Testament / ex-Dethklok / Dark Angel)
 - [Dave Lombardo](https://metalforge.io/drummer/dave-lombardo) (ex-Slayer / Dead Cross / Mr. Bungle)
 - [Vinnie Paul](https://metalforge.io/drummer/vinnie-paul) (Pantera / Damageplan / Hellyeah)
-- [Hellhammer](https://metalforge.io/drummer/hellhammer) (Mayhem)
 
 ## FAQ
 
@@ -31,7 +30,7 @@ The Vic Firth American Classic 5B is one of the most popular drumstick models in
 A: The Vic Firth American Classic 5B is one of the most popular drumstick models in the world. Slightly larger than a 5A with a bold sound and full feel, the 5B offers excellent balance and durability. The tear drop tip produces a rich, full tone on cymbals.
 
 **Q: Which metal drummers use the Vic Firth American Classic 5B Drumsticks?**
-A: Gene Hoglan, Dave Lombardo, Vinnie Paul, Hellhammer use the Vic Firth American Classic 5B Drumsticks.
+A: Gene Hoglan, Dave Lombardo, Vinnie Paul use the Vic Firth American Classic 5B Drumsticks.
 
 ## More Resources
 
@@ -41,4 +40,4 @@ A: Gene Hoglan, Dave Lombardo, Vinnie Paul, Hellhammer use the Vic Firth America
 
 ---
 
-*Last updated: 2026-12-12 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

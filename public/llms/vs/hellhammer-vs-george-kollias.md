@@ -10,11 +10,11 @@ Mayhem's Hellhammer vs Nile's George Kollias. Two of extreme metal's most-cited 
 
 ## Hellhammer Setup
 
-- **Drums:** Sonor SQ2 Heavy Beech
-- **Cymbals:** Paiste (14" RUDE Hi-Hats, 18" & 19" RUDE Crashes, 20" RUDE Ride, 18" RUDE China)
-- **Snare:** Sonor SQ2 14x5.5" Maple
-- **Pedals/Hardware:** Axis Double Pedal, Sonor Drummer Throne
-- **Sticks:** Vic Firth American Classic 5B
+- **Drums:** Sonor SQ2 Thin Maple
+- **Cymbals:** Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Snare:** Sonor SQ2 13" x 4.25" Heavy Beech
+- **Pedals/Hardware:** Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks:** Vic Firth (model unspecified)
 
 ## George Kollias Setup
 
@@ -34,7 +34,7 @@ Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosph
 
 ## Key Differences
 
-Hellhammer's "De Mysteriis Dom Sathanas" rig was a developing-endorsement Sonor 5-piece shell pack with a Sonor 14"x5.5" steel snare tuned bright for crack; his modern kit has been the Sonor SQ2 Heavy Beech series since 1999 for his Dimmu Borgir symphonic work. George Kollias plays a Pearl Masterworks Stadium Exotic kit with a Pearl snare (specific model not independently verified) and Zildjian cymbals (14" K Mastersound Hi-Hats, 17" & 18" K Custom Dark Crashes, 21" A Custom Mega Bell Ride, 18" China), driven by his co-designed Pearl Demon XR double pedal and Vic Firth sticks. Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosphere and aggression over technical display — a chaotic, weather-system quality that defined black metal's drumming vocabulary. George uses heel-toe double bass technique to sustain blast beats at extreme tempos across entire songs and albums, a physically demanding approach that requires precise pedal control most drummers never attempt to hold for a full set. Where Hellhammer's speed reads as raw and unrelenting, George's reads as engineered and sustainable — two very different technical answers to the same "how fast can a human play" question.
+Frost recalls Hellhammer using a Pearl kit on De Mysteriis Dom Sathanas. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. George Kollias plays a Pearl Masterworks Stadium Exotic kit with a Pearl snare (specific model not independently verified) and Zildjian cymbals (14" K Mastersound Hi-Hats, 17" & 18" K Custom Dark Crashes, 21" A Custom Mega Bell Ride, 18" China), driven by his co-designed Pearl Demon XR double pedal and Vic Firth sticks. Hellhammer's blast beats favor cold, relentless one-foot speed built for atmosphere and aggression over technical display — a chaotic, weather-system quality that defined black metal's drumming vocabulary. George uses heel-toe double bass technique to sustain blast beats at extreme tempos across entire songs and albums, a physically demanding approach that requires precise pedal control most drummers never attempt to hold for a full set. Where Hellhammer's speed reads as raw and unrelenting, George's reads as engineered and sustainable — two very different technical answers to the same "how fast can a human play" question.
 
 ## Influence & Legacy
 
@@ -53,7 +53,7 @@ A: Both are foundational blast-beat specialists in different genres. Hellhammer 
 A: Hellhammer has drummed for Mayhem since 1988 and recorded and toured with Dimmu Borgir as a session drummer from 2005 to 2007, alongside Arcturus and Shining. George Kollias has drummed for Nile since 2004 and previously played in Nightfall from 2002 to 2009.
 
 **Q: What gear do Hellhammer and George Kollias use?**
-A: Hellhammer's classic rig was a Sonor 5-piece shell pack with a Sonor 14"x5.5" steel snare, later moving to the Sonor SQ2 Heavy Beech kit in 1999. George Kollias plays a Pearl Masterworks Stadium Exotic kit with a Pearl snare (specific model not independently verified), Zildjian cymbals, and his co-designed Pearl Demon XR double pedal.
+A: Frost recalls Hellhammer using a Pearl kit on De Mysteriis Dom Sathanas. Hellhammer lists a thin maple Sonor SQ² kit, a 13 × 4.25-inch heavy beech snare, Paiste cymbals and Axis A shortboard pedals. George Kollias plays a Pearl Masterworks Stadium Exotic kit with a Pearl snare (specific model not independently verified), Zildjian cymbals, and his co-designed Pearl Demon XR double pedal.
 
 **Q: How fast do Hellhammer and George Kollias play blast beats?**
 A: Hellhammer's classic blast beats on "De Mysteriis Dom Sathanas" established black metal's extreme-speed template in 1994. George Kollias is known for sustaining blast beats past 240 BPM using heel-toe technique, a benchmark frequently cited in technical death metal circles.
@@ -67,4 +67,4 @@ A: Hellhammer's classic blast beats on "De Mysteriis Dom Sathanas" established b
 
 ---
 
-*Last updated: 2026-12-20 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

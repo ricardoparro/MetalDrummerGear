@@ -4,6 +4,7 @@ export const articles = {
     "slug": "jocke-wallgren-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "relatedDrummerSlug": "jocke-wallgren",
     "band": "Amon Amarth",
     "bands": [
@@ -258,6 +259,7 @@ export const articles = {
     "albumTitle": "Berserker",
     "artist": "Amon Amarth",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "band": "Amon Amarth",
     "relatedDrummerSlug": "jocke-wallgren",
     "year": 2019,
@@ -451,6 +453,7 @@ export const articles = {
     "albumTitle": "The Great Heathen Army",
     "artist": "Amon Amarth",
     "drummer": "Jocke Wallgren",
+    "drummerId": 58,
     "band": "Amon Amarth",
     "relatedDrummerSlug": "jocke-wallgren",
     "year": 2022,

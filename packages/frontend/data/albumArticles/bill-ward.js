@@ -14,7 +14,7 @@ export const articles = {
     "producer": "Rodger Bain",
     "isAlbumArticle": true,
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Master of Reality (1971)",
     "description": "Bill Ward's drum setup for Master of Reality (1971) — the Ludwig kit and Zildjian cymbals behind \"Children of the Grave\" and \"Into the Void.\"",
@@ -125,9 +125,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice as the Paranoid sessions"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -276,7 +276,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-30",
-          "dateModified": "2026-06-30"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -332,7 +332,7 @@ export const articles = {
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Vol. 4 (1972)",
     "description": "Bill Ward's drum setup for Vol. 4 (1972) — the Ludwig kit and Zildjian cymbals behind \"Changes\" and \"Supernaut,\" recorded during Black Sabbath's cocaine-fueled Los Angeles sessions.",
@@ -445,9 +445,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice as earlier Sabbath sessions"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -596,7 +596,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-01",
-          "dateModified": "2026-07-01"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -654,7 +654,7 @@ export const articles = {
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-06-30",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Sabbath Bloody Sabbath (1973)",
     "description": "Bill Ward's drum setup for Sabbath Bloody Sabbath (1973) — the Ludwig kit and Zildjian cymbals on the album where Black Sabbath first used synthesizers.",
@@ -772,9 +772,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice carried over from earlier Sabbath sessions"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -923,7 +923,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-30",
-          "dateModified": "2026-12-29"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -979,7 +979,7 @@ export const articles = {
     "producer": "Black Sabbath and Mike Butcher",
     "isAlbumArticle": true,
     "datePublished": "2026-07-01",
-    "dateModified": "2026-12-29",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's Sabotage (1975)",
     "description": "Bill Ward's drum setup for Sabotage (1975) — the Ludwig kit and Zildjian cymbals behind \"Symptom of the Universe,\" Black Sabbath's most technically demanding album of the original era.",
@@ -1096,9 +1096,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice as the earlier albums — no change for Sabotage"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -1247,7 +1247,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-01",
-          "dateModified": "2026-12-29"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -1303,7 +1303,7 @@ export const articles = {
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-07-02",
-    "dateModified": "2026-07-02",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's 'Technical Ecstasy' (1976)",
     "description": "Bill Ward's drum setup for Technical Ecstasy (1976) — the Ludwig kit and Zildjian cymbals behind \"Dirty Women,\" plus the album where Ward sang lead vocals for the first time.",
@@ -1420,9 +1420,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice carried over from Sabotage"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -1571,7 +1571,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-02",
-          "dateModified": "2026-07-02"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -1627,7 +1627,7 @@ export const articles = {
     "producer": "Black Sabbath",
     "isAlbumArticle": true,
     "datePublished": "2026-07-02",
-    "dateModified": "2026-12-30",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Bill Ward's Drum Setup on Black Sabbath's 'Never Say Die!' (1978)",
     "description": "Bill Ward's drum setup for Never Say Die! (1978) — the Ludwig kit and Zildjian cymbals on Ward's final studio album with Black Sabbath's original Ozzy-era lineup; he also drummed on Heaven and Hell (1980) before leaving mid-tour.",
@@ -1744,9 +1744,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Same stick choice carried over from Technical Ecstasy and Sabotage"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -1895,7 +1895,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-07-02",
-          "dateModified": "2026-12-30"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -1942,7 +1942,7 @@ export const articles = {
     "slug": "whats-in-bill-wards-kit",
     "articleType": "drummer-kit",
     "drummer": "Bill Ward",
-    "drummerId": 22,
+    "drummerId": 30,
     "relatedDrummerSlug": "bill-ward",
     "band": "Black Sabbath",
     "bands": [
@@ -1952,7 +1952,7 @@ export const articles = {
     "country": "England",
     "isAlbumArticle": true,
     "datePublished": "2026-03-20",
-    "dateModified": "2026-03-20",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "What's In Bill Ward's Kit: The Godfather of Metal Drumming's Legendary Setup",
     "description": "Discover the drums, cymbals, and gear behind the first heavy metal drummer. Complete breakdown of Bill Ward's classic Ludwig setup from Black Sabbath's golden era, plus how to get his iconic sound today.",
@@ -2077,10 +2077,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Pro-Mark endorsement from 1970 onward, no documented switch",
-          "description": "Bill played Pro-Mark sticks in a Standard 5A/5B equivalent model from the debut album onward, with no documented switch to another brand or model across his Black Sabbath career."
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "Ward named Vic Firth in April 2005 without specifying a model. That statement does not date his first use of the brand."
         }
       ],
       "heads": {
@@ -2285,7 +2284,7 @@ export const articles = {
     "producer": "Rodger Bain",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Black Sabbath Debut Drum Setup: Bill Ward's Kit on the Album That Invented Metal (1970)",
     "description": "Discover the exact drum kit, cymbals, and gear Bill Ward used to record Black Sabbath's debut album (1970) — the foundational metal recording made in just 12 hours at Regent Sound Studios. Ludwig Super Classic, Super Zyn cymbals, and the jazz-influenced playing that launched a genre.",
@@ -2404,9 +2403,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "Pro-Mark endorsement in place from the debut sessions onward"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         },
         {
           "type": "Throne",
@@ -2485,7 +2484,7 @@ export const articles = {
     "faq": [
       {
         "question": "What was Bill Ward's drum kit on Black Sabbath (1970)?",
-        "answer": "Bill Ward recorded Black Sabbath's debut album on a Ludwig Super Classic kit — a compact professional setup consisting of a 20\" bass drum, 12\" and 13\" rack toms, and a 16\" floor tom. The shells were three-ply maple with internal reinforcement rings, typical of late-1960s Ludwig construction. For the snare, Ward used a Ludwig Supra Phonic 14\" aluminum-shell drum, one of the most recorded snare drums in rock history. His cymbals were Super Zyn — his first cymbal setup — including 15\" hi-hats, 18\" and 20\" crashes, and a 22\" ride. The Ludwig Speed King single pedal and Pro-Mark Standard (5A or 5B equivalent) sticks completed the setup. For a full overview of Ward's career gear across all eras, see the [Bill Ward kit guide](/articles/whats-in-bill-wards-kit)."
+        "answer": "Bill Ward recorded Black Sabbath's debut album on a Ludwig Super Classic kit — a compact professional setup consisting of a 20\" bass drum, 12\" and 13\" rack toms, and a 16\" floor tom. The shells were three-ply maple with internal reinforcement rings, typical of late-1960s Ludwig construction. For the snare, Ward used a Ludwig Supra Phonic 14\" aluminum-shell drum, one of the most recorded snare drums in rock history. His cymbals were Super Zyn — his first cymbal setup — including 15\" hi-hats, 18\" and 20\" crashes, and a 22\" ride. Ward played a Ludwig Speed King single pedal. His stick brand and size for this session remain unconfirmed. For a full overview of Ward's career gear across all eras, see the [Bill Ward kit guide](/articles/whats-in-bill-wards-kit)."
       },
       {
         "question": "How long did it take to record Black Sabbath?",
@@ -2530,8 +2529,8 @@ export const articles = {
         },
         {
           "category": "Sticks",
-          "then": "Pro-Mark Standard (5A or 5B equivalent)",
-          "now": "Pro-Mark Classic 5A Wood Tip"
+          "then": "Brand and size unconfirmed",
+          "now": "Ward named Vic Firth in 2005. His current model is unconfirmed."
         }
       ]
     },
@@ -2594,7 +2593,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-29"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",
@@ -2661,7 +2660,7 @@ export const articles = {
               "name": "What was Bill Ward's drum kit on Black Sabbath (1970)?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Bill Ward recorded Black Sabbath's debut album on a Ludwig Super Classic kit — a 20\" bass drum, 12\" and 13\" rack toms, and a 16\" floor tom — with a Ludwig Supra Phonic snare and Super Zyn cymbals (15\" hi-hats, 18\" and 20\" crashes, 22\" ride). He used a Ludwig Speed King single pedal and Pro-Mark Standard (5A or 5B equivalent) sticks."
+                "text": "Bill Ward recorded Black Sabbath's debut album on a Ludwig Super Classic kit — a 20\" bass drum, 12\" and 13\" rack toms, and a 16\" floor tom — with a Ludwig Supra Phonic snare and Super Zyn cymbals (15\" hi-hats, 18\" and 20\" crashes, 22\" ride). He used a Ludwig Speed King single pedal. His stick brand and size for this session remain unconfirmed."
               }
             },
             {
@@ -2711,7 +2710,7 @@ export const articles = {
     "producer": "Rodger Bain",
     "isAlbumArticle": true,
     "datePublished": "2026-06-23",
-    "dateModified": "2026-06-23",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Paranoid Drum Setup: Bill Ward's Gear on Black Sabbath's Defining Album",
     "description": "Discover the exact drum kit, cymbals, and gear Bill Ward used to record Black Sabbath's Paranoid (1970). Complete breakdown of the jazz-influenced setup behind heavy metal's founding album.",
@@ -2822,9 +2821,9 @@ export const articles = {
         },
         {
           "type": "Sticks",
-          "brand": "Pro-Mark",
-          "model": "Pro-Mark Standard (5A or 5B equivalent)",
-          "notes": "No endorsement at the time — standard professional sticks"
+          "brand": "Unconfirmed",
+          "model": "Drumsticks (model unconfirmed)",
+          "notes": "The brand and size used on this recording remain unconfirmed."
         }
       ],
       "heads": {
@@ -2937,8 +2936,8 @@ export const articles = {
         },
         {
           "category": "Sticks",
-          "then": "Pro-Mark standard 5A/5B equivalent",
-          "now": "Pro-Mark Classic 5A Wood Tip"
+          "then": "Brand and size unconfirmed",
+          "now": "Ward named Vic Firth in 2005. His current model is unconfirmed."
         }
       ]
     },
@@ -2997,7 +2996,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-23",
-          "dateModified": "2026-06-23"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "MusicAlbum",

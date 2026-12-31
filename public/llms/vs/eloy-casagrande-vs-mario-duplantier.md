@@ -10,9 +10,9 @@ Slipknot/Sepultura's Eloy Casagrande vs Gojira's Mario Duplantier — Brazilian 
 
 ## Eloy Casagrande Setup
 
-- **Drums:** Tama Starclassic Bubinga (22"x16" & 24"x14" Bass Drums, 10", 12", 13" Toms, 16" & 18" Floor Toms)
+- **Drums:** Tama Starclassic Bubinga (22"x16" Bass Drums x2 & 24"x14" Bass Drums x2, 10", 12", 13" Toms, 16" & 18" Floor Toms)
 - **Cymbals:** Paiste (15" Masters Dark Hi-Hats, 20" Masters Dark Ride, 20" & 20" 602 Crashes, 10" Rude Splash, 20" Masters Dark Crash, 20" 2002 Heavy Ride, 20" 2002 Novo China, 10" 2002 Mega Bell, Symphonic Gong)
-- **Snare:** Tama Bell Brass 14x5.5" (BB146)
+- **Snare:** Tama PBB146 (14×6 in) and BB156 (14×6.5 in)
 - **Pedals/Hardware:** Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks:** Promark Eloy Casagrande Signature
 
@@ -34,7 +34,7 @@ Eloy's São Paulo upbringing brought samba and bossa nova influences into his pl
 
 ## Key Differences
 
-Eloy plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums and Bubinga/Birch hybrid shells, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, paired with a Tama S.L.P. G-Maple 14"x6.5" snare and a Zildjian K Custom/A Custom hybrid cymbal setup anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks. Eloy's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick breathes with a natural swing rather than mechanically alternating, and he uses two independent bass drum pedals for complete foot independence. Mario's technique blends raw power with polyrhythmic, tribal phrasing that treats toms as a melodic instrument, building dynamic contrast between whisper-quiet passages and crushing full-kit assaults rather than relying on constant aggression.
+Beatit’s May 2024 rundown of Eloy Casagrande’s Slipknot kit lists four Tama Starclassic Bubinga kicks, a 14 × 5.5-inch Bell Brass snare, Paiste cymbals and a Tama Iron Cobra double pedal. Mario also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, paired with a Tama S.L.P. G-Maple 14"x6.5" snare and a Zildjian K Custom/A Custom hybrid cymbal setup anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks. Eloy's São Paulo upbringing brought samba and bossa nova influences into his playing — even at blast-beat velocity his double kick breathes with a natural swing rather than mechanically alternating, and he uses two independent bass drum pedals for complete foot independence. Mario's technique blends raw power with polyrhythmic, tribal phrasing that treats toms as a melodic instrument, building dynamic contrast between whisper-quiet passages and crushing full-kit assaults rather than relying on constant aggression.
 
 ## Influence & Legacy
 
@@ -50,7 +50,7 @@ Both drummers build their sound on a Tama Starclassic Bubinga kit, yet arrived t
 A: Eloy Casagrande joined Sepultura at just 20 in 2011, spending 13 years driving the band's thrash engine before joining Slipknot in 2024, and was voted the #1 metal drummer in Modern Drummer's 2024 Readers' Poll. Mario Duplantier co-founded Gojira with his brother Joe in Bayonne, France, in 1996, building a progressive death metal style defined by tribal, ceremonial grooves layered over crushing double bass.
 
 **Q: What drums do Eloy Casagrande and Mario Duplantier play?**
-A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
+A: TAMA lists four Starclassic Bubinga bass drums for Eloy Casagrande, two at 22 × 16 inches and two at 24 × 14 inches. He used Paiste cymbals and an Iron Cobra double pedal on Slipknot’s 2024 tour. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
 
 **Q: How did Eloy Casagrande and Mario Duplantier influence modern metal drumming?**
 A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way.

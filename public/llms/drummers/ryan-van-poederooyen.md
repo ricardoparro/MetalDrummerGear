@@ -6,7 +6,7 @@ country: "Canada"
 primary_brand: "Sonor"
 profile_url: "https://metalforge.io/drummer/ryan-van-poederooyen"
 source: "https://metalforge.io"
-last_updated: "2026-12-27"
+last_updated: "2026-12-30"
 ---
 
 # Ryan Van Poederooyen — Drum Kit & Gear Setup
@@ -23,7 +23,7 @@ Ryan Van Poederooyen's drum kit and gear setup. Ryan Van Poederooyen is a profes
 | Country | Canada |
 | Primary brand | Sonor |
 | Drum kit | Sonor SQ2 (two 22x18 bass drums; toms 8x8, 10x8, 12x8, 14x14, 16x16) — 2020 live and studio kit |
-| Signature snare | Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6 |
+| Snare | Sonor Artist Bronze 14x6 and Sonor SQ2 Maple 14x6 |
 | Sticks | Regal Tip Imonolith/RVP 2BX |
 
 ## Kit Overview
@@ -235,4 +235,4 @@ Dated brand-endorsement timeline: [Ryan Van Poederooyen's endorsement history](h
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-27 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

@@ -4,7 +4,7 @@ export const articles = {
     "slug": "whats-in-derek-roddys-kit",
     "articleType": "drummer-kit",
     "drummer": "Derek Roddy",
-    "drummerId": 21,
+    "drummerId": 44,
     "relatedDrummerSlug": "derek-roddy",
     "band": "Hate Eternal",
     "bands": [
@@ -668,6 +668,7 @@ export const articles = {
     "slug": "derek-roddy-hate-eternal-drum-setup",
     "articleType": "drummer-kit",
     "drummer": "Derek Roddy",
+    "drummerId": 44,
     "relatedDrummerSlug": "derek-roddy",
     "band": "Hate Eternal",
     "bands": [

@@ -5,6 +5,7 @@ export const articles = {
     "articleType": "drummer-kit",
     "drummer": "Abe Cunningham",
     "drummerId": 48,
+    "relatedDrummerSlug": "abe-cunningham",
     "band": "Deftones",
     "bands": [
       "Deftones"
@@ -374,6 +375,7 @@ export const articles = {
     "artist": "Deftones",
     "drummer": "Abe Cunningham",
     "drummerId": 48,
+    "relatedDrummerSlug": "abe-cunningham",
     "year": 2000,
     "genre": "Alternative Metal / Shoegaze Metal",
     "label": "Maverick Records",

@@ -18,7 +18,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 
 ### Axis
 
-- Hellhammer (Mayhem / Dimmu Borgir) — Hardware/Pedals — since 1999 — /drummer/hellhammer
+- Hellhammer (Mayhem / Dimmu Borgir) — Hardware/Pedals — /drummer/hellhammer
 - Richard Christy (Charred Walls of the Damned (ex-Death)) — Hardware/Pedals — since 1998 — /drummer/richard-christy
 - Martin Lopez (Soen) — Hardware/Pedals — since 2010 — /drummer/martin-lopez
 - Alex Bent (ex-Trivium / Arkaik / Dragonlord) — Hardware/Pedals — since 2021 — /drummer/alex-bent
@@ -99,7 +99,6 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 ### Ludwig
 
 - Bill Ward (Black Sabbath) — Drums — since 1968 — /drummer/bill-ward
-- Bill Ward (Black Sabbath) — Drumsticks — since 1968 — /drummer/bill-ward
 - Bill Ward (Black Sabbath) — Hardware/Pedals — since 1970 — /drummer/bill-ward
 - Art Cruz (Lamb of God) — Drums — /drummer/art-cruz
 - Jon Dette (Slayer) — Drums — since 1996 — /drummer/jon-dette
@@ -155,7 +154,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Charlie Benante (Anthrax / Pantera (touring)) — Cymbals — since 1980s — /drummer/charlie-benante
 - Matt Greiner (August Burns Red) — Cymbals — since 2016 — /drummer/matt-greiner
 - Mikkey Dee (Scorpions / Motörhead) — Cymbals — since 1987 — /drummer/mikkey-dee
-- Hellhammer (Mayhem / Dimmu Borgir) — Cymbals — since 1988 — /drummer/hellhammer
+- Hellhammer (Mayhem / Dimmu Borgir) — Cymbals — /drummer/hellhammer
 - Scott Travis (Judas Priest) — Cymbals — since 1987 — /drummer/scott-travis
 - Nicko McBrain (Iron Maiden) — Cymbals — since 1980s — /drummer/nicko-mcbrain
 - Aquiles Priester (Angra / W.A.S.P.) — Cymbals — since 2023 — /drummer/aquiles-priester
@@ -245,7 +244,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - John Otto (Limp Bizkit) — Drumheads — since 1994 — /drummer/john-otto
 - Ben Koller (Converge) — Drumheads — since 1999 — /drummer/ben-koller
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drumheads — since 2002 — /drummer/gavin-harrison
-- Hellhammer (Mayhem / Dimmu Borgir) — Drumheads — since 1988 — /drummer/hellhammer
+- Hellhammer (Mayhem / Dimmu Borgir) — Drumheads — /drummer/hellhammer
 - Scott Travis (Judas Priest) — Drumheads — since 1990 — /drummer/scott-travis
 - Paul Bostaph (ex-Slayer / Testament / ex-Exodus) — Drumheads — since 2015 — /drummer/paul-bostaph
 - Igor Cavalera (Sepultura / Cavalera Conspiracy) — Drumheads — since 2007 — /drummer/igor-cavalera
@@ -320,7 +319,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Mikkey Dee (Scorpions / Motörhead) — Drums (signature model) — /drummer/mikkey-dee
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drums — since 2002 — /drummer/gavin-harrison
 - Gavin Harrison (Porcupine Tree / King Crimson) — Hardware/Pedals — since 2002 — /drummer/gavin-harrison
-- Hellhammer (Mayhem / Dimmu Borgir) — Drums — since 1999 — /drummer/hellhammer
+- Hellhammer (Mayhem / Dimmu Borgir) — Drums — /drummer/hellhammer
 - Morgan Ågren (Mats/Morgan Band) — Drums — since 2012 — /drummer/morgan-agren
 - Morgan Ågren (Mats/Morgan Band) — Hardware/Pedals — since 2012 — /drummer/morgan-agren
 - Ryan Van Poederooyen (Devin Townsend Project) — Drums — since 2020 — /drummer/ryan-van-poederooyen
@@ -398,7 +397,7 @@ Brand endorsement changes for professional metal drummers. See https://metalforg
 - Ben Koller (Converge) — Drumsticks — since 1999 — /drummer/ben-koller
 - Matt Greiner (August Burns Red) — Drumsticks — since 2009 (signature model) — /drummer/matt-greiner
 - Gavin Harrison (Porcupine Tree / King Crimson) — Drumsticks — since 2007 (signature model) — /drummer/gavin-harrison
-- Hellhammer (Mayhem / Dimmu Borgir) — Drumsticks — since 1999 — /drummer/hellhammer
+- Hellhammer (Mayhem / Dimmu Borgir) — Drumsticks — /drummer/hellhammer
 - Flo Mounier (Cryptopsy) — Drumsticks — since 1992 — /drummer/flo-mounier
 - Scott Travis (Judas Priest) — Drumsticks — since 1990 — /drummer/scott-travis
 - Nicko McBrain (Iron Maiden) — Drumsticks — since 2000s — /drummer/nicko-mcbrain
@@ -662,11 +661,11 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 - **1968** (Drums): Signed with Ludwig — Played a Ludwig kit from Black Sabbath's formation in Birmingham through the "Paranoid" and "Master of Reality" sessions
 - **1968** (Cymbals): Signed with Super Zyn — Used Super Zyn cymbals from Black Sabbath's 1968 formation through the debut album and "Paranoid" (1970)
-- **1968** (Drumsticks): Signed with Ludwig — Played Ludwig 2B Hickory sticks from Black Sabbath's formation onward, maintained as a career-long preference
 - **1970** (Drumheads): Signed with Remo — Used Remo Ambassador Coated heads from around the "Paranoid" era onward
 - **1970** (Hardware/Pedals): Signed with Ludwig — Used a Ludwig Speed King Pedal from around the "Paranoid" era onward
 - **1971** (Cymbals): Signed with Zildjian — Switched to Avedis Zildjian hi-hats, ride, and crash starting with "Master of Reality", continuing through "Never Say Die!" (1978)
 - **1971** (Drums): Renewed Ludwig deal — Upgraded to a 22" Ludwig bass drum (from the 20" used on "Paranoid") to match Tony Iommi's down-tuned riffs on "Master of Reality"
+- **2005** (Drumsticks): Vic Firth gear use — Ward identified the maker of his personal sticks. He disclaimed the licensed Black Sabbath pair and specified no size. April 21, 2005 (https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
 - Profile: https://metalforge.io/drummer/bill-ward
 
 ### John Otto (Limp Bizkit)
@@ -724,12 +723,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Hellhammer (Mayhem / Dimmu Borgir)
 
-- **1988** (Drums): Signed with Sonor — Developing Sonor endorsement during his early Mayhem years, in use on "De Mysteriis Dom Sathanas" (1994)
-- **1988** (Drumheads): Signed with Remo — Remo Coated Ambassador heads established during his early Mayhem years
-- **1999** (Drums): Renewed Sonor deal — Moved to the Sonor SQ2 Heavy Beech kit while drumming simultaneously for Dimmu Borgir and Mayhem
-- **1999** (Cymbals): Renewed Paiste deal — Cymbal setup expanded to a full Paiste RUDE series configuration used consistently across both bands
-- **1999** (Drumsticks): Signed with Vic Firth — Vic Firth American Classic 5B sticks, adopted alongside the Sonor SQ2 Heavy Beech kit switch
-- **1999** (Hardware/Pedals): Signed with Axis — Axis double pedal, adopted alongside the Sonor SQ2 Heavy Beech kit switch
+- **1993** (Drums): Pearl gear use — Frost said that Hellhammer used this kit on De Mysteriis Dom Sathanas and sold it to him in 1993. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)
 - Profile: https://metalforge.io/drummer/hellhammer
 
 ### Flo Mounier (Cryptopsy)
@@ -833,7 +827,7 @@ After several drummer changes, Trivium finds stability with Alex Bent. He brings
 
 ### Frost (Satyricon)
 
-- **1993** (Drums): Signed with Pearl — A purchase, not an endorsement signing: Frost bought the Pearl kit of Mayhem's Hellhammer when Hellhammer changed kits in 1993 and used it on many recordings, as he told RMP Magazine in an interview published 1 August 2016 (https://rock-metal-punk.org/satyricon/)
+- **1993** (Drums): Pearl gear use — Frost bought Hellhammer’s Pearl kit in 1993 and used it on many recordings. RMP Magazine, August 2016 (https://rock-metal-punk.org/satyricon/)
 - **1996** (Cymbals): Signed with Paiste — Paired his Pearl kit with Paiste 2002 series cymbals, the icy, aggressive voice of the early-1990s Norwegian black metal scene
 - **1996** (Drumsticks): Signed with Vic Firth — Settled on Vic Firth 5B sticks for the single-pedal blast-beat work that built his reputation on "Nemesis Divina"
 - **1999** (Drumsticks): Switched from Vic Firth 5B to Vic Firth American Classic Extreme 5B — Upgraded to the reinforced American Classic Extreme 5B model to survive the punishing physical demands of touring Satyricon and the newly formed 1349 simultaneously

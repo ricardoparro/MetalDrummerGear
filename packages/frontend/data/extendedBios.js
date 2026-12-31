@@ -832,7 +832,7 @@ Beyond his work with Nile, Kollias is an accomplished drum educator, having rele
       { slug: 'slipknot', period: '2024-present', role: 'Drummer' }
     ],
     metaTitle: 'Eloy Casagrande Drum Kit — Tama Starclassic Bubinga & Paiste | Slipknot Drummer Setup',
-    metaDescription: 'Full breakdown of Eloy Casagrande\'s drum kit as Slipknot\'s drummer: Tama Starclassic Bubinga shells, Paiste cymbals, Tama Bell Brass snare, and Tama Iron Cobra double pedal. #1 metal drummer in Modern Drummer\'s 2024 poll.',
+    metaDescription: "Eloy Casagrande’s Slipknot kit has four Tama Starclassic Bubinga bass drums. Compare the two kick sizes and the PBB146 and BB156 snares listed by TAMA.",
     ogImage: '/images/drummers/eloy-casagrande.webp',
     keywords: ['eloy casagrande drum kit', 'slipknot drummer gear', 'sepultura', 'brazilian drummer', 'tama drums', 'thrash metal', 'modern drummer poll'],
     relatedDrummers: ['joey-jordison', 'dave-lombardo', 'lars-ulrich', 'mario-duplantier'],
@@ -897,15 +897,15 @@ Starting drums at age 7 and joining Sepultura at just 20, Casagrande represented
         content: `Eloy Casagrande is a Tama Drums and Paiste Cymbals endorser. His setup is designed for both the aggressive needs of thrash metal and the versatility required for Slipknot's diverse catalog.
 
 **Current Setup:**
-- **Drums**: Tama Starclassic Bubinga (dual bass drums: 22"x16" and 24"x14")
-- **Snare**: Tama Bell Brass 14"x5.5" (BB146)
+- **Drums**: Tama Starclassic Bubinga with two 22 × 16-inch and two 24 × 14-inch bass drums
+- **Snares**: TAMA lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156
 - **Cymbals**: Paiste (15" Masters Dark Hi-Hats, 602 and 2002 series crashes, Masters Dark Ride)
 - **Hardware**: Tama Iron Cobra Double Pedal, Yamaha DTX Electronic Pads
 - **Sticks**: Promark Eloy Casagrande Signature
 - **Heads**: Evans
 
 **Setup Evolution:**
-- Uses dual bass drums (22"x16" and 24"x14") driven by a Tama Iron Cobra double pedal
+- Four bass drums were visible at the April 2024 Slipknot show in Pioneertown
 - Incorporates electronic pads for Slipknot's hybrid sound
 - Known for massive, visually impressive kit configurations`
       },
@@ -931,17 +931,19 @@ Starting drums at age 7 and joining Sepultura at just 20, Casagrande represented
           { q: 'Was Eloy Casagrande in Sepultura?', a: "Yes, Eloy was Sepultura's drummer from 2011 to 2024." },
           { q: 'Where is Eloy Casagrande from?', a: 'Eloy was born on August 25, 1991, in São Paulo, Brazil.' },
           { q: 'What awards has Eloy Casagrande won?', a: "Eloy was named #1 metal drummer in the Modern Drummer 2024 Readers' Poll." },
-          { q: 'What drum set does Eloy Casagrande use?', a: 'Eloy Casagrande\'s drum set is a Tama Starclassic Bubinga configuration with dual bass drums — a 22"x16" and a 24"x14". It\'s paired with a Tama Bell Brass 14"x5.5" (BB146) snare, Paiste cymbals, and Yamaha DTX electronic pads for Slipknot\'s hybrid electronic-acoustic sound.' },
-          { q: 'What drum kit does Eloy Casagrande use?', a: 'Eloy Casagrande\'s drum kit centers on Tama Starclassic Bubinga shells with dual 22"x16" and 24"x14" bass drums, a Tama Bell Brass 14"x5.5" snare, and a Tama Iron Cobra double pedal. Paiste cymbals and Yamaha DTX electronic pads round out the setup he uses across both Sepultura and Slipknot material.' },
+          { q: 'What drum set does Eloy Casagrande use?', a: "TAMA lists four bass drums in Eloy Casagrande’s Slipknot setup. Two measure 22 × 16 inches and the other two measure 24 × 14 inches." },
+          { q: 'What drum kit does Eloy Casagrande use?', a: "Eloy Casagrande plays a Tama Starclassic Bubinga kit with Slipknot. His rack toms measure 10, 12 and 13 inches across, with 16 and 18-inch floor toms." },
           { q: 'What cymbals does Eloy Casagrande use?', a: 'Eloy Casagrande uses Paiste cymbals: 15" Masters Dark Hi-Hats, 602 and 2002 series crashes, and a Paiste Masters Dark Ride.' },
-          { q: 'What snare drum does Eloy Casagrande use?', a: 'Eloy Casagrande plays a Tama Bell Brass 14"x5.5" snare (model BB146), chosen for its bright, cutting crack on Slipknot and Sepultura\'s dense guitar arrangements.' },
-          { q: 'What pedals does Eloy Casagrande use?', a: "Eloy Casagrande drives his dual-bass-drum setup with a Tama Iron Cobra double pedal." }
+          { q: 'What snare drum does Eloy Casagrande use?', a: "TAMA lists a 14 × 6-inch PBB146 and a 14 × 6.5-inch BB156. Beatit reported a 14 × 5.5-inch Bell Brass for Slipknot’s 2024 anniversary tour." },
+          { q: 'What pedals does Eloy Casagrande use?', a: "Casagrande has used a Tama Iron Cobra double pedal. The four bass drums visible on stage do not establish which drums he operates with each foot." }
         ]
       },
       sources: {
         title: 'Sources',
         items: [
-          { name: 'Tama Drums', url: 'https://www.tama.com/usa/artists/' },
+          { name: 'Beatit — Slipknot tour, 2024', url: 'https://en.beatit.tv/eloy-casagrandes-2024-slipknot-drum-kit/' },
+          { name: 'TAMA — Eloy Casagrande', url: 'https://www.tama.com/usa/artists/detail/913.html' },
+          { name: 'MusicRadar — Pioneertown, April 2024', url: 'https://www.musicradar.com/news/slipknot-new-drummer-first-show-eloy-casagrande' },
           { name: 'Paiste', url: 'https://www.paiste.com/en/musicians' },
           { name: 'Modern Drummer Magazine', url: 'https://www.moderndrummer.com' },
           { name: 'Wikipedia: Eloy Casagrande', url: 'https://en.wikipedia.org/wiki/Eloy_Casagrande' }
@@ -2313,7 +2315,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
 - **Snare**: Ludwig Supraphonic 14"x6.5" (400 series)
 - **Cymbals**: Super Zyn (1968-1971, debut through Paranoid), then Zildjian (1971-1978, Master of Reality through Never Say Die!)
 - **Hardware**: Ludwig hardware (Speed King Pedal, stands, throne)
-- **Sticks**: Various 2B or 5B sizes
+- **Sticks**: Brand and size unconfirmed for these sessions
 - **Heads**: Remo (Ambassador/Emperor)
 
 **Notable Gear Choices:**
@@ -2344,7 +2346,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
           { q: 'What drum set does Bill Ward use?', a: 'Bill Ward\'s drum set typically centered on a 24" bass drum and 13" and 16" toms in Ludwig Standard / Club Date Series shells, driven by a single Ludwig Speed King Pedal and Ludwig throne, with a 20" Zildjian Ride anchoring the kit from Master of Reality onward.' },
           { q: 'What cymbals does Bill Ward play?', a: 'Bill Ward played Super Zyn cymbals from Black Sabbath\'s 1970 debut through Paranoid (1968-1971), then switched to Avedis Zildjian — 14" hi-hats, a 20" ride, and 16"-18" crashes — for Master of Reality (1971) through Never Say Die! (1978).' },
           { q: 'What snare does Bill Ward use?', a: 'Bill Ward\'s snare is a Ludwig Supraphonic 14"x6.5" LM402, the same model behind the crack heard on Sabbath staples like "War Pigs" and "Iron Man."' },
-          { q: 'What sticks does Bill Ward use?', a: 'Bill Ward uses Pro-Mark Standard 5A/5B equivalent drumsticks.' },
+          { q: 'What sticks does Bill Ward use?', a: 'On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.' },
           { q: 'What bass drum pedal does Bill Ward use?', a: 'Bill Ward uses a single Ludwig Speed King Pedal mounted with Ludwig hardware, including a Ludwig throne.' },
           { q: 'What drumheads does Bill Ward use?', a: 'Bill Ward uses Remo drumheads.' },
           { q: 'What band is Bill Ward in?', a: 'Bill Ward is a co-founder and drummer of Black Sabbath, playing with the band 1968-1980, briefly in 1983-1984, again in 1997-1998, and once more in 2011-2012 amid a lineup dispute.' },
@@ -2357,6 +2359,7 @@ Ward's drumming style combined jazz influences with proto-metal power, creating 
           { name: 'Rock and Roll Hall of Fame', url: 'https://www.rockhall.com/inductees/black-sabbath' },
           { name: 'Ludwig Drums', url: 'https://www.ludwig-drums.com' },
           { name: 'Modern Drummer Magazine', url: 'https://www.moderndrummer.com' },
+          { name: 'Bill Ward on his drumsticks, April 21, 2005', url: 'https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/' },
           { name: 'Wikipedia: Bill Ward', url: 'https://en.wikipedia.org/wiki/Bill_Ward_(musician)' }
         ]
       }
@@ -6118,7 +6121,7 @@ Inferno's drumming combines blistering speed with surgical precision, delivering
       { slug: 'shining', period: '2005-present', role: 'Session drummer' }
     ],
     metaTitle: 'Hellhammer Drum Kit & Gear Setup — Mayhem Drummer | MetalForge',
-    metaDescription: 'See what drum kit Hellhammer (Mayhem) plays — Sonor SQ2 Heavy Beech kit, 14x5.5 Maple snare, Paiste RUDE cymbals, and an Axis double pedal. Complete gear guide.',
+    metaDescription: 'Explore Hellhammer’s Sonor SQ² drum sizes, beech snare and Axis pedals. Read Frost’s account of the Pearl kit used on Mayhem’s De Mysteriis Dom Sathanas.',
     ogImage: '/images/drummers/hellhammer.webp',
     sections: {
       overview: {
@@ -6183,13 +6186,13 @@ Hellhammer joined Mayhem in 1988, becoming their most enduring member and the rh
         title: 'Gear Highlights',
         content: `Hellhammer uses Sonor Drums and Paiste cymbals. His setup balances raw power with the ability to execute complex patterns.
 
-**Current Setup:**
-- **Drums**: Sonor SQ2 Heavy Beech
-- **Snare**: Sonor SQ2 14"x5.5" Maple
-- **Cymbals**: Paiste RUDE series
-- **Hardware**: Axis double pedal
-- **Sticks**: Vic Firth American Classic 5B
-- **Heads**: Remo
+**Published setup:**
+- **Drums**: Sonor SQ2 Thin Maple
+- **Snare**: Sonor SQ2 13" x 4.25" Heavy Beech
+- **Cymbals**: Paiste RUDE 13-inch and 14-inch SE hi-hats, RUDE crashes and rides, Signature heavy bell ride
+- **Hardware**: Axis A shortboard pedals, Pearl BR 2000 throne, Sonor 600 series tom holders
+- **Sticks**: Vic Firth (model unspecified)
+- **Heads**: Remo Smooth White Emperor
 
 **Setup Philosophy:**
 - Favors resonant, powerful drum tones unlike typical black metal thin sound
@@ -6214,20 +6217,23 @@ Hellhammer joined Mayhem in 1988, becoming their most enduring member and the rh
         title: 'Frequently Asked Questions',
         items: [
           { q: 'What band does Hellhammer play drums for?', a: 'Hellhammer (Jan Axel Blomberg) has been the drummer for Mayhem since 1988, and also drums for Arcturus and does session work for Shining.' },
-          { q: 'What drums does Hellhammer play?', a: 'Hellhammer plays a Sonor SQ2 Heavy Beech drum kit.' },
-          { q: 'What drum kit does Hellhammer play?', a: 'Hellhammer\'s drum kit is a Sonor SQ2 Heavy Beech shell pack, built around a Sonor SQ2 14"x5.5" maple snare drum.' },
-          { q: 'What drum set does Hellhammer play?', a: 'Hellhammer\'s drum set pairs Sonor SQ2 Heavy Beech shells and his 14"x5.5" maple snare with Paiste RUDE cymbals and an Axis double pedal, plus Roland electronics for triggered sounds.' },
-          { q: 'What cymbals does Hellhammer use?', a: 'Hellhammer uses Paiste RUDE cymbals, including 14" RUDE Hi-Hats, 18" and 19" RUDE Crashes, a 20" RUDE Ride, and an 18" RUDE China.' },
-          { q: 'What hi-hats does Hellhammer use?', a: 'Hellhammer plays 14" Paiste RUDE Hi-Hats, chosen for the harsh, cutting articulation that powers Mayhem\'s extreme-tempo black metal rhythms.' },
-          { q: 'What snare drum does Hellhammer use?', a: 'Hellhammer\'s primary snare is the Sonor SQ2, a 14"x5.5" maple shell.' },
-          { q: 'What pedals does Hellhammer use?', a: 'Hellhammer drives his extreme-tempo double bass playing with an Axis double pedal, seated on a Sonor drummer\'s throne.' },
-          { q: 'What drumsticks does Hellhammer use?', a: 'Hellhammer plays Vic Firth American Classic 5B drumsticks.' },
-          { q: 'What drumheads does Hellhammer use?', a: 'Hellhammer uses Remo drumheads across his Sonor SQ2 Heavy Beech drum kit and drum set.' }
+          { q: 'What drums does Hellhammer play?', a: "Hellhammer lists a Sonor SQ² kit with thin maple shells." },
+          { q: 'What drum kit does Hellhammer play?', a: "Hellhammer lists a Sonor SQ² kit with thin maple shells and a 13 × 4.25-inch heavy beech snare. His setup includes 20 × 20-inch kicks, four toms, a floor tom and Axis A shortboard pedals." },
+          { q: 'What drum set does Hellhammer play?', a: "The Sonor kit has a 13 × 4.25-inch heavy beech snare. Frost describes an earlier Pearl kit on the first Mayhem studio album." },
+          { q: 'What cymbals does Hellhammer use?', a: "His list includes Paiste RUDE splashes, crashes, hi-hats and rides, a 14-inch Blast China and a 20-inch Signature heavy bell ride." },
+          { q: 'What hi-hats does Hellhammer use?', a: "His official list includes both 13-inch and 14-inch Paiste RUDE SE hi-hats." },
+          { q: 'What snare drum does Hellhammer use?', a: "His setup page lists a 13 × 4.25-inch heavy beech snare. The maple specifications apply to the rest of the kit." },
+          { q: 'What pedals does Hellhammer use?', a: "His equipment list names Axis A shortboard pedals and a Pearl BR 2000 throne." },
+          { q: 'What drumsticks does Hellhammer use?', a: "Hellhammer lists Vic Firth drumsticks without a model or size." },
+          { q: 'What drumheads does Hellhammer use?', a: "Hellhammer lists Remo Smooth White Emperor heads." }
         ]
       },
       sources: {
         title: 'Sources',
         items: [
+          { name: "Hellhammer · Official gear and setup", url: "https://www.hellhammerdrummer.com/gear-and-setup/" },
+          { name: "RMP Magazine · Frost on the Pearl kit, August 2016", url: "https://rock-metal-punk.org/satyricon/" },
+          { name: "Eternal Terror · Hellhammer interview, July 2019", url: "https://eternal-terror.com/2019/07/09/hellhammer-mayhem-interview/" },
           { name: 'Sonor Drums', url: 'https://www.sonor.com' },
           { name: 'Mayhem Official', url: 'https://thetruemayhem.com' },
           { name: 'Metal Archives', url: 'https://www.metal-archives.com' },

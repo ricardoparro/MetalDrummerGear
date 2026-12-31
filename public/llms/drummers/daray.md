@@ -6,7 +6,7 @@ country: "Poland"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/daray"
 source: "https://metalforge.io"
-last_updated: "2026-12-28"
+last_updated: "2026-12-30"
 ---
 
 # Daray — Drum Kit & Gear Setup
@@ -24,7 +24,7 @@ Daray's drum kit and gear setup. Daray is a professional metal drummer best know
 | Country | Poland |
 | Primary brand | Tama |
 | Drum kit | Tama Starclassic Performer B/B, Piano Black |
-| Signature snare | Tama S.L.P. Black Brass LBR1465 |
+| Snare | Tama S.L.P. Black Brass LBR1465 |
 | Sticks | Vater 5B (live rig as of 2018) |
 
 ## Kit Overview
@@ -221,4 +221,4 @@ Dated brand-endorsement timeline: [Daray's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-28 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*

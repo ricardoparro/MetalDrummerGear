@@ -1847,10 +1847,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Chris Adler's Grammy-winning guest session with Megadeth. Full breakdown of the Mapex Black Panther Velvetone kit, Meinl Byzance cymbals, and Trick Pro V pedals the Lamb of God drummer used to record 'Dystopia' — Best Metal Performance, 59th Grammy Awards.",
     "ogImage": "/images/albums/dystopia-drums.webp",
     "datePublished": "2026-07-06",
-    "dateModified": "2026-07-06",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Universal Music Enterprises",
-    "producer": "Dave Mustaine & Dann Huff"
+    "producer": "Dave Mustaine and Chris Rakestraw"
   },
   "chris-turner-drum-setup": {
     "moduleFile": "chris-turner",
@@ -2698,7 +2698,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dirk Verbeuren's first full studio album as Megadeth's drummer. Full breakdown of his Tama Starclassic Maple Custom kit, Tama Signature snare, and Meinl Byzance/Classics Custom cymbals used to record the Grammy-nominated 'We'll Be Back.'",
     "ogImage": "/images/albums/the-sick-the-dying-and-the-dead-drums.webp",
     "datePublished": "2026-07-02",
-    "dateModified": "2026-12-28",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Tradecraft / Universal Music Enterprises",
     "producer": "Dave Mustaine & Chris Rakestraw"

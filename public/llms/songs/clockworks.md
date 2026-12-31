@@ -17,7 +17,7 @@ Clockworks, the opening track of The Violent Sleep of Reason, is a showcase of e
 
 ## Album
 
-Full drum-setup breakdown: [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
+Full drum-setup breakdown: [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
 
 ## Video
 
@@ -50,4 +50,4 @@ tab/lesson tempo consensus (Ultimate Guitar, Songsterr, drum-cover community) cr
 
 **More resources:** [Metal Songs Database](https://metalforge.io/songs) · [Site index](https://metalforge.io/llms.txt)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

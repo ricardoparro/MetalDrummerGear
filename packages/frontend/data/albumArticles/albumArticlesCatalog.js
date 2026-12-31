@@ -9736,10 +9736,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Chaosphere (1998). Explore the blast-beat polymetric style behind New Millennium Cyanide Christ and Corridor of Chameleons — his specific pre-2005 drum brand isn't publicly documented; his verified Sonor endorsement began in 2005.",
     "ogImage": "/images/albums/chaosphere-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Meshuggah"
+    "producer": "Daniel Bergstrand and Fredrik Thordendal"
   },
   "nothing-drum-setup": {
     "moduleFile": "tomas-haake",
@@ -9828,8 +9828,8 @@ export const ALBUM_ARTICLES_META = {
     ],
     "year": 2016,
     "genre": "Extreme Progressive Metal / Djent",
-    "title": "The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)",
-    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live-to-tape changed everything about this album's drum sound.",
+    "title": "The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)",
+    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live in the studio changed everything about this album's drum sound.",
     "ogImage": "/images/albums/violent-sleep-of-reason-drums.webp",
     "datePublished": "2026-06-25",
     "dateModified": "2026-12-31",

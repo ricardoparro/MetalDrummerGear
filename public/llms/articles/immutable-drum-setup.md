@@ -110,7 +110,7 @@ A: Immutable is Meshuggah's tenth studio album, released on April 1, 2022 on Ato
 
 - [What's In Tomas Haake's Polyrhythmic Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-tomas-haakes-kit)
 - [obZen Drum Setup: Tomas Haake's Legendary "Bleed" Gear Breakdown](https://metalforge.io/articles/obzen-drum-setup)
-- [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
+- [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
 
 ## Related Drummers
 

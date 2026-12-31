@@ -181,7 +181,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Nothing Drum Setup: Tomas Haake's Polyrhythmic Blueprint (Meshuggah, 2002) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/nothing-drum-setup.md) |
 | obZen Drum Setup: Tomas Haake's Legendary "Bleed" Gear Breakdown | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/obzen-drum-setup.md) |
 | Koloss Drum Setup: Tomas Haake's Most Groove-Focused Meshuggah Performance (2012) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/koloss-drum-setup.md) |
-| The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/violent-sleep-of-reason-drum-setup.md) |
+| The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/violent-sleep-of-reason-drum-setup.md) |
 | Immutable Drum Setup: Tomas Haake's 2022 Sonor SQ2 Kit Breakdown | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/immutable-drum-setup.md) |
 | Contradictions Collapse Drum Setup: Tomas Haake's Meshuggah Debut (1991) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/contradictions-collapse-drum-setup.md) |
 | Destroy Erase Improve Drum Setup: Tomas Haake's Polyrhythmic Breakthrough (Meshuggah, 1995) | Tomas Haake | [Markdown](https://metalforge.io/llms/articles/destroy-erase-improve-drum-setup.md) |

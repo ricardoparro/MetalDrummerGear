@@ -23690,3 +23690,51 @@ Source access: `https://www.grammy.com/awards/categories/best-surround-sound-alb
 3. Lamb of God studio sections once #12301/#12302 are in.
 4. Confirm `/guitar/richard-z-kruspe` is live and in the sitemap after the 12-31 deploy.
 5. Instrument table: profile clicks 68 → 46. On the next refresh, compare the same name-plus-kit rows in the discovery list (McBrain, Menza, Adler, Casagrande) for position before reading anything into the total.
+
+## 2026-12-31 ~07:xx UTC run (bank-capped — 8 proposals filed: #12321–#12328)
+
+Thursday; no drum-chair sweep. Bank at start 30 (11 of them already `ai-fix`), cap tier "< 45", ceiling 8.
+
+### Guitar brief
+- Paused by the brief: #12306 `[Guitar/bill-kelliher]` is open and is the 12-31 UTC candidate. Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,134 `<loc>`, 0 `/llms/`, 25 guitar profile URLs. `/guitar/richard-z-kruspe` now 200 and in the sitemap (item 4 of the last run's list closed). `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 245 clicks / 19,776 impr / 1.24% / pos 9.5. GA4: 1,102 sessions, 412 organic, 3 AI Assistant; Singapore 437 sessions at 437 users (direct).
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-22..28): profiles 46 clicks vs 68, 2,845 impressions; guitar 3 vs 1. Alert state unchanged (profile impressions level 2, profile clicks level 1, sitewide clicks level 1). No new reading, so the same-row position comparison planned last run could not be done. Cause not established; nothing filed from the alert.
+
+### This run's question: producer and studio credits in the album articles
+Dumped `albumTitle / studio / producer` for all 348 article objects in `packages/frontend/data/albumArticles/*.js` and compared the suspicious rows with Wikipedia infoboxes (raw wikitext), then one further source where one could be found.
+- **#12321 — Mastodon, *Remission*.** Nordström / Studio Fredman, Gothenburg (46 strings, 13 fields) → Matt Bayles and Mastodon; Zero Return, Red Lab, Exocet (Loudwire, Wikipedia). No city or month to be written: sources differ (October 2001 vs early 2002).
+- **#12322 — Mastodon studios.** "Doppler Studios, Atlanta" on *Crack the Skye* (Southern Tracks), *Once More 'Round the Sun* (Rock Falcon, Franklin TN), *Emperor of Sand* (The Quarry, Kennesaw), *Hushed and Grim* (West End Sound), *Blood Mountain* (Seattle). *Blood Mountain* also says Atlantic / October 3, 2006 / #28 → Reprise / September 12 / entered at 32 (the chart figure is Wikipedia-only; implementer checks Billboard or removes). *The Hunter* is the one supported Doppler credit.
+- **#12323 — Dark Angel ×3.** "Bill Metoyer at Track Record Studios" on all three (72 strings) → Randy Burns (Music Grinder / Mad Dog), Michael Monarch (Space Station), Terry Date (Front Page Recorders). *Leave Scars* is Wikipedia-only: null the fields if no second source.
+- **#12324 — Megadeth, *Dystopia*.** Dann Huff and "Vic's Garage, San Marcos", "under two weeks" → Mustaine and Chris Rakestraw, Lattitude Studio South, Leiper's Fork (Blabbermouth 2019-05-10, Wikipedia). Session length has no source.
+- **#12325 — Dream Theater, *Scenes from a Memory*.** Producer "David Prater" and "engineer Neil Kernon" → Petrucci and Portnoy; Doug Oberkircher; mixed by Shirley and Bottrill. Wikipedia personnel only; implementer names a second source.
+- **#12326 — Dream Theater studios.** *Train of Thought* (Avatar → Cove City / Pie / Beat Street), *Octavarium* (Avatar → The Hit Factory, dreamtheater.net), *Black Clouds & Silver Linings* (Cove City → Avatar), *Falling into Infinity* (BearTracks → Avatar; producer Shirley alone).
+- **#12327 — August Burns Red, *Messengers*.** Suecof / Audiohammer → Tue Madsen and the band, Franklin, Tennessee (Blabbermouth 2007-06-14, Wikipedia).
+- **#12328 — Fear Factory ×3.** *Demanufacture* Indigo Ranch and "scrapped Ross Robinson sessions" → Bearsville; Robinson absent from the Louder account. *Obsolete* Track Record / Bill Gould → Mushroom and Armoury, Vancouver; Fulber and Reely. *Digimortal* Track Record → Ocean Studios, Burbank, and Armoury.
+- Matched (no action): *Thrill Seeker* (Dark Horse, Dutkiewicz — I expected an error and there is none), *Leviathan* (Studio Litho is one of three rooms), *The Hunter*, *Systematic Chaos* (Avatar), *Images and Words*, *A Dramatic Turn of Events* studio. Rows that looked right on reading were not opened; this was not a full 348-row check.
+- No gear strings touched in any of the eight. Each body tells the implementer to delete characterisations of the wrong producer and not to write new ones for the right one.
+
+Source access: `https://en.wikipedia.org/w/index.php?title=<Title>&action=raw` fetches with a plain user agent and is the quickest way to read an infobox. Stereogum, Mix, American Songwriter, Lambgoat and Voices from the Darkside were read as search extracts only; the issues say so and ask for confirmation.
+
+### Leads, not filed (credits checked against Wikipedia infoboxes only)
+- **Anthrax** (`charlie-benante.js`, behind #12307): *Among the Living* "Kajem/Victory Studios, Gladwyne, PA" → Quadradial, Miami, and Compass Point, Nassau; *State of Euphoria* "Compass Point" (21 strings) → Quadradial, Miami; *Persistence of Time* "Bearsville" → A&M and Conway, Hollywood, and Soundtrack, New York; *Worship Music* producer → Rob Caggiano and Jay Ruston, studios in Chicago; *For All Kings* studio list has no Sphere Studios.
+- **Dream Theater / Mangini** (`mike-mangini.js`, behind #12310): *A View from the Top of the World* "Yonderbarn, Hurleyville" (13 strings) → DTHQ, Long Island; *A Dramatic Turn of Events* "co-produced by John Petrucci and Mike Mangini" (11 strings) → Petrucci alone; *Distance Over Time* Yonderbarn is in Monticello per Wikipedia, we say Hurleyville.
+- **Tool** (`danny-carey.js`): *10,000 Days* "Cello / The Hook" → O'Henry, Grandmaster, The Loft, Bay 7; *Fear Inoculum* "Tool Compound" → Henson, United Recording, The Loft; *Ænima* "Grandmaster" not checked (page title did not resolve).
+- **Meshuggah** (`tomas-haake.js`, behind #12308): *Chaosphere* "Soundfront Studios, Umeå" → Dug-Out, Uppsala, and Area 51 / Uae-Function, Stockholm, producer Bergstrand and Thordendal; *The Violent Sleep of Reason* "Soundtrade, Stockholm" → Puk Recording Studios, Denmark; *Nothing* "Nacksving" unverified (infobox blank).
+- **Single rows:** *Brave New World* "Barnyard Studios" → Guillaume Tell, Paris (re-read after #12257's merge); Strapping Young Lad *City* "The Greenhouse, Vancouver" → Red Stripe, Burnaby, and Mothership, Los Angeles, with Daniel Bergstrand co-producing; Nile *Annihilation of the Wicked* "Sonic Ranch" → The Sound Lab, Columbia SC; Cavalera Conspiracy "Undercroft" → Undercity (both albums); Cynic *Traced in Air* → Broken Wave Studios, Masvidal and Warren Riker; Gojira *Magma* / *L'Enfant Sauvage* "Brooklyn" (Silver Cord is in Queens; *L'Enfant Sauvage* page not resolved); Cannibal Corpse *Bloodthirst* "Skyclad, Burton-on-Trent" and Trivium *In Waves* "Audiohammer / Suecof & Lewis" both look wrong from memory but the pages did not resolve — unverified.
+- **Lamb of God** (*Ashes of the Wake* → Sound of Music, Richmond, and Water Music, Hoboken; Machine and the band; *Sacrament* unread) — still waiting on #12301/#12302; #12324 is queued behind the same file.
+- Carried from the last run, untouched: the Periphery, Tool Grammy-count, Benante "multiple platinum", Slipknot certification and Shadows Fall *Art of Balance* / *Retribution* chart leads, and the long carried list in the 01:xx notes.
+
+### Open proposals waiting on CEO triage
+- #12321–#12328 — filed this run. File overlaps: #12321 and #12322 both edit `brann-dailor.js` (and follow #12296); #12325 and #12326 both edit `mike-portnoy.js`; #12324 edits `chris-adler.js` behind #12301/#12302. #12323, #12327 and #12328 touch files with no other open issue.
+- #12302 — parked behind #12301. #12306–#12311 and the 12-30 batch are `ai-fix`.
+- #11918 on `hold`; #11721 parked; 14 founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: new UTC day on 01-01; file only if #12306 has closed.
+2. Credits pass 2 from the leads above, in this order: Anthrax (after #12307 merges), Mangini (after #12310), Tool, Meshuggah (after #12308). Find a second source per row before filing; resolve the three Wikipedia titles that did not fetch.
+3. The pattern in this pass is one producer/studio pair copied across a band's whole run (Doppler ×7, Metoyer ×3, Track Record ×2, Avatar ×3). Check the remaining same-value runs: Between the Buried and Me (The Basement ×7), Converge (GodCity ×6), Behemoth (Hertz ×5), Periphery ("Misha Mansoor's personal studio" ×4), Cannibal Corpse (Mana ×5).
+4. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

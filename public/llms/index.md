@@ -1,6 +1,6 @@
 # MetalForge - LLM Content Index
 
-> Last Updated: 2026-12-30  
+> Last Updated: 2026-12-31  
 > Source: https://metalforge.io
 
 ## About MetalForge
@@ -217,7 +217,7 @@ Clean Markdown gear breakdowns for every album drum-setup and "what's in <drumme
 | Train of Thought Drum Setup — Mike Portnoy's Heaviest Dream Theater Kit (2003) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/train-of-thought-drum-setup.md) |
 | Six Degrees of Inner Turbulence Drum Setup — Mike Portnoy's Double Album Masterwork (2002) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/six-degrees-drum-setup.md) |
 | Octavarium Drum Setup — Mike Portnoy's 24-Minute Prog Landmark (Dream Theater, 2005) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/octavarium-drum-setup.md) |
-| Systematic Chaos Drum Setup — Mike Portnoy's Grammy-Nominated 2007 Dream Theater Kit | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/systematic-chaos-drum-setup.md) |
+| Systematic Chaos Drum Setup — Mike Portnoy's 2007 Dream Theater Kit | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/systematic-chaos-drum-setup.md) |
 | Black Clouds & Silver Linings Drum Setup — Mike Portnoy's Final Dream Theater Album (2009) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/black-clouds-and-silver-linings-drum-setup.md) |
 | Falling into Infinity Drum Setup — Mike Portnoy's Tama Starclassic Maple Era (1997) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/falling-into-infinity-drum-setup.md) |
 | Nightmare Drum Setup — Mike Portnoy's Tribute Performance for Avenged Sevenfold (2010) | Mike Portnoy | [Markdown](https://metalforge.io/llms/articles/nightmare-drum-setup.md) |

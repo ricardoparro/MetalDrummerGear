@@ -1,6 +1,6 @@
 # Black Clouds & Silver Linings Drum Setup — Mike Portnoy's Final Dream Theater Album (2009)
 
-> Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Black Clouds & Silver Linings (2009) — his final album before his departure. Discover the Tama Starclassic Bubinga kit, Sabian HHX Evolution cymbals, and the story behind the Grammy-nominated 'A Rite of Passage'.
+> Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Black Clouds & Silver Linings (2009) — his final album before his departure. Discover the Tama Starclassic Bubinga kit, Sabian HHX Evolution cymbals, and the story behind 'A Rite of Passage'.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mike Portnoy](/llms/drummers/mike-portnoy.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on June 23, 2009, *Black Clouds & Silver Linings* is Dream Theater's tenth studio album and, as history would reveal, **Mike Portnoy's final studio recording with the band**. Debuting at **#6 on the Billboard 200** and **#1 on the Billboard Top Rock Albums** chart, the record was among the best-charting releases of Dream Theater's career. The album received a **Grammy nomination for Best Metal Performance** for "A Rite of Passage" at the 52nd Grammy Awards in 2010 — the band's second Grammy nomination in three albums, following the *Systematic Chaos* nomination for "The Dark Eternal Night" in 2008.
+Released on June 23, 2009, *Black Clouds & Silver Linings* is Dream Theater's tenth studio album and, as history would reveal, **Mike Portnoy's final studio recording with the band**. Debuting at **#6 on the Billboard 200** and **#1 on the Billboard Top Rock Albums** chart, the record was among the best-charting releases of Dream Theater's career.
 
 The album is an extraordinary artistic statement in retrospect: a 77-minute record spanning brutal prog-metal riffing, a 19-minute epic, and the most emotionally devastating performance of Portnoy's Dream Theater career. "The Best of Times" — a 13-minute track Portnoy wrote for his father, Howard, who was dying of pancreatic cancer — contains Portnoy's most personal drumming. Howard Portnoy passed away before the album was released; the track became a tribute rather than a dedication before the world ever heard it.
 
@@ -43,7 +43,7 @@ The configuration maintained the large ~13-drum layout that had been Portnoy's s
 
 For *Black Clouds & Silver Linings*, Portnoy continued with the Tama Starclassic Bubinga snare that had served him on *Systematic Chaos*. The 6.5" depth and bubinga construction provided the sharp, punchy attack that the album's more aggressive passages demanded while retaining the sensitivity needed for the dynamic restraint of "Wither" and "The Best of Times."
 
-On "A Rite of Passage" — the Grammy-nominated track — the snare's tight bubinga character anchors the aggressive groove with the authority needed to cut through the dense guitar and keyboard layers. On "The Best of Times," the same snare is played with a completely different touch: measured, deliberate, and emotionally precise — demonstrating the full dynamic range Portnoy could extract from a single instrument.
+On "A Rite of Passage" the snare's tight bubinga character anchors the aggressive groove with the authority needed to cut through the dense guitar and keyboard layers. On "The Best of Times," the same snare is played with a completely different touch: measured, deliberate, and emotionally precise — demonstrating the full dynamic range Portnoy could extract from a single instrument.
 
 ### The Sabian HHX Evolution Setup: Consolidated and Refined
 
@@ -55,19 +55,19 @@ The HHX Evolution setup's ability to serve both heavy and delicate musical conte
 
 ## The Final Chapter: Why Black Clouds & Silver Linings Still Matters
 
-*Black Clouds & Silver Linings* is the last full statement of what Mike Portnoy could do with Dream Theater. It is simultaneously a Grammy-nominated prog-metal record (#1 on Billboard Rock Albums), the most emotionally personal album of Portnoy's Dream Theater career, and an unwitting farewell — recorded without any of the principals knowing it would be the last.
+*Black Clouds & Silver Linings* is the last full statement of what Mike Portnoy could do with Dream Theater. It is simultaneously a #1-charting prog-metal record (Billboard Top Rock Albums), the most emotionally personal album of Portnoy's Dream Theater career, and an unwitting farewell — recorded without any of the principals knowing it would be the last.
 
 The drum performance across the album is the fullest demonstration of Portnoy's range: the relentless double-bass precision of "A Rite of Passage," the long-form compositional endurance of "The Count of Tuscany," and the emotionally devastating restraint of "The Best of Times." No other album in his Dream Theater career demanded so many different kinds of playing from the same drummer within the same record.
 
 **For drummers studying this album:**
 - Tama Starclassic Bubinga at full maturity — two years of touring proven before the sessions began
-- Sabian HHX Evolution serving both Grammy-nominated aggression and intimate emotional restraint
+- Sabian HHX Evolution serving both sustained aggression and intimate emotional restraint
 - "A Rite of Passage" is the model for sustained aggressive double-bass at high velocity
 - "The Count of Tuscany" is 19 minutes of compositional drumming at its finest
 - "The Best of Times" demonstrates that the most powerful drumming is often the most restrained
 - Pedal dynamic sensitivity — the difference between power and precision is in the feel
 
-Portnoy left Dream Theater in September 2010. The band continued with Mike Mangini — an extraordinary drummer with a completely different philosophy. But *Black Clouds & Silver Linings* closed the Portnoy era with a record that had no compromises: a Grammy nomination, a #1 charting, and a personal tribute that may be the most emotionally significant piece of music in Dream Theater's catalog.
+Portnoy left Dream Theater in September 2010. The band continued with Mike Mangini — an extraordinary drummer with a completely different philosophy. But *Black Clouds & Silver Linings* closed the Portnoy era with a record that had no compromises: a #1 charting and a personal tribute that may be the most emotionally significant piece of music in Dream Theater's catalog.
 
 For the album that preceded this and established the gear platform, see the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup). For the Mangini era that followed, see the [A Dramatic Turn of Events drum setup article](/articles/a-dramatic-turn-of-events-drum-setup). For Portnoy's complete story with Dream Theater, visit the [Mike Portnoy drummer profile](/drummer/mike-portnoy).
 
@@ -75,7 +75,6 @@ For the album that preceded this and established the gear platform, see the [Sys
 
 - Mike Portnoy's final Dream Theater studio album — he departed in September 2010
 - Debuted at #6 Billboard 200, #1 Billboard Top Rock Albums — best-charting DT record in years
-- Grammy nomination for Best Metal Performance — 'A Rite of Passage' (52nd Grammy Awards, 2010)
 - Recorded at Cove City Sound Studios, Glen Cove, NY — self-produced by Petrucci & Portnoy
 - Tama Starclassic Bubinga shells — same proven platform as Systematic Chaos, refined over two years of touring
 - Sabian HHX Evolution cymbals — continued and consolidated from the 2007 era
@@ -104,17 +103,17 @@ A: 'The Best of Times' is universally considered the most emotionally devastatin
 
 **Q: Was Black Clouds & Silver Linings nominated for a Grammy?**
 
-A: Yes. Dream Theater received a Grammy nomination for Best Metal Performance at the 52nd Grammy Awards (February 2010) for 'A Rite of Passage' from Black Clouds & Silver Linings — the band's second Grammy nomination in three albums, following the Systematic Chaos nomination for 'The Dark Eternal Night' at the 50th Grammy Awards in 2008. 'A Rite of Passage' features some of Portnoy's most aggressive and disciplined double-bass drumming — a relentless foundation beneath the album's most direct prog-metal arrangement. See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the 2007 Grammy nomination comparison.
+A: No. Dream Theater's first Grammy nomination came in 2012, for 'On the Backs of Angels' (Best Hard Rock/Metal Performance), after Mike Portnoy had left the band. 'A Rite of Passage' features some of Portnoy's most aggressive and disciplined double-bass drumming — a relentless foundation beneath the album's most direct prog-metal arrangement. See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the 2007 comparison.
 
 **Q: How does the Black Clouds kit differ from Systematic Chaos?**
 
-A: The two setups are closely related — Black Clouds & Silver Linings continued the Tama Starclassic Bubinga / Sabian HHX Evolution platform that Portnoy had established on Systematic Chaos (2007). The primary differences were contextual rather than gear-based: the Black Clouds kit arrived at the sessions with two years of touring experience behind it, and the recording environment shifted from Avatar Studios (Systematic Chaos) to Cove City Sound Studios in Glen Cove, NY. Musically, the same gear served a far wider emotional range on Black Clouds — from the Grammy-nominated aggression of 'A Rite of Passage' to the intimate restraint of 'The Best of Times' and 'Wither.' See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the full 2007 comparison.
+A: The two setups are closely related — Black Clouds & Silver Linings continued the Tama Starclassic Bubinga / Sabian HHX Evolution platform that Portnoy had established on Systematic Chaos (2007). The primary differences were contextual rather than gear-based: the Black Clouds kit arrived at the sessions with two years of touring experience behind it, and the recording environment shifted from Avatar Studios (Systematic Chaos) to Cove City Sound Studios in Glen Cove, NY. Musically, the same gear served a far wider emotional range on Black Clouds — from the sustained aggression of 'A Rite of Passage' to the intimate restraint of 'The Best of Times' and 'Wither.' See the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup) for the full 2007 comparison.
 
 ## Related Articles
 
 - [Top 10 Progressive Metal Drummers](https://metalforge.io/lists/progressive-metal-drummers)
 - [What's In Mike Portnoy's Reunion Kit: Dream Theater 2025 Complete Breakdown](https://metalforge.io/articles/whats-in-mike-portnoys-kit)
-- [Systematic Chaos Drum Setup — Mike Portnoy's Grammy-Nominated 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
+- [Systematic Chaos Drum Setup — Mike Portnoy's 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
 - [Mike Mangini's Kit on 'A Dramatic Turn of Events' (Dream Theater, 2011)](https://metalforge.io/articles/a-dramatic-turn-of-events-drum-setup)
 
 ## Related Drummers
@@ -127,4 +126,4 @@ A: The two setups are closely related — Black Clouds & Silver Linings continue
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

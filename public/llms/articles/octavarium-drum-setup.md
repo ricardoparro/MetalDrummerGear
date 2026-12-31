@@ -74,7 +74,7 @@ The Tama Starclassic Maple kit and Sabian AAX cymbals documented here are the sa
 - Personal narrative in music — the AA suite continuation — creates emotional stakes that technique alone cannot replicate
 - Orchestral integration requires dynamic deference: drums serve the strings, not the other way around
 
-For the heavy chapter that preceded this, see the [Train of Thought drum setup article](/articles/train-of-thought-drum-setup). For the Grammy-nominated evolution that followed, see the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup). For Portnoy's complete story with Dream Theater, visit the [Mike Portnoy drummer profile](/drummer/mike-portnoy).
+For the heavy chapter that preceded this, see the [Train of Thought drum setup article](/articles/train-of-thought-drum-setup). For the album that followed, see the [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup). For Portnoy's complete story with Dream Theater, visit the [Mike Portnoy drummer profile](/drummer/mike-portnoy).
 
 ## Key Facts
 
@@ -119,7 +119,7 @@ A: Octavarium is conceptually structured around the musical octave — the five 
 - [Top 10 Progressive Metal Drummers](https://metalforge.io/lists/progressive-metal-drummers)
 - [What's In Mike Portnoy's Reunion Kit: Dream Theater 2025 Complete Breakdown](https://metalforge.io/articles/whats-in-mike-portnoys-kit)
 - [Train of Thought Drum Setup — Mike Portnoy's Heaviest Dream Theater Kit (2003)](https://metalforge.io/articles/train-of-thought-drum-setup)
-- [Systematic Chaos Drum Setup — Mike Portnoy's Grammy-Nominated 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
+- [Systematic Chaos Drum Setup — Mike Portnoy's 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
 
 ## Related Drummers
 
@@ -131,4 +131,4 @@ A: Octavarium is conceptually structured around the musical octave — the five 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

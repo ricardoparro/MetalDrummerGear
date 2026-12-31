@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 22, 2006, Lamb of God's "Sacrament" was the band's defining mainstream moment — a record that broke through to arena audiences while losing none of the groove-metal brutality that made them underground legends. Debuting at #8 on the Billboard 200, it remains the band's highest-charting album and earned a Grammy nomination for Best Metal Performance for the track "Redneck."
+Released on August 22, 2006, Lamb of God's "Sacrament" was the band's defining mainstream moment — a record that broke through to arena audiences while losing none of the groove-metal brutality that made them underground legends. Debuting at #8 on the Billboard 200, it was the band's first top-ten album and earned a Grammy nomination for Best Metal Performance for the track "Redneck."
 
 At the center of this Grammy-era assault was Chris Adler, whose drumming on Sacrament refined everything he had developed on Ashes of the Wake into something tighter, heavier, and more sonically polished. Where Ashes was a statement of intent, Sacrament was mastery — the sound of a drummer who had spent two years on the road cementing his technique until every groove was instinctual.
 
@@ -83,7 +83,7 @@ For any drummer seeking to master groove metal, Sacrament is required listening.
 
 ## Key Facts
 
-- Billboard 200 debut at #8 — highest-charting Lamb of God album
+- Billboard 200 debut at #8 — Lamb of God's first top-ten album
 - Grammy nomination for Best Metal Performance ("Redneck")
 - Recorded at Capitol Studios with producer Machine (Mark Lewis)
 - Chris Adler's Mapex Saturn kit powers the Grammy-era sound
@@ -142,4 +142,4 @@ A: Lamb of God's "Redneck," from Sacrament (2006), was nominated for the Grammy 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -16,7 +16,7 @@ Released on July 24, 2015 through Epic Records in North America and Nuclear Blas
 
 Behind the kit, Chris Adler delivered what turned out to be his final studio performance with Lamb of God before departing the band in 2019 — making VII: Sturm und Drang the closing chapter of a drumming arc that runs from New American Gospel (2000) through Ashes of the Wake, Sacrament, Wrath, and Resolution. Adler's playing here carries a looser, more groove-oriented feel than the polyrhythmic density of Resolution — a shift that fits the album's more direct, atmosphere-driven songwriting and the emotional weight the band was processing.
 
-The album debuted at #3 on the Billboard 200, moving roughly 47,000 copies in its first week to become one of the best-selling metal albums of 2015, while topping the Canadian Albums Chart, the UK Rock & Metal Albums Chart, and the US Top Hard Rock Albums Chart. Lead single "512" earned Lamb of God a Grammy nomination for Best Metal Performance at the 58th Grammy Awards (2016) — the band's fourth nomination in that category, ultimately losing to Ghost's "Cirice." That nomination made VII: Sturm und Drang Adler's third Grammy-nominated Lamb of God album, following Sacrament's "Redneck" and Wrath's "Set to Fail."
+The album debuted at #3 on the Billboard 200, moving roughly 47,000 copies in its first week to become one of the best-selling metal albums of 2015, while topping the Canadian Albums Chart, the UK Rock & Metal Albums Chart, and the US Top Hard Rock Albums Chart. Lead single "512" earned Lamb of God a Grammy nomination for Best Metal Performance at the 58th Grammy Awards (2016) — the band's fifth Grammy nomination, ultimately losing to Ghost's "Cirice." That nomination made VII: Sturm und Drang Adler's fourth Grammy-nominated Lamb of God album, after Sacrament, Wrath and Resolution.
 
 Recorded at NRG Recording Studios in North Hollywood and Suburban Soul Studios in Torrance with producer Josh Wilbur — continuing their partnership from Resolution — the album kept Adler on his signature Mapex Black Panther Velvetone kit and Meinl Byzance cymbal setup, the same rig that had defined his sound since 2012. This article breaks down every piece of gear behind Chris Adler's last studio record with the band that made him a legend.
 
@@ -97,7 +97,7 @@ A: Chris Adler used Meinl Byzance series cymbals on VII: Sturm und Drang, unchan
 
 **Q: Was VII: Sturm und Drang Grammy-nominated?**
 
-A: Yes. "512," the lead single from VII: Sturm und Drang, was nominated for the Grammy Award for Best Metal Performance at the 58th Grammy Awards in 2016, losing to Ghost's "Cirice." It was Lamb of God's fourth Grammy nomination in that category and Chris Adler's third Grammy-nominated Lamb of God album, following Sacrament's "Redneck" and Wrath's "Set to Fail."
+A: Yes. "512," the lead single from VII: Sturm und Drang, was nominated for the Grammy Award for Best Metal Performance at the 58th Grammy Awards in 2016, losing to Ghost's "Cirice." It was the band's fifth Grammy nomination and Chris Adler's fourth Grammy-nominated Lamb of God album, after Sacrament, Wrath and Resolution.
 
 **Q: Was VII: Sturm und Drang Chris Adler's last album with Lamb of God?**
 
@@ -128,4 +128,4 @@ A: VII: Sturm und Drang was recorded at NRG Recording Studios in North Hollywood
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

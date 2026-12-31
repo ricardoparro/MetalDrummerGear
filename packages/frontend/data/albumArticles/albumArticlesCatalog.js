@@ -1737,7 +1737,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Explore Chris Adler's drum setup on Lamb of God's Grammy-nominated Sacrament (2006) — Mapex kit, Zildjian cymbals, groove metal technique.",
     "ogImage": "/images/albums/sacrament-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Epic Records",
     "producer": "Machine (Mark Lewis)"
@@ -1759,10 +1759,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2009,
     "genre": "Groove Metal / New Wave of American Heavy Metal",
     "title": "Lamb of God 'Wrath' Drum Setup — Chris Adler's Grammy-Nominated 2009 Kit",
-    "description": "Discover Chris Adler's drum setup on Lamb of God's Grammy-nominated Wrath (2009) — Mapex Saturn kit, Zildjian A Custom cymbals, #3 Billboard 200 debut.",
+    "description": "Discover Chris Adler's drum setup on Lamb of God's Grammy-nominated Wrath (2009) — Mapex Saturn kit, Zildjian A Custom cymbals, #2 Billboard 200 debut.",
     "ogImage": "/images/albums/wrath-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Machine (Mark Lewis)"
@@ -1786,7 +1786,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Chris Adler's drum setup on Lamb of God's Grammy-nominated Resolution (2012) — Mapex Black Panther Velvetone kit, Meinl Byzance cymbals, and the polyrhythmic techniques behind 'Ghost Walking' and 'Desolation'.",
     "ogImage": "/images/albums/resolution-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Epic Records",
     "producer": "Josh Wilbur"
@@ -1810,7 +1810,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Chris Adler's drum setup on Lamb of God's VII: Sturm und Drang (2015) — Mapex Black Panther Velvetone kit, Meinl Byzance cymbals, the Grammy-nominated '512', and his final studio album with the band before departing in 2019.",
     "ogImage": "/images/albums/vii-sturm-und-drang-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Epic Records",
     "producer": "Josh Wilbur"

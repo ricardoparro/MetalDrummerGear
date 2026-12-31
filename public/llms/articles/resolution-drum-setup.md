@@ -12,9 +12,9 @@
 
 ## Overview
 
-Released on January 24, 2012, Lamb of God's "Resolution" debuted at #3 on the Billboard 200 — the band's highest-charting album — and delivered what many fans and critics consider Chris Adler's most complete drumming performance. Following the Grammy-nominated Wrath (2009), Resolution expanded the sonic and rhythmic language Adler had built over two decades, pushing his dense polyrhythmic approach into new territory while retaining every ounce of the groove that made Lamb of God unstoppable.
+Released on January 24, 2012, Lamb of God's "Resolution" debuted at #3 on the Billboard 200 and delivered what many fans and critics consider Chris Adler's most complete drumming performance. Following the Grammy-nominated Wrath (2009), Resolution expanded the sonic and rhythmic language Adler had built over two decades, pushing his dense polyrhythmic approach into new territory while retaining every ounce of the groove that made Lamb of God unstoppable.
 
-At the center of this record is "Ghost Walking," nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 56th Grammy Awards (2014). The track encapsulates everything Adler had developed since Ashes of the Wake: explosive China cymbal accents, left-foot hi-hat pivot dynamics, intricate ghost-note density, and a double-bass engine locked into the riff with physical precision. "Desolation," meanwhile, showcases Adler's most complex polyrhythmic patterns on any Lamb of God record — staggered kick placement against syncopated right-hand work that demands repeated listening to fully unravel.
+At the center of this record is "Ghost Walking," nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 55th Grammy Awards (2013). The track encapsulates everything Adler had developed since Ashes of the Wake: explosive China cymbal accents, left-foot hi-hat pivot dynamics, intricate ghost-note density, and a double-bass engine locked into the riff with physical precision. "Desolation," meanwhile, showcases Adler's most complex polyrhythmic patterns on any Lamb of God record — staggered kick placement against syncopated right-hand work that demands repeated listening to fully unravel.
 
 Recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur — a departure from Machine (Mark Lewis) for the first time since Ashes of the Wake — Resolution marks Adler's return to the Mapex Black Panther Velvetone kit and Meinl Byzance cymbals. The switch back to Mapex and Meinl coincided with the rollout of Adler's full Mapex signature setup: the Black Panther Velvetone shells and his signature Warbird snare, developed around the specific tonal response his groove metal technique demands.
 
@@ -81,8 +81,8 @@ For drummers studying Resolution, the lessons extend beyond technique. The Warbi
 
 ## Key Facts
 
-- Billboard 200 debut at #3 — Lamb of God's highest-charting album
-- Grammy nomination for Best Hard Rock/Metal Performance ("Ghost Walking", 56th Grammys, 2014)
+- Billboard 200 debut at #3
+- Grammy nomination for Best Hard Rock/Metal Performance ("Ghost Walking", 55th Grammys, 2013)
 - Recorded at NRG Recording Services with producer Josh Wilbur
 - Chris Adler's return to Mapex Black Panther Velvetone kit
 - Mapex Chris Adler Signature Warbird snare fully established
@@ -109,7 +109,7 @@ A: For Resolution (2012), Chris Adler returned to Meinl Byzance cymbals after th
 
 **Q: What Grammy nomination did Resolution earn?**
 
-A: Lamb of God's "Ghost Walking," from Resolution (2012), was nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 56th Grammy Awards (2014). The track showcases Chris Adler driving Lamb of God's groove metal at 155 BPM with complete precision — China cymbal accents placed with snare-drum accuracy, double-bass patterns sustained through chorus sections, and ghost notes woven throughout the main groove. It was one of Lamb of God's multiple Grammy nominations during the Chris Adler era.
+A: Lamb of God's "Ghost Walking," from Resolution (2012), was nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 55th Grammy Awards (2013). The track showcases Chris Adler driving Lamb of God's groove metal at 155 BPM with complete precision — China cymbal accents placed with snare-drum accuracy, double-bass patterns sustained through chorus sections, and ghost notes woven throughout the main groove. It was one of Lamb of God's multiple Grammy nominations during the Chris Adler era.
 
 **Q: How does Resolution differ from the Wrath drum setup?**
 
@@ -140,4 +140,4 @@ A: Resolution was recorded at NRG Recording Services in North Hollywood, Califor
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

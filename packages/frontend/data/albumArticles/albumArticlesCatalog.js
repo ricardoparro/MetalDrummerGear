@@ -5985,7 +5985,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the drum kit, cymbals, and gear Martin Axenrot used on Opeth's Sorceress (2016). Complete breakdown of Axenrot's custom DW setup, the Nuclear Blast era debut, heavier riffs returning alongside prog-rock textures, and Axenrot's expanded dynamic range across the album.",
     "ogImage": "/images/albums/sorceress-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
     "producer": "Mikael Åkerfeldt"

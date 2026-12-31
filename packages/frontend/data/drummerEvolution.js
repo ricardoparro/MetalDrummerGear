@@ -16081,7 +16081,7 @@ export const DRUMMER_EVOLUTION = {
         years: '2011–2016',
         startYear: 2011,
         endYear: 2016,
-        description: 'Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no death metal vocals, and a 1970s prog-rock aesthetic built around brushes and ride-cymbal restraint rather than twin-kick double bass. He kept his custom hand-made DW kit and SABIAN HHX/AAX cymbals unchanged through the reinvention. The same setup carried through Pale Communion (2014) and Sorceress (2016), Opeth\'s first album on Nuclear Blast Records, which debuted at #1 in both Sweden and Norway as Axenrot\'s dynamic range expanded to cover Sorceress\'s reintroduced heavier riff passages — a setup he described directly in a 2016 MusicRadar interview around the Sorceress cycle.',
+        description: 'Heritage (2011) asked Axenrot to reinvent himself: no distorted guitars, no death metal vocals, and a 1970s prog-rock aesthetic built around brushes and ride-cymbal restraint rather than twin-kick double bass. He kept his custom hand-made DW kit and SABIAN HHX/AAX cymbals unchanged through the reinvention. The same setup carried through Pale Communion (2014) and Sorceress (2016), Opeth\'s first album on Nuclear Blast Records, which debuted at No. 1 in Germany as Axenrot\'s dynamic range expanded to cover Sorceress\'s reintroduced heavier riff passages — a setup he described directly in a 2016 MusicRadar interview around the Sorceress cycle.',
         albums: ['Heritage (2011)', 'Pale Communion (2014)', 'Sorceress (2016)'],
         tours: ['Heritage World Tour 2011–2012', 'Pale Communion Tour 2014–2015', 'Sorceress Tour 2016–2017'],
         image: null,
@@ -16134,7 +16134,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Kept the custom DW rig and SABIAN HHX/AAX cymbal setup through Heritage\'s prog-rock reinvention',
           'Heritage (2011) — first Opeth album with no distorted guitars, peaked at No. 4 in Sweden and No. 22 in the UK',
-          'Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at #1 in both Sweden and Norway',
+          'Sorceress (2016) — first Opeth album on Nuclear Blast Records, debuted at No. 1 in Germany',
           'Dynamic range expanded to cover Sorceress\'s reintroduced heavier riff passages alongside Heritage\'s jazz-brush restraint',
         ],
 

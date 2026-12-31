@@ -16,7 +16,7 @@ Released on January 24, 2012, Lamb of God's "Resolution" debuted at #3 on the Bi
 
 At the center of this record is "Ghost Walking," nominated for the Grammy Award for Best Hard Rock/Metal Performance at the 55th Grammy Awards (2013). The track encapsulates everything Adler had developed since Ashes of the Wake: explosive China cymbal accents, left-foot hi-hat pivot dynamics, intricate ghost-note density, and a double-bass engine locked into the riff with physical precision. "Desolation," meanwhile, showcases Adler's most complex polyrhythmic patterns on any Lamb of God record — staggered kick placement against syncopated right-hand work that demands repeated listening to fully unravel.
 
-Recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur — a departure from Machine for the first time since Ashes of the Wake — Resolution marks Adler's return to the Mapex Black Panther Velvetone kit and Meinl Byzance cymbals. The switch back to Mapex and Meinl coincided with the rollout of Adler's full Mapex signature setup: the Black Panther Velvetone shells and his signature Warbird snare, developed around the specific tonal response his groove metal technique demands.
+Recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur, who also produced Wrath (2009), Resolution marks Adler's return to the Mapex Black Panther Velvetone kit and Meinl Byzance cymbals. The switch back to Mapex and Meinl coincided with the rollout of Adler's full Mapex signature setup: the Black Panther Velvetone shells and his signature Warbird snare, developed around the specific tonal response his groove metal technique demands.
 
 Wilbur's production on Resolution is the most dynamic of any Lamb of God record. The drums breathe with more low-end space than the Sacrament or Wrath mixes, the snare has a sharper, crisper attack, and the Meinl Byzance cymbals' dark, complex character is prominently present in the top end — a contrast to the brighter Zildjian A Custom era of 2006–2009.
 
@@ -51,7 +51,7 @@ The shallow 5.5" depth means the Warbird reacts to every touch with minimal lag 
 
 The 5.5" depth keeps the drum punchy and immediate. Adler's playing relies on crack and definition over the deep, resonant decay that deeper drums provide. The maple shell adds warmth without sacrificing attack, and SONIClear bearing edges ensure even head contact for consistent tone across the full head surface.
 
-On Resolution, Wilbur's snare capture gave the Warbird a crisper, sharper character than Machine's treatments on Sacrament or Wrath. The snare sits prominently in the mix — its crack on "Ghost Walking" and "Terminally Unique" cuts with the precision of a rimshot every time, which is exactly what Adler's ghost-note-heavy approach requires.
+On Resolution, Wilbur's snare capture gave the Warbird a crisper, sharper character than on Sacrament or Wrath. The snare sits prominently in the mix — its crack on "Ghost Walking" and "Terminally Unique" cuts with the precision of a rimshot every time, which is exactly what Adler's ghost-note-heavy approach requires.
 
 ### The Meinl Byzance Return: Dark, Complex, Definitive
 
@@ -69,7 +69,7 @@ The crash array (18", 19", 20") gives Adler dynamic range from quick accents to 
 
 Resolution (2012) stands as the definitive statement of Chris Adler's mature drumming voice — the record where every technical capability, every gear choice, and every production decision came together in a single coherent vision. The Grammy nomination for "Ghost Walking" confirmed what Lamb of God fans already knew: Adler's polyrhythmic groove metal approach had reached a level of sophistication that placed it among modern heavy music's most technically and musically advanced drumming.
 
-The return to Mapex and Meinl wasn't just an endorsement decision — it was a sonic one. The Black Panther Velvetone's maple/walnut warmth and the Byzance cymbals' dark complexity gave Resolution a character that contrasted sharply with the bright, polished A Custom era of Sacrament and Wrath. Wilbur's production opened up space for those tonal qualities to breathe in a way Machine's dense mixes hadn't, creating the most dynamic drum sound in Lamb of God's catalog.
+The return to Mapex and Meinl wasn't just an endorsement decision — it was a sonic one. The Black Panther Velvetone's maple/walnut warmth and the Byzance cymbals' dark complexity gave Resolution a character that contrasted sharply with the bright, polished A Custom era of Sacrament and Wrath. Wilbur's production opened up space for those tonal qualities to breathe, creating the most dynamic drum sound in Lamb of God's catalog.
 
 "Desolation"'s polyrhythmic layering and "Ghost Walking"'s Grammy-nominated precision represent two ends of Adler's capabilities: raw rhythmic complexity on one hand, economical groove mastery on the other. Resolution is the album where both coexist most naturally.
 
@@ -113,7 +113,7 @@ A: Lamb of God's "Ghost Walking," from Resolution (2012), was nominated for the 
 
 **Q: How does Resolution differ from the Wrath drum setup?**
 
-A: Resolution (2012) represents a complete gear reversal from Wrath (2009). The Pearl Reference Pure kit was replaced with the Mapex Black Panther Velvetone (maple/walnut vs maple/mahogany shells). The snare changed — from a Pearl Free-Floating 14"×6.5" to Adler's signature Mapex Warbird at 14"×5.5", trading depth for speed and crack-focus. Cymbals returned to Meinl Byzance from Zildjian A Custom, giving Resolution a darker, more complex top end. Producer Josh Wilbur replaced Machine, bringing a more open, dynamic approach to the drum sound.
+A: Resolution (2012) represents a complete gear reversal from Wrath (2009). The Pearl Reference Pure kit was replaced with the Mapex Black Panther Velvetone (maple/walnut vs maple/mahogany shells). The snare changed — from a Pearl Free-Floating 14"×6.5" to Adler's signature Mapex Warbird at 14"×5.5", trading depth for speed and crack-focus. Cymbals returned to Meinl Byzance from Zildjian A Custom, giving Resolution a darker, more complex top end. Producer Josh Wilbur returned, bringing a more open, dynamic approach to the drum sound.
 
 **Q: What are Chris Adler's polyrhythmic techniques on Desolation?**
 
@@ -121,7 +121,7 @@ A: "Desolation" from Resolution features Adler's most complex polyrhythmic appro
 
 **Q: Where was Lamb of God Resolution recorded?**
 
-A: Resolution was recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur. NRG is a major Los Angeles facility known for its acoustic versatility and its work with top-tier rock and metal acts. Wilbur's production on Resolution gave the drum sound more air and dynamic range than Machine's previous three Lamb of God productions — the Meinl Byzance cymbals breathe more openly in the mix, and the drum room ambience sits more prominently than on Wrath or Sacrament.
+A: Resolution was recorded at NRG Recording Services in North Hollywood, California, with producer Josh Wilbur. NRG is a major Los Angeles facility known for its acoustic versatility and its work with top-tier rock and metal acts. Wilbur's production on Resolution gave the drum sound more air and dynamic range — the Meinl Byzance cymbals breathe more openly in the mix, and the drum room ambience sits more prominently than on Wrath or Sacrament.
 
 ## Related Articles
 

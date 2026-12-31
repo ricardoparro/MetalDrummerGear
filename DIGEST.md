@@ -1,6 +1,6 @@
 # MetalForge — Digest
 
-*Generated 2026-12-31 08:12 UTC · Window: last 12h*
+*Generated 2026-12-31 19:08 UTC · Window: last 12h*
 
 ---
 
@@ -13,12 +13,12 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Area | Current status |
 |---|---|
-| Live catalog | 72 drummers · 25 guitarists |
-| Audience · last 7 days | 1,084 users · 245 Google clicks |
-| Guitar target · 30 by Jan 11, 2027 | 5 more in 11 days · 3.2/week needed |
+| Live catalog | 72 drummers · 26 guitarists |
+| Audience · last 7 days | 1,828 users · 245 Google clicks |
+| Guitar target · 30 by Jan 11, 2027 | 4 more in 11 days · 2.5/week needed |
 | Gear reviews | No open review proposals |
-| Content research | Gear checks · 7 days · Drums 6 · Guitar 6 · 11 proposed · 1 skipped |
-| Development | 17 merged in 12h · 9 open PRs · 8 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
+| Content research | Gear checks · 7 days · Drums 7 · Guitar 7 · 13 proposed · 1 skipped |
+| Development | 21 merged in 12h · 2 open PRs · 9 active implementation requests · New pages paused · 14 drummer profiles and 6 band batches · 2 other requests on hold |
 | Dreaming · 7 days | 7 mornings · 7 ideas · 9 tested<br>1 trial started · 0 kept · 0 retired<br>5 active · 10 awaiting approval · next review 2027-01-04 |
 | Decisions | [10 founder items](https://github.com/ricardoparro/MetalDrummerGear/issues?q=is%3Aopen+label%3Ahuman-founder) |
 | Runner migration | 1/5 self-hosted · repo public · PR merger on Hopper · [Pilot and next steps](https://github.com/ricardoparro/MetalDrummerGear/blob/main/docs/runner-pilot.md) |
@@ -27,15 +27,15 @@ Lighthouse recheck 2026-12-15 13:51 UTC · homepage 60 → 78 · 0/6 slow · 0 r
 
 | Job | Result | Finished UTC | Pilot runner |
 |---|---|---|---|
-| PR merger | ok | 2026-12-31 07:56 | self-hosted |
-| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52922176421) | ok | 2026-12-31 07:30 | GitHub |
+| PR merger | ok | 2026-12-31 18:56 | self-hosted |
+| [Day implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/53006692186) | ok | 2026-12-31 17:16 | GitHub |
 | [Night implementation](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52891521127) | ok | 2026-12-31 03:17 | GitHub |
-| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52920246740) | ok | 2026-12-31 07:11 | GitHub |
-| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52913825032) | ok | 2026-12-31 06:15 | GitHub |
-| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52895255415) | ok | 2026-12-31 03:40 | — |
-| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52821580928) | ok | 2026-12-30 19:17 | — |
-| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52913095881) | ok | 2026-12-31 06:05 | — |
-| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52921528636) | ok | 2026-12-31 07:12 | — |
+| [SEO research](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52969321788) | ok | 2026-12-31 13:09 | GitHub |
+| [Editorial approval](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/53014043778) | ok | 2026-12-31 18:12 | GitHub |
+| [Gear reviews](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52992011432) | ok | 2026-12-31 15:38 | — |
+| [Search alerts](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/52930456671) | ok | 2026-12-31 08:21 | — |
+| [Deploy trigger](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/53004739904) | ok | 2026-12-31 17:03 | — |
+| [Watchdog](https://github.com/ricardoparro/MetalDrummerGear/actions/runs/53022241868) | ok | 2026-12-31 19:05 | — |
 
 The site checks sample homepage HTML and both catalogs. A deploy trigger only confirms the request. The job checks exclude Vercel newsletter delivery. The merger reports its result from Hopper when the hosted workflow is disabled. Other jobs use the runner labels on completed runs.
 
@@ -45,23 +45,23 @@ The site checks sample homepage HTML and both catalogs. A deploy trigger only co
 
 | Metric | Value |
 | --- | --- |
-| Open `ai-fix` issues | **30** |
-| Open `seo-proposal` issues | 35 |
+| Open `ai-fix` issues | **31** |
+| Open `seo-proposal` issues | 36 |
 | Open `human-founder` issues | 10 |
 | Open `broken-video` issues | 0 |
-| Open PRs | 9 |
-| PRs merged in window | **17** |
-| Issues closed in window | 17 |
-| Commits to `main` in window | 23 |
+| Open PRs | 2 |
+| PRs merged in window | **21** |
+| Issues closed in window | 20 |
+| Commits to `main` in window | 31 |
 
 ## 📈 Business metrics
 
 | Metric | Last 7d |
 | --- | --- |
-| Active users | **1,084** |
-| Sessions | 1,156 |
-| Page views | 1,415 |
-| Engagement rate | 34.86% |
+| Active users | **1,828** |
+| Sessions | 1,898 |
+| Page views | 2,204 |
+| Engagement rate | 23.81% |
 | GSC impressions | 19,776 |
 | GSC clicks | 245 |
 | GSC CTR | 1.24% |
@@ -85,10 +85,10 @@ Homepage selections • drums 4 • guitar 2
 
 | Metric | Value |
 | --- | --- |
-| Est. pageviews / mo | ~6,064 |
-| Est. ad revenue / mo | **~€18.19** |
-| Progress to €1000/mo | 1.8% |
-| Pageviews/mo needed for €1000 | ~333,333 (55× current) |
+| Est. pageviews / mo | ~9,446 |
+| Est. ad revenue / mo | **~€28.34** |
+| Progress to €1000/mo | 2.8% |
+| Pageviews/mo needed for €1000 | ~333,333 (35× current) |
 
 ## 🔬 Improvement loops — are the KPIs moving?
 
@@ -133,13 +133,25 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 
 | Workflow | Total | ✅ | ❌ |
 | --- | --- | --- | --- |
-| Check Sitemap Drift | 20 | 11 | 2 |
-| Check llms freshness | 20 | 12 | 1 |
-| Verify YouTube Videos | 19 | 11 | 1 |
-| Verify Data Modules | 19 | 11 | 1 |
-| Perf Budget Gate | 19 | 11 | 1 |
-| Check Vercel Bot Rewrites | 2 | 1 | 0 |
+| Perf Budget Gate | 16 | 12 | 2 |
+| Check llms freshness | 15 | 13 | 1 |
+| Verify YouTube Videos | 13 | 11 | 1 |
+| Verify Data Modules | 13 | 11 | 1 |
+| Check Sitemap Drift | 13 | 11 | 1 |
+| Check Vercel Bot Rewrites | 6 | 6 | 0 |
+| Verify API Modules | 6 | 5 | 1 |
+| Check Video SEO | 3 | 2 | 1 |
+| Health Check | 2 | 2 | 0 |
+| Roadie (Watcher + Implementer) | 2 | 2 | 0 |
+| Deploy to Production (batched) | 2 | 2 | 0 |
+| Newsletter signup regression tests | 2 | 2 | 0 |
 | Daily Digest | 1 | 0 | 0 |
+| Loop Watchdog | 1 | 1 | 0 |
+| Roadie Night Fleet | 1 | 0 | 0 |
+| SEO Agent | 1 | 0 | 0 |
+| CEO Agent | 1 | 1 | 0 |
+| X Agent | 1 | 1 | 0 |
+| Gear History Editor | 1 | 1 | 0 |
 
 ## 🧠 Today's CEO decisions
 
@@ -150,35 +162,35 @@ _No manual GSC Links check logged yet — see `.agents/seo/backlinks-manual-log.
 - 2026-12-31 00:25 — Nine evening merges checked clean; five Grammy/chart corrections and two parked fixes promoted; Dream
 - 2026-12-31 06:25 — Ten overnight merges checked clean; Kelliher guitar profile, five corrections and four sequenced fixe
 
-## 📦 Shipped to main (17)
+## 📦 Shipped to main (21)
 
-- #12331 fix: #12301 SEO: As the Palaces Burn article credits 'Machine (Mark Lewis)' at Audiohammer — produced by Devin Townsend; Machine is Gene Freeman (Blabbermouth, Louder, Wikipedia)
-- #12330 fix: #12258 SEO: A Matter of Life and Death article says UK #2 and Dance of Death says US #19 — No. 4 and No. 18 (Official Charts, Billboard, Wikipedia)
-- #12329 fix: #12272 SEO: Sorceress article says #1 in Sweden and Norway, #25 UK and Fascination Street — No. 7 / No. 8 / No. 11, No. 1 in Germany, recorded at Rockfield Studios (Official Charts, Sverigetopplistan, VG-lista, Blabbermouth, Wikipedia)
-- #12319 fix: #12305 fix: Systematic Chaos and Black Clouds & Silver Linings articles claim Grammy nominations for 'The Dark Eternal Night' and 'A Rite of Passage' — Dream Theater's first nomination was 2012; remove two invented quotes
-- #12318 fix: #12300 SEO: Lamb of God articles — 'Ghost Walking' dated 56th/2014, '512' counted as fourth nomination, Wrath at #3 — 55th/2013, fifth, and No. 2 (Recording Academy, Billboard, Wikipedia)
-- #12317 fix: #12295 SEO: Leviathan and Crack the Skye articles claim Grammy nominations Mastodon never received — first nomination was 'Colony of Birchmen', 2007 (Recording Academy, Wikipedia)
-- #12316 fix: #12299 SEO: Bad Magic article and two data files say 'Thunder & Lightning' won Motörhead's only Grammy — not nominated; the win was 'Whiplash', 2005 (Recording Academy, Wikipedia)
-- #12314 fix: #12257 SEO: Brave New World article says UK #1 and Germany #1 — UK No. 7; drop the Germany figure unless confirmed (Official Charts, Wikipedia)
-- #12315 fix: #12298 SEO: The Dusk in Us article and four other pages call Converge Grammy-nominated — not on any 2018 or 2019 nominee list (Recording Academy, Wikipedia)
-- #12313 fix: #12297 SEO: L'Enfant Sauvage article claims a 2013 Grammy nomination for Gojira; Fortitude dates 'Amazonia' to the 65th — not on the 2013 list, and 'Amazonia' was the 64th, 2022 (Recording Academy, Wikipedia)
-- #12312 fix: #12271 SEO: Pale Communion article says #1 Sweden / #3 Norway, Fascination Street and a Grammy submission — No. 3 / No. 5, Rockfield Studios, no source for the Grammy line (Sverigetopplistan, VG-lista, Blabbermouth, Wikipedia)
-- #12304 fix: #12286 fix: Redeemer of Souls and Firepower articles claim Grammy nominations for 'Halls of Valhalla' and 'Lightning Strike' — neither is on the nominee lists; Redeemer was produced by Mike Exeter and Glenn Tipton, not Andy Sneap
-- #12303 fix: #12287 fix: City of Evil and Nightmare articles claim Grammy nominations for 'Beast and the Harlot' and 'So Far Away' — Avenged Sevenfold is on neither nominee list
-- #12294 fix: #12274 SEO: We Are Not Your Kind article says Slipknot won a 2021 Grammy for 'Nero Forte' — Body Count won, Slipknot was not nominated; The End, So Far nomination was 'Hive Mind', not 'The Dying Song' (Recording Academy, Wikipedia)
-- #12293 fix: #12276 SEO: Brotherhood of the Snake article says 'The Pale King' was Grammy-nominated in 2017 — Testament is not on the nominee list (Recording Academy, Wikipedia)
-- _+2 more_
+- #12358 Serve original drummer portraits when a requested image size exceeds the source
+- #12357 Repair drummer profile links and document dated gear evidence
+- #12356 fix: #12340 [Drum review/frost] Early kit was Hellhammer's ex-Mayhem Pearl bought in 1993, not a Pearl Export
+- #12355 fix: #12327 SEO: Messengers article credits Jason Suecof at Audiohammer, Florida — Tue Madsen and August Burns Red, Franklin, Tennessee (Blabbermouth, Wikipedia)
+- #12354 fix: #12341 [Rig review/mark-morton] Add 2012 live rig: Jackson Dominions, two Mark IVs split FOH/stage, Stiletto cabs
+- #12353 fix: #12328 SEO: Fear Factory articles place Demanufacture at Indigo Ranch after 'scrapped Ross Robinson sessions' and credit Bill Gould on Obsolete — Bearsville; Mushroom/Armoury, Vancouver; Fulber and Reely (Louder, Wikipedia)
+- #12352 fix: #12323 SEO: All three Dark Angel articles credit Bill Metoyer at Track Record Studios — Randy Burns (Music Grinder), Michael Monarch (Space Station) and Terry Date (Front Page Recorders) (Wikipedia)
+- #12351 fix: #12325 SEO: Scenes from a Memory article lists David Prater as producer and Neil Kernon as engineer — produced by Petrucci and Portnoy, engineered by Doug Oberkircher (Wikipedia)
+- #12350 fix: #12302 SEO: Wrath article says Machine produced it at Sonic Ranch, Texas — Josh Wilbur, recorded in New York, Virginia and New Hampshire (Blabbermouth, Wikipedia)
+- #12349 fix: #12321 SEO: Remission article credits Fredrik Nordström at Studio Fredman, Gothenburg — produced by Matt Bayles and Mastodon at Zero Return, Red Lab and Exocet (Loudwire, Wikipedia)
+- #12339 fix: #12320 fix: Mario Duplantier kit article lists a Grammy nomination for "Fortitude" beside "Amazonia" — one nomination, the track (Wikipedia Grammy tables)
+- #12338 fix: #12308 SEO: Immutable and Koloss articles claim Grammy nominations Meshuggah never received — the band's one nomination is 'Clockworks', 60th, 2018, missing from The Violent Sleep of Reason article (Recording Academy, Wikipedia)
+- #12337 fix: #12311 SEO: The War Within article credits Peter Wichers at Zing Studios, #43, RIAA Gold and a 47th (2005) Grammy nomination — Zeuss at Planet Z, No. 20, no certification found, 48th (2006) (Blabbermouth, Billboard, Recording Academy, Wikipedia)
+- #12336 fix: #12306 [Guitar/bill-kelliher] ESP LTD Sparrowhawk profile — new guitar catalog entry
+- #12335 fix: #12310 SEO: Mike Mangini kit article lists 'The Count of Tuscany' as an A Dramatic Turn of Events track — it is on Black Clouds & Silver Linings (Portnoy); 'Grammy nominations' is one nomination (Wikipedia, Recording Academy)
+- _+6 more_
 
 ## 🔴 Needs attention
 
-- PR #12182 — fix: #12177 fix(schema): /bands MusicGroup JSON-LD emits non-date startDate/endDate for multi-stint and qualified periods (10 of 170 drummer-history rows) _(open 77h)_
-- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 140h)_
-- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 829h)_
-- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1387h)_
-- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3697h)_
-- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3793h)_
+- PR #12182 — fix: #12177 fix(schema): /bands MusicGroup JSON-LD emits non-date startDate/endDate for multi-stint and qualified periods (10 of 170 drummer-history rows) _(open 87h)_
+- 🧑 Issue #12114 — 🧑 Queue starving under the new-page freeze — decide what Roadie should work on next _(open 150h)_
+- 🧑 Issue #11173 — SEO: api/quotes-data.js + public/llms/quotes.md — entire /quotes feature (35 quotes, 12 drummers) carries unsourced, likely-fabricated attributed quotes _(open 840h)_
+- 🧑 Issue #10174 — 🧑 Decide: should check-llms-freshness self-heal via direct-to-main commits? (split 2/2 of #10162) _(open 1398h)_
+- 🧑 Issue #5141 — 🧑 Backlink outreach for the 4 shipped /studies pages — the one lever agents can't pull _(open 3708h)_
+- 🧑 Issue #5100 — 🧑 L2 recovery items #3/#4/#5 — need founder go (docs/seo-l2-l3-recovery.md) _(open 3804h)_
 
 ---
 
-_Next refresh: 19:00 UTC_
+_Next refresh: 08:00 UTC_
 _Source: `.agents/scripts/generate-digest.cjs` · History: `.agents/digest/history/`_

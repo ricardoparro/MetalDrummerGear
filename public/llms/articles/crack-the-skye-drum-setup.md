@@ -7,14 +7,14 @@
 **Band / Album:** Mastodon — *Crack the Skye* (2009)
 **Genre:** Progressive Sludge Metal
 **Label:** Reprise Records
-**Studio:** Doppler Studios, Atlanta, Georgia
+**Studio:** Southern Tracks, Atlanta, Georgia
 **Producer:** Brendan O'Brien
 
 ## Overview
 
 Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.
 
-The album was recorded at Doppler Studios in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.
+The album was recorded at Southern Tracks in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.
 
 What makes Dailor's performance on *Crack the Skye* extraordinary is not technical speed — though the playing is fiercely demanding — but melodic conception. Dailor approaches the kit as a melodic instrument. Tom patterns on tracks like "Oblivion" and the title track function as melodies rather than rhythmic punctuation, responding to guitar harmonics and vocal lines with musical intelligence. This is the [drummer as melodist](/techniques/polyrhythms) — a role almost no heavy music drummer had occupied before Dailor refined it into a compositional philosophy.
 
@@ -71,7 +71,7 @@ For the complete picture of Brann Dailor's gear across Mastodon's career, visit 
 
 ## Key Facts
 
-- Recorded at Doppler Studios, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)
+- Recorded at Southern Tracks, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)
 - Rolling Stone Top 100 Albums of the 2000s
 - Tama Starclassic Maple shells — natural finish, warm and resonant for melodic playing
 - Meinl Byzance cymbals — dark, complex, Turkish-forged bronze for musical atmosphere
@@ -105,7 +105,7 @@ A: On Crack the Skye (2009), Brann Dailor used a Tama Iron Cobra Power Glide dou
 
 **Q: Where was Crack the Skye recorded?**
 
-A: Crack the Skye was recorded at Doppler Studios in Atlanta, Georgia — Mastodon's home city. The album was produced by Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's large-room production philosophy and emphasis on natural ambience gave the drum sound a wide, dimensional quality that differed significantly from the denser, more compressed drum sounds on Mastodon's earlier albums. The Atlanta sessions took place in 2008 ahead of the March 2009 release.
+A: Crack the Skye was recorded at Southern Tracks in Atlanta, Georgia — Mastodon's home city. The album was produced by Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's large-room production philosophy and emphasis on natural ambience gave the drum sound a wide, dimensional quality that differed significantly from the denser, more compressed drum sounds on Mastodon's earlier albums. The Atlanta sessions took place in 2008 ahead of the March 2009 release.
 
 ## Related Articles
 

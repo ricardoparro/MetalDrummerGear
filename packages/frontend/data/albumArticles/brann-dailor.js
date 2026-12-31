@@ -758,7 +758,7 @@ export const articles = {
     "ogImage": "/images/albums/leviathan-drums.webp",
     "intro": {
       "title": "The Whale That Made Mastodon: Brann Dailor on Leviathan",
-      "content": "Released on August 31, 2004 on Relapse Records, Mastodon's *Leviathan* is the Moby-Dick concept album that transformed the Atlanta four-piece from underground sludge metal upstarts into one of the most critically celebrated heavy bands of their generation. Built around Herman Melville's whaling epic — with each track corresponding to a chapter or theme from the novel — *Leviathan* topped numerous year-end lists, including *Revolver* magazine's Album of the Year. It is the record that announced Mastodon as a band of genuine compositional ambition, and the record on which [Brann Dailor](/drummer/brann-dailor) became one of metal's most talked-about drummers.\n\nRecorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock — *Leviathan* was produced by Matt Bayles, the engineer-producer who had worked with Isis, Pearl Jam, and Botch. (Note: this Seattle setting is what differentiates *Leviathan* from Mastodon's later Brendan O'Brien collaborations at Doppler Studios in Atlanta — those came with [Crack the Skye](/articles/crack-the-skye-drum-setup) in 2009.) Bayles brought a post-metal sensibility to the sessions: dense, layered, but always musically intelligible. The drum sound he captured on *Leviathan* is among the great document-style metal drum recordings of the 2000s — physical, present, and unmistakably the sound of a live band tracking with conviction.\n\nWhat makes Dailor's performance on *Leviathan* extraordinary is not technical extremity — though the playing is fierce — but the sheer density of musical ideas per minute. Trained in jazz from his Rochester childhood, Dailor brought a fills-as-lead-instrument approach that almost no metal drummer had attempted at this scale. The opening seconds of \"Blood and Thunder\" feature a cascading tom phrase that functions as a melodic statement rather than a rhythmic count-in. Across the album, his fills weave between the riffs as a third melodic voice alongside Brent Hinds' and Bill Kelliher's guitars, a compositional role that would deepen across [Blood Mountain](/articles/blood-mountain-drum-setup) (2006) and reach its full expression on [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009).\n\nThe gear Dailor used on *Leviathan* sits at the centre of this story. The Tama Starclassic Bubinga kit — six-ply African bubinga shells with the dense, focused fundamental that bubinga is prized for — provided the heavy, articulate canvas on which his melodic tom work could register. Dailor signed with Meinl for cymbals in 2004 — the same year *Leviathan* was released — and the dark, complex tones of his Meinl setup gave the album its top end. Tama Iron Cobra pedals drove a double-kick configuration with the double 22\"x18\" bass drums that anchored the album's most intense passages, from the gallop of \"Iron Tusk\" to the relentless closing minutes of \"Hearts Alive.\"\n\nThis article breaks down every piece of gear Dailor used during the *Leviathan* sessions — the kit, the snare, the cymbals, the hardware — and how each choice shaped the sound that turned a sludge metal concept record about a whale into one of the defining metal albums of the 2000s.",
+      "content": "Released on August 31, 2004 on Relapse Records, Mastodon's *Leviathan* is the Moby-Dick concept album that transformed the Atlanta four-piece from underground sludge metal upstarts into one of the most critically celebrated heavy bands of their generation. Built around Herman Melville's whaling epic — with each track corresponding to a chapter or theme from the novel — *Leviathan* topped numerous year-end lists, including *Revolver* magazine's Album of the Year. It is the record that announced Mastodon as a band of genuine compositional ambition, and the record on which [Brann Dailor](/drummer/brann-dailor) became one of metal's most talked-about drummers.\n\nRecorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock — *Leviathan* was produced by Matt Bayles, the engineer-producer who had worked with Isis, Pearl Jam, and Botch. (Note: this Seattle setting is what differentiates *Leviathan* from Mastodon's later Brendan O'Brien collaborations at Southern Tracks in Atlanta — those came with [Crack the Skye](/articles/crack-the-skye-drum-setup) in 2009.) Bayles brought a post-metal sensibility to the sessions: dense, layered, but always musically intelligible. The drum sound he captured on *Leviathan* is among the great document-style metal drum recordings of the 2000s — physical, present, and unmistakably the sound of a live band tracking with conviction.\n\nWhat makes Dailor's performance on *Leviathan* extraordinary is not technical extremity — though the playing is fierce — but the sheer density of musical ideas per minute. Trained in jazz from his Rochester childhood, Dailor brought a fills-as-lead-instrument approach that almost no metal drummer had attempted at this scale. The opening seconds of \"Blood and Thunder\" feature a cascading tom phrase that functions as a melodic statement rather than a rhythmic count-in. Across the album, his fills weave between the riffs as a third melodic voice alongside Brent Hinds' and Bill Kelliher's guitars, a compositional role that would deepen across [Blood Mountain](/articles/blood-mountain-drum-setup) (2006) and reach its full expression on [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009).\n\nThe gear Dailor used on *Leviathan* sits at the centre of this story. The Tama Starclassic Bubinga kit — six-ply African bubinga shells with the dense, focused fundamental that bubinga is prized for — provided the heavy, articulate canvas on which his melodic tom work could register. Dailor signed with Meinl for cymbals in 2004 — the same year *Leviathan* was released — and the dark, complex tones of his Meinl setup gave the album its top end. Tama Iron Cobra pedals drove a double-kick configuration with the double 22\"x18\" bass drums that anchored the album's most intense passages, from the gallop of \"Iron Tusk\" to the relentless closing minutes of \"Hearts Alive.\"\n\nThis article breaks down every piece of gear Dailor used during the *Leviathan* sessions — the kit, the snare, the cymbals, the hardware — and how each choice shaped the sound that turned a sludge metal concept record about a whale into one of the defining metal albums of the 2000s.",
       "keyPoints": [
         "Released August 31, 2004 on Relapse Records — Moby-Dick concept album",
         "Recorded at Studio Litho, Seattle — produced by Matt Bayles (Isis, Botch, Pearl Jam)",
@@ -961,7 +961,7 @@ export const articles = {
       },
       {
         "question": "Where was Leviathan recorded?",
-        "answer": "Leviathan was recorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock. The album was produced by Matt Bayles, the engineer-producer who had previously worked with Isis on Oceanic (2002), Botch on We Are the Romans (1999), and engineered for Pearl Jam. Note that Leviathan was NOT recorded at Doppler Studios in Atlanta — that was Crack the Skye (2009) five years later, with producer Brendan O'Brien. The Studio Litho sessions and Bayles' post-metal recording sensibility gave Leviathan its dimensional, physically present drum sound that differs significantly from the dryer, denser Mastodon records that came before and the more atmospheric records that came after."
+        "answer": "Leviathan was recorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock. The album was produced by Matt Bayles, the engineer-producer who had previously worked with Isis on Oceanic (2002), Botch on We Are the Romans (1999), and engineered for Pearl Jam. Note that Leviathan was NOT recorded at Southern Tracks in Atlanta — that was Crack the Skye (2009) five years later, with producer Brendan O'Brien. The Studio Litho sessions and Bayles' post-metal recording sensibility gave Leviathan its dimensional, physically present drum sound that differs significantly from the dryer, denser Mastodon records that came before and the more atmospheric records that came after."
       }
     ],
     "videos": [],
@@ -1001,7 +1001,7 @@ export const articles = {
     "year": 2009,
     "genre": "Progressive Sludge Metal",
     "label": "Reprise Records",
-    "studio": "Doppler Studios, Atlanta, Georgia",
+    "studio": "Southern Tracks, Atlanta, Georgia",
     "producer": "Brendan O'Brien",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
@@ -1024,9 +1024,9 @@ export const articles = {
     "ogImage": "/images/albums/crack-the-skye-drums.webp",
     "intro": {
       "title": "The Drummer as Melodist: Brann Dailor's Finest Hour",
-      "content": "Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.\n\nThe album was recorded at Doppler Studios in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.\n\nWhat makes Dailor's performance on *Crack the Skye* extraordinary is not technical speed — though the playing is fiercely demanding — but melodic conception. Dailor approaches the kit as a melodic instrument. Tom patterns on tracks like \"Oblivion\" and the title track function as melodies rather than rhythmic punctuation, responding to guitar harmonics and vocal lines with musical intelligence. This is the [drummer as melodist](/techniques/polyrhythms) — a role almost no heavy music drummer had occupied before Dailor refined it into a compositional philosophy.\n\nThis article breaks down every piece of gear Dailor used during the *Crack the Skye* sessions: the Tama Starclassic Maple kit that provided his melodic canvas, the Meinl Byzance cymbals that coloured the album's atmospheric passages, and the Tama Iron Cobra Power Glide double pedal that drove the album's most complex rhythmic architecture.",
+      "content": "Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.\n\nThe album was recorded at Southern Tracks in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.\n\nWhat makes Dailor's performance on *Crack the Skye* extraordinary is not technical speed — though the playing is fiercely demanding — but melodic conception. Dailor approaches the kit as a melodic instrument. Tom patterns on tracks like \"Oblivion\" and the title track function as melodies rather than rhythmic punctuation, responding to guitar harmonics and vocal lines with musical intelligence. This is the [drummer as melodist](/techniques/polyrhythms) — a role almost no heavy music drummer had occupied before Dailor refined it into a compositional philosophy.\n\nThis article breaks down every piece of gear Dailor used during the *Crack the Skye* sessions: the Tama Starclassic Maple kit that provided his melodic canvas, the Meinl Byzance cymbals that coloured the album's atmospheric passages, and the Tama Iron Cobra Power Glide double pedal that drove the album's most complex rhythmic architecture.",
       "keyPoints": [
-        "Recorded at Doppler Studios, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)",
+        "Recorded at Southern Tracks, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)",
         "Rolling Stone Top 100 Albums of the 2000s",
         "Tama Starclassic Maple shells — natural finish, warm and resonant for melodic playing",
         "Meinl Byzance cymbals — dark, complex, Turkish-forged bronze for musical atmosphere",
@@ -1150,9 +1150,8 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Brendan O'Brien and the Sound of Crack the Skye",
-      "content": "Recording the drums for *Crack the Skye* at Doppler Studios in Atlanta was a deliberate step away from the dense, layered approach of earlier Mastodon records. Brendan O'Brien — whose engineering and production credits include Pearl Jam's *Ten*, Soundgarden's *Superunknown*, and AC/DC's *Black Ice* — brought a large-room sensibility to the sessions that opened up Dailor's kit sound considerably.\n\n**Studio Environment:**\nDoppler Studios' live room provided natural ambience and dimensional acoustic space. Unlike the tightly controlled drum sounds of djent-era metal production, O'Brien allowed room reflections to contribute to the drum sound — adding depth and a sense of physical space that suited the album's cosmic conceptual framework.\n\n**Microphone Philosophy:**\nO'Brien's approach favoured quality over quantity. Rather than the dense multi-microphone setups common in extreme metal production, the *Crack the Skye* drum sound was built around well-placed microphones with careful attention to phase relationships. The result was a drum sound that felt wide and three-dimensional — reflecting the album's themes of space and astral travel.\n\n**Performance Approach:**\nMany of *Crack the Skye*'s drum tracks were recorded with significant portions of the song performed from start to finish rather than section-by-section. This approach preserved the natural dynamic arc of Dailor's performance — the sense of building energy, the breathing quality of atmospheric passages — that would have been difficult to assemble from assembled fragments.\n\n**The Polyrhythmic Challenge:**\nThe title track's 7-over-4 passages required multiple takes to capture the rhythmic precision while maintaining musical feel. O'Brien's experience with technically demanding rock recording gave him the patience to work through these sections without pressuring Dailor to simplify the patterns.",
+      "content": "Recording the drums for *Crack the Skye* at Southern Tracks in Atlanta was a deliberate step away from the dense, layered approach of earlier Mastodon records. Brendan O'Brien — whose engineering and production credits include Pearl Jam's *Ten*, Soundgarden's *Superunknown*, and AC/DC's *Black Ice* — brought a large-room sensibility to the sessions that opened up Dailor's kit sound considerably.\n\n**Microphone Philosophy:**\nO'Brien's approach favoured quality over quantity. Rather than the dense multi-microphone setups common in extreme metal production, the *Crack the Skye* drum sound was built around well-placed microphones with careful attention to phase relationships. The result was a drum sound that felt wide and three-dimensional — reflecting the album's themes of space and astral travel.\n\n**Performance Approach:**\nMany of *Crack the Skye*'s drum tracks were recorded with significant portions of the song performed from start to finish rather than section-by-section. This approach preserved the natural dynamic arc of Dailor's performance — the sense of building energy, the breathing quality of atmospheric passages — that would have been difficult to assemble from assembled fragments.\n\n**The Polyrhythmic Challenge:**\nThe title track's 7-over-4 passages required multiple takes to capture the rhythmic precision while maintaining musical feel. O'Brien's experience with technically demanding rock recording gave him the patience to work through these sections without pressuring Dailor to simplify the patterns.",
       "keyTechniques": [
-        "Large-room ambience at Doppler Studios for dimensional drum sound",
         "Full-song takes preserved natural performance dynamics",
         "O'Brien's rock production sensibility opened up the sound vs. previous Mastodon records",
         "7-over-4 polyrhythm passages required careful mic placement for rhythmic clarity"
@@ -1258,7 +1257,7 @@ export const articles = {
       },
       {
         "question": "Where was Crack the Skye recorded?",
-        "answer": "Crack the Skye was recorded at Doppler Studios in Atlanta, Georgia — Mastodon's home city. The album was produced by Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's large-room production philosophy and emphasis on natural ambience gave the drum sound a wide, dimensional quality that differed significantly from the denser, more compressed drum sounds on Mastodon's earlier albums. The Atlanta sessions took place in 2008 ahead of the March 2009 release."
+        "answer": "Crack the Skye was recorded at Southern Tracks in Atlanta, Georgia — Mastodon's home city. The album was produced by Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's large-room production philosophy and emphasis on natural ambience gave the drum sound a wide, dimensional quality that differed significantly from the denser, more compressed drum sounds on Mastodon's earlier albums. The Atlanta sessions took place in 2008 ahead of the March 2009 release."
       }
     ],
     "conclusion": {
@@ -1421,7 +1420,7 @@ export const articles = {
               "name": "Where was Crack the Skye recorded?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Crack the Skye was recorded at Doppler Studios in Atlanta, Georgia, produced by Brendan O'Brien. The album was released on March 24, 2009 on Reprise Records."
+                "text": "Crack the Skye was recorded at Southern Tracks in Atlanta, Georgia — Mastodon's home city. The album was produced by Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's large-room production philosophy and emphasis on natural ambience gave the drum sound a wide, dimensional quality that differed significantly from the denser, more compressed drum sounds on Mastodon's earlier albums. The Atlanta sessions took place in 2008 ahead of the March 2009 release."
               }
             }
           ]
@@ -1891,11 +1890,11 @@ export const articles = {
     "year": 2014,
     "genre": "Progressive Sludge Metal / Hard Rock",
     "label": "Reprise Records",
-    "studio": "Doppler Studios, Atlanta, Georgia",
+    "studio": "Rock Falcon Studio, Franklin, Tennessee",
     "producer": "Nick Raskulinecz",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "What Drums Did Brann Dailor Use on Once More 'Round the Sun?",
     "description": "Explore the drum kit Brann Dailor played on Mastodon's Once More 'Round the Sun (2014) — the Billboard #6 album featuring High Road. Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, and Brann's signature half-time groove approach.",
@@ -1918,7 +1917,7 @@ export const articles = {
       "keyPoints": [
         "Debuted at #6 on the Billboard 200 — Mastodon's highest-charting album at time of release",
         "\"High Road\" is Mastodon's most-streamed track on streaming platforms",
-        "Produced by Nick Raskulinecz (Rush, Foo Fighters, Alice in Chains) at Doppler Studios, Atlanta",
+        "Produced by Nick Raskulinecz (Rush, Foo Fighters, Alice in Chains) at Rock Falcon Studio, Franklin, Tennessee",
         "Brann's half-time groove approach reaches its most refined expression across the album",
         "Tama Starclassic Maple kit continued from The Hunter era, single-kick configuration",
         "Meinl Byzance cymbal palette carried forward, bridging to the Emperor of Sand era",
@@ -2048,7 +2047,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Recording Once More 'Round the Sun: Nick Raskulinecz and the Open Groove Sound",
-      "content": "Recording *Once More 'Round the Sun* with Nick Raskulinecz at Doppler Studios marked a return to a more natural, open drum production approach after Mike Elizondo's tightly defined sound on [The Hunter](/articles/the-hunter-drum-setup). Raskulinecz — whose credits include Rush's *Snakes & Arrows*, Foo Fighters' *Wasting Light*, and Alice in Chains' *Black Gives Way to Blue* — favoured a fuller, more ambient drum sound with clear definition and natural room character.\n\n**Production Philosophy:**\nRaskulinecz worked to capture the full acoustic character of Dailor's Tama Starclassic Maple kit rather than squeezing it into a maximally punchy production template. The kick drum has more natural body than on *The Hunter*; the snare's 6.5\" depth registers with warmth and room presence; the Byzance cymbals bloom with the atmospheric complexity Dailor's playing demands. The result is a drum sound that feels like a natural extension of the half-time grooves — spacious, authoritative, and musically breathing.\n\n**Half-Time Architecture:**\nDailor's half-time groove approach was the defining structural technique across *Once More 'Round the Sun*. In half-time, the kick and snare pattern occupies half the metric real estate of a conventional groove — which paradoxically creates more rhythmic presence per note, not less. \"High Road,\" \"Asleep in the Deep,\" and \"Chimes at Midnight\" all demonstrate this: the groove feels enormous because each element has room to breathe. Raskulinecz's production gave the drum sound the space that half-time architecture requires.\n\n**Vocal Integration:**\n*Once More 'Round the Sun* required Dailor to sing more extensively than any previous Mastodon album while executing technically demanding drum performances. The recording process — tracking drums and vocals, then overdubbing — allowed him to focus on the drumming for tracking. But the live performance of this material required a physical setup that minimised effort and maximised dynamic control so that vocal phrases could be delivered cleanly between drum parts.",
+      "content": "Recording *Once More 'Round the Sun* with Nick Raskulinecz at Rock Falcon Studio in Franklin, Tennessee marked a return to a more natural, open drum production approach after Mike Elizondo's tightly defined sound on [The Hunter](/articles/the-hunter-drum-setup). Raskulinecz — whose credits include Rush's *Snakes & Arrows*, Foo Fighters' *Wasting Light*, and Alice in Chains' *Black Gives Way to Blue* — favoured a fuller, more ambient drum sound with clear definition and natural room character.\n\n**Production Philosophy:**\nRaskulinecz worked to capture the full acoustic character of Dailor's Tama Starclassic Maple kit rather than squeezing it into a maximally punchy production template. The kick drum has more natural body than on *The Hunter*; the snare's 6.5\" depth registers with warmth and room presence; the Byzance cymbals bloom with the atmospheric complexity Dailor's playing demands. The result is a drum sound that feels like a natural extension of the half-time grooves — spacious, authoritative, and musically breathing.\n\n**Half-Time Architecture:**\nDailor's half-time groove approach was the defining structural technique across *Once More 'Round the Sun*. In half-time, the kick and snare pattern occupies half the metric real estate of a conventional groove — which paradoxically creates more rhythmic presence per note, not less. \"High Road,\" \"Asleep in the Deep,\" and \"Chimes at Midnight\" all demonstrate this: the groove feels enormous because each element has room to breathe. Raskulinecz's production gave the drum sound the space that half-time architecture requires.\n\n**Vocal Integration:**\n*Once More 'Round the Sun* required Dailor to sing more extensively than any previous Mastodon album while executing technically demanding drum performances. The recording process — tracking drums and vocals, then overdubbing — allowed him to focus on the drumming for tracking. But the live performance of this material required a physical setup that minimised effort and maximised dynamic control so that vocal phrases could be delivered cleanly between drum parts.",
       "keyTechniques": [
         "Raskulinecz's open, natural production approach — room presence and ambient character vs Elizondo's punchy definition",
         "Half-time groove architecture — kick and snare placement creating space and maximum groove authority",
@@ -2153,7 +2152,7 @@ export const articles = {
       },
       {
         "question": "Who produced Once More 'Round the Sun by Mastodon?",
-        "answer": "Once More 'Round the Sun (2014) was produced by Nick Raskulinecz, known for his work with Rush (Snakes and Arrows), Foo Fighters (Wasting Light), and Alice in Chains (Black Gives Way to Blue). Raskulinecz brought a more open, naturally ambient drum production approach compared to the tightly defined sound Mike Elizondo had created on The Hunter (2011). The sessions were recorded at Doppler Studios in Atlanta, Georgia."
+        "answer": "Once More 'Round the Sun (2014) was produced by Nick Raskulinecz, known for his work with Rush (Snakes and Arrows), Foo Fighters (Wasting Light), and Alice in Chains (Black Gives Way to Blue). Raskulinecz brought a more open, naturally ambient drum production approach compared to the tightly defined sound Mike Elizondo had created on The Hunter (2011). The sessions were recorded at Rock Falcon Studio in Franklin, Tennessee."
       },
       {
         "question": "What is Mastodon's most streamed song?",
@@ -2196,7 +2195,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-27",
-          "dateModified": "2026-06-27"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "BreadcrumbList",
@@ -2315,7 +2314,7 @@ export const articles = {
               "name": "Who produced Once More 'Round the Sun by Mastodon?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Once More 'Round the Sun was produced by Nick Raskulinecz, recorded at Doppler Studios in Atlanta, Georgia. Raskulinecz is known for working with Rush, Foo Fighters, and Alice in Chains, and brought a more open, naturally ambient drum sound compared to The Hunter's tightly defined production."
+                "text": "Once More 'Round the Sun (2014) was produced by Nick Raskulinecz, known for his work with Rush (Snakes and Arrows), Foo Fighters (Wasting Light), and Alice in Chains (Black Gives Way to Blue). Raskulinecz brought a more open, naturally ambient drum production approach compared to the tightly defined sound Mike Elizondo had created on The Hunter (2011). The sessions were recorded at Rock Falcon Studio in Franklin, Tennessee."
               }
             }
           ]
@@ -2333,11 +2332,11 @@ export const articles = {
     "year": 2017,
     "genre": "Progressive Sludge Metal",
     "label": "Reprise Records",
-    "studio": "Doppler Studios, Atlanta, Georgia",
+    "studio": "The Quarry Recording, Kennesaw, Georgia; Henson Recording Studios, Los Angeles",
     "producer": "Brendan O'Brien",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Emperor of Sand Drum Setup: Brann Dailor's Grammy-Winning Kit on Mastodon's 2017 Masterpiece",
     "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-winning Emperor of Sand (2017). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Iron Cobra single pedal, and the melodic single-kick approach behind progressive metal's most emotionally resonant album.",
@@ -2635,7 +2634,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "BreadcrumbList",
@@ -2795,12 +2794,12 @@ export const articles = {
     "relatedDrummerSlug": "brann-dailor",
     "year": 2006,
     "genre": "Progressive Sludge Metal",
-    "label": "Atlantic Records",
-    "studio": "Doppler Studios, Atlanta, Georgia",
+    "label": "Reprise Records",
+    "studio": "Studio Litho and other Seattle studios, Washington",
     "producer": "Matt Bayles",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Blood Mountain Drum Setup: Brann Dailor's Gear on Mastodon's Breakthrough",
     "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's mainstream breakthrough Blood Mountain (2006). Full breakdown of the Tama Starclassic Maple kit, Zildjian cymbals, Tama Iron Cobra Power Glide double pedal, and the fills-as-lead-instrument approach behind one of progressive metal's most inventive drummers.",
@@ -2811,16 +2810,16 @@ export const articles = {
       "brann dailor tama drums",
       "brann dailor zildjian",
       "blood mountain drum setup",
-      "mastodon atlantic records drums",
+      "mastodon reprise records drums",
       "brann dailor fills"
     ],
     "ogImage": "/images/albums/blood-mountain-drums.webp",
     "intro": {
       "title": "Fills as Lead Instrument: Brann Dailor's Mainstream Breakthrough",
-      "content": "Released on October 3, 2006, Mastodon's *Blood Mountain* was the album that introduced [Brann Dailor](/drummer/brann-dailor)'s melodic drumming philosophy to a mainstream audience. The band's first record for Atlantic Records debuted at #28 on the US Billboard 200 — a commercial breakthrough for a band that had built its reputation on the underground metal circuit. The album arrived as a creative step forward from the rawer, more abrasive *Leviathan* (2004), with Dailor's fills becoming more prominent, more melodic, and more obviously central to Mastodon's compositional identity.\n\n*Blood Mountain* is a concept album built around creature mythology — a man's journey up a mountain, encountering fantastical beings and forces at each stage. The narrative ambition matched the musical ambition: Brann's drumming on this record functions not as rhythmic support but as a melodic narrator, his fills weaving through the music like an additional voice commenting on the story's progression. This approach — fills as lead instrument — would reach its peak refinement on [Crack the Skye](/articles/crack-the-skye-drum-setup) three years later, but *Blood Mountain* is where the philosophy became unmistakable.\n\nThe album was produced by Matt Bayles, whose previous work with Mastodon on *Leviathan* gave him deep familiarity with Dailor's playing style and its demands on the recording process. Where *Leviathan* emphasised density and aggression, Bayles and Mastodon used *Blood Mountain* to bring melodic clarity to the drum sound — allowing Dailor's tom melodies and complex fills to sit higher in the mix than they had on any previous Mastodon record. The result is an album where the drumming is as much a focal point as the guitars.\n\nThis article breaks down every piece of gear Dailor used during the *Blood Mountain* sessions: the Tama Starclassic Maple kit that gave his fills their warm, resonant voice, the Zildjian cymbals that defined this specific chapter of his career, and the Tama Iron Cobra Power Glide double pedal that drove the album's rhythmically complex foundation.",
+      "content": "Released on September 12, 2006, Mastodon's *Blood Mountain* was the album that introduced [Brann Dailor](/drummer/brann-dailor)'s melodic drumming philosophy to a mainstream audience. The band's major-label debut, on Reprise Records, was a commercial breakthrough for a band that had built its reputation on the underground metal circuit. The album arrived as a creative step forward from the rawer, more abrasive *Leviathan* (2004), with Dailor's fills becoming more prominent, more melodic, and more obviously central to Mastodon's compositional identity.\n\n*Blood Mountain* is a concept album built around creature mythology — a man's journey up a mountain, encountering fantastical beings and forces at each stage. The narrative ambition matched the musical ambition: Brann's drumming on this record functions not as rhythmic support but as a melodic narrator, his fills weaving through the music like an additional voice commenting on the story's progression. This approach — fills as lead instrument — would reach its peak refinement on [Crack the Skye](/articles/crack-the-skye-drum-setup) three years later, but *Blood Mountain* is where the philosophy became unmistakable.\n\nThe album was produced by Matt Bayles, whose previous work with Mastodon on *Leviathan* gave him deep familiarity with Dailor's playing style and its demands on the recording process. Where *Leviathan* emphasised density and aggression, Bayles and Mastodon used *Blood Mountain* to bring melodic clarity to the drum sound — allowing Dailor's tom melodies and complex fills to sit higher in the mix than they had on any previous Mastodon record. The result is an album where the drumming is as much a focal point as the guitars.\n\nThis article breaks down every piece of gear Dailor used during the *Blood Mountain* sessions: the Tama Starclassic Maple kit that gave his fills their warm, resonant voice, the Zildjian cymbals that defined this specific chapter of his career, and the Tama Iron Cobra Power Glide double pedal that drove the album's rhythmically complex foundation.",
       "keyPoints": [
-        "Recorded at Doppler Studios, Atlanta with producer Matt Bayles",
-        "Mastodon's Atlantic Records debut — US Billboard 200 #28, mainstream breakthrough",
+        "Recorded in Seattle, Washington with producer Matt Bayles",
+        "Mastodon's major-label debut, on Reprise Records — mainstream breakthrough",
         "Tama Starclassic Maple shells — warm resonance for fills-as-melody approach",
         "Zildjian cymbals — bright, cutting top-end that defined Brann's pre-Meinl era",
         "Tama Iron Cobra Power Glide double pedal — foundation for the album's complex rhythmic architecture",
@@ -2902,7 +2901,7 @@ export const articles = {
           "notes": "Aggressive accent cymbal for the album's heavier transitions"
         }
       ],
-      "description": "Brann Dailor's Zildjian cymbal setup on *Blood Mountain* reflects the sonic priorities of this specific era in his career. Where later Mastodon records would see him move toward the darker, more complex tones of Meinl Byzance — a change most audible on [Crack the Skye](/articles/crack-the-skye-drum-setup) — the Zildjian A and K series cymbals on *Blood Mountain* bring brightness, attack, and cutting power to a record that needed to assert itself on Atlantic Records' mainstream rock radio landscape.\n\nThe Zildjian A Series hi-hats provide a clear, responsive top-end that sits well in dense, multi-layered arrangements. Where the album's guitar tones are thick and saturated, the bright Zildjian hi-hats cut through with definition, marking Dailor's intricate patterns without competing with the frequency range of the guitars.\n\nThe crashes are fast and articulate — Zildjian's A Series medium-thin cymbals respond quickly and decay cleanly, suiting the album's tempo and the band's tendency to crash on strong beats without letting the cymbal sustain wash over the following measure. The 22\" A Medium Ride provides defined bell response for riding passages, and its clear bow tone marks time through even the densest arrangements.\n\nThis Zildjian setup represents Dailor's pre-Meinl era — a period where his cymbal choice emphasised attack and clarity. The eventual transition to Meinl Byzance's darker, more atmospheric character would parallel Mastodon's compositional evolution toward the richer, more layered sound of *Crack the Skye*.",
+      "description": "Brann Dailor's Zildjian cymbal setup on *Blood Mountain* reflects the sonic priorities of this specific era in his career. Where later Mastodon records would see him move toward the darker, more complex tones of Meinl Byzance — a change most audible on [Crack the Skye](/articles/crack-the-skye-drum-setup) — the Zildjian A and K series cymbals on *Blood Mountain* bring brightness, attack, and cutting power to a record that needed to assert itself on the mainstream rock radio landscape.\n\nThe Zildjian A Series hi-hats provide a clear, responsive top-end that sits well in dense, multi-layered arrangements. Where the album's guitar tones are thick and saturated, the bright Zildjian hi-hats cut through with definition, marking Dailor's intricate patterns without competing with the frequency range of the guitars.\n\nThe crashes are fast and articulate — Zildjian's A Series medium-thin cymbals respond quickly and decay cleanly, suiting the album's tempo and the band's tendency to crash on strong beats without letting the cymbal sustain wash over the following measure. The 22\" A Medium Ride provides defined bell response for riding passages, and its clear bow tone marks time through even the densest arrangements.\n\nThis Zildjian setup represents Dailor's pre-Meinl era — a period where his cymbal choice emphasised attack and clarity. The eventual transition to Meinl Byzance's darker, more atmospheric character would parallel Mastodon's compositional evolution toward the richer, more layered sound of *Crack the Skye*.",
       "estimatedValue": "$1,200–2,000 (Zildjian A Series setup)"
     },
     "hardware": {
@@ -2993,7 +2992,7 @@ export const articles = {
       },
       {
         "question": "What makes Brann Dailor's drumming unique on Blood Mountain?",
-        "answer": "On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Rather than using fills as rhythmic transitions between groove sections, Dailor constructs fills as melodic phrases — tom patterns with harmonic intention that comment on the song's structure. The Tama Starclassic Maple shells give these fills musical pitch and warmth. Blood Mountain was Mastodon's Atlantic Records debut and the album where this compositional approach became unmistakable to a wider listening public."
+        "answer": "On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Rather than using fills as rhythmic transitions between groove sections, Dailor constructs fills as melodic phrases — tom patterns with harmonic intention that comment on the song's structure. The Tama Starclassic Maple shells give these fills musical pitch and warmth. Blood Mountain was Mastodon's major-label debut, on Reprise Records, and the album where this compositional approach became unmistakable to a wider listening public."
       },
       {
         "question": "What double pedal does Brann Dailor use on Blood Mountain?",
@@ -3001,7 +3000,7 @@ export const articles = {
       },
       {
         "question": "Where was Blood Mountain recorded?",
-        "answer": "Blood Mountain was recorded at Doppler Studios in Atlanta, Georgia, and produced by Matt Bayles, who also produced Mastodon's previous album Leviathan (2004). The album was released on October 3, 2006 on Atlantic Records in the United States, debuting at number 28 on the US Billboard 200 — Mastodon's mainstream commercial breakthrough."
+        "answer": "Blood Mountain was recorded in Seattle, Washington — at Studio Litho and other Seattle studios — and produced by Matt Bayles, who also produced Mastodon's previous album Leviathan (2004). The album was released on September 12, 2006 on Reprise Records in the United States — Mastodon's major-label debut."
       }
     ],
     "conclusion": {
@@ -3032,7 +3031,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "BreadcrumbList",
@@ -3064,11 +3063,11 @@ export const articles = {
             "@type": "MusicGroup",
             "name": "Mastodon"
           },
-          "datePublished": "2006-10-03",
+          "datePublished": "2006-09-12",
           "genre": "Progressive Sludge Metal",
           "recordLabel": {
             "@type": "Organization",
-            "name": "Atlantic Records"
+            "name": "Reprise Records"
           },
           "track": [
             {
@@ -3147,7 +3146,7 @@ export const articles = {
               "name": "What makes Brann Dailor's drumming unique on Blood Mountain?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Tom patterns function as melodic phrases with harmonic intention — commenting on the song's narrative structure rather than simply marking rhythmic transitions. Blood Mountain was Mastodon's Atlantic Records debut and the album that made this compositional approach unmistakable to a wider audience."
+                "text": "On Blood Mountain, Brann Dailor established his 'fills as lead instrument' philosophy for a mainstream audience. Rather than using fills as rhythmic transitions between groove sections, Dailor constructs fills as melodic phrases — tom patterns with harmonic intention that comment on the song's structure. The Tama Starclassic Maple shells give these fills musical pitch and warmth. Blood Mountain was Mastodon's major-label debut, on Reprise Records, and the album where this compositional approach became unmistakable to a wider listening public."
               }
             },
             {
@@ -3163,7 +3162,7 @@ export const articles = {
               "name": "Where was Blood Mountain recorded?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Blood Mountain was recorded at Doppler Studios in Atlanta, Georgia, produced by Matt Bayles. Released October 3, 2006 on Atlantic Records, the album debuted at number 28 on the US Billboard 200 — Mastodon's mainstream commercial breakthrough."
+                "text": "Blood Mountain was recorded in Seattle, Washington — at Studio Litho and other Seattle studios — and produced by Matt Bayles, who also produced Mastodon's previous album Leviathan (2004). The album was released on September 12, 2006 on Reprise Records in the United States — Mastodon's major-label debut."
               }
             }
           ]
@@ -3563,7 +3562,7 @@ export const articles = {
     "year": 2021,
     "genre": "Progressive Sludge Metal",
     "label": "Reprise Records",
-    "studio": "Doppler Studios, Atlanta, Georgia",
+    "studio": "West End Sound, Atlanta, Georgia",
     "producer": "David Bottrill",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",

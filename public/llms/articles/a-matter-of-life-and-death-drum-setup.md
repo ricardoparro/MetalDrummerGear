@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on August 28, 2006, A Matter of Life and Death is widely regarded as Iron Maiden's most ambitious and cohesive concept album — a song cycle exploring war, religion, and mortality across ten tracks with no filler. It debuted at number two on the UK Albums Chart and reached number nine on the US Billboard 200, the band's highest US chart placement in nearly two decades.
+Released on August 28, 2006, A Matter of Life and Death is widely regarded as Iron Maiden's most ambitious and cohesive concept album — a song cycle exploring war, religion, and mortality across ten tracks with no filler. It debuted at number four on the UK Albums Chart and reached number nine on the US Billboard 200, the band's highest US chart placement in nearly two decades.
 
 For Nicko McBrain, A Matter of Life and Death represented a new level of ambition following Dance of Death (2003). Produced again by Kevin Shirley and Steve Harris at Sarm West Studios in London, the album leaned fully into longer, more progressive song structures — several tracks exceed seven minutes — and the band made the unusual decision to perform the entire album in sequence during the supporting tour, a rare move for any band releasing new material.
 
@@ -63,11 +63,11 @@ A Matter of Life and Death is the album where Iron Maiden's reunion-era ambition
 
 'The Reincarnation of Benjamin Breeg' stands as one of Nicko McBrain's most dynamically demanding performances of the 2000s, while 'The Longest Day' and 'These Colours Don't Run' demonstrate the band's continued commitment to serious, weighty subject matter. 'Different World' proved the classic gallop still had a place even within the album's more progressive framework.
 
-For drummers studying A Matter of Life and Death, the lesson is consistent with every chapter of Nicko's career: serve the song, master the single pedal, and trust musical intelligence over raw power. The album reached number two in the UK and number nine in the US — Iron Maiden's best American chart placement in nearly two decades — and completed the essential 2000s arc that runs from Brave New World through Dance of Death to The Final Frontier.
+For drummers studying A Matter of Life and Death, the lesson is consistent with every chapter of Nicko's career: serve the song, master the single pedal, and trust musical intelligence over raw power. The album reached number four in the UK and number nine in the US — Iron Maiden's best American chart placement in nearly two decades — and completed the essential 2000s arc that runs from Brave New World through Dance of Death to The Final Frontier.
 
 ## Key Facts
 
-- UK #2, US #9 Billboard 200 — Iron Maiden's highest US chart placement in nearly two decades
+- UK #4, US #9 Billboard 200 — Iron Maiden's highest US chart placement in nearly two decades
 - Yamaha Recording Custom kit and Paiste Signature cymbals — consistent reunion-era setup
 - 'The Reincarnation of Benjamin Breeg' — a landmark track with a viral pre-release marketing campaign
 - 'The Longest Day' — an eight-minute D-Day epic with extended dynamic range
@@ -88,7 +88,7 @@ A: Nicko McBrain recorded A Matter of Life and Death (2006) on a Yamaha Recordin
 
 **Q: Where did A Matter of Life and Death chart?**
 
-A: A Matter of Life and Death debuted at number two on the UK Albums Chart and reached number nine on the US Billboard 200 upon release in August 2006 — Iron Maiden's highest US chart placement in nearly two decades. The album's serious, war-and-mortality concept and uniformly strong songwriting made it a critical high point of the band's 21st-century catalog.
+A: A Matter of Life and Death debuted at number four on the UK Albums Chart and reached number nine on the US Billboard 200 upon release in August 2006 — Iron Maiden's highest US chart placement in nearly two decades. The album's serious, war-and-mortality concept and uniformly strong songwriting made it a critical high point of the band's 21st-century catalog.
 
 **Q: What is the story behind 'The Reincarnation of Benjamin Breeg'?**
 
@@ -115,4 +115,4 @@ A: Yes — Iron Maiden performed A Matter of Life and Death in its entirety, in 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

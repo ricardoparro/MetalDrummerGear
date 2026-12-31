@@ -7963,7 +7963,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Dance of Death (2003). Discover the Yamaha Recording Custom kit, Paiste Signature cymbals, and single bass drum technique behind 'Paschendale,' 'Rainmaker,' and Nicko McBrain's performance on the UK #2 album.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "EMI Records",
     "producer": "Kevin Shirley / Steve Harris"
@@ -7987,7 +7987,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's A Matter of Life and Death (2006). Discover the Yamaha Recording Custom kit, Paiste Signature cymbals, and progressive drumming technique behind 'The Reincarnation of Benjamin Breeg' and Nicko McBrain's performance on Maiden's most ambitious concept album.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "EMI Records",
     "producer": "Kevin Shirley / Steve Harris"

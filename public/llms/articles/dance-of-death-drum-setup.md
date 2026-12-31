@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on September 8, 2003, Dance of Death is Iron Maiden's ninth studio album and the second to feature the reunited classic lineup of Bruce Dickinson, Adrian Smith, Dave Murray, Janick Gers, Steve Harris, and Nicko McBrain following Brave New World (2000). It debuted at number two on the UK Albums Chart and reached number 19 on the US Billboard 200, confirming that the reunion's momentum was no one-off.
+Released on September 8, 2003, Dance of Death is Iron Maiden's ninth studio album and the second to feature the reunited classic lineup of Bruce Dickinson, Adrian Smith, Dave Murray, Janick Gers, Steve Harris, and Nicko McBrain following Brave New World (2000). It debuted at number two on the UK Albums Chart and reached number 18 on the US Billboard 200, confirming that the reunion's momentum was no one-off.
 
 For Nicko McBrain, Dance of Death continued the creative renaissance that had begun with the reunion. Produced by Kevin Shirley and Steve Harris, the album leaned further into darker, more gothic subject matter than Brave New World — reflected in the cover art's macabre tarot-card imagery and in tracks like the title cut, which depicts a fireside seance.
 
@@ -61,11 +61,11 @@ Dance of Death is the album that proved Iron Maiden's reunion was built to last.
 
 'Paschendale' stands as one of the most demanding performances of Nicko's 21st-century career: eight minutes of shifting dynamics, from funereal restraint to double-time fury, all anchored by a single bass drum pedal. 'Rainmaker' and 'Wildest Dreams' proved the band could still write driving, chart-ready singles, while 'Journeyman' showed a side of Nicko's playing — restraint, texture, musicality — that the band's heavier material rarely calls for.
 
-For drummers studying Dance of Death, the lesson is the same one that runs through Nicko's entire catalog: serve the song first, and let technique follow. The album reached number two in the UK and number 19 in the US, cementing the reunion-era band as a creative and commercial force three years after Brave New World — and setting the stage for the full concept-album ambition of A Matter of Life and Death.
+For drummers studying Dance of Death, the lesson is the same one that runs through Nicko's entire catalog: serve the song first, and let technique follow. The album reached number two in the UK and number 18 in the US, cementing the reunion-era band as a creative and commercial force three years after Brave New World — and setting the stage for the full concept-album ambition of A Matter of Life and Death.
 
 ## Key Facts
 
-- UK #2, US #19 Billboard 200 — confirmed the reunion's staying power after Brave New World
+- UK #2, US #18 Billboard 200 — confirmed the reunion's staying power after Brave New World
 - Yamaha Recording Custom kit and Paiste Signature cymbals — consistent reunion-era setup
 - 'Paschendale' — an eight-minute WWI epic demanding extreme dynamic range
 - 'Rainmaker' reached the UK Top 20 as one of the album's key singles
@@ -86,7 +86,7 @@ A: Nicko McBrain recorded Dance of Death (2003) on a Yamaha Recording Custom kit
 
 **Q: Where did Dance of Death chart?**
 
-A: Dance of Death debuted at number two on the UK Albums Chart and reached number 19 on the US Billboard 200 upon its release in September 2003. The chart performance confirmed that Iron Maiden's reunion-era momentum, established with Brave New World (2000), was sustained rather than a one-off. The single 'Rainmaker' reached the UK Top 20, helping drive the album's commercial profile.
+A: Dance of Death debuted at number two on the UK Albums Chart and reached number 18 on the US Billboard 200 upon its release in September 2003. The chart performance confirmed that Iron Maiden's reunion-era momentum, established with Brave New World (2000), was sustained rather than a one-off. The single 'Rainmaker' reached the UK Top 20, helping drive the album's commercial profile.
 
 **Q: What is Dance of Death's most notable track for drumming?**
 
@@ -113,4 +113,4 @@ A: Yes — Dance of Death (2003) was the second studio album from the reunited c
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

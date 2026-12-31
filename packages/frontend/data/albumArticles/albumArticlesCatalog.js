@@ -6917,7 +6917,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Train of Thought (2003). Discover the expanded Tama Starclassic Maple kit, Sabian AAX cymbals, and the Metallica/Pantera-influenced technique behind DT's heaviest album.",
     "ogImage": "/images/albums/train-of-thought-drums.webp",
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "John Petrucci & Mike Portnoy"
@@ -6965,7 +6965,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Octavarium (2005). Discover the Tama Starclassic Maple kit, Sabian AAX cymbals, and the technique behind the 24-minute title track — Portnoy's most ambitious studio performance.",
     "ogImage": "/images/albums/octavarium-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "John Petrucci & Mike Portnoy"
@@ -7036,10 +7036,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Falling into Infinity (1997). Discover the Tama Starclassic Maple 10-ply kit, Sabian HH and HHX cymbals, and the gear behind DT's 1997 album — plus the untold story of Elektra's interference.",
     "ogImage": "/images/albums/falling-into-infinity-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Elektra Records",
-    "producer": "Kevin Shirley & John Petrucci"
+    "producer": "Kevin Shirley"
   },
   "nightmare-drum-setup": {
     "moduleFile": "mike-portnoy",

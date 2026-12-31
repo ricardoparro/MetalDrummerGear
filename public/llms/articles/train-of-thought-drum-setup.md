@@ -7,14 +7,14 @@
 **Band / Album:** Dream Theater — *Train of Thought* (2003)
 **Genre:** Progressive Metal
 **Label:** Roadrunner Records
-**Studio:** Avatar Studios (The Power Station), New York
+**Studio:** Cove City Sound Studios and Beat Street Studios, New York
 **Producer:** John Petrucci & Mike Portnoy
 
 ## Overview
 
 Released on November 3, 2003, *Train of Thought* is Dream Theater's most deliberately heavy record — a full-throttle plunge into Metallica and Pantera territory that shocked fans accustomed to the melodic complexity of *Metropolis Pt. 2* and *Six Degrees of Inner Turbulence*. The album marked the band's first release on Roadrunner Records, a label synonymous with extreme metal, and the gear and playing style Mike Portnoy brought to the sessions reflected that new context completely.
 
-The sessions took place at Avatar Studios (formerly The Power Station) in New York City — a world-class facility that had hosted recordings by Frank Sinatra, Bruce Springsteen, and dozens of heavy acts. Dream Theater self-produced the album alongside John Petrucci, stripping away the orchestral layers and prog complexity of the previous two records in favor of raw, crushing heaviness. The decision was deliberate: before recording began, the band immersed themselves in Metallica and Pantera records, absorbing the directness and aggression that had defined heavy metal's mainstream peak in the 1990s.
+The sessions took place at Cove City Sound Studios and Beat Street Studios in New York. Dream Theater self-produced the album alongside John Petrucci, stripping away the orchestral layers and prog complexity of the previous two records in favor of raw, crushing heaviness. The decision was deliberate: before recording began, the band immersed themselves in Metallica and Pantera records, absorbing the directness and aggression that had defined heavy metal's mainstream peak in the 1990s.
 
 For Mike Portnoy, *Train of Thought* represented the largest, heaviest, and most powerful kit configuration of his Dream Theater career to that point. The expanded Tama Starclassic Maple setup — stretched to approximately 13 drums — gave him a broader sonic palette for the album's relentless double-bass patterns and tom-driven riffs. The switch from his previous cymbal configuration to Sabian AAX — a brighter, more aggressive series than the Artisan cymbals of the *Scenes from a Memory* era — matched the album's harder edge, and his double-bass technique brought a new mechanical authority to his already formidable two-foot vocabulary.
 
@@ -81,7 +81,7 @@ For the progressive-era chapter that preceded this, see the [Scenes from a Memor
 ## Key Facts
 
 - Dream Theater's first Roadrunner Records album — heaviest of the Portnoy era
-- Recorded at Avatar Studios (The Power Station), New York City
+- Recorded at Cove City Sound Studios and Beat Street Studios, New York
 - Expanded Tama Starclassic Maple to ~13 drums — largest kit of his DT career to this point
 - Sabian AAX cymbals: brighter, more aggressive than the Artisan series of Scenes from a Memory
 - Deliberate Metallica/Pantera influence: heaviest technique of any Dream Theater album
@@ -129,4 +129,4 @@ A: The two setups reflect fundamentally different albums. Key differences: (1) K
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

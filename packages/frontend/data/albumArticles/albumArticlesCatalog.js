@@ -3282,10 +3282,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Gene Hoglan's breakthrough performance on Dark Angel's Darkness Descends (1986) — the thrash metal speed record that launched The Atomic Clock. Complete drum setup breakdown: Tama Imperialstar kit, speed techniques, and how a 19-year-old redefined extreme metal drumming.",
     "ogImage": "/images/albums/darkness-descends-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Combat Records",
-    "producer": "Bill Metoyer"
+    "producer": "Randy Burns and Dark Angel"
   },
   "individual-thought-patterns-drum-setup": {
     "moduleFile": "gene-hoglan",
@@ -3450,10 +3450,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Gene Hoglan's drum setup on Dark Angel's Leave Scars (1989) — the album where The Atomic Clock added groove to legendary speed. Tama Rockstar kit, Ludwig Acrolite snare, Zildjian A Series cymbals, and the techniques bridging Darkness Descends to Individual Thought Patterns.",
     "ogImage": "/images/albums/leave-scars-drums.webp",
     "datePublished": "2026-06-28",
-    "dateModified": "2026-06-28",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Combat Records",
-    "producer": "Bill Metoyer"
+    "producer": "Michael Monarch and Dark Angel"
   },
   "time-does-not-heal-drum-setup": {
     "moduleFile": "gene-hoglan",
@@ -3473,10 +3473,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Gene Hoglan's drum setup on Dark Angel's Time Does Not Heal (1991) — the band's final album and Hoglan's most sophisticated extreme thrash performance before pivoting to death metal with Death. Tama Rockstar, Ludwig Acrolite snare, Zildjian A Series cymbals.",
     "ogImage": "/images/albums/time-does-not-heal-drums.webp",
     "datePublished": "2026-06-28",
-    "dateModified": "2026-06-28",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Combat Records",
-    "producer": "Bill Metoyer"
+    "producer": "Terry Date"
   },
   "whats-in-george-kollias-kit": {
     "moduleFile": "george-kollias",

@@ -103,7 +103,7 @@ A: Chris Adler used a mixed, unsponsored cymbal setup on New American Gospel: Zi
 
 **Q: Who produced New American Gospel?**
 
-A: New American Gospel was produced by Steve Austin, best known as the frontman of the extreme sludge/noise band Today Is the Day. It was recorded in eight days (April 15-22, 2000) at Austin Enterprises in Clinton, Massachusetts, and mastered at MWorks in Cambridge, Massachusetts. Austin's raw, unpolished production aesthetic gave the album a rougher, more compressed drum sound than any later Lamb of God record produced by Machine (Mark Lewis) or Josh Wilbur.
+A: New American Gospel was produced by Steve Austin, best known as the frontman of the extreme sludge/noise band Today Is the Day. It was recorded in eight days (April 15-22, 2000) at Austin Enterprises in Clinton, Massachusetts, and mastered at MWorks in Cambridge, Massachusetts. Austin's raw, unpolished production aesthetic gave the album a rougher, more compressed drum sound than any later Lamb of God record produced by Machine or Josh Wilbur.
 
 **Q: How does New American Gospel compare to Chris Adler's later drum setups?**
 
@@ -127,4 +127,4 @@ A: New American Gospel represents Chris Adler's pre-endorsement era: a budget Pe
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1688,10 +1688,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Chris Adler's drum setup on Lamb of God's As the Palaces Burn (2003) — Mapex Pro M kit, Zildjian A Custom cymbals, and the groove metal foundation that launched LoG internationally.",
     "ogImage": "/images/albums/as-the-palaces-burn-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Metal Blade Records",
-    "producer": "Machine (Mark Lewis)"
+    "producer": "Devin Townsend and Lamb of God"
   },
   "ashes-of-the-wake-drum-setup": {
     "moduleFile": "chris-adler",
@@ -1715,7 +1715,7 @@ export const ALBUM_ARTICLES_META = {
     "dateModified": "2026-03-21",
     "isAlbumArticle": true,
     "label": "Epic Records",
-    "producer": "Machine (Mark Lewis)"
+    "producer": "Machine"
   },
   "sacrament-drum-setup": {
     "moduleFile": "chris-adler",
@@ -1740,7 +1740,7 @@ export const ALBUM_ARTICLES_META = {
     "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Epic Records",
-    "producer": "Machine (Mark Lewis)"
+    "producer": "Machine"
   },
   "wrath-drum-setup": {
     "moduleFile": "chris-adler",
@@ -1765,7 +1765,7 @@ export const ALBUM_ARTICLES_META = {
     "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Machine (Mark Lewis)"
+    "producer": "Machine"
   },
   "resolution-drum-setup": {
     "moduleFile": "chris-adler",
@@ -7238,7 +7238,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and gear Mikkey Dee used on Motörhead's Bad Magic (2015) — the band's final studio album, released four months before Lemmy Kilmister's death. Complete breakdown of the Sonor SQ2 kit, Paiste Signature cymbals, and the closing chapter of a 23-year partnership.",
     "ogImage": "/images/albums/bad-magic-drums.webp",
     "datePublished": "2026-07-01",
-    "dateModified": "2026-07-01",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Motörhead Music / UDR",
     "producer": "Cameron Webb"

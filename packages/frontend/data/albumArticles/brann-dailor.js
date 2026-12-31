@@ -3186,11 +3186,11 @@ export const articles = {
     "year": 2002,
     "genre": "Sludge Metal",
     "label": "Relapse Records",
-    "studio": "Studio Fredman, Gothenburg, Sweden",
-    "producer": "Fredrik Nordström",
+    "studio": "Zero Return, Red Lab and Exocet studios",
+    "producer": "Matt Bayles and Mastodon",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Brann Dailor's Drum Setup on Mastodon's Remission (2002)",
     "description": "Brann Dailor recorded Remission — Mastodon's debut full-length on Relapse Records — on a Tama Starclassic kit, the same kit brand he has played continuously ever since. Discover the raw Southern sludge drum sound behind the album that started the entire Mastodon arc.",
@@ -3208,12 +3208,12 @@ export const articles = {
     "ogImage": "/images/albums/remission-drums.webp",
     "intro": {
       "title": "The Origin Point: Brann Dailor's First Full-Length Recording",
-      "content": "Released on June 11, 2002, Mastodon's *Remission* is the album where everything begins. The band's debut full-length on Relapse Records introduced [Brann Dailor](/drummer/brann-dailor) to the world as a full-album recording artist — and established a Southern sludge metal sound that was wholly distinct from the progressive complexity that would define Mastodon's later Reprise-era work. *Remission* is raw, abrasive, and urgent. The drums reflect that character completely.\n\nDailor's drumming on *Remission* draws heavily on his jazz background — the same foundation that would later produce the melodic tom-melodies of [Crack the Skye](/articles/crack-the-skye-drum-setup) and the polyrhythmic architecture of [Blood Mountain](/articles/blood-mountain-drum-setup). But in 2002, that jazz vocabulary was filtered through the density and aggression of Relapse Records-era sludge metal rather than the progressive ambitions of the later Atlantic and Reprise records. The fills are present and jazz-influenced, but the production is rougher, the grooves more direct, and the overall sonic approach unpolished in a way that suits the album's character exactly.\n\nThe album was produced by Fredrik Nordström — whose Studio Fredman in Gothenburg had become one of the most important metal recording facilities in the world through work with At the Gates, In Flames, and Dimmu Borgir. Nordström's approach gave *Remission* a clarity within its density that distinguished it from the muddier underground sludge recordings of the era, while keeping the raw, unprocessed quality that Relapse Records bands were known for.\n\nThis article breaks down the gear Dailor used on *Remission*: the Tama Starclassic kit that marks the start of his Tama endorsement, Zildjian cymbals from his early career, and the physical setup that captured sludge metal's most musically ambitious debut.",
+      "content": "Released on June 11, 2002, Mastodon's *Remission* is the album where everything begins. The band's debut full-length on Relapse Records introduced [Brann Dailor](/drummer/brann-dailor) to the world as a full-album recording artist — and established a Southern sludge metal sound that was wholly distinct from the progressive complexity that would define Mastodon's later Reprise-era work. *Remission* is raw, abrasive, and urgent. The drums reflect that character completely.\n\nDailor's drumming on *Remission* draws heavily on his jazz background — the same foundation that would later produce the melodic tom-melodies of [Crack the Skye](/articles/crack-the-skye-drum-setup) and the polyrhythmic architecture of [Blood Mountain](/articles/blood-mountain-drum-setup). But in 2002, that jazz vocabulary was filtered through the density and aggression of Relapse Records-era sludge metal rather than the progressive ambitions of the later Atlantic and Reprise records. The fills are present and jazz-influenced, but the production is rougher, the grooves more direct, and the overall sonic approach unpolished in a way that suits the album's character exactly.\n\nThe album was produced by Matt Bayles and Mastodon and recorded at three studios — Zero Return, Red Lab and Exocet.\n\nThis article breaks down the gear Dailor used on *Remission*: the Tama Starclassic kit that marks the start of his Tama endorsement, Zildjian cymbals from his early career, and the physical setup that captured sludge metal's most musically ambitious debut.",
       "keyPoints": [
         "Mastodon's debut full-length on Relapse Records — origin point of the entire discography",
         "Brann Dailor's first full LP recording — jazz-influenced drumming in a raw sludge metal context",
         "Tama Starclassic kit — the start of Dailor's Tama endorsement, which continues today",
-        "Produced by Fredrik Nordström at Studio Fredman, Gothenburg",
+        "Produced by Matt Bayles and Mastodon at Zero Return, Red Lab and Exocet studios",
         "Rawer, more direct sound than the progressive complexity of later Mastodon albums",
         "Foundation for the entire Brann Dailor arc through Blood Mountain and Crack the Skye"
       ]
@@ -3253,7 +3253,7 @@ export const articles = {
       "model": "Tama Artstar 14x6.5 Black Nickel over Steel",
       "size": "14\" x 6.5\"",
       "shell": "Steel with black nickel finish",
-      "description": "The snare drum on *Remission* is one of the album's most immediately recognizable sonic signatures. Where later Mastodon records would use snare tuning to balance ghost note sensitivity with backbeat authority, *Remission*'s snare is tuned for maximum impact — a direct, cutting attack that drives the sludge metal grooves without ambiguity.\n\nAt 14\" x 6.5\", the Tama Black Nickel over Steel snare provides the depth and projection needed to cut through Mastodon's dense, down-tuned guitar arrangements. Steel shells respond quickly and with brightness — a different character from the warmer, more nuanced snare tones of later Tama instruments in Dailor's career. On *Remission*, that brightness and attack is exactly right: the album demands a snare that asserts itself, not one that blends sensitively into complex arrangements.\n\nFredrik Nordström's production at Studio Fredman captured the snare with the directness that characterises Gothenburg's metal recording approach. The result is a snare sound that feels physically present — more raw and less processed than the drum sounds on Mastodon's major-label albums — and that suits the Relapse Records aesthetic of the early 2000s underground metal world.\n\nGhost notes are present on *Remission* but deployed more sparingly than on later records. This reflects both the album's sludge metal context — where rhythmic directness serves the heavy riffing — and the stage of Dailor's development as a recording artist. The ghost note sophistication that defines tracks on [Blood Mountain](/articles/blood-mountain-drum-setup) and [Crack the Skye](/articles/crack-the-skye-drum-setup) is here in embryonic form, visible to listeners who know where to look.",
+      "description": "The snare drum on *Remission* is one of the album's most immediately recognizable sonic signatures. Where later Mastodon records would use snare tuning to balance ghost note sensitivity with backbeat authority, *Remission*'s snare is tuned for maximum impact — a direct, cutting attack that drives the sludge metal grooves without ambiguity.\n\nAt 14\" x 6.5\", the Tama Black Nickel over Steel snare provides the depth and projection needed to cut through Mastodon's dense, down-tuned guitar arrangements. Steel shells respond quickly and with brightness — a different character from the warmer, more nuanced snare tones of later Tama instruments in Dailor's career. On *Remission*, that brightness and attack is exactly right: the album demands a snare that asserts itself, not one that blends sensitively into complex arrangements.\n\nThe result is a snare sound that feels physically present — more raw and less processed than the drum sounds on Mastodon's major-label albums — and that suits the Relapse Records aesthetic of the early 2000s underground metal world.\n\nGhost notes are present on *Remission* but deployed more sparingly than on later records. This reflects both the album's sludge metal context — where rhythmic directness serves the heavy riffing — and the stage of Dailor's development as a recording artist. The ghost note sophistication that defines tracks on [Blood Mountain](/articles/blood-mountain-drum-setup) and [Crack the Skye](/articles/crack-the-skye-drum-setup) is here in embryonic form, visible to listeners who know where to look.",
       "tuningSetting": "High tension — direct attack, maximum cut for sludge metal riffing",
       "heads": "Remo Ambassador Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$400–700 (Tama Artstar 14x6.5 Black Nickel over Steel)"
@@ -3333,11 +3333,11 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Fredrik Nordström and the Remission Sound",
-      "content": "Recording *Remission* at Studio Fredman in Gothenburg, Sweden was an unusual choice for a band associated with Atlanta's Southern metal scene — but Fredrik Nordström's track record with extreme metal bands made the collaboration logical. Nordström had engineered and produced landmark albums for At the Gates, In Flames, Dark Tranquillity, and Dimmu Borgir, developing a methodology for capturing heavy guitar-based music with clarity, power, and definition.\n\n**Studio Environment:**\nStudio Fredman's approach to drum recording emphasised clarity within density. Unlike some American sludge metal productions of the era that allowed drums to blur into the guitar low-mids, Nordström's engineering placed each drum clearly in the frequency spectrum. The result is a *Remission* drum sound that is dense and powerful but also readable — each instrument registering as a distinct contributor to the overall sonic picture.\n\n**Drum Sound Philosophy:**\nThe *Remission* drum sound sits between the ultra-produced sound of Scandinavian melodic death metal and the deliberately rough aesthetic of American underground sludge. Nordström's production gave Dailor's kit more polish than a typical Relapse Records underground recording of the period while preserving the raw, unprocessed quality that suited the album's aggressive character. This balance — clarity without over-production — would influence how Mastodon approached drum recording on subsequent albums.\n\n**Performance Approach:**\n*Remission* was recorded with an intensity that reflects the band's ambition for their debut. Dailor's performances across the album's ten tracks demonstrate the directness and physicality that characterises sludge metal drumming — powerful, assertive, and rhythmically authoritative — while the jazz-influenced fill work and complex hi-hat patterns hint at the progressive direction Mastodon would pursue on subsequent records.\n\n**Historical Context:**\n*Remission* was released into a Relapse Records catalog that included Neurosis, Pig Destroyer, and Converge — bands that defined the extreme underground at the turn of the millennium. Mastodon's debut distinguished itself through Dailor's musical ambition: fills and patterns that suggested jazz training and progressive aspiration even within the aggressive sludge framework.",
+      "title": "Matt Bayles and the Remission Sound",
+      "content": "*Remission* was produced by Matt Bayles and Mastodon and recorded at three studios — Zero Return, Red Lab and Exocet.\n\n**Drum Sound:**\nThe *Remission* drum sound is dense and powerful but also readable — each instrument registering as a distinct contributor to the overall sonic picture.\n\n**Performance Approach:**\n*Remission* was recorded with an intensity that reflects the band's ambition for their debut. Dailor's performances across the album's ten tracks demonstrate the directness and physicality that characterises sludge metal drumming — powerful, assertive, and rhythmically authoritative — while the jazz-influenced fill work and complex hi-hat patterns hint at the progressive direction Mastodon would pursue on subsequent records.\n\n**Historical Context:**\n*Remission* was released into a Relapse Records catalog that included Neurosis, Pig Destroyer, and Converge — bands that defined the extreme underground at the turn of the millennium. Mastodon's debut distinguished itself through Dailor's musical ambition: fills and patterns that suggested jazz training and progressive aspiration even within the aggressive sludge framework.",
       "keyTechniques": [
-        "Studio Fredman's clarity-within-density approach distinguished the drum sound from typical American sludge productions",
-        "Fredrik Nordström's extreme metal experience shaped the album's drum sound toward definition and power",
+        "Produced by Matt Bayles and Mastodon; recorded at Zero Return, Red Lab and Exocet studios",
+        "Dense, powerful drum sound in which each instrument registers distinctly",
         "Direct, physically assertive performances suited to sludge metal character",
         "Jazz-influenced fill vocabulary and hi-hat complexity visible even in debut recording context"
       ]
@@ -3426,7 +3426,7 @@ export const articles = {
       },
       {
         "question": "Who produced Mastodon's Remission?",
-        "answer": "Remission was produced by Fredrik Nordström at Studio Fredman in Gothenburg, Sweden. Nordström was known for his work with Scandinavian extreme metal bands including At the Gates, In Flames, Dark Tranquillity, and Dimmu Borgir. His production approach gave Remission a clarity within its density that distinguished it from the muddier underground sludge recordings of the era — each drum registering clearly in the mix despite the album's overall aggressive, abrasive character."
+        "answer": "Remission was produced by Matt Bayles with Mastodon and recorded at three studios — Zero Return, Red Lab and Exocet. Bayles went on to produce Leviathan (2004) and Blood Mountain (2006)."
       },
       {
         "question": "What cymbals did Brann Dailor use on Remission?",
@@ -3460,7 +3460,7 @@ export const articles = {
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-25",
-          "dateModified": "2026-06-25"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "BreadcrumbList",
@@ -3498,7 +3498,7 @@ export const articles = {
             "@type": "Organization",
             "name": "Relapse Records"
           },
-          "producer": "Fredrik Nordström"
+          "producer": "Matt Bayles"
         },
         {
           "@type": "Person",
@@ -3541,7 +3541,7 @@ export const articles = {
               "name": "Who produced Mastodon's Remission?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Remission was produced by Fredrik Nordström at Studio Fredman in Gothenburg, Sweden. Nordström was known for his work with Scandinavian extreme metal bands including At the Gates, In Flames, and Dimmu Borgir."
+                "text": "Remission was produced by Matt Bayles with Mastodon and recorded at three studios — Zero Return, Red Lab and Exocet. Bayles went on to produce Leviathan (2004) and Blood Mountain (2006)."
               }
             },
             {
@@ -3556,7 +3556,7 @@ export const articles = {
         }
       ]
     },
-    "llmContent": "# Brann Dailor's Drum Setup on Mastodon's Remission (2002)\n\n> Mastodon's debut full-length on Relapse Records. Brann Dailor's first full LP recording — Tama Starclassic kit marking the start of his Tama endorsement, Zildjian A cymbals, raw Southern sludge metal production by Fredrik Nordström at Studio Fredman, Gothenburg.\n\n**Type:** Album Drum Setup\n**Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)\n**Band / Album:** Mastodon — *Remission* (2002)\n**Genre:** Sludge Metal\n\n## Overview\n\nReleased on June 11, 2002, Mastodon's *Remission* is the debut full-length that opened the entire Mastodon discography arc. [Brann Dailor](/drummer/brann-dailor)'s first full LP recording captures his jazz-influenced drumming in a raw Relapse Records sludge metal context — before the progressive polyrhythm complexity of [Crack the Skye](/articles/crack-the-skye-drum-setup) or the fills-as-lead-instrument approach of [Blood Mountain](/articles/blood-mountain-drum-setup). Produced by Fredrik Nordström at Studio Fredman in Gothenburg, Sweden. A historically significant debut that established the entire Mastodon arc.\n\n## Gear Summary\n\n- **Drums:** Tama Starclassic (start of Tama endorsement), 22\"/10\"/12\"/14\"/16\"\n- **Snare:** Tama Artstar 14x6.5 Black Nickel over Steel\n- **Cymbals:** Zildjian A Series (early career)\n- **Pedals:** Pearl Eliminator double pedal (early period)\n- **Sticks:** Vic Firth 5A\n\n**Source:** https://metalforge.io/articles/remission-drum-setup\n\n**More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)\n\n*Last updated: 2026-06-25 · Source: [MetalForge.io](https://metalforge.io)*"
+    "llmContent": "# Brann Dailor's Drum Setup on Mastodon's Remission (2002)\n\n> Mastodon's debut full-length on Relapse Records. Brann Dailor's first full LP recording — Tama Starclassic kit marking the start of his Tama endorsement, Zildjian A cymbals, raw Southern sludge metal sound, produced by Matt Bayles and Mastodon.\n\n**Type:** Album Drum Setup\n**Drummer(s):** [Brann Dailor](/llms/drummers/brann-dailor.md)\n**Band / Album:** Mastodon — *Remission* (2002)\n**Genre:** Sludge Metal\n\n## Overview\n\nReleased on June 11, 2002, Mastodon's *Remission* is the debut full-length that opened the entire Mastodon discography arc. [Brann Dailor](/drummer/brann-dailor)'s first full LP recording captures his jazz-influenced drumming in a raw Relapse Records sludge metal context — before the progressive polyrhythm complexity of [Crack the Skye](/articles/crack-the-skye-drum-setup) or the fills-as-lead-instrument approach of [Blood Mountain](/articles/blood-mountain-drum-setup). Produced by Matt Bayles and Mastodon at three studios — Zero Return, Red Lab and Exocet. A historically significant debut that established the entire Mastodon arc.\n\n## Gear Summary\n\n- **Drums:** Tama Starclassic (start of Tama endorsement), 22\"/10\"/12\"/14\"/16\"\n- **Snare:** Tama Artstar 14x6.5 Black Nickel over Steel\n- **Cymbals:** Zildjian A Series (early career)\n- **Pedals:** Pearl Eliminator double pedal (early period)\n- **Sticks:** Vic Firth 5A\n\n**Source:** https://metalforge.io/articles/remission-drum-setup\n\n**More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)\n\n*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*"
   },
   "hushed-and-grim-drum-setup": {
     "slug": "hushed-and-grim-drum-setup",

@@ -1331,10 +1331,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Brann Dailor recorded Remission — Mastodon's debut full-length on Relapse Records — on a Tama Starclassic kit, the same kit brand he has played continuously ever since. Discover the raw Southern sludge drum sound behind the album that started the entire Mastodon arc.",
     "ogImage": "/images/albums/remission-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Relapse Records",
-    "producer": "Fredrik Nordström"
+    "producer": "Matt Bayles and Mastodon"
   },
   "hushed-and-grim-drum-setup": {
     "moduleFile": "brann-dailor",

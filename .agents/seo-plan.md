@@ -23779,3 +23779,46 @@ The four files queued last run, now that #12307/#12308/#12310 have merged. Wikip
 1. Guitar brief: new UTC day on 01-01; follow the brief. Confirm `/guitar/bill-kelliher` is live and in the sitemap.
 2. Credits pass 3: read the Mix article for *Worship Music*, find a *For All Kings* studio source, then the single rows and the same-value runs carried above. A second source per row before filing.
 3. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2026-12-31 ~19:xx UTC run (bank-capped — 8 proposals filed: #12362–#12369)
+
+Thursday; no drum-chair sweep. Bank at start 28, cap tier "< 45", ceiling 8. Eight filed.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs. `/guitar/bill-kelliher` now returns 200 and is in the sitemap — the 13:xx note is closed. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 245 clicks / 19,776 impr / 1.24% / pos 9.5 (unchanged). GA4: 1,898 sessions, 436 organic, 3 AI Assistant; Singapore 1,128 sessions at 1,129 users (direct), so the session rise is again not readers.
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-22..28): profiles 46 clicks vs 68, 2,845 impressions; guitar 3 vs 1. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; cause not established; nothing filed from the alert.
+
+### This run's question: producer and studio credits, pass 3
+The single rows and same-value runs carried from the 07:xx and 13:xx notes. Wikipedia infoboxes (raw wikitext) for 36 albums, then one further fetched source per filed row.
+- **#12362 — Behemoth, *Evangelion*, *The Apostasy*, *Demigod*.** "Hertz Studio, Białystok" (34 hits across the three objects) → Radio Gdańsk (2009; 2006–07) and Hendrix Studios (2004). Four Blabbermouth items fetched, one per session plus the *Evangelion* mix (Colin Richardson, Miloco). Bergstrand "to produce the drums" on *Evangelion* is in the fetched text. Wiesławskis stay on *Evangelion* (Wikipedia co-producers), go from *The Apostasy*.
+- **#12363 — Iron Maiden, *Brave New World*.** "Barnyard Studios, Essex" (12 hits, 8 lines) → Guillaume Tell, Paris (Louder/Metal Hammer fetched). "Live in the studio" is Wikipedia's phrase; Louder has Shirley on the band playing together.
+- **#12364 — Iron Maiden, *Somewhere in Time*.** Wisseloord-only, and an FAQ that explains the drier drums by leaving Compass Point → both studios (Louder fetched). The drums-at-Compass-Point split is Wikipedia-only; the body makes the implementer open a sleeve transcription or omit the split.
+- **#12365 — Strapping Young Lad, *City*.** "The Greenhouse, Vancouver" (9 hits) → Steve Vai's Mothership studio, Los Angeles; Townsend and Bergstrand (Townsend's own page fetched: "we recorded at Steve Vai's studio in Hollywood"). Decibel returned 403.
+- **#12366 — Cavalera Conspiracy, *Inflikted* and *Blunt Force Trauma*.** "Undercroft Studios" → Undercity (Blabbermouth fetched for *Inflikted*); producer Max Cavalera with Mader co-producing (Blabbermouth fetched for both). Wikipedia contradicts itself on the *Blunt Force Trauma* room, so the body writes no studio name there.
+- **#12367 — Cynic, *Traced in Air*.** "Self-produced by Reinert and Masvidal … complete creative control" (13 hits, 11 lines) → Masvidal and Warren Riker, Broken Wave Studios (Blabbermouth fetched for Riker; studio name Wikipedia-only).
+- **#12368 — Nile, *Annihilation of the Wicked*.** "Sonic Ranch, Tornillo" (9 hits) → The Sound Lab, Columbia SC; mixed at Rax Trax (band report on Lambgoat fetched). The fetched sentence does not name the drum tracking; no drum-room sentence allowed.
+- **#12369 — Gojira, *L'Enfant Sauvage* and *Magma*.** "Silvercord Studio, Joe Duplantier's Brooklyn home studio", self-produced (12 + 4 hits) → Spin Recording Studios, Long Island City, co-producer Josh Wilbur; Silver Cord was "new" in April 2015 (Blabbermouth fetched). *Magma* "Brooklyn" → "New York" (Queens is Wikipedia-only).
+- Matched (no action): BTBAM *Alaska*, *Automata I*, *Coma Ecliptic* (Basement, Jamie King); Behemoth *The Satanist* (Hertz, plus RG Studio), *Thelema.6*, *Zos Kia Cultus*; Maiden *Fear of the Dark*, *The Final Frontier*; SYL *Alien*; ABR *Thrill Seeker* (Dark Horse, Franklin); Converge *You Fail Me* (Wikipedia lists Douches and Ballou, as we do).
+- No gear strings touched. #12367 asks for the credit clause only in `drummerEvolution.js` / `extendedBios.js` if "self-produced" appears there for this album; gear fields are fenced off for the Drum review editor.
+
+### Leads, not filed
+- **Testament, *Brotherhood of the Snake* / *Titans of Creation*** — "Sharkbite Studios, Oakland" (17 strings in `gene-hoglan.js`). Wikipedia: Trident Studios, Pacheco (plus Deer Creek and Spin for *Brotherhood*); producers Peterson and Billy, Urteaga co-producing and recording, Sneap mixing. Search extracts (Blabbermouth, AllMusic) agree; nothing fetched. Best-sourced lead for the next run; same file as #12365.
+- **Cannibal Corpse, *Bloodthirst*** — "Skyclad Recording, Burton-on-Trent, UK" (15 strings, plus catalog and `top10Lists.js`). Wikipedia: Village Productions, Tornillo, Texas; the supporting sentence carries a citation-needed tag. Needs a fetched second source (Discogs sleeve or a 1999 interview).
+- **Gojira, *The Way of All Flesh*** — our "Studio Château de Beaulieu"; Wikipedia personnel list Studio des Milans and drum engineering at Undercity with Logan Mader. *From Mars to Sirius*: Wikipedia has Studio des Milans (Ondres) and Le Florida (Agen); we say "Duplantier Studios, Bayonne". After #12369.
+- **Periphery** — producer field "Misha Mansoor" on all four; Wikipedia lists Mansoor and Adam Getgood (II, III, IV) and "Periphery, Matt Murphy" (debut). Studio fields blank on Wikipedia; "Misha Mansoor's personal studio" unverified either way.
+- **Behemoth, after #12362**: *Satanica* ("Recorded in Poland" vs Starcraft Stimulation Studios), *I Loved You at Your Darkest* and *The Satanist* producer lists (Wikipedia adds Bergstrand to both).
+- Carried, untouched: Anthrax *Worship Music* / *For All Kings* (Mix article still unread), Meshuggah *Nothing* / *Koloss* / *Immutable* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City).
+
+### Open proposals waiting on CEO triage
+- #12362–#12369 — filed this run. File overlaps: #12363 then #12364 on `nicko-mcbrain.js`; all eight touch `albumArticlesCatalog.js` only if the entry carries studio or producer. #12362 (`inferno.js`), #12365 (`gene-hoglan.js`), #12366 (`igor-cavalera.js`), #12367 (`sean-reinert.js`), #12368 (`george-kollias.js`) and #12369 (`mario-duplantier.js`) have no other open issue on their file.
+- Sequenced by the CEO from the 13:xx batch: #12343, #12345, #12347. #11918 on `hold`; #11721 parked; 13 founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: new UTC day on 01-01; follow the brief.
+2. Credits pass 4: Testament (fetch one Blabbermouth item per album), *Bloodthirst* (find a fetched second source), then Gojira *The Way of All Flesh* / *From Mars to Sirius* after #12369 merges, then Periphery producers.
+3. Instrument table: next reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

@@ -1,6 +1,6 @@
 # Charlie Benante's Drum Setup on Anthrax's Worship Music (2011)
 
-> Complete breakdown of Charlie Benante's drum setup on Anthrax's Worship Music (2011) — the Grammy-nominated Joey Belladonna reunion album that debuted at #12 on the Billboard 200. Tama Starclassic Maple, his original chain-drive pedal setup, and the modern thrash configuration behind 'In the End' and 'The Devil You Know.'
+> Complete breakdown of Charlie Benante's drum setup on Anthrax's Worship Music (2011) — the Joey Belladonna reunion album that debuted at #12 on the Billboard 200 and yielded the Grammy-nominated 'I'm Alive.' Tama Starclassic Maple, his original chain-drive pedal setup, and the modern thrash configuration behind 'In the End' and 'The Devil You Know.'
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Charlie Benante](/llms/drummers/charlie-benante.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on September 13, 2011, Worship Music ended one of metal's longest and most emotionally charged reunion stories. Joey Belladonna — the high-register vocalist who had defined Anthrax's classic era before his contentious 1992 departure — was back, and the album that greeted his return was the strongest material the band had written in nearly two decades. Worship Music debuted at #12 on the US Billboard 200 and earned a Grammy nomination for Best Metal Performance with "In the End" — Anthrax's first Grammy nod in the 21st century and a validation of everything the reunion had promised.
+Released on September 13, 2011, Worship Music ended one of metal's longest and most emotionally charged reunion stories. Joey Belladonna — the high-register vocalist who had defined Anthrax's classic era before his contentious 1992 departure — was back, and the album that greeted his return was the strongest material the band had written in nearly two decades. Worship Music debuted at #12 on the US Billboard 200, and "I'm Alive" was nominated for Best Hard Rock/Metal Performance at the 55th Annual Grammy Awards (2013), where Halestorm's "Love Bites (So Do I)" won — Anthrax's first Grammy nod in the 21st century and a validation of everything the reunion had promised.
 
 For Charlie Benante, Worship Music was recorded on the same chain-drive pedal setup he had relied on since 1984 — the Speed Cobra switch was still two years away. Producer Jay Ruston — working with Anthrax for the first time — captured the mechanical precision of that long-trusted setup in a production that was simultaneously modern and faithful to the band's thrash roots.
 
@@ -43,7 +43,7 @@ The all-maple shell construction gave Benante the warm, balanced tone that Rusto
 
 Charlie Benante's signature Tama snare delivered the cutting, authoritative crack that Worship Music demanded. The steel shell and die-cast hoops configuration that Benante had refined over decades of touring and recording was put directly to work in Sphere Studios — a snare voice that cut through Jay Ruston's layered guitar production with the clarity and aggression that thrash metal requires.
 
-The steel shell's bright, forward character was ideal for the production context. Ruston's mix placed the snare assertively in the sonic picture — not buried in a room sound like Dave Jerden's 1993 Sound of White Noise approach, but positioned front and center as the rhythmic anchor of each track. Benante's high-tension tuning preference maximized the initial transient: on "In the End" and "I'm Alive," the snare crack is immediate and authoritative, landing with the kind of conviction that Grammy-nominated metal recordings demand.
+The steel shell's bright, forward character was ideal for the production context. Ruston's mix placed the snare assertively in the sonic picture — not buried in a room sound like Dave Jerden's 1993 Sound of White Noise approach, but positioned front and center as the rhythmic anchor of each track. Benante's high-tension tuning preference maximized the initial transient: on "In the End" and "I'm Alive," the snare crack is immediate and authoritative, landing with the kind of conviction that thrash metal recordings demand.
 
 The die-cast hoops contributed both tonal character and durability. Die-cast construction focuses the shell's resonance and produces a tighter, more defined sound than flanged hoops — important for a drummer who plays with Benante's force. The hoops also facilitate the aggressive rimshots that punctuate Anthrax's most intense rhythmic moments throughout the album.
 
@@ -61,7 +61,7 @@ The 22" 2002 Heavy Ride matched the power of Benante's double kick foundation. W
 
 ## The Grammy Album: Anthrax's Modern Thrash Benchmark
 
-Worship Music is the album that proved Anthrax's classic lineup could produce material worthy of their 1980s peak — and that Charlie Benante, two and a half decades into his career, remained one of thrash metal's defining drummers. The Grammy nomination for "In the End" was not a lifetime achievement recognition; it was a direct acknowledgment that the music on Worship Music was among the best heavy metal of 2011. The album debuted at #12 on the US Billboard 200, closed a two-decade gap in the Belladonna-Benante partnership, and established Jay Ruston as the band's production partner for the decade to come.
+Worship Music is the album that proved Anthrax's classic lineup could produce material worthy of their 1980s peak — and that Charlie Benante, two and a half decades into his career, remained one of thrash metal's defining drummers. The Grammy nomination for "I'm Alive" (Best Hard Rock/Metal Performance, 55th Annual Grammy Awards, 2013) was not a lifetime achievement recognition; it was a direct acknowledgment that the music on Worship Music was among the best heavy metal of 2011. The album debuted at #12 on the US Billboard 200, closed a two-decade gap in the Belladonna-Benante partnership, and established Jay Ruston as the band's production partner for the decade to come.
 
 For Charlie Benante, Worship Music was the last major studio document of his original chain-drive pedal era — the setup he had used since 1984 and would retire two years later for Tama's Speed Cobra. The Starclassic Maple kit, Paiste 2002 and Signature cymbals, and the high-tension snare tuning that Ruston captured at Sphere Studios represents a fully realized modern Benante configuration, still built on that original pedal foundation.
 
@@ -70,7 +70,7 @@ For the album that followed and completed this modern arc, see the [For All King
 ## Key Facts
 
 - Joey Belladonna's return — first full studio album with him since Persistence of Time (1990)
-- Grammy nominated: Best Metal Performance for 'In the End' (54th Grammy Awards, 2012)
+- Grammy nominated: Best Hard Rock/Metal Performance for 'I'm Alive' (55th Annual Grammy Awards, 2013)
 - Debuted at #12 US Billboard 200 — strong commercial performance
 - Charlie's last album on his original chain-drive pedal setup — the Speed Cobra switch came two years later, in 2013
 - Produced by Jay Ruston at Sphere Studios, North Hollywood — beginning of long Anthrax-Ruston partnership
@@ -91,7 +91,7 @@ A: Charlie Benante used a Tama Starclassic Maple kit on Worship Music (2011), co
 
 **Q: Was Worship Music Grammy nominated?**
 
-A: Yes. Anthrax received a Grammy nomination for Best Metal Performance at the 54th Grammy Awards (2012) for the track 'In the End' from Worship Music. This was Anthrax's first Grammy nomination of the 21st century and came directly from the commercial and critical impact of the Joey Belladonna reunion album, which debuted at #12 on the US Billboard 200.
+A: Yes. 'I'm Alive' from Worship Music was nominated for Best Hard Rock/Metal Performance at the 55th Annual Grammy Awards (2013); Halestorm's 'Love Bites (So Do I)' won the category. This was Anthrax's first Grammy nomination of the 21st century and came directly from the commercial and critical impact of the Joey Belladonna reunion album, which debuted at #12 on the US Billboard 200.
 
 **Q: Did Charlie Benante use Speed Cobra pedals on Worship Music?**
 
@@ -99,7 +99,7 @@ A: No. Charlie Benante didn't switch to Tama Speed Cobra pedals until 2013, two 
 
 **Q: What is the drum setup on 'In the End' by Anthrax?**
 
-A: "In the End" from Worship Music (2011) features Charlie Benante on his Tama Starclassic Maple kit with dual 22" x 18" bass drums, his signature Tama steel snare, and Paiste 2002/Signature cymbals. The track is a mid-tempo composition that demonstrates Benante's ability to serve the song rather than showcase technique — precise snare backbeat, controlled double bass used structurally rather than as a constant presence, and cymbal work that supports the emotional arc of Joey Belladonna's vocal performance. It was Grammy-nominated for Best Metal Performance at the 54th Grammy Awards in 2012.
+A: "In the End" from Worship Music (2011) features Charlie Benante on his Tama Starclassic Maple kit with dual 22" x 18" bass drums, his signature Tama steel snare, and Paiste 2002/Signature cymbals. The track is a mid-tempo composition that demonstrates Benante's ability to serve the song rather than showcase technique — precise snare backbeat, controlled double bass used structurally rather than as a constant presence, and cymbal work that supports the emotional arc of Joey Belladonna's vocal performance.
 
 **Q: How does Worship Music compare to Among the Living drum-wise?**
 
@@ -124,4 +124,4 @@ A: Worship Music (2011) and Among the Living (1987) share the same fundamental c
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-03 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

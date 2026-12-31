@@ -1,6 +1,6 @@
 # Charlie Benante's Drum Setup on Anthrax's For All Kings (2016)
 
-> Complete breakdown of Charlie Benante's drum setup on Anthrax's For All Kings (2016) — the Grammy-nominated album that debuted at #9 US and No. 21 UK, closing the modern Anthrax arc. Tama Starclassic Maple, Speed Cobra pedals, and the refined thrash configuration behind 'Evil Twin' and 'Zero Tolerance.'
+> Complete breakdown of Charlie Benante's drum setup on Anthrax's For All Kings (2016) — the album that debuted at #9 US and No. 21 UK, closing the modern Anthrax arc. Tama Starclassic Maple, Speed Cobra pedals, and the refined thrash configuration behind 'Evil Twin' and 'Zero Tolerance.'
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Charlie Benante](/llms/drummers/charlie-benante.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on February 26, 2016, For All Kings arrived five years after Worship Music and delivered on every promise the Belladonna reunion had made. The album debuted at #9 on the US Billboard 200 and No. 21 on the UK Albums Chart, and earned a Grammy nomination for Best Metal Performance with "Evil Twin" at the 59th Grammy Awards in 2017, Anthrax's second consecutive Grammy nomination following Worship Music's "In the End" nod in 2012. The back-to-back Grammy nominations placed Anthrax in an elite category of contemporary thrash bands whose work was being recognized at the highest level of mainstream industry acknowledgment.
+Released on February 26, 2016, For All Kings arrived five years after Worship Music and delivered on every promise the Belladonna reunion had made. The album debuted at #9 on the US Billboard 200 and No. 21 on the UK Albums Chart.
 
 For Charlie Benante, For All Kings represented the fully mature expression of the modern configuration he had assembled across the preceding decade. The Tama Starclassic Maple kit that had served Worship Music was now a deeply familiar instrument — five years of touring and recording had given Benante total command of its characteristics, and producer Jay Ruston, returning for his second consecutive Anthrax album, had refined his approach to capturing Benante's setup at Sphere Studios. The resulting drum sound on For All Kings is arguably the sharpest and most precisely realized of any Anthrax album: every kick hit is physically present, every snare crack is authoritative, and the cymbal work sits exactly where it needs to within the dense, layered guitar arrangements of Scott Ian and Jonathan Donais.
 
@@ -41,7 +41,7 @@ Tama's Star-Cast mounting system — a constant across Benante's modern Starclas
 
 Charlie Benante's signature Tama steel snare on For All Kings delivered the most precisely captured version of his signature sound in any Anthrax recording. Jay Ruston's five years of experience working with Benante's setup translated into a snare placement in the mix that was both more forward and more detailed than on Worship Music — the steel shell's high-frequency content, the die-cast hoops' focused resonance control, and Benante's high-tension tuning preference all resolved into a drum sound that was immediately identifiable as his.
 
-The steel shell's bright, aggressive character suited For All Kings' slightly harder, darker musical identity. Where Worship Music's production had been bright and celebratory to match the Belladonna reunion energy, For All Kings carried more weight and muscle in its arrangements — and Ruston's snare presentation matched that shift. The crack on "Evil Twin" and "Zero Tolerance" is authoritative and physical, landing with the kind of conviction that Grammy-nominated metal performances require.
+The steel shell's bright, aggressive character suited For All Kings' slightly harder, darker musical identity. Where Worship Music's production had been bright and celebratory to match the Belladonna reunion energy, For All Kings carried more weight and muscle in its arrangements — and Ruston's snare presentation matched that shift. The crack on "Evil Twin" and "Zero Tolerance" is authoritative and physical, landing with the kind of conviction that modern thrash performances require.
 
 Benante's high-tension tuning approach on For All Kings followed the same philosophy he had used throughout the modern Tama era: maximize the initial transient, minimize ring, and produce a drum that cuts through dense guitar production without needing to be mixed forward at the expense of other elements. The die-cast hoops contributed the focused, tight rim character that Benante's aggressive rimshot technique exploits to maximum effect throughout the album.
 
@@ -59,7 +59,7 @@ The 22" 2002 Heavy Ride sustained its clear bell character under Benante's power
 
 ## The Modern Arc Closed: Charlie Benante at His Peak
 
-For All Kings is the record that completed Charlie Benante's modern discography and confirmed that his creative and technical peak was not behind him but ongoing. The Grammy nomination for "Evil Twin," the #9 US chart debut, and the critical consensus that the album ranked among Anthrax's finest work all pointed to the same conclusion: 33 years into his professional career, Charlie Benante was playing and composing at the highest level of his life.
+For All Kings is the record that completed Charlie Benante's modern discography and confirmed that his creative and technical peak was not behind him but ongoing. The #9 US chart debut and the critical consensus that the album ranked among Anthrax's finest work both pointed to the same conclusion: 33 years into his professional career, Charlie Benante was playing and composing at the highest level of his life.
 
 The drum sound on For All Kings — captured by Jay Ruston at Sphere Studios with five years of refined experience working with Benante's setup — is the definitive modern documentation of his playing: the Tama Starclassic Maple's warm, balanced tone; the signature snare's authoritative crack; the Speed Cobra double bass in its first confident studio outing following Benante's 2013 switch; and the Paiste 2002/Signature/RUDE cymbal configuration that served every moment of the album's widest compositional range.
 
@@ -67,7 +67,6 @@ For the album that preceded For All Kings and initiated the modern Grammy-era ar
 
 ## Key Facts
 
-- Grammy nominated: Best Metal Performance for 'Evil Twin' (59th Grammy Awards, 2017) — second consecutive Grammy nod after Worship Music
 - Debuted #9 US Billboard 200 and No. 21 UK Albums Chart
 - Jay Ruston returns for second consecutive Anthrax album — most refined Sphere Studios drum sound to date
 - Benante's first Anthrax studio album recorded on Tama Speed Cobra pedals, after switching from his chain-drive setup in 2013
@@ -89,11 +88,11 @@ A: Charlie Benante used a Tama Starclassic Maple kit on For All Kings (2016), co
 
 **Q: Was For All Kings Grammy nominated?**
 
-A: Yes. Anthrax received a Grammy nomination for Best Metal Performance at the 59th Grammy Awards (2017) for the track 'Evil Twin' from For All Kings. This was Anthrax's second consecutive Grammy nomination — following Worship Music's 'In the End' nomination at the 54th Grammy Awards in 2012 — placing the band in a select group of contemporary metal acts with back-to-back Grammy recognition. The album debuted at #9 on the US Billboard 200 and No. 21 on the UK Albums Chart.
+A: No. Neither For All Kings nor 'Evil Twin' appears on the Recording Academy's nominee lists for the 59th Annual Grammy Awards (2017). Anthrax's Grammy nominations of that period were 'I'm Alive' (55th, 2013), 'T.N.T.' (56th, 2014) and 'Neon Knights' (57th, 2015) — none of them from For All Kings. The album debuted at #9 on the US Billboard 200 and No. 21 on the UK Albums Chart.
 
 **Q: What is Charlie Benante's drum setup on 'Evil Twin'?**
 
-A: 'Evil Twin' from For All Kings (2016) features Charlie Benante on Tama Starclassic Maple with dual 22" x 18" bass drums, his Tama Charlie Benante Signature steel snare, and Paiste 2002/Signature cymbals. The Grammy-nominated track is a mid-tempo composition that centers on Benante's snare backbeat and controlled hi-hat work — the Speed Cobra double bass appears as a structural accent rather than a constant presence, reflecting the mature compositional approach that distinguishes For All Kings from Anthrax's classic thrash recordings. For comparison with the classic era, see the [Among the Living drum setup article](/articles/charlie-benante-among-the-living-drum-setup).
+A: 'Evil Twin' from For All Kings (2016) features Charlie Benante on Tama Starclassic Maple with dual 22" x 18" bass drums, his Tama Charlie Benante Signature steel snare, and Paiste 2002/Signature cymbals. The track is a mid-tempo composition that centers on Benante's snare backbeat and controlled hi-hat work — the Speed Cobra double bass appears as a structural accent rather than a constant presence, reflecting the mature compositional approach that distinguishes For All Kings from Anthrax's classic thrash recordings. For comparison with the classic era, see the [Among the Living drum setup article](/articles/charlie-benante-among-the-living-drum-setup).
 
 **Q: How does For All Kings compare to Worship Music drum-wise?**
 
@@ -121,4 +120,4 @@ A: Charlie Benante switched to Tama Speed Cobra pedals in 2013, replacing the ch
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

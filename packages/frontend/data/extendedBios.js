@@ -5514,7 +5514,7 @@ Beyond his drumming, Benante is Anthrax's main composer and a talented graphic a
           { name: 'Anthrax - Among the Living', year: 1987, label: 'Island', note: 'Breakthrough album' },
           { name: 'Anthrax - Persistence of Time', year: 1990, label: 'Island', note: 'Technical peak' },
           { name: 'Anthrax - Worship Music', year: 2011, label: 'Megaforce', note: 'Triumphant return' },
-          { name: 'Anthrax - For All Kings', year: 2016, label: 'Megaforce', note: 'Grammy-nominated' },
+          { name: 'Anthrax - For All Kings', year: 2016, label: 'Megaforce', note: 'Debuted at No. 9 on the Billboard 200' },
           { name: 'Solo - Silver Linings', year: 2021, label: 'Megaforce', note: 'COVID-era solo album' }
         ],
         tours: [

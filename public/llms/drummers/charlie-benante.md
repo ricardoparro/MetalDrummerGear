@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/charlie-benante"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-31"
 ---
 
 # Charlie Benante — Drum Kit & Gear Setup
@@ -84,7 +84,7 @@ Charlie Benante is credited with pioneering several techniques that became stand
 - **Anthrax - Among the Living** (1987, Island) — Breakthrough album
 - **Anthrax - Persistence of Time** (1990, Island) — Technical peak
 - **Anthrax - Worship Music** (2011, Megaforce) — Triumphant return
-- **Anthrax - For All Kings** (2016, Megaforce) — Grammy-nominated
+- **Anthrax - For All Kings** (2016, Megaforce) — Debuted at No. 9 on the Billboard 200
 - **Solo - Silver Linings** (2021, Megaforce) — COVID-era solo album
 
 **Tours:**
@@ -220,4 +220,4 @@ Dated brand-endorsement timeline: [Charlie Benante's endorsement history](https:
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

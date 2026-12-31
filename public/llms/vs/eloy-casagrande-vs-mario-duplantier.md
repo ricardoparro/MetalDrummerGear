@@ -38,7 +38,7 @@ Eloy plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums and 
 
 ## Influence & Legacy
 
-Eloy's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
+Eloy's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way.
 
 ## Verdict
 
@@ -53,7 +53,7 @@ A: Eloy Casagrande joined Sepultura at just 20 in 2011, spending 13 years drivin
 A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
 
 **Q: How did Eloy Casagrande and Mario Duplantier influence modern metal drumming?**
-A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
+A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way.
 
 ---
 
@@ -64,4 +64,4 @@ A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of t
 
 ---
 
-*Last updated: 2026-12-15 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

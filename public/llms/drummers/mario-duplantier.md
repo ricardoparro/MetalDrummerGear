@@ -6,7 +6,7 @@ country: "France"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/mario-duplantier"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2026-12-31"
 ---
 
 # Mario Duplantier — Drum Kit & Gear Setup
@@ -46,7 +46,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
 - **2001** — Released debut album "Terra Incognita" (as Gojira)
 - **2005** — Released "From Mars to Sirius," international breakthrough
 - **2008** — Released "The Way of All Flesh," critical acclaim worldwide
-- **2012** — Released "L'Enfant Sauvage," Gojira's first Grammy nomination
+- **2012** — Released "L'Enfant Sauvage"
 - **2016** — Released "Magma," reaching #1 on Billboard Hard Rock chart
 - **2021** — Released "Fortitude," achieving mainstream success
 - **2022** — Won "Best Metal Performance" Grammy nomination for "Amazonia"
@@ -76,7 +76,7 @@ Mario Duplantier's drumming style is characterized by incredible power, tribal r
 - **Gojira - The Link** (2003, Listenable) — Sound evolution
 - **Gojira - From Mars to Sirius** (2005, Listenable) — International breakthrough
 - **Gojira - The Way of All Flesh** (2008, Prosthetic) — Critical acclaim
-- **Gojira - L'Enfant Sauvage** (2012, Roadrunner) — First Grammy nod
+- **Gojira - L'Enfant Sauvage** (2012, Roadrunner)
 - **Gojira - Magma** (2016, Roadrunner) — Mainstream breakthrough
 - **Gojira - Fortitude** (2021, Roadrunner) — Environmental themes
 
@@ -253,4 +253,4 @@ Dated brand-endorsement timeline: [Mario Duplantier's endorsement history](https
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

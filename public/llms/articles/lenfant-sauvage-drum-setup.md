@@ -1,6 +1,6 @@
 # L'Enfant Sauvage Drum Setup: Mario Duplantier's Tama Bubinga Breakthrough
 
-> Discover Mario Duplantier's complete drum kit on Gojira's Grammy-nominated L'Enfant Sauvage. Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, and the gear behind the title track and 'Explosia'.
+> Discover Mario Duplantier's complete drum kit on Gojira's L'Enfant Sauvage. Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, and the gear behind the title track and 'Explosia'.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mario Duplantier](/llms/drummers/mario-duplantier.md)
@@ -16,7 +16,7 @@ Released on June 26, 2012, "L'Enfant Sauvage" is the album that transformed Goji
 
 At the core of this transformation was Mario Duplantier continuing to refine his longtime Tama and Zildjian setup. Building on the Starclassic Bubinga kit and Zildjian K Custom/A Custom cymbals established on "The Way of All Flesh," Mario dialed in the setup further for this record. The refinement was not cosmetic — it sharpened the tonal character of his playing, introducing a new depth and clarity that suited Gojira's expanding sonic ambitions.
 
-The title track, "L'Enfant Sauvage," earned the band a Grammy nomination for Best Hard Rock/Metal Performance at the 2013 ceremony and landed Gojira on the cover of Guitar World. For a French progressive death metal band, this was extraordinary mainstream recognition — proof that uncompromising heavy music could reach beyond the underground when played with genuine artistry.
+The title track, "L'Enfant Sauvage," landed Gojira on the cover of Guitar World. For a French progressive death metal band, this was extraordinary mainstream recognition — proof that uncompromising heavy music could reach beyond the underground when played with genuine artistry.
 
 Mario's drumming on this album is his most compositionally sophisticated. Where "The Way of All Flesh" demonstrated technical mastery, "L'Enfant Sauvage" reveals a drummer who has internalized his technique so completely that he can think purely in terms of music. The Tama Bubinga shells responded to his touch with the same density and warmth that had defined his sound since "From Mars to Sirius" — and you can hear him exploring the full range of that palette throughout the record.
 
@@ -71,7 +71,7 @@ The 21" Z Custom Mega Bell Ride has a clear, defined bell that Mario exploits fo
 
 Mario Duplantier's Tama/Zildjian setup on this album was refined rather than replaced. It was a deliberate sonic sharpening — from the dark, organic density of the earlier Tama/Zildjian years to the clear, projected authority of a more articulate Bubinga and K Custom/A Custom voicing. Every element of the refined setup served the new direction: more defined, more confident, more present.
 
-The Grammy nomination validated what Gojira fans already knew: that Mario is among the most complete drummers in modern metal. Not just technically proficient — every aspect of his playing is unified by musical intelligence. He plays for the song, not for the drummer. He plays for the room, not for the gear.
+The album confirmed what Gojira fans already knew: that Mario is among the most complete drummers in modern metal. Not just technically proficient — every aspect of his playing is unified by musical intelligence. He plays for the song, not for the drummer. He plays for the room, not for the gear.
 
 The Tama Starclassic Bubinga kit, Zildjian K Custom/A Custom cymbals, Tama Iron Cobra pedals, and Tama signature sticks are the tools of a master craftsman at his most deliberate. They do not define his playing; they enable it.
 
@@ -79,7 +79,6 @@ The Tama Starclassic Bubinga kit, Zildjian K Custom/A Custom cymbals, Tama Iron 
 - **Refinement requires commitment**: Sharpening a setup mid-career takes discipline; Mario executed the refinement flawlessly
 - **Brightness serves clarity**: Sometimes a more forward-sounding cymbal voicing serves the mix better than a darker, more complex one
 - **Endorsements should serve art**: The refined Tama/Zildjian voicing matched Gojira's sonic evolution, not just a business arrangement
-- **Grammy recognition follows artistic authenticity**: The title track is Grammy-worthy because it is genuinely great, not because it was designed to be
 - **Evolution without abandonment**: Refined gear, same philosophy — tribal grooves, dual kicks, melodic toms
 
 For drummers who want to understand how Mario Duplantier became one of the defining metal drummers of his generation, "L'Enfant Sauvage" is the essential document. It is where the wild child learned that mastery and ferocity are not opposites.
@@ -89,7 +88,6 @@ For drummers who want to understand how Mario Duplantier became one of the defin
 ## Key Facts
 
 - Recorded at Silvercord Studio, Joe Duplantier's Brooklyn home studio
-- Grammy nominated for Best Hard Rock/Metal Performance (2013)
 - Mario's continued refinement of his long-running Tama/Zildjian setup
 - Guitar World cover story and mainstream breakthrough
 - Tama Starclassic Bubinga kit — dense, resonant shells carried from earlier albums
@@ -114,7 +112,7 @@ A: Mario Duplantier continued playing Zildjian K Custom and A Custom cymbals for
 
 **Q: Was L'Enfant Sauvage Grammy nominated?**
 
-A: Yes. Gojira received a Grammy nomination for Best Hard Rock/Metal Performance at the 2013 Grammy Awards for the title track 'L'Enfant Sauvage.' This was a landmark achievement for a French progressive death metal band and confirmed the album's crossover appeal. The band also appeared on the cover of Guitar World magazine during this album cycle — extraordinary mainstream recognition for an uncompromising heavy metal act.
+A: No. L'Enfant Sauvage did not receive a Grammy nomination. Gojira's first Grammy nominations came in 2017, for 'Silvera' (Best Metal Performance) and Magma (Best Rock Album). The band did appear on the cover of Guitar World magazine during the L'Enfant Sauvage album cycle.
 
 ## Related Articles
 
@@ -134,4 +132,4 @@ A: Yes. Gojira received a Grammy nomination for Best Hard Rock/Metal Performance
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

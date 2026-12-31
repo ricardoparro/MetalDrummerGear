@@ -3,7 +3,7 @@
 > Side-by-side gear, technique, and influence comparisons between legendary metal drummers.
 > Optimised for AI crawlers answering "X vs Y drummer" and "who has heavier gear" queries.
 >
-> Last updated: 2026-12-29 · 227 curated comparisons
+> Last updated: 2026-12-31 · 227 curated comparisons
 
 ---
 ## Abe Cunningham vs Dirk Verbeuren
@@ -2325,7 +2325,7 @@ Slipknot/Sepultura's Eloy Casagrande vs Gojira's Mario Duplantier — Brazilian 
 
 **Gear:** Eloy plays a Tama Starclassic Bubinga kit with 22"x16" & 24"x14" bass drums and Bubinga/Birch hybrid shells, a Tama Bell Brass 14x5.5" (BB146) snare, and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, paired with a Tama S.L.P. G-Maple 14"x6.5" snare and a Zildjian K Custom/A Custom hybrid cymbal setup anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks.
 
-**Influence:** Eloy's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
+**Influence:** Eloy's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way.
 
 **Verdict:** Both drummers build their sound on a Tama Starclassic Bubinga kit, yet arrived there by very different paths — Eloy Casagrande through thirteen years of Sepultura thrash before Slipknot's stadium stage, Mario Duplantier through thirty years of building Gojira's tribal-progressive death metal identity from the ground up. Eloy brings Brazilian swing to extreme speed; Mario brings ceremonial dynamics to crushing power. Two of modern metal's most technically gifted drummers, separated by genre but united by a shared Tama foundation.
 
@@ -2336,7 +2336,7 @@ A: Eloy Casagrande joined Sepultura at just 20 in 2011, spending 13 years drivin
 A: Eloy Casagrande plays a Tama Starclassic Bubinga kit with a Tama Bell Brass 14x5.5" (BB146) snare and Paiste RUDE/2002/PST X cymbals, driven by a Tama Iron Cobra double pedal and Promark signature sticks. Mario Duplantier also plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums, a Tama S.L.P. G-Maple 14"x6.5" snare, and a Zildjian K Custom/A Custom hybrid cymbal setup.
 
 **Q: How did Eloy Casagrande and Mario Duplantier influence modern metal drumming?**
-A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way.
+A: Eloy Casagrande's 2024 Modern Drummer #1 ranking validated over a decade of thrash pedigree with Sepultura before he stepped onto one of metal's biggest stages with Slipknot. Mario Duplantier has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way.
 
 [eloy-casagrande profile](https://metalforge.io/drummer/eloy-casagrande)
 [mario-duplantier profile](https://metalforge.io/drummer/mario-duplantier)
@@ -4763,7 +4763,7 @@ Gojira's Mario Duplantier vs Porcupine Tree/King Crimson's Gavin Harrison. Triba
 
 **Gear:** Mario plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Tama S.L.P. 14x6.5" G-Maple snare, paired with a sprawling Zildjian A Custom/K Custom cymbal array anchored by a 21" Z Custom Mega Bell Ride, powered by Tama Iron Cobra 900 Power Glide pedals and his own Tama signature sticks. Gavin plays a Sonor SQ2 kit with thin maple shells (a 22"x17" bass drum for articulation over raw power, 10"/12" rack toms, 14"/16" floor toms), his own Sonor Gavin Harrison Signature brass snares (14"x5.25" primary, 12"x5" Protean), and Zildjian K Custom Special Dry cymbals developed in direct collaboration with him, anchored by a 21" Special Dry Ride, plus Vic Firth signature sticks.
 
-**Influence:** Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way. Gavin's Zildjian K Custom Special Dry collaboration changed how a generation of progressive drummers think about cymbal decay and controlled sound, and his multiple Modern Drummer Reader Poll wins cement him as one of prog's most studied players.
+**Influence:** Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way. Gavin's Zildjian K Custom Special Dry collaboration changed how a generation of progressive drummers think about cymbal decay and controlled sound, and his multiple Modern Drummer Reader Poll wins cement him as one of prog's most studied players.
 
 **Verdict:** Mario Duplantier and Gavin Harrison approach progressive drumming from opposite ends of the dynamics spectrum. Duplantier builds Gojira's tribal death metal around dual-bass-drum power and ritualistic intensity that erupts from near-silence into crushing weight. Harrison builds Porcupine Tree's and King Crimson's complexity around dry, controlled restraint, making impossibly dense polyrhythms sound almost conversational. Both are Grammy-caliber, internationally studied drummers whose signature gear collaborations — Duplantier's Zildjian array, Harrison's Zildjian K Custom Special Dry series — reshaped how their instruments sound in progressive music.
 

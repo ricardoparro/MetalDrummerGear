@@ -38,7 +38,7 @@ Mario plays a Tama Starclassic Bubinga kit with dual 22"x18" bass drums and a Ta
 
 ## Influence & Legacy
 
-Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning multiple Grammy nominations for "L'Enfant Sauvage," "Amazonia," and "Fortitude" along the way. Gavin's Zildjian K Custom Special Dry collaboration changed how a generation of progressive drummers think about cymbal decay and controlled sound, and his multiple Modern Drummer Reader Poll wins cement him as one of prog's most studied players.
+Mario has spent nearly three decades shaping progressive death metal's tribal, dynamics-first sound with Gojira, earning Grammy nominations for "Silvera," "Amazonia" and the album Magma along the way. Gavin's Zildjian K Custom Special Dry collaboration changed how a generation of progressive drummers think about cymbal decay and controlled sound, and his multiple Modern Drummer Reader Poll wins cement him as one of prog's most studied players.
 
 ## Verdict
 
@@ -67,4 +67,4 @@ A: Mario Duplantier co-founded and has drummed for Gojira since 1996. Gavin Harr
 
 ---
 
-*Last updated: 2026-12-16 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

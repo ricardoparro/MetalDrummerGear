@@ -16,7 +16,7 @@ Released on April 30, 2021, Gojira's seventh studio album *Fortitude* arrived as
 
 At the center of this evolution sits Mario Duplantier's most refined setup to date. For *Fortitude*, Mario continued to refine his longtime Tama Starclassic Bubinga kit — the culmination of his long-running relationship with the brand. The result is a drum sound that combines the punch and clarity he developed through the Magma years with a new dimensional richness: deeper resonance, more complex overtones, and a physical presence that commands the record's ambitious arrangements.
 
-The album's Grammy credential is "Amazonia" — nominated for Best Metal Performance at the 65th Grammy Awards (2023). The track is a thunderous environmental anthem, built around one of Mario's most powerful drum performances: a driving, intensely physical pattern that never sacrifices musicality for aggression. That a Grammy nomination came from such an uncompromising track is a testament to how completely Gojira had made their vision accessible without diluting it.
+The album's Grammy credential is "Amazonia" — nominated for Best Metal Performance at the 64th Grammy Awards (2022). The track is a thunderous environmental anthem, built around one of Mario's most powerful drum performances: a driving, intensely physical pattern that never sacrifices musicality for aggression. That a Grammy nomination came from such an uncompromising track is a testament to how completely Gojira had made their vision accessible without diluting it.
 
 *Fortitude* debuted on international charts, continuing the commercial trajectory that *Magma* had established. The album was self-produced by Joe Duplantier at Silver Cord Studio in New York — but with a crucial new element: mixing by Andy Wallace, the legendary engineer behind Nirvana's *Nevermind*, Rage Against the Machine's debut, and System of a Down's *Toxicity*. Wallace's touch elevated the drum sound to a new standard of clarity and power, giving Mario's Tama kit the full-frequency impact it deserved.
 
@@ -85,7 +85,7 @@ For the complete Gojira arc, trace the journey: [From Mars to Sirius drum setup]
 ## Key Facts
 
 - Released April 30, 2021 — Gojira's seventh studio album
-- "Amazonia" nominated for Best Metal Performance at Grammy 65 (2023)
+- "Amazonia" nominated for Best Metal Performance at the 64th Grammy Awards (2022)
 - Tama Starclassic Bubinga drum kit — Mario's most evolved gear configuration
 - Mixed by Andy Wallace (Nirvana, Rage Against the Machine, System of a Down)
 - Self-produced by Joe Duplantier at Silver Cord Studio, New York
@@ -106,7 +106,7 @@ A: On Fortitude (2021), Mario Duplantier played a Tama Starclassic Bubinga drum 
 
 **Q: Was "Amazonia" from Fortitude nominated for a Grammy?**
 
-A: Yes. "Amazonia" by Gojira, from the album Fortitude (2021), was nominated for Best Metal Performance at the 65th Grammy Awards (2023). The track is an environmental anthem and features one of Mario Duplantier's most physically powerful recorded drum performances — a relentless, anthemic groove that drives the track's message with uncompromising intensity. The nomination followed Gojira's first Grammy nomination for "Silvera" from Magma at the 59th Grammy Awards (2017), establishing the band as consistent Grammy contenders in the metal performance category.
+A: Yes. "Amazonia" by Gojira, from the album Fortitude (2021), was nominated for Best Metal Performance at the 64th Grammy Awards (2022). The track is an environmental anthem and features one of Mario Duplantier's most physically powerful recorded drum performances — a relentless, anthemic groove that drives the track's message with uncompromising intensity. The nomination followed Gojira's first Grammy nomination for "Silvera" from Magma at the 59th Grammy Awards (2017), establishing the band as consistent Grammy contenders in the metal performance category.
 
 **Q: How does the Fortitude drum setup compare to the Magma era?**
 
@@ -134,4 +134,4 @@ A: Fortitude was self-produced by Joe Duplantier at Silver Cord Studio in New Yo
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

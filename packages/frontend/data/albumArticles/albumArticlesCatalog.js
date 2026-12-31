@@ -5815,10 +5815,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2012,
     "genre": "Progressive Death Metal",
     "title": "L'Enfant Sauvage Drum Setup: Mario Duplantier's Tama Bubinga Breakthrough",
-    "description": "Discover Mario Duplantier's complete drum kit on Gojira's Grammy-nominated L'Enfant Sauvage. Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, and the gear behind the title track and 'Explosia'.",
+    "description": "Discover Mario Duplantier's complete drum kit on Gojira's L'Enfant Sauvage. Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, and the gear behind the title track and 'Explosia'.",
     "ogImage": "/images/albums/lenfant-sauvage-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Joe Duplantier"
@@ -5889,7 +5889,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover Mario Duplantier's complete drum setup on Gojira's Fortitude (2021). Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbal endorsement, Tama hardware, and the Grammy-nominated 'Amazonia' drum performance.",
     "ogImage": "/images/albums/fortitude-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Roadrunner Records / Mercury KX",
     "producer": "Joe Duplantier (mixed by Andy Wallace)"

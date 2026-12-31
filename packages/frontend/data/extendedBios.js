@@ -1256,7 +1256,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
           { year: '2001', event: 'Released debut album "Terra Incognita" (as Gojira)' },
           { year: '2005', event: 'Released "From Mars to Sirius," international breakthrough' },
           { year: '2008', event: 'Released "The Way of All Flesh," critical acclaim worldwide' },
-          { year: '2012', event: 'Released "L\'Enfant Sauvage," Gojira\'s first Grammy nomination' },
+          { year: '2012', event: 'Released "L\'Enfant Sauvage"' },
           { year: '2016', event: 'Released "Magma," reaching #1 on Billboard Hard Rock chart' },
           { year: '2021', event: 'Released "Fortitude," achieving mainstream success' },
           { year: '2022', event: 'Won "Best Metal Performance" Grammy nomination for "Amazonia"' }
@@ -1286,7 +1286,7 @@ Mario's drumming combines crushing power with technical precision, featuring com
           { name: 'Gojira - The Link', year: 2003, label: 'Listenable', note: 'Sound evolution' },
           { name: 'Gojira - From Mars to Sirius', year: 2005, label: 'Listenable', note: 'International breakthrough' },
           { name: 'Gojira - The Way of All Flesh', year: 2008, label: 'Prosthetic', note: 'Critical acclaim' },
-          { name: 'Gojira - L\'Enfant Sauvage', year: 2012, label: 'Roadrunner', note: 'First Grammy nod' },
+          { name: 'Gojira - L\'Enfant Sauvage', year: 2012, label: 'Roadrunner' },
           { name: 'Gojira - Magma', year: 2016, label: 'Roadrunner', note: 'Mainstream breakthrough' },
           { name: 'Gojira - Fortitude', year: 2021, label: 'Roadrunner', note: 'Environmental themes' }
         ],

@@ -7,14 +7,14 @@
 **Band / Album:** Fear Factory — *Demanufacture* (1995)
 **Genre:** Industrial Metal
 **Label:** Roadrunner Records
-**Studio:** Indigo Ranch Studios, Malibu, CA
-**Producer:** Colin Richardson & Rhys Fulber (after aborted initial sessions with Ross Robinson)
+**Studio:** Bearsville Studios, New York
+**Producer:** Colin Richardson, Rhys Fulber and Fear Factory
 
 ## Overview
 
 Released on June 13, 1995, Fear Factory's *Demanufacture* is the record that gave industrial metal its drumming template. Certified Gold in the United States by the RIAA, the album fused death metal aggression, groove metal riffing, and electronic programming into a genre-defining sound — and at the center of that sound was Raymond Herrera's hybrid acoustic/electronic kit, played with a mechanical precision that no metal drummer had achieved at that tempo before.
 
-*Demanufacture* was recorded at Indigo Ranch Studios in Malibu, California, and produced by Colin Richardson, with additional production and programming from Rhys Fulber of Front Line Assembly. The album's sessions initially began with Ross Robinson, but that material was ultimately scrapped and re-recorded under Richardson's production — a decision that shaped the tighter, more mechanically precise drum sound the finished album is known for. Fulber's electronic programming background gave the record's triggered drum signals an industrial sheen that had no real precedent in metal production up to that point.
+*Demanufacture* was recorded at Bearsville Studios in New York and produced by Colin Richardson, Rhys Fulber (of Front Line Assembly) and Fear Factory. According to Louder's account of the making of the album, the sessions started in Chicago before the band and producer relocated to Bearsville, and Canadian producer Greg Reely was later brought in for the mix. Fulber's electronic programming background gave the record's triggered drum signals an industrial sheen that had no real precedent in metal production up to that point.
 
 Herrera's setup for *Demanufacture* was built around Tama Starclassic drums, fully triggered with ddrum and Roland sensors across the kick drums, snare, and toms, driven by a DW 5000 Series double pedal and cut through by Zildjian Z Custom cymbals. What made the record a landmark wasn't just the gear — it was how Herrera used it. The title track and "Replica" feature machine-gun double-kick patterns at a level of sixteenth-note consistency that redefined what double bass drumming could sound like in a metal context, directly influencing the generation of industrial and groove metal drummers that followed, from Robb Flynn's Machine Head collaborators to countless nu-metal and industrial acts of the late 1990s.
 
@@ -31,7 +31,7 @@ This article breaks down every component of Herrera's *Demanufacture* kit and ex
 
 ### Tama Starclassic: Building the Industrial Metal Template
 
-Raymond Herrera's Tama Starclassic kit on *Demanufacture* established the hybrid acoustic/electronic architecture that would define Fear Factory's sound for the rest of the decade. Maple Starclassic shells gave the kit a resonant acoustic body, while a full complement of ddrum and Roland triggers on every drum layered an electronically processed sample beneath each stroke — the combination that producer Colin Richardson and co-producer Rhys Fulber used to sculpt the album's mechanical, industrial character at Indigo Ranch Studios.
+Raymond Herrera's Tama Starclassic kit on *Demanufacture* established the hybrid acoustic/electronic architecture that would define Fear Factory's sound for the rest of the decade. Maple Starclassic shells gave the kit a resonant acoustic body, while a full complement of ddrum and Roland triggers on every drum layered an electronically processed sample beneath each stroke — the combination that producer Colin Richardson and co-producer Rhys Fulber used to sculpt the album's mechanical, industrial character at Bearsville Studios.
 
 The double 22" kick drum configuration was the engine of the record. On the title track and "Replica," Herrera's kick patterns run in sustained sixteenth-note grids at tempos that made the drums function almost like a sequencer — a rhythmic constant underpinning the guitar riffs rather than simply accenting them. Each stroke fired its ddrum trigger with the same velocity and timing as the last, giving the kick drum sound a machine-like consistency that mirrored the album's lyrical themes of industrial dehumanization.
 
@@ -51,7 +51,7 @@ The china cymbal gets particular emphasis on *Demanufacture* — its aggressive,
 
 ## Demanufacture: The Blueprint for Industrial Metal Drumming
 
-Fear Factory's *Demanufacture* is the record where industrial metal drumming was invented in practice rather than theory. Raymond Herrera's Tama Starclassic kit — fully triggered with ddrum and Roland sensors, driven by a DW 5000 Series double pedal, cut through by Zildjian Z Custom cymbals — gave producers Colin Richardson and Rhys Fulber the raw material to sculpt a drum sound that matched the album's mechanical, dehumanized concept at Indigo Ranch Studios. Thirty years on, it remains the first reference point for any drummer building a triggered hybrid kit for heavy music.
+Fear Factory's *Demanufacture* is the record where industrial metal drumming was invented in practice rather than theory. Raymond Herrera's Tama Starclassic kit — fully triggered with ddrum and Roland sensors, driven by a DW 5000 Series double pedal, cut through by Zildjian Z Custom cymbals — gave producers Colin Richardson and Rhys Fulber the raw material to sculpt a drum sound that matched the album's mechanical, dehumanized concept at Bearsville Studios. Thirty years on, it remains the first reference point for any drummer building a triggered hybrid kit for heavy music.
 
 The gear that made it possible:
 
@@ -73,7 +73,7 @@ For deeper exploration:
 ## Key Facts
 
 - Released June 13, 1995 — Gold-certified (RIAA) US, the album that defined industrial metal drumming
-- Recorded at Indigo Ranch Studios, Malibu, CA; produced by Colin Richardson & Rhys Fulber after scrapped initial Ross Robinson sessions
+- Recorded at Bearsville Studios, New York; produced by Colin Richardson, Rhys Fulber and Fear Factory
 - Tama Starclassic with full ddrum/Roland trigger integration across kick, snare, and toms
 - DW 5000 Series Double Pedal driving the machine-gun double-kick patterns on "Replica" and the title track
 - Zildjian Z Custom cymbals for upper-frequency cut through industrial metal's dense guitar wall
@@ -81,7 +81,7 @@ For deeper exploration:
 - Tama Starclassic — maple shells for consistent trigger response, first deployed at this scale on Demanufacture
 - Double 22" bass drums with individual ddrum triggers — the machine-gun double-kick engine behind "Replica" and the title track
 - All toms triggered — acoustic resonance layered with electronic samples for the album's mechanical character
-- Recorded at Indigo Ranch Studios, Malibu, CA under producer Colin Richardson
+- Recorded at Bearsville Studios, New York; produced by Colin Richardson, Rhys Fulber and Fear Factory
 - Estimated kit value: $3,000–5,500 (Tama Starclassic shell pack)
 - Estimated snare value: $400–800
 
@@ -97,11 +97,11 @@ A: Herrera's double-kick patterns on *Demanufacture* — most notably on "Replic
 
 **Q: What defined Fear Factory's sound on Demanufacture?**
 
-A: Two elements defined *Demanufacture*'s sound: the collision of death metal aggression with groove metal riffing on guitar, and Raymond Herrera's hybrid acoustic/electronic drum kit underneath it. Herrera's Tama Starclassic drums, triggered throughout with ddrum and Roland sensors, produced a mechanical, processed drum sound that matched the album's lyrical themes of industrial dehumanization — a sonic idea that had no direct precedent in metal production up to that point. Producer Colin Richardson, working with co-producer Rhys Fulber at Indigo Ranch Studios after scrapping an earlier attempt with Ross Robinson, sculpted that hybrid drum signal into the tight, robotic sound that became industrial metal's production template. Robb Flynn has cited *Demanufacture* as a key influence on the industrial/groove metal crossover, and the album remains the reference point cited by drummers building hybrid triggered kits three decades later.
+A: Two elements defined *Demanufacture*'s sound: the collision of death metal aggression with groove metal riffing on guitar, and Raymond Herrera's hybrid acoustic/electronic drum kit underneath it. Herrera's Tama Starclassic drums, triggered throughout with ddrum and Roland sensors, produced a mechanical, processed drum sound that matched the album's lyrical themes of industrial dehumanization — a sonic idea that had no direct precedent in metal production up to that point. Producer Colin Richardson, working with co-producer Rhys Fulber at Bearsville Studios, sculpted that hybrid drum signal into the tight, robotic sound that became industrial metal's production template. Robb Flynn has cited *Demanufacture* as a key influence on the industrial/groove metal crossover, and the album remains the reference point cited by drummers building hybrid triggered kits three decades later.
 
 **Q: Who produced Demanufacture and where was it recorded?**
 
-A: *Demanufacture* was recorded at Indigo Ranch Studios in Malibu, California, and produced by Colin Richardson, with additional production and electronic programming from Rhys Fulber of Front Line Assembly. The album's sessions originally began with producer Ross Robinson, but that material was ultimately scrapped and the album was re-recorded under Richardson's production — a decision that shaped the tighter, more mechanically precise final drum sound. Fulber's background in electronic programming gave the triggered drum signals an industrial sheen that became the template for the genre. Roadrunner Records released the album on June 13, 1995; it went on to achieve Gold certification (RIAA) in the United States.
+A: *Demanufacture* was recorded at Bearsville Studios in New York and produced by Colin Richardson, Rhys Fulber (of Front Line Assembly) and Fear Factory. According to Louder's account of the making of the album, the sessions started in Chicago before the band and producer relocated to Bearsville, and Canadian producer Greg Reely was later brought in for the mix. Fulber's background in electronic programming gave the triggered drum signals an industrial sheen that became the template for the genre. Roadrunner Records released the album on June 13, 1995; it went on to achieve Gold certification (RIAA) in the United States.
 
 **Q: What are the most important drum tracks on Demanufacture?**
 
@@ -120,4 +120,4 @@ A: The title track "Demanufacture" and "Replica" are the essential Herrera perfo
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

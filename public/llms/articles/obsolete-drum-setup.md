@@ -7,16 +7,16 @@
 **Band / Album:** Fear Factory — *Obsolete* (1998)
 **Genre:** Industrial Metal / Alternative Metal
 **Label:** Roadrunner Records
-**Studio:** Track Record Studios, Hollywood, CA
-**Producer:** Rhys Fulber & Bill Gould
+**Studio:** Mushroom Studios and Armoury Studios, Vancouver
+**Producer:** Fear Factory, Rhys Fulber and Greg Reely
 
 ## Overview
 
 Released on August 25, 1998, Fear Factory's *Obsolete* is the band's commercial apex — the album that pushed their industrial metal sound to its widest audience, achieved Platinum certification in the United States, and delivered two of the most recognizable tracks in the Fear Factory catalog: "Edgecrusher" and "Resurrection."
 
-Produced by Rhys Fulber (of Front Line Assembly) and Bill Gould (bassist of Faith No More), *Obsolete* refined the drum sound Herrera had developed on *Demanufacture* (1995) into something more polished and electronically sophisticated. Where *Demanufacture* had a raw, aggressive quality in its drum production, *Obsolete* sits in a sonically cleaner, more spacious environment — the triggered drum samples more precisely shaped, the electronic processing more integrated with the acoustic performance.
+Produced by Fear Factory, Rhys Fulber (of Front Line Assembly) and Greg Reely at Mushroom Studios and Armoury Studios in Vancouver, *Obsolete* refined the drum sound Herrera had developed on *Demanufacture* (1995) into something more polished and electronically sophisticated. Where *Demanufacture* had a raw, aggressive quality in its drum production, *Obsolete* sits in a sonically cleaner, more spacious environment — the triggered drum samples more precisely shaped, the electronic processing more integrated with the acoustic performance.
 
-Herrera's kit for *Obsolete* remained consistent with his *Demanufacture* setup: Tama Starclassic drums with full ddrum/Roland trigger integration, Zildjian Z Custom cymbals, and DW 5000 Series double bass pedals. The difference was in how producer Rhys Fulber — an electronic music producer by background — deployed the triggered signals. Fulber's familiarity with electronic production gave the Obsolete drum sound a more sculpted, processed character than the rawer approach Ross Robinson had brought to *Demanufacture*.
+Herrera's kit for *Obsolete* remained consistent with his *Demanufacture* setup: Tama Starclassic drums with full ddrum/Roland trigger integration, Zildjian Z Custom cymbals, and DW 5000 Series double bass pedals. The difference was in how producer Rhys Fulber — an electronic music producer by background — deployed the triggered signals.
 
 The result is the Fear Factory drum sound at its most defined: "Edgecrusher" opens with a double-kick pattern that is both mechanically precise and physically powerful; "Resurrection" builds to a climactic drum performance that showcases the hybrid kit's capacity for both groove and aggression. This article breaks down every element of Herrera's setup for the *Obsolete* sessions and explains what made the album's drum sound so distinctive.
 
@@ -45,7 +45,7 @@ The snare sound on *Obsolete* is among the most electronically processed in Fear
 
 On tracks like "Edgecrusher" and "Shock," the snare has a quality that is simultaneously crisp and dense — the acoustic 6.5" brass shell delivering fast decay and cutting crack, the triggered sample adding an electronic layer that makes each backbeat register with machine-like consistency. This was particularly important for *Obsolete*'s sonic identity: the album's concept dealt with themes of surveillance and dehumanization, and the drum sound needed to embody that mechanical precision.
 
-Fulber's approach to the snare trigger differed from Ross Robinson's *Demanufacture* production. Where Robinson had emphasized the raw, physical quality of Herrera's performance — letting the acoustic snare crack dominate with electronic reinforcement — Fulber's production brought the triggered sample closer to equal weighting with the acoustic hit. The result is a snare that sounds more processed, more electronic, while still carrying the fundamental impact of Herrera's physical performance.
+The result is a snare that sounds more processed, more electronic, while still carrying the fundamental impact of Herrera's physical performance.
 
 ### Zildjian Z Custom: Cutting Through Obsolete's Processed Mix
 
@@ -80,7 +80,7 @@ For deeper exploration:
 ## Key Facts
 
 - Released August 25, 1998 — Fear Factory's US Platinum commercial peak
-- Produced by Rhys Fulber (Front Line Assembly) and Bill Gould (Faith No More)
+- Produced by Fear Factory, Rhys Fulber (Front Line Assembly) and Greg Reely; recorded at Mushroom Studios and Armoury Studios, Vancouver
 - Tama Starclassic with full ddrum/Roland trigger integration — same kit architecture as Demanufacture
 - More polished, electronically sculpted drum sound than the rawer Demanufacture production
 - Signature tracks: "Edgecrusher," "Resurrection," "Shock," "Smasher/Devourer"
@@ -100,11 +100,11 @@ A: Raymond Herrera used a Tama Starclassic drum kit on Fear Factory's *Obsolete*
 
 **Q: Who produced Fear Factory's Obsolete and how did it affect the drum sound?**
 
-A: Fear Factory's *Obsolete* was co-produced by Rhys Fulber and Bill Gould. Rhys Fulber, best known as the keyboardist and co-producer of Front Line Assembly, brought an electronic music producer's perspective to the drum sound — his background in synthesizers, samplers, and electronic production informed how he deployed and shaped the triggered drum signals. Where Ross Robinson's production on *Demanufacture* had emphasized the raw, physical quality of Herrera's performance, Fulber treated the triggered signals as electronic material to be sculpted: the kick triggers processed for sub-bass density, the snare trigger shaped for mechanical crack, the tom triggers integrated with the electronic layers throughout the mix. The result is a more polished, electronically sophisticated drum sound than *Demanufacture* while retaining the acoustic power of Herrera's Tama Starclassic setup. Bill Gould's contribution as co-producer brought additional creative perspective on dynamics and arrangement.
+A: Fear Factory's *Obsolete* was produced by Fear Factory, Rhys Fulber and Greg Reely, and recorded at Mushroom Studios and Armoury Studios in Vancouver. Rhys Fulber, best known as the keyboardist and co-producer of Front Line Assembly, brought an electronic music producer's perspective to the drum sound — his background in synthesizers, samplers, and electronic production informed how he deployed and shaped the triggered drum signals. Fulber treated the triggered signals as electronic material to be sculpted: the kick triggers processed for sub-bass density, the snare trigger shaped for mechanical crack, the tom triggers integrated with the electronic layers throughout the mix. The result is a more polished, electronically sophisticated drum sound than *Demanufacture* while retaining the acoustic power of Herrera's Tama Starclassic setup.
 
 **Q: What makes the drum sound on Obsolete different from Demanufacture?**
 
-A: The core drum setup was the same — Tama Starclassic with full ddrum/Roland triggering, Zildjian Z Custom cymbals, DW 5000 Series pedals. The difference was entirely in production approach. Ross Robinson, who produced *Demanufacture*, brought a raw, aggressive aesthetic to the drum sound: the acoustic impact of Herrera's performance was foregrounded, with electronic triggering reinforcing rather than dominating. Rhys Fulber, co-producing *Obsolete*, treated the triggered signals more like electronic music material — sculpting the kick samples for sub-bass density, shaping the snare trigger for maximum mechanical crack, processing the electronic layer more extensively in the mix. The result on *Obsolete* is a drum sound that is tighter, cleaner, and more electronically integrated than *Demanufacture* — more polished in the studio sense while still carrying the physical power of Herrera's acoustic performance. For comparison across both albums: [Raymond Herrera full profile](/drummer/raymond-herrera). For the Digimortal follow-up: [Digimortal drum setup](/articles/digimortal-drum-setup).
+A: The core drum setup was the same — Tama Starclassic with full ddrum/Roland triggering, Zildjian Z Custom cymbals, DW 5000 Series pedals. The difference was entirely in production approach. Rhys Fulber, co-producing *Obsolete*, treated the triggered signals more like electronic music material — sculpting the kick samples for sub-bass density, shaping the snare trigger for maximum mechanical crack, processing the electronic layer more extensively in the mix. The result on *Obsolete* is a drum sound that is tighter, cleaner, and more electronically integrated than *Demanufacture* — more polished in the studio sense while still carrying the physical power of Herrera's acoustic performance. For comparison across both albums: [Raymond Herrera full profile](/drummer/raymond-herrera). For the Digimortal follow-up: [Digimortal drum setup](/articles/digimortal-drum-setup).
 
 **Q: What are the most important drum tracks on Obsolete?**
 
@@ -127,4 +127,4 @@ A: Raymond Herrera used Zildjian Z Custom cymbals on *Obsolete*, the same series
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

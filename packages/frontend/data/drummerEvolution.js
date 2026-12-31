@@ -10468,7 +10468,7 @@ export const DRUMMER_EVOLUTION = {
           snare: {
             item: 'Tama 14"×6.5" Brass (triggered)',
             details: 'Brass shell with integral trigger',
-            notes: 'Triggered snare let producers Ross Robinson and Rhys Fulber layer a processed, mechanical sample over the acoustic crack — the defining Fear Factory snare sound.',
+            notes: 'Triggered snare let the producers layer a processed, mechanical sample over the acoustic crack — the defining Fear Factory snare sound.',
             change: CHANGE_TYPES.UPGRADE,
           },
           cymbals: {
@@ -10606,7 +10606,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'Why did Raymond Herrera use drum triggers?',
-        a: 'Herrera built a full ddrum and Roland trigger system across his kick, snare, and toms to create the "machine-like" precision that defined Fear Factory\'s industrial metal sound. Producers Ross Robinson (Demanufacture) and Rhys Fulber (Obsolete) used the triggered signals to layer processed, electronic samples over his acoustic playing — fusing human performance with mechanical consistency.',
+        a: 'Herrera built a full ddrum and Roland trigger system across his kick, snare, and toms to create the "machine-like" precision that defined Fear Factory\'s industrial metal sound. The producers used the triggered signals to layer processed, electronic samples over his acoustic playing — fusing human performance with mechanical consistency.',
       },
       {
         q: 'When did Raymond Herrera leave Fear Factory?',

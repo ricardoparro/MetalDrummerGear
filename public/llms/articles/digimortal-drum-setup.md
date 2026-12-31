@@ -7,7 +7,7 @@
 **Band / Album:** Fear Factory — *Digimortal* (2001)
 **Genre:** Industrial Metal / Nu-Metal
 **Label:** Roadrunner Records
-**Studio:** Track Record Studios, Hollywood, CA
+**Studio:** Ocean Studios, Burbank, California; Armoury Studios, Vancouver
 **Producer:** Rhys Fulber
 
 ## Overview
@@ -100,7 +100,7 @@ A: Raymond Herrera used a Tama Starclassic drum kit on Fear Factory's *Digimorta
 
 **Q: How does Digimortal's drum sound compare to Demanufacture and Obsolete?**
 
-A: All three albums — *Demanufacture* (1995), *Obsolete* (1998), and *Digimortal* (2001) — used the same core kit: Tama Starclassic with full ddrum/Roland triggering. The differences are entirely production-based. *Demanufacture* (produced by Colin Richardson, after initial Ross Robinson sessions) has the rawest, most physically driven drum sound — the triggered signals reinforcing rather than dominating. *Obsolete* (produced by Rhys Fulber and Bill Gould) is more electronically polished — Fulber's electronic music background shaping the triggered signals into a cleaner, more processed sound. *Digimortal* (produced by Rhys Fulber) goes furthest: triggered signals integrated with programmed electronic drum elements, the boundary between acoustic performance and programmed production deliberately blurred. The progression across three albums is from raw hybrid to polished hybrid to explicitly programmed integration — all with the same acoustic core driving the system. See [Obsolete drum setup](/articles/obsolete-drum-setup) for the intermediate step.
+A: All three albums — *Demanufacture* (1995), *Obsolete* (1998), and *Digimortal* (2001) — used the same core kit: Tama Starclassic with full ddrum/Roland triggering. The differences are entirely production-based. *Demanufacture* (produced by Colin Richardson, Rhys Fulber and Fear Factory) has the rawest, most physically driven drum sound — the triggered signals reinforcing rather than dominating. *Obsolete* (produced by Fear Factory, Rhys Fulber and Greg Reely) is more electronically polished — Fulber's electronic music background shaping the triggered signals into a cleaner, more processed sound. *Digimortal* (produced by Rhys Fulber) goes furthest: triggered signals integrated with programmed electronic drum elements, the boundary between acoustic performance and programmed production deliberately blurred. The progression across three albums is from raw hybrid to polished hybrid to explicitly programmed integration — all with the same acoustic core driving the system. See [Obsolete drum setup](/articles/obsolete-drum-setup) for the intermediate step.
 
 **Q: Why was Digimortal controversial and how did that affect the drum production?**
 
@@ -127,4 +127,4 @@ A: Fear Factory split in 2002, ending the unbroken lineup that had recorded *Dem
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

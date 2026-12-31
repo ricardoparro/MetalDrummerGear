@@ -7,18 +7,18 @@
 **Band / Album:** Megadeth — *Dystopia* (2016)
 **Genre:** Thrash Metal
 **Label:** Universal Music Enterprises
-**Studio:** Vic's Garage (Dave Mustaine's private studio), San Marcos, California
-**Producer:** Dave Mustaine & Dann Huff
+**Studio:** Lattitude Studio South, Leiper's Fork, Tennessee
+**Producer:** Dave Mustaine and Chris Rakestraw
 
 ## Overview
 
 When Dave Mustaine needed a drummer to record Megadeth's fifteenth studio album in 2015, he turned to Chris Adler — Lamb of God's co-founder and one of the most technically respected drummers in modern metal. "Dystopia" became the most commercially and critically successful Megadeth release in nearly two decades, earning the Grammy Award for Best Metal Performance at the 59th Grammy Awards (2017) — the band's first competitive Grammy win after several prior nominations.
 
-Adler recorded the album's drum parts in under two weeks at Vic's Garage, Mustaine's private studio in San Marcos, California, fitting the session in around Lamb of God's own touring and recording commitments (Adler's band released "VII: Sturm und Drang" that same year). He brought the same Mapex Black Panther Velvetone kit and Meinl Byzance cymbal setup he was using with Lamb of God at the time, applying his groove-metal pocket and precise double-bass control to Dave Mustaine's demanding thrash arrangements. Tracks like the title cut "Dystopia," the relentless "Fatal Illusion," and the politically charged "Post American World" showcase a drummer equally at home in a completely different band's idiom.
+Adler recorded the album's drum parts at Lattitude Studio South in Leiper's Fork, Tennessee, fitting the session in around Lamb of God's own touring and recording commitments (Adler's band released "VII: Sturm und Drang" that same year). He brought the same Mapex Black Panther Velvetone kit and Meinl Byzance cymbal setup he was using with Lamb of God at the time, applying his groove-metal pocket and precise double-bass control to Dave Mustaine's demanding thrash arrangements. Tracks like the title cut "Dystopia," the relentless "Fatal Illusion," and the politically charged "Post American World" showcase a drummer equally at home in a completely different band's idiom.
 
 Because Adler's commitments with Lamb of God made a full touring cycle impossible, Mustaine brought in Dirk Verbeuren — formerly of Soilwork — to handle Dystopia's touring dates. Verbeuren was later confirmed as Megadeth's permanent drummer, and went on to record his own studio debut with the band, "The Sick, the Dying... and the Dead!" (2022). Adler's performance on Dystopia remains the only Megadeth recording he appears on.
 
-Produced by Dann Huff alongside Dave Mustaine, "Dystopia" has a modern but muscular production. The drums sit wide and punchy in the mix — immediate and aggressive without sacrificing the album's dynamic range. This article breaks down every piece of gear Chris Adler used to deliver his Grammy-winning performance.
+Produced by Dave Mustaine and Chris Rakestraw, "Dystopia" has a modern but muscular production. The drums sit wide and punchy in the mix — immediate and aggressive without sacrificing the album's dynamic range. This article breaks down every piece of gear Chris Adler used to deliver his Grammy-winning performance.
 
 ## Gear Breakdown
 
@@ -41,7 +41,7 @@ The tom configuration — 10" and 12" rack toms, 14" and 16" floor toms — stay
 
 Chris Adler's snare on Dystopia is his own signature Mapex Warbird — the same 14" x 5.5" maple-shell drum he'd used throughout his Lamb of God career since Sacrament (2006). Its shallower-than-standard depth delivers a fast, focused attack with a sharp crack that cuts cleanly through dense guitar arrangements, whether it's Lamb of God's or Megadeth's.
 
-The shallow 5.5" depth gives Adler near-instant response for the rapid ghost-note work and precise rimshots that define his playing style, and Dystopia's title track and "Fatal Illusion" both lean on that responsiveness during their fastest passages. Dann Huff's production captured the snare with close miking that emphasized the crack's immediacy — a production choice that suited the same aggressive, upfront snare sound Adler was already known for.
+The shallow 5.5" depth gives Adler near-instant response for the rapid ghost-note work and precise rimshots that define his playing style, and Dystopia's title track and "Fatal Illusion" both lean on that responsiveness during their fastest passages.
 
 Adler tunes the Warbird medium-high for maximum cut, the same setting he uses across his own band's records — no adjustment was needed to make his signature snare voice work within Megadeth's sonic world.
 
@@ -57,7 +57,7 @@ The 14" Byzance Traditional hi-hats anchored his pivot technique — independent
 
 "Dystopia" stands as one of thrash metal's landmark comeback albums — a Grammy-winning return to commercial and critical relevance that few bands achieve after three decades. Behind that comeback was an unusual arrangement: Chris Adler, co-founder and drummer of a completely different band, stepping in for a guest session that became one of the most celebrated performances of his career.
 
-The Mapex Black Panther Velvetone kit, Meinl Byzance cymbals, and Trick Pro V pedals are the same tools Adler was using with Lamb of God at the time — no reinvention was needed. In under two weeks at Vic's Garage, he laid down every drum track on the album that would earn Megadeth their first competitive Grammy. The gear was familiar; the execution, on unfamiliar material, was flawless.
+The Mapex Black Panther Velvetone kit, Meinl Byzance cymbals, and Trick Pro V pedals are the same tools Adler was using with Lamb of God at the time — no reinvention was needed. At Lattitude Studio South in Leiper's Fork, Tennessee, he laid down every drum track on the album that would earn Megadeth their first competitive Grammy. The gear was familiar; the execution, on unfamiliar material, was flawless.
 
 **The Megadeth Drummer Timeline:**
 Megadeth has had several notable drummers across its history. Gar Samuelson anchored the band's debut era; Nick Menza delivered the technical masterwork of Rust in Peace; Chuck Behler and Jimmy DeGrasso filled the gaps between. Chris Adler's one-album guest turn on Dystopia is a singular chapter — a Grammy-winning outsider's contribution before Dirk Verbeuren took over the touring lineup and, eventually, the drum chair permanently. For the complete Rust in Peace drum breakdown — the album that establishes the Megadeth thrash drumming template — see the [Rust in Peace Drum Setup article](/articles/rust-in-peace-drum-setup).
@@ -69,8 +69,8 @@ Study "Dystopia" to hear how a drummer with no prior history in a band's catalog
 
 - Chris Adler's only studio recording with Megadeth
 - Won Grammy Award for Best Metal Performance (59th Grammys, 2017) — Megadeth's first competitive Grammy win
-- All drum parts recorded in under two weeks at Vic's Garage, San Marcos CA
-- Produced by Dave Mustaine & Dann Huff
+- All drum parts recorded at Lattitude Studio South, Leiper's Fork, Tennessee
+- Produced by Dave Mustaine and Chris Rakestraw
 - Mapex Black Panther Velvetone kit — the same rig Adler used with Lamb of God at the time
 - Dirk Verbeuren took over touring duties afterward and was later confirmed as Megadeth's permanent drummer
 - Same Mapex Black Panther Velvetone rig Adler used with Lamb of God in 2015-2016
@@ -85,7 +85,7 @@ Study "Dystopia" to hear how a drummer with no prior history in a band's catalog
 
 **Q: Who played drums on Megadeth's Dystopia?**
 
-A: Chris Adler, co-founder and drummer of Lamb of God, recorded all the drum parts on Megadeth's "Dystopia" (2016). Dave Mustaine brought Adler in for a guest session at Vic's Garage, his private studio in San Marcos, California. Because Adler's Lamb of God commitments made a full touring cycle impossible, Dirk Verbeuren (formerly of Soilwork) took over touring duties afterward and was later confirmed as Megadeth's permanent drummer.
+A: Chris Adler, co-founder and drummer of Lamb of God, recorded all the drum parts on Megadeth's "Dystopia" (2016). Dave Mustaine brought Adler in for a guest session at Lattitude Studio South in Leiper's Fork, Tennessee. Because Adler's Lamb of God commitments made a full touring cycle impossible, Dirk Verbeuren (formerly of Soilwork) took over touring duties afterward and was later confirmed as Megadeth's permanent drummer.
 
 **Q: What drums did Chris Adler use on Dystopia?**
 
@@ -97,11 +97,11 @@ A: Megadeth's "Dystopia" (the title track) won the Grammy Award for Best Metal P
 
 **Q: Did Dirk Verbeuren record Dystopia?**
 
-A: No. Dirk Verbeuren did not play on Megadeth's "Dystopia" — the album's drum parts were recorded entirely by Chris Adler (Lamb of God) at Vic's Garage in San Marcos, California. Verbeuren joined Megadeth in 2016 to handle the album's touring cycle after Adler's own band commitments ruled out a full tour, and he was subsequently confirmed as the band's permanent drummer. Verbeuren's actual studio debut with Megadeth came six years later on "The Sick, the Dying... and the Dead!" (2022).
+A: No. Dirk Verbeuren did not play on Megadeth's "Dystopia" — the album's drum parts were recorded entirely by Chris Adler (Lamb of God) at Lattitude Studio South in Leiper's Fork, Tennessee. Verbeuren joined Megadeth in 2016 to handle the album's touring cycle after Adler's own band commitments ruled out a full tour, and he was subsequently confirmed as the band's permanent drummer. Verbeuren's actual studio debut with Megadeth came six years later on "The Sick, the Dying... and the Dead!" (2022).
 
 **Q: How does Chris Adler's Dystopia performance compare to Nick Menza's Rust in Peace setup?**
 
-A: The two performances reflect very different circumstances as well as three decades of drum technology evolution. Nick Menza used a Tama Artstar II birch kit with twin 22" bass drums and two independent single pedals as Megadeth's full-time drummer on Rust in Peace (1990). Chris Adler used his own Mapex Black Panther Velvetone kit as a guest musician on Dystopia (2016), completing the entire album in under two weeks around his main band's schedule. Both leaned on dual bass drums rather than a single kick with a double pedal — a rare point of technical overlap between two drummers from very different eras and circumstances. For the complete Rust in Peace breakdown, see the [Rust in Peace Drum Setup article](/articles/rust-in-peace-drum-setup).
+A: The two performances reflect very different circumstances as well as three decades of drum technology evolution. Nick Menza used a Tama Artstar II birch kit with twin 22" bass drums and two independent single pedals as Megadeth's full-time drummer on Rust in Peace (1990). Chris Adler used his own Mapex Black Panther Velvetone kit as a guest musician on Dystopia (2016), fitting the entire album in around his main band's schedule. Both leaned on dual bass drums rather than a single kick with a double pedal — a rare point of technical overlap between two drummers from very different eras and circumstances. For the complete Rust in Peace breakdown, see the [Rust in Peace Drum Setup article](/articles/rust-in-peace-drum-setup).
 
 ## Related Articles
 
@@ -122,4 +122,4 @@ A: The two performances reflect very different circumstances as well as three de
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

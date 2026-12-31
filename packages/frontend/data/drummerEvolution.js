@@ -2082,7 +2082,6 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Streamlined kit for more concise rock arrangements',
           'Shallower snare for punchier attack',
-          'Mastodon won Grammy for "Blood and Thunder" (performed at Grammys 2011)',
         ],
 
         videos: [],

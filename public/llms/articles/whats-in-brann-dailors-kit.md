@@ -92,7 +92,7 @@ The flow continues. The whales rise. And somewhere, Brann Dailor is playing a fi
 - Tama Drums endorsee with Starclassic Performer B/B kit
 - Meinl Byzance cymbals for complex, musical tones
 - Sings complex vocal parts while performing demanding drum arrangements
-- Four Grammy nominations with Mastodon
+- Seven Grammy nominations and one win with Mastodon
 - Known for never playing the same fill twice
 - Four-tom configuration for melodic versatility
 - Single bass drum — creative patterns over speed
@@ -134,4 +134,4 @@ A: A Tama Starclassic Performer B/B kit configured to Dailor's specifications wi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

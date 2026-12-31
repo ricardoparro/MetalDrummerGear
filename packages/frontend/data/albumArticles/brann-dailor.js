@@ -42,7 +42,7 @@ export const articles = {
         "Tama Drums endorsee with Starclassic Performer B/B kit",
         "Meinl Byzance cymbals for complex, musical tones",
         "Sings complex vocal parts while performing demanding drum arrangements",
-        "Four Grammy nominations with Mastodon",
+        "Seven Grammy nominations and one win with Mastodon",
         "Known for never playing the same fill twice"
       ]
     },
@@ -279,8 +279,7 @@ export const articles = {
           "Demonstrates melodic tom work at its finest",
           "Continuous fills that ARE the song",
           "Brann's first major lead vocal contribution",
-          "Progressive structure with flowing transitions",
-          "Grammy-nominated album opener"
+          "Progressive structure with flowing transitions"
         ],
         "gearNotes": "Melodically-tuned toms essential for the signature patterns. Byzance cymbals add warmth without harshness."
       },
@@ -469,7 +468,7 @@ export const articles = {
         "Meinl cymbals for complex, warm, musical tones",
         "Vater drumsticks across touring and studio work",
         "Vocalist as well as drummer — rare dual role at the highest level",
-        "Four Grammy nominations with Mastodon; jazz-influenced melodic approach in a sludge/prog metal context",
+        "Seven Grammy nominations and one win with Mastodon; jazz-influenced melodic approach in a sludge/prog metal context",
         "Known for constant flowing fills, ghost notes, and treating toms as melodic instruments"
       ]
     },
@@ -633,7 +632,7 @@ export const articles = {
         "albums": [
           "Crack the Skye (2009)"
         ],
-        "description": "Mastodon's progressive and commercial peak — Grammy-nominated, universally acclaimed.",
+        "description": "Mastodon's progressive and commercial peak — universally acclaimed.",
         "gear": {
           "drums": "Tama Starclassic Maple (refined configuration)",
           "snare": "Tama snare — tuned for the album's dynamic range",
@@ -745,10 +744,10 @@ export const articles = {
     "producer": "Matt Bayles",
     "isAlbumArticle": true,
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Brann Dailor's Drum Setup on Mastodon's Leviathan (2004)",
-    "description": "The exact drum kit, cymbals, and gear Brann Dailor used on Mastodon's Leviathan (2004) — the Moby-Dick concept album that earned a Grammy nomination for 'Blood and Thunder,' produced by Matt Bayles at Studio Litho in Seattle. Tama Starclassic Bubinga, Meinl cymbals, Tama Iron Cobra pedals, and the jazz-trained fill vocabulary that announced Mastodon's arrival as one of metal's most musical bands.",
+    "description": "The exact drum kit, cymbals, and gear Brann Dailor used on Mastodon's Leviathan (2004) — the Moby-Dick concept album produced by Matt Bayles at Studio Litho in Seattle. Tama Starclassic Bubinga, Meinl cymbals, Tama Iron Cobra pedals, and the jazz-trained fill vocabulary that announced Mastodon's arrival as one of metal's most musical bands.",
     "seoKeywords": [
       "leviathan drums",
       "brann dailor leviathan setup",
@@ -764,10 +763,9 @@ export const articles = {
     "ogImage": "/images/albums/leviathan-drums.webp",
     "intro": {
       "title": "The Whale That Made Mastodon: Brann Dailor on Leviathan",
-      "content": "Released on August 31, 2004 on Relapse Records, Mastodon's *Leviathan* is the Moby-Dick concept album that transformed the Atlanta four-piece from underground sludge metal upstarts into one of the most critically celebrated heavy bands of their generation. Built around Herman Melville's whaling epic — with each track corresponding to a chapter or theme from the novel — *Leviathan* earned a Grammy nomination for \"Blood and Thunder\" and topped numerous year-end lists, including *Revolver* magazine's Album of the Year. It is the record that announced Mastodon as a band of genuine compositional ambition, and the record on which [Brann Dailor](/drummer/brann-dailor) became one of metal's most talked-about drummers.\n\nRecorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock — *Leviathan* was produced by Matt Bayles, the engineer-producer who had worked with Isis, Pearl Jam, and Botch. (Note: this Seattle setting is what differentiates *Leviathan* from Mastodon's later Brendan O'Brien collaborations at Doppler Studios in Atlanta — those came with [Crack the Skye](/articles/crack-the-skye-drum-setup) in 2009.) Bayles brought a post-metal sensibility to the sessions: dense, layered, but always musically intelligible. The drum sound he captured on *Leviathan* is among the great document-style metal drum recordings of the 2000s — physical, present, and unmistakably the sound of a live band tracking with conviction.\n\nWhat makes Dailor's performance on *Leviathan* extraordinary is not technical extremity — though the playing is fierce — but the sheer density of musical ideas per minute. Trained in jazz from his Rochester childhood, Dailor brought a fills-as-lead-instrument approach that almost no metal drummer had attempted at this scale. The opening seconds of \"Blood and Thunder\" — the song that earned the album its Grammy nomination — feature a cascading tom phrase that functions as a melodic statement rather than a rhythmic count-in. Across the album, his fills weave between the riffs as a third melodic voice alongside Brent Hinds' and Bill Kelliher's guitars, a compositional role that would deepen across [Blood Mountain](/articles/blood-mountain-drum-setup) (2006) and reach its full expression on [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009).\n\nThe gear Dailor used on *Leviathan* sits at the centre of this story. The Tama Starclassic Bubinga kit — six-ply African bubinga shells with the dense, focused fundamental that bubinga is prized for — provided the heavy, articulate canvas on which his melodic tom work could register. Dailor signed with Meinl for cymbals in 2004 — the same year *Leviathan* was released — and the dark, complex tones of his Meinl setup gave the album its top end. Tama Iron Cobra pedals drove a double-kick configuration with the double 22\"x18\" bass drums that anchored the album's most intense passages, from the gallop of \"Iron Tusk\" to the relentless closing minutes of \"Hearts Alive.\"\n\nThis article breaks down every piece of gear Dailor used during the *Leviathan* sessions — the kit, the snare, the cymbals, the hardware — and how each choice shaped the sound that turned a sludge metal concept record about a whale into one of the defining metal albums of the 2000s.",
+      "content": "Released on August 31, 2004 on Relapse Records, Mastodon's *Leviathan* is the Moby-Dick concept album that transformed the Atlanta four-piece from underground sludge metal upstarts into one of the most critically celebrated heavy bands of their generation. Built around Herman Melville's whaling epic — with each track corresponding to a chapter or theme from the novel — *Leviathan* topped numerous year-end lists, including *Revolver* magazine's Album of the Year. It is the record that announced Mastodon as a band of genuine compositional ambition, and the record on which [Brann Dailor](/drummer/brann-dailor) became one of metal's most talked-about drummers.\n\nRecorded at Studio Litho in Seattle, Washington — Stone Gossard's studio, the room where Soundgarden and Pearl Jam shaped a generation of Pacific Northwest rock — *Leviathan* was produced by Matt Bayles, the engineer-producer who had worked with Isis, Pearl Jam, and Botch. (Note: this Seattle setting is what differentiates *Leviathan* from Mastodon's later Brendan O'Brien collaborations at Doppler Studios in Atlanta — those came with [Crack the Skye](/articles/crack-the-skye-drum-setup) in 2009.) Bayles brought a post-metal sensibility to the sessions: dense, layered, but always musically intelligible. The drum sound he captured on *Leviathan* is among the great document-style metal drum recordings of the 2000s — physical, present, and unmistakably the sound of a live band tracking with conviction.\n\nWhat makes Dailor's performance on *Leviathan* extraordinary is not technical extremity — though the playing is fierce — but the sheer density of musical ideas per minute. Trained in jazz from his Rochester childhood, Dailor brought a fills-as-lead-instrument approach that almost no metal drummer had attempted at this scale. The opening seconds of \"Blood and Thunder\" feature a cascading tom phrase that functions as a melodic statement rather than a rhythmic count-in. Across the album, his fills weave between the riffs as a third melodic voice alongside Brent Hinds' and Bill Kelliher's guitars, a compositional role that would deepen across [Blood Mountain](/articles/blood-mountain-drum-setup) (2006) and reach its full expression on [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009).\n\nThe gear Dailor used on *Leviathan* sits at the centre of this story. The Tama Starclassic Bubinga kit — six-ply African bubinga shells with the dense, focused fundamental that bubinga is prized for — provided the heavy, articulate canvas on which his melodic tom work could register. Dailor signed with Meinl for cymbals in 2004 — the same year *Leviathan* was released — and the dark, complex tones of his Meinl setup gave the album its top end. Tama Iron Cobra pedals drove a double-kick configuration with the double 22\"x18\" bass drums that anchored the album's most intense passages, from the gallop of \"Iron Tusk\" to the relentless closing minutes of \"Hearts Alive.\"\n\nThis article breaks down every piece of gear Dailor used during the *Leviathan* sessions — the kit, the snare, the cymbals, the hardware — and how each choice shaped the sound that turned a sludge metal concept record about a whale into one of the defining metal albums of the 2000s.",
       "keyPoints": [
         "Released August 31, 2004 on Relapse Records — Moby-Dick concept album",
-        "Grammy-nominated for \"Blood and Thunder\" (Best Metal Performance, 2005)",
         "Recorded at Studio Litho, Seattle — produced by Matt Bayles (Isis, Botch, Pearl Jam)",
         "Tama Starclassic Bubinga — six-ply African bubinga shells, double 22\"x18\" bass drums",
         "Meinl cymbals — Dailor signed with Meinl in 2004, the same year Leviathan was released",
@@ -874,7 +872,7 @@ export const articles = {
         "bpm": "155-165",
         "signature": "4/4",
         "highlights": [
-          "Grammy-nominated opener — the song that announced Mastodon to mainstream metal audiences",
+          "Album opener — the song that announced Mastodon to mainstream metal audiences",
           "Opens with a cascading tom fill — function as melodic statement rather than count-in",
           "Galloping double-kick pattern under the central riff drives the song forward",
           "China cymbal accents mark every riff transition with characteristic trashy aggression"
@@ -956,7 +954,7 @@ export const articles = {
       },
       {
         "question": "Why is Leviathan considered Mastodon's breakthrough?",
-        "answer": "Leviathan (2004) is considered Mastodon's breakthrough because it elevated the band from underground sludge metal status to international critical acclaim. The album earned a Grammy nomination for 'Blood and Thunder' (Best Metal Performance, 2005), topped Revolver magazine's Album of the Year list, and appeared on numerous year-end critic polls. As a Moby-Dick concept album with serious compositional ambition, Leviathan announced Mastodon as a band capable of writing thematically coherent records that worked both as headbanging metal and as music for listeners who valued the more progressive elements of the genre. It also established the band's relationship with Tama drums and marked the year Dailor signed with Meinl for cymbals, and it set the stage for the subsequent records — Blood Mountain (2006), Crack the Skye (2009), and beyond — that built Mastodon into one of the most critically respected metal bands of the 21st century."
+        "answer": "Leviathan (2004) is considered Mastodon's breakthrough because it elevated the band from underground sludge metal status to international critical acclaim. The album topped Revolver magazine's Album of the Year list, and appeared on numerous year-end critic polls. As a Moby-Dick concept album with serious compositional ambition, Leviathan announced Mastodon as a band capable of writing thematically coherent records that worked both as headbanging metal and as music for listeners who valued the more progressive elements of the genre. It also established the band's relationship with Tama drums and marked the year Dailor signed with Meinl for cymbals, and it set the stage for the subsequent records — Blood Mountain (2006), Crack the Skye (2009), and beyond — that built Mastodon into one of the most critically respected metal bands of the 21st century."
       },
       {
         "question": "What cymbals did Brann Dailor use on Leviathan?",
@@ -964,7 +962,7 @@ export const articles = {
       },
       {
         "question": "What is the song \"Blood and Thunder\" about?",
-        "answer": "'Blood and Thunder' is the opening track of Mastodon's Leviathan (2004) and the song that earned the album its Grammy nomination for Best Metal Performance at the 2005 Grammy Awards. Like the rest of Leviathan, the song draws directly from Herman Melville's Moby-Dick: the lyrics narrate Captain Ahab's obsessive pursuit of the white whale, with lines like 'White whale, holy grail' referencing the central image of the novel. The song became one of Mastodon's signature tracks and remains a fixture in their live sets. Musically, it features a galloping double-kick pattern under the central riff, a cascading tom fill at the opening that functions as a melodic statement, and the trashy Meinl china cymbal accents that mark every riff transition — gear and performance choices that defined the band's mid-2000s sound."
+        "answer": "'Blood and Thunder' is the opening track of Mastodon's Leviathan (2004). Like the rest of Leviathan, the song draws directly from Herman Melville's Moby-Dick: the lyrics narrate Captain Ahab's obsessive pursuit of the white whale, with lines like 'White whale, holy grail' referencing the central image of the novel. The song became one of Mastodon's signature tracks and remains a fixture in their live sets. Musically, it features a galloping double-kick pattern under the central riff, a cascading tom fill at the opening that functions as a melodic statement, and the trashy Meinl china cymbal accents that mark every riff transition — gear and performance choices that defined the band's mid-2000s sound."
       },
       {
         "question": "Where was Leviathan recorded?",
@@ -995,7 +993,7 @@ export const articles = {
     ],
     "conclusion": {
       "title": "Leviathan: The Whale That Made Mastodon — and the Drum Setup That Made the Whale",
-      "content": "*Leviathan*'s place in metal history is secure. The Grammy nomination for \"Blood and Thunder,\" the universal critical acclaim, the year-end honours from *Revolver* and others — these confirmed at the time what listeners could hear immediately: that Mastodon was a band of rare compositional ambition, and that Brann Dailor was a drummer operating on a different musical plane than most of his metal peers.\n\nThe gear behind that achievement — a Tama Starclassic Bubinga kit, Meinl cymbals, Tama Iron Cobra pedals, and a Tama brass snare — was chosen specifically to serve the album's heavy concept-record character. The dense, focused fundamental of bubinga shells gave Dailor's cascading fills the structural punch they needed to register through dense guitar layering. The dark, complex tones of his newly-signed Meinl cymbals gave the kit a top end with genuine weight rather than a thin, brittle brightness. The double-kick architecture of the Iron Cobra pedals drove the album's most physically intense passages with consistency and stamina across full takes.\n\nFor drummers studying *Leviathan*, the key takeaways are:\n- 2004 marked two foundational choices for Dailor: the Tama Starclassic Bubinga kit and his Meinl cymbal endorsement, both still echoing through his setup two decades later.\n- Tom configuration enables melodic vocabulary. The four-tom palette (10\", 12\", 14\", 16\") makes Dailor's cascading fills audible as melodic intervals rather than as a wash of percussive events.\n- Double-kick is a compositional tool, not just a velocity exercise. *Leviathan* uses double-kick for visceral physicality and structural drive, not for blast beat shock value.\n- A jazz vocabulary translates beautifully into metal when the gear supports the dynamic range required. Ghost notes, controlled fills, and intricate hi-hat work all register on this kit because the gear choices were made with that vocabulary in mind.\n\nFor the complete Brann Dailor gear arc, visit the [Brann Dailor drummer profile](/drummer/brann-dailor) and the related album breakdowns: [Blood Mountain](/articles/blood-mountain-drum-setup) (2006), [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009), and [Emperor of Sand](/articles/emperor-of-sand-drum-setup) (2017). For Mastodon's earlier underground origin, see the [Remission drum setup](/articles/remission-drum-setup). And for what's currently in Brann's kit, see [What's in Brann Dailor's kit](/articles/whats-in-brann-dailors-kit)."
+      "content": "*Leviathan*'s place in metal history is secure. The universal critical acclaim, the year-end honours from *Revolver* and others — these confirmed at the time what listeners could hear immediately: that Mastodon was a band of rare compositional ambition, and that Brann Dailor was a drummer operating on a different musical plane than most of his metal peers.\n\nThe gear behind that achievement — a Tama Starclassic Bubinga kit, Meinl cymbals, Tama Iron Cobra pedals, and a Tama brass snare — was chosen specifically to serve the album's heavy concept-record character. The dense, focused fundamental of bubinga shells gave Dailor's cascading fills the structural punch they needed to register through dense guitar layering. The dark, complex tones of his newly-signed Meinl cymbals gave the kit a top end with genuine weight rather than a thin, brittle brightness. The double-kick architecture of the Iron Cobra pedals drove the album's most physically intense passages with consistency and stamina across full takes.\n\nFor drummers studying *Leviathan*, the key takeaways are:\n- 2004 marked two foundational choices for Dailor: the Tama Starclassic Bubinga kit and his Meinl cymbal endorsement, both still echoing through his setup two decades later.\n- Tom configuration enables melodic vocabulary. The four-tom palette (10\", 12\", 14\", 16\") makes Dailor's cascading fills audible as melodic intervals rather than as a wash of percussive events.\n- Double-kick is a compositional tool, not just a velocity exercise. *Leviathan* uses double-kick for visceral physicality and structural drive, not for blast beat shock value.\n- A jazz vocabulary translates beautifully into metal when the gear supports the dynamic range required. Ghost notes, controlled fills, and intricate hi-hat work all register on this kit because the gear choices were made with that vocabulary in mind.\n\nFor the complete Brann Dailor gear arc, visit the [Brann Dailor drummer profile](/drummer/brann-dailor) and the related album breakdowns: [Blood Mountain](/articles/blood-mountain-drum-setup) (2006), [Crack the Skye](/articles/crack-the-skye-drum-setup) (2009), and [Emperor of Sand](/articles/emperor-of-sand-drum-setup) (2017). For Mastodon's earlier underground origin, see the [Remission drum setup](/articles/remission-drum-setup). And for what's currently in Brann's kit, see [What's in Brann Dailor's kit](/articles/whats-in-brann-dailors-kit)."
     }
   },
   "crack-the-skye-drum-setup": {
@@ -1012,10 +1010,10 @@ export const articles = {
     "producer": "Brendan O'Brien",
     "isAlbumArticle": true,
     "datePublished": "2026-06-24",
-    "dateModified": "2026-06-24",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Crack the Skye Drum Setup: Brann Dailor's Gear on Mastodon's Masterpiece",
-    "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.",
+    "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.",
     "seoKeywords": [
       "brann dailor drum kit",
       "mastodon drummer setup",
@@ -1031,10 +1029,10 @@ export const articles = {
     "ogImage": "/images/albums/crack-the-skye-drums.webp",
     "intro": {
       "title": "The Drummer as Melodist: Brann Dailor's Finest Hour",
-      "content": "Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A Grammy-nominated concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.\n\nThe album was recorded at Doppler Studios in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.\n\nWhat makes Dailor's performance on *Crack the Skye* extraordinary is not technical speed — though the playing is fiercely demanding — but melodic conception. Dailor approaches the kit as a melodic instrument. Tom patterns on tracks like \"Oblivion\" and the title track function as melodies rather than rhythmic punctuation, responding to guitar harmonics and vocal lines with musical intelligence. This is the [drummer as melodist](/techniques/polyrhythms) — a role almost no heavy music drummer had occupied before Dailor refined it into a compositional philosophy.\n\nThis article breaks down every piece of gear Dailor used during the *Crack the Skye* sessions: the Tama Starclassic Maple kit that provided his melodic canvas, the Meinl Byzance cymbals that coloured the album's atmospheric passages, and the Tama Iron Cobra Power Glide double pedal that drove the album's most complex rhythmic architecture.",
+      "content": "Released on March 24, 2009, Mastodon's *Crack the Skye* is the album that elevated the band from cult progressive metal favourites to one of the most critically acclaimed acts of their generation. A concept album built around time loops, astral projection, and the story of a paraplegic boy whose soul travels to the early twentieth century, *Crack the Skye* demanded drumming that matched its conceptual and compositional ambition. [Brann Dailor](/drummer/brann-dailor) delivered what many consider the finest drum performance in progressive metal's modern era.\n\nThe album was recorded at Doppler Studios in Atlanta, Georgia — the band's home city and creative base — with producer Brendan O'Brien, whose credits include Pearl Jam, Soundgarden, and AC/DC. O'Brien's experience with large-scale rock production gave *Crack the Skye* a sonic depth and clarity that allowed Dailor's drumming to breathe without being buried in the mix. Where earlier Mastodon albums prioritised density and abrasion, O'Brien opened up the sound, placing Dailor's kit at the centre of the album's emotional architecture.\n\nWhat makes Dailor's performance on *Crack the Skye* extraordinary is not technical speed — though the playing is fiercely demanding — but melodic conception. Dailor approaches the kit as a melodic instrument. Tom patterns on tracks like \"Oblivion\" and the title track function as melodies rather than rhythmic punctuation, responding to guitar harmonics and vocal lines with musical intelligence. This is the [drummer as melodist](/techniques/polyrhythms) — a role almost no heavy music drummer had occupied before Dailor refined it into a compositional philosophy.\n\nThis article breaks down every piece of gear Dailor used during the *Crack the Skye* sessions: the Tama Starclassic Maple kit that provided his melodic canvas, the Meinl Byzance cymbals that coloured the album's atmospheric passages, and the Tama Iron Cobra Power Glide double pedal that drove the album's most complex rhythmic architecture.",
       "keyPoints": [
         "Recorded at Doppler Studios, Atlanta with producer Brendan O'Brien (Pearl Jam, Soundgarden)",
-        "Grammy-nominated; Rolling Stone Top 100 Albums of the 2000s",
+        "Rolling Stone Top 100 Albums of the 2000s",
         "Tama Starclassic Maple shells — natural finish, warm and resonant for melodic playing",
         "Meinl Byzance cymbals — dark, complex, Turkish-forged bronze for musical atmosphere",
         "Tama Iron Cobra Power Glide double pedal — Brann's era-specific double bass choice before switching to single kick",
@@ -1299,13 +1297,13 @@ export const articles = {
         {
           "@type": "Article",
           "headline": "Crack the Skye Drum Setup: Brann Dailor's Gear on Mastodon's Masterpiece",
-          "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Grammy-nominated Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.",
+          "description": "Discover the exact drum kit, cymbals, and gear Brann Dailor used to record Mastodon's Crack the Skye (2009). Full breakdown of the Tama Starclassic Maple kit, Meinl Byzance cymbals, Tama Iron Cobra Power Glide double pedal, and the melodic polyrhythm approach behind progressive metal's most musical drummer.",
           "author": {
             "@type": "Organization",
             "name": "MetalForge Editorial"
           },
           "datePublished": "2026-06-24",
-          "dateModified": "2026-06-24"
+          "dateModified": "2026-12-31"
         },
         {
           "@type": "BreadcrumbList",
@@ -2601,7 +2599,7 @@ export const articles = {
       },
       {
         "question": "Did Mastodon win a Grammy for Emperor of Sand?",
-        "answer": "Yes. Mastodon won the Grammy Award for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand. This was Mastodon's first Grammy win — previous albums including Crack the Skye (2009) had received Grammy nominations without winning. The Grammy confirmed what critics had already recognised: Emperor of Sand represents a peak moment in the band's artistic evolution, with Brann Dailor's drumming and vocal contributions central to the album's emotional impact."
+        "answer": "Yes. Mastodon won the Grammy Award for Best Metal Performance at the 60th Grammy Awards (2018) for 'Sultan's Curse' from Emperor of Sand. This was Mastodon's first Grammy win — earlier nominations were for 'Colony of Birchmen' (2007), 'Curl of the Burl' (2012) and 'High Road' (2015). The Grammy confirmed what critics had already recognised: Emperor of Sand represents a peak moment in the band's artistic evolution, with Brann Dailor's drumming and vocal contributions central to the album's emotional impact."
       },
       {
         "question": "How does Emperor of Sand differ from earlier Mastodon albums in terms of drumming?",

@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released April 3, 2007 through Atlantic Records, Shadows Fall's Threads of Life is the album that closes Jason Bittner's commercial-peak run with the band -- bookending the arc that began with The Art of Balance's NWOAHM breakthrough in 2002. The album's lead track, "Redemption," earned Shadows Fall a Grammy nomination for Best Metal Performance at the 50th Annual Grammy Awards in February 2008, the band's second Grammy nod in four years following The War Within's 2005 nomination for "What Drives the Weak." Threads of Life debuted at No. 46 on the Billboard 200, moving roughly 24,000 copies in its first week -- a major-label release on Shadows Fall's biggest distribution platform to date.
+Released April 3, 2007 through Atlantic Records, Shadows Fall's Threads of Life is the album that closes Jason Bittner's commercial-peak run with the band -- bookending the arc that began with The Art of Balance's NWOAHM breakthrough in 2002. The album's lead track, "Redemption," earned Shadows Fall a Grammy nomination for Best Metal Performance at the 50th Annual Grammy Awards in February 2008, the band's second Grammy nomination, two years after the first, following The War Within's 2006 nomination for "What Drives the Weak." Threads of Life debuted at No. 46 on the Billboard 200, moving roughly 24,000 copies in its first week -- a major-label release on Shadows Fall's biggest distribution platform to date.
 
 The band recorded Threads of Life with producer Nick Raskulinecz -- known for his work with Foo Fighters and Velvet Revolver -- at Dave Grohl's Studio 606 in Northridge, California, with mixing handled back home at Planet Z Studios in Hadley, Massachusetts. Raskulinecz's production brought a bigger, more polished rock sensibility to Shadows Fall's NWOAHM foundation, a deliberate move toward broader accessibility that matched the band's jump to a major label. For Bittner, that meant performing with the same technical vocabulary that had defined The Art of Balance and The War Within -- sustained double-bass, dynamic snare placement, compositional tom work -- inside a bigger, more radio-conscious production frame.
 
@@ -53,7 +53,7 @@ The hi-hats drive the rhythmic foundation on "Redemption" and "Burning the Lives
 
 ## The Commercial-Peak Arc Closes
 
-Threads of Life closes the most commercially significant chapter of Jason Bittner's career — the five-year arc that opened with The Art of Balance's NWOAHM breakthrough in 2002 and ran through The War Within's Grammy-nominated, Gold-certified peak in 2004. A second Grammy nomination, this time for "Redemption," confirms that Bittner's technical command remained at the genre's highest level even as Shadows Fall moved to a major label and a bigger production sound.
+Threads of Life closes the most commercially significant chapter of Jason Bittner's career — the five-year arc that opened with The Art of Balance's NWOAHM breakthrough in 2002 and ran through The War Within's Grammy-nominated peak in 2004. A second Grammy nomination, this time for "Redemption," confirms that Bittner's technical command remained at the genre's highest level even as Shadows Fall moved to a major label and a bigger production sound.
 
 Every component of Bittner's setup on Threads of Life reflected five years of refinement on the same foundation:
 
@@ -96,7 +96,7 @@ A: Threads of Life was produced by Nick Raskulinecz, known for his work with Foo
 
 **Q: Was Threads of Life Grammy nominated?**
 
-A: Yes — "Redemption" from Threads of Life received a Grammy nomination for Best Metal Performance at the 50th Annual Grammy Awards, held February 10, 2008 (the award went to Slayer's "Final Six"). It was Shadows Fall's second Grammy nomination in four years, following The War Within's nomination for "What Drives the Weak" in 2005.
+A: Yes — "Redemption" from Threads of Life received a Grammy nomination for Best Metal Performance at the 50th Annual Grammy Awards, held February 10, 2008 (the award went to Slayer's "Final Six"). It was Shadows Fall's second Grammy nomination, two years after the first, following The War Within's nomination for "What Drives the Weak" in 2006.
 
 **Q: What makes Redemption a distinctive drumming showcase?**
 
@@ -104,7 +104,7 @@ A: "Redemption" pairs sustained, metronomically even double-bass — built on th
 
 **Q: How did Threads of Life perform commercially?**
 
-A: Threads of Life debuted at No. 46 on the Billboard 200, selling approximately 24,000 copies in its first week — Shadows Fall's first album released through Atlantic Records following the band's major-label signing. While it did not match The War Within's No. 43 debut, the Grammy nomination for "Redemption" made it one of the most critically recognized records of Bittner's Shadows Fall tenure.
+A: Threads of Life debuted at No. 46 on the Billboard 200, selling approximately 24,000 copies in its first week — Shadows Fall's first album released through Atlantic Records following the band's major-label signing. While it did not match The War Within's No. 20 debut, the Grammy nomination for "Redemption" made it one of the most critically recognized records of Bittner's Shadows Fall tenure.
 
 ## Related Articles
 
@@ -122,4 +122,4 @@ A: Threads of Life debuted at No. 46 on the Billboard 200, selling approximately
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

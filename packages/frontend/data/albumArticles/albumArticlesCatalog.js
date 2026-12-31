@@ -4700,13 +4700,13 @@ export const ALBUM_ARTICLES_META = {
     "year": 2004,
     "genre": "NWOAHM / Metalcore",
     "title": "Jason Bittner's Drum Setup on Shadows Fall's The War Within (2004)",
-    "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Jason Bittner used to record Shadows Fall's Grammy-nominated, RIAA Gold-certified album The War Within (2004). Mapex Saturn V kit, Zildjian K and A Custom cymbals, Mapex Falcon double pedal, and the NWOAHM drumming that charted at #43 on the Billboard 200.",
+    "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Jason Bittner used to record Shadows Fall's Grammy-nominated album The War Within (2004). Mapex Saturn V kit, Zildjian K and A Custom cymbals, Mapex Falcon double pedal, and the NWOAHM drumming that debuted at No. 20 on the Billboard 200.",
     "ogImage": "/images/drummers/jason-bittner.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Peter Wichers"
+    "producer": "Chris \"Zeuss\" Harris and Shadows Fall"
   },
   "art-of-balance-drum-setup": {
     "moduleFile": "jason-bittner",
@@ -4747,7 +4747,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of the drum kit, snare, cymbals, and hardware Jason Bittner used to record Shadows Fall's Threads of Life (2007), the Atlantic Records album featuring the Grammy-nominated \"Redemption.\" Mapex Saturn V kit, Zildjian cymbals, Mapex Falcon double pedal, and Nick Raskulinecz's production at Dave Grohl's Studio 606.",
     "ogImage": "/images/drummers/jason-bittner.webp",
     "datePublished": "2026-06-30",
-    "dateModified": "2026-06-30",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Atlantic Records",
     "producer": "Nick Raskulinecz"

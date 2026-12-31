@@ -89,7 +89,7 @@ Mario Duplantier's gear has evolved in refinement across three decades with Tama
 - Drumheads: Remo Emperor / Ambassador
 - Dual bass drums for visual impact and independent resonance
 - Co-founded Gojira in 1996 with brother Joe
-- Grammy-nominated for "Amazonia" and "Fortitude" performances
+- Grammy-nominated for "Amazonia" (from Fortitude) performance
 - Starclassic Bubinga series delivers dense, resonant shells for Mario's exact tonal needs
 - Dual bass drums for independent resonance and visual impact
 - Tom configuration optimized for tribal and melodic fill patterns
@@ -136,4 +136,4 @@ A: Mario Duplantier plays his own signature model with Tama sticks. The Mario Du
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

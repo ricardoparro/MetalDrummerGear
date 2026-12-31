@@ -38,7 +38,7 @@ export const articles = {
         "Visual artist who creates all Gojira artwork",
         "Known for tribal-influenced progressive death metal drumming",
         "Uses dual bass drums for visual and sonic impact",
-        "Grammy-nominated performances on \"Amazonia\" and \"Fortitude\""
+        "Grammy-nominated performance on \"Amazonia\" (from Fortitude)"
       ]
     },
     "drumKit": {
@@ -1289,7 +1289,7 @@ export const articles = {
         "Drumheads: Remo Emperor / Ambassador",
         "Dual bass drums for visual impact and independent resonance",
         "Co-founded Gojira in 1996 with brother Joe",
-        "Grammy-nominated for \"Amazonia\" and \"Fortitude\" performances"
+        "Grammy-nominated for \"Amazonia\" (from Fortitude) performance"
       ]
     },
     "drumKit": {

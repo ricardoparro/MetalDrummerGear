@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-31/daily",
+  "window": "2026-12-31/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -234,20 +234,6 @@
       "status": "pending"
     },
     {
-      "id": "mGbWWvnKimg",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "e5Ye2iY4X08",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
       "id": "xCQAQDsGyec",
       "slug": "mario-duplantier",
       "added": "2026-12-24",
@@ -271,13 +257,6 @@
     {
       "id": "zxFwlLFIfzs",
       "slug": "matt-greiner",
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
-      "status": "pending"
-    },
-    {
-      "id": "HNL_ZUW02AE",
-      "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-24",
       "status": "pending"
@@ -837,6 +816,34 @@
     },
     {
       "id": "HI3fGXe5wpQ",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "vLkrBWyyFbY",
+      "slug": null,
+      "added": "2026-12-31",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "mGbWWvnKimg",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "e5Ye2iY4X08",
+      "slug": null,
+      "added": "2026-12-24",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "HNL_ZUW02AE",
       "slug": null,
       "added": "2026-12-24",
       "checked": "2026-12-31",

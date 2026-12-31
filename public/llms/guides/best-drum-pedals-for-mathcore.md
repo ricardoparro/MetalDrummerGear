@@ -74,7 +74,7 @@ Ben Koller's single, compact double pedal setup reflects hardcore punk's van-tou
 **Type:** Chain (Power Glide)  
 **Rating:** 4.7/5
 
-Ben Koller's Tama Iron Cobra 900 double pedal has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001)'s controlled chaos to the Grammy-nominated "The Dusk in Us." The Power Glide cam and Lightning Beater deliver instant response to mathcore's sudden tempo and meter changes without lag.
+Ben Koller's Tama Iron Cobra 900 double pedal has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001)'s controlled chaos to "The Dusk in Us" (2017). The Power Glide cam and Lightning Beater deliver instant response to mathcore's sudden tempo and meter changes without lag.
 
 Koller's setup reflects hardcore punk's touring practicality: reliable, proven, and durable enough to survive thousands of aggressive live shows without a platform change.
 
@@ -271,7 +271,7 @@ Pedal choice splits mathcore's founding and adjacent drummers into two clear cam
 ## FAQ
 
 **What pedal does Ben Koller use?**
-Ben Koller of Converge plays a Tama Iron Cobra 900 double pedal, which has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001) through the Grammy-nominated "The Dusk in Us."
+Ben Koller of Converge plays a Tama Iron Cobra 900 double pedal, which has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001) through "The Dusk in Us" (2017).
 
 **Does Blake Richardson use a double pedal?**
 No — Blake Richardson of Between the Buried and Me drives two independent Tama Iron Cobra Power Glide single pedals rather than a linked double pedal, a deliberate choice that preserves total foot independence across BTBAM's genre-hopping technicality.

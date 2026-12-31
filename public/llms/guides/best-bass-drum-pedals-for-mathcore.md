@@ -68,7 +68,7 @@ Mathcore's hardcore-punk roots demand a pedal that holds up to aggressive, high-
 **Type:** Chain (Power Glide)  
 **Rating:** 4.7/5
 
-Ben Koller's Tama Iron Cobra 900 double pedal has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001)'s controlled chaos to the Grammy-nominated "The Dusk in Us." The Power Glide cam and Lightning Beater deliver instant response to mathcore's sudden tempo and meter changes without lag.
+Ben Koller's Tama Iron Cobra 900 double pedal has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001)'s controlled chaos to "The Dusk in Us" (2017). The Power Glide cam and Lightning Beater deliver instant response to mathcore's sudden tempo and meter changes without lag.
 
 Koller's setup reflects hardcore punk's touring practicality — reliable, proven, and durable enough to survive thousands of aggressive live shows without a platform change.
 
@@ -254,7 +254,7 @@ A budget single pedal that's a genuinely affordable way to practice building twi
 ## FAQ
 
 **What pedal does Ben Koller use?**
-Ben Koller of Converge plays a Tama Iron Cobra 900 double pedal, which has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001) through the Grammy-nominated "The Dusk in Us."
+Ben Koller of Converge plays a Tama Iron Cobra 900 double pedal, which has driven Converge's blast-and-breakdown vocabulary across 25-plus years, from "Jane Doe" (2001) through "The Dusk in Us" (2017).
 
 **Do mathcore drummers need extreme double-bass speed?**
 Not necessarily. Mathcore rewards instant, precise response to sudden meter and tempo changes over sustained double-bass speed. A pedal like Ben Koller's Iron Cobra 900 prioritizes zero-lag reaction to odd-time accents over raw sustained blast-beat velocity.

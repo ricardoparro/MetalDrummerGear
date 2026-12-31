@@ -7401,7 +7401,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
           { year: '2010', event: 'Formed All Pigs Must Die with members of Hope Conspiracy' },
           { year: '2012', event: 'Co-founded Mutoid Man with Stephen Brodsky (Cave In)' },
           { year: '2012', event: 'Released "All We Love We Leave Behind" with Converge' },
-          { year: '2017', event: 'Released "The Dusk in Us" with Converge, Grammy-nominated' },
+          { year: '2017', event: 'Released "The Dusk in Us" with Converge' },
           { year: '2021', event: 'Released "Bloodmoon: I" with Converge featuring Chelsea Wolfe' },
           { year: '2024', event: 'Continued touring and recording with multiple projects' }
         ]
@@ -7431,7 +7431,7 @@ Beyond Converge, Koller maintains an impressive roster of projects including Mut
           { name: 'Converge - No Heroes', year: 2006, label: 'Epitaph', note: 'Return to aggression' },
           { name: 'Converge - Axe to Fall', year: 2009, label: 'Epitaph', note: 'Guest-heavy collaboration' },
           { name: 'Converge - All We Love We Leave Behind', year: 2012, label: 'Epitaph', note: 'Critical acclaim' },
-          { name: 'Converge - The Dusk in Us', year: 2017, label: 'Epitaph', note: 'Grammy-nominated' },
+          { name: 'Converge - The Dusk in Us', year: 2017, label: 'Epitaph' },
           { name: 'Converge - Bloodmoon: I', year: 2021, label: 'Epitaph', note: 'With Chelsea Wolfe' },
           { name: 'Mutoid Man - Bleeder', year: 2015, label: 'Sargent House', note: 'Heavy rock project' },
           { name: 'Mutoid Man - War Moans', year: 2017, label: 'Sargent House', note: 'Rock evolution' },

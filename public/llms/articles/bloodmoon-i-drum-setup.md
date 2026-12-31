@@ -62,7 +62,7 @@ Every element still earns its place on this most atmospheric of Converge records
 
 The complete Converge arc that leads to Bloodmoon: I:
 - [Ben Koller — Full Drummer Profile](/drummer/ben-koller)
-- [The Dusk in Us Drum Setup (2017)](/articles/the-dusk-in-us-drum-setup) — the Grammy-nominated dynamic breakthrough
+- [The Dusk in Us Drum Setup (2017)](/articles/the-dusk-in-us-drum-setup) — the dynamic breakthrough
 - [Axe to Fall Drum Setup (2009)](/articles/axe-to-fall-drum-setup) — the all-star hardcore statement
 - [Jane Doe Drum Setup (2001)](/articles/jane-doe-drum-setup) — where the arc began
 
@@ -120,4 +120,4 @@ A: Bloodmoon: I (2021) was written, recorded, and mixed by Kurt Ballou at GodCit
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

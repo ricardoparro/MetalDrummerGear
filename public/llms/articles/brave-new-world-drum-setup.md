@@ -12,13 +12,13 @@
 
 ## Overview
 
-Released on May 29, 2000, Brave New World is one of the most significant albums in Iron Maiden's history: it marked the return of vocalist Bruce Dickinson and guitarist Adrian Smith after years apart. Debuting at number one in the UK charts and Germany, it announced that Iron Maiden had not only survived the 1990s but returned stronger than ever.
+Released on May 29, 2000, Brave New World is one of the most significant albums in Iron Maiden's history: it marked the return of vocalist Bruce Dickinson and guitarist Adrian Smith after years apart. Reaching number seven on the UK Albums Chart, it announced that Iron Maiden had not only survived the 1990s but returned stronger than ever.
 
 For Nicko McBrain, Brave New World represented a creative renaissance. The reunion of the classic Iron Maiden lineup — Bruce, Adrian, Dave Murray, Janick Gers, Steve Harris, and Nicko — brought renewed energy and ambition to the recording sessions at Barnyard Studios in Essex, England. Produced by Kevin Shirley and Steve Harris, the album blended Iron Maiden's classic NWOBHM gallop with ambitious progressive structures.
 
 The opening track, 'The Wicker Man,' became an instant classic — and its intro gallop is one of Nicko McBrain's most recognizable drum moments in the 21st century. The combination of single-bass kick gallop, driving hi-hat patterns, and explosive fills demonstrated that Nicko's technique had lost none of its power across the 1990s.
 
-Brave New World reached number one in the UK and Germany, and number 39 on the US Billboard 200. It launched the Brave New World World Tour spanning 2000–2002, taking Iron Maiden back to arenas worldwide. The album is the most-searched Iron Maiden reunion record in online queries and represents the essential bridge between the classic 1980s catalog and the band's 21st-century resurgence.
+Brave New World reached number seven on the UK Albums Chart and number 39 on the US Billboard 200. It launched the Brave New World World Tour spanning 2000–2002, taking Iron Maiden back to arenas worldwide. The album is the most-searched Iron Maiden reunion record in online queries and represents the essential bridge between the classic 1980s catalog and the band's 21st-century resurgence.
 
 This article examines the Yamaha Recording Custom drum kit, Paiste cymbals, and single-pedal technique that powered Nicko McBrain's reunion-era performance on one of heavy metal's greatest comeback albums.
 
@@ -65,13 +65,13 @@ Brave New World is one of the great comeback albums in heavy metal history — a
 
 On 'The Wicker Man,' Nicko's galloping intro announced that the reunion wasn't a step back — it was a step forward. The Yamaha kit, Paiste Signature cymbals, and Vic Firth signature sticks represented a mature evolution of the setup that had powered Iron Maiden's greatest 1980s albums. The playing was confident, powerful, and full of the jazz-influenced swing that had always distinguished Nicko from other metal drummers.
 
-For drummers studying Brave New World, the lessons are consistent with every other Nicko McBrain album: serve the song, master the single pedal, and trust that technique beats gear every time. The album debuted at number one in the UK and Germany — and the drums were a central reason why.
+For drummers studying Brave New World, the lessons are consistent with every other Nicko McBrain album: serve the song, master the single pedal, and trust that technique beats gear every time. The album reached number seven on the UK Albums Chart — and the drums were a central reason why.
 
 Brave New World fills the essential gap between Seventh Son of a Seventh Son and the 21st-century Iron Maiden catalog. It is the bridge album, the proof of concept, the record that showed the world the band had not merely survived — they had returned.
 
 ## Key Facts
 
-- Reunion album with Bruce Dickinson and Adrian Smith returning — UK #1, Germany #1
+- Reunion album with Bruce Dickinson and Adrian Smith returning — UK #7, US #39
 - Yamaha Recording Custom kit — Nicko's professional setup during the reunion era
 - Paiste cymbals — longtime endorsement through reunion and beyond
 - 'The Wicker Man' intro gallop is one of Nicko's most iconic 21st-century drum moments
@@ -96,7 +96,7 @@ A: Nicko McBrain's technique on 'The Wicker Man' centres on Iron Maiden's signat
 
 **Q: Was Brave New World Iron Maiden's first album with Bruce Dickinson back?**
 
-A: Yes — Brave New World (2000) was the first Iron Maiden album featuring Bruce Dickinson since Fear of the Dark (1992). Dickinson departed Iron Maiden in 1993 and pursued a solo career before rejoining the band in 1999 alongside returning guitarist Adrian Smith. Brave New World was the reunion album, recorded at Barnyard Studios in Essex in late 1999 and early 2000. It debuted at number one in the UK and Germany — a commercial and critical vindication of the reunion. The album is the most-searched Iron Maiden reunion record and forms the essential link between the classic 1980s catalog and the band's acclaimed 21st-century albums, including [Dance of Death (2003)](/articles/dance-of-death-drum-setup) and [The Final Frontier (2010)](/articles/final-frontier-drum-setup).
+A: Yes — Brave New World (2000) was the first Iron Maiden album featuring Bruce Dickinson since Fear of the Dark (1992). Dickinson departed Iron Maiden in 1993 and pursued a solo career before rejoining the band in 1999 alongside returning guitarist Adrian Smith. Brave New World was the reunion album, recorded at Barnyard Studios in Essex in late 1999 and early 2000. It reached number seven on the UK Albums Chart. The album is the most-searched Iron Maiden reunion record and forms the essential link between the classic 1980s catalog and the band's acclaimed 21st-century albums, including [Dance of Death (2003)](/articles/dance-of-death-drum-setup) and [The Final Frontier (2010)](/articles/final-frontier-drum-setup).
 
 **Q: How much did Nicko McBrain's Brave New World kit cost?**
 
@@ -119,4 +119,4 @@ A: Nicko McBrain's Yamaha Recording Custom kit in the Brave New World era would 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -7,8 +7,8 @@
 **Band / Album:** Dark Angel — *Time Does Not Heal* (1991)
 **Genre:** Thrash Metal
 **Label:** Combat Records
-**Studio:** Track Record Studios, North Hollywood, California
-**Producer:** Bill Metoyer
+**Studio:** Front Page Recorders, Costa Mesa, California
+**Producer:** Terry Date
 
 ## Overview
 
@@ -16,7 +16,7 @@ When Dark Angel released "Time Does Not Heal" on May 5, 1991, the band was at th
 
 The album represents a significant departure from Dark Angel's previous work in terms of compositional complexity. Where "Darkness Descends" (1986) was defined by extreme velocity and "Leave Scars" (1989) by the integration of groove into that velocity, "Time Does Not Heal" extends both approaches into longer, more architecturally complex song structures. The title track runs over eight minutes. The arrangements involve more tempo variation, more dynamic contrast, and more compositional sophistication than anything Dark Angel had previously recorded.
 
-Recorded once again at Track Record Studios in North Hollywood with producer Bill Metoyer, the 1991 sessions benefited from a production approach refined across three prior Dark Angel albums. Metoyer understood Hoglan's playing with the precision of a long-term collaborator — where to place the microphones, how much compression to apply, what the kick drums needed to cut through increasingly complex guitar arrangements.
+The album was recorded in September and October 1990 at Front Page Recorders in Costa Mesa, California, with producer Terry Date.
 
 Gear-wise, the sessions were consistent with "Leave Scars" — Tama Rockstar drums, Ludwig Acrolite snare, Zildjian A Series cymbals, Tama Iron Cobra pedals. The continuity was deliberate: Hoglan had developed a setup that worked, and there was no compelling reason to disrupt it mid-career. What evolved between these albums was not the gear but the application — how a drummer with five years of professional development used familiar tools to serve compositions of unprecedented complexity.
 
@@ -33,11 +33,11 @@ For what preceded this: see [leave-scars-drum-setup](https://metalforge.io/artic
 
 ### Tama Rockstar: The Mature Dark Angel Setup
 
-Gene Hoglan recorded "Time Does Not Heal" with the same Tama Rockstar kit that had served the "Leave Scars" sessions two years earlier — a setup he had thoroughly integrated into his playing by 1991. The Rockstar's poplar/basswood shell construction was familiar, responsive, and precisely tuned for the close-microphone techniques that Bill Metoyer employed at Track Record Studios.
+Gene Hoglan recorded "Time Does Not Heal" with the same Tama Rockstar kit that had served the "Leave Scars" sessions two years earlier — a setup he had thoroughly integrated into his playing by 1991. The Rockstar's poplar/basswood shell construction was familiar and responsive.
 
 The twin 22" x 16" bass drum configuration had been Hoglan's standard since before Darkness Descends, and there was no reason to alter it for 1991. Two independent bass drums — each with its own Tama Iron Cobra single pedal — provided the foot independence that Dark Angel's increasingly complex rhythmic arrangements required. For an album with extended song structures and more frequent tempo variations than any previous Dark Angel record, this independence was not a luxury but a compositional necessity.
 
-What distinguished the "Time Does Not Heal" drum sound from "Leave Scars" was less about gear and more about how Metoyer captured an instrument Hoglan was playing with five years of professional development behind him. The kick drums on this album have greater definition — a product of Metoyer's refined microphone placement and the Rockstar's hardware, which had settled into its optimal tuning characteristics over two years of use.
+What distinguished the "Time Does Not Heal" drum sound from "Leave Scars" was less about gear and more about an instrument Hoglan was playing with five years of professional development behind him. The kick drums on this album have greater definition — a product of the Rockstar's hardware, which had settled into its optimal tuning characteristics over two years of use.
 
 The four-tom setup — 10", 12" rack toms and 14", 16" floor toms — remained the Hoglan standard. On "Time Does Not Heal," these drums serve more complex compositional functions than on any prior Dark Angel album: fills stretch across extended passages, dynamic tom work marks the internal structure of songs that run six, seven, eight minutes without losing rhythmic coherence.
 
@@ -45,17 +45,17 @@ The Rockstar's consistency under the conditions of a demanding studio album — 
 
 ### Ludwig Acrolite: Five-Year Dark Angel Consistency
 
-The Ludwig Acrolite had been Gene Hoglan's snare through every Dark Angel studio recording — Darkness Descends (1986), Leave Scars (1989), and now Time Does Not Heal (1991). By the final album, this consistency was not inertia; it was the fully informed decision of a drummer who understood precisely how this drum interacted with his style, his technique, and Bill Metoyer's production approach.
+The Ludwig Acrolite had been Gene Hoglan's snare through every Dark Angel studio recording — Darkness Descends (1986), Leave Scars (1989), and now Time Does Not Heal (1991). By the final album, this consistency was not inertia; it was the fully informed decision of a drummer who understood precisely how this drum interacted with his style and his technique.
 
 The Acrolite's aluminum shell had proven itself across five years of studio work: fast response at extreme speeds, consistent crack regardless of strike force or tempo, aluminum's inherent brightness cutting through dense guitar arrangements without requiring a high tuning that would compromise body. For compositions as structurally complex as those on "Time Does Not Heal" — where the snare carries rhythmic information across eight-minute arrangements with multiple tempo and dynamic shifts — this predictability was essential.
 
-On "Time Does Not Heal," the Acrolite's character is more clearly audible than on either previous Dark Angel album — a combination of Metoyer's most refined production to that point and Hoglan's most developed technique. The ghost notes that had begun to emerge in the Leave Scars production are more prominent here; the dynamic range between ghost strokes and full backbeats is the widest the Acrolite appears on any Dark Angel recording.
+On "Time Does Not Heal," the Acrolite's character is more clearly audible than on either previous Dark Angel album — a reflection of Hoglan's most developed technique. The ghost notes that had begun to emerge in the Leave Scars production are more prominent here; the dynamic range between ghost strokes and full backbeats is the widest the Acrolite appears on any Dark Angel recording.
 
 This dynamic expansion represents the final phase of Hoglan's pre-death-metal snare development. On "Individual Thought Patterns" the following year, the snare would change — Pearl Free-Floating steel replacing the Acrolite — but the dynamic vocabulary and compositional approach to snare work that Hoglan developed over three Dark Angel albums would transfer completely. The Acrolite, in this sense, was the training ground.
 
 ### Zildjian A Series: The Dark Angel Sound Fully Developed
 
-The Zildjian A series setup Gene Hoglan had carried since 1983 reached its fullest Dark Angel expression on "Time Does Not Heal." By 1991, Hoglan had eight years of familiarity with this cymbal family — he understood how each piece interacted with the others, how the New Beat hi-hats' focused articulation complemented the A series crashes' warm decay, and how the entire setup functioned within Metoyer's production.
+The Zildjian A series setup Gene Hoglan had carried since 1983 reached its fullest Dark Angel expression on "Time Does Not Heal." By 1991, Hoglan had eight years of familiarity with this cymbal family — he understood how each piece interacted with the others, how the New Beat hi-hats' focused articulation complemented the A series crashes' warm decay, and how the entire setup functioned together.
 
 The most significant change from the Leave Scars cymbal setup was the addition of a 19" Medium Crash — expanding the existing 16" and 18" configuration with a third, heavier option for the album's most climactic passages. This expansion reflected the increased compositional scope of "Time Does Not Heal" — songs with more dynamic variation required more dynamic cymbal options.
 
@@ -80,7 +80,7 @@ For drummers tracing Gene Hoglan's development through MetalForge's documentatio
 - Gene Hoglan was 24 — at the peak of his Dark Angel development
 - Dark Angel's most compositionally complex album — longer tracks, more dynamic variation
 - Final studio album before the band dissolved in 1992
-- Recorded at Track Record Studios, North Hollywood with producer Bill Metoyer
+- Recorded September–October 1990 at Front Page Recorders, Costa Mesa, California with producer Terry Date
 - Consistent gear from Leave Scars: Tama Rockstar, Ludwig Acrolite, Zildjian A Series
 - Title track exceeds eight minutes — compositional scale beyond any prior Dark Angel material
 - Released May 5, 1991 on Combat Records
@@ -96,7 +96,7 @@ For drummers tracing Gene Hoglan's development through MetalForge's documentatio
 
 **Q: Who played drums on Dark Angel's Time Does Not Heal?**
 
-A: Gene Hoglan played drums on Dark Angel's Time Does Not Heal (1991) — the band's fourth and final studio album. Hoglan had been Dark Angel's drummer since the early 1980s and recorded all of their studio albums. Time Does Not Heal was released on May 5, 1991 on Combat Records and recorded at Track Record Studios in North Hollywood with producer Bill Metoyer. Hoglan was 24 at the time of recording. Dark Angel dissolved in 1992, and Hoglan subsequently joined Death, recording Individual Thought Patterns (1993) with Chuck Schuldiner.
+A: Gene Hoglan played drums on Dark Angel's Time Does Not Heal (1991) — the band's fourth and final studio album. Hoglan had been Dark Angel's drummer since the early 1980s and recorded all of their studio albums. Time Does Not Heal was released on May 5, 1991 on Combat Records and recorded at Front Page Recorders in Costa Mesa, California with producer Terry Date. Hoglan was 24 at the time of recording. Dark Angel dissolved in 1992, and Hoglan subsequently joined Death, recording Individual Thought Patterns (1993) with Chuck Schuldiner.
 
 **Q: What was Dark Angel's last album before they broke up?**
 
@@ -125,4 +125,4 @@ A: Gene Hoglan recorded Dark Angel's Time Does Not Heal (1991) using a Tama Rock
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

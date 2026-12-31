@@ -7,14 +7,14 @@
 **Band / Album:** Dark Angel — *Darkness Descends* (1986)
 **Genre:** Thrash Metal
 **Label:** Combat Records
-**Studio:** Track Record Studios, North Hollywood, California
-**Producer:** Bill Metoyer
+**Studio:** Music Grinder Studios, Hollywood; Mad Dog Studios, Venice, California
+**Producer:** Randy Burns and Dark Angel
 
 ## Overview
 
-When Dark Angel released "Darkness Descends" on October 6, 1986 on Combat Records, Gene Hoglan was 19 years old. The album's opening title track opened at 247 BPM — widely documented as the fastest recorded drum performance in thrash metal at the time. Before his work with Death, before Strapping Young Lad, before the Testament reunion, there was this: a teenager in North Hollywood laying down the album that would define extreme metal drumming for the next decade.
+When Dark Angel released "Darkness Descends" on October 6, 1986 on Combat Records, Gene Hoglan was 19 years old. The album's opening title track opened at 247 BPM — widely documented as the fastest recorded drum performance in thrash metal at the time. Before his work with Death, before Strapping Young Lad, before the Testament reunion, there was this: a teenager laying down the album that would define extreme metal drumming for the next decade.
 
-"Darkness Descends" was recorded at Track Record Studios in North Hollywood with producer Bill Metoyer, who had already worked with Slayer on their early Combat releases. Metoyer understood extreme metal drum production — the close-mic technique, the compressed attack, the tight snare character that made underground thrash legible at speed. What he captured on Darkness Descends was something neither he nor Hoglan could have fully anticipated: a foundational document of what extreme metal drumming could be.
+"Darkness Descends" was produced by Randy Burns and Dark Angel and recorded at Music Grinder Studios in Hollywood and Mad Dog Studios in Venice, California. What the sessions captured was a foundational document of what extreme metal drumming could be.
 
 The album's historical significance is difficult to overstate. Hoglan's blast-beat precursor techniques — alternating kick and snare at high velocity, integrated into full musical arrangements rather than deployed as simple noise — represented a conceptual leap beyond the straightforward thrash of the period. Metallica, Slayer, and Anthrax were fast; Hoglan was architectural. The patterns he played on tracks like "Perish in Flames" and "Hunger of the Undead" weren't just drumming — they were rhythmic compositions.
 
@@ -35,7 +35,7 @@ For "Darkness Descends," Gene Hoglan recorded using a Tama Imperialstar kit augm
 
 The twin 22" x 16" bass drums were already Hoglan's preference at this stage. Unlike some thrash drummers of the era who used single bass drums with double pedals, Hoglan was committed to independent double kick — two complete, separate bass drum instruments, each with its own pedal and tuning. This setup gave him the natural independence his patterns required. The 247 BPM title track opening was achieved acoustically, with two independent feet executing patterns that single-pedal setups could not replicate with the same organic feel.
 
-The Imperialstar's poplar/basswood shell construction produced a warmer, more midrange-focused sound than the maple drums that would later become Hoglan's preference. In the context of Bill Metoyer's production and the close-mic technique standard at Track Record Studios, this shell character translated to drums that cut through dense guitar arrangements without excessive high-frequency aggression. The result was extreme speed that remained musical — every strike intelligible even at the album's fastest passages.
+The Imperialstar's poplar/basswood shell construction produced a warmer, more midrange-focused sound than the maple drums that would later become Hoglan's preference. On the record, this shell character translated to drums that cut through dense guitar arrangements without excessive high-frequency aggression. The result was extreme speed that remained musical — every strike intelligible even at the album's fastest passages.
 
 The configuration — two rack toms and two floor toms — established the four-tom spread that Hoglan would maintain throughout his career. Even at 19, his instincts for melodic fill construction were evident: listen to the tom work on "Black Prophecies" or "Merciless Death" and notice that the fills descend melodically, each drum voice contributing to a phrase rather than simply marking time.
 
@@ -45,7 +45,7 @@ The Ludwig Acrolite was one of the most ubiquitous snare drums in American music
 
 Aluminum shells produce a bright, cutting sound with fast response — different from the warmth of steel or the complexity of brass. For a 19-year-old playing at 247 BPM, response speed mattered. The Acrolite's shallow 5" depth kept the snare wire tension manageable at extreme velocities, maintaining a consistent "crack" character rather than the smeared attack that deeper, more resonant drums can produce at high speed.
 
-Hoglan tuned the Acrolite medium-high for the Darkness Descends sessions — a tension setting that maximized the aluminum shell's natural brightness while maintaining enough body to stand out in Metoyer's dense production. The snare sound on this album is one of its defining characteristics: sharp, precise, almost military in its articulation, driving patterns that could have devolved into noise and keeping them legible.
+Hoglan tuned the Acrolite medium-high for the Darkness Descends sessions — a tension setting that maximized the aluminum shell's natural brightness while maintaining enough body to stand out in the album's dense production. The snare sound on this album is one of its defining characteristics: sharp, precise, almost military in its articulation, driving patterns that could have devolved into noise and keeping them legible.
 
 The choice of an Acrolite rather than a more expensive boutique drum reflects the realities of a Combat Records thrash band in 1986. Gene Hoglan was not yet an endorser with free equipment; he used what worked. That the Acrolite worked as well as it did on this recording is a testament to both the drum's inherent quality and Hoglan's ability to extract maximum character from his tools.
 
@@ -61,7 +61,7 @@ The 20" A Medium Ride, used primarily for bell accents and mid-tempo groove sect
 
 ## Where It All Started: The Atomic Clock at 19
 
-"Darkness Descends" is not a historical curiosity — it is an active document. Forty years after its release, drummers still study Hoglan's kick patterns on the title track, engineers still reference Metoyer's production as a model for extreme metal drum capture, and historians still cite 247 BPM as a marker on the timeline of what was possible.
+"Darkness Descends" is not a historical curiosity — it is an active document. Forty years after its release, drummers still study Hoglan's kick patterns on the title track, and historians still cite 247 BPM as a marker on the timeline of what was possible.
 
 **The Nineteen-Year-Old Who Changed Everything:**
 Gene Hoglan in 1986 had no endorsement deals, no profile outside Southern California's extreme metal underground, and a mid-range Tama kit. What he had was a method — architectural, compositional, metronomically precise — that would prove itself resilient enough to anchor landmark death metal recordings, and one of extreme metal's most celebrated career trajectories. All of that started here.
@@ -78,7 +78,7 @@ For drummers tracing Gene Hoglan's career through MetalForge's documentation: th
 
 - Gene Hoglan was 19 years old when Darkness Descends was recorded
 - Title track opened at 247 BPM — thrash metal speed record at the time
-- Recorded at Track Record Studios, North Hollywood with producer Bill Metoyer
+- Produced by Randy Burns and Dark Angel at Music Grinder Studios, Hollywood and Mad Dog Studios, Venice
 - Tama Imperialstar primary kit with custom components
 - Pre-cursor blast-beat technique integrated into full musical arrangements
 - Released October 6, 1986, on Combat Records
@@ -122,4 +122,4 @@ A: Gene Hoglan served as Dark Angel's drummer from the band's formation in the e
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

@@ -1,6 +1,6 @@
-# Systematic Chaos Drum Setup — Mike Portnoy's Grammy-Nominated 2007 Dream Theater Kit
+# Systematic Chaos Drum Setup — Mike Portnoy's 2007 Dream Theater Kit
 
-> Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Systematic Chaos (2007). Discover the Tama Starclassic Bubinga kit, Sabian HHX Evolution cymbals, and the Grammy-nominated technique behind 'The Dark Eternal Night'.
+> Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Systematic Chaos (2007). Discover the Tama Starclassic Bubinga kit, Sabian HHX Evolution cymbals, and the technique behind 'The Dark Eternal Night'.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Mike Portnoy](/llms/drummers/mike-portnoy.md)
@@ -12,7 +12,7 @@
 
 ## Overview
 
-Released on June 5, 2007, *Systematic Chaos* is Dream Theater's ninth studio album and the heaviest, most prog-ambitious record of Mike Portnoy's final phase with the band. Clocking in at 77 minutes across eight tracks — including the 16-minute bookend epic "In the Presence of Enemies – Part II" — the album received a **Grammy nomination for Best Metal Performance** for "The Dark Eternal Night" at the 50th Grammy Awards in 2008, bringing the band their first major recognition from the Recording Academy.
+Released on June 5, 2007, *Systematic Chaos* is Dream Theater's ninth studio album and the heaviest, most prog-ambitious record of Mike Portnoy's final phase with the band. Clocking in at 77 minutes across eight tracks — including the 16-minute bookend epic "In the Presence of Enemies – Part II."
 
 The album occupies a critical position in Dream Theater's discography. It sits at the exact midpoint between the crushing heaviness of *Train of Thought* (2003) and the reflective, expansive prog of *Black Clouds & Silver Linings* (2009) — Portnoy's final album before his departure. *Systematic Chaos* synthesizes both impulses without compromise: brutal riffing on "Constant Motion" and "The Dark Eternal Night" coexist with the sprawling narrative architecture of the "In the Presence of Enemies" epic that opens and closes the record.
 
@@ -41,11 +41,11 @@ The kit maintained the large 13-drum configuration established on *Train of Thou
 
 Tama's Star-Cast mounting system preserved the bubinga shells' natural resonance across all 13 positions. Even in a packed configuration, each drum spoke with individual authority — a critical requirement for the melodic tom vocabulary that Portnoy deploys across the prog sections of "In the Presence of Enemies."
 
-### Snare for Grammy-Nominated Heaviness
+### Snare
 
 For *Systematic Chaos*, Mike Portnoy paired the Starclassic Bubinga kit with a matching bubinga snare — consistent with the shell philosophy of the kit while providing the crack and authority that the album's heaviest passages demanded.
 
-The 6.5" depth and bubinga construction delivered a sharper, more defined attack than the maple snare of the *Train of Thought* era. On "The Dark Eternal Night" — the Grammy-nominated track — the snare anchors the most aggressive groove of the album with a tight, punchy sound that cuts cleanly through the album's dense guitar and keyboard layers.
+The 6.5" depth and bubinga construction delivered a sharper, more defined attack than the maple snare of the *Train of Thought* era. On "The Dark Eternal Night" the snare anchors the most aggressive groove of the album with a tight, punchy sound that cuts cleanly through the album's dense guitar and keyboard layers.
 
 Tuned medium-high for attack with enough body to handle ghost notes in the prog sections, the snare worked across the album's full dynamic range: from the aggressive metal groove of "Constant Motion" to the measured, dynamic passages within the sprawling "In the Presence of Enemies" epic.
 
@@ -59,11 +59,11 @@ The 14" HHX Evolution hi-hats deliver articulation with a darker baseline charac
 
 The HHX Evolution 21" Ride — with its complex bell and hammered bow — is central to the prog sections of "In the Presence of Enemies – Part II," providing a shimmering quality that sustains across the track's 16-minute arc. The darker ride sound differentiates Portnoy's groove vocabulary on *Systematic Chaos* from anything in the AAX era.
 
-## The Grammy-Nominated Peak: Why Systematic Chaos Still Matters
+## Why Systematic Chaos Still Matters
 
 *Systematic Chaos* is the album that proved Mike Portnoy could do everything at once — play the heaviest music of his career while maintaining the progressive complexity that defined Dream Theater's identity, all within a 77-minute record that holds together as a coherent artistic statement from beginning to end.
 
-The Grammy nomination for "The Dark Eternal Night" wasn't just a recognition of the album's heaviness. It was a recognition that Dream Theater had achieved something genuinely singular: progressive metal that was also genuinely extreme. Portnoy's drumming was central to that achievement — the bubinga shells' tight attack, the HHX Evolution cymbals' complex wash, and his own dynamic pedal sensitivity created a drum sound that could serve both "Constant Motion" and "Repentance" without compromise.
+Dream Theater had achieved something genuinely singular: progressive metal that was also genuinely extreme. Portnoy's drumming was central to that achievement — the bubinga shells' tight attack, the HHX Evolution cymbals' complex wash, and his own dynamic pedal sensitivity created a drum sound that could serve both "Constant Motion" and "Repentance" without compromise.
 
 **For drummers studying this album:**
 - Tama Starclassic Bubinga demonstrates that shell material is not cosmetic — it fundamentally changes how a kit speaks
@@ -72,13 +72,12 @@ The Grammy nomination for "The Dark Eternal Night" wasn't just a recognition of 
 - "In the Presence of Enemies" is the standard for extended-form compositional drumming
 - Dynamic pedal sensitivity proves that feel matters as much as raw power
 
-*Systematic Chaos* turned 18 years old in 2025, and it remains the definitive statement of Portnoy's final Dream Theater era. The Grammy nomination brought new listeners to a band that had long deserved the recognition — and the drum performance that drove that nomination holds up as one of the finest recorded in progressive metal history.
+*Systematic Chaos* turned 18 years old in 2025, and it remains the definitive statement of Portnoy's final Dream Theater era — and the drum performance on it holds up as one of the finest recorded in progressive metal history.
 
 For the heavy pivot that preceded this, see the [Train of Thought drum setup article](/articles/train-of-thought-drum-setup). For Portnoy's complete story with Dream Theater, visit the [Mike Portnoy drummer profile](/drummer/mike-portnoy). For the prog foundation that started it all, see the [Scenes from a Memory drum setup article](/articles/scenes-from-a-memory-drum-setup).
 
 ## Key Facts
 
-- Grammy nomination for Best Metal Performance — 'The Dark Eternal Night' (50th Grammy Awards, 2008)
 - Dream Theater's ninth studio album — heaviest + most prog-ambitious late-Portnoy record
 - Recorded at Avatar Studios (The Power Station), New York — self-produced by Petrucci & Portnoy
 - Tama Starclassic Bubinga shells — denser, harder-attacking than the Maple of the 2003 era
@@ -112,7 +111,7 @@ A: For Systematic Chaos (2007), Mike Portnoy used Sabian HHX Evolution cymbals �
 
 **Q: Was Systematic Chaos nominated for a Grammy?**
 
-A: Yes. Dream Theater received a Grammy nomination for Best Metal Performance at the 50th Grammy Awards (February 2008) for "The Dark Eternal Night" from Systematic Chaos. It was the band's first Grammy nomination and remains their most prominent recognition from the Recording Academy. "The Dark Eternal Night" features some of Portnoy's most demanding drumming — relentless double-bass patterns beneath technically complex odd-time riffing. The Grammy context has driven sustained search interest for "dream theater systematic chaos drums" and "mike portnoy 2007 kit" queries. For the complete story of Portnoy's kit on this album, see the full [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup).
+A: No. Dream Theater's first Grammy nomination came in 2012, for "On the Backs of Angels" (Best Hard Rock/Metal Performance), after Mike Portnoy had left the band. "The Dark Eternal Night" features some of Portnoy's most demanding drumming on Systematic Chaos — relentless double-bass patterns beneath technically complex odd-time riffing. For the complete story of Portnoy's kit on this album, see the full [Systematic Chaos drum setup article](/articles/systematic-chaos-drum-setup).
 
 ## Related Articles
 
@@ -131,4 +130,4 @@ A: Yes. Dream Theater received a Grammy nomination for Best Metal Performance at
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-11-01 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

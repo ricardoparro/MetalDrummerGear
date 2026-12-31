@@ -445,7 +445,6 @@ export const articles = {
       "city of evil 2005 drums",
       "the rev zildjian a custom",
       "avenged sevenfold 2005 drummer",
-      "city of evil grammy drums",
       "the rev drum gear"
     ],
     "ogImage": "/images/albums/city-of-evil-drums.webp",

@@ -110,7 +110,7 @@ A: Mike Portnoy used a Tama Starclassic Maple kit for the Nightmare (2010) sessi
 - [What's In Mike Portnoy's Reunion Kit: Dream Theater 2025 Complete Breakdown](https://metalforge.io/articles/whats-in-mike-portnoys-kit)
 - [Arin Ilejay's Drum Setup on Avenged Sevenfold's Hail to the King (2013)](https://metalforge.io/articles/hail-to-the-king-drum-setup)
 - [Arin Ilejay's Drum Setup — Avenged Sevenfold's Hail to the King Era](https://metalforge.io/articles/arin-ilejay-drum-setup)
-- [Systematic Chaos Drum Setup — Mike Portnoy's Grammy-Nominated 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
+- [Systematic Chaos Drum Setup — Mike Portnoy's 2007 Dream Theater Kit](https://metalforge.io/articles/systematic-chaos-drum-setup)
 
 ## Related Drummers
 
@@ -121,4 +121,4 @@ A: Mike Portnoy used a Tama Starclassic Maple kit for the Nightmare (2010) sessi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

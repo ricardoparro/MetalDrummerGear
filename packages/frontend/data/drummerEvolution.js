@@ -9415,13 +9415,16 @@ export const DRUMMER_EVOLUTION = {
         description: 'Frost joined Satyricon in 1993, entering the second wave of Norwegian black metal alongside Satyr at the height of the scene\'s raw, corpse-painted underground period. His early playing on Nemesis Divina (1996) established the primitive, hyperspeed blast beat foundation that would define his career — relentless, metronomic, and recorded with the lo-fi, icy production aesthetic the Norwegian scene demanded. This was drumming built for atmosphere and aggression over polish.',
         albums: ['Nemesis Divina (1996)'],
         tours: ['Nemesis Divina European Tour 1996-1997'],
+        evidence: [
+          { label: 'RMP Magazine · Frost interview at Graspop Metal Meeting (published 1 August 2016): his old Pearl was Hellhammer\'s, bought in 1993 and used on many recordings', url: 'https://rock-metal-punk.org/satyricon/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl Export Series',
-            details: 'Birch/poplar shells: 22" kick, 10"/12"/14"/16" toms',
-            notes: 'An affordable, durable entry-level kit typical of the early-1990s Norwegian black metal underground, where budgets were thin and corpse paint mattered more than gear endorsements.',
+            item: 'Pearl kit bought from Hellhammer of Mayhem (1993)',
+            details: 'Second-hand Pearl; the interviewer names it the Pearl Super-Pro GLX, the "Black Monster". Sizes not documented.',
+            notes: 'Frost told RMP Magazine at Graspop Metal Meeting (interview published 1 August 2016) that his old Pearl first belonged to Mayhem\'s Hellhammer, who used it on De Mysteriis Dom Sathanas, and that other Norwegian bands borrowed it for their recordings. When Hellhammer changed kits in 1993, Frost scraped the money together and bought it, then used it on many recordings. He remembers a big, high-quality kit with a thunderous studio sound, not a budget one. The model name comes from the interviewer\'s question, which Frost did not dispute; he does not list the albums it was used on.',
             change: null,
           },
           snare: {
@@ -9464,6 +9467,7 @@ export const DRUMMER_EVOLUTION = {
 
         keyChanges: [
           'Joined Satyricon (1993), entering Norway\'s second-wave black metal scene',
+          'Bought Hellhammer\'s former Pearl kit in 1993, by his own account in a 2016 RMP Magazine interview',
           'Nemesis Divina (1996) establishes Frost as a defining black metal drummer',
           'Single-foot blast beat technique developed at hyperspeed tempos',
           'Raw, lo-fi production aesthetic of the Norwegian underground',
@@ -9481,13 +9485,16 @@ export const DRUMMER_EVOLUTION = {
         description: 'Satyricon\'s Rebel Extravaganza (1999) pushed black metal into industrial territory, and Frost\'s drumming grew more architectural — blast beats began carrying internal dynamic shape rather than functioning as pure texture. He joined 1349 around 2000 as a vehicle for unfiltered extremity, becoming a full member by Liberation (2003), and Liberation and Hellfire (2005) showcased some of the fastest, most disciplined blast beat drumming the genre had produced. Trigger-augmented bass drum work entered his live setup during this period to guarantee consistent attack at extreme tempos.',
         albums: ['Rebel Extravaganza (1999)', '1349: Liberation (2003)', '1349: Hellfire (2005)'],
         tours: ['Rebel Extravaganza Tour 1999-2000', '1349 Hellfire Tour 2005-2006'],
+        evidence: [
+          { label: 'RMP Magazine · Frost interview at Graspop Metal Meeting (published 1 August 2016): his old Pearl was Hellhammer\'s, bought in 1993 and used on many recordings', url: 'https://rock-metal-punk.org/satyricon/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl Export Series',
-            details: 'Birch/poplar shells: 22" kick, 10"/12"/14"/16" toms',
-            notes: 'Continued on the same Pearl Export kit through the industrial-era Satyricon records and the founding of 1349 — the drum switch to Tama would not come until 2013.',
+            item: 'Pearl kit bought from Hellhammer of Mayhem (1993)',
+            details: 'Second-hand Pearl; the interviewer names it the Pearl Super-Pro GLX, the "Black Monster". Sizes not documented.',
+            notes: 'In his 2016 RMP Magazine interview Frost said he used the ex-Hellhammer Pearl on many recordings after buying it in 1993. He did not name the albums, so which records of this era it appears on is not documented, and the interview does not cover his live kit.',
             change: null,
           },
           snare: {
@@ -9545,16 +9552,19 @@ export const DRUMMER_EVOLUTION = {
         years: '2006-2013',
         startYear: 2006,
         endYear: 2013,
-        description: 'Now, Diabolical (2006) and The Age of Nero (2008) brought Satyricon to its commercial peak, with Frost\'s drumming evolving toward a more song-serving, almost rock-inflected sensibility without sacrificing extremity. By the self-titled Satyricon (2013), his playing had become a study in restraint and dynamics — knowing when to blast and when to let space define a track. He remained on his Pearl/Paiste setup throughout this era, right up to the Tama/Zildjian switch that accompanied the 2013 self-titled album.',
+        description: 'Now, Diabolical (2006) and The Age of Nero (2008) brought Satyricon to its commercial peak, with Frost\'s drumming evolving toward a more song-serving, almost rock-inflected sensibility without sacrificing extremity. By the self-titled Satyricon (2013), his playing had become a study in restraint and dynamics — knowing when to blast and when to let space define a track. In the studio he kept returning to the Pearl he had bought from Hellhammer in 1993: in a 2016 RMP Magazine interview he said he had used it even on the latest Satyricon album.',
         albums: ['Now, Diabolical (2006)', 'The Age of Nero (2008)', 'Satyricon (2013)'],
         tours: ['Now, Diabolical World Tour 2006-2007', 'Wacken Open Air headline sets'],
+        evidence: [
+          { label: 'RMP Magazine · Frost interview at Graspop Metal Meeting (published 1 August 2016): his old Pearl was Hellhammer\'s, bought in 1993 and used on many recordings', url: 'https://rock-metal-punk.org/satyricon/' },
+        ],
         image: null,
 
         gear: {
           drums: {
-            item: 'Pearl Export Series',
-            details: 'Birch/poplar shells: 22" kick, 10"/12"/14"/16" toms',
-            notes: 'Remained on the same Pearl Export kit through Satyricon\'s commercial breakthrough — the switch to Tama did not happen until the 2013 self-titled album.',
+            item: 'Pearl kit bought from Hellhammer of Mayhem (1993)',
+            details: 'Second-hand Pearl; the interviewer names it the Pearl Super-Pro GLX, the "Black Monster". Sizes not documented.',
+            notes: 'Speaking to RMP Magazine in 2016, Frost said he had used the ex-Hellhammer Pearl on many recordings, even on the latest Satyricon album at that point, and that the worn-out kit still sounded great but was ready for retirement. That account covers studio use only; it says nothing about his live kit.',
             change: null,
           },
           snare: {
@@ -9684,7 +9694,7 @@ export const DRUMMER_EVOLUTION = {
       },
       {
         q: 'What drum kit does Frost play?',
-        a: 'Frost plays a Tama Starclassic Bubinga kit — his setup since 2013 — paired with a matching Starclassic Bubinga snare, Zildjian A Series cymbals, and a Tama Iron Cobra Power Glide pedal with Iron Cobra Lever Glide hi-hat stand. Earlier in his career, from 1996 through 2013, he played a Pearl Export kit with Paiste 2002 cymbals.',
+        a: 'Frost plays a Tama Starclassic Bubinga kit — his setup since 2013 — paired with a matching Starclassic Bubinga snare, Zildjian A Series cymbals, and a Tama Iron Cobra Power Glide pedal with Iron Cobra Lever Glide hi-hat stand. Earlier, his recording kit was a Pearl he bought in 1993 from Mayhem\'s Hellhammer: in a 2016 RMP Magazine interview he said he had used it on many recordings, including the latest Satyricon album at that point.',
       },
       {
         q: 'What is the difference between Frost\'s playing in Satyricon and 1349?',

@@ -6,7 +6,7 @@ country: "Norway"
 primary_brand: "Tama"
 profile_url: "https://metalforge.io/drummer/frost"
 source: "https://metalforge.io"
-last_updated: "2026-11-10"
+last_updated: "2026-12-31"
 ---
 
 # Frost — Drum Kit & Gear Setup
@@ -29,7 +29,7 @@ Frost's drum kit and gear setup. Frost is a professional metal drummer best know
 
 ## Kit Overview
 
-Frost plays a Tama Starclassic Bubinga drum kit in Piano Black finish — a dense-shell platform selected for its focused, articulate attack at the extreme blast beat tempos that define Satyricon's Nordic black metal sound. As Satyricon's drummer since 1993 and a member of 1349 since joining around 2000, Frost has built one of black metal's most distinctive drum sets around a Tama Starclassic Bubinga 14x5.5" snare that delivers the dry, cutting crack heard on albums like Nemesis Divina, Volcano, and Now, Diabolical.
+Frost plays a Tama Starclassic Bubinga drum kit in Piano Black finish — a dense-shell platform selected for its focused, articulate attack at the extreme blast beat tempos that define Satyricon's Nordic black metal sound. As Satyricon's drummer since 1993 and a member of 1349 since joining around 2000, Frost has built one of black metal's most distinctive drum sets around a Tama Starclassic Bubinga 14x5.5" snare with a dry, cutting crack. The Tama is not the kit of his early records: Frost told RMP Magazine in 2016 that his old Pearl had belonged to Mayhem's Hellhammer, that he bought it when Hellhammer changed kits in 1993, and that he had used it on many recordings, including the latest Satyricon album at that point.
 
 Zildjian A Series cymbals define the tonal character of the Frost drum kit: 14" A Custom Hi-Hats for fast, controlled hi-hat articulation during relentless blast beat passages; 16", 17", and 18" A Custom Crashes for explosive accents; a 22" A Custom Ride for dark rhythmic definition; and an 18" A China for brutal black metal punctuation. Tama Iron Cobra Power Glide and Lever Glide hardware drives Frost's precise, powerful kick and hi-hat work. Vic Firth American Classic Extreme 5B sticks and Remo drumheads complete the Frost drum set — a configuration built for the sustained physical demands of Satyricon and 1349's uncompromising live performances.
 
@@ -244,4 +244,4 @@ Dated brand-endorsement timeline: [Frost's endorsement history](https://metalfor
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-11-10 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

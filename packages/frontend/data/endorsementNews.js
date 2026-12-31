@@ -2143,12 +2143,12 @@ export const ENDORSEMENT_TIMELINE = {
     },
     timeline: [
       {
-        year: 1996,
+        year: 1993,
         changeType: ENDORSEMENT_CHANGE_TYPES.SIGNED,
         category: ENDORSEMENT_CATEGORIES.DRUMS,
         from: null,
         to: 'Pearl',
-        notes: 'Recorded Satyricon\'s "Nemesis Divina" on a Pearl Export kit, the entry-level setup behind Norwegian black metal\'s defining blast-beat record',
+        notes: 'A purchase, not an endorsement signing: Frost bought the Pearl kit of Mayhem\'s Hellhammer when Hellhammer changed kits in 1993 and used it on many recordings, as he told RMP Magazine in an interview published 1 August 2016 (https://rock-metal-punk.org/satyricon/)',
       },
       {
         year: 1996,

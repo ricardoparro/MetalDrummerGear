@@ -13,14 +13,13 @@ const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 
-const DRUMMERS_DIR = path.join(__dirname, '../public/images/drummers');
 const WIDTHS = [100, 200, 400];
 
-async function generateResponsiveImages() {
+async function generateResponsiveImages(directory) {
   console.log('🖼️  Generating responsive images for mobile LCP optimization...\n');
 
   // Resize originals only: generated variants must never become new inputs.
-  const files = fs.readdirSync(DRUMMERS_DIR)
+  const files = fs.readdirSync(directory)
     .filter(f => f.endsWith('.webp') && !/-\d+w\.webp$/.test(f));
   
   let generated = 0;
@@ -29,11 +28,11 @@ async function generateResponsiveImages() {
 
   for (const file of files) {
     const baseName = path.basename(file, '.webp');
-    const sourcePath = path.join(DRUMMERS_DIR, file);
+    const sourcePath = path.join(directory, file);
 
     for (const width of WIDTHS) {
       const outputName = `${baseName}-${width}w.webp`;
-      const outputPath = path.join(DRUMMERS_DIR, outputName);
+      const outputPath = path.join(directory, outputName);
 
       // Skip if already exists
       if (fs.existsSync(outputPath)) {
@@ -44,9 +43,11 @@ async function generateResponsiveImages() {
       try {
         const metadata = await sharp(sourcePath).metadata();
         
-        // Skip if source is smaller than target width
+        // The client advertises every size. An absent asset falls through to
+        // the HTML app shell, so serve the original bytes for small portraits.
         if (metadata.width && metadata.width <= width) {
-          skipped++;
+          fs.copyFileSync(sourcePath, outputPath);
+          generated++;
           continue;
         }
 
@@ -74,4 +75,12 @@ async function generateResponsiveImages() {
   console.log(`\n✨ Done! Responsive images ready for mobile LCP optimization.`);
 }
 
-generateResponsiveImages().catch(console.error);
+if (require.main === module) {
+  const root = process.argv.includes('--dist') ? '../packages/frontend/dist' : '../public';
+  generateResponsiveImages(path.join(__dirname, root, 'images/drummers')).catch(err => {
+    console.error(err);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { generateResponsiveImages };

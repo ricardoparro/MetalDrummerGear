@@ -7,14 +7,14 @@
 **Band / Album:** Anthrax — *Among the Living* (1987)
 **Genre:** Thrash Metal
 **Label:** Island Records / Megaforce Records
-**Studio:** Kajem/Victory Studios, Gladwyne, PA
-**Producer:** Eddie Kramer
+**Studio:** Quadradial Studios, Miami, Florida (mixed at Compass Point Studios, Nassau, Bahamas)
+**Producer:** Anthrax and Eddie Kramer
 
 ## Overview
 
 Released on March 22, 1987, Anthrax's Among the Living cemented the band's place alongside Metallica, Megadeth, and Slayer as architects of the Big Four of thrash metal. At the center of its relentless aggression was Charlie Benante — a drummer who didn't just keep up with thrash's escalating demands, he helped define them.
 
-Produced by Eddie Kramer — the legendary engineer behind Jimi Hendrix, Led Zeppelin, and KISS — at Kajem/Victory Studios in Gladwyne, Pennsylvania, Among the Living gave Benante's drumming a production context unlike anything in thrash at the time. Kramer's experience with dynamics and room sound translated into a drum mix that was simultaneously raw and full — every double bass hit landed with physical weight, every snare crack cut like a blade.
+Produced by Anthrax and Eddie Kramer — the legendary engineer behind Jimi Hendrix, Led Zeppelin, and KISS — Among the Living was recorded at Quadradial Studios in Miami, Florida, and mixed at Compass Point Studios in Nassau, Bahamas. The sessions gave Benante's drumming a production context unlike anything in thrash at the time. Kramer's experience with dynamics and room sound translated into a drum mix that was simultaneously raw and full — every double bass hit landed with physical weight, every snare crack cut like a blade.
 
 The album opens with the title track, inspired by Stephen King's The Stand, and within seconds Benante's signature blend of power and precision is fully apparent. The sustained double bass patterns, the judicious fills that never sacrifice the groove, the cymbal accents timed to hit exactly when the riff demands: this is mastery.
 
@@ -73,8 +73,8 @@ For the full Charlie Benante gear story beyond Among the Living, visit the [Char
 
 ## Key Facts
 
-- Recorded at Kajem/Victory Studios, Gladwyne, PA in 1986-87
-- Produced by Eddie Kramer, famous for Jimi Hendrix and Led Zeppelin recordings
+- Recorded at Quadradial Studios, Miami, Florida in October–December 1986; mixed at Compass Point Studios, Nassau, Bahamas
+- Produced by Anthrax and Eddie Kramer — Kramer famous for Jimi Hendrix and Led Zeppelin recordings
 - Benante's pioneering double bass technique is fully realized throughout
 - Among the Living established the template for Big Four Anthrax drumming
 - Album peaked at #62 on the Billboard 200 — major commercial breakthrough for thrash
@@ -98,7 +98,7 @@ A: Charlie Benante's drum setup on Among the Living consisted of a Tama Artstar 
 
 **Q: What gear did the Anthrax drummer use on Among the Living?**
 
-A: Anthrax drummer Charlie Benante used Tama Artstar II drums, Paiste 2002 cymbals, and a chain-drive bass drum pedal setup on Among the Living. The album was produced by Eddie Kramer at Kajem/Victory Studios in 1987. Benante's double bass patterns — particularly on "Caught in a Mosh," "I Am the Law," and "Indians" — are considered among the finest thrash drumming performances of the 1980s.
+A: Anthrax drummer Charlie Benante used Tama Artstar II drums, Paiste 2002 cymbals, and a chain-drive bass drum pedal setup on Among the Living. The album was produced by Anthrax and Eddie Kramer, recorded at Quadradial Studios in Miami, Florida, in late 1986 and mixed at Compass Point Studios in Nassau, Bahamas. Benante's double bass patterns — particularly on "Caught in a Mosh," "I Am the Law," and "Indians" — are considered among the finest thrash drumming performances of the 1980s.
 
 **Q: What is the drum setup on Among the Living?**
 
@@ -121,4 +121,4 @@ A: The drum setup on Among the Living features Charlie Benante's Tama Artstar II
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

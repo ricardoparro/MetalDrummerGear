@@ -7,18 +7,18 @@
 **Band / Album:** Anthrax — *State of Euphoria* (1988)
 **Genre:** Thrash Metal
 **Label:** Island Records
-**Studio:** Compass Point Studios, Nassau, Bahamas
+**Studio:** Quadradial Studios, Miami, Florida
 **Producer:** Mark Dodson, Anthrax
 
 ## Overview
 
-Released on September 19, 1988, Anthrax's State of Euphoria followed the watershed Among the Living by a little over a year and arrived as the band's fourth studio album. Where Among the Living had been recorded at Kajem/Victory Studios in Pennsylvania with Eddie Kramer, State of Euphoria sent Anthrax to Compass Point Studios in Nassau, Bahamas, with producer Mark Dodson sharing the production credit alongside the band themselves. The change of location and personnel produced a drum recording that is distinctively brighter, drier, and more forward than its predecessor — and it captured Charlie Benante at the very moment his identity as a working endorser was crystallising.
+Released on September 19, 1988, Anthrax's State of Euphoria followed the watershed Among the Living by a little over a year and arrived as the band's fourth studio album. For State of Euphoria, Anthrax returned to Quadradial Studios in Miami, Florida — where Among the Living had been recorded — with producer Mark Dodson sharing the production credit alongside the band themselves. The drum recording is distinctively brighter, drier, and more forward than its predecessor — and it captured Charlie Benante at the very moment his identity as a working endorser was crystallising.
 
 State of Euphoria debuted at #30 on the Billboard 200, Anthrax's highest chart position to date, and was certified Gold by the RIAA. It also marked the first Anthrax album recorded after Charlie Benante's Remo drumhead endorsement was finalised — a small detail in the larger Anthrax story, but the structural anchor for understanding the album's tom and bass drum tone. The Remo Powerstroke and Emperor heads that would define Charlie's sound for the next two decades make their first fully endorsed Anthrax appearance here.
 
-Songs like "Be All, End All," "Make Me Laugh," and the band's celebrated cover of Trust's "Antisocial" gave Benante platforms for the same vocabulary that powered Among the Living — sustained right-foot triplets on a single bass drum, judicious double-bass passages, hi-hat patterns that hold groove at thrash tempo, and the disciplined, song-serving fills that have always defined his playing. But the production approach was different. Mark Dodson's drum sound is tighter and more aggressive in the upper midrange, with less of the natural room ambience Eddie Kramer had preserved at Kajem.
+Songs like "Be All, End All," "Make Me Laugh," and the band's celebrated cover of Trust's "Antisocial" gave Benante platforms for the same vocabulary that powered Among the Living — sustained right-foot triplets on a single bass drum, judicious double-bass passages, hi-hat patterns that hold groove at thrash tempo, and the disciplined, song-serving fills that have always defined his playing. But the production approach was different. Mark Dodson's drum sound is tighter and more aggressive in the upper midrange, with less of the natural room ambience heard on Among the Living.
 
-For drummers tracing the arc between Among the Living (1987) and Persistence of Time (1990), State of Euphoria is the missing middle chapter — the album where Charlie Benante's gear stabilises into the late-80s Tama configuration that would carry him through the rest of the decade. This article documents every piece of equipment Charlie used at Compass Point in 1988, the production choices that shaped the record, and how the setup connects backward to Among the Living and forward to the more ambitious productions that followed.
+For drummers tracing the arc between Among the Living (1987) and Persistence of Time (1990), State of Euphoria is the missing middle chapter — the album where Charlie Benante's gear stabilises into the late-80s Tama configuration that would carry him through the rest of the decade. This article documents every piece of equipment Charlie used on the 1988 sessions, the production choices that shaped the record, and how the setup connects backward to Among the Living and forward to the more ambitious productions that followed.
 
 ## Gear Breakdown
 
@@ -31,13 +31,13 @@ For drummers tracing the arc between Among the Living (1987) and Persistence of 
 
 ### Benante's 1988 Tama Granstar Configuration
 
-For State of Euphoria, Charlie Benante played a Tama Granstar kit — the line that bridged the Artstar II era of Among the Living and the Tama Artstar Custom configurations he would adopt heading into the 1990s. The Granstar shared the Artstar's birch shell philosophy but used slightly different bearing edges and hardware, producing a tone that was a touch brighter and more aggressive in the upper midrange — well-suited to the dry, forward Compass Point drum sound that Mark Dodson was after.
+For State of Euphoria, Charlie Benante played a Tama Granstar kit — the line that bridged the Artstar II era of Among the Living and the Tama Artstar Custom configurations he would adopt heading into the 1990s. The Granstar shared the Artstar's birch shell philosophy but used slightly different bearing edges and hardware, producing a tone that was a touch brighter and more aggressive in the upper midrange — well-suited to the dry, forward drum sound that Mark Dodson was after.
 
 Two 22" bass drums remained the foundation. Charlie had been an early adopter of dual kick drums in thrash, and although his right-foot single-bass technique was so developed that many of his most famous patterns were executed on a single drum, the second kick gave him symmetric tonal weight and let him voice longer sustained passages without compromising stroke consistency. The 22" diameter delivered the punchy, focused low-end that cuts cleanly through Scott Ian and Dan Spitz's guitar layers.
 
 The tom array — three rack toms plus a single 16" floor tom — was tighter than the Among the Living configuration and reflected the more compact compositional approach of State of Euphoria's songs. The 10/12/13 progression gave Charlie melodic options for fills without slowing transitions, and the single floor tom produced the focused low-end thump that anchors the album's biggest accent points.
 
-Tama's birch shells were essential to the Compass Point drum sound. Birch naturally rolls off some low-midrange "boom" while emphasising the attack transient and upper-midrange definition that microphones love, which is why the toms on State of Euphoria sound so crisp and articulated even in dense mixes.
+Tama's birch shells were essential to the State of Euphoria drum sound. Birch naturally rolls off some low-midrange "boom" while emphasising the attack transient and upper-midrange definition that microphones love, which is why the toms on State of Euphoria sound so crisp and articulated even in dense mixes.
 
 ### The Tama Bell Brass — A Defining Late-80s Anthrax Voice
 
@@ -49,7 +49,7 @@ Mark Dodson's production captured the Bell Brass's upper-frequency content witho
 
 Today the Bell Brass is rare and expensive, sought after by collectors and working drummers alike. Charlie's use of it on State of Euphoria is one of the most prominent recorded examples in metal.
 
-### Paiste 2002 / RUDE Setup at Compass Point
+### Paiste 2002 / RUDE Setup
 
 Charlie Benante's Paiste endorsement is one of the longest-running relationships in metal drumming, and State of Euphoria captures him in the late-80s Paiste 2002 / RUDE era — before the proliferation of the modern signature lines. The 2002 series gave him bright, cutting projection that survived Mark Dodson's aggressive mix, and the RUDE crash/ride appeared where a slightly heavier, more controlled response was useful.
 
@@ -69,8 +69,8 @@ For the full Charlie Benante gear story, visit the [Charlie Benante drummer prof
 
 ## Key Facts
 
-- Recorded at Compass Point Studios, Nassau, Bahamas in 1988
-- Produced by Mark Dodson with Anthrax — first non-Kramer production
+- Recorded at Quadradial Studios, Miami, Florida in April–June 1988
+- Produced by Mark Dodson with Anthrax
 - First Anthrax album recorded with Charlie Benante's Remo drumhead endorsement
 - Debuted at #30 on the Billboard 200 — Anthrax's highest chart position at the time
 - Certified Gold by the RIAA
@@ -95,7 +95,7 @@ A: Charlie Benante used a Tama Bell Brass 14" x 6.5" snare on State of Euphoria.
 
 **Q: Where was State of Euphoria recorded and who produced it?**
 
-A: State of Euphoria was recorded at Compass Point Studios in Nassau, Bahamas, in 1988. It was produced by Mark Dodson together with Anthrax — the first Anthrax album not produced by Eddie Kramer. Dodson chose a tighter, drier, more forward drum mix than Kramer's Among the Living approach, capturing a distinctly late-80s thrash production aesthetic.
+A: State of Euphoria was recorded at Quadradial Studios in Miami, Florida, in 1988 — the same studio where Among the Living had been recorded. It was produced by Mark Dodson together with Anthrax. Dodson chose a tighter, drier, more forward drum mix than Kramer's Among the Living approach, capturing a distinctly late-80s thrash production aesthetic.
 
 **Q: What cymbals did Charlie Benante play on State of Euphoria?**
 
@@ -125,4 +125,4 @@ A: State of Euphoria debuted at #30 on the Billboard 200 — Anthrax's highest c
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

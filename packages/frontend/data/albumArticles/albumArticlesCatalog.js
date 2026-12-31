@@ -1414,10 +1414,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's Among the Living (1987). Tama kit, Paiste cymbals, and the double bass techniques that defined Big Four thrash metal.",
     "ogImage": "/images/albums/among-the-living-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Island Records / Megaforce Records",
-    "producer": "Eddie Kramer"
+    "producer": "Anthrax and Eddie Kramer"
   },
   "sound-of-white-noise-drum-setup": {
     "moduleFile": "charlie-benante",
@@ -1510,7 +1510,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Charlie Benante's drum setup on Anthrax's State of Euphoria (1988). Tama Granstar kit, Bell Brass snare, Paiste cymbals, and the first Anthrax record with Charlie's Remo drumhead endorsement.",
     "ogImage": "/images/albums/state-of-euphoria-drums.webp",
     "datePublished": "2026-06-26",
-    "dateModified": "2026-06-26",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Island Records",
     "producer": "Mark Dodson, Anthrax"

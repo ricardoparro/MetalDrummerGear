@@ -979,14 +979,14 @@ Frost's 2013 setup behind Satyricon's self-titled album — the record that push
 
 ### Raw Black Metal / Corpse Paint Era (1993–1999)
 
-- **Kit:** Pearl Export Series — birch/poplar shells, 22" kick, 10"/12"/14"/16" toms
+- **Kit:** Pearl kit bought from Hellhammer of Mayhem (1993) — second-hand, sizes not documented
 - **Snare:** Pearl Export 14"x5.5" steel
 - **Cymbals:** Paiste 2002 Series — 14" hi-hats, 16"/18" crashes, 20" ride
-- **Notable:** Frost joined Satyricon in 1993, entering Norway's second-wave black metal scene. Nemesis Divina (1996) established the primitive, hyperspeed blast beat foundation on an affordable, entry-level Pearl Export kit — budgets were thin and corpse paint mattered more than gear endorsements.
+- **Notable:** Frost joined Satyricon in 1993, entering Norway's second-wave black metal scene. Nemesis Divina (1996) established the primitive, hyperspeed blast beat foundation on the Pearl kit Frost bought from Mayhem's Hellhammer that same year, as he told RMP Magazine in 2016.
 
 ### Now, Diabolical Era (2006–2013)
 
-- **Kit:** Pearl Export Series (continued) — birch/poplar shells, 22" kick, 10"/12"/14"/16" toms
+- **Kit:** Pearl kit bought from Hellhammer of Mayhem (1993, continued) — second-hand, sizes not documented
 - **Snare:** Pearl Export 14"x5.5" steel
 - **Cymbals:** Paiste 2002 Series (continued) — 14" hi-hats, 16"/18" crashes, 20" ride
 - **Original setup cost (2006):** ~$7,500
@@ -1001,7 +1001,6 @@ Frost's 2013 setup behind Satyricon's self-titled album — the record that push
 - **Inflation-adjusted to 2026:** ~$9,800
 
 **Price Evolution:**
-- 1996: $1,800 (Nemesis Divina era) — Signed with a budget Pearl Export kit and Paiste 2002 cymbals, recording Satyricon's breakthrough Nemesis Divina
 - 2013: $7,750 (Original Purchase) — Satyricon's self-titled album recording — switched to Tama Starclassic Bubinga drums, Zildjian A Series cymbals, and Tama Iron Cobra Power Glide hardware
 - 2017: $8,500 (Deep calleth upon Deep era) — Tama Starclassic Bubinga / Zildjian A Series setup reaches its fully refined, definitive configuration
 - 2026: $10,690 (Current adjusted) — Inflation-adjusted value of the 2013 self-titled-era Tama Starclassic Bubinga setup

@@ -31,7 +31,7 @@ Frost is one of Black Metal's most influential drummers, best known for their wo
 
 ### Gear Used
 
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 
@@ -60,7 +60,7 @@ Frost is one of Black Metal's most influential drummers, best known for their wo
 
 ### Gear Used
 
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 
@@ -89,7 +89,7 @@ Frost is one of Black Metal's most influential drummers, best known for their wo
 
 ### Gear Used
 
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 
@@ -108,4 +108,4 @@ Frost's style is defined by precision, timing, and genre-defining grooves. Key p
 
 ---
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

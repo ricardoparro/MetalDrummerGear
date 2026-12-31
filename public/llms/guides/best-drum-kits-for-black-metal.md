@@ -63,7 +63,7 @@ The SQ2's custom shell configurator lets drummers dial in exact shell compositio
 - **Price range:** €600–€900 (shell pack)
 - **Best for:** Developing black metal drummers on a DIY budget
 
-A reliable, affordable entry point — fittingly, close to what Frost himself started on in the early 1990s underground scene, where budgets were thin and corpse paint mattered more than gear endorsements.
+A reliable, affordable entry point into black metal drumming, where budgets were thin and corpse paint mattered more than gear endorsements.
 
 ---
 
@@ -105,7 +105,7 @@ Hellhammer of Mayhem plays a Pearl Masters Premium kit, the foundational setup b
 For sustained blast beat endurance behind fast tremolo-picked riffs, prioritize a kit with reinforced bass drum hoops and quality bearing edges — Pearl Masters Premium and Pearl Reference Pure both excel here. Thin, sensitive shells (Reference Pure, Sonor SQ2) respond fastest at high tempos.
 
 **Do I need an expensive kit to play black metal?**
-No — black metal's roots are explicitly DIY. Frost himself started on a Pearl Export Series kit in the early 1990s underground scene. A budget Pearl Export or Tama Imperialstar will teach you proper technique and survive aggressive practice.
+No — black metal's roots are explicitly DIY. A budget Pearl Export or Tama Imperialstar will teach you proper technique and survive aggressive practice.
 
 **Birch or maple shells for black metal?**
 Birch/maple hybrid shells (Pearl Masters Premium) deliver the raw, punchy attack associated with traditional black metal. Pure maple (Pearl Reference Pure, Sonor SQ2) is warmer and more articulate, better suited to modern, technical black metal.

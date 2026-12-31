@@ -2474,7 +2474,7 @@ Profile: [https://metalforge.io/drummers/frost](https://metalforge.io/drummers/f
 - Drill the groove sections independently before connecting them to the blast passages
 
 **Gear Used:**
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 
@@ -2499,7 +2499,7 @@ Profile: [https://metalforge.io/drummers/frost](https://metalforge.io/drummers/f
 - Record yourself and compare the kick placement to the recording — fractions of a beat of displacement will be audible
 
 **Gear Used:**
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 
@@ -2524,7 +2524,7 @@ Profile: [https://metalforge.io/drummers/frost](https://metalforge.io/drummers/f
 - Record at tempo and compare snare placement to the original recording — hear where the compositional tension lives
 
 **Gear Used:**
-- Pearl Export Kit (drums)
+- Pearl kit (ex-Hellhammer, bought 1993) (drums)
 - Paiste 2002 Cymbals (cymbals)
 - Vic Firth 5B (sticks)
 

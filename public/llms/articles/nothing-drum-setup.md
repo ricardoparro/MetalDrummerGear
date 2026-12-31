@@ -112,7 +112,7 @@ A: Yes, Nothing (2002) was the first Meshuggah album recorded with 8-string guit
 - [What's In Tomas Haake's Polyrhythmic Arsenal: Complete Gear Breakdown](https://metalforge.io/articles/whats-in-tomas-haakes-kit)
 - [Catch Thirtythree Drum Setup: Tomas Haake's 47-Minute Concept Album (Meshuggah, 2005)](https://metalforge.io/articles/catch-thirtythree-drum-setup)
 - [obZen Drum Setup: Tomas Haake's Legendary "Bleed" Gear Breakdown](https://metalforge.io/articles/obzen-drum-setup)
-- [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
+- [The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)](https://metalforge.io/articles/violent-sleep-of-reason-drum-setup)
 
 ## Related Drummers
 
@@ -124,4 +124,4 @@ A: Yes, Nothing (2002) was the first Meshuggah album recorded with 8-string guit
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

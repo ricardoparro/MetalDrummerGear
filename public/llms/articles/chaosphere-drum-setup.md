@@ -7,8 +7,8 @@
 **Band / Album:** Meshuggah — *Chaosphere* (1998)
 **Genre:** Extreme Progressive Metal
 **Label:** Nuclear Blast
-**Studio:** Soundfront Studios, Umeå, Sweden
-**Producer:** Meshuggah
+**Studio:** Dug-Out, Uppsala, Sweden
+**Producer:** Daniel Bergstrand and Fredrik Thordendal
 
 ## Overview
 
@@ -33,7 +33,7 @@ This article breaks down the kit Tomas Haake used to record *Chaosphere*, explor
 
 For *Chaosphere*, Tomas Haake's specific drum brand isn't publicly documented — his verified Sonor endorsement (SQ2 Series) began in 2005, seven years after this album's release, and no confirmed source names what he played in 1998.
 
-What is documented is the setup's function: for *Chaosphere*'s recording sessions at Soundfront Studios in Umeå, the kit was tuned for attack and definition — essential in Meshuggah's dense sonic environment where every kick drum note must articulate clearly within the polymetric patterns.
+What the record shows is the setup's function: on *Chaosphere* the kit is tuned for attack and definition — essential in Meshuggah's dense sonic environment where every kick drum note must articulate clearly within the polymetric patterns.
 
 The two-bass-drum configuration was already central to Haake's approach. Even at this early stage, Haake's use of two completely independent single pedals — rather than a connected double pedal — was non-negotiable. *Chaosphere*'s kick patterns, particularly on New Millennium Cyanide Christ, demand a degree of foot independence that double pedal linkage compromises.
 
@@ -121,4 +121,4 @@ A: No — Tomas Haake has consistently used two independent single bass drum ped
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

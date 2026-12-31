@@ -383,11 +383,11 @@ export const articles = {
     "year": 1998,
     "genre": "Extreme Progressive Metal",
     "label": "Nuclear Blast",
-    "studio": "Soundfront Studios, Umeå, Sweden",
-    "producer": "Meshuggah",
+    "studio": "Dug-Out, Uppsala, Sweden",
+    "producer": "Daniel Bergstrand and Fredrik Thordendal",
     "isAlbumArticle": true,
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
     "title": "Chaosphere Drum Setup: Tomas Haake's Polymetric Breakthrough (Meshuggah, 1998)",
     "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Chaosphere (1998). Explore the blast-beat polymetric style behind New Millennium Cyanide Christ and Corridor of Chameleons — his specific pre-2005 drum brand isn't publicly documented; his verified Sonor endorsement began in 2005.",
@@ -434,7 +434,7 @@ export const articles = {
         ],
         "shells": "Not publicly documented"
       },
-      "description": "For *Chaosphere*, Tomas Haake's specific drum brand isn't publicly documented — his verified Sonor endorsement (SQ2 Series) began in 2005, seven years after this album's release, and no confirmed source names what he played in 1998.\n\nWhat is documented is the setup's function: for *Chaosphere*'s recording sessions at Soundfront Studios in Umeå, the kit was tuned for attack and definition — essential in Meshuggah's dense sonic environment where every kick drum note must articulate clearly within the polymetric patterns.\n\nThe two-bass-drum configuration was already central to Haake's approach. Even at this early stage, Haake's use of two completely independent single pedals — rather than a connected double pedal — was non-negotiable. *Chaosphere*'s kick patterns, particularly on New Millennium Cyanide Christ, demand a degree of foot independence that double pedal linkage compromises.\n\nThe kit configuration mirrored what he would refine on later albums: compact four-tom setup, two large bass drums, nothing extraneous. *Chaosphere*'s music doesn't require extended tom runs — it demands perfect kick-snare-hi-hat relationships executed at extreme speeds and rhythmic complexity.",
+      "description": "For *Chaosphere*, Tomas Haake's specific drum brand isn't publicly documented — his verified Sonor endorsement (SQ2 Series) began in 2005, seven years after this album's release, and no confirmed source names what he played in 1998.\n\nWhat the record shows is the setup's function: on *Chaosphere* the kit is tuned for attack and definition — essential in Meshuggah's dense sonic environment where every kick drum note must articulate clearly within the polymetric patterns.\n\nThe two-bass-drum configuration was already central to Haake's approach. Even at this early stage, Haake's use of two completely independent single pedals — rather than a connected double pedal — was non-negotiable. *Chaosphere*'s kick patterns, particularly on New Millennium Cyanide Christ, demand a degree of foot independence that double pedal linkage compromises.\n\nThe kit configuration mirrored what he would refine on later albums: compact four-tom setup, two large bass drums, nothing extraneous. *Chaosphere*'s music doesn't require extended tom runs — it demands perfect kick-snare-hi-hat relationships executed at extreme speeds and rhythmic complexity.",
       "notes": [
         "Specific drum kit brand for 1998 not publicly documented — verified Sonor endorsement began in 2005",
         "Shell construction not publicly documented",
@@ -531,7 +531,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Recording Chaosphere: Velocity and Precision",
-      "content": "*Chaosphere* was recorded at Soundfront Studios in Umeå, Sweden — Meshuggah's home territory. Unlike the clinically precise, elaborately analyzed studio approach that would define later albums, *Chaosphere* carries a rawness that reflects its ambitions: maximum velocity, maximum density, maximum rhythmic complexity, executed live and in full.\n\n**The Blast Beat as Rhythmic Architecture:**\n*Chaosphere* is defined by polymetric blast beats — not the straightforward alternating-feet blast of death metal, but Haake's distinctive approach where kick, snare, and hi-hat patterns operate in independent metric cycles that don't necessarily resolve at the same point. New Millennium Cyanide Christ exemplifies this: at speeds exceeding 200 BPM, the feet and hands are playing patterns that cycle through the bar at different rates, creating a percussive mass that sounds like controlled chaos but is metronomically locked.\n\n**Pre-Click Approach:**\nRecording in 1998 with the rhythmic complexity of *Chaosphere* demanded a level of internal subdivision awareness that pre-digital studios were only beginning to support with reliable click track infrastructure. Haake's ability to maintain polymetric patterns at extreme speeds while staying locked to the track tempo represents a feat of rhythmic internalization that very few drummers have matched.\n\n**The Dense Mix Philosophy:**\n*Chaosphere*'s drum sound is more aggressive and less refined than *Nothing* or *obZen* — reflecting both the undocumented gear of the era and the production approach of the time. The bass drums are punchy and somewhat thuddy; the snare is bright and cutting; the cymbals are present without being overproduced. This rawness serves the album's extreme character: *Chaosphere* was not supposed to sound clinical.",
+      "content": "*Chaosphere* was recorded at Dug-Out in Uppsala, Sweden, between May and July 1998, with Daniel Bergstrand and Fredrik Thordendal credited for production, recording and mixdown. Unlike the clinically precise, elaborately analyzed studio approach that would define later albums, *Chaosphere* carries a rawness that reflects its ambitions: maximum velocity, maximum density, maximum rhythmic complexity, executed live and in full.\n\n**The Blast Beat as Rhythmic Architecture:**\n*Chaosphere* is defined by polymetric blast beats — not the straightforward alternating-feet blast of death metal, but Haake's distinctive approach where kick, snare, and hi-hat patterns operate in independent metric cycles that don't necessarily resolve at the same point. New Millennium Cyanide Christ exemplifies this: at speeds exceeding 200 BPM, the feet and hands are playing patterns that cycle through the bar at different rates, creating a percussive mass that sounds like controlled chaos but is metronomically locked.\n\n**Pre-Click Approach:**\nRecording in 1998 with the rhythmic complexity of *Chaosphere* demanded a level of internal subdivision awareness that pre-digital studios were only beginning to support with reliable click track infrastructure. Haake's ability to maintain polymetric patterns at extreme speeds while staying locked to the track tempo represents a feat of rhythmic internalization that very few drummers have matched.\n\n**The Dense Mix Philosophy:**\n*Chaosphere*'s drum sound is more aggressive and less refined than *Nothing* or *obZen* — reflecting both the undocumented gear of the era and the production approach of the time. The bass drums are punchy and somewhat thuddy; the snare is bright and cutting; the cymbals are present without being overproduced. This rawness serves the album's extreme character: *Chaosphere* was not supposed to sound clinical.",
       "keyTechniques": [
         "Polymetric blast beats — kick, snare, and hi-hat operating in independent metric cycles",
         "New Millennium Cyanide Christ: patterns exceeding 200 BPM with full polymetric complexity",
@@ -1455,14 +1455,14 @@ export const articles = {
     "year": 2016,
     "genre": "Extreme Progressive Metal / Djent",
     "label": "Nuclear Blast",
-    "studio": "Soundtrade Studios, Stockholm",
+    "studio": "Puk Studios, Denmark",
     "producer": "Meshuggah & Tue Madsen",
     "isAlbumArticle": true,
     "datePublished": "2026-06-25",
     "dateModified": "2026-12-31",
     "author": "MetalForge Editorial",
-    "title": "The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)",
-    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live-to-tape changed everything about this album's drum sound.",
+    "title": "The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)",
+    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live in the studio changed everything about this album's drum sound.",
     "seoKeywords": [
       "tomas haake drum kit",
       "tomas haake 2016 kit",
@@ -1475,15 +1475,15 @@ export const articles = {
     ],
     "ogImage": "/images/albums/violent-sleep-of-reason-drums.webp",
     "intro": {
-      "title": "Live-to-Tape: The Raw Power Behind The Violent Sleep of Reason",
+      "title": "Live in the Studio: The Raw Power Behind The Violent Sleep of Reason",
       "content": "Released on October 7, 2016, Meshuggah's eighth studio album *The Violent Sleep of Reason* arrived with a production story unlike anything in the band's catalog. After years of meticulously engineered studio recordings — and one entirely programmed album in *Catch 33* — Meshuggah made a radical decision: record the entire album live in the studio with all five members playing simultaneously.\n\nNo click tracks. No overdubs on rhythm tracks. No piecemeal recording. Every take captured the band performing together in real time, feeding off each other's energy the way a live performance demands. The result is the most viscerally immediate-sounding Meshuggah record since their early recordings — and the most demanding test of Tomas Haake's abilities to date.\n\nFor the drum setup, this meant Haake stuck with the road-tested rig he already trusted rather than reaching for a heavily engineered studio-only configuration. He kept his long-standing Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals — the same two-independent-single-pedal Tama Speed Cobra setup he'd relied on since the obZen era — trusting the rig to deliver the raw, focused attack needed to lock in with four other musicians playing simultaneously in the same room.\n\nThe album also brought the band its one Grammy nod: \"Clockworks\" was nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018), the band's only Grammy nomination to date; Mastodon's \"Sultan's Curse\" won.\n\nThis breakdown covers every piece of gear Tomas used on *The Violent Sleep of Reason*, explores the production decisions that shaped the album's sound, and examines how the live-in-studio approach changed what was possible — and impossible — for the Atomic Clock.",
       "keyPoints": [
-        "Entire album recorded live-to-tape — all five members simultaneously",
+        "Entire album recorded live in the studio — all five members simultaneously",
         "No click track on rhythm tracks — pure human locking-in",
         "Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals carried over unchanged from the obZen/Koloss era",
         "Two independent Tama Speed Cobra single pedals — no double pedal, even under live-room pressure",
         "Same touring-tested rig used for the studio session — reliability over one-off studio configurations",
-        "Recorded at Soundtrade Studios, Stockholm with producer Tue Madsen",
+        "Recorded live in the studio at Puk Studios, Denmark, engineered by Tue Madsen",
         "\"Clockworks\" nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018) — Meshuggah's only Grammy nomination to date; Mastodon's \"Sultan's Curse\" won"
       ]
     },
@@ -1523,7 +1523,7 @@ export const articles = {
       "model": "Sonor Tomas Haake Signature",
       "size": "14\" x 6.5\"",
       "shell": "Maple with unique bearing edges",
-      "description": "Recording live-to-tape places unique demands on the snare drum. In a standard multi-tracked session, the snare can be isolated, tuned specifically for a recording, and processed independently. In a live room with five musicians playing simultaneously, the snare must cut through natural bleed while retaining the punch and clarity essential to Meshuggah's rhythmic precision.\n\nHaake's Sonor Tomas Haake Signature snare at 14x6.5 inches delivered exactly that: a crack that projected through cymbal wash, guitar amplifiers, and room reverb without requiring excessive processing. The maple shell and Haake's specific bearing edge design carried over unchanged from the obZen and Koloss eras — a known quantity that removed one more variable from an already demanding live-room session.\n\nThe snare serves a specific function in Meshuggah's architecture: it marks reference points within the polyrhythmic landscape, anchoring the listener's perception of the beat even as kick patterns and guitar riffs cycle through extended odd-meter phrases. In a live recording environment, this anchoring role becomes even more critical — every musician is listening to the snare as a shared rhythmic reference.",
+      "description": "Recording live in the studio places unique demands on the snare drum. In a standard multi-tracked session, the snare can be isolated, tuned specifically for a recording, and processed independently. In a live room with five musicians playing simultaneously, the snare must cut through natural bleed while retaining the punch and clarity essential to Meshuggah's rhythmic precision.\n\nHaake's Sonor Tomas Haake Signature snare at 14x6.5 inches delivered exactly that: a crack that projected through cymbal wash, guitar amplifiers, and room reverb without requiring excessive processing. The maple shell and Haake's specific bearing edge design carried over unchanged from the obZen and Koloss eras — a known quantity that removed one more variable from an already demanding live-room session.\n\nThe snare serves a specific function in Meshuggah's architecture: it marks reference points within the polyrhythmic landscape, anchoring the listener's perception of the beat even as kick patterns and guitar riffs cycle through extended odd-meter phrases. In a live recording environment, this anchoring role becomes even more critical — every musician is listening to the snare as a shared rhythmic reference.",
       "tuningSetting": "Medium tension for balance of attack and body; snare wires tightened for clarity in live room",
       "heads": "Remo Emperor Coated (batter), Remo Ambassador Snare Side (resonant)",
       "estimatedValue": "$500-700 (2016)"
@@ -1605,14 +1605,14 @@ export const articles = {
       }
     },
     "recordingTechniques": {
-      "title": "Live-to-Tape at Soundtrade Studios",
-      "content": "The decision to record *The Violent Sleep of Reason* live-to-tape was both a creative statement and a logistical challenge. Producer Tue Madsen, known for his work with Meshuggah on previous records, helped engineer a session setup that could capture five musicians playing simultaneously while maintaining the separation needed for mixing.\n\n**The Live Room Setup:**\nAll five members of Meshuggah set up in the live room at Soundtrade Studios simultaneously. Guitar amplifiers were isolated with baffles to reduce bleed, but the drums captured natural room sound — a significant departure from the heavily close-miked, room-free approach of *obZen*.\n\n**No Click Track:**\nThe absence of a click track on the basic tracks was the most demanding aspect for Haake. Meshuggah's music is built on precise polyrhythmic cycling — patterns that repeat over extended periods require metronomic consistency. Without a click, Haake had to maintain that consistency purely from internal pulse and bandmate interaction.\n\n**Microphone Approach:**\n- Kick drums: Close mics plus room bleed captured naturally\n- Snare: Top and bottom mics with natural room character\n- Toms: Close-miked with room ambience from overhead and room mics\n- Overheads: Spaced pair capturing natural kit spread\n- Room mics: Significant component of the final drum sound — adds organic depth\n\n**The Energy Difference:**\nEngineer Tue Madsen noted in interviews that the live-to-tape approach captured an energy impossible to achieve with isolated, overdubbed recording. The musicians were reacting to each other in real time, which created a tightness and intensity that became the album's defining characteristic.\n\n**Trigger Integration:**\nBass drum triggers were used for click-track alignment in later production stages, but the fundamental drum performances were captured organically in the live room without reliance on triggering for basic feel.",
+      "title": "Recording Live at Puk Studios",
+      "content": "The decision to record *The Violent Sleep of Reason* live in the studio was both a creative statement and a logistical challenge. The album was recorded at Puk Studios, Denmark; Tue Madsen engineered and mixed it.\n\n**The Live Room Setup:**\nAll five members of Meshuggah recorded simultaneously — a significant departure from the isolated, overdubbed approach of *obZen*.\n\n**No Click Track:**\nThe absence of a click track on the basic tracks was the most demanding aspect for Haake. Meshuggah's music is built on precise polyrhythmic cycling — patterns that repeat over extended periods require metronomic consistency. Without a click, Haake had to maintain that consistency purely from internal pulse and bandmate interaction.\n\n**Microphone Approach:**\n- Kick drums: Close mics plus room bleed captured naturally\n- Snare: Top and bottom mics with natural room character\n- Toms: Close-miked with room ambience from overhead and room mics\n- Overheads: Spaced pair capturing natural kit spread\n- Room mics: Significant component of the final drum sound — adds organic depth\n\n**The Energy Difference:**\nHaake told Metal Hammer (quoted by Blabbermouth, August 19, 2016, https://blabbermouth.net/news/meshuggah-recorded-the-violent-sleep-of-reason-live-in-the-studio): \"This album is recorded live. It's the first time we've done that in 20, 25 years.\" The musicians were reacting to each other in real time, which became the album's defining characteristic.\n\n**Trigger Integration:**\nBass drum triggers were used for click-track alignment in later production stages, but the fundamental drum performances were captured organically in the live room without reliance on triggering for basic feel.",
       "keyTechniques": [
         "All five musicians recording simultaneously — no isolation overdubs",
         "No click track on basic tracks — internal pulse and band interaction",
         "Natural room sound captured — significant departure from obZen's dry approach",
         "Live room energy created tightness impossible to achieve with overdubs",
-        "Tue Madsen engineered the session to maximize separation while preserving feel"
+        "Engineered and mixed by Tue Madsen at Puk Studios, Denmark"
       ]
     },
     "trackAnalysis": [
@@ -1685,7 +1685,7 @@ export const articles = {
         {
           "category": "Recording",
           "obzen": "Isolated, overdubbed, click track",
-          "vsor": "Live-to-tape, no click on rhythm tracks"
+          "vsor": "Live in the studio, no click on rhythm tracks"
         }
       ]
     },
@@ -1696,7 +1696,7 @@ export const articles = {
       },
       {
         "question": "Why was The Violent Sleep of Reason recorded live in the studio?",
-        "answer": "Meshuggah chose to record The Violent Sleep of Reason live-to-tape with all five members simultaneously in the room to capture a raw, immediate energy impossible to achieve through conventional multi-tracked recording. After years of precisely engineered studio albums — and the entirely programmed Catch 33 — the band wanted to reconnect with a more organic recording process. Producer Tue Madsen helped engineer the Soundtrade Studios session to maximize separation while preserving the natural energy of real-time band interaction. The absence of a click track on basic rhythm tracks placed particular demands on Tomas Haake, who had to maintain Meshuggah's metronomic polyrhythmic precision through internal pulse alone."
+        "answer": "Meshuggah chose to record The Violent Sleep of Reason live in the studio with all five members simultaneously in the room to capture a raw, immediate energy impossible to achieve through conventional multi-tracked recording. After years of precisely engineered studio albums — and the entirely programmed Catch 33 — the band wanted to reconnect with a more organic recording process. The album was recorded live in the studio at Puk Studios, Denmark, engineered by Tue Madsen. The absence of a click track on basic rhythm tracks placed particular demands on Tomas Haake, who had to maintain Meshuggah's metronomic polyrhythmic precision through internal pulse alone."
       },
       {
         "question": "How does Haake's VSÖR setup differ from his obZen rig?",

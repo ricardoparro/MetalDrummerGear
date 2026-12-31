@@ -1,13 +1,13 @@
-# The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-to-Tape Kit (2016)
+# The Violent Sleep of Reason Drum Setup: Tomas Haake's Live-in-the-Studio Kit (2016)
 
-> Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live-to-tape changed everything about this album's drum sound.
+> Complete breakdown of Tomas Haake's drum setup on Meshuggah's The Violent Sleep of Reason. Discover the Sonor SQ2 Heavy Beech kit, Sabian HHX/AAX cymbals, and why recording live in the studio changed everything about this album's drum sound.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Tomas Haake](/llms/drummers/tomas-haake.md)
 **Band / Album:** Meshuggah — *The Violent Sleep of Reason* (2016)
 **Genre:** Extreme Progressive Metal / Djent
 **Label:** Nuclear Blast
-**Studio:** Soundtrade Studios, Stockholm
+**Studio:** Puk Studios, Denmark
 **Producer:** Meshuggah & Tue Madsen
 
 ## Overview
@@ -43,7 +43,7 @@ The decision to use the same touring-tested rig for the studio recording was del
 
 ### The Anchor: Snare in a Live Room
 
-Recording live-to-tape places unique demands on the snare drum. In a standard multi-tracked session, the snare can be isolated, tuned specifically for a recording, and processed independently. In a live room with five musicians playing simultaneously, the snare must cut through natural bleed while retaining the punch and clarity essential to Meshuggah's rhythmic precision.
+Recording live in the studio places unique demands on the snare drum. In a standard multi-tracked session, the snare can be isolated, tuned specifically for a recording, and processed independently. In a live room with five musicians playing simultaneously, the snare must cut through natural bleed while retaining the punch and clarity essential to Meshuggah's rhythmic precision.
 
 Haake's Sonor Tomas Haake Signature snare at 14x6.5 inches delivered exactly that: a crack that projected through cymbal wash, guitar amplifiers, and room reverb without requiring excessive processing. The maple shell and Haake's specific bearing edge design carried over unchanged from the obZen and Koloss eras — a known quantity that removed one more variable from an already demanding live-room session.
 
@@ -73,12 +73,12 @@ For drummers studying the Meshuggah catalog, *The Violent Sleep of Reason* is es
 
 ## Key Facts
 
-- Entire album recorded live-to-tape — all five members simultaneously
+- Entire album recorded live in the studio — all five members simultaneously
 - No click track on rhythm tracks — pure human locking-in
 - Sonor SQ2 Heavy Beech kit and Sabian HHX/AAX cymbals carried over unchanged from the obZen/Koloss era
 - Two independent Tama Speed Cobra single pedals — no double pedal, even under live-room pressure
 - Same touring-tested rig used for the studio session — reliability over one-off studio configurations
-- Recorded at Soundtrade Studios, Stockholm with producer Tue Madsen
+- Recorded live in the studio at Puk Studios, Denmark, engineered by Tue Madsen
 - "Clockworks" nominated for Best Metal Performance at the 60th Annual Grammy Awards (2018) — Meshuggah's only Grammy nomination to date; Mastodon's "Sultan's Curse" won
 - Sonor SQ2 Heavy Beech carried over unchanged from the obZen/Koloss era
 - Heavy Beech shells — thicker construction for attack and projection under live-room pressure
@@ -96,7 +96,7 @@ A: Tomas Haake recorded The Violent Sleep of Reason in 2016 on his Sonor SQ2 Hea
 
 **Q: Why was The Violent Sleep of Reason recorded live in the studio?**
 
-A: Meshuggah chose to record The Violent Sleep of Reason live-to-tape with all five members simultaneously in the room to capture a raw, immediate energy impossible to achieve through conventional multi-tracked recording. After years of precisely engineered studio albums — and the entirely programmed Catch 33 — the band wanted to reconnect with a more organic recording process. Producer Tue Madsen helped engineer the Soundtrade Studios session to maximize separation while preserving the natural energy of real-time band interaction. The absence of a click track on basic rhythm tracks placed particular demands on Tomas Haake, who had to maintain Meshuggah's metronomic polyrhythmic precision through internal pulse alone.
+A: Meshuggah chose to record The Violent Sleep of Reason live in the studio with all five members simultaneously in the room to capture a raw, immediate energy impossible to achieve through conventional multi-tracked recording. After years of precisely engineered studio albums — and the entirely programmed Catch 33 — the band wanted to reconnect with a more organic recording process. The album was recorded live in the studio at Puk Studios, Denmark, engineered by Tue Madsen. The absence of a click track on basic rhythm tracks placed particular demands on Tomas Haake, who had to maintain Meshuggah's metronomic polyrhythmic precision through internal pulse alone.
 
 **Q: How does Haake's VSÖR setup differ from his obZen rig?**
 

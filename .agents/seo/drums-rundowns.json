@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2026-12-31/early",
+  "window": "2026-12-31/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -231,27 +231,6 @@
       "slug": "jay-weinberg",
       "added": "2026-12-23",
       "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "JsYV83MCFW8",
-      "slug": null,
-      "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "gEZLROQ2Wv4",
-      "slug": null,
-      "added": "2026-12-23",
-      "checked": "2026-12-23",
-      "status": "pending"
-    },
-    {
-      "id": "HI3fGXe5wpQ",
-      "slug": null,
-      "added": "2026-12-24",
-      "checked": "2026-12-24",
       "status": "pending"
     },
     {
@@ -839,6 +818,27 @@
       "id": "sxTITQu9WQA",
       "slug": null,
       "added": "2026-12-23",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "JsYV83MCFW8",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "gEZLROQ2Wv4",
+      "slug": null,
+      "added": "2026-12-23",
+      "checked": "2026-12-31",
+      "status": "pending"
+    },
+    {
+      "id": "HI3fGXe5wpQ",
+      "slug": null,
+      "added": "2026-12-24",
       "checked": "2026-12-31",
       "status": "pending"
     }

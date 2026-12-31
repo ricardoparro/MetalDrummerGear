@@ -348,5 +348,12 @@
     "slot": "daily",
     "slug": "stephen-carpenter",
     "result": "proposed"
+  },
+  {
+    "date": "2026-12-31",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "frost",
+    "result": "proposed"
   }
 ]

@@ -119,5 +119,10 @@
     "date": "2026-12-30",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12268"
+  },
+  "frost": {
+    "date": "2026-12-31",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12340"
   }
 }

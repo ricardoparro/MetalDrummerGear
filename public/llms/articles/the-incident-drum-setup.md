@@ -64,7 +64,7 @@ For drummers approaching this gear:
 
 - Disc One: a single 55-minute, 14-movement song cycle performed as one continuous dramatic arc
 - Disc Two: four standalone tracks — "Flicker," "Bonnie the Cat," "Black Dahlia," "Remember Me Lover"
-- Grammy-nominated for Best Surround Sound Album (2010)
+- Grammy-nominated for Best Surround Sound Album (53rd Annual Grammy Awards, 2011)
 - Same Sonor SQ2 / Zildjian K Custom Special Dry rig carried over from Fear of a Blank Planet
 - Final Porcupine Tree studio album before the band's 13-year hiatus (2010–2022)
 - Charted at #23 UK, #25 US Billboard 200
@@ -87,7 +87,7 @@ A: Disc One is a single 55-minute song cycle — fourteen continuous movements p
 
 **Q: Did The Incident win any awards?**
 
-A: The Incident received a Grammy nomination for Best Surround Sound Album at the 2010 awards, recognizing the album's 5.1 surround mix. It also reached #23 on the UK Albums Chart and #25 on the US Billboard 200, both strong showings for the band at the time.
+A: The Incident received a Grammy nomination for Best Surround Sound Album at the 53rd Annual Grammy Awards in 2011, recognizing the album's 5.1 surround mix. It also reached #23 on the UK Albums Chart and #25 on the US Billboard 200, both strong showings for the band at the time.
 
 **Q: How does The Incident fit into Porcupine Tree's drumming history?**
 
@@ -102,4 +102,4 @@ A: The Incident was the final Porcupine Tree studio album before the band's thir
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

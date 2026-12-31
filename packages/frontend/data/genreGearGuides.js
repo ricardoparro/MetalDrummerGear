@@ -14130,12 +14130,11 @@ That extra shell density holds tuning through sustained blast beat passages bett
           tier: "budget",
           material: "Poplar/Birch Hybrid",
 
-          description: `The Pearl Export is a reliable, affordable entry point into black metal drumming — fittingly, it's close to what Frost himself started on in the early 1990s underground scene, where budgets were thin and corpse paint mattered more than gear endorsements. The poplar/birch hybrid shells deliver reasonable punch for developing black metal drummers.
+          description: `The Pearl Export is a reliable, affordable entry point into black metal drumming, where budgets were thin and corpse paint mattered more than gear endorsements. The poplar/birch hybrid shells deliver reasonable punch for developing black metal drummers.
 
 The Export's biggest strength for black metal is durability at a low price — it survives DIY rehearsal spaces and basement recording sessions without complaint, exactly the conditions that produced the genre's most influential early albums.`,
 
           pros: [
-            "Historically appropriate — close to Frost's own early-90s starter kit",
             "Robust construction handles aggressive playing",
             "Best budget value for build quality",
             "Worldwide availability and support"
@@ -14326,7 +14325,7 @@ For drummers building their first black metal setup on a tight budget, the Imper
       },
       {
         question: "Do I need an expensive kit to play black metal?",
-        answer: "No — black metal's roots are explicitly DIY. Frost himself started on a Pearl Export Series kit in the early 1990s underground scene. A budget Pearl Export or Tama Imperialstar will teach you proper technique and survive aggressive practice. Upgrade to a Sonor SQ2 or Reference Pure once your technique and budget catch up."
+        answer: "No — black metal's roots are explicitly DIY. A budget Pearl Export or Tama Imperialstar will teach you proper technique and survive aggressive practice. Upgrade to a Sonor SQ2 or Reference Pure once your technique and budget catch up."
       },
       {
         question: "Birch or maple shells for black metal?",

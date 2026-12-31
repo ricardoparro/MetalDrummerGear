@@ -13569,7 +13569,7 @@ export const DRUMMER_EVOLUTION = {
         years: '1985–2010',
         startYear: 1985,
         endYear: 2010,
-        description: 'By Virtual XI (1998), McBrain was playing a Yamaha Recording Custom kit — paired with his first Premier signature snare and a full Paiste Signature cymbal setup, replacing the 2002s he\'d used since the early 1980s. The same Yamaha kit carried him through Bruce Dickinson and Adrian Smith\'s 2000 return on Brave New World, through Dance of Death (2003) and A Matter of Life and Death (2006) — the latter giving Iron Maiden its first UK #1 album since 1992 — and into The Final Frontier (2010), his final album on Yamaha before switching to Sonor. Across this stretch his snare evolved from the Premier Nicko McBrain Signature to the maple-shelled Premier Signia and back to an updated signature model, but the single bass drum pedal never wavered.',
+        description: 'By Virtual XI (1998), McBrain was playing a Yamaha Recording Custom kit — paired with his first Premier signature snare and a full Paiste Signature cymbal setup, replacing the 2002s he\'d used since the early 1980s. The same Yamaha kit carried him through Bruce Dickinson and Adrian Smith\'s 2000 return on Brave New World, through Dance of Death (2003) and A Matter of Life and Death (2006) and into The Final Frontier (2010), his final album on Yamaha before switching to Sonor. Across this stretch his snare evolved from the Premier Nicko McBrain Signature to the maple-shelled Premier Signia and back to an updated signature model, but the single bass drum pedal never wavered.',
         albums: ['Virtual XI (1998)', 'Brave New World (2000)', 'Dance of Death (2003)', 'A Matter of Life and Death (2006)', 'The Final Frontier (2010)'],
         tours: ['Virtual XI World Tour 1998', 'Brave New World Tour 2000–2001', 'Dance of Death World Tour 2003–2004', 'A Matter of the Beast Tour 2006–2007', 'The Final Frontier World Tour 2010–2011'],
         image: null,
@@ -13622,7 +13622,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'Virtual XI (1998) — on the Yamaha Recording Custom kit, debut of his first Premier signature snare',
           'Brave New World (2000) — Bruce Dickinson and Adrian Smith rejoin Iron Maiden',
-          'A Matter of Life and Death (2006) — Iron Maiden\'s first UK #1 album since 1992',
+          'A Matter of Life and Death (2006) — UK #4, US #9',
           'Paiste 2002 replaced by Paiste Signature series across this era',
           'Single bass drum pedal remained throughout',
         ],

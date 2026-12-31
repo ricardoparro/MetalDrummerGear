@@ -6852,10 +6852,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Mike Portnoy's drum gear on Dream Theater's Metropolis Pt. 2: Scenes from a Memory (1999). Discover the Tama Starclassic Maple kit, Sabian Artisan cymbals, Tama Iron Cobra pedals, and the recording techniques behind prog metal's definitive concept album.",
     "ogImage": "/images/albums/scenes-from-a-memory-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2026-12-31",
     "isAlbumArticle": true,
     "label": "Elektra Records",
-    "producer": "David Prater"
+    "producer": "John Petrucci and Mike Portnoy"
   },
   "train-of-thought-drum-setup": {
     "moduleFile": "mike-portnoy",

@@ -8,13 +8,13 @@
 **Genre:** Progressive Metal
 **Label:** Elektra Records
 **Studio:** BearTracks Studios, Suffern, New York
-**Producer:** David Prater
+**Producer:** John Petrucci and Mike Portnoy
 
 ## Overview
 
 Released on October 26, 1999, "Metropolis Pt. 2: Scenes from a Memory" is universally regarded as Dream Theater's greatest achievement and the album that cemented Mike Portnoy's legacy as the genre's defining drummer. A full-length concept album continuing the story seeded in "Metropolis—Part I: The Miracle and the Sleeper" from 1992's *Images and Words*, SFaM follows Nicholas through past-life regression into the tragedy of Victoria, Henry, and Julian — a narrative arc Portnoy helped craft and serves beat for beat across 77 minutes of music.
 
-The album was recorded at BearTracks Studios in Suffern, New York — the same facility where Dream Theater had created *Images and Words* seven years earlier — with engineer Neil Kernon behind the console. The sessions took place in early 1999, following a period of intensive touring and songwriting that pushed the band to new creative heights. The combination of the familiar room, Kernon's meticulous engineering, and a band operating at peak creative unity produced the most cohesive and emotionally powerful recording of the Portnoy era.
+The album was recorded at BearTracks Studios in Suffern, New York — the same facility where Dream Theater had created *Images and Words* seven years earlier — with engineer Doug Oberkircher. John Petrucci and Mike Portnoy produced the album themselves, and it was mixed by Kevin Shirley and David Bottrill. The sessions took place in early 1999, following a period of intensive touring and songwriting that pushed the band to new creative heights. The combination of the familiar room and a band operating at peak creative unity produced the most cohesive and emotionally powerful recording of the Portnoy era.
 
 What separates *Scenes from a Memory* from Dream Theater's earlier work is how completely the music serves the story. Every rhythmic choice Portnoy makes is filtered through the album's narrative. The double-bass patterns that power "Fatal Tragedy" are relentless because the story is careening toward revelation. The tabla percussion on "Beyond This Life" grounds the sequence in Nicholas's meditative regression. The explosive fills that erupt in "Home" mirror the emotional violence of the central love triangle.
 
@@ -47,7 +47,7 @@ For the SFaM sessions, Mike Portnoy played a maple snare from the Starclassic se
 
 At 6.5" depth, the drum retained enough body to cut through Dream Theater's dense keyboard and guitar arrangements while remaining sensitive enough for the ghost-note work that underpins the album's quieter passages. The ghost notes in "The Dance of Eternity" — a track with an astonishing 108 time signature changes across its five minutes — require a snare that speaks at every dynamic level.
 
-Engineer Neil Kernon captured the snare with a top microphone for attack and a bottom mic for snare wire sensitivity, blending these sources to create the drum's dimensional presence in the SFaM mix. The result is a snare that sits firmly in the midfield — present without dominating — serving the album's narrative arc rather than drawing attention to itself.
+On the record, the snare sits firmly in the midfield — present without dominating — serving the album's narrative arc rather than drawing attention to itself.
 
 Portnoy tuned the snare in the medium range for this recording, slightly lower than his earlier work, giving the drum more body for the album's more measured emotional pacing. Concept albums require a different kind of snare presence than showcase instrumental records, and Mike calibrated accordingly.
 
@@ -85,7 +85,7 @@ For the earlier chapter of Portnoy's Dream Theater story, see the [Images and Wo
 ## Key Facts
 
 - Sequel to "Metropolis—Part I" from Images and Words (1992) — seven-year narrative payoff
-- Recorded at BearTracks Studios, Suffern NY, with engineer Neil Kernon
+- Recorded at BearTracks Studios, Suffern NY, with engineer Doug Oberkircher
 - Tama Starclassic Maple cherry finish — a distinct era from the Artstar II period
 - Features tabla percussion on "Beyond This Life" — Portnoy's most unusual studio performance
 - Portnoy's last album with this specific Starclassic Maple configuration
@@ -138,4 +138,4 @@ A: The two setups represent distinct eras separated by seven years of developmen
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

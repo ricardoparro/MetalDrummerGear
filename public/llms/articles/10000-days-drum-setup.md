@@ -7,7 +7,7 @@
 **Band / Album:** Tool — *10,000 Days* (2006)
 **Genre:** Progressive Metal
 **Label:** Tool Dissectional / Volcano Records
-**Studio:** Cello Studios / The Hook, Los Angeles
+**Studio:** O'Henry Sound Studios, Burbank; Grandmaster Recorders, Hollywood (mixed at Bay 7, Valley Village)
 **Producer:** Tool
 
 ## Overview
@@ -83,7 +83,7 @@ The SQ2 Heavy Beech kit, the bronze snare, the Paiste cymbals, and the Roland SP
 - Won Grammy Award for Best Recording Package (49th Grammy Awards, 2007)
 - Vicarious features Danny's signature 7/8 polyrhythmic groove
 - First substantial integration of Roland SPD-S electronic pads
-- Recorded at Cello Studios and The Hook, Los Angeles
+- Drums tracked at O'Henry Studios, Burbank; mixed at Bay 7, Valley Village (Mix, July 2006)
 - Single 24" bass drum — powerful single-pedal technique
 - Seven toms from 8" to 18" for maximum melodic range
 - Heavy Beech shells refined after five years of Lateralus touring
@@ -123,4 +123,4 @@ A: 10,000 Days marked Danny Carey's first substantive use of electronic percussi
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

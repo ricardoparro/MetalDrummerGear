@@ -7,7 +7,7 @@
 **Band / Album:** Tool — *Fear Inoculum* (2019)
 **Genre:** Progressive Metal
 **Label:** RCA Records / Tool Dissectional
-**Studio:** Tool Compound, Los Angeles
+**Studio:** Henson Recording Studios, Hollywood; United Recording, Los Angeles; The Loft, Los Angeles
 **Producer:** Tool
 
 ## Overview
@@ -86,7 +86,7 @@ Forty years behind the kit, and Danny's still got more to say. That's the real l
 ## Key Facts
 
 - First Tool album in 13 years — won Grammy for Best Metal Performance
-- Self-produced at the Tool Compound in Los Angeles
+- Self-produced; recorded at Henson, United Recording and The Loft in Los Angeles (March 2018 – January 2019)
 - Features extensive Mandala pad integration alongside acoustic drums
 - The "Pneuma" drum cam became one of the most-watched drum videos ever
 - Heavy Beech shells provide warmth with maximum projection
@@ -126,4 +126,4 @@ A: A Sonor SQ2 Heavy Beech kit configured to Carey's Fear Inoculum specification
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*

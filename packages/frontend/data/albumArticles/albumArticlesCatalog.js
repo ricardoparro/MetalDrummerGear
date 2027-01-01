@@ -3404,10 +3404,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Gene Hoglan's drum performance on Strapping Young Lad's City (1997). Discover the Tama Artstar II, Roland SPD-20 electronic pads, and techniques behind the most machine-precise extreme metal drumming of the decade.",
     "ogImage": "/images/albums/city-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Century Media Records",
-    "producer": "Devin Townsend"
+    "producer": "Devin Townsend and Daniel Bergstrand"
   },
   "alien-drum-setup": {
     "moduleFile": "gene-hoglan",

@@ -7,8 +7,8 @@
 **Band / Album:** Cavalera Conspiracy — *Inflikted* (2008)
 **Genre:** Thrash Metal / Death Metal
 **Label:** Roadrunner Records
-**Studio:** Undercroft Studios, Los Angeles, California
-**Producer:** Logan Mader
+**Studio:** Undercity Studios, Los Angeles, California
+**Producer:** Max Cavalera; co-produced by Logan Mader
 
 ## Overview
 
@@ -87,7 +87,7 @@ The brothers came home. The metal world was better for it.
 - Cavalera Conspiracy formed by Max and Igor Cavalera — the Sepultura founding brothers — after both had left the band
 - Max left Sepultura in 1997; Igor left in 2006 — over a decade apart before this reunion
 - Inflikted debuted at #37 on the US Billboard 200, validating the band immediately
-- Produced by Logan Mader — former Machine Head guitarist turned in-demand producer
+- Produced by Max Cavalera with co-producer Logan Mader, the former Machine Head guitarist
 - Return to pure thrash/death metal aggression, stepping away from the tribal and industrial elements of late Sepultura
 - Moved to a ddrum Hybrid Kit from Tama Starclassic upon reuniting with Max in Cavalera Conspiracy (2006)
 - Single bass drum configuration — signature Igor approach emphasizing groove over speed
@@ -136,4 +136,4 @@ A: The Cavalera brothers — Max and Igor — reunited musically in 2007, record
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

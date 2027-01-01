@@ -7,8 +7,8 @@
 **Band / Album:** Cavalera Conspiracy — *Blunt Force Trauma* (2011)
 **Genre:** Thrash Metal / Death Metal
 **Label:** Roadrunner Records
-**Studio:** Undercroft Studios, Los Angeles, California
-**Producer:** Logan Mader
+**Studio:** Los Angeles, California
+**Producer:** Max Cavalera; co-produced by Logan Mader
 
 ## Overview
 
@@ -16,7 +16,7 @@ Released in March 2011 through Roadrunner Records, "Blunt Force Trauma" is Caval
 
 For Igor Cavalera, the three years between albums were productive in ways that show throughout "Blunt Force Trauma." The Cavalera Conspiracy live experience — touring extensively behind "Inflikted" and reconnecting with the physicality of performing aggressive metal every night — sharpened his playing. The drum performances on this album are tighter, more decisive, and more dynamically varied than on the debut. Igor sounds like someone who has fully committed to this creative partnership rather than testing whether it still works.
 
-Producer Logan Mader returned for the second album, maintaining continuity with the debut's sound while pushing the production toward greater clarity and weight. The drums on "Blunt Force Trauma" sit with more authority in the mix. The kick is heavier, the snare cuts deeper, and the cymbals breathe more openly than on "Inflikted." These are incremental improvements in production, but they accumulate into an album that sounds more fully realized as a recording.
+Logan Mader returned to co-produce the second album with producer Max Cavalera, maintaining continuity with the debut's sound while pushing the production toward greater clarity and weight. The drums on "Blunt Force Trauma" sit with more authority in the mix. The kick is heavier, the snare cuts deeper, and the cymbals breathe more openly than on "Inflikted." These are incremental improvements in production, but they accumulate into an album that sounds more fully realized as a recording.
 
 The Cavalera brothers' creative dynamic had deepened by 2011. Max's riff writing and Igor's groove interpretation were aligning more naturally. On "Inflikted," there were moments where the parts felt assembled. On "Blunt Force Trauma," the symbiosis is more complete — the drums and guitars move together with the instinctive coordination of people who learned to play music as children in the same house.
 
@@ -85,7 +85,7 @@ The Cavalera brothers made metal with maximum impact and minimum excess. That ha
 ## Key Facts
 
 - Second Cavalera Conspiracy album, released March 2011 on Roadrunner Records
-- Logan Mader returned to produce — continuing sonic continuity from Inflikted
+- Produced by Max Cavalera with returning co-producer Logan Mader — continuing sonic continuity from Inflikted
 - Three years of touring behind Inflikted sharpened Igor's live chops before recording
 - Heavier and more focused than the debut — the reunion band finding its full voice
 - Igor maintained the ddrum Hybrid Kit / Zildjian A Custom Series setup established on Inflikted
@@ -109,7 +109,7 @@ A: On Cavalera Conspiracy's Blunt Force Trauma recorded in 2010 and released in 
 
 **Q: How does Blunt Force Trauma compare to Inflikted?**
 
-A: Blunt Force Trauma is generally regarded as a more focused and consistent album than Inflikted. Where the debut had the energized looseness of a reunion, Blunt Force Trauma benefits from three years of the brothers performing together live. Igor's drumming is tighter and more decisive, the production by Logan Mader is incrementally clearer with better dynamic range, and the songs reflect a band that knows its identity rather than discovering it. The drum sound specifically is heavier and more authoritative — tour-hardened and studio-refined in equal measure.
+A: Blunt Force Trauma is generally regarded as a more focused and consistent album than Inflikted. Where the debut had the energized looseness of a reunion, Blunt Force Trauma benefits from three years of the brothers performing together live. Igor's drumming is tighter and more decisive, the production by Max Cavalera with co-producer Logan Mader is incrementally clearer with better dynamic range, and the songs reflect a band that knows its identity rather than discovering it. The drum sound specifically is heavier and more authoritative — tour-hardened and studio-refined in equal measure.
 
 **Q: What cymbals did Igor Cavalera use on Blunt Force Trauma?**
 
@@ -136,4 +136,4 @@ A: Max and Igor Cavalera formed Cavalera Conspiracy rather than returning to Sep
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

@@ -4112,10 +4112,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cavalera Conspiracy's debut album Inflikted. Discover Igor Cavalera's 2008 kit — the ddrum Hybrid Kit that powered the Cavalera brothers' reunion album after twelve years apart, plus Zildjian A Custom Series cymbals and Tama Speed Cobra pedals.",
     "ogImage": "/images/albums/inflikted-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Logan Mader"
+    "producer": "Max Cavalera; co-produced by Logan Mader"
   },
   "blunt-force-trauma-drum-setup": {
     "moduleFile": "igor-cavalera",
@@ -4136,10 +4136,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Cavalera Conspiracy's Blunt Force Trauma (2011). Igor Cavalera's ddrum Hybrid Kit, Zildjian A Custom Series cymbals, and the heavier, tighter follow-up to Inflikted — the brothers-reunited arc continues.",
     "ogImage": "/images/albums/blunt-force-trauma-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Logan Mader"
+    "producer": "Max Cavalera; co-produced by Logan Mader"
   },
   "whats-in-infernos-kit": {
     "moduleFile": "inferno",

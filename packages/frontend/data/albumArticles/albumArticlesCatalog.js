@@ -5805,10 +5805,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete drum gear breakdown for Gojira's masterpiece The Way of All Flesh. Discover Mario Duplantier's 2008 kit, recording techniques, and the drumming behind 'The Art of Dying' and 'Oroborus.'",
     "ogImage": "/images/albums/the-way-of-all-flesh-drums.webp",
     "datePublished": "2026-03-25",
-    "dateModified": "2026-03-25",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Prosthetic Records",
-    "producer": "Joe Duplantier, Mario Duplantier"
+    "producer": "Joe Duplantier"
   },
   "mario-duplantier-gear": {
     "moduleFile": "mario-duplantier",
@@ -9859,7 +9859,7 @@ export const ALBUM_ARTICLES_META = {
     "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Atomic Fire Records",
-    "producer": "Meshuggah & Tue Madsen"
+    "producer": "Meshuggah"
   },
   "contradictions-collapse-drum-setup": {
     "moduleFile": "tomas-haake",

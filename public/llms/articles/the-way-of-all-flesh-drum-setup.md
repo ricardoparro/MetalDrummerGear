@@ -7,8 +7,8 @@
 **Band / Album:** Gojira — *The Way of All Flesh* (2008)
 **Genre:** Progressive Death Metal
 **Label:** Prosthetic Records
-**Studio:** Studio Château de Beaulieu, France / Duplantier Studios, Bayonne
-**Producer:** Joe Duplantier, Mario Duplantier
+**Studio:** Undercity Recordings, Los Angeles (drums) / Studio des Milans, France
+**Producer:** Joe Duplantier
 
 ## Overview
 
@@ -16,11 +16,11 @@ Released on October 13, 2008, "The Way of All Flesh" is the album that transform
 
 Mario Duplantier's drumming on this record represents the apex of progressive death metal percussion. While "From Mars to Sirius" introduced Gojira's environmental themes and massive sound, "The Way of All Flesh" expanded everything: the compositions grew more complex, the dynamics more extreme, the technical demands almost superhuman. Songs like "The Art of Dying," "Oroborus," and the epic title track showcase a drummer operating at the absolute peak of his abilities.
 
-The album was recorded at Studio Château de Beaulieu in France, with additional tracking at the Duplantiers' own facility in Bayonne. Once again self-produced, Gojira maintained complete control over their sound, pushing Mario's drums to the forefront of a mix that balances crushing heaviness with progressive ambition.
+The drums were tracked in Los Angeles with Logan Mader, the former Machine Head and Soulfly guitarist. The band then returned to their own studio in France to record the rest of the album with their live engineer, Laurentx Etchemendy, and Mader mixed the finished record in Los Angeles. The album credits list Joe Duplantier as producer. Speaking to Revolver during the sessions (as carried by Blabbermouth on June 5, 2008), Joe said: "I think it was a good thing for us to come to the States to work with Logan on the drum tracking because it really brought something" — adding, "it's more tight, it's more powerful."
 
 Thematically, the album confronts mortality, consciousness, and transformation. The title — borrowed from Samuel Butler's 1903 novel — suggests that all physical things must eventually decay and die. This philosophical depth is reflected in Mario's drumming: patterns that ebb and flow like breathing, explosive passages that suggest death's violence, and tribal grooves that connect to ancient human ritual.
 
-"The Way of All Flesh" earned universal critical acclaim, topped metal charts worldwide, and cemented Gojira's status as one of the most important bands in contemporary heavy music. Mario's performance on this record remains a benchmark for progressive death metal drumming.
+"The Way of All Flesh" earned universal critical acclaim, debuted at no. 138 on the Billboard 200, and cemented Gojira's status as one of the most important bands in contemporary heavy music. Mario's performance on this record remains a benchmark for progressive death metal drumming.
 
 ## Gear Breakdown
 
@@ -51,7 +51,7 @@ The G-Maple's single-ply maple shell produces a warm, rounded tone that compleme
 
 Die-cast hoops contribute to the drum's focused attack. On songs like "The Art of Dying," where Mario plays extended blast beat sections, the consistent response of die-cast hoops (versus triple-flanged) provides the reliability needed for precision at extreme tempos.
 
-Engineer and co-producer Joe Duplantier placed the snare mic carefully to capture both the crack of direct hits and the resonance of the shell. The result is a snare that sounds natural and alive — not the sampled, triggered sound that dominated metal production in 2008.
+The result is a snare that sounds natural and alive — not the sampled, triggered sound that dominated metal production in 2008.
 
 ### The Zildjian Arsenal
 
@@ -81,9 +81,8 @@ But gear is only part of the story. Mario's physical preparation, his compositio
 - **Groove transcends speed**: Even blast beats should make people move
 - **Preparation enables performance**: Physical conditioning supports technical demands
 - **Theme informs approach**: The album's mortality themes influenced drum tones and patterns
-- **Self-production empowers vision**: Complete control allowed complete artistic expression
 
-The brothers recorded this album themselves because no outside producer could fully understand their vision. The result is one of the most uncompromising and artistically complete metal albums ever made.
+The result is one of the most uncompromising and artistically complete metal albums ever made.
 
 Mario Duplantier proved on "The Way of All Flesh" that a death metal drummer could be an artist. His performance remains a benchmark — a demonstration that extreme music, at its best, achieves something genuinely profound.
 
@@ -93,11 +92,11 @@ All flesh is grass. But some grass leaves seeds that grow forever.
 
 ## Key Facts
 
-- Recorded at Studio Château de Beaulieu and Duplantier Studios
-- Self-produced by Joe and Mario Duplantier
+- Drums tracked in Los Angeles with Logan Mader; the rest at the band's own studio in France
+- Produced by Joe Duplantier; mixed by Logan Mader
 - Features "The Art of Dying" — considered one of the greatest death metal songs ever
 - Themes of death, transformation, and consciousness
-- Topped metal charts worldwide upon release
+- Debuted at no. 138 on the Billboard 200
 - Established Gojira as global headliners
 - Mario was 27, at the peak of his technical and creative powers
 - Pre-endorsement era — Mario's first documented drum brand deal (Tama) began in 2010, mid-way through this album's touring cycle, not at the 2008 studio sessions
@@ -139,4 +138,4 @@ A: At the time of recording in 2008, a Tama Starclassic Bubinga kit was valued a
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

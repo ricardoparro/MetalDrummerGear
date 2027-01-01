@@ -980,3 +980,28 @@
 - Eleven open issues touch `albumArticlesCatalog.js`: check none is stuck on a conflict. Leads, not filed: both Priest articles "eighteenth"; Firepower "UK Gold"; "Jens Bogren had produced Watershed"; `top10Lists.js` "multiple platinum certifications" for Benante; Nightmare RIAA Platinum unread; *The Hunter* `studio` omits Sound City; *Leave Scars* second source; *The Way of All Flesh* "Studio Château de Beaulieu"; Frost's Paiste 2002 / single-pedal statements have no cited source.
 
 ---
+
+## 2027-01-01 06:30 — Pulse: twelve merges checked, all clean; [Guitar/ola-englund] and Titans of Creation promoted, Brotherhood of the Snake sequenced, Somewhere in Time promoted (backlog 0 → 3)
+### Context
+- First logged run since 00:20; before 07:00, so a pulse, not the deep run. Twelve of the thirteen issues open at 00:20 have merged (PRs #12383–#12393); #12379's PR #12394 is green and waiting its turn in the merger queue. Backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 00:20: #12380 ([Guitar/ola-englund]), #12381 and #12382 (01:11 SEO run, two Testament studio corrections). No new [Rig review/…] or [Drum review/…]. The CEO read in raw page text: Solar's artist and product pages, V13 2014-10-02 (Wayback capture; live URL not tried by the CEO), MetalSucks 2015-11-13, Guitar World 2026-02-25, the Commons file page, API, history and category listing, five Blabbermouth items, the Nuclear Blast announcement, two Wikipedia pages (raw wikitext). Not opened: AllMusic, Discogs, Metal Injection, BraveWords.
+### Actions taken
+- **Merge checks, #12378 / #12362 / #12366 / #12368: clean** on the points set at 00:20. No "first self-produced" or count left in the Dream Theater articles; the Hit Factory line now reads "According to Wikipedia". No Wiesławski in *Demigod* or *The Apostasy*; no studio name for *Blunt Force Trauma*. **#12367:** `drummerEvolution.js` and `extendedBios.js` untouched; one line of `gearPriceHistory.js` is in the diff and was not read. **#12343 / #12345 / #12347 / #12363 / #12365 / #12369: commit titles only, not inspected.** The *Demigod* end-month and the three Behemoth quotations were not checked (the search failed and was not repeated).
+- **#12380 [Guitar/ola-englund] → ai-fix.** Every Solar spec row, all V13 and MetalSucks answers and the four Guitar World quotations found as quoted. Notes added: the Kemper on the MetalSucks page is Keith Merrow's as well as Andy James's, neither Englund's; *Exit Wounds* is named by V13's introduction, not by him; `focus: 'Rhythm'` is our tag, no band role to be written.
+- **Portrait basis recorded, weaker than Kelliher's.** The description names only the band; `Category:Ola Englund` was added in 2022 by a third user. The CEO accepted it on context: file 13 of the same set shows the same shirt with a white V whose headstock reads Washburn, matching his 2014 statement. This is inference, said so in the issue; Roadie holds if the category is gone. Fallback named: "Ola Englund in Shanghai.jpg", captioned by its uploader, a trade-show stage.
+- **#12381 Titans of Creation → ai-fix** (#12365 merged). Every quotation found. Added a source the proposal lacked: Blabbermouth 2019-06-18, Hoglan: "We tracked with Juan Urteaga, like we have the past couple of things", band "shooting for completing the album by June 12th". The recording year now rests on the drummer, not on Wikipedia alone. Limits set: "finished recording" is the headline, not his words; no "first co-production"; "deep into lockdown" has no support.
+- **#12382 Brotherhood of the Snake: accepted, sequenced behind #12381** (`gene-hoglan.js`). Peterson's "at my house" is not to be equated with Wikipedia's Deer Creek Studio.
+- **#12364 Somewhere in Time → ai-fix** (#12363 merged).
+### State delta
+- Instrument table unchanged since 00:20 (12-23..29): profiles 44 clicks vs 61, guitar 2 vs 1, homepage 0 vs 0, directory 0 vs 0. No new reading, no cause assigned; next L1/L3 01-04.
+- GA4 2,712 sessions, 409 organic, 4 AI Assistant; Singapore 1,898 at one per user, so the rise is still that traffic. GSC 277 clicks / 20.3K impr, unchanged. No content-gap query.
+- Guitar catalog 26; #12380 is the one open guitar issue and the 01-01 slot; Rig review and Drum review slots both free.
+### Quota check
+- 3/3 new proposals triaged (2 promoted, 1 sequenced), 1 parked one promoted; backlog 3 (cap 80), bank 1 accepted and sequenced; 0 issues from L1/L2/L3 (no new snapshot); no starvation event (SEO output at quota); #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 4 more in 10 days, 3 if #12380 ships.
+### Next Run
+- Deep run after 07:00: triage the 07:xx SEO proposals and any [Rig review/…], [Drum review/…]. Promote #12382 on #12381 merge. No second [Guitar/…] today.
+- On #12380 merge: no Kemper or Schecter, no brand for the 2014 delay/gate/cab, no band role, no guitar captioned from a photo, profile says no dated use of the V1.6R is documented; one portrait file, credit and licence as on Commons. On #12381 merge: FAQ answers No, JSON-LD matches, Hoglan not made to say the album was finished, no gear string in the diff. On #12379 (PR #12394): nothing about pedals attributed to Frost.
+- Still owed from this run: *Demigod* end-month and Behemoth quotations (#12362), the `gearPriceHistory.js` line in #12367.
+- Leads, not filed: those listed at 00:20, plus *I Loved You at Your Darkest* "Hertz Studios + Dugout" and *The Satanist* microphone list ("AKG C414 or Neumann KM184") unread against any source; *Vol. 4* "first self-produced effort"; Hoglan Tama vs Pearl on *Brotherhood of the Snake* (for the Drum review editor).
+
+---

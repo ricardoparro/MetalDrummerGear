@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 01:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 06:12 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,48 +8,48 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 2,236 |
-| Sessions | 2,296 |
-| Page views | 2,616 |
-| Engagement rate | 18.34% |
-| Avg session (s) | 26 |
+| Active users | 2,649 |
+| Sessions | 2,712 |
+| Page views | 3,049 |
+| Engagement rate | 16.08% |
+| Avg session (s) | 23 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 75 | 67 |
+| / | 76 | 68 |
 | /drummers | 37 | 12 |
 | /drummer/gavin-harrison/cymbals | 15 | 15 |
 | /articles/iowa-drum-setup | 14 | 4 |
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
+| /drummer/ben-koller | 11 | 7 |
 | /articles/and-justice-for-all-drum-setup | 10 | 7 |
-| /drummer/ben-koller | 10 | 6 |
-| /articles/nick-menza-drum-setup | 8 | 7 |
-| /drumsticks/sizes | 8 | 8 |
-| /techniques/blast-beat | 8 | 7 |
+| /articles/nick-menza-drum-setup | 9 | 8 |
+| /articles/black-album-drum-setup | 8 | 8 |
+| /articles/slipknot-self-titled-drum-setup | 8 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 1,889 | 1,892 |
-| Organic Search | 397 | 332 |
-| Unassigned | 58 | 55 |
+| Direct | 2,291 | 2,294 |
+| Organic Search | 409 | 343 |
+| Unassigned | 131 | 128 |
 | AI Assistant | 4 | 4 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 1,534 | 1,539 |
-| United States | 436 | 411 |
-| United Kingdom | 38 | 31 |
-| Germany | 28 | 25 |
-| France | 25 | 23 |
-| Canada | 18 | 11 |
+| Singapore | 1,898 | 1,902 |
+| United States | 484 | 458 |
+| United Kingdom | 39 | 32 |
+| Germany | 29 | 26 |
+| France | 27 | 25 |
+| Canada | 19 | 12 |
+| Brazil | 16 | 16 |
 | Denmark | 16 | 5 |
-| Brazil | 15 | 15 |
 | Italy | 15 | 12 |
-| Australia | 13 | 12 |
+| Australia | 14 | 13 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

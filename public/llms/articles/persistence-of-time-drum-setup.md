@@ -7,14 +7,14 @@
 **Band / Album:** Anthrax — *Persistence of Time* (1990)
 **Genre:** Thrash Metal
 **Label:** Island Records
-**Studio:** Bearsville Studios, Bearsville, New York
+**Studio:** A&M Studios, Hollywood, California
 **Producer:** Mark Dodson, Anthrax
 
 ## Overview
 
 Released on August 7, 1990, Persistence of Time was Anthrax's sixth studio album, the final record of their first era with Joey Belladonna, and the band's most commercially successful release to that point. It debuted at #24 on the Billboard 200 — their highest chart position yet — and became the first Anthrax album to go Platinum in the United States. At its center was Charlie Benante, now five years into the classic lineup's run and playing with the authority of a drummer who had spent those years becoming one of the most technically complete practitioners in thrash metal.
 
-Produced by Mark Dodson — who had also helmed State of Euphoria (1988) — and recorded at Bearsville Studios in upstate New York, Persistence of Time was a darker, more deliberate record than its predecessors. The breakneck tempos of Spreading the Disease and the punchy momentum of Among the Living gave way to something more intentional: longer songs, heavier riffs, and a production approach that gave the drums more weight and low-end presence. Dodson and Benante refined the approach they had begun in 1988, pushing the drum sound toward greater density and physical impact while maintaining the upper-midrange definition that distinguished Anthrax from their contemporaries.
+Produced by Mark Dodson — who had also helmed State of Euphoria (1988) — and recorded at A&M Studios in Hollywood, California, Persistence of Time was a darker, more deliberate record than its predecessors. The breakneck tempos of Spreading the Disease and the punchy momentum of Among the Living gave way to something more intentional: longer songs, heavier riffs, and a production approach that gave the drums more weight and low-end presence. Dodson and Benante refined the approach they had begun in 1988, pushing the drum sound toward greater density and physical impact while maintaining the upper-midrange definition that distinguished Anthrax from their contemporaries.
 
 The album's most celebrated moment is 'Got the Time' — a cover of Joe Jackson's 1979 song, transformed into a furious 90-second sprint. Benante's performance on the track is jaw-dropping: locked double-bass driving an impossibly fast tempo, snare cracks landing with surgical precision, hi-hat patterns that never sacrifice clarity for speed. It became one of the most covered drum performances in thrash history and introduced an entirely new audience to Benante's capabilities. 'In My World,' 'Blood,' and the epic title track showcased the album's more expansive ambitions, while 'H8 Red' and 'One Man Stands' demonstrated that Anthrax could still produce short, direct thrash statements at the highest level.
 
@@ -35,7 +35,7 @@ For Persistence of Time, Charlie Benante used a Tama Artstar Custom — the prof
 
 The dual 22" bass drums remained Benante's foundational instrument. After five years of recording and touring with two separate kick drums, the configuration was entirely intuitive. On an album where songs like 'In My World' and 'Time' stretched to six and seven minutes, the symmetric weight and tonal consistency of two matched bass drums was essential for maintaining energy and precision across extended passages. Mark Dodson and Benante worked together to dial in a kick sound that was tighter and more focused than the roomy approach Eddie Kramer had used on Among the Living — appropriate for the album's heavier, darker aesthetic.
 
-The three-rack, single-floor-tom layout had by 1990 become Benante's standard touring and studio configuration. He had refined his fill vocabulary around this setup across State of Euphoria and extensive touring, and by the Bearsville sessions the relationship between his compositional ideas and the physical layout of the kit was entirely seamless. The 16" floor tom provided the low-register anchor for the album's extended, heavy sections, while the 10/12/13 rack progression enabled the fast, melodic fill transitions that characterise his playing on tracks like 'Blood' and 'Keep It in the Family.'
+The three-rack, single-floor-tom layout had by 1990 become Benante's standard touring and studio configuration. He had refined his fill vocabulary around this setup across State of Euphoria and extensive touring, and by the Persistence of Time sessions the relationship between his compositional ideas and the physical layout of the kit was entirely seamless. The 16" floor tom provided the low-register anchor for the album's extended, heavy sections, while the 10/12/13 rack progression enabled the fast, melodic fill transitions that characterise his playing on tracks like 'Blood' and 'Keep It in the Family.'
 
 Tama's birch shells continued to deliver the punchy, upper-midrange-forward attack that distinguished Anthrax's drum recordings from the maple-heavy sounds that were becoming fashionable in early-90s production. On a Dodson record, tight birch drums sat perfectly in the mix — aggressive enough to cut through the rhythm guitars, articulate enough to register in dense passages.
 
@@ -63,7 +63,7 @@ The 22" Heavy Ride was substantial enough to remain controlled at the blistering
 
 Persistence of Time closes the first and perhaps greatest chapter of Anthrax's story. It is the album where everything the classic lineup had been building since Spreading the Disease — the double-bass command, the compositional intelligence, the technical precision, the groove within aggression — achieves its most complete expression in the thrash metal format. The Platinum certification, the #24 Billboard debut, the enduring fan passion for tracks like 'In My World,' 'Got the Time,' and 'Blood': these are the marks of a band and a drummer operating at their creative and commercial peak simultaneously.
 
-For Charlie Benante specifically, Persistence of Time represents the completion of a five-year gear arc. The Tama Artstar Custom kit, the Paiste 2002/RUDE cymbals, the chain-drive pedal setup, the Remo heads, the Pro-Mark sticks: every piece of this configuration had been refined and field-tested across Spreading the Disease, Among the Living, and State of Euphoria before arriving at their most mature expression here. When Mark Dodson captured this kit at Bearsville in 1990, he was recording equipment and technique that had been genuinely optimised for these specific demands.
+For Charlie Benante specifically, Persistence of Time represents the completion of a five-year gear arc. The Tama Artstar Custom kit, the Paiste 2002/RUDE cymbals, the chain-drive pedal setup, the Remo heads, the Pro-Mark sticks: every piece of this configuration had been refined and field-tested across Spreading the Disease, Among the Living, and State of Euphoria before arriving at their most mature expression here. When Mark Dodson captured this kit at A&M Studios, he was recording equipment and technique that had been genuinely optimised for these specific demands.
 
 The John Bush era that followed — Sound of White Noise (1993) and beyond — would require Benante to reinvent his playing approach on this same gear, and he did so successfully. But for drummers studying the craft, the Joey Belladonna era arc from Spreading the Disease through Persistence of Time is one of the most instructive in metal history: a drummer growing from technically proficient to genuinely transcendent, on record, across five years and four albums.
 
@@ -73,7 +73,7 @@ For the full Charlie Benante gear story beyond this album, visit the [Charlie Be
 
 ## Key Facts
 
-- Recorded at Bearsville Studios, Bearsville, New York in 1990
+- Recorded at A&M Studios, Hollywood, California, between December 1989 and February 1990
 - Produced by Mark Dodson with Anthrax — same production team as State of Euphoria
 - Debuted at #24 on the Billboard 200 — Anthrax's highest chart position at the time
 - First Anthrax album to go Platinum in the United States
@@ -107,7 +107,7 @@ A: Persistence of Time is the culmination of Charlie Benante's Joey Belladonna-e
 
 **Q: Who produced Persistence of Time and where was it recorded?**
 
-A: Persistence of Time was produced by Mark Dodson with Anthrax, the same team that had produced State of Euphoria (1988). It was recorded at Bearsville Studios in Bearsville, New York in 1990. Dodson's production on this album built on the State of Euphoria approach with greater low-end weight and room depth — a natural evolution suited to the album's darker, more ambitious material.
+A: Persistence of Time was produced by Mark Dodson with Anthrax, the same team that had produced State of Euphoria (1988). It was recorded at A&M Studios in Hollywood between December 1989 and February 1990.
 
 **Q: How does Persistence of Time connect to Sound of White Noise drum-wise?**
 
@@ -131,4 +131,4 @@ A: Persistence of Time is the direct predecessor to Sound of White Noise (1993) 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

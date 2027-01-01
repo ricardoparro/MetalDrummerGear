@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 06:12 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 07:03 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,18 +8,18 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 2,649 |
-| Sessions | 2,712 |
-| Page views | 3,049 |
-| Engagement rate | 16.08% |
+| Active users | 2,662 |
+| Sessions | 2,725 |
+| Page views | 3,062 |
+| Engagement rate | 16.00% |
 | Avg session (s) | 23 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 76 | 68 |
+| / | 77 | 69 |
 | /drummers | 37 | 12 |
-| /drummer/gavin-harrison/cymbals | 15 | 15 |
+| /drummer/gavin-harrison/cymbals | 16 | 16 |
 | /articles/iowa-drum-setup | 14 | 4 |
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
 | /drummer/ben-koller | 11 | 7 |
@@ -31,17 +31,17 @@
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 2,291 | 2,294 |
-| Organic Search | 409 | 343 |
-| Unassigned | 131 | 128 |
+| Direct | 2,303 | 2,306 |
+| Organic Search | 410 | 344 |
+| Unassigned | 133 | 130 |
 | AI Assistant | 4 | 4 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 1,898 | 1,902 |
-| United States | 484 | 458 |
+| Singapore | 1,907 | 1,911 |
+| United States | 488 | 462 |
 | United Kingdom | 39 | 32 |
 | Germany | 29 | 26 |
 | France | 27 | 25 |

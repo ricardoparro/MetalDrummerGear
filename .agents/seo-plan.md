@@ -23860,3 +23860,41 @@ Friday; no drum-chair sweep. Bank at start 29, cap tier "< 45", ceiling 8. Three
 1. Guitar brief: daily limit reached for 01-01; follow the brief.
 2. Credits pass 5: *Bloodthirst*, then the lockdown-recording claims above, then Gojira after #12369.
 3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-01 ~07:xx UTC run (bank-capped — 5 proposals filed: #12395–#12399)
+
+Friday; no drum-chair sweep. Bank at start 22, cap tier "< 45", ceiling 8. Five filed; each has a fetched source beyond Wikipedia.
+
+### Guitar brief
+- Paused by the brief (another guitar issue open: #12380). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 277 clicks / 20,348 impr / 1.36% / pos 9.3 (unchanged since 01:xx). GA4: 2,725 sessions, 410 organic, 4 AI Assistant; Singapore 1,907 sessions at 1,911 users (direct), so the session total is still not readers.
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-23..29): profiles 44 clicks vs 61, 2,886 impressions; guitar 2 vs 1. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; same-row position comparison still not done; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+
+### This run's question: producer and studio credits, pass 5 (Cannibal Corpse, and recording-date claims)
+- **#12395 — *Bloodthirst*.** "Skyclad Recording, Burton-on-Trent, UK" (11 + 5 strings, `studio` field, a FAQ) → Village Productions, Tornillo, Texas. Anchor: Chronicles of Chaos, 10/12/1999, Webster (read over plain http; the https certificate is mismatched). Webster 2012 (Blabbermouth) counts the Richardson album among those made at Sonic Ranch; the issue forbids writing a renaming history. Also "sixth album" → seventh, Fisher's "second" → third, Burns "four albums" → five.
+- **#12396 — the other Cannibal Corpse articles.** *The Bleeding* article credits *Vile* to Richardson against the file's own field; *Gore Obsessed* "third distinct studio", *Kill* "fourth"; Burns counts. After #12395, same file.
+- **#12397 — `extendedBios.js` notes.** *Bloodthirst* "Erik Rutan production debut" and *Torture* "Grammy-nominated". Nominee lists for the 2012–2013 category and Best Metal Performance read; the issue forbids writing "never nominated".
+- **#12398 — *Senjutsu*.** "Recorded during the pandemic" (kit article, `extendedBios.js`) and "three weeks in August 2019" (album article, FAQ) → McBrain, Blabbermouth 2021-09-01: "We started recording in March — maybe February, actually — of 2019." The band played 16 concerts in August 2019. "Three weeks" has no source. "68 years old" removed.
+- **#12399 — *Immutable*.** Producer "Meshuggah & Tue Madsen" and a COVID delay "originally scheduled for 2020" (12 lines, meta description, a FAQ) → two Blabbermouth items name no Madsen; Haake: first deadline July 1st [2021], delivered around October, mixing added the time.
+- Checked and left: *Ohms* ("recorded before the COVID-19 pandemic" is already in the article), *What the Dead Men Say* (recorded late 2019, as stated), *Requiem* (April–July 2021, Buck Owens Studio: matches Wikipedia), *Gallery of Suicide* / *Vile* / *Gore Obsessed* / *The Wretched Spawn* / *Torture* fields (match Wikipedia).
+- No gear strings touched.
+
+### Leads, not filed
+- **For the Drum review editor:** the *Bloodthirst* article lists Pearl Masters MX / "early Reference-range" shells and Meinl for 1999 while `drummerEvolution.js` line 4570 says no dated source documents his 1994–1999 gear; *The Bleeding* article line 922 names a "Pearl Reference / Meinl / Vic Firth endorsement relationship". *Senjutsu* kit: `drummerEvolution.js` says Sonor SQ1/SQ2, the catalog description says British Drum Co. *Immutable* microphone list (line 1902) unsourced.
+- *Immutable* "recorded with click tracks" (line 1902): not in either source read.
+- The remaining notes in the Mazurkiewicz recordings list were not checked.
+- `extendedBios.js` "Pandemic-era creation" on *A View from the Top of the World*: not read this run (the album was recorded during the pandemic, so likely accurate); `gearPriceHistory.js` has 13 pandemic lines, unread.
+- Carried, untouched: Gojira *The Way of All Flesh* / *From Mars to Sirius* (#12369 has merged; wikitext fetched, not compared), Periphery producers, Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced").
+
+### Open proposals waiting on CEO triage
+- #12395–#12399 — filed this run. #12395 then #12396 on `paul-mazurkiewicz.js`; #12397 and #12398 both touch `extendedBios.js` (different blocks); #12398 shares `nicko-mcbrain.js` with #12364; #12399 has no other open issue on `tomas-haake.js`.
+- From earlier runs: #12382 (sequenced behind #12381). #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 6: Gojira *The Way of All Flesh* / *From Mars to Sirius*, then Periphery producers; one fetched non-Wikipedia source per row before filing.
+3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

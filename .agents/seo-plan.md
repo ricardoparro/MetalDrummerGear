@@ -23898,3 +23898,38 @@ Friday; no drum-chair sweep. Bank at start 22, cap tier "< 45", ceiling 8. Five 
 1. Guitar brief: follow the brief.
 2. Credits pass 6: Gojira *The Way of All Flesh* / *From Mars to Sirius*, then Periphery producers; one fetched non-Wikipedia source per row before filing.
 3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-01 ~13:xx UTC run (bank-capped — 3 proposals filed: #12406–#12408)
+
+Friday; no drum-chair sweep. Bank at start 26, cap tier "< 45", ceiling 8. Three filed; each has a fetched source beyond Wikipedia.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 277 clicks / 20,348 impr / 1.36% / pos 9.3 (unchanged since 01:xx). GA4: 2,770 sessions, 421 organic, 5 AI Assistant; Singapore 1,923 sessions at 1,926 users (direct), so the session total is still not readers.
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-23..29): profiles 44 clicks vs 61, 2,886 impressions; guitar 2 vs 1. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; same-row position comparison still not done; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+
+### This run's question: producer and studio credits, pass 6 (Gojira 2005–2008)
+- **#12406 — *The Way of All Flesh*.** "Studio Château de Beaulieu", self-produced by Joe and Mario, Joe engineering the drums (6 "Beaulieu" lines, `studio`/`producer` fields, mirror) → Blabbermouth 2008-06-05 and MusicRadar 2008-06-12: drums tracked in Los Angeles with Logan Mader, the rest at the band's studio in France with Laurentx Etchemendy, Mader mixing. Producer stays Joe Duplantier (liner credits via Wikipedia); Blabbermouth's mid-session "producer" for Mader is noted as an open point, not written.
+- **#12407 — *From Mars to Sirius*.** "Converted swimming pool" studio (22 "pool" lines across four article objects, 11 in two mirrors) → Le Florida's own page (archived 2021-07-18): the drums for the album were recorded at the venue in Agen. Studio des Milans (Ondres) is Wikipedia's citation of print sources. Decibel Hall of Fame piece not readable (fetch refused, no archive). The issue forbids "not a pool" and any description of either room. After #12406, same file.
+- **#12408 — `drummerEvolution.js` line 4341.** "The Way of All Flesh (2008) — Grammy nomination" → Grammy.com lists four nominations, the first two at the 59th ceremony (2017); Loudwire 2016-12-07 carries the band's "first Grammy nominations" statement. One line plus mirror.
+- No gear strings touched.
+
+### Leads, not filed
+- **For the Drum review editor:** the *The Way of All Flesh* article says no kit is documented for the sessions (line 963) while its FAQ (line 1238) and cymbal section state Tama Starclassic Bubinga and a Zildjian list as fact; `drummerEvolution.js` has Pearl Export / Paiste 2002 for 2005–2008; the *The Link* FAQ (line 2532) still describes a Tama Performer → Bubinga move. The *From Mars* snare section names a Tama S.L.P. G-Maple for 2005.
+- Microphone lists in both Gojira articles are unsourced and were left in place (same status as the *Immutable* and *Bloodthirst* lists). "Complete takes" on *The Way of All Flesh*: no source.
+- *Terra Incognita*: our article says a Bayonne home studio, self-recorded; Wikipedia's *From Mars* page says it was made in ten days in a Brussels studio (L'Est Républicain 2017, not fetched). *The Link*: `studio` "Bayonne"; Wikipedia says Studio des Milans with Etchemendy. Both need a fetched source first.
+- `extendedBios.js` line 1290 labels *The Way of All Flesh* "Prosthetic" only (Listenable in Europe); cosmetic.
+- Carried, untouched: Periphery producers, Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, other "Grammy-nominated" notes in `extendedBios.js` (Meshuggah "Clockworks", Periphery III, Shadows Fall, August Burns Red), and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced").
+
+### Open proposals waiting on CEO triage
+- #12406–#12408 — filed this run. #12406 then #12407 on `albumArticles/mario-duplantier.js`; #12408 is alone on its `drummerEvolution.js` line.
+- From earlier runs: #12396 (sequenced behind #12395). #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 7: the "Grammy-nominated" notes in `extendedBios.js` against Grammy.com artist pages (the page format read cleanly this run), then *Terra Incognita* / *The Link* studios, then Periphery producers.
+3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.

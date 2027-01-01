@@ -14,7 +14,7 @@
 
 Released on February 26, 2002 through Metal Blade Records, "Gore Obsessed" is Cannibal Corpse's eighth studio album and the record that sits between two of the most discussed entries in the Fisher-era catalog: "Bloodthirst" (1999) and "The Wretched Spawn" (2004), with "Kill" (2006) following two albums later. Where Bloodthirst announced the Fisher-era sound and Kill is frequently cited as a commercial and critical peak, Gore Obsessed occupies the connective tissue between them — a record that consolidated the band's identity rather than reinventing it, and one that gets comparatively little attention despite containing some of Paul Mazurkiewicz's most refined pre-Kill playing.
 
-The album marked another production relocation. After four albums at Morrisound in Tampa and one at Skyclad Recording in the UK, Cannibal Corpse tracked Gore Obsessed at Sonic Ranch in Tornillo, Texas — a large, remote studio complex far removed from both prior recording environments. Producer Neil Kernon, working alongside the band and engineer Justin Leeah, captured a drum sound that reviewers at the time described as alternating between rapid-fire, machine-gun blast passages and heavier, chugging mid-tempo sections — a dynamic range that mirrors the dual demands the songwriting placed on Mazurkiewicz's playing.
+The album brought a new producer rather than a new location. After six albums at Morrisound in Tampa and one, Bloodthirst, made in Tornillo, Texas, Cannibal Corpse tracked Gore Obsessed at Sonic Ranch in Tornillo — the band's second consecutive album made in that town, and the first of two with Neil Kernon. Producer Neil Kernon, working alongside the band and engineer Justin Leeah, captured a drum sound that reviewers at the time described as alternating between rapid-fire, machine-gun blast passages and heavier, chugging mid-tempo sections — a dynamic range that mirrors the dual demands the songwriting placed on Mazurkiewicz's playing.
 
 Gore Obsessed charted modestly but measurably: #11 on the US Independent Albums chart, #28 on the Billboard Heatseekers Albums chart, and #71 on the German Albums chart, continuing the gradual commercial trajectory the band had built since Vile's 1996 Billboard 200 debut. The same five-piece lineup that had recorded Gallery of Suicide and Bloodthirst — Fisher, Pat O'Brien, Jack Owen, Alex Webster, and Mazurkiewicz — remained intact, giving the album a stability in personnel that let the band focus on tightening its compositional and technical approach rather than absorbing a lineup change.
 
@@ -57,7 +57,7 @@ Neil Kernon's Sonic Ranch mix gave the cymbals a present, well-defined position,
 
 "Gore Obsessed" rarely tops lists of Cannibal Corpse's essential albums, overshadowed by the Fisher-era arrival of "Bloodthirst" on one side and the widely celebrated "Kill" two albums later. But as a document of Paul Mazurkiewicz's gear and technique at a pivotal consolidation point, it deserves more attention than it typically receives. The Pearl Reference and Meinl relationships that define his modern setup were, by 2002, no longer developing — they were established. The Pearl Eliminator pedal that powers his blast beat work today was a settled part of his rig. And the dual fluency between extreme-tempo blasting and heavy mid-tempo groove that the album's compositions demanded gave him a technical workout that directly informed the more celebrated playing on Kill four years later.
 
-Neil Kernon's Sonic Ranch production gave the record a sound distinct from both the dry Tampa attack of the Morrisound era and the denser British weight of Bloodthirst — a third sonic identity in as many albums, reflecting a band still actively searching for its definitive studio environment even as its lineup and gear had stabilized.
+Neil Kernon's Sonic Ranch production gave the record a sound distinct from both the dry Tampa attack of the Morrisound era and the denser weight of Colin Richardson's Bloodthirst production — a third producer in three albums, even as the band's lineup and gear had stabilized.
 
 For the complete Paul Mazurkiewicz CC gear arc around this record:
 - **The predecessor**: [Bloodthirst drum setup (1999)](/articles/bloodthirst-drum-setup) — the Fisher-era establishment record
@@ -69,7 +69,7 @@ For the complete Paul Mazurkiewicz CC gear arc around this record:
 ## Key Facts
 
 - Cannibal Corpse's eighth album (February 26, 2002) — Metal Blade Records — the bridge between Bloodthirst (1999) and The Wretched Spawn (2004) en route to Kill (2006)
-- Produced by Neil Kernon with engineer Justin Leeah at Sonic Ranch, Tornillo, Texas — a third distinct studio environment after Morrisound and Skyclad
+- Produced by Neil Kernon with engineer Justin Leeah at Sonic Ranch, Tornillo, Texas — the band's second consecutive album made in Tornillo and the first of two with Kernon
 - Charted at #11 US Independent Albums, #28 Billboard Heatseekers Albums, and #71 German Albums
 - Same five-piece Fisher-era lineup as Gallery of Suicide and Bloodthirst — Fisher, O'Brien, Owen, Webster, Mazurkiewicz
 - Pearl Reference and Meinl endorsement relationships considerably more solidified than the 1998–1999 transitional setups
@@ -94,7 +94,7 @@ A: Two Cannibal Corpse studio albums were released between Bloodthirst (1999) an
 
 **Q: Who produced Gore Obsessed and where was it recorded?**
 
-A: Gore Obsessed was produced by Neil Kernon, working with the band and engineer Justin Leeah, at Sonic Ranch in Tornillo, Texas. Mastering was handled by Ramon Breton at Oceanview Digital Mastering. This marked a third distinct studio environment for Cannibal Corpse in as many albums, following four records at Morrisound Recording in Tampa, Florida, and one (Bloodthirst, 1999) at Skyclad Recording in Burton-on-Trent, UK.
+A: Gore Obsessed was produced by Neil Kernon, working with the band and engineer Justin Leeah, at Sonic Ranch in Tornillo, Texas. Mastering was handled by Ramon Breton at Oceanview Digital Mastering. It was the band's second consecutive album made in Tornillo, Texas, and the first of two with Kernon, following six records at Morrisound Recording in Tampa, Florida, and one (Bloodthirst, 1999) produced by Colin Richardson in Tornillo.
 
 **Q: Did Gore Obsessed chart?**
 
@@ -122,4 +122,4 @@ A: The limited edition of Gore Obsessed (2002) included a cover of Metallica's '
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

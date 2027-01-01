@@ -43,7 +43,7 @@ Jim Morris tuned the kit within Morrisound's established medium-tight, attack-fo
 
 Mazurkiewicz's snare on "Gallery of Suicide" continued the 14" x 5.5" wood-shell formula that had defined his sound across the band's Morrisound catalog. The deeper 6.5" steel-shell snare that would later become his signature voice was still in the future; in 1998 he was still working with the brighter, faster-responding wood-shell drum that had served "Tomb of the Mutilated" and "The Bleeding" before it.
 
-Jim Morris's snare capture closely followed the template Scott Burns had established across the prior four albums — close-miked, tuned bright, positioned forward in the mix to cut through Cannibal Corpse's dense, down-tuned guitar wall. On "Gallery of Suicide," that snare crack remains the rhythmic anchor across both the album's blast-driven tracks and its more groove-oriented passages, articulating cleanly even as the band's compositions pushed into less conventional territory than the earlier records.
+Jim Morris's snare capture closely followed the template Scott Burns had established across the prior five albums — close-miked, tuned bright, positioned forward in the mix to cut through Cannibal Corpse's dense, down-tuned guitar wall. On "Gallery of Suicide," that snare crack remains the rhythmic anchor across both the album's blast-driven tracks and its more groove-oriented passages, articulating cleanly even as the band's compositions pushed into less conventional territory than the earlier records.
 
 The 5.5" depth kept the response fast enough for blast beat work at the tempos "Gallery of Suicide" demanded, while the wood shell's warmth kept the drum from becoming brittle in a mix that, by 1998, carried more layered guitar tracking than the earlier, leaner-sounding CC records.
 
@@ -62,8 +62,8 @@ Jim Morris mixed the cymbals with the same bleed-conscious, individually close-m
 Jim Morris's production kept the Tampa drum sound intact even as Scott Burns moved on, and the album's experiments — the black-metal-tinged blast patterns, the unprecedented instrumental closer in 'From Skin to Liquid' — show a band and a drummer willing to push at the edges of their own formula rather than simply repeat it. Mazurkiewicz's locomotive double-bass and conventional grip remained the constants throughout.
 
 For the complete Paul Mazurkiewicz CC gear arc around this record:
-- **The predecessor**: [The Bleeding drum setup (1994)](/articles/the-bleeding-drum-setup) — Scott Burns's final Morrisound session
-- **The successor**: [Bloodthirst drum setup (1999)](/articles/bloodthirst-drum-setup) — the move to Colin Richardson and the UK
+- **The predecessor**: [The Bleeding drum setup (1994)](/articles/the-bleeding-drum-setup) — Scott Burns's last session with Chris Barnes
+- **The successor**: [Bloodthirst drum setup (1999)](/articles/bloodthirst-drum-setup) — the move to Colin Richardson and Tornillo, Texas
 - **The genre landmark**: [Tomb of the Mutilated drum setup (1992)](/articles/tomb-of-the-mutilated-drum-setup) — the Morrisound peak
 - **Modern rig**: [Paul Mazurkiewicz drum setup](/articles/paul-mazurkiewicz-drum-setup) — Pearl Reference / Meinl / Pearl Eliminator
 - **Full profile**: [Paul Mazurkiewicz at MetalForge](/drummer/paul-mazurkiewicz)
@@ -96,7 +96,7 @@ A: Gallery of Suicide (1998) peaked at #22 on the Billboard Heatseekers Albums c
 
 **Q: Who produced Gallery of Suicide and where was it recorded?**
 
-A: Gallery of Suicide was produced, engineered, mixed, and mastered by Jim Morris at Morrisound Recording in Tampa, Florida. It was the eighth and final Cannibal Corpse album recorded at Morrisound, a studio relationship that had begun with Eaten Back to Life in 1990. Scott Burns, who produced the band's first four albums, had stepped back from extreme metal production by the late 1990s; Morris, a Morrisound co-owner who had worked alongside Burns throughout the decade, took over and preserved the studio's established dry, attack-forward drum sound. The band would not record at Morrisound again after this album.
+A: Gallery of Suicide was produced, engineered, mixed, and mastered by Jim Morris at Morrisound Recording in Tampa, Florida. It was the sixth and final Cannibal Corpse album recorded at Morrisound, a studio relationship that had begun with Eaten Back to Life in 1990. Scott Burns, who produced the band's first five albums, had stepped back from extreme metal production by the late 1990s; Morris, a Morrisound co-owner who had worked alongside Burns throughout the decade, took over and preserved the studio's established dry, attack-forward drum sound. The band would not record at Morrisound again after this album.
 
 **Q: What changed in the Cannibal Corpse lineup on Gallery of Suicide?**
 
@@ -124,4 +124,4 @@ A: 'From Skin to Liquid' is Cannibal Corpse's first instrumental track and, at t
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

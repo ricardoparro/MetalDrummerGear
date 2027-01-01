@@ -59,7 +59,7 @@ The cymbal setup's overall character — focused attack, controlled decay, no ex
 
 ## The Morrisound Finale and the Barnes-Era Capstone
 
-"The Bleeding" closes the most important chapter in Cannibal Corpse's history: the Chris Barnes era, the Scott Burns / Morrisound production partnership, and Paul Mazurkiewicz's pre-endorsement development period. All three threads concluded with this album — Barnes would depart for Six Feet Under, Burns would hand production duties to Colin Richardson, and Mazurkiewicz would eventually establish the Pearl Reference / Meinl / Vic Firth endorsement relationships that define his modern setup.
+"The Bleeding" closes the most important chapter in Cannibal Corpse's history: the Chris Barnes era, the Scott Burns / Morrisound production partnership, and Paul Mazurkiewicz's pre-endorsement development period. All three threads concluded with this album — Barnes would depart for Six Feet Under, Burns would record only one more Cannibal Corpse album, "Vile" (1996), and Mazurkiewicz would eventually establish the Pearl Reference / Meinl / Vic Firth endorsement relationships that define his modern setup.
 
 What the album captures is Paul Mazurkiewicz at the peak of his pre-endorsement approach: locomotive double-bass fully formed, conventional grip blast beats at their tightest, and a groove sensibility that the debut-era material had only hinted at. The most accessible death metal record of its era is also a definitive document of Mazurkiewicz's ability to adapt his technique to material that demanded something different without abandoning the core philosophy.
 
@@ -98,7 +98,7 @@ A: On The Bleeding (1994), Paul Mazurkiewicz played a Pearl kit from the pre-end
 
 **Q: Who produced The Bleeding and was it the last Scott Burns Cannibal Corpse album?**
 
-A: The Bleeding was produced by Scott Burns at Morrisound Recording in Tampa, Florida — and it was his fourth and final Cannibal Corpse production. Burns had produced all four CC albums from Eaten Back to Life (1990) through The Bleeding (1994), establishing the Morrisound drum sound as the death metal production standard. After The Bleeding, Cannibal Corpse moved to producer Colin Richardson for Vile (1996), breaking from the Morrisound era. The Burns/Morrisound collaboration that defined death metal production from 1990 to 1994 ended with The Bleeding.
+A: The Bleeding was produced by Scott Burns at Morrisound Recording in Tampa, Florida — and it was his fourth Cannibal Corpse production. Burns had produced all four CC albums from Eaten Back to Life (1990) through The Bleeding (1994), establishing the Morrisound drum sound as the death metal production standard. He recorded one more, Vile (1996), his fifth and last with the band. Jim Morris then produced Gallery of Suicide (1998) at Morrisound, and Colin Richardson produced Bloodthirst (1999) in Tornillo, Texas.
 
 **Q: What makes The Bleeding different from earlier Cannibal Corpse albums?**
 
@@ -106,7 +106,7 @@ A: The Bleeding (1994) is the most accessible death metal album Cannibal Corpse 
 
 **Q: How does The Bleeding drum setup compare to Bloodthirst?**
 
-A: The Bleeding (1994) and Bloodthirst (1999) represent the two poles of the Morrisound and post-Morrisound Cannibal Corpse eras. The Bleeding used Paul Mazurkiewicz's pre-endorsement Pearl kit at Morrisound with Scott Burns — the final iteration of the Tampa death metal production approach. Bloodthirst, recorded in 1999 with producer Colin Richardson at Skyclad Recording in the UK, marked a complete break from the Morrisound template. Richardson's British metal production aesthetic brought a different drum character: denser, more saturated, with greater low-end weight. By Bloodthirst, Mazurkiewicz was developing toward the Pearl Reference and Meinl endorsements that define his modern setup. See the [Bloodthirst drum setup article](/articles/bloodthirst-drum-setup) for a direct comparison.
+A: The Bleeding (1994) and Bloodthirst (1999) represent the two poles of the Morrisound and post-Morrisound Cannibal Corpse eras. The Bleeding used Paul Mazurkiewicz's pre-endorsement Pearl kit at Morrisound with Scott Burns — the last Barnes-era iteration of the Tampa death metal production approach. Bloodthirst, recorded in 1999 with producer Colin Richardson at Village Productions in Tornillo, Texas, marked a complete break from the Morrisound template. Richardson's British metal production aesthetic brought a different drum character: denser, more saturated, with greater low-end weight. By Bloodthirst, Mazurkiewicz was developing toward the Pearl Reference and Meinl endorsements that define his modern setup. See the [Bloodthirst drum setup article](/articles/bloodthirst-drum-setup) for a direct comparison.
 
 ## Related Articles
 
@@ -125,4 +125,4 @@ A: The Bleeding (1994) and Bloodthirst (1999) represent the two poles of the Mor
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

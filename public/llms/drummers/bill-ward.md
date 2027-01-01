@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "Ludwig"
 profile_url: "https://metalforge.io/drummer/bill-ward"
 source: "https://metalforge.io"
-last_updated: "2026-12-31"
+last_updated: "2027-01-01"
 ---
 
 # Bill Ward — Drum Kit & Gear Setup
@@ -34,9 +34,12 @@ The 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Bla
 
 On April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.
 
+On tour with Black Sabbath in 2005, Ward played Tama Imperialstar drums from around 1980 with all-Sabian cymbals. His official site posted drum tech Tony Moon’s diagram of that kit on October 26, 2005. The post text gives no sizes and says the drums are Imperialstar unless the diagram notes otherwise.
+
 - [MusicRadar · Ward on his first kit](https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward)
 - [Reverb · Bill Ward archive, 2017](https://reverb.com/news/bill-ward-artist-shop-preview)
 - [Bill Ward · His drumsticks, April 2005](https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/)
+- [Bill Ward · 2005 Black Sabbath tour kit, October 2005](https://www.billward.com/2005/10/bill-wards-2005-drum-kit-revealed/)
 
 ## Biography
 
@@ -290,4 +293,4 @@ Dated brand-endorsement timeline: [Bill Ward's endorsement history](https://meta
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

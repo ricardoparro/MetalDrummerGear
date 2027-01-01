@@ -9988,6 +9988,41 @@ export const DRUMMER_EVOLUTION = {
 
         videos: [],
       },
+      {
+        id: 'bill-ward-2005-sabbath-tour',
+        era: 'Black Sabbath 2005 Tour - Live Kit',
+        years: '2005',
+        startYear: 2005,
+        endYear: 2005,
+        description: 'On tour with Black Sabbath in 2005, Bill Ward played Tama Imperialstar drums dating from around 1980 with Sabian cymbals. That comes from his official site, which on October 26, 2005 posted a kit diagram drawn by his drum tech Tony Moon and stated that every drum was a circa-1980 Tama Imperialstar unless the diagram marked otherwise, and that all the cymbals were Sabian. It is a different stage rig from the Ludwig drums and Zildjian cymbals of his 1970s eras. The post text gives no sizes and names no snare, pedals, heads or hardware, and any exceptions to the Imperialstar drums appear only on the diagram, so those details are left out here. The post documents the 2005 tour only; it does not say when Ward first took this kit on the road.',
+        albums: [],
+        tours: ['Black Sabbath 2005 tour'],
+        evidence: [{ label: 'Bill Ward official site · 2005 Black Sabbath tour kit diagram by drum tech Tony Moon (October 26, 2005)', url: 'https://www.billward.com/2005/10/bill-wards-2005-drum-kit-revealed/' }],
+        image: null,
+
+        gear: {
+          drums: {
+            item: 'Tama Imperialstar (circa 1980)',
+            details: 'Live kit on the 2005 Black Sabbath tour; sizes not given in the post text',
+            notes: 'Ward\'s site says all drums were Tama Imperialstar unless the tech\'s diagram noted otherwise. Those exceptions are not listed here.',
+            change: null,
+          },
+          cymbals: {
+            item: 'Sabian',
+            details: 'All cymbals on the 2005 tour kit; models and sizes not given in the post text',
+            notes: 'The same post states that all the cymbals were Sabian.',
+            change: null,
+          },
+        },
+
+        keyChanges: [
+          '2005 Black Sabbath tour kit: Tama Imperialstar drums (circa 1980), per Ward\'s official site on October 26, 2005',
+          'All cymbals Sabian on that tour kit, per the same post',
+          'Sizes, snare, pedals, heads and hardware are not stated in the post text',
+        ],
+
+        videos: [],
+      },
     ],
 
     faqs: [

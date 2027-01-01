@@ -14,7 +14,7 @@
 
 Released on February 24, 2004 through Metal Blade Records, "The Wretched Spawn" is Cannibal Corpse's ninth studio album and the record that sits directly between "Gore Obsessed" (2002) and "Kill" (2006) — closing out the sprawling, dual-mode songwriting era of the mid-2000s Fisher-era catalog before Kill stripped the band's approach back down to something more direct. Recorded in October and November 2003, The Wretched Spawn is also notable as the final studio album to feature rhythm guitarist Jack Owen, who departed after touring behind the record.
 
-Producer Neil Kernon returned for a second consecutive Cannibal Corpse album, again tracking at Sonic Ranch in Tornillo, Texas with engineer Justin Leeah — the same team and studio that had shaped Gore Obsessed two years earlier. That continuity gave The Wretched Spawn a more confident, settled production than the studio-hopping of the band's first four albums, letting Kernon refine rather than reinvent the alternating blast-and-groove dynamic he had established on the previous record. Brad Vance handled mastering at Red Mastering, putting a final layer of polish on the mix.
+Producer Neil Kernon returned for a second consecutive Cannibal Corpse album, again tracking at Sonic Ranch in Tornillo, Texas with engineer Justin Leeah — the same team and studio that had shaped Gore Obsessed two years earlier. That continuity gave The Wretched Spawn a confident, settled production, letting Kernon refine rather than reinvent the alternating blast-and-groove dynamic he had established on the previous record. Brad Vance handled mastering at Red Mastering, putting a final layer of polish on the mix.
 
 Commercially, The Wretched Spawn charted at #20 on the US Independent Albums chart and #27 on the Billboard Heatseekers Albums chart, with additional entries at #74 on the German Albums chart and #136 on the French Albums chart — a modest but consistent showing in line with Gore Obsessed's performance two years prior. The same five-piece lineup carried over from Gore Obsessed — George "Corpsegrinder" Fisher, Pat O'Brien, Jack Owen, Alex Webster, and Mazurkiewicz — recorded the album, and Vincent Locke's cover art proved controversial enough that a censored version was issued alongside the original.
 
@@ -114,4 +114,4 @@ A: Yes. The Wretched Spawn (2004) was rhythm guitarist Jack Owen's final studio 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

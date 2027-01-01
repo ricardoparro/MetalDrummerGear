@@ -3546,7 +3546,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover the exact drum kit, cymbals, and pedals George Kollias used to record Nile's landmark 'Annihilation of the Wicked' (2005) — the debut that crowned him the world's fastest verified metal drummer.",
     "ogImage": "/images/drummers/george-kollias.webp",
     "datePublished": "2026-06-19",
-    "dateModified": "2026-06-19",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Relapse Records",
     "producer": "Neil Kernon"

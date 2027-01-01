@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 13:02 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 18:07 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,46 +8,46 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 2,695 |
-| Sessions | 2,770 |
-| Page views | 3,118 |
-| Engagement rate | 16.57% |
+| Active users | 2,716 |
+| Sessions | 2,793 |
+| Page views | 3,142 |
+| Engagement rate | 16.68% |
 | Avg session (s) | 25 |
 
 ### Top pages (by page views, last 7d)
 | Page | Views | Users |
 | --- | --- | --- |
-| / | 79 | 71 |
+| / | 81 | 73 |
 | /drummers | 49 | 13 |
 | /drummer/gavin-harrison/cymbals | 16 | 16 |
-| /articles/iowa-drum-setup | 14 | 4 |
+| /articles/iowa-drum-setup | 15 | 4 |
 | /articles/double-bass-drumming-for-metal | 12 | 12 |
+| /drummer/ben-koller | 12 | 8 |
 | /articles/and-justice-for-all-drum-setup | 11 | 8 |
-| /drummer/ben-koller | 11 | 7 |
-| /articles/nick-menza-drum-setup | 9 | 8 |
+| /articles/nick-menza-drum-setup | 10 | 9 |
 | /articles/black-album-drum-setup | 8 | 8 |
 | /articles/black-sabbath-drum-setup | 8 | 7 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 2,329 | 2,328 |
-| Organic Search | 421 | 355 |
-| Unassigned | 76 | 74 |
+| Direct | 2,343 | 2,344 |
+| Organic Search | 429 | 360 |
+| Unassigned | 78 | 76 |
 | AI Assistant | 5 | 5 |
 | Referral | 1 | 1 |
 
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 1,923 | 1,926 |
-| United States | 495 | 468 |
-| United Kingdom | 41 | 34 |
+| Singapore | 1,931 | 1,936 |
+| United States | 497 | 470 |
+| United Kingdom | 42 | 35 |
+| Germany | 30 | 26 |
 | France | 29 | 28 |
-| Germany | 29 | 26 |
 | Canada | 19 | 12 |
-| Brazil | 16 | 16 |
-| Denmark | 16 | 5 |
+| Brazil | 17 | 17 |
+| Denmark | 17 | 5 |
 | Australia | 15 | 14 |
 | Italy | 15 | 12 |
 

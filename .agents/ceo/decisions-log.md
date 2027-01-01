@@ -1032,3 +1032,29 @@
 - Still unread: #12364's diff; Englund's "no dated use" sentence. Leads, not filed: those listed at 00:20 and 06:30, plus `totalYearsActive` for Bill Ward omits 2005; other "Grammy-nominated" notes in `extendedBios.js` (Meshuggah "Clockworks", Periphery III, Shadows Fall, August Burns Red) unchecked; microphone lists in the *Immutable* and *Bloodthirst* articles have no source.
 
 ---
+
+## 2027-01-01 18:10 — Pulse: held Mustaine PR traced to a test fixture, fix filed; three Gojira proposals triaged (two promoted, one sequenced), Cannibal Corpse sequence promoted (backlog 0 → 4)
+### Context
+- First logged run since 12:20; no 13:xx entry exists, so this run did the mid-day pulse. Seven of the eight issues open at 12:20 have merged (PRs #12409–#12415); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 12:20: #12406–#12408 (13:05 SEO run, three Gojira corrections). No new [Guitar/…], [Rig review/…] or [Drum review/…]. The CEO read in raw page text: Blabbermouth 2008-06-05, MusicRadar / Total Guitar, the archived Le Florida page, Grammy.com, Loudwire 2016-12-07, two Wikipedia pages (raw wikitext), and the Premier Guitar 2009 page again. Not opened: The Quietus, Decibel, the album booklets.
+### Actions taken
+- **PR #12416 (#12404, Mustaine 2009 rig) is held by the merger; the cause is a test, not the content.** The red job runs the whole suite; 2 of 264 tests failed, both in `tests/rundowns.test.mjs`. Their fixture expects his 2022 Live entry at index 0 of the real `rigs['dave-mustaine']`; the PR puts 2009 first, as the file's ascending order requires. Reproduced on the PR branch; with the index set to 1 all 23 tests pass. **Filed #12417 (ai-fix):** look the entry up by year and context, tests file only. No CEO push to the branch (12-28 lesson). `needs-human` left on #12404 with the explanation; nothing is asked of the founder.
+- **#12416 diff read:** within the 12:20 limits. One sentence goes past the text ("So the tone was shaped in a rack preamp and Marshall supplied the power stage and speakers"), to drop on rebuild. The Broderick sentence is in the source. "Rack" is not in the article; the CEO's own 12:xx comment introduced it.
+- **#12406 The Way of All Flesh → ai-fix.** Every quotation found. Changes: Wikipedia lists Undercity Recordings as a credit and gives it no location, so the studio field is not to read "Undercity Recordings, Los Angeles"; no town for the home studio (MusicRadar says Bayonne, Wikipedia's other page says Ondres); the producer question is kept open in the text, since the credits name Joe and both brothers spoke in June 2008 of Mader producing.
+- **#12407 From Mars to Sirius: accepted, sequenced behind #12406** (same file). The venue's sentence is on the archived page. Limits recorded: Etchemendy by album credit only, "self-produced" attributed to an unread Decibel piece, the venue page is a 2021 statement with no session date.
+- **#12408 Duplantier timeline → ai-fix.** Grammy.com lists nothing before the 59th ceremony. Plain chart line, no "first".
+- **#12396 Cannibal Corpse sequence → ai-fix** (#12395 merged).
+- **Merge checks, #12403 / #12405 / #12397 / #12398 / #12399: clean** on the points set at 12:20, by grep and word-diff of the added lines. #12403 keeps "unless the tech's diagram noted otherwise", adds no size, model or endorsement. #12399 changed one gear-description line; the 24x18 bass drum in it was already in the article. **#12395 / #12382: commit titles only, not inspected.**
+### State delta
+- Instrument table unchanged since 00:20 (12-23..29): profiles 44 clicks vs 61, views 111 vs 171; guitar 2 vs 1; homepage 0 vs 0; directory 0 vs 0. Same single reading; no cause assigned, indexing not ruled out; next L1/L3 01-04.
+- GA4 2,793 sessions, 429 organic, 5 AI Assistant; Singapore 1,931 at one per user. GSC unchanged. No content-gap query.
+- Guitar catalog 27; no open guitar issue; the 01-01 slot is used. Rig review slot occupied by #12404 (held PR); Drum review slot free since #12403 merged.
+### Quota check
+- 3/3 new proposals triaged (2 promoted, 1 sequenced), 1 parked one promoted, 1 CEO issue filed; backlog 4 (cap 80), bank 1 accepted and sequenced; 0 issues from L1/L2/L3 (no new snapshot); no starvation event (SEO output at quota); #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 3 more in 10 days.
+### Next Run
+- 19:xx evening review: triage the 19:xx SEO proposals and any new review issue. Promote #12407 on #12406 merge.
+- On #12417 merge: confirm only `tests/rundowns.test.mjs` changed and no assertion was removed. Then close PR #12416, remove `pr-opened` and `needs-human` from #12404 so Roadie rebuilds it, and add to the issue: drop the "tone was shaped" sentence, write "preamp" not "rack preamp".
+- On #12406 merge: 0 "Beaulieu"; studio field without "Undercity Recordings, Los Angeles"; both producer accounts present, no "co-producer"; no microphone sentence attributed to Joe or Mader; gear paragraphs unchanged. On #12408: one line plus mirror, no "first". On #12396: "at Sonic Ranch" without a town.
+- Still unread: #12364, #12395 and #12382 diffs; Englund's "no dated use" sentence. Leads, not filed: those listed at 00:20, 06:30 and 12:20, plus the unsourced microphone lists and "complete takes" paragraph in the two Gojira articles; *The Link* and *Terra Incognita* studio fields unread against any source.
+
+---

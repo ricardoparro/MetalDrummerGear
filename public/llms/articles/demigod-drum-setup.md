@@ -12,7 +12,7 @@
 
 ## Overview
 
-*Demigod* (2004) is Behemoth's seventh studio album and the record that transformed the Polish band from a respected underground act into an internationally recognized force in extreme metal. Released through Avantgarde Music and Metal Blade Records, *Demigod* was Behemoth's commercial breakthrough — reaching #16 on the Billboard Heatseekers chart, their first US chart entry — and the album that cemented the 'blackened death metal' designation that would define them worldwide. Recorded at Hendrix Studios in Poland in May and June 2004, the album documents Behemoth at the precise moment their art and ambition converged at full force.
+*Demigod* (2004) is Behemoth's seventh studio album and the record that transformed the Polish band from a respected underground act into an internationally recognized force in extreme metal. Released through Avantgarde Music and Metal Blade Records, *Demigod* was Behemoth's commercial breakthrough — reaching #16 on the Billboard Heatseekers chart, their first US chart entry — and the album that cemented the 'blackened death metal' designation that would define them worldwide. Recorded at Hendrix Studios in Poland, beginning in May 2004, the album documents Behemoth at the precise moment their art and ambition converged at full force.
 
 At the kit was Inferno — Zbigniew Robert Promiński — delivering what is widely cited as his definitive studio recording. Having navigated the transitional arc from raw black metal on *Satanica* (1999) through the symphonic experiments of *Thelema.6* (2000) and *Zos Kia Cultus* (2002), Inferno arrived at *Demigod* as a fully realized extreme metal drummer. His blast beats at 240+ BPM were among the fastest documented on a major-label extreme metal release at the time. The precision, velocity, and compositional intelligence of his performance across tracks like 'Conquer All', 'Sculpting the Throne ov Seth', and the title track 'Demigod' set a benchmark that the genre has measured against ever since.
 
@@ -70,7 +70,7 @@ Understanding *Demigod* is essential context for the arc of Behemoth's catalog. 
 - Inferno's first album with Pearl Masters BRX (maple/birch hybrid) shells
 - Paiste Signature Dark Energy cymbals — the cymbal voice of the Demigod era
 - 240+ BPM blast beats — among the fastest on a major-label extreme metal release at the time
-- Recorded at Hendrix Studios, Poland (May–June 2004); mixed by Daniel Bergstrand
+- Recorded at Hendrix Studios, Poland, beginning in May 2004; mixed by Daniel Bergstrand
 - Arc position: Zos Kia Cultus (2002) → Demigod (2004) → The Apostasy (2007) → Evangelion (shipped)
 - Pearl Masters BRX — maple/birch hybrid: attack clarity of birch with warmth of maple outer plies
 - First Behemoth album with this Pearl Masters BRX configuration for Inferno
@@ -99,7 +99,7 @@ A: Demigod (2004) is Behemoth's commercial breakthrough — their first album to
 
 **Q: Where was Demigod recorded and how did it affect the drum sound?**
 
-A: Demigod was recorded at Hendrix Studios in Poland in May and June 2004. Nergal produced the album, and it was mixed by Daniel Bergstrand. The production on Demigod represented a refinement over earlier Behemoth recordings, with the drum sound embedded precisely within the arrangement rather than sitting separately above it. This production approach contributed directly to the album's impact and its influence on subsequent extreme metal production.
+A: Demigod was recorded at Hendrix Studios in Poland, beginning in May 2004. Nergal produced the album, and it was mixed by Daniel Bergstrand. The production on Demigod represented a refinement over earlier Behemoth recordings, with the drum sound embedded precisely within the arrangement rather than sitting separately above it. This production approach contributed directly to the album's impact and its influence on subsequent extreme metal production.
 
 ## Related Articles
 

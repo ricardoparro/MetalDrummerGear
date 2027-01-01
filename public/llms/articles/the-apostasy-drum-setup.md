@@ -7,8 +7,8 @@
 **Band / Album:** Behemoth — *The Apostasy* (2007)
 **Genre:** Blackened Death Metal
 **Label:** Metal Blade Records / Regain Records
-**Studio:** Hertz Studio, Białystok, Poland
-**Producer:** Behemoth / Wojtek & Sławek Wiesławski
+**Studio:** Radio Gdańsk, Gdańsk, Poland
+**Producer:** Nergal and Arkadiusz "Malta" Malczewski; mixed by Daniel Bergstrand
 
 ## Overview
 
@@ -16,7 +16,7 @@ When Behemoth released *The Apostasy* in August 2007, the band was operating at 
 
 For Inferno — Zbigniew Robert Promiński — *The Apostasy* represents the performance that bridges his career-defining work on *Demigod* (2004) and the technically ferocious *Evangelion* (2009). The three albums form Behemoth's most intense consecutive run of blackened death metal, and *The Apostasy* is the essential middle chapter: refining the approach established on *Demigod* while pointing directly toward the suffocating density of *Evangelion* and the artistic culmination of *The Satanist* (2014).
 
-Nergal and Inferno entered Hertz Studio in Białystok, Poland — their established recording home with engineers Wojtek and Sławek Wiesławski — to create an album with a production vision that was bolder and more grandiose than anything they had attempted before. The result was a drum sound that critics and fans immediately recognized as a career peak: massive tympani-enhanced recordings that gave Inferno's blast beats a war-metal orchestral weight, paired with the surgical precision that made *Demigod* his reputation-making performance.
+Behemoth entered Radio Gdańsk in their hometown of Gdańsk, Poland in December 2006 — with Nergal and longtime sound engineer Arkadiusz "Malta" Malczewski in the producer's chair — to create an album with a production vision that was bolder and more grandiose than anything they had attempted before. The result was a drum sound that critics and fans immediately recognized as a career peak: massive tympani-enhanced recordings that gave Inferno's blast beats a war-metal orchestral weight, paired with the surgical precision that made *Demigod* his reputation-making performance.
 
 "At the Left Hand ov God," the album's most enduring track and its most-streamed song from this era, encapsulates everything *The Apostasy* achieved: Inferno's blast beats driving a compositional structure that balanced extremity with melody, brutality with architecture. This article breaks down every piece of gear he used to create that sound.
 
@@ -33,17 +33,17 @@ Nergal and Inferno entered Hertz Studio in Białystok, Poland — their establis
 
 For *The Apostasy*, Inferno continued with the Pearl Masters BRX configuration that had been central to his *Demigod* (2004) sessions — the maple/birch hybrid shell construction that gave Behemoth's breakthrough album its combination of attack precision and tonal depth. Three years after *Demigod*, this kit remained the right instrument for the job: the birch core's focused attack transient maintained the clarity that extreme blast beat performance demands, while the maple outer plies delivered the warmth and body appropriate to *The Apostasy*'s grandiose production ambitions.
 
-The double 22" x 18" bass drum configuration was non-negotiable. Two independent kick drums — each mechanically isolated from the other — gave Inferno the independent control that sustained blast beat performance at 200–240 BPM requires. The Hertz Studio recording environment, shaped by Wojtek and Sławek Wiesławski, was ideal for capturing the dual kick's physical impact: each drum was close-miked individually, preserving the independence of Inferno's footwork rather than blending the two drums into an indistinct mass.
+The double 22" x 18" bass drum configuration was non-negotiable. Two independent kick drums — each mechanically isolated from the other — gave Inferno the independent control that sustained blast beat performance at 200–240 BPM requires.
 
 The focused tom configuration — two rack toms and a single large floor tom — kept the kit compact and efficient. *The Apostasy* is not an album of elaborate tom orchestration; its rhythmic identity is built on the interplay between Inferno's relentless blast beat architecture and the album's tympani-enhanced production layer. The tighter setup eliminated unnecessary transitions and kept the kit mass concentrated for the album's forward-driving momentum.
 
-One of *The Apostasy*'s most distinctive production decisions was the incorporation of orchestral tympani into the drum recording. The Wiesławski brothers worked with Nergal and Inferno to layer real tympani beneath key passages — adding a cavernous, war-metal resonance to sections of the album that elevated the drum sound beyond what a standard kit could achieve in isolation. This is audible throughout the record, most prominently on "At the Left Hand ov God" and the album's most intense blast sections.
+One of *The Apostasy*'s most distinctive production decisions was the incorporation of orchestral tympani into the drum recording. Real tympani were layered beneath key passages — adding a cavernous, war-metal resonance to sections of the album that elevated the drum sound beyond what a standard kit could achieve in isolation. This is audible throughout the record, most prominently on "At the Left Hand ov God" and the album's most intense blast sections.
 
 ### Pearl Free-Floating: Articulation Through the Wall
 
 The snare drum on *The Apostasy* needed to cut through one of the densest, most grandiose production environments Behemoth had yet created. At 200–240 BPM blast beat tempos across extended passages, the snare is the rhythmic anchor that must project with absolute clarity through down-tuned guitars, orchestral tympani, and the massive low-end architecture of Inferno's dual kick setup.
 
-The Pearl Free-Floating snare — 14" x 6.5", brass shell — delivered on that requirement. Pearl's Free-Floating mounting system suspends the shell entirely from the stand, eliminating the lug-contact resonance interference that affects conventional snare designs. In the studio environment at Hertz, this isolation allowed the shell's natural voice to fully develop: a bright, focused crack from the brass shell with fast decay that spoke clearly through every blast passage.
+The Pearl Free-Floating snare — 14" x 6.5", brass shell — delivered on that requirement. Pearl's Free-Floating mounting system suspends the shell entirely from the stand, eliminating the lug-contact resonance interference that affects conventional snare designs. In the studio, this isolation allowed the shell's natural voice to fully develop: a bright, focused crack from the brass shell with fast decay that spoke clearly through every blast passage.
 
 At 6.5" depth, the drum balanced the death metal authority that *The Apostasy*'s heaviest moments demanded with the response speed necessary at extreme blast tempos. The brass shell added focused brightness — essential for presence through the album's orchestral production layer — while the Free-Floating system's isolation produced the tonal complexity that set this snare apart from more conventional choices.
 
@@ -63,7 +63,7 @@ The 18" China cymbal provided structural punctuation across the album's composit
 
 *The Apostasy* is the essential missing chapter in Behemoth's most celebrated creative run. Between *Demigod*'s international breakthrough (2004) and *Evangelion*'s suffocating technical density (2009) sits an album that refined the approach of the former and directly enabled the latter — the production ambition expanded, the tympani enhancement introduced, and Inferno's performance elevated to a level that positioned him as unambiguously one of extreme metal's most accomplished drummers.
 
-For Inferno, *The Apostasy* represented a decisive step beyond the *Demigod* blueprint. The Pearl Masters BRX kit he had used on *Demigod* remained his instrument of record, but the recording context had changed: more orchestral in ambition, bolder in production scale, with the Wiesławski brothers at Hertz Studio reaching beyond the standard extreme metal toolkit to incorporate real tympani into the drum sound. The result is an album that sounds physically massive in a way that *Demigod* — for all its impact — does not.
+For Inferno, *The Apostasy* represented a decisive step beyond the *Demigod* blueprint. The Pearl Masters BRX kit he had used on *Demigod* remained his instrument of record, but the recording context had changed: more orchestral in ambition, bolder in production scale, reaching beyond the standard extreme metal toolkit to incorporate real tympani into the drum sound. The result is an album that sounds physically massive in a way that *Demigod* — for all its impact — does not.
 
 "At the Left Hand ov God" is the permanent document of what Inferno and Nergal achieved on this record. The track is Behemoth at a specific inflection point: extreme enough to satisfy the blackened death metal underground, melodic enough to reach beyond it, and produced with enough grandeur to announce that this band had ambitions that exceeded genre boundaries. It remains the most-streamed Behemoth track from this era — a testament to the enduring quality of the performance.
 
@@ -74,7 +74,7 @@ For the albums that frame this one, see the [Demigod drum setup](/articles/demig
 
 ## Key Facts
 
-- Recorded at Hertz Studio, Białystok — Behemoth's established studio home with the Wiesławski brothers
+- Recorded at Radio Gdańsk, Gdańsk, Poland; produced by Nergal and Arkadiusz "Malta" Malczewski, mixed by Daniel Bergstrand
 - Pearl Masters BRX — Inferno's studio kit continuing from the Demigod breakthrough era
 - Orchestral tympani incorporated to enhance the album's massive, war-metal drum presence
 - First Behemoth album to chart on the US Billboard 200 (debut at #185)
@@ -84,7 +84,7 @@ For the albums that frame this one, see the [Demigod drum setup](/articles/demig
 - Focused tom configuration: two rack toms, one floor tom for efficiency
 - Double 22" x 18" bass drums for independent control at extreme tempos
 - Orchestral tympani incorporated into recording — key production differentiator
-- Engineered by Wojtek and Sławek Wiesławski at Hertz Studio
+- Produced by Nergal and Arkadiusz "Malta" Malczewski at Radio Gdańsk
 - Estimated kit value: $3,000–4,500 (Pearl Masters BRX, mid-2000s professional configuration)
 - Estimated snare value: $600–900 (Pearl Free-Floating brass snare)
 
@@ -92,11 +92,11 @@ For the albums that frame this one, see the [Demigod drum setup](/articles/demig
 
 **Q: What drum kit did Inferno use to record The Apostasy?**
 
-A: For The Apostasy (2007) sessions at Hertz Studio in Białystok, Poland, Inferno used a Pearl Masters BRX kit — the same maple/birch hybrid shell configuration central to his Demigod (2004) sessions. The Masters BRX construction combines maple outer and inner plies with a birch core for focused attack clarity at extreme blast beat tempos alongside the warmth appropriate to The Apostasy's grandiose production. He also incorporated orchestral tympani into key passages of the recording, enhancing the album's characteristic massive drum sound. The Apostasy sessions preceded the Pearl Reference Series configuration Inferno would use for Evangelion (2009).
+A: For The Apostasy (2007) sessions at Radio Gdańsk in Gdańsk, Poland, Inferno used a Pearl Masters BRX kit — the same maple/birch hybrid shell configuration central to his Demigod (2004) sessions. The Masters BRX construction combines maple outer and inner plies with a birch core for focused attack clarity at extreme blast beat tempos alongside the warmth appropriate to The Apostasy's grandiose production. He also incorporated orchestral tympani into key passages of the recording, enhancing the album's characteristic massive drum sound. The Apostasy sessions preceded the Pearl Reference Series configuration Inferno would use for Evangelion (2009).
 
 **Q: What is special about The Apostasy drum sound?**
 
-A: The Apostasy's drum sound is distinguished by the incorporation of real orchestral tympani into the studio recording — layered beneath Inferno's Pearl Masters BRX kit passages to add a cavernous, war-metal resonance that gave the album its massive low-end character. This acoustic enhancement, engineered by Wojtek and Sławek Wiesławski at Hertz Studio, set the album's production apart from Demigod (2004) and pointed directly toward the grand sonic ambitions of Evangelion (2009) and The Satanist (2014). The tympani layer is most prominent on 'At the Left Hand ov God.' For the full story of Inferno's gear across Behemoth's catalog, see the [Inferno drummer profile](/drummer/inferno).
+A: The Apostasy's drum sound is distinguished by the incorporation of real orchestral tympani into the studio recording — layered beneath Inferno's Pearl Masters BRX kit passages to add a cavernous, war-metal resonance that gave the album its massive low-end character. This acoustic enhancement set the album's production apart from Demigod (2004) and pointed directly toward the grand sonic ambitions of Evangelion (2009) and The Satanist (2014). The tympani layer is most prominent on 'At the Left Hand ov God.' For the full story of Inferno's gear across Behemoth's catalog, see the [Inferno drummer profile](/drummer/inferno).
 
 **Q: Where does The Apostasy fit in Behemoth's discography?**
 
@@ -127,4 +127,4 @@ A: "At the Left Hand ov God" is the most-streamed Behemoth track from the blacke
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

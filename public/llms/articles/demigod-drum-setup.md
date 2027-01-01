@@ -7,18 +7,18 @@
 **Band / Album:** Behemoth — *Demigod* (2004)
 **Genre:** Blackened Death Metal
 **Label:** Avantgarde Music / Metal Blade Records
-**Studio:** Hertz Studio, Białystok, Poland
-**Producer:** Behemoth
+**Studio:** Hendrix Studios, Poland
+**Producer:** Nergal; mixed by Daniel Bergstrand
 
 ## Overview
 
-*Demigod* (2004) is Behemoth's seventh studio album and the record that transformed the Polish band from a respected underground act into an internationally recognized force in extreme metal. Released through Avantgarde Music and Metal Blade Records, *Demigod* was Behemoth's commercial breakthrough — reaching #16 on the Billboard Heatseekers chart, their first US chart entry — and the album that cemented the 'blackened death metal' designation that would define them worldwide. Recorded at Hertz Studio in Białystok, Poland, the album documents Behemoth at the precise moment their art and ambition converged at full force.
+*Demigod* (2004) is Behemoth's seventh studio album and the record that transformed the Polish band from a respected underground act into an internationally recognized force in extreme metal. Released through Avantgarde Music and Metal Blade Records, *Demigod* was Behemoth's commercial breakthrough — reaching #16 on the Billboard Heatseekers chart, their first US chart entry — and the album that cemented the 'blackened death metal' designation that would define them worldwide. Recorded at Hendrix Studios in Poland in May and June 2004, the album documents Behemoth at the precise moment their art and ambition converged at full force.
 
 At the kit was Inferno — Zbigniew Robert Promiński — delivering what is widely cited as his definitive studio recording. Having navigated the transitional arc from raw black metal on *Satanica* (1999) through the symphonic experiments of *Thelema.6* (2000) and *Zos Kia Cultus* (2002), Inferno arrived at *Demigod* as a fully realized extreme metal drummer. His blast beats at 240+ BPM were among the fastest documented on a major-label extreme metal release at the time. The precision, velocity, and compositional intelligence of his performance across tracks like 'Conquer All', 'Sculpting the Throne ov Seth', and the title track 'Demigod' set a benchmark that the genre has measured against ever since.
 
 *Demigod* also marked Inferno's first album after switching to the Pearl Masters BRX shell configuration — Pearl's hybrid maple/birch construction that became his studio instrument of record through this critical era. Combined with Paiste Signature Dark Energy cymbals and the Pearl Eliminator double pedal, the setup Inferno deployed on *Demigod* represents a gear inflection point: the equipment choices that matched the technical leap of his playing and the creative ambition of the record.
 
-This article breaks down the complete Pearl Masters BRX configuration, the Paiste Signature Dark Energy cymbal array, and the recording context at Hertz Studio that shaped the drum sound which defined Behemoth's breakthrough moment.
+This article breaks down the complete Pearl Masters BRX configuration, the Paiste Signature Dark Energy cymbal array, and the recording context of Behemoth's breakthrough moment.
 
 ## Gear Breakdown
 
@@ -30,7 +30,7 @@ This article breaks down the complete Pearl Masters BRX configuration, the Paist
 
 ### Inferno's Pearl Masters BRX: The Demigod Configuration
 
-The Pearl Masters BRX kit Inferno used on *Demigod* represented a meaningful departure from the all-maple Pearl Masters Premium construction of the preceding *Zos Kia Cultus* era. Pearl's Masters BRX combines a maple outer ply and inner ply with a birch core — the hybrid construction produces a drum with the warmth and fundamental depth of maple alongside the attack transient and focused projection of birch. For extreme metal recording at the tempos *Demigod* demands, this tonal profile was precisely suited: the maple character gave the kit body in the Hertz Studio capture, while the birch attack ensured each stroke registered with clarity at 240+ BPM blast speeds.
+The Pearl Masters BRX kit Inferno used on *Demigod* represented a meaningful departure from the all-maple Pearl Masters Premium construction of the preceding *Zos Kia Cultus* era. Pearl's Masters BRX combines a maple outer ply and inner ply with a birch core — the hybrid construction produces a drum with the warmth and fundamental depth of maple alongside the attack transient and focused projection of birch. For extreme metal recording at the tempos *Demigod* demands, this tonal profile was precisely suited: the maple character gave the kit body, while the birch attack ensured each stroke registered with clarity at 240+ BPM blast speeds.
 
 The standard metal configuration — double 22" x 18" bass drums, 10" and 13" rack toms, and a single 16" floor tom — was deliberate in its economy. The bass drum pair gave Inferno independent mechanical control on each foot, essential for the alternating double-bass passages that power tracks like 'Conquer All' and 'Prometherion'. Two independent kick shells, rather than a double pedal on a single drum, allowed each foot to maintain distinct tuning and response characteristics — an advantage at the extreme speeds *Demigod* required.
 
@@ -40,9 +40,9 @@ The lean tom complement — 10", 13", 16" — kept the configuration focused and
 
 The snare performance on *Demigod* is one of the most studied in extreme metal: sustaining articulate, cutting strokes at 240+ BPM across sustained blast passages while maintaining the authority to project through dense, down-tuned guitar arrangements. Inferno's Pearl Free-Floating snare was engineered for precisely this challenge.
 
-Pearl's Free-Floating mounting system isolates the shell from the stand contact entirely — the drum is suspended rather than clamped, allowing the shell's natural resonance to develop without interference from mounting hardware. In a studio recording context like Hertz Studio, this isolation produces a fuller, more complex tone than standard lug-mounted designs. The 14" x 6.5" brass shell added the focused brightness and fast decay essential for blast beat clarity, while the 6.5" depth provided enough body to avoid sounding thin in the album's mix.
+Pearl's Free-Floating mounting system isolates the shell from the stand contact entirely — the drum is suspended rather than clamped, allowing the shell's natural resonance to develop without interference from mounting hardware. In a studio recording context, this isolation produces a fuller, more complex tone than standard lug-mounted designs. The 14" x 6.5" brass shell added the focused brightness and fast decay essential for blast beat clarity, while the 6.5" depth provided enough body to avoid sounding thin in the album's mix.
 
-Tuned to high tension for the *Demigod* sessions, the snare spoke with absolute authority through every blast section. The Hertz Studio engineers captured a snare sound that became a reference point for extreme metal production: tight, immediate, and unmistakably powerful. The Pearl Free-Floating's combination of shell isolation and brass construction delivered the attack transient the album demanded — each hit registering as a discrete, precisely timed event even at the album's most extreme velocities.
+Tuned to high tension for the *Demigod* sessions, the snare spoke with absolute authority through every blast section. The result was a snare sound that became a reference point for extreme metal production: tight, immediate, and unmistakably powerful. The Pearl Free-Floating's combination of shell isolation and brass construction delivered the attack transient the album demanded — each hit registering as a discrete, precisely timed event even at the album's most extreme velocities.
 
 The 6.5" depth also gave the drum a more commanding fundamental than the shallower snares common in black metal — an appropriate choice for *Demigod*'s death metal-forward identity, where the snare needed to anchor the kit's authority as much as maintain its speed.
 
@@ -70,13 +70,12 @@ Understanding *Demigod* is essential context for the arc of Behemoth's catalog. 
 - Inferno's first album with Pearl Masters BRX (maple/birch hybrid) shells
 - Paiste Signature Dark Energy cymbals — the cymbal voice of the Demigod era
 - 240+ BPM blast beats — among the fastest on a major-label extreme metal release at the time
-- Recorded at Hertz Studio, Białystok — Behemoth's established studio home
+- Recorded at Hendrix Studios, Poland (May–June 2004); mixed by Daniel Bergstrand
 - Arc position: Zos Kia Cultus (2002) → Demigod (2004) → The Apostasy (2007) → Evangelion (shipped)
 - Pearl Masters BRX — maple/birch hybrid: attack clarity of birch with warmth of maple outer plies
 - First Behemoth album with this Pearl Masters BRX configuration for Inferno
 - Double 22" x 18" kick drums — independent mechanical control at blast tempos
 - Lean 10"/13"/16" tom spread — compositional economy matching Demigod's riff-forward arrangements
-- Hertz Studio capture shaped the perceived attack profile of the BRX construction
 - Estimated kit value: $2,800–4,200 (Pearl Masters BRX professional configuration, 2004 era)
 - Estimated snare value: $500–700 (Pearl Free-Floating brass snare, 2004 era)
 
@@ -100,7 +99,7 @@ A: Demigod (2004) is Behemoth's commercial breakthrough — their first album to
 
 **Q: Where was Demigod recorded and how did it affect the drum sound?**
 
-A: Demigod was recorded at Hertz Studio in Białystok, Poland — the studio that became Behemoth's long-time recording home. The Hertz Studio environment shaped the Pearl Masters BRX drum sound significantly: the studio's capture approach produced a dense, authoritative kick attack and a snare presence that cut clearly through the album's down-tuned guitar density. The production on Demigod represented a refinement over earlier Behemoth recordings, with the drum sound embedded precisely within the arrangement rather than sitting separately above it. This production approach contributed directly to the album's impact and its influence on subsequent extreme metal production.
+A: Demigod was recorded at Hendrix Studios in Poland in May and June 2004. Nergal produced the album, and it was mixed by Daniel Bergstrand. The production on Demigod represented a refinement over earlier Behemoth recordings, with the drum sound embedded precisely within the arrangement rather than sitting separately above it. This production approach contributed directly to the album's impact and its influence on subsequent extreme metal production.
 
 ## Related Articles
 
@@ -120,4 +119,4 @@ A: Demigod was recorded at Hertz Studio in Białystok, Poland — the studio tha
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-29 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

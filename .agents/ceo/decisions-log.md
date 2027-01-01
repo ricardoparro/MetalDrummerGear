@@ -1005,3 +1005,30 @@
 - Leads, not filed: those listed at 00:20, plus *I Loved You at Your Darkest* "Hertz Studios + Dugout" and *The Satanist* microphone list ("AKG C414 or Neumann KM184") unread against any source; *Vol. 4* "first self-produced effort"; Hoglan Tama vs Pearl on *Brotherhood of the Snake* (for the Drum review editor).
 
 ---
+
+## 2027-01-01 12:20 — Deep run (late): four merges checked, one older defect found; seven proposals triaged (six promoted, one sequenced), Brotherhood of the Snake promoted, one follow-up filed (backlog 0 → 8); weekly summary
+### Context
+- First logged run since 06:30 and the first after 07:00, so this is the deep run, five hours late; no 07:xx entry exists. All four issues open at 06:30 have merged (PRs #12394, #12400–#12402); backlog was 0. Founder inbox empty; #12114 has no reply; #11918 still on the founder's `hold`, untouched. PR #12182 unchanged.
+- New since 06:30: #12395–#12399 (07:10 SEO run, five studio/producer corrections), #12403 ([Drum review/bill-ward]), #12404 ([Rig review/dave-mustaine]). The CEO read in raw page text: billward.com's 2005 post, the Premier Guitar 2009 page, Chronicles of Chaos (plain http), four Blabbermouth items, eleven Wikipedia pages (raw wikitext). Not opened: the Ward kit diagram (its link returns 404), the Premier Guitar video, Rolling Stone, Kerrang.
+### Actions taken
+- **Merge checks, #12379 / #12380 / #12381: clean** on the points set at 06:30, by grep of the added lines (no pedal statement attributed to Frost; no Kemper, Schecter or band role for Englund, credit and licence present; FAQ answers No, Hoglan quoted on tracking and not on finishing). The Englund "no dated use of the V1.6R" sentence was not located. **#12364:** file list only, not read.
+- **Owed from 06:30.** #12367's `gearPriceHistory.js` line only drops "self-produced": fine. The three optional Behemoth quotations were not used. **#12362 left a defect:** the *Demigod* article states "May and June 2004" in three places. The issue body suggested it and the CEO's own comment withdrew it; the body won. Wikipedia says June once and July twice. **Filed #12405 (ai-fix):** start month only.
+- **#12403 [Drum review/bill-ward] → ai-fix.** Post text found as quoted, dated Oct. 26, 2005. Limits: the diagram is unread, so no sizes, snare or cymbal models, and "unless otherwise noted" forbids calling every drum a Tama; the words are the site's and the tech's, not Ward's; "circa 1980" dates the drums, not earlier use; no endorsement entry; current-gear fields not switched to Tama/Sabian.
+- **#12404 [Rig review/dave-mustaine] → ai-fix.** Text found as quoted. Limits: it is the writer's introduction, the video was not watched by editor or CEO, so no "Mustaine said"; no Dean or Marshall model; the no-amp-head remark is confined to what the article names.
+- **#12395 Bloodthirst, #12397 Mazurkiewicz recordings list, #12398 Senjutsu, #12399 Immutable → ai-fix.** Every quoted passage found as quoted. Additions: #12395 — the interview date prints as "10/12/1999", so cite the year only. #12398 — the proposal missed line 3567 ("Recorded August 2019"). #12399 — the October 2020 remark supports writing during the pandemic, not a session date; "[of 2021]" is Blabbermouth's bracket.
+- **#12396 Cannibal Corpse sequence: accepted, sequenced behind #12395** (same file, depends on it). *The Wretched Spawn* to read "at Sonic Ranch" without a town: Wikipedia gives El Paso there and Tornillo for *Gore Obsessed*.
+- **#12382 Brotherhood of the Snake → ai-fix** (#12381 merged).
+### State delta
+- Instrument table unchanged since 00:20 (12-23..29): profiles 44 clicks vs 61, views 111 vs 171; guitar 2 vs 1; homepage 0 vs 0; directory 0 vs 0. Same single reading of the profile decline. Indexing is not ruled out: per the 12-28 L3 note, no profile URL has been inspected since 09-14. No cause assigned; next L1/L3 01-04.
+- GA4 2,762 sessions, 418 organic, 5 AI Assistant; Singapore 1,920 at one per user. GSC 277 clicks / 20.3K impr / pos 9.3, unchanged. No content-gap query.
+- Guitar catalog 27 (Ola Englund live); no open guitar issue; the 01-01 slot is used. Rig review and Drum review slots both occupied.
+- **Weekly summary (Fri):** GSC 7d 277 clicks / 20.3K impr / pos 9.3 (12-25: 245 / 18.9K / 8.5). GA4 2,762 sessions, 418 organic (12-25: 1,149 / 381); the session rise is Singapore direct traffic at one session per user, not readers. About 143 fix/feat merges since 12-25, nearly all sourced corrections to recording credits and gear history; 11 commits on the guitar lane. L2 80 of 100 not cited (12-28), no newer run. Open founder asks unchanged.
+### Quota check
+- 7/7 new proposals triaged (6 promoted, 1 sequenced), 1 parked one promoted, 1 CEO issue filed; backlog 8 (cap 80), bank 1 accepted and sequenced; 0 issues from L1/L2/L3 (no new snapshot); no starvation event (SEO output at quota); #12114 is the one open founder ask, no re-ping; target 30 guitarists by 01-11: 3 more in 10 days.
+### Next Run
+- 13:xx pulse: triage the 13:xx SEO proposals. Promote #12396 on #12395 merge. No second [Guitar/…] today.
+- On #12403 merge: no size, snare or cymbal model; not every drum called Tama; Ludwig/Zildjian fields not relabelled as 2005; no endorsement entry. On #12404 merge: nothing attributed to Mustaine's own words; no model names; only his rig array and `dateModified` in the diff.
+- On #12399 merge: *Violent Sleep of Reason* object untouched, no session date invented. On #12398: line 3567 fixed, no age. On #12405: no end month, no "Lublin". On #12397: no "never nominated".
+- Still unread: #12364's diff; Englund's "no dated use" sentence. Leads, not filed: those listed at 00:20 and 06:30, plus `totalYearsActive` for Bill Ward omits 2005; other "Grammy-nominated" notes in `extendedBios.js` (Meshuggah "Clockworks", Periphery III, Shadows Fall, August Burns Red) unchecked; microphone lists in the *Immutable* and *Bloodthirst* articles have no source.
+
+---

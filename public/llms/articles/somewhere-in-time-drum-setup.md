@@ -7,16 +7,16 @@
 **Band / Album:** Iron Maiden — *Somewhere in Time* (1986)
 **Genre:** Heavy Metal / NWOBHM
 **Label:** EMI
-**Studio:** Wisseloord Studios, Hilversum, Netherlands
+**Studio:** Compass Point Studios, Nassau, Bahamas / Wisseloord Studios, Hilversum, Netherlands
 **Producer:** Martin Birch
 
 ## Overview
 
 Released on September 29, 1986, Somewhere in Time marked a bold departure for Iron Maiden — and a unique chapter in Nicko McBrain's gear history. The album arrived two years after Powerslave, following the mammoth World Slavery Tour, and it brought something unprecedented to the band's sound: synthesizers, guitar synthesizers, and — for the first time in Nicko's career — electronic drum pads integrated into his setup.
 
-Produced once again by Martin Birch at Wisseloord Studios in Hilversum, Netherlands, Somewhere in Time saw Steve Harris, Dave Murray, and Adrian Smith embracing Roland guitar synthesizers, giving the album a futuristic texture unlike any prior Maiden record. To complement this electronic dimension, Nicko added Roland electronic drum pads alongside his Yamaha Recording Custom kit — using them primarily for kick drum sample reinforcement and percussion accents.
+Produced once again by Martin Birch and recorded at Compass Point Studios in Nassau, Bahamas, and Wisseloord Studios in Hilversum, Netherlands, Somewhere in Time saw Steve Harris, Dave Murray, and Adrian Smith embracing Roland guitar synthesizers, giving the album a futuristic texture unlike any prior Maiden record. To complement this electronic dimension, Nicko added Roland electronic drum pads alongside his Yamaha Recording Custom kit — using them primarily for kick drum sample reinforcement and percussion accents.
 
-The drum sound on Somewhere in Time is distinctly different from Powerslave. Where Powerslave's drums had natural warmth from Compass Point's live room, Somewhere in Time's drums are tighter, drier, more controlled — shaped to sit alongside synthesized guitar textures without competing with them. Nicko tuned his snare notably flat and dry, producing a short, punchy crack that cut through the dense electronic production.
+The drum sound on Somewhere in Time is distinctly different from Powerslave. Compared with Powerslave, Somewhere in Time's drums are tighter, drier, more controlled — shaped to sit alongside synthesized guitar textures without competing with them. Nicko tuned his snare notably flat and dry, producing a short, punchy crack that cut through the dense electronic production.
 
 This is the one Iron Maiden album where electronics are genuinely audible in the drum mix — the one where Nicko's setup tells a different gear story from every other era. Between Powerslave's analog power and Seventh Son's progressive scope, Somewhere in Time occupies its own technological moment: Iron Maiden at the electronic frontier.
 
@@ -98,7 +98,7 @@ A: Yes — Somewhere in Time (1986) is the first Iron Maiden album where Nicko M
 
 **Q: How does the drum sound on Somewhere in Time differ from Powerslave?**
 
-A: The drum sound on Somewhere in Time (1986) is notably drier, tighter, and more controlled than Powerslave (1984). On Powerslave, Nicko recorded at Compass Point Studios in Nassau — a room with natural warmth and ambient character that gave the drums breathing space. Somewhere in Time was recorded at Wisseloord Studios in Hilversum, Netherlands, with a closer-miking approach suited to the album's synthesizer-heavy arrangements. The most distinctive change is the snare: Nicko tuned it flat and dry — short attack, minimal sustain — to cut cleanly through guitar synthesizers without adding ring. Roland kick reinforcement added punch that compensated for the reduced room ambience. See the [Powerslave drum setup article](/articles/powerslave-drum-setup) for the full comparison.
+A: The drum sound on Somewhere in Time (1986) is notably drier, tighter, and more controlled than Powerslave (1984). The difference does not come from a change of drum room: per the album's sleeve credits, the drums were again recorded at Compass Point Studios in Nassau, where Powerslave was made, while the guitars and vocals were recorded at Wisseloord Studios in Hilversum, Netherlands. The drums were captured with a closer-miking approach suited to the album's synthesizer-heavy arrangements. The most distinctive change is the snare: Nicko tuned it flat and dry — short attack, minimal sustain — to cut cleanly through guitar synthesizers without adding ring. Roland kick reinforcement added punch that compensated for the reduced room ambience. See the [Powerslave drum setup article](/articles/powerslave-drum-setup) for the full comparison.
 
 **Q: What cymbals did Nicko McBrain use on Somewhere in Time?**
 
@@ -122,4 +122,4 @@ A: On Somewhere in Time, Nicko McBrain used the Paiste 2002 series — the same 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

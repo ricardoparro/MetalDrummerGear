@@ -7,14 +7,14 @@
 **Band / Album:** Nile — *Annihilation of the Wicked* (2005)
 **Genre:** Technical Death Metal / Brutal Death Metal
 **Label:** Relapse Records
-**Studio:** Sonic Ranch, Tornillo TX
+**Studio:** The Sound Lab, Columbia SC (tracking); Rax Trax Recording, Chicago IL (mixing)
 **Producer:** Neil Kernon
 
 ## Overview
 
 Released on May 10, 2005, on Relapse Records, Nile's fourth studio album "Annihilation of the Wicked" announced the arrival of a new extreme metal force: Greek drummer George Kollias. It was his first studio recording with the band, and from the opening blast of "Dusk Falls Upon the Temple of the Serpent on the Mount of Sunrise" to the punishing closer "Lashed to the Slave Stick," Kollias redefined what was technically possible behind a drum kit in death metal.
 
-Produced by Neil Kernon at Sonic Ranch in Tornillo, Texas, the album achieved something rare — extreme speed without sacrificing clarity. Tracks like "Cast Down the Heretic" and "User-Maat-Re" featured sustained blast beats, hyperfast double-bass pedal patterns, and intricate polyrhythms that left the metal world stunned. Metal Hammer called it "a landmark in extreme drumming"; Decibel Magazine placed it in their Hall of Fame.
+Produced by Neil Kernon at The Sound Lab in Columbia, South Carolina, and mixed at Rax Trax in Chicago, the album achieved something rare — extreme speed without sacrificing clarity. Tracks like "Cast Down the Heretic" and "User-Maat-Re" featured sustained blast beats, hyperfast double-bass pedal patterns, and intricate polyrhythms that left the metal world stunned. Metal Hammer called it "a landmark in extreme drumming"; Decibel Magazine placed it in their Hall of Fame.
 
 George Kollias would later be Guinness World Record-certified for sustaining 280 BPM single strokes — a feat that traces its roots directly to the approach he developed for this album. His ability to maintain absolute precision at those tempos, rather than simply reaching them momentarily, is what separates him from every other claimant to "fastest metal drummer."
 
@@ -72,7 +72,7 @@ Understanding the gear behind it illuminates the achievement:
 - **Zildjian A Custom Cymbals**: Musical, controlled instruments that articulated at 240+ BPM without washing out
 - **Pearl Free-Floating Steel Snare**: Fast decay, cutting crack — the signature sound of the album's blast beat sections
 
-But the gear is secondary to the technique. The heel-toe double bass approach, gravity blast method, and polyrhythmic layering that Kollias demonstrated on Annihilation were years in development before a note was recorded at Sonic Ranch.
+But the gear is secondary to the technique. The heel-toe double bass approach, gravity blast method, and polyrhythmic layering that Kollias demonstrated on Annihilation were years in development before a note was recorded.
 
 For drummers studying this album:
 
@@ -91,7 +91,7 @@ Twenty years after its release, "Annihilation of the Wicked" still arrives. So d
 ## Key Facts
 
 - George Kollias's first studio album with Nile, recorded in 2004–2005
-- Produced by Neil Kernon at Sonic Ranch, Tornillo, Texas
+- Produced by Neil Kernon at The Sound Lab in Columbia, South Carolina, and mixed at Rax Trax in Chicago
 - Tracks include "Cast Down the Heretic," "Lashed to the Slave Stick," and "User-Maat-Re"
 - Widely cited as a landmark in extreme metal drumming for speed and precision
 - Launched Kollias as the leading extreme metal drummer of his generation
@@ -142,4 +142,4 @@ A: 'Annihilation of the Wicked' (2005, Relapse Records) is Nile's fourth studio 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

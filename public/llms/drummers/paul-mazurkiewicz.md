@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "ddrum"
 profile_url: "https://metalforge.io/drummer/paul-mazurkiewicz"
 source: "https://metalforge.io"
-last_updated: "2026-12-18"
+last_updated: "2027-01-01"
 ---
 
 # Paul Mazurkiewicz — Drum Kit & Gear Setup
@@ -80,11 +80,11 @@ Paul Mazurkiewicz's drumming style is the foundation of Cannibal Corpse's brutal
 - **The Bleeding** (1994, Metal Blade) — Last album with Chris Barnes
 - **Vile** (1996, Metal Blade) — First album with Corpsegrinder
 - **Gallery of Suicide** (1998, Metal Blade) — Expanded musical complexity
-- **Bloodthirst** (1999, Metal Blade) — Erik Rutan production debut
+- **Bloodthirst** (1999, Metal Blade) — Produced by Colin Richardson
 - **Gore Obsessed** (2002, Metal Blade) — Continued evolution
 - **The Wretched Spawn** (2004, Metal Blade) — Technical peak of classic era
 - **Kill** (2006, Metal Blade) — Modern Cannibal Corpse defined
-- **Torture** (2012, Metal Blade) — Grammy-nominated
+- **Torture** (2012, Metal Blade) — Produced by Erik Rutan; recorded at Sonic Ranch and Mana Recording
 - **Violence Unimagined** (2021, Metal Blade) — Erik Rutan joins as guitarist
 
 **Tours:**
@@ -224,4 +224,4 @@ Dated brand-endorsement timeline: [Paul Mazurkiewicz's endorsement history](http
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-18 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

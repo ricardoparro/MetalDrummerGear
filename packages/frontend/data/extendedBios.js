@@ -2426,11 +2426,11 @@ His drumming style combines relentless blast beats, complex double bass patterns
           { name: 'The Bleeding', year: 1994, label: 'Metal Blade', note: 'Last album with Chris Barnes' },
           { name: 'Vile', year: 1996, label: 'Metal Blade', note: 'First album with Corpsegrinder' },
           { name: 'Gallery of Suicide', year: 1998, label: 'Metal Blade', note: 'Expanded musical complexity' },
-          { name: 'Bloodthirst', year: 1999, label: 'Metal Blade', note: 'Erik Rutan production debut' },
+          { name: 'Bloodthirst', year: 1999, label: 'Metal Blade', note: 'Produced by Colin Richardson' },
           { name: 'Gore Obsessed', year: 2002, label: 'Metal Blade', note: 'Continued evolution' },
           { name: 'The Wretched Spawn', year: 2004, label: 'Metal Blade', note: 'Technical peak of classic era' },
           { name: 'Kill', year: 2006, label: 'Metal Blade', note: 'Modern Cannibal Corpse defined' },
-          { name: 'Torture', year: 2012, label: 'Metal Blade', note: 'Grammy-nominated' },
+          { name: 'Torture', year: 2012, label: 'Metal Blade', note: 'Produced by Erik Rutan; recorded at Sonic Ranch and Mana Recording' },
           { name: 'Violence Unimagined', year: 2021, label: 'Metal Blade', note: 'Erik Rutan joins as guitarist' }
         ],
         tours: [

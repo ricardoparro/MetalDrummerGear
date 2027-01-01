@@ -4338,7 +4338,7 @@ export const DRUMMER_EVOLUTION = {
         keyChanges: [
           'No drum endorsement yet — continued on the Terra Incognita-era Pearl/Paiste setup',
           'From Mars to Sirius (2005) — Gojira achieve international breakthrough',
-          'The Way of All Flesh (2008) — Grammy nomination raises global profile',
+          'The Way of All Flesh (2008) — enters the Billboard 200 at no. 138',
         ],
 
         videos: [],

@@ -37,7 +37,7 @@ The Paiste 2002 cymbals — the standard for European extreme metal of the era �
 **Pedals:** Pearl P-2002C Eliminator double pedal
 **Heads:** Remo Ambassador (clear on toms, coated on snare)
 
-*From Mars to Sirius* (2005) was the album that put Gojira on the global metal map, but Mario had no drum endorsement yet — the same Pearl Export and Paiste 2002 setup from the Terra Incognita years carried the massive tom fills on "Flying Whales." The dual kick configuration and tribal tom vocabulary established in the formative years remained unchanged through this breakthrough and *The Way of All Flesh* (2008), which earned Gojira their first Grammy nomination.
+*From Mars to Sirius* (2005) was the album that put Gojira on the global metal map, but Mario had no drum endorsement yet — the same Pearl Export and Paiste 2002 setup from the Terra Incognita years carried the massive tom fills on "Flying Whales." The dual kick configuration and tribal tom vocabulary established in the formative years remained unchanged through this breakthrough and *The Way of All Flesh* (2008), which entered the Billboard 200 at no. 138.
 
 *Albums:* [From Mars to Sirius drum setup](/articles/from-mars-to-sirius-drum-setup) · [The Way of All Flesh drum setup](/articles/the-way-of-all-flesh-drum-setup)
 

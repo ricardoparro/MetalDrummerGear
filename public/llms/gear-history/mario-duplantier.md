@@ -32,7 +32,7 @@
 - **Sticks:** Vic Firth 5B
 - **Heads:** Remo Ambassador
 - **Estimated setup cost (2005):** ~$3,000
-- **Notable:** From Mars to Sirius (2005) put Gojira on the global extreme metal map, but Mario remained unendorsed through this period — the same Pearl Export and Paiste 2002 setup from the Terra Incognita years carried the massive tom fills on "Flying Whales." The Way of All Flesh (2008) earned Gojira's first Grammy nomination.
+- **Notable:** From Mars to Sirius (2005) put Gojira on the global extreme metal map, but Mario remained unendorsed through this period — the same Pearl Export and Paiste 2002 setup from the Terra Incognita years carried the massive tom fills on "Flying Whales." The Way of All Flesh (2008) entered the Billboard 200 at no. 138.
 
 ### L'Enfant Sauvage Era (2009–2015)
 

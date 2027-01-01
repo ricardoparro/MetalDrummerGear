@@ -1980,7 +1980,7 @@ const drummers = [
     country: 'UK',
     image: '/images/drummers/bill-ward.webp',
     bio: 'Bill Ward (born May 5, 1948) is an English drummer and co-founder of Black Sabbath, one of the most influential bands in heavy metal history. Alongside Ozzy Osbourne, Tony Iommi, and Geezer Butler, Ward helped create the template for heavy metal drumming. His jazz-influenced style, combining swing with power, set him apart from other rock drummers of the era. He played on all eight classic Ozzy-era Sabbath albums, including groundbreaking records like Paranoid (1970) and Master of Reality (1971). Ward\'s influences include jazz greats Gene Krupa, Buddy Rich, and John Bonham. He also sang lead on the ballad "It\'s Alright" from Technical Ecstasy.',
-    kitOverview: "Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.\n\nThe 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.\n\nOn April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.",
+    kitOverview: "Bill Ward remembers starting with a mahogany Premier kit. He had a 20-inch bass drum, a wood snare and one small tom. A floor tom was beyond his budget.\n\nThe 2017 sale of Ward’s gear ties a particular set of Super Zyn cymbals to Black Sabbath’s War Pigs and to touring between 1968 and 1971. The same archive identifies his Ludwig Speed King as the bass drum pedal he used through the 1970s.\n\nOn April 21, 2005, Bill Ward identified Vic Firth as the maker of his own sticks. He said he did not use or endorse the licensed Black Sabbath pair. He gave no model or size.\n\nOn tour with Black Sabbath in 2005, Ward played Tama Imperialstar drums from around 1980 with all-Sabian cymbals. His official site posted drum tech Tony Moon’s diagram of that kit on October 26, 2005. The post text gives no sizes and says the drums are Imperialstar unless the diagram notes otherwise.",
     kitEvidence: {
       heading: "The cymbals Bill Ward used on War Pigs",
       title: "Bill Ward Drum Kit & Gear Setup — Black Sabbath Drummer | MetalForge",
@@ -1989,6 +1989,7 @@ const drummers = [
         { label: "MusicRadar · Ward on his first kit", url: "https://www.musicradar.com/news/behind-the-kit-with-ex-black-sabbath-drummer-bill-ward" },
         { label: "Reverb · Bill Ward archive, 2017", url: "https://reverb.com/news/bill-ward-artist-shop-preview" },
         { label: "Bill Ward · His drumsticks, April 2005", url: "https://www.billward.com/2005/04/disclaimer-not-the-sticks-i-use/" },
+        { label: "Bill Ward · 2005 Black Sabbath tour kit, October 2005", url: "https://www.billward.com/2005/10/bill-wards-2005-drum-kit-revealed/" },
       ],
     },
     sameAs: [

@@ -1,6 +1,6 @@
 # MetalForge Metrics
 
-*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 18:07 UTC*
+*Auto-refreshed by `.agents/scripts/fetch-metrics.cjs` — last run 2027-01-01 19:01 UTC*
 *Lookback: last 7 days*
 
 ---
@@ -8,10 +8,10 @@
 ## GA4 — Audience
 | Metric | Last 7d |
 | --- | --- |
-| Active users | 2,716 |
-| Sessions | 2,793 |
-| Page views | 3,142 |
-| Engagement rate | 16.68% |
+| Active users | 2,725 |
+| Sessions | 2,802 |
+| Page views | 3,151 |
+| Engagement rate | 16.81% |
 | Avg session (s) | 25 |
 
 ### Top pages (by page views, last 7d)
@@ -25,14 +25,14 @@
 | /drummer/ben-koller | 12 | 8 |
 | /articles/and-justice-for-all-drum-setup | 11 | 8 |
 | /articles/nick-menza-drum-setup | 10 | 9 |
-| /articles/black-album-drum-setup | 8 | 8 |
-| /articles/black-sabbath-drum-setup | 8 | 7 |
+| /articles/slipknot-self-titled-drum-setup | 9 | 8 |
+| /techniques/blast-beat | 9 | 8 |
 
 ### Traffic sources
 | Channel | Sessions | Users |
 | --- | --- | --- |
-| Direct | 2,343 | 2,344 |
-| Organic Search | 429 | 360 |
+| Direct | 2,347 | 2,348 |
+| Organic Search | 434 | 365 |
 | Unassigned | 78 | 76 |
 | AI Assistant | 5 | 5 |
 | Referral | 1 | 1 |
@@ -40,16 +40,16 @@
 ### Top countries (sessions, last 7d)
 | Country | Sessions | Users |
 | --- | --- | --- |
-| Singapore | 1,931 | 1,936 |
+| Singapore | 1,933 | 1,938 |
 | United States | 497 | 470 |
 | United Kingdom | 42 | 35 |
-| Germany | 30 | 26 |
+| Germany | 32 | 28 |
 | France | 29 | 28 |
 | Canada | 19 | 12 |
-| Brazil | 17 | 17 |
+| Brazil | 18 | 18 |
 | Denmark | 17 | 5 |
+| Italy | 17 | 14 |
 | Australia | 15 | 14 |
-| Italy | 15 | 12 |
 
 ## Search Console — Search performance
 | Metric | Last 7d |

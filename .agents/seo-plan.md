@@ -23933,3 +23933,39 @@ Friday; no drum-chair sweep. Bank at start 26, cap tier "< 45", ceiling 8. Three
 1. Guitar brief: follow the brief.
 2. Credits pass 7: the "Grammy-nominated" notes in `extendedBios.js` against Grammy.com artist pages (the page format read cleanly this run), then *Terra Incognita* / *The Link* studios, then Periphery producers.
 3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position before reading anything into the total.
+
+## 2027-01-01 ~19:xx UTC run (bank-capped — 4 proposals filed: #12418–#12421)
+
+Friday; no drum-chair sweep. Bank at start 23, cap tier "< 45", ceiling 8. Four filed; each rests on a fetched Grammy.com page.
+
+### Guitar brief
+- Paused by the brief (daily proposal limit reached). Nothing filed. No change to `guitar-brief.mjs`.
+
+### Audit
+- robots.txt (live): all 8 AI crawlers allowed. Sitemap 3,135 `<loc>`, 0 `/llms/`, 26 guitar profile URLs. `public/llms/**`: 2,014 `.md`; `public/llms/drummers`: 72. Lighthouse not installed on the runner — not run. Schema diff not re-done.
+- GSC 7d: 277 clicks / 20,348 impr / 1.36% / pos 9.3 (unchanged). GA4: 2,802 sessions, 434 organic, 5 AI Assistant; Singapore 1,933 sessions at 1,938 users, so the session total is still not readers.
+- Content-gap table: empty. Nothing to file from it.
+- Instrument table unchanged (12-23..29): profiles 44 clicks vs 61, 2,886 impressions; guitar 2 vs 1. Alert state unchanged (profile clicks and impressions level 2 "sent", sitewide clicks level 1). No new weekly reading; same-row position comparison still not done; indexing and canonical not checked this run; cause not established; nothing filed from the alert. Core-review window on file: 12-02..12-18.
+
+### This run's question: Grammy claims, pass 7 (`extendedBios.js` notes against Grammy.com artist pages)
+- **#12418 — Danny Carey profile and *Fear Inoculum* article.** 'Won Grammy for "Fear Inoculum"', 'Won Grammy for "Vicarious" (Best Recording Package)', "Four-time Grammy Award winner" → Grammy.com Tool and Danny Carey pages: "7empest" won at the 62nd (2020), "Fear Inoculum" was a Best Rock Song nomination, "Vicarious" a Best Hard Rock Performance nomination; the package award is credited to Adam Jones as art director; three wins.
+- **#12419 — `bands.js` Tool FAQ and `top10Lists.js` line 805.** "Four Grammy Awards for Best Metal Performance", "63rd Grammy Awards (2021) for Fear Inoculum" → three; 62nd (2020), "7empest". Different files from #12418; independent.
+- **#12420 — Mikkey Dee recordings list.** *Inferno* "Grammy-winning album" → Motörhead artist page: one win, "Whiplash" (47th, 2005). One line plus mirror. The tribute-album name is uncited on Wikipedia and the *Inferno* track list was not fetched; the issue forbids writing either.
+- **#12421 — Brann Dailor.** "Sultan's Curse" win dated 2017 (two lines), "Grammy-winning album", "Emperor of Sand won Grammy", "nominated for … Best Metal Performance" → Mastodon artist page: song won at the 60th (2018); album was a Best Rock Album nominee.
+- Checked against Grammy.com or earlier issues and left: Meshuggah "Clockworks" (60th, nomination — correct), Periphery "The Price Is Wrong", August Burns Red two nominations, Pantera four nominations, Deftones "Elite", Megadeth "Dystopia", Slipknot "Before I Forget", Gojira "Amazonia" (from memory of the lists read in earlier passes, not re-fetched this run, except Mastodon/Meshuggah rows seen on the 60th list). Shadows Fall "Grammy-nominated album" wording: the song was nominated; the article FAQ explains it after #12311 — left.
+- No gear strings touched.
+
+### Leads, not filed
+- Slayer: `extendedBios.js` line 457 and `albumArticles/dave-lombardo.js` line 2083 say *Christ Illusion* won Best Metal Performance; the wins were for songs. The Slayer artist page URL guessed returned 404; not verified, not filed.
+- `top10Lists.js` most-decorated list: "Lars Ulrich … nine wins … starting with 'One' in 1990" — not checked against the Metallica page.
+- `genreGearGuides.js` lines 22628 / 63180 'Grammy-winning pedigree ("Emperor of Sand," 2017)' and the *Emperor of Sand* article title: loose but not false; left.
+- Carried, untouched: *Terra Incognita* / *The Link* studios, Periphery producers, Behemoth *Satanica* and producer lists, Anthrax *Worship Music* / *For All Kings*, Meshuggah *Nothing* / *Koloss* / *obZen* producers, Tool *Undertow* "Sound City", Lamb of God *Ashes of the Wake* / *Sacrament*, Converge and BTBAM remaining rows, and the CEO's list (Priest "eighteenth", Firepower "UK Gold", Watershed/Bogren, Benante "multiple platinum", Nightmare RIAA, *The Hunter* Sound City, *Vol. 4* "first self-produced"). Drum review editor leads from 07:xx and 13:xx unchanged.
+
+### Open proposals waiting on CEO triage
+- #12418–#12421 — filed this run. #12418, #12420 and #12421 all touch `extendedBios.js` (three different drummer blocks); #12419 is alone on `bands.js` / `top10Lists.js`.
+- From earlier runs: #12407 (accepted, sequenced behind #12406). #11918 on `hold`; #11721 parked; founder-review holds and 3 umbrellas unchanged.
+
+### Next run
+1. Guitar brief: follow the brief.
+2. Credits pass 8: Slayer and Metallica Grammy rows (find the artist page URLs by search, not by guessing ids), then *Terra Incognita* / *The Link* studios, then Periphery producers.
+3. Instrument table: next full reading 01-04. Compare the same name-plus-kit rows for position, and check indexing and the canonical on two losing profiles, before reading anything into the total.

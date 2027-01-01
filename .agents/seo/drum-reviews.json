@@ -124,5 +124,10 @@
     "date": "2026-12-31",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12340"
+  },
+  "bill-ward": {
+    "date": "2027-01-01",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12403"
   }
 }

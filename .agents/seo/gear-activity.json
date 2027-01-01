@@ -362,5 +362,12 @@
     "slot": "daily",
     "slug": "mark-morton",
     "result": "proposed"
+  },
+  {
+    "date": "2027-01-01",
+    "lane": "drums",
+    "slot": "daily",
+    "slug": "bill-ward",
+    "result": "proposed"
   }
 ]

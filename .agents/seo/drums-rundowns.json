@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-01/early",
+  "window": "2027-01-01/daily",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -276,13 +276,6 @@
       "status": "pending"
     },
     {
-      "id": "hiGZfATHY30",
-      "slug": null,
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
       "id": "4OLnIyz-SeE",
       "slug": "mike-portnoy",
       "added": "2026-12-25",
@@ -290,22 +283,8 @@
       "status": "pending"
     },
     {
-      "id": "LaSVvlaZx-Y",
-      "slug": null,
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
       "id": "Pf6c7wn_4-4",
       "slug": "navene-koperweis",
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
-      "id": "Gk6rVgDpyt0",
-      "slug": null,
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"
@@ -844,6 +823,34 @@
     },
     {
       "id": "H7UlBm-iuP8",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "Dy0sPoD9lN4",
+      "slug": null,
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "hiGZfATHY30",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "LaSVvlaZx-Y",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "Gk6rVgDpyt0",
       "slug": null,
       "added": "2026-12-25",
       "checked": "2027-01-01",

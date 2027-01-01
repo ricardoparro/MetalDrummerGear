@@ -2068,11 +2068,11 @@ export const articles = {
     "year": 2008,
     "genre": "Thrash Metal / Death Metal",
     "label": "Roadrunner Records",
-    "studio": "Undercroft Studios, Los Angeles, California",
-    "producer": "Logan Mader",
+    "studio": "Undercity Studios, Los Angeles, California",
+    "producer": "Max Cavalera; co-produced by Logan Mader",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "author": "MetalForge Editorial",
     "title": "Inflikted Drum Setup: Igor Cavalera's Return to Thrash Aggression (2008)",
     "description": "Complete drum gear breakdown for Cavalera Conspiracy's debut album Inflikted. Discover Igor Cavalera's 2008 kit — the ddrum Hybrid Kit that powered the Cavalera brothers' reunion album after twelve years apart, plus Zildjian A Custom Series cymbals and Tama Speed Cobra pedals.",
@@ -2094,7 +2094,7 @@ export const articles = {
         "Cavalera Conspiracy formed by Max and Igor Cavalera — the Sepultura founding brothers — after both had left the band",
         "Max left Sepultura in 1997; Igor left in 2006 — over a decade apart before this reunion",
         "Inflikted debuted at #37 on the US Billboard 200, validating the band immediately",
-        "Produced by Logan Mader — former Machine Head guitarist turned in-demand producer",
+        "Produced by Max Cavalera with co-producer Logan Mader, the former Machine Head guitarist",
         "Return to pure thrash/death metal aggression, stepping away from the tribal and industrial elements of late Sepultura"
       ]
     },
@@ -2310,11 +2310,11 @@ export const articles = {
     "year": 2011,
     "genre": "Thrash Metal / Death Metal",
     "label": "Roadrunner Records",
-    "studio": "Undercroft Studios, Los Angeles, California",
-    "producer": "Logan Mader",
+    "studio": "Los Angeles, California",
+    "producer": "Max Cavalera; co-produced by Logan Mader",
     "isAlbumArticle": true,
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "author": "MetalForge Editorial",
     "title": "Blunt Force Trauma Drum Setup: Igor Cavalera's Cavalera Conspiracy Second Strike (2011)",
     "description": "Complete drum gear breakdown for Cavalera Conspiracy's Blunt Force Trauma (2011). Igor Cavalera's ddrum Hybrid Kit, Zildjian A Custom Series cymbals, and the heavier, tighter follow-up to Inflikted — the brothers-reunited arc continues.",
@@ -2330,10 +2330,10 @@ export const articles = {
     "ogImage": "/images/albums/blunt-force-trauma-drums.webp",
     "intro": {
       "title": "The Second Blow: Cavalera Conspiracy Doubles Down",
-      "content": "Released in March 2011 through Roadrunner Records, \"Blunt Force Trauma\" is Cavalera Conspiracy's second album — and it is a harder, more focused record than its predecessor. Where \"Inflikted\" had the energy of reunion, the excitement of brothers making metal together again after more than a decade apart, \"Blunt Force Trauma\" has something different: conviction. This is a band that knows exactly what it is and exactly what it wants to say.\n\nFor Igor Cavalera, the three years between albums were productive in ways that show throughout \"Blunt Force Trauma.\" The Cavalera Conspiracy live experience — touring extensively behind \"Inflikted\" and reconnecting with the physicality of performing aggressive metal every night — sharpened his playing. The drum performances on this album are tighter, more decisive, and more dynamically varied than on the debut. Igor sounds like someone who has fully committed to this creative partnership rather than testing whether it still works.\n\nProducer Logan Mader returned for the second album, maintaining continuity with the debut's sound while pushing the production toward greater clarity and weight. The drums on \"Blunt Force Trauma\" sit with more authority in the mix. The kick is heavier, the snare cuts deeper, and the cymbals breathe more openly than on \"Inflikted.\" These are incremental improvements in production, but they accumulate into an album that sounds more fully realized as a recording.\n\nThe Cavalera brothers' creative dynamic had deepened by 2011. Max's riff writing and Igor's groove interpretation were aligning more naturally. On \"Inflikted,\" there were moments where the parts felt assembled. On \"Blunt Force Trauma,\" the symbiosis is more complete — the drums and guitars move together with the instinctive coordination of people who learned to play music as children in the same house.",
+      "content": "Released in March 2011 through Roadrunner Records, \"Blunt Force Trauma\" is Cavalera Conspiracy's second album — and it is a harder, more focused record than its predecessor. Where \"Inflikted\" had the energy of reunion, the excitement of brothers making metal together again after more than a decade apart, \"Blunt Force Trauma\" has something different: conviction. This is a band that knows exactly what it is and exactly what it wants to say.\n\nFor Igor Cavalera, the three years between albums were productive in ways that show throughout \"Blunt Force Trauma.\" The Cavalera Conspiracy live experience — touring extensively behind \"Inflikted\" and reconnecting with the physicality of performing aggressive metal every night — sharpened his playing. The drum performances on this album are tighter, more decisive, and more dynamically varied than on the debut. Igor sounds like someone who has fully committed to this creative partnership rather than testing whether it still works.\n\nLogan Mader returned to co-produce the second album with producer Max Cavalera, maintaining continuity with the debut's sound while pushing the production toward greater clarity and weight. The drums on \"Blunt Force Trauma\" sit with more authority in the mix. The kick is heavier, the snare cuts deeper, and the cymbals breathe more openly than on \"Inflikted.\" These are incremental improvements in production, but they accumulate into an album that sounds more fully realized as a recording.\n\nThe Cavalera brothers' creative dynamic had deepened by 2011. Max's riff writing and Igor's groove interpretation were aligning more naturally. On \"Inflikted,\" there were moments where the parts felt assembled. On \"Blunt Force Trauma,\" the symbiosis is more complete — the drums and guitars move together with the instinctive coordination of people who learned to play music as children in the same house.",
       "keyPoints": [
         "Second Cavalera Conspiracy album, released March 2011 on Roadrunner Records",
-        "Logan Mader returned to produce — continuing sonic continuity from Inflikted",
+        "Produced by Max Cavalera with returning co-producer Logan Mader — continuing sonic continuity from Inflikted",
         "Three years of touring behind Inflikted sharpened Igor's live chops before recording",
         "Heavier and more focused than the debut — the reunion band finding its full voice",
         "Igor maintained the ddrum Hybrid Kit / Zildjian A Custom Series setup established on Inflikted"
@@ -2461,7 +2461,7 @@ export const articles = {
     },
     "recordingTechniques": {
       "title": "Logan Mader's Second Pass: Clarity and Weight",
-      "content": "Logan Mader produced \"Blunt Force Trauma\" after delivering a well-received debut album with Cavalera Conspiracy, and the familiarity between producer and band paid dividends in the recording sessions. Mader understood the brothers' creative dynamic, knew how Igor's kit sounded in the room versus on tape, and could make production decisions quickly rather than spending extended setup time calibrating to an unfamiliar act.\n\n**Production Evolution from Inflikted:**\nListening to both albums, the drums on \"Blunt Force Trauma\" benefit from incremental production improvements. The kick drum is more present and defined — a tighter low-end weight that sits in the pocket without blurring into the bass guitar. The snare retains the cutting authority of the debut while feeling slightly more natural, less processed. The overall drum sound is more cohesive as a complete picture of a kit playing together rather than individual close-miked elements.\n\n**Drum Recording Approach:**\n- Close miking maintained from Inflikted — attack-forward philosophy\n- More room microphone contribution, giving drums slightly more dimension\n- Careful low-end management on the kick to avoid muddiness in the guitar-dense mix\n- Overhead placement optimized to capture the A Custom cymbal character without wash overwhelming the kit\n\n**The Three-Year Advantage:**\nMader and Igor arrived at the \"Blunt Force Trauma\" sessions with three years of combined experience performing this music live. The drum sounds were not being invented from scratch — they were being recalled and captured from a performance approach that had been refined nightly in venues across multiple continents. This reduced the recording time needed to establish sounds and allowed more attention to performance quality.\n\n**Mixing Philosophy:**\nThe drum mix on \"Blunt Force Trauma\" gives Igor's playing slightly more dynamic range than \"Inflikted.\" The quieter moments breathe before the heavy sections explode. This dynamic contrast was possible because the band was more confident in the studio, less inclined to play everything at maximum intensity and more willing to let the arrangement do the work."
+      "content": "Logan Mader co-produced \"Blunt Force Trauma\" with producer Max Cavalera after delivering a well-received debut album with Cavalera Conspiracy, and the familiarity between producer and band paid dividends in the recording sessions. Mader understood the brothers' creative dynamic, knew how Igor's kit sounded in the room versus on tape, and could make production decisions quickly rather than spending extended setup time calibrating to an unfamiliar act.\n\n**Production Evolution from Inflikted:**\nListening to both albums, the drums on \"Blunt Force Trauma\" benefit from incremental production improvements. The kick drum is more present and defined — a tighter low-end weight that sits in the pocket without blurring into the bass guitar. The snare retains the cutting authority of the debut while feeling slightly more natural, less processed. The overall drum sound is more cohesive as a complete picture of a kit playing together rather than individual close-miked elements.\n\n**Drum Recording Approach:**\n- Close miking maintained from Inflikted — attack-forward philosophy\n- More room microphone contribution, giving drums slightly more dimension\n- Careful low-end management on the kick to avoid muddiness in the guitar-dense mix\n- Overhead placement optimized to capture the A Custom cymbal character without wash overwhelming the kit\n\n**The Three-Year Advantage:**\nMader and Igor arrived at the \"Blunt Force Trauma\" sessions with three years of combined experience performing this music live. The drum sounds were not being invented from scratch — they were being recalled and captured from a performance approach that had been refined nightly in venues across multiple continents. This reduced the recording time needed to establish sounds and allowed more attention to performance quality.\n\n**Mixing Philosophy:**\nThe drum mix on \"Blunt Force Trauma\" gives Igor's playing slightly more dynamic range than \"Inflikted.\" The quieter moments breathe before the heavy sections explode. This dynamic contrast was possible because the band was more confident in the studio, less inclined to play everything at maximum intensity and more willing to let the arrangement do the work."
     },
     "trackBreakdowns": {
       "title": "Key Tracks: Blunt Force Precision",
@@ -2524,7 +2524,7 @@ export const articles = {
       },
       {
         "question": "How does Blunt Force Trauma compare to Inflikted?",
-        "answer": "Blunt Force Trauma is generally regarded as a more focused and consistent album than Inflikted. Where the debut had the energized looseness of a reunion, Blunt Force Trauma benefits from three years of the brothers performing together live. Igor's drumming is tighter and more decisive, the production by Logan Mader is incrementally clearer with better dynamic range, and the songs reflect a band that knows its identity rather than discovering it. The drum sound specifically is heavier and more authoritative — tour-hardened and studio-refined in equal measure."
+        "answer": "Blunt Force Trauma is generally regarded as a more focused and consistent album than Inflikted. Where the debut had the energized looseness of a reunion, Blunt Force Trauma benefits from three years of the brothers performing together live. Igor's drumming is tighter and more decisive, the production by Max Cavalera with co-producer Logan Mader is incrementally clearer with better dynamic range, and the songs reflect a band that knows its identity rather than discovering it. The drum sound specifically is heavier and more authoritative — tour-hardened and studio-refined in equal measure."
       },
       {
         "question": "What cymbals did Igor Cavalera use on Blunt Force Trauma?",

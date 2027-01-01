@@ -5854,10 +5854,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover Mario Duplantier's complete drum kit on Gojira's L'Enfant Sauvage. Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, and the gear behind the title track and 'Explosia'.",
     "ogImage": "/images/albums/lenfant-sauvage-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
-    "producer": "Joe Duplantier"
+    "producer": "Joe Duplantier and Josh Wilbur"
   },
   "magma-drum-setup": {
     "moduleFile": "mario-duplantier",
@@ -5878,7 +5878,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Discover Mario Duplantier's complete drum kit on Gojira's Grammy-nominated Magma (2016). Full breakdown of his Tama Starclassic Bubinga kit, Zildjian cymbals, Tama Iron Cobra pedals, and the gear behind 'Silvera' and 'Stranded'.",
     "ogImage": "/images/albums/magma-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-06-25",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Roadrunner Records",
     "producer": "Joe Duplantier"

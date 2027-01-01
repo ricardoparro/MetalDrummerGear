@@ -9853,10 +9853,10 @@ export const ALBUM_ARTICLES_META = {
     "year": 2022,
     "genre": "Extreme Progressive Metal / Djent",
     "title": "Immutable Drum Setup: Tomas Haake's 2022 Sonor SQ2 Kit Breakdown",
-    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Immutable (2022). Discover the Sonor SQ2 Heavy Beech kit, two independent Tama Speed Cobra single pedals, Sabian HHX/AAX cymbals, and how COVID-delayed production shaped his most refined modern setup.",
+    "description": "Complete breakdown of Tomas Haake's drum setup on Meshuggah's Immutable (2022). Discover the Sonor SQ2 Heavy Beech kit, two independent Tama Speed Cobra single pedals, Sabian HHX/AAX cymbals, and the single 24x18 bass drum at the centre of his settled modern setup.",
     "ogImage": "/images/albums/immutable-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-12-31",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Atomic Fire Records",
     "producer": "Meshuggah & Tue Madsen"

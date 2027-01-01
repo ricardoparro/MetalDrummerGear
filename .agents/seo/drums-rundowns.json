@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-01/daily",
+  "window": "2027-01-01/late",
   "rows": [
     {
       "id": "npWIjH3HraQ",
@@ -285,13 +285,6 @@
     {
       "id": "Pf6c7wn_4-4",
       "slug": "navene-koperweis",
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
-      "id": "uBgXS8E5q7o",
-      "slug": null,
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"
@@ -851,6 +844,20 @@
     },
     {
       "id": "Gk6rVgDpyt0",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "nSza8U9XAu8",
+      "slug": "waltteri-vayrynen",
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "uBgXS8E5q7o",
       "slug": null,
       "added": "2026-12-25",
       "checked": "2027-01-01",

@@ -7,14 +7,14 @@
 **Band / Album:** Testament — *Brotherhood of the Snake* (2016)
 **Genre:** Thrash Metal
 **Label:** Nuclear Blast
-**Studio:** Sharkbite Studios, Oakland, California
-**Producer:** Juan Urteaga
+**Studio:** Recorded with Juan Urteaga (drums tracked in the studio); rhythm guitars at Eric Peterson's home; Alex Skolnick's solos in New York City
+**Producer:** Eric Peterson and Chuck Billy with Juan Urteaga; mixed and mastered by Andy Sneap
 
 ## Overview
 
 When Testament released "Brotherhood of the Snake" on October 28, 2016, it marked the second studio album of Gene Hoglan's second Testament stint — a comeback that had begun five years earlier when he rejoined the band in 2011, 14 years after his first stint ended with "Demonic" (1997). Now, reunited with Chuck Billy, Eric Peterson, and Alex Skolnick, he delivered what many critics called the defining Testament album of the modern era.
 
-"Brotherhood of the Snake" was recorded at Sharkbite Studios in Oakland, California, with producer Juan Urteaga — the same producer Testament had used for "Dark Roots of Earth" (2012) and "Titans of Creation" (2020). The album debuted at #14 on the Billboard 200, their highest chart position in decades.
+"Brotherhood of the Snake" was recorded with Juan Urteaga, working alongside Eric Peterson and Chuck Billy, and was mixed and mastered by Andy Sneap ([Blabbermouth, July 8, 2016](https://blabbermouth.net/news/testament-more-the-brotherhood-of-the-snake-album-details-revealed)). Urteaga had also worked on "Dark Roots of Earth" (2012) and went on to co-produce "Titans of Creation" (2020). The album debuted at #14 on the Billboard 200, their highest chart position in decades.
 
 For Hoglan, the reunion represented a return to his thrash roots. His gear choices reflected the long-running Tama setup he'd carried since his Dark Angel days: the 2016 sessions found him still two years out from his eventual 2018 move to Pearl, playing the Tama kit and Tama Iron Cobra hardware that anchored his sound through the 1990s Testament and Death work and into this comeback. The Tama kit, Sabian AAX cymbals, and Tama Iron Cobra pedals combine into what drummers have called his definitive pre-Pearl setup.
 
@@ -45,7 +45,7 @@ For "Brotherhood of the Snake," Gene Hoglan paired his Tama Starclassic kit with
 
 The extra-deep shell delivers a full-bodied, cutting crack with a tight, focused midrange, distinct from the brighter, shallower snares that defined earlier eras of his career. The added depth resonates with more body while retaining the aggression metal demands, a balance that suited "Brotherhood of the Snake's" sonically ambitious production.
 
-At 14" x 8", the drum offered enough depth for crushing backbeats without sacrificing the sensitivity needed for the ghost notes and dynamic nuances that characterize Hoglan's playing even in high-tempo contexts. Producer Juan Urteaga's approach at Sharkbite Studios captured the snare with clarity and presence — positioned prominently in a mix where it needed to cut through Testament's multi-guitar assault.
+At 14" x 8", the drum offered enough depth for crushing backbeats without sacrificing the sensitivity needed for the ghost notes and dynamic nuances that characterize Hoglan's playing even in high-tempo contexts. The recording with Juan Urteaga captured the snare with clarity and presence — positioned prominently in a mix where it needed to cut through Testament's multi-guitar assault.
 
 The snare sound on "The Pale King" is particularly noteworthy: clear, authoritative, and powerful without resorting to the over-compressed, trigger-replaced sounds common in modern thrash production. This natural character was a deliberate choice — Hoglan's metronomic consistency meant the snare could be captured acoustically without the editing safety nets that producers often require from less experienced drummers.
 
@@ -80,7 +80,7 @@ Gene Hoglan returned to Testament after 22 years and delivered an album that deb
 ## Key Facts
 
 - Gene Hoglan rejoined Testament in 2011, 14 years after his first stint ended with Demonic (1997)
-- Recorded at Sharkbite Studios, Oakland with producer Juan Urteaga
+- Recorded with Juan Urteaga alongside Eric Peterson and Chuck Billy; mixed and mastered by Andy Sneap
 - Album debuted at #14 on the Billboard 200 — highest chart position in decades
 - Tama kit — two years before his 2018 switch to Pearl
 - Released October 28, 2016, on Nuclear Blast Records
@@ -107,7 +107,7 @@ A: No. Testament does not appear among the Recording Academy's Best Metal Perfor
 
 **Q: How does Brotherhood of the Snake compare to Gene Hoglan's earlier Testament work?**
 
-A: Brotherhood of the Snake (2016) represents a more refined and sonically polished Hoglan than the album he made with Testament in the 1990s. Demonic (1997) captured him in a more aggressive, raw approach that reflected the gear and production standards of that era. On Brotherhood of the Snake, his Tama Starclassic setup, Sabian AAX cymbals, and Tama Iron Cobra pedals combine with Juan Urteaga's modern production to produce a drum sound that is simultaneously heavier and more detailed — the same ferocity with nearly two decades of refinement, still two years before his 2018 switch to Pearl.
+A: Brotherhood of the Snake (2016) represents a more refined and sonically polished Hoglan than the album he made with Testament in the 1990s. Demonic (1997) captured him in a more aggressive, raw approach that reflected the gear and production standards of that era. On Brotherhood of the Snake, his Tama Starclassic setup, Sabian AAX cymbals, and Tama Iron Cobra pedals combine with a modern production — recorded with Juan Urteaga, mixed and mastered by Andy Sneap — to produce a drum sound that is simultaneously heavier and more detailed — the same ferocity with nearly two decades of refinement, still two years before his 2018 switch to Pearl.
 
 ## Related Articles
 
@@ -127,4 +127,4 @@ A: Brotherhood of the Snake (2016) represents a more refined and sonically polis
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

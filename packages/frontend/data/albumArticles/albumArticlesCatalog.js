@@ -3350,10 +3350,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Gene Hoglan's return to Testament after 22 years — Brotherhood of the Snake (2016) drum setup breakdown. Tama drums, Sabian AAX cymbals, Tama Iron Cobra pedals, and the comeback album that cemented The Atomic Clock's legacy.",
     "ogImage": "/images/albums/brotherhood-of-the-snake-drums.webp",
     "datePublished": "2026-06-25",
-    "dateModified": "2026-12-30",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Nuclear Blast",
-    "producer": "Juan Urteaga"
+    "producer": "Eric Peterson and Chuck Billy with Juan Urteaga; mixed and mastered by Andy Sneap"
   },
   "gene-hoglan-drum-setup": {
     "moduleFile": "gene-hoglan",

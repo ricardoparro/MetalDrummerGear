@@ -7,12 +7,12 @@
 **Band / Album:** Behemoth — *Evangelion* (2009)
 **Genre:** Blackened Death Metal
 **Label:** Nuclear Blast
-**Studio:** Hertz Studio, Białystok, Poland
-**Producer:** Behemoth / Wojtek & Sławek Wiesławski
+**Studio:** Radio Gdańsk, Gdańsk, Poland
+**Producer:** Behemoth, Daniel Bergstrand, Wojciech and Sławomir Wiesławski; mixed by Colin Richardson
 
 ## Overview
 
-*Evangelion* (2009) is the ninth studio album by Polish blackened death metal band Behemoth. Released on August 7, 2009 through Nuclear Blast Records, it charted at #153 on the Billboard 200 — a remarkable achievement for a band operating in extreme metal's most uncompromising territory. Produced by Behemoth alongside Wojtek and Sławek Wiesławski at their Hertz Studio in Białystok, Poland, the album represented the culmination of the band's sonic evolution from raw black metal origins toward a full blackened death metal identity.
+*Evangelion* (2009) is the ninth studio album by Polish blackened death metal band Behemoth. Released on August 7, 2009 through Nuclear Blast Records, it charted at #153 on the Billboard 200 — a remarkable achievement for a band operating in extreme metal's most uncompromising territory. Recorded at Radio Gdańsk in Gdańsk, Poland between February and May 2009 — with Daniel Bergstrand joining the band in the studio to produce the drums, Wojciech and Sławomir Wiesławski co-producing, and Colin Richardson mixing — the album represented the culmination of the band's sonic evolution from raw black metal origins toward a full blackened death metal identity.
 
 At the rhythmic center of *Evangelion*'s devastating engine is Inferno — Zbigniew Robert Promiński — delivering what many regard as his most technically demanding studio performance to that point in Behemoth's career. The album's tempos push consistently into 200–240 BPM territory, and Inferno's blast beat work across tracks like "Ov Fire and the Void" and "Shemhamforash" set a benchmark for sustained velocity without sacrificing musical coherence.
 
@@ -30,9 +30,9 @@ This article breaks down every piece of gear Inferno used on *Evangelion*, the t
 
 ### Inferno's Pearl Reference Series: Evangelion Configuration
 
-For *Evangelion*, Inferno's Pearl Reference Series configuration was built around one primary requirement: maximum efficiency at extreme blast beat tempos. The all-maple shell construction delivers a warm, focused fundamental — essential in the studio environment at Hertz, where the Wiesławski brothers' recording approach rewards tonal definition over raw volume projection.
+For *Evangelion*, Inferno's Pearl Reference Series configuration was built around one primary requirement: maximum efficiency at extreme blast beat tempos. The all-maple shell construction delivers a warm, focused fundamental.
 
-The double 22" kick drum setup maintained the extreme metal standard. Two independent bass drums, rather than a double pedal on a single drum, gave Inferno full mechanical independence on each foot — critical at the 200–240 BPM passages that dominate *Evangelion*'s most intense sections. His double pedal setup's mechanical precision meant that even during extended blast sequences, each stroke's attack remained consistent and clearly articulated in the Hertz Studio environment.
+The double 22" kick drum setup maintained the extreme metal standard. Two independent bass drums, rather than a double pedal on a single drum, gave Inferno full mechanical independence on each foot — critical at the 200–240 BPM passages that dominate *Evangelion*'s most intense sections. His double pedal setup's mechanical precision meant that even during extended blast sequences, each stroke's attack remained consistent and clearly articulated.
 
 The compact four-tom spread — emphasizing smaller sizes compared to the expanded configurations favored for live performance — served *Evangelion*'s compositional priorities. Where some extreme metal records weaponize tom fills as dynamic events, *Evangelion*'s arrangements deploy Inferno's kit as a relentless, forward-moving engine. The tighter setup reduced transition distances and kept the kit's mass concentrated for the album's punishing pace.
 
@@ -42,7 +42,7 @@ The snare on *Evangelion* carried the weight of one of extreme metal's most dema
 
 Inferno's Pearl snare selection for the *Evangelion* sessions prioritized attack and cut above all else. The steel shell construction delivers a focused, cutting crack with fast decay — precisely what high-speed blast beat performance requires. Long sustain at these tempos produces a blurred, indistinct rhythmic wall; fast decay keeps each stroke clearly defined even when hands are moving at near-maximum velocity.
 
-Tuned to medium-high tension, the snare maintained articulation through *Evangelion*'s most sustained blast sections. The Remo Coated Ambassador head provided the surface resistance that allowed Inferno's rimshots to project cleanly through the dense, downtuned guitar arrangements that define the album's sonic character. The Wiesławski brothers' production placed the snare prominently in the mix — a signature of their work with Behemoth, where the rhythmic articulation is never sacrificed for guitar density.
+Tuned to medium-high tension, the snare maintained articulation through *Evangelion*'s most sustained blast sections. The Remo Coated Ambassador head provided the surface resistance that allowed Inferno's rimshots to project cleanly through the dense, downtuned guitar arrangements that define the album's sonic character.
 
 ### Paiste Signature Dark Energy: Controlled Darkness
 
@@ -60,13 +60,13 @@ The *Evangelion* album cycle would take a sobering turn in 2010 when Nergal was 
 
 For drummers studying Inferno's career, the comparison between *Evangelion* and *The Satanist* is instructive beyond the gear differences. On *Evangelion*, the Pearl Reference Series / Paiste Signature Dark Energy combination — paired with a double pedal setup — was optimized for a single primary objective: maximum velocity at maximum precision. On *The Satanist*, Inferno's approach broadened — the setup, the cymbal voicing, and the performance itself all reflect an artist deploying the full range of his musicianship, not just its most extreme technical edge.
 
-Both approaches are valid. Both produce exceptional recordings. Understanding *Evangelion* — the Billboard 200 charting, the Hertz Studio sessions, the Wiesławski production, the blast beat architecture of "Ov Fire and the Void" and "Shemhamforash" — is prerequisite knowledge for any serious study of how Inferno's drumming evolved across Behemoth's career.
+Both approaches are valid. Both produce exceptional recordings. Understanding *Evangelion* — the Billboard 200 charting, the Radio Gdańsk sessions, Daniel Bergstrand's drum production, the blast beat architecture of "Ov Fire and the Void" and "Shemhamforash" — is prerequisite knowledge for any serious study of how Inferno's drumming evolved across Behemoth's career.
 
 For the complete picture of Inferno's gear across Behemoth's career, visit the [What's In Inferno's Kit breakdown](/articles/whats-in-infernos-kit) and the [Inferno drummer profile](/drummer/inferno). For the technical foundations of the blast beat technique central to this album, the [blast beat techniques guide](/articles/blast-beat-techniques) provides the complete mechanical breakdown. And for the remarkable follow-up that *Evangelion* made possible, see the [The Satanist drum setup breakdown](/articles/the-satanist-drum-setup).
 
 ## Key Facts
 
-- Recorded at Hertz Studio, Białystok — Behemoth's long-time studio home with the Wiesławski brothers
+- Recorded at Radio Gdańsk, Gdańsk, Poland (February–May 2009); Daniel Bergstrand produced the drums
 - Pearl Reference Series — compact configuration optimized for blast beat velocity
 - Paiste Signature Dark Energy cymbals — dry, controlled response at extreme tempos
 - A double pedal setup for mechanical precision at 200–240 BPM (specific brand unverified for this era)
@@ -76,7 +76,7 @@ For the complete picture of Inferno's gear across Behemoth's career, visit the [
 - Double 22" kick drums for independent control at extreme blast tempos
 - Compact tom configuration matched to Evangelion's relentless forward momentum
 - Tighter setup than The Satanist configuration — optimized for velocity over tonal breadth
-- Engineered at Hertz Studio by Wojtek and Sławek Wiesławski
+- Drums tracked at Radio Gdańsk with Daniel Bergstrand producing
 - Estimated kit value: $3,000–5,000 (Pearl Reference Series professional configuration)
 - Estimated snare value: $300–500 (Pearl steel snare)
 
@@ -84,7 +84,7 @@ For the complete picture of Inferno's gear across Behemoth's career, visit the [
 
 **Q: What drums does Inferno use on Evangelion?**
 
-A: Inferno used a Pearl Reference Series kit on Evangelion (2009), configured with double 22" kick drums, a compact rack tom spread, and a 14" Pearl steel snare. The setup was optimized for blast beat velocity — a tighter, more focused configuration than the expanded kits often used in live performance contexts. The all-maple shell construction delivered warmth and tonal definition in the Hertz Studio recording environment. For Inferno's current live kit, see the [What's In Inferno's Kit breakdown](/articles/whats-in-infernos-kit).
+A: Inferno used a Pearl Reference Series kit on Evangelion (2009), configured with double 22" kick drums, a compact rack tom spread, and a 14" Pearl steel snare. The setup was optimized for blast beat velocity — a tighter, more focused configuration than the expanded kits often used in live performance contexts. The all-maple shell construction delivered warmth and tonal definition. For Inferno's current live kit, see the [What's In Inferno's Kit breakdown](/articles/whats-in-infernos-kit).
 
 **Q: How is Inferno drum setup different on Evangelion vs The Satanist?**
 
@@ -118,4 +118,4 @@ A: Inferno used a double pedal setup during the Evangelion era; the specific bra
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

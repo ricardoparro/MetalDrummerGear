@@ -14,9 +14,9 @@
 
 Released on September 3, 2021, Senjutsu is Iron Maiden's seventeenth studio album — and one of the most significant releases of their career in the 21st century. Peaking at number two on the UK Official Albums Chart and number three on the US Billboard 200, Senjutsu arrived as confirmation that Iron Maiden at their most ambitious could still command global attention.
 
-Recorded across three weeks in August 2019 at Guillaume Tell Studio in Paris — before the pandemic delayed its release by nearly two years — Senjutsu is a double album of 81 minutes across ten tracks. Six songs exceed seven minutes; 'The Parchment' runs 12:40 and 'Hell on Earth' runs 11:20. This is Iron Maiden at their most expansive: progressive, epic, and demanding the same stamina from Nicko McBrain that 'Rime of the Ancient Mariner' demanded in 1984.
+Recorded in early 2019 at Guillaume Tell Studio in Paris, in a break between the two legs of the Legacy of the Beast tour — before the pandemic delayed its release — Senjutsu is a double album of 81 minutes across ten tracks. Six songs exceed seven minutes; 'The Parchment' runs 12:40 and 'Hell on Earth' runs 11:20. This is Iron Maiden at their most expansive: progressive, epic, and demanding the same stamina from Nicko McBrain that 'Rime of the Ancient Mariner' demanded in 1984.
 
-For Nicko, Senjutsu was his most demanding recording since The Final Frontier (2010). At 67 years old during the Paris sessions, he delivered single-take performances across arrangements that would challenge any drummer regardless of age. Producer Kevin Shirley — who has captured Iron Maiden's modern sound across Brave New World (2000), Dance of Death (2003), A Matter of Life and Death (2006), The Final Frontier (2010), and The Book of Souls (2015) — built a production environment that showcased Nicko's power without obscuring the dynamics of the arrangements.
+For Nicko, Senjutsu was his most demanding recording since The Final Frontier (2010). He was 66 when the Paris sessions began — "We started recording in March — maybe February, actually — of 2019," he said in a September 2021 radio interview with T95 The Rock Station, [as transcribed by Blabbermouth](https://blabbermouth.net/news/iron-maidens-nicko-mcbrain-promises-lots-of-surprises-on-senjutsu-album) — and he delivered single-take performances across arrangements that would challenge any drummer regardless of age. Producer Kevin Shirley — who has captured Iron Maiden's modern sound across Brave New World (2000), Dance of Death (2003), A Matter of Life and Death (2006), The Final Frontier (2010), and The Book of Souls (2015) — built a production environment that showcased Nicko's power without obscuring the dynamics of the arrangements.
 
 The drum gear for Senjutsu reflects Nicko's fully evolved 21st-century setup: British Drum Co. drums (with his Sonor Nicko McBrain Signature snare retained within the kit), Paiste Signature cymbals, Vic Firth Nicko McBrain Signature sticks — and, as in 1983, 1998, and every year between, a single bass drum pedal.
 
@@ -61,7 +61,7 @@ The 22" Power Ride was central to Senjutsu's most demanding tracks. 'The Parchme
 
 ## The Double Album Made With One Foot
 
-Senjutsu peaked at number two in the UK and number three in the United States. The album was recorded in three weeks in Paris in 2019 by a band in their sixth decade of existence — and the drumming across all 81 minutes was delivered by Nicko McBrain, at 67 years old, with a single bass drum pedal.
+Senjutsu peaked at number two in the UK and number three in the United States. The album was recorded in Paris in early 2019 by a band in their sixth decade of existence — and the drumming across all 81 minutes was delivered by Nicko McBrain, 66 when recording began, with a single bass drum pedal.
 
 That is not a footnote. That is the story.
 
@@ -75,7 +75,7 @@ One kit. One foot. One double album. Nicko McBrain, 2021.
 
 - UK #2, US #3 — Iron Maiden's highest Billboard 200 peak
 - 81-minute double album, 10 tracks — most expansive studio record since The Final Frontier
-- Recorded August 2019 at Guillaume Tell Studio, Paris — released after a pandemic delay
+- Recorded in early 2019 at Guillaume Tell Studio, Paris — released after a pandemic delay
 - British Drum Co. drums and Paiste Signature cymbals — Nicko's fully evolved modern setup
 - Six songs exceed seven minutes — Nicko's most demanding long-form session since 2010
 - British Drum Co. — Nicko's kit brand since 2019, carrying over his refined Sonor SQ2 specifications
@@ -89,7 +89,7 @@ One kit. One foot. One double album. Nicko McBrain, 2021.
 
 **Q: What drums does Nicko McBrain use on Senjutsu?**
 
-A: Nicko McBrain recorded Senjutsu (2021) on a British Drum Co. drum kit — the brand he moved to in 2019, and his professional studio and touring configuration for the modern era. The setup featured a single 22"x17" bass drum (no double bass), three rack toms (10", 12", 13"), and two floor toms (16" and 18"). Shells are birch. His snare was the Sonor Nicko McBrain Signature, 14"x6.5", retained from his prior Sonor endorsement. The album was recorded at Guillaume Tell Studio in Paris in August 2019 and peaked at UK #2 after its September 2021 release. See the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain) for his complete gear history.
+A: Nicko McBrain recorded Senjutsu (2021) on a British Drum Co. drum kit — the brand he moved to in 2019, and his professional studio and touring configuration for the modern era. The setup featured a single 22"x17" bass drum (no double bass), three rack toms (10", 12", 13"), and two floor toms (16" and 18"). Shells are birch. His snare was the Sonor Nicko McBrain Signature, 14"x6.5", retained from his prior Sonor endorsement. The album was recorded at Guillaume Tell Studio in Paris in early 2019 (McBrain dates the start to February or March) and peaked at UK #2 after its September 2021 release. See the [Nicko McBrain drummer profile](/drummer/nicko-mcbrain) for his complete gear history.
 
 **Q: What is Senjutsu's drum setup?**
 
@@ -124,4 +124,4 @@ A: On Senjutsu, Nicko McBrain used Paiste Signature series cymbals: 15" Sound Ed
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

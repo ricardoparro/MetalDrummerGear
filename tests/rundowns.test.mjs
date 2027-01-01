@@ -31,6 +31,7 @@ import {
   route,
 } from '../scripts/rundowns/loop.mjs';
 import { proposal } from '../.agents/scripts/rig-editor.mjs';
+import { rigs } from '../lib/guitar/rigs.js';
 
 const today = '2026-12-19';
 const artist = { name: 'Dave Mustaine', slug: 'dave-mustaine', band: 'Megadeth' };
@@ -71,6 +72,8 @@ const verdict = {
 };
 const entries = [{ year: 2022, context: 'Live', gear: { Guitars: 'Example' } }];
 const base = { lane: 'guitar', people, today, slot: 'daily', artist, meta, entries, transcript };
+const liveEntryIndex = rigs[artist.slug].findIndex(e => e.year === 2022 && e.context === 'Live');
+assert.notEqual(liveEntryIndex, -1);
 const reply =
   (first = facts, second = verdict) =>
   (_instructions, input) =>
@@ -545,7 +548,7 @@ const stage=data.artists?'search':data.current?'review':'extract';
 const tools=process.argv[process.argv.indexOf('--tools')+1];
 if(tools!==(stage==='search'?'WebSearch':'') || !process.argv.includes('--no-session-persistence')) process.exit(3);
 fs.appendFileSync(__dirname+'/calls',stage+' '+process.cwd()+'\\n');
-const result=stage==='search'?{urls:[]}:stage==='review'?${JSON.stringify(verdict)}:${JSON.stringify(facts)};
+const result=stage==='search'?{urls:[]}:stage==='review'?${JSON.stringify({ ...verdict, entry: liveEntryIndex })}:${JSON.stringify(facts)};
 console.log(JSON.stringify({subtype:'success',is_error:false,result:JSON.stringify(result)}));`,
     { mode: 0o700 }
   );
@@ -622,7 +625,7 @@ test('manual Claude checks return validated labels and time offsets without tran
   const packet = packExport('guitar', artist.slug, id, exported);
   const responses = [
     facts,
-    verdict,
+    { ...verdict, entry: liveEntryIndex },
     { checks: [{ category: 'Pedals', cue: 1, finding: 'gap', other: 'SECRET-SPEECH' }] },
   ];
   const before = read('.agents/seo/guitar-rundowns.json');

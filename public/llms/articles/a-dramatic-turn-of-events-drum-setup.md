@@ -8,7 +8,7 @@
 **Genre:** Progressive Metal
 **Label:** Roadrunner Records
 **Studio:** Cove City Sound Studios, Glen Cove, New York
-**Producer:** John Petrucci & Mike Mangini
+**Producer:** John Petrucci
 
 ## Overview
 
@@ -20,7 +20,7 @@ Mike Mangini won. And the story behind his victory is one of prog metal's greate
 
 Mangini, born April 18, 1963, in Newton, Massachusetts, arrived as a double credential: Guinness World Record holder for drumming speed and a professor at Berklee College of Music. He had honed his craft touring with Steve Vai and Annihilator, and had developed a scientific approach to rhythm — breaking down polyrhythms, limb independence, and timing with the precision of an applied physicist. The other candidates were world-class; Mangini was on another level.
 
-"A Dramatic Turn of Events," released September 13, 2011, on Roadrunner Records, was the direct product of this transition. Recorded at Cove City Sound Studios in Glen Cove, New York, the album was co-produced by John Petrucci and Mike Mangini himself — a remarkable degree of trust for a debut appearance. Tracks like "On the Backs of Angels," "Build Me Up Break Me Down," and "Lost Not Forgotten" challenged Mangini to serve compositions he had not shaped from scratch, while "Bridges in the Sky" and "Breaking All Illusions" gave him room to demonstrate the full complexity of his arsenal.
+"A Dramatic Turn of Events," released September 13, 2011, on Roadrunner Records, was the direct product of this transition. Recorded at Cove City Sound Studios in Glen Cove, New York, the album was produced by John Petrucci. Tracks like "On the Backs of Angels," "Build Me Up Break Me Down," and "Lost Not Forgotten" challenged Mangini to serve compositions he had not shaped from scratch, while "Bridges in the Sky" and "Breaking All Illusions" gave him room to demonstrate the full complexity of his arsenal.
 
 The album debuted at number eight on the Billboard 200 and earned the band its first Grammy nomination, for "On the Backs of Angels". More importantly, it answered the central question: Dream Theater not only survived the transition, it found a drummer whose technical capabilities arguably exceeded even those of his legendary predecessor. This article breaks down every piece of gear Mike Mangini used to deliver that performance.
 
@@ -57,7 +57,7 @@ Mangini typically runs the drum at medium-to-high tension, giving him a crisp, c
 
 Mangini's choice of Sabian's HHX and AAX lines for "A Dramatic Turn of Events" gave him a palette that could match the bright, aggressive sounds common in metal with the complex, musical tones progressive arrangements demand. It's the same combination Mangini has used continuously with Dream Theater since this 2011 debut.
 
-The HHX Evolution series uses complex hammering patterns, giving each cymbal a nuanced overtone profile that responds differently across the dynamic range. For a studio album co-produced by the drummer himself, this individuality matters. Mangini would have selected each cymbal for its specific voice in the context of the kit and the recording room.
+The HHX Evolution series uses complex hammering patterns, giving each cymbal a nuanced overtone profile that responds differently across the dynamic range. Mangini would have selected each cymbal for its specific voice in the context of the kit and the recording room.
 
 The 14" HHX Evolution hi-hats anchor Mangini's pattern work throughout the album. On "On the Backs of Angels" — the album's first single and most immediately accessible track — the hi-hat groove is clean and propulsive, the HHX complexity preventing the cymbals from cluttering Petrucci's melodic guitar work. On the more aggressive "Lost Not Forgotten," the hats open into a driving 16th-note pattern that pushes the track's intensity.
 
@@ -67,7 +67,7 @@ Multiple crashes across the AAX and HHX lines gave Mangini a full palette of acc
 
 "A Dramatic Turn of Events" accomplished something that seemed impossible in the months after Mike Portnoy's departure: it demonstrated not only that Dream Theater could survive the loss of a founding member, but that the transition opened creative space for a new kind of precision. Mike Mangini brought to Dream Theater a technical vocabulary built on decades of study, world-record speed, and academic rigor — a foundation that produced one of the most impressive debut performances in progressive metal history.
 
-The Pearl Masterworks kit, Sabian HHX/AAX cymbals, and Pearl Eliminator Redline double pedals are the instruments that made this possible. In a studio album co-produced by the drummer himself, every piece of gear was a deliberate choice. The complexity of the Sabian HHX/AAX cymbals suits the harmonic complexity of Dream Theater's keyboard-rich arrangements. The six-tom Pearl Masterworks configuration gives Mangini the melodic fill vocabulary to match Petrucci's guitar orchestrations. The Eliminator Redline's consistency enabled the clean double-bass execution that tracks like "Build Me Up Break Me Down" demand.
+The Pearl Masterworks kit, Sabian HHX/AAX cymbals, and Pearl Eliminator Redline double pedals are the instruments that made this possible. The complexity of the Sabian HHX/AAX cymbals suits the harmonic complexity of Dream Theater's keyboard-rich arrangements. The six-tom Pearl Masterworks configuration gives Mangini the melodic fill vocabulary to match Petrucci's guitar orchestrations. The Eliminator Redline's consistency enabled the clean double-bass execution that tracks like "Build Me Up Break Me Down" demand.
 
 **The Dream Theater Drummer Timeline:**
 Mike Portnoy's 25-year run defined Dream Theater's sound through Images and Words, Metropolis Pt. 2, and Train of Thought. Mangini's arrival — won in the most transparent audition process in rock history — carried the band into its next chapter. For the Portnoy-era breakdown, see the [Images and Words Drum Setup article](/articles/images-and-words-drum-setup) and the [Mike Portnoy drummer profile](/drummer/mike-portnoy).
@@ -79,7 +79,7 @@ Start with "On the Backs of Angels" to hear Mangini's compound meter groove and 
 
 - Mike Mangini joined Dream Theater in 2010 after a globally watched audition process
 - Album recorded at Cove City Sound Studios, Glen Cove, New York
-- Co-produced by John Petrucci and Mike Mangini
+- Produced by John Petrucci
 - Debuted at number 8 on the Billboard 200
 - Pearl Masterworks kit — custom-spec maple/birch hybrid shells
 - Sabian HHX/AAX cymbals since his 2011 Dream Theater debut
@@ -124,4 +124,4 @@ A: The two Mikes represent distinctly different but equally valid approaches to 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

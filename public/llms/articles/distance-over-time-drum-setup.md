@@ -7,14 +7,14 @@
 **Band / Album:** Dream Theater — *Distance Over Time* (2019)
 **Genre:** Progressive Metal
 **Label:** InsideOut Music
-**Studio:** Yonderbarn Studios, Hurleyville, New York
+**Studio:** Yonderbarn Studios, Monticello, New York
 **Producer:** John Petrucci
 
 ## Overview
 
 After The Astonishing's ambitious two-disc rock opera project divided the Dream Theater fanbase in 2016, the band made a deliberate creative choice for their next record: strip it back. Less orchestration, more metal, and a recording approach that prioritized live energy over studio perfectionism. Distance Over Time was the result — and Mike Mangini's drumming on it remains his most naturally expressive studio work with the band.
 
-The album was written and recorded at Yonderbarn Studios, a facility on John Petrucci's property in Hurleyville, New York. The residential setup meant the band woke up each morning and walked into the studio — no commuting, no clock-watching, no separation between rehearsal energy and recording performance. For a band like Dream Theater, whose technical demands can push sessions into rigid, clinical territory, the Yonderbarn approach was genuinely liberating.
+The album was written and recorded at Yonderbarn Studios, a converted barn studio on a property in Monticello, New York, where the band lived during the sessions. The residential setup meant the band woke up each morning and walked into the studio — no commuting, no clock-watching, no separation between rehearsal energy and recording performance. For a band like Dream Theater, whose technical demands can push sessions into rigid, clinical territory, the Yonderbarn approach was genuinely liberating.
 
 Mangini arrived for these sessions having spent nearly a decade absorbing Dream Theater's compositional language. Where his 2011 debut on A Dramatic Turn of Events required him to execute other people's compositions under significant pressure, Distance Over Time found him contributing from the earliest songwriting conversations. The album's live-room spontaneity reflects a drummer who knows the music from the inside.
 
@@ -66,7 +66,7 @@ For the complete Mangini gear profile, visit the [Mike Mangini drummer profile](
 
 ## Key Facts
 
-- Recorded at Yonderbarn Studios, John Petrucci's facility in Hurleyville, New York
+- Recorded at Yonderbarn Studios, a converted barn studio in Monticello, New York
 - Deliberate creative reset after The Astonishing — heavier, more direct sound
 - Debuted at number 7 on the Billboard 200
 - Mangini's most spontaneous studio performance with Dream Theater
@@ -92,7 +92,7 @@ A: Mike Mangini's cymbal setup on Distance Over Time centered on Sabian HHX Evol
 
 **Q: How was Distance Over Time recorded differently from previous Dream Theater albums?**
 
-A: Distance Over Time was recorded at Yonderbarn Studios, John Petrucci's personal recording facility in Hurleyville, New York. The residential setup allowed the band to write and record simultaneously without commercial studio time pressure. Producer John Petrucci emphasized live-room energy over studio perfectionism — a significant shift from the more structured recording approaches of The Astonishing and earlier albums. For Mangini specifically, the Yonderbarn sessions produced his most spontaneous performances with Dream Theater, capturing energy that analytical preparation alone cannot replicate. The approach was continued on [A View from the Top of the World (2021)](/articles/a-view-from-the-top-of-the-world-drum-setup), Dream Theater's next studio record.
+A: Distance Over Time was recorded at Yonderbarn Studios, a converted barn studio on a property in Monticello, New York, where the band lived during the sessions. The residential setup allowed the band to write and record simultaneously without commercial studio time pressure. Producer John Petrucci emphasized live-room energy over studio perfectionism — a significant shift from the more structured recording approaches of The Astonishing and earlier albums. For Mangini specifically, the Yonderbarn sessions produced his most spontaneous performances with Dream Theater, capturing energy that analytical preparation alone cannot replicate. The approach was continued on [A View from the Top of the World (2021)](/articles/a-view-from-the-top-of-the-world-drum-setup), Dream Theater's next studio record.
 
 **Q: What is the drum setup on 'Pale Blue Dot' from Distance Over Time?**
 
@@ -112,4 +112,4 @@ A: Pale Blue Dot is an extended instrumental track from Distance Over Time and M
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-31 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

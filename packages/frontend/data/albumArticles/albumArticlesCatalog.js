@@ -6699,7 +6699,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Dream Theater stripped back to raw progressive metal on Distance Over Time (2019). Full breakdown of the Pearl Reference Pure drum kit, Sabian HHX cymbals, and live-room recording approach Mike Mangini used at Yonderbarn Studios in upstate New York.",
     "ogImage": "/images/albums/distance-over-time-drums.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-06-27",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Dream Theater",
     "label": "InsideOut Music",
@@ -6791,11 +6791,11 @@ export const ALBUM_ARTICLES_META = {
     "description": "World-record holder Mike Mangini replaced Mike Portnoy on Dream Theater's landmark 2011 album. Full breakdown of the Pearl Masterworks kit, Sabian HHX/AAX cymbals, and Pearl Eliminator Redline double pedals used to record A Dramatic Turn of Events.",
     "ogImage": "/images/albums/a-dramatic-turn-of-events-drums.webp",
     "datePublished": "2026-06-20",
-    "dateModified": "2026-06-20",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "band": "Dream Theater",
     "label": "Roadrunner Records",
-    "producer": "John Petrucci & Mike Mangini"
+    "producer": "John Petrucci"
   },
   "whats-in-mike-portnoys-kit": {
     "moduleFile": "mike-portnoy",

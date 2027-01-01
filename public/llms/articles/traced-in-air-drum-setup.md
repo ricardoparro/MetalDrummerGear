@@ -7,8 +7,8 @@
 **Band / Album:** Cynic — *Traced in Air* (2008)
 **Genre:** Progressive Metal / Jazz Fusion
 **Label:** Season of Mist
-**Studio:** Self-produced, Los Angeles, California
-**Producer:** Sean Reinert and Paul Masvidal
+**Studio:** Broken Wave Studios, Los Angeles, California
+**Producer:** Paul Masvidal and Warren Riker
 
 ## Overview
 
@@ -18,7 +18,7 @@ Released on November 18, 2008, Cynic's *Traced in Air* is the album that answere
 
 For Sean Reinert, the reunion required a rethinking of his entire approach. The DW Collector's Series kit he brought to the *Traced in Air* sessions represented a significant gear evolution from the Tama Artstar II he had used on both *Human* (1991) and *Focus* (1993). DW's custom shop shells — typically maple or mahogany, built to exact specifications — offered warmer tonality and more complex resonance suited to the album's layered, atmospheric production. His cymbal setup had similarly evolved: where the Zildjian A and K Series palette of the early 1990s had provided the brightness and dryness his jazz-death work required, the *Traced in Air* sessions featured Zildjian K Custom cymbals — darker, more complex, and better suited to the record's more introspective sonic character.
 
-The production approach reflected this maturity. Unlike the Morrisound Recording sessions with Scott Burns — clinical, punchy, focused on death metal impact — *Traced in Air* was self-produced by Reinert and Masvidal, giving both musicians complete creative control over how the drums were captured and mixed. The result is a drum sound that breathes differently than anything Reinert had recorded before: more spacious, more dynamic, with the acoustic and electronic elements blended in service of atmosphere rather than aggression.
+The production approach reflected this maturity. Unlike the Morrisound Recording sessions with Scott Burns — clinical, punchy, focused on death metal impact — *Traced in Air* was produced by Paul Masvidal and Warren Riker in Los Angeles. The result is a drum sound that breathes differently than anything Reinert had recorded before: more spacious, more dynamic, with the acoustic and electronic elements blended in service of atmosphere rather than aggression.
 
 This is the album that closes the 15-year gap between *Focus* and the modern Cynic era — and it is essential for understanding Sean Reinert's complete arc as one of progressive metal's most innovative drummers. Sean Reinert passed away on January 24, 2020. *Traced in Air* stands as the reunion chapter in his story: the proof that his musical vision had never stopped growing in the years between.
 
@@ -35,11 +35,11 @@ This is the album that closes the 15-year gap between *Focus* and the modern Cyn
 
 Sean Reinert's *Traced in Air* sessions marked the debut of DW Collector's Series drums in his recorded output — a significant upgrade from the Tama Artstar II birch shells that had defined his sound on *Human* (1991) and *Focus* (1993). DW's Collector's Series represents the company's top custom tier: shells built to exact specifications in Oxnard, California, using DW's select maple, with hand-crafted bearing edges optimized for tone rather than mass production efficiency.
 
-The maple construction delivered a warmer, more complex resonance than the birch Artstar II had provided. Where birch excels at attack and projection — ideal for cutting through heavy guitar in death metal contexts — maple offers fuller body, longer sustain, and a harmonic richness that suited *Traced in Air*'s more atmospheric production environment. The self-produced album allowed Reinert to let the DW shells breathe in the mix rather than punching through it.
+The maple construction delivered a warmer, more complex resonance than the birch Artstar II had provided. Where birch excels at attack and projection — ideal for cutting through heavy guitar in death metal contexts — maple offers fuller body, longer sustain, and a harmonic richness that suited *Traced in Air*'s more atmospheric production environment.
 
 Reinert maintained his characteristic single bass drum configuration with double pedal — the approach he had used on every major recording since *Human*. His double-kick philosophy had always been compositional rather than velocity-driven: the double bass appeared as a musical voice within phrases rather than as continuous texture. On *Traced in Air*, this approach suited tracks like "Evolutionary Sleeper" and "The Unknown Guest," where double-bass passages are integrated into atmospheric passages that have more in common with progressive rock than death metal.
 
-The three rack toms (10", 12", 13") and single floor tom (16") preserved the fill vocabulary he had developed over two decades with Cynic and Death — compact enough for articulate melodic fills, comprehensive enough for the album's more expansive moments. Self-production allowed Reinert to tune the DW shells with the musical precision he had always applied to his instrument: higher than typical metal drummers, prioritizing tone and articulation over raw volume.
+The three rack toms (10", 12", 13") and single floor tom (16") preserved the fill vocabulary he had developed over two decades with Cynic and Death — compact enough for articulate melodic fills, comprehensive enough for the album's more expansive moments. Reinert tuned the DW shells with the musical precision he had always applied to his instrument: higher than typical metal drummers, prioritizing tone and articulation over raw volume.
 
 ### DW Collector's Series Snare: Warmth and Sensitivity
 
@@ -47,7 +47,7 @@ The snare sound on *Traced in Air* is noticeably warmer and more open than the c
 
 Reinert's snare tuning philosophy — consistently medium-high, prioritizing articulation and sensitivity over pure crack — translated directly to the DW platform. The Collector's Series bearing edges, hand-cut at DW's Oxnard facility, allow the head to seat more precisely against the shell, producing a fundamental note with more character than production-grade construction. This matters particularly for ghost notes: the quietest strokes in Reinert's dynamic range only translate clearly when the snare's resonance is well-defined.
 
-With self-produced sessions, Reinert could choose exactly how to capture the snare in the mix. The *Traced in Air* snare sits differently than the Morrisound productions — less punchy, more integrated into the textural fabric of the record. This was a deliberate sonic choice reflecting the album's atmospheric rather than aggressive character.
+The *Traced in Air* snare sits differently than the Morrisound productions — less punchy, more integrated into the textural fabric of the record. This was a deliberate sonic choice reflecting the album's atmospheric rather than aggressive character.
 
 ### Zildjian K Custom: Darker and More Complex
 
@@ -67,7 +67,7 @@ The hi-hat evolution from the A 14" New Beat (1991–93) to K Custom Dark hi-hat
 The album fills the gap in the Sean Reinert / Cynic narrative that no other record addresses. *Focus* (1993) ended with Cynic at a creative peak — the most ambitious fusion of jazz and death metal anyone had achieved. *Traced in Air* (2008) shows where that trajectory led when the death metal framework was removed: a more contemplative, atmospheric, and musically open sound that still bears Reinert's unmistakable fingerprints.
 
 **The Gear Perspective:**
-The shift from Tama Artstar II to DW Collector's Series, from Zildjian A/K to K Custom Dark throughout, from Morrisound with Scott Burns to self-production — every gear change on *Traced in Air* reflects a deliberate artistic decision. Reinert chose warmer, more complex tools for a warmer, more complex musical statement. The DW maple shells and K Custom Dark cymbals are the physical manifestation of where his musical thinking had arrived by 2008.
+The shift from Tama Artstar II to DW Collector's Series and from Zildjian A/K to K Custom Dark throughout — every gear change on *Traced in Air* reflects a deliberate artistic decision. Reinert chose warmer, more complex tools for a warmer, more complex musical statement. The DW maple shells and K Custom Dark cymbals are the physical manifestation of where his musical thinking had arrived by 2008.
 
 **For the Sean Reinert Discovery Arc:**
 Anyone who arrives at *Focus* asking "what came after?" needs *Traced in Air* as the next chapter. And anyone asking "what happened to Sean Reinert after Death?" finds here the reunion story: the drummer who changed extreme metal in 1991 and 1993 returned in 2008 to prove that he had never stopped developing his art.
@@ -80,7 +80,7 @@ Sean Reinert passed away on January 24, 2020. The arc from *Human* (1991) throug
 ## Key Facts
 
 - Cynic's reunion album — 15-year gap between Focus (1993) and Traced in Air (2008)
-- Self-produced by Sean Reinert and Paul Masvidal — complete creative control over drum sound
+- Produced by Paul Masvidal and Warren Riker in Los Angeles
 - DW Collector's Series kit replacing the Tama Artstar II of the Human/Focus era
 - Zildjian K Custom cymbals — darker and more complex than the A/K Series of 1991–93
 - Less death metal aggression than Focus, more atmospheric and jazz-fusion oriented
@@ -88,7 +88,6 @@ Sean Reinert passed away on January 24, 2020. The arc from *Human* (1991) throug
 - DW Collector's Series maple shells — upgrade from Tama Artstar II birch of the Human/Focus era
 - Single 22" bass drum with double pedal — Reinert's consistent configuration across all Cynic/Death recordings
 - Three rack toms providing melodic fill vocabulary across the album's varied musical contexts
-- Self-produced sessions gave Reinert complete control over drum tuning and sonic character
 - Maple shells suited to Traced in Air's atmospheric production rather than death metal impact
 - Estimated kit value: $4,000–6,000 (DW Collector's Series, 2008)
 - Estimated snare value: $400–600 (DW Collector's Series maple snare, 2008)
@@ -126,4 +125,4 @@ A: Cynic dissolved in 1994 after Focus (1993) failed to find commercial traction
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-10-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

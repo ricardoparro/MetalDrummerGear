@@ -9383,10 +9383,10 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Sean Reinert's drum gear on Cynic's Traced in Air (2008). The DW Collector's Series kit, Zildjian K Custom cymbals, and the return of progressive metal's greatest drummer after 15 years — filling the arc between Focus (1993) and Kindly Bent to Free Us (2014).",
     "ogImage": "/images/albums/traced-in-air-drums.webp",
     "datePublished": "2026-06-29",
-    "dateModified": "2026-06-29",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Season of Mist",
-    "producer": "Sean Reinert and Paul Masvidal"
+    "producer": "Paul Masvidal and Warren Riker"
   },
   "focus-drum-setup": {
     "moduleFile": "sean-reinert",

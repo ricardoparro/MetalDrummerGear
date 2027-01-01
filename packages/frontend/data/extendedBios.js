@@ -3719,7 +3719,7 @@ McBrain is renowned for his powerful single bass drum technique, incredible stam
           { name: 'Brave New World', year: 2000, label: 'EMI', note: 'Reunion album' },
           { name: 'A Matter of Life and Death', year: 2006, label: 'EMI', note: 'Progressive direction' },
           { name: 'The Book of Souls', year: 2015, label: 'Parlophone', note: 'Double album, 92 minutes' },
-          { name: 'Senjutsu', year: 2021, label: 'Parlophone', note: 'Recorded during pandemic' }
+          { name: 'Senjutsu', year: 2021, label: 'Parlophone', note: 'Recorded in early 2019; released September 2021' }
         ],
         tours: [
           { name: 'World Slavery Tour', year: '1984-1985', note: '300+ shows in 13 months' },

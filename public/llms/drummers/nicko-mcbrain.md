@@ -6,7 +6,7 @@ country: "UK"
 primary_brand: "British"
 profile_url: "https://metalforge.io/drummer/nicko-mcbrain"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2027-01-01"
 ---
 
 # Nicko McBrain — Drum Kit & Gear Setup
@@ -84,7 +84,7 @@ Nicko McBrain's drumming style is defined by his preference for single bass drum
 - **Brave New World** (2000, EMI) — Reunion album
 - **A Matter of Life and Death** (2006, EMI) — Progressive direction
 - **The Book of Souls** (2015, Parlophone) — Double album, 92 minutes
-- **Senjutsu** (2021, Parlophone) — Recorded during pandemic
+- **Senjutsu** (2021, Parlophone) — Recorded in early 2019; released September 2021
 
 **Tours:**
 
@@ -248,4 +248,4 @@ Dated brand-endorsement timeline: [Nicko McBrain's endorsement history](https://
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

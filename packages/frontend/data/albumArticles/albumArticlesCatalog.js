@@ -7864,7 +7864,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "Complete breakdown of Nicko McBrain's drum kit setup. Discover the gear that powers Iron Maiden's legendary galloping rhythms — achieved entirely with a single bass drum pedal.",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-03-23",
-    "dateModified": "2026-03-23",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": false,
     "label": null,
     "producer": null
@@ -7984,7 +7984,7 @@ export const ALBUM_ARTICLES_META = {
     "description": "The complete gear breakdown for Iron Maiden's Senjutsu (2021) — their UK #2, US #3 double album. Discover the British Drum Co. drums, Paiste Signature cymbals, and single bass drum technique behind Nicko McBrain's performance on 'The Parchment,' 'Hell on Earth,' and 'The Writing on the Wall.'",
     "ogImage": "/images/drummers/nicko-mcbrain.webp",
     "datePublished": "2026-06-27",
-    "dateModified": "2026-12-30",
+    "dateModified": "2027-01-01",
     "isAlbumArticle": true,
     "label": "Parlophone / BMG",
     "producer": "Kevin Shirley / Steve Harris"

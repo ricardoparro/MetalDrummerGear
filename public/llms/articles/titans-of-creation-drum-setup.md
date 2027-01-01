@@ -1,24 +1,24 @@
 # Testament "Titans of Creation" Drum Setup (Gene Hoglan, 2020)
 
-> Gene Hoglan's definitive modern testament to precision — Titans of Creation (2020) drum setup breakdown. Pearl Reference Pure drums, Sabian AAX cymbals, Pearl Eliminator pedals. Recorded during COVID lockdown, the album closes Hoglan's Testament arc with his most refined setup yet.
+> Gene Hoglan's definitive modern testament to precision — Titans of Creation (2020) drum setup breakdown. Pearl Reference Pure drums, Sabian AAX cymbals, Pearl Eliminator pedals. Recorded in 2019 and released April 2020, it closes Hoglan's Testament arc with his most refined setup yet.
 
 **Type:** Album Drum Setup
 **Drummer(s):** [Gene Hoglan](/llms/drummers/gene-hoglan.md)
 **Band / Album:** Testament — *Titans of Creation* (2020)
 **Genre:** Thrash Metal
 **Label:** Nuclear Blast
-**Studio:** Sharkbite Studios, Oakland, California
-**Producer:** Juan Urteaga
+**Studio:** Trident Studios
+**Producer:** Chuck Billy and Eric Peterson; co-produced, recorded and engineered by Juan Urteaga
 
 ## Overview
 
-When Testament released *Titans of Creation* on April 3, 2020 — deep into the COVID-19 lockdown — it arrived under circumstances no album of its ambition had faced before. Live tours, the traditional engine of heavy metal promotion, were impossible. Yet the album was received as one of the finest in Testament's four-decade catalog: a focused, ferocious record that demonstrated Gene Hoglan at the absolute peak of his modern era.
+When Testament released *Titans of Creation* on April 3, 2020 — just as COVID-19 lockdowns began — it arrived under circumstances no album of its ambition had faced before. Live tours, the traditional engine of heavy metal promotion, were impossible. Yet the album was received as one of the finest in Testament's four-decade catalog: a focused, ferocious record that demonstrated Gene Hoglan at the absolute peak of his modern era.
 
-Recorded at Sharkbite Studios in Oakland, California — the same studio and with the same producer, Juan Urteaga, as *Brotherhood of the Snake* (2016) — *Titans of Creation* nonetheless represents a distinct evolution in Hoglan's gear. Where the 2016 sessions found him playing the Pearl Reference Series with Pearl Demon Drive pedals, the 2020 album featured a significant upgrade: the Pearl Reference Pure kit, Pearl's pure maple flagship that replaced the maple/birch hybrid shells of the standard Reference Series. The result was a drum sound with greater warmth, deeper resonance, and enhanced tonal complexity — a refinement earned through four more years of touring and recording.
+Recorded in 2019, before the pandemic — produced by Chuck Billy and Eric Peterson, with Juan Urteaga of Trident Studios co-producing, recording and engineering, and Andy Sneap mixing and mastering — *Titans of Creation* represents a distinct evolution in Hoglan's gear. Where the 2016 sessions found him playing the Pearl Reference Series with Pearl Demon Drive pedals, the 2020 album featured a significant upgrade: the Pearl Reference Pure kit, Pearl's pure maple flagship that replaced the maple/birch hybrid shells of the standard Reference Series. The result was a drum sound with greater warmth, deeper resonance, and enhanced tonal complexity — a refinement earned through four more years of touring and recording.
 
 The Pearl Eliminator pedals replaced the Demon Drives he had used in 2016, bringing a new spring and cam geometry to his independent double-kick technique. Sabian AAX cymbals remained his cymbal platform, providing the brilliant, articulate voice that had defined his modern era since the Brotherhood sessions. Together, this setup captured what many regard as the definitive Gene Hoglan studio performance of the 21st century.
 
-This article breaks down every piece of gear Gene Hoglan used on *Titans of Creation*, explains how the COVID recording context shaped the sessions, and positions this album as the endpoint of the Gene Hoglan / Testament arc documented on MetalForge. For his complete career overview, see the [gene-hoglan-drum-setup](https://metalforge.io/articles/gene-hoglan-drum-setup) profile. For his 2016 Testament work, see [brotherhood-of-the-snake-drum-setup](https://metalforge.io/articles/brotherhood-of-the-snake-drum-setup). For his Death-era recordings, see [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup).
+This article breaks down every piece of gear Gene Hoglan used on *Titans of Creation*, explains who recorded and mixed it, and positions this album as the endpoint of the Gene Hoglan / Testament arc documented on MetalForge. For his complete career overview, see the [gene-hoglan-drum-setup](https://metalforge.io/articles/gene-hoglan-drum-setup) profile. For his 2016 Testament work, see [brotherhood-of-the-snake-drum-setup](https://metalforge.io/articles/brotherhood-of-the-snake-drum-setup). For his Death-era recordings, see [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup).
 
 ## Gear Breakdown
 
@@ -36,7 +36,7 @@ Hoglan retained his signature twin 22" x 18" bass drum configuration — two com
 
 The four-tom spread — 10", 12", 14", 16" — remained consistent with his 2016 configuration, providing the full melodic vocabulary that Hoglan exploits throughout the album's more intricate passages. On tracks like "Children of the Next Level" and "Night of the Witch," the tom fills function as compositional architecture: descending melodic statements that carry harmonic information beyond simple rhythmic transition.
 
-The Reference Pure's pure maple construction produced a drum sound that bridged classic warmth with modern definition — identifiably organic in a recording context where competing albums often rely on samples and triggers to achieve their sonic goals. Juan Urteaga's production at Sharkbite captured this natural character intact.
+The Reference Pure's pure maple construction produced a drum sound that bridged classic warmth with modern definition — identifiably organic in a recording context where competing albums often rely on samples and triggers to achieve their sonic goals.
 
 ### A Pearl Snare — Model Not Independently Verified
 
@@ -50,17 +50,17 @@ For *Titans of Creation*, the AAX 14" X-Celerator hi-hats continued to provide t
 
 The three-crash configuration (16", 18", 19" X-Plosion) gave Hoglan graduated dynamic options calibrated to the album's compositional architecture. *Titans of Creation* is a structurally sophisticated record that builds and releases tension within individual tracks, and the graduated crash spectrum allows Hoglan to distinguish between accent types rather than reaching for the same explosive response to every climax.
 
-The 20" AAX Medium Ride's bright bell and clear bow provided textural contrast on tracks with extended groove sections, while the 18" AAX Chinese delivered the cutting, raw aggression that defines the album's most confrontational passages. Together, the cymbal setup served an album that the band had months of lockdown isolation to refine — the extra compositional care is audible in how specifically each cymbal role fits its context.
+The 20" AAX Medium Ride's bright bell and clear bow provided textural contrast on tracks with extended groove sections, while the 18" AAX Chinese delivered the cutting, raw aggression that defines the album's most confrontational passages.
 
 ## Titans of Creation: The Arc Closes at Its Peak
 
 *Titans of Creation* stands as Gene Hoglan's most refined studio recording with Testament — and the natural endpoint of a career arc that began with *Demonic* in 1997, resumed with *Brotherhood of the Snake* in 2016, and reached its fullest expression here. The Pearl Reference Pure setup, Pearl Eliminator pedals, and Sabian AAX cymbals represent Hoglan at the peak of his modern gear era: every component a deliberate, refined choice made by a drummer who has spent four decades perfecting his craft.
 
 **The Reference Pure Difference:**
-The upgrade from Pearl Reference Series (2016) to Reference Pure (2020) is audible to trained ears: the drum sound on *Titans of Creation* is warmer, more resonant, and more three-dimensional. Pure maple shells ring longer and more openly than maple/birch hybrids — a characteristic that suits an album recorded without the commercial urgency that typically compresses production timelines.
+The upgrade from Pearl Reference Series (2016) to Reference Pure (2020) is audible to trained ears: the drum sound on *Titans of Creation* is warmer, more resonant, and more three-dimensional. Pure maple shells ring longer and more openly than maple/birch hybrids.
 
-**The COVID Document:**
-*Titans of Creation* will always be the album Testament made during a pandemic — but that context ultimately served the music. With no touring obligations and extended studio access, Hoglan and Urteaga could record at the pace the material deserved. The result is a drum performance that rewards close listening: ghost notes in the quieter passages, compositional tom fills that carry melodic information, and a kick foundation that holds the entire album together without ever overstatement.
+**The Release Timing:**
+*Titans of Creation* came out on April 3, 2020, as COVID-19 lockdowns began and touring stopped — but it was recorded in 2019, before the pandemic, with Juan Urteaga of Trident Studios and mixed by Andy Sneap. What it documents is a drum performance that rewards close listening: ghost notes in the quieter passages, compositional tom fills that carry melodic information, and a kick foundation that holds the entire album together without ever overstatement.
 
 **The Complete Arc:**
 For drummers tracing Gene Hoglan's career through MetalForge's documentation: the arc runs from [individual-thought-patterns-drum-setup](https://metalforge.io/articles/individual-thought-patterns-drum-setup) (Death, 1993) through [symbolic-drum-setup](https://metalforge.io/articles/symbolic-drum-setup) (Death, 1995) to [brotherhood-of-the-snake-drum-setup](https://metalforge.io/articles/brotherhood-of-the-snake-drum-setup) (Testament, 2016) and here, at the 2020 apex. The Atomic Clock, as ever, never missed a beat.
@@ -70,7 +70,7 @@ For drummers tracing Gene Hoglan's career through MetalForge's documentation: th
 ## Key Facts
 
 - Released April 3, 2020, during COVID-19 lockdown — one of Testament's finest albums
-- Recorded at Sharkbite Studios with producer Juan Urteaga (same as Brotherhood of the Snake)
+- Recorded in 2019 with Juan Urteaga of Trident Studios; produced by Chuck Billy and Eric Peterson, mixed by Andy Sneap
 - Pearl Reference Pure kit — pure maple flagship, distinct from 2016 Reference Series maple/birch hybrid
 - Pearl Eliminator pedals replaced the Pearl Demon Drives from the 2016 sessions
 - Sabian AAX cymbals — consistent with and refined from the 2016 era
@@ -93,7 +93,7 @@ A: Three key gear changes distinguish Titans of Creation (2020) from Brotherhood
 
 **Q: Was Titans of Creation recorded during COVID lockdown?**
 
-A: Yes — Testament recorded Titans of Creation at Sharkbite Studios in Oakland, California during the COVID-19 pandemic, and released it on April 3, 2020, just weeks into the global lockdown. Producer Juan Urteaga, who had also produced Brotherhood of the Snake (2016), returned for the sessions. The unusual recording conditions — no touring pressure, extended session time, and the focused isolation of lockdown — contributed to what many critics regard as one of the most refined albums in Testament's catalog. Gene Hoglan's drum performances reflect the extra compositional care the band invested in the sessions.
+A: No. Titans of Creation was recorded in 2019, before the pandemic, with Juan Urteaga of Trident Studios co-producing, recording and engineering, and was mixed and mastered by Andy Sneap. Chuck Billy and Eric Peterson produced it. The album was announced on January 30, 2020 and released on April 3, 2020, just as COVID-19 lockdowns began and touring stopped.
 
 **Q: What pedals did Gene Hoglan use on Titans of Creation?**
 
@@ -118,4 +118,4 @@ A: Gene Hoglan used Pearl Eliminator single pedals on Titans of Creation (2020) 
 
 **More LLM resources:** [Site index](/llms.txt) · [Full database](/llms-full.txt) · [Master FAQ](/llms/faq.md) · [Drummer index](/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

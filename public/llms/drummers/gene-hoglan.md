@@ -6,7 +6,7 @@ country: "USA"
 primary_brand: "Pearl"
 profile_url: "https://metalforge.io/drummer/gene-hoglan"
 source: "https://metalforge.io"
-last_updated: "2026-12-30"
+last_updated: "2027-01-01"
 ---
 
 # Gene Hoglan — Drum Kit & Gear Setup
@@ -87,7 +87,7 @@ Gene Hoglan's drumming philosophy centers on serving the music while pushing tec
 - **Strapping Young Lad - Alien** (2005, Century Media) — Extreme metal tour de force
 - **Testament - Dark Roots of Earth** (2012, Nuclear Blast) — First album of his second Testament stint
 - **Dethklok - The Dethalbum** (2007, Williams Street) — Animated band, real metal
-- **Testament - Titans of Creation** (2020, Nuclear Blast) — Pandemic-era masterwork
+- **Testament - Titans of Creation** (2020, Nuclear Blast) — Released April 2020
 
 **Tours:**
 
@@ -257,4 +257,4 @@ Dated brand-endorsement timeline: [Gene Hoglan's endorsement history](https://me
 
 **More LLM resources:** [Site index](https://metalforge.io/llms.txt) · [Full database](https://metalforge.io/llms-full.txt) · [Drummer markdown index](https://metalforge.io/llms/index.md)
 
-*Last updated: 2026-12-30 · Source: [MetalForge.io](https://metalforge.io)*
+*Last updated: 2027-01-01 · Source: [MetalForge.io](https://metalforge.io)*

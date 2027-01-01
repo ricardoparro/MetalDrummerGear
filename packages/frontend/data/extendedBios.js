@@ -351,7 +351,7 @@ Over a career spanning four decades, Hoglan has performed with over 20 major ban
           { name: 'Strapping Young Lad - Alien', year: 2005, label: 'Century Media', note: 'Extreme metal tour de force' },
           { name: 'Testament - Dark Roots of Earth', year: 2012, label: 'Nuclear Blast', note: 'First album of his second Testament stint' },
           { name: 'Dethklok - The Dethalbum', year: 2007, label: 'Williams Street', note: 'Animated band, real metal' },
-          { name: 'Testament - Titans of Creation', year: 2020, label: 'Nuclear Blast', note: 'Pandemic-era masterwork' }
+          { name: 'Testament - Titans of Creation', year: 2020, label: 'Nuclear Blast', note: 'Released April 2020' }
         ],
         tours: [
           { name: 'Testament World Tours', year: '2011-2022', note: 'Touring drummer during his second stint' },

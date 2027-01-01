@@ -63,5 +63,10 @@
     "date": "2026-12-27",
     "slot": "daily",
     "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12159"
+  },
+  "dave-mustaine": {
+    "date": "2027-01-01",
+    "slot": "daily",
+    "outcome": "https://github.com/ricardoparro/MetalDrummerGear/issues/12404"
   }
 }

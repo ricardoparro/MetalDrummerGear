@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "window": "2027-01-01/early",
+  "window": "2027-01-01/daily",
   "rows": [
     {
       "id": "pdJhTsVfFH0",
@@ -220,22 +220,8 @@
       "status": "pending"
     },
     {
-      "id": "lMmsPRl-a_w",
-      "slug": null,
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
       "id": "W0F44AT6e_U",
       "slug": "nita-strauss",
-      "added": "2026-12-25",
-      "checked": "2026-12-25",
-      "status": "pending"
-    },
-    {
-      "id": "AbQ1dTOGM8k",
-      "slug": null,
       "added": "2026-12-25",
       "checked": "2026-12-25",
       "status": "pending"
@@ -816,6 +802,41 @@
     },
     {
       "id": "SVmdgtirmBA",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "YReNit8OdsM",
+      "slug": "bill-kelliher",
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "udrytc8Y78A",
+      "slug": null,
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "YZcFdPhX7SI",
+      "slug": null,
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "lMmsPRl-a_w",
+      "slug": null,
+      "added": "2026-12-25",
+      "checked": "2027-01-01",
+      "status": "pending"
+    },
+    {
+      "id": "AbQ1dTOGM8k",
       "slug": null,
       "added": "2026-12-25",
       "checked": "2027-01-01",

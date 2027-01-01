@@ -369,5 +369,12 @@
     "slot": "daily",
     "slug": "bill-ward",
     "result": "proposed"
+  },
+  {
+    "date": "2027-01-01",
+    "lane": "guitar",
+    "slot": "daily",
+    "slug": "dave-mustaine",
+    "result": "proposed"
   }
 ]
